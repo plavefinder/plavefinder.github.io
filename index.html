@@ -96,14 +96,21 @@ summary{cursor:pointer;color:var(--link);min-height:44px;padding-top:10px}detail
 .hit .say{margin:0;min-height:36px;padding:0;color:var(--link)}.hit+.say{margin-top:4px}
 @media(max-width:480px){.logo{font-size:19px;white-space:nowrap}.top span{font-size:13px}.card{padding:14px 13px}.ttl p span{margin:0}.play{min-height:44px}}
 #q:placeholder-shown{padding-right:10px!important}
+footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{margin-bottom:6px}footer .end{margin-top:14px;line-height:1.8}footer a{color:var(--link)}details[open]{padding-bottom:10px}
 </style>
 <main>
 <div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">추천순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
 <div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="주제 둘러보기" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
 <footer><p id="foot"></p>
-<details><summary>검색 방법</summary><ul><li>낱말을 여러 개 넣으면 20초 안에 모두 나온 대사를 찾아요. 순서가 달라도 되고, “썰”이나 “얘기” 같은 말은 빼고 찾아요.</li><li>검색어를 비우면 주제 목록이 나와요. “연습생 때 얘기”처럼 적어도 그 주제로 바로 가요. 주제와 #키워드는 자막을 자동으로 분석한 결과라 틀릴 수 있어요. “일본 다녀온 얘기”와 “플리 노래 선물”은 대화를 읽고 골랐어요.</li><li>말한 멤버로 거르면 멤버가 구분된 대사만 나와요. 전체 대사의 약 40%는 누가 말했는지 구분되지 않아요.</li><li>띄어쓰기와 영문 대소문자는 구분하지 않아요. “우중캠핑”으로도 “우중 캠핑”을 찾아요.</li><li>시간을 누르면 유튜브에서 그 장면 2초 전부터 열려요.</li><li>멤버 이름은 AI 추정이고, 구분되지 않은 대사에는 이름이 없어요.</li><li>안 나오면 더 짧은 단어나 비슷한 발음으로 찾아보세요. 음성 인식이 다르게 받아 적었을 수 있어요.</li></ul></details>
-<p>팬이 만든 비공식 페이지입니다. 자막 출처: LiveCap</p></footer>
+<details><summary>검색 방법</summary><ul>
+<li>단어를 여러 개 넣으면 20초 안에 같이 나온 장면을 찾아요. 순서는 상관없고, “썰”이나 “얘기”는 빼고 찾아요.</li>
+<li>멤버를 고르면 누가 말했는지 확인되는 대사만 나와요.</li>
+<li>띄어쓰기나 대소문자는 신경 쓰지 않아도 돼요.</li>
+<li>시간을 누르면 그 장면 2초 전부터 유튜브로 볼 수 있어요.</li>
+<li>안 나오면 단어를 더 짧게 줄이거나 들리는 대로 적어 보세요. 자막에는 조금 다르게 적혀 있을 수도 있어요.</li>
+</ul></details>
+<p class="end">팬이 만든 비공식 페이지입니다.<br>자막 출처: <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>제보·의견: <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p></footer>
 </div>
 <script>
 {
@@ -303,7 +310,7 @@ async function load() {
   V = M.videos.map(([id, title, date, yt]) => ({ id, title, date, yt, t: [] })); TOPICS = M.topics;
   let from = 0; FILES = M.files.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; });
   $('info').textContent = `${innerWidth > 480 ? '한국어 자막 · ' : ''}영상 ${V.length}개`;
-  $('foot').textContent = `LiveCap 한국어 자막 ${M.rows.toLocaleString()}개 구간에서 검색해요. AI 처리 및 화자 추정에 오류가 있을 수 있어요.`;
+  $('foot').textContent = 'PLAVE LiveCap 한국어 자막에서 검색해요. AI 처리 및 화자 추정에 오류가 있을 수 있어요.';
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '년', k));
   search(); tidy();
 }
