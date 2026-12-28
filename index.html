@@ -101,10 +101,11 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 @media(min-width:760px){#home button{padding:0 12px}}
 @media(min-width:760px){.mo{display:none}}
 #rel .swap{background:none;box-shadow:inset 0 0 0 1.5px var(--link)}
+#home h3{display:flex;justify-content:space-between;align-items:center}#home h3 .wipe{min-height:36px;margin:-8px 0;padding:0 4px;background:none;box-shadow:none;color:var(--sub);font-size:14px;font-weight:500}#home div button{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 </style>
 <main>
 <div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
-<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="키워드 둘러보기" hidden></section><button id="more" hidden>영상 더 보기</button>
+<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="최근 검색어" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
 <footer><p id="foot"></p>
 <details><summary>검색 방법</summary><ul>
@@ -122,11 +123,6 @@ const WHO = { 1: ['예준', '#0096ff'], 2: ['노아', '#7800ff'], 3: ['밤비', 
 let TOPICS = [], REL = {}, open = null;
 let topic = null, plain = false, back = null;      // back: 단어 검색으로 넘어가기 전에 보던 모음
 let mode = 'word', sample = null, job = null, found = null;
-// 첫 화면 키워드. 바꾸고 싶으면 따옴표 안의 말만 고치면 된다
-const HOME = [
-  ['자주 찾는 키워드', ['일본 갔다온 썰', '플리 노래 선물', '노아어', '평양냉면', '두쫀쿠', '고척', '성대모사', '민트초코', '삼행시', '붕어빵']],
-  ['추천 키워드', ['연습생 때 얘기', '첫인상 얘기', '귀신 썰', '눈물 난 얘기', '흑역사 썰', '숙소 썰', '싸운 얘기', '꿈 꾼 얘기', '녹음 비하인드', '멤버 커버곡 모음']],
-];
 let V = [], groups = [], shown = 0, needle = '', timer;
 const norm = s => s.toLowerCase().replace(/[^\S\n]+/g, '');
 const hms = s => { const h = s / 3600 | 0, m = (s / 60 | 0) % 60, z = n => String(n).padStart(2, '0'); return h ? `${h}:${z(m)}:${z(s % 60)}` : `${m}:${z(s % 60)}`; };
@@ -239,8 +235,8 @@ function card({ v, hits, words }) {
   const add = k => { for (const h of hits.slice(n, n + k)) more.before(speech(v, h, words)); n += k; more.hidden = n >= hits.length; more.textContent = `이 영상에서 ${hits.length - n}곳 더 보기`; };
   add(topic?.hand ? 9 : 3); more.onclick = () => add(20); return c;
 }
-function go(w) { setMode('word'); $('q').value = w; plain = true; open = null; search(); scrollTo(0, 0); }
-function show1(t) { setMode('word'); open = t; plain = false; $('q').value = t.name; search(); scrollTo(0, 0); }
+function go(w) { setMode('word'); $('q').value = w; plain = true; open = null; sure = true; search(); scrollTo(0, 0); }
+function show1(t) { setMode('word'); open = t; plain = false; sure = true; $('q').value = t.name; search(); scrollTo(0, 0); }
 // "연습생 때 얘기"처럼 이야기를 찾는 말이면 주제로, 낱말만 있으면 자막 검색으로 보낸다
 const STORY = /(얘기|이야기|썰|에피소드|시절|때|비하인드|후기)$/;
 const same = (t, raw, words) => { const n = norm(raw), parts = t.name.replace(/ (얘기|비하인드|난 얘기|꾼 얘기)$/, '').split(/[·,]/).map(norm); return n === norm(t.name) || parts.some(p => p === n || words.length === 1 && p === words[0]) || new RegExp(t.rx).test(n); };
@@ -256,12 +252,23 @@ function related(raw, words, topic) {
   if (!topic) for (const w of words) for (const x of REL[w] || []) if (!seen.has(x) && n < 7) { seen.add(x); n++; const b = el('button', '', x); b.onclick = () => go(x); list.push(b); }
   box.hidden = !list.length && !swap.textContent; if (list.length) box.append('함께 볼 만한 키워드', ...list);
 }
+// 최근 검색어: 이 기기의 브라우저에만 저장하고 밖으로 보내지 않는다
+const RECENT = 'plave-recent', MAX = 10;
+let sure = false, saveTimer;           // sure: 엔터나 버튼으로 확실히 검색한 말
+function recent() { try { const l = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(l) ? l.filter(w => typeof w === 'string').slice(0, MAX) : []; } catch { return []; } }
+function setRecent(l) { try { localStorage.setItem(RECENT, JSON.stringify(l.slice(0, MAX))); } catch {} }
+function remember(w) { w = w.trim().slice(0, 40); if (w) setRecent([w, ...recent().filter(x => norm(x) !== norm(w))]); }
+function found1(raw) {            // 결과가 나온 말만 남긴다. 치는 도중의 말이 남지 않게 2초 동안 그대로일 때 저장한다
+  clearTimeout(saveTimer); if (sure) { sure = false; return remember(raw); }
+  saveTimer = setTimeout(() => { if ($('q').value.trim() === raw) remember(raw); }, 2000);
+}
+function ask(w) { $('q').value = w; plain = false; open = null; sure = true; search(); scrollTo(0, 0); }
 function home(on) {
-  const h = $('home'); h.hidden = !on; if (!on || h.childNodes.length) return;
-  for (const [name, words] of HOME) {
-    const d = el('div'); for (const w of words) { const b = el('button', '', w); b.onclick = () => { $('q').value = w; plain = false; open = null; search(); scrollTo(0, 0); }; d.append(b); }
-    h.append(el('h3', '', name), d);
-  }
+  const h = $('home'), mine = on ? recent() : []; h.hidden = !mine.length; h.replaceChildren(); if (!mine.length) return;
+  const t = el('h3', '', '최근 검색어'), d = el('div'), x = el('button', 'wipe', '전체 삭제');
+  x.onclick = () => { setRecent([]); home(true); }; t.append(x);
+  for (const w of mine) { const b = el('button', '', w); b.onclick = () => ask(w); d.append(b); }
+  h.append(t, d);
 }
 function render() { $('out').append(...groups.slice(shown, shown + 20).map(card)); shown += 20; $('more').hidden = shown >= groups.length; }
 function search() {
@@ -296,6 +303,7 @@ function search() {
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
   if (o === 'old') groups.reverse(); if (o === 'many') groups.sort((a, b) => b.hits.length - a.hits.length);
   related(raw, words, topic);
+  if (total) found1(raw); else sure = false;
   $('count').textContent = total ? `영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${raw}”을(를) 찾지 못했어요`;
   render();
 }
@@ -505,13 +513,14 @@ function showStory() {
   note(`“${found.q}” 후보 대화 ${found.read}곳을 읽고 골랐어요.`, left > 0 && sample ? b : null);
 }
 $('mWord').onclick = () => setMode('word'); $('mStory').onclick = () => setMode('story');
-$('form').onsubmit = e => { e.preventDefault(); if (mode === 'story') { if (!$('run').disabled) story(); } else { clearTimeout(timer); search(); } };
+$('form').onsubmit = e => { e.preventDefault(); if (mode === 'story') { if (!$('run').disabled) story(); } else { clearTimeout(timer); sure = true; search(); } };
 $('mWord').parentNode.hidden = true;   // 이야기로 찾기는 claude.ai 안에서만 동작
 $('q').placeholder = hint();
 tags();
 (async () => { try { sample = await window.claude?.use?.('sample') || null; } catch {} if (mode === 'story' && !found && !job) showStory(); })();
-$('q').oninput = () => { plain = false; clearTimeout(timer); $('clear').hidden = !$('q').value; if (mode === 'word') timer = setTimeout(search, !$('q').value.trim() || !missing($('year').value).length ? 200 : 900); };
+$('q').oninput = () => { plain = false; sure = false; clearTimeout(saveTimer); clearTimeout(timer); $('clear').hidden = !$('q').value; if (mode === 'word') timer = setTimeout(search, !$('q').value.trim() || !missing($('year').value).length ? 200 : 900); };
 // 왼쪽 위 이름을 누르면 처음 화면으로 (다시 불러오지 않아서 트래픽이 들지 않는다)
+$('out').addEventListener('click', () => { const w = $('q').value; if (w.trim() && mode === 'word') { clearTimeout(saveTimer); remember(w); } }, true);
 $('logo').onclick = e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false; back = null;
