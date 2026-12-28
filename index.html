@@ -31,6 +31,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 .hero svg{position:absolute;right:20px;top:6px;width:128px}
 .box{position:relative}
 #q{width:100%;height:58px;border-radius:16px;border:2px solid transparent;background:var(--card);padding:0 54px 0 18px;font-size:17px}
+#q:placeholder-shown{padding-right:12px}#q::placeholder{color:var(--sub);opacity:1}@media(max-width:480px){#q::placeholder{font-size:16px;letter-spacing:-.02em}}
 #q::-webkit-search-cancel-button{display:none}
 #q:focus{outline:0;border-color:var(--ink)}
 #clear{position:absolute;right:7px;top:7px;width:44px;height:44px;background:none;font-size:22px;color:var(--link)}
@@ -52,7 +53,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 </g><g class="b"><g transform="translate(118 64) scale(0.66)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2f9bff"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g><g class="b"><g transform="translate(300 56) scale(0.72)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#8a35ff"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g></g><g class="b"><g transform="translate(313 148) scale(0.62)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#ff7fd6"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g><g class="b"><g transform="translate(98 136) scale(0.63)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#f04a4a"/><g fill="#fff"><circle cx="-17" r="5.5"/><circle r="5.5"/><circle cx="17" r="5.5"/></g></g></g><g class="b"><g transform="translate(130 201) scale(0.6)"><path class="hm" transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2b2b3d"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g></g></svg>
 <p class="lead">플레이브 라이브에서 그 말이 나온 순간을 찾아드려요</p>
 <div class="mode" role="group" aria-label="찾는 방법"><button id="mWord" aria-pressed="true">단어로 찾기</button><button id="mStory" aria-pressed="false">이야기로 찾기</button></div>
-<form id="form"><div class="box"><input id="q" type="search" placeholder="찾고싶은 단어나 말" aria-label="찾을 단어" autocomplete="off"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button></div><button id="run" hidden>이 이야기 찾기</button></form>
+<form id="form"><div class="box"><input id="q" type="search" placeholder="유튜브 라이브에서 찾고싶은 단어나 말" aria-label="찾을 단어" autocomplete="off"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button></div><button id="run" hidden>이 이야기 찾기</button></form>
 <div class="tags" id="tags"></div>
 </section>
 <style>
@@ -110,6 +111,8 @@ const WHO = { 1: ['예준', '#0096ff'], 2: ['노아', '#7800ff'], 3: ['밤비', 
 let TOPICS = [], REL = {}, open = null;
 let topic = null, plain = false;
 let mode = 'word', sample = null, job = null, found = null;
+// 첫 화면의 '자주 찾는 키워드'. 바꾸고 싶으면 따옴표 안의 말만 고치면 된다
+const FAVS = ['일본 갔다온 썰', '플리 노래 선물', '노아어', '평양냉면', '두쫀쿠'];
 let V = [], groups = [], shown = 0, needle = '', timer;
 const norm = s => s.toLowerCase().replace(/[^\S\n]+/g, '');
 const hms = s => { const h = s / 3600 | 0, m = (s / 60 | 0) % 60, z = n => String(n).padStart(2, '0'); return h ? `${h}:${z(m)}:${z(s % 60)}` : `${m}:${z(s % 60)}`; };
@@ -212,6 +215,8 @@ function related(raw, words, topic) {
 }
 function home(on) {
   const h = $('home'); h.hidden = !on; if (!on || h.childNodes.length) return;
+  const f = el('div'); for (const w of FAVS) { const b = el('button', '', w); b.onclick = () => { $('q').value = w; plain = false; search(); scrollTo(0, 0); }; f.append(b); }
+  h.append(el('h3', '', '자주 찾는 키워드'), f);
   for (const g of new Set(TOPICS.map(t => t.group))) {
     const d = el('div'); for (const t of TOPICS) if (t.group === g) { const b = el('button', '', t.name); b.append(el('span', '', t.n)); b.onclick = () => show1(t); d.append(b); }
     h.append(el('h3', '', g), d);
@@ -308,12 +313,13 @@ function setMode(m) {
   if (m !== mode) { job?.abort(); job = null; found = null; }
   mode = m; const st = m === 'story';
   $('mWord').setAttribute('aria-pressed', String(!st)); $('mStory').setAttribute('aria-pressed', String(st));
-  $('run').hidden = !st; $('run').disabled = false; $('q').placeholder = st ? '예: 일본 갔다온 썰' : '찾고싶은 단어나 말';
+  $('run').hidden = !st; $('run').disabled = false; $('q').placeholder = st ? '예: 일본 갔다온 썰' : '유튜브 라이브에서 찾고싶은 단어나 말';
   tags(); search();
 }
 function tags() {
-  const list = mode === 'story' ? ['일본 갔다온 썰', '플리가 불러준 노래 선물', '멤버들끼리 몰래카메라 한 얘기'] : ['일본 갔다온 썰', '플리 노래 선물', '연습생 때 얘기', '평양냉면', '노래방 100점', '두쫀쿠'];
-  $('tags').replaceChildren(...list.map(w => { const b = el('button', '', w); b.onclick = () => { $('q').value = w; plain = false; mode === 'story' ? story() : search(); }; return b; }));
+  const list = mode === 'story' ? ['일본 갔다온 썰', '플리가 불러준 노래 선물', '멤버들끼리 몰래카메라 한 얘기'] : [];
+  $('tags').hidden = !list.length;
+  $('tags').replaceChildren(...list.map(w => { const b = el('button', '', w); b.onclick = () => { $('q').value = w; plain = false; story(); }; return b; }));
 }
 const planPrompt = q => `버추얼 아이돌 플레이브(예준, 노아, 밤비, 은호, 하민, 팬덤 이름은 플리) 라이브 방송 ${V.length}개의 한국어 자막에서 아래 이야기를 한 장면을 찾으려 한다.
 찾는 이야기: ${JSON.stringify(q)}
