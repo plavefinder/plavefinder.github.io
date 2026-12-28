@@ -153,7 +153,7 @@ function terms(raw) {
 const NAME = [[1, /^(남)?예준(이|님)?$/], [2, /^(한)?노아(님)?$/], [3, /^(밤비|(채)?봉구)(님)?$/], [4, /^(도)?은호(님)?$/], [5, /^(유)?하민(이|님)?$/]];
 const member = w => { const x = w.length > 2 ? w.replace(/(이가|이는|이의|이랑|이도|가|는|의|랑|도|를|한테)$/, '') : w; return NAME.find(([, r]) => r.test(x) || r.test(w))?.[0]; };
 // 같은 뜻으로 쓰는 말
-const ALIAS = [['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
+const ALIAS = [['커버걱', '커버각'], ['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
 const alts = w => [w, ...(ALIAS.find(a => a.includes(w)) || []).filter(x => x !== w && x !== '아아')];
 // 똑같은 말이 없을 때만 쓰는 느슨한 검색어: 말끝을 떼고 군말을 뺀다
 const LOOSE = /^(싶어|싶다|싶은|있어|있는|없어|없는|하는|한|했던|했어|법|방법|진짜|제일|가장|너무|처음|첫|못|안|좀|같이|그때|나|내|제|제가|내가|우리|뭐|어떤|무슨|왜|것|거|중에|때문에|이유)$/;
@@ -241,6 +241,14 @@ function show1(t) { setMode('word'); open = t; plain = false; sure = true; $('q'
 const STORY = /(얘기|이야기|썰|에피소드|시절|때|비하인드|후기)$/;
 const same = (t, raw, words) => { const n = norm(raw), parts = t.name.replace(/ (얘기|비하인드|난 얘기|꾼 얘기)$/, '').split(/[·,]/).map(norm); return n === norm(t.name) || parts.some(p => p === n || words.length === 1 && p === words[0]) || new RegExp(t.rx).test(n); };
 function pick(raw, words) { return TOPICS.find(t => t.hand && new RegExp(t.rx).test(norm(raw))) || (STORY.test(raw.trim()) && TOPICS.find(t => same(t, raw, words) && words.every(w => FILLER.test(w) || new RegExp(t.rx).test(norm(raw)) && norm(raw).replace(new RegExp(t.rx, 'g'), '').indexOf(w) < 0 || norm(t.name).includes(w)))) || null; }
+// 하나도 없을 때: 한 글자의 소리 하나만 다른 말을 자막에서 찾아 권한다 (말실수·받아쓰기 차이)
+function similar(raw, y) {
+  const w = norm(raw); if (!/^[가-힣]{2,8}$/.test(w)) return [];
+  const jamo = c => { const n = c.charCodeAt(0) - 0xac00; return [n / 588 | 0, (n % 588) / 28 | 0, n % 28]; }, near = (a, b) => jamo(a).filter((x, i) => x !== jamo(b)[i]).length === 1;
+  const rx = new RegExp('(?<![가-힣])(?:' + [...w].map((c, k) => w.slice(0, k) + '[가-힣]' + w.slice(k + 1)).join('|') + ')', 'g'), seen = new Map();
+  for (const v of V) if (v.x && v.date.startsWith(y)) for (const [m] of v.x.matchAll(rx)) { const k = [...m].findIndex((c, i) => c !== w[i]); if (k >= 0 && near(m[k], w[k])) seen.set(m, (seen.get(m) || 0) + 1); }
+  return [...seen].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([m]) => m);
+}
 function related(raw, words, topic) {
   const box = $('rel'), list = [], swap = el('button', 'swap'); box.replaceChildren();
   // 모아 둔 장면 ↔ 자막 전체 검색을 오가는 버튼
@@ -303,6 +311,7 @@ function search() {
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
   if (o === 'old') groups.reverse(); if (o === 'many') groups.sort((a, b) => b.hits.length - a.hits.length);
   related(raw, words, topic);
+  if (!total && !topic) { const near = similar(raw, y); if (near.length) { $('rel').hidden = false; $('rel').replaceChildren('혹시 이 말인가요?', ...near.map(w => { const b = el('button', '', w); b.onclick = () => ask(w); return b; })); } }
   if (total) found1(raw); else sure = false;
   $('count').textContent = total ? `영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${raw}”을(를) 찾지 못했어요`;
   render();

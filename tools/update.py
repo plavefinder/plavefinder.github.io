@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA, TOOLS = ROOT / 'data', ROOT / 'tools'
 KST = datetime.timezone(datetime.timedelta(hours=9))
 sys.path.insert(0, str(TOOLS))
-from topics import T
+from topics import MEMES, T
 
 read = lambda p: json.loads(p.read_text('utf-8'))
 dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
@@ -269,6 +269,16 @@ def build_topics(V):
                 items.append([vi, i, span(vi, i, 12), min(8, round(score))])
         topics.append({'name': name, 'group': group, 'rx': strong, 'hand': False, 'items': items})
     topics += song_topics(V)
+    for name, rx in MEMES.items():
+        line, items = re.compile(rx), []
+        for vi, z in enumerate(Z):
+            last = -99
+            for i, x in enumerate(z):
+                if x and line.search(x) and headed(line, x, RAW[vi][i]):
+                    if TT[vi][i] - last > 12:
+                        items.append([vi, i, span(vi, i, 9), 9])
+                    last = TT[vi][i]
+        topics.append({'name': name, 'group': '놀이', 'rx': rx, 'hand': True, 'items': items})
     topics.sort(key=lambda o: ORDER.index(o['group']))
     return topics
 
