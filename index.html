@@ -100,9 +100,10 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 .top h1{margin:0;font-size:inherit}.logo{color:inherit;text-decoration:none;min-height:44px;margin:-7px 0;border-radius:10px}
 @media(min-width:760px){#home button{padding:0 12px}}
 @media(min-width:760px){.mo{display:none}}
+#rel .swap{background:none;box-shadow:inset 0 0 0 1.5px var(--link)}
 </style>
 <main>
-<div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">추천순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
+<div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
 <div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="키워드 둘러보기" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
 <footer><p id="foot"></p>
@@ -119,7 +120,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 const BASE = 'https://plave.livecap.vlast.com', $ = id => document.getElementById(id);
 const WHO = { 1: ['예준', '#0096ff'], 2: ['노아', '#7800ff'], 3: ['밤비', '#f775ff'], 4: ['은호', '#df2e2e'], 5: ['하민', '#000'] };
 let TOPICS = [], REL = {}, open = null;
-let topic = null, plain = false;
+let topic = null, plain = false, back = null;      // back: 단어 검색으로 넘어가기 전에 보던 모음
 let mode = 'word', sample = null, job = null, found = null;
 // 첫 화면 키워드. 바꾸고 싶으면 따옴표 안의 말만 고치면 된다
 const HOME = [
@@ -245,11 +246,15 @@ const STORY = /(얘기|이야기|썰|에피소드|시절|때|비하인드|후기
 const same = (t, raw, words) => { const n = norm(raw), parts = t.name.replace(/ (얘기|비하인드|난 얘기|꾼 얘기)$/, '').split(/[·,]/).map(norm); return n === norm(t.name) || parts.some(p => p === n || words.length === 1 && p === words[0]) || new RegExp(t.rx).test(n); };
 function pick(raw, words) { return TOPICS.find(t => t.hand && new RegExp(t.rx).test(norm(raw))) || (STORY.test(raw.trim()) && TOPICS.find(t => same(t, raw, words) && words.every(w => FILLER.test(w) || new RegExp(t.rx).test(norm(raw)) && norm(raw).replace(new RegExp(t.rx, 'g'), '').indexOf(w) < 0 || norm(t.name).includes(w)))) || null; }
 function related(raw, words, topic) {
-  const box = $('rel'), list = []; box.replaceChildren();
-  if (!topic) for (const t of TOPICS) if (list.length < 2 && same(t, raw, words)) { const b = el('button', '', `주제: ${t.name}`); b.onclick = () => show1(t); list.push(b); }
+  const box = $('rel'), list = [], swap = el('button', 'swap'); box.replaceChildren();
+  // 모아 둔 장면 ↔ 자막 전체 검색을 오가는 버튼
+  if (topic) { swap.textContent = '자막 전체에서 단어로 찾기'; swap.onclick = () => { back = { raw, topic }; plain = true; open = null; search(); scrollTo(0, 0); }; }
+  else if (back?.raw === raw) { swap.textContent = back.topic.song ? '← 노래 모음으로 돌아가기' : '← 모아 둔 장면으로 돌아가기'; swap.onclick = () => { plain = false; open = back.topic; search(); scrollTo(0, 0); }; }
+  if (swap.textContent) box.append(swap);
+  if (!topic) for (const t of TOPICS) if (t !== back?.topic && list.length < 2 && same(t, raw, words)) { const b = el('button', '', `주제: ${t.name}`); b.onclick = () => show1(t); list.push(b); }
   const seen = new Set(words); let n = 0;
   if (!topic) for (const w of words) for (const x of REL[w] || []) if (!seen.has(x) && n < 7) { seen.add(x); n++; const b = el('button', '', x); b.onclick = () => go(x); list.push(b); }
-  box.hidden = !list.length; if (list.length) box.append('함께 볼 만한 키워드', ...list);
+  box.hidden = !list.length && !swap.textContent; if (list.length) box.append('함께 볼 만한 키워드', ...list);
 }
 function home(on) {
   const h = $('home'); h.hidden = !on; if (!on || h.childNodes.length) return;
@@ -267,9 +272,9 @@ function search() {
   $('rel').hidden = true; home(!needle && V.length);
   if (!needle) return;
   if (!V.length) { $('count').textContent = '잠시만 기다려 주세요'; return; }
-  const y = $('year').value, o = $('sort').value; let total = 0, easy = null;
+  const y = $('year').value, o = $('sort').value; let total = 0;
   const who = $('who').value, words = terms(raw), by = who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
-  topic = open && open.name === raw ? open : plain ? null : pick(raw, words);
+  topic = open && (open.name === raw || back?.raw === raw && back.topic === open) ? open : plain ? null : pick(raw, words);
   const again = () => { if ($('q').value.trim() === raw && mode === 'word') search(); };
   if (topic && !topic.items) { $('count').textContent = '장면을 여는 중…'; loadScenes().then(again, failed); return; }
   if (!topic && missing(y).length) { loadYear(y).then(again, failed); return; }
@@ -285,15 +290,13 @@ function search() {
       if (hits.length) { hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); groups.push({ v, hits, words: mark, best: hits[0][2], top: hits.filter(h => h[2] === hits[0][2]).length }); total += hits.length; }
     } };
     run(words);
-    if (total < 3) { const soft = words.length > 1 && loosen(words); if (soft) { run(soft); if (total) easy = soft; } }
+    if (total < 3) { const soft = words.length > 1 && loosen(words); if (soft) run(soft); }
   }
   groups.sort((a, b) => b.v.date.localeCompare(a.v.date));
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
   if (o === 'old') groups.reverse(); if (o === 'many') groups.sort((a, b) => b.hits.length - a.hits.length);
   related(raw, words, topic);
   $('count').textContent = total ? `영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${raw}”을(를) 찾지 못했어요`;
-  if (easy) note(`딱 맞는 대사가 거의 없어서 “${easy.join(' ')}”(으)로 넓혀 찾았어요.`);
-  if (topic) { const b = el('button', '', '자막 전체에서 단어로 찾기'); b.onclick = () => { plain = true; open = null; search(); scrollTo(0, 0); }; note(`${topic.song ? '자막에 부른 사람이 적힌 노래를 모았어요. 2024년 12월 전에는 곡 이름이 자막에 없어서 노래한 방송만 맨 뒤에 넣었어요.' : topic.hand ? `“${topic.name}” 주제로 미리 읽고 골라 둔 장면이에요.` : `“${topic.name.replace(/ 얘기$/, '')}” 얘기를 자막에서 모았어요. 추천순에서는 길게 얘기한 장면이 먼저 나와요.`} 빠지거나 잘못 들어간 장면이 있을 수 있어요.`, b); }
   render();
 }
 // ---- 자막 받기: 첫 화면은 목록만, 주제는 그 장면의 대사만, 단어 검색은 자막 파일을 받는다 ----
@@ -511,7 +514,7 @@ $('q').oninput = () => { plain = false; clearTimeout(timer); $('clear').hidden =
 // 왼쪽 위 이름을 누르면 처음 화면으로 (다시 불러오지 않아서 트래픽이 들지 않는다)
 $('logo').onclick = e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-  e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false;
+  e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false; back = null;
   $('q').value = ''; $('year').value = ''; $('who').value = ''; $('sort').value = 'auto'; $('q').blur();
   setMode('word'); scrollTo(0, 0);
 };
