@@ -53,7 +53,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 </g><g class="b"><g transform="translate(118 64) scale(0.66)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2f9bff"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g><g class="b"><g transform="translate(300 56) scale(0.72)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#8a35ff"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g></g><g class="b"><g transform="translate(313 148) scale(0.62)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#ff7fd6"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g><g class="b"><g transform="translate(98 136) scale(0.63)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#f04a4a"/><g fill="#fff"><circle cx="-17" r="5.5"/><circle r="5.5"/><circle cx="17" r="5.5"/></g></g></g><g class="b"><g transform="translate(130 201) scale(0.6)"><path class="hm" transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2b2b3d"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g></g></svg>
 <p class="lead">플레이브 라이브에서 찾고 싶은 순간을 찾아드려요</p>
 <div class="mode" role="group" aria-label="찾는 방법"><button id="mWord" aria-pressed="true">단어로 찾기</button><button id="mStory" aria-pressed="false">이야기로 찾기</button></div>
-<form id="form"><div class="box"><input id="q" type="search" placeholder="유튜브 라이브에서 찾고싶은 키워드" aria-label="찾을 단어" autocomplete="off"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button></div><button id="run" hidden>이 이야기 찾기</button></form>
+<form id="form"><div class="box"><input id="q" type="search" placeholder="유튜브 라이브에서 찾고싶은 키워드" aria-label="찾을 단어" autocomplete="off" enterkeyhint="search"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button><button id="find" type="submit" aria-label="검색" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></div><button id="run" hidden>이 이야기 찾기</button></form>
 <div class="tags" id="tags"></div>
 </section>
 <style>
@@ -102,6 +102,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 @media(min-width:760px){.mo{display:none}}
 #rel .swap{background:none;box-shadow:inset 0 0 0 1.5px var(--link)}
 #home h3{display:flex;justify-content:space-between;align-items:center}#home h3 .wipe{min-height:36px;margin:-8px 0;padding:0 4px;background:none;box-shadow:none;color:var(--sub);font-size:14px;font-weight:500}#home div button{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#q:not(:placeholder-shown){padding-right:100px}#clear{right:51px}#find{position:absolute;right:7px;top:7px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--ac);color:#fff}#find svg{position:static;width:22px}
 </style>
 <main>
 <div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
@@ -142,7 +143,8 @@ function marked(text, words = [needle]) {
 // 검색어 다듬기: 군말은 빼고, 조사와 어미는 떼어 낸다
 const FILLER = /^(썰|얘기|이야기|한거|했던거|하는거|거|것|방송|영상|장면|말한거|관련|언제|라이브|때)$/;
 function terms(raw) {
-  const all = raw.split(/\s+/).map(norm).filter(Boolean), kept = all.filter(w => !FILLER.test(w)), use = kept.length ? kept : all;
+  if (ALIAS.some(a => a.includes(norm(raw).replace(/[!?]+$/, '')))) return [norm(raw).replace(/[!?]+$/, '')];
+  const all = raw.split(/\s+/).map(w => { const n = norm(w); return n.replace(/^[!?.,~"'“”]+|[!?.,~"'“”]+$/g, '') || n; }).filter(Boolean), kept = all.filter(w => !FILLER.test(w)), use = kept.length ? kept : all;
   return [...new Set(use.length > 1 ? use.map(w => {
     let x = w.replace(/^(갔다|다녀|먹고|사고|보고)(온|왔던|왔다|왔어).*$/, '$1').replace(/(들이|들은|들한테|한테|에게|에서|으로|이랑|했던|했다|하는)$/, '');
     if (x === w && w.length > 2) x = w.replace(/[이가은는을를에도의랑]$/, '');
@@ -150,10 +152,23 @@ function terms(raw) {
   }) : use)];
 }
 // 멤버 이름은 "그 멤버가 한 말"로도 찾는다
-const NAME = [[1, /^(남)?예준(이|님)?$/], [2, /^(한)?노아(님)?$/], [3, /^(밤비|(채)?봉구)(님)?$/], [4, /^(도)?은호(님)?$/], [5, /^(유)?하민(이|님)?$/]];
+const NAME = [[1, /^((남)?예준(이|님)?|남리더)$/], [2, /^(한)?노아(님)?$/], [3, /^((채)?밤비|(채)?봉구)(님)?$/], [4, /^(도)?은호(님)?$/], [5, /^((유)?하민(이|님)?|깜고)$/]];
+const CALLED = { 1: ['예준', '남리더'], 2: ['노아'], 3: ['밤비', '봉구'], 4: ['은호'], 5: ['하민', '깜고'] };   // 대사에서 그 멤버를 부르는 말
 const member = w => { const x = w.length > 2 ? w.replace(/(이가|이는|이의|이랑|이도|가|는|의|랑|도|를|한테)$/, '') : w; return NAME.find(([, r]) => r.test(x) || r.test(w))?.[0]; };
 // 같은 뜻으로 쓰는 말
-const ALIAS = [['커버걱', '커버각'], ['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
+const ALIAS = [
+  // 플레이브 곡: 자막에는 영어로도, 들리는 대로도 적혀 있다
+  ['웨포럽', '웨폴럽', '웨이포럽', '웨이포러브', 'way4luv', 'way4love', 'wayforlove'],
+  ['펌펍볼', '펌펍더볼륨', '펌프업더볼륨', 'pumpupthevolume'],
+  ['와치미우', 'watchmewoo'], ['크로마드리프트', '크드', 'chromadrift'], ['픽셀월드', 'pixelworld'], ['아일랜드', 'island'],
+  ['대쉬', '대시', 'dash'], ['쀼', 'bbuu'], ['본새비지', '본세비지', 'bornsavage'], ['칼리고', 'caligo'], ['숨바꼭질', 'hideandseek'],
+  ['여섯번째여름', '6번째여름'], ['버추얼아이돌', '버츄얼아이돌'], ['메리플리스마스', '플리스마스', 'merrypllistmas'],
+  ['디어플리', 'dear플리', 'dearplli', 'dear.plli', 'dear.플리'], ['달의심장', 'lunarhearts', 'lunahearts', '루나하츠'], ['12시32분', '12:32'], ['아저스트러브야', 'ijustloveya'],
+  ['아스테룸', '아스테롬', 'asterum'], ['왜요왜요왜'], ['꽃송이들의퍼레이드'], ['그런것같아'], ['기다릴게'],
+  ['커버걱', '커버각'], ['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
+// 이 말로 찾으면 바로 여는 모음
+const SAY = { 방일: '일본 다녀온 얘기', 일본방문: '일본 다녀온 얘기', 말다툼: '다툼·화해', 첫만남: '첫인상·첫 만남', 처음만났을때: '첫인상·첫 만남', 처음만난날: '첫인상·첫 만남', 처음봤을때: '첫인상·첫 만남' };
+const SOLID = new Set(ALIAS.flat());      // 사전에 있는 말은 끝이 한 글자로 떨어져 있어도 믿는다
 const alts = w => [w, ...(ALIAS.find(a => a.includes(w)) || []).filter(x => x !== w && x !== '아아')];
 // 똑같은 말이 없을 때만 쓰는 느슨한 검색어: 말끝을 떼고 군말을 뺀다
 const LOOSE = /^(싶어|싶다|싶은|있어|있는|없어|없는|하는|한|했던|했어|법|방법|진짜|제일|가장|너무|처음|첫|못|안|좀|같이|그때|나|내|제|제가|내가|우리|뭐|어떤|무슨|왜|것|거|중에|때문에|이유)$/;
@@ -161,7 +176,7 @@ const stem = w => { const x = w.replace(/(고싶.*|했었.*|했던|했다|했어
 function loosen(words) { const k = words.filter(w => member(w) || !LOOSE.test(w)), u = [...new Set((k.length ? k : words).map(w => member(w) ? w : stem(w)))]; return u.join() === words.join() ? null : u; }
 
 const LET = /[\p{L}\p{N}]/u, rxs = new Map();
-const spaced = w => { if (!rxs.has(w)) rxs.set(w, new RegExp('(?<![\\p{L}\\p{N}])' + [...w].map(c => c.replace(/[^\p{L}\p{N}]/u, '\\$&')).join('\\s*'), 'u')); return rxs.get(w); };
+const spaced = w => { if (!rxs.has(w)) rxs.set(w, new RegExp('(?<![\\p{L}\\p{N}])' + [...w].map(c => c.replace(/[\\^$.*+?()[\]{}|\/]/, '\\$&')).join('\\s*'), 'u')); return rxs.get(w); };
 // 4: 낱말 첫머리부터 그대로, 3.5: 띄어쓰기만 다름, 2.5: 다른 낱말 속에 들어 있음, 0: 우연히 이어진 글자
 function grade(raw, w, alone) {
   let best = 0;
@@ -171,7 +186,7 @@ function grade(raw, w, alone) {
     else if (head) return 4; else best = 2.5;
   }
   if (best || w.length < 2) return best;
-  const m = raw.match(spaced(w)); return m && m[0].split(/\s+/).at(-1).length > 1 ? 3.5 : 0;
+  const m = raw.match(spaced(w)); return m && (SOLID.has(w) || m[0].split(/\s+/).at(-1).length > 1) ? 3.5 : 0;
 }
 function find(v, words) {
   const s = v.n ??= norm(v.x); v.lines ??= v.x.split('\n');
@@ -183,7 +198,7 @@ function find(v, words) {
     // 가까이 모여 나온 곳: 같은 대사 3, 20초 안 1
     const near = (list, ev, get) => { const last = list.map(() => -1), g = list.map(() => 0); ev.sort((a, b) => a[0] - b[0]); for (const [i, k, q] of ev) { last[k] = i; g[k] = q; const a = Math.min(...last); if (a >= 0 && v.t[i] - v.t[a] <= 20) get(a, i, Math.min(...g) < 3); } };
     const tiny = w => !/^(첫|못|안|한)$/.test(w);
-    words.forEach((w, k) => { const n = who[k] ? [WHO[who[k]][0]] : alts(w); for (const x of n) at(x, k, ev, tiny(x)); });
+    words.forEach((w, k) => { const n = who[k] ? CALLED[who[k]] : alts(w); for (const x of n) at(x, k, ev, tiny(x)); });
     near(words, ev, (a, i, weak) => hits.push([a, i, a === i ? weak ? 2 : 3 : 1]));
     at(needle, 0, full, false); for (const [i, , g] of full) hits.push([i, i, Math.max(g, 3.5)]);
     // 그 멤버가 직접 한 말
@@ -240,7 +255,7 @@ function show1(t) { setMode('word'); open = t; plain = false; sure = true; $('q'
 // "연습생 때 얘기"처럼 이야기를 찾는 말이면 주제로, 낱말만 있으면 자막 검색으로 보낸다
 const STORY = /(얘기|이야기|썰|에피소드|시절|때|비하인드|후기)$/;
 const same = (t, raw, words) => { const n = norm(raw), parts = t.name.replace(/ (얘기|비하인드|난 얘기|꾼 얘기)$/, '').split(/[·,]/).map(norm); return n === norm(t.name) || parts.some(p => p === n || words.length === 1 && p === words[0]) || new RegExp(t.rx).test(n); };
-function pick(raw, words) { return TOPICS.find(t => t.hand && new RegExp(t.rx).test(norm(raw))) || (STORY.test(raw.trim()) && TOPICS.find(t => same(t, raw, words) && words.every(w => FILLER.test(w) || new RegExp(t.rx).test(norm(raw)) && norm(raw).replace(new RegExp(t.rx, 'g'), '').indexOf(w) < 0 || norm(t.name).includes(w)))) || null; }
+function pick(raw, words) { const say = SAY[norm(raw).replace(/(썰|얘기|이야기)$/, '')]; if (say) return TOPICS.find(t => t.name === say) || null; return TOPICS.find(t => t.hand && new RegExp(t.rx).test(norm(raw))) || (STORY.test(raw.trim()) && TOPICS.find(t => same(t, raw, words) && words.every(w => FILLER.test(w) || new RegExp(t.rx).test(norm(raw)) && norm(raw).replace(new RegExp(t.rx, 'g'), '').indexOf(w) < 0 || norm(t.name).includes(w)))) || null; }
 // 하나도 없을 때: 한 글자의 소리 하나만 다른 말을 자막에서 찾아 권한다 (말실수·받아쓰기 차이)
 function similar(raw, y) {
   const w = norm(raw); if (!/^[가-힣]{2,8}$/.test(w)) return [];
@@ -282,7 +297,7 @@ function render() { $('out').append(...groups.slice(shown, shown + 20).map(card)
 function search() {
   if (mode === 'story') { $('rel').hidden = true; home(false); return showStory(); }
   $('note').hidden = true;
-  const raw = $('q').value.trim(); needle = norm(raw); $('clear').hidden = !raw;
+  const raw = $('q').value.trim(); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
   $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = !needle;
   $('rel').hidden = true; home(!needle && V.length);
   if (!needle) return;
@@ -300,7 +315,7 @@ function search() {
     for (const [v, hits] of m) { hits.sort((a, b) => b[4] - a[4] || a[0] - b[0]); groups.push({ v, hits, words: [new RegExp(topic.rx, 'g')], best: hits[0][4], top: 0 }); total += hits.length; }
     groups.sort((a, b) => V.indexOf(a.v) - V.indexOf(b.v));
   } else {
-    const run = words => { groups = []; total = 0; const mark = [...new Set(words.flatMap(w => member(w) ? [WHO[member(w)][0]] : alts(w)))]; for (const v of V) if (v.date.startsWith(y)) {
+    const run = words => { groups = []; total = 0; const mark = [...new Set(words.length > 1 ? words.flatMap(w => member(w) ? CALLED[member(w)] : alts(w)) : words.flatMap(alts))]; for (const v of V) if (v.date.startsWith(y)) {
       const hits = find(v, words).filter(h => by(v, h[0], h[1]));
       if (hits.length) { hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); groups.push({ v, hits, words: mark, best: hits[0][2], top: hits.filter(h => h[2] === hits[0][2]).length }); total += hits.length; }
     } };
@@ -522,14 +537,15 @@ function showStory() {
   note(`“${found.q}” 후보 대화 ${found.read}곳을 읽고 골랐어요.`, left > 0 && sample ? b : null);
 }
 $('mWord').onclick = () => setMode('word'); $('mStory').onclick = () => setMode('story');
-$('form').onsubmit = e => { e.preventDefault(); if (mode === 'story') { if (!$('run').disabled) story(); } else { clearTimeout(timer); sure = true; search(); } };
+$('form').onsubmit = e => { e.preventDefault(); if (mode === 'story') { if (!$('run').disabled) story(); } else { clearTimeout(timer); sure = true; search(); if ($('q').value.trim()) $('q').blur(); } };
 $('mWord').parentNode.hidden = true;   // 이야기로 찾기는 claude.ai 안에서만 동작
 $('q').placeholder = hint();
 tags();
 (async () => { try { sample = await window.claude?.use?.('sample') || null; } catch {} if (mode === 'story' && !found && !job) showStory(); })();
-$('q').oninput = () => { plain = false; sure = false; clearTimeout(saveTimer); clearTimeout(timer); $('clear').hidden = !$('q').value; if (mode === 'word') timer = setTimeout(search, !$('q').value.trim() || !missing($('year').value).length ? 200 : 900); };
+// 치는 동안에는 찾지 않고, 엔터나 돋보기를 눌렀을 때만 찾는다. 다 지우면 처음 화면으로
+$('q').oninput = () => { plain = false; sure = false; clearTimeout(saveTimer); clearTimeout(timer); const t = $('q').value.trim(); $('clear').hidden = $('find').hidden = !$('q').value; if (!t && mode === 'word') search(); };
 // 왼쪽 위 이름을 누르면 처음 화면으로 (다시 불러오지 않아서 트래픽이 들지 않는다)
-$('out').addEventListener('click', () => { const w = $('q').value; if (w.trim() && mode === 'word') { clearTimeout(saveTimer); remember(w); } }, true);
+$('out').addEventListener('click', () => { const w = $('q').value; if (w.trim() && norm(w.trim()) === needle && mode === 'word') { clearTimeout(saveTimer); remember(w); } }, true);
 $('logo').onclick = e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false; back = null;
