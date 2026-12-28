@@ -300,6 +300,31 @@ def load_files():
     return [(f'live-{len(groups) - i:03}.json', g) for i, g in enumerate(groups)], True
 
 
+def episodes(V):
+    """AI가 읽고 정리한 에피소드(tools/episodes/*.json)를 자막 줄에 이어 붙인다. 대사가 자막에 없으면 버린다"""
+    plain, out = lambda s: re.sub(r'[^가-힣a-z0-9]', '', s.lower()), {}
+    by_yt = {v['yt']: v for v in V}
+    for f in sorted((TOOLS / 'episodes').glob('*.json')):
+        try:
+            d = read(f)
+            v = by_yt.get(d['videoId'])
+            if not v:
+                continue
+            tt, ll, rows = times(v), [plain(l) for l in v['x'].split('\n')], []
+            for e in d['episodes']:
+                q = plain(e['quote'])
+                near = [i for i in range(len(tt)) if abs(tt[i] - e['cue']) <= 20 and ll[i] and q in ''.join(ll[i:i + 3])]
+                if not q or not near:
+                    print(f"에피소드 건너뜀 {f.name} {e['start']}: 대사가 자막에 없음")
+                    continue
+                i = min(near, key=lambda i: abs(tt[i] - e['cue']))
+                rows.append([e['start'], e['end'], i, e['summary'], '|'.join(e['keywords'] + e.get('queries', [])), e.get('main', []), e.get('related', [])])
+            out[v['id']] = rows
+        except Exception as x:
+            print(f'에피소드 파일 오류 {f.name}: {x!r}')
+    return out
+
+
 def publish(files, state, model=None):
     files = [(n, vs) for n, vs in files if vs]
     V = [v for _, vs in files for v in vs]
@@ -317,11 +342,12 @@ def publish(files, state, model=None):
     out = {n: lines(vs) for n, vs in files}
     out['scenes.json'] = dump({'items': {t['name']: t['items'] for t in topics}, 'text': text, 'keys': keys})
     out['related.json'] = (DATA / 'related.json').read_text('utf-8')
+    out['episodes.json'] = dump(episodes(V))
     mark = lambda n: hashlib.sha1(out[n].encode()).hexdigest()[:10]
     out['manifest.json'] = json.dumps({
         'rows': sum(len(v['d']) for v in V),
         'files': [[n, mark(n), len(vs)] for n, vs in files],
-        'scenes': mark('scenes.json'), 'related': mark('related.json'),
+        'scenes': mark('scenes.json'), 'related': mark('related.json'), 'episodes': mark('episodes.json'),
         'topics': [{'name': t['name'], 'group': t['group'], 'rx': t['rx'], 'hand': t['hand'], **({'song': True} if t.get('song') else {}), 'n': len(t['items'])} for t in topics],
         'videos': [[v['id'], v['title'], v['date'], v['yt']] for v in V]}, ensure_ascii=False, separators=(',', ':'))
     out['state.json'] = json.dumps(state, indent=0)
