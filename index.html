@@ -101,12 +101,12 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 @media(min-width:760px){#home button{padding:0 12px}}
 @media(min-width:760px){.mo{display:none}}
 #rel .swap{background:none;box-shadow:inset 0 0 0 1.5px var(--link)}
-#home h3{display:flex;justify-content:space-between;align-items:center}#home h3 .wipe{min-height:36px;margin:-8px 0;padding:0 4px;background:none;box-shadow:none;color:var(--sub);font-size:14px;font-weight:500}#home div button{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#home h3{display:flex;justify-content:space-between;align-items:center}#home h3 .wipe{min-height:36px;margin:-8px 0;padding:0 4px;background:none;box-shadow:none;color:var(--sub);font-size:14px;font-weight:500}#home div button{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#home .mine{display:flex;max-width:100%;border-radius:14px;background:var(--card);box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}#home .mine button{background:none;box-shadow:none;padding-right:2px;min-width:0}#home .mine .del{flex:none;width:38px;padding:0 4px 0 0;color:var(--sub);font-size:19px;font-weight:400}#home .mine button:hover{color:var(--link)}
 #q:not(:placeholder-shown){padding-right:100px}#clear{right:51px}#find{position:absolute;right:7px;top:7px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--ac);color:#fff}#find svg{position:static;width:22px}
 </style>
 <main>
 <div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
-<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="최근 검색어" hidden></section><button id="more" hidden>영상 더 보기</button>
+<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="추천 키워드와 최근 검색어" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
 <footer><p id="foot"></p>
 <details><summary>검색 방법</summary><ul>
@@ -310,12 +310,29 @@ function found1(raw) {            // 결과가 나온 말만 남긴다. 치는 �
   saveTimer = setTimeout(() => { if ($('q').value.trim() === raw) remember(raw); }, 2000);
 }
 function ask(w) { $('q').value = w; plain = false; open = null; sure = true; search(); scrollTo(0, 0); }
+// 추천어: tools/tips.txt에서 6개씩. 한 바퀴 다 보여주기 전에는 같은 말이 다시 나오지 않고, 한 멤버는 두 개까지만
+let deck = [];
+function deal() {
+  const all = M.tips || [], who = w => (w.match(/예준|노아|밤비|봉구|은호|하민/) || [''])[0].replace('봉구', '밤비'), out = [], n = {}, rest = [];
+  if (deck.length < 24) { const s = new Set(deck), more = all.filter(w => !s.has(w)); for (let i = more.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [more[i], more[j]] = [more[j], more[i]]; } deck.push(...more); }
+  const had = new Set(recent().map(norm));      // 최근 검색어에 있는 말은 빼고 추천한다
+  for (const w of deck) { const k = who(w); if (out.length < 6 && (n[k] || 0) < 2 && !had.has(norm(w))) { out.push(w); n[k] = (n[k] || 0) + 1; } else rest.push(w); }
+  deck = rest; return out;
+}
 function home(on) {
-  const h = $('home'), mine = on ? recent() : []; h.hidden = !mine.length; h.replaceChildren(); if (!mine.length) return;
-  const t = el('h3', '', '최근 검색어'), d = el('div'), x = el('button', 'wipe', '전체 삭제');
-  x.onclick = () => { setRecent([]); home(true); }; t.append(x);
-  for (const w of mine) { const b = el('button', '', w); b.onclick = () => ask(w); d.append(b); }
-  h.append(t, d);
+  const h = $('home'), mine = on ? recent() : [], tips = on ? deal() : []; h.hidden = !mine.length && !tips.length; h.replaceChildren();
+  const gone = (...e) => { e.forEach(x => x.remove()); h.hidden = !h.childNodes.length; };
+  const row = (title, words, label, act, one) => {
+    const t = el('h3', '', title), d = el('div'), x = el('button', 'wipe', label);
+    const fill = l => d.replaceChildren(...l.map(w => {
+      const b = el('button', '', w); b.type = 'button'; b.onclick = () => ask(w); if (!one) return b;
+      const c = el('span', 'mine'), k = el('button', 'del', '×'); k.type = 'button'; k.setAttribute('aria-label', w + ' 지우기');
+      k.onclick = () => { setRecent(recent().filter(r => r !== w)); c.remove(); if (!d.childNodes.length) gone(t, d); }; c.append(b, k); return c;
+    }));
+    x.type = 'button'; x.onclick = () => one ? (setRecent([]), gone(t, d)) : act(fill); t.append(x); fill(words); h.append(t, d);
+  };
+  if (mine.length) row('최근 검색어', mine, '전체 삭제', null, true);
+  if (tips.length) row('추천 키워드', tips, '다른 키워드', fill => fill(deal()));
 }
 function render() { $('out').append(...groups.slice(shown, shown + 20).map(card)); shown += 20; $('more').hidden = shown >= groups.length; }
 function search() {

@@ -344,7 +344,10 @@ def publish(files, state, model=None):
     out['related.json'] = (DATA / 'related.json').read_text('utf-8')
     out['episodes.json'] = dump(episodes(V))
     mark = lambda n: hashlib.sha1(out[n].encode()).hexdigest()[:10]
+    tips = TOOLS / 'tips.txt'            # 첫 화면 추천어. 한 줄에 하나씩
+    tips = [w.strip() for w in tips.read_text('utf-8-sig').splitlines() if w.strip()] if tips.exists() else []
     out['manifest.json'] = json.dumps({
+        'tips': tips,
         'rows': sum(len(v['d']) for v in V),
         'files': [[n, mark(n), len(vs)] for n, vs in files],
         'scenes': mark('scenes.json'), 'related': mark('related.json'), 'episodes': mark('episodes.json'),
