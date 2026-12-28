@@ -104,11 +104,10 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 </main>
 <footer><p id="foot"></p>
 <details><summary>검색 방법</summary><ul>
-<li>단어를 여러 개 넣으면 20초 안에 같이 나온 장면을 찾아요. 순서는 상관없고, “썰”이나 “얘기”는 빼고 찾아요.</li>
-<li>멤버를 고르면 누가 말했는지 확인되는 대사만 나와요.</li>
-<li>띄어쓰기나 대소문자는 신경 쓰지 않아도 돼요.</li>
-<li>시간을 누르면 그 장면 2초 전부터 유튜브로 볼 수 있어요.</li>
-<li>안 나오면 단어를 더 짧게 줄이거나 들리는 대로 적어 보세요. 자막에는 조금 다르게 적혀 있을 수도 있어요.</li>
+<li>단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.</li>
+<li>검색 결과에서 멤버를 선택하면 누가 말했는지 확인되는 대사만 나옵니다.</li>
+<li>띄어쓰기나 대소문자는 구분하지 않습니다.</li>
+<li>시간을 누르면 그 장면 2초 전부터 재생됩니다.</li>
 </ul></details>
 <p class="end">팬이 만든 비공식 페이지입니다.<br>자막 출처: <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>제보·의견: <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p></footer>
 </div>
@@ -310,7 +309,7 @@ async function load() {
   V = M.videos.map(([id, title, date, yt]) => ({ id, title, date, yt, t: [] })); TOPICS = M.topics;
   let from = 0; FILES = M.files.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; });
   $('info').textContent = `${innerWidth > 480 ? '한국어 자막 · ' : ''}영상 ${V.length}개`;
-  $('foot').textContent = 'PLAVE LiveCap 한국어 자막에서 검색해요. AI 처리 및 화자 추정에 오류가 있을 수 있어요.';
+  $('foot').textContent = 'PLAVE LiveCap에서 제공한 한국어 자막에서 검색합니다. AI 처리 및 화자 추정에 오류가 있을 수 있습니다.';
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '년', k));
   search(); tidy();
 }
