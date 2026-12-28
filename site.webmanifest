@@ -1,0 +1,21 @@
+{
+ "name": "PLAVE Live Finder",
+ "short_name": "Live Finder",
+ "lang": "ko",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#f5f6fd",
+ "theme_color": "#e2d9ff",
+ "icons": [
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

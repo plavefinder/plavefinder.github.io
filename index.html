@@ -2,6 +2,13 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PLAVE Live Finder</title>
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#e2d9ff">
+<link rel="canonical" href="https://plavefinder.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PLAVE Live Finder"><meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="그거 언제 얘기했더라? | PLAVE Live Finder"><meta property="og:description" content="단어나 주제를 검색하면 플레이브 라이브 어느 방송 몇 분에 나온 얘기인지 찾아줘요. 비공식 팬 페이지."><meta property="og:url" content="https://plavefinder.github.io/">
+<meta property="og:image" content="https://plavefinder.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="행성 모양 돋보기와 다섯 색 말풍선, 그거 언제 얘기했더라?">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="플레이브 라이브 자막에서 그 얘기를 언제 했는지 찾아보는 비공식 팬 검색 페이지">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -33,13 +40,20 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 #run{width:100%;min-height:50px;margin-top:10px;border-radius:14px;background:var(--ac);color:#fff;font-weight:700}#run:disabled{opacity:.6;cursor:default}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
 .tags button{min-height:36px;padding:0 13px;border-radius:12px;background:light-dark(#ffffffb8,#ffffff1c);color:var(--link);font-size:14px;font-weight:700}
+.hero svg{top:0;width:148px;right:12px}.lead{display:none}.logo{display:flex;align-items:center;gap:6px}.logo img{margin-right:3px}
+@media(min-width:760px){.hero{padding:52px 34px 28px}.hero h2{font-size:38px;margin:0 340px 8px 0}.lead{display:block;margin:0 340px 46px 0;font-size:17px;color:light-dark(#4b4e6d,#c9cbe8)}.hero svg{width:300px;right:26px;top:4px}}
 </style>
-<header class="top"><h1 class="logo">✦ PLAVE <b>Live Finder</b></h1><span id="info">자막을 여는 중…</span></header>
+<header class="top"><h1 class="logo"><img src="icon.svg" alt="" width="30" height="30">PLAVE <b>Live Finder</b></h1><span id="info">자막을 여는 중…</span></header>
 <section class="hero" aria-label="자막 검색">
 <h2>그거 언제 얘기했더라?</h2>
-<svg viewBox="0 0 128 72" aria-hidden="true"><circle cx="62" cy="37" r="27" fill="#8f7fe6"/><path d="M43 18a27 27 0 0 0 19 46A34 34 0 0 1 43 18" fill="#7b6ad8"/><ellipse cx="62" cy="37" rx="61" ry="17" fill="none" stroke="#fff" stroke-width="3" transform="rotate(-20 62 37)"/><path d="M41 22a27 27 0 0 1 47 7L38 49a27 27 0 0 1 3-27" fill="#9b8cec"/><path d="M21 5q2 11 12 13-10 2-12 13-2-11-12-13 10-2 12-13" fill="#ffbd4a"/><circle cx="106" cy="53" r="5" fill="#f77fb3"/></svg>
+<svg viewBox="0 0 420 275" aria-hidden="true"><g transform="translate(200 128) scale(1.12)"><defs><radialGradient id="h" cx=".34" cy=".28" r=".85"><stop offset="0" stop-color="#c3b6ff"/><stop offset=".55" stop-color="#8d7ae8"/><stop offset="1" stop-color="#5a46c4"/></radialGradient></defs>
+<path d="M47 47L84 84" stroke="#3c2f9c" stroke-width="22" stroke-linecap="round"/><path d="M52 52L84 84" stroke="#fff" stroke-opacity=".22" stroke-width="6" stroke-linecap="round"/>
+<g transform="rotate(-20)"><path d="M-98 0A98 27 0 0 1 98 0" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>
+<circle r="60" fill="url(#h)"/><path d="M-38-20A43 43 0 0 1-12-41" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="8" stroke-linecap="round"/><path d="M-14-26L26-2-14 22Z" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+<g transform="rotate(-20)"><path d="M-98 0A98 27 0 0 0 98 0" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g></g><g transform="translate(62 62) scale(0.72)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2f9bff"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(334 56) scale(0.8)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#ff7fd6"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g><g transform="translate(72 190) scale(0.6)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#f04a4a"/><g fill="#fff"><circle cx="-17" r="5.5"/><circle r="5.5"/><circle cx="17" r="5.5"/></g></g><g transform="translate(368 140) scale(0.58)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#8a35ff"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(34 122) scale(0.5)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2b2b3d"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g><path transform="translate(262 22) scale(1.3)" d="M0-14Q2-2 14 0 2 2 0 14-2 2-14 0-2-2 0-14" fill="#ffbd4a"/><path transform="translate(98 20) scale(0.55)" d="M0-14Q2-2 14 0 2 2 0 14-2 2-14 0-2-2 0-14" fill="#ffbd4a"/><path transform="translate(392 214) scale(0.8)" d="M0-14Q2-2 14 0 2 2 0 14-2 2-14 0-2-2 0-14" fill="#ffbd4a"/><path transform="translate(330 226) scale(0.5)" d="M0-14Q2-2 14 0 2 2 0 14-2 2-14 0-2-2 0-14" fill="#f77fb3"/></svg>
+<p class="lead">플레이브 라이브에서 그 말이 나온 순간을 찾아드려요</p>
 <div class="mode" role="group" aria-label="찾는 방법"><button id="mWord" aria-pressed="true">단어로 찾기</button><button id="mStory" aria-pressed="false">이야기로 찾기</button></div>
-<form id="form"><div class="box"><input id="q" type="search" placeholder="기억나는 단어나 말" aria-label="찾을 단어" autocomplete="off"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button></div><button id="run" hidden>이 이야기 찾기</button></form>
+<form id="form"><div class="box"><input id="q" type="search" placeholder="찾고싶은 단어나 말" aria-label="찾을 단어" autocomplete="off"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button></div><button id="run" hidden>이 이야기 찾기</button></form>
 <div class="tags" id="tags"></div>
 </section>
 <style>
@@ -76,7 +90,7 @@ mark{background:var(--hl);color:inherit;border-radius:4px}
 .lines a{color:inherit}
 footer{font-size:14px;color:var(--sub);padding:0 2px}footer p{margin:0 0 8px}
 summary{cursor:pointer;color:var(--link);min-height:44px;padding-top:10px}details ul{margin:0;padding-left:20px}
-@media(max-width:480px){.card{padding:18px 14px}.hit{grid-template-columns:80px minmax(0,1fr);gap:11px}.play{font-size:14px}.date{display:none}.ttl p::before{content:attr(data-d);margin-right:auto;color:var(--sub)}.hero{padding:24px 18px 20px}.hero svg{width:104px;right:12px}.hero h2{margin-right:96px}}
+@media(max-width:480px){.card{padding:18px 14px}.hit{grid-template-columns:80px minmax(0,1fr);gap:11px}.play{font-size:14px}.date{display:none}.ttl p::before{content:attr(data-d);margin-right:auto;color:var(--sub)}.hero{padding:24px 18px 20px}.hero svg{width:122px;right:6px;top:0}.hero h2{margin-right:96px}}
 .card{padding:18px 22px;margin-bottom:12px;border-radius:20px}.head{align-items:center;padding-bottom:12px;margin-bottom:12px}.head h3{margin:0;font-size:17px}
 .head .ttl p{align-items:center}.ttl p span{margin-right:auto}.hit{padding:10px 0 2px}.play{min-height:40px}.quote dd{line-height:1.6}
 .hit .say{margin:0;min-height:36px;padding:0;color:var(--link)}.hit+.say{margin-top:4px}
@@ -264,7 +278,7 @@ function setMode(m) {
   if (m !== mode) { job?.abort(); job = null; found = null; }
   mode = m; const st = m === 'story';
   $('mWord').setAttribute('aria-pressed', String(!st)); $('mStory').setAttribute('aria-pressed', String(st));
-  $('run').hidden = !st; $('run').disabled = false; $('q').placeholder = st ? '예: 일본 갔다온 썰' : '기억나는 단어나 말';
+  $('run').hidden = !st; $('run').disabled = false; $('q').placeholder = st ? '예: 일본 갔다온 썰' : '찾고싶은 단어나 말';
   tags(); search();
 }
 function tags() {
