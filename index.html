@@ -361,7 +361,7 @@ function search() {
       if (hits.length) { hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); groups.push({ v, hits, words: mark, best: hits[0][2], top: hits.filter(h => h[2] === hits[0][2]).length }); total += hits.length; }
     } };
     run(words);
-    if (total < 3) { const soft = words.length > 1 && loosen(words); if (soft) run(soft); }
+    if (total < 3) { const soft = words.length > 1 && loosen(words); const was = [groups, total]; if (soft) { run(soft); if (total <= was[1]) [groups, total] = was; } }
   }
   groups.sort((a, b) => b.v.date.localeCompare(a.v.date));
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
