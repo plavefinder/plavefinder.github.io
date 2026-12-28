@@ -154,9 +154,68 @@ NARRATIVE = re.compile(r'(었는데|았는데|했는데|더라|었거든|았거�
 ORDER = ['멤버 이야기', '플리와 함께', '활동 비하인드', '일상', '음식', '여행·나들이', '놀이']
 
 
+MEMBERS = {'예준': r'yejun|예준', '노아': r'noah|noha|노아', '밤비': r'bamb[iy]|밤비|봉구', '은호': r'eunho|은호', '하민': r'hamin|하민'}
+CREDIT = re.compile(r'cover|커버|\bwith\b|ver\b', re.I)
+SUNG = r'(가|이|의|님)?(직접)?(부른|불렀|불러|커버|노래(?!방|자랑)|보컬곡)'
+
+
+def song_topics(V):
+    """자막에 '(EUNHO COVER)'처럼 부른 사람이 적힌 노래를 멤버별로 모은다"""
+    found = {m: [] for m in MEMBERS}
+    every = []
+    for vi, v in enumerate(V):
+        lines, seen = v['x'].split('\n'), set()
+        for i, line in enumerate(lines):
+            if '♪' not in line or line.count('♪') == len(line.strip()):
+                continue
+            # 가수 이름 자리에 멤버 혼자 있거나, 부른 사람 표시가 있는 줄만
+            solo = re.match(r'\s*♪\s*(yejun|noah|bamby|eunho|hamin|예준|노아|밤비|은호|하민)\s*-', line, re.I)
+            tail = solo[1] if solo else line if CREDIT.search(line) else ''
+            who = [m for m, rx in MEMBERS.items() if re.search(rx, tail, re.I)]
+            group = bool(re.search(r'plave cover', line, re.I))
+            if not who and not group:
+                continue
+            title = re.sub(r'\s*\(?\s*(\(|♪\s*)?((cover|with)[. ]*)?((yejun|noah|noha|bamb[iy]|eunho|hamin|plave|예준|노아|밤비|은호|하민)[ ,&]*)+(cover|커버|ver\.?)?\s*\)?\s*l?\s*♪?.*$', '', line.strip().lstrip('♪ '), flags=re.I) if not solo else line.strip().strip('♪ ')
+            title = title.strip(' ♪(') or line.strip('♪ ')
+            key = re.sub(r'\W', '', title.lower())
+            if key in seen:
+                continue
+            seen.add(key)
+            label = title + (' · ' + ', '.join(who) if len(who) > 1 else '')
+            for m in who:
+                found[m].append([vi, i, i, 9, label])
+            every.append([vi, i, i, 9, title + ' · ' + (', '.join(who) or '플레이브')])
+        # 곡 이름이 자막에 없던 때의 노래 방송
+        if v['date'] < '2024-12' and re.search(r'커버|노래방|노래자랑|명창|생일 기념 콘서트|노래까지', v['title']):
+            who = [m for m, rx in MEMBERS.items() if re.search(rx, v['title'], re.I)]
+            row = [vi, 0, 0, 1, '노래한 방송 (곡 이름은 자막에 없음)']
+            for m in who:
+                found[m].append(row)
+            every.append(row)
+    names = {'예준': '(남)?예준', '노아': '(한)?노아', '밤비': '(밤비|(채)?봉구)', '은호': '(도)?은호', '하민': '(유)?하민'}
+    out = [{'name': f"{m}{'가' if m in ('노아', '밤비', '은호') else '이가'} 부른 노래", 'group': '놀이', 'rx': f'^{names[m]}(이)?{SUNG}', 'hand': True, 'song': True, 'items': rows} for m, rows in found.items()]
+    out.append({'name': '멤버들이 부른 커버곡', 'group': '놀이', 'rx': '^(플레이브|멤버들?|플브)?(가|이|의)?(부른)?(커버곡|커버(노래|모음)?|노래커버)(모음|썰)?$|^(플레이브|멤버들?)(가|이)부른노래', 'hand': True, 'song': True, 'items': every})
+    return out
+
+
+def headed(rx, packed, raw):
+    """낱말 첫머리에서 시작하는 것만 센다. '전화해서'가 '화해'로 잡히지 않게"""
+    heads = None
+    for m in rx.finditer(packed):
+        if heads is None:
+            heads, n = {0}, 0
+            for w in re.split(r'\s+', raw.strip()):
+                heads |= {n + k.start() for k in re.finditer(r'(?<![^\W_])[^\W_]', w)}
+                n += len(w)
+        if m.start() in heads:
+            return True
+    return False
+
+
 def build_topics(V):
     TT = [times(v) for v in V]
-    Z = [[re.sub(r'\s+', '', l).lower() if '♪' not in l else '' for l in v['x'].split('\n')] for v in V]
+    RAW = [v['x'].split('\n') for v in V]
+    Z = [[re.sub(r'\s+', '', l).lower() if '♪' not in l else '' for l in raw] for raw in RAW]
     day = {}
     for i, v in enumerate(V):
         day.setdefault(re.search(r'\d{6}', v['id'])[0], i)
@@ -187,7 +246,7 @@ def build_topics(V):
         for vi, z in enumerate(Z):
             t, clusters = TT[vi], []
             for i, x in enumerate(z):
-                if x and rs.search(x):
+                if x and rs.search(x) and headed(rs, x, RAW[vi][i]):
                     if clusters and t[i] - t[clusters[-1][-1]] <= 45:
                         clusters[-1].append(i)
                     else:
@@ -207,8 +266,9 @@ def build_topics(V):
         keep = max(sum(s[0] >= 3 for s in found), min(25, sum(s[0] >= 2 for s in found)))
         for score, vi, i in found[:min(keep, 150)]:
             if not any(q[0] == vi and abs(TT[vi][q[1]] - TT[vi][i]) < 90 for q in items):
-                items.append([vi, i, span(vi, i, 12), min(9, round(score))])
+                items.append([vi, i, span(vi, i, 12), min(8, round(score))])
         topics.append({'name': name, 'group': group, 'rx': strong, 'hand': False, 'items': items})
+    topics += song_topics(V)
     topics.sort(key=lambda o: ORDER.index(o['group']))
     return topics
 
@@ -252,7 +312,7 @@ def publish(files, state, model=None):
         'rows': sum(len(v['d']) for v in V),
         'files': [[n, mark(n), len(vs)] for n, vs in files],
         'scenes': mark('scenes.json'), 'related': mark('related.json'),
-        'topics': [{'name': t['name'], 'group': t['group'], 'rx': t['rx'], 'hand': t['hand'], 'n': len(t['items'])} for t in topics],
+        'topics': [{'name': t['name'], 'group': t['group'], 'rx': t['rx'], 'hand': t['hand'], **({'song': True} if t.get('song') else {}), 'n': len(t['items'])} for t in topics],
         'videos': [[v['id'], v['title'], v['date'], v['yt']] for v in V]}, ensure_ascii=False, separators=(',', ':'))
     out['state.json'] = json.dumps(state, indent=0)
     for n, body in out.items():
@@ -298,8 +358,7 @@ def main():
     gone = [s for s in where if s not in live and not any(o == s for o, _ in refresh) and not any(by_yt.get(i['yt_video_id']) == s for i in items)]
     if not fresh and not refresh and not gone:
         print(f'변경 없음 (방송 {have}개)')
-        if migrated or (DATA / 'index.json').exists():
-            publish(order, state)
+        publish(order, state)      # 주제 규칙(topics.py·picks.json)을 고쳤으면 그것만 다시 만든다. 그대로면 파일도 그대로다
         return
 
     kw, failed = Keywords(), []

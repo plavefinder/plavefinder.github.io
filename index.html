@@ -99,6 +99,7 @@ summary{cursor:pointer;color:var(--link);min-height:44px;padding-top:10px}detail
 footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{margin-bottom:6px}footer .end{margin-top:14px;line-height:1.8}footer a{color:var(--link)}details[open]{padding-bottom:10px}
 .top h1{margin:0;font-size:inherit}.logo{color:inherit;text-decoration:none;min-height:44px;margin:-7px 0;border-radius:10px}
 @media(min-width:760px){#home button{padding:0 12px}}
+@media(min-width:760px){.mo{display:none}}
 </style>
 <main>
 <div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">추천순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
@@ -123,7 +124,7 @@ let mode = 'word', sample = null, job = null, found = null;
 // 첫 화면 키워드. 바꾸고 싶으면 따옴표 안의 말만 고치면 된다
 const HOME = [
   ['자주 찾는 키워드', ['일본 갔다온 썰', '플리 노래 선물', '노아어', '평양냉면', '두쫀쿠', '고척', '성대모사', '민트초코', '삼행시', '붕어빵']],
-  ['추천 키워드', ['연습생 때 얘기', '첫인상 얘기', '귀신 썰', '눈물 난 얘기', '흑역사 썰', '숙소 썰', '싸운 얘기', '몰래카메라 썰', '꿈 꾼 얘기', '녹음 비하인드']],
+  ['추천 키워드', ['연습생 때 얘기', '첫인상 얘기', '귀신 썰', '눈물 난 얘기', '흑역사 썰', '숙소 썰', '싸운 얘기', '꿈 꾼 얘기', '녹음 비하인드', '멤버 커버곡 모음']],
 ];
 let V = [], groups = [], shown = 0, needle = '', timer;
 const norm = s => s.toLowerCase().replace(/[^\S\n]+/g, '');
@@ -151,21 +152,46 @@ function terms(raw) {
     return x.length > 1 ? x : w;
   }) : use)];
 }
+// 멤버 이름은 "그 멤버가 한 말"로도 찾는다
+const NAME = [[1, /^(남)?예준(이|님)?$/], [2, /^(한)?노아(님)?$/], [3, /^(밤비|(채)?봉구)(님)?$/], [4, /^(도)?은호(님)?$/], [5, /^(유)?하민(이|님)?$/]];
+const member = w => { const x = w.length > 2 ? w.replace(/(이가|이는|이의|이랑|이도|가|는|의|랑|도|를|한테)$/, '') : w; return NAME.find(([, r]) => r.test(x) || r.test(w))?.[0]; };
+// 같은 뜻으로 쓰는 말
+const ALIAS = [['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
+const alts = w => [w, ...(ALIAS.find(a => a.includes(w)) || []).filter(x => x !== w && x !== '아아')];
+// 똑같은 말이 없을 때만 쓰는 느슨한 검색어: 말끝을 떼고 군말을 뺀다
+const LOOSE = /^(싶어|싶다|싶은|있어|있는|없어|없는|하는|한|했던|했어|법|방법|진짜|제일|가장|너무|처음|첫|못|안|좀|같이|그때|나|내|제|제가|내가|우리|뭐|어떤|무슨|왜|것|거|중에|때문에|이유)$/;
+const stem = w => { const x = w.replace(/(고싶.*|했었.*|했던|했다|했어|했을|하는|하고|하다|해서|하면|으면|었던|았던|였던|었다|았다|었어|았어|어서|아서|는데|던|는|은|을|를|이|가|고|다|면|기)$/, ''); return x.length > 1 ? x : w; };
+function loosen(words) { const k = words.filter(w => member(w) || !LOOSE.test(w)), u = [...new Set((k.length ? k : words).map(w => member(w) ? w : stem(w)))]; return u.join() === words.join() ? null : u; }
+
+const LET = /[\p{L}\p{N}]/u, rxs = new Map();
+const spaced = w => { if (!rxs.has(w)) rxs.set(w, new RegExp('(?<![\\p{L}\\p{N}])' + [...w].map(c => c.replace(/[^\p{L}\p{N}]/u, '\\$&')).join('\\s*'), 'u')); return rxs.get(w); };
+// 4: 낱말 첫머리부터 그대로, 3.5: 띄어쓰기만 다름, 2.5: 다른 낱말 속에 들어 있음, 0: 우연히 이어진 글자
+function grade(raw, w, alone) {
+  let best = 0;
+  for (let k = raw.indexOf(w); k >= 0; k = raw.indexOf(w, k + 1)) {
+    const head = !k || !LET.test(raw[k - 1]);
+    if (w.length === 1) { if (head && (!alone || /^(가|이|는|은|를|을|도|의|에|에서|로|랑|만|와|과|나|요|예요|야|다)?([^\p{L}\p{N}]|$)/u.test(raw.slice(k + 1)))) return 4; }
+    else if (head) return 4; else best = 2.5;
+  }
+  if (best || w.length < 2) return best;
+  const m = raw.match(spaced(w)); return m && m[0].split(/\s+/).at(-1).length > 1 ? 3.5 : 0;
+}
 function find(v, words) {
-  const s = v.n ??= norm(v.x), ev = []; v.lines ??= v.x.split('\n');
-  // 4: 그대로 붙어 있는 말, 3: 띄어쓰기만 다른 말. "노아 어디"가 "노아어"로 잡히지 않게 마지막 조각이 한 글자면 버린다
-  const grade = (w, ln) => {
-    const raw = v.lines[ln].toLowerCase(); if (raw.includes(w)) return 4;
-    const m = raw.match(new RegExp([...w].map(c => c.replace(/[^\p{L}\p{N}]/u, '\\$&')).join('\\s*'), 'u')); return m && m[0].split(/\s+/).at(-1).length > 1 ? 3 : 0;
-  };
-  const at = (w, k) => { let ln = 0, p = 0, last = -1; for (let i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + w.length)) { for (let nl; (nl = s.indexOf('\n', p)) >= 0 && nl < i; p = nl + 1) ln++; if (ln === last) continue; last = ln; const g = k < 0 ? 4 : grade(w, ln); if (g) ev.push([ln, k, g]); } };
-  for (let k = 0; k < words.length; k++) { const before = ev.length; at(words[k], k); if (ev.length === before) return []; }
-  const hits = []; let last = words.map(() => -1);
-  if (words.length > 1) { at(needle, -1); ev.sort((a, b) => a[0] - b[0]); }
-  for (const [i, k, g] of ev) {
-    if (words.length === 1 || k === -1) { hits.push([i, i, g]); continue; }
-    last[k] = i; const a = Math.min(...last);
-    if (a >= 0 && v.t[i] - v.t[a] <= 20) hits.push([a, i, a === i ? 2 : 1]);
+  const s = v.n ??= norm(v.x); v.lines ??= v.x.split('\n');
+  const at = (w, k, ev, alone) => { let ln = 0, p = 0, last = -1; for (let i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + w.length)) { for (let nl; (nl = s.indexOf('\n', p)) >= 0 && nl < i; p = nl + 1) ln++; if (ln === last) continue; last = ln; const g = grade(v.lines[ln].toLowerCase(), w, alone); if (g) ev.push([ln, k, g]); } };
+  const hits = [], one = words.length === 1;
+  if (one) { const ev = []; for (const w of alts(words[0])) at(w, 0, ev, true); hits.push(...ev.map(([i, , g]) => [i, i, g])); }
+  else {
+    const who = words.map(member), body = words.filter((w, k) => !who[k]), ev = [], full = [];
+    // 가까이 모여 나온 곳: 같은 대사 3, 20초 안 1
+    const near = (list, ev, get) => { const last = list.map(() => -1), g = list.map(() => 0); ev.sort((a, b) => a[0] - b[0]); for (const [i, k, q] of ev) { last[k] = i; g[k] = q; const a = Math.min(...last); if (a >= 0 && v.t[i] - v.t[a] <= 20) get(a, i, Math.min(...g) < 3); } };
+    const tiny = w => !/^(첫|못|안|한)$/.test(w);
+    words.forEach((w, k) => { const n = who[k] ? [WHO[who[k]][0]] : alts(w); for (const x of n) at(x, k, ev, tiny(x)); });
+    near(words, ev, (a, i, weak) => hits.push([a, i, a === i ? weak ? 2 : 3 : 1]));
+    at(needle, 0, full, false); for (const [i, , g] of full) hits.push([i, i, Math.max(g, 3.5)]);
+    // 그 멤버가 직접 한 말
+    const ask = [...new Set(who.filter(Boolean))];
+    if (ask.length === 1 && body.length) { const b = []; body.forEach((w, k) => { for (const x of alts(w)) at(x, k, b, tiny(x)); }); near(body, b, (a, i, weak) => { if (v.s[i] == ask[0] || v.s[a] == ask[0]) hits.push([a, i, a === i ? weak ? 1.8 : 2.8 : 1.5]); }); }
   }
   const out = []; let prev = -99;
   for (const h of hits.sort((a, b) => a[0] - b[0] || b[2] - a[2])) {
@@ -217,7 +243,7 @@ function show1(t) { setMode('word'); open = t; plain = false; $('q').value = t.n
 // "연습생 때 얘기"처럼 이야기를 찾는 말이면 주제로, 낱말만 있으면 자막 검색으로 보낸다
 const STORY = /(얘기|이야기|썰|에피소드|시절|때|비하인드|후기)$/;
 const same = (t, raw, words) => { const n = norm(raw), parts = t.name.replace(/ (얘기|비하인드|난 얘기|꾼 얘기)$/, '').split(/[·,]/).map(norm); return n === norm(t.name) || parts.some(p => p === n || words.length === 1 && p === words[0]) || new RegExp(t.rx).test(n); };
-function pick(raw, words) { return TOPICS.find(t => t.hand && new RegExp(t.rx).test(norm(raw))) || (STORY.test(raw.trim()) && TOPICS.find(t => same(t, raw, words))) || null; }
+function pick(raw, words) { return TOPICS.find(t => t.hand && new RegExp(t.rx).test(norm(raw))) || (STORY.test(raw.trim()) && TOPICS.find(t => same(t, raw, words) && words.every(w => FILLER.test(w) || new RegExp(t.rx).test(norm(raw)) && norm(raw).replace(new RegExp(t.rx, 'g'), '').indexOf(w) < 0 || norm(t.name).includes(w)))) || null; }
 function related(raw, words, topic) {
   const box = $('rel'), list = []; box.replaceChildren();
   if (!topic) for (const t of TOPICS) if (list.length < 2 && same(t, raw, words)) { const b = el('button', '', `주제: ${t.name}`); b.onclick = () => show1(t); list.push(b); }
@@ -241,7 +267,7 @@ function search() {
   $('rel').hidden = true; home(!needle && V.length);
   if (!needle) return;
   if (!V.length) { $('count').textContent = '잠시만 기다려 주세요'; return; }
-  const y = $('year').value, o = $('sort').value; let total = 0;
+  const y = $('year').value, o = $('sort').value; let total = 0, easy = null;
   const who = $('who').value, words = terms(raw), by = who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
   topic = open && open.name === raw ? open : plain ? null : pick(raw, words);
   const again = () => { if ($('q').value.trim() === raw && mode === 'word') search(); };
@@ -253,16 +279,21 @@ function search() {
     for (const [vi, i, j, p, label] of topic.items) { const v = V[vi]; if (v.date.startsWith(y) && by(v, i, j)) m.set(v, [...(m.get(v) || []), [i, j, 4, label, p]]); }
     for (const [v, hits] of m) { hits.sort((a, b) => b[4] - a[4] || a[0] - b[0]); groups.push({ v, hits, words: [new RegExp(topic.rx, 'g')], best: hits[0][4], top: 0 }); total += hits.length; }
     groups.sort((a, b) => V.indexOf(a.v) - V.indexOf(b.v));
-  } else for (const v of V) if (v.date.startsWith(y)) {
-    const hits = find(v, words).filter(h => by(v, h[0], h[1]));
-    if (hits.length) { hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); groups.push({ v, hits, words, best: hits[0][2], top: hits.filter(h => h[2] === hits[0][2]).length }); total += hits.length; }
+  } else {
+    const run = words => { groups = []; total = 0; const mark = [...new Set(words.flatMap(w => member(w) ? [WHO[member(w)][0]] : alts(w)))]; for (const v of V) if (v.date.startsWith(y)) {
+      const hits = find(v, words).filter(h => by(v, h[0], h[1]));
+      if (hits.length) { hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); groups.push({ v, hits, words: mark, best: hits[0][2], top: hits.filter(h => h[2] === hits[0][2]).length }); total += hits.length; }
+    } };
+    run(words);
+    if (total < 3) { const soft = words.length > 1 && loosen(words); if (soft) { run(soft); if (total) easy = soft; } }
   }
   groups.sort((a, b) => b.v.date.localeCompare(a.v.date));
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
   if (o === 'old') groups.reverse(); if (o === 'many') groups.sort((a, b) => b.hits.length - a.hits.length);
   related(raw, words, topic);
   $('count').textContent = total ? `영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${raw}”을(를) 찾지 못했어요`;
-  if (topic) { const b = el('button', '', '자막 전체에서 단어로 찾기'); b.onclick = () => { plain = true; open = null; search(); scrollTo(0, 0); }; note(`${topic.hand ? `“${topic.name}” 주제로 미리 읽고 골라 둔 장면이에요.` : `“${topic.name}” 얘기를 한 장면을 자막 분석으로 모았어요. 추천순에서는 길게 얘기한 장면이 먼저 나와요.`} 빠지거나 잘못 들어간 장면이 있을 수 있어요.`, b); }
+  if (easy) note(`딱 맞는 대사가 거의 없어서 “${easy.join(' ')}”(으)로 넓혀 찾았어요.`);
+  if (topic) { const b = el('button', '', '자막 전체에서 단어로 찾기'); b.onclick = () => { plain = true; open = null; search(); scrollTo(0, 0); }; note(`${topic.song ? '자막에 부른 사람이 적힌 노래를 모았어요. 2024년 12월 전에는 곡 이름이 자막에 없어서 노래한 방송만 맨 뒤에 넣었어요.' : topic.hand ? `“${topic.name}” 주제로 미리 읽고 골라 둔 장면이에요.` : `“${topic.name.replace(/ 얘기$/, '')}” 얘기를 자막에서 모았어요. 추천순에서는 길게 얘기한 장면이 먼저 나와요.`} 빠지거나 잘못 들어간 장면이 있을 수 있어요.`, b); }
   render();
 }
 // ---- 자막 받기: 첫 화면은 목록만, 주제는 그 장면의 대사만, 단어 검색은 자막 파일을 받는다 ----
@@ -311,8 +342,8 @@ async function load() {
   M = await get('manifest.json');
   V = M.videos.map(([id, title, date, yt]) => ({ id, title, date, yt, t: [] })); TOPICS = M.topics;
   let from = 0; FILES = M.files.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; });
-  $('info').textContent = `${innerWidth > 480 ? '한국어 자막 · ' : ''}영상 ${V.length}개`;
-  $('foot').textContent = 'PLAVE LiveCap에서 제공한 한국어 자막에서 검색합니다. AI 처리 및 화자 추정에 오류가 있을 수 있습니다.';
+  $('info').textContent = `${innerWidth > 480 ? '' : ''}영상 ${V.length}개`;
+  $('foot').replaceChildren('PLAVE LiveCap에서 제공한 한국어 자막에서 검색합니다. ', el('br', 'mo'), 'AI 처리 및 화자 추정에 오류가 있을 수 있습니다.');
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '년', k));
   search(); tidy();
 }
