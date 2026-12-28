@@ -223,6 +223,7 @@ function search() {
     const hits = find(v, words).filter(h => by(v, h[0], h[1]));
     if (hits.length) { hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); groups.push({ v, hits, words, best: hits[0][2], top: hits.filter(h => h[2] === hits[0][2]).length }); total += hits.length; }
   }
+  groups.sort((a, b) => b.v.date.localeCompare(a.v.date));
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
   if (o === 'old') groups.reverse(); if (o === 'many') groups.sort((a, b) => b.hits.length - a.hits.length);
   related(raw, words, topic);
@@ -247,11 +248,12 @@ async function load() {
     $('mWord').parentNode.hidden = true;
     return rows.map(([yt, date, title, , id, x, d, , , s]) => { let p = 0; return { id, yt, title, x, s: s || '', date: date.replaceAll('.', '-'), t: d.map(n => p += n) }; });
   }
-  const get = async f => { const r = await fetch('data/' + f); if (!r.ok) throw Error(r.status); return r.json(); };
-  const [files, tp, rl] = await Promise.all(['index.json', 'topics.json', 'related.json'].map(get)), parts = [];
+  const get = async (f, v) => { const r = await fetch('data/' + f + (v ? '?v=' + v : ''), v ? {} : { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return r.json(); };
+  const { version, files } = await get('index.json');   // 자막과 주제가 서로 다른 버전으로 섞이지 않게 한다
+  const [tp, rl] = await Promise.all(['topics.json', 'related.json'].map(f => get(f, version))), parts = [];
   TOPICS = tp; REL = rl; let next = 0, done = 0;
   await Promise.all([1, 2, 3].map(async () => {
-    while (next < files.length) { const i = next++; parts[i] = await get(files[i].file); $('info').textContent = `자막 여는 중 ${Math.round(++done / files.length * 100)}%`; }
+    while (next < files.length) { const i = next++; parts[i] = await get(files[i], version); $('info').textContent = `자막 여는 중 ${Math.round(++done / files.length * 100)}%`; }
   }));
   return parts.flat().map(v => { let p = 0; v.t = v.d.map(d => p += d); return v; });
 }
