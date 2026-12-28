@@ -2,14 +2,15 @@
 
 - 교정본(final)이고 방송이 끝난 지 WAIT_DAYS일이 지난 새 방송을 추가한다.
 - 이미 넣은 방송도 LiveCap에서 자막이 바뀌면 다시 받는다.
+- 페이지는 data/manifest.json만 먼저 받고, 자막은 검색할 때 받는다. 바뀌지 않은 파일은 다시 받지 않는다.
 - 중간에 문제가 생기면 파일을 바꾸지 않고 멈춘다.
 """
-import collections, datetime, json, math, os, re, sys, time, urllib.parse, urllib.request
+import collections, datetime, hashlib, json, math, os, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 WAIT_DAYS = int(os.environ.get('WAIT_DAYS', 7))
 MAX_REFRESH = 30            # 한 번에 다시 받을 기존 방송 수
-FILE_LIMIT = 1_500_000      # 새 자막 파일 하나의 크기
+FILE_LIMIT = 1_200_000      # 자막 파일 하나의 크기. 작을수록 방문자가 다시 받는 양이 줄어든다
 API = 'https://livecap-relay-prod.development-c6b.workers.dev'
 ROOT = Path(__file__).resolve().parent.parent
 DATA, TOOLS = ROOT / 'data', ROOT / 'tools'
@@ -212,9 +213,67 @@ def build_topics(V):
     return topics
 
 
+# ---- 저장 ----
+def load_files():
+    """[(파일 이름, 방송 목록)], 최신 방송이 앞"""
+    if (DATA / 'manifest.json').exists():
+        return [(f[0], read(DATA / f[0])) for f in read(DATA / 'manifest.json')['files']], False
+    videos = [v for f in read(DATA / 'index.json')['files'] for v in read(DATA / f)]      # 예전 형식
+    groups, size = [[]], 0
+    for v in videos:
+        n = len(dump(v).encode())
+        if groups[-1] and size + n > FILE_LIMIT:
+            groups.append([])
+            size = 0
+        groups[-1].append(v)
+        size += n
+    return [(f'live-{len(groups) - i:03}.json', g) for i, g in enumerate(groups)], True
+
+
+def publish(files, state, model=None):
+    files = [(n, vs) for n, vs in files if vs]
+    V = [v for _, vs in files for v in vs]
+    if len({v['id'] for v in V}) != len(V) or any(len(v['d']) != len(v['s']) or len(v['d']) != v['x'].count('\n') + 1 for v in V):
+        raise ValueError('자막 데이터가 어긋남')
+    topics, text, keys = build_topics(V), {}, {}
+    for t in topics:                    # 주제 화면은 자막 전체 없이도 열리게 필요한 대사만 따로 담는다
+        for vi, i, j, *_ in t['items']:
+            text.setdefault(vi, set()).update(range(i, j + 1))
+            keys.setdefault(vi, set()).update(n for n, k in enumerate(V[vi]['k']) if k[0] <= i <= k[1])
+    for vi, rows in text.items():
+        tt, ll, ss = times(V[vi]), V[vi]['x'].split('\n'), V[vi]['s']
+        text[vi] = [[k, tt[k], ss[k], ll[k]] for k in sorted(rows)]
+        keys[vi] = [V[vi]['k'][n] for n in sorted(keys[vi])]
+    out = {n: lines(vs) for n, vs in files}
+    out['scenes.json'] = dump({'items': {t['name']: t['items'] for t in topics}, 'text': text, 'keys': keys})
+    out['related.json'] = (DATA / 'related.json').read_text('utf-8')
+    mark = lambda n: hashlib.sha1(out[n].encode()).hexdigest()[:10]
+    out['manifest.json'] = json.dumps({
+        'rows': sum(len(v['d']) for v in V),
+        'files': [[n, mark(n), len(vs)] for n, vs in files],
+        'scenes': mark('scenes.json'), 'related': mark('related.json'),
+        'topics': [{'name': t['name'], 'group': t['group'], 'rx': t['rx'], 'hand': t['hand'], 'n': len(t['items'])} for t in topics],
+        'videos': [[v['id'], v['title'], v['date'], v['yt']] for v in V]}, ensure_ascii=False, separators=(',', ':'))
+    out['state.json'] = json.dumps(state, indent=0)
+    for n, body in out.items():
+        path = DATA / n
+        if not path.exists() or path.read_text('utf-8') != body:
+            path.write_text(body, 'utf-8')
+    if model:
+        (TOOLS / 'model.json').write_text(model, 'utf-8')
+    if 'manifest.json' in (ROOT / 'index.html').read_text('utf-8'):     # 새 페이지로 바뀐 뒤에만 예전 파일을 지운다
+        for path in DATA.glob('*.json'):
+            if path.name not in out:
+                path.unlink()
+    print(f'완료: 방송 {len(V)}개, 자막 파일 {len(files)}개')
+
+
 def main():
-    index, state = read(DATA / 'index.json'), read(DATA / 'state.json')
-    files = {f: read(DATA / f) for f in index['files']}
+    order, migrated = load_files()
+    state = read(DATA / 'state.json')
+    if '--rebuild' in sys.argv:
+        return publish(order, state)
+    files, names = dict(order), [n for n, _ in order]
     where = {v['id']: f for f, vs in files.items() for v in vs}
     have = len(where)
     items = listing()
@@ -239,6 +298,8 @@ def main():
     gone = [s for s in where if s not in live and not any(o == s for o, _ in refresh) and not any(by_yt.get(i['yt_video_id']) == s for i in items)]
     if not fresh and not refresh and not gone:
         print(f'변경 없음 (방송 {have}개)')
+        if migrated or (DATA / 'index.json').exists():
+            publish(order, state)
         return
 
     kw, failed = Keywords(), []
@@ -269,11 +330,11 @@ def main():
             failed.append(f"{i['stream']}: {e}")
             continue
         kw.run(v, True)
-        f = index['files'][0]
+        f = names[0]
         if len(lines(files[f]).encode()) + len(dump(v).encode()) > FILE_LIMIT:
-            f = f"subtitles-{max(int(re.search(r'\d+', x)[0]) for x in files) + 1:02}.json"
+            f = f"live-{max(int(re.search('[0-9]+', x)[0]) for x in names) + 1:03}.json"
             files[f] = []
-            index['files'].insert(0, f)
+            names.insert(0, f)
         files[f].insert(0, v)
         files[f].sort(key=lambda x: x['date'], reverse=True)
         state[i['stream']] = i['updated_at_ms']
@@ -285,18 +346,7 @@ def main():
     if not changed:
         sys.exit(1 if failed else 0)
 
-    V = [v for f in index['files'] for v in files[f]]
-    if len({v['id'] for v in V}) != len(V) or any(len(v['d']) != len(v['s']) or len(v['d']) != v['x'].count('\n') + 1 for v in V):
-        raise ValueError('자막 데이터가 어긋남')
-    index['version'] = datetime.datetime.now(KST).strftime('%Y%m%d%H%M')
-    out = {DATA / f: lines(files[f]) for f in changed}
-    out[DATA / 'topics.json'] = lines(build_topics(V))
-    out[TOOLS / 'model.json'] = kw.save()
-    out[DATA / 'state.json'] = json.dumps(state, indent=0)
-    out[DATA / 'index.json'] = json.dumps(index, indent=0)
-    for path, text in out.items():
-        path.write_text(text, 'utf-8')
-    print(f'완료: 방송 {len(V)}개')
+    publish([(n, files[n]) for n in names], state, kw.save())
 
 
 if __name__ == '__main__':
