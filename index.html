@@ -180,7 +180,9 @@ function speech(v, [i, j, level, label], words) {
   const quote = el('dl', 'quote'), to = Math.min(j, i + 7);
   for (let k = i; k <= to; k++) { const dd = marked(v.lines[k], words), w = WHO[v.s[k]]; if (w) { const n = el('span', 'who'), dot = el('i'); dot.style.background = w[1]; n.append(dot, w[0]); dd.prepend(n); } quote.append(dd); }
   lines.hidden = true; say.setAttribute('aria-expanded', 'false');
-  say.onclick = () => {
+  say.onclick = async () => {
+    if (v.x == null) { say.textContent = '여는 중…'; try { await loadWhole(v); } catch { say.textContent = '앞뒤 대화'; return; } }
+    v.lines ??= v.x.split('\n');
     if (!lines.childNodes.length) for (let k = 0; k < v.t.length; k++) if (v.t[k] >= v.t[i] - 15 && v.t[k] <= v.t[j] + 30) lines.append(...line(v, k, marked(v.lines[k], words)));
     lines.hidden = !lines.hidden; quote.hidden = !lines.hidden; say.textContent = lines.hidden ? '앞뒤 대화' : '접기'; say.setAttribute('aria-expanded', String(!lines.hidden));
   };
@@ -211,7 +213,7 @@ function related(raw, words, topic) {
 function home(on) {
   const h = $('home'); h.hidden = !on; if (!on || h.childNodes.length) return;
   for (const g of new Set(TOPICS.map(t => t.group))) {
-    const d = el('div'); for (const t of TOPICS) if (t.group === g) { const b = el('button', '', t.name); b.append(el('span', '', t.items.length)); b.onclick = () => show1(t); d.append(b); }
+    const d = el('div'); for (const t of TOPICS) if (t.group === g) { const b = el('button', '', t.name); b.append(el('span', '', t.n)); b.onclick = () => show1(t); d.append(b); }
     h.append(el('h3', '', g), d);
   }
 }
@@ -223,10 +225,14 @@ function search() {
   $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = !needle;
   $('rel').hidden = true; home(!needle && V.length);
   if (!needle) return;
-  if (!V.length) { $('count').textContent = '자막을 다 열면 바로 찾아드릴게요'; return; }
+  if (!V.length) { $('count').textContent = '잠시만 기다려 주세요'; return; }
   const y = $('year').value, o = $('sort').value; let total = 0;
   const who = $('who').value, words = terms(raw), by = who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
   topic = open && open.name === raw ? open : plain ? null : pick(raw, words);
+  const again = () => { if ($('q').value.trim() === raw && mode === 'word') search(); };
+  if (topic && !topic.items) { $('count').textContent = '장면을 여는 중…'; loadScenes().then(again, failed); return; }
+  if (!topic && missing(y).length) { loadYear(y).then(again, failed); return; }
+  if (!topic && !rel) loadRel().then(() => { if ($('q').value.trim() === raw && mode === 'word' && !topic) related(raw, words, topic); });
   if (topic) {
     const m = new Map();
     for (const [vi, i, j, p, label] of topic.items) { const v = V[vi]; if (v.date.startsWith(y) && by(v, i, j)) m.set(v, [...(m.get(v) || []), [i, j, 4, label, p]]); }
@@ -244,31 +250,56 @@ function search() {
   if (topic) { const b = el('button', '', '자막 전체에서 단어로 찾기'); b.onclick = () => { plain = true; open = null; search(); scrollTo(0, 0); }; note(`${topic.hand ? `“${topic.name}” 주제로 미리 읽고 골라 둔 장면이에요.` : `“${topic.name}” 얘기를 한 장면을 자막 분석으로 모았어요. 추천순에서는 길게 얘기한 장면이 먼저 나와요.`} 빠지거나 잘못 들어간 장면이 있을 수 있어요.`, b); }
   render();
 }
-function show(list) {
-  V = list;
-  const cues = V.reduce((n, v) => n + v.t.length, 0), y = $('year').value;
-  $('info').textContent = V.length ? `${innerWidth > 480 ? "한국어 자막 · " : ""}영상 ${V.length}개` : '자막 없음';
-  $('foot').textContent = V.length ? `LiveCap 한국어 자막 ${cues.toLocaleString()}개 구간에서 검색해요. AI 처리 및 화자 추정에 오류가 있을 수 있어요.` : '';
-  $('year').length = 1; for (const k of new Set(V.map(v => v.date.slice(0, 4)))) if (k) $('year').append(new Option(k + '년', k));
-  $('year').value = y; if ($('year').selectedIndex < 0) $('year').value = '';
-  search();
+// ---- 자막 받기: 첫 화면은 목록만, 주제는 그 장면의 대사만, 단어 검색은 자막 파일을 받는다 ----
+let M = null, FILES = [], ready = new Set(), scenes = null, rel = null;
+const store = 'plave-live-finder';
+async function get(f, mark) {
+  if (!mark) { const r = await fetch('data/' + f, { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return r.json(); }
+  const url = new URL(`data/${f}?v=${mark}`, location.href).href; let box = null;
+  try { box = await caches.open(store); const old = await box.match(url); if (old) return await old.json(); } catch {}
+  const r = await fetch(url); if (!r.ok) throw Error(r.status);
+  try { await box?.put(url, r.clone()); } catch {}      // 한 번 받은 파일은 내용이 바뀌기 전까지 이 기기에서 꺼내 쓴다
+  return r.json();
 }
-
+async function tidy() {
+  try {
+    const box = await caches.open(store), keep = new Set([...M.files, ['scenes.json', M.scenes], ['related.json', M.related]].map(([f, h]) => new URL(`data/${f}?v=${h}`, location.href).href));
+    for (const q of await box.keys()) if (!keep.has(q.url)) await box.delete(q);
+  } catch {}
+}
+const loadRel = () => rel ??= get('related.json', M.related).then(r => { REL = r; }).catch(() => { rel = null; });
+const loadScenes = () => scenes ??= get('scenes.json', M.scenes).then(d => {
+  for (const t of TOPICS) t.items = d.items[t.name];
+  for (const vi in d.text) { const v = V[vi]; if (v.x != null) continue; v.lines = []; v.t = []; v.s = []; for (const [k, t, s, l] of d.text[vi]) { v.t[k] = t; v.s[k] = s; v.lines[k] = l; } v.k = d.keys[vi]; }
+}).catch(e => { scenes = null; throw e; });
+const pending = new Map();
+function loadFile(n) {
+  if (!pending.has(n)) pending.set(n, get(FILES[n].name, FILES[n].mark).then(list => {
+    list.forEach((d, k) => { let p = 0; const v = V[FILES[n].from + k]; if (v.id !== d.id) throw Error('order'); Object.assign(v, { x: d.x, s: d.s, k: d.k, t: d.d.map(a => p += a), lines: undefined, n: undefined }); });
+    ready.add(n);
+  }).catch(e => { pending.delete(n); throw e; }));
+  return pending.get(n);
+}
+const missing = y => FILES.map((f, n) => n).filter(n => !ready.has(n) && V.slice(FILES[n].from, FILES[n].from + FILES[n].count).some(v => v.date.startsWith(y)));
+const loadWhole = v => loadFile(FILES.findIndex(f => V.indexOf(v) < f.from + f.count));
+let loading = null;
+function loadYear(y) {       // 연도를 고르면 그 해 자막만 받는다
+  if (loading?.y === y) return loading.p;
+  const list = missing(y), all = list.length; let done = 0;
+  const tick = () => { if (mode === 'word' && !$('bar').hidden) $('count').textContent = `자막 받는 중 ${Math.round(done / all * 100)}%`; };
+  tick(); note('처음 검색할 때 한 번만 자막을 받아요. 다음부터는 이 기기에 저장된 걸 써요.');
+  const p = Promise.all([1, 2, 3, 4].map(async () => { while (list.length) { await loadFile(list.shift()); done++; tick(); } })).finally(() => { loading = null; });
+  loading = { y, p }; return p;
+}
+const failed = () => { const b = el('button', '', '다시 받기'); b.onclick = search; $('count').textContent = '자막을 받지 못했어요'; note('인터넷 연결을 확인하고 다시 눌러 주세요.', b); };
 async function load() {
-  if ($('pack')) {
-    const bin = Uint8Array.from(atob($('pack').textContent.trim()), c => c.charCodeAt(0)); $('pack').remove();
-    const rows = await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
-    $('mWord').parentNode.hidden = true;
-    return rows.map(([yt, date, title, , id, x, d, , , s]) => { let p = 0; return { id, yt, title, x, s: s || '', date: date.replaceAll('.', '-'), t: d.map(n => p += n) }; });
-  }
-  const get = async (f, v) => { const r = await fetch('data/' + f + (v ? '?v=' + v : ''), v ? {} : { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return r.json(); };
-  const { version, files } = await get('index.json');   // 자막과 주제가 서로 다른 버전으로 섞이지 않게 한다
-  const [tp, rl] = await Promise.all(['topics.json', 'related.json'].map(f => get(f, version))), parts = [];
-  TOPICS = tp; REL = rl; let next = 0, done = 0;
-  await Promise.all([1, 2, 3].map(async () => {
-    while (next < files.length) { const i = next++; parts[i] = await get(files[i], version); $('info').textContent = `자막 여는 중 ${Math.round(++done / files.length * 100)}%`; }
-  }));
-  return parts.flat().map(v => { let p = 0; v.t = v.d.map(d => p += d); return v; });
+  M = await get('manifest.json');
+  V = M.videos.map(([id, title, date, yt]) => ({ id, title, date, yt, t: [] })); TOPICS = M.topics;
+  let from = 0; FILES = M.files.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; });
+  $('info').textContent = `${innerWidth > 480 ? '한국어 자막 · ' : ''}영상 ${V.length}개`;
+  $('foot').textContent = `LiveCap 한국어 자막 ${M.rows.toLocaleString()}개 구간에서 검색해요. AI 처리 및 화자 추정에 오류가 있을 수 있어요.`;
+  for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '년', k));
+  search(); tidy();
 }
 // ---- 이야기로 찾기: Claude가 찾을 말을 정하고 → 자막에서 후보를 고르고 → Claude가 읽고 판단 ----
 const BATCH = 45, SPAN = 60;
@@ -424,12 +455,12 @@ $('form').onsubmit = e => { e.preventDefault(); if (mode === 'story') { if (!$('
 $('mWord').parentNode.hidden = true;   // 이야기로 찾기는 claude.ai 안에서만 동작
 tags();
 (async () => { try { sample = await window.claude?.use?.('sample') || null; } catch {} if (mode === 'story' && !found && !job) showStory(); })();
-$('q').oninput = () => { plain = false; clearTimeout(timer); $('clear').hidden = !$('q').value; if (mode === 'word') timer = setTimeout(search, 200); };
+$('q').oninput = () => { plain = false; clearTimeout(timer); $('clear').hidden = !$('q').value; if (mode === 'word') timer = setTimeout(search, !$('q').value.trim() || !missing($('year').value).length ? 200 : 900); };
 $('clear').onclick = () => { $('q').value = ''; job?.abort(); job = null; $('run').disabled = false; found = null; search(); $('q').focus(); };
 $('year').onchange = $('who').onchange = $('sort').onchange = search; $('more').onclick = render;
 const hot = window.claude?.hot;
 hot?.snapshot?.(() => ({ q: $('q').value, mode }));
 hot?.ready?.(d => { if (d?.q) { $('q').value = d.q; d.mode === 'story' ? setMode('story') : search(); } });
-load().then(show).catch(() => { $('info').textContent = '자막을 열지 못했어요. 새로고침해 주세요'; });
+load().catch(() => { $('info').textContent = '자막을 열지 못했어요. 새로고침해 주세요'; });
 }
 </script></body></html>
