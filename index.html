@@ -420,7 +420,7 @@ async function load() {
   V = M.videos.map(([id, title, date, yt]) => ({ id, title, date, yt, t: [] })); TOPICS = M.topics;
   let from = 0; FILES = M.files.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; });
   $('info').textContent = `${innerWidth > 480 ? '' : ''}영상 ${V.length}개`;
-  $('foot').replaceChildren('PLAVE LiveCap에서 제공한 한국어 자막에서 검색합니다. ', el('br', 'mo'), '결과에 AI 처리 및 화자 추정 오류가 있을 수 있습니다.');
+  $('foot').replaceChildren('자막은 PLAVE LiveCap에서 제공한 원본 그대로 표시합니다. ', el('br', 'mo'), '결과에 AI 처리 및 화자 추정 오류가 있을 수 있습니다.');
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '년', k));
   search(); tidy();
 }

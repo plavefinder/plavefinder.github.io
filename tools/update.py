@@ -325,9 +325,40 @@ def episodes(V):
     return out
 
 
+def words_in(name):
+    """tools 폴더의 목록 파일. 빈 줄과 #으로 시작하는 설명은 건너뛴다"""
+    p = TOOLS / name
+    rows = p.read_text('utf-8-sig').splitlines() if p.exists() else []
+    return [r.strip() for r in rows if r.strip() and not r.strip().startswith('#')]
+
+
+# 'OO님'이어도 닉네임이 아니라 호칭이거나 방송에서 이야기한 사람이라 해시태그로 두는 말
+TITLES = re.compile(r'.*(선생|선배|후배|대표|사장|매니저|부장|교수|박사|회장|실장|선수|기사|감독|팀장|과장|작가|배우|셰프|주임|원장|간호사|안무가|사범|관장|기자|피디|pd|mc|dj)'
+                    r'|(부모|어머|아버|할머|할머니|스승|수장|고객|회원|이사|후보|이장|대장|주인|도사|성우|파티쉐|엠씨|광고주|여자친구|누나|와이프|사위|공주|왕자|손|스|주|하나|따|도련|장|별|행|명예소방관'
+                    r'|플리|봉구|최봉구|칼리고|적재|폴킴|고영배|영배|아이키|김장훈|정승환|전지현|유리|최유리|윌리엄|임영웅|에스파|박재범|조지|제로|아이언맨|덤벨|부엉이|물만디|아바타|발음|바다|뚱이|세이세이|worry)')
+
+
+def tidy(V):
+    """해시태그에서 팬 닉네임을 뺀다. LiveCap 자막은 고치지 않는다"""
+    names = {w.lower() for w in words_in('names.txt')}
+    for v in V:
+        raw, keep = v['x'].lower().split('\n'), []
+        for a, b, kw in v['k']:
+            said, left = re.sub(r'\s+', '', ' '.join(raw[a:b + 1])), []
+            for w in kw.split():
+                base = w[:-1] if w.endswith('님') else w
+                called = base != w or said.count(w + '님') * 2 >= max(1, said.count(w))
+                if base not in names and not (called and not TITLES.fullmatch(base)):
+                    left.append(w)
+            if left:
+                keep.append([a, b, ' '.join(left)])
+        v['k'] = keep
+
+
 def publish(files, state, model=None):
     files = [(n, vs) for n, vs in files if vs]
     V = [v for _, vs in files for v in vs]
+    tidy(V)
     if len({v['id'] for v in V}) != len(V) or any(len(v['d']) != len(v['s']) or len(v['d']) != v['x'].count('\n') + 1 for v in V):
         raise ValueError('자막 데이터가 어긋남')
     topics, text, keys = build_topics(V), {}, {}
@@ -341,7 +372,10 @@ def publish(files, state, model=None):
         keys[vi] = [V[vi]['k'][n] for n in sorted(keys[vi])]
     out = {n: lines(vs) for n, vs in files}
     out['scenes.json'] = dump({'items': {t['name']: t['items'] for t in topics}, 'text': text, 'keys': keys})
-    out['related.json'] = (DATA / 'related.json').read_text('utf-8')
+    names = {w.lower() for w in words_in('names.txt')}
+    nick = lambda w: re.sub('님$', '', w) in names or w.endswith('님') and not TITLES.fullmatch(w[:-1])
+    near = {k: [w for w in ws if not nick(w)] for k, ws in read(DATA / 'related.json').items() if not nick(k)}
+    out['related.json'] = dump({k: ws for k, ws in near.items() if ws})
     out['episodes.json'] = dump(episodes(V))
     mark = lambda n: hashlib.sha1(out[n].encode()).hexdigest()[:10]
     tips = TOOLS / 'tips.txt'            # 첫 화면 추천어. 한 줄에 하나씩
