@@ -336,7 +336,7 @@ function loadYear(y) {       // 연도를 고르면 그 해 자막만 받는다
   if (loading?.y === y) return loading.p;
   const list = missing(y), all = list.length; let done = 0;
   const tick = () => { if (mode === 'word' && !$('bar').hidden) $('count').textContent = `자막 받는 중 ${Math.round(done / all * 100)}%`; };
-  tick(); note('처음 검색 시 최초 한 번만 자막을 다운로드합니다.');
+  tick(); note('최초 검색 시 한 번만 자막을 다운로드합니다.');
   const p = Promise.all([1, 2, 3, 4].map(async () => { while (list.length) { await loadFile(list.shift()); done++; tick(); } })).finally(() => { loading = null; });
   loading = { y, p }; return p;
 }
