@@ -44,7 +44,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 .hero svg{top:0;width:140px;right:8px}.hm{fill:light-dark(#2b2b3d,#0c0c16);stroke:light-dark(#0000,#c9cbe8);stroke-width:1.2}.lead{display:none}.logo{display:flex;align-items:center;gap:6px}.logo img{margin-right:3px}
 @media(min-width:760px){.hero{padding:52px 34px 28px}.hero h2{font-size:38px;margin:0 340px 8px 0}.lead{display:block;margin:0 340px 46px 0;font-size:17px;color:light-dark(#4b4e6d,#c9cbe8)}.hero svg{width:300px;right:26px;top:10px}}
 </style>
-<header class="top"><h1 class="logo"><img src="icon.svg" alt="" width="30" height="30">PLAVE <b>Live Finder</b></h1><span id="info">자막을 여는 중…</span></header>
+<header class="top"><h1><a class="logo" id="logo" href="./" title="처음으로"><img src="icon.svg" alt="" width="30" height="30">PLAVE <b>Live Finder</b></a></h1><span id="info">자막을 여는 중…</span></header>
 <section class="hero" aria-label="자막 검색">
 <h2>그거 언제 얘기했더라?</h2>
 <svg viewBox="0 0 420 275" aria-hidden="true"><g transform="translate(210 132) scale(1.02)"><defs><radialGradient id="h" cx=".34" cy=".28" r=".85"><stop offset="0" stop-color="#c3b6ff"/><stop offset=".55" stop-color="#8d7ae8"/><stop offset="1" stop-color="#5a46c4"/></radialGradient></defs>
@@ -97,10 +97,12 @@ summary{cursor:pointer;color:var(--link);min-height:44px;padding-top:10px}detail
 @media(max-width:480px){.logo{font-size:19px;white-space:nowrap}.top span{font-size:13px}.card{padding:14px 13px}.ttl p span{margin:0}.play{min-height:44px}}
 #q:placeholder-shown{padding-right:10px!important}
 footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{margin-bottom:6px}footer .end{margin-top:14px;line-height:1.8}footer a{color:var(--link)}details[open]{padding-bottom:10px}
+.top h1{margin:0;font-size:inherit}.logo{color:inherit;text-decoration:none;min-height:44px;margin:-7px 0;border-radius:10px}
+@media(min-width:760px){#home button{padding:0 12px}}
 </style>
 <main>
 <div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">추천순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
-<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="주제 둘러보기" hidden></section><button id="more" hidden>영상 더 보기</button>
+<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="키워드 둘러보기" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
 <footer><p id="foot"></p>
 <details><summary>검색 방법</summary><ul>
@@ -118,8 +120,11 @@ const WHO = { 1: ['예준', '#0096ff'], 2: ['노아', '#7800ff'], 3: ['밤비', 
 let TOPICS = [], REL = {}, open = null;
 let topic = null, plain = false;
 let mode = 'word', sample = null, job = null, found = null;
-// 첫 화면의 '자주 찾는 키워드'. 바꾸고 싶으면 따옴표 안의 말만 고치면 된다
-const FAVS = ['일본 갔다온 썰', '플리 노래 선물', '노아어', '평양냉면', '두쫀쿠'];
+// 첫 화면 키워드. 바꾸고 싶으면 따옴표 안의 말만 고치면 된다
+const HOME = [
+  ['자주 찾는 키워드', ['일본 갔다온 썰', '플리 노래 선물', '노아어', '평양냉면', '두쫀쿠', '고척', '성대모사', '민트초코', '삼행시', '붕어빵']],
+  ['추천 키워드', ['연습생 때 얘기', '첫인상 얘기', '귀신 썰', '눈물 난 얘기', '흑역사 썰', '숙소 썰', '싸운 얘기', '몰래카메라 썰', '꿈 꾼 얘기', '녹음 비하인드']],
+];
 let V = [], groups = [], shown = 0, needle = '', timer;
 const norm = s => s.toLowerCase().replace(/[^\S\n]+/g, '');
 const hms = s => { const h = s / 3600 | 0, m = (s / 60 | 0) % 60, z = n => String(n).padStart(2, '0'); return h ? `${h}:${z(m)}:${z(s % 60)}` : `${m}:${z(s % 60)}`; };
@@ -222,11 +227,9 @@ function related(raw, words, topic) {
 }
 function home(on) {
   const h = $('home'); h.hidden = !on; if (!on || h.childNodes.length) return;
-  const f = el('div'); for (const w of FAVS) { const b = el('button', '', w); b.onclick = () => { $('q').value = w; plain = false; search(); scrollTo(0, 0); }; f.append(b); }
-  h.append(el('h3', '', '자주 찾는 키워드'), f);
-  for (const g of new Set(TOPICS.map(t => t.group))) {
-    const d = el('div'); for (const t of TOPICS) if (t.group === g) { const b = el('button', '', t.name); b.append(el('span', '', t.n)); b.onclick = () => show1(t); d.append(b); }
-    h.append(el('h3', '', g), d);
+  for (const [name, words] of HOME) {
+    const d = el('div'); for (const w of words) { const b = el('button', '', w); b.onclick = () => { $('q').value = w; plain = false; open = null; search(); scrollTo(0, 0); }; d.append(b); }
+    h.append(el('h3', '', name), d);
   }
 }
 function render() { $('out').append(...groups.slice(shown, shown + 20).map(card)); shown += 20; $('more').hidden = shown >= groups.length; }
@@ -474,6 +477,13 @@ $('q').placeholder = hint();
 tags();
 (async () => { try { sample = await window.claude?.use?.('sample') || null; } catch {} if (mode === 'story' && !found && !job) showStory(); })();
 $('q').oninput = () => { plain = false; clearTimeout(timer); $('clear').hidden = !$('q').value; if (mode === 'word') timer = setTimeout(search, !$('q').value.trim() || !missing($('year').value).length ? 200 : 900); };
+// 왼쪽 위 이름을 누르면 처음 화면으로 (다시 불러오지 않아서 트래픽이 들지 않는다)
+$('logo').onclick = e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false;
+  $('q').value = ''; $('year').value = ''; $('who').value = ''; $('sort').value = 'auto'; $('q').blur();
+  setMode('word'); scrollTo(0, 0);
+};
 $('clear').onclick = () => { $('q').value = ''; job?.abort(); job = null; $('run').disabled = false; found = null; search(); $('q').focus(); };
 $('year').onchange = $('who').onchange = $('sort').onchange = search; $('more').onclick = render;
 const hot = window.claude?.hot;
