@@ -81,7 +81,7 @@ mark{background:var(--hl);color:inherit;border-radius:4px}
 .ttl{flex:1}.head .ttl p{display:flex;gap:16px;justify-content:flex-end;font-size:14px}.ttl a{color:var(--link);font-weight:700;text-decoration:none;padding:4px 0}
 .hit{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px 0 4px;border-top:1px solid var(--line)}.head+.hit{border:0;padding-top:0}
 .left{text-align:center}.left small{display:block;margin-top:4px;font-size:13px;color:var(--sub)}.play{display:flex;justify-content:center;align-items:center;min-height:44px;border-radius:14px;background:var(--chip);color:var(--link);font-weight:700;font-size:15px;text-decoration:none;font-variant-numeric:tabular-nums}
-.label{margin:0 0 4px;font-weight:700;color:var(--link)}.quote{margin:0;padding-top:2px}.quote dd{margin:0 0 3px;overflow-wrap:anywhere}
+.why{margin:0 0 4px;font-size:12px;opacity:.75}.label{margin:0 0 4px;font-weight:700;color:var(--link)}.quote{margin:0;padding-top:2px}.quote dd{margin:0 0 3px;overflow-wrap:anywhere}
 .hit .lines{grid-template-columns:64px minmax(0,1fr)}
 .scene{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;margin-bottom:10px}.scene p{margin:0}
 .scene .say{grid-column:2;justify-self:start;margin:0;min-height:36px}.scene .lines{grid-column:1/-1;margin-bottom:8px}
@@ -165,7 +165,7 @@ const ALIAS = [
   ['여섯번째여름', '6번째여름'], ['버추얼아이돌', '버츄얼아이돌'], ['메리플리스마스', '플리스마스', 'merrypllistmas'],
   ['디어플리', 'dear플리', 'dearplli', 'dear.plli', 'dear.플리'], ['달의심장', 'lunarhearts', 'lunahearts', '루나하츠'], ['12시32분', '12:32'], ['아저스트러브야', 'ijustloveya'],
   ['아스테룸', '아스테롬', 'asterum'], ['왜요왜요왜'], ['꽃송이들의퍼레이드'], ['그런것같아'], ['기다릴게', '기다릴께', '아국가', '아스테룸애국가', '아스테룸의애국가'],
-  ['커버걱', '커버각'], ['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
+  ['커버걱', '커버각'], ['외가댁', '외갓댁', '외가집', '외갓집', '메가떽'], ['뾱이', '뾰기'], ['잠기돌', '잠깐기다리면돌아오겠지', '기다리면돌아오겠지'], ['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
 // 이 말로 찾으면 바로 여는 모음
 const SAY = { 방일: '일본 다녀온 얘기', 일본방문: '일본 다녀온 얘기', 말다툼: '다툼·화해', 첫만남: '첫인상·첫 만남', 처음만났을때: '첫인상·첫 만남', 처음만난날: '첫인상·첫 만남', 처음봤을때: '첫인상·첫 만남' };
 const SOLID = new Set(ALIAS.flat());      // 사전에 있는 말은 끝이 한 글자로 떨어져 있어도 믿는다
@@ -183,7 +183,7 @@ function grade(raw, w, alone) {
   for (let k = raw.indexOf(w); k >= 0; k = raw.indexOf(w, k + 1)) {
     const head = !k || !LET.test(raw[k - 1]);
     if (w.length === 1) { if (head && (!alone || /^(가|이|는|은|를|을|도|의|에|에서|로|랑|만|와|과|나|요|예요|야|다)?([^\p{L}\p{N}]|$)/u.test(raw.slice(k + 1)))) return 4; }
-    else if (head) return 4; else best = 2.5;
+    else if (head) return 4; else if (raw[k - 1] !== w[0] && raw[k - 1] !== '뽁') best = 2.5;      // '뾱뾱이' 속의 '뾱이'는 다른 말이다
   }
   if (best || w.length < 2) return best;
   const m = raw.match(spaced(w)); if (!m) return 0;
@@ -195,7 +195,7 @@ function find(v, words) {
   const s = v.n ??= norm(v.x); v.lines ??= v.x.split('\n');
   const at = (w, k, ev, alone) => { let ln = 0, p = 0, last = -1; for (let i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + w.length)) { for (let nl; (nl = s.indexOf('\n', p)) >= 0 && nl < i; p = nl + 1) ln++; if (ln === last) continue; last = ln; const g = grade(v.lines[ln].toLowerCase(), w, alone); if (g) ev.push([ln, k, g]); } };
   const hits = [], one = words.length === 1;
-  if (one) { const ev = []; for (const w of alts(words[0])) at(w, 0, ev, true); if (/^아국가$/.test(words[0])) for (const h of ev) if (v.lines[h[0]].includes('아국가')) h[2] += .5; hits.push(...ev.map(([i, , g]) => [i, i, g])); }
+  if (one) { const ev = []; for (const w of alts(words[0])) { const n = ev.length; at(w, 0, ev, true); if (w !== words[0]) for (const h of ev.slice(n)) h[2] -= .1; } if (/^아국가$/.test(words[0])) for (const h of ev) if (v.lines[h[0]].includes('아국가')) h[2] += .5; hits.push(...ev.map(([i, , g]) => [i, i, g])); }
   else {
     const who = words.map(member), body = words.filter((w, k) => !who[k]), ev = [], full = [];
     // 가까이 모여 나온 곳: 같은 대사 3, 20초 안 1
@@ -217,11 +217,21 @@ function find(v, words) {
   // 에피소드가 맞으면 그 안의 대사들을 하나로 묶고 요약을 붙인다
   for (const e of EP[v.id] || []) {
     const g = fits(v, e, words); if (!g) continue;
-    const [from, to, cue, sum] = e, inside = h => h[3] == null && v.t[h[0]] >= from && v.t[h[0]] < to; let j = cue; while (j < cue + 2 && j + 1 < v.t.length && v.t[j + 1] - v.t[cue] <= 8) j++;
+    const [from, to, cue, sum] = e, inside = h => h[3] == null && v.t[h[0]] >= from && v.t[h[0]] < to, [at, said, key] = shown1(v, e, words); let j = at; while (j < at + 2 && j + 1 < v.t.length && v.t[j + 1] - v.t[at] <= 8) j++;
     const best = Math.max(0, ...out.filter(inside).map(h => h[2]));
-    out = out.filter(h => !inside(h)); out.push([cue, j, one ? Math.max(best, 2.6) : 4 + g, sum, 0, from]);
+    out = out.filter(h => !inside(h)); out.push([at, j, one ? Math.max(best, 2.6) : 4 + g, sum, 0, said && (one || v.t[at] - from > 60) ? v.t[at] : from, key]);
   }
   return out;
+}
+// 에피소드에서 보여 줄 대사: 검색어가 나온 대사를 먼저 고른다. [대사 번호, 대사에 나왔는지, 대사·요약에 없을 때 맞은 키워드]
+function shown1(v, [from, to, cue, sum, keys], words) {
+  const body = words.length > 1 ? words.filter(w => !member(w)) : words, sets = body.map(alts); let at = cue, best = 0;
+  const count = i => { const l = v.lines[i].toLowerCase(); return sets.reduce((n, a) => n + Math.max(0, ...a.map(x => grade(l, x, true))), 0); };
+  for (let i = cue; i <= cue + 2 && i < v.t.length && v.t[i] - v.t[cue] <= 8; i++) if (count(i)) return [cue, false];
+  for (let i = 0; i < v.t.length && v.t[i] < to; i++) if (v.t[i] >= from) { const n = count(i); if (n > best) { best = n; at = i; } }
+  if (best) return [at, true];
+  const all = sets.flat(), text = norm(sum); if (all.some(x => text.includes(x))) return [cue, false];
+  return [cue, false, keys.split(/[|,]/).map(k => k.trim()).find(k => all.some(x => norm(k).includes(x)))];
 }
 // 에피소드가 검색어를 모두 담고 있는지. 주인공이면 1, 같이 나온 멤버면 0.6, 요약·키워드에 있으면 1, 그 구간 대사에만 있으면 0.5
 const JOSA = /^(이|가|은|는|을|를|의|에|도|와|과|랑|이랑|로|으로|만|까지|부터|에서|에게|한테|하고|이라고|라고|다|한|하는|하기|해|했)?$/;
@@ -253,10 +263,11 @@ function top(v, n) {
   l.append(out('', 'LiveCap ↗', `${BASE}/watch/?stream=${encodeURIComponent(v.id)}`), out('', 'YouTube ↗', link(v)));
   t.append(l, el('h3', '', cut(v.title))); h.append(d, t); return h;
 }
-function speech(v, [i, j, level, label, , from], words) {
+function speech(v, [i, j, level, label, , from, key], words) {
   const c = el('div', 'hit'), left = el('div', 'left'), right = el('div'), lines = el('dl', 'lines'), say = el('button', 'say', '앞뒤 대화'); v.lines ??= v.x.split('\n');
   left.append(out('play', '▶ ' + hms(from ?? v.t[i]), link(v, from ?? v.t[i]))); if (level === 1) left.append(el('small', '', '가까운 대사'));
   if (label) right.append(el('p', 'label', label));
+  if (key) right.append(el('p', 'why', `대사에는 없지만 ‘${key}’ 장면이에요`));
   const quote = el('dl', 'quote'), to = Math.min(j, i + 7);
   for (let k = i; k <= to; k++) { const dd = marked(v.lines[k], words), w = WHO[v.s[k]]; if (w) { const n = el('span', 'who'), dot = el('i'); dot.style.background = w[1]; n.append(dot, w[0]); dd.prepend(n); } quote.append(dd); }
   lines.hidden = true; say.setAttribute('aria-expanded', 'false');
