@@ -200,7 +200,7 @@ function grade(raw, w, alone) {
   const part = m[0].split(/\s+/); if (SOLID.has(w) || part.at(-1).length > 1) return 3.5;
   return part.length === 2 && part[0].length > 1 && /^(이|가|은|는|을|를|의|에|도|만|이나|이랑|에서|으로|이야|이에요|이예요|이요|이다|이네|이지|인데|입니다|이라고|이냐)?([^\p{L}\p{N}]|$)/u.test(raw.slice(m.index + m[0].length)) ? 3.5 : 0;
 }
-function find(v, words) {
+function find(v, words, plan) {
   const s = v.n ??= norm(v.x); v.lines ??= v.x.split('\n');
   const at = (w, k, ev, alone) => { let ln = 0, p = 0, last = -1; for (let i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + w.length)) { for (let nl; (nl = s.indexOf('\n', p)) >= 0 && nl < i; p = nl + 1) ln++; if (ln === last) continue; last = ln; const g = grade(v.lines[ln].toLowerCase(), w, alone); if (g) ev.push([ln, k, g]); } };
   const hits = [], one = words.length === 1;
@@ -225,7 +225,7 @@ function find(v, words) {
   }
   // 에피소드가 맞으면 그 안의 대사들을 하나로 묶고 요약을 붙인다
   for (const e of EP[v.id] || []) {
-    const g = fits(v, e, words); if (!g) continue;
+    const g = fits(v, e, words, plan); if (!g) continue;
     const [from, to, cue, sum] = e, inside = h => h[3] == null && v.t[h[0]] >= from && v.t[h[0]] < to, [at, said, key] = shown1(v, e, words); let j = at; while (j < at + 2 && j + 1 < v.t.length && v.t[j + 1] - v.t[at] <= 8) j++;
     const best = Math.max(0, ...out.filter(inside).map(h => h[2]));
     out = out.filter(h => !inside(h)); out.push([at, j, one ? Math.max(best, 2.6) : 4 + g, sum, 0, said && (one || v.t[at] - from > 60) ? v.t[at] : from, key]);
@@ -237,7 +237,7 @@ function shown1(v, [from, to, cue, sum, keys], words) {
   const body = words.length > 1 ? words.filter(w => !member(w)) : words, sets = body.map(alts); let at = cue, best = 0;
   const count = i => { const l = v.lines[i].toLowerCase(); return sets.reduce((n, a) => n + Math.max(0, ...a.map(x => grade(l, x, true))), 0); };
   for (let i = cue; i <= cue + 2 && i < v.t.length && v.t[i] - v.t[cue] <= 8; i++) if (count(i)) return [cue, false];
-  for (let i = 0; i < v.t.length && v.t[i] < to; i++) if (v.t[i] >= from) { const n = count(i); if (n > best) { best = n; at = i; } }
+  for (let i = firstLine(v.t,from); i < v.t.length && v.t[i] < to; i++) { const n = count(i); if (n > best) { best = n; at = i; } }
   if (best) return [at, true];
   const all = sets.flat(), text = norm(sum); if (all.some(x => text.includes(x))) return [cue, false];
   return [cue, false, keys.split(/[|,]/).map(k => k.trim()).find(k => all.some(x => norm(k).includes(x)))];
@@ -263,20 +263,36 @@ function gist(raw) {
 }
 // 에피소드가 검색어를 모두 담고 있는지. 주인공이면 1, 같이 나온 멤버면 0.6, 요약·키워드에 있으면 1, 그 구간 대사에만 있으면 0.5
 const JOSA = /^(이|가|은|는|을|를|의|에|도|와|과|랑|이랑|로|으로|만|까지|부터|에서|에게|한테|하고|이라고|라고|다|한|하는|하기|해|했)?$/;
-function fits(v, e, words) {
+// 재시도마다 한 번만 계산하고 같은 낱말 목록을 모든 방송에 재사용한다.
+function matchPlan(words) {
+  const who = words.map(w => words.length > 1 && member(w)), body = words.filter((w, k) => !who[k]);
+  const mean = words.length > 1 && body.length ? body.reduce((n,w) => n + weigh(w),0) / body.length : 1;
+  return words.map((w,k) => {
+    const st = stem(w);
+    return { person:who[k], g:who[k] || words.length < 2 ? mean : weigh(w),
+      same:[...new Set([...alts(w), ...(words.length > 1 ? [st] : [])])],
+      nearby:LIKE.filter(l => l.includes(w) || l.includes(st)) };
+  });
+}
+// t는 오름차순. 같은 초의 첫 줄도 포함한다.
+function firstLine(t, sec) {
+  let lo=0, hi=t.length;
+  while (lo<hi) { const mid=(lo+hi)>>>1; if (t[mid]<sec) lo=mid+1; else hi=mid; }
+  return lo;
+}
+function fits(v, e, words, plan) {
   const text = e.text ??= norm(e[3] + '|' + e[4]), tags = e.tags ??= [...new Set((e[3] + '|' + e[4]).toLowerCase().split(/[|\s,.·'"?!]+/).filter(Boolean))];
   let sum = 0, all = 0, solid = false, miss = Math.floor((words.length - 1) / 3);      // 네 낱말부터는 하나쯤 안 맞아도 된다
-  const who = words.map(w => words.length > 1 && member(w)), body = words.filter((w, k) => !who[k]), mean = words.length > 1 && body.length ? body.reduce((n, w) => n + weigh(w), 0) / body.length : 1;
-  for (const [k, w] of words.entries()) {
-    const g = who[k] || words.length < 2 ? mean : weigh(w); all += g;
-    if (who[k]) { const n = WHO[who[k]][0]; if (e[5].includes(n)) sum += g; else if (e[6].includes(n)) sum += .6 * g; else if (e[5].includes('PLAVE')) sum += .3 * g; else return 0; continue; }
+  for (const [k,w] of words.entries()) {
+    const {person,g,same,nearby}=plan[k]; all+=g;
+    if (person) { const n = WHO[person][0]; if (e[5].includes(n)) sum += g; else if (e[6].includes(n)) sum += .6 * g; else if (e[5].includes('PLAVE')) sum += .3 * g; else return 0; continue; }
     if (/^(언변|말솜씨|말빨|청산유수|말을?잘[한해하했])$/.test(w)) { if (!TALK.test(e[3] + '|' + e[4])) return 0; sum += g; solid = true; continue; }
-    const same = [...new Set([...alts(w), ...(words.length > 1 ? [stem(w)] : [])])];
+
     if (same.some(x => x.length > 2 && text.includes(x) || tags.some(k => k.startsWith(x) && JOSA.test(k.slice(x.length)))) || /^(두|세|네|\d+)번$/.test(w) && same.some(x => grade(e[3], x, true) >= 3.5)) { sum += g; solid = true; continue; }
     if (words.length < 2) return 0;
-    const st = stem(w); e.hint ??= HINT.filter(h => h[0].test(text)).map(h => h[1]).join('|');
-    if (w.length > 1 && (e.hint && same.some(x => x.length > 1 && e.hint.includes(x)) || LIKE.some(l => l.some(x => x === w || x === st) && l.some(x => tags.some(k => k.startsWith(x) && (x.length > 1 || JOSA.test(k.slice(x.length)))))))) { sum += .85 * g; solid = true; continue; }
-    e.said ??= v.lines.filter((l, i) => v.t[i] >= e[0] && v.t[i] < e[1]).map(l => l.toLowerCase());
+    e.hint ??= HINT.filter(h => h[0].test(text)).map(h => h[1]).join('|');
+    if (w.length > 1 && (e.hint && same.some(x => x.length > 1 && e.hint.includes(x)) || nearby.some(l => l.some(x => tags.some(k => k.startsWith(x) && (x.length > 1 || JOSA.test(k.slice(x.length)))))))) { sum += .85 * g; solid = true; continue; }
+    e.said ??= v.lines.slice(firstLine(v.t,e[0]),firstLine(v.t,e[1])).map(l => l.toLowerCase());
     if (same.some(x => x.length > 1 && e.said.some(l => grade(l, x, true) >= 3.5))) { sum += .5 * g; continue; }
     if (miss-- <= 0) return 0;
   }
@@ -422,6 +438,95 @@ function home(on) {
   if (on) shelf(h);
 }
 function render() { $('out').append(...groups.slice(shown, shown + 20).map(card)); shown += 20; $('more').hidden = shown >= groups.length; }
+// 원래 결과를 유지하고, 병합이 끝난 뒤에만 보충한다.
+// 등록된 여러 단어 검색 문구가 정확히 일치할 때만, 병합에서 누락된 에피소드를 보충한다.
+// 기존 자막·요약·타임스탬프는 덮어쓰지 않는다. 연도·화자·주인공 필터를 동일하게 적용한다.
+// 조합명·별명·곡명·팬덤 용어는 기존 에피소드 순위를 유지한다.
+const FAN_TERMS = [...new Set([
+  ...Object.keys(DUO), ...Object.keys(ONEWAY),
+  ...ALIAS.slice(0, ALIAS.findIndex(a=>a.includes('외갓집'))).flat(),
+  ...'예준 노아 밤비 은호 하민 봉구 남리더 깜고 남예준 한노아 채밤비 도은호 유하민 예주니 하미니 함냥이 말랑이 차늑왕 뾱이 뾰기 윌리엄 댄라즈 쫄보즈 냥냥즈 헬스즈 동생즈 수장즈 막내즈 래퍼즈 댕댕즈 맏막즈 코레오즈 유인원즈 초딩즈 애니멀즈 보컬즈 한노라인 남예라인 플레이브 플리 plave plli yejun noah bamby eunho hamin 블래스트 vlast 테라 카엘룸 아스테룸 므메미무 논중화물 평플 잠기돌 우리영화 밤린 함니 노은하 노은밤 노은 은하즈 밤다링 두두먼 예로롱 도교수 밤라인 노예라인 은호개론 도라이브 뿌둥이 플둥이 흥흥흥 여섯여름'.split(' ')
+])];
+function captionFirst(raw, words) {
+  const key = norm(raw).replace(/[!?.,~]+$/, '');
+  if (!/\s/.test(raw) || key.length < 3 || words.some(member) || FAN_TERMS.some(x => key.includes(x))) return;
+  const front = [], rest = [];
+  for (const g of groups) {
+    const v = g.v, yes = [], no = [], has = i => norm(v.lines[i]).includes(key);
+    for (const h of g.hits) {
+      let at = -1; for (let i = h[0]; i <= h[1]; i++) if (has(i)) { at = i; break; }
+      // 요약으로 묶인 장면이면 그 안의 다른 대사에 그 말이 있는지도 보고, 있으면 그 대사를 보여 준다
+      const e = at < 0 && h[3] && (EP[v.id] || []).find(e => e[3] === h[3] && v.t[h[0]] >= e[0] && v.t[h[0]] < e[1]);
+      if (e) for (let i = firstLine(v.t, e[0]); i < v.t.length && v.t[i] < e[1]; i++) if (has(i)) {
+        at = i; let j = i; while (j < i + 2 && j + 1 < v.t.length && v.t[j + 1] - v.t[i] <= 8) j++;
+        h[0] = i; h[1] = j; h[6] = undefined; if (v.t[i] - e[0] > 60) h[5] = v.t[i]; break;
+      }
+      (at < 0 ? no : yes).push(h);
+    }
+    if (yes.length) { g.hits = yes.concat(no); front.push(g); } else rest.push(g);
+  }
+  if (front.length) groups = front.concat(rest);
+}
+function addListed(raw, words, year, by) {
+  const exact = norm(raw);
+  if (exact.length<4 || words.length<2) return 0;
+  let added=0;
+  for (const v of V) {
+    if (!v.date.startsWith(year)) continue;
+    for (const e of EP[v.id] || []) {
+      const [from,to,i,label,keys]=e;
+      if (!(e.text ??= norm(label+'|'+keys)).includes(exact)) continue;
+      if (!keys.split('|').some(k=>/\s/.test(k) && norm(k)===exact)) continue;
+      if (v.t[i]==null || v.t[i]<from || v.t[i]>=to) continue;
+      let g=groups.find(x=>x.v===v);
+      if (g?.hits.some(h=>h[3]===label || (v.t[h[0]]>=from && v.t[h[0]]<to) || h[5]===from)) continue;
+      let j=i;
+      while (j<i+2 && j+1<v.t.length && v.t[j+1]-v.t[i]<=8) j++;
+      if (!by(v,i,j)) continue;
+      if (!g) {
+        g={v,hits:[],words:[...new Set(words.flatMap(w=>member(w)?CALLED[member(w)]:alts(w)))],best:4.7,top:1};
+        groups.push(g);
+      }
+      g.hits.push([i,j,4.7,label,0,from]); added++;
+    }
+  }
+  return added;
+}
+function preferPhrase(groups, raw, words, core) {
+  if (words.length<2) return;
+  const exact=norm(raw), compact=core.join('');
+  const phrases=new Set();
+  if (core.length>=2) {
+    for (const [k,w] of core.entries()) {
+      if (member(w)) continue;
+      const variants=LIKE.find(a=>a.includes(w)) || [];
+      for (const x of variants) {
+        if (x===w) continue;
+        const copy=core.slice();copy[k]=x;phrases.add(copy.join(''));
+      }
+    }
+  }
+  for (const g of groups) {
+    let changed=false;
+    for (const h of g.hits) {
+      if (!h[3]) continue;
+      const e=EP[g.v.id]?.find(e=>e[3]===h[3] && e[0]<=g.v.t[h[0]] && g.v.t[h[0]]<e[1]);
+      if (!e) continue;
+      let bonus=0;
+      for (const phrase of e[4].split('|')) {
+        const p=norm(phrase);
+        if (p===exact) {bonus=.72;break;}
+        if (p===compact && core.length>=2) bonus=Math.max(bonus,.24);
+        else if (phrases.has(p)) bonus=Math.max(bonus,.075);
+      }
+      if (bonus) { h[2]+=bonus;changed=true; }
+    }
+    if (changed) {
+      g.hits.sort((a,b)=>b[2]-a[2]);
+      g.best=g.hits[0][2];g.top=g.hits.filter(h=>h[2]===g.best).length;
+    }
+  }
+}
 function search() {
   if (mode === 'story') { $('rel').hidden = true; home(false); return showStory(); }
   $('note').hidden = true;
@@ -442,8 +547,8 @@ function search() {
     for (const [v, hits] of m) { hits.sort((a, b) => b[4] - a[4] || a[0] - b[0]); groups.push({ v, hits, words: [new RegExp(topic.rx, 'g')], best: hits[0][4], top: 0 }); total += hits.length; }
     groups.sort((a, b) => V.indexOf(a.v) - V.indexOf(b.v));
   } else {
-    const run = words => { groups = []; total = 0; const mark = [...new Set(words.length > 1 ? words.flatMap(w => member(w) ? CALLED[member(w)] : alts(w)) : words.flatMap(alts))].map(w => SHOW[w] || w); for (const v of V) if (v.date.startsWith(y)) {
-      const hits = find(v, words).filter(h => by(v, h[0], h[1]));
+    const run = words => { const plan=matchPlan(words); groups = []; total = 0; const mark = [...new Set(words.length > 1 ? words.flatMap(w => member(w) ? CALLED[member(w)] : alts(w)) : words.flatMap(alts))].map(w => SHOW[w] || w); for (const v of V) if (v.date.startsWith(y)) {
+      const hits = find(v, words, plan).filter(h => by(v, h[0], h[1]));
       if (hits.length) { hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); groups.push({ v, hits, words: mark, best: hits[0][2], top: hits.filter(h => h[2] === hits[0][2]).length }); total += hits.length; }
     } };
     run(words);
@@ -461,10 +566,13 @@ function search() {
     const [core, said] = gist(raw);
     if (words.length > 1 && core.join() !== words.join() && (said || !groups.some(g => g.best >= 4.95))) more(core, said ? 2.5 : 0);
     if (!total && words.length > 1 && words.some(w => DUO[w])) more([...new Set(words.flatMap(w => DUO[w] || [w]))], 0);
+    total+=addListed(raw,words,y,by);
+    if (o==='auto') preferPhrase(groups,raw,words,core);
   }
   groups.sort((a, b) => b.v.date.localeCompare(a.v.date));
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
   if (o === 'old') groups.reverse(); if (o === 'many') groups.sort((a, b) => b.hits.length - a.hits.length);
+  if (!topic && o==='auto') captionFirst(raw,words);
   switcher(raw, topic);
   if (!total && !topic) { const near = similar(raw, y); if (near.length) { $('rel').hidden = false; $('rel').replaceChildren('혹시 이 말인가요?', ...near.map(w => { const b = el('button', '', w); b.onclick = () => ask(w); return b; })); } }
   if (total) found1(raw); else sure = false;
