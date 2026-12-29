@@ -5,6 +5,7 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#e2d9ff">
 <link rel="canonical" href="https://plavefinder.github.io/">
+<link rel="alternate" hreflang="ko" href="https://plavefinder.github.io/"><link rel="alternate" hreflang="ja" href="https://plavefinder.github.io/jp/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="PLAVE Live Finder"><meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="그거 언제 얘기했더라? | PLAVE Live Finder"><meta property="og:description" content="단어나 주제를 검색하면 플레이브 라이브 어느 방송 몇 분에 나온 얘기인지 찾아줘요. 비공식 팬 페이지."><meta property="og:url" content="https://plavefinder.github.io/">
 <meta property="og:image" content="https://plavefinder.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="행성 모양 돋보기와 다섯 색 말풍선, 그거 언제 얘기했더라?">
@@ -24,6 +25,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 .star{float:right;width:44px;height:44px;margin:-9px -10px 0 2px;padding:0;border:0;background:none;color:var(--sub);cursor:pointer}.star svg{display:block;width:23px;height:23px;margin:auto;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}.star[aria-pressed=true]{color:light-dark(#f2a200,#ffc63d)}.star[aria-pressed=true] svg{fill:currentColor}
 #home .saved{display:block;background:var(--card);border-radius:16px;box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}#home .saved>div{gap:0 11px;flex-wrap:nowrap;align-items:center;padding:9px 4px 9px 12px}#home .saved>div+div{border-top:1px solid var(--line)}.saved .play{flex:none;min-width:86px;padding:0 9px;font-size:14px}.saved p{flex:1;min-width:0;margin:0;font-size:15px;line-height:1.45}.saved small{display:block;color:var(--sub);font-size:13px}.saved b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:600;overflow-wrap:anywhere}#home .saved .del{flex:none;width:40px;padding:0;background:none;box-shadow:none;color:var(--sub);font-size:19px;font-weight:400}
 #home .saved>div{flex-wrap:wrap}#home .saved .see{display:block;width:100%;min-height:44px;padding:0;background:none;box-shadow:none;border-radius:6px;text-align:left;white-space:normal;font-size:15px;line-height:1.45}.see i{font-style:normal;color:var(--link);margin-left:4px;text-decoration:underline;text-underline-offset:3px}.see[aria-expanded=true] b{-webkit-line-clamp:none}#home .saved .lines{flex:0 0 100%;box-sizing:border-box;grid-template-columns:64px minmax(0,1fr);margin:8px 0 4px;padding-right:10px}
+.side{display:flex;align-items:center;gap:10px;flex:none}.lang{display:flex;align-items:center;min-height:36px;padding:0 10px;border-radius:10px;background:var(--chip);color:var(--link);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.quote .ko{font-size:14px;color:var(--sub)}
 #who{width:112px}@media(max-width:480px){#who{width:110px;padding-left:8px;padding-right:2px;font-size:13px}}
 #home .copy{display:block;margin:12px auto 0;padding:0 22px;color:var(--link);border:1.5px solid var(--line)}#home .copy.ok{background:var(--ac);color:#fff}
 </style></head><body><div class="wrap">
@@ -49,7 +51,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 .hero svg{top:0;width:140px;right:8px}.hm{fill:light-dark(#2b2b3d,#0c0c16);stroke:light-dark(#0000,#c9cbe8);stroke-width:1.2}.lead{display:none}.logo{display:flex;align-items:center;gap:6px}.logo img{margin-right:3px}
 @media(min-width:760px){.hero{padding:52px 34px 28px}.hero h2{font-size:38px;margin:0 340px 8px 0}.lead{display:block;margin:0 340px 46px 0;font-size:17px;color:light-dark(#4b4e6d,#c9cbe8)}.hero svg{width:300px;right:26px;top:10px}}
 </style>
-<header class="top"><h1><a class="logo" id="logo" href="./" title="처음으로"><img src="icon.svg" alt="" width="30" height="30">PLAVE <b>Live Finder</b></a></h1><span id="info">자막을 여는 중…</span></header>
+<header class="top"><h1><a class="logo" id="logo" href="./" title="처음으로"><img src="icon.svg" alt="" width="30" height="30">PLAVE <b>Live Finder</b></a></h1><div class="side"><span id="info">자막을 여는 중…</span><a class="lang" href="jp/" lang="ja" hreflang="ja">日本語</a></div></header>
 <section class="hero" aria-label="자막 검색">
 <h2>그거 언제 얘기했더라?</h2>
 <svg viewBox="0 0 420 275" aria-hidden="true"><g transform="translate(210 132) scale(1.02)"><defs><radialGradient id="h" cx=".34" cy=".28" r=".85"><stop offset="0" stop-color="#c3b6ff"/><stop offset=".55" stop-color="#8d7ae8"/><stop offset="1" stop-color="#5a46c4"/></radialGradient></defs>
@@ -126,12 +128,19 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 <script>
 {
 const BASE = 'https://plave.livecap.vlast.com', $ = id => document.getElementById(id);
+// 일본어판(jp/)은 tools/ja.py가 이 파일로 만들고, 앞에 window.PAGE를 넣는다. 한국어판에서는 JA가 항상 false
+const P = window.PAGE, JA = !!P, KEY = { 1: '예준', 2: '노아', 3: '밤비', 4: '은호', 5: '하민' };
+let book = JA ? 'ja' : 'ko';               // 지금 찾는 자막. 일본어판에서도 한글로 찾으면 'ko'
+const J = () => book === 'ja';
 const WHO = { 1: ['예준', '#0096ff'], 2: ['노아', '#7800ff'], 3: ['밤비', '#f775ff'], 4: ['은호', '#df2e2e'], 5: ['하민', '#000'] };
 let TOPICS = [], open = null;
 let topic = null, plain = false, back = null;      // back: 단어 검색으로 넘어가기 전에 보던 모음
 let mode = 'word', sample = null, job = null, found = null;
 let V = [], groups = [], shown = 0, needle = '', timer;
-const norm = s => s.toLowerCase().replace(/[^\S\n]+/g, '');
+if (JA) for (const k in P.who) WHO[k][0] = P.who[k];
+const jnorm = s => s.normalize('NFKC').toLowerCase().replace(/[^\S\n]+|[、。・！？!?…「」『』（）()〜~♪"'“”‘’,.]/g, '');
+const norm = s => J() ? jnorm(s) : s.toLowerCase().replace(/[^\S\n]+/g, '');
+const body1 = v => { if (!JA) return v.lines ??= v.x.split('\n'); const b = v.B.ja; return b.lines ??= b.x.split('\n'); };      // 화면에 보여 줄 대사
 const hms = s => { const h = s / 3600 | 0, m = (s / 60 | 0) % 60, z = n => String(n).padStart(2, '0'); return h ? `${h}:${z(m)}:${z(s % 60)}` : `${m}:${z(s % 60)}`; };
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const link = (v, s) => v.yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(v.yt)}${s == null ? '' : `&t=${Math.max(0, s - 2)}s`}` : `${BASE}/watch/?stream=${encodeURIComponent(v.id)}`;
@@ -149,6 +158,7 @@ function marked(text, words = [needle]) {
 // 검색어 다듬기: 군말은 빼고, 조사와 어미는 떼어 낸다
 const FILLER = /^(썰|얘기|이야기|한거|했던거|하는거|거|것|방송|영상|장면|말한거|관련|언제|라이브|때)$/;
 function terms(raw) {
+  if (J()) return jterms(raw);
   if (ALIAS.some(a => a.includes(norm(raw).replace(/[!?]+$/, ''))) || ONEWAY[norm(raw).replace(/[!?]+$/, '')]) return [norm(raw).replace(/[!?]+$/, '')];
   const all = raw.split(/\s+/).map(w => { const n = norm(w); return n.replace(/^[!?.,~"'“”]+|[!?.,~"'“”]+$/g, '') || n; }).filter(Boolean), kept = all.filter(w => !FILLER.test(w)), use = kept.length ? kept : all;
   return [...new Set(use.length > 1 ? use.map(w => {
@@ -160,7 +170,8 @@ function terms(raw) {
 // 멤버 이름은 "그 멤버가 한 말"로도 찾는다
 const NAME = [[1, /^((남)?예준(이|님)?|남리더)$/], [2, /^(한)?노아(님)?$/], [3, /^((채)?밤비|(채)?봉구)(님)?$/], [4, /^(도)?은호(님)?$/], [5, /^((유)?하민(이|님)?|깜고)$/]];
 const CALLED = { 1: ['예준', '남리더'], 2: ['노아'], 3: ['밤비', '봉구'], 4: ['은호'], 5: ['하민', '깜고'] };   // 대사에서 그 멤버를 부르는 말
-const member = w => { const x = w.length > 2 ? w.replace(/(이가|이는|이의|이랑|이도|가|는|의|랑|도|를|한테)$/, '') : w; return NAME.find(([, r]) => r.test(x) || r.test(w))?.[0]; };
+const called = id => J() ? P.called[id] : CALLED[id];
+const member = w => { if (J()) return jmember(w); const x = w.length > 2 ? w.replace(/(이가|이는|이의|이랑|이도|가|는|의|랑|도|를|한테)$/, '') : w; return NAME.find(([, r]) => r.test(x) || r.test(w))?.[0]; };
 // 같은 뜻으로 쓰는 말
 const ALIAS = [
   // 플레이브 곡: 자막에는 영어로도, 들리는 대로도 적혀 있다
@@ -178,16 +189,58 @@ const ONEWAY = { 세기세기: ['그느낌이세게세게'], 팡개팡개: ['상
 const SHOW = { 상황을파악한게맞아요: '파악한게', 그느낌이세게세게: '세게세게' };      // 찾을 때는 긴 말로, 노란 표시는 이만큼만
 const NUM = { 두번: ['2번'], 세번: ['3번'] };
 const SOLID = new Set([...Object.keys(NUM), ...ALIAS.flat(), ...Object.values(ONEWAY).flat()]);      // 사전에 있는 말은 끝이 한 글자로 떨어져 있어도 믿는다
-const alts = w => [w, ...(ALIAS.find(a => a.includes(w)) || []).filter(x => x !== w && x !== '아아'), ...(ONEWAY[w] || []), ...(NUM[w] || [])];
+const alts = w => J() ? jalts(w) : [w, ...(ALIAS.find(a => a.includes(w)) || []).filter(x => x !== w && x !== '아아'), ...(ONEWAY[w] || []), ...(NUM[w] || [])];
 // 똑같은 말이 없을 때만 쓰는 느슨한 검색어: 말끝을 떼고 군말을 뺀다
 const LOOSE = /^(싶어|싶다|싶은|있어|있는|없어|없는|하는|한|했던|했어|법|방법|진짜|제일|가장|너무|처음|첫|못|안|좀|같이|그때|나|내|제|제가|내가|우리|뭐|어떤|무슨|왜|것|거|중에|때문에|이유)$/;
-const stem = w => { const x = w.replace(/(고싶.*|했었.*|했던|했다|했어|했을|하는|하고|하다|해서|하면|으면|었던|았던|였던|었다|았다|었어|았어|어서|아서|는데|던|는|은|을|를|이|가|고|다|면|기)$/, ''); return x.length > 1 ? x : w; };
-function loosen(words) { const k = words.filter(w => member(w) || !LOOSE.test(w)), u = [...new Set((k.length ? k : words).map(w => member(w) ? w : stem(w)))]; return u.join() === words.join() ? null : u; }
+const stem = w => { if (J()) return w; const x = w.replace(/(고싶.*|했었.*|했던|했다|했어|했을|하는|하고|하다|해서|하면|으면|었던|았던|였던|었다|았다|었어|았어|어서|아서|는데|던|는|은|을|를|이|가|고|다|면|기)$/, ''); return x.length > 1 ? x : w; };
+function loosen(words) { if (J()) return jsplit(words); const k = words.filter(w => member(w) || !LOOSE.test(w)), u = [...new Set((k.length ? k : words).map(w => member(w) ? w : stem(w)))]; return u.join() === words.join() ? null : u; }
+
+// ---- 일본어 검색: 띄어쓰기가 없어서 멤버 이름·사전의 말·가타카나·한자 덩어리로 나눈다 ----
+const kata = s => s.replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 96)), hira = s => s.replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96));
+const KANA = /^[ァ-ヶー]+$/, KANJI = /[一-龠々〆]/;
+let TERM = new Map(), CUTS = [];           // 사전: 일본어 표기 → 번호. 번역이 제각각인 말도 한국어 자막이 같은 줄이면 찾는다
+const jmember = w => { const x = kata(w).replace(/(サン|クン|チャン|君)$/, ''); for (const k in P.names) if (P.names[k].includes(x)) return k; };
+function setTerms(list) {
+  TERM = new Map(); list.forEach((ws, i) => ws.forEach(w => TERM.set(kata(jnorm(w)), i))); M.terms = list;
+  CUTS = [...new Set([...TERM.keys(), ...Object.values(P.names).flat()])].sort((a, b) => b.length - a.length);
+}
+const seg = window.Intl?.Segmenter ? new Intl.Segmenter('ja', { granularity: 'word' }) : null;
+function jterms(raw) {
+  if (TERM.has(kata(jnorm(raw)))) return [jnorm(raw)];
+  const out = [];
+  const cut = t => {                       // 이름과 사전의 말부터 떼어 낸다
+    if (!t) return; const k = kata(t);
+    for (const c of CUTS) for (let i = k.indexOf(c); i >= 0; i = k.indexOf(c, i + 1)) if (!KANA.test(c) || !/[ァ-ヶー]/.test(k[i - 1] || '') && (c.length > 3 || jmember(c) || !/[ァ-ヶー]/.test(k[i + c.length] || ''))) { cut(t.slice(0, i)); out.push(t.slice(i, i + c.length)); return cut(t.slice(i + c.length).replace(/^(さん|くん|ちゃん|君)/, '')); }
+    const parts = t.match(/[ァ-ヶー]+|\d+[一-龠々〆%]+|[a-z0-9:&+]+|[一-龠々〆][一-龠々〆ぁ-ゖ]*|[ぁ-ゖー]+|[^\s]/g) || [];
+    for (const p of parts) if (seg && /[ぁ-ゖ]/.test(p)) out.push(...[...seg.segment(p)].filter(x => x.isWordLike).map(x => x.segment)); else out.push(p);
+  };
+  for (const t of raw.normalize('NFKC').toLowerCase().split(/[\s、。・！？!?…「」『』（）()〜~♪"'“”,.]+/)) if (TERM.has(kata(t)) || jmember(t)) out.push(t); else cut(t);
+  const all = [...new Set(out.filter(Boolean))], weak = w => !jmember(w) && !TERM.has(kata(w)) && (/^[ぁ-ゖー]{1,2}$/.test(w) || P.filler.includes(w)), kept = all.filter(w => !weak(w));
+  return kept.length ? kept : [jnorm(raw)];
+}
+function jalts(w) {
+  const o = [w, kata(w), hira(w)], i = TERM.get(kata(w)); if (i != null) o.push(...M.terms[i].map(jnorm));
+  const m = w.match(/^([一-龠々〆]+)[ぁ-ゖ]+$/); if (m) o.push(m[1]); const p = jmember(w); if (p) o.push(...P.called[p]);      // 踊る·踊った → 踊
+  return [...new Set(o)];
+}
+function jgrade(raw, w) {
+  const n = jnorm(raw); let best = 0;
+  for (let k = n.indexOf(w); k >= 0; k = n.indexOf(w, k + 1)) { if (!KANA.test(w) || !/[ァ-ヶー]/.test(n[k - 1] || '') && !/[ァ-ヶー]/.test(n[k + w.length] || '')) return 4; best = 2.5; }
+  return best;
+}
+const jhit = (v, w) => { const i = TERM.get(kata(w)); return i == null ? [] : v.m?.[i] || []; };
+// 하나도 없을 때: シャワーダンス처럼 붙여 쓴 가타카나를 둘로 나눠 본다
+function jsplit(words) {
+  let done = false; const has = w => { let n = 0; for (const v of V) if (v.x && (v.n ??= norm(v.x)).includes(w)) n++; return n; };
+  const u = words.flatMap(w => { if (jmember(w) || !KANA.test(w) || w.length < 4 || has(w)) return [w]; let best = null, top = 0; for (let i = 2; i <= w.length - 2; i++) { const s = Math.min(has(w.slice(0, i)), has(w.slice(i))); if (s > top) { top = s; best = [w.slice(0, i), w.slice(i)]; } } if (best) done = true; return best || [w]; });
+  return done ? [...new Set(u)] : null;
+}
 
 const LET = /[\p{L}\p{N}]/u, rxs = new Map();
 const spaced = w => { if (!rxs.has(w)) rxs.set(w, new RegExp('(?<![\\p{L}\\p{N}])' + [...w].map(c => c.replace(/[\\^$.*+?()[\]{}|\/]/, '\\$&')).join('\\s*'), 'u')); return rxs.get(w); };
 // 4: 낱말 첫머리부터 그대로, 3.5: 띄어쓰기만 다름, 2.5: 다른 낱말 속에 들어 있음, 0: 우연히 이어진 글자
 function grade(raw, w, alone) {
+  if (J()) return jgrade(raw, w);
   let best = 0;
   for (let k = raw.indexOf(w); k >= 0; k = raw.indexOf(w, k + 1)) {
     const head = !k || !LET.test(raw[k - 1]);
@@ -202,7 +255,7 @@ function grade(raw, w, alone) {
 }
 function find(v, words, plan) {
   const s = v.n ??= norm(v.x); v.lines ??= v.x.split('\n');
-  const at = (w, k, ev, alone) => { let ln = 0, p = 0, last = -1; for (let i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + w.length)) { for (let nl; (nl = s.indexOf('\n', p)) >= 0 && nl < i; p = nl + 1) ln++; if (ln === last) continue; last = ln; const g = grade(v.lines[ln].toLowerCase(), w, alone); if (g) ev.push([ln, k, g]); } };
+  const at = (w, k, ev, alone) => { let ln = 0, p = 0, last = -1; for (let i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + w.length)) { for (let nl; (nl = s.indexOf('\n', p)) >= 0 && nl < i; p = nl + 1) ln++; if (ln === last) continue; last = ln; const g = grade(v.lines[ln].toLowerCase(), w, alone); if (g) ev.push([ln, k, g]); } if (J()) for (const n of jhit(v, w)) ev.push([n, k, 4]); };
   const hits = [], one = words.length === 1;
   if (one) { const ev = []; for (const w of alts(words[0])) { const n = ev.length; at(w, 0, ev, true); if (w !== words[0]) for (const h of ev.slice(n)) h[2] -= .1; } if (/^아국가$/.test(words[0])) for (const h of ev) if (v.lines[h[0]].includes('아국가')) h[2] += .5; hits.push(...ev.map(([i, , g]) => [i, i, g])); }
   else {
@@ -210,7 +263,7 @@ function find(v, words, plan) {
     // 가까이 모여 나온 곳: 같은 대사 3, 20초 안 1
     const near = (list, ev, get) => { const last = list.map(() => -1), g = list.map(() => 0); ev.sort((a, b) => a[0] - b[0]); for (const [i, k, q] of ev) { last[k] = i; g[k] = q; const a = Math.min(...last); if (a >= 0 && v.t[i] - v.t[a] <= 20) get(a, i, Math.min(...g) < 3); } };
     const tiny = w => !/^(첫|못|안|한)$/.test(w);
-    words.forEach((w, k) => { const n = who[k] ? CALLED[who[k]] : alts(w); for (const x of n) at(x, k, ev, tiny(x)); });
+    words.forEach((w, k) => { const n = who[k] ? called(who[k]) : alts(w); for (const x of n) at(x, k, ev, tiny(x)); });
     near(words, ev, (a, i, weak) => hits.push([a, i, a === i ? weak ? 2 : 3 : 1]));
     at(needle, 0, full, false); for (const [i, , g] of full) hits.push([i, i, Math.max(g, 3.5)]);
     // 그 멤버가 직접 한 말
@@ -235,7 +288,7 @@ function find(v, words, plan) {
 // 에피소드에서 보여 줄 대사: 검색어가 나온 대사를 먼저 고른다. [대사 번호, 대사에 나왔는지, 대사·요약에 없을 때 맞은 키워드]
 function shown1(v, [from, to, cue, sum, keys], words) {
   const body = words.length > 1 ? words.filter(w => !member(w)) : words, sets = body.map(alts); let at = cue, best = 0;
-  const count = i => { const l = v.lines[i].toLowerCase(); return sets.reduce((n, a) => n + Math.max(0, ...a.map(x => grade(l, x, true))), 0); };
+  const count = i => { const l = v.lines[i].toLowerCase(); return sets.reduce((n, a) => n + Math.max(0, ...a.map(x => J() && jhit(v, x).includes(i) ? 4 : grade(l, x, true))), 0); };
   for (let i = cue; i <= cue + 2 && i < v.t.length && v.t[i] - v.t[cue] <= 8; i++) if (count(i)) return [cue, false];
   for (let i = firstLine(v.t,from); i < v.t.length && v.t[i] < to; i++) { const n = count(i); if (n > best) { best = n; at = i; } }
   if (best) return [at, true];
@@ -251,12 +304,13 @@ const TALK = /(?<![가-힣])(?:말을?\s*(?:(?:진짜|정말|되게|너무|참|�
 const weights = new Map(); let weighed;
 function weigh(w) {      // 드물게 나오는 말일수록 중요하다
   if (weighed !== EP) { weighed = EP; weights.clear(); }
-  if (!weights.has(w)) { const all = [...alts(w), stem(w)].filter(x => x.length > 1); let n = 0, k = 0; for (const id in EP) for (const e of EP[id]) { n++; if (all.some(x => (e.text ??= norm(e[3] + '|' + e[4])).includes(x))) k++; } weights.set(w, all.length ? Math.min(6, Math.max(1, Math.log((n + 1) / (k + 1)))) : 3); if (weights.size > 200) weights.delete(weights.keys().next().value); }
+  if (!weights.has(w)) { const all = [...alts(w), stem(w)].filter(x => x.length > 1 || KANJI.test(x)); let n = 0, k = 0; for (const id in EP) for (const e of EP[id]) { n++; if (all.some(x => (e.text ??= norm(e[3] + '|' + e[4])).includes(x))) k++; } weights.set(w, all.length ? Math.min(6, Math.max(1, Math.log((n + 1) / (k + 1)))) : 3); if (weights.size > 200) weights.delete(weights.keys().next().value); }
   return weights.get(w);
 }
 // 문장처럼 쓴 검색어를 핵심만 남긴다. [낱말들, 뜻으로 바꾼 말이 있는지]
 const DUO = { 베리즈: ['예준', '밤비'], 야타즈: ['밤비', '은호'], 맏형즈: ['예준', '노아'], 파국즈: ['노아', '하민'], 댕냥즈: ['은호', '하민'], 작곡즈: ['예준', '노아', '은호'], 노라인: ['노아', '은호'], 예라인: ['예준', '하민'], 쁜라인: ['노아', '밤비'] };
 function gist(raw) {
+  if (J()) return [terms(raw), false];
   let said = false; const to = w => () => { said = true; return ` ${w} `; };
   const t = raw.replace(/(?<![가-힣])말(?:을)?\s*(?:(?:진짜|정말|너무|되게|엄청|참)\s*)*잘\s*(?:한|하|해|했)[가-힣]*/g, to('말솜씨')).replace(/일본(?:에)?\s*(?:갔다|다녀|갔던|갔을)[가-힣]*(?:\s*(?:온|왔던|왔을))?/g, to('일본출장')).replace(/(두|세|네|\d+)\s*번(?!째)(?![가-힣]*호)/g, '$1번');
   const w = terms(t), k = w.filter(x => !/^(온|먹는|먹은|먹던|받은|날|중|했던|거|것|진짜|너무|하는|방송|썰|얘기|이야기|장면)$/.test(x)); return [k.some(x => !member(x)) ? k : w, said];
@@ -271,7 +325,7 @@ function matchPlan(words) {
     const st = stem(w);
     return { person:who[k], g:who[k] || words.length < 2 ? mean : weigh(w),
       same:[...new Set([...alts(w), ...(words.length > 1 ? [st] : [])])],
-      nearby:LIKE.filter(l => l.includes(w) || l.includes(st)) };
+      nearby:(J() ? P.like : LIKE).filter(l => l.includes(w) || l.includes(st)) };
   });
 }
 // t는 오름차순. 같은 초의 첫 줄도 포함한다.
@@ -285,15 +339,15 @@ function fits(v, e, words, plan) {
   let sum = 0, all = 0, solid = false, miss = Math.floor((words.length - 1) / 3);      // 네 낱말부터는 하나쯤 안 맞아도 된다
   for (const [k,w] of words.entries()) {
     const {person,g,same,nearby}=plan[k]; all+=g;
-    if (person) { const n = WHO[person][0]; if (e[5].includes(n)) sum += g; else if (e[6].includes(n)) sum += .6 * g; else if (e[5].includes('PLAVE')) sum += .3 * g; else return 0; continue; }
+    if (person) { const n = KEY[person]; if (e[5].includes(n)) sum += g; else if (e[6].includes(n)) sum += .6 * g; else if (e[5].includes('PLAVE')) sum += .3 * g; else return 0; continue; }
     if (/^(언변|말솜씨|말빨|청산유수|말을?잘[한해하했])$/.test(w)) { if (!TALK.test(e[3] + '|' + e[4])) return 0; sum += g; solid = true; continue; }
 
-    if (same.some(x => x.length > 2 && text.includes(x) || tags.some(k => k.startsWith(x) && JOSA.test(k.slice(x.length)))) || /^(두|세|네|\d+)번$/.test(w) && same.some(x => grade(e[3], x, true) >= 3.5)) { sum += g; solid = true; continue; }
+    if (J() ? same.some(x => text.includes(x)) : same.some(x => x.length > 2 && text.includes(x) || tags.some(k => k.startsWith(x) && JOSA.test(k.slice(x.length)))) || /^(두|세|네|\d+)번$/.test(w) && same.some(x => grade(e[3], x, true) >= 3.5)) { sum += g; solid = true; continue; }
     if (words.length < 2) return 0;
-    e.hint ??= HINT.filter(h => h[0].test(text)).map(h => h[1]).join('|');
-    if (w.length > 1 && (e.hint && same.some(x => x.length > 1 && e.hint.includes(x)) || nearby.some(l => l.some(x => tags.some(k => k.startsWith(x) && (x.length > 1 || JOSA.test(k.slice(x.length)))))))) { sum += .85 * g; solid = true; continue; }
+    e.hint ??= J() ? '' : HINT.filter(h => h[0].test(text)).map(h => h[1]).join('|');
+    if (w.length > 1 && (e.hint && same.some(x => x.length > 1 && e.hint.includes(x)) || nearby.some(l => l.some(x => J() ? text.includes(x) : tags.some(k => k.startsWith(x) && (x.length > 1 || JOSA.test(k.slice(x.length)))))))) { sum += .85 * g; solid = true; continue; }
     e.said ??= v.lines.slice(firstLine(v.t,e[0]),firstLine(v.t,e[1])).map(l => l.toLowerCase());
-    if (same.some(x => x.length > 1 && e.said.some(l => grade(l, x, true) >= 3.5))) { sum += .5 * g; continue; }
+    if (same.some(x => (x.length > 1 || J()) && (e.said.some(l => grade(l, x, true) >= 3.5) || J() && jhit(v, x).some(i => v.t[i] >= e[0] && v.t[i] < e[1])))) { sum += .5 * g; continue; }
     if (miss-- <= 0) return 0;
   }
   return solid ? sum / all : 0;
@@ -312,22 +366,26 @@ function top(v, n) {
   t.append(l, el('h3', '', cut(v.title))); h.append(d, t); return h;
 }
 function speech(v, [i, j, level, label, , from, key], words) {
-  const c = el('div', 'hit'), left = el('div', 'left'), right = el('div'), lines = el('dl', 'lines'), say = el('button', 'say', '앞뒤 대화'); v.lines ??= v.x.split('\n');
+  const c = el('div', 'hit'), left = el('div', 'left'), right = el('div'), lines = el('dl', 'lines'), say = el('button', 'say', '앞뒤 대화'), text = body1(v); v.lines ??= v.x.split('\n');
+  if (JA && label && !J()) label = jlabel(v, label);
   left.append(out('play', '▶ ' + hms(from ?? v.t[i]), link(v, from ?? v.t[i]))); if (level === 1) left.append(el('small', '', '가까운 대사'));
-  right.append(star(v, from ?? v.t[i], label || v.lines[i], v.t[i]));
+  right.append(star(v, from ?? v.t[i], label || text[i], v.t[i]));
   if (label) right.append(el('p', 'label', label));
   if (key) right.append(el('p', 'why', `대사에는 없지만 ‘${key}’ 장면이에요`));
   const quote = el('dl', 'quote'), to = Math.min(j, i + 7);
-  for (let k = i; k <= to; k++) { const dd = marked(v.lines[k], words), w = WHO[v.s[k]]; if (w) { const n = el('span', 'who'), dot = el('i'); dot.style.background = w[1]; n.append(dot, w[0]); dd.prepend(n); } quote.append(dd); }
+  for (let k = i; k <= to; k++) { const dd = marked(text[k], words), w = WHO[v.s[k]]; if (w) { const n = el('span', 'who'), dot = el('i'); dot.style.background = w[1]; n.append(dot, w[0]); dd.prepend(n); } quote.append(dd); }
+  const inKo = l => { for (let k = i; k <= to; k++) { const d = marked(l[k], J() ? [] : words); d.className = 'ko'; d.lang = 'ko'; quote.append(d); } };
+  if (JA && !J()) inKo(v.lines);
   lines.hidden = true; say.setAttribute('aria-expanded', 'false');
   say.onclick = async () => {
     if (v.x == null) { say.textContent = '여는 중…'; try { await loadWhole(v); } catch { say.textContent = '앞뒤 대화'; return; } }
     v.lines ??= v.x.split('\n');
-    if (!lines.childNodes.length) for (let k = 0; k < v.t.length; k++) if (v.t[k] >= v.t[i] - 15 && v.t[k] <= v.t[j] + 30) lines.append(...line(v, k, marked(v.lines[k], words)));
+    if (!lines.childNodes.length) for (let k = 0; k < v.t.length; k++) if (v.t[k] >= v.t[i] - 15 && v.t[k] <= v.t[j] + 30) lines.append(...line(v, k, marked(text[k], words)));
     lines.hidden = !lines.hidden; quote.hidden = !lines.hidden; say.textContent = lines.hidden ? '앞뒤 대화' : '접기'; say.setAttribute('aria-expanded', String(!lines.hidden));
   };
   right.append(quote, lines);
   const foot = el('div', 'keys'); foot.append(say);
+  if (JA && J()) { const ko = el('button', '', P.inKo); ko.onclick = async () => { ko.disabled = true; try { await loadB(v, 'ko'); } catch { ko.disabled = false; return; } inKo(v.B.ko.x.split('\n')); ko.remove(); }; foot.append(ko); }
   const seg = v.k?.find(k => k[0] <= i && k[1] >= i);
   if (seg) { for (const w of seg[2].split(' ')) { const b = el('button', '', '#' + w); b.onclick = () => go(w); foot.append(b); } }
   right.append(foot); c.append(left, right); return c;
@@ -359,13 +417,13 @@ function switcher(raw, topic) {
   box.hidden = !swap.textContent;
 }
 // 최근 검색어: 이 기기의 브라우저에만 저장하고 밖으로 보내지 않는다
-const RECENT = 'plave-recent', MAX = 10;
+const RECENT = JA ? 'plave-recent-ja' : 'plave-recent', MAX = 10;
 let sure = false, saveTimer;           // sure: 엔터나 버튼으로 확실히 검색한 말
 function recent() { try { const l = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(l) ? l.filter(w => typeof w === 'string').slice(0, MAX) : []; } catch { return []; } }
 function setRecent(l) { try { localStorage.setItem(RECENT, JSON.stringify(l.slice(0, MAX))); } catch {} }
 function remember(w) { w = w.trim().slice(0, 40); if (w) setRecent([w, ...recent().filter(x => norm(x) !== norm(w))]); }
 // 저장한 장면: 이것도 이 브라우저에만 남는다. 개수 제한은 없고, 새로 저장한 것이 앞에 온다
-const SAVED = 'plave-saved', STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.600l6.200-.9z"/></svg>';
+const SAVED = JA ? 'plave-saved-ja' : 'plave-saved', STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.600l6.200-.9z"/></svg>';
 function saved() { try { const l = JSON.parse(localStorage.getItem(SAVED)); return Array.isArray(l) ? l.filter(x => x && typeof x.id === 'string' && Number.isFinite(x.t) && typeof x.s === 'string' && typeof x.d === 'string') : []; } catch { return []; } }
 function setSaved(l) { try { localStorage.setItem(SAVED, JSON.stringify(l)); return true; } catch { return false; } }
 const twin = (a, b) => a.id === b.id && a.t === b.t;
@@ -392,9 +450,9 @@ function shelf(h) {              // 첫 화면의 저장한 장면: 최근 3개�
       const see = el('button', 'see'), tip = el('i', '', '펼치기'), lines = el('dl', 'lines'), day = el('small', '', dots(x.d) + ' '); see.type = 'button'; see.title = '대사 보기'; lines.hidden = true; see.setAttribute('aria-expanded', 'false');
       see.onclick = async () => {      // 누른 장면이 든 자막 파일 하나만 받는다
         const v = V.find(v => v.id === x.id); if (!v) { tip.textContent = '대사를 찾지 못했어요'; return; }
-        if (v.x == null) { tip.textContent = '여는 중…'; try { await loadWhole(v); } catch { tip.textContent = '받지 못했어요. 다시 누르기'; return; } }
-        v.lines ??= v.x.split('\n'); const c = Number.isFinite(x.c) ? x.c : x.t + 10;
-        if (!lines.childNodes.length) for (let n = 0; n < v.t.length; n++) if (v.t[n] >= c - 15 && v.t[n] <= c + 35) lines.append(...line(v, n, marked(v.lines[n], [])));
+        if (JA ? !v.B.ja : v.x == null) { tip.textContent = '여는 중…'; try { await (JA ? loadB(v, 'ja') : loadWhole(v)); } catch { tip.textContent = '받지 못했어요. 다시 누르기'; return; } }
+        const text = body1(v), c = Number.isFinite(x.c) ? x.c : x.t + 10;
+        if (!lines.childNodes.length) for (let n = 0; n < v.t.length; n++) if (v.t[n] >= c - 15 && v.t[n] <= c + 35) lines.append(...line(v, n, marked(text[n], [])));
         lines.hidden = !lines.hidden; tip.textContent = lines.hidden ? '펼치기' : '접기'; see.title = lines.hidden ? '대사 보기' : '대사 접기'; see.setAttribute('aria-expanded', String(!lines.hidden));
       };
       day.append(tip); see.append(day, el('b', '', x.s)); p.append(see); d.append(out('play', '▶ ' + hms(x.t), link(x, x.t)), p, k, lines); return d;
@@ -415,7 +473,7 @@ function ask(w) { $('q').value = w; plain = false; open = null; sure = true; sea
 // 추천어: tools/tips.txt에서 10개씩. 한 바퀴 다 보여주기 전에는 같은 말이 다시 나오지 않고, 한 멤버는 세 개까지만
 let deck = [];
 function deal() {
-  const all = M.tips || [], who = w => (w.match(/예준|노아|밤비|봉구|은호|하민/) || [''])[0].replace('봉구', '밤비'), out = [], n = {}, rest = [];
+  const all = M.tips || [], who = w => JA ? Object.values(P.who).find(n => w.includes(n)) || '' : (w.match(/예준|노아|밤비|봉구|은호|하민/) || [''])[0].replace('봉구', '밤비'), out = [], n = {}, rest = [];
   if (deck.length < 60) { const s = new Set(deck), more = all.filter(w => !s.has(w)); for (let i = more.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [more[i], more[j]] = [more[j], more[i]]; } deck.push(...more); }
   const had = new Set(recent().map(norm));      // 최근 검색어에 있는 말은 빼고 추천한다
   for (const w of deck) { const k = who(w); if (out.length < 10 && (n[k] || 0) < 3 && !had.has(norm(w))) { out.push(w); n[k] = (n[k] || 0) + 1; } else rest.push(w); }
@@ -437,7 +495,12 @@ function home(on) {
   if (tips.length) row('추천 키워드 에피소드', tips, '다른 키워드', fill => fill(deal()));
   if (on) shelf(h);
 }
-function render() { $('out').append(...groups.slice(shown, shown + 20).map(card)); shown += 20; $('more').hidden = shown >= groups.length; }
+function render() {
+  if (JA && !J()) {                     // 한글로 찾았을 때: 보여 줄 방송의 일본어 자막을 받은 뒤에 그린다
+    const g = groups, part = g.slice(shown, shown + 20), ws = needle; shown += 20; $('more').hidden = shown >= g.length;
+    Promise.all([loadEpB('ja'), ...part.map(x => loadB(x.v, 'ja'))]).then(() => { if (needle === ws && groups === g) $('out').append(...part.map(card)); }, failed); return;
+  }
+  $('out').append(...groups.slice(shown, shown + 20).map(card)); shown += 20; $('more').hidden = shown >= groups.length; }
 // 원래 결과를 유지하고, 병합이 끝난 뒤에만 보충한다.
 // 등록된 여러 단어 검색 문구가 정확히 일치할 때만, 병합에서 누락된 에피소드를 보충한다.
 // 기존 자막·요약·타임스탬프는 덮어쓰지 않는다. 연도·화자·주인공 필터를 동일하게 적용한다.
@@ -449,7 +512,7 @@ const FAN_TERMS = [...new Set([
 ])];
 function captionFirst(raw, words) {
   const key = norm(raw).replace(/[!?.,~]+$/, '');
-  if (!/\s/.test(raw) || key.length < 3 || words.some(member) || FAN_TERMS.some(x => key.includes(x))) return;
+  if (J() ? key.length < 4 || words.length < 2 : !/\s/.test(raw) || key.length < 3 || words.some(member) || FAN_TERMS.some(x => key.includes(x))) return;
   const front = [], rest = [];
   for (const g of groups) {
     const v = g.v, yes = [], no = [], has = i => norm(v.lines[i]).includes(key);
@@ -484,7 +547,7 @@ function addListed(raw, words, year, by) {
       while (j<i+2 && j+1<v.t.length && v.t[j+1]-v.t[i]<=8) j++;
       if (!by(v,i,j)) continue;
       if (!g) {
-        g={v,hits:[],words:[...new Set(words.flatMap(w=>member(w)?CALLED[member(w)]:alts(w)))],best:4.7,top:1};
+        g={v,hits:[],words:[...new Set(words.flatMap(w=>member(w)?called(member(w)):alts(w)))],best:4.7,top:1};
         groups.push(g);
       }
       g.hits.push([i,j,4.7,label,0,from]); added++;
@@ -499,7 +562,7 @@ function preferPhrase(groups, raw, words, core) {
   if (core.length>=2) {
     for (const [k,w] of core.entries()) {
       if (member(w)) continue;
-      const variants=LIKE.find(a=>a.includes(w)) || [];
+      const variants=(J() ? P.like : LIKE).find(a=>a.includes(w)) || [];
       for (const x of variants) {
         if (x===w) continue;
         const copy=core.slice();copy[k]=x;phrases.add(copy.join(''));
@@ -530,7 +593,7 @@ function preferPhrase(groups, raw, words, core) {
 function search() {
   if (mode === 'story') { $('rel').hidden = true; home(false); return showStory(); }
   $('note').hidden = true;
-  const raw = $('q').value.trim(); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
+  const raw = $('q').value.trim(); if (JA) turn(/[가-힣]/.test(raw) ? 'ko' : 'ja'); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
   $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = !needle;
   $('rel').hidden = true; home(!needle && V.length);
   if (!needle) return;
@@ -547,7 +610,7 @@ function search() {
     for (const [v, hits] of m) { hits.sort((a, b) => b[4] - a[4] || a[0] - b[0]); groups.push({ v, hits, words: [new RegExp(topic.rx, 'g')], best: hits[0][4], top: 0 }); total += hits.length; }
     groups.sort((a, b) => V.indexOf(a.v) - V.indexOf(b.v));
   } else {
-    const run = words => { const plan=matchPlan(words); groups = []; total = 0; const mark = [...new Set(words.length > 1 ? words.flatMap(w => member(w) ? CALLED[member(w)] : alts(w)) : words.flatMap(alts))].map(w => SHOW[w] || w); for (const v of V) if (v.date.startsWith(y)) {
+    const run = words => { const plan=matchPlan(words); groups = []; total = 0; const mark = [...new Set(words.length > 1 ? words.flatMap(w => member(w) ? called(member(w)) : alts(w)) : words.flatMap(alts))].map(w => SHOW[w] || w); for (const v of V) if (v.date.startsWith(y)) {
       const hits = find(v, words, plan).filter(h => by(v, h[0], h[1]));
       if (hits.length) { hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); groups.push({ v, hits, words: mark, best: hits[0][2], top: hits.filter(h => h[2] === hits[0][2]).length }); total += hits.length; }
     } };
@@ -581,18 +644,23 @@ function search() {
 }
 // ---- 자막 받기: 첫 화면은 목록만, 주제는 그 장면의 대사만, 단어 검색은 자막 파일을 받는다 ----
 let M = null, FILES = [], ready = new Set(), scenes = null, EP = {};
-const store = 'plave-live-finder';
+const store = 'plave-live-finder', shelfOf = f => f.startsWith('ja/') ? store + '-ja' : store;
+// 일본어판은 두 자막을 따로 들고 있다가 찾는 말에 맞춰 바꿔 끼운다
+const EPS = {}, FS = {}, RS = { ja: new Set(), ko: new Set() };
+function turn(b) { if (book === b || !FS[b]) return; book = b; FILES = FS[b]; ready = RS[b]; EP = EPS[b] || {}; for (const v of V) { const o = v.B[b]; v.x = o?.x; v.m = o?.m; v.k = o?.k; v.lines = v.n = undefined; } }
+const loadB = (v, b) => { if (v.B[b]) return Promise.resolve(); const i = V.indexOf(v); return loadFile(FS[b].findIndex(f => i < f.from + f.count), b); };
+const jlabel = (v, label) => { const e = (EPS.ko?.[v.id] || []).find(e => e[3] === label); return e && (EPS.ja?.[v.id] || []).find(x => x[0] === e[0] && x[1] === e[1])?.[3] || label; };
 async function get(f, mark) {
   if (!mark) { const r = await fetch('data/' + f, { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return r.json(); }
-  const url = new URL(`data/${f}?v=${mark}`, location.href).href; let box = null;
-  try { box = await caches.open(store); const old = await box.match(url); if (old) return await old.json(); } catch {}
+  const url = new URL(`data/${f}?v=${mark}`, document.baseURI).href; let box = null;
+  try { box = await caches.open(shelfOf(f)); const old = await box.match(url); if (old) return await old.json(); } catch {}
   const r = await fetch(url); if (!r.ok) throw Error(r.status);
   try { await box?.put(url, r.clone()); } catch {}      // 한 번 받은 파일은 내용이 바뀌기 전까지 이 기기에서 꺼내 쓴다
   return r.json();
 }
 async function tidy() {
   try {
-    const box = await caches.open(store), keep = new Set([...M.files, ['scenes.json', M.scenes], ['episodes.json', M.episodes]].map(([f, h]) => new URL(`data/${f}?v=${h}`, location.href).href));
+    const box = await caches.open(JA ? store + '-ja' : store), keep = new Set([...M.files, ['scenes.json', M.scenes], [JA ? 'ja/episodes.json' : 'episodes.json', M.episodes]].map(([f, h]) => new URL(`data/${f}?v=${h}`, document.baseURI).href));
     for (const q of await box.keys()) if (!keep.has(q.url)) await box.delete(q);
   } catch {}
 }
@@ -601,30 +669,37 @@ const loadScenes = () => scenes ??= get('scenes.json', M.scenes).then(d => {
   for (const vi in d.text) { const v = V[vi]; if (v.x != null) continue; v.lines = []; v.t = []; v.s = []; for (const [k, t, s, l] of d.text[vi]) { v.t[k] = t; v.s[k] = s; v.lines[k] = l; } v.k = d.keys[vi]; }
 }).catch(e => { scenes = null; throw e; });
 const pending = new Map();
-function loadFile(n) {
-  if (!pending.has(n)) pending.set(n, get(FILES[n].name, FILES[n].mark).then(list => {
-    list.forEach((d, k) => { let p = 0; const v = V[FILES[n].from + k]; if (v.id !== d.id) throw Error('order'); Object.assign(v, { x: d.x, s: d.s, k: d.k, t: d.d.map(a => p += a), lines: undefined, n: undefined }); });
-    ready.add(n);
-  }).catch(e => { pending.delete(n); throw e; }));
-  return pending.get(n);
+function loadFile(n, b = book) {
+  const id = b + n, F = JA ? FS[b] : FILES;
+  if (!pending.has(id)) pending.set(id, get(F[n].name, F[n].mark).then(list => {
+    list.forEach((d, k) => {
+      let p = 0; const v = V[F[n].from + k]; if (v.id !== d.id) throw Error('order'); const t = d.d.map(a => p += a);
+      if (!JA) return Object.assign(v, { x: d.x, s: d.s, k: d.k, t, lines: undefined, n: undefined });
+      v.B[b] = { x: d.x, m: d.m, k: b === 'ja' ? d.k : undefined }; v.t = t; v.s = d.s; if (b === book) Object.assign(v, v.B[b], { lines: undefined, n: undefined });
+    });
+    (JA ? RS[b] : ready).add(n);
+  }).catch(e => { pending.delete(id); throw e; }));
+  return pending.get(id);
 }
 const missing = y => FILES.map((f, n) => n).filter(n => !ready.has(n) && V.slice(FILES[n].from, FILES[n].from + FILES[n].count).some(v => v.date.startsWith(y)));
 const loadWhole = v => loadFile(FILES.findIndex(f => V.indexOf(v) < f.from + f.count));
 let loading = null;
 function loadYear(y) {       // 연도를 고르면 그 해 자막만 받는다
-  if (loading?.y === y) return loading.p;
-  const list = missing(y), all = list.length; let done = 0;
+  if (loading?.y === y && loading.b === book) return loading.p;
+  const at = book, list = missing(y), all = list.length; let done = 0;
   const tick = () => { if (mode === 'word' && !$('bar').hidden) $('count').textContent = `자막 받는 중 ${Math.round(done / all * 100)}%`; };
   tick(); note('최초 검색 시 한 번만 자막을 다운로드합니다.');
-  const p = Promise.all([loadEp(), ...[1, 2, 3, 4].map(async () => { while (list.length) { await loadFile(list.shift()); done++; tick(); } })]).finally(() => { loading = null; });
-  loading = { y, p }; return p;
+  const p = Promise.all([loadEp(), ...[1, 2, 3, 4].map(async () => { while (list.length) { await loadFile(list.shift(), at); done++; tick(); } })]).finally(() => { loading = null; });
+  loading = { y, p, b: at }; return p;
 }
-async function loadEp() { if (!M.episodes || Object.keys(EP).length) return; try { EP = await get('episodes.json', M.episodes); } catch {} }      // 없어도 자막 검색은 된다
+async function loadEpB(b) { if (EPS[b]) return; try { EPS[b] = await get(b === 'ja' ? 'ja/episodes.json' : 'episodes.json', b === 'ja' ? M.episodes : M.ko.episodes); } catch {} if (b === book) EP = EPS[b] || {}; }
+async function loadEp() { if (JA) return loadEpB(book); if (!M.episodes || Object.keys(EP).length) return; try { EP = await get('episodes.json', M.episodes); } catch {} }      // 없어도 자막 검색은 된다
 const failed = () => { const b = el('button', '', '다시 받기'); b.onclick = search; $('count').textContent = '자막을 받지 못했어요'; note('인터넷 연결을 확인하고 다시 눌러 주세요.', b); };
 async function load() {
-  M = await get('manifest.json');
-  V = M.videos.map(([id, title, date, yt]) => ({ id, title, date, yt, t: [] })); TOPICS = M.topics;
-  let from = 0; FILES = M.files.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; });
+  M = await get(JA ? 'ja/manifest.json' : 'manifest.json');
+  V = M.videos.map(([id, title, date, yt]) => ({ id, title, date, yt, t: [], ...(JA && { B: {} }) })); TOPICS = M.topics || [];
+  const pile = l => { let from = 0; return l.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; }); }; FILES = pile(M.files);
+  if (JA) { FS.ja = FILES; FS.ko = pile(M.ko.files); ready = RS.ja; setTerms(M.terms); }
   $('info').textContent = `${innerWidth > 480 ? '' : ''}영상 ${V.length}개`;
   $('foot').replaceChildren('자막은 PLAVE LiveCap에서 제공한 원본 그대로 표시합니다. ', el('br', 'mo'), '검색 결과와 화자 추정에 오류가 있을 수 있습니다.');
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '년', k));
