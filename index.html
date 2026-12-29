@@ -21,6 +21,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Pretendard V
 button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 :focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.star{float:right;width:44px;height:44px;margin:-9px -10px 0 2px;padding:0;border:0;background:none;color:var(--sub);cursor:pointer}.star svg{display:block;width:23px;height:23px;margin:auto;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}.star[aria-pressed=true]{color:light-dark(#f2a200,#ffc63d)}.star[aria-pressed=true] svg{fill:currentColor}
+#home .saved{display:block;background:var(--card);border-radius:16px;box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}#home .saved>div{gap:0 11px;flex-wrap:nowrap;align-items:center;padding:9px 4px 9px 12px}#home .saved>div+div{border-top:1px solid var(--line)}.saved .play{flex:none;min-width:86px;padding:0 9px;font-size:14px}.saved p{flex:1;min-width:0;margin:0;font-size:15px;line-height:1.45}.saved small{display:block;color:var(--sub);font-size:13px}.saved b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:600;overflow-wrap:anywhere}#home .saved .del{flex:none;width:40px;padding:0;background:none;box-shadow:none;color:var(--sub);font-size:19px;font-weight:400}
+#home .copy{display:block;margin:12px auto 0;padding:0 22px;color:var(--link);border:1.5px solid var(--line)}#home .copy.ok{background:var(--ac);color:#fff}
 </style></head><body><div class="wrap">
 <style>
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0}
@@ -106,7 +109,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 </style>
 <main>
 <div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
-<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="추천 키워드 에피소드와 최근 검색어" hidden></section><button id="more" hidden>영상 더 보기</button>
+<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="최근 검색어, 추천 키워드 에피소드, 저장한 장면" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
 <footer><p id="foot"></p>
 <details><summary>검색 방법</summary><ul>
@@ -114,6 +117,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 <li>검색 결과에서 멤버를 선택하면 누가 말했는지 확인되는 대사만 나옵니다.</li>
 <li>띄어쓰기나 대소문자는 구분하지 않습니다.</li>
 <li>시간을 누르면 그 장면 2초 전부터 재생됩니다.</li>
+<li>별을 누르면 장면이 저장되고 첫 화면에 모입니다. 지금 쓰는 브라우저에만 저장됩니다.</li>
 </ul></details>
 <p class="end">팬이 만든 비공식 페이지입니다.<br>자막 출처: <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>제보·의견: <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p></footer>
 </div>
@@ -266,6 +270,7 @@ function top(v, n) {
 function speech(v, [i, j, level, label, , from, key], words) {
   const c = el('div', 'hit'), left = el('div', 'left'), right = el('div'), lines = el('dl', 'lines'), say = el('button', 'say', '앞뒤 대화'); v.lines ??= v.x.split('\n');
   left.append(out('play', '▶ ' + hms(from ?? v.t[i]), link(v, from ?? v.t[i]))); if (level === 1) left.append(el('small', '', '가까운 대사'));
+  right.append(star(v, from ?? v.t[i], label || v.lines[i]));
   if (label) right.append(el('p', 'label', label));
   if (key) right.append(el('p', 'why', `대사에는 없지만 ‘${key}’ 장면이에요`));
   const quote = el('dl', 'quote'), to = Math.min(j, i + 7);
@@ -315,6 +320,41 @@ let sure = false, saveTimer;           // sure: 엔터나 버튼으로 확실히
 function recent() { try { const l = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(l) ? l.filter(w => typeof w === 'string').slice(0, MAX) : []; } catch { return []; } }
 function setRecent(l) { try { localStorage.setItem(RECENT, JSON.stringify(l.slice(0, MAX))); } catch {} }
 function remember(w) { w = w.trim().slice(0, 40); if (w) setRecent([w, ...recent().filter(x => norm(x) !== norm(w))]); }
+// 저장한 장면: 이것도 이 브라우저에만 남는다. 개수 제한은 없고, 새로 저장한 것이 앞에 온다
+const SAVED = 'plave-saved', STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.600l6.200-.9z"/></svg>';
+function saved() { try { const l = JSON.parse(localStorage.getItem(SAVED)); return Array.isArray(l) ? l.filter(x => x && typeof x.id === 'string' && Number.isFinite(x.t) && typeof x.s === 'string' && typeof x.d === 'string') : []; } catch { return []; } }
+function setSaved(l) { try { localStorage.setItem(SAVED, JSON.stringify(l)); return true; } catch { return false; } }
+const twin = (a, b) => a.id === b.id && a.t === b.t;
+function star(v, t, s) {
+  const me = { id: v.id, yt: v.yt, d: v.date, t, s: s.slice(0, 200) }, b = el('button', 'star'); b.type = 'button'; b.innerHTML = STAR;
+  const show = on => { b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? '저장 취소' : '이 장면 저장'); b.title = on ? '저장 취소' : '이 장면 저장'; };
+  b.onclick = () => { const l = saved(), on = l.some(x => twin(x, me)); if (setSaved(on ? l.filter(x => !twin(x, me)) : [me, ...l])) show(!on); else note('이 브라우저에는 저장할 수 없어요. 저장 공간이 꽉 찼거나 막혀 있어요.'); };
+  show(saved().some(x => twin(x, me))); return b;
+}
+async function copyText(x) {
+  try { await navigator.clipboard.writeText(x); return true; } catch {}
+  const a = el('textarea'); a.value = x; a.readOnly = true; a.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} a.remove(); return ok;
+}
+const dots = d => d.replaceAll('-', '.');
+function shelf(h) {              // 첫 화면의 저장한 장면: 최근 3개만 보이고, 더 보기를 누르면 전부
+  if (!saved().length) return;
+  const t = el('h3', '', '저장한 장면'), box = el('div', 'saved'), more = el('button', 'wipe'), copy = el('button', 'copy', '목록 복사'); let all = false, timer; more.type = copy.type = 'button';
+  const fill = () => {
+    const l = saved(); if (!l.length) { [t, box, copy].forEach(e => e.remove()); h.hidden = !h.childNodes.length; return; }
+    more.hidden = l.length <= 3; more.textContent = all ? '접기' : `더 보기 (${l.length.toLocaleString()})`;
+    box.replaceChildren(...(all ? l : l.slice(0, 3)).map(x => {
+      const d = el('div'), p = el('p'), k = el('button', 'del', '×'); k.type = 'button'; k.setAttribute('aria-label', x.s + ' 지우기');
+      k.onclick = () => { setSaved(saved().filter(y => !twin(x, y))); fill(); };
+      p.append(el('small', '', dots(x.d)), el('b', '', x.s)); d.append(out('play', '▶ ' + hms(x.t), link(x, x.t)), p, k); return d;
+    }));
+  };
+  more.onclick = () => { all = !all; fill(); };
+  copy.onclick = async () => {
+    const l = saved(), ok = await copyText([`PLAVE Live Finder에서 저장한 장면 ${l.length}개`, ...l.map(x => `${dots(x.d)} ${hms(x.t)}\n${x.s}\n${x.yt ? `https://youtu.be/${x.yt}?t=${Math.max(0, x.t - 2)}` : link(x)}`)].join('\n\n'));
+    copy.textContent = ok ? '✓ 복사했어요' : '복사하지 못했어요'; copy.classList.toggle('ok', ok); clearTimeout(timer); timer = setTimeout(() => { copy.textContent = '목록 복사'; copy.classList.remove('ok'); }, 2000);
+  };
+  t.append(more); h.append(t, box, copy); fill();
+}
 function found1(raw) {            // 결과가 나온 말만 남긴다. 치는 도중의 말이 남지 않게 2초 동안 그대로일 때 저장한다
   clearTimeout(saveTimer); if (sure) { sure = false; return remember(raw); }
   saveTimer = setTimeout(() => { if ($('q').value.trim() === raw) remember(raw); }, 2000);
@@ -330,7 +370,7 @@ function deal() {
   deck = rest; return out;
 }
 function home(on) {
-  const h = $('home'), mine = on ? recent() : [], tips = on ? deal() : []; h.hidden = !mine.length && !tips.length; h.replaceChildren();
+  const h = $('home'), mine = on ? recent() : [], tips = on ? deal() : []; h.hidden = !mine.length && !tips.length && !(on && saved().length); h.replaceChildren();
   const gone = (...e) => { e.forEach(x => x.remove()); h.hidden = !h.childNodes.length; };
   const row = (title, words, label, act, one) => {
     const t = el('h3', '', title), d = el('div'), x = el('button', 'wipe', label);
@@ -343,6 +383,7 @@ function home(on) {
   };
   if (mine.length) row('최근 검색어', mine, '전체 삭제', null, true);
   if (tips.length) row('추천 키워드 에피소드', tips, '다른 키워드', fill => fill(deal()));
+  if (on) shelf(h);
 }
 function render() { $('out').append(...groups.slice(shown, shown + 20).map(card)); shown += 20; $('more').hidden = shown >= groups.length; }
 function search() {
