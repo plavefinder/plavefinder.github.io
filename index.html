@@ -23,6 +23,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .star{float:right;width:44px;height:44px;margin:-9px -10px 0 2px;padding:0;border:0;background:none;color:var(--sub);cursor:pointer}.star svg{display:block;width:23px;height:23px;margin:auto;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}.star[aria-pressed=true]{color:light-dark(#f2a200,#ffc63d)}.star[aria-pressed=true] svg{fill:currentColor}
 #home .saved{display:block;background:var(--card);border-radius:16px;box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}#home .saved>div{gap:0 11px;flex-wrap:nowrap;align-items:center;padding:9px 4px 9px 12px}#home .saved>div+div{border-top:1px solid var(--line)}.saved .play{flex:none;min-width:86px;padding:0 9px;font-size:14px}.saved p{flex:1;min-width:0;margin:0;font-size:15px;line-height:1.45}.saved small{display:block;color:var(--sub);font-size:13px}.saved b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:600;overflow-wrap:anywhere}#home .saved .del{flex:none;width:40px;padding:0;background:none;box-shadow:none;color:var(--sub);font-size:19px;font-weight:400}
+#home .saved>div{flex-wrap:wrap}#home .saved .see{display:block;width:100%;min-height:44px;padding:0;background:none;box-shadow:none;border-radius:6px;text-align:left;white-space:normal;font-size:15px;line-height:1.45}.see i{font-style:normal;color:var(--link);text-decoration:underline;text-underline-offset:3px}.see[aria-expanded=true] b{-webkit-line-clamp:none}#home .saved .lines{flex:0 0 100%;box-sizing:border-box;grid-template-columns:64px minmax(0,1fr);margin:8px 0 4px;padding-right:10px}
 #home .copy{display:block;margin:12px auto 0;padding:0 22px;color:var(--link);border:1.5px solid var(--line)}#home .copy.ok{background:var(--ac);color:#fff}
 </style></head><body><div class="wrap">
 <style>
@@ -270,7 +271,7 @@ function top(v, n) {
 function speech(v, [i, j, level, label, , from, key], words) {
   const c = el('div', 'hit'), left = el('div', 'left'), right = el('div'), lines = el('dl', 'lines'), say = el('button', 'say', '앞뒤 대화'); v.lines ??= v.x.split('\n');
   left.append(out('play', '▶ ' + hms(from ?? v.t[i]), link(v, from ?? v.t[i]))); if (level === 1) left.append(el('small', '', '가까운 대사'));
-  right.append(star(v, from ?? v.t[i], label || v.lines[i]));
+  right.append(star(v, from ?? v.t[i], label || v.lines[i], v.t[i]));
   if (label) right.append(el('p', 'label', label));
   if (key) right.append(el('p', 'why', `대사에는 없지만 ‘${key}’ 장면이에요`));
   const quote = el('dl', 'quote'), to = Math.min(j, i + 7);
@@ -325,8 +326,8 @@ const SAVED = 'plave-saved', STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"
 function saved() { try { const l = JSON.parse(localStorage.getItem(SAVED)); return Array.isArray(l) ? l.filter(x => x && typeof x.id === 'string' && Number.isFinite(x.t) && typeof x.s === 'string' && typeof x.d === 'string') : []; } catch { return []; } }
 function setSaved(l) { try { localStorage.setItem(SAVED, JSON.stringify(l)); return true; } catch { return false; } }
 const twin = (a, b) => a.id === b.id && a.t === b.t;
-function star(v, t, s) {
-  const me = { id: v.id, yt: v.yt, d: v.date, t, s: s.slice(0, 200) }, b = el('button', 'star'); b.type = 'button'; b.innerHTML = STAR;
+function star(v, t, s, c) {      // t: 재생할 시간, c: 보여 준 대사의 시간
+  const me = { id: v.id, yt: v.yt, d: v.date, t, c, s: s.slice(0, 200) }, b = el('button', 'star'); b.type = 'button'; b.innerHTML = STAR;
   const show = on => { b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? '저장 취소' : '이 장면 저장'); b.title = on ? '저장 취소' : '이 장면 저장'; };
   b.onclick = () => { const l = saved(), on = l.some(x => twin(x, me)); if (setSaved(on ? l.filter(x => !twin(x, me)) : [me, ...l])) show(!on); else note('이 브라우저에는 저장할 수 없어요. 저장 공간이 꽉 찼거나 막혀 있어요.'); };
   show(saved().some(x => twin(x, me))); return b;
@@ -345,7 +346,15 @@ function shelf(h) {              // 첫 화면의 저장한 장면: 최근 3개�
     box.replaceChildren(...(all ? l : l.slice(0, 3)).map(x => {
       const d = el('div'), p = el('p'), k = el('button', 'del', '×'); k.type = 'button'; k.setAttribute('aria-label', x.s + ' 지우기');
       k.onclick = () => { setSaved(saved().filter(y => !twin(x, y))); fill(); };
-      p.append(el('small', '', dots(x.d)), el('b', '', x.s)); d.append(out('play', '▶ ' + hms(x.t), link(x, x.t)), p, k); return d;
+      const see = el('button', 'see'), tip = el('i', '', '대사 보기'), lines = el('dl', 'lines'), day = el('small', '', dots(x.d) + ' · '); see.type = 'button'; lines.hidden = true; see.setAttribute('aria-expanded', 'false');
+      see.onclick = async () => {      // 누른 장면이 든 자막 파일 하나만 받는다
+        const v = V.find(v => v.id === x.id); if (!v) { tip.textContent = '대사를 찾지 못했어요'; return; }
+        if (v.x == null) { tip.textContent = '여는 중…'; try { await loadWhole(v); } catch { tip.textContent = '받지 못했어요. 다시 누르기'; return; } }
+        v.lines ??= v.x.split('\n'); const c = Number.isFinite(x.c) ? x.c : x.t + 10;
+        if (!lines.childNodes.length) for (let n = 0; n < v.t.length; n++) if (v.t[n] >= c - 15 && v.t[n] <= c + 35) lines.append(...line(v, n, marked(v.lines[n], [])));
+        lines.hidden = !lines.hidden; tip.textContent = lines.hidden ? '대사 보기' : '접기'; see.setAttribute('aria-expanded', String(!lines.hidden));
+      };
+      day.append(tip); see.append(day, el('b', '', x.s)); p.append(see); d.append(out('play', '▶ ' + hms(x.t), link(x, x.t)), p, k, lines); return d;
     }));
   };
   more.onclick = () => { all = !all; fill(); };
