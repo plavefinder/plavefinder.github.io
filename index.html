@@ -121,7 +121,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 {
 const BASE = 'https://plave.livecap.vlast.com', $ = id => document.getElementById(id);
 const WHO = { 1: ['예준', '#0096ff'], 2: ['노아', '#7800ff'], 3: ['밤비', '#f775ff'], 4: ['은호', '#df2e2e'], 5: ['하민', '#000'] };
-let TOPICS = [], REL = {}, open = null;
+let TOPICS = [], open = null;
 let topic = null, plain = false, back = null;      // back: 단어 검색으로 넘어가기 전에 보던 모음
 let mode = 'word', sample = null, job = null, found = null;
 let V = [], groups = [], shown = 0, needle = '', timer;
@@ -147,7 +147,7 @@ function terms(raw) {
   const all = raw.split(/\s+/).map(w => { const n = norm(w); return n.replace(/^[!?.,~"'“”]+|[!?.,~"'“”]+$/g, '') || n; }).filter(Boolean), kept = all.filter(w => !FILLER.test(w)), use = kept.length ? kept : all;
   return [...new Set(use.length > 1 ? use.map(w => {
     let x = w.replace(/^(갔다|다녀|먹고|사고|보고)(온|왔던|왔다|왔어).*$/, '$1').replace(/(들이|들은|들한테|한테|에게|에서|으로|이랑|했던|했다|하는)$/, '');
-    if (x === w && w.length > 2) x = w.replace(/[이가은는을를에도의랑]$/, '');
+    if (x === w && w.length > 2 && !SOLID.has(w)) x = w.replace(/[이가은는을를에도의랑]$/, '');
     return x.length > 1 ? x : w;
   }) : use)];
 }
@@ -164,7 +164,7 @@ const ALIAS = [
   ['대쉬', '대시', 'dash'], ['쀼', 'bbuu'], ['본새비지', '본세비지', 'bornsavage'], ['칼리고', 'caligo'], ['숨바꼭질', 'hideandseek'],
   ['여섯번째여름', '6번째여름'], ['버추얼아이돌', '버츄얼아이돌'], ['메리플리스마스', '플리스마스', 'merrypllistmas'],
   ['디어플리', 'dear플리', 'dearplli', 'dear.plli', 'dear.플리'], ['달의심장', 'lunarhearts', 'lunahearts', '루나하츠'], ['12시32분', '12:32'], ['아저스트러브야', 'ijustloveya'],
-  ['아스테룸', '아스테롬', 'asterum'], ['왜요왜요왜'], ['꽃송이들의퍼레이드'], ['그런것같아'], ['기다릴게'],
+  ['아스테룸', '아스테롬', 'asterum'], ['왜요왜요왜'], ['꽃송이들의퍼레이드'], ['그런것같아'], ['기다릴게', '기다릴께', '아국가', '아스테룸애국가', '아스테룸의애국가'],
   ['커버걱', '커버각'], ['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
 // 이 말로 찾으면 바로 여는 모음
 const SAY = { 방일: '일본 다녀온 얘기', 일본방문: '일본 다녀온 얘기', 말다툼: '다툼·화해', 첫만남: '첫인상·첫 만남', 처음만났을때: '첫인상·첫 만남', 처음만난날: '첫인상·첫 만남', 처음봤을때: '첫인상·첫 만남' };
@@ -192,7 +192,7 @@ function find(v, words) {
   const s = v.n ??= norm(v.x); v.lines ??= v.x.split('\n');
   const at = (w, k, ev, alone) => { let ln = 0, p = 0, last = -1; for (let i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + w.length)) { for (let nl; (nl = s.indexOf('\n', p)) >= 0 && nl < i; p = nl + 1) ln++; if (ln === last) continue; last = ln; const g = grade(v.lines[ln].toLowerCase(), w, alone); if (g) ev.push([ln, k, g]); } };
   const hits = [], one = words.length === 1;
-  if (one) { const ev = []; for (const w of alts(words[0])) at(w, 0, ev, true); hits.push(...ev.map(([i, , g]) => [i, i, g])); }
+  if (one) { const ev = []; for (const w of alts(words[0])) at(w, 0, ev, true); if (/^아국가$/.test(words[0])) for (const h of ev) if (v.lines[h[0]].includes('아국가')) h[2] += .5; hits.push(...ev.map(([i, , g]) => [i, i, g])); }
   else {
     const who = words.map(member), body = words.filter((w, k) => !who[k]), ev = [], full = [];
     // 가까이 모여 나온 곳: 같은 대사 3, 20초 안 1
@@ -275,7 +275,6 @@ function card({ v, hits, words }) {
   add(topic?.hand ? 9 : 3); more.onclick = () => add(20); return c;
 }
 function go(w) { setMode('word'); $('q').value = w; plain = true; open = null; sure = true; search(); scrollTo(0, 0); }
-function show1(t) { setMode('word'); open = t; plain = false; sure = true; $('q').value = t.name; search(); scrollTo(0, 0); }
 // "연습생 때 얘기"처럼 이야기를 찾는 말이면 주제로, 낱말만 있으면 자막 검색으로 보낸다
 const STORY = /(얘기|이야기|썰|에피소드|시절|때|비하인드|후기)$/;
 const same = (t, raw, words) => { const n = norm(raw), parts = t.name.replace(/ (얘기|비하인드|난 얘기|꾼 얘기)$/, '').split(/[·,]/).map(norm); return n === norm(t.name) || parts.some(p => p === n || words.length === 1 && p === words[0]) || new RegExp(t.rx).test(n); };
@@ -288,16 +287,13 @@ function similar(raw, y) {
   for (const v of V) if (v.x && v.date.startsWith(y)) for (const [m] of v.x.matchAll(rx)) { const k = [...m].findIndex((c, i) => c !== w[i]); if (k >= 0 && near(m[k], w[k])) seen.set(m, (seen.get(m) || 0) + 1); }
   return [...seen].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([m]) => m);
 }
-function related(raw, words, topic) {
-  const box = $('rel'), list = [], swap = el('button', 'swap'); box.replaceChildren();
+function switcher(raw, topic) {
+  const box = $('rel'), swap = el('button', 'swap'); box.replaceChildren();
   // 모아 둔 장면 ↔ 자막 전체 검색을 오가는 버튼
   if (topic) { swap.textContent = '자막 전체에서 단어로 찾기'; swap.onclick = () => { back = { raw, topic }; plain = true; open = null; search(); scrollTo(0, 0); }; }
   else if (back?.raw === raw) { swap.textContent = back.topic.song ? '← 노래 모음으로 돌아가기' : '← 모아 둔 장면으로 돌아가기'; swap.onclick = () => { plain = false; open = back.topic; search(); scrollTo(0, 0); }; }
   if (swap.textContent) box.append(swap);
-  if (!topic) for (const t of TOPICS) if (t !== back?.topic && list.length < 2 && same(t, raw, words)) { const b = el('button', '', `주제: ${t.name}`); b.onclick = () => show1(t); list.push(b); }
-  const seen = new Set(words); let n = 0;
-  if (!topic) for (const w of words) for (const x of REL[w] || []) if (!seen.has(x) && n < 7) { seen.add(x); n++; const b = el('button', '', x); b.onclick = () => go(x); list.push(b); }
-  box.hidden = !list.length && !swap.textContent; if (list.length) box.append('함께 볼 만한 키워드', ...list);
+  box.hidden = !swap.textContent;
 }
 // 최근 검색어: 이 기기의 브라우저에만 저장하고 밖으로 보내지 않는다
 const RECENT = 'plave-recent', MAX = 10;
@@ -349,7 +345,6 @@ function search() {
   const again = () => { if ($('q').value.trim() === raw && mode === 'word') search(); };
   if (topic && !topic.items) { $('count').textContent = '장면을 여는 중…'; loadScenes().then(again, failed); return; }
   if (!topic && missing(y).length) { loadYear(y).then(again, failed); return; }
-  if (!topic && !rel) loadRel().then(() => { if ($('q').value.trim() === raw && mode === 'word' && !topic) related(raw, words, topic); });
   if (topic) {
     const m = new Map();
     for (const [vi, i, j, p, label] of topic.items) { const v = V[vi]; if (v.date.startsWith(y) && by(v, i, j)) m.set(v, [...(m.get(v) || []), [i, j, 4, label, p]]); }
@@ -366,14 +361,14 @@ function search() {
   groups.sort((a, b) => b.v.date.localeCompare(a.v.date));
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
   if (o === 'old') groups.reverse(); if (o === 'many') groups.sort((a, b) => b.hits.length - a.hits.length);
-  related(raw, words, topic);
+  switcher(raw, topic);
   if (!total && !topic) { const near = similar(raw, y); if (near.length) { $('rel').hidden = false; $('rel').replaceChildren('혹시 이 말인가요?', ...near.map(w => { const b = el('button', '', w); b.onclick = () => ask(w); return b; })); } }
   if (total) found1(raw); else sure = false;
   $('count').textContent = total ? `영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${raw}”을(를) 찾지 못했어요`;
   render();
 }
 // ---- 자막 받기: 첫 화면은 목록만, 주제는 그 장면의 대사만, 단어 검색은 자막 파일을 받는다 ----
-let M = null, FILES = [], ready = new Set(), scenes = null, rel = null, EP = {};
+let M = null, FILES = [], ready = new Set(), scenes = null, EP = {};
 const store = 'plave-live-finder';
 async function get(f, mark) {
   if (!mark) { const r = await fetch('data/' + f, { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return r.json(); }
@@ -385,11 +380,10 @@ async function get(f, mark) {
 }
 async function tidy() {
   try {
-    const box = await caches.open(store), keep = new Set([...M.files, ['scenes.json', M.scenes], ['related.json', M.related], ['episodes.json', M.episodes]].map(([f, h]) => new URL(`data/${f}?v=${h}`, location.href).href));
+    const box = await caches.open(store), keep = new Set([...M.files, ['scenes.json', M.scenes], ['episodes.json', M.episodes]].map(([f, h]) => new URL(`data/${f}?v=${h}`, location.href).href));
     for (const q of await box.keys()) if (!keep.has(q.url)) await box.delete(q);
   } catch {}
 }
-const loadRel = () => rel ??= get('related.json', M.related).then(r => { REL = r; }).catch(() => { rel = null; });
 const loadScenes = () => scenes ??= get('scenes.json', M.scenes).then(d => {
   for (const t of TOPICS) t.items = d.items[t.name];
   for (const vi in d.text) { const v = V[vi]; if (v.x != null) continue; v.lines = []; v.t = []; v.s = []; for (const [k, t, s, l] of d.text[vi]) { v.t[k] = t; v.s[k] = s; v.lines[k] = l; } v.k = d.keys[vi]; }
