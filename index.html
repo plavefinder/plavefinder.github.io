@@ -186,7 +186,10 @@ function grade(raw, w, alone) {
     else if (head) return 4; else best = 2.5;
   }
   if (best || w.length < 2) return best;
-  const m = raw.match(spaced(w)); return m && (SOLID.has(w) || m[0].split(/\s+/).at(-1).length > 1) ? 3.5 : 0;
+  const m = raw.match(spaced(w)); if (!m) return 0;
+  // '꼬만 춤이야'처럼 한 글자 낱말로 끝나면, 뒤에 조사만 붙어 있을 때 같은 말로 본다
+  const part = m[0].split(/\s+/); if (SOLID.has(w) || part.at(-1).length > 1) return 3.5;
+  return part.length === 2 && part[0].length > 1 && /^(이|가|은|는|을|를|의|에|도|만|이나|이랑|에서|으로|이야|이에요|이예요|이요|이다|이네|이지|인데|입니다|이라고|이냐)?([^\p{L}\p{N}]|$)/u.test(raw.slice(m.index + m[0].length)) ? 3.5 : 0;
 }
 function find(v, words) {
   const s = v.n ??= norm(v.x); v.lines ??= v.x.split('\n');
