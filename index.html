@@ -106,7 +106,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 </style>
 <main>
 <div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
-<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="추천 키워드와 최근 검색어" hidden></section><button id="more" hidden>영상 더 보기</button>
+<div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="추천 키워드 에피소드와 최근 검색어" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
 <footer><p id="foot"></p>
 <details><summary>검색 방법</summary><ul>
@@ -320,13 +320,13 @@ function found1(raw) {            // 결과가 나온 말만 남긴다. 치는 �
   saveTimer = setTimeout(() => { if ($('q').value.trim() === raw) remember(raw); }, 2000);
 }
 function ask(w) { $('q').value = w; plain = false; open = null; sure = true; search(); scrollTo(0, 0); }
-// 추천어: tools/tips.txt에서 6개씩. 한 바퀴 다 보여주기 전에는 같은 말이 다시 나오지 않고, 한 멤버는 두 개까지만
+// 추천어: tools/tips.txt에서 10개씩. 한 바퀴 다 보여주기 전에는 같은 말이 다시 나오지 않고, 한 멤버는 세 개까지만
 let deck = [];
 function deal() {
   const all = M.tips || [], who = w => (w.match(/예준|노아|밤비|봉구|은호|하민/) || [''])[0].replace('봉구', '밤비'), out = [], n = {}, rest = [];
-  if (deck.length < 24) { const s = new Set(deck), more = all.filter(w => !s.has(w)); for (let i = more.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [more[i], more[j]] = [more[j], more[i]]; } deck.push(...more); }
+  if (deck.length < 60) { const s = new Set(deck), more = all.filter(w => !s.has(w)); for (let i = more.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [more[i], more[j]] = [more[j], more[i]]; } deck.push(...more); }
   const had = new Set(recent().map(norm));      // 최근 검색어에 있는 말은 빼고 추천한다
-  for (const w of deck) { const k = who(w); if (out.length < 6 && (n[k] || 0) < 2 && !had.has(norm(w))) { out.push(w); n[k] = (n[k] || 0) + 1; } else rest.push(w); }
+  for (const w of deck) { const k = who(w); if (out.length < 10 && (n[k] || 0) < 3 && !had.has(norm(w))) { out.push(w); n[k] = (n[k] || 0) + 1; } else rest.push(w); }
   deck = rest; return out;
 }
 function home(on) {
@@ -342,7 +342,7 @@ function home(on) {
     x.type = 'button'; x.onclick = () => one ? (setRecent([]), gone(t, d)) : act(fill); t.append(x); fill(words); h.append(t, d);
   };
   if (mine.length) row('최근 검색어', mine, '전체 삭제', null, true);
-  if (tips.length) row('추천 키워드', tips, '다른 키워드', fill => fill(deal()));
+  if (tips.length) row('추천 키워드 에피소드', tips, '다른 키워드', fill => fill(deal()));
 }
 function render() { $('out').append(...groups.slice(shown, shown + 20).map(card)); shown += 20; $('more').hidden = shown >= groups.length; }
 function search() {
