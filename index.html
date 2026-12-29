@@ -24,6 +24,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 .star{float:right;width:44px;height:44px;margin:-9px -10px 0 2px;padding:0;border:0;background:none;color:var(--sub);cursor:pointer}.star svg{display:block;width:23px;height:23px;margin:auto;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}.star[aria-pressed=true]{color:light-dark(#f2a200,#ffc63d)}.star[aria-pressed=true] svg{fill:currentColor}
 #home .saved{display:block;background:var(--card);border-radius:16px;box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}#home .saved>div{gap:0 11px;flex-wrap:nowrap;align-items:center;padding:9px 4px 9px 12px}#home .saved>div+div{border-top:1px solid var(--line)}.saved .play{flex:none;min-width:86px;padding:0 9px;font-size:14px}.saved p{flex:1;min-width:0;margin:0;font-size:15px;line-height:1.45}.saved small{display:block;color:var(--sub);font-size:13px}.saved b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:600;overflow-wrap:anywhere}#home .saved .del{flex:none;width:40px;padding:0;background:none;box-shadow:none;color:var(--sub);font-size:19px;font-weight:400}
 #home .saved>div{flex-wrap:wrap}#home .saved .see{display:block;width:100%;min-height:44px;padding:0;background:none;box-shadow:none;border-radius:6px;text-align:left;white-space:normal;font-size:15px;line-height:1.45}.see i{font-style:normal;color:var(--link);margin-left:4px;text-decoration:underline;text-underline-offset:3px}.see[aria-expanded=true] b{-webkit-line-clamp:none}#home .saved .lines{flex:0 0 100%;box-sizing:border-box;grid-template-columns:64px minmax(0,1fr);margin:8px 0 4px;padding-right:10px}
+#who{width:112px}@media(max-width:480px){#who{width:110px;padding-left:8px;padding-right:2px;font-size:13px}}
 #home .copy{display:block;margin:12px auto 0;padding:0 22px;color:var(--link);border:1.5px solid var(--line)}#home .copy.ok{background:var(--ac);color:#fff}
 </style></head><body><div class="wrap">
 <style>
@@ -109,13 +110,13 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 #q:not(:placeholder-shown){padding-right:100px}#clear{right:51px}#find{position:absolute;right:7px;top:7px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--ac);color:#fff}#find svg{position:static;width:22px}
 </style>
 <main>
-<div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="말한 멤버"><option value="">모든 멤버</option><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
+<div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="멤버"><option value="">모든 멤버</option><optgroup label="누구 이야기인지"><option value="이야기-예준">예준 이야기</option><option value="이야기-노아">노아 이야기</option><option value="이야기-밤비">밤비 이야기</option><option value="이야기-은호">은호 이야기</option><option value="이야기-하민">하민 이야기</option></optgroup><optgroup label="누가 말했는지"><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></optgroup></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
 <div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="최근 검색어, 추천 키워드 에피소드, 저장한 장면" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
 <footer><p id="foot"></p>
 <details><summary>검색 방법</summary><ul>
 <li>단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.</li>
-<li>검색 결과에서 멤버를 선택하면 누가 말했는지 확인되는 대사만 나옵니다.</li>
+<li>검색 결과에서 ‘은호 이야기’를 고르면 은호가 주인공인 장면만, ‘은호’를 고르면 은호가 말한 것으로 확인되는 대사만 나옵니다.</li>
 <li>띄어쓰기나 대소문자는 구분하지 않습니다.</li>
 <li>시간을 누르면 그 장면 2초 전부터 재생됩니다.</li>
 <li>별을 누르면 장면이 저장되고 첫 화면에 모입니다. 지금 쓰는 브라우저에만 저장됩니다.</li>
@@ -170,12 +171,13 @@ const ALIAS = [
   ['여섯번째여름', '6번째여름'], ['버추얼아이돌', '버츄얼아이돌'], ['메리플리스마스', '플리스마스', 'merrypllistmas'],
   ['디어플리', 'dear플리', 'dearplli', 'dear.plli', 'dear.플리'], ['달의심장', 'lunarhearts', 'lunahearts', '루나하츠'], ['12시32분', '12:32'], ['아저스트러브야', 'ijustloveya'],
   ['아스테룸', '아스테롬', 'asterum'], ['왜요왜요왜'], ['꽃송이들의퍼레이드'], ['그런것같아'], ['기다릴게', '기다릴께', '아국가', '아스테룸애국가', '아스테룸의애국가'],
-  ['커버걱', '커버각'], ['외가댁', '외갓댁', '외가집', '외갓집', '메가떽'], ['뾱이', '뾰기'], ['잠기돌', '잠깐기다리면돌아오겠지', '기다리면돌아오겠지'], ['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
+  ['커버걱', '커버각'], ['외가댁', '외갓댁', '외가집', '외갓집', '메가떽'], ['뾱이', '뾰기'], ['김치볶음밥', '김볶밥', '김볶'], ['간장계란밥', '간계밥'], ['수박게임', '수박겜'], ['돈까스', '돈가스'], ['오토튠', '오토툰'], ['프로필사진', '프사'], ['보컬스쿨', '보컬레슨'], ['110m', '110미터', '백십미터'], ['꼴등', '꼴찌'], ['캡처타임', '캡쳐타임'], ['일본출장', '일본다녀', '일본갔다', '일본에갔다', '일본갔을', '일본에갔을'], ['언변', '말솜씨', '청산유수', '말잘한', '말을잘한', '말잘해', '말을잘해', '말잘하', '말을잘하', '말잘했', '말을잘했'], ['잠기돌', '잠깐기다리면돌아오겠지', '기다리면돌아오겠지'], ['민초', '민트초코', '민트초콜릿'], ['평냉', '평양냉면'], ['함냉', '함흥냉면'], ['뮤비', '뮤직비디오'], ['음방', '음악방송'], ['팬싸', '팬사인회'], ['몰카', '몰래카메라'], ['초콜릿', '초콜렛'], ['앵콜', '앙코르', '앙콜'], ['애드립', '애드리브'], ['떡볶이', '떡볶기'], ['롯데월드', '롯월'], ['인스타', '인스타그램'], ['유튜브', '유투브'], ['mbti', '엠비티아이'], ['두쫀쿠', '두바이쫀득쿠키'], ['카톡', '카카오톡'], ['편맥', '편의점맥주'], ['아아', '아이스아메리카노'], ['배라', '베스킨라빈스', '배스킨라빈스'], ['셀카', '셀피'], ['노이즈캔슬링', '노캔']];
 // 이 말로 찾으면 바로 여는 모음
 const SAY = { 방일: '일본 다녀온 얘기', 일본방문: '일본 다녀온 얘기', 말다툼: '다툼·화해', 첫만남: '첫인상·첫 만남', 처음만났을때: '첫인상·첫 만남', 처음만난날: '첫인상·첫 만남', 처음봤을때: '첫인상·첫 만남' };
-const ONEWAY = { 세기세기: ['그느낌이세게세게'] };      // 왼쪽을 찾을 때만 오른쪽도 찾는다. 반대로는 잇지 않는다
-const SOLID = new Set([...ALIAS.flat(), ...Object.values(ONEWAY).flat()]);      // 사전에 있는 말은 끝이 한 글자로 떨어져 있어도 믿는다
-const alts = w => [w, ...(ALIAS.find(a => a.includes(w)) || []).filter(x => x !== w && x !== '아아'), ...(ONEWAY[w] || [])];
+const ONEWAY = { 세기세기: ['그느낌이세게세게'], 메플: ['메리플리스마스'], 마파: ['마리오파티'] };      // 왼쪽을 찾을 때만 오른쪽도 찾는다. 반대로는 잇지 않는다
+const NUM = { 두번: ['2번'], 세번: ['3번'] };
+const SOLID = new Set([...Object.keys(NUM), ...ALIAS.flat(), ...Object.values(ONEWAY).flat()]);      // 사전에 있는 말은 끝이 한 글자로 떨어져 있어도 믿는다
+const alts = w => [w, ...(ALIAS.find(a => a.includes(w)) || []).filter(x => x !== w && x !== '아아'), ...(ONEWAY[w] || []), ...(NUM[w] || [])];
 // 똑같은 말이 없을 때만 쓰는 느슨한 검색어: 말끝을 떼고 군말을 뺀다
 const LOOSE = /^(싶어|싶다|싶은|있어|있는|없어|없는|하는|한|했던|했어|법|방법|진짜|제일|가장|너무|처음|첫|못|안|좀|같이|그때|나|내|제|제가|내가|우리|뭐|어떤|무슨|왜|것|거|중에|때문에|이유)$/;
 const stem = w => { const x = w.replace(/(고싶.*|했었.*|했던|했다|했어|했을|하는|하고|하다|해서|하면|으면|었던|았던|였던|었다|았다|었어|았어|어서|아서|는데|던|는|은|을|를|이|가|고|다|면|기)$/, ''); return x.length > 1 ? x : w; };
@@ -239,22 +241,45 @@ function shown1(v, [from, to, cue, sum, keys], words) {
   const all = sets.flat(), text = norm(sum); if (all.some(x => text.includes(x))) return [cue, false];
   return [cue, false, keys.split(/[|,]/).map(k => k.trim()).find(k => all.some(x => norm(k).includes(x)))];
 }
+// 뜻이 비슷한 말: 여러 낱말로 찾을 때 요약·키워드에서만, 똑같은 말보다 조금 낮게 본다
+const LIKE = [['댄스', '춤', '안무'], ['눈물', '울음', '울컥', '오열'], ['리액션', '반응'], ['답장', '답신'], ['아령', '덤벨'], ['클리어', '성공'], ['비법', '비결', '꼭넣는'], ['삐졌', '삐짐', '토라', '서운'], ['폭로', '고자질', '일러바'], ['감동', '뭉클', '벅차'], ['머리색', '염색'], ['첫만남', '첫인상'], ['운다', '우는', '울었', '눈물', '오열']];
+const HINT = [      // 요약에 이런 내용이 있으면 팬들이 이렇게도 찾는다
+  [/중간점심|점심과저녁사이/, '점심두번먹기점심두끼하루몇끼'], [/답장대신하트|하트만찍/, '읽고하트만답장안하고카톡하트'], [/수박을?만드.{0,6}성공|수박성공켠왕/, '수박드디어깬날수박게임클리어수박겜'], [/수박.{0,6}사주|수박내기/, '수박누가사기로수박벌칙'],
+  [/샤워.{0,10}춤/, '씻으면서안무연습샤워중댄스'], [/사슴소리/, '꽃사슴울음소리'], [/응원봉.*덤벨|덤벨.*응원봉/, '응원봉아령모양'], [/룸메이트/, '같은방쓰고싶은멤버'], [/잠버릇/, '잘때버릇']];
+const TALK = /(?<![가-힣])(?:말을?\s*(?:(?:진짜|정말|되게|너무|참|이렇게)\s*)*잘\s*(?:하|했|한|해)|언변|말솜씨|말빨(?!라)|청산유수)/;      // '정말 잘한다'와 헷갈리지 않게 띄어쓰기를 살려서 본다
+const weights = new Map(); let weighed;
+function weigh(w) {      // 드물게 나오는 말일수록 중요하다
+  if (weighed !== EP) { weighed = EP; weights.clear(); }
+  if (!weights.has(w)) { const all = [...alts(w), stem(w)].filter(x => x.length > 1); let n = 0, k = 0; for (const id in EP) for (const e of EP[id]) { n++; if (all.some(x => (e.text ??= norm(e[3] + '|' + e[4])).includes(x))) k++; } weights.set(w, all.length ? Math.min(6, Math.max(1, Math.log((n + 1) / (k + 1)))) : 3); if (weights.size > 200) weights.delete(weights.keys().next().value); }
+  return weights.get(w);
+}
+// 문장처럼 쓴 검색어를 핵심만 남긴다. [낱말들, 뜻으로 바꾼 말이 있는지]
+const DUO = { 베리즈: ['예준', '밤비'], 야타즈: ['밤비', '은호'], 맏형즈: ['예준', '노아'], 파국즈: ['노아', '하민'], 댕냥즈: ['은호', '하민'], 작곡즈: ['예준', '노아', '은호'], 노라인: ['노아', '은호'], 예라인: ['예준', '하민'], 쁜라인: ['노아', '밤비'] };
+function gist(raw) {
+  let said = false; const to = w => () => { said = true; return ` ${w} `; };
+  const t = raw.replace(/(?<![가-힣])말(?:을)?\s*(?:(?:진짜|정말|너무|되게|엄청|참)\s*)*잘\s*(?:한|하|해|했)[가-힣]*/g, to('말솜씨')).replace(/일본(?:에)?\s*(?:갔다|다녀|갔던|갔을)[가-힣]*(?:\s*(?:온|왔던|왔을))?/g, to('일본출장')).replace(/(두|세|네|\d+)\s*번(?!째)(?![가-힣]*호)/g, '$1번');
+  const w = terms(t), k = w.filter(x => !/^(온|먹는|먹은|먹던|받은|날|중|했던|거|것|진짜|너무|하는|방송|썰|얘기|이야기|장면)$/.test(x)); return [k.some(x => !member(x)) ? k : w, said];
+}
 // 에피소드가 검색어를 모두 담고 있는지. 주인공이면 1, 같이 나온 멤버면 0.6, 요약·키워드에 있으면 1, 그 구간 대사에만 있으면 0.5
 const JOSA = /^(이|가|은|는|을|를|의|에|도|와|과|랑|이랑|로|으로|만|까지|부터|에서|에게|한테|하고|이라고|라고|다|한|하는|하기|해|했)?$/;
 function fits(v, e, words) {
   const text = e.text ??= norm(e[3] + '|' + e[4]), tags = e.tags ??= [...new Set((e[3] + '|' + e[4]).toLowerCase().split(/[|\s,.·'"?!]+/).filter(Boolean))];
-  let sum = 0, solid = false, miss = Math.floor((words.length - 1) / 3);      // 네 낱말부터는 하나쯤 안 맞아도 된다
-  for (const w of words) {
-    const who = words.length > 1 && member(w);
-    if (who) { const n = WHO[who][0]; if (e[5].includes(n)) sum += 1; else if (e[6].includes(n)) sum += .6; else if (e[5].includes('PLAVE')) sum += .3; else return 0; continue; }
-    const all = [...new Set([...alts(w), ...(words.length > 1 ? [stem(w)] : [])])];
-    if (all.some(x => x.length > 2 && text.includes(x) || tags.some(k => k.startsWith(x) && JOSA.test(k.slice(x.length))))) { sum += 1; solid = true; continue; }
+  let sum = 0, all = 0, solid = false, miss = Math.floor((words.length - 1) / 3);      // 네 낱말부터는 하나쯤 안 맞아도 된다
+  const who = words.map(w => words.length > 1 && member(w)), body = words.filter((w, k) => !who[k]), mean = words.length > 1 && body.length ? body.reduce((n, w) => n + weigh(w), 0) / body.length : 1;
+  for (const [k, w] of words.entries()) {
+    const g = who[k] || words.length < 2 ? mean : weigh(w); all += g;
+    if (who[k]) { const n = WHO[who[k]][0]; if (e[5].includes(n)) sum += g; else if (e[6].includes(n)) sum += .6 * g; else if (e[5].includes('PLAVE')) sum += .3 * g; else return 0; continue; }
+    if (/^(언변|말솜씨|말빨|청산유수|말을?잘[한해하했])$/.test(w)) { if (!TALK.test(e[3] + '|' + e[4])) return 0; sum += g; solid = true; continue; }
+    const same = [...new Set([...alts(w), ...(words.length > 1 ? [stem(w)] : [])])];
+    if (same.some(x => x.length > 2 && text.includes(x) || tags.some(k => k.startsWith(x) && JOSA.test(k.slice(x.length)))) || /^(두|세|네|\d+)번$/.test(w) && same.some(x => grade(e[3], x, true) >= 3.5)) { sum += g; solid = true; continue; }
     if (words.length < 2) return 0;
+    const st = stem(w); e.hint ??= HINT.filter(h => h[0].test(text)).map(h => h[1]).join('|');
+    if (w.length > 1 && (e.hint && same.some(x => x.length > 1 && e.hint.includes(x)) || LIKE.some(l => l.some(x => x === w || x === st) && l.some(x => tags.some(k => k.startsWith(x) && (x.length > 1 || JOSA.test(k.slice(x.length)))))))) { sum += .85 * g; solid = true; continue; }
     e.said ??= v.lines.filter((l, i) => v.t[i] >= e[0] && v.t[i] < e[1]).map(l => l.toLowerCase());
-    if (all.some(x => x.length > 1 && e.said.some(l => grade(l, x, true) >= 3.5))) { sum += .5; continue; }
+    if (same.some(x => x.length > 1 && e.said.some(l => grade(l, x, true) >= 3.5))) { sum += .5 * g; continue; }
     if (miss-- <= 0) return 0;
   }
-  return solid ? sum / words.length : 0;
+  return solid ? sum / all : 0;
 }
 function line(v, i, d) {
   const w = WHO[v.s[i]], dt = el('dt');
@@ -405,7 +430,7 @@ function search() {
   if (!needle) return;
   if (!V.length) { $('count').textContent = '잠시만 기다려 주세요'; return; }
   const y = $('year').value, o = $('sort').value; let total = 0;
-  const who = $('who').value, words = terms(raw), by = who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
+  const who = $('who').value, words = terms(raw), about = who.startsWith('이야기-') && who.slice(4), by = about ? (v, i) => (EP[v.id] || []).some(e => e[5].includes(about) && v.t[i] >= e[0] && v.t[i] < e[1]) : who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
   topic = open && (open.name === raw || back?.raw === raw && back.topic === open) ? open : plain ? null : pick(raw, words);
   const again = () => { if ($('q').value.trim() === raw && mode === 'word') search(); };
   if (topic && !topic.items) { $('count').textContent = '장면을 여는 중…'; loadScenes().then(again, failed); return; }
@@ -422,6 +447,19 @@ function search() {
     } };
     run(words);
     if (total < 3) { const soft = words.length > 1 && loosen(words); const was = [groups, total]; if (soft) { run(soft); if (total <= was[1]) [groups, total] = was; } }
+    // 검색어를 다 담은 장면이 없으면 핵심 낱말로 한 번 더 찾아 더한다. 먼저 찾은 결과는 빼지 않는다
+    const more = (w, plus) => {
+      const was = groups; run(w); const now = groups; groups = was;
+      for (const g of now) {
+        for (const h of g.hits) h[2] += plus; const o = groups.find(x => x.v === g.v); if (!o) { g.best += plus; groups.push(g); continue; }
+        for (const h of g.hits) { const k = o.hits.findIndex(x => h[3] && x[3] === h[3] || Math.abs(g.v.t[x[0]] - g.v.t[h[0]]) <= 15); if (k < 0) o.hits.push(h); else if (h[2] > o.hits[k][2]) o.hits[k] = h; }
+        o.hits.sort((a, b) => b[2] - a[2] || a[0] - b[0]); o.best = o.hits[0][2]; o.top = o.hits.filter(h => h[2] === o.best).length; o.words = [...new Set([...o.words, ...g.words])];
+      }
+      total = groups.reduce((n, g) => n + g.hits.length, 0);
+    };
+    const [core, said] = gist(raw);
+    if (words.length > 1 && core.join() !== words.join() && (said || !groups.some(g => g.best >= 4.95))) more(core, said ? 2.5 : 0);
+    if (!total && words.length > 1 && words.some(w => DUO[w])) more([...new Set(words.flatMap(w => DUO[w] || [w]))], 0);
   }
   groups.sort((a, b) => b.v.date.localeCompare(a.v.date));
   if (o === 'auto') groups.sort((a, b) => b.best - a.best || b.top - a.top);
