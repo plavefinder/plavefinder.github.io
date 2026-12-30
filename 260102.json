@@ -1,0 +1,53 @@
+{
+ "videoId": "u8PcPaFzeco",
+ "date": "2026-01-02",
+ "episodes": [
+  {
+   "start": 4895,
+   "ko": "복주머니를 들고 단체 인증샷과 개인 셀카를 찍으며 은호가 고구마 하트 포즈를 선보인다",
+   "ja": {
+    "summary": "韓国の縁起物の巾着「ポクチュモニ」を持って記念写真と自撮りを撮りながら、ウノが「さつまいもハート」のポーズを見せる",
+    "keywords": [
+     "さつまいもハート",
+     "自撮り",
+     "ポーズ",
+     "お正月",
+     "ポクチュモニ",
+     "巾着"
+    ],
+    "queries": [
+     "ウノ さつまいもハート",
+     "PLAVE ポクチュモニ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shows off a “sweet potato heart” pose while they take group photos and selfies with lucky pouches",
+    "keywords": [
+     "lucky pouch",
+     "sweet potato heart",
+     "selfie",
+     "pose",
+     "New Year"
+    ],
+    "queries": [
+     "Eunho sweet potato heart",
+     "PLAVE lucky pouch"
+    ]
+   },
+   "tw": {
+    "summary": "大家拿著韓式福袋拍合照和自拍時，銀虎擺出「地瓜愛心」姿勢",
+    "keywords": [
+     "福袋",
+     "地瓜愛心",
+     "自拍",
+     "姿勢",
+     "新年"
+    ],
+    "queries": [
+     "銀虎 地瓜愛心",
+     "PLAVE 福袋"
+    ]
+   }
+  }
+ ]
+}

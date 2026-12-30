@@ -1,0 +1,53 @@
+{
+ "videoId": "-QO9Ix-_DTY",
+ "date": "2023-12-27",
+ "episodes": [
+  {
+   "start": 5182,
+   "ko": "은호가 점심과 저녁 사이에 중간 점심을 만들어 바지락 칼국수를 넣는다",
+   "ja": {
+    "summary": "ウノが昼食と夕食の間に「中間ランチ」を新設し、メニューにアサリのカルグクスを加える",
+    "keywords": [
+     "ランチ",
+     "昼ごはん",
+     "カルグクス",
+     "献立",
+     "中間ランチ",
+     "アサリ"
+    ],
+    "queries": [
+     "ウノ お昼ごはん 2回",
+     "ウノ カルグクス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho squeezes in a “middle lunch” between lunch and dinner and puts clam kalguksu on the menu",
+    "keywords": [
+     "second lunch",
+     "middle lunch",
+     "kalguksu",
+     "clam noodle soup",
+     "meal plan"
+    ],
+    "queries": [
+     "Eunho second lunch",
+     "Eunho kalguksu"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在午餐和晚餐之間多排了一頓「中間午餐」，菜單上還有蛤蜊刀切麵",
+    "keywords": [
+     "中間午餐",
+     "兩頓午餐",
+     "刀切麵",
+     "蛤蜊",
+     "菜單"
+    ],
+    "queries": [
+     "銀虎 兩頓午餐",
+     "銀虎 刀切麵"
+    ]
+   }
+  }
+ ]
+}

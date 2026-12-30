@@ -1,0 +1,154 @@
+{
+ "videoId": "0GQf504uxOc",
+ "date": "2025-12-18",
+ "episodes": [
+  {
+   "start": 3405,
+   "ko": "은호가 노아 말 듣고 원터치 트리를 샀는데 오너먼트가 없는 만터치 트리가 와서 엄마와 꾸몄다고 한다",
+   "ja": {
+    "summary": "ノアに勧められて「ワンタッチツリー」を買ったウノが、飾りが付いておらず「万タッチ」のツリーになってしまい、お母さんと一緒に飾り付けたと話す",
+    "keywords": [
+     "クリスマスツリー",
+     "ワンタッチツリー",
+     "万タッチツリー",
+     "オーナメント",
+     "お母さん"
+    ],
+    "queries": [
+     "ウノ クリスマスツリー",
+     "ウノ お母さん ツリー"
+    ]
+   },
+   "en": {
+    "summary": "On Noah’s advice, Eunho bought a “one-touch tree”, but it came with no ornaments and took “ten thousand touches”, so he decorated it with his mom",
+    "keywords": [
+     "Christmas tree",
+     "one-touch tree",
+     "ornaments",
+     "mom",
+     "ten thousand touches"
+    ],
+    "queries": [
+     "Eunho Christmas tree",
+     "Eunho mom tree"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎聽諾亞的建議買了「One Touch 聖誕樹」，結果沒附吊飾，「碰一下」變成「碰一萬下」，最後和媽媽一起裝飾",
+    "keywords": [
+     "聖誕樹",
+     "吊飾",
+     "媽媽",
+     "裝飾",
+     "One Touch",
+     "一萬下"
+    ],
+    "queries": [
+     "銀虎 聖誕樹",
+     "銀虎 媽媽 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 5865,
+   "ko": "은호가 노아 추천 닭가슴살을 50개 샀지만 에어프라이어에 9분만 돌려 차갑게 먹었다고 고백한다",
+   "ja": {
+    "summary": "ウノがノアおすすめの鶏むね肉を50個買ったのに、エアフライヤーに9分しかかけず冷たいまま食べたと告白する",
+    "keywords": [
+     "鶏むね肉",
+     "50個",
+     "エアフライヤー",
+     "9分",
+     "冷たい"
+    ],
+    "queries": [
+     "ウノ 鶏むね肉 50個",
+     "ウノ エアフライヤー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho bought 50 portions of the chicken breast Noah recommended, but admits he gave it only nine minutes in the air fryer and ate it still cold",
+    "keywords": [
+     "chicken breast",
+     "50",
+     "air fryer",
+     "nine minutes",
+     "cold"
+    ],
+    "queries": [
+     "Eunho 50 chicken breasts",
+     "Eunho air fryer"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎買了 50 份諾亞推薦的雞胸肉，卻坦承只用氣炸鍋加熱 9 分鐘，還沒熱透就吃了",
+    "keywords": [
+     "雞胸肉",
+     "50份",
+     "氣炸鍋",
+     "9分鐘",
+     "冷的"
+    ],
+    "queries": [
+     "銀虎 雞胸肉 50份",
+     "銀虎 氣炸鍋"
+    ]
+   }
+  },
+  {
+   "start": 6005,
+   "ko": "은호의 3분 샤워와 올인원 고민에 노아와 예준이 경악하며 각자의 샤워 루틴을 공개한다",
+   "ja": {
+    "summary": "シャワーを3分で済ませるウノが、もっと短くしようとオールインワン製品を検討中だと聞き、驚いたノアとイェジュンが自分たちの洗い方を明かす",
+    "keywords": [
+     "3分シャワー",
+     "シャワー",
+     "お風呂",
+     "オールインワン",
+     "石けん",
+     "頭皮マッサージ",
+     "シャンプー"
+    ],
+    "queries": [
+     "ウノ 3分シャワー",
+     "ウノ シャワー 短い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho showers in three minutes and is thinking of switching to an all-in-one wash to save even more time, so a shocked Noah and Yejun share their own shower routines",
+    "keywords": [
+     "3 minute shower",
+     "short shower",
+     "shower routine",
+     "all-in-one",
+     "soap",
+     "scalp massage",
+     "shampoo",
+     "3-in-1"
+    ],
+    "queries": [
+     "Eunho 3 minute shower",
+     "Eunho short shower"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎洗澡只要三分鐘，還在考慮改用洗髮沐浴合一的產品來省時間，諾亞和藝俊聽了大吃一驚，分享各自的洗澡順序",
+    "keywords": [
+     "三分鐘洗澡",
+     "3分鐘洗澡",
+     "洗澡",
+     "淋浴",
+     "沐浴乳",
+     "肥皂",
+     "頭皮按摩",
+     "洗髮精",
+     "三合一"
+    ],
+    "queries": [
+     "銀虎 三分鐘洗澡",
+     "銀虎 洗澡 很快"
+    ]
+   }
+  }
+ ]
+}

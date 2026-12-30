@@ -1,0 +1,884 @@
+{
+ "설명": "영어 화면 문구. text는 [index.html의 한국어, 번역], page는 검색에 쓰는 말",
+ "text": [
+  [
+   "<html lang=\"ko\"><head>",
+   "<html lang=\"en\"><head><base href=\"../\">"
+  ],
+  [
+   "<title>PLAVE Live Finder</title>",
+   "<title>PLAVE Live Finder (English) | Search PLAVE live subtitles</title>"
+  ],
+  [
+   "<link rel=\"canonical\" href=\"https://plavefinder.github.io/\">",
+   "<link rel=\"canonical\" href=\"https://plavefinder.github.io/en/\">"
+  ],
+  [
+   "https://plavefinder.github.io/og.png",
+   "https://plavefinder.github.io/tools/lang/og-en.png"
+  ],
+  [
+   "content=\"ko_KR\"",
+   "content=\"en_US\""
+  ],
+  [
+   "content=\"그거 언제 얘기했더라? | PLAVE Live Finder\"",
+   "content=\"When was that again? | PLAVE Live Finder\""
+  ],
+  [
+   "content=\"단어나 주제를 검색하면 플레이브 라이브 어느 방송 몇 분에 나온 얘기인지 찾아줘요. 비공식 팬 페이지.\"",
+   "content=\"Search a word and find which PLAVE live it came up in, down to the minute. Unofficial fan page.\""
+  ],
+  [
+   "<meta property=\"og:url\" content=\"https://plavefinder.github.io/\">",
+   "<meta property=\"og:url\" content=\"https://plavefinder.github.io/en/\">"
+  ],
+  [
+   "content=\"행성 모양 돋보기와 다섯 색 말풍선, 그거 언제 얘기했더라?\"",
+   "content=\"When was that again? Search PLAVE livestreams\""
+  ],
+  [
+   "content=\"플레이브 라이브 자막에서 그 얘기를 언제 했는지 찾아보는 비공식 팬 검색 페이지\"",
+   "content=\"An unofficial fan page for finding moments in PLAVE lives by searching the subtitles\""
+  ],
+  [
+   "id=\"logo\" href=\"./\" title=\"처음으로\"",
+   "id=\"logo\" href=\"en/\" title=\"Home\""
+  ],
+  [
+   "<span id=\"info\">자막을 여는 중…</span>",
+   "<span id=\"info\">Loading…</span>"
+  ],
+  [
+   "<b>한국어</b></summary>",
+   "<b>English</b></summary>"
+  ],
+  [
+   "aria-label=\"언어 선택\"",
+   "aria-label=\"Choose language\""
+  ],
+  [
+   "aria-label=\"자막 검색\"",
+   "aria-label=\"Search subtitles\""
+  ],
+  [
+   "<h2>그거 언제 얘기했더라?</h2>",
+   "<h2>When was that again?</h2>"
+  ],
+  [
+   "플레이브 라이브에서 다시 보고 싶은 순간을 찾아드려요",
+   "Find your favorite moments from PLAVE’s livestreams."
+  ],
+  [
+   "aria-label=\"찾는 방법\"",
+   "aria-label=\"Search type\""
+  ],
+  [
+   ">단어로 찾기<",
+   ">Words<"
+  ],
+  [
+   ">이야기로 찾기<",
+   ">Story<"
+  ],
+  [
+   "placeholder=\"유튜브 라이브에서 찾고 싶은 키워드\" aria-label=\"찾을 단어\"",
+   "placeholder=\"Enter any keywords you remember\" aria-label=\"Keywords to search\""
+  ],
+  [
+   "aria-label=\"검색어 지우기\"",
+   "aria-label=\"Clear search\""
+  ],
+  [
+   "type=\"submit\" aria-label=\"검색\"",
+   "type=\"submit\" aria-label=\"Search\""
+  ],
+  [
+   ">이 이야기 찾기<",
+   ">Search<"
+  ],
+  [
+   "aria-label=\"연도\"><option value=\"\">전체 연도<",
+   "aria-label=\"Year\"><option value=\"\">All years<"
+  ],
+  [
+   "aria-label=\"멤버\"><option value=\"\">모든 멤버<",
+   "aria-label=\"Member\"><option value=\"\">All members<"
+  ],
+  [
+   "label=\"누구 이야기인지\"",
+   "label=\"Who it’s about\""
+  ],
+  [
+   "label=\"누가 말했는지\"",
+   "label=\"Who said it\""
+  ],
+  [
+   "aria-label=\"정렬\"><option value=\"auto\">관련도순<",
+   "aria-label=\"Sort\"><option value=\"auto\">Relevance<"
+  ],
+  [
+   ">최신순<",
+   ">Newest<"
+  ],
+  [
+   ">오래된순<",
+   ">Oldest<"
+  ],
+  [
+   ">많이 나온 순<",
+   ">Most scenes<"
+  ],
+  [
+   "aria-label=\"최근 검색어, 추천 키워드 에피소드, 저장한 장면\"",
+   "aria-label=\"Recent searches, suggested searches and saved scenes\""
+  ],
+  [
+   "hidden>영상 더 보기<",
+   "hidden>Show more videos<"
+  ],
+  [
+   "<summary>검색 방법</summary>",
+   "<summary>Search tips</summary>"
+  ],
+  [
+   "단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.</li>\n<li>‘20초 이내’는 검색한 키워드가 서로 다른 대사에서 20초 이내에 등장하는 장면이에요.",
+   "Enter multiple keywords in any order to find scenes where they appear together.</li>\n<li>“Within 20s” means your keywords come up in separate lines within 20 seconds."
+  ],
+  [
+   "검색 결과에서 ‘은호 이야기’를 고르면 은호가 주인공인 장면만, ‘은호’를 고르면 은호가 말한 것으로 확인되는 대사만 나옵니다.",
+   "Filter results by member.<br>· “About Eunho”: scenes about Eunho<br>· “Eunho”: scenes where Eunho speaks"
+  ],
+  [
+   "띄어쓰기나 대소문자는 구분하지 않습니다.",
+   "Searches are case-insensitive. Related word forms, such as “dance” and “dancing,” are also matched.</li>\n<li>You can also search in Korean."
+  ],
+  [
+   "시간을 누르면 그 장면 2초 전부터 재생됩니다.",
+   "Select a timestamp to start playback 2 seconds before the scene.</li>\n<li>Select “Show Korean” to see the original Korean subtitles alongside the English translation."
+  ],
+  [
+   "별을 누르면 장면이 저장되고 첫 화면에 모입니다. 지금 쓰는 브라우저에만 저장됩니다.",
+   "Select ☆ to save a scene. Saved scenes appear on the home page and are stored only in your current browser."
+  ],
+  [
+   "팬이 만든 비공식 페이지입니다.<br>자막 출처:",
+   "An unofficial fan-made website.<br>Subtitle source:"
+  ],
+  [
+   "<br>제보·의견:",
+   "<br>Feedback:"
+  ],
+  [
+   "margin-top:28px;word-break:keep-all",
+   "margin-top:28px;word-break:normal"
+  ],
+  [
+   "'앞뒤 대화'",
+   "'Show context'"
+  ],
+  [
+   "'여는 중…'",
+   "'Loading…'"
+  ],
+  [
+   "'접기'",
+   "'Close'"
+  ],
+  [
+   "'20초 이내'",
+   "'Within 20s'"
+  ],
+  [
+   "`대사에는 없지만 ‘${key}’ 장면이에요`",
+   "`Related to “${key}”`"
+  ],
+  [
+   "n + '곳'",
+   "n + (n > 1 ? ' scenes' : ' scene')"
+  ],
+  [
+   "`이 영상에서 ${hits.length - n}곳 더 보기`",
+   "`${hits.length - n} more in this video`"
+  ],
+  [
+   "'저장 취소' : '이 장면 저장'",
+   "'Remove from saved' : 'Save this scene'"
+  ],
+  [
+   "'이 브라우저에는 저장할 수 없어요. 저장 공간이 꽉 찼거나 막혀 있어요.'",
+   "'Can’t save in this browser. Storage is full or blocked.'"
+  ],
+  [
+   "'저장한 장면'), box",
+   "'Saved scenes'), box"
+  ],
+  [
+   "'목록 복사'",
+   "'Copy list'"
+  ],
+  [
+   "`더 보기 (${",
+   "`Show more (${"
+  ],
+  [
+   "x.s + ' 지우기'",
+   "'Remove ' + x.s"
+  ],
+  [
+   "w + ' 지우기'",
+   "'Remove ' + w"
+  ],
+  [
+   "'펼치기'",
+   "'Open'"
+  ],
+  [
+   "'대사 보기' : '대사 접기'",
+   "'Show lines' : 'Hide lines'"
+  ],
+  [
+   "see.title = '대사 보기'",
+   "see.title = 'Show lines'"
+  ],
+  [
+   "'대사를 찾지 못했어요'",
+   "'Lines not found'"
+  ],
+  [
+   "'받지 못했어요. 다시 누르기'",
+   "'Couldn’t load. Tap to retry'"
+  ],
+  [
+   "`PLAVE Live Finder에서 저장한 장면 ${l.length}개`",
+   "`Saved on PLAVE Live Finder (${l.length})`"
+  ],
+  [
+   "'✓ 복사했어요' : '복사하지 못했어요'",
+   "'✓ Copied' : 'Couldn’t copy'"
+  ],
+  [
+   "'최근 검색어', mine, '전체 삭제'",
+   "'Recent searches', mine, 'Clear all'"
+  ],
+  [
+   "'추천 키워드 에피소드', tips, '다른 키워드'",
+   "'Suggested searches', tips, 'Shuffle'"
+  ],
+  [
+   "'혹시 이 말인가요?'",
+   "'Did you mean:'"
+  ],
+  [
+   "'자막 전체에서 단어로 찾기'",
+   "'Search all subtitles'"
+  ],
+  [
+   "'잠시만 기다려 주세요'",
+   "'One moment…'"
+  ],
+  [
+   "'장면을 여는 중…'",
+   "'Loading…'"
+  ],
+  [
+   "`영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${raw}”을(를) 찾지 못했어요`",
+   "`${groups.length.toLocaleString()} ${groups.length > 1 ? 'videos' : 'video'} · ${total.toLocaleString()} ${total > 1 ? 'scenes' : 'scene'}` : `No results for “${raw}”`"
+  ],
+  [
+   "`자막 받는 중 ${Math.round(done / all * 100)}%`",
+   "`Loading subtitles ${Math.round(done / all * 100)}%`"
+  ],
+  [
+   "'최초 검색 시 한 번만 자막을 다운로드합니다.'",
+   "'Subtitles are downloaded when you first search.'"
+  ],
+  [
+   "'다시 받기'",
+   "'Try again'"
+  ],
+  [
+   "'자막을 받지 못했어요'",
+   "'Couldn’t load the subtitles'"
+  ],
+  [
+   "'인터넷 연결을 확인하고 다시 눌러 주세요.'",
+   "'Check your connection and try again.'"
+  ],
+  [
+   "영상 ${V.length}개`;",
+   "${V.length} videos`;"
+  ],
+  [
+   "'자막은 PLAVE LiveCap에서 제공한 원본 그대로 표시합니다. '",
+   "'Subtitles are shown exactly as provided by PLAVE LiveCap. '"
+  ],
+  [
+   "'검색 결과와 화자 추정에 오류가 있을 수 있습니다.'",
+   "'Translations, search results and speaker labels may contain errors.'"
+  ],
+  [
+   "k + '년', k",
+   "k, k"
+  ],
+  [
+   "(wide.matches ? '' : '플레이브 ') + '유튜브 라이브에서 찾고 싶은 키워드'",
+   "(wide.matches ? 'Enter any keywords you remember' : 'Search PLAVE livestreams')"
+  ],
+  [
+   "'자막을 열지 못했어요. 새로고침해 주세요'",
+   "'Couldn’t load. Please refresh the page'"
+  ],
+  [
+   "\"이야기-예준\">예준 이야기<",
+   "\"이야기-예준\">About Yejun<"
+  ],
+  [
+   "<option value=\"1\">예준<",
+   "<option value=\"1\">Yejun<"
+  ],
+  [
+   "\"이야기-노아\">노아 이야기<",
+   "\"이야기-노아\">About Noah<"
+  ],
+  [
+   "<option value=\"2\">노아<",
+   "<option value=\"2\">Noah<"
+  ],
+  [
+   "\"이야기-밤비\">밤비 이야기<",
+   "\"이야기-밤비\">About Bamby<"
+  ],
+  [
+   "<option value=\"3\">밤비<",
+   "<option value=\"3\">Bamby<"
+  ],
+  [
+   "\"이야기-은호\">은호 이야기<",
+   "\"이야기-은호\">About Eunho<"
+  ],
+  [
+   "<option value=\"4\">은호<",
+   "<option value=\"4\">Eunho<"
+  ],
+  [
+   "\"이야기-하민\">하민 이야기<",
+   "\"이야기-하민\">About Hamin<"
+  ],
+  [
+   "<option value=\"5\">하민<",
+   "<option value=\"5\">Hamin<"
+  ],
+  [
+   ".side{display:flex;",
+   "@media(max-width:480px){#bar>div{display:flex;flex-wrap:nowrap;gap:6px;width:100%}#bar select{flex:1.1 1 0;width:auto;min-width:0;max-width:none;font-size:13px;padding-left:9px;padding-right:2px}#bar #year{flex-grow:.8}}@media(max-width:389px){.hero h2{font-size:19px!important}}@media(min-width:481px){#bar #who{width:142px}}@media(min-width:760px){.lead{white-space:nowrap}}.nb{display:inline-block}@media(min-width:760px){.lead .nb{display:inline}}.side{display:flex;"
+  ],
+  [
+   ".hero h2{font-size:38px;",
+   ".hero h2{font-size:36px;"
+  ]
+ ],
+ "page": {
+  "lang": "en",
+  "who": {
+   "1": "Yejun",
+   "2": "Noah",
+   "3": "Bamby",
+   "4": "Eunho",
+   "5": "Hamin"
+  },
+  "names": {
+   "1": [
+    "yejun",
+    "namyejun",
+    "yejoon",
+    "yejuni",
+    "예준"
+   ],
+   "2": [
+    "noah",
+    "hannoah"
+   ],
+   "3": [
+    "bamby",
+    "bambi",
+    "bamb",
+    "bambie",
+    "chaebamby",
+    "chaebambi",
+    "bonggu",
+    "chaebonggu"
+   ],
+   "4": [
+    "eunho",
+    "doeunho",
+    "eunhoo"
+   ],
+   "5": [
+    "hamin",
+    "yuhamin",
+    "yoohamin",
+    "kkamgo"
+   ]
+  },
+  "called": {
+   "1": [
+    "yejun"
+   ],
+   "2": [
+    "noah"
+   ],
+   "3": [
+    "bamby",
+    "bonggu"
+   ],
+   "4": [
+    "eunho"
+   ],
+   "5": [
+    "hamin"
+   ]
+  },
+  "filler": [
+   "a",
+   "an",
+   "the",
+   "to",
+   "of",
+   "in",
+   "on",
+   "at",
+   "for",
+   "with",
+   "from",
+   "by",
+   "and",
+   "or",
+   "but",
+   "so",
+   "is",
+   "are",
+   "was",
+   "were",
+   "be",
+   "been",
+   "being",
+   "am",
+   "do",
+   "does",
+   "did",
+   "done",
+   "have",
+   "has",
+   "had",
+   "it",
+   "its",
+   "this",
+   "that",
+   "these",
+   "those",
+   "i",
+   "im",
+   "me",
+   "my",
+   "we",
+   "us",
+   "our",
+   "you",
+   "your",
+   "he",
+   "him",
+   "his",
+   "she",
+   "her",
+   "they",
+   "them",
+   "their",
+   "what",
+   "when",
+   "where",
+   "who",
+   "which",
+   "how",
+   "why",
+   "about",
+   "talk",
+   "talks",
+   "talking",
+   "talked",
+   "say",
+   "says",
+   "said",
+   "saying",
+   "tell",
+   "tells",
+   "told",
+   "telling",
+   "story",
+   "stories",
+   "episode",
+   "scene",
+   "scenes",
+   "moment",
+   "part",
+   "video",
+   "live",
+   "stream",
+   "clip",
+   "time",
+   "as",
+   "if",
+   "then",
+   "than",
+   "there",
+   "here",
+   "just",
+   "really",
+   "very",
+   "thing",
+   "things",
+   "guys",
+   "someone",
+   "get",
+   "gets",
+   "got",
+   "getting",
+   "go",
+   "goes",
+   "going",
+   "went",
+   "will",
+   "would",
+   "can",
+   "could"
+  ],
+  "forms": [
+   [
+    "eat",
+    "ate",
+    "eaten"
+   ],
+   [
+    "drink",
+    "drank",
+    "drunk"
+   ],
+   [
+    "sing",
+    "sang",
+    "sung"
+   ],
+   [
+    "sleep",
+    "slept",
+    "asleep"
+   ],
+   [
+    "buy",
+    "bought"
+   ],
+   [
+    "fight",
+    "fought"
+   ],
+   [
+    "write",
+    "wrote",
+    "written"
+   ],
+   [
+    "break",
+    "broke",
+    "broken"
+   ],
+   [
+    "lose",
+    "lost"
+   ],
+   [
+    "win",
+    "won"
+   ],
+   [
+    "fall",
+    "fell",
+    "fallen"
+   ],
+   [
+    "forget",
+    "forgot",
+    "forgotten"
+   ],
+   [
+    "drive",
+    "drove",
+    "driven"
+   ],
+   [
+    "wear",
+    "wore",
+    "worn"
+   ],
+   [
+    "give",
+    "gave",
+    "given"
+   ],
+   [
+    "make",
+    "made"
+   ],
+   [
+    "teach",
+    "taught"
+   ],
+   [
+    "think",
+    "thought"
+   ],
+   [
+    "swim",
+    "swam",
+    "swum"
+   ],
+   [
+    "run",
+    "ran"
+   ],
+   [
+    "ride",
+    "rode",
+    "ridden"
+   ],
+   [
+    "draw",
+    "drew",
+    "drawn"
+   ],
+   [
+    "fly",
+    "flew",
+    "flown"
+   ],
+   [
+    "hide",
+    "hid",
+    "hidden"
+   ],
+   [
+    "steal",
+    "stole",
+    "stolen"
+   ],
+   [
+    "choose",
+    "chose",
+    "chosen"
+   ],
+   [
+    "throw",
+    "threw",
+    "thrown"
+   ],
+   [
+    "catch",
+    "caught"
+   ],
+   [
+    "feel",
+    "felt"
+   ],
+   [
+    "leave",
+    "left"
+   ],
+   [
+    "meet",
+    "met"
+   ],
+   [
+    "spend",
+    "spent"
+   ],
+   [
+    "send",
+    "sent"
+   ],
+   [
+    "wake",
+    "woke",
+    "woken"
+   ],
+   [
+    "freeze",
+    "froze",
+    "frozen"
+   ],
+   [
+    "shake",
+    "shook",
+    "shaken"
+   ],
+   [
+    "bite",
+    "bit",
+    "bitten"
+   ],
+   [
+    "grow",
+    "grew",
+    "grown"
+   ],
+   [
+    "begin",
+    "began",
+    "begun"
+   ],
+   [
+    "speak",
+    "spoke",
+    "spoken"
+   ],
+   [
+    "tooth",
+    "teeth"
+   ],
+   [
+    "foot",
+    "feet"
+   ],
+   [
+    "child",
+    "children"
+   ],
+   [
+    "mouse",
+    "mice"
+   ],
+   [
+    "wolf",
+    "wolves"
+   ],
+   [
+    "knife",
+    "knives"
+   ],
+   [
+    "dumpling",
+    "mandu"
+   ],
+   [
+    "gimbap",
+    "kimbap"
+   ]
+  ],
+  "like": [
+   [
+    "dance",
+    "choreography",
+    "choreo"
+   ],
+   [
+    "cry",
+    "tear",
+    "sob",
+    "weep"
+   ],
+   [
+    "laugh",
+    "giggle"
+   ],
+   [
+    "sulk",
+    "sulky",
+    "upset",
+    "pout"
+   ],
+   [
+    "practice",
+    "rehearsal",
+    "rehearse"
+   ],
+   [
+    "shower",
+    "bath",
+    "wash"
+   ],
+   [
+    "fight",
+    "argue",
+    "quarrel"
+   ],
+   [
+    "delicious",
+    "tasty",
+    "yummy"
+   ],
+   [
+    "cute",
+    "adorable"
+   ],
+   [
+    "scary",
+    "scared",
+    "horror",
+    "afraid"
+   ],
+   [
+    "lie",
+    "lying"
+   ],
+   [
+    "birthday",
+    "bday"
+   ],
+   [
+    "cook",
+    "cooking"
+   ],
+   [
+    "drunk",
+    "alcohol",
+    "beer",
+    "soju",
+    "drink"
+   ],
+   [
+    "fridge",
+    "refrigerator"
+   ],
+   [
+    "gift",
+    "present"
+   ],
+   [
+    "hyung",
+    "bro",
+    "brother"
+   ],
+   [
+    "sick",
+    "cold",
+    "flu"
+   ],
+   [
+    "sleep",
+    "nap"
+   ],
+   [
+    "car",
+    "drive"
+   ],
+   [
+    "mom",
+    "mother"
+   ],
+   [
+    "dad",
+    "father"
+   ]
+  ],
+  "inKo": "Show Korean",
+  "noKo": "Hide Korean"
+ }
+}

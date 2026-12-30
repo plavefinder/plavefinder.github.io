@@ -1,0 +1,53 @@
+{
+ "videoId": "nLHmZDy589I",
+ "date": "2023-09-07",
+ "episodes": [
+  {
+   "start": 1941,
+   "ko": "노아와 하민이 파닭을 먹다가 파가 목에 걸렸던 경험을 나눈다",
+   "ja": {
+    "summary": "ノアとハミンが、ネギチキンを食べていてネギが喉に引っかかった経験を話す",
+    "keywords": [
+     "ネギチキン",
+     "ネギ",
+     "喉",
+     "給食"
+    ],
+    "queries": [
+     "ノア ハミン ネギチキン",
+     "ハミン ネギ 喉"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin share stories about getting green onion stuck in their throats while eating padak, Korean fried chicken topped with green onion",
+    "keywords": [
+     "green onion chicken",
+     "green onion",
+     "throat",
+     "choke",
+     "school lunch",
+     "padak",
+     "scallion"
+    ],
+    "queries": [
+     "Noah Hamin green onion chicken",
+     "Hamin green onion throat"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟聊到吃蔥絲炸雞時，蔥卡在喉嚨的經驗",
+    "keywords": [
+     "蔥絲炸雞",
+     "蔥",
+     "喉嚨",
+     "噎到",
+     "營養午餐"
+    ],
+    "queries": [
+     "諾亞 河玟 蔥絲炸雞",
+     "河玟 蔥 喉嚨"
+    ]
+   }
+  }
+ ]
+}

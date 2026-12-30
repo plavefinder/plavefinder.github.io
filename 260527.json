@@ -1,0 +1,94 @@
+{
+ "videoId": "VmHM6nY6Y5s",
+ "date": "2026-05-27",
+ "episodes": [
+  {
+   "start": 3560,
+   "ko": "밤비의 게임 닉네임이 캡틴봉비라는 걸 예준과 하민이 맞힌다",
+   "ja": {
+    "summary": "バンビのゲームのニックネームが「キャプテンボンビ」だと、イェジュンとハミンが当てる",
+    "keywords": [
+     "キャプテンボンビ",
+     "メイプルストーリー",
+     "ニックネーム",
+     "ゲーム"
+    ],
+    "queries": [
+     "バンビ キャプテンボンビ",
+     "バンビ メイプルストーリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin guess that Bamby’s game nickname is “Captain Bongbi”",
+    "keywords": [
+     "Captain Bongbi",
+     "MapleStory",
+     "nickname",
+     "game"
+    ],
+    "queries": [
+     "Bamby Captain Bongbi",
+     "Bamby MapleStory"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟猜中斑比的遊戲暱稱是「Captain Bongbi」",
+    "keywords": [
+     "Captain Bongbi",
+     "楓之谷",
+     "新楓之谷",
+     "暱稱",
+     "遊戲"
+    ],
+    "queries": [
+     "斑比 Captain Bongbi",
+     "斑比 楓之谷"
+    ]
+   }
+  },
+  {
+   "start": 4140,
+   "ko": "오빠는 무서워하지 않는다며 공포 게임 파인딩 프랭키를 시작하는데 밤비가 하나도 안 무섭다고 한다",
+   "ja": {
+    "summary": "「オッパは怖がらない」と言ってホラーゲーム『Finding Frankie』を始め、バンビが全然怖くないと言う",
+    "keywords": [
+     "ホラーゲーム",
+     "ファインディングフランキー",
+     "怖い",
+     "Finding Frankie",
+     "オッパ"
+    ],
+    "queries": [
+     "バンビ ホラーゲーム",
+     "バンビ 怖くない"
+    ]
+   },
+   "en": {
+    "summary": "Saying “oppas don’t get scared”, they start the horror game Finding Frankie, and Bamby insists it isn’t scary at all",
+    "keywords": [
+     "horror game",
+     "Finding Frankie",
+     "scary",
+     "oppa"
+    ],
+    "queries": [
+     "Bamby horror game",
+     "Bamby Finding Frankie"
+    ]
+   },
+   "tw": {
+    "summary": "說著「歐巴才不會怕」開始玩恐怖遊戲《Finding Frankie》，斑比說一點都不可怕",
+    "keywords": [
+     "恐怖遊戲",
+     "Finding Frankie",
+     "可怕",
+     "歐巴"
+    ],
+    "queries": [
+     "斑比 恐怖遊戲",
+     "斑比 不可怕"
+    ]
+   }
+  }
+ ]
+}
