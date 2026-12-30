@@ -3,6 +3,123 @@
  "date": "2025-12-24",
  "episodes": [
   {
+   "start": 257,
+   "ko": "은호가 목관리를 위해 쉬어야 하지만 플리를 보고 싶어 방송에 왔고 노아가 아픈 목소리가 섹시하다고 한다",
+   "ja": {
+    "summary": "喉のケアで休むべきだがPLLIに会いたくて配信に来たウノに、弱った声がセクシーだとノアが話す",
+    "keywords": [
+     "喉のケア",
+     "声",
+     "PLLI"
+    ],
+    "queries": [
+     "ウノ 喉のケア 配信",
+     "ウノ 声 セクシー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho joins the live briefly despite needing vocal rest because he missed PLLI, and Noah compliments his raspy voice as sexy",
+    "keywords": [
+     "vocal rest",
+     "voice",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho vocal rest live",
+     "Eunho sexy voice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎雖然需要護嗓休息但還是想見PLLI所以來直播，諾亞稱讚他生病的聲音很性感",
+    "keywords": [
+     "護嗓",
+     "聲音",
+     "PLLI"
+    ],
+    "queries": [
+     "銀虎 護嗓 直播",
+     "銀虎 生病聲音 性感"
+    ]
+   }
+  },
+  {
+   "start": 348,
+   "ko": "하민이 옆에 있으면 은호가 웃어서 목이 더 안 좋아질 수 있다며 눈웃음만 부탁하고 멤버들이 웃음을 참으라고 한다",
+   "ja": {
+    "summary": "隣にいると笑って喉に悪いかもしれないと、目の笑顔だけお願いし笑わないようメンバーたちがウノに言う",
+    "keywords": [
+     "目の笑顔",
+     "喉のケア"
+    ],
+    "queries": [
+     "ハミン ウノ 目の笑顔",
+     "ウノ 笑い我慢"
+    ]
+   },
+   "en": {
+    "summary": "Hamin warns Eunho that laughing next to him could hurt his throat, so the members ask him to only smile with his eyes",
+    "keywords": [
+     "eye smile",
+     "vocal rest"
+    ],
+    "queries": [
+     "Hamin Eunho eye smile",
+     "Eunho holding laugh"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說在旁邊可能會讓銀虎笑到喉嚨更痛，成員們便提醒他今天只能用眼神笑、要忍住別笑",
+    "keywords": [
+     "笑眼",
+     "護嗓"
+    ],
+    "queries": [
+     "河玟 銀虎 笑眼",
+     "銀虎 忍笑"
+    ]
+   }
+  },
+  {
+   "start": 426,
+   "ko": "예준이 카페 유니폼 모자를 뒤로 쓰는 게 국룰이라며 신입은 앞으로 쓰고 점장은 뒤로 쓴다고 설명한다",
+   "ja": {
+    "summary": "カフェの制服は帽子を後ろ向きにかぶるのが定番で、新人は前向き、店長は後ろ向きにかぶるとイェジュンが説明する",
+    "keywords": [
+     "10カフェ",
+     "制服",
+     "帽子"
+    ],
+    "queries": [
+     "イェジュン カフェ 帽子 定番",
+     "イェジュン アイスアメリカーノ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains wearing the cafe uniform cap backward is the rule—newbies wear it forward while store managers wear it backward",
+    "keywords": [
+     "10 Cafe",
+     "uniform",
+     "cap"
+    ],
+    "queries": [
+     "Yejun cafe cap rule",
+     "Yejun iced Americano"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊解釋咖啡廳制服帽子反戴才是標配，菜鳥才正戴，店長都會反戴",
+    "keywords": [
+     "10 Cafe",
+     "制服",
+     "帽子"
+    ],
+    "queries": [
+     "藝俊 咖啡廳 帽子 標配",
+     "藝俊 冰美式"
+    ]
+   }
+  },
+  {
    "start": 527,
    "ko": "하민이 MMA에서 정장을 입고 아기 본부장님 같다는 반응을 들었다고 하고 노아는 섹시했다는 말을 많이 들었다고 한다",
    "ja": {
@@ -42,6 +159,680 @@
     "queries": [
      "河玟 寶寶本部長",
      "諾亞 MMA 性感"
+    ]
+   }
+  },
+  {
+   "start": 592,
+   "ko": "예준이 MMA에서 큰 무대에 서고 상을 두 개나 받아 플리에게 감사하다고 하고 은호는 태풍상사 배우님께 상을 받아 기뻤다고 한다",
+   "ja": {
+    "summary": "MMAで2冠を達成してPLLIに感謝し、好きなドラマ『台風商事』の俳優から賞をもらえて嬉しかったとウノが話す",
+    "keywords": [
+     "MMA",
+     "2冠",
+     "受賞感想",
+     "颱風商社"
+    ],
+    "queries": [
+     "PLAVE MMA 2冠 感想",
+     "ウノ 颱風商社"
+    ]
+   },
+   "en": {
+    "summary": "Yejun thanks PLLI for winning two MMA awards, and Eunho shares how happy he was receiving it from the “Typhoon Family” actor",
+    "keywords": [
+     "MMA",
+     "double crown",
+     "acceptance speech",
+     "Typhoon Family"
+    ],
+    "queries": [
+     "PLAVE MMA two awards",
+     "Eunho Typhoon Family"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊感謝PLLI讓他們在MMA拿下雙冠王，銀虎則說能從喜歡的戲劇《颱風商社》演員手中拿獎很開心",
+    "keywords": [
+     "MMA",
+     "雙冠王",
+     "得獎感言",
+     "颱風商社"
+    ],
+    "queries": [
+     "PLAVE MMA 雙冠王 感言",
+     "銀虎 颱風商社"
+    ]
+   }
+  },
+  {
+   "start": 639,
+   "ko": "예준이 오세이사 OST 영상이 선공개된 줄 몰랐다가 유튜브 알고리즘으로 보고 유출인 줄 알았다고 한다",
+   "ja": {
+    "summary": "『セカコイ』OST映像の先行公開を知らず、YouTubeのおすすめで見つけて流出かと思ったとイェジュンが話す",
+    "keywords": [
+     "セカコイ",
+     "OST",
+     "流出"
+    ],
+    "queries": [
+     "イェジュン セカコイ 流出",
+     "イェジュン YouTube おすすめ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he didn’t know the “Even If This Love Disappears” OST video dropped early, and thought it was a leak on YouTube",
+    "keywords": [
+     "Even If This Love",
+     "OST",
+     "leak"
+    ],
+    "queries": [
+     "Yejun OST leak",
+     "Yejun YouTube algorithm"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說不知道《今夜，就算這份愛戀從世界上消失》OST影片搶先公開，在YouTube滑到還以為是外流",
+    "keywords": [
+     "今夜就算這份愛戀",
+     "OST",
+     "外流"
+    ],
+    "queries": [
+     "藝俊 OST 外流",
+     "藝俊 YouTube 演算法"
+    ]
+   }
+  },
+  {
+   "start": 686,
+   "ko": "노아가 낸 오세이사 제목 퀴즈에서 밤비가 오늘의 세상으로 잘못 말했다가 맞히고 은호는 사람이라고 할 뻔했다고 한다",
+   "ja": {
+    "summary": "ノアが出した『セカコイ』タイトルクイズで、バンビが言い間違えた後に正解し、ウノも間違えそうになったと明かす",
+    "keywords": [
+     "セカコイ",
+     "クイズ"
+    ],
+    "queries": [
+     "バンビ セカコイ タイトル クイズ",
+     "ウノ セカコイ 告白"
+    ]
+   },
+   "en": {
+    "summary": "During Noah’s quiz on the full title of “Even If This Love Disappears,” Bamby guesses wrong before correcting it, and Eunho confesses he almost slipped too",
+    "keywords": [
+     "movie title",
+     "quiz"
+    ],
+    "queries": [
+     "Bamby movie title quiz",
+     "Eunho title slip"
+    ]
+   },
+   "tw": {
+    "summary": "在諾亞出的電影全名猜題中，斑比說錯後才答對，銀虎也坦言自己差點把「愛戀」講成「人」",
+    "keywords": [
+     "電影全名",
+     "猜題"
+    ],
+    "queries": [
+     "斑比 電影全名 猜題",
+     "銀虎 電影全名"
+    ]
+   }
+  },
+  {
+   "start": 757,
+   "ko": "밤비가 오세이사를 드라마라고 말실수했다가 장르가 드라마라고 빠르게 수습해 노아가 회전 속도가 빨라졌다고 한다",
+   "ja": {
+    "summary": "『セカコイ』をドラマと言い間違えたバンビが「ジャンルがドラマだ」と即座に訂正し、回転が速くなったとノアが言う",
+    "keywords": [
+     "セカコイ",
+     "言い間違い",
+     "ドラマ"
+    ],
+    "queries": [
+     "バンビ セカコイ ドラマ",
+     "バンビ 回転速度"
+    ]
+   },
+   "en": {
+    "summary": "Bamby accidentally calls the movie a drama, then quickly recovers saying its genre is drama, impressing Noah with his quick wit",
+    "keywords": [
+     "movie title",
+     "slip of tongue",
+     "drama"
+    ],
+    "queries": [
+     "Bamby calls movie drama",
+     "Bamby quick wit"
+    ]
+   },
+   "tw": {
+    "summary": "斑比口誤把電影說成電視劇，隨即機智補救說是「劇情片類型」，讓諾亞驚呼反應變快了",
+    "keywords": [
+     "電影",
+     "口誤",
+     "電視劇"
+    ],
+    "queries": [
+     "斑比 口誤 電視劇",
+     "斑比 反應變快"
+    ]
+   }
+  },
+  {
+   "start": 787,
+   "ko": "하민이 GS25 콜라보 소식을 전하며 약자 퀴즈를 내자 노아가 글로벌 슈퍼로 맞히고 은호는 금성 아니냐고 한다",
+   "ja": {
+    "summary": "ハミンがGS25コラボを伝えて略称クイズを出すと、ノアが「グローバルスーパー」と当て、ウノは金星ではないかと言う",
+    "keywords": [
+     "GS25",
+     "コラボ",
+     "グローバルスーパー",
+     "金星"
+    ],
+    "queries": [
+     "PLAVE GS25 コラボ",
+     "ウノ 金星25"
+    ]
+   },
+   "en": {
+    "summary": "Sharing GS25 collaboration news, Hamin quizzes the members; Noah guesses “Global Super” correctly while Eunho jokingly says Goldstar",
+    "keywords": [
+     "GS25",
+     "collab",
+     "Global Super",
+     "Goldstar"
+    ],
+    "queries": [
+     "PLAVE GS25 collab",
+     "Eunho Goldstar 25"
+    ]
+   },
+   "tw": {
+    "summary": "河玟宣布與GS25聯名並出縮寫猜題，諾亞猜對是「Global Super」，銀虎則搞笑說是「金星」",
+    "keywords": [
+     "GS25",
+     "聯名",
+     "Global Super",
+     "金星"
+    ],
+    "queries": [
+     "PLAVE GS25 聯名",
+     "銀虎 金星25"
+    ]
+   }
+  },
+  {
+   "start": 904,
+   "ko": "하민이 11월 5일 천 일 기념 라이브에서 뽑은 마니또 규칙을 설명하며 들키면 모든 멤버에게 같은 선물을 줘야 한다고 한다",
+   "ja": {
+    "summary": "11月5日の1000日記念配信で引いたマニトのルールをハミンが説明し、バレたら全員に同じプレゼントを渡すと言う",
+    "keywords": [
+     "マニト",
+     "ルール",
+     "罰ゲーム",
+     "聴聞会"
+    ],
+    "queries": [
+     "PLAVE マニト ルール",
+     "マニト 罰ゲーム 説明"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains the Secret Santa rules drawn on their 1,000th-day live: anyone caught must buy the same gift for every member",
+    "keywords": [
+     "Secret Santa",
+     "rules",
+     "penalty",
+     "hearing"
+    ],
+    "queries": [
+     "PLAVE Secret Santa rules",
+     "Secret Santa penalty"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說明11月5日千日紀念直播抽的小天使規則，只要被猜中就得送所有成員一樣的禮物",
+    "keywords": [
+     "小天使",
+     "規則",
+     "處罰",
+     "聽證會"
+    ],
+    "queries": [
+     "PLAVE 小天使 規則",
+     "小天使 處罰 說明"
+    ]
+   }
+  },
+  {
+   "start": 1025,
+   "ko": "하민이 마니또 청문회 대본을 읽다 대준이 형을 언급하고 밤비가 나는 솔로 남대준 시장이라고 받아친다",
+   "ja": {
+    "summary": "マニト聴聞会の台本を読んでいてテジュン兄さんの名前が出ると、『私はSOLO』のナム・デジュン市長だとバンビが返す",
+    "keywords": [
+     "私はSOLO",
+     "デジュン兄さん"
+    ],
+    "queries": [
+     "ハミン デジュン兄さん",
+     "バンビ ナム・デジュン市長"
+    ]
+   },
+   "en": {
+    "summary": "Reading the Secret Santa hearing script, Hamin mentions Defconn, and Bamby immediately plays along as Mayor Nam Defconn from “I Am Solo”",
+    "keywords": [
+     "I Am Solo",
+     "Defconn"
+    ],
+    "queries": [
+     "Hamin Defconn joke",
+     "Bamby Nam Defconn"
+    ]
+   },
+   "tw": {
+    "summary": "河玟唸小天使聽證會劇本提到大俊哥時，斑比立刻接梗說是《我是SOLO》的南大俊市長",
+    "keywords": [
+     "我是SOLO",
+     "大俊哥"
+    ],
+    "queries": [
+     "河玟 大俊哥",
+     "斑比 南大俊市長"
+    ]
+   }
+  },
+  {
+   "start": 1109,
+   "ko": "마니또는 티가 안 나야 잘한 거라며 하민이 자신은 정말 잘했다고 자랑하고 선물 상자를 보고 지목하기로 한다",
+   "ja": {
+    "summary": "マニトはバレないのが上手いと言い、自分はすごく頑張ったとハミンが自慢して、プレゼント箱から指名することにする",
+    "keywords": [
+     "マニト",
+     "バレない",
+     "スイート",
+     "プレゼント箱"
+    ],
+    "queries": [
+     "ハミン マニト すごく頑張った",
+     "バンビ バレない"
+    ]
+   },
+   "en": {
+    "summary": "Saying a good Secret Santa stays hidden, Hamin brags he did great before everyone picks their gift boxes to make guesses",
+    "keywords": [
+     "Secret Santa",
+     "subtle",
+     "sweet",
+     "gift box"
+    ],
+    "queries": [
+     "Hamin Secret Santa brag",
+     "Bamby subtle"
+    ]
+   },
+   "tw": {
+    "summary": "大家說小天使要不露痕跡才厲害，河玟得意表示自己超棒，隨後決定看禮物盒來指認人選",
+    "keywords": [
+     "小天使",
+     "不露痕跡",
+     "貼心",
+     "禮物盒"
+    ],
+    "queries": [
+     "河玟 小天使 超棒",
+     "斑比 不露痕跡"
+    ]
+   }
+  },
+  {
+   "start": 1236,
+   "ko": "예준이 20일 동안 하민이 소고기를 사줬다며 마니또로 지목하자 멤버들이 들켰으니 다 소고기를 사야 한다고 놀린다",
+   "ja": {
+    "summary": "20日間に牛肉をごちそうしてくれたとイェジュンがハミンを指名し、バレたから全員に牛肉をおごれとメンバーたちがからかう",
+    "keywords": [
+     "牛肉",
+     "マニト"
+    ],
+    "queries": [
+     "イェジュン ハミン 牛肉",
+     "ハミン マニト バレた"
+    ]
+   },
+   "en": {
+    "summary": "Yejun guesses Hamin as his Secret Santa because Hamin bought him beef, and the members tease Hamin he’ll have to buy beef for everyone",
+    "keywords": [
+     "beef",
+     "Secret Santa"
+    ],
+    "queries": [
+     "Yejun Hamin beef",
+     "Hamin caught Secret Santa"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊指認這20天請他吃牛肉的河玟是小天使，成員們起鬨說被抓包了要請大家吃牛肉",
+    "keywords": [
+     "牛肉",
+     "小天使"
+    ],
+    "queries": [
+     "藝俊 河玟 牛肉",
+     "河玟 小天使 抓包"
+    ]
+   }
+  },
+  {
+   "start": 1371,
+   "ko": "하민이 선물이 작다며 멤버들 동공을 확인하고 예준이 당황하자 소고기 살 생각에 떨린다고 놀린다",
+   "ja": {
+    "summary": "プレゼントが小さいと言ってハミンがメンバーの瞳孔を確認し、動揺するイェジュンに牛肉のせいで震えているとからかう",
+    "keywords": [
+     "瞳孔確認",
+     "牛肉"
+    ],
+    "queries": [
+     "ハミン 瞳孔確認",
+     "イェジュン 瞳孔見せない"
+    ]
+   },
+   "en": {
+    "summary": "Hamin notes his gift is small and checks everyone’s pupils like a detective, teasing a flustered Yejun over buying beef",
+    "keywords": [
+     "pupil check",
+     "beef"
+    ],
+    "queries": [
+     "Hamin pupil check",
+     "Yejun nervous"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說自己的禮物很小並像偵探般檢查成員的瞳孔，調侃慌張的藝俊是因為想到要買牛肉在發抖",
+    "keywords": [
+     "瞳孔檢查",
+     "牛肉"
+    ],
+    "queries": [
+     "河玟 瞳孔檢查",
+     "藝俊 慌張"
+    ]
+   }
+  },
+  {
+   "start": 1433,
+   "ko": "하민이 노아가 대충 산 느낌이라 놀렸다가 향을 좋아할 것 같다며 은호를 최종 마니또로 지목한다",
+   "ja": {
+    "summary": "ノアが適当に買った感じだとからかっていたハミンが、香りが好きそうだからと最終的にウノをマニトに指名する",
+    "keywords": [
+     "ハミン",
+     "ノア",
+     "ウノ",
+     "香水"
+    ],
+    "queries": [
+     "ハミン ウノ 指名",
+     "ハミン ノア 適当に買った"
+    ]
+   },
+   "en": {
+    "summary": "After teasing Noah that the gift looks lazily bought, Hamin ultimately guesses Eunho as his Secret Santa because of the scent vibe",
+    "keywords": [
+     "Hamin",
+     "Noah",
+     "Eunho",
+     "perfume"
+    ],
+    "queries": [
+     "Hamin guesses Eunho",
+     "Hamin teases Noah"
+    ]
+   },
+   "tw": {
+    "summary": "河玟先調侃看起來像是諾亞隨便買的，最後覺得跟香氣有關而指認銀虎是自己的小天使",
+    "keywords": [
+     "河玟",
+     "諾亞",
+     "銀虎",
+     "香水"
+    ],
+    "queries": [
+     "河玟 指認 銀虎",
+     "河玟 諾亞 隨便買"
+    ]
+   }
+  },
+  {
+   "start": 1614,
+   "ko": "은호가 거대한 선물 상자를 들고 쓸데없이 거창하다며 밤비를 마니또로 확신하고 핫팩 200개 같다고 추측한다",
+   "ja": {
+    "summary": "巨大な箱を持って無駄に大げさだとバンビをマニトに確信し、カイロ200個あたりが入っていそうだとウノが推測する",
+    "keywords": [
+     "プレゼント箱",
+     "カイロ"
+    ],
+    "queries": [
+     "ウノ バンビ マニト 推測",
+     "バンビ 大げさなプレゼント"
+    ]
+   },
+   "en": {
+    "summary": "Holding a massive box, Eunho is sure Bamby is his Secret Santa for being unnecessarily dramatic and guesses it holds 200 heat packs",
+    "keywords": [
+     "gift box",
+     "heat pack"
+    ],
+    "queries": [
+     "Eunho guesses Bamby",
+     "Bamby dramatic gift"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎抱著超大禮物盒直呼無意義的隆重，確信小天使是斑比，還猜裡面裝了200個暖暖包",
+    "keywords": [
+     "禮物盒",
+     "暖暖包"
+    ],
+    "queries": [
+     "銀虎 猜 斑比",
+     "斑比 隆重禮物"
+    ]
+   }
+  },
+  {
+   "start": 1797,
+   "ko": "밤비가 기권을 외쳤다 피카츄 배구 때 자기 편을 들어준 일을 떠올리며 예준을 마니또로 지목한다",
+   "ja": {
+    "summary": "棄権すると言っていたバンビが、ピカチュウバレーで味方してくれたことを思い出してイェジュンをマニトに指名する",
+    "keywords": [
+     "棄権",
+     "ピカチュウバレー"
+    ],
+    "queries": [
+     "バンビ イェジュン マニト",
+     "バンビ ピカチュウバレー"
+    ]
+   },
+   "en": {
+    "summary": "After trying to abstain, Bamby recalls Yejun cheering for him during Pikachu Volleyball and names Yejun as his Secret Santa",
+    "keywords": [
+     "abstain",
+     "Pikachu Volleyball"
+    ],
+    "queries": [
+     "Bamby guesses Yejun",
+     "Bamby Pikachu Volleyball"
+    ]
+   },
+   "tw": {
+    "summary": "原本喊著棄權的斑比想起皮卡丘打排球時藝俊站在自己這邊，於是猜測藝俊是他的小天使",
+    "keywords": [
+     "棄權",
+     "皮卡丘打排球"
+    ],
+    "queries": [
+     "斑比 藝俊 小天使",
+     "斑比 皮卡丘打排球"
+    ]
+   }
+  },
+  {
+   "start": 1980,
+   "ko": "노아가 제일 작은 선물 상자 냄새와 맛을 보다가 향수 샘플이나 플라스틱 쪼가리 같다고 말한다",
+   "ja": {
+    "summary": "一番小さい箱の匂いを嗅いだり味わったりして、香水サンプルかプラスチックの切れ端みたいだとノアが話す",
+    "keywords": [
+     "香水サンプル",
+     "プラスチック",
+     "マニト"
+    ],
+    "queries": [
+     "ノア マニト 箱 味見",
+     "ノア 香水サンプル"
+    ]
+   },
+   "en": {
+    "summary": "Smelling and jokingly tasting the smallest gift box, Noah guesses it holds perfume samples or scraps of plastic",
+    "keywords": [
+     "perfume sample",
+     "plastic",
+     "Secret Santa"
+    ],
+    "queries": [
+     "Noah tastes gift box",
+     "Noah perfume sample"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞聞了又假裝嚐了最小的禮物盒，說聽聲音裡面好像只有香水小樣或塑膠碎片",
+    "keywords": [
+     "香水小樣",
+     "塑膠",
+     "小天使"
+    ],
+    "queries": [
+     "諾亞 禮物盒 味道",
+     "諾亞 香水小樣"
+    ]
+   }
+  },
+  {
+   "start": 2066,
+   "ko": "노아가 마니또를 아무도 못 고르다 예준이 밤비와 서로 마니또면 재밌겠다 하자 그냥 밤비를 찍는다",
+   "ja": {
+    "summary": "誰も選べずにいたノアが、バンビと相互マニトなら面白いというイェジュンの言葉にそのままバンビを指名する",
+    "keywords": [
+     "ノア",
+     "バンビ",
+     "イェジュン",
+     "マニト"
+    ],
+    "queries": [
+     "ノア バンビ マニト 指名",
+     "ノア ウィリアム 代表"
+    ]
+   },
+   "en": {
+    "summary": "Unable to decide, Noah randomly picks Bamby after Yejun remarks it would be funny if they drew each other",
+    "keywords": [
+     "Noah",
+     "Bamby",
+     "Yejun",
+     "Secret Santa"
+    ],
+    "queries": [
+     "Noah picks Bamby",
+     "Noah William"
+    ]
+   },
+   "tw": {
+    "summary": "遲遲選不出來的諾亞聽到藝俊說跟斑比互相抽中會很有趣，便直接猜了斑比",
+    "keywords": [
+     "諾亞",
+     "斑比",
+     "藝俊",
+     "小天使"
+    ],
+    "queries": [
+     "諾亞 猜 斑比",
+     "諾亞 互抽"
+    ]
+   }
+  },
+  {
+   "start": 2229,
+   "ko": "예준이 3년째 같은 바지를 입어 마음이 아팠다는 하민의 7부 바지 선물을 받고 하민이 들켜 벌칙에 걸린다",
+   "ja": {
+    "summary": "3年間同じズボンを履いているのが切なくて買ったというハミンの七分丈ズボンを受け取り、ハミンがバレて罰ゲームになる",
+    "keywords": [
+     "七分丈ズボン",
+     "罰ゲーム"
+    ],
+    "queries": [
+     "ハミン イェジュン ズボン プレゼント",
+     "イェジュン 3年同じズボン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun opens Hamin’s gift—cropped pants bought because he wore the same ones for three years—and Hamin gets caught for the penalty",
+    "keywords": [
+     "cropped pants",
+     "penalty"
+    ],
+    "queries": [
+     "Hamin gifts Yejun pants",
+     "Yejun same pants"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊收到河玟送的七分褲，因為不捨他三年穿同一條褲子，結果河玟被猜中要接受處罰",
+    "keywords": [
+     "七分褲",
+     "處罰"
+    ],
+    "queries": [
+     "河玟 藝俊 褲子 禮物",
+     "藝俊 三年同條褲子"
+    ]
+   }
+  },
+  {
+   "start": 2453,
+   "ko": "하민이 은호의 메종 마르지엘라 향수 선물을 열고 은호는 공기처럼 곁에 존재했다며 벌칙으로 40만원어치를 사게 된다",
+   "ja": {
+    "summary": "ウノからのメゾン マルジェラの香水を開けたハミンに、空気のようにそばにいたと話しウノが40万ウォン分の罰ゲームになる",
+    "keywords": [
+     "香水",
+     "メゾンマルジェラ"
+    ],
+    "queries": [
+     "ウノ ハミン 香水 プレゼント",
+     "ウノ 空気 コメント"
+    ]
+   },
+   "en": {
+    "summary": "Hamin opens Eunho’s Maison Margiela perfume; Eunho jokes he was always there like air before getting hit with the 400,000 won penalty",
+    "keywords": [
+     "perfume",
+     "Maison Margiela"
+    ],
+    "queries": [
+     "Eunho gifts Hamin perfume",
+     "Eunho air quote"
+    ]
+   },
+   "tw": {
+    "summary": "河玟拆開銀虎送的Maison Margiela香水，銀虎說自己像空氣般存在，最後也受罰要買40萬韓元的禮物",
+    "keywords": [
+     "香水",
+     "Maison Margiela"
+    ],
+    "queries": [
+     "銀虎 河玟 香水 禮物",
+     "銀虎 空氣 金句"
     ]
    }
   },
@@ -140,6 +931,86 @@
    }
   },
   {
+   "start": 2951,
+   "ko": "예준이 양고기를 사서 다 같이 먹으려고 양꼬치 기계를 골랐다며 쿠폰을 써서 10만원을 살짝 넘겼다고 한다",
+   "ja": {
+    "summary": "羊肉を買ってみんなで食べようと羊串マシンを選び、クーポンを使って10万ウォンを少し超えたとイェジュンが話す",
+    "keywords": [
+     "羊串マシン",
+     "クーポン",
+     "10万ウォン",
+     "羊肉"
+    ],
+    "queries": [
+     "イェジュン クーポン 羊串マシン",
+     "ウノ 串9本"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he bought a lamb skewer machine so they can grill together, admitting it went slightly over 100,000 won even with a coupon",
+    "keywords": [
+     "lamb skewer machine",
+     "coupon",
+     "100k won",
+     "lamb"
+    ],
+    "queries": [
+     "Yejun lamb skewer machine",
+     "Eunho 9 skewers"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說想買羊肉大家一起烤所以挑了烤羊肉串機，還坦言用了折價券還是稍微超過十萬韓元",
+    "keywords": [
+     "烤羊肉串機",
+     "折價券",
+     "十萬韓元",
+     "羊肉"
+    ],
+    "queries": [
+     "藝俊 折價券 烤羊肉串機",
+     "銀虎 9根串"
+    ]
+   }
+  },
+  {
+   "start": 3033,
+   "ko": "예준이 은호 라커에 목에 좋은 사탕과 마그네슘을 몰래 넣어뒀지만 은호가 못 봤다고 말한다",
+   "ja": {
+    "summary": "ウノのロッカーに喉にいい飴とマグネシウムをこっそり入れたが気づかれなかったとイェジュンが話す",
+    "keywords": [
+     "ロッカー",
+     "マグネシウム"
+    ],
+    "queries": [
+     "イェジュン ウノ ロッカー プレゼント",
+     "ウノ 飴 気づかず"
+    ]
+   },
+   "en": {
+    "summary": "Yejun reveals he secretly placed throat candies and magnesium inside Eunho’s locker, though Eunho hadn’t noticed them yet",
+    "keywords": [
+     "locker",
+     "magnesium"
+    ],
+    "queries": [
+     "Yejun Eunho locker gift",
+     "Eunho missed candy"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊透露自己偷偷在銀虎的置物櫃放了潤喉糖和鎂，結果銀虎完全沒發現",
+    "keywords": [
+     "置物櫃",
+     "鎂"
+    ],
+    "queries": [
+     "藝俊 銀虎 置物櫃 禮物",
+     "銀虎 沒看到糖果"
+    ]
+   }
+  },
+  {
    "start": 3160,
    "ko": "밤비와 노아가 서로 마니또였다는 사실이 밝혀지고 밤비가 10만원 꽉 채운 24K 금 0.3g을 선물한다",
    "ja": {
@@ -196,6 +1067,401 @@
    }
   },
   {
+   "start": 3319,
+   "ko": "노아가 밤비에게 핑크색 원터치 대형 트리를 금액 2배로 선물하고 밤비의 핑크색에 맞췄다고 한다",
+   "ja": {
+    "summary": "ノアがバンビにピンクのワンタッチ大型ツリーを予算の2倍でプレゼントし、バンビの色に合わせたと言う",
+    "keywords": [
+     "ピンクツリー",
+     "ワンタッチツリー"
+    ],
+    "queries": [
+     "ノア バンビ ピンクツリー",
+     "ノア ツリー プレゼント"
+    ]
+   },
+   "en": {
+    "summary": "Noah gifts Bamby a huge pink one-touch Christmas tree at double the budget, explaining he matched it to Bamby’s signature pink",
+    "keywords": [
+     "pink tree",
+     "one-touch tree"
+    ],
+    "queries": [
+     "Noah Bamby pink tree",
+     "Noah tree gift"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用雙倍預算送了斑比一棵粉紅色大型一鍵式聖誕樹，說是配合斑比的代表色挑的",
+    "keywords": [
+     "粉紅聖誕樹",
+     "一鍵式聖誕樹"
+    ],
+    "queries": [
+     "諾亞 斑比 粉紅聖誕樹",
+     "諾亞 聖誕樹 禮物"
+    ]
+   }
+  },
+  {
+   "start": 3435,
+   "ko": "밤비가 스케줄 때마다 노아 신발을 밖에 가지런히 뒀다는데 노아는 누가 자꾸 치워 짜증났었다고 한다",
+   "ja": {
+    "summary": "スケジュールのたびにノアの靴を外に揃えておいたと言うが、誰が勝手に動かすのかとイライラしていたとノアが話す",
+    "keywords": [
+     "靴",
+     "マニト"
+    ],
+    "queries": [
+     "バンビ ノア 靴",
+     "ノア 靴 イライラ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he neatly lined up Noah’s shoes outside every schedule, only for Noah to admit he was annoyed wondering who kept moving them",
+    "keywords": [
+     "shoes",
+     "Secret Santa"
+    ],
+    "queries": [
+     "Bamby Noah shoes",
+     "Noah annoyed shoes"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己每次跑行程都把諾亞的鞋子整齊擺在門外，結果諾亞說之前一直很煩是誰亂移他的鞋",
+    "keywords": [
+     "鞋子",
+     "小天使"
+    ],
+    "queries": [
+     "斑比 諾亞 鞋子",
+     "諾亞 鞋子 煩躁"
+    ]
+   }
+  },
+  {
+   "start": 3536,
+   "ko": "노아가 밤비를 볼 때마다 웃어주고 운동도 같이 했다고 하지만 보톡스 때문에 안 웃어져 보였다고 해명한다",
+   "ja": {
+    "summary": "バンビに会うたび笑って一緒に運動もしたと言うが、ボトックスのせいで笑えていなかったように見えたとノアが釈明する",
+    "keywords": [
+     "ボトックス",
+     "聴聞会"
+    ],
+    "queries": [
+     "ノア ボトックス 釈明",
+     "バンビ ノア 聴聞会"
+    ]
+   },
+   "en": {
+    "summary": "Noah claims he always smiled at Bamby and worked out together, explaining Botox made it look like he wasn’t actually smiling",
+    "keywords": [
+     "Botox",
+     "hearing"
+    ],
+    "queries": [
+     "Noah Botox excuse",
+     "Bamby Noah hearing"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞辯稱自己每次看到斑比都會笑也有一起運動，只是因為打了肉毒才看起來像沒笑",
+    "keywords": [
+     "肉毒",
+     "聽證會"
+    ],
+    "queries": [
+     "諾亞 肉毒 澄清",
+     "斑比 諾亞 聽證會"
+    ]
+   }
+  },
+  {
+   "start": 3613,
+   "ko": "노아가 밤비 생일을 까먹어 트리 세트를 2배 금액으로 샀다고 하고 밤비는 집에 둘 곳이 없다고 한다",
+   "ja": {
+    "summary": "バンビの誕生日を忘れてしまいツリーセットを2倍の金額で買ったと話すが、バンビは家に置く場所がないと言う",
+    "keywords": [
+     "誕生日",
+     "ツリー"
+    ],
+    "queries": [
+     "ノア バンビ 誕生日 忘れ",
+     "バンビ ツリー 置く場所"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains he bought the double-budget tree set because he forgot Bamby’s birthday, while Bamby says he has no room for it at home",
+    "keywords": [
+     "birthday",
+     "tree"
+    ],
+    "queries": [
+     "Noah forgot Bamby birthday",
+     "Bamby no room tree"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說因為忘了斑比生日所以買了兩倍價錢的聖誕樹組，斑比卻苦惱表示家裡沒地方放",
+    "keywords": [
+     "生日",
+     "聖誕樹"
+    ],
+    "queries": [
+     "諾亞 忘記斑比生日",
+     "斑比 聖誕樹 沒地方放"
+    ]
+   }
+  },
+  {
+   "start": 3786,
+   "ko": "은호가 먼저 퇴근하기 전 핑크 트리 앞에서 양꼬치 기계를 들고 단체 캡처 타임을 가진다",
+   "ja": {
+    "summary": "ウノが先に退勤する前に、ピンクのツリーの前で羊串マシンを持って団体スクショタイムを撮る",
+    "keywords": [
+     "スクショタイム",
+     "ピンクツリー",
+     "羊串マシン"
+    ],
+    "queries": [
+     "ウノ 退勤 スクショタイム",
+     "PLAVE 団体 スクショ"
+    ]
+   },
+   "en": {
+    "summary": "Before Eunho leaves early, the members gather in front of the pink tree holding the lamb skewer machine for a group screenshot time",
+    "keywords": [
+     "screenshot time",
+     "pink tree",
+     "lamb skewer machine"
+    ],
+    "queries": [
+     "Eunho leaving screenshot time",
+     "PLAVE group screenshot"
+    ]
+   },
+   "tw": {
+    "summary": "在銀虎提早下班前，大家拿著烤羊肉串機在粉紅聖誕樹前一起進行團體截圖時間",
+    "keywords": [
+     "截圖時間",
+     "粉紅聖誕樹",
+     "烤羊肉串機"
+    ],
+    "queries": [
+     "銀虎 下班 截圖時間",
+     "PLAVE 團體 截圖"
+    ]
+   }
+  },
+  {
+   "start": 4013,
+   "ko": "밤비가 플리에게 줄 선물로 십카페 겨울 메뉴 뱅쇼를 만들기로 하고 하민은 반소라고 부른다고 장난친다",
+   "ja": {
+    "summary": "PLLIへのプレゼントとして10カフェの冬メニュー・ヴァンショーを作ることになり、ハミンは「バンソ」と呼ぶとふざける",
+    "keywords": [
+     "ヴァンショー",
+     "バンソ"
+    ],
+    "queries": [
+     "PLAVE ヴァンショー 作り",
+     "ハミン バンソ"
+    ]
+   },
+   "en": {
+    "summary": "The members decide to make mulled wine (vin chaud), 10 Cafe’s winter menu, for PLLI, and Hamin jokes they call it “banso”",
+    "keywords": [
+     "vin chaud",
+     "banso"
+    ],
+    "queries": [
+     "PLAVE vin chaud making",
+     "Hamin banso"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提議做10 Cafe冬季限定熱紅酒送給PLLI，河玟在一旁開玩笑說自己那邊都叫它「Banso」",
+    "keywords": [
+     "熱紅酒",
+     "Banso"
+    ],
+    "queries": [
+     "PLAVE 熱紅酒 製作",
+     "河玟 Banso"
+    ]
+   }
+  },
+  {
+   "start": 4199,
+   "ko": "예준, 하민, 밤비, 노아가 데코 세트를 걸고 캐롤 한 소절씩 왕복으로 부르는 게임을 성공한다",
+   "ja": {
+    "summary": "イェジュン、ハミン、バンビ、ノアがデコセットを懸けて、キャロルを1フレーズずつ往復で歌うゲームに成功する",
+    "keywords": [
+     "キャロル",
+     "デコセット",
+     "ゲーム",
+     "BBUU"
+    ],
+    "queries": [
+     "PLAVE キャロル ゲーム",
+     "イェジュン BBUU キャロル"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Hamin, Bamby, and Noah win a decoration set by successfully singing one line of a carol each back and forth",
+    "keywords": [
+     "carol",
+     "deco set",
+     "game",
+     "BBUU"
+    ],
+    "queries": [
+     "PLAVE carol game",
+     "Yejun BBUU carol"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、河玟、斑比、諾亞為了贏得裝飾組，挑戰輪流來回接唱一句聖誕頌歌並成功過關",
+    "keywords": [
+     "聖誕頌歌",
+     "裝飾組",
+     "遊戲",
+     "BBUU"
+    ],
+    "queries": [
+     "PLAVE 聖誕頌歌 遊戲",
+     "藝俊 BBUU 聖誕頌歌"
+    ]
+   }
+  },
+  {
+   "start": 4347,
+   "ko": "멤버들이 베리 세트를 걸고 청개구리 절대음감 반대로 하기를 하며 하민과 밤비가 애교 찬스로 통과한다",
+   "ja": {
+    "summary": "ベリーセットを懸けてあまのじゃく絶対音感のリバースに挑戦し、ハミンとバンビが愛嬌チャンスでクリアする",
+    "keywords": [
+     "あまのじゃく",
+     "絶対音感",
+     "愛嬌チャンス",
+     "ベリーセット"
+    ],
+    "queries": [
+     "PLAVE あまのじゃく 絶対音感",
+     "バンビ 愛嬌チャンス"
+    ]
+   },
+   "en": {
+    "summary": "Playing reverse contrarian absolute pitch for a berry set, Hamin and Bamby manage to clear it using their aegyo chance",
+    "keywords": [
+     "contrarian",
+     "absolute pitch",
+     "aegyo chance",
+     "berry set"
+    ],
+    "queries": [
+     "PLAVE reverse pitch game",
+     "Bamby aegyo chance"
+    ]
+   },
+   "tw": {
+    "summary": "成員們為了莓果組挑戰反向唱反調絕對音感遊戲，河玟和斑比靠著撒嬌機會成功過關",
+    "keywords": [
+     "唱反調",
+     "絕對音感",
+     "撒嬌機會",
+     "莓果組"
+    ],
+    "queries": [
+     "PLAVE 反向絕對音感",
+     "斑比 撒嬌機會"
+    ]
+   }
+  },
+  {
+   "start": 4737,
+   "ko": "멤버들이 오렌지 착즙 주스를 걸고 메리 플리스마스 1절을 한 글자씩 부르며 가사를 헷갈리다 성공한다",
+   "ja": {
+    "summary": "搾りたてオレンジジュースを懸けて「Merry PLLIstmas」1番を1文字ずつ歌い、歌詞に迷いながらも成功する",
+    "keywords": [
+     "Merry PLLIstmas",
+     "1文字ずつ",
+     "歌詞",
+     "オレンジジュース"
+    ],
+    "queries": [
+     "PLAVE 1文字ずつ 歌う",
+     "Merry PLLIstmas 歌詞ミス"
+    ]
+   },
+   "en": {
+    "summary": "Singing the first verse of “Merry PLLIstmas” one syllable at a time for orange juice, the members mix up the lyrics before succeeding",
+    "keywords": [
+     "Merry PLLIstmas",
+     "one syllable",
+     "lyrics",
+     "orange juice"
+    ],
+    "queries": [
+     "PLAVE one syllable song",
+     "Merry PLLIstmas lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "成員們為了柳橙原汁挑戰一人一個字接唱《Merry PLLIstmas》第一段，搞混歌詞一番後終於成功",
+    "keywords": [
+     "Merry PLLIstmas",
+     "一人一字",
+     "歌詞",
+     "柳橙汁"
+    ],
+    "queries": [
+     "PLAVE 一人一字 唱歌",
+     "Merry PLLIstmas 歌詞失誤"
+    ]
+   }
+  },
+  {
+   "start": 5413,
+   "ko": "멤버들이 화이트 뱅쇼 베이스를 걸고 방석방송뱅쇼와 자장짜장짬뽕과 밤비밤비방 리듬 단어 게임을 모두 성공한다",
+   "ja": {
+    "summary": "ホワイトヴァンショーのベースを懸けたリズム単語ゲームをメンバーたちが全てクリアする",
+    "keywords": [
+     "リズム単語ゲーム",
+     "バンソクバンソンヴァンショー",
+     "ジャージャーちゃんぽん",
+     "バンビバンビバン"
+    ],
+    "queries": [
+     "PLAVE リズム単語ゲーム",
+     "バンビ バンビバンビバン"
+    ]
+   },
+   "en": {
+    "summary": "Competing for the white vin chaud base, the members beat the rhythm word game using tricky Korean tongue-twisters",
+    "keywords": [
+     "rhythm word game",
+     "bangseok bangsong",
+     "jjajang jjambbong"
+    ],
+    "queries": [
+     "PLAVE rhythm word game",
+     "Bamby rhythm game"
+    ]
+   },
+   "tw": {
+    "summary": "成員們為了白熱紅酒基底挑戰節奏單字遊戲，把所有繞口令關卡全都成功破關",
+    "keywords": [
+     "節奏單字遊戲",
+     "繞口令",
+     "炸醬炒碼麵"
+    ],
+    "queries": [
+     "PLAVE 節奏單字遊戲",
+     "斑比 節奏遊戲"
+    ]
+   }
+  },
+  {
    "start": 5835,
    "ko": "예준이 12월 24일 실내 온도 24도에 크리스마스까지 24분 남았다고 하고 노아는 화장실에 간다",
    "ja": {
@@ -235,6 +1501,793 @@
     "queries": [
      "藝俊 24分鐘",
      "諾亞 廁所 聖誕節"
+    ]
+   }
+  },
+  {
+   "start": 5947,
+   "ko": "예준이 화이트 뱅쇼 베이스와 시나몬 등 재료를 소개하고 노아는 손을 두 번 씻고 온다",
+   "ja": {
+    "summary": "イェジュンがホワイトヴァンショーのベースやシナモンなどの材料を紹介し、ノアは手を2回洗って戻ってくる",
+    "keywords": [
+     "ヴァンショー",
+     "材料",
+     "シナモン",
+     "手洗い"
+    ],
+    "queries": [
+     "イェジュン ヴァンショー 材料紹介",
+     "ノア 手洗い"
+    ]
+   },
+   "en": {
+    "summary": "Yejun introduces ingredients like the white vin chaud base and cinnamon while Noah goes back to wash his hands a second time",
+    "keywords": [
+     "vin chaud",
+     "ingredients",
+     "cinnamon",
+     "hand washing"
+    ],
+    "queries": [
+     "Yejun vin chaud ingredients",
+     "Noah washes hands"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊介紹白熱紅酒基底與肉桂等材料，諾亞則是講究衛生跑去洗了兩次手才回來",
+    "keywords": [
+     "熱紅酒",
+     "材料",
+     "肉桂",
+     "洗手"
+    ],
+    "queries": [
+     "藝俊 熱紅酒 材料介紹",
+     "諾亞 洗手"
+    ]
+   }
+  },
+  {
+   "start": 6058,
+   "ko": "멤버들이 베이스와 오렌지 주스, 베리를 넣어 뱅쇼를 만들고 데코를 올려 A-14번 고객님께 드린다고 한다",
+   "ja": {
+    "summary": "ベースとオレンジジュース、ベリーを入れてヴァンショーを作り、トッピングを乗せて「A-14番のお客様」に渡す",
+    "keywords": [
+     "ヴァンショー",
+     "オレンジジュース",
+     "トッピング",
+     "シナモン"
+    ],
+    "queries": [
+     "PLAVE ヴァンショー 完成",
+     "ハミン A-14番"
+    ]
+   },
+   "en": {
+    "summary": "The members mix the base, orange juice, and berries to make vin chaud, add garnishes, and call out “Customer A-14”",
+    "keywords": [
+     "vin chaud",
+     "orange juice",
+     "garnish",
+     "cinnamon"
+    ],
+    "queries": [
+     "PLAVE vin chaud finished",
+     "Hamin customer A-14"
+    ]
+   },
+   "tw": {
+    "summary": "成員們加入基底、柳橙汁和莓果煮好熱紅酒，放上裝飾後喊著「A-14號客人」準備出餐",
+    "keywords": [
+     "熱紅酒",
+     "柳橙汁",
+     "裝飾",
+     "肉桂"
+    ],
+    "queries": [
+     "PLAVE 熱紅酒 完成",
+     "河玟 A-14號"
+    ]
+   }
+  },
+  {
+   "start": 6237,
+   "ko": "노아가 뱅쇼를 마시고 해장되는 맛이라고 하고 하민은 시나몬을 빨대처럼 활용해 맛본 뒤 포장한다",
+   "ja": {
+    "summary": "ヴァンショーを飲んで「二日酔いが覚める味」だとノアが話し、ハミンはシナモンをストロー代わりに試飲してから包装する",
+    "keywords": [
+     "ヴァンショー",
+     "シナモンストロー"
+    ],
+    "queries": [
+     "ノア ヴァンショー 二日酔い",
+     "ハミン シナモン ストロー"
+    ]
+   },
+   "en": {
+    "summary": "Noah tastes the vin chaud and calls it a hangover cure, while Hamin sips it using a cinnamon stick as a straw before wrapping it up",
+    "keywords": [
+     "vin chaud",
+     "cinnamon straw"
+    ],
+    "queries": [
+     "Noah vin chaud hangover",
+     "Hamin cinnamon straw"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞喝了熱紅酒直呼像在解酒，河玟則把肉桂棒當吸管試喝後打包起來",
+    "keywords": [
+     "熱紅酒",
+     "肉桂吸管"
+    ],
+    "queries": [
+     "諾亞 熱紅酒 解酒",
+     "河玟 肉桂吸管"
+    ]
+   }
+  },
+  {
+   "start": 6344,
+   "ko": "뱅쇼 배달을 위해 옷을 갈아입는 사이 노아가 어깨 후면이 많이 컸다고 칭찬하지만 녹았다는 말이 나온다",
+   "ja": {
+    "summary": "ヴァンショー配達のために着替える間、バンビの肩の後部が大きくなったとノアが褒めるが、溶けたという話も出る",
+    "keywords": [
+     "配達",
+     "着替え",
+     "肩の後部",
+     "筋肉"
+    ],
+    "queries": [
+     "ノア 後部 大きくなった",
+     "PLAVE 配達 衣装"
+    ]
+   },
+   "en": {
+    "summary": "While changing into delivery outfits for the vin chaud, Noah praises Bamby’s bigger rear delts while someone jokes Hamin melted",
+    "keywords": [
+     "delivery",
+     "outfit change",
+     "rear delts",
+     "muscle"
+    ],
+    "queries": [
+     "Noah Bamby rear delts",
+     "PLAVE delivery outfit"
+    ]
+   },
+   "tw": {
+    "summary": "換外送服裝準備送熱紅酒時，諾亞稱讚斑比後三角肌變大了，但馬上又有人吐槽河玟融化了",
+    "keywords": [
+     "外送",
+     "換裝",
+     "後三角肌",
+     "肌肉"
+    ],
+    "queries": [
+     "諾亞 後三角肌 變大",
+     "PLAVE 外送服裝"
+    ]
+   }
+  },
+  {
+   "start": 6501,
+   "ko": "배달 의상으로 갈아입은 멤버들이 루돌프가 시즌이라 바빠 한 마리인 벤티 루돌프 벤돌프를 타고 간다고 한다",
+   "ja": {
+    "summary": "配達衣装に着替えたメンバーたちが、トナカイが繁忙期で1頭しかいないため「ベンティトナカイ・ベンドルフ」に乗って行くと言う",
+    "keywords": [
+     "トナカイ",
+     "ベンドルフ",
+     "配達"
+    ],
+    "queries": [
+     "バンビ ベンドルフ",
+     "PLAVE トナカイ 配達"
+    ]
+   },
+   "en": {
+    "summary": "Dressed in delivery outfits, the members say it’s peak season so they’ll ride a single giant reindeer named “Benti-dolph”",
+    "keywords": [
+     "reindeer",
+     "Benti-dolph",
+     "delivery"
+    ],
+    "queries": [
+     "Bamby Benti-dolph",
+     "PLAVE reindeer delivery"
+    ]
+   },
+   "tw": {
+    "summary": "換上外送服裝的成員們說因為旺季馴鹿很忙只有一隻，只好搭超大隻的「Venti馴鹿(Bendolph)」去送貨",
+    "keywords": [
+     "馴鹿",
+     "Bendolph",
+     "外送"
+    ],
+    "queries": [
+     "斑比 Bendolph",
+     "PLAVE 馴鹿 外送"
+    ]
+   }
+  },
+  {
+   "start": 6587,
+   "ko": "크리스마스를 12분 앞두고 루돌프를 기다리며 하민은 은호도 같이 있어야 하는데라며 아쉬워한다",
+   "ja": {
+    "summary": "クリスマスまであと12分でトナカイを待ちながら、ウノも一緒にいるべきだったのにとハミンが残念がる",
+    "keywords": [
+     "トナカイ",
+     "クリスマス",
+     "配達"
+    ],
+    "queries": [
+     "ハミン ウノ兄さんも一緒に",
+     "PLAVE トナカイ 到着"
+    ]
+   },
+   "en": {
+    "summary": "Waiting for the reindeer twelve minutes before Christmas, Hamin wishes Eunho could be there with them too",
+    "keywords": [
+     "reindeer",
+     "Christmas",
+     "delivery"
+    ],
+    "queries": [
+     "Hamin misses Eunho",
+     "PLAVE reindeer arrival"
+    ]
+   },
+   "tw": {
+    "summary": "距離聖誕節還有12分鐘，成員們邊等馴鹿邊遺憾地說銀虎哥也在這裡就好了",
+    "keywords": [
+     "馴鹿",
+     "聖誕節",
+     "外送"
+    ],
+    "queries": [
+     "河玟 銀虎哥也應該在",
+     "PLAVE 馴鹿 抵達"
+    ]
+   }
+  },
+  {
+   "start": 6805,
+   "ko": "밤비가 운전하다 차키를 두고 와 다시 타고 폭주해 문이 열려 뱅쇼 선물이 위험해지자 하민으로 운전자를 바꾼다",
+   "ja": {
+    "summary": "バンビが車の鍵を忘れて戻り暴走してドアが開きヴァンショーが危うくなったため、運転手をハミンに交代する",
+    "keywords": [
+     "運転",
+     "オープンカー"
+    ],
+    "queries": [
+     "バンビ 暴走 運転",
+     "PLAVE ヴァンショー 配達 事故"
+    ]
+   },
+   "en": {
+    "summary": "After Bamby forgets the car keys and speeds off with the door open risking the vin chaud, Hamin takes over driving",
+    "keywords": [
+     "driving",
+     "convertible"
+    ],
+    "queries": [
+     "Bamby wild driving",
+     "PLAVE vin chaud delivery"
+    ]
+   },
+   "tw": {
+    "summary": "斑比忘記帶車鑰匙折返後又飆車導致車門打開，差點打翻熱紅酒，只好換河玟來開車",
+    "keywords": [
+     "開車",
+     "敞篷車"
+    ],
+    "queries": [
+     "斑比 飆車",
+     "PLAVE 熱紅酒 外送 意外"
+    ]
+   }
+  },
+  {
+   "start": 7128,
+   "ko": "하민이 부드럽게 운전하자 노아가 옆모습이 끝내준다고 칭찬하고 예준은 앨범 커버로 써도 되겠다며 사진을 찍는다",
+   "ja": {
+    "summary": "ハミンが滑らかに運転すると横顔が最高だとノアが褒め、イェジュンはアルバムジャケットに使えると写真を撮る",
+    "keywords": [
+     "運転",
+     "横顔",
+     "アルバムジャケット"
+    ],
+    "queries": [
+     "ノア ハミン 横顔",
+     "イェジュン アルバムジャケット 写真"
+    ]
+   },
+   "en": {
+    "summary": "As Hamin drives smoothly, Noah compliments his side profile and Yejun snaps photos saying they could be an album cover",
+    "keywords": [
+     "driving",
+     "side profile",
+     "album cover"
+    ],
+    "queries": [
+     "Noah Hamin side profile",
+     "Yejun album cover photo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟平穩開車時，諾亞稱讚他的側臉超帥，藝俊也忙著拍照說可以直接拿去當專輯封面",
+    "keywords": [
+     "開車",
+     "側臉",
+     "專輯封面"
+    ],
+    "queries": [
+     "諾亞 河玟 側臉",
+     "藝俊 專輯封面 照片"
+    ]
+   }
+  },
+  {
+   "start": 7264,
+   "ko": "하민이 운전하는 중 멤버들이 카운트다운을 외치며 크리스마스 자정을 함께 맞이하고 은호도 축하한다",
+   "ja": {
+    "summary": "ハミンの運転中にメンバーたちがカウントダウンを叫び、クリスマスの0時を一緒に迎えてウノにもおめでとうと言う",
+    "keywords": [
+     "クリスマス",
+     "カウントダウン",
+     "0時"
+    ],
+    "queries": [
+     "PLAVE クリスマス カウントダウン",
+     "ハミン 運転 カウントダウン"
+    ]
+   },
+   "en": {
+    "summary": "While Hamin drives, the members count down to midnight together to welcome Christmas and send wishes to Eunho too",
+    "keywords": [
+     "Christmas",
+     "countdown",
+     "midnight"
+    ],
+    "queries": [
+     "PLAVE Christmas countdown",
+     "Hamin driving countdown"
+    ]
+   },
+   "tw": {
+    "summary": "河玟開車途中，成員們一起倒數迎接聖誕節零點，也不忘向銀虎說聲聖誕快樂",
+    "keywords": [
+     "聖誕節",
+     "倒數",
+     "午夜"
+    ],
+    "queries": [
+     "PLAVE 聖誕節 倒數",
+     "河玟 開車 倒數"
+    ]
+   }
+  },
+  {
+   "start": 7379,
+   "ko": "크리스마스를 맞은 멤버들이 차 앞에서 은호 자리를 비워 두고 사진을 찍는다",
+   "ja": {
+    "summary": "クリスマスを迎えたメンバーたちが、車の前でウノの場所を空けて記念写真を撮る",
+    "keywords": [
+     "クリスマス",
+     "団体写真",
+     "車"
+    ],
+    "queries": [
+     "PLAVE ウノがいるんだよ",
+     "PLAVE メリークリスマス 写真"
+    ]
+   },
+   "en": {
+    "summary": "Celebrating Christmas, the members pose for a group photo in front of the car while leaving an empty spot for Eunho",
+    "keywords": [
+     "Christmas",
+     "group photo",
+     "car"
+    ],
+    "queries": [
+     "PLAVE spot for Eunho",
+     "PLAVE Merry Christmas photo"
+    ]
+   },
+   "tw": {
+    "summary": "迎接聖誕節的成員們在車子前面拍照，還貼心地幫銀虎空出一個位置",
+    "keywords": [
+     "聖誕節",
+     "團體照",
+     "車子"
+    ],
+    "queries": [
+     "PLAVE 銀虎的位置",
+     "PLAVE 聖誕快樂 照片"
+    ]
+   }
+  },
+  {
+   "start": 7524,
+   "ko": "예준이 운전하며 스피드를 즐기겠다고 하고 멤버들은 낮에 먹은 간짜장과 깐풍육 이야기를 한다",
+   "ja": {
+    "summary": "スピードを楽しみたいと言ってイェジュンが運転し、メンバーたちは昼に食べたカンジャジャンやカンブンユクの話をする",
+    "keywords": [
+     "運転",
+     "スピード",
+     "カンジャジャン",
+     "カンブンユク"
+    ],
+    "queries": [
+     "イェジュン 運転 スピード",
+     "ハミン カンジャジャン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun takes the wheel to enjoy some speed while the members chat about the jajangmyeon and crispy pork they ate earlier",
+    "keywords": [
+     "driving",
+     "speed",
+     "jajangmyeon",
+     "kkanpungyuk"
+    ],
+    "queries": [
+     "Yejun driving speed",
+     "Hamin jajangmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊接手開車說要享受一下速度感，成員們則聊起白天吃的乾炸醬麵和乾烹肉",
+    "keywords": [
+     "開車",
+     "速度",
+     "乾炸醬麵",
+     "乾烹肉"
+    ],
+    "queries": [
+     "藝俊 開車 速度",
+     "河玟 乾炸醬麵"
+    ]
+   }
+  },
+  {
+   "start": 7684,
+   "ko": "플리 집을 찾다가 불 켜진 창문을 보며 플리를 부르고 하민이 스파이더맨처럼 잘나가는 거라고 한다",
+   "ja": {
+    "summary": "PLLIの家を探して明かりのついた窓に向かってPLLIを呼び、スパイダーマンみたいに絶好調だとハミンが話す",
+    "keywords": [
+     "PLLIの家",
+     "窓",
+     "PLLIや",
+     "スパイダーマン"
+    ],
+    "queries": [
+     "PLAVE PLLIや 呼ぶ",
+     "ノア ワイルドな運転"
+    ]
+   },
+   "en": {
+    "summary": "Searching for PLLI’s house, the members call out toward lit windows while Hamin jokes he’s thriving like Spider-Man",
+    "keywords": [
+     "PLLI house",
+     "window",
+     "calling PLLI",
+     "Spider-Man"
+    ],
+    "queries": [
+     "PLAVE calling PLLI",
+     "Noah rough driving"
+    ]
+   },
+   "tw": {
+    "summary": "尋找PLLI家的成員們對著亮燈的窗戶大喊PLLI，河玟還開玩笑說自己像蜘蛛人一樣超順",
+    "keywords": [
+     "PLLI家",
+     "窗戶",
+     "喊PLLI",
+     "蜘蛛人"
+    ],
+    "queries": [
+     "PLAVE 喊PLLI",
+     "諾亞 狂野開車"
+    ]
+   }
+  },
+  {
+   "start": 7837,
+   "ko": "노아가 마지막으로 운전해 주차한 뒤 플리 집으로 이동하며 몇 층이냐고 댓글을 읽는다",
+   "ja": {
+    "summary": "ノアが最後に運転して駐車した後、PLLIの家へ向かいながら何階かコメントを読む",
+    "keywords": [
+     "駐車",
+     "コメント",
+     "階数"
+    ],
+    "queries": [
+     "ノア 最後の運転",
+     "PLAVE PLLIの家 階数"
+    ]
+   },
+   "en": {
+    "summary": "After Noah drives the final stretch and parks, the members head toward PLLI’s house while reading comments asking which floor",
+    "keywords": [
+     "parking",
+     "comments",
+     "floor"
+    ],
+    "queries": [
+     "Noah last drive",
+     "PLAVE PLLI house floor"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞最後一段開車停好車後，一行人走向PLLI家並邊看留言詢問要去幾樓",
+    "keywords": [
+     "停車",
+     "留言",
+     "樓層"
+    ],
+    "queries": [
+     "諾亞 最後開車",
+     "PLAVE PLLI家 樓層"
+    ]
+   }
+  },
+  {
+   "start": 8156,
+   "ko": "멤버들이 마법사처럼 살금살금 플리 집에 몰래 들어가 트리 밑에 선물을 놓고 옷장까지 뒤진다",
+   "ja": {
+    "summary": "魔法使いのようにこっそりPLLIの家に忍び込み、ツリーの下にプレゼントを置いてクローゼットまで覗く",
+    "keywords": [
+     "ノア",
+     "イェジュン",
+     "ハミン",
+     "バンビ",
+     "PLLIの家"
+    ],
+    "queries": [
+     "PLAVE PLLIの家 潜入",
+     "ノア こっそり"
+    ]
+   },
+   "en": {
+    "summary": "Sneaking into PLLI’s house like wizards, the members place the gift under the tree and even peek inside the closet",
+    "keywords": [
+     "Noah",
+     "Yejun",
+     "Hamin",
+     "Bamby",
+     "PLLI house"
+    ],
+    "queries": [
+     "PLAVE sneak into PLLI house",
+     "Noah sneaking"
+    ]
+   },
+   "tw": {
+    "summary": "成員們像魔法師一樣躡手躡腳溜進PLLI家，把禮物放在聖誕樹下，連衣櫃都打開來看",
+    "keywords": [
+     "諾亞",
+     "藝俊",
+     "河玟",
+     "斑比",
+     "PLLI家"
+    ],
+    "queries": [
+     "PLAVE 溜進PLLI家",
+     "諾亞 躡手躡腳"
+    ]
+   }
+  },
+  {
+   "start": 8332,
+   "ko": "플리 침대에 앉아 보던 멤버들이 옷을 털고 다트와 농구공을 발견하며 플리가 운동을 좋아한다고 한다",
+   "ja": {
+    "summary": "PLLIのベッドに座って服を払い、ダーツやバスケットボールを見つけてPLLIは運動好きだとメンバーたちが話す",
+    "keywords": [
+     "PLLIのベッド",
+     "ダーツ",
+     "バスケットボール",
+     "ミニ公演"
+    ],
+    "queries": [
+     "イェジュン PLLI 運動好き",
+     "ハミン いい夢見られそう"
+    ]
+   },
+   "en": {
+    "summary": "Sitting on PLLI’s bed after dusting off their clothes, the members spot darts and a basketball and note PLLI loves sports",
+    "keywords": [
+     "PLLI bed",
+     "darts",
+     "basketball",
+     "mini concert"
+    ],
+    "queries": [
+     "Yejun PLLI likes sports",
+     "Hamin good dreams"
+    ]
+   },
+   "tw": {
+    "summary": "坐在PLLI床上前先拍拍衣服，成員們發現飛鏢和籃球，直呼PLLI果然很愛運動",
+    "keywords": [
+     "PLLI床",
+     "飛鏢",
+     "籃球",
+     "迷你公演"
+    ],
+    "queries": [
+     "藝俊 PLLI 喜歡運動",
+     "河玟 會做好夢"
+    ]
+   }
+  },
+  {
+   "start": 8513,
+   "ko": "플리 집에서 사진을 찍다 장롱에서 플리 웃음소리가 들린다고 하고 신발은 마법이라 괜찮다고 한다",
+   "ja": {
+    "summary": "PLLIの家で写真を撮っていたらクローゼットから笑い声が聞こえると言い、靴は魔法だから大丈夫だとノアが話す",
+    "keywords": [
+     "クローゼット",
+     "笑い声",
+     "靴",
+     "スクショタイム"
+    ],
+    "queries": [
+     "イェジュン PLLI 笑い声",
+     "PLAVE クローゼット PLLI"
+    ]
+   },
+   "en": {
+    "summary": "While taking photos in PLLI’s room, they joke about hearing laughter from the closet, and Noah says their shoes are clean magic",
+    "keywords": [
+     "closet",
+     "laughter",
+     "shoes",
+     "screenshot time"
+    ],
+    "queries": [
+     "Yejun PLLI laughing",
+     "PLAVE closet PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "在PLLI家拍照時大家笑說衣櫃裡傳來笑聲，諾亞則表示他們鞋子是新的又是魔法所以沒關係",
+    "keywords": [
+     "衣櫃",
+     "笑聲",
+     "鞋子",
+     "截圖時間"
+    ],
+    "queries": [
+     "藝俊 PLLI 笑聲",
+     "PLAVE 衣櫃 PLLI"
+    ]
+   }
+  },
+  {
+   "start": 8598,
+   "ko": "하민이 층간소음을 걱정하며 영화에 나오는 징글벨 록 댄스 챌린지 미니 공연을 멤버들과 춘다",
+   "ja": {
+    "summary": "階下への騒音を気にしながら、映画に出てくる「Jingle Bell Rock」のダンスチャレンジをミニ公演として踊る",
+    "keywords": [
+     "Jingle Bell Rock",
+     "ダンスチャレンジ",
+     "ミニ公演"
+    ],
+    "queries": [
+     "PLAVE Jingle Bell Rock",
+     "ハミン ミニ公演"
+    ]
+   },
+   "en": {
+    "summary": "Worrying about downstairs noise, Hamin leads the members in a mini performance of the “Jingle Bell Rock” movie dance challenge",
+    "keywords": [
+     "Jingle Bell Rock",
+     "dance challenge",
+     "mini concert"
+    ],
+    "queries": [
+     "PLAVE Jingle Bell Rock",
+     "Hamin mini concert"
+    ]
+   },
+   "tw": {
+    "summary": "擔心樓下抗議噪音，河玟帶著成員們安靜地跳起電影裡的《Jingle Bell Rock》舞蹈挑戰當作迷你公演",
+    "keywords": [
+     "Jingle Bell Rock",
+     "舞蹈挑戰",
+     "迷你公演"
+    ],
+    "queries": [
+     "PLAVE Jingle Bell Rock",
+     "河玟 迷你公演"
+    ]
+   }
+  },
+  {
+   "start": 8669,
+   "ko": "노아가 메리 플리스마스 본 공연을 소개하고 멤버들이 완곡하며 크리스마스 낭만을 즐긴다",
+   "ja": {
+    "summary": "ノアが「Merry PLLIstmas」の本公演を紹介し、メンバーたちがフルで歌ってクリスマスのロマンを楽しむ",
+    "keywords": [
+     "Merry PLLIstmas",
+     "本公演",
+     "ロマン",
+     "クリスマス"
+    ],
+    "queries": [
+     "PLAVE Merry PLLIstmas 公演",
+     "PLAVE ロマン"
+    ]
+   },
+   "en": {
+    "summary": "Noah introduces the main performance of “Merry PLLIstmas,” and the members sing the full song soaking in the Christmas mood",
+    "keywords": [
+     "Merry PLLIstmas",
+     "main performance",
+     "mood",
+     "Christmas"
+    ],
+    "queries": [
+     "PLAVE Merry PLLIstmas performance",
+     "PLAVE Christmas mood"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞介紹《Merry PLLIstmas》正式公演，成員們完整獻唱並享受滿滿的聖誕浪漫氛圍",
+    "keywords": [
+     "Merry PLLIstmas",
+     "正式公演",
+     "浪漫",
+     "聖誕節"
+    ],
+    "queries": [
+     "PLAVE Merry PLLIstmas 公演",
+     "PLAVE 浪漫"
+    ]
+   }
+  },
+  {
+   "start": 8882,
+   "ko": "하민이 렌트카 반납과 뱅쇼 설거지를 걱정하고 예준은 채대표가 있으니 괜찮다며 인사하고 방송을 마친다",
+   "ja": {
+    "summary": "レンタカー返却やヴァンショーの洗い物を心配するハミンに、チェ代表がいるから大丈夫だとイェジュンが言って締めくくる",
+    "keywords": [
+     "レンタカー",
+     "洗い物",
+     "チェ代表",
+     "メリークリスマス"
+    ],
+    "queries": [
+     "PLAVE レンタカー 返却",
+     "PLAVE クリスマス エンディング"
+    ]
+   },
+   "en": {
+    "summary": "Hamin worries about returning the rental car and washing up, and Yejun reassures him CEO Chae has them covered before signing off",
+    "keywords": [
+     "rental car",
+     "dishes",
+     "CEO Chae",
+     "Merry Christmas"
+    ],
+    "queries": [
+     "PLAVE rental car return",
+     "PLAVE Christmas ending"
+    ]
+   },
+   "tw": {
+    "summary": "河玟擔心要還租來的車和洗熱紅酒的碗，藝俊笑說有蔡代表在沒問題，最後向大家道別結束直播",
+    "keywords": [
+     "租車",
+     "洗碗",
+     "蔡代表",
+     "聖誕快樂"
+    ],
+    "queries": [
+     "PLAVE 還租車",
+     "PLAVE 聖誕節 結尾"
     ]
    }
   }

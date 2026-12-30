@@ -1,0 +1,2513 @@
+{
+ "videoId": "RXeq0eBu_vM",
+ "date": "2025-07-21",
+ "episodes": [
+  {
+   "start": 131,
+   "ko": "보이스 온리 라디오로 시작하며 밤비가 예고 없이 노래를 불러 노아가 놀라 사레가 걸렸다고 한다",
+   "ja": {
+    "summary": "音声のみラジオで始まり、バンビが予告なく歌い出したのでノアが驚いてむせたと言う",
+    "keywords": [
+     "オープニング",
+     "音声のみ",
+     "歌",
+     "むせる"
+    ],
+    "queries": [
+     "バンビ 予告なし 歌",
+     "ノア むせる"
+    ]
+   },
+   "en": {
+    "summary": "Starting as a voice-only radio, Bamby sings without warning and startles Noah into choking",
+    "keywords": [
+     "opening",
+     "voice only",
+     "singing",
+     "choke"
+    ],
+    "queries": [
+     "Bamby sudden singing",
+     "Noah chokes surprise"
+    ]
+   },
+   "tw": {
+    "summary": "以純聲音廣播開場，斑比無預警開口唱歌嚇到諾亞嗆到",
+    "keywords": [
+     "開場",
+     "純聲音",
+     "唱歌",
+     "嗆到"
+    ],
+    "queries": [
+     "斑比 無預警唱歌",
+     "諾亞 嗆到"
+    ]
+   }
+  },
+  {
+   "start": 209,
+   "ko": "아스테룸과 테라 사이 문제로 칼리고가 쳐들어와서 하민이 정리 중이라고 설명한다",
+   "ja": {
+    "summary": "AsterumとTerra間の問題でCaligoが攻めてきており、ハミンが整理中だと説明する",
+    "keywords": [
+     "Caligo",
+     "音声のみ",
+     "お知らせ"
+    ],
+    "queries": [
+     "ノア Caligo 襲来",
+     "ノア ハミン 整理中"
+    ]
+   },
+   "en": {
+    "summary": "They explain Caligo invaded due to an issue between Asterum and Terra, and Hamin is currently handling it",
+    "keywords": [
+     "Caligo",
+     "voice only",
+     "notice"
+    ],
+    "queries": [
+     "Noah Caligo attack",
+     "Noah Hamin fixing"
+    ]
+   },
+   "tw": {
+    "summary": "兩人解釋因為Asterum與Terra之間出問題導致Caligo入侵，目前河玟正在處理中",
+    "keywords": [
+     "Caligo",
+     "純聲音",
+     "公告"
+    ],
+    "queries": [
+     "諾亞 Caligo入侵",
+     "諾亞 河玟 處理"
+    ]
+   }
+  },
+  {
+   "start": 332,
+   "ko": "목소리가 잘생겼다는 말에 밤비가 자기야와 자기들을 들려주며 노아가 환호한다",
+   "ja": {
+    "summary": "声がイケメンだというコメントにバンビが「ハニー」と連呼し、ノアが歓声を上げる",
+    "keywords": [
+     "声",
+     "ハニー",
+     "愛嬌",
+     "歓声"
+    ],
+    "queries": [
+     "バンビ ハニー",
+     "ノア バンビ 声"
+    ]
+   },
+   "en": {
+    "summary": "Told his voice is handsome, Bamby says “honey” playfully while Noah cheers in excitement",
+    "keywords": [
+     "voice",
+     "honey",
+     "aegyo",
+     "cheer"
+    ],
+    "queries": [
+     "Bamby calls honey",
+     "Noah cheers voice"
+    ]
+   },
+   "tw": {
+    "summary": "看到稱讚聲音很帥的留言，斑比連喊「寶貝」讓諾亞興奮歡呼",
+    "keywords": [
+     "聲音",
+     "寶貝",
+     "撒嬌",
+     "歡呼"
+    ],
+    "queries": [
+     "斑比 喊寶貝",
+     "諾亞 斑比聲音"
+    ]
+   }
+  },
+  {
+   "start": 374,
+   "ko": "노아 생일 커버곡 Dangerously를 위버스에 먼저 올려 조회수를 뺏겼다고 말한다",
+   "ja": {
+    "summary": "ノアの誕生日カバー「Dangerously」を先にWeverseへ上げ、再生数を奪われたと話す",
+    "keywords": [
+     "カバー曲",
+     "Weverse",
+     "再生数",
+     "誕生日"
+    ],
+    "queries": [
+     "ノア Dangerously Weverse",
+     "ノア 再生数 奪われる"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares he lost lots of YouTube views by posting his birthday cover “Dangerously” on Weverse first",
+    "keywords": [
+     "cover song",
+     "Weverse",
+     "views",
+     "birthday"
+    ],
+    "queries": [
+     "Noah Dangerously Weverse",
+     "Noah lost views"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說生日翻唱《Dangerously》當初先上傳到Weverse，結果被搶走很多觀看數",
+    "keywords": [
+     "翻唱",
+     "Weverse",
+     "觀看數",
+     "生日"
+    ],
+    "queries": [
+     "諾亞 Dangerously Weverse",
+     "諾亞 觀看數"
+    ]
+   }
+  },
+  {
+   "start": 532,
+   "ko": "밤비가 혼자가 아닌 나를 선곡한 이유를 말하자 노아가 은호가 기겁했다고 전한다",
+   "ja": {
+    "summary": "バンビが「一人じゃない私」を選んだ理由を語ると、ウノがドン引きしていたとノアが明かす",
+    "keywords": [
+     "一人じゃない私",
+     "選曲",
+     "ユニーク"
+    ],
+    "queries": [
+     "バンビ 一人じゃない私 理由",
+     "ノア ウノ ドン引き"
+    ]
+   },
+   "en": {
+    "summary": "As Bamby explains choosing “I Am Not Alone,” Noah reveals Eunho was shocked at the unique pick",
+    "keywords": [
+     "I Am Not Alone",
+     "song choice",
+     "unique"
+    ],
+    "queries": [
+     "Bamby song choice reason",
+     "Noah Eunho shocked"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說明選擇《不是只有我一人》的原因，諾亞透露銀虎當時被他的獨特選曲嚇傻",
+    "keywords": [
+     "不是只有我一人",
+     "選曲",
+     "獨特"
+    ],
+    "queries": [
+     "斑比 不是只有我一人 原因",
+     "諾亞 銀虎 嚇到"
+    ]
+   }
+  },
+  {
+   "start": 629,
+   "ko": "밤비가 예준에게 SOS를 보내 하루 만에 녹음을 끝내고 믹싱도 같이 갔다고 고마워한다",
+   "ja": {
+    "summary": "イェジュンにSOSを送って1日でレコーディングを終え、ミキシングも一緒に行ったとバンビが感謝する",
+    "keywords": [
+     "レコーディング",
+     "ディレクション",
+     "ミキシング"
+    ],
+    "queries": [
+     "バンビ イェジュン SOS",
+     "イェジュン 一人じゃない私 ディレクション"
+    ]
+   },
+   "en": {
+    "summary": "Bamby thanks Yejun for answering his SOS, finishing recording in one day, and joining him for mixing",
+    "keywords": [
+     "recording",
+     "directing",
+     "mixing"
+    ],
+    "queries": [
+     "Bamby Yejun SOS",
+     "Yejun directing cover"
+    ]
+   },
+   "tw": {
+    "summary": "斑比感謝藝俊接到SOS後一天就錄完音，還陪他一起去混音",
+    "keywords": [
+     "錄音",
+     "指導",
+     "混音"
+    ],
+    "queries": [
+     "斑比 藝俊 SOS",
+     "藝俊 指導 混音"
+    ]
+   }
+  },
+  {
+   "start": 721,
+   "ko": "밤비가 예준에게 도와달라고 할 때 본인에게 올까 봐 무서웠다고 노아가 고백한다",
+   "ja": {
+    "summary": "バンビがイェジュンに助けを求める時、自分に来るかと怖かったとノアが打ち明ける",
+    "keywords": [
+     "SOS",
+     "告白"
+    ],
+    "queries": [
+     "ノア バンビ 怖かった",
+     "ノア バンビ お願い"
+    ]
+   },
+   "en": {
+    "summary": "Noah confesses he was scared Bamby would ask him for directing help instead of Yejun",
+    "keywords": [
+     "SOS",
+     "confession"
+    ],
+    "queries": [
+     "Noah scared Bamby asks",
+     "Noah Yejun relief"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞坦白當初斑比找藝俊幫忙時，自己很怕斑比會找上他",
+    "keywords": [
+     "SOS",
+     "坦白"
+    ],
+    "queries": [
+     "諾亞 怕斑比找他",
+     "諾亞 藝俊"
+    ]
+   }
+  },
+  {
+   "start": 790,
+   "ko": "어린왕자 코러스 튠을 노아가 두 시간 넘게 다시 잡았다며 다음엔 본인 차례라고 한다",
+   "ja": {
+    "summary": "「星の王子さま」のコーラス修正をノアが2時間以上やり直したと言い、次は自分の番だと言う",
+    "keywords": [
+     "星の王子さま",
+     "コーラス",
+     "修正",
+     "漢方"
+    ],
+    "queries": [
+     "ノア 星の王子さま 修正",
+     "バンビ ノア 漢方"
+    ]
+   },
+   "en": {
+    "summary": "Noah notes he spent over two hours redoing “The Little Prince” chorus tuning and says it’s his turn next",
+    "keywords": [
+     "The Little Prince",
+     "chorus",
+     "tuning",
+     "tonic"
+    ],
+    "queries": [
+     "Noah Little Prince tuning",
+     "Bamby Noah tonic"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說當初幫〈小王子〉重調合音修了兩小時以上，下次終於輪到他了",
+    "keywords": [
+     "小王子",
+     "合音",
+     "修音",
+     "補藥"
+    ],
+    "queries": [
+     "諾亞 小王子 修音",
+     "斑比 諾亞 補藥"
+    ]
+   }
+  },
+  {
+   "start": 896,
+   "ko": "노아가 자기 생일 듀엣은 밤비의 거친 소년 보이스를 보여주고 싶어서 부른 것이라고 생색낸다",
+   "ja": {
+    "summary": "自分の誕生日デュエットは、バンビの荒々しい少年ボイスを見せたかったからだとノアが恩着せがましく言う",
+    "keywords": [
+     "誕生日",
+     "デュエット",
+     "少年ボイス",
+     "自慢"
+    ],
+    "queries": [
+     "ノア バンビ デュエット 理由",
+     "ノア 少年ボイス"
+    ]
+   },
+   "en": {
+    "summary": "Noah brags he did his birthday duet with Bamby to showcase Bamby’s rough boyish vocals",
+    "keywords": [
+     "birthday",
+     "duet",
+     "boyish voice",
+     "brag"
+    ],
+    "queries": [
+     "Noah Bamby duet reason",
+     "Noah boyish voice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞炫耀當初生日合唱是因為想讓大家看到斑比粗獷的少年音色",
+    "keywords": [
+     "生日",
+     "合唱",
+     "少年音",
+     "炫耀"
+    ],
+    "queries": [
+     "諾亞 斑比 合唱理由",
+     "諾亞 少年音"
+    ]
+   }
+  },
+  {
+   "start": 978,
+   "ko": "한겨울에도 패딩 없이 달린다는 밤비에게 노아가 짐 옮기기를 시키자 거절한다",
+   "ja": {
+    "summary": "真冬でもダウンなしで走るというバンビに、ノアが荷物運びを頼んで断られる",
+    "keywords": [
+     "ランニング",
+     "真冬",
+     "ダウン",
+     "修行"
+    ],
+    "queries": [
+     "バンビ 真冬 ランニング",
+     "バンビ 荷物運び 断る"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says he runs in midwinter without a padded jacket, Noah offers moving boxes and gets rejected",
+    "keywords": [
+     "running",
+     "midwinter",
+     "padded jacket",
+     "training"
+    ],
+    "queries": [
+     "Bamby winter running",
+     "Bamby rejects chores"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說隆冬也不穿羽絨衣照樣跑步，諾亞順勢叫他幫忙搬東西卻被拒絕",
+    "keywords": [
+     "跑步",
+     "隆冬",
+     "羽絨衣",
+     "修練"
+    ],
+    "queries": [
+     "斑比 冬天跑步",
+     "斑比 拒絕搬東西"
+    ]
+   }
+  },
+  {
+   "start": 1051,
+   "ko": "미세먼지 없는 맑은 날씨를 노아 아버지가 깽하다고 표현한다고 알려준다",
+   "ja": {
+    "summary": "PM2.5のない晴天を、ノアの父が方言で「ッケンハダ」と表現すると紹介する",
+    "keywords": [
+     "方言",
+     "ッケンハダ",
+     "天気",
+     "父"
+    ],
+    "queries": [
+     "ノア ッケンハダ",
+     "ノア 父 方言"
+    ]
+   },
+   "en": {
+    "summary": "Noah introduces his father’s dialect word “kkaenghada” to describe crystal-clear skies without fine dust",
+    "keywords": [
+     "dialect",
+     "kkaenghada",
+     "weather",
+     "father"
+    ],
+    "queries": [
+     "Noah kkaenghada word",
+     "Noah dad dialect"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享爸爸會用方言「kkaenghada」來形容沒有細懸浮微粒的晴朗天氣",
+    "keywords": [
+     "方言",
+     "kkaenghada",
+     "天氣",
+     "爸爸"
+    ],
+    "queries": [
+     "諾亞 kkaenghada",
+     "諾亞 爸爸方言"
+    ]
+   }
+  },
+  {
+   "start": 1154,
+   "ko": "밤비가 회사에서 커튼을 치고 햇살과 자외선을 맞는다고 노아가 폭로한다",
+   "ja": {
+    "summary": "バンビが会社でカーテンを開け、日差しや紫外線を浴びているとノアが暴露する",
+    "keywords": [
+     "紫外線",
+     "カーテン",
+     "日差し",
+     "暴露"
+    ],
+    "queries": [
+     "ノア バンビ 紫外線",
+     "バンビ 遮光カーテン"
+    ]
+   },
+   "en": {
+    "summary": "Noah exposes that Bamby opens the company curtains just to soak up sunlight and UV rays",
+    "keywords": [
+     "UV rays",
+     "curtains",
+     "sunlight",
+     "expose"
+    ],
+    "queries": [
+     "Noah Bamby UV rays",
+     "Bamby blackout curtains"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料斑比在公司也會拉開窗簾專門曬陽光和紫外線",
+    "keywords": [
+     "紫外線",
+     "窗簾",
+     "陽光",
+     "爆料"
+    ],
+    "queries": [
+     "諾亞 斑比 紫外線",
+     "斑比 遮光窗簾"
+    ]
+   }
+  },
+  {
+   "start": 1232,
+   "ko": "재중 선배님 짜장밥을 노아는 혀만 대고 밤비와 예준은 싹쓸이했다고 말한다",
+   "ja": {
+    "summary": "ジェジュン先輩のジャジャンご飯を、ノアは舌先だけ、バンビとイェジュンは完食したと話す",
+    "keywords": [
+     "ジャジャンご飯",
+     "辛さ",
+     "辛さ自慢",
+     "平壌冷麺"
+    ],
+    "queries": [
+     "ノア ジャジャンご飯 舌だけ",
+     "ハミン 辛さ自慢"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he only touched his tongue to Jaejoong’s spicy jjajang rice, while Bamby and Yejun finished it",
+    "keywords": [
+     "jjajang rice",
+     "spicy",
+     "spice tolerance",
+     "naengmyeon"
+    ],
+    "queries": [
+     "Noah jjajang taste",
+     "Hamin spice pride"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說在中前輩的炸醬飯自己只舔了一口，斑比和藝俊卻全部掃光",
+    "keywords": [
+     "炸醬飯",
+     "辣味",
+     "吃辣自尊心",
+     "平壤冷麵"
+    ],
+    "queries": [
+     "諾亞 炸醬飯 舔一口",
+     "河玟 吃辣自尊心"
+    ]
+   }
+  },
+  {
+   "start": 1395,
+   "ko": "노아 커버곡 내 생에 아름다운을 매생이와 놔름다운으로 읽고 두 번 엎었다고 말한다",
+   "ja": {
+    "summary": "ノアのカバー曲「Beautiful Moment」をメセンイやノアルムダウンと読み、2回ボツにしたと話す",
+    "keywords": [
+     "Beautiful Moment",
+     "メセンイ",
+     "録音",
+     "言葉遊び"
+    ],
+    "queries": [
+     "バンビ ノアルムダウン",
+     "ノア 2回ボツ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby puns on Noah’s cover title “Beautiful Moment” as seaweed soup, and Noah admits scrapping it twice",
+    "keywords": [
+     "Beautiful Moment",
+     "seaweed",
+     "recording",
+     "pun"
+    ],
+    "queries": [
+     "Bamby title pun",
+     "Noah scrapped twice"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把諾亞翻唱曲《Beautiful Moment》唸成海苔湯和諾美，諾亞說錄音重來了兩次",
+    "keywords": [
+     "Beautiful Moment",
+     "海苔湯",
+     "錄音",
+     "諧音梗"
+    ],
+    "queries": [
+     "斑比 諾美",
+     "諾亞 翻唱重錄兩次"
+    ]
+   }
+  },
+  {
+   "start": 1485,
+   "ko": "하프 같은 목소리라는 댓글에 노아가 목소리가 반이라는 뜻이냐고 농담한다",
+   "ja": {
+    "summary": "ハープのような声というコメントに、ノアが「声が半分(ハーフ)？」と冗談を言う",
+    "keywords": [
+     "ハープ",
+     "声",
+     "言葉遊び",
+     "コメント"
+    ],
+    "queries": [
+     "ノア ハープ 声",
+     "ノア 声が半分"
+    ]
+   },
+   "en": {
+    "summary": "Seeing a comment calling his voice harp-like, Noah jokes whether they mean “half” voice",
+    "keywords": [
+     "harp",
+     "voice",
+     "pun",
+     "comment"
+    ],
+    "queries": [
+     "Noah harp voice joke",
+     "Noah half voice"
+    ]
+   },
+   "tw": {
+    "summary": "看到留言稱讚聲音像豎琴(harp)，諾亞開玩笑問是聲音只有一半(half)嗎",
+    "keywords": [
+     "豎琴",
+     "聲音",
+     "諧音梗",
+     "留言"
+    ],
+    "queries": [
+     "諾亞 豎琴聲音",
+     "諾亞 聲音一半"
+    ]
+   }
+  },
+  {
+   "start": 1585,
+   "ko": "노아가 원하는 창법을 마스터하려면 5년은 더 해야 하고 노래마다 발성을 바꿔야 한다고 한다",
+   "ja": {
+    "summary": "ノアが望む唱法をマスターするにはあと5年は必要で、曲ごとに発声を変えるべきだと語る",
+    "keywords": [
+     "唱法",
+     "発声",
+     "バラード",
+     "練習"
+    ],
+    "queries": [
+     "ノア 唱法 マスター 5年",
+     "ノア 発声 切り替え"
+    ]
+   },
+   "en": {
+    "summary": "Noah says mastering his desired vocal style takes five more years and requires switching techniques per genre",
+    "keywords": [
+     "vocal style",
+     "technique",
+     "ballad",
+     "practice"
+    ],
+    "queries": [
+     "Noah 5 years vocals",
+     "Noah genre vocals"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要精通理想唱法還需要五年，而且每種曲風都要切換不同的發聲方式",
+    "keywords": [
+     "唱法",
+     "發聲",
+     "抒情歌",
+     "練習"
+    ],
+    "queries": [
+     "諾亞 唱法 五年",
+     "諾亞 切換發聲"
+    ]
+   }
+  },
+  {
+   "start": 1676,
+   "ko": "간식 조절을 안 하면 곰이 되고 1단계는 둘리 할아버지 핏이라고 노아가 설명한다",
+   "ja": {
+    "summary": "間食を我慢しないとクマになり、その手前の第1段階はドゥーリーのおじいさん体型だと説明する",
+    "keywords": [
+     "ダイエット",
+     "クマ",
+     "ドゥーリーのおじいさん",
+     "間食"
+    ],
+    "queries": [
+     "ノア クマ ドゥーリー",
+     "ノア ファッション筋肉"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains skipping snack control turns him into a bear, with stage one being the Dooly grandpa build",
+    "keywords": [
+     "diet",
+     "bear",
+     "Dooly grandpa",
+     "snack"
+    ],
+    "queries": [
+     "Noah bear Dooly build",
+     "Noah snack control"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋不控制零食就會變熊，而第一階段就是恐龍多利裡的爺爺身材",
+    "keywords": [
+     "減肥",
+     "熊",
+     "多利爺爺",
+     "零食"
+    ],
+    "queries": [
+     "諾亞 熊 多利爺爺",
+     "諾亞 控制零食"
+    ]
+   }
+  },
+  {
+   "start": 1909,
+   "ko": "노아가 닭가슴살 칩과 먹태를 먹으니 멤버들이 다 뺏어 먹어 대기실 인기 간식이 됐다고 한다",
+   "ja": {
+    "summary": "鶏むね肉チップスと乾燥スケトウダラをメンバーに全部奪われ、楽屋の人気おやつになったと話す",
+    "keywords": [
+     "鶏むね肉チップス",
+     "モクテ",
+     "おやつ",
+     "運動"
+    ],
+    "queries": [
+     "ノア モクテ 取られる",
+     "ノア 鶏むね肉チップス"
+    ]
+   },
+   "en": {
+    "summary": "Noah says his chicken breast chips and dried pollock became hit waiting-room snacks after members stole them all",
+    "keywords": [
+     "chicken chips",
+     "dried pollock",
+     "snack",
+     "workout"
+    ],
+    "queries": [
+     "Noah waiting room snacks",
+     "Noah stolen pollock"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說雞胸肉脆片和烤明太魚乾被成員們搶光，變成了待機室人氣零食",
+    "keywords": [
+     "雞胸肉脆片",
+     "烤明太魚乾",
+     "零食",
+     "運動"
+    ],
+    "queries": [
+     "諾亞 明太魚乾 被搶",
+     "諾亞 雞胸肉脆片"
+    ]
+   }
+  },
+  {
+   "start": 1997,
+   "ko": "밤비도 옛날엔 둘리 할아버지 핏이었는데 운동으로 인간 승리를 했다고 말한다",
+   "ja": {
+    "summary": "バンビも昔はドゥーリーのおじいさん体型だったが、運動で人間勝利を果たしたと話す",
+    "keywords": [
+     "運動",
+     "修行",
+     "肩",
+     "人間勝利"
+    ],
+    "queries": [
+     "バンビ 運動 人間勝利",
+     "バンビ 肩"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares he also used to have the Dooly grandpa build before achieving a glow-up through workouts",
+    "keywords": [
+     "workout",
+     "training",
+     "shoulders",
+     "glow-up"
+    ],
+    "queries": [
+     "Bamby workout glow-up",
+     "Bamby shoulder change"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己以前也是多利爺爺身材，但靠著運動成功逆襲了",
+    "keywords": [
+     "運動",
+     "修練",
+     "肩膀",
+     "逆襲"
+    ],
+    "queries": [
+     "斑比 運動逆襲",
+     "斑比 肩膀"
+    ]
+   }
+  },
+  {
+   "start": 2168,
+   "ko": "노아가 밤비에게 등 뒤 운동을 하면 직각 어깨가 될 거라고 권하다 끝이 없다며 멈춘다",
+   "ja": {
+    "summary": "ノアが背中上部を鍛えれば直角肩になると勧めるが、話が長くなりそうなので止める",
+    "keywords": [
+     "運動",
+     "大円筋",
+     "直角肩",
+     "背面"
+    ],
+    "queries": [
+     "ノア バンビ 直角肩",
+     "ノア 背面トレーニング"
+    ]
+   },
+   "en": {
+    "summary": "Noah advises Bamby to train his upper back for right-angle shoulders, then stops before rambling too long",
+    "keywords": [
+     "workout",
+     "teres major",
+     "shoulders",
+     "back"
+    ],
+    "queries": [
+     "Noah Bamby shoulders",
+     "Noah back workout"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞建議斑比練背肌上方就能擁有直角肩，後來怕講不完就先打住",
+    "keywords": [
+     "運動",
+     "大圓肌",
+     "直角肩",
+     "背肌"
+    ],
+    "queries": [
+     "諾亞 斑比 直角肩",
+     "諾亞 練背"
+    ]
+   }
+  },
+  {
+   "start": 2236,
+   "ko": "가장 간식을 많이 먹는 멤버로 밤비와 은호를 꼽으며 각자 간식 장르를 비교한다",
+   "ja": {
+    "summary": "一番おやつを食べるメンバーにバンビとウノを挙げ、各自のおやつのジャンルを比較する",
+    "keywords": [
+     "おやつ",
+     "チョンドゥギ",
+     "栗"
+    ],
+    "queries": [
+     "ノア バンビ チョンドゥギ",
+     "バンビ おやつ ジャンル"
+    ]
+   },
+   "en": {
+    "summary": "Naming Bamby and Eunho as the biggest snackers, they compare each member’s distinct snack categories",
+    "keywords": [
+     "snack",
+     "jjondeugi",
+     "chestnut"
+    ],
+    "queries": [
+     "Noah Bamby jjondeugi",
+     "Bamby snack types"
+    ]
+   },
+   "tw": {
+    "summary": "點名斑比和銀虎是最愛吃零食的成員，並比較彼此零食類型的差異",
+    "keywords": [
+     "零食",
+     "嚼嚼糖",
+     "栗子"
+    ],
+    "queries": [
+     "諾亞 斑比 嚼嚼糖",
+     "斑比 零食類型"
+    ]
+   }
+  },
+  {
+   "start": 2300,
+   "ko": "지하철 쿠키를 요즘 은호가 먹고 하민은 과자 대신 도너츠와 라면을 먹는다고 말한다",
+   "ja": {
+    "summary": "地下鉄クッキーを最近はウノが食べ、ハミンはお菓子の代わりにドーナツとラーメンを食べると話す",
+    "keywords": [
+     "地下鉄クッキー",
+     "ドーナツ",
+     "ラーメン",
+     "アーモンド"
+    ],
+    "queries": [
+     "ノア ウノ 地下鉄クッキー",
+     "ノア ハミン ドーナツ"
+    ]
+   },
+   "en": {
+    "summary": "They mention Eunho eats Subway cookies lately while Hamin skips chips for donuts and instant ramen",
+    "keywords": [
+     "Subway cookie",
+     "donut",
+     "ramen",
+     "almond"
+    ],
+    "queries": [
+     "Noah Eunho cookie",
+     "Noah Hamin donut"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說最近是銀虎在吃Subway餅乾，河玟則是不吃餅乾但會吃甜甜圈跟泡麵",
+    "keywords": [
+     "Subway餅乾",
+     "甜甜圈",
+     "泡麵",
+     "杏仁"
+    ],
+    "queries": [
+     "諾亞 銀虎 Subway餅乾",
+     "諾亞 河玟 甜甜圈"
+    ]
+   }
+  },
+  {
+   "start": 2518,
+   "ko": "노아가 멤버들을 간식에 비유해 밤비는 뻥튀기, 예준은 과메기, 은호는 간짜장, 하민은 라면이라고 한다",
+   "ja": {
+    "summary": "ノアがメンバーをおやつに例え、バンビはポン菓子、イェジュンはクァメギ、ウノはカンジャジャン、ハミンはラーメンと言う",
+    "keywords": [
+     "おやつ例え",
+     "ポン菓子",
+     "クァメギ",
+     "カンジャジャン"
+    ],
+    "queries": [
+     "ノア メンバー おやつ 例え",
+     "ノア イェジュン クァメギ"
+    ]
+   },
+   "en": {
+    "summary": "Noah compares members to snacks: Bamby is puffed rice, Yejun is dried herring, Eunho is jjajang, Hamin is ramen",
+    "keywords": [
+     "snack comparison",
+     "puffed rice",
+     "gwamegi",
+     "jjajang"
+    ],
+    "queries": [
+     "Noah members snacks",
+     "Noah Yejun gwamegi"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把成員比喻成零食：斑比是爆米香、藝俊是風乾秋刀魚、銀虎是乾炸醬、河玟是泡麵",
+    "keywords": [
+     "零食比喻",
+     "爆米香",
+     "風乾秋刀魚",
+     "乾炸醬"
+    ],
+    "queries": [
+     "諾亞 成員零食比喻",
+     "諾亞 藝俊 秋刀魚"
+    ]
+   }
+  },
+  {
+   "start": 2650,
+   "ko": "밤비가 멤버들을 음식에 비유해 은호는 김과 간장, 하민은 춘장과 양파, 노아는 탄 파스타라고 한다",
+   "ja": {
+    "summary": "バンビがメンバーを食べ物に例え、ウノは海苔と醤油、ハミンはチュンジャンと玉ねぎ、ノアは焦げたパスタと言う",
+    "keywords": [
+     "食べ物例え",
+     "チュンジャン",
+     "パスタ",
+     "海苔"
+    ],
+    "queries": [
+     "バンビ ハミン チュンジャン",
+     "バンビ ノア パスタ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby compares Eunho to seaweed and soy sauce, Hamin to black bean paste, and Noah to burnt pasta",
+    "keywords": [
+     "food comparison",
+     "chunjang",
+     "pasta",
+     "seaweed"
+    ],
+    "queries": [
+     "Bamby Hamin chunjang",
+     "Bamby Noah pasta"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把銀虎比喻成海苔和醬油、河玟是春醬和洋蔥、諾亞是烤焦的義大利麵",
+    "keywords": [
+     "食物比喻",
+     "春醬",
+     "義大利麵",
+     "海苔"
+    ],
+    "queries": [
+     "斑比 河玟 春醬",
+     "斑比 諾亞 義大利麵"
+    ]
+   }
+  },
+  {
+   "start": 2825,
+   "ko": "노아가 혼자가 아닌 나의 감상 포인트는 혼자가 아니라고 생각하는 것이라고 말한다",
+   "ja": {
+    "summary": "ノアが「一人じゃない私」の聴きどころは「一人じゃないと思って聴くこと」だと語る",
+    "keywords": [
+     "一人じゃない私",
+     "聴きどころ",
+     "カバー曲"
+    ],
+    "queries": [
+     "ノア 一人じゃない私 聴きどころ",
+     "バンビ 一人じゃない"
+    ]
+   },
+   "en": {
+    "summary": "Noah says the listening point of “I Am Not Alone” is believing you are never alone while listening",
+    "keywords": [
+     "I Am Not Alone",
+     "listening point",
+     "cover song"
+    ],
+    "queries": [
+     "Noah I Am Not Alone tip",
+     "Bamby not alone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說《不是只有我一人》的欣賞重點就是聽的時候要想著自己不是一個人",
+    "keywords": [
+     "不是只有我一人",
+     "欣賞重點",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 不是只有我一人 重點",
+     "斑比 不是一個人"
+    ]
+   }
+  },
+  {
+   "start": 3175,
+   "ko": "피부과 수면마취 중 노아가 근심 걱정 없이 너무 행복해 보여 사진도 찍었다고 밤비가 말한다",
+   "ja": {
+    "summary": "皮膚科の静脈麻酔中、ノアが悩みゼロで幸せそうだったので写真も撮ったとバンビが話す",
+    "keywords": [
+     "皮膚科",
+     "静脈麻酔",
+     "リフトアップ",
+     "写真"
+    ],
+    "queries": [
+     "バンビ ノア 静脈麻酔",
+     "ノア リフトアップ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals he took a photo of Noah looking completely carefree and happy under sedation at the clinic",
+    "keywords": [
+     "dermatology",
+     "sedation",
+     "lifting",
+     "photo"
+    ],
+    "queries": [
+     "Bamby Noah sedation",
+     "Noah lifting photo"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說諾亞在皮膚科舒眠麻醉時看起來毫無煩惱超幸福，還偷偷拍了照",
+    "keywords": [
+     "皮膚科",
+     "舒眠麻醉",
+     "拉提",
+     "拍照"
+    ],
+    "queries": [
+     "斑比 諾亞 舒眠麻醉",
+     "諾亞 拉提"
+    ]
+   }
+  },
+  {
+   "start": 3350,
+   "ko": "밤비가 레이저가 다리미로 얼굴을 지지는 느낌이라고 겁을 줘 노아가 수면 마취를 골랐다고 한다",
+   "ja": {
+    "summary": "バンビがレーザーはアイロンで顔を焼く感覚だと脅したので、ノアは静脈麻酔を選んだと話す",
+    "keywords": [
+     "レーザー",
+     "アイロン",
+     "静脈麻酔",
+     "怖がり"
+    ],
+    "queries": [
+     "バンビ レーザー アイロン",
+     "ノア レーザー 怖い"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he chose sedation because Bamby scared him saying the laser feels like ironing your face",
+    "keywords": [
+     "laser",
+     "iron",
+     "sedation",
+     "scared"
+    ],
+    "queries": [
+     "Bamby laser iron joke",
+     "Noah scared of laser"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說因為斑比嚇他說雷射像用熨斗燙臉一樣，所以直接選了舒眠麻醉",
+    "keywords": [
+     "雷射",
+     "熨斗",
+     "舒眠麻醉",
+     "害怕"
+    ],
+    "queries": [
+     "斑比 雷射熨斗",
+     "諾亞 怕雷射"
+    ]
+   }
+  },
+  {
+   "start": 3422,
+   "ko": "노아가 주사 리쥬란을 맞다 4분의 1밖에 안 됐다는 말에 울고, 밤비는 테토라며 참는다고 한다",
+   "ja": {
+    "summary": "リジュラン注射で「まだ4分の1」と言われて泣いたノアと、テトだから我慢するというバンビ",
+    "keywords": [
+     "リジュラン",
+     "皮膚科",
+     "涙",
+     "テト"
+    ],
+    "queries": [
+     "ノア リジュラン 涙",
+     "バンビ テト"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls crying upon hearing Rejuran was only a quarter done, while Bamby endures it like a Teto",
+    "keywords": [
+     "Rejuran",
+     "dermatology",
+     "tears",
+     "Teto"
+    ],
+    "queries": [
+     "Noah Rejuran crying",
+     "Bamby endures pain"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞打麗珠蘭聽到只打了四分之一就哭了，斑比則說自己是Teto所以能忍住",
+    "keywords": [
+     "麗珠蘭",
+     "皮膚科",
+     "眼淚",
+     "Teto"
+    ],
+    "queries": [
+     "諾亞 麗珠蘭 哭",
+     "斑比 Teto"
+    ]
+   }
+  },
+  {
+   "start": 3520,
+   "ko": "수면마취 이벤트 끝나면 레이저 안 한다는 밤비에게 노아가 테토 아닌 걸로 판정한다",
+   "ja": {
+    "summary": "静脈麻酔イベントが終わったらレーザーは受けないと言うバンビに、ノアが非テト判定を下す",
+    "keywords": [
+     "テト",
+     "静脈麻酔",
+     "イベント",
+     "レーザー"
+    ],
+    "queries": [
+     "ノア バンビ テトじゃない",
+     "バンビ 静脈麻酔 イベント"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says he won’t do lasers once the sedation promo ends, Noah rules he isn’t a true Teto",
+    "keywords": [
+     "Teto",
+     "sedation",
+     "promo",
+     "laser"
+    ],
+    "queries": [
+     "Noah Bamby not Teto",
+     "Bamby sedation promo"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說舒眠麻醉活動結束後就不打雷射了，被諾亞判定根本不是Teto",
+    "keywords": [
+     "Teto",
+     "舒眠麻醉",
+     "活動",
+     "雷射"
+    ],
+    "queries": [
+     "諾亞 斑比 不是Teto",
+     "斑比 舒眠麻醉活動"
+    ]
+   }
+  },
+  {
+   "start": 3735,
+   "ko": "노아가 밤비 관찰 일지에 관찰 대상은 밤, 관찰 내용은 별을 먹었다고 발표한다",
+   "ja": {
+    "summary": "ノアがバンビ観察日記で観察対象は栗、観察内容は「星を食べた」と発表する",
+    "keywords": [
+     "観察日記",
+     "海鮮キング",
+     "遅刻",
+     "栗味"
+    ],
+    "queries": [
+     "ノア バンビ 観察日記",
+     "ノア 栗味"
+    ]
+   },
+   "en": {
+    "summary": "Noah reads his observation log on Bamby, naming the subject “chestnut” and noting he ate a star",
+    "keywords": [
+     "observation log",
+     "seafood king",
+     "late",
+     "chestnut"
+    ],
+    "queries": [
+     "Noah Bamby log",
+     "Noah chestnut flavor"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在斑比觀察日記發表觀察對象是栗子，觀察內容是吃了星星",
+    "keywords": [
+     "觀察日記",
+     "海鮮王",
+     "遲到",
+     "栗子味"
+    ],
+    "queries": [
+     "諾亞 斑比 觀察日記",
+     "諾亞 栗子味"
+    ]
+   }
+  },
+  {
+   "start": 3816,
+   "ko": "노아가 단백질을 채우려고 회를 다섯 점 먹었고 흰살생선이 몸에 좋다고 설명한다",
+   "ja": {
+    "summary": "ノアがタンパク質を摂るために刺身を5切れ食べたと言い、白身魚が体にいいと説明する",
+    "keywords": [
+     "刺身",
+     "タンパク質",
+     "白身魚",
+     "海鮮キング"
+    ],
+    "queries": [
+     "ノア 刺身 5切れ",
+     "ノア タンパク質 刺身"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he ate five pieces of sashimi for protein and explains why white fish is healthier",
+    "keywords": [
+     "sashimi",
+     "protein",
+     "white fish",
+     "seafood king"
+    ],
+    "queries": [
+     "Noah five sashimi",
+     "Noah sashimi protein"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說為了補充蛋白質吃了五片生魚片，並解釋白肉魚對身體比較好",
+    "keywords": [
+     "生魚片",
+     "蛋白質",
+     "白肉魚",
+     "海鮮王"
+    ],
+    "queries": [
+     "諾亞 五片生魚片",
+     "諾亞 蛋白質 生魚片"
+    ]
+   }
+  },
+  {
+   "start": 3894,
+   "ko": "해산물 킹 우열을 가리다 조예가 깊다를 못 떠올리고, 밤비는 지각이 아니었다고 해명한다",
+   "ja": {
+    "summary": "海鮮キングの優劣を決める途中で「造詣が深い」が出てこず、バンビは遅刻していないと弁明する",
+    "keywords": [
+     "造詣",
+     "海鮮キング",
+     "遅刻",
+     "弁明"
+    ],
+    "queries": [
+     "バンビ 造詣",
+     "ノア バンビ 遅刻 取り消し"
+    ]
+   },
+   "en": {
+    "summary": "While debating who the seafood king is, they forget the word “expertise,” and Bamby denies being late",
+    "keywords": [
+     "expertise",
+     "seafood king",
+     "late",
+     "excuse"
+    ],
+    "queries": [
+     "Bamby forgot word",
+     "Noah cancels late claim"
+    ]
+   },
+   "tw": {
+    "summary": "在比較海鮮王時想不起「造詣很深」一詞，斑比同時解釋自己沒有遲到",
+    "keywords": [
+     "造詣",
+     "海鮮王",
+     "遲到",
+     "解釋"
+    ],
+    "queries": [
+     "斑比 造詣",
+     "諾亞 取消遲到"
+    ]
+   }
+  },
+  {
+   "start": 4010,
+   "ko": "노아가 아버지와 먹은 물회 맛집을 소개하며 뛰고 나서 먹자고 약속한다",
+   "ja": {
+    "summary": "ノアが父と行ったムルフェの名店を紹介し、走った後に食べに行こうと約束する",
+    "keywords": [
+     "ムルフェ",
+     "名店",
+     "父",
+     "ランニング"
+    ],
+    "queries": [
+     "ノア 父 ムルフェ",
+     "ノア バンビ ムルフェ 約束"
+    ]
+   },
+   "en": {
+    "summary": "Noah recommends a mulhoe restaurant he visited with his dad and promises to go eat after running",
+    "keywords": [
+     "mulhoe",
+     "restaurant",
+     "father",
+     "running"
+    ],
+    "queries": [
+     "Noah dad mulhoe",
+     "Noah Bamby mulhoe date"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞介紹和父親去吃的水拌生魚片名店，約好跑完步後一起去吃",
+    "keywords": [
+     "水拌生魚片",
+     "名店",
+     "爸爸",
+     "跑步"
+    ],
+    "queries": [
+     "諾亞 爸爸 水拌生魚片",
+     "諾亞 斑比 約吃飯"
+    ]
+   }
+  },
+  {
+   "start": 4208,
+   "ko": "밤비가 노아 관찰 일지에 방충망 민소매와 크랙 방지용 웃음, 바보 멍충이를 적는다",
+   "ja": {
+    "summary": "バンビがノア観察日記に網戸ノースリーブやシワ防止笑い、バカまぬけと書く",
+    "keywords": [
+     "観察日記",
+     "網戸",
+     "ノースリーブ",
+     "バカ"
+    ],
+    "queries": [
+     "バンビ ノア 観察日記",
+     "バンビ ノア 網戸"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s observation log on Noah notes his mesh-screen tank top, wrinkle-free smile, and calls him a fool",
+    "keywords": [
+     "observation log",
+     "mesh screen",
+     "tank top",
+     "fool"
+    ],
+    "queries": [
+     "Bamby Noah log",
+     "Bamby Noah mesh tank"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在諾亞觀察日記寫下紗窗無袖衣、防皺微笑，還寫他是笨蛋傻瓜",
+    "keywords": [
+     "觀察日記",
+     "紗窗",
+     "無袖衣",
+     "笨蛋"
+    ],
+    "queries": [
+     "斑比 諾亞 觀察日記",
+     "斑比 諾亞 紗窗"
+    ]
+   }
+  },
+  {
+   "start": 4334,
+   "ko": "크랙 방지용 웃음 때문에 기괴해졌다고 노아가 인정하고 주름 패치 팁을 공유한다",
+   "ja": {
+    "summary": "シワ防止笑いで不気味になったとノアが認め、シワパッチのコツを共有する",
+    "keywords": [
+     "シワ",
+     "笑い",
+     "パッチ",
+     "レーザー"
+    ],
+    "queries": [
+     "ノア シワ防止 笑い",
+     "ノア シワパッチ"
+    ]
+   },
+   "en": {
+    "summary": "Noah admits the wrinkle-preventing smile looked eerie and shares a tip about wrinkle patches",
+    "keywords": [
+     "wrinkles",
+     "smile",
+     "patch",
+     "laser"
+    ],
+    "queries": [
+     "Noah eerie smile",
+     "Noah wrinkle patch"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞承認防皺微笑讓自己看起來很詭異，並分享防皺貼片的秘訣",
+    "keywords": [
+     "細紋",
+     "微笑",
+     "貼片",
+     "雷射"
+    ],
+    "queries": [
+     "諾亞 防皺微笑",
+     "諾亞 細紋貼片"
+    ]
+   }
+  },
+  {
+   "start": 4534,
+   "ko": "노아에게 삶의 가치가 뭔지 물은 밤비에게 노아가 왜 사냐는 질문이 이상하다고 웃는다",
+   "ja": {
+    "summary": "ノアに生きる価値は何かと聞いたバンビに、ノアが「なぜ生きるのか」という質問が変だと笑う",
+    "keywords": [
+     "生きる価値",
+     "4次元",
+     "なぜ生きるのか",
+     "モンステラ"
+    ],
+    "queries": [
+     "バンビ ノア なぜ生きる",
+     "バンビ 生きる価値"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby asks Noah the value of life, Noah laughs at how bizarre the question “why do you live” is",
+    "keywords": [
+     "value of life",
+     "4D",
+     "why live",
+     "Monstera"
+    ],
+    "queries": [
+     "Bamby asks why live",
+     "Bamby life value"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問諾亞生命的價值是什麼，讓諾亞笑說「為什麼活著」這個問題很奇怪",
+    "keywords": [
+     "生命價值",
+     "四次元",
+     "為什麼活著",
+     "龜背芋"
+    ],
+    "queries": [
+     "斑比 諾亞 為什麼活著",
+     "斑比 生命價值"
+    ]
+   }
+  },
+  {
+   "start": 4773,
+   "ko": "노아 몸에 점이 많아 네임펜으로 이어서 별자리나 신의 메시지를 보고 싶다고 밤비가 말한다",
+   "ja": {
+    "summary": "ノアの体のほくろをマジックで繋いで星座や神のメッセージを見たいとバンビが話す",
+    "keywords": [
+     "ほくろ",
+     "油性ペン",
+     "星座",
+     "肌"
+    ],
+    "queries": [
+     "バンビ ノア ほくろ 油性ペン",
+     "ノア 星座"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he wants to connect Noah’s moles with a marker to reveal constellations or divine messages",
+    "keywords": [
+     "moles",
+     "marker",
+     "constellation",
+     "skin"
+    ],
+    "queries": [
+     "Bamby Noah moles",
+     "Noah constellation joke"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說諾亞身上很多痣，想用奇異筆連起來看看會不會出現星座或神的訊息",
+    "keywords": [
+     "痣",
+     "奇異筆",
+     "星座",
+     "皮膚"
+    ],
+    "queries": [
+     "斑比 諾亞 痣 奇異筆",
+     "諾亞 星座"
+    ]
+   }
+  },
+  {
+   "start": 4928,
+   "ko": "바보 멍충이가 테토남 표현이라는 밤비에게 노아가 에겐남 느낌이라고 정정해 준다",
+   "ja": {
+    "summary": "バカまぬけがテト男の表現だというバンビに、ノアがエゲン男っぽいと訂正する",
+    "keywords": [
+     "テト男",
+     "エゲン男",
+     "愛情表現",
+     "バカ"
+    ],
+    "queries": [
+     "ノア バンビ エゲン男",
+     "バンビ バカ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby insists calling someone a fool is a Teto-nam expression, but Noah corrects him that it sounds Egen-nam",
+    "keywords": [
+     "Teto-nam",
+     "Egen-nam",
+     "affection",
+     "fool"
+    ],
+    "queries": [
+     "Noah Bamby Egen-nam",
+     "Bamby fool line"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說「笨蛋傻瓜」是Teto男的表達方式，諾亞糾正這聽起來像Egen男",
+    "keywords": [
+     "Teto男",
+     "Egen男",
+     "示愛",
+     "笨蛋"
+    ],
+    "queries": [
+     "諾亞 斑比 Egen男",
+     "斑比 笨蛋傻瓜"
+    ]
+   }
+  },
+  {
+   "start": 5026,
+   "ko": "노아가 밤양갱은 안 사 먹지만 초코밤양갱이 나오면 사 먹겠다고 하고 닭가슴살을 먹고도 배고파한다",
+   "ja": {
+    "summary": "ノアが栗ようかんは買わないがチョコ栗ようかんなら買うと話し、鶏むね肉を食べても空腹だと言う",
+    "keywords": [
+     "栗ようかん",
+     "チョコ",
+     "ティラミス",
+     "空腹"
+    ],
+    "queries": [
+     "ノア チョコ栗ようかん",
+     "バンビ 栗ようかん"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he’d buy chocolate chestnut jelly if it existed and admits he’s still hungry after chicken breast",
+    "keywords": [
+     "chestnut jelly",
+     "chocolate",
+     "tiramisu",
+     "hungry"
+    ],
+    "queries": [
+     "Noah chocolate Bam Yang Gang",
+     "Bamby chestnut jelly"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說平常不會買栗子羊羹但若出巧克力版會買，並說吃了雞胸肉還是很餓",
+    "keywords": [
+     "栗子羊羹",
+     "巧克力",
+     "提拉米蘇",
+     "肚子餓"
+    ],
+    "queries": [
+     "諾亞 巧克力栗子羊羹",
+     "斑比 栗子羊羹"
+    ]
+   }
+  },
+  {
+   "start": 5183,
+   "ko": "카쿠렌보 안무 중 먼 거리를 날아다니며 소화한 노아에게 생색내라고 밤비가 말한다",
+   "ja": {
+    "summary": "「かくれんぼ」の振付で長距離を飛び回ってこなしたノアに、バンビが自慢しろと言う",
+    "keywords": [
+     "かくれんぼ",
+     "振付",
+     "移動",
+     "自慢"
+    ],
+    "queries": [
+     "バンビ ノア かくれんぼ 振付",
+     "ノア 飛び回る"
+    ]
+   },
+   "en": {
+    "summary": "Bamby tells Noah to brag about effortlessly flying across long distances during “Hide and Seek” choreography",
+    "keywords": [
+     "Hide and Seek",
+     "choreography",
+     "distance",
+     "brag"
+    ],
+    "queries": [
+     "Bamby Noah choreography",
+     "Noah flying stage"
+    ]
+   },
+   "tw": {
+    "summary": "斑比叫諾亞去炫耀在《捉迷藏》編舞中長距離飛來飛去卻依然帥氣消化",
+    "keywords": [
+     "捉迷藏",
+     "編舞",
+     "移動",
+     "炫耀"
+    ],
+    "queries": [
+     "斑比 諾亞 捉迷藏編舞",
+     "諾亞 飛來飛去"
+    ]
+   }
+  },
+  {
+   "start": 5388,
+   "ko": "예준과 은호가 안무 동선을 혼자 계산해 걸음마를 뗐다고 노아가 대견해한다",
+   "ja": {
+    "summary": "イェジュンとウノが振付の動線を自分で計算できるようになり、ハイハイを卒業したとノアが喜ぶ",
+    "keywords": [
+     "振付",
+     "動線",
+     "成長"
+    ],
+    "queries": [
+     "ノア イェジュン ウノ 成長",
+     "ノア ハミン 教育"
+    ]
+   },
+   "en": {
+    "summary": "Noah feels proud that Yejun and Eunho finally learned to calculate dance formations on their own",
+    "keywords": [
+     "choreography",
+     "formation",
+     "growth"
+    ],
+    "queries": [
+     "Noah proud Yejun Eunho",
+     "Noah Hamin teaching"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞欣慰表示藝俊和銀虎終於會自己算舞蹈動線，像學會走路一樣長大了",
+    "keywords": [
+     "編舞",
+     "動線",
+     "學走路"
+    ],
+    "queries": [
+     "諾亞 藝俊 銀虎 學走路",
+     "諾亞 河玟 教學"
+    ]
+   }
+  },
+  {
+   "start": 5567,
+   "ko": "노아와 밤비가 서로 테토 느낌이 비슷하다며 테토끼리는 통하는 게 있다고 한다",
+   "ja": {
+    "summary": "ノアとバンビが互いにテトの雰囲気が似ていて、テト同士は通じ合うと話す",
+    "keywords": [
+     "テト",
+     "類似",
+     "雰囲気",
+     "プンライン"
+    ],
+    "queries": [
+     "ノア バンビ テト 雰囲気",
+     "バンビ テト同士"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Bamby agree they share a similar Teto vibe and that Teto types understand each other",
+    "keywords": [
+     "Teto",
+     "similar",
+     "vibe",
+     "Pretty line"
+    ],
+    "queries": [
+     "Noah Bamby Teto vibe",
+     "Bamby Teto connection"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比說彼此的Teto感覺很像，Teto之間是有默契的",
+    "keywords": [
+     "Teto",
+     "相似",
+     "感覺",
+     "漂亮line"
+    ],
+    "queries": [
+     "諾亞 斑比 Teto感",
+     "斑比 Teto默契"
+    ]
+   }
+  },
+  {
+   "start": 5640,
+   "ko": "창밖을 보며 밤비가 노아보다 낫다고 생각한 것은 테토력이고 노아는 도인 테토라고 한다",
+   "ja": {
+    "summary": "バンビがノアより優れていると思う点はテト力で、ノアはバンビを山奥の道人テトと言う",
+    "keywords": [
+     "テト力",
+     "道人テト",
+     "修行",
+     "ストレート"
+    ],
+    "queries": [
+     "バンビ テト力",
+     "ノア バンビ 道人テト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby believes he beats Noah in Teto energy, while Noah calls Bamby a hermit-master Teto",
+    "keywords": [
+     "Teto energy",
+     "hermit Teto",
+     "training",
+     "blunt"
+    ],
+    "queries": [
+     "Bamby Teto power",
+     "Noah hermit Teto"
+    ]
+   },
+   "tw": {
+    "summary": "斑比認為贏過諾亞的是Teto力，諾亞則稱斑比是深山裡的道人Teto",
+    "keywords": [
+     "Teto力",
+     "道人Teto",
+     "修練",
+     "直白"
+    ],
+    "queries": [
+     "斑比 Teto力",
+     "諾亞 斑比 道人Teto"
+    ]
+   }
+  },
+  {
+   "start": 5852,
+   "ko": "비 맞고 오자는 제안에 밤비가 왜요라고 할 거라는 답을 노아가 맞힌다",
+   "ja": {
+    "summary": "雨に濡れに行こうという誘いにバンビが「なぜですか？」と返す答えをノアが見事に当てる",
+    "keywords": [
+     "雨",
+     "断り",
+     "4次元",
+     "キャンプ"
+    ],
+    "queries": [
+     "ノア バンビ 雨に濡れる",
+     "バンビ なぜですか"
+    ]
+   },
+   "en": {
+    "summary": "Noah correctly predicts Bamby would simply reply “Why?” if invited to go stand in the rain",
+    "keywords": [
+     "rain",
+     "refusal",
+     "4D",
+     "camping"
+    ],
+    "queries": [
+     "Noah Bamby rain question",
+     "Bamby why reply"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞猜中如果提議去淋雨，斑比的反應一定會回「為什麼？」",
+    "keywords": [
+     "下雨",
+     "拒絕",
+     "四次元",
+     "露營"
+    ],
+    "queries": [
+     "諾亞 斑比 淋雨",
+     "斑比 為什麼"
+    ]
+   }
+  },
+  {
+   "start": 5985,
+   "ko": "둘이 처음 밖에서 먹은 육회비빔밥 날 대화를 묻고 은호는 말 자판기라고 한다",
+   "ja": {
+    "summary": "2人で初めて外食したユッケビビンバの日の会話を尋ね、ウノを「おしゃべり自販機」と言う",
+    "keywords": [
+     "ユッケビビンバ",
+     "皮膚科",
+     "おしゃべり自販機",
+     "性格"
+    ],
+    "queries": [
+     "ノア バンビ ユッケビビンバ",
+     "バンビ ウノ 自販機"
+    ]
+   },
+   "en": {
+    "summary": "They quiz each other on their first yukhoe bibimbap meal outside and call Eunho a talking vending machine",
+    "keywords": [
+     "yukhoe bibimbap",
+     "dermatology",
+     "vending machine",
+     "personality"
+    ],
+    "queries": [
+     "Noah Bamby yukhoe meal",
+     "Bamby Eunho vending machine"
+    ]
+   },
+   "tw": {
+    "summary": "聊起兩人第一次在外面吃生牛肉拌飯的日子，並說銀虎根本是「話癆販賣機」",
+    "keywords": [
+     "生牛肉拌飯",
+     "皮膚科",
+     "話癆販賣機",
+     "個性"
+    ],
+    "queries": [
+     "諾亞 斑比 生牛肉拌飯",
+     "斑比 銀虎 販賣機"
+    ]
+   }
+  },
+  {
+   "start": 6231,
+   "ko": "보컬 그룹에서 춤을 추자는 밤비 제안에 노아가 자신 있어서 처음 동의했다고 회상한다",
+   "ja": {
+    "summary": "ボーカルグループからダンスを入れようというバンビの提案に、自信があって最初に賛成したとノアが振り返る",
+    "keywords": [
+     "ダンス提案",
+     "待ってるね",
+     "屋上",
+     "自信"
+    ],
+    "queries": [
+     "ノア バンビ ダンス提案",
+     "ノア 屋上 通話"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls being the first to support Bamby’s dance idea for the vocal group because he was confident",
+    "keywords": [
+     "dance proposal",
+     "Wait for you",
+     "rooftop",
+     "confidence"
+    ],
+    "queries": [
+     "Noah Bamby dance idea",
+     "Noah rooftop call"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞回想當初斑比提議在主唱團加入舞蹈時，因為有自信所以第一個贊成",
+    "keywords": [
+     "提議跳舞",
+     "等你",
+     "頂樓",
+     "自信"
+    ],
+    "queries": [
+     "諾亞 斑比 提議跳舞",
+     "諾亞 頂樓通話"
+    ]
+   }
+  },
+  {
+   "start": 6685,
+   "ko": "하민과 블래스트가 문제를 해결해 방송이 보이는 라디오로 전환됐다고 감사해한다",
+   "ja": {
+    "summary": "ハミンとVLASTが問題を解決して見えるラジオに切り替わったと感謝を伝える",
+    "keywords": [
+     "見えるラジオ",
+     "切り替え",
+     "VLAST"
+    ],
+    "queries": [
+     "見えるラジオ 切り替え",
+     "ノア ハミン 仕事"
+    ]
+   },
+   "en": {
+    "summary": "They thank Hamin and VLAST for fixing the issue and switching the broadcast to a visible radio",
+    "keywords": [
+     "visible radio",
+     "switch",
+     "VLAST"
+    ],
+    "queries": [
+     "visible radio switch",
+     "Noah thanks Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "兩人感謝河玟和VLAST解決問題，讓節目成功切換成可視廣播",
+    "keywords": [
+     "可視廣播",
+     "切換",
+     "VLAST"
+    ],
+    "queries": [
+     "切換可視廣播",
+     "諾亞 河玟 辛苦"
+    ]
+   }
+  },
+  {
+   "start": 6745,
+   "ko": "노아는 자신이 정상이라고 하고 밤비는 남들도 자기처럼 생각하는 줄 알았다고 말한다",
+   "ja": {
+    "summary": "ノアは自分がまともだと言い、バンビは他人も自分と同じように考えると思っていたと話す",
+    "keywords": [
+     "ユニーク",
+     "正常",
+     "プンライン",
+     "考え"
+    ],
+    "queries": [
+     "ノア とても正常",
+     "バンビ ユニーク 考え"
+    ]
+   },
+   "en": {
+    "summary": "Noah claims he is totally normal, while Bamby admits he used to assume everyone thought like him",
+    "keywords": [
+     "unique",
+     "normal",
+     "Pretty line",
+     "mindset"
+    ],
+    "queries": [
+     "Noah totally normal",
+     "Bamby unique thoughts"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己非常正常，斑比則說以前以為別人也會跟他想的一樣",
+    "keywords": [
+     "特別",
+     "正常",
+     "漂亮line",
+     "想法"
+    ],
+    "queries": [
+     "諾亞 非常正常",
+     "斑比 特別想法"
+    ]
+   }
+  },
+  {
+   "start": 6819,
+   "ko": "일본에서 밤비가 우니 초밥을 고통스러워하며 먹어 무식한 테토라고 노아가 놀린다",
+   "ja": {
+    "summary": "日本でバンビがウニ寿司を苦しみながら食べたのを、ノアが「無謀なテト」とからかう",
+    "keywords": [
+     "ウニ",
+     "寿司",
+     "日本",
+     "無謀なテト"
+    ],
+    "queries": [
+     "ノア バンビ ウニ",
+     "バンビ 日本 ウニ"
+    ]
+   },
+   "en": {
+    "summary": "Noah teases Bamby as a reckless Teto for painfully forcing down uni sushi during their trip to Japan",
+    "keywords": [
+     "uni",
+     "sushi",
+     "Japan",
+     "reckless Teto"
+    ],
+    "queries": [
+     "Noah Bamby uni sushi",
+     "Bamby Japan uni"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞嘲笑斑比在日本痛苦地硬吃海膽壽司，簡直是「魯莽的Teto」",
+    "keywords": [
+     "海膽",
+     "壽司",
+     "日本",
+     "魯莽Teto"
+    ],
+    "queries": [
+     "諾亞 斑比 海膽",
+     "斑比 日本海膽"
+    ]
+   }
+  },
+  {
+   "start": 7029,
+   "ko": "멤버들 3옥타브 파 고음 스타일을 분석하며 밤비 소리가 가장 이상적이라고 노아가 칭찬한다",
+   "ja": {
+    "summary": "メンバーの3オクターブFの高音スタイルを分析し、ノアがバンビの声が一番理想的だと褒める",
+    "keywords": [
+     "高音",
+     "3オクターブF",
+     "発声",
+     "声帯"
+    ],
+    "queries": [
+     "ノア メンバー 高音 分析",
+     "ノア バンビ 高音 褒める"
+    ]
+   },
+   "en": {
+    "summary": "Noah analyzes each member’s 3-octave F high note style and praises Bamby’s voice as the most ideal",
+    "keywords": [
+     "high note",
+     "3-octave F",
+     "vocals",
+     "vocal cords"
+    ],
+    "queries": [
+     "Noah high note analysis",
+     "Noah praises Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分析成員們三個八度F的高音風格，並稱讚斑比的聲音最理想",
+    "keywords": [
+     "高音",
+     "三個八度F",
+     "發聲",
+     "聲帶"
+    ],
+    "queries": [
+     "諾亞 成員高音分析",
+     "諾亞 稱讚斑比高音"
+    ]
+   }
+  },
+  {
+   "start": 7200,
+   "ko": "고음 셔틀 반대말로 노아는 불만 많지만 척하면 척 알아듣는 셔틀이라고 밤비가 말한다",
+   "ja": {
+    "summary": "高音シャトルの反対として、ノアは不満は多いけどすぐ察してくれるシャトルだとバンビが話す",
+    "keywords": [
+     "高音シャトル",
+     "振付",
+     "不満"
+    ],
+    "queries": [
+     "バンビ ノア シャトル",
+     "ノア バンビ やりすぎ"
+    ]
+   },
+   "en": {
+    "summary": "Flipping “high-note shuttle,” Bamby calls Noah his shuttle who complains a lot but gets everything instantly",
+    "keywords": [
+     "high note shuttle",
+     "choreography",
+     "complaints"
+    ],
+    "queries": [
+     "Bamby Noah shuttle",
+     "Noah Bamby too much"
+    ]
+   },
+   "tw": {
+    "summary": "相對於高音跑腿，斑比說諾亞是雖然抱怨很多但一點就通的跑腿",
+    "keywords": [
+     "高音跑腿",
+     "編舞",
+     "抱怨"
+    ],
+    "queries": [
+     "斑比 諾亞 跑腿",
+     "諾亞 斑比 太過分"
+    ]
+   }
+  },
+  {
+   "start": 7344,
+   "ko": "노아가 첫 보컬 레슨과 8kg 사레레로 승모근이 커진 이야기를 꺼내다 삼각근으로 샌다",
+   "ja": {
+    "summary": "ノアが初ボイトレと8kgのサイドレイズで僧帽筋が育った話をし、三角筋の話へ脱線する",
+    "keywords": [
+     "ボイトレ",
+     "サイドレイズ",
+     "8kg",
+     "僧帽筋"
+    ],
+    "queries": [
+     "ノア サイドレイズ 8kg",
+     "ノア 首"
+    ]
+   },
+   "en": {
+    "summary": "Noah talks about his first vocal lesson and building traps with 8kg lateral raises before sidetracking to delts",
+    "keywords": [
+     "vocal lesson",
+     "lateral raise",
+     "8kg",
+     "traps"
+    ],
+    "queries": [
+     "Noah 8kg lateral raise",
+     "Noah vocal lesson"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞從第一次聲樂課聊到用8公斤做側平舉練大斜方肌，接著歪樓到三角肌",
+    "keywords": [
+     "聲樂課",
+     "側平舉",
+     "8公斤",
+     "斜方肌"
+    ],
+    "queries": [
+     "諾亞 側平舉 8公斤",
+     "諾亞 三角肌"
+    ]
+   }
+  },
+  {
+   "start": 7560,
+   "ko": "고음 얘기 중 밤비가 갑자기 짬뽕밥과 탕수육 TMI를 꺼냈다가 플리 반응에 사과받는다",
+   "ja": {
+    "summary": "高音の話の途中でバンビが急にチャンポンご飯と酢豚のTMIを話し、PLLIの反応で謝罪を受ける",
+    "keywords": [
+     "チャンポンご飯",
+     "酢豚",
+     "TMI",
+     "ランチ"
+    ],
+    "queries": [
+     "バンビ チャンポンご飯 TMI",
+     "ノア すぐ謝罪"
+    ]
+   },
+   "en": {
+    "summary": "Mid-conversation on high notes, Bamby randomly drops jjamppong rice and tangsuyuk TMI, earning a quick apology",
+    "keywords": [
+     "jjamppong rice",
+     "tangsuyuk",
+     "TMI",
+     "lunch"
+    ],
+    "queries": [
+     "Bamby jjamppong TMI",
+     "Noah quick apology"
+    ]
+   },
+   "tw": {
+    "summary": "聊高音到一半斑比突然講起海鮮辣湯飯和糖醋肉的TMI，結果因為PLLI的反應讓諾亞急忙道歉",
+    "keywords": [
+     "海鮮辣湯飯",
+     "糖醋肉",
+     "TMI",
+     "午餐"
+    ],
+    "queries": [
+     "斑比 海鮮辣湯飯 TMI",
+     "諾亞 道歉"
+    ]
+   }
+  },
+  {
+   "start": 7688,
+   "ko": "노아가 로니콜먼의 Yeah buddy로 고음 길을 찾는 꿀팁을 알려준다",
+   "ja": {
+    "summary": "ノアがロニー・コールマンの「Yeah buddy」で高音の道を見つけるコツを伝授する",
+    "keywords": [
+     "ロニー・コールマン",
+     "高音",
+     "コツ",
+     "発声"
+    ],
+    "queries": [
+     "ノア ロニー・コールマン 高音",
+     "ノア イェーバディ"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares a tip to find the path for high notes using Ronnie Coleman’s “Yeah buddy!” shout",
+    "keywords": [
+     "Ronnie Coleman",
+     "high note",
+     "tip",
+     "vocals"
+    ],
+    "queries": [
+     "Noah Ronnie Coleman high note",
+     "Noah yeah buddy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞傳授用羅尼·庫爾曼的「Yeah buddy」來找到高音發聲位置的秘訣",
+    "keywords": [
+     "羅尼庫爾曼",
+     "高音",
+     "秘訣",
+     "發聲"
+    ],
+    "queries": [
+     "諾亞 羅尼庫爾曼 高音",
+     "諾亞 Yeah buddy"
+    ]
+   }
+  },
+  {
+   "start": 7834,
+   "ko": "웅냥냥 발음 원인이 노아는 단어를 몰라서, 밤비는 문장 정리를 못 해서라고 정리한다",
+   "ja": {
+    "summary": "もごもご発音の原因は、ノアが単語を知らないから、バンビが文章をまとめられないからだと結論づける",
+    "keywords": [
+     "もごもご発音",
+     "発音",
+     "単語",
+     "チャンポンご飯"
+    ],
+    "queries": [
+     "ノア バンビ もごもご 原因",
+     "バンビ ノア 単語"
+    ]
+   },
+   "en": {
+    "summary": "They conclude their mumbled pronunciation comes from Noah not knowing words and Bamby struggling to organize sentences",
+    "keywords": [
+     "mumbling",
+     "pronunciation",
+     "words",
+     "jjamppong rice"
+    ],
+    "queries": [
+     "Noah Bamby mumbling reason",
+     "Bamby Noah words"
+    ]
+   },
+   "tw": {
+    "summary": "兩人總結含糊發音的原因是諾亞不懂單字，而斑比不會整理句子",
+    "keywords": [
+     "含糊發音",
+     "發音",
+     "單字",
+     "海鮮辣湯飯"
+    ],
+    "queries": [
+     "諾亞 斑比 發音原因",
+     "斑比 諾亞 單字"
+    ]
+   }
+  },
+  {
+   "start": 8229,
+   "ko": "노아가 운동했냐는 질문에 당황한 플리들에게 오리걸음으로는 다리가 두꺼워지지 않는다고 한다",
+   "ja": {
+    "summary": "運動したかという質問に動揺するPLLIへ、アヒル歩きで脚は太くならないとノアが言う",
+    "keywords": [
+     "運動",
+     "アヒル歩き",
+     "脚",
+     "PLLI"
+    ],
+    "queries": [
+     "ノア アヒル歩き",
+     "ノア 運動した"
+    ]
+   },
+   "en": {
+    "summary": "To PLLI panicked by his workout question, Noah assures them duck walks won’t easily thicken legs",
+    "keywords": [
+     "workout",
+     "duck walk",
+     "legs",
+     "PLLI"
+    ],
+    "queries": [
+     "Noah duck walk",
+     "Noah workout question"
+    ]
+   },
+   "tw": {
+    "summary": "對被「運動了嗎」嚇到的PLLI，諾亞保證做鴨子走路不會讓腿變粗",
+    "keywords": [
+     "運動",
+     "鴨子走路",
+     "腿",
+     "PLLI"
+    ],
+    "queries": [
+     "諾亞 鴨子走路",
+     "諾亞 運動了嗎"
+    ]
+   }
+  },
+  {
+   "start": 8390,
+   "ko": "탈의실에서 밤비가 감기 걸렸다고 하자 노아가 숨을 안 쉬고 나갔다고 폭로한다",
+   "ja": {
+    "summary": "更衣室でバンビが風邪をひいたと言うと、ノアが息を止めて出ていったと暴露する",
+    "keywords": [
+     "夏風邪",
+     "更衣室",
+     "息止め",
+     "看病"
+    ],
+    "queries": [
+     "バンビ ノア 更衣室",
+     "ノア 風邪 息止め"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals Noah held his breath and left the dressing room immediately after hearing he had a cold",
+    "keywords": [
+     "summer cold",
+     "dressing room",
+     "hold breath",
+     "care"
+    ],
+    "queries": [
+     "Bamby Noah dressing room",
+     "Noah holds breath"
+    ]
+   },
+   "tw": {
+    "summary": "斑比爆料在更衣室說自己感冒後，諾亞立刻憋氣開門衝出去",
+    "keywords": [
+     "夏天感冒",
+     "更衣室",
+     "憋氣",
+     "照顧"
+    ],
+    "queries": [
+     "斑比 諾亞 更衣室",
+     "諾亞 感冒 憋氣"
+    ]
+   }
+  },
+  {
+   "start": 8479,
+   "ko": "찬물 샤워와 운동에 의미 부여해 몇 백억 더 번다고 생각하는 밤비에게 노아가 킹받는다",
+   "ja": {
+    "summary": "冷水シャワーや運動に意味づけて数百億稼ぐと思うバンビに、ノアがイライラすると笑う",
+    "keywords": [
+     "冷水シャワー",
+     "意味づけ",
+     "運動",
+     "イライラ"
+    ],
+    "queries": [
+     "バンビ 数百億",
+     "ノア バンビ イライラ"
+    ]
+   },
+   "en": {
+    "summary": "Noah jokes he gets annoyed by Bamby imagining he earns billions extra by enduring cold showers and workouts",
+    "keywords": [
+     "cold shower",
+     "mindset",
+     "workout",
+     "annoyed"
+    ],
+    "queries": [
+     "Bamby billions mindset",
+     "Noah teased annoyed"
+    ]
+   },
+   "tw": {
+    "summary": "斑比替沖冷水澡和運動賦予意義覺得能多賺幾百億，讓諾亞笑說超惹人煩",
+    "keywords": [
+     "冷水澡",
+     "賦予意義",
+     "運動",
+     "煩人"
+    ],
+    "queries": [
+     "斑比 幾百億",
+     "諾亞 覺得斑比煩"
+    ]
+   }
+  },
+  {
+   "start": 8583,
+   "ko": "노아가 삼성전자 코리아 갤럭시 별별레터 이벤트에 참여한다는 깜짝 소식을 전한다",
+   "ja": {
+    "summary": "ノアがSamsung Electronics KoreaのGalaxy「ビョルビョルレター」イベント参加をサプライズ発表する",
+    "keywords": [
+     "Galaxy",
+     "イベント",
+     "ビョルビョルレター",
+     "Samsung"
+    ],
+    "queries": [
+     "ノア Galaxy イベント",
+     "ノア ビョルビョルレター"
+    ]
+   },
+   "en": {
+    "summary": "Noah surprises fans by announcing his participation in Samsung Electronics Korea’s Galaxy Byeolbyeol Letter event",
+    "keywords": [
+     "Galaxy",
+     "event",
+     "Byeolbyeol Letter",
+     "Samsung"
+    ],
+    "queries": [
+     "Noah Galaxy event",
+     "Noah Samsung letter"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞驚喜宣布將參與三星電子韓國的Galaxy「星星信件」活動",
+    "keywords": [
+     "Galaxy",
+     "活動",
+     "星星信件",
+     "三星電子"
+    ],
+    "queries": [
+     "諾亞 Galaxy 活動",
+     "諾亞 星星信件"
+    ]
+   }
+  }
+ ]
+}

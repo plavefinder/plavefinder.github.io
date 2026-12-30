@@ -3,6 +3,851 @@
  "date": "2025-12-11",
  "episodes": [
   {
+   "start": 163,
+   "ko": "밤비가 목요일 방송을 일요일이라고 말하고 하민과 은호가 시차가 안 맞는다고 놀린다",
+   "ja": {
+    "summary": "バンビが木曜日の配信を日曜日と言い間違え、ハミンとウノが時差が合っていないとからかう",
+    "keywords": [
+     "曜日勘違い",
+     "日曜日",
+     "木曜日",
+     "オープニング"
+    ],
+    "queries": [
+     "バンビ 日曜日 勘違い",
+     "ハミン 時差 合わない"
+    ]
+   },
+   "en": {
+    "summary": "Bamby mistakes the Thursday live for Sunday, making Hamin and Eunho tease him about living in another time zone",
+    "keywords": [
+     "wrong day",
+     "Sunday",
+     "Thursday",
+     "opening"
+    ],
+    "queries": [
+     "Bamby Sunday mix-up",
+     "Hamin time zone"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把星期四直播誤說成星期天，河玟跟銀虎笑他有時差",
+    "keywords": [
+     "記錯星期",
+     "星期天",
+     "星期四",
+     "開場"
+    ],
+    "queries": [
+     "斑比 記錯星期天",
+     "河玟 時差"
+    ]
+   }
+  },
+  {
+   "start": 249,
+   "ko": "은호가 발레를 한다며 특이한 소리로 목을 풀고 하민이 코 푸는 거 아니냐고 놀린다",
+   "ja": {
+    "summary": "ウノがバレエをやるからと変わった声で喉を鳴らし、ハミンが鼻をかんでいるみたいだとからかう",
+    "keywords": [
+     "バレエ",
+     "発声練習",
+     "鼻をかむ音",
+     "高品格"
+    ],
+    "queries": [
+     "ウノ バレエ 発声",
+     "ハミン 鼻をかむ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho warms up his throat with bizarre sounds for ballet, and Hamin jokes it sounds like blowing his nose",
+    "keywords": [
+     "ballet",
+     "vocal warm-up",
+     "nose blow",
+     "classy"
+    ],
+    "queries": [
+     "Eunho ballet warm-up",
+     "Hamin nose blow"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎為了跳芭蕾用奇怪的聲音開嗓，河玟吐槽聽起來像在擤鼻涕",
+    "keywords": [
+     "芭蕾",
+     "開嗓",
+     "擤鼻涕",
+     "高格調"
+    ],
+    "queries": [
+     "銀虎 芭蕾開嗓",
+     "河玟 擤鼻涕"
+    ]
+   }
+  },
+  {
+   "start": 328,
+   "ko": "4개월 전 농구 방송의 3점 슛 이야기를 하며 은호가 왼손이 한 일을 오른손이 모르게 하라는 명언을 남긴다",
+   "ja": {
+    "summary": "4か月前のバスケ配信の3点シュート話をしながら、ウノが「左手のしたことを右手に知らせるな」と名言を残す",
+    "keywords": [
+     "バスケ",
+     "3点シュート",
+     "左手",
+     "名言"
+    ],
+    "queries": [
+     "ウノ 3点シュート 左手 右手",
+     "ウノ 左手 名言"
+    ]
+   },
+   "en": {
+    "summary": "Recalling a 3-pointer from a basketball live four months ago, Eunho says not to let the right hand know what the left did",
+    "keywords": [
+     "basketball",
+     "3-pointer",
+     "left hand",
+     "quote"
+    ],
+    "queries": [
+     "Eunho 3-pointer quote",
+     "Eunho left hand"
+    ]
+   },
+   "tw": {
+    "summary": "聊起4個月前籃球直播的三分球，銀虎留下「別讓右手知道左手做的事」的名言",
+    "keywords": [
+     "籃球",
+     "三分球",
+     "左手",
+     "名言"
+    ],
+    "queries": [
+     "銀虎 三分球",
+     "銀虎 左手名言"
+    ]
+   }
+  },
+  {
+   "start": 391,
+   "ko": "은호가 방송 직전에 고기와 라면을 많이 먹어 발레가 걱정된다고 양심 고백을 한다",
+   "ja": {
+    "summary": "ウノが配信直前に肉とラーメンをたくさん食べてしまい、バレエが心配だと良心告白する",
+    "keywords": [
+     "良心告白",
+     "肉",
+     "ラーメン",
+     "バレエ"
+    ],
+    "queries": [
+     "ウノ 配信前 ラーメン",
+     "ウノ 肉 ラーメン 告白"
+    ]
+   },
+   "en": {
+    "summary": "Eunho confesses he ate lots of meat and ramen right before the live and worries about doing ballet",
+    "keywords": [
+     "confession",
+     "meat",
+     "ramen",
+     "ballet"
+    ],
+    "queries": [
+     "Eunho pre-live ramen",
+     "Eunho meat confession"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎良心坦承直播前剛吃了好多肉和泡麵，很擔心等一下怎麼跳芭蕾",
+    "keywords": [
+     "良心告白",
+     "肉",
+     "泡麵",
+     "芭蕾"
+    ],
+    "queries": [
+     "銀虎 直播前吃泡麵",
+     "銀虎 吃肉坦承"
+    ]
+   }
+  },
+  {
+   "start": 433,
+   "ko": "밤비가 칸쵸 첫 번째에서 은호가 나와서 부정을 탈까 봐 안 먹었다고 하고 하민이 마니또인지 추궁한다",
+   "ja": {
+    "summary": "バンビがカンチョの1個目でウノが出て縁起が悪いから食べなかったと言い、ハミンがマニトか追及する",
+    "keywords": [
+     "カンチョ",
+     "マニト",
+     "縁起"
+    ],
+    "queries": [
+     "バンビ カンチョ ウノ",
+     "ハミン マニト 追及"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he didn’t eat the first Kancho cookie with Eunho’s name for bad luck, and Hamin grills him about Secret Santa",
+    "keywords": [
+     "Kancho",
+     "Secret Santa",
+     "bad luck"
+    ],
+    "queries": [
+     "Bamby Kancho Eunho",
+     "Hamin Secret Santa"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說第一顆小熊餅乾就抽到銀虎怕觸霉頭沒吃，河玟趁機逼問是不是小天使",
+    "keywords": [
+     "Kancho",
+     "小天使",
+     "觸霉頭"
+    ],
+    "queries": [
+     "斑比 餅乾 銀虎",
+     "河玟 逼問小天使"
+    ]
+   }
+  },
+  {
+   "start": 529,
+   "ko": "은호가 5인 노래방 방송에서 밤비가 짜장을 계속 해줘서 자신의 마니또라고 확신한다고 말한다",
+   "ja": {
+    "summary": "ウノが5人カラオケ配信でバンビがずっと「ジャジャン」と言ってくれたので自分のマニトだと確信していると言う",
+    "keywords": [
+     "マニト",
+     "ジャジャン",
+     "カラオケ",
+     "推理"
+    ],
+    "queries": [
+     "ウノ バンビ マニト 推理",
+     "バンビ ジャジャン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he is sure Bamby is his Secret Santa because Bamby kept yelling “jjajang” during the 5-member karaoke live",
+    "keywords": [
+     "Secret Santa",
+     "jjajang",
+     "karaoke",
+     "deduction"
+    ],
+    "queries": [
+     "Eunho Bamby deduction",
+     "Bamby jjajang"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說五人KTV直播時斑比一直配合喊「jjajang」，因此確信斑比就是他的小天使",
+    "keywords": [
+     "小天使",
+     "jjajang",
+     "KTV",
+     "推理"
+    ],
+    "queries": [
+     "銀虎 斑比 小天使推理",
+     "斑比 jjajang"
+    ]
+   }
+  },
+  {
+   "start": 620,
+   "ko": "은호가 지난 휴가 때 밤비와 간 사우나에서 냉탕온탕 훈련이 힘들었다고 불평하며 하민에게 탕 취향을 말한다",
+   "ja": {
+    "summary": "ウノが前の休暇でバンビと行ったサウナで温冷交代浴がきつかったと愚痴り、ハミンにお風呂の好みを話す",
+    "keywords": [
+     "サウナ",
+     "温冷交代浴",
+     "訓練",
+     "イベント湯"
+    ],
+    "queries": [
+     "ウノ サウナ 温冷交代浴",
+     "ウノ イベント湯"
+    ]
+   },
+   "en": {
+    "summary": "Eunho complains about the hot-and-cold bath training with Bamby at the sauna and shares his favorite bath types with Hamin",
+    "keywords": [
+     "sauna",
+     "hot and cold bath",
+     "training",
+     "event bath"
+    ],
+    "queries": [
+     "Eunho sauna bath",
+     "Eunho event bath"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎抱怨上次放假和斑比去三溫暖做冷熱交替訓練很累，並告訴河玟自己偏好的湯池",
+    "keywords": [
+     "三溫暖",
+     "冷熱交替",
+     "訓練",
+     "特色湯池"
+    ],
+    "queries": [
+     "銀虎 三溫暖 冷熱池",
+     "銀虎 特色湯池"
+    ]
+   }
+  },
+  {
+   "start": 709,
+   "ko": "밤비와 은호가 찜질방에서 수건을 안 쓰고 마룻바닥에서 자며 불가마를 안 들어간 서로의 사우나 일화를 폭로한다",
+   "ja": {
+    "summary": "バンビとウノがチムジルバンでタオルを使わず床で寝て、汗蒸幕に入らなかった互いのエピソードを暴く",
+    "keywords": [
+     "チムジルバン",
+     "タオル",
+     "床",
+     "汗蒸幕"
+    ],
+    "queries": [
+     "バンビ タオル 服で拭く",
+     "ウノ 床で寝る"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Eunho expose each other’s sauna habits of not using towels, sleeping on the floor, and skipping the dry sauna",
+    "keywords": [
+     "jjimjilbang",
+     "towel",
+     "floor",
+     "dry sauna"
+    ],
+    "queries": [
+     "Bamby towel clothes",
+     "Eunho floor nap"
+    ]
+   },
+   "tw": {
+    "summary": "斑比與銀虎互爆在汗蒸幕不用毛巾直接擦衣服、睡在地板上與不進火窯的趣事",
+    "keywords": [
+     "汗蒸幕",
+     "毛巾",
+     "地板",
+     "火窯"
+    ],
+    "queries": [
+     "斑比 毛巾擦衣服",
+     "銀虎 睡地板"
+    ]
+   }
+  },
+  {
+   "start": 820,
+   "ko": "밤비가 은호가 냉탕에 배꼽까지밖에 안 들어갔다고 폭로하고 은호는 증거가 있냐며 반박한다",
+   "ja": {
+    "summary": "バンビがウノは水風呂へそまでしか入らなかったと暴露し、ウノは証拠があるのかと反論する",
+    "keywords": [
+     "水風呂",
+     "へそ",
+     "潜水",
+     "証拠"
+    ],
+    "queries": [
+     "バンビ ウノ 水風呂 へそ",
+     "ウノ 証拠あるの"
+    ]
+   },
+   "en": {
+    "summary": "Bamby exposes Eunho for only going belly-button deep into the cold bath, and Eunho demands proof",
+    "keywords": [
+     "cold bath",
+     "belly button",
+     "submerge",
+     "proof"
+    ],
+    "queries": [
+     "Bamby Eunho cold bath",
+     "Eunho proof"
+    ]
+   },
+   "tw": {
+    "summary": "斑比爆料銀虎在冷水池只泡到肚臍，銀虎則反駁問他有沒有證據",
+    "keywords": [
+     "冷水池",
+     "肚臍",
+     "潛水",
+     "證據"
+    ],
+    "queries": [
+     "斑比 銀虎 肚臍",
+     "銀虎 有證據嗎"
+    ]
+   }
+  },
+  {
+   "start": 900,
+   "ko": "하민이 요구르트와 식혜를 먹은 밤비와 은호를 추궁하고 사우나 후 마시는 바나나우유, 커피우유, 솔의눈 취향을 나눈다",
+   "ja": {
+    "summary": "ハミンがヨーグルトとシッケを飲んだ2人を追及し、サウナ後のバナナ牛乳、コーヒー牛乳、松の芽の好みを話す",
+    "keywords": [
+     "ヨーグルト",
+     "シッケ",
+     "松の芽",
+     "サウナ飲料"
+    ],
+    "queries": [
+     "ハミン サウナ 松の芽",
+     "バンビ 三角コーヒー牛乳"
+    ]
+   },
+   "en": {
+    "summary": "Hamin grills Bamby and Eunho over yogurt drinks and sikhye, then they share their favorite post-sauna drinks",
+    "keywords": [
+     "yogurt drink",
+     "sikhye",
+     "Sol-e-noon",
+     "sauna drink"
+    ],
+    "queries": [
+     "Hamin Sol-e-noon",
+     "Bamby coffee milk"
+    ]
+   },
+   "tw": {
+    "summary": "河玟追問兩人喝優酪乳飲與甜米露的事，並聊起三溫暖後愛喝香蕉牛奶、咖啡牛奶與松針飲的口味",
+    "keywords": [
+     "優酪乳飲",
+     "甜米露",
+     "松針飲",
+     "三溫暖飲料"
+    ],
+    "queries": [
+     "河玟 三溫暖 松針飲",
+     "斑比 三角咖啡牛奶"
+    ]
+   }
+  },
+  {
+   "start": 1089,
+   "ko": "하민이 혼자 사우나를 정석으로 즐기고 이모님들과 수다 떠는 사우나 러버라고 밝힌다",
+   "ja": {
+    "summary": "ハミンが1人でサウナを本格的に楽しみ、おばちゃんたちとおしゃべりするサウナ好きだと明かす",
+    "keywords": [
+     "サウナ好き",
+     "おばちゃん",
+     "おしゃべり",
+     "シッケ"
+    ],
+    "queries": [
+     "ハミン サウナ おばちゃん",
+     "ハミン シッケ 乾杯"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals he is a true sauna lover who goes solo properly and chats with the sauna aunties",
+    "keywords": [
+     "sauna lover",
+     "aunties",
+     "chatting",
+     "sikhye"
+    ],
+    "queries": [
+     "Hamin sauna aunties",
+     "Hamin sikhye toast"
+    ]
+   },
+   "tw": {
+    "summary": "河玟透露自己是正宗三溫暖愛好者，會一個人去好好排汗並和裡面的阿姨們聊天",
+    "keywords": [
+     "三溫暖愛好者",
+     "阿姨",
+     "聊天",
+     "甜米露"
+    ],
+    "queries": [
+     "河玟 三溫暖 阿姨",
+     "河玟 甜米露乾杯"
+    ]
+   }
+  },
+  {
+   "start": 1143,
+   "ko": "하민이 위버스 라이브 진행 비결을 설명하자 은호가 볼륨 조절이 인위적이었다며 놀리고 오인페 이야기가 나온다",
+   "ja": {
+    "summary": "ハミンがWeverseライブの進行のコツを説明すると、ウノが音量調整が不自然だったとからかいオーディオ機器の話になる",
+    "keywords": [
+     "Weverseライブ",
+     "進行力",
+     "オーディオ機器",
+     "音量調整"
+    ],
+    "queries": [
+     "ウノ ハミン Weverse 不自然",
+     "ハミン ベビーフェイス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains his Weverse live hosting tips, while Eunho teases him that his volume control felt unnatural",
+    "keywords": [
+     "Weverse live",
+     "hosting",
+     "audio interface",
+     "volume"
+    ],
+    "queries": [
+     "Eunho Hamin unnatural",
+     "Hamin baby face"
+    ]
+   },
+   "tw": {
+    "summary": "河玟分享Weverse直播主持秘訣，銀虎吐槽他控制音量太刻意並聊到錄音介面",
+    "keywords": [
+     "Weverse直播",
+     "主持力",
+     "錄音介面",
+     "音量控制"
+    ],
+    "queries": [
+     "銀虎 河玟 刻意",
+     "河玟 娃娃臉"
+    ]
+   }
+  },
+  {
+   "start": 1292,
+   "ko": "하민의 1분 MC 테스트에서 밤비가 근육 브리킹이라고 말실수를 하고 노아의 은호 근육 발언을 전한다",
+   "ja": {
+    "summary": "ハミンの1分MCテストでバンビが「筋肉ブリキング」と言い間違い、ノアのウノ筋肉発言を伝える",
+    "keywords": [
+     "MCテスト",
+     "ブリキング",
+     "言い間違い"
+    ],
+    "queries": [
+     "バンビ 筋肉 ブリキング",
+     "バンビ MC テスト"
+    ]
+   },
+   "en": {
+    "summary": "During Hamin’s one-minute MC test, Bamby slips up saying “muscle breeking” and relays Noah’s remark on Eunho’s muscles",
+    "keywords": [
+     "MC test",
+     "breeking",
+     "slip of tongue"
+    ],
+    "queries": [
+     "Bamby muscle breeking",
+     "Bamby MC test"
+    ]
+   },
+   "tw": {
+    "summary": "在河玟的1分鐘MC測驗中，斑比口誤說成「肌肉breeking」，並轉達諾亞對銀虎肌肉的評價",
+    "keywords": [
+     "MC測驗",
+     "breeking",
+     "口誤"
+    ],
+    "queries": [
+     "斑比 肌肉breeking",
+     "斑比 MC測驗"
+    ]
+   }
+  },
+  {
+   "start": 1347,
+   "ko": "노아가 은호의 근육을 앙상한 가지라고 표현한 것을 두고 은호가 악플 수준이라며 반박하고 벌크업 시절을 회상한다",
+   "ja": {
+    "summary": "ノアがウノの筋肉を枯れ枝と例えたことに、ウノが悪質コメントレベルだと反論しバルクアップ時代を懐かしむ",
+    "keywords": [
+     "筋肉",
+     "枯れ枝",
+     "バルクアップ",
+     "広背筋"
+    ],
+    "queries": [
+     "ウノ ノア 筋肉 悪質コメント",
+     "ウノ 肉 1kg"
+    ]
+   },
+   "en": {
+    "summary": "Eunho protests Noah calling his muscles a bare twig as hate-comment level, recalling his bulking days",
+    "keywords": [
+     "muscle",
+     "bare twig",
+     "bulk up",
+     "lats"
+    ],
+    "queries": [
+     "Eunho Noah hate comment",
+     "Eunho bulk up"
+    ]
+   },
+   "tw": {
+    "summary": "針對諾亞把他的肌肉形容成枯枝，銀虎抗議簡直是惡評等級，並回顧以前增肌時期",
+    "keywords": [
+     "肌肉",
+     "枯枝",
+     "增肌",
+     "背闊肌"
+    ],
+    "queries": [
+     "銀虎 諾亞 惡評",
+     "銀虎 增肌時期"
+    ]
+   }
+  },
+  {
+   "start": 1525,
+   "ko": "PT를 쉬는 은호와 하민이 PT 선생님 이야기를 하며 노아에게 반값에 양도하려다 거절당했다고 밝힌다",
+   "ja": {
+    "summary": "PTを休むウノとハミンがトレーナーの話をし、ノアに半額で譲ろうとして断られたと明かす",
+    "keywords": [
+     "PT",
+     "譲渡"
+    ],
+    "queries": [
+     "ウノ PT 半額 譲渡",
+     "イェジュン PT 終了"
+    ]
+   },
+   "en": {
+    "summary": "Taking a break from PT, Eunho and Hamin talk about their trainer and reveal Noah rejected Eunho’s half-price transfer offer",
+    "keywords": [
+     "PT",
+     "transfer"
+    ],
+    "queries": [
+     "Eunho PT transfer",
+     "Yejun PT ended"
+    ]
+   },
+   "tw": {
+    "summary": "暫停私教課的銀虎與河玟聊起教練，透露銀虎想半價轉讓給諾亞卻被拒絕",
+    "keywords": [
+     "私教課",
+     "轉讓"
+    ],
+    "queries": [
+     "銀虎 私教課 半價",
+     "藝俊 私教課結束"
+    ]
+   }
+  },
+  {
+   "start": 1640,
+   "ko": "은호와 밤비, 하민이 노아의 콘서트 후 운동이 2세트였을 것이라며 유튜브 보고 맨몸운동하는 거라고 몰아간다",
+   "ja": {
+    "summary": "ウノ、バンビ、ハミンが、ノアのコンサート後の運動は2セットだけでYouTubeを見て自重トレしたはずだと煽る",
+    "keywords": [
+     "ノライン",
+     "2セット",
+     "コンサート運動"
+    ],
+    "queries": [
+     "ウノ ノア 2セット",
+     "ハミン ノライン 福利"
+    ]
+   },
+   "en": {
+    "summary": "Eunho, Bamby, and Hamin gang up on Noah, claiming he only did two sets of YouTube bodyweight workouts after the concert",
+    "keywords": [
+     "No line",
+     "2 sets",
+     "post-concert workout"
+    ],
+    "queries": [
+     "Eunho Noah 2 sets",
+     "Hamin No line"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎、斑比與河玟一起調侃諾亞演唱會後運動一定只做兩組，只是看著YouTube做徒手訓練",
+    "keywords": [
+     "諾line",
+     "兩組",
+     "演唱會後運動"
+    ],
+    "queries": [
+     "銀虎 諾亞 兩組",
+     "河玟 諾line"
+    ]
+   }
+  },
+  {
+   "start": 1779,
+   "ko": "콘서트 후 운동할 힘이 남는다는 논쟁과 함께 밤비와 은호가 노아의 비타민C 챌린지와 마니또 이야기를 이어간다",
+   "ja": {
+    "summary": "コンサート後に運動する体力が残っている論争の中、バンビとウノがノアのビタミンCチャレンジやマニトを話す",
+    "keywords": [
+     "コンサート",
+     "ビタミンCチャレンジ",
+     "マニト",
+     "ノライン"
+    ],
+    "queries": [
+     "バンビ コンサート 体力",
+     "ハミン ノア 眉毛"
+    ]
+   },
+   "en": {
+    "summary": "Debating whether energy remains to work out after a concert, Bamby and Eunho discuss Noah’s vitamin C challenge and Secret Santa",
+    "keywords": [
+     "concert",
+     "vitamin C challenge",
+     "Secret Santa",
+     "No line"
+    ],
+    "queries": [
+     "Bamby concert energy",
+     "Hamin Noah eyebrows"
+    ]
+   },
+   "tw": {
+    "summary": "在演唱會後是否還有體力運動的爭論中，斑比與銀虎接著聊諾亞的維他命C挑戰與小天使",
+    "keywords": [
+     "演唱會",
+     "維他命C挑戰",
+     "小天使",
+     "諾line"
+    ],
+    "queries": [
+     "斑比 演唱會體力",
+     "河玟 諾亞眉毛"
+    ]
+   }
+  },
+  {
+   "start": 1920,
+   "ko": "하민이 발레를 4번 배웠다고 하자 멤버들이 선생님 해도 된다고 치켜세우고 은호가 발레 용어를 코인트로 잘못 말한다",
+   "ja": {
+    "summary": "ハミンがバレエを4回習ったと言うとメンバーが先生になれると持ち上げ、ウノが用語を「コイント」と噛む",
+    "keywords": [
+     "バレエ",
+     "4回",
+     "コイント",
+     "ポワント"
+    ],
+    "queries": [
+     "ハミン バレエ 4回 達人",
+     "ウノ コイント"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin says he took 4 ballet lessons, the members hype him as teacher-ready while Eunho mispronounces pointe as “coint”",
+    "keywords": [
+     "ballet",
+     "4 lessons",
+     "coint",
+     "pointe"
+    ],
+    "queries": [
+     "Hamin 4 ballet lessons",
+     "Eunho coint"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說學過4次芭蕾後成員們捧他可以當老師了，銀虎還把芭蕾術語口誤說成「coint」",
+    "keywords": [
+     "芭蕾",
+     "4次",
+     "coint",
+     "繃腳背"
+    ],
+    "queries": [
+     "河玟 芭蕾4次",
+     "銀虎 coint"
+    ]
+   }
+  },
+  {
+   "start": 2058,
+   "ko": "하민이 발레의 유래를 묻는 퀴즈에 보기로 제주도를 내고 정답은 이탈리아라고 설명한다",
+   "ja": {
+    "summary": "ハミンがバレエの由来クイズで選択肢に済州島を入れ、正解はイタリアだと説明する",
+    "keywords": [
+     "バレエの由来",
+     "クイズ",
+     "イタリア",
+     "済州島"
+    ],
+    "queries": [
+     "ハミン バレエ 由来 済州島",
+     "バレエ クイズ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin puts Jeju Island as a choice in a ballet origin quiz before explaining the correct answer is Italy",
+    "keywords": [
+     "ballet origin",
+     "quiz",
+     "Italy",
+     "Jeju Island"
+    ],
+    "queries": [
+     "Hamin ballet Jeju",
+     "ballet quiz"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在芭蕾由來問答的選項裡放入濟州島，最後公布正確答案是義大利",
+    "keywords": [
+     "芭蕾由來",
+     "問答",
+     "義大利",
+     "濟州島"
+    ],
+    "queries": [
+     "河玟 芭蕾 濟州島",
+     "芭蕾問答"
+    ]
+   }
+  },
+  {
+   "start": 2155,
+   "ko": "채봉구의 요가 클래스가 시작되자 방송 오디오가 돌아오는 메아리가 들리고 밤비가 은호의 짝다리를 지적한다",
+   "ja": {
+    "summary": "チェ・ボングのヨガクラスが始まると配信音声のエコーが鳴り、バンビがウノの片足立ちを注意する",
+    "keywords": [
+     "ヨガクラス",
+     "チェ・ボング",
+     "エコー",
+     "片足立ち"
+    ],
+    "queries": [
+     "バンビ チェ・ボング ヨガクラス",
+     "ウノ 片足立ち"
+    ]
+   },
+   "en": {
+    "summary": "As Chae Bonggu’s yoga class opens, live audio echoes back and Bamby calls out Eunho for standing unevenly",
+    "keywords": [
+     "yoga class",
+     "Chae Bonggu",
+     "echo",
+     "uneven stance"
+    ],
+    "queries": [
+     "Bamby yoga class",
+     "Eunho posture"
+    ]
+   },
+   "tw": {
+    "summary": "蔡Bonggu的瑜伽課開始後出現直播聲音回音，斑比還提醒銀虎別三七步站著",
+    "keywords": [
+     "瑜伽課",
+     "蔡Bonggu",
+     "回音",
+     "三七步"
+    ],
+    "queries": [
+     "斑比 瑜伽課",
+     "銀虎 三七步"
+    ]
+   }
+  },
+  {
    "start": 2288,
    "ko": "밤비가 눈을 감고 명상을 시키면서 본인만 눈을 뜨고 있어 하민과 은호가 환불을 요구하며 항의한다",
    "ja": {
@@ -42,6 +887,178 @@
     "queries": [
      "斑比 瑜伽 退費",
      "斑比 冥想"
+    ]
+   }
+  },
+  {
+   "start": 2470,
+   "ko": "스트레칭 도중 은호가 갑자기 소년 소녀 상황극과 엄마 찾는 연기를 펼쳐 하민과 밤비를 웃게 만든다",
+   "ja": {
+    "summary": "ストレッチ中、ウノが急に少年少女コントと母を探す演技を始め、ハミンとバンビを笑わせる",
+    "keywords": [
+     "コント",
+     "少女",
+     "お母さん",
+     "ストレッチ"
+    ],
+    "queries": [
+     "ウノ ヨガ コント",
+     "ウノ お母さん 会いたい"
+    ]
+   },
+   "en": {
+    "summary": "Mid-stretch, Eunho suddenly starts a boy-and-girl skit and cries for his mom, cracking up Hamin and Bamby",
+    "keywords": [
+     "skit",
+     "girl",
+     "mom",
+     "stretching"
+    ],
+    "queries": [
+     "Eunho yoga skit",
+     "Eunho crying mom"
+    ]
+   },
+   "tw": {
+    "summary": "拉筋途中銀虎突然演起少年少女情境劇與找媽媽的戲碼，逗得河玟與斑比大笑",
+    "keywords": [
+     "情境劇",
+     "少女",
+     "媽媽",
+     "拉筋"
+    ],
+    "queries": [
+     "銀虎 瑜伽情境劇",
+     "銀虎 找媽媽"
+    ]
+   }
+  },
+  {
+   "start": 2618,
+   "ko": "둘이 짝을 지어 스트레칭과 꾹꾹이를 하면서 하민이 비명을 지르고 나무 자세로 하트를 만든다",
+   "ja": {
+    "summary": "2人ペアでストレッチと押し込みをしながらハミンが悲鳴を上げ、木のポーズでハートを作る",
+    "keywords": [
+     "ペアストレッチ",
+     "押し込み",
+     "ハムストリング",
+     "木のポーズ"
+    ],
+    "queries": [
+     "ハミン ストレッチ 悲鳴",
+     "バンビ 木のポーズ ハート"
+    ]
+   },
+   "en": {
+    "summary": "Doing partner stretches and back presses, Hamin screams over his hamstrings before they form a heart in tree pose",
+    "keywords": [
+     "partner stretch",
+     "press",
+     "hamstring",
+     "tree pose"
+    ],
+    "queries": [
+     "Hamin stretch scream",
+     "Bamby tree pose heart"
+    ]
+   },
+   "tw": {
+    "summary": "兩人配對拉筋壓背讓河玟慘叫連連，最後用樹式比出愛心",
+    "keywords": [
+     "雙人拉筋",
+     "壓背",
+     "大腿後側",
+     "樹式"
+    ],
+    "queries": [
+     "河玟 拉筋慘叫",
+     "斑比 樹式愛心"
+    ]
+   }
+  },
+  {
+   "start": 2740,
+   "ko": "하민과 은호가 마주 보고 발을 올리는 고난이도 자세에 성공하며 결혼식 하객 사진 촬영 상황극을 한다",
+   "ja": {
+    "summary": "ハミンとウノが向かい合って足を上げる高難度ポーズを成功させ、結婚式の参列客写真撮影コントをする",
+    "keywords": [
+     "高難度ポーズ",
+     "認証ショット",
+     "結婚式",
+     "参列客"
+    ],
+    "queries": [
+     "ウノ 結婚式 食事券",
+     "ハミン フラッシュ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and Eunho pull off a tough facing leg-lift pose while acting out a wedding guest photo-op skit",
+    "keywords": [
+     "tough pose",
+     "proof shot",
+     "wedding",
+     "guest"
+    ],
+    "queries": [
+     "Eunho wedding meal ticket",
+     "Hamin flash"
+    ]
+   },
+   "tw": {
+    "summary": "河玟與銀虎成功做出對坐抬腿的高難度動作，並演起婚禮賓客拍團體照的情境劇",
+    "keywords": [
+     "高難度動作",
+     "認證照",
+     "婚禮",
+     "賓客"
+    ],
+    "queries": [
+     "銀虎 婚禮餐券",
+     "河玟 閃光燈"
+    ]
+   }
+  },
+  {
+   "start": 2875,
+   "ko": "밤비가 앉아서 물구나무 서기를 성공하고 인사를 하다가 화를 내자 하민이 요가는 화를 다스리지 않냐고 놀린다",
+   "ja": {
+    "summary": "バンビが座ったまま逆立ちを成功させた後に怒ると、ハミンがヨガは怒りを鎮めるものではないかとからかう",
+    "keywords": [
+     "逆立ち",
+     "ヨガ成功",
+     "怒る",
+     "資格"
+    ],
+    "queries": [
+     "バンビ 座って 逆立ち",
+     "ハミン 怒る ヨガ"
+    ]
+   },
+   "en": {
+    "summary": "After Bamby nails a seated handstand and suddenly gets mad, Hamin teases him saying yoga is supposed to control anger",
+    "keywords": [
+     "handstand",
+     "yoga success",
+     "anger",
+     "license"
+    ],
+    "queries": [
+     "Bamby seated handstand",
+     "Hamin angry yoga"
+    ]
+   },
+   "tw": {
+    "summary": "斑比成功完成坐姿倒立後突然生氣，河玟笑說瑜伽不是用來控制脾氣的嗎",
+    "keywords": [
+     "倒立",
+     "瑜伽成功",
+     "生氣",
+     "證照"
+    ],
+    "queries": [
+     "斑比 坐姿倒立",
+     "河玟 生氣瑜伽"
     ]
    }
   },
@@ -91,6 +1108,952 @@
     "queries": [
      "斑比 傘蜥蜴",
      "斑比 核心運動"
+    ]
+   }
+  },
+  {
+   "start": 3219,
+   "ko": "Dash 노래에 맞춰 외복사근 운동 20회와 광배근 늘리기 고양이 자세를 마치고 회원님들 상황극을 한다",
+   "ja": {
+    "summary": "「Dash」に合わせて腹斜筋運動20回と広背筋を伸ばす猫のポーズを終え、会員さまコントをする",
+    "keywords": [
+     "腹斜筋",
+     "Dash",
+     "猫のポーズ",
+     "会員さま"
+    ],
+    "queries": [
+     "バンビ 腹斜筋 20回",
+     "ハミン 猫のポーズ"
+    ]
+   },
+   "en": {
+    "summary": "After 20 oblique reps to Dash and a cat stretch for the lats, they launch into a gym member skit",
+    "keywords": [
+     "obliques",
+     "Dash",
+     "cat pose",
+     "gym member"
+    ],
+    "queries": [
+     "Bamby obliques 20 reps",
+     "Hamin cat pose"
+    ]
+   },
+   "tw": {
+    "summary": "配合《Dash》做完20下腹斜肌訓練與伸展背闊肌的貓式後，成員們演起健身會員情境劇",
+    "keywords": [
+     "腹斜肌",
+     "Dash",
+     "貓式",
+     "會員"
+    ],
+    "queries": [
+     "斑比 腹斜肌20下",
+     "河玟 貓式"
+    ]
+   }
+  },
+  {
+   "start": 3404,
+   "ko": "은호가 갑자기 회원님 상황극을 하고 발레를 시작하기 전 바는 헬스장에서만 쓰는 게 아니냐고 놀란다",
+   "ja": {
+    "summary": "ウノが急に会員さまコントを始め、バレエ前にバーはジムだけで使うものではないのかと驚く",
+    "keywords": [
+     "会員さま",
+     "コント",
+     "バレエバー",
+     "バレエ"
+    ],
+    "queries": [
+     "ウノ 会員さま コント",
+     "バンビ バー ジム"
+    ]
+   },
+   "en": {
+    "summary": "Eunho suddenly starts a gym member skit, then gets surprised that a barre isn’t only used at the gym",
+    "keywords": [
+     "gym member",
+     "skit",
+     "ballet barre",
+     "ballet"
+    ],
+    "queries": [
+     "Eunho member skit",
+     "Bamby barre gym"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎突然演起會員情境劇，並在開始芭蕾前驚呼原來把杆不是只有健身房才有",
+    "keywords": [
+     "會員",
+     "情境劇",
+     "芭蕾把杆",
+     "芭蕾"
+    ],
+    "queries": [
+     "銀虎 會員情境劇",
+     "斑比 把杆 健身房"
+    ]
+   }
+  },
+  {
+   "start": 3456,
+   "ko": "하민 선생님이 발레 의상을 입고 등장해 턴아웃과 1번부터 5번 발 자세를 가르치고 은호가 골반이 아프다고 한다",
+   "ja": {
+    "summary": "ハミン先生がバレエ衣装で登場してターンアウトと1〜5番の足の位置を教え、ウノが股関節が痛いと訴える",
+    "keywords": [
+     "バレエ衣装",
+     "ターンアウト",
+     "足のポジション",
+     "股関節"
+    ],
+    "queries": [
+     "ハミン先生 バレエ レッスン",
+     "ウノ 骨盤 痛い"
+    ]
+   },
+   "en": {
+    "summary": "Teacher Hamin arrives in ballet attire to teach turnout and foot positions 1 to 5 while Eunho complains his hips hurt",
+    "keywords": [
+     "ballet outfit",
+     "turnout",
+     "foot positions",
+     "pelvis"
+    ],
+    "queries": [
+     "Hamin ballet lesson",
+     "Eunho hip pain"
+    ]
+   },
+   "tw": {
+    "summary": "河玟老師穿芭蕾服登場教外開與一到五號腳位，銀虎則哀號骨盆很痛",
+    "keywords": [
+     "芭蕾服",
+     "外開",
+     "腳位",
+     "骨盆"
+    ],
+    "queries": [
+     "河玟老師 芭蕾課",
+     "銀虎 骨盆痛"
+    ]
+   }
+  },
+  {
+   "start": 3655,
+   "ko": "하민이 쁠리에와 그랑쁠리에를 알려주자 은호가 플리냐며 말장난을 하고 금은동메달을 외친다",
+   "ja": {
+    "summary": "ハミンがプリエとグランプリエを教えると、ウノが「プリ？」とダジャレを言い金銀銅メダルを叫ぶ",
+    "keywords": [
+     "プリエ",
+     "グランプリエ",
+     "プリ",
+     "金銀銅メダル"
+    ],
+    "queries": [
+     "ハミン プリエ グランプリエ",
+     "ウノ 金メダル"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin teaches plié and grand plié, Eunho puns on “PLLI” and shouts out gold, silver, and bronze medals",
+    "keywords": [
+     "plié",
+     "grand plié",
+     "PLLI",
+     "medals"
+    ],
+    "queries": [
+     "Hamin plié",
+     "Eunho gold medal"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教起半蹲(plié)與大蹲(grand plié)，銀虎拿PLLI諧音接梗並大喊金銀銅牌",
+    "keywords": [
+     "plié",
+     "grand plié",
+     "PLLI",
+     "金銀銅牌"
+    ],
+    "queries": [
+     "河玟 plié",
+     "銀虎 金牌"
+    ]
+   }
+  },
+  {
+   "start": 3835,
+   "ko": "하민이 앙바, 앙아방, 앙오, 알라스공드 손동작을 가르치고 은호가 시범을 보이며 장난을 친다",
+   "ja": {
+    "summary": "ハミンがアンバ、アンナバン、アンオー、アラスゴンドの手の動きを教え、ウノが実演しながらふざける",
+    "keywords": [
+     "アンバ",
+     "アンナバン",
+     "アンオー",
+     "アラスゴンド"
+    ],
+    "queries": [
+     "ハミン バレエ 手の動き",
+     "ウノ アンバ 実演"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches the en bas, en avant, en haut, and à la seconde arm positions as Eunho fools around demonstrating",
+    "keywords": [
+     "en bas",
+     "en avant",
+     "en haut",
+     "à la seconde"
+    ],
+    "queries": [
+     "Hamin ballet arms",
+     "Eunho en bas demo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教起手位動作，銀虎邊示範邊調皮開玩笑",
+    "keywords": [
+     "en bas",
+     "en avant",
+     "en haut",
+     "à la seconde"
+    ],
+    "queries": [
+     "河玟 芭蕾手位",
+     "銀虎 示範"
+    ]
+   }
+  },
+  {
+   "start": 3995,
+   "ko": "하민이 발레 동작 퀴즈를 내고 은호가 고급 응용 동작이라며 발레파킹을 선보여 웃음을 준다",
+   "ja": {
+    "summary": "ハミンがバレエ動作クイズを出すと、ウノが高級応用動作だと言ってバレーパーキングを披露し笑わせる",
+    "keywords": [
+     "バレエクイズ",
+     "応用動作",
+     "バレーパーキング",
+     "愛嬌"
+    ],
+    "queries": [
+     "ウノ バレーパーキング",
+     "ハミン バレエ クイズ"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin quizzes them on ballet moves, Eunho shows off “valet parking” as an advanced variation for laughs",
+    "keywords": [
+     "ballet quiz",
+     "variation",
+     "valet parking",
+     "aegyo"
+    ],
+    "queries": [
+     "Eunho valet parking",
+     "Hamin ballet quiz"
+    ]
+   },
+   "tw": {
+    "summary": "河玟進行芭蕾動作抽考時，銀虎說是高級應用動作並做出「代客泊車」手勢引發爆笑",
+    "keywords": [
+     "芭蕾抽考",
+     "應用動作",
+     "代客泊車",
+     "撒嬌"
+    ],
+    "queries": [
+     "銀虎 代客泊車",
+     "河玟 芭蕾抽考"
+    ]
+   }
+  },
+  {
+   "start": 4120,
+   "ko": "하민이 쥬떼로 원 그리기를 가르치며 영어 선생님 콘셉트로 은호와 밤비 스튜던트를 훈육한다",
+   "ja": {
+    "summary": "ハミンがジュテで円を描く動きを教え、英語教師コンセプトでウノとバンビ生徒を指導する",
+    "keywords": [
+     "ジュテ",
+     "円描き",
+     "英語教師",
+     "スチューデント"
+    ],
+    "queries": [
+     "ハミン 英語 バレエ先生",
+     "ウノ アイムソーリー ティーチャー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches drawing circles with jeté while playing an English-speaking teacher scolding students Eunho and Bamby",
+    "keywords": [
+     "jeté",
+     "circle",
+     "English teacher",
+     "student"
+    ],
+    "queries": [
+     "Hamin English ballet teacher",
+     "Eunho sorry teacher"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教導用腳畫半圓，並切換成英語老師設定指導銀虎與斑比學生",
+    "keywords": [
+     "jeté",
+     "畫圓",
+     "英文老師",
+     "學生"
+    ],
+    "queries": [
+     "河玟 英文芭蕾老師",
+     "銀虎 對不起老師"
+    ]
+   }
+  },
+  {
+   "start": 4375,
+   "ko": "고난이도 꾸드삐에 동작을 배우며 은호와 밤비가 유창한 콩글리시와 따따마우스 상황극으로 웃음을 준다",
+   "ja": {
+    "summary": "高難度のクードゥピエを習いながら、ウノとバンビが流暢なカタカナ英語と「タタマウス」コントで笑わせる",
+    "keywords": [
+     "クードゥピエ",
+     "ブロークンイングリッシュ",
+     "タタマウス",
+     "キック"
+    ],
+    "queries": [
+     "ウノ タタマウス",
+     "バンビ バレエ プロデューサー"
+    ]
+   },
+   "en": {
+    "summary": "Learning the tough cou-de-pied move, Eunho and Bamby crack everyone up with broken English and a “Tattamouse” skit",
+    "keywords": [
+     "cou-de-pied",
+     "Konglish",
+     "Tattamouse",
+     "kick"
+    ],
+    "queries": [
+     "Eunho Tattamouse",
+     "Bamby ballet producer"
+    ]
+   },
+   "tw": {
+    "summary": "學習高難度動作時，銀虎與斑比用流利的韓式英文和「Tattamouse」情境劇逗笑眾人",
+    "keywords": [
+     "cou-de-pied",
+     "韓式英文",
+     "Tattamouse",
+     "踢腿"
+    ],
+    "queries": [
+     "銀虎 Tattamouse",
+     "斑比 芭蕾製作人"
+    ]
+   }
+  },
+  {
+   "start": 4560,
+   "ko": "하민이 바를 잡고 점프하는 동작을 시키며 밤비와 은호를 발레 콩쿠르 1등 유망주로 치켜세운다",
+   "ja": {
+    "summary": "ハミンがバーを使ったジャンプをさせつつ、バンビとウノをバレエコンクール優勝候補と褒めちぎる",
+    "keywords": [
+     "バレエジャンプ",
+     "コンクール",
+     "カルボナーラ",
+     "期待の星"
+    ],
+    "queries": [
+     "ハミン コンクール 1位",
+     "バンビ カルボナーラ 3人前"
+    ]
+   },
+   "en": {
+    "summary": "Hamin has them jump with the barre and hypes Bamby and Eunho as future ballet competition champions",
+    "keywords": [
+     "ballet jump",
+     "competition",
+     "carbonara",
+     "prodigy"
+    ],
+    "queries": [
+     "Hamin ballet competition",
+     "Bamby carbonara"
+    ]
+   },
+   "tw": {
+    "summary": "河玟要兩人扶著把杆跳躍，並猛誇斑比與銀虎是芭蕾大賽冠軍潛力股",
+    "keywords": [
+     "芭蕾跳躍",
+     "比賽",
+     "奶油培根麵",
+     "潛力股"
+    ],
+    "queries": [
+     "河玟 芭蕾大賽",
+     "斑比 奶油培根麵"
+    ]
+   }
+  },
+  {
+   "start": 4760,
+   "ko": "하민이 NCT 마크의 1999 힙레 챌린지를 가르쳐 주고 밤비가 음악이 나오자마자 독무를 춰서 천재성을 인정받는다",
+   "ja": {
+    "summary": "ハミンがNCTマークの「1999」ヒップレチャレンジを教え、バンビが曲が流れるなりソロで踊り天才と認められる",
+    "keywords": [
+     "1999チャレンジ",
+     "ヒップレ",
+     "マーク",
+     "ソロダンス"
+    ],
+    "queries": [
+     "ハミン 1999 ヒップレ",
+     "バンビ ソロダンス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches NCT Mark’s 1999 hiplet challenge, and Bamby impresses everyone with an instant solo dance",
+    "keywords": [
+     "1999 challenge",
+     "hiplet",
+     "Mark",
+     "solo dance"
+    ],
+    "queries": [
+     "Hamin 1999 hiplet",
+     "Bamby solo dance"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教起NCT Mark的《1999》嘻哈芭蕾挑戰，斑比音樂一下就獨舞獲得天才稱讚",
+    "keywords": [
+     "1999挑戰",
+     "嘻哈芭蕾",
+     "Mark",
+     "獨舞"
+    ],
+    "queries": [
+     "河玟 1999 嘻哈芭蕾",
+     "斑比 獨舞"
+    ]
+   }
+  },
+  {
+   "start": 5057,
+   "ko": "하민이 1999 챌린지 동작을 박자로 알려주며 겁먹지 말라고 하고 마지막은 프리스타일로 한 명씩 검사하겠다고 한다",
+   "ja": {
+    "summary": "ハミンが「1999」チャレンジの動きをカウントで教え、最後はフリースタイルで1人ずつチェックすると言う",
+    "keywords": [
+     "1999チャレンジ",
+     "カウント",
+     "キック",
+     "チェック"
+    ],
+    "queries": [
+     "ハミン 怖がらないで",
+     "ハミン バレエ フリースタイル"
+    ]
+   },
+   "en": {
+    "summary": "Hamin breaks down the 1999 challenge counts telling them not to be scared, announcing individual freestyle checks",
+    "keywords": [
+     "1999 challenge",
+     "count",
+     "kick",
+     "check"
+    ],
+    "queries": [
+     "Hamin don’t be scared",
+     "Hamin freestyle check"
+    ]
+   },
+   "tw": {
+    "summary": "河玟用拍子拆解《1999》挑戰動作要兩人別害怕，最後要一個個驗收即興動作",
+    "keywords": [
+     "1999挑戰",
+     "數拍",
+     "踢腿",
+     "驗收"
+    ],
+    "queries": [
+     "河玟 別害怕",
+     "河玟 即興驗收"
+    ]
+   }
+  },
+  {
+   "start": 5150,
+   "ko": "세 명이 1999 챌린지 합을 맞춘 뒤 하민, 밤비, 은호 순서로 개인 프리스타일 검사를 진행한다",
+   "ja": {
+    "summary": "3人で「1999」チャレンジを合わせた後、ハミン、バンビ、ウノの順で個人フリースタイルのチェックを行う",
+    "keywords": [
+     "1999チャレンジ",
+     "フリースタイル",
+     "チェック",
+     "白鳥"
+    ],
+    "queries": [
+     "ハミン 1999 実演",
+     "ウノ 白鳥 フリースタイル"
+    ]
+   },
+   "en": {
+    "summary": "After syncing the 1999 challenge together, Hamin, Bamby, and Eunho each perform their solo freestyle check",
+    "keywords": [
+     "1999 challenge",
+     "freestyle",
+     "check",
+     "swan"
+    ],
+    "queries": [
+     "Hamin 1999 demo",
+     "Eunho swan freestyle"
+    ]
+   },
+   "tw": {
+    "summary": "三人合跳《1999》挑戰後，依序進行河玟、斑比、銀虎的個人即興驗收",
+    "keywords": [
+     "1999挑戰",
+     "即興",
+     "驗收",
+     "天鵝"
+    ],
+    "queries": [
+     "河玟 1999 示範",
+     "銀虎 天鵝即興"
+    ]
+   }
+  },
+  {
+   "start": 5360,
+   "ko": "밤비가 엄마 데리러 왔다는 상황극과 물 쏟는 해프닝 속에서 Island 노래에 맞춰 자유 발레로 수업을 마무리한다",
+   "ja": {
+    "summary": "バンビの母が迎えに来たコントや水をこぼすハプニングの中、「Island」に合わせて自由バレエで授業を締めくくる",
+    "keywords": [
+     "Island",
+     "自由バレエ",
+     "水こぼす",
+     "コント"
+    ],
+    "queries": [
+     "バンビ Island 自由バレエ",
+     "ウノ 水こぼす"
+    ]
+   },
+   "en": {
+    "summary": "Amid Bamby’s “mom is picking me up” skit and a spilled water mishap, they end class freely dancing ballet to Island",
+    "keywords": [
+     "Island",
+     "free ballet",
+     "spill water",
+     "skit"
+    ],
+    "queries": [
+     "Bamby Island ballet",
+     "Eunho spilled water"
+    ]
+   },
+   "tw": {
+    "summary": "在斑比演起「媽媽來接我了」情境劇與打翻水的小插曲中，跟著《Island》自由跳芭蕾結束課程",
+    "keywords": [
+     "Island",
+     "自由芭蕾",
+     "打翻水",
+     "情境劇"
+    ],
+    "queries": [
+     "斑比 Island 自由芭蕾",
+     "銀虎 打翻水"
+    ]
+   }
+  },
+  {
+   "start": 5707,
+   "ko": "발레 수업을 마친 은호가 춤투 말실수를 하고 목살과 불닭 덕분에 발레 기운을 익혔다고 소감을 말한다",
+   "ja": {
+    "summary": "バレエ授業を終えたウノが「チュムトゥ」と噛み、豚首肉とブルダックのおかげでバレエの気を身につけたと語る",
+    "keywords": [
+     "チュムトゥ",
+     "言い間違い",
+     "モクサル",
+     "ブルダック"
+    ],
+    "queries": [
+     "ウノ チュムトゥ 言い間違い",
+     "ウノ モクサル ブルダック"
+    ]
+   },
+   "en": {
+    "summary": "After ballet class, Eunho slips up saying “chumtu” and credits pork neck and Buldak noodles for giving him ballet energy",
+    "keywords": [
+     "chumtu",
+     "slip of tongue",
+     "pork neck",
+     "Buldak"
+    ],
+    "queries": [
+     "Eunho chumtu slip",
+     "Eunho Buldak ballet"
+    ]
+   },
+   "tw": {
+    "summary": "結束芭蕾課後銀虎口誤說成「舞風(chumtu)」，並說多虧豬頸肉與火雞麵才有體力練芭蕾",
+    "keywords": [
+     "舞風",
+     "口誤",
+     "豬頸肉",
+     "火雞麵"
+    ],
+    "queries": [
+     "銀虎 口誤",
+     "銀虎 火雞麵 芭蕾"
+    ]
+   }
+  },
+  {
+   "start": 5909,
+   "ko": "하민이 은호에게 3세대 MC 진행을 시키고 발레 후 게임으로 황새 게임과 피카츄 배구, 육목 승패 이야기를 한다",
+   "ja": {
+    "summary": "ハミンがウノに3世代MCの進行を任せ、バレエ後のゲームとしてコウノトリゲームやピカチュウバレーの話をする",
+    "keywords": [
+     "3世代MC",
+     "コウノトリゲーム",
+     "ピカチュウバレー",
+     "六目"
+    ],
+    "queries": [
+     "ウノ 3世代 MC",
+     "バンビ ピカチュウバレー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks Eunho to host as a 3rd-gen MC while discussing stork game, Pikachu volleyball, and Connect6",
+    "keywords": [
+     "3rd-gen MC",
+     "stork game",
+     "Pikachu volleyball",
+     "Connect6"
+    ],
+    "queries": [
+     "Eunho 3rd-gen MC",
+     "Bamby Pikachu volleyball"
+    ]
+   },
+   "tw": {
+    "summary": "河玟要銀虎以第三代MC身分主持，並聊起鸛鳥遊戲、皮卡丘打排球與六子棋勝負",
+    "keywords": [
+     "第三代MC",
+     "鸛鳥遊戲",
+     "皮卡丘打排球",
+     "六子棋"
+    ],
+    "queries": [
+     "銀虎 第三代MC",
+     "斑比 皮卡丘打排球"
+    ]
+   }
+  },
+  {
+   "start": 6140,
+   "ko": "황새 게임 첫 판에서 밤비가 62m, 은호가 26m를 기록하고 하민이 76m를 가며 110m 기록 논란이 다시 불거진다",
+   "ja": {
+    "summary": "コウノトリゲーム1戦目でバンビが62m、ウノが26mを記録し、ハミンが76mを歩いて110m記録論争が再燃する",
+    "keywords": [
+     "コウノトリゲーム",
+     "62ボング",
+     "26ウノ",
+     "76ハミン"
+    ],
+    "queries": [
+     "バンビ コウノトリ 62m",
+     "ウノ コウノトリ 26m"
+    ]
+   },
+   "en": {
+    "summary": "In round 1 of the stork game, Bamby gets 62m and Eunho 26m, while Hamin reaches 76m reviving the 110m record debate",
+    "keywords": [
+     "stork game",
+     "62 Bonggu",
+     "26 Eunho",
+     "76 Hamin"
+    ],
+    "queries": [
+     "Bamby stork 62m",
+     "Eunho stork 26m"
+    ]
+   },
+   "tw": {
+    "summary": "鸛鳥遊戲第一局斑比走到62m、銀虎26m，河玟走到76m讓110m紀錄爭議再起",
+    "keywords": [
+     "鸛鳥遊戲",
+     "62 Bonggu",
+     "26銀虎",
+     "76河玟"
+    ],
+    "queries": [
+     "斑比 鸛鳥 62m",
+     "銀虎 鸛鳥 26m"
+    ]
+   }
+  },
+  {
+   "start": 6450,
+   "ko": "황새 게임 둘째 판에서 밤비가 79m로 신기록을 세우고 은호가 두 손으로 균형을 잡아 55m 신기록을 달성한다",
+   "ja": {
+    "summary": "コウノトリゲーム2戦目でバンビが79mの新記録を出し、ウノは両手でバランスを取って55mの新記録を達成する",
+    "keywords": [
+     "コウノトリゲーム",
+     "79ボング",
+     "55ウノ",
+     "新記録"
+    ],
+    "queries": [
+     "バンビ 79ボング",
+     "ウノ 55m 新記録"
+    ]
+   },
+   "en": {
+    "summary": "In round 2 of the stork game, Bamby sets a new 79m record and Eunho uses both hands to hit a personal best",
+    "keywords": [
+     "stork game",
+     "79 Bonggu",
+     "55 Eunho",
+     "new record"
+    ],
+    "queries": [
+     "Bamby 79 Bonggu",
+     "Eunho 55m record"
+    ]
+   },
+   "tw": {
+    "summary": "鸛鳥遊戲第二局斑比創下79m新紀錄，銀虎用雙手抓平衡刷新個人紀錄",
+    "keywords": [
+     "鸛鳥遊戲",
+     "79 Bonggu",
+     "55銀虎",
+     "新紀錄"
+    ],
+    "queries": [
+     "斑比 79 Bonggu",
+     "銀虎 新紀錄"
+    ]
+   }
+  },
+  {
+   "start": 6840,
+   "ko": "하민이 97m까지 갔다가 아깝게 실패하고 은호가 목표를 크게 잡으라는 명언을 남긴다",
+   "ja": {
+    "summary": "ハミンが97mまで行って惜しくも失敗し、ウノが目標は大きく持てという名言を残す",
+    "keywords": [
+     "コウノトリゲーム",
+     "97m",
+     "100m挑戦",
+     "名言"
+    ],
+    "queries": [
+     "ハミン コウノトリ 97m",
+     "ウノ 110 目標 名言"
+    ]
+   },
+   "en": {
+    "summary": "Hamin narrowly fails at 97m, and Eunho drops a quote about setting your goals high instead of capping yourself",
+    "keywords": [
+     "stork game",
+     "97m",
+     "100m challenge",
+     "quote"
+    ],
+    "queries": [
+     "Hamin stork 97m",
+     "Eunho goal quote"
+    ]
+   },
+   "tw": {
+    "summary": "河玟衝到97m可惜失敗，銀虎則留下要把目標訂大一點的名言",
+    "keywords": [
+     "鸛鳥遊戲",
+     "97m",
+     "100m挑戰",
+     "名言"
+    ],
+    "queries": [
+     "河玟 鸛鳥 97m",
+     "銀虎 目標名言"
+    ]
+   }
+  },
+  {
+   "start": 7097,
+   "ko": "은호가 황새 게임은 뒤로 갈수록 반동이 심해진다며 게임에 실망했다고 앞으로 안 하겠다고 한다",
+   "ja": {
+    "summary": "ウノがコウノトリゲームは後半ほど反動がきついと言い、ゲームに失望したからもうやらないと宣言する",
+    "keywords": [
+     "コウノトリゲーム",
+     "反動",
+     "諦め",
+     "失望"
+    ],
+    "queries": [
+     "ウノ コウノトリ やらない",
+     "ウノ ゲーム 失望"
+    ]
+   },
+   "en": {
+    "summary": "Eunho complains the recoil in the stork game gets worse near the end and declares he’s disappointed and quitting",
+    "keywords": [
+     "stork game",
+     "recoil",
+     "quit",
+     "disappointed"
+    ],
+    "queries": [
+     "Eunho quits stork game",
+     "Eunho disappointed"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎抱怨鸛鳥遊戲越後面反作用力越大，說對這遊戲很失望以後不玩了",
+    "keywords": [
+     "鸛鳥遊戲",
+     "反作用力",
+     "放棄",
+     "失望"
+    ],
+    "queries": [
+     "銀虎 不玩鸛鳥",
+     "銀虎 失望"
+    ]
+   }
+  },
+  {
+   "start": 7170,
+   "ko": "하민이 밤비와 은호에게 가위바위보를 연속으로 이겨 3코 기회를 얻고 마침내 황새 게임 100m를 돌파한다",
+   "ja": {
+    "summary": "ハミンがバンビとウノにじゃんけんで連勝して3回のチャンスを得て、ついにコウノトリゲームで100mを突破する",
+    "keywords": [
+     "コウノトリゲーム",
+     "じゃんけん",
+     "100m突破",
+     "100ハミン"
+    ],
+    "queries": [
+     "ハミン コウノトリ 100m 成功",
+     "ハミン 100ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wins rock-paper-scissors twice in a row against Bamby and Eunho for three more tries and finally clears 100m",
+    "keywords": [
+     "stork game",
+     "rock-paper-scissors",
+     "100m",
+     "100 Hamin"
+    ],
+    "queries": [
+     "Hamin stork 100m",
+     "Hamin 100 Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "河玟連贏斑比與銀虎猜拳獲得3次機會，終於在鸛鳥遊戲突破100m大關",
+    "keywords": [
+     "鸛鳥遊戲",
+     "猜拳",
+     "突破100m",
+     "100河玟"
+    ],
+    "queries": [
+     "河玟 鸛鳥 100m",
+     "河玟 100河玟"
+    ]
+   }
+  },
+  {
+   "start": 7500,
+   "ko": "3세대 MC 은호가 방송을 정리하고 고품격 캡쳐 타임에 이어 엔딩 곡으로 신곡 BBUU 크리스마스 버전을 소개한다",
+   "ja": {
+    "summary": "3世代MCウノが配信をまとめ、高品格スクショタイムに続いてエンディング曲「BBUU!」クリスマスバージョンを紹介する",
+    "keywords": [
+     "スクショタイム",
+     "BBUU",
+     "クリスマス",
+     "エンディング曲"
+    ],
+    "queries": [
+     "バンビ BBUUリスマス",
+     "ハミン 100ハミン ポーズ"
+    ]
+   },
+   "en": {
+    "summary": "3rd-gen MC Eunho wraps up the show, leading into a classy screenshot time and introducing BBUU! Christmas Version",
+    "keywords": [
+     "screenshot time",
+     "BBUU",
+     "Christmas",
+     "ending song"
+    ],
+    "queries": [
+     "Bamby BBUU Christmas",
+     "Hamin 100 pose"
+    ]
+   },
+   "tw": {
+    "summary": "第三代MC銀虎整理直播內容，在高格調截圖時間後介紹片尾曲《BBUU!》聖誕版",
+    "keywords": [
+     "截圖時間",
+     "BBUU",
+     "聖誕節",
+     "片尾曲"
+    ],
+    "queries": [
+     "斑比 BBUU聖誕版",
+     "河玟 100河玟姿勢"
+    ]
+   }
+  },
+  {
+   "start": 7645,
+   "ko": "BBUU 크리스마스 버전에 맞춰 발레를 응용해 놀다가 도은호 연기 칭찬과 함께 연말 인사를 하며 방송을 마친다",
+   "ja": {
+    "summary": "「BBUU!」クリスマスバージョンに合わせてバレエを応用して遊び、ド・ウノの演技への称賛と年末挨拶で締めくくる",
+    "keywords": [
+     "BBUU",
+     "クリスマス",
+     "バレエ応用",
+     "演技絶賛"
+    ],
+    "queries": [
+     "ド・ウノ この野郎",
+     "PLAVE エンディング 挨拶"
+    ]
+   },
+   "en": {
+    "summary": "They play around mixing ballet into BBUU! Christmas Version, wrapping up with praise for Do Eunho’s acting and year-end greetings",
+    "keywords": [
+     "BBUU",
+     "Christmas",
+     "ballet mix",
+     "acting praise"
+    ],
+    "queries": [
+     "Do Eunho acting",
+     "PLAVE ending greeting"
+    ]
+   },
+   "tw": {
+    "summary": "配合《BBUU!》聖誕版融入芭蕾動作玩鬧，並伴隨稱讚都銀虎演技的聲音與年末問候結束直播",
+    "keywords": [
+     "BBUU",
+     "聖誕節",
+     "芭蕾應用",
+     "演技稱讚"
+    ],
+    "queries": [
+     "都銀虎 演技",
+     "PLAVE 結尾問候"
     ]
    }
   }

@@ -2025,7 +2025,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎挑戰「為什麼 為什麼 為什麼?」節奏遊戲失敗，從諾亞那裡拿到80分",
+    "summary": "銀虎挑戰「Why?」節奏遊戲失敗，從諾亞那裡拿到80分",
     "keywords": [
      "為什麼為什麼為什麼",
      "節奏遊戲",
@@ -2251,14 +2251,14 @@
   },
   {
    "start": 7580,
-   "ko": "하민이 내일 밤 8시 위클리에서 공개되는 일본 활동 대비 콘텐츠 'A to T Japan'을 예고한다",
+   "ko": "하민이 위클리 스케줄에 올라온 일본 활동 대비 콘텐츠 'A to T Japan'이 내일 밤 8시에 공개된다고 예고한다",
    "ja": {
-    "summary": "ハミンが明日夜8時に公開される日本活動準備コンテンツ「A to T Japan」を予告する",
+    "summary": "ハミンが週間スケジュールで告知された日本活動準備コンテンツ「A to T Japan」を、明日夜8時公開だと予告する",
     "keywords": [
      "A to T Japan",
      "予告",
-     "Weverse",
-     "マズイない"
+     "マズイない",
+     "週間スケジュール"
     ],
     "queries": [
      "PLAVE A to T Japan",
@@ -2266,12 +2266,12 @@
     ]
    },
    "en": {
-    "summary": "Hamin previews “A to T Japan,” a Japan-prep variety show premiering tomorrow at 8 p.m",
+    "summary": "Hamin previews “A to T Japan,” a Japan-prep show set for 8 p.m. tomorrow on PLAVE’s weekly schedule",
     "keywords": [
      "A to T Japan",
      "preview",
-     "Weekly",
-     "Japanese"
+     "Japanese",
+     "weekly schedule"
     ],
     "queries": [
      "PLAVE A to T Japan",
@@ -2279,12 +2279,12 @@
     ]
    },
    "tw": {
-    "summary": "河玟預告將於明晚8點公開的日本活動準備節目「A to T Japan」",
+    "summary": "河玟預告週間行程表上公布的日本活動準備節目「A to T Japan」，將於明晚8點公開",
     "keywords": [
      "A to T Japan",
      "預告",
-     "Weekly",
-     "沒有不好吃"
+     "沒有不好吃",
+     "週間行程表"
     ],
     "queries": [
      "PLAVE A to T Japan",

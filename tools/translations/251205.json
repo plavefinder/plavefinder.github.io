@@ -3,6 +3,178 @@
  "date": "2025-12-05",
  "episodes": [
   {
+   "start": 408,
+   "ko": "멤버들이 데뷔 1000일을 맞아 성휘예고 강당에서 교복을 입었던 100일 방송을 회상하며 인사한다",
+   "ja": {
+    "summary": "メンバーがデビュー1000日を迎え、ソンフィ芸高の講堂で制服を着た100日配信を振り返りながら挨拶する",
+    "keywords": [
+     "1000日",
+     "100日特番",
+     "ソンフィ芸高",
+     "制服"
+    ],
+    "queries": [
+     "PLAVE デビュー 1000日",
+     "PLAVE 100日 特番"
+    ]
+   },
+   "en": {
+    "summary": "Celebrating their 1000th debut day, the members greet fans while recalling the 100-day live in Seonghwi Arts High uniforms",
+    "keywords": [
+     "1000 days",
+     "100-day special",
+     "Seonghwi Arts High",
+     "uniform"
+    ],
+    "queries": [
+     "PLAVE debut 1000 days",
+     "PLAVE 100-day special"
+    ]
+   },
+   "tw": {
+    "summary": "成員們迎來出道1000天，回顧當年穿制服在星輝藝高講堂進行的100天直播並打招呼",
+    "keywords": [
+     "1000天",
+     "100天特輯",
+     "星輝藝高",
+     "制服"
+    ],
+    "queries": [
+     "PLAVE 出道1000天",
+     "PLAVE 100天特輯"
+    ]
+   }
+  },
+  {
+   "start": 518,
+   "ko": "굴뚝 파티시에 아저씨와 은호 친구 테리, 므메미무가 등장해 1000일 축하 메시지를 전한다",
+   "ja": {
+    "summary": "煙突パティシエおじさんとウノの友人テリ、ムメミムが登場し、1000日のお祝いメッセージを届ける",
+    "keywords": [
+     "煙突おじさん",
+     "テリ",
+     "ムメミム",
+     "お祝い動画"
+    ],
+    "queries": [
+     "PLAVE 1000日 お祝い動画",
+     "ウノ テリ兄さん"
+    ]
+   },
+   "en": {
+    "summary": "Chimney patissier uncle, Eunho’s friend Terry, and MMMM appear to deliver 1000-day congratulatory messages",
+    "keywords": [
+     "chimney uncle",
+     "Terry",
+     "MMMM",
+     "congratulatory video"
+    ],
+    "queries": [
+     "PLAVE 1000 days video",
+     "Eunho Terry"
+    ]
+   },
+   "tw": {
+    "summary": "煙囪甜點師傅大叔、銀虎的朋友Terry與MMMM登場，送上出道1000天祝福訊息",
+    "keywords": [
+     "煙囪大叔",
+     "Terry",
+     "MMMM",
+     "祝福影片"
+    ],
+    "queries": [
+     "PLAVE 1000天 祝福影片",
+     "銀虎 Terry"
+    ]
+   }
+  },
+  {
+   "start": 642,
+   "ko": "아시아 투어를 함께한 밴드 세션 김수록, 신예찬, 김우영, 양현우가 1000일 축하 영상을 보낸다",
+   "ja": {
+    "summary": "アジアツアーを共にしたバンドメンバーのキム・スロク、シン・イェチャン、キム・ウヨン、ヤン・ヒョヌが1000日祝い動画を送る",
+    "keywords": [
+     "アジアツアー",
+     "バンドセッション",
+     "お祝い動画",
+     "キム・スロク"
+    ],
+    "queries": [
+     "PLAVE バンド お祝い動画",
+     "PLAVE アジアツアー バンド"
+    ]
+   },
+   "en": {
+    "summary": "Band session members Kim Surok, Shin Yechan, Kim Wooyoung, and Yang Hyunwoo send a 1000-day congratulatory video",
+    "keywords": [
+     "Asia tour",
+     "band session",
+     "congratulatory video",
+     "Kim Surok"
+    ],
+    "queries": [
+     "PLAVE band video",
+     "PLAVE Asia tour session"
+    ]
+   },
+   "tw": {
+    "summary": "一起參與亞洲巡演的樂團成員金水錄、申睿燦、金宇英、梁賢宇送上1000天祝福影片",
+    "keywords": [
+     "亞洲巡演",
+     "樂團",
+     "祝福影片",
+     "金水錄"
+    ],
+    "queries": [
+     "PLAVE 樂團 祝福影片",
+     "PLAVE 亞巡 樂團"
+    ]
+   }
+  },
+  {
+   "start": 780,
+   "ko": "예준과 하민이 드라마 김부장 이야기를 극찬하자 노아가 김부장으로 살아남기로 오해해 웃음을 준다",
+   "ja": {
+    "summary": "イェジュンとハミンがドラマ「キム部長」を絶賛すると、ノアが「キム部長として生き残る」と勘違いして笑わせる",
+    "keywords": [
+     "キム部長",
+     "リュ・スンリョン",
+     "キム・ナクス",
+     "ドラマ"
+    ],
+    "queries": [
+     "イェジュン ハミン キム部長",
+     "ノア キム部長 勘違い"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun and Hamin praise the drama Manager Kim, Noah mistakes its title for Surviving as Manager Kim",
+    "keywords": [
+     "Manager Kim",
+     "Ryu Seung-ryong",
+     "Kim Nak-su",
+     "drama"
+    ],
+    "queries": [
+     "Yejun Hamin Manager Kim",
+     "Noah Manager Kim mix-up"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與河玟大讚韓劇《金部長的故事》，諾亞卻誤聽成《以金部長身分存活》引發笑聲",
+    "keywords": [
+     "金部長",
+     "柳承龍",
+     "金樂洙",
+     "韓劇"
+    ],
+    "queries": [
+     "藝俊 河玟 金部長",
+     "諾亞 金部長 誤會"
+    ]
+   }
+  },
+  {
    "start": 956,
    "ko": "은호가 태풍상사를 폭풍상사로 잘못 말하자 노아와 하민이 장풍상사도 있냐며 놀린다",
    "ja": {
@@ -46,6 +218,350 @@
     "queries": [
      "銀虎 颱風商社",
      "銀虎 口誤 暴風商社"
+    ]
+   }
+  },
+  {
+   "start": 1024,
+   "ko": "연애 프로그램 누난 내게 여자야와 나는 솔로 이야기를 나누다 하민이 드라마 세계관을 통합한다",
+   "ja": {
+    "summary": "恋愛番組「お姉さんは僕にとって女だ」と「私はSOLO」の話から、ハミンがドラマの世界観を統合させる",
+    "keywords": [
+     "恋愛番組",
+     "私はSOLO",
+     "世界観統合",
+     "キム部長"
+    ],
+    "queries": [
+     "PLAVE 恋愛番組",
+     "ハミン 世界観 統合"
+    ]
+   },
+   "en": {
+    "summary": "While chatting about dating shows Noona Is a Woman to Me and I Am Solo, Hamin merges the drama universes together",
+    "keywords": [
+     "dating show",
+     "I Am Solo",
+     "universe merge",
+     "Manager Kim"
+    ],
+    "queries": [
+     "PLAVE dating shows",
+     "Hamin universe merge"
+    ]
+   },
+   "tw": {
+    "summary": "聊到戀愛綜藝《姊姊對我而言是女人》與《我是SOLO》時，河玟把韓劇世界觀全部融合在一起",
+    "keywords": [
+     "戀愛綜藝",
+     "我是SOLO",
+     "世界觀融合",
+     "金部長"
+    ],
+    "queries": [
+     "PLAVE 戀愛綜藝",
+     "河玟 世界觀融合"
+    ]
+   }
+  },
+  {
+   "start": 1177,
+   "ko": "노아가 새벽 ASMR 위버스 라이브에 은호가 오면 메기남이라며 오해를 부르고 하민이 멕이냐고 받아친다",
+   "ja": {
+    "summary": "ノアが深夜ASMRのWeverseライブにウノが来たらナマズ男だと誤解を招き、ハミンが「からかってるの？」と返す",
+    "keywords": [
+     "Weverseライブ",
+     "ASMR",
+     "ナマズ男",
+     "言葉遊び"
+    ],
+    "queries": [
+     "ノア ウノ ナマズ男",
+     "ハミン 言葉遊び"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls Eunho a “catfish guy” if he joins his late-night ASMR Weverse live, and Hamin chimes in with a pun",
+    "keywords": [
+     "Weverse live",
+     "ASMR",
+     "catfish guy",
+     "wordplay"
+    ],
+    "queries": [
+     "Noah Eunho catfish guy",
+     "Hamin wordplay"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說凌晨ASMR Weverse直播若銀虎進來會像「鯰魚男」，河玟立刻用雙關玩笑接梗",
+    "keywords": [
+     "Weverse直播",
+     "ASMR",
+     "鯰魚男",
+     "雙關"
+    ],
+    "queries": [
+     "諾亞 銀虎 鯰魚男",
+     "河玟 雙關"
+    ]
+   }
+  },
+  {
+   "start": 1290,
+   "ko": "하민이 이케아에 다녀온 이야기를 하며 노아, 예준, 은호와 핫도그와 닭 스테이크로 티격태격한다",
+   "ja": {
+    "summary": "ハミンがIKEAに行った話をし、ノア、イェジュン、ウノとホットドッグやチキンステーキで言い合う",
+    "keywords": [
+     "IKEA",
+     "ホットドッグ",
+     "チキンステーキ",
+     "アイス"
+    ],
+    "queries": [
+     "ハミン IKEA",
+     "PLAVE IKEA ホットドッグ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin talks about visiting IKEA and bickers with Noah, Yejun, and Eunho over hot dogs and chicken steak",
+    "keywords": [
+     "IKEA",
+     "hot dog",
+     "chicken steak",
+     "ice cream"
+    ],
+    "queries": [
+     "Hamin IKEA",
+     "PLAVE IKEA hot dog"
+    ]
+   },
+   "tw": {
+    "summary": "河玟分享去IKEA的事，並和諾亞、藝俊、銀虎為了熱狗與雞排拌嘴",
+    "keywords": [
+     "IKEA",
+     "熱狗",
+     "雞排",
+     "冰淇淋"
+    ],
+    "queries": [
+     "河玟 IKEA",
+     "PLAVE IKEA 熱狗"
+    ]
+   }
+  },
+  {
+   "start": 1362,
+   "ko": "예준이 세탁기 위 이케아 파란 가방에 비닐봉지를 모은다고 하자 은호는 종량제 봉투를 바로 쓴다고 한다",
+   "ja": {
+    "summary": "イェジュンが洗濯機の上のIKEA青い袋にビニール袋を集めていると言うと、ウノは指定ゴミ袋をすぐ使うと話す",
+    "keywords": [
+     "IKEA",
+     "ビニール袋",
+     "指定ゴミ袋",
+     "TMI"
+    ],
+    "queries": [
+     "イェジュン ビニール袋 集める",
+     "ウノ 指定ゴミ袋"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he stores plastic bags in a blue IKEA bag on his washer, while Eunho uses standard trash bags right away",
+    "keywords": [
+     "IKEA",
+     "plastic bags",
+     "trash bag",
+     "TMI"
+    ],
+    "queries": [
+     "Yejun plastic bags",
+     "Eunho trash bag"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說會把塑膠袋收在洗衣機上的IKEA藍色提袋裡，銀虎則說自己拿來當專用垃圾袋直接用掉",
+    "keywords": [
+     "IKEA",
+     "塑膠袋",
+     "垃圾袋",
+     "TMI"
+    ],
+    "queries": [
+     "藝俊 塑膠袋",
+     "銀虎 垃圾袋"
+    ]
+   }
+  },
+  {
+   "start": 1492,
+   "ko": "은호가 당일 충동적으로 복부 초음파와 갑상선 검사를 받았는데 모두 깔끔하게 나왔다고 한다",
+   "ja": {
+    "summary": "ウノがその日の思いつきで腹部エコーと甲状腺検査を受けたが、すべて問題なく綺麗だったと報告する",
+    "keywords": [
+     "健康診断",
+     "エコー",
+     "甲状腺",
+     "血液検査"
+    ],
+    "queries": [
+     "ウノ 健康診断",
+     "ウノ エコー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho spontaneously gets an abdominal ultrasound and thyroid check the same day, reporting all results came back clean",
+    "keywords": [
+     "health checkup",
+     "ultrasound",
+     "thyroid",
+     "blood test"
+    ],
+    "queries": [
+     "Eunho checkup",
+     "Eunho ultrasound"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎當天臨時起意去做腹部超音波與甲狀腺檢查，並開心地說結果一切正常",
+    "keywords": [
+     "健康檢查",
+     "超音波",
+     "甲狀腺",
+     "抽血檢查"
+    ],
+    "queries": [
+     "銀虎 健檢",
+     "銀虎 超音波"
+    ]
+   }
+  },
+  {
+   "start": 1581,
+   "ko": "은호가 초음파는 1년에 한 번 하면 좋다고 추천하고 멤버들이 종합검진을 받은 지 2년이 됐다고 이야기한다",
+   "ja": {
+    "summary": "ウノがエコーは年1回がいいと勧め、メンバーが人間ドックを受けてからもう2年経ったと話す",
+    "keywords": [
+     "人間ドック",
+     "エコー",
+     "内視鏡",
+     "おすすめ"
+    ],
+    "queries": [
+     "ノア 人間ドック 2年",
+     "ウノ 内視鏡 つらい"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recommends yearly ultrasounds, and the members realize it has been two years since their last comprehensive checkup",
+    "keywords": [
+     "checkup",
+     "ultrasound",
+     "endoscopy",
+     "recommend"
+    ],
+    "queries": [
+     "Noah checkup 2 years",
+     "Eunho endoscopy"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎建議超音波每年做一次，成員們也發現距離上次全身健檢已經過了兩年",
+    "keywords": [
+     "全身健檢",
+     "超音波",
+     "胃鏡",
+     "推薦"
+    ],
+    "queries": [
+     "諾亞 健檢 兩年",
+     "銀虎 胃鏡"
+    ]
+   }
+  },
+  {
+   "start": 1732,
+   "ko": "하민이 최근 읽은 책 이야기가 나오자 노아가 말이 늘었다며 감탄하고 은호가 책 제목을 잘못 짚는다",
+   "ja": {
+    "summary": "ハミンが最近読んだ本の話になり、ノアが話し方が上達したと感心する中、ウノが本のタイトルを間違える",
+    "keywords": [
+     "読書",
+     "Weverseラジオ",
+     "話し方",
+     "寝てた"
+    ],
+    "queries": [
+     "ハミン 本 おすすめ",
+     "ハミン 話し方変えただけ"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin mentions a book he read, Noah marvels at his improved speech while Eunho guesses the wrong book title",
+    "keywords": [
+     "reading",
+     "Weverse radio",
+     "tone of voice",
+     "fell asleep"
+    ],
+    "queries": [
+     "Hamin book rec",
+     "Hamin wrong title"
+    ]
+   },
+   "tw": {
+    "summary": "聊到河玟最近讀的書，諾亞感嘆他口才變好了，銀虎卻猜錯書名被懷疑打瞌睡",
+    "keywords": [
+     "閱讀",
+     "Weverse電台",
+     "說話方式",
+     "打瞌睡"
+    ],
+    "queries": [
+     "河玟 推薦書",
+     "河玟 書名猜錯"
+    ]
+   }
+  },
+  {
+   "start": 1812,
+   "ko": "하민은 휴가 때 비우는 시간을 보냈다고 하고 은호는 집에만 있으니 뭔가 해야 할 것 같은 압박감이 들었다고 한다",
+   "ja": {
+    "summary": "ハミンは休暇中を手放す時間にしたと言い、ウノは家にいるだけだと何かしなきゃと圧迫感を感じたと話す",
+    "keywords": [
+     "休暇",
+     "手放す",
+     "圧迫感",
+     "家こもり"
+    ],
+    "queries": [
+     "ハミン 休暇 手放す",
+     "ウノ 家 圧迫感"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he spent his vacation clearing his mind, while Eunho felt pressured to be productive while staying home",
+    "keywords": [
+     "vacation",
+     "letting go",
+     "pressure",
+     "staying home"
+    ],
+    "queries": [
+     "Hamin vacation",
+     "Eunho home pressure"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說假期過了放空沉澱的時間，銀虎則說一直待在家反而覺得應該做點什麼很有壓力",
+    "keywords": [
+     "假期",
+     "放空",
+     "壓力",
+     "宅在家"
+    ],
+    "queries": [
+     "河玟 假期 放空",
+     "銀虎 宅在家 壓力"
     ]
    }
   },
@@ -100,6 +616,829 @@
    }
   },
   {
+   "start": 2083,
+   "ko": "은호가 하민은 결국 1인자를 맡아야 한다고 하고 노아는 하민이 깜빡이를 켜고 끼어들어 도와준다고 한다",
+   "ja": {
+    "summary": "ウノはハミンが結局1番手を務めるべきだと話し、ノアはハミンがウインカーを出して割り込みフォローしてくれると言う",
+    "keywords": [
+     "固定MC",
+     "ウインカー",
+     "サポート"
+    ],
+    "queries": [
+     "ノア ハミン 割り込む",
+     "ウノ ハミン 1番手"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Hamin should eventually become the main MC, and Noah jokes Hamin signals before jumping in to help",
+    "keywords": [
+     "fixed MC",
+     "blinker",
+     "support"
+    ],
+    "queries": [
+     "Noah Hamin jump in",
+     "Eunho Hamin main MC"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎認為河玟最後還是得擔起主MC重任，諾亞則說河玟會先打方向燈再插話救場",
+    "keywords": [
+     "固定MC",
+     "方向燈",
+     "支援"
+    ],
+    "queries": [
+     "諾亞 河玟 插話",
+     "銀虎 河玟 主MC"
+    ]
+   }
+  },
+  {
+   "start": 2153,
+   "ko": "하민이 고정 시청을 강조하는 멘트로 라임을 살리자 멤버들이 말투만 바꿨을 뿐인데라며 감탄한다",
+   "ja": {
+    "summary": "ハミンが「固定視聴」を強調するコメントで韻を踏むと、メンバーが「話し方を変えただけなのに」と感心する",
+    "keywords": [
+     "固定MC",
+     "固定視聴",
+     "韻",
+     "話し方"
+    ],
+    "queries": [
+     "ハミン 固定 MC",
+     "ハミン 固定 ライム"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin drops a rhyme emphasizing tuned-in viewing, the members admire it saying he only changed his tone",
+    "keywords": [
+     "fixed MC",
+     "fixed viewing",
+     "rhyme",
+     "tone"
+    ],
+    "queries": [
+     "Hamin fixed MC",
+     "Hamin rhyme"
+    ]
+   },
+   "tw": {
+    "summary": "河玟用強調「鎖定收看」的台詞押韻，成員們驚嘆他「只是換個說話方式而已」",
+    "keywords": [
+     "固定MC",
+     "鎖定收看",
+     "押韻",
+     "說話方式"
+    ],
+    "queries": [
+     "河玟 固定MC",
+     "河玟 押韻"
+    ]
+   }
+  },
+  {
+   "start": 2265,
+   "ko": "은호가 하민의 멘트 타이밍을 야구 4번 타자에 비유하며 책으로 내달라고 부탁하고 노아가 공감한다",
+   "ja": {
+    "summary": "ウノがハミンのコメントのタイミングを野球の4番打者に例え、本にして出してほしいと頼みノアも共感する",
+    "keywords": [
+     "4番打者",
+     "野球",
+     "コメント",
+     "タイミング"
+    ],
+    "queries": [
+     "ウノ ハミン 4番打者",
+     "ハミン コメント センス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho compares Hamin’s comedic timing to a cleanup hitter and asks him to write a book about it as Noah agrees",
+    "keywords": [
+     "cleanup hitter",
+     "baseball",
+     "timing",
+     "comment"
+    ],
+    "queries": [
+     "Eunho Hamin 4th batter",
+     "Hamin comment sense"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎將河玟接梗的時機比喻成棒球第四棒，拜託他出書教學，諾亞也深表贊同",
+    "keywords": [
+     "第四棒",
+     "棒球",
+     "接梗",
+     "時機"
+    ],
+    "queries": [
+     "銀虎 河玟 第四棒",
+     "河玟 接梗"
+    ]
+   }
+  },
+  {
+   "start": 2368,
+   "ko": "예준이 휴가 중 용궁 친구들을 집에 불러 방어를 먹고 알곤이볶음을 소개하며 즐겁게 대화한다",
+   "ja": {
+    "summary": "イェジュンが休暇中に竜宮の友達を家に呼んでブリを食べ、アルゴニ炒めを紹介しながら楽しく話す",
+    "keywords": [
+     "竜宮の友達",
+     "ブリ",
+     "アルゴニ炒め",
+     "魚"
+    ],
+    "queries": [
+     "イェジュン ブリ モッパン",
+     "イェジュン アルゴニ炒め"
+    ]
+   },
+   "en": {
+    "summary": "Yejun talks about inviting his Dragon Palace friends over during vacation to eat yellowtail and introduces stir-fried fish roe",
+    "keywords": [
+     "Dragon Palace friends",
+     "yellowtail",
+     "stir-fried roe",
+     "fish"
+    ],
+    "queries": [
+     "Yejun yellowtail",
+     "Yejun fish roe"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說假期邀龍宮朋友來家裡吃鰤魚，並介紹了一家好吃的辣炒魚卵店",
+    "keywords": [
+     "龍宮朋友",
+     "鰤魚",
+     "辣炒魚卵",
+     "魚"
+    ],
+    "queries": [
+     "藝俊 鰤魚",
+     "藝俊 辣炒魚卵"
+    ]
+   }
+  },
+  {
+   "start": 2456,
+   "ko": "은호가 알곤이즘 드립을 치자 멤버들이 웃을 시간을 안 줬다며 놀리고 하민이 사석에서 쓰겠다고 한다",
+   "ja": {
+    "summary": "ウノが「アルゴニズム」とダジャレを言うと、笑う時間をくれなかったとからかわれ、ハミンがプライベートで使うと言う",
+    "keywords": [
+     "アルゴニズム",
+     "親父ギャグ",
+     "著作権",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ アルゴニズム",
+     "ハミン アルゴニズム"
+    ]
+   },
+   "en": {
+    "summary": "Eunho makes an “algonism” pun, getting teased for not giving time to laugh while Hamin asks to use it privately",
+    "keywords": [
+     "algonism",
+     "dad joke",
+     "copyright",
+     "pun"
+    ],
+    "queries": [
+     "Eunho algonism",
+     "Hamin algonism"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎講了「魚卵法(algonism)」冷笑話後被虧沒給時間笑，河玟說想私下拿去用",
+    "keywords": [
+     "魚卵法",
+     "冷笑話",
+     "版權",
+     "梗"
+    ],
+    "queries": [
+     "銀虎 魚卵法",
+     "河玟 魚卵法"
+    ]
+   }
+  },
+  {
+   "start": 2522,
+   "ko": "독감 예방주사를 맞았는지 이야기하다 노아가 독감은 이겨 버리겠다고 큰소리친다",
+   "ja": {
+    "summary": "インフルエンザの予防接種を受けたか話すうち、ノアがインフルエンザには勝ってみせると豪語する",
+    "keywords": [
+     "インフルエンザ",
+     "予防接種",
+     "抗体",
+     "勝つ"
+    ],
+    "queries": [
+     "ノア インフルエンザ 勝つ",
+     "ハミン 予防接種"
+    ]
+   },
+   "en": {
+    "summary": "While talking about whether they got their flu shots, Noah boasts that he will just beat the flu",
+    "keywords": [
+     "flu",
+     "vaccine",
+     "antibody",
+     "beat"
+    ],
+    "queries": [
+     "Noah beat the flu",
+     "Hamin flu shot"
+    ]
+   },
+   "tw": {
+    "summary": "聊到有沒有打流感疫苗時，諾亞放話說自己直接戰勝流感就好",
+    "keywords": [
+     "流感",
+     "疫苗",
+     "抗體",
+     "戰勝"
+    ],
+    "queries": [
+     "諾亞 戰勝流感",
+     "河玟 流感疫苗"
+    ]
+   }
+  },
+  {
+   "start": 2618,
+   "ko": "노아가 가습기를 틀어 독감을 이겨냈다고 하고 밤비와 예준은 비타민C 메가도스 비법을 공유한다",
+   "ja": {
+    "summary": "ノアが加湿器でインフルエンザに勝ったと言い、バンビとイェジュンはビタミンCのメガドース法を共有する",
+    "keywords": [
+     "インフルエンザ",
+     "加湿器",
+     "ビタミンC",
+     "メガドース"
+    ],
+    "queries": [
+     "ノア 風邪 予防",
+     "イェジュン メガドース"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he beat the flu with a humidifier, while Bamby and Yejun share their vitamin C megadose tips",
+    "keywords": [
+     "flu",
+     "humidifier",
+     "vitamin C",
+     "megadose"
+    ],
+    "queries": [
+     "Noah cold prevention",
+     "Yejun megadose"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說靠開加濕器戰勝了流感，斑比與藝俊則分享維他命C高劑量補充法",
+    "keywords": [
+     "流感",
+     "加濕器",
+     "維他命C",
+     "高劑量"
+    ],
+    "queries": [
+     "諾亞 預防感冒",
+     "藝俊 維他命C"
+    ]
+   }
+  },
+  {
+   "start": 2716,
+   "ko": "노아가 AI 제미나이를 언급하자 하민이 실제 친구나 재미있는 아이로 착각해 폭소를 유발한다",
+   "ja": {
+    "summary": "ノアがAIのGeminiに言及すると、ハミンが実在の友達や「面白い子」だと勘違いして爆笑を誘う",
+    "keywords": [
+     "Gemini",
+     "AI",
+     "面白い子",
+     "勘違い"
+    ],
+    "queries": [
+     "ハミン Gemini 勘違い",
+     "ノア Gemini"
+    ]
+   },
+   "en": {
+    "summary": "When Noah mentions AI Gemini, Hamin mistakes it for a real friend or a “funny kid,” sparking laughter",
+    "keywords": [
+     "Gemini",
+     "AI",
+     "funny kid",
+     "mix-up"
+    ],
+    "queries": [
+     "Hamin Gemini mix-up",
+     "Noah Gemini"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提到AI工具Gemini，河玟誤以為是現實朋友或「有趣的小孩」引發爆笑",
+    "keywords": [
+     "Gemini",
+     "AI",
+     "有趣的小孩",
+     "誤會"
+    ],
+    "queries": [
+     "河玟 Gemini 誤會",
+     "諾亞 Gemini"
+    ]
+   }
+  },
+  {
+   "start": 2873,
+   "ko": "노아가 갤럭시 폰 제미나이를 잘 쓴다고 하자 은호가 돈까스와 짜장면 칼로리 묻는 모습을 흉내 낸다",
+   "ja": {
+    "summary": "ノアがGalaxyスマホのGeminiを使いこなしていると言うと、ウノがトンカツとジャージャー麺のカロリーを聞く真似をする",
+    "keywords": [
+     "Galaxy",
+     "Gemini",
+     "トンカツ",
+     "ジャージャー麺"
+    ],
+    "queries": [
+     "ウノ ノア Gemini モノマネ",
+     "ノア Galaxy"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he uses Gemini on his Galaxy phone, and Eunho mimics him asking about tonkatsu and jajangmyeon calories",
+    "keywords": [
+     "Galaxy",
+     "Gemini",
+     "tonkatsu",
+     "jajangmyeon"
+    ],
+    "queries": [
+     "Eunho Noah Gemini impression",
+     "Noah Galaxy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說很常用Galaxy手機的Gemini，銀虎便模仿他問炸豬排和炸醬麵熱量的樣子",
+    "keywords": [
+     "Galaxy",
+     "Gemini",
+     "炸豬排",
+     "炸醬麵"
+    ],
+    "queries": [
+     "銀虎 模仿 諾亞 Gemini",
+     "諾亞 Galaxy"
+    ]
+   }
+  },
+  {
+   "start": 2969,
+   "ko": "비싼 사쏘몰 가격 이야기에 은호가 콘서트 이후 비싼 이유를 이해했다고 하고 노아는 선물 받아 먹는다고 한다",
+   "ja": {
+    "summary": "高価なサッソモールの価格の話に、ウノはコンサート後に高い理由が分かったと言い、ノアはもらい物だと言う",
+    "keywords": [
+     "サッソモール",
+     "ビタミン",
+     "価格",
+     "誕生日プレゼント"
+    ],
+    "queries": [
+     "ウノ サッソモール 高い理由",
+     "ノア サッソモール プレゼント"
+    ]
+   },
+   "en": {
+    "summary": "Talking about expensive Sassomol vitamins, Eunho says he understood the price after the concert, while Noah eats gifted ones",
+    "keywords": [
+     "Sassomol",
+     "vitamin",
+     "price",
+     "birthday gift"
+    ],
+    "queries": [
+     "Eunho Sassomol price",
+     "Noah Sassomol gift"
+    ]
+   },
+   "tw": {
+    "summary": "聊到昂貴的Sassomol維他命價格，銀虎說演唱會後懂了為何這麼貴，諾亞則說都是收到的禮物",
+    "keywords": [
+     "Sassomol",
+     "維他命",
+     "價格",
+     "生日禮物"
+    ],
+    "queries": [
+     "銀虎 Sassomol 價格",
+     "諾亞 Sassomol 禮物"
+    ]
+   }
+  },
+  {
+   "start": 3064,
+   "ko": "앙콘 타투 이야기에 밤비가 진짜 타투라 농담하자 노아가 아픔을 참는 도인 정신을 언급한다",
+   "ja": {
+    "summary": "アンコンのタトゥーの話でバンビが本物だと冗談を言うと、ノアが痛みに耐える道人の精神を語る",
+    "keywords": [
+     "アンコン",
+     "タトゥー",
+     "ヘナ",
+     "道人"
+    ],
+    "queries": [
+     "バンビ タトゥー 冗談",
+     "PLAVE アンコン タトゥー"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby jokes his encore concert tattoo is real, Noah brings up Bamby’s ascetic spirit of enduring pain",
+    "keywords": [
+     "encore concert",
+     "tattoo",
+     "henna",
+     "ascetic"
+    ],
+    "queries": [
+     "Bamby tattoo joke",
+     "PLAVE encore tattoo"
+    ]
+   },
+   "tw": {
+    "summary": "聊到安可演唱會刺青時斑比開玩笑說是真的，諾亞便提起他忍耐疼痛的修道精神",
+    "keywords": [
+     "安可演唱會",
+     "刺青",
+     "彩繪",
+     "修道人"
+    ],
+    "queries": [
+     "斑比 刺青 玩笑",
+     "PLAVE 安可 刺青"
+    ]
+   }
+  },
+  {
+   "start": 3114,
+   "ko": "밤비가 사우나 냉탕 폭포 아래에서 모르는 아저씨에게 끌려가 10초 이상 견딘 썰을 풀어 웃음을 준다",
+   "ja": {
+    "summary": "バンビがサウナの水風呂の滝の下で、知らないおじさんに引っ張られて10秒以上耐えた話を披露し笑わせる",
+    "keywords": [
+     "サウナ",
+     "水風呂",
+     "滝",
+     "おじさん"
+    ],
+    "queries": [
+     "バンビ サウナ 滝",
+     "バンビ 水鬼"
+    ]
+   },
+   "en": {
+    "summary": "Bamby makes everyone laugh with a story of a stranger pulling him under a sauna cold waterfall to endure over 10 seconds",
+    "keywords": [
+     "sauna",
+     "cold bath",
+     "waterfall",
+     "older man"
+    ],
+    "queries": [
+     "Bamby sauna waterfall",
+     "Bamby cold bath"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享在三溫暖冷水池瀑布下，被陌生大叔拉進去撐了十幾秒的趣事引發爆笑",
+    "keywords": [
+     "三溫暖",
+     "冷水池",
+     "瀑布",
+     "大叔"
+    ],
+    "queries": [
+     "斑比 三溫暖 瀑布",
+     "斑比 冷水池"
+    ]
+   }
+  },
+  {
+   "start": 3284,
+   "ko": "밤비가 폭포 훈련이 삼성 사람들도 하는 거라 하자 하민이 고양시 삼송 아니냐고 받아쳐 폭소한다",
+   "ja": {
+    "summary": "バンビが滝の訓練はサムスンの人もやっていると言うと、ハミンが「高陽市の三松？」とツッコミ爆笑する",
+    "keywords": [
+     "サムスン",
+     "三松",
+     "高陽市",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ハミン サムスン 三松",
+     "バンビ サムスン 精神力"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says Samsung people do waterfall training too, Hamin fires back asking if he means Samsong in Goyang",
+    "keywords": [
+     "Samsung",
+     "Samsong",
+     "Goyang",
+     "pun"
+    ],
+    "queries": [
+     "Hamin Samsung Samsong",
+     "Bamby waterfall training"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說瀑布訓練是三星人也會做的，河玟立刻吐槽「不是高陽市的三松嗎？」引起爆笑",
+    "keywords": [
+     "三星",
+     "三松",
+     "高陽市",
+     "雙關"
+    ],
+    "queries": [
+     "河玟 三星 三松",
+     "斑比 三星 精神力"
+    ]
+   }
+  },
+  {
+   "start": 3403,
+   "ko": "앙콘 12시 32분 엔딩 동선을 둘째 날 다 놓친 실수를 이야기하며 밤비와 노아가 당황한 순간을 재연한다",
+   "ja": {
+    "summary": "アンコン「12時32分」のエンディング動線を2日目に全員逃したミスを話し、バンビとノアが慌てた瞬間を再現する",
+    "keywords": [
+     "アンコン",
+     "12時32分",
+     "動線ミス",
+     "終電乗車"
+    ],
+    "queries": [
+     "PLAVE 12時32分 ミス",
+     "バンビ ノア アンコン ミス"
+    ]
+   },
+   "en": {
+    "summary": "They recount missing the ending blocking for 12:32 on day 2 of the encore concert, reenacting Bamby and Noah’s panic",
+    "keywords": [
+     "encore concert",
+     "12:32",
+     "blocking mistake",
+     "last train"
+    ],
+    "queries": [
+     "PLAVE 12:32 mistake",
+     "Bamby Noah encore"
+    ]
+   },
+   "tw": {
+    "summary": "聊到安可演唱會第二天全員錯過《12:32》結尾走位的失誤，並重現斑比與諾亞當時慌張的模樣",
+    "keywords": [
+     "安可演唱會",
+     "12:32",
+     "走位失誤",
+     "末班車"
+    ],
+    "queries": [
+     "PLAVE 12:32 失誤",
+     "斑比 諾亞 走位"
+    ]
+   }
+  },
+  {
+   "start": 3540,
+   "ko": "메리 플리스마스 영화에서 노아가 기차를 놓친 이유를 날쌘돌이 별명과 1초 만의 생각으로 해명한다",
+   "ja": {
+    "summary": "「Merry PLLIstmas」でノアが電車に乗り遅れた理由を、あだ名「俊足くん」と1秒の判断で弁明する",
+    "keywords": [
+     "Merry PLLIstmas",
+     "俊足くん",
+     "リレー",
+     "改造"
+    ],
+    "queries": [
+     "ノア あだ名 俊足くん",
+     "イェジュン リレー 改造"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains missing the train in Merry PLLIstmas using his “speedy” nickname and a one-second judgment call",
+    "keywords": [
+     "Merry PLLIstmas",
+     "speedy",
+     "relay",
+     "modified"
+    ],
+    "queries": [
+     "Noah speedy nickname",
+     "Yejun relay pun"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用「飛毛腿」綽號與一秒內的判斷力，解釋在《Merry PLLIstmas》錯過火車的原因",
+    "keywords": [
+     "Merry PLLIstmas",
+     "飛毛腿",
+     "接力賽",
+     "改造"
+    ],
+    "queries": [
+     "諾亞 飛毛腿",
+     "藝俊 接力賽 改造"
+    ]
+   }
+  },
+  {
+   "start": 3696,
+   "ko": "앙콘 가사 실수 토크에서 은호의 럴러브 발음과 하민의 일곱 번째 여름 랩 실수가 폭로된다",
+   "ja": {
+    "summary": "アンコンの歌詞ミス話で、ウノの「ラルラブ」という発音ミスとハミンの「7番目の夏」ラップミスが暴かれる",
+    "keywords": [
+     "歌詞ミス",
+     "WAY 4 LUV",
+     "ラルラブ",
+     "7番目の夏",
+     "6番目の夏"
+    ],
+    "queries": [
+     "ウノ ラルラブ",
+     "ハミン 7番目の夏"
+    ]
+   },
+   "en": {
+    "summary": "In the encore concert lyric mistake talk, Eunho’s “Lul-love” pronunciation slip and Hamin’s “The 7th Summer” rap error get exposed",
+    "keywords": [
+     "lyric mistake",
+     "WAY 4 LUV",
+     "Lul-love",
+     "7th Summer",
+     "6th Summer"
+    ],
+    "queries": [
+     "Eunho Lul-love",
+     "Hamin 7th Summer"
+    ]
+   },
+   "tw": {
+    "summary": "安可演唱會歌詞失誤話題中，銀虎的「Lul-love」發音失誤和河玟的「第七個夏天」饒舌失誤被爆出",
+    "keywords": [
+     "歌詞失誤",
+     "WAY 4 LUV",
+     "Lul-love",
+     "第七個夏天",
+     "第六個夏天"
+    ],
+    "queries": [
+     "銀虎 Lul-love",
+     "河玟 第七個夏天"
+    ]
+   }
+  },
+  {
+   "start": 3813,
+   "ko": "노아가 WAY 4 LUV 무도회 컨셉을 설명하며 자신의 MBTI가 ISFJ 잇프제임을 밝힌다",
+   "ja": {
+    "summary": "ノアがWAY 4 LUVの舞踏会コンセプトを説明しつつ、自分のMBTIがISFJ「イップジェ」だと明かす",
+    "keywords": [
+     "WAY 4 LUV",
+     "舞踏会",
+     "ISFJ",
+     "イップジェ",
+     "MBTI"
+    ],
+    "queries": [
+     "ノア MBTI イップジェ",
+     "ノア 舞踏会 コンセプト"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains the WAY 4 LUV masquerade ball concept and reveals his MBTI is ISFJ (“Itpeuje”)",
+    "keywords": [
+     "WAY 4 LUV",
+     "masquerade ball",
+     "ISFJ",
+     "Itpeuje",
+     "MBTI"
+    ],
+    "queries": [
+     "Noah MBTI ISFJ",
+     "Noah masquerade concept"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說明WAY 4 LUV舞會概念時，公開自己的MBTI是ISFJ「Itpeuje」",
+    "keywords": [
+     "WAY 4 LUV",
+     "舞會",
+     "ISFJ",
+     "Itpeuje",
+     "MBTI"
+    ],
+    "queries": [
+     "諾亞 MBTI ISFJ",
+     "諾亞 舞會概念"
+    ]
+   }
+  },
+  {
+   "start": 3920,
+   "ko": "멤버들이 각자 생각하는 무도회 가면 컨셉을 오페라 유령, 혼별왕, 고양이 특수부대원, 레슬링 가면으로 푼다",
+   "ja": {
+    "summary": "メンバーが各自の舞踏会仮面コンセプトをオペラ座の怪人、ホンビョルワン、猫の特殊部隊員、プロレス仮面と語る",
+    "keywords": [
+     "仮面コンセプト",
+     "ホンビョルワン",
+     "オペラ座の怪人",
+     "特殊部隊員",
+     "プロレス仮面"
+    ],
+    "queries": [
+     "バンビ ホンビョルワン",
+     "PLAVE 舞踏会 コンセプト"
+    ]
+   },
+   "en": {
+    "summary": "The members share their masquerade mask concepts: Phantom of the Opera, Honbyeolwang, cat special forces agent, and wrestling mask",
+    "keywords": [
+     "mask concept",
+     "Honbyeolwang",
+     "Phantom of the Opera",
+     "cat agent",
+     "wrestling mask"
+    ],
+    "queries": [
+     "Bamby Honbyeolwang",
+     "PLAVE masquerade concept"
+    ]
+   },
+   "tw": {
+    "summary": "成員們各自將舞會面具概念形容為歌劇魅影、獨星王、貓咪特種部隊與摔角面具",
+    "keywords": [
+     "面具概念",
+     "獨星王",
+     "歌劇魅影",
+     "特種部隊",
+     "摔角面具"
+    ],
+    "queries": [
+     "斑比 獨星王",
+     "PLAVE 舞會概念"
+    ]
+   }
+  },
+  {
+   "start": 4171,
+   "ko": "앙콘 신곡 힐리스 연습 중 다들 어려워했지만 노아만 처음부터 바로 타고 3트 만에 성공했다고 한다",
+   "ja": {
+    "summary": "アンコン新曲のヒーリーズ練習で全員苦戦したが、ノアだけ最初から乗れて3トライで成功したと話す",
+    "keywords": [
+     "ヒーリーズ",
+     "新曲練習",
+     "3トライ",
+     "MZ"
+    ],
+    "queries": [
+     "ノア ヒーリーズ",
+     "ノア 3トライ"
+    ]
+   },
+   "en": {
+    "summary": "Everyone struggled during Heelys practice for the encore concert’s new song, but Noah rode them right away and succeeded in 3 tries",
+    "keywords": [
+     "Heelys",
+     "new song practice",
+     "3 tries",
+     "MZ"
+    ],
+    "queries": [
+     "Noah Heelys",
+     "Noah 3 tries"
+    ]
+   },
+   "tw": {
+    "summary": "安可演唱會新歌暴走鞋練習時大家都覺得很難，只有諾亞一開始就會滑，3次嘗試就成功",
+    "keywords": [
+     "暴走鞋",
+     "新歌練習",
+     "3次成功",
+     "MZ"
+    ],
+    "queries": [
+     "諾亞 暴走鞋",
+     "諾亞 3次成功"
+    ]
+   }
+  },
+  {
    "start": 4236,
    "ko": "방송 내내 수줍게 웃던 노아가 크랙 때문에 보톡스를 맞았다가 얼굴 표정이 잘 안 지어진다고 고백한다",
    "ja": {
@@ -141,6 +1480,955 @@
     "queries": [
      "諾亞 肉毒桿菌",
      "諾亞 表情"
+    ]
+   }
+  },
+  {
+   "start": 4360,
+   "ko": "친구들이 웃지 말라 했다는 노아의 보톡스 썰에 멤버들이 순박하다며 폭소하고 웃는 연습을 시킨다",
+   "ja": {
+    "summary": "友達に笑うなと言われたというノアのボトックス話に、メンバーが素朴すぎると爆笑し笑顔の練習をさせる",
+    "keywords": [
+     "ボトックス",
+     "笑顔の練習",
+     "近所の天然兄さん",
+     "表情"
+    ],
+    "queries": [
+     "ノア ボトックス 笑顔",
+     "ハミン 笑顔練習"
+    ]
+   },
+   "en": {
+    "summary": "The members burst out laughing at Noah’s Botox story about friends telling him not to smile, calling him innocent and making him practice smiling",
+    "keywords": [
+     "Botox",
+     "smile practice",
+     "innocent",
+     "expression"
+    ],
+    "queries": [
+     "Noah Botox smile",
+     "Hamin smile practice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享朋友叫他別笑的肉毒桿菌趣事，成員們笑稱他太純樸並要他練習微笑",
+    "keywords": [
+     "肉毒桿菌",
+     "微笑練習",
+     "鄰家傻大哥",
+     "表情"
+    ],
+    "queries": [
+     "諾亞 肉毒桿菌 微笑",
+     "河玟 微笑練習"
+    ]
+   }
+  },
+  {
+   "start": 4564,
+   "ko": "하민이 주문 파트를 땡땡콤 밈인 줄 알고 언급하려다 안 좋은 말이라는 걸 알고 즉시 사과한다",
+   "ja": {
+    "summary": "ハミンが「MIROTIC」パートをテンテンコムというミームだと思い言及しかけ、悪い言葉だと知ってすぐ謝罪する",
+    "keywords": [
+     "呪文",
+     "テンテンコム",
+     "謝罪",
+     "インターネット",
+     "ミーム"
+    ],
+    "queries": [
+     "ハミン テンテンコム 謝罪",
+     "ハミン 呪文 ミーム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin almost mentions a “ttangttaengcom” meme for the MIROTIC part, then immediately apologizes upon learning it’s a bad term",
+    "keywords": [
+     "MIROTIC",
+     "ttangttaengcom",
+     "apology",
+     "internet",
+     "meme"
+    ],
+    "queries": [
+     "Hamin ttangttaengcom apology",
+     "Hamin MIROTIC meme"
+    ]
+   },
+   "tw": {
+    "summary": "河玟差點在《MIROTIC》橋段提到以為是迷因的「ttangttaengcom」，得知是不好的詞後立刻道歉",
+    "keywords": [
+     "咒文",
+     "ttangttaengcom",
+     "道歉",
+     "網路",
+     "迷因"
+    ],
+    "queries": [
+     "河玟 ttangttaengcom 道歉",
+     "河玟 咒文 迷因"
+    ]
+   }
+  },
+  {
+   "start": 4660,
+   "ko": "멤버들이 주문의 내 꿈속에 파트를 한 명씩 돌아가며 시범을 보이며 은호의 추가 옵션에 웃는다",
+   "ja": {
+    "summary": "メンバーが「MIROTIC」の「僕の夢の中」パートを1人ずつ実演し、ウノが勝手に追加したアレンジに笑う",
+    "keywords": [
+     "呪文",
+     "ダンス実演",
+     "クラック",
+     "オプション追加"
+    ],
+    "queries": [
+     "PLAVE 呪文 パート",
+     "ウノ 呪文 クラック"
+    ]
+   },
+   "en": {
+    "summary": "The members take turns demonstrating the “in my dream” part of MIROTIC, laughing at Eunho’s extra added move",
+    "keywords": [
+     "MIROTIC",
+     "choreography demo",
+     "crack",
+     "extra option"
+    ],
+    "queries": [
+     "PLAVE MIROTIC part",
+     "Eunho MIROTIC move"
+    ]
+   },
+   "tw": {
+    "summary": "成員們輪流示範《MIROTIC》「在我夢裡」橋段，並對銀虎自己多加的動作大笑",
+    "keywords": [
+     "咒文",
+     "舞蹈示範",
+     "crack",
+     "額外動作"
+    ],
+    "queries": [
+     "PLAVE 咒文 橋段",
+     "銀虎 咒文 動作"
+    ]
+   }
+  },
+  {
+   "start": 4774,
+   "ko": "주문 안무에서 밤비의 낮은 자세와 하민의 끈적한 그루브가 멋있다고 칭찬하며 보여 달라고 한다",
+   "ja": {
+    "summary": "「MIROTIC」の振付でバンビの低い姿勢とハミンのねっとりしたグルーヴがかっこいいと褒め、見せてほしいと頼む",
+    "keywords": [
+     "呪文",
+     "振付",
+     "グルーヴ",
+     "カタツムリ",
+     "低い姿勢"
+    ],
+    "queries": [
+     "ノア カタツムリ グルーヴ",
+     "ウノ バンビ 低い姿勢"
+    ]
+   },
+   "en": {
+    "summary": "They praise Bamby’s low stance and Hamin’s sticky groove in the MIROTIC choreography and ask them to show it",
+    "keywords": [
+     "MIROTIC",
+     "choreography",
+     "groove",
+     "snail",
+     "low stance"
+    ],
+    "queries": [
+     "Noah snail groove",
+     "Eunho Bamby low stance"
+    ]
+   },
+   "tw": {
+    "summary": "成員們稱讚斑比在《MIROTIC》編舞中的低姿勢與河玟黏膩的律動感很帥，並請他們示範",
+    "keywords": [
+     "咒文",
+     "編舞",
+     "律動感",
+     "蝸牛",
+     "低姿勢"
+    ],
+    "queries": [
+     "諾亞 蝸牛 律動",
+     "銀虎 斑比 低姿勢"
+    ]
+   }
+  },
+  {
+   "start": 4904,
+   "ko": "노아가 주문 안무에서 반대로 추던 멤버를 보고 다 틀렸다고 하소연하고 예준의 목놀림을 칭찬한다",
+   "ja": {
+    "summary": "ノアが「MIROTIC」の振付で逆に踊るメンバーを見て全部間違えたと訴え、イェジュンの首の使い方を絶賛する",
+    "keywords": [
+     "呪文",
+     "振付ミス",
+     "首の動き",
+     "レッドアイズ"
+    ],
+    "queries": [
+     "ノア 呪文 振付ミス",
+     "イェジュン 呪文 首"
+    ]
+   },
+   "en": {
+    "summary": "Noah complains he messed up the MIROTIC dance after seeing a member do it backward, then praises Yejun’s neck movement",
+    "keywords": [
+     "MIROTIC",
+     "dance mistake",
+     "neck move",
+     "Red Eyes"
+    ],
+    "queries": [
+     "Noah MIROTIC mistake",
+     "Yejun MIROTIC neck"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞訴苦說看到成員跳反害他《MIROTIC》全部跳錯，並稱讚藝俊的轉頭動作很厲害",
+    "keywords": [
+     "咒文",
+     "編舞失誤",
+     "轉頭動作",
+     "Red Eyes"
+    ],
+    "queries": [
+     "諾亞 咒文 失誤",
+     "藝俊 咒文 頸部"
+    ]
+   }
+  },
+  {
+   "start": 5016,
+   "ko": "은호가 주문 무대에서 카메라를 감으로 찾았다고 하고 하민은 자기 애드립을 노아 목소리로 착각한 댓글이 있었다고 한다",
+   "ja": {
+    "summary": "ウノは「MIROTIC」のステージでカメラを勘で見つけたと話し、ハミンは自分のアドリブをノアの声と勘違いしたコメントを紹介する",
+    "keywords": [
+     "呪文",
+     "カメラ",
+     "アドリブ",
+     "ジェスチャー"
+    ],
+    "queries": [
+     "ウノ カメラ 勘",
+     "ハミン アドリブ ノアの声"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he found the camera by instinct on the MIROTIC stage, while Hamin shares comments mistaking his ad-lib for Noah’s voice",
+    "keywords": [
+     "MIROTIC",
+     "camera",
+     "ad-lib",
+     "gesture"
+    ],
+    "queries": [
+     "Eunho camera instinct",
+     "Hamin ad-lib Noah voice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎表示《MIROTIC》舞台靠直覺找鏡頭，河玟則說有留言把他的即興演唱誤認成諾亞的聲音",
+    "keywords": [
+     "咒文",
+     "鏡頭",
+     "即興演唱",
+     "手勢"
+    ],
+    "queries": [
+     "銀虎 鏡頭 直覺",
+     "河玟 即興 諾亞聲音"
+    ]
+   }
+  },
+  {
+   "start": 5145,
+   "ko": "버스킹 커버 무대 토크에서 은호가 마지막 순서였던 소감을 말하고 노아에게 MC 자리를 추천한다",
+   "ja": {
+    "summary": "路上ライブ風カバーステージの話で、ウノが最後だった感想を語り、ノアにMCの席を勧める",
+    "keywords": [
+     "路上ライブ",
+     "カバーステージ",
+     "MCウノ",
+     "ラップ"
+    ],
+    "queries": [
+     "ウノ 路上ライブ 感想",
+     "MC ウノ"
+    ]
+   },
+   "en": {
+    "summary": "Talking about the busking cover stage, Eunho shares how it felt to go last and recommends Noah for the MC spot",
+    "keywords": [
+     "busking",
+     "cover stage",
+     "MC Eunho",
+     "rap"
+    ],
+    "queries": [
+     "Eunho busking thoughts",
+     "MC Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "聊到街頭演唱風翻唱舞台時，銀虎分享壓軸登場的心得，並推薦諾亞擔任MC",
+    "keywords": [
+     "街頭演唱",
+     "翻唱舞台",
+     "MC銀虎",
+     "饒舌"
+    ],
+    "queries": [
+     "銀虎 街頭演唱 心得",
+     "MC 銀虎"
+    ]
+   }
+  },
+  {
+   "start": 5255,
+   "ko": "노아가 베텔게우스 무대 렉 실수를 아쉬워하고 하민은 Hello 무대 중 긴장으로 손에 쥐가 났다고 한다",
+   "ja": {
+    "summary": "ノアが「ベテルギウス」のラグのミスを悔やみ、ハミンは「Hello」のステージ中に緊張で手がつったと明かす",
+    "keywords": [
+     "ベテルギウス",
+     "Hello",
+     "手がつる",
+     "コチョクドーム"
+    ],
+    "queries": [
+     "ノア ベテルギウス ラグ",
+     "ハミン Hello つる"
+    ]
+   },
+   "en": {
+    "summary": "Noah regrets the lag glitch during Betelgeuse, and Hamin reveals his hand cramped from nerves during the Hello stage",
+    "keywords": [
+     "Betelgeuse",
+     "Hello",
+     "hand cramp",
+     "Gocheok Dome"
+    ],
+    "queries": [
+     "Noah Betelgeuse lag",
+     "Hamin Hello cramp"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞惋惜Betelgeuse舞台延遲失誤，河玟則透露《Hello》舞台時太緊張到手抽筋",
+    "keywords": [
+     "Betelgeuse",
+     "Hello",
+     "手抽筋",
+     "高尺巨蛋"
+    ],
+    "queries": [
+     "諾亞 Betelgeuse 延遲",
+     "河玟 Hello 抽筋"
+    ]
+   }
+  },
+  {
+   "start": 5500,
+   "ko": "은호는 긴장하면 밥 먹을 때도 손이 떨린다고 하고 멤버들이 예준의 자작곡 무대를 CD 같았다고 극찬한다",
+   "ja": {
+    "summary": "ウノは緊張するとご飯を食べる時も手が震えると話し、メンバーはイェジュンの自作曲ステージをCDのようだと絶賛する",
+    "keywords": [
+     "手の震え",
+     "自作曲",
+     "CDライブ",
+     "振付"
+    ],
+    "queries": [
+     "ウノ ご飯 手の震え",
+     "イェジュン ライブ 絶賛"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says his hands shake even while eating when nervous, and the members praise Yejun’s self-composed stage as CD-like",
+    "keywords": [
+     "shaking hands",
+     "self-composed song",
+     "CD live",
+     "dance"
+    ],
+    "queries": [
+     "Eunho shaking hands eating",
+     "Yejun live praise"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說緊張時連吃飯手都會抖，成員們則大讚藝俊的自創曲舞台簡直像播CD一樣穩",
+    "keywords": [
+     "手抖",
+     "自創曲",
+     "CD現場",
+     "編舞"
+    ],
+    "queries": [
+     "銀虎 吃飯 手抖",
+     "藝俊 現場稱讚"
+    ]
+   }
+  },
+  {
+   "start": 5699,
+   "ko": "소고기 회식에서 노아가 지방 많은 고기를 먹고 토했던 일화를 털어놓자 은호가 안심과 새우살 조합을 추천한다",
+   "ja": {
+    "summary": "焼肉の打ち上げで脂身の多い牛肉を食べて吐いたノアの経験談に、ウノがヒレ肉とセウサルの組み合わせを勧める",
+    "keywords": [
+     "牛肉",
+     "霜降り",
+     "セウサル",
+     "ヒレ肉"
+    ],
+    "queries": [
+     "ノア 牛肉 吐く",
+     "ウノ セウサル 組み合わせ"
+    ]
+   },
+   "en": {
+    "summary": "After Noah shares how he once threw up from overly fatty beef, Eunho recommends combining tenderloin with ribeye cap",
+    "keywords": [
+     "beef",
+     "marbling",
+     "ribeye cap",
+     "tenderloin"
+    ],
+    "queries": [
+     "Noah beef throw up",
+     "Eunho ribeye cap combo"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享曾吃太油的牛肉吐過的經驗後，銀虎推薦菲力搭配肋眼上蓋肉的吃法",
+    "keywords": [
+     "牛肉",
+     "油花",
+     "肋眼上蓋肉",
+     "菲力"
+    ],
+    "queries": [
+     "諾亞 牛肉 吐",
+     "銀虎 菲力 推薦"
+    ]
+   }
+  },
+  {
+   "start": 5815,
+   "ko": "요구르트 회식 썰에서 밤비가 독한 요구르트를 마시자마자 예준 쪽으로 뿜어버려 서열이 밀렸다고 놀린다",
+   "ja": {
+    "summary": "ヨーグルト打ち上げの話で、バンビが強いヨーグルトを飲んだ瞬間イェジュンの方に吹き出してしまい序列が下がったとからかう",
+    "keywords": [
+     "ヨーグルト",
+     "吹き出す",
+     "序列整理",
+     "ミスト"
+    ],
+    "queries": [
+     "バンビ ヨーグルト 吹き出す",
+     "イェジュン バンビ ヨーグルト"
+    ]
+   },
+   "en": {
+    "summary": "They tease Bamby about losing his rank after spitting out strong yogurt drink straight toward Yejun at the dinner",
+    "keywords": [
+     "yogurt drink",
+     "spit out",
+     "ranking",
+     "mist"
+    ],
+    "queries": [
+     "Bamby yogurt spit",
+     "Yejun Bamby yogurt"
+    ]
+   },
+   "tw": {
+    "summary": "成員們調侃斑比在聚餐時一喝下烈性優酪乳飲就噴向藝俊，讓他的地位往後排",
+    "keywords": [
+     "優酪乳飲",
+     "噴出",
+     "地位排序",
+     "噴霧"
+    ],
+    "queries": [
+     "斑比 優酪乳飲 噴出",
+     "藝俊 斑比 優酪乳飲"
+    ]
+   }
+  },
+  {
+   "start": 5961,
+   "ko": "밤비가 소구르트와 고구르트로 재대결을 제안하자 멤버들이 고량주라는 뜻을 눈치채고 웃음을 터뜨린다",
+   "ja": {
+    "summary": "バンビがソグルトとコグルトでの再戦を提案すると、メンバーが高粱酒の意味に気づいて爆笑する",
+    "keywords": [
+     "ソグルト",
+     "コグルト",
+     "高粱酒",
+     "コヤン"
+    ],
+    "queries": [
+     "バンビ コグルト",
+     "PLAVE ソグルト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby proposes a rematch with “sogurt” and “gogurt,” making the members burst out laughing when they realize he means kaoliang liquor",
+    "keywords": [
+     "sogurt",
+     "gogurt",
+     "kaoliang liquor",
+     "Goyang"
+    ],
+    "queries": [
+     "Bamby gogurt",
+     "PLAVE sogurt"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提議用「燒格飲」與「高格飲」重賽，成員們發現他在說高粱酒後大笑",
+    "keywords": [
+     "燒格飲",
+     "高格飲",
+     "高粱酒",
+     "高陽"
+    ],
+    "queries": [
+     "斑比 高格飲",
+     "PLAVE 燒格飲"
+    ]
+   }
+  },
+  {
+   "start": 6070,
+   "ko": "연말 마니또를 뽑다 은호가 본인을 뽑아 다시 뽑고 12월 24일 크리스마스 라방에서 공개하기로 한다",
+   "ja": {
+    "summary": "年末マニトのくじでウノが自分を引いて引き直し、12月24日のクリスマス配信で公開することにする",
+    "keywords": [
+     "マニト",
+     "メモ",
+     "クリスマス",
+     "自分当選"
+    ],
+    "queries": [
+     "PLAVE マニト くじ",
+     "ウノ マニト 自分"
+    ]
+   },
+   "en": {
+    "summary": "During the year-end Secret Santa draw, Eunho pulls himself and redraws, deciding to reveal the results on December 24",
+    "keywords": [
+     "Secret Santa",
+     "note",
+     "Christmas",
+     "drew himself"
+    ],
+    "queries": [
+     "PLAVE Secret Santa draw",
+     "Eunho drew himself"
+    ]
+   },
+   "tw": {
+    "summary": "年末小天使抽籤時銀虎抽到自己只好重抽，並決定在12月24日聖誕直播公開",
+    "keywords": [
+     "小天使",
+     "紙條",
+     "聖誕節",
+     "抽到自己"
+    ],
+    "queries": [
+     "PLAVE 小天使 抽籤",
+     "銀虎 小天使 自己"
+    ]
+   }
+  },
+  {
+   "start": 6292,
+   "ko": "마니또 선물 금액을 정하다 은호가 작년에 밤비에게 받은 쓸데없는 오르골을 올해 써 보겠다고 한다",
+   "ja": {
+    "summary": "マニトのプレゼント予算を決めつつ、ウノが去年バンビにもらった要らないオルゴールを今年使ってみると話す",
+    "keywords": [
+     "マニト",
+     "プレゼント",
+     "オルゴール",
+     "10万ウォン"
+    ],
+    "queries": [
+     "ウノ バンビ オルゴール",
+     "ウノ 要らないもの"
+    ]
+   },
+   "en": {
+    "summary": "While setting the Secret Santa gift budget, Eunho says he will try using the useless music box Bamby gave him last year",
+    "keywords": [
+     "Secret Santa",
+     "gift",
+     "music box",
+     "100k won"
+    ],
+    "queries": [
+     "Eunho Bamby music box",
+     "Eunho useless gift"
+    ]
+   },
+   "tw": {
+    "summary": "決定小天使禮物預算時，銀虎說今年會試著用去年斑比送的沒用音樂盒",
+    "keywords": [
+     "小天使",
+     "禮物",
+     "音樂盒",
+     "10萬韓元"
+    ],
+    "queries": [
+     "銀虎 斑比 音樂盒",
+     "銀虎 沒用禮物"
+    ]
+   }
+  },
+  {
+   "start": 6520,
+   "ko": "도전 1000곡 코너에서 멤버들이 첫 곡으로 버추얼 아이돌을 부른 뒤 김태우의 사랑비를 열창한다",
+   "ja": {
+    "summary": "「挑戦1000曲」コーナーでメンバーが1曲目に「バーチャルアイドル」を歌い、続けてキム・テウの「Love Rain」を熱唱する",
+    "keywords": [
+     "挑戦1000曲",
+     "バーチャルアイドル",
+     "愛の雨",
+     "カラオケ"
+    ],
+    "queries": [
+     "PLAVE 挑戦1000曲",
+     "PLAVE 愛の雨"
+    ]
+   },
+   "en": {
+    "summary": "In the Challenge 1000 Songs segment, the members sing Virtual Idol first and passionately cover Kim Tae-woo’s Love Rain",
+    "keywords": [
+     "Challenge 1000 Songs",
+     "Virtual Idol",
+     "Love Rain",
+     "karaoke"
+    ],
+    "queries": [
+     "PLAVE Challenge 1000 Songs",
+     "PLAVE Love Rain"
+    ]
+   },
+   "tw": {
+    "summary": "在「挑戰1000首」單元中，成員們先唱《虛擬偶像》，接著熱唱金泰宇的《Love Rain》",
+    "keywords": [
+     "挑戰1000首",
+     "虛擬偶像",
+     "愛情雨",
+     "KTV"
+    ],
+    "queries": [
+     "PLAVE 挑戰1000首",
+     "PLAVE 愛情雨"
+    ]
+   }
+  },
+  {
+   "start": 6997,
+   "ko": "신성우의 서시를 다 같이 부르고 은호가 플레이브에게는 서시도 있고 서사도 있다고 말장난을 한다",
+   "ja": {
+    "summary": "シン・ソンウの「序詩」を全員で歌い、ウノがPLAVEには序詩もあれば叙事もあるとダジャレを言う",
+    "keywords": [
+     "序詩",
+     "シン・ソンウ",
+     "叙事",
+     "挑戦1000曲"
+    ],
+    "queries": [
+     "PLAVE 序詩 歌",
+     "ウノ 序詩 叙事"
+    ]
+   },
+   "en": {
+    "summary": "After singing Shin Sung-woo’s Preface together, Eunho makes a pun saying PLAVE has both a preface and a narrative",
+    "keywords": [
+     "Preface",
+     "Shin Sung-woo",
+     "narrative",
+     "Challenge 1000 Songs"
+    ],
+    "queries": [
+     "PLAVE Preface song",
+     "Eunho Preface pun"
+    ]
+   },
+   "tw": {
+    "summary": "全員合唱申成宇的《序詩》後，銀虎開雙關玩笑說PLAVE既有序詩也有敘事",
+    "keywords": [
+     "序詩",
+     "申成宇",
+     "敘事",
+     "挑戰1000首"
+    ],
+    "queries": [
+     "PLAVE 序詩 歌",
+     "銀虎 序詩 敘事"
+    ]
+   }
+  },
+  {
+   "start": 7189,
+   "ko": "죠지의 Boat를 부르던 멤버들이 가사를 잊어버리자 알곤이볶음과 예준을 회쳐먹자는 개사로 폭주한다",
+   "ja": {
+    "summary": "Georgeの「Boat」を歌っていたメンバーが歌詞を忘れ、アルゴニ炒めとイェジュンを刺身にして食べようと替え歌で暴走する",
+    "keywords": [
+     "Boat",
+     "アルゴニ炒め",
+     "替え歌"
+    ],
+    "queries": [
+     "PLAVE Boat アルゴニ",
+     "イェジュン 刺身にする"
+    ]
+   },
+   "en": {
+    "summary": "Forgetting the lyrics to George’s Boat, the members go wild improvising lyrics about stir-fried fish roe and slicing Yejun into sashimi",
+    "keywords": [
+     "Boat",
+     "stir-fried fish roe",
+     "parody lyrics"
+    ],
+    "queries": [
+     "PLAVE Boat fish roe",
+     "Yejun sashimi lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "唱George的《Boat》時成員們忘詞，開始亂改歌詞唱起辣炒魚卵跟把藝俊切生魚片吃",
+    "keywords": [
+     "Boat",
+     "辣炒魚卵",
+     "改詞"
+    ],
+    "queries": [
+     "PLAVE Boat 魚卵",
+     "藝俊 生魚片"
+    ]
+   }
+  },
+  {
+   "start": 7510,
+   "ko": "챌린지 코너에서 비비지 MANIAC, 카이 Wait on me, 도마, 라이즈 Siren까지 연달아 댄스를 선보인다",
+   "ja": {
+    "summary": "チャレンジコーナーでVIVIZ「MANIAC」、カイ「Wait on Me」、トマ、RIIZE「Siren」まで続けてダンスを披露する",
+    "keywords": [
+     "MANIAC",
+     "Wait On Me",
+     "トマ",
+     "Siren"
+    ],
+    "queries": [
+     "PLAVE チャレンジ",
+     "ウノ トマ チャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "In the challenge corner, they dance back-to-back to VIVIZ’s MANIAC, Kai’s Wait On Me, Doma, and RIIZE’s Siren",
+    "keywords": [
+     "MANIAC",
+     "Wait On Me",
+     "Doma",
+     "Siren"
+    ],
+    "queries": [
+     "PLAVE dance challenge",
+     "Eunho Doma challenge"
+    ]
+   },
+   "tw": {
+    "summary": "在挑戰單元中，成員們連續跳了VIVIZ《MANIAC》、KAI《Wait On Me》、Doma與RIIZE《Siren》",
+    "keywords": [
+     "MANIAC",
+     "Wait On Me",
+     "Doma",
+     "Siren"
+    ],
+    "queries": [
+     "PLAVE 舞蹈挑戰",
+     "銀虎 Doma 挑戰"
+    ]
+   }
+  },
+  {
+   "start": 7920,
+   "ko": "은호가 발렌타인 방송에서 불렀던 제프 버넷의 Call You Mine을 고급 MR로 불러 감미로운 무대를 꾸민다",
+   "ja": {
+    "summary": "ウノがバレンタイン配信で歌ったジェフ・バーネットの「Call You Mine」を高級MRで披露し、甘いステージを届ける",
+    "keywords": [
+     "Call You Mine",
+     "ジェフ・バーネット",
+     "高級MR",
+     "ライブ"
+    ],
+    "queries": [
+     "ウノ Call You Mine",
+     "ウノ 高級 MR"
+    ]
+   },
+   "en": {
+    "summary": "Eunho performs Jeff Bernat’s Call You Mine, which he sang on Valentine’s Day, with a fancy backing track",
+    "keywords": [
+     "Call You Mine",
+     "Jeff Bernat",
+     "fancy MR",
+     "live"
+    ],
+    "queries": [
+     "Eunho Call You Mine",
+     "Eunho fancy MR"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎用高級伴奏演唱他在情人節直播唱過的Jeff Bernat《Call You Mine》，帶來甜美舞台",
+    "keywords": [
+     "Call You Mine",
+     "Jeff Bernat",
+     "高級伴奏",
+     "現場"
+    ],
+    "queries": [
+     "銀虎 Call You Mine",
+     "銀虎 高級伴奏"
+    ]
+   }
+  },
+  {
+   "start": 8180,
+   "ko": "도전 1000곡에서 넬의 기억을 걷는 시간을 부르며 박자를 가지고 논다는 칭찬이 나온다",
+   "ja": {
+    "summary": "「挑戦1000曲」でNellの「記憶を歩く時間」を歌い、リズムを操っているという称賛の声が上がる",
+    "keywords": [
+     "Nell",
+     "記憶を歩く時間",
+     "リズム",
+     "挑戦1000曲"
+    ],
+    "queries": [
+     "PLAVE 記憶を歩く時間",
+     "PLAVE Nell 歌"
+    ]
+   },
+   "en": {
+    "summary": "Singing Nell’s Time Walking Through Memories in Challenge 1000 Songs, they get praised for playing with the beat",
+    "keywords": [
+     "Nell",
+     "Time Walking Through Memories",
+     "beat",
+     "Challenge 1000 Songs"
+    ],
+    "queries": [
+     "PLAVE Time Walking Through Memories",
+     "PLAVE Nell"
+    ]
+   },
+   "tw": {
+    "summary": "在挑戰1000首中演唱Nell的《走在記憶中的時間》，被稱讚很會玩弄節奏",
+    "keywords": [
+     "Nell",
+     "走在記憶中的時間",
+     "節奏",
+     "挑戰1000首"
+    ],
+    "queries": [
+     "PLAVE 走在記憶中的時間",
+     "PLAVE Nell"
+    ]
+   }
+  },
+  {
+   "start": 8470,
+   "ko": "마지막 곡으로 I Just Love Ya를 앵앵콘처럼 열창하며 1000일 축하와 애드리브로 분위기를 띄운다",
+   "ja": {
+    "summary": "最後の曲「I Just Love Ya」をアンアンコンのように熱唱し、1000日祝いとアドリブで会場を盛り上げる",
+    "keywords": [
+     "I Just Love Ya",
+     "アンアンコン",
+     "1000日",
+     "アドリブ"
+    ],
+    "queries": [
+     "PLAVE I Just Love Ya",
+     "PLAVE アンアンコン"
+    ]
+   },
+   "en": {
+    "summary": "They passionately sing I Just Love Ya like an encore-encore concert, hyping the mood with 1000-day cheers and ad-libs",
+    "keywords": [
+     "I Just Love Ya",
+     "encore-encore",
+     "1000 days",
+     "ad-lib"
+    ],
+    "queries": [
+     "PLAVE I Just Love Ya",
+     "PLAVE 1000 days"
+    ]
+   },
+   "tw": {
+    "summary": "最後一首像安安可演唱會般熱唱《I Just Love Ya》，用1000天祝福與即興互動炒熱氣氛",
+    "keywords": [
+     "I Just Love Ya",
+     "安安可",
+     "1000天",
+     "即興"
+    ],
+    "queries": [
+     "PLAVE I Just Love Ya",
+     "PLAVE 1000天"
+    ]
+   }
+  },
+  {
+   "start": 8700,
+   "ko": "캡처 타임 후 마지막 곡으로 BBUU! 크리스마스 버전이 깜짝 공개되며 다음 날 발매 소식을 전한다",
+   "ja": {
+    "summary": "スクショタイムの後、最後の曲として「BBUU!」クリスマスバージョンがサプライズ公開され、翌日のリリースを告知する",
+    "keywords": [
+     "BBUU",
+     "クリスマスバージョン",
+     "サプライズリリース",
+     "スクショタイム"
+    ],
+    "queries": [
+     "PLAVE BBUU クリスマス",
+     "PLAVE 1000日 エンディング"
+    ]
+   },
+   "en": {
+    "summary": "After screenshot time, the Christmas version of BBUU! is surprise-revealed as the final song, announcing its release the next day",
+    "keywords": [
+     "BBUU",
+     "Christmas version",
+     "surprise release",
+     "screenshot time"
+    ],
+    "queries": [
+     "PLAVE BBUU Christmas",
+     "PLAVE 1000 days ending"
+    ]
+   },
+   "tw": {
+    "summary": "截圖時間後驚喜公開最後一首《BBUU!》聖誕版，並宣布隔天正式發行",
+    "keywords": [
+     "BBUU",
+     "聖誕版",
+     "驚喜發行",
+     "截圖時間"
+    ],
+    "queries": [
+     "PLAVE BBUU 聖誕版",
+     "PLAVE 1000天 結尾"
     ]
    }
   }

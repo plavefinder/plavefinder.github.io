@@ -3,6 +3,999 @@
  "date": "2025-12-18",
  "episodes": [
   {
+   "start": 228,
+   "ko": "노아가 피카츄 배구에서 진 밤비와 하민이 몰래 연습할 것이라며 연습하면 치사한 거라고 놀린다",
+   "ja": {
+    "summary": "ピカチュウバレーで負けたバンビとハミンがこっそり練習するだろうと言い、ノアが「練習するのはずるい」とからかう",
+    "keywords": [
+     "ピカチュウバレー",
+     "練習",
+     "ずるい"
+    ],
+    "queries": [
+     "ノア ピカチュウバレー 練習",
+     "ノア バンビ ハミン ピカチュウバレー"
+    ]
+   },
+   "en": {
+    "summary": "Noah teases Bamby and Hamin after their Pikachu Volleyball loss, saying they will secretly practice and that practicing is unfair",
+    "keywords": [
+     "Pikachu Volleyball",
+     "practice",
+     "unfair"
+    ],
+    "queries": [
+     "Noah Pikachu Volleyball practice",
+     "Noah Bamby Hamin Pikachu Volleyball"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞調侃在皮卡丘打排球輸掉的斑比和河玟一定會偷偷練習，還說練習就是耍賴",
+    "keywords": [
+     "皮卡丘打排球",
+     "練習",
+     "耍賴"
+    ],
+    "queries": [
+     "諾亞 皮卡丘打排球 練習",
+     "諾亞 斑比 河玟 皮卡丘打排球"
+    ]
+   }
+  },
+  {
+   "start": 404,
+   "ko": "노아가 낮잠 자다 멤버들의 피카츄 배구 소리에 깼지만 문 닫기 귀찮아 못 잤다고 한다",
+   "ja": {
+    "summary": "昼寝中にメンバーのピカチュウバレーの声で起きたが、ドアを閉めるのが面倒で寝直せなかったとノアが話す",
+    "keywords": [
+     "昼寝",
+     "ピカチュウバレー",
+     "面倒",
+     "目を閉じる"
+    ],
+    "queries": [
+     "ノア 昼寝 ピカチュウバレー",
+     "イェジュン 目を閉じる 疲労回復"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he woke up from his nap to the members playing Pikachu Volleyball, but he couldn’t fall back asleep because closing the door felt too bothersome",
+    "keywords": [
+     "nap",
+     "Pikachu Volleyball",
+     "lazy",
+     "closing eyes"
+    ],
+    "queries": [
+     "Noah nap Pikachu Volleyball",
+     "Yejun closing eyes recovery"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說午睡時被成員玩皮卡丘打排球的聲音吵醒，但因為懶得去關門，結果沒能睡好",
+    "keywords": [
+     "午睡",
+     "皮卡丘打排球",
+     "懶得",
+     "閉眼"
+    ],
+    "queries": [
+     "諾亞 午睡 皮卡丘打排球",
+     "藝俊 閉眼 恢復疲勞"
+    ]
+   }
+  },
+  {
+   "start": 491,
+   "ko": "밤비가 버블로 피카츄 배구 연습을 공개하자 은호가 하민에게 져서 자존심이 많이 상했을 거라고 한다",
+   "ja": {
+    "summary": "バンビがBubbleでピカチュウバレーの練習を公開し、ハミンに負けてかなりプライドが傷ついたはずだとウノが話す",
+    "keywords": [
+     "ピカチュウバレー",
+     "練習",
+     "プライド",
+     "Bubble"
+    ],
+    "queries": [
+     "ウノ バンビ プライド",
+     "ノア バンビ 練習 公開"
+    ]
+   },
+   "en": {
+    "summary": "After Bamby posts his Pikachu Volleyball practice on Bubble, Eunho says Bamby’s pride must have been badly hurt from losing to Hamin",
+    "keywords": [
+     "Pikachu Volleyball",
+     "practice",
+     "pride",
+     "Bubble"
+    ],
+    "queries": [
+     "Eunho Bamby pride",
+     "Noah Bamby practice Bubble"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在Bubble公開自己練習皮卡丘打排球後，銀虎說他輸給河玟一定傷透了自尊心",
+    "keywords": [
+     "皮卡丘打排球",
+     "練習",
+     "自尊心",
+     "Bubble"
+    ],
+    "queries": [
+     "銀虎 斑比 自尊心",
+     "諾亞 斑比 練習 公開"
+    ]
+   }
+  },
+  {
+   "start": 572,
+   "ko": "노아와 은호가 최근 하민의 폼이 올랐다며 대기실 성대모사와 웃긴 표정, 밤비와의 잽잽을 폭로한다",
+   "ja": {
+    "summary": "最近ハミンの調子がいいとノアとウノが話し、楽屋でのモノマネや変顔、バンビとのシャドーボクシングを明かす",
+    "keywords": [
+     "モノマネ",
+     "変顔",
+     "シャドーボクシング"
+    ],
+    "queries": [
+     "ノア ハミン モノマネ",
+     "ノア ウノ ハミン バンビ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho say Hamin has been on a roll lately and spill about his waiting room impressions, funny faces, and shadowboxing with Bamby",
+    "keywords": [
+     "impression",
+     "funny face",
+     "shadowboxing"
+    ],
+    "queries": [
+     "Noah Hamin impression",
+     "Noah Eunho Hamin Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎說河玟最近狀態很好，還爆料他在休息室模仿聲音、做鬼臉以及和斑比對打拳擊的趣事",
+    "keywords": [
+     "模仿聲音",
+     "鬼臉",
+     "拳擊"
+    ],
+    "queries": [
+     "諾亞 河玟 模仿聲音",
+     "諾亞 銀虎 河玟 斑比"
+    ]
+   }
+  },
+  {
+   "start": 670,
+   "ko": "예준과 은호가 하민에게 유튜브 쇼츠로 배운 주먹 쥐는 법과 리버샷을 시범 보이며 얘기한다",
+   "ja": {
+    "summary": "ハミンからYouTubeショートで学んだ拳の握り方とレバーショットを、イェジュンとウノが実演しながら話す",
+    "keywords": [
+     "拳の握り方",
+     "YouTube",
+     "レバーショット",
+     "ボクシング"
+    ],
+    "queries": [
+     "イェジュン ハミン 拳の握り方",
+     "イェジュン レバーショット"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Eunho demonstrate how to make a fist and throw a liver shot that they learned from Hamin via YouTube Shorts",
+    "keywords": [
+     "fist",
+     "YouTube Shorts",
+     "liver shot",
+     "boxing"
+    ],
+    "queries": [
+     "Yejun Hamin fist",
+     "Yejun liver shot"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和銀虎邊示範邊聊起從河玟那裡學來的YouTube短片握拳法與肝臟打擊",
+    "keywords": [
+     "握拳法",
+     "YouTube短片",
+     "肝臟打擊",
+     "拳擊"
+    ],
+    "queries": [
+     "藝俊 河玟 握拳法",
+     "藝俊 肝臟打擊"
+    ]
+   }
+  },
+  {
+   "start": 796,
+   "ko": "멤버들이 BBUU!의 빌보드코리아 핫100 1위와 글로벌 200 170위 달성 소식을 기뻐한다",
+   "ja": {
+    "summary": "「BBUU!」がBillboard Korea Hot 100で1位、Global 200で170位になったニュースをメンバーたちが喜ぶ",
+    "keywords": [
+     "ビルボード",
+     "BBUU",
+     "Hot100",
+     "1位",
+     "Global200"
+    ],
+    "queries": [
+     "PLAVE ビルボード 1位",
+     "BBUU ビルボードコリア Hot100"
+    ]
+   },
+   "en": {
+    "summary": "The members celebrate the news that “BBUU!” ranked 1st on the Billboard Korea Hot 100 and 170th on the Billboard Global 200",
+    "keywords": [
+     "Billboard",
+     "BBUU",
+     "Hot 100",
+     "1st place",
+     "Global 200"
+    ],
+    "queries": [
+     "PLAVE Billboard 1st",
+     "BBUU Billboard Korea Hot 100"
+    ]
+   },
+   "tw": {
+    "summary": "成員們開心慶祝《BBUU!》奪下Billboard Korea Hot 100第1名以及Global 200第170名",
+    "keywords": [
+     "告示牌",
+     "BBUU",
+     "Hot100",
+     "第1名",
+     "Global200"
+    ],
+    "queries": [
+     "PLAVE 告示牌 第1名",
+     "BBUU 告示牌韓國 Hot100"
+    ]
+   }
+  },
+  {
+   "start": 867,
+   "ko": "은호가 빌보드 차트인 소감을 영어로 말하자 노아가 영어만 하면 톤이 내려간다고 놀린다",
+   "ja": {
+    "summary": "ウノがビルボードランクインの感想を英語で話すと、英語になると声のトーンが下がるとノアがからかう",
+    "keywords": [
+     "ビルボード",
+     "英語感想",
+     "トーンダウン"
+    ],
+    "queries": [
+     "ウノ ビルボード 英語 感想",
+     "ノア ウノ 英語 トーン"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho gives his Billboard chart-in thank-you speech in English, Noah teases him that his voice drops several tones whenever he speaks English",
+    "keywords": [
+     "Billboard",
+     "English speech",
+     "lower tone"
+    ],
+    "queries": [
+     "Eunho Billboard English speech",
+     "Noah Eunho English tone"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎用英文發表告示牌進榜感言後，諾亞調侃他每次講英文音調都會降好幾個度",
+    "keywords": [
+     "告示牌",
+     "英文感言",
+     "降調"
+    ],
+    "queries": [
+     "銀虎 告示牌 英文 感言",
+     "諾亞 銀虎 英文 音調"
+    ]
+   }
+  },
+  {
+   "start": 984,
+   "ko": "은호가 유학파 외계인 선생님께 영어를 배웠다고 하자 노아가 R 발음이 어렵다며 따라 한다",
+   "ja": {
+    "summary": "留学経験のある宇宙人の先生に英語を習ったとウノが話すと、Rの発音が難しいと言ってノアが真似する",
+    "keywords": [
+     "英語",
+     "宇宙人の先生",
+     "Rの発音"
+    ],
+    "queries": [
+     "ウノ 英語 留学 宇宙人",
+     "ノア Rの発音"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he learned English from an alien teacher who studied abroad, and Noah tries to copy him while saying the R sound is hard",
+    "keywords": [
+     "English",
+     "alien teacher",
+     "R pronunciation"
+    ],
+    "queries": [
+     "Eunho English alien teacher",
+     "Noah R pronunciation"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己跟有留學背景的外星人老師學英文，諾亞試著跟著唸並表示R的發音很難",
+    "keywords": [
+     "英文",
+     "外星人老師",
+     "R發音"
+    ],
+    "queries": [
+     "銀虎 英文 留學 外星人",
+     "諾亞 R發音"
+    ]
+   }
+  },
+  {
+   "start": 1058,
+   "ko": "은호가 어릴 때 농구, 수영, 영어 등 많은 학원을 다녔지만 미술은 흥미가 없어 빨리 그만뒀다고 한다",
+   "ja": {
+    "summary": "ウノは子どもの頃にバスケ、水泳、英語など多くの習い事をしたが、美術は興味がなくて早く辞めたと話す",
+    "keywords": [
+     "習い事",
+     "バスケ",
+     "水泳",
+     "美術",
+     "英語"
+    ],
+    "queries": [
+     "ウノ 子どもの頃 習い事",
+     "ウノ 美術 辞めた"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares that he attended many academies like basketball, swimming, and English when he was young, but quit art early because he wasn’t interested",
+    "keywords": [
+     "academy",
+     "basketball",
+     "swimming",
+     "art",
+     "English"
+    ],
+    "queries": [
+     "Eunho childhood academy",
+     "Eunho quit art"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說小時候上過籃球、游泳、英文等很多才藝班，但因為對美術沒興趣很快就退掉了",
+    "keywords": [
+     "才藝班",
+     "籃球",
+     "游泳",
+     "美術",
+     "英文"
+    ],
+    "queries": [
+     "銀虎 小時候 才藝班",
+     "銀虎 美術 退掉"
+    ]
+   }
+  },
+  {
+   "start": 1202,
+   "ko": "노아가 밤비에게 수영을 알려줬지만 음파부터 못 해 수영할 끼가 없다고 폭로한다",
+   "ja": {
+    "summary": "ノアがバンビに水泳を教えたが、呼吸の「ウンパ」からできず水泳のセンスがないと明かす",
+    "keywords": [
+     "水泳",
+     "ウンパ",
+     "クロール"
+    ],
+    "queries": [
+     "ノア バンビ 水泳 ウンパ",
+     "バンビ 水泳 センス"
+    ]
+   },
+   "en": {
+    "summary": "Noah reveals he tried teaching Bamby how to swim, but Bamby couldn’t even do the basic breathing and has no talent for swimming",
+    "keywords": [
+     "swimming",
+     "breathing",
+     "freestyle"
+    ],
+    "queries": [
+     "Noah Bamby swimming",
+     "Bamby swimming talent"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料自己曾經教斑比游泳，但他連基本的換氣都做不到，完全沒有游泳天分",
+    "keywords": [
+     "游泳",
+     "換氣",
+     "自由式"
+    ],
+    "queries": [
+     "諾亞 斑比 游泳 換氣",
+     "斑比 游泳 天分"
+    ]
+   }
+  },
+  {
+   "start": 1418,
+   "ko": "은호가 노아의 \"근육이 녹아 흘러내려서 은퇴했다\"는 발언에 억울해하며 디스라고 따진다",
+   "ja": {
+    "summary": "ノアの「筋肉が溶け落ちて引退した」という発言に、ウノがディスだと言って不満を訴える",
+    "keywords": [
+     "筋肉",
+     "引退",
+     "溶け落ちる",
+     "悪口",
+     "訴える"
+    ],
+    "queries": [
+     "ウノ ノア 筋肉 引退",
+     "ノア ウノ 筋肉 悪口"
+    ]
+   },
+   "en": {
+    "summary": "Eunho feels wronged by Noah’s comment that his muscles “melted away and retired” and calls it a diss",
+    "keywords": [
+     "muscle",
+     "retired",
+     "melted away",
+     "diss",
+     "sue"
+    ],
+    "queries": [
+     "Eunho Noah muscle retired",
+     "Noah Eunho muscle diss"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說銀虎「肌肉融化流光引退了」，銀虎覺得委屈並抗議這根本是在diss他",
+    "keywords": [
+     "肌肉",
+     "引退",
+     "融化",
+     "惡評",
+     "提告"
+    ],
+    "queries": [
+     "銀虎 諾亞 肌肉 引退",
+     "諾亞 銀虎 肌肉 惡評"
+    ]
+   }
+  },
+  {
+   "start": 1603,
+   "ko": "은호가 PT 선생님께 운동하러 오라는 장문의 무서운 카톡을 받았다고 털어놓는다",
+   "ja": {
+    "summary": "PTの先生から運動に来るよう長文の怖いメッセージが届いたとウノが打ち明ける",
+    "keywords": [
+     "PTの先生",
+     "メッセージ",
+     "ジム",
+     "週2回",
+     "テンション"
+    ],
+    "queries": [
+     "ウノ PTの先生 メッセージ",
+     "ウノ ジム 長文"
+    ]
+   },
+   "en": {
+    "summary": "Eunho confesses he received a long, scary text message from his personal trainer telling him to come work out",
+    "keywords": [
+     "personal trainer",
+     "text message",
+     "gym",
+     "twice a week"
+    ],
+    "queries": [
+     "Eunho personal trainer text",
+     "Eunho gym long message"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎坦言收到私人教練傳來的長篇可怕訊息，催他趕快去健身房運動",
+    "keywords": [
+     "私人教練",
+     "訊息",
+     "健身房",
+     "一週兩次"
+    ],
+    "queries": [
+     "銀虎 私人教練 訊息",
+     "銀虎 健身房 長篇"
+    ]
+   }
+  },
+  {
+   "start": 1735,
+   "ko": "노아가 콘서트 후 헬스를 안 간다는 밤비의 의심에 같이 가자고 하면 뺀다며 바디체크를 해준다",
+   "ja": {
+    "summary": "コンサート後にジムに行っていないというバンビの疑いに、誘うと断るくせにとノアが話しボディチェックをする",
+    "keywords": [
+     "コンサート",
+     "ジム",
+     "ボディチェック",
+     "運動"
+    ],
+    "queries": [
+     "ノア バンビ コンサート ジム",
+     "ノア バンビ ボディチェック"
+    ]
+   },
+   "en": {
+    "summary": "Noah responds to Bamby doubting he works out after concerts, saying Bamby always declines his invites, and gives Bamby a body check",
+    "keywords": [
+     "concert",
+     "gym",
+     "body check",
+     "workout"
+    ],
+    "queries": [
+     "Noah Bamby concert gym",
+     "Noah Bamby body check"
+    ]
+   },
+   "tw": {
+    "summary": "面對斑比懷疑自己演唱會後沒去健身房，諾亞反駁說約他都不去，還順便幫他做了身材檢查",
+    "keywords": [
+     "演唱會",
+     "健身房",
+     "身材檢查",
+     "運動"
+    ],
+    "queries": [
+     "諾亞 斑比 演唱會 健身房",
+     "諾亞 斑比 身材檢查"
+    ]
+   }
+  },
+  {
+   "start": 1877,
+   "ko": "은호가 겨울에 뛰는 자신이 멋있게 느껴진다고 하고 웨이트에서 마지막 하나를 보조로 올리는 고통은 못 참겠다고 한다",
+   "ja": {
+    "summary": "冬に走る自分がかっこよく感じるとウノが話し、筋トレで最後の1回を補助で上げる苦しさは耐えられないと言う",
+    "keywords": [
+     "冬ランニング",
+     "筋トレ",
+     "補助",
+     "かっこいい"
+    ],
+    "queries": [
+     "ウノ 冬 ランニング 感性",
+     "ウノ かっこいい 宇宙人"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says running in winter makes him feel cool, while he can’t stand the pain of doing the last assisted rep during weight training",
+    "keywords": [
+     "winter running",
+     "weight training",
+     "spotter",
+     "cool"
+    ],
+    "queries": [
+     "Eunho winter running",
+     "Eunho cool alien"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說冬天跑步讓自己覺得很帥氣，但重訓時靠輔助硬舉最後一下的痛苦實在讓人受不了",
+    "keywords": [
+     "冬天跑步",
+     "重訓",
+     "輔助",
+     "帥氣"
+    ],
+    "queries": [
+     "銀虎 冬天 跑步 感性",
+     "銀虎 帥氣 外星人"
+    ]
+   }
+  },
+  {
+   "start": 1974,
+   "ko": "은호가 PT 보조 받을 때 힘들다고 하자 노아가 미는 시늉만 하라는 스킬과 복압벨트 썰을 푼다",
+   "ja": {
+    "summary": "PTの補助がきついと言うウノに、押すふりだけするコツとトレーニングベルトの話をノアがする",
+    "keywords": [
+     "筋トレ",
+     "PT補助",
+     "トレーニングベルト",
+     "チャンピオンベルト"
+    ],
+    "queries": [
+     "ノア PT補助 コツ",
+     "イェジュン トレーニングベルト チャンピオン"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho complains about personal trainer assistance being tough, Noah shares his trick of pretending to push and talks about lifting belts",
+    "keywords": [
+     "weight training",
+     "trainer assist",
+     "lifting belt",
+     "champion belt"
+    ],
+    "queries": [
+     "Noah trainer assist tip",
+     "Yejun lifting belt champion"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎抱怨教練輔助很累，諾亞便傳授「假裝用力推」的技巧，還聊起舉重腰帶的事",
+    "keywords": [
+     "重訓",
+     "教練輔助",
+     "舉重腰帶",
+     "冠軍腰帶"
+    ],
+    "queries": [
+     "諾亞 教練輔助 技巧",
+     "藝俊 舉重腰帶 冠軍"
+    ]
+   }
+  },
+  {
+   "start": 2174,
+   "ko": "노아와 은호가 내년 여름 바디프로필을 같이 찍기로 약속하며 예준에게 모스큘라 포즈를 시킨다",
+   "ja": {
+    "summary": "来年の夏にボディプロフィールを一緒に撮ろうとノアとウノが約束し、イェジュンにマスキュラーポーズをさせる",
+    "keywords": [
+     "ボディプロフィール",
+     "作曲ズ",
+     "マスキュラー",
+     "ポーズ",
+     "約束"
+    ],
+    "queries": [
+     "作曲ズ ボディプロフィール",
+     "イェジュン マスキュラー ポーズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho promise to take body profile photos together next summer and make Yejun strike a most muscular pose",
+    "keywords": [
+     "body profile",
+     "composer line",
+     "most muscular",
+     "pose",
+     "promise"
+    ],
+    "queries": [
+     "composer line body profile",
+     "Yejun most muscular pose"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎約定明年夏天一起拍身材寫真，還叫藝俊擺出展示肌肉的姿勢",
+    "keywords": [
+     "身材寫真",
+     "作曲組",
+     "肌肉姿勢",
+     "姿勢",
+     "約定"
+    ],
+    "queries": [
+     "作曲組 身材寫真",
+     "藝俊 肌肉姿勢"
+    ]
+   }
+  },
+  {
+   "start": 2359,
+   "ko": "노아가 닭가슴살은 다 같이 먹어야 힘이 난다고 하고 은호는 노아가 등 운동 때 무게를 제일 심하게 올린다고 한다",
+   "ja": {
+    "summary": "鶏むね肉はみんなで食べると力が出るとノアが話し、背中トレーニングでノアが一番重りを増やすとウノが言う",
+    "keywords": [
+     "鶏むね肉",
+     "背中トレ",
+     "重り",
+     "一緒に食べる"
+    ],
+    "queries": [
+     "ウノ ノア 力が残ってる",
+     "ノア 鶏むね肉 みんな"
+    ]
+   },
+   "en": {
+    "summary": "Noah says eating chicken breast together gives more strength, while Eunho says Noah piles on the heaviest weights during back workouts",
+    "keywords": [
+     "chicken breast",
+     "back workout",
+     "weights",
+     "eating together"
+    ],
+    "queries": [
+     "Eunho Noah strength left",
+     "Noah chicken breast together"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說雞胸肉要大家一起吃才有力氣，銀虎則爆料諾亞練背時加重量加得最兇",
+    "keywords": [
+     "雞胸肉",
+     "練背",
+     "重量",
+     "一起吃"
+    ],
+    "queries": [
+     "銀虎 諾亞 還很有力",
+     "諾亞 雞胸肉 大家"
+    ]
+   }
+  },
+  {
+   "start": 2449,
+   "ko": "노아가 밤비의 어깨 후면이 흘러내리고 근신경 세포가 없어 은퇴해야 한다고 놀린다",
+   "ja": {
+    "summary": "バンビの肩の後部が流れ落ちて筋神経細胞がなく、引退すべきだとノアがからかう",
+    "keywords": [
+     "肩の後部",
+     "筋神経",
+     "流れ落ちる",
+     "酸素ボンベ"
+    ],
+    "queries": [
+     "ノア バンビ 肩の後部",
+     "ノア バンビ 筋神経 引退"
+    ]
+   },
+   "en": {
+    "summary": "Noah teases Bamby that his rear delts have melted away and he has no muscle nerves left, so he should retire",
+    "keywords": [
+     "rear delts",
+     "muscle nerves",
+     "melted away",
+     "oxygen tank"
+    ],
+    "queries": [
+     "Noah Bamby rear delts",
+     "Noah Bamby retire"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞調侃斑比的後三角肌流失、沒有肌肉神經細胞，應該要引退了",
+    "keywords": [
+     "後三角肌",
+     "肌肉神經",
+     "流失",
+     "氧氣瓶"
+    ],
+    "queries": [
+     "諾亞 斑比 後三角肌",
+     "諾亞 斑比 肌肉神經 引退"
+    ]
+   }
+  },
+  {
+   "start": 2751,
+   "ko": "은호와 예준이 노아가 운동할 때 인상 안 쓰려고 혀를 내미는 '메레레' 표정을 폭로한다",
+   "ja": {
+    "summary": "ノアが筋トレ中にしかめっ面をしないよう舌を出す「メレレ」表情を、ウノとイェジュンが明かす",
+    "keywords": [
+     "メレレ",
+     "筋トレ表情",
+     "あっかんべー",
+     "サイドレイズ"
+    ],
+    "queries": [
+     "ノア 筋トレ メレレ",
+     "ウノ ノア ジム あっかんべー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Yejun expose Noah’s “merere” face, sticking out his tongue while working out so he doesn’t frown",
+    "keywords": [
+     "merere",
+     "workout face",
+     "sticking tongue out",
+     "lateral raise"
+    ],
+    "queries": [
+     "Noah workout merere",
+     "Eunho Noah gym tongue"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和藝俊爆料諾亞重訓時為了不皺眉而吐舌頭的「Me-re-re」表情",
+    "keywords": [
+     "Me-re-re",
+     "運動表情",
+     "吐舌頭",
+     "側平舉"
+    ],
+    "queries": [
+     "諾亞 運動 Me-re-re",
+     "銀虎 諾亞 健身房 吐舌頭"
+    ]
+   }
+  },
+  {
+   "start": 2971,
+   "ko": "멤버들이 내일모레 열리는 MMA 출연을 언급하며 요즘 애매하게 추운 겨울 날씨 이야기를 나눈다",
+   "ja": {
+    "summary": "明後日のMMA出演に触れつつ、最近は中途半端に寒い冬の天気についてメンバーたちが話す",
+    "keywords": [
+     "MMA",
+     "冬の天気",
+     "風邪",
+     "寒波",
+     "クリスマス"
+    ],
+    "queries": [
+     "PLAVE MMA 言及",
+     "ノア 冬 薄いダウン"
+    ]
+   },
+   "en": {
+    "summary": "The members mention their upcoming MMA appearance the day after tomorrow and chat about the oddly mild winter weather lately",
+    "keywords": [
+     "MMA",
+     "winter weather",
+     "cold",
+     "cold wave",
+     "Christmas"
+    ],
+    "queries": [
+     "PLAVE MMA mention",
+     "Noah winter light padding"
+    ]
+   },
+   "tw": {
+    "summary": "成員們提到後天要出演MMA，並聊起最近不冷不熱的冬天氣溫",
+    "keywords": [
+     "MMA",
+     "冬天氣溫",
+     "感冒",
+     "寒流",
+     "聖誕節"
+    ],
+    "queries": [
+     "PLAVE MMA 提及",
+     "諾亞 冬天 輕薄羽絨"
+    ]
+   }
+  },
+  {
+   "start": 3091,
+   "ko": "은호가 스스로 T라고 주장하자 노아가 추구미라며 선택적 T라고 놀린다",
+   "ja": {
+    "summary": "ウノが自分をTだと主張すると、理想の姿に寄せた「選択的T」だとノアがからかう",
+    "keywords": [
+     "MBTI",
+     "選択的T",
+     "理想の姿"
+    ],
+    "queries": [
+     "ウノ MBTI T F",
+     "ノア ウノ 選択的T"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho insists he is a T type, Noah teases him that it’s just his ideal self and calls him a “selective T”",
+    "keywords": [
+     "MBTI",
+     "selective T",
+     "ideal type"
+    ],
+    "queries": [
+     "Eunho MBTI T F",
+     "Noah Eunho selective T"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎主張自己是T人，諾亞調侃他那是「理想人設」，是選擇性T人",
+    "keywords": [
+     "MBTI",
+     "選擇性T",
+     "理想型"
+    ],
+    "queries": [
+     "銀虎 MBTI T F",
+     "諾亞 銀虎 選擇性T"
+    ]
+   }
+  },
+  {
+   "start": 3173,
+   "ko": "은호와 노아가 MMA 무대 스포로 '숨바꼭질'과 '여섯 번째 여름'을 대놓고 공개해 버린다",
+   "ja": {
+    "summary": "ウノとノアがMMAのステージネタバレとして「Hide and Seek」と「6番目の夏」をあけすけに公開してしまう",
+    "keywords": [
+     "MMA",
+     "ネタバレ",
+     "Hide and Seek",
+     "6番目の夏",
+     "掛け声"
+    ],
+    "queries": [
+     "PLAVE MMA ネタバレ",
+     "イェジュン かくれんぼ 6番目の夏"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah openly spoil “Hide and Seek” and “The 6th Summer” for their MMA stage",
+    "keywords": [
+     "MMA",
+     "spoiler",
+     "Hide and Seek",
+     "The 6th Summer",
+     "fanchant"
+    ],
+    "queries": [
+     "PLAVE MMA spoiler",
+     "Yejun Hide and Seek 6th Summer"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞直接大喇喇地爆雷MMA舞台要唱《捉迷藏》和《第六個夏天》",
+    "keywords": [
+     "MMA",
+     "爆雷",
+     "捉迷藏",
+     "第六個夏天",
+     "應援法"
+    ],
+    "queries": [
+     "PLAVE MMA 爆雷",
+     "藝俊 捉迷藏 第六個夏天"
+    ]
+   }
+  },
+  {
+   "start": 3239,
+   "ko": "노아와 은호가 BBUU! 캐롤 버전 브릿지에 재즈틱한 느낌과 효과음을 넣은 비하인드를 푼다",
+   "ja": {
+    "summary": "「BBUU!」キャロル版のブリッジにジャズっぽい雰囲気と効果音を入れた制作ビハインドをノアとウノが話す",
+    "keywords": [
+     "BBUU",
+     "キャロル版",
+     "作曲ビハインド",
+     "ジャズ",
+     "ブリッジ"
+    ],
+    "queries": [
+     "BBUU キャロル版 ビハインド",
+     "ノア ブリッジ ジャズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho share the behind-the-scenes of adding a jazzy vibe and sound effects to the bridge of the “BBUU!” carol version",
+    "keywords": [
+     "BBUU",
+     "carol version",
+     "composing behind",
+     "jazz",
+     "bridge"
+    ],
+    "queries": [
+     "BBUU carol behind",
+     "Noah bridge jazz"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎分享在《BBUU!》聖誕頌歌版橋段加入爵士氛圍與音效的製作幕後",
+    "keywords": [
+     "BBUU",
+     "聖誕版",
+     "作曲幕後",
+     "爵士",
+     "橋段"
+    ],
+    "queries": [
+     "BBUU 聖誕版 幕後",
+     "諾亞 橋段 爵士"
+    ]
+   }
+  },
+  {
    "start": 3405,
    "ko": "은호가 노아 말 듣고 원터치 트리를 샀는데 오너먼트가 없는 만터치 트리가 와서 엄마와 꾸몄다고 한다",
    "ja": {
@@ -46,6 +1039,634 @@
     "queries": [
      "銀虎 聖誕樹",
      "銀虎 媽媽 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 3540,
+   "ko": "예준이 새로 산 털 슬리퍼가 품절 났다는 말에 은호가 손민수를 잘못 해석하고 노아가 유래를 설명한다",
+   "ja": {
+    "summary": "イェジュンが新調したファースリッパが売り切れたと聞き、ウノが「ソンミンス」を誤解してノアが由来を説明する",
+    "keywords": [
+     "スリッパ",
+     "売り切れ",
+     "ソンミンス",
+     "バルミンス",
+     "MZ"
+    ],
+    "queries": [
+     "イェジュン スリッパ 売り切れ",
+     "ノア ソンミンス 意味"
+    ]
+   },
+   "en": {
+    "summary": "Hearing Yejun’s new fur slippers sold out, Eunho misinterprets “Son Min-su” and Noah explains its origin",
+    "keywords": [
+     "slippers",
+     "sold out",
+     "Son Min-su",
+     "Bal Min-su",
+     "MZ"
+    ],
+    "queries": [
+     "Yejun slippers sold out",
+     "Noah Son Min-su"
+    ]
+   },
+   "tw": {
+    "summary": "聽說藝俊新買的毛毛拖鞋賣到缺貨，銀虎誤解「孫敏秀」的意思，諾亞便解釋起由來",
+    "keywords": [
+     "拖鞋",
+     "缺貨",
+     "孫敏秀",
+     "腳敏秀",
+     "MZ"
+    ],
+    "queries": [
+     "藝俊 拖鞋缺貨",
+     "諾亞 孫敏秀"
+    ]
+   }
+  },
+  {
+   "start": 3637,
+   "ko": "예준이 주토피아를 보겠다고 하자 은호가 그루트와 생쥐가 나오는 영화냐며 세계관을 통합한다",
+   "ja": {
+    "summary": "イェジュンが「ズートピア」を見ると言うと、ウノがグルートとネズミが出る映画かと言って世界観を統合する",
+    "keywords": [
+     "ズートピア",
+     "イェガボックス",
+     "グルート",
+     "レミーのおいしいレストラン",
+     "世界観統合"
+    ],
+    "queries": [
+     "ウノ ズートピア グルート",
+     "イェジュン ズートピア1"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun says he’ll watch Zootopia, Eunho mixes it up with Groot and a mouse, merging movie universes",
+    "keywords": [
+     "Zootopia",
+     "Groot",
+     "Ratatouille",
+     "universe merge"
+    ],
+    "queries": [
+     "Eunho Zootopia Groot",
+     "Yejun Zootopia 1"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說要看《動物方城市》，銀虎卻問是不是有格魯特跟老鼠那部，直接融合電影世界觀",
+    "keywords": [
+     "動物方城市",
+     "格魯特",
+     "料理鼠王",
+     "世界觀融合"
+    ],
+    "queries": [
+     "銀虎 動物方城市 格魯特",
+     "藝俊 動物方城市1"
+    ]
+   }
+  },
+  {
+   "start": 3821,
+   "ko": "재미의 기준은 사람마다 다르다며 노아가 겨울왕국을 극장에서 봤지만 미쳤다고 할 정도는 아니었다고 한다",
+   "ja": {
+    "summary": "面白さの基準は人それぞれだと話し、ノアが「アナと雪の女王」を映画館で見たが騒ぐほどではなかったと語る",
+    "keywords": [
+     "アナと雪の女王",
+     "ズートピア",
+     "好み",
+     "映画"
+    ],
+    "queries": [
+     "ノア アナと雪の女王",
+     "イェジュン ズートピア 1作目"
+    ]
+   },
+   "en": {
+    "summary": "Saying taste varies by person, Noah admits he saw Frozen in theaters and didn’t find it mind-blowing",
+    "keywords": [
+     "Frozen",
+     "Zootopia",
+     "taste",
+     "movie"
+    ],
+    "queries": [
+     "Noah Frozen",
+     "Yejun Zootopia 1"
+    ]
+   },
+   "tw": {
+    "summary": "聊到有趣與否因人而異，諾亞坦言去電影院看過《冰雪奇緣》但沒覺得神到誇張",
+    "keywords": [
+     "冰雪奇緣",
+     "動物方城市",
+     "口味",
+     "電影"
+    ],
+    "queries": [
+     "諾亞 冰雪奇緣",
+     "藝俊 動物方城市1"
+    ]
+   }
+  },
+  {
+   "start": 3923,
+   "ko": "노아가 알고리즘에 뜬 '따따마우스'를 이해 못 했다고 하자 은호가 하민의 무아지경 발레 연기를 폭로한다",
+   "ja": {
+    "summary": "ノアがおすすめに出た「タタマウス」を理解できなかったと言うと、ウノがハミンの無我夢中なバレエ演技を暴露する",
+    "keywords": [
+     "タタマウス",
+     "バレエ",
+     "自我なし"
+    ],
+    "queries": [
+     "ウノ ノア タタマウス",
+     "ウノ ハミン バレエ"
+    ]
+   },
+   "en": {
+    "summary": "When Noah says he didn’t get “Tattamouse” in his feed, Eunho exposes Hamin’s tranced-out ballet acting",
+    "keywords": [
+     "Tattamouse",
+     "ballet",
+     "no ego"
+    ],
+    "queries": [
+     "Eunho Noah Tattamouse",
+     "Eunho Hamin ballet"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說不懂演算法推的「Tattamouse」，銀虎便爆料河玟跳芭蕾時完全進入無我狀態",
+    "keywords": [
+     "Tattamouse",
+     "芭蕾",
+     "無我"
+    ],
+    "queries": [
+     "銀虎 諾亞 Tattamouse",
+     "銀虎 河玟 芭蕾"
+    ]
+   }
+  },
+  {
+   "start": 4139,
+   "ko": "은호가 고영배 선배님과 함께한 '사마죄' 듀엣 영상과 '알마죄' 입덕 댓글 이야기를 나눈다",
+   "ja": {
+    "summary": "ウノがコ・ヨンベ先輩との「愛した心に罪はない」デュエット動画と、「アルゴリズム罪」沼落ちコメントを話す",
+    "keywords": [
+     "サマジェ",
+     "コ・ヨンベ",
+     "アルマジェ",
+     "デュエット",
+     "沼落ち"
+    ],
+    "queries": [
+     "ウノ サマジェ コ・ヨンベ",
+     "ウノ アルマジェ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho talks about his duet video with Ko Youngbae and shares “no guilt in algorithm” comments from new fans",
+    "keywords": [
+     "duet",
+     "Ko Youngbae",
+     "algorithm",
+     "new fan"
+    ],
+    "queries": [
+     "Eunho Ko Youngbae duet",
+     "Eunho algorithm"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享與Ko Youngbae前輩合唱《愛著的心無罪》的影片，以及「演算法無罪」的新粉入坑留言",
+    "keywords": [
+     "合唱",
+     "Ko Youngbae",
+     "演算法無罪",
+     "入坑"
+    ],
+    "queries": [
+     "銀虎 Ko Youngbae 合唱",
+     "銀虎 演算法無罪"
+    ]
+   }
+  },
+  {
+   "start": 4260,
+   "ko": "멤버들이 은호와 고영배 선배님의 '사마죄' 듀엣 영상을 함께 보며 라이브와 목소리 합을 감탄한다",
+   "ja": {
+    "summary": "メンバーがウノとコ・ヨンベ先輩のデュエット動画を一緒に見ながら、生歌と声の相性に感嘆する",
+    "keywords": [
+     "サマジェ",
+     "リアクション",
+     "ライブ",
+     "コ・ヨンベ",
+     "声の相性"
+    ],
+    "queries": [
+     "PLAVE サマジェ リアクション",
+     "ノア ウノ あざとい"
+    ]
+   },
+   "en": {
+    "summary": "The members watch Eunho and Ko Youngbae’s duet video together, marveling at the live vocals and vocal harmony",
+    "keywords": [
+     "duet",
+     "reaction",
+     "live",
+     "Ko Youngbae",
+     "harmony"
+    ],
+    "queries": [
+     "PLAVE duet reaction",
+     "Noah Eunho charm"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起看銀虎與Ko Youngbae前輩的合唱影片，大讚現場唱功與聲音契合度",
+    "keywords": [
+     "合唱",
+     "反應",
+     "現場",
+     "Ko Youngbae",
+     "聲音契合"
+    ],
+    "queries": [
+     "PLAVE 合唱反應",
+     "諾亞 銀虎 魅力"
+    ]
+   }
+  },
+  {
+   "start": 4504,
+   "ko": "은호가 자기 전에 영상 댓글을 보면 힘이 난다고 하며 사마죄로 알게 된 분들에게 입덕을 권한다",
+   "ja": {
+    "summary": "ウノが寝る前に動画コメントを見ると力が出ると話し、デュエットで知った人たちに入坑を勧める",
+    "keywords": [
+     "コメント",
+     "入坑",
+     "サマジェ",
+     "ベテルギウス"
+    ],
+    "queries": [
+     "ウノ 入坑してください",
+     "ウノ ノア ベテルギウス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says reading video comments before bed gives him strength and invites viewers who discovered them to join the fandom",
+    "keywords": [
+     "comments",
+     "join fandom",
+     "duet",
+     "Betelgeuse"
+    ],
+    "queries": [
+     "Eunho join fandom",
+     "Eunho Noah Betelgeuse"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說睡前看影片留言會很有力量，並邀請透過合唱認識他們的新觀眾趕快入坑",
+    "keywords": [
+     "留言",
+     "入坑",
+     "合唱",
+     "Betelgeuse"
+    ],
+    "queries": [
+     "銀虎 入坑",
+     "銀虎 諾亞 Betelgeuse"
+    ]
+   }
+  },
+  {
+   "start": 4610,
+   "ko": "2025 작곡즈 연말결산에서 올해의 영화로 예준과 은호는 'F1', 노아는 '데드풀과 울버린'을 꼽는다",
+   "ja": {
+    "summary": "2025作曲ズ年末決算で、今年の映画にイェジュンとウノは「F1」、ノアは「デッドプール＆ウルヴァリン」を選ぶ",
+    "keywords": [
+     "年末決算",
+     "今年の映画",
+     "F1",
+     "8番出口",
+     "デッドプール"
+    ],
+    "queries": [
+     "作曲ズ 今年の映画",
+     "イェジュン ウノ F1"
+    ]
+   },
+   "en": {
+    "summary": "In the 2025 composer line year-end wrap, Yejun and Eunho pick F1 as movie of the year while Noah picks Deadpool & Wolverine",
+    "keywords": [
+     "year-end wrap",
+     "movie of the year",
+     "F1",
+     "Exit 8",
+     "Deadpool"
+    ],
+    "queries": [
+     "composer line movie of year",
+     "Yejun Eunho F1"
+    ]
+   },
+   "tw": {
+    "summary": "2025作曲組年末結算中，年度電影藝俊和銀虎選了《F1》，諾亞選了《死侍與金鋼狼》",
+    "keywords": [
+     "年末結算",
+     "年度電影",
+     "F1",
+     "8號出口",
+     "死侍"
+    ],
+    "queries": [
+     "作曲組 年度電影",
+     "藝俊 銀虎 F1"
+    ]
+   }
+  },
+  {
+   "start": 4800,
+   "ko": "올해의 드라마로 노아는 '펜트하우스'와 '광장', 은호는 '폭군의 셰프'와 '태풍상사'를 고른다",
+   "ja": {
+    "summary": "今年のドラマにノアは「ペントハウス」と「広場」、ウノは「暴君のシェフ」と「台風商事」を選ぶ",
+    "keywords": [
+     "今年のドラマ",
+     "ペントハウス",
+     "広場",
+     "暴君のシェフ",
+     "台風商事"
+    ],
+    "queries": [
+     "ノア ペントハウス 広場",
+     "ウノ 暴君のシェフ"
+    ]
+   },
+   "en": {
+    "summary": "For drama of the year, Noah picks The Penthouse and Mercy for None, while Eunho chooses The Tyrant’s Chef and Typhoon Family",
+    "keywords": [
+     "drama of the year",
+     "Penthouse",
+     "Mercy for None",
+     "Tyrant’s Chef",
+     "Typhoon Family"
+    ],
+    "queries": [
+     "Noah Penthouse",
+     "Eunho Tyrant’s Chef"
+    ]
+   },
+   "tw": {
+    "summary": "年度韓劇諾亞選了《Penthouse上流戰爭》與《廣場》，銀虎選了《暴君的廚師》與《颱風商社》",
+    "keywords": [
+     "年度韓劇",
+     "上流戰爭",
+     "廣場",
+     "暴君的廚師",
+     "颱風商社"
+    ],
+    "queries": [
+     "諾亞 上流戰爭 廣場",
+     "銀虎 暴君的廚師"
+    ]
+   }
+  },
+  {
+   "start": 5176,
+   "ko": "은호가 올해 예능을 안 봤다며 '꼬꼬무'를 좋아한다고 하고 노아는 '나는 솔로'를 추천한다",
+   "ja": {
+    "summary": "ウノが今年バラエティを見ておらず「ココム」が好きと言い、ノアは「私はSOLO」を勧める",
+    "keywords": [
+     "今年のバラエティ",
+     "ココム",
+     "私はSOLO",
+     "ランニングマン",
+     "ご飯のお供"
+    ],
+    "queries": [
+     "ウノ ココム ご飯のお供",
+     "ノア 私はSOLO おすすめ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he skipped variety shows this year and loves Kkokkomu, while Noah recommends I Am Solo",
+    "keywords": [
+     "variety show",
+     "Kkokkomu",
+     "I Am Solo",
+     "Running Man",
+     "meal buddy"
+    ],
+    "queries": [
+     "Eunho Kkokkomu",
+     "Noah I Am Solo rec"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說今年沒看什麼綜藝但很愛《尾尾故》，諾亞則大力推薦《我是SOLO》",
+    "keywords": [
+     "年度綜藝",
+     "尾尾故",
+     "我是SOLO",
+     "Running Man",
+     "下飯綜藝"
+    ],
+    "queries": [
+     "銀虎 尾尾故 下飯",
+     "諾亞 推薦我是SOLO"
+    ]
+   }
+  },
+  {
+   "start": 5231,
+   "ko": "올해의 옷 초성 퀴즈에서 예준은 슬리퍼, 노아는 캡모자, 은호는 정장을 슈트라 고쳐 말한다",
+   "ja": {
+    "summary": "今年の服の頭文字クイズで、イェジュンはスリッパ、ノアはキャップ、ウノはスーツを言い換える",
+    "keywords": [
+     "今年の服",
+     "スリッパ",
+     "キャップ",
+     "正装",
+     "スーツ"
+    ],
+    "queries": [
+     "作曲ズ 今年の服",
+     "ウノ 正装 スーツ"
+    ]
+   },
+   "en": {
+    "summary": "In the outfit of the year consonant quiz, Yejun picks slippers, Noah picks caps, and Eunho swaps formal wear to suits",
+    "keywords": [
+     "outfit of the year",
+     "slippers",
+     "cap",
+     "formal wear",
+     "suit"
+    ],
+    "queries": [
+     "composer line outfit",
+     "Eunho suit"
+    ]
+   },
+   "tw": {
+    "summary": "年度服裝初聲問答中，藝俊選了拖鞋、諾亞選了鴨舌帽，銀虎則把正裝改口叫西裝",
+    "keywords": [
+     "年度服裝",
+     "拖鞋",
+     "鴨舌帽",
+     "正裝",
+     "西裝"
+    ],
+    "queries": [
+     "作曲組 年度服裝",
+     "銀虎 西裝"
+    ]
+   }
+  },
+  {
+   "start": 5303,
+   "ko": "올해의 향으로 은호는 바이 더 파이어플레이스, 예준은 선물 받은 딥디크 로즈, 노아는 비 냄새를 꼽는다",
+   "ja": {
+    "summary": "今年の香りにウノは「バイ ザ ファイヤープレイス」、イェジュンはもらった「ディプティック ローズ」、ノアは雨の匂いを選ぶ",
+    "keywords": [
+     "今年の香り",
+     "バイザファイヤープレイス",
+     "ディプティック ローズ",
+     "雨の匂い",
+     "キャンドル"
+    ],
+    "queries": [
+     "ウノ バイザファイヤープレイス",
+     "イェジュン ディプティック ローズ"
+    ]
+   },
+   "en": {
+    "summary": "For scent of the year, Eunho chooses By the Fireplace, Yejun picks his gifted Diptyque Rose, and Noah picks the smell of rain",
+    "keywords": [
+     "scent of the year",
+     "By the Fireplace",
+     "Diptyque Rose",
+     "smell of rain",
+     "candle"
+    ],
+    "queries": [
+     "Eunho By the Fireplace",
+     "Yejun Diptyque Rose"
+    ]
+   },
+   "tw": {
+    "summary": "年度香氣銀虎選了「壁爐火光」，藝俊選了收到的「Diptyque玫瑰」，諾亞則選了雨的味道",
+    "keywords": [
+     "年度香氣",
+     "壁爐火光",
+     "Diptyque玫瑰",
+     "雨的味道",
+     "香氛蠟燭"
+    ],
+    "queries": [
+     "銀虎 壁爐火光",
+     "藝俊 Diptyque玫瑰"
+    ]
+   }
+  },
+  {
+   "start": 5417,
+   "ko": "올해의 화장품으로 노아는 버블팩, 예준은 메디힐, 은호는 2+1으로 산 스틱 파운데이션을 뽑는다",
+   "ja": {
+    "summary": "今年の化粧品にノアはバブルパック、イェジュンはメディヒール、ウノは2+1で買ったスティックファンデを選ぶ",
+    "keywords": [
+     "今年の化粧品",
+     "バブルパック",
+     "メディヒール",
+     "ファンデーション",
+     "玉マット"
+    ],
+    "queries": [
+     "ノア バブルパック",
+     "ウノ スティックファンデ 玉マット"
+    ]
+   },
+   "en": {
+    "summary": "For cosmetics of the year, Noah picks bubble masks, Yejun picks Mediheal, and Eunho picks a 2+1 stick foundation",
+    "keywords": [
+     "cosmetics",
+     "bubble mask",
+     "Mediheal",
+     "foundation",
+     "jade mat"
+    ],
+    "queries": [
+     "Noah bubble mask",
+     "Eunho stick foundation"
+    ]
+   },
+   "tw": {
+    "summary": "年度美妝諾亞選了泡泡面膜、藝俊選了Mediheal，銀虎則選了買二送一的粉底棒",
+    "keywords": [
+     "年度美妝",
+     "泡泡面膜",
+     "Mediheal",
+     "粉底棒",
+     "玉石墊"
+    ],
+    "queries": [
+     "諾亞 泡泡面膜",
+     "銀虎 粉底棒"
+    ]
+   }
+  },
+  {
+   "start": 5712,
+   "ko": "올해의 음식으로 은호는 손짜장, 예준은 김치찜, 노아는 크런치 닭가슴살을 고른다",
+   "ja": {
+    "summary": "今年の食べ物にウノは手打ちジャジャン、イェジュンはキムチ蒸し、ノアはクランチ鶏むね肉を選ぶ",
+    "keywords": [
+     "今年の食べ物",
+     "手打ちジャジャン",
+     "キムチ蒸し",
+     "クランチ鶏むね肉",
+     "エアフライヤー"
+    ],
+    "queries": [
+     "ウノ 手打ちジャジャン",
+     "ノア クランチ鶏むね肉"
+    ]
+   },
+   "en": {
+    "summary": "For food of the year, Eunho chooses hand-pulled jajangmyeon, Yejun picks braised kimchi, and Noah picks crunchy chicken breast",
+    "keywords": [
+     "food of the year",
+     "jajangmyeon",
+     "braised kimchi",
+     "crunchy chicken breast",
+     "air fryer"
+    ],
+    "queries": [
+     "Eunho jajangmyeon",
+     "Noah crunchy chicken breast"
+    ]
+   },
+   "tw": {
+    "summary": "年度美食銀虎選了手工炸醬麵、藝俊選了燉泡菜，諾亞則選了脆皮雞胸肉",
+    "keywords": [
+     "年度美食",
+     "手工炸醬麵",
+     "燉泡菜",
+     "脆皮雞胸肉",
+     "氣炸鍋"
+    ],
+    "queries": [
+     "銀虎 手工炸醬麵",
+     "諾亞 脆皮雞胸肉"
     ]
    }
   },
@@ -147,6 +1768,409 @@
     "queries": [
      "銀虎 三分鐘洗澡",
      "銀虎 洗澡 很快"
+    ]
+   }
+  },
+  {
+   "start": 6392,
+   "ko": "올해의 잘산템으로 은호는 한강라면 기계, 노아는 메시 양말, 예준은 머리띠를 뽑는다",
+   "ja": {
+    "summary": "今年買ってよかった物にウノは漢江ラーメン機、ノアはメッシュ靴下、イェジュンはヘアバンドを選ぶ",
+    "keywords": [
+     "買ってよかった物",
+     "漢江ラーメン機",
+     "メッシュ靴下",
+     "ヘアバンド"
+    ],
+    "queries": [
+     "ウノ 漢江ラーメン機",
+     "ノア メッシュ靴下"
+    ]
+   },
+   "en": {
+    "summary": "For best purchase of the year, Eunho chooses a Han River ramen machine, Noah picks mesh socks, and Yejun picks headbands",
+    "keywords": [
+     "best buy",
+     "Han River ramen machine",
+     "mesh socks",
+     "headband"
+    ],
+    "queries": [
+     "Eunho ramen machine",
+     "Noah mesh socks"
+    ]
+   },
+   "tw": {
+    "summary": "年度必買好物銀虎選了漢江泡麵機、諾亞選了透氣網眼襪，藝俊則選了髮帶",
+    "keywords": [
+     "年度好物",
+     "漢江泡麵機",
+     "網眼襪",
+     "髮帶"
+    ],
+    "queries": [
+     "銀虎 泡麵機",
+     "諾亞 網眼襪"
+    ]
+   }
+  },
+  {
+   "start": 6614,
+   "ko": "은호의 인생곡 열 고개 퀴즈에서 노아가 나윤권의 '나였으면'을 맞히고 은호가 3곡을 소개한다",
+   "ja": {
+    "summary": "ウノの人生曲10の質問クイズでノアがナ・ユングォンの「僕だったら」を当て、ウノが3曲を紹介する",
+    "keywords": [
+     "人生曲",
+     "10の質問",
+     "僕だったら",
+     "そうだったみたい",
+     "STAY"
+    ],
+    "queries": [
+     "ウノ 人生曲 僕だったら",
+     "ウノ そうだったみたい STAY"
+    ]
+   },
+   "en": {
+    "summary": "In Eunho’s 20-questions life song quiz, Noah guesses Na Yoon-kwon’s If It Was Me, and Eunho introduces all three songs",
+    "keywords": [
+     "life song",
+     "quiz",
+     "If It Was Me",
+     "STAY"
+    ],
+    "queries": [
+     "Eunho If It Was Me",
+     "Eunho life songs"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎的人生歌曲問答中諾亞猜中羅允權的《如果是我》，銀虎接著介紹三首人生愛歌",
+    "keywords": [
+     "人生歌曲",
+     "問答",
+     "如果是我",
+     "STAY"
+    ],
+    "queries": [
+     "銀虎 如果是我",
+     "銀虎 人生歌曲"
+    ]
+   }
+  },
+  {
+   "start": 6944,
+   "ko": "예준의 인생곡 열 고개 퀴즈에서 은호가 'Love Never Felt So Good'을 맞히고 예준이 학원 라이벌 썰을 푼다",
+   "ja": {
+    "summary": "イェジュンの人生曲クイズでウノが「Love Never Felt So Good」を当て、イェジュンがスクールのライバル話を披露する",
+    "keywords": [
+     "人生曲",
+     "10の質問",
+     "マイケル・ジャクソン",
+     "ジョン・レジェンド",
+     "ライバル"
+    ],
+    "queries": [
+     "イェジュン 人生曲 クイズ",
+     "イェジュン 音楽塾 ライバル"
+    ]
+   },
+   "en": {
+    "summary": "Eunho guesses Love Never Felt So Good in Yejun’s life song quiz, and Yejun shares a story about a music academy rival",
+    "keywords": [
+     "life song",
+     "quiz",
+     "Michael Jackson",
+     "John Legend",
+     "rival"
+    ],
+    "queries": [
+     "Yejun life song quiz",
+     "Yejun academy rival"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊的人生歌曲問答中銀虎猜中《Love Never Felt So Good》，藝俊也分享音樂學院競爭對手的故事",
+    "keywords": [
+     "人生歌曲",
+     "問答",
+     "麥可傑克森",
+     "約翰傳奇",
+     "對手"
+    ],
+    "queries": [
+     "藝俊 人生歌曲問答",
+     "藝俊 學院對手"
+    ]
+   }
+  },
+  {
+   "start": 7372,
+   "ko": "노아의 인생곡 열 고개 퀴즈 정답이 김장훈의 '소나기'로 밝혀지고 노아가 브아솔, 박효신, 마리골드를 꼽는다",
+   "ja": {
+    "summary": "ノアの人生曲クイズの正解がキム・ジャンフンの「通り雨」と判明し、ノアがパク・ヒョシンやマリーゴールドを挙げる",
+    "keywords": [
+     "人生曲",
+     "10の質問",
+     "通り雨",
+     "マリーゴールド",
+     "パク・ヒョシン"
+    ],
+    "queries": [
+     "ノア 人生曲 通り雨",
+     "ノア マリーゴールド"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s life song quiz answer turns out to be Kim Jang-hoon’s Shower, and he also lists Park Hyo-shin and Marigold",
+    "keywords": [
+     "life song",
+     "quiz",
+     "Shower",
+     "Marigold",
+     "Park Hyo-shin"
+    ],
+    "queries": [
+     "Noah Shower quiz",
+     "Noah Marigold"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞的人生歌曲問答揭曉答案是金長勳的《驟雨》，他另外也選了朴孝信與《金盞花》",
+    "keywords": [
+     "人生歌曲",
+     "問答",
+     "驟雨",
+     "金盞花",
+     "朴孝信"
+    ],
+    "queries": [
+     "諾亞 驟雨",
+     "諾亞 金盞花"
+    ]
+   }
+  },
+  {
+   "start": 7663,
+   "ko": "멤버들이 인생곡 쪽지를 느리게 가는 기차에 태워 테라로 보내며 토마스와 친구들을 외친다",
+   "ja": {
+    "summary": "メンバーが人生曲のメモをゆっくり走る汽車に乗せてテラへ送り、「きかんしゃトーマス」と叫ぶ",
+    "keywords": [
+     "汽車",
+     "テラ",
+     "人生曲配達",
+     "きかんしゃトーマス"
+    ],
+    "queries": [
+     "PLAVE 人生曲 汽車",
+     "ウノ きかんしゃトーマス"
+    ]
+   },
+   "en": {
+    "summary": "The members load their life song notes onto a slow-moving train headed for Terra, shouting “Thomas the Tank Engine”",
+    "keywords": [
+     "train",
+     "Terra",
+     "playlist delivery",
+     "Thomas"
+    ],
+    "queries": [
+     "PLAVE song train",
+     "Eunho Thomas"
+    ]
+   },
+   "tw": {
+    "summary": "成員們把人生歌曲紙條放上慢吞吞的火車送往Terra，並大喊《湯瑪士小火車》",
+    "keywords": [
+     "火車",
+     "Terra",
+     "歌單運送",
+     "湯瑪士小火車"
+    ],
+    "queries": [
+     "PLAVE 歌單火車",
+     "銀虎 湯瑪士小火車"
+    ]
+   }
+  },
+  {
+   "start": 7824,
+   "ko": "은호가 2시간 토크 후 떠버린 목으로 김형중의 '그랬나봐'를 라이브로 부른다",
+   "ja": {
+    "summary": "ウノが2時間のトークで不安定になった喉のまま、キム・ヒョンジュンの「そうだったみたい」を生歌で披露する",
+    "keywords": [
+     "そうだったみたい",
+     "ウノ ライブ",
+     "キム・ヒョンジュン",
+     "ビブラート",
+     "カバー"
+    ],
+    "queries": [
+     "ウノ そうだったみたい ライブ",
+     "ウノ カバー"
+    ]
+   },
+   "en": {
+    "summary": "After two hours of talking, Eunho sings Kim Hyung-joong’s I Guess So live despite his tired voice",
+    "keywords": [
+     "I Guess So",
+     "Eunho live",
+     "Kim Hyung-joong",
+     "vibrato",
+     "cover"
+    ],
+    "queries": [
+     "Eunho I Guess So live",
+     "Eunho cover"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎聊了兩小時嗓子變緊，仍現場演唱金亨中的《好像是那樣》",
+    "keywords": [
+     "好像是那樣",
+     "銀虎 現場",
+     "金亨中",
+     "顫音",
+     "翻唱"
+    ],
+    "queries": [
+     "銀虎 好像是那樣 現場",
+     "銀虎 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 7960,
+   "ko": "예준이 김광진의 '편지'를 부르고 목이 떠서 디테일 컨트롤이 힘들다며 아쉬워한다",
+   "ja": {
+    "summary": "イェジュンがキム・グァンジンの「手紙」を歌い、喉が浮いて繊細なコントロールが難しいと悔しがる",
+    "keywords": [
+     "手紙",
+     "イェジュン ライブ",
+     "キム・グァンジン",
+     "カバー",
+     "コントロール"
+    ],
+    "queries": [
+     "イェジュン 手紙 ライブ",
+     "イェジュン キム・グァンジン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun sings Kim Kwangjin’s The Letter and expresses regret that his tired throat made fine vocal control hard",
+    "keywords": [
+     "The Letter",
+     "Yejun live",
+     "Kim Kwangjin",
+     "cover",
+     "vocal control"
+    ],
+    "queries": [
+     "Yejun The Letter live",
+     "Yejun cover"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊演唱金光振的《信》，覺得嗓子狀態飄掉不好控制細節感到有點可惜",
+    "keywords": [
+     "信",
+     "藝俊 現場",
+     "金光振",
+     "翻唱",
+     "聲音控制"
+    ],
+    "queries": [
+     "藝俊 信 現場",
+     "藝俊 金光振"
+    ]
+   }
+  },
+  {
+   "start": 8169,
+   "ko": "노아가 아이묭의 'Marigold'를 부른 뒤 팔이 저리다며 밤비의 심정을 이해한다고 한다",
+   "ja": {
+    "summary": "ノアがあいみょんの「マリーゴールド」を歌った後、腕が痺れると言ってバンビの気持ちが分かると話す",
+    "keywords": [
+     "マリーゴールド",
+     "ノア ライブ",
+     "あいみょん",
+     "腕の痺れ"
+    ],
+    "queries": [
+     "ノア マリーゴールド ライブ",
+     "ノア バンビ 腕の痺れ"
+    ]
+   },
+   "en": {
+    "summary": "After singing Aimyon’s Marigold, Noah says his arm went numb and laughs that he finally understands Bamby",
+    "keywords": [
+     "Marigold",
+     "Noah live",
+     "Aimyon",
+     "numb arm"
+    ],
+    "queries": [
+     "Noah Marigold live",
+     "Noah Bamby arm"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞唱完愛繆的《金盞花》後說手臂發麻，笑稱終於懂斑比的感受了",
+    "keywords": [
+     "金盞花",
+     "諾亞 現場",
+     "愛繆",
+     "手麻"
+    ],
+    "queries": [
+     "諾亞 金盞花 現場",
+     "諾亞 斑比 手麻"
+    ]
+   }
+  },
+  {
+   "start": 8457,
+   "ko": "엔딩곡 '사마죄'를 들으며 은호가 마이크 스탠드를 잡고 부른 비하인드와 노아의 인어공주 포즈 놀림이 이어진다",
+   "ja": {
+    "summary": "エンディング曲のデュエットを聞きながら、マイクスタンドを掴んだ裏話とノアの人魚姫ポーズいじりが続く",
+    "keywords": [
+     "サマジェ",
+     "エンディング曲",
+     "マイクスタンド",
+     "人魚姫",
+     "ポーズ"
+    ],
+    "queries": [
+     "ウノ サマジェ 人魚姫",
+     "ノア ウノ ポーズ"
+    ]
+   },
+   "en": {
+    "summary": "Listening to the duet as the ending song, Eunho shares mic stand behind-the-scenes while Noah teases his Little Mermaid pose",
+    "keywords": [
+     "duet",
+     "ending song",
+     "mic stand",
+     "Little Mermaid",
+     "pose"
+    ],
+    "queries": [
+     "Eunho Little Mermaid pose",
+     "Noah Eunho duet"
+    ]
+   },
+   "tw": {
+    "summary": "聽著片尾合唱曲，銀虎分享握著麥克風架的幕後故事，並被諾亞調侃像美人魚擺姿勢",
+    "keywords": [
+     "合唱",
+     "片尾曲",
+     "麥克風架",
+     "美人魚",
+     "姿勢"
+    ],
+    "queries": [
+     "銀虎 美人魚姿勢",
+     "諾亞 銀虎 合唱"
     ]
    }
   }

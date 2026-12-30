@@ -3,6 +3,92 @@
  "date": "2025-12-29",
  "episodes": [
   {
+   "start": 117,
+   "ko": "예준이 2025년 마지막 방송으로 외계즈나잇을 열었다고 하자 노아가 나이를 안 먹는다며 서글프지 않다고 한다",
+   "ja": {
+    "summary": "2025年最後の配信「エイリアンズナイト」を開くとイェジュンが言い、歳を取らないので寂しくないとノアが話す",
+    "keywords": [
+     "最後の配信",
+     "エイリアンズナイト",
+     "年齢",
+     "2025年"
+    ],
+    "queries": [
+     "イェジュン 2025年 最後の配信",
+     "ノア 歳を取らない"
+    ]
+   },
+   "en": {
+    "summary": "Opening the final live of 2025, “Aliens Night,” Yejun welcomes fans while Noah says he isn’t sad since he doesn’t age",
+    "keywords": [
+     "last live",
+     "Aliens Night",
+     "age",
+     "2025"
+    ],
+    "queries": [
+     "Yejun 2025 last live",
+     "Noah doesn’t age"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊宣布開啟2025年最後一場直播「外星人之夜」，諾亞說因為自己不會變老所以一點都不難過",
+    "keywords": [
+     "最後直播",
+     "外星人之夜",
+     "年齡",
+     "2025年"
+    ],
+    "queries": [
+     "藝俊 2025最後直播",
+     "諾亞 不會變老"
+    ]
+   }
+  },
+  {
+   "start": 190,
+   "ko": "목이 아픈 은호에게 노아가 예열 없이 지르지 말고 오늘은 말도 웃음도 아끼라고 잔소리한다",
+   "ja": {
+    "summary": "喉を痛めたウノに、ウォームアップなしで叫ばず今日は言葉も笑いも控えるようノアが小言を言う",
+    "keywords": [
+     "ウノ喉",
+     "チャットウィンドウ",
+     "ウォームアップ",
+     "発言権"
+    ],
+    "queries": [
+     "ノア ウノ 喉のケア",
+     "ウノ 手言権"
+    ]
+   },
+   "en": {
+    "summary": "Noah lectures Eunho not to belt out notes without warming up and to save both his words and laughter today",
+    "keywords": [
+     "Eunho throat",
+     "chat window",
+     "warm up",
+     "speaking rights"
+    ],
+    "queries": [
+     "Noah Eunho throat care",
+     "Eunho no talking"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞碎念喉嚨痛的銀虎別不開嗓就亂飆高音，並叮囑他今天要忍住少說話也別笑",
+    "keywords": [
+     "銀虎喉嚨",
+     "聊天視窗",
+     "開嗓",
+     "發言權"
+    ],
+    "queries": [
+     "諾亞 銀虎 護嗓",
+     "銀虎 禁言"
+    ]
+   }
+  },
+  {
    "start": 273,
    "ko": "걸스나잇에서 따온 연말 외계즈나잇을 두고 노아가 회식은 영어로 피쉬 푸드라고 말장난을 한다",
    "ja": {
@@ -52,6 +138,178 @@
     "queries": [
      "諾亞 Fish Food",
      "諾亞 英文 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 386,
+   "ko": "하민이 오세이사 뜻을 묻자 노아가 오답을 냈다가 오늘 밤 세계에서 이 사랑이 사라진다 해도를 인정한다",
+   "ja": {
+    "summary": "ハミンが『セカコイ』の意味を尋ねると、ノアが誤答した後に正式タイトルを認める",
+    "keywords": [
+     "セカコイ",
+     "OST",
+     "クイズ",
+     "認める"
+    ],
+    "queries": [
+     "ハミン ノア セカコイ 意味",
+     "PLAVE セカコイ OST"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin asks what the abbreviation for “Even If This Love Disappears” stands for, Noah guesses wrong before getting the full title right",
+    "keywords": [
+     "movie abbreviation",
+     "OST",
+     "quiz",
+     "admit"
+    ],
+    "queries": [
+     "Hamin Noah movie quiz",
+     "PLAVE movie OST"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問《今夜，就算這份愛戀從世界上消失》的縮寫是什麼意思，諾亞先答錯才確認了正確片名",
+    "keywords": [
+     "電影縮寫",
+     "OST",
+     "猜題",
+     "承認"
+    ],
+    "queries": [
+     "河玟 諾亞 電影縮寫",
+     "PLAVE 電影 OST"
+    ]
+   }
+  },
+  {
+   "start": 461,
+   "ko": "오세이사 OST 녹음 때 예준이 부른 ASMR 창법이 소름 돋았고 사실 얻어걸린 거라고 이야기한다",
+   "ja": {
+    "summary": "『セカコイ』OSTの収録時、イェジュンが歌ったASMR唱法が鳥肌もので実は偶然の産物だったと話す",
+    "keywords": [
+     "セカコイ",
+     "収録",
+     "ASMR唱法",
+     "偶然"
+    ],
+    "queries": [
+     "イェジュン セカコイ 収録",
+     "ウノ ASMR唱法"
+    ]
+   },
+   "en": {
+    "summary": "The members recall getting chills from Yejun’s ASMR-style singing during the OST recording, which he admits happened completely by chance",
+    "keywords": [
+     "movie OST",
+     "recording",
+     "ASMR vocals",
+     "accident"
+    ],
+    "queries": [
+     "Yejun OST recording",
+     "Eunho ASMR vocals"
+    ]
+   },
+   "tw": {
+    "summary": "成員們提到錄製電影OST時，藝俊的ASMR唱法讓人起雞皮疙瘩，他笑說其實完全是碰巧錄到的",
+    "keywords": [
+     "電影OST",
+     "錄音",
+     "ASMR唱法",
+     "碰巧"
+    ],
+    "queries": [
+     "藝俊 OST 錄音",
+     "銀虎 ASMR唱法"
+    ]
+   }
+  },
+  {
+   "start": 530,
+   "ko": "크리스마스 마니또 선물 근황을 나누던 중 은호가 양꼬치 기계를 옥장판이라고 착각해 멤버들이 놀린다",
+   "ja": {
+    "summary": "クリスマスマニトのプレゼントの近況を話す中、ウノが羊串マシンを玉マットと勘違いしてメンバーたちがからかう",
+    "keywords": [
+     "マニト",
+     "プレゼント",
+     "羊串マシン",
+     "玉マット"
+    ],
+    "queries": [
+     "ウノ マニト 玉マット",
+     "ハミン 羊串マシン"
+    ]
+   },
+   "en": {
+    "summary": "Catching up on their Christmas Secret Santa gifts, Eunho mistakenly calls the lamb skewer machine a jade mat and gets teased",
+    "keywords": [
+     "Secret Santa",
+     "gift",
+     "lamb skewer machine",
+     "jade mat"
+    ],
+    "queries": [
+     "Eunho jade mat mistake",
+     "Hamin lamb skewer machine"
+    ]
+   },
+   "tw": {
+    "summary": "聊起聖誕小天使禮物的近況時，銀虎把烤羊肉串機誤聽成玉石床墊，被成員們笑翻",
+    "keywords": [
+     "小天使",
+     "禮物",
+     "烤羊肉串機",
+     "玉石床墊"
+    ],
+    "queries": [
+     "銀虎 小天使 玉石床墊",
+     "河玟 烤羊肉串機"
+    ]
+   }
+  },
+  {
+   "start": 596,
+   "ko": "노아가 밤비에게 사 준 크리스마스 트리를 회사에 뒀다며 티격태격하다 밤비 집이 힙한 보자기 감성이라고 놀린다",
+   "ja": {
+    "summary": "ノアが買ったクリスマスツリーを会社に置いたまま言い合いになり、バンビの家がヒップな風呂敷感性だとからかう",
+    "keywords": [
+     "マニト",
+     "ツリー",
+     "部屋掃除",
+     "風呂敷"
+    ],
+    "queries": [
+     "バンビ クリスマスツリー",
+     "ノア バンビ 家の感性"
+    ]
+   },
+   "en": {
+    "summary": "Noah playfully sulks that Bamby left the Christmas tree at the company, and the members tease Bamby’s trendy “cloth-on-the-wall” room aesthetic",
+    "keywords": [
+     "Secret Santa",
+     "tree",
+     "cleaning",
+     "cloth aesthetic"
+    ],
+    "queries": [
+     "Bamby Christmas tree",
+     "Noah teases Bamby house"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞吐槽斑比把聖誕樹一直放在公司，大家順便調侃斑比家裡很有「在牆上掛布」的潮人感性",
+    "keywords": [
+     "小天使",
+     "聖誕樹",
+     "打掃",
+     "掛布"
+    ],
+    "queries": [
+     "斑比 聖誕樹",
+     "諾亞 調侃 斑比家"
     ]
    }
   },
@@ -148,6 +406,1830 @@
     "queries": [
      "PLAVE 熱紅酒",
      "PLAVE Ppang Show"
+    ]
+   }
+  },
+  {
+   "start": 907,
+   "ko": "노아가 밤비 옷을 초등학생 유아복 마네킹 같다고 놀리자 은호도 봉숭아 녹음 때 초등학생 같았다고 거든다",
+   "ja": {
+    "summary": "バンビの服を小学生の子ども服マネキンみたいだとノアがからかい、ウノも「ホウセンカ」収録時に小学生のようだったと言う",
+    "keywords": [
+     "バンビファッション",
+     "わんぱくファッション",
+     "子ども服",
+     "ホウセンカ"
+    ],
+    "queries": [
+     "ノア バンビ 子ども服",
+     "ウノ バンビ 小学生"
+    ]
+   },
+   "en": {
+    "summary": "Noah teases Bamby’s outfits as looking like a kids’ department store mannequin, and Eunho agrees he looked like an elementary student recording",
+    "keywords": [
+     "Bamby fashion",
+     "playful style",
+     "kids clothes",
+     "recording"
+    ],
+    "queries": [
+     "Noah Bamby kids clothes",
+     "Eunho Bamby student"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞調侃斑比穿得像百貨公司童裝模特兒，銀虎也附和說他錄音時看起來超像小學生",
+    "keywords": [
+     "斑比穿搭",
+     "淘氣穿搭",
+     "童裝",
+     "錄音"
+    ],
+    "queries": [
+     "諾亞 斑比 童裝",
+     "銀虎 斑比 小學生"
+    ]
+   }
+  },
+  {
+   "start": 1019,
+   "ko": "은호가 바지를 내려 입는다고 하자 노아와 밤비가 늑골까지 올려 입는다며 하민이 반대말은 깅새라고 놀린다",
+   "ja": {
+    "summary": "ウノがズボンを下げて履くと言うと、肋骨まで上げていると言い、ハミンが逆の言葉は「ギンセ」だとからかう",
+    "keywords": [
+     "サギング",
+     "ギンセ",
+     "肋骨",
+     "ウノファッション"
+    ],
+    "queries": [
+     "ハミン サギング 反対語 ギンセ",
+     "ウノ ズボン 肋骨"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho claims he wears his pants sagged, Noah and Bamby say he pulls them up to his ribs and Hamin calls it “ging-sae”",
+    "keywords": [
+     "sagging",
+     "ribs",
+     "Eunho fashion",
+     "joke"
+    ],
+    "queries": [
+     "Hamin sagging opposite",
+     "Eunho pants ribs"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己會穿垮褲，諾亞和斑比反駁他明明拉到肋骨那麼高，河玟還笑說是反過來的「ging-sae」",
+    "keywords": [
+     "垮褲",
+     "肋骨",
+     "銀虎穿搭",
+     "玩笑"
+    ],
+    "queries": [
+     "河玟 垮褲 反義詞",
+     "銀虎 褲子 肋骨"
+    ]
+   }
+  },
+  {
+   "start": 1101,
+   "ko": "밤비가 평양냉면 가게에서 녹음한 ASMR이 버블 앱이 새로고침되며 날아갔다고 아쉬워한다",
+   "ja": {
+    "summary": "平壌冷麺の店で録音したASMRが、Bubbleアプリがリロードされて消えてしまったとバンビが残念がる",
+    "keywords": [
+     "平壌冷麺",
+     "ASMR",
+     "Bubble",
+     "下書き"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺 ASMR 消えた",
+     "ノア リンゴ 宇宙"
+    ]
+   },
+   "en": {
+    "summary": "Bamby laments losing the ASMR audio he recorded at a Pyongyang naengmyeon restaurant after Bubble refreshed the app",
+    "keywords": [
+     "Pyongyang naengmyeon",
+     "ASMR",
+     "Bubble",
+     "draft"
+    ],
+    "queries": [
+     "Bamby naengmyeon ASMR lost",
+     "Noah Apple phone"
+    ]
+   },
+   "tw": {
+    "summary": "斑比遺憾地說自己在平壤冷麵店錄的ASMR，因為Bubble重新整理而整個不見了",
+    "keywords": [
+     "平壤冷麵",
+     "ASMR",
+     "Bubble",
+     "草稿"
+    ],
+    "queries": [
+     "斑比 平壤冷麵 ASMR 消失",
+     "諾亞 蘋果 宇宙"
+    ]
+   }
+  },
+  {
+   "start": 1186,
+   "ko": "새벽에 혼자 사우나를 다녀온 밤비와 하민이 냉탕 온탕을 얘기하다 노아가 때 밀기 얘기를 꺼내 폭소한다",
+   "ja": {
+    "summary": "早朝に1人でサウナへ行ったバンビとハミンが水風呂や温浴を語り、ノアが垢すりの話を出して大笑いする",
+    "keywords": [
+     "サウナ",
+     "水風呂温浴",
+     "毛穴",
+     "テラ人"
+    ],
+    "queries": [
+     "PLAVE サウナ 垢すり",
+     "ノア 人間になった"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin talk about their solo early-morning sauna trips until Noah brings up scrubbing dead skin and everyone bursts out laughing",
+    "keywords": [
+     "sauna",
+     "cold hot bath",
+     "pores",
+     "Terran"
+    ],
+    "queries": [
+     "PLAVE sauna scrub",
+     "Noah human joke"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和河玟聊起清晨獨自去三溫暖泡冷熱水池，結果諾亞一提「搓澡」大家都笑翻了",
+    "keywords": [
+     "三溫暖",
+     "冷熱水池",
+     "毛孔",
+     "Terra人"
+    ],
+    "queries": [
+     "PLAVE 三溫暖 搓澡",
+     "諾亞 變成人了"
+    ]
+   }
+  },
+  {
+   "start": 1370,
+   "ko": "하민이 흑백요리사를 보고 요리 학원에 다니고 싶다고 하자 노아가 재료 살 테니 요리하라고 하며 은호가 대사를 따라한다",
+   "ja": {
+    "summary": "『白と黒のスプーン』を見て料理教室に通いたいと言うハミンに材料は買うとノアが話し、ウノがセリフを真似する",
+    "keywords": [
+     "白と黒のスプーン",
+     "料理",
+     "ソン・ジョンウォン",
+     "ファインダイニング"
+    ],
+    "queries": [
+     "ハミン 白と黒のスプーン 料理",
+     "ウノ 三つ星レストラン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says “Culinary Class Wars” makes him want to take cooking classes; Noah offers to buy ingredients while Eunho quotes Chef Son",
+    "keywords": [
+     "Culinary Class Wars",
+     "cooking",
+     "Son Jong-won",
+     "fine dining"
+    ],
+    "queries": [
+     "Hamin Culinary Class Wars",
+     "Eunho three star quote"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說看完《黑白大廚》想去上烹飪課，諾亞表示願意出食材費，銀虎則在一旁模仿孫主廚名言",
+    "keywords": [
+     "黑白大廚",
+     "料理",
+     "孫鍾元",
+     "精緻餐飲"
+    ],
+    "queries": [
+     "河玟 黑白大廚 料理",
+     "銀虎 三星餐廳"
+    ]
+   }
+  },
+  {
+   "start": 1465,
+   "ko": "바디프로필 진행 여부를 두고 노아가 밤비와 은호를 설득하고 예준은 내후년으로 미루려 해 티격태격한다",
+   "ja": {
+    "summary": "ボディプロフィールの進行についてノアがバンビとウノを説得し、イェジュンは再来年に先延ばししようと言い合う",
+    "keywords": [
+     "ボディプロフィール",
+     "運動",
+     "理想の姿",
+     "再来年"
+    ],
+    "queries": [
+     "ノア ボディプロフィール 進行",
+     "イェジュン ボディプロフィール 再来年"
+    ]
+   },
+   "en": {
+    "summary": "Noah tries persuading Bamby and Eunho to shoot body profiles while Yejun tries pushing his own off until the year after next",
+    "keywords": [
+     "body profile",
+     "workout",
+     "ideal",
+     "year after next"
+    ],
+    "queries": [
+     "Noah body profile push",
+     "Yejun delay body profile"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞努力說服斑比和銀虎拍身材寫真，藝俊則試圖把自己的進度拖到後年",
+    "keywords": [
+     "身材寫真",
+     "運動",
+     "理想型",
+     "後年"
+    ],
+    "queries": [
+     "諾亞 身材寫真 進度",
+     "藝俊 身材寫真 後年"
+    ]
+   }
+  },
+  {
+   "start": 1640,
+   "ko": "밤비가 정글 로케이션 타잔 팬티 콘셉트면 바디프로필을 찍겠다고 하고 예준은 부끄럽다며 묵비권을 행사한다",
+   "ja": {
+    "summary": "ジャングルロケでターザンパンツのコンセプトならボディプロフィールを撮るとバンビが話し、イェジュンは恥ずかしいと黙秘権を使う",
+    "keywords": [
+     "ボディプロフィール",
+     "ターザンパンツ",
+     "ジャングル",
+     "黙秘権"
+    ],
+    "queries": [
+     "バンビ ターザンパンツ ボディプロフィール",
+     "イェジュン 黙秘権"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he’ll shoot a body profile only if it’s a jungle Tarzan concept, while a shy Yejun pleads the fifth",
+    "keywords": [
+     "body profile",
+     "Tarzan",
+     "jungle",
+     "silent"
+    ],
+    "queries": [
+     "Bamby Tarzan body profile",
+     "Yejun shy"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說如果是叢林泰山風就願意拍身材寫真，藝俊則是害羞到直接行使緘默權",
+    "keywords": [
+     "身材寫真",
+     "泰山褲",
+     "叢林",
+     "緘默權"
+    ],
+    "queries": [
+     "斑比 泰山 身材寫真",
+     "藝俊 緘默權"
+    ]
+   }
+  },
+  {
+   "start": 1775,
+   "ko": "은호가 바디프로필을 위해 2주만 달라고 하자 비포 사진을 찍으려고 살을 찌우려는 거냐며 놀린다",
+   "ja": {
+    "summary": "ボディプロフィール用に2週間ほしいとウノが言うと、ビフォー写真を撮るために太るつもりかとからかう",
+    "keywords": [
+     "ボディプロフィール",
+     "2週間",
+     "ビフォー写真",
+     "チートデイ"
+    ],
+    "queries": [
+     "ウノ ボディプロフィール ビフォー写真",
+     "ハミン ビフォーアンドビフォー"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho asks for two weeks to prepare for his body profile, the members tease he’s just bulking up for the “before” photo",
+    "keywords": [
+     "body profile",
+     "two weeks",
+     "before photo",
+     "cheat day"
+    ],
+    "queries": [
+     "Eunho body profile before photo",
+     "Hamin before and before"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎要求給他兩週準備身材寫真，成員們便調侃他是不是想先吃胖拍「對比前」的照片",
+    "keywords": [
+     "身材寫真",
+     "兩週",
+     "對比前",
+     "放縱日"
+    ],
+    "queries": [
+     "銀虎 身材寫真 對比前",
+     "河玟 before and before"
+    ]
+   }
+  },
+  {
+   "start": 1837,
+   "ko": "스타트업 CEO 영상을 본 뒤 은호가 자신의 연기를 부끄러워하며 멤버들과 다시 연기 시범을 보인다",
+   "ja": {
+    "summary": "スタートアップCEO映像を見た後、自分の演技を恥ずかしがるウノとメンバーたちが演技を実演し合う",
+    "keywords": [
+     "スタートアップCEO",
+     "演技",
+     "再現",
+     "ソウル市"
+    ],
+    "queries": [
+     "ウノ スタートアップCEO 演技",
+     "PLAVE これちょっと見て"
+    ]
+   },
+   "en": {
+    "summary": "After watching their startup CEO video, Eunho cringes at his acting and re-enacts the scene with the members",
+    "keywords": [
+     "startup CEO",
+     "acting",
+     "reenactment",
+     "Seoul"
+    ],
+    "queries": [
+     "Eunho startup CEO acting",
+     "PLAVE look at this"
+    ]
+   },
+   "tw": {
+    "summary": "看完新創公司CEO影片後，銀虎對自己的演技感到超害羞，便和成員們現場重新演繹一次",
+    "keywords": [
+     "新創CEO",
+     "演技",
+     "重演",
+     "首爾市"
+    ],
+    "queries": [
+     "銀虎 新創CEO 演技",
+     "PLAVE 你看這個"
+    ]
+   }
+  },
+  {
+   "start": 1976,
+   "ko": "노아가 예준과 하민의 연기를 칭찬하다가 밤비가 건강한 식물 발음이 안 돼 4번 녹음했다는 스태프 제보가 나온다",
+   "ja": {
+    "summary": "ノアがイェジュンとハミンの演技を褒める中、バンビが「健康な植物」の発音に苦戦し4回録ったとスタッフから情報が出る",
+    "keywords": [
+     "健康な植物",
+     "滑舌",
+     "発音",
+     "収録秘話"
+    ],
+    "queries": [
+     "バンビ 健康な植物",
+     "イェジュン ゴンテク"
+    ]
+   },
+   "en": {
+    "summary": "While Noah praises Yejun and Hamin’s acting, staff report Bamby needed four takes because he struggled to pronounce “healthy plant”",
+    "keywords": [
+     "healthy plant",
+     "diction",
+     "pronunciation",
+     "recording"
+    ],
+    "queries": [
+     "Bamby healthy plant",
+     "Yejun acting"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞稱讚藝俊和河玟的演技時，工作人員爆料斑比因為唸不好「健康的植物」總共錄了四次",
+    "keywords": [
+     "健康的植物",
+     "咬字",
+     "發音",
+     "錄音幕後"
+    ],
+    "queries": [
+     "斑比 健康的植物",
+     "藝俊 演技"
+    ]
+   }
+  },
+  {
+   "start": 2055,
+   "ko": "멤버들이 건강한 식물 발음을 따라 하다 예준이 건 발음이 좋다는 말을 듣고 노아가 은호에게 발음을 뭉개라고 디렉션을 준다",
+   "ja": {
+    "summary": "「健康な植物」の発音を真似していてイェジュンの滑舌が褒められ、ノアがウノに発音を崩すよう演出する",
+    "keywords": [
+     "健康な植物",
+     "滑舌",
+     "ノ監督",
+     "発音矯正"
+    ],
+    "queries": [
+     "ノア ウノ 発音 ディレクション",
+     "イェジュン 健康な植物"
+    ]
+   },
+   "en": {
+    "summary": "The members mimic “healthy plant,” praising Yejun’s clear diction while Noah directs Eunho to slur his words slightly",
+    "keywords": [
+     "healthy plant",
+     "diction",
+     "Director Noah",
+     "pronunciation"
+    ],
+    "queries": [
+     "Noah directs Eunho",
+     "Yejun healthy plant"
+    ]
+   },
+   "tw": {
+    "summary": "成員們輪流挑戰唸「健康的植物」，稱讚藝俊咬字很清楚，諾亞還指導銀虎要稍微含糊一點",
+    "keywords": [
+     "健康的植物",
+     "咬字",
+     "諾導演",
+     "發音"
+    ],
+    "queries": [
+     "諾亞 指導 銀虎",
+     "藝俊 健康的植物"
+    ]
+   }
+  },
+  {
+   "start": 2199,
+   "ko": "12월 31일 가요대제전 무대 스포로 밤비는 안 건강하다고 하고 노아는 팝송을 부르며 은호는 땀을 흘린다",
+   "ja": {
+    "summary": "12月31日の『歌謡大祭典』ネタバレとして、バンビは不健康だと言い、ノアは洋楽を歌ってウノは汗を流す",
+    "keywords": [
+     "歌謡大祭典",
+     "ネタバレ",
+     "洋楽",
+     "汗"
+    ],
+    "queries": [
+     "PLAVE 歌謡大祭典 ネタバレ",
+     "ノア 歌謡大祭典 洋楽"
+    ]
+   },
+   "en": {
+    "summary": "As spoilers for the Dec 31 Gayo Daejejeon, Bamby says “unhealthy,” Noah sings a pop song, and Eunho starts sweating",
+    "keywords": [
+     "Gayo Daejejeon",
+     "spoiler",
+     "pop song",
+     "sweat"
+    ],
+    "queries": [
+     "PLAVE Gayo Daejejeon spoiler",
+     "Noah pop song"
+    ]
+   },
+   "tw": {
+    "summary": "作為12月31日歌謠大祭典的爆雷，斑比說「不健康」、諾亞唱了西洋歌曲、銀虎則流起了汗",
+    "keywords": [
+     "歌謠大祭典",
+     "爆雷",
+     "西洋歌",
+     "流汗"
+    ],
+    "queries": [
+     "PLAVE 歌謠大祭典 爆雷",
+     "諾亞 歌謠大祭典 西洋歌"
+    ]
+   }
+  },
+  {
+   "start": 2280,
+   "ko": "2025년 마지막 방송 코너로 서로를 얼마나 아는지 확인하는 2025 멤버 뇌 구조 그리기를 시작한다",
+   "ja": {
+    "summary": "2025年最後の配信コーナーとして、お互いをどれくらい知っているか確認する「2025メンバー脳内メーカー描き」を始める",
+    "keywords": [
+     "脳内メーカー",
+     "コーナー",
+     "2025年"
+    ],
+    "queries": [
+     "PLAVE 脳内メーカー描き",
+     "イェジュン 脳内メーカー"
+    ]
+   },
+   "en": {
+    "summary": "For the final 2025 broadcast segment, the members start drawing 2025 brain maps to test how well they know each other",
+    "keywords": [
+     "brain map",
+     "segment",
+     "2025"
+    ],
+    "queries": [
+     "PLAVE brain map segment",
+     "Yejun brain map"
+    ]
+   },
+   "tw": {
+    "summary": "作為2025最後一場直播的環節，成員們開始畫「2025成員腦內構造」來考驗彼此有多了解對方",
+    "keywords": [
+     "腦內構造",
+     "環節",
+     "2025年"
+    ],
+    "queries": [
+     "PLAVE 畫腦內構造",
+     "藝俊 腦內構造"
+    ]
+   }
+  },
+  {
+   "start": 2374,
+   "ko": "예준의 뇌 구조를 대신 쓰는 동안 하민이 뻔한 건 재미없다고 하자 예준은 자기가 노잼이라며 사과한다",
+   "ja": {
+    "summary": "イェジュンの脳内メーカーを代わりに書く間、ベタなのは面白くないとハミンが言い、イェジュンがつまらなくてごめんと謝る",
+    "keywords": [
+     "脳内メーカー",
+     "つまらない",
+     "1等花婿候補"
+    ],
+    "queries": [
+     "イェジュン つまらない 脳内メーカー",
+     "ハミン 面白くない"
+    ]
+   },
+   "en": {
+    "summary": "While drawing Yejun’s brain map, Hamin complains obvious answers are boring, and Yejun apologizes for being no fun",
+    "keywords": [
+     "brain map",
+     "boring",
+     "top groom"
+    ],
+    "queries": [
+     "Yejun boring brain map",
+     "Hamin no fun"
+    ]
+   },
+   "tw": {
+    "summary": "幫藝俊寫腦內構造時河玟吐槽太老套不好笑，藝俊便笑著道歉說自己就是很無趣",
+    "keywords": [
+     "腦內構造",
+     "無趣",
+     "一等新郎"
+    ],
+    "queries": [
+     "藝俊 無趣 腦內構造",
+     "河玟 不好笑"
+    ]
+   }
+  },
+  {
+   "start": 2558,
+   "ko": "예준의 뇌 구조에 행복과 가족만 가득하자 멤버들이 1등 신랑감 이미지 대신 쁜라구와 해산물을 적는다",
+   "ja": {
+    "summary": "イェジュンの脳内メーカーが幸せと家族ばかりで、1等花婿候補のイメージの代わりに「プンラグ」と海鮮を書き込む",
+    "keywords": [
+     "イェジュン脳内メーカー",
+     "1等花婿候補",
+     "プンラグ",
+     "海鮮"
+    ],
+    "queries": [
+     "イェジュン 脳内メーカー プンラグ",
+     "ハミン イェジュン 脳内メーカー"
+    ]
+   },
+   "en": {
+    "summary": "Seeing Yejun only wrote happiness and family, the members ditch his top-groom image and fill his brain map with yogurt and seafood",
+    "keywords": [
+     "Yejun brain map",
+     "top groom",
+     "yogurt",
+     "seafood"
+    ],
+    "queries": [
+     "Yejun brain map yogurt",
+     "Hamin Yejun brain map"
+    ]
+   },
+   "tw": {
+    "summary": "看到藝俊自己只寫了幸福和家人，成員們決定打破他一等新郎形象，改寫進優酪乳和海鮮",
+    "keywords": [
+     "藝俊腦內構造",
+     "一等新郎",
+     "優酪乳",
+     "海鮮"
+    ],
+    "queries": [
+     "藝俊 腦內構造 優酪乳",
+     "河玟 藝俊 腦內構造"
+    ]
+   }
+  },
+  {
+   "start": 2640,
+   "ko": "멤버들이 예준의 뇌 구조에 도파민과 연프를 적고 추울 때 집 안에서 사각형으로 산책한다고 놀린다",
+   "ja": {
+    "summary": "イェジュンの脳内メーカーにドーパミンと恋愛番組を書き、寒い時は家の中を四角く散歩しているとからかう",
+    "keywords": [
+     "ドーパミン",
+     "恋愛番組",
+     "散歩",
+     "ロボット掃除機"
+    ],
+    "queries": [
+     "イェジュン 家の中 散歩",
+     "ウノ イェジュン ドーパミン"
+    ]
+   },
+   "en": {
+    "summary": "Adding dopamine and dating shows to Yejun’s brain map, the members tease him for pacing around his house in rectangles when it’s cold",
+    "keywords": [
+     "dopamine",
+     "dating show",
+     "walking",
+     "robot vacuum"
+    ],
+    "queries": [
+     "Yejun indoor walk",
+     "Eunho Yejun dopamine"
+    ]
+   },
+   "tw": {
+    "summary": "成員們在藝俊腦內構造加上多巴胺與戀愛綜藝，還笑他天氣冷時會在自家客廳繞方形散步",
+    "keywords": [
+     "多巴胺",
+     "戀愛綜藝",
+     "散步",
+     "掃地機器人"
+    ],
+    "queries": [
+     "藝俊 在家散步",
+     "銀虎 藝俊 多巴胺"
+    ]
+   }
+  },
+  {
+   "start": 2778,
+   "ko": "하민이 자신의 뇌 구조에 배고픔과 발레와 운동을 적자 예준과 노아가 컨설팅이라며 놀리고 독서 목표 10권을 말한다",
+   "ja": {
+    "summary": "ハミンの脳内メーカーに空腹、バレエ、運動と書かれ、イェジュンとノアがからかいながら読書目標10冊の話が出る",
+    "keywords": [
+     "ハミン脳内メーカー",
+     "バレエ",
+     "読書10冊",
+     "サウナ"
+    ],
+    "queries": [
+     "ハミン 脳内メーカー バレエ",
+     "ハミン 読書目標 10冊"
+    ]
+   },
+   "en": {
+    "summary": "Hamin puts hunger, ballet, and exercise on his brain map, drawing teasing from Yejun and Noah before sharing his goal of 10 books",
+    "keywords": [
+     "Hamin brain map",
+     "ballet",
+     "10 books",
+     "sauna"
+    ],
+    "queries": [
+     "Hamin brain map ballet",
+     "Hamin 10 books goal"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在自己的腦內構造寫了肚子餓、芭蕾和運動，被藝俊和諾亞吐槽之餘還聊到讀書目標是10本",
+    "keywords": [
+     "河玟腦內構造",
+     "芭蕾",
+     "讀書10本",
+     "三溫暖"
+    ],
+    "queries": [
+     "河玟 腦內構造 芭蕾",
+     "河玟 讀書目標 10本"
+    ]
+   }
+  },
+  {
+   "start": 3070,
+   "ko": "하민의 뇌 구조에 적힌 바다를 두고 재작년 일이라고 하자 노아가 쁜라구 넘버원이라며 예준과 레벨을 비교한다",
+   "ja": {
+    "summary": "ハミンの脳内メーカーの「海」は一昨年の話だと言い、ノアが「プンラグナンバーワン」だとイェジュンと比較する",
+    "keywords": [
+     "ハミン脳内メーカー",
+     "海",
+     "プンラグ",
+     "ナンバーワン"
+    ],
+    "queries": [
+     "ハミン プンラグ ナンバーワン",
+     "ノア イェジュン ハミン 酒量"
+    ]
+   },
+   "en": {
+    "summary": "Saying the “ocean” on his brain map is from two years ago, Noah crowns Hamin number one at drinking yogurt alongside Yejun",
+    "keywords": [
+     "Hamin brain map",
+     "ocean",
+     "yogurt",
+     "number one"
+    ],
+    "queries": [
+     "Hamin yogurt number one",
+     "Noah Yejun Hamin drinking"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說腦內構造上的「海」是前年的事了，諾亞便笑稱他是優酪乳界第一名並拿他和藝俊比較",
+    "keywords": [
+     "河玟腦內構造",
+     "海",
+     "優酪乳",
+     "第一名"
+    ],
+    "queries": [
+     "河玟 優酪乳第一名",
+     "諾亞 藝俊 河玟 酒量"
+    ]
+   }
+  },
+  {
+   "start": 3200,
+   "ko": "쇼핑 키워드에서 노아가 하민이 자신을 몰래 따라 산다고 몰아가자 2026년에 누가 먼저 샀는지 표를 만들자고 한다",
+   "ja": {
+    "summary": "ショッピングのキーワードでハミンが自分をこっそり真似して買うとノアが責め、2026年に表を作ろうと話す",
+    "keywords": [
+     "ショッピング",
+     "ノアの真似",
+     "靴",
+     "年末決算"
+    ],
+    "queries": [
+     "ノア ハミン 真似して買う",
+     "イェジュン ファッション 表"
+    ]
+   },
+   "en": {
+    "summary": "Noah accuses Hamin of secretly copying his shopping purchases, so Yejun suggests making a chart in 2026 to track who bought first",
+    "keywords": [
+     "shopping",
+     "copying Noah",
+     "shoes",
+     "year-end recap"
+    ],
+    "queries": [
+     "Noah Hamin copying",
+     "Yejun fashion chart"
+    ]
+   },
+   "tw": {
+    "summary": "聊到購物時諾亞指控河玟偷偷學他買東西，藝俊便提議2026年來做張表格記錄誰先買的",
+    "keywords": [
+     "購物",
+     "學諾亞",
+     "鞋子",
+     "年終總結"
+    ],
+    "queries": [
+     "諾亞 河玟 學買",
+     "藝俊 時尚表格"
+    ]
+   }
+  },
+  {
+   "start": 3360,
+   "ko": "은호가 옷 스타일 뚝심이 있는 예준을 롤모델로 꼽자 예준이 아끼던 검은 패딩과 경량 숏패딩을 샀다고 밝힌다",
+   "ja": {
+    "summary": "服のスタイルに芯があるイェジュンをウノがロールモデルに挙げ、大切にしていた黒いダウンと軽量ショートダウンを買ったとイェジュンが明かす",
+    "keywords": [
+     "イェジュンファッション",
+     "一貫性",
+     "カスタムフーディー",
+     "軽量ショートダウン"
+    ],
+    "queries": [
+     "イェジュン 服 一貫性",
+     "イェジュン 軽量ショートダウン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho picks Yejun as his fashion role model for his stubborn consistency, and Yejun shares he bought a cherished black padded jacket and light short puffer",
+    "keywords": [
+     "Yejun fashion",
+     "consistency",
+     "custom hoodie",
+     "light puffer"
+    ],
+    "queries": [
+     "Yejun fashion consistency",
+     "Yejun light puffer"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎稱讚藝俊穿搭始終如一是自己的榜樣，藝俊便透露自己買了黑色羽絨外套和輕薄短版羽絨服",
+    "keywords": [
+     "藝俊穿搭",
+     "始終如一",
+     "客製帽T",
+     "輕薄短羽絨"
+    ],
+    "queries": [
+     "藝俊 穿搭 始終如一",
+     "藝俊 輕薄短羽絨"
+    ]
+   }
+  },
+  {
+   "start": 3564,
+   "ko": "예준이 즐겨 쓰던 검은색 나일론 모자를 잃어버려 소파를 다 뜯고 찾았다고 하자 하민이 지나친 요구르트를 놀린다",
+   "ja": {
+    "summary": "愛用していた黒いナイロン帽子をなくしてソファをひっくり返して探したと話し、ヨーグルトの飲みすぎをハミンがからかう",
+    "keywords": [
+     "帽子紛失",
+     "ナイロン帽子",
+     "ソファ",
+     "ヨーグルト"
+    ],
+    "queries": [
+     "イェジュン 帽子 なくした",
+     "ハミン イェジュン ソファ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he tore apart the sofa looking for his favorite black nylon cap, and Hamin teases him about drinking too much yogurt",
+    "keywords": [
+     "lost hat",
+     "nylon cap",
+     "sofa",
+     "yogurt"
+    ],
+    "queries": [
+     "Yejun lost cap",
+     "Hamin Yejun sofa"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說弄丟了最愛的黑色尼龍帽還把沙發翻過來找，河玟則調侃他都是喝太多優酪乳惹的禍",
+    "keywords": [
+     "弄丟帽子",
+     "尼龍帽",
+     "沙發",
+     "優酪乳"
+    ],
+    "queries": [
+     "藝俊 弄丟帽子",
+     "河玟 藝俊 沙發"
+    ]
+   }
+  },
+  {
+   "start": 3711,
+   "ko": "노아가 자기 뇌 구조를 쓰다 다큐로 흘러가고 인생을 너무 재미없게 사나 싶다고 하며 은호는 글자를 고쳐 달라고 한다",
+   "ja": {
+    "summary": "自分の脳内メーカーを書いていてドキュメンタリーになり、人生がつまらなすぎるかもとノアが話し、ウノが文字を直してくれと言う",
+    "keywords": [
+     "脳内メーカー",
+     "ドキュメンタリー",
+     "ドーパミン"
+    ],
+    "queries": [
+     "ノア 人生 つまらない",
+     "ウノ 正確な表現"
+    ]
+   },
+   "en": {
+    "summary": "Noah worries his brain map feels like a boring documentary about his life, while Eunho asks him to fix a wording detail",
+    "keywords": [
+     "brain map",
+     "documentary",
+     "dopamine"
+    ],
+    "queries": [
+     "Noah boring life",
+     "Eunho exact wording"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞寫自己的腦內構造寫到像紀錄片，感嘆人生會不會太無趣，銀虎則拜託他修改字眼",
+    "keywords": [
+     "腦內構造",
+     "紀錄片",
+     "多巴胺"
+    ],
+    "queries": [
+     "諾亞 人生無趣",
+     "銀虎 精準表達"
+    ]
+   }
+  },
+  {
+   "start": 3840,
+   "ko": "노아의 뇌 구조 공개 중 은호가 문회라는 오타를 발견하고 글로도 발음이 휘고 샌다고 놀린다",
+   "ja": {
+    "summary": "ノアの脳内メーカーで「ムネ」という誤字をウノが見つけ、文章でも発音が滑って漏れているとからかう",
+    "keywords": [
+     "ノア脳内メーカー",
+     "ムネ",
+     "誤字",
+     "発音"
+    ],
+    "queries": [
+     "ノア ムネ 誤字",
+     "ウノ ノア 文章でも漏れる"
+    ]
+   },
+   "en": {
+    "summary": "Eunho spots a typo in Noah’s brain map and teases him that his pronunciation even slips and leaks in writing",
+    "keywords": [
+     "Noah brain map",
+     "typo",
+     "pronunciation"
+    ],
+    "queries": [
+     "Noah typo brain map",
+     "Eunho teases Noah"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在諾亞的腦內構造裡抓到錯字，調侃諾亞連寫字都會「大舌頭」漏風",
+    "keywords": [
+     "諾亞腦內構造",
+     "錯字",
+     "發音"
+    ],
+    "queries": [
+     "諾亞 錯字 腦內構造",
+     "銀虎 調侃諾亞"
+    ]
+   }
+  },
+  {
+   "start": 3955,
+   "ko": "멤버들이 노아의 뇌 구조에 그게 아니고와 눈썹이 올라가는 예?!와 피부 관리와 운동한 척을 적고 설명한다",
+   "ja": {
+    "summary": "ノアの脳内メーカーに「そうじゃなくて」や眉が上がる「えっ?!」、スキンケア、運動したふりを書いて説明する",
+    "keywords": [
+     "ノア脳内メーカー",
+     "そうじゃなくて",
+     "スキンケア",
+     "運動したふり"
+    ],
+    "queries": [
+     "ノア 脳内メーカー そうじゃなくて",
+     "ハミン ノア 眉"
+    ]
+   },
+   "en": {
+    "summary": "The members explain what they wrote on Noah’s brain map, including “that’s not it,” his raised eyebrow “Huh?!”, skincare, and pretending to work out",
+    "keywords": [
+     "Noah brain map",
+     "skincare",
+     "eyebrow",
+     "pretending workout"
+    ],
+    "queries": [
+     "Noah brain map skincare",
+     "Hamin Noah eyebrow"
+    ]
+   },
+   "tw": {
+    "summary": "成員們在諾亞的腦內構造寫下「不是那樣」、眉毛飛起的「蛤？！」、皮膚管理和假裝運動並逐一解釋",
+    "keywords": [
+     "諾亞腦內構造",
+     "不是那樣",
+     "皮膚管理",
+     "假裝運動"
+    ],
+    "queries": [
+     "諾亞 腦內構造 不是那樣",
+     "河玟 諾亞 眉毛"
+    ]
+   }
+  },
+  {
+   "start": 4080,
+   "ko": "노아와 하민이 기본 운동 저지와 군인 느낌을 두고 누가 먼저 샀는지 열띤 패션 공방을 벌인다",
+   "ja": {
+    "summary": "ノアとハミンが基本のジャージと軍人っぽい見た目を巡って、どちらが先に買ったか熱いファッション論争をする",
+    "keywords": [
+     "ジャージ",
+     "末年兵長",
+     "ファッション論争",
+     "ノアハミン"
+    ],
+    "queries": [
+     "ノア ハミン ジャージ",
+     "ノア 末年兵長"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin get into a heated fashion debate over a basic track jacket and military look, arguing who bought it first",
+    "keywords": [
+     "track jacket",
+     "soldier look",
+     "fashion debate",
+     "Noah Hamin"
+    ],
+    "queries": [
+     "Noah Hamin track jacket",
+     "Noah soldier look"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟圍繞著基本款運動外套和軍人感展開激烈的時尚攻防，爭論到底是誰先買的",
+    "keywords": [
+     "運動外套",
+     "老兵",
+     "時尚攻防",
+     "諾亞河玟"
+    ],
+    "queries": [
+     "諾亞 河玟 運動外套",
+     "諾亞 老兵"
+    ]
+   }
+  },
+  {
+   "start": 4220,
+   "ko": "경량 패딩이 본부장님 패딩으로 놀림받을 때부터 입었다는 노아의 말에 하민이 2026년에 끝장을 보자고 선언한다",
+   "ja": {
+    "summary": "軽量ダウンが「本部長ダウン」とからかわれていた頃から着ていたというノアに、2026年に決着をつけようとハミンが言う",
+    "keywords": [
+     "軽量ダウン",
+     "本部長ダウン",
+     "サギング",
+     "トレンドセッター"
+    ],
+    "queries": [
+     "ノア 本部長ダウン",
+     "ハミン ノア 軽量ダウン"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he wore light puffer jackets back when people called them “director jackets,” and Hamin vows to settle it in 2026",
+    "keywords": [
+     "light puffer",
+     "director jacket",
+     "sagging",
+     "trendsetter"
+    ],
+    "queries": [
+     "Noah director jacket",
+     "Hamin Noah light puffer"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說輕薄羽絨服以前被笑稱「本部長外套」時自己就在穿了，河玟便放話2026年一定要分出勝負",
+    "keywords": [
+     "輕薄羽絨",
+     "本部長外套",
+     "潮流先驅"
+    ],
+    "queries": [
+     "諾亞 本部長外套",
+     "河玟 諾亞 輕薄羽絨"
+    ]
+   }
+  },
+  {
+   "start": 4429,
+   "ko": "밤비의 뇌 구조를 대신 쓰면서 밤비는 기운이나 사주 같은 영적인 걸 좋아한다고 떠올린다",
+   "ja": {
+    "summary": "バンビの脳内メーカーを代わりに書きながら、バンビは気や四柱推命などのスピリチュアルなことが好きだと思い出す",
+    "keywords": [
+     "脳内メーカー",
+     "スピリチュアル",
+     "四柱推命"
+    ],
+    "queries": [
+     "ノア バンビ スピリチュアル",
+     "ウノ バンビ 自信あり"
+    ]
+   },
+   "en": {
+    "summary": "While filling out Bamby’s brain map, the members recall his love for spiritual things like energy and fortune-telling (Saju)",
+    "keywords": [
+     "brain map",
+     "spiritual",
+     "fortune telling"
+    ],
+    "queries": [
+     "Noah Bamby spiritual",
+     "Eunho Bamby confident"
+    ]
+   },
+   "tw": {
+    "summary": "成員們幫斑比寫腦內構造時，想起他很喜歡氣場、八字這類神秘學的東西",
+    "keywords": [
+     "腦內構造",
+     "神秘學",
+     "八字"
+    ],
+    "queries": [
+     "諾亞 斑比 神秘學",
+     "銀虎 斑比 有自信"
+    ]
+   }
+  },
+  {
+   "start": 4585,
+   "ko": "밤비의 뇌 구조에서 은호가 위스키와 허세 위치까지 맞히고 노아가 조선시대와 명리학과 샤머니즘을 설명한다",
+   "ja": {
+    "summary": "バンビの脳内メーカーでウノがウイスキーと見栄の位置まで当て、ノアが朝鮮時代や命理学、シャーマニズムを説明する",
+    "keywords": [
+     "バンビ脳内メーカー",
+     "見栄",
+     "朝鮮時代",
+     "シャーマニズム"
+    ],
+    "queries": [
+     "バンビ 四柱推命 シャーマニズム",
+     "ウノ バンビ 見栄"
+    ]
+   },
+   "en": {
+    "summary": "Eunho guesses the exact spot for whiskey and showing off on Bamby’s brain map while Noah explains the Joseon era and shamanism notes",
+    "keywords": [
+     "Bamby brain map",
+     "showing off",
+     "Joseon",
+     "shamanism"
+    ],
+    "queries": [
+     "Bamby fortune telling shamanism",
+     "Eunho Bamby showing off"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎精準猜中斑比腦內構造裡威士忌和愛面子的位置，諾亞則解釋了朝鮮時代、命理學和薩滿教",
+    "keywords": [
+     "斑比腦內構造",
+     "愛面子",
+     "朝鮮時代",
+     "薩滿教"
+    ],
+    "queries": [
+     "斑比 八字 薩滿教",
+     "銀虎 斑比 愛面子"
+    ]
+   }
+  },
+  {
+   "start": 4675,
+   "ko": "노아가 밤비의 뇌 구조에 나는 특별해를 쓴 이유를 설명하고 하민이 멍 때릴 때를 뜻하는 물음표를 짚는다",
+   "ja": {
+    "summary": "バンビの脳内メーカーに「僕は特別」と書いた理由をノアが説明し、ぼーっとする時を表す疑問符をハミンが指摘する",
+    "keywords": [
+     "僕は特別",
+     "アイムスペシャル",
+     "ピカチュウバレー",
+     "ぼーっとする"
+    ],
+    "queries": [
+     "バンビ 僕は特別",
+     "ハミン バンビ ぼーっとする"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains why he wrote “I’m special” on Bamby’s brain map, and Hamin points out the question mark for when Bamby zones out",
+    "keywords": [
+     "I’m special",
+     "Pikachu Volleyball",
+     "spacing out"
+    ],
+    "queries": [
+     "Bamby I’m special",
+     "Hamin Bamby spacing out"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋在斑比腦內構造寫下「我很特別」的原因，河玟則指出額頭上的問號代表他常在放空",
+    "keywords": [
+     "我很特別",
+     "皮卡丘打排球",
+     "放空"
+    ],
+    "queries": [
+     "斑比 我很特別",
+     "河玟 斑比 放空"
+    ]
+   }
+  },
+  {
+   "start": 4853,
+   "ko": "은호의 뇌 구조를 적으며 하나로 끝났다는 말이 나오고 상처받을까 봐 망설이며 예준은 뒷모습이 귀엽다고 한다",
+   "ja": {
+    "summary": "ウノの脳内メーカーを書きながら1つで終わったという声が出て、傷つくかもとためらいつつ後ろ姿が可愛いとイェジュンが言う",
+    "keywords": [
+     "脳内メーカー",
+     "傷つく",
+     "可愛い"
+    ],
+    "queries": [
+     "イェジュン 後ろ姿 可愛い",
+     "PLAVE ウノ 脳内メーカー"
+    ]
+   },
+   "en": {
+    "summary": "Writing Eunho’s brain map, the members worry one word sums it up and hesitate to hurt him, while Yejun calls his back view cute",
+    "keywords": [
+     "brain map",
+     "hurt feelings",
+     "cute"
+    ],
+    "queries": [
+     "Yejun cute back view",
+     "PLAVE Eunho brain map"
+    ]
+   },
+   "tw": {
+    "summary": "寫銀虎腦內構造時大家笑說一個詞就結束了，邊猶豫會不會傷到他，藝俊邊說銀虎背影很可愛",
+    "keywords": [
+     "腦內構造",
+     "受傷",
+     "可愛"
+    ],
+    "queries": [
+     "藝俊 背影可愛",
+     "PLAVE 銀虎 腦內構造"
+    ]
+   }
+  },
+  {
+   "start": 5050,
+   "ko": "은호의 뇌 구조에서 칼로리 계산과 답정너와 사마죄가 나오자 은호가 밤비 눈치를 피해 볼륨 0으로 봤다고 털어놓는다",
+   "ja": {
+    "summary": "ウノの脳内メーカーにカロリー計算や「答えが決まっている」、サマジェが出て、バンビの目を避けて音量0で見たと打ち明ける",
+    "keywords": [
+     "ウノ脳内メーカー",
+     "カロリー",
+     "サマジェ",
+     "音量0"
+    ],
+    "queries": [
+     "ウノ サマジェ 音量0",
+     "バンビ ウノ サマジェ"
+    ]
+   },
+   "en": {
+    "summary": "Calorie counting and his love for “Samajoe” appear on Eunho’s brain map, and he confesses watching it on mute to avoid Bamby’s teasing",
+    "keywords": [
+     "Eunho brain map",
+     "calorie",
+     "Samajoe",
+     "volume 0"
+    ],
+    "queries": [
+     "Eunho Samajoe volume 0",
+     "Bamby Eunho Samajoe"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎的腦內構造出現熱量計算、既定答案和《Samajoe》，他坦言為了躲避斑比盯梢曾開靜音偷偷看",
+    "keywords": [
+     "銀虎腦內構造",
+     "熱量",
+     "Samajoe",
+     "靜音"
+    ],
+    "queries": [
+     "銀虎 Samajoe 靜音",
+     "斑比 銀虎 Samajoe"
+    ]
+   }
+  },
+  {
+   "start": 5184,
+   "ko": "하민이 은호와 40분 고민 상담한 뒤 노아에게 똑같이 또 물은 일화를 밝히고 멤버들이 만약에와 손 플러팅을 놀린다",
+   "ja": {
+    "summary": "ウノと40分悩み相談した後にノアに同じことを聞き直した話をハミンが明かし、「もし」や手の口説き文句をからかう",
+    "keywords": [
+     "悩み相談",
+     "もし",
+     "連発",
+     "口説き文句"
+    ],
+    "queries": [
+     "ウノ ハミン 悩み相談",
+     "ウノ 手の口説き文句"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals Eunho consulted him for 40 minutes only to ask Noah the exact same thing, and the members tease his “what if” questions",
+    "keywords": [
+     "advice",
+     "what if",
+     "hand flirting"
+    ],
+    "queries": [
+     "Eunho Hamin advice",
+     "Eunho hand flirting"
+    ]
+   },
+   "tw": {
+    "summary": "河玟爆料銀虎找他傾訴煩惱40分鐘後又跑去問諾亞一模一樣的事，成員們順便調侃他的「如果」和手部撩人",
+    "keywords": [
+     "煩惱諮詢",
+     "如果",
+     "撩人"
+    ],
+    "queries": [
+     "銀虎 河玟 煩惱諮詢",
+     "銀虎 手部撩人"
+    ]
+   }
+  },
+  {
+   "start": 5360,
+   "ko": "은호가 재밌는 걸 보면 하민에게 자꾸 보여 준다며 혼자 그 세상 안에 들어가 있고 예준은 사마죄가 내년 상반기까지 간다고 한다",
+   "ja": {
+    "summary": "面白いものを見るとハミンに何度も見せてその世界に入り込むと話し、イェジュンはサマジェが来年の上半期まで続くと言う",
+    "keywords": [
+     "サマジェ",
+     "没入",
+     "からかい"
+    ],
+    "queries": [
+     "ハミン その世界の中にいる",
+     "バンビ ウノ 濃度が濃い"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says Eunho gets completely sucked into his own world showing him funny clips, and Yejun jokes “Samajoe” will last till next summer",
+    "keywords": [
+     "Samajoe",
+     "immersed",
+     "teasing"
+    ],
+    "queries": [
+     "Hamin in his own world",
+     "Bamby Eunho intense"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎一看到好笑的就會狂分享給河玟並陷入自己的世界，藝俊則笑說《Samajoe》熱潮會持續到明年上半年",
+    "keywords": [
+     "Samajoe",
+     "沉浸",
+     "調侃"
+    ],
+    "queries": [
+     "河玟 進入那個世界",
+     "斑比 銀虎 濃度高"
+    ]
+   }
+  },
+  {
+   "start": 5498,
+   "ko": "예준이 타겟과 아바타와 본부로 나누는 입을 빌려 말해요 규칙을 설명하고 은호는 목이 풀리는 마사지를 알려준다",
+   "ja": {
+    "summary": "ターゲット、アバター、本部に分かれる「口を借りて言います」のルールをイェジュンが説明し、ウノは喉をほぐすマッサージを教える",
+    "keywords": [
+     "口を借りて言います",
+     "アバター",
+     "ルール",
+     "喉マッサージ"
+    ],
+    "queries": [
+     "イェジュン アバターゲーム ルール",
+     "ウノ 喉マッサージ コツ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains the rules of “Speak Through Your Mouth” with target, avatar, and headquarters roles, while Eunho shares a throat massage tip",
+    "keywords": [
+     "Speak Through Your Mouth",
+     "avatar",
+     "rules",
+     "throat massage"
+    ],
+    "queries": [
+     "Yejun avatar game rules",
+     "Eunho throat massage"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說明分成目標、化身與總部的「借你的嘴說出來」遊戲規則，銀虎也順便分享放鬆喉嚨的按摩法",
+    "keywords": [
+     "借嘴說出來",
+     "化身",
+     "規則",
+     "喉嚨按摩"
+    ],
+    "queries": [
+     "藝俊 化身遊戲 規則",
+     "銀虎 喉嚨按摩"
+    ]
+   }
+  },
+  {
+   "start": 5810,
+   "ko": "니 입을 빌려 말해요 첫 타깃 예준에게 아바타 은호가 5등 신랑감과 방귀 소리를 말하고 예준이 밤비를 찍어 틀린다",
+   "ja": {
+    "summary": "最初のターゲット・イェジュンに、アバターのウノが「5等花婿候補」とおならの音を言い、バンビを指名して外す",
+    "keywords": [
+     "口を借りて言います",
+     "5等花婿候補",
+     "おならの音",
+     "アバター"
+    ],
+    "queries": [
+     "ウノ イェジュン 5等花婿候補",
+     "イェジュン 口を借りて言います"
+    ]
+   },
+   "en": {
+    "summary": "Avatar Eunho tells first target Yejun he’s a “5th-rate groom” and makes fart noises, and Yejun guesses Bamby incorrectly",
+    "keywords": [
+     "Speak Through Your Mouth",
+     "5th-rate groom",
+     "fart sound",
+     "avatar"
+    ],
+    "queries": [
+     "Eunho Yejun 5th groom",
+     "Yejun avatar game"
+    ]
+   },
+   "tw": {
+    "summary": "第一棒目標藝俊被化身銀虎嗆「五等新郎人選」還學放屁聲，最後藝俊猜斑比結果答錯",
+    "keywords": [
+     "借嘴說出來",
+     "五等新郎",
+     "放屁聲",
+     "化身"
+    ],
+    "queries": [
+     "銀虎 藝俊 五等新郎",
+     "藝俊 借嘴說出來"
+    ]
+   }
+  },
+  {
+   "start": 6140,
+   "ko": "은호 타깃 게임에서 아바타 노아가 하민이보다 옷을 못 입고 다 따라 샀다고 고백한 뒤 은호가 밤비를 찍어 틀린다",
+   "ja": {
+    "summary": "ウノがターゲットのゲームで、アバターのノアがハミンより服が下手で全部真似して買ったと告白し、ウノがバンビを指名して外す",
+    "keywords": [
+     "口を借りて言います",
+     "ハメン",
+     "ロールモデル",
+     "告白"
+    ],
+    "queries": [
+     "ノア ハミン 告白 ハメン",
+     "ウノ 口を借りて言います"
+    ]
+   },
+   "en": {
+    "summary": "During Eunho’s turn, avatar Noah confesses he dresses worse than Hamin and copied all his clothes, and Eunho guesses Bamby incorrectly",
+    "keywords": [
+     "Speak Through Your Mouth",
+     "Hamen",
+     "role model",
+     "confession"
+    ],
+    "queries": [
+     "Noah Hamin confession Hamen",
+     "Eunho avatar game"
+    ]
+   },
+   "tw": {
+    "summary": "輪到銀虎當目標時，化身諾亞被迫告白自己穿搭不如河玟還全都學他買，銀虎最後猜斑比結果答錯",
+    "keywords": [
+     "借嘴說出來",
+     "河門",
+     "榜樣",
+     "告白"
+    ],
+    "queries": [
+     "諾亞 河玟 告白",
+     "銀虎 借嘴說出來"
+    ]
+   }
+  },
+  {
+   "start": 6370,
+   "ko": "노아 타깃 게임에서 아바타 하민이 낡아빠진 져지와 개 구리라며 놀리자 노아가 예준을 찍고 정답은 공개하지 않는다",
+   "ja": {
+    "summary": "ノアがターゲットのゲームで、アバターのハミンがボロボロのジャージと「超ダサい」と言ってからかい、ノアはイェジュンを指名する",
+    "keywords": [
+     "口を借りて言います",
+     "ボロボロのジャージ",
+     "超ダサい",
+     "800打"
+    ],
+    "queries": [
+     "ハミン ノア ボロボロのジャージ",
+     "ノア 口を借りて言います"
+    ]
+   },
+   "en": {
+    "summary": "During Noah’s turn, avatar Hamin roasts his worn-out track jacket as ugly, and Noah picks Yejun without the answer being revealed",
+    "keywords": [
+     "Speak Through Your Mouth",
+     "worn jacket",
+     "ugly",
+     "fast typing"
+    ],
+    "queries": [
+     "Hamin Noah worn jacket",
+     "Noah avatar game"
+    ]
+   },
+   "tw": {
+    "summary": "輪到諾亞當目標時，化身河玟嗆他運動外套又破又醜，諾亞最後指認藝俊但答案並未公開",
+    "keywords": [
+     "借嘴說出來",
+     "破舊外套",
+     "超醜",
+     "打字快"
+    ],
+    "queries": [
+     "河玟 諾亞 破舊外套",
+     "諾亞 借嘴說出來"
+    ]
+   }
+  },
+  {
+   "start": 6645,
+   "ko": "하민 타깃 게임에서 아바타 밤비가 살 뺄 거냐와 막핏을 던진 뒤 하민이 한노아를 외쳐 끝난다",
+   "ja": {
+    "summary": "ハミンがターゲットのゲームで、アバターのバンビが「痩せる気あるか」「ガバガバフィット」と投げかけ、ハミンはハン・ノアと叫んで終える",
+    "keywords": [
+     "口を借りて言います",
+     "ガバガバフィット",
+     "バレエ服",
+     "子ども服"
+    ],
+    "queries": [
+     "バンビ ハミン ガバガバフィット",
+     "ハミン 痩せる気あるか"
+    ]
+   },
+   "en": {
+    "summary": "During Hamin’s turn, avatar Bamby hits him with “are you going to lose weight” and “sloppy fit,” and Hamin yells “Han Noah”",
+    "keywords": [
+     "Speak Through Your Mouth",
+     "sloppy fit",
+     "ballet wear",
+     "kids clothes"
+    ],
+    "queries": [
+     "Bamby Hamin sloppy fit",
+     "Hamin lose weight"
+    ]
+   },
+   "tw": {
+    "summary": "輪到河玟當目標時，化身斑比連發「要不要減肥」與「隨便穿fit」，河玟最後大喊韓諾亞結束回合",
+    "keywords": [
+     "借嘴說出來",
+     "隨便fit",
+     "芭蕾服",
+     "童裝"
+    ],
+    "queries": [
+     "斑比 河玟 隨便fit",
+     "河玟 減肥"
+    ]
+   }
+  },
+  {
+   "start": 6825,
+   "ko": "밤비 타깃 게임에서 아바타 예준이 새깅 스컬과 내가 사라져볼게를 외치고 밤비가 한노아를 지목한다",
+   "ja": {
+    "summary": "バンビがターゲットのゲームで、アバターのイェジュンが「サギングスカル」と「消えてみるよ」と叫び、バンビがハン・ノアを指名する",
+    "keywords": [
+     "口を借りて言います",
+     "サギングスカル",
+     "消えてみるよ",
+     "ハン・ノア"
+    ],
+    "queries": [
+     "イェジュン サギングスカル",
+     "バンビ イェジュン 消えてみるよ"
+    ]
+   },
+   "en": {
+    "summary": "On Bamby’s turn, avatar Yejun yells “sagging skull” and “I’ll disappear,” leading Bamby to guess Han Noah",
+    "keywords": [
+     "Speak Through Your Mouth",
+     "sagging skull",
+     "disappear",
+     "Han Noah"
+    ],
+    "queries": [
+     "Yejun sagging skull",
+     "Bamby Han Noah"
+    ]
+   },
+   "tw": {
+    "summary": "輪到斑比當目標時，化身藝俊大喊「Sagging Skull」和「我先消失囉」，斑比最後指認韓諾亞",
+    "keywords": [
+     "借嘴說出來",
+     "Sagging Skull",
+     "消失囉",
+     "韓諾亞"
+    ],
+    "queries": [
+     "藝俊 Sagging Skull",
+     "斑比 韓諾亞"
+    ]
+   }
+  },
+  {
+   "start": 7060,
+   "ko": "2025년 마지막 캡처 타임을 마친 뒤 푸른밤의 파노라마 영상을 틀려다 소리가 안 나오자 노아가 박수 마법을 건다",
+   "ja": {
+    "summary": "2025年最後のスクショタイム後、「青い夜のパノラマ」映像の音が出ず、ノアが拍手の魔法をかける",
+    "keywords": [
+     "スクショタイム",
+     "青い夜のパノラマ",
+     "音声トラブル",
+     "拍手の魔法"
+    ],
+    "queries": [
+     "PLAVE 青い夜のパノラマ",
+     "ノア 音声 魔法"
+    ]
+   },
+   "en": {
+    "summary": "After the final screenshot time of 2025, there’s no audio for the “Panorama of Blue Night” video, so Noah casts a clapping spell",
+    "keywords": [
+     "screenshot time",
+     "Panorama of Blue Night",
+     "audio issue",
+     "clapping spell"
+    ],
+    "queries": [
+     "PLAVE Panorama of Blue Night",
+     "Noah audio spell"
+    ]
+   },
+   "tw": {
+    "summary": "2025年最後一次截圖時間結束後，播放《藍色夜晚的全景》影片卻沒聲音，諾亞便拍手施法",
+    "keywords": [
+     "截圖時間",
+     "藍色夜晚的全景",
+     "沒聲音",
+     "拍手魔法"
+    ],
+    "queries": [
+     "PLAVE 藍色夜晚的全景",
+     "諾亞 聲音魔法"
+    ]
+   }
+  },
+  {
+   "start": 7280,
+   "ko": "오디오 복구를 기다리며 2025년 마지막 한마디로 예준은 그저 좋았다 은호는 도은호였다 하민은 내가 이겼다를 외친다",
+   "ja": {
+    "summary": "音声復旧を待ちながら2025年最後のひと言で、イェジュンは「ただ良かった」、ウノは「ド・ウノだった」、ハミンは「俺が勝った」と言う",
+    "keywords": [
+     "最後のコメント",
+     "ただ良かった",
+     "俺が勝った",
+     "2025年"
+    ],
+    "queries": [
+     "PLAVE 2025年 最後のコメント",
+     "ハミン 俺が勝った"
+    ]
+   },
+   "en": {
+    "summary": "Waiting for audio recovery, the members give their final 2025 lines: Yejun “simply good,” Eunho “I was Do Eunho,” and Hamin “I won”",
+    "keywords": [
+     "final comment",
+     "simply good",
+     "I won",
+     "2025"
+    ],
+    "queries": [
+     "PLAVE 2025 final comment",
+     "Hamin I won"
+    ]
+   },
+   "tw": {
+    "summary": "等待音訊恢復時成員發表2025最後一句話，藝俊說「就是很棒」、銀虎說「是都銀虎」、河玟喊「我贏了」",
+    "keywords": [
+     "最後一句話",
+     "就是很棒",
+     "我贏了",
+     "2025年"
+    ],
+    "queries": [
+     "PLAVE 2025最後感言",
+     "河玟 我贏了"
+    ]
+   }
+  },
+  {
+   "start": 7440,
+   "ko": "멤버들이 데뷔 날짜에 맞춘 312초짜리 2025년 돌아보기 영상 푸른밤의 파노라마를 함께 보며 추억에 잠긴다",
+   "ja": {
+    "summary": "デビュー日に合わせた312秒の2025年振り返り映像「青い夜のパノラマ」を一緒に見て思い出に浸る",
+    "keywords": [
+     "青い夜のパノラマ",
+     "312秒",
+     "2025年振り返り",
+     "思い出"
+    ],
+    "queries": [
+     "PLAVE 青い夜のパノラマ 312秒",
+     "PLAVE 2025年 振り返り映像"
+    ]
+   },
+   "en": {
+    "summary": "The members watch the 312-second 2025 recap video “Panorama of Blue Night,” timed to their debut date, reminiscing over the year",
+    "keywords": [
+     "Panorama of Blue Night",
+     "312 seconds",
+     "2025 recap",
+     "memories"
+    ],
+    "queries": [
+     "PLAVE Panorama of Blue Night 312s",
+     "PLAVE 2025 recap"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起觀看配合出道日設計的312秒2025回顧影片《藍色夜晚的全景》，沉浸在一年來的回憶中",
+    "keywords": [
+     "藍色夜晚的全景",
+     "312秒",
+     "2025回顧",
+     "回憶"
+    ],
+    "queries": [
+     "PLAVE 藍色夜晚的全景 312秒",
+     "PLAVE 2025回顧影片"
+    ]
+   }
+  },
+  {
+   "start": 7770,
+   "ko": "멤버들이 2026년 병오년 각오와 감사 인사를 전하며 플리에게 새해 복 많이 받으라고 인사하고 방송을 마친다",
+   "ja": {
+    "summary": "2026年丙午年の意気込みと感謝を伝え、PLLIにあけましておめでとうと挨拶して配信を終える",
+    "keywords": [
+     "2026年",
+     "丙午年",
+     "感想",
+     "新年の挨拶"
+    ],
+    "queries": [
+     "PLAVE 2026年 感想",
+     "バンビ 丙午年"
+    ]
+   },
+   "en": {
+    "summary": "Sharing their resolutions for 2026 (the Year of the Fire Horse) and gratitude, the members wish PLLI a Happy New Year and sign off",
+    "keywords": [
+     "2026",
+     "Year of the Fire Horse",
+     "thoughts",
+     "New Year greeting"
+    ],
+    "queries": [
+     "PLAVE 2026 thoughts",
+     "Bamby Fire Horse"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享2026丙午年的期許與感謝，向PLLI說聲新年快樂後結束直播",
+    "keywords": [
+     "2026年",
+     "丙午年",
+     "感言",
+     "新年問候"
+    ],
+    "queries": [
+     "PLAVE 2026年 感言",
+     "斑比 丙午年"
     ]
    }
   }

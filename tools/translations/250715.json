@@ -1,0 +1,2188 @@
+{
+ "videoId": "HiYjMM9qJRs",
+ "date": "2025-07-15",
+ "episodes": [
+  {
+   "start": 236,
+   "ko": "밤비가 밤비 쇼 오프닝 인사를 하고 첫 곡으로 너에게 닿기를 커버를 소개한다",
+   "ja": {
+    "summary": "バンビがバンビショーのオープニング挨拶をし、1曲目として「君に届け」のカバーを紹介する",
+    "keywords": [
+     "オープニング",
+     "バンビショー",
+     "君に届け",
+     "カバー"
+    ],
+    "queries": [
+     "バンビショー オープニング",
+     "バンビ 君に届け カバー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gives his Bamby Show opening greeting and introduces his cover of “Kimi ni Todoke” as the first song",
+    "keywords": [
+     "opening",
+     "Bamby Show",
+     "Kimi ni Todoke",
+     "cover"
+    ],
+    "queries": [
+     "Bamby Show opening",
+     "Bamby Kimi ni Todoke cover"
+    ]
+   },
+   "tw": {
+    "summary": "斑比進行斑比秀的開場問候，並介紹第一首歌曲是《只想告訴你》的翻唱",
+    "keywords": [
+     "開場",
+     "斑比秀",
+     "只想告訴你",
+     "翻唱"
+    ],
+    "queries": [
+     "斑比秀 開場",
+     "斑比 只想告訴你 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 452,
+   "ko": "밤비가 오늘은 채밤비의 탄신일이라며 비밀을 고백하겠다고 관객에게 말한다",
+   "ja": {
+    "summary": "バンビが今日はチェ・バンビの誕生日だと言い、観客に秘密を告白すると話す",
+    "keywords": [
+     "誕生日",
+     "バンビショー",
+     "秘密",
+     "告白"
+    ],
+    "queries": [
+     "バンビ 誕生日",
+     "バンビショー 秘密 告白"
+    ]
+   },
+   "en": {
+    "summary": "Bamby announces today is Chae Bamby’s birthday and tells the audience he has a secret to confess",
+    "keywords": [
+     "birthday",
+     "Bamby Show",
+     "secret",
+     "confession"
+    ],
+    "queries": [
+     "Bamby birthday day",
+     "Bamby Show secret confession"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說今天是蔡斑比的誕辰日，並表示要向觀眾坦白一個秘密",
+    "keywords": [
+     "誕辰日",
+     "生日",
+     "斑比秀",
+     "秘密"
+    ],
+    "queries": [
+     "斑比 誕辰日",
+     "斑比秀 秘密 告白"
+    ]
+   }
+  },
+  {
+   "start": 488,
+   "ko": "밤비가 7월 15일 생일을 기념해 자신이 다람쥐가 됐다고 고백하며 꼬리를 보여준다",
+   "ja": {
+    "summary": "バンビが7月15日の誕生日を記念し、自分がリスになったと告白して尻尾を見せる",
+    "keywords": [
+     "誕生日",
+     "リス",
+     "尻尾",
+     "告白"
+    ],
+    "queries": [
+     "バンビ リス 告白",
+     "バンビ 尻尾 公開"
+    ]
+   },
+   "en": {
+    "summary": "To celebrate his July 15 birthday, Bamby confesses he turned into a squirrel and shows off his tail",
+    "keywords": [
+     "birthday",
+     "squirrel",
+     "tail",
+     "confession"
+    ],
+    "queries": [
+     "Bamby squirrel confession",
+     "Bamby tail reveal"
+    ]
+   },
+   "tw": {
+    "summary": "斑比為紀念7月15日生日，坦白自己變成了松鼠並展示尾巴",
+    "keywords": [
+     "生日",
+     "松鼠",
+     "尾巴",
+     "告白"
+    ],
+    "queries": [
+     "斑比 松鼠 告白",
+     "斑比 尾巴 公開"
+    ]
+   }
+  },
+  {
+   "start": 544,
+   "ko": "밤비가 하트가 나오는 생일 이펙트를 플리에게 보여준다",
+   "ja": {
+    "summary": "バンビがハートの出る誕生日エフェクトをPLLIに見せる",
+    "keywords": [
+     "エフェクト",
+     "ハート",
+     "誕生日",
+     "可愛い"
+    ],
+    "queries": [
+     "バンビ 誕生日 エフェクト",
+     "バンビ ハート エフェクト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shows PLLI his birthday effect filled with floating hearts",
+    "keywords": [
+     "effect",
+     "heart",
+     "birthday",
+     "cute"
+    ],
+    "queries": [
+     "Bamby birthday effect",
+     "Bamby heart effect"
+    ]
+   },
+   "tw": {
+    "summary": "斑比向PLLI展示冒出愛心的生日特效",
+    "keywords": [
+     "特效",
+     "愛心",
+     "生日",
+     "可愛"
+    ],
+    "queries": [
+     "斑比 生日 特效",
+     "斑比 愛心 特效"
+    ]
+   }
+  },
+  {
+   "start": 620,
+   "ko": "밤비가 밥을 먹었냐고 묻다가 이미 먹은 사람도 있고 안 먹은 사람도 있다고 당연한 얘기를 한다",
+   "ja": {
+    "summary": "バンビがご飯を食べたか尋ね、食べた人も食べていない人もいると当たり前のことを言う",
+    "keywords": [
+     "食事",
+     "当たり前",
+     "トーク"
+    ],
+    "queries": [
+     "バンビ 食事 当たり前",
+     "バンビ おめでとうございます"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks if everyone has eaten, then states the obvious that some have and some haven’t",
+    "keywords": [
+     "meal",
+     "obvious",
+     "talk"
+    ],
+    "queries": [
+     "Bamby meal obvious talk",
+     "Bamby congratulations"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問大家吃飯了沒，接著說出已經吃了跟還沒吃的人都有這種理所當然的話",
+    "keywords": [
+     "吃飯",
+     "理所當然",
+     "聊天"
+    ],
+    "queries": [
+     "斑比 吃飯 理所當然",
+     "斑比 恭喜大家"
+    ]
+   }
+  },
+  {
+   "start": 884,
+   "ko": "13분밖에 안 지났다는 밤비가 앞으로 뭘 할지 고민하며 혼자라서 조금 긴장했다고 말한다",
+   "ja": {
+    "summary": "まだ13分しか経っていないというバンビが今後何をするか悩み、一人なので少し緊張したと話す",
+    "keywords": [
+     "緊張",
+     "一人",
+     "コメント",
+     "時間"
+    ],
+    "queries": [
+     "バンビ 13分しか",
+     "バンビ 一人 緊張"
+    ]
+   },
+   "en": {
+    "summary": "Noting only 13 minutes have passed, Bamby wonders what to do next and admits he is a bit nervous being alone",
+    "keywords": [
+     "nervous",
+     "alone",
+     "comments",
+     "time"
+    ],
+    "queries": [
+     "Bamby only 13 minutes",
+     "Bamby nervous alone"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說才過13分鐘而煩惱接下來要做什麼，並說因為只有一個人所以有點緊張",
+    "keywords": [
+     "緊張",
+     "一個人",
+     "留言",
+     "時間"
+    ],
+    "queries": [
+     "斑比 才過13分鐘",
+     "斑比 一個人 緊張"
+    ]
+   }
+  },
+  {
+   "start": 1031,
+   "ko": "밤비가 춤추기 편한 옷으로 갈아입고 십카페에서 입었던 의상이라고 설명한다",
+   "ja": {
+    "summary": "バンビが踊りやすい服に着替え、10カフェで着た衣装だと説明する",
+    "keywords": [
+     "衣装",
+     "着替え",
+     "10カフェ",
+     "宇宙人"
+    ],
+    "queries": [
+     "バンビ 10カフェ 衣装",
+     "バンビ 宇宙人 着替え"
+    ]
+   },
+   "en": {
+    "summary": "Bamby changes into easier clothes to dance in and explains it is the outfit he wore at 10 Cafe",
+    "keywords": [
+     "outfit",
+     "change",
+     "10 Cafe",
+     "alien"
+    ],
+    "queries": [
+     "Bamby 10 Cafe outfit",
+     "Bamby alien change"
+    ]
+   },
+   "tw": {
+    "summary": "斑比換上方便跳舞的衣服，並說明是在10咖啡廳穿過的服裝",
+    "keywords": [
+     "服裝",
+     "換裝",
+     "10咖啡廳",
+     "外星人"
+    ],
+    "queries": [
+     "斑比 10咖啡廳 服裝",
+     "斑比 外星人 換裝"
+    ]
+   }
+  },
+  {
+   "start": 1158,
+   "ko": "밤비가 개구리 같다는 댓글을 보고 힙한 느낌으로 봐달라고 하며 수박 같다는 말에 설명을 덧붙인다",
+   "ja": {
+    "summary": "カエルみたいだというコメントにバンビがヒップな感じで見てほしいと言い、スイカみたいだという声にも説明を添える",
+    "keywords": [
+     "カエル",
+     "スイカ",
+     "衣装",
+     "ヒップ"
+    ],
+    "queries": [
+     "バンビ カエル 衣装",
+     "バンビ スイカ 衣装"
+    ]
+   },
+   "en": {
+    "summary": "Seeing comments comparing him to a frog, Bamby asks for a hip perspective and explains the watermelon comparison too",
+    "keywords": [
+     "frog",
+     "watermelon",
+     "outfit",
+     "hip"
+    ],
+    "queries": [
+     "Bamby frog outfit",
+     "Bamby watermelon outfit"
+    ]
+   },
+   "tw": {
+    "summary": "看到留言說像青蛙，斑比希望大家用嘻哈的角度看，並針對像西瓜的留言補充說明",
+    "keywords": [
+     "青蛙",
+     "西瓜",
+     "服裝",
+     "嘻哈感"
+    ],
+    "queries": [
+     "斑比 青蛙 服裝",
+     "斑比 西瓜 服裝"
+    ]
+   }
+  },
+  {
+   "start": 1217,
+   "ko": "밤비가 피프티피프티의 Pookie 노래에 맞춰 춤을 추고 이펙트가 터진다고 말한다",
+   "ja": {
+    "summary": "バンビがFIFTY FIFTYの「Pookie」に合わせて踊り、エフェクトが爆発すると話す",
+    "keywords": [
+     "Pookie",
+     "ダンス",
+     "エフェクト",
+     "カバー"
+    ],
+    "queries": [
+     "バンビ Pookie ダンス",
+     "バンビ プキ エフェクト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby dances to FIFTY FIFTY’s “Pookie” and mentions the effect bursting on screen",
+    "keywords": [
+     "Pookie",
+     "dance",
+     "effect",
+     "cover"
+    ],
+    "queries": [
+     "Bamby Pookie dance",
+     "Bamby Pookie effect"
+    ]
+   },
+   "tw": {
+    "summary": "斑比隨著FIFTY FIFTY的《Pookie》跳舞，並說特效會爆開",
+    "keywords": [
+     "Pookie",
+     "舞蹈",
+     "特效",
+     "翻跳"
+    ],
+    "queries": [
+     "斑比 Pookie 舞蹈",
+     "斑比 Pookie 特效"
+    ]
+   }
+  },
+  {
+   "start": 1333,
+   "ko": "밤비가 에겐남이라는 댓글을 부인하며 에스파 Dirty Work를 춘 뒤 테토남이라고 주장한다",
+   "ja": {
+    "summary": "エゲン男というコメントを否定したバンビがaespa「Dirty Work」を踊り、テト男だと主張する",
+    "keywords": [
+     "エゲン男",
+     "テト男",
+     "Dirty Work",
+     "ダンス"
+    ],
+    "queries": [
+     "バンビ エゲン男 テト男",
+     "バンビ Dirty Work"
+    ]
+   },
+   "en": {
+    "summary": "Denying comments calling him an “Egen-nam,” Bamby dances to aespa’s “Dirty Work” and insists he is a “Teto-nam”",
+    "keywords": [
+     "Egen-nam",
+     "Teto-nam",
+     "Dirty Work",
+     "dance"
+    ],
+    "queries": [
+     "Bamby Egen Teto",
+     "Bamby Dirty Work"
+    ]
+   },
+   "tw": {
+    "summary": "斑比否認留言說他是Egen男，跳完aespa的《Dirty Work》後主張自己是Teto男",
+    "keywords": [
+     "Egen男",
+     "Teto男",
+     "Dirty Work",
+     "舞蹈"
+    ],
+    "queries": [
+     "斑比 Egen男 Teto男",
+     "斑比 Dirty Work"
+    ]
+   }
+  },
+  {
+   "start": 1499,
+   "ko": "밤비가 다람쥐 귀와 꼬리를 유지한 채 Dirty Work를 다시 추며 다람쥐도 테토일 수 있다고 한다",
+   "ja": {
+    "summary": "バンビがリスの耳と尻尾をつけたまま「Dirty Work」を踊り直し、リスでもテトになれると言う",
+    "keywords": [
+     "リス",
+     "Dirty Work",
+     "テト",
+     "ダンス"
+    ],
+    "queries": [
+     "バンビ リス Dirty Work",
+     "バンビ チェ・ボング 定義"
+    ]
+   },
+   "en": {
+    "summary": "Bamby dances “Dirty Work” again wearing squirrel ears and a tail, saying squirrels can be Teto too",
+    "keywords": [
+     "squirrel",
+     "Dirty Work",
+     "Teto",
+     "dance"
+    ],
+    "queries": [
+     "Bamby squirrel Dirty Work",
+     "Bamby Chae Bonggu"
+    ]
+   },
+   "tw": {
+    "summary": "斑比保留松鼠耳朵和尾巴重跳《Dirty Work》，說松鼠也可以很Teto",
+    "keywords": [
+     "松鼠",
+     "Dirty Work",
+     "Teto",
+     "舞蹈"
+    ],
+    "queries": [
+     "斑比 松鼠 Dirty Work",
+     "斑比 蔡Bonggu 定義"
+    ]
+   }
+  },
+  {
+   "start": 1584,
+   "ko": "밤비가 올데이 프로젝트 FAMOUS 춤을 추고 자꾸 터지는 이펙트에 당황한다",
+   "ja": {
+    "summary": "バンビがALLDAY PROJECTの「FAMOUS」を踊り、何度も出るエフェクトに戸惑う",
+    "keywords": [
+     "FAMOUS",
+     "ダンス",
+     "エフェクト"
+    ],
+    "queries": [
+     "バンビ FAMOUS ダンス",
+     "バンビ フェイマス"
+    ]
+   },
+   "en": {
+    "summary": "Bamby dances to ALLDAY PROJECT’s “FAMOUS” and gets flustered when the effect keeps popping up",
+    "keywords": [
+     "FAMOUS",
+     "dance",
+     "effect"
+    ],
+    "queries": [
+     "Bamby FAMOUS dance",
+     "Bamby effect flustered"
+    ]
+   },
+   "tw": {
+    "summary": "斑比跳了ALLDAY PROJECT的《FAMOUS》，並對不斷冒出的特效感到慌張",
+    "keywords": [
+     "FAMOUS",
+     "舞蹈",
+     "特效"
+    ],
+    "queries": [
+     "斑比 FAMOUS 舞蹈",
+     "斑比 特效 慌張"
+    ]
+   }
+  },
+  {
+   "start": 1646,
+   "ko": "밤비가 오늘은 자신이 플리의 것이니 하고 싶은 대로 하라고 말하다가 조금 급했다고 웃는다",
+   "ja": {
+    "summary": "今日はPLLIのものだから好きなようにしていいと言ったバンビが、少し急ぎすぎたと笑う",
+    "keywords": [
+     "バンビショー",
+     "口説き文句",
+     "時間",
+     "余裕"
+    ],
+    "queries": [
+     "バンビ 皆さんのもの",
+     "バンビ 急ぎすぎ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby tells PLLI he is all theirs today to do whatever they want, then laughs that he rushed a bit",
+    "keywords": [
+     "Bamby Show",
+     "flirting",
+     "time",
+     "relaxed"
+    ],
+    "queries": [
+     "Bamby all yours",
+     "Bamby rushed show"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說今天自己是PLLI的所以想怎麼樣都可以，接著笑說剛才好像有點太急了",
+    "keywords": [
+     "斑比秀",
+     "撩粉",
+     "時間",
+     "從容"
+    ],
+    "queries": [
+     "斑比 你們的",
+     "斑比 太急了"
+    ]
+   }
+  },
+  {
+   "start": 1737,
+   "ko": "밤비가 은호의 생일 방송을 언급하며 나는 혼자 쉬지 않고 말하기 쉽지 않다고 하고 애교는 뺀다고 한다",
+   "ja": {
+    "summary": "ウノの誕生日配信に触れたバンビが、一人で話し続けるのは簡単じゃないと言い、愛嬌はなしにすると話す",
+    "keywords": [
+     "誕生日配信",
+     "愛嬌",
+     "トーク"
+    ],
+    "queries": [
+     "バンビ ウノ コンサート 言及",
+     "バンビ 愛嬌 なし"
+    ]
+   },
+   "en": {
+    "summary": "Mentioning Eunho’s birthday live, Bamby says talking nonstop alone isn’t easy and decides to skip aegyo today",
+    "keywords": [
+     "birthday live",
+     "aegyo",
+     "talk"
+    ],
+    "queries": [
+     "Bamby mentions Eunho live",
+     "Bamby no aegyo"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提到銀虎的生日直播，說自己一個人要不停說話不容易，並決定今天不撒嬌",
+    "keywords": [
+     "生日直播",
+     "撒嬌",
+     "聊天"
+    ],
+    "queries": [
+     "斑比 提到銀虎演唱會",
+     "斑比 不撒嬌"
+    ]
+   }
+  },
+  {
+   "start": 1866,
+   "ko": "밤비가 신비복숭아와 샌드위치를 먹었다고 하며 평냉은 나중에 먹을 거라고 말한다",
+   "ja": {
+    "summary": "バンビが神秘の桃とサンドイッチを食べたと話し、平壌冷麺は後で食べると言う",
+    "keywords": [
+     "神秘の桃",
+     "サンドイッチ",
+     "平壌冷麺",
+     "食べ物"
+    ],
+    "queries": [
+     "バンビ 神秘の桃",
+     "バンビ 夜ご飯 サンドイッチ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he ate Shinbi peaches and a sandwich, adding he will eat Pyongyang naengmyeon later",
+    "keywords": [
+     "Shinbi peach",
+     "sandwich",
+     "Pyongyang naengmyeon",
+     "food"
+    ],
+    "queries": [
+     "Bamby Shinbi peach",
+     "Bamby dinner sandwich"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說吃了神秘水蜜桃和三明治，並表示平壤冷麵之後再去吃",
+    "keywords": [
+     "神秘水蜜桃",
+     "三明治",
+     "平壤冷麵",
+     "食物"
+    ],
+    "queries": [
+     "斑比 神秘水蜜桃",
+     "斑比 晚餐 三明治"
+    ]
+   }
+  },
+  {
+   "start": 1958,
+   "ko": "밤비가 예준이 집에서 삼각김밥을 찾다 없었고 위 내시경 때 묶여서 헛소리를 했다고 고백한다",
+   "ja": {
+    "summary": "イェジュンの家で三角おにぎりを探してなかった話と、胃カメラで縛られて寝言のようなことを言った話を告白する",
+    "keywords": [
+     "三角おにぎり",
+     "胃カメラ",
+     "静脈麻酔"
+    ],
+    "queries": [
+     "バンビ 胃カメラ 縛られる",
+     "バンビ イェジュン 家 三角おにぎり"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares looking for triangle kimbap at Yejun’s house and getting tied down while talking nonsense during an endoscopy",
+    "keywords": [
+     "triangle kimbap",
+     "endoscopy",
+     "sedation"
+    ],
+    "queries": [
+     "Bamby endoscopy tied down",
+     "Bamby Yejun kimbap"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享在藝俊家找三角飯糰沒找到，以及照胃鏡時被綁住並胡言亂語的經歷",
+    "keywords": [
+     "三角飯糰",
+     "胃鏡",
+     "舒眠麻醉"
+    ],
+    "queries": [
+     "斑比 胃鏡 被綁",
+     "斑比 藝俊家 三角飯糰"
+    ]
+   }
+  },
+  {
+   "start": 2119,
+   "ko": "밤비가 카라 미스터 춤을 추고 꼬리가 웨이브를 했다고 말하며 다 계획이 있었다고 한다",
+   "ja": {
+    "summary": "バンビがKARA「ミスター」を踊り、尻尾がウェーブしたと語りながら計画通りだと言う",
+    "keywords": [
+     "KARA",
+     "ミスター",
+     "尻尾ウェーブ",
+     "ダンス"
+    ],
+    "queries": [
+     "バンビ KARA ミスター",
+     "バンビ 尻尾 ウェーブ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby dances to KARA’s “Mister,” points out his tail doing a wave, and claims it was all planned",
+    "keywords": [
+     "KARA",
+     "Mister",
+     "tail wave",
+     "dance"
+    ],
+    "queries": [
+     "Bamby KARA Mister",
+     "Bamby tail wave"
+    ]
+   },
+   "tw": {
+    "summary": "斑比跳了KARA的《Mister》，說尾巴也做了波浪舞而且一切都在計畫之中",
+    "keywords": [
+     "KARA",
+     "Mister",
+     "尾巴波浪",
+     "舞蹈"
+    ],
+    "queries": [
+     "斑比 KARA Mister",
+     "斑比 尾巴波浪"
+    ]
+   }
+  },
+  {
+   "start": 2283,
+   "ko": "밤비가 세븐틴 호시X우지 ECHO 챌린지를 세 번이나 다시 추며 힘이 주체가 안 된다고 한다",
+   "ja": {
+    "summary": "バンビがSEVENTEENホシXウジの「ECHO」チャレンジを3回もやり直し、力が抑えきれないと言う",
+    "keywords": [
+     "ECHO",
+     "チャレンジ",
+     "ダンス",
+     "再挑戦"
+    ],
+    "queries": [
+     "バンビ ECHO チャレンジ",
+     "バンビ エコ やり直し"
+    ]
+   },
+   "en": {
+    "summary": "Bamby redoes SEVENTEEN Hoshi x Woozi’s “ECHO” challenge three times, saying he can’t control his strength",
+    "keywords": [
+     "ECHO",
+     "challenge",
+     "dance",
+     "retry"
+    ],
+    "queries": [
+     "Bamby ECHO challenge",
+     "Bamby ECHO retry"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把SEVENTEEN Hoshi X Woozi的《ECHO》挑戰重跳了三次，說力氣控制不住",
+    "keywords": [
+     "ECHO",
+     "挑戰",
+     "舞蹈",
+     "再挑戰"
+    ],
+    "queries": [
+     "斑比 ECHO 挑戰",
+     "斑比 重跳 ECHO"
+    ]
+   }
+  },
+  {
+   "start": 2536,
+   "ko": "밤비가 정장으로 갈아입고 Pookie를 추다가 남자 아이돌 버전으로도 다시 춘다",
+   "ja": {
+    "summary": "バンビがスーツに着替えて「Pookie」を踊り、男性アイドルバージョンでも踊り直す",
+    "keywords": [
+     "スーツ",
+     "Pookie",
+     "男ドルバージョン",
+     "ダンス"
+    ],
+    "queries": [
+     "バンビ スーツ Pookie",
+     "バンビ プキ 男ドル"
+    ]
+   },
+   "en": {
+    "summary": "Bamby changes into a suit to dance “Pookie,” then dances it again in a boy group version",
+    "keywords": [
+     "suit",
+     "Pookie",
+     "boy group version",
+     "dance"
+    ],
+    "queries": [
+     "Bamby suit Pookie",
+     "Bamby boy group Pookie"
+    ]
+   },
+   "tw": {
+    "summary": "斑比換上西裝跳《Pookie》，接著又用男團版本重跳一次",
+    "keywords": [
+     "西裝",
+     "Pookie",
+     "男團版",
+     "舞蹈"
+    ],
+    "queries": [
+     "斑比 西裝 Pookie",
+     "斑比 男團版 Pookie"
+    ]
+   }
+  },
+  {
+   "start": 2736,
+   "ko": "밤비가 정장을 입은 채 카라 미스터 춤을 추며 꼬리가 신경 쓰이지만 그냥 해본다고 한다",
+   "ja": {
+    "summary": "バンビがスーツ姿でKARA「ミスター」を踊り、尻尾が気になるけどやってみるという",
+    "keywords": [
+     "スーツ",
+     "KARA",
+     "ミスター",
+     "ダンス"
+    ],
+    "queries": [
+     "バンビ スーツ ミスター",
+     "バンビ ミスター 尻尾"
+    ]
+   },
+   "en": {
+    "summary": "Bamby dances KARA’s “Mister” in a suit, saying his tail bothers him but he’ll try anyway",
+    "keywords": [
+     "suit",
+     "KARA",
+     "Mister",
+     "dance"
+    ],
+    "queries": [
+     "Bamby suit Mister",
+     "Bamby Mister tail"
+    ]
+   },
+   "tw": {
+    "summary": "斑比穿著西裝跳KARA的《Mister》，說雖然尾巴有點在意但還是試試看",
+    "keywords": [
+     "西裝",
+     "KARA",
+     "Mister",
+     "舞蹈"
+    ],
+    "queries": [
+     "斑比 西裝 Mister",
+     "斑比 Mister 尾巴"
+    ]
+   }
+  },
+  {
+   "start": 2839,
+   "ko": "밤비가 아이돌 채밤비와 외계인 채봉구로서 뿌듯했던 순간을 말하는 코너를 소개한다",
+   "ja": {
+    "summary": "バンビがアイドル・チェ・バンビと宇宙人・チェ・ボングとして誇らしかった瞬間を語るコーナーを紹介する",
+    "keywords": [
+     "最愛バンビ",
+     "最愛ボング",
+     "コーナー",
+     "本音トーク"
+    ],
+    "queries": [
+     "バンビ 最愛バンビ 最愛ボング",
+     "バンビ 真剣な話"
+    ]
+   },
+   "en": {
+    "summary": "Bamby introduces a segment sharing his proudest moments as idol Chae Bamby and alien Chae Bonggu",
+    "keywords": [
+     "favorite Bamby",
+     "favorite Bonggu",
+     "segment",
+     "heart-to-heart"
+    ],
+    "queries": [
+     "Bamby proud moments",
+     "Bamby serious talk"
+    ]
+   },
+   "tw": {
+    "summary": "斑比介紹分享身為偶像蔡斑比與外星人蔡Bonggu時最感到自豪瞬間的環節",
+    "keywords": [
+     "最愛斑比",
+     "最愛Bonggu",
+     "環節",
+     "真心話"
+    ],
+    "queries": [
+     "斑比 最愛斑比 最愛Bonggu",
+     "斑比 真心話"
+    ]
+   }
+  },
+  {
+   "start": 2999,
+   "ko": "밤비가 최애밤비 코너에서 안무 창작이 가장 뿌듯했고 Dash 후렴 킥이 제일 힘들었다고 한다",
+   "ja": {
+    "summary": "最愛バンビコーナーで振付制作が一番誇らしかったと語り、「Dash」のサビのキックが一番大変だったと話す",
+    "keywords": [
+     "最愛バンビ",
+     "振付制作",
+     "6番目の夏",
+     "Dash"
+    ],
+    "queries": [
+     "バンビ 振付 制作",
+     "バンビ Dash キック"
+    ]
+   },
+   "en": {
+    "summary": "In the favorite Bamby segment, he says choreographing makes him proudest and the “Dash” chorus kick was hardest",
+    "keywords": [
+     "favorite Bamby",
+     "choreography",
+     "The 6th Summer",
+     "Dash"
+    ],
+    "queries": [
+     "Bamby choreography proud",
+     "Bamby Dash kick"
+    ]
+   },
+   "tw": {
+    "summary": "在最愛斑比環節中說編舞最讓他自豪，並透露《Dash》副歌的踢腿最難",
+    "keywords": [
+     "最愛斑比",
+     "編舞",
+     "第六個夏天",
+     "Dash"
+    ],
+    "queries": [
+     "斑比 編舞 自豪",
+     "斑比 Dash 踢腿"
+    ]
+   }
+  },
+  {
+   "start": 3191,
+   "ko": "밤비가 JLPT 3급을 따서 뿌듯했다고 하며 다음에는 카레이싱 자격증에 도전하고 싶다고 한다",
+   "ja": {
+    "summary": "バンビがJLPT N3に合格して誇らしかったと話し、次はカーレースの資格に挑戦したいと言う",
+    "keywords": [
+     "JLPT3級",
+     "資格",
+     "日本語",
+     "カーレース"
+    ],
+    "queries": [
+     "バンビ JLPT 3級",
+     "バンビ カーレース 資格"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares his pride in passing JLPT N3 and says he wants to try getting a car racing license next",
+    "keywords": [
+     "JLPT N3",
+     "license",
+     "Japanese",
+     "car racing"
+    ],
+    "queries": [
+     "Bamby JLPT N3",
+     "Bamby car racing license"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說考取JLPT三級很自豪，下次想挑戰賽車執照",
+    "keywords": [
+     "JLPT三級",
+     "執照",
+     "日文",
+     "賽車"
+    ],
+    "queries": [
+     "斑比 JLPT三級",
+     "斑比 賽車執照"
+    ]
+   }
+  },
+  {
+   "start": 3309,
+   "ko": "밤비가 최애봉구 코너에서 힘든 날에도 러닝을 마친 것과 갖고 싶던 가구를 산 것을 꼽는다",
+   "ja": {
+    "summary": "最愛ボングコーナーで、大変な日でもランニングを終えたことと欲しかった家具を買ったことを挙げる",
+    "keywords": [
+     "最愛ボング",
+     "ランニング",
+     "家具",
+     "趣味"
+    ],
+    "queries": [
+     "バンビ ランニング",
+     "バンビ 最愛ボング 家具"
+    ]
+   },
+   "en": {
+    "summary": "For favorite Bonggu, he picks finishing runs even on hard days and buying furniture he always wanted",
+    "keywords": [
+     "favorite Bonggu",
+     "running",
+     "furniture",
+     "hobby"
+    ],
+    "queries": [
+     "Bamby running habit",
+     "Bamby furniture purchase"
+    ]
+   },
+   "tw": {
+    "summary": "在最愛Bonggu環節中，他選了再累也跑完步和買到想要的家具",
+    "keywords": [
+     "最愛Bonggu",
+     "跑步",
+     "家具",
+     "興趣"
+    ],
+    "queries": [
+     "斑比 跑步",
+     "斑比 最愛Bonggu 家具"
+    ]
+   }
+  },
+  {
+   "start": 3473,
+   "ko": "밤비가 공부의 매력은 없다며 카페에서 디저트를 먹으며 가끔 공부한다고 말한다",
+   "ja": {
+    "summary": "バンビが勉強の魅力はないと言い、カフェでデザートを食べながらたまに勉強すると話す",
+    "keywords": [
+     "勉強",
+     "カフェ",
+     "デザート"
+    ],
+    "queries": [
+     "バンビ カフェ 勉強",
+     "バンビ 勉強の魅力"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says studying has no charm, adding he occasionally studies at cafes while eating desserts",
+    "keywords": [
+     "studying",
+     "cafe",
+     "dessert"
+    ],
+    "queries": [
+     "Bamby cafe studying",
+     "Bamby study charm"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說唸書沒什麼魅力，但偶爾會去咖啡廳邊吃甜點邊唸書",
+    "keywords": [
+     "唸書",
+     "咖啡廳",
+     "甜點"
+    ],
+    "queries": [
+     "斑比 咖啡廳 唸書",
+     "斑比 唸書魅力"
+    ]
+   }
+  },
+  {
+   "start": 3550,
+   "ko": "밤비가 비둘기를 무서워한다고 하며 최근 큰 바퀴벌레를 잡아 변기통에 내렸다고 한다",
+   "ja": {
+    "summary": "バンビが鳩が怖いと話し、最近大きなゴキブリを捕まえてトイレに流したエピソードを語る",
+    "keywords": [
+     "鳩",
+     "ゴキブリ",
+     "恐怖",
+     "エピソード"
+    ],
+    "queries": [
+     "バンビ 鳩 怖い",
+     "バンビ ゴキブリ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby admits he is scared of pigeons and shares recently catching a huge cockroach and flushing it down the toilet",
+    "keywords": [
+     "pigeon",
+     "cockroach",
+     "fear",
+     "story"
+    ],
+    "queries": [
+     "Bamby scared of pigeons",
+     "Bamby cockroach toilet"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己怕鴿子，並分享最近抓到大蟑螂後沖進馬桶的事",
+    "keywords": [
+     "鴿子",
+     "蟑螂",
+     "害怕",
+     "逸事"
+    ],
+    "queries": [
+     "斑比 怕鴿子",
+     "斑比 蟑螂"
+    ]
+   }
+  },
+  {
+   "start": 3667,
+   "ko": "멤버들이 비둘기 소리를 내며 생일 축하 노래를 부르고 깜짝 등장해 케이크 초를 분다",
+   "ja": {
+    "summary": "メンバーが鳩の鳴き声を出しながらバースデーソングを歌ってサプライズ登場し、バンビがケーキのロウソクを吹き消す",
+    "keywords": [
+     "サプライズ登場",
+     "誕生日祝い",
+     "鳩",
+     "ケーキ"
+    ],
+    "queries": [
+     "PLAVE 鳩 登場",
+     "バンビ 誕生日 ケーキ"
+    ]
+   },
+   "en": {
+    "summary": "Members make pigeon noises while singing happy birthday for a surprise entrance, and Bamby blows out the cake candles",
+    "keywords": [
+     "surprise entrance",
+     "birthday song",
+     "pigeon",
+     "cake"
+    ],
+    "queries": [
+     "PLAVE pigeon entrance",
+     "Bamby birthday cake"
+    ]
+   },
+   "tw": {
+    "summary": "成員們學鴿子叫唱著生日快樂歌驚喜登場，斑比吹熄蛋糕上的蠟燭",
+    "keywords": [
+     "驚喜登場",
+     "慶生",
+     "鴿子",
+     "蛋糕"
+    ],
+    "queries": [
+     "PLAVE 鴿子 登場",
+     "斑比 生日 蛋糕"
+    ]
+   }
+  },
+  {
+   "start": 3786,
+   "ko": "멤버들이 앵콜을 외치며 무대 뒤 장식을 핑크 응가라고 놀리고 밤비는 막무가내 음악방송을 시작한다",
+   "ja": {
+    "summary": "メンバーがアンコールを叫びながらステージ後ろの飾りをピンクのうんちとからかい、バンビが無理やり音楽番組を始める",
+    "keywords": [
+     "アンコール",
+     "ピンクのうんち",
+     "飾り",
+     "からかい"
+    ],
+    "queries": [
+     "PLAVE ピンク うんち",
+     "バンビ 無理やり 音楽番組"
+    ]
+   },
+   "en": {
+    "summary": "Members chant for an encore while teasing the backdrop decoration as pink poop, and Bamby starts an impromptu music show",
+    "keywords": [
+     "encore",
+     "pink poop",
+     "decoration",
+     "teasing"
+    ],
+    "queries": [
+     "PLAVE pink poop",
+     "Bamby impromptu music show"
+    ]
+   },
+   "tw": {
+    "summary": "成員們喊著安可並嘲笑舞台後方的裝飾像粉紅色便便，斑比接著開始強行音樂節目",
+    "keywords": [
+     "安可",
+     "粉紅便便",
+     "裝飾",
+     "嘲笑"
+    ],
+    "queries": [
+     "PLAVE 粉紅便便",
+     "斑比 強行音樂節目"
+    ]
+   }
+  },
+  {
+   "start": 3870,
+   "ko": "밤비가 박진영 Honey 커버 무대를 앵콜로 선보이고 멤버들이 콧구멍과 혓바닥까지 가까이 찍는다",
+   "ja": {
+    "summary": "バンビがパク・ジニョンのHoneyカバーをアンコールで披露し、メンバーが鼻の穴や舌まで超近距離で撮影する",
+    "keywords": [
+     "Honey",
+     "アンコール",
+     "毛穴",
+     "近接撮影"
+    ],
+    "queries": [
+     "バンビ Honey アンコール",
+     "PLAVE 毛穴"
+    ]
+   },
+   "en": {
+    "summary": "Bamby performs a cover of Park Jin-young’s Honey for the encore, and members film close-ups of his nostrils and tongue",
+    "keywords": [
+     "Honey",
+     "encore",
+     "pores",
+     "close-up"
+    ],
+    "queries": [
+     "Bamby Honey encore",
+     "PLAVE pores"
+    ]
+   },
+   "tw": {
+    "summary": "斑比安可帶來朴軫永的Honey翻唱舞台，成員們近距離拍到鼻孔跟舌頭",
+    "keywords": [
+     "Honey",
+     "安可",
+     "毛孔",
+     "近距離拍攝"
+    ],
+    "queries": [
+     "斑比 Honey 安可",
+     "PLAVE 毛孔"
+    ]
+   }
+  },
+  {
+   "start": 4119,
+   "ko": "멤버들이 위버스 생일 축하 순서를 따지다가 노아의 00시 축하가 1분 만이었다며 놀린다",
+   "ja": {
+    "summary": "メンバーがWeverseの誕生日祝いメッセージの順番を言い争い、ノアの00時祝賀が1分遅れだったとからかう",
+    "keywords": [
+     "Weverse",
+     "誕生日祝い",
+     "流れ"
+    ],
+    "queries": [
+     "PLAVE Weverse お祝い 順番",
+     "ノア 00時 祝い"
+    ]
+   },
+   "en": {
+    "summary": "Members argue over the order of Weverse birthday posts and tease Noah for posting at 00:00 a minute later",
+    "keywords": [
+     "Weverse",
+     "birthday wish",
+     "timing"
+    ],
+    "queries": [
+     "PLAVE Weverse birthday order",
+     "Noah midnight wish"
+    ]
+   },
+   "tw": {
+    "summary": "成員們計較Weverse慶生祝福的順序，並嘲笑諾亞的00點祝福花了1分鐘",
+    "keywords": [
+     "Weverse",
+     "慶生",
+     "順序"
+    ],
+    "queries": [
+     "PLAVE Weverse 祝福 順序",
+     "諾亞 00點 祝福"
+    ]
+   }
+  },
+  {
+   "start": 4229,
+   "ko": "노아가 하필 핸드폰을 봤더니 00시였다고 하자 멤버들이 노아 생일인 줄 알았다고 놀린다",
+   "ja": {
+    "summary": "たまたまスマホを見たら00時だったと言うノアを、メンバーがノアの誕生日かと思ったとからかう",
+    "keywords": [
+     "自慢",
+     "誕生日祝い",
+     "運命"
+    ],
+    "queries": [
+     "ノア 誕生日かと",
+     "PLAVE 運命"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he just happened to check his phone at midnight, so members tease that they thought it was his birthday",
+    "keywords": [
+     "bragging",
+     "birthday wish",
+     "destiny"
+    ],
+    "queries": [
+     "Noah thought his birthday",
+     "PLAVE destiny"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說剛好看了手機就是00點，成員們嘲笑說還以為今天是諾亞的生日",
+    "keywords": [
+     "炫耀",
+     "慶生",
+     "命運"
+    ],
+    "queries": [
+     "諾亞 以為他生日",
+     "PLAVE 命運"
+    ]
+   }
+  },
+  {
+   "start": 4311,
+   "ko": "예준이 버블에서 한 채봉구 삼행시를 선보이고 노아가 삼행시를 하다 주절거린다고 놀림받는다",
+   "ja": {
+    "summary": "イェジュンがBubbleで送ったチェ・ボング三行詩を披露し、ノアは三行詩でだらだら話しているとからかわれる",
+    "keywords": [
+     "三行詩",
+     "チェ・ボング",
+     "Bubble"
+    ],
+    "queries": [
+     "イェジュン チェ・ボング 三行詩",
+     "ノア ボランティア 三行詩"
+    ]
+   },
+   "en": {
+    "summary": "Yejun shares his Chae Bonggu acrostic poem from Bubble, while Noah gets teased for rambling during his poem",
+    "keywords": [
+     "acrostic poem",
+     "Chae Bonggu",
+     "Bubble"
+    ],
+    "queries": [
+     "Yejun Chae Bonggu poem",
+     "Noah rambling poem"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊展示在Bubble發過的蔡Bonggu三行詩，諾亞做三行詩卻被嘲笑在碎念",
+    "keywords": [
+     "三行詩",
+     "蔡Bonggu",
+     "Bubble"
+    ],
+    "queries": [
+     "藝俊 蔡Bonggu 三行詩",
+     "諾亞 志工 三行詩"
+    ]
+   }
+  },
+  {
+   "start": 4404,
+   "ko": "노아가 윙크를 많이 해 왼쪽 눈에 크랙이 가 주름 방지 웃음을 터득했다고 해명한다",
+   "ja": {
+    "summary": "ノアがウインクのしすぎで左目にヒビ(シワ)が入り、シワ防止の笑い方を習得したと弁明する",
+    "keywords": [
+     "シワ防止笑い",
+     "ウインク",
+     "シワ"
+    ],
+    "queries": [
+     "ノア シワ防止 笑い",
+     "ノア ウインク シワ"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains he winked too much and got wrinkles on his left eye, so he learned a wrinkle-preventing smile",
+    "keywords": [
+     "wrinkle-free smile",
+     "wink",
+     "wrinkles"
+    ],
+    "queries": [
+     "Noah wrinkle preventing smile",
+     "Noah wink cracks"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋因為太常眨眼導致左眼長細紋，所以學會了防皺微笑",
+    "keywords": [
+     "防皺微笑",
+     "眨眼",
+     "細紋"
+    ],
+    "queries": [
+     "諾亞 防皺微笑",
+     "諾亞 眨眼 細紋"
+    ]
+   }
+  },
+  {
+   "start": 4527,
+   "ko": "은호가 채봉구 삼행시에서 비 오는 날엔 그만 뛰라고 해 악플에 가깝다는 반응을 듣는다",
+   "ja": {
+    "summary": "ウノがチェ・ボング三行詩で「雨の日はもう走るな」と締め、アンチコメントに近いと言われる",
+    "keywords": [
+     "三行詩",
+     "ランニング",
+     "アンチコメント"
+    ],
+    "queries": [
+     "ウノ チェ・ボング 三行詩",
+     "ウノ アンチ 三行詩"
+    ]
+   },
+   "en": {
+    "summary": "Eunho ends his Chae Bonggu acrostic poem telling him to stop running on rainy days, sounding like a hate comment",
+    "keywords": [
+     "acrostic poem",
+     "running",
+     "hate comment"
+    ],
+    "queries": [
+     "Eunho Chae Bonggu poem",
+     "Eunho hate comment poem"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在蔡Bonggu三行詩最後說下雨天別跑了，被說簡直像惡評",
+    "keywords": [
+     "三行詩",
+     "跑步",
+     "惡評"
+    ],
+    "queries": [
+     "銀虎 蔡Bonggu 三行詩",
+     "銀虎 惡評 三行詩"
+    ]
+   }
+  },
+  {
+   "start": 4590,
+   "ko": "하민이 챗지피티와 봉준호 감독을 활용한 채봉구 삼행시를 준비해 멤버들에게 인정받는다",
+   "ja": {
+    "summary": "ハミンがChatGPTとポン・ジュノ監督を使ったチェ・ボング三行詩を準備し、メンバーに認められる",
+    "keywords": [
+     "三行詩",
+     "ChatGPT",
+     "ポン・ジュノ"
+    ],
+    "queries": [
+     "ハミン チェ・ボング 三行詩",
+     "ハミン ポン・ジュノ 三行詩"
+    ]
+   },
+   "en": {
+    "summary": "Hamin prepares a Chae Bonggu acrostic poem using ChatGPT and director Bong Joon-ho and wins the members’ approval",
+    "keywords": [
+     "acrostic poem",
+     "ChatGPT",
+     "Bong Joon-ho"
+    ],
+    "queries": [
+     "Hamin Chae Bonggu poem",
+     "Hamin Bong Joon-ho poem"
+    ]
+   },
+   "tw": {
+    "summary": "河玟準備了結合ChatGPT與奉俊昊導演的蔡Bonggu三行詩，獲得成員們認可",
+    "keywords": [
+     "三行詩",
+     "ChatGPT",
+     "奉俊昊"
+    ],
+    "queries": [
+     "河玟 蔡Bonggu 三行詩",
+     "河玟 奉俊昊 三行詩"
+    ]
+   }
+  },
+  {
+   "start": 4662,
+   "ko": "은호가 작년 생일 사진 속 자신의 모습이 애처로워서 더 크게 축하하러 왔다고 의지를 다진다",
+   "ja": {
+    "summary": "ウノが去年の自分の誕生日写真があわれだったので、もっと盛大に祝いに来たと意気込む",
+    "keywords": [
+     "お気に入り写真",
+     "リベンジ",
+     "誕生日"
+    ],
+    "queries": [
+     "ウノ 誕生日写真 あわれ",
+     "ウノ バンビ 写真 リベンジ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he looked pitiful in last year’s birthday photos, so he came determined to celebrate even bigger",
+    "keywords": [
+     "best photo",
+     "revenge",
+     "birthday"
+    ],
+    "queries": [
+     "Eunho pitiful birthday photo",
+     "Eunho Bamby photo revenge"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說去年生日照裡的自己很可憐，所以發誓今年要更盛大地幫斑比慶祝",
+    "keywords": [
+     "最愛照片",
+     "復仇",
+     "生日"
+    ],
+    "queries": [
+     "銀虎 生日照 可憐",
+     "銀虎 斑比 最愛照片"
+    ]
+   }
+  },
+  {
+   "start": 4704,
+   "ko": "예준이 무릎을 꿇고 뒤로 젖히는 최애사진 포즈를 지시하지만 카메라가 안 찍혀 둘 다 벌을 선다",
+   "ja": {
+    "summary": "イェジュンが膝をついて後ろに反るポーズを指示するがカメラが動かず、2人とも罰立ちのような状態になる",
+    "keywords": [
+     "お気に入り写真",
+     "カメラ故障",
+     "罰立ち"
+    ],
+    "queries": [
+     "バンビ イェジュン お気に入り写真",
+     "PLAVE 罰立ち"
+    ]
+   },
+   "en": {
+    "summary": "Yejun directs a pose kneeling and leaning back, but the camera fails so both end up holding the awkward pose",
+    "keywords": [
+     "best photo",
+     "camera glitch",
+     "punishment pose"
+    ],
+    "queries": [
+     "Bamby Yejun best photo",
+     "PLAVE awkward pose"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊指示跪下往後仰的姿勢，但相機故障沒拍到，兩人只好維持像處罰一樣的姿勢",
+    "keywords": [
+     "最愛照片",
+     "相機故障",
+     "罰站"
+    ],
+    "queries": [
+     "斑比 藝俊 最愛照片",
+     "PLAVE 處罰姿勢"
+    ]
+   }
+  },
+  {
+   "start": 4929,
+   "ko": "하민이 남의 집에서 도토리를 훔치다 걸린 다람쥐 컨셉으로 밤비의 최애사진을 찍는다",
+   "ja": {
+    "summary": "ハミンが他人の家でどんぐりを盗んで見つかったリスというコンセプトでバンビの写真を撮影する",
+    "keywords": [
+     "お気に入り写真",
+     "どんぐり",
+     "泥棒ボング"
+    ],
+    "queries": [
+     "ハミン 泥棒ボング",
+     "バンビ どんぐり 盗む"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shoots Bamby’s best photo with the concept of a squirrel caught stealing acorns from someone’s house",
+    "keywords": [
+     "best photo",
+     "acorn",
+     "thief Bonggu"
+    ],
+    "queries": [
+     "Hamin thief Bonggu",
+     "Bamby stealing acorns"
+    ]
+   },
+   "tw": {
+    "summary": "河玟以偷別人家橡實被抓包的松鼠為概念，拍下斑比的最愛照片",
+    "keywords": [
+     "最愛照片",
+     "橡實",
+     "小偷Bonggu"
+    ],
+    "queries": [
+     "河玟 小偷Bonggu",
+     "斑比 偷橡實"
+    ]
+   }
+  },
+  {
+   "start": 4978,
+   "ko": "은호가 양쪽에서 손을 잡고 밤비에게 물구나무를 세워 장수풍뎅이 같은 포즈를 찍는다",
+   "ja": {
+    "summary": "ウノが両側から手を持ってバンビに逆立ちをさせ、カブトムシのようなポーズで撮影する",
+    "keywords": [
+     "逆立ち",
+     "ブレイクダンス",
+     "お気に入り写真"
+    ],
+    "queries": [
+     "ウノ バンビ 逆立ち",
+     "バンビ カブトムシ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho holds Bamby’s hands from both sides to help him do a handstand, snapping a photo like a beetle pose",
+    "keywords": [
+     "handstand",
+     "b-boying",
+     "best photo"
+    ],
+    "queries": [
+     "Eunho Bamby handstand",
+     "Bamby beetle pose"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎從兩側牽手幫斑比倒立，拍出像獨角仙一樣的姿勢照片",
+    "keywords": [
+     "倒立",
+     "街舞",
+     "最愛照片"
+    ],
+    "queries": [
+     "銀虎 斑比 倒立",
+     "斑比 獨角仙"
+    ]
+   }
+  },
+  {
+   "start": 5100,
+   "ko": "노아가 발끝으로 서는 개인기를 활용한 포즈를 요구하다가 직접 시범을 보인다",
+   "ja": {
+    "summary": "ノアがつま先立ちの特技を活かしたポーズを要求し、自らお手本を見せる",
+    "keywords": [
+     "つま先立ち特技",
+     "Your Idol",
+     "お気に入り写真"
+    ],
+    "queries": [
+     "ノア つま先 特技",
+     "バンビ バレリーノ"
+    ]
+   },
+   "en": {
+    "summary": "Noah requests a pose using his tiptoeing personal talent and demonstrates it himself",
+    "keywords": [
+     "tiptoe talent",
+     "Your Idol",
+     "best photo"
+    ],
+    "queries": [
+     "Noah tiptoe talent",
+     "Bamby ballerina"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞要求擺出活用墊腳尖個人技的姿勢，並親自示範",
+    "keywords": [
+     "墊腳尖特技",
+     "Your Idol",
+     "最愛照片"
+    ],
+    "queries": [
+     "諾亞 墊腳尖特技",
+     "斑比 芭蕾舞者"
+    ]
+   }
+  },
+  {
+   "start": 5296,
+   "ko": "멤버들이 단체 사진으로 밤비를 위로 던지는 행가래를 시도하며 상체가 무겁다고 놀린다",
+   "ja": {
+    "summary": "メンバーが集合写真でバンビを胴上げしようとし、上半身が重いとからかう",
+    "keywords": [
+     "集合写真",
+     "胴上げ",
+     "上半身",
+     "重い"
+    ],
+    "queries": [
+     "PLAVE 胴上げ",
+     "バンビ 胴上げ"
+    ]
+   },
+   "en": {
+    "summary": "Members try tossing Bamby in the air for a group photo and tease that his upper body is heavy",
+    "keywords": [
+     "group photo",
+     "tossing in air",
+     "upper body",
+     "heavy"
+    ],
+    "queries": [
+     "PLAVE tossing Bamby",
+     "Bamby heavy upper body"
+    ]
+   },
+   "tw": {
+    "summary": "成員們為了拍合照試著把斑比拋高，並嘲笑他上半身很重",
+    "keywords": [
+     "合照",
+     "拋高",
+     "上半身",
+     "重"
+    ],
+    "queries": [
+     "PLAVE 拋斑比",
+     "斑比 拋高"
+    ]
+   }
+  },
+  {
+   "start": 5433,
+   "ko": "멤버들이 인사를 하고 퇴장하며 하민이 힘들면 평냉 한 그릇 하라고 말을 건넨다",
+   "ja": {
+    "summary": "メンバーが挨拶して退場する際、ハミンが「大変だったら平壌冷麺を一杯どうぞ」と声をかける",
+    "keywords": [
+     "退場",
+     "平壌冷麺",
+     "挨拶"
+    ],
+    "queries": [
+     "ハミン 平壌冷麺 一杯",
+     "PLAVE 退場"
+    ]
+   },
+   "en": {
+    "summary": "As the members say goodbye and leave, Hamin tells Bamby to have a bowl of Pyongyang naengmyeon if things get tough",
+    "keywords": [
+     "exit",
+     "Pyongyang naengmyeon",
+     "goodbye"
+    ],
+    "queries": [
+     "Hamin Pyongyang cold noodles",
+     "PLAVE exit"
+    ]
+   },
+   "tw": {
+    "summary": "成員們道別退場時，河玟對斑比說如果辛苦的話就去吃碗平壤冷麵",
+    "keywords": [
+     "退場",
+     "平壤冷麵",
+     "道別"
+    ],
+    "queries": [
+     "河玟 平壤冷麵 一碗",
+     "PLAVE 退場"
+    ]
+   }
+  },
+  {
+   "start": 5660,
+   "ko": "밤비가 무물 타임에서 새벽 3~4시에 잔다고 하고 나는 솔로와 약한 영웅을 즐겨 본다고 한다",
+   "ja": {
+    "summary": "バンビが質問タイムで明け方3〜4時に寝ると話し、「私はSOLO」と「弱いヒーロー」が好きだと明かす",
+    "keywords": [
+     "質問タイム",
+     "睡眠時間",
+     "私はSOLO",
+     "弱いヒーロー"
+    ],
+    "queries": [
+     "バンビ 私はSOLO",
+     "バンビ 弱いヒーロー"
+    ]
+   },
+   "en": {
+    "summary": "During Q&A, Bamby says he sleeps at 3–4 AM and enjoys watching I Am Solo and Weak Hero",
+    "keywords": [
+     "Q&A",
+     "sleep time",
+     "I Am Solo",
+     "Weak Hero"
+    ],
+    "queries": [
+     "Bamby I Am Solo",
+     "Bamby Weak Hero"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在問答時間說凌晨3到4點才睡，並透露喜歡看我是SOLO和弱美男英雄",
+    "keywords": [
+     "問答",
+     "睡眠時間",
+     "我是SOLO",
+     "弱美男英雄"
+    ],
+    "queries": [
+     "斑比 我是SOLO",
+     "斑比 弱美男英雄"
+    ]
+   }
+  },
+  {
+   "start": 5817,
+   "ko": "밤비가 러닝 페이스 5분 초반과 LSD 훈련법을 소개하고 영화관 반반 팝콘 취향을 말한다",
+   "ja": {
+    "summary": "バンビがランニングのペース5分台前半とLSD練習法を紹介し、映画館のハーフ＆ハーフポップコーンの好みを語る",
+    "keywords": [
+     "ランニング",
+     "LSD",
+     "ポップコーン",
+     "甘じょっぱい"
+    ],
+    "queries": [
+     "バンビ ランニング ペース",
+     "バンビ 映画館 ポップコーン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares his early 5-minute running pace and LSD training method, plus his favorite half-and-half movie theater popcorn",
+    "keywords": [
+     "running",
+     "LSD training",
+     "popcorn",
+     "sweet and salty"
+    ],
+    "queries": [
+     "Bamby running pace",
+     "Bamby movie popcorn"
+    ]
+   },
+   "tw": {
+    "summary": "斑比介紹跑步配速5分初頭和LSD訓練法，並分享電影院喜歡半半爆米花口味",
+    "keywords": [
+     "跑步",
+     "LSD訓練",
+     "爆米花",
+     "又甜又鹹"
+    ],
+    "queries": [
+     "斑比 跑步配速",
+     "斑比 電影院 爆米花"
+    ]
+   }
+  },
+  {
+   "start": 5962,
+   "ko": "밤비가 혼밥을 잘하고 자기 전 일본 애니메이션을 보며 직캠은 MMA를 좋아한다고 한다",
+   "ja": {
+    "summary": "バンビが一人飯が得意で寝る前に日本のアニメを見ると話し、お気に入りのチッケムはMMAだと答える",
+    "keywords": [
+     "一人飯",
+     "アニメ",
+     "MMA",
+     "チッケム"
+    ],
+    "queries": [
+     "バンビ 一人飯",
+     "バンビ MMA チッケム"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he enjoys eating alone, falls asleep to Japanese anime, and picks MMA as his favorite fancam",
+    "keywords": [
+     "eating alone",
+     "anime",
+     "MMA",
+     "fancam"
+    ],
+    "queries": [
+     "Bamby eating alone",
+     "Bamby MMA fancam"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說很擅長獨食、睡前會看日本動畫，並說最喜歡的直拍是MMA",
+    "keywords": [
+     "獨食",
+     "動畫",
+     "MMA",
+     "直拍"
+    ],
+    "queries": [
+     "斑比 獨食",
+     "斑比 MMA 直拍"
+    ]
+   }
+  },
+  {
+   "start": 6136,
+   "ko": "밤비가 일본에서 빠진 주스를 힌트로 설명하고 추구미가 샤워 잘못한 하울이라고 밝힌다",
+   "ja": {
+    "summary": "バンビが日本でハマったジュースをヒントで説明し、理想のビジュアル(チュグミ)はシャワーに失敗したハウルだと明かす",
+    "keywords": [
+     "日本のジュース",
+     "チュグミ",
+     "ハウル",
+     "歌手決意"
+    ],
+    "queries": [
+     "バンビ チュグミ ハウル",
+     "バンビ 日本 ジュース"
+    ]
+   },
+   "en": {
+    "summary": "Bamby describes a Japanese juice he loves using hints and says his ideal vibe is Howl after a bad shower",
+    "keywords": [
+     "Japanese juice",
+     "ideal vibe",
+     "Howl",
+     "singer dream"
+    ],
+    "queries": [
+     "Bamby ideal vibe Howl",
+     "Bamby Japan juice"
+    ]
+   },
+   "tw": {
+    "summary": "斑比用提示形容在日本迷上的果汁，並透露追求美是洗澡失敗時的霍爾",
+    "keywords": [
+     "日本果汁",
+     "追求美",
+     "霍爾",
+     "歌手夢想"
+    ],
+    "queries": [
+     "斑比 追求美 霍爾",
+     "斑比 日本果汁"
+    ]
+   }
+  },
+  {
+   "start": 6299,
+   "ko": "밤비가 출근할 때 인사와 멤버별 출근 스타일을 흉내 내며 예준은 개운, 은호는 분주하다고 한다",
+   "ja": {
+    "summary": "バンビが出勤時の挨拶とメンバーごとの出勤スタイルを真似し、イェジュンはすっきり、ウノは慌ただしいと説明する",
+    "keywords": [
+     "出勤",
+     "モノマネ",
+     "メンバー真似",
+     "スワッグ"
+    ],
+    "queries": [
+     "バンビ メンバー 出勤 真似",
+     "バンビ ウノ モノマネ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby imitates how each member arrives at work, describing Yejun as refreshed and Eunho as frantic",
+    "keywords": [
+     "arriving at work",
+     "impression",
+     "member imitation",
+     "swag"
+    ],
+    "queries": [
+     "Bamby members work arrival",
+     "Bamby Eunho impression"
+    ]
+   },
+   "tw": {
+    "summary": "斑比模仿成員們的上班問候與風格，說藝俊很清爽、銀虎很忙亂",
+    "keywords": [
+     "上班",
+     "模仿聲音",
+     "成員模仿",
+     "swag"
+    ],
+    "queries": [
+     "斑比 模仿成員上班",
+     "斑比 模仿銀虎"
+    ]
+   }
+  },
+  {
+   "start": 6654,
+   "ko": "밤비가 멤버별 전화 목소리를 흉내 내고 플리에게 자고 일어나서 전화해주겠다며 상황극을 한다",
+   "ja": {
+    "summary": "バンビがメンバーごとの電話の声をモノマネし、PLLIに「起きてから電話してあげる」と寸劇をする",
+    "keywords": [
+     "電話の声",
+     "モノマネ",
+     "寸劇",
+     "PLLI"
+    ],
+    "queries": [
+     "バンビ メンバー 電話 声",
+     "バンビ PLLI 電話"
+    ]
+   },
+   "en": {
+    "summary": "Bamby imitates each member’s phone voice and roleplays telling PLLI he will call after waking up",
+    "keywords": [
+     "phone voice",
+     "impression",
+     "skit",
+     "PLLI"
+    ],
+    "queries": [
+     "Bamby members phone voice",
+     "Bamby PLLI call"
+    ]
+   },
+   "tw": {
+    "summary": "斑比模仿成員們講電話的聲音，並對PLLI演起「睡醒再打給你」的情境劇",
+    "keywords": [
+     "電話聲音",
+     "模仿聲音",
+     "情境劇",
+     "PLLI"
+    ],
+    "queries": [
+     "斑比 成員電話聲音",
+     "斑比 PLLI 電話"
+    ]
+   }
+  },
+  {
+   "start": 6871,
+   "ko": "밤비가 작년보다 덜 떨렸고 내년에는 더 재미있게 준비하겠다고 말한다",
+   "ja": {
+    "summary": "バンビが去年より緊張しなかったと話し、来年はもっと面白い準備をすると伝える",
+    "keywords": [
+     "感想",
+     "バンビショー",
+     "来年",
+     "幸せ"
+    ],
+    "queries": [
+     "バンビ 来年 誕生日 配信",
+     "バンビ 緊張しなかった"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he was less nervous than last year and promises to prepare something even funnier next year",
+    "keywords": [
+     "reflection",
+     "Bamby Show",
+     "next year",
+     "happiness"
+    ],
+    "queries": [
+     "Bamby next year birthday",
+     "Bamby less nervous"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說今年比去年沒那麼緊張，明年會準備更有趣的內容",
+    "keywords": [
+     "感想",
+     "斑比秀",
+     "明年",
+     "幸福"
+    ],
+    "queries": [
+     "斑比 明年 生日直播",
+     "斑比 沒那麼緊張"
+    ]
+   }
+  },
+  {
+   "start": 6953,
+   "ko": "밤비가 플리에게 주는 선물로 서영은의 혼자가 아닌 나 커버를 들려준다",
+   "ja": {
+    "summary": "バンビがPLLIへのプレゼントとしてソ・ヨンウンの「一人じゃない私」カバーを披露する",
+    "keywords": [
+     "一人じゃない私",
+     "カバー",
+     "ソ・ヨンウン",
+     "プレゼント"
+    ],
+    "queries": [
+     "バンビ 一人じゃない私",
+     "バンビ 誕生日 カバー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gifts PLLI a cover of Seo Young-eun’s “I Am Not Alone” for his birthday",
+    "keywords": [
+     "I Am Not Alone",
+     "cover",
+     "Seo Young-eun",
+     "gift"
+    ],
+    "queries": [
+     "Bamby I Am Not Alone",
+     "Bamby birthday cover"
+    ]
+   },
+   "tw": {
+    "summary": "斑比獻上徐英恩的《不是只有我一人》翻唱，作為送給PLLI的禮物",
+    "keywords": [
+     "不是只有我一人",
+     "翻唱",
+     "徐英恩",
+     "禮物"
+    ],
+    "queries": [
+     "斑比 不是只有我一人",
+     "斑比 生日 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 7161,
+   "ko": "밤비가 혼자가 아닌 나 녹음 비하인드를 풀며 예준에게 SOS를 쳐서 도움을 받았다고 한다",
+   "ja": {
+    "summary": "バンビが「一人じゃない私」のレコーディング裏話を語り、イェジュンにSOSを出して助けてもらったと話す",
+    "keywords": [
+     "レコーディング裏話",
+     "SOS",
+     "コーラス"
+    ],
+    "queries": [
+     "バンビ イェジュン SOS",
+     "一人じゃない私 裏話"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares recording stories for “I Am Not Alone” and says he sent an SOS to Yejun for help",
+    "keywords": [
+     "recording behind",
+     "SOS",
+     "chorus"
+    ],
+    "queries": [
+     "Bamby Yejun SOS",
+     "I Am Not Alone recording"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享《不是只有我一人》的錄音幕後，說自己向藝俊發出SOS求救並獲得幫助",
+    "keywords": [
+     "錄音幕後",
+     "SOS",
+     "合音"
+    ],
+    "queries": [
+     "斑比 藝俊 SOS",
+     "不是只有我一人 幕後"
+    ]
+   }
+  },
+  {
+   "start": 7419,
+   "ko": "밤비가 캡처 타임을 갖고 실리콘 케이크를 보여준 뒤 연극이 끝난 후를 배경으로 방송을 마친다",
+   "ja": {
+    "summary": "バンビがスクショタイムを行ってシリコンケーキを見せた後、「演劇が終わった後」をBGMに配信を終える",
+    "keywords": [
+     "スクショタイム",
+     "シリコンケーキ",
+     "締め",
+     "演劇が終わった後"
+    ],
+    "queries": [
+     "バンビ シリコンケーキ",
+     "バンビショー 締め"
+    ]
+   },
+   "en": {
+    "summary": "Bamby holds screenshot time, shows off a silicone cake, and wraps up the show to “After the Play Ends”",
+    "keywords": [
+     "screenshot time",
+     "silicone cake",
+     "closing",
+     "After the Play Ends"
+    ],
+    "queries": [
+     "Bamby silicone cake",
+     "Bamby Show ending"
+    ]
+   },
+   "tw": {
+    "summary": "斑比進行截圖時間並展示矽膠蛋糕後，在〈戲劇結束後〉的背景音樂中結束直播",
+    "keywords": [
+     "截圖時間",
+     "矽膠蛋糕",
+     "結尾",
+     "戲劇結束後"
+    ],
+    "queries": [
+     "斑比 矽膠蛋糕",
+     "斑比秀 結尾"
+    ]
+   }
+  }
+ ]
+}

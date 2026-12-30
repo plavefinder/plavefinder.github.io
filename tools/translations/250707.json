@@ -3,6 +3,218 @@
  "date": "2025-07-07",
  "episodes": [
   {
+   "start": 320,
+   "ko": "플레이브의 멜론 상반기 스트리밍 1위와 Dash 1억 8천5백만 회 재생을 축하하며 소감을 말한다",
+   "ja": {
+    "summary": "PLAVEのMelon上半期ストリーミング1位と「Dash」1億8500万回再生を祝い感想を述べる",
+    "keywords": [
+     "Melon",
+     "上半期1位",
+     "Dash",
+     "ストリーミング"
+    ],
+    "queries": [
+     "PLAVE Melon 上半期 1位",
+     "ウノ ハミン Melon 1位 感想"
+    ]
+   },
+   "en": {
+    "summary": "They celebrate PLAVE ranking #1 in Melon first-half streaming and “Dash” reaching 185 million plays",
+    "keywords": [
+     "Melon",
+     "first half #1",
+     "Dash",
+     "streaming"
+    ],
+    "queries": [
+     "PLAVE Melon first half",
+     "Eunho Hamin Melon #1"
+    ]
+   },
+   "tw": {
+    "summary": "兩人慶祝PLAVE拿下Melon上半年串流第一名，以及《Dash》突破一億八千五百萬次播放",
+    "keywords": [
+     "Melon",
+     "上半年第一",
+     "Dash",
+     "串流"
+    ],
+    "queries": [
+     "PLAVE Melon 上半年第一",
+     "銀虎 河玟 Melon感言"
+    ]
+   }
+  },
+  {
+   "start": 458,
+   "ko": "실시간 댓글을 읽으며 은호가 혁명 발성을 선보이고 하민의 모자 쓴 모습과 예덩이 티셔츠를 이야기한다",
+   "ja": {
+    "summary": "リアルタイムコメントを読みながらウノが革命発声を披露し、ハミンの帽子姿とイェドンイTシャツを話題にする",
+    "keywords": [
+     "革命発声",
+     "イェドンイ",
+     "ジャージャー麺",
+     "コメント"
+    ],
+    "queries": [
+     "ウノ 革命発声",
+     "ハミン 中央に集まったジャージャー麺"
+    ]
+   },
+   "en": {
+    "summary": "Reading live comments, Eunho shows off a “revolution” vocal belt while they chat about Hamin’s cap and Yedongi T-shirt",
+    "keywords": [
+     "revolution vocal",
+     "Yedongi",
+     "jajangmyeon",
+     "live comments"
+    ],
+    "queries": [
+     "Eunho revolution vocal",
+     "Hamin cap jajangmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "邊讀即時留言邊由銀虎展示「革命發聲」，兩人也聊到河玟戴帽子的造型與Yedongi T恤",
+    "keywords": [
+     "革命發聲",
+     "Yedongi",
+     "炸醬麵",
+     "即時留言"
+    ],
+    "queries": [
+     "銀虎 革命發聲",
+     "河玟 炸醬麵"
+    ]
+   }
+  },
+  {
+   "start": 599,
+   "ko": "이사 후 맞춘 잠옷과 발매트, PLAVE GYM 부착 후기를 말하며 노아의 비단 잠옷 불평을 전한다",
+   "ja": {
+    "summary": "引っ越し後に揃えたパジャマとバスマット、PLAVE GYMの感想を話し、ノアのシルクパジャマへの不満を伝える",
+    "keywords": [
+     "PLAVE GYM",
+     "シルクパジャマ",
+     "バスマット"
+    ],
+    "queries": [
+     "ウノ PLAVE GYM 腹立つ",
+     "ウノ ノア シルクパジャマ"
+    ]
+   },
+   "en": {
+    "summary": "They share reviews of their matching pajamas, bath mat, and PLAVE GYM sign after moving, plus Noah’s complaints about silk pajamas",
+    "keywords": [
+     "PLAVE GYM",
+     "silk pajamas",
+     "bath mat"
+    ],
+    "queries": [
+     "Eunho PLAVE GYM",
+     "Eunho Noah silk pajamas"
+    ]
+   },
+   "tw": {
+    "summary": "聊起搬家後一起買的睡衣、踏腳墊和PLAVE GYM招牌的心得，還有諾亞對絲綢睡衣的抱怨",
+    "keywords": [
+     "PLAVE GYM",
+     "絲綢睡衣",
+     "踏腳墊"
+    ],
+    "queries": [
+     "銀虎 PLAVE GYM 氣死",
+     "銀虎 諾亞 絲綢睡衣"
+    ]
+   }
+  },
+  {
+   "start": 710,
+   "ko": "신비 복숭아와 자두, 수박씨까지 먹는 은호의 식습관과 자두씨 말장난을 나눈다",
+   "ja": {
+    "summary": "神秘の桃とスモモ、スイカの種まで食べるウノの食習慣と、スモモの種(ノア氏)のダジャレで盛り上がる",
+    "keywords": [
+     "神秘の桃",
+     "スイカの種",
+     "スモモ",
+     "ノア氏"
+    ],
+    "queries": [
+     "ウノ スイカの種 食感",
+     "ウノ ノア氏 飲み込む"
+    ]
+   },
+   "en": {
+    "summary": "They talk about Shinbi peaches, plums, and Eunho eating watermelon seeds, leading to a wordplay joke about swallowing “Noah-ssi”",
+    "keywords": [
+     "Shinbi peach",
+     "watermelon seed",
+     "plum",
+     "Noah-ssi"
+    ],
+    "queries": [
+     "Eunho watermelon seed",
+     "Eunho Noah pun"
+    ]
+   },
+   "tw": {
+    "summary": "聊起神秘水蜜桃、李子以及銀虎連西瓜籽都吃的習慣，還玩了「李子籽／諾亞氏」的雙關梗",
+    "keywords": [
+     "神秘水蜜桃",
+     "西瓜籽",
+     "李子",
+     "諾亞氏"
+    ],
+    "queries": [
+     "銀虎 西瓜籽口感",
+     "銀虎 吞掉諾亞氏"
+    ]
+   }
+  },
+  {
+   "start": 866,
+   "ko": "하민이 공식카페에서 사라진 자두 게시물을 신비 자두라고 해명하고 은호가 뺏어라 안무 디테일을 설명한다",
+   "ja": {
+    "summary": "ハミンが公式カフェから消えたスモモ投稿を「神秘のスモモ」と弁明し、ウノが「奪え」の振り付けの細かさを説明する",
+    "keywords": [
+     "神秘のスモモ",
+     "公式カフェ",
+     "奪え",
+     "振り付け詳細"
+    ],
+    "queries": [
+     "ハミン 神秘のスモモ 弁明",
+     "ウノ 奪え 突破しろ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin jokes that a deleted plum post on the fan cafe was a “Shinbi plum,” and Eunho explains the hand details of his cheer dance",
+    "keywords": [
+     "Shinbi plum",
+     "fan cafe",
+     "Steal it",
+     "dance detail"
+    ],
+    "queries": [
+     "Hamin Shinbi plum",
+     "Eunho Steal it dance"
+    ]
+   },
+   "tw": {
+    "summary": "河玟幽默解釋官咖消失的李子貼文是「神秘李子」，銀虎則講解「搶下來吧」應援舞的手勢細節",
+    "keywords": [
+     "神秘李子",
+     "官咖",
+     "搶下來吧",
+     "舞蹈細節"
+    ],
+    "queries": [
+     "河玟 神秘李子 解釋",
+     "銀虎 搶下來吧 舞蹈"
+    ]
+   }
+  },
+  {
    "start": 976,
    "ko": "소다팝 안무를 두 번 보고 딴 하민에게 예준과 노아가 의심한 이야기를 나누며 은호가 형들 탓을 한다",
    "ja": {
@@ -48,6 +260,1570 @@
     "queries": [
      "河玟 Soda Pop",
      "河玟 編舞 天才"
+    ]
+   }
+  },
+  {
+   "start": 1355,
+   "ko": "맛있는 음식과 도은호의 공통점은 함께하면 행복이 배가 되는 것이라고 소개한다",
+   "ja": {
+    "summary": "美味しい食べ物とド・ウノの共通点は、一緒にいると幸せが倍になることだとコーナーを紹介する",
+    "keywords": [
+     "共通点",
+     "夕食メニュー",
+     "カナディ",
+     "コーナー"
+    ],
+    "queries": [
+     "ウノ 美味しい食べ物 共通点",
+     "ウノ 夕食メニュー おすすめ"
+    ]
+   },
+   "en": {
+    "summary": "Introducing the dinner-recommendation corner, they say delicious food and Do Eunho both double your happiness",
+    "keywords": [
+     "commonality",
+     "dinner menu",
+     "Ganadi",
+     "corner"
+    ],
+    "queries": [
+     "Eunho delicious food",
+     "Eunho dinner recommendation"
+    ]
+   },
+   "tw": {
+    "summary": "介紹晚餐推薦單元時，說美食和都銀虎的共同點就是在一起幸福會加倍",
+    "keywords": [
+     "共同點",
+     "晚餐菜單",
+     "Ganadi",
+     "單元"
+    ],
+    "queries": [
+     "銀虎 美食共同點",
+     "銀虎 晚餐推薦"
+    ]
+   }
+  },
+  {
+   "start": 1391,
+   "ko": "은호가 거금을 들여 산 두강라면 기계를 소개하자 하민이 정수리 필터 드립으로 웃음을 준다",
+   "ja": {
+    "summary": "ウノが大金をかけて買ったトゥガンラーメンマシンを紹介し、ハミンが「頭頂部フィルター」のダジャレで笑いを取る",
+    "keywords": [
+     "トゥガンラーメンマシン",
+     "ジンチャンポン",
+     "頭頂部フィルター",
+     "ロマン"
+    ],
+    "queries": [
+     "ウノ ラーメンマシン",
+     "ハミン 頭頂部フィルター"
+    ]
+   },
+   "en": {
+    "summary": "Eunho introduces the pricey ramen-cooking machine he bought, and Hamin cracks him up with a “crown-of-head filter” slip of the tongue",
+    "keywords": [
+     "ramen machine",
+     "Jin Jjambbong",
+     "head filter",
+     "vibe"
+    ],
+    "queries": [
+     "Eunho ramen machine",
+     "Hamin filter joke"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎介紹自己花大錢買的煮拉麵機，河玟不小心把淨水器濾芯講成「頭頂濾芯」笑翻兩人",
+    "keywords": [
+     "煮拉麵機",
+     "真海鮮麵",
+     "頭頂濾芯",
+     "感性"
+    ],
+    "queries": [
+     "銀虎 煮拉麵機",
+     "河玟 頭頂濾芯"
+    ]
+   }
+  },
+  {
+   "start": 1545,
+   "ko": "은호가 라면 기계에 종류별 라면과 제로 비빔면까지 사 뒀다고 하자 하민이 라면 가게 같다고 한다",
+   "ja": {
+    "summary": "ウノがラーメンマシン用に各種ラーメンやゼロビビン麺まで買い揃えたと言うと、ハミンがラーメン屋みたいだと驚く",
+    "keywords": [
+     "ラーメンマシン",
+     "ゼロビビン麺",
+     "ジンチャンポン",
+     "ラーメン屋"
+    ],
+    "queries": [
+     "ウノ ラーメンマシン 種類",
+     "ウノ ゼロビビン麺"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he stocked up on all kinds of ramyeon including zero-calorie bibimmyeon for his machine, making Hamin compare it to a shop",
+    "keywords": [
+     "ramen machine",
+     "zero bibimmyeon",
+     "Jin Jjambbong",
+     "ramen shop"
+    ],
+    "queries": [
+     "Eunho ramyeon collection",
+     "Eunho zero bibimmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說配合煮拉麵機還囤了各種泡麵跟零卡拌麵，讓河玟驚呼根本像開拉麵店",
+    "keywords": [
+     "煮拉麵機",
+     "零卡拌麵",
+     "真海鮮麵",
+     "拉麵店"
+    ],
+    "queries": [
+     "銀虎 泡麵種類",
+     "銀虎 零卡拌麵"
+    ]
+   }
+  },
+  {
+   "start": 1670,
+   "ko": "은호가 밤비에게 라면 기계를 아래에서 위로 곡선으로 보여 준 이유를 TV 볼 때 배려라고 해명한다",
+   "ja": {
+    "summary": "ウノがバンビにラーメンマシンを下から上へ曲線で見せた理由を、テレビを見る時の気遣いだと弁明する",
+    "keywords": [
+     "ラーメンマシン",
+     "気遣い",
+     "お辞儀"
+    ],
+    "queries": [
+     "ウノ バンビ ラーメンマシン 弁明",
+     "ウノ テレビ 気遣い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho explains that he showed Bamby the ramen machine from below in a curve out of polite TV-viewing consideration",
+    "keywords": [
+     "ramen machine",
+     "polite",
+     "deep bow"
+    ],
+    "queries": [
+     "Eunho Bamby ramen machine",
+     "Eunho TV angle"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋當初把拉麵機從下往上弧形拿給斑比看，是為了配合看電視角度的貼心禮貌",
+    "keywords": [
+     "煮拉麵機",
+     "貼心",
+     "鞠躬禮貌"
+    ],
+    "queries": [
+     "銀虎 斑比 煮拉麵機",
+     "銀虎 電視角度"
+    ]
+   }
+  },
+  {
+   "start": 1792,
+   "ko": "다이어트 중 바삭한 음식이 땡긴다는 사연에 노아의 닭가슴살 과자와 하민의 치킨 먹는 방식을 말한다",
+   "ja": {
+    "summary": "ダイエット中にサクサクした物が食べたい相談に、ノアの鶏胸肉チップスとハミンのチキンの食べ方を紹介する",
+    "keywords": [
+     "ダイエット",
+     "鶏胸肉スナック",
+     "クリスピー鶏胸肉",
+     "チキン"
+    ],
+    "queries": [
+     "ハミン ノア 鶏胸肉スナック",
+     "ハミン ダイエット チキン"
+    ]
+   },
+   "en": {
+    "summary": "For a fan craving crispy diet food, they recommend Noah’s chicken breast chips and share how Hamin eats real fried chicken",
+    "keywords": [
+     "diet",
+     "chicken breast snack",
+     "crispy chicken",
+     "fried chicken"
+    ],
+    "queries": [
+     "Hamin Noah chicken chips",
+     "Hamin diet chicken"
+    ]
+   },
+   "tw": {
+    "summary": "針對減肥想吃酥脆食物的投稿，兩人推薦諾亞的雞胸肉脆片，河玟也分享自己吃炸雞的心態",
+    "keywords": [
+     "減肥",
+     "雞胸肉餅乾",
+     "酥脆雞胸肉",
+     "炸雞"
+    ],
+    "queries": [
+     "河玟 諾亞 雞胸肉餅乾",
+     "河玟 減肥炸雞"
+    ]
+   }
+  },
+  {
+   "start": 2034,
+   "ko": "하민이 푸라닭 고추마요와 맘스터치 치즈를, 은호가 학교 앞 분식 조합을 저녁 메뉴로 추천한다",
+   "ja": {
+    "summary": "ハミンがプラダクのコチュマヨとマムズタッチ、ウノが学校前の粉食の組み合わせを夕食メニューにおすすめする",
+    "keywords": [
+     "プラダク",
+     "コチュマヨ",
+     "スンデ串",
+     "コルポップ"
+    ],
+    "queries": [
+     "ハミン チキン おすすめ",
+     "ウノ 粉食 スンデ串"
+    ]
+   },
+   "en": {
+    "summary": "Hamin recommends Puradak chili mayo chicken and Mom’s Touch burgers, while Eunho recommends classic school-gate street snacks",
+    "keywords": [
+     "Puradak",
+     "chili mayo",
+     "sundae skewer",
+     "popcorn chicken"
+    ],
+    "queries": [
+     "Hamin chicken recommend",
+     "Eunho street food"
+    ]
+   },
+   "tw": {
+    "summary": "河玟推薦Puradak辣椒美乃滋炸雞和Mom’s Touch漢堡，銀虎則推薦校門口小吃攤組合當晚餐",
+    "keywords": [
+     "Puradak",
+     "辣椒美乃滋",
+     "血腸串",
+     "炸雞可樂杯"
+    ],
+    "queries": [
+     "河玟 炸雞推薦",
+     "銀虎 血腸串"
+    ]
+   }
+  },
+  {
+   "start": 2412,
+   "ko": "은호가 예준, 노아, 밤비의 행동 모사를 선보이고 하민의 연습생 시절 낯가림 모습까지 따라 한다",
+   "ja": {
+    "summary": "ウノがイェジュン、ノア、バンビの行動モノマネを披露し、ハミンの練習生時代の人見知り姿まで真似する",
+    "keywords": [
+     "行動モノマネ",
+     "モノマネ",
+     "ノアバンビ"
+    ],
+    "queries": [
+     "ウノ メンバー 行動モノマネ",
+     "ウノ バンビ 拡大"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shows off his physical impressions of Yejun, Noah, and Bamby, plus Hamin’s shy trainee days",
+    "keywords": [
+     "impression",
+     "mimicry",
+     "Noah Bamby"
+    ],
+    "queries": [
+     "Eunho member impressions",
+     "Eunho Bamby zoom"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎展示藝俊、諾亞、斑比的動作模仿，最後還模仿河玟練習生時期怕生的樣子",
+    "keywords": [
+     "動作模仿",
+     "聲音模仿",
+     "諾亞斑比"
+    ],
+    "queries": [
+     "銀虎 成員動作模仿",
+     "銀虎 模仿斑比放大"
+    ]
+   }
+  },
+  {
+   "start": 2479,
+   "ko": "은호가 다이빙 사건 이후 하민의 말투를 따라 하며 집요하게 어때를 외치는 모습을 재연한다",
+   "ja": {
+    "summary": "ウノがダイビング事件以降のハミンの口調を真似して、しつこく「どう？」と聞く姿を再現する",
+    "keywords": [
+     "ハミンモノマネ",
+     "ダイビング事件",
+     "どう",
+     "練習生"
+    ],
+    "queries": [
+     "ウノ ハミン モノマネ",
+     "ウノ ハミン どう"
+    ]
+   },
+   "en": {
+    "summary": "Eunho impersonates Hamin’s speech after the diving incident, recreating how persistently Hamin asks “How is it?”",
+    "keywords": [
+     "Hamin impression",
+     "diving incident",
+     "how is it",
+     "trainee"
+    ],
+    "queries": [
+     "Eunho Hamin impression",
+     "Eunho Hamin persist"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎模仿河玟在「跳水事件」之後的語氣，重現他執著連問「怎麼樣？」的模樣",
+    "keywords": [
+     "模仿河玟",
+     "跳水事件",
+     "怎麼樣",
+     "練習生"
+    ],
+    "queries": [
+     "銀虎 模仿河玟",
+     "銀虎 河玟 怎麼樣"
+    ]
+   }
+  },
+  {
+   "start": 2565,
+   "ko": "하민이 은호 관찰 일지를 발표하며 하루 종일 내비게이션이 고장 난 듯 돌아다닌다고 묘사한다",
+   "ja": {
+    "summary": "ハミンがウノの観察日記を発表し、一日中ナビが壊れたように歩き回っていると描写する",
+    "keywords": [
+     "観察日記",
+     "ナビ",
+     "お腹を出す",
+     "子ども"
+    ],
+    "queries": [
+     "ハミン ウノ 観察日記",
+     "ハミン ウノ 歩き回る"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reads his Eunho observation log, describing him wandering around all day like a broken GPS",
+    "keywords": [
+     "observation log",
+     "GPS",
+     "belly out",
+     "kid"
+    ],
+    "queries": [
+     "Hamin Eunho observation log",
+     "Hamin Eunho wandering"
+    ]
+   },
+   "tw": {
+    "summary": "河玟發表銀虎觀察日記，形容他一整天像導航壞掉一樣到處亂晃",
+    "keywords": [
+     "觀察日記",
+     "導航",
+     "挺肚子",
+     "小孩子"
+    ],
+    "queries": [
+     "河玟 銀虎 觀察日記",
+     "河玟 銀虎 亂晃"
+    ]
+   }
+  },
+  {
+   "start": 2767,
+   "ko": "유튜브 알고리즘과 밈을 모르는 은호의 이야기를 하며 예준과 밤비의 웃음소리를 따라 한다",
+   "ja": {
+    "summary": "YouTubeのアルゴリズムやミームを知らないウノの話をしつつ、イェジュンとバンビの笑い声を真似する",
+    "keywords": [
+     "YouTubeアルゴリズム",
+     "ミーム",
+     "笑い声",
+     "世の中にこんなことが"
+    ],
+    "queries": [
+     "ウノ イェジュン 笑い声",
+     "ウノ バンビ 笑い声"
+    ]
+   },
+   "en": {
+    "summary": "Chatting about Eunho not knowing YouTube trends or memes, they mimic Yejun’s and Bamby’s distinctive laughs",
+    "keywords": [
+     "YouTube algorithm",
+     "meme",
+     "laugh",
+     "mimic"
+    ],
+    "queries": [
+     "Eunho Yejun laugh",
+     "Eunho Bamby laugh"
+    ]
+   },
+   "tw": {
+    "summary": "聊起不懂YouTube演算法和迷因的銀虎，兩人也模仿了藝俊和斑比獨特的笑聲",
+    "keywords": [
+     "YouTube演算法",
+     "迷因",
+     "笑聲",
+     "世上有這事"
+    ],
+    "queries": [
+     "銀虎 藝俊 笑聲",
+     "銀虎 斑比 笑聲"
+    ]
+   }
+  },
+  {
+   "start": 2925,
+   "ko": "예준의 밈 공부 위버스를 읽고 하민이 밈은 자연스럽게 밀려오는 것이라며 노아의 알고리즘을 놀린다",
+   "ja": {
+    "summary": "イェジュンのミーム勉強Weverseを読み、ハミンはミームは自然と押し寄せるものだとノアのアルゴリズムをからかう",
+    "keywords": [
+     "Weverse",
+     "ミーム勉強",
+     "ノアアルゴリズム",
+     "鉄"
+    ],
+    "queries": [
+     "ハミン ミームは押し寄せるもの",
+     "ウノ ノア アルゴリズム"
+    ]
+   },
+   "en": {
+    "summary": "Reading Yejun’s Weverse about studying memes, Hamin says memes come naturally and teases Noah’s gym-heavy algorithm",
+    "keywords": [
+     "Weverse",
+     "meme study",
+     "Noah algorithm",
+     "weights"
+    ],
+    "queries": [
+     "Hamin memes come naturally",
+     "Eunho Noah algorithm"
+    ]
+   },
+   "tw": {
+    "summary": "看到藝俊在Weverse說最近在學迷因，河玟表示迷因是自然湧來的，並調侃諾亞演算法裡全是鐵塊",
+    "keywords": [
+     "Weverse",
+     "學迷因",
+     "諾亞演算法",
+     "舉鐵"
+    ],
+    "queries": [
+     "河玟 迷因自然湧來",
+     "銀虎 諾亞 演算法"
+    ]
+   }
+  },
+  {
+   "start": 3068,
+   "ko": "은호가 브금과 띵동 추임새를 넣으며 하민의 지하철 샌드위치 안창살 TMI 관찰 일지를 발표한다",
+   "ja": {
+    "summary": "ウノがBGMと「ティンドン」の相槌を入れながら、ハミンのサブウェイ・ハラミサンドTMI観察日記を発表する",
+    "keywords": [
+     "観察日記",
+     "ティンドン",
+     "サブウェイ",
+     "ハラミ"
+    ],
+    "queries": [
+     "ウノ ハミン 観察日記",
+     "ウノ ティンドン ミーム"
+    ]
+   },
+   "en": {
+    "summary": "Eunho adds BGM and “ding-dong” sound effects while reading his Hamin observation log about a Subway steak sandwich",
+    "keywords": [
+     "observation log",
+     "ding-dong",
+     "Subway",
+     "steak sandwich"
+    ],
+    "queries": [
+     "Eunho Hamin observation log",
+     "Eunho ding-dong meme"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎配著BGM和「叮咚」口頭禪，發表河玟吃潛艇堡牛排三明治的觀察日記",
+    "keywords": [
+     "觀察日記",
+     "叮咚",
+     "潛艇堡",
+     "橫膈膜肉"
+    ],
+    "queries": [
+     "銀虎 河玟 觀察日記",
+     "銀虎 叮咚迷因"
+    ]
+   }
+  },
+  {
+   "start": 3204,
+   "ko": "하민이 은호의 띵동 밈을 따라 하고 은호가 안창살 샌드위치를 장바구니에 10번 담았다 뺐다고 고백한다",
+   "ja": {
+    "summary": "ハミンがウノの「ティンドン」ミームを真似し、ウノがハラミサンドをカートに10回入れて消したと打ち明ける",
+    "keywords": [
+     "ティンドン",
+     "ハラミサンド",
+     "アン・ソンジェ",
+     "カート"
+    ],
+    "queries": [
+     "ウノ ハラミサンド",
+     "ハミン どの時代に閉じ込められてる"
+    ]
+   },
+   "en": {
+    "summary": "Hamin copies Eunho’s “ding-dong” meme, and Eunho admits he added and removed the steak sandwich from his cart ten times",
+    "keywords": [
+     "ding-dong",
+     "steak sandwich",
+     "Chef Ahn",
+     "cart"
+    ],
+    "queries": [
+     "Eunho steak sandwich",
+     "Hamin trapped in era"
+    ]
+   },
+   "tw": {
+    "summary": "河玟學起銀虎的「叮咚」迷因，銀虎則坦承曾把那款牛排三明治放進購物車又刪掉十次",
+    "keywords": [
+     "叮咚",
+     "橫膈膜肉三明治",
+     "安成宰主廚",
+     "購物車"
+    ],
+    "queries": [
+     "銀虎 橫膈膜肉三明治",
+     "河玟 困在哪個時代"
+    ]
+   }
+  },
+  {
+   "start": 3354,
+   "ko": "하민이 15cm 샌드위치를 천천히 먹는 동안 은호는 15초면 먹고 쿠키는 노아가 챙겨 간다고 말한다",
+   "ja": {
+    "summary": "ハミンが15cmサンドイッチをゆっくり食べる間にウノは15秒で食べ切り、クッキーはノアが持って行くと話す",
+    "keywords": [
+     "サブウェイ",
+     "15秒",
+     "クッキー"
+    ],
+    "queries": [
+     "ウノ サンドイッチ 15秒",
+     "ウノ ノア クッキー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho jokes he finishes a 15cm Subway sandwich in 15 seconds while Hamin eats slowly, and says Noah takes the free cookies",
+    "keywords": [
+     "Subway",
+     "15 seconds",
+     "cookie"
+    ],
+    "queries": [
+     "Eunho sandwich 15 seconds",
+     "Eunho Noah cookie"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說河玟慢慢吃15公分潛艇堡時他15秒就能吃完，附贈的餅乾則都是諾亞拿走的",
+    "keywords": [
+     "潛艇堡",
+     "15秒",
+     "餅乾"
+    ],
+    "queries": [
+     "銀虎 三明治 15秒",
+     "銀虎 諾亞 餅乾"
+    ]
+   }
+  },
+  {
+   "start": 3462,
+   "ko": "은호가 하민의 취향에 맞춰 밀레나의 노래를 골라주자 하민이 바람 냄새가 난다며 좋아한다",
+   "ja": {
+    "summary": "ウノがハミンの好みに合わせてMilenaの曲を選ぶと、ハミンが「風の匂いがする」と喜ぶ",
+    "keywords": [
+     "おすすめ曲",
+     "Milena",
+     "好み",
+     "落ち着いた曲"
+    ],
+    "queries": [
+     "ウノ ハミン おすすめ曲 Milena",
+     "ハミン 風の匂い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho picks a Milena track to match Hamin’s calm music taste, and Hamin loves it saying it smells like a breeze",
+    "keywords": [
+     "recommendation",
+     "Milena",
+     "music taste",
+     "calm song"
+    ],
+    "queries": [
+     "Eunho Hamin Milena song",
+     "Hamin scent of wind"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎依照河玟的喜好選了Milena的歌，河玟超喜歡並形容音樂裡有「風的味道」",
+    "keywords": [
+     "推薦曲",
+     "Milena",
+     "音樂喜好",
+     "抒情歌"
+    ],
+    "queries": [
+     "銀虎 河玟 推薦Milena",
+     "河玟 風的味道"
+    ]
+   }
+  },
+  {
+   "start": 3775,
+   "ko": "분좋카, 솜씻너, 스불재를 들은 은호가 솜사탕처럼 씻은 너와 스리라차 불티나게 팔려서 재고 없음으로 해석한다",
+   "ja": {
+    "summary": "新造語を聞いたウノが「ソムシッノ」を綿菓子のように洗った君、「スブルジェ」をスリラチャ売り切れ在庫なしと解釈する",
+    "keywords": [
+     "新造語",
+     "ソムシッノ",
+     "スブルジェ",
+     "スリラチャ"
+    ],
+    "queries": [
+     "ウノ ソムシッノ 意味",
+     "ウノ スブルジェ スリラチャ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho creatively misinterprets slang words, guessing “somssitneo” means freshly washed like cotton candy and “seubuljae” means sriracha out of stock",
+    "keywords": [
+     "slang",
+     "somssitneo",
+     "seubuljae",
+     "sriracha"
+    ],
+    "queries": [
+     "Eunho somssitneo meaning",
+     "Eunho seubuljae sriracha"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎搞笑解讀流行語，把「somssitneo」猜成洗得像棉花糖一樣的你，把「seubuljae」猜成是拉差賣到缺貨",
+    "keywords": [
+     "流行語",
+     "somssitneo",
+     "seubuljae",
+     "是拉差"
+    ],
+    "queries": [
+     "銀虎 somssitneo 意思",
+     "銀虎 seubuljae 是拉差"
+    ]
+   }
+  },
+  {
+   "start": 3915,
+   "ko": "예준이 대기실 스리라차는 자신만 먹는다고 위버스에 남기자 하민이 그만 좀 드시라고 받아친다",
+   "ja": {
+    "summary": "イェジュンが「控室のスリラチャは自分だけ食べてる」とWeverseに残すと、ハミンがもうやめてくださいと返す",
+    "keywords": [
+     "Weverse",
+     "スリラチャ",
+     "控室"
+    ],
+    "queries": [
+     "イェジュン スリラチャ Weverse",
+     "ハミン スリラチャ やめて"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun posts on Weverse that only he eats the waiting room sriracha, Hamin replies telling him to stop already",
+    "keywords": [
+     "Weverse",
+     "sriracha",
+     "waiting room"
+    ],
+    "queries": [
+     "Yejun sriracha Weverse",
+     "Hamin stop sriracha"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在Weverse留言說「休息室的是拉差只有我在吃」，河玟直接回嘴叫他別再吃了",
+    "keywords": [
+     "Weverse",
+     "是拉差",
+     "休息室"
+    ],
+    "queries": [
+     "藝俊 是拉差 Weverse",
+     "河玟 叫藝俊別吃是拉差"
+    ]
+   }
+  },
+  {
+   "start": 4080,
+   "ko": "은호가 예준은 전화를 어 은호야라고 받고 노아는 전화를 안 받는다고 하며 예준의 위버스 인정을 받는다",
+   "ja": {
+    "summary": "ウノがイェジュンは「お、ウノヤ」と電話に出て、ノアは出ないと話すとイェジュンがWeverseで認める",
+    "keywords": [
+     "電話の出方",
+     "おウノヤ",
+     "留守電"
+    ],
+    "queries": [
+     "ウノ イェジュン 電話の出方",
+     "ハミン ノア 電話出ない"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Yejun always answers with “Oh, Eunho-ya” while Noah never picks up, and Yejun confirms it on Weverse",
+    "keywords": [
+     "phone habit",
+     "Oh Eunho-ya",
+     "voicemail"
+    ],
+    "queries": [
+     "Eunho Yejun phone call",
+     "Hamin Noah voicemail"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說藝俊接電話總是喊「喔，銀虎啊」，諾亞則是完全不接，藝俊還在Weverse留言認證",
+    "keywords": [
+     "接電話方式",
+     "喔銀虎啊",
+     "語音信箱"
+    ],
+    "queries": [
+     "銀虎 藝俊 接電話",
+     "河玟 諾亞 不接電話"
+    ]
+   }
+  },
+  {
+   "start": 4193,
+   "ko": "하민이 스스로 어른 같을 때를 모두가 힘들 때 웃음을 줄 때라고 답하자 은호가 멤버들도 인정한다고 칭찬한다",
+   "ja": {
+    "summary": "ハミンが自分を大人だと思う瞬間を「みんなが辛い時に笑わせる時」と答え、ウノがメンバーも認めていると褒める",
+    "keywords": [
+     "大人",
+     "心強い",
+     "ダンス練習",
+     "ムードメーカー"
+    ],
+    "queries": [
+     "ハミン 大人だと思う時",
+     "ウノ ハミン 称賛"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he feels like an adult when he makes everyone laugh during hard times, and Eunho praises him saying the members agree",
+    "keywords": [
+     "adult",
+     "reliable",
+     "dance practice",
+     "mood maker"
+    ],
+    "queries": [
+     "Hamin feel like adult",
+     "Eunho praise Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說覺得自己像大人的時候是「大家很累時逗大家笑」，銀虎稱讚成員們也都這麼認同",
+    "keywords": [
+     "大人",
+     "可靠",
+     "練舞",
+     "氣氛擔當"
+    ],
+    "queries": [
+     "河玟 覺得像大人",
+     "銀虎 稱讚河玟"
+    ]
+   }
+  },
+  {
+   "start": 4338,
+   "ko": "밤비가 갑자기 국밥 먹자고 위버스에 올리고 예준이 하민의 춤 커버 선연습에 고맙다고 전한다",
+   "ja": {
+    "summary": "バンビが突然クッパを食べようとWeverseに書き込み、イェジュンがハミンのダンスカバー予習に感謝を伝える",
+    "keywords": [
+     "Weverse",
+     "バンビクッパ",
+     "イェジュン感謝",
+     "ダンスカバー"
+    ],
+    "queries": [
+     "バンビ クッパ食べよう Weverse",
+     "イェジュン ハミン 感謝"
+    ]
+   },
+   "en": {
+    "summary": "Bamby suddenly posts “Let’s eat gukbap” on Weverse, and Yejun sends thanks to Hamin for practicing the dance cover ahead of time",
+    "keywords": [
+     "Weverse",
+     "Bamby gukbap",
+     "Yejun thanks",
+     "dance cover"
+    ],
+    "queries": [
+     "Bamby gukbap Weverse",
+     "Yejun thanks Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "斑比突然在Weverse留言約吃湯飯，藝俊也感謝河玟事先練習翻跳舞蹈",
+    "keywords": [
+     "Weverse",
+     "斑比湯飯",
+     "藝俊感謝",
+     "翻跳"
+    ],
+    "queries": [
+     "斑比 吃湯飯 Weverse",
+     "藝俊 感謝河玟"
+    ]
+   }
+  },
+  {
+   "start": 4522,
+   "ko": "하민과 밤비가 춤을 준비하는 성향이 다르며 밤비는 밤새 혼자 안무를 짠다고 이야기한다",
+   "ja": {
+    "summary": "ハミンとバンビはダンス準備のタイプが異なり、バンビは徹夜で1人で振り付けを考えると話す",
+    "keywords": [
+     "振り付け制作",
+     "徹夜",
+     "睡眠"
+    ],
+    "queries": [
+     "ハミン バンビ 振り付けタイプ",
+     "ウノ バンビ 心配"
+    ]
+   },
+   "en": {
+    "summary": "They talk about how Hamin and Bamby prepare dances differently, noting Bamby stays up all night alone choreographing",
+    "keywords": [
+     "choreography",
+     "all-nighter",
+     "sleep"
+    ],
+    "queries": [
+     "Hamin Bamby dance style",
+     "Eunho worried about Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "兩人聊到河玟和斑比準備舞蹈的風格不同，說斑比總是會一個人熬夜編舞",
+    "keywords": [
+     "編舞",
+     "熬夜",
+     "睡眠"
+    ],
+    "queries": [
+     "河玟 斑比 編舞風格",
+     "銀虎 心疼斑比"
+    ]
+   }
+  },
+  {
+   "start": 4623,
+   "ko": "은호는 노아가 솔직하면서도 배려가 느껴진다고 하고 하민은 형들이 자기 일을 책임지며 남도 챙긴다고 한다",
+   "ja": {
+    "summary": "ウノはノアを率直だが気遣いがあると話し、ハミンは兄たちは自分の仕事に責任を持ち周囲も面倒見ると言う",
+    "keywords": [
+     "大人",
+     "気遣い",
+     "責任感",
+     "称賛"
+    ],
+    "queries": [
+     "ウノ ノア 気遣い",
+     "ハミン 兄たち 大人っぽい"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Noah is blunt yet caring, while Hamin says the older members take responsibility for their own work and look after others",
+    "keywords": [
+     "adult",
+     "thoughtful",
+     "responsibility",
+     "praise"
+    ],
+    "queries": [
+     "Eunho Noah caring",
+     "Hamin hyungs mature"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說諾亞雖然直率但很體貼，河玟也說哥哥們對自己負責之餘還會照顧別人",
+    "keywords": [
+     "大人",
+     "體貼",
+     "責任感",
+     "稱讚"
+    ],
+    "queries": [
+     "銀虎 諾亞 體貼",
+     "河玟 哥哥們 成熟"
+    ]
+   }
+  },
+  {
+   "start": 4740,
+   "ko": "노아의 직설적이지만 배려 깊은 어른스러움과 작곡즈 라이브 때 목이 뜬 상황을 넘긴 일화를 나눈다",
+   "ja": {
+    "summary": "ノアの率直で気遣いのある大人っぽさと、作曲ズライブで喉が上がった状況を乗り切ったエピソードを話す",
+    "keywords": [
+     "大人っぽさ",
+     "作曲ズライブ",
+     "慰め"
+    ],
+    "queries": [
+     "ウノ ノア 大人っぽさ",
+     "ウノ 作曲ズ ライブ"
+    ]
+   },
+   "en": {
+    "summary": "They share stories about Noah’s thoughtful maturity and how they got through the strained-throat condition during the composer line live",
+    "keywords": [
+     "maturity",
+     "composer line live",
+     "comfort"
+    ],
+    "queries": [
+     "Eunho Noah mature",
+     "Eunho composer live"
+    ]
+   },
+   "tw": {
+    "summary": "他們聊起諾亞直率又溫柔的成熟魅力，以及作曲組直播時嗓子狀態不佳卻還是撐過去的經過",
+    "keywords": [
+     "成熟",
+     "作曲組直播",
+     "安慰"
+    ],
+    "queries": [
+     "銀虎 諾亞 成熟",
+     "銀虎 作曲組直播"
+    ]
+   }
+  },
+  {
+   "start": 4862,
+   "ko": "매생이 국을 먹게 된 이유를 5만 원 준다 해서라고 밝힌 은호가 어릴 때 불쾌했던 식감을 설명한다",
+   "ja": {
+    "summary": "カプサアオノリのスープを食べた理由を「5万ウォンくれるから」と明かしたウノが、幼少期に苦手だった食感を説明する",
+    "keywords": [
+     "カプサアオノリ",
+     "5万ウォン",
+     "苦手な食べ物",
+     "鶏の足"
+    ],
+    "queries": [
+     "ウノ カプサアオノリ 5万ウォン",
+     "ウノ 苦手な理由"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals he only ate seaweed soup because someone offered 50,000 won, explaining why he disliked the texture as a kid",
+    "keywords": [
+     "seaweed soup",
+     "50000 won",
+     "disliked food",
+     "chicken feet"
+    ],
+    "queries": [
+     "Eunho seaweed soup 50000",
+     "Eunho dislike texture"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎透露會吃青海苔湯是因為別人說給五萬韓元，並解釋小時候討厭那種口感的原因",
+    "keywords": [
+     "青海苔湯",
+     "五萬韓元",
+     "不愛的食物",
+     "雞爪"
+    ],
+    "queries": [
+     "銀虎 青海苔湯 五萬",
+     "銀虎 討厭口感"
+    ]
+   }
+  },
+  {
+   "start": 5048,
+   "ko": "하민이 스파이더맨 능력이 생기면 입이 근질거릴 것 같다고 답하고 실제 거미줄 꿈을 꾼 일화를 말한다",
+   "ja": {
+    "summary": "ハミンがスパイダーマンの能力が手に入ったら口がムズムズすると答え、実際に蜘蛛の糸の夢を見た話をする",
+    "keywords": [
+     "スパイダーマン",
+     "蜘蛛の糸",
+     "夢",
+     "宝くじ"
+    ],
+    "queries": [
+     "ハミン スパイダーマン 能力",
+     "ハミン 蜘蛛の糸 夢"
+    ]
+   },
+   "en": {
+    "summary": "Hamin answers he would itch to tell someone if he got Spider-Man powers, and shares a dream he had about shooting webs",
+    "keywords": [
+     "Spider-Man",
+     "spider web",
+     "dream",
+     "lottery"
+    ],
+    "queries": [
+     "Hamin Spider-Man powers",
+     "Hamin spider web dream"
+    ]
+   },
+   "tw": {
+    "summary": "河玟回答如果獲得蜘蛛人能力會嘴癢想說出去，還分享自己真的夢過射蜘蛛絲的事",
+    "keywords": [
+     "蜘蛛人",
+     "蜘蛛絲",
+     "夢",
+     "樂透"
+    ],
+    "queries": [
+     "河玟 蜘蛛人能力",
+     "河玟 蜘蛛絲夢"
+    ]
+   }
+  },
+  {
+   "start": 5244,
+   "ko": "하민이 로또 1등은 비밀로 해도 스파이더맨이 되면 말할 것 같다고 하고 은호는 숨겨야 한다고 한다",
+   "ja": {
+    "summary": "ハミンが宝くじ1等は秘密にしてもスパイダーマンになったら言いそうだと話し、ウノは隠すべきだと言う",
+    "keywords": [
+     "宝くじ",
+     "スパイダーマン",
+     "秘密",
+     "想像"
+    ],
+    "queries": [
+     "ハミン 宝くじ 1等",
+     "ウノ 宝くじ 秘密"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he would keep winning the lottery secret but might blab about becoming Spider-Man, while Eunho insists he must hide it",
+    "keywords": [
+     "lottery",
+     "Spider-Man",
+     "secret",
+     "imagine"
+    ],
+    "queries": [
+     "Hamin lottery 1st place",
+     "Eunho lottery secret"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說中樂透頭獎會保密但變成蜘蛛人可能會說出來，銀虎則強調一定要藏好",
+    "keywords": [
+     "樂透",
+     "蜘蛛人",
+     "秘密",
+     "想像"
+    ],
+    "queries": [
+     "河玟 樂透頭獎",
+     "銀虎 樂透保密"
+    ]
+   }
+  },
+  {
+   "start": 5302,
+   "ko": "대기실에서 고마웠던 일로 은호가 돈가스 나눠 준 일을 꼽자 세 개 중 한 개 반을 줄 수 있다고 말한다",
+   "ja": {
+    "summary": "控室で嬉しかったことにウノがトンカツを分けてくれた話を挙げ、3個のうち1個半あげられると言う",
+    "keywords": [
+     "トンカツ",
+     "1個半",
+     "控室",
+     "分け合う"
+    ],
+    "queries": [
+     "ウノ トンカツ 1個半",
+     "ウノ ハミン 感謝"
+    ]
+   },
+   "en": {
+    "summary": "Eunho picks sharing tonkatsu as his thankful waiting-room moment, saying he can give Hamin one and a half out of three pieces",
+    "keywords": [
+     "tonkatsu",
+     "one and a half",
+     "waiting room",
+     "share"
+    ],
+    "queries": [
+     "Eunho tonkatsu share",
+     "Eunho Hamin thankful"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把分豬排說成休息室裡最感謝的事，表示三個裡面可以分河玟一個半",
+    "keywords": [
+     "豬排",
+     "一個半",
+     "休息室",
+     "分享"
+    ],
+    "queries": [
+     "銀虎 豬排 一個半",
+     "銀虎 河玟 感謝"
+    ]
+   }
+  },
+  {
+   "start": 5460,
+   "ko": "하민이 은호가 동생 같을 때를 해맑게 웃을 때로 꼽고 은호는 힘들 때 치대면 형 같다고 말한다",
+   "ja": {
+    "summary": "ハミンがウノを弟のように感じる時を「無邪気に笑う時」とし、ウノは辛い時に甘えてくると兄っぽく見えると言う",
+    "keywords": [
+     "弟",
+     "兄",
+     "甘える",
+     "メンタル"
+    ],
+    "queries": [
+     "ウノ ハミン 兄っぽい時",
+     "ハミン ウノ 無邪気な笑顔"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says Eunho feels like a younger brother when he laughs brightly, while Eunho says Hamin feels older when clinging during tough times",
+    "keywords": [
+     "younger brother",
+     "hyung",
+     "clingy",
+     "mentality"
+    ],
+    "queries": [
+     "Eunho Hamin like hyung",
+     "Hamin Eunho bright smile"
+    ]
+   },
+   "tw": {
+    "summary": "河玟覺得銀虎像弟弟的時候是天真大笑時，銀虎則說河玟在辛苦時來撒嬌撒賴反而像哥哥",
+    "keywords": [
+     "弟弟",
+     "哥哥",
+     "撒嬌",
+     "心態"
+    ],
+    "queries": [
+     "銀虎 河玟 像哥哥",
+     "河玟 銀虎 天真笑"
+    ]
+   }
+  },
+  {
+   "start": 5925,
+   "ko": "하민이 추천한 박효신의 동경을 들은 뒤 은호가 예준의 립밤을 찾았다는 위버스 속보를 읽는다",
+   "ja": {
+    "summary": "ハミンおすすめのパク・ヒョシンの「憧憬」を聴いた後、ウノがイェジュンのリップクリーム発見のWeverse速報を読む",
+    "keywords": [
+     "パク・ヒョシン",
+     "憧憬",
+     "イェジュンリップ",
+     "ポケット"
+    ],
+    "queries": [
+     "イェジュン リップ ポケット",
+     "ハミン ウノ 憧憬 おすすめ"
+    ]
+   },
+   "en": {
+    "summary": "After listening to Park Hyo-shin’s “Yearning” recommended by Hamin, Eunho reads Yejun’s Weverse update about finding his lip balm",
+    "keywords": [
+     "Park Hyo-shin",
+     "Yearning",
+     "Yejun lip balm",
+     "pocket"
+    ],
+    "queries": [
+     "Yejun lip balm pocket",
+     "Hamin Eunho recommend"
+    ]
+   },
+   "tw": {
+    "summary": "聽完河玟推薦的朴孝信《憧憬》後，銀虎念出藝俊在Weverse說找到護唇膏的快訊",
+    "keywords": [
+     "朴孝信",
+     "憧憬",
+     "藝俊護唇膏",
+     "口袋"
+    ],
+    "queries": [
+     "藝俊 護唇膏 口袋",
+     "河玟 銀虎 憧憬推薦"
+    ]
+   }
+  },
+  {
+   "start": 6055,
+   "ko": "Dash 랩 파트를 서로 바꿔 부른 두 사람이 원래 하민 파트가 정해진 비하인드를 들려준다",
+   "ja": {
+    "summary": "「Dash」のラップパートを交換して歌った2人が、本来ハミンのパートが決まった裏話を明かす",
+    "keywords": [
+     "Dash",
+     "ラップパート交換",
+     "裏話",
+     "中低音"
+    ],
+    "queries": [
+     "ウノ ハミン Dash ラップ交換",
+     "ハミン Dash ラップ 裏話"
+    ]
+   },
+   "en": {
+    "summary": "The two swap rap parts in “Dash” and share the behind-the-scenes story of how Hamin’s original part was decided",
+    "keywords": [
+     "Dash",
+     "rap part swap",
+     "behind the scenes",
+     "deep voice"
+    ],
+    "queries": [
+     "Eunho Hamin Dash rap swap",
+     "Hamin Dash rap story"
+    ]
+   },
+   "tw": {
+    "summary": "兩人交換唱《Dash》的饒舌部分，並分享當初決定河玟part的幕後故事",
+    "keywords": [
+     "Dash",
+     "饒舌交換",
+     "幕後",
+     "中低音"
+    ],
+    "queries": [
+     "銀虎 河玟 Dash 饒舌交換",
+     "河玟 Dash 饒舌幕後"
+    ]
+   }
+  },
+  {
+   "start": 6252,
+   "ko": "입술이 안 닿게 코카콜라 말하기에 속은 은호가 과거 노아의 EYES 발음 장난에 속았던 일을 떠올린다",
+   "ja": {
+    "summary": "唇を付けずに「コカ・コーラ」と言うゲームに騙されたウノが、以前ノアの「EYES」発音ドッキリに引っかかったことを思い出す",
+    "keywords": [
+     "コカ・コーラ",
+     "EYES",
+     "発音ドッキリ"
+    ],
+    "queries": [
+     "ウノ コカ・コーラ 騙される",
+     "ウノ ノア EYES"
+    ]
+   },
+   "en": {
+    "summary": "After falling for the “say Coca-Cola without touching your lips” trick, Eunho remembers getting pranked by Noah’s EYES spelling joke",
+    "keywords": [
+     "Coca-Cola",
+     "EYES",
+     "pronunciation prank"
+    ],
+    "queries": [
+     "Eunho Coca-Cola prank",
+     "Eunho Noah EYES"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被「不碰嘴唇唸可口可樂」的梗騙到後，想起以前也曾被諾亞的EYES發音梗整過",
+    "keywords": [
+     "可口可樂",
+     "EYES",
+     "發音梗"
+    ],
+    "queries": [
+     "銀虎 可口可樂 被騙",
+     "銀虎 諾亞 EYES"
+    ]
+   }
+  },
+  {
+   "start": 6398,
+   "ko": "하민이 영화 말할 수 없는 비밀을 보고 친구에게 피아노를 외워 배운 일화와 은호의 체르니 30번 추억을 나눈다",
+   "ja": {
+    "summary": "ハミンが映画『言えない秘密』を見て友達からピアノを暗記して習った話と、ウノのツェルニー30番の思い出を話す",
+    "keywords": [
+     "ピアノ",
+     "言えない秘密",
+     "ツェルニー30番",
+     "白鳥の湖"
+    ],
+    "queries": [
+     "ハミン 言えない秘密 ピアノ",
+     "ウノ ツェルニー30番"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares how he memorized piano from a friend after watching “Secret,” and Eunho recalls learning Czerny 30",
+    "keywords": [
+     "piano",
+     "Secret",
+     "Czerny 30",
+     "Swan Lake"
+    ],
+    "queries": [
+     "Hamin Secret piano",
+     "Eunho Czerny 30"
+    ]
+   },
+   "tw": {
+    "summary": "河玟分享看了電影《不能說的秘密》後跟朋友硬背學鋼琴的事，銀虎也聊到小時候練徹爾尼30首",
+    "keywords": [
+     "鋼琴",
+     "不能說的秘密",
+     "徹爾尼30首",
+     "天鵝湖"
+    ],
+    "queries": [
+     "河玟 不能說的秘密 鋼琴",
+     "銀虎 徹爾尼30首"
+    ]
+   }
+  },
+  {
+   "start": 6620,
+   "ko": "카쿠렌보와 소다팝 챌린지 연습 때 밤비의 디테일을 보고 셀프로 동작을 고쳤다는 은호의 노력을 칭찬한다",
+   "ja": {
+    "summary": "「かくれんぼ」と「Soda Pop」チャレンジの練習中、バンビの細かさを見て自分で動きを直したウノの努力を褒める",
+    "keywords": [
+     "かくれんぼ",
+     "Soda Popチャレンジ",
+     "ディテール"
+    ],
+    "queries": [
+     "ウノ かくれんぼ 振り付け",
+     "ウノ バンビ 手刀"
+    ]
+   },
+   "en": {
+    "summary": "They praise Eunho’s effort in adjusting his own moves after observing Bamby’s details during Hide and Seek and Soda Pop practice",
+    "keywords": [
+     "Hide and Seek",
+     "Soda Pop challenge",
+     "detail"
+    ],
+    "queries": [
+     "Eunho Hide and Seek dance",
+     "Eunho Bamby hand blade"
+    ]
+   },
+   "tw": {
+    "summary": "兩人稱讚銀虎在練習《Hide and Seek》和Soda Pop挑戰時，會觀察斑比的細節並自己修正動作",
+    "keywords": [
+     "捉迷藏",
+     "Soda Pop挑戰",
+     "細節"
+    ],
+    "queries": [
+     "銀虎 捉迷藏 編舞",
+     "銀虎 斑比 手刀"
+    ]
+   }
+  },
+  {
+   "start": 6740,
+   "ko": "하민이 은호의 힘 들어간 춤선과 밤비의 통통 튀고 파워풀한 춤선을 직접 따라 하며 특징을 설명한다",
+   "ja": {
+    "summary": "ハミンがウノの力が入ったダンスラインと、バンビの弾むようなパワフルなダンスラインを直接真似して説明する",
+    "keywords": [
+     "ダンスライン",
+     "ウノダンス",
+     "バンビダンス",
+     "男らしい"
+    ],
+    "queries": [
+     "ハミン ウノ ダンス真似",
+     "ハミン バンビ ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin demonstrates and explains Eunho’s stiff, powerful dance line and Bamby’s bouncy, punchy dance line",
+    "keywords": [
+     "dance line",
+     "Eunho dance",
+     "Bamby dance",
+     "manly"
+    ],
+    "queries": [
+     "Hamin Eunho dance impression",
+     "Hamin Bamby dance"
+    ]
+   },
+   "tw": {
+    "summary": "河玟親自模仿並講解銀虎較用力的舞蹈線條，以及斑比充滿彈力與爆發力的舞風",
+    "keywords": [
+     "舞蹈線條",
+     "銀虎舞風",
+     "斑比舞風",
+     "男子氣概"
+    ],
+    "queries": [
+     "河玟 模仿銀虎跳舞",
+     "河玟 斑比舞風"
+    ]
+   }
+  },
+  {
+   "start": 6875,
+   "ko": "하민이 노아의 거만하고 예쁜 각과 예준의 뚝딱거리는 시그니처 춤선까지 따라 하며 디테일을 분석한다",
+   "ja": {
+    "summary": "ハミンがノアの自信に満ちた綺麗な角度と、イェジュンのぎこちない定番ダンスラインまで真似して分析する",
+    "keywords": [
+     "ノアダンス",
+     "イェジュンダンス",
+     "定番",
+     "ディテール"
+    ],
+    "queries": [
+     "ハミン ノア ダンス",
+     "ハミン イェジュン ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin continues analyzing and mimicking Noah’s sleek, confident angles and Yejun’s signature stiff dance line",
+    "keywords": [
+     "Noah dance",
+     "Yejun dance",
+     "signature",
+     "detail"
+    ],
+    "queries": [
+     "Hamin Noah dance",
+     "Hamin Yejun dance"
+    ]
+   },
+   "tw": {
+    "summary": "河玟接著模仿諾亞自信又漂亮的舞蹈角度，還有藝俊有點卡卡的招牌舞蹈線條",
+    "keywords": [
+     "諾亞舞風",
+     "藝俊舞風",
+     "招牌",
+     "細節"
+    ],
+    "queries": [
+     "河玟 諾亞舞風",
+     "河玟 藝俊舞風"
+    ]
+   }
+  },
+  {
+   "start": 7109,
+   "ko": "은호가 센치했던 날 알고리즘으로 만난 이고도의 마우스를 추천한다",
+   "ja": {
+    "summary": "ウノが感傷的だった日にアルゴリズムで出会ったイゴドの「Mouse」をおすすめする",
+    "keywords": [
+     "おすすめ曲",
+     "イゴド",
+     "感性",
+     "センチメンタル"
+    ],
+    "queries": [
+     "ウノ イゴド Mouse",
+     "ウノ センチメンタルな日"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recommends Egodo’s “Mouse,” a song he stumbled upon through the algorithm on a sentimental day",
+    "keywords": [
+     "recommendation",
+     "Egodo",
+     "vibe",
+     "sentimental"
+    ],
+    "queries": [
+     "Eunho Egodo Mouse",
+     "Eunho sentimental day"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎推薦在自己感到多愁善感那天，透過演算法遇見的Egodo歌曲《Mouse》",
+    "keywords": [
+     "推薦曲",
+     "Egodo",
+     "感性",
+     "多愁善感"
+    ],
+    "queries": [
+     "銀虎 Egodo Mouse",
+     "銀虎 感性推薦"
+    ]
+   }
+  },
+  {
+   "start": 7377,
+   "ko": "프롬 플레이브에서 5살 베이비 시절의 서로에게 편지를 전하고 어린 시절 승부욕이 강했던 일화를 나눈다",
+   "ja": {
+    "summary": "「From PLAVE」で5歳の頃の互いに手紙を送り、幼い頃の負けず嫌いだったエピソードを話す",
+    "keywords": [
+     "From PLAVE",
+     "5歳",
+     "負けず嫌い",
+     "綺麗な世界"
+    ],
+    "queries": [
+     "ハミン ベイビーウノ 手紙",
+     "ウノ 負けず嫌い"
+    ]
+   },
+   "en": {
+    "summary": "In From PLAVE, they write letters to their five-year-old selves and share stories about being competitive as kids",
+    "keywords": [
+     "From PLAVE",
+     "5 years old",
+     "competitive",
+     "pretty world"
+    ],
+    "queries": [
+     "Hamin baby Eunho letter",
+     "Eunho competitive"
+    ]
+   },
+   "tw": {
+    "summary": "在From PLAVE單元寫信給五歲時的彼此，並分享小時候勝負欲很強的故事",
+    "keywords": [
+     "From PLAVE",
+     "5歲",
+     "勝負欲",
+     "美麗世界"
+    ],
+    "queries": [
+     "河玟 寶寶銀虎 信",
+     "銀虎 勝負欲"
     ]
    }
   }

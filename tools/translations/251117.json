@@ -3,6 +3,1633 @@
  "date": "2025-11-17",
  "episodes": [
   {
+   "start": 278,
+   "ko": "초동 109만 커리어 하이와 더블 밀리언셀러를 달성하자 멤버들이 플리에게 감사하며 큰절을 한다",
+   "ja": {
+    "summary": "初動109万枚のキャリアハイとダブルミリオンセラー達成を受け、メンバーがPLLIに感謝して土下座のお辞儀をする",
+    "keywords": [
+     "初動",
+     "109万",
+     "キャリアハイ",
+     "お辞儀"
+    ],
+    "queries": [
+     "PLAVE 初動 109万 お辞儀",
+     "PLAVE ダブルミリオン"
+    ]
+   },
+   "en": {
+    "summary": "Celebrating 1.09M first-week sales and double million-seller status, the members perform a deep bow thanking PLLI",
+    "keywords": [
+     "first week sales",
+     "1.09M",
+     "career high",
+     "deep bow"
+    ],
+    "queries": [
+     "PLAVE 1.09M bow",
+     "PLAVE double million"
+    ]
+   },
+   "tw": {
+    "summary": "慶祝初動109萬張新高與雙百萬銷量紀錄，成員向PLLI行大禮表達感謝",
+    "keywords": [
+     "初動",
+     "109萬",
+     "新紀錄",
+     "行大禮"
+    ],
+    "queries": [
+     "PLAVE 初動 109萬 大禮",
+     "PLAVE 雙百萬"
+    ]
+   }
+  },
+  {
+   "start": 405,
+   "ko": "노아가 2025년 최고의 도파민으로 초동 기록을 꼽으며 역대 보이그룹 싱글 초동 2위라고 말한다",
+   "ja": {
+    "summary": "ノアが2025年最高のドーパミンに初動記録を挙げ、歴代ボーイズグループシングル初動2位だと語る",
+    "keywords": [
+     "ドーパミン",
+     "歴代",
+     "シングル初動",
+     "2位"
+    ],
+    "queries": [
+     "ノア 初動 2位",
+     "ノア 私はSOLO 勝った"
+    ]
+   },
+   "en": {
+    "summary": "Noah names the record their top 2025 dopamine hit, noting it ranks #2 all-time for boy group single sales",
+    "keywords": [
+     "dopamine",
+     "all-time",
+     "single sales",
+     "#2"
+    ],
+    "queries": [
+     "Noah #2 single sales",
+     "Noah dopamine hit"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說初動紀錄是2025年最強多巴胺，並提到拿下歷代男團單曲初動第二名",
+    "keywords": [
+     "多巴胺",
+     "歷代",
+     "單曲初動",
+     "第二名"
+    ],
+    "queries": [
+     "諾亞 初動 第二",
+     "諾亞 多巴胺"
+    ]
+   }
+  },
+  {
+   "start": 486,
+   "ko": "하민이 데뷔 음방부터 쭉 보며 뭉클했지만 플리들이 울지 말라 해서 웃겨줬다고 한다",
+   "ja": {
+    "summary": "ハミンがデビュー音楽番組から見返して胸が熱くなったが、PLLIに泣くなと言われて笑わせたと話す",
+    "keywords": [
+     "デビュー",
+     "ストーリー",
+     "涙",
+     "PLLI"
+    ],
+    "queries": [
+     "ハミン デビュー 音楽番組",
+     "ハミン 泣き虫"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says rewatching from their debut music show moved him, yet he made PLLI laugh instead of crying",
+    "keywords": [
+     "debut",
+     "story",
+     "tears",
+     "PLLI"
+    ],
+    "queries": [
+     "Hamin debut music show",
+     "Hamin crybaby"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說從出道打歌一路重看超感動，但PLLI叫他別哭他就改成逗笑大家",
+    "keywords": [
+     "出道",
+     "故事",
+     "眼淚",
+     "PLLI"
+    ],
+    "queries": [
+     "河玟 出道 舞台",
+     "河玟 愛哭"
+    ]
+   }
+  },
+  {
+   "start": 541,
+   "ko": "밤비가 눈물을 찔끔 흘렸다고 하자 노아가 울보 형제라고 놀리고 멤버들이 과거 콘서트 눈물로 반격한다",
+   "ja": {
+    "summary": "涙がちょっと出たと言うバンビをノアが泣き虫兄弟とからかい、メンバーが過去のコンサートの涙で反撃する",
+    "keywords": [
+     "泣き虫兄弟",
+     "涙",
+     "自己防衛",
+     "コンサート"
+    ],
+    "queries": [
+     "バンビ ノア 泣き虫兄弟",
+     "バンビ 涙"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby admits tearing up slightly, Noah calls them crybaby brothers before getting called out for concert tears",
+    "keywords": [
+     "crybaby brothers",
+     "tears",
+     "defense",
+     "concert"
+    ],
+    "queries": [
+     "Bamby Noah crybaby",
+     "Bamby tears"
+    ]
+   },
+   "tw": {
+    "summary": "斑比承認稍微泛淚被諾亞笑是愛哭兄弟，結果成員反過來挖出諾亞演唱會大哭的事",
+    "keywords": [
+     "愛哭兄弟",
+     "眼淚",
+     "自我防衛",
+     "演唱會"
+    ],
+    "queries": [
+     "斑比 諾亞 愛哭兄弟",
+     "斑比 泛淚"
+    ]
+   }
+  },
+  {
+   "start": 641,
+   "ko": "밤비가 환호하는 플리들의 생방송을 보고 울컥해 앞으로 더 열심히 하겠다는 다짐을 전한다",
+   "ja": {
+    "summary": "歓声を上げるPLLIの生配信を見て胸が熱くなり、これからもっと頑張ると決意したバンビが語る",
+    "keywords": [
+     "決意",
+     "生配信",
+     "PLLI",
+     "感動"
+    ],
+    "queries": [
+     "バンビ 決意",
+     "バンビ 宿命"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares tearing up seeing PLLI cheer live at the announcement and vows to work even harder",
+    "keywords": [
+     "vow",
+     "live broadcast",
+     "PLLI",
+     "touched"
+    ],
+    "queries": [
+     "Bamby vow",
+     "Bamby destiny"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說看到直播中歡呼的PLLI很感動，下定決心未來要更努力報答大家",
+    "keywords": [
+     "決心",
+     "直播",
+     "PLLI",
+     "感動"
+    ],
+    "queries": [
+     "斑比 決心",
+     "斑比 宿命"
+    ]
+   }
+  },
+  {
+   "start": 706,
+   "ko": "노아가 플리에게 영원을 선물하겠다고 선언하고 멤버들에게는 2만 원짜리 양말을 줬다고 한다",
+   "ja": {
+    "summary": "ノアがPLLIに永遠を贈ると宣言し、メンバーには2万ウォンの靴下を贈ったと話す",
+    "keywords": [
+     "永遠",
+     "宣言",
+     "Weverse",
+     "靴下"
+    ],
+    "queries": [
+     "ノア 永遠 宣言",
+     "ノア 靴下 2万ウォン"
+    ]
+   },
+   "en": {
+    "summary": "Noah declares he will gift eternity to PLLI, joking that members got 20,000-won socks instead",
+    "keywords": [
+     "eternity",
+     "declaration",
+     "Weverse",
+     "socks"
+    ],
+    "queries": [
+     "Noah eternity vow",
+     "Noah 20000 won socks"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞宣告要送給PLLI永恆，至於成員們則送了兩萬韓元的襪子",
+    "keywords": [
+     "永恆",
+     "宣言",
+     "Weverse",
+     "襪子"
+    ],
+    "queries": [
+     "諾亞 永恆 宣言",
+     "諾亞 襪子 兩萬"
+    ]
+   }
+  },
+  {
+   "start": 774,
+   "ko": "은호가 보이지 않는 곳에서도 최선을 다하겠다고 하자 멤버들이 당연한 말이라고 놀린다",
+   "ja": {
+    "summary": "見えない所でも最善を尽くすと言うウノに、メンバーが当たり前すぎるとからかう",
+    "keywords": [
+     "Weverse",
+     "最善",
+     "決意",
+     "当たり前"
+    ],
+    "queries": [
+     "ウノ 当たり前のこと",
+     "ウノ 怒られる"
+    ]
+   },
+   "en": {
+    "summary": "Eunho promises to do his best even when unseen, and members tease him for stating the obvious",
+    "keywords": [
+     "Weverse",
+     "best",
+     "vow",
+     "obvious"
+    ],
+    "queries": [
+     "Eunho obvious promise",
+     "Eunho teased"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說在看不見的地方也會全力以赴，被成員吐槽這不是理所當然的事嗎",
+    "keywords": [
+     "Weverse",
+     "全力以赴",
+     "決心",
+     "理所當然"
+    ],
+    "queries": [
+     "銀虎 理所當然",
+     "銀虎 被念"
+    ]
+   }
+  },
+  {
+   "start": 841,
+   "ko": "하민이 더 이상 못해지지 않겠다고 약속하자 멤버들이 발전은 당연한 거라며 몰아간다",
+   "ja": {
+    "summary": "これ以上下手にならないと約束するハミンに、成長は当たり前だとメンバーが追い込む",
+    "keywords": [
+     "成長キャラ",
+     "約束",
+     "当たり前",
+     "イジり"
+    ],
+    "queries": [
+     "ハミン 成長キャラ",
+     "ハミン 下手にならない"
+    ]
+   },
+   "en": {
+    "summary": "Hamin vows not to get any worse, and members pile on saying improving is just the bare minimum",
+    "keywords": [
+     "growth type",
+     "promise",
+     "obvious",
+     "teasing"
+    ],
+    "queries": [
+     "Hamin growth type",
+     "Hamin promise"
+    ]
+   },
+   "tw": {
+    "summary": "河玟承諾不會比現在更退步，成員又聯手吐槽進步本來就是應該的",
+    "keywords": [
+     "成長型",
+     "承諾",
+     "理所當然",
+     "圍攻"
+    ],
+    "queries": [
+     "河玟 成長型",
+     "河玟 承諾"
+    ]
+   }
+  },
+  {
+   "start": 905,
+   "ko": "예준이 플리에게 행복과 웃음을 주겠다며 풀샷을 요청해 플리 웃어라를 외치고 얼굴이 빨개진다",
+   "ja": {
+    "summary": "PLLIに幸せと笑いを贈ると言ってフルショットを頼み、「PLLI笑え！」と叫んで顔を真っ赤にするイェジュン",
+    "keywords": [
+     "フルショット",
+     "タスケテ",
+     "赤面",
+     "バラエティ"
+    ],
+    "queries": [
+     "イェジュン PLLI笑え",
+     "イェジュン 顔真っ赤"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks for a full shot, shouts “PLLI, smile!” to bring laughter, and turns bright red from embarrassment",
+    "keywords": [
+     "full shot",
+     "tasukete",
+     "blushing",
+     "variety"
+    ],
+    "queries": [
+     "Yejun PLLI smile",
+     "Yejun blushing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說要給PLLI幸福和笑容，要求拉全景大喊「PLLI笑吧！」結果害羞到整張臉爆紅",
+    "keywords": [
+     "全景",
+     "救命",
+     "臉紅",
+     "綜藝"
+    ],
+    "queries": [
+     "藝俊 PLLI笑吧",
+     "藝俊 臉爆紅"
+    ]
+   }
+  },
+  {
+   "start": 1028,
+   "ko": "예준이 자신의 모든 것을 주겠다고 하자 멤버들이 휠리스와 가방 목끈까지 달라고 놀린다",
+   "ja": {
+    "summary": "自分の全てをあげると言うイェジュンに、メンバーがヒーリーズやバッグの紐まで要求してからかう",
+    "keywords": [
+     "ヒーリーズ",
+     "バッグ",
+     "ネクタイ",
+     "プレゼント"
+    ],
+    "queries": [
+     "イェジュン 全部あげます",
+     "イェジュン ヒーリーズ"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun promises to give PLLI his everything, members joke asking for his Heelys and neck strap too",
+    "keywords": [
+     "Heelys",
+     "bag",
+     "necktie",
+     "gift"
+    ],
+    "queries": [
+     "Yejun give everything",
+     "Yejun Heelys"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說願意把一切都給PLLI，成員起鬨連暴走鞋和包包背帶都要討",
+    "keywords": [
+     "暴走鞋",
+     "包包",
+     "領帶",
+     "禮物"
+    ],
+    "queries": [
+     "藝俊 給全部",
+     "藝俊 暴走鞋"
+    ]
+   }
+  },
+  {
+   "start": 1130,
+   "ko": "멤버들이 아직 풀캠이 올라오지 않은 BBUU! 안무를 방송에서 처음으로 풀버전으로 선보인다",
+   "ja": {
+    "summary": "まだ全体カメラが出ていないBBUU!の振り付けを、放送で初めてフルバージョン披露する",
+    "keywords": [
+     "BBUU",
+     "フルカム",
+     "振り付け",
+     "ステージ"
+    ],
+    "queries": [
+     "PLAVE BBUU 振り付け フル",
+     "PLAVE BBUU ステージ"
+    ]
+   },
+   "en": {
+    "summary": "Members perform the full “BBUU!” choreography live on broadcast for the first time before a full cam release",
+    "keywords": [
+     "BBUU",
+     "full cam",
+     "choreography",
+     "stage"
+    ],
+    "queries": [
+     "PLAVE BBUU full dance",
+     "PLAVE BBUU stage"
+    ]
+   },
+   "tw": {
+    "summary": "在官方直拍還沒出來前，成員在直播首度完整跳出《BBUU!》全曲編舞",
+    "keywords": [
+     "BBUU",
+     "全景直拍",
+     "編舞",
+     "舞台"
+    ],
+    "queries": [
+     "PLAVE BBUU 完整編舞",
+     "PLAVE BBUU 舞台"
+    ]
+   }
+  },
+  {
+   "start": 1351,
+   "ko": "노아가 힐리스를 마법이라고 소개하며 조깅 마법 개인기를 보여주고 멤버들이 따라 한다",
+   "ja": {
+    "summary": "ノアがヒーリーズを魔法と紹介してジョギング魔法の一発芸を披露し、メンバーが真似する",
+    "keywords": [
+     "ヒーリーズ",
+     "魔法",
+     "ジョギング魔法",
+     "一発芸"
+    ],
+    "queries": [
+     "ノア ヒーリーズ 魔法",
+     "ノア ジョギング魔法"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls Heelys “magic,” demos his jogging-magic trick, and challenges the members to try it",
+    "keywords": [
+     "Heelys",
+     "magic",
+     "jogging trick",
+     "talent"
+    ],
+    "queries": [
+     "Noah Heelys magic",
+     "Noah jogging trick"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說暴走鞋是魔法並示範慢跑魔法特技，成員們紛紛跟著模仿",
+    "keywords": [
+     "暴走鞋",
+     "魔法",
+     "慢跑魔法",
+     "特技"
+    ],
+    "queries": [
+     "諾亞 暴走鞋 魔法",
+     "諾亞 慢跑魔法"
+    ]
+   }
+  },
+  {
+   "start": 1488,
+   "ko": "밤비가 힐리스로 두 바퀴를 돌자 하민이 공중에서 세 바퀴까지 돈다고 너스레를 떤다",
+   "ja": {
+    "summary": "バンビがヒーリーズで2回転すると、ハミンが空中で3回転までできると冗談を言う",
+    "keywords": [
+     "ヒーリーズ",
+     "2回転",
+     "スピン",
+     "技"
+    ],
+    "queries": [
+     "バンビ ヒーリーズ 2回転",
+     "ハミン 3回転"
+    ]
+   },
+   "en": {
+    "summary": "After Bamby pulls off a double spin on Heelys, Hamin jokes he can spin three times in midair",
+    "keywords": [
+     "Heelys",
+     "double spin",
+     "spin",
+     "trick"
+    ],
+    "queries": [
+     "Bamby double spin",
+     "Hamin triple spin"
+    ]
+   },
+   "tw": {
+    "summary": "斑比穿著暴走鞋原地轉兩圈，河玟吹牛說自己能在空中轉三圈",
+    "keywords": [
+     "暴走鞋",
+     "兩圈",
+     "旋轉",
+     "特技"
+    ],
+    "queries": [
+     "斑比 暴走鞋 兩圈",
+     "河玟 三圈"
+    ]
+   }
+  },
+  {
+   "start": 1591,
+   "ko": "밤비가 BBUU! 안무가 왜요 왜요 왜?에서 노아가 꽃 들고 고백하던 장면의 연장선이라고 설명한다",
+   "ja": {
+    "summary": "BBUU!の振り付けは「Why?」でノアが花を持って告白した場面の続きだとバンビが説明する",
+    "keywords": [
+     "振り付け裏話",
+     "Why?",
+     "花",
+     "続編"
+    ],
+    "queries": [
+     "バンビ BBUU 振り付け説明",
+     "バンビ 花 告白"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains the “BBUU!” choreo continues the story where Noah confessed with a flower in “Why?”",
+    "keywords": [
+     "choreo story",
+     "Why?",
+     "flower",
+     "sequel"
+    ],
+    "queries": [
+     "Bamby BBUU story",
+     "Bamby flower confession"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說明《BBUU!》編舞是延續《Why?》裡諾亞拿花告白的後續故事",
+    "keywords": [
+     "編舞幕後",
+     "Why?",
+     "花",
+     "續集"
+    ],
+    "queries": [
+     "斑比 BBUU 編舞",
+     "斑比 拿花告白"
+    ]
+   }
+  },
+  {
+   "start": 1670,
+   "ko": "밤비가 영화 속 슬로우 모션처럼 노아만 움직이고 나머지는 엑스트라 역할을 했다고 설명한다",
+   "ja": {
+    "summary": "映画のスローモーションのようにノアだけ動き、他はエキストラ役をしたとバンビが解説する",
+    "keywords": [
+     "スローモーション",
+     "エキストラ",
+     "主人公",
+     "振り付け"
+    ],
+    "queries": [
+     "バンビ ノア スローモーション",
+     "BBUU イントロ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says the intro copies a movie slow-motion scene with Noah as the lead and members as extras",
+    "keywords": [
+     "slow motion",
+     "extra",
+     "lead",
+     "choreography"
+    ],
+    "queries": [
+     "Bamby Noah slow motion",
+     "BBUU intro"
+    ]
+   },
+   "tw": {
+    "summary": "斑比解釋開場像電影慢動作一樣只有諾亞在動，其他人都當背景臨演",
+    "keywords": [
+     "慢動作",
+     "臨演",
+     "主角",
+     "編舞"
+    ],
+    "queries": [
+     "斑比 諾亞 慢動作",
+     "BBUU 開場"
+    ]
+   }
+  },
+  {
+   "start": 1765,
+   "ko": "BBUU! 손가락 2 안무 설명 중 노아가 지금까지 한 손가락으로만 했다고 고백한다",
+   "ja": {
+    "summary": "BBUU!の指「2」の振り付け説明中、ノアが今まで片手だけでやっていたと明かす",
+    "keywords": [
+     "指",
+     "振り付けミス",
+     "1たす1",
+     "BBUU"
+    ],
+    "queries": [
+     "ノア 2本指 振り付け",
+     "ノア 片手 指"
+    ]
+   },
+   "en": {
+    "summary": "During the number-two finger tutorial, Noah confesses he has only been using one finger this whole time",
+    "keywords": [
+     "fingers",
+     "choreo error",
+     "1 plus 1",
+     "BBUU"
+    ],
+    "queries": [
+     "Noah two finger dance",
+     "Noah one finger"
+    ]
+   },
+   "tw": {
+    "summary": "教學《BBUU!》比2的動作時，諾亞自爆自己到現在一直都只用單手比",
+    "keywords": [
+     "手指",
+     "舞步失誤",
+     "1加1",
+     "BBUU"
+    ],
+    "queries": [
+     "諾亞 兩根手指",
+     "諾亞 單手"
+    ]
+   }
+  },
+  {
+   "start": 1858,
+   "ko": "하민이 정리 안 된 머릿속 안무는 은호의 머릿속에 있는 많은 자아를 표현한 것이라고 설명한다",
+   "ja": {
+    "summary": "「整理できない頭の中」の振り付けはウノの頭の中のたくさんの自我を表現したとハミンが語る",
+    "keywords": [
+     "モグラ叩き",
+     "自我",
+     "頭の中",
+     "振り付け"
+    ],
+    "queries": [
+     "ハミン ウノ 頭の中",
+     "BBUU モグラ叩き"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says the “messy mind” choreography portrays the many separate egos rattling inside Eunho’s head",
+    "keywords": [
+     "whack-a-mole",
+     "ego",
+     "inside head",
+     "choreography"
+    ],
+    "queries": [
+     "Hamin Eunho mind",
+     "BBUU whack-a-mole"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說「整理不好的腦袋」編舞是表現銀虎腦海裡各自亂跑的多重自我",
+    "keywords": [
+     "打地鼠",
+     "自我",
+     "腦袋",
+     "編舞"
+    ],
+    "queries": [
+     "河玟 銀虎 腦袋",
+     "BBUU 打地鼠"
+    ]
+   }
+  },
+  {
+   "start": 1972,
+   "ko": "하민이 찌릿찌릿 백만볼트 파트는 키순으로 세워 뒤 멤버를 가리자는 노아의 아이디어였다고 한다",
+   "ja": {
+    "summary": "「ビリビリ100万ボルト」は身長順に並べて後ろを隠そうというノアの案だったとハミンが話す",
+    "keywords": [
+     "100万ボルト",
+     "身長順",
+     "アイデア"
+    ],
+    "queries": [
+     "ハミン 100万ボルト 振り付け",
+     "ノア 身長順"
+    ]
+   },
+   "en": {
+    "summary": "Hamin notes lining up by height to hide the back members in “million volts” was Noah’s idea",
+    "keywords": [
+     "million volts",
+     "height order",
+     "idea"
+    ],
+    "queries": [
+     "Hamin million volts",
+     "Noah height order"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說「百萬伏特」段落是諾亞提議按身高排成一排遮住後面成員",
+    "keywords": [
+     "百萬伏特",
+     "身高順序",
+     "點子"
+    ],
+    "queries": [
+     "河玟 百萬伏特",
+     "諾亞 身高順序"
+    ]
+   }
+  },
+  {
+   "start": 2046,
+   "ko": "하민이 브릿지에서 뒤로 힐리스를 타려다 방향이 틀어지고 키 때문에 부딪혀 까치발을 들었다고 한다",
+   "ja": {
+    "summary": "ブリッジでヒーリーズを後ろ滑りしようとして逸れ、身長のせいでぶつかりつま先立ちしたとハミンが語る",
+    "keywords": [
+     "ブリッジ",
+     "ヒーリーズ",
+     "つま先立ち",
+     "裏話"
+    ],
+    "queries": [
+     "ハミン つま先立ち",
+     "ハミン ブリッジ 裏話"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains reversing on Heelys veered off course in the bridge, and his height caused a bump",
+    "keywords": [
+     "bridge",
+     "Heelys",
+     "tiptoe",
+     "behind"
+    ],
+    "queries": [
+     "Hamin tiptoe bridge",
+     "Hamin Heelys story"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說在橋段想倒著溜暴走鞋卻歪掉，還因為身高太高撞到只好墊腳尖",
+    "keywords": [
+     "橋段",
+     "暴走鞋",
+     "墊腳尖",
+     "幕後"
+    ],
+    "queries": [
+     "河玟 墊腳尖",
+     "河玟 橋段 幕後"
+    ]
+   }
+  },
+  {
+   "start": 2111,
+   "ko": "노아가 오늘 밤 널 데리러 갈게 파트에서 두 명의 보디가드와 함께 가다가 쫓아내는 상황을 연기한다",
+   "ja": {
+    "summary": "「今夜迎えに行くよ」で2人のボディーガードを連れて行き追い払う寸劇をノアが演じる",
+    "keywords": [
+     "ボディーガード",
+     "コント",
+     "10分後に会いましょう"
+    ],
+    "queries": [
+     "ノア ボディーガード",
+     "ノア 10分後に会いましょう"
+    ]
+   },
+   "en": {
+    "summary": "Noah acts out walking with two bodyguards before coldly dismissing them on “coming to get you tonight”",
+    "keywords": [
+     "bodyguard",
+     "skit",
+     "10 minutes"
+    ],
+    "queries": [
+     "Noah bodyguard skit",
+     "Noah 10 minutes"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在「今晚去接你」段落演繹帶著兩名保鑣出場、隨後冷酷趕走的情境劇",
+    "keywords": [
+     "保鑣",
+     "情境劇",
+     "10分鐘後見"
+    ],
+    "queries": [
+     "諾亞 保鑣",
+     "諾亞 10分鐘後見"
+    ]
+   }
+  },
+  {
+   "start": 2173,
+   "ko": "은호가 밤비가 자꾸 딱 붙으라고 해서 힘들었다고 하자 밤비가 병정 같은 느낌을 원했다고 한다",
+   "ja": {
+    "summary": "バンビにぴったりくっつけと言われて大変だったとウノが言うと、兵隊っぽくしたかったと答える",
+    "keywords": [
+     "フォーメーション",
+     "兵隊",
+     "密着",
+     "振り付け"
+    ],
+    "queries": [
+     "ウノ バンビ フォーメーション",
+     "バンビ 兵隊ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho complains Bamby kept telling them to stand shoulder-to-shoulder, and Bamby explains he wanted a toy-soldier look",
+    "keywords": [
+     "formation",
+     "soldier",
+     "stand close",
+     "choreography"
+    ],
+    "queries": [
+     "Eunho Bamby formation",
+     "Bamby soldier dance"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎抱怨斑比一直要大家貼很近，斑比解釋是想呈現像玩具兵一樣整齊的感覺",
+    "keywords": [
+     "走位",
+     "士兵",
+     "貼緊",
+     "編舞"
+    ],
+    "queries": [
+     "銀虎 斑比 走位",
+     "斑比 士兵舞"
+    ]
+   }
+  },
+  {
+   "start": 2238,
+   "ko": "밤비가 사랑의 골인 안무를 설명하고 하민이 영어를 많이 쓰자 노아가 영어 공부하냐고 놀린다",
+   "ja": {
+    "summary": "バンビが「愛のゴールイン」を説明し、英語を多用するハミンをノアが勉強中かとからかう",
+    "keywords": [
+     "愛のゴールイン",
+     "英語学習",
+     "ゴール",
+     "振り付け"
+    ],
+    "queries": [
+     "バンビ 愛のゴールイン",
+     "ハミン 英語学習"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains the “love goal” move, and Noah teases Hamin for suddenly tossing out English words",
+    "keywords": [
+     "love goal",
+     "English study",
+     "goal",
+     "choreography"
+    ],
+    "queries": [
+     "Bamby love goal",
+     "Hamin English study"
+    ]
+   },
+   "tw": {
+    "summary": "斑比介紹「愛情進球」動作，諾亞則吐槽一直落英文的河玟是不是在學英文",
+    "keywords": [
+     "愛情進球",
+     "學英文",
+     "目標",
+     "編舞"
+    ],
+    "queries": [
+     "斑比 愛情進球",
+     "河玟 學英文"
+    ]
+   }
+  },
+  {
+   "start": 2303,
+   "ko": "노아가 핀 조명을 받는 주인공 파트의 영어 가사를 부르다가 기장님처럼 성대모사를 따라 한다",
+   "ja": {
+    "summary": "スポットライトを浴びる主人公パートの英語歌詞を歌いながら、機長のようなモノマネをするノア",
+    "keywords": [
+     "英語",
+     "機長",
+     "モノマネ",
+     "主人公"
+    ],
+    "queries": [
+     "ノア 機長",
+     "ノア レディースアンドジェントルマン"
+    ]
+   },
+   "en": {
+    "summary": "Noah sings his spotlighted English solo line before slipping into an airplane captain announcement impression",
+    "keywords": [
+     "English",
+     "captain",
+     "impression",
+     "lead"
+    ],
+    "queries": [
+     "Noah airplane captain",
+     "Noah ladies gentlemen"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞唱著聚光燈下的主角英文歌詞，被河玟說像機長廣播便當場模仿起來",
+    "keywords": [
+     "英文",
+     "機長",
+     "模仿聲音",
+     "主角"
+    ],
+    "queries": [
+     "諾亞 機長",
+     "諾亞 機長廣播"
+    ]
+   }
+  },
+  {
+   "start": 2412,
+   "ko": "노아가 BBUU! 놀라는 표정이 화장실에서 놀라는 모습 같다며 멤버들과 티격태격한다",
+   "ja": {
+    "summary": "BBUU!で驚く表情がトイレで驚く姿みたいだとノアが言い、メンバーと言い合う",
+    "keywords": [
+     "驚く表情",
+     "トイレ",
+     "BBUU",
+     "掛け合い"
+    ],
+    "queries": [
+     "ノア トイレ 表情",
+     "ハミン 言い合い"
+    ]
+   },
+   "en": {
+    "summary": "Noah compares the surprised “BBUU!” face to being startled in a restroom, sparking playful bickering",
+    "keywords": [
+     "surprised face",
+     "restroom",
+     "BBUU",
+     "banter"
+    ],
+    "queries": [
+     "Noah restroom face",
+     "Hamin banter"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞笑說《BBUU!》驚訝表情像在廁所嚇到一樣，引發成員一陣鬥嘴",
+    "keywords": [
+     "驚訝表情",
+     "廁所",
+     "BBUU",
+     "拌嘴"
+    ],
+    "queries": [
+     "諾亞 廁所 表情",
+     "河玟 拌嘴"
+    ]
+   }
+  },
+  {
+   "start": 2489,
+   "ko": "은호가 BBUU! 때 부는 시늉 안무는 메롱 나팔 아이디어라며 부부젤라로 합의한다",
+   "ja": {
+    "summary": "BBUU!で吹く仕草は吹き戻し笛のアイデアだとウノが言い、ブブゼラで合意する",
+    "keywords": [
+     "ラッパ",
+     "ブブゼラ",
+     "アイデア",
+     "振り付け"
+    ],
+    "queries": [
+     "ウノ ブブゼラ",
+     "ウノ ラッパ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says the blowing gesture came from party blowers, and members settle on calling it a vuvuzela",
+    "keywords": [
+     "horn",
+     "vuvuzela",
+     "idea",
+     "choreography"
+    ],
+    "queries": [
+     "Eunho vuvuzela",
+     "Eunho party blower"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說吹氣動作的點子來自吹捲笛，成員最後折衷統一叫它嗚嗚祖拉",
+    "keywords": [
+     "喇叭",
+     "嗚嗚祖拉",
+     "點子",
+     "編舞"
+    ],
+    "queries": [
+     "銀虎 嗚嗚祖拉",
+     "銀虎 吹捲笛"
+    ]
+   }
+  },
+  {
+   "start": 2626,
+   "ko": "하민이 123456 안무의 유래가 초등학교 때 구구단을 외우던 기억이라고 말해 멤버들이 놀란다",
+   "ja": {
+    "summary": "123456の振り付けの由来が小学校で九九を覚えた記憶だとハミンが言い、メンバーが驚く",
+    "keywords": [
+     "九九",
+     "小学校",
+     "童心",
+     "振り付け"
+    ],
+    "queries": [
+     "ハミン 九九 振り付け",
+     "ハミン アグモン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin surprises members by sharing the 1-2-3-4-5-6 move came from chanting times tables in elementary school",
+    "keywords": [
+     "times table",
+     "elementary school",
+     "childhood",
+     "choreo"
+    ],
+    "queries": [
+     "Hamin times table dance",
+     "Hamin Agumon"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說123456編舞靈感來自國小背九九乘法表的記憶，讓成員超驚訝",
+    "keywords": [
+     "九九乘法表",
+     "國小",
+     "童心",
+     "編舞"
+    ],
+    "queries": [
+     "河玟 九九乘法表 編舞",
+     "河玟 亞古獸"
+    ]
+   }
+  },
+  {
+   "start": 2713,
+   "ko": "하민과 밤비가 은호가 깨어나고 노아가 꽃을 보는 원래 버전의 열린 결말 엔딩을 보여준다",
+   "ja": {
+    "summary": "ウノが目覚めノアが花を見る元々のオープンエンディング版をハミンとバンビが披露する",
+    "keywords": [
+     "エンディング",
+     "オープンエンディング",
+     "夢",
+     "花"
+    ],
+    "queries": [
+     "PLAVE BBUU オリジナルエンディング",
+     "バンビ 夢 エンディング"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and Bamby demo the original open ending where Eunho wakes up and Noah discovers a flower",
+    "keywords": [
+     "ending",
+     "open ending",
+     "dream",
+     "flower"
+    ],
+    "queries": [
+     "PLAVE BBUU original ending",
+     "Bamby dream ending"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和斑比示範銀虎醒來、諾亞看到花的原版開放式結局編舞",
+    "keywords": [
+     "結尾",
+     "開放式結局",
+     "夢",
+     "花"
+    ],
+    "queries": [
+     "PLAVE BBUU 原版結尾",
+     "斑比 夢 結尾"
+    ]
+   }
+  },
+  {
+   "start": 2832,
+   "ko": "하민이 노아가 먹은 라면을 꿈깨라면이라고 말실수하고 노아는 하민이 입맛을 다셨다고 폭로한다",
+   "ja": {
+    "summary": "ノアが食べたラーメンをハミンが「夢醒めラーメン」と言い間違え、ノアは舌なめずりしていたと暴露する",
+    "keywords": [
+     "目覚めラーメン",
+     "言い間違い",
+     "ラーメン",
+     "舌なめずり"
+    ],
+    "queries": [
+     "ハミン 夢醒めラーメン",
+     "ノア ラーメン 舌なめずり"
+    ]
+   },
+   "en": {
+    "summary": "Hamin misnames the ramen Noah ate as “dream-wake ramen,” and Noah exposes Hamin licked his lips watching",
+    "keywords": [
+     "wake-up ramen",
+     "slip of tongue",
+     "ramen",
+     "lips"
+    ],
+    "queries": [
+     "Hamin dream ramen",
+     "Noah ramen lips"
+    ]
+   },
+   "tw": {
+    "summary": "河玟把諾亞吃的泡麵口誤講成「醒夢拉麵」，諾亞反爆河玟在旁邊偷吞口水",
+    "keywords": [
+     "醒腦泡麵",
+     "口誤",
+     "泡麵",
+     "吞口水"
+    ],
+    "queries": [
+     "河玟 醒夢拉麵",
+     "諾亞 泡麵 吞口水"
+    ]
+   }
+  },
+  {
+   "start": 2882,
+   "ko": "은호가 원래 생각한 힙합 느낌의 123456 안무를 보여주자 노아가 노래와 안 어울린다고 놀린다",
+   "ja": {
+    "summary": "ウノが考えていたヒップホップ風の123456振り付けを見せると、曲に合わないとノアにからかわれる",
+    "keywords": [
+     "ヒップホップ",
+     "ジェスチャー",
+     "振り付け裏話",
+     "イジり"
+    ],
+    "queries": [
+     "ウノ ヒップホップ 振り付け",
+     "ノア 2キル0デス"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho demos his original hip-hop take on 1-2-3-4-5-6, Noah teases it clashes with the cute song",
+    "keywords": [
+     "hip-hop",
+     "gesture",
+     "choreo behind",
+     "teasing"
+    ],
+    "queries": [
+     "Eunho hip-hop move",
+     "Noah 2 kills 0 deaths"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎示範原本構想的嘻哈風123456動作，被諾亞吐槽跟可愛歌風超不搭",
+    "keywords": [
+     "嘻哈",
+     "手勢",
+     "編舞幕後",
+     "吐槽"
+    ],
+    "queries": [
+     "銀虎 嘻哈 編舞",
+     "諾亞 2殺0死"
+    ]
+   }
+  },
+  {
+   "start": 3031,
+   "ko": "노아가 드림로 433은 꿈로가 이상해서 드림에 로를 붙인 것이라고 설명한다",
+   "ja": {
+    "summary": "「ドリーム路433」は「夢路」が変だったのでドリームに「路」を付けたとノアが説明する",
+    "keywords": [
+     "ドリーム路433",
+     "夢路",
+     "作詞裏話",
+     "創作"
+    ],
+    "queries": [
+     "ノア ドリーム路433",
+     "ノア 夢路"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains “Dream-ro 433” came from adding the street suffix to Dream since “Kkum-ro” sounded awkward",
+    "keywords": [
+     "Dream-ro 433",
+     "Kkum-ro",
+     "lyric story",
+     "creative"
+    ],
+    "queries": [
+     "Noah Dream-ro 433",
+     "Noah Kkum-ro"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋歌裡的「Dream路433」是因為「夢路」唸起來很怪，才在Dream後面加上路",
+    "keywords": [
+     "Dream路433",
+     "夢路",
+     "作詞幕後",
+     "創作"
+    ],
+    "queries": [
+     "諾亞 Dream路433",
+     "諾亞 夢路"
+    ]
+   }
+  },
+  {
+   "start": 3158,
+   "ko": "예준이 시계 없이 감으로 10분을 맞히는 10분 뒤에 만나요 게임을 시작한다",
+   "ja": {
+    "summary": "イェジュンが時計なしで感覚だけで10分を当てる「10分後に会いましょう」ゲームを始める",
+    "keywords": [
+     "10分後に会いましょう",
+     "ゲーム",
+     "勘",
+     "時計"
+    ],
+    "queries": [
+     "PLAVE 10分後に会いましょう ゲーム",
+     "イェジュン 10分ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun kicks off the “See You in 10 Minutes” game where members guess ten minutes with no clocks",
+    "keywords": [
+     "see you in 10",
+     "game",
+     "intuition",
+     "clock"
+    ],
+    "queries": [
+     "PLAVE 10 minute game",
+     "Yejun guess time"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊開啟「10分鐘後見」遊戲，在沒有時鐘的情況下純靠感覺猜10分鐘",
+    "keywords": [
+     "10分鐘後見",
+     "遊戲",
+     "感覺",
+     "時鐘"
+    ],
+    "queries": [
+     "PLAVE 10分鐘後見 遊戲",
+     "藝俊 10分鐘"
+    ]
+   }
+  },
+  {
+   "start": 3241,
+   "ko": "노아가 사준 양말에 대해 은호가 똑같다고 한 제보를 언급하고 건조기에 줄어든 사이즈 이야기도 나눈다",
+   "ja": {
+    "summary": "ノアが買った靴下をウノが「普通と同じ」と言った報告に触れ、乾燥機で縮んだサイズの話もする",
+    "keywords": [
+     "靴下",
+     "Bubble",
+     "報告",
+     "乾燥機"
+    ],
+    "queries": [
+     "ノア ウノ 靴下",
+     "ノア 靴下 サイズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah mentions reports that Eunho said his gifted socks felt “normal,” then talks about dryer shrinkage",
+    "keywords": [
+     "socks",
+     "Bubble",
+     "report",
+     "dryer"
+    ],
+    "queries": [
+     "Noah Eunho socks",
+     "Noah sock size"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提起收到舉報說銀虎覺得他送的襪子很普通，接著聊到烘衣機縮水問題",
+    "keywords": [
+     "襪子",
+     "Bubble",
+     "舉報",
+     "烘衣機"
+    ],
+    "queries": [
+     "諾亞 銀虎 襪子",
+     "諾亞 襪子 尺寸"
+    ]
+   }
+  },
+  {
+   "start": 3378,
+   "ko": "노아가 양말은 건조기를 돌리면 줄어들지만 발에 털이 안 묻어나서 좋다고 하고 예준은 검정색이 있었으면 많이 샀을 거라고 한다",
+   "ja": {
+    "summary": "乾燥機で縮むけど足に毛玉が付かなくて良いとノアが言い、イェジュンは黒があったら大量買いしたと言う",
+    "keywords": [
+     "靴下",
+     "乾燥機",
+     "毛玉",
+     "黒"
+    ],
+    "queries": [
+     "ノア 靴下 乾燥機",
+     "イェジュン 黒 靴下"
+    ]
+   },
+   "en": {
+    "summary": "Noah praises the socks for leaving no lint despite shrinking, and Yejun wishes they came in black",
+    "keywords": [
+     "socks",
+     "dryer",
+     "lint",
+     "black"
+    ],
+    "queries": [
+     "Noah dryer socks",
+     "Yejun black socks"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞稱讚襪子雖然烘了會縮水但不掉毛屑，藝俊說若有黑色會買超多",
+    "keywords": [
+     "襪子",
+     "烘衣機",
+     "毛屑",
+     "黑色"
+    ],
+    "queries": [
+     "諾亞 襪子 烘衣機",
+     "藝俊 黑色襪子"
+    ]
+   }
+  },
+  {
+   "start": 3475,
+   "ko": "노아가 버블에서 둘리 할아버지와 티라노사우루스가 돼서 플리를 잡아먹겠다고 한 말을 해명한다",
+   "ja": {
+    "summary": "Bubbleで「ドゥリのおじいちゃん」やティラノサウルスになってPLLIを食べると言った発言をノアが釈明する",
+    "keywords": [
+     "ドゥリのおじいちゃん",
+     "ティラノサウルス",
+     "Bubble",
+     "真実の愛"
+    ],
+    "queries": [
+     "ノア ドゥリのおじいちゃん",
+     "ノア ティラノサウルス"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains joking on Bubble about turning into Dooly’s grandpa or a T-Rex and eating PLLI",
+    "keywords": [
+     "Dooly grandpa",
+     "T-Rex",
+     "Bubble",
+     "true love"
+    ],
+    "queries": [
+     "Noah Dooly grandpa",
+     "Noah T-Rex Bubble"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋自己在Bubble說即使變成小恐龍的爺爺或暴龍吃掉PLLI也會被愛",
+    "keywords": [
+     "暴龍",
+     "Bubble",
+     "真愛"
+    ],
+    "queries": [
+     "諾亞 小恐龍 爺爺",
+     "諾亞 暴龍"
+    ]
+   }
+  },
+  {
+   "start": 3637,
+   "ko": "10분을 속으로 세고 있다고 의심하며 노아가 3분짜리 노래 세 곡이 지나야 한다고 계산한다",
+   "ja": {
+    "summary": "10分を心の中で数えていると疑いながら、ノアが3分曲3曲分経つ必要があると計算する",
+    "keywords": [
+     "10分ゲーム",
+     "数える",
+     "歌",
+     "計算"
+    ],
+    "queries": [
+     "ノア 3分曲 3曲",
+     "ハミン まだ8分"
+    ]
+   },
+   "en": {
+    "summary": "Suspecting members are counting silently, Noah calculates that three 3-minute songs must pass",
+    "keywords": [
+     "10 minute game",
+     "counting",
+     "songs",
+     "math"
+    ],
+    "queries": [
+     "Noah three songs",
+     "Hamin 8 minutes"
+    ]
+   },
+   "tw": {
+    "summary": "懷疑有人在心裡默數10分鐘，諾亞開始換算要經過三首3分鐘的歌",
+    "keywords": [
+     "10分鐘遊戲",
+     "默數",
+     "歌曲",
+     "計算"
+    ],
+    "queries": [
+     "諾亞 三首歌",
+     "河玟 還有8分鐘"
+    ]
+   }
+  },
+  {
+   "start": 3754,
+   "ko": "겨울철 피부 건조함 이야기에 노아가 알로에 겔을 바른다고 하자 알리오올리오로 잘못 들으며 웃는다",
+   "ja": {
+    "summary": "冬の乾燥肌トークでノアがアロエジェルを塗ると言うと、「アーリオ・オーリオ」と聞き間違えて笑う",
+    "keywords": [
+     "アロエ",
+     "ボディローション",
+     "アーリオオーリオ",
+     "聞き間違い"
+    ],
+    "queries": [
+     "ノア アロエ",
+     "イェジュン アーリオオーリオ"
+    ]
+   },
+   "en": {
+    "summary": "Talking dry winter skin, Noah says he uses aloe gel, which gets misheard as “aglio e olio” pasta",
+    "keywords": [
+     "aloe",
+     "body lotion",
+     "aglio e olio",
+     "misheard"
+    ],
+    "queries": [
+     "Noah aloe gel",
+     "Yejun aglio e olio"
+    ]
+   },
+   "tw": {
+    "summary": "聊到冬天皮膚乾燥，諾亞說會擦蘆薈膠，結果被聽成蒜香橄欖油義大利麵笑翻",
+    "keywords": [
+     "蘆薈",
+     "身體乳",
+     "義大利麵",
+     "聽錯"
+    ],
+    "queries": [
+     "諾亞 蘆薈",
+     "藝俊 義大利麵"
+    ]
+   }
+  },
+  {
+   "start": 3840,
+   "ko": "10분 맞히기 게임에서 노아가 1초 차이로 1등을 차지하고 30초 동안 애교 원샷을 선보인다",
+   "ja": {
+    "summary": "10分当てゲームでノアが1秒差で1位になり、30秒間の愛嬌ワンショットを披露する",
+    "keywords": [
+     "10分ゲーム",
+     "1位",
+     "愛嬌",
+     "ワンショット"
+    ],
+    "queries": [
+     "ノア 10分ゲーム 1位",
+     "ノア 30秒 愛嬌"
+    ]
+   },
+   "en": {
+    "summary": "Noah wins the 10-minute guessing game by one second and performs a 30-second solo aegyo shot",
+    "keywords": [
+     "10 minute game",
+     "1st place",
+     "aegyo",
+     "solo shot"
+    ],
+    "queries": [
+     "Noah 10 minute win",
+     "Noah 30s aegyo"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在猜10分鐘遊戲中以1秒之差奪冠，獲得30秒特寫撒嬌福利時間",
+    "keywords": [
+     "10分鐘遊戲",
+     "第一名",
+     "撒嬌",
+     "特寫"
+    ],
+    "queries": [
+     "諾亞 10分鐘 第一",
+     "諾亞 30秒 撒嬌"
+    ]
+   }
+  },
+  {
+   "start": 4034,
+   "ko": "멤버들이 플레이브와 트래블GO의 2차 콜라보 카드를 소개하며 CVC 번호를 묻는 장난을 친다",
+   "ja": {
+    "summary": "メンバーがPLAVE×TravelGOコラボ第2弾カードを紹介し、CVC番号を聞くいたずらをする",
+    "keywords": [
+     "TravelGO",
+     "コラボカード",
+     "CVC",
+     "PPL"
+    ],
+    "queries": [
+     "PLAVE TravelGO 2弾",
+     "ウノ CVC番号"
+    ]
+   },
+   "en": {
+    "summary": "Members introduce the 2nd PLAVE x TravelGO collab card and joke around asking for the CVC number",
+    "keywords": [
+     "TravelGO",
+     "collab card",
+     "CVC",
+     "PPL"
+    ],
+    "queries": [
+     "PLAVE TravelGO card",
+     "Eunho CVC joke"
+    ]
+   },
+   "tw": {
+    "summary": "成員介紹PLAVE與TravelGO第二次聯名卡，並開玩笑互相要背面CVC驗證碼",
+    "keywords": [
+     "TravelGO",
+     "聯名卡",
+     "CVC",
+     "業配"
+    ],
+    "queries": [
+     "PLAVE TravelGO 第二波",
+     "銀虎 CVC"
+    ]
+   }
+  },
+  {
    "start": 4228,
    "ko": "회식비 내기 뿌쇼뿌쇼 게임에서 하민이 은호의 식사량을 걱정하자 은호가 위장이 줄어 600g만 먹는다고 한다",
    "ja": {
@@ -50,6 +1677,854 @@
     "queries": [
      "銀虎 炸牛排 600g",
      "銀虎 食量"
+    ]
+   }
+  },
+  {
+   "start": 4352,
+   "ko": "발소리만 듣고 춤을 맞히는 사플 게임 규칙을 설명하고 가위바위보를 한 뒤 몰래 비치는 곳이 있다고 들킨다",
+   "ja": {
+    "summary": "足音だけでダンスを当てる「音当てゲーム」のルールを説明し、じゃんけん後に影が見えることに気づく",
+    "keywords": [
+     "音当て",
+     "足音",
+     "じゃんけん",
+     "影"
+    ],
+    "queries": [
+     "イェジュン 足音ゲーム",
+     "ハミン 音当て"
+    ]
+   },
+   "en": {
+    "summary": "They explain the sound-play dance guessing game using footsteps before realizing shadows give moves away",
+    "keywords": [
+     "sound play",
+     "footsteps",
+     "rock paper scissors",
+     "shadow"
+    ],
+    "queries": [
+     "Yejun footstep game",
+     "Hamin sound play"
+    ]
+   },
+   "tw": {
+    "summary": "說明只聽腳步聲猜舞步的遊戲規則，猜拳後才發現影子會洩漏動作",
+    "keywords": [
+     "聽音辨位",
+     "腳步聲",
+     "猜拳",
+     "影子"
+    ],
+    "queries": [
+     "藝俊 腳步聲遊戲",
+     "河玟 聽音辨位"
+    ]
+   }
+  },
+  {
+   "start": 4556,
+   "ko": "1라운드 발소리 듣고 춤 맞히기에서 은호와 노아가 맞히고 밤비의 과한 발소리에 하민이 헷갈려한다",
+   "ja": {
+    "summary": "第1ラウンド足音当てでウノとノアが正解し、バンビの大げさな足音にハミンが混乱する",
+    "keywords": [
+     "足音ゲーム",
+     "音当て",
+     "ダンス当て",
+     "ダンラズ"
+    ],
+    "queries": [
+     "PLAVE 足音ゲーム",
+     "ウノ 足で歌う"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah nail guesses in round one, while Bamby’s exaggerated stomping confuses Hamin",
+    "keywords": [
+     "footstep game",
+     "sound play",
+     "dance guess",
+     "Danlaz"
+    ],
+    "queries": [
+     "PLAVE footstep game",
+     "Eunho stomping song"
+    ]
+   },
+   "tw": {
+    "summary": "第一回合聽腳步聲猜舞銀虎與諾亞答對，斑比太誇張的腳步聲反讓河玟搞混",
+    "keywords": [
+     "腳步聲遊戲",
+     "聽音辨位",
+     "猜舞",
+     "Danlaz"
+    ],
+    "queries": [
+     "PLAVE 腳步聲遊戲",
+     "銀虎 用腳唱歌"
+    ]
+   }
+  },
+  {
+   "start": 4803,
+   "ko": "발소리를 못 맞힌 책임이 밤비인지 하민인지 따지며 은호가 직접 시범을 보여도 아무 소리가 안 들린다",
+   "ja": {
+    "summary": "不正解の責任がバンビかハミンか揉める中、ウノが実演しても足音が全く聞こえない",
+    "keywords": [
+     "足音",
+     "不正解",
+     "実演",
+     "責任"
+    ],
+    "queries": [
+     "ウノ バンビのせいかハミンのせいか",
+     "PLAVE 足音聞こえない"
+    ]
+   },
+   "en": {
+    "summary": "Arguing whether Bamby or Hamin is to blame, Eunho demos the move himself yet makes zero audible sound",
+    "keywords": [
+     "footsteps",
+     "wrong answer",
+     "demo",
+     "blame"
+    ],
+    "queries": [
+     "Eunho blame debate",
+     "PLAVE silent footsteps"
+    ]
+   },
+   "tw": {
+    "summary": "爭論答錯是斑比還是河玟的問題，結果銀虎親自示範卻完全沒有腳步聲",
+    "keywords": [
+     "腳步聲",
+     "答錯",
+     "示範",
+     "責任"
+    ],
+    "queries": [
+     "銀虎 斑比 河玟 責任",
+     "PLAVE 沒聲音"
+    ]
+   }
+  },
+  {
+   "start": 4931,
+   "ko": "2라운드 안무 설명 듣고 맞히기에서 라스푸틴 자세와 가사 실수로 소란이 일어난다",
+   "ja": {
+    "summary": "第2ラウンド振り付け説明当てゲームで、ラスプーチン姿勢や歌詞ミスで大騒ぎになる",
+    "keywords": [
+     "振り付け説明ゲーム",
+     "ラスプーチン",
+     "歌詞ミス",
+     "作曲ズ"
+    ],
+    "queries": [
+     "PLAVE 振り付け説明ゲーム",
+     "バンビ ラスプーチン"
+    ]
+   },
+   "en": {
+    "summary": "Chaos breaks out in round two’s choreo description quiz over a Rasputin pose and lyric mistakes",
+    "keywords": [
+     "choreo quiz",
+     "Rasputin",
+     "lyric error",
+     "composer line"
+    ],
+    "queries": [
+     "PLAVE choreo quiz",
+     "Bamby Rasputin pose"
+    ]
+   },
+   "tw": {
+    "summary": "第二回合聽動作敘述猜舞步，因為拉斯普丁姿勢和歌詞口誤鬧成一團",
+    "keywords": [
+     "動作猜舞",
+     "拉斯普丁",
+     "歌詞口誤",
+     "作曲組"
+    ],
+    "queries": [
+     "PLAVE 動作猜舞",
+     "斑比 拉斯普丁"
+    ]
+   }
+  },
+  {
+   "start": 5386,
+   "ko": "안무 설명 게임에서 작곡즈와 댄라즈가 동시에 외쳤다며 서로 빨랐다고 우긴다",
+   "ja": {
+    "summary": "振り付け説明ゲームで作曲ズとダンラズが同時に叫んだとして、互いに自分の方が早かったと言い張る",
+    "keywords": [
+     "振り付け説明",
+     "作曲ズ",
+     "ダンラズ",
+     "言い張り"
+    ],
+    "queries": [
+     "PLAVE 作曲ズ 早かった",
+     "PLAVE ダンラズ 言い張り"
+    ]
+   },
+   "en": {
+    "summary": "The composer line and Danlaz both shout answers at once and argue fiercely over who was faster",
+    "keywords": [
+     "choreo description",
+     "composer line",
+     "Danlaz",
+     "arguing"
+    ],
+    "queries": [
+     "PLAVE composer faster",
+     "PLAVE Danlaz argue"
+    ]
+   },
+   "tw": {
+    "summary": "動作猜舞遊戲中作曲組與Danlaz同時喊答，雙方互不相讓堅持自己比較快",
+    "keywords": [
+     "動作猜舞",
+     "作曲組",
+     "Danlaz",
+     "爭辯"
+    ],
+    "queries": [
+     "PLAVE 作曲組 較快",
+     "PLAVE Danlaz 爭辯"
+    ]
+   }
+  },
+  {
+   "start": 5550,
+   "ko": "2라운드 마지막 문제에서 노아가 문제를 내고 밤비가 기다릴게 인트로를 맞혀 동점이 된다",
+   "ja": {
+    "summary": "第2ラウンド最終問題でノアが出題し、バンビが「Wait for you」のイントロを当てて同点になる",
+    "keywords": [
+     "Wait for you",
+     "同点",
+     "ダンラズ",
+     "作曲ズ"
+    ],
+    "queries": [
+     "ノア 出題",
+     "バンビ Wait for you イントロ"
+    ]
+   },
+   "en": {
+    "summary": "Noah gives the final clue of round two, and Bamby guesses the “Wait for you” intro to tie the score",
+    "keywords": [
+     "Wait for you",
+     "tie",
+     "Danlaz",
+     "composer line"
+    ],
+    "queries": [
+     "Noah final clue",
+     "Bamby Wait for you"
+    ]
+   },
+   "tw": {
+    "summary": "第二回合最後一題由諾亞出題，斑比猜中《等你》前奏讓雙方打成平手",
+    "keywords": [
+     "等你",
+     "平手",
+     "Danlaz",
+     "作曲組"
+    ],
+    "queries": [
+     "諾亞 出題",
+     "斑比 等你 前奏"
+    ]
+   }
+  },
+  {
+   "start": 5742,
+   "ko": "라이어 댄스 규칙을 설명하고 하민은 자기를 작곡즈라고 인사하며 두통과 엽떡 두 통으로 말장난을 한다",
+   "ja": {
+    "summary": "ライアーダンスのルールを説明し、ハミンは作曲ズと名乗りつつ「頭痛」と「ヨプトク2箱」でダジャレを言う",
+    "keywords": [
+     "ライアーダンス",
+     "ルール",
+     "作曲ズハミン",
+     "ヨプトク"
+    ],
+    "queries": [
+     "ハミン 作曲ズハミンです",
+     "PLAVE ヨプトク2箱"
+    ]
+   },
+   "en": {
+    "summary": "Explaining Liar Dance rules, Hamin greets as composer line and puns on “headache” and “two boxes of Yupdduk”",
+    "keywords": [
+     "liar dance",
+     "rules",
+     "composer Hamin",
+     "Yupdduk"
+    ],
+    "queries": [
+     "Hamin composer joke",
+     "PLAVE Yupdduk pun"
+    ]
+   },
+   "tw": {
+    "summary": "說明騙子舞蹈規則，河玟自稱作曲組並拿「頭痛」和「兩桶辣炒年糕」講諧音梗",
+    "keywords": [
+     "騙子舞蹈",
+     "規則",
+     "作曲組河玟",
+     "辣炒年糕"
+    ],
+    "queries": [
+     "河玟 作曲組河玟",
+     "PLAVE 辣炒年糕 兩桶"
+    ]
+   }
+  },
+  {
+   "start": 6140,
+   "ko": "라이어 댄스 첫 판에서 예준이 대놓고 티를 내고 하민이 밤비의 뺨치기 미션을 맞힌다",
+   "ja": {
+    "summary": "ライアーダンス初回でイェジュンが露骨に匂わせ、ハミンがバンビの頬叩きミッションを見抜く",
+    "keywords": [
+     "ライアーダンス",
+     "頬叩き",
+     "花ポーズ",
+     "ユ・ハミン"
+    ],
+    "queries": [
+     "PLAVE ライアーダンス",
+     "ハミン 頬叩き"
+    ]
+   },
+   "en": {
+    "summary": "In round one of Liar Dance, Yejun is overly obvious and Hamin spots Bamby’s cheek-slap mission",
+    "keywords": [
+     "liar dance",
+     "cheek slap",
+     "flower pose",
+     "Yoo Hamin"
+    ],
+    "queries": [
+     "PLAVE liar dance",
+     "Hamin cheek slap"
+    ]
+   },
+   "tw": {
+    "summary": "騙子舞蹈第一局藝俊明顯洩題，河玟一眼看穿斑比的拍臉頰任務",
+    "keywords": [
+     "騙子舞蹈",
+     "拍臉頰",
+     "捧臉花",
+     "柳河玟"
+    ],
+    "queries": [
+     "PLAVE 騙子舞蹈",
+     "河玟 拍臉頰"
+    ]
+   }
+  },
+  {
+   "start": 6320,
+   "ko": "노아가 너무 웃어서 얼굴에 주름이 갔다며 온화하게 웃어야 한다고 하고 멤버들은 크게 웃어 달라고 한다",
+   "ja": {
+    "summary": "笑いすぎて顔にしわができたから穏やかに笑うべきと言うノアに、メンバーは大きく笑ってと求める",
+    "keywords": [
+     "笑い",
+     "しわ",
+     "穏やかに"
+    ],
+    "queries": [
+     "ノア 穏やかに笑う",
+     "ノア 笑いしわ"
+    ]
+   },
+   "en": {
+    "summary": "Noah complains laughing so hard gives him wrinkles and tries laughing mildly, while members ask for loud laughs",
+    "keywords": [
+     "laughter",
+     "wrinkles",
+     "mild laugh"
+    ],
+    "queries": [
+     "Noah mild laugh",
+     "Noah laugh wrinkles"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說笑太大力臉都長皺紋要改溫和笑，成員則要他繼續大笑負責音頻",
+    "keywords": [
+     "笑容",
+     "皺紋",
+     "溫和笑"
+    ],
+    "queries": [
+     "諾亞 溫和笑",
+     "諾亞 笑出皺紋"
+    ]
+   }
+  },
+  {
+   "start": 6531,
+   "ko": "라이어를 두고 서로 지목이 갈리자 밤비가 문제를 잘못 냈다는 말과 잘 낸 거라는 말이 맞선다",
+   "ja": {
+    "summary": "ライアーの指名が割れると、バンビの出し方が下手だったという声と上手かったという声がぶつかる",
+    "keywords": [
+     "ライアーダンス",
+     "センスなし",
+     "指名"
+    ],
+    "queries": [
+     "バンビ 俺が上手かった",
+     "ハミン ライアー 疑い"
+    ]
+   },
+   "en": {
+    "summary": "When votes split four ways on the liar, members clash over whether Bamby’s prompt was bad or brilliant",
+    "keywords": [
+     "liar dance",
+     "bad prompt",
+     "voting"
+    ],
+    "queries": [
+     "Bamby good prompt",
+     "Hamin liar vote"
+    ]
+   },
+   "tw": {
+    "summary": "騙子投票分成1比1比1比1，大家爭論到底是斑比出題太爛還是太厲害",
+    "keywords": [
+     "騙子舞蹈",
+     "沒sense",
+     "投票"
+    ],
+    "queries": [
+     "斑比 出題厲害",
+     "河玟 懷疑騙子"
+    ]
+   }
+  },
+  {
+   "start": 6757,
+   "ko": "힐리스를 이번에 처음 타 봤다는 이야기에 은호는 엄마가 다친다고 안 사 줬다고 한다",
+   "ja": {
+    "summary": "今回初めてヒーリーズを履いたという話に、ウノは母が危ないから買ってくれなかったと明かす",
+    "keywords": [
+     "ヒーリーズ",
+     "初めて",
+     "母",
+     "BBUU"
+    ],
+    "queries": [
+     "ウノ 母 ヒーリーズ 買ってくれない",
+     "イェジュン ヒーリーズ 初めて"
+    ]
+   },
+   "en": {
+    "summary": "Talking about trying Heelys for the first time, Eunho recalls his mom refused to buy them fearing injuries",
+    "keywords": [
+     "Heelys",
+     "first time",
+     "mom",
+     "BBUU"
+    ],
+    "queries": [
+     "Eunho mom Heelys",
+     "Yejun first Heelys"
+    ]
+   },
+   "tw": {
+    "summary": "聊到這次首度穿暴走鞋，銀虎說小時候媽媽怕受傷一直不買給他",
+    "keywords": [
+     "暴走鞋",
+     "第一次",
+     "媽媽",
+     "BBUU"
+    ],
+    "queries": [
+     "銀虎 媽媽 暴走鞋",
+     "藝俊 暴走鞋 第一次"
+    ]
+   }
+  },
+  {
+   "start": 6906,
+   "ko": "왜요 왜요 왜? 라이어 댄스에서 노아가 일부러 자기를 뽑게 하는 심리전으로 작곡즈가 승리한다",
+   "ja": {
+    "summary": "「Why?」ライアーダンスで、ノアがわざと自分に投票させる心理戦で作曲ズが勝利する",
+    "keywords": [
+     "ライアーダンス",
+     "心理戦",
+     "詐欺師",
+     "作曲ズ"
+    ],
+    "queries": [
+     "ノア ライアー 心理戦",
+     "ノア 詐欺師"
+    ]
+   },
+   "en": {
+    "summary": "In “Why?” Liar Dance, Noah tricks everyone into voting for him with mind games to win for composer line",
+    "keywords": [
+     "liar dance",
+     "mind game",
+     "scammer",
+     "composer line"
+    ],
+    "queries": [
+     "Noah liar mind game",
+     "Noah scammer"
+    ]
+   },
+   "tw": {
+    "summary": "在《Why?》騙子舞蹈中，諾亞故意引導大家投他，靠心理戰替作曲組贏得勝利",
+    "keywords": [
+     "騙子舞蹈",
+     "心理戰",
+     "騙子",
+     "作曲組"
+    ],
+    "queries": [
+     "諾亞 騙子 心理戰",
+     "諾亞 詐欺師"
+    ]
+   }
+  },
+  {
+   "start": 7217,
+   "ko": "노아의 꼬인 심리전을 두고 하민은 형들이 나빴다고 하고 은호는 멋있었다며 진짜 라이어가 들어왔다고 한다",
+   "ja": {
+    "summary": "ノアの高度な心理戦に、ハミンはヒョンたちが悪いと言いウノは本物のライアーが来たとかっこよさを褒める",
+    "keywords": [
+     "ライアーダンス",
+     "心理戦",
+     "作戦"
+    ],
+    "queries": [
+     "ウノ ノア兄 かっこよかった",
+     "ノア 本物のライアー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teases the hyungs were mean while Eunho praises Noah’s twisted mind games as a true liar’s move",
+    "keywords": [
+     "liar dance",
+     "mind game",
+     "strategy"
+    ],
+    "queries": [
+     "Eunho Noah cool mind game",
+     "Noah real liar"
+    ]
+   },
+   "tw": {
+    "summary": "對於諾亞繞好幾圈的心理戰，河玟笑哥哥們很壞，銀虎則大讚超帥簡直真騙子",
+    "keywords": [
+     "騙子舞蹈",
+     "心理戰",
+     "戰術"
+    ],
+    "queries": [
+     "銀虎 諾亞 心理戰",
+     "諾亞 真騙子"
+    ]
+   }
+  },
+  {
+   "start": 7310,
+   "ko": "펌프 업 더 볼륨 라이어 댄스 막판 뒤집기에서 하민이 닭다리 미션을 눈치채고 승리한다",
+   "ja": {
+    "summary": "Pump Up The Volumeの逆転最終戦で、ハミンがチキンレッグのミッションに気づき勝利する",
+    "keywords": [
+     "ライアーダンス",
+     "チキンレッグ",
+     "逆転"
+    ],
+    "queries": [
+     "ハミン チキンレッグ ミッション",
+     "ハミン ライアー 勝利"
+    ]
+   },
+   "en": {
+    "summary": "In the final Pump Up The Volume tiebreaker, Hamin figures out the drumstick mission and takes the win",
+    "keywords": [
+     "liar dance",
+     "chicken leg",
+     "comeback"
+    ],
+    "queries": [
+     "Hamin drumstick mission",
+     "Hamin liar win"
+    ]
+   },
+   "tw": {
+    "summary": "在《Pump Up The Volume!》最終逆轉局中，河玟看穿雞腿任務奪得勝利",
+    "keywords": [
+     "騙子舞蹈",
+     "雞腿",
+     "逆轉"
+    ],
+    "queries": [
+     "河玟 雞腿 任務",
+     "河玟 騙子 勝利"
+    ]
+   }
+  },
+  {
+   "start": 7710,
+   "ko": "밤비와 하민이 형사가 되어 BBUU! 제목과 가사 뜻을 추궁하며 작곡즈를 신문한다",
+   "ja": {
+    "summary": "バンビとハミンが刑事になりきり、BBUU!のタイトルと歌詞の意味を追及して作曲ズを取り調べる",
+    "keywords": [
+     "刑事",
+     "取り調べ",
+     "歌詞解説",
+     "BBUU"
+    ],
+    "queries": [
+     "バンビ チェ刑事",
+     "BBUU 歌詞 取り調べ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin play detectives interrogating the composer line over the title and lyrics of “BBUU!”",
+    "keywords": [
+     "detective",
+     "interrogation",
+     "lyric breakdown",
+     "BBUU"
+    ],
+    "queries": [
+     "Bamby detective Chae",
+     "BBUU interrogation"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和河玟化身刑警，拷問作曲組《BBUU!》的歌名與歌詞含義",
+    "keywords": [
+     "刑警",
+     "審問",
+     "歌詞解析",
+     "BBUU"
+    ],
+    "queries": [
+     "斑比 蔡刑警",
+     "BBUU 審問"
+    ]
+   }
+  },
+  {
+   "start": 7948,
+   "ko": "찌릿찌릿 가사를 추궁받자 감전돼 본 경험을 털어놓으며 예준은 용궁의 돌침대에서 전기가 올랐다고 한다",
+   "ja": {
+    "summary": "ビリビリする歌詞を追及され感電体験を語り、イェジュンは龍宮の石ベッドで静電気を受けたと言う",
+    "keywords": [
+     "感電",
+     "ビリビリ",
+     "石ベッド",
+     "龍宮"
+    ],
+    "queries": [
+     "イェジュン 石ベッド 電気",
+     "ノア 感電 経験"
+    ]
+   },
+   "en": {
+    "summary": "Grilled on the “electric shock” lyric, Noah recalls toy shockers while Yejun recalls his stone bed sparking",
+    "keywords": [
+     "electric shock",
+     "tingle",
+     "stone bed",
+     "Dragon Palace"
+    ],
+    "queries": [
+     "Yejun stone bed shock",
+     "Noah shocked"
+    ]
+   },
+   "tw": {
+    "summary": "被追問觸電歌詞，諾亞說被測謊機電過，藝俊說在龍宮被石頭床靜電電到",
+    "keywords": [
+     "觸電",
+     "麻麻的",
+     "石頭床",
+     "龍宮"
+    ],
+    "queries": [
+     "藝俊 石頭床 電到",
+     "諾亞 觸電"
+    ]
+   }
+  },
+  {
+   "start": 8011,
+   "ko": "오늘 밤 가사의 알리바이를 캐묻자 예준은 묵비권을 행사하고 노아는 꿈속에서 데리러 간 거라고 한다",
+   "ja": {
+    "summary": "「今夜」の歌詞のアリバイを問われ、イェジュンは黙秘権を使いノアは夢の中で迎えに行ったと答える",
+    "keywords": [
+     "取り調べ",
+     "アリバイ",
+     "黙秘権",
+     "歌詞"
+    ],
+    "queries": [
+     "イェジュン 黙秘権",
+     "バンビ刑事 アリバイ"
+    ]
+   },
+   "en": {
+    "summary": "Asked for an alibi on the “tonight” lyric, Yejun pleads the fifth while Noah says it happens in dreams",
+    "keywords": [
+     "interrogation",
+     "alibi",
+     "silence",
+     "lyric"
+    ],
+    "queries": [
+     "Yejun silent right",
+     "Bamby detective alibi"
+    ]
+   },
+   "tw": {
+    "summary": "被逼問「今晚」的不在場證明，藝俊行使緘默權，諾亞則辯稱是去夢裡接人",
+    "keywords": [
+     "審問",
+     "不在場證明",
+     "緘默權",
+     "歌詞"
+    ],
+    "queries": [
+     "藝俊 緘默權",
+     "斑比刑警 不在場證明"
+    ]
+   }
+  },
+  {
+   "start": 8219,
+   "ko": "은호와 노아가 BBUU! 속 중국어와 일본어 가사를 직접 읽고 감탄한다",
+   "ja": {
+    "summary": "ウノとノアがBBUU!の中の中国語と日本語の歌詞を直接読み上げ、メンバーが感心する",
+    "keywords": [
+     "外国語",
+     "中国語",
+     "日本語",
+     "歌詞"
+    ],
+    "queries": [
+     "ウノ 中国語 歌詞",
+     "ノア 日本語 歌詞"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah read aloud the Chinese and Japanese lyrics in “BBUU!” to the members’ applause",
+    "keywords": [
+     "foreign language",
+     "Chinese",
+     "Japanese",
+     "lyrics"
+    ],
+    "queries": [
+     "Eunho Chinese lyrics",
+     "Noah Japanese lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎與諾亞親自唸出《BBUU!》裡的中文和日文歌詞，贏得成員掌聲",
+    "keywords": [
+     "外語",
+     "中文",
+     "日文",
+     "歌詞"
+    ],
+    "queries": [
+     "銀虎 中文 歌詞",
+     "諾亞 日文 歌詞"
+    ]
+   }
+  },
+  {
+   "start": 8498,
+   "ko": "고척 앵콜콘을 나흘 앞두고 은호가 심장을 꽉 잡아야 한다고 예고하고 추우니 따뜻하게 입고 오라고 한다",
+   "ja": {
+    "summary": "高尺アンコンを4日後に控え、ウノが心臓をしっかり掴めと予告し寒いから暖かく来てと呼びかける",
+    "keywords": [
+     "高尺ドーム",
+     "アンコン",
+     "心臓",
+     "寒さ"
+    ],
+    "queries": [
+     "ウノ 高尺 自信ある",
+     "イェジュン 高尺 暖かく"
+    ]
+   },
+   "en": {
+    "summary": "Four days from the Gocheok encore, Eunho warns fans to hold their hearts tight and dress warmly for the cold",
+    "keywords": [
+     "Gocheok Dome",
+     "encore concert",
+     "heart",
+     "cold"
+    ],
+    "queries": [
+     "Eunho Gocheok confident",
+     "Yejun dress warm"
+    ]
+   },
+   "tw": {
+    "summary": "距離高尺安可演唱會剩四天，銀虎預告要抓緊心臟並提醒大家天氣冷要穿暖",
+    "keywords": [
+     "高尺巨蛋",
+     "安可場",
+     "心臟",
+     "保暖"
+    ],
+    "queries": [
+     "銀虎 高尺 有信心",
+     "藝俊 穿暖"
+    ]
+   }
+  },
+  {
+   "start": 8580,
+   "ko": "고척 앵콜콘과 온콘 소식을 전하며 마지막으로 서로 표정을 따라 하는 BBUU! 무대로 방송을 마친다",
+   "ja": {
+    "summary": "高尺アンコンとオンライン公演を告知し、最後に互いの表情を真似し合うBBUU!ステージで締める",
+    "keywords": [
+     "高尺ドーム",
+     "アンコン",
+     "オンライン",
+     "表情真似"
+    ],
+    "queries": [
+     "PLAVE 高尺 アンコン",
+     "ウノ バンビ 表情真似"
+    ]
+   },
+   "en": {
+    "summary": "Sharing Gocheok encore and online concert news, they close with “BBUU!” while mimicking each other’s expressions",
+    "keywords": [
+     "Gocheok Dome",
+     "encore",
+     "online concert",
+     "faces"
+    ],
+    "queries": [
+     "PLAVE Gocheok encore",
+     "Eunho Bamby face"
+    ]
+   },
+   "tw": {
+    "summary": "預告高尺安可與線上演唱會消息，最後在互相模仿對方表情的《BBUU!》舞台結束直播",
+    "keywords": [
+     "高尺巨蛋",
+     "安可場",
+     "線上",
+     "模仿表情"
+    ],
+    "queries": [
+     "PLAVE 高尺 安可",
+     "銀虎 斑比 表情"
     ]
    }
   }

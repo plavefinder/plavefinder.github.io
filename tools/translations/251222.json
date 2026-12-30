@@ -3,6 +3,1109 @@
  "date": "2025-12-22",
  "episodes": [
   {
+   "start": 163,
+   "ko": "밤비가 은호의 목 상태가 안 좋아져서 오늘 혼자 방송을 하게 됐다고 말한다",
+   "ja": {
+    "summary": "ウノの喉の調子が悪いため、今日は1人で配信することになったとバンビが話す",
+    "keywords": [
+     "喉の調子",
+     "1人配信",
+     "個人配信"
+    ],
+    "queries": [
+     "バンビ 1人配信 理由",
+     "ウノ 喉の調子"
+    ]
+   },
+   "en": {
+    "summary": "Bamby announces he is hosting the live stream alone today because Eunho isn’t feeling well in his throat",
+    "keywords": [
+     "throat condition",
+     "solo live"
+    ],
+    "queries": [
+     "Bamby solo live reason",
+     "Eunho throat condition"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說因為銀虎的喉嚨狀態不好，今天改由他一個人進行直播",
+    "keywords": [
+     "喉嚨狀態",
+     "獨自直播"
+    ],
+    "queries": [
+     "斑比 獨自直播 原因",
+     "銀虎 喉嚨狀態"
+    ]
+   }
+  },
+  {
+   "start": 292,
+   "ko": "은호가 위버스를 하고 있다는 말에 밤비가 그럴 거면 같이 오라고 하며 쉬는 게 좋을 것 같아 걱정하지 말라고 했다고 한다",
+   "ja": {
+    "summary": "ウノがWeverseに来ているという話にそれなら一緒に来ればいいのにと話し、休むよう心配するなと伝えたと言う",
+    "keywords": [
+     "Weverse",
+     "電話",
+     "休息"
+    ],
+    "queries": [
+     "バンビ ウノ Weverse",
+     "バンビ ウノ 電話"
+    ]
+   },
+   "en": {
+    "summary": "Hearing Eunho is on Weverse, Bamby jokes he should just join him, and says he called Eunho telling him to rest and not worry",
+    "keywords": [
+     "Weverse",
+     "phone call",
+     "rest"
+    ],
+    "queries": [
+     "Bamby Eunho Weverse",
+     "Bamby Eunho phone call"
+    ]
+   },
+   "tw": {
+    "summary": "聽到銀虎在用Weverse，斑比說那幹嘛不一起來直播，並說自己有打電話叫他好好休息不用擔心",
+    "keywords": [
+     "Weverse",
+     "電話",
+     "休息"
+    ],
+    "queries": [
+     "斑比 銀虎 Weverse",
+     "斑比 銀虎 電話"
+    ]
+   }
+  },
+  {
+   "start": 334,
+   "ko": "밤비가 사탕을 3분의 1 정도 남기고 먹다가 버리기 아까워서 양해를 구한다",
+   "ja": {
+    "summary": "食べていた飴を3分の1ほど残していて捨てるのがもったいないため、バンビがファンに断りを入れる",
+    "keywords": [
+     "飴",
+     "お断り",
+     "もったいない"
+    ],
+    "queries": [
+     "バンビ 飴 モッパン",
+     "バンビ 飴 断り"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks PLLI for their understanding as he still has about a third of a piece of candy left and doesn’t want to waste it",
+    "keywords": [
+     "candy",
+     "excuse me",
+     "waste"
+    ],
+    "queries": [
+     "Bamby candy mukbang",
+     "Bamby candy excuse"
+    ]
+   },
+   "tw": {
+    "summary": "斑比因為嘴裡還含著剩下約三分之一的糖果，覺得丟掉很可惜便向粉絲尋求諒解",
+    "keywords": [
+     "糖果",
+     "諒解",
+     "可惜"
+    ],
+    "queries": [
+     "斑比 糖果 吃播",
+     "斑比 糖果 諒解"
+    ]
+   }
+  },
+  {
+   "start": 355,
+   "ko": "플레이브가 MMA에서 탑텐과 밀리언스 탑텐으로 2관왕을 차지했고 칼리고 Part.1 앨범이 1100만 스트리밍을 넘겼다고 소감을 말한다",
+   "ja": {
+    "summary": "PLAVEがMMAでTOP10とMillions TOP10の2冠を達成し、Caligo Part.1が1100万ストリーミングを超えたと感想を話す",
+    "keywords": [
+     "MMA",
+     "2冠",
+     "Millions TOP10",
+     "Caligo"
+    ],
+    "queries": [
+     "バンビ MMA 2冠 感想",
+     "PLAVE Millions TOP10"
+    ]
+   },
+   "en": {
+    "summary": "Bamby celebrates PLAVE winning two MMA awards—TOP 10 and Millions TOP 10—and Caligo Part.1 surpassing 11 million streams",
+    "keywords": [
+     "MMA",
+     "double crown",
+     "Millions TOP 10",
+     "Caligo"
+    ],
+    "queries": [
+     "Bamby MMA two awards",
+     "PLAVE Millions TOP 10"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享感言，慶祝PLAVE在MMA拿下TOP10與Millions TOP10雙冠王，且Caligo Part.1突破1100萬串流",
+    "keywords": [
+     "MMA",
+     "雙冠王",
+     "Millions TOP10",
+     "Caligo"
+    ],
+    "queries": [
+     "斑比 MMA 雙冠王 感言",
+     "PLAVE Millions TOP10"
+    ]
+   }
+  },
+  {
+   "start": 430,
+   "ko": "밤비가 Dash 무대 의상과 고척돔에서 플리들이 소리를 엄청 크게 질러줘서 놀랐던 일을 이야기한다",
+   "ja": {
+    "summary": "「Dash」のステージ衣装や、高尺スカイドームでPLLIがものすごく大きな歓声を上げてくれて驚いた話をバンビがする",
+    "keywords": [
+     "Dash",
+     "ステージ衣装",
+     "高尺",
+     "歓声"
+    ],
+    "queries": [
+     "バンビ 高尺 天井",
+     "バンビ Dash 衣装"
+    ]
+   },
+   "en": {
+    "summary": "Bamby talks about the “Dash” stage outfits and being amazed by how loudly PLLI cheered at Gocheok Sky Dome",
+    "keywords": [
+     "Dash",
+     "stage outfit",
+     "Gocheok",
+     "cheering"
+    ],
+    "queries": [
+     "Bamby Gocheok dome",
+     "Bamby Dash outfit"
+    ]
+   },
+   "tw": {
+    "summary": "斑比聊起《Dash》的舞台服裝，以及在高尺巨蛋被PLLI超大的歡呼聲嚇到的事",
+    "keywords": [
+     "Dash",
+     "舞台服裝",
+     "高尺",
+     "歡呼"
+    ],
+    "queries": [
+     "斑比 高尺 屋頂",
+     "斑比 Dash 服裝"
+    ]
+   }
+  },
+  {
+   "start": 547,
+   "ko": "밤비가 마이라는 말 대신 수트라고 정정하며 이 의상에 대한 플리들의 반응이 좋아서 뿌듯하다고 한다",
+   "ja": {
+    "summary": "「マイ(上着)」という言葉を「スーツ」と訂正し、この衣装へのPLLIの反応が良くて嬉しいと話す",
+    "keywords": [
+     "マイ",
+     "スーツ",
+     "言い間違い",
+     "衣装"
+    ],
+    "queries": [
+     "バンビ マイ スーツ",
+     "バンビ 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Bamby corrects himself from saying “mai” (old slang for jacket) to “suit” and feels proud that PLLI loved the outfits",
+    "keywords": [
+     "jacket slang",
+     "suit",
+     "slip of tongue",
+     "outfit"
+    ],
+    "queries": [
+     "Bamby mai suit",
+     "Bamby slip of tongue"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把老派說法「mai(西裝外套)」更正為「suit」，並說看到PLLI很喜歡這套服裝覺得很開心",
+    "keywords": [
+     "老派說法",
+     "西裝",
+     "口誤",
+     "服裝"
+    ],
+    "queries": [
+     "斑比 西裝 口誤",
+     "斑比 服裝 反應"
+    ]
+   }
+  },
+  {
+   "start": 583,
+   "ko": "밤비가 Dash 무대 시작할 때 오른발을 까치발로 든 건 발레를 해서가 아니라 중심을 잡으려던 몸부림이었다고 말한다",
+   "ja": {
+    "summary": "「Dash」の始まりで右足をつま先立ちにしていたのはバレエのせいではなく、バランスを取るための必死な抵抗だったと話す",
+    "keywords": [
+     "Dash",
+     "つま先立ち",
+     "バレエ",
+     "登場シーン"
+    ],
+    "queries": [
+     "バンビ 右足 つま先立ち",
+     "バンビ バレエ バランス"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains that standing on his right tiptoe at the start of “Dash” wasn’t because of ballet, but a desperate struggle to keep his balance",
+    "keywords": [
+     "Dash",
+     "tiptoe",
+     "ballet",
+     "entrance"
+    ],
+    "queries": [
+     "Bamby right foot tiptoe",
+     "Bamby ballet balance"
+    ]
+   },
+   "tw": {
+    "summary": "斑比解釋《Dash》開場時右腳踮腳不是因為跳芭蕾，而是為了保持平衡的掙扎",
+    "keywords": [
+     "Dash",
+     "踮腳",
+     "芭蕾",
+     "登場畫面"
+    ],
+    "queries": [
+     "斑比 右腳 踮腳",
+     "斑比 芭蕾 平衡"
+    ]
+   }
+  },
+  {
+   "start": 672,
+   "ko": "감기 걸려서 손수건 맨 사람 같다는 댓글에 밤비가 은호 목을 감싸라고 줘야겠다고 한다",
+   "ja": {
+    "summary": "「風邪をひいてハンカチを巻いた人みたい」というコメントに、ウノの喉を温めるためあげなきゃとバンビが話す",
+    "keywords": [
+     "スカーフ",
+     "ハンカチ",
+     "風邪"
+    ],
+    "queries": [
+     "バンビ スカーフ ハンカチ",
+     "バンビ ウノ ハンカチ"
+    ]
+   },
+   "en": {
+    "summary": "Reading a comment saying he looks like he tied a handkerchief on for a cold, Bamby jokes he should give it to Eunho to wrap his throat",
+    "keywords": [
+     "scarf",
+     "handkerchief",
+     "cold"
+    ],
+    "queries": [
+     "Bamby scarf handkerchief",
+     "Bamby Eunho cold"
+    ]
+   },
+   "tw": {
+    "summary": "看到留言說他像感冒在脖子綁手帕的人，斑比笑說那應該拿去給銀虎圍脖子才對",
+    "keywords": [
+     "圍巾",
+     "手帕",
+     "感冒"
+    ],
+    "queries": [
+     "斑比 圍巾 手帕",
+     "斑比 銀虎 手帕"
+    ]
+   }
+  },
+  {
+   "start": 705,
+   "ko": "BBUU! 무대에서 선물로 등장했던 것에 대해 Dash와 상반된 모습이라 플리들이 놀랐을 것 같다고 말한다",
+   "ja": {
+    "summary": "「BBUU!」のステージでプレゼントとして登場したことについて、「Dash」と正反対でPLLIが驚いたはずだと話す",
+    "keywords": [
+     "BBUU",
+     "プレゼント",
+     "登場",
+     "Dash"
+    ],
+    "queries": [
+     "バンビ BBUU プレゼント",
+     "バンビ BBUU ステージ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says PLLI must have been surprised when they appeared as presents on the “BBUU!” stage since it was the total opposite of “Dash”",
+    "keywords": [
+     "BBUU",
+     "present",
+     "entrance",
+     "Dash"
+    ],
+    "queries": [
+     "Bamby BBUU present",
+     "Bamby BBUU stage"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說在《BBUU!》舞台上化身禮物登場，跟《Dash》反差超大，PLLI一定嚇到了",
+    "keywords": [
+     "BBUU",
+     "禮物",
+     "登場",
+     "Dash"
+    ],
+    "queries": [
+     "斑比 BBUU 禮物",
+     "斑比 BBUU 舞台"
+    ]
+   }
+  },
+  {
+   "start": 742,
+   "ko": "BBUU! 무대에서 은호와 부딪힌 이유에 대해 은호가 덜 나간 건지 자신이 덜 뒤로 간 건지 동선이 꼬였다고 설명한다",
+   "ja": {
+    "summary": "「BBUU!」のステージでウノとぶつかった理由について、ウノがあまり前に出なかったのか自分が下がらなかったのか動線が絡まったと説明する",
+    "keywords": [
+     "BBUU",
+     "衝突",
+     "動線"
+    ],
+    "queries": [
+     "バンビ ウノ ぶつかった",
+     "バンビ BBUU 動線"
+    ]
+   },
+   "en": {
+    "summary": "Explaining why he bumped into Eunho during “BBUU!”, Bamby says their blocking got tangled—either Eunho didn’t step forward enough or he didn’t step back",
+    "keywords": [
+     "BBUU",
+     "bump",
+     "blocking"
+    ],
+    "queries": [
+     "Bamby Eunho bump",
+     "Bamby BBUU blocking"
+    ]
+   },
+   "tw": {
+    "summary": "針對在《BBUU!》舞台跟銀虎撞到的原因，斑比解釋不知道是銀虎沒往前還是自己沒退後，總之走位亂掉了",
+    "keywords": [
+     "BBUU",
+     "撞到",
+     "走位"
+    ],
+    "queries": [
+     "斑比 銀虎 撞到",
+     "斑比 BBUU 走位"
+    ]
+   }
+  },
+  {
+   "start": 842,
+   "ko": "양 갈래 머리를 한 눈사람에 대해 자신이 나뭇가지로 만든 작은 플리를 표현한 것이라고 한다",
+   "ja": {
+    "summary": "ツインテールの雪だるまについて、自分が木の枝で作った小さなPLLIを表現したものだと話す",
+    "keywords": [
+     "雪だるま",
+     "ツインテール",
+     "PLLI",
+     "木の枝"
+    ],
+    "queries": [
+     "バンビ 雪だるま ツインテール",
+     "バンビ PLLI 雪だるま"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains that the snowman with pigtails represents a tiny PLLI, which he made himself using tree twigs",
+    "keywords": [
+     "snowman",
+     "pigtails",
+     "PLLI",
+     "twigs"
+    ],
+    "queries": [
+     "Bamby snowman pigtails",
+     "Bamby PLLI snowman"
+    ]
+   },
+   "tw": {
+    "summary": "斑比解釋那隻綁雙馬尾的雪人是他用樹枝親手做的，代表小小的PLLI",
+    "keywords": [
+     "雪人",
+     "雙馬尾",
+     "PLLI",
+     "樹枝"
+    ],
+    "queries": [
+     "斑比 雪人 雙馬尾",
+     "斑比 PLLI 雪人"
+    ]
+   }
+  },
+  {
+   "start": 948,
+   "ko": "Thanks to에 대해 2024년에는 PLLI love love love였다가 올해는 Love is PLLI라고 하며 다 같은 말이라고 한다",
+   "ja": {
+    "summary": "Thanks toについて、2024年は「PLLI love love love」で今年は「Love is PLLI」だが全部同じ意味だと話す",
+    "keywords": [
+     "Thanks to",
+     "PLLI",
+     "2024",
+     "2025"
+    ],
+    "queries": [
+     "バンビ Thanks to",
+     "バンビ Love is PLLI"
+    ]
+   },
+   "en": {
+    "summary": "Regarding his Thanks To message, Bamby says 2024 was “PLLI love love love” and this year is “Love is PLLI,” adding they all mean the same thing",
+    "keywords": [
+     "Thanks to",
+     "PLLI",
+     "2024",
+     "2025"
+    ],
+    "queries": [
+     "Bamby Thanks to",
+     "Bamby Love is PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "關於感謝詞，斑比說2024年寫「PLLI love love love」，今年寫「Love is PLLI」，但其實都是同一個意思",
+    "keywords": [
+     "感謝詞",
+     "PLLI",
+     "2024",
+     "2025"
+    ],
+    "queries": [
+     "斑比 感謝詞",
+     "斑比 Love is PLLI"
+    ]
+   }
+  },
+  {
+   "start": 997,
+   "ko": "밤비가 나솔사계를 보다가 영수님 등장 씬에서 자신의 파트가 있는 Pump Up The Volume!이 나와서 깜짝 놀랐다고 한다",
+   "ja": {
+    "summary": "『私はSOLO、その後愛は続く』を見ていたらヨンスの登場シーンで自分のパートがある「Pump Up The Volume!」が流れ、驚いたと話す",
+    "keywords": [
+     "ナソルサゲ",
+     "成功したオタク",
+     "Pump Up The Volume",
+     "登場シーン"
+    ],
+    "queries": [
+     "バンビ ナソルサゲ",
+     "バンビ 私はSOLO 成功したオタク"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares his shock when “Pump Up The Volume!”—specifically his own part—played during Young-su’s entrance on “I Am Solo: Love Forever”",
+    "keywords": [
+     "I Am Solo Love Forever",
+     "successful fan",
+     "Pump Up The Volume",
+     "entrance"
+    ],
+    "queries": [
+     "Bamby I Am Solo Love Forever",
+     "Bamby successful fan"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說看《我是SOLO：之後愛還在繼續》時，永洙登場畫面竟然播出有自己part的《Pump Up The Volume!》，讓他超驚喜",
+    "keywords": [
+     "我是SOLO之後",
+     "成功粉絲",
+     "Pump Up The Volume",
+     "登場畫面"
+    ],
+    "queries": [
+     "斑比 我是SOLO 登場",
+     "斑比 我是SOLO 成功粉絲"
+    ]
+   }
+  },
+  {
+   "start": 1083,
+   "ko": "밤비가 나솔사계에서 밤이 되어갈 때 Chroma Drift나 다른 플레이브 노래도 쓰면 잘 어울릴 것 같다고 추천한다",
+   "ja": {
+    "summary": "『私はSOLO、その後愛は続く』で夜になっていく場面に「Chroma Drift」や他のPLAVEの曲も合うとおすすめする",
+    "keywords": [
+     "ナソルサゲ",
+     "Chroma Drift",
+     "曲紹介"
+    ],
+    "queries": [
+     "バンビ Chroma Drift 私はSOLO",
+     "バンビ 私はSOLO おすすめ曲"
+    ]
+   },
+   "en": {
+    "summary": "Bamby suggests that “Chroma Drift” and other PLAVE songs would also fit great during the evening scenes on “I Am Solo: Love Forever”",
+    "keywords": [
+     "I Am Solo Love Forever",
+     "Chroma Drift",
+     "song recommendation"
+    ],
+    "queries": [
+     "Bamby Chroma Drift Nasol",
+     "Bamby Nasol song pick"
+    ]
+   },
+   "tw": {
+    "summary": "斑比推薦在《我是SOLO：之後愛還在繼續》入夜的場景也可以配《Chroma Drift》或其他PLAVE的歌",
+    "keywords": [
+     "我是SOLO之後",
+     "Chroma Drift",
+     "推薦曲"
+    ],
+    "queries": [
+     "斑比 Chroma Drift 我是SOLO",
+     "斑比 我是SOLO 推薦曲"
+    ]
+   }
+  },
+  {
+   "start": 1163,
+   "ko": "밤비가 나는 솔로 장기자랑에서 RIZZ 랩이나 기다릴게를 부르면 재밌을 것 같다고 하며 우리 영화도 최종선택에 어울릴 것 같다고 한다",
+   "ja": {
+    "summary": "『私はSOLO』の一発芸で「RIZZ」のラップや「待ってるね」を歌うと面白いと話し、「Our Movie」も最終選択に合うと言う",
+    "keywords": [
+     "私はSOLO",
+     "RIZZ",
+     "待ってるね",
+     "Our Movie"
+    ],
+    "queries": [
+     "バンビ 私はSOLO 一発芸",
+     "バンビ 私はSOLO Our Movie"
+    ]
+   },
+   "en": {
+    "summary": "Bamby jokes it would be fun if contestants performed “RIZZ” rap or “Wait for you” for the “I Am Solo” talent show, and says “Our Movie” fits the final choice",
+    "keywords": [
+     "I Am Solo",
+     "RIZZ",
+     "Wait for you",
+     "Our Movie"
+    ],
+    "queries": [
+     "Bamby I Am Solo talent show",
+     "Bamby I Am Solo Our Movie"
+    ]
+   },
+   "tw": {
+    "summary": "斑比笑說如果有人在《我是SOLO》才藝表演唱《RIZZ》的rap或《等你》會很有趣，《Our Movie》也很適合最終選擇",
+    "keywords": [
+     "我是SOLO",
+     "RIZZ",
+     "等你",
+     "Our Movie"
+    ],
+    "queries": [
+     "斑比 我是SOLO 才藝表演",
+     "斑比 我是SOLO Our Movie"
+    ]
+   }
+  },
+  {
+   "start": 1233,
+   "ko": "나는 솔로에서 의견 충돌할 때 테이프 깔까? 하며 Dash를 틀면 괜찮을 것 같다고 한다",
+   "ja": {
+    "summary": "『私はSOLO』で意見が対立した時に「テープ再生する？」と言って「Dash」を流せばよさそうだと話す",
+    "keywords": [
+     "私はSOLO",
+     "Dash",
+     "意見対立",
+     "テープ"
+    ],
+    "queries": [
+     "バンビ 私はSOLO Dash",
+     "バンビ テープ再生"
+    ]
+   },
+   "en": {
+    "summary": "Bamby laughs that playing “Dash” when contestants argue on “I Am Solo” and ask to “play the tape” would fit really well",
+    "keywords": [
+     "I Am Solo",
+     "Dash",
+     "argument",
+     "tape"
+    ],
+    "queries": [
+     "Bamby I Am Solo Dash",
+     "Bamby play the tape"
+    ]
+   },
+   "tw": {
+    "summary": "斑比笑說在《我是SOLO》意見不合時喊「放錄影帶嗎？」再搭配《Dash》好像會很帥",
+    "keywords": [
+     "我是SOLO",
+     "Dash",
+     "吵架",
+     "錄影帶"
+    ],
+    "queries": [
+     "斑比 我是SOLO Dash",
+     "斑比 放錄影帶"
+    ]
+   }
+  },
+  {
+   "start": 1293,
+   "ko": "마니또 공개가 이틀 남았다며 아무도 자신에게 한 게 없는데 피카츄 배구할 때 예준이 응원해줘서 헷갈린다고 한다",
+   "ja": {
+    "summary": "マニトの公開まであと2日だが誰も何もしてくれておらず、ピカチュウバレーで応援してくれたイェジュンかと迷うと話す",
+    "keywords": [
+     "マニト",
+     "ピカチュウバレー"
+    ],
+    "queries": [
+     "バンビ マニト 推測",
+     "バンビ イェジュン マニト"
+    ]
+   },
+   "en": {
+    "summary": "With two days left until the Secret Santa reveal, Bamby says no one has done anything for him, except maybe Yejun who cheered during Pikachu Volleyball",
+    "keywords": [
+     "Secret Santa",
+     "Pikachu Volleyball"
+    ],
+    "queries": [
+     "Bamby Secret Santa guess",
+     "Bamby Yejun Secret Santa"
+    ]
+   },
+   "tw": {
+    "summary": "距離小天使公開只剩兩天，斑比說沒人對他做什麼特別的事，但因為藝俊在皮卡丘打排球時幫他加油而感到困惑",
+    "keywords": [
+     "小天使",
+     "皮卡丘打排球"
+    ],
+    "queries": [
+     "斑比 小天使 猜測",
+     "斑比 藝俊 小天使"
+    ]
+   }
+  },
+  {
+   "start": 1355,
+   "ko": "밤비가 은호는 티가 많이 나서 하민이의 마니또 같고 절대 자신의 마니또는 아니라고 확신한다",
+   "ja": {
+    "summary": "ウノは分かりやすすぎてハミンのマニトっぽく、絶対に自分のマニトではないとバンビが確信する",
+    "keywords": [
+     "マニト",
+     "ド・ウノ"
+    ],
+    "queries": [
+     "バンビ ウノ マニト",
+     "バンビ マニト ド・ウノ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is certain Eunho is Hamin’s Secret Santa because he makes it too obvious, and insists Eunho is definitely not his own Secret Santa",
+    "keywords": [
+     "Secret Santa",
+     "Do Eunho"
+    ],
+    "queries": [
+     "Bamby Eunho Secret Santa",
+     "Bamby Secret Santa Do Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "斑比確信銀虎太明顯了應該是河玟的小天使，絕對不可能是自己的小天使",
+    "keywords": [
+     "小天使",
+     "都銀虎"
+    ],
+    "queries": [
+     "斑比 銀虎 小天使",
+     "斑比 小天使 都銀虎"
+    ]
+   }
+  },
+  {
+   "start": 1478,
+   "ko": "밤비가 자신은 스케줄 하면서 꾸준히 세심하게 마니또 활동을 했는데 너무 세심해서 안 보일 수도 있다고 한다",
+   "ja": {
+    "summary": "自分はスケジュール中にこまめに繊細なマニト活動をしていたが、繊細すぎて気づかれないかもしれないと話す",
+    "keywords": [
+     "マニト",
+     "繊細",
+     "ヒント"
+    ],
+    "queries": [
+     "バンビ マニト ヒント",
+     "バンビ 繊細なマニト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he has been doing subtle, thoughtful things for his Secret Santa during schedules, though they might be too subtle to notice",
+    "keywords": [
+     "Secret Santa",
+     "thoughtful",
+     "hint"
+    ],
+    "queries": [
+     "Bamby Secret Santa hint",
+     "Bamby subtle Secret Santa"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己跑行程時一直有在細心照顧對方，但也許因為太細心了反而沒被發現",
+    "keywords": [
+     "小天使",
+     "細心",
+     "提示"
+    ],
+    "queries": [
+     "斑比 小天使 提示",
+     "斑比 細心 小天使"
+    ]
+   }
+  },
+  {
+   "start": 1611,
+   "ko": "작곡즈 방송에서 노아가 언급한 것에 대해 요구르트를 어떻게 연습하냐며 형이 받아들이지 못하는 거라고 반박한다",
+   "ja": {
+    "summary": "作曲ズの配信でノアに言及されたことについて、ヨーグルトをどう練習するのかと言い、兄が受け入れられていないだけだと反論する",
+    "keywords": [
+     "作曲ズ",
+     "ヨーグルト",
+     "ピカチュウバレー"
+    ],
+    "queries": [
+     "バンビ ノア ヨーグルト",
+     "バンビ ヨーグルト 練習"
+    ]
+   },
+   "en": {
+    "summary": "Addressing Noah’s comment from the composer line live, Bamby asks how anyone practices drinking yogurt and says Noah just can’t accept losing",
+    "keywords": [
+     "composer line",
+     "yogurt drink",
+     "Pikachu Volleyball"
+    ],
+    "queries": [
+     "Bamby Noah yogurt",
+     "Bamby yogurt practice"
+    ]
+   },
+   "tw": {
+    "summary": "針對作曲組直播中諾亞說的話，斑比反駁說優酪乳是要怎麼練習，根本是哥哥無法接受事實",
+    "keywords": [
+     "作曲組",
+     "優酪乳",
+     "皮卡丘打排球"
+    ],
+    "queries": [
+     "斑比 諾亞 優酪乳",
+     "斑比 優酪乳 練習"
+    ]
+   }
+  },
+  {
+   "start": 1758,
+   "ko": "은호가 밤비와 노아의 사레레가 똑같다고 한 말에 대해 황철순 선배님도 하는 방법이라며 2년 전 얘기라고 한다",
+   "ja": {
+    "summary": "バンビとノアのサイドレイズが同じだというウノの話に、ファン・チョルスン先輩もやる方法だとし2年前の話だと言う",
+    "keywords": [
+     "サイドレイズ",
+     "ファン・チョルスン"
+    ],
+    "queries": [
+     "バンビ サイドレイズ 釈明",
+     "バンビ ノア サイドレイズ"
+    ]
+   },
+   "en": {
+    "summary": "Responding to Eunho saying his lateral raises look just like Noah’s, Bamby notes bodybuilder Hwang Chul-soon does it too and that it’s old news from two years ago",
+    "keywords": [
+     "lateral raise",
+     "Hwang Chul-soon"
+    ],
+    "queries": [
+     "Bamby lateral raise explanation",
+     "Bamby Noah lateral raise"
+    ]
+   },
+   "tw": {
+    "summary": "針對銀虎說斑比和諾亞的側平舉動作一樣，斑比表示黃哲順前輩也這樣練，而且那都是兩年前的事了",
+    "keywords": [
+     "側平舉",
+     "黃哲順"
+    ],
+    "queries": [
+     "斑比 側平舉 澄清",
+     "斑比 諾亞 側平舉"
+    ]
+   }
+  },
+  {
+   "start": 1824,
+   "ko": "밤비의 어깨 후면이 깎여있다는 노아의 말에 밤비가 카메라에 어깨 후면을 보여주며 근육이 있다고 반박한다",
+   "ja": {
+    "summary": "バンビの肩の後部が削れているというノアの言葉に、カメラに肩の後部を見せて筋肉があると反論する",
+    "keywords": [
+     "肩の後部",
+     "筋トレ",
+     "筋肉"
+    ],
+    "queries": [
+     "バンビ 肩の後部",
+     "バンビ ノア 肩"
+    ]
+   },
+   "en": {
+    "summary": "Countering Noah’s claim that his rear delts are sloped off, Bamby turns to show his back shoulder on camera to prove he has muscle there",
+    "keywords": [
+     "rear delts",
+     "workout",
+     "muscle"
+    ],
+    "queries": [
+     "Bamby rear delts",
+     "Bamby Noah shoulder"
+    ]
+   },
+   "tw": {
+    "summary": "面對諾亞說他後三角肌塌陷，斑比直接轉身對著鏡頭展示後背肌肉來反駁",
+    "keywords": [
+     "後三角肌",
+     "運動",
+     "肌肉"
+    ],
+    "queries": [
+     "斑比 後三角肌",
+     "斑比 諾亞 肩膀"
+    ]
+   }
+  },
+  {
+   "start": 1926,
+   "ko": "바디프로필을 찍을 거냐는 질문에 민망할 것 같아서 안 찍는다고 하며 예준이 일주일 고민하면 자신은 1년 고민하겠다고 한다",
+   "ja": {
+    "summary": "ボディプロフィールを撮るか聞かれ恥ずかしいから撮らないと言い、イェジュンが1週間悩むなら自分は1年悩むと話す",
+    "keywords": [
+     "バフ",
+     "ボディプロフィール",
+     "ダンラズ"
+    ],
+    "queries": [
+     "バンビ ボディプロフィール",
+     "バンビ 1年悩む"
+    ]
+   },
+   "en": {
+    "summary": "Asked if he’ll shoot a body profile, Bamby says he’d feel too embarrassed, adding that if Yejun thinks about it for a week, he’ll think for a year",
+    "keywords": [
+     "body profile",
+     "Danlaz"
+    ],
+    "queries": [
+     "Bamby body profile",
+     "Bamby think for a year"
+    ]
+   },
+   "tw": {
+    "summary": "被問到要不要拍身材寫真，斑比說會太害羞所以不拍，如果藝俊考慮一週的話他要考慮一年",
+    "keywords": [
+     "身材寫真",
+     "Danlaz"
+    ],
+    "queries": [
+     "斑比 身材寫真",
+     "斑比 考慮一年"
+    ]
+   }
+  },
+  {
+   "start": 1964,
+   "ko": "헬스장에 안 가는 이유로 러닝을 병행하면서 웨이트 비중을 줄이고 맨몸 운동 위주로 한다고 말한다",
+   "ja": {
+    "summary": "ジムに行かない理由として、ランニングを並行しながらウェイトの比重を減らし、自重トレーニング中心にしていると話す",
+    "keywords": [
+     "ジム",
+     "ランニング",
+     "自重トレ",
+     "懸垂"
+    ],
+    "queries": [
+     "バンビ ジム 行かない理由",
+     "バンビ 自重トレ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains he doesn’t go to the gym because he reduced weight training after adding running, focusing on bodyweight exercises instead",
+    "keywords": [
+     "gym",
+     "running",
+     "bodyweight workout",
+     "pull-ups"
+    ],
+    "queries": [
+     "Bamby why no gym",
+     "Bamby bodyweight workout"
+    ]
+   },
+   "tw": {
+    "summary": "斑比解釋自己不去健身房的原因，是因為搭配跑步降低了重訓比重，改以徒手訓練為主",
+    "keywords": [
+     "健身房",
+     "跑步",
+     "徒手訓練",
+     "引體向上"
+    ],
+    "queries": [
+     "斑比 不去健身房 原因",
+     "斑比 徒手訓練"
+    ]
+   }
+  },
+  {
+   "start": 2145,
+   "ko": "버블 밸런스 게임에서 플리들이 호박고구마를 압도적으로 좋아해서 놀랐지만 그날 먹어보니 맛있었다고 한다",
+   "ja": {
+    "summary": "BubbleのバランスゲームでPLLIが圧倒的に安納芋派で驚いたが、その日に食べたら美味しかったと話す",
+    "keywords": [
+     "バランスゲーム",
+     "栗さつまいも",
+     "安納芋",
+     "Bubble"
+    ],
+    "queries": [
+     "バンビ 栗さつまいも 安納芋",
+     "バンビ さつまいも"
+    ]
+   },
+   "en": {
+    "summary": "Bamby was surprised PLLI overwhelmingly chose sweet moist sweet potatoes in his Bubble balance game, though he tried one that day and loved it",
+    "keywords": [
+     "balance game",
+     "chestnut sweet potato",
+     "pumpkin sweet potato",
+     "Bubble"
+    ],
+    "queries": [
+     "Bamby sweet potato game",
+     "Bamby Bubble"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在Bubble二選一遊戲中驚訝PLLI壓倒性喜歡南瓜地瓜，但自己當天吃過後也覺得很好吃",
+    "keywords": [
+     "二選一",
+     "栗子地瓜",
+     "南瓜地瓜",
+     "Bubble"
+    ],
+    "queries": [
+     "斑比 栗子地瓜 南瓜地瓜",
+     "斑比 地瓜"
+    ]
+   }
+  },
+  {
+   "start": 2290,
+   "ko": "밤비 대 봉구 밸런스 게임에서 봉구가 더 친숙하고 귀엽다는 의견이 많아 앞으로 봉구로 하겠다고 한다",
+   "ja": {
+    "summary": "バンビ対ボングのバランスゲームで、ボングの方が親しみやすく可愛いという意見が多く、これからはボングにすると話す",
+    "keywords": [
+     "ボング",
+     "バランスゲーム",
+     "あだ名"
+    ],
+    "queries": [
+     "バンビ ボング 違い",
+     "バンビ ボング 本名"
+    ]
+   },
+   "en": {
+    "summary": "After fans pick Bonggu over Bamby for being cuter and more familiar, Bamby laughs that he’ll just go by Bonggu from now on",
+    "keywords": [
+     "Bonggu",
+     "balance game",
+     "nickname"
+    ],
+    "queries": [
+     "Bamby Bonggu difference",
+     "Bamby Bonggu real name"
+    ]
+   },
+   "tw": {
+    "summary": "在斑比對Bonggu的二選一中，Bonggu因為更親切可愛獲勝，斑比便說以後就叫Bonggu好了",
+    "keywords": [
+     "Bonggu",
+     "二選一",
+     "綽號"
+    ],
+    "queries": [
+     "斑比 Bonggu 差別",
+     "斑比 Bonggu 本名"
+    ]
+   }
+  },
+  {
+   "start": 2437,
+   "ko": "먹던 사탕이 뭔지 물어보자 껍데기를 찾더니 나중에 웨더스 오리지널 크림 캔디라고 알려준다",
+   "ja": {
+    "summary": "食べていた飴の種類を聞かれて包み紙を探し、あとでヴェルタース オリジナルのクリームキャンディだと教えてくれる",
+    "keywords": [
+     "飴",
+     "ヴェルタース",
+     "クリームキャンディ"
+    ],
+    "queries": [
+     "バンビ 食べていた飴",
+     "バンビ ヴェルタース"
+    ]
+   },
+   "en": {
+    "summary": "Asked what candy he was eating, Bamby looks for the wrapper and later tells fans it was Werther’s Original Cream Candy",
+    "keywords": [
+     "candy",
+     "Werther’s Original",
+     "cream candy"
+    ],
+    "queries": [
+     "Bamby candy wrapper",
+     "Bamby Werther’s"
+    ]
+   },
+   "tw": {
+    "summary": "被問到剛剛吃的糖果是什麼牌子，斑比翻找包裝紙後告訴大家是偉特(Werther’s)奶油糖",
+    "keywords": [
+     "糖果",
+     "偉特",
+     "奶油糖"
+    ],
+    "queries": [
+     "斑比 吃的糖果",
+     "斑比 偉特"
+    ]
+   }
+  },
+  {
    "start": 2491,
    "ko": "주토피아2 본 후기를 말하며 최애 캐릭터는 나무늘보 플래시라고 하고 은호가 자신을 주디로 비유했다고 한다",
    "ja": {
@@ -45,6 +1148,1101 @@
     "queries": [
      "斑比 動物方城市",
      "斑比 樹懶"
+    ]
+   }
+  },
+  {
+   "start": 2742,
+   "ko": "2025년 연말 결산에서 올해의 향으로 최근에 산 에르메스의 베티버 통카를 공개한다",
+   "ja": {
+    "summary": "2025年年末決算で「今年の香り」として、最近買ったエルメスのベチバー・トンカを公開する",
+    "keywords": [
+     "年末決算",
+     "香水",
+     "エルメス",
+     "ベチバー・トンカ"
+    ],
+    "queries": [
+     "バンビ 香水 エルメス",
+     "バンビ ベチバー・トンカ"
+    ]
+   },
+   "en": {
+    "summary": "For the 2025 year-end recap, Bamby reveals Hermès Vetiver Tonka, which he bought recently, as his scent of the year",
+    "keywords": [
+     "year-end recap",
+     "perfume",
+     "Hermes",
+     "Vetiver Tonka"
+    ],
+    "queries": [
+     "Bamby perfume Hermes",
+     "Bamby Vetiver Tonka"
+    ]
+   },
+   "tw": {
+    "summary": "在2025年終總結中，斑比公開最近買的愛馬仕岩蘭草零陵香作為年度香氣",
+    "keywords": [
+     "年終總結",
+     "香水",
+     "愛馬仕",
+     "岩蘭草零陵香"
+    ],
+    "queries": [
+     "斑比 香水 愛馬仕",
+     "斑比 岩蘭草零陵香"
+    ]
+   }
+  },
+  {
+   "start": 2900,
+   "ko": "올해의 영화로 아바타3를 꼽으며 평소 영화관에서 자는 편인데 코 고는 친구 때문에 깨어있느라 재밌게 다 봤다고 한다",
+   "ja": {
+    "summary": "今年の映画に『アバター3』を挙げ、普段は映画館で寝るがいびきのうるさい友達のおかげで起きて楽しく見られたと話す",
+    "keywords": [
+     "アバター3",
+     "映画館",
+     "友達",
+     "いびき"
+    ],
+    "queries": [
+     "バンビ アバター3 感想",
+     "バンビ アバター 友達"
+    ]
+   },
+   "en": {
+    "summary": "Bamby picks “Avatar 3” as his movie of the year, saying he usually sleeps in theaters but stayed awake and enjoyed it thanks to his loud-snoring friend",
+    "keywords": [
+     "Avatar 3",
+     "movie theater",
+     "friend",
+     "snoring"
+    ],
+    "queries": [
+     "Bamby Avatar 3 review",
+     "Bamby Avatar friend"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把《阿凡達3》選為年度電影，說自己平常在電影院都會睡著，但因為朋友打呼太大聲怕吵到別人才清醒地看完",
+    "keywords": [
+     "阿凡達3",
+     "電影院",
+     "朋友",
+     "打呼"
+    ],
+    "queries": [
+     "斑比 阿凡達3 心得",
+     "斑比 阿凡達 朋友"
+    ]
+   }
+  },
+  {
+   "start": 3041,
+   "ko": "올해의 드라마로 최근에 본 아리스 인 보더랜드를 꼽고 폭싹 속았수다도 봤다고 언급한다",
+   "ja": {
+    "summary": "今年のドラマに最近見た『今際の国のアリス』を挙げ、『おつかれさま』も見たと言及する",
+    "keywords": [
+     "ドラマ",
+     "今際の国のアリス",
+     "おつかれさま"
+    ],
+    "queries": [
+     "バンビ 今際の国のアリス",
+     "バンビ おつかれさま"
+    ]
+   },
+   "en": {
+    "summary": "Bamby picks “Alice in Borderland” as his drama of the year after recently watching it, and mentions he also watched “When Life Gives You Tangerines”",
+    "keywords": [
+     "drama",
+     "Alice in Borderland",
+     "When Life Gives You Tangerines"
+    ],
+    "queries": [
+     "Bamby Alice in Borderland",
+     "Bamby drama"
+    ]
+   },
+   "tw": {
+    "summary": "斑比將最近看的《今際之國的闖關者》選為年度戲劇，並提到也看了《苦盡柑來遇見你》",
+    "keywords": [
+     "戲劇",
+     "今際之國的闖關者",
+     "苦盡柑來遇見你"
+    ],
+    "queries": [
+     "斑比 今際之國的闖關者",
+     "斑比 苦盡柑來遇見你"
+    ]
+   }
+  },
+  {
+   "start": 3152,
+   "ko": "올해의 예능으로 나솔 유니버스를 꼽으며 질투하는 플리들에게 그래도 플리가 더 좋다고 말한다",
+   "ja": {
+    "summary": "今年のバラエティに『私はSOLO』ユニバースを挙げ、嫉妬するPLLIにそれでもPLLIの方が好きだと話す",
+    "keywords": [
+     "私はSOLO",
+     "ナソルユニバース",
+     "PLLI",
+     "嫉妬"
+    ],
+    "queries": [
+     "バンビ 今年のバラエティ 私はSOLO",
+     "バンビ 私はSOLO 嫉妬"
+    ]
+   },
+   "en": {
+    "summary": "Bamby chooses the “I Am Solo” universe as his variety show of the year and tells jealous PLLI that he still likes PLLI more",
+    "keywords": [
+     "I Am Solo",
+     "Nasol universe",
+     "PLLI",
+     "jealous"
+    ],
+    "queries": [
+     "Bamby variety show I Am Solo",
+     "Bamby Nasol jealous"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把《我是SOLO》宇宙選為年度綜藝，並安慰吃醋的PLLI說自己還是更喜歡PLLI",
+    "keywords": [
+     "我是SOLO",
+     "Nasol宇宙",
+     "PLLI",
+     "吃醋"
+    ],
+    "queries": [
+     "斑比 年度綜藝 我是SOLO",
+     "斑比 我是SOLO 吃醋"
+    ]
+   }
+  },
+  {
+   "start": 3241,
+   "ko": "올해의 옷으로 레더, 청과 함께 사연이 깊은 세탁소 니트(롱슬리브)를 꼽으며 조금 줄어서 아쉽다고 한다",
+   "ja": {
+    "summary": "今年の服にレザーやデニムと、思い入れの深いクリーニング店のニット(ロングスリーブ)を挙げ、少し縮んで残念だと話す",
+    "keywords": [
+     "今年の服",
+     "クリーニング店のニット",
+     "レザー",
+     "デニム"
+    ],
+    "queries": [
+     "バンビ クリーニング店 ニット",
+     "バンビ 今年の服"
+    ]
+   },
+   "en": {
+    "summary": "Bamby picks leather, denim, and a meaningful dry-cleaner knit (long sleeve) as his clothes of the year, regretting that it shrank a little",
+    "keywords": [
+     "clothes of the year",
+     "dry cleaner knit",
+     "leather",
+     "denim"
+    ],
+    "queries": [
+     "Bamby dry cleaner knit",
+     "Bamby clothes of the year"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把皮革、丹寧和很有故事的洗衣店針織衫(長袖)選為年度服飾，並惋惜衣服有點縮水了",
+    "keywords": [
+     "年度服飾",
+     "洗衣店針織衫",
+     "皮革",
+     "丹寧"
+    ],
+    "queries": [
+     "斑比 洗衣店 針織衫",
+     "斑比 年度服飾"
+    ]
+   }
+  },
+  {
+   "start": 3423,
+   "ko": "세탁소 아저씨가 좋아한다고 한 향수는 톰포드의 오드우드라고 공개한다",
+   "ja": {
+    "summary": "クリーニング店のおじさんが好きだと言っていた香水は、トム フォードのウード・ウッドだと公開する",
+    "keywords": [
+     "香水",
+     "トムフォード",
+     "ウードウッド",
+     "クリーニング店"
+    ],
+    "queries": [
+     "バンビ トムフォード ウードウッド",
+     "バンビ クリーニング店 香水"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals that the perfume the dry-cleaner owner said he liked is Tom Ford’s Oud Wood",
+    "keywords": [
+     "perfume",
+     "Tom Ford",
+     "Oud Wood",
+     "dry cleaner"
+    ],
+    "queries": [
+     "Bamby Tom Ford Oud Wood",
+     "Bamby dry cleaner perfume"
+    ]
+   },
+   "tw": {
+    "summary": "斑比公開洗衣店老闆說喜歡的那款香水是Tom Ford的烏木沉香(Oud Wood)",
+    "keywords": [
+     "香水",
+     "Tom Ford",
+     "烏木沉香",
+     "洗衣店"
+    ],
+    "queries": [
+     "斑比 Tom Ford 烏木沉香",
+     "斑比 洗衣店 香水"
+    ]
+   }
+  },
+  {
+   "start": 3586,
+   "ko": "올해의 음식으로 낫또를 꼽으며 혼자 살면서 간편하고 건강에도 좋을 것 같아 플리들에게 추천한다",
+   "ja": {
+    "summary": "今年の食べ物に納豆を挙げ、一人暮らしで手軽で健康にも良さそうだからとPLLIにおすすめする",
+    "keywords": [
+     "納豆",
+     "今年の食べ物",
+     "一人暮らし",
+     "おすすめ"
+    ],
+    "queries": [
+     "バンビ 納豆 おすすめ",
+     "バンビ 今年の食べ物"
+    ]
+   },
+   "en": {
+    "summary": "Bamby picks natto as his food of the year and recommends it to PLLI because it’s convenient and seems healthy for living alone",
+    "keywords": [
+     "natto",
+     "food of the year",
+     "living alone",
+     "recommendation"
+    ],
+    "queries": [
+     "Bamby natto recommend",
+     "Bamby food of the year"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把納豆選為年度食物，說自己住吃起來很方便感覺也健康，推薦給PLLI",
+    "keywords": [
+     "納豆",
+     "年度食物",
+     "獨居",
+     "推薦"
+    ],
+    "queries": [
+     "斑比 納豆 推薦",
+     "斑比 年度食物"
+    ]
+   }
+  },
+  {
+   "start": 3718,
+   "ko": "귀찮을 때 먹는 필살기로 로제 불닭볶음밥에 달걀과 닭가슴살을 비벼 먹는다고 한다",
+   "ja": {
+    "summary": "面倒な時に食べる必殺メニューとして、ロゼブルダック炒飯に卵と鶏むね肉を混ぜて食べると話す",
+    "keywords": [
+     "ロゼブルダック炒飯",
+     "鶏むね肉",
+     "レシピ"
+    ],
+    "queries": [
+     "バンビ ロゼブルダック炒飯",
+     "バンビ 必殺メニュー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares his go-to lazy meal: mixing eggs and chicken breast into rose Buldak fried rice",
+    "keywords": [
+     "rose Buldak fried rice",
+     "chicken breast",
+     "recipe"
+    ],
+    "queries": [
+     "Bamby rose Buldak fried rice",
+     "Bamby lazy meal"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己懶得煮飯時的必殺技，是在粉紅醬火雞辣炒飯裡拌入雞蛋和雞胸肉一起吃",
+    "keywords": [
+     "粉紅醬火雞辣炒飯",
+     "雞胸肉",
+     "食譜"
+    ],
+    "queries": [
+     "斑比 粉紅醬火雞辣炒飯",
+     "斑比 必殺美食"
+    ]
+   }
+  },
+  {
+   "start": 3779,
+   "ko": "올해 잘산템으로 빈티지 청바지를 꼽으며 길이가 길어서 직접 잘라 입었다고 하고 어머니는 빈티지를 싫어하신다고 한다",
+   "ja": {
+    "summary": "今年買ってよかったものにヴィンテージジーンズを挙げ、丈が長くて自分で切ったことや母がヴィンテージを嫌いなことを話す",
+    "keywords": [
+     "買ってよかったもの",
+     "ヴィンテージジーンズ",
+     "母"
+    ],
+    "queries": [
+     "バンビ ヴィンテージジーンズ",
+     "バンビ 母 ヴィンテージ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby picks vintage jeans as his best buy of the year, saying he cut the length himself and that his mom dislikes vintage clothes",
+    "keywords": [
+     "best buy",
+     "vintage jeans",
+     "mom"
+    ],
+    "queries": [
+     "Bamby vintage jeans",
+     "Bamby mom vintage"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把復古牛仔褲選為年度好物，說褲管太長自己剪過，還提到媽媽不喜歡他穿復古風",
+    "keywords": [
+     "年度好物",
+     "復古牛仔褲",
+     "媽媽"
+    ],
+    "queries": [
+     "斑比 復古牛仔褲",
+     "斑比 媽媽 復古"
+    ]
+   }
+  },
+  {
+   "start": 3970,
+   "ko": "밤비가 트리를 꾸미고 싶지만 집에 물건이 많아 엄두가 안 난다고 한다",
+   "ja": {
+    "summary": "ツリーを飾りたいが、家に物が多くて踏み切れないとバンビが話す",
+    "keywords": [
+     "ツリー",
+     "家",
+     "踏み切れない",
+     "年末"
+    ],
+    "queries": [
+     "バンビ ツリー 飾りたい",
+     "バンビ ツリー 部屋"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he wants to decorate a Christmas tree, but can’t bring himself to do it because his house has too much stuff",
+    "keywords": [
+     "tree",
+     "house",
+     "hesitant",
+     "year-end"
+    ],
+    "queries": [
+     "Bamby decorate tree",
+     "Bamby tree house"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己雖然想布置聖誕樹，但家裡東西太多，遲遲不敢動手",
+    "keywords": [
+     "聖誕樹",
+     "家裡",
+     "不敢動手",
+     "年末"
+    ],
+    "queries": [
+     "斑比 聖誕樹 布置",
+     "斑比 聖誕樹 家裡"
+    ]
+   }
+  },
+  {
+   "start": 3985,
+   "ko": "트리 꾸미기에 대해 은호가 원터치 트리를 샀다는 말에 백터치 만터치라며 놀리고 오르골을 잘 쓰는 것 같다고 한다",
+   "ja": {
+    "summary": "ウノがワンタッチツリーを買ったという話に「百タッチ、万タッチ」とからかい、オルゴールを上手く使っていると言う",
+    "keywords": [
+     "ツリー",
+     "ワンタッチ",
+     "オルゴール"
+    ],
+    "queries": [
+     "バンビ ウノ ツリー",
+     "バンビ 万タッチ"
+    ]
+   },
+   "en": {
+    "summary": "Hearing Eunho bought a one-touch tree, Bamby teases him calling it “hundred-touch” or “ten-thousand-touch” and notes he uses the music box well",
+    "keywords": [
+     "tree",
+     "one-touch",
+     "music box"
+    ],
+    "queries": [
+     "Bamby Eunho tree",
+     "Bamby ten thousand touch"
+    ]
+   },
+   "tw": {
+    "summary": "聽到銀虎買了一鍵式聖誕樹，斑比調侃那是百鍵、萬鍵式，並說他八音盒用得挺順的",
+    "keywords": [
+     "聖誕樹",
+     "一鍵式",
+     "音樂盒"
+    ],
+    "queries": [
+     "斑比 銀虎 聖誕樹",
+     "斑比 萬鍵式"
+    ]
+   }
+  },
+  {
+   "start": 4159,
+   "ko": "밤비가 트리를 꾸민다면 진짜 나무에 하고 싶다고 한다",
+   "ja": {
+    "summary": "もしツリーを飾るなら、本物の木に飾りたいとバンビが話す",
+    "keywords": [
+     "ツリー",
+     "本物の木",
+     "願い",
+     "年末"
+    ],
+    "queries": [
+     "バンビ 本物の木 ツリー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says if he were to decorate a Christmas tree, he would want to decorate a real tree",
+    "keywords": [
+     "tree",
+     "real tree",
+     "wish",
+     "year-end"
+    ],
+    "queries": [
+     "Bamby real tree Christmas"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說如果要布置聖誕樹的話，他想用真正的樹來裝飾",
+    "keywords": [
+     "聖誕樹",
+     "真樹",
+     "願望",
+     "年末"
+    ],
+    "queries": [
+     "斑比 真樹 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 4222,
+   "ko": "피카츄 배구 전략을 세우겠다며 컴퓨터와 대결하다가 패배하고 AI는 나노 단위로 계산해서 하민도 못 이긴다고 한다",
+   "ja": {
+    "summary": "ピカチュウバレーの戦略を立てると言ってコンピューターと対戦して負け、AIはナノ単位で計算するのでハミンも勝てないと言う",
+    "keywords": [
+     "ピカチュウバレー",
+     "コンピューター",
+     "敗北"
+    ],
+    "queries": [
+     "バンビ ピカチュウバレー AI",
+     "バンビ ハミン ピカチュウ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby tries to strategize in Pikachu Volleyball against the computer and loses, saying even Hamin can’t beat AI calculating in nanoseconds",
+    "keywords": [
+     "Pikachu Volleyball",
+     "computer",
+     "defeat"
+    ],
+    "queries": [
+     "Bamby Pikachu Volleyball AI",
+     "Bamby Hamin Pikachu"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說要制定皮卡丘打排球戰略便跟電腦對打結果輸掉，直呼AI用奈米單位計算連河玟也贏不了",
+    "keywords": [
+     "皮卡丘打排球",
+     "電腦",
+     "落敗"
+    ],
+    "queries": [
+     "斑比 皮卡丘打排球 AI",
+     "斑比 河玟 皮卡丘"
+    ]
+   }
+  },
+  {
+   "start": 4581,
+   "ko": "메이플스토리를 시작하며 서버 이름 중 노아 같은 노바를 골랐다가 캐릭터가 없다는 말에 엘리시움으로 옮긴다",
+   "ja": {
+    "summary": "メイプルストーリーを始め、サーバー名でノアに似た「ノバ」を選んだがキャラクターがいないと言われ「エリシウム」に移る",
+    "keywords": [
+     "メイプルストーリー",
+     "ノバ",
+     "エリシウム",
+     "サーバー"
+    ],
+    "queries": [
+     "バンビ メイプル サーバー",
+     "バンビ メイプル ノバ"
+    ]
+   },
+   "en": {
+    "summary": "Starting MapleStory, Bamby picks the Nova server because it sounds like Noah, then switches to Elysium after hearing it has no characters",
+    "keywords": [
+     "MapleStory",
+     "Nova",
+     "Elysium",
+     "server"
+    ],
+    "queries": [
+     "Bamby MapleStory server",
+     "Bamby Maple Nova"
+    ]
+   },
+   "tw": {
+    "summary": "斑比開始玩新楓之谷，選了名字像諾亞的Nova伺服器，聽到那邊沒人後便換到Elysium伺服器",
+    "keywords": [
+     "新楓之谷",
+     "Nova",
+     "Elysium",
+     "伺服器"
+    ],
+    "queries": [
+     "斑比 新楓之谷 伺服器",
+     "斑比 新楓之谷 Nova"
+    ]
+   }
+  },
+  {
+   "start": 4865,
+   "ko": "밤비가 메이플스토리 서버를 엘리시움으로 정하고 공격적인 직업을 찾다가 캐릭터가 너무 많아 놀란다",
+   "ja": {
+    "summary": "メイプルストーリーのサーバーをエリシウムに決め、攻撃的な職業を探していてキャラクターの多さに驚く",
+    "keywords": [
+     "メイプルストーリー",
+     "エリシウム",
+     "職業",
+     "キャラクター"
+    ],
+    "queries": [
+     "バンビ メイプル エリシウム",
+     "バンビ メイプル 攻撃的"
+    ]
+   },
+   "en": {
+    "summary": "Bamby settles on the Elysium server in MapleStory and is surprised by how many characters there are while looking for an aggressive class",
+    "keywords": [
+     "MapleStory",
+     "Elysium",
+     "class",
+     "character"
+    ],
+    "queries": [
+     "Bamby MapleStory Elysium",
+     "Bamby Maple aggressive"
+    ]
+   },
+   "tw": {
+    "summary": "斑比決定好新楓之谷的Elysium伺服器後，想找攻擊型職業卻被超多的角色數量嚇到",
+    "keywords": [
+     "新楓之谷",
+     "Elysium",
+     "職業",
+     "角色"
+    ],
+    "queries": [
+     "斑比 新楓之谷 Elysium",
+     "斑比 新楓之谷 攻擊型"
+    ]
+   }
+  },
+  {
+   "start": 5029,
+   "ko": "메이플스토리 직업으로 은월을 보다가 팬들의 추천으로 엔젤릭버스터를 고르고 캐릭터 이름을 캡틴봉비로 짓는다",
+   "ja": {
+    "summary": "メイプルストーリーで隠月を見ていたが、ファンのおすすめでエンジェリックバスターを選び、名前を「キャプテンボンビ」にする",
+    "keywords": [
+     "メイプルストーリー",
+     "エンジェリックバスター",
+     "キャプテンボンビ"
+    ],
+    "queries": [
+     "バンビ キャプテンボンビ",
+     "バンビ メイプル 職業"
+    ]
+   },
+   "en": {
+    "summary": "After eyeing Shade in MapleStory, Bamby picks Angelic Buster per fans’ recommendation and names his character “Captain Bongbi”",
+    "keywords": [
+     "MapleStory",
+     "Angelic Buster",
+     "Captain Bongbi"
+    ],
+    "queries": [
+     "Bamby Captain Bongbi",
+     "Bamby MapleStory class"
+    ]
+   },
+   "tw": {
+    "summary": "斑比原本在看隱月，後來聽粉絲推薦選了天使破壞者，並把角色取名為「Captain Bongbi」",
+    "keywords": [
+     "新楓之谷",
+     "天使破壞者",
+     "Captain Bongbi"
+    ],
+    "queries": [
+     "斑比 Captain Bongbi",
+     "斑比 新楓之谷 職業"
+    ]
+   }
+  },
+  {
+   "start": 5355,
+   "ko": "메이플스토리 게임에 접속하자마자 몰려든 플리들의 친구 요청과 똑같이 생긴 캐릭터들 때문에 정신을 못 차린다",
+   "ja": {
+    "summary": "メイプルストーリーにログインするなり殺到したPLLIのフレンド申請と似たキャラクターたちに圧倒されてパニックになる",
+    "keywords": [
+     "メイプルストーリー",
+     "PLLI",
+     "フレンド申請",
+     "混乱"
+    ],
+    "queries": [
+     "バンビ メイプル フレンド申請",
+     "バンビ メイプル 来ないで"
+    ]
+   },
+   "en": {
+    "summary": "As soon as he logs into MapleStory, Bamby gets overwhelmed by a flood of PLLI friend requests and look-alike characters",
+    "keywords": [
+     "MapleStory",
+     "PLLI",
+     "friend request",
+     "chaos"
+    ],
+    "queries": [
+     "Bamby Maple friend request",
+     "Bamby Maple don’t come"
+    ]
+   },
+   "tw": {
+    "summary": "斑比一登入新楓之谷就被湧入的PLLI好友邀請和長得一模一樣的角色淹沒，完全陷入混亂",
+    "keywords": [
+     "新楓之谷",
+     "PLLI",
+     "好友邀請",
+     "混亂"
+    ],
+    "queries": [
+     "斑比 新楓之谷 好友邀請",
+     "斑比 新楓之谷 別過來"
+    ]
+   }
+  },
+  {
+   "start": 5571,
+   "ko": "메이플에서 천천히 걸어가던 밤비가 봉구를 넣은 닉네임의 플리들과 운영자를 만나 누구냐고 묻는다",
+   "ja": {
+    "summary": "メイプルストーリーでゆっくり歩いていたバンビが、ボング入りのニックネームのPLLIや運営者に出会い「誰だ」と尋ねる",
+    "keywords": [
+     "メイプルストーリー",
+     "運営者",
+     "PLLI",
+     "ニックネーム"
+    ],
+    "queries": [
+     "バンビ メイプル 運営者",
+     "バンビ お前誰だ"
+    ]
+   },
+   "en": {
+    "summary": "While walking slowly in MapleStory, Bamby runs into PLLI with Bonggu-themed nicknames and a GM, asking who they are",
+    "keywords": [
+     "MapleStory",
+     "GM",
+     "PLLI",
+     "nickname"
+    ],
+    "queries": [
+     "Bamby Maple GM",
+     "Bamby who are you"
+    ]
+   },
+   "tw": {
+    "summary": "在新楓之谷慢慢走動的斑比遇到一堆暱稱帶有Bonggu的PLLI和管理員，不禁問對方是誰",
+    "keywords": [
+     "新楓之谷",
+     "管理員",
+     "PLLI",
+     "暱稱"
+    ],
+    "queries": [
+     "斑比 新楓之谷 管理員",
+     "斑比 你是誰"
+    ]
+   }
+  },
+  {
+   "start": 5720,
+   "ko": "밤비가 약초를 찾으러 인내의 숲을 찾다가 아무도 없는 곳에 혼자 남아 쓸쓸해한다",
+   "ja": {
+    "summary": "薬草を探しに忍耐の森へ向かったが、誰もいない場所に1人残されて寂しがる",
+    "keywords": [
+     "メイプルストーリー",
+     "忍耐の森",
+     "道案内",
+     "寂しい"
+    ],
+    "queries": [
+     "バンビ 忍耐の森",
+     "バンビ 道案内"
+    ]
+   },
+   "en": {
+    "summary": "Bamby heads to the Forest of Patience looking for herbs, only to end up alone in an empty map feeling lonely",
+    "keywords": [
+     "MapleStory",
+     "Forest of Patience",
+     "guide",
+     "lonely"
+    ],
+    "queries": [
+     "Bamby Forest of Patience",
+     "Bamby guide"
+    ]
+   },
+   "tw": {
+    "summary": "斑比為了找藥草前往忍耐之森，結果一個人被留在空蕩蕩的地方感到寂寞",
+    "keywords": [
+     "新楓之谷",
+     "忍耐之森",
+     "帶路",
+     "寂寞"
+    ],
+    "queries": [
+     "斑比 忍耐之森",
+     "斑比 帶路"
+    ]
+   }
+  },
+  {
+   "start": 5888,
+   "ko": "똑같이 생긴 캐릭터가 너무 많아 밤비가 자기가 누구인지 못 찾는다",
+   "ja": {
+    "summary": "そっくりなキャラクターが多すぎて、バンビが自分がどれなのか見失ってしまう",
+    "keywords": [
+     "メイプルストーリー",
+     "分身",
+     "混乱",
+     "フクロウ"
+    ],
+    "queries": [
+     "バンビ 俺は誰だ メイプル",
+     "バンビ 俺は何人"
+    ]
+   },
+   "en": {
+    "summary": "There are so many identical characters around that Bamby loses track of which one is actually himself",
+    "keywords": [
+     "MapleStory",
+     "clone",
+     "confusion",
+     "owl"
+    ],
+    "queries": [
+     "Bamby who am I Maple",
+     "Bamby how many"
+    ]
+   },
+   "tw": {
+    "summary": "長得一模一樣的角色實在太多，斑比搞到連自己在哪裡都找不到",
+    "keywords": [
+     "新楓之谷",
+     "分身",
+     "混亂",
+     "貓頭鷹"
+    ],
+    "queries": [
+     "斑比 我是誰 新楓之谷",
+     "斑比 我有幾個"
+    ]
+   }
+  },
+  {
+   "start": 6095,
+   "ko": "길을 못 찾고 헤매던 밤비가 어느새 레벨 31이 되고 메이플이 이렇게 어렵냐고 한다",
+   "ja": {
+    "summary": "道に迷ってウロウロしているうちにレベル31になり、メイプルストーリーがこんなに難しいのかと驚く",
+    "keywords": [
+     "メイプルストーリー",
+     "レベルアップ",
+     "道探し",
+     "31"
+    ],
+    "queries": [
+     "バンビ メイプル レベル31",
+     "バンビ メイプル 難しい"
+    ]
+   },
+   "en": {
+    "summary": "While wandering around lost, Bamby somehow reaches level 31 and exclaims how hard MapleStory is",
+    "keywords": [
+     "MapleStory",
+     "level up",
+     "lost",
+     "31"
+    ],
+    "queries": [
+     "Bamby Maple level 31",
+     "Bamby Maple is hard"
+    ]
+   },
+   "tw": {
+    "summary": "迷路亂晃的斑比不知不覺就升到31等，不禁感嘆新楓之谷怎麼這麼難",
+    "keywords": [
+     "新楓之谷",
+     "升級",
+     "找路",
+     "31"
+    ],
+    "queries": [
+     "斑比 新楓之谷 31等",
+     "斑比 新楓之谷 好難"
+    ]
+   }
+  },
+  {
+   "start": 6595,
+   "ko": "퀘스트를 마친 밤비가 플리들과 같이 사냥하며 자신이 세 보인다고 감탄하다 몬스터가 없다고 한다",
+   "ja": {
+    "summary": "クエストを終えてPLLIと一緒に狩りをし、自分が強そうだと感心するがモンスターがいないと言う",
+    "keywords": [
+     "メイプルストーリー",
+     "狩り",
+     "モンスター",
+     "自動狩り"
+    ],
+    "queries": [
+     "バンビ メイプル 狩り",
+     "バンビ モンスターがいない"
+    ]
+   },
+   "en": {
+    "summary": "After finishing a quest, Bamby hunts with PLLI, admires how strong he looks, then realizes all the monsters are gone",
+    "keywords": [
+     "MapleStory",
+     "hunting",
+     "monster",
+     "auto-hunt"
+    ],
+    "queries": [
+     "Bamby Maple hunting",
+     "Bamby no monsters"
+    ]
+   },
+   "tw": {
+    "summary": "解完任務的斑比和PLLI一起打怪，感嘆自己看起來超強，結果發現怪物都沒了",
+    "keywords": [
+     "新楓之谷",
+     "打怪",
+     "怪物",
+     "自動狩獵"
+    ],
+    "queries": [
+     "斑比 新楓之谷 打怪",
+     "斑比 沒有怪物"
+    ]
+   }
+  },
+  {
+   "start": 6952,
+   "ko": "메이플스토리 사냥 중 퀘스트를 완료하고 아이템을 주워 먹다가 다른 사람이 잡은 것은 못 먹는다는 걸 알게 된다",
+   "ja": {
+    "summary": "メイプルストーリーの狩り中にクエストを完了し、アイテムを拾おうとして他人のドロップ品は取れないと知る",
+    "keywords": [
+     "メイプルストーリー",
+     "クエスト",
+     "狩り",
+     "アイテム"
+    ],
+    "queries": [
+     "バンビ メイプル クエスト",
+     "バンビ メイプル 狩り"
+    ]
+   },
+   "en": {
+    "summary": "During his MapleStory hunt, Bamby finishes a quest and learns while looting that he can’t pick up items dropped by others",
+    "keywords": [
+     "MapleStory",
+     "quest",
+     "hunting",
+     "item"
+    ],
+    "queries": [
+     "Bamby Maple quest",
+     "Bamby Maple hunting"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在新楓之谷打怪時完成任務，撿東西時才知道不能撿別人打掉的戰利品",
+    "keywords": [
+     "新楓之谷",
+     "任務",
+     "打怪",
+     "道具"
+    ],
+    "queries": [
+     "斑比 新楓之谷 任務",
+     "斑比 新楓之谷 打怪"
+    ]
+   }
+  },
+  {
+   "start": 7134,
+   "ko": "메이플스토리 종료 전 다 같이 골뱅이를 치며 인사하고 다음에 메이플에서 밤라인 정모 팬사인회를 하자고 한다",
+   "ja": {
+    "summary": "終了前にみんなで「@」を打って挨拶し、次はメイプルストーリーでバムラインのオフ会サイン会をしようと言う",
+    "keywords": [
+     "メイプルストーリー",
+     "アットマーク",
+     "オフ会",
+     "サイン会"
+    ],
+    "queries": [
+     "バンビ メイプル オフ会",
+     "バンビ メイプル アットマーク"
+    ]
+   },
+   "en": {
+    "summary": "Before logging off, everyone types “@” to say goodbye, and Bamby suggests holding a Bam line fan sign meetup in MapleStory next time",
+    "keywords": [
+     "MapleStory",
+     "at symbol",
+     "meetup",
+     "fan sign"
+    ],
+    "queries": [
+     "Bamby Maple meetup",
+     "Bamby Maple at sign"
+    ]
+   },
+   "tw": {
+    "summary": "結束前大家一起打「@」道別，斑比說下次要在新楓之谷舉辦斑line的線下簽售會",
+    "keywords": [
+     "新楓之谷",
+     "@",
+     "聚會",
+     "簽售會"
+    ],
+    "queries": [
+     "斑比 新楓之谷 聚會",
+     "斑比 新楓之谷 @"
+    ]
+   }
+  },
+  {
+   "start": 7303,
+   "ko": "밤비가 플리와 처음부터 게임하니 정신없지만 재밌었고 혼자가 아니었던 것 같다고 소감을 말한다",
+   "ja": {
+    "summary": "PLLIと最初からゲームができて慌ただしかったけど楽しく、1人じゃなかった気がすると感想を話す",
+    "keywords": [
+     "感想",
+     "気疲れ",
+     "メイプルストーリー",
+     "PLLI"
+    ],
+    "queries": [
+     "バンビ PLLIも気疲れ",
+     "バンビ 1人配信 感想"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reflects that starting the game from scratch with PLLI was hectic yet fun, and made him feel like he wasn’t alone",
+    "keywords": [
+     "reflection",
+     "drained",
+     "MapleStory",
+     "PLLI"
+    ],
+    "queries": [
+     "Bamby PLLI drained",
+     "Bamby solo live thoughts"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說和PLLI從頭開始玩遊戲雖然混亂但很好玩，覺得今天好像不是自己一個人",
+    "keywords": [
+     "心得",
+     "心累",
+     "新楓之谷",
+     "PLLI"
+    ],
+    "queries": [
+     "斑比 PLLI也心累",
+     "斑比 獨自直播 心得"
+    ]
+   }
+  },
+  {
+   "start": 7376,
+   "ko": "추천곡으로 서영은의 혼자가 아닌 나 커버를 들려주며 방송을 마치고 집에 가서 일본어 수업을 한다고 한다",
+   "ja": {
+    "summary": "おすすめ曲としてソ・ヨンウンの「Not Alone」カバーを流して配信を終え、帰ったら日本語の授業があると言う",
+    "keywords": [
+     "おすすめ曲",
+     "Not Alone",
+     "日本語の授業",
+     "オベンアル"
+    ],
+    "queries": [
+     "バンビ Not Alone",
+     "バンビ 日本語の授業"
+    ]
+   },
+   "en": {
+    "summary": "Bamby ends the stream by playing his cover of Seo Young-eun’s “Not Alone” as the recommended song, adding he has a Japanese class at home",
+    "keywords": [
+     "recommended song",
+     "Not Alone",
+     "Japanese class"
+    ],
+    "queries": [
+     "Bamby Not Alone",
+     "Bamby Japanese class"
+    ]
+   },
+   "tw": {
+    "summary": "斑比推薦了徐英恩《不是只有我一人》的翻唱作為結尾曲，並說回家後還要上日文課",
+    "keywords": [
+     "推薦曲",
+     "不是只有我一人",
+     "日文課"
+    ],
+    "queries": [
+     "斑比 不是只有我一人",
+     "斑比 日文課"
     ]
    }
   }

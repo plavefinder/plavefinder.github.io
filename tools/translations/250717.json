@@ -1,0 +1,2433 @@
+{
+ "videoId": "hOsebmnvvlI",
+ "date": "2025-07-17",
+ "episodes": [
+  {
+   "start": 142,
+   "ko": "은호가 플리준달 추억을 꺼내며 다 같이 봤는데 왜 혼자 본 척하냐고 밤비를 놀린다",
+   "ja": {
+    "summary": "ウノがプリジュンダルの思い出を語り、一緒に見たのになぜ一人で見たふりをするのかとバンビをからかう",
+    "keywords": [
+     "プリジュンダル",
+     "PL:RADIO",
+     "勘違い",
+     "思い出"
+    ],
+    "queries": [
+     "バンビ ウノ プリジュンダル",
+     "ハミン プリジュンダル 思い出"
+    ]
+   },
+   "en": {
+    "summary": "Eunho brings up PLLI-jundal memories and teases Bamby for acting like he watched it alone when they watched together",
+    "keywords": [
+     "PLLI-jundal",
+     "PL:RADIO",
+     "misunderstanding",
+     "memory"
+    ],
+    "queries": [
+     "Bamby Eunho PLLI-jundal",
+     "Hamin PLLI-jundal"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎提起PLLI-jundal的回憶，並嘲笑斑比明明一起看了卻裝成自己看",
+    "keywords": [
+     "PLLI-jundal",
+     "PL:RADIO",
+     "誤會",
+     "回憶"
+    ],
+    "queries": [
+     "斑比 銀虎 PLLI-jundal",
+     "河玟 PLLI-jundal"
+    ]
+   }
+  },
+  {
+   "start": 206,
+   "ko": "밤비가 비 때문에 우중런 계획을 취소하고 실내에서 근력운동으로 대체했다고 한다",
+   "ja": {
+    "summary": "バンビが雨で雨中ランの計画を中止し、室内の筋トレに切り替えたと話す",
+    "keywords": [
+     "雨中ラン",
+     "ランニング",
+     "大雨注意報",
+     "筋トレ"
+    ],
+    "queries": [
+     "バンビ 雨中ラン 中止",
+     "バンビ 筋トレ 代わり"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he canceled his rainy-day run plan due to heavy rain and switched to indoor weight training",
+    "keywords": [
+     "rain run",
+     "running",
+     "heavy rain",
+     "weight training"
+    ],
+    "queries": [
+     "Bamby rain run canceled",
+     "Bamby indoor workout"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說因為下大雨取消了雨中跑步計畫，改在室內做重訓",
+    "keywords": [
+     "雨中跑",
+     "跑步",
+     "豪雨特報",
+     "重訓"
+    ],
+    "queries": [
+     "斑比 取消雨中跑",
+     "斑比 室內重訓"
+    ]
+   }
+  },
+  {
+   "start": 266,
+   "ko": "은호가 오늘이 목요일이 맞냐고 묻자 밤비가 금요일이라고 우겨 셋이 요일을 헷갈린다",
+   "ja": {
+    "summary": "ウノが今日は木曜日かと尋ねるとバンビが金曜日だと言い張り、3人で曜日がごちゃ混ぜになる",
+    "keywords": [
+     "曜日勘違い",
+     "木曜日",
+     "金曜日",
+     "近況"
+    ],
+    "queries": [
+     "ウノ 木曜日ですよね",
+     "バンビ 金曜日 勘違い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho asks if today is Thursday, Bamby insists it is Friday, and all three get confused about the day",
+    "keywords": [
+     "wrong day",
+     "Thursday",
+     "Friday",
+     "update"
+    ],
+    "queries": [
+     "Eunho asks Thursday",
+     "Bamby Friday confusion"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎問今天是不是星期四，斑比堅持是星期五，三個人都搞混星期幾",
+    "keywords": [
+     "搞錯星期",
+     "星期四",
+     "星期五",
+     "近況"
+    ],
+    "queries": [
+     "銀虎 問星期四",
+     "斑比 搞錯星期五"
+    ]
+   }
+  },
+  {
+   "start": 306,
+   "ko": "하민이 오리콘 주간 합산과 빌보드 재팬 핫 100 등 1위 소식을 전하며 플리에게 감사한다",
+   "ja": {
+    "summary": "ハミンがオリコン週間合算やBillboard JAPAN Hot 100など1位の知らせを伝え、PLLIに感謝する",
+    "keywords": [
+     "オリコン1位",
+     "BillboardJAPAN",
+     "かくれんぼ",
+     "受賞感想"
+    ],
+    "queries": [
+     "ハミン オリコン1位 発表",
+     "ウノ Billboard 1位"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares news of topping Oricon weekly combined singles and Billboard Japan Hot 100, thanking PLLI",
+    "keywords": [
+     "Oricon #1",
+     "Billboard Japan",
+     "Hide and Seek",
+     "speech"
+    ],
+    "queries": [
+     "Hamin Oricon #1 news",
+     "Eunho Billboard #1"
+    ]
+   },
+   "tw": {
+    "summary": "河玟傳達登上Oricon週榜綜合單曲及Billboard Japan Hot 100等第一名的消息，並感謝PLLI",
+    "keywords": [
+     "Oricon第一",
+     "BillboardJapan",
+     "捉迷藏",
+     "得獎感言"
+    ],
+    "queries": [
+     "河玟 宣布Oricon第一",
+     "銀虎 Billboard第一"
+    ]
+   }
+  },
+  {
+   "start": 488,
+   "ko": "밤비가 카쿠렌보 녹음 비하인드에서 답답해서 상의를 탈의했다고 해명한다",
+   "ja": {
+    "summary": "バンビが「かくれんぼ」のレコーディング裏話で、息苦しくて上半身裸になったと弁明する",
+    "keywords": [
+     "上裸",
+     "レコーディング裏話",
+     "かくれんぼ",
+     "バルクアップ"
+    ],
+    "queries": [
+     "バンビ レコーディング 上裸 弁明",
+     "バンビ 服脱いだ理由"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains in the “Hide and Seek” recording story that he took off his shirt because he felt stifled",
+    "keywords": [
+     "shirtless",
+     "recording behind",
+     "Hide and Seek",
+     "bulk up"
+    ],
+    "queries": [
+     "Bamby shirtless recording",
+     "Bamby explains shirtless"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在《捉迷藏》錄音幕後解釋，是因為覺得太悶熱才脫掉上衣",
+    "keywords": [
+     "脫上衣",
+     "錄音幕後",
+     "捉迷藏",
+     "增肌"
+    ],
+    "queries": [
+     "斑比 錄音脫上衣",
+     "斑比 脫衣理由"
+    ]
+   }
+  },
+  {
+   "start": 546,
+   "ko": "밤비가 녹음 비하인드에서 맘마 좀 그만 먹으라고 한 은호에게 버릇이 없다고 한다",
+   "ja": {
+    "summary": "レコーディング裏話で「ご飯ばかり食べるな」と言ったウノに、バンビが礼儀がないとツッコむ",
+    "keywords": [
+     "レコーディング裏話",
+     "ご飯",
+     "ずるい"
+    ],
+    "queries": [
+     "バンビ ウノ 礼儀がない",
+     "ウノ ずるい 弁明"
+    ]
+   },
+   "en": {
+    "summary": "Bamby calls Eunho rude for telling him to stop eating so much food in the recording behind-the-scenes",
+    "keywords": [
+     "recording behind",
+     "food",
+     "sneaky"
+    ],
+    "queries": [
+     "Bamby calls Eunho rude",
+     "Eunho sneaky excuse"
+    ]
+   },
+   "tw": {
+    "summary": "斑比吐槽在錄音幕後叫他別再吃飯的銀虎很沒禮貌",
+    "keywords": [
+     "錄音幕後",
+     "吃飯",
+     "小氣"
+    ],
+    "queries": [
+     "斑比 說銀虎沒禮貌",
+     "銀虎 狡猾解釋"
+    ]
+   }
+  },
+  {
+   "start": 641,
+   "ko": "밤비가 4세대 MC를 하겠다고 나서자 은호가 5세대라고 막고 예준의 계산이 칼이라고 말한다",
+   "ja": {
+    "summary": "第4世代MCをやると言い出したバンビにウノが第5世代だと止め、イェジュンの計算が完璧だと話す",
+    "keywords": [
+     "MC",
+     "Weverse",
+     "第4世代MC"
+    ],
+    "queries": [
+     "バンビ 第4世代 MC",
+     "ウノ イェジュン 計算"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby claims the 4th-gen MC spot, Eunho says he’s 5th-gen and praises Yejun’s sharp calculations",
+    "keywords": [
+     "MC",
+     "Weverse",
+     "4th-gen MC"
+    ],
+    "queries": [
+     "Bamby 4th gen MC",
+     "Eunho Yejun sharp"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說要當四代MC被銀虎擋下說他是五代，並說藝俊算得非常準",
+    "keywords": [
+     "MC",
+     "Weverse",
+     "四代MC"
+    ],
+    "queries": [
+     "斑比 四代MC",
+     "銀虎 藝俊 算得準"
+    ]
+   }
+  },
+  {
+   "start": 772,
+   "ko": "하민이 A to T JAPAN에서 예준이 한 '다이죠부 자나이요' 삑사리를 언급하며 웃는다",
+   "ja": {
+    "summary": "ハミンが「A to T JAPAN」でイェジュンが放った「大丈夫じゃないよ」の音外しを思い出して笑う",
+    "keywords": [
+     "大丈夫じゃないよ",
+     "音外し",
+     "モノマネ"
+    ],
+    "queries": [
+     "ハミン イェジュン 大丈夫じゃないよ",
+     "バンビ じゃないよ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin laughs recalling Yejun’s voice crack saying “daijoubu janaiyo” on A to T JAPAN",
+    "keywords": [
+     "daijoubu janaiyo",
+     "voice crack",
+     "impression"
+    ],
+    "queries": [
+     "Hamin Yejun voice crack",
+     "Bamby janaiyo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟笑著提到藝俊在《A to T JAPAN》裡說「daijoubu janaiyo」破音的片段",
+    "keywords": [
+     "daijoubu janaiyo",
+     "破音",
+     "模仿聲音"
+    ],
+    "queries": [
+     "河玟 藝俊 破音",
+     "斑比 janaiyo"
+    ]
+   }
+  },
+  {
+   "start": 806,
+   "ko": "멤버들이 재중 선배님 집에 초대받아 매콤 짜장밥을 먹고 팔씨름을 했다고 한다",
+   "ja": {
+    "summary": "メンバーがジェジュン先輩の家に招かれてピリ辛ジャジャンご飯を食べ、腕相撲をしたと話す",
+    "keywords": [
+     "ジェジュン",
+     "ジャジャンご飯",
+     "腕相撲",
+     "裏話"
+    ],
+    "queries": [
+     "ハミン ジェジュン 腕相撲",
+     "バンビ ピリ辛 ジャジャンご飯"
+    ]
+   },
+   "en": {
+    "summary": "The members share visiting Jaejoong’s house, eating spicy jjajang rice, and arm wrestling him",
+    "keywords": [
+     "Jaejoong",
+     "jjajang rice",
+     "arm wrestling",
+     "behind story"
+    ],
+    "queries": [
+     "Hamin Jaejoong arm wrestling",
+     "Bamby spicy jjajang"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享受邀到在中前輩家吃辣炸醬飯，還跟前輩比腕力",
+    "keywords": [
+     "在中",
+     "炸醬飯",
+     "比腕力",
+     "幕後"
+    ],
+    "queries": [
+     "河玟 在中 比腕力",
+     "斑比 辣炸醬飯"
+    ]
+   }
+  },
+  {
+   "start": 903,
+   "ko": "은호가 재중 선배님께 한 번 더 안아달라고 해서 두 번 안겼다고 한다",
+   "ja": {
+    "summary": "ウノがジェジュン先輩にもう一度ハグしてほしいと頼み、2回抱きしめてもらったと話す",
+    "keywords": [
+     "ジェジュン",
+     "ハグ",
+     "愛嬌"
+    ],
+    "queries": [
+     "ウノ ジェジュン 2回ハグ",
+     "ウノ ハグお願い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares asking Jaejoong for one more hug and getting hugged twice",
+    "keywords": [
+     "Jaejoong",
+     "hug",
+     "aegyo"
+    ],
+    "queries": [
+     "Eunho Jaejoong two hugs",
+     "Eunho asks hug"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說拜託在中前輩再抱一次，結果被前輩抱了兩次",
+    "keywords": [
+     "在中",
+     "擁抱",
+     "撒嬌"
+    ],
+    "queries": [
+     "銀虎 在中 抱兩次",
+     "銀虎 討抱"
+    ]
+   }
+  },
+  {
+   "start": 915,
+   "ko": "하민이 YOUR IDOL 챌린지 안무를 먼저 따서 알려주고 작곡즈가 돋보이게 구성했다고 한다",
+   "ja": {
+    "summary": "ハミンが「YOUR IDOL」チャレンジの振付を先に覚えて教え、作曲ズが目立つように構成したと話す",
+    "keywords": [
+     "YOUR IDOL",
+     "チャレンジ",
+     "ダンラズ",
+     "振付"
+    ],
+    "queries": [
+     "ハミン YOUR IDOL 振付",
+     "ウノ ハミン 褒める"
+    ]
+   },
+   "en": {
+    "summary": "Hamin learned the “YOUR IDOL” challenge first to teach it and designed it so the composer line stands out",
+    "keywords": [
+     "YOUR IDOL",
+     "challenge",
+     "Danlaz",
+     "choreography"
+    ],
+    "queries": [
+     "Hamin YOUR IDOL dance",
+     "Eunho praises Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "河玟先扒好《YOUR IDOL》挑戰的舞蹈教大家，並刻意編排讓作曲組更突出",
+    "keywords": [
+     "YOUR IDOL",
+     "挑戰",
+     "Danlaz",
+     "編舞"
+    ],
+    "queries": [
+     "河玟 YOUR IDOL 編舞",
+     "銀虎 稱讚河玟"
+    ]
+   }
+  },
+  {
+   "start": 1043,
+   "ko": "밤비가 YOUR IDOL 챌린지에서 예준이 한쪽 손만 뻗다가 팔이 길어졌다고 한다",
+   "ja": {
+    "summary": "バンビが「YOUR IDOL」チャレンジでイェジュンが片手ばかり伸ばして腕が長くなったと話す",
+    "keywords": [
+     "YOUR IDOL",
+     "腕の長さ",
+     "チャレンジ"
+    ],
+    "queries": [
+     "バンビ イェジュン 腕 長くなる",
+     "バンビ チャレンジ 裏話"
+    ]
+   },
+   "en": {
+    "summary": "Bamby jokes that Yejun’s arm grew longer from stretching only one side during the “YOUR IDOL” challenge",
+    "keywords": [
+     "YOUR IDOL",
+     "arm length",
+     "challenge"
+    ],
+    "queries": [
+     "Bamby Yejun long arm",
+     "Bamby challenge story"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說藝俊在《YOUR IDOL》挑戰中一直伸同一隻手，結果手臂變長了",
+    "keywords": [
+     "YOUR IDOL",
+     "手臂長度",
+     "挑戰"
+    ],
+    "queries": [
+     "斑比 藝俊 手變長",
+     "斑比 挑戰幕後"
+    ]
+   }
+  },
+  {
+   "start": 1082,
+   "ko": "은호가 펍지 콜라보에 자신의 기여도가 크다고 자랑하며 배그와 사격의 차이를 설명한다",
+   "ja": {
+    "summary": "ウノがPUBGコラボへの自分の貢献度を自慢し、PUBGと実銃射撃の違いを説明する",
+    "keywords": [
+     "PUBG",
+     "バトルグラウンド",
+     "射撃",
+     "貢献度"
+    ],
+    "queries": [
+     "ウノ PUBG 貢献度",
+     "ウノ PUBG 本気"
+    ]
+   },
+   "en": {
+    "summary": "Eunho brags about his contribution to the PUBG collab and explains the difference between PUBG and shooting",
+    "keywords": [
+     "PUBG",
+     "Battlegrounds",
+     "shooting",
+     "contribution"
+    ],
+    "queries": [
+     "Eunho PUBG contribution",
+     "Eunho loves PUBG"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎炫耀自己對PUBG合作的貢獻度很大，並解釋吃雞跟射擊的不同",
+    "keywords": [
+     "PUBG",
+     "絕地求生",
+     "吃雞",
+     "射擊"
+    ],
+    "queries": [
+     "銀虎 PUBG 貢獻度",
+     "銀虎 吃雞 真心"
+    ]
+   }
+  },
+  {
+   "start": 1164,
+   "ko": "은호가 배그는 총소리에 쫄지 않는 게 중요하다며 총을 맞았을 때 대처법을 설명한다",
+   "ja": {
+    "summary": "ウノがPUBGは銃声にビビらないことが大事だと言い、撃たれた時の対処法を説明する",
+    "keywords": [
+     "PUBG",
+     "銃声",
+     "ビビらない",
+     "ブリーフィング"
+    ],
+    "queries": [
+     "ウノ PUBG ビビらない",
+     "ウノ PUBG 対処法"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says not flinching at gunshots is key in PUBG and explains how to react when shot",
+    "keywords": [
+     "PUBG",
+     "gunshots",
+     "no fear",
+     "briefing"
+    ],
+    "queries": [
+     "Eunho PUBG gunshots",
+     "Eunho PUBG tips"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說玩絕地求生最重要的是不怕槍聲，並解釋中彈時的應對方法",
+    "keywords": [
+     "吃雞",
+     "槍聲",
+     "別怕",
+     "報點"
+    ],
+    "queries": [
+     "銀虎 吃雞 不怕槍聲",
+     "銀虎 吃雞 應對法"
+    ]
+   }
+  },
+  {
+   "start": 1258,
+   "ko": "하민이 총소리 효과음을 완벽하게 내자 은호가 제작진이 튼 줄 알았다고 놀란다",
+   "ja": {
+    "summary": "ハミンが銃声の効果音を完璧にマネし、ウノがスタッフが流したのかと思ったと驚く",
+    "keywords": [
+     "銃声",
+     "効果音",
+     "サプレッサー",
+     "モノマネ"
+    ],
+    "queries": [
+     "ハミン 銃声 モノマネ",
+     "ウノ 唾飛ばすな"
+    ]
+   },
+   "en": {
+    "summary": "Hamin nails gunshot sound effects so well that Eunho thought the staff played an audio clip",
+    "keywords": [
+     "gunshot",
+     "sound effect",
+     "silencer",
+     "impression"
+    ],
+    "queries": [
+     "Hamin gunshot impression",
+     "Eunho don’t spit"
+    ]
+   },
+   "tw": {
+    "summary": "河玟完美模仿槍聲效果音，讓銀虎驚訝以為是工作人員放的音效",
+    "keywords": [
+     "槍聲",
+     "音效",
+     "消音器",
+     "模仿聲音"
+    ],
+    "queries": [
+     "河玟 模仿槍聲",
+     "銀虎 別噴口水"
+    ]
+   }
+  },
+  {
+   "start": 1355,
+   "ko": "밤비가 피시방에서 라면 먹으며 게임하고 싶다고 하며 서든어택 추억을 이야기한다",
+   "ja": {
+    "summary": "バンビがネカフェでラーメンを食べながらゲームしたいと言い、サドンアタックの思い出を語る",
+    "keywords": [
+     "ネカフェ",
+     "ラーメン",
+     "サドンアタック",
+     "ゲーム"
+    ],
+    "queries": [
+     "バンビ ネカフェ ラーメン",
+     "ハミン サドンアタック"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he wants to eat ramen at a PC bang while gaming and shares Sudden Attack memories",
+    "keywords": [
+     "PC bang",
+     "ramen",
+     "Sudden Attack",
+     "gaming"
+    ],
+    "queries": [
+     "Bamby PC bang ramen",
+     "Hamin Sudden Attack"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說想去網咖邊吃泡麵邊打遊戲，並聊起Sudden Attack的回憶",
+    "keywords": [
+     "網咖",
+     "泡麵",
+     "SuddenAttack",
+     "遊戲"
+    ],
+    "queries": [
+     "斑比 網咖 泡麵",
+     "河玟 Sudden Attack"
+    ]
+   }
+  },
+  {
+   "start": 1420,
+   "ko": "은호가 펍지 관계자에게 스킨을 만들어달라고 영상편지를 보내며 멤버별 특징을 꼽는다",
+   "ja": {
+    "summary": "ウノがPUBG関係者にスキンを作ってほしいとビデオレターを送り、メンバー別の特徴を挙げる",
+    "keywords": [
+     "PUBG",
+     "スキン",
+     "ビデオレター",
+     "レッドドット"
+    ],
+    "queries": [
+     "ウノ PUBG スキン 要望",
+     "ウノ 眼光 レッドドット"
+    ]
+   },
+   "en": {
+    "summary": "Eunho sends a video message asking PUBG for PLAVE skins and lists each member’s special traits",
+    "keywords": [
+     "PUBG",
+     "skin",
+     "video message",
+     "red dot"
+    ],
+    "queries": [
+     "Eunho PUBG skin request",
+     "Eunho red dot eyes"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎向PUBG相關人員發影片信請求出造型，並點出成員們各自的特徵",
+    "keywords": [
+     "PUBG",
+     "造型",
+     "影片信",
+     "紅點瞄準鏡"
+    ],
+    "queries": [
+     "銀虎 請求PUBG造型",
+     "銀虎 紅點"
+    ]
+   }
+  },
+  {
+   "start": 1522,
+   "ko": "밤비가 배그에 멤버별 능력치와 발차기를 넣자는 아이디어를 내자 은호가 밸런스를 걱정한다",
+   "ja": {
+    "summary": "バンビがPUBGにメンバー別の能力値とキックを入れようと提案し、ウノがバランスを心配する",
+    "keywords": [
+     "PUBG",
+     "能力値",
+     "キック",
+     "課金"
+    ],
+    "queries": [
+     "バンビ PUBG 能力値",
+     "ハミン 脅迫"
+    ]
+   },
+   "en": {
+    "summary": "Bamby pitches giving members unique stats and kicks in PUBG, while Eunho worries about game balance",
+    "keywords": [
+     "PUBG",
+     "stats",
+     "kick",
+     "spending"
+    ],
+    "queries": [
+     "Bamby PUBG stats idea",
+     "Hamin blackmail joke"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提議在吃雞加入成員專屬能力值與踢擊，讓銀虎擔心遊戲平衡",
+    "keywords": [
+     "吃雞",
+     "能力值",
+     "踢擊",
+     "課金"
+    ],
+    "queries": [
+     "斑比 吃雞 能力值",
+     "河玟 威脅課金"
+    ]
+   }
+  },
+  {
+   "start": 1659,
+   "ko": "밤비가 생일 커버곡 혼자가 아닌 나를 고른 이유와 서영은 선배님도 플레이브 노래를 커버했던 인연을 전한다",
+   "ja": {
+    "summary": "バンビが誕生日カバーに「一人じゃない私」を選んだ理由と、ソ・ヨンウン先輩がPLAVE曲をカバーした縁を語る",
+    "keywords": [
+     "一人じゃない私",
+     "カバー曲",
+     "誕生日",
+     "ソ・ヨンウン"
+    ],
+    "queries": [
+     "バンビ 一人じゃない私 理由",
+     "バンビ ソ・ヨンウン 縁"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares why he picked “I Am Not Alone” and notes Seo Young-eun also covered a PLAVE song",
+    "keywords": [
+     "I Am Not Alone",
+     "cover song",
+     "birthday",
+     "Seo Young-eun"
+    ],
+    "queries": [
+     "Bamby cover reason",
+     "Bamby Seo Young-eun tie"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享生日翻唱選《不是只有我一人》的原因，並提到徐英恩前輩也曾翻唱PLAVE歌曲的緣分",
+    "keywords": [
+     "不是只有我一人",
+     "翻唱",
+     "生日",
+     "徐英恩"
+    ],
+    "queries": [
+     "斑比 不是只有我一人 原因",
+     "斑比 徐英恩 緣分"
+    ]
+   }
+  },
+  {
+   "start": 1782,
+   "ko": "하민이 노아와 은호가 웬디 선배님 라디오에 출연한다고 알리자 은호가 밤비의 리액션을 지적한다",
+   "ja": {
+    "summary": "ハミンがノアとウノのウェンディ先輩ラジオ出演を告知すると、ウノがバンビのリアクションを指摘する",
+    "keywords": [
+     "ウェンディ",
+     "ラジオ",
+     "リアクション",
+     "パッシブ"
+    ],
+    "queries": [
+     "ウノ バンビ リアクション 指摘",
+     "ハミン ラジオ 宣伝"
+    ]
+   },
+   "en": {
+    "summary": "Hamin announces Noah and Eunho will appear on Wendy’s radio show, and Eunho calls out Bamby’s flat reaction",
+    "keywords": [
+     "Wendy",
+     "radio",
+     "reaction",
+     "passive"
+    ],
+    "queries": [
+     "Eunho calls out Bamby",
+     "Hamin radio promo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟宣傳諾亞和銀虎將出演Wendy前輩的廣播，結果銀虎吐槽斑比的反應很敷衍",
+    "keywords": [
+     "Wendy",
+     "廣播",
+     "反應",
+     "被動技能"
+    ],
+    "queries": [
+     "銀虎 吐槽斑比反應",
+     "河玟 廣播宣傳"
+    ]
+   }
+  },
+  {
+   "start": 1825,
+   "ko": "멤버들이 한 달 남은 콘서트에 역대급 무대가 많다며 스포는 참겠다고 한다",
+   "ja": {
+    "summary": "メンバーが残り1か月のコンサートに歴代級のステージが多いと話し、ネタバレは我慢すると言う",
+    "keywords": [
+     "コンサート",
+     "ネタバレ",
+     "ドレスコード",
+     "練習"
+    ],
+    "queries": [
+     "ハミン コンサート ネタバレ",
+     "ウノ 歴代級 コンサート"
+    ]
+   },
+   "en": {
+    "summary": "Members tease that next month’s concert is packed with legendary stages while holding back spoilers",
+    "keywords": [
+     "concert",
+     "spoiler",
+     "dress code",
+     "practice"
+    ],
+    "queries": [
+     "Hamin concert spoiler",
+     "Eunho legendary concert"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說剩一個月的演唱會有很多歷代級舞台，但會忍住不爆雷",
+    "keywords": [
+     "演唱會",
+     "爆雷",
+     "穿搭主題",
+     "練習"
+    ],
+    "queries": [
+     "河玟 演唱會 爆雷",
+     "銀虎 歷代級 演唱會"
+    ]
+   }
+  },
+  {
+   "start": 1940,
+   "ko": "하민이 YOUR IDOL 안무를 가르쳐주다 가사 'Be'를 'Keep'이라고 틀려 은호에게 지적당한다",
+   "ja": {
+    "summary": "ハミンが「YOUR IDOL」の振付を教える中、歌詞の「Be」を「Keep」と間違えてウノに指摘される",
+    "keywords": [
+     "YOUR IDOL",
+     "振付",
+     "歌詞ミス"
+    ],
+    "queries": [
+     "ハミン 歌詞 指摘",
+     "ウノ Be your idol"
+    ]
+   },
+   "en": {
+    "summary": "While teaching “YOUR IDOL” choreography, Hamin misreads “Be” as “Keep” and gets corrected by Eunho",
+    "keywords": [
+     "YOUR IDOL",
+     "choreography",
+     "lyric mistake"
+    ],
+    "queries": [
+     "Hamin lyric mistake",
+     "Eunho Be your idol"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教《YOUR IDOL》編舞時把歌詞「Be」說成「Keep」，被銀虎抓包指正",
+    "keywords": [
+     "YOUR IDOL",
+     "編舞",
+     "歌詞口誤"
+    ],
+    "queries": [
+     "河玟 歌詞指正",
+     "銀虎 Be your idol"
+    ]
+   }
+  },
+  {
+   "start": 2041,
+   "ko": "은호가 YOUR IDOL 독무를 멋지게 추고 밤비는 안무를 까먹어 당황한다",
+   "ja": {
+    "summary": "ウノが「YOUR IDOL」のソロダンスをかっこよく踊り、バンビは振付を忘れて戸惑う",
+    "keywords": [
+     "YOUR IDOL",
+     "ソロダンス",
+     "振付",
+     "リハーサル"
+    ],
+    "queries": [
+     "ウノ YOUR IDOL ソロ",
+     "バンビ 振付 忘れる"
+    ]
+   },
+   "en": {
+    "summary": "Eunho nails his “YOUR IDOL” solo dance, while Bamby panics after forgetting the choreography",
+    "keywords": [
+     "YOUR IDOL",
+     "solo dance",
+     "choreography",
+     "rehearsal"
+    ],
+    "queries": [
+     "Eunho solo dance",
+     "Bamby forgets dance"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎帥氣跳完《YOUR IDOL》獨舞，斑比卻因為忘記舞步而慌張",
+    "keywords": [
+     "YOUR IDOL",
+     "獨舞",
+     "編舞",
+     "彩排"
+    ],
+    "queries": [
+     "銀虎 YOUR IDOL 獨舞",
+     "斑比 忘記舞步"
+    ]
+   }
+  },
+  {
+   "start": 2240,
+   "ko": "밤비가 은호에게 안무를 배우고 성공하자 은호가 유령처럼 설명한 것을 웃는다",
+   "ja": {
+    "summary": "バンビがウノから振付を教わって成功し、ウノが幽霊のように説明したことを笑う",
+    "keywords": [
+     "YOUR IDOL",
+     "ダンスレッスン",
+     "滞空時間"
+    ],
+    "queries": [
+     "ウノ バンビ ダンス教える",
+     "バンビ 幽霊 説明"
+    ]
+   },
+   "en": {
+    "summary": "Bamby learns the move from Eunho and succeeds, then laughs about Eunho explaining it like a ghost",
+    "keywords": [
+     "YOUR IDOL",
+     "dance lesson",
+     "airtime"
+    ],
+    "queries": [
+     "Eunho teaches Bamby",
+     "Bamby ghost explanation"
+    ]
+   },
+   "tw": {
+    "summary": "斑比向銀虎學舞並成功跳出來，接著笑銀虎剛剛解釋得像鬼一樣",
+    "keywords": [
+     "YOUR IDOL",
+     "舞蹈教學",
+     "滯空時間"
+    ],
+    "queries": [
+     "銀虎 教斑比跳舞",
+     "斑比 鬼解釋"
+    ]
+   }
+  },
+  {
+   "start": 2429,
+   "ko": "은호가 자작랩 가사 의미를 설명하느라 흐름을 끊자 밤비가 시간 벌기냐고 따진다",
+   "ja": {
+    "summary": "ウノが自作ラップの歌詞の意味を説明して流れを止めると、バンビが時間稼ぎかとツッコむ",
+    "keywords": [
+     "BUT YOUR IDOL",
+     "歌詞解釈",
+     "仮想",
+     "現実"
+    ],
+    "queries": [
+     "ウノ 仮想 現実 説明",
+     "バンビ 時間稼ぎ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho interrupts the flow to explain his self-written rap lyrics, and Bamby accuses him of stalling",
+    "keywords": [
+     "BUT YOUR IDOL",
+     "lyric meaning",
+     "virtual",
+     "reality"
+    ],
+    "queries": [
+     "Eunho lyric explanation",
+     "Bamby stalling joke"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎一直解釋自創饒舌歌詞的含義打斷節奏，被斑比吐槽是不是在拖時間",
+    "keywords": [
+     "BUT YOUR IDOL",
+     "歌詞解析",
+     "虛擬",
+     "現實"
+    ],
+    "queries": [
+     "銀虎 解釋虛擬現實",
+     "斑比 拖時間"
+    ]
+   }
+  },
+  {
+   "start": 2713,
+   "ko": "하민이 크럼핑 안무를 즉석에서 선보이자 은호가 관성을 무시했다며 감탄한다",
+   "ja": {
+    "summary": "ハミンがクランプの振付を即興で披露し、ウノが慣性を無視していると感心する",
+    "keywords": [
+     "クランプ",
+     "振付",
+     "慣性",
+     "自作ラップ"
+    ],
+    "queries": [
+     "ハミン クランプ 振付",
+     "ウノ 慣性 無視"
+    ]
+   },
+   "en": {
+    "summary": "Hamin unveils the krump choreography on the spot, leaving Eunho amazed at how it defies inertia",
+    "keywords": [
+     "krumping",
+     "choreography",
+     "inertia",
+     "self-written rap"
+    ],
+    "queries": [
+     "Hamin krump dance",
+     "Eunho defies inertia"
+    ]
+   },
+   "tw": {
+    "summary": "河玟即興展示Krumping編舞，讓銀虎驚嘆這簡直無視慣性",
+    "keywords": [
+     "Krumping",
+     "編舞",
+     "慣性",
+     "自創饒舌"
+    ],
+    "queries": [
+     "河玟 Krumping 編舞",
+     "銀虎 無視慣性"
+    ]
+   }
+  },
+  {
+   "start": 2769,
+   "ko": "하민이 드르륵 같은 의성어로 크럼핑 안무를 한 동작씩 은호와 밤비에게 가르친다",
+   "ja": {
+    "summary": "ハミンが擬音を使いながらクランプの振付を一動作ずつウノとバンビに教える",
+    "keywords": [
+     "クランプ",
+     "レッスン",
+     "擬音",
+     "BUT YOUR IDOL"
+    ],
+    "queries": [
+     "ハミン クランプ レッスン",
+     "ハミン ドゥルルク"
+    ]
+   },
+   "en": {
+    "summary": "Hamin breaks down the krump choreography step-by-step for Eunho and Bamby using sound effects",
+    "keywords": [
+     "krumping",
+     "lesson",
+     "sound effects",
+     "BUT YOUR IDOL"
+    ],
+    "queries": [
+     "Hamin krump lesson",
+     "Hamin sound effects"
+    ]
+   },
+   "tw": {
+    "summary": "河玟用擬聲詞一步步教銀虎和斑比Krumping編舞",
+    "keywords": [
+     "Krumping",
+     "教學",
+     "擬聲詞",
+     "BUT YOUR IDOL"
+    ],
+    "queries": [
+     "河玟 Krumping 教學",
+     "河玟 擬聲詞"
+    ]
+   }
+  },
+  {
+   "start": 3156,
+   "ko": "하민의 빠른 랩 박자 안무에 은호와 밤비가 뇌가 아프다며 힘들어한다",
+   "ja": {
+    "summary": "ハミンの高速ラップの振付に、ウノとバンビが脳が痛いと苦戦する",
+    "keywords": [
+     "振付",
+     "クランプ",
+     "リズム",
+     "脳が痛い"
+    ],
+    "queries": [
+     "ウノ 脳が痛い",
+     "バンビ 脳が小さくなる"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Bamby struggle with Hamin’s fast-paced rap choreography, saying their brains hurt",
+    "keywords": [
+     "choreography",
+     "krumping",
+     "rhythm",
+     "brain freeze"
+    ],
+    "queries": [
+     "Eunho brain hurts",
+     "Bamby shrinking brain"
+    ]
+   },
+   "tw": {
+    "summary": "面對河玟超快節奏的饒舌編舞，銀虎和斑比喊說腦袋好痛",
+    "keywords": [
+     "編舞",
+     "Krumping",
+     "節奏",
+     "腦袋痛"
+    ],
+    "queries": [
+     "銀虎 腦袋痛",
+     "斑比 腦袋變小"
+    ]
+   }
+  },
+  {
+   "start": 3324,
+   "ko": "은호가 하민의 정성에 공식적으로 풀 버전 무대를 약속하자 밤비가 펍지를 걸라고 한다",
+   "ja": {
+    "summary": "ウノがハミンの熱意にフルバージョンを披露すると公式に約束し、バンビがPUBGを賭けろと言う",
+    "keywords": [
+     "公約",
+     "フルバージョン",
+     "PUBG",
+     "バトルグラウンド"
+    ],
+    "queries": [
+     "ウノ フルバージョン 約束",
+     "バンビ PUBG 賭けて"
+    ]
+   },
+   "en": {
+    "summary": "Eunho officially promises a full-version performance after seeing Hamin’s effort, and Bamby tells him to bet PUBG",
+    "keywords": [
+     "promise",
+     "full version",
+     "PUBG",
+     "Battlegrounds"
+    ],
+    "queries": [
+     "Eunho full version promise",
+     "Bamby bet PUBG"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎因河玟的用心而正式約定會表演完整版舞台，斑比要他拿吃雞來賭",
+    "keywords": [
+     "約定",
+     "完整版",
+     "PUBG",
+     "絕地求生"
+    ],
+    "queries": [
+     "銀虎 完整版約定",
+     "斑比 賭吃雞"
+    ]
+   }
+  },
+  {
+   "start": 3546,
+   "ko": "하민이 은호 자작랩 안무를 0.7배속으로 연습시키고 원속으로 시범을 보인다",
+   "ja": {
+    "summary": "ハミンがウノの自作ラップの振付を0.7倍速で練習させ、原曲の速さでお手本を見せる",
+    "keywords": [
+     "0.7倍速",
+     "振付練習",
+     "自作ラップ",
+     "お手本"
+    ],
+    "queries": [
+     "ハミン 0.7倍速 レッスン",
+     "ハミン 疑いは関心へ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin drills Eunho’s self-written rap choreography at 0.7x speed, then demonstrates it at original speed",
+    "keywords": [
+     "0.7x speed",
+     "dance practice",
+     "self-written rap",
+     "demo"
+    ],
+    "queries": [
+     "Hamin 0.7x speed lesson",
+     "Hamin dance demo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟讓銀虎以0.7倍速練習自創饒舌的編舞，並用原速示範",
+    "keywords": [
+     "0.7倍速",
+     "練舞",
+     "自創饒舌",
+     "示範"
+    ],
+    "queries": [
+     "河玟 0.7倍速 教學",
+     "河玟 原速 示範"
+    ]
+   }
+  },
+  {
+   "start": 3881,
+   "ko": "하민이 0.7배속과 원속 연습을 마치고 BUT YOUR IDOL 크럼핑 안무를 마무리한다",
+   "ja": {
+    "summary": "ハミンが0.7倍速と原速の練習を終え、「BUT YOUR IDOL」のクランプ振付を仕上げる",
+    "keywords": [
+     "BUT YOUR IDOL",
+     "クランプ",
+     "原速",
+     "締め"
+    ],
+    "queries": [
+     "ハミン 0.7倍速 練習",
+     "ウノ ハミン先生 拍手"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wraps up the 0.7x and original speed practices, completing the krump choreography for “BUT YOUR IDOL”",
+    "keywords": [
+     "BUT YOUR IDOL",
+     "krumping",
+     "original speed",
+     "wrap-up"
+    ],
+    "queries": [
+     "Hamin krump choreography",
+     "Eunho applauds Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "河玟完成0.7倍速與原速練習，結束《BUT YOUR IDOL》的Krumping編舞",
+    "keywords": [
+     "BUT YOUR IDOL",
+     "Krumping",
+     "原速",
+     "結尾"
+    ],
+    "queries": [
+     "河玟 0.7倍速 練習",
+     "銀虎 河玟老師 拍手"
+    ]
+   }
+  },
+  {
+   "start": 4009,
+   "ko": "은호가 '뺏어라 도은호' 응원가와 춤을 전수하며 예준의 슈퍼볼 실수를 언급한다",
+   "ja": {
+    "summary": "ウノが「奪えド・ウノ」の応援歌とダンスを伝授し、イェジュンのスーパーボールのミスに触れる",
+    "keywords": [
+     "応援歌",
+     "奪えド・ウノ",
+     "コートウルフキング",
+     "スーパーボール"
+    ],
+    "queries": [
+     "ウノ 応援歌 伝授",
+     "ウノ イェジュン スーパーボール"
+    ]
+   },
+   "en": {
+    "summary": "Eunho teaches the “Steal It Do Eunho” cheer chant and dance, mentioning Yejun’s superball mistake",
+    "keywords": [
+     "cheer song",
+     "Do Eunho",
+     "Court Wolf King",
+     "superball"
+    ],
+    "queries": [
+     "Eunho cheer chant lesson",
+     "Eunho mentions Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎傳授〈搶下來吧都銀虎〉應援歌與舞蹈，並提到藝俊的超級球失誤",
+    "keywords": [
+     "應援歌",
+     "搶下來吧都銀虎",
+     "球場狼王",
+     "超級球"
+    ],
+    "queries": [
+     "銀虎 應援歌 教學",
+     "銀虎 藝俊 超級球"
+    ]
+   }
+  },
+  {
+   "start": 4189,
+   "ko": "밤비가 채봉구 응원가를 만들고 하민이 '기합 모아서'를 외치자 밤비가 기안84로 듣는다",
+   "ja": {
+    "summary": "バンビがチェ・ボング応援歌を作り、ハミンの「気合を集めて」をキアン84と聞き間違える",
+    "keywords": [
+     "応援歌",
+     "チェ・ボング",
+     "キアン84",
+     "気合を集めて"
+    ],
+    "queries": [
+     "バンビ チェ・ボング 応援歌",
+     "バンビ キアン84"
+    ]
+   },
+   "en": {
+    "summary": "Bamby creates a Chae Bonggu cheer song and mishears Hamin’s “gather spirit” chant as Kian84",
+    "keywords": [
+     "cheer song",
+     "Chae Bonggu",
+     "Kian84",
+     "gather spirit"
+    ],
+    "queries": [
+     "Bamby Chae Bonggu cheer",
+     "Bamby mishears Kian84"
+    ]
+   },
+   "tw": {
+    "summary": "斑比創作蔡Bonggu應援歌，並把河玟喊的「集氣」聽成旗安84",
+    "keywords": [
+     "應援歌",
+     "蔡Bonggu",
+     "旗安84",
+     "集氣"
+    ],
+    "queries": [
+     "斑比 蔡Bonggu 應援歌",
+     "斑比 旗安84"
+    ]
+   }
+  },
+  {
+   "start": 4385,
+   "ko": "1라운드 양손 드리블에서 은호 4초, 밤비 8초에 이어 하민이 11초로 1등을 한다",
+   "ja": {
+    "summary": "1ラウンドの両手ドリブルでウノ4秒、バンビ8秒に続き、ハミンが11秒で1位になる",
+    "keywords": [
+     "バスケ",
+     "両手ドリブル",
+     "ドキュメンタリー",
+     "勝負欲"
+    ],
+    "queries": [
+     "ハミン 両手ドリブル 1位",
+     "ウノ 4秒"
+    ]
+   },
+   "en": {
+    "summary": "In Round 1 two-hand dribbling, Eunho gets 4 seconds and Bamby gets 8, while Hamin wins with 11 seconds",
+    "keywords": [
+     "basketball",
+     "two-hand dribble",
+     "serious mode",
+     "competitive"
+    ],
+    "queries": [
+     "Hamin dribble win",
+     "Eunho 4 seconds"
+    ]
+   },
+   "tw": {
+    "summary": "第一回合雙手運球中，銀虎4秒、斑比8秒，河玟以11秒奪得第一",
+    "keywords": [
+     "籃球",
+     "雙手運球",
+     "認真模式",
+     "勝負欲"
+    ],
+    "queries": [
+     "河玟 雙手運球 第一",
+     "銀虎 4秒"
+    ]
+   }
+  },
+  {
+   "start": 4572,
+   "ko": "2라운드 타임어택 슈팅에서 은호가 '코트 울프 킹'을 외치며 4골을 넣는다",
+   "ja": {
+    "summary": "2ラウンドのタイムアタックシュートでウノが「コートウルフキング」と叫びながら4ゴール決める",
+    "keywords": [
+     "バスケ",
+     "タイムアタック",
+     "コートウルフキング",
+     "シュート"
+    ],
+    "queries": [
+     "ウノ バスケ 4ゴール",
+     "ウノ バラエティモード"
+    ]
+   },
+   "en": {
+    "summary": "In Round 2 time-attack shooting, Eunho yells “Court Wolf King” and makes 4 baskets",
+    "keywords": [
+     "basketball",
+     "time attack",
+     "Court Wolf King",
+     "shooting"
+    ],
+    "queries": [
+     "Eunho 4 baskets",
+     "Eunho variety mode"
+    ]
+   },
+   "tw": {
+    "summary": "第二回合限時投籃中，銀虎大喊「球場狼王」並投進4球",
+    "keywords": [
+     "籃球",
+     "限時投籃",
+     "球場狼王",
+     "投籃"
+    ],
+    "queries": [
+     "銀虎 籃球 4球",
+     "銀虎 綜藝模式"
+    ]
+   }
+  },
+  {
+   "start": 4716,
+   "ko": "밤비가 타임어택 슈팅에서 감을 잡고 16골을 넣으며 은호의 기록을 훌쩍 넘는다",
+   "ja": {
+    "summary": "バンビがタイムアタックシュートでコツを掴み、16ゴールを決めてウノの記録を大きく超える",
+    "keywords": [
+     "バスケ",
+     "タイムアタック",
+     "16ゴール",
+     "逆転"
+    ],
+    "queries": [
+     "バンビ バスケ 16ゴール",
+     "ウノ リハーサル"
+    ]
+   },
+   "en": {
+    "summary": "Bamby finds his groove in time-attack shooting and makes 16 baskets, easily beating Eunho’s record",
+    "keywords": [
+     "basketball",
+     "time attack",
+     "16 baskets",
+     "comeback"
+    ],
+    "queries": [
+     "Bamby 16 baskets",
+     "Eunho rehearsal regret"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在限時投籃抓到訣竅投進16球，大幅超越銀虎的紀錄",
+    "keywords": [
+     "籃球",
+     "限時投籃",
+     "16球",
+     "反轉"
+    ],
+    "queries": [
+     "斑比 籃球 16球",
+     "銀虎 彩排"
+    ]
+   }
+  },
+  {
+   "start": 4914,
+   "ko": "하민의 공이 터져 다시 하던 중 은호가 예전에 축구로 유리창을 깰 뻔했다고 자랑한다",
+   "ja": {
+    "summary": "ハミンのボールが割れてやり直す中、ウノが昔サッカーで窓ガラスを割りかけたことを自慢する",
+    "keywords": [
+     "バスケボール",
+     "サッカー",
+     "キック力",
+     "強化ガラス"
+    ],
+    "queries": [
+     "ウノ サッカー キック力",
+     "ウノ 窓ガラス"
+    ]
+   },
+   "en": {
+    "summary": "While restarting after Hamin’s ball breaks, Eunho brags about nearly shattering a window with a soccer kick",
+    "keywords": [
+     "basketball",
+     "soccer",
+     "kick power",
+     "tempered glass"
+    ],
+    "queries": [
+     "Eunho soccer kick power",
+     "Eunho window story"
+    ]
+   },
+   "tw": {
+    "summary": "河玟的球破掉重來期間，銀虎炫耀以前踢足球差點把教室窗戶踢破",
+    "keywords": [
+     "籃球",
+     "足球",
+     "踢力",
+     "強化玻璃"
+    ],
+    "queries": [
+     "銀虎 足球 踢力",
+     "銀虎 窗戶"
+    ]
+   }
+  },
+  {
+   "start": 5170,
+   "ko": "하민이 타임어택 슈팅에서 17골로 1등을 하고 꼴찌 은호와 애교 응원법 벌칙을 정한다",
+   "ja": {
+    "summary": "ハミンがタイムアタックで17ゴールを決めて優勝し、最下位ウノの愛嬌応援法罰ゲームを決める",
+    "keywords": [
+     "バスケ",
+     "17ゴール",
+     "優勝",
+     "罰ゲーム"
+    ],
+    "queries": [
+     "ハミン バスケ 17ゴール 優勝",
+     "ウノ 愛嬌 罰ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wins time-attack shooting with 17 baskets, setting up a cute cheer penalty for last-place Eunho",
+    "keywords": [
+     "basketball",
+     "17 baskets",
+     "win",
+     "penalty"
+    ],
+    "queries": [
+     "Hamin 17 baskets win",
+     "Eunho cute penalty"
+    ]
+   },
+   "tw": {
+    "summary": "河玟以17球奪得限時投籃冠軍，並決定最後一名銀虎要做撒嬌應援法懲罰",
+    "keywords": [
+     "籃球",
+     "17球",
+     "冠軍",
+     "懲罰"
+    ],
+    "queries": [
+     "河玟 籃球 17球 冠軍",
+     "銀虎 撒嬌 懲罰"
+    ]
+   }
+  },
+  {
+   "start": 5325,
+   "ko": "3라운드 5개 지점 슈팅에서 멤버들이 동점을 이루고 시간 초 대결을 펼치기로 한다",
+   "ja": {
+    "summary": "3ラウンドの5地点シュートでメンバーが同点になり、タイム対決をすることにする",
+    "keywords": [
+     "バスケ",
+     "5地点",
+     "同点",
+     "カクトゥギ"
+    ],
+    "queries": [
+     "ハミン カクトゥギ",
+     "バンビ フェイダウェイ"
+    ]
+   },
+   "en": {
+    "summary": "After tying in the Round 3 five-spot shooting game, the members decide on a timed tiebreaker",
+    "keywords": [
+     "basketball",
+     "5 spots",
+     "tie",
+     "tiebreaker"
+    ],
+    "queries": [
+     "Hamin five-spot shooting",
+     "Bamby fadeaway"
+    ]
+   },
+   "tw": {
+    "summary": "第三回合五點投籃成員們平手，決定進行計時對決",
+    "keywords": [
+     "籃球",
+     "五點投籃",
+     "平手",
+     "計時對決"
+    ],
+    "queries": [
+     "河玟 五點投籃",
+     "斑比 後仰跳投"
+    ]
+   }
+  },
+  {
+   "start": 5333,
+   "ko": "내기로 평냉 사기 이야기가 나왔다가 꼴찌가 응원법을 보여주기로 정한다",
+   "ja": {
+    "summary": "賭けで平壌冷麺を奢る話が出るが、結局最下位が応援法を見せることに決まる",
+    "keywords": [
+     "賭け",
+     "平壌冷麺",
+     "最下位",
+     "応援法"
+    ],
+    "queries": [
+     "ウノ ハミン バンビ 平壌冷麺 賭け",
+     "ハミン 平壌冷麺 食べたい"
+    ]
+   },
+   "en": {
+    "summary": "They talk about betting Pyongyang naengmyeon, then decide the loser will perform a cheer chant instead",
+    "keywords": [
+     "bet",
+     "Pyongyang naengmyeon",
+     "last place",
+     "cheer"
+    ],
+    "queries": [
+     "Eunho Hamin Bamby bet",
+     "Hamin naengmyeon bet"
+    ]
+   },
+   "tw": {
+    "summary": "原本打賭要請吃平壤冷麵，後來決定改為最後一名表演應援法",
+    "keywords": [
+     "打賭",
+     "平壤冷麵",
+     "最後一名",
+     "應援法"
+    ],
+    "queries": [
+     "銀虎 河玟 斑比 打賭",
+     "河玟 平壤冷麵"
+    ]
+   }
+  },
+  {
+   "start": 5700,
+   "ko": "시간 초 슈팅에서 하민이 55초, 밤비가 1분 32초를 기록하며 은호가 마지막에 도전한다",
+   "ja": {
+    "summary": "タイム対決シュートでハミンが55秒、バンビが1分32秒を記録し、ウノが最後に挑戦する",
+    "keywords": [
+     "バスケ",
+     "55秒",
+     "タイムアタック",
+     "四角"
+    ],
+    "queries": [
+     "ハミン 55秒 成功",
+     "バンビ 1分32秒"
+    ]
+   },
+   "en": {
+    "summary": "In the timed shooting challenge, Hamin finishes in 55 seconds and Bamby in 1:32, leaving Eunho last",
+    "keywords": [
+     "basketball",
+     "55 seconds",
+     "time attack",
+     "square"
+    ],
+    "queries": [
+     "Hamin 55 seconds",
+     "Bamby 1 minute 32"
+    ]
+   },
+   "tw": {
+    "summary": "計時投籃中河玟55秒、斑比1分32秒完成，最後輪到銀虎挑戰",
+    "keywords": [
+     "籃球",
+     "55秒",
+     "計時",
+     "方框"
+    ],
+    "queries": [
+     "河玟 55秒 成功",
+     "斑比 1分32秒"
+    ]
+   }
+  },
+  {
+   "start": 5892,
+   "ko": "은호가 공이 자꾸 엉뚱한 데로 가자 기가 빨리고 마법이 너무 느리다며 억까를 주장한다",
+   "ja": {
+    "summary": "ボールが変な方向に飛んでいくウノが、気力を吸い取られて魔法が遅すぎると理不尽さを訴える",
+    "keywords": [
+     "バスケ",
+     "理不尽",
+     "魔法",
+     "Caligo"
+    ],
+    "queries": [
+     "ウノ 魔法が遅い",
+     "ウノ バスケ 理不尽"
+    ]
+   },
+   "en": {
+    "summary": "When the ball keeps going wild, Eunho complains he is drained and the magic is too slow and unfair",
+    "keywords": [
+     "basketball",
+     "unfair",
+     "magic",
+     "Caligo"
+    ],
+    "queries": [
+     "Eunho magic too slow",
+     "Eunho basketball unfair"
+    ]
+   },
+   "tw": {
+    "summary": "球一直飛到奇怪的地方，銀虎崩潰喊說能量被吸乾而且魔法太慢太針對了",
+    "keywords": [
+     "籃球",
+     "針對",
+     "魔法",
+     "Caligo"
+    ],
+    "queries": [
+     "銀虎 魔法太慢",
+     "銀虎 籃球 針對"
+    ]
+   }
+  },
+  {
+   "start": 6053,
+   "ko": "은호가 2분 47초 만에 성공한 뒤 멤버들이 투바운드 5점 내기 게임을 시작한다",
+   "ja": {
+    "summary": "ウノが2分47秒で成功した後、メンバーがツーバウンドの5点先取ゲームを始める",
+    "keywords": [
+     "バスケ",
+     "ツーバウンド",
+     "5点先取",
+     "捻り"
+    ],
+    "queries": [
+     "ウノ 2分47秒 成功",
+     "ウノ ツーバウンド"
+    ]
+   },
+   "en": {
+    "summary": "After Eunho finishes in 2:47, the members start a five-point two-bounce shooting game",
+    "keywords": [
+     "basketball",
+     "two-bounce",
+     "5-point game",
+     "spin"
+    ],
+    "queries": [
+     "Eunho 2 minutes 47",
+     "Eunho two-bounce game"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在2分47秒成功後，成員們開始玩兩彈5分制籃球遊戲",
+    "keywords": [
+     "籃球",
+     "兩彈",
+     "5分制",
+     "旋轉"
+    ],
+    "queries": [
+     "銀虎 2分47秒 成功",
+     "銀虎 兩彈遊戲"
+    ]
+   }
+  },
+  {
+   "start": 6308,
+   "ko": "투바운드에서 하민이 5점을 채워 1등을 하고 마지막 3점슛 성공으로 끝내기로 한다",
+   "ja": {
+    "summary": "ツーバウンドでハミンが5点を取って1位になり、最後は3ポイントシュート成功で終わることにする",
+    "keywords": [
+     "バスケ",
+     "ツーバウンド",
+     "優勝",
+     "3Pシュート"
+    ],
+    "queries": [
+     "ハミン ツーバウンド 優勝",
+     "バンビ 6点勝負"
+    ]
+   },
+   "en": {
+    "summary": "Hamin scores 5 points to win the two-bounce game, and they agree to end after making a 3-pointer",
+    "keywords": [
+     "basketball",
+     "two-bounce",
+     "win",
+     "3-pointer"
+    ],
+    "queries": [
+     "Hamin two-bounce win",
+     "Bamby 6-point joke"
+    ]
+   },
+   "tw": {
+    "summary": "兩彈遊戲由河玟先拿5分奪冠，大家決定最後投進三分球再收工",
+    "keywords": [
+     "籃球",
+     "兩彈",
+     "冠軍",
+     "三分球"
+    ],
+    "queries": [
+     "河玟 兩彈 冠軍",
+     "斑比 6分制"
+    ]
+   }
+  },
+  {
+   "start": 6497,
+   "ko": "마지막 3점슛을 넣어야 끝나는 규칙이 생기고 은호가 정색하고 하겠다며 집중한다",
+   "ja": {
+    "summary": "最後の3Pシュートを決めて終わるルールができ、ウノが真顔でやると集中する",
+    "keywords": [
+     "3Pシュート",
+     "ルール",
+     "真顔",
+     "集中"
+    ],
+    "queries": [
+     "ウノ 真顔 3Pシュート",
+     "ハミン 最後 3P ルール"
+    ]
+   },
+   "en": {
+    "summary": "A rule is made to end only after hitting a 3-pointer, so Eunho puts on a serious face to focus",
+    "keywords": [
+     "3-pointer",
+     "rule",
+     "serious face",
+     "focus"
+    ],
+    "queries": [
+     "Eunho serious 3-pointer",
+     "Hamin final rule"
+    ]
+   },
+   "tw": {
+    "summary": "訂下投進最後三分球才能下班的規則後，銀虎板起臉說要認真集中精神",
+    "keywords": [
+     "三分球",
+     "規則",
+     "嚴肅",
+     "集中"
+    ],
+    "queries": [
+     "銀虎 認真 三分球",
+     "河玟 最後三分球規則"
+    ]
+   }
+  },
+  {
+   "start": 6616,
+   "ko": "밤비가 조용히 보라고 하자 플리들이 댓글에 괄호를 치는 것을 보고 멤버들이 귀여워한다",
+   "ja": {
+    "summary": "バンビが静かに見てと言うとPLLIがコメントに括弧をつけ始め、メンバーが可愛がる",
+    "keywords": [
+     "括弧",
+     "PLLI",
+     "コメント",
+     "可愛い"
+    ],
+    "queries": [
+     "バンビ PLLI 括弧",
+     "ハミン 括弧 コメント"
+    ]
+   },
+   "en": {
+    "summary": "Members find it cute when PLLI start putting comments in parentheses after Bamby asks them to watch quietly",
+    "keywords": [
+     "parentheses",
+     "PLLI",
+     "comments",
+     "cute"
+    ],
+    "queries": [
+     "Bamby PLLI parentheses",
+     "Hamin parentheses comment"
+    ]
+   },
+   "tw": {
+    "summary": "斑比要大家安靜看後，PLLI紛紛在留言加上括號，讓成員們覺得很可愛",
+    "keywords": [
+     "括號",
+     "PLLI",
+     "留言",
+     "可愛"
+    ],
+    "queries": [
+     "斑比 PLLI 括號",
+     "河玟 括號 留言"
+    ]
+   }
+  },
+  {
+   "start": 6687,
+   "ko": "3점슛에 계속 도전하며 페이드어웨이를 외치고 들어갔으면 영화였다고 아쉬워한다",
+   "ja": {
+    "summary": "3Pシュートに挑み続け、フェイダウェイを叫びながら入っていたら映画だったと惜しむ",
+    "keywords": [
+     "3Pシュート",
+     "フェイダウェイ",
+     "映画",
+     "刺激"
+    ],
+    "queries": [
+     "バンビ フェイダウェイ",
+     "ウノ 3Pシュート ハイライト"
+    ]
+   },
+   "en": {
+    "summary": "They keep attempting 3-pointers, yelling fadeaway and wishing one had gone in for a movie-like moment",
+    "keywords": [
+     "3-pointer",
+     "fadeaway",
+     "movie moment",
+     "motivation"
+    ],
+    "queries": [
+     "Bamby fadeaway shot",
+     "Eunho 3-point highlight"
+    ]
+   },
+   "tw": {
+    "summary": "成員們持續挑戰三分球，大喊後仰跳投並可惜如果進球就像電影一樣了",
+    "keywords": [
+     "三分球",
+     "後仰跳投",
+     "電影",
+     "刺激"
+    ],
+    "queries": [
+     "斑比 後仰跳投",
+     "銀虎 三分球 精華"
+    ]
+   }
+  },
+  {
+   "start": 7050,
+   "ko": "3점슛이 안 들어가자 멘트를 하나씩 하고 쏘기로 하며 밤비가 0고백 1차임을 당한다",
+   "ja": {
+    "summary": "3Pシュートが入らず一言ずつ言ってから打つことになり、バンビが0告白1フラれをくらう",
+    "keywords": [
+     "3Pシュート",
+     "セリフ",
+     "0告白1フラれ",
+     "付き合おう"
+    ],
+    "queries": [
+     "バンビ 0告白1フラれ",
+     "ハミン PLLI 永遠に"
+    ]
+   },
+   "en": {
+    "summary": "When 3-pointers won’t go in, they add pickup lines before shooting, and Bamby gets rejected before confessing",
+    "keywords": [
+     "3-pointer",
+     "pickup line",
+     "instant rejection",
+     "dating"
+    ],
+    "queries": [
+     "Bamby instant rejection",
+     "Hamin PLLI forever"
+    ]
+   },
+   "tw": {
+    "summary": "三分球一直沒進於是決定說句台詞再投，結果斑比還沒告白就被甩了",
+    "keywords": [
+     "三分球",
+     "台詞",
+     "0告白1被甩",
+     "交往"
+    ],
+    "queries": [
+     "斑比 0告白1被甩",
+     "河玟 PLLI 永遠"
+    ]
+   }
+  },
+  {
+   "start": 7177,
+   "ko": "이번 골이 들어가면 나랑 사귀는 거라는 멘트를 반대로 말하고 다시 하다가 공도 빗나간다",
+   "ja": {
+    "summary": "「入ったら付き合う」というセリフを逆に言い、やり直したシュートも外れてしまう",
+    "keywords": [
+     "セリフ",
+     "口説き文句",
+     "付き合おう",
+     "3Pシュート"
+    ],
+    "queries": [
+     "バンビ 付き合うんだからな",
+     "ウノ 付き合うのかよ"
+    ]
+   },
+   "en": {
+    "summary": "They flip the “if this goes in, we’re dating” line by mistake, and the retry shot still misses",
+    "keywords": [
+     "pickup line",
+     "flirting",
+     "dating",
+     "3-pointer"
+    ],
+    "queries": [
+     "Bamby dating line",
+     "Eunho dating line"
+    ]
+   },
+   "tw": {
+    "summary": "把「這球進了就跟我交往」的台詞說反了，重講再投卻還是沒進",
+    "keywords": [
+     "台詞",
+     "撩粉",
+     "交往",
+     "三分球"
+    ],
+    "queries": [
+     "斑比 跟我交往",
+     "銀虎 跟我交往"
+    ]
+   }
+  },
+  {
+   "start": 7446,
+   "ko": "밤비가 오토바이 대신 '내 할리갈리 타보고 싶지 않아?'라고 말실수를 해 폭소를 터뜨린다",
+   "ja": {
+    "summary": "バンビがバイクの代わりに「俺のハリガリに乗ってみないか？」と言い間違え、大爆笑になる",
+    "keywords": [
+     "ハリガリ",
+     "言い間違い",
+     "バイク"
+    ],
+    "queries": [
+     "バンビ ハリガリ 言い間違い",
+     "ウノ ガーリックソース"
+    ]
+   },
+   "en": {
+    "summary": "Bamby accidentally says “Want to ride my Halli Galli?” instead of Harley, making everyone burst out laughing",
+    "keywords": [
+     "Halli Galli",
+     "slip of tongue",
+     "motorcycle"
+    ],
+    "queries": [
+     "Bamby Halli Galli slip",
+     "Eunho garlic sauce"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把重機說成「要不要搭我的Halli Galli？」的口誤，引發全場爆笑",
+    "keywords": [
+     "HalliGalli",
+     "口誤",
+     "機車"
+    ],
+    "queries": [
+     "斑比 HalliGalli 口誤",
+     "銀虎 蒜味醬"
+    ]
+   }
+  },
+  {
+   "start": 7682,
+   "ko": "은호가 이거 넣으면 너 좋아해도 되냐고 했다가 사랑하겠다고 고쳐 말한다",
+   "ja": {
+    "summary": "ウノが「これを入れたら好きになってもいい？」と言った後、「愛するよ」と言い直す",
+    "keywords": [
+     "セリフ",
+     "口説き文句",
+     "告白",
+     "3Pシュート"
+    ],
+    "queries": [
+     "ウノ 好きになってもいい",
+     "ウノ 愛するよ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho asks if he can like them if he makes the shot, then corrects himself to say he’ll love them",
+    "keywords": [
+     "pickup line",
+     "flirting",
+     "confession",
+     "3-pointer"
+    ],
+    "queries": [
+     "Eunho like you line",
+     "Eunho love you line"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說這球進了可以喜歡你嗎，接著改口說那改為愛你好了",
+    "keywords": [
+     "台詞",
+     "撩粉",
+     "告白",
+     "三分球"
+    ],
+    "queries": [
+     "銀虎 可以喜歡你嗎",
+     "銀虎 愛你"
+    ]
+   }
+  },
+  {
+   "start": 7777,
+   "ko": "밤비가 끝나고 노래방 가자 내 뮤즈라는 멘트를 하자 은호가 뮤즈가 몇 번 나오냐고 한다",
+   "ja": {
+    "summary": "バンビが「終わったらカラオケ行こう、俺のミューズ」と言うと、ウノがミューズは何回出てくるんだとツッコむ",
+    "keywords": [
+     "ミューズ",
+     "セリフ",
+     "カラオケ",
+     "口説き文句"
+    ],
+    "queries": [
+     "バンビ 俺のミューズ",
+     "ウノ ミューズ 何回"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says “Let’s go to karaoke after, my muse,” and Eunho teases how many times “muse” will appear",
+    "keywords": [
+     "muse",
+     "pickup line",
+     "karaoke",
+     "flirting"
+    ],
+    "queries": [
+     "Bamby my muse",
+     "Eunho muse count"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說結束後去KTV吧我的繆思，銀虎吐槽繆思到底要出現幾次",
+    "keywords": [
+     "繆思",
+     "台詞",
+     "KTV",
+     "撩粉"
+    ],
+    "queries": [
+     "斑比 我的繆思",
+     "銀虎 繆思 幾次"
+    ]
+   }
+  },
+  {
+   "start": 7810,
+   "ko": "공이 담장을 넘어가자 멤버들이 테라와 아스테룸으로 공을 보냈다며 상황극을 한다",
+   "ja": {
+    "summary": "ボールが塀を越えると、メンバーがTerraやAsterumにボールを送ったと寸劇を始める",
+    "keywords": [
+     "Terra",
+     "Asterum",
+     "塀",
+     "バスケボール"
+    ],
+    "queries": [
+     "ウノ Asterum ボール",
+     "ハミン 強制終了"
+    ]
+   },
+   "en": {
+    "summary": "When the ball goes over the fence, members roleplay that they sent it to Terra and Asterum",
+    "keywords": [
+     "Terra",
+     "Asterum",
+     "fence",
+     "basketball"
+    ],
+    "queries": [
+     "Eunho Asterum ball",
+     "Hamin forced ending"
+    ]
+   },
+   "tw": {
+    "summary": "球飛出圍牆後，成員們演起把球送到Terra和Asterum的情境劇",
+    "keywords": [
+     "Terra",
+     "Asterum",
+     "圍牆",
+     "籃球"
+    ],
+    "queries": [
+     "銀虎 Asterum 球",
+     "河玟 強制結束"
+    ]
+   }
+  },
+  {
+   "start": 8247,
+   "ko": "하민이 실제로는 3점슛을 잘한다며 플리가 보고 있어서 긴장했다고 핑계를 댄다",
+   "ja": {
+    "summary": "ハミンが本当は3Pシュートが得意なのに、PLLIが見ていて緊張したと言い訳する",
+    "keywords": [
+     "3Pシュート",
+     "言い訳",
+     "緊張",
+     "PLLI"
+    ],
+    "queries": [
+     "ハミン 3Pシュート 言い訳",
+     "バンビ PLLIが見てる"
+    ]
+   },
+   "en": {
+    "summary": "Hamin makes an excuse that he’s actually good at 3-pointers but got nervous because PLLI are watching",
+    "keywords": [
+     "3-pointer",
+     "excuse",
+     "nervous",
+     "PLLI"
+    ],
+    "queries": [
+     "Hamin 3-point excuse",
+     "Bamby PLLI watching"
+    ]
+   },
+   "tw": {
+    "summary": "河玟藉口說其實自己很會投三分球，只是因為PLLI在看才緊張",
+    "keywords": [
+     "三分球",
+     "藉口",
+     "緊張",
+     "PLLI"
+    ],
+    "queries": [
+     "河玟 三分球 藉口",
+     "斑比 PLLI在看"
+    ]
+   }
+  },
+  {
+   "start": 8541,
+   "ko": "오랜 도전 끝에 은호가 극적으로 3점슛을 성공시키며 멤버들이 다 함께 환호한다",
+   "ja": {
+    "summary": "長い挑戦の末にウノが劇的に3Pシュートを決め、メンバー全員で歓声を上げる",
+    "keywords": [
+     "3Pシュート",
+     "成功",
+     "感動",
+     "ド・ウノ"
+    ],
+    "queries": [
+     "ウノ 3Pシュート 成功",
+     "PLAVE 諦めないで"
+    ]
+   },
+   "en": {
+    "summary": "After endless tries, Eunho dramatically sinks a 3-pointer and the members erupt in celebration",
+    "keywords": [
+     "3-pointer",
+     "success",
+     "emotional",
+     "Do Eunho"
+    ],
+    "queries": [
+     "Eunho 3-point success",
+     "PLAVE never give up"
+    ]
+   },
+   "tw": {
+    "summary": "歷經漫長挑戰後，銀虎戲劇性地投進三分球，成員們一起歡呼",
+    "keywords": [
+     "三分球",
+     "成功",
+     "感動",
+     "都銀虎"
+    ],
+    "queries": [
+     "銀虎 三分球 成功",
+     "PLAVE 不要放棄"
+    ]
+   }
+  },
+  {
+   "start": 8623,
+   "ko": "은호가 질풍가도에 맞춰 애교 버전 응원가 벌칙을 수행하며 방송을 마무리하려 한다",
+   "ja": {
+    "summary": "ウノが「疾風街道」に合わせて愛嬌バージョンの応援歌罰ゲームをこなし、配信を締めようとする",
+    "keywords": [
+     "疾風街道",
+     "罰ゲーム",
+     "愛嬌",
+     "応援歌"
+    ],
+    "queries": [
+     "ウノ 疾風街道 罰ゲーム",
+     "ウノ コートウルフキング"
+    ]
+   },
+   "en": {
+    "summary": "Eunho performs the cute cheer chant penalty to “Jilpunggado” as they try to wrap up the live",
+    "keywords": [
+     "Jilpunggado",
+     "penalty",
+     "aegyo",
+     "cheer song"
+    ],
+    "queries": [
+     "Eunho Jilpunggado penalty",
+     "Eunho Court Wolf King"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎配合〈疾風街道〉完成撒嬌版應援歌懲罰，準備結束直播",
+    "keywords": [
+     "疾風街道",
+     "懲罰",
+     "撒嬌",
+     "應援歌"
+    ],
+    "queries": [
+     "銀虎 疾風街道 懲罰",
+     "銀虎 球場狼王"
+    ]
+   }
+  },
+  {
+   "start": 8852,
+   "ko": "방송을 끝내기 전 마지막 도전에서 밤비가 3점슛을 성공시키며 플레이브는 포기를 모른다고 외친다",
+   "ja": {
+    "summary": "配信終了前のラスト挑戦でバンビが3Pシュートを決め、PLAVEは諦めを知らないと叫ぶ",
+    "keywords": [
+     "3Pシュート",
+     "成功",
+     "エンディング",
+     "諦め"
+    ],
+    "queries": [
+     "バンビ 3Pシュート 成功",
+     "PLAVE 諦めを知らない"
+    ]
+   },
+   "en": {
+    "summary": "On the final attempt before ending the live, Bamby sinks a 3-pointer and they yell PLAVE never gives up",
+    "keywords": [
+     "3-pointer",
+     "success",
+     "ending",
+     "never give up"
+    ],
+    "queries": [
+     "Bamby 3-point success",
+     "PLAVE no giving up"
+    ]
+   },
+   "tw": {
+    "summary": "在結束直播前的最後挑戰中斑比投進三分球，大家大喊PLAVE不知道什麼叫放棄",
+    "keywords": [
+     "三分球",
+     "成功",
+     "結尾",
+     "放棄"
+    ],
+    "queries": [
+     "斑比 三分球 成功",
+     "PLAVE 不知道放棄"
+    ]
+   }
+  }
+ ]
+}

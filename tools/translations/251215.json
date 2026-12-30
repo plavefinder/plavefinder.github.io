@@ -3,6 +3,264 @@
  "date": "2025-12-15",
  "episodes": [
   {
+   "start": 166,
+   "ko": "밤비와 하민이 발레방송의 따따마우스 명언을 언급하며 약 1년 만의 댄라즈 방송 소소를 예고한다",
+   "ja": {
+    "summary": "バンビとハミンがバレエ配信の「タタマウス」名言に触れつつ、約1年ぶりのダンラズ配信を予告する",
+    "keywords": [
+     "ダンラズ",
+     "タタマウス",
+     "ソソソ",
+     "トリプルソ"
+    ],
+    "queries": [
+     "ハミン バンビ タタマウス",
+     "ダンラズ 1年ぶり"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin mention the “Tattamouse” quote from the ballet live and preview their first Danlaz stream in about a year",
+    "keywords": [
+     "Danlaz",
+     "Tattamouse",
+     "sososo",
+     "triple so"
+    ],
+    "queries": [
+     "Hamin Bamby Tattamouse",
+     "Danlaz 1 year"
+    ]
+   },
+   "tw": {
+    "summary": "斑比與河玟提到芭蕾直播的「Tattamouse」名言，並預告睽違約一年的Danlaz直播",
+    "keywords": [
+     "Danlaz",
+     "Tattamouse",
+     "聊聊聊",
+     "三倍小聊"
+    ],
+    "queries": [
+     "河玟 斑比 Tattamouse",
+     "Danlaz 一年"
+    ]
+   }
+  },
+  {
+   "start": 241,
+   "ko": "밤비가 주말에 실내 풋살을 2시간 반 넘게 뛰고 치킨집에서 필살기 잔치국수를 오마카세처럼 먹었다고 한다",
+   "ja": {
+    "summary": "バンビが週末に室内フットサルを2時間半以上し、チキン店で名物の残置ククスを食べたと話す",
+    "keywords": [
+     "フットサル",
+     "チキン店",
+     "残置ククス",
+     "おまかせ"
+    ],
+    "queries": [
+     "バンビ フットサル 週末",
+     "バンビ チキン店 ククス"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he played indoor futsal for over 2.5 hours over the weekend and had specialty banquet noodles at a chicken shop",
+    "keywords": [
+     "futsal",
+     "chicken shop",
+     "banquet noodles",
+     "omakase"
+    ],
+    "queries": [
+     "Bamby futsal weekend",
+     "Bamby chicken shop noodles"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說週末踢了兩個半小時以上的室內五人制足球，還去炸雞店吃了招牌宴會麵線",
+    "keywords": [
+     "五人制足球",
+     "炸雞店",
+     "宴會麵線",
+     "無菜單"
+    ],
+    "queries": [
+     "斑比 週末踢球",
+     "斑比 炸雞店麵線"
+    ]
+   }
+  },
+  {
+   "start": 356,
+   "ko": "밤비가 로퍼 뒤꿈치 스티커를 떼려고 제거제 스프레이를 뿌렸다가 가죽이 부풀어 망가졌다고 한다",
+   "ja": {
+    "summary": "バンビがローファーのかかとシールを剥がそうと剥がし剤スプレーをかけ、革が膨らんで台無しになったと話す",
+    "keywords": [
+     "ローファー",
+     "シール剥がし",
+     "革",
+     "エイジング"
+    ],
+    "queries": [
+     "バンビ ローファー 台無し",
+     "バンビ シール剥がし"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he sprayed adhesive remover to peel off a loafer heel sticker, causing the leather to swell and get ruined",
+    "keywords": [
+     "loafers",
+     "sticker remover",
+     "leather",
+     "aging"
+    ],
+    "queries": [
+     "Bamby ruined loafers",
+     "Bamby sticker remover"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說想撕掉樂福鞋後跟貼紙噴了除膠劑，結果皮革整個膨脹報銷",
+    "keywords": [
+     "樂福鞋",
+     "除膠劑",
+     "皮革",
+     "養鞋"
+    ],
+    "queries": [
+     "斑比 樂福鞋 報銷",
+     "斑比 除膠劑"
+    ]
+   }
+  },
+  {
+   "start": 450,
+   "ko": "하민이 주말에 넷플릭스 1위 영화 살인자 리포트를 보고 밤비에게 추천하며 감상평을 나눈다",
+   "ja": {
+    "summary": "ハミンが週末にNetflix1位映画「殺人者リポート」を見た感想を語り、バンビにお勧めする",
+    "keywords": [
+     "殺人者リポート",
+     "Netflix",
+     "チョン・ソンイル",
+     "チョ・ヨジョン"
+    ],
+    "queries": [
+     "ハミン 殺人者リポート",
+     "ハミン Netflix 映画"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares his thoughts after watching Netflix #1 movie Murderer Report over the weekend and recommends it to Bamby",
+    "keywords": [
+     "Murderer Report",
+     "Netflix",
+     "Jung Sung-il",
+     "Cho Yeo-jeong"
+    ],
+    "queries": [
+     "Hamin Murderer Report",
+     "Hamin Netflix rec"
+    ]
+   },
+   "tw": {
+    "summary": "河玟分享週末看了Netflix冠軍電影《殺人者報告》的心得並推薦給斑比",
+    "keywords": [
+     "殺人者報告",
+     "Netflix",
+     "鄭星一",
+     "曹汝貞"
+    ],
+    "queries": [
+     "河玟 殺人者報告",
+     "河玟 Netflix電影"
+    ]
+   }
+  },
+  {
+   "start": 561,
+   "ko": "밤비가 전도연과 김고은이 나오는 자백의 대가 제목이 기억나지 않아 리로 시작한다고 말실수한다",
+   "ja": {
+    "summary": "バンビがチョン・ドヨンとキム・ゴウン出演「自白の対価」の題名を忘れ、「リ」で始まると言い間違える",
+    "keywords": [
+     "自白の対価",
+     "スリラー",
+     "チョン・ドヨン",
+     "私はSOLO"
+    ],
+    "queries": [
+     "バンビ 自白の対価",
+     "バンビ 私はSOLO"
+    ]
+   },
+   "en": {
+    "summary": "Forgetting the title of The Price of Confession starring Jeon Do-yeon and Kim Go-eun, Bamby slips saying it starts with “ri”",
+    "keywords": [
+     "Price of Confession",
+     "thriller",
+     "Jeon Do-yeon",
+     "I Am Solo"
+    ],
+    "queries": [
+     "Bamby Price of Confession",
+     "Bamby title slip"
+    ]
+   },
+   "tw": {
+    "summary": "斑比忘記全道嬿與金高銀主演的《認罪之代價》片名，還口誤說是「里」開頭",
+    "keywords": [
+     "認罪之代價",
+     "驚悚片",
+     "全道嬿",
+     "我是SOLO"
+    ],
+    "queries": [
+     "斑比 認罪之代價",
+     "斑比 口誤"
+    ]
+   }
+  },
+  {
+   "start": 719,
+   "ko": "하민이 작업방에 노래방처럼 바로 모니터가 되는 무선 다이나믹 마이크와 믹서를 세팅해 연습했다고 한다",
+   "ja": {
+    "summary": "ハミンが作業部屋にカラオケのようにすぐモニターできるワイヤレスダイナミックマイクとミキサーを設置したと話す",
+    "keywords": [
+     "ワイヤレスマイク",
+     "ミキサー",
+     "ボーカル練習",
+     "作業部屋"
+    ],
+    "queries": [
+     "ハミン ワイヤレスマイク",
+     "ハミン 作業部屋 マイク"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he set up a wireless dynamic mic and mixer in his studio room for instant karaoke-style vocal monitoring",
+    "keywords": [
+     "wireless mic",
+     "mixer",
+     "vocal practice",
+     "studio room"
+    ],
+    "queries": [
+     "Hamin wireless mic",
+     "Hamin studio mic"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說在工作室裝了能像KTV一樣即時監聽的無線動圈麥克風與混音器來練唱",
+    "keywords": [
+     "無線麥克風",
+     "混音器",
+     "練唱",
+     "工作室"
+    ],
+    "queries": [
+     "河玟 無線麥克風",
+     "河玟 工作室麥克風"
+    ]
+   }
+  },
+  {
    "start": 793,
    "ko": "하민이 싱크대 역류와 현관문 고장으로 하루에 수리를 두 번 부르고 화장실 불도 안 꺼져 와르르 맨션이라고 한다",
    "ja": {
@@ -54,6 +312,1403 @@
     "queries": [
      "河玟 家裡 故障",
      "河玟 水槽 倒灌"
+    ]
+   }
+  },
+  {
+   "start": 986,
+   "ko": "하민이 짱구 와르르 맨션의 옆집 오수 형을 설명하자 밤비가 모른다고 답하며 웃는다",
+   "ja": {
+    "summary": "ハミンがクレヨンしんちゃんまたずれ荘の隣人・四郎を説明すると、バンビが知らないと答えて笑う",
+    "keywords": [
+     "クレヨンしんちゃん",
+     "またずれ荘",
+     "四郎",
+     "エピソード"
+    ],
+    "queries": [
+     "ハミン クレヨンしんちゃん 四郎",
+     "ハミン バンビ またずれ荘"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains Oosu, the neighbor in Crayon Shin-chan’s run-down apartment, and Bamby laughs saying he doesn’t know him",
+    "keywords": [
+     "Crayon Shin-chan",
+     "Yonro",
+     "episode"
+    ],
+    "queries": [
+     "Hamin Shin-chan Yonro",
+     "Hamin Bamby apartment"
+    ]
+   },
+   "tw": {
+    "summary": "河玟介紹《蠟筆小新》破爛公寓的鄰居大哥「Oosu」，斑比笑說完全不知道是誰",
+    "keywords": [
+     "蠟筆小新",
+     "跨下痛公寓",
+     "役津栗優",
+     "插曲"
+    ],
+    "queries": [
+     "河玟 蠟筆小新 鄰居",
+     "河玟 斑比 公寓"
+    ]
+   }
+  },
+  {
+   "start": 1056,
+   "ko": "밤비와 하민이 마니또 근황을 묻고 답하며 서로 티가 나지 않는다고 마피아 게임처럼 굴어 웃음을 준다",
+   "ja": {
+    "summary": "バンビとハミンがマニトの近況を尋ね合い、互いにバレていないと人狼ゲームのように振る舞い笑わせる",
+    "keywords": [
+     "マニト",
+     "人狼",
+     "シグナル",
+     "ロッカー"
+    ],
+    "queries": [
+     "バンビ ハミン マニト",
+     "バンビ マフィア"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin check in on Secret Santa and act like they’re playing Mafia, insisting neither is being obvious",
+    "keywords": [
+     "Secret Santa",
+     "Mafia",
+     "signal",
+     "locker"
+    ],
+    "queries": [
+     "Bamby Hamin Secret Santa",
+     "Bamby Mafia"
+    ]
+   },
+   "tw": {
+    "summary": "斑比與河玟互問小天使近況，像玩狼人殺一樣互稱沒露餡引發笑聲",
+    "keywords": [
+     "小天使",
+     "狼人殺",
+     "暗號",
+     "置物櫃"
+    ],
+    "queries": [
+     "斑比 河玟 小天使",
+     "斑比 狼人殺"
+    ]
+   }
+  },
+  {
+   "start": 1191,
+   "ko": "하민이 연말 댄라즈 회식 내기를 제안하고 예준이 댓글로 마니또 사랑한다며 반응하자 의심한다",
+   "ja": {
+    "summary": "ハミンが年末ダンラズ打ち上げの賭けを提案し、イェジュンがコメントでマニト愛してると反応すると疑う",
+    "keywords": [
+     "ダンラズ打ち上げ",
+     "賭け",
+     "マニト"
+    ],
+    "queries": [
+     "ハミン バンビ 打ち上げ 賭け",
+     "ダンラズ 年末 打ち上げ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin proposes a bet for a year-end Danlaz dinner, and they get suspicious when Yejun comments he loves his Secret Santa",
+    "keywords": [
+     "Danlaz dinner",
+     "bet",
+     "Secret Santa"
+    ],
+    "queries": [
+     "Hamin Bamby dinner bet",
+     "Danlaz dinner"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提議為年末Danlaz聚餐打賭，看到藝俊留言說愛自己的小天使便開始起疑",
+    "keywords": [
+     "Danlaz聚餐",
+     "打賭",
+     "小天使"
+    ],
+    "queries": [
+     "河玟 斑比 聚餐打賭",
+     "Danlaz 年末聚餐"
+    ]
+   }
+  },
+  {
+   "start": 1252,
+   "ko": "하민이 스포왕 고영배 라디오 출연 후기를 전하며 밤비가 장난을 반격하고 안무 짤 때 큰 틀을 그린다고 한다",
+   "ja": {
+    "summary": "ハミンがコ・ヨンベのラジオ出演を振り返り、バンビはいたずらに反撃し振付の大きな枠を作ると話す",
+    "keywords": [
+     "コ・ヨンベ",
+     "ラジオ",
+     "反撃",
+     "振付"
+    ],
+    "queries": [
+     "ハミン コ・ヨンベ ラジオ",
+     "ハミン バンビ 振付"
+    ]
+   },
+   "en": {
+    "summary": "Recapping his Ko Youngbae radio appearance, Hamin says Bamby counters jokes and sketches the big picture when choreographing",
+    "keywords": [
+     "Ko Youngbae",
+     "radio",
+     "counter",
+     "choreography"
+    ],
+    "queries": [
+     "Hamin Ko Youngbae radio",
+     "Hamin Bamby choreo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟分享上Ko Youngbae電台的感想，說斑比會反擊他的玩笑並在編舞時勾勒大架構",
+    "keywords": [
+     "Ko Youngbae",
+     "電台",
+     "反擊",
+     "編舞"
+    ],
+    "queries": [
+     "河玟 Ko Youngbae電台",
+     "河玟 斑比 編舞"
+    ]
+   }
+  },
+  {
+   "start": 1518,
+   "ko": "정수기가 없는 하민과 물 브랜드 세 종류를 먹는 밤비가 정수기 구매를 고민하며 예준을 정수기 형이라 부른다",
+   "ja": {
+    "summary": "浄水器がないハミンと水3種を飲むバンビが購入を悩み、イェジュンを「浄水器兄さん」と呼ぶ",
+    "keywords": [
+     "浄水器",
+     "エビアン",
+     "トゥリダス",
+     "浄水器兄さん"
+    ],
+    "queries": [
+     "バンビ エビアン トゥリダス",
+     "バンビ ハミン 浄水器兄さん"
+    ]
+   },
+   "en": {
+    "summary": "Hamin (who lacks a purifier) and Bamby (who drinks three water brands) debate buying one, calling Yejun “purifier hyung”",
+    "keywords": [
+     "water purifier",
+     "Evian",
+     "Tturidasu",
+     "purifier hyung"
+    ],
+    "queries": [
+     "Bamby Evian",
+     "Bamby Hamin purifier hyung"
+    ]
+   },
+   "tw": {
+    "summary": "沒買飲水機的河玟和喝三種牌子水的斑比正猶豫要不要買，還叫藝俊「飲水機哥」",
+    "keywords": [
+     "飲水機",
+     "依雲",
+     "三多水",
+     "飲水機哥"
+    ],
+    "queries": [
+     "斑比 飲水機",
+     "河玟 藝俊 飲水機哥"
+    ]
+   }
+  },
+  {
+   "start": 1804,
+   "ko": "밤비가 주토피아 2를 혼자 보고 온 뒤 뱀 캐릭터가 양말 한 켤레와 바지 한 쪽 중 무엇을 입을지 토론한다",
+   "ja": {
+    "summary": "バンビが「ズートピア2」を1人で見た後、ヘビのキャラが靴下1足とズボン片方のどちらを履くか議論する",
+    "keywords": [
+     "ズートピア2",
+     "ゲイリー",
+     "ヘビ",
+     "討論バトル"
+    ],
+    "queries": [
+     "バンビ ズートピア2 討論",
+     "バンビ ハミン ヘビ 靴下"
+    ]
+   },
+   "en": {
+    "summary": "After seeing Zootopia 2 alone, Bamby debates whether the snake character would wear a pair of socks or one pant leg",
+    "keywords": [
+     "Zootopia 2",
+     "Gary",
+     "snake",
+     "debate"
+    ],
+    "queries": [
+     "Bamby Zootopia 2",
+     "Bamby Hamin snake debate"
+    ]
+   },
+   "tw": {
+    "summary": "斑比獨自看完《動物方城市2》後，兩人辯論蛇角色該穿一雙襪子還是單邊褲管",
+    "keywords": [
+     "動物方城市2",
+     "蓋瑞",
+     "蛇",
+     "辯論"
+    ],
+    "queries": [
+     "斑比 動物方城市2",
+     "斑比 河玟 辯論"
+    ]
+   }
+  },
+  {
+   "start": 2022,
+   "ko": "하민과 밤비가 양말은 옷인가 신발의 속옷인가를 두고 토론하다가 쇼핑몰 카테고리 기준으로 옷이라고 결론 낸다",
+   "ja": {
+    "summary": "ハミンとバンビが「靴下は服か、靴の下着か」を議論し、通販サイトのカテゴリ基準で服だと結論づける",
+    "keywords": [
+     "靴下",
+     "下着",
+     "討論",
+     "通販サイト"
+    ],
+    "queries": [
+     "ハミン バンビ 靴下 下着",
+     "ダンラズ 靴下 討論"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and Bamby debate whether socks are clothes or shoe underwear, concluding they’re clothes by shopping site categories",
+    "keywords": [
+     "socks",
+     "underwear",
+     "debate",
+     "online store"
+    ],
+    "queries": [
+     "Hamin Bamby socks debate",
+     "Danlaz socks"
+    ]
+   },
+   "tw": {
+    "summary": "河玟與斑比辯論「襪子是衣服還是鞋子的內衣」，最後依網拍分類下結論說是衣服",
+    "keywords": [
+     "襪子",
+     "內衣",
+     "辯論",
+     "網拍分類"
+    ],
+    "queries": [
+     "河玟 斑比 襪子辯論",
+     "Danlaz 襪子"
+    ]
+   }
+  },
+  {
+   "start": 2162,
+   "ko": "내가 나를 때려서 아프면 힘이 센 걸까 몸이 약한 걸까를 두고 토론하다 하민이 폭력은 나쁘다로 급선회한다",
+   "ja": {
+    "summary": "自分を殴って痛ければ力が強いのか体が弱いのか議論し、ハミンが「暴力はダメ」と急カーブを切る",
+    "keywords": [
+     "討論",
+     "言葉遊び",
+     "マ・ドンソク",
+     "暴力"
+    ],
+    "queries": [
+     "ハミン 暴力はダメ",
+     "バンビ ハミン 討論"
+    ]
+   },
+   "en": {
+    "summary": "Debating if punching yourself means you’re strong or weak, Hamin abruptly swerves the conclusion to “violence is bad”",
+    "keywords": [
+     "debate",
+     "wordplay",
+     "Ma Dong-seok",
+     "violence"
+    ],
+    "queries": [
+     "Hamin violence is bad",
+     "Bamby Hamin debate"
+    ]
+   },
+   "tw": {
+    "summary": "辯論「打自己會痛是力氣大還是身體弱」，河玟突然急轉彎下結論「暴力不好」",
+    "keywords": [
+     "辯論",
+     "文字遊戲",
+     "馬東石",
+     "暴力"
+    ],
+    "queries": [
+     "河玟 暴力不好",
+     "斑比 河玟 辯論"
+    ]
+   }
+  },
+  {
+   "start": 2271,
+   "ko": "거울 속 나는 나인가 남인가에 둘 다 나라고 답하고 예준이 아픈 게 정상이라며 토론을 꺾어 웃음을 준다",
+   "ja": {
+    "summary": "鏡の中の自分は自分か他人かというお題に2人とも自分と答え、イェジュンの「痛いのが正常」というツッコミに笑う",
+    "keywords": [
+     "鏡",
+     "セルカ",
+     "討論"
+    ],
+    "queries": [
+     "ハミン バンビ 鏡の自分",
+     "イェジュン 痛いのが正常"
+    ]
+   },
+   "en": {
+    "summary": "Both answer that the reflection in the mirror is “me,” then laugh at Yejun swerving the punch debate to “pain is normal”",
+    "keywords": [
+     "mirror",
+     "selfie",
+     "debate"
+    ],
+    "queries": [
+     "Hamin Bamby mirror",
+     "Yejun pain is normal"
+    ]
+   },
+   "tw": {
+    "summary": "兩人對「鏡中的我是我還是別人」都回答是我，並笑翻藝俊吐槽「會痛才正常」",
+    "keywords": [
+     "鏡子",
+     "自拍",
+     "辯論"
+    ],
+    "queries": [
+     "河玟 斑比 鏡子",
+     "藝俊 會痛才正常"
+    ]
+   }
+  },
+  {
+   "start": 2353,
+   "ko": "발차기할 때 얍 기합 소리를 안 지르면 위력이 약해질까를 두고 하민이 복싱 호흡 원리를 들어 강해진다고 설명한다",
+   "ja": {
+    "summary": "蹴りの時に「ヤッ」と気合を入れないと威力が落ちるか議論し、ハミンがボクシングの呼吸法で説明して強くなると言う",
+    "keywords": [
+     "キック",
+     "気合",
+     "ヤッ",
+     "ボクシング"
+    ],
+    "queries": [
+     "ハミン キック ヤッ",
+     "ハミン バンビ 気合"
+    ]
+   },
+   "en": {
+    "summary": "Debating if a kick loses power without shouting “yap,” Hamin uses boxing breathing techniques to argue it makes it stronger",
+    "keywords": [
+     "kick",
+     "kiai",
+     "yap",
+     "boxing"
+    ],
+    "queries": [
+     "Hamin kick yap",
+     "Hamin Bamby boxing"
+    ]
+   },
+   "tw": {
+    "summary": "辯論踢腿時不喊「呀」威力會不會變弱，河玟舉拳擊呼吸法原理說明只會變強",
+    "keywords": [
+     "踢腿",
+     "喊聲",
+     "呀",
+     "拳擊"
+    ],
+    "queries": [
+     "河玟 踢腿喊聲",
+     "河玟 斑比 拳擊"
+    ]
+   }
+  },
+  {
+   "start": 2458,
+   "ko": "자고 일어났더니 정수리에 꽃이 피었다면 어떻게 할지에 하민은 뽑아서 꽃집을 운영하고 밤비는 심겠다고 한다",
+   "ja": {
+    "summary": "起きたら頭頂部に花が咲いていたらどうするかに、ハミンは抜いて花屋を開き、バンビは植えてみると答える",
+    "keywords": [
+     "想像力",
+     "頭の花",
+     "花屋",
+     "無限動力"
+    ],
+    "queries": [
+     "ハミン 頭の花 花屋",
+     "バンビ 頭の花"
+    ]
+   },
+   "en": {
+    "summary": "Asked what they’d do if a flower bloomed on their head, Hamin says he’d pick it to run a flower shop while Bamby would plant it",
+    "keywords": [
+     "imagination",
+     "head flower",
+     "flower shop",
+     "infinite"
+    ],
+    "queries": [
+     "Hamin head flower shop",
+     "Bamby head flower"
+    ]
+   },
+   "tw": {
+    "summary": "被問到睡醒頭頂開花怎麼辦，河玟說要拔下來開花店，斑比則說會種到土裡",
+    "keywords": [
+     "想像力",
+     "頭頂開花",
+     "花店",
+     "無限動力"
+    ],
+    "queries": [
+     "河玟 頭頂開花 花店",
+     "斑比 頭頂開花"
+    ]
+   }
+  },
+  {
+   "start": 2576,
+   "ko": "친구가 복숭아로 변했다면에 밤비는 찔러보고 껍질을 벗겨 맛을 보겠다고 하고 하민은 방송을 켜겠다고 한다",
+   "ja": {
+    "summary": "友達が桃になったらどうするかに、バンビは突いて皮をむいて味わうと答え、ハミンは配信をつけると答える",
+    "keywords": [
+     "桃",
+     "柔らか桃",
+     "配信ネタ",
+     "Bubbleネタ"
+    ],
+    "queries": [
+     "バンビ 友達 桃",
+     "ハミン 友達 桃 配信"
+    ]
+   },
+   "en": {
+    "summary": "If a friend turned into a peach, Bamby says he’d poke, peel, and taste them while Hamin would immediately turn on a live stream",
+    "keywords": [
+     "peach",
+     "soft peach",
+     "live content",
+     "Bubble"
+    ],
+    "queries": [
+     "Bamby friend peach",
+     "Hamin peach live"
+    ]
+   },
+   "tw": {
+    "summary": "若朋友變成桃子怎麼辦，斑比說會戳戳看並剝皮品嚐，河玟則說馬上開直播",
+    "keywords": [
+     "桃子",
+     "軟桃",
+     "直播梗",
+     "Bubble梗"
+    ],
+    "queries": [
+     "斑比 朋友變桃子",
+     "河玟 桃子開直播"
+    ]
+   }
+  },
+  {
+   "start": 2688,
+   "ko": "친구가 동물나라 대장이라 고백한다면에 하민이 고양이와 다람쥐 대장 연기를 하고 밤비도 고양이를 따라 한다",
+   "ja": {
+    "summary": "友達が動物王国のボスだと告白したらというお題に、ハミンが猫とリスのボスを演じバンビも猫の真似をする",
+    "keywords": [
+     "動物王国",
+     "猫のボス",
+     "リス",
+     "サーカス"
+    ],
+    "queries": [
+     "ハミン 猫のボス",
+     "バンビ ハミン 動物王国"
+    ]
+   },
+   "en": {
+    "summary": "If a friend confessed to being ruler of the animal kingdom, Hamin acts as a cat and squirrel boss and Bamby mimics a cat",
+    "keywords": [
+     "animal kingdom",
+     "cat boss",
+     "squirrel",
+     "circus"
+    ],
+    "queries": [
+     "Hamin cat boss",
+     "Bamby Hamin animals"
+    ]
+   },
+   "tw": {
+    "summary": "假設朋友坦承自己是動物王國老大，河玟演起貓咪與松鼠老大，斑比也跟著學貓叫",
+    "keywords": [
+     "動物王國",
+     "貓咪老大",
+     "松鼠",
+     "馬戲團"
+    ],
+    "queries": [
+     "河玟 貓咪老大",
+     "斑比 河玟 動物王國"
+    ]
+   }
+  },
+  {
+   "start": 2829,
+   "ko": "하민과 밤비가 드럼 박자를 정확히 맞추는 챌린지에 도전해 하민이 한 번에 성공하고 둘이 동시에 성공한다",
+   "ja": {
+    "summary": "ハミンとバンビがドラムの拍子を正確に合わせるチャレンジに挑み、ハミンが一発成功して2人同時でも成功する",
+    "keywords": [
+     "リズムチャレンジ",
+     "ドラム",
+     "チャレンジ",
+     "成功"
+    ],
+    "queries": [
+     "ハミン ドラム リズムチャレンジ",
+     "バンビ ハミン リズム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and Bamby try a precise drum-beat timing challenge; Hamin nails it on the first try and they succeed together",
+    "keywords": [
+     "rhythm challenge",
+     "drum",
+     "challenge",
+     "success"
+    ],
+    "queries": [
+     "Hamin drum challenge",
+     "Bamby Hamin beat"
+    ]
+   },
+   "tw": {
+    "summary": "河玟與斑比挑戰精準對上鼓點節拍，河玟一次就成功，兩人同步也順利過關",
+    "keywords": [
+     "節拍挑戰",
+     "鼓點",
+     "挑戰",
+     "成功"
+    ],
+    "queries": [
+     "河玟 鼓點挑戰",
+     "斑比 河玟 節拍"
+    ]
+   }
+  },
+  {
+   "start": 3130,
+   "ko": "은호가 위버스에 두 사람의 박자 챌린지 모습이 물로켓 발사 대회 같다고 글을 남기자 쿨하게 인정한다",
+   "ja": {
+    "summary": "ウノがWeverseで2人のリズムチャレンジをペットボトルロケット発射大会みたいだと投稿し、潔く認める",
+    "keywords": [
+     "Weverse",
+     "水ロケット",
+     "チャレンジ"
+    ],
+    "queries": [
+     "ウノ 水ロケット 発射",
+     "ハミン バンビ 水ロケット"
+    ]
+   },
+   "en": {
+    "summary": "Eunho posts on Weverse that their rhythm challenge looks like a water rocket launch contest, and they coolly admit it",
+    "keywords": [
+     "Weverse",
+     "water rocket",
+     "challenge"
+    ],
+    "queries": [
+     "Eunho water rocket",
+     "Hamin Bamby rocket"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在Weverse發文說兩人的節拍挑戰像水火箭發射大賽，兩人爽快承認",
+    "keywords": [
+     "Weverse",
+     "水火箭",
+     "挑戰"
+    ],
+    "queries": [
+     "銀虎 水火箭",
+     "河玟 斑比 水火箭"
+    ]
+   }
+  },
+  {
+   "start": 3161,
+   "ko": "밤비가 하민에게 아일릿의 NOT CUTE ANYMORE 챌린지 안무를 알려주고 음악에 맞춰 함께 춘다",
+   "ja": {
+    "summary": "バンビがハミンにILLITの「NOT CUTE ANYMORE」チャレンジの振付を教え、音楽に合わせて一緒に踊る",
+    "keywords": [
+     "ILLIT",
+     "NOT CUTE ANYMORE",
+     "ダンスチャレンジ",
+     "カバー"
+    ],
+    "queries": [
+     "バンビ ハミン NOT CUTE ANYMORE",
+     "ダンラズ ILLIT"
+    ]
+   },
+   "en": {
+    "summary": "Bamby teaches Hamin the choreography for ILLIT’s NOT CUTE ANYMORE challenge, and they dance to the music together",
+    "keywords": [
+     "ILLIT",
+     "NOT CUTE ANYMORE",
+     "dance challenge",
+     "cover"
+    ],
+    "queries": [
+     "Bamby Hamin NOT CUTE ANYMORE",
+     "Danlaz ILLIT"
+    ]
+   },
+   "tw": {
+    "summary": "斑比教河玟ILLIT的《NOT CUTE ANYMORE》挑戰編舞，並配合音樂一起合跳",
+    "keywords": [
+     "ILLIT",
+     "NOT CUTE ANYMORE",
+     "舞蹈挑戰",
+     "翻跳"
+    ],
+    "queries": [
+     "斑比 河玟 NOT CUTE ANYMORE",
+     "Danlaz ILLIT"
+    ]
+   }
+  },
+  {
+   "start": 3542,
+   "ko": "하민이 투어스의 OVERDRIVE 안무를 보여주고 밤비와 하민이 번갈아 앙탈 파트를 춰서 귀여움을 뽐낸다",
+   "ja": {
+    "summary": "ハミンがTWSの「OVERDRIVE」を見せ、バンビと交互に可愛く駄々をこねるパートを踊って魅力を披露する",
+    "keywords": [
+     "TWS",
+     "OVERDRIVE",
+     "アンタル",
+     "ダンスチャレンジ"
+    ],
+    "queries": [
+     "ハミン バンビ OVERDRIVE",
+     "バンビ ハミン アンタル"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shows TWS’s OVERDRIVE dance and takes turns with Bamby dancing the cute pouting part",
+    "keywords": [
+     "TWS",
+     "OVERDRIVE",
+     "aegyo",
+     "dance challenge"
+    ],
+    "queries": [
+     "Hamin Bamby OVERDRIVE",
+     "Bamby Hamin cute"
+    ]
+   },
+   "tw": {
+    "summary": "河玟示範TWS的《OVERDRIVE》編舞，並和斑比輪流跳可愛撒嬌橋段",
+    "keywords": [
+     "TWS",
+     "OVERDRIVE",
+     "撒嬌",
+     "舞蹈挑戰"
+    ],
+    "queries": [
+     "河玟 斑比 OVERDRIVE",
+     "斑比 河玟 撒嬌"
+    ]
+   }
+  },
+  {
+   "start": 3756,
+   "ko": "하민이 귀여운 모습을 지우고 오빠의 모습으로 돌아오겠다고 선언한 뒤 스트레이키즈 Do It을 소개한다",
+   "ja": {
+    "summary": "ハミンが可愛い姿を封印して「オッパ」の姿に戻ると宣言し、Stray Kids「Do It」を紹介する",
+    "keywords": [
+     "オッパ",
+     "衣装チェンジ",
+     "Stray Kids",
+     "Do It"
+    ],
+    "queries": [
+     "ハミン オッパの姿",
+     "ハミン Stray Kids Do It"
+    ]
+   },
+   "en": {
+    "summary": "Hamin declares he is ditching his cute side to return as “oppa” before introducing Stray Kids’ Do It",
+    "keywords": [
+     "oppa",
+     "outfit change",
+     "Stray Kids",
+     "Do It"
+    ],
+    "queries": [
+     "Hamin oppa mode",
+     "Hamin Stray Kids Do It"
+    ]
+   },
+   "tw": {
+    "summary": "河玟宣告收起可愛模樣回歸「歐巴」模式，接著介紹Stray Kids的《Do It》",
+    "keywords": [
+     "歐巴",
+     "換裝",
+     "Stray Kids",
+     "Do It"
+    ],
+    "queries": [
+     "河玟 歐巴模式",
+     "河玟 Stray Kids Do It"
+    ]
+   }
+  },
+  {
+   "start": 3821,
+   "ko": "하민이 밤비에게 스트레이키즈의 Do It 챌린지 안무를 입박자로 세세하게 알려주고 자리를 바꿔 함께 춘다",
+   "ja": {
+    "summary": "ハミンがバンビにStray Kids「Do It」チャレンジの振付を口拍子で丁寧に教え、立ち位置を変えて一緒に踊る",
+    "keywords": [
+     "Stray Kids",
+     "Do It",
+     "口拍子",
+     "ダンスチャレンジ"
+    ],
+    "queries": [
+     "ハミン バンビ Do It",
+     "ダンラズ Stray Kids"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches Bamby the Stray Kids Do It challenge using mouth beats, then they switch spots and dance together",
+    "keywords": [
+     "Stray Kids",
+     "Do It",
+     "mouth beat",
+     "dance challenge"
+    ],
+    "queries": [
+     "Hamin Bamby Do It",
+     "Danlaz Stray Kids"
+    ]
+   },
+   "tw": {
+    "summary": "河玟用口拍子細心教斑比Stray Kids《Do It》編舞，最後換位子一起合跳",
+    "keywords": [
+     "Stray Kids",
+     "Do It",
+     "口拍子",
+     "舞蹈挑戰"
+    ],
+    "queries": [
+     "河玟 斑比 Do It",
+     "Danlaz Stray Kids"
+    ]
+   }
+  },
+  {
+   "start": 4208,
+   "ko": "밤비가 하민에게 저스틴 비버의 Maria 춤을 추임새 가득한 선생님 모드로 가르쳐주고 여러 번 맞춰 춘다",
+   "ja": {
+    "summary": "バンビがハミンにジャスティン・ビーバー「Maria」を合いの手たっぷりの先生モードで教え、何度も合わせて踊る",
+    "keywords": [
+     "ジャスティン・ビーバー",
+     "Maria",
+     "合いの手",
+     "ダンス"
+    ],
+    "queries": [
+     "バンビ ハミン Maria",
+     "バンビ 合いの手 先生"
+    ]
+   },
+   "en": {
+    "summary": "Bamby teaches Hamin Justin Bieber’s Maria in teacher mode packed with ad-libs, dancing it together several times",
+    "keywords": [
+     "Justin Bieber",
+     "Maria",
+     "ad-libs",
+     "dance"
+    ],
+    "queries": [
+     "Bamby Hamin Maria",
+     "Bamby ad-lib teacher"
+    ]
+   },
+   "tw": {
+    "summary": "斑比切換成愛喊口號的老師模式，教河玟跳小賈斯汀的《Maria》並多次合舞",
+    "keywords": [
+     "小賈斯汀",
+     "Maria",
+     "口號",
+     "跳舞"
+    ],
+    "queries": [
+     "斑比 河玟 Maria",
+     "斑比 口號老師"
+    ]
+   }
+  },
+  {
+   "start": 4685,
+   "ko": "하민이 La Mamá de la Mamá 챌린지를 가르쳐주고 분할 컷으로 못 잡은 팬들을 위해 풀캠으로 다시 춘다",
+   "ja": {
+    "summary": "ハミンが「La Mamá de la Mamá」チャレンジを教え、分割カットで見逃したファンのためフルカムでもう一度踊る",
+    "keywords": [
+     "ダンスチャレンジ",
+     "フルカム",
+     "分割カット",
+     "口拍子"
+    ],
+    "queries": [
+     "ハミン バンビ La Mama",
+     "ダンラズ フルカム チャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches the La Mamá de la Mamá challenge, and they dance again in full-cam for fans who missed it in split-screen",
+    "keywords": [
+     "dance challenge",
+     "full cam",
+     "split screen",
+     "mouth beat"
+    ],
+    "queries": [
+     "Hamin Bamby La Mama",
+     "Danlaz full cam"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教跳《La Mamá de la Mamá》挑戰，並為了被分割畫面擋住的粉絲用全身鏡頭重跳一次",
+    "keywords": [
+     "舞蹈挑戰",
+     "全身鏡頭",
+     "分割畫面",
+     "口拍子"
+    ],
+    "queries": [
+     "河玟 斑比 La Mama",
+     "Danlaz 全身鏡頭"
+    ]
+   }
+  },
+  {
+   "start": 4967,
+   "ko": "노아 이름이 들어간 노아주다의 힙합보단 사랑, 사랑보단 돈 이벤트 챌린지를 약올리듯 춰서 웃음을 준다",
+   "ja": {
+    "summary": "ノアの名前が入ったnoahjoodaの「ヒップホップより愛、愛よりお金」イベントチャレンジを煽るように踊り笑わせる",
+    "keywords": [
+     "noahjooda",
+     "ヒップホップより愛",
+     "イベントチャレンジ"
+    ],
+    "queries": [
+     "ハミン バンビ noahjooda",
+     "ハミン バンビ 煽る"
+    ]
+   },
+   "en": {
+    "summary": "They teasingly dance the event challenge for noahjooda’s song containing Noah’s name, sparking laughs",
+    "keywords": [
+     "noahjooda",
+     "hip-hop than love",
+     "event challenge"
+    ],
+    "queries": [
+     "Hamin Bamby noahjooda",
+     "Danlaz teasing dance"
+    ]
+   },
+   "tw": {
+    "summary": "兩人用欠揍的表情跳起名字含諾亞的noahjooda《比起嘻哈更愛愛情，比起愛情更愛錢》活動挑戰",
+    "keywords": [
+     "noahjooda",
+     "愛情與錢",
+     "活動挑戰"
+    ],
+    "queries": [
+     "河玟 斑比 noahjooda",
+     "河玟 斑比 欠揍舞"
+    ]
+   }
+  },
+  {
+   "start": 5274,
+   "ko": "어른스럽고 진중한 모습을 보여주겠다며 과일깎기 게임으로 댄라즈 회식을 건 자존심 대결을 시작한다",
+   "ja": {
+    "summary": "大人っぽく真剣な姿を見せるとして、果物むきゲームでダンラズ打ち上げを懸けたプライド対決を始める",
+    "keywords": [
+     "打ち上げ賭け",
+     "果物むき",
+     "プライド",
+     "ゲーム対決"
+    ],
+    "queries": [
+     "ハミン バンビ 果物むき",
+     "ダンラズ 打ち上げ ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Saying they’ll show a mature side, they launch a pride match over Danlaz dinner using a fruit-peeling game",
+    "keywords": [
+     "dinner bet",
+     "fruit peeling",
+     "pride",
+     "game match"
+    ],
+    "queries": [
+     "Hamin Bamby fruit peeling",
+     "Danlaz dinner game"
+    ]
+   },
+   "tw": {
+    "summary": "說好要展現成熟穩重的一面，兩人用削水果遊戲展開賭上Danlaz聚餐的自尊心對決",
+    "keywords": [
+     "聚餐賭注",
+     "削水果",
+     "自尊心",
+     "遊戲對決"
+    ],
+    "queries": [
+     "河玟 斑比 削水果",
+     "Danlaz 聚餐遊戲"
+    ]
+   }
+  },
+  {
+   "start": 5448,
+   "ko": "과일깎기 게임에서 하민이 방해 멘트 속에 380점으로 이기고 밤비는 파리와 모기 때문에 240점으로 포기한다",
+   "ja": {
+    "summary": "果物むきゲームでハミンが妨害トークの中380点で勝ち、バンビはハエと蚊のせいで240点で諦める",
+    "keywords": [
+     "果物むき",
+     "妨害",
+     "ハエ",
+     "380点"
+    ],
+    "queries": [
+     "ハミン バンビ 果物むき 結果",
+     "バンビ 果物むき 蚊"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wins the fruit-peeling game with 380 points amid chatter while Bamby quits at 240 blaming flies and mosquitoes",
+    "keywords": [
+     "fruit peeling",
+     "chatter",
+     "fly",
+     "380 points"
+    ],
+    "queries": [
+     "Hamin Bamby fruit peeling",
+     "Bamby mosquito"
+    ]
+   },
+   "tw": {
+    "summary": "削水果遊戲河玟在干擾聊天中以380分獲勝，斑比則怪蒼蠅蚊子干擾只拿240分認輸",
+    "keywords": [
+     "削水果",
+     "聊天干擾",
+     "蒼蠅",
+     "380分"
+    ],
+    "queries": [
+     "河玟 斑比 削水果結果",
+     "斑比 削水果蚊子"
+    ]
+   }
+  },
+  {
+   "start": 5816,
+   "ko": "고군분투 게임에서 하민이 6000점으로 밤비의 3000점을 두 배 차이로 이기며 두 번째 게임 승리를 가져간다",
+   "ja": {
+    "summary": "孤軍奮闘ゲームでハミンが6000点を出し、バンビの3000点に倍の差をつけて2戦目を制する",
+    "keywords": [
+     "孤軍奮闘",
+     "クッキーラン",
+     "6000点",
+     "マニト"
+    ],
+    "queries": [
+     "ハミン バンビ 孤軍奮闘",
+     "ハミン 孤軍奮闘 6000点"
+    ]
+   },
+   "en": {
+    "summary": "In the Go-gun-bun-tu game, Hamin doubles Bamby’s score with 6,000 to 3,000, taking the second round",
+    "keywords": [
+     "Gogunbuntu",
+     "Cookie Run",
+     "6000 points",
+     "Secret Santa"
+    ],
+    "queries": [
+     "Hamin Bamby Gogunbuntu",
+     "Hamin 6000 points"
+    ]
+   },
+   "tw": {
+    "summary": "在孤軍奮鬥遊戲中，河玟拿下6000分是斑比3000分的兩倍，再拿下一勝",
+    "keywords": [
+     "孤軍奮鬥",
+     "跑跑薑餅人",
+     "6000分",
+     "小天使"
+    ],
+    "queries": [
+     "河玟 斑比 孤軍奮鬥",
+     "河玟 6000分"
+    ]
+   }
+  },
+  {
+   "start": 6137,
+   "ko": "서로를 닮은 캐릭터 협동 게임에서 하민이 옹순이를 애송이로 말실수하고 둘이 힘을 합쳐 성공한다",
+   "ja": {
+    "summary": "互いに似たキャラの協力ゲームでハミンがオンスニを「エソンイ」と言い間違え、力を合わせてクリアする",
+    "keywords": [
+     "協力ゲーム",
+     "オンスニ",
+     "エソンイ",
+     "言い間違い"
+    ],
+    "queries": [
+     "ハミン オンスニ エソンイ",
+     "バンビ ハミン 協力ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "In a co-op game with characters resembling them, Hamin slips up calling Ongsuni “aesongi” before they clear it together",
+    "keywords": [
+     "co-op game",
+     "Ongsuni",
+     "aesongi",
+     "slip of tongue"
+    ],
+    "queries": [
+     "Hamin Ongsuni slip",
+     "Bamby Hamin co-op"
+    ]
+   },
+   "tw": {
+    "summary": "在像兩人的角色合作遊戲中，河玟把「翁順伊」口誤叫成「小毛頭」，最後兩人攜手過關",
+    "keywords": [
+     "合作遊戲",
+     "翁順伊",
+     "小毛頭",
+     "口誤"
+    ],
+    "queries": [
+     "河玟 翁順伊 口誤",
+     "斑比 河玟 合作遊戲"
+    ]
+   }
+  },
+  {
+   "start": 6435,
+   "ko": "피카츄 배구에서 하민이 직접 중계까지 하며 접전을 펼쳤지만 3판 2선승제에서 밤비가 2대1로 승리한다",
+   "ja": {
+    "summary": "ピカチュウバレーでハミンが実況までして接戦を繰り広げたが、3戦2勝制でバンビが2対1で勝利する",
+    "keywords": [
+     "ピカチュウバレー",
+     "100万ボルト",
+     "ロリポップ",
+     "実況"
+    ],
+    "queries": [
+     "ハミン バンビ ピカチュウバレー",
+     "バンビ ピカチュウバレー 勝"
+    ]
+   },
+   "en": {
+    "summary": "Hamin commentates during a close Pikachu Volleyball match, but Bamby takes the best-of-three series 2 to 1",
+    "keywords": [
+     "Pikachu Volleyball",
+     "thunderbolt",
+     "lollipop",
+     "commentary"
+    ],
+    "queries": [
+     "Hamin Bamby Pikachu Volleyball",
+     "Bamby win"
+    ]
+   },
+   "tw": {
+    "summary": "皮卡丘打排球河玟親自轉播展開激戰，最終三戰兩勝制由斑比2比1獲勝",
+    "keywords": [
+     "皮卡丘打排球",
+     "十萬伏特",
+     "棒棒糖",
+     "轉播"
+    ],
+    "queries": [
+     "河玟 斑比 皮卡丘打排球",
+     "斑比 獲勝"
+    ]
+   }
+  },
+  {
+   "start": 7244,
+   "ko": "고무신 날리기 게임에서 하민과 밤비가 1대1로 맞선 뒤 아이템을 주고받으며 치열하게 대결한다",
+   "ja": {
+    "summary": "ゴム靴飛ばしゲームでハミンとバンビが1対1になり、アイテムを出し合って激しく戦う",
+    "keywords": [
+     "ゴム靴ゲーム",
+     "石投げ",
+     "ウルトラ",
+     "あげるチャンス"
+    ],
+    "queries": [
+     "ハミン バンビ ゴム靴ゲーム",
+     "ハミン ゴム靴 チャンス"
+    ]
+   },
+   "en": {
+    "summary": "Tied 1 to 1 in the rubber shoe throwing game, Hamin and Bamby trade items in a fierce back-and-forth battle",
+    "keywords": [
+     "rubber shoe game",
+     "stone throw",
+     "ultra",
+     "item"
+    ],
+    "queries": [
+     "Hamin Bamby shoe game",
+     "Hamin item"
+    ]
+   },
+   "tw": {
+    "summary": "丟膠鞋遊戲兩人戰成1比1平手，彼此互丟道具展開激烈攻防",
+    "keywords": [
+     "丟膠鞋",
+     "丟石頭",
+     "終極道具",
+     "給你的機會"
+    ],
+    "queries": [
+     "河玟 斑比 丟膠鞋",
+     "河玟 道具"
+    ]
+   }
+  },
+  {
+   "start": 7670,
+   "ko": "은호가 위버스로 하민이 꼭 이겨야 잠을 잘 수 있다고 응원하자 자존심을 건 마지막 피카츄 배구 결승전을 연다",
+   "ja": {
+    "summary": "ウノがWeverseでハミンが勝たないと眠れないと応援し、プライドを懸けた最後のピカチュウバレー決勝を開く",
+    "keywords": [
+     "Weverse",
+     "ピカチュウバレー",
+     "決勝戦"
+    ],
+    "queries": [
+     "ウノ ハミン 応援",
+     "ハミン バンビ ピカチュウ 決勝"
+    ]
+   },
+   "en": {
+    "summary": "After Eunho posts on Weverse he can’t sleep unless Hamin wins, they hold a final pride-stakes Pikachu Volleyball match",
+    "keywords": [
+     "Weverse",
+     "Pikachu Volleyball",
+     "final"
+    ],
+    "queries": [
+     "Eunho cheers Hamin",
+     "Hamin Bamby final"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在Weverse喊話河玟不贏他睡不著，兩人便展開賭上自尊心的皮卡丘打排球最終決賽",
+    "keywords": [
+     "Weverse",
+     "皮卡丘打排球",
+     "決賽"
+    ],
+    "queries": [
+     "銀虎 應援河玟",
+     "河玟 斑比 決賽"
+    ]
+   }
+  },
+  {
+   "start": 7841,
+   "ko": "피카츄 배구 결승전에서 초반 키보드 소동 끝에 하민이 롤리팝 기술로 15대5 완승을 거두며 회식을 따낸다",
+   "ja": {
+    "summary": "ピカチュウバレー決勝戦で序盤のキーボード騒動の末、ハミンがロリポップ技で15対5の圧勝を収め打ち上げを勝ち取る",
+    "keywords": [
+     "ピカチュウバレー",
+     "ロリポップ",
+     "圧勝",
+     "打ち上げ賭け"
+    ],
+    "queries": [
+     "ハミン ピカチュウバレー 優勝",
+     "バンビ ハミン 打ち上げ"
+    ]
+   },
+   "en": {
+    "summary": "After an early keyboard scramble in the Pikachu Volleyball final, Hamin dominates 15 to 5 with lollipop moves to win dinner",
+    "keywords": [
+     "Pikachu Volleyball",
+     "lollipop",
+     "sweep",
+     "dinner bet"
+    ],
+    "queries": [
+     "Hamin Pikachu champ",
+     "Bamby Hamin dinner"
+    ]
+   },
+   "tw": {
+    "summary": "皮卡丘打排球決賽經歷開局鍵盤小插曲後，河玟靠棒棒糖絕招15比5大勝贏得聚餐",
+    "keywords": [
+     "皮卡丘打排球",
+     "棒棒糖",
+     "大勝",
+     "聚餐賭注"
+    ],
+    "queries": [
+     "河玟 皮卡丘打排球冠軍",
+     "斑比 河玟 聚餐"
+    ]
+   }
+  },
+  {
+   "start": 7916,
+   "ko": "전체 스코어 2대2 상황에서 은호의 피카츄 배구 요청에 앞서 고무신 단판 승부를 벌여 하민이 승리한다",
+   "ja": {
+    "summary": "全体スコア2対2の状況で、ウノのピカチュウバレー要望の前にゴム靴1本勝負をしてハミンが勝つ",
+    "keywords": [
+     "ゴム靴ゲーム",
+     "一本勝負",
+     "勝負師"
+    ],
+    "queries": [
+     "ハミン バンビ ゴム靴 決勝",
+     "ミンミン ワンタ"
+    ]
+   },
+   "en": {
+    "summary": "Tied 2 to 2 overall, Hamin wins a sudden-death rubber shoe game ahead of Eunho’s requested Pikachu Volleyball match",
+    "keywords": [
+     "rubber shoe game",
+     "sudden death",
+     "clutch"
+    ],
+    "queries": [
+     "Hamin Bamby shoe final",
+     "Mingming Wangtta"
+    ]
+   },
+   "tw": {
+    "summary": "總比分2比2的情況下，在回應銀虎的皮卡丘打排球請求前，兩人先比一場丟膠鞋單局決勝由河玟獲勝",
+    "keywords": [
+     "丟膠鞋",
+     "單局決勝",
+     "勝負師"
+    ],
+    "queries": [
+     "河玟 斑比 丟膠鞋決賽",
+     "Mingming"
+    ]
+   }
+  },
+  {
+   "start": 8285,
+   "ko": "최종 패배한 밤비가 다음 2차전을 예고하고 둘이 귀가 잘 보이게 포즈를 취하며 캡쳐타임을 진행한다",
+   "ja": {
+    "summary": "最終的に敗れたバンビが第2戦を予告し、2人で耳がよく見えるポーズをとってスクショタイムを行う",
+    "keywords": [
+     "スクショタイム",
+     "第2戦",
+     "耳",
+     "締め"
+    ],
+    "queries": [
+     "ハミン バンビ スクショタイム",
+     "バンビ 第2戦 予告"
+    ]
+   },
+   "en": {
+    "summary": "Defeated overall, Bamby teases a rematch, and both pose showing off their ears for screenshot time",
+    "keywords": [
+     "screenshot time",
+     "rematch",
+     "ears",
+     "wrap up"
+    ],
+    "queries": [
+     "Hamin Bamby screenshot",
+     "Bamby rematch"
+    ]
+   },
+   "tw": {
+    "summary": "最終落敗的斑比預告還有第二回合，兩人擺出清楚露出耳朵的姿勢進行截圖時間",
+    "keywords": [
+     "截圖時間",
+     "第二回合",
+     "耳朵",
+     "結尾"
+    ],
+    "queries": [
+     "河玟 斑比 截圖時間",
+     "斑比 預告二戰"
+    ]
+   }
+  },
+  {
+   "start": 8320,
+   "ko": "밤비가 하민의 승리를 축하하는 은호에게 잘 자라고 인사하고 기가 한도초과됐다며 대성의 한도초과를 추천한다",
+   "ja": {
+    "summary": "バンビがハミンの勝利を祝うウノにおやすみと言い、気が上限超過したとしてテソンの「限度超過」をお勧めする",
+    "keywords": [
+     "おすすめ曲",
+     "テソン",
+     "限度超過"
+    ],
+    "queries": [
+     "バンビ おすすめ曲 限度超過",
+     "バンビ 気 限度超過"
+    ]
+   },
+   "en": {
+    "summary": "Bamby bids goodnight to Eunho celebrating Hamin’s win, recommending Daesung’s Over the Limit because his energy maxed out",
+    "keywords": [
+     "song rec",
+     "Daesung",
+     "Over the Limit"
+    ],
+    "queries": [
+     "Bamby Over the Limit",
+     "Bamby energy maxed"
+    ]
+   },
+   "tw": {
+    "summary": "斑比向慶祝河玟獲勝的銀虎道晚安，並說自己元氣超額推薦大聲的《超過限度》",
+    "keywords": [
+     "推薦曲",
+     "大聲",
+     "超過限度"
+    ],
+    "queries": [
+     "斑比 推薦 超過限度",
+     "斑比 元氣超額"
     ]
    }
   }

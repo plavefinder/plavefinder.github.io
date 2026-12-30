@@ -3,6 +3,758 @@
  "date": "2025-12-08",
  "episodes": [
   {
+   "start": 127,
+   "ko": "예준과 노아가 약 6개월 만에 맏형즈 맛탕즈 유닛 방송으로 돌아왔다고 이야기한다",
+   "ja": {
+    "summary": "イェジュンとノアが約6か月ぶりにマッテョンズ「マッタンズ」のユニット配信で戻ってきたと話す",
+    "keywords": [
+     "マッテョンズ",
+     "マッタンズ",
+     "ユニット配信",
+     "6か月"
+    ],
+    "queries": [
+     "イェジュン ノア マッタンズ 6か月",
+     "PLAVE マッタンズ 配信"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah say they are back with a hyung line “Mattangz” unit live for the first time in about six months",
+    "keywords": [
+     "hyung line",
+     "Mattangz",
+     "unit live",
+     "6 months"
+    ],
+    "queries": [
+     "Yejun Noah Mattangz",
+     "PLAVE unit live"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞表示睽違約六個月以大哥line「拔絲組」小分隊直播回歸",
+    "keywords": [
+     "大哥line",
+     "拔絲組",
+     "小分隊直播",
+     "6個月"
+    ],
+    "queries": [
+     "藝俊 諾亞 拔絲組",
+     "PLAVE 小分隊直播"
+    ]
+   }
+  },
+  {
+   "start": 280,
+   "ko": "노아가 촬영 중 웃고 있었는데도 계속 웃으라는 말을 들었고 지나가던 하민이 웃고 갔다고 한다",
+   "ja": {
+    "summary": "ノアが撮影中に笑っていたのに何度も笑えと言われ、通りかかったハミンに笑われたと話す",
+    "keywords": [
+     "撮影",
+     "笑顔",
+     "表情"
+    ],
+    "queries": [
+     "ノア 笑ってるのに 笑えと",
+     "ノア ハミン 顔 笑う"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he was told to smile more during a shoot even while smiling, and Hamin laughed at him walking by",
+    "keywords": [
+     "shoot",
+     "smile",
+     "expression"
+    ],
+    "queries": [
+     "Noah told to smile",
+     "Hamin laughs at Noah"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說拍攝時明明在笑卻一直被要求多笑一點，連路過的河玟看到他臉都笑了",
+    "keywords": [
+     "拍攝",
+     "微笑",
+     "表情"
+    ],
+    "queries": [
+     "諾亞 拍攝 微笑",
+     "河玟 笑諾亞"
+    ]
+   }
+  },
+  {
+   "start": 357,
+   "ko": "예준이 은호와 주말을 반납하고 곡 작업을 다섯 번 세션 넘게 진행했다고 말한다",
+   "ja": {
+    "summary": "イェジュンがウノと週末を返上して曲作りをし、5セッション以上進めたと話す",
+    "keywords": [
+     "週末返上",
+     "作曲",
+     "セッション"
+    ],
+    "queries": [
+     "イェジュン ウノ 週末 作業",
+     "イェジュン ノア 曲作り"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he and Eunho gave up their weekends to work on music across more than five sessions",
+    "keywords": [
+     "weekend work",
+     "composing",
+     "session"
+    ],
+    "queries": [
+     "Yejun Eunho weekend work",
+     "Yejun Noah song"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說和銀虎犧牲週末時間製作新歌，總共進行了超過五次錄音製作",
+    "keywords": [
+     "犧牲週末",
+     "作曲",
+     "製作"
+    ],
+    "queries": [
+     "藝俊 銀虎 週末工作",
+     "藝俊 諾亞 寫歌"
+    ]
+   }
+  },
+  {
+   "start": 484,
+   "ko": "노아와 예준이 앨범 하나를 내기까지 사진 300장 촬영과 밤비의 안무 수정 등 반년이 걸린다고 설명한다",
+   "ja": {
+    "summary": "ノアとイェジュンがアルバム1枚を出すまでに写真300枚撮影やバンビの振付修正など半年かかると説明する",
+    "keywords": [
+     "カムバ",
+     "アルバム作業",
+     "振付修正",
+     "ジャケット撮影"
+    ],
+    "queries": [
+     "ノア バンビ 振付 修正",
+     "ノア 写真 300枚"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun explain releasing one album takes half a year, including 300 photos and Bamby’s dance revisions",
+    "keywords": [
+     "comeback",
+     "album work",
+     "dance revision",
+     "jacket shoot"
+    ],
+    "queries": [
+     "Noah Bamby dance edit",
+     "Noah 300 photos"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊說明出一張專輯要花半年，包括拍300張概念照與斑比不斷修改編舞",
+    "keywords": [
+     "回歸",
+     "專輯製作",
+     "修改編舞",
+     "封面拍攝"
+    ],
+    "queries": [
+     "諾亞 斑比 改編舞",
+     "諾亞 300張照片"
+    ]
+   }
+  },
+  {
+   "start": 623,
+   "ko": "다음 앨범도 미리 준비해야 한다고 하다가 노아가 너무 많이 스포하면 안 된다며 비밀로 하자고 한다",
+   "ja": {
+    "summary": "次のアルバムも準備中だと話しかけたところで、ノアがスポしすぎはダメだから秘密にしようと言う",
+    "keywords": [
+     "カムバ",
+     "準備",
+     "スポ",
+     "秘密"
+    ],
+    "queries": [
+     "ノア 秘密にしよう",
+     "イェジュン 次のアルバム"
+    ]
+   },
+   "en": {
+    "summary": "After mentioning they are preparing the next album ahead of time, Noah says not to spoil too much and keep it secret",
+    "keywords": [
+     "comeback",
+     "preparation",
+     "spoiler",
+     "secret"
+    ],
+    "queries": [
+     "Noah keep it secret",
+     "Yejun next album"
+    ]
+   },
+   "tw": {
+    "summary": "聊到也正在提前準備下一張專輯時，諾亞說不能爆雷太多要保密",
+    "keywords": [
+     "回歸",
+     "準備",
+     "爆雷",
+     "保密"
+    ],
+    "queries": [
+     "諾亞 保密",
+     "藝俊 下一張專輯"
+    ]
+   }
+  },
+  {
+   "start": 722,
+   "ko": "예준이 친숙한 소리가 들렸다며 다시 들려 달라고 하자 노아가 목이 건조해서 가글한 거라고 한다",
+   "ja": {
+    "summary": "イェジュンが聞き覚えのある音がしたともう一度聞かせてほしいと言うと、ノアが喉が乾燥してうがいしたと言う",
+    "keywords": [
+     "効果音",
+     "うがい",
+     "乾燥",
+     "喉"
+    ],
+    "queries": [
+     "ノア うがい 音",
+     "イェジュン 聞き覚えのある音"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun asks to replay a familiar sound he just heard, Noah says he was gargling because his throat was dry",
+    "keywords": [
+     "sound effect",
+     "gargle",
+     "dry",
+     "throat"
+    ],
+    "queries": [
+     "Noah gargle sound",
+     "Yejun familiar sound"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說聽到熟悉的聲音請諾亞再做一次，諾亞回答說是喉嚨太乾在漱口",
+    "keywords": [
+     "音效",
+     "漱口",
+     "乾燥",
+     "喉嚨"
+    ],
+    "queries": [
+     "諾亞 漱口聲",
+     "藝俊 熟悉的聲音"
+    ]
+   }
+  },
+  {
+   "start": 754,
+   "ko": "BBUU 크리스마스 버전이 멜론 하루 100만 스트리밍을 달성해 팬들에게 감사하다고 전한다",
+   "ja": {
+    "summary": "「BBUU!」クリスマスバージョンがMelonで1日100万再生を達成し、ファンに感謝を伝える",
+    "keywords": [
+     "BBUU",
+     "クリスマスバージョン",
+     "Melon",
+     "100万再生"
+    ],
+    "queries": [
+     "イェジュン BBUU クリスマス 100万",
+     "ノア Weverse 乗り遅れ"
+    ]
+   },
+   "en": {
+    "summary": "They thank fans after BBUU! Christmas Version hits 1 million streams in a single day on Melon",
+    "keywords": [
+     "BBUU",
+     "Christmas version",
+     "Melon",
+     "1M streams"
+    ],
+    "queries": [
+     "Yejun BBUU 1 million",
+     "Noah Weverse late"
+    ]
+   },
+   "tw": {
+    "summary": "感謝粉絲讓《BBUU!》聖誕版在Melon一天內達成100萬串流紀錄",
+    "keywords": [
+     "BBUU",
+     "聖誕版",
+     "Melon",
+     "100萬串流"
+    ],
+    "queries": [
+     "藝俊 BBUU 100萬",
+     "諾亞 Weverse 晚回覆"
+    ]
+   }
+  },
+  {
+   "start": 846,
+   "ko": "노아와 예준이 BBUU 크리스마스 버전을 한 달도 안 돼 깜짝 선물로 준비해 발매했다고 밝힌다",
+   "ja": {
+    "summary": "ノアとイェジュンが「BBUU!」クリスマスバージョンを1か月足らずでサプライズプレゼントとして準備したと明かす",
+    "keywords": [
+     "サプライズ",
+     "音源リリース",
+     "拾った感",
+     "ツンデレ"
+    ],
+    "queries": [
+     "ノア BBUU サプライズ",
+     "イェジュン ノア ツンデレ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun reveal they prepared and released BBUU! Christmas Version as a surprise gift in less than a month",
+    "keywords": [
+     "surprise gift",
+     "release",
+     "tsundere"
+    ],
+    "queries": [
+     "Noah BBUU surprise",
+     "Yejun Noah tsundere"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊透露《BBUU!》聖誕版不到一個月就準備好，當作驚喜禮物發行",
+    "keywords": [
+     "驚喜禮物",
+     "音源發行",
+     "順手撿的",
+     "傲嬌"
+    ],
+    "queries": [
+     "諾亞 BBUU 驚喜禮物",
+     "藝俊 諾亞 傲嬌"
+    ]
+   }
+  },
+  {
+   "start": 952,
+   "ko": "노아가 어제 은호가 시킨 토마토 파스타에서 달고 매운 김치찌개 맛이 났다고 말한다",
+   "ja": {
+    "summary": "ノアが昨日ウノの頼んだトマトパスタから甘辛いキムチチゲの味がしたと話す",
+    "keywords": [
+     "トマトパスタ",
+     "キムチチゲ",
+     "出前"
+    ],
+    "queries": [
+     "ノア ウノ キムチチゲ パスタ",
+     "イェジュン 甘いキムチチゲ"
+    ]
+   },
+   "en": {
+    "summary": "Noah says the tomato pasta Eunho ordered yesterday tasted like sweet and spicy kimchi stew",
+    "keywords": [
+     "tomato pasta",
+     "kimchi stew",
+     "delivery"
+    ],
+    "queries": [
+     "Noah Eunho kimchi pasta",
+     "Yejun sweet kimchi stew"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說昨天銀虎點的番茄義大利麵吃起來像又甜又辣的泡菜鍋",
+    "keywords": [
+     "番茄義大利麵",
+     "泡菜鍋",
+     "外送"
+    ],
+    "queries": [
+     "諾亞 銀虎 泡菜鍋麵",
+     "藝俊 甜泡菜鍋"
+    ]
+   }
+  },
+  {
+   "start": 1069,
+   "ko": "예준과 노아가 고바삭과 스테이크 파스타, 수타 유니짜장을 나눠 먹으며 페투치네 면 이야기를 한다",
+   "ja": {
+    "summary": "イェジュンとノアがコバサク、ステーキパスタ、手打ちユニジャジャンを分け合いながらフェットチーネ麺について話す",
+    "keywords": [
+     "コバサク",
+     "ステーキパスタ",
+     "ユニジャジャン",
+     "フェットチーネ"
+    ],
+    "queries": [
+     "イェジュン ノア コバサク パスタ",
+     "ノア ウノ フェットチーネ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah talk about sharing Gobasak, steak pasta, and hand-pulled jajangmyeon while chatting about fettuccine noodles",
+    "keywords": [
+     "Gobasak",
+     "steak pasta",
+     "yuni jajang",
+     "fettuccine"
+    ],
+    "queries": [
+     "Yejun Noah Gobasak",
+     "Noah Eunho fettuccine"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞聊著分食Gobasak、牛排義大利麵與手工炸醬麵，並談起寬扁麵口感",
+    "keywords": [
+     "Gobasak",
+     "牛排義大利麵",
+     "肉末炸醬麵",
+     "寬扁麵"
+    ],
+    "queries": [
+     "藝俊 諾亞 牛排麵",
+     "諾亞 銀虎 寬扁麵"
+    ]
+   }
+  },
+  {
+   "start": 1265,
+   "ko": "노아와 예준이 작업 끝내려다 10분만 더 해보자고 해서 마무리했고 은호도 좋아했다고 말한다",
+   "ja": {
+    "summary": "ノアとイェジュンが作業を切り上げようとしたが「あと10分だけ」と続けて完成させ、ウノも喜んだと話す",
+    "keywords": [
+     "作曲",
+     "あと10分",
+     "完成"
+    ],
+    "queries": [
+     "ノア あと10分だけ",
+     "イェジュン ウノ 作業話"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun say they almost quit working before pushing “just 10 more minutes” to finish, which Eunho loved too",
+    "keywords": [
+     "composing",
+     "10 minutes",
+     "finish"
+    ],
+    "queries": [
+     "Noah 10 more minutes",
+     "Yejun Eunho studio"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊本來想收工了，後來決定「再試10分鐘」成功完成作品，銀虎也很喜歡",
+    "keywords": [
+     "作曲",
+     "再10分鐘",
+     "完成"
+    ],
+    "queries": [
+     "諾亞 再10分鐘",
+     "藝俊 銀虎 製作"
+    ]
+   }
+  },
+  {
+   "start": 1403,
+   "ko": "노아가 헬스장 소문을 듣고 예준에게 운동을 왜 쉬는지 묻자 예준이 슬림으로 추구미가 바뀌었다고 한다",
+   "ja": {
+    "summary": "ノアがジムの噂を聞いてイェジュンに運動を休む理由を尋ねると、イェジュンはスリム体型を目指すと答える",
+    "keywords": [
+     "ジム",
+     "PT終了",
+     "スリム",
+     "目指す姿"
+    ],
+    "queries": [
+     "イェジュン 運動 休む理由",
+     "イェジュン 弘大 路上ライブ 肩"
+    ]
+   },
+   "en": {
+    "summary": "Hearing gym rumors, Noah asks Yejun why he stopped working out, and Yejun says his ideal look switched to slim",
+    "keywords": [
+     "gym",
+     "PT ended",
+     "slim",
+     "ideal look"
+    ],
+    "queries": [
+     "Yejun workout break",
+     "Yejun Hongdae shoulders"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞聽到健身房傳聞問藝俊為何停練，藝俊說現在追求的風格改成纖細型",
+    "keywords": [
+     "健身房",
+     "私教課結束",
+     "纖細",
+     "追求風格"
+    ],
+    "queries": [
+     "藝俊 停練原因",
+     "藝俊 弘大 肩膀"
+    ]
+   }
+  },
+  {
+   "start": 1516,
+   "ko": "노아와 예준이 운동을 놓은 은호의 근육이 다 녹아 마른 가지와 가시 같다고 놀린다",
+   "ja": {
+    "summary": "ノアとイェジュンが運動をやめたウノの筋肉が溶け落ちて枯れ枝やトゲのようだとからかう",
+    "keywords": [
+     "筋肉",
+     "枯れ枝",
+     "トゲ"
+    ],
+    "queries": [
+     "ノア イェジュン ウノ トゲ",
+     "ウノ 筋肉 溶けた"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun tease Eunho for quitting workouts, saying his muscles melted away like a dry twig or thorn",
+    "keywords": [
+     "muscle",
+     "dry twig",
+     "thorn"
+    ],
+    "queries": [
+     "Noah Yejun Eunho twig",
+     "Eunho melted muscle"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊調侃放棄運動的銀虎，說他的肌肉都融化了瘦得像枯枝和刺一樣",
+    "keywords": [
+     "肌肉",
+     "枯枝",
+     "刺"
+    ],
+    "queries": [
+     "諾亞 藝俊 銀虎 枯枝",
+     "銀虎 肌肉融化"
+    ]
+   }
+  },
+  {
+   "start": 1611,
+   "ko": "노아가 은호와 하민이 PT가 남았는데 안 온다는 이야기를 들었고 발레는 코어 유지 정도라고 한다",
+   "ja": {
+    "summary": "ノアがウノとハミンのPTが残っているのに来ないと聞いたと言い、バレエは体幹維持程度だと話す",
+    "keywords": [
+     "PT",
+     "バレエ"
+    ],
+    "queries": [
+     "ノア ハミン テコンドー 体幹",
+     "イェジュン バレエ 習いたい"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he heard Eunho and Hamin still have PT sessions left unused, and comments ballet is just core maintenance",
+    "keywords": [
+     "PT",
+     "ballet"
+    ],
+    "queries": [
+     "Noah Hamin core",
+     "Yejun learn ballet"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說聽說銀虎跟河玟明明還有剩餘的私教課卻沒去，並說芭蕾大概算維持核心",
+    "keywords": [
+     "私教課",
+     "芭蕾"
+    ],
+    "queries": [
+     "諾亞 河玟 核心",
+     "藝俊 想學芭蕾"
+    ]
+   }
+  },
+  {
+   "start": 1760,
+   "ko": "노아가 닭가슴살 벌크업의 고충을 토로하며 예전에 트레이너가 일어나자마자 먹으라고 했다고 말한다",
+   "ja": {
+    "summary": "ノアが鶏むね肉のバルクアップの大変さを語り、以前トレーナーに起床直後に食べろと言われたと話す",
+    "keywords": [
+     "バルクアップ",
+     "鶏むね肉",
+     "タンパク質",
+     "トレーナー"
+    ],
+    "queries": [
+     "ノア 鶏むね肉 トレーナー",
+     "ノア 冬 バルクアップ"
+    ]
+   },
+   "en": {
+    "summary": "Noah vents about bulking up on chicken breast, recalling a trainer telling him to eat it right after waking up",
+    "keywords": [
+     "bulking up",
+     "chicken breast",
+     "protein",
+     "trainer"
+    ],
+    "queries": [
+     "Noah chicken breast trainer",
+     "Noah winter bulk"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞吐露吃雞胸肉增肌的辛苦，提到以前教練叫他一起床就要馬上吃",
+    "keywords": [
+     "增肌",
+     "雞胸肉",
+     "蛋白質",
+     "教練"
+    ],
+    "queries": [
+     "諾亞 雞胸肉 教練",
+     "諾亞 冬天增肌"
+    ]
+   }
+  },
+  {
+   "start": 1936,
+   "ko": "예준이 힐리스를 처음 타고 다리에 알이 배겨 못 걸었다고 하자 노아가 기어갔냐고 놀린다",
+   "ja": {
+    "summary": "イェジュンがヒーリーズを初めて履いて脚が筋肉痛で歩けなかったと言うと、ノアが這って行ったのかとからかう",
+    "keywords": [
+     "ヒーリーズ",
+     "筋肉痛",
+     "脚の痛み",
+     "PT"
+    ],
+    "queries": [
+     "イェジュン ヒーリーズ 翌日",
+     "ノア PT 半殺し"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun says his legs were too sore to walk after first trying Heelys, Noah teases him asking if he crawled",
+    "keywords": [
+     "Heelys",
+     "muscle soreness",
+     "legs",
+     "PT"
+    ],
+    "queries": [
+     "Yejun Heelys sore",
+     "Noah PT story"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說第一次穿暴走鞋隔天腿痠到不能走，諾亞立刻笑問他是不是爬去廁所",
+    "keywords": [
+     "暴走鞋",
+     "肌肉痠痛",
+     "腿痠",
+     "私教課"
+    ],
+    "queries": [
+     "藝俊 暴走鞋 腿痠",
+     "諾亞 私教課"
+    ]
+   }
+  },
+  {
+   "start": 2047,
+   "ko": "예준이 촬영과 춤을 핑계로 4개월 동안 하체 운동을 피하고 상체만 했다고 고백한다",
+   "ja": {
+    "summary": "イェジュンが撮影やダンスを口実に、4か月間下半身のトレーニングを避けて上半身だけやったと告白する",
+    "keywords": [
+     "下半身トレ",
+     "上半身トレ",
+     "白状",
+     "PT"
+    ],
+    "queries": [
+     "イェジュン 下半身 4か月",
+     "イェジュン 先生 ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun confesses he skipped leg day for four months using shoots and dancing as excuses to train only upper body",
+    "keywords": [
+     "leg day",
+     "upper body",
+     "confession",
+     "PT"
+    ],
+    "queries": [
+     "Yejun skipped legs 4 months",
+     "Yejun upper body"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊坦承用拍攝和跳舞當藉口，長達4個月避開練腿只做上半身訓練",
+    "keywords": [
+     "練腿",
+     "上半身訓練",
+     "坦承",
+     "私教課"
+    ],
+    "queries": [
+     "藝俊 4個月沒練腿",
+     "藝俊 只練上半身"
+    ]
+   }
+  },
+  {
+   "start": 2119,
+   "ko": "노아가 예준의 근육을 만져보며 수분이 빠진 상태라 물 주면 된다고 하고 자신의 근육도 줄어 아쉽다고 한다",
+   "ja": {
+    "summary": "ノアがイェジュンの筋肉を触って水分が抜けただけと言い、自分の筋肉も減って寂しいと語る",
+    "keywords": [
+     "筋肉",
+     "水分",
+     "バルクアップ",
+     "感傷"
+    ],
+    "queries": [
+     "ノア 筋肉 我が子",
+     "イェジュン ノア 筋肉 触る"
+    ]
+   },
+   "en": {
+    "summary": "Noah feels Yejun’s muscles saying they just lost water, and mourns his own shrinking muscles like parting with his kids",
+    "keywords": [
+     "muscle",
+     "water",
+     "bulk up",
+     "emotional"
+    ],
+    "queries": [
+     "Noah muscle babies",
+     "Yejun Noah feel muscle"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞摸了藝俊的肌肉說只是缺水，同時感嘆自己的肌肉變小像送別小孩一樣心痛",
+    "keywords": [
+     "肌肉",
+     "水分",
+     "增肌",
+     "感傷"
+    ],
+    "queries": [
+     "諾亞 肌肉 小孩",
+     "藝俊 諾亞 摸肌肉"
+    ]
+   }
+  },
+  {
    "start": 2289,
    "ko": "노아가 발포 비타민을 기포 비타민이라고 말해 웃음을 주고 사쏘몰 챌린지 중이라고 한다",
    "ja": {
@@ -46,6 +798,301 @@
     "queries": [
      "諾亞 氣泡維他命",
      "諾亞 維他命"
+    ]
+   }
+  },
+  {
+   "start": 2389,
+   "ko": "예준이 레몬즙과 올리브오일 챌린지를 그만두고 계란후라이에 쓴다고 하자 노아가 제미나이에게 물어보자고 한다",
+   "ja": {
+    "summary": "イェジュンがレモン汁とオリーブオイルの挑戦をやめて目玉焼きに使うと言うと、ノアがGeminiに聞こうと提案する",
+    "keywords": [
+     "オリーブオイル",
+     "レモン汁",
+     "目玉焼き",
+     "Gemini"
+    ],
+    "queries": [
+     "イェジュン オリーブオイル 目玉焼き",
+     "ノア Gemini 聞く"
+    ]
+   },
+   "en": {
+    "summary": "Yejun quits the lemon juice and olive oil challenge to use it for fried eggs, and Noah suggests asking Gemini",
+    "keywords": [
+     "olive oil",
+     "lemon juice",
+     "fried eggs",
+     "Gemini"
+    ],
+    "queries": [
+     "Yejun olive oil eggs",
+     "Noah ask Gemini"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊決定放棄檸檬汁配橄欖油挑戰改拿來煎蛋，諾亞則提議問問Gemini",
+    "keywords": [
+     "橄欖油",
+     "檸檬汁",
+     "煎蛋",
+     "Gemini"
+    ],
+    "queries": [
+     "藝俊 橄欖油 煎蛋",
+     "諾亞 問Gemini"
+    ]
+   }
+  },
+  {
+   "start": 2549,
+   "ko": "노아가 예준에게 남은 레몬즙으로 밤비와 함께 제로진저토닉 하이볼을 만들어 먹자고 제안한다",
+   "ja": {
+    "summary": "ノアがイェジュンに、残ったレモン汁でバンビと一緒にゼロジンジャートニックハイボールを作ろうと提案する",
+    "keywords": [
+     "レモン汁",
+     "ハイボール",
+     "ゼロジンジャートニック"
+    ],
+    "queries": [
+     "ノア バンビ ハイボール",
+     "イェジュン ゼロジンジャートニック"
+    ]
+   },
+   "en": {
+    "summary": "Noah suggests Yejun use the leftover lemon juice to make zero ginger tonic highballs for him and Bamby",
+    "keywords": [
+     "lemon juice",
+     "highball",
+     "zero ginger tonic"
+    ],
+    "queries": [
+     "Noah Bamby highball",
+     "Yejun zero ginger tonic"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提議藝俊用剩下的檸檬汁，和斑比一起調零糖薑汁通寧Highball喝",
+    "keywords": [
+     "檸檬汁",
+     "Highball",
+     "零糖薑汁通寧"
+    ],
+    "queries": [
+     "諾亞 斑比 Highball",
+     "藝俊 零糖通寧"
+    ]
+   }
+  },
+  {
+   "start": 2657,
+   "ko": "예준과 노아가 마니또를 지금 바로 하면 티가 나고 락커에 넣는 건 느끼하다고 이야기한다",
+   "ja": {
+    "summary": "イェジュンとノアが、マニトを今すぐやるとバレるしロッカーに入れるのはキザだと話す",
+    "keywords": [
+     "マニト",
+     "ロッカー",
+     "メモ",
+     "キザ"
+    ],
+    "queries": [
+     "イェジュン ノア マニト ロッカー",
+     "ノア マニト キザ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah agree doing Secret Santa too early makes it obvious, and slipping gifts into lockers is way too cheesy",
+    "keywords": [
+     "Secret Santa",
+     "locker",
+     "note",
+     "cheesy"
+    ],
+    "queries": [
+     "Yejun Noah locker",
+     "Noah Secret Santa cheesy"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞說現在就送小天使禮物太明顯，放進置物櫃也太肉麻了",
+    "keywords": [
+     "小天使",
+     "置物櫃",
+     "紙條",
+     "肉麻"
+    ],
+    "queries": [
+     "藝俊 諾亞 置物櫃",
+     "諾亞 小天使 肉麻"
+    ]
+   }
+  },
+  {
+   "start": 2851,
+   "ko": "예준이 마니또를 두 번 뽑아서 자신이 누구의 마니또인지 헷갈린다고 고백해 노아가 폭소한다",
+   "ja": {
+    "summary": "イェジュンがマニトを2回引いたせいで誰の担当か分からなくなったと告白し、ノアが爆笑する",
+    "keywords": [
+     "マニト",
+     "告白",
+     "ハプニング",
+     "白状"
+    ],
+    "queries": [
+     "イェジュン マニト 忘れた",
+     "イェジュン ノア マニト 事故"
+    ]
+   },
+   "en": {
+    "summary": "Yejun confesses he got confused about whose Secret Santa he is after drawing twice, making Noah burst out laughing",
+    "keywords": [
+     "Secret Santa",
+     "confession",
+     "accident",
+     "mix-up"
+    ],
+    "queries": [
+     "Yejun forgot Secret Santa",
+     "Yejun Noah mix-up"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊坦承因為抽了兩次小天使所以搞混自己要照顧誰，讓諾亞當場爆笑",
+    "keywords": [
+     "小天使",
+     "坦承",
+     "事故",
+     "搞混"
+    ],
+    "queries": [
+     "藝俊 忘記小天使",
+     "藝俊 諾亞 小天使事故"
+    ]
+   }
+  },
+  {
+   "start": 2980,
+   "ko": "예준과 노아가 가스통과 드럼통, 철조망이 섞인 스튜디오에서 누아르 영화 대본 만들기를 소개한다",
+   "ja": {
+    "summary": "イェジュンとノアがガスボンベやドラム缶、有刺鉄線が混ざったスタジオでノワール映画の台本作りを紹介する",
+    "keywords": [
+     "ノワール",
+     "セット",
+     "有刺鉄線",
+     "映画台本"
+    ],
+    "queries": [
+     "イェジュン ノア ノワール セット",
+     "ノア トントン魔法"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah introduce noir scriptwriting in a studio filled with gas tanks, oil drums, and barbed wire",
+    "keywords": [
+     "noir",
+     "set",
+     "barbed wire",
+     "movie script"
+    ],
+    "queries": [
+     "Yejun Noah noir set",
+     "Noah magic tap"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞在混雜瓦斯桶、鐵桶與鐵絲網的棚內，介紹黑色電影劇本創作單元",
+    "keywords": [
+     "黑色電影",
+     "佈景",
+     "鐵絲網",
+     "電影劇本"
+    ],
+    "queries": [
+     "藝俊 諾亞 黑色電影佈景",
+     "諾亞 拍拍魔法"
+    ]
+   }
+  },
+  {
+   "start": 3111,
+   "ko": "노아가 누아르 주인공 이름을 노아르와 예주르로 지었다가 예준이 황막춘이라고 하자 웃는다",
+   "ja": {
+    "summary": "ノアがノワール主人公をノアールとイェジュルと名付けるが、イェジュンがファン・マクチュンと言い出して笑う",
+    "keywords": [
+     "ノアール",
+     "イェジュル",
+     "ファン・マクチュン",
+     "キャラ"
+    ],
+    "queries": [
+     "ノア イェジュル ノアール",
+     "イェジュン ファン・マクチュン"
+    ]
+   },
+   "en": {
+    "summary": "Noah names the noir leads Noah-r and Yejur, then laughs when Yejun insists on naming himself Hwang Makchun",
+    "keywords": [
+     "Noah-r",
+     "Yejur",
+     "Hwang Makchun",
+     "character"
+    ],
+    "queries": [
+     "Noah Yejur Noah-r",
+     "Yejun Hwang Makchun"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把黑色電影主角取名諾亞爾與藝朱爾，藝俊卻突然說要叫黃幕春讓人大笑",
+    "keywords": [
+     "諾亞爾",
+     "藝朱爾",
+     "黃幕春",
+     "角色"
+    ],
+    "queries": [
+     "諾亞 藝朱爾 諾亞爾",
+     "藝俊 黃幕春"
+    ]
+   }
+  },
+  {
+   "start": 3346,
+   "ko": "하민이 위버스에 노아르맨션을 보내자 노아가 예준 이름을 와르르로 바꾸고 예준은 매점 두목 설정을 만든다",
+   "ja": {
+    "summary": "ハミンがWeverseに「ノアールマンション」と送ると、ノアがイェジュンの名前をワルルに変え、イェジュンは売店の親分設定を作る",
+    "keywords": [
+     "ノアールマンション",
+     "ワルル",
+     "クァク・キテ"
+    ],
+    "queries": [
+     "ハミン Weverse ノアールマンション",
+     "イェジュン 売店 親分"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin posts “Noah-r Mansion” on Weverse, Noah renames Yejun to Waruru and Yejun invents a school snack bar boss setting",
+    "keywords": [
+     "Noah-r Mansion",
+     "Waruru",
+     "Kwak Kitae"
+    ],
+    "queries": [
+     "Hamin Weverse Noah-r Mansion",
+     "Yejun snack bar boss"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在Weverse傳了「諾亞爾公寓」後，諾亞把藝俊改名為瓦魯魯，藝俊則編出福利社老大設定",
+    "keywords": [
+     "諾亞爾公寓",
+     "瓦魯魯",
+     "郭基泰"
+    ],
+    "queries": [
+     "河玟 Weverse 諾亞爾公寓",
+     "藝俊 福利社老大"
     ]
    }
   },
@@ -98,6 +1145,989 @@
     "queries": [
      "藝俊 黃莫春",
      "藝俊 Noir 續集"
+    ]
+   }
+  },
+  {
+   "start": 3704,
+   "ko": "노아가 노아르와 와르르의 어머니들이 동네 친구고 1980년대 늦둥이 설정을 붙여 세계관을 완성한다",
+   "ja": {
+    "summary": "ノアがノアールとワルルの母親が幼なじみで、1980年代生まれの末っ子だという設定を加えて世界観を完成させる",
+    "keywords": [
+     "ノアールマンション",
+     "末っ子",
+     "1980年代",
+     "母親"
+    ],
+    "queries": [
+     "ノア マクチュン キテ 末っ子",
+     "イェジュン ノア 世界観"
+    ]
+   },
+   "en": {
+    "summary": "Noah finishes the lore by adding that Noah-r and Waruru’s mothers are childhood friends and they are late-born kids from the 1980s",
+    "keywords": [
+     "Noah-r Mansion",
+     "late-born",
+     "1980s",
+     "mothers"
+    ],
+    "queries": [
+     "Noah late-born lore",
+     "Yejun Noah worldbuilding"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞補上諾亞爾和瓦魯魯的媽媽是鄰居好友、兩人是1980年代老么的設定，完成世界觀",
+    "keywords": [
+     "諾亞爾公寓",
+     "老么",
+     "1980年代",
+     "媽媽"
+    ],
+    "queries": [
+     "諾亞 老么設定",
+     "藝俊 諾亞 世界觀"
+    ]
+   }
+  },
+  {
+   "start": 3866,
+   "ko": "예준과 노아가 대성휘예고 매점의 마지막 햄버거를 두고 싸우는 상황을 정해 제미나이에게 대본을 맡긴다",
+   "ja": {
+    "summary": "イェジュンとノアがデソンフィ芸高の売店最後のハンバーガーを巡る争いを設定し、Geminiに台本作成を任せる",
+    "keywords": [
+     "ハンバーガー",
+     "売店",
+     "ネバーガー",
+     "Gemini"
+    ],
+    "queries": [
+     "イェジュン 俺のバーガー 英語",
+     "ノア ハンバーガー 争奪戦"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah set up a fight over the last cafeteria burger at Daeseonghwi Arts High and ask Gemini to write the script",
+    "keywords": [
+     "hamburger",
+     "cafeteria",
+     "never-ger",
+     "Gemini"
+    ],
+    "queries": [
+     "Yejun my burger English",
+     "Noah burger fight"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞設定在大星輝藝高福利社爭奪最後一個漢堡，並交給Gemini撰寫劇本",
+    "keywords": [
+     "漢堡",
+     "福利社",
+     "never-ger",
+     "Gemini"
+    ],
+    "queries": [
+     "藝俊 我的漢堡 英文",
+     "諾亞 漢堡爭奪戰"
+    ]
+   }
+  },
+  {
+   "start": 4006,
+   "ko": "노아가 배신한 와르르를 납치해 발로 차고 문어 마녀 밈 노래를 틀어 용궁으로 보내는 결말을 짠다",
+   "ja": {
+    "summary": "ノアが裏切ったワルルを拉致して蹴り、タコの魔女のミーム曲を流して竜宮へ送り返す結末を作る",
+    "keywords": [
+     "拉致",
+     "タコの魔女",
+     "竜宮",
+     "ハッピーエンド"
+    ],
+    "queries": [
+     "ノア タコの魔女 ミーム",
+     "ノア ワルル 竜宮"
+    ]
+   },
+   "en": {
+    "summary": "Noah writes an ending where he kidnaps and kicks the traitorous Waruru, plays the sea witch meme song, and sends him to the Dragon Palace",
+    "keywords": [
+     "kidnap",
+     "sea witch",
+     "Dragon Palace",
+     "happy ending"
+    ],
+    "queries": [
+     "Noah sea witch meme",
+     "Noah Waruru Dragon Palace"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞寫出綁架背叛的瓦魯魯、踹他一腳再播放章魚魔女迷因歌送他回龍宮的結局",
+    "keywords": [
+     "綁架",
+     "章魚魔女",
+     "龍宮",
+     "快樂結局"
+    ],
+    "queries": [
+     "諾亞 章魚魔女 迷因",
+     "諾亞 瓦魯魯 龍宮"
+    ]
+   }
+  },
+  {
+   "start": 4218,
+   "ko": "노아가 예준의 매점 대본을 정리하고 예준이 제미나이로 1분짜리 누아르 대본을 처음 생성한다",
+   "ja": {
+    "summary": "ノアがイェジュンの売店台本を整理し、イェジュンがGeminiで1分のノワール台本を初めて生成する",
+    "keywords": [
+     "Gemini",
+     "台本生成",
+     "1分ノワール",
+     "お離しください"
+    ],
+    "queries": [
+     "イェジュン Gemini 初めて",
+     "ノア 半分に分けて"
+    ]
+   },
+   "en": {
+    "summary": "Noah organizes Yejun’s cafeteria script, and Yejun uses Gemini for the first time to generate a one-minute noir script",
+    "keywords": [
+     "Gemini",
+     "script generation",
+     "1-min noir",
+     "let go"
+    ],
+    "queries": [
+     "Yejun Gemini first time",
+     "Noah split in half"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞整理藝俊的福利社劇本，藝俊也第一次使用Gemini生成一分鐘黑色電影劇本",
+    "keywords": [
+     "Gemini",
+     "劇本生成",
+     "一分鐘黑色電影",
+     "請放手"
+    ],
+    "queries": [
+     "藝俊 第一次用Gemini",
+     "諾亞 切一半"
+    ]
+   }
+  },
+  {
+   "start": 4355,
+   "ko": "노아가 노아르맨션 설정을 입력하던 중 은호가 위버스에 타령하냐고 댓글을 달아 밈을 모른다고 놀린다",
+   "ja": {
+    "summary": "ノアがノアールマンションの設定を入力中、ウノがWeverseで念仏かとコメントし、ミームを知らないとからかう",
+    "keywords": [
+     "ノアールマンション",
+     "レベルアップ",
+     "Weverse"
+    ],
+    "queries": [
+     "ノア ウノ 念仏",
+     "ウノ タコの魔女 知らない"
+    ]
+   },
+   "en": {
+    "summary": "While Noah types the Noah-r Mansion prompt, Eunho comments on Weverse asking if he’s chanting, getting teased for not knowing the meme",
+    "keywords": [
+     "Noah-r Mansion",
+     "level up",
+     "Weverse"
+    ],
+    "queries": [
+     "Noah Eunho chanting",
+     "Eunho sea witch meme"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞輸入諾亞爾公寓設定時，銀虎在Weverse留言問他在唱什麼念經，被虧不懂迷因",
+    "keywords": [
+     "諾亞爾公寓",
+     "升級",
+     "Weverse"
+    ],
+    "queries": [
+     "諾亞 銀虎 念經",
+     "銀虎 章魚魔女"
+    ]
+   }
+  },
+  {
+   "start": 4672,
+   "ko": "예준과 노아가 제미나이가 써준 황막춘과 곽기태의 매점 햄버거 대본을 직접 연기한다",
+   "ja": {
+    "summary": "イェジュンとノアがGeminiの書いたファン・マクチュンとクァク・キテの売店ハンバーガー台本を直接演じる",
+    "keywords": [
+     "演技",
+     "ファン・マクチュン",
+     "クァク・キテ",
+     "ハンバーガー"
+    ],
+    "queries": [
+     "イェジュン ノア 売店 演技",
+     "ノア Gemini 失敗"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah act out the cafeteria hamburger script written by Gemini for Hwang Makchun and Kwak Kitae",
+    "keywords": [
+     "acting",
+     "Hwang Makchun",
+     "Kwak Kitae",
+     "hamburger"
+    ],
+    "queries": [
+     "Yejun Noah cafeteria acting",
+     "Noah Gemini fail"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞親自演出Gemini寫的黃幕春與郭基泰福利社漢堡劇本",
+    "keywords": [
+     "演戲",
+     "黃幕春",
+     "郭基泰",
+     "漢堡"
+    ],
+    "queries": [
+     "藝俊 諾亞 福利社演戲",
+     "諾亞 Gemini 崩壞"
+    ]
+   }
+  },
+  {
+   "start": 4895,
+   "ko": "노아와 예준이 제미나이의 노아르맨션 대본에 맞춰 의자 발차기와 문어 마녀 노래까지 열연한다",
+   "ja": {
+    "summary": "ノアとイェジュンがGeminiのノアールマンション台本に合わせ、椅子蹴りからタコの魔女の歌まで熱演する",
+    "keywords": [
+     "ノアールマンション",
+     "演技",
+     "椅子蹴り",
+     "タコの魔女"
+    ],
+    "queries": [
+     "ノア イェジュン ノアールマンション 演技",
+     "ノア みぞおち キック"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun passionately act out Gemini’s Noah-r Mansion script, from kicking the chair to singing the sea witch song",
+    "keywords": [
+     "Noah-r Mansion",
+     "acting",
+     "chair kick",
+     "sea witch"
+    ],
+    "queries": [
+     "Noah Yejun Noah-r Mansion",
+     "Noah kick chair"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊配合Gemini的諾亞爾公寓劇本，從踹椅子到唱章魚魔女歌全都賣力演出",
+    "keywords": [
+     "諾亞爾公寓",
+     "演戲",
+     "踹椅子",
+     "章魚魔女"
+    ],
+    "queries": [
+     "諾亞 藝俊 諾亞爾公寓",
+     "諾亞 踹椅子"
+    ]
+   }
+  },
+  {
+   "start": 5181,
+   "ko": "노아와 예준이 하민, 밤비, 은호의 위버스 댓글을 읽으며 1분 제약 때문에 전개가 빨랐다고 말한다",
+   "ja": {
+    "summary": "ノアとイェジュンがハミン、バンビ、ウノのWeverseコメントを読み、1分制限のせいで展開が速すぎたと話す",
+    "keywords": [
+     "Weverse",
+     "ガールフレンド",
+     "バンビウノ"
+    ],
+    "queries": [
+     "ハミン キテ ガールフレンド",
+     "バンビ 展開 いい"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun read Weverse comments from Hamin, Bamby, and Eunho, noting the plot rushed because of the one-minute limit",
+    "keywords": [
+     "Weverse",
+     "girlfriend",
+     "Bamby Eunho"
+    ],
+    "queries": [
+     "Hamin Kitae girlfriend",
+     "Bamby good pacing"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊念出河玟、斑比、銀虎的Weverse留言，表示是因為1分鐘限制才讓劇情展開太快",
+    "keywords": [
+     "Weverse",
+     "女朋友",
+     "斑比銀虎"
+    ],
+    "queries": [
+     "河玟 基泰 女朋友",
+     "斑比 劇情展開"
+    ]
+   }
+  },
+  {
+   "start": 5305,
+   "ko": "예준과 노아가 VIP 시사회 축하 공연으로 화사의 굿바이 무대를 흰 옷과 검은 옷으로 재연하기로 한다",
+   "ja": {
+    "summary": "イェジュンとノアがVIP試写会の祝賀公演として、ファサの「Good Goodbye」を白と黒の服で再現することにする",
+    "keywords": [
+     "祝賀公演",
+     "ファサ",
+     "Good Goodbye",
+     "囲碁衣装"
+    ],
+    "queries": [
+     "イェジュン ノア ファサ Good Goodbye",
+     "ノア 先に殴られる"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah decide to recreate Hwasa’s Good Goodbye in black and white outfits as a VIP premiere celebration performance",
+    "keywords": [
+     "celebration stage",
+     "Hwasa",
+     "Good Goodbye",
+     "Go outfits"
+    ],
+    "queries": [
+     "Yejun Noah Hwasa Good Goodbye",
+     "Noah go first"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞決定在VIP試映會慶祝舞台上，穿黑白裝重現華莎的《Good Goodbye》",
+    "keywords": [
+     "慶祝舞台",
+     "華莎",
+     "Good Goodbye",
+     "黑白裝"
+    ],
+    "queries": [
+     "藝俊 諾亞 華莎 Good Goodbye",
+     "諾亞 先被打"
+    ]
+   }
+  },
+  {
+   "start": 5460,
+   "ko": "노아가 먼저 흰 옷을 입고 화사의 굿바이 무대를 선보이자 예준이 먼저 할 걸 그랬다고 말한다",
+   "ja": {
+    "summary": "ノアが先に白い服を着てファサの「Good Goodbye」を披露すると、イェジュンが先にやればよかったと話す",
+    "keywords": [
+     "ファサ",
+     "Good Goodbye",
+     "ステージ",
+     "祝賀公演"
+    ],
+    "queries": [
+     "ノア ファサ Good Goodbye ステージ",
+     "イェジュン 先にやれば"
+    ]
+   },
+   "en": {
+    "summary": "Noah goes first in white to perform Hwasa’s Good Goodbye, making Yejun say he should have gone first",
+    "keywords": [
+     "Hwasa",
+     "Good Goodbye",
+     "stage",
+     "celebration"
+    ],
+    "queries": [
+     "Noah Hwasa Good Goodbye",
+     "Yejun wish I went first"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞先穿白衣表演華莎的《Good Goodbye》，藝俊看了直呼早知道先上了",
+    "keywords": [
+     "華莎",
+     "Good Goodbye",
+     "舞台",
+     "慶祝舞台"
+    ],
+    "queries": [
+     "諾亞 華莎 Good Goodbye",
+     "藝俊 早知道先上"
+    ]
+   }
+  },
+  {
+   "start": 5637,
+   "ko": "예준이 의상을 바꿔 입고 머리 쓸어 넘기는 포인트를 살려 화사의 굿바이 무대를 열정적으로 재연한다",
+   "ja": {
+    "summary": "イェジュンが着替えて髪をかき上げるポイントを活かし、ファサの「Good Goodbye」を情熱的に再現する",
+    "keywords": [
+     "ファサ",
+     "Good Goodbye",
+     "情熱",
+     "靴"
+    ],
+    "queries": [
+     "イェジュン ファサ Good Goodbye ステージ",
+     "ノア 靴 拾う"
+    ]
+   },
+   "en": {
+    "summary": "Yejun changes outfits and passionately recreates Hwasa’s Good Goodbye, nailing the hair-flip move",
+    "keywords": [
+     "Hwasa",
+     "Good Goodbye",
+     "passion",
+     "shoes"
+    ],
+    "queries": [
+     "Yejun Hwasa Good Goodbye",
+     "Noah shoes"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊換裝後抓準撩頭髮重點，熱情重現華莎的《Good Goodbye》舞台",
+    "keywords": [
+     "華莎",
+     "Good Goodbye",
+     "熱情",
+     "鞋子"
+    ],
+    "queries": [
+     "藝俊 華莎 Good Goodbye",
+     "諾亞 拿鞋子"
+    ]
+   }
+  },
+  {
+   "start": 5756,
+   "ko": "노아와 예준이 밤비, 은호, 하민도 굿바이 무대를 했으면 좋겠다고 하고 은호의 댓글을 읽는다",
+   "ja": {
+    "summary": "ノアとイェジュンがバンビ、ウノ、ハミンにも「Good Goodbye」をやってほしいと言い、ウノのコメントを読む",
+    "keywords": [
+     "バンビ",
+     "ウノ",
+     "ハミン",
+     "デンラズ"
+    ],
+    "queries": [
+     "ノア デンラズ Good Goodbye",
+     "ウノ 自信ない"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun say they want Bamby, Eunho, and Hamin to perform Good Goodbye too, reading Eunho’s reply comment",
+    "keywords": [
+     "Bamby",
+     "Eunho",
+     "Hamin",
+     "Danlaz"
+    ],
+    "queries": [
+     "Noah Danlaz Good Goodbye",
+     "Eunho no confidence"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊希望斑比、銀虎、河玟也能跳《Good Goodbye》，並念出銀虎的留言",
+    "keywords": [
+     "斑比",
+     "銀虎",
+     "河玟",
+     "Danlaz"
+    ],
+    "queries": [
+     "諾亞 Danlaz Good Goodbye",
+     "銀虎 沒自信"
+    ]
+   }
+  },
+  {
+   "start": 5879,
+   "ko": "예준과 노아가 오목 대결을 벌인 끝에 예준이 4, 3을 놓지 않고도 승리한다",
+   "ja": {
+    "summary": "イェジュンとノアが五目並べで対決し、イェジュンが四三を置かないまま勝利する",
+    "keywords": [
+     "五目並べ",
+     "勝利",
+     "三三",
+     "四三"
+    ],
+    "queries": [
+     "イェジュン ノア 五目並べ 対決",
+     "イェジュン 五目並べ 勝利"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah play a game of Omok (Gomoku), with Yejun winning without even using a four-three move",
+    "keywords": [
+     "Omok",
+     "victory",
+     "three-three",
+     "four-three"
+    ],
+    "queries": [
+     "Yejun Noah Omok",
+     "Yejun Omok win"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞進行五子棋對決，藝俊沒下四三就贏得勝利",
+    "keywords": [
+     "五子棋",
+     "勝利",
+     "雙三",
+     "四三"
+    ],
+    "queries": [
+     "藝俊 諾亞 五子棋",
+     "藝俊 五子棋 勝利"
+    ]
+   }
+  },
+  {
+   "start": 6066,
+   "ko": "예준과 노아가 요트다이스 룰을 익히며 시작하고 노아가 파리지엥 춤으로 던진다고 농담한다",
+   "ja": {
+    "summary": "イェジュンとノアがヨットダイスのルールを覚えながら始め、ノアがパリジャンダンスで振ると冗談を言う",
+    "keywords": [
+     "ヨットダイス",
+     "ストレート",
+     "パリジャン",
+     "ボードゲーム"
+    ],
+    "queries": [
+     "ノア パリジャン ダンス",
+     "イェジュン ヨットダイス ルール"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah start learning the rules of Yacht Dice, and Noah jokes he rolls the dice with a Parisian dance",
+    "keywords": [
+     "Yacht Dice",
+     "straight",
+     "Parisian",
+     "board game"
+    ],
+    "queries": [
+     "Noah Parisian dance",
+     "Yejun Yacht Dice rules"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞邊熟悉快艇骰子規則邊開玩，諾亞開玩笑說自己會用巴黎人舞步擲骰子",
+    "keywords": [
+     "快艇骰子",
+     "順子",
+     "巴黎人",
+     "桌遊"
+    ],
+    "queries": [
+     "諾亞 巴黎人舞",
+     "藝俊 快艇骰子規則"
+    ]
+   }
+  },
+  {
+   "start": 6335,
+   "ko": "요트다이스에서 초이스밖에 남지 않아 아까워하자 노아가 과감하게 다시 던지라고 한다",
+   "ja": {
+    "summary": "ヨットダイスでチョイスしか残っておらず惜しむと、ノアが思い切って振り直せとアドバイスする",
+    "keywords": [
+     "ヨットダイス",
+     "チョイス",
+     "思い切る",
+     "点数"
+    ],
+    "queries": [
+     "ノア 思い切って 振り直せ",
+     "イェジュン チョイス"
+    ]
+   },
+   "en": {
+    "summary": "With only Choice left in Yacht Dice, Noah tells Yejun to be bold and reroll the dice",
+    "keywords": [
+     "Yacht Dice",
+     "Choice",
+     "bold",
+     "score"
+    ],
+    "queries": [
+     "Noah bold reroll",
+     "Yejun Choice"
+    ]
+   },
+   "tw": {
+    "summary": "快艇骰子只剩全選格可填很可惜，諾亞便建議藝俊大膽重擲",
+    "keywords": [
+     "快艇骰子",
+     "全選",
+     "大膽",
+     "分數"
+    ],
+    "queries": [
+     "諾亞 大膽重擲",
+     "藝俊 全選"
+    ]
+   }
+  },
+  {
+   "start": 6410,
+   "ko": "예준이 포 다이스와 스트레이트 킵을 활용하며 요트다이스 룰을 완전히 이해하고 역전을 노린다",
+   "ja": {
+    "summary": "イェジュンがフォーダイスとストレートキープを活用し、ヨットダイスのルールを完全に理解して逆転を狙う",
+    "keywords": [
+     "ヨットダイス",
+     "フォーダイス",
+     "キープ",
+     "フルハウス"
+    ],
+    "queries": [
+     "イェジュン フォーダイス ナイス",
+     "ノア キープ 戻す"
+    ]
+   },
+   "en": {
+    "summary": "Yejun fully grasps Yacht Dice rules using Four of a Kind and Keep, aiming for a comeback",
+    "keywords": [
+     "Yacht Dice",
+     "Four of a Kind",
+     "Keep",
+     "Full House"
+    ],
+    "queries": [
+     "Yejun Four of a Kind",
+     "Noah Keep undo"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊活用四條與保留技巧，完全搞懂快艇骰子規則並準備逆轉",
+    "keywords": [
+     "快艇骰子",
+     "四條",
+     "保留",
+     "葫蘆"
+    ],
+    "queries": [
+     "藝俊 四條",
+     "諾亞 保留 還原"
+    ]
+   }
+  },
+  {
+   "start": 6572,
+   "ko": "밀리던 노아가 안 하려던 파리지엥 춤을 꺼내고 예준은 이길 수 있겠다고 자신한다",
+   "ja": {
+    "summary": "押されていたノアが封印していたパリジャンダンスを取り出し、イェジュンは勝てそうだと自信を見せる",
+    "keywords": [
+     "ヨットダイス",
+     "パリジャン",
+     "逆転",
+     "自信"
+    ],
+    "queries": [
+     "ノア パリジャン 封印",
+     "イェジュン もう勝てる"
+    ]
+   },
+   "en": {
+    "summary": "Falling behind, Noah pulls out the Parisian dance he planned to skip while Yejun grows confident he can win",
+    "keywords": [
+     "Yacht Dice",
+     "Parisian",
+     "comeback",
+     "confidence"
+    ],
+    "queries": [
+     "Noah Parisian dance",
+     "Yejun confident win"
+    ]
+   },
+   "tw": {
+    "summary": "落後的諾亞拿出原本不打算跳的巴黎人舞，藝俊則自信表示這局贏定了",
+    "keywords": [
+     "快艇骰子",
+     "巴黎人",
+     "逆轉",
+     "自信"
+    ],
+    "queries": [
+     "諾亞 巴黎人舞",
+     "藝俊 自信會贏"
+    ]
+   }
+  },
+  {
+   "start": 6759,
+   "ko": "노아가 1의 저주에 시달리며 컵 흔드는 법까지 연구하는 사이 예준이 차분히 따라잡는다",
+   "ja": {
+    "summary": "ノアが1の呪いに苦しんでカップの振り方まで研究する中、イェジュンが着実に追い上げる",
+    "keywords": [
+     "1の呪い",
+     "サイコロ",
+     "カップ振り",
+     "追撃"
+    ],
+    "queries": [
+     "ノア 1の呪い",
+     "イェジュン 追い上げる"
+    ]
+   },
+   "en": {
+    "summary": "As Noah suffers from the “curse of 1” and studies how to shake the cup, Yejun calmly catches up",
+    "keywords": [
+     "curse of 1",
+     "dice",
+     "cup shake",
+     "catch up"
+    ],
+    "queries": [
+     "Noah curse of 1",
+     "Yejun catch up"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞飽受「1的詛咒」所苦甚至研究起搖骰杯手法，藝俊則冷靜追上比分",
+    "keywords": [
+     "1的詛咒",
+     "骰子",
+     "搖杯子",
+     "追分"
+    ],
+    "queries": [
+     "諾亞 1的詛咒",
+     "藝俊 追上"
+    ]
+   }
+  },
+  {
+   "start": 6985,
+   "ko": "예준이 작은 풀하우스를 두고 고민하고 노아는 또 1의 저주가 시작됐다며 괴로워한다",
+   "ja": {
+    "summary": "イェジュンが小さいフルハウスで悩む一方、ノアはまた1の呪いが始まったと苦しむ",
+    "keywords": [
+     "ヨットダイス",
+     "フルハウス",
+     "1の呪い",
+     "悩み"
+    ],
+    "queries": [
+     "イェジュン 小さい フルハウス",
+     "ノア また 1の呪い"
+    ]
+   },
+   "en": {
+    "summary": "Yejun hesitates over a low Full House while Noah groans that the curse of 1 is back",
+    "keywords": [
+     "Yacht Dice",
+     "Full House",
+     "curse of 1",
+     "dilemma"
+    ],
+    "queries": [
+     "Yejun low Full House",
+     "Noah curse of 1 again"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊猶豫要不要填小點數的葫蘆，諾亞則哀號1的詛咒又開始了",
+    "keywords": [
+     "快艇骰子",
+     "葫蘆",
+     "1的詛咒",
+     "猶豫"
+    ],
+    "queries": [
+     "藝俊 小葫蘆",
+     "諾亞 1的詛咒"
+    ]
+   }
+  },
+  {
+   "start": 7099,
+   "ko": "예준이 1 다섯 개로 요트 50점을 성공시키고 노아는 5점인 줄 알고 요트를 버린 걸 후회한다",
+   "ja": {
+    "summary": "イェジュンが1を5個揃えてヨット50点を成功させ、ノアは5点だと思ってヨットを捨てたことを後悔する",
+    "keywords": [
+     "ヨット",
+     "50点",
+     "逆転",
+     "後悔"
+    ],
+    "queries": [
+     "イェジュン ヨット 50点",
+     "ノア ヨット 捨てる"
+    ]
+   },
+   "en": {
+    "summary": "Yejun lands five 1s for a 50-point Yacht, making Noah regret crossing out Yacht thinking it was only 5 points",
+    "keywords": [
+     "Yacht",
+     "50 points",
+     "comeback",
+     "regret"
+    ],
+    "queries": [
+     "Yejun Yacht 50 points",
+     "Noah regret Yacht"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊擲出五個1成功拿下快艇50分，諾亞超後悔以為只有5分而放棄快艇格",
+    "keywords": [
+     "快艇",
+     "50分",
+     "逆轉",
+     "後悔"
+    ],
+    "queries": [
+     "藝俊 快艇50分",
+     "諾亞 放棄快艇"
+    ]
+   }
+  },
+  {
+   "start": 7204,
+   "ko": "노아가 마지막에 포다이스에 성공했지만 최종적으로 예준이 요트다이스와 오목 모두 승리한다",
+   "ja": {
+    "summary": "ノアが最後にフォーダイスを成功させたが、最終的にイェジュンがヨットダイスと五目並べの両方で勝利する",
+    "keywords": [
+     "フォーダイス",
+     "ヨットダイス",
+     "勝利",
+     "敗北認定"
+    ],
+    "queries": [
+     "イェジュン ヨットダイス 勝利",
+     "ノア 最後 フォーダイス"
+    ]
+   },
+   "en": {
+    "summary": "Noah hits Four of a Kind at the very end, but Yejun wins both Yacht Dice and Omok overall",
+    "keywords": [
+     "Four of a Kind",
+     "Yacht Dice",
+     "win",
+     "concede"
+    ],
+    "queries": [
+     "Yejun Yacht Dice win",
+     "Noah final Four of a Kind"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞最後雖然擲出四條，但最終仍由藝俊拿下快艇骰子與五子棋雙料冠軍",
+    "keywords": [
+     "四條",
+     "快艇骰子",
+     "勝利",
+     "認輸"
+    ],
+    "queries": [
+     "藝俊 快艇骰子 勝",
+     "諾亞 最後四條"
+    ]
+   }
+  },
+  {
+   "start": 7371,
+   "ko": "예준과 노아가 승리한 예준을 중심으로 누아르 컨셉 인증샷 캡처 타임을 진행한다",
+   "ja": {
+    "summary": "イェジュンとノアが勝利したイェジュンを中心に、ノワールコンセプトの認証ショット用スクショタイムを行う",
+    "keywords": [
+     "スクショタイム",
+     "認証ショット",
+     "影",
+     "ノワール"
+    ],
+    "queries": [
+     "イェジュン ノア スクショタイム",
+     "ノア 勝利 認証ショット"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah hold a noir-themed screenshot time centered around the winner, Yejun",
+    "keywords": [
+     "screenshot time",
+     "proof shot",
+     "shadow",
+     "noir"
+    ],
+    "queries": [
+     "Yejun Noah screenshot time",
+     "noir victory shot"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊與諾亞以贏家藝俊為中心，進行黑色電影風格的認證照截圖時間",
+    "keywords": [
+     "截圖時間",
+     "認證照",
+     "陰影",
+     "黑色電影"
+    ],
+    "queries": [
+     "藝俊 諾亞 截圖時間",
+     "黑色電影 認證照"
+    ]
+   }
+  },
+  {
+   "start": 7437,
+   "ko": "노아와 예준이 엔딩곡으로 BBUU 크리스마스 버전을 선곡하고 인사를 나누며 방송을 마무리한다",
+   "ja": {
+    "summary": "ノアとイェジュンがエンディング曲に「BBUU!」クリスマスバージョンを選び、挨拶して配信を締めくくる",
+    "keywords": [
+     "エンディング曲",
+     "BBUU",
+     "クリスマス",
+     "締め"
+    ],
+    "queries": [
+     "ノア イェジュン BBUU エンディング",
+     "組織の兄貴 クリスマス"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun pick BBUU! Christmas Version as the ending song and wrap up the broadcast with warm goodbyes",
+    "keywords": [
+     "ending song",
+     "BBUU",
+     "Christmas",
+     "wrap up"
+    ],
+    "queries": [
+     "Noah Yejun BBUU ending",
+     "noir boss Christmas"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊選了《BBUU!》聖誕版當片尾曲，道別並結束直播",
+    "keywords": [
+     "片尾曲",
+     "BBUU",
+     "聖誕節",
+     "結尾"
+    ],
+    "queries": [
+     "諾亞 藝俊 BBUU 片尾",
+     "黑幫老大 聖誕節"
     ]
    }
   }
