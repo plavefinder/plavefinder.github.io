@@ -1,0 +1,1965 @@
+{
+ "videoId": "8pG1iXHOlhk",
+ "date": "2024-08-14",
+ "episodes": [
+  {
+   "start": 126,
+   "ko": "은호가 노아 옆에서 버블을 하다가 더 빨리 보내고 싶었다고 말하며 방송을 연다",
+   "ja": {
+    "summary": "ウノがノアの隣でBubbleをしていて、もっと早く送りたかったと話しながら配信を始める",
+    "keywords": [
+     "Bubble",
+     "ライバル",
+     "ノウンハ",
+     "オープニング"
+    ],
+    "queries": [
+     "ウノ ノア Bubble",
+     "ウノ Bubble 早い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho opens the live saying he sent Bubble messages next to Noah and wanted to send them faster",
+    "keywords": [
+     "Bubble",
+     "rival",
+     "Noeunha",
+     "opening"
+    ],
+    "queries": [
+     "Eunho Noah Bubble",
+     "Eunho faster Bubble"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎開場說在諾亞旁邊發 Bubble 時，自己想比諾亞更早發出去",
+    "keywords": [
+     "Bubble",
+     "勁敵",
+     "諾銀河",
+     "開場"
+    ],
+    "queries": [
+     "銀虎 諾亞 Bubble",
+     "銀虎 Bubble 更快"
+    ]
+   }
+  },
+  {
+   "start": 196,
+   "ko": "노아와 은호가 컴백과 기타 베이스 연습 근황을 이야기하고 하민이 허밍을 맡았다고 한다",
+   "ja": {
+    "summary": "ノアとウノがカムバックやギター・ベースの練習近況を話し、ハミンがハミングを担当したと言う",
+    "keywords": [
+     "ギター",
+     "ベース",
+     "ハミング",
+     "練習",
+     "カムバック"
+    ],
+    "queries": [
+     "ノア ギター 練習",
+     "ハミン ハミング"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho update fans on practicing guitar and bass for the comeback, while Hamin says he worked on humming",
+    "keywords": [
+     "guitar",
+     "bass",
+     "humming",
+     "practice",
+     "comeback"
+    ],
+    "queries": [
+     "Noah guitar practice",
+     "Hamin humming"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎聊起回歸以及吉他、貝斯的練習近況，河玟則說自己負責哼唱（Humming）",
+    "keywords": [
+     "吉他",
+     "貝斯",
+     "哼唱",
+     "練習",
+     "回歸"
+    ],
+    "queries": [
+     "諾亞 練吉他",
+     "河玟 哼唱"
+    ]
+   }
+  },
+  {
+   "start": 271,
+   "ko": "은호가 디렉할 때 하민이 따라 하던 말인 패드와 똑딱이를 언급하며 웃는다",
+   "ja": {
+    "summary": "ウノがディレクション時にハミンが真似していた言葉「パッド」と「トクタギ」に触れて笑う",
+    "keywords": [
+     "ディレクション",
+     "パッド",
+     "メトロノーム",
+     "トクタギ"
+    ],
+    "queries": [
+     "ハミン トクタギ",
+     "ハミン ディレクション"
+    ]
+   },
+   "en": {
+    "summary": "Eunho laughs about Hamin imitating directing terms like “pad” and “tick-tock” (metronome click)",
+    "keywords": [
+     "directing",
+     "pad",
+     "metronome",
+     "click"
+    ],
+    "queries": [
+     "Hamin metronome",
+     "Hamin directing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎提到配唱指導時河玟常學的話「Pad」和節拍器「喀噠聲」而笑出來",
+    "keywords": [
+     "配唱",
+     "Pad",
+     "節拍器",
+     "喀噠聲"
+    ],
+    "queries": [
+     "河玟 節拍器",
+     "河玟 學配唱"
+    ]
+   }
+  },
+  {
+   "start": 316,
+   "ko": "노아가 컴백과 콘서트 준비로 바쁘다며 은호의 디테일이 많이 늘었다고 칭찬한다",
+   "ja": {
+    "summary": "ノアがカムバックとコンサートの準備で忙しいと話し、ウノのディテールがかなり上がったと褒める",
+    "keywords": [
+     "コンサート",
+     "カムバック",
+     "ディテール",
+     "練習"
+    ],
+    "queries": [
+     "ノア コンサート 準備",
+     "ウノ ディテール"
+    ]
+   },
+   "en": {
+    "summary": "Noah says they are busy preparing for the comeback and concert, praising how much Eunho’s dance detail improved",
+    "keywords": [
+     "concert",
+     "comeback",
+     "detail",
+     "practice"
+    ],
+    "queries": [
+     "Noah concert prep",
+     "Eunho detail"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說正忙於準備回歸和演唱會，並稱讚銀虎的舞蹈細節進步很多",
+    "keywords": [
+     "演唱會",
+     "回歸",
+     "細節",
+     "練習"
+    ],
+    "queries": [
+     "諾亞 準備演唱會",
+     "銀虎 細節進步"
+    ]
+   }
+  },
+  {
+   "start": 370,
+   "ko": "노아가 예준과 밤비의 라디오 스포 언급을 피하며 이번에는 유출을 참겠다고 한다",
+   "ja": {
+    "summary": "ノアがイェジュンとバンビのラジオのスポへの言及を避け、今回は流出を我慢すると言う",
+    "keywords": [
+     "スポ",
+     "流出",
+     "ラジオ",
+     "質が違う"
+    ],
+    "queries": [
+     "ノア スポ 我慢",
+     "ノア 質が違う"
+    ]
+   },
+   "en": {
+    "summary": "Noah avoids commenting on Yejun and Bamby’s radio spoilers and declares he will hold back on leaking this time",
+    "keywords": [
+     "spoiler",
+     "leak",
+     "radio",
+     "different"
+    ],
+    "queries": [
+     "Noah holding spoiler",
+     "Noah leak"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞避開藝俊和斑比在電台爆雷的話題，表示這次自己一定會忍住不外洩",
+    "keywords": [
+     "爆雷",
+     "外洩",
+     "電台",
+     "不一樣"
+    ],
+    "queries": [
+     "諾亞 忍住爆雷",
+     "諾亞 層次不同"
+    ]
+   }
+  },
+  {
+   "start": 466,
+   "ko": "노아와 은호, 하민이 파자마 파티에서 먹은 떡볶이를 앞떡이라 부르며 맵기를 이야기한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがパジャマパーティーで食べたトッポッキを「アップトク」と呼び辛さを語る",
+    "keywords": [
+     "パジャマパーティー",
+     "トッポッキ",
+     "アップトク"
+    ],
+    "queries": [
+     "ノア アップトク",
+     "パジャマパーティー トッポッキ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho, and Hamin chat about the spice level of the tteokbokki from their pajama party, nicknaming it “Aptteok”",
+    "keywords": [
+     "pajama party",
+     "tteokbokki",
+     "Aptteok",
+     "spicy"
+    ],
+    "queries": [
+     "Noah Aptteok",
+     "pajama party tteokbokki"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟把睡衣派對吃的辣炒年糕叫做「前炒年糕」，並聊起辣度",
+    "keywords": [
+     "睡衣派對",
+     "辣炒年糕",
+     "前炒年糕"
+    ],
+    "queries": [
+     "諾亞 前炒年糕",
+     "睡衣派對 辣炒年糕"
+    ]
+   }
+  },
+  {
+   "start": 553,
+   "ko": "노아가 간짜장을 거의 안 씹고 흡입하는 은호를 신기해하며 위가 강하다고 놀린다",
+   "ja": {
+    "summary": "ノアがカンチャジャンをほとんど噛まずに吸い込むウノを不思議がり、胃が強いとからかう",
+    "keywords": [
+     "カンチャジャン",
+     "モッパン",
+     "吸い込み",
+     "狼"
+    ],
+    "queries": [
+     "ウノ カンチャジャン 吸い込み",
+     "ウノ 胃 強い"
+    ]
+   },
+   "en": {
+    "summary": "Noah marvels at Eunho inhaling jajangmyeon without barely chewing and teases him for having a strong stomach",
+    "keywords": [
+     "jajangmyeon",
+     "mukbang",
+     "inhale",
+     "stomach"
+    ],
+    "queries": [
+     "Eunho jajangmyeon",
+     "Eunho strong stomach"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞對銀虎幾乎不咀嚼就吸完乾炸醬麵感到神奇，笑他的胃真的很強",
+    "keywords": [
+     "乾炸醬麵",
+     "吃播",
+     "吸入",
+     "胃強"
+    ],
+    "queries": [
+     "銀虎 吸炸醬麵",
+     "銀虎 胃強"
+    ]
+   }
+  },
+  {
+   "start": 621,
+   "ko": "은호가 아침에 가짜 짬뽕 라면 3봉지와 브리또를 먹고도 배가 덜 찼다고 한다",
+   "ja": {
+    "summary": "ウノが朝に偽チャンポンラーメン3袋とブリトーを食べてもお腹がいっぱいにならなかったと話す",
+    "keywords": [
+     "チャンポン",
+     "ラーメン",
+     "3袋",
+     "ブリトー",
+     "ダイエット"
+    ],
+    "queries": [
+     "ウノ チャンポン 3袋",
+     "ウノ ブリトー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he ate three packs of instant jjamppong ramen and a burrito in the morning and still felt hungry",
+    "keywords": [
+     "jjamppong",
+     "ramen",
+     "3 packs",
+     "burrito",
+     "diet"
+    ],
+    "queries": [
+     "Eunho 3 packs ramen",
+     "Eunho burrito"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說早上吃了3包炒碼泡麵加一個墨西哥捲餅還是沒吃飽",
+    "keywords": [
+     "炒碼麵",
+     "泡麵",
+     "3包",
+     "墨西哥捲餅",
+     "減肥"
+    ],
+    "queries": [
+     "銀虎 3包炒碼麵",
+     "銀虎 墨西哥捲餅"
+    ]
+   }
+  },
+  {
+   "start": 684,
+   "ko": "노아가 고급 기술이라며 누르는 사레레를 설명하고 하민의 어깨를 칭찬한다",
+   "ja": {
+    "summary": "ノアが上級技だと言って「押さえるサイドレイズ」を説明し、ハミンの肩を褒める",
+    "keywords": [
+     "サイドレイズ",
+     "筋トレ",
+     "肩",
+     "広背筋"
+    ],
+    "queries": [
+     "ノア サイドレイズ",
+     "ハミン 肩 褒める"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains his advanced “pressing lateral raise” technique and compliments Hamin’s well-developed shoulders",
+    "keywords": [
+     "lateral raise",
+     "workout",
+     "shoulders",
+     "lats"
+    ],
+    "queries": [
+     "Noah lateral raise",
+     "Hamin shoulders"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說這是進階技巧並解說「下壓式側平舉」，同時稱讚河玟的肩膀發達",
+    "keywords": [
+     "側平舉",
+     "健身",
+     "肩膀",
+     "背闊肌"
+    ],
+    "queries": [
+     "諾亞 下壓側平舉",
+     "河玟 肩膀"
+    ]
+   }
+  },
+  {
+   "start": 750,
+   "ko": "은호가 밤비도 누르는 사레레가 일반 사레레와 똑같다고 했다고 전한다",
+   "ja": {
+    "summary": "ウノが、バンビも「押さえるサイドレイズ」は普通のサイドレイズと同じだと言っていたと伝える",
+    "keywords": [
+     "道人",
+     "筋トレ",
+     "サイドレイズ"
+    ],
+    "queries": [
+     "バンビ 道人 体",
+     "ウノ バンビ サイドレイズ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals Bamby privately told him the pressing lateral raise is no different from a regular one",
+    "keywords": [
+     "martial master",
+     "workout",
+     "lateral raise"
+    ],
+    "queries": [
+     "Bamby monk body",
+     "Eunho Bamby raise"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說斑比私下也告訴他「下壓式側平舉」跟普通的根本一樣",
+    "keywords": [
+     "道人",
+     "健身",
+     "側平舉"
+    ],
+    "queries": [
+     "斑比 道人身材",
+     "銀虎 斑比 側平舉"
+    ]
+   }
+  },
+  {
+   "start": 823,
+   "ko": "노아와 은호가 밤비의 몸을 산에서 수련한 도인 몸이라고 놀리며 웃는다",
+   "ja": {
+    "summary": "ノアとウノがバンビの体を山で修行した「道人の体」だとからかって笑う",
+    "keywords": [
+     "道人",
+     "腕立て伏せ",
+     "修行"
+    ],
+    "queries": [
+     "ノア バンビ 道人",
+     "バンビ 山 修行"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho laughingly tease Bamby’s physique as a “mountain hermit” body rather than a fitness model’s",
+    "keywords": [
+     "hermit",
+     "workout",
+     "teasing"
+    ],
+    "queries": [
+     "Noah Bamby hermit",
+     "Bamby mountain training"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎開玩笑說斑比的身材像在山裡修練的「道人身材」",
+    "keywords": [
+     "道人",
+     "伏地挺身",
+     "修練"
+    ],
+    "queries": [
+     "諾亞 斑比 道人",
+     "斑比 山中修練"
+    ]
+   }
+  },
+  {
+   "start": 966,
+   "ko": "노아와 은호가 하민은 통뼈에 타고난 피지컬이라며 단점이 없다고 칭찬한다",
+   "ja": {
+    "summary": "ノアとウノがハミンは大柄で生まれ持ったフィジカルであり、欠点がないと褒める",
+    "keywords": [
+     "フィジカル",
+     "骨太",
+     "骨格",
+     "筋トレ"
+    ],
+    "queries": [
+     "ハミン 骨太",
+     "ハミン フィジカル"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho compliment Hamin for being naturally big-boned with a gifted physique and no flaws",
+    "keywords": [
+     "physique",
+     "big-boned",
+     "workout",
+     "compliment"
+    ],
+    "queries": [
+     "Hamin big-boned",
+     "Hamin physique"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎稱讚河玟是大骨架的天生好體格，根本沒有缺點",
+    "keywords": [
+     "體格",
+     "大骨架",
+     "排骨湯",
+     "健身"
+    ],
+    "queries": [
+     "河玟 大骨架",
+     "河玟 體格"
+    ]
+   }
+  },
+  {
+   "start": 1033,
+   "ko": "노아가 다음 악기 티저로 단소와 우쿨렐레 등을 언급하고 칼리고를 물리치고 온다",
+   "ja": {
+    "summary": "ノアが次の楽器ティザーにタンソやウクレレなどを挙げ、Caligoを退治して戻ってくる",
+    "keywords": [
+     "楽器",
+     "ティザー",
+     "Caligo",
+     "ウクレレ"
+    ],
+    "queries": [
+     "ノア Caligo 退治",
+     "ハミン ウクレレ"
+    ]
+   },
+   "en": {
+    "summary": "After mentioning instruments like the ukulele for future teasers, Noah chases away Caligo and returns",
+    "keywords": [
+     "instrument",
+     "teaser",
+     "Caligo",
+     "ukulele"
+    ],
+    "queries": [
+     "Noah defeats Caligo",
+     "Hamin ukulele"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提到下個樂器預告可以選短簫或烏克麗麗等，接著趕跑Caligo回到畫面",
+    "keywords": [
+     "樂器",
+     "預告",
+     "Caligo",
+     "烏克麗麗"
+    ],
+    "queries": [
+     "諾亞 趕走Caligo",
+     "河玟 烏克麗麗"
+    ]
+   }
+  },
+  {
+   "start": 1136,
+   "ko": "하민이 힙합에서 형이라 부르는 문화를 신기해하자 노아와 은호가 설명해 준다",
+   "ja": {
+    "summary": "ハミンがヒップホップで「兄貴」と呼び合う文化を不思議がり、ノアとウノが説明する",
+    "keywords": [
+     "マーロン兄",
+     "ヒップホップ",
+     "ブロウ",
+     "知人"
+    ],
+    "queries": [
+     "ハミン マーロン兄",
+     "ウノ ヒップホップ"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin wonders about calling people “hyung” in hip-hop, Noah and Eunho explain the brotherhood culture",
+    "keywords": [
+     "Marlon hyung",
+     "hip-hop",
+     "bro",
+     "culture"
+    ],
+    "queries": [
+     "Hamin Marlon hyung",
+     "Eunho hip-hop"
+    ]
+   },
+   "tw": {
+    "summary": "河玟對嘻哈圈互稱「哥」的文化感到好奇，諾亞和銀虎向他解說",
+    "keywords": [
+     "馬龍哥",
+     "嘻哈",
+     "兄弟",
+     "熟人"
+    ],
+    "queries": [
+     "河玟 馬龍哥",
+     "銀虎 嘻哈文化"
+    ]
+   }
+  },
+  {
+   "start": 1188,
+   "ko": "은호가 초등학교 교내 리코더 대회에서 최우수상을 받았다고 자랑한다",
+   "ja": {
+    "summary": "ウノが小学校の校内リコーダー大会で最優秀賞をもらったと自慢する",
+    "keywords": [
+     "リコーダー",
+     "最優秀賞",
+     "大会",
+     "小学校"
+    ],
+    "queries": [
+     "ウノ リコーダー 最優秀賞",
+     "ノア リコーダー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho boasts that he won the grand prize in his elementary school recorder competition",
+    "keywords": [
+     "recorder",
+     "grand prize",
+     "contest",
+     "elementary"
+    ],
+    "queries": [
+     "Eunho recorder prize",
+     "Noah recorder"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎炫耀自己國小校內直笛比賽曾經拿過最優秀獎",
+    "keywords": [
+     "直笛",
+     "最優秀獎",
+     "比賽",
+     "國小"
+    ],
+    "queries": [
+     "銀虎 直笛 得獎",
+     "諾亞 直笛"
+    ]
+   }
+  },
+  {
+   "start": 1246,
+   "ko": "노아가 5개월 만의 컴백 각오를 묻고 신곡이 이지 리스닝의 끝판왕이라고 소개한다",
+   "ja": {
+    "summary": "ノアが5ヶ月ぶりのカムバックの意気込みを尋ね、新曲はイージーリスニングの最高峰だと紹介する",
+    "keywords": [
+     "カムバック",
+     "新曲",
+     "イージーリスニング",
+     "キリングポイント"
+    ],
+    "queries": [
+     "ノア 新曲 イージーリスニング",
+     "ハミン 意気込み"
+    ]
+   },
+   "en": {
+    "summary": "Noah asks for comeback resolutions after five months and calls the new song the peak of easy listening",
+    "keywords": [
+     "comeback",
+     "new song",
+     "easy listening",
+     "killing part"
+    ],
+    "queries": [
+     "Noah easy listening",
+     "Hamin comeback"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞詢問睽違5個月回歸的決心，並介紹新歌是「Easy Listening（順耳系）的顛峰」",
+    "keywords": [
+     "回歸",
+     "新歌",
+     "Easy Listening",
+     "亮點"
+    ],
+    "queries": [
+     "諾亞 新歌 Easy Listening",
+     "河玟 回歸決心"
+    ]
+   }
+  },
+  {
+   "start": 1347,
+   "ko": "노아가 이마 들어가겠다 밈을 모르는 하민과 은호에게 트렌드를 공부하라고 놀린다",
+   "ja": {
+    "summary": "ノアが「おでこがへこむ」ミームを知らないハミンとウノにトレンドを勉強しろとからかう",
+    "keywords": [
+     "ミーム",
+     "おでこ",
+     "ストレートネック",
+     "トレンド"
+    ],
+    "queries": [
+     "ノア おでこ ミーム",
+     "ハミン 監獄"
+    ]
+   },
+   "en": {
+    "summary": "Noah teases Hamin and Eunho for not knowing the “forehead dent” meme and tells them to study trends",
+    "keywords": [
+     "meme",
+     "forehead",
+     "turtle neck",
+     "trend"
+    ],
+    "queries": [
+     "Noah forehead meme",
+     "Hamin trend"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞笑河玟和銀虎不知道「額頭敲凹了」這個迷因，叫他們多研究流行趨勢",
+    "keywords": [
+     "迷因",
+     "額頭",
+     "烏龜頸",
+     "流行"
+    ],
+    "queries": [
+     "諾亞 額頭迷因",
+     "河玟 不懂流行"
+    ]
+   }
+  },
+  {
+   "start": 1462,
+   "ko": "노아가 럭키비키의 유래를 모르는 은호에게 원영적 사고를 직접 설명해 준다",
+   "ja": {
+    "summary": "ノアが「ラッキービキ」の由来を知らないウノに、ウォニョン的思考を直接説明する",
+    "keywords": [
+     "ラッキービキ",
+     "ウォニョン的思考",
+     "ラッキーノア",
+     "ミーム"
+    ],
+    "queries": [
+     "ウノ ラッキービキ",
+     "ノア ラッキーノア"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho guesses “Lucky Vicky” comes from bikinis, Noah explains its origin in Wonyoung’s positive mindset",
+    "keywords": [
+     "Lucky Vicky",
+     "Wonyoung mindset",
+     "Lucky Noah",
+     "meme"
+    ],
+    "queries": [
+     "Eunho Lucky Vicky",
+     "Noah explains meme"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎不知道「Lucky Vicky」的由來猜成比基尼，諾亞親自向他解釋張員瑛式思考",
+    "keywords": [
+     "Lucky Vicky",
+     "員瑛式思考",
+     "Lucky Noah",
+     "迷因"
+    ],
+    "queries": [
+     "銀虎 Lucky Vicky 比基尼",
+     "諾亞 解釋迷因"
+    ]
+   }
+  },
+  {
+   "start": 1608,
+   "ko": "은호가 에이 기분이다 밈이 최근 거라고 주장하다가 노아에게 인정을 받아낸다",
+   "ja": {
+    "summary": "ウノが「エイ、気分だ」ミームが最近のものだと主張し、ノアから認められる",
+    "keywords": [
+     "エイ気分だ",
+     "ミーム",
+     "ハイティン",
+     "認定"
+    ],
+    "queries": [
+     "ウノ エイ気分だ",
+     "ドウノ 認定"
+    ]
+   },
+   "en": {
+    "summary": "Eunho insists the “Ayy, feeling good” meme is recent and gets Noah to acknowledge him",
+    "keywords": [
+     "Ayy feeling good",
+     "meme",
+     "fighting",
+     "credit"
+    ],
+    "queries": [
+     "Eunho meme win",
+     "Do Eunho credit"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎主張「哎，心情好！」這個迷因是最近的，成功獲得諾亞的認可",
+    "keywords": [
+     "心情好",
+     "迷因",
+     "Fighting",
+     "認可"
+    ],
+    "queries": [
+     "銀虎 心情好 迷因",
+     "都銀虎 認可"
+    ]
+   }
+  },
+  {
+   "start": 1730,
+   "ko": "노아가 자신의 컨셉포토를 보며 티셔츠 브랜드를 누이미농이라고 즉석에서 지어낸다",
+   "ja": {
+    "summary": "ノアが自分のコンセプトフォトを見て、Tシャツのブランドを「ヌイミノン」とその場で名付ける",
+    "keywords": [
+     "コンセプトフォト",
+     "ヌイミノン",
+     "レトロ",
+     "西部"
+    ],
+    "queries": [
+     "ノア ヌイミノン",
+     "ノア コンセプトフォト"
+    ]
+   },
+   "en": {
+    "summary": "Looking at his concept photo, Noah instantly invents a T-shirt brand name called “Nuiminong”",
+    "keywords": [
+     "concept photo",
+     "Nuiminong",
+     "retro",
+     "western"
+    ],
+    "queries": [
+     "Noah Nuiminong",
+     "Noah concept photo"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞看著自己的概念照，當場幫T恤品牌取名為「Nuiminong」",
+    "keywords": [
+     "概念照",
+     "Nuiminong",
+     "復古",
+     "西部"
+    ],
+    "queries": [
+     "諾亞 Nuiminong",
+     "諾亞 概念照"
+    ]
+   }
+  },
+  {
+   "start": 1864,
+   "ko": "노아가 컨포 속 키보드 스티커와 8월 20일 날짜, 음악 장비를 설명한다",
+   "ja": {
+    "summary": "ノアがコンセプトフォトのキーボードステッカーと8月20日の日付、音楽機材を説明する",
+    "keywords": [
+     "コンセプトフォト",
+     "ステッカー",
+     "音楽機材",
+     "カムバック日"
+    ],
+    "queries": [
+     "ノア ステッカー",
+     "ノア 8月20日"
+    ]
+   },
+   "en": {
+    "summary": "Noah points out the August 20 comeback date, keyboard sticker, and audio equipment in his concept photo",
+    "keywords": [
+     "concept photo",
+     "sticker",
+     "audio gear",
+     "comeback"
+    ],
+    "queries": [
+     "Noah concept gear",
+     "Noah August 20"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解說概念照裡的8月20日回歸日期、鍵盤貼紙和音樂設備",
+    "keywords": [
+     "概念照",
+     "貼紙",
+     "音樂設備",
+     "回歸日"
+    ],
+    "queries": [
+     "諾亞 貼紙",
+     "諾亞 8月20日"
+    ]
+   }
+  },
+  {
+   "start": 1969,
+   "ko": "은호가 자신의 컨셉포토를 보고 젓가락 하나를 떨어뜨려 간짜장 먹다 찍혔다고 한다",
+   "ja": {
+    "summary": "ウノが自分のコンセプトフォトを見て、箸を1本落としてカンチャジャンを食べる途中に撮られたと言う",
+    "keywords": [
+     "コンセプトフォト",
+     "箸",
+     "カンチャジャン",
+     "グラビア"
+    ],
+    "queries": [
+     "ウノ コンセプトフォト 箸",
+     "ウノ カンチャジャン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho jokes his concept photo was snapped while eating jajangmyeon after dropping one chopstick",
+    "keywords": [
+     "concept photo",
+     "chopstick",
+     "jajangmyeon",
+     "pictorial"
+    ],
+    "queries": [
+     "Eunho chopstick photo",
+     "Eunho jajangmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎看自己的概念照，笑說是吃乾炸醬麵時掉了一支筷子剛好被拍下來的",
+    "keywords": [
+     "概念照",
+     "筷子",
+     "乾炸醬麵",
+     "畫報"
+    ],
+    "queries": [
+     "銀虎 概念照 筷子",
+     "銀虎 乾炸醬麵"
+    ]
+   }
+  },
+  {
+   "start": 2046,
+   "ko": "노아와 은호가 컨포 속 꽃 자수를 플리의 상징이라 말하고 노라인 서열을 정한다",
+   "ja": {
+    "summary": "ノアとウノがコンセプトフォトの花の刺繍をPLLIの象徴と言い、ノラインの序列を決める",
+    "keywords": [
+     "コンセプトフォト",
+     "花の刺繍",
+     "ノライン",
+     "PLLI"
+    ],
+    "queries": [
+     "ウノ 現ノライン",
+     "元ノライン"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho talk about the flower embroidery symbolizing PLLI and clarify the current and former No line ranks",
+    "keywords": [
+     "concept photo",
+     "embroidery",
+     "No line",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho former No line",
+     "No line rank"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎說概念照上的花朵刺繡象徵 PLLI，並釐清現任與前任諾line的序列",
+    "keywords": [
+     "概念照",
+     "花朵刺繡",
+     "諾line",
+     "PLLI"
+    ],
+    "queries": [
+     "銀虎 現任諾line",
+     "前任諾line"
+    ]
+   }
+  },
+  {
+   "start": 2108,
+   "ko": "하민의 컨셉포토를 보며 혓바닥 포즈와 포켓볼 큐대 이야기를 나누며 놀린다",
+   "ja": {
+    "summary": "ハミンのコンセプトフォトを見て、舌を出したポーズやビリヤードのキューの話をしながらからかう",
+    "keywords": [
+     "コンセプトフォト",
+     "舌",
+     "ビリヤード",
+     "キュー"
+    ],
+    "queries": [
+     "ハミン コンセプトフォト 舌",
+     "ハミン ビリヤード"
+    ]
+   },
+   "en": {
+    "summary": "They tease Hamin’s concept photo, joking about his tongue-out pose and holding a pool cue",
+    "keywords": [
+     "concept photo",
+     "tongue",
+     "billiards",
+     "cue"
+    ],
+    "queries": [
+     "Hamin tongue photo",
+     "Hamin pool cue"
+    ]
+   },
+   "tw": {
+    "summary": "看著河玟的概念照，大家調侃他吐舌頭的姿勢和打撞球的球桿",
+    "keywords": [
+     "概念照",
+     "舌頭",
+     "撞球",
+     "球桿"
+    ],
+    "queries": [
+     "河玟 概念照 舌頭",
+     "河玟 撞球"
+    ]
+   }
+  },
+  {
+   "start": 2211,
+   "ko": "노아가 하민의 서부 의상에 낙타가 어울린다고 했다가 말 타는 거라며 놀림당한다",
+   "ja": {
+    "summary": "ノアがハミンの西部衣装にラクダが似合うと言ったところ、馬に乗るものだとからかわれる",
+    "keywords": [
+     "ラクダ",
+     "西部ガンマン",
+     "パーソナルカラー",
+     "衣装"
+    ],
+    "queries": [
+     "ノア ラクダ",
+     "ハミン パーソナルカラー"
+    ]
+   },
+   "en": {
+    "summary": "Noah says a camel fits Hamin’s western outfit, only to get teased that cowboys ride horses",
+    "keywords": [
+     "camel",
+     "western cowboy",
+     "personal color",
+     "outfit"
+    ],
+    "queries": [
+     "Noah camel joke",
+     "Hamin personal color"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說河玟的西部造型適合騎駱駝，被吐槽西部牛仔通常都是騎馬的",
+    "keywords": [
+     "駱駝",
+     "西部槍手",
+     "個人色彩",
+     "造型"
+    ],
+    "queries": [
+     "諾亞 駱駝",
+     "河玟 個人色彩"
+    ]
+   }
+  },
+  {
+   "start": 2321,
+   "ko": "은호가 진두지휘를 전두지휘로, 철두철미를 칠두칠미로 잘못 말해 웃음을 준다",
+   "ja": {
+    "summary": "ウノが「陣頭指揮」を「チョンドゥ指揮」、「徹頭徹尾」を「チルドゥチルミ」と言い間違えて笑いを誘う",
+    "keywords": [
+     "陣頭指揮",
+     "言い間違い",
+     "徹頭徹尾"
+    ],
+    "queries": [
+     "ウノ チルドゥチルミ",
+     "ウノ 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho mispronounces “leading from the front” and “thoroughly” in Korean, making everyone burst out laughing",
+    "keywords": [
+     "slip of tongue",
+     "thorough",
+     "Korean idiom"
+    ],
+    "queries": [
+     "Eunho Korean mistake",
+     "Eunho thorough"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把「陣頭指揮」說成「全頭指揮」，又把「徹頭徹尾」說成「七頭七尾」，引發爆笑",
+    "keywords": [
+     "陣頭指揮",
+     "徹頭徹尾",
+     "七頭七尾",
+     "口誤"
+    ],
+    "queries": [
+     "銀虎 七頭七尾",
+     "銀虎 口誤"
+    ]
+   }
+  },
+  {
+   "start": 2421,
+   "ko": "노아와 하민이 서든어택 시작 전 은호가 쉬프트로 뛰려 했다며 실력을 의심한다",
+   "ja": {
+    "summary": "ノアとハミンがサドンアタック開始前、ウノがShiftで走ろうとしたと実力を疑う",
+    "keywords": [
+     "サドンアタック",
+     "Shift",
+     "ブレーキ",
+     "ゲーム"
+    ],
+    "queries": [
+     "ウノ サドンアタック Shift",
+     "ノウンハ ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Before starting Sudden Attack, Noah and Hamin doubt Eunho’s skills after he tried running with Shift",
+    "keywords": [
+     "Sudden Attack",
+     "Shift",
+     "skill",
+     "game"
+    ],
+    "queries": [
+     "Eunho Sudden Attack Shift",
+     "Noah Hamin doubt"
+    ]
+   },
+   "tw": {
+    "summary": "在Sudden Attack開打前，諾亞和河玟因為銀虎試圖按 Shift 跑步而懷疑他的實力",
+    "keywords": [
+     "Sudden Attack",
+     "Shift",
+     "實力",
+     "遊戲"
+    ],
+    "queries": [
+     "銀虎 Sudden Attack Shift",
+     "河玟 Sudden Attack"
+    ]
+   }
+  },
+  {
+   "start": 2539,
+   "ko": "노아가 자신을 공주로 칭하고 하민과 은호를 호위무사처럼 세우는 전략을 짠다",
+   "ja": {
+    "summary": "ノアが自分を姫と称し、ハミンとウノを護衛武士のように立てる戦略を立てる",
+    "keywords": [
+     "姫",
+     "護衛武士",
+     "タンク",
+     "戦略"
+    ],
+    "queries": [
+     "ノア 姫 護衛武士",
+     "ハミン タンク"
+    ]
+   },
+   "en": {
+    "summary": "Noah declares himself the princess and plots a strategy using Hamin and Eunho as his bodyguards",
+    "keywords": [
+     "princess",
+     "bodyguard",
+     "tank",
+     "strategy"
+    ],
+    "queries": [
+     "Noah princess strategy",
+     "Hamin tank"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞自稱是公主，並擬定把河玟和銀虎當成貼身護衛武士的戰略",
+    "keywords": [
+     "公主",
+     "護衛武士",
+     "坦克",
+     "戰略"
+    ],
+    "queries": [
+     "諾亞 公主 護衛武士",
+     "河玟 坦克"
+    ]
+   }
+  },
+  {
+   "start": 2670,
+   "ko": "노아가 웨어하우스 맵 이름을 두고 밀크맛 딸기맛 웨하스 개그를 쳐서 웃음을 준다",
+   "ja": {
+    "summary": "ノアが「ウェアハウス」のマップ名でミルク味・イチゴ味のウエハースのダジャレを言って笑わせる",
+    "keywords": [
+     "ウェアハウス",
+     "ウエハース",
+     "親父ギャグ",
+     "サドンアタック"
+    ],
+    "queries": [
+     "ノア ウェアハウス ダジャレ",
+     "ウノ ギャグ"
+    ]
+   },
+   "en": {
+    "summary": "Noah makes a dad joke turning the “Warehouse” map name into milk and strawberry wafer cookies",
+    "keywords": [
+     "Warehouse",
+     "wafer",
+     "dad joke",
+     "Sudden Attack"
+    ],
+    "queries": [
+     "Noah Warehouse joke",
+     "Eunho wafer"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞拿倉庫（Warehouse）地圖名稱開冷笑話，說要吃牛奶口味還是草莓口味的威化餅",
+    "keywords": [
+     "倉庫地圖",
+     "威化餅",
+     "冷笑話",
+     "Sudden Attack"
+    ],
+    "queries": [
+     "諾亞 倉庫地圖 笑話",
+     "銀虎 威化餅"
+    ]
+   }
+  },
+  {
+   "start": 2760,
+   "ko": "서든어택 웨어하우스 연습 게임에서 뚝스3에게 계속 당하자 노아가 연습이라 해명한다",
+   "ja": {
+    "summary": "サドンアタックの練習戦でトゥクス3にやられ続け、ノアが練習だと弁解する",
+    "keywords": [
+     "サドンアタック",
+     "ウェアハウス",
+     "トゥクス3",
+     "練習戦"
+    ],
+    "queries": [
+     "ノア トゥクス3",
+     "ノア サドンアタック"
+    ]
+   },
+   "en": {
+    "summary": "Repeatedly defeated by Dduks3 in the Warehouse warm-up, Noah makes excuses that it is just practice",
+    "keywords": [
+     "Sudden Attack",
+     "Warehouse",
+     "warm-up",
+     "excuse"
+    ],
+    "queries": [
+     "Noah Dduks3",
+     "Noah warm-up excuse"
+    ]
+   },
+   "tw": {
+    "summary": "在Sudden Attack倉庫練習賽中一直被 Dduks3 擊殺，諾亞辯稱現在只是在練習",
+    "keywords": [
+     "Sudden Attack",
+     "倉庫",
+     "Dduks3",
+     "練習賽"
+    ],
+    "queries": [
+     "諾亞 Dduks3",
+     "諾亞 練習賽"
+    ]
+   }
+  },
+  {
+   "start": 3100,
+   "ko": "노아가 연습 게임 중간에 2킬을 하자 본 실력이 나온다며 기세등등해한다",
+   "ja": {
+    "summary": "ノアが練習戦の途中で2キルして、本気の実力が出てきたと得意げになる",
+    "keywords": [
+     "サドンアタック",
+     "2キル",
+     "本気の実力",
+     "自慢"
+    ],
+    "queries": [
+     "ノア 2キル 自慢",
+     "サドンアタック 実力"
+    ]
+   },
+   "en": {
+    "summary": "Midway through the warm-up, Noah gets two kills and brags that his real skills are coming out",
+    "keywords": [
+     "Sudden Attack",
+     "2 kills",
+     "real skill",
+     "brag"
+    ],
+    "queries": [
+     "Noah 2 kills brag",
+     "Sudden Attack skill"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在練習賽中途拿下2次擊殺，得意地說自己真正的實力出來了",
+    "keywords": [
+     "Sudden Attack",
+     "2殺",
+     "真實力",
+     "炫耀"
+    ],
+    "queries": [
+     "諾亞 2殺 炫耀",
+     "Sudden Attack 實力"
+    ]
+   }
+  },
+  {
+   "start": 3465,
+   "ko": "웨어하우스 종료 후 노아가 은호의 40킬 32데스와 자신의 17킬 28데스가 비슷하다고 우긴다",
+   "ja": {
+    "summary": "ウェアハウス終了後、ノアがウノの40キル32デスと自分の17キル28デスが似ていると主張する",
+    "keywords": [
+     "サドンアタック",
+     "キルデス",
+     "スコアボード",
+     "主張"
+    ],
+    "queries": [
+     "ノア キルデス",
+     "ウノ 40キル"
+    ]
+   },
+   "en": {
+    "summary": "After Warehouse ends, Noah insists his 17 kills and 28 deaths are basically similar to Eunho’s 40 kills and 32 deaths",
+    "keywords": [
+     "Sudden Attack",
+     "K/D ratio",
+     "scoreboard",
+     "insist"
+    ],
+    "queries": [
+     "Noah K/D excuse",
+     "Eunho 40 kills"
+    ]
+   },
+   "tw": {
+    "summary": "倉庫地圖結束後，諾亞硬拗銀虎的40殺32死跟自己的17殺28死差不多",
+    "keywords": [
+     "Sudden Attack",
+     "戰績",
+     "記分板",
+     "硬拗"
+    ],
+    "queries": [
+     "諾亞 戰績 硬拗",
+     "銀虎 40殺"
+    ]
+   }
+  },
+  {
+   "start": 3536,
+   "ko": "A 보급 창고 맵으로 옮겨 레드팀에서 노아가 몸으로 막아주고 은호가 2킬을 올린다",
+   "ja": {
+    "summary": "A補給倉庫マップのレッドチームでノアが体で守り、ウノが2キルを挙げる",
+    "keywords": [
+     "A補給倉庫",
+     "サドンアタック",
+     "レッドチーム",
+     "援護"
+    ],
+    "queries": [
+     "ノア A補給倉庫",
+     "ウノ 2キル"
+    ]
+   },
+   "en": {
+    "summary": "Moving to A Supply Base on the Red team, Noah shields with his body as Eunho picks up two kills",
+    "keywords": [
+     "A Supply Base",
+     "Sudden Attack",
+     "Red team",
+     "cover"
+    ],
+    "queries": [
+     "Noah A Supply Base",
+     "Eunho 2 kills"
+    ]
+   },
+   "tw": {
+    "summary": "換到A補給倉庫地圖後，諾亞在紅隊用身體擋子彈掩護，銀虎拿下2殺",
+    "keywords": [
+     "A補給倉庫",
+     "Sudden Attack",
+     "紅隊",
+     "掩護"
+    ],
+    "queries": [
+     "諾亞 A補給倉庫",
+     "銀虎 2殺"
+    ]
+   }
+  },
+  {
+   "start": 3716,
+   "ko": "노아가 게임 중 밤비의 도인 의식을 따라 하다가 죽고 에너지라는 말을 써서 놀림당한다",
+   "ja": {
+    "summary": "ノアがゲーム中にバンビの道人の儀式を真似て倒され、「エネルギー」という言葉を使ってからかわれる",
+    "keywords": [
+     "道人の儀式",
+     "エネルギー",
+     "FPS"
+    ],
+    "queries": [
+     "ノア バンビ 儀式",
+     "ウノ エネルギー"
+    ]
+   },
+   "en": {
+    "summary": "Noah dies while copying Bamby’s hermit ritual and gets teased for saying “energy” instead of HP in an FPS",
+    "keywords": [
+     "ritual",
+     "energy",
+     "FPS"
+    ],
+    "queries": [
+     "Noah Bamby ritual",
+     "Eunho energy joke"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在遊戲中模仿斑比的道人儀式結果陣亡，又因說「能量」而不是血量被吐槽",
+    "keywords": [
+     "道人儀式",
+     "能量",
+     "FPS"
+    ],
+    "queries": [
+     "諾亞 斑比 儀式",
+     "銀虎 能量飲料"
+    ]
+   }
+  },
+  {
+   "start": 3895,
+   "ko": "노아가 밤비 의식 대신 노아 의식을 진행하며 레드팀 4라운드와 마지막 라운드를 따낸다",
+   "ja": {
+    "summary": "ノアがバンビの儀式の代わりにノアの儀式を進め、レッドチームが4ラウンドと最終ラウンドを取る",
+    "keywords": [
+     "ノアの儀式",
+     "A補給倉庫",
+     "サドンアタック",
+     "勝利"
+    ],
+    "queries": [
+     "ノア ノアの儀式",
+     "レッドチーム 勝利"
+    ]
+   },
+   "en": {
+    "summary": "Noah switches to a “Noah ritual,” and the Red team secures round four and the final round",
+    "keywords": [
+     "Noah ritual",
+     "A Supply Base",
+     "Sudden Attack",
+     "win"
+    ],
+    "queries": [
+     "Noah ritual win",
+     "Red team victory"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞改進行「諾亞儀式」，紅隊順利拿下第4回合與最後一回合勝利",
+    "keywords": [
+     "諾亞儀式",
+     "A補給倉庫",
+     "Sudden Attack",
+     "勝利"
+    ],
+    "queries": [
+     "諾亞 諾亞儀式",
+     "紅隊 勝利"
+    ]
+   }
+  },
+  {
+   "start": 4237,
+   "ko": "블루팀으로 바꾼 뒤 하민과 은호가 활약하고 노아도 총을 바꿔 팀이 최종 승리한다",
+   "ja": {
+    "summary": "ブルーチームに交代した後、ハミンとウノが活躍しノアも銃を変えてチームが最終勝利する",
+    "keywords": [
+     "ブルーチーム",
+     "サドンアタック",
+     "銃交換",
+     "勝利"
+    ],
+    "queries": [
+     "ブルーチーム 勝利",
+     "ノア 銃交換"
+    ]
+   },
+   "en": {
+    "summary": "After switching to the Blue team, Hamin and Eunho shine while Noah swaps guns to secure the final victory",
+    "keywords": [
+     "Blue team",
+     "Sudden Attack",
+     "gun swap",
+     "win"
+    ],
+    "queries": [
+     "Blue team win",
+     "Noah gun swap"
+    ]
+   },
+   "tw": {
+    "summary": "換到藍隊後，河玟和銀虎表現活躍，諾亞也換了槍，隊伍取得最終勝利",
+    "keywords": [
+     "藍隊",
+     "Sudden Attack",
+     "換槍",
+     "勝利"
+    ],
+    "queries": [
+     "藍隊 勝利",
+     "諾亞 換槍"
+    ]
+   }
+  },
+  {
+   "start": 4651,
+   "ko": "스나전 중 은호가 날개를 떼려다 팬들 요청에 유지하고 노아는 전기 충격기를 시험한다",
+   "ja": {
+    "summary": "スナイパー戦中にウノが翼を外そうとしてファンの要望で残し、ノアは電気ショック機を試す",
+    "keywords": [
+     "スナイパー戦",
+     "翼",
+     "電気ショック機",
+     "クロスボウ"
+    ],
+    "queries": [
+     "ノア 電気ショック機",
+     "ウノ 翼"
+    ]
+   },
+   "en": {
+    "summary": "During the sniper match, Eunho keeps his wings at fans’ request while Noah tests out a stun gun",
+    "keywords": [
+     "sniper match",
+     "wings",
+     "stun gun",
+     "crossbow"
+    ],
+    "queries": [
+     "Noah stun gun",
+     "Eunho wings"
+    ]
+   },
+   "tw": {
+    "summary": "狙擊戰中銀虎本來想拆掉翅膀但應粉絲要求保留，諾亞則測試起電擊槍",
+    "keywords": [
+     "狙擊戰",
+     "翅膀",
+     "電擊槍",
+     "十字弓"
+    ],
+    "queries": [
+     "諾亞 電擊槍",
+     "銀虎 翅膀"
+    ]
+   }
+  },
+  {
+   "start": 5361,
+   "ko": "몽키가든 칼전에서 노아가 도끼로 복수에 성공하고 발로 했다며 허세를 부린다",
+   "ja": {
+    "summary": "モンキーガーデンのナイフ戦でノアが斧でリベンジし、足でやったと見栄を張る",
+    "keywords": [
+     "モンキーガーデン",
+     "ナイフ戦",
+     "斧",
+     "占領"
+    ],
+    "queries": [
+     "ノア モンキーガーデン 斧",
+     "ノア 足でやった"
+    ]
+   },
+   "en": {
+    "summary": "In a Monkey Garden knife fight, Noah gets revenge with an axe and brags he practically played with his feet",
+    "keywords": [
+     "Monkey Garden",
+     "knife fight",
+     "axe",
+     "brag"
+    ],
+    "queries": [
+     "Noah Monkey Garden axe",
+     "Noah feet brag"
+    ]
+   },
+   "tw": {
+    "summary": "在猴子花園刀戰中，諾亞用斧頭復仇成功，還吹牛說幾乎是用腳玩的",
+    "keywords": [
+     "猴子花園",
+     "刀戰",
+     "斧頭",
+     "佔領"
+    ],
+    "queries": [
+     "諾亞 猴子花園 斧頭",
+     "諾亞 用腳玩"
+    ]
+   }
+  },
+  {
+   "start": 5641,
+   "ko": "팀을 섞은 몽키가든에서 노아가 하민을 여러 번 잡고 은호도 전기 충격기를 써 본다",
+   "ja": {
+    "summary": "チームをシャッフルしたモンキーガーデンでノアがハミンを何度も倒し、ウノも電気ショック機を試す",
+    "keywords": [
+     "モンキーガーデン",
+     "チーム分け",
+     "電気ショック機"
+    ],
+    "queries": [
+     "ノア ハミン 撃破",
+     "ウノ 電気ショック機"
+    ]
+   },
+   "en": {
+    "summary": "With mixed teams in Monkey Garden, Noah takes down Hamin multiple times while Eunho tries the stun gun too",
+    "keywords": [
+     "Monkey Garden",
+     "mixed teams",
+     "stun gun"
+    ],
+    "queries": [
+     "Noah beats Hamin",
+     "Eunho stun gun"
+    ]
+   },
+   "tw": {
+    "summary": "在重新分隊的猴子花園中，諾亞多次擊殺河玟，銀虎也試用了電擊槍",
+    "keywords": [
+     "猴子花園",
+     "重新分隊",
+     "電擊槍"
+    ],
+    "queries": [
+     "諾亞 擊殺河玟",
+     "銀虎 電擊槍"
+    ]
+   }
+  },
+  {
+   "start": 6051,
+   "ko": "개인전 칼전에서 노아가 렉이 걸렸다며 은호로 실험한 뒤 2킬 24데스를 기록한다",
+   "ja": {
+    "summary": "個人戦のナイフ戦でノアがラグいとウノで実験し、2キル24デスを記録する",
+    "keywords": [
+     "個人戦",
+     "ナイフ戦",
+     "ラグ",
+     "デス記録"
+    ],
+    "queries": [
+     "ノア ナイフ戦 ラグ",
+     "ノア 2キル24デス"
+    ]
+   },
+   "en": {
+    "summary": "In a free-for-all knife match, Noah claims he is lagging, tests it on Eunho, and finishes with 2 kills and 24 deaths",
+    "keywords": [
+     "free-for-all",
+     "knife match",
+     "lag",
+     "deaths"
+    ],
+    "queries": [
+     "Noah knife lag",
+     "Noah 2k 24d"
+    ]
+   },
+   "tw": {
+    "summary": "在個人刀戰中，諾亞說自己卡頓並拿銀虎測試，最後打出2殺24死的紀錄",
+    "keywords": [
+     "個人戰",
+     "刀戰",
+     "卡頓",
+     "死亡紀錄"
+    ],
+    "queries": [
+     "諾亞 刀戰 卡頓",
+     "諾亞 2殺24死"
+    ]
+   }
+  },
+  {
+   "start": 6431,
+   "ko": "총기 업그레이드 스쿨 모드에서 노아가 2등을 하고 뚝스3이 1등을 차지한다",
+   "ja": {
+    "summary": "銃アップグレードのスクールモードでノアが2位になり、トゥクス3が1位を獲る",
+    "keywords": [
+     "スクールモード",
+     "アップグレード",
+     "2位",
+     "トゥクス3"
+    ],
+    "queries": [
+     "ノア スクールモード 2位",
+     "ウノ 25デス"
+    ]
+   },
+   "en": {
+    "summary": "In the gun-upgrade school mode, Noah takes 2nd place while Dduks3 claims 1st",
+    "keywords": [
+     "school mode",
+     "upgrade",
+     "2nd place",
+     "Dduks3"
+    ],
+    "queries": [
+     "Noah school mode 2nd",
+     "Eunho 25 deaths"
+    ]
+   },
+   "tw": {
+    "summary": "在槍枝升級的校園模式中，諾亞拿到第2名，Dduks3 奪得第1名",
+    "keywords": [
+     "校園模式",
+     "升級",
+     "第2名",
+     "Dduks3"
+    ],
+    "queries": [
+     "諾亞 校園模式 第2名",
+     "銀虎 25死"
+    ]
+   }
+  },
+  {
+   "start": 6931,
+   "ko": "마지막 멤버끼리 다리 위 칼전 1대1에서 직진 전략이 통하고 노아가 30데스를 찍는다",
+   "ja": {
+    "summary": "最後に橋の上でのナイフ1対1で直進戦略が通り、ノアが30デスを記録する",
+    "keywords": [
+     "橋の上",
+     "ナイフ戦",
+     "直進",
+     "30デス"
+    ],
+    "queries": [
+     "ノア 30デス",
+     "直進 戦略"
+    ]
+   },
+   "en": {
+    "summary": "In a final 1v1 knife duel on a bridge, a straight-ahead strategy works and Noah hits 30 deaths",
+    "keywords": [
+     "bridge",
+     "knife duel",
+     "straight",
+     "30 deaths"
+    ],
+    "queries": [
+     "Noah 30 deaths",
+     "straight strategy"
+    ]
+   },
+   "tw": {
+    "summary": "最後成員在橋上進行1對1刀戰，直衝戰略奏效，諾亞累積到了30死",
+    "keywords": [
+     "橋上",
+     "刀戰",
+     "直衝",
+     "30死"
+    ],
+    "queries": [
+     "諾亞 30死",
+     "直衝戰略"
+    ]
+   }
+  },
+  {
+   "start": 7261,
+   "ko": "은호가 칼전에 감을 잡고 50킬 30데스로 47킬의 하민과 막상막하 승부를 펼친다",
+   "ja": {
+    "summary": "ウノがナイフ戦のコツを掴み、50キル30デスで47キルのハミンと互角の勝負を繰り広げる",
+    "keywords": [
+     "ナイフ戦",
+     "50キル",
+     "コツ"
+    ],
+    "queries": [
+     "ウノ 50キル",
+     "ウノ ナイフ戦"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gets the hang of knife fighting and puts up a tight match against Hamin (47 kills) with 50 kills and 30 deaths",
+    "keywords": [
+     "knife fight",
+     "50 kills",
+     "close match"
+    ],
+    "queries": [
+     "Eunho 50 kills",
+     "Eunho knife pro"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎掌握刀戰手感，以50殺30死和47殺的河玟打得難分難捨",
+    "keywords": [
+     "刀戰",
+     "50殺",
+     "手感"
+    ],
+    "queries": [
+     "銀虎 50殺",
+     "銀虎 刀戰"
+    ]
+   }
+  },
+  {
+   "start": 7561,
+   "ko": "게임 후 노아가 서든 실력 서열을 매기며 은호는 중하수이고 밤비보다 위라고 한다",
+   "ja": {
+    "summary": "ゲーム後にノアがサドンアタックの実力序列をつけ、ウノは中下手でバンビより上だと言う",
+    "keywords": [
+     "序列",
+     "中下手"
+    ],
+    "queries": [
+     "ノア サドン 序列",
+     "ウノ 中下手"
+    ]
+   },
+   "en": {
+    "summary": "After the game, Noah ranks everyone’s Sudden Attack skills, placing Eunho as “mid-low” and above Bamby",
+    "keywords": [
+     "ranking",
+     "mid-low"
+    ],
+    "queries": [
+     "Noah game ranking",
+     "Eunho mid-low"
+    ]
+   },
+   "tw": {
+    "summary": "遊戲後諾亞排出Sudden Attack實力排行，說銀虎是「中下等」且比斑比強",
+    "keywords": [
+     "排行",
+     "中下等"
+    ],
+    "queries": [
+     "諾亞 遊戲排行",
+     "銀虎 中下等"
+    ]
+   }
+  },
+  {
+   "start": 7666,
+   "ko": "노아와 은호, 하민이 칼리고 때문에 카메라 마법이 불안정해 정면을 보고 캡처타임을 한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがCaligoのせいでカメラの魔法が不安定になり、正面を見てスクショタイムを行う",
+    "keywords": [
+     "スクショタイム",
+     "Caligo",
+     "魔法",
+     "ポーズ"
+    ],
+    "queries": [
+     "ノウンハ スクショタイム",
+     "見てるか"
+    ]
+   },
+   "en": {
+    "summary": "Because Caligo makes the camera magic unstable, Noah, Eunho, and Hamin pose straight ahead for screenshot time",
+    "keywords": [
+     "screenshot time",
+     "Caligo",
+     "magic",
+     "pose"
+    ],
+    "queries": [
+     "Noeunha screenshot time",
+     "Caligo camera"
+    ]
+   },
+   "tw": {
+    "summary": "因為Caligo導致鏡頭魔法不穩定，諾亞、銀虎和河玟決定看著正面進行截圖時間",
+    "keywords": [
+     "截圖時間",
+     "Caligo",
+     "魔法",
+     "姿勢"
+    ],
+    "queries": [
+     "諾銀河 截圖時間",
+     "Caligo 鏡頭"
+    ]
+   }
+  },
+  {
+   "start": 7781,
+   "ko": "노아가 플리에게 사랑을 전하려 엔딩 곡으로 사랑해를 고르고 다 함께 따라 부른다",
+   "ja": {
+    "summary": "ノアがPLLIに愛を伝えるためエンディング曲に「愛してる」を選び、全員で一緒に歌う",
+    "keywords": [
+     "エンディング曲",
+     "愛してる",
+     "テミン",
+     "PLLI"
+    ],
+    "queries": [
+     "ノア 愛してる 選曲",
+     "ノウンハ エンディング曲"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks “I Love You” as the ending song to express love to PLLI, and all three sing along",
+    "keywords": [
+     "ending song",
+     "I Love You",
+     "Taemin",
+     "PLLI"
+    ],
+    "queries": [
+     "Noah ending song",
+     "Noeunha sing along"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞為了向 PLLI 表達愛意，選了〈我愛你〉作為結尾曲，三人一起跟著唱",
+    "keywords": [
+     "結尾曲",
+     "我愛你",
+     "泰民",
+     "PLLI"
+    ],
+    "queries": [
+     "諾亞 我愛你 選曲",
+     "諾銀河 結尾曲"
+    ]
+   }
+  }
+ ]
+}

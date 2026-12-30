@@ -1744,12 +1744,12 @@
    "start": 5040,
    "ko": "예준이 노래 중 깜짝 방문하자 은호가 금잔디라고 말실수를 하고 박동북을 언급한다",
    "ja": {
-    "summary": "曲中にイェジュンがサプライズ登場し、ウノがDJ名「ムルマンディ」を「クムジャンディ」と言い間違え、パクドンブクに触れる",
+    "summary": "曲中にイェジュンがサプライズ登場し、ウノがDJ名「ムルマンディ」を「クムジャンディ」と言い間違え、パクトンブックに触れる",
     "keywords": [
      "サプライズ登場",
      "クム・ジャンディ",
      "ムルマンディ",
-     "パクドンブク"
+     "パクトンブック"
     ],
     "queries": [
      "イェジュン PL:RADIO サプライズ登場",
@@ -1757,12 +1757,12 @@
     ]
    },
    "en": {
-    "summary": "When Yejun drops by mid-song, Eunho mixes up his DJ name, saying “Geumjandi” instead of “Mulmandi,” and brings up Park Dongbuk",
+    "summary": "When Yejun drops by mid-song, Eunho mixes up his DJ name, saying “Geumjandi” instead of “Mulmandi,” and brings up Bakdongbook",
     "keywords": [
      "surprise visit",
      "Geum Jandi",
      "Mulmandi",
-     "Park Dongbuk"
+     "Bakdongbook"
     ],
     "queries": [
      "Yejun PL:RADIO surprise",
@@ -1770,11 +1770,11 @@
     ]
    },
    "tw": {
-    "summary": "播歌時藝俊驚喜現身，銀虎把他的DJ名「Mulmandi」口誤成「Geumjandi」，還提到Park Dongbuk",
+    "summary": "播歌時藝俊驚喜現身，銀虎把他的DJ名「Mulmandi」口誤成「Geumjandi」，還提到Bakdongbook",
     "keywords": [
      "驚喜探班",
      "金絲草",
-     "水餃D",
+     "Mulmandi",
      "朴東福"
     ],
     "queries": [

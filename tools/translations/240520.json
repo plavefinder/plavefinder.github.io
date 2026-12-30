@@ -3,6 +3,986 @@
  "date": "2024-05-20",
  "episodes": [
   {
+   "start": 78,
+   "ko": "은호가 투명 망토를 들고 컵라면을 53초 만에 다 먹고 사라졌다고 밤비와 예준이 놀린다",
+   "ja": {
+    "summary": "透明マントを持ってカップラーメンを53秒で食べ終えて消えたウノを、バンビとイェジュンがからかう",
+    "keywords": [
+     "カップラーメン",
+     "ユッケジャン",
+     "53秒",
+     "透明マント"
+    ],
+    "queries": [
+     "ウノ ラーメン 53秒",
+     "ウノ 透明マント"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Yejun tease Eunho for grabbing an invisibility cloak and vanishing after finishing a cup noodle in 53 seconds",
+    "keywords": [
+     "cup noodles",
+     "yukgaejang",
+     "53 seconds",
+     "invisibility cloak"
+    ],
+    "queries": [
+     "Eunho noodles 53 seconds",
+     "Eunho invisibility cloak"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和藝俊笑銀虎拿著隱形斗篷，只花53秒吃完泡麵就消失了",
+    "keywords": [
+     "泡麵",
+     "辣牛肉湯",
+     "53秒",
+     "隱形斗篷"
+    ],
+    "queries": [
+     "銀虎 泡麵 53秒",
+     "銀虎 隱形斗篷"
+    ]
+   }
+  },
+  {
+   "start": 180,
+   "ko": "은호가 순두부찌개를 먹고도 라면을 먹어 다이어트가 끝났다고 멤버들이 놀리고 라면 냄새가 궁전에 꽉 찼다고 한다",
+   "ja": {
+    "summary": "スンドゥブチゲの後にラーメンを食べたウノにダイエット終了とからかい、宮殿に匂いが充満したと話す",
+    "keywords": [
+     "ダイエット",
+     "スンドゥブチゲ",
+     "ラーメンの匂い",
+     "宮殿"
+    ],
+    "queries": [
+     "ウノ ダイエット終了",
+     "PLAVE ラーメンの匂い"
+    ]
+   },
+   "en": {
+    "summary": "Members tease Eunho that his diet is over after eating ramyeon following soft tofu stew, filling the palace with its smell",
+    "keywords": [
+     "diet",
+     "soft tofu stew",
+     "ramyeon smell",
+     "palace"
+    ],
+    "queries": [
+     "Eunho diet over",
+     "PLAVE ramyeon smell"
+    ]
+   },
+   "tw": {
+    "summary": "成員笑銀虎吃完嫩豆腐鍋又吃泡麵減肥宣告失敗，還說整個宮殿都充滿泡麵味",
+    "keywords": [
+     "減肥",
+     "嫩豆腐鍋",
+     "泡麵味",
+     "宮殿"
+    ],
+    "queries": [
+     "銀虎 減肥失敗",
+     "PLAVE 泡麵味"
+    ]
+   }
+  },
+  {
+   "start": 306,
+   "ko": "멤버들이 다이어트 식단으로 참깨라면과 닭가슴살 김밥, 비계 많은 김치찌개 등 오늘 먹은 음식을 이야기한다",
+   "ja": {
+    "summary": "メンバーがダイエット食事としてごまラーメンや鶏胸肉キンパ、脂身の多いキムチチゲなど今日食べた物を話す",
+    "keywords": [
+     "ダイエット",
+     "食事",
+     "キムチチゲ",
+     "鶏胸肉キンパ"
+    ],
+    "queries": [
+     "イェジュン キムチチゲ",
+     "ノア 鶏胸肉キンパ"
+    ]
+   },
+   "en": {
+    "summary": "The members talk about what they ate today for their diet, including sesame ramyeon, chicken breast kimbap, and fatty kimchi stew",
+    "keywords": [
+     "diet",
+     "meal plan",
+     "kimchi stew",
+     "chicken breast kimbap"
+    ],
+    "queries": [
+     "Yejun kimchi stew",
+     "Noah chicken breast kimbap"
+    ]
+   },
+   "tw": {
+    "summary": "成員聊起今天的減肥餐，包括芝麻拉麵、雞胸肉飯捲和肥肉很多的泡菜鍋",
+    "keywords": [
+     "減肥",
+     "菜單",
+     "泡菜鍋",
+     "雞胸肉飯捲"
+    ],
+    "queries": [
+     "藝俊 泡菜鍋",
+     "諾亞 雞胸肉飯捲"
+    ]
+   }
+  },
+  {
+   "start": 400,
+   "ko": "노아가 간장계란밥과 돼지 앞다리살, 샐러드 등 오늘 먹은 두 끼의 식단을 자세히 설명한다",
+   "ja": {
+    "summary": "ノアが醤油卵ご飯や豚のウデ肉、サラダなど今日食べた2食の食事内容を詳しく説明する",
+    "keywords": [
+     "醤油卵ご飯",
+     "豚ウデ肉",
+     "食事",
+     "サラダ"
+    ],
+    "queries": [
+     "ノア 醤油卵ご飯",
+     "ノア 食事"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains his two meals today in detail, including soy sauce egg rice, pork shoulder, and salad",
+    "keywords": [
+     "soy sauce egg rice",
+     "pork shoulder",
+     "meal plan",
+     "salad"
+    ],
+    "queries": [
+     "Noah egg rice",
+     "Noah meal plan"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞詳細說明今天吃的兩餐，有醬油蛋拌飯、豬前腿肉和沙拉等",
+    "keywords": [
+     "醬油蛋拌飯",
+     "豬前腿肉",
+     "菜單",
+     "沙拉"
+    ],
+    "queries": [
+     "諾亞 醬油蛋拌飯",
+     "諾亞 菜單"
+    ]
+   }
+  },
+  {
+   "start": 462,
+   "ko": "밤비가 오늘 먹은 미국식 치킨 덮밥을 브랜드 이름을 피해서 설명하고 아스테룸점도 있다고 한다",
+   "ja": {
+    "summary": "バンビが今日食べたアメリカ式チキン丼をブランド名を避けて説明し、アステルム店もあると話す",
+    "keywords": [
+     "チキン丼",
+     "アステルム店",
+     "加盟店",
+     "食事"
+    ],
+    "queries": [
+     "バンビ チキン丼",
+     "バンビ アステルム店"
+    ]
+   },
+   "en": {
+    "summary": "Bamby describes the American-style chicken bowl he ate today without naming the brand and says there is an Asterum branch",
+    "keywords": [
+     "chicken bowl",
+     "Asterum branch",
+     "franchise",
+     "meal plan"
+    ],
+    "queries": [
+     "Bamby chicken bowl",
+     "Bamby Asterum branch"
+    ]
+   },
+   "tw": {
+    "summary": "斑比避開品牌名稱介紹今天吃的美式雞肉蓋飯，並說Asterum也有分店",
+    "keywords": [
+     "雞肉蓋飯",
+     "Asterum分店",
+     "加盟店",
+     "菜單"
+    ],
+    "queries": [
+     "斑比 雞肉蓋飯",
+     "斑比 Asterum分店"
+    ]
+   }
+  },
+  {
+   "start": 522,
+   "ko": "방송 끝나고 어머니께 사랑한다고 전화한 후기를 나누고 노아가 어머니가 우시는 사진을 보고 많이 웃었다고 한다",
+   "ja": {
+    "summary": "配信後に母親へ愛していると電話した感想を話し、ノアは母の泣く写真を見て大笑いしたと話す",
+    "keywords": [
+     "母親",
+     "電話",
+     "涙",
+     "写真"
+    ],
+    "queries": [
+     "ノア 母 泣く写真",
+     "バンビ 母 電話"
+    ]
+   },
+   "en": {
+    "summary": "After calling their moms to say I love you, Noah says he laughed hard seeing a photo of his mom crying",
+    "keywords": [
+     "mom",
+     "phone call",
+     "tears",
+     "photo"
+    ],
+    "queries": [
+     "Noah mom crying photo",
+     "Bamby mom call"
+    ]
+   },
+   "tw": {
+    "summary": "聊起直播後打電話跟媽媽說我愛你的感想，諾亞說看到媽媽哭的照片大笑了一場",
+    "keywords": [
+     "媽媽",
+     "電話",
+     "眼淚",
+     "照片"
+    ],
+    "queries": [
+     "諾亞 媽媽 哭的照片",
+     "斑比 媽媽 電話"
+    ]
+   }
+  },
+  {
+   "start": 640,
+   "ko": "예준이 주말에 용궁으로 할머니 돌고래를 뵙고 왔는데 바다에도 교통체증이 있다고 한다",
+   "ja": {
+    "summary": "イェジュンが週末に竜宮へおばあちゃんイルカに会いに行ったが、海にも渋滞があると話す",
+    "keywords": [
+     "おばあちゃんイルカ",
+     "竜宮",
+     "渋滞",
+     "週末"
+    ],
+    "queries": [
+     "イェジュン おばあちゃんイルカ",
+     "イェジュン 海 渋滞"
+    ]
+   },
+   "en": {
+    "summary": "Yejun visited his grandma dolphin at the Dragon Palace over the weekend and says there is traffic in the sea too",
+    "keywords": [
+     "grandma dolphin",
+     "Dragon Palace",
+     "traffic jam",
+     "weekend"
+    ],
+    "queries": [
+     "Yejun grandma dolphin",
+     "Yejun sea traffic"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說週末去龍宮探望海豚奶奶，結果海底竟然也會塞車",
+    "keywords": [
+     "海豚奶奶",
+     "龍宮",
+     "塞車",
+     "週末"
+    ],
+    "queries": [
+     "藝俊 海豚奶奶",
+     "藝俊 龍宮 塞車"
+    ]
+   }
+  },
+  {
+   "start": 714,
+   "ko": "밤비가 반려식물 풀목1을 물을 너무 많이 줘서 보냈고 풀목2를 새로 입양해 잘 키우고 있다고 한다",
+   "ja": {
+    "summary": "バンビが観葉植物プルモギ1に水をやりすぎて枯らし、プルモギ2を迎えて育てていると話す",
+    "keywords": [
+     "プルモク",
+     "観葉植物",
+     "水のやりすぎ",
+     "プルモギ2"
+    ],
+    "queries": [
+     "バンビ プルモギ1",
+     "バンビ プルモギ2"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he killed his first plant Pulmogi 1 by overwatering and adopted Pulmogi 2 to raise carefully",
+    "keywords": [
+     "Pulmok",
+     "pet plant",
+     "overwatering",
+     "Pulmogi 2"
+    ],
+    "queries": [
+     "Bamby Pulmogi 1",
+     "Bamby Pulmogi 2"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說因為澆太多水把植物Pulmogi 1養死了，現在新領養了Pulmogi 2好好照顧",
+    "keywords": [
+     "Pulmok",
+     "寵物植物",
+     "澆水過多",
+     "Pulmogi 2"
+    ],
+    "queries": [
+     "斑比 Pulmogi 1",
+     "斑比 Pulmogi 2"
+    ]
+   }
+  },
+  {
+   "start": 864,
+   "ko": "예준이 밤비에게 식물을 선물받았다고 하자 노아가 자신과 은호는 왜 안 주냐며 서운해한다",
+   "ja": {
+    "summary": "イェジュンがバンビに植物をもらったと言うと、ノアは自分とウノにはくれないのかと拗ねる",
+    "keywords": [
+     "植物プレゼント",
+     "拗ねる",
+     "仲良し"
+    ],
+    "queries": [
+     "ノア 植物 拗ねる",
+     "バンビ イェジュン 植物"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun says Bamby gifted him a plant, Noah gets sulky asking why he and Eunho didn’t get one",
+    "keywords": [
+     "plant gift",
+     "sulky",
+     "close friends"
+    ],
+    "queries": [
+     "Noah plant sulky",
+     "Bamby Yejun plant"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說收到斑比送的植物，諾亞就吃醋問為什麼自己跟銀虎都沒有",
+    "keywords": [
+     "送植物",
+     "吃醋",
+     "好交情"
+    ],
+    "queries": [
+     "諾亞 植物 吃醋",
+     "斑比 藝俊 植物"
+    ]
+   }
+  },
+  {
+   "start": 980,
+   "ko": "예준이 밤비에게 선물받은 식물의 이름을 건강하고 윤택하라는 뜻으로 남건택이라고 지었다고 한다",
+   "ja": {
+    "summary": "イェジュンがバンビにもらった植物を、健康で豊かにという意味でナム・ゴンテクと名付けたと話す",
+    "keywords": [
+     "ナム・ゴンテク",
+     "観葉植物",
+     "命名",
+     "健康"
+    ],
+    "queries": [
+     "イェジュン ナム・ゴンテク",
+     "PLAVE ナム・ゴンテク"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he named the plant Bamby gifted him Nam Geontaek, meaning healthy and prosperous",
+    "keywords": [
+     "Nam Geontaek",
+     "pet plant",
+     "naming",
+     "health"
+    ],
+    "queries": [
+     "Yejun Nam Geontaek",
+     "PLAVE Nam Geontaek"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說把斑比送的植物取名為南健澤，寓意健康又富足",
+    "keywords": [
+     "南健澤",
+     "寵物植物",
+     "取名",
+     "健康"
+    ],
+    "queries": [
+     "藝俊 南健澤",
+     "PLAVE 南健澤"
+    ]
+   }
+  },
+  {
+   "start": 1042,
+   "ko": "노아와 예준이 현재 신곡 작업 모드이며 Way 4 Luv와 여섯 번째 여름의 작업 비하인드를 말한다",
+   "ja": {
+    "summary": "ノアとイェジュンが新曲制作モードだと話し、WAY 4 LUVと6番目の夏の制作裏話を明かす",
+    "keywords": [
+     "新曲",
+     "アルバム制作",
+     "裏話",
+     "WAY 4 LUV"
+    ],
+    "queries": [
+     "PLAVE 新曲制作",
+     "ノア 6番目の夏"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun are in new-song production mode and share behind-the-scenes details on “WAY 4 LUV” and “The 6th Summer”",
+    "keywords": [
+     "new song",
+     "album production",
+     "WAY 4 LUV",
+     "The 6th Summer"
+    ],
+    "queries": [
+     "PLAVE new song production",
+     "Noah The 6th Summer"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和藝俊說現在是新歌製作模式，並分享WAY 4 LUV和第六個夏天的製作幕後",
+    "keywords": [
+     "新歌",
+     "專輯製作",
+     "WAY 4 LUV",
+     "第六個夏天"
+    ],
+    "queries": [
+     "PLAVE 新歌製作",
+     "諾亞 第六個夏天"
+    ]
+   }
+  },
+  {
+   "start": 1156,
+   "ko": "노아가 은호와 곡 작업으로 열띤 토론을 했다며 아스테룸 3부작이 끝났으니 이제 다음 테룸으로 갈 거라고 한다",
+   "ja": {
+    "summary": "ノアがウノと曲作りで熱い議論をしたと話し、アステルム3部作が終わり次のテルムへ行くと話す",
+    "keywords": [
+     "議論",
+     "アステルム",
+     "次のテルム",
+     "新曲"
+    ],
+    "queries": [
+     "ノア ウノ 議論",
+     "PLAVE 次のテルム"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he had a heated debate with Eunho over songwriting and announces that after the Asterum trilogy, they will move to the next Terum",
+    "keywords": [
+     "debate",
+     "Asterum",
+     "next Terum",
+     "new song"
+    ],
+    "queries": [
+     "Noah Eunho debate",
+     "PLAVE next Terum"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說和銀虎為了做歌熱烈討論，Asterum三部曲結束後要邁向下一個Terum",
+    "keywords": [
+     "討論",
+     "Asterum",
+     "下一個Terum",
+     "新歌"
+    ],
+    "queries": [
+     "諾亞 銀虎 討論",
+     "PLAVE 下一個Terum"
+    ]
+   }
+  },
+  {
+   "start": 1268,
+   "ko": "플레이브 공식 유튜브 구독자 70만 명 달성을 축하하고 골드 버튼을 꿈꾸며 내일 첫 자컨 공개를 알린다",
+   "ja": {
+    "summary": "PLAVE公式YouTube登録者70万人達成を祝い、金の盾を夢見て明日の初自主コンテンツ公開を告知する",
+    "keywords": [
+     "70万人",
+     "登録者",
+     "金の盾",
+     "自主コンテンツ"
+    ],
+    "queries": [
+     "PLAVE 70万人",
+     "PLAVE 初自主コンテンツ"
+    ]
+   },
+   "en": {
+    "summary": "They celebrate hitting 700,000 official YouTube subscribers, dream of the Gold Button, and announce tomorrow’s first self-made content",
+    "keywords": [
+     "700k",
+     "subscribers",
+     "Gold Button",
+     "own content"
+    ],
+    "queries": [
+     "PLAVE 700k subscribers",
+     "PLAVE first content"
+    ]
+   },
+   "tw": {
+    "summary": "慶祝PLAVE官方YouTube訂閱突破70萬，夢想拿到金牌並預告明天公開首支自製綜藝",
+    "keywords": [
+     "70萬",
+     "訂閱者",
+     "金牌",
+     "自製綜藝"
+    ],
+    "queries": [
+     "PLAVE 70萬訂閱",
+     "PLAVE 首支自製綜藝"
+    ]
+   }
+  },
+  {
+   "start": 1418,
+   "ko": "예준이 오늘 콘텐츠를 맞추라고 하자 노아가 수장즈라고 스포하고 밤비가 멤버들이 쫄보라고 놀린다",
+   "ja": {
+    "summary": "イェジュンが今日の企画を当てさせるとノアが首長ズとネタバレし、バンビが臆病ズだとからかう",
+    "keywords": [
+     "首長ズ",
+     "ネタバレ",
+     "臆病ズ",
+     "ホラーゲーム"
+    ],
+    "queries": [
+     "首長ズ ネタバレ",
+     "バンビ 臆病"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun asks to guess today’s content, Noah spoils the leader trio and Bamby teases the members for being scaredy cats",
+    "keywords": [
+     "the leader trio",
+     "spoiler",
+     "scaredy cats",
+     "horror game"
+    ],
+    "queries": [
+     "the leader trio spoiler",
+     "Bamby scaredy cats"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊要大家猜今天的主題，諾亞直接爆雷是首長組，斑比則笑成員都是膽小鬼",
+    "keywords": [
+     "首長組",
+     "爆雷",
+     "膽小鬼",
+     "恐怖遊戲"
+    ],
+    "queries": [
+     "首長組 爆雷",
+     "斑比 膽小鬼"
+    ]
+   }
+  },
+  {
+   "start": 1550,
+   "ko": "오늘 콘텐츠가 수장즈 리더십 능력 측정임을 밝히고 예라인, 노라인, 밤라인의 특징을 이야기하며 서로 놀린다",
+   "ja": {
+    "summary": "今日の企画が首長ズのリーダーシップ測定だと明かし、イェラインやノライン、バムラインの特徴をからかい合う",
+    "keywords": [
+     "リーダーシップ",
+     "首長ズ",
+     "イェライン",
+     "ノライン",
+     "バムライン"
+    ],
+    "queries": [
+     "首長ズ リーダーシップ",
+     "バムライン チョンディギ"
+    ]
+   },
+   "en": {
+    "summary": "They reveal today’s content is a the leader trio leadership test and tease each other over Ye, No, and Bam line traits",
+    "keywords": [
+     "leadership",
+     "the leader trio",
+     "Ye line",
+     "No line",
+     "Bam line"
+    ],
+    "queries": [
+     "the leader trio leadership",
+     "Bam line Jjondigi"
+    ]
+   },
+   "tw": {
+    "summary": "公布今天主題是首長組領導力測試，大家互相吐槽藝line、諾line和斑line的特色",
+    "keywords": [
+     "領導力",
+     "首長組",
+     "藝line",
+     "諾line",
+     "斑line"
+    ],
+    "queries": [
+     "首長組 領導力",
+     "斑line Jjondigi"
+    ]
+   }
+  },
+  {
+   "start": 1698,
+   "ko": "첫 번째 테스트로 위버스에 동시에 얘들아를 올려 누구에게 먼저 답장이 오는지 유대감을 측정하기로 한다",
+   "ja": {
+    "summary": "第1テストでWeverseに同時に「みんな」と投稿し、誰が一番早く返信をもらえるか絆を測ることにする",
+    "keywords": [
+     "Weverse",
+     "絆",
+     "テスト",
+     "Bubble"
+    ],
+    "queries": [
+     "首長ズ Weverseテスト",
+     "ノア Bubbleミス"
+    ]
+   },
+   "en": {
+    "summary": "For the first test, they decide to post “Hey guys” simultaneously on Weverse to see who gets a reply first",
+    "keywords": [
+     "Weverse",
+     "bond test",
+     "Bubble",
+     "mistake"
+    ],
+    "queries": [
+     "the leader trio Weverse test",
+     "Noah Bubble mistake"
+    ]
+   },
+   "tw": {
+    "summary": "第一個測試決定同時在Weverse發「孩子們」，看誰最先收到回覆來測驗默契",
+    "keywords": [
+     "Weverse",
+     "默契",
+     "測試",
+     "Bubble"
+    ],
+    "queries": [
+     "首長組 Weverse測試",
+     "諾亞 Bubble失誤"
+    ]
+   }
+  },
+  {
+   "start": 1880,
+   "ko": "셋이 동시에 위버스에 얘들아를 올리자 하민이 답장이 아니라 얘들아라고 똑같이 글을 올려 멤버들이 당황한다",
+   "ja": {
+    "summary": "3人が同時にWeverseへ「みんな」と投稿すると、ハミンが返信ではなく同じ言葉を投稿して皆が戸惑う",
+    "keywords": [
+     "Weverse",
+     "みんな",
+     "絆"
+    ],
+    "queries": [
+     "ハミン Weverse みんな",
+     "ハライン誕生"
+    ]
+   },
+   "en": {
+    "summary": "When all three post “Hey guys” simultaneously on Weverse, Hamin posts the exact same phrase instead of replying, confusing them",
+    "keywords": [
+     "Weverse",
+     "Hey guys",
+     "bond"
+    ],
+    "queries": [
+     "Hamin Weverse post",
+     "Ha line born"
+    ]
+   },
+   "tw": {
+    "summary": "三人同時在Weverse發「孩子們」後，河玟沒有回覆反而也發了一樣的文讓大家超傻眼",
+    "keywords": [
+     "Weverse",
+     "孩子們",
+     "默契"
+    ],
+    "queries": [
+     "河玟 Weverse 孩子們",
+     "河line誕生"
+    ]
+   }
+  },
+  {
+   "start": 1985,
+   "ko": "하민의 돌발 행동으로 하라인이 생겼다며 예준이 개인 사업자가 됐고 노아는 은호의 리슨 댓글을 옹호한다",
+   "ja": {
+    "summary": "ハミンの突発行動でハラインができ、イェジュンは個人事業主に、ノアはウノの「Listen」コメントを擁護する",
+    "keywords": [
+     "ハライン",
+     "個人事業主",
+     "Listen"
+    ],
+    "queries": [
+     "ハライン設立",
+     "ウノ イェListen"
+    ]
+   },
+   "en": {
+    "summary": "Hamin’s sudden move creates Ha line, turning Yejun into a sole proprietor, while Noah defends Eunho’s “Listen” comment",
+    "keywords": [
+     "Ha line",
+     "sole proprietor",
+     "Listen"
+    ],
+    "queries": [
+     "Ha line founded",
+     "Eunho Ye Listen"
+    ]
+   },
+   "tw": {
+    "summary": "河玟的突發舉動讓河line誕生，藝俊變成個人戶，諾亞則替銀虎的「Listen」留言說話",
+    "keywords": [
+     "河line",
+     "個人戶",
+     "Listen"
+    ],
+    "queries": [
+     "河line成立",
+     "銀虎 藝Listen"
+    ]
+   }
+  },
+  {
+   "start": 2080,
+   "ko": "노아가 예준이 하민에게 끌려다니고 여우짓을 했다고 놀리며 하라인 설립을 승인하지 않기로 결정한다",
+   "ja": {
+    "summary": "ノアがイェジュンはハミンに振り回されキツネっぽい行動をしたとからかい、ハライン設立を承認しないと決める",
+    "keywords": [
+     "ハライン",
+     "乗り換えライン",
+     "キツネ",
+     "噂"
+    ],
+    "queries": [
+     "イェジュン キツネ",
+     "ハライン 承認拒否"
+    ]
+   },
+   "en": {
+    "summary": "Noah teases Yejun for being dragged around by Hamin and acting foxy, and they decide not to approve Ha line",
+    "keywords": [
+     "Ha line",
+     "transfer line",
+     "foxy",
+     "rumor"
+    ],
+    "queries": [
+     "Yejun foxy",
+     "Ha line rejected"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞笑藝俊總是被河玟牽著走還裝無辜，大家決定不批准河line成立",
+    "keywords": [
+     "河line",
+     "換乘line",
+     "裝無辜",
+     "傳聞"
+    ],
+    "queries": [
+     "藝俊 裝無辜",
+     "河line 拒絕批准"
+    ]
+   }
+  },
+  {
+   "start": 2210,
+   "ko": "위버스 유대감 테스트 결과 1등이 없었음을 확인하고 은호의 하라임마 두임마 글을 해독한다",
+   "ja": {
+    "summary": "Weverseの絆テストで1位がいなかったと確認し、ウノの「ハラインマ・ドゥインマ」という投稿を解読する",
+    "keywords": [
+     "絆テスト結果",
+     "ハラインマ",
+     "ドゥインマ"
+    ],
+    "queries": [
+     "ウノ ハラインマ",
+     "首長ズ 絆なし"
+    ]
+   },
+   "en": {
+    "summary": "They confirm there was no winner in the Weverse bond test and decipher Eunho’s post “Hara-imma Do-imma”",
+    "keywords": [
+     "bond test result",
+     "Hara-imma",
+     "Do-imma"
+    ],
+    "queries": [
+     "Eunho Hara-imma",
+     "the leader trio no bond"
+    ]
+   },
+   "tw": {
+    "summary": "確認Weverse默契測試沒有第一名，接著大家一起解讀銀虎發的「Hara-imma Do-imma」",
+    "keywords": [
+     "默契結果",
+     "Hara-imma",
+     "Do-imma"
+    ],
+    "queries": [
+     "銀虎 Hara-imma",
+     "首長組 沒默契"
+    ]
+   }
+  },
+  {
+   "start": 2345,
+   "ko": "두 번째 테스트로 좀비 바이러스 시나리오에서 마법 없이 멤버들을 아스테룸으로 데려갈 행동요령을 발표한다",
+   "ja": {
+    "summary": "第2テストとしてゾンビウイルスのシナリオで、魔法なしにメンバーをアステルムへ連れ帰る手順を発表する",
+    "keywords": [
+     "ゾンビ",
+     "シナリオ",
+     "危機対処",
+     "アステルム"
+    ],
+    "queries": [
+     "首長ズ ゾンビシナリオ",
+     "危機対処能力"
+    ]
+   },
+   "en": {
+    "summary": "For the second test, they present how to bring members back to Asterum without magic in a zombie virus scenario",
+    "keywords": [
+     "zombie",
+     "scenario",
+     "crisis management",
+     "Asterum"
+    ],
+    "queries": [
+     "the leader trio zombie scenario",
+     "crisis management"
+    ]
+   },
+   "tw": {
+    "summary": "第二個測試是在殭屍病毒情境中，不用魔法把成員帶回Asterum的行動方案",
+    "keywords": [
+     "殭屍",
+     "情境",
+     "危機處理",
+     "Asterum"
+    ],
+    "queries": [
+     "首長組 殭屍情境",
+     "危機處理能力"
+    ]
+   }
+  },
+  {
+   "start": 2730,
+   "ko": "가위바위보에서 진 예준이 압구정 로데오에서 좀비와 싸우지 않고 자신도 좀비가 되어 플리와 살겠다고 발표한다",
+   "ja": {
+    "summary": "じゃんけんで負けたイェジュンが狎鷗亭ロデオでゾンビと戦わず、自分もゾンビになりPLLIと生きると発表する",
+    "keywords": [
+     "狎鷗亭",
+     "ゾンビ",
+     "発想の転換",
+     "PLLI"
+    ],
+    "queries": [
+     "イェジュン ゾンビ発表",
+     "イェジュン 狎鷗亭ロデオ"
+    ]
+   },
+   "en": {
+    "summary": "After losing rock-paper-scissors, Yejun announces he won’t fight zombies in Apgujeong Rodeo and will become a zombie to live with PLLI",
+    "keywords": [
+     "Apgujeong",
+     "zombie",
+     "twist",
+     "PLLI"
+    ],
+    "queries": [
+     "Yejun zombie speech",
+     "Yejun Apgujeong Rodeo"
+    ]
+   },
+   "tw": {
+    "summary": "猜拳輸掉的藝俊發表自己不會在狎鷗亭羅德奧跟殭屍戰鬥，而是要變成殭屍和PLLI一起生活",
+    "keywords": [
+     "狎鷗亭",
+     "殭屍",
+     "逆向思考",
+     "PLLI"
+    ],
+    "queries": [
+     "藝俊 殭屍發表",
+     "藝俊 狎鷗亭羅德奧"
+    ]
+   }
+  },
+  {
+   "start": 2860,
+   "ko": "플리들이 좀비가 되기 싫다고 하자 예준이 병원을 털어 마취크림을 발라주고 안 아프게 물려주겠다고 한다",
+   "ja": {
+    "summary": "PLLIがゾンビになるのは嫌だと言うと、イェジュンは病院から麻酔クリームを奪い痛くなく噛むと話す",
+    "keywords": [
+     "麻酔クリーム",
+     "ゾンビ",
+     "PLLI",
+     "部分麻酔"
+    ],
+    "queries": [
+     "イェジュン 麻酔クリーム",
+     "イェジュン ゾンビ"
+    ]
+   },
+   "en": {
+    "summary": "When PLLI say they don’t want to become zombies, Yejun jokes he’ll rob a hospital for numbing cream so bites won’t hurt",
+    "keywords": [
+     "numbing cream",
+     "zombie",
+     "PLLI",
+     "local anesthesia"
+    ],
+    "queries": [
+     "Yejun numbing cream",
+     "Yejun painless zombie"
+    ]
+   },
+   "tw": {
+    "summary": "PLLI說不想變殭屍，藝俊就笑說要去醫院搶麻醉藥膏塗上，再輕輕咬就不痛了",
+    "keywords": [
+     "麻醉藥膏",
+     "殭屍",
+     "PLLI",
+     "局部麻醉"
+    ],
+    "queries": [
+     "藝俊 麻醉藥膏",
+     "藝俊 溫柔殭屍"
+    ]
+   }
+  },
+  {
    "start": 4240,
    "ko": "밤비가 마취크림 바르는 예준을 막고 일론 머스크에게 연락해 플리들을 데리고 미국으로 간다고 발표한다",
    "ja": {
@@ -45,6 +1025,860 @@
     "queries": [
      "斑比 馬斯克",
      "斑比 美國"
+    ]
+   }
+  },
+  {
+   "start": 4330,
+   "ko": "좀비가 빛을 무서워해 낮에만 이동한다고 설정하고 비행기를 타고 미국으로 간다며 마침의 힘을 발휘한다",
+   "ja": {
+    "summary": "ゾンビは光が怖く昼だけ動けるとし、飛行機でアメリカへ行くと「ちょうど(マチム)」の力を発揮する",
+    "keywords": [
+     "ゾンビ",
+     "光",
+     "飛行機",
+     "アメリカ"
+    ],
+    "queries": [
+     "バンビ ちょうど",
+     "バンビ ゾンビ光"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says zombies fear light and only move in daytime, then uses “conveniently” logic to fly to America",
+    "keywords": [
+     "zombie",
+     "light",
+     "airplane",
+     "America"
+    ],
+    "queries": [
+     "Bamby conveniently",
+     "Bamby zombie light"
+    ]
+   },
+   "tw": {
+    "summary": "斑比設定殭屍怕光只能在白天移動，接著發揮「剛好」的力量說要搭飛機去美國",
+    "keywords": [
+     "殭屍",
+     "光",
+     "飛機",
+     "美國"
+    ],
+    "queries": [
+     "斑比 剛好",
+     "斑比 殭屍怕光"
+    ]
+   }
+  },
+  {
+   "start": 4530,
+   "ko": "화성으로 잘못 가도 테라의 씨앗을 챙겨가 제2의 터전을 만든다고 정리하자 멤버들이 마침이 너무 많다고 놀린다",
+   "ja": {
+    "summary": "間違って火星に行ってもテラから種を持っていき第2の拠点を作ると言うと、ちょうどが多すぎると笑われる",
+    "keywords": [
+     "火星",
+     "オデッセイ",
+     "種",
+     "ちょうど"
+    ],
+    "queries": [
+     "バンビ 火星",
+     "バンビ ちょうどの妖精"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says even if they accidentally land on Mars he’ll plant seeds from Terra, members tease him for too many “conveniently” moments",
+    "keywords": [
+     "Mars",
+     "The Martian",
+     "seeds",
+     "conveniently"
+    ],
+    "queries": [
+     "Bamby Mars",
+     "Bamby convenient fairy"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說就算不小心飛到火星也會帶Terra的種子建立第二家園，成員笑他「剛好」太多了",
+    "keywords": [
+     "火星",
+     "絕地救援",
+     "種子",
+     "剛好"
+    ],
+    "queries": [
+     "斑比 火星",
+     "斑比 剛好精靈"
+    ]
+   }
+  },
+  {
+   "start": 4800,
+   "ko": "밤비의 좀비 대처 발표에 대해 예준과 노아가 결단력과 소통 항목을 채점하며 마침 때문에 소통이 어렵다고 한다",
+   "ja": {
+    "summary": "バンビの発表に対しイェジュンとノアが決断力と疎通を採点し、「ちょうど」のせいで疎通が難しいと話す",
+    "keywords": [
+     "採点",
+     "決断力",
+     "疎通",
+     "ちょうど"
+    ],
+    "queries": [
+     "バンビ リーダーシップ採点",
+     "バンビ 疎通不可"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah grade Bamby’s zombie presentation on decisiveness and communication, saying his “conveniently” plots block communication",
+    "keywords": [
+     "grading",
+     "decisiveness",
+     "communication",
+     "conveniently"
+    ],
+    "queries": [
+     "Bamby leadership score",
+     "Bamby no communication"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和諾亞替斑比的殭屍對策打決斷力與溝通分數，說太多「剛好」讓人很難溝通",
+    "keywords": [
+     "評分",
+     "決斷力",
+     "溝通",
+     "剛好"
+    ],
+    "queries": [
+     "斑比 領導力評分",
+     "斑比 無法溝通"
+    ]
+   }
+  },
+  {
+   "start": 5040,
+   "ko": "뒤쪽 채점표를 안 한 걸 들킨 예준이 라이브로 채점을 이어가며 스트레스 관리와 적응력, 정직성을 평가한다",
+   "ja": {
+    "summary": "裏面の採点を忘れたことがバレたイェジュンが生放送で採点を続け、ストレス管理や適応力、正直さを評価する",
+    "keywords": [
+     "採点表",
+     "生放送",
+     "ストレス管理",
+     "適応力"
+    ],
+    "queries": [
+     "イェジュン 採点表ミス",
+     "バンビ 適応力1点"
+    ]
+   },
+   "en": {
+    "summary": "Caught forgetting to fill out the back of the scorecard, Yejun grades live on air for stress management, adaptability, and honesty",
+    "keywords": [
+     "scorecard",
+     "live broadcast",
+     "stress management",
+     "adaptability"
+    ],
+    "queries": [
+     "Yejun scorecard mistake",
+     "Bamby adaptability 1"
+    ]
+   },
+   "tw": {
+    "summary": "被抓包背面沒打分數的藝俊直接現場直播評分，繼續評估壓力管理、適應力與誠實度",
+    "keywords": [
+     "評分表",
+     "直播",
+     "壓力管理",
+     "適應力"
+    ],
+    "queries": [
+     "藝俊 評分表失誤",
+     "斑比 適應力1分"
+    ]
+   }
+  },
+  {
+   "start": 5195,
+   "ko": "노아의 발표에 대해 예준이 바나나 먹고 늦은 결정을 했다고 깎았다가 전화를 먼저 했다는 말에 4점으로 정정한다",
+   "ja": {
+    "summary": "ノアの発表にイェジュンがバナナを食べて決断が遅れたと減点したが、先に電話したと聞き4点に訂正する",
+    "keywords": [
+     "バナナ",
+     "LTE",
+     "採点",
+     "訂正"
+    ],
+    "queries": [
+     "ノア バナナ採点",
+     "ノア LTE依存"
+    ]
+   },
+   "en": {
+    "summary": "Yejun deducts points from Noah for eating a banana before deciding, but corrects it to 4 after hearing Noah called first",
+    "keywords": [
+     "banana",
+     "LTE",
+     "grading",
+     "correction"
+    ],
+    "queries": [
+     "Noah banana score",
+     "Noah LTE"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊原本扣諾亞分說他吃完香蕉才決定太慢，聽到是先打電話後改為4分",
+    "keywords": [
+     "香蕉",
+     "LTE",
+     "評分",
+     "更正"
+    ],
+    "queries": [
+     "諾亞 香蕉評分",
+     "諾亞 依賴LTE"
+    ]
+   }
+  },
+  {
+   "start": 5390,
+   "ko": "노아가 하민이에게 싸움만 시킨 건 아닌지 이야기하며 동기부여와 갈등 해결 점수를 매긴다",
+   "ja": {
+    "summary": "ノアがハミンに戦いばかりさせたのではと話しつつ、動機づけと葛藤解決の点数を付ける",
+    "keywords": [
+     "動機づけ",
+     "葛藤解決",
+     "採点"
+    ],
+    "queries": [
+     "ノア ハミン戦い",
+     "ノア 動機づけ採点"
+    ]
+   },
+   "en": {
+    "summary": "They discuss whether Noah only made Hamin fight zombies and assign scores for motivation and conflict resolution",
+    "keywords": [
+     "motivation",
+     "conflict resolution",
+     "grading"
+    ],
+    "queries": [
+     "Noah Hamin fight",
+     "Noah motivation score"
+    ]
+   },
+   "tw": {
+    "summary": "討論諾亞是不是一直叫河玟去打殭屍，並替動機賦予與解決衝突項目打分",
+    "keywords": [
+     "動機賦予",
+     "解決衝突",
+     "評分"
+    ],
+    "queries": [
+     "諾亞 河玟戰鬥",
+     "諾亞 動機評分"
+    ]
+   }
+  },
+  {
+   "start": 5500,
+   "ko": "노아가 스트레스 관리를 위해 멤버들 멘탈 케어와 바나나를 챙겨줬다고 하고 예준이 바나나 서리를 지적한다",
+   "ja": {
+    "summary": "ノアがストレス管理にメンタルケアとバナナを用意したと言うと、イェジュンがバナナのつまみ食いを指摘する",
+    "keywords": [
+     "メンタルケア",
+     "バナナ",
+     "盗み食い",
+     "正直さ"
+    ],
+    "queries": [
+     "ノア バナナ盗み食い",
+     "ノア メンタルケア"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he handled stress with mental care and bananas, and Yejun points out he essentially stole the bananas",
+    "keywords": [
+     "mental care",
+     "banana",
+     "stealing",
+     "honesty"
+    ],
+    "queries": [
+     "Noah stealing bananas",
+     "Noah mental care"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說為了壓力管理準備了心理照顧跟香蕉，藝俊吐槽他那是偷摘別人的香蕉",
+    "keywords": [
+     "心理照顧",
+     "香蕉",
+     "偷摘",
+     "誠實度"
+    ],
+    "queries": [
+     "諾亞 偷香蕉",
+     "諾亞 心理照顧"
+    ]
+   }
+  },
+  {
+   "start": 5615,
+   "ko": "쓰러진 군인의 무기를 챙긴 노아의 윤리적 사고를 지적하고 예준의 채점표를 본 멤버들이 웃음을 터뜨린다",
+   "ja": {
+    "summary": "倒れた兵士の武器を取ったノアの倫理的思考を指摘し、イェジュンの採点表を見たメンバーが大笑いする",
+    "keywords": [
+     "武器",
+     "倫理的思考",
+     "採点表",
+     "雨"
+    ],
+    "queries": [
+     "ノア 兵士の武器",
+     "イェジュン 採点表 雨"
+    ]
+   },
+   "en": {
+    "summary": "They point out Noah’s ethics in taking a fallen soldier’s weapon, then burst out laughing at Yejun’s scorecard",
+    "keywords": [
+     "weapon",
+     "ethics",
+     "scorecard",
+     "rain"
+    ],
+    "queries": [
+     "Noah soldier weapon",
+     "Yejun scorecard rain"
+    ]
+   },
+   "tw": {
+    "summary": "大家指出諾亞拿倒下軍人武器的倫理問題，看到藝俊的評分表後更忍不住爆笑",
+    "keywords": [
+     "武器",
+     "倫理思考",
+     "評分表",
+     "下雨"
+    ],
+    "queries": [
+     "諾亞 軍人武器",
+     "藝俊 評分表下雨"
+    ]
+   }
+  },
+  {
+   "start": 5785,
+   "ko": "예준의 발표를 채점하던 중 영화 웜바디스처럼 사랑으로 반 좀비가 된다는 예준의 의도를 뒤늦게 알게 된다",
+   "ja": {
+    "summary": "イェジュンを採点中、映画『ウォーム・ボディーズ』のように愛で半ゾンビになる意図を遅れて知る",
+    "keywords": [
+     "ウォーム・ボディーズ",
+     "半ゾンビ",
+     "採点",
+     "ロマンス"
+    ],
+    "queries": [
+     "イェジュン ウォームボディーズ",
+     "イェジュン 半ゾンビ"
+    ]
+   },
+   "en": {
+    "summary": "While grading Yejun, Noah and Bamby finally realize he meant becoming a half-zombie through love like in “Warm Bodies”",
+    "keywords": [
+     "Warm Bodies",
+     "half-zombie",
+     "grading",
+     "romance"
+    ],
+    "queries": [
+     "Yejun Warm Bodies",
+     "Yejun half-zombie"
+    ]
+   },
+   "tw": {
+    "summary": "幫藝俊評分時才後知後覺他是要學電影《殭屍哪有那麼帥》，靠愛變成半殭屍",
+    "keywords": [
+     "殭屍哪有那麼帥",
+     "半殭屍",
+     "評分",
+     "浪漫"
+    ],
+    "queries": [
+     "藝俊 殭屍哪有那麼帥",
+     "藝俊 半殭屍"
+    ]
+   }
+  },
+  {
+   "start": 5915,
+   "ko": "노아와 밤비가 좀비가 되라며 권유한 예준에게 소통 불가와 갈등 조장을 주며 절대 좀비가 되기 싫다고 한다",
+   "ja": {
+    "summary": "ゾンビになるよう勧めたイェジュンに、ノアとバンビが疎通不可と葛藤助長を付けて絶対に嫌だと話す",
+    "keywords": [
+     "疎通不可",
+     "葛藤助長",
+     "ゾンビ",
+     "勧誘"
+    ],
+    "queries": [
+     "イェジュン 葛藤助長",
+     "バンビ ゾンビ拒否"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Bamby give Yejun “no communication” and “causes conflict” for urging them to become zombies, firmly refusing",
+    "keywords": [
+     "no communication",
+     "causes conflict",
+     "zombie",
+     "persuasion"
+    ],
+    "queries": [
+     "Yejun causes conflict",
+     "Bamby refuses zombie"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比給一直勸大家變殭屍的藝俊「無法溝通」跟「製造衝突」，直說絕對不想變殭屍",
+    "keywords": [
+     "無法溝通",
+     "製造衝突",
+     "殭屍",
+     "勸誘"
+    ],
+    "queries": [
+     "藝俊 製造衝突",
+     "斑比 拒絕變殭屍"
+    ]
+   }
+  },
+  {
+   "start": 6102,
+   "ko": "예준의 상황 분석에 밤비가 실수로 5점을 주고 무르기 없이 확정되자 노아와 예준이 웃는다",
+   "ja": {
+    "summary": "イェジュンの状況分析にバンビが誤って5点を付け、取り消し不可で確定するとノアとイェジュンが笑う",
+    "keywords": [
+     "状況分析",
+     "5点",
+     "取り消し不可",
+     "確定"
+    ],
+    "queries": [
+     "バンビ イェジュン5点",
+     "取り消し不可"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby accidentally gives Yejun 5 points for situation analysis and no take-backs are allowed, Noah and Yejun laugh",
+    "keywords": [
+     "situation analysis",
+     "5 points",
+     "no take-backs",
+     "locked in"
+    ],
+    "queries": [
+     "Bamby Yejun 5 points",
+     "no take-backs"
+    ]
+   },
+   "tw": {
+    "summary": "斑比不小心給藝俊的狀況分析打了5分且不能悔棋，讓諾亞和藝俊笑翻",
+    "keywords": [
+     "狀況分析",
+     "5分",
+     "不能悔棋",
+     "確定"
+    ],
+    "queries": [
+     "斑比 藝俊5分",
+     "不能悔棋"
+    ]
+   }
+  },
+  {
+   "start": 6215,
+   "ko": "모든 채점을 마치고 총점을 계산해 노아 33점, 밤비 32점, 예준 23.5점으로 최종 결과가 발표된다",
+   "ja": {
+    "summary": "全採点を終えて合計を計算し、ノア33点、バンビ32点、イェジュン23.5点で最終結果が発表される",
+    "keywords": [
+     "合計点",
+     "結果発表",
+     "リーダーシップなし",
+     "順位"
+    ],
+    "queries": [
+     "首長ズ リーダーシップ結果",
+     "イェジュン 23.5点"
+    ]
+   },
+   "en": {
+    "summary": "After tallying all scores, the final results are announced: Noah 33, Bamby 32, and Yejun 23.5",
+    "keywords": [
+     "total score",
+     "results",
+     "no leadership",
+     "ranking"
+    ],
+    "queries": [
+     "the leader trio leadership results",
+     "Yejun 23.5"
+    ]
+   },
+   "tw": {
+    "summary": "所有評分結束後計算總分，最終結果由諾亞33分、斑比32分、藝俊23.5分揭曉",
+    "keywords": [
+     "總分",
+     "結果公布",
+     "沒有領導力",
+     "排名"
+    ],
+    "queries": [
+     "首長組 領導力結果",
+     "藝俊 23.5分"
+    ]
+   }
+  },
+  {
+   "start": 6480,
+   "ko": "세 번째 설득능력 측정에서 예준이 우리가 연애 프로그램을 봐야 하는 이유를 PPT로 발표하며 도파민을 강조한다",
+   "ja": {
+    "summary": "第3の説得力測定でイェジュンが恋愛番組を見るべき理由をPPTで発表し、ドーパミンを強調する",
+    "keywords": [
+     "説得力",
+     "PPT",
+     "恋愛番組",
+     "ドーパミン"
+    ],
+    "queries": [
+     "イェジュン 恋愛番組PPT",
+     "イェジュン ドーパミン"
+    ]
+   },
+   "en": {
+    "summary": "For the persuasion test, Yejun gives a PPT on why they should watch dating shows, emphasizing the dopamine rush",
+    "keywords": [
+     "persuasion",
+     "PPT",
+     "dating show",
+     "dopamine"
+    ],
+    "queries": [
+     "Yejun dating show PPT",
+     "Yejun dopamine"
+    ]
+   },
+   "tw": {
+    "summary": "第三個說服力測試中，藝俊用PPT發表「我們該看戀愛綜藝的理由」，強調多巴胺的重要性",
+    "keywords": [
+     "說服力",
+     "PPT",
+     "戀愛綜藝",
+     "多巴胺"
+    ],
+    "queries": [
+     "藝俊 戀愛綜藝PPT",
+     "藝俊 多巴胺"
+    ]
+   }
+  },
+  {
+   "start": 6600,
+   "ko": "예준이 연애 프로그램이 창작자에게 새로운 영감을 준다고 하자 노아가 제로 홍시를 언급하며 장난친다",
+   "ja": {
+    "summary": "恋愛番組がクリエイターに新しい霊感をくれるとイェジュンが話すと、ノアがゼロ熟柿を出してふざける",
+    "keywords": [
+     "恋愛番組",
+     "インスピレーション",
+     "ゼロ熟柿",
+     "ドラマ"
+    ],
+    "queries": [
+     "イェジュン ゼロ熟柿",
+     "イェジュン 霊感"
+    ]
+   },
+   "en": {
+    "summary": "Yejun argues dating shows give creators fresh inspiration, while Noah jokes about needing “zero hongsi”",
+    "keywords": [
+     "dating show",
+     "inspiration",
+     "zero hongsi",
+     "drama"
+    ],
+    "queries": [
+     "Yejun zero hongsi",
+     "Yejun inspiration"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說戀愛綜藝能給創作者新靈感，諾亞則提到「零糖紅柿」在一旁開玩笑",
+    "keywords": [
+     "戀愛綜藝",
+     "靈感",
+     "零糖紅柿",
+     "戲劇"
+    ],
+    "queries": [
+     "藝俊 零糖紅柿",
+     "藝俊 靈感"
+    ]
+   }
+  },
+  {
+   "start": 6827,
+   "ko": "예준이 연애 프로그램은 T도 F로 만드는 몰입감이 있다며 ISTJ인 자기도 연프를 볼 때는 F가 된다고 한다",
+   "ja": {
+    "summary": "恋愛番組はTもFにする没入感があり、ISTJの自分も見る時だけはFになるとイェジュンが話す",
+    "keywords": [
+     "恋愛番組",
+     "ISTJ",
+     "没入感",
+     "PPT"
+    ],
+    "queries": [
+     "イェジュン 恋愛番組F",
+     "イェジュン ISTJ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says dating shows are so immersive they turn T types into F types, even making ISTJ Yejun feel like an F",
+    "keywords": [
+     "dating show",
+     "ISTJ",
+     "immersion",
+     "PPT"
+    ],
+    "queries": [
+     "Yejun dating show F",
+     "Yejun ISTJ"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說戀愛綜藝的沉浸感強到能把T人變成F人，連ISTJ的自己看的時候也會變成F",
+    "keywords": [
+     "戀愛綜藝",
+     "ISTJ",
+     "沉浸感",
+     "PPT"
+    ],
+    "queries": [
+     "藝俊 戀愛綜藝F",
+     "藝俊 ISTJ"
+    ]
+   }
+  },
+  {
+   "start": 6950,
+   "ko": "밤비가 쫀디기는 최고의 간식이라는 주제로 PPT를 발표하며 쫀디기를 먹으면 귀여워진다고 주장한다",
+   "ja": {
+    "summary": "バンビがチョンディギは最高のおやつだとPPTで発表し、食べると可愛くなると主張する",
+    "keywords": [
+     "チョンディギ",
+     "PPT",
+     "説得",
+     "可愛さ"
+    ],
+    "queries": [
+     "バンビ チョンディギPPT",
+     "バンビ 可愛くなる"
+    ]
+   },
+   "en": {
+    "summary": "Bamby presents a PPT arguing jjondigi is the ultimate snack and claims eating it makes you cuter",
+    "keywords": [
+     "jjondigi",
+     "PPT",
+     "persuasion",
+     "cute"
+    ],
+    "queries": [
+     "Bamby jjondigi PPT",
+     "Bamby cute snack"
+    ]
+   },
+   "tw": {
+    "summary": "斑比用PPT發表Jjondigi是最棒的零食，還主張吃了之後會變可愛",
+    "keywords": [
+     "Jjondigi",
+     "PPT",
+     "說服",
+     "可愛"
+    ],
+    "queries": [
+     "斑比 JjondigiPPT",
+     "斑比 變可愛"
+    ]
+   }
+  },
+  {
+   "start": 7180,
+   "ko": "밤비가 쫀디기가 개당 358원이라며 먹는 법과 맛을 설명하고 우주 최강 간식이라고 결론 내린다",
+   "ja": {
+    "summary": "バンビがチョンディギは1個358ウォンだと食べ方や味を説明し、宇宙最強のおやつだと結論づける",
+    "keywords": [
+     "チョンディギ",
+     "358ウォン",
+     "宇宙最強",
+     "PPT"
+    ],
+    "queries": [
+     "バンビ チョンディギ358ウォン",
+     "バンビ 宇宙最強"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains how to eat jjondigi at 358 won each and concludes it is the strongest snack in the universe",
+    "keywords": [
+     "jjondigi",
+     "358 won",
+     "universe’s best snack",
+     "PPT"
+    ],
+    "queries": [
+     "Bamby jjondigi 358 won",
+     "Bamby best snack"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說Jjondigi一個只要358韓元，介紹吃法與味道後結論它是宇宙最強零食",
+    "keywords": [
+     "Jjondigi",
+     "358韓元",
+     "宇宙最強零食",
+     "PPT"
+    ],
+    "queries": [
+     "斑比 Jjondigi358元",
+     "斑比 宇宙最強零食"
+    ]
+   }
+  },
+  {
+   "start": 7438,
+   "ko": "노아가 PPT로 자기는 귀신을 눈빛으로 제압한다며 공식 쫄보즈에서 빼 달라고 한다",
+   "ja": {
+    "summary": "ノアがPPTで自分は幽霊を目力で制圧すると言い、公式臆病ズから外してほしいと主張する",
+    "keywords": [
+     "臆病ズ",
+     "幽霊",
+     "威圧",
+     "PPT"
+    ],
+    "queries": [
+     "ノア 臆病じゃないPPT",
+     "ノア 幽霊目力"
+    ]
+   },
+   "en": {
+    "summary": "Noah uses a PPT to claim he intimidates ghosts with his glare and demands removal from the official scaredy cats",
+    "keywords": [
+     "scaredy cats",
+     "ghost",
+     "glare",
+     "PPT"
+    ],
+    "queries": [
+     "Noah not scared PPT",
+     "Noah ghost glare"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用PPT表示自己能用眼神壓制鬼，要求把他從官方膽小鬼組名單中除名",
+    "keywords": [
+     "膽小鬼組",
+     "鬼",
+     "眼神壓制",
+     "PPT"
+    ],
+    "queries": [
+     "諾亞 不膽小PPT",
+     "諾亞 眼神壓制鬼"
+    ]
+   }
+  },
+  {
+   "start": 7696,
+   "ko": "노아가 귀신은 빨간색과 노란색을 싫어하고 자기는 비주얼에서 빛이 나서 귀신이 못 온다고 우긴다",
+   "ja": {
+    "summary": "ノアが幽霊は赤と黄色が嫌いで自分のビジュアルは光っているから近づけないと言い張る",
+    "keywords": [
+     "幽霊",
+     "お札の色",
+     "臆病",
+     "ビジュアル"
+    ],
+    "queries": [
+     "ノア 幽霊 赤黄色",
+     "ノア ビジュアル光"
+    ]
+   },
+   "en": {
+    "summary": "Noah insists ghosts hate red and yellow and can’t approach him because his visuals shine too brightly",
+    "keywords": [
+     "ghost",
+     "talisman colors",
+     "scaredy cat",
+     "visuals"
+    ],
+    "queries": [
+     "Noah ghost red yellow",
+     "Noah glowing visuals"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞硬拗鬼討厭紅色跟黃色，加上自己的顏值會發光，所以鬼根本不敢靠近",
+    "keywords": [
+     "鬼",
+     "符咒顏色",
+     "膽小鬼",
+     "顏值"
+    ],
+    "queries": [
+     "諾亞 鬼紅黃色",
+     "諾亞 顏值發光"
+    ]
+   }
+  },
+  {
+   "start": 8360,
+   "ko": "기다릴게가 700만을 넘었다며 천만 공약을 떠올리고 300만밖에 안 남았다고 한다",
+   "ja": {
+    "summary": "「待ってるね」が700万回を超えたと1000万回公約を思い出し、あと300万しかないと話す",
+    "keywords": [
+     "待ってるね",
+     "1000万公約",
+     "700万回"
+    ],
+    "queries": [
+     "ノア 待ってるね1000万公約",
+     "待ってるね 700万"
+    ]
+   },
+   "en": {
+    "summary": "They recall the 10M promise as “Wait for you” passes 7 million views, noting only 3 million remain",
+    "keywords": [
+     "Wait for you",
+     "10M promise",
+     "7 million"
+    ],
+    "queries": [
+     "Noah Wait for you promise",
+     "7M views"
+    ]
+   },
+   "tw": {
+    "summary": "看到《等你》突破700萬次觀看，大家想起破千萬公約並說只剩300萬了",
+    "keywords": [
+     "等你",
+     "千萬公約",
+     "700萬"
+    ],
+    "queries": [
+     "諾亞 等你千萬公約",
+     "等你 700萬"
     ]
    }
   }

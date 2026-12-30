@@ -1,0 +1,1937 @@
+{
+ "videoId": "BnXq40GANVI",
+ "date": "2024-07-18",
+ "episodes": [
+  {
+   "start": 77,
+   "ko": "방송을 켜자 비가 그치자 하민이 노아 할머니의 기후 조작이냐고 묻는다",
+   "ja": {
+    "summary": "配信をつけると雨が止み、ハミンがノアの祖母の気候操作かと聞く",
+    "keywords": [
+     "気候操作",
+     "屋上",
+     "魔法",
+     "雨が止む"
+    ],
+    "queries": [
+     "ハミン ノア 祖母 気候操作",
+     "PLAVE 屋上 配信 雨"
+    ]
+   },
+   "en": {
+    "summary": "When the rain stops right as the broadcast starts, Hamin asks if Noah’s grandmother controlled the weather",
+    "keywords": [
+     "weather control",
+     "rooftop",
+     "magic",
+     "rain stops"
+    ],
+    "queries": [
+     "Hamin Noah weather",
+     "PLAVE rooftop rain"
+    ]
+   },
+   "tw": {
+    "summary": "一開直播雨就停了，河玟問是不是諾亞奶奶操控了天氣",
+    "keywords": [
+     "操控天氣",
+     "頂樓",
+     "魔法",
+     "雨停"
+    ],
+    "queries": [
+     "河玟 諾亞 奶奶 操控天氣",
+     "PLAVE 頂樓 下雨"
+    ]
+   }
+  },
+  {
+   "start": 150,
+   "ko": "멜론 빌리언스 클럽 역대 최단 기록 입성을 축하하며 하민이 윌리엄스라고 말실수를 한다",
+   "ja": {
+    "summary": "Melonビリオンズクラブ歴代最速入りを祝いながら、ハミンが「ウィリアムズ」と言い間違える",
+    "keywords": [
+     "ビリオンズクラブ",
+     "最速記録",
+     "言い間違い",
+     "ウィリアムズ"
+    ],
+    "queries": [
+     "PLAVE ビリオンズクラブ 最速",
+     "ハミン ウィリアムズ センキュー"
+    ]
+   },
+   "en": {
+    "summary": "While celebrating their fastest-ever entry into Melon’s Billions Club, Hamin slips up and says “Williams”",
+    "keywords": [
+     "Billions Club",
+     "fastest record",
+     "slip of tongue",
+     "Williams"
+    ],
+    "queries": [
+     "PLAVE Billions Club record",
+     "Hamin Williams"
+    ]
+   },
+   "tw": {
+    "summary": "慶祝創下Melon十億俱樂部歷代最快紀錄時，河玟口誤講成「Williams」",
+    "keywords": [
+     "十億俱樂部",
+     "最快紀錄",
+     "口誤",
+     "Williams"
+    ],
+    "queries": [
+     "PLAVE 十億俱樂部 紀錄",
+     "河玟 Williams 口誤"
+    ]
+   }
+  },
+  {
+   "start": 243,
+   "ko": "멤버들이 빌리언스 클럽 소식을 확인하고 꿈인지 알아보려 뺨을 때린 일화를 들으며 노아에게 전화하면 된다고 놀린다",
+   "ja": {
+    "summary": "ビリオンズクラブの知らせが夢か確かめようと頬を叩いた話に、ノアに電話すればいいとからかう",
+    "keywords": [
+     "ビリオンズクラブ",
+     "夢",
+     "電話",
+     "頬"
+    ],
+    "queries": [
+     "PLAVE ビリオンズクラブ 頬",
+     "ハミン ノア 電話 夢"
+    ]
+   },
+   "en": {
+    "summary": "After hearing about slapping a cheek to check if the Billions Club news is a dream, Hamin jokes to just call Noah",
+    "keywords": [
+     "Billions Club",
+     "dream",
+     "phone call",
+     "cheek"
+    ],
+    "queries": [
+     "PLAVE Billions Club slap",
+     "Hamin call Noah dream"
+    ]
+   },
+   "tw": {
+    "summary": "聽到確認十億俱樂部消息是不是做夢而打臉頰的故事，河玟開玩笑說打給諾亞就知道了",
+    "keywords": [
+     "十億俱樂部",
+     "做夢",
+     "打電話",
+     "臉頰"
+    ],
+    "queries": [
+     "PLAVE 十億俱樂部 打臉",
+     "河玟 打給諾亞 做夢"
+    ]
+   }
+  },
+  {
+   "start": 317,
+   "ko": "노아가 플리들의 버블 답장을 읽고 울 뻔했다고 말하고 예준은 5인 방송에서 진지하게 고마움을 전하고 싶어 기다렸다고 한다",
+   "ja": {
+    "summary": "ノアがPLLIのBubble返信を読んで泣きそうになったと話し、イェジュンは5人配信で真剣に伝えたかったと話す",
+    "keywords": [
+     "Bubble",
+     "涙",
+     "真剣な話",
+     "PLLI"
+    ],
+    "queries": [
+     "ノア Bubble 泣きそう",
+     "イェジュン 真剣な話"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he almost cried reading PLLI’s Bubble replies, while Yejun waited for the 5-member live to thank them seriously",
+    "keywords": [
+     "Bubble",
+     "tears",
+     "serious talk",
+     "PLLI"
+    ],
+    "queries": [
+     "Noah Bubble almost cried",
+     "Yejun 5-member live"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說看了PLLI的Bubble回覆差點哭出來，藝俊則表示想在五人直播中認真表達感謝",
+    "keywords": [
+     "Bubble",
+     "眼淚",
+     "認真對話",
+     "PLLI"
+    ],
+    "queries": [
+     "諾亞 Bubble 差點哭",
+     "藝俊 五人直播 感謝"
+    ]
+   }
+  },
+  {
+   "start": 416,
+   "ko": "데뷔 후 494일 만에 최단시간 1등을 달성한 감격을 나누며 멤버들이 테라에 있는 멜론 이야기와 함께 감사 인사를 전한다",
+   "ja": {
+    "summary": "デビュー後494日で最速1位を達成した感激を分かち合い、テラにあるMelonの話と共に感謝を伝える",
+    "keywords": [
+     "494日",
+     "最速",
+     "1位",
+     "Melon"
+    ],
+    "queries": [
+     "PLAVE Melon 最速1位",
+     "イェジュン テラ Melon"
+    ]
+   },
+   "en": {
+    "summary": "Sharing the joy of hitting fastest #1 in 494 days since debut, the members mention Melon on Terra and thank PLLI",
+    "keywords": [
+     "494 days",
+     "fastest",
+     "first place",
+     "Melon"
+    ],
+    "queries": [
+     "PLAVE Melon 494 days",
+     "Yejun Terra Melon"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享出道494天達成最快第一名的感動，提到Terra的Melon並表達感謝",
+    "keywords": [
+     "494天",
+     "最快",
+     "第一名",
+     "Melon"
+    ],
+    "queries": [
+     "PLAVE Melon 最快第一",
+     "藝俊 Terra Melon"
+    ]
+   }
+  },
+  {
+   "start": 521,
+   "ko": "멤버들이 큰절을 두 번 한 밤비에게 테라에서는 두 번 하면 안 된다며 세 번으로 채우게 한다",
+   "ja": {
+    "summary": "お辞儀を2回したバンビに、テラでは2回してはいけないと言って3回やらせる",
+    "keywords": [
+     "お辞儀",
+     "3回",
+     "テラの法",
+     "アステルム"
+    ],
+    "queries": [
+     "バンビ お辞儀 2回 テラ",
+     "PLAVE お辞儀 3回"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby bows twice, the members tell him two bows aren’t allowed on Terra and make him do a third",
+    "keywords": [
+     "deep bow",
+     "three times",
+     "Terra law",
+     "Asterum"
+    ],
+    "queries": [
+     "Bamby two bows Terra",
+     "PLAVE three bows"
+    ]
+   },
+   "tw": {
+    "summary": "斑比行了兩次大禮，成員們說在Terra不能行兩次禮，要他補成三次",
+    "keywords": [
+     "大禮",
+     "三次",
+     "Terra規定",
+     "Asterum"
+    ],
+    "queries": [
+     "斑比 兩次大禮 Terra",
+     "PLAVE 三次大禮"
+    ]
+   }
+  },
+  {
+   "start": 590,
+   "ko": "노아가 예준의 운동 근황과 벤치프레스 무게를 묻고 밤비의 가슴 근육과 크기를 비교한다",
+   "ja": {
+    "summary": "ノアがイェジュンの運動近況とベンチプレスの重量を聞き、バンビの胸筋と大きさを比べる",
+    "keywords": [
+     "運動",
+     "ベンチプレス",
+     "胸筋",
+     "比較"
+    ],
+    "queries": [
+     "イェジュン ベンチプレス 重量",
+     "ノア バンビ 筋肉 比較"
+    ]
+   },
+   "en": {
+    "summary": "Noah asks about Yejun’s workout progress and bench press weight, then compares his chest muscle size with Bamby’s",
+    "keywords": [
+     "workout",
+     "bench press",
+     "chest muscle",
+     "comparison"
+    ],
+    "queries": [
+     "Yejun bench press",
+     "Noah Bamby muscle"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞問藝俊的運動近況和臥推重量，並拿他和斑比的胸肌大小做比較",
+    "keywords": [
+     "運動",
+     "臥推",
+     "胸肌",
+     "比較"
+    ],
+    "queries": [
+     "藝俊 臥推重量",
+     "諾亞 斑比 胸肌比較"
+    ]
+   }
+  },
+  {
+   "start": 695,
+   "ko": "노아가 밤비와 운동할 때 헬프를 외치고도 다섯 개를 더 하는 밤비의 독한 정신력을 칭찬한다",
+   "ja": {
+    "summary": "ノアがバンビと運動する時、ヘルプと叫びながらもあと5回やるバンビの根性を褒める",
+    "keywords": [
+     "ジム",
+     "精神力",
+     "バンビ運動",
+     "ヘルプ"
+    ],
+    "queries": [
+     "ノア バンビ ジム 精神力",
+     "バンビ 騙されるな 運動"
+    ]
+   },
+   "en": {
+    "summary": "Noah praises Bamby’s tough mindset during workouts, doing five more reps even after shouting for help",
+    "keywords": [
+     "gym",
+     "willpower",
+     "Bamby workout",
+     "spotter"
+    ],
+    "queries": [
+     "Noah Bamby gym willpower",
+     "Bamby five more reps"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞稱讚斑比的運動精神，就算喊求救還是會咬牙再做五下",
+    "keywords": [
+     "健身房",
+     "精神力",
+     "斑比運動",
+     "求救"
+    ],
+    "queries": [
+     "諾亞 斑比 健身精神",
+     "斑比 再做五下"
+    ]
+   }
+  },
+  {
+   "start": 755,
+   "ko": "은호와 밤비가 랫풀다운을 할 때 노아가 무게보다 가벼워 매달려 끌려가는 모습을 폭로한다",
+   "ja": {
+    "summary": "ウノとバンビがラットプルダウンをする時、ノアが重りより軽くてぶら下がって引っ張られる姿を暴露する",
+    "keywords": [
+     "ラットプルダウン",
+     "ジム",
+     "反動",
+     "ぶら下がる"
+    ],
+    "queries": [
+     "ノア ラットプルダウン ぶら下がる",
+     "ハミン マシンがノア運動"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Bamby reveal that Noah is lighter than the lat pulldown weight and ends up dangling from the machine",
+    "keywords": [
+     "lat pulldown",
+     "gym",
+     "momentum",
+     "dangling"
+    ],
+    "queries": [
+     "Noah lat pulldown",
+     "Hamin machine lifts Noah"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和斑比爆料諾亞做滑輪下拉時，因為體重比重量輕，整個人被拉起來掛在上面",
+    "keywords": [
+     "滑輪下拉",
+     "健身房",
+     "借力",
+     "吊著"
+    ],
+    "queries": [
+     "諾亞 滑輪下拉 吊著",
+     "河玟 機器舉諾亞"
+    ]
+   }
+  },
+  {
+   "start": 918,
+   "ko": "은호가 예전 밀리터리 프레스 무게를 말하며 오늘 밤부터 다시 운동하겠다고 플리와 약속한다",
+   "ja": {
+    "summary": "ウノが以前のミリタリープレスの重量を話し、今夜からまた運動するとPLLIと約束する",
+    "keywords": [
+     "運動約束",
+     "ミリタリープレス",
+     "酸素運動",
+     "マッスルメモリー"
+    ],
+    "queries": [
+     "ウノ 今夜 運動 約束",
+     "ハミン 酸素運動"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recalls his old military press weight and promises PLLI he will start working out again tonight",
+    "keywords": [
+     "workout promise",
+     "military press",
+     "oxygen workout",
+     "muscle memory"
+    ],
+    "queries": [
+     "Eunho workout promise",
+     "Hamin oxygen workout"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說起以前肩推的重量，並和PLLI約定今晚開始重新運動",
+    "keywords": [
+     "運動約定",
+     "肩推",
+     "有氧運動",
+     "肌肉記憶"
+    ],
+    "queries": [
+     "銀虎 今晚運動 約定",
+     "河玟 吸氧運動"
+    ]
+   }
+  },
+  {
+   "start": 988,
+   "ko": "밤비의 프리텐더 커버 인급동 3위를 축하하던 중 밤비가 말하지 말라던 은호의 코러스 도움을 폭로한다",
+   "ja": {
+    "summary": "バンビの「Pretender」急上昇3位を祝う中、バンビが言うなと言われていたウノのコーラス協力に触れる",
+    "keywords": [
+     "Pretender",
+     "急上昇3位",
+     "コーラス",
+     "暴露"
+    ],
+    "queries": [
+     "バンビ Pretender ウノ コーラス",
+     "ウノ 言うなよ"
+    ]
+   },
+   "en": {
+    "summary": "While celebrating Bamby’s “Pretender” cover hitting #3 trending, Bamby reveals Eunho helped with the chorus despite being told not to say",
+    "keywords": [
+     "Pretender",
+     "trending 3rd",
+     "chorus",
+     "reveal"
+    ],
+    "queries": [
+     "Bamby Pretender Eunho",
+     "Eunho secret chorus"
+    ]
+   },
+   "tw": {
+    "summary": "慶祝斑比《Pretender》翻唱衝上發燒第三名時，斑比爆料銀虎原本不准他講出來幫忙合音的事",
+    "keywords": [
+     "Pretender",
+     "發燒第三",
+     "合音",
+     "爆料"
+    ],
+    "queries": [
+     "斑比 Pretender 銀虎合音",
+     "銀虎 不要講"
+    ]
+   }
+  },
+  {
+   "start": 1103,
+   "ko": "밤비가 프리텐더 한국어 개사 의미를 설명하자 예준이 표면 장력을 말한 것이냐고 정리한다",
+   "ja": {
+    "summary": "バンビが「Pretender」の韓国語替え歌の意味を説明すると、イェジュンが表面張力のことかとまとめる",
+    "keywords": [
+     "Pretender",
+     "替え歌",
+     "表面張力",
+     "片思い"
+    ],
+    "queries": [
+     "バンビ Pretender 替え歌 意味",
+     "イェジュン 表面張力"
+    ]
+   },
+   "en": {
+    "summary": "As Bamby explains the meaning of his Korean lyrics for “Pretender,” Yejun sums it up as talking about surface tension",
+    "keywords": [
+     "Pretender",
+     "lyric change",
+     "surface tension",
+     "crush"
+    ],
+    "queries": [
+     "Bamby Pretender lyrics",
+     "Yejun surface tension"
+    ]
+   },
+   "tw": {
+    "summary": "斑比解釋《Pretender》韓文改編歌詞的含意，藝俊總結說這就是表面張力",
+    "keywords": [
+     "Pretender",
+     "改編歌詞",
+     "表面張力",
+     "單戀"
+    ],
+    "queries": [
+     "斑比 Pretender 歌詞含意",
+     "藝俊 表面張力"
+    ]
+   }
+  },
+  {
+   "start": 1194,
+   "ko": "멤버들이 취기를 빌려 100만, Wherever You Are 300만, 너의 바다 208만 등 커버곡 조회수를 축하한다",
+   "ja": {
+    "summary": "メンバーが「Slightly Tipsy」100万、「Wherever You Are」300万、「君の海」208万などカバーの再生数を祝う",
+    "keywords": [
+     "カバー曲",
+     "再生回数",
+     "100万",
+     "300万"
+    ],
+    "queries": [
+     "PLAVE カバー曲 再生回数 祝い",
+     "ノア 再生数金持ち"
+    ]
+   },
+   "en": {
+    "summary": "The members celebrate cover milestones, including 1M for “Slightly Tipsy,” 3M for “Wherever You Are,” and 2.08M for “Your Sea”",
+    "keywords": [
+     "cover song",
+     "view count",
+     "1 million",
+     "3 million"
+    ],
+    "queries": [
+     "PLAVE cover milestones",
+     "Noah view count"
+    ]
+   },
+   "tw": {
+    "summary": "成員們慶祝《Slightly Tipsy》100萬、《Wherever You Are》300萬、《你的海》208萬等翻唱觀看數",
+    "keywords": [
+     "翻唱曲",
+     "觀看次數",
+     "100萬",
+     "300萬"
+    ],
+    "queries": [
+     "PLAVE 翻唱觀看數 慶祝",
+     "諾亞 觀看數富翁"
+    ]
+   }
+  },
+  {
+   "start": 1322,
+   "ko": "노아가 은호 집에 가서 직접 만든 토마토 파스타와 스테이크를 먹고 혈당 스파이크가 온 일화를 전한다",
+   "ja": {
+    "summary": "ノアがウノの家に行き、手作りのトマトパスタとステーキを食べて血糖値スパイクが来た話を伝える",
+    "keywords": [
+     "パスタ",
+     "ステーキ",
+     "血糖値スパイク",
+     "手料理"
+    ],
+    "queries": [
+     "ウノ ノア パスタ ステーキ",
+     "ノア 血糖値スパイク"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares how he got a blood sugar spike after eating homemade tomato pasta and steak at Eunho’s house",
+    "keywords": [
+     "pasta",
+     "steak",
+     "blood sugar spike",
+     "homemade meal"
+    ],
+    "queries": [
+     "Eunho Noah pasta steak",
+     "Noah sugar spike"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享去銀虎家吃了他親手做的番茄義大利麵和牛排後，突然血糖飆升想睡的趣事",
+    "keywords": [
+     "義大利麵",
+     "牛排",
+     "血糖飆升",
+     "家常菜"
+    ],
+    "queries": [
+     "銀虎 諾亞 義大利麵 牛排",
+     "諾亞 血糖飆升"
+    ]
+   }
+  },
+  {
+   "start": 1474,
+   "ko": "하민과 예준이 노아에게 집에서 자고 가라고 했다가 하루 종일 잠만 자고 간 일화를 폭로한다",
+   "ja": {
+    "summary": "ハミンとイェジュンがノアに泊まっていけと言ったら、1日中寝て帰った話を暴露する",
+    "keywords": [
+     "睡眠",
+     "マンドゥグク",
+     "眠れる森の美女",
+     "暴露"
+    ],
+    "queries": [
+     "ノア ハミン 家 寝るだけ",
+     "イェジュン ノア マンドゥグク"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and Yejun expose how Noah came over to stay and ended up sleeping until 7 PM before eating dumpling soup and leaving",
+    "keywords": [
+     "sleep",
+     "dumpling soup",
+     "Sleeping Beauty",
+     "expose"
+    ],
+    "queries": [
+     "Noah sleeps Yejun house",
+     "Yejun Noah dumpling soup"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和藝俊爆料叫諾亞來家裡睡，結果他一路睡到晚上七點吃個水餃湯就回家了",
+    "keywords": [
+     "睡覺",
+     "水餃湯",
+     "睡美人",
+     "爆料"
+    ],
+    "queries": [
+     "諾亞 藝俊家 睡覺",
+     "藝俊 諾亞 水餃湯"
+    ]
+   }
+  },
+  {
+   "start": 1550,
+   "ko": "밤비가 하민을 침대에서 재우고 노아를 찬 바닥에 재워 다음 날 병원 가자고 했다는 일화를 이야기한다",
+   "ja": {
+    "summary": "バンビがハミンをベッドで寝かせ、ノアを冷たい床で寝かせて翌日病院へ行こうと言った話を語る",
+    "keywords": [
+     "ベッド",
+     "床",
+     "病院"
+    ],
+    "queries": [
+     "ノア バンビ 家 床で寝る",
+     "バンビ ノア 病院"
+    ]
+   },
+   "en": {
+    "summary": "Noah tells a story about Bamby putting Hamin in the bed and him on the cold floor, making him worry about going to the hospital",
+    "keywords": [
+     "bed",
+     "floor",
+     "hospital"
+    ],
+    "queries": [
+     "Noah Bamby floor sleep",
+     "Bamby Noah hospital"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說斑比讓河玟睡床上、自己睡冰冷的地板，隔天差點嘴歪要去醫院",
+    "keywords": [
+     "床",
+     "地板",
+     "醫院"
+    ],
+    "queries": [
+     "諾亞 斑比家 睡地板",
+     "斑比 諾亞 醫院"
+    ]
+   }
+  },
+  {
+   "start": 1640,
+   "ko": "하민이 대기실에서 자고 있으면 형들이 불을 끄고 조용히 밥을 먹고 좁게 자는 배려에 감동했다고 한다",
+   "ja": {
+    "summary": "ハミンが楽屋で寝ていると、ヒョン達が電気を消して静かにご飯を食べ、狭く寝てくれる配慮に感動したと話す",
+    "keywords": [
+     "楽屋",
+     "配慮",
+     "マンネ",
+     "感動"
+    ],
+    "queries": [
+     "ハミン ヒョン達 配慮 感動",
+     "ハミン 電気消してご飯"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he is touched by how the older members turn off the lights to eat quietly and sleep cramped when he naps in the waiting room",
+    "keywords": [
+     "waiting room",
+     "consideration",
+     "maknae",
+     "touched"
+    ],
+    "queries": [
+     "Hamin hyungs caring",
+     "Hamin waiting room nap"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說在待機室睡著時，哥哥們會關燈安靜吃飯、擠著睡不吵醒他，讓他很感動",
+    "keywords": [
+     "待機室",
+     "貼心",
+     "忙內",
+     "感動"
+    ],
+    "queries": [
+     "河玟 哥哥們 貼心",
+     "河玟 關燈吃飯"
+    ]
+   }
+  },
+  {
+   "start": 1764,
+   "ko": "밤비가 하민의 상반기 MC 임기가 끝났다며 아스테룸의 작은 변호사로서 하반기 MC 선출을 제안한다",
+   "ja": {
+    "summary": "バンビがハミンの上半期MCの任期が終わったと言い、アステルムの小さな弁護士として下半期MC選出を提案する",
+    "keywords": [
+     "下半期MC",
+     "任期",
+     "小さな弁護士",
+     "選出"
+    ],
+    "queries": [
+     "バンビ アステルムの小さな弁護士",
+     "PLAVE 下半期MC 選出"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says Hamin’s first-half MC term is over and, as Asterum’s little lawyer, proposes electing a new MC for the second half",
+    "keywords": [
+     "second-half MC",
+     "term",
+     "little lawyer",
+     "election"
+    ],
+    "queries": [
+     "Bamby little lawyer",
+     "PLAVE MC election"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說河玟上半年MC任期已滿，身為Asterum的小律師提議選出下半年MC",
+    "keywords": [
+     "下半年MC",
+     "任期",
+     "小律師",
+     "選出"
+    ],
+    "queries": [
+     "斑比 小律師",
+     "PLAVE 下半年MC 選舉"
+    ]
+   }
+  },
+  {
+   "start": 1915,
+   "ko": "하반기 MC 후보 추천에서 예준과 밤비, 노아가 은호를 추천하고 은호는 밤비를 추천하며 티격태격한다",
+   "ja": {
+    "summary": "下半期MC候補の推薦でイェジュン、バンビ、ノアがウノを推し、ウノはバンビを推して言い合う",
+    "keywords": [
+     "MC推薦",
+     "欲望",
+     "テンション",
+     "プレッシャー"
+    ],
+    "queries": [
+     "PLAVE MC推薦 ウノ",
+     "ウノ バンビ 推薦理由"
+    ]
+   },
+   "en": {
+    "summary": "During MC nominations, Yejun, Bamby, and Noah recommend Eunho, while Eunho bickers back by recommending Bamby",
+    "keywords": [
+     "MC nomination",
+     "ambition",
+     "energy",
+     "pressure"
+    ],
+    "queries": [
+     "PLAVE nominate Eunho",
+     "Eunho nominates Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "在推薦下半年MC人選時，藝俊、斑比和諾亞推薦銀虎，銀虎則反推斑比並互相鬥嘴",
+    "keywords": [
+     "MC推薦",
+     "慾望",
+     "氣氛",
+     "壓力"
+    ],
+    "queries": [
+     "PLAVE MC推薦 銀虎",
+     "銀虎 推薦 斑比"
+    ]
+   }
+  },
+  {
+   "start": 2132,
+   "ko": "쪽지 투표 결과 은호 두 표, 노아 두 표, 밤비 한 표가 나와 노아와 은호가 결선 재투표를 하게 된다",
+   "ja": {
+    "summary": "メモ投票の結果、ウノ2票、ノア2票、バンビ1票となり、ノアとウノが決選再投票をすることになる",
+    "keywords": [
+     "メモ投票",
+     "同点",
+     "決選投票",
+     "シルバーホ"
+    ],
+    "queries": [
+     "PLAVE 下半期MC 投票 同点",
+     "シルバーホ 投票"
+    ]
+   },
+   "en": {
+    "summary": "The paper ballot ends in a tie with two votes for Eunho, two for Noah, and one for Bamby, leading to a runoff between Noah and Eunho",
+    "keywords": [
+     "paper vote",
+     "tie",
+     "runoff vote",
+     "Silverho"
+    ],
+    "queries": [
+     "PLAVE MC vote tie",
+     "Noah Eunho runoff"
+    ]
+   },
+   "tw": {
+    "summary": "紙條投票結果銀虎2票、諾亞2票、斑比1票平手，由諾亞和銀虎進入決選重投",
+    "keywords": [
+     "紙條投票",
+     "平手",
+     "決選投票"
+    ],
+    "queries": [
+     "PLAVE 下半年MC 平手",
+     "諾亞 銀虎 重投"
+    ]
+   }
+  },
+  {
+   "start": 2434,
+   "ko": "결선 투표에서 노아가 2024년 하반기 MC로 당선되고 사랑의 매라며 6개월 뒤 폐지하자고 한다",
+   "ja": {
+    "summary": "決選投票でノアが2024年下半期MCに当選し、愛の鞭だと言って6ヶ月後に廃止しようと話す",
+    "keywords": [
+     "MC当選",
+     "再投票",
+     "投票操作",
+     "愛の鞭"
+    ],
+    "queries": [
+     "ノア 下半期MC 当選",
+     "ノア 6ヶ月後 廃止"
+    ]
+   },
+   "en": {
+    "summary": "Noah wins the runoff to become the 2024 second-half MC, joking that he’s taking the hit first and wants it abolished in six months",
+    "keywords": [
+     "MC win",
+     "revote",
+     "rigged vote",
+     "first hit"
+    ],
+    "queries": [
+     "Noah MC elected",
+     "Noah abolish MC"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在決選投票中當選2024下半年MC，開玩笑說自己是先挨打的，6個月後就把這制度廢了吧",
+    "keywords": [
+     "MC當選",
+     "重投",
+     "投票操作",
+     "先挨打"
+    ],
+    "queries": [
+     "諾亞 下半年MC 當選",
+     "諾亞 六個月廢除"
+    ]
+   }
+  },
+  {
+   "start": 2693,
+   "ko": "록 페스티벌 의상으로 갈아입은 멤버들이 록예준, 록밤비, 록보호, 록카민 등 록 이름을 짓는다",
+   "ja": {
+    "summary": "ロックフェスの衣装に着替えたメンバーが、ロックイェジュン、ロックバンビ、ロックボホ、ロックカミンなどロックネームを付ける",
+    "keywords": [
+     "ロックフェス",
+     "衣装",
+     "ロックボホ",
+     "ロックカミン"
+    ],
+    "queries": [
+     "PLAVE ロックフェス 衣装",
+     "ノア ロックカミン"
+    ]
+   },
+   "en": {
+    "summary": "After changing into rock festival outfits, the members make up rock names like Rock Yejun, Rock Bamby, Rock Boho, and Rock Kamin",
+    "keywords": [
+     "rock festival",
+     "outfit",
+     "Rock Boho",
+     "Rock Kamin"
+    ],
+    "queries": [
+     "PLAVE rock outfits",
+     "Noah Rock Kamin"
+    ]
+   },
+   "tw": {
+    "summary": "換上搖滾音樂節服裝的成員們，紛紛取了搖滾藝俊、搖滾斑比、搖滾虎、搖滾河玟等搖滾名字",
+    "keywords": [
+     "搖滾音樂節",
+     "服裝",
+     "搖滾虎",
+     "搖滾河玟"
+    ],
+    "queries": [
+     "PLAVE 搖滾音樂節 服裝",
+     "諾亞 搖滾河玟"
+    ]
+   }
+  },
+  {
+   "start": 2785,
+   "ko": "하민이 노아에게 영감을 받은 깃발 멘트 센터로 쏠린 머리카락을 공개한다",
+   "ja": {
+    "summary": "ハミンがノアからインスピレーションを得た旗のキャッチコピー「センターに寄った髪の毛」を公開する",
+    "keywords": [
+     "旗",
+     "センターに寄った髪の毛",
+     "スローガン",
+     "前髪"
+    ],
+    "queries": [
+     "ハミン センターに寄った髪の毛",
+     "ノア ハミン 旗"
+    ]
+   },
+   "en": {
+    "summary": "Hamin unveils his flag slogan “Hair Pulled to the Center,” inspired by Noah’s teasing",
+    "keywords": [
+     "flag",
+     "center hair",
+     "slogan",
+     "bangs"
+    ],
+    "queries": [
+     "Hamin hair to center",
+     "Noah Hamin flag"
+    ]
+   },
+   "tw": {
+    "summary": "河玟公開受諾亞啟發的旗幟標語「向中間集中的頭髮」",
+    "keywords": [
+     "旗幟",
+     "向中間集中的頭髮",
+     "口號",
+     "瀏海"
+    ],
+    "queries": [
+     "河玟 向中間集中的頭髮",
+     "諾亞 河玟 旗幟"
+    ]
+   }
+  },
+  {
+   "start": 2830,
+   "ko": "은호가 깃발 멘트 짜장면 한 젓가락과 반대편에 도배된 바지락을 보여준다",
+   "ja": {
+    "summary": "ウノが旗のキャッチコピー「ジャージャー麺ひと口」と、反対側にびっしり書かれた「アサリ」を見せる",
+    "keywords": [
+     "ジャージャー麺ひと口",
+     "アサリ",
+     "旗",
+     "スローガン"
+    ],
+    "queries": [
+     "ウノ ジャージャー麺ひと口",
+     "ウノ アサリ 旗"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals his flag slogan “One Bite of Jajangmyeon” and shows “clams” written all over the back",
+    "keywords": [
+     "one bite jajangmyeon",
+     "clams",
+     "flag",
+     "slogan"
+    ],
+    "queries": [
+     "Eunho jajangmyeon flag",
+     "Eunho clams flag"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎展示旗幟標語「一口炸醬麵」，並翻到背面秀出寫滿的「蛤蜊」",
+    "keywords": [
+     "一口炸醬麵",
+     "蛤蜊",
+     "旗幟",
+     "口號"
+    ],
+    "queries": [
+     "銀虎 一口炸醬麵",
+     "銀虎 蛤蜊 旗幟"
+    ]
+   }
+  },
+  {
+   "start": 2910,
+   "ko": "밤비가 깃발 멘트 오락가락을 공개하고 은호는 백스쿼트로 들어갔을 것이라며 운동인 자세를 보인다",
+   "ja": {
+    "summary": "バンビが旗のキャッチコピー「行ったり来たり」を公開し、ウノはバックスクワットで入るべきだと運動姿勢を見せる",
+    "keywords": [
+     "行ったり来たり",
+     "旗",
+     "バックスクワット",
+     "スローガン"
+    ],
+    "queries": [
+     "バンビ 行ったり来たり 旗",
+     "ウノ バックスクワット"
+    ]
+   },
+   "en": {
+    "summary": "Bamby unveils his flag slogan “Back and Forth,” and Eunho jokes he would have entered doing back squats",
+    "keywords": [
+     "back and forth",
+     "flag",
+     "back squat",
+     "slogan"
+    ],
+    "queries": [
+     "Bamby flag slogan",
+     "Eunho back squat"
+    ]
+   },
+   "tw": {
+    "summary": "斑比公開旗幟標語「反反覆覆」，銀虎則表示換作自己會用背槓深蹲進場",
+    "keywords": [
+     "反反覆覆",
+     "旗幟",
+     "背槓深蹲",
+     "口號"
+    ],
+    "queries": [
+     "斑比 反反覆覆 旗幟",
+     "銀虎 背槓深蹲"
+    ]
+   }
+  },
+  {
+   "start": 2960,
+   "ko": "예준이 라갱롤 깃발을 꽂고 도깨비 패러디와 함께 사투리 연기를 선보여 멤버들이 감탄한다",
+   "ja": {
+    "summary": "イェジュンが「ラゲンロール」の旗を立て、トッケビのパロディと方言の演技を披露してメンバーが感嘆する",
+    "keywords": [
+     "ラゲンロール",
+     "トッケビパロディ",
+     "方言",
+     "ケンケンケン"
+    ],
+    "queries": [
+     "イェジュン ラゲンロール 旗",
+     "イェジュン トッケビ 方言"
+    ]
+   },
+   "en": {
+    "summary": "Yejun plants his “Ragenroll” flag and pulls off a Goblin parody in dialect, impressing the members",
+    "keywords": [
+     "Ragenroll",
+     "Goblin parody",
+     "dialect",
+     "acting"
+    ],
+    "queries": [
+     "Yejun Ragenroll flag",
+     "Yejun Goblin parody"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊插上「搖滾捲」旗幟，演繹《鬼怪》模仿秀和方言演技讓成員們驚嘆",
+    "keywords": [
+     "搖滾捲",
+     "鬼怪模仿",
+     "方言",
+     "演技"
+    ],
+    "queries": [
+     "藝俊 搖滾捲 旗幟",
+     "藝俊 鬼怪 方言"
+    ]
+   }
+  },
+  {
+   "start": 3056,
+   "ko": "노아가 자신의 깃발 멘트 락가슴살을 공개하고 살아있네라는 반응을 끌어낸다",
+   "ja": {
+    "summary": "ノアが自分の旗のキャッチコピー「ロックささみ」を公開し、「生きてるね」という反応を引き出す",
+    "keywords": [
+     "ロックささみ",
+     "旗",
+     "生きてるね",
+     "スローガン"
+    ],
+    "queries": [
+     "ノア ロックささみ 旗",
+     "ハミン ロックささみ 生きてるね"
+    ]
+   },
+   "en": {
+    "summary": "Noah unveils his flag slogan “Rock Chicken Breast,” drawing laughs and cheers of “it’s alive”",
+    "keywords": [
+     "rock chicken breast",
+     "flag",
+     "it’s alive",
+     "slogan"
+    ],
+    "queries": [
+     "Noah rock chicken breast",
+     "Hamin flag reaction"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞公開自己的旗幟標語「搖滾雞胸肉」，引發大家喊「還活著呢」的反應",
+    "keywords": [
+     "搖滾雞胸肉",
+     "旗幟",
+     "還活著呢",
+     "口號"
+    ],
+    "queries": [
+     "諾亞 搖滾雞胸肉 旗幟",
+     "河玟 搖滾雞胸肉"
+    ]
+   }
+  },
+  {
+   "start": 3256,
+   "ko": "노아가 43살 채대표라며 밤비를 소개하고 밤비가 오리날다 무대를 준비한다",
+   "ja": {
+    "summary": "ノアが「43歳のチェ代表」と言ってバンビを紹介し、バンビが「アヒルが飛ぶ」のステージを準備する",
+    "keywords": [
+     "チェ代表",
+     "アヒルが飛ぶ",
+     "イベントMC",
+     "紹介"
+    ],
+    "queries": [
+     "ノア バンビ 43歳チェ代表",
+     "バンビ アヒルが飛ぶ 紹介"
+    ]
+   },
+   "en": {
+    "summary": "Noah introduces Bamby as “43-year-old CEO Chae,” and Bamby gets ready to perform “Duck Flies”",
+    "keywords": [
+     "CEO Chae",
+     "Duck Flies",
+     "event MC",
+     "intro"
+    ],
+    "queries": [
+     "Noah 43 CEO Chae",
+     "Bamby Duck Flies intro"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞以「43歲蔡代表」介紹斑比出場，斑比準備表演《鴨子飛》",
+    "keywords": [
+     "蔡代表",
+     "鴨子飛",
+     "活動MC",
+     "介紹"
+    ],
+    "queries": [
+     "諾亞 斑比 43歲蔡代表",
+     "斑比 鴨子飛 介紹"
+    ]
+   }
+  },
+  {
+   "start": 3354,
+   "ko": "밤비가 체리필터의 오리날다를 신나게 열창하며 여름 록 페스티벌의 첫 무대를 연다",
+   "ja": {
+    "summary": "バンビがCherry Filterの「アヒルが飛ぶ」をノリノリで熱唱し、サマーロックフェスの1曲目を飾る",
+    "keywords": [
+     "アヒルが飛ぶ",
+     "Cherry Filter",
+     "ライブ",
+     "トップバッター"
+    ],
+    "queries": [
+     "バンビ アヒルが飛ぶ",
+     "PLAVE ロックフェス バンビ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby energetically sings Cherry Filter’s “Duck Flies” to kick off the Summer Rock Festival",
+    "keywords": [
+     "Duck Flies",
+     "Cherry Filter",
+     "live",
+     "opening stage"
+    ],
+    "queries": [
+     "Bamby Duck Flies",
+     "PLAVE rock fest Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "斑比熱血演唱Cherry Filter的《鴨子飛》，為夏日搖滾音樂節揭開序幕",
+    "keywords": [
+     "鴨子飛",
+     "Cherry Filter",
+     "現場演唱",
+     "第一舞台"
+    ],
+    "queries": [
+     "斑比 鴨子飛",
+     "PLAVE 搖滾音樂節 斑比"
+    ]
+   }
+  },
+  {
+   "start": 3565,
+   "ko": "댓글에서 수련회 교관 같다는 반응이 나오자 은호가 악마의 교관 멘트를 치고 노아가 다음 곡을 소개한다",
+   "ja": {
+    "summary": "コメントで合宿の教官みたいだと言われ、ウノが悪魔の教官のセリフを言いノアが次の曲を紹介する",
+    "keywords": [
+     "合宿教官",
+     "コメント",
+     "悪魔の教官",
+     "ジャージャー麺"
+    ],
+    "queries": [
+     "ノア 合宿教官",
+     "ウノ 悪魔の教官"
+    ]
+   },
+   "en": {
+    "summary": "When comments compare Noah to a retreat instructor, Eunho drops a “devil instructor” line before Noah introduces the next song",
+    "keywords": [
+     "retreat instructor",
+     "comment",
+     "devil instructor",
+     "jajangmyeon"
+    ],
+    "queries": [
+     "Noah retreat instructor",
+     "Eunho devil instructor"
+    ]
+   },
+   "tw": {
+    "summary": "留言說像營隊教官，銀虎立刻接「惡魔教官」台詞，諾亞接著介紹下一首歌",
+    "keywords": [
+     "營隊教官",
+     "留言",
+     "惡魔教官",
+     "炸醬麵"
+    ],
+    "queries": [
+     "諾亞 營隊教官",
+     "銀虎 惡魔教官"
+    ]
+   }
+  },
+  {
+   "start": 3641,
+   "ko": "노아가 센터로 쏠린 짜장면이라며 하민을 소개하고 하민이 FT아일랜드의 바래를 열창한다",
+   "ja": {
+    "summary": "ノアが「センターに寄ったジャージャー麺」とハミンを紹介し、ハミンがFTISLANDの「I hope」を熱唱する",
+    "keywords": [
+     "I hope",
+     "FTISLAND",
+     "ライブ",
+     "センターに寄ったジャージャー麺"
+    ],
+    "queries": [
+     "ハミン I hope ライブ",
+     "ハミン ギターソロ"
+    ]
+   },
+   "en": {
+    "summary": "Noah introduces Hamin as “Jajangmyeon Pulled to the Center,” and Hamin passionately sings FTISLAND’s “I Hope”",
+    "keywords": [
+     "I Hope",
+     "FTISLAND",
+     "live",
+     "center jajangmyeon"
+    ],
+    "queries": [
+     "Hamin I Hope live",
+     "Hamin guitar solo"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞介紹河玟為「向中間集中的炸醬麵」，河玟熱血演唱FTISLAND的《I Hope》",
+    "keywords": [
+     "I Hope",
+     "FTISLAND",
+     "現場演唱",
+     "向中間集中的炸醬麵"
+    ],
+    "queries": [
+     "河玟 I Hope 現場",
+     "河玟 吉他獨奏"
+    ]
+   }
+  },
+  {
+   "start": 3930,
+   "ko": "하민이 노아가 다른 곡을 하라고 해서 힘들었다고 말하자 노아가 실력이 많이 늘었다고 칭찬하고 말실수로 웃음을 준다",
+   "ja": {
+    "summary": "ハミンがノアに別の曲にしろと言われて大変だったと話すと、ノアがすごく上手くなったと褒めて言い間違いで笑わせる",
+    "keywords": [
+     "称賛",
+     "歌唱力",
+     "言い間違い",
+     "前に寄った"
+    ],
+    "queries": [
+     "ハミン ノア 称賛",
+     "ノア 前に寄った髪の毛"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says it was tough when Noah suggested another song; Noah praises how much he improved and slips up for laughs",
+    "keywords": [
+     "praise",
+     "singing skill",
+     "slip of tongue",
+     "hair forward"
+    ],
+    "queries": [
+     "Hamin Noah praise",
+     "Noah slip of tongue"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說諾亞曾建議他換歌讓他很辛苦，諾亞稱讚他進步很多，還口誤逗笑大家",
+    "keywords": [
+     "稱讚",
+     "歌唱實力",
+     "口誤",
+     "往前集中"
+    ],
+    "queries": [
+     "河玟 諾亞 稱讚",
+     "諾亞 口誤"
+    ]
+   }
+  },
+  {
+   "start": 4060,
+   "ko": "하민이 그것만이 내 세상을 부르려는 노아에게 아빠가 통닭 사왔다 드립을 쳐서 감정선을 깨뜨린다",
+   "ja": {
+    "summary": "ハミンが「That’s My Only World」を歌おうとするノアに「パパがフライドチキン買ってきた」のネタを言って感情を崩す",
+    "keywords": [
+     "パパがフライドチキン買ってきた",
+     "それだけが僕の世界",
+     "感情移入",
+     "笑い"
+    ],
+    "queries": [
+     "ハミン パパがチキン買ってきた",
+     "ノア ポーカーフェイス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin ruins Noah’s emotional focus right before “That’s My Only World” by dropping the “Dad brought fried chicken” meme",
+    "keywords": [
+     "dad brought chicken",
+     "That’s My Only World",
+     "emotion",
+     "laugh"
+    ],
+    "queries": [
+     "Hamin chicken meme",
+     "Noah poker face"
+    ]
+   },
+   "tw": {
+    "summary": "河玟對準備唱《那才是我的世界》的諾亞拋出「爸爸買炸雞回來了」梗，打斷他的情緒",
+    "keywords": [
+     "爸爸買炸雞回來了",
+     "那才是我的世界",
+     "情緒",
+     "爆笑"
+    ],
+    "queries": [
+     "河玟 爸爸買炸雞",
+     "諾亞 撲克臉"
+    ]
+   }
+  },
+  {
+   "start": 4123,
+   "ko": "노아가 전인권의 그것만이 내 세상을 열창해 멤버들의 감탄을 자아낸다",
+   "ja": {
+    "summary": "ノアがチョン・イングォンの「That’s My Only World」を熱唱し、メンバーの感嘆を誘う",
+    "keywords": [
+     "それだけが僕の世界",
+     "チョン・イングォン",
+     "ライブ",
+     "鳥肌"
+    ],
+    "queries": [
+     "ノア それだけが僕の世界",
+     "ノアだけが僕の世界"
+    ]
+   },
+   "en": {
+    "summary": "Noah powerfully sings Jeon In-kwon’s “That’s My Only World,” leaving the members in awe",
+    "keywords": [
+     "That’s My Only World",
+     "Jeon In-kwon",
+     "live",
+     "goosebumps"
+    ],
+    "queries": [
+     "Noah That’s My Only World",
+     "Noah live"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞深情高唱全仁權的《那才是我的世界》，讓成員們驚嘆連連",
+    "keywords": [
+     "那才是我的世界",
+     "全仁權",
+     "現場演唱",
+     "起雞皮疙瘩"
+    ],
+    "queries": [
+     "諾亞 那才是我的世界",
+     "諾亞 現場演唱"
+    ]
+   }
+  },
+  {
+   "start": 4490,
+   "ko": "은호가 화성을 가기 위한 실버호 소개를 받고 FT아일랜드의 사랑하는 법을 몰라서를 열창한다",
+   "ja": {
+    "summary": "ウノが火星へ行くためのシルバーホの紹介を受け、FTISLANDの「I Don’t Know How to Love」を熱唱する",
+    "keywords": [
+     "愛し方を知らなくて",
+     "FTISLAND",
+     "シルバーホ",
+     "ライブ"
+    ],
+    "queries": [
+     "ウノ 愛し方を知らなくて",
+     "シルバーホ ライブ"
+    ]
+   },
+   "en": {
+    "summary": "Introduced as Silverho heading to Mars, Eunho belts out FTISLAND’s “I Don’t Know How to Love”",
+    "keywords": [
+     "I Don’t Know How to Love",
+     "FTISLAND",
+     "Silverho",
+     "live"
+    ],
+    "queries": [
+     "Eunho FTISLAND live",
+     "Silverho singing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被介紹為準備飛往火星的銀虎號，隨後熱唱FTISLAND的《不懂得愛的方法》",
+    "keywords": [
+     "不懂得愛的方法",
+     "FTISLAND",
+     "銀虎號",
+     "現場演唱"
+    ],
+    "queries": [
+     "銀虎 不懂得愛的方法",
+     "銀虎號 現場"
+    ]
+   }
+  },
+  {
+   "start": 4951,
+   "ko": "예준이 하늘을 달리다를 선곡해 멤버들과 함께 신나게 부르며 록 페스티벌 분위기를 띄운다",
+   "ja": {
+    "summary": "イェジュンが「空を走る」を選曲し、メンバーと一緒に楽しく歌ってロックフェスの雰囲気を盛り上げる",
+    "keywords": [
+     "空を走る",
+     "イ・ジョク",
+     "レッドアイズ",
+     "ライブ"
+    ],
+    "queries": [
+     "イェジュン 空を走る",
+     "PLAVE イェジュン 空を走る"
+    ]
+   },
+   "en": {
+    "summary": "Yejun picks “Running in the Sky” and sings it excitedly with the members to hype up the rock festival",
+    "keywords": [
+     "Run Across the Sky",
+     "Lee Juck",
+     "red eyes",
+     "live"
+    ],
+    "queries": [
+     "Yejun Run Across the Sky",
+     "PLAVE rock fest Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊選唱《奔向天空》，和成員們一起嗨唱炒熱搖滾音樂節氣氛",
+    "keywords": [
+     "奔向天空",
+     "李笛",
+     "紅眼",
+     "現場演唱"
+    ],
+    "queries": [
+     "藝俊 奔向天空",
+     "PLAVE 藝俊 奔向天空"
+    ]
+   }
+  },
+  {
+   "start": 5308,
+   "ko": "하민이 추가 시간으로 임재현의 비의 랩소디를 열창하고 노아가 짜장면이 쏟아진다라며 쏠짜 별명을 붙인다",
+   "ja": {
+    "summary": "ハミンが延長戦でイム・ジェヒョンの「Rhapsody of Sadness」を熱唱し、ノアがジャージャー麺が溢れると言って「ソルチャ」のあだ名を付ける",
+    "keywords": [
+     "雨のラプソディ",
+     "イム・ジェヒョン",
+     "ソルチャ",
+     "延長戦"
+    ],
+    "queries": [
+     "ハミン 雨のラプソディ",
+     "ノア ソルチャ あだ名"
+    ]
+   },
+   "en": {
+    "summary": "For the encore, Hamin sings Lim Jae-hyun’s “Rhapsody of Sadness,” and Noah gives him the nickname “Ssoljja”",
+    "keywords": [
+     "Rhapsody of Sadness",
+     "Lim Jae-hyun",
+     "Ssoljja",
+     "extra time"
+    ],
+    "queries": [
+     "Hamin Rhapsody of Sadness",
+     "Noah Ssoljja"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在加時賽熱唱林在鉉的《雨的狂想曲》，諾亞笑說炸醬麵湧出來了並幫他取綽號「Ssoljja」",
+    "keywords": [
+     "雨的狂想曲",
+     "林在鉉",
+     "Ssoljja",
+     "加時賽"
+    ],
+    "queries": [
+     "河玟 雨的狂想曲",
+     "諾亞 Ssoljja 綽號"
+    ]
+   }
+  },
+  {
+   "start": 5680,
+   "ko": "예준과 노아 맏형즈가 고구마 마탕즈라는 이름으로 신성우의 서시를 듀엣으로 부른다",
+   "ja": {
+    "summary": "イェジュンとノアのマッテョンズが「サツマイモ・マッタンズ」としてシン・ソンウの「序詩」をデュエットする",
+    "keywords": [
+     "マッテョンズ",
+     "序詩",
+     "シン・ソンウ",
+     "デュエット"
+    ],
+    "queries": [
+     "イェジュン ノア 序詩",
+     "マッテョンズ サツマイモ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah (hyung line) duet Shin Sung-woo’s “Preface” under the team name “Sweet Potato Mattangz”",
+    "keywords": [
+     "hyung line",
+     "Seosi",
+     "Shin Sung-woo",
+     "duet"
+    ],
+    "queries": [
+     "Yejun Noah Seosi",
+     "hyung line duet"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和諾亞的大哥line以「拔絲地瓜組」之名，合唱申成宇的《序詩》",
+    "keywords": [
+     "大哥line",
+     "序詩",
+     "申成宇",
+     "合唱"
+    ],
+    "queries": [
+     "藝俊 諾亞 序詩",
+     "大哥line 合唱"
+    ]
+   }
+  },
+  {
+   "start": 5960,
+   "ko": "밤비와 하민 야타즈가 부활의 네버엔딩 스토리를 듀엣으로 열창한다",
+   "ja": {
+    "summary": "バンビとハミンのヤタズが復活（Boohwal）の「Never Ending Story」をデュエットで熱唱する",
+    "keywords": [
+     "ヤタズ",
+     "Never Ending Story",
+     "復活",
+     "デュエット"
+    ],
+    "queries": [
+     "バンビ ハミン Never Ending Story",
+     "ヤタズ デュエット"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin (Yataz) duet Boohwal’s “Never Ending Story” together",
+    "keywords": [
+     "Yataz",
+     "Never Ending Story",
+     "Boohwal",
+     "duet"
+    ],
+    "queries": [
+     "Bamby Hamin Never Ending Story",
+     "Yataz duet"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和河玟的Yataz合唱復活樂團的《Never Ending Story》",
+    "keywords": [
+     "Yataz",
+     "Never Ending Story",
+     "復活",
+     "合唱"
+    ],
+    "queries": [
+     "斑比 河玟 Never Ending Story",
+     "Yataz 合唱"
+    ]
+   }
+  },
+  {
+   "start": 6240,
+   "ko": "은호와 하민 투짜장이 임재범의 너를 위해를 함께 부르며 짜장면과 울면 조합이라는 농담을 듣는다",
+   "ja": {
+    "summary": "ウノとハミンの「ツージャージャー」がイム・ジェボムの「君のために」を歌い、ジャージャー麺とウルミョンの組み合わせだとからかわれる",
+    "keywords": [
+     "ツージャージャー",
+     "君のために",
+     "イム・ジェボム",
+     "デュエット"
+    ],
+    "queries": [
+     "ウノ ハミン 君のために",
+     "ノア ツージャージャー ウルミョン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin (“Two Jajang”) sing Im Jae-beom’s “For You,” drawing jokes about being a jajangmyeon and ulmyeon combo",
+    "keywords": [
+     "Two Jajang",
+     "For You",
+     "Im Jae-beom",
+     "duet"
+    ],
+    "queries": [
+     "Eunho Hamin For You",
+     "Noah Two Jajang"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟的「雙炸醬」合唱任宰範的《為了你》，被開玩笑說是炸醬麵配Ulmyeon組合",
+    "keywords": [
+     "雙炸醬",
+     "為了你",
+     "任宰範",
+     "合唱"
+    ],
+    "queries": [
+     "銀虎 河玟 為了你",
+     "諾亞 雙炸醬"
+    ]
+   }
+  },
+  {
+   "start": 6510,
+   "ko": "플레이브 다섯 명 전원이 윤도현 밴드의 사랑했나 봐를 프리스타일로 다 같이 부른다",
+   "ja": {
+    "summary": "PLAVEの5人全員でYB（ユン・ドヒョンバンド）の「愛していたみたい」をフリースタイルで一緒に歌う",
+    "keywords": [
+     "愛したみたい",
+     "YB",
+     "全員ステージ",
+     "フリースタイル"
+    ],
+    "queries": [
+     "PLAVE 愛したみたい",
+     "PLAVE 5人 ロック"
+    ]
+   },
+   "en": {
+    "summary": "All five PLAVE members freestyle together to YB’s “It Must Have Been Love”",
+    "keywords": [
+     "It Must Have Been Love",
+     "YB",
+     "group stage",
+     "freestyle"
+    ],
+    "queries": [
+     "PLAVE YB live",
+     "PLAVE 5 members rock"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員全員以自由發揮的方式，合唱YB樂團的《或許曾經愛過》",
+    "keywords": [
+     "好像愛過你",
+     "YB",
+     "團體舞台",
+     "自由發揮"
+    ],
+    "queries": [
+     "PLAVE 好像愛過你",
+     "PLAVE 五人 搖滾"
+    ]
+   }
+  },
+  {
+   "start": 6775,
+   "ko": "노아의 MC 권한으로 더 너츠의 사랑의 바보를 마지막 단체곡으로 부르며 페스티벌을 마무리한다",
+   "ja": {
+    "summary": "ノアのMC権限でThe Nutsの「愛のバカ」を最後の全体曲として歌い、フェスを締めくくる",
+    "keywords": [
+     "愛のバカ",
+     "The Nuts",
+     "全員ステージ",
+     "エンディング曲"
+    ],
+    "queries": [
+     "PLAVE 愛のバカ",
+     "ノア MC 権限"
+    ]
+   },
+   "en": {
+    "summary": "Using his MC authority, Noah picks The Nuts’ “Fool of Love” as the final group song to wrap up the festival",
+    "keywords": [
+     "Fool of Love",
+     "The Nuts",
+     "group stage",
+     "ending song"
+    ],
+    "queries": [
+     "PLAVE Fool of Love",
+     "Noah MC authority"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞動用MC權限，選擇The Nuts的《愛的傻瓜》作為最後一首合唱曲，為音樂節畫下句點",
+    "keywords": [
+     "愛的傻瓜",
+     "The Nuts",
+     "團體舞台",
+     "結尾曲"
+    ],
+    "queries": [
+     "PLAVE 愛的傻瓜",
+     "諾亞 MC 權限"
+    ]
+   }
+  },
+  {
+   "start": 7100,
+   "ko": "하민이 플리들이 만든 영상과 댓글을 보고 눈물을 흘리며 자신감을 얻고 연습했다고 소감을 전한다",
+   "ja": {
+    "summary": "ハミンがPLLIの作った動画とコメントを見て涙を流し、自信をつけて練習したと感想を伝える",
+    "keywords": [
+     "感想",
+     "涙",
+     "PLLIコメント",
+     "自信"
+    ],
+    "queries": [
+     "ハミン PLLI 動画 涙",
+     "ハミン 自信 感想"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares he cried reading comments on fan-made videos and gained the confidence to practice hard",
+    "keywords": [
+     "thoughts",
+     "tears",
+     "PLLI comments",
+     "confidence"
+    ],
+    "queries": [
+     "Hamin PLLI video cried",
+     "Hamin confidence"
+    ]
+   },
+   "tw": {
+    "summary": "河玟分享看了PLLI剪的影片和留言後感動落淚，因此找回自信並努力練習",
+    "keywords": [
+     "心得",
+     "眼淚",
+     "PLLI留言",
+     "自信"
+    ],
+    "queries": [
+     "河玟 PLLI影片 落淚",
+     "河玟 自信 心得"
+    ]
+   }
+  },
+  {
+   "start": 7329,
+   "ko": "하민이 예준의 보컬 성량을 가까이서 듣고 놀랐다고 하자 멤버들이 돌고래 초음파 발성이라고 말한다",
+   "ja": {
+    "summary": "ハミンがイェジュンの声量を間近で聴いて驚いたと言うと、メンバーがイルカの超音波発声だと言う",
+    "keywords": [
+     "声量",
+     "イルカ",
+     "超音波",
+     "TMI"
+    ],
+    "queries": [
+     "ハミン イェジュン 声量",
+     "ウノ イルカ 超音波"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he was shocked hearing Yejun’s vocal volume up close, and the members joke it’s dolphin ultrasound",
+    "keywords": [
+     "vocal volume",
+     "dolphin",
+     "ultrasound",
+     "TMI"
+    ],
+    "queries": [
+     "Hamin Yejun vocals",
+     "Eunho dolphin ultrasound"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說近距離聽到藝俊的音量嚇了一跳，成員們笑說是海豚超音波發聲",
+    "keywords": [
+     "音量",
+     "海豚",
+     "超音波",
+     "TMI"
+    ],
+    "queries": [
+     "河玟 藝俊 音量",
+     "銀虎 海豚 超音波"
+    ]
+   }
+  },
+  {
+   "start": 7490,
+   "ko": "엔딩곡 프리텐더를 들으며 밤비가 은호의 코러스 언급 타이밍과 뺀 애드리브, 카톡 안 읽은 일화로 티격태격한다",
+   "ja": {
+    "summary": "エンディング曲「Pretender」を聴きながら、バンビがウノのコーラスに触れるタイミングや抜いたアドリブ、カトク未読の件で言い合う",
+    "keywords": [
+     "Pretender",
+     "エンディング曲",
+     "アドリブ",
+     "カトク"
+    ],
+    "queries": [
+     "バンビ ウノ Pretender アドリブ",
+     "バンビ カトク 未読"
+    ]
+   },
+   "en": {
+    "summary": "While “Pretender” plays out, Bamby and Eunho bicker over chorus credit timing, cut ad-libs, and unread KakaoTalk messages",
+    "keywords": [
+     "Pretender",
+     "ending song",
+     "ad-lib",
+     "KakaoTalk"
+    ],
+    "queries": [
+     "Bamby Eunho ad-lib",
+     "Bamby unread text"
+    ]
+   },
+   "tw": {
+    "summary": "聽著結尾曲《Pretender》，斑比和銀虎為了合音提及時機、刪掉即興演出及未讀訊息互相鬥嘴",
+    "keywords": [
+     "Pretender",
+     "結尾曲",
+     "即興",
+     "未讀訊息"
+    ],
+    "queries": [
+     "斑比 銀虎 Pretender 即興",
+     "斑比 未讀訊息"
+    ]
+   }
+  }
+ ]
+}
