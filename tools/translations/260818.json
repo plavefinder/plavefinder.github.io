@@ -1,0 +1,1880 @@
+{
+ "videoId": "2Y-McTC9PBg",
+ "date": "2026-08-18",
+ "episodes": [
+  {
+   "start": 181,
+   "ko": "하민이 정식으로 인사하자고 하자 노아가 어떤 정식이냐고 묻고 하민이 고등어 정식이라고 받는다",
+   "ja": {
+    "summary": "ハミンが「正式に」挨拶しようと言うと、ノアがどんな定食かとボケてハミンがサバ定食と返す",
+    "keywords": [
+     "ダジャレ",
+     "挨拶",
+     "サバ定食"
+    ],
+    "queries": [
+     "ハミン サバ定食",
+     "ノア どんな定食"
+    ]
+   },
+   "en": {
+    "summary": "Hamin suggests greeting “formally” (jeongsik), and Noah puns on “set meal” (jeongsik) prompting Hamin to reply “mackerel set meal”",
+    "keywords": [
+     "pun",
+     "greeting",
+     "mackerel set meal"
+    ],
+    "queries": [
+     "Hamin mackerel set meal",
+     "Noah pun"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說要「正式」(jeongsik)打招呼，諾亞玩諧音梗問是什麼定食，河玟接話說鯖魚定食",
+    "keywords": [
+     "諧音梗",
+     "打招呼",
+     "鯖魚定食"
+    ],
+    "queries": [
+     "河玟 鯖魚定食",
+     "諾亞 什麼定食"
+    ]
+   }
+  },
+  {
+   "start": 290,
+   "ko": "하민과 예준이 심심해서 시작한 루미큐브에 밤비도 끼었는데 정렬 버튼을 몰라서 시간을 다 쓴다",
+   "ja": {
+    "summary": "ハミンとイェジュンが始めたラミィキューブにバンビも参加するが、整列ボタンを知らず時間切れになる",
+    "keywords": [
+     "ラミィキューブ",
+     "整列",
+     "勝負欲"
+    ],
+    "queries": [
+     "バンビ ラミィキューブ 操作",
+     "ラミィキューブ 789"
+    ]
+   },
+   "en": {
+    "summary": "Bamby joins Hamin and Yejun’s Rummikub game, not knowing about the auto-sort button and running out of time",
+    "keywords": [
+     "Rummikub",
+     "auto-sort",
+     "time out"
+    ],
+    "queries": [
+     "Bamby Rummikub sort",
+     "Bamby time out"
+    ]
+   },
+   "tw": {
+    "summary": "斑比加入河玟和藝俊的拉密磚塊牌局，卻不知道有自動排序鍵直接超時",
+    "keywords": [
+     "拉密",
+     "排序",
+     "勝負欲"
+    ],
+    "queries": [
+     "斑比 拉密 操作",
+     "斑比 超時"
+    ]
+   }
+  },
+  {
+   "start": 370,
+   "ko": "하민이 루미큐브에서 밤비 다음 턴에 하는 사람이 이긴다는 공식 룰이 있다고 놀린다",
+   "ja": {
+    "summary": "ハミンがラミィキューブではバンビの次のターンの人が勝つのが公式ルールだとからかう",
+    "keywords": [
+     "ラミィキューブ",
+     "ジョーカー"
+    ],
+    "queries": [
+     "バンビ 次のターン 勝つ",
+     "バンビ ジョーカー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teases that their official house rule in Rummikub is whoever plays right after Bamby wins",
+    "keywords": [
+     "Rummikub",
+     "joker",
+     "tease"
+    ],
+    "queries": [
+     "Bamby next turn wins",
+     "Bamby joker"
+    ]
+   },
+   "tw": {
+    "summary": "河玟調侃說拉密的官方規則就是排在斑比下一順位的人一定會贏",
+    "keywords": [
+     "拉密",
+     "鬼牌"
+    ],
+    "queries": [
+     "斑比 下一順位贏",
+     "斑比 鬼牌"
+    ]
+   }
+  },
+  {
+   "start": 395,
+   "ko": "노아가 자기가 루미큐브를 하면 다들 삐질 거라며 왕 행세를 하자 하민이 전화나 받으라고 한다",
+   "ja": {
+    "summary": "ノアが自分がラミィキューブをしたら皆すねるだろうと王様ぶると、ハミンが電話くらい出てと言う",
+    "keywords": [
+     "ラミィキューブ",
+     "王様",
+     "殿下",
+     "電話"
+    ],
+    "queries": [
+     "ノア 殿下 ラミィキューブ",
+     "ハミン 電話出て"
+    ]
+   },
+   "en": {
+    "summary": "Noah acts like a king saying they’d sulk if he played Rummikub, so Hamin tells him to at least answer his calls",
+    "keywords": [
+     "Rummikub",
+     "king",
+     "phone call"
+    ],
+    "queries": [
+     "Noah king Rummikub",
+     "Hamin answer phone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞擺起王的架子說自己玩拉密大家會森氣，河玟吐槽殿下好歹接一下電話",
+    "keywords": [
+     "拉密",
+     "殿下",
+     "電話"
+    ],
+    "queries": [
+     "諾亞 殿下 拉密",
+     "河玟 接電話"
+    ]
+   }
+  },
+  {
+   "start": 495,
+   "ko": "노아가 어깨 운동으로 대포알을 만들겠다고 하자 하민이 거북이알이라고 놀린다",
+   "ja": {
+    "summary": "ノアが肩トレで砲丸を作ると言うと、ハミンがウミガメの卵くらいだとからかう",
+    "keywords": [
+     "砲丸",
+     "ウミガメの卵",
+     "肩トレ",
+     "筋トレ"
+    ],
+    "queries": [
+     "ノア 砲丸 肩",
+     "ノア ウミガメの卵"
+    ]
+   },
+   "en": {
+    "summary": "Noah vows to build cannonball shoulders at the gym, and Hamin teases they look more like turtle eggs",
+    "keywords": [
+     "cannonball shoulders",
+     "turtle eggs",
+     "gym"
+    ],
+    "queries": [
+     "Noah cannonball shoulders",
+     "Hamin turtle eggs"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說重訓想把肩膀練成砲彈肌，河玟吐槽現在頂多像烏龜蛋",
+    "keywords": [
+     "砲彈肌",
+     "烏龜蛋",
+     "肩膀重訓",
+     "健身"
+    ],
+    "queries": [
+     "諾亞 砲彈肌",
+     "諾亞 烏龜蛋"
+    ]
+   }
+  },
+  {
+   "start": 530,
+   "ko": "노아가 영화 오디세이를 보다가 졸려서 자기 얼굴을 때리며 버텼다고 한다",
+   "ja": {
+    "summary": "ノアが映画「オデッセイ」を観ている途中で眠くなり、自分の顔を叩いて耐えたと話す",
+    "keywords": [
+     "オデッセイ",
+     "映画",
+     "寝落ち"
+    ],
+    "queries": [
+     "ノア オデッセイ",
+     "ノア 映画 眠い"
+    ]
+   },
+   "en": {
+    "summary": "Noah admits he got sleepy watching “The Odyssey” and slapped his own face to stay awake",
+    "keywords": [
+     "The Odyssey",
+     "movie",
+     "sleepy",
+     "slap"
+    ],
+    "queries": [
+     "Noah Odyssey sleepy",
+     "Noah slaps face"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞坦承看電影《奧德賽》看到一半想睡覺，只好自己打自己臉撐住",
+    "keywords": [
+     "奧德賽",
+     "電影",
+     "打瞌睡"
+    ],
+    "queries": [
+     "諾亞 奧德賽",
+     "諾亞 看電影想睡"
+    ]
+   }
+  },
+  {
+   "start": 690,
+   "ko": "밤비가 평양냉면집에 혼자 갔다가 제육 한 접시와 휴대폰 거치대까지 서비스로 받았다고 한다",
+   "ja": {
+    "summary": "バンビが1人で平壌冷麺屋へ行き、茹で豚1皿とスマホスタンドまでサービスでもらったと話す",
+    "keywords": [
+     "平壌冷麺",
+     "茹で豚",
+     "サービス",
+     "スマホスタンド"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺 サービス",
+     "バンビ スマホスタンド"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares that dining alone at a Pyongyang naengmyeon spot earned him a free plate of boiled pork and a phone stand",
+    "keywords": [
+     "Pyongyang naengmyeon",
+     "pork",
+     "freebie",
+     "phone stand"
+    ],
+    "queries": [
+     "Bamby naengmyeon freebie",
+     "phone stand"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己去吃平壤冷麵，竟然免費獲贈一盤白切肉和手機支架",
+    "keywords": [
+     "平壤冷麵",
+     "白切肉",
+     "招待",
+     "手機支架"
+    ],
+    "queries": [
+     "斑比 平壤冷麵 招待",
+     "斑比 手機支架"
+    ]
+   }
+  },
+  {
+   "start": 745,
+   "ko": "밤비가 라떼를 바닥에 다 쏟고 수건과 행주로 닦으며 교만하지 말자는 교훈을 얻는다",
+   "ja": {
+    "summary": "バンビがラテを床にこぼしてタオルや雑巾で拭き、奢ってはいけないと教訓を得る",
+    "keywords": [
+     "ラテ",
+     "床",
+     "教訓",
+     "オデッセイ"
+    ],
+    "queries": [
+     "バンビ ラテ こぼす",
+     "バンビ 教訓"
+    ]
+   },
+   "en": {
+    "summary": "Bamby spills his latte all over the floor, cleans it up with towels and rags, and learns to stay humble",
+    "keywords": [
+     "latte",
+     "spill",
+     "lesson",
+     "humble"
+    ],
+    "queries": [
+     "Bamby spilled latte",
+     "Bamby life lesson"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把拿鐵打翻整地，拿廚房紙巾和抹布狂擦後學到不要太得意的教訓",
+    "keywords": [
+     "拿鐵",
+     "打翻",
+     "教訓",
+     "奧德賽"
+    ],
+    "queries": [
+     "斑比 打翻拿鐵",
+     "斑比 教訓"
+    ]
+   }
+  },
+  {
+   "start": 895,
+   "ko": "밤비가 플레이브 신청곡이 나올 때 별똥별이 떨어진 플리의 영상을 봤다고 한다",
+   "ja": {
+    "summary": "バンビがPLAVEのリクエスト曲が流れた時に流れ星が落ちたPLLIの映像を観たと話す",
+    "keywords": [
+     "流れ星",
+     "リクエスト曲",
+     "ウィバース"
+    ],
+    "queries": [
+     "バンビ 流れ星",
+     "プレイブ 流れ星"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he watched a video a PLLI posted of a shooting star falling while PLAVE’s song played",
+    "keywords": [
+     "shooting star",
+     "song request",
+     "Weverse"
+    ],
+    "queries": [
+     "Bamby shooting star",
+     "PLAVE shooting star"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說看了PLLI上傳的影片，剛好播到PLAVE的點播曲時有流星劃過",
+    "keywords": [
+     "流星",
+     "點播曲",
+     "Weverse"
+    ],
+    "queries": [
+     "斑比 流星",
+     "PLAVE 流星"
+    ]
+   }
+  },
+  {
+   "start": 970,
+   "ko": "하민이 아침 7시에 출근길 컨셉으로 연 위버스 라디오 HM4U 이야기를 한다",
+   "ja": {
+    "summary": "ハミンが朝7時に出勤コンセプトで開いたWeverseラジオ「HM4U」について話す",
+    "keywords": [
+     "HM4U",
+     "朝ラジオ",
+     "ウィバース",
+     "出勤"
+    ],
+    "queries": [
+     "ハミン HM4U",
+     "ハミン 朝ラジオ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin talks about hosting his morning Weverse voice live “HM4U” at 7 AM with a commute-to-work concept",
+    "keywords": [
+     "HM4U",
+     "morning radio",
+     "Weverse",
+     "commute"
+    ],
+    "queries": [
+     "Hamin HM4U radio",
+     "Hamin 7AM live"
+    ]
+   },
+   "tw": {
+    "summary": "河玟聊起自己早上7點以通勤為主題開的Weverse語音電台「HM4U」",
+    "keywords": [
+     "HM4U",
+     "早安電台",
+     "Weverse",
+     "通勤"
+    ],
+    "queries": [
+     "河玟 HM4U",
+     "河玟 早安電台"
+    ]
+   }
+  },
+  {
+   "start": 1137,
+   "ko": "밤비가 골든 커버 영상을 함께 보려다가 자기 화난 눈썹은 보톡스를 잘못 맞은 거라고 농담한다",
+   "ja": {
+    "summary": "バンビが「Golden」のカバー映像を観る前に、自分の怒り眉はボトックスの失敗だと冗談を言う",
+    "keywords": [
+     "Goldenカバー",
+     "眉毛",
+     "ボトックス"
+    ],
+    "queries": [
+     "バンビ 怒り眉 ボトックス",
+     "Golden リアクション"
+    ]
+   },
+   "en": {
+    "summary": "Before watching the “Golden” cover, Bamby jokes his angry eyebrows are from a botched botox shot",
+    "keywords": [
+     "Golden cover",
+     "eyebrows",
+     "botox",
+     "joke"
+    ],
+    "queries": [
+     "Bamby angry eyebrows",
+     "botox joke"
+    ]
+   },
+   "tw": {
+    "summary": "看《Golden》翻唱影片前，斑比開玩笑說自己今天眉毛很兇是因為肉毒打失敗",
+    "keywords": [
+     "Golden翻唱",
+     "眉毛",
+     "肉毒桿菌"
+    ],
+    "queries": [
+     "斑比 眉毛肉毒",
+     "Golden 反應"
+    ]
+   }
+  },
+  {
+   "start": 1450,
+   "ko": "멤버들이 오래전에 개인 컷으로 찍은 골든 커버 영상이 이어지는 편집을 처음 보고 감탄한다",
+   "ja": {
+    "summary": "メンバーが昔に個別で撮った「Golden」のカバー映像が繋がる編集を初めて観て感心する",
+    "keywords": [
+     "Goldenカバー",
+     "撮影秘話",
+     "トランジション"
+    ],
+    "queries": [
+     "Golden 撮影秘話",
+     "Golden 編集"
+    ]
+   },
+   "en": {
+    "summary": "Members watch the finished “Golden” cover for the first time and marvel at how their separate solo shots transition together",
+    "keywords": [
+     "Golden cover",
+     "behind the scenes",
+     "transition"
+    ],
+    "queries": [
+     "Golden cover edit",
+     "solo shots transition"
+    ]
+   },
+   "tw": {
+    "summary": "成員首次看到很久以前分開拍的《Golden》翻唱成品，驚嘆剪輯轉場超帥",
+    "keywords": [
+     "Golden翻唱",
+     "拍攝幕後",
+     "轉場"
+    ],
+    "queries": [
+     "Golden 翻唱幕後",
+     "Golden 轉場"
+    ]
+   }
+  },
+  {
+   "start": 1500,
+   "ko": "하민이 골든 커버 장면을 3년에 한 번 나오는 유체이탈로 찍었다고 우긴다",
+   "ja": {
+    "summary": "ハミンが「Golden」のシーンを3年に1度出る幽体離脱で撮影したと言い張る",
+    "keywords": [
+     "幽体離脱",
+     "Goldenカバー",
+     "冗談",
+     "3年"
+    ],
+    "queries": [
+     "ハミン 幽体離脱",
+     "ハミン 3年に1度"
+    ]
+   },
+   "en": {
+    "summary": "Hamin insists he filmed his “Golden” scene using an out-of-body experience that only happens once every three years",
+    "keywords": [
+     "out-of-body",
+     "Golden cover",
+     "joke",
+     "3 years"
+    ],
+    "queries": [
+     "Hamin out of body",
+     "once in 3 years"
+    ]
+   },
+   "tw": {
+    "summary": "河玟硬說《Golden》裡的畫面是用他三年才出現一次的靈魂出竅絕招拍的",
+    "keywords": [
+     "靈魂出竅",
+     "Golden翻唱",
+     "玩笑",
+     "3年"
+    ],
+    "queries": [
+     "河玟 靈魂出竅",
+     "河玟 三年一次"
+    ]
+   }
+  },
+  {
+   "start": 1655,
+   "ko": "노아가 골든은 자기 옷이 아닌 것 같아 부르기도 파트 나누기도 힘들었다고 한다",
+   "ja": {
+    "summary": "ノアが「Golden」は自分の服ではないようで、歌うのもパート分けも大変だったと話す",
+    "keywords": [
+     "Goldenカバー",
+     "録音",
+     "パート分け"
+    ],
+    "queries": [
+     "ノア Golden 録音",
+     "ノア 自分の服じゃない"
+    ]
+   },
+   "en": {
+    "summary": "Noah admits “Golden” didn’t feel like his style, making both part distribution and recording really tough",
+    "keywords": [
+     "Golden cover",
+     "recording",
+     "part distribution"
+    ],
+    "queries": [
+     "Noah Golden recording",
+     "not my style"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞坦承《Golden》不太像適合自己的歌，分詞和錄音過程都非常辛苦",
+    "keywords": [
+     "Golden翻唱",
+     "錄音",
+     "分詞"
+    ],
+    "queries": [
+     "諾亞 Golden 錄音",
+     "諾亞 覺得不適合"
+    ]
+   }
+  },
+  {
+   "start": 1735,
+   "ko": "노아가 골든 영상에서 누가 진짜로 손을 세게 잡아당겨서 찐 표정이 나왔다고 한다",
+   "ja": {
+    "summary": "ノアが「Golden」の映像で本当に強く手を引っ張られ、ガチの表情が出たと話す",
+    "keywords": [
+     "Goldenカバー",
+     "撮影",
+     "ガチ表情"
+    ],
+    "queries": [
+     "ノア Golden 表情",
+     "ノア 5回転"
+    ]
+   },
+   "en": {
+    "summary": "Noah says a staff member pulled his hand so hard during “Golden” that his shocked face was completely real",
+    "keywords": [
+     "Golden cover",
+     "filming",
+     "real reaction"
+    ],
+    "queries": [
+     "Noah Golden pulled",
+     "real shocked face"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說《Golden》拍攝時工作人員真的超用力拉他的手，所以驚嚇表情全是真的",
+    "keywords": [
+     "Golden翻唱",
+     "拍攝",
+     "真實表情"
+    ],
+    "queries": [
+     "諾亞 Golden 真實表情",
+     "諾亞 被拉手"
+    ]
+   }
+  },
+  {
+   "start": 1750,
+   "ko": "예준이 골든 커버에서 철푸덕 넘어지는 장면을 스무 컷쯤 찍었다고 한다",
+   "ja": {
+    "summary": "イェジュンが「Golden」のカバーで倒れ込むシーンを20カットほど撮ったと話す",
+    "keywords": [
+     "Goldenカバー",
+     "転ぶ",
+     "撮影"
+    ],
+    "queries": [
+     "イェジュン 転ぶ",
+     "イェジュン Golden 20カット"
+    ]
+   },
+   "en": {
+    "summary": "Yejun shares that he filmed about 20 takes of himself face-planting to the floor for the “Golden” cover",
+    "keywords": [
+     "Golden cover",
+     "falling",
+     "20 takes"
+    ],
+    "queries": [
+     "Yejun Golden falls",
+     "Yejun 20 takes"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說在《Golden》翻唱中，他整個人趴倒在地上的畫面大概拍了20個鏡頭",
+    "keywords": [
+     "Golden翻唱",
+     "跌倒",
+     "20個鏡頭"
+    ],
+    "queries": [
+     "藝俊 趴倒",
+     "藝俊 Golden 20次"
+    ]
+   }
+  },
+  {
+   "start": 1835,
+   "ko": "하민이 자기 파트도 아닌데 떼창 연기를 해야 해서 어려웠다고 한다",
+   "ja": {
+    "summary": "ハミンが自分のパートでもないのに合唱の演技をしなければならず難しかったと話す",
+    "keywords": [
+     "Goldenカバー",
+     "合唱",
+     "リップシンク"
+    ],
+    "queries": [
+     "ハミン Golden 合唱",
+     "ハミン 拳3回"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says it was awkward acting out the chorus part when it wasn’t even his main singing line",
+    "keywords": [
+     "Golden cover",
+     "chorus",
+     "lip sync"
+    ],
+    "queries": [
+     "Hamin Golden chorus",
+     "Hamin fist pump"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說不是自己的段落卻還要配合演大合唱的動作，覺得有點難抓分寸",
+    "keywords": [
+     "Golden翻唱",
+     "大合唱",
+     "對嘴"
+    ],
+    "queries": [
+     "河玟 Golden 大合唱",
+     "河玟 揮拳三次"
+    ]
+   }
+  },
+  {
+   "start": 2006,
+   "ko": "노아가 골든 커버에서 비를 맞으며 이번엔 제발 컷이 나오길 바랐다고 한다",
+   "ja": {
+    "summary": "ノアが「Golden」で雨に打たれながら今度こそカットがかかりますようにと願ったと話す",
+    "keywords": [
+     "Goldenカバー",
+     "雨",
+     "撮影"
+    ],
+    "queries": [
+     "ノア 今度こそカット",
+     "Golden 雨"
+    ]
+   },
+   "en": {
+    "summary": "Noah laughs that while getting soaked in the rain for “Golden,” he just prayed for the director to yell cut",
+    "keywords": [
+     "Golden cover",
+     "rain",
+     "filming"
+    ],
+    "queries": [
+     "Noah pray for cut",
+     "Golden rain scene"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞笑說拍《Golden》淋雨戲時，心裡一直祈禱這次拜託快點喊卡",
+    "keywords": [
+     "Golden翻唱",
+     "淋雨",
+     "拍攝"
+    ],
+    "queries": [
+     "諾亞 拜託喊卡",
+     "Golden 淋雨"
+    ]
+   }
+  },
+  {
+   "start": 2130,
+   "ko": "노아가 아픈 은호 소식을 전하고 감기 걸린 하민과 밤비를 피하며 손도 안 잡는다",
+   "ja": {
+    "summary": "ノアが休養中のウノの近況を伝え、風邪をひいたハミンとバンビから離れて手も繋がない",
+    "keywords": [
+     "ウノ休養",
+     "風邪",
+     "自己管理"
+    ],
+    "queries": [
+     "ノア 風邪 うつる",
+     "ウノ 休養"
+    ]
+   },
+   "en": {
+    "summary": "Noah reassures PLLI that Eunho is resting well, then keeps his distance from cold-ridden Hamin and Bamby",
+    "keywords": [
+     "Eunho rest",
+     "cold",
+     "self-care"
+    ],
+    "queries": [
+     "Noah avoids cold",
+     "Eunho resting well"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞向PLLI報平安說銀虎正在好好休息，並立刻遠離感冒的河玟和斑比拒絕握手",
+    "keywords": [
+     "銀虎休息",
+     "感冒",
+     "自我管理"
+    ],
+    "queries": [
+     "諾亞 怕被傳染",
+     "銀虎 好好休息"
+    ]
+   }
+  },
+  {
+   "start": 2210,
+   "ko": "밤비가 자기 집에 밤비 아케이드를 열었는데 회전목마는 멈추질 않아서 못 탄다고 한다",
+   "ja": {
+    "summary": "バンビが自宅にバンビ・アーケードを開くが、メリーゴーランドは止まらなくて乗れないと言う",
+    "keywords": [
+     "バンビアーケード",
+     "ゲームセンター",
+     "メリーゴーランド"
+    ],
+    "queries": [
+     "ボングのゲームセンター",
+     "バンビ メリーゴーランド"
+    ]
+   },
+   "en": {
+    "summary": "Bamby opens the “Bamby Arcade” at home, noting the merry-go-round won’t stop spinning so nobody can ride it",
+    "keywords": [
+     "Bamby Arcade",
+     "game center",
+     "merry-go-round"
+    ],
+    "queries": [
+     "Bamby Arcade open",
+     "broken carousel"
+    ]
+   },
+   "tw": {
+    "summary": "斑比宣布在家裡開張「斑比電玩城」，但旋轉木馬一直故障停不下來所以不能搭",
+    "keywords": [
+     "斑比電玩城",
+     "電動間",
+     "旋轉木馬"
+    ],
+    "queries": [
+     "Bonggu電玩城",
+     "斑比 旋轉木馬"
+    ]
+   }
+  },
+  {
+   "start": 2310,
+   "ko": "밤비 집에 숨어 있던 코인 노래방이 나오고 노아가 혼자 치사하게 연습했다고 한다",
+   "ja": {
+    "summary": "バンビの家に隠れていたコインカラオケが登場し、ノアが1人でずるく練習していたと言う",
+    "keywords": [
+     "コインカラオケ",
+     "龍角散",
+     "バンビの家"
+    ],
+    "queries": [
+     "バンビの家 カラオケ",
+     "ノア ずるい練習"
+    ]
+   },
+   "en": {
+    "summary": "A hidden karaoke booth is revealed in Bamby’s house, and Noah accuses him of secretly practicing alone",
+    "keywords": [
+     "coin karaoke",
+     "Ryukakusan",
+     "Bamby’s house"
+    ],
+    "queries": [
+     "Bamby hidden karaoke",
+     "Noah practice tease"
+    ]
+   },
+   "tw": {
+    "summary": "斑比家裡竟然藏著一間投幣式KTV，諾亞虧他平常是不是自己偷練",
+    "keywords": [
+     "投幣KTV",
+     "龍角散",
+     "斑比家"
+    ],
+    "queries": [
+     "斑比家 KTV",
+     "諾亞 偷練"
+    ]
+   }
+  },
+  {
+   "start": 2400,
+   "ko": "밤비가 노래를 부르면 코인을 주고 90점을 넘으면 하나 더 준다고 코노 규칙을 설명한다",
+   "ja": {
+    "summary": "バンビが1曲歌うとコインがもらえ、90点以上でさらに1枚もらえるとルールを説明する",
+    "keywords": [
+     "コインカラオケ",
+     "ルール",
+     "コイン",
+     "90点"
+    ],
+    "queries": [
+     "コインくれるカラオケ",
+     "バンビ ルール"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains the karaoke rules: singing earns one coin, and scoring 90 or higher grants an extra bonus coin",
+    "keywords": [
+     "coin karaoke",
+     "rules",
+     "90 points"
+    ],
+    "queries": [
+     "Bamby karaoke rules",
+     "coin bonus"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說明這間KTV的規則：每唱一首送1枚代幣，超過90分再多送1枚",
+    "keywords": [
+     "投幣KTV",
+     "規則",
+     "代幣",
+     "90分"
+    ],
+    "queries": [
+     "斑比 KTV規則",
+     "90分多送代幣"
+    ]
+   }
+  },
+  {
+   "start": 2550,
+   "ko": "노래방에서 아무도 먼저 부르지 않고 인기 차트를 200위까지 넘기며 구경한다",
+   "ja": {
+    "summary": "カラオケで誰も最初に歌おうとせず、人気チャートを200位までめくって眺める",
+    "keywords": [
+     "コインカラオケ",
+     "人気チャート",
+     "1曲目"
+    ],
+    "queries": [
+     "カラオケ 最初 歌わない",
+     "人気チャート"
+    ]
+   },
+   "en": {
+    "summary": "Nobody wants to sing first at karaoke, so they just sit flipping through the top 200 popular chart",
+    "keywords": [
+     "karaoke",
+     "popular chart",
+     "first song"
+    ],
+    "queries": [
+     "nobody sings first",
+     "karaoke top 200"
+    ]
+   },
+   "tw": {
+    "summary": "到了KTV沒有人想當第一個唱的，大家只好一直往後翻排行榜看到第200名",
+    "keywords": [
+     "投幣KTV",
+     "排行榜",
+     "第一首"
+    ],
+    "queries": [
+     "KTV 沒人先唱",
+     "排行榜前200"
+    ]
+   }
+  },
+  {
+   "start": 2770,
+   "ko": "하민이 초반 방송에서 불렀던 윤종신의 좋니를 노아와 듀엣으로 부른다",
+   "ja": {
+    "summary": "ハミンが初期の配信で歌ったユン・ジョンシンの「Like It」をノアとデュエットする",
+    "keywords": [
+     "Like It",
+     "ユン・ジョンシン",
+     "デュエット",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ハミン Like It",
+     "Like It カバー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin duets Yoon Jongshin’s “Like It” with Noah, a song he hasn’t sung since their early lives",
+    "keywords": [
+     "Like It",
+     "Yoon Jongshin",
+     "duet",
+     "cover"
+    ],
+    "queries": [
+     "Noah Hamin Like It",
+     "Like It duet"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和諾亞合唱他早期直播唱過的尹鍾信《Like It》",
+    "keywords": [
+     "Like It",
+     "尹鍾信",
+     "合唱",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 河玟 Like It",
+     "Like It 合唱"
+    ]
+   }
+  },
+  {
+   "start": 3140,
+   "ko": "밤비가 사랑에는 첫사랑과 끝사랑만 있다며 플리에게 김범수의 끝사랑을 부른다",
+   "ja": {
+    "summary": "バンビが愛には初恋と最後の恋だけがあるとPLLIへキム・ボムスの「Last Love」を歌う",
+    "keywords": [
+     "Last Love",
+     "キム・ボムス",
+     "カバー",
+     "初恋"
+    ],
+    "queries": [
+     "バンビ Last Love",
+     "バンビ 初恋"
+    ]
+   },
+   "en": {
+    "summary": "Saying love only has a first and last love, Bamby sings Kim Bumsoo’s “Last Love” for PLLI",
+    "keywords": [
+     "Last Love",
+     "Kim Bumsoo",
+     "cover",
+     "first love"
+    ],
+    "queries": [
+     "Bamby Last Love",
+     "Bamby first love"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說愛情只有初戀和最後的愛，為PLLI獻唱金範洙的《最後的愛》",
+    "keywords": [
+     "最後的愛",
+     "金範洙",
+     "翻唱",
+     "初戀"
+    ],
+    "queries": [
+     "斑比 最後的愛",
+     "斑比 初戀"
+    ]
+   }
+  },
+  {
+   "start": 3451,
+   "ko": "책만 넘기던 예준이 순순희의 참 다행이야를 부른다",
+   "ja": {
+    "summary": "本ばかりめくっていたイェジュンがスンスニの「Thank You Very Much」を歌う",
+    "keywords": [
+     "Thank You Very Much",
+     "スンスニ",
+     "カバー"
+    ],
+    "queries": [
+     "イェジュン Thank You Very Much",
+     "イェジュン カバー"
+    ]
+   },
+   "en": {
+    "summary": "After flipping through the songbook for ages, Yejun sings SoonSoonHee’s “Thank You Very Much”",
+    "keywords": [
+     "SoonSoonHee",
+     "cover",
+     "karaoke book"
+    ],
+    "queries": [
+     "Yejun SoonSoonHee cover",
+     "Yejun songbook"
+    ]
+   },
+   "tw": {
+    "summary": "一直翻點歌本的藝俊終於選好，演唱了SoonSoonHee的《真是太好了》",
+    "keywords": [
+     "真是太好了",
+     "SoonSoonHee",
+     "翻唱"
+    ],
+    "queries": [
+     "藝俊 翻唱",
+     "藝俊 點歌本"
+    ]
+   }
+  },
+  {
+   "start": 3760,
+   "ko": "노아가 노래방에 가면 항상 부른다는 김장훈의 소나기를 부른다",
+   "ja": {
+    "summary": "ノアがカラオケに行くと必ず歌うというキム・ジャンフンの「通り雨」を歌う",
+    "keywords": [
+     "通り雨",
+     "キム・ジャンフン",
+     "カバー",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア 通り雨",
+     "ノア キム・ジャンフン"
+    ]
+   },
+   "en": {
+    "summary": "Noah covers Kim Janghoon’s “Shower,” his go-to karaoke song whenever he visits",
+    "keywords": [
+     "Shower",
+     "Kim Janghoon",
+     "cover",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah Shower cover",
+     "Noah Kim Janghoon"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞翻唱金章勳的《驟雨》，說這是他每次去KTV必點的愛歌",
+    "keywords": [
+     "驟雨",
+     "金章勳",
+     "翻唱",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 驟雨",
+     "諾亞 金章勳"
+    ]
+   }
+  },
+  {
+   "start": 4240,
+   "ko": "멤버들이 빅뱅의 눈물뿐인 바보를 다 같이 부른다",
+   "ja": {
+    "summary": "メンバーがみんなでBIGBANGの「A Fool’s Only Tears」を熱唱する",
+    "keywords": [
+     "BIGBANG",
+     "カバー",
+     "A Fool’s Only Tears"
+    ],
+    "queries": [
+     "プレイブ BIGBANG カバー",
+     "涙だけのバカ"
+    ]
+   },
+   "en": {
+    "summary": "The members sing BIGBANG’s “A Fool’s Only Tears” together with full emotion",
+    "keywords": [
+     "BIGBANG",
+     "cover",
+     "A Fool’s Only Tears"
+    ],
+    "queries": [
+     "PLAVE BIGBANG cover",
+     "Fool’s Only Tears"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起深情合唱BIGBANG的《只有眼淚的傻瓜》",
+    "keywords": [
+     "BIGBANG",
+     "翻唱",
+     "只有眼淚的傻瓜"
+    ],
+    "queries": [
+     "PLAVE BIGBANG 翻唱",
+     "只有眼淚的傻瓜"
+    ]
+   }
+  },
+  {
+   "start": 4504,
+   "ko": "하민이 친구 아버지가 노래방에서 즐겨 부르던 유해준의 은하수를 불러 98점을 받는다",
+   "ja": {
+    "summary": "ハミンが友達のお父さんの十八番だというユ・ヘジュンの「Milky Way」を歌い98点を取る",
+    "keywords": [
+     "Milky Way",
+     "ユ・ヘジュン",
+     "カバー",
+     "98点"
+    ],
+    "queries": [
+     "ハミン Milky Way",
+     "ハミン 98点"
+    ]
+   },
+   "en": {
+    "summary": "Hamin scores 98 points singing Yoo Haejoon’s “Milky Way,” a karaoke favorite of his friend’s dad",
+    "keywords": [
+     "Milky Way",
+     "Yoo Haejoon",
+     "cover",
+     "98 points"
+    ],
+    "queries": [
+     "Hamin Milky Way",
+     "Hamin 98 points"
+    ]
+   },
+   "tw": {
+    "summary": "河玟唱了朋友爸爸在KTV愛唱的劉海俊《銀河》，拿下98分的高分",
+    "keywords": [
+     "銀河",
+     "劉海俊",
+     "翻唱",
+     "98分"
+    ],
+    "queries": [
+     "河玟 銀河",
+     "河玟 98分"
+    ]
+   }
+  },
+  {
+   "start": 4660,
+   "ko": "노래방에서 이건 꼭 해야 한다며 다 같이 빅뱅의 디스 러브를 부른다",
+   "ja": {
+    "summary": "カラオケでこれは外せないと、みんなでBIGBANGの「This Love」を歌う",
+    "keywords": [
+     "This Love",
+     "BIGBANG",
+     "カバー"
+    ],
+    "queries": [
+     "プレイブ This Love",
+     "プレイブ BIGBANG"
+    ]
+   },
+   "en": {
+    "summary": "Saying it’s a must-sing at karaoke, they all belt out BIGBANG’s “This Love”",
+    "keywords": [
+     "This Love",
+     "BIGBANG",
+     "cover",
+     "karaoke"
+    ],
+    "queries": [
+     "PLAVE This Love",
+     "karaoke BIGBANG"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說這首在KTV絕對必唱，全員嗨唱BIGBANG的《This Love》",
+    "keywords": [
+     "This Love",
+     "BIGBANG",
+     "翻唱"
+    ],
+    "queries": [
+     "PLAVE This Love",
+     "PLAVE BIGBANG"
+    ]
+   }
+  },
+  {
+   "start": 4863,
+   "ko": "노아가 최근에 연습했다며 양동근의 나는 나뻐를 부른다",
+   "ja": {
+    "summary": "ノアが最近練習したというヤン・ドングンの「I Am Bad」を歌う",
+    "keywords": [
+     "I Am Bad",
+     "YDG",
+     "ヤン・ドングン",
+     "カバー"
+    ],
+    "queries": [
+     "ノア YDG",
+     "ノア I Am Bad"
+    ]
+   },
+   "en": {
+    "summary": "Noah covers Yang Donggeun’s “I Am Bad,” saying he’s been practicing it recently",
+    "keywords": [
+     "I Am Bad",
+     "YDG",
+     "Yang Donggeun",
+     "cover"
+    ],
+    "queries": [
+     "Noah YDG cover",
+     "Noah I Am Bad"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說最近有練習，演唱了梁東根(YDG)的《我很壞》",
+    "keywords": [
+     "我很壞",
+     "YDG",
+     "梁東根",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 YDG",
+     "諾亞 我很壞"
+    ]
+   }
+  },
+  {
+   "start": 5050,
+   "ko": "밤비가 박재정의 헤어지자 말해요를 부르는데 하민이 몸을 꼬는 게 행사장 풍선 같다고 한다",
+   "ja": {
+    "summary": "バンビがパク・ジェジョンの「Let’s Say Goodbye」を歌うが、ハミンに体をひねる姿がイベント用バルーンみたいだと言われる",
+    "keywords": [
+     "Let’s Say Goodbye",
+     "パク・ジェジョン",
+     "カバー",
+     "バルーン"
+    ],
+    "queries": [
+     "バンビ Let’s Say Goodbye",
+     "バンビ バルーン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby sings Parc Jaejung’s “Let’s Say Goodbye,” and Hamin jokes his twisting moves look like an inflatable tube man",
+    "keywords": [
+     "Let’s Say Goodbye",
+     "Parc Jaejung",
+     "cover"
+    ],
+    "queries": [
+     "Bamby Let’s Say Goodbye",
+     "inflatable tube man"
+    ]
+   },
+   "tw": {
+    "summary": "斑比深情唱朴宰正的《說分手吧》，河玟笑說他扭身體的樣子像店門口的充氣人偶",
+    "keywords": [
+     "說分手吧",
+     "朴宰正",
+     "翻唱",
+     "充氣人偶"
+    ],
+    "queries": [
+     "斑比 說分手吧",
+     "斑比 充氣人偶"
+    ]
+   }
+  },
+  {
+   "start": 5347,
+   "ko": "예준이 헤어졌으니까 다시 만나야 한다며 다 같이 소녀시대의 다시 만난 세계를 부른다",
+   "ja": {
+    "summary": "イェジュンが別れたからまた会おうと、みんなで少女時代の「Into The New World」を歌う",
+    "keywords": [
+     "Into The New World",
+     "少女時代",
+     "カバー"
+    ],
+    "queries": [
+     "プレイブ Into The New World",
+     "イェジュン 少女時代"
+    ]
+   },
+   "en": {
+    "summary": "Yejun insists since they broke up they must meet again, leading everyone to sing Girls’ Generation’s “Into The New World”",
+    "keywords": [
+     "Into The New World",
+     "Girls’ Generation",
+     "cover"
+    ],
+    "queries": [
+     "PLAVE Into The New World",
+     "Yejun cover"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說既然分手了就要再見面，帶大家一起合唱少女時代的《再次重逢的世界》",
+    "keywords": [
+     "再次重逢的世界",
+     "少女時代",
+     "翻唱"
+    ],
+    "queries": [
+     "PLAVE 再次重逢的世界",
+     "藝俊 少女時代"
+    ]
+   }
+  },
+  {
+   "start": 5530,
+   "ko": "멤버들이 마지막에 소찬휘의 티어스를 한 소절씩 돌아가며 부르고 92점을 받는다",
+   "ja": {
+    "summary": "最後にソ・チャンフィの「Tears」を1フレーズずつ交代で歌い、92点を取る",
+    "keywords": [
+     "Tears",
+     "ソ・チャンフィ",
+     "カバー",
+     "92点"
+    ],
+    "queries": [
+     "プレイブ Tears",
+     "プレイブ 92点"
+    ]
+   },
+   "en": {
+    "summary": "To finish strong, the members take turns singing one line each of So Chanwhee’s “Tears,” scoring 92 points",
+    "keywords": [
+     "Tears",
+     "So Chanwhee",
+     "cover",
+     "92 points"
+    ],
+    "queries": [
+     "PLAVE Tears cover",
+     "PLAVE 92 points"
+    ]
+   },
+   "tw": {
+    "summary": "最後成員們輪流每人唱一句蘇燦輝的高音神曲《Tears》，拿下92分",
+    "keywords": [
+     "Tears",
+     "蘇燦輝",
+     "翻唱",
+     "92分"
+    ],
+    "queries": [
+     "PLAVE Tears",
+     "PLAVE 92分"
+    ]
+   }
+  },
+  {
+   "start": 5840,
+   "ko": "노아가 오락실뿐인 밤비 집에서 잠은 어디서 자냐고 묻자 밤비가 바닥에 이불을 깔고 잔다고 한다",
+   "ja": {
+    "summary": "ノアがゲーム機だらけのバンビの家でどこで寝るのか聞くと、バンビは床に布団を敷いて寝ると答える",
+    "keywords": [
+     "バンビの家",
+     "ベッド",
+     "ゲームセンター"
+    ],
+    "queries": [
+     "バンビ どこで寝る",
+     "バンビ 床 布団"
+    ]
+   },
+   "en": {
+    "summary": "Noah asks where Bamby sleeps in a house full of arcade machines, and Bamby says he puts a blanket on the floor",
+    "keywords": [
+     "Bamby’s house",
+     "bed",
+     "arcade"
+    ],
+    "queries": [
+     "Bamby sleep floor",
+     "arcade house"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞問家裡全都是遊戲機要去哪睡，斑比說在地板鋪被子睡",
+    "keywords": [
+     "斑比家",
+     "床",
+     "電動間"
+    ],
+    "queries": [
+     "斑比 睡哪裡",
+     "斑比 睡地板"
+    ]
+   }
+  },
+  {
+   "start": 5900,
+   "ko": "10초 맞추기에서 노아가 정확히 10초를 맞춰 므메미무 인형을 상품으로 받는다",
+   "ja": {
+    "summary": "10秒当てゲームでノアがぴったり10秒で止め、ムメミムの人形を景品でもらう",
+    "keywords": [
+     "10秒当て",
+     "タイムチャレンジ",
+     "ムメミム"
+    ],
+    "queries": [
+     "ノア 10秒当て",
+     "ノア ムメミム"
+    ]
+   },
+   "en": {
+    "summary": "Noah hits exactly 10.00 seconds in the time challenge and wins an MMMM plushie",
+    "keywords": [
+     "10-second challenge",
+     "time challenge",
+     "MMMM"
+    ],
+    "queries": [
+     "Noah 10 seconds exact",
+     "Noah MMMM plush"
+    ]
+   },
+   "tw": {
+    "summary": "在10秒計時挑戰中，諾亞精準按到10.00秒並獲得MMMM玩偶獎品",
+    "keywords": [
+     "10秒挑戰",
+     "計時挑戰",
+     "MMMM"
+    ],
+    "queries": [
+     "諾亞 精準10秒",
+     "諾亞 MMMM玩偶"
+    ]
+   }
+  },
+  {
+   "start": 6000,
+   "ko": "예준이 10초 맞추기에서 틀리고 누가 속삭여서 집중이 흐려졌다고 변명한다",
+   "ja": {
+    "summary": "イェジュンが10秒当てに失敗し、誰かに囁かれて集中が乱れたと言い訳する",
+    "keywords": [
+     "10秒当て",
+     "言い訳",
+     "集中力"
+    ],
+    "queries": [
+     "イェジュン 囁かれた",
+     "イェジュン 10秒"
+    ]
+   },
+   "en": {
+    "summary": "After missing the 10-second challenge, Yejun blames someone whispering and breaking his focus",
+    "keywords": [
+     "10-second challenge",
+     "excuse",
+     "whispering"
+    ],
+    "queries": [
+     "Yejun whispering excuse",
+     "Yejun 10 seconds"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊10秒挑戰失敗後辯解說剛剛有人在耳邊碎念害他分心",
+    "keywords": [
+     "10秒挑戰",
+     "藉口",
+     "分心"
+    ],
+    "queries": [
+     "藝俊 有人碎念",
+     "藝俊 10秒失敗"
+    ]
+   }
+  },
+  {
+   "start": 6215,
+   "ko": "노아가 하민이 밖에 나가서 몰래 다트 연습을 한다고 폭로한다",
+   "ja": {
+    "summary": "ノアがハミンは外でこっそりダーツの練習をしていると暴露する",
+    "keywords": [
+     "ダーツ",
+     "練習",
+     "暴露"
+    ],
+    "queries": [
+     "ハミン ダーツ 練習",
+     "ノア ハミン ダーツ"
+    ]
+   },
+   "en": {
+    "summary": "Noah exposes that Hamin sneaks out to practice darts with his friends",
+    "keywords": [
+     "darts",
+     "secret practice",
+     "expose"
+    ],
+    "queries": [
+     "Hamin dart practice",
+     "Noah exposes Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料河玟平常會偷偷出門找朋友練習射飛鏢",
+    "keywords": [
+     "飛鏢",
+     "偷偷練習",
+     "爆料"
+    ],
+    "queries": [
+     "河玟 練飛鏢",
+     "諾亞 爆料飛鏢"
+    ]
+   }
+  },
+  {
+   "start": 6370,
+   "ko": "노아가 다트를 독침처럼 던지는 독침술을 쓴다",
+   "ja": {
+    "summary": "ノアがダーツを毒針のように投げる「毒針術」を使う",
+    "keywords": [
+     "ダーツ",
+     "毒針術"
+    ],
+    "queries": [
+     "ノア 毒針術",
+     "ノア ダーツ"
+    ]
+   },
+   "en": {
+    "summary": "Noah resorts to throwing darts like poison needles, calling it his “poison needle technique”",
+    "keywords": [
+     "darts",
+     "poison needle technique"
+    ],
+    "queries": [
+     "Noah poison needle",
+     "Noah darts"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞使出像射毒針一樣的「毒針術」來擲飛鏢",
+    "keywords": [
+     "飛鏢",
+     "毒針術"
+    ],
+    "queries": [
+     "諾亞 毒針術",
+     "諾亞 飛鏢"
+    ]
+   }
+  },
+  {
+   "start": 6455,
+   "ko": "예준이 왼손잡이라 카메라를 등지고 다트를 던지며 미안하다고 한다",
+   "ja": {
+    "summary": "イェジュンが左利きのためカメラに背を向けてダーツを投げ、申し訳ないと謝る",
+    "keywords": [
+     "ダーツ",
+     "左利き"
+    ],
+    "queries": [
+     "イェジュン 左利き ダーツ",
+     "イェジュン 謝罪"
+    ]
+   },
+   "en": {
+    "summary": "Yejun apologizes to PLLI for turning his back to the camera to throw darts left-handed",
+    "keywords": [
+     "darts",
+     "left-handed",
+     "camera"
+    ],
+    "queries": [
+     "Yejun left-handed darts",
+     "Yejun apology"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊因為是左撇子必須背對鏡頭擲飛鏢，連忙向PLLI道歉",
+    "keywords": [
+     "飛鏢",
+     "左撇子"
+    ],
+    "queries": [
+     "藝俊 左撇子飛鏢",
+     "藝俊 背對鏡頭"
+    ]
+   }
+  },
+  {
+   "start": 7000,
+   "ko": "다트 1차전은 노아가 이기고 단판 승부에서는 예준이 1등을 한다",
+   "ja": {
+    "summary": "ダーツ1回戦はノアが勝ち、単発勝負ではイェジュンが1位になる",
+    "keywords": [
+     "ダーツ",
+     "1位",
+     "ビリ"
+    ],
+    "queries": [
+     "バンビ アーケード ダーツ",
+     "イェジュン ダーツ 1位"
+    ]
+   },
+   "en": {
+    "summary": "Noah wins the first round of darts, while Yejun takes first place in the sudden-death rematch",
+    "keywords": [
+     "darts",
+     "first place",
+     "last place"
+    ],
+    "queries": [
+     "Noah wins darts",
+     "Yejun dart rematch"
+    ]
+   },
+   "tw": {
+    "summary": "飛鏢第一戰由諾亞獲勝，加賽單局決勝則由藝俊拿下第一",
+    "keywords": [
+     "飛鏢",
+     "第一名",
+     "最後一名"
+    ],
+    "queries": [
+     "諾亞 飛鏢獲勝",
+     "藝俊 飛鏢第一"
+    ]
+   }
+  },
+  {
+   "start": 7600,
+   "ko": "밤비가 어떤 상황에도 다트를 탓하지 않는다더니 다트를 거꾸로 잡았다고 한다",
+   "ja": {
+    "summary": "バンビは絶対にダーツのせいにしないと言っていたのに、逆向きに持っていたと話す",
+    "keywords": [
+     "ダーツ",
+     "言い訳"
+    ],
+    "queries": [
+     "バンビ ダーツ 逆",
+     "バンビ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "After declaring he’d never blame the darts, Bamby claims he accidentally held them backwards",
+    "keywords": [
+     "darts",
+     "excuse",
+     "backwards"
+    ],
+    "queries": [
+     "Bamby darts backwards",
+     "Bamby excuse"
+    ]
+   },
+   "tw": {
+    "summary": "斑比剛說絕不怪飛鏢，下一秒就說自己好像拿反了",
+    "keywords": [
+     "飛鏢",
+     "藉口",
+     "拿反"
+    ],
+    "queries": [
+     "斑比 飛鏢拿反",
+     "斑比 藉口"
+    ]
+   }
+  },
+  {
+   "start": 7760,
+   "ko": "밤비가 어릴 때 게임기 있는 집이 부러웠다며 마지막 게임으로 레이싱 토너먼트를 연다",
+   "ja": {
+    "summary": "バンビが子どもの頃にゲーム機のある家が羨ましかったと、最後にレーストーナメントを開く",
+    "keywords": [
+     "レーシング",
+     "ゲーム機",
+     "F1"
+    ],
+    "queries": [
+     "プレイブ レーシング",
+     "バンビ レーシング"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he envied kids with home arcade machines as a child, hosting a racing tournament as the finale",
+    "keywords": [
+     "racing game",
+     "arcade",
+     "F1"
+    ],
+    "queries": [
+     "PLAVE racing tournament",
+     "Bamby arcade"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說小時候很羨慕家裡有遊戲機的人，決定最後來辦場賽車錦標賽",
+    "keywords": [
+     "賽車",
+     "遊戲機",
+     "F1"
+    ],
+    "queries": [
+     "PLAVE 賽車錦標賽",
+     "斑比 賽車"
+    ]
+   }
+  },
+  {
+   "start": 7840,
+   "ko": "예준이 노아의 인형 뫄를 귀만 잡고 들어 버려서 하민이 놀란다",
+   "ja": {
+    "summary": "イェジュンがノアの人形ムァの耳だけを持ってしまい、ハミンが驚く",
+    "keywords": [
+     "ムァ",
+     "人形",
+     "耳"
+    ],
+    "queries": [
+     "ムァ 耳 持つ",
+     "ノア ムァ 置き忘れ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun casually picks up Noah’s plushie Muhmo by its ears, shocking Hamin",
+    "keywords": [
+     "Muhmo",
+     "plushie",
+     "ears"
+    ],
+    "queries": [
+     "Yejun holds Muhmo ears",
+     "Noah forgets Muhmo"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊直接揪著諾亞的玩偶Moa的耳朵提起來，讓河玟嚇了一跳",
+    "keywords": [
+     "Muhmo",
+     "玩偶",
+     "耳朵"
+    ],
+    "queries": [
+     "藝俊 揪Moa耳朵",
+     "諾亞 忘記Moa"
+    ]
+   }
+  },
+  {
+   "start": 8080,
+   "ko": "레이싱 예선에서 하민이 수동 기어인 줄 모르고 달린 밤비를 이기고 노아는 둘 다 못한다고 놀린다",
+   "ja": {
+    "summary": "レーシング予選でハミンがマニュアルギアと気づかず走ったバンビに勝ち、ノアが2人とも下手だと笑う",
+    "keywords": [
+     "レーシング",
+     "マニュアル",
+     "オートマ",
+     "予選"
+    ],
+    "queries": [
+     "バンビ オートマ じゃない",
+     "ハミン バンビ レーシング"
+    ]
+   },
+   "en": {
+    "summary": "Hamin beats Bamby who didn’t realize he was on manual gear, while Noah roasts both of them for driving terribly",
+    "keywords": [
+     "racing",
+     "manual gear",
+     "automatic"
+    ],
+    "queries": [
+     "Bamby manual gear",
+     "Noah roasts driving"
+    ]
+   },
+   "tw": {
+    "summary": "賽車預賽中河玟贏了沒發現自己是手排的斑比，諾亞吐槽兩人都開得很爛",
+    "keywords": [
+     "賽車",
+     "手排",
+     "自排",
+     "預賽"
+    ],
+    "queries": [
+     "斑比 不是自排",
+     "河玟 斑比 賽車"
+    ]
+   }
+  },
+  {
+   "start": 8470,
+   "ko": "준결승에서 노아가 코너에서 차가 돌아 예준에게 지고 예준이 운전을 잘한다는 칭찬을 받는다",
+   "ja": {
+    "summary": "準決勝でノアがカーブでスピンしてイェジュンに負け、イェジュンは運転が上手いと褒められる",
+    "keywords": [
+     "レーシング",
+     "準決勝",
+     "コーナー"
+    ],
+    "queries": [
+     "イェジュン ノア レーシング",
+     "イェジュン 運転上手"
+    ]
+   },
+   "en": {
+    "summary": "Noah spins out on a corner losing the semifinal to Yejun, who wins praise for his smooth driving",
+    "keywords": [
+     "racing",
+     "semifinal",
+     "cornering"
+    ],
+    "queries": [
+     "Yejun Noah racing",
+     "Yejun good driver"
+    ]
+   },
+   "tw": {
+    "summary": "準決賽中諾亞過彎打滑輸給藝俊，藝俊被誇獎開車技術很好",
+    "keywords": [
+     "賽車",
+     "準決賽",
+     "過彎"
+    ],
+    "queries": [
+     "藝俊 諾亞 賽車",
+     "藝俊 開車很穩"
+    ]
+   }
+  }
+ ]
+}

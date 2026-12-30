@@ -1,0 +1,1787 @@
+{
+ "videoId": "I05J9qhc8AM",
+ "date": "2026-07-07",
+ "episodes": [
+  {
+   "start": 290,
+   "ko": "작곡즈가 7월 7일 럭키데이를 맞아 두 배 이벤트라며 방송을 시작한다",
+   "ja": {
+    "summary": "作曲ズが7月7日のラッキーデーを迎え、2倍イベントだと言って配信を始める",
+    "keywords": [
+     "作曲ズ",
+     "ラッキーデー",
+     "7月7日",
+     "2倍イベント"
+    ],
+    "queries": [
+     "作曲ズ ラッキーデー",
+     "7月7日 2倍イベント"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio starts the live calling July 7 Lucky Day a double event",
+    "keywords": [
+     "composer line",
+     "Lucky Day",
+     "July 7",
+     "double event"
+    ],
+    "queries": [
+     "composer trio Lucky Day",
+     "July 7 double event"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組迎接7月7日幸運日，喊著雙倍活動開始直播",
+    "keywords": [
+     "作曲組",
+     "幸運日",
+     "7月7日",
+     "雙倍活動"
+    ],
+    "queries": [
+     "作曲組 幸運日",
+     "7月7日 雙倍活動"
+    ]
+   }
+  },
+  {
+   "start": 395,
+   "ko": "은호가 하민이 오자마자 매일 러닝하고 식단한다고 자랑했다고 하고 노아는 요즘 미모가 올랐다고 한다",
+   "ja": {
+    "summary": "ウノが、ハミンが来るなり毎日ランニングと食事管理をしているとアピールしたと話し、ノアは最近ビジュアルが上がったと言う",
+    "keywords": [
+     "ダイエット",
+     "ランニング",
+     "ビジュアル"
+    ],
+    "queries": [
+     "ハミン ダイエット アピール",
+     "ノア ハミン ビジュアル"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Hamin bragged about running and dieting daily as soon as he arrived, and Noah agrees his looks improved",
+    "keywords": [
+     "diet",
+     "running",
+     "visuals"
+    ],
+    "queries": [
+     "Hamin diet brag",
+     "Noah Hamin visuals"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說河玟一來就炫耀自己每天跑步跟飲控，諾亞也認同他最近顏值上升",
+    "keywords": [
+     "減肥",
+     "跑步",
+     "顏值"
+    ],
+    "queries": [
+     "河玟 減肥 炫耀",
+     "諾亞 河玟 顏值"
+    ]
+   }
+  },
+  {
+   "start": 450,
+   "ko": "노아가 자기가 다이어트를 시작하면 멤버들이 하나씩 따라 하는데 예준은 항상 일정하다고 한다",
+   "ja": {
+    "summary": "ノアが、自分がダイエットを始めるとメンバーが1人ずつ真似するのにイェジュンはいつも一定だと言う",
+    "keywords": [
+     "ダイエット",
+     "流行",
+     "オフシーズン"
+    ],
+    "queries": [
+     "ノア ダイエット 真似",
+     "イェジュン オフシーズンなし"
+    ]
+   },
+   "en": {
+    "summary": "Noah says the members copy him one by one whenever he starts dieting, while Yejun always stays the same",
+    "keywords": [
+     "diet",
+     "trend",
+     "off-season"
+    ],
+    "queries": [
+     "Noah diet copy",
+     "Yejun no off-season"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說只要自己開始減肥，成員就會一個個跟著做，只有藝俊總是保持不變",
+    "keywords": [
+     "減肥",
+     "流行",
+     "休賽期"
+    ],
+    "queries": [
+     "諾亞 減肥 模仿",
+     "藝俊 沒有休賽期"
+    ]
+   }
+  },
+  {
+   "start": 495,
+   "ko": "예준이 100칼로리 카레에 중독됐다며 한 놈만 팬다고 한다",
+   "ja": {
+    "summary": "イェジュンが100キロカロリーのカレーにハマっており、1つのものだけを食べ続けると言う",
+    "keywords": [
+     "100キロカロリーカレー",
+     "中毒",
+     "食事管理"
+    ],
+    "queries": [
+     "イェジュン 100キロカロリーカレー",
+     "イェジュン 一点集中"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he is addicted to 100-calorie curry and only sticks to one thing",
+    "keywords": [
+     "100-calorie curry",
+     "addiction",
+     "diet"
+    ],
+    "queries": [
+     "Yejun 100-calorie curry",
+     "Yejun sticks to one"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己對100卡咖哩上癮，只會專一吃同一種東西",
+    "keywords": [
+     "100卡咖哩",
+     "上癮",
+     "飲控"
+    ],
+    "queries": [
+     "藝俊 100卡咖哩",
+     "藝俊 專一吃"
+    ]
+   }
+  },
+  {
+   "start": 565,
+   "ko": "은호가 하루 종일 굶었다며 간헐떡이라는 떡 말장난을 하고 노아가 귀여운 척한다고 한다",
+   "ja": {
+    "summary": "ウノが一日中絶食したと言って「間欠的餅(カンヒョルトク)」という駄洒落を言い、ノアがぶりっ子だと言う",
+    "keywords": [
+     "間欠的断食",
+     "間欠的餅",
+     "駄洒落"
+    ],
+    "queries": [
+     "ウノ 間欠的餅",
+     "ウノ 餅 駄洒落"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he starved all day, makes a pun turning intermittent fasting into “intermittent tteok,” and Noah calls it acting cute",
+    "keywords": [
+     "intermittent fasting",
+     "pun",
+     "tteok",
+     "aegyo"
+    ],
+    "queries": [
+     "Eunho intermittent tteok",
+     "Eunho rice cake pun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己餓了一整天，講了「間歇性年糕」的諧音梗，諾亞吐槽他在裝可愛",
+    "keywords": [
+     "間歇性斷食",
+     "間歇性年糕",
+     "諧音梗"
+    ],
+    "queries": [
+     "銀虎 間歇性年糕",
+     "銀虎 年糕 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 610,
+   "ko": "은호가 이틀 동안 물만 마시는 단식을 해 봤는데 하루가 지나면 배고픈 생각도 안 든다고 한다",
+   "ja": {
+    "summary": "ウノが2日間水だけ飲む断食をしたことがあるが、1日経つと空腹感もなくなると話す",
+    "keywords": [
+     "断食",
+     "デトックス",
+     "水"
+    ],
+    "queries": [
+     "ウノ 2日間断食",
+     "ウノ ペットボトル 水"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares he once fasted on just water for two days and stopped feeling hungry after the first day",
+    "keywords": [
+     "fasting",
+     "detox",
+     "water"
+    ],
+    "queries": [
+     "Eunho two-day fast",
+     "Eunho water bottle"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享自己曾試過兩天只喝水斷食，過了一天後就不會覺得餓了",
+    "keywords": [
+     "斷食",
+     "排毒",
+     "水"
+    ],
+    "queries": [
+     "銀虎 兩天斷食",
+     "銀虎 寶特瓶 水"
+    ]
+   }
+  },
+  {
+   "start": 715,
+   "ko": "은호가 20일 동안 3.5kg을 뺐다고 해서 노아가 너무 많이 빠졌다고 걱정한다",
+   "ja": {
+    "summary": "ウノが20日間で3.5kg痩せたと言い、ノアが落ちすぎだと心配する",
+    "keywords": [
+     "ダイエット",
+     "3.5kg",
+     "カロリー計算"
+    ],
+    "queries": [
+     "ウノ 3.5kg",
+     "ウノ カロリー計算"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he lost 3.5kg in 20 days, making Noah worry he lost too much",
+    "keywords": [
+     "diet",
+     "3.5kg",
+     "calorie counting"
+    ],
+    "queries": [
+     "Eunho 3.5kg",
+     "Eunho calorie counting"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己在20天內瘦了3.5公斤，諾亞擔心他瘦太多",
+    "keywords": [
+     "減肥",
+     "3.5kg",
+     "計算熱量"
+    ],
+    "queries": [
+     "銀虎 3.5kg",
+     "銀虎 計算熱量"
+    ]
+   }
+  },
+  {
+   "start": 810,
+   "ko": "은호가 국밥을 먹을 때 밥은 윗부분만 긁어 먹고 뚜껑을 닫는다며 다이어트 비법을 말하자 노아가 그러면 늙는다고 한다",
+   "ja": {
+    "summary": "ウノがクッパを食べる時にご飯の上だけ削って蓋をするというダイエット法を話し、ノアがそれだと老けると止める",
+    "keywords": [
+     "クッパ",
+     "ダイエット",
+     "ご飯"
+    ],
+    "queries": [
+     "ウノ クッパ ダイエット",
+     "ウノ ご飯 上だけ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares his diet trick of scraping only the top layer of rice for gukbap, and Noah warns it will age him",
+    "keywords": [
+     "gukbap",
+     "diet",
+     "rice",
+     "aging"
+    ],
+    "queries": [
+     "Eunho gukbap diet",
+     "Eunho top of rice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享吃湯飯時只刮最上層飯就蓋起來的減肥法，諾亞勸他這樣會變老",
+    "keywords": [
+     "湯飯",
+     "減肥",
+     "白飯"
+    ],
+    "queries": [
+     "銀虎 湯飯 減肥",
+     "銀虎 白飯 最上層"
+    ]
+   }
+  },
+  {
+   "start": 865,
+   "ko": "노아가 먹고 싶은 걸 먹으면서 꾸준히 유지하는 예준처럼 살겠다고 한다",
+   "ja": {
+    "summary": "ノアが食べたいものを食べながらずっと維持しているイェジュンのように生きたいと言う",
+    "keywords": [
+     "継続",
+     "体重維持"
+    ],
+    "queries": [
+     "ノア ナム・イェジュンのように生きる",
+     "イェジュン 体重維持"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he wants to live like Yejun, who eats what he wants while consistently maintaining his weight",
+    "keywords": [
+     "consistency",
+     "weight maintenance"
+    ],
+    "queries": [
+     "Noah live like Yejun",
+     "Yejun steady weight"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說想像藝俊一樣生活，想吃的照吃卻能一直維持身材",
+    "keywords": [
+     "持續",
+     "維持體重"
+    ],
+    "queries": [
+     "諾亞 像南藝俊一樣生活",
+     "藝俊 穩定體重"
+    ]
+   }
+  },
+  {
+   "start": 990,
+   "ko": "은호가 목표 체중을 찍으면 갈 맛집을 다 찍어 놨다고 하고 예준은 매일 5km를 뛰면 간짜장을 매일 먹어도 된다고 한다",
+   "ja": {
+    "summary": "ウノが目標体重になったら行く美味しい店を全部チェックしてあると言い、イェジュンは毎日5km走ればカンジャジャンを毎日食べていいと言う",
+    "keywords": [
+     "グルメ",
+     "カンジャジャン",
+     "ランニング"
+    ],
+    "queries": [
+     "ウノ グルメ リスト",
+     "イェジュン カンジャジャン 5km"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he bookmarked restaurants for when he hits his goal weight, while Yejun says running 5km daily lets you eat ganjjajang every day",
+    "keywords": [
+     "restaurants",
+     "ganjjajang",
+     "running"
+    ],
+    "queries": [
+     "Eunho restaurant bookmarks",
+     "Yejun ganjjajang 5km"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說已經把達成目標體重後要去的美食店都標記好了，藝俊說每天跑5公里就能天天吃乾炸醬麵",
+    "keywords": [
+     "美食店",
+     "乾炸醬麵",
+     "跑步"
+    ],
+    "queries": [
+     "銀虎 美食店 地圖",
+     "藝俊 乾炸醬麵 5公里"
+    ]
+   }
+  },
+  {
+   "start": 1080,
+   "ko": "노아가 근육량을 늘리려는데 군것질을 끊었더니 오히려 2kg이 빠졌다고 한다",
+   "ja": {
+    "summary": "ノアが筋肉量を増やそうとしているのに間食をやめたら逆に2kg痩せてしまったと話す",
+    "keywords": [
+     "筋肉量",
+     "体脂肪率",
+     "腹筋",
+     "公約"
+    ],
+    "queries": [
+     "ノア 筋肉量 公約",
+     "ノア 2kg減"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he tried to gain muscle mass but accidentally lost 2kg after cutting out snacks",
+    "keywords": [
+     "muscle mass",
+     "body fat",
+     "abs",
+     "promise"
+    ],
+    "queries": [
+     "Noah muscle promise",
+     "Noah lost 2kg"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說想增加肌肉量，結果戒掉零食後反而瘦了2公斤",
+    "keywords": [
+     "肌肉量",
+     "體脂率",
+     "腹肌",
+     "公約"
+    ],
+    "queries": [
+     "諾亞 肌肉量 公約",
+     "諾亞 瘦了2公斤"
+    ]
+   }
+  },
+  {
+   "start": 1200,
+   "ko": "예준이 아직은 돼지팩이라며 8월 1일까지 희미한 복근을 만들겠다고 한다",
+   "ja": {
+    "summary": "イェジュンが今はまだ「豚パック」だと言い、8月1日までにうっすら腹筋を作ると言う",
+    "keywords": [
+     "腹筋",
+     "豚パック",
+     "公約",
+     "プランク"
+    ],
+    "queries": [
+     "イェジュン 豚パック",
+     "イェジュン うっすら腹筋"
+    ]
+   },
+   "en": {
+    "summary": "Yejun jokes he still has a “pig pack” and vows to get faint abs by August 1",
+    "keywords": [
+     "abs",
+     "pig pack",
+     "promise",
+     "workout"
+    ],
+    "queries": [
+     "Yejun pig pack",
+     "Yejun faint abs"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說現在還是「豬肚肌」，發誓在8月1日前練出若隱若現的腹肌",
+    "keywords": [
+     "腹肌",
+     "豬肚肌",
+     "公約",
+     "健身"
+    ],
+    "queries": [
+     "藝俊 豬肚肌",
+     "藝俊 隱約腹肌"
+    ]
+   }
+  },
+  {
+   "start": 1332,
+   "ko": "밤비가 안무 연습 중에 옷을 벗고 주변이 보는지 살피며 가슴에 힘을 준다고 폭로한다",
+   "ja": {
+    "summary": "ノアとウノが、バンビがダンス練習中に服を脱いで周りが見ているか確認しながら胸に力を入れていると暴露する",
+    "keywords": [
+     "ボディチェック",
+     "練習室",
+     "筋肉自慢"
+    ],
+    "queries": [
+     "バンビ 練習室 服脱ぐ",
+     "バンビ 胸 筋肉"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho expose Bamby for taking off his shirt during dance practice and flexing his chest while checking if people are watching",
+    "keywords": [
+     "body check",
+     "practice room",
+     "flexing"
+    ],
+    "queries": [
+     "Bamby practice room shirtless",
+     "Bamby flexing chest"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎爆料斑比在練舞時會脫掉上衣，邊偷看周圍有沒有人在看邊用力擠胸肌",
+    "keywords": [
+     "檢視身材",
+     "練習室",
+     "炫耀肌肉"
+    ],
+    "queries": [
+     "斑比 練習室 脫衣",
+     "斑比 胸肌 用力"
+    ]
+   }
+  },
+  {
+   "start": 1375,
+   "ko": "노아가 거북이 같던 밤비의 등이 자기가 하라는 운동을 하고 예뻐졌다고 한다",
+   "ja": {
+    "summary": "ノアが、亀のようだったバンビの背中が自分の勧めた運動をして綺麗になったと言う",
+    "keywords": [
+     "亀",
+     "脊柱起立筋",
+     "ティラノサウルス"
+    ],
+    "queries": [
+     "バンビ 背中 亀",
+     "ノア バンビ 綺麗になった"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Bamby’s back used to look like a turtle or T-Rex but got prettier after doing the workouts he recommended",
+    "keywords": [
+     "turtle",
+     "back muscles",
+     "T-Rex"
+    ],
+    "queries": [
+     "Bamby turtle back",
+     "Noah Bamby body prettier"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說原本像烏龜一樣的斑比背部，做了自己推薦的運動後變漂亮了",
+    "keywords": [
+     "烏龜",
+     "豎脊肌",
+     "暴龍"
+    ],
+    "queries": [
+     "斑比 背部 烏龜",
+     "諾亞 斑比 變漂亮"
+    ]
+   }
+  },
+  {
+   "start": 1500,
+   "ko": "노아는 하루에 디저트를 두 번씩 매일 먹을 수 있다고 하고 은호는 그 칼로리면 제육덮밥을 더 먹겠다고 한다",
+   "ja": {
+    "summary": "ノアは毎日1日2デザートいけると言い、ウノはそのカロリーなら豚肉炒め丼(チェユクトッパプ)をもう1杯食べると言う",
+    "keywords": [
+     "デザート",
+     "塩パン",
+     "豚肉炒め丼"
+    ],
+    "queries": [
+     "ノア 1日2デザート",
+     "ウノ デザート 興味なし"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he can eat two desserts every single day, while Eunho says he’d rather eat spicy pork rice with those calories",
+    "keywords": [
+     "dessert",
+     "salt bread",
+     "spicy pork"
+    ],
+    "queries": [
+     "Noah two desserts a day",
+     "Eunho no interest in dessert"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己每天都能吃兩次甜點，銀虎卻說那個熱量不如多吃一碗辣炒豬肉蓋飯",
+    "keywords": [
+     "甜點",
+     "鹽可頌",
+     "辣炒豬肉蓋飯"
+    ],
+    "queries": [
+     "諾亞 一天兩甜點",
+     "銀虎 甜點 沒興趣"
+    ]
+   }
+  },
+  {
+   "start": 1625,
+   "ko": "작곡즈가 다음 앨범을 과감하게 스포하는데 은호만 이해하지 못한다",
+   "ja": {
+    "summary": "作曲ズが次のアルバムを大胆にスポするが、ウノだけ理解できていない",
+    "keywords": [
+     "スポ",
+     "アルバム",
+     "作曲ズ"
+    ],
+    "queries": [
+     "ノア 大胆 スポ",
+     "ウノ スポ 理解できない"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio drops a bold spoiler for the next album, and only Eunho fails to understand it",
+    "keywords": [
+     "spoiler",
+     "album",
+     "composer line"
+    ],
+    "queries": [
+     "Noah bold spoiler",
+     "Eunho doesn’t get spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組大膽爆雷下一張專輯，只有銀虎聽不懂",
+    "keywords": [
+     "爆雷",
+     "專輯",
+     "作曲組"
+    ],
+    "queries": [
+     "諾亞 大膽爆雷",
+     "銀虎 聽不懂爆雷"
+    ]
+   }
+  },
+  {
+   "start": 1720,
+   "ko": "노아와 은호가 작곡즈 작업이 잘되는 비결은 티키타카라고 한다",
+   "ja": {
+    "summary": "ノアとウノが作曲ズの作業がうまくいく秘訣は掛け合い(ティキタカ)だと話す",
+    "keywords": [
+     "作曲ズ",
+     "掛け合い",
+     "作業秘訣"
+    ],
+    "queries": [
+     "作曲ズ 作業秘訣",
+     "ノア ティキと言えばタカ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho say the secret to the composer trio’s successful work is their great back-and-forth chemistry",
+    "keywords": [
+     "composer line",
+     "chemistry",
+     "teamwork",
+     "tip"
+    ],
+    "queries": [
+     "composer trio teamwork secret",
+     "Noah tiki-taka"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎說作曲組工作順利的秘訣是絕佳的默契接梗(Tiki-taka)",
+    "keywords": [
+     "作曲組",
+     "默契",
+     "工作秘訣"
+    ],
+    "queries": [
+     "作曲組 工作秘訣",
+     "諾亞 接梗默契"
+    ]
+   }
+  },
+  {
+   "start": 1800,
+   "ko": "작곡즈가 어제 네 시간 넘게 작업하다가 가사가 안 나와서 포기했다고 한다",
+   "ja": {
+    "summary": "作曲ズが昨日4時間以上作業したのに歌詞が出てこず諦めたと話す",
+    "keywords": [
+     "作詞",
+     "スランプ",
+     "作業室",
+     "諦め"
+    ],
+    "queries": [
+     "作曲ズ 作業 諦め",
+     "ウノ 歌詞 出ない"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio says they gave up yesterday after working over four hours because the lyrics wouldn’t come out",
+    "keywords": [
+     "lyrics",
+     "slump",
+     "studio",
+     "give up"
+    ],
+    "queries": [
+     "composer line gave up working",
+     "Eunho stuck on lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組說昨天工作了超過四小時，但因為寫不出歌詞就放棄了",
+    "keywords": [
+     "作詞",
+     "撞牆期",
+     "工作室",
+     "放棄"
+    ],
+    "queries": [
+     "作曲組 工作放棄",
+     "銀虎 寫不出歌詞"
+    ]
+   }
+  },
+  {
+   "start": 1935,
+   "ko": "예준이 플리에게 듣고 싶은 노래 주제를 물어보고 청량과 이별이 많이 나온다",
+   "ja": {
+    "summary": "イェジュンがPLLIに聴きたい曲のテーマを聞き、爽やか系や別れの曲が多く挙がる",
+    "keywords": [
+     "歌詞テーマ",
+     "別れの曲",
+     "爽やか",
+     "東洋風"
+    ],
+    "queries": [
+     "イェジュン 聴きたい曲 テーマ",
+     "ノア 別れの曲"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks PLLI what song themes they want to hear, and refreshing songs and breakup songs come up a lot",
+    "keywords": [
+     "lyric theme",
+     "breakup song",
+     "refreshing",
+     "Korean style"
+    ],
+    "queries": [
+     "Yejun song theme ideas",
+     "Noah breakup song"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊問PLLI想聽什麼歌曲主題，大家紛紛提出清爽風和離別歌",
+    "keywords": [
+     "歌詞主題",
+     "離別歌",
+     "清爽",
+     "東洋風"
+    ],
+    "queries": [
+     "藝俊 想聽的歌 主題",
+     "諾亞 離別歌"
+    ]
+   }
+  },
+  {
+   "start": 2100,
+   "ko": "은호와 노아가 버블에서 쓴 우히히 슬퍼를 직접 음성으로 보여 준다",
+   "ja": {
+    "summary": "ウノとノアがBubbleで使った「ウヒヒ 悲しい」を直接ボイスで披露する",
+    "keywords": [
+     "ウヒヒ悲しい",
+     "バブル",
+     "流行語"
+    ],
+    "queries": [
+     "ウノ ウヒヒ 悲しい",
+     "ノア ウヒヒ 悲しい"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah act out “uhihi sad,” which they used on Bubble, with their own voices",
+    "keywords": [
+     "uhihi sad",
+     "Bubble",
+     "catchphrase"
+    ],
+    "queries": [
+     "Eunho uhihi sad",
+     "Noah uhihi sad"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞親自用聲音示範在Bubble用過的「嗚嘻嘻 難過」",
+    "keywords": [
+     "嗚嘻嘻難過",
+     "Bubble",
+     "流行語"
+    ],
+    "queries": [
+     "銀虎 嗚嘻嘻 難過",
+     "諾亞 嗚嘻嘻 難過"
+    ]
+   }
+  },
+  {
+   "start": 2240,
+   "ko": "은호가 작업이 안 풀렸다고 하자 플리들이 예상보다 진지하게 위로해 줘서 놀랐다고 한다",
+   "ja": {
+    "summary": "ウノが作業がうまくいかなかったと言うと、PLLIたちが予想以上に真剣に慰めてくれて驚いたと話す",
+    "keywords": [
+     "バブル",
+     "慰め",
+     "PLAVE"
+    ],
+    "queries": [
+     "ウノ PLAVE 慰め",
+     "ウノ 作業 うまくいかない"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he was surprised when PLLI comforted him much more seriously than expected after he said work wasn’t going well",
+    "keywords": [
+     "Bubble",
+     "comfort",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho PLLI comfort",
+     "Eunho work not going well"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說他講工作不順利後，PLLI比預期中還要認真安慰他，讓他嚇了一跳",
+    "keywords": [
+     "Bubble",
+     "安慰",
+     "PLLI"
+    ],
+    "queries": [
+     "銀虎 PLLI 安慰",
+     "銀虎 工作不順利"
+    ]
+   }
+  },
+  {
+   "start": 2335,
+   "ko": "노아와 은호가 화면을 뚫고 나오는 예준의 니가 좋아 챌린지를 보고 아무나 하는 게 아니라고 감탄한다",
+   "ja": {
+    "summary": "画面を突き抜けてくるイェジュンの「ニガ・チョア(君が好き)」チャレンジを見たノアとウノが、誰にでもできることではないと感心する",
+    "keywords": [
+     "ニガ・チョア",
+     "チャレンジ",
+     "画面突き抜け"
+    ],
+    "queries": [
+     "イェジュン ニガ・チョア チャレンジ",
+     "ナム・イェジュン 誰にでもできない"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho admire Yejun’s “I Like You” challenge that breaks through the screen, saying not just anyone can do it",
+    "keywords": [
+     "I Like You",
+     "challenge",
+     "screen",
+     "talent"
+    ],
+    "queries": [
+     "Yejun I Like You challenge",
+     "Nam Yejun not anyone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎看了藝俊彷彿穿透螢幕的「我喜歡你」挑戰後，驚嘆不是誰都能做到",
+    "keywords": [
+     "我喜歡你",
+     "挑戰",
+     "穿透螢幕"
+    ],
+    "queries": [
+     "藝俊 我喜歡你 挑戰",
+     "南藝俊 不是誰都能做到"
+    ]
+   }
+  },
+  {
+   "start": 2400,
+   "ko": "예준이 니가 좋아 챌린지를 다시 보면 내면이 다칠 것 같아서 한 번밖에 안 봤다고 한다",
+   "ja": {
+    "summary": "イェジュンが「ニガ・チョア(君が好き)」チャレンジをもう一度見たら内面が傷つきそうで、1回しか見ていないと話す",
+    "keywords": [
+     "ニガ・チョア",
+     "チャレンジ",
+     "内面",
+     "1回"
+    ],
+    "queries": [
+     "イェジュン 内面 傷つく",
+     "イェジュン 1回しか見てない"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he only watched his “I Like You” challenge once because watching it again might hurt his inner self",
+    "keywords": [
+     "I Like You",
+     "challenge",
+     "inner self",
+     "once"
+    ],
+    "queries": [
+     "Yejun hurt inner self",
+     "Yejun watched once"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說「我喜歡你」挑戰再看一次感覺內心會受傷，所以只看了一次",
+    "keywords": [
+     "我喜歡你",
+     "挑戰",
+     "內心",
+     "一次"
+    ],
+    "queries": [
+     "藝俊 內心受傷",
+     "藝俊 只看一次"
+    ]
+   }
+  },
+  {
+   "start": 2544,
+   "ko": "예준이 은호를 보면서 니가 좋아를 하자 은호가 누우면 생각날 것 같다고 괴로워한다",
+   "ja": {
+    "summary": "イェジュンがウノを見ながら「ニガ・チョア(君が好き)」をやると、ウノが横になったら思い出しそうだと苦しむ",
+    "keywords": [
+     "ニガ・チョア",
+     "セルフカメラ"
+    ],
+    "queries": [
+     "イェジュン ウノ ニガ・チョア",
+     "ウノ 横になったら思い出す"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun does “I Like You” looking right at Eunho, Eunho agonizes that it will pop into his head when he lies down",
+    "keywords": [
+     "I Like You",
+     "self-cam"
+    ],
+    "queries": [
+     "Yejun Eunho I Like You",
+     "Eunho pop up lying down"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊看著銀虎跳「我喜歡你」，銀虎痛苦地說等一下躺下來可能會想到",
+    "keywords": [
+     "我喜歡你",
+     "自拍鏡頭"
+    ],
+    "queries": [
+     "藝俊 銀虎 我喜歡你",
+     "銀虎 躺下會想到"
+    ]
+   }
+  },
+  {
+   "start": 2640,
+   "ko": "은호와 노아도 니가 좋아 챌린지에 도전하지만 예준은 못 이긴다고 한다",
+   "ja": {
+    "summary": "ウノとノアも「ニガ・チョア(君が好き)」チャレンジに挑戦するが、イェジュンには勝てないと言う",
+    "keywords": [
+     "ニガ・チョア",
+     "チャレンジ",
+     "無表情"
+    ],
+    "queries": [
+     "ノア ニガ・チョア チャレンジ",
+     "ウノ ニガ・チョア チャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah also try the “I Like You” challenge, saying they can’t beat Yejun",
+    "keywords": [
+     "I Like You",
+     "challenge",
+     "poker face"
+    ],
+    "queries": [
+     "Noah I Like You challenge",
+     "Eunho I Like You challenge"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞也挑戰「我喜歡你」，但說贏不了藝俊",
+    "keywords": [
+     "我喜歡你",
+     "挑戰",
+     "面無表情"
+    ],
+    "queries": [
+     "諾亞 我喜歡你 挑戰",
+     "銀虎 我喜歡你 挑戰"
+    ]
+   }
+  },
+  {
+   "start": 2920,
+   "ko": "작곡즈가 랜덤 플레이 챌린지로 에이티즈의 배드를 배우며 섹시한 표정을 따라 한다",
+   "ja": {
+    "summary": "作曲ズがランダムプレイチャレンジでATEEZの「BAD」を覚え、セクシーな表情を真似する",
+    "keywords": [
+     "ランダムプレイチャレンジ",
+     "BAD",
+     "ATEEZ",
+     "表情"
+    ],
+    "queries": [
+     "作曲ズ ATEEZ BAD",
+     "作曲ズ ランダムプレイチャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio learns ATEEZ’s “BAD” for the random play challenge and imitates its sexy expressions",
+    "keywords": [
+     "random play challenge",
+     "BAD",
+     "ATEEZ",
+     "expression"
+    ],
+    "queries": [
+     "composer line ATEEZ BAD",
+     "composer trio random play challenge"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組在隨機舞蹈挑戰中學習ATEEZ的《BAD》，並模仿性感的表情",
+    "keywords": [
+     "隨機舞蹈挑戰",
+     "BAD",
+     "ATEEZ",
+     "表情"
+    ],
+    "queries": [
+     "作曲組 ATEEZ BAD",
+     "作曲組 隨機舞蹈挑戰"
+    ]
+   }
+  },
+  {
+   "start": 3060,
+   "ko": "작곡즈가 보이넥스트도어의 바이럴 안무가 안 외워져 애를 먹는다",
+   "ja": {
+    "summary": "作曲ズがBOYNEXTDOORの「VIRAL」の振り付けをなかなか覚えられず苦戦する",
+    "keywords": [
+     "ランダムプレイチャレンジ",
+     "BOYNEXTDOOR",
+     "VIRAL",
+     "振り付け"
+    ],
+    "queries": [
+     "作曲ズ VIRAL",
+     "作曲ズ BOYNEXTDOOR"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio struggles to memorize the choreography for BOYNEXTDOOR’s “VIRAL”",
+    "keywords": [
+     "random play challenge",
+     "BOYNEXTDOOR",
+     "VIRAL",
+     "choreography"
+    ],
+    "queries": [
+     "composer line VIRAL",
+     "composer trio BOYNEXTDOOR"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組背不起BOYNEXTDOOR的《VIRAL》編舞而吃盡苦頭",
+    "keywords": [
+     "隨機舞蹈挑戰",
+     "BOYNEXTDOOR",
+     "VIRAL",
+     "編舞"
+    ],
+    "queries": [
+     "作曲組 VIRAL",
+     "作曲組 BOYNEXTDOOR"
+    ]
+   }
+  },
+  {
+   "start": 3384,
+   "ko": "작곡즈가 갓세븐의 하지하지마 안무를 배워서 춘다",
+   "ja": {
+    "summary": "作曲ズがGOT7の「Stop stop it(ハジハジマ)」の振り付けを覚えて踊る",
+    "keywords": [
+     "ランダムプレイチャレンジ",
+     "ハジハジマ",
+     "GOT7",
+     "振り付け"
+    ],
+    "queries": [
+     "作曲ズ ハジハジマ チャレンジ",
+     "作曲ズ GOT7"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio learns and dances the choreography for GOT7’s “Stop stop it”",
+    "keywords": [
+     "random play challenge",
+     "Stop stop it",
+     "GOT7",
+     "choreography"
+    ],
+    "queries": [
+     "composer line Stop stop it",
+     "composer trio GOT7"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組學習並跳起GOT7的《Stop stop it》編舞",
+    "keywords": [
+     "隨機舞蹈挑戰",
+     "Stop stop it",
+     "GOT7",
+     "編舞"
+    ],
+    "queries": [
+     "作曲組 Stop stop it 挑戰",
+     "作曲組 GOT7"
+    ]
+   }
+  },
+  {
+   "start": 3530,
+   "ko": "한 호흡 챌린지로 아일랜드를 부르는데 노아가 숨만 안 쉬면 되는 줄 알고 음을 끊는다",
+   "ja": {
+    "summary": "一息チャレンジで「Island」を歌うが、ノアは息さえ吸わなければいいと思い込んで音を切ってしまう",
+    "keywords": [
+     "一息チャレンジ",
+     "Island",
+     "ロック唱法"
+    ],
+    "queries": [
+     "作曲ズ 一息チャレンジ",
+     "ノア 息さえ吸わなければ"
+    ]
+   },
+   "en": {
+    "summary": "In the one-breath challenge singing “Island,” Noah cuts off the notes thinking he just can’t breathe",
+    "keywords": [
+     "one-breath challenge",
+     "Island",
+     "lock technique"
+    ],
+    "queries": [
+     "composer line one-breath challenge",
+     "Noah just hold breath"
+    ]
+   },
+   "tw": {
+    "summary": "在「一口氣挑戰」唱《Island》時，諾亞以為只要不吸氣就行，結果把音斷掉了",
+    "keywords": [
+     "一口氣挑戰",
+     "Island",
+     "鎖喉唱法"
+    ],
+    "queries": [
+     "作曲組 一口氣挑戰",
+     "諾亞 只要不吸氣"
+    ]
+   }
+  },
+  {
+   "start": 3930,
+   "ko": "은호가 모기 같은 소리로 숨을 아끼며 부르다가 자기 소리가 웃겨서 자꾸 실패한다",
+   "ja": {
+    "summary": "ウノが蚊のような声で息を温存しながら歌うが、自分の声が面白すぎて何度も失敗する",
+    "keywords": [
+     "一息チャレンジ",
+     "蚊唱法",
+     "笑い我慢"
+    ],
+    "queries": [
+     "ウノ 蚊唱法",
+     "ウノ 一息チャレンジ 笑い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho saves his breath singing in a mosquito-like voice but keeps failing because he finds his own voice hilarious",
+    "keywords": [
+     "one-breath challenge",
+     "mosquito voice",
+     "laughing"
+    ],
+    "queries": [
+     "Eunho mosquito voice",
+     "Eunho one-breath challenge laugh"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎用像蚊子一樣的聲音省氣唱歌，卻因為覺得自己聲音太好笑而屢屢失敗",
+    "keywords": [
+     "一口氣挑戰",
+     "蚊子唱法",
+     "忍笑"
+    ],
+    "queries": [
+     "銀虎 蚊子唱法",
+     "銀虎 一口氣挑戰 笑場"
+    ]
+   }
+  },
+  {
+   "start": 4200,
+   "ko": "노아가 잠금 창법으로 한 호흡에 아일랜드를 끝까지 부르고 마지막에 호흡이 남았다고 자랑한다",
+   "ja": {
+    "summary": "ノアがロック唱法で一息のまま「Island」を最後まで歌い切り、最後に息が余ったと自慢する",
+    "keywords": [
+     "一息チャレンジ",
+     "ロック唱法",
+     "呼吸",
+     "Island"
+    ],
+    "queries": [
+     "ノア ロック唱法",
+     "ノア 一息 成功"
+    ]
+   },
+   "en": {
+    "summary": "Noah sings “Island” all the way in one breath using his lock technique and brags he has breath left at the end",
+    "keywords": [
+     "one-breath challenge",
+     "lock technique",
+     "breath",
+     "Island"
+    ],
+    "queries": [
+     "Noah lock technique",
+     "Noah one-breath success"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用鎖喉唱法一口氣把《Island》唱完，還炫耀最後還有剩氣",
+    "keywords": [
+     "一口氣挑戰",
+     "鎖喉唱法",
+     "氣息",
+     "Island"
+    ],
+    "queries": [
+     "諾亞 鎖喉唱法",
+     "諾亞 一口氣成功"
+    ]
+   }
+  },
+  {
+   "start": 4456,
+   "ko": "노아가 스 발음에서 호흡이 빠진다며 예준에게 뒤쪽 길로 가라고 잠금 창법을 가르친다",
+   "ja": {
+    "summary": "ノアが「ス」の発音で息が漏れると指摘し、イェジュンに後ろの道を通るようロック唱法を教える",
+    "keywords": [
+     "ロック唱法",
+     "発音",
+     "呼吸",
+     "講義"
+    ],
+    "queries": [
+     "ノア 唱法 講義",
+     "イェジュン ロック唱法"
+    ]
+   },
+   "en": {
+    "summary": "Noah points out breath leaks on the “s” sound and teaches Yejun his lock technique",
+    "keywords": [
+     "lock technique",
+     "pronunciation",
+     "breath",
+     "lesson"
+    ],
+    "queries": [
+     "Noah vocal technique lesson",
+     "Yejun lock technique"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞指出發「s」的音會漏氣，並教藝俊用鎖喉唱法控制氣息",
+    "keywords": [
+     "鎖喉唱法",
+     "發音",
+     "氣息",
+     "教學"
+    ],
+    "queries": [
+     "諾亞 唱法教學",
+     "藝俊 鎖喉唱法"
+    ]
+   }
+  },
+  {
+   "start": 4660,
+   "ko": "노아가 한 호흡 챌린지로 목이 쉬어 신청곡을 쉰청곡이라고 하고 용각산을 찾는다",
+   "ja": {
+    "summary": "ノアが一息チャレンジで喉が嗄れ、リクエスト曲(シンチョンゴク)を「嗄れた曲(シンチョンゴク)」と言い間違えて龍角散を探す",
+    "keywords": [
+     "龍角散",
+     "喉",
+     "言い間違い",
+     "リクエスト曲"
+    ],
+    "queries": [
+     "ノア シンチョンゴク",
+     "作曲ズ 龍角散"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s throat goes hoarse from the one-breath challenge, so he puns “song request” into “hoarse song” and asks for Ryukakusan",
+    "keywords": [
+     "Ryukakusan",
+     "throat",
+     "slip of the tongue",
+     "song request"
+    ],
+    "queries": [
+     "Noah hoarse song request",
+     "composer trio Ryukakusan"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞因為一口氣挑戰嗓子啞了，把「申請曲」口誤講成「沙啞曲」並找龍角散",
+    "keywords": [
+     "龍角散",
+     "喉嚨",
+     "口誤",
+     "點歌"
+    ],
+    "queries": [
+     "諾亞 沙啞點歌",
+     "作曲組 龍角散"
+    ]
+   }
+  },
+  {
+   "start": 5011,
+   "ko": "작곡즈가 갓세븐의 하지하지마 후렴을 무반주로 파트를 나눠 부른다",
+   "ja": {
+    "summary": "作曲ズがGOT7の「Stop stop it(ハジハジマ)」のサビをアカペラでパート分けして歌う",
+    "keywords": [
+     "ハジハジマ",
+     "GOT7",
+     "一小節カラオケ",
+     "アカペラ"
+    ],
+    "queries": [
+     "作曲ズ ハジハジマ 歌",
+     "一小節カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio splits parts and sings the chorus of GOT7’s “Stop stop it” a cappella",
+    "keywords": [
+     "Stop stop it",
+     "GOT7",
+     "one-line karaoke",
+     "a cappella"
+    ],
+    "queries": [
+     "composer line Stop stop it singing",
+     "one-line karaoke"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組以清唱方式分部演唱GOT7《Stop stop it》的副歌",
+    "keywords": [
+     "Stop stop it",
+     "GOT7",
+     "一小節KTV",
+     "清唱"
+    ],
+    "queries": [
+     "作曲組 Stop stop it 演唱",
+     "一小節KTV"
+    ]
+   }
+  },
+  {
+   "start": 5440,
+   "ko": "작곡즈가 윤하의 태양물고기를 즉석에서 배워 한 명씩 부른다",
+   "ja": {
+    "summary": "作曲ズがユンナの「Sunfish(太陽魚)」をその場で覚えて1人ずつ歌う",
+    "keywords": [
+     "太陽魚",
+     "ユンナ",
+     "一小節カラオケ",
+     "カバー"
+    ],
+    "queries": [
+     "作曲ズ 太陽魚",
+     "ウノ 太陽魚"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio learns Younha’s “Sunfish” on the spot and takes turns singing it solo",
+    "keywords": [
+     "Sunfish",
+     "Younha",
+     "one-line karaoke",
+     "cover"
+    ],
+    "queries": [
+     "composer line Sunfish",
+     "Eunho Sunfish"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組現場學唱潤荷的《太陽魚》，並輪流獨唱",
+    "keywords": [
+     "太陽魚",
+     "潤荷",
+     "一小節KTV",
+     "翻唱"
+    ],
+    "queries": [
+     "作曲組 太陽魚",
+     "銀虎 太陽魚"
+    ]
+   }
+  },
+  {
+   "start": 5932,
+   "ko": "작곡즈가 성시경의 내게 오는 길을 파트를 나눠 부른다",
+   "ja": {
+    "summary": "作曲ズがソン・シギョンの「The Road to Me(僕に来る道)」をパート分けして歌う",
+    "keywords": [
+     "僕に来る道",
+     "ソン・シギョン",
+     "カバー",
+     "作曲ズ"
+    ],
+    "queries": [
+     "作曲ズ 僕に来る道",
+     "作曲ズ ソン・シギョン"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio splits parts and sings Sung Si-kyung’s “The Road to Me”",
+    "keywords": [
+     "The Road to Me",
+     "Sung Si-kyung",
+     "cover",
+     "composer line"
+    ],
+    "queries": [
+     "composer line The Road to Me",
+     "composer trio Sung Si-kyung"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組分部演唱成始璄的《走向我的路》",
+    "keywords": [
+     "走向我的路",
+     "成始璄",
+     "翻唱",
+     "作曲組"
+    ],
+    "queries": [
+     "作曲組 走向我的路",
+     "作曲組 成始璄"
+    ]
+   }
+  },
+  {
+   "start": 5933,
+   "ko": "작곡즈가 투모로우바이투게더의 노래를 흥얼거리고 은호는 최애의 최애 이후 수빈과 친해졌다고 한다",
+   "ja": {
+    "summary": "作曲ズがTOMORROW X TOGETHERの曲を口ずさみ、ウノは『推しの推し』以降スビンと仲良くなったと話す",
+    "keywords": [
+     "TXT",
+     "スビン",
+     "推しの推し",
+     "親交"
+    ],
+    "queries": [
+     "ウノ スビン 仲良し",
+     "ウノ TXT"
+    ]
+   },
+   "en": {
+    "summary": "The composer line hums a TOMORROW X TOGETHER song, and Eunho says he became friends with Soobin after “My Bias’s Bias”",
+    "keywords": [
+     "TXT",
+     "Soobin",
+     "friendship",
+     "composer line"
+    ],
+    "queries": [
+     "Eunho Soobin friends",
+     "Eunho TXT"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組哼唱TOMORROW X TOGETHER的歌，銀虎說上過《本命的本命》之後和秀彬變熟了",
+    "keywords": [
+     "TXT",
+     "秀彬",
+     "本命的本命",
+     "交情"
+    ],
+    "queries": [
+     "銀虎 秀彬 交情",
+     "銀虎 TXT"
+    ]
+   }
+  },
+  {
+   "start": 6231,
+   "ko": "노아가 요즘 파도 소리와 함께 듣는다며 플리에게 좋아하는 노래를 추천한다",
+   "ja": {
+    "summary": "ノアが最近波の音と一緒に聴いていると話し、PLLIにハンロロの「0+0」をおすすめする",
+    "keywords": [
+     "おすすめ曲",
+     "波の音",
+     "夜の海",
+     "0+0",
+     "ハンロロ"
+    ],
+    "queries": [
+     "ノア おすすめ曲 波の音",
+     "ノア 0+0"
+    ]
+   },
+   "en": {
+    "summary": "Noah recommends HANRORO’s “0+0” to PLLI, saying he listens to it with the sound of waves",
+    "keywords": [
+     "song recommendation",
+     "waves",
+     "night sea",
+     "0+0",
+     "HANRORO"
+    ],
+    "queries": [
+     "Noah song rec waves",
+     "Noah 0+0"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說最近會搭配海浪聲聽，並向PLLI推薦HANRORO的《0+0》",
+    "keywords": [
+     "推薦歌曲",
+     "海浪聲",
+     "夜海",
+     "0+0",
+     "HANRORO"
+    ],
+    "queries": [
+     "諾亞 推薦歌曲 海浪聲",
+     "諾亞 0+0"
+    ]
+   }
+  },
+  {
+   "start": 6520,
+   "ko": "작곡즈가 신청곡으로 한로로의 입춘을 부른다",
+   "ja": {
+    "summary": "作曲ズがリクエスト曲としてハンロロの「立春」を歌う",
+    "keywords": [
+     "立春",
+     "ハンロロ",
+     "カバー"
+    ],
+    "queries": [
+     "作曲ズ 立春",
+     "イェジュン 立春"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio sings HANRORO’s “Ipchun” as a requested song",
+    "keywords": [
+     "Ipchun",
+     "HANRORO",
+     "cover"
+    ],
+    "queries": [
+     "composer line Ipchun",
+     "Yejun Ipchun"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組應點歌要求演唱HANRORO的《立春》",
+    "keywords": [
+     "立春",
+     "HANRORO",
+     "翻唱"
+    ],
+    "queries": [
+     "作曲組 立春",
+     "藝俊 立春"
+    ]
+   }
+  },
+  {
+   "start": 6683,
+   "ko": "작곡즈가 샘김의 메이크업을 부른다",
+   "ja": {
+    "summary": "作曲ズがサム・キムの「Make Up」を歌う",
+    "keywords": [
+     "Make Up",
+     "サム・キム",
+     "カバー"
+    ],
+    "queries": [
+     "作曲ズ サム・キム Make Up",
+     "イェジュン Make Up"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio sings Sam Kim’s “Make Up”",
+    "keywords": [
+     "Make Up",
+     "Sam Kim",
+     "cover"
+    ],
+    "queries": [
+     "composer line Sam Kim Make Up",
+     "Yejun Make Up"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組演唱Sam Kim的《Make Up》",
+    "keywords": [
+     "Make Up",
+     "Sam Kim",
+     "翻唱"
+    ],
+    "queries": [
+     "作曲組 Sam Kim Make Up",
+     "藝俊 Make Up"
+    ]
+   }
+  },
+  {
+   "start": 6788,
+   "ko": "은호가 오토튠 방송 때 못 했던 태버의 치카를 작곡즈와 함께 배워서 부른다",
+   "ja": {
+    "summary": "ウノがオートチューン配信でできなかったTabberの「Chi-Ka」を作曲ズと一緒に覚えて歌う",
+    "keywords": [
+     "Chi-Ka",
+     "Tabber",
+     "DEAN",
+     "カバー"
+    ],
+    "queries": [
+     "作曲ズ Chi-Ka",
+     "ウノ Chi-Ka"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio learns and sings Tabber’s “Chi-Ka,” which Eunho couldn’t do during the auto-tune live",
+    "keywords": [
+     "Chi-Ka",
+     "Tabber",
+     "DEAN",
+     "cover"
+    ],
+    "queries": [
+     "composer line Chi-Ka",
+     "Eunho Chi-Ka"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和作曲組一起學唱他在Auto-Tune直播時沒能唱到的Tabber《Chi-Ka》",
+    "keywords": [
+     "Chi-Ka",
+     "Tabber",
+     "DEAN",
+     "翻唱"
+    ],
+    "queries": [
+     "作曲組 Chi-Ka",
+     "銀虎 Chi-Ka"
+    ]
+   }
+  },
+  {
+   "start": 7290,
+   "ko": "작곡즈가 코르티스의 레드레드에 중독됐다며 다 같이 부른다",
+   "ja": {
+    "summary": "作曲ズがCORTISの「REDRED」にハマっていると話し、みんなで歌う",
+    "keywords": [
+     "CORTIS",
+     "REDRED",
+     "カバー",
+     "ソルロンタン"
+    ],
+    "queries": [
+     "作曲ズ REDRED",
+     "ノア トガニ ソルロンタン"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio says they are addicted to CORTIS’s “REDRED” and sings it together",
+    "keywords": [
+     "CORTIS",
+     "REDRED",
+     "cover",
+     "ox knee soup"
+    ],
+    "queries": [
+     "composer line REDRED",
+     "Noah seolleongtang"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組說最近對CORTIS的《REDRED》上癮了，並一起合唱",
+    "keywords": [
+     "CORTIS",
+     "REDRED",
+     "翻唱",
+     "牛膝湯"
+    ],
+    "queries": [
+     "作曲組 REDRED",
+     "諾亞 牛膝湯"
+    ]
+   }
+  },
+  {
+   "start": 7591,
+   "ko": "엔딩에서 작업실 화분이 메리골드라는 말이 나와 여섯 번째 여름을 마지막 곡으로 고른다",
+   "ja": {
+    "summary": "エンディングで作業室の鉢植えがマリーゴールドだという話になり、最後の曲に「6番目の夏」を選ぶ",
+    "keywords": [
+     "マリーゴールド",
+     "鉢植え",
+     "6番目の夏",
+     "エンディング"
+    ],
+    "queries": [
+     "作曲ズ マリーゴールド 鉢植え",
+     "作曲ズ エンディング 6番目の夏"
+    ]
+   },
+   "en": {
+    "summary": "At the ending, they mention the studio plant is a marigold and pick “The 6th Summer” as the final song",
+    "keywords": [
+     "marigold",
+     "flowerpot",
+     "The 6th Summer",
+     "ending"
+    ],
+    "queries": [
+     "composer line marigold plant",
+     "composer trio ending 6th Summer"
+    ]
+   },
+   "tw": {
+    "summary": "結尾提到工作室的盆栽是萬壽菊，於是選了《第六個夏天》作為最後一首歌",
+    "keywords": [
+     "萬壽菊",
+     "盆栽",
+     "第六個夏天",
+     "結尾"
+    ],
+    "queries": [
+     "作曲組 萬壽菊 盆栽",
+     "作曲組 結尾 第六個夏天"
+    ]
+   }
+  }
+ ]
+}

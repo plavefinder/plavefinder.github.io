@@ -377,9 +377,9 @@
   },
   {
    "start": 1690,
-   "ko": "밤비가 자기 진행 점수를 4월이라서 40점이라고 하고 하민은 82점을 주며 갓난아기의 걸음마 같다고 한다",
+   "ko": "예준이 4월이라서 밤비의 진행 점수를 40점이라고 했고, 하민은 82점을 주며 갓난아기의 걸음마 같다고 한다",
    "ja": {
-    "summary": "バンビが自分の進行力を4月だから40点と言い、ハミンは82点をあげて褒める",
+    "summary": "イェジュンが4月だからとバンビの進行力を40点と言い、ハミンは82点をあげて赤ちゃんのよちよち歩きのようだと話す",
     "keywords": [
      "MC",
      "点数",
@@ -392,7 +392,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby recalls Yejun gave his hosting 40 points for April, and Hamin gives him 82 points with encouragement",
+    "summary": "Yejun scored Bamby’s hosting 40 because it’s April, and Hamin gives him 82, comparing it to a baby’s first steps",
     "keywords": [
      "MC",
      "score",
@@ -405,7 +405,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比提到藝俊因為四月給他主持功力打40分，河玟則給了82分並稱讚他的成長",
+    "summary": "藝俊因為現在是四月就給斑比的主持打40分，河玟則給82分，說像小嬰兒學走路一樣",
     "keywords": [
      "MC",
      "分數",

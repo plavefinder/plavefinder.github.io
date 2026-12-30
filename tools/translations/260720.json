@@ -1,0 +1,1772 @@
+{
+ "videoId": "5Vn9-DflIq0",
+ "date": "2026-07-20",
+ "episodes": [
+  {
+   "start": 340,
+   "ko": "월드컵 결승전 한우 내기에서 은호가 혼자 이기고 예준과 하민은 보다가 잠들었다",
+   "ja": {
+    "summary": "W杯決勝の韓牛賭けでウノが1人勝ちし、イェジュンとハミンは見ながら寝落ちした",
+    "keywords": [
+     "W杯",
+     "決勝",
+     "韓牛",
+     "賭け"
+    ],
+    "queries": [
+     "W杯 韓牛 賭け",
+     "ウノ 1人勝ち"
+    ]
+   },
+   "en": {
+    "summary": "Eunho wins the World Cup final Korean-beef bet solo while Yejun and Hamin fall asleep mid-match",
+    "keywords": [
+     "World Cup",
+     "final",
+     "Korean beef",
+     "bet"
+    ],
+    "queries": [
+     "World Cup beef bet",
+     "Eunho solo win"
+    ]
+   },
+   "tw": {
+    "summary": "世足決賽韓牛賭注由銀虎獨贏，藝俊和河玟則是看到睡著",
+    "keywords": [
+     "世足",
+     "決賽",
+     "韓牛",
+     "打賭"
+    ],
+    "queries": [
+     "世足韓牛賭注",
+     "銀虎 獨贏"
+    ]
+   }
+  },
+  {
+   "start": 470,
+   "ko": "은호가 메시와 야말이 20년 만에 결승에서 만난 이야기를 영화보다 더 영화 같다고 한다",
+   "ja": {
+    "summary": "ウノがメッシとヤマルが20年ぶりに決勝で再会した話を映画以上に映画みたいだと話す",
+    "keywords": [
+     "メッシ",
+     "ヤマル",
+     "W杯",
+     "サッカー"
+    ],
+    "queries": [
+     "ウノ メッシ ヤマル",
+     "ハミン メッシ ファン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Messi and Yamal meeting again in the final after 20 years feels more cinematic than a movie",
+    "keywords": [
+     "Messi",
+     "Yamal",
+     "World Cup",
+     "soccer"
+    ],
+    "queries": [
+     "Eunho Messi Yamal",
+     "Hamin Messi fan"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說梅西和亞馬爾時隔20年在決賽重逢的故事比電影還像電影",
+    "keywords": [
+     "梅西",
+     "亞馬爾",
+     "世足",
+     "足球"
+    ],
+    "queries": [
+     "銀虎 梅西 亞馬爾",
+     "河玟 梅西粉"
+    ]
+   }
+  },
+  {
+   "start": 600,
+   "ko": "하민과 은호가 월드컵 하프타임에 나온 저스틴 비버 무대에 소름이 돋았다고 한다",
+   "ja": {
+    "summary": "ハミンとウノがW杯ハーフタイムショーのジャスティン・ビーバーのステージに鳥肌が立ったと話す",
+    "keywords": [
+     "ジャスティン・ビーバー",
+     "ハーフタイム",
+     "W杯ハレルヤ"
+    ],
+    "queries": [
+     "ジャスティン・ビーバー ハーフタイムショー",
+     "W杯ハレルヤ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and Eunho say Justin Bieber’s World Cup halftime show gave them goosebumps",
+    "keywords": [
+     "Justin Bieber",
+     "halftime",
+     "World Cup Hallelujah"
+    ],
+    "queries": [
+     "Justin Bieber halftime show",
+     "World Cup Hallelujah"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和銀虎說世足中場秀上小賈斯汀的舞台讓他們起雞皮疙瘩",
+    "keywords": [
+     "小賈斯汀",
+     "中場秀",
+     "世足哈利路亞"
+    ],
+    "queries": [
+     "小賈斯汀 中場秀",
+     "世足哈利路亞"
+    ]
+   }
+  },
+  {
+   "start": 660,
+   "ko": "하민이 BTS의 다이너마이트 무대에 애국심이 차올랐다고 하자 은호가 뽕따를 좋아한다며 국뽕따 농담을 한다",
+   "ja": {
+    "summary": "ハミンがBTSの「Dynamite」で愛国心が湧いたと言うと、ウノがポンダ好きだと言って「ククポンダ」と駄洒落を言う",
+    "keywords": [
+     "BTS",
+     "Dynamite",
+     "愛国心",
+     "ポンダ"
+    ],
+    "queries": [
+     "ウノ ククポンダ",
+     "ハミン BTS ハーフタイム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says BTS’s “Dynamite” stirred his patriotism, and Eunho puns his love for Pongtta ice cream into “guk-ppongtta”",
+    "keywords": [
+     "BTS",
+     "Dynamite",
+     "patriotism",
+     "Pongtta"
+    ],
+    "queries": [
+     "Eunho gukppongtta",
+     "Hamin BTS halftime"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說看BTS的《Dynamite》激起愛國心，銀虎則開玩笑說自己最愛吃Pongtta冰棒",
+    "keywords": [
+     "BTS",
+     "Dynamite",
+     "愛國心",
+     "Pongtta"
+    ],
+    "queries": [
+     "銀虎 愛國心冰棒",
+     "河玟 BTS 中場秀"
+    ]
+   }
+  },
+  {
+   "start": 720,
+   "ko": "하민이 결승전을 보려고 새벽 3시에 뿌링클을 시켰는데 한 시간 반 뒤에 왔다고 한다",
+   "ja": {
+    "summary": "ハミンが決勝を見るために午前3時にプリンクルを頼んだが、1時間半後に届いたと言う",
+    "keywords": [
+     "プリンクル",
+     "チキン",
+     "明け方",
+     "W杯"
+    ],
+    "queries": [
+     "ハミン プリンクル",
+     "ハミン 午前3時 チキン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he ordered Bburinkle chicken at 3 a.m. for the final, and it arrived 90 minutes later",
+    "keywords": [
+     "Bburinkle",
+     "chicken",
+     "3am",
+     "World Cup"
+    ],
+    "queries": [
+     "Hamin Bburinkle",
+     "Hamin 3am chicken"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說為了看決賽凌晨3點叫了Bburinkle炸雞，結果一個半小時後才送到",
+    "keywords": [
+     "Bburinkle",
+     "炸雞",
+     "凌晨",
+     "世足"
+    ],
+    "queries": [
+     "河玟 Bburinkle",
+     "河玟 凌晨3點炸雞"
+    ]
+   }
+  },
+  {
+   "start": 760,
+   "ko": "은호가 애국심을 위해 냉동해 둔 슈넬치킨을 현역 맛으로 조리해 먹었다고 한다",
+   "ja": {
+    "summary": "ウノが愛国心のために冷凍しておいたシュネルチキンを現役味で調理して食べたと言う",
+    "keywords": [
+     "シュネルチキン",
+     "現役味",
+     "愛国心"
+    ],
+    "queries": [
+     "ウノ シュネルチキン",
+     "ウノ 現役味"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he cooked frozen Schnel Chicken in the “active duty” style for patriotism",
+    "keywords": [
+     "Schnel Chicken",
+     "active duty",
+     "patriotism"
+    ],
+    "queries": [
+     "Eunho Schnel Chicken",
+     "Eunho active duty"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說為了愛國心，把冷凍囤好的Schnel炸雞用「現役口味」煮來吃",
+    "keywords": [
+     "Schnel炸雞",
+     "現役口味",
+     "愛國心"
+    ],
+    "queries": [
+     "銀虎 Schnel炸雞",
+     "銀虎 現役口味"
+    ]
+   }
+  },
+  {
+   "start": 795,
+   "ko": "예준이 월드컵을 보며 냉장고에 있던 무생채만 안주로 먹었다고 놀림받는다",
+   "ja": {
+    "summary": "イェジュンがW杯を見ながら冷蔵庫にあった大根の和え物(ムセンチェ)だけをつまみにしたとからかわれる",
+    "keywords": [
+     "ムセンチェ",
+     "コーラ",
+     "W杯",
+     "つまみ"
+    ],
+    "queries": [
+     "イェジュン ムセンチェ",
+     "イェジュン ムセンチェ コーラ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun gets teased for eating only seasoned radish salad from the fridge with cola while watching the World Cup",
+    "keywords": [
+     "radish salad",
+     "cola",
+     "World Cup",
+     "snack"
+    ],
+    "queries": [
+     "Yejun radish salad",
+     "Yejun radish cola"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被虧看世足時竟然只拿冰箱裡的涼拌蘿蔔絲配可樂當下酒菜",
+    "keywords": [
+     "涼拌蘿蔔絲",
+     "可樂",
+     "世足",
+     "下酒菜"
+    ],
+    "queries": [
+     "藝俊 涼拌蘿蔔絲",
+     "藝俊 蘿蔔絲配可樂"
+    ]
+   }
+  },
+  {
+   "start": 880,
+   "ko": "예준이 쪼리의 발가락 끼우는 부분이 우는 것처럼 보여서 친구로 새 슬리퍼를 사 줬다고 한다",
+   "ja": {
+    "summary": "イェジュンがビーチサンダルの鼻緒が泣いているように見えて、友達として新しいスリッパを買ってあげたと言う",
+    "keywords": [
+     "ビーサン",
+     "スリッパ",
+     "友達"
+    ],
+    "queries": [
+     "イェジュン ビーサン 泣いてる",
+     "イェジュン 新しいスリッパ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says his flip-flop’s toe strap looked like it was crying, so he bought new slippers to be its friend",
+    "keywords": [
+     "flip-flop",
+     "slippers",
+     "friend"
+    ],
+    "queries": [
+     "Yejun crying flip-flop",
+     "Yejun new slippers"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說看到夾腳拖夾腳的地方好像在哭，所以買了一雙新拖鞋陪它當朋友",
+    "keywords": [
+     "夾腳拖",
+     "拖鞋",
+     "朋友"
+    ],
+    "queries": [
+     "藝俊 夾腳拖在哭",
+     "藝俊 新拖鞋"
+    ]
+   }
+  },
+  {
+   "start": 960,
+   "ko": "하민이 노아와 간 닭집에서 생닭발을 김치인 줄 알고 입에 넣었다고 한다",
+   "ja": {
+    "summary": "ハミンがノアと行った鶏料理屋で、生の鶏足をキムチと勘違いして口に入れたと言う",
+    "keywords": [
+     "生鶏足",
+     "キムチ",
+     "グルメ"
+    ],
+    "queries": [
+     "ハミン 生鶏足",
+     "ハミン ノア グルメ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he mistook raw chicken feet for kimchi and put one in his mouth at a chicken restaurant with Noah",
+    "keywords": [
+     "raw chicken feet",
+     "kimchi",
+     "restaurant"
+    ],
+    "queries": [
+     "Hamin raw chicken feet",
+     "Hamin Noah meal"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說和諾亞去吃烤雞店時，把生雞爪看成泡菜直接放進嘴裡",
+    "keywords": [
+     "生雞爪",
+     "泡菜",
+     "美食店"
+    ],
+    "queries": [
+     "河玟 生雞爪",
+     "河玟 諾亞 美食店"
+    ]
+   }
+  },
+  {
+   "start": 1070,
+   "ko": "은호가 번개 치는 새벽에 맨몸으로 나가 천둥소리에 맞춰 소리를 질렀다고 한다",
+   "ja": {
+    "summary": "ウノが雷の鳴る明け方に裸で外に出て、雷鳴に合わせて叫んだと言う",
+    "keywords": [
+     "雷",
+     "稲妻",
+     "明け方",
+     "叫ぶ"
+    ],
+    "queries": [
+     "ウノ 雷 裸",
+     "ウノ 雷 叫ぶ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he went outside shirtless during a thunderstorm at dawn and yelled along with the thunder",
+    "keywords": [
+     "thunder",
+     "lightning",
+     "dawn",
+     "yell"
+    ],
+    "queries": [
+     "Eunho shirtless thunder",
+     "Eunho yelling storm"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說在打雷閃電的凌晨光著身子衝出去，配合雷聲大喊",
+    "keywords": [
+     "打雷",
+     "閃電",
+     "凌晨",
+     "大叫"
+    ],
+    "queries": [
+     "銀虎 打雷光著身子",
+     "銀虎 雷聲大叫"
+    ]
+   }
+  },
+  {
+   "start": 1115,
+   "ko": "비 올 때 예준은 쪼리를 신고 은호는 김치전과 감자전이 애장템이라고 한다",
+   "ja": {
+    "summary": "雨の日にイェジュンはビーチサンダルを履き、ウノはキムチチヂミとジャガイモチヂミがお気に入りだという",
+    "keywords": [
+     "雨の日",
+     "ビーサン",
+     "キムチチヂミ",
+     "ジャガイモチヂミ"
+    ],
+    "queries": [
+     "イェジュン 雨の日 ビーサン",
+     "ウノ 雨の日 チヂミ"
+    ]
+   },
+   "en": {
+    "summary": "For rainy days, Yejun picks flip-flops while Eunho names kimchi pancakes and potato pancakes as his favorites",
+    "keywords": [
+     "rainy day",
+     "flip-flops",
+     "kimchi pancake",
+     "potato pancake"
+    ],
+    "queries": [
+     "Yejun rainy flip-flops",
+     "Eunho rainy pancakes"
+    ]
+   },
+   "tw": {
+    "summary": "下雨天藝俊喜歡穿夾腳拖，銀虎的愛用品則是泡菜煎餅和馬鈴薯煎餅",
+    "keywords": [
+     "下雨天",
+     "夾腳拖",
+     "泡菜煎餅",
+     "馬鈴薯煎餅"
+    ],
+    "queries": [
+     "藝俊 下雨夾腳拖",
+     "銀虎 下雨吃煎餅"
+    ]
+   }
+  },
+  {
+   "start": 1183,
+   "ko": "하민이 귀신이 안 나오는 공포 영화로 오펀 천사의 비밀을 추천한다",
+   "ja": {
+    "summary": "ハミンがお化けの出ないホラー映画として「エスター(Orphan)」をおすすめする",
+    "keywords": [
+     "ホラー映画",
+     "エスター",
+     "映画おすすめ"
+    ],
+    "queries": [
+     "ハミン ホラー映画 おすすめ",
+     "ハミン エスター"
+    ]
+   },
+   "en": {
+    "summary": "Hamin recommends “Orphan” as a horror movie without ghosts",
+    "keywords": [
+     "horror movie",
+     "Orphan",
+     "recommendation"
+    ],
+    "queries": [
+     "Hamin horror rec",
+     "Hamin Orphan"
+    ]
+   },
+   "tw": {
+    "summary": "河玟推薦沒有鬼的恐怖片《孤兒怨》",
+    "keywords": [
+     "恐怖片",
+     "孤兒怨",
+     "電影推薦"
+    ],
+    "queries": [
+     "河玟 恐怖片推薦",
+     "河玟 孤兒怨"
+    ]
+   }
+  },
+  {
+   "start": 1225,
+   "ko": "하민은 비 올 때 수중 축구가 생각나고 예준은 에어컨을 틀고 시원한 이불을 덮는 걸 좋아한다",
+   "ja": {
+    "summary": "ハミンは雨の日に水中サッカーを思い出し、イェジュンはエアコンをつけて涼しい布団にくるまるのが好きだと言う",
+    "keywords": [
+     "雨の日",
+     "水中サッカー",
+     "雨ラン",
+     "布団"
+    ],
+    "queries": [
+     "ハミン 水中サッカー",
+     "イェジュン 雨の日 布団"
+    ]
+   },
+   "en": {
+    "summary": "Rainy days remind Hamin of playing soccer in the rain, while Yejun loves AC and a cool blanket at home",
+    "keywords": [
+     "rainy day",
+     "rain soccer",
+     "rain run",
+     "blanket"
+    ],
+    "queries": [
+     "Hamin rain soccer",
+     "Yejun rainy blanket"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說下雨天會想到雨中踢球，藝俊則喜歡吹冷氣蓋涼被",
+    "keywords": [
+     "下雨天",
+     "雨中足球",
+     "雨中跑步",
+     "棉被"
+    ],
+    "queries": [
+     "河玟 雨中足球",
+     "藝俊 下雨蓋涼被"
+    ]
+   }
+  },
+  {
+   "start": 1310,
+   "ko": "밤비 생일 방송에서 춤추던 햄스터가 영혼이 없어 보였다며 다들 원리를 모르겠다고 한다",
+   "ja": {
+    "summary": "バンビの誕生日配信で踊っていたハムスターに魂がなさそうだったと言い、みんな仕組みが分からないと言う",
+    "keywords": [
+     "ハムスター",
+     "バンビ誕生日",
+     "ダンス",
+     "回し車"
+    ],
+    "queries": [
+     "バンビ 誕生日 ハムスター",
+     "ハムスター 魂ない"
+    ]
+   },
+   "en": {
+    "summary": "They joke the dancing hamster on Bamby’s birthday live looked soulless and say nobody knows how it works",
+    "keywords": [
+     "hamster",
+     "Bamby birthday",
+     "dance",
+     "wheel"
+    ],
+    "queries": [
+     "Bamby birthday hamster",
+     "soulless hamster"
+    ]
+   },
+   "tw": {
+    "summary": "大家笑說斑比生日直播裡跳舞的倉鼠看起來沒靈魂，也都不知道是怎麼運作的",
+    "keywords": [
+     "倉鼠",
+     "斑比生日",
+     "舞蹈",
+     "滾輪"
+    ],
+    "queries": [
+     "斑比 生日倉鼠",
+     "沒靈魂倉鼠"
+    ]
+   }
+  },
+  {
+   "start": 1430,
+   "ko": "오라면 촬영에서 예준이 먼저 컵라면을 뜯자 다들 따라 먹고 노아는 안 먹는 척하다가 들킨다",
+   "ja": {
+    "summary": "5人ラーメン(オラミョン)撮影でイェジュンが先にカップ麺を開けるとみんな真似し、ノアは食べないふりをしてバレる",
+    "keywords": [
+     "オラミョン",
+     "カップ麺",
+     "オッチャム",
+     "辛ラーメン"
+    ],
+    "queries": [
+     "PLAVE オラミョン",
+     "イェジュン カップ麺 スタート"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun opens a cup noodle first during their five-member shoot, everyone follows and Noah gets caught pretending not to eat",
+    "keywords": [
+     "five-member ramen",
+     "cup noodles",
+     "Ojjam",
+     "Shin Ramyun"
+    ],
+    "queries": [
+     "PLAVE cup noodles",
+     "Yejun starts ramen"
+    ]
+   },
+   "tw": {
+    "summary": "五人泡麵拍攝時藝俊先拆了一碗，大家跟著吃，諾亞裝不吃結果被抓包",
+    "keywords": [
+     "五人泡麵",
+     "泡麵",
+     "魷魚海鮮麵",
+     "辛泡麵"
+    ],
+    "queries": [
+     "PLAVE 五人泡麵",
+     "藝俊 先吃泡麵"
+    ]
+   }
+  },
+  {
+   "start": 1490,
+   "ko": "은호와 예준이 오징어 짬뽕은 작은 컵이 훨씬 맛있고 큰 컵과는 다른 라면이라고 한다",
+   "ja": {
+    "summary": "ウノとイェジュンがイカチャンポン(オッチャム)はミニカップの方がずっと美味しく、大カップとは別物だと言う",
+    "keywords": [
+     "オッチャム",
+     "イカチャンポン",
+     "カップ麺",
+     "ミニカップ"
+    ],
+    "queries": [
+     "オッチャム ミニ",
+     "イェジュン オッチャム 伝説"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Yejun insist small-cup Ojjam tastes way better and is basically a different ramen from the big cup",
+    "keywords": [
+     "Ojjam",
+     "cup noodles",
+     "small cup"
+    ],
+    "queries": [
+     "small Ojjam",
+     "Yejun Ojjam legend"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和藝俊堅持魷魚海鮮麵小碗的比較好吃，跟大碗的根本是不同泡麵",
+    "keywords": [
+     "魷魚海鮮麵",
+     "泡麵",
+     "小碗"
+    ],
+    "queries": [
+     "小碗魷魚海鮮麵",
+     "藝俊 魷魚海鮮麵傳說"
+    ]
+   }
+  },
+  {
+   "start": 1565,
+   "ko": "은호가 데뷔 전에는 컵라면이 간식이었는데 칼로리를 신경 쓰는 노아 때문에 죄책감이 든다고 한다",
+   "ja": {
+    "summary": "ウノがデビュー前はカップ麺はおやつだったのに、カロリーを気にするノアのせいで罪悪感を覚えると言う",
+    "keywords": [
+     "カップ麺",
+     "カロリー",
+     "おやつ"
+    ],
+    "queries": [
+     "ウノ カップ麺 おやつ",
+     "ウノ カップ麺 罪悪感"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says cup noodles used to be just a snack pre-debut, but Noah’s calorie talk makes him feel guilty now",
+    "keywords": [
+     "cup noodles",
+     "calories",
+     "snack"
+    ],
+    "queries": [
+     "Eunho ramen snack",
+     "Eunho ramen guilt"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說出道前泡麵只是點心，現在因為諾亞很在意熱量而產生罪惡感",
+    "keywords": [
+     "泡麵",
+     "熱量",
+     "點心"
+    ],
+    "queries": [
+     "銀虎 泡麵點心",
+     "銀虎 泡麵罪惡感"
+    ]
+   }
+  },
+  {
+   "start": 1665,
+   "ko": "은호가 라면은 면을 풀지 말고 끓여야 한다며 세 살 때부터 그렇게 먹었다고 하고 예준은 수란파라고 한다",
+   "ja": {
+    "summary": "ウノが麺はほぐさずに茹でるべきで3歳からそうしてきたと言い、イェジュンは半熟落とし卵派だと言う",
+    "keywords": [
+     "ラーメン",
+     "作り方",
+     "ポーチドエッグ",
+     "卵"
+    ],
+    "queries": [
+     "ウノ ラーメン 作り方",
+     "イェジュン ポーチドエッグ派"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he has cooked ramen without breaking the noodles since age three, while Yejun prefers poached-style eggs",
+    "keywords": [
+     "ramen",
+     "cooking tip",
+     "poached egg",
+     "egg"
+    ],
+    "queries": [
+     "Eunho ramen method",
+     "Yejun poached egg"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說泡麵不能攪散，他從三歲就這樣煮，藝俊則是水波蛋派",
+    "keywords": [
+     "泡麵",
+     "煮法",
+     "水波蛋",
+     "雞蛋"
+    ],
+    "queries": [
+     "銀虎 煮泡麵法",
+     "藝俊 水波蛋派"
+    ]
+   }
+  },
+  {
+   "start": 1875,
+   "ko": "은호가 밤비와 컵라면을 나눠 먹는데 밤비가 물을 선보다 많이 넣으라고 투정했다고 한다",
+   "ja": {
+    "summary": "ウノがバンビとカップ麺を分け合ったとき、バンビに線より多くお湯を入れろと駄々をこねられたと言う",
+    "keywords": [
+     "カップ麺",
+     "お湯の線",
+     "平壌冷麺"
+    ],
+    "queries": [
+     "ウノ バンビ カップ麺 お湯",
+     "バンビ お湯多め"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Bamby threw a fuss wanting water poured past the fill line when they shared cup noodles",
+    "keywords": [
+     "cup noodles",
+     "water line",
+     "naengmyeon"
+    ],
+    "queries": [
+     "Eunho Bamby noodle water",
+     "Bamby extra water"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說和斑比分吃泡麵時，斑比耍賴要他把水加超過水位線",
+    "keywords": [
+     "泡麵",
+     "水位線",
+     "平壤冷麵"
+    ],
+    "queries": [
+     "銀虎 斑比 泡麵水",
+     "斑比 水加很多"
+    ]
+   }
+  },
+  {
+   "start": 1928,
+   "ko": "스키스키테 메츠 커버가 공개된 뒤 은호와 노아가 조회수를 계속 새로고침했다고 한다",
+   "ja": {
+    "summary": "「好きすぎて滅！」カバー公開後、ウノとノアが再生回数をずっと更新し続けていたと言う",
+    "keywords": [
+     "好きすぎて滅",
+     "再生回数",
+     "カバー"
+    ],
+    "queries": [
+     "好きすぎて滅 再生回数",
+     "ウノ 再生回数 更新"
+    ]
+   },
+   "en": {
+    "summary": "After the “Sukisugite Metsu!” cover dropped, Eunho and Noah kept refreshing the view count nonstop",
+    "keywords": [
+     "Sukisugite Metsu",
+     "views",
+     "cover"
+    ],
+    "queries": [
+     "Sukisugite Metsu views",
+     "Eunho refresh views"
+    ]
+   },
+   "tw": {
+    "summary": "《好きすぎて滅！》翻唱公開後，銀虎和諾亞一直瘋狂重新整理看觀看數",
+    "keywords": [
+     "好きすぎて滅",
+     "觀看數",
+     "翻唱"
+    ],
+    "queries": [
+     "好きすぎて滅 觀看數",
+     "銀虎 刷觀看數"
+    ]
+   }
+  },
+  {
+   "start": 2250,
+   "ko": "은호가 스키스키테 메츠를 듣자마자 하민 노래라고 했고 하민이 안무도 같이 가르쳤다고 한다",
+   "ja": {
+    "summary": "ウノが「好きすぎて滅！」を聴くなりハミンの曲だと言い、ハミンが振り付けも一緒に教えたと言う",
+    "keywords": [
+     "好きすぎて滅",
+     "振り付け裏話"
+    ],
+    "queries": [
+     "ハミン 好きすぎて滅 先生",
+     "ウノ ハミン これお前の曲"
+    ]
+   },
+   "en": {
+    "summary": "Eunho called “Sukisugite Metsu!” Hamin’s song right after hearing it, and Hamin helped teach the choreography too",
+    "keywords": [
+     "Sukisugite Metsu",
+     "choreography"
+    ],
+    "queries": [
+     "Hamin dance teacher",
+     "Eunho Hamin song"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說一聽到《好きすぎて滅！》就覺得是河玟的歌，河玟也一起幫忙教了編舞",
+    "keywords": [
+     "好きすぎて滅",
+     "編舞"
+    ],
+    "queries": [
+     "河玟 舞蹈老師",
+     "銀虎 河玟的歌"
+    ]
+   }
+  },
+  {
+   "start": 2495,
+   "ko": "하민이 스키스키테 메츠의 기타 치는 동작을 검정고무신 느낌으로 즉석에서 바꿨다고 한다",
+   "ja": {
+    "summary": "ハミンが「好きすぎて滅！」のギターを弾く振り付けを「黒いゴム靴」風に即興で変えたと言う",
+    "keywords": [
+     "好きすぎて滅",
+     "黒いゴム靴",
+     "ギター"
+    ],
+    "queries": [
+     "ハミン 黒いゴム靴",
+     "ハミン ギター 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he improvised changing the guitar move in “Sukisugite Metsu!” into a “Black Rubber Shoes” vibe",
+    "keywords": [
+     "Sukisugite Metsu",
+     "Black Rubber Shoes",
+     "guitar"
+    ],
+    "queries": [
+     "Hamin Black Rubber Shoes",
+     "Hamin guitar move"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說把《好きすぎて滅！》裡彈吉他的動作即興改成了《黑色膠鞋》的感覺",
+    "keywords": [
+     "好きすぎて滅",
+     "黑色膠鞋",
+     "吉他"
+    ],
+    "queries": [
+     "河玟 黑色膠鞋",
+     "河玟 吉他動作"
+    ]
+   }
+  },
+  {
+   "start": 2550,
+   "ko": "하민이 스키스키테 메츠에서 예준의 새로운 면을 봤다며 컵라면만 있을 줄 알았다고 말장난한다",
+   "ja": {
+    "summary": "ハミンが「好きすぎて滅！」でイェジュンの新しい一面を見たと言い、カップラーメンだけかと思っていたと冗談を言う",
+    "keywords": [
+     "好きすぎて滅",
+     "カップラーメン",
+     "衣装"
+    ],
+    "queries": [
+     "イェジュン こんな一面があるとは",
+     "イェジュン たくあん 衣装"
+    ]
+   },
+   "en": {
+    "summary": "Hamin jokes he saw a new side of Yejun in “Sukisugite Metsu!” after thinking he only had cup noodles",
+    "keywords": [
+     "Sukisugite Metsu",
+     "cup noodles",
+     "outfit"
+    ],
+    "queries": [
+     "Yejun new side",
+     "Yejun pickled radish outfit"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說在《好きすぎて滅！》看到藝俊新的一面，開玩笑說還以為他只有泡麵",
+    "keywords": [
+     "好きすぎて滅",
+     "泡麵",
+     "服裝"
+    ],
+    "queries": [
+     "藝俊 竟有這面",
+     "藝俊 醃蘿蔔服裝"
+    ]
+   }
+  },
+  {
+   "start": 2700,
+   "ko": "스키스키테 메츠에서 밤비의 저음 랩이 스팸 전화 톤이라는 반응을 이야기한다",
+   "ja": {
+    "summary": "「好きすぎて滅！」でバンビの低音ラップが迷惑電話のトーンだと言われた反応について話す",
+    "keywords": [
+     "好きすぎて滅",
+     "バンビラップ",
+     "迷惑電話"
+    ],
+    "queries": [
+     "バンビ 迷惑電話 ラップ",
+     "バンビ 低音ラップ"
+    ]
+   },
+   "en": {
+    "summary": "They talk about fans calling Bamby’s low-toned rap in “Sukisugite Metsu!” a spam-call tone",
+    "keywords": [
+     "Sukisugite Metsu",
+     "Bamby rap",
+     "spam call"
+    ],
+    "queries": [
+     "Bamby spam call rap",
+     "Bamby low rap"
+    ]
+   },
+   "tw": {
+    "summary": "聊到在《好きすぎて滅！》裡，斑比的低音Rap被網友說是詐騙電話語氣的反應",
+    "keywords": [
+     "好きすぎて滅",
+     "斑比Rap",
+     "詐騙電話"
+    ],
+    "queries": [
+     "斑比 詐騙電話 Rap",
+     "斑比 低音Rap"
+    ]
+   }
+  },
+  {
+   "start": 2875,
+   "ko": "밤비가 누워서 연기할 때 멤버 네 명이 위에서 얼굴을 들이밀고 지켜봐서 NG가 많이 났다",
+   "ja": {
+    "summary": "バンビが寝そべって演技するとき、メンバー4人が上から顔を覗き込んでNGがたくさん出た",
+    "keywords": [
+     "好きすぎて滅",
+     "バンビ演技",
+     "NG",
+     "笑い我慢"
+    ],
+    "queries": [
+     "バンビ 寝そべり演技",
+     "バンビ ゴキブリの視線"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby acted lying down, the other four leaned over his face watching, causing tons of NG takes",
+    "keywords": [
+     "Sukisugite Metsu",
+     "Bamby acting",
+     "NG",
+     "laughing"
+    ],
+    "queries": [
+     "Bamby lying down acting",
+     "Bamby bug view"
+    ]
+   },
+   "tw": {
+    "summary": "斑比躺著演戲時，其他四名成員從上方把臉湊過來看，害他NG了好幾次",
+    "keywords": [
+     "好きすぎて滅",
+     "斑比演技",
+     "NG",
+     "忍笑"
+    ],
+    "queries": [
+     "斑比 躺著演戲",
+     "斑比 蟑螂視角"
+    ]
+   }
+  },
+  {
+   "start": 2975,
+   "ko": "은호가 스키스키테 메츠에서 오른손과 오른발이 같이 나가 80억 분의 1의 기적이라고 불린다",
+   "ja": {
+    "summary": "ウノが「好きすぎて滅！」で右手と右足が一緒に出てしまい、80億分の1の奇跡と呼ばれる",
+    "keywords": [
+     "好きすぎて滅",
+     "同じ手足"
+    ],
+    "queries": [
+     "ウノ 同じ手足",
+     "ウノ 80億分の1"
+    ]
+   },
+   "en": {
+    "summary": "Eunho steps with his right hand and right foot together in “Sukisugite Metsu!,” called a 1-in-8-billion miracle",
+    "keywords": [
+     "Sukisugite Metsu",
+     "same hand foot"
+    ],
+    "queries": [
+     "Eunho same hand foot",
+     "Eunho 8 billion miracle"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在《好きすぎて滅！》中右手右腳同手同腳，被稱為80億分之一的奇蹟",
+    "keywords": [
+     "好きすぎて滅",
+     "同手同腳"
+    ],
+    "queries": [
+     "銀虎 同手同腳",
+     "銀虎 80億分之一"
+    ]
+   }
+  },
+  {
+   "start": 3180,
+   "ko": "마지막에 은호만 중심을 잃고 흔들렸는데 다 같이 흔들리기로 약속한 거였다고 해명한다",
+   "ja": {
+    "summary": "最後にウノだけバランスを崩して揺れたが、みんなで揺れる約束だったと弁明する",
+    "keywords": [
+     "好きすぎて滅",
+     "揺れる",
+     "弁明"
+    ],
+    "queries": [
+     "ウノ 1人だけ揺れる",
+     "ウノ バランス崩す"
+    ]
+   },
+   "en": {
+    "summary": "Only Eunho wobbles off-balance at the end, claiming they all agreed to wobble together",
+    "keywords": [
+     "Sukisugite Metsu",
+     "wobble",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho wobbled alone",
+     "Eunho lost balance"
+    ]
+   },
+   "tw": {
+    "summary": "最後只有銀虎失去平衡晃了一下，他辯解說原本約好大家要一起晃的",
+    "keywords": [
+     "好きすぎて滅",
+     "晃動",
+     "辯解"
+    ],
+    "queries": [
+     "銀虎 只有自己晃",
+     "銀虎 失去平衡"
+    ]
+   }
+  },
+  {
+   "start": 3400,
+   "ko": "예준과 은호와 하민이 스키스키테 메츠 1인 챌린지를 한 명씩 한다",
+   "ja": {
+    "summary": "イェジュンとウノとハミンが「好きすぎて滅！」の1人チャレンジを順番に踊る",
+    "keywords": [
+     "好きすぎて滅",
+     "チャレンジ",
+     "1人バージョン"
+    ],
+    "queries": [
+     "好きすぎて滅 1人チャレンジ",
+     "イェジュン 好きすぎて滅"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Eunho, and Hamin each take turns doing the solo “Sukisugite Metsu!” challenge",
+    "keywords": [
+     "Sukisugite Metsu",
+     "challenge",
+     "solo"
+    ],
+    "queries": [
+     "Sukisugite Metsu solo",
+     "Yejun Sukisugite challenge"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、銀虎和河玟輪流挑戰《好きすぎて滅！》的個人版本",
+    "keywords": [
+     "好きすぎて滅",
+     "挑戰",
+     "個人版"
+    ],
+    "queries": [
+     "好きすぎて滅 個人挑戰",
+     "藝俊 好きすぎて滅"
+    ]
+   }
+  },
+  {
+   "start": 3640,
+   "ko": "제복을 입은 세 사람이 황태자와 기사단장이 되어 로판 상황극을 시작한다",
+   "ja": {
+    "summary": "制服姿の3人が皇太子と騎士団長になり、ロマンスファンタジー(ロパン)の寸劇を始める",
+    "keywords": [
+     "ロパン",
+     "騎士団長",
+     "皇太子",
+     "北部大公",
+     "寸劇"
+    ],
+    "queries": [
+     "イェウナ ロパン",
+     "ロパン 騎士団長"
+    ]
+   },
+   "en": {
+    "summary": "Dressed in uniforms, the trio plays a crown prince and knight commander in a romance-fantasy skit",
+    "keywords": [
+     "romance fantasy",
+     "knight commander",
+     "crown prince",
+     "skit"
+    ],
+    "queries": [
+     "Ye-Eun-Ha romance fantasy",
+     "knight commander"
+    ]
+   },
+   "tw": {
+    "summary": "穿著制服的三人化身皇太子與騎士團長，開始羅曼史奇幻情境劇",
+    "keywords": [
+     "羅曼史奇幻",
+     "騎士團長",
+     "皇太子",
+     "北部大公",
+     "情境劇"
+    ],
+    "queries": [
+     "藝銀河 羅曼史奇幻",
+     "騎士團長"
+    ]
+   }
+  },
+  {
+   "start": 3790,
+   "ko": "하민이 태권도 대신 태검도로 칼싸움 게임을 하고 왼손만으로 이긴다",
+   "ja": {
+    "summary": "ハミンがテコンドーの代わりに「テ剣道」で剣術ゲームをし、左手だけで勝つ",
+    "keywords": [
+     "剣術",
+     "テ剣道",
+     "ロパン",
+     "ゲーム"
+    ],
+    "queries": [
+     "ハミン テ剣道",
+     "ロパン 剣術"
+    ]
+   },
+   "en": {
+    "summary": "Hamin plays a sword-fighting game using “taegumdo” instead of taekwondo and wins left-handed",
+    "keywords": [
+     "sword fight",
+     "taegumdo",
+     "game",
+     "romance fantasy"
+    ],
+    "queries": [
+     "Hamin sword game",
+     "romance fantasy sword"
+    ]
+   },
+   "tw": {
+    "summary": "河玟用「跆劍道」代替跆拳道玩劍術遊戲，而且只用左手就贏了",
+    "keywords": [
+     "劍術",
+     "跆劍道",
+     "羅曼史奇幻",
+     "遊戲"
+    ],
+    "queries": [
+     "河玟 跆劍道",
+     "羅曼史奇幻 劍術"
+    ]
+   }
+  },
+  {
+   "start": 4060,
+   "ko": "은호가 자기를 기사식당에서 밥을 먹는 멜라토닌 기사라고 노래한다",
+   "ja": {
+    "summary": "ウノが自分を運転手食堂でご飯を食べる「メラトニン騎士」だと歌う",
+    "keywords": [
+     "メラトニン騎士",
+     "運転手食堂",
+     "ロパン"
+    ],
+    "queries": [
+     "ウノ メラトニン騎士",
+     "ウノ 運転手食堂"
+    ]
+   },
+   "en": {
+    "summary": "Eunho sings that he is the “Melatonin Knight” who eats at a driver’s diner",
+    "keywords": [
+     "Melatonin Knight",
+     "diner",
+     "romance fantasy"
+    ],
+    "queries": [
+     "Eunho Melatonin Knight",
+     "Eunho driver diner"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎唱歌說自己是在司機餐廳吃飯的「褪黑激素騎士」",
+    "keywords": [
+     "褪黑激素騎士",
+     "司機餐廳",
+     "羅曼史奇幻"
+    ],
+    "queries": [
+     "銀虎 褪黑激素騎士",
+     "銀虎 司機餐廳"
+    ]
+   }
+  },
+  {
+   "start": 4204,
+   "ko": "예준이 이해하려 하지 말고 그냥 느끼라며 로판 방송을 밀어붙인다",
+   "ja": {
+    "summary": "イェジュンが「理解しようとせず、ただ感じろ」と言ってロパン配信を押し通す",
+    "keywords": [
+     "ただ感じろ",
+     "ロパン"
+    ],
+    "queries": [
+     "イェジュン ただ感じろ",
+     "PLLI ただ感じてください"
+    ]
+   },
+   "en": {
+    "summary": "Yejun pushes the romance-fantasy broadcast forward, telling PLLI not to understand it and just feel it",
+    "keywords": [
+     "just feel it",
+     "romance fantasy"
+    ],
+    "queries": [
+     "Yejun just feel it",
+     "PLLI just feel"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊喊著「不要試圖理解，去感受就好」，硬推這場羅曼史奇幻直播",
+    "keywords": [
+     "去感受就好",
+     "羅曼史奇幻"
+    ],
+    "queries": [
+     "藝俊 去感受就好",
+     "PLLI 就去感受吧"
+    ]
+   }
+  },
+  {
+   "start": 4514,
+   "ko": "예준이 위버스로 놀리는 노아에게 목요일에는 너도 피해 갈 수 없을 거라고 한다",
+   "ja": {
+    "summary": "イェジュンがWeverseでからかうノアに、木曜日はお前も逃げられないと言う",
+    "keywords": [
+     "Weverse",
+     "ロパン",
+     "メラトニン"
+    ],
+    "queries": [
+     "イェジュン ノア 逃げられない",
+     "ハン・ノア お前も同じ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun warns Noah, who teased them on Weverse, that he won’t escape the same fate on Thursday",
+    "keywords": [
+     "Weverse",
+     "romance fantasy",
+     "melatonin"
+    ],
+    "queries": [
+     "Yejun warns Noah",
+     "Noah romance fantasy"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊警告在Weverse調侃的諾亞，星期四你也逃不掉",
+    "keywords": [
+     "Weverse",
+     "羅曼史奇幻",
+     "褪黑激素"
+    ],
+    "queries": [
+     "藝俊 諾亞 逃不掉",
+     "韓諾亞 你也一樣"
+    ]
+   }
+  },
+  {
+   "start": 4780,
+   "ko": "은호와 예준이 플리처럼 예쁜 사람이 응원해 주니 천하제일 재수 좋은 놈이라고 고백한다",
+   "ja": {
+    "summary": "ウノとイェジュンが、PLLIのように綺麗な人が応援してくれるなんて「天下無双の運がいい奴」だと告白する",
+    "keywords": [
+     "甘いセリフ",
+     "ロパン",
+     "運がいい奴"
+    ],
+    "queries": [
+     "天下無双の運がいい奴",
+     "ウノ 甘いセリフ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Yejun confess they are the luckiest guys under heaven to be cheered on by pretty PLLI",
+    "keywords": [
+     "sweet line",
+     "romance fantasy",
+     "lucky guy"
+    ],
+    "queries": [
+     "luckiest guy alive",
+     "Eunho sweet line"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和藝俊告白，有像PLLI這麼漂亮的人應援，自己根本是天下第一好運的傢伙",
+    "keywords": [
+     "甜蜜台詞",
+     "羅曼史奇幻",
+     "好運"
+    ],
+    "queries": [
+     "天下第一好運",
+     "銀虎 甜蜜台詞"
+    ]
+   }
+  },
+  {
+   "start": 5115,
+   "ko": "넘어져서 못 일어나는 플리를 위해 하민은 돌을 베고 은호는 같이 넘어져 바보가 되겠다고 한다",
+   "ja": {
+    "summary": "転んで立てないPLLIのために、ハミンは石を斬り、ウノは一緒に転んでバカになると言う",
+    "keywords": [
+     "ロパン",
+     "優しさ",
+     "PLLI令嬢",
+     "寸劇"
+    ],
+    "queries": [
+     "ハミン 石を斬る",
+     "ウノ 一緒に転ぶ"
+    ]
+   },
+   "en": {
+    "summary": "To comfort PLLI who tripped, Hamin vows to slash the rocks and Eunho vows to fall and look silly together",
+    "keywords": [
+     "romance fantasy",
+     "sweet",
+     "Lady PLLI",
+     "skit"
+    ],
+    "queries": [
+     "Hamin slash rocks",
+     "Eunho fall together"
+    ]
+   },
+   "tw": {
+    "summary": "為了跌倒起不來的PLLI，河玟說要砍斷石頭，銀虎說要一起跌倒當傻瓜",
+    "keywords": [
+     "羅曼史奇幻",
+     "溫柔",
+     "PLLI小姐",
+     "情境劇"
+    ],
+    "queries": [
+     "河玟 砍石頭",
+     "銀虎 一起跌倒"
+    ]
+   }
+  },
+  {
+   "start": 5320,
+   "ko": "플리 영애의 부모님이 반대하는 상황에서 결혼을 허락해 달라고 한다",
+   "ja": {
+    "summary": "PLLI令嬢の両親が反対する状況で、結婚を許してほしいと訴える",
+    "keywords": [
+     "ロパン",
+     "結婚許可",
+     "PLLI令嬢"
+    ],
+    "queries": [
+     "ウノ 結婚をお許しください",
+     "PLLI 両親 反対"
+    ]
+   },
+   "en": {
+    "summary": "Acting out parents opposing Lady PLLI, they plead for permission to marry her",
+    "keywords": [
+     "romance fantasy",
+     "marriage",
+     "Lady PLLI"
+    ],
+    "queries": [
+     "Eunho marriage blessing",
+     "PLLI parents oppose"
+    ]
+   },
+   "tw": {
+    "summary": "面對PLLI小姐父母的反對，成員們懇求對方答應讓他們結婚",
+    "keywords": [
+     "羅曼史奇幻",
+     "求婚",
+     "PLLI小姐"
+    ],
+    "queries": [
+     "銀虎 答應結婚",
+     "PLLI 父母反對"
+    ]
+   }
+  },
+  {
+   "start": 5500,
+   "ko": "플리 영애의 무도회 드레스를 세 사람이 직접 그리기 시작하는데 말투를 못 버려서 힘들어한다",
+   "ja": {
+    "summary": "PLLI令嬢の舞踏会ドレスを3人で直接描き始めるが、口調が抜けず苦労する",
+    "keywords": [
+     "ドレス",
+     "お絵描き",
+     "ロパン口調"
+    ],
+    "queries": [
+     "PLLI令嬢 ドレス 描く",
+     "口調が抜けない"
+    ]
+   },
+   "en": {
+    "summary": "The trio starts designing Lady PLLI’s ballgown themselves while struggling to drop their dramatic old-timey speech",
+    "keywords": [
+     "dress",
+     "drawing",
+     "romance fantasy tone"
+    ],
+    "queries": [
+     "draw PLLI dress",
+     "stuck in character tone"
+    ]
+   },
+   "tw": {
+    "summary": "三人開始親手畫PLLI小姐的舞會禮服，卻因為改不掉古風語氣而超崩潰",
+    "keywords": [
+     "禮服",
+     "畫畫",
+     "古風語氣"
+    ],
+    "queries": [
+     "畫PLLI禮服",
+     "改不掉語氣"
+    ]
+   }
+  },
+  {
+   "start": 6300,
+   "ko": "예준이 그린 플리 드레스는 캘빈클라인에 새깅 패션이라 하민이 짱구 엄마한테 맞은 거 같다고 한다",
+   "ja": {
+    "summary": "イェジュンが描いたPLLIドレスはCalvin Kleinの腰パンファッションで、ハミンがしんちゃんの母ちゃんに殴られたみたいだと言う",
+    "keywords": [
+     "ドレス絵",
+     "腰パン",
+     "Calvin Klein"
+    ],
+    "queries": [
+     "イェジュン PLLI ドレス 腰パン",
+     "イェジュン Calvin Klein"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s PLLI dress drawing features sagging Calvin Klein, and Hamin says her hair looks hit by Shin-chan’s mom",
+    "keywords": [
+     "dress drawing",
+     "sagging",
+     "Calvin Klein"
+    ],
+    "queries": [
+     "Yejun dress sagging",
+     "Yejun Calvin Klein"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊畫的PLLI禮服是Calvin Klein垮褲時尚，河玟說她頭髮像被蠟筆小新媽媽打腫",
+    "keywords": [
+     "禮服畫",
+     "垮褲",
+     "Calvin Klein"
+    ],
+    "queries": [
+     "藝俊 禮服 垮褲",
+     "藝俊 Calvin Klein"
+    ]
+   }
+  },
+  {
+   "start": 6460,
+   "ko": "은호가 그린 플리 드레스가 낫을 든 최종 보스 같아서 멤버들이 무서워한다",
+   "ja": {
+    "summary": "ウノが描いたPLLIドレスが鎌を持つラスボスのようで、メンバーたちが怖がる",
+    "keywords": [
+     "ドレス絵",
+     "ラスボス",
+     "鎌",
+     "シースルーバング"
+    ],
+    "queries": [
+     "ウノ PLLI 絵 ラスボス",
+     "ウノ 鎌"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s PLLI dress looks like a scythe-wielding final boss, scaring the other members",
+    "keywords": [
+     "dress drawing",
+     "final boss",
+     "scythe"
+    ],
+    "queries": [
+     "Eunho final boss drawing",
+     "Eunho scythe"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎畫的PLLI禮服像拿著鐮刀的最終大魔王，嚇得成員們心驚驚",
+    "keywords": [
+     "禮服畫",
+     "最終Boss",
+     "鐮刀"
+    ],
+    "queries": [
+     "銀虎 最終Boss畫",
+     "銀虎 鐮刀"
+    ]
+   }
+  },
+  {
+   "start": 6735,
+   "ko": "은호가 콘서트에 이 드레스를 절대 입고 오면 안 된다고 당부한다",
+   "ja": {
+    "summary": "ウノがコンサートには絶対にこのドレスを着てきてはいけないとお願いする",
+    "keywords": [
+     "ドレス絵",
+     "コンサート",
+     "ドレスコード"
+    ],
+    "queries": [
+     "ウノ この服 着てこないで",
+     "ロパン ドレス コンサート"
+    ]
+   },
+   "en": {
+    "summary": "Eunho begs PLLI never to wear those drawn outfits to their concert",
+    "keywords": [
+     "dress drawing",
+     "concert",
+     "dress code"
+    ],
+    "queries": [
+     "Eunho do not wear concert",
+     "concert dress code"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎再三叮嚀大家，演唱會絕對不可以穿這件衣服來",
+    "keywords": [
+     "禮服畫",
+     "演唱會",
+     "穿搭規定"
+    ],
+    "queries": [
+     "銀虎 不要穿這件來",
+     "演唱會 禮服規定"
+    ]
+   }
+  },
+  {
+   "start": 6800,
+   "ko": "예준이 바이올린을 켜고 하민과 은호가 SS501의 내 머리가 나빠서에 맞춰 춤을 춘다",
+   "ja": {
+    "summary": "イェジュンがバイオリンを弾き、ハミンとウノがSS501の「Because I’m Stupid」に合わせて踊る",
+    "keywords": [
+     "Because I’m Stupid",
+     "バイオリン",
+     "ダンス",
+     "ロパン"
+    ],
+    "queries": [
+     "イェジュン バイオリン",
+     "ロパン Because I’m Stupid"
+    ]
+   },
+   "en": {
+    "summary": "Yejun plays the violin while Hamin and Eunho dance to SS501’s “Because I’m Stupid”",
+    "keywords": [
+     "Because I’m Stupid",
+     "violin",
+     "dance",
+     "romance fantasy"
+    ],
+    "queries": [
+     "Yejun violin",
+     "Because I’m Stupid dance"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊拉著小提琴，河玟和銀虎跟著SS501的《因為我太傻》翩翩起舞",
+    "keywords": [
+     "因為我太傻",
+     "小提琴",
+     "舞蹈",
+     "羅曼史奇幻"
+    ],
+    "queries": [
+     "藝俊 小提琴",
+     "因為我太傻 舞蹈"
+    ]
+   }
+  },
+  {
+   "start": 6975,
+   "ko": "필살기를 보여 주겠다며 에이티즈의 배드를 추다가 분위기를 책임질 수 없게 된다",
+   "ja": {
+    "summary": "必殺技を見せると言ってATEEZの「BAD」を踊るが、空気を収拾できなくなる",
+    "keywords": [
+     "BAD",
+     "ATEEZ",
+     "ダンス",
+     "必殺技"
+    ],
+    "queries": [
+     "イェウナ ATEEZ BAD",
+     "ハミン 必殺技"
+    ]
+   },
+   "en": {
+    "summary": "Claiming to show a secret move, they dance ATEEZ’s “BAD” until nobody knows how to recover the vibe",
+    "keywords": [
+     "BAD",
+     "ATEEZ",
+     "dance",
+     "secret move"
+    ],
+    "queries": [
+     "Ye-Eun-Ha ATEEZ BAD",
+     "Hamin secret move"
+    ]
+   },
+   "tw": {
+    "summary": "說要展現必殺技跳起ATEEZ的《BAD》，結果氣氛完全失控收拾不了",
+    "keywords": [
+     "BAD",
+     "ATEEZ",
+     "舞蹈",
+     "必殺技"
+    ],
+    "queries": [
+     "藝銀河 ATEEZ BAD",
+     "河玟 必殺技"
+    ]
+   }
+  },
+  {
+   "start": 7230,
+   "ko": "하민이 주변에 원래는 이렇지 않다고 꼭 해명해 달라며 소름 방송이었다고 정리한다",
+   "ja": {
+    "summary": "ハミンが「普段はこうじゃない」と周りに必ず弁明してほしいと言い、鳥肌配信だったとまとめる",
+    "keywords": [
+     "鳥肌配信",
+     "弁明",
+     "エンディング"
+    ],
+    "queries": [
+     "ハミン 普段はこうじゃない",
+     "鳥肌配信"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks PLLI to clarify to others that they aren’t normally like this, wrapping up the cringe-inducing live",
+    "keywords": [
+     "cringe live",
+     "clarify",
+     "ending"
+    ],
+    "queries": [
+     "Hamin not normally like this",
+     "goosebumps live"
+    ]
+   },
+   "tw": {
+    "summary": "河玟拜託大家一定要跟周圍解釋「他們平常不是這樣」，並總結這場令人起雞皮疙瘩的直播",
+    "keywords": [
+     "雞皮疙瘩直播",
+     "解釋",
+     "結尾"
+    ],
+    "queries": [
+     "河玟 平常不是這樣",
+     "雞皮疙瘩直播"
+    ]
+   }
+  }
+ ]
+}

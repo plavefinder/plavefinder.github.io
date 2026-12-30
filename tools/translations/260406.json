@@ -225,7 +225,7 @@
     ]
    },
    "en": {
-    "summary": "To hide album genres, they lie that “Parade of Blossoms” is trot and “Born Savage” is a ballad",
+    "summary": "To hide album genres, they lie that “Blossom Parade” is trot and “Born Savage” is a ballad",
     "keywords": [
      "spoiler",
      "trot",
@@ -234,7 +234,7 @@
      "lie"
     ],
     "queries": [
-     "Parade of Blossoms trot",
+     "Blossom Parade trot",
      "Born Savage ballad"
     ]
    },
@@ -297,7 +297,7 @@
    "start": 1350,
    "ko": "하민이 흥흥흥 노래방 영상에서 너무 부끄러워서 말이 느려졌고 은호는 0.5배속인 줄 알았다고 한다",
    "ja": {
-    "summary": "ハミンが「Hmph hmph hmph」のカラオケ映像で照れて早口になれず、ウノは0.5倍速かと思ったと言う",
+    "summary": "ハミンが「HMPH!」のカラオケ映像で照れて早口になれず、ウノは0.5倍速かと思ったと言う",
     "keywords": [
      "フンフンフン",
      "デュエットカラオケ",
@@ -312,7 +312,7 @@
    "en": {
     "summary": "Hamin got so shy in the duet karaoke video that he spoke slowly, making Eunho think playback was at 0.5x speed",
     "keywords": [
-     "Hmph hmph hmph",
+     "HMPH!",
      "duet karaoke",
      "0.5x speed",
      "shy"
@@ -872,7 +872,7 @@
    "start": 3600,
    "ko": "방송 중에 흥흥흥 뮤직비디오가 천만 조회를 넘어 박수를 치는데 타이틀곡이 밀릴까 걱정한다",
    "ja": {
-    "summary": "配信中に「Hmph hmph hmph」のMVが1000万回再生を突破して拍手するが、タイトル曲が押されないか心配する",
+    "summary": "配信中に「HMPH!」のMVが1000万回再生を突破して拍手するが、タイトル曲が押されないか心配する",
     "keywords": [
      "フンフンフン",
      "1000万回",
@@ -884,14 +884,14 @@
     ]
    },
    "en": {
-    "summary": "Mid-live, the “Hmph hmph hmph” MV hits 10 million views, making them worry it’ll outshine the title track",
+    "summary": "Mid-live, the “HMPH!” MV hits 10 million views, making them worry it’ll outshine the title track",
     "keywords": [
-     "Hmph hmph hmph",
+     "HMPH!",
      "10 million views",
      "celebration"
     ],
     "queries": [
-     "Hmph hmph hmph 10M views",
+     "HMPH! 10M views",
      "MV celebration"
     ]
    },
@@ -955,7 +955,7 @@
    "start": 4000,
    "ko": "노아가 흥흥흥을 부르는 방법을 가사에 표시하며 가르치고 뒤집는 소리를 돼지 꼬랑지라고 부른다",
    "ja": {
-    "summary": "ノアが「Hmph hmph hmph」の歌い方を歌詞に書き込みながら教え、裏返す声を「豚のしっぽ」と呼ぶ",
+    "summary": "ノアが「HMPH!」の歌い方を歌詞に書き込みながら教え、裏返す声を「豚のしっぽ」と呼ぶ",
     "keywords": [
      "フンフンフン",
      "ボイストレーニング",
@@ -970,7 +970,7 @@
    "en": {
     "summary": "Noah gives a vocal lesson marking up the lyrics, calling a flipped vocal ornament a “pig’s tail”",
     "keywords": [
-     "Hmph hmph hmph",
+     "HMPH!",
      "vocal lesson",
      "pig tail",
      "vibrato"
@@ -1097,7 +1097,7 @@
     "keywords": [
      "sigh",
      "directing",
-     "Hmph hmph hmph"
+     "HMPH!"
     ],
     "queries": [
      "Noah sigh directing",
@@ -1161,7 +1161,7 @@
    "start": 5235,
    "ko": "노아가 흥흥흥을 부를 때는 입술이 나와야 한다며 은호의 얼굴을 보면서 지도했다고 한다",
    "ja": {
-    "summary": "ノアが「Hmph hmph hmph」を歌う時は唇を突き出さないといけないと、ウノの顔を見て指導したと話す",
+    "summary": "ノアが「HMPH!」を歌う時は唇を突き出さないといけないと、ウノの顔を見て指導したと話す",
     "keywords": [
      "フンフンフン",
      "唇",
@@ -1176,7 +1176,7 @@
    "en": {
     "summary": "Noah explains you have to pout your lips while singing the chorus, staring straight at Eunho’s face during directing",
     "keywords": [
-     "Hmph hmph hmph",
+     "HMPH!",
      "lips",
      "directing",
      "cute"

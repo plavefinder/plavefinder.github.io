@@ -1,0 +1,3375 @@
+{
+ "videoId": "qj4fsjBDbXg",
+ "date": "2026-09-21",
+ "episodes": [
+  {
+   "start": 176,
+   "ko": "밤비가 콘서트의 여운을 담아 문학경기장을 떠올리며 쓴 시를 읽는다",
+   "ja": {
+    "summary": "コンサートの余韻を込め、ムナク競技場を思い出して書いた詩をバンビが朗読する",
+    "keywords": [
+     "詩",
+     "ムナクコンサート",
+     "余韻",
+     "スズメ"
+    ],
+    "queries": [
+     "バンビ 詩",
+     "バンビ 自作詩"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recites a poem he wrote about the lingering feeling of the concert and memories of Munhak Stadium",
+    "keywords": [
+     "poem",
+     "Munhak concert",
+     "afterglow",
+     "sparrow"
+    ],
+    "queries": [
+     "Bamby poem",
+     "Bamby original poem"
+    ]
+   },
+   "tw": {
+    "summary": "斑比朗誦自己帶著演唱會餘韻、回想文鶴體育場所寫的詩",
+    "keywords": [
+     "詩",
+     "文鶴演唱會",
+     "餘韻",
+     "麻雀"
+    ],
+    "queries": [
+     "斑比 詩",
+     "斑比 自創詩"
+    ]
+   }
+  },
+  {
+   "start": 310,
+   "ko": "노아와 은호가 밤비의 시는 하늘 보다가 낮잠 잔 얘기라며 놀리고 제목을 당연한 말로 하자고 한다",
+   "ja": {
+    "summary": "バンビの詩は空を見て昼寝しただけの話だとノアとウノがからかい、題名を「当たり前の言葉」にしようと言う",
+    "keywords": [
+     "詩",
+     "当たり前の言葉",
+     "昼寝",
+     "文学少年"
+    ],
+    "queries": [
+     "バンビ 詩 当たり前の言葉",
+     "ノア バンビ 詩 解釈"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho tease Bamby that his poem is just about napping under the sky and suggest titling it “Obvious Words”",
+    "keywords": [
+     "poem",
+     "obvious words",
+     "nap",
+     "literary boy"
+    ],
+    "queries": [
+     "Bamby poem obvious words",
+     "Noah Bamby poem"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎調侃斑比的詩只是看天空睡午覺，並建議標題取成「理所當然的話」",
+    "keywords": [
+     "詩",
+     "理所當然的話",
+     "午睡",
+     "文學少年"
+    ],
+    "queries": [
+     "斑比 詩 理所當然的話",
+     "諾亞 斑比 詩"
+    ]
+   }
+  },
+  {
+   "start": 495,
+   "ko": "하민이 춤추다 명치가 아팠다고 하고 밤비는 위액이 목까지 올라왔다고 한다",
+   "ja": {
+    "summary": "踊っていてみぞおちが痛かったとハミンが話し、バンビは胃液が喉まで上がってきたと言う",
+    "keywords": [
+     "コンディション",
+     "みぞおち",
+     "胃液",
+     "練習"
+    ],
+    "queries": [
+     "ハミン みぞおち",
+     "バンビ 胃液"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says his solar plexus hurt while dancing, and Bamby shares that stomach acid came up to his throat",
+    "keywords": [
+     "condition",
+     "solar plexus",
+     "stomach acid",
+     "practice"
+    ],
+    "queries": [
+     "Hamin solar plexus",
+     "Bamby stomach acid"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說跳舞時胃部（心窩）很痛，斑比則說胃酸逆流到喉嚨了",
+    "keywords": [
+     "狀態",
+     "心窩",
+     "胃酸",
+     "練習"
+    ],
+    "queries": [
+     "河玟 心窩痛",
+     "斑比 胃酸"
+    ]
+   }
+  },
+  {
+   "start": 530,
+   "ko": "예준이 밤에 단것이 당겨 큰 트윅스 초콜릿을 다 먹었다고 한다",
+   "ja": {
+    "summary": "夜に甘いものが食べたくなり、大きなツイックスのチョコを全部食べてしまったとイェジュンが話す",
+    "keywords": [
+     "ツイックス",
+     "チョコレート",
+     "おやつ",
+     "トゥミックス"
+    ],
+    "queries": [
+     "イェジュン ツイックス",
+     "ノア トゥミックス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun admits he craved sweets at night and ate a whole extra-large Twix chocolate bar",
+    "keywords": [
+     "Twix",
+     "chocolate",
+     "snack",
+     "Twix mix-up"
+    ],
+    "queries": [
+     "Yejun Twix",
+     "Noah Twix"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說晚上想吃甜食，把一整條大包裝的Twix巧克力都吃光了",
+    "keywords": [
+     "Twix",
+     "巧克力",
+     "零食",
+     "念錯"
+    ],
+    "queries": [
+     "藝俊 Twix",
+     "諾亞 Twix"
+    ]
+   }
+  },
+  {
+   "start": 640,
+   "ko": "예준이 소비기한이 지난 라면도 그냥 먹는다고 고백한다",
+   "ja": {
+    "summary": "消費期限が過ぎたラーメンでもそのまま食べているとイェジュンが打ち明ける",
+    "keywords": [
+     "賞味期限",
+     "消費期限",
+     "ラーメン"
+    ],
+    "queries": [
+     "イェジュン 賞味期限 ラーメン",
+     "イェジュン 消費期限"
+    ]
+   },
+   "en": {
+    "summary": "Yejun confesses he still eats instant noodles even after they’ve passed their expiration date",
+    "keywords": [
+     "expiration date",
+     "use-by date",
+     "ramen"
+    ],
+    "queries": [
+     "Yejun expired ramen",
+     "Yejun expiration date"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊坦承即使過了保存期限的泡麵，自己還是會照吃不誤",
+    "keywords": [
+     "賞味期限",
+     "保存期限",
+     "泡麵"
+    ],
+    "queries": [
+     "藝俊 過期泡麵",
+     "藝俊 賞味期限"
+    ]
+   }
+  },
+  {
+   "start": 700,
+   "ko": "밤비가 돌처럼 딱딱한 도넛을 녹여 먹다가 곰팡이를 발견하고 장염에 걸렸다고 한다",
+   "ja": {
+    "summary": "石のように硬いドーナツを溶かして食べていたらカビを見つけ、腸炎になったとバンビが話す",
+    "keywords": [
+     "カビ",
+     "ドーナツ",
+     "腸炎",
+     "パン"
+    ],
+    "queries": [
+     "バンビ カビ パン",
+     "バンビ 腸炎",
+     "バンビ ドーナツ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares that he got enteritis after trying to soften a rock-hard donut in his mouth and finding mold on it",
+    "keywords": [
+     "mold",
+     "donut",
+     "enteritis",
+     "bread"
+    ],
+    "queries": [
+     "Bamby moldy bread",
+     "Bamby enteritis",
+     "Bamby donut"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說把硬得像石頭的甜甜圈含在嘴裡融化著吃，結果發現發霉還得了腸胃炎",
+    "keywords": [
+     "發霉",
+     "甜甜圈",
+     "腸胃炎",
+     "麵包"
+    ],
+    "queries": [
+     "斑比 發霉麵包",
+     "斑比 腸胃炎",
+     "斑比 甜甜圈"
+    ]
+   }
+  },
+  {
+   "start": 775,
+   "ko": "은호는 유통기한이 한 시간만 지나도 버리는데 노아는 유제품을 한 달 지나도 먹는다고 한다",
+   "ja": {
+    "summary": "賞味期限を1時間過ぎても捨てるウノに対し、乳製品は1か月過ぎても食べるとノアが話す",
+    "keywords": [
+     "賞味期限",
+     "乳製品",
+     "おにぎり"
+    ],
+    "queries": [
+     "ウノ 賞味期限",
+     "ノア 乳製品 1か月"
+    ]
+   },
+   "en": {
+    "summary": "While Eunho throws food away even an hour past its expiration date, Noah says he eats dairy up to a month past it",
+    "keywords": [
+     "expiration date",
+     "dairy",
+     "triangle kimbap"
+    ],
+    "queries": [
+     "Eunho expiration date",
+     "Noah dairy month"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎連過期一小時的食物都會丟掉，諾亞卻說乳製品過期一個月都還會吃",
+    "keywords": [
+     "賞味期限",
+     "乳製品",
+     "御飯糰"
+    ],
+    "queries": [
+     "銀虎 賞味期限",
+     "諾亞 乳製品 一個月"
+    ]
+   }
+  },
+  {
+   "start": 830,
+   "ko": "노아가 유통기한을 AI에게 물어보다 말싸움까지 하는데 은호는 재민이를 진짜 친구로 오해한다",
+   "ja": {
+    "summary": "賞味期限についてAIと口論するノアを見て、ウノがジェミニ（ジェミニちゃん）を実在の友達と勘違いする",
+    "keywords": [
+     "ジェミニ",
+     "Gemini",
+     "ChatGPT",
+     "AI"
+    ],
+    "queries": [
+     "ノア ジェミニ",
+     "ノア AI 口論"
+    ]
+   },
+   "en": {
+    "summary": "Noah argues with AI about expiration dates, while Eunho mistakes “Jaemin-i” (Gemini) for a real-life friend",
+    "keywords": [
+     "Jaemin-i",
+     "Gemini",
+     "ChatGPT",
+     "AI"
+    ],
+    "queries": [
+     "Noah Gemini",
+     "Noah AI argument"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞跟AI爭論保存期限的問題，銀虎卻把Gemini（在敏）誤會成現實朋友",
+    "keywords": [
+     "Gemini",
+     "ChatGPT",
+     "AI",
+     "爭論"
+    ],
+    "queries": [
+     "諾亞 Gemini",
+     "諾亞 AI 吵架"
+    ]
+   }
+  },
+  {
+   "start": 930,
+   "ko": "하민이 루미큐브 트로피 만 개를 앞두고 있고 예준은 조커 두 장을 숨기다 얼굴에 티가 난다고 한다",
+   "ja": {
+    "summary": "ハミンはラミキューブのトロフィー1万個を目前にし、イェジュンはジョーカー2枚を隠すと顔に出ると話される",
+    "keywords": [
+     "ラミキューブ",
+     "ジョーカー",
+     "トロフィー"
+    ],
+    "queries": [
+     "ハミン ラミキューブ",
+     "イェジュン ジョーカー 顔に出る"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is nearing 10,000 Rummikub trophies, while Yejun gets called out for making it obvious when he hides two jokers",
+    "keywords": [
+     "Rummikub",
+     "joker",
+     "trophy"
+    ],
+    "queries": [
+     "Hamin Rummikub",
+     "Yejun hiding jokers"
+    ]
+   },
+   "tw": {
+    "summary": "河玟的拉密獎盃快破一萬個了，而藝俊則被說只要藏兩張鬼牌就會寫在臉上",
+    "keywords": [
+     "拉密",
+     "鬼牌",
+     "獎盃"
+    ],
+    "queries": [
+     "河玟 拉密",
+     "藝俊 藏鬼牌"
+    ]
+   }
+  },
+  {
+   "start": 1060,
+   "ko": "예준이 밤비가 루미큐브를 할 때 조작법도 모르면서 조커를 너무 많이 뽑는다고 한다",
+   "ja": {
+    "summary": "操作方法も知らないのにジョーカーばかり引くと、イェジュンがバンビのラミキューブ運を話す",
+    "keywords": [
+     "ラミキューブ",
+     "ジョーカー",
+     "初心者"
+    ],
+    "queries": [
+     "バンビ ラミキューブ ジョーカー",
+     "バンビ ラミキューブ 音"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says Bamby doesn’t even know the Rummikub controls yet keeps drawing way too many jokers",
+    "keywords": [
+     "Rummikub",
+     "joker",
+     "beginner"
+    ],
+    "queries": [
+     "Bamby Rummikub joker",
+     "Bamby Rummikub sound"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說斑比連拉密的操作方式都不懂，卻一直抽到超多鬼牌",
+    "keywords": [
+     "拉密",
+     "鬼牌",
+     "新手"
+    ],
+    "queries": [
+     "斑比 拉密 鬼牌",
+     "斑比 拉密 聲音"
+    ]
+   }
+  },
+  {
+   "start": 1110,
+   "ko": "은호가 루미큐브에 5천 원씩 현질했다고 고백하고 이틀만 있으면 하민을 이긴다고 한다",
+   "ja": {
+    "summary": "ラミキューブに5000ウォンずつ課金したとウノが告白し、あと2日あればハミンに勝つと豪語する",
+    "keywords": [
+     "ラミキューブ",
+     "課金",
+     "勝負欲"
+    ],
+    "queries": [
+     "ウノ 課金",
+     "ウノ ラミキューブ 2日"
+    ]
+   },
+   "en": {
+    "summary": "Eunho confesses he spent 5,000 won on Rummikub and boasts he’ll beat Hamin in just two more days",
+    "keywords": [
+     "Rummikub",
+     "microtransaction",
+     "competitiveness"
+    ],
+    "queries": [
+     "Eunho spending money",
+     "Eunho Rummikub two days"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎坦承在拉密課金過五千韓元，還放話再兩天就能贏過河玟",
+    "keywords": [
+     "拉密",
+     "課金",
+     "勝負欲"
+    ],
+    "queries": [
+     "銀虎 課金",
+     "銀虎 拉密 兩天"
+    ]
+   }
+  },
+  {
+   "start": 1255,
+   "ko": "노아가 예준 생일 방송에 나온 갈매기 소리를 자기가 녹음했다는 걸 뒤늦게 깨닫는다",
+   "ja": {
+    "summary": "イェジュンの誕生日配信に流れたカモメの鳴き声を、自分が録音していたとノアが遅れて気づく",
+    "keywords": [
+     "カモメ",
+     "録音",
+     "誕生日配信",
+     "ナムメギ"
+    ],
+    "queries": [
+     "ノア カモメ",
+     "カモメの声 録音"
+    ]
+   },
+   "en": {
+    "summary": "Noah realizes too late that he was the one who recorded the seagull sounds played on Yejun’s birthday live",
+    "keywords": [
+     "seagull",
+     "recording",
+     "birthday live",
+     "Nammaegi"
+    ],
+    "queries": [
+     "Noah seagull",
+     "seagull sound recording"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞後知後覺地發現，藝俊生日直播裡出現的海鷗叫聲是自己錄的",
+    "keywords": [
+     "海鷗",
+     "錄音",
+     "生日直播",
+     "南海鷗"
+    ],
+    "queries": [
+     "諾亞 海鷗",
+     "海鷗叫聲 錄音"
+    ]
+   }
+  },
+  {
+   "start": 1390,
+   "ko": "예준과 은호가 미레이와의 콜라보 곡 Flame에서 파란 불꽃과 빨간 불꽃 아이디어를 받고 선물까지 받았다고 한다",
+   "ja": {
+    "summary": "miletとのコラボ曲「Flame」で青い炎と赤い炎のアイデアをもらい、プレゼントまでもらったとイェジュンとウノが話す",
+    "keywords": [
+     "milet",
+     "Flame",
+     "コラボ"
+    ],
+    "queries": [
+     "PLAVE milet コラボ",
+     "Flame 裏話"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Eunho share that milet gave them the blue-and-red flame idea for their collab “Flame” and even gifted them presents",
+    "keywords": [
+     "milet",
+     "Flame",
+     "collab"
+    ],
+    "queries": [
+     "PLAVE milet collab",
+     "Flame behind"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和銀虎說和milet合作的〈Flame〉獲得了藍火與紅火的靈感，還收到了禮物",
+    "keywords": [
+     "milet",
+     "Flame",
+     "合作"
+    ],
+    "queries": [
+     "PLAVE milet 合作",
+     "Flame 幕後"
+    ]
+   }
+  },
+  {
+   "start": 1575,
+   "ko": "노아가 미레이가 준 선물 가방을 은호 것과 바꿔 가져갔다고 한다",
+   "ja": {
+    "summary": "miletからもらったプレゼントの袋をウノのものと取り違えて持ち帰ったとノアが話す",
+    "keywords": [
+     "プレゼント",
+     "取り違え"
+    ],
+    "queries": [
+     "ノア ウノ プレゼント 取り違え",
+     "milet プレゼント"
+    ]
+   },
+   "en": {
+    "summary": "Noah reveals he accidentally took home Eunho’s gift bag from milet instead of his own",
+    "keywords": [
+     "gift",
+     "mixed up"
+    ],
+    "queries": [
+     "Noah Eunho gift mix-up",
+     "milet gift"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說不小心把milet送的禮物袋跟銀虎的拿反帶回家了",
+    "keywords": [
+     "禮物",
+     "拿錯"
+    ],
+    "queries": [
+     "諾亞 銀虎 禮物拿錯",
+     "milet 禮物"
+    ]
+   }
+  },
+  {
+   "start": 1620,
+   "ko": "멤버들이 문학 콘서트에 와 준 플리에게 큰절을 하다가 바닥에 엎어져 못 일어난다",
+   "ja": {
+    "summary": "ムナクコンサートに来てくれたPLLIに土下座でお辞儀をしていたら、床に突っ伏して起き上がれなくなる",
+    "keywords": [
+     "土下座",
+     "ムナクコンサート",
+     "感謝の挨拶"
+    ],
+    "queries": [
+     "PLAVE お辞儀 ムナク",
+     "メンバー 土下座"
+    ]
+   },
+   "en": {
+    "summary": "The members bow deeply to thank PLLI for coming to the Munhak concert and stay sprawled on the floor unable to get up",
+    "keywords": [
+     "deep bow",
+     "Munhak concert",
+     "thank you"
+    ],
+    "queries": [
+     "PLAVE deep bow Munhak",
+     "members bow"
+    ]
+   },
+   "tw": {
+    "summary": "成員們向來參加文鶴演唱會的PLLI行大禮道謝，結果趴在地上起不來",
+    "keywords": [
+     "行大禮",
+     "文鶴演唱會",
+     "感謝"
+    ],
+    "queries": [
+     "PLAVE 大禮 文鶴",
+     "成員 趴地"
+    ]
+   }
+  },
+  {
+   "start": 1738,
+   "ko": "멤버들이 스파이더맨 옷과 빨간 머리 등 레드 앤 블랙 드레스 코드를 맞춘 플리들을 봤다고 한다",
+   "ja": {
+    "summary": "スパイダーマンの服や赤髪など、赤と黒のドレスコードに合わせたPLLIを見かけたとメンバーが話す",
+    "keywords": [
+     "ドレスコード",
+     "スパイダーマン",
+     "赤髪",
+     "フォトゾーン"
+    ],
+    "queries": [
+     "PLLI ドレスコード",
+     "赤と黒"
+    ]
+   },
+   "en": {
+    "summary": "The members talk about seeing PLLI dressed up in red-and-black outfits, including Spider-Man suits and red hair",
+    "keywords": [
+     "dress code",
+     "Spider-Man",
+     "red hair",
+     "photo zone"
+    ],
+    "queries": [
+     "PLLI dress code",
+     "red and black"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說看到穿著蜘蛛人衣服和染紅髮等配合紅黑服裝主題的PLLI",
+    "keywords": [
+     "服裝主題",
+     "蜘蛛人",
+     "紅髮",
+     "拍照區"
+    ],
+    "queries": [
+     "PLLI 服裝主題",
+     "紅黑穿搭"
+    ]
+   }
+  },
+  {
+   "start": 2020,
+   "ko": "노아가 콘서트 첫 장면의 활쏘기와 무반주 노래를 열 번 넘게 리허설했지만 목이 덜 풀려 아쉬웠다고 한다",
+   "ja": {
+    "summary": "コンサート冒頭の弓を射る場面とアカペラを10回以上リハーサルしたが、喉が温まりきらず悔しかったとノアが話す",
+    "keywords": [
+     "ムナクコンサート",
+     "弓を射る",
+     "アカペラ",
+     "イントロ"
+    ],
+    "queries": [
+     "ノア 弓を射る",
+     "ノア コンサート イントロ"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he rehearsed the concert’s opening archery scene and a cappella over ten times, though his throat felt slightly stiff",
+    "keywords": [
+     "Munhak concert",
+     "archery",
+     "a cappella",
+     "intro"
+    ],
+    "queries": [
+     "Noah archery",
+     "Noah concert intro"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說演唱會開場的射箭和清唱彩排了十次以上，但嗓子還沒完全開有點可惜",
+    "keywords": [
+     "文鶴演唱會",
+     "射箭",
+     "清唱",
+     "開場"
+    ],
+    "queries": [
+     "諾亞 射箭",
+     "諾亞 演唱會 開場"
+    ]
+   }
+  },
+  {
+   "start": 2193,
+   "ko": "은호가 콘서트 첫 곡부터 인이어가 안 들려 클릭 소리와 멤버 목소리만 듣고 불렀다고 한다",
+   "ja": {
+    "summary": "コンサートの1曲目からイヤモニが聞こえず、クリック音とメンバーの声だけを頼りに歌ったとウノが話す",
+    "keywords": [
+     "ムナクコンサート",
+     "イヤモニ事故",
+     "花たちのパレード"
+    ],
+    "queries": [
+     "ウノ イヤモニ",
+     "ウノ イヤモニ事故"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals his in-ear monitor failed from the very first song, forcing him to sing using only the click track and members’ voices",
+    "keywords": [
+     "Munhak concert",
+     "in-ear issue",
+     "Blossom Parade"
+    ],
+    "queries": [
+     "Eunho in-ear",
+     "Eunho in-ear issue"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說演唱會第一首歌開始耳返就沒聲音，只能靠節拍器和成員歌聲硬唱",
+    "keywords": [
+     "文鶴演唱會",
+     "耳返事故",
+     "花朵們的遊行"
+    ],
+    "queries": [
+     "銀虎 耳返",
+     "銀虎 耳返事故"
+    ]
+   }
+  },
+  {
+   "start": 2376,
+   "ko": "하민이 인이어를 고치느라 숨바꼭질 전이 길어진 걸 진짜 숨어 있던 거라고 해석한다",
+   "ja": {
+    "summary": "イヤモニを直すため「かくれんぼ」の前が長引いたのを、本当に隠れていたんだとハミンが解釈する",
+    "keywords": [
+     "ムナクコンサート",
+     "かくれんぼ",
+     "イヤモニ"
+    ],
+    "queries": [
+     "ハミン かくれんぼ イヤモニ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin interprets the delay before “Hide and Seek” while fixing Eunho’s in-ear monitor as them genuinely playing hide and seek",
+    "keywords": [
+     "Munhak concert",
+     "Hide and Seek",
+     "in-ear"
+    ],
+    "queries": [
+     "Hamin Hide and Seek in-ear"
+    ]
+   },
+   "tw": {
+    "summary": "河玟把〈捉迷藏〉前因為修耳返拖太久解釋成真的在躲貓貓",
+    "keywords": [
+     "文鶴演唱會",
+     "捉迷藏",
+     "耳返"
+    ],
+    "queries": [
+     "河玟 捉迷藏 耳返"
+    ]
+   }
+  },
+  {
+   "start": 2430,
+   "ko": "멤버들이 플리와 듀엣한 흥흥흥에서 플리가 연습을 많이 한 것 같다고 칭찬한다",
+   "ja": {
+    "summary": "PLLIとデュエットした「フンフンフン」で、PLLIがよく練習してきたとメンバーが褒める",
+    "keywords": [
+     "フンフンフン",
+     "デュエット",
+     "PLLI",
+     "合唱"
+    ],
+    "queries": [
+     "フンフンフン デュエット",
+     "PLLI デュエット"
+    ]
+   },
+   "en": {
+    "summary": "The members praise PLLI for clearly practicing hard for their duet of “HMPH!”",
+    "keywords": [
+     "HMPH!",
+     "duet",
+     "PLLI",
+     "sing-along"
+    ],
+    "queries": [
+     "HMPH! duet",
+     "PLLI duet"
+    ]
+   },
+   "tw": {
+    "summary": "成員們稱讚和PLLI合唱的〈哼哼哼〉，覺得PLLI應該練習了很久",
+    "keywords": [
+     "哼哼哼",
+     "合唱",
+     "PLLI",
+     "大合唱"
+    ],
+    "queries": [
+     "哼哼哼 合唱",
+     "PLLI 合唱"
+    ]
+   }
+  },
+  {
+   "start": 2553,
+   "ko": "예준이 애교를 너무 많이 해서 두드러기 난다는 놀림에도 더두두라며 굴하지 않는다",
+   "ja": {
+    "summary": "愛嬌をしすぎてじんましんが出るとからかわれても、「もっとドゥドゥだ」とイェジュンがひるまない",
+    "keywords": [
+     "ドゥドゥ",
+     "じんましん",
+     "愛嬌"
+    ],
+    "queries": [
+     "イェジュン じんましん",
+     "イェジュン もっとドゥドゥ"
+    ]
+   },
+   "en": {
+    "summary": "Even after getting teased that his aegyo causes hives, Yejun refuses to back down and declares “More Dudu”",
+    "keywords": [
+     "Dudu",
+     "hives",
+     "aegyo"
+    ],
+    "queries": [
+     "Yejun hives",
+     "Yejun more Dudu"
+    ]
+   },
+   "tw": {
+    "summary": "即使被調侃撒嬌太多次會長蕁麻疹，藝俊仍毫不退縮地說「更Dudu」",
+    "keywords": [
+     "Dudu",
+     "蕁麻疹",
+     "撒嬌"
+    ],
+    "queries": [
+     "藝俊 蕁麻疹",
+     "藝俊 更Dudu"
+    ]
+   }
+  },
+  {
+   "start": 2590,
+   "ko": "노아가 하민이 발차기를 한쪽으로만 한다며 반대쪽도 차라고 걱정한다",
+   "ja": {
+    "summary": "ハミンが片足だけでキックをするので、反対側も蹴るようにとノアが心配する",
+    "keywords": [
+     "キック",
+     "背骨",
+     "ストレッチ"
+    ],
+    "queries": [
+     "ハミン キック 反対側",
+     "ノア ハミン 心配"
+    ]
+   },
+   "en": {
+    "summary": "Noah worries about Hamin only kicking with one side and urges him to practice kicking with the other leg too",
+    "keywords": [
+     "kick",
+     "spine",
+     "stretching"
+    ],
+    "queries": [
+     "Hamin kick other side",
+     "Noah worries Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞擔心河玟踢腿總是只踢同一邊，要他另一邊也練習踢一下",
+    "keywords": [
+     "踢腿",
+     "脊椎",
+     "伸展"
+    ],
+    "queries": [
+     "河玟 踢腿 另一邊",
+     "諾亞 擔心 河玟"
+    ]
+   }
+  },
+  {
+   "start": 2660,
+   "ko": "예준이 처음 함께한 브라스 세션이 좋아 다른 곡에도 계속 추가했고 밤비는 셜록에도 넣고 싶어 했다고 한다",
+   "ja": {
+    "summary": "初参加のブラスセクションが良くて他の曲にも追加し、バンビは「Sherlock」にも入れたがったとイェジュンが話す",
+    "keywords": [
+     "ブラス",
+     "ストリングス",
+     "バンドセッション",
+     "ムナクコンサート"
+    ],
+    "queries": [
+     "コンサート ブラスセッション",
+     "バンビ Sherlock ブラス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says the first-time brass session sounded so good they added it to more songs, and Bamby even wanted it in “Sherlock”",
+    "keywords": [
+     "brass",
+     "strings",
+     "band session",
+     "Munhak concert"
+    ],
+    "queries": [
+     "concert brass session",
+     "Bamby Sherlock brass"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說第一次合作的銅管樂隊超棒，還一直加到其他歌裡，斑比甚至想加進〈Sherlock〉",
+    "keywords": [
+     "銅管",
+     "弦樂",
+     "樂隊",
+     "文鶴演唱會"
+    ],
+    "queries": [
+     "演唱會 銅管樂隊",
+     "斑比 Sherlock 銅管"
+    ]
+   }
+  },
+  {
+   "start": 2820,
+   "ko": "멤버들이 문학 콘서트 솔로 무대 의상으로 갈아입고 서로의 모습에 감탄한다",
+   "ja": {
+    "summary": "ムナクコンサートのソロステージ衣装に着替え、メンバーがお互いの姿に見惚れる",
+    "keywords": [
+     "ソロステージ",
+     "衣装",
+     "ドラキュラ",
+     "裸足"
+    ],
+    "queries": [
+     "ムナク コンサート ソロ 衣装",
+     "ソロ 衣装チェンジ"
+    ]
+   },
+   "en": {
+    "summary": "The members change into their Munhak concert solo stage outfits and admire each other’s looks",
+    "keywords": [
+     "solo stage",
+     "outfit",
+     "Dracula",
+     "barefoot"
+    ],
+    "queries": [
+     "Munhak solo outfits",
+     "solo outfit change"
+    ]
+   },
+   "tw": {
+    "summary": "成員們換上文鶴演唱會的個人舞台服裝，互相讚嘆對方的造型",
+    "keywords": [
+     "solo舞台",
+     "服裝",
+     "德古拉",
+     "赤腳"
+    ],
+    "queries": [
+     "文鶴演唱會 solo服裝",
+     "solo換裝"
+    ]
+   }
+  },
+  {
+   "start": 2910,
+   "ko": "노아가 맨발 무대를 마친 하민이 발을 계속 털던 걸 봤는데 압정이 박혀 있었다고 한다",
+   "ja": {
+    "summary": "裸足ステージの後ハミンがずっと足を払っていたのを見たら、画鋲が刺さっていたとノアが話す",
+    "keywords": [
+     "ハミンソロ",
+     "裸足",
+     "画鋲",
+     "Spider"
+    ],
+    "queries": [
+     "ハミン 画鋲",
+     "ハミン 裸足"
+    ]
+   },
+   "en": {
+    "summary": "Noah reveals Hamin kept shaking his foot after his barefoot stage because three thumbtacks had gotten stuck in it",
+    "keywords": [
+     "Hamin solo",
+     "barefoot",
+     "thumbtack",
+     "Spider"
+    ],
+    "queries": [
+     "Hamin thumbtack",
+     "Hamin barefoot"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說看到赤腳跳完舞台的河玟一直在甩腳，原來是腳底紮了圖釘",
+    "keywords": [
+     "河玟solo",
+     "赤腳",
+     "圖釘",
+     "Spider"
+    ],
+    "queries": [
+     "河玟 圖釘",
+     "河玟 赤腳"
+    ]
+   }
+  },
+  {
+   "start": 3030,
+   "ko": "밤비가 카드 마술은 못 해도 비둘기는 있다며 귀여운 표정을 짓는다",
+   "ja": {
+    "summary": "カードマジックはできないけれどハトならいると、バンビが可愛い表情を見せる",
+    "keywords": [
+     "ハト",
+     "カードマジック",
+     "表情"
+    ],
+    "queries": [
+     "バンビ ハト",
+     "バンビ カードマジック"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he can’t do card tricks, only pull out a dove, and makes an adorable face",
+    "keywords": [
+     "dove",
+     "card trick",
+     "expression"
+    ],
+    "queries": [
+     "Bamby dove",
+     "Bamby card trick"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說不會變撲克牌魔術但有鴿子，並露出超可愛的表情",
+    "keywords": [
+     "鴿子",
+     "撲克牌魔術",
+     "表情"
+    ],
+    "queries": [
+     "斑比 鴿子",
+     "斑比 撲克牌魔術"
+    ]
+   }
+  },
+  {
+   "start": 3072,
+   "ko": "노아가 드라큘라 메이크업과 노란 머리로 등장해 멤버들이 진한 향수 냄새가 날 것 같다고 한다",
+   "ja": {
+    "summary": "ドラキュラメイクと金髪で登場したノアに、濃い香水の匂いがしそうだとメンバーが話す",
+    "keywords": [
+     "ノアソロ",
+     "ドラキュラ",
+     "メイク",
+     "金髪"
+    ],
+    "queries": [
+     "ノア ドラキュラ メイク",
+     "ノア トム 香水"
+    ]
+   },
+   "en": {
+    "summary": "As Noah appears in Dracula makeup and blonde hair, the members joke he looks like he smells of strong perfume",
+    "keywords": [
+     "Noah solo",
+     "Dracula",
+     "makeup",
+     "blonde hair"
+    ],
+    "queries": [
+     "Noah Dracula makeup",
+     "Noah Tom perfume"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞頂著德古拉妝容和金髮登場，成員們說感覺身上會飄出濃濃的香水味",
+    "keywords": [
+     "諾亞solo",
+     "德古拉",
+     "妝容",
+     "金髮"
+    ],
+    "queries": [
+     "諾亞 德古拉 妝容",
+     "諾亞 Tom 香水"
+    ]
+   }
+  },
+  {
+   "start": 3195,
+   "ko": "예준이 솔로곡 Close To You는 가장 잘할 수 있고 사람 냄새가 나는 모습을 보여 주려고 골랐다고 한다",
+   "ja": {
+    "summary": "ソロ曲「Close To You」は一番得意で、人間味のある姿を見せたくて選んだとイェジュンが話す",
+    "keywords": [
+     "イェジュンソロ",
+     "Close To You",
+     "選曲",
+     "人間味"
+    ],
+    "queries": [
+     "イェジュン ソロ 選曲",
+     "イェジュン Close To You"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he picked his solo song “Close To You” because it suits him best and shows a warm, human side",
+    "keywords": [
+     "Yejun solo",
+     "Close To You",
+     "song choice",
+     "human warmth"
+    ],
+    "queries": [
+     "Yejun solo song",
+     "Yejun Close To You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說選個人曲〈Close To You〉是因為最擅長，也想展現有人情味的一面",
+    "keywords": [
+     "藝俊solo",
+     "Close To You",
+     "選曲",
+     "人情味"
+    ],
+    "queries": [
+     "藝俊 solo 選曲",
+     "藝俊 Close To You"
+    ]
+   }
+  },
+  {
+   "start": 3330,
+   "ko": "예준이 라라랜드를 볼 때마다 자기 생각이 나길 바라며 솔로 무대를 연출했다고 한다",
+   "ja": {
+    "summary": "映画『ラ・ラ・ランド』を見るたびに自分を思い出してほしいと願い、ソロステージを演出したとイェジュンが話す",
+    "keywords": [
+     "イェジュンソロ",
+     "ラ・ラ・ランド",
+     "演出",
+     "ウッドランド"
+    ],
+    "queries": [
+     "イェジュン ラ・ラ・ランド",
+     "イェジュン ソロ ラ・ラ・ランド"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he directed his solo stage hoping fans will think of him whenever they watch or hear La La Land",
+    "keywords": [
+     "Yejun solo",
+     "La La Land",
+     "directing",
+     "Woodland"
+    ],
+    "queries": [
+     "Yejun La La Land",
+     "Yejun solo La La Land"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說策劃個人舞台是希望PLLI每次看到或聽到《樂來越愛你》都會想起他",
+    "keywords": [
+     "藝俊solo",
+     "樂來越愛你",
+     "舞台設計",
+     "Woodland"
+    ],
+    "queries": [
+     "藝俊 樂來越愛你",
+     "藝俊 solo 樂來越愛你"
+    ]
+   }
+  },
+  {
+   "start": 3512,
+   "ko": "하민이 예준에게 다음 솔로는 영화 어바웃 타임으로 해 달라고 제안한다",
+   "ja": {
+    "summary": "次のソロは映画『アバウト・タイム』でやってほしいと、ハミンがイェジュンに提案する",
+    "keywords": [
+     "アバウト・タイム",
+     "ソロ",
+     "おすすめ"
+    ],
+    "queries": [
+     "ハミン アバウト・タイム",
+     "イェジュン アバウト・タイム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin suggests Yejun base his next solo stage on the movie About Time",
+    "keywords": [
+     "About Time",
+     "solo",
+     "recommendation"
+    ],
+    "queries": [
+     "Hamin About Time",
+     "Yejun About Time"
+    ]
+   },
+   "tw": {
+    "summary": "河玟向藝俊提議下次個人舞台可以做電影《真愛每一天》的主題",
+    "keywords": [
+     "真愛每一天",
+     "solo",
+     "推薦"
+    ],
+    "queries": [
+     "河玟 真愛每一天",
+     "藝俊 真愛每一天"
+    ]
+   }
+  },
+  {
+   "start": 3615,
+   "ko": "예준이 솔로 무대의 메리골드 꽃다발은 플리이고 플리와 둘이 춤추는 장면이라고 설명한다",
+   "ja": {
+    "summary": "ソロステージのマリーゴールドの花束はPLLIであり、二人で踊る場面だとイェジュンが説明する",
+    "keywords": [
+     "イェジュンソロ",
+     "花束",
+     "マリーゴールド",
+     "一対一"
+    ],
+    "queries": [
+     "イェジュン 花束",
+     "イェジュン ソロ マリーゴールド"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains the marigold bouquet in his solo stage represents PLLI and dancing one-on-one together",
+    "keywords": [
+     "Yejun solo",
+     "bouquet",
+     "marigold",
+     "one-on-one"
+    ],
+    "queries": [
+     "Yejun bouquet",
+     "Yejun solo marigold"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊解釋個人舞台上的萬壽菊花束象徵PLLI，是和PLLI一對一跳舞的畫面",
+    "keywords": [
+     "藝俊solo",
+     "花束",
+     "萬壽菊",
+     "一對一"
+    ],
+    "queries": [
+     "藝俊 花束",
+     "藝俊 solo 萬壽菊"
+    ]
+   }
+  },
+  {
+   "start": 3735,
+   "ko": "노아가 예준의 솔로 무대가 너무 섹시해서 짜증 났고 밤비와 자기 무대는 어떡하냐며 걱정했다고 한다",
+   "ja": {
+    "summary": "イェジュンのソロがセクシーすぎて腹が立ち、バンビと自分のステージをどうしようか悩んだとノアが話す",
+    "keywords": [
+     "イェジュンソロ",
+     "セクシー",
+     "心配"
+    ],
+    "queries": [
+     "ノア イェジュン セクシー",
+     "ウノ イェジュン 次の順番"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Yejun’s solo was annoyingly sexy and worried him and Bamby about their own stages",
+    "keywords": [
+     "Yejun solo",
+     "sexy",
+     "worry"
+    ],
+    "queries": [
+     "Noah Yejun sexy",
+     "Eunho after Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說藝俊的個人舞台性感得讓人煩躁，害他和斑比很擔心自己的舞台怎麼辦",
+    "keywords": [
+     "藝俊solo",
+     "性感",
+     "擔心"
+    ],
+    "queries": [
+     "諾亞 藝俊 性感",
+     "銀虎 藝俊 下一棒"
+    ]
+   }
+  },
+  {
+   "start": 3820,
+   "ko": "예준이 흑백 화면에서 우산을 드는 장면은 비가 와도 플리와 함께라는 뜻이라고 한다",
+   "ja": {
+    "summary": "モノクロ画面で傘をさす場面は、雨が降ってもPLLIと一緒だという意味だとイェジュンが話す",
+    "keywords": [
+     "イェジュンソロ",
+     "傘",
+     "モノクロ",
+     "オオカミの誘惑"
+    ],
+    "queries": [
+     "イェジュン 傘 ソロ",
+     "イェジュン トゥドゥの誘惑"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says holding the umbrella in the black-and-white scene means he is with PLLI even in the rain",
+    "keywords": [
+     "Yejun solo",
+     "umbrella",
+     "black and white",
+     "Temptation of Wolves"
+    ],
+    "queries": [
+     "Yejun umbrella solo",
+     "Yejun Dudu temptation"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說在黑白畫面裡撐傘，代表就算下雨也和PLLI在一起",
+    "keywords": [
+     "藝俊solo",
+     "雨傘",
+     "黑白",
+     "狼的誘惑"
+    ],
+    "queries": [
+     "藝俊 雨傘 solo",
+     "藝俊 Dudu的誘惑"
+    ]
+   }
+  },
+  {
+   "start": 3975,
+   "ko": "은호가 춤에 자신이 없는 자신을 이기려고 솔로곡에 댄스 브레이크를 일부러 넣었다고 한다",
+   "ja": {
+    "summary": "ダンスに自信のない自分に打ち勝つため、ソロ曲にわざとダンスブレイクを入れたとウノが話す",
+    "keywords": [
+     "ウノソロ",
+     "Taste",
+     "ダンスブレイク",
+     "挑戦"
+    ],
+    "queries": [
+     "ウノ ソロ ダンスブレイク",
+     "ウノ Taste"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he intentionally added a dance break to his solo song to overcome his lack of confidence in dancing",
+    "keywords": [
+     "Eunho solo",
+     "Taste",
+     "dance break",
+     "challenge"
+    ],
+    "queries": [
+     "Eunho solo dance break",
+     "Eunho Taste"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說為了戰勝對跳舞沒自信的自己，刻意在個人曲裡加了舞蹈間奏",
+    "keywords": [
+     "銀虎solo",
+     "Taste",
+     "舞蹈間奏",
+     "挑戰"
+    ],
+    "queries": [
+     "銀虎 solo 舞蹈間奏",
+     "銀虎 Taste"
+    ]
+   }
+  },
+  {
+   "start": 4120,
+   "ko": "멤버들이 은호 솔로 무대의 욕조 장면을 맛있었다고 칭찬한다",
+   "ja": {
+    "summary": "ウノのソロステージのバスタブのシーンを「おいしかった」とメンバーが絶賛する",
+    "keywords": [
+     "ウノソロ",
+     "バスタブ",
+     "Taste"
+    ],
+    "queries": [
+     "ウノ バスタブ",
+     "ウノ ソロ バスタブ"
+    ]
+   },
+   "en": {
+    "summary": "The members praise the bathtub scene in Eunho’s solo stage as “delicious”",
+    "keywords": [
+     "Eunho solo",
+     "bathtub",
+     "Taste"
+    ],
+    "queries": [
+     "Eunho bathtub",
+     "Eunho solo bathtub"
+    ]
+   },
+   "tw": {
+    "summary": "成員們大讚銀虎個人舞台的浴缸畫面非常「美味」",
+    "keywords": [
+     "銀虎solo",
+     "浴缸",
+     "Taste"
+    ],
+    "queries": [
+     "銀虎 浴缸",
+     "銀虎 solo 浴缸"
+    ]
+   }
+  },
+  {
+   "start": 4170,
+   "ko": "은호가 압박감이 커 밥 먹을 때도 춤 연습을 했고 실수 없이 해내 뿌듯했다고 한다",
+   "ja": {
+    "summary": "プレッシャーが大きくご飯を食べる時もダンスを練習し、ミスなくやり遂げて誇らしかったとウノが話す",
+    "keywords": [
+     "ウノソロ",
+     "練習",
+     "プレッシャー",
+     "達成感"
+    ],
+    "queries": [
+     "ウノ ダンス練習",
+     "ウノ ソロ 達成感"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says the pressure was huge so he even practiced while eating, and feels proud pulling it off mistake-free",
+    "keywords": [
+     "Eunho solo",
+     "practice",
+     "pressure",
+     "proud"
+    ],
+    "queries": [
+     "Eunho dance practice",
+     "Eunho solo proud"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說壓力很大連吃飯都在練舞，零失誤完成讓他很自豪",
+    "keywords": [
+     "銀虎solo",
+     "練習",
+     "壓力",
+     "成就感"
+    ],
+    "queries": [
+     "銀虎 練舞",
+     "銀虎 solo 成就感"
+    ]
+   }
+  },
+  {
+   "start": 4350,
+   "ko": "하민이 은호에게 솔로 춤을 시켜 놓고 오토바이 타는 장난을 친다",
+   "ja": {
+    "summary": "ウノにソロダンスを踊らせた後、ハミンがバイクに乗るふりをしてからかう",
+    "keywords": [
+     "バイク",
+     "いたずら",
+     "ウノソロ"
+    ],
+    "queries": [
+     "ハミン バイク いたずら",
+     "ウノ 利用された"
+    ]
+   },
+   "en": {
+    "summary": "Hamin gets Eunho to perform his solo dance only to prank him by pretending to ride a motorcycle",
+    "keywords": [
+     "motorcycle",
+     "prank",
+     "Eunho solo"
+    ],
+    "queries": [
+     "Hamin motorcycle prank",
+     "Eunho tricked"
+    ]
+   },
+   "tw": {
+    "summary": "河玟叫銀虎跳個人舞台的舞，結果只是為了配合自己演騎摩托車的玩笑",
+    "keywords": [
+     "摩托車",
+     "惡作劇",
+     "銀虎solo"
+    ],
+    "queries": [
+     "河玟 摩托車 惡作劇",
+     "銀虎 被利用"
+    ]
+   }
+  },
+  {
+   "start": 4445,
+   "ko": "은호가 노력은 배신하지 않는다는 걸 느낀 무대였다고 소감을 말한다",
+   "ja": {
+    "summary": "努力は裏切らないと改めて感じたステージだったと、ウノが感想を語る",
+    "keywords": [
+     "ウノソロ",
+     "努力",
+     "名言"
+    ],
+    "queries": [
+     "ウノ 努力は裏切らない",
+     "ウノ ソロ 感想"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares that his solo stage reminded him once again that hard work never betrays you",
+    "keywords": [
+     "Eunho solo",
+     "hard work",
+     "quote"
+    ],
+    "queries": [
+     "Eunho hard work quote",
+     "Eunho solo thoughts"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎發表感言說，這是讓他再次體會到「努力不會背叛自己」的舞台",
+    "keywords": [
+     "銀虎solo",
+     "努力",
+     "名言"
+    ],
+    "queries": [
+     "銀虎 努力不會背叛",
+     "銀虎 solo 感言"
+    ]
+   }
+  },
+  {
+   "start": 4520,
+   "ko": "하민이 솔로곡 스파이더를 준비하며 드론까지 띄워 직접 시안을 찍어 왔다고 한다",
+   "ja": {
+    "summary": "ソロ曲「Spider」の準備で、ドローンまで飛ばして自分で試案を撮ってきたとハミンが話す",
+    "keywords": [
+     "ハミンソロ",
+     "Spider",
+     "ドローン",
+     "試案"
+    ],
+    "queries": [
+     "ハミン ドローン",
+     "ハミン Spider 試案"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals he even flew a drone in the practice room to film a draft reference for his solo “Spider”",
+    "keywords": [
+     "Hamin solo",
+     "Spider",
+     "drone",
+     "draft"
+    ],
+    "queries": [
+     "Hamin drone",
+     "Hamin Spider draft"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說準備個人曲〈Spider〉時，還自己飛無人機來拍分鏡提案",
+    "keywords": [
+     "河玟solo",
+     "Spider",
+     "無人機",
+     "提案"
+    ],
+    "queries": [
+     "河玟 無人機",
+     "河玟 Spider 提案"
+    ]
+   }
+  },
+  {
+   "start": 4560,
+   "ko": "하민이 스파이더를 고르자 원곡 안무가가 반가워했고 거미는 무리 짓지 않아 혼자 춤췄다고 한다",
+   "ja": {
+    "summary": "「Spider」を選ぶと原曲の振付師が喜んでくれ、蜘蛛は群れないから一人で踊ったとハミンが話す",
+    "keywords": [
+     "ハミンソロ",
+     "Spider",
+     "ホシ",
+     "振付師"
+    ],
+    "queries": [
+     "ハミン Spider ホシ",
+     "ハミン Spider 一人"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says the original choreographer was delighted when he picked “Spider,” and he danced alone because spiders don’t travel in packs",
+    "keywords": [
+     "Hamin solo",
+     "Spider",
+     "Hoshi",
+     "choreographer"
+    ],
+    "queries": [
+     "Hamin Spider Hoshi",
+     "Hamin Spider solo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說他選〈Spider〉時原曲編舞老師很開心，而蜘蛛不群居所以他選擇獨自跳舞",
+    "keywords": [
+     "河玟solo",
+     "Spider",
+     "Hoshi",
+     "編舞老師"
+    ],
+    "queries": [
+     "河玟 Spider Hoshi",
+     "河玟 Spider 獨舞"
+    ]
+   }
+  },
+  {
+   "start": 4690,
+   "ko": "멤버들이 하민이 카메라를 완벽하게 찾아내 인간미가 없었다고 하자 하민이 거미미라고 한다",
+   "ja": {
+    "summary": "カメラを完璧に捉えていて人間味がなかったと言われ、ハミンが「蜘蛛味」だと返す",
+    "keywords": [
+     "ハミンソロ",
+     "カメラ",
+     "人間味",
+     "蜘蛛味"
+    ],
+    "queries": [
+     "ハミン 蜘蛛味",
+     "ハミン 人間味ない"
+    ]
+   },
+   "en": {
+    "summary": "When told his camera work was so flawless it lacked human warmth, Hamin jokes it was “spider charm”",
+    "keywords": [
+     "Hamin solo",
+     "camera",
+     "human charm",
+     "spider charm"
+    ],
+    "queries": [
+     "Hamin spider charm",
+     "Hamin camera"
+    ]
+   },
+   "tw": {
+    "summary": "被成員說找鏡頭太完美毫無人情味，河玟笑稱這是「蜘蛛味」",
+    "keywords": [
+     "河玟solo",
+     "鏡頭",
+     "人情味",
+     "蜘蛛味"
+    ],
+    "queries": [
+     "河玟 蜘蛛味",
+     "河玟 鏡頭"
+    ]
+   }
+  },
+  {
+   "start": 4822,
+   "ko": "하민이 거미가 발에서 머리로 들어와 세뇌되는 걸 표현했고 맨발은 직원 아이디어였다고 한다",
+   "ja": {
+    "summary": "蜘蛛が足から頭へ入り洗脳される様子を表現し、裸足はスタッフのアイデアだったとハミンが話す",
+    "keywords": [
+     "ハミンソロ",
+     "裸足",
+     "蜘蛛",
+     "洗脳"
+    ],
+    "queries": [
+     "ハミン 裸足 理由",
+     "ハミン Spider 振り付け 意味"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains the choreography shows a spider brainwashing him from feet to head, and performing barefoot was a staff member’s idea",
+    "keywords": [
+     "Hamin solo",
+     "barefoot",
+     "spider",
+     "brainwash"
+    ],
+    "queries": [
+     "Hamin barefoot reason",
+     "Hamin Spider meaning"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說編舞表現了蜘蛛從腳爬進頭裡洗腦的過程，而赤腳是工作人員的點子",
+    "keywords": [
+     "河玟solo",
+     "赤腳",
+     "蜘蛛",
+     "洗腦"
+    ],
+    "queries": [
+     "河玟 赤腳 原因",
+     "河玟 Spider 編舞 意義"
+    ]
+   }
+  },
+  {
+   "start": 4948,
+   "ko": "하민이 솔로 무대 인트로와 엔딩 포즈를 첫날과 둘째 날 다르게 했다고 한다",
+   "ja": {
+    "summary": "ソロステージのイントロとエンディングポーズを1日目と2日目で変えたとハミンが話す",
+    "keywords": [
+     "ハミンソロ",
+     "1日目2日目",
+     "エンディングポーズ"
+    ],
+    "queries": [
+     "ハミン エンディングポーズ 違う",
+     "ハミン ソロ 1日目2日目"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares that he changed his solo stage’s intro and ending pose between day one and day two",
+    "keywords": [
+     "Hamin solo",
+     "day 1 day 2",
+     "ending pose"
+    ],
+    "queries": [
+     "Hamin ending pose",
+     "Hamin solo day 1 day 2"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說個人舞台的開場和結尾姿勢在第一天和第二天做得不一樣",
+    "keywords": [
+     "河玟solo",
+     "第一天第二天",
+     "結尾姿勢"
+    ],
+    "queries": [
+     "河玟 結尾姿勢 不同",
+     "河玟 solo 兩天差異"
+    ]
+   }
+  },
+  {
+   "start": 5110,
+   "ko": "노아가 굿보이 곤 배드를 뱀파이어처럼 더 음산하게 편곡하고 안무도 새로 만들었다고 한다",
+   "ja": {
+    "summary": "「Good Boy Gone Bad」を吸血鬼のように不気味に編曲し、振り付けも新しく作ったとノアが話す",
+    "keywords": [
+     "ノアソロ",
+     "Good Boy Gone Bad",
+     "吸血鬼",
+     "編曲"
+    ],
+    "queries": [
+     "ノア Good Boy Gone Bad",
+     "ノア ソロ 吸血鬼"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he rearranged “Good Boy Gone Bad” with a darker vampire vibe and created brand-new choreography",
+    "keywords": [
+     "Noah solo",
+     "Good Boy Gone Bad",
+     "vampire",
+     "arrangement"
+    ],
+    "queries": [
+     "Noah Good Boy Gone Bad",
+     "Noah solo vampire"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說把〈Good Boy Gone Bad〉改編成像吸血鬼一樣更陰森，還重新編了舞",
+    "keywords": [
+     "諾亞solo",
+     "Good Boy Gone Bad",
+     "吸血鬼",
+     "改編"
+    ],
+    "queries": [
+     "諾亞 Good Boy Gone Bad",
+     "諾亞 solo 吸血鬼"
+    ]
+   }
+  },
+  {
+   "start": 5370,
+   "ko": "하민이 노아의 드라큘라 무대에서 마이클 잭슨의 스릴러를 처음 본 것 같은 충격을 받았다고 한다",
+   "ja": {
+    "summary": "ノアのドラキュラステージに、マイケル・ジャクソンの「Thriller」を初めて見たような衝撃を受けたとハミンが話す",
+    "keywords": [
+     "ノアソロ",
+     "ドラキュラ",
+     "Thriller",
+     "絶賛"
+    ],
+    "queries": [
+     "ハミン ノア Thriller",
+     "ノア ドラキュラ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin praises Noah’s Dracula stage, saying it hit him with the same impact as seeing Michael Jackson’s “Thriller” for the first time",
+    "keywords": [
+     "Noah solo",
+     "Dracula",
+     "Thriller",
+     "praise"
+    ],
+    "queries": [
+     "Hamin Noah Thriller",
+     "Noah Dracula"
+    ]
+   },
+   "tw": {
+    "summary": "河玟盛讚諾亞的德古拉舞台，說給他的衝擊感像第一次看到麥可·傑克森的〈Thriller〉",
+    "keywords": [
+     "諾亞solo",
+     "德古拉",
+     "Thriller",
+     "盛讚"
+    ],
+    "queries": [
+     "河玟 諾亞 Thriller",
+     "諾亞 德古拉"
+    ]
+   }
+  },
+  {
+   "start": 5475,
+   "ko": "노아가 관과 메이크업까지 계속 아이디어를 추가해 직원들을 괴롭혔다고 미안해한다",
+   "ja": {
+    "summary": "棺やメイクまで次々とアイデアを追加してスタッフを困らせたと、ノアが申し訳なさそうに話す",
+    "keywords": [
+     "ノアソロ",
+     "棺",
+     "アイライン",
+     "メイク"
+    ],
+    "queries": [
+     "ノア 棺",
+     "ノア アイライン"
+    ]
+   },
+   "en": {
+    "summary": "Noah feels apologetic for keeping staff busy by continuously adding ideas like the coffin and makeup details",
+    "keywords": [
+     "Noah solo",
+     "coffin",
+     "eyeliner",
+     "makeup"
+    ],
+    "queries": [
+     "Noah coffin",
+     "Noah eyeliner"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞不好意思地說從棺材到妝容一直加點子，讓工作人員辛苦了",
+    "keywords": [
+     "諾亞solo",
+     "棺材",
+     "眼線",
+     "妝容"
+    ],
+    "queries": [
+     "諾亞 棺材",
+     "諾亞 眼線"
+    ]
+   }
+  },
+  {
+   "start": 5665,
+   "ko": "하민이 월드투어에서는 셜록을 다섯 번 해서 오셜록까지 가자고 밤비를 놀린다",
+   "ja": {
+    "summary": "ワールドツアーでは「Sherlock」を5回踊って「5シャーロック」まで行こうとハミンがバンビをからかう",
+    "keywords": [
+     "バンビソロ",
+     "Sherlock",
+     "2シャーロック",
+     "5シャーロック"
+    ],
+    "queries": [
+     "バンビ 5シャーロック",
+     "バンビ 2シャーロック"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teases Bamby by suggesting he perform “Sherlock” five times on the world tour to make it “5 Sherlock”",
+    "keywords": [
+     "Bamby solo",
+     "Sherlock",
+     "2 Sherlock",
+     "5 Sherlock"
+    ],
+    "queries": [
+     "Bamby 5 Sherlock",
+     "Bamby 2 Sherlock"
+    ]
+   },
+   "tw": {
+    "summary": "河玟調侃斑比說世界巡迴乾脆跳五次〈Sherlock〉，湊成「五夏洛克」",
+    "keywords": [
+     "斑比solo",
+     "Sherlock",
+     "二夏洛克",
+     "五夏洛克"
+    ],
+    "queries": [
+     "斑比 五夏洛克",
+     "斑比 二夏洛克"
+    ]
+   }
+  },
+  {
+   "start": 5770,
+   "ko": "밤비가 셜록 가사의 샤이니스 백을 봉구 대신 밤비 이즈 백으로 바꾼 이유를 말한다",
+   "ja": {
+    "summary": "「Sherlock」の歌詞「SHINee’s back」を、ボングではなく「Bamby is back」に変えた理由をバンビが話す",
+    "keywords": [
+     "バンビソロ",
+     "Sherlock",
+     "Bamby is back",
+     "SHINee"
+    ],
+    "queries": [
+     "バンビ is back 裏話",
+     "バンビ Sherlock 選曲"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains why he changed “Sherlock”’s lyric from “SHINee’s back” to “Bamby is back” instead of Bonggu",
+    "keywords": [
+     "Bamby solo",
+     "Sherlock",
+     "Bamby is back",
+     "SHINee"
+    ],
+    "queries": [
+     "Bamby is back story",
+     "Bamby Sherlock"
+    ]
+   },
+   "tw": {
+    "summary": "斑比解釋把〈Sherlock〉歌詞的「SHINee’s back」改成「Bamby is back」而不是Bonggu的原因",
+    "keywords": [
+     "斑比solo",
+     "Sherlock",
+     "Bamby is back",
+     "SHINee"
+    ],
+    "queries": [
+     "斑比 is back 幕後",
+     "斑比 Sherlock 選曲"
+    ]
+   }
+  },
+  {
+   "start": 5915,
+   "ko": "밤비가 셜록을 다 추고 쓰러진 뒤에야 사고가 난 걸 알고 10초만 쉬고 다시 췄다고 한다",
+   "ja": {
+    "summary": "「Sherlock」を踊り切って倒れ込んだ後に事故を知り、10秒休んでもう一度踊ったとバンビが話す",
+    "keywords": [
+     "バンビソロ",
+     "2シャーロック",
+     "事故",
+     "再演"
+    ],
+    "queries": [
+     "バンビ Sherlock 事故",
+     "バンビ 2回踊った Sherlock"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he only realized an accident happened after collapsing at the end of “Sherlock,” then rested 10 seconds to perform it again",
+    "keywords": [
+     "Bamby solo",
+     "2 Sherlock",
+     "accident",
+     "encore"
+    ],
+    "queries": [
+     "Bamby Sherlock accident",
+     "Bamby 2 Sherlock"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說跳完〈Sherlock〉倒下後才知道發生事故，休息10秒就決定再跳一次",
+    "keywords": [
+     "斑比solo",
+     "二夏洛克",
+     "事故",
+     "重跳"
+    ],
+    "queries": [
+     "斑比 Sherlock 事故",
+     "斑比 重跳 Sherlock"
+    ]
+   }
+  },
+  {
+   "start": 6090,
+   "ko": "밤비가 두 번째 셜록은 앞부분만 살살 하려다 플리 함성이 너무 커서 온 힘을 다했다고 한다",
+   "ja": {
+    "summary": "2回目の「Sherlock」は前半を軽くするつもりだったが、PLLIの歓声が大きくて全力を出したとバンビが話す",
+    "keywords": [
+     "バンビソロ",
+     "2シャーロック",
+     "歓声"
+    ],
+    "queries": [
+     "バンビ 2シャーロック 感想",
+     "バンビ 歓声"
+    ]
+   },
+   "en": {
+    "summary": "Bamby admits he planned to take it easy during the second “Sherlock,” but PLLI’s loud cheers pushed him to go all out",
+    "keywords": [
+     "Bamby solo",
+     "2 Sherlock",
+     "cheers"
+    ],
+    "queries": [
+     "Bamby 2 Sherlock thoughts",
+     "Bamby cheers"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說第二次跳〈Sherlock〉原本前半段想輕鬆一點，但PLLI歡呼聲太大讓他全力以赴",
+    "keywords": [
+     "斑比solo",
+     "二夏洛克",
+     "歡呼聲"
+    ],
+    "queries": [
+     "斑比 二夏洛克 感想",
+     "斑比 歡呼聲"
+    ]
+   }
+  },
+  {
+   "start": 6200,
+   "ko": "밤비가 솔로 무대 시계는 자기 생일과 플리의 날을 가리켰다고 숨은 뜻을 알려 준다",
+   "ja": {
+    "summary": "ソロステージの時計は自分の誕生日とPLLIの日を指していたと、バンビが隠れた意味を明かす",
+    "keywords": [
+     "バンビソロ",
+     "時計",
+     "誕生日",
+     "隠れた意味"
+    ],
+    "queries": [
+     "バンビ Sherlock 時計",
+     "バンビ 誕生日 時計"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals the hidden meaning behind his solo stage’s clock, which pointed to his birthday and PLLI’s anniversary",
+    "keywords": [
+     "Bamby solo",
+     "clock",
+     "birthday",
+     "hidden meaning"
+    ],
+    "queries": [
+     "Bamby Sherlock clock",
+     "Bamby birthday clock"
+    ]
+   },
+   "tw": {
+    "summary": "斑比揭露個人舞台時鐘的隱藏含意，分別指向自己的生日和PLLI的紀念日",
+    "keywords": [
+     "斑比solo",
+     "時鐘",
+     "生日",
+     "隱藏含意"
+    ],
+    "queries": [
+     "斑比 Sherlock 時鐘",
+     "斑比 生日 時鐘"
+    ]
+   }
+  },
+  {
+   "start": 6275,
+   "ko": "밤비가 셜록 댄스 브레이크는 베놈의 심비오트를 떼어 내고 플리에게 가는 이야기라고 한다",
+   "ja": {
+    "summary": "「Sherlock」のダンスブレイクは、ヴェノムのシンビオートを引き剥がしてPLLIの元へ行く物語だとバンビが話す",
+    "keywords": [
+     "バンビソロ",
+     "Sherlock",
+     "ヴェノム",
+     "シンビオート"
+    ],
+    "queries": [
+     "バンビ ヴェノム",
+     "バンビ Sherlock ストーリー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains the “Sherlock” dance break tells the story of ripping off Venom’s symbiote to reach PLLI",
+    "keywords": [
+     "Bamby solo",
+     "Sherlock",
+     "Venom",
+     "symbiote"
+    ],
+    "queries": [
+     "Bamby Venom",
+     "Bamby Sherlock story"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說〈Sherlock〉的舞蹈間奏是撕掉猛毒的共生體、奔向PLLI的故事",
+    "keywords": [
+     "斑比solo",
+     "Sherlock",
+     "猛毒",
+     "共生體"
+    ],
+    "queries": [
+     "斑比 猛毒",
+     "斑比 Sherlock 故事"
+    ]
+   }
+  },
+  {
+   "start": 6445,
+   "ko": "노아가 예준과 밤비 무대는 이야기가 있는데 자기는 도파민, 은호는 직진 섹시였다고 비교한다",
+   "ja": {
+    "summary": "イェジュンとバンビは物語性があり、自分はドーパミン、ウノは直球セクシーだったとノアが比較する",
+    "keywords": [
+     "ソロステージ",
+     "ドーパミン",
+     "セクシー"
+    ],
+    "queries": [
+     "ノア ドーパミン ステージ",
+     "ウノ 直球セクシー"
+    ]
+   },
+   "en": {
+    "summary": "Noah compares the solo stages, saying Yejun and Bamby had stories while he was pure dopamine and Eunho was straight-up sexy",
+    "keywords": [
+     "solo stage",
+     "dopamine",
+     "sexy"
+    ],
+    "queries": [
+     "Noah dopamine stage",
+     "Eunho straight sexy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞比較大家的個人舞台，說藝俊和斑比有故事，自己走多巴胺路線，銀虎則是直球性感",
+    "keywords": [
+     "solo舞台",
+     "多巴胺",
+     "性感"
+    ],
+    "queries": [
+     "諾亞 多巴胺 舞台",
+     "銀虎 直球性感"
+    ]
+   }
+  },
+  {
+   "start": 6500,
+   "ko": "밤비가 베놈에게 삼켜지고 떼어 내는 춤을 직접 추며 설명한다",
+   "ja": {
+    "summary": "ヴェノムに飲み込まれ、引き剥がすダンスをバンビが実際に踊りながら説明する",
+    "keywords": [
+     "バンビソロ",
+     "ヴェノムダンス",
+     "ダンス"
+    ],
+    "queries": [
+     "バンビ ヴェノムダンス",
+     "バンビ 踊りながら説明"
+    ]
+   },
+   "en": {
+    "summary": "Bamby demonstrates and explains the choreography where he gets swallowed by Venom and tears it off",
+    "keywords": [
+     "Bamby solo",
+     "Venom dance",
+     "choreography"
+    ],
+    "queries": [
+     "Bamby Venom dance",
+     "Bamby dance explanation"
+    ]
+   },
+   "tw": {
+    "summary": "斑比親自示範並解說被猛毒吞噬後又撕掉它的舞蹈動作",
+    "keywords": [
+     "斑比solo",
+     "猛毒舞",
+     "編舞"
+    ],
+    "queries": [
+     "斑比 猛毒舞",
+     "斑比 跳舞解說"
+    ]
+   }
+  },
+  {
+   "start": 6706,
+   "ko": "은호가 왓치미우 무대에서 자기 멋짐에 취해 소름이 돋았다고 한다",
+   "ja": {
+    "summary": "「Watch Me Woo」のステージで自分の格好よさに酔いしれ、鳥肌が立ったとウノが話す",
+    "keywords": [
+     "Watch Me Woo",
+     "ナルシスト",
+     "東洋風"
+    ],
+    "queries": [
+     "ウノ ナルシスト",
+     "ウノ Watch Me Woo 格好いい"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he got goosebumps admiring how cool he looked during the “Watch Me Woo” stage",
+    "keywords": [
+     "Watch Me Woo",
+     "self-admiration",
+     "oriental style"
+    ],
+    "queries": [
+     "Eunho self-admiration",
+     "Eunho Watch Me Woo cool"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說在〈Watch Me Woo〉舞台上被自己的帥氣陶醉到起雞皮疙瘩",
+    "keywords": [
+     "Watch Me Woo",
+     "自我陶醉",
+     "東方風"
+    ],
+    "queries": [
+     "銀虎 自我陶醉",
+     "銀虎 Watch Me Woo 帥氣"
+    ]
+   }
+  },
+  {
+   "start": 6763,
+   "ko": "은호가 무대에 나온 호랑이를 형님으로서 길들였고 등이 푹신했다고 상황극을 한다",
+   "ja": {
+    "summary": "ステージに出た虎を兄貴として手なずけ、背中がふかふかだったとウノがコントをする",
+    "keywords": [
+     "虎",
+     "Watch Me Woo",
+     "コント",
+     "座り心地"
+    ],
+    "queries": [
+     "ウノ 虎",
+     "ウノ 虎の背中"
+    ]
+   },
+   "en": {
+    "summary": "Eunho plays out a skit claiming he tamed the stage tiger as its hyung and that its back was plush",
+    "keywords": [
+     "tiger",
+     "Watch Me Woo",
+     "skit",
+     "comfort"
+    ],
+    "queries": [
+     "Eunho tiger",
+     "Eunho tiger back"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎演起情境劇，說以大哥的身分馴服了舞台上的老虎，背很軟很好坐",
+    "keywords": [
+     "老虎",
+     "Watch Me Woo",
+     "情境劇",
+     "坐感"
+    ],
+    "queries": [
+     "銀虎 老虎",
+     "銀虎 老虎背"
+    ]
+   }
+  },
+  {
+   "start": 6910,
+   "ko": "하민이 왼발잡이라 턴이 안 되는 예준에게 꿀밤이라고 외치며 도는 법을 가르쳤다고 한다",
+   "ja": {
+    "summary": "左利きでターンが苦手なイェジュンに、デコピンと叫びながら回るコツを教えたとハミンが話す",
+    "keywords": [
+     "ターン",
+     "デコピン",
+     "左足",
+     "Watch Me Woo"
+    ],
+    "queries": [
+     "イェジュン デコピン ターン",
+     "ハミン イェジュン ターン レッスン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he taught left-footed Yejun how to turn by having him shout “flick” (kkulbam) while spinning",
+    "keywords": [
+     "turn",
+     "flick",
+     "left-footed",
+     "Watch Me Woo"
+    ],
+    "queries": [
+     "Yejun flick turn",
+     "Hamin Yejun turn lesson"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說教左撇子轉不好圈的藝俊，喊著「彈額頭」來練習轉圈的方法",
+    "keywords": [
+     "轉圈",
+     "彈額頭",
+     "左撇子",
+     "Watch Me Woo"
+    ],
+    "queries": [
+     "藝俊 彈額頭 轉圈",
+     "河玟 藝俊 轉圈 教學"
+    ]
+   }
+  },
+  {
+   "start": 7040,
+   "ko": "노아가 부채로 예준의 턱을 당기는 리즈 페어 안무를 즉석에서 만들었다고 보여 준다",
+   "ja": {
+    "summary": "扇子でイェジュンの顎を引く「Rizz」のペア振り付けを、その場で作ったとノアが見せる",
+    "keywords": [
+     "Rizz",
+     "扇子",
+     "ペア振り付け",
+     "顎"
+    ],
+    "queries": [
+     "ノア イェジュン 扇子 顎",
+     "ノア Rizz 扇子"
+    ]
+   },
+   "en": {
+    "summary": "Noah demonstrates the “Rizz” pair choreography where he pulls Yejun’s chin with a fan, saying he made it up on the spot",
+    "keywords": [
+     "Rizz",
+     "fan",
+     "pair choreography",
+     "chin"
+    ],
+    "queries": [
+     "Noah Yejun fan chin",
+     "Noah Rizz fan"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞示範〈Rizz〉裡用扇子拉藝俊下巴的雙人編舞，說是當場想出來的",
+    "keywords": [
+     "Rizz",
+     "扇子",
+     "雙人編舞",
+     "下巴"
+    ],
+    "queries": [
+     "諾亞 藝俊 扇子 下巴",
+     "諾亞 Rizz 扇子"
+    ]
+   }
+  },
+  {
+   "start": 7190,
+   "ko": "하민이 버추얼 아이돌을 락으로 편곡할 때 걱정했다며 뉴스 앵커 흉내까지 낸다",
+   "ja": {
+    "summary": "「Virtual Idol」をロックに編曲した際、心配だったとハミンが話し、ニュースキャスターのモノマネまでする",
+    "keywords": [
+     "Virtual Idol",
+     "ロック編曲",
+     "キャスターモノマネ"
+    ],
+    "queries": [
+     "ハミン キャスター",
+     "Virtual Idol ロック"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he worried about rearranging “Virtual Idol” into rock, then does an impression of a news anchor",
+    "keywords": [
+     "Virtual Idol",
+     "rock arrangement",
+     "news anchor impression"
+    ],
+    "queries": [
+     "Hamin news anchor",
+     "Virtual Idol rock"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說把〈Virtual Idol〉改編成搖滾版時很擔心，還模仿起新聞主播",
+    "keywords": [
+     "Virtual Idol",
+     "搖滾改編",
+     "模仿主播"
+    ],
+    "queries": [
+     "河玟 主播",
+     "Virtual Idol 搖滾"
+    ]
+   }
+  },
+  {
+   "start": 7345,
+   "ko": "노아가 은호 랩에 더블링을 너무 빨리 넣어 은호가 절었다며 사과한다",
+   "ja": {
+    "summary": "ウノのラップにダブリングを早く入れすぎて、ウノが噛んでしまったとノアが謝る",
+    "keywords": [
+     "Virtual Idol",
+     "ラップ",
+     "ダブリング",
+     "ミス"
+    ],
+    "queries": [
+     "ノア ダブリング ミス",
+     "ウノ ラップ 噛んだ"
+    ]
+   },
+   "en": {
+    "summary": "Noah apologizes to Eunho, saying his mistimed doubling made Eunho stumble during his rap",
+    "keywords": [
+     "Virtual Idol",
+     "rap",
+     "doubling",
+     "mistake"
+    ],
+    "queries": [
+     "Noah doubling mistake",
+     "Eunho rap stumble"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞道歉說自己太早幫銀虎的饒舌墊音，害銀虎吃螺絲了",
+    "keywords": [
+     "Virtual Idol",
+     "饒舌",
+     "墊音",
+     "失誤"
+    ],
+    "queries": [
+     "諾亞 墊音 失誤",
+     "銀虎 饒舌 吃螺絲"
+    ]
+   }
+  },
+  {
+   "start": 7438,
+   "ko": "은호가 높은 리프트에서 뛰어내리는 게 무서웠다며 고양이 하민과 비교한다",
+   "ja": {
+    "summary": "高いリフトから飛び降りるのが怖かったとウノが話し、猫のハミンと比べる",
+    "keywords": [
+     "リフト",
+     "高所恐怖",
+     "ジャンプ"
+    ],
+    "queries": [
+     "ウノ リフト 怖い",
+     "ウノ 高い所"
+    ]
+   },
+   "en": {
+    "summary": "Eunho admits he was scared to jump off the high lift and compares himself to cat-like Hamin",
+    "keywords": [
+     "lift",
+     "fear of heights",
+     "jump"
+    ],
+    "queries": [
+     "Eunho lift scared",
+     "Eunho heights"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說從高升降台跳下來很害怕，並拿自己和像貓一樣的河玟比較",
+    "keywords": [
+     "升降台",
+     "懼高",
+     "跳躍"
+    ],
+    "queries": [
+     "銀虎 升降台 害怕",
+     "銀虎 高處"
+    ]
+   }
+  },
+  {
+   "start": 7490,
+   "ko": "멤버들이 메가 크루 좀비 댄서들과 처음 한 무대에 선 게 꿈꾸던 일이었다고 한다",
+   "ja": {
+    "summary": "メガクルーのゾンビダンサーと初めて同じステージに立てたのが夢だったとメンバーが話す",
+    "keywords": [
+     "Born Savage",
+     "メガクルー",
+     "ゾンビダンサー"
+    ],
+    "queries": [
+     "Born Savage ゾンビダンサー",
+     "PLAVE ダンサー ステージ"
+    ]
+   },
+   "en": {
+    "summary": "The members say performing on stage for the first time with a mega crew of zombie dancers was a dream come true",
+    "keywords": [
+     "Born Savage",
+     "mega crew",
+     "zombie dancers"
+    ],
+    "queries": [
+     "Born Savage zombie dancers",
+     "PLAVE dancers stage"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說第一次和大型殭屍舞群同台演出是他們一直以來的夢想",
+    "keywords": [
+     "Born Savage",
+     "大型舞群",
+     "殭屍舞者"
+    ],
+    "queries": [
+     "Born Savage 殭屍舞者",
+     "PLAVE 舞者 舞台"
+    ]
+   }
+  },
+  {
+   "start": 7600,
+   "ko": "예준이 회사원으로 자란 펌프 업 더 볼륨 의상을 이야기하자 다음은 대표나 결혼식 콘셉트를 상상한다",
+   "ja": {
+    "summary": "会社員に成長した「Pump Up The Volume」の衣装をイェジュンが語り、次は社長や結婚式コンセプトを想像する",
+    "keywords": [
+     "Pump Up The Volume",
+     "オフィスルック",
+     "成長",
+     "結婚式"
+    ],
+    "queries": [
+     "Pump Up The Volume 会社員",
+     "PLAVE 結婚式 コンセプト"
+    ]
+   },
+   "en": {
+    "summary": "As Yejun talks about the office-worker look showing growth in “Pump Up The Volume,” they imagine CEO or wedding concepts next",
+    "keywords": [
+     "Pump Up The Volume",
+     "office look",
+     "growth",
+     "wedding"
+    ],
+    "queries": [
+     "Pump Up The Volume office",
+     "PLAVE wedding concept"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊聊到〈Pump Up The Volume〉長大成上班族的服裝，大家開始想像下次會不會是代表或婚禮概念",
+    "keywords": [
+     "Pump Up The Volume",
+     "上班族穿搭",
+     "成長",
+     "婚禮"
+    ],
+    "queries": [
+     "Pump Up The Volume 上班族",
+     "PLAVE 婚禮 概念"
+    ]
+   }
+  },
+  {
+   "start": 7780,
+   "ko": "멤버들이 안무가 선생님의 넘치는 파이팅과 쿵쿵까까 구호를 흉내 내며 고마워한다",
+   "ja": {
+    "summary": "振付師の先生たちの溢れる気合いと「クンクンカッカ」の掛け声を真似しながら感謝する",
+    "keywords": [
+     "ダンス",
+     "Hook",
+     "Aiki",
+     "クンクンカッカ"
+    ],
+    "queries": [
+     "PLAVE Hook ダンス",
+     "クンクンカッカ"
+    ]
+   },
+   "en": {
+    "summary": "The members imitate their choreographers’ energetic cheers and “kkung-kkung-kka-kka” cue while expressing gratitude",
+    "keywords": [
+     "choreography",
+     "Hook",
+     "Aiki",
+     "kkung-kkung-kka-kka"
+    ],
+    "queries": [
+     "PLAVE Hook choreography",
+     "kkung-kkung-kka-kka"
+    ]
+   },
+   "tw": {
+    "summary": "成員們模仿編舞老師們滿滿的幹勁和「kkung-kkung-kka-kka」口號，並表達感謝",
+    "keywords": [
+     "編舞",
+     "Hook",
+     "Aiki",
+     "kkung-kkung-kka-kka"
+    ],
+    "queries": [
+     "PLAVE Hook 編舞",
+     "kkung-kkung-kka-kka"
+    ]
+   }
+  },
+  {
+   "start": 7975,
+   "ko": "은호가 외부 작업을 야외 작업이라고 잘못 말해 놀림을 받는다",
+   "ja": {
+    "summary": "外部作業を「野外作業」と言い間違えたウノが、みんなからからかわれる",
+    "keywords": [
+     "言い間違い",
+     "野外作業",
+     "語彙力"
+    ],
+    "queries": [
+     "ウノ 野外作業",
+     "ウノ 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gets teased after accidentally saying “outdoor work” (yaoe) instead of “external work” (oebu)",
+    "keywords": [
+     "slip of the tongue",
+     "outdoor work",
+     "vocabulary"
+    ],
+    "queries": [
+     "Eunho outdoor work",
+     "Eunho slip"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把外部作業說成「野外作業」口誤，被大家瘋狂調侃",
+    "keywords": [
+     "口誤",
+     "野外作業",
+     "詞彙力"
+    ],
+    "queries": [
+     "銀虎 野外作業",
+     "銀虎 口誤"
+    ]
+   }
+  },
+  {
+   "start": 8020,
+   "ko": "밤비가 기다릴게 엔딩은 트루먼 쇼에서 영감을 받았다고 하고 은호는 불꽃놀이를 보며 울 뻔했다고 한다",
+   "ja": {
+    "summary": "バンビが「待ってるね」のエンディングは『トゥルーマン・ショー』から着想を得たと言い、ウノは花火を見て泣きそうだったと話す",
+    "keywords": [
+     "待ってるね",
+     "トゥルーマン・ショー",
+     "花火",
+     "涙"
+    ],
+    "queries": [
+     "待ってるね トゥルーマン・ショー",
+     "ウノ 泣きそう"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says the “Wait for you” ending was inspired by The Truman Show, and Eunho admits he almost cried watching the fireworks",
+    "keywords": [
+     "Wait for you",
+     "The Truman Show",
+     "fireworks",
+     "tears"
+    ],
+    "queries": [
+     "Wait for you Truman Show",
+     "Eunho almost cried"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說〈等你〉的結尾靈感來自《楚門的世界》，銀虎說看到煙火差點哭出來",
+    "keywords": [
+     "等你",
+     "楚門的世界",
+     "煙火",
+     "眼淚"
+    ],
+    "queries": [
+     "等你 楚門的世界",
+     "銀虎 差點哭"
+    ]
+   }
+  },
+  {
+   "start": 8100,
+   "ko": "은호가 마지막 소감에서 울 뻔한 걸 자기소개하다 울었다고 하는 하민과 티격태격한다",
+   "ja": {
+    "summary": "最後の感想で泣きそうだったのに、自己紹介で泣いたと言うハミンとウノが言い合う",
+    "keywords": [
+     "最後の感想",
+     "自己紹介",
+     "言い間違い"
+    ],
+    "queries": [
+     "ウノ 自己紹介 泣く",
+     "ウノ ハミン 言い合い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin bicker when Hamin says Eunho cried during his self-introduction instead of his closing remarks",
+    "keywords": [
+     "closing remarks",
+     "self-introduction",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Eunho cried introduction",
+     "Eunho Hamin bicker"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說最後感言差點哭出來，卻被河玟講成自我介紹時哭，兩人互嗆起來",
+    "keywords": [
+     "最後感言",
+     "自我介紹",
+     "口誤"
+    ],
+    "queries": [
+     "銀虎 自我介紹 哭",
+     "銀虎 河玟 鬥嘴"
+    ]
+   }
+  },
+  {
+   "start": 8228,
+   "ko": "밤비가 낱낱이와 샅샅이를 섞어 낱낱하고 사타타닥이라고 말실수한다",
+   "ja": {
+    "summary": "バンビが「隅々まで」と「洗いざらい」を混ぜて「ナンナタゴ、サタタダク」と言い間違える",
+    "keywords": [
+     "言い間違い",
+     "隅々まで",
+     "洗いざらい"
+    ],
+    "queries": [
+     "バンビ ナンナタゴ",
+     "バンビ 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Bamby mixes up two Korean idioms and slips up with a jumbled tongue-twister",
+    "keywords": [
+     "slip of the tongue",
+     "thoroughly",
+     "idiom mix-up"
+    ],
+    "queries": [
+     "Bamby tongue twister",
+     "Bamby slip"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把兩個意思相近的韓文詞混在一起，說成了奇怪的詞",
+    "keywords": [
+     "口誤",
+     "澈底",
+     "韓文詞混用"
+    ],
+    "queries": [
+     "斑比 口誤",
+     "斑比 講錯話"
+    ]
+   }
+  },
+  {
+   "start": 8265,
+   "ko": "멤버들이 10월 12일에 나올 하이퍼드라이브 티저와 예준의 도발적인 콘셉트 사진을 본다",
+   "ja": {
+    "summary": "10月12日発売の「HYPERDRIVE」ティザーと、イェジュンの挑発的なコンセプト写真をメンバーが見る",
+    "keywords": [
+     "HYPERDRIVE",
+     "ティザー",
+     "コンセプトフォト"
+    ],
+    "queries": [
+     "HYPERDRIVE ティザー リアクション",
+     "イェジュン 挑発的 写真"
+    ]
+   },
+   "en": {
+    "summary": "The members watch the “HYPERDRIVE” teaser releasing October 12 and react to Yejun’s bold concept photo",
+    "keywords": [
+     "HYPERDRIVE",
+     "teaser",
+     "concept photo"
+    ],
+    "queries": [
+     "HYPERDRIVE teaser reaction",
+     "Yejun concept photo"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起看10月12日發行的〈HYPERDRIVE〉預告和藝俊挑逗感十足的概念照",
+    "keywords": [
+     "HYPERDRIVE",
+     "預告",
+     "概念照"
+    ],
+    "queries": [
+     "HYPERDRIVE 預告 反應",
+     "藝俊 概念照"
+    ]
+   }
+  },
+  {
+   "start": 8380,
+   "ko": "노아가 사진마다 1종상, 2종상, 원동기상이라며 운전면허 관상을 본다",
+   "ja": {
+    "summary": "写真ごとに1種・2種・原動機顔だと言って、ノアが運転免許の人相占いをする",
+    "keywords": [
+     "2種顔",
+     "運転免許",
+     "キックボード顔",
+     "原動機顔"
+    ],
+    "queries": [
+     "ノア 2種普通",
+     "バンビ キックボード顔"
+    ]
+   },
+   "en": {
+    "summary": "Noah reads everyone’s “driver’s license physiognomy,” labeling each photo as Class 1, Class 2, scooter, or moped",
+    "keywords": [
+     "Class 2 face",
+     "driver license",
+     "scooter face",
+     "moped"
+    ],
+    "queries": [
+     "Noah license face",
+     "Bamby scooter face"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞看著每張照片幫大家看「駕照面相」，說誰像一類、二類、滑板車或輕機臉",
+    "keywords": [
+     "二類臉",
+     "駕照",
+     "滑板車臉",
+     "輕機臉"
+    ],
+    "queries": [
+     "諾亞 駕照面相",
+     "斑比 滑板車臉"
+    ]
+   }
+  },
+  {
+   "start": 8545,
+   "ko": "하민이 콘서트에서 무언가를 긁는 동작을 하는 밤비의 기합 소리가 귀엽다고 놀린다",
+   "ja": {
+    "summary": "コンサートで何かを引っ掻く振り付けをするバンビの気合い声が可愛いとハミンがからかう",
+    "keywords": [
+     "引っ掻く動き",
+     "からかい"
+    ],
+    "queries": [
+     "バンビ 引っ掻く ダンス",
+     "ハミン バンビ からかい"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teases Bamby, saying the grunt he makes during the concert’s scratching move sounds cute",
+    "keywords": [
+     "scratching move",
+     "teasing"
+    ],
+    "queries": [
+     "Bamby scratching dance",
+     "Hamin teases Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "河玟調侃斑比在演唱會做抓撓動作時發出的喊聲很可愛",
+    "keywords": [
+     "抓撓動作",
+     "調侃"
+    ],
+    "queries": [
+     "斑比 抓撓 編舞",
+     "河玟 調侃 斑比"
+    ]
+   }
+  },
+  {
+   "start": 8720,
+   "ko": "밤비가 도로주행에서 다리가 달달 떨려 운전면허 시험에 한 번 떨어졌다고 한다",
+   "ja": {
+    "summary": "路上教習で足がガタガタ震えて、運転免許試験に一度落ちたとバンビが明かす",
+    "keywords": [
+     "運転免許",
+     "路上教習",
+     "クラッチ",
+     "不合格"
+    ],
+    "queries": [
+     "バンビ 運転免許 不合格",
+     "バンビ 路上教習"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals he failed his driver’s license test once because his leg shook uncontrollably during the road test",
+    "keywords": [
+     "driver license",
+     "road test",
+     "clutch",
+     "failed"
+    ],
+    "queries": [
+     "Bamby failed driver test",
+     "Bamby road test"
+    ]
+   },
+   "tw": {
+    "summary": "斑比透露自己路考時腳一直發抖，考駕照曾經落榜過一次",
+    "keywords": [
+     "駕照",
+     "路考",
+     "離合器",
+     "落榜"
+    ],
+    "queries": [
+     "斑比 駕照 落榜",
+     "斑比 路考"
+    ]
+   }
+  },
+  {
+   "start": 8990,
+   "ko": "하츄핑의 깜짝 영상 메시지가 도착해 멤버들이 티니핑 시즌7 주제곡 하트 스테이지를 알린다",
+   "ja": {
+    "summary": "ハチュピンのサプライズ映像メッセージが届き、メンバーが『ティニピン』シーズン7主題歌「HEART STAGE」を宣伝する",
+    "keywords": [
+     "ハチュピン",
+     "ティニピン",
+     "HEART STAGE",
+     "OST"
+    ],
+    "queries": [
+     "PLAVE ハチュピン",
+     "ティニピン 主題歌"
+    ]
+   },
+   "en": {
+    "summary": "A surprise video message from Heartsping arrives, and the members announce the Teenieping Season 7 theme song “HEART STAGE”",
+    "keywords": [
+     "Heartsping",
+     "Teenieping",
+     "HEART STAGE",
+     "OST"
+    ],
+    "queries": [
+     "PLAVE Heartsping",
+     "Teenieping theme song"
+    ]
+   },
+   "tw": {
+    "summary": "愛心Ping的驚喜影片訊息送到，成員們宣傳《Catch! Teenieping》第7季主題曲〈HEART STAGE〉",
+    "keywords": [
+     "愛心Ping",
+     "Teenieping",
+     "HEART STAGE",
+     "OST"
+    ],
+    "queries": [
+     "PLAVE 愛心Ping",
+     "Teenieping 主題曲"
+    ]
+   }
+  },
+  {
+   "start": 9110,
+   "ko": "노아가 티니핑 주제곡 소식에 지인들 연락이 엄청 왔다고 하자 밤비는 왜 자기는 안 오냐고 한다",
+   "ja": {
+    "summary": "『ティニピン』主題歌の知らせに知人から連絡が殺到したとノアが話し、バンビは自分には来ないと拗ねる",
+    "keywords": [
+     "ティニピン",
+     "知人の連絡",
+     "甥っ子"
+    ],
+    "queries": [
+     "ノア ティニピン 連絡",
+     "バンビ 連絡ない"
+    ]
+   },
+   "en": {
+    "summary": "Noah says acquaintances flooded him with messages about the Teenieping OST, while Bamby wonders why no one texted him",
+    "keywords": [
+     "Teenieping",
+     "messages",
+     "nephew"
+    ],
+    "queries": [
+     "Noah Teenieping messages",
+     "Bamby no messages"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說因為Teenieping主題曲的消息收到超多親友聯絡，斑比抱怨怎麼都沒人找他",
+    "keywords": [
+     "Teenieping",
+     "親友聯絡",
+     "姪子"
+    ],
+    "queries": [
+     "諾亞 Teenieping 聯絡",
+     "斑比 沒人聯絡"
+    ]
+   }
+  },
+  {
+   "start": 9140,
+   "ko": "은호가 머리가 핑핑 도은호 핑이라는 말장난을 한다",
+   "ja": {
+    "summary": "頭がクラクラする（ピンピン）とド・ウノ・ピンを掛けたダジャレをウノが言う",
+    "keywords": [
+     "ダジャレ",
+     "ピンピン ド・ウノ・ピン",
+     "ティニピン"
+    ],
+    "queries": [
+     "ウノ ピンピンドウノピン",
+     "ウノ ティニピン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho makes a pun combining “head spinning” (ping-ping) with his name to make “Do Eunho-ping”",
+    "keywords": [
+     "pun",
+     "Ping-ping Do Eunho-ping",
+     "Teenieping"
+    ],
+    "queries": [
+     "Eunho ping ping pun",
+     "Eunho Teenieping"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎玩諧音梗，說頭暈乎乎（Ping-Ping）的「都銀虎Ping」",
+    "keywords": [
+     "諧音梗",
+     "都銀虎Ping",
+     "Teenieping"
+    ],
+    "queries": [
+     "銀虎 都銀虎Ping",
+     "銀虎 Teenieping"
+    ]
+   }
+  },
+  {
+   "start": 9180,
+   "ko": "밤비가 하츄핑에게 답장 영상 편지를 쓰지만 멤버들의 합격을 받지 못한다",
+   "ja": {
+    "summary": "バンビがハチュピンへビデオレターの返事を送るが、メンバーから合格をもらえない",
+    "keywords": [
+     "ハチュピン",
+     "ビデオレター",
+     "バンビピン"
+    ],
+    "queries": [
+     "バンビ ハチュピン ビデオレター",
+     "バンビピン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby records a video letter reply to Heartsping, but the other members refuse to give him a pass",
+    "keywords": [
+     "Heartsping",
+     "video letter",
+     "Bamby-ping"
+    ],
+    "queries": [
+     "Bamby Heartsping letter",
+     "Bamby-ping"
+    ]
+   },
+   "tw": {
+    "summary": "斑比拍回覆影片信給愛心Ping，卻沒能獲得成員們的通過",
+    "keywords": [
+     "愛心Ping",
+     "影片信",
+     "斑比Ping"
+    ],
+    "queries": [
+     "斑比 愛心Ping 影片信",
+     "斑比Ping"
+    ]
+   }
+  },
+  {
+   "start": 9330,
+   "ko": "노아가 너핑이라며 하츄핑에게 애교를 부리다 도라에몽 같다는 말을 듣는다",
+   "ja": {
+    "summary": "「ノアピン」としてハチュピンに愛嬌を見せたノアが、ドラえもんみたいだと言われる",
+    "keywords": [
+     "ハチュピン",
+     "ノアピン",
+     "愛嬌",
+     "ドラえもん"
+    ],
+    "queries": [
+     "ノア ノアピン",
+     "ノア ハチュピン"
+    ]
+   },
+   "en": {
+    "summary": "Noah acts cute to Heartsping as “Noah-ping,” only to be told he sounds like Doraemon",
+    "keywords": [
+     "Heartsping",
+     "Noah-ping",
+     "aegyo",
+     "Doraemon"
+    ],
+    "queries": [
+     "Noah Noah-ping",
+     "Noah Heartsping"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞化身「諾亞Ping」對愛心Ping撒嬌，結果被說像哆啦A夢",
+    "keywords": [
+     "愛心Ping",
+     "諾亞Ping",
+     "撒嬌",
+     "哆啦A夢"
+    ],
+    "queries": [
+     "諾亞 諾亞Ping",
+     "諾亞 愛心Ping"
+    ]
+   }
+  },
+  {
+   "start": 9430,
+   "ko": "하민이 하민핑으로 변신해 정석 같은 영상 편지로 극찬을 받는다",
+   "ja": {
+    "summary": "ハミンが「ハミンピン」に変身し、お手本のようなビデオレターで大絶賛される",
+    "keywords": [
+     "ハチュピン",
+     "ハミンピン",
+     "愛嬌",
+     "リップクリーム"
+    ],
+    "queries": [
+     "ハミンピン",
+     "ハミン ハチュピン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin transforms into “Hamin-ping” and earns high praise for a textbook video letter",
+    "keywords": [
+     "Heartsping",
+     "Hamin-ping",
+     "aegyo",
+     "lip balm"
+    ],
+    "queries": [
+     "Hamin-ping",
+     "Hamin Heartsping"
+    ]
+   },
+   "tw": {
+    "summary": "河玟變身成「河玟Ping」，以教科書般的影片信獲得大家盛讚",
+    "keywords": [
+     "愛心Ping",
+     "河玟Ping",
+     "撒嬌",
+     "護唇膏"
+    ],
+    "queries": [
+     "河玟Ping",
+     "河玟 愛心Ping"
+    ]
+   }
+  },
+  {
+   "start": 9500,
+   "ko": "예준의 하츄핑 영상 편지를 본 노아가 기분이 상했다며 노력상만 준다",
+   "ja": {
+    "summary": "イェジュンのハチュピン宛ビデオレターを見たノアが、気分を害したと言って努力賞だけ渡す",
+    "keywords": [
+     "ハチュピン",
+     "努力賞",
+     "じんましん"
+    ],
+    "queries": [
+     "イェジュン ハチュピン",
+     "ノア じんましん イェジュン"
+    ]
+   },
+   "en": {
+    "summary": "After watching Yejun’s video letter to Heartsping, Noah says it upset him and only hands out a participation award",
+    "keywords": [
+     "Heartsping",
+     "effort award",
+     "hives"
+    ],
+    "queries": [
+     "Yejun Heartsping",
+     "Noah hives Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "看了藝俊給愛心Ping的影片信後，諾亞說心情不太好，只給他努力獎",
+    "keywords": [
+     "愛心Ping",
+     "努力獎",
+     "蕁麻疹"
+    ],
+    "queries": [
+     "藝俊 愛心Ping",
+     "諾亞 蕁麻疹 藝俊"
+    ]
+   }
+  },
+  {
+   "start": 9560,
+   "ko": "밤비가 하츄핑크 쪼꼬미라는 말 이어붙이기를 하고 싶어 다시 도전한다",
+   "ja": {
+    "summary": "「ハチュピンクッチョコミ」と言葉を繋げたかったとバンビが再挑戦する",
+    "keywords": [
+     "ハチュピンクッチョコミ",
+     "ピンクッチョコミ",
+     "リベンジ"
+    ],
+    "queries": [
+     "バンビ ハチュピンクッチョコミ",
+     "バンビ ピンクッチョコミ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby wants to try a wordplay chaining “Heartsping” and “Pink Tiny,” so he asks for another shot",
+    "keywords": [
+     "Heartspink tiny",
+     "wordplay",
+     "retry"
+    ],
+    "queries": [
+     "Bamby Heartspink tiny",
+     "Bamby retry"
+    ]
+   },
+   "tw": {
+    "summary": "斑比想挑戰把詞連成「愛心粉紅小不點」而要求再試一次",
+    "keywords": [
+     "愛心粉紅小不點",
+     "接詞",
+     "再挑戰"
+    ],
+    "queries": [
+     "斑比 愛心粉紅小不點",
+     "斑比 粉紅小不點"
+    ]
+   }
+  },
+  {
+   "start": 9774,
+   "ko": "멤버들이 하트 스테이지를 따라 부르며 추석 인사를 하고 방송을 끝낸다",
+   "ja": {
+    "summary": "「HEART STAGE」を一緒に歌いながら秋夕の挨拶をして、メンバーが配信を終える",
+    "keywords": [
+     "HEART STAGE",
+     "ティニピン",
+     "秋夕の挨拶",
+     "エンディング"
+    ],
+    "queries": [
+     "HEART STAGE ライブ",
+     "PLAVE 秋夕 挨拶"
+    ]
+   },
+   "en": {
+    "summary": "The members sing along to “HEART STAGE,” wish everyone a happy Chuseok, and wrap up the broadcast",
+    "keywords": [
+     "HEART STAGE",
+     "Teenieping",
+     "Chuseok greeting",
+     "ending"
+    ],
+    "queries": [
+     "HEART STAGE live",
+     "PLAVE Chuseok greeting"
+    ]
+   },
+   "tw": {
+    "summary": "成員們跟著唱〈HEART STAGE〉並向大家祝賀中秋節快樂，結束直播",
+    "keywords": [
+     "HEART STAGE",
+     "Teenieping",
+     "中秋問候",
+     "結尾"
+    ],
+    "queries": [
+     "HEART STAGE 現場",
+     "PLAVE 中秋問候"
+    ]
+   }
+  }
+ ]
+}

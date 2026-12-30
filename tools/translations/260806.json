@@ -1,0 +1,2285 @@
+{
+ "videoId": "Np-_6V8eM68",
+ "date": "2026-08-06",
+ "episodes": [
+  {
+   "start": 455,
+   "ko": "멤버들이 서로 이름을 바꿔 부르며 인사하는데 예준은 5등 신랑감으로 소개된다",
+   "ja": {
+    "summary": "メンバーが互いの名前を交換して挨拶し、イェジュンは5等新郎候補として紹介される",
+    "keywords": [
+     "5人配信",
+     "名前交換",
+     "5等新郎候補"
+    ],
+    "queries": [
+     "プレイブ 名前交換",
+     "イェジュン 5等新郎候補"
+    ]
+   },
+   "en": {
+    "summary": "Members introduce themselves by swapping names, with Yejun presented as the “5th-place groom material”",
+    "keywords": [
+     "5-member live",
+     "name swap",
+     "groom material"
+    ],
+    "queries": [
+     "PLAVE name swap",
+     "Yejun 5th groom"
+    ]
+   },
+   "tw": {
+    "summary": "成員們交換名字打招呼，藝俊被介紹成掉到第五名的理想新郎人選",
+    "keywords": [
+     "5人直播",
+     "交換名字",
+     "第五名新郎"
+    ],
+    "queries": [
+     "PLAVE 交換名字",
+     "藝俊 第五名新郎"
+    ]
+   }
+  },
+  {
+   "start": 600,
+   "ko": "밤비가 진행을 하다 백지가 되자 노아가 MC 자질이 부족하다고 하고 은호가 이행시를 한다",
+   "ja": {
+    "summary": "バンビが進行中に頭が真っ白になり、ノアがMCの資質不足だと突っ込みウノが二行詩をする",
+    "keywords": [
+     "MC資質",
+     "進行",
+     "二行詩"
+    ],
+    "queries": [
+     "バンビ 頭真っ白",
+     "ウノ 二行詩"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby’s mind goes blank while hosting, Noah teases his MC skills and Eunho jumps in with a two-line poem",
+    "keywords": [
+     "MC skills",
+     "hosting",
+     "two-line poem"
+    ],
+    "queries": [
+     "Bamby blank mind",
+     "Eunho two-line poem"
+    ]
+   },
+   "tw": {
+    "summary": "斑比主持到一半腦袋空白，諾亞吐槽MC資質不足，銀虎則即時做起二行詩",
+    "keywords": [
+     "MC資質",
+     "主持",
+     "二行詩"
+    ],
+    "queries": [
+     "斑比 腦袋空白",
+     "銀虎 二行詩"
+    ]
+   }
+  },
+  {
+   "start": 680,
+   "ko": "은호가 러닝 약속을 미루다가 하민에게 100칼로리 카레라면을 꼭 끓여 주고 싶다고 한다",
+   "ja": {
+    "summary": "ウノがランニングの約束を先延ばしにし、ハミンに100カロリーのカレーラーメンをぜひ作りたいと言う",
+    "keywords": [
+     "ランニング",
+     "約束",
+     "100カロリーカレー",
+     "ラーメン"
+    ],
+    "queries": [
+     "ウノ 100カロリーカレー",
+     "ウノ ランニング 約束"
+    ]
+   },
+   "en": {
+    "summary": "Eunho stalls on his promise to go running, insisting he wants to cook 100-calorie curry ramen for Hamin first",
+    "keywords": [
+     "running",
+     "promise",
+     "100-calorie curry",
+     "ramen"
+    ],
+    "queries": [
+     "Eunho curry ramen",
+     "Eunho running promise"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎一直拖延去跑步的約定，說一定要先煮100大卡咖哩泡麵給河玟吃",
+    "keywords": [
+     "跑步",
+     "約定",
+     "100大卡咖哩",
+     "泡麵"
+    ],
+    "queries": [
+     "銀虎 咖哩泡麵",
+     "銀虎 跑步約定"
+    ]
+   }
+  },
+  {
+   "start": 780,
+   "ko": "밤비가 열이 39도까지 올라 견디다 못해 응급실에 갔던 적이 있다고 한다",
+   "ja": {
+    "summary": "バンビが39度まで熱が出て耐えきれず救急外来へ行ったことがあると話す",
+    "keywords": [
+     "猛暑",
+     "39度",
+     "救急外来"
+    ],
+    "queries": [
+     "バンビ 救急外来",
+     "バンビ 39度"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares that he once had a 39-degree fever and held out until he had to go to the ER",
+    "keywords": [
+     "heatwave",
+     "39 degrees",
+     "ER"
+    ],
+    "queries": [
+     "Bamby ER fever",
+     "Bamby 39 degrees"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己曾經發燒到39度，忍到受不了才去急診",
+    "keywords": [
+     "酷暑",
+     "39度",
+     "急診"
+    ],
+    "queries": [
+     "斑比 去急診",
+     "斑比 發燒39度"
+    ]
+   }
+  },
+  {
+   "start": 837,
+   "ko": "은호가 이열치열이라며 낙곱새를 시켜 놓고 스케줄을 가서 예준과 밤비가 맛없는 낙곱새를 꾸역꾸역 먹는다",
+   "ja": {
+    "summary": "ウノが以熱治熱だとナッコプセを頼んで仕事へ行き、イェジュンとバンビが不味いと言いながら完食する",
+    "keywords": [
+     "ナッコプセ",
+     "出前",
+     "以熱治熱"
+    ],
+    "queries": [
+     "ウノ ナッコプセ",
+     "イェジュン バンビ ナッコプセ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho orders nakgopse to fight heat with heat then leaves for a schedule, leaving Yejun and Bamby forcing down the bland food",
+    "keywords": [
+     "nakgopse",
+     "delivery",
+     "bland"
+    ],
+    "queries": [
+     "Eunho nakgopse delivery",
+     "Yejun Bamby food"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說要以熱治熱點了辣炒章魚肥腸蝦後就去跑行程，藝俊和斑比邊嫌難吃邊勉強吃完",
+    "keywords": [
+     "辣炒章魚肥腸蝦",
+     "外送",
+     "以熱治熱"
+    ],
+    "queries": [
+     "銀虎 外送",
+     "藝俊 斑比 吃光"
+    ]
+   }
+  },
+  {
+   "start": 960,
+   "ko": "밤비가 자기를 고깃집에 끌고 가서 공깃밥 뚜껑도 못 열게 한 가브리살 이야기를 한다",
+   "ja": {
+    "summary": "バンビが焼肉屋に連れて行かれ、ご飯のフタも開けさせてもらえなかったガブリサルの話を語る",
+    "keywords": [
+     "ガブリサル",
+     "サムギョプサル",
+     "焼肉屋"
+    ],
+    "queries": [
+     "バンビ ガブリサル",
+     "ご飯のフタ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recalls Hamin dragging him to a BBQ spot and not even letting him open the rice bowl lid because the pork was so good",
+    "keywords": [
+     "gabrisal",
+     "pork belly",
+     "BBQ",
+     "rice bowl"
+    ],
+    "queries": [
+     "Bamby gabrisal BBQ",
+     "rice bowl lid"
+    ]
+   },
+   "tw": {
+    "summary": "斑比聊起被河玟拉去烤肉店吃豬頸肉，好吃到連白飯蓋子都不准他打開",
+    "keywords": [
+     "豬頸肉",
+     "五花肉",
+     "烤肉店"
+    ],
+    "queries": [
+     "斑比 豬頸肉",
+     "白飯蓋子"
+    ]
+   }
+  },
+  {
+   "start": 1046,
+   "ko": "은호가 많이 먹으면 노아에게 혼난다고 하자 하민이 잡도리탕도 먹는다고 말장난한다",
+   "ja": {
+    "summary": "ウノが食べ過ぎるとノアに怒られると言うと、ハミンが「お叱り鍋」も食べているとダジャレを言う",
+    "keywords": [
+     "お叱り鍋",
+     "チャプドリタン",
+     "食事管理"
+    ],
+    "queries": [
+     "ノア チャプドリタン",
+     "ウノ ノア 怒られる"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho says Noah scolds him for overeating, Hamin jokes they eat “jabdoritang” (scolding stew) with him too",
+    "keywords": [
+     "scolding",
+     "jabdoritang",
+     "diet",
+     "wordplay"
+    ],
+    "queries": [
+     "Noah jabdoritang",
+     "Eunho Noah scolds"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說吃太多會被諾亞唸，河玟玩諧音梗說還跟諾亞一起喝了「唸人湯」(jabdoritang)",
+    "keywords": [
+     "唸人湯",
+     "飲食控制",
+     "諧音梗"
+    ],
+    "queries": [
+     "諾亞 唸人湯",
+     "銀虎 被諾亞唸"
+    ]
+   }
+  },
+  {
+   "start": 1088,
+   "ko": "멤버들이 고깃집에서 먹은 더덕구이가 맛있었다며 은호와 노아도 데려가자고 한다",
+   "ja": {
+    "summary": "メンバーが焼肉屋で食べたツルニンジン焼きが美味しかったと、ウノとノアも連れて行こうと話す",
+    "keywords": [
+     "ツルニンジン焼き",
+     "トドックグイ",
+     "焼肉屋"
+    ],
+    "queries": [
+     "バンビ トドックグイ",
+     "ウノ トドックグイ"
+    ]
+   },
+   "en": {
+    "summary": "They rave about the grilled deodeok root they had at the BBQ place and agree to take Eunho and Noah next time",
+    "keywords": [
+     "deodeok root",
+     "grilled",
+     "BBQ"
+    ],
+    "queries": [
+     "Bamby grilled deodeok",
+     "Eunho try deodeok"
+    ]
+   },
+   "tw": {
+    "summary": "成員大讚烤肉店的烤沙參超好吃，說下次一定要帶銀虎和諾亞一起去吃",
+    "keywords": [
+     "烤沙參",
+     "烤肉店",
+     "美食"
+    ],
+    "queries": [
+     "斑比 烤沙參",
+     "銀虎 烤沙參"
+    ]
+   }
+  },
+  {
+   "start": 1211,
+   "ko": "노아는 더위를 에어컨으로 이긴다고 하고 하민은 찬물 샤워를 한다는데 노아가 에어컨 켜고 잤다고 폭로한다",
+   "ja": {
+    "summary": "ノアはエアコンで暑さをしのぐと言い、ハミンは冷水シャワーをすると言うがエアコンをつけて寝たと暴露される",
+    "keywords": [
+     "暑さ",
+     "エアコン",
+     "冷水シャワー",
+     "27度"
+    ],
+    "queries": [
+     "ノア エアコン 暑さ",
+     "ハミン 冷水シャワー"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he beats the heat with AC, while Hamin claims cold showers until Noah exposes he slept with the AC on",
+    "keywords": [
+     "heat",
+     "AC",
+     "cold shower",
+     "27 degrees"
+    ],
+    "queries": [
+     "Noah AC heat",
+     "Hamin cold shower"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說靠吹冷氣消暑，河玟說自己洗冷水澡，結果被諾亞爆料明明有開冷氣睡覺",
+    "keywords": [
+     "消暑",
+     "冷氣",
+     "洗冷水澡",
+     "27度"
+    ],
+    "queries": [
+     "諾亞 冷氣消暑",
+     "河玟 洗冷水澡"
+    ]
+   }
+  },
+  {
+   "start": 1310,
+   "ko": "예준이 더위를 플리의 사랑으로 이긴다고 하자 멤버들이 땀 흘릴 때 난방을 틀어 주자고 한다",
+   "ja": {
+    "summary": "イェジュンがPLLIの愛で暑さをしのぐと言うと、メンバーが汗をかいたら暖房をつけようとからかう",
+    "keywords": [
+     "暑さ",
+     "PLLIの愛",
+     "暖房",
+     "ダウン"
+    ],
+    "queries": [
+     "イェジュン PLLIの愛",
+     "イェジュン 暖房"
+    ]
+   },
+   "en": {
+    "summary": "Yejun claims he beats the heat with PLLI’s love, so the members joke about blasting the heater whenever he sweats",
+    "keywords": [
+     "heat",
+     "PLLI love",
+     "heater",
+     "padded jacket"
+    ],
+    "queries": [
+     "Yejun PLLI love",
+     "members turn on heater"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說靠PLLI的愛來消暑，成員們開玩笑說以後他流汗就在旁邊開暖氣",
+    "keywords": [
+     "消暑",
+     "PLLI的愛",
+     "暖氣",
+     "羽絨衣"
+    ],
+    "queries": [
+     "藝俊 PLLI的愛",
+     "成員 開暖氣"
+    ]
+   }
+  },
+  {
+   "start": 1440,
+   "ko": "밤비가 영화 오디세이의 바다를 보며 더위를 날렸다고 하자 은호가 트루먼 쇼 같다고 한다",
+   "ja": {
+    "summary": "バンビが映画「オデッセイ」の海を見て涼んだと言うと、ウノが「トゥルーマン・ショー」みたいだと言う",
+    "keywords": [
+     "オデッセイ",
+     "暑さ",
+     "海",
+     "トゥルーマン・ショー"
+    ],
+    "queries": [
+     "バンビ オデッセイ 海",
+     "バンビ 暑さ対策"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says watching the ocean in the movie “The Odyssey” cooled him down, and Eunho jokes it feels like “The Truman Show”",
+    "keywords": [
+     "The Odyssey",
+     "ocean",
+     "heat",
+     "Truman Show"
+    ],
+    "queries": [
+     "Bamby Odyssey ocean",
+     "Eunho Truman Show"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說看電影《奧德賽》裡的大海就覺得涼快了，銀虎笑說根本像在演《楚門的世界》",
+    "keywords": [
+     "奧德賽",
+     "大海",
+     "消暑",
+     "楚門的世界"
+    ],
+    "queries": [
+     "斑比 奧德賽大海",
+     "銀虎 楚門的世界"
+    ]
+   }
+  },
+  {
+   "start": 1530,
+   "ko": "밤비가 플레이브로 학원물 배역을 짜서 예준은 전교회장, 노아는 괴롭히는 무리, 하민은 학교에 잘 안 나오는 운동부로 정한다",
+   "ja": {
+    "summary": "バンビが学園物の配役を考え、イェジュンは生徒会長、ノアはいじめっ子、ハミンは登校しない運動部に決める",
+    "keywords": [
+     "学園物",
+     "配役",
+     "生徒会長",
+     "運動部"
+    ],
+    "queries": [
+     "バンビ 学園物 配役",
+     "プレイブ 学園物"
+    ]
+   },
+   "en": {
+    "summary": "Bamby casts PLAVE in a school drama: Yejun as student council president, Noah as a bully, and Hamin as an absent athlete",
+    "keywords": [
+     "school drama",
+     "casting",
+     "president",
+     "athlete"
+    ],
+    "queries": [
+     "Bamby school drama cast",
+     "PLAVE drama roles"
+    ]
+   },
+   "tw": {
+    "summary": "斑比幫PLAVE分配校園劇角色：藝俊是學生會長、諾亞是混混團體、河玟是不常來上課的體育生",
+    "keywords": [
+     "校園劇",
+     "選角",
+     "學生會長",
+     "體育生"
+    ],
+    "queries": [
+     "斑比 校園劇選角",
+     "PLAVE 校園劇"
+    ]
+   }
+  },
+  {
+   "start": 1690,
+   "ko": "밤비가 학원물에서 전교회장 예준이 알고 보면 제일 나쁜 사람이고 국회의원 아버지 빽이 있다고 설정한다",
+   "ja": {
+    "summary": "バンビが生徒会長のイェジュンは実は一番の悪役で国会議員の父のコネがあるという設定にする",
+    "keywords": [
+     "学園物",
+     "黒幕",
+     "どんでん返し"
+    ],
+    "queries": [
+     "イェジュン 黒幕",
+     "イェジュン 一番の悪役"
+    ]
+   },
+   "en": {
+    "summary": "Bamby adds a twist that model student Yejun is actually the biggest villain backed by his assemblyman father",
+    "keywords": [
+     "school drama",
+     "plot twist",
+     "villain"
+    ],
+    "queries": [
+     "Yejun secret villain",
+     "Bamby drama twist"
+    ]
+   },
+   "tw": {
+    "summary": "斑比設定學生會長藝俊其實是最大反派，背後還有國會議員爸爸撐腰",
+    "keywords": [
+     "校園劇",
+     "反轉",
+     "黑幕"
+    ],
+    "queries": [
+     "藝俊 大反派",
+     "藝俊 國會議員爸爸"
+    ]
+   }
+  },
+  {
+   "start": 1790,
+   "ko": "은호가 아무리 바빠도 하루 30분씩 영어 앱으로 공부하고 배운 호텔 표현을 알려 준다",
+   "ja": {
+    "summary": "ウノがどんなに忙しくても毎日30分は英語アプリで勉強していると言い、ホテルの予約表現を教える",
+    "keywords": [
+     "英語学習",
+     "アプリ",
+     "ホテル予約"
+    ],
+    "queries": [
+     "ウノ 英語アプリ",
+     "ウノ 30分"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says no matter how busy he is, he studies with an English app for 30 minutes daily and shares a hotel phrase",
+    "keywords": [
+     "English app",
+     "study routine",
+     "hotel phrase"
+    ],
+    "queries": [
+     "Eunho English app",
+     "Eunho 30 minutes"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說不管多忙每天一定會用英文APP學30分鐘，並分享學到的飯店訂房句型",
+    "keywords": [
+     "學英文",
+     "APP",
+     "飯店預約"
+    ],
+    "queries": [
+     "銀虎 英文APP",
+     "銀虎 每天30分鐘"
+    ]
+   }
+  },
+  {
+   "start": 1921,
+   "ko": "하민이 외국에서는 체크인 플리즈만 하면 다 통한다고 한다",
+   "ja": {
+    "summary": "ハミンが海外では「チェックイン・プリーズ」だけで全部通じると話す",
+    "keywords": [
+     "英語",
+     "旅行",
+     "チェックイン"
+    ],
+    "queries": [
+     "ハミン チェックインプリーズ",
+     "ハミン 海外旅行"
+    ]
+   },
+   "en": {
+    "summary": "Hamin insists that “check-in please” is all you need to get by while traveling abroad",
+    "keywords": [
+     "English",
+     "travel",
+     "check-in",
+     "buggy"
+    ],
+    "queries": [
+     "Hamin check-in please",
+     "Hamin travel English"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說在國外只要講一句「check-in please」就什麼都通了",
+    "keywords": [
+     "英文",
+     "旅行",
+     "辦理入住"
+    ],
+    "queries": [
+     "河玟 check-in please",
+     "河玟 出國英文"
+    ]
+   }
+  },
+  {
+   "start": 1966,
+   "ko": "노아가 은호가 영어 가사를 고치려고 직원과 영어로 통화하는 모습이 멋있었다고 제보한다",
+   "ja": {
+    "summary": "ノアがウノの英語歌詞の修正でスタッフと英語で電話する姿が格好良かったと報告する",
+    "keywords": [
+     "ウノ英語",
+     "電話",
+     "英語歌詞",
+     "作曲ズ"
+    ],
+    "queries": [
+     "ウノ 英語 電話",
+     "ノア ウノ 格好いい"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares that Eunho looked super cool speaking in English on the phone with staff to revise English lyrics",
+    "keywords": [
+     "Eunho English",
+     "phone call",
+     "lyrics",
+     "composer line"
+    ],
+    "queries": [
+     "Eunho English call",
+     "Noah praises Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料今天銀虎為了修改英文歌詞，直接用全英文和公司職員通電話超帥",
+    "keywords": [
+     "銀虎英文",
+     "通電話",
+     "英文歌詞",
+     "作曲組"
+    ],
+    "queries": [
+     "銀虎 英文電話",
+     "諾亞 誇銀虎"
+    ]
+   }
+  },
+  {
+   "start": 2080,
+   "ko": "예준이 어떤 뜻으로든 쓸 수 있는 신조어 두두한다를 출시했다고 발표한다",
+   "ja": {
+    "summary": "イェジュンがどんな意味にも使える新造語「ドゥドゥする」を発売したと発表する",
+    "keywords": [
+     "ドゥドゥする",
+     "新造語",
+     "流行語"
+    ],
+    "queries": [
+     "イェジュン ドゥドゥする",
+     "ドゥドゥ 意味"
+    ]
+   },
+   "en": {
+    "summary": "Yejun announces the launch of his versatile new catchphrase “dudu-handa,” which can mean anything",
+    "keywords": [
+     "dudu-handa",
+     "new slang",
+     "catchphrase"
+    ],
+    "queries": [
+     "Yejun dudu-handa",
+     "new slang launch"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊宣布推出萬用新造詞「dudu-handa」，不管什麼意思都能用",
+    "keywords": [
+     "dudu-handa",
+     "新造詞",
+     "流行語"
+    ],
+    "queries": [
+     "藝俊 dudu-handa",
+     "藝俊 新造詞"
+    ]
+   }
+  },
+  {
+   "start": 2200,
+   "ko": "하민이 밤비의 유행어로 베베베를 지어 주며 전화할 때도 그런다고 한다",
+   "ja": {
+    "summary": "ハミンがバンビの流行語に「ベベベ」をつけ、電話の時もそうだと話す",
+    "keywords": [
+     "ベベベ",
+     "流行語"
+    ],
+    "queries": [
+     "バンビ ベベベ",
+     "ハミン ベベベ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin coins “bebebe” as Bamby’s catchphrase, teasing that he even sounds like that on the phone",
+    "keywords": [
+     "bebebe",
+     "catchphrase"
+    ],
+    "queries": [
+     "Bamby bebebe",
+     "Hamin catchphrase"
+    ]
+   },
+   "tw": {
+    "summary": "河玟幫斑比取了流行語「bebebe」，笑說他講電話時也常常大舌頭",
+    "keywords": [
+     "bebebe",
+     "流行語"
+    ],
+    "queries": [
+     "斑比 bebebe",
+     "河玟 流行語"
+    ]
+   }
+  },
+  {
+   "start": 2320,
+   "ko": "은호가 플리가 만든 은호롭다를 자기 유행어로 하고 싶다고 한다",
+   "ja": {
+    "summary": "ウノがPLLIの作った「ウノっぽい」を自分の流行語にしたいと話す",
+    "keywords": [
+     "ウノっぽい",
+     "流行語",
+     "新造語"
+    ],
+    "queries": [
+     "ウノっぽ",
+     "ウノ 流行語"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he wants to adopt the fan-made phrase “Eunho-ropda” (blessed like Eunho) as his catchphrase",
+    "keywords": [
+     "Eunho-ropda",
+     "catchphrase",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho catchphrase",
+     "Eunho-ropda"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說想把PLLI發明的「銀虎ropda」當作自己的流行語",
+    "keywords": [
+     "銀虎ropda",
+     "流行語",
+     "新造詞"
+    ],
+    "queries": [
+     "銀虎 流行語",
+     "銀虎ropda"
+    ]
+   }
+  },
+  {
+   "start": 2350,
+   "ko": "하민이 은호가 말하다가 하 하고 흡 하며 길게 쉬는 버릇을 흉내 낸다",
+   "ja": {
+    "summary": "ハミンがウノの話の途中で「ハッ」「フッ」と長く息を吸う癖をマネする",
+    "keywords": [
+     "ウノ口癖",
+     "モノマネ",
+     "息吸い"
+    ],
+    "queries": [
+     "ハミン ウノ モノマネ",
+     "ウノ 口癖"
+    ]
+   },
+   "en": {
+    "summary": "Hamin mimics Eunho’s habit of dramatically inhaling with a long gasp mid-story",
+    "keywords": [
+     "Eunho habit",
+     "impression",
+     "gasp"
+    ],
+    "queries": [
+     "Hamin Eunho impression",
+     "Eunho gasp"
+    ]
+   },
+   "tw": {
+    "summary": "河玟模仿銀虎講話講到一半會用力吸氣拉長音的習慣",
+    "keywords": [
+     "銀虎語氣",
+     "模仿",
+     "吸氣"
+    ],
+    "queries": [
+     "河玟 模仿銀虎",
+     "銀虎 吸氣"
+    ]
+   }
+  },
+  {
+   "start": 2511,
+   "ko": "노아가 관찰 예능에 나가고 싶다며 예준은 1등 신랑감의 정석 같은 하루를 보여 줄 거라고 한다",
+   "ja": {
+    "summary": "ノアが観察バラエティに出たいと言い、イェジュンは1等新郎候補らしい完璧な1日を見せるはずだと話す",
+    "keywords": [
+     "観察バラエティ",
+     "私は1人で暮らす",
+     "1等新郎候補"
+    ],
+    "queries": [
+     "ノア 観察バラエティ",
+     "イェジュン 私は1人で暮らす"
+    ]
+   },
+   "en": {
+    "summary": "Noah wants to appear on observation variety shows, predicting Yejun would show a textbook “ideal groom” day",
+    "keywords": [
+     "observation show",
+     "I Live Alone",
+     "ideal groom"
+    ],
+    "queries": [
+     "Noah variety show",
+     "Yejun I Live Alone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說想上觀察實境節目，覺得藝俊會展現標準的理想新郎完美日常",
+    "keywords": [
+     "觀察節目",
+     "我獨自生活",
+     "理想新郎"
+    ],
+    "queries": [
+     "諾亞 觀察節目",
+     "藝俊 我獨自生活"
+    ]
+   }
+  },
+  {
+   "start": 2679,
+   "ko": "노아가 하민은 관찰 예능에서 일찍 일어나 커피를 내리는 척할 거라고 해서 하민이 가식적인 삶이냐고 따진다",
+   "ja": {
+    "summary": "ノアがハミンは観察番組で早起きしてコーヒーを淹れるふりをするはずだと言い、ハミンが偽りの人生かと問いただす",
+    "keywords": [
+     "観察バラエティ",
+     "イメージ作り"
+    ],
+    "queries": [
+     "ハミン 偽りの人生",
+     "ノア 顔面麻痺"
+    ]
+   },
+   "en": {
+    "summary": "Noah predicts Hamin would pretend to wake up early to brew coffee on camera, making Hamin ask if it’s a fake life",
+    "keywords": [
+     "observation show",
+     "fake documentary"
+    ],
+    "queries": [
+     "Hamin fake life",
+     "Noah coffee joke"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說河玟上節目一定會裝早起手沖咖啡，河玟反問這是在說我做作嗎",
+    "keywords": [
+     "觀察節目",
+     "做作"
+    ],
+    "queries": [
+     "河玟 假生活",
+     "諾亞 臉部抽筋"
+    ]
+   }
+  },
+  {
+   "start": 2790,
+   "ko": "멤버들이 찬물 샤워를 즐기는 밤비에게 나는 자연인이다와 정글의 법칙이 어울린다고 한다",
+   "ja": {
+    "summary": "メンバーが冷水シャワー好きのバンビに「私は自然人だ」や「ジャングルの法則」が似合うと話す",
+    "keywords": [
+     "私は自然人だ",
+     "ジャングルの法則",
+     "冷水シャワー"
+    ],
+    "queries": [
+     "バンビ 私は自然人だ",
+     "バンビ 冷水シャワー"
+    ]
+   },
+   "en": {
+    "summary": "Members say Bamby’s love for cold showers makes him a perfect fit for survival shows like “I Am a Natural Person”",
+    "keywords": [
+     "natural person",
+     "survival show",
+     "cold shower"
+    ],
+    "queries": [
+     "Bamby survival show",
+     "Bamby cold shower"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說愛洗冷水澡的斑比最適合去上《我是自然人》和《叢林的法則》",
+    "keywords": [
+     "我是自然人",
+     "叢林的法則",
+     "冷水澡"
+    ],
+    "queries": [
+     "斑比 我是自然人",
+     "斑比 洗冷水澡"
+    ]
+   }
+  },
+  {
+   "start": 2892,
+   "ko": "은호는 냉장고를 부탁해나 편스토랑에 나가고 싶고 노아는 먹다가 세계일주 같은 프로그램이 어울린다고 한다",
+   "ja": {
+    "summary": "ウノは「冷蔵庫をお願い」に出たいと言い、ノアは「食べながら世界一周」のような番組が似合うと話す",
+    "keywords": [
+     "冷蔵庫をお願い",
+     "食べ歩き",
+     "料理"
+    ],
+    "queries": [
+     "ウノ 冷蔵庫をお願い",
+     "ウノ 食べながら世界一周"
+    ]
+   },
+   "en": {
+    "summary": "Eunho wants to appear on “Please Take Care of My Refrigerator,” while Noah suggests a show traveling the world eating",
+    "keywords": [
+     "Chef & My Fridge",
+     "mukbang",
+     "travel show"
+    ],
+    "queries": [
+     "Eunho cooking show",
+     "Noah eating world tour"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說想上《拜託了冰箱》，諾亞覺得他很適合《邊吃邊環遊世界》這種節目",
+    "keywords": [
+     "拜託了冰箱",
+     "吃播",
+     "料理"
+    ],
+    "queries": [
+     "銀虎 拜託了冰箱",
+     "諾亞 邊吃邊玩"
+    ]
+   }
+  },
+  {
+   "start": 2940,
+   "ko": "밤비가 은호가 만들어 온 피자의 반죽이 사 온 거였다고 따지자 은호가 직접 밀었다고 반박한다",
+   "ja": {
+    "summary": "バンビがウノが作ったピザ生地は買ってきたものだと突っ込み、ウノは自分で伸ばしたと反論する",
+    "keywords": [
+     "ピザ",
+     "生地",
+     "手作り",
+     "チーズクラスト"
+    ],
+    "queries": [
+     "ウノ ピザ生地",
+     "バンビ ウノ ピザ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby calls out Eunho for using store-bought pizza dough, while Eunho insists he rolled it out himself",
+    "keywords": [
+     "pizza",
+     "dough",
+     "homemade",
+     "cheese crust"
+    ],
+    "queries": [
+     "Eunho pizza dough",
+     "Bamby pizza tease"
+    ]
+   },
+   "tw": {
+    "summary": "斑比吐槽銀虎做的披薩餅皮是買現成的，銀虎反駁說是自己親自桿平的",
+    "keywords": [
+     "披薩",
+     "餅皮",
+     "手作",
+     "起司邊"
+    ],
+    "queries": [
+     "銀虎 披薩餅皮",
+     "斑比 吐槽披薩"
+    ]
+   }
+  },
+  {
+   "start": 3135,
+   "ko": "밤비가 오디세이는 빈틈이 없는 영화라며 꼭 보라고 추천한다",
+   "ja": {
+    "summary": "バンビが映画「オデッセイ」は隙のない完璧な作品だとぜひ観るように勧める",
+    "keywords": [
+     "オデッセイ",
+     "映画おすすめ",
+     "IMAX"
+    ],
+    "queries": [
+     "バンビ オデッセイ おすすめ",
+     "バンビ 映画感想"
+    ]
+   },
+   "en": {
+    "summary": "Bamby wholeheartedly recommends watching “The Odyssey,” praising it as a flawless movie in IMAX",
+    "keywords": [
+     "The Odyssey",
+     "movie recommendation",
+     "IMAX"
+    ],
+    "queries": [
+     "Bamby Odyssey review",
+     "Bamby movie rec"
+    ]
+   },
+   "tw": {
+    "summary": "斑比大推電影《奧德賽》毫無冷場非常完美，叫成員們一定要去看IMAX",
+    "keywords": [
+     "奧德賽",
+     "電影推薦",
+     "IMAX"
+    ],
+    "queries": [
+     "斑比 推薦奧德賽",
+     "斑比 電影心得"
+    ]
+   }
+  },
+  {
+   "start": 3200,
+   "ko": "밤비가 말할 때마다 자를 30번씩 한다고 놀림받고 시장 상인 흉내까지 나온다",
+   "ja": {
+    "summary": "バンビが話すたびに「さて」を30回も言うとからかわれ、市場の商人のモノマネまで出る",
+    "keywords": [
+     "口癖",
+     "さて",
+     "進行"
+    ],
+    "queries": [
+     "バンビ 口癖 さて",
+     "バンビ 市場"
+    ]
+   },
+   "en": {
+    "summary": "Members tease Bamby for saying “ja” (now then) 30 times per sentence, even mimicking a market vendor",
+    "keywords": [
+     "verbal tic",
+     "hosting",
+     "market vendor"
+    ],
+    "queries": [
+     "Bamby verbal tic",
+     "market vendor joke"
+    ]
+   },
+   "tw": {
+    "summary": "斑比每講一句話就說30次「那麼」，被成員模仿成市場叫賣的攤販",
+    "keywords": [
+     "口頭禪",
+     "那麼",
+     "主持"
+    ],
+    "queries": [
+     "斑比 口頭禪 那麼",
+     "斑比 市場攤販"
+    ]
+   }
+  },
+  {
+   "start": 3240,
+   "ko": "은호가 예준에게 발라드를 부를 때 호흡 섞는 발음을 배운 이야기를 한다",
+   "ja": {
+    "summary": "ウノがイェジュンからバラードで息を混ぜる発音を教わった話を語る",
+    "keywords": [
+     "バラード",
+     "歌唱法",
+     "呼吸",
+     "発音"
+    ],
+    "queries": [
+     "ウノ イェジュン バラード",
+     "ウノ 歌唱法"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares how Yejun taught him a ballad vocal technique blending breath into pronunciation",
+    "keywords": [
+     "ballad",
+     "vocal technique",
+     "breath",
+     "pronunciation"
+    ],
+    "queries": [
+     "Eunho Yejun ballad tip",
+     "vocal technique"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享藝俊教他在唱抒情歌時如何將氣音融入發音的小技巧",
+    "keywords": [
+     "抒情歌",
+     "唱法",
+     "氣音",
+     "發音"
+    ],
+    "queries": [
+     "銀虎 藝俊 抒情歌",
+     "銀虎 唱法"
+    ]
+   }
+  },
+  {
+   "start": 3405,
+   "ko": "노아가 버블에 새 노래를 몰래 녹음해 스포했는데 은호는 자기 목소리가 들어간 줄도 몰랐다",
+   "ja": {
+    "summary": "ノアがBubbleに新曲をこっそり録音してネタバレし、ウノは自分の声が入ったことも知らなかった",
+    "keywords": [
+     "バブル",
+     "スポ",
+     "新曲",
+     "ネタバレ"
+    ],
+    "queries": [
+     "ノア Bubble スポ",
+     "ウノ 自分の声"
+    ]
+   },
+   "en": {
+    "summary": "Noah secretly recorded a new song spoiler on Bubble, and Eunho didn’t even realize his own voice was in it",
+    "keywords": [
+     "Bubble",
+     "spoiler",
+     "new song",
+     "voice"
+    ],
+    "queries": [
+     "Noah Bubble spoiler",
+     "Eunho spoiler voice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在Bubble偷錄新歌爆雷，銀虎完全不知道連自己的聲音也被錄進去了",
+    "keywords": [
+     "Bubble",
+     "爆雷",
+     "新歌"
+    ],
+    "queries": [
+     "諾亞 Bubble 爆雷",
+     "銀虎 聲音爆雷"
+    ]
+   }
+  },
+  {
+   "start": 3580,
+   "ko": "하민이 콘서트 안무를 스포하자 은호가 이건 유출이라고 한다",
+   "ja": {
+    "summary": "ハミンがコンサートの振り付けをネタバレすると、ウノがそれは流出だとツッコむ",
+    "keywords": [
+     "コンサートスポ",
+     "振り付け",
+     "流出"
+    ],
+    "queries": [
+     "ハミン 振り付け スポ",
+     "ウノ 流出"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin shows a spoiler of the concert choreography, Eunho yells that it’s a straight-up leak",
+    "keywords": [
+     "concert spoiler",
+     "choreography",
+     "leak"
+    ],
+    "queries": [
+     "Hamin concert spoiler",
+     "Eunho leak"
+    ]
+   },
+   "tw": {
+    "summary": "河玟爆雷演唱會舞步，銀虎驚呼這根本是直接外流了",
+    "keywords": [
+     "演唱會爆雷",
+     "編舞",
+     "外流"
+    ],
+    "queries": [
+     "河玟 舞步 爆雷",
+     "銀虎 外流"
+    ]
+   }
+  },
+  {
+   "start": 3640,
+   "ko": "노아가 이번 콘서트가 지금까지 중 제일 좋을 것 같다고 하고 은호는 잘하고 싶어서 부담이 크다고 한다",
+   "ja": {
+    "summary": "ノアが今回のコンサートは過去最高になりそうだと話し、ウノは上手くやりたくてプレッシャーが大きいと言う",
+    "keywords": [
+     "コンサート",
+     "過去最高",
+     "プレッシャー"
+    ],
+    "queries": [
+     "ノア コンサート 最高",
+     "ウノ プレッシャー"
+    ]
+   },
+   "en": {
+    "summary": "Noah says this upcoming concert might be their best yet, while Eunho admits feeling huge pressure to do well",
+    "keywords": [
+     "concert",
+     "best ever",
+     "pressure"
+    ],
+    "queries": [
+     "Noah best concert",
+     "Eunho pressure"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說這次演唱會應該會是歷來最棒的一場，銀虎說因為想表現好所以壓力很大",
+    "keywords": [
+     "演唱會",
+     "歷來最棒",
+     "壓力"
+    ],
+    "queries": [
+     "諾亞 演唱會 最棒",
+     "銀虎 壓力"
+    ]
+   }
+  },
+  {
+   "start": 3690,
+   "ko": "밤비가 크레이지 아케이드 서버가 종료된다는 슬픈 소식을 전하며 마지막으로 즐기자고 한다",
+   "ja": {
+    "summary": "バンビがクレイジーアーケードのサービス終了という悲しい知らせを伝え、最後に楽しもうと言う",
+    "keywords": [
+     "クレイジーアーケード",
+     "サービス終了",
+     "悲しい知らせ"
+    ],
+    "queries": [
+     "クレイジーアーケード 終了",
+     "バンビ 悲しい知らせ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby delivers the sad news that Crazy Arcade is shutting down its servers and urges them to enjoy it one last time",
+    "keywords": [
+     "Crazy Arcade",
+     "server shutdown",
+     "sad news"
+    ],
+    "queries": [
+     "Crazy Arcade shutdown",
+     "Bamby sad news"
+    ]
+   },
+   "tw": {
+    "summary": "斑比宣布《爆爆王》即將結束營運的悲傷消息，希望大家最後好好玩一場",
+    "keywords": [
+     "爆爆王",
+     "結束營運",
+     "悲傷消息"
+    ],
+    "queries": [
+     "爆爆王 結束營運",
+     "斑比 悲傷消息"
+    ]
+   }
+  },
+  {
+   "start": 3840,
+   "ko": "밤비가 지금 보이시는 화면 보이실까요라고 말해 놀림받고 은호는 열심히 설명하는 밤비를 보며 마음이 아프다고 한다",
+   "ja": {
+    "summary": "バンビが「今見えている画面見えますか」と言って突っ込まれ、ウノは必死なバンビを見て切なくなると言う",
+    "keywords": [
+     "進行",
+     "言い間違い",
+     "クレイジーアーケード"
+    ],
+    "queries": [
+     "バンビ 画面 見えますか",
+     "ウノ 切ない"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gets teased for asking “Can you see the screen you’re seeing now?” and Eunho jokes it pains him to watch Bamby try so hard",
+    "keywords": [
+     "MC mistake",
+     "slip of tongue",
+     "Crazy Arcade"
+    ],
+    "queries": [
+     "Bamby screen mistake",
+     "Eunho feels bad"
+    ]
+   },
+   "tw": {
+    "summary": "斑比主持口誤說「看得到現在看到的畫面嗎」被吐槽，銀虎笑說看他這麼努力很心疼",
+    "keywords": [
+     "主持",
+     "口誤",
+     "爆爆王"
+    ],
+    "queries": [
+     "斑比 看得到畫面嗎",
+     "銀虎 心疼"
+    ]
+   }
+  },
+  {
+   "start": 4190,
+   "ko": "밤비가 크아에서 같은 팀을 안 살리고 오디세우스 전략이라며 한 명을 위해 다 희생할 수 없다고 한다",
+   "ja": {
+    "summary": "バンビがクレイジーアーケードで味方を助けず、オデュッセウス作戦だと1人のために皆を犠牲にできないと言う",
+    "keywords": [
+     "クレイジーアーケード",
+     "オデュッセウス作戦",
+     "チーム戦"
+    ],
+    "queries": [
+     "バンビ オデュッセウス作戦",
+     "バンビ 味方 見殺し"
+    ]
+   },
+   "en": {
+    "summary": "Bamby refuses to rescue a teammate in Crazy Arcade, calling it the “Odysseus strategy” of not sacrificing all for one",
+    "keywords": [
+     "Crazy Arcade",
+     "Odysseus strategy",
+     "team match"
+    ],
+    "queries": [
+     "Bamby Odysseus strategy",
+     "Bamby leaves teammate"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在《爆爆王》不救隊友，說這是「奧德修斯戰略」，不能為了救一個人犧牲大家",
+    "keywords": [
+     "爆爆王",
+     "奧德修斯戰略",
+     "團隊戰"
+    ],
+    "queries": [
+     "斑比 奧德修斯戰略",
+     "斑比 不救隊友"
+    ]
+   }
+  },
+  {
+   "start": 4437,
+   "ko": "하민이 크아에서 1승을 했는데 아이템을 쓴 것 아니냐며 무효 논란이 난다",
+   "ja": {
+    "summary": "ハミンがクレイジーアーケードで1勝するが、アイテムを使ったのではと無効疑惑が出る",
+    "keywords": [
+     "クレイジーアーケード",
+     "無効",
+     "アイテム"
+    ],
+    "queries": [
+     "ハミン 無効",
+     "クレイジーアーケード アイテム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wins a round in Crazy Arcade, but members argue it should be invalidated over suspected item use",
+    "keywords": [
+     "Crazy Arcade",
+     "invalid",
+     "item",
+     "cheating"
+    ],
+    "queries": [
+     "Hamin Crazy Arcade invalid",
+     "item controversy"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在《爆爆王》拿下一勝，卻被懷疑偷用道具引發無效爭議",
+    "keywords": [
+     "爆爆王",
+     "無效",
+     "道具"
+    ],
+    "queries": [
+     "河玟 爆爆王 無效",
+     "爆爆王 道具爭議"
+    ]
+   }
+  },
+  {
+   "start": 4590,
+   "ko": "하민이 바늘 아이템을 끼고 이긴 것 같다며 1등 두 번이 모두 무효가 된다",
+   "ja": {
+    "summary": "ハミンが針アイテムを装備して勝った疑いで、1位2回がすべて無効にされる",
+    "keywords": [
+     "クレイジーアーケード",
+     "針",
+     "無効"
+    ],
+    "queries": [
+     "ハミン 針 アイテム",
+     "ハミン 1位 無効"
+    ]
+   },
+   "en": {
+    "summary": "Suspected of equipping a needle item beforehand, Hamin gets both of his two wins voided",
+    "keywords": [
+     "Crazy Arcade",
+     "needle item",
+     "voided"
+    ],
+    "queries": [
+     "Hamin needle item",
+     "Hamin wins voided"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被懷疑事先裝備針道具作弊，兩次第一名全部被判無效",
+    "keywords": [
+     "爆爆王",
+     "針",
+     "作弊",
+     "無效"
+    ],
+    "queries": [
+     "河玟 針道具",
+     "河玟 第一名無效"
+    ]
+   }
+  },
+  {
+   "start": 4899,
+   "ko": "예준이 우주선을 타는 순서를 혼자만 알고 있다가 들켜서 멤버들이 준비해 왔냐고 한다",
+   "ja": {
+    "summary": "イェジュンが宇宙船に乗る順番を1人だけ知っていたのがバレ、準備してきたのかと責められる",
+    "keywords": [
+     "クレイジーアーケード",
+     "宇宙船",
+     "攻略"
+    ],
+    "queries": [
+     "イェジュン 宇宙船",
+     "イェジュン 攻略"
+    ]
+   },
+   "en": {
+    "summary": "Members catch Yejun knowing the secret order to board the spaceship and accuse him of practicing beforehand",
+    "keywords": [
+     "Crazy Arcade",
+     "spaceship",
+     "strategy"
+    ],
+    "queries": [
+     "Yejun spaceship order",
+     "Yejun practiced"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被發現只有他知道搭太空船的順序，成員們質疑他是不是偷偷練過",
+    "keywords": [
+     "爆爆王",
+     "太空船",
+     "攻略"
+    ],
+    "queries": [
+     "藝俊 太空船",
+     "藝俊 偷偷練習"
+    ]
+   }
+  },
+  {
+   "start": 5040,
+   "ko": "예준이 크아를 너무 잘해서 노아가 다 같이 예준부터 잡자고 외친다",
+   "ja": {
+    "summary": "イェジュンが上手すぎるため、ノアがみんなでイェジュンから倒そうと叫ぶ",
+    "keywords": [
+     "クレイジーアーケード",
+     "イェジュン包囲",
+     "ドゥドゥ"
+    ],
+    "queries": [
+     "ノア イェジュン 倒せ",
+     "クレイジーアーケード イェジュン"
+    ]
+   },
+   "en": {
+    "summary": "Because Yejun is dominating Crazy Arcade, Noah yells for everyone to team up and eliminate Yejun first",
+    "keywords": [
+     "Crazy Arcade",
+     "target Yejun",
+     "Dudu"
+    ],
+    "queries": [
+     "Noah eliminate Yejun",
+     "Yejun too good"
+    ]
+   },
+   "tw": {
+    "summary": "因為藝俊太強了，諾亞大喊大家聯手先把藝俊抓掉",
+    "keywords": [
+     "爆爆王",
+     "圍攻藝俊",
+     "嘟嘟"
+    ],
+    "queries": [
+     "諾亞 先抓藝俊",
+     "藝俊 爆爆王太強"
+    ]
+   }
+  },
+  {
+   "start": 5490,
+   "ko": "하민이 물풍선을 놓은 자리를 다 기억하는 버릇이 있다고 자랑한다",
+   "ja": {
+    "summary": "ハミンが水風船を置いた場所を全部覚える癖があると自慢する",
+    "keywords": [
+     "クレイジーアーケード",
+     "水風船",
+     "自慢"
+    ],
+    "queries": [
+     "ハミン 水風船 記憶",
+     "ハミン 癖"
+    ]
+   },
+   "en": {
+    "summary": "Hamin brags that he has a habit of memorizing every spot where he places water balloons",
+    "keywords": [
+     "Crazy Arcade",
+     "water balloon",
+     "brag"
+    ],
+    "queries": [
+     "Hamin water balloon memory",
+     "Hamin habit"
+    ]
+   },
+   "tw": {
+    "summary": "河玟自誇自己有把放過水球的位置全部記下來的習慣",
+    "keywords": [
+     "爆爆王",
+     "水球",
+     "自誇"
+    ],
+    "queries": [
+     "河玟 記水球位置",
+     "河玟 習慣"
+    ]
+   }
+  },
+  {
+   "start": 5570,
+   "ko": "노아가 아이템이 안 나온다고 하소연하자 은호가 그런 템으로 이기는 게 진정한 고수라고 한다",
+   "ja": {
+    "summary": "ノアがアイテムが出ないと嘆くと、ウノはその装備で勝つのが真の達人だと励ます",
+    "keywords": [
+     "クレイジーアーケード",
+     "アイテム",
+     "達人"
+    ],
+    "queries": [
+     "ノア アイテム 出ない",
+     "ウノ 真の達人"
+    ]
+   },
+   "en": {
+    "summary": "Noah complains about terrible item drops, and Eunho says winning with bad gear is what makes a true master",
+    "keywords": [
+     "Crazy Arcade",
+     "items",
+     "true master"
+    ],
+    "queries": [
+     "Noah no items",
+     "Eunho true master"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞抱怨都拿不到好道具，銀虎安慰說用這種道具還能贏才是真正的高手",
+    "keywords": [
+     "爆爆王",
+     "道具",
+     "高手"
+    ],
+    "queries": [
+     "諾亞 沒道具",
+     "銀虎 真正高手"
+    ]
+   }
+  },
+  {
+   "start": 6080,
+   "ko": "마지막 판에서 캡틴봉구 밤비가 해적을 이기고 크아 최종 승자가 된다",
+   "ja": {
+    "summary": "最終戦でキャプテンボングのバンビが海賊を倒し、クレイジーアーケードの最終勝者になる",
+    "keywords": [
+     "クレイジーアーケード",
+     "キャプテンボング",
+     "優勝"
+    ],
+    "queries": [
+     "バンビ クレイジーアーケード 優勝",
+     "ボング 海賊"
+    ]
+   },
+   "en": {
+    "summary": "In the final round, Captain Bonggu Bamby defeats the pirate to become the overall Crazy Arcade champion",
+    "keywords": [
+     "Crazy Arcade",
+     "Captain Bonggu",
+     "winner"
+    ],
+    "queries": [
+     "Bamby Crazy Arcade winner",
+     "Bonggu pirate"
+    ]
+   },
+   "tw": {
+    "summary": "最後一局隊長Bonggu斑比打敗海盜，成為《爆爆王》最終冠軍",
+    "keywords": [
+     "爆爆王",
+     "隊長Bonggu",
+     "冠軍"
+    ],
+    "queries": [
+     "斑比 爆爆王冠軍",
+     "Bonggu 海盜"
+    ]
+   }
+  },
+  {
+   "start": 6240,
+   "ko": "밤비가 은호가 집에서 멧챠 카멜레온을 연습하고 사진까지 찍어 보여 줬다고 폭로한다",
+   "ja": {
+    "summary": "バンビがウノが自宅で「めっちゃカメレオン」を練習して写真まで見せていたと暴露する",
+    "keywords": [
+     "めっちゃカメレオン",
+     "練習",
+     "暴露"
+    ],
+    "queries": [
+     "ウノ めっちゃカメレオン 練習",
+     "バンビ 暴露"
+    ]
+   },
+   "en": {
+    "summary": "Bamby exposes that Eunho practiced Mettcha Chameleon at home and even sent photos bragging about it",
+    "keywords": [
+     "Mettcha Chameleon",
+     "practice",
+     "expose"
+    ],
+    "queries": [
+     "Eunho practiced Chameleon",
+     "Bamby exposes Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "斑比爆料銀虎在家裡偷練《Mettcha Chameleon》，還拍照炫耀自己拿第一",
+    "keywords": [
+     "Mettcha Chameleon",
+     "練習",
+     "爆料"
+    ],
+    "queries": [
+     "銀虎 偷練遊戲",
+     "斑比 爆料銀虎"
+    ]
+   }
+  },
+  {
+   "start": 6270,
+   "ko": "은호가 제로인 줄 알고 맨날 마시던 음료가 100칼로리 설탕물이었다는 걸 노아가 알려 준다",
+   "ja": {
+    "summary": "ウノがゼロカロリーだと思って飲んでいた飲料が100キロカロリーの砂糖水だとノアが教える",
+    "keywords": [
+     "100カロリー",
+     "飲料",
+     "砂糖水",
+     "ゼロ"
+    ],
+    "queries": [
+     "ウノ 砂糖水",
+     "ウノ ゼロ 勘違い"
+    ]
+   },
+   "en": {
+    "summary": "Noah breaks it to Eunho that the drink he thought was zero-calorie is actually 100-calorie sugar water",
+    "keywords": [
+     "100 calories",
+     "drink",
+     "sugar water",
+     "zero"
+    ],
+    "queries": [
+     "Eunho sugar water",
+     "Noah 100 calories"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞告訴銀虎，他以為是零卡而每天喝的飲料其實是100大卡的糖水",
+    "keywords": [
+     "100大卡",
+     "飲料",
+     "糖水",
+     "零卡"
+    ],
+    "queries": [
+     "銀虎 糖水飲料",
+     "諾亞 100大卡"
+    ]
+   }
+  },
+  {
+   "start": 6334,
+   "ko": "은호가 밤비 방송 때 시켜 먹은 토마토 파스타가 맛있어서 오늘도 먹기로 했다고 한다",
+   "ja": {
+    "summary": "ウノがバンビの配信の時に頼んだトマトパスタが美味しかったので今日も食べることにしたと話す",
+    "keywords": [
+     "トマトパスタ",
+     "出前",
+     "デュラム小麦"
+    ],
+    "queries": [
+     "ウノ トマトパスタ",
+     "ウノ パスタ 出前"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says the tomato pasta they ordered during Bamby’s live was so good that they decided to eat it again today",
+    "keywords": [
+     "tomato pasta",
+     "delivery",
+     "durum wheat"
+    ],
+    "queries": [
+     "Eunho tomato pasta",
+     "delivery pasta"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說斑比上次直播點的番茄義大利麵太好吃了，所以決定今天也吃這家",
+    "keywords": [
+     "番茄義大利麵",
+     "外送",
+     "杜蘭小麥"
+    ],
+    "queries": [
+     "銀虎 番茄義大利麵",
+     "銀虎 外送義大利麵"
+    ]
+   }
+  },
+  {
+   "start": 6880,
+   "ko": "은호가 카멜레온 게임에서 화장실에 줄무늬를 그려 완벽하게 숨어 노아가 감탄한다",
+   "ja": {
+    "summary": "ウノがカメレオンのゲームでトイレに縞模様を描いて完璧に隠れ、ノアが感心する",
+    "keywords": [
+     "めっちゃカメレオン",
+     "隠れる",
+     "縞模様"
+    ],
+    "queries": [
+     "ウノ 縞模様",
+     "めっちゃカメレオン ウノ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho paints stripes on himself to blend into the bathroom in Chameleon, leaving Noah amazed",
+    "keywords": [
+     "Mettcha Chameleon",
+     "hiding",
+     "stripes"
+    ],
+    "queries": [
+     "Eunho bathroom stripes",
+     "Chameleon hiding"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在變色龍遊戲中把身上畫滿條紋完美藏在廁所裡，讓諾亞驚嘆不已",
+    "keywords": [
+     "Mettcha Chameleon",
+     "躲藏",
+     "條紋"
+    ],
+    "queries": [
+     "銀虎 廁所條紋",
+     "變色龍 銀虎"
+    ]
+   }
+  },
+  {
+   "start": 7280,
+   "ko": "하민이 헌터가 되어 그리다 만 멤버를 발견하고 인터뷰를 하겠다고 한다",
+   "ja": {
+    "summary": "ハミンがハンターになり、描きかけのメンバーを見つけてインタビューしようと追いかける",
+    "keywords": [
+     "めっちゃカメレオン",
+     "ハンター",
+     "インタビュー"
+    ],
+    "queries": [
+     "ハミン ハンター インタビュー",
+     "めっちゃカメレオン ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin plays as the hunter, spots a half-drawn member, and chases him down demanding an interview",
+    "keywords": [
+     "Mettcha Chameleon",
+     "hunter",
+     "interview"
+    ],
+    "queries": [
+     "Hamin hunter interview",
+     "Chameleon chase"
+    ]
+   },
+   "tw": {
+    "summary": "河玟當獵人發現畫到一半的成員，追著人家說要進行採訪",
+    "keywords": [
+     "Mettcha Chameleon",
+     "獵人",
+     "採訪"
+    ],
+    "queries": [
+     "河玟 獵人採訪",
+     "變色龍 河玟"
+    ]
+   }
+  },
+  {
+   "start": 7580,
+   "ko": "노아가 헌터인데 용 옆에 숨은 은호를 못 찾다가 은호가 실수로 점프해서 들킨다",
+   "ja": {
+    "summary": "ハンターのノアが龍の隣に隠れたウノを見つけられずにいたが、ウノが誤ってジャンプしてバレる",
+    "keywords": [
+     "めっちゃカメレオン",
+     "ハンター",
+     "ジャンプ",
+     "龍"
+    ],
+    "queries": [
+     "ウノ 龍 ジャンプ",
+     "ノア ハンター"
+    ]
+   },
+   "en": {
+    "summary": "Hunter Noah can’t find Eunho hiding next to a dragon until Eunho accidentally hits jump and gives himself away",
+    "keywords": [
+     "Mettcha Chameleon",
+     "hunter",
+     "jump",
+     "dragon"
+    ],
+    "queries": [
+     "Eunho dragon jump",
+     "Noah hunter"
+    ]
+   },
+   "tw": {
+    "summary": "當獵人的諾亞找不到藏在龍旁邊的銀虎，結果銀虎不小心按到跳躍被發現",
+    "keywords": [
+     "Mettcha Chameleon",
+     "獵人",
+     "跳躍",
+     "龍"
+    ],
+    "queries": [
+     "銀虎 藏在龍旁邊",
+     "銀虎 跳躍被發現"
+    ]
+   }
+  },
+  {
+   "start": 7950,
+   "ko": "멧챠 카멜레온의 8번 출구 맵에 들어간 멤버들이 진짜와 똑같다고 감탄하지만 숨을 데가 없어 헤맨다",
+   "ja": {
+    "summary": "「めっちゃカメレオン」の8番出口マップでそっくりだと感心するも、隠れる場所がなく困る",
+    "keywords": [
+     "めっちゃカメレオン",
+     "8番出口",
+     "隠れる"
+    ],
+    "queries": [
+     "8番出口 マップ",
+     "めっちゃカメレオン 8番出口"
+    ]
+   },
+   "en": {
+    "summary": "They marvel at how realistic the Exit 8 map is in Mettcha Chameleon, but panic over having nowhere to hide",
+    "keywords": [
+     "Mettcha Chameleon",
+     "Exit 8",
+     "hiding"
+    ],
+    "queries": [
+     "Chameleon Exit 8",
+     "Exit 8 map"
+    ]
+   },
+   "tw": {
+    "summary": "成員進入《8號出口》地圖驚嘆還原度超高，卻煩惱根本沒地方躲",
+    "keywords": [
+     "Mettcha Chameleon",
+     "8號出口",
+     "躲藏"
+    ],
+    "queries": [
+     "變色龍 8號出口",
+     "8號出口地圖"
+    ]
+   }
+  },
+  {
+   "start": 8278,
+   "ko": "헌터 은호가 어설픈 그림을 보고 강해져서 돌아오라며 살려 준다",
+   "ja": {
+    "summary": "ハンターのウノが下手な絵を見て、強くなって戻ってこいと見逃してあげる",
+    "keywords": [
+     "めっちゃカメレオン",
+     "強くなって戻ってこい",
+     "ハンター"
+    ],
+    "queries": [
+     "ウノ 強くなって戻ってこい",
+     "ウノ ハンター"
+    ]
+   },
+   "en": {
+    "summary": "Hunter Eunho spares members with messy drawings, telling them to “come back stronger”",
+    "keywords": [
+     "Mettcha Chameleon",
+     "come back stronger",
+     "hunter"
+    ],
+    "queries": [
+     "Eunho come back stronger",
+     "Eunho hunter"
+    ]
+   },
+   "tw": {
+    "summary": "當獵人的銀虎看到畫得太隨便的成員，放話「變強之後再回來」並放他們一馬",
+    "keywords": [
+     "Mettcha Chameleon",
+     "變強再回來",
+     "獵人"
+    ],
+    "queries": [
+     "銀虎 變強再回來",
+     "銀虎 獵人"
+    ]
+   }
+  },
+  {
+   "start": 8450,
+   "ko": "하민이 벽에 영화 보는 스파이더맨을 그려 놓고 자신은 못 찾을 거라고 장담한다",
+   "ja": {
+    "summary": "ハミンが壁に映画を観るスパイダーマンを描き、絶対に見つからないと豪語する",
+    "keywords": [
+     "めっちゃカメレオン",
+     "スパイダーマン",
+     "絵"
+    ],
+    "queries": [
+     "ハミン スパイダーマン 絵",
+     "めっちゃカメレオン ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin draws Spider-Man watching a movie on the wall and boasts no one will find him",
+    "keywords": [
+     "Mettcha Chameleon",
+     "Spider-Man",
+     "drawing"
+    ],
+    "queries": [
+     "Hamin Spider-Man drawing",
+     "Chameleon Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在牆上畫了看電影的蜘蛛人，自誇絕對不會被找到",
+    "keywords": [
+     "Mettcha Chameleon",
+     "蜘蛛人",
+     "畫畫"
+    ],
+    "queries": [
+     "河玟 蜘蛛人 畫",
+     "變色龍 河玟"
+    ]
+   }
+  },
+  {
+   "start": 8690,
+   "ko": "하민이 도슨트가 되어 그림을 감상하고 성의가 없는 노아는 바로 쏜다",
+   "ja": {
+    "summary": "ハミンが学芸員のように絵を鑑賞し、手抜きをしたノアを容赦なく撃つ",
+    "keywords": [
+     "めっちゃカメレオン",
+     "学芸員",
+     "美術館",
+     "手抜き"
+    ],
+    "queries": [
+     "ハミン 学芸員",
+     "ノア 手抜き"
+    ]
+   },
+   "en": {
+    "summary": "Hamin critiques the drawings like a museum docent and immediately shoots Noah for putting in zero effort",
+    "keywords": [
+     "Mettcha Chameleon",
+     "docent",
+     "museum",
+     "lazy"
+    ],
+    "queries": [
+     "Hamin museum docent",
+     "Noah shot instantly"
+    ]
+   },
+   "tw": {
+    "summary": "河玟化身美術館導覽員欣賞作品，看到沒誠意的諾亞直接一槍射出去",
+    "keywords": [
+     "Mettcha Chameleon",
+     "導覽員",
+     "美術館",
+     "敷衍"
+    ],
+    "queries": [
+     "河玟 導覽員",
+     "諾亞 沒誠意"
+    ]
+   }
+  },
+  {
+   "start": 8880,
+   "ko": "밤비가 자기 그림은 수행 끝에 공중부양하는 도인이라고 설명한다",
+   "ja": {
+    "summary": "バンビが自分の絵は修行の末に空中浮遊する道人だと説明する",
+    "keywords": [
+     "めっちゃカメレオン",
+     "道人",
+     "空中浮遊",
+     "作品説明"
+    ],
+    "queries": [
+     "バンビ 道人",
+     "バンビ 空中浮遊"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains his artwork depicts a sage levitating in midair after years of training",
+    "keywords": [
+     "Mettcha Chameleon",
+     "sage",
+     "levitation",
+     "art"
+    ],
+    "queries": [
+     "Bamby levitating sage",
+     "Bamby art explanation"
+    ]
+   },
+   "tw": {
+    "summary": "斑比解釋自己的作品是經過修行後終於騰空飄浮的道人",
+    "keywords": [
+     "Mettcha Chameleon",
+     "道人",
+     "騰空飄浮",
+     "作品介紹"
+    ],
+    "queries": [
+     "斑比 道人",
+     "斑比 騰空飄浮"
+    ]
+   }
+  },
+  {
+   "start": 9210,
+   "ko": "은호가 요즘 좋아한다며 어바웃의 A Cicada Sings를 들려주고 노아는 환승연애 주제곡인 줄 안다",
+   "ja": {
+    "summary": "ウノが最近好きだとアバウトの「A Cicada Sings」を流し、ノアが「乗り換え恋愛」の曲かと思う",
+    "keywords": [
+     "おすすめ曲",
+     "A Cicada Sings",
+     "乗り換え恋愛"
+    ],
+    "queries": [
+     "ウノ A Cicada Sings",
+     "ウノ 乗り換え恋愛"
+    ]
+   },
+   "en": {
+    "summary": "Eunho plays A Cicada Sings by ABOUT as his recent favorite, and Noah mistakes it for an EXchange OST",
+    "keywords": [
+     "song recommendation",
+     "A Cicada Sings",
+     "EXchange"
+    ],
+    "queries": [
+     "Eunho A Cicada Sings",
+     "Noah EXchange"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享最近很喜歡ABOUT的《A Cicada Sings》，諾亞還以為是《換乘戀愛》的歌",
+    "keywords": [
+     "推薦歌單",
+     "A Cicada Sings",
+     "換乘戀愛"
+    ],
+    "queries": [
+     "銀虎 推薦歌",
+     "諾亞 換乘戀愛"
+    ]
+   }
+  },
+  {
+   "start": 9375,
+   "ko": "환승연애 이야기를 하다가 4호선에서 환승할 때라는 아재개그가 이어진다",
+   "ja": {
+    "summary": "「乗り換え恋愛」の話から、4号線で乗り換える時というダジャレに続く",
+    "keywords": [
+     "乗り換え恋愛",
+     "4号線",
+     "忠武路",
+     "ダジャレ"
+    ],
+    "queries": [
+     "乗り換え恋愛 4号線",
+     "忠武路 2号線"
+    ]
+   },
+   "en": {
+    "summary": "Talking about EXchange leads to a dad joke about transferring on subway Line 4",
+    "keywords": [
+     "EXchange",
+     "Line 4",
+     "Chungmuro",
+     "dad joke"
+    ],
+    "queries": [
+     "EXchange Line 4 joke",
+     "Chungmuro Line 2"
+    ]
+   },
+   "tw": {
+    "summary": "聊到《換乘戀愛》時，大家接起地鐵4號線換乘的諧音冷笑話",
+    "keywords": [
+     "換乘戀愛",
+     "4號線",
+     "忠武路",
+     "冷笑話"
+    ],
+    "queries": [
+     "換乘戀愛 4號線",
+     "忠武路 2號線"
+    ]
+   }
+  },
+  {
+   "start": 9410,
+   "ko": "은호가 이런 노래를 LP로 듣고 싶어서 턴테이블을 살지 고민한다",
+   "ja": {
+    "summary": "ウノがこの曲をLPで聴きたくてターンテーブルを買うか悩んでいると話す",
+    "keywords": [
+     "LP",
+     "ターンテーブル"
+    ],
+    "queries": [
+     "ウノ LP ターンテーブル",
+     "ウノ ターンテーブル"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he’s debating whether to buy a turntable so he can listen to songs like this on vinyl",
+    "keywords": [
+     "LP",
+     "vinyl",
+     "turntable"
+    ],
+    "queries": [
+     "Eunho vinyl turntable",
+     "Eunho LP"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說因為這首歌讓他很想買黑膠唱盤機，正在猶豫要不要入手",
+    "keywords": [
+     "黑膠",
+     "唱盤機",
+     "LP"
+    ],
+    "queries": [
+     "銀虎 黑膠唱盤機",
+     "銀虎 買黑膠"
+    ]
+   }
+  },
+  {
+   "start": 9535,
+   "ko": "노아가 은호에게 바다에 가서 회를 먹자고 하자 바다까지 가서 닭가슴살을 먹었던 이야기가 나온다",
+   "ja": {
+    "summary": "ノアがウノに海へ行って刺身を食べようと誘い、海まで行って鶏むね肉を食べた話が出る",
+    "keywords": [
+     "海",
+     "刺身",
+     "鶏むね肉"
+    ],
+    "queries": [
+     "ノア 刺身 誘う",
+     "海 鶏むね肉"
+    ]
+   },
+   "en": {
+    "summary": "Noah invites Eunho to eat raw fish by the sea, recalling how they once went to the beach just to eat chicken breast",
+    "keywords": [
+     "beach",
+     "sashimi",
+     "chicken breast"
+    ],
+    "queries": [
+     "Noah beach sashimi",
+     "chicken breast beach"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞約銀虎去海邊吃生魚片，被吐槽上次去海邊結果都在吃雞胸肉",
+    "keywords": [
+     "海邊",
+     "生魚片",
+     "雞胸肉"
+    ],
+    "queries": [
+     "諾亞 海邊 生魚片",
+     "海邊 雞胸肉"
+    ]
+   }
+  }
+ ]
+}

@@ -3,6 +3,966 @@
  "date": "2026-01-08",
  "episodes": [
   {
+   "start": 169,
+   "ko": "밤비의 초코 와플을 뺏어 먹은 은호가 디저트 먹을 칼로리로 메인을 하나 더 먹겠다고 하자 디저트 사장님들께 사과하게 된다",
+   "ja": {
+    "summary": "バンビのチョコワッフルを奪い食いしたウノが、デザートのカロリーでメインをもう一品食べると言い出し、デザート店の店主に謝罪することになる",
+    "keywords": [
+     "ワッフル",
+     "デザート",
+     "メインディッシュ",
+     "カロリー"
+    ],
+    "queries": [
+     "バンビ ワッフル 奪い食い",
+     "ウノ デザート 食べない"
+    ]
+   },
+   "en": {
+    "summary": "Eunho steals a bite of Bamby’s chocolate waffle and says he’d rather spend dessert calories on another main dish, ending up apologizing to dessert shop owners",
+    "keywords": [
+     "waffle",
+     "dessert",
+     "main dish",
+     "calories"
+    ],
+    "queries": [
+     "Bamby waffle stolen",
+     "Eunho skips dessert"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎搶吃斑比的巧克力鬆餅，還說與其吃甜點不如多吃一道主餐，最後向甜點店老闆道歉",
+    "keywords": [
+     "鬆餅",
+     "甜點",
+     "主餐",
+     "熱量"
+    ],
+    "queries": [
+     "斑比 鬆餅 搶吃",
+     "銀虎 不吃甜點"
+    ]
+   }
+  },
+  {
+   "start": 260,
+   "ko": "오늘부터 착하게 살려고 짜장 닭가슴살에 현미밥을 먹은 노아가 옆에서 먹는 밤비에게 넘어가 와플을 3분의 1이나 먹는다",
+   "ja": {
+    "summary": "今日から節制しようとジャージャー鶏胸肉と玄米ご飯を食べたノアが、隣で食べるバンビに流されてワッフルを3分の1も食べてしまう",
+    "keywords": [
+     "ジャージャー鶏胸肉",
+     "ダイエット",
+     "ワッフル",
+     "125kcal"
+    ],
+    "queries": [
+     "ノア ジャージャー鶏胸肉",
+     "ノア ワッフル 食べる"
+    ]
+   },
+   "en": {
+    "summary": "Noah eats jajang chicken breast with brown rice to start eating healthy, but gets tempted by Bamby eating next to him and ends up eating a third of the waffle",
+    "keywords": [
+     "jajang chicken breast",
+     "diet",
+     "waffle",
+     "125 calories"
+    ],
+    "queries": [
+     "Noah jajang chicken breast",
+     "Noah tempted by waffle"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞為了開始節制飲食而吃了炸醬雞胸肉配糙米飯，卻被旁邊吃東西的斑比誘惑，結果吃了三分之一的鬆餅",
+    "keywords": [
+     "炸醬雞胸肉",
+     "減肥",
+     "鬆餅",
+     "125大卡"
+    ],
+    "queries": [
+     "諾亞 炸醬雞胸肉",
+     "諾亞 吃鬆餅"
+    ]
+   }
+  },
+  {
+   "start": 332,
+   "ko": "은호가 두바이 초콜릿은 한 번도 안 먹어 봤고 누텔라는 너무 달다고 하며 와플의 원조는 생크림에 사과잼이라고 한다",
+   "ja": {
+    "summary": "ウノはドバイチョコを一度も食べたことがなくヌテラは甘すぎると話し、ワッフルの元祖は生クリームとりんごジャムだと言う",
+    "keywords": [
+     "ワッフル",
+     "ヌテラ",
+     "ドバイチョコ",
+     "りんごジャム",
+     "元祖"
+    ],
+    "queries": [
+     "ウノ ドバイチョコ 未体験",
+     "ウノ ワッフル 元祖"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he has never tried Dubai chocolate and finds Nutella too sweet, claiming the original waffle topping is whipped cream and apple jam",
+    "keywords": [
+     "waffle",
+     "Nutella",
+     "Dubai chocolate",
+     "apple jam",
+     "original"
+    ],
+    "queries": [
+     "Eunho never tried Dubai chocolate",
+     "Eunho original waffle"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己沒吃過杜拜巧克力，覺得能多益太甜，並表示鬆餅的始祖是鮮奶油加蘋果醬",
+    "keywords": [
+     "鬆餅",
+     "能多益",
+     "杜拜巧克力",
+     "蘋果醬",
+     "始祖"
+    ],
+    "queries": [
+     "銀虎 沒吃過杜拜巧克力",
+     "銀虎 鬆餅 始祖"
+    ]
+   }
+  },
+  {
+   "start": 427,
+   "ko": "김치볶음밥을 방송에서 먹지 않은 밤비에게 감이 없다고 하고 손에 묻은 초콜릿을 의자에 닦았다며 위생까지 지적한다",
+   "ja": {
+    "summary": "配信中にキムチチャーハンを食べなかったバンビにセンスがないと言い、手についたチョコを椅子で拭いたと衛生面まで指摘される",
+    "keywords": [
+     "センスない",
+     "椅子で拭く",
+     "衛生",
+     "キムチチャーハン"
+    ],
+    "queries": [
+     "バンビ 椅子で拭く",
+     "バンビ 衛生",
+     "バンビ センスない"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho tell Bamby he lacks variety sense for not eating kimchi fried rice on stream, and call out his hygiene for wiping chocolate off his hand on the chair",
+    "keywords": [
+     "lack of sense",
+     "wipe on chair",
+     "hygiene",
+     "kimchi fried rice"
+    ],
+    "queries": [
+     "Bamby wipes chair",
+     "Bamby hygiene",
+     "Bamby no sense"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎說斑比沒在直播吃泡菜炒飯很沒綜藝感，還指出他把沾到手上的巧克力擦在椅子上，連衛生習慣都吐槽",
+    "keywords": [
+     "沒綜藝感",
+     "擦椅子",
+     "衛生",
+     "泡菜炒飯"
+    ],
+    "queries": [
+     "斑比 擦椅子",
+     "斑比 衛生",
+     "斑比 沒綜藝感"
+    ]
+   }
+  },
+  {
+   "start": 580,
+   "ko": "식탁을 닦는 소독제를 몇십 통 사 놨다는 은호에게 노아가 그걸로 가글도 하라고 하자 은호는 향수를 입에 뿌리라고 받아친다",
+   "ja": {
+    "summary": "食卓を拭く消毒液を何十本も買ったというウノにノアがそれでうがいもしろと言うと、ウノは香水を口に吹きかけろと言い返す",
+    "keywords": [
+     "消毒液",
+     "衛生",
+     "香水",
+     "うがい"
+    ],
+    "queries": [
+     "ウノ 消毒液 何十本",
+     "ノア 香水 口に吹きかける"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho says he bought dozens of disinfectant sprays for the table, Noah tells him to gargle with it, and Eunho retorts to spray perfume in his mouth",
+    "keywords": [
+     "disinfectant",
+     "hygiene",
+     "perfume",
+     "gargle"
+    ],
+    "queries": [
+     "Eunho disinfectant dozens",
+     "Noah perfume mouth"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說買了幾十瓶擦餐桌的消毒噴霧，諾亞叫他拿來漱口，銀虎則回嘴叫諾亞把香水噴進嘴裡",
+    "keywords": [
+     "消毒液",
+     "衛生",
+     "香水",
+     "漱口"
+    ],
+    "queries": [
+     "銀虎 消毒液 幾十瓶",
+     "諾亞 香水 噴嘴"
+    ]
+   }
+  },
+  {
+   "start": 722,
+   "ko": "김치볶음밥 ASMR 먹방을 하던 밤비에게 은호가 먹방 재능이 없다며 한 숟갈 크게 떠 시범을 보이고 맛은 없다고 한다",
+   "ja": {
+    "summary": "キムチチャーハンのASMRモッパンをしていたバンビにウノが才能がないと言い、大盛りの一口でお手本を見せてから美味しくないと言う",
+    "keywords": [
+     "ASMR",
+     "モッパン",
+     "キムチチャーハン",
+     "おにぎり"
+    ],
+    "queries": [
+     "バンビ ASMR",
+     "ウノ モッパン 才能ない"
+    ]
+   },
+   "en": {
+    "summary": "While Bamby tries a kimchi fried rice ASMR mukbang, Eunho says he has no talent for it, demonstrates a huge bite, and admits it doesn’t taste good",
+    "keywords": [
+     "ASMR",
+     "mukbang",
+     "kimchi fried rice",
+     "rice ball"
+    ],
+    "queries": [
+     "Bamby ASMR",
+     "Eunho mukbang talent"
+    ]
+   },
+   "tw": {
+    "summary": "斑比進行泡菜炒飯ASMR吃播時，銀虎說他沒吃播天分，挖了一大口示範後卻說並不好吃",
+    "keywords": [
+     "ASMR",
+     "吃播",
+     "泡菜炒飯",
+     "飯糰"
+    ],
+    "queries": [
+     "斑比 ASMR",
+     "銀虎 吃播 沒天分"
+    ]
+   }
+  },
+  {
+   "start": 865,
+   "ko": "2026년 붉은 말의 해를 맞아 노은밤이 붉은 얼룩말 느낌으로 빨간 옷을 입었다고 소개한다",
+   "ja": {
+    "summary": "2026年の赤い午年を迎え、ノア・ウノ・バンビが赤いシマウマ風の赤い服を着てきたと紹介する",
+    "keywords": [
+     "赤い午年",
+     "赤い服",
+     "シマウマ",
+     "新年"
+    ],
+    "queries": [
+     "ノウンバム 赤い午年",
+     "ノア 赤いシマウマ"
+    ]
+   },
+   "en": {
+    "summary": "For 2026, the Year of the Red Horse, Noah, Eunho, and Bamby introduce their outfits dressed in red with a red zebra vibe",
+    "keywords": [
+     "Year of the Red Horse",
+     "red outfit",
+     "zebra",
+     "New Year"
+    ],
+    "queries": [
+     "Noah Bamby Eunho Red Horse",
+     "Noah red zebra"
+    ]
+   },
+   "tw": {
+    "summary": "為了迎接2026年紅馬年，諾亞、銀虎、斑比介紹他們穿了一身像紅斑馬一樣的紅色衣服",
+    "keywords": [
+     "紅馬年",
+     "紅衣服",
+     "斑馬",
+     "新年"
+    ],
+    "queries": [
+     "諾銀斑 紅馬年",
+     "諾亞 紅斑馬"
+    ]
+   }
+  },
+  {
+   "start": 913,
+   "ko": "BBUU가 빌보드 글로벌 200에서 140위를 했다는 소식을 전하고 HOT 100 1위도 언젠가 해 보고 싶다고 이야기한다",
+   "ja": {
+    "summary": "BBUUがビルボード・グローバル200で140位にランクインしたニュースを伝え、いつかHOT 100の1位も取ってみたいと話す",
+    "keywords": [
+     "ビルボード",
+     "BBUU",
+     "140位",
+     "HOT100"
+    ],
+    "queries": [
+     "BBUU ビルボード 140位",
+     "ウノ ビルボード 1位"
+    ]
+   },
+   "en": {
+    "summary": "They share the news that BBUU ranked 140th on the Billboard Global 200 and talk about wanting to reach No. 1 on the Hot 100 someday",
+    "keywords": [
+     "Billboard",
+     "BBUU",
+     "No. 140",
+     "HOT 100"
+    ],
+    "queries": [
+     "BBUU Billboard 140",
+     "Eunho Billboard No. 1"
+    ]
+   },
+   "tw": {
+    "summary": "他們分享了BBUU登上Billboard Global 200第140名的消息，並表示希望有天也能拿下HOT 100冠軍",
+    "keywords": [
+     "Billboard",
+     "BBUU",
+     "第140名",
+     "HOT100"
+    ],
+    "queries": [
+     "BBUU Billboard 140名",
+     "銀虎 Billboard 冠軍"
+    ]
+   }
+  },
+  {
+   "start": 1045,
+   "ko": "편의점 콜라보 빵을 보며 은호는 블루베리 롤이 최고라 하고 케이크는 디저트가 아니라 메인 식사라고 우긴다",
+   "ja": {
+    "summary": "コンビニコラボパンを見ながらウノはブルーベリーロールが一番だと言い、ケーキはデザートではなくメインの食事だと言い張る",
+    "keywords": [
+     "GS25",
+     "コラボパン",
+     "ブルーベリーロール",
+     "生クリームケーキ",
+     "メイン"
+    ],
+    "queries": [
+     "ウノ ケーキ メイン",
+     "ウノ ブルーベリーロール",
+     "PLAVE GS25 パン"
+    ]
+   },
+   "en": {
+    "summary": "Looking at their convenience store collab breads, Eunho says the blueberry roll is the best and insists that cake is a main meal, not dessert",
+    "keywords": [
+     "GS25",
+     "collab bread",
+     "blueberry roll",
+     "cream cake",
+     "main dish"
+    ],
+    "queries": [
+     "Eunho cake main meal",
+     "Eunho blueberry roll",
+     "PLAVE GS25 bread"
+    ]
+   },
+   "tw": {
+    "summary": "看著超商聯名麵包，銀虎說藍莓捲最好吃，還堅稱蛋糕不是甜點而是主餐",
+    "keywords": [
+     "GS25",
+     "聯名麵包",
+     "藍莓捲",
+     "鮮奶油蛋糕",
+     "主餐"
+    ],
+    "queries": [
+     "銀虎 蛋糕 主餐",
+     "銀虎 藍莓捲",
+     "PLAVE GS25 麵包"
+    ]
+   }
+  },
+  {
+   "start": 1239,
+   "ko": "노아가 쫀득빵을 고르며 하민이 쫀득쫀득하다고 하자 은호는 뽈살이 먹고 싶어졌다고 하고 회 뽈살 이야기로 이어진다",
+   "ja": {
+    "summary": "ノアがもちもちパンを選びながらハミンはもちもちしていると言うと、ウノはホホ肉が食べたくなり刺身のホホ肉の話につながる",
+    "keywords": [
+     "もちもちパン",
+     "ホホ肉",
+     "刺身"
+    ],
+    "queries": [
+     "ノア ハミン もちもちパン",
+     "ウノ ホホ肉"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks the chewy bread and calls Hamin chewy, making Eunho crave cheek meat and leading to a talk about fish cheek sashimi",
+    "keywords": [
+     "chewy bread",
+     "cheek meat",
+     "sashimi"
+    ],
+    "queries": [
+     "Noah Hamin chewy bread",
+     "Eunho cheek meat"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞選了QQ麵包並說河玟也很Q彈，讓銀虎突然想吃臉頰肉，接著聊起生魚片臉頰肉",
+    "keywords": [
+     "QQ麵包",
+     "臉頰肉",
+     "生魚片"
+    ],
+    "queries": [
+     "諾亞 河玟 QQ麵包",
+     "銀虎 臉頰肉"
+    ]
+   }
+  },
+  {
+   "start": 1345,
+   "ko": "밤비가 맛없없의 뜻을 맛이 없는 음식은 없다라고 잘못 풀어 은호와 노아가 아이돌이 이걸 모르냐며 충격을 받는다",
+   "ja": {
+    "summary": "バンビが略語「マドプオプ(美味しくないはずがない)」を「美味しくない食べ物はない」と誤解し、ウノとノアがアイドルなのにと衝撃を受ける",
+    "keywords": [
+     "略語",
+     "流行語",
+     "MZ世代",
+     "誤解"
+    ],
+    "queries": [
+     "バンビ 略語",
+     "バンビ 流行語 知らない"
+    ]
+   },
+   "en": {
+    "summary": "Bamby misinterprets the slang “madeop-eop” (can’t taste bad) as “no food tastes bad,” shocking Eunho and Noah that an idol doesn’t know it",
+    "keywords": [
+     "slang",
+     "new word",
+     "MZ generation",
+     "misunderstanding"
+    ],
+    "queries": [
+     "Bamby slang mistake",
+     "Bamby doesn’t know slang"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把流行語「不會不好吃」誤解成「沒有不好吃的食物」，讓銀虎和諾亞震驚身為偶像怎麼會不知道",
+    "keywords": [
+     "流行語",
+     "新詞",
+     "MZ世代",
+     "誤解"
+    ],
+    "queries": [
+     "斑比 流行語",
+     "斑比 不知道流行語"
+    ]
+   }
+  },
+  {
+   "start": 1475,
+   "ko": "노아가 작업할 때마다 은호가 뒤에서 졸다가 안 잔 척한다고 폭로하고 은호는 조명이 어두워서라고 변명한다",
+   "ja": {
+    "summary": "ノアが作業のたびにウノが後ろで居眠りして寝てないふりをすると暴露し、ウノは照明が暗かったからと言い訳する",
+    "keywords": [
+     "作業",
+     "居眠り",
+     "寝てないふり",
+     "上様"
+    ],
+    "queries": [
+     "ウノ 作業中 居眠り",
+     "ノア ウノ 寝てないふり"
+    ]
+   },
+   "en": {
+    "summary": "Noah reveals that Eunho always dozes off behind him during music work and pretends he wasn’t sleeping, while Eunho blames the dim lighting",
+    "keywords": [
+     "studio work",
+     "dozing off",
+     "pretending awake",
+     "bossy"
+    ],
+    "queries": [
+     "Eunho sleeping at work",
+     "Noah exposes Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料銀虎每次製作時都在後面打瞌睡還裝沒睡，銀虎則辯稱是因為燈光太暗",
+    "keywords": [
+     "製作",
+     "打瞌睡",
+     "裝沒睡",
+     "大爺"
+    ],
+    "queries": [
+     "銀虎 製作 打瞌睡",
+     "諾亞 爆料 銀虎"
+    ]
+   }
+  },
+  {
+   "start": 1636,
+   "ko": "어제 작업이 말려 0.1프로도 못 했다는 작곡즈가 마감 걱정을 하고 예준은 그런 날도 있다고 했다고 한다",
+   "ja": {
+    "summary": "昨日の作業がうまくいかず0.1%も進まなかったという作曲ズが締め切りを心配し、イェジュンはそんな日もあると言っていたと話す",
+    "keywords": [
+     "作業不調",
+     "締め切り",
+     "心配"
+    ],
+    "queries": [
+     "作曲ズ 作業進まない",
+     "イェジュン そんな日もある"
+    ]
+   },
+   "en": {
+    "summary": "The composer trio worries about deadlines after getting stuck and finishing not even 0.1% yesterday, mentioning Yejun said there are days like that",
+    "keywords": [
+     "creative block",
+     "deadline",
+     "worry"
+    ],
+    "queries": [
+     "composer trio stuck",
+     "Yejun days like that"
+    ]
+   },
+   "tw": {
+    "summary": "作曲組說昨天製作卡關連0.1%都沒完成而擔心截稿期，並提到藝俊說過本來就會有那種日子",
+    "keywords": [
+     "製作卡關",
+     "截稿期",
+     "擔心"
+    ],
+    "queries": [
+     "作曲組 卡關",
+     "藝俊 那種日子"
+    ]
+   }
+  },
+  {
+   "start": 1735,
+   "ko": "은호가 PT를 다시 시작하자 노아가 선생님에게 살살 해 달라고 미리 부탁해 은호는 근육을 짜지 말라는 말까지 듣는다",
+   "ja": {
+    "summary": "ウノがPTを再開するとノアがトレーナーに優しくするよう事前に頼み、ウノは筋肉を絞り込むなとまで言われる",
+    "keywords": [
+     "PT",
+     "優しく",
+     "ノアの口添え",
+     "マッスルメモリー"
+    ],
+    "queries": [
+     "ウノ PT 開始",
+     "ノア トレーナー お願い"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho restarts personal training, Noah asks the trainer in advance to go easy on him, so Eunho is even told not to squeeze his muscles",
+    "keywords": [
+     "PT",
+     "go easy",
+     "Noah’s request",
+     "muscle memory"
+    ],
+    "queries": [
+     "Eunho starts PT",
+     "Noah asks trainer"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎重新開始重訓課程，諾亞事先拜託教練手下留情，害銀虎連肌肉都被叫說不要用力擠壓",
+    "keywords": [
+     "PT",
+     "手下留情",
+     "諾亞拜託",
+     "肌肉記憶"
+    ],
+    "queries": [
+     "銀虎 開始PT",
+     "諾亞 拜託教練"
+    ]
+   }
+  },
+  {
+   "start": 1918,
+   "ko": "은호가 상의를 벗었을 때 노아가 정면에서 몸이 볼품없다고 했다고 이르고 노아는 흘러내린 몸을 보고 가슴이 찢어졌다고 한다",
+   "ja": {
+    "summary": "ウノが上半身裸のときノアに正面から体が情けないと言われたと言い、ノアはたるんだ体を見て胸が張り裂けそうだったと話す",
+    "keywords": [
+     "情けない",
+     "たるみ",
+     "上半身裸",
+     "ショック"
+    ],
+    "queries": [
+     "ノア ウノ 情けない",
+     "ウノ 体 たるむ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho complains that Noah told him to his face his shirtless body looked pathetic, and Noah says it broke his heart seeing him lose muscle",
+    "keywords": [
+     "pathetic",
+     "out of shape",
+     "shirtless",
+     "shocked"
+    ],
+    "queries": [
+     "Noah calls Eunho pathetic",
+     "Eunho lost muscle"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎告狀說他脫上衣時諾亞當面說他身材很寒酸，諾亞則表示看到他身材走樣覺得心如刀割",
+    "keywords": [
+     "寒酸",
+     "走樣",
+     "脫上衣",
+     "震驚"
+    ],
+    "queries": [
+     "諾亞 銀虎 寒酸",
+     "銀虎 身材走樣"
+    ]
+   }
+  },
+  {
+   "start": 2075,
+   "ko": "운동할 때 혀를 내미는 노아의 버릇에 메레레라는 이름을 붙였다며 지나가는 사람을 놀리는 것 같다고 한다",
+   "ja": {
+    "summary": "筋トレ中に舌を出すノアの癖に「メレレ」と名付け、通り過ぎる人をからかっているみたいだと話す",
+    "keywords": [
+     "メレレ",
+     "あっかんべー",
+     "サイドレイズ",
+     "筋トレ"
+    ],
+    "queries": [
+     "ノア メレレ",
+     "ウノ メレレ 命名"
+    ]
+   },
+   "en": {
+    "summary": "They name Noah’s habit of sticking out his tongue while lifting “Merere,” joking that it looks like he’s teasing passersby at the gym",
+    "keywords": [
+     "Merere",
+     "tongue out",
+     "lateral raise",
+     "workout"
+    ],
+    "queries": [
+     "Noah Merere",
+     "Eunho names Merere"
+    ]
+   },
+   "tw": {
+    "summary": "他們把諾亞重訓時吐舌頭的習慣取名為「Merere」，笑稱看起來像在嘲笑路過的人",
+    "keywords": [
+     "Merere",
+     "吐舌頭",
+     "側平舉",
+     "重訓"
+    ],
+    "queries": [
+     "諾亞 Merere",
+     "銀虎 Merere 取名"
+    ]
+   }
+  },
+  {
+   "start": 2144,
+   "ko": "하루에 닭가슴살 세 팩을 먹기로 결심한 노아가 먹는 것까지 운동이라며 내년에 보디 프로필을 찍자고 한다",
+   "ja": {
+    "summary": "1日に鶏胸肉を3パック食べると決心したノアが、食べることまで運動だと言い来年にボディプロフィールを撮ろうと誘う",
+    "keywords": [
+     "鶏胸肉3パック",
+     "ボディプロフィール",
+     "タンパク質",
+     "43ボング"
+    ],
+    "queries": [
+     "ノア 鶏胸肉 3パック",
+     "ノア バフ 撮ろう",
+     "バンビ 43ボング"
+    ]
+   },
+   "en": {
+    "summary": "Noah resolves to eat three packs of chicken breast a day, calling eating part of the workout, and suggests shooting body profiles next year",
+    "keywords": [
+     "3 packs chicken breast",
+     "body profile",
+     "protein",
+     "43 Bonggu"
+    ],
+    "queries": [
+     "Noah 3 chicken breasts",
+     "Noah body profile",
+     "Bamby 43 Bonggu"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞下定決心一天吃三包雞胸肉，說連吃東西都是運動，並提議明年一起拍身材寫真",
+    "keywords": [
+     "雞胸肉3包",
+     "身材寫真",
+     "蛋白質",
+     "43Bonggu"
+    ],
+    "queries": [
+     "諾亞 雞胸肉3包",
+     "諾亞 拍寫真",
+     "斑比 43Bonggu"
+    ]
+   }
+  },
+  {
+   "start": 2262,
+   "ko": "밤비가 또 오브제와 문고리와 담요와 켜지도 않을 양초 받침을 샀고 은호는 식기와 가운을 샀다고 한다",
+   "ja": {
+    "summary": "バンビがまたオブジェやドアノブ、毛布、火もつけないキャンドルホルダーを買い、ウノは食器とガウンを買ったと話す",
+    "keywords": [
+     "オブジェ",
+     "食器",
+     "毛布",
+     "キャンドル",
+     "ザラホーム",
+     "ショッピング"
+    ],
+    "queries": [
+     "バンビ オブジェ また買った",
+     "ウノ 食器"
+    ]
+   },
+   "en": {
+    "summary": "Bamby bought more decor objects, doorknobs, a blanket, and a candle holder he won’t even light, while Eunho bought tableware and a gown",
+    "keywords": [
+     "decor object",
+     "tableware",
+     "blanket",
+     "candle",
+     "Zara Home",
+     "shopping"
+    ],
+    "queries": [
+     "Bamby buys decor again",
+     "Eunho buys tableware"
+    ]
+   },
+   "tw": {
+    "summary": "斑比又買了擺飾、門把、毛毯和根本不會點的燭台，銀虎則買了餐具和浴袍",
+    "keywords": [
+     "擺飾",
+     "餐具",
+     "毛毯",
+     "蠟燭",
+     "Zara Home",
+     "購物"
+    ],
+    "queries": [
+     "斑比 又買擺飾",
+     "銀虎 買餐具"
+    ]
+   }
+  },
+  {
+   "start": 2436,
+   "ko": "쇼핑을 끝내고 나가려던 밤비가 방향제 앞에서 30분을 고민해 은호가 티도 못 내고 킹받았다고 한다",
+   "ja": {
+    "summary": "買い物を終えて帰ろうとしたバンビが芳香剤の前で30分悩み、ウノが顔に出せずイライラしたと話す",
+    "keywords": [
+     "芳香剤",
+     "30分",
+     "ショッピング",
+     "イライラ"
+    ],
+    "queries": [
+     "バンビ 芳香剤 30分",
+     "ウノ バンビ 買い物 イライラ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby spent 30 minutes deciding in front of air fresheners while leaving the store, making Eunho secretly frustrated trying not to show it",
+    "keywords": [
+     "air freshener",
+     "30 minutes",
+     "shopping",
+     "annoyed"
+    ],
+    "queries": [
+     "Bamby air freshener 30 min",
+     "Eunho annoyed shopping"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在逛完街要離開時在芳香劑前猶豫了30分鐘，讓銀虎忍著沒表現出來卻超煩躁",
+    "keywords": [
+     "芳香劑",
+     "30分鐘",
+     "購物",
+     "煩躁"
+    ],
+    "queries": [
+     "斑比 芳香劑 30分鐘",
+     "銀虎 逛街 煩躁"
+    ]
+   }
+  },
+  {
+   "start": 2505,
+   "ko": "플레이스테이션과 추천 게임 CD를 잔뜩 산 은호가 밤비와 게임 이야기로 신나는 동안 노아는 무슨 얘긴지 모르겠다고 한다",
+   "ja": {
+    "summary": "プレステとおすすめゲームCDをたくさん買ったウノがバンビとゲームの話で盛り上がる間、ノアは何の話か分からないと言う",
+    "keywords": [
+     "プレイステーション",
+     "CD衝動買い",
+     "レースゲーム",
+     "ジョイスティック"
+    ],
+    "queries": [
+     "ウノ プレステ CD 衝動買い",
+     "ノア さっぱり分からない"
+    ]
+   },
+   "en": {
+    "summary": "While Eunho, who bought a PlayStation and lots of game CDs, excitedly talks games with Bamby, Noah says he has no idea what they’re saying",
+    "keywords": [
+     "PlayStation",
+     "game CDs",
+     "impulse buy",
+     "racing game",
+     "joystick"
+    ],
+    "queries": [
+     "Eunho PS game CDs",
+     "Noah clueless gaming"
+    ]
+   },
+   "tw": {
+    "summary": "買了PlayStation和一堆推薦遊戲片回來的銀虎跟斑比聊得起勁，諾亞卻說完全聽不懂他們在說什麼",
+    "keywords": [
+     "PlayStation",
+     "遊戲片",
+     "衝動購物",
+     "賽車遊戲",
+     "搖桿"
+    ],
+    "queries": [
+     "銀虎 PS 遊戲片",
+     "諾亞 聽不懂"
+    ]
+   }
+  },
+  {
+   "start": 2694,
+   "ko": "밤비가 핑크 트리를 부모님 집에 세웠다고 하자 노아가 밤비 집은 오브제 때문에 발 디딜 틈이 없을 거라고 한다",
+   "ja": {
+    "summary": "バンビがピンクのツリーを実家に置いたと言うと、ノアはバンビの家はオブジェだらけで足の踏み場もないだろうと言う",
+    "keywords": [
+     "ピンクのツリー",
+     "実家",
+     "オーナメント"
+    ],
+    "queries": [
+     "バンビ ピンクのツリー",
+     "バンビ 家 足の踏み場ない"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he put up a pink tree at his parents’ house, and Noah guesses Bamby’s own home has no room to walk because of all his decor",
+    "keywords": [
+     "pink tree",
+     "parents’ house",
+     "ornament"
+    ],
+    "queries": [
+     "Bamby pink tree",
+     "Bamby crowded house"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說他把粉紅聖誕樹擺在爸媽家，諾亞猜測斑比家裡肯定因為擺飾太多而連下腳的地方都沒有",
+    "keywords": [
+     "粉紅聖誕樹",
+     "爸媽家",
+     "吊飾"
+    ],
+    "queries": [
+     "斑比 粉紅聖誕樹",
+     "斑比 家裡 沒地方走"
+    ]
+   }
+  },
+  {
+   "start": 2755,
+   "ko": "예라인의 싸움 방송과 달리 노은밤은 평화롭다며 폭포가 있는 공간을 소개하고 아저씨가 폭포를 맞으면 머리가 파인다고 한다",
+   "ja": {
+    "summary": "イェラインのケンカ配信とは違いノウンバムは平和だと滝のある空間を紹介し、おじさんが滝に打たれると頭がへこむと話す",
+    "keywords": [
+     "滝",
+     "おじさん",
+     "ラブアンドピース",
+     "平和"
+    ],
+    "queries": [
+     "バンビ 滝 おじさん",
+     "ノウンバム 滝"
+    ]
+   },
+   "en": {
+    "summary": "Unlike Ye line’s fighting stream, Noah, Eunho, and Bamby show off a peaceful waterfall spot and joke a man’s head gets dented under it",
+    "keywords": [
+     "waterfall",
+     "older man",
+     "love and peace",
+     "peaceful"
+    ],
+    "queries": [
+     "Bamby waterfall man",
+     "Noah Eunho Bamby waterfall"
+    ]
+   },
+   "tw": {
+    "summary": "有別於藝line的吵架直播，諾銀斑說他們很和平並介紹了有瀑布的空間，還笑說大叔被瀑布沖頭會凹下去",
+    "keywords": [
+     "瀑布",
+     "大叔",
+     "愛與和平",
+     "和平"
+    ],
+    "queries": [
+     "斑比 瀑布 大叔",
+     "諾銀斑 瀑布"
+    ]
+   }
+  },
+  {
    "start": 2815,
    "ko": "손을 잡고 하는 신년 덕담에서 노아는 밤비에게 이기려 바락바락하지 말라 하고 밤비는 노아에게 인정할 건 인정하라고 한다",
    "ja": {

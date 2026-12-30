@@ -1,0 +1,1723 @@
+{
+ "videoId": "287Wg1m8me8",
+ "date": "2026-09-17",
+ "episodes": [
+  {
+   "start": 200,
+   "ko": "예준이 콘서트 때문에 5일 늦은 생일 방송을 바다 위 배에서 시작한다",
+   "ja": {
+    "summary": "コンサートのため5日遅れた誕生日配信を、イェジュンが海の上の船で始める",
+    "keywords": [
+     "誕生日",
+     "船",
+     "海",
+     "コンサート"
+    ],
+    "queries": [
+     "イェジュン 誕生日 配信 船",
+     "イェジュン 遅れた誕生日"
+    ]
+   },
+   "en": {
+    "summary": "Yejun starts his birthday live five days late due to the concert, broadcasting from a boat at sea",
+    "keywords": [
+     "birthday",
+     "boat",
+     "ocean",
+     "concert"
+    ],
+    "queries": [
+     "Yejun birthday live boat",
+     "Yejun late birthday"
+    ]
+   },
+   "tw": {
+    "summary": "因為演唱會而晚了5天的生日直播，藝俊在海上的船裡開場",
+    "keywords": [
+     "生日",
+     "船",
+     "大海",
+     "演唱會"
+    ],
+    "queries": [
+     "藝俊 生日直播 船",
+     "藝俊 遲來的生日"
+    ]
+   }
+  },
+  {
+   "start": 353,
+   "ko": "예준이 문학 콘서트 이틀이 20분처럼 지나갔다며 다시 하고 싶다고 한다",
+   "ja": {
+    "summary": "ムナクコンサートの2日間が20分のように過ぎたとイェジュンが話し、またやりたいと言う",
+    "keywords": [
+     "ムナクコンサート",
+     "スタジアム",
+     "余韻"
+    ],
+    "queries": [
+     "イェジュン ムナク 感想",
+     "イェジュン コンサート 20分"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says the two days of the Munhak concert flew by like 20 minutes and wants to do it again",
+    "keywords": [
+     "Munhak concert",
+     "stadium",
+     "afterglow"
+    ],
+    "queries": [
+     "Yejun Munhak thoughts",
+     "Yejun concert 20 minutes"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說文鶴演唱會兩天感覺像20分鐘就過了，還想再辦一次",
+    "keywords": [
+     "文鶴演唱會",
+     "體育場",
+     "餘韻"
+    ],
+    "queries": [
+     "藝俊 文鶴 感想",
+     "藝俊 演唱會 20分鐘"
+    ]
+   }
+  },
+  {
+   "start": 449,
+   "ko": "예준이 콘서트에서 여섯 번째 여름과 쭌투유 무대가 제일 긴장됐다고 한다",
+   "ja": {
+    "summary": "コンサートで「6番目の夏」と「Jjun To You」のステージが一番緊張したとイェジュンが話す",
+    "keywords": [
+     "緊張",
+     "6番目の夏",
+     "Jjun To You"
+    ],
+    "queries": [
+     "イェジュン コンサート 緊張",
+     "イェジュン Jjun To You"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says “The 6th Summer” and “Jjun To You” were the stages that made him the most nervous at the concert",
+    "keywords": [
+     "nervous",
+     "The 6th Summer",
+     "Jjun To You"
+    ],
+    "queries": [
+     "Yejun concert nervous",
+     "Yejun Jjun To You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說演唱會上〈第六個夏天〉和〈Jjun To You〉的舞台最緊張",
+    "keywords": [
+     "緊張",
+     "第六個夏天",
+     "Jjun To You"
+    ],
+    "queries": [
+     "藝俊 演唱會 緊張",
+     "藝俊 Jjun To You"
+    ]
+   }
+  },
+  {
+   "start": 613,
+   "ko": "예준이 문학경기장 귀뚜라미 소리가 일부러 튼 연출인 줄 알았다고 한다",
+   "ja": {
+    "summary": "ムナク競技場のコオロギの鳴き声を、わざと流した演出だと思っていたとイェジュンが話す",
+    "keywords": [
+     "コオロギ",
+     "虫の声",
+     "ムナク競技場"
+    ],
+    "queries": [
+     "イェジュン コオロギ",
+     "ムナク コンサート 虫の声"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he thought the cricket sounds at Munhak Stadium were intentionally played as part of the production",
+    "keywords": [
+     "crickets",
+     "insect sounds",
+     "Munhak Stadium"
+    ],
+    "queries": [
+     "Yejun crickets",
+     "Munhak concert crickets"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說本來以為文鶴體育場的蟋蟀聲是刻意播放的舞台效果",
+    "keywords": [
+     "蟋蟀",
+     "蟲鳴",
+     "文鶴體育場"
+    ],
+    "queries": [
+     "藝俊 蟋蟀",
+     "文鶴 演唱會 蟲鳴"
+    ]
+   }
+  },
+  {
+   "start": 742,
+   "ko": "예준이 멤버들이 플리의 입장과 퇴장, 인증샷 찍는 모습까지 다 봤다고 한다",
+   "ja": {
+    "summary": "PLLIの入場や退場、認証ショットを撮る姿までメンバー全員が見ていたとイェジュンが話す",
+    "keywords": [
+     "入場",
+     "退場",
+     "認証ショット"
+    ],
+    "queries": [
+     "PLAVE PLLI 退場 見ていた",
+     "イェジュン 認証ショット"
+    ]
+   },
+   "en": {
+    "summary": "Yejun reveals the members watched everything, from PLLI entering and leaving to taking proof shots",
+    "keywords": [
+     "entrance",
+     "exit",
+     "proof shot"
+    ],
+    "queries": [
+     "PLAVE watched PLLI exit",
+     "Yejun proof shot"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說成員們從PLLI入場、退場到拍認證照的樣子全部都有看到",
+    "keywords": [
+     "入場",
+     "退場",
+     "認證照"
+    ],
+    "queries": [
+     "PLAVE 看著PLLI退場",
+     "藝俊 認證照"
+    ]
+   }
+  },
+  {
+   "start": 836,
+   "ko": "예준이 전날 리허설 때 관객석에 앉아 봤다며 자리는 10년 뒤에 공개하겠다고 한다",
+   "ja": {
+    "summary": "前日のリハーサルで客席に座ってみたと言い、座席は10年後に公開するとイェジュンが話す",
+    "keywords": [
+     "リハーサル",
+     "客席",
+     "座席",
+     "10年後"
+    ],
+    "queries": [
+     "イェジュン 座った席",
+     "イェジュン 10年後 写真"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he sat in the audience during rehearsal the day before and will reveal which seat in 10 years",
+    "keywords": [
+     "rehearsal",
+     "audience seat",
+     "seat",
+     "10 years later"
+    ],
+    "queries": [
+     "Yejun sat seat",
+     "Yejun 10 years photo"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說前一天彩排時有去坐觀眾席，座位要等10年後再公開",
+    "keywords": [
+     "彩排",
+     "觀眾席",
+     "座位",
+     "10年後"
+    ],
+    "queries": [
+     "藝俊 坐的位子",
+     "藝俊 10年後 照片"
+    ]
+   }
+  },
+  {
+   "start": 960,
+   "ko": "예준이 콘서트 날이 생일이라 축복이었고 하민의 깜짝 축하에 감동했다고 한다",
+   "ja": {
+    "summary": "イェジュンが、コンサートの日が誕生日で祝福のようだったと話し、ハミンのサプライズ祝いにも感動したと言う",
+    "keywords": [
+     "誕生日",
+     "コンサート",
+     "祝い歌"
+    ],
+    "queries": [
+     "イェジュン コンサート 誕生日",
+     "ハミン イェジュン 誕生日祝い"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says having his birthday on concert day felt like a blessing and he was touched by Hamin’s surprise wish",
+    "keywords": [
+     "birthday",
+     "concert",
+     "birthday song"
+    ],
+    "queries": [
+     "Yejun concert birthday",
+     "Hamin Yejun birthday"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說演唱會當天剛好是生日像是一種祝福，也對河玟的驚喜祝福很感動",
+    "keywords": [
+     "生日",
+     "演唱會",
+     "生日快樂歌"
+    ],
+    "queries": [
+     "藝俊 演唱會 生日",
+     "河玟 藝俊 生日祝福"
+    ]
+   }
+  },
+  {
+   "start": 1063,
+   "ko": "예준이 플리를 위해 비싼 요트를 빌렸다며 플렉스라고 한다",
+   "ja": {
+    "summary": "PLLIのために高価なヨットを借りたとイェジュンが話し、フレックスだと誇らしげにする",
+    "keywords": [
+     "ヨット",
+     "フレックス",
+     "レンタル料"
+    ],
+    "queries": [
+     "イェジュン ヨット",
+     "イェジュン フレックス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he rented an expensive yacht for PLLI and calls it a flex",
+    "keywords": [
+     "yacht",
+     "flex",
+     "rental fee"
+    ],
+    "queries": [
+     "Yejun yacht",
+     "Yejun flex"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說為了PLLI租了很貴的遊艇，表示這就是炫富",
+    "keywords": [
+     "遊艇",
+     "炫富",
+     "租金"
+    ],
+    "queries": [
+     "藝俊 遊艇",
+     "藝俊 炫富"
+    ]
+   }
+  },
+  {
+   "start": 1100,
+   "ko": "예준이 지금은 꽃게와 새우가 제철이라며 멤버들에게 해산물을 쏘겠다고 한다",
+   "ja": {
+    "summary": "今はワタリガニとエビが旬だと話し、メンバーに海鮮をおごるとイェジュンが言う",
+    "keywords": [
+     "ワタリガニ",
+     "エビ",
+     "旬",
+     "海鮮"
+    ],
+    "queries": [
+     "イェジュン 旬の食べ物",
+     "イェジュン ワタリガニ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun mentions blue crab and shrimp are in season right now and promises to treat the members to seafood",
+    "keywords": [
+     "blue crab",
+     "shrimp",
+     "in season",
+     "seafood"
+    ],
+    "queries": [
+     "Yejun seasonal food",
+     "Yejun blue crab"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說現在正值花蟹和蝦子的產季，並說要請成員們吃海鮮",
+    "keywords": [
+     "花蟹",
+     "蝦子",
+     "當季",
+     "海鮮"
+    ],
+    "queries": [
+     "藝俊 當季美食",
+     "藝俊 花蟹"
+    ]
+   }
+  },
+  {
+   "start": 1232,
+   "ko": "예준이 비의 아이두를 첫 곡으로 부른다",
+   "ja": {
+    "summary": "イェジュンがRainの「I Do」を1曲目に歌う",
+    "keywords": [
+     "Rain",
+     "I Do",
+     "歌"
+    ],
+    "queries": [
+     "イェジュン Rain 歌",
+     "イェジュン I Do"
+    ]
+   },
+   "en": {
+    "summary": "Yejun sings Rain’s “I Do” as his first song",
+    "keywords": [
+     "Rain",
+     "I Do",
+     "song"
+    ],
+    "queries": [
+     "Yejun Rain song",
+     "Yejun I Do"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把Rain的〈I Do〉當作第一首歌來唱",
+    "keywords": [
+     "Rain",
+     "I Do",
+     "唱歌"
+    ],
+    "queries": [
+     "藝俊 Rain 歌",
+     "藝俊 I Do"
+    ]
+   }
+  },
+  {
+   "start": 1521,
+   "ko": "노래 중에 멤버들이 바다에서 헤엄쳐 왔다며 난입해 애교를 보여 준다",
+   "ja": {
+    "summary": "歌の途中でメンバーが海から泳いできたと言って乱入し、愛嬌を見せる",
+    "keywords": [
+     "乱入",
+     "泳ぐ",
+     "愛嬌"
+    ],
+    "queries": [
+     "イェジュン 誕生日 メンバー 乱入",
+     "アイ ドゥドゥ"
+    ]
+   },
+   "en": {
+    "summary": "Mid-song, the members crash the stream claiming they swam over from the sea and show off their aegyo",
+    "keywords": [
+     "crash",
+     "swim",
+     "aegyo"
+    ],
+    "queries": [
+     "Yejun birthday members crash",
+     "I Dudu"
+    ]
+   },
+   "tw": {
+    "summary": "唱歌途中成員們說從海裡游過來而亂入，並表演了撒嬌",
+    "keywords": [
+     "亂入",
+     "游泳",
+     "撒嬌"
+    ],
+    "queries": [
+     "藝俊 生日 成員 亂入",
+     "I Dudu"
+    ]
+   }
+  },
+  {
+   "start": 1687,
+   "ko": "멤버들이 준비한 낚싯줄을 먼저 건드려 콘텐츠를 스포하고 사과한다",
+   "ja": {
+    "summary": "メンバーが準備してあった釣り糸に先に触れてしまい、企画をネタバレして謝る",
+    "keywords": [
+     "スポ",
+     "釣り糸",
+     "ラミキューブ"
+    ],
+    "queries": [
+     "イェジュン 誕生日 釣り スポ",
+     "釣り糸 スポ"
+    ]
+   },
+   "en": {
+    "summary": "The members accidentally touch the fishing line early, spoiling the planned segment, and apologize",
+    "keywords": [
+     "spoiler",
+     "fishing line",
+     "Rummikub"
+    ],
+    "queries": [
+     "Yejun birthday fishing spoiler",
+     "fishing line spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "成員們先碰到準備好的釣魚線，把企劃內容爆雷後趕緊道歉",
+    "keywords": [
+     "爆雷",
+     "釣魚線",
+     "拉密"
+    ],
+    "queries": [
+     "藝俊 生日 釣魚 爆雷",
+     "釣魚線 爆雷"
+    ]
+   }
+  },
+  {
+   "start": 1896,
+   "ko": "예준이 낚시로 문어를 낚아 문어 모자를 쓰고 괄사를 소환한다",
+   "ja": {
+    "summary": "釣りでタコを釣り上げたイェジュンが、タコ帽子をかぶってカッサを召喚する",
+    "keywords": [
+     "釣り",
+     "タコ帽子",
+     "カッサ"
+    ],
+    "queries": [
+     "イェジュン タコ帽子",
+     "イェジュン タコ カッサ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun fishes up an octopus, puts on an octopus hat, and summons a gua sha tool",
+    "keywords": [
+     "fishing",
+     "octopus hat",
+     "gua sha"
+    ],
+    "queries": [
+     "Yejun octopus hat",
+     "Yejun octopus gua sha"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊釣起章魚後戴上章魚帽，並召喚出刮痧板",
+    "keywords": [
+     "釣魚",
+     "章魚帽",
+     "刮痧板"
+    ],
+    "queries": [
+     "藝俊 章魚帽",
+     "藝俊 章魚 刮痧板"
+    ]
+   }
+  },
+  {
+   "start": 2207,
+   "ko": "예준이 미역을 낚아 미역 양갈래와 토끼 귀를 만들며 사진을 찍는다",
+   "ja": {
+    "summary": "ワカメを釣り上げたイェジュンが、ワカメのツインテールやウサギ耳を作って写真を撮る",
+    "keywords": [
+     "ワカメ",
+     "ワカメスープ",
+     "ツインテール",
+     "写真"
+    ],
+    "queries": [
+     "イェジュン ワカメ ツインテール",
+     "イェジュン ワカメ"
+    ]
+   },
+   "en": {
+    "summary": "After fishing up seaweed, Yejun poses for photos making seaweed pigtails and bunny ears",
+    "keywords": [
+     "seaweed",
+     "seaweed soup",
+     "pigtails",
+     "photo"
+    ],
+    "queries": [
+     "Yejun seaweed pigtails",
+     "Yejun seaweed"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊釣起海帶後，用海帶做成雙馬尾和兔耳朵來拍照",
+    "keywords": [
+     "海帶",
+     "海帶湯",
+     "雙馬尾",
+     "拍照"
+    ],
+    "queries": [
+     "藝俊 海帶 雙馬尾",
+     "藝俊 海帶"
+    ]
+   }
+  },
+  {
+   "start": 2472,
+   "ko": "예준이 비눗방울을 불어 플리를 불러내고 입술 뽀뽀로 도장을 찍는다",
+   "ja": {
+    "summary": "シャボン玉を吹いてPLLIを呼び出し、イェジュンがキスマークでハンコを押す",
+    "keywords": [
+     "シャボン玉",
+     "PLLI",
+     "キス"
+    ],
+    "queries": [
+     "イェジュン シャボン玉",
+     "イェジュン PLLI キス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun blows bubbles to summon PLLI and seals the deal with a kiss mark",
+    "keywords": [
+     "bubbles",
+     "PLLI",
+     "kiss"
+    ],
+    "queries": [
+     "Yejun bubbles",
+     "Yejun PLLI kiss"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊吹泡泡把PLLI叫出來，並親上去蓋章",
+    "keywords": [
+     "泡泡",
+     "PLLI",
+     "親親"
+    ],
+    "queries": [
+     "藝俊 泡泡",
+     "藝俊 PLLI 親親"
+    ]
+   }
+  },
+  {
+   "start": 2692,
+   "ko": "예준이 한로로의 입춘을 부르다가 가사와 멜로디를 까먹어 다음에 연습해 오겠다고 한다",
+   "ja": {
+    "summary": "イェジュンがハンロロの「立春」を歌い始めるが、歌詞とメロディを忘れて次に練習してくると言う",
+    "keywords": [
+     "立春",
+     "ハンロロ",
+     "歌詞ミス"
+    ],
+    "queries": [
+     "イェジュン 立春",
+     "イェジュン 歌 忘れる"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tries singing Hanroro’s “Ipchun” but forgets the lyrics and melody, promising to practice it next time",
+    "keywords": [
+     "Ipchun",
+     "Hanroro",
+     "lyric mistake"
+    ],
+    "queries": [
+     "Yejun Ipchun",
+     "Yejun forgets lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊唱Hanroro的〈立春〉時忘了歌詞和旋律，說下次會練習好再來",
+    "keywords": [
+     "立春",
+     "Hanroro",
+     "忘詞"
+    ],
+    "queries": [
+     "藝俊 立春",
+     "藝俊 忘詞"
+    ]
+   }
+  },
+  {
+   "start": 3097,
+   "ko": "예준이 매뉴얼을 보며 드립 커피를 내리고 ASMR까지 들려준다",
+   "ja": {
+    "summary": "イェジュンが説明書を見ながらドリップコーヒーを淹れ、ASMRまで聞かせる",
+    "keywords": [
+     "ドリップコーヒー",
+     "コーヒー豆",
+     "ASMR"
+    ],
+    "queries": [
+     "イェジュン ドリップコーヒー",
+     "イェジュン コーヒー ASMR"
+    ]
+   },
+   "en": {
+    "summary": "Yejun brews drip coffee while reading the manual and even treats PLLI to some ASMR",
+    "keywords": [
+     "drip coffee",
+     "coffee beans",
+     "ASMR"
+    ],
+    "queries": [
+     "Yejun drip coffee",
+     "Yejun coffee ASMR"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊看著說明書手沖咖啡，還給大家聽ASMR",
+    "keywords": [
+     "手沖咖啡",
+     "咖啡豆",
+     "ASMR"
+    ],
+    "queries": [
+     "藝俊 手沖咖啡",
+     "藝俊 咖啡 ASMR"
+    ]
+   }
+  },
+  {
+   "start": 3585,
+   "ko": "예준이 팀의 하루가 길다를 앉아서 부른다",
+   "ja": {
+    "summary": "イェジュンがティムの「一日が長い」を座って歌う",
+    "keywords": [
+     "ティム",
+     "一日が長い",
+     "別れの歌"
+    ],
+    "queries": [
+     "イェジュン 一日が長い",
+     "イェジュン 別れの歌"
+    ]
+   },
+   "en": {
+    "summary": "Yejun sits down and sings Tim’s “The Day Is Long”",
+    "keywords": [
+     "Tim",
+     "The Day Is Long",
+     "breakup song"
+    ],
+    "queries": [
+     "Yejun The Day Is Long",
+     "Yejun breakup song"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊坐著唱了Tim的〈一天很長〉",
+    "keywords": [
+     "Tim",
+     "一天很長",
+     "失戀歌"
+    ],
+    "queries": [
+     "藝俊 一天很長",
+     "藝俊 失戀歌"
+    ]
+   }
+  },
+  {
+   "start": 3909,
+   "ko": "예준이 커피를 마시자 강아지 귀와 꼬리가 생겨 두베르만이 된다",
+   "ja": {
+    "summary": "コーヒーを飲んだイェジュンに犬の耳と尻尾が生え、ドゥベルマンになる",
+    "keywords": [
+     "犬の耳",
+     "尻尾",
+     "ドゥベルマン",
+     "ドーベルマン"
+    ],
+    "queries": [
+     "イェジュン ドゥベルマン",
+     "イェジュン 犬の耳"
+    ]
+   },
+   "en": {
+    "summary": "After drinking the coffee, Yejun grows puppy ears and a tail, turning into a “Doberman” (Dubeberman)",
+    "keywords": [
+     "puppy ears",
+     "tail",
+     "Dubeberman",
+     "Doberman"
+    ],
+    "queries": [
+     "Yejun Dubeberman",
+     "Yejun puppy ears"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊喝完咖啡後長出小狗耳朵和尾巴，變成杜賓犬（Dubeberman）",
+    "keywords": [
+     "狗耳朵",
+     "尾巴",
+     "Dubeberman",
+     "杜賓犬"
+    ],
+    "queries": [
+     "藝俊 Dubeberman",
+     "藝俊 狗耳朵"
+    ]
+   }
+  },
+  {
+   "start": 4279,
+   "ko": "예준이 강아지 선배 은호의 가이드를 듣고 고맙다며 밥을 사겠다고 한다",
+   "ja": {
+    "summary": "犬の先輩であるウノのガイドを聞き、感謝したイェジュンがご飯をおごると言う",
+    "keywords": [
+     "犬の先輩",
+     "ご飯おごる"
+    ],
+    "queries": [
+     "イェジュン ウノ 犬",
+     "ウノ 犬の先輩"
+    ]
+   },
+   "en": {
+    "summary": "Listening to senior puppy Eunho’s guide, a grateful Yejun says he’ll buy him a meal",
+    "keywords": [
+     "senior puppy",
+     "buy meal"
+    ],
+    "queries": [
+     "Yejun Eunho puppy",
+     "Eunho senior puppy"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊聽了小狗前輩銀虎的教學後，感謝地說要請他吃飯",
+    "keywords": [
+     "小狗前輩",
+     "請吃飯"
+    ],
+    "queries": [
+     "藝俊 銀虎 小狗",
+     "銀虎 小狗前輩"
+    ]
+   }
+  },
+  {
+   "start": 4396,
+   "ko": "예준이 강아지 같은 챌린지를 안무를 보자마자 바로바로 따라 춘다",
+   "ja": {
+    "summary": "イェジュンが犬のようなチャレンジダンスを、振り付けを見ただけですぐに踊りこなす",
+    "keywords": [
+     "チャレンジ",
+     "犬",
+     "ダンス"
+    ],
+    "queries": [
+     "イェジュン 犬 チャレンジ",
+     "イェジュン 誕生日 チャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun watches puppy-themed dance challenges and nails them immediately on the spot",
+    "keywords": [
+     "challenge",
+     "puppy",
+     "choreography"
+    ],
+    "queries": [
+     "Yejun puppy challenge",
+     "Yejun birthday challenge"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊看著像小狗一樣的挑戰舞步，一看完就馬上跟著跳起來",
+    "keywords": [
+     "挑戰",
+     "小狗",
+     "編舞"
+    ],
+    "queries": [
+     "藝俊 小狗 挑戰",
+     "藝俊 生日 挑戰"
+    ]
+   }
+  },
+  {
+   "start": 4893,
+   "ko": "예준이 버튼을 눌렀다가 무서운 소리가 나자 공포 특집이냐며 겁을 먹는다",
+   "ja": {
+    "summary": "ボタンを押したら怖い音が鳴り、ホラー特集なのかとイェジュンが怯える",
+    "keywords": [
+     "ボタン",
+     "ホラー",
+     "びっくり"
+    ],
+    "queries": [
+     "イェジュン 怖い",
+     "イェジュン ホラー ボタン"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun presses a button and hears scary sounds, he gets spooked and asks if it’s a horror special",
+    "keywords": [
+     "button",
+     "horror",
+     "startled"
+    ],
+    "queries": [
+     "Yejun scared",
+     "Yejun horror button"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊按下按鈕後傳出可怕的聲音，嚇得以為是恐怖特輯",
+    "keywords": [
+     "按鈕",
+     "恐怖",
+     "嚇到"
+    ],
+    "queries": [
+     "藝俊 害怕",
+     "藝俊 恐怖 按鈕"
+    ]
+   }
+  },
+  {
+   "start": 5131,
+   "ko": "예준이 녹음 편지를 듣고 정성 들인 은호에게만 밥을 사겠다고 한다",
+   "ja": {
+    "summary": "イェジュンが録音メッセージを聞き、丁寧に録ってくれたウノにだけご飯をおごると話す",
+    "keywords": [
+     "録音メッセージ",
+     "ご飯"
+    ],
+    "queries": [
+     "イェジュン ウノ ご飯",
+     "イェジュン メンバー 録音"
+    ]
+   },
+   "en": {
+    "summary": "Yejun listens to the recorded messages and says he’ll only buy a meal for Eunho, who put in the most effort",
+    "keywords": [
+     "voice message",
+     "meal"
+    ],
+    "queries": [
+     "Yejun Eunho meal",
+     "Yejun member recording"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊聽了錄音訊息後，說只請用心錄製的銀虎吃飯",
+    "keywords": [
+     "錄音訊息",
+     "請吃飯"
+    ],
+    "queries": [
+     "藝俊 銀虎 請吃飯",
+     "藝俊 成員 錄音"
+    ]
+   }
+  },
+  {
+   "start": 5277,
+   "ko": "예준이 뒤에서 뭐가 튀어나올까 봐 무서워하다가 준비한 외국어 노래 1절을 부른다",
+   "ja": {
+    "summary": "後ろから何か飛び出すかと怖がりながら、イェジュンが準備した外国語の歌の1番を歌う",
+    "keywords": [
+     "外国語の歌",
+     "1番",
+     "怖い"
+    ],
+    "queries": [
+     "イェジュン 外国語 歌",
+     "イェジュン 1番 怖がる"
+    ]
+   },
+   "en": {
+    "summary": "Yejun worries something might pop out from behind him, then sings the first verse of a foreign song he prepared",
+    "keywords": [
+     "foreign song",
+     "first verse",
+     "scared"
+    ],
+    "queries": [
+     "Yejun foreign song",
+     "Yejun scared verse"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊一邊擔心後面會有東西跳出來，一邊唱了準備好的外語歌第一段",
+    "keywords": [
+     "外語歌",
+     "第一段",
+     "害怕"
+    ],
+    "queries": [
+     "藝俊 外語歌",
+     "藝俊 第一段 害怕"
+    ]
+   }
+  },
+  {
+   "start": 5535,
+   "ko": "예준이 콘서트의 여운을 나누고 싶어 예전에 불렀던 노래를 다시 부른다",
+   "ja": {
+    "summary": "コンサートの余韻を分かち合いたくて、イェジュンが以前歌った曲をもう一度歌う",
+    "keywords": [
+     "余韻",
+     "アンコール曲",
+     "慰め"
+    ],
+    "queries": [
+     "イェジュン 明日へ行こう",
+     "イェジュン 再び 歌"
+    ]
+   },
+   "en": {
+    "summary": "Wanting to share the lingering feeling of the concert, Yejun sings a song he previously performed once again",
+    "keywords": [
+     "afterglow",
+     "encore song",
+     "comfort"
+    ],
+    "queries": [
+     "Yejun song tomorrow",
+     "Yejun sings again"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊想分享演唱會的餘韻，再次唱起以前唱過的歌",
+    "keywords": [
+     "餘韻",
+     "安可曲",
+     "安慰"
+    ],
+    "queries": [
+     "藝俊 明天吧 歌",
+     "藝俊 再唱一次"
+    ]
+   }
+  },
+  {
+   "start": 6055,
+   "ko": "밤비가 전화해 오늘은 생일도 아닌데 왜 생일인 척하냐고 묻는다",
+   "ja": {
+    "summary": "バンビが電話をかけてきて、今日は誕生日でもないのにどうして誕生日みたいに振る舞うのかと尋ねる",
+    "keywords": [
+     "電話",
+     "誕生日じゃない"
+    ],
+    "queries": [
+     "イェジュン 誕生日 バンビ 電話",
+     "バンビ 誕生日じゃない イェジュン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby calls in and asks why Yejun is acting like it’s his birthday when it isn’t even today",
+    "keywords": [
+     "phone call",
+     "not birthday"
+    ],
+    "queries": [
+     "Yejun birthday Bamby call",
+     "Bamby not birthday Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "斑比打電話進來，問今天又不是生日為什麼要裝作是生日",
+    "keywords": [
+     "電話連線",
+     "不是生日"
+    ],
+    "queries": [
+     "藝俊 生日 斑比 電話",
+     "斑比 不是生日 藝俊"
+    ]
+   }
+  },
+  {
+   "start": 6118,
+   "ko": "밤비가 준비하느라 날카로웠던 예준을 두고 예준의 예는 예민할 예라고 놀린다",
+   "ja": {
+    "summary": "準備でピリピリしていたイェジュンに対し、バンビがイェジュンのイェは敏感のイェだとからかう",
+    "keywords": [
+     "敏感",
+     "イェミンジュン",
+     "ダジャレ"
+    ],
+    "queries": [
+     "イェミンジュン",
+     "イェジュン 敏感 ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby teases Yejun for being on edge while preparing, joking that the “Ye” in Yejun stands for sensitive (yemin)",
+    "keywords": [
+     "sensitive",
+     "Yeminjun",
+     "pun"
+    ],
+    "queries": [
+     "Yeminjun",
+     "Yejun sensitive pun"
+    ]
+   },
+   "tw": {
+    "summary": "斑比調侃準備期間很敏感的藝俊，開玩笑說藝俊的藝是敏感的藝",
+    "keywords": [
+     "敏感",
+     "藝敏俊",
+     "諧音梗"
+    ],
+    "queries": [
+     "藝敏俊",
+     "藝俊 敏感 諧音"
+    ]
+   }
+  },
+  {
+   "start": 6182,
+   "ko": "밤비가 아까 애교가 아쉬웠다며 전화로 다시 보여 주고 합격을 받는다",
+   "ja": {
+    "summary": "さっきの愛嬌が物足りなかったとバンビが電話でやり直し、合格をもらう",
+    "keywords": [
+     "愛嬌",
+     "リベンジ",
+     "合格"
+    ],
+    "queries": [
+     "バンビ 電話 愛嬌",
+     "バンビ 合格 愛嬌"
+    ]
+   },
+   "en": {
+    "summary": "Saying his earlier aegyo wasn’t good enough, Bamby tries again over the phone and gets a pass",
+    "keywords": [
+     "aegyo",
+     "retry",
+     "pass"
+    ],
+    "queries": [
+     "Bamby phone aegyo",
+     "Bamby aegyo pass"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說剛才的撒嬌很可惜，在電話裡重新表現一次並獲得通過",
+    "keywords": [
+     "撒嬌",
+     "再挑戰",
+     "通過"
+    ],
+    "queries": [
+     "斑比 電話 撒嬌",
+     "斑比 撒嬌 通過"
+    ]
+   }
+  },
+  {
+   "start": 6294,
+   "ko": "예준이 전화를 끊기 전에 밤비 이즈 백을 멋있게 해 달라고 한다",
+   "ja": {
+    "summary": "電話を切る前に、イェジュンがバンビに「Bamby is back」を格好よく決めてほしいと頼む",
+    "keywords": [
+     "Bamby is back",
+     "船酔い"
+    ],
+    "queries": [
+     "バンビ is back",
+     "イェジュン バンビ 頼む"
+    ]
+   },
+   "en": {
+    "summary": "Before hanging up, Yejun asks Bamby to deliver a cool “Bamby is back”",
+    "keywords": [
+     "Bamby is back",
+     "seasickness"
+    ],
+    "queries": [
+     "Bamby is back",
+     "Yejun Bamby line"
+    ]
+   },
+   "tw": {
+    "summary": "掛電話前，藝俊請斑比帥氣地喊一次Bamby is back",
+    "keywords": [
+     "Bamby is back",
+     "暈船"
+    ],
+    "queries": [
+     "斑比 is back",
+     "藝俊 斑比 要求"
+    ]
+   }
+  },
+  {
+   "start": 6488,
+   "ko": "하민이 노래 한 소절로 등장해 아나운서처럼 생일 방송을 생중계한다",
+   "ja": {
+    "summary": "ハミンが歌のワンフレーズで登場し、アナウンサーのように誕生日配信を生中継する",
+    "keywords": [
+     "アナウンサー",
+     "生中継"
+    ],
+    "queries": [
+     "ハミン アナウンサー",
+     "イェジュン 誕生日 ハミン 電話"
+    ]
+   },
+   "en": {
+    "summary": "Hamin appears singing a short line and live-broadcasts the birthday stream like a news anchor",
+    "keywords": [
+     "announcer",
+     "live broadcast"
+    ],
+    "queries": [
+     "Hamin announcer",
+     "Yejun birthday Hamin call"
+    ]
+   },
+   "tw": {
+    "summary": "河玟唱著一句歌登場，像主播一樣現場轉播生日直播",
+    "keywords": [
+     "主播",
+     "現場轉播"
+    ],
+    "queries": [
+     "河玟 主播",
+     "藝俊 生日 河玟 電話"
+    ]
+   }
+  },
+  {
+   "start": 6587,
+   "ko": "하민이 예준이 잠도 거의 못 자고 연습했다며 안무 개인 레슨까지 요청했다고 알린다",
+   "ja": {
+    "summary": "イェジュンはほとんど寝ずに練習し、ダンスの個人レッスンまで頼んできたとハミンが明かす",
+    "keywords": [
+     "努力",
+     "個人レッスン",
+     "ダンス"
+    ],
+    "queries": [
+     "ハミン イェジュン 個人レッスン",
+     "イェジュン 努力"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals that Yejun practiced with barely any sleep and even asked for a private dance lesson",
+    "keywords": [
+     "effort",
+     "private lesson",
+     "choreography"
+    ],
+    "queries": [
+     "Hamin Yejun private lesson",
+     "Yejun effort"
+    ]
+   },
+   "tw": {
+    "summary": "河玟透露藝俊幾乎沒睡地在練習，還向他請求舞蹈一對一教學",
+    "keywords": [
+     "努力",
+     "個人課程",
+     "編舞"
+    ],
+    "queries": [
+     "河玟 藝俊 個人課程",
+     "藝俊 努力"
+    ]
+   }
+  },
+  {
+   "start": 6754,
+   "ko": "예준이 하민이 막내답지 않게 어른스럽다며 자랑한다",
+   "ja": {
+    "summary": "ハミンがマンネらしくないほど大人びていると、イェジュンが自慢する",
+    "keywords": [
+     "マンネ",
+     "大人びている"
+    ],
+    "queries": [
+     "イェジュン ハミン 自慢",
+     "ハミン 大人びている"
+    ]
+   },
+   "en": {
+    "summary": "Yejun brags about how mature Hamin is despite being the youngest member",
+    "keywords": [
+     "maknae",
+     "mature"
+    ],
+    "queries": [
+     "Yejun brags Hamin",
+     "Hamin mature"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊誇獎河玟一點都不像忙內，非常成熟懂事",
+    "keywords": [
+     "忙內",
+     "成熟"
+    ],
+    "queries": [
+     "藝俊 誇獎 河玟",
+     "河玟 成熟"
+    ]
+   }
+  },
+  {
+   "start": 6871,
+   "ko": "은호가 강아지 선배로서 뇌에 힘을 빼라며 치와와부터 시작하라고 조언한다",
+   "ja": {
+    "summary": "犬の先輩としてウノがイェジュンに、頭の力を抜いてチワワから始めろとアドバイスする",
+    "keywords": [
+     "犬の先輩",
+     "力を抜く",
+     "チワワ",
+     "ナムデンデン"
+    ],
+    "queries": [
+     "ウノ 頭 力を抜く",
+     "ウノ イェジュン チワワ"
+    ]
+   },
+   "en": {
+    "summary": "As a senior puppy, Eunho advises Yejun to relax his brain and start off as a Chihuahua",
+    "keywords": [
+     "senior puppy",
+     "relax brain",
+     "Chihuahua",
+     "Namdaengdaeng"
+    ],
+    "queries": [
+     "Eunho relax brain",
+     "Eunho Yejun Chihuahua"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎以小狗前輩的身分建議藝俊腦袋放空，從吉娃娃開始學起",
+    "keywords": [
+     "小狗前輩",
+     "腦袋放空",
+     "吉娃娃",
+     "南汪汪"
+    ],
+    "queries": [
+     "銀虎 腦袋放空",
+     "銀虎 藝俊 吉娃娃"
+    ]
+   }
+  },
+  {
+   "start": 7062,
+   "ko": "은호가 루미큐브 퇴근 내기는 밤비가 2승을 했고 자기와 하민은 큰물에서 논다고 자랑한다",
+   "ja": {
+    "summary": "ラミキューブの退勤賭けはバンビが2勝し、自分とハミンはもっと大きな舞台で戦っているとウノが自慢する",
+    "keywords": [
+     "ラミキューブ",
+     "退勤賭け",
+     "2万5千ウォン"
+    ],
+    "queries": [
+     "ウノ ラミキューブ",
+     "バンビ ラミキューブ 2勝"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Bamby won two rounds of the leave-work Rummikub bet, bragging that he and Hamin play for higher stakes",
+    "keywords": [
+     "Rummikub",
+     "leave-work bet",
+     "25000 won"
+    ],
+    "queries": [
+     "Eunho Rummikub",
+     "Bamby Rummikub two wins"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說拉密下班賭局由斑比拿下2勝，並炫耀自己和河玟在更大的場子玩",
+    "keywords": [
+     "拉密",
+     "下班賭局",
+     "2萬5千韓元"
+    ],
+    "queries": [
+     "銀虎 拉密",
+     "斑比 拉密 2勝"
+    ]
+   }
+  },
+  {
+   "start": 7334,
+   "ko": "예준이 문학 콘서트 때 받은 케이크를 냉장고에 보관했다가 가져왔다고 한다",
+   "ja": {
+    "summary": "イェジュンがムナクコンサートでもらったケーキを冷蔵庫に保管して持ってきたと話す",
+    "keywords": [
+     "ケーキ",
+     "ムナクコンサート",
+     "冷蔵庫"
+    ],
+    "queries": [
+     "イェジュン 誕生日 ケーキ",
+     "ムナク ケーキ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he brought the cake from the Munhak concert after keeping it in the fridge",
+    "keywords": [
+     "cake",
+     "Munhak concert",
+     "fridge"
+    ],
+    "queries": [
+     "Yejun birthday cake",
+     "Munhak cake"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說把文鶴演唱會收到的蛋糕冰在冰箱後帶過來了",
+    "keywords": [
+     "蛋糕",
+     "文鶴演唱會",
+     "冰箱"
+    ],
+    "queries": [
+     "藝俊 生日 蛋糕",
+     "文鶴 蛋糕"
+    ]
+   }
+  },
+  {
+   "start": 7437,
+   "ko": "예준이 노아의 전화를 기다리며 김동률의 오래된 노래를 부른다",
+   "ja": {
+    "summary": "ノアからの電話を待ちながら、イェジュンがキム・ドンリュルの「古い歌」を歌う",
+    "keywords": [
+     "キム・ドンリュル",
+     "古い歌"
+    ],
+    "queries": [
+     "イェジュン 古い歌",
+     "イェジュン キム・ドンリュル"
+    ]
+   },
+   "en": {
+    "summary": "While waiting for Noah’s phone call, Yejun sings Kim Dong-ryul’s “Old Song”",
+    "keywords": [
+     "Kim Dong-ryul",
+     "Old Song"
+    ],
+    "queries": [
+     "Yejun Old Song",
+     "Yejun Kim Dong-ryul"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊等著諾亞的電話，一邊唱起金東律的〈舊歌〉",
+    "keywords": [
+     "金東律",
+     "舊歌"
+    ],
+    "queries": [
+     "藝俊 舊歌",
+     "藝俊 金東律"
+    ]
+   }
+  },
+  {
+   "start": 7796,
+   "ko": "예준이 신승훈의 I Believe를 부르는 도중에 노아의 전화가 온다",
+   "ja": {
+    "summary": "イェジュンがシン・スンフンの「I Believe」を歌っている途中でノアから電話がかかってくる",
+    "keywords": [
+     "シン・スンフン",
+     "I Believe"
+    ],
+    "queries": [
+     "イェジュン I Believe",
+     "イェジュン シン・スンフン"
+    ]
+   },
+   "en": {
+    "summary": "While Yejun is singing Shin Seung-hun’s “I Believe,” Noah’s call comes through",
+    "keywords": [
+     "Shin Seung-hun",
+     "I Believe"
+    ],
+    "queries": [
+     "Yejun I Believe",
+     "Yejun Shin Seung-hun"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊唱著申昇勳的〈I Believe〉時，諾亞的電話剛好打進來",
+    "keywords": [
+     "申昇勳",
+     "I Believe"
+    ],
+    "queries": [
+     "藝俊 I Believe",
+     "藝俊 申昇勳"
+    ]
+   }
+  },
+  {
+   "start": 7993,
+   "ko": "노아가 용궁의 왕자라며 회는 떴냐고 묻자 예준이 문어 숙회를 참았다고 한다",
+   "ja": {
+    "summary": "竜宮の王子だと言うノアが刺身は作ったかと尋ね、イェジュンがタコの湯引きを我慢したと答える",
+    "keywords": [
+     "竜宮の王子",
+     "タコの湯引き",
+     "刺身"
+    ],
+    "queries": [
+     "ノア 竜宮の王子",
+     "イェジュン タコの湯引き"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls himself the prince of the Dragon Palace and asks if Yejun made sashimi; Yejun says he held back from making boiled octopus",
+    "keywords": [
+     "Dragon Palace prince",
+     "boiled octopus",
+     "sashimi"
+    ],
+    "queries": [
+     "Noah Dragon Palace",
+     "Yejun boiled octopus"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞自稱龍宮王子問有沒有切生魚片，藝俊說自己忍住了沒做燙章魚",
+    "keywords": [
+     "龍宮王子",
+     "燙章魚",
+     "生魚片"
+    ],
+    "queries": [
+     "諾亞 龍宮王子",
+     "藝俊 燙章魚"
+    ]
+   }
+  },
+  {
+   "start": 8120,
+   "ko": "노아가 다크서클이 광대까지 내려온 예준이 안쓰러워 마음이 아팠다고 한다",
+   "ja": {
+    "summary": "目の下のクマが頬まで下がったイェジュンがかわいそうで心が痛かったとノアが話す",
+    "keywords": [
+     "クマ",
+     "かわいそう",
+     "苦労"
+    ],
+    "queries": [
+     "ノア イェジュン かわいそう",
+     "イェジュン クマ"
+    ]
+   },
+   "en": {
+    "summary": "Noah says it broke his heart seeing Yejun look so exhausted with dark circles down to his cheekbones",
+    "keywords": [
+     "dark circles",
+     "felt bad",
+     "hard work"
+    ],
+    "queries": [
+     "Noah Yejun felt bad",
+     "Yejun dark circles"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說看到藝俊黑眼圈掉到顴骨，覺得很心疼",
+    "keywords": [
+     "黑眼圈",
+     "心疼",
+     "辛苦"
+    ],
+    "queries": [
+     "諾亞 藝俊 心疼",
+     "藝俊 黑眼圈"
+    ]
+   }
+  },
+  {
+   "start": 8246,
+   "ko": "노아가 리더 예준에게 중심을 잡아 주는 소나무 같은 남자라고 고마워한다",
+   "ja": {
+    "summary": "ノアがリーダーのイェジュンを、中心を支えてくれる松の木のような男だと感謝する",
+    "keywords": [
+     "リーダー",
+     "松の木",
+     "感謝"
+    ],
+    "queries": [
+     "ノア イェジュン 松の木",
+     "ノア リーダー イェジュン"
+    ]
+   },
+   "en": {
+    "summary": "Noah thanks leader Yejun for being like a steadfast pine tree who keeps the group grounded",
+    "keywords": [
+     "leader",
+     "pine tree",
+     "gratitude"
+    ],
+    "queries": [
+     "Noah Yejun pine tree",
+     "Noah leader Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞感謝隊長藝俊像松樹一樣穩重地支撐著大家，讓人很安心",
+    "keywords": [
+     "隊長",
+     "松樹",
+     "感謝"
+    ],
+    "queries": [
+     "諾亞 藝俊 松樹",
+     "諾亞 隊長 藝俊"
+    ]
+   }
+  },
+  {
+   "start": 8379,
+   "ko": "노아가 말로만 운동한다는 예준을 다그쳐 다섯 명이 러닝하기로 한다",
+   "ja": {
+    "summary": "口だけで運動すると言うイェジュンをノアが叱り、5人でランニングをすることにする",
+    "keywords": [
+     "運動",
+     "ランニング",
+     "小言"
+    ],
+    "queries": [
+     "ノア イェジュン 運動 小言",
+     "PLAVE ランニング"
+    ]
+   },
+   "en": {
+    "summary": "Noah scolds Yejun for only talking about working out, and they decide all five members will go running",
+    "keywords": [
+     "workout",
+     "running",
+     "nagging"
+    ],
+    "queries": [
+     "Noah Yejun workout",
+     "PLAVE running"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞念藝俊只會嘴上說要運動，最後決定五個人一起去跑步",
+    "keywords": [
+     "運動",
+     "跑步",
+     "碎念"
+    ],
+    "queries": [
+     "諾亞 藝俊 運動 碎念",
+     "PLAVE 跑步"
+    ]
+   }
+  },
+  {
+   "start": 8581,
+   "ko": "예준이 받은 사랑을 100배로 돌려주겠다며 플리 덕분이라고 한다",
+   "ja": {
+    "summary": "もらった愛を100倍にして返すとイェジュンが言い、PLLIのおかげだと感謝する",
+    "keywords": [
+     "感謝",
+     "100倍",
+     "PLLIのおかげ"
+    ],
+    "queries": [
+     "イェジュン PLLIのおかげ",
+     "イェジュン 100倍"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he’ll pay back all the love he received a hundredfold, thanking PLLI for everything",
+    "keywords": [
+     "gratitude",
+     "100 times",
+     "thanks to PLLI"
+    ],
+    "queries": [
+     "Yejun thanks to PLLI",
+     "Yejun 100 times"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說會把收到的愛以100倍回報，並表示一切都多虧了PLLI",
+    "keywords": [
+     "感謝",
+     "100倍",
+     "多虧PLLI"
+    ],
+    "queries": [
+     "藝俊 多虧PLLI",
+     "藝俊 100倍"
+    ]
+   }
+  },
+  {
+   "start": 8788,
+   "ko": "예준이 아일릿의 Not Cute Anymore를 자장가로 바꿔 부른 커버를 선물한다",
+   "ja": {
+    "summary": "イェジュンがILLITの「Not Cute Anymore」を子守唄風にアレンジしたカバーをプレゼントする",
+    "keywords": [
+     "ILLIT",
+     "Not Cute Anymore",
+     "子守唄",
+     "カバー"
+    ],
+    "queries": [
+     "イェジュン Not Cute Anymore",
+     "イェジュン 子守唄"
+    ]
+   },
+   "en": {
+    "summary": "Yejun gifts PLLI a lullaby-style cover of ILLIT’s “Not Cute Anymore”",
+    "keywords": [
+     "ILLIT",
+     "Not Cute Anymore",
+     "lullaby",
+     "cover"
+    ],
+    "queries": [
+     "Yejun Not Cute Anymore",
+     "Yejun lullaby"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊將ILLIT的〈Not Cute Anymore〉改編成搖籃曲翻唱當作禮物送給大家",
+    "keywords": [
+     "ILLIT",
+     "Not Cute Anymore",
+     "搖籃曲",
+     "翻唱"
+    ],
+    "queries": [
+     "藝俊 Not Cute Anymore",
+     "藝俊 搖籃曲"
+    ]
+   }
+  }
+ ]
+}
