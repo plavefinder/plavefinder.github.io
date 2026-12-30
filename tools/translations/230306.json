@@ -1,0 +1,2066 @@
+{
+ "videoId": "90r_klHly5A",
+ "date": "2023-03-06",
+ "episodes": [
+  {
+   "start": 36,
+   "ko": "밤비가 자신은 늦지 않고 정각에 온다고 강조한다",
+   "ja": {
+    "summary": "バンビ、遅刻せず時間ぴったりに来ると強調",
+    "keywords": [
+     "遅刻",
+     "時間ぴったり"
+    ],
+    "queries": [
+     "バンビ 遅刻 時間ぴったり",
+     "バンビ 遅刻"
+    ]
+   },
+   "en": {
+    "summary": "Bamby insists he’s on time, never late",
+    "keywords": [
+     "on time",
+     "late"
+    ],
+    "queries": [
+     "Bamby on time late",
+     "Bamby on time"
+    ]
+   },
+   "tw": {
+    "summary": "斑比強調自己準時到，沒遲到",
+    "keywords": [
+     "準時",
+     "遲到"
+    ],
+    "queries": [
+     "斑比 準時 遲到",
+     "斑比 準時"
+    ]
+   }
+  },
+  {
+   "start": 126,
+   "ko": "밤비가 잠옷 같다는 반응에 니트라고 해명한다",
+   "ja": {
+    "summary": "バンビ、パジャマではなくニットと釈明",
+    "keywords": [
+     "パジャマ",
+     "ニット"
+    ],
+    "queries": [
+     "バンビ パジャマ ニット",
+     "バンビ パジャマ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby clarifies it’s knitwear, not pajamas",
+    "keywords": [
+     "knitwear",
+     "pajamas"
+    ],
+    "queries": [
+     "Bamby knitwear pajamas",
+     "Bamby knitwear"
+    ]
+   },
+   "tw": {
+    "summary": "斑比澄清穿的是針織衫，不是睡衣",
+    "keywords": [
+     "針織衫",
+     "睡衣"
+    ],
+    "queries": [
+     "斑比 針織衫 睡衣",
+     "斑比 針織衫"
+    ]
+   }
+  },
+  {
+   "start": 147,
+   "ko": "밤비가 방송을 기다리며 그림을 그렸다는 팬의 말을 읽는다",
+   "ja": {
+    "summary": "バンビ、配信待ちに絵を描いたという声を読む",
+    "keywords": [
+     "配信待ち",
+     "絵を描いた"
+    ],
+    "queries": [
+     "バンビ 配信待ち 絵を描いた",
+     "バンビ 配信待ち"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reads about a fan drawing while waiting for the stream",
+    "keywords": [
+     "drawing",
+     "waiting for the stream"
+    ],
+    "queries": [
+     "Bamby drawing waiting for the stream",
+     "Bamby drawing"
+    ]
+   },
+   "tw": {
+    "summary": "斑比唸到粉絲等開播時在畫畫",
+    "keywords": [
+     "等開播",
+     "畫畫"
+    ],
+    "queries": [
+     "斑比 等開播 畫畫",
+     "斑比 等開播"
+    ]
+   }
+  },
+  {
+   "start": 379,
+   "ko": "밤비가 평양냉면보다 멋지다는 칭찬을 받고 슴슴하다는 표현을 따져 본다",
+   "ja": {
+    "summary": "バンビ、平壌冷麺よりかっこいいと言われ淡白の意味を考える",
+    "keywords": [
+     "平壌冷麺",
+     "淡白",
+     "ピョンヤン冷麺"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺 淡白",
+     "バンビ 平壌冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Bamby ponders what “mild” means after a fan calls him cooler than Pyongyang cold noodles",
+    "keywords": [
+     "mild",
+     "Pyongyang cold noodles",
+     "Naengmyeon"
+    ],
+    "queries": [
+     "Bamby mild Pyongyang cold noodles",
+     "Bamby mild"
+    ]
+   },
+   "tw": {
+    "summary": "斑比被誇比平壤冷麵帥，琢磨清淡的意思",
+    "keywords": [
+     "平壤冷麵",
+     "清淡"
+    ],
+    "queries": [
+     "斑比 平壤冷麵 清淡",
+     "斑比 平壤冷麵"
+    ]
+   }
+  },
+  {
+   "start": 483,
+   "ko": "밤비가 평양냉면이 들어가는 배는 따로 있다고 한다",
+   "ja": {
+    "summary": "バンビ、平壌冷麺は別腹",
+    "keywords": [
+     "平壌冷麺",
+     "別腹",
+     "ピョンヤン冷麺"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺 別腹",
+     "バンビ 平壌冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Bamby has a second stomach for Pyongyang cold noodles",
+    "keywords": [
+     "second stomach",
+     "Pyongyang cold noodles",
+     "Naengmyeon"
+    ],
+    "queries": [
+     "Bamby second stomach Pyongyang cold noodles",
+     "Bamby second stomach"
+    ]
+   },
+   "tw": {
+    "summary": "斑比吃平壤冷麵有另一個胃",
+    "keywords": [
+     "平壤冷麵",
+     "另一個胃"
+    ],
+    "queries": [
+     "斑比 平壤冷麵 另一個胃",
+     "斑比 平壤冷麵"
+    ]
+   }
+  },
+  {
+   "start": 556,
+   "ko": "밤비가 스타벅스에서 방송을 보는 팬에게 누구한테 홍보 중이냐고 묻는다",
+   "ja": {
+    "summary": "バンビ、スタバで見ているファンに誰に宣伝中か質問",
+    "keywords": [
+     "スタバ",
+     "宣伝中"
+    ],
+    "queries": [
+     "バンビ スタバ 宣伝中",
+     "バンビ スタバ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks who a fan watching at Starbucks is promoting him to",
+    "keywords": [
+     "Starbucks",
+     "promoting"
+    ],
+    "queries": [
+     "Bamby Starbucks promoting",
+     "Bamby Starbucks"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問在星巴克看直播的粉絲在向誰推坑",
+    "keywords": [
+     "星巴克",
+     "推坑"
+    ],
+    "queries": [
+     "斑比 星巴克 推坑",
+     "斑比 星巴克"
+    ]
+   }
+  },
+  {
+   "start": 782,
+   "ko": "밤비가 냉장고에 먹을 게 없나 서성이는 모습 같다는 말을 읽는다",
+   "ja": {
+    "summary": "バンビ、冷蔵庫の前で食べ物探しをしているみたいという声を読む",
+    "keywords": [
+     "冷蔵庫",
+     "食べ物探し"
+    ],
+    "queries": [
+     "バンビ 冷蔵庫 食べ物探し",
+     "バンビ 冷蔵庫"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reads that he looks like he’s hunting for food by the fridge",
+    "keywords": [
+     "hunting for food",
+     "fridge"
+    ],
+    "queries": [
+     "Bamby hunting for food fridge",
+     "Bamby hunting for food"
+    ]
+   },
+   "tw": {
+    "summary": "斑比唸到有人說他像在冰箱前徘徊找吃的",
+    "keywords": [
+     "冰箱",
+     "找吃的"
+    ],
+    "queries": [
+     "斑比 冰箱 找吃的",
+     "斑比 冰箱"
+    ]
+   }
+  },
+  {
+   "start": 845,
+   "ko": "밤비가 세계관 질문은 회사로 연락해 달라고 한다",
+   "ja": {
+    "summary": "バンビ、世界観の質問は事務所へと案内",
+    "keywords": [
+     "世界観",
+     "事務所"
+    ],
+    "queries": [
+     "バンビ 世界観 事務所",
+     "バンビ 世界観"
+    ]
+   },
+   "en": {
+    "summary": "Bamby directs lore questions to the agency",
+    "keywords": [
+     "lore",
+     "agency"
+    ],
+    "queries": [
+     "Bamby lore agency",
+     "Bamby lore"
+    ]
+   },
+   "tw": {
+    "summary": "斑比請大家有世界觀問題就問公司",
+    "keywords": [
+     "世界觀",
+     "公司"
+    ],
+    "queries": [
+     "斑比 世界觀 公司",
+     "斑比 世界觀"
+    ]
+   }
+  },
+  {
+   "start": 948,
+   "ko": "밤비가 봄맞이 쇼핑을 시작한다",
+   "ja": {
+    "summary": "バンビ、春服の買い物開始",
+    "keywords": [
+     "春服",
+     "買い物"
+    ],
+    "queries": [
+     "バンビ 春服 買い物",
+     "バンビ 春服"
+    ]
+   },
+   "en": {
+    "summary": "Bamby starts spring clothes shopping",
+    "keywords": [
+     "spring",
+     "clothes shopping"
+    ],
+    "queries": [
+     "Bamby spring clothes shopping",
+     "Bamby spring"
+    ]
+   },
+   "tw": {
+    "summary": "斑比開始採買春裝",
+    "keywords": [
+     "採買",
+     "春裝"
+    ],
+    "queries": [
+     "斑比 採買 春裝",
+     "斑比 採買"
+    ]
+   }
+  },
+  {
+   "start": 1104,
+   "ko": "밤비가 청청은 미안하다는 반응을 확인한다",
+   "ja": {
+    "summary": "バンビ、デニムオンデニムは勘弁という反応を確認",
+    "keywords": [
+     "デニムオンデニム",
+     "勘弁"
+    ],
+    "queries": [
+     "バンビ デニムオンデニム 勘弁",
+     "バンビ デニムオンデニム"
+    ]
+   },
+   "en": {
+    "summary": "Bamby sees fans veto double denim",
+    "keywords": [
+     "veto",
+     "double denim"
+    ],
+    "queries": [
+     "Bamby veto double denim",
+     "Bamby veto"
+    ]
+   },
+   "tw": {
+    "summary": "斑比看到粉絲婉拒全身牛仔",
+    "keywords": [
+     "婉拒",
+     "全身牛仔"
+    ],
+    "queries": [
+     "斑比 婉拒 全身牛仔",
+     "斑比 婉拒"
+    ]
+   }
+  },
+  {
+   "start": 1228,
+   "ko": "은호가 전화로 14만 9천 원짜리 디스이즈네버댓 옷을 추천하자 밤비가 예산이 20만 원이라며 일단 담아 본다",
+   "ja": {
+    "summary": "バンビ、ウノが電話で勧めたthisisneverthatの149,000ウォンの服を予算20万ウォンでひとまずカートへ",
+    "keywords": [
+     "thisisneverthat",
+     "149,000ウォン",
+     "買い物予算"
+    ],
+    "queries": [
+     "バンビ thisisneverthat 149,000ウォン",
+     "バンビ thisisneverthat"
+    ]
+   },
+   "en": {
+    "summary": "Bamby adds Eunho’s phone pick from thisisneverthat at ₩149,000 to a ₩200,000 budget cart",
+    "keywords": [
+     "thisisneverthat",
+     "₩149,000",
+     "Shopping budget"
+    ],
+    "queries": [
+     "Bamby thisisneverthat ₩149,000",
+     "Bamby thisisneverthat"
+    ]
+   },
+   "tw": {
+    "summary": "斑比銀虎來電推薦149,000韓元的thisisneverthat，預算20萬韓元先加購物車",
+    "keywords": [
+     "149,000 韓元",
+     "thisisneverthat",
+     "購物預算"
+    ],
+    "queries": [
+     "斑比 149,000 韓元 thisisneverthat",
+     "斑比 149,000 韓元"
+    ]
+   }
+  },
+  {
+   "start": 1380,
+   "ko": "밤비가 예산 20만 원으로는 재킷 하나도 못 산다고 한다",
+   "ja": {
+    "summary": "バンビ、予算20万ウォンではジャケットすら買えないと話す",
+    "keywords": [
+     "予算20万ウォン",
+     "ジャケット",
+     "買い物予算"
+    ],
+    "queries": [
+     "バンビ 予算20万ウォン ジャケット",
+     "バンビ 予算20万ウォン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby can’t even afford a jacket on a ₩200,000 budget",
+    "keywords": [
+     "jacket",
+     "₩200,000 budget",
+     "Shopping budget"
+    ],
+    "queries": [
+     "Bamby jacket ₩200,000 budget",
+     "Bamby jacket"
+    ]
+   },
+   "tw": {
+    "summary": "斑比預算20萬韓元連一件外套都買不起",
+    "keywords": [
+     "預算 20 萬韓元",
+     "外套",
+     "購物預算"
+    ],
+    "queries": [
+     "斑比 預算 20 萬韓元 外套",
+     "斑比 預算 20 萬韓元"
+    ]
+   }
+  },
+  {
+   "start": 1403,
+   "ko": "밤비가 하민 1만 5천 원과 은호 5천 원을 합쳐 2만 원으로 계산한다",
+   "ja": {
+    "summary": "バンビ、ハミンの15,000ウォンとウノの5,000で計2万ウォンと計算",
+    "keywords": [
+     "15,000ウォン",
+     "2万ウォン",
+     "買い物予算"
+    ],
+    "queries": [
+     "バンビ 15,000ウォン 2万ウォン",
+     "バンビ 15,000ウォン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby adds Hamin’s ₩15,000 and Eunho’s ₩5,000 to get ₩20,000",
+    "keywords": [
+     "₩15,000",
+     "₩20,000",
+     "Shopping budget"
+    ],
+    "queries": [
+     "Bamby ₩15,000 ₩20,000",
+     "Bamby ₩15,000"
+    ]
+   },
+   "tw": {
+    "summary": "斑比算出河玟的15,000韓元加銀虎的5,000共2萬韓元",
+    "keywords": [
+     "15,000 韓元",
+     "2 萬韓元",
+     "購物預算"
+    ],
+    "queries": [
+     "斑比 15,000 韓元 2 萬韓元",
+     "斑比 15,000 韓元"
+    ]
+   }
+  },
+  {
+   "start": 1602,
+   "ko": "밤비가 하민 2만 원과 은호 5천 원을 빼도 컨버스가 6만 4,100원이라며 비싸다고 한다",
+   "ja": {
+    "summary": "バンビ、ハミンの2万とウノの5千を引いてもコンバースは64,100ウォンで高い",
+    "keywords": [
+     "コンバース",
+     "64,100ウォン",
+     "買い物予算"
+    ],
+    "queries": [
+     "バンビ コンバース 64,100ウォン",
+     "バンビ コンバース"
+    ]
+   },
+   "en": {
+    "summary": "Bamby finds Converse pricey at ₩64,100 even after subtracting Hamin’s ₩20,000 and Eunho’s ₩5,000",
+    "keywords": [
+     "Converse",
+     "₩64,100",
+     "Shopping budget"
+    ],
+    "queries": [
+     "Bamby Converse ₩64,100",
+     "Bamby Converse"
+    ]
+   },
+   "tw": {
+    "summary": "斑比扣掉河玟2萬和銀虎5千韓元，Converse還要64,100韓元，嫌貴",
+    "keywords": [
+     "Converse",
+     "64,100 韓元",
+     "購物預算"
+    ],
+    "queries": [
+     "斑比 Converse 64,100 韓元",
+     "斑比 Converse"
+    ]
+   }
+  },
+  {
+   "start": 1708,
+   "ko": "밤비가 귀엽고 힙한 유니섹스 느낌을 마음에 들어 한다",
+   "ja": {
+    "summary": "バンビ、かわいくてヒップなユニセックス感が好み",
+    "keywords": [
+     "ヒップ",
+     "ユニセックス"
+    ],
+    "queries": [
+     "バンビ ヒップ ユニセックス",
+     "バンビ ヒップ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby likes the cute, hip unisex look",
+    "keywords": [
+     "hip",
+     "unisex"
+    ],
+    "queries": [
+     "Bamby hip unisex",
+     "Bamby hip"
+    ]
+   },
+   "tw": {
+    "summary": "斑比喜歡可愛又潮的中性風",
+    "keywords": [
+     "潮",
+     "中性風"
+    ],
+    "queries": [
+     "斑比 潮 中性風",
+     "斑比 潮"
+    ]
+   }
+  },
+  {
+   "start": 1832,
+   "ko": "밤비가 블루 색상 M 사이즈를 장바구니에 담는다",
+   "ja": {
+    "summary": "バンビ、ブルーのMサイズをカートへ",
+    "keywords": [
+     "ブルー",
+     "Mサイズ"
+    ],
+    "queries": [
+     "バンビ ブルー Mサイズ",
+     "バンビ ブルー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby adds blue in size M to his cart",
+    "keywords": [
+     "blue",
+     "size M"
+    ],
+    "queries": [
+     "Bamby blue size M",
+     "Bamby blue"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把藍色M號放進購物車",
+    "keywords": [
+     "藍色",
+     "M 號"
+    ],
+    "queries": [
+     "斑比 藍色 M 號",
+     "斑比 藍色"
+    ]
+   }
+  },
+  {
+   "start": 1972,
+   "ko": "밤비가 등이 훤히 보이는 옷을 시원하겠다고 평가한다",
+   "ja": {
+    "summary": "バンビ、背中全開で涼しそうと評価",
+    "keywords": [
+     "背中全開",
+     "涼しそう"
+    ],
+    "queries": [
+     "バンビ 背中全開 涼しそう",
+     "バンビ 背中全開"
+    ]
+   },
+   "en": {
+    "summary": "Bamby thinks the open back looks breezy",
+    "keywords": [
+     "open back",
+     "breezy"
+    ],
+    "queries": [
+     "Bamby open back breezy",
+     "Bamby open back"
+    ]
+   },
+   "tw": {
+    "summary": "斑比覺得大露背很涼快",
+    "keywords": [
+     "大露背",
+     "涼快"
+    ],
+    "queries": [
+     "斑比 大露背 涼快",
+     "斑比 大露背"
+    ]
+   }
+  },
+  {
+   "start": 2080,
+   "ko": "밤비가 재고가 1개뿐이라 일단 담아 둔다",
+   "ja": {
+    "summary": "バンビ、残り1点なのでとりあえずカートへ",
+    "keywords": [
+     "残り1点",
+     "カート"
+    ],
+    "queries": [
+     "バンビ 残り1点 カート",
+     "バンビ 残り1点"
+    ]
+   },
+   "en": {
+    "summary": "Bamby adds the last item to his cart for now",
+    "keywords": [
+     "last item",
+     "cart"
+    ],
+    "queries": [
+     "Bamby last item cart",
+     "Bamby last item"
+    ]
+   },
+   "tw": {
+    "summary": "斑比只剩1件，先放購物車",
+    "keywords": [
+     "1 件",
+     "購物車"
+    ],
+    "queries": [
+     "斑比 1 件 購物車",
+     "斑比 1 件"
+    ]
+   }
+  },
+  {
+   "start": 2216,
+   "ko": "밤비가 검정과 흰색 중 화이트가 더 예쁘다고 한다",
+   "ja": {
+    "summary": "バンビ、黒より白がかわいいと話す",
+    "keywords": [
+     "黒",
+     "白"
+    ],
+    "queries": [
+     "バンビ 黒 白",
+     "バンビ 黒"
+    ]
+   },
+   "en": {
+    "summary": "Bamby prefers white to black",
+    "keywords": [
+     "white",
+     "black"
+    ],
+    "queries": [
+     "Bamby white black",
+     "Bamby white"
+    ]
+   },
+   "tw": {
+    "summary": "斑比覺得白色比黑色好看",
+    "keywords": [
+     "白色",
+     "黑色"
+    ],
+    "queries": [
+     "斑比 白色 黑色",
+     "斑比 白色"
+    ]
+   }
+  },
+  {
+   "start": 2256,
+   "ko": "밤비가 눌러도 안 뜨는 화면을 보고 무신사를 잘못 만들었다고 투덜댄다",
+   "ja": {
+    "summary": "バンビ、押しても開かずMUSINSAのサイト設計に文句",
+    "keywords": [
+     "MUSINSA",
+     "サイト設計",
+     "春服コーデ"
+    ],
+    "queries": [
+     "バンビ MUSINSA サイト設計",
+     "バンビ MUSINSA 春服コーデ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby blames MUSINSA’s site design when clicks do nothing",
+    "keywords": [
+     "MUSINSA",
+     "site design",
+     "Spring outfit"
+    ],
+    "queries": [
+     "Bamby MUSINSA site design",
+     "Bamby MUSINSA Spring outfit"
+    ]
+   },
+   "tw": {
+    "summary": "斑比點了沒反應，抱怨MUSINSA網站設計有問題",
+    "keywords": [
+     "MUSINSA",
+     "網站設計",
+     "春裝穿搭"
+    ],
+    "queries": [
+     "斑比 MUSINSA 網站設計",
+     "斑比 MUSINSA 春裝穿搭"
+    ]
+   }
+  },
+  {
+   "start": 2389,
+   "ko": "밤비가 화면이 느리자 지구에 렉이 많다고 한다",
+   "ja": {
+    "summary": "バンビ、画面が遅く地球はラグがひどいと話す",
+    "keywords": [
+     "地球",
+     "ラグ"
+    ],
+    "queries": [
+     "バンビ 地球 ラグ",
+     "バンビ 地球"
+    ]
+   },
+   "en": {
+    "summary": "Bamby blames slow loading on Earth’s lag",
+    "keywords": [
+     "Earth",
+     "lag"
+    ],
+    "queries": [
+     "Bamby Earth lag",
+     "Bamby Earth"
+    ]
+   },
+   "tw": {
+    "summary": "斑比畫面太慢，說地球很卡頓",
+    "keywords": [
+     "地球",
+     "卡頓"
+    ],
+    "queries": [
+     "斑比 地球 卡頓",
+     "斑比 地球"
+    ]
+   }
+  },
+  {
+   "start": 2558,
+   "ko": "밤비가 바지를 보고 갯벌에 한 번 빠진 것 같다고 한다",
+   "ja": {
+    "summary": "バンビ、パンツを見て干潟に落ちたみたいと一言",
+    "keywords": [
+     "パンツ",
+     "干潟",
+     "デニム"
+    ],
+    "queries": [
+     "バンビ パンツ 干潟",
+     "バンビ パンツ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby thinks the pants look dipped in a mudflat",
+    "keywords": [
+     "pants",
+     "mudflat",
+     "Jeans"
+    ],
+    "queries": [
+     "Bamby pants mudflat",
+     "Bamby pants"
+    ]
+   },
+   "tw": {
+    "summary": "斑比覺得褲子像掉進過泥灘",
+    "keywords": [
+     "褲子",
+     "泥灘",
+     "牛仔褲"
+    ],
+    "queries": [
+     "斑比 褲子 泥灘",
+     "斑比 褲子"
+    ]
+   }
+  },
+  {
+   "start": 2617,
+   "ko": "밤비가 무릎이 자주 늘어나서 이렇게 만든 거라는 해석을 내놓는다",
+   "ja": {
+    "summary": "バンビ、膝がすぐ伸びるからこのデザインだと推測",
+    "keywords": [
+     "膝",
+     "伸びる",
+     "デニム"
+    ],
+    "queries": [
+     "バンビ 膝 伸びる",
+     "バンビ 膝"
+    ]
+   },
+   "en": {
+    "summary": "Bamby guesses the design accounts for knees that stretch out",
+    "keywords": [
+     "knees",
+     "stretch out",
+     "Jeans"
+    ],
+    "queries": [
+     "Bamby knees stretch out",
+     "Bamby knees"
+    ]
+   },
+   "tw": {
+    "summary": "斑比猜是因為膝蓋容易變鬆才這樣設計",
+    "keywords": [
+     "膝蓋",
+     "變鬆",
+     "牛仔褲"
+    ],
+    "queries": [
+     "斑比 膝蓋 變鬆",
+     "斑比 膝蓋"
+    ]
+   }
+  },
+  {
+   "start": 2762,
+   "ko": "밤비가 바지를 보여 줬는데 팬들이 상의만 봤다며 당황한다",
+   "ja": {
+    "summary": "バンビ、パンツを見せたのに注目はトップスだけで困惑",
+    "keywords": [
+     "パンツ",
+     "トップス",
+     "デニム"
+    ],
+    "queries": [
+     "バンビ パンツ トップス",
+     "バンビ パンツ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shows pants but fans only notice the top",
+    "keywords": [
+     "pants",
+     "top",
+     "Jeans"
+    ],
+    "queries": [
+     "Bamby pants top",
+     "Bamby pants"
+    ]
+   },
+   "tw": {
+    "summary": "斑比明明展示褲子，粉絲卻只看上衣",
+    "keywords": [
+     "褲子",
+     "上衣",
+     "牛仔褲"
+    ],
+    "queries": [
+     "斑比 褲子 上衣",
+     "斑比 褲子"
+    ]
+   }
+  },
+  {
+   "start": 2826,
+   "ko": "밤비가 구멍이 필요하면 직접 뚫으면 된다고 한다",
+   "ja": {
+    "summary": "バンビ、穴あきが欲しければ自分で開けると提案",
+    "keywords": [
+     "穴あき",
+     "自分で開ける",
+     "デニム"
+    ],
+    "queries": [
+     "バンビ 穴あき 自分で開ける",
+     "バンビ 穴あき"
+    ]
+   },
+   "en": {
+    "summary": "Bamby suggests DIY if you want holes",
+    "keywords": [
+     "DIY",
+     "holes",
+     "Jeans"
+    ],
+    "queries": [
+     "Bamby DIY holes",
+     "Bamby DIY"
+    ]
+   },
+   "tw": {
+    "summary": "斑比想要破洞就自己挖",
+    "keywords": [
+     "破洞",
+     "自己挖",
+     "牛仔褲"
+    ],
+    "queries": [
+     "斑比 破洞 自己挖",
+     "斑比 破洞"
+    ]
+   }
+  },
+  {
+   "start": 2907,
+   "ko": "밤비가 아스팔트와 카키 색상을 놓고 고민한다",
+   "ja": {
+    "summary": "バンビ、アスファルトとカーキで迷う",
+    "keywords": [
+     "アスファルト",
+     "カーキ"
+    ],
+    "queries": [
+     "バンビ アスファルト カーキ",
+     "バンビ アスファルト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby weighs asphalt against khaki",
+    "keywords": [
+     "asphalt",
+     "khaki"
+    ],
+    "queries": [
+     "Bamby asphalt khaki",
+     "Bamby asphalt"
+    ]
+   },
+   "tw": {
+    "summary": "斑比猶豫選瀝青灰還是卡其色",
+    "keywords": [
+     "瀝青灰",
+     "卡其色"
+    ],
+    "queries": [
+     "斑比 瀝青灰 卡其色",
+     "斑比 瀝青灰"
+    ]
+   }
+  },
+  {
+   "start": 2963,
+   "ko": "밤비가 9개밖에 안 남았다는 표시를 확인한다",
+   "ja": {
+    "summary": "バンビ、在庫が残り9点と確認",
+    "keywords": [
+     "在庫",
+     "残り9点"
+    ],
+    "queries": [
+     "バンビ 在庫 残り9点",
+     "バンビ 在庫"
+    ]
+   },
+   "en": {
+    "summary": "Bamby notices only nine left in stock",
+    "keywords": [
+     "only nine",
+     "in stock"
+    ],
+    "queries": [
+     "Bamby only nine in stock",
+     "Bamby only nine"
+    ]
+   },
+   "tw": {
+    "summary": "斑比注意到庫存只剩9件",
+    "keywords": [
+     "庫存",
+     "9 件"
+    ],
+    "queries": [
+     "斑比 庫存 9 件",
+     "斑比 庫存"
+    ]
+   }
+  },
+  {
+   "start": 3142,
+   "ko": "밤비가 니트와 오렌지를 버리자는 의견을 읽는다",
+   "ja": {
+    "summary": "バンビ、ニットとオレンジは外そうという意見を読む",
+    "keywords": [
+     "ニット",
+     "オレンジ"
+    ],
+    "queries": [
+     "バンビ ニット オレンジ",
+     "バンビ ニット"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reads a suggestion to drop the knit and orange",
+    "keywords": [
+     "knit",
+     "orange"
+    ],
+    "queries": [
+     "Bamby knit orange",
+     "Bamby knit"
+    ]
+   },
+   "tw": {
+    "summary": "斑比唸到建議刪掉針織衫和橘色的留言",
+    "keywords": [
+     "針織衫",
+     "橘色"
+    ],
+    "queries": [
+     "斑比 針織衫 橘色",
+     "斑比 針織衫"
+    ]
+   }
+  },
+  {
+   "start": 3228,
+   "ko": "밤비가 신발은 컨버스로 가자고 한다",
+   "ja": {
+    "summary": "バンビ、靴はコンバースを提案",
+    "keywords": [
+     "靴",
+     "コンバース"
+    ],
+    "queries": [
+     "バンビ 靴 コンバース",
+     "バンビ 靴"
+    ]
+   },
+   "en": {
+    "summary": "Bamby suggests Converse for footwear",
+    "keywords": [
+     "Converse",
+     "footwear"
+    ],
+    "queries": [
+     "Bamby Converse footwear",
+     "Bamby Converse"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提議鞋子選Converse",
+    "keywords": [
+     "鞋子",
+     "Converse"
+    ],
+    "queries": [
+     "斑比 鞋子 Converse",
+     "斑比 鞋子"
+    ]
+   }
+  },
+  {
+   "start": 3309,
+   "ko": "밤비가 양말은 많지만 벨트가 귀엽다며 지름신을 말린다",
+   "ja": {
+    "summary": "バンビ、靴下は十分でもベルトがかわいくて衝動買いをこらえる",
+    "keywords": [
+     "ベルト",
+     "衝動買い"
+    ],
+    "queries": [
+     "バンビ ベルト 衝動買い",
+     "バンビ ベルト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby has enough socks but resists impulse-buying a cute belt",
+    "keywords": [
+     "impulse-buying",
+     "belt"
+    ],
+    "queries": [
+     "Bamby impulse-buying belt",
+     "Bamby impulse-buying"
+    ]
+   },
+   "tw": {
+    "summary": "斑比襪子很多了，卻被可愛皮帶燒到，努力克制購物慾",
+    "keywords": [
+     "皮帶",
+     "購物慾"
+    ],
+    "queries": [
+     "斑比 皮帶 購物慾",
+     "斑比 皮帶"
+    ]
+   }
+  },
+  {
+   "start": 3407,
+   "ko": "밤비가 이 차림으로 데이트에 나오면 어떨지 묻는다",
+   "ja": {
+    "summary": "バンビ、このコーデでデートに来たらどうか質問",
+    "keywords": [
+     "コーデ",
+     "デート"
+    ],
+    "queries": [
+     "バンビ コーデ デート",
+     "バンビ コーデ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks how fans would feel about this outfit on a date",
+    "keywords": [
+     "outfit",
+     "date"
+    ],
+    "queries": [
+     "Bamby outfit date",
+     "Bamby outfit"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問穿這套穿搭去約會如何",
+    "keywords": [
+     "穿搭",
+     "約會"
+    ],
+    "queries": [
+     "斑比 穿搭 約會",
+     "斑比 穿搭"
+    ]
+   }
+  },
+  {
+   "start": 3469,
+   "ko": "밤비가 선글라스와 등이 뚫린 옷으로 데이트 룩을 평가한다",
+   "ja": {
+    "summary": "バンビ、サングラスと背中開きのデート服を評価",
+    "keywords": [
+     "サングラス",
+     "背中開き"
+    ],
+    "queries": [
+     "バンビ サングラス 背中開き",
+     "バンビ サングラス"
+    ]
+   },
+   "en": {
+    "summary": "Bamby rates a date look with sunglasses and a backless top",
+    "keywords": [
+     "sunglasses",
+     "backless top"
+    ],
+    "queries": [
+     "Bamby sunglasses backless top",
+     "Bamby sunglasses"
+    ]
+   },
+   "tw": {
+    "summary": "斑比評估墨鏡搭露背裝的約會造型",
+    "keywords": [
+     "墨鏡",
+     "露背裝"
+    ],
+    "queries": [
+     "斑比 墨鏡 露背裝",
+     "斑比 墨鏡"
+    ]
+   }
+  },
+  {
+   "start": 3624,
+   "ko": "밤비가 황새 오래 걷기 게임으로 넘어간다",
+   "ja": {
+    "summary": "バンビ、コウノトリの長距離歩行ゲームへ",
+    "keywords": [
+     "こうのとり",
+     "長距離歩行ゲーム"
+    ],
+    "queries": [
+     "バンビ こうのとり 長距離歩行ゲーム",
+     "バンビ こうのとり"
+    ]
+   },
+   "en": {
+    "summary": "Bamby switches to a stork walking game",
+    "keywords": [
+     "stork",
+     "walking game"
+    ],
+    "queries": [
+     "Bamby stork walking game",
+     "Bamby stork"
+    ]
+   },
+   "tw": {
+    "summary": "斑比改玩鸛鳥走路遊戲",
+    "keywords": [
+     "鸛鳥",
+     "走路遊戲"
+    ],
+    "queries": [
+     "斑比 鸛鳥 走路遊戲",
+     "斑比 鸛鳥"
+    ]
+   }
+  },
+  {
+   "start": 3723,
+   "ko": "밤비가 황새가 혼자 목이 꺾인다며 몇 미터면 잘하는 건지 묻는다",
+   "ja": {
+    "summary": "バンビ、勝手に首が折れるとぼやき何メートルが好記録か質問",
+    "keywords": [
+     "首が折れる",
+     "好記録"
+    ],
+    "queries": [
+     "バンビ 首が折れる 好記録",
+     "バンビ 首が折れる"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks what counts as a good distance as the stork’s neck buckles",
+    "keywords": [
+     "good distance",
+     "neck buckles"
+    ],
+    "queries": [
+     "Bamby good distance neck buckles",
+     "Bamby good distance"
+    ]
+   },
+   "tw": {
+    "summary": "斑比抱怨鳥會自己折脖子，問幾公尺算好成績",
+    "keywords": [
+     "折脖子",
+     "好成績"
+    ],
+    "queries": [
+     "斑比 折脖子 好成績",
+     "斑比 折脖子"
+    ]
+   }
+  },
+  {
+   "start": 3922,
+   "ko": "밤비가 게임 기록이 봉구 키만 하다는 채팅에 발끈한다",
+   "ja": {
+    "summary": "バンビ、記録がボングの身長並みと言われムキになる",
+    "keywords": [
+     "身長",
+     "ムキになる"
+    ],
+    "queries": [
+     "バンビ 身長 ムキになる",
+     "バンビ 身長"
+    ]
+   },
+   "en": {
+    "summary": "Bamby bristles at a score compared to Bonggu’s height",
+    "keywords": [
+     "score",
+     "height"
+    ],
+    "queries": [
+     "Bamby score height",
+     "Bamby score"
+    ]
+   },
+   "tw": {
+    "summary": "斑比看到紀錄被比成Bonggu的身高就急了",
+    "keywords": [
+     "紀錄",
+     "身高"
+    ],
+    "queries": [
+     "斑比 紀錄 身高",
+     "斑比 紀錄"
+    ]
+   }
+  },
+  {
+   "start": 3991,
+   "ko": "밤비가 3,300원 후원과 숫자 33을 연결한다",
+   "ja": {
+    "summary": "バンビ、3,300ウォンの投げ銭を33に結びつける",
+    "keywords": [
+     "3,300ウォン",
+     "33"
+    ],
+    "queries": [
+     "バンビ 3,300ウォン 33",
+     "バンビ 3,300ウォン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby links a ₩3,300 donation to 33",
+    "keywords": [
+     "₩3,300 donation",
+     "33"
+    ],
+    "queries": [
+     "Bamby ₩3,300 donation 33",
+     "Bamby ₩3,300 donation"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把3,300韓元的斗內和33聯想在一起",
+    "keywords": [
+     "3,300 韓元",
+     "33"
+    ],
+    "queries": [
+     "斑比 3,300 韓元 33",
+     "斑比 3,300 韓元"
+    ]
+   }
+  },
+  {
+   "start": 4068,
+   "ko": "밤비가 오늘 목표를 50m로 정하고 연타 공략을 듣는다",
+   "ja": {
+    "summary": "バンビ、目標50mで連打攻略を聞く",
+    "keywords": [
+     "50m",
+     "連打"
+    ],
+    "queries": [
+     "バンビ 50m 連打",
+     "バンビ 50m"
+    ]
+   },
+   "en": {
+    "summary": "Bamby sets a 50 m goal and hears a button-mashing tip",
+    "keywords": [
+     "50 m",
+     "button-mashing"
+    ],
+    "queries": [
+     "Bamby 50 m button-mashing",
+     "Bamby 50 m"
+    ]
+   },
+   "tw": {
+    "summary": "斑比目標定在50公尺，聽取連按攻略",
+    "keywords": [
+     "50 公尺",
+     "連按"
+    ],
+    "queries": [
+     "斑比 50 公尺 連按",
+     "斑比 50 公尺"
+    ]
+   }
+  },
+  {
+   "start": 4174,
+   "ko": "밤비가 50m를 넘긴 팬에게 인증 사진을 요구한다",
+   "ja": {
+    "summary": "バンビ、50m超えのファンに証拠写真を要求",
+    "keywords": [
+     "50m超え",
+     "証拠写真"
+    ],
+    "queries": [
+     "バンビ 50m超え 証拠写真",
+     "バンビ 50m超え"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks fans past 50 m for photo proof",
+    "keywords": [
+     "50 m",
+     "photo proof"
+    ],
+    "queries": [
+     "Bamby 50 m photo proof",
+     "Bamby 50 m"
+    ]
+   },
+   "tw": {
+    "summary": "斑比要突破50公尺的粉絲交證明照",
+    "keywords": [
+     "50 公尺",
+     "證明照"
+    ],
+    "queries": [
+     "斑比 50 公尺 證明照",
+     "斑比 50 公尺"
+    ]
+   }
+  },
+  {
+   "start": 4347,
+   "ko": "밤비가 38봉구까지 갔다며 이전 최고 기록을 떠올린다",
+   "ja": {
+    "summary": "バンビ、以前の自己ベストは38ボングと回想",
+    "keywords": [
+     "自己ベスト",
+     "38"
+    ],
+    "queries": [
+     "バンビ 自己ベスト 38",
+     "バンビ 自己ベスト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recalls a personal best of 38 Bonggus",
+    "keywords": [
+     "personal best",
+     "38"
+    ],
+    "queries": [
+     "Bamby personal best 38",
+     "Bamby personal best"
+    ]
+   },
+   "tw": {
+    "summary": "斑比回想個人最佳紀錄是38個Bonggu",
+    "keywords": [
+     "個人最佳紀錄",
+     "38"
+    ],
+    "queries": [
+     "斑比 個人最佳紀錄 38",
+     "斑比 個人最佳紀錄"
+    ]
+   }
+  },
+  {
+   "start": 4423,
+   "ko": "밤비가 매니저도 옆에서 같은 게임을 하고 있다고 밝힌다",
+   "ja": {
+    "summary": "バンビ、隣でマネージャーも同じゲーム中と明かす",
+    "keywords": [
+     "マネージャー",
+     "同じゲーム"
+    ],
+    "queries": [
+     "バンビ マネージャー 同じゲーム",
+     "バンビ マネージャー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals his manager is playing the same game beside him",
+    "keywords": [
+     "manager",
+     "same game"
+    ],
+    "queries": [
+     "Bamby manager same game",
+     "Bamby manager"
+    ]
+   },
+   "tw": {
+    "summary": "斑比透露經紀人也在旁邊玩同款遊戲",
+    "keywords": [
+     "經紀人",
+     "同款遊戲"
+    ],
+    "queries": [
+     "斑比 經紀人 同款遊戲",
+     "斑比 經紀人"
+    ]
+   }
+  },
+  {
+   "start": 4526,
+   "ko": "밤비가 황새 게임을 계속하는 동안 예준이 뒤에서 춤추게 하자는 제안을 읽는다",
+   "ja": {
+    "summary": "バンビ、コウノトリの後ろでイェジュンに踊ってもらう案を読む",
+    "keywords": [
+     "こうのとり",
+     "踊ってもらう",
+     "後ろで踊る",
+     "バックダンス"
+    ],
+    "queries": [
+     "バンビ こうのとり 踊ってもらう",
+     "バンビ こうのとり"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reads a suggestion for Yejun to dance behind him during the stork game",
+    "keywords": [
+     "dance behind him",
+     "stork game",
+     "Background dancer",
+     "Background dancing"
+    ],
+    "queries": [
+     "Bamby dance behind him stork game",
+     "Bamby dance behind him Background dancer"
+    ]
+   },
+   "tw": {
+    "summary": "斑比唸出要藝俊在後面跳舞陪他玩鸛鳥遊戲的提議",
+    "keywords": [
+     "背景伴舞",
+     "背後跳舞"
+    ],
+    "queries": [
+     "斑比 玩鸛鳥 配伴舞",
+     "斑比 後面跳舞 鸛鳥"
+    ]
+   }
+  },
+  {
+   "start": 4706,
+   "ko": "밤비가 매니저가 어디까지 갔냐는 질문에 17m라고 답한다",
+   "ja": {
+    "summary": "バンビ、マネージャーの記録は17mと回答",
+    "keywords": [
+     "マネージャー",
+     "17m"
+    ],
+    "queries": [
+     "バンビ マネージャー 17m",
+     "バンビ マネージャー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reports his manager reached 17 m",
+    "keywords": [
+     "manager",
+     "17 m"
+    ],
+    "queries": [
+     "Bamby manager 17 m",
+     "Bamby manager"
+    ]
+   },
+   "tw": {
+    "summary": "斑比回答經紀人走到17公尺",
+    "keywords": [
+     "經紀人",
+     "17 公尺"
+    ],
+    "queries": [
+     "斑比 經紀人 17 公尺",
+     "斑比 經紀人"
+    ]
+   }
+  },
+  {
+   "start": 4804,
+   "ko": "밤비가 황새가 임계점을 넘는 순간 균형이 무너진다고 설명한다",
+   "ja": {
+    "summary": "バンビ、限界点を超えると鳥がバランスを崩すと説明",
+    "keywords": [
+     "限界点",
+     "バランスを崩す"
+    ],
+    "queries": [
+     "バンビ 限界点 バランスを崩す",
+     "バンビ 限界点"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains the stork loses balance past a tipping point",
+    "keywords": [
+     "loses balance",
+     "tipping point"
+    ],
+    "queries": [
+     "Bamby loses balance tipping point",
+     "Bamby loses balance"
+    ]
+   },
+   "tw": {
+    "summary": "斑比解釋鸛鳥超過臨界點就會失去平衡",
+    "keywords": [
+     "臨界點",
+     "失去平衡"
+    ],
+    "queries": [
+     "斑比 臨界點 失去平衡",
+     "斑比 臨界點"
+    ]
+   }
+  },
+  {
+   "start": 4933,
+   "ko": "밤비가 이제 50m가 아니라 63m를 넘어 보라고 도발한다",
+   "ja": {
+    "summary": "バンビ、50mじゃなく63mを超えてみろと挑発",
+    "keywords": [
+     "50m",
+     "63m"
+    ],
+    "queries": [
+     "バンビ 50m 63m",
+     "バンビ 50m"
+    ]
+   },
+   "en": {
+    "summary": "Bamby challenges fans to beat 63 m instead of 50 m",
+    "keywords": [
+     "63 m",
+     "50 m"
+    ],
+    "queries": [
+     "Bamby 63 m 50 m",
+     "Bamby 63 m"
+    ]
+   },
+   "tw": {
+    "summary": "斑比嗆大家有本事超過63公尺，別只挑戰50公尺",
+    "keywords": [
+     "63 公尺",
+     "50 公尺"
+    ],
+    "queries": [
+     "斑比 63 公尺 50 公尺",
+     "斑比 63 公尺"
+    ]
+   }
+  },
+  {
+   "start": 5027,
+   "ko": "밤비가 화면 한 곳만 보지 말고 흰자로 보라는 공략을 소개한다",
+   "ja": {
+    "summary": "バンビ、一点集中せず白目で見る攻略を紹介",
+    "keywords": [
+     "一点集中",
+     "白目"
+    ],
+    "queries": [
+     "バンビ 一点集中 白目",
+     "バンビ 一点集中"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares a tip to use the whites of your eyes instead of staring at one spot",
+    "keywords": [
+     "whites of your eyes",
+     "staring at one spot"
+    ],
+    "queries": [
+     "Bamby whites of your eyes staring at one spot",
+     "Bamby whites of your eyes"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享別只盯著單一位置，要用眼白看的攻略",
+    "keywords": [
+     "單一位置",
+     "眼白"
+    ],
+    "queries": [
+     "斑比 單一位置 眼白",
+     "斑比 單一位置"
+    ]
+   }
+  },
+  {
+   "start": 5156,
+   "ko": "밤비가 자기 기록 63봉구를 깰 수 있는 사람을 데려오라고 한다",
+   "ja": {
+    "summary": "バンビ、63ボングを記録更新できる人を呼べと挑む",
+    "keywords": [
+     "63",
+     "記録更新"
+    ],
+    "queries": [
+     "バンビ 63 記録更新",
+     "バンビ 63"
+    ]
+   },
+   "en": {
+    "summary": "Bamby demands a challenger to beat his record of 63 Bonggus",
+    "keywords": [
+     "beat his record",
+     "63"
+    ],
+    "queries": [
+     "Bamby beat his record 63",
+     "Bamby beat his record"
+    ]
+   },
+   "tw": {
+    "summary": "斑比要大家找能打破63個Bonggu紀錄的人來",
+    "keywords": [
+     "63",
+     "紀錄"
+    ],
+    "queries": [
+     "斑比 63 紀錄",
+     "斑比 63"
+    ]
+   }
+  },
+  {
+   "start": 5237,
+   "ko": "밤비가 누가 63봉구를 넘으면 자기가 또 넘겠다고 한다",
+   "ja": {
+    "summary": "バンビ、63ボングを抜かれても再逆転すると宣言",
+    "keywords": [
+     "63",
+     "再逆転"
+    ],
+    "queries": [
+     "バンビ 63 再逆転",
+     "バンビ 63"
+    ]
+   },
+   "en": {
+    "summary": "Bamby vows to reclaim the lead if anyone beats 63 Bonggus",
+    "keywords": [
+     "reclaim the lead",
+     "63"
+    ],
+    "queries": [
+     "Bamby reclaim the lead 63",
+     "Bamby reclaim the lead"
+    ]
+   },
+   "tw": {
+    "summary": "斑比有人超越63個Bonggu就要再超回去",
+    "keywords": [
+     "63",
+     "超回去"
+    ],
+    "queries": [
+     "斑比 63 超回去",
+     "斑比 63"
+    ]
+   }
+  },
+  {
+   "start": 5373,
+   "ko": "밤비가 스테이씨의 Teddy Bear 챌린지 요청을 받아들인다",
+   "ja": {
+    "summary": "バンビ、STAYCのTeddy Bearチャレンジを快諾",
+    "keywords": [
+     "STAYC",
+     "Teddy Bear",
+     "ダンスチャレンジ"
+    ],
+    "queries": [
+     "バンビ STAYC Teddy Bear",
+     "バンビ STAYC ダンスチャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby accepts the STAYC Teddy Bear challenge",
+    "keywords": [
+     "STAYC",
+     "Teddy Bear",
+     "Dance challenge"
+    ],
+    "queries": [
+     "Bamby STAYC Teddy Bear",
+     "Bamby STAYC Dance challenge"
+    ]
+   },
+   "tw": {
+    "summary": "斑比答應跳STAYC的Teddy Bear挑戰",
+    "keywords": [
+     "STAYC",
+     "Teddy Bear",
+     "舞蹈挑戰"
+    ],
+    "queries": [
+     "斑比 STAYC Teddy Bear",
+     "斑比 STAYC 舞蹈挑戰"
+    ]
+   }
+  },
+  {
+   "start": 5498,
+   "ko": "밤비가 상반신만 한 번 더 찍어 달라는 요청에 응한다",
+   "ja": {
+    "summary": "バンビ、上半身だけ撮り直しのリクエストに応える",
+    "keywords": [
+     "上半身",
+     "撮り直し",
+     "Teddy Bear",
+     "ダンスチャレンジ"
+    ],
+    "queries": [
+     "バンビ 上半身 撮り直し",
+     "バンビ 上半身 Teddy Bear"
+    ]
+   },
+   "en": {
+    "summary": "Bamby agrees to a retake showing his upper body only",
+    "keywords": [
+     "retake",
+     "upper body",
+     "Teddy Bear",
+     "Dance challenge"
+    ],
+    "queries": [
+     "Bamby retake upper body",
+     "Bamby retake Teddy Bear"
+    ]
+   },
+   "tw": {
+    "summary": "斑比答應只拍上半身再錄一次",
+    "keywords": [
+     "上半身",
+     "錄一次",
+     "Teddy Bear",
+     "舞蹈挑戰"
+    ],
+    "queries": [
+     "斑比 上半身 錄一次",
+     "斑比 上半身 Teddy Bear"
+    ]
+   }
+  },
+  {
+   "start": 5621,
+   "ko": "밤비가 매니저가 17m밖에 못 가면서 아직도 황새 게임 중이라고 한다",
+   "ja": {
+    "summary": "バンビ、17mしか進めないマネージャーがまだプレイ中と話す",
+    "keywords": [
+     "17m",
+     "マネージャー"
+    ],
+    "queries": [
+     "バンビ 17m マネージャー",
+     "バンビ 17m"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says his manager is still playing despite only reaching 17 m",
+    "keywords": [
+     "manager",
+     "17 m"
+    ],
+    "queries": [
+     "Bamby manager 17 m",
+     "Bamby manager"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說經紀人只走了17公尺還在玩",
+    "keywords": [
+     "經紀人",
+     "17 公尺"
+    ],
+    "queries": [
+     "斑比 經紀人 17 公尺",
+     "斑比 經紀人"
+    ]
+   }
+  },
+  {
+   "start": 5843,
+   "ko": "밤비가 마지막에 태국어로 사랑한다고 해 달라는 부탁을 읽는다",
+   "ja": {
+    "summary": "バンビ、タイ語で最後に愛してると言ってという声を読む",
+    "keywords": [
+     "タイ語",
+     "愛してる",
+     "ソロ配信終盤",
+     "タイ語告白"
+    ],
+    "queries": [
+     "バンビ タイ語 愛してる",
+     "バンビ タイ語 ソロ配信終盤"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reads a request to close with “I love you” in Thai",
+    "keywords": [
+     "I love you",
+     "Thai",
+     "Thai confession"
+    ],
+    "queries": [
+     "Bamby I love you Thai",
+     "Bamby I love you Thai confession"
+    ]
+   },
+   "tw": {
+    "summary": "斑比唸出最後用泰文說我愛你的請求",
+    "keywords": [
+     "泰文",
+     "我愛你",
+     "單人直播結尾",
+     "泰語告白"
+    ],
+    "queries": [
+     "斑比 泰文 我愛你",
+     "斑比 泰文 單人直播結尾"
+    ]
+   }
+  },
+  {
+   "start": 5874,
+   "ko": "밤비가 곰돌이 귀 포즈 요청을 받는다",
+   "ja": {
+    "summary": "バンビ、クマ耳のポーズを頼まれる",
+    "keywords": [
+     "クマ耳",
+     "ポーズ",
+     "ソロ配信終盤",
+     "テディベア"
+    ],
+    "queries": [
+     "バンビ クマ耳 ポーズ",
+     "バンビ クマ耳 ソロ配信終盤"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gets a request for a bear ears pose",
+    "keywords": [
+     "bear ears",
+     "pose",
+     "Teddy bear"
+    ],
+    "queries": [
+     "Bamby bear ears pose",
+     "Bamby bear ears Teddy bear"
+    ]
+   },
+   "tw": {
+    "summary": "斑比收到擺熊耳朵姿勢的要求",
+    "keywords": [
+     "熊耳朵",
+     "姿勢",
+     "單人直播結尾",
+     "泰迪熊"
+    ],
+    "queries": [
+     "斑比 熊耳朵 姿勢",
+     "斑比 熊耳朵 單人直播結尾"
+    ]
+   }
+  },
+  {
+   "start": 6012,
+   "ko": "밤비가 2시간씩 기회를 주면 누가 못하냐고 견제한다",
+   "ja": {
+    "summary": "バンビ、2時間もあれば誰でもできると牽制",
+    "keywords": [
+     "2時間",
+     "誰でもできる",
+     "ソロ配信終盤",
+     "記録挑戦"
+    ],
+    "queries": [
+     "バンビ 2時間 誰でもできる",
+     "バンビ 2時間 ソロ配信終盤"
+    ]
+   },
+   "en": {
+    "summary": "Bamby counters that anyone could do it given two hours",
+    "keywords": [
+     "anyone could do it",
+     "two hours",
+     "Score challenge"
+    ],
+    "queries": [
+     "Bamby anyone could do it two hours",
+     "Bamby anyone could do it Score challenge"
+    ]
+   },
+   "tw": {
+    "summary": "斑比反嗆給2小時的話誰不會",
+    "keywords": [
+     "2 小時",
+     "誰不會",
+     "單人直播結尾",
+     "挑戰紀錄"
+    ],
+    "queries": [
+     "斑比 2 小時 誰不會",
+     "斑比 2 小時 單人直播結尾"
+    ]
+   }
+  },
+  {
+   "start": 6083,
+   "ko": "밤비가 팬들에게 이제 가겠다며 작별 인사를 한다",
+   "ja": {
+    "summary": "バンビ、そろそろ帰るとファンにお別れ",
+    "keywords": [
+     "帰る",
+     "ソロ配信終盤",
+     "配信終了"
+    ],
+    "queries": [
+     "バンビ 帰る ソロ配信終盤",
+     "バンビ 帰る 配信終了"
+    ]
+   },
+   "en": {
+    "summary": "Bamby tells fans it’s time to go and says goodbye",
+    "keywords": [
+     "time to go",
+     "says goodbye",
+     "Signing off"
+    ],
+    "queries": [
+     "Bamby time to go says goodbye",
+     "Bamby time to go Signing off"
+    ]
+   },
+   "tw": {
+    "summary": "斑比跟粉絲說要離開了，準備下播",
+    "keywords": [
+     "離開",
+     "單人直播結尾",
+     "直播結束"
+    ],
+    "queries": [
+     "斑比 離開 單人直播結尾",
+     "斑比 離開 直播結束"
+    ]
+   }
+  }
+ ]
+}

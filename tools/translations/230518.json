@@ -1,0 +1,1763 @@
+{
+ "videoId": "w1uTiVN41zM",
+ "date": "2023-05-18",
+ "episodes": [
+  {
+   "start": 68,
+   "ko": "은호가 도로롱을 외치며 도크루 수장으로 인사한다",
+   "ja": {
+    "summary": "ウノ、ドロロンと叫びドクルーのリーダーとして挨拶",
+    "keywords": [
+     "ドロロン",
+     "ドクルー",
+     "リーダー",
+     "決めゼリフ"
+    ],
+    "queries": [
+     "ウノ ドロロン ドクルー",
+     "ウノ ドロロン リーダー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho greets everyone as Do Crew leader with Dororong",
+    "keywords": [
+     "Do Crew",
+     "Dororong",
+     "crew leader",
+     "signature greeting"
+    ],
+    "queries": [
+     "Eunho Do Crew Dororong",
+     "Eunho Do Crew crew leader"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎喊出Dororong，以Do Crew隊長身分打招呼",
+    "keywords": [
+     "Dororong",
+     "Do Crew",
+     "隊長",
+     "招牌招呼"
+    ],
+    "queries": [
+     "銀虎 Dororong Do Crew",
+     "銀虎 Dororong 隊長"
+    ]
+   }
+  },
+  {
+   "start": 344,
+   "ko": "은호가 매운 음식을 시도하기 전부터 겁낸다는 놀림을 받는다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、激辛料理を試す前から怖がるウノをからかう",
+    "keywords": [
+     "激辛料理",
+     "怖がる",
+     "ドクルー"
+    ],
+    "queries": [
+     "イェジュン 激辛料理 怖がる",
+     "イェジュン 激辛料理 ドクルー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gets teased for being scared before he even tries spicy food",
+    "keywords": [
+     "being scared",
+     "spicy food",
+     "Do Crew"
+    ],
+    "queries": [
+     "Eunho being scared spicy food",
+     "Eunho being scared Do Crew"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎笑銀虎還沒吃辣食就先害怕",
+    "keywords": [
+     "辣食",
+     "害怕",
+     "Do Crew"
+    ],
+    "queries": [
+     "藝俊 辣食 害怕",
+     "藝俊 辣食 Do Crew"
+    ]
+   }
+  },
+  {
+   "start": 568,
+   "ko": "예준·밤비·은호가 방송 시간에 맞추려고 버스에서 내리자마자 뛴 사연을 나눈다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、放送に間に合うようバスを降りてすぐ走ったと話す",
+    "keywords": [
+     "バス",
+     "走った",
+     "ドクルー"
+    ],
+    "queries": [
+     "イェジュン バス 走った",
+     "イェジュン バス ドクルー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho recall running as soon as they got off the bus to make the stream",
+    "keywords": [
+     "running",
+     "bus",
+     "Do Crew"
+    ],
+    "queries": [
+     "Yejun running bus",
+     "Yejun running Do Crew"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎聊到為準時開播，下公車就立刻奔跑",
+    "keywords": [
+     "下公車",
+     "奔跑",
+     "Do Crew"
+    ],
+    "queries": [
+     "藝俊 下公車 奔跑",
+     "藝俊 下公車 Do Crew"
+    ]
+   }
+  },
+  {
+   "start": 693,
+   "ko": "은호가 요즘 도크루 상황이 어떠냐는 질문을 받는다",
+   "ja": {
+    "summary": "ウノ、最近のドクルーの状況を聞かれる",
+    "keywords": [
+     "ドクルー",
+     "状況",
+     "近況報告",
+     "ラインの状況"
+    ],
+    "queries": [
+     "ウノ ドクルー 状況",
+     "ウノ ドクルー 近況報告"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is asked how Do Crew has been doing lately",
+    "keywords": [
+     "Do Crew",
+     "lately",
+     "crew update",
+     "line status"
+    ],
+    "queries": [
+     "Eunho Do Crew lately",
+     "Eunho Do Crew crew update"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被問到Do Crew近況",
+    "keywords": [
+     "Do Crew",
+     "近況",
+     "小隊近況",
+     "小隊狀況"
+    ],
+    "queries": [
+     "銀虎 Do Crew 近況",
+     "銀虎 Do Crew 小隊近況"
+    ]
+   }
+  },
+  {
+   "start": 819,
+   "ko": "예준·밤비·은호가 간장에 비유하더니 국간장인지 양조간장인지 구분한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、醤油に例え、スープ用醤油か醸造醤油か区別する",
+    "keywords": [
+     "スープ用醤油",
+     "醸造醤油"
+    ],
+    "queries": [
+     "イェジュン スープ用醤油 醸造醤油",
+     "イェジュン スープ用醤油"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho compare it to soup soy sauce versus brewed soy sauce",
+    "keywords": [
+     "soup soy sauce",
+     "brewed soy sauce"
+    ],
+    "queries": [
+     "Yejun soup soy sauce brewed soy sauce",
+     "Yejun soup soy sauce"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎用醬油比喻，還區分湯用醬油或釀造醬油",
+    "keywords": [
+     "湯用醬油",
+     "釀造醬油"
+    ],
+    "queries": [
+     "藝俊 湯用醬油 釀造醬油",
+     "藝俊 湯用醬油"
+    ]
+   }
+  },
+  {
+   "start": 934,
+   "ko": "예준·밤비·은호가 식용색소로 염색한 날치알 같다는 평을 읽는다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、食用色素で染めたトビコみたいという感想を読む",
+    "keywords": [
+     "食用色素",
+     "トビコ"
+    ],
+    "queries": [
+     "イェジュン 食用色素 トビコ",
+     "イェジュン 食用色素"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho read a comparison to flying fish roe dyed with food coloring",
+    "keywords": [
+     "flying fish roe",
+     "food coloring"
+    ],
+    "queries": [
+     "Yejun flying fish roe food coloring",
+     "Yejun flying fish roe"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎唸出像食用色素染過的飛魚卵的評語",
+    "keywords": [
+     "食用色素",
+     "飛魚卵"
+    ],
+    "queries": [
+     "藝俊 食用色素 飛魚卵",
+     "藝俊 食用色素"
+    ]
+   }
+  },
+  {
+   "start": 1094,
+   "ko": "은호가 김치도 없고 간도 안 된 수육에 비유된다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、ウノをキムチも味付けもないゆで豚に例える",
+    "keywords": [
+     "味付け",
+     "ゆで豚"
+    ],
+    "queries": [
+     "イェジュン 味付け ゆで豚",
+     "イェジュン 味付け"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gets compared to boiled pork without kimchi or seasoning",
+    "keywords": [
+     "boiled pork",
+     "seasoning"
+    ],
+    "queries": [
+     "Eunho boiled pork seasoning",
+     "Eunho boiled pork"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎把銀虎比作沒泡菜也沒調味的白切豬肉",
+    "keywords": [
+     "調味",
+     "白切豬肉"
+    ],
+    "queries": [
+     "藝俊 調味 白切豬肉",
+     "藝俊 調味"
+    ]
+   }
+  },
+  {
+   "start": 1323,
+   "ko": "예준·밤비·은호가 트러플 향이 안 난 이유가 트리플 오므라이스였기 때문이라고 밝힌다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、トリュフの香りがしないのはトリプルのオムライスだったからと明かす",
+    "keywords": [
+     "トリプル",
+     "オムライス",
+     "トリュフ"
+    ],
+    "queries": [
+     "イェジュン トリプル オムライス",
+     "イェジュン トリプル"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho reveal it was triple omelet rice, not truffle, hence there was no truffle aroma",
+    "keywords": [
+     "triple",
+     "omelet rice",
+     "truffle"
+    ],
+    "queries": [
+     "Yejun triple omelet rice",
+     "Yejun triple"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎透露沒有松露香是因為那是三重蛋包飯而非松露口味",
+    "keywords": [
+     "三重",
+     "蛋包飯",
+     "松露"
+    ],
+    "queries": [
+     "藝俊 三重 蛋包飯",
+     "藝俊 三重"
+    ]
+   }
+  },
+  {
+   "start": 1388,
+   "ko": "은호가 하민이 파스타를 먹는 중에 요리 잘하는 척하지 말라는 말을 들은 일을 꺼낸다",
+   "ja": {
+    "summary": "ウノ、ハミンがパスタを食べる中、料理上手ぶるなと言われた件を話す",
+    "keywords": [
+     "パスタ",
+     "料理上手",
+     "パスタ談義"
+    ],
+    "queries": [
+     "ウノ パスタ 料理上手",
+     "ウノ パスタ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recalls being told not to act like a good cook while Hamin ate his pasta",
+    "keywords": [
+     "good cook",
+     "pasta",
+     "pasta debate"
+    ],
+    "queries": [
+     "Eunho good cook pasta",
+     "Eunho good cook"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎提起河玟吃義大利麵時自己被說別裝成料理高手",
+    "keywords": [
+     "義大利麵",
+     "料理高手",
+     "義大利麵討論"
+    ],
+    "queries": [
+     "銀虎 義大利麵 料理高手",
+     "銀虎 義大利麵"
+    ]
+   }
+  },
+  {
+   "start": 1452,
+   "ko": "은호가 소스 통에 면을 넣어 남은 양념을 쓴다는 형들의 농담에 아니라고 반박한다",
+   "ja": {
+    "summary": "ウノ、ソース容器に麺を入れて残りのソースを使うという冗談を否定",
+    "keywords": [
+     "麺",
+     "残りのソース",
+     "パスタ談義"
+    ],
+    "queries": [
+     "ウノ 麺 残りのソース",
+     "ウノ 麺"
+    ]
+   },
+   "en": {
+    "summary": "Eunho denies the claim that he puts noodles in the jar to use leftover sauce",
+    "keywords": [
+     "noodles",
+     "leftover sauce",
+     "pasta debate"
+    ],
+    "queries": [
+     "Eunho noodles leftover sauce",
+     "Eunho noodles"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎否認哥哥們說他把麵條放進罐子利用剩餘醬料的玩笑",
+    "keywords": [
+     "麵條",
+     "剩餘醬料",
+     "義大利麵討論"
+    ],
+    "queries": [
+     "銀虎 麵條 剩餘醬料",
+     "銀虎 麵條"
+    ]
+   }
+  },
+  {
+   "start": 1670,
+   "ko": "밤비와 은호가 까르보나라와 일반 크림 파스타의 차이를 두고 실랑이한다",
+   "ja": {
+    "summary": "バンビとウノ、カルボナーラと普通のクリームパスタの違いで言い争う",
+    "keywords": [
+     "カルボナーラ",
+     "クリームパスタ",
+     "パスタ談義"
+    ],
+    "queries": [
+     "バンビ カルボナーラ クリームパスタ",
+     "バンビ カルボナーラ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Eunho argue over carbonara versus regular cream pasta",
+    "keywords": [
+     "carbonara",
+     "cream pasta",
+     "pasta debate"
+    ],
+    "queries": [
+     "Bamby carbonara cream pasta",
+     "Bamby carbonara"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和銀虎為卡邦尼與一般奶油義大利麵的差異爭論",
+    "keywords": [
+     "卡邦尼",
+     "奶油義大利麵",
+     "義大利麵討論"
+    ],
+    "queries": [
+     "斑比 卡邦尼 奶油義大利麵",
+     "斑比 卡邦尼"
+    ]
+   }
+  },
+  {
+   "start": 1852,
+   "ko": "예준·밤비·은호가 오리지널 불닭볶음면에 삶은 달걀을 곁들이고 노른자를 푸는 방법을 추천한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、ブルダック炒め麺にゆで卵を添え黄身を混ぜる食べ方を勧める",
+    "keywords": [
+     "ブルダック炒め麺",
+     "黄身"
+    ],
+    "queries": [
+     "イェジュン ブルダック炒め麺 黄身",
+     "イェジュン ブルダック炒め麺"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho recommend original Buldak noodles with boiled egg and mixing in the yolk",
+    "keywords": [
+     "Buldak noodles",
+     "yolk"
+    ],
+    "queries": [
+     "Yejun Buldak noodles yolk",
+     "Yejun Buldak noodles"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎推薦原味火雞麵搭水煮蛋，把蛋黃拌開",
+    "keywords": [
+     "火雞麵",
+     "蛋黃"
+    ],
+    "queries": [
+     "藝俊 火雞麵 蛋黃",
+     "藝俊 火雞麵"
+    ]
+   }
+  },
+  {
+   "start": 1963,
+   "ko": "예준·밤비·은호가 감동란을 파는 곳도 종종 있다고 덧붙인다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、時々感動卵（半熟塩味卵）を売る店もあると補足",
+    "keywords": [
+     "感動卵",
+     "半熟塩味卵"
+    ],
+    "queries": [
+     "イェジュン 感動卵 半熟塩味卵",
+     "イェジュン 感動卵"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho add that some shops sell Gamdong eggs, seasoned soft-boiled eggs",
+    "keywords": [
+     "Gamdong eggs",
+     "seasoned soft-boiled eggs"
+    ],
+    "queries": [
+     "Yejun Gamdong eggs seasoned soft-boiled eggs",
+     "Yejun Gamdong eggs"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎補充有些地方販售Gamdong Egg（調味溏心蛋）",
+    "keywords": [
+     "Gamdong Egg",
+     "調味溏心蛋"
+    ],
+    "queries": [
+     "藝俊 Gamdong Egg 調味溏心蛋",
+     "藝俊 Gamdong Egg"
+    ]
+   }
+  },
+  {
+   "start": 2236,
+   "ko": "예준·밤비·은호가 인원이 1만 6,036명이라는 소식에 놀란다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、人数が16,036人に達したという知らせに驚く",
+    "keywords": [
+     "16,036人",
+     "知らせ",
+     "ファンカフェ",
+     "会員数",
+     "驚き"
+    ],
+    "queries": [
+     "イェジュン 16,036人 知らせ",
+     "イェジュン 16,036人 ファンカフェ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho are surprised at the reported count of 16,036 people",
+    "keywords": [
+     "reported count",
+     "16,036 people",
+     "fan community",
+     "membership count",
+     "surprising count"
+    ],
+    "queries": [
+     "Yejun reported count 16,036 people",
+     "Yejun reported count fan community"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎得知人數達16,036人的消息而驚訝",
+    "keywords": [
+     "16,036 人",
+     "粉絲社群",
+     "會員人數",
+     "驚人人數"
+    ],
+    "queries": [
+     "藝俊 16,036 人 粉絲社群",
+     "藝俊 16,036 人 會員人數"
+    ]
+   }
+  },
+  {
+   "start": 2347,
+   "ko": "예준·밤비·은호가 팬카페 주간 랭킹 1등을 확인하고 고맙다고 인사한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、ファンカフェ週間ランキング1位を確認して感謝",
+    "keywords": [
+     "週間ランキング",
+     "ファンカフェ",
+     "週間1位",
+     "会員ランキング"
+    ],
+    "queries": [
+     "イェジュン 週間ランキング ファンカフェ",
+     "イェジュン 週間ランキング 週間1位"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho thank fans for first place in the fan café’s weekly ranking",
+    "keywords": [
+     "first place",
+     "weekly ranking",
+     "fan community",
+     "weekly number one",
+     "community ranking"
+    ],
+    "queries": [
+     "Yejun first place weekly ranking",
+     "Yejun first place fan community"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎確認粉絲社群每週排行榜第一名後道謝",
+    "keywords": [
+     "每週排行榜",
+     "第一名",
+     "粉絲社群",
+     "每週第一",
+     "社群排行"
+    ],
+    "queries": [
+     "藝俊 每週排行榜 第一名",
+     "藝俊 每週排行榜 粉絲社群"
+    ]
+   }
+  },
+  {
+   "start": 2471,
+   "ko": "노아가 멤버들이 함께 들을 커버곡 나의 마음에를 팬카페에 올렸다",
+   "ja": {
+    "summary": "ノア、ファンカフェにみんなで聴くSeedのカバーを投稿",
+    "keywords": [
+     "Seed",
+     "カバー",
+     "カバー曲",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア Seed カバー",
+     "ノア Seed カバー曲"
+    ]
+   },
+   "en": {
+    "summary": "Noah posts his cover of Seed to the fan café for everyone to hear",
+    "keywords": [
+     "cover",
+     "Seed",
+     "cover performance",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah cover Seed",
+     "Noah cover performance Seed"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在粉絲社群上傳大家一起聽的Seed翻唱",
+    "keywords": [
+     "Seed",
+     "翻唱",
+     "翻唱表演",
+     "卡拉OK"
+    ],
+    "queries": [
+     "諾亞 Seed 翻唱",
+     "諾亞 Seed 翻唱表演"
+    ]
+   }
+  },
+  {
+   "start": 2629,
+   "ko": "노아가 목을 긁는 소리가 너무 좋다는 멤버들의 감탄을 자아낸다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、ノアの喉をこするような歌声に感嘆",
+    "keywords": [
+     "喉をこする",
+     "歌声",
+     "カバー曲",
+     "カラオケ"
+    ],
+    "queries": [
+     "イェジュン 喉をこする 歌声",
+     "イェジュン 喉をこする カバー曲"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho admire Noah’s raspy singing voice",
+    "keywords": [
+     "raspy",
+     "singing voice",
+     "cover performance",
+     "karaoke"
+    ],
+    "queries": [
+     "Yejun raspy singing voice",
+     "Yejun raspy cover performance"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎讚嘆諾亞那種摩擦喉嚨般的歌聲",
+    "keywords": [
+     "摩擦喉嚨",
+     "歌聲",
+     "翻唱表演",
+     "卡拉OK"
+    ],
+    "queries": [
+     "藝俊 摩擦喉嚨 歌聲",
+     "藝俊 摩擦喉嚨 翻唱表演"
+    ]
+   }
+  },
+  {
+   "start": 2764,
+   "ko": "밤비가 노래 한 소절을 불러 달라는 요청을 받는다",
+   "ja": {
+    "summary": "バンビ、歌の一節を歌ってほしいと頼まれる",
+    "keywords": [
+     "歌の一節",
+     "歌ってほしい",
+     "カバー曲",
+     "カラオケ"
+    ],
+    "queries": [
+     "バンビ 歌の一節 歌ってほしい",
+     "バンビ 歌の一節 カバー曲"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is asked to sing a short verse",
+    "keywords": [
+     "short verse",
+     "cover performance",
+     "karaoke"
+    ],
+    "queries": [
+     "Bamby short verse cover performance",
+     "Bamby short verse karaoke"
+    ]
+   },
+   "tw": {
+    "summary": "斑比被要求唱一小段歌曲片段",
+    "keywords": [
+     "唱一小段",
+     "歌曲片段",
+     "翻唱表演",
+     "卡拉OK"
+    ],
+    "queries": [
+     "斑比 唱一小段 歌曲片段",
+     "斑比 唱一小段 翻唱表演"
+    ]
+   }
+  },
+  {
+   "start": 2824,
+   "ko": "예준·밤비·은호가 기다리는 동안 셋이 함께 부를 곡으로 빅뱅의 꽃길을 고른다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、待つ間にBIGBANGのFlower Roadを三人で歌うことに",
+    "keywords": [
+     "BIGBANG",
+     "Flower Road",
+     "カバー曲",
+     "カラオケ"
+    ],
+    "queries": [
+     "イェジュン BIGBANG Flower Road",
+     "イェジュン BIGBANG カバー曲"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho choose BIGBANG’s Flower Road to sing as a trio while waiting",
+    "keywords": [
+     "BIGBANG",
+     "Flower Road",
+     "cover performance",
+     "karaoke"
+    ],
+    "queries": [
+     "Yejun BIGBANG Flower Road",
+     "Yejun BIGBANG cover performance"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎等待期間選擇三人合唱BIGBANG的Flower Road",
+    "keywords": [
+     "BIGBANG",
+     "Flower Road",
+     "翻唱表演",
+     "卡拉OK"
+    ],
+    "queries": [
+     "藝俊 BIGBANG Flower Road",
+     "藝俊 BIGBANG 翻唱表演"
+    ]
+   }
+  },
+  {
+   "start": 3116,
+   "ko": "은호가 빅뱅의 꽃길을 부른 뒤 형들에게 잘했다는 칭찬을 받는다",
+   "ja": {
+    "summary": "ウノ、Flower Roadを歌い兄たちに褒められる",
+    "keywords": [
+     "Flower Road",
+     "褒められる",
+     "カバー曲",
+     "カラオケ"
+    ],
+    "queries": [
+     "ウノ Flower Road 褒められる",
+     "ウノ Flower Road カバー曲"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is praised by the older members after singing Flower Road",
+    "keywords": [
+     "praised",
+     "Flower Road",
+     "cover performance",
+     "karaoke"
+    ],
+    "queries": [
+     "Eunho praised Flower Road",
+     "Eunho praised cover performance"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎唱完Flower Road後獲哥哥們稱讚",
+    "keywords": [
+     "Flower Road",
+     "翻唱表演",
+     "卡拉OK"
+    ],
+    "queries": [
+     "銀虎 Flower Road 翻唱表演",
+     "銀虎 Flower Road 卡拉OK"
+    ]
+   }
+  },
+  {
+   "start": 3137,
+   "ko": "예준·밤비·은호가 방송이 종료됐다는 말을 듣고 아예 종료 버튼을 없애자고 한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、配信が終わったと言われて終了ボタンをなくそうと提案",
+    "keywords": [
+     "終了ボタン",
+     "なくそう",
+     "配信トラブル",
+     "操作ボタン"
+    ],
+    "queries": [
+     "イェジュン 終了ボタン なくそう",
+     "イェジュン 終了ボタン 配信トラブル"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho suggest removing the end stream button after being told the stream ended",
+    "keywords": [
+     "removing",
+     "end stream button",
+     "stream mishap",
+     "control button"
+    ],
+    "queries": [
+     "Yejun removing end stream button",
+     "Yejun removing stream mishap"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎聽說直播已結束，提議乾脆移除結束直播按鈕",
+    "keywords": [
+     "移除",
+     "結束直播按鈕",
+     "直播狀況",
+     "操作按鈕"
+    ],
+    "queries": [
+     "藝俊 移除 結束直播按鈕",
+     "藝俊 移除 直播狀況"
+    ]
+   }
+  },
+  {
+   "start": 3216,
+   "ko": "예준·밤비·은호가 슈퍼 마리오 파티를 하겠다고 소개한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、スーパー マリオパーティをプレイすると紹介",
+    "keywords": [
+     "スーパー マリオパーティ",
+     "プレイする",
+     "協力ミニゲーム"
+    ],
+    "queries": [
+     "イェジュン スーパー マリオパーティ プレイする",
+     "イェジュン スーパー マリオパーティ 協力ミニゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho announce they will play Super Mario Party as a trio",
+    "keywords": [
+     "Super Mario Party",
+     "trio",
+     "co-op minigames"
+    ],
+    "queries": [
+     "Yejun Super Mario Party trio",
+     "Yejun Super Mario Party co-op minigames"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎介紹三人將玩《超級瑪利歐派對》",
+    "keywords": [
+     "超級瑪利歐派對",
+     "多人模式",
+     "合作小遊戲"
+    ],
+    "queries": [
+     "藝俊 超級瑪利歐派對 多人模式",
+     "藝俊 超級瑪利歐派對 合作小遊戲"
+    ]
+   }
+  },
+  {
+   "start": 3435,
+   "ko": "예준·밤비·은호가 한마음으로 물건을 옮겨야 한다며 호흡을 맞춘다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、心を合わせて物を運ぶため連携する",
+    "keywords": [
+     "物を運ぶ",
+     "連携"
+    ],
+    "queries": [
+     "イェジュン 物を運ぶ 連携",
+     "イェジュン 物を運ぶ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho coordinate teamwork to carry objects together",
+    "keywords": [
+     "teamwork",
+     "carry objects"
+    ],
+    "queries": [
+     "Yejun teamwork carry objects",
+     "Yejun teamwork"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎為同心搬運物品而互相配合",
+    "keywords": [
+     "搬運物品",
+     "互相配合"
+    ],
+    "queries": [
+     "藝俊 搬運物品 互相配合",
+     "藝俊 搬運物品"
+    ]
+   }
+  },
+  {
+   "start": 3522,
+   "ko": "예준·밤비·은호가 보석을 하나씩 옮겨 끼우는 요령을 설명한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、宝石を一つずつ運びはめ込むコツを説明",
+    "keywords": [
+     "宝石",
+     "はめ込む"
+    ],
+    "queries": [
+     "イェジュン 宝石 はめ込む",
+     "イェジュン 宝石"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho explain how to carry and insert gems one at a time",
+    "keywords": [
+     "insert",
+     "gems"
+    ],
+    "queries": [
+     "Yejun insert gems",
+     "Yejun insert"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎解釋逐一搬運並嵌入寶石的訣竅",
+    "keywords": [
+     "嵌入",
+     "寶石"
+    ],
+    "queries": [
+     "藝俊 嵌入 寶石",
+     "藝俊 嵌入"
+    ]
+   }
+  },
+  {
+   "start": 3751,
+   "ko": "예준·밤비·은호가 엉덩이를 살짝 빼야 한다며 자세를 잡는다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、お尻を少し引く姿勢を取る",
+    "keywords": [
+     "お尻",
+     "姿勢"
+    ],
+    "queries": [
+     "イェジュン お尻 姿勢",
+     "イェジュン お尻"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho adjust their stance by sticking their butts back slightly",
+    "keywords": [
+     "stance",
+     "butts"
+    ],
+    "queries": [
+     "Yejun stance butts",
+     "Yejun stance"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎將屁股稍微往後翹，擺好姿勢",
+    "keywords": [
+     "屁股",
+     "姿勢"
+    ],
+    "queries": [
+     "藝俊 屁股 姿勢",
+     "藝俊 屁股"
+    ]
+   }
+  },
+  {
+   "start": 3943,
+   "ko": "예준·밤비·은호가 처음부터 자신이 걸렸어야 했다며 아쉬워한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、最初から自分が選ばれるべきだったと悔やむ",
+    "keywords": [
+     "選ばれる",
+     "悔やむ"
+    ],
+    "queries": [
+     "イェジュン 選ばれる 悔やむ",
+     "イェジュン 選ばれる"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho regret not being selected from the start",
+    "keywords": [
+     "being selected",
+     "Super Mario Party",
+     "co-op minigames"
+    ],
+    "queries": [
+     "Yejun being selected Super Mario Party",
+     "Yejun being selected co-op minigames"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎懊悔一開始沒有被選中，覺得可惜",
+    "keywords": [
+     "被選中",
+     "可惜"
+    ],
+    "queries": [
+     "藝俊 被選中 可惜",
+     "藝俊 被選中"
+    ]
+   }
+  },
+  {
+   "start": 4065,
+   "ko": "예준·밤비·은호가 이번에는 S등급을 받아야 한다고 다짐한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、今度こそSランクを取ると決意",
+    "keywords": [
+     "Sランク",
+     "取る"
+    ],
+    "queries": [
+     "イェジュン Sランク 取る",
+     "イェジュン Sランク"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho resolve to earn an S rank this time",
+    "keywords": [
+     "earn",
+     "S rank"
+    ],
+    "queries": [
+     "Yejun earn S rank",
+     "Yejun earn"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎下定決心這次要拿到S級評價",
+    "keywords": [
+     "S 級",
+     "評價"
+    ],
+    "queries": [
+     "藝俊 S 級 評價",
+     "藝俊 S 級"
+    ]
+   }
+  },
+  {
+   "start": 4267,
+   "ko": "예준·밤비·은호가 바람을 보내 최대한 많이 먹게 하자는 작전을 세운다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、風を送ることでできるだけ多く食べる作戦",
+    "keywords": [
+     "風を送る",
+     "多く食べる"
+    ],
+    "queries": [
+     "イェジュン 風を送る 多く食べる",
+     "イェジュン 風を送る"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho plan to blow air to make them eat more",
+    "keywords": [
+     "blow air",
+     "eat more"
+    ],
+    "queries": [
+     "Yejun blow air eat more",
+     "Yejun blow air"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎制定吹風讓對方多吃的策略",
+    "keywords": [
+     "吹風",
+     "多吃"
+    ],
+    "queries": [
+     "藝俊 吹風 多吃",
+     "藝俊 吹風"
+    ]
+   }
+  },
+  {
+   "start": 4430,
+   "ko": "예준·밤비·은호가 실수 한 번도 안 된다더니 최고의 플레이를 선보였다고 자랑한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、一度もミスできないと言いつつ最高のプレイができたと自慢",
+    "keywords": [
+     "最高のプレイ",
+     "自慢"
+    ],
+    "queries": [
+     "イェジュン 最高のプレイ 自慢",
+     "イェジュン 最高のプレイ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho boast about their best play after insisting on zero mistakes",
+    "keywords": [
+     "best play",
+     "zero mistakes"
+    ],
+    "queries": [
+     "Yejun best play zero mistakes",
+     "Yejun best play"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎說不能失誤一次，接著自誇打出最佳操作零失誤",
+    "keywords": [
+     "最佳操作",
+     "零失誤"
+    ],
+    "queries": [
+     "藝俊 最佳操作 零失誤",
+     "藝俊 最佳操作"
+    ]
+   }
+  },
+  {
+   "start": 4552,
+   "ko": "예준·밤비·은호가 박자가 맞지 않자 어떻게 맞춰야 하냐고 묻는다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、リズムがずれてどう合わせるか尋ねる",
+    "keywords": [
+     "リズム",
+     "合わせる"
+    ],
+    "queries": [
+     "イェジュン リズム 合わせる",
+     "イェジュン リズム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho ask how to synchronize when their timing is off",
+    "keywords": [
+     "synchronize",
+     "timing"
+    ],
+    "queries": [
+     "Yejun synchronize timing",
+     "Yejun synchronize"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎節奏不合，詢問如何同步拍子",
+    "keywords": [
+     "同步",
+     "拍子"
+    ],
+    "queries": [
+     "藝俊 同步 拍子",
+     "藝俊 同步"
+    ]
+   }
+  },
+  {
+   "start": 4730,
+   "ko": "예준·밤비·은호가 작은 기술을 써야 한다고 주장한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、小技を使うべきだと主張",
+    "keywords": [
+     "小技",
+     "使う"
+    ],
+    "queries": [
+     "イェジュン 小技 使う",
+     "イェジュン 小技"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho insist on using a small trick",
+    "keywords": [
+     "using",
+     "small trick"
+    ],
+    "queries": [
+     "Yejun using small trick",
+     "Yejun using"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎主張必須運用小技巧",
+    "keywords": [
+     "運用",
+     "小技巧"
+    ],
+    "queries": [
+     "藝俊 運用 小技巧",
+     "藝俊 運用"
+    ]
+   }
+  },
+  {
+   "start": 4976,
+   "ko": "예준·밤비·은호가 함께 두드리자고 구호를 외친다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、一緒に叩こうと掛け声を上げる",
+    "keywords": [
+     "叩こう",
+     "掛け声"
+    ],
+    "queries": [
+     "イェジュン 叩こう 掛け声",
+     "イェジュン 叩こう"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho chant a cue to hit together",
+    "keywords": [
+     "cue",
+     "hit together"
+    ],
+    "queries": [
+     "Yejun cue hit together",
+     "Yejun cue"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎喊出口號要一起敲擊",
+    "keywords": [
+     "口號",
+     "敲擊"
+    ],
+    "queries": [
+     "藝俊 口號 敲擊",
+     "藝俊 口號"
+    ]
+   }
+  },
+  {
+   "start": 5082,
+   "ko": "예준·밤비·은호가 노를 젓자고 외치며 힘을 모은다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、オールをこごうと叫んで力を合わせる",
+    "keywords": [
+     "オール",
+     "力を合わせる"
+    ],
+    "queries": [
+     "イェジュン オール 力を合わせる",
+     "イェジュン オール"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho call on everyone to row with combined effort",
+    "keywords": [
+     "row",
+     "combined effort"
+    ],
+    "queries": [
+     "Yejun row combined effort",
+     "Yejun row"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎喊著要划槳，一起出力",
+    "keywords": [
+     "划槳",
+     "出力"
+    ],
+    "queries": [
+     "藝俊 划槳 出力",
+     "藝俊 划槳"
+    ]
+   }
+  },
+  {
+   "start": 5335,
+   "ko": "예준·밤비·은호가 똑같은 그림을 발견하고 짝을 맞춘다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、同じ絵を見つけてペアを作る",
+    "keywords": [
+     "同じ絵",
+     "ペア"
+    ],
+    "queries": [
+     "イェジュン 同じ絵 ペア",
+     "イェジュン 同じ絵"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho spot identical pictures and match pairs",
+    "keywords": [
+     "identical pictures",
+     "match pairs"
+    ],
+    "queries": [
+     "Yejun identical pictures match pairs",
+     "Yejun identical pictures"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎發現相同圖案並配對",
+    "keywords": [
+     "相同圖案",
+     "配對"
+    ],
+    "queries": [
+     "藝俊 相同圖案 配對",
+     "藝俊 相同圖案"
+    ]
+   }
+  },
+  {
+   "start": 5456,
+   "ko": "예준·밤비·은호가 서로 하겠다고 나서다 헷갈렸지만 정답을 맞힌다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、互いにやろうとして混乱するが正解を当てる",
+    "keywords": [
+     "正解",
+     "当てる"
+    ],
+    "queries": [
+     "イェジュン 正解 当てる",
+     "イェジュン 正解"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho compete to take over, get confused, yet find the correct answer",
+    "keywords": [
+     "correct answer",
+     "guessing"
+    ],
+    "queries": [
+     "Yejun correct answer guessing",
+     "Yejun correct answer"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎爭著自己來，雖混亂仍猜中正解",
+    "keywords": [
+     "猜中",
+     "正解"
+    ],
+    "queries": [
+     "藝俊 猜中 正解",
+     "藝俊 猜中"
+    ]
+   }
+  },
+  {
+   "start": 5680,
+   "ko": "예준·밤비·은호가 바로 위에 박쥐가 있다며 주의를 준다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、真上にコウモリがいると注意を促す",
+    "keywords": [
+     "コウモリ",
+     "注意"
+    ],
+    "queries": [
+     "イェジュン コウモリ 注意",
+     "イェジュン コウモリ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho warn of bats directly overhead",
+    "keywords": [
+     "bats",
+     "directly overhead"
+    ],
+    "queries": [
+     "Yejun bats directly overhead",
+     "Yejun bats"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎提醒正上方有蝙蝠",
+    "keywords": [
+     "正上方",
+     "蝙蝠"
+    ],
+    "queries": [
+     "藝俊 正上方 蝙蝠",
+     "藝俊 正上方"
+    ]
+   }
+  },
+  {
+   "start": 5831,
+   "ko": "밤비가 살살하라는 주문 때문에 동생의 항의를 받는다",
+   "ja": {
+    "summary": "バンビ、優しくと言って弟から抗議される",
+    "keywords": [
+     "優しく",
+     "抗議"
+    ],
+    "queries": [
+     "バンビ 優しく 抗議",
+     "バンビ 優しく"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gets a protest from the younger member for telling him to go easy",
+    "keywords": [
+     "protest",
+     "go easy"
+    ],
+    "queries": [
+     "Bamby protest go easy",
+     "Bamby protest"
+    ]
+   },
+   "tw": {
+    "summary": "斑比因要求輕一點而遭弟弟抗議",
+    "keywords": [
+     "輕一點",
+     "抗議"
+    ],
+    "queries": [
+     "斑比 輕一點 抗議",
+     "斑比 輕一點"
+    ]
+   }
+  },
+  {
+   "start": 6019,
+   "ko": "예준·밤비·은호가 한 곳만 집중적으로 공략하기로 한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、一か所だけ集中攻略する方針",
+    "keywords": [
+     "集中攻略",
+     "方針"
+    ],
+    "queries": [
+     "イェジュン 集中攻略 方針",
+     "イェジュン 集中攻略"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho decide on focusing on one spot",
+    "keywords": [
+     "focusing",
+     "one spot"
+    ],
+    "queries": [
+     "Yejun focusing one spot",
+     "Yejun focusing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎決定集中攻擊同一處",
+    "keywords": [
+     "集中攻擊",
+     "同一處"
+    ],
+    "queries": [
+     "藝俊 集中攻擊 同一處",
+     "藝俊 集中攻擊"
+    ]
+   }
+  },
+  {
+   "start": 6182,
+   "ko": "예준·밤비·은호가 오른쪽은 살짝, 왼쪽은 많이 저으라고 지시한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、右は少し、左は多くオールをこぐと指示",
+    "keywords": [
+     "オール",
+     "指示"
+    ],
+    "queries": [
+     "イェジュン オール 指示",
+     "イェジュン オール"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho instruct rowing lightly on the right, harder on the left",
+    "keywords": [
+     "rowing",
+     "right, harder on the left"
+    ],
+    "queries": [
+     "Yejun rowing right, harder on the left",
+     "Yejun rowing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎指示右邊輕划、左邊多划",
+    "keywords": [
+     "右邊輕划",
+     "左邊多划"
+    ],
+    "queries": [
+     "藝俊 右邊輕划 左邊多划",
+     "藝俊 右邊輕划"
+    ]
+   }
+  },
+  {
+   "start": 6383,
+   "ko": "예준·밤비·은호가 곧바로 덩크를 하자며 소리친다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、すぐにダンクしようと叫ぶ",
+    "keywords": [
+     "ダンク",
+     "叫ぶ"
+    ],
+    "queries": [
+     "イェジュン ダンク 叫ぶ",
+     "イェジュン ダンク"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho shout to dunk immediately",
+    "keywords": [
+     "dunk",
+     "immediately"
+    ],
+    "queries": [
+     "Yejun dunk immediately",
+     "Yejun dunk"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎大喊立刻灌籃",
+    "keywords": [
+     "灌籃",
+     "出手"
+    ],
+    "queries": [
+     "藝俊 灌籃 出手",
+     "藝俊 灌籃"
+    ]
+   }
+  },
+  {
+   "start": 6439,
+   "ko": "예준·밤비·은호가 하나 둘 셋에 맞춰 골드를 외친다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、1・2・3に合わせてゴールドと叫ぶ",
+    "keywords": [
+     "1・2・3",
+     "ゴールド"
+    ],
+    "queries": [
+     "イェジュン 1・2・3 ゴールド",
+     "イェジュン 1・2・3"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho shout gold on the count of three",
+    "keywords": [
+     "gold",
+     "count of three"
+    ],
+    "queries": [
+     "Yejun gold count of three",
+     "Yejun gold"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎數一二三後一起喊金色",
+    "keywords": [
+     "一二三",
+     "金色"
+    ],
+    "queries": [
+     "藝俊 一二三 金色",
+     "藝俊 一二三"
+    ]
+   }
+  },
+  {
+   "start": 6678,
+   "ko": "예준·밤비·은호가 다 기억했다고 자신하더니 바뀌지 않았다며 사과한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、全部覚えたと自信を見せ、変わっていないと謝る",
+    "keywords": [
+     "覚えた",
+     "謝る"
+    ],
+    "queries": [
+     "イェジュン 覚えた 謝る",
+     "イェジュン 覚えた"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho claim to remember everything then apologize for saying it changed",
+    "keywords": [
+     "remember everything",
+     "apologize"
+    ],
+    "queries": [
+     "Yejun remember everything apologize",
+     "Yejun remember everything"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎自信說全都記住了，後來因沒變而道歉",
+    "keywords": [
+     "記住",
+     "道歉"
+    ],
+    "queries": [
+     "藝俊 記住 道歉",
+     "藝俊 記住"
+    ]
+   }
+  },
+  {
+   "start": 6938,
+   "ko": "예준·밤비·은호가 원래 게임에 강한 편이라며 실력을 자평한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、もともとゲームに強いと自己評価",
+    "keywords": [
+     "ゲームに強い",
+     "自己評価"
+    ],
+    "queries": [
+     "イェジュン ゲームに強い 自己評価",
+     "イェジュン ゲームに強い"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho rate themselves as naturally good at video games",
+    "keywords": [
+     "naturally good",
+     "video games"
+    ],
+    "queries": [
+     "Yejun naturally good video games",
+     "Yejun naturally good"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎自評原本就擅長遊戲",
+    "keywords": [
+     "擅長遊戲",
+     "實力強"
+    ],
+    "queries": [
+     "藝俊 擅長遊戲 實力強",
+     "藝俊 擅長遊戲"
+    ]
+   }
+  },
+  {
+   "start": 6999,
+   "ko": "예준·밤비·은호가 한쪽만 저으면 벽에 부딪친다며 다 같이 노를 저어야 한다고 정리한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、片側だけこぐと壁に当たるので全員でオールをこぐとまとめる",
+    "keywords": [
+     "壁",
+     "オール"
+    ],
+    "queries": [
+     "イェジュン 壁 オール",
+     "イェジュン 壁"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho conclude they must row together to avoid hitting the wall from one-sided rowing",
+    "keywords": [
+     "row together",
+     "wall"
+    ],
+    "queries": [
+     "Yejun row together wall",
+     "Yejun row together"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎總結只划一邊會撞牆，必須一起划槳",
+    "keywords": [
+     "撞牆",
+     "划槳"
+    ],
+    "queries": [
+     "藝俊 撞牆 划槳",
+     "藝俊 撞牆"
+    ]
+   }
+  },
+  {
+   "start": 7273,
+   "ko": "예준·밤비·은호가 12시까지 기다려 달라는 말에 맞춰 기다릴게를 엔딩곡으로 고른다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ウノ、12時まで待ってほしいという言葉に合わせて「待ってるね」をエンディング曲に",
+    "keywords": [
+     "待ってるね",
+     "エンディング曲",
+     "12時",
+     "待っていて"
+    ],
+    "queries": [
+     "イェジュン 待ってるね エンディング曲",
+     "イェジュン 待ってるね 12時"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho choose “Wait for you” as the ending song after being asked to wait until 12",
+    "keywords": [
+     "Wait for you",
+     "wait until 12",
+     "ending song",
+     "midnight",
+     "wait until midnight"
+    ],
+    "queries": [
+     "Yejun Wait for you wait until 12",
+     "Yejun Wait for you ending song"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎配合等到12點的留言選《等你》為結尾曲",
+    "keywords": [
+     "等到 12 點",
+     "等你",
+     "結尾曲",
+     "12 點",
+     "等到十二點"
+    ],
+    "queries": [
+     "藝俊 等到 12 點 等你",
+     "藝俊 等到 12 點 結尾曲"
+    ]
+   }
+  }
+ ]
+}
