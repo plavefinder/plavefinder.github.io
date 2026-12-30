@@ -1,0 +1,1852 @@
+{
+ "videoId": "Y4hhiKsGSjk",
+ "date": "2024-10-31",
+ "episodes": [
+  {
+   "start": 161,
+   "ko": "노아가 화면에 발이 보였다며 당황하자 은호가 맨날 보일 거면서 왜 그러냐고 놀린다",
+   "ja": {
+    "summary": "ノアが画面に足が映ったと慌てると、ウノが「いつも見えてるのに」とからかう",
+    "keywords": [
+     "足",
+     "放送事故",
+     "オープニング",
+     "ノライン"
+    ],
+    "queries": [
+     "ノア 足 映る",
+     "ウノ ノア からかう"
+    ]
+   },
+   "en": {
+    "summary": "Noah panics when his feet show up on screen, and Eunho teases him saying they always show anyway",
+    "keywords": [
+     "feet",
+     "broadcast glitch",
+     "opening",
+     "No line"
+    ],
+    "queries": [
+     "Noah feet on screen",
+     "Eunho teases Noah"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞因腳出現在畫面上而慌張，銀虎調侃說反正平常也都看得到",
+    "keywords": [
+     "腳",
+     "直播事故",
+     "開場",
+     "諾line"
+    ],
+    "queries": [
+     "諾亞 腳 露出來",
+     "銀虎 調侃 諾亞"
+    ]
+   }
+  },
+  {
+   "start": 199,
+   "ko": "데뷔 600일 선물로 노아와 은호가 전에 장난스럽게 불렀던 <내게 오는 길>을 제대로 부르기로 한다",
+   "ja": {
+    "summary": "デビュー600日のプレゼントとして、以前ふざけて歌った「私に来る道」をちゃんと歌うことにする",
+    "keywords": [
+     "600日",
+     "プレゼント",
+     "私に来る道",
+     "歌"
+    ],
+    "queries": [
+     "ノア ウノ 600日 プレゼント",
+     "私に来る道 予告"
+    ]
+   },
+   "en": {
+    "summary": "As a 600th-day debut gift, Noah and Eunho decide to properly sing “The Road to Me” which they jokingly sang before",
+    "keywords": [
+     "600 days",
+     "gift",
+     "The Road to Me",
+     "song"
+    ],
+    "queries": [
+     "Noah Eunho 600 days gift",
+     "The Road to Me"
+    ]
+   },
+   "tw": {
+    "summary": "作為出道600天禮物，諾亞和銀虎決定認真唱以前開玩笑唱過的〈來到我身邊的路〉",
+    "keywords": [
+     "600天",
+     "禮物",
+     "來到我身邊的路",
+     "唱歌"
+    ],
+    "queries": [
+     "諾亞 銀虎 600天 禮物",
+     "來到我身邊的路 預告"
+    ]
+   }
+  },
+  {
+   "start": 368,
+   "ko": "노아와 은호가 데뷔 600일 선물로 성시경의 <내게 오는 길>을 진지하게 듀엣으로 부른다",
+   "ja": {
+    "summary": "ノアとウノがデビュー600日のプレゼントとしてソン・シギョンの「私に来る道」を真剣にデュエットする",
+    "keywords": [
+     "600日",
+     "ライブ",
+     "デュエット",
+     "私に来る道"
+    ],
+    "queries": [
+     "ノア ウノ 私に来る道",
+     "ノライン デュエット ライブ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho earnestly sing a duet of Sung Si-kyung’s “The Road to Me” as a 600th-day gift",
+    "keywords": [
+     "600 days",
+     "live singing",
+     "duet",
+     "The Road to Me"
+    ],
+    "queries": [
+     "Noah Eunho The Road to Me",
+     "No line duet"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎作為出道600天禮物，認真合唱成始璄的〈來到我身邊的路〉",
+    "keywords": [
+     "600天",
+     "現場演唱",
+     "合唱",
+     "來到我身邊的路"
+    ],
+    "queries": [
+     "諾亞 銀虎 來到我身邊的路",
+     "諾line 合唱"
+    ]
+   }
+  },
+  {
+   "start": 616,
+   "ko": "은호가 카페 이름 433-10을 십카페라고 읽은 뒤 십중팔구 반한다는 뜻이라며 수습한다",
+   "ja": {
+    "summary": "ウノがカフェ名「433-10」を「シプカフェ」と読み間違え、十中八九惚れるという意味だと取り繕う",
+    "keywords": [
+     "アステルムカフェ",
+     "シプカフェ",
+     "言い間違い",
+     "433-10"
+    ],
+    "queries": [
+     "ウノ シプカフェ",
+     "ノア アステルム カフェ 名前"
+    ]
+   },
+   "en": {
+    "summary": "Eunho misreads the cafe name “433-10” as “Ship Cafe” and covers it up saying nine out of ten people fall in love there",
+    "keywords": [
+     "Asterum cafe",
+     "Ship Cafe",
+     "slip of the tongue",
+     "433-10"
+    ],
+    "queries": [
+     "Eunho Ship Cafe",
+     "Noah Asterum cafe name"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把咖啡廳名字433-10唸成「十咖啡」，並圓場說代表十有八九會愛上",
+    "keywords": [
+     "Asterum咖啡廳",
+     "十咖啡",
+     "口誤",
+     "433-10"
+    ],
+    "queries": [
+     "銀虎 十咖啡",
+     "諾亞 Asterum 咖啡廳 名字"
+    ]
+   }
+  },
+  {
+   "start": 663,
+   "ko": "노아가 트로피를 상장이라고 말실수하자 은호가 회사 상장인 줄 알았다며 블레스트 상장 드립을 친다",
+   "ja": {
+    "summary": "ノアがトロフィーを「サンジャン（上場／賞状）」と言い間違えると、ウノが会社の上場かと思ったとVLAST上場ネタを振る",
+    "keywords": [
+     "賞状",
+     "トロフィー",
+     "言い間違い",
+     "VLAST"
+    ],
+    "queries": [
+     "ノア 上場 言い間違い",
+     "ウノ VLAST 上場"
+    ]
+   },
+   "en": {
+    "summary": "When Noah misstates trophy as “sangjang,” Eunho jokes he thought it meant VLAST was going public",
+    "keywords": [
+     "certificate",
+     "trophy",
+     "slip of the tongue",
+     "VLAST"
+    ],
+    "queries": [
+     "Noah trophy slip",
+     "Eunho VLAST IPO"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把獎盃說成「上場／獎狀」，銀虎開玩笑說以為公司要上市",
+    "keywords": [
+     "獎狀",
+     "獎盃",
+     "口誤",
+     "VLAST"
+    ],
+    "queries": [
+     "諾亞 獎狀 口誤",
+     "銀虎 VLAST 上市"
+    ]
+   }
+  },
+  {
+   "start": 715,
+   "ko": "은호와 노아가 카페 벽에 큰 나무를 그린 밤비의 그림이 마음을 울리지 못했다며 불합격을 준다",
+   "ja": {
+    "summary": "ウノとノアがカフェの壁に大きな木を描いたバンビの絵は心に響かなかったと不合格にする",
+    "keywords": [
+     "バンビ",
+     "木の絵",
+     "不合格",
+     "落書き"
+    ],
+    "queries": [
+     "ノア バンビ 絵 不合格",
+     "ウノ バンビ 木"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah say Bamby’s big tree drawing on the cafe wall didn’t move their hearts and give it a fail",
+    "keywords": [
+     "Bamby",
+     "tree drawing",
+     "fail",
+     "doodle"
+    ],
+    "queries": [
+     "Noah Bamby drawing fail",
+     "Eunho Bamby tree"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞說斑比在咖啡廳牆上畫的大樹沒打動人心，給了他不合格",
+    "keywords": [
+     "斑比",
+     "畫樹",
+     "不合格",
+     "塗鴉"
+    ],
+    "queries": [
+     "諾亞 斑比 畫 不合格",
+     "銀虎 斑比 樹"
+    ]
+   }
+  },
+  {
+   "start": 806,
+   "ko": "노아가 작업실 프로젝트 화면과 하민이 거울 포토존을 알아본 플리들의 센스를 칭찬한다",
+   "ja": {
+    "summary": "ノアが作業室のプロジェクト画面とハミンの鏡フォトゾーンに気づいたPLLIのセンスを褒める",
+    "keywords": [
+     "作業室",
+     "ハミン",
+     "鏡フォトゾーン",
+     "PLLIログ"
+    ],
+    "queries": [
+     "ノア ハミン 鏡フォトゾーン",
+     "ウノ 作業室 プロジェクト"
+    ]
+   },
+   "en": {
+    "summary": "Noah praises PLLI’s sharp eye for recognizing the studio project screen and Hamin’s mirror photo zone",
+    "keywords": [
+     "studio",
+     "Hamin",
+     "mirror photo zone",
+     "PLLI vlog"
+    ],
+    "queries": [
+     "Noah Hamin mirror photo zone",
+     "Eunho studio project"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞稱讚PLLI一眼就認出工作室專案畫面和河玟的鏡子拍照區很有品味",
+    "keywords": [
+     "工作室",
+     "河玟",
+     "鏡子拍照區",
+     "PLLI vlog"
+    ],
+    "queries": [
+     "諾亞 河玟 鏡子拍照區",
+     "銀虎 工作室 專案"
+    ]
+   }
+  },
+  {
+   "start": 932,
+   "ko": "노아가 카페 테라스에서 디저트를 먹고 스쿼트를 하자고 제안하자 은호가 인원 안전을 걱정했다고 말한다",
+   "ja": {
+    "summary": "ノアがカフェのテラスでデザートを食べてスクワットをしようと提案すると、ウノは定員の安全を心配していたと話す",
+    "keywords": [
+     "テラス",
+     "スクワット",
+     "運動",
+     "PLLI心配"
+    ],
+    "queries": [
+     "ノア カフェ スクワット",
+     "ウノ テラス 安全"
+    ]
+   },
+   "en": {
+    "summary": "Noah suggests eating dessert on the cafe terrace and doing squats, while Eunho says he worried about crowd safety there",
+    "keywords": [
+     "terrace",
+     "squats",
+     "workout",
+     "worrying about PLLI"
+    ],
+    "queries": [
+     "Noah cafe squats",
+     "Eunho terrace safety"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提議在咖啡廳露台吃甜點兼做深蹲，銀虎說他當初很擔心人數安全問題",
+    "keywords": [
+     "露台",
+     "深蹲",
+     "運動",
+     "擔心PLLI"
+    ],
+    "queries": [
+     "諾亞 咖啡廳 深蹲",
+     "銀虎 露台 安全"
+    ]
+   }
+  },
+  {
+   "start": 1034,
+   "ko": "노아와 은호가 쉬지 않고 달려온 데뷔 600일 소감을 전하며 플리 덕분에 기적 같은 날을 보낸다고 한다",
+   "ja": {
+    "summary": "ノアとウノが休みなく走り続けたデビュー600日の感想を伝え、PLLIのおかげで奇跡のような日々を過ごしていると話す",
+    "keywords": [
+     "600日",
+     "感想",
+     "感謝",
+     "奇跡"
+    ],
+    "queries": [
+     "ノア ウノ 600日 感想",
+     "PLAVE 600日の奇跡"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho reflect on running nonstop for 600 days since debut and say every day feels like a miracle thanks to PLLI",
+    "keywords": [
+     "600 days",
+     "reflection",
+     "gratitude",
+     "miracle"
+    ],
+    "queries": [
+     "Noah Eunho 600 days",
+     "PLAVE miracle"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎分享馬不停蹄跑了600天的心得，表示多虧PLLI才過著奇蹟般的日子",
+    "keywords": [
+     "600天",
+     "心得",
+     "感謝",
+     "奇蹟"
+    ],
+    "queries": [
+     "諾亞 銀虎 600天 心得",
+     "PLAVE 600天奇蹟"
+    ]
+   }
+  },
+  {
+   "start": 1135,
+   "ko": "노아가 부모님과 궁전 앞 국수집에서 멸치국수를 먹고 오며 자신이 행복한 사람이라고 느꼈다고 말한다",
+   "ja": {
+    "summary": "ノアが両親と宮殿前の麺屋でイワシ麺を食べてきて、自分は幸せな人だと感じたと話す",
+    "keywords": [
+     "イワシ麺",
+     "両親",
+     "幸せ",
+     "宮殿"
+    ],
+    "queries": [
+     "ノア 両親 イワシ麺",
+     "ノア 幸せな人"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares that he felt like a truly happy person after eating anchovy noodles with his parents near the palace",
+    "keywords": [
+     "anchovy noodles",
+     "parents",
+     "happiness",
+     "palace"
+    ],
+    "queries": [
+     "Noah parents anchovy noodles",
+     "Noah happy person"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說和父母在宮殿前的麵店吃了鯷魚麵，覺得自己真是個幸福的人",
+    "keywords": [
+     "鯷魚麵",
+     "父母",
+     "幸福",
+     "宮殿"
+    ],
+    "queries": [
+     "諾亞 父母 鯷魚麵",
+     "諾亞 幸福的人"
+    ]
+   }
+  },
+  {
+   "start": 1219,
+   "ko": "노아가 버블의 주접 댓글을 본다고 하자 은호가 연습생 때 이쁜 댓글로 바꿨던 일화를 꺼낸다",
+   "ja": {
+    "summary": "ノアがBubbleの「チュジョプコメント」を見ていると話すと、ウノが練習生時代に「綺麗なコメント」へ言い換えた話を持ち出す",
+    "keywords": [
+     "Bubble",
+     "チュジョプコメント",
+     "綺麗なコメント",
+     "練習生"
+    ],
+    "queries": [
+     "ウノ 綺麗なコメント",
+     "ノア チュジョプコメント"
+    ]
+   },
+   "en": {
+    "summary": "When Noah mentions reading fangirling comments on Bubble, Eunho recalls renaming them “pretty comments” during trainee days",
+    "keywords": [
+     "Bubble",
+     "fangirl comments",
+     "pretty comments",
+     "trainee"
+    ],
+    "queries": [
+     "Eunho pretty comments",
+     "Noah Bubble comments"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說會看Bubble上的彩虹屁留言，銀虎提起練習生時期把它改叫「漂亮留言」的往事",
+    "keywords": [
+     "Bubble",
+     "彩虹屁留言",
+     "漂亮留言",
+     "練習生"
+    ],
+    "queries": [
+     "銀虎 漂亮留言",
+     "諾亞 彩虹屁留言"
+    ]
+   }
+  },
+  {
+   "start": 1356,
+   "ko": "은호와 노아가 부모님이 걱정 없이 행복해하신다는 말이 토시 하나 안 틀리고 똑같다며 공감한다",
+   "ja": {
+    "summary": "ウノとノアが、両親から「心配なく幸せだ」と言われた言葉が一言一句同じだと共感する",
+    "keywords": [
+     "両親",
+     "カエルム",
+     "Bubble",
+     "感謝"
+    ],
+    "queries": [
+     "ウノ カエルム 両親",
+     "ノア ウノ 母の言葉"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah marvel that both of their parents said word-for-word that they are happy with no worries left",
+    "keywords": [
+     "parents",
+     "Caelum",
+     "Bubble",
+     "gratitude"
+    ],
+    "queries": [
+     "Eunho Caelum parents",
+     "Noah Eunho moms"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞驚訝於雙方父母說「毫無擔心、很幸福」的話竟然一字不差",
+    "keywords": [
+     "父母",
+     "Caelum",
+     "Bubble",
+     "感謝"
+    ],
+    "queries": [
+     "銀虎 Caelum 父母",
+     "諾亞 銀虎 媽媽的話"
+    ]
+   }
+  },
+  {
+   "start": 1495,
+   "ko": "노아와 은호가 모든 부모님 앞에서 펌펍더볼륨을 춰 학예회 같았다며 밤비 어머니의 일화를 푼다",
+   "ja": {
+    "summary": "ノアとウノが全員の両親の前でPump Up The Volumeを踊って学芸会のようだったと、バンビの母の話を明かす",
+    "keywords": [
+     "両親",
+     "学芸会",
+     "Pump Up The Volume",
+     "バンビ"
+    ],
+    "queries": [
+     "ノア ウノ 両親 出し物",
+     "バンビ 母 ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho share a story about Bamby’s mom prompting them to dance “Pump Up The Volume” in front of all their parents like a school talent show",
+    "keywords": [
+     "parents",
+     "talent show",
+     "Pump Up The Volume",
+     "Bamby"
+    ],
+    "queries": [
+     "Noah Eunho parents talent show",
+     "Bamby mom dance"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎分享在所有父母面前跳Pump Up The Volume像才藝發表會一樣，以及斑比媽媽的趣事",
+    "keywords": [
+     "父母",
+     "才藝發表會",
+     "Pump Up The Volume",
+     "斑比"
+    ],
+    "queries": [
+     "諾亞 銀虎 父母 才藝表演",
+     "斑比 媽媽 跳舞"
+    ]
+   }
+  },
+  {
+   "start": 1671,
+   "ko": "노아와 은호가 마마와 MMA 출연 소식을 부모님께 전했을 때 엄마들이 잘 모르셨던 반응을 전한다",
+   "ja": {
+    "summary": "ノアとウノがMAMAとMMA出演を両親に伝えた際、母親たちがよく知らなかった反応を語る",
+    "keywords": [
+     "MAMA",
+     "MMA",
+     "授賞式",
+     "母"
+    ],
+    "queries": [
+     "ノア MAMA MMA 両親",
+     "ウノ MAMA 出る"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho share how their moms didn’t know what MAMA and MMA were when told they’d be performing there",
+    "keywords": [
+     "MAMA",
+     "MMA",
+     "award show",
+     "mom"
+    ],
+    "queries": [
+     "Noah MAMA MMA parents",
+     "Eunho MAMA mom"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎分享告訴父母要參加MAMA和MMA時，媽媽們不太清楚的反應",
+    "keywords": [
+     "MAMA",
+     "MMA",
+     "頒獎典禮",
+     "媽媽"
+    ],
+    "queries": [
+     "諾亞 MAMA MMA 父母",
+     "銀虎 MAMA 媽媽"
+    ]
+   }
+  },
+  {
+   "start": 1770,
+   "ko": "은호와 노아가 붕어빵 먹는 방식을 이야기하다가 노아가 붕어빵을 가지고 놀며 사냥하듯 먹는다고 한다",
+   "ja": {
+    "summary": "ウノとノアがプンオパンの食べ方を話していると、ノアがプンオパンで遊んで狩りをするように食べると明かす",
+    "keywords": [
+     "プンオパン",
+     "カスタード",
+     "狩り",
+     "ヒレ"
+    ],
+    "queries": [
+     "ノア プンオパン 狩り",
+     "ウノ プンオパン 半分"
+    ]
+   },
+   "en": {
+    "summary": "While talking about how they eat bungeoppang, Noah shares he plays with it first and eats it like hunting prey",
+    "keywords": [
+     "bungeoppang",
+     "custard",
+     "hunting",
+     "fin"
+    ],
+    "queries": [
+     "Noah bungeoppang hunt",
+     "Eunho bungeoppang half"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞聊吃鯛魚燒的方式，諾亞說會把鯛魚燒拿起來玩，像狩獵一樣吃掉",
+    "keywords": [
+     "鯛魚燒",
+     "卡士達",
+     "狩獵",
+     "魚鰭"
+    ],
+    "queries": [
+     "諾亞 鯛魚燒 狩獵",
+     "銀虎 鯛魚燒 一半"
+    ]
+   }
+  },
+  {
+   "start": 1896,
+   "ko": "붕어빵 성격 테스트에서 등부터 먹는 사람이 눈물이 많다고 나오자 은호와 노아가 예준을 떠올린다",
+   "ja": {
+    "summary": "プンオパン性格テストで「背中から食べる人は涙もろい」と出ると、ウノとノアがイェジュンを思い浮かべる",
+    "keywords": [
+     "プンオパン",
+     "心理テスト",
+     "イェジュン",
+     "泣き虫"
+    ],
+    "queries": [
+     "ノア イェジュン 泣き虫",
+     "ウノ プンオパン イェジュン"
+    ]
+   },
+   "en": {
+    "summary": "When the bungeoppang personality test says people who eat from the back cry easily, Eunho and Noah think of Yejun",
+    "keywords": [
+     "bungeoppang",
+     "personality test",
+     "Yejun",
+     "crybaby"
+    ],
+    "queries": [
+     "Noah Yejun crybaby",
+     "Eunho bungeoppang Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "鯛魚燒性格測驗說從背部開始吃的人愛哭，銀虎和諾亞立刻想到藝俊",
+    "keywords": [
+     "鯛魚燒",
+     "心理測驗",
+     "藝俊",
+     "愛哭鬼"
+    ],
+    "queries": [
+     "諾亞 藝俊 愛哭鬼",
+     "銀虎 鯛魚燒 藝俊"
+    ]
+   }
+  },
+  {
+   "start": 1986,
+   "ko": "노아가 붕어빵 머리와 꼬리를 떼어 구멍에 바람을 불어 식히는 꿀팁을 공유하고 은호도 입안 스킬을 말한다",
+   "ja": {
+    "summary": "ノアがプンオパンの頭と尻尾を外して穴に息を吹きかけて冷ますコツを共有し、ウノも口の中の技を話す",
+    "keywords": [
+     "プンオパン",
+     "餃子",
+     "冷ます方法",
+     "コツ"
+    ],
+    "queries": [
+     "ノア プンオパン 冷ます方法",
+     "ウノ 口の中 技"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares a tip to cool bungeoppang by taking off the head and tail and blowing through the hole, and Eunho shares his in-mouth trick",
+    "keywords": [
+     "bungeoppang",
+     "dumpling",
+     "cooling tip",
+     "hack"
+    ],
+    "queries": [
+     "Noah bungeoppang cooling hack",
+     "Eunho cooling trick"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享把鯛魚燒頭尾撥開吹氣散熱的秘訣，銀虎也分享在嘴裡吹涼的技巧",
+    "keywords": [
+     "鯛魚燒",
+     "餃子",
+     "吹涼方法",
+     "秘訣"
+    ],
+    "queries": [
+     "諾亞 鯛魚燒 吹涼",
+     "銀虎 嘴裡吹涼"
+    ]
+   }
+  },
+  {
+   "start": 2186,
+   "ko": "은호가 영어 수업 중 ABC주스를 챙겨 먹는 노아의 건강 관리를 칭찬하고 노아의 꾸준함에 놀란다",
+   "ja": {
+    "summary": "ウノが英語の授業中にABCジュースを飲むノアの健康管理を褒め、その継続力に驚く",
+    "keywords": [
+     "ABCジュース",
+     "健康管理",
+     "英語の授業",
+     "スイカジュース"
+    ],
+    "queries": [
+     "ウノ ノア ABCジュース",
+     "ノア 健康管理"
+    ]
+   },
+   "en": {
+    "summary": "Eunho praises Noah’s health routine of drinking ABC juice during English class and marvels at his consistency",
+    "keywords": [
+     "ABC juice",
+     "health care",
+     "English class",
+     "watermelon juice"
+    ],
+    "queries": [
+     "Eunho Noah ABC juice",
+     "Noah health care"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎稱讚諾亞在英文課上喝ABC果汁的健康管理，驚嘆他的持之以恆",
+    "keywords": [
+     "ABC果汁",
+     "健康管理",
+     "英文課",
+     "西瓜汁"
+    ],
+    "queries": [
+     "銀虎 諾亞 ABC果汁",
+     "諾亞 健康管理"
+    ]
+   }
+  },
+  {
+   "start": 2320,
+   "ko": "내일 생일인 하민의 미션을 정하려다 갑자기 하민이 낀 듯한 연출과 예준의 칭찬감옥 이야기를 꺼낸다",
+   "ja": {
+    "summary": "翌日誕生日のハミンのミッションを決めようとすると、急にハミンが割って入ったような演出とイェジュンの褒め監獄の話が出る",
+    "keywords": [
+     "ハミン誕生日",
+     "褒め監獄",
+     "放送事故",
+     "イェジュン"
+    ],
+    "queries": [
+     "ノア 褒め監獄",
+     "ウノ ハミン 誕生日"
+    ]
+   },
+   "en": {
+    "summary": "While planning a mission for Hamin’s birthday tomorrow, a skit makes it seem like Hamin broke in, and they mention Yejun’s praise prison",
+    "keywords": [
+     "Hamin birthday",
+     "praise prison",
+     "broadcast glitch",
+     "Yejun"
+    ],
+    "queries": [
+     "Noah praise prison",
+     "Eunho Hamin birthday"
+    ]
+   },
+   "tw": {
+    "summary": "正要決定明天生日的河玟的任務時，出現像河玟插進來的演出，並提到藝俊的稱讚監獄",
+    "keywords": [
+     "河玟生日",
+     "稱讚監獄",
+     "直播事故",
+     "藝俊"
+    ],
+    "queries": [
+     "諾亞 稱讚監獄",
+     "銀虎 河玟 生日"
+    ]
+   }
+  },
+  {
+   "start": 2370,
+   "ko": "노아가 요즘 하민이 아재 개그를 하고 웃길래 마음에 든다고 하자 경악했다고 폭로한다",
+   "ja": {
+    "summary": "ノアが最近ハミンがオヤジギャグを言っていて「気に入った」と言うと驚愕していたと話す",
+    "keywords": [
+     "ハミン",
+     "オヤジギャグ",
+     "ノライン",
+     "驚愕"
+    ],
+    "queries": [
+     "ノア ハミン オヤジギャグ",
+     "ハミン ノライン 染まる"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares that Hamin has been telling dad jokes lately and looked horrified when Noah said he approved of him",
+    "keywords": [
+     "Hamin",
+     "dad joke",
+     "No line",
+     "horrified"
+    ],
+    "queries": [
+     "Noah Hamin dad jokes",
+     "Hamin No line"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料河玟最近常講大叔笑話，還說他一聽到諾亞說「我很滿意」就大驚失色",
+    "keywords": [
+     "河玟",
+     "大叔笑話",
+     "諾line",
+     "驚恐"
+    ],
+    "queries": [
+     "諾亞 河玟 大叔笑話",
+     "河玟 諾line 同化"
+    ]
+   }
+  },
+  {
+   "start": 2415,
+   "ko": "은호가 하민의 생일 라이브 미션으로 꼬리를 흔들며 부끄러워하는 고양이 애교를 시범 보인다",
+   "ja": {
+    "summary": "ウノがハミンの誕生日ライブのミッションとして、尻尾を振りながら恥ずかしがる猫の愛嬌をお手本で披露する",
+    "keywords": [
+     "ハミン誕生日",
+     "猫愛嬌",
+     "ニャンニャン尻尾",
+     "ミッション"
+    ],
+    "queries": [
+     "ウノ ニャンニャン尻尾",
+     "ハミン 誕生日 ミッション"
+    ]
+   },
+   "en": {
+    "summary": "Eunho demonstrates a shy tail-wagging cat aegyo as a mission for Hamin’s birthday live",
+    "keywords": [
+     "Hamin birthday",
+     "cat aegyo",
+     "meow tail",
+     "mission"
+    ],
+    "queries": [
+     "Eunho cat tail aegyo",
+     "Hamin birthday mission"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎示範一邊搖尾巴一邊害羞的貓咪撒嬌，作為河玟生日直播的任務",
+    "keywords": [
+     "河玟生日",
+     "貓咪撒嬌",
+     "喵喵尾巴",
+     "任務"
+    ],
+    "queries": [
+     "銀虎 喵喵尾巴",
+     "河玟 生日 任務"
+    ]
+   }
+  },
+  {
+   "start": 2495,
+   "ko": "노아가 하민의 생일 미션으로 비행기 파일럿 성대모사를 하며 들릴 듯 말 듯 편지 읽기를 제안한다",
+   "ja": {
+    "summary": "ノアがハミンの誕生日ミッションとして、飛行機のパイロットのモノマネで聞こえるか聞こえないか程度に手紙を読む案を出す",
+    "keywords": [
+     "ハミン誕生日",
+     "パイロット",
+     "モノマネ",
+     "手紙"
+    ],
+    "queries": [
+     "ノア ハミン パイロット",
+     "ハミン 誕生日 手紙"
+    ]
+   },
+   "en": {
+    "summary": "Noah suggests Hamin read a letter to fans using an airplane pilot voice impression, making it barely audible, for his birthday mission",
+    "keywords": [
+     "Hamin birthday",
+     "pilot",
+     "voice impression",
+     "letter"
+    ],
+    "queries": [
+     "Noah Hamin pilot",
+     "Hamin birthday letter"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提議讓河玟在生日直播模仿飛機機長聲音，用聽得到又聽不清楚的方式讀信",
+    "keywords": [
+     "河玟生日",
+     "機長",
+     "模仿聲音",
+     "讀信"
+    ],
+    "queries": [
+     "諾亞 河玟 機長",
+     "河玟 生日 讀信"
+    ]
+   }
+  },
+  {
+   "start": 2650,
+   "ko": "은호와 노아가 하민의 아침 머리 모으기 루틴을 웨이브와 함께 방정맞게 추는 생일 미션으로 정한다",
+   "ja": {
+    "summary": "ウノとノアが、ハミンの朝の髪を集めるルーティンをウェーブと一緒におどけて踊る誕生日ミッションに決める",
+    "keywords": [
+     "ハミン誕生日",
+     "朝ルーティン",
+     "髪が寄った",
+     "ミッション"
+    ],
+    "queries": [
+     "ウノ 髪が寄った",
+     "ハミン 髪 ミッション"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah decide Hamin’s birthday mission should be dancing his morning hair-gathering routine with exaggerated waves and silly energy",
+    "keywords": [
+     "Hamin birthday",
+     "morning routine",
+     "hair gathered",
+     "mission"
+    ],
+    "queries": [
+     "Eunho hair routine dance",
+     "Hamin birthday mission"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞決定把河玟早上整理頭髮的習慣動作加上波浪律動，浮誇地跳舞作為生日任務",
+    "keywords": [
+     "河玟生日",
+     "早上習慣",
+     "頭髮歪了",
+     "任務"
+    ],
+    "queries": [
+     "銀虎 整理頭髮 舞蹈",
+     "河玟 生日 任務"
+    ]
+   }
+  },
+  {
+   "start": 2808,
+   "ko": "노아가 하민의 생일 선물로 미소를 주겠다고 하고 은호는 머리를 일주일 고정해 주겠다고 농담한다",
+   "ja": {
+    "summary": "ノアがハミンの誕生日プレゼントに笑顔をあげると言い、ウノは髪を1週間固定してあげると冗談を言う",
+    "keywords": [
+     "ハミン誕生日",
+     "誕生日プレゼント",
+     "ヘアスタイル",
+     "髪質"
+    ],
+    "queries": [
+     "ノア ハミン 誕生日プレゼント",
+     "ウノ 髪 固定"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he’ll give Hamin a smile for his birthday, and Eunho jokes he’ll style and fix Hamin’s hair for a week",
+    "keywords": [
+     "Hamin birthday",
+     "birthday gift",
+     "hairstyle",
+     "hair texture"
+    ],
+    "queries": [
+     "Noah Hamin birthday gift",
+     "Eunho fix hair"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說生日禮物要送河玟一個微笑，銀虎則開玩笑說要幫他固定髮型一星期",
+    "keywords": [
+     "河玟生日",
+     "生日禮物",
+     "髮型",
+     "髮質"
+    ],
+    "queries": [
+     "諾亞 河玟 生日禮物",
+     "銀虎 固定髮型"
+    ]
+   }
+  },
+  {
+   "start": 2940,
+   "ko": "노아가 버블 손글씨 폰트 제작 때 멤버들이 예쁘게 써서 자신만 악필이 될 뻔해 다시 쓰라고 했다고 한다",
+   "ja": {
+    "summary": "ノアがBubbleの手書きフォント制作時、メンバーが綺麗に書いて自分だけ悪筆になりそうだったため書き直させたと話す",
+    "keywords": [
+     "Bubble",
+     "手書き",
+     "フォント",
+     "筆記体"
+    ],
+    "queries": [
+     "ノア Bubble 手書き",
+     "ノア 筆記体"
+    ]
+   },
+   "en": {
+    "summary": "Noah says when making the Bubble handwriting font, everyone wrote so neatly he thought he’d look like the only bad writer, so he made them redo it",
+    "keywords": [
+     "Bubble",
+     "handwriting",
+     "font",
+     "cursive"
+    ],
+    "queries": [
+     "Noah Bubble handwriting",
+     "Noah cursive"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說製作Bubble手寫字體時，成員們都寫得很漂亮害他怕自己變最醜，只好叫大家重寫",
+    "keywords": [
+     "Bubble",
+     "手寫",
+     "字體",
+     "草寫"
+    ],
+    "queries": [
+     "諾亞 Bubble 手寫",
+     "諾亞 草寫"
+    ]
+   }
+  },
+  {
+   "start": 3243,
+   "ko": "노아와 은호가 멤버들의 그림 순위를 매기다 노아가 하민은 보류하고 밤비는 이길 수 있다고 자신한다",
+   "ja": {
+    "summary": "ノアとウノがメンバーの絵の順位をつけ、ノアはハミンは保留にしてバンビには勝てると自信を見せる",
+    "keywords": [
+     "絵の順位",
+     "ハミン",
+     "バンビ",
+     "イェジュン"
+    ],
+    "queries": [
+     "ノア 絵の順位",
+     "ウノ ミスタードー"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho rank the members’ drawing skills; Noah puts Hamin on hold and says he can definitely beat Bamby",
+    "keywords": [
+     "drawing ranking",
+     "Hamin",
+     "Bamby",
+     "Yejun"
+    ],
+    "queries": [
+     "Noah drawing ranking",
+     "Eunho Mr. Dough"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎幫成員的畫技排名，諾亞把河玟列為保留並自信表示能贏過斑比",
+    "keywords": [
+     "畫技排名",
+     "河玟",
+     "斑比",
+     "藝俊"
+    ],
+    "queries": [
+     "諾亞 畫技排名",
+     "銀虎 Mr. Dough"
+    ]
+   }
+  },
+  {
+   "start": 3472,
+   "ko": "노아가 방송을 안 본다고 하는 밤비를 내로남불이라며 몰아가자 은호가 밤비 생일 전화 일화를 폭로한다",
+   "ja": {
+    "summary": "ノアが配信を見ないと言うバンビを「自分のことは棚に上げている」と追及すると、ウノがバンビの誕生日電話の話を明かす",
+    "keywords": [
+     "バンビ",
+     "棚に上げる",
+     "誕生日電話",
+     "タイムライン"
+    ],
+    "queries": [
+     "ノア 当然見てない",
+     "ウノ バンビ エピソード"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls Bamby hypocritical for saying Noah doesn’t watch streams, and Eunho brings up a story from Bamby’s birthday call",
+    "keywords": [
+     "Bamby",
+     "hypocrisy",
+     "birthday call",
+     "timeline"
+    ],
+    "queries": [
+     "Noah not watching streams",
+     "Eunho Bamby story"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞指責說他不看直播的斑比是雙標，銀虎也爆出斑比生日通話時的趣事",
+    "keywords": [
+     "斑比",
+     "雙標",
+     "生日電話",
+     "時間軸"
+    ],
+    "queries": [
+     "諾亞 當然沒在看",
+     "銀虎 斑比 趣事"
+    ]
+   }
+  },
+  {
+   "start": 3645,
+   "ko": "노아와 은호가 플레이브와 롯데 빼빼로의 콜라보 소식과 포토카드 2장 랜덤 증정 이벤트를 홍보한다",
+   "ja": {
+    "summary": "ノアとウノがPLAVEとロッテペペロのコラボやフォトカード2枚ランダム贈呈イベントを宣伝する",
+    "keywords": [
+     "ペペロ",
+     "コラボ",
+     "ロッテマート",
+     "フォトカード"
+    ],
+    "queries": [
+     "PLAVE ペペロ コラボ",
+     "ウノ 通販司会"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho promote the PLAVE x Lotte Pepero collaboration and the event giving two random photocards",
+    "keywords": [
+     "Pepero",
+     "collaboration",
+     "Lotte Mart",
+     "photocard"
+    ],
+    "queries": [
+     "PLAVE Pepero collab",
+     "Eunho home shopping"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎宣傳PLAVE與樂天Pepero的聯名及隨機贈送兩張小卡的活動",
+    "keywords": [
+     "Pepero",
+     "聯名",
+     "樂天超市",
+     "小卡"
+    ],
+    "queries": [
+     "PLAVE Pepero 聯名",
+     "銀虎 購物台主持"
+    ]
+   }
+  },
+  {
+   "start": 3860,
+   "ko": "노아가 배틀그라운드를 3년 전과 모바일로 해봤다며 노력하면 은호 정도는 압살한다고 큰소리친다",
+   "ja": {
+    "summary": "ノアがPUBGを3年前とモバイルでやったと言い、努力すればウノ程度は圧勝できると豪語する",
+    "keywords": [
+     "PUBG",
+     "自信",
+     "デュオ"
+    ],
+    "queries": [
+     "ノア PUBG 自信",
+     "ウノ ノア PUBG"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he played PUBG three years ago and on mobile, boasting that he could easily crush Eunho if he tried",
+    "keywords": [
+     "PUBG",
+     "confidence",
+     "duo"
+    ],
+    "queries": [
+     "Noah PUBG confidence",
+     "Eunho Noah PUBG"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說三年前和用手機玩過《絕地求生》，誇口說只要努力就能輕鬆輾壓銀虎",
+    "keywords": [
+     "絕地求生",
+     "自信",
+     "雙排"
+    ],
+    "queries": [
+     "諾亞 絕地求生 自信",
+     "銀虎 諾亞 絕地求生"
+    ]
+   }
+  },
+  {
+   "start": 3927,
+   "ko": "노아가 프로돌을 하겠다고 선언한 칼리고 말투를 흉내 내며 하민에게 거마비가 밀렸다고 상황극을 한다",
+   "ja": {
+    "summary": "ノアがプロアイドルをやると宣言したCaligoの口調を真似して、ハミンに出演料を未払いにされたとコントをする",
+    "keywords": [
+     "Caligo",
+     "コント",
+     "出演料",
+     "ハミン"
+    ],
+    "queries": [
+     "ノア Caligo コント",
+     "ウノ 出演料"
+    ]
+   },
+   "en": {
+    "summary": "Noah imitates Caligo’s tone announcing he’ll become a pro idol and acts out a skit saying Hamin owes him appearance fees",
+    "keywords": [
+     "Caligo",
+     "skit",
+     "appearance fee",
+     "Hamin"
+    ],
+    "queries": [
+     "Noah Caligo skit",
+     "Eunho appearance fee"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞模仿宣告要當專業偶像的Caligo語氣，演起被河玟拖欠通告費的情境劇",
+    "keywords": [
+     "Caligo",
+     "情境劇",
+     "通告費",
+     "河玟"
+    ],
+    "queries": [
+     "諾亞 Caligo 情境劇",
+     "銀虎 通告費"
+    ]
+   }
+  },
+  {
+   "start": 4043,
+   "ko": "은호가 배그 맵 사녹을 설명하자 노아가 사전 녹화인 줄 알고 놀라고 사녹의 실제 유래를 찾아본다",
+   "ja": {
+    "summary": "ウノがPUBGのマップ「Sanhok」を説明すると、ノアが事前収録（サノク）と勘違いして驚き、実際の由来を調べる",
+    "keywords": [
+     "PUBG",
+     "Sanhok",
+     "事前収録",
+     "由来"
+    ],
+    "queries": [
+     "ノア Sanhok 事前収録",
+     "ウノ Sanhok 意味"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho mentions the PUBG map Sanhok, Noah is shocked thinking it means pre-recording (“sanok”), so they look up its real origin",
+    "keywords": [
+     "PUBG",
+     "Sanhok",
+     "pre-recording",
+     "origin"
+    ],
+    "queries": [
+     "Noah Sanhok pre-recording",
+     "Eunho Sanhok meaning"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎介紹《絕地求生》地圖Sanhok時，諾亞誤以為是預錄而嚇一跳，並查詢真正由來",
+    "keywords": [
+     "絕地求生",
+     "Sanhok",
+     "預錄",
+     "由來"
+    ],
+    "queries": [
+     "諾亞 Sanhok 預錄",
+     "銀虎 Sanhok 意思"
+    ]
+   }
+  },
+  {
+   "start": 4157,
+   "ko": "은호가 0.1초 차이로 파밍을 놓치지 않으려 개인 키보드와 마우스를 가져왔다고 열정을 보인다",
+   "ja": {
+    "summary": "ウノが0.1秒差でファーミングを逃さないよう個人キーボードとマウスを持ってきたと熱意を見せる",
+    "keywords": [
+     "PUBG",
+     "キーボード",
+     "機材",
+     "ファーミング"
+    ],
+    "queries": [
+     "ウノ 個人キーボード",
+     "ノア ベンチプレス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shows his passion by bringing his own keyboard and mouse so he won’t lose loot by 0.1 seconds",
+    "keywords": [
+     "PUBG",
+     "keyboard",
+     "gear",
+     "looting"
+    ],
+    "queries": [
+     "Eunho personal keyboard",
+     "Noah bench press"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎展現熱情，說為了不錯過0.1秒差距的搜裝而帶了個人鍵盤和滑鼠",
+    "keywords": [
+     "絕地求生",
+     "鍵盤",
+     "裝備",
+     "搜裝"
+    ],
+    "queries": [
+     "銀虎 個人鍵盤",
+     "諾亞 臥推"
+    ]
+   }
+  },
+  {
+   "start": 4254,
+   "ko": "노아가 배그 훈련장에서 헤드샷을 외치며 총을 쏘지만 엉망으로 맞춘 뒤 옛날 실력이 안 나온다고 변명한다",
+   "ja": {
+    "summary": "ノアがPUBGの訓練場でヘッドショットと叫びながら撃つが外しまくり、昔の腕が出ないと言い訳する",
+    "keywords": [
+     "PUBG",
+     "訓練場",
+     "ヘッドショット",
+     "百発百中"
+    ],
+    "queries": [
+     "ノア PUBG 訓練場",
+     "ノア ヘッドショット"
+    ]
+   },
+   "en": {
+    "summary": "Noah shouts “headshot” while shooting in the PUBG training ground but misses badly and makes excuses about being rusty",
+    "keywords": [
+     "PUBG",
+     "training ground",
+     "headshot",
+     "sharp shooter"
+    ],
+    "queries": [
+     "Noah PUBG training",
+     "Noah headshot"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在《絕地求生》訓練場大喊爆頭開槍卻打得亂七八糟，並找藉口說昔日實力發揮不出來",
+    "keywords": [
+     "絕地求生",
+     "訓練場",
+     "爆頭",
+     "百發百中"
+    ],
+    "queries": [
+     "諾亞 絕地求生 訓練場",
+     "諾亞 爆頭"
+    ]
+   }
+  },
+  {
+   "start": 4528,
+   "ko": "노아와 은호가 베린이 보급 의상을 맞춰 입고 신발을 안 신는 등 캐릭터 세팅을 마친 뒤 게임에 입장한다",
+   "ja": {
+    "summary": "ノアとウノが初心者の補給衣装をお揃いで着て、靴を履かないなどキャラ設定を終えてゲームに入る",
+    "keywords": [
+     "PUBG",
+     "初心者",
+     "カスタマイズ",
+     "衣装"
+    ],
+    "queries": [
+     "ノア ウノ 初心者",
+     "PUBG 衣装 お揃い"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho match in rookie supply outfits, decide not to wear shoes, and finish setting up their characters before entering the match",
+    "keywords": [
+     "PUBG",
+     "newbie",
+     "customization",
+     "outfit"
+    ],
+    "queries": [
+     "Noah Eunho newbie",
+     "PUBG matching outfit"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎穿上新手補給套裝、不穿鞋子完成角色設定後進入遊戲",
+    "keywords": [
+     "絕地求生",
+     "新手",
+     "自訂",
+     "服裝"
+    ],
+    "queries": [
+     "諾亞 銀虎 新手",
+     "絕地求生 情侶裝"
+    ]
+   }
+  },
+  {
+   "start": 4884,
+   "ko": "노아가 적을 피해 숨다 붕대를 들고 당황해 은호에게 붕대를 어떻게 버리냐며 다급하게 도움을 청한다",
+   "ja": {
+    "summary": "ノアが敵から隠れていて包帯を持ったまま慌て、ウノに包帯の捨て方を必死に聞く",
+    "keywords": [
+     "PUBG",
+     "包帯",
+     "ファーミング",
+     "ポンコツ"
+    ],
+    "queries": [
+     "ノア 包帯 捨て方",
+     "PUBG ノア 慌てる"
+    ]
+   },
+   "en": {
+    "summary": "Noah hides from an enemy while stuck holding a bandage and frantically asks Eunho how to drop it",
+    "keywords": [
+     "PUBG",
+     "bandage",
+     "looting",
+     "clumsy"
+    ],
+    "queries": [
+     "Noah drop bandage",
+     "PUBG Noah panic"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞躲敵人時拿著繃帶慌張不已，急忙向銀虎求助怎麼丟掉繃帶",
+    "keywords": [
+     "絕地求生",
+     "繃帶",
+     "搜裝",
+     "呆萌"
+    ],
+    "queries": [
+     "諾亞 丟繃帶",
+     "絕地求生 諾亞 慌張"
+    ]
+   }
+  },
+  {
+   "start": 5042,
+   "ko": "은호가 노아에게 앉았다 일어났다 하는 CC무빙을 알려주자 노아가 금방 따라 하며 GG무빙 드립을 친다",
+   "ja": {
+    "summary": "ウノがしゃがんだり立ったりするCCムーブを教えると、ノアがすぐ真似して「GGムーブ」とボケる",
+    "keywords": [
+     "PUBG",
+     "CCムーブ",
+     "GGムーブ",
+     "ムーブ"
+    ],
+    "queries": [
+     "ウノ CCムーブ",
+     "ノア GGムーブ"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho teaches the crouch-and-stand “CC moving,” Noah picks it up quickly and jokes about “GG moving”",
+    "keywords": [
+     "PUBG",
+     "CC moving",
+     "GG moving",
+     "movement"
+    ],
+    "queries": [
+     "Eunho CC moving",
+     "Noah GG moving"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎教導蹲下起立的CC走位，諾亞馬上學會並開玩笑說GG走位",
+    "keywords": [
+     "絕地求生",
+     "CC走位",
+     "GG走位",
+     "走位"
+    ],
+    "queries": [
+     "銀虎 CC走位",
+     "諾亞 GG走位"
+    ]
+   }
+  },
+  {
+   "start": 5253,
+   "ko": "은호가 노아를 적으로 착각해 머리를 쏴 기절시키고 사과하며 살려주다가 레드존이 터져 집으로 대피한다",
+   "ja": {
+    "summary": "ウノがノアを敵と間違えて頭を撃って気絶させ、謝って蘇生している最中にレッドゾーンが発生し家へ逃げ込む",
+    "keywords": [
+     "PUBG",
+     "チームキル",
+     "レッドゾーン",
+     "誤射"
+    ],
+    "queries": [
+     "ウノ ノア チームキル",
+     "ノア レッドゾーン 家"
+    ]
+   },
+   "en": {
+    "summary": "Eunho mistakes Noah for an enemy and knocks him out with a headshot; while apologizing and reviving him, a red zone hits and they run into a house",
+    "keywords": [
+     "PUBG",
+     "team kill",
+     "red zone",
+     "friendly fire"
+    ],
+    "queries": [
+     "Eunho Noah team kill",
+     "Noah red zone"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把諾亞誤認成敵人打頭擊倒，邊道歉邊救起他時突然遇到轟炸區而躲進屋裡",
+    "keywords": [
+     "絕地求生",
+     "誤殺隊友",
+     "轟炸區",
+     "誤射"
+    ],
+    "queries": [
+     "銀虎 諾亞 誤傷",
+     "諾亞 轟炸區 躲屋"
+    ]
+   }
+  },
+  {
+   "start": 5705,
+   "ko": "첫 판에서 은호가 교전 중 기절하고 노아까지 쓰러져 9등을 기록하자 은호가 렉이 많다고 장비 탓을 한다",
+   "ja": {
+    "summary": "初戦でウノが交戦中に気絶しノアも倒れて9位になると、ウノがラグが多いと機材のせいにする",
+    "keywords": [
+     "PUBG",
+     "9位",
+     "交戦",
+     "機材のせい"
+    ],
+    "queries": [
+     "ノア ウノ PUBG 9位",
+     "ウノ ラグ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "In the first match, Eunho gets knocked out in a fight and Noah falls too for 9th place, making Eunho blame lag and gear",
+    "keywords": [
+     "PUBG",
+     "9th place",
+     "gunfight",
+     "blaming gear"
+    ],
+    "queries": [
+     "Noah Eunho PUBG 9th",
+     "Eunho lag excuse"
+    ]
+   },
+   "tw": {
+    "summary": "第一局銀虎交戰中倒地、諾亞也跟著陣亡獲得第9名，銀虎怪罪是延遲和裝備的問題",
+    "keywords": [
+     "絕地求生",
+     "第9名",
+     "交戰",
+     "怪裝備"
+    ],
+    "queries": [
+     "諾亞 銀虎 絕地求生 第9名",
+     "銀虎 延遲 藉口"
+    ]
+   }
+  },
+  {
+   "start": 6230,
+   "ko": "은호가 노아의 헬멧이 없는 걸 발견해 4배율 스코프와 따발총 세팅, 드링크 마시는 법을 알려준다",
+   "ja": {
+    "summary": "ウノがノアのヘルメットがないのに気づき、4倍スコープや連射銃のセッティング、ドリンクの飲み方を教える",
+    "keywords": [
+     "PUBG",
+     "ヘルメット",
+     "スコープ",
+     "連射銃"
+    ],
+    "queries": [
+     "ウノ ノア PUBG 講座",
+     "ノア デッドリフト"
+    ]
+   },
+   "en": {
+    "summary": "Eunho notices Noah has no helmet and teaches him about 4x scopes, automatic rifle setups, and drinking energy drinks",
+    "keywords": [
+     "PUBG",
+     "helmet",
+     "scope",
+     "automatic rifle"
+    ],
+    "queries": [
+     "Eunho Noah PUBG guide",
+     "Noah deadlift"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎發現諾亞沒戴頭盔，教他四倍鏡、連發槍設定以及喝飲料的方式",
+    "keywords": [
+     "絕地求生",
+     "頭盔",
+     "倍鏡",
+     "連發槍"
+    ],
+    "queries": [
+     "銀虎 諾亞 絕地求生 教學",
+     "諾亞 硬舉"
+    ]
+   }
+  },
+  {
+   "start": 6882,
+   "ko": "두 번째 판에서 노아가 기절한 뒤 적의 군용차에 깔려 옮겨지며 탈락하고 은호도 분전하다 11위를 기록한다",
+   "ja": {
+    "summary": "2戦目でノアが気絶した後に敵の軍用車に轢かれて運ばれ脱落し、ウノも奮闘して11位になる",
+    "keywords": [
+     "PUBG",
+     "軍用車",
+     "11位",
+     "気絶"
+    ],
+    "queries": [
+     "ノア 軍用車 轢かれる",
+     "ノア ウノ PUBG 11位"
+    ]
+   },
+   "en": {
+    "summary": "In the second match, Noah is knocked out and dragged away under an enemy military truck, while Eunho fights on to 11th place",
+    "keywords": [
+     "PUBG",
+     "military truck",
+     "11th place",
+     "knocked out"
+    ],
+    "queries": [
+     "Noah hit by truck",
+     "Noah Eunho 11th"
+    ]
+   },
+   "tw": {
+    "summary": "第二局諾亞倒地後被敵人的軍用車輾過拖走淘汰，銀虎奮戰後拿下第11名",
+    "keywords": [
+     "絕地求生",
+     "軍用車",
+     "第11名",
+     "倒地"
+    ],
+    "queries": [
+     "諾亞 被車輾",
+     "諾亞 銀虎 第11名"
+    ]
+   }
+  },
+  {
+   "start": 7013,
+   "ko": "노아가 은호의 빠른 손놀림을 보고 연습하고 싶다며 다음에 은호네 펑크시티로 배우러 가겠다고 한다",
+   "ja": {
+    "summary": "ノアがウノの素早い手さばきを見て練習したいと言い、今度ウノのいるパンクシティへ教わりに行くと話す",
+    "keywords": [
+     "PUBG",
+     "パンクシティ",
+     "練習",
+     "称賛"
+    ],
+    "queries": [
+     "ノア パンクシティ",
+     "ノア ウノ PUBG 褒める"
+    ]
+   },
+   "en": {
+    "summary": "Noah admires Eunho’s fast hands, says he wants to practice, and promises to visit Eunho’s Punk City to learn",
+    "keywords": [
+     "PUBG",
+     "Punk City",
+     "practice",
+     "praise"
+    ],
+    "queries": [
+     "Noah Punk City",
+     "Noah praises Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞看到銀虎快速的手速說想練習，並說下次要去銀虎的龐克城拜師學藝",
+    "keywords": [
+     "絕地求生",
+     "龐克城",
+     "練習",
+     "稱讚"
+    ],
+    "queries": [
+     "諾亞 龐克城",
+     "諾亞 稱讚 銀虎"
+    ]
+   }
+  },
+  {
+   "start": 7238,
+   "ko": "노아가 600일 선물로 부른 <내게 오는 길>을 엔딩곡으로 고르고 은호에게 노아의 재능을 칭찬받는다",
+   "ja": {
+    "summary": "ノアが600日記念で歌った「私に来る道」をエンディング曲に選び、ウノから才能を褒められる",
+    "keywords": [
+     "エンディング",
+     "600日",
+     "私に来る道",
+     "才能"
+    ],
+    "queries": [
+     "ノア ウノ エンディング",
+     "PUBG 才能"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks “The Road to Me” sung for their 600th day as the ending song, and Eunho praises Noah’s gaming talent",
+    "keywords": [
+     "ending",
+     "600 days",
+     "The Road to Me",
+     "talent"
+    ],
+    "queries": [
+     "Noah Eunho ending",
+     "PUBG talent"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞選了600天紀念唱的〈來到我身邊的路〉當結尾曲，並被銀虎稱讚有天分",
+    "keywords": [
+     "結尾",
+     "600天",
+     "來到我身邊的路",
+     "天分"
+    ],
+    "queries": [
+     "諾亞 銀虎 結尾",
+     "絕地求生 天分"
+    ]
+   }
+  },
+  {
+   "start": 7342,
+   "ko": "엔딩곡 <내게 오는 길>이 흐르는 가운데 노아와 은호가 플리들에게 600일 축하 인사를 남기고 방송을 마친다",
+   "ja": {
+    "summary": "エンディング曲「私に来る道」が流れる中、ノアとウノがPLLIに600日のお祝いを伝えて配信を終える",
+    "keywords": [
+     "エンディング曲",
+     "600日",
+     "ソン・シギョン",
+     "締め"
+    ],
+    "queries": [
+     "ノア ソン・シギョン デュエット",
+     "PLAVE 600日 祝福"
+    ]
+   },
+   "en": {
+    "summary": "As “The Road to Me” plays, Noah and Eunho send 600th-day wishes to PLLI and wrap up the broadcast",
+    "keywords": [
+     "ending song",
+     "600 days",
+     "Sung Si-kyung",
+     "wrap-up"
+    ],
+    "queries": [
+     "Noah Sung Si-kyung duet",
+     "PLAVE 600 days"
+    ]
+   },
+   "tw": {
+    "summary": "在結尾曲〈來到我身邊的路〉聲中，諾亞和銀虎向PLLI祝賀600天後結束直播",
+    "keywords": [
+     "結尾曲",
+     "600天",
+     "成始璄",
+     "結束"
+    ],
+    "queries": [
+     "諾亞 成始璄 合唱",
+     "PLAVE 600天 祝賀"
+    ]
+   }
+  }
+ ]
+}

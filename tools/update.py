@@ -5,7 +5,7 @@
 - 페이지는 data/manifest.json만 먼저 받고, 자막은 검색할 때 받는다. 바뀌지 않은 파일은 다시 받지 않는다.
 - 중간에 문제가 생기면 파일을 바꾸지 않고 멈춘다.
 """
-import collections, datetime, hashlib, json, math, os, re, sys, time, urllib.parse, urllib.request
+import collections, datetime, hashlib, json, math, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 WAIT_DAYS = int(os.environ.get('WAIT_DAYS', 7))
@@ -481,8 +481,39 @@ def main():
     publish([(n, files[n]) for n in names], state, kw.save())
 
 
+def tuck():
+    """폴더가 아니라 낱개로 올려 맨 바깥에 놓인 번역 파일을 제자리로 옮기고, 남은 복사본은 지운다."""
+    root = Path(__file__).resolve().parent.parent
+    gone, put = [], []
+    for f in sorted(root.iterdir()):
+        m = re.fullmatch(r'(\d{6}(?:-\d+)?)(?: ?\(\d+\))?\.json', f.name)
+        if m:
+            try:
+                new = json.loads(f.read_text(encoding='utf-8'))['episodes']
+                to = root / 'tools' / 'translations' / f'{m[1]}.json'
+                old = json.loads(to.read_text(encoding='utf-8'))['episodes'] if to.exists() else []
+                if new and 'ja' in new[0] and len(new) > len(old):      # 더 많이 번역된 쪽만 쓴다
+                    to.write_text(f.read_text(encoding='utf-8'), encoding='utf-8')
+                    put.append(str(to.relative_to(root)))
+            except (ValueError, KeyError, OSError):
+                continue
+        elif not (re.fullmatch(r'page-\w+\.json|og-\w+\.png|(words|tips|guide)\.txt', f.name) and (root / 'tools' / 'lang' / f.name).exists()):
+            continue
+        gone.append(f.name)
+    if gone:
+        if put:
+            subprocess.run(['git', 'add', '--', *put], cwd=root, check=True)
+        subprocess.run(['git', 'rm', '-q', '-f', '--', *gone], cwd=root, check=True)
+        print(f'맨 바깥에 있던 파일 {len(gone)}개 정리, 번역 {len(put)}개 옮김')
+
+
 if __name__ == '__main__':
     code = 0
+    try:
+        if os.environ.get('GITHUB_ACTIONS'):
+            tuck()
+    except Exception as e:
+        print(f'파일 정리를 못 함: {e!r}')
     try:
         main()
     except SystemExit as e:

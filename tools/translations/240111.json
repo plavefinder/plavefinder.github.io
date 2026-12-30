@@ -3,48 +3,1945 @@
  "date": "2024-01-11",
  "episodes": [
   {
-   "start": 432,
-   "ko": "노아가 삼각김밥을 데우는 20초 동안 은호가 다 먹어서 주머니에 숨긴 줄 알고 놀랐다고 한다",
+   "start": 117,
+   "ko": "노아가 궁전 조명은 마법이라 전기세가 안 든다고 하고 예준은 비눗방울 용액을 테라에서 로켓배송으로 수입한다고 한다",
    "ja": {
-    "summary": "ノアが三角おにぎりを温める20秒の間に、ウノは自分の分をもう完食。ポケットに隠したのかと思って驚いたとノアが話す",
+    "summary": "ノアが宮殿の照明は魔法なので電気代がかからないと話し、イェジュンはシャボン玉液をテラからロケット配送で輸入していると言う",
     "keywords": [
-     "三角おにぎり",
-     "おにぎり",
-     "20秒",
-     "ポケット",
-     "早食い"
+     "宮殿",
+     "魔法",
+     "電気代",
+     "シャボン玉液",
+     "ロケット配送"
     ],
     "queries": [
-     "ウノ おにぎり 20秒",
-     "ノア ウノ おにぎり"
+     "ノア 宮殿 電気代 魔法",
+     "イェジュン シャボン玉 ロケット配送"
     ]
    },
    "en": {
-    "summary": "Noah says Eunho finished his own triangle kimbap in the 20 seconds it took Noah to heat his, so fast that Noah thought he’d hidden it in his pocket",
+    "summary": "Noah says magical palace lighting needs no electricity bill, while Yejun says he imports bubble solution from Terra using Rocket Delivery",
+    "keywords": [
+     "palace",
+     "magic",
+     "electricity bill",
+     "bubble solution",
+     "Rocket Delivery"
+    ],
+    "queries": [
+     "Noah palace magic electricity",
+     "Yejun bubble solution Rocket Delivery"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說宮殿照明靠魔法不用付電費，藝俊則說自己從Terra用火箭配送進口泡泡水",
+    "keywords": [
+     "宮殿",
+     "魔法",
+     "電費",
+     "泡泡水",
+     "火箭配送"
+    ],
+    "queries": [
+     "諾亞 宮殿 魔法電費",
+     "藝俊 泡泡水 火箭配送"
+    ]
+   }
+  },
+  {
+   "start": 207,
+   "ko": "밤비가 최대표라는 명칭을 얻었다고 하자 노아가 43살이 되어야 대표로 인정해 주겠다고 한다",
+   "ja": {
+    "summary": "バンビがチェ代表という肩書きを得たと話すと、ノアは43歳になってから代表として認めてあげると言う",
+    "keywords": [
+     "代表の肩書き",
+     "43歳",
+     "人相占い",
+     "四柱推命"
+    ],
+    "queries": [
+     "バンビ チェ代表 43歳",
+     "ノア バンビ 代表 認定"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says he has earned the title “CEO Chae”, Noah says he will only recognise him as CEO at age 43",
+    "keywords": [
+     "CEO title",
+     "age 43",
+     "face reading",
+     "fortune reading"
+    ],
+    "queries": [
+     "Bamby CEO Chae age 43",
+     "Noah Bamby CEO recognition"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己獲得「蔡代表」的頭銜，諾亞說等他到43歲才會承認他是代表",
+    "keywords": [
+     "代表頭銜",
+     "43歲",
+     "面相",
+     "八字"
+    ],
+    "queries": [
+     "斑比 蔡代表 43歲",
+     "諾亞 斑比 代表認定"
+    ]
+   }
+  },
+  {
+   "start": 266,
+   "ko": "나이를 안 먹는 아스테룸에서 43살에 성공할 수 있을지 이야기하며 밤비가 나이를 먹고 성공하는 밸런스 게임을 고른다",
+   "ja": {
+    "summary": "年を取らないアステルムで43歳の成功が可能か話し合い、バンビは二択ゲームで年を取って成功する方を選ぶ",
+    "keywords": [
+     "二択ゲーム",
+     "43歳",
+     "アステルム",
+     "年齢",
+     "成功"
+    ],
+    "queries": [
+     "バンビ 年を取って成功",
+     "ノア 二択ゲーム 年齢"
+    ]
+   },
+   "en": {
+    "summary": "The members discuss whether success at 43 is possible in ageless Asterum, and Bamby chooses ageing and succeeding in a would-you-rather game",
+    "keywords": [
+     "would you rather",
+     "age 43",
+     "Asterum",
+     "ageing",
+     "success"
+    ],
+    "queries": [
+     "Bamby age and succeed",
+     "Noah would you rather ageing"
+    ]
+   },
+   "tw": {
+    "summary": "大家討論在不會變老的Asterum如何在43歲成功，斑比在二選一遊戲選擇變老並成功",
+    "keywords": [
+     "二選一遊戲",
+     "43歲",
+     "Asterum",
+     "年齡",
+     "成功"
+    ],
+    "queries": [
+     "斑比 變老成功",
+     "諾亞 二選一 年齡"
+    ]
+   }
+  },
+  {
+   "start": 329,
+   "ko": "테라에 있는 큰 산 이야기가 나오자 노아가 신영산을 신용산역과 헷갈려한다",
+   "ja": {
+    "summary": "テラにある大きな山の話で、ノアがシニョンサン（Sinyeongsan）を新龍山駅（Sinyongsan）と混同する",
+    "keywords": [
+     "シニョンサン",
+     "新龍山駅",
+     "テラの山",
+     "言い間違い"
+    ],
+    "queries": [
+     "ノア シニョンサン 新龍山",
+     "ノア 山 駅名"
+    ]
+   },
+   "en": {
+    "summary": "While discussing a large mountain on Terra, Noah confuses Sinyeongsan with the similarly named Sinyongsan Station",
+    "keywords": [
+     "Sinyeongsan",
+     "Sinyongsan Station",
+     "Terra mountain",
+     "name mix-up"
+    ],
+    "queries": [
+     "Noah Sinyeongsan Sinyongsan",
+     "Noah mountain station mix-up"
+    ]
+   },
+   "tw": {
+    "summary": "聊到Terra的大山時，諾亞把Sinyeongsan和名稱相近的新龍山站搞混了",
+    "keywords": [
+     "Sinyeongsan",
+     "新龍山站",
+     "Terra大山",
+     "名稱搞混"
+    ],
+    "queries": [
+     "諾亞 Sinyeongsan 新龍山",
+     "諾亞 大山 車站"
+    ]
+   }
+  },
+  {
+   "start": 364,
+   "ko": "노아가 삼겹 김치볶음밥을 반도 못 먹었을 때 예준이 다 먹었다고 하자 예준이 은호는 더 빠르다고 말한다",
+   "ja": {
+    "summary": "ノアがサムギョプサル入りキムチチャーハンを半分も食べていないのにイェジュンは完食したと話し、イェジュンはウノはもっと速いと言う",
+    "keywords": [
+     "キムチチャーハン",
+     "サムギョプサル",
+     "早食い",
+     "半分"
+    ],
+    "queries": [
+     "イェジュン キムチチャーハン 早食い",
+     "ノア チャーハン 半分"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Yejun finished his pork belly kimchi fried rice before Noah was halfway through; Yejun says Eunho eats even faster",
+    "keywords": [
+     "kimchi fried rice",
+     "pork belly",
+     "fast eating",
+     "halfway"
+    ],
+    "queries": [
+     "Yejun kimchi fried rice speed",
+     "Noah fried rice halfway"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說五花肉泡菜炒飯自己還沒吃到一半，藝俊就吃光了，藝俊表示銀虎吃得更快",
+    "keywords": [
+     "泡菜炒飯",
+     "五花肉",
+     "吃飯速度",
+     "半碗"
+    ],
+    "queries": [
+     "藝俊 泡菜炒飯 吃很快",
+     "諾亞 炒飯 不到一半"
+    ]
+   }
+  },
+  {
+   "start": 432,
+   "ko": "노아가 삼각김밥을 데우는 20초 동안 은호가 다 먹어서 주머니에 숨긴 줄 알고 놀랐다고 한다",
+   "ja": {
+    "summary": "ノアが三角おにぎりを温める20秒でウノが自分の分を完食したので、ポケットに隠したのかと思って驚いたと話す",
+    "keywords": [
+     "三角おにぎり",
+     "20秒",
+     "ポケット",
+     "早食い",
+     "カップ麺"
+    ],
+    "queries": [
+     "ウノ 三角おにぎり 20秒",
+     "ノア ウノ ポケット"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Eunho finished his triangle kimbap in the 20 seconds Noah spent heating his own, so Noah thought Eunho had hidden it in his pocket",
     "keywords": [
      "triangle kimbap",
      "20 seconds",
      "pocket",
-     "eats fast",
+     "fast eating",
      "cup noodles"
     ],
     "queries": [
      "Eunho triangle kimbap 20 seconds",
-     "Noah Eunho triangle kimbap"
+     "Noah Eunho pocket"
     ]
    },
    "tw": {
-    "summary": "諾亞說，自己微波三角飯糰才 20 秒，銀虎就把他那份吃光了，快到諾亞以為他把飯糰藏進口袋",
+    "summary": "諾亞說微波自己的三角飯糰才20秒，銀虎就吃完他的那份，快到諾亞以為他藏進口袋",
     "keywords": [
      "三角飯糰",
-     "飯糰",
      "20秒",
      "口袋",
-     "吃很快"
+     "吃很快",
+     "泡麵"
     ],
     "queries": [
-     "銀虎 飯糰 20秒",
-     "諾亞 銀虎 飯糰"
+     "諾亞 銀虎 三角飯糰 20秒",
+     "銀虎 飯糰 口袋"
+    ]
+   }
+  },
+  {
+   "start": 513,
+   "ko": "예준이 빨리 먹어야 맛있다며 피자 먹을 때 은호가 압도적으로 빨리 먹어서 못 따라갔다고 한다",
+   "ja": {
+    "summary": "イェジュンは早く食べる方がおいしいと話し、ピザを食べたときはウノが圧倒的に速くて全く追いつけなかったと語る",
+    "keywords": [
+     "食べる速さ",
+     "ピザ",
+     "早食い",
+     "食習慣"
+    ],
+    "queries": [
+     "イェジュン 早く食べる ピザ",
+     "イェジュン ウノ ピザ 速さ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says food tastes better when eaten quickly, but when he shared pizza with Eunho, he could not keep up with Eunho’s speed",
+    "keywords": [
+     "eating speed",
+     "pizza",
+     "fast eating",
+     "eating habits"
+    ],
+    "queries": [
+     "Yejun eating quickly tastes better",
+     "Yejun Eunho pizza speed"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊表示快點吃才覺得好吃，但和銀虎一起吃披薩時，銀虎快到他完全跟不上",
+    "keywords": [
+     "吃飯速度",
+     "披薩",
+     "吃很快",
+     "飲食習慣"
+    ],
+    "queries": [
+     "藝俊 快吃才好吃",
+     "藝俊 銀虎 披薩速度"
+    ]
+   }
+  },
+  {
+   "start": 558,
+   "ko": "F였던 밤비가 T로 바뀌었다고 하자 노아는 자신이 T에서 F로 바뀌어 서로 바뀐 것 같다고 한다",
+   "ja": {
+    "summary": "以前FだったバンビがTに変わったと話すと、ノアは自分がTからFに変わったため互いに入れ替わったようだと言う",
+    "keywords": [
+     "MBTI",
+     "T",
+     "F",
+     "性格タイプ交換",
+     "詰め込み教育"
+    ],
+    "queries": [
+     "バンビ MBTI T",
+     "ノア バンビ T F 交換"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says his MBTI changed from F to T, and Noah says his went from T to F, as if they exchanged traits",
+    "keywords": [
+     "MBTI",
+     "T",
+     "F",
+     "personality trait swap",
+     "rote teaching"
+    ],
+    "queries": [
+     "Bamby MBTI changed T",
+     "Noah Bamby T F swap"
+    ]
+   },
+   "tw": {
+    "summary": "原本是F的斑比說自己變成T，諾亞則說自己從T變成F，感覺兩人的性格特質互換了",
+    "keywords": [
+     "MBTI",
+     "T",
+     "F",
+     "性格互換",
+     "填鴨式教育"
+    ],
+    "queries": [
+     "斑比 MBTI 變T",
+     "諾亞 斑比 T F互換"
+    ]
+   }
+  },
+  {
+   "start": 640,
+   "ko": "예준이 자기도 T라며 ISTJ라고 하고 노아는 ISTJ에서 ISFJ로 바뀌었다며 MBTI를 안 믿는다고 한다",
+   "ja": {
+    "summary": "イェジュンが自分もTでISTJだと話し、ノアはISTJからISFJに変わったためMBTIを信じないと言う",
+    "keywords": [
+     "MBTI",
+     "ISTJ",
+     "ISFJ",
+     "パーセンテージ"
+    ],
+    "queries": [
+     "イェジュン MBTI ISTJ",
+     "ノア MBTI ISFJ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he is also a T and an ISTJ; Noah says he changed from ISTJ to ISFJ and doesn’t believe in MBTI",
+    "keywords": [
+     "MBTI",
+     "ISTJ",
+     "ISFJ",
+     "percentages"
+    ],
+    "queries": [
+     "Yejun MBTI ISTJ",
+     "Noah MBTI ISFJ"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己也是T型的ISTJ，諾亞說自己從ISTJ變成ISFJ，所以不相信MBTI",
+    "keywords": [
+     "MBTI",
+     "ISTJ",
+     "ISFJ",
+     "百分比"
+    ],
+    "queries": [
+     "藝俊 MBTI ISTJ",
+     "諾亞 MBTI ISFJ"
+    ]
+   }
+  },
+  {
+   "start": 681,
+   "ko": "노아가 은호를 놀래키는 시리즈를 설명하며 다음 타깃은 예준과 밤비이고 하민은 잘 안 놀란다고 한다",
+   "ja": {
+    "summary": "ノアがウノを驚かせる「ウノや」シリーズを説明し、次はイェジュンとバンビを狙うがハミンはあまり驚かないと話す",
+    "keywords": [
+     "驚かせるシリーズ",
+     "ドッキリ",
+     "隠し撮り",
+     "次のターゲット"
+    ],
+    "queries": [
+     "ノア ウノやシリーズ",
+     "ノア ハミン 驚かない"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains his “Hey, Eunho” startling series, says his next targets are Yejun and Bamby, and notes Hamin rarely gets startled",
+    "keywords": [
+     "startling series",
+     "hidden camera prank",
+     "next targets",
+     "barely startled"
+    ],
+    "queries": [
+     "Noah Hey Eunho series",
+     "Noah Hamin not startled"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞介紹嚇銀虎的「銀虎呀」整人系列，下個目標是藝俊和斑比，還說河玟不太容易被嚇到",
+    "keywords": [
+     "整人系列",
+     "隱藏攝影機",
+     "驚嚇",
+     "下個目標"
+    ],
+    "queries": [
+     "諾亞 銀虎呀 系列",
+     "諾亞 河玟 嚇不太到"
+    ]
+   }
+  },
+  {
+   "start": 789,
+   "ko": "베텔게우스 400만 조회수에 노아가 댓글을 읽다 울 뻔했다며 콘서트 때 참지 못할 것 같다고 한다",
+   "ja": {
+    "summary": "「ベテルギウス」400万再生を受けノアがコメントを一つずつ読み泣きそうになり、コンサートでは涙をこらえられないかもと話す",
+    "keywords": [
+     "ベテルギウス",
+     "400万再生",
+     "涙",
+     "コンサート"
+    ],
+    "queries": [
+     "ノア ベテルギウス 400万 涙",
+     "ノア コンサート 泣く"
+    ]
+   },
+   "en": {
+    "summary": "After “Betelgeuse” reaches four million views, Noah nearly cries reading comments and says he might not be able to hold back tears at a concert",
+    "keywords": [
+     "Betelgeuse",
+     "four million views",
+     "tears",
+     "concert"
+    ],
+    "queries": [
+     "Noah Betelgeuse four million tears",
+     "Noah concert crying"
+    ]
+   },
+   "tw": {
+    "summary": "《Betelgeuse》達到400萬觀看，諾亞說逐一看留言時差點哭出來，演唱會可能忍不住流淚",
+    "keywords": [
+     "Betelgeuse",
+     "400萬觀看",
+     "眼淚",
+     "演唱會"
+    ],
+    "queries": [
+     "諾亞 Betelgeuse 400萬 眼淚",
+     "諾亞 演唱會 哭"
+    ]
+   }
+  },
+  {
+   "start": 841,
+   "ko": "밤비가 눈물이 거의 없는데 인간극장을 보면서 한 번 울었던 것 같다고 하자 노아가 역시 수사슴이라고 한다",
+   "ja": {
+    "summary": "バンビが普段ほとんど泣かないが番組「人間劇場」を見て一度泣いた気がすると話すと、ノアがさすが雄鹿だと言う",
+    "keywords": [
+     "涙",
+     "人間劇場",
+     "雄鹿",
+     "コンサート"
+    ],
+    "queries": [
+     "バンビ 人間劇場 涙",
+     "バンビ 雄鹿 泣かない"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he rarely cries but recalls crying once while watching Human Theater, and Noah calls him a true stag",
+    "keywords": [
+     "tears",
+     "Human Theater",
+     "stag",
+     "concert"
+    ],
+    "queries": [
+     "Bamby Human Theater tears",
+     "Bamby stag rarely cries"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己幾乎不哭，但好像看《人間劇場》時哭過一次，諾亞稱讚果然是公鹿",
+    "keywords": [
+     "眼淚",
+     "人間劇場",
+     "公鹿",
+     "演唱會"
+    ],
+    "queries": [
+     "斑比 人間劇場 眼淚",
+     "斑比 公鹿 不容易哭"
+    ]
+   }
+  },
+  {
+   "start": 921,
+   "ko": "예준이 카레 3단계를 먹고 땀을 흘린 것은 매워서가 아니라 뜨거워서라고 해명한다",
+   "ja": {
+    "summary": "イェジュンが辛さ3段階のカレーを食べて汗をかいたのは、辛かったからではなく料理が熱かったからだと説明する",
+    "keywords": [
+     "カレー",
+     "辛さ3段階",
+     "辛さ",
+     "汗",
+     "熱い料理"
+    ],
+    "queries": [
+     "イェジュン カレー 3段階 汗",
+     "イェジュン カレー 辛くない"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains that he sweated while eating level-three spicy curry because it was hot in temperature, not because it was spicy",
+    "keywords": [
+     "curry",
+     "spice level three",
+     "sweating",
+     "spicy food",
+     "temperature"
+    ],
+    "queries": [
+     "Yejun level three curry sweat",
+     "Yejun curry not spicy"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊解釋吃3級辣度的咖哩會流汗，是因為食物很燙，而不是因為咖哩太辣",
+    "keywords": [
+     "咖哩",
+     "3級辣度",
+     "流汗",
+     "辣味",
+     "溫度"
+    ],
+    "queries": [
+     "藝俊 咖哩 3級 流汗",
+     "藝俊 咖哩不辣"
+    ]
+   }
+  },
+  {
+   "start": 1002,
+   "ko": "어제 만난 이유를 말해도 되는지 멤버들이 첫 번째와 두 번째를 헷갈려하며 눈치를 본다",
+   "ja": {
+    "summary": "前日に集まった理由を話してよいか確認するメンバーたちが、一つ目と二つ目の用件を混同して互いの様子をうかがう",
+    "keywords": [
+     "ネタバレ",
+     "秘密",
+     "一つ目",
+     "二つ目"
+    ],
+    "queries": [
+     "イェジュン ノア ネタバレ 勘違い",
+     "バンビ 話していいか"
+    ]
+   },
+   "en": {
+    "summary": "The members check whether they can reveal why they met yesterday, confusing the first and second reasons and watching each other’s reactions",
+    "keywords": [
+     "spoiler",
+     "secret",
+     "first reason",
+     "second reason"
+    ],
+    "queries": [
+     "Yejun Noah spoiler mix-up",
+     "Bamby can we talk about it"
+    ]
+   },
+   "tw": {
+    "summary": "成員們想確認能不能說昨天碰面的理由，卻把第一件事和第二件事搞混，互相觀察彼此反應",
+    "keywords": [
+     "爆雷",
+     "秘密",
+     "第一件事",
+     "第二件事"
+    ],
+    "queries": [
+     "藝俊 諾亞 爆雷搞混",
+     "斑比 能不能說"
+    ]
+   }
+  },
+  {
+   "start": 1075,
+   "ko": "멤버들이 영어 수업을 시작했다고 밝히며 노아가 은호가 영어를 너무 잘해서 치즈 버터로서 얄밉다고 한다",
+   "ja": {
+    "summary": "メンバーが英語レッスンを始めたと明かし、ノアはチーズバター担当なのにウノが英語がうますぎて悔しいと話す",
+    "keywords": [
+     "英語レッスン",
+     "チーズバター",
+     "フリートーク",
+     "英会話"
+    ],
+    "queries": [
+     "ノア ウノ 英語 嫉妬",
+     "PLAVE 英語レッスン"
+    ]
+   },
+   "en": {
+    "summary": "The members reveal they started English lessons, and Noah jokes that as the “cheese and butter” member, he is annoyed Eunho speaks English so well",
+    "keywords": [
+     "English lessons",
+     "cheese and butter",
+     "free conversation",
+     "English fluency"
+    ],
+    "queries": [
+     "Noah Eunho English jealousy",
+     "PLAVE English lessons"
+    ]
+   },
+   "tw": {
+    "summary": "成員透露已開始上英文課，諾亞說自己身為「起司奶油」擔當，卻看銀虎英文講太好而有點不甘心",
+    "keywords": [
+     "英文課",
+     "起司奶油",
+     "自由會話",
+     "英文流利"
+    ],
+    "queries": [
+     "諾亞 銀虎 英文吃醋",
+     "PLAVE 英文課"
+    ]
+   }
+  },
+  {
+   "start": 1144,
+   "ko": "금발 파란 눈이라 영어가 어울린다는 노아에게 예준이 프랑스어가 어울린다고 하자 뚜레주르와 주뗌므가 나온다",
+   "ja": {
+    "summary": "金髪青い目で英語が似合うと言うノアにイェジュンはフランス語も似合うと返し、トゥーレジュールやジュテームが飛び出す",
+    "keywords": [
+     "フランス語",
+     "Bonjour",
+     "Tous les Jours",
+     "Je t’aime",
+     "金髪青い目"
+    ],
+    "queries": [
+     "ノア フランス語 Bonjour",
+     "イェジュン ノア Tous les Jours"
+    ]
+   },
+   "en": {
+    "summary": "Noah says his blond hair and blue eyes suit English; Yejun suggests French, prompting “Tous les Jours” and “Je t’aime”",
+    "keywords": [
+     "French",
+     "Bonjour",
+     "Tous les Jours",
+     "Je t’aime",
+     "blond hair blue eyes"
+    ],
+    "queries": [
+     "Noah French Bonjour",
+     "Yejun Noah Tous les Jours"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說金髮藍眼看起來很適合英文，藝俊說法文也適合，接著大家說起Tous les Jours和Je t’aime",
+    "keywords": [
+     "法文",
+     "Bonjour",
+     "Tous les Jours",
+     "Je t’aime",
+     "金髮藍眼"
+    ],
+    "queries": [
+     "諾亞 法文 Bonjour",
+     "藝俊 諾亞 Tous les Jours"
+    ]
+   }
+  },
+  {
+   "start": 1206,
+   "ko": "첫 영어 수업 후 자신감이 넘친 멤버들이 프리토킹을 시도하지만 짧은 영어만 하고 아직 약하다고 인정한다",
+   "ja": {
+    "summary": "初の英語レッスンで自信がついたメンバーがフリートークに挑戦するものの、短い英語しか出ずまだ力不足だと認める",
+    "keywords": [
+     "フリートーク",
+     "英会話",
+     "初レッスン",
+     "Billboard"
+    ],
+    "queries": [
+     "イェジュン ノア 英語 フリートーク",
+     "PLAVE 英語 初レッスン"
+    ]
+   },
+   "en": {
+    "summary": "Feeling confident after their first English lesson, the members attempt free conversation but only manage short phrases and admit they still need practice",
+    "keywords": [
+     "free conversation",
+     "English speaking",
+     "first lesson",
+     "Billboard"
+    ],
+    "queries": [
+     "Yejun Noah English free conversation",
+     "PLAVE first English lesson"
+    ]
+   },
+   "tw": {
+    "summary": "上完第一次英文課後成員們充滿自信地嘗試自由會話，卻只能講幾句簡短英文，最後承認還不夠熟練",
+    "keywords": [
+     "自由會話",
+     "英文口說",
+     "第一堂課",
+     "Billboard"
+    ],
+    "queries": [
+     "藝俊 諾亞 英文 自由會話",
+     "PLAVE 第一堂英文課"
+    ]
+   }
+  },
+  {
+   "start": 1286,
+   "ko": "근황을 전하며 예준이 이번 컴백 준비가 원기옥 같다며 플리들에게 각오하라고 자신감을 보인다",
+   "ja": {
+    "summary": "近況を話す中でイェジュンが今回のカムバ準備は『ドラゴンボール』の元気玉のようだと例え、PLLIに覚悟してと自信を見せる",
+    "keywords": [
+     "カムバ",
+     "元気玉",
+     "ドラゴンボール",
+     "自信"
+    ],
+    "queries": [
+     "イェジュン カムバ 元気玉",
+     "PLAVE PLLI 覚悟"
+    ]
+   },
+   "en": {
+    "summary": "Discussing recent activities, Yejun compares comeback preparations to a Spirit Bomb from Dragon Ball and confidently tells PLLI to brace themselves",
+    "keywords": [
+     "comeback",
+     "Spirit Bomb",
+     "Dragon Ball",
+     "confidence"
+    ],
+    "queries": [
+     "Yejun comeback Spirit Bomb",
+     "PLAVE PLLI brace yourselves"
+    ]
+   },
+   "tw": {
+    "summary": "聊近況時藝俊把這次回歸準備比喻成《七龍珠》的元氣彈，自信地要PLLI做好心理準備",
+    "keywords": [
+     "回歸",
+     "元氣彈",
+     "七龍珠",
+     "自信"
+    ],
+    "queries": [
+     "藝俊 回歸 元氣彈",
+     "PLAVE PLLI 做好準備"
+    ]
+   }
+  },
+  {
+   "start": 1464,
+   "ko": "뮤지컬의 밤을 공개하며 밤비가 은호와 레베카를 보러 갔던 경험을 말하고 현장에서 들리는 보컬을 칭찬한다",
+   "ja": {
+    "summary": "ミュージカルの夜を発表し、バンビがウノと『レベッカ』を観に行った経験を話し、劇場で聴く生のボーカルを称賛する",
+    "keywords": [
+     "ミュージカルの夜",
+     "レベッカ",
+     "劇場",
+     "生歌"
+    ],
+    "queries": [
+     "バンビ ウノ レベッカ",
+     "PLAVE ミュージカルの夜"
+    ]
+   },
+   "en": {
+    "summary": "Introducing Musical Night, Bamby recalls watching “Rebecca” with Eunho and praises the live vocals heard in the theatre",
+    "keywords": [
+     "Musical Night",
+     "Rebecca",
+     "theatre",
+     "live vocals"
+    ],
+    "queries": [
+     "Bamby Eunho Rebecca",
+     "PLAVE Musical Night"
+    ]
+   },
+   "tw": {
+    "summary": "公開音樂劇之夜的企劃時，斑比分享和銀虎一起看《Rebecca》的經驗，盛讚劇場現場聽到的歌聲",
+    "keywords": [
+     "音樂劇之夜",
+     "Rebecca",
+     "劇場",
+     "現場歌聲"
+    ],
+    "queries": [
+     "斑比 銀虎 Rebecca",
+     "PLAVE 音樂劇之夜"
+    ]
+   }
+  },
+  {
+   "start": 1587,
+   "ko": "멤버들이 턴을 돌며 블랙 의상으로 갈아입고 서포트 받은 커스텀 인이어를 자랑하며 감사 인사를 전한다",
+   "ja": {
+    "summary": "メンバーがターンして黒い衣装に着替え、ファンのサポートでもらったカスタムイヤーモニターを見せて感謝を伝える",
+    "keywords": [
+     "衣装チェンジ",
+     "黒スーツ",
+     "カスタムイヤーモニター",
+     "サポート"
+    ],
+    "queries": [
+     "PLAVE カスタムイヤーモニター 感謝",
+     "PLAVE 黒衣装 ターン"
+    ]
+   },
+   "en": {
+    "summary": "The members spin to change into black outfits, show off their custom in-ear monitors received through fan support, and express their thanks",
+    "keywords": [
+     "outfit change",
+     "black suits",
+     "custom in-ear monitors",
+     "fan support"
+    ],
+    "queries": [
+     "PLAVE custom in-ear monitors thanks",
+     "PLAVE black outfit spin"
+    ]
+   },
+   "tw": {
+    "summary": "成員們轉身換上黑色服裝，展示粉絲應援送的客製化耳內監聽耳機，並向大家表達感謝",
+    "keywords": [
+     "換裝",
+     "黑色西裝",
+     "客製化耳內監聽耳機",
+     "應援"
+    ],
+    "queries": [
+     "PLAVE 客製化監聽耳機 感謝",
+     "PLAVE 黑色服裝 轉身"
+    ]
+   }
+  },
+  {
+   "start": 1662,
+   "ko": "뮤지컬 도전 의향을 묻는 대화에서 노아가 즉석에서 대사 연기를 선보이며 노래하는 일이라면 좋다고 한다",
+   "ja": {
+    "summary": "ミュージカル俳優に挑戦したいか話し合う中、ノアが即興で台詞を演じ、歌う仕事ならぜひやってみたいと話す",
+    "keywords": [
+     "ミュージカル俳優",
+     "即興演技",
+     "台詞",
+     "43歳"
+    ],
+    "queries": [
+     "ノア ミュージカル 即興演技",
+     "ノア ミュージカル 挑戦"
+    ]
+   },
+   "en": {
+    "summary": "During a discussion about trying musical theatre, Noah acts out a line on the spot and says he would enjoy work that involves singing",
+    "keywords": [
+     "musical theatre actor",
+     "improvised acting",
+     "dialogue",
+     "age 43"
+    ],
+    "queries": [
+     "Noah musical improvised acting",
+     "Noah musical theatre challenge"
+    ]
+   },
+   "tw": {
+    "summary": "討論是否想挑戰當音樂劇演員時，諾亞即興表演台詞，表示只要是唱歌相關的工作都很喜歡",
+    "keywords": [
+     "音樂劇演員",
+     "即興演技",
+     "台詞",
+     "43歲"
+    ],
+    "queries": [
+     "諾亞 音樂劇 即興演技",
+     "諾亞 挑戰音樂劇"
+    ]
+   }
+  },
+  {
+   "start": 1923,
+   "ko": "첫 무대 밤비가 최대표의 시대라는 의미로 노트르담 드 파리의 대성당들의 시대를 소개한다",
+   "ja": {
+    "summary": "最初の舞台でバンビがチェ代表の時代という意味を込め、『ノートルダム・ド・パリ』の「カテドラルの時代」を紹介する",
+    "keywords": [
+     "カテドラルの時代",
+     "Le Temps des cathédrales",
+     "ノートルダム・ド・パリ",
+     "代表の時代",
+     "43歳"
+    ],
+    "queries": [
+     "バンビ カテドラルの時代 紹介",
+     "バンビ チェ代表の時代"
+    ]
+   },
+   "en": {
+    "summary": "For the first performance, Bamby introduces “The Age of the Cathedrals” from Notre-Dame de Paris, joking it signifies the era of CEO Chae",
+    "keywords": [
+     "The Age of the Cathedrals",
+     "Le Temps des cathédrales",
+     "Notre-Dame de Paris",
+     "CEO era",
+     "age 43"
+    ],
+    "queries": [
+     "Bamby Age of the Cathedrals introduction",
+     "Bamby CEO Chae era"
+    ]
+   },
+   "tw": {
+    "summary": "第一個舞台由斑比介紹《鐘樓怪人》的〈大教堂時代〉，寓意「蔡代表的時代」也將到來",
+    "keywords": [
+     "大教堂時代",
+     "Le Temps des cathédrales",
+     "鐘樓怪人",
+     "代表的時代",
+     "43歲"
+    ],
+    "queries": [
+     "斑比 大教堂時代 介紹",
+     "斑比 蔡代表的時代"
+    ]
+   }
+  },
+  {
+   "start": 2152,
+   "ko": "밤비가 뮤지컬 노트르담 드 파리의 넘버 대성당들의 시대를 진지하고 파워풀하게 열창한다",
+   "ja": {
+    "summary": "バンビがミュージカル『ノートルダム・ド・パリ』の楽曲「カテドラルの時代」を真剣かつ力強い歌声で熱唱する",
+    "keywords": [
+     "カテドラルの時代",
+     "Le Temps des cathédrales",
+     "ノートルダム・ド・パリ",
+     "力強い歌声",
+     "低音"
+    ],
+    "queries": [
+     "バンビ カテドラルの時代 生歌",
+     "バンビ ミュージカル 舞台"
+    ]
+   },
+   "en": {
+    "summary": "Bamby delivers a serious and powerful performance of “The Age of the Cathedrals” from the musical Notre-Dame de Paris",
+    "keywords": [
+     "The Age of the Cathedrals",
+     "Le Temps des cathédrales",
+     "Notre-Dame de Paris",
+     "powerful vocals",
+     "lower register"
+    ],
+    "queries": [
+     "Bamby Age of the Cathedrals live",
+     "Bamby musical performance"
+    ]
+   },
+   "tw": {
+    "summary": "斑比認真且充滿力量地演唱音樂劇《鐘樓怪人》選曲〈大教堂時代〉，展現渾厚歌聲",
+    "keywords": [
+     "大教堂時代",
+     "Le Temps des cathédrales",
+     "鐘樓怪人",
+     "有力歌聲",
+     "低音"
+    ],
+    "queries": [
+     "斑比 大教堂時代 現場演唱",
+     "斑比 音樂劇舞台"
+    ]
+   }
+  },
+  {
+   "start": 2285,
+   "ko": "밤비의 무대가 끝나자 노아가 소년 같던 목소리가 갑자기 잘생겨졌다며 공짜로 보고 있을 수가 없다고 한다",
+   "ja": {
+    "summary": "バンビの舞台が終わるとノアが少年のようだった声が急にイケメンになったと絶賛し、無料で観ていられないと話す",
+    "keywords": [
+     "少年の声",
+     "大人っぽい声",
+     "無料観覧",
+     "ミュージカル"
+    ],
+    "queries": [
+     "ノア バンビ 少年の声",
+     "バンビ カテドラルの時代 感想"
+    ]
+   },
+   "en": {
+    "summary": "After Bamby’s performance, Noah says his boyish voice suddenly became handsome and marvels that he cannot simply watch such a performance for free",
+    "keywords": [
+     "boyish voice",
+     "mature voice",
+     "free performance",
+     "musical theatre"
+    ],
+    "queries": [
+     "Noah Bamby boyish voice",
+     "Bamby Age of the Cathedrals reaction"
+    ]
+   },
+   "tw": {
+    "summary": "斑比表演結束後，諾亞大讚原本像少年的聲音突然變帥了，說這種演出實在不能免費看",
+    "keywords": [
+     "少年感嗓音",
+     "成熟嗓音",
+     "免費觀賞",
+     "音樂劇"
+    ],
+    "queries": [
+     "諾亞 斑比 少年嗓音",
+     "斑比 大教堂時代 反應"
+    ]
+   }
+  },
+  {
+   "start": 2434,
+   "ko": "예준이 프랑켄슈타인의 너의 꿈속에서를 소개하자 노아가 너의 꿈속에 그녀라고 잘못 말해 웃음을 준다",
+   "ja": {
+    "summary": "イェジュンが『フランケンシュタイン』の「君の夢の中で」を紹介すると、ノアが「君の夢の中の彼女」と言い間違えて笑わせる",
+    "keywords": [
+     "フランケンシュタイン",
+     "君の夢の中で",
+     "君の夢の中の彼女",
+     "言い間違い"
+    ],
+    "queries": [
+     "ノア 君の夢の中の彼女",
+     "イェジュン フランケンシュタイン 曲紹介"
+    ]
+   },
+   "en": {
+    "summary": "Yejun introduces “In Your Dreams” from Frankenstein, and Noah misstates it as “She in Your Dreams”, making everyone laugh",
+    "keywords": [
+     "Frankenstein",
+     "In Your Dreams",
+     "She in Your Dreams",
+     "title mix-up"
+    ],
+    "queries": [
+     "Noah She in Your Dreams",
+     "Yejun Frankenstein song introduction"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊介紹《科學怪人》的〈在你的夢裡〉，諾亞卻口誤說成〈你夢裡的她〉，逗笑大家",
+    "keywords": [
+     "科學怪人",
+     "在你的夢裡",
+     "你夢裡的她",
+     "歌名口誤"
+    ],
+    "queries": [
+     "諾亞 你夢裡的她",
+     "藝俊 科學怪人 歌曲介紹"
+    ]
+   }
+  },
+  {
+   "start": 2564,
+   "ko": "예준이 뮤지컬 프랑켄슈타인의 넘버 너의 꿈속에서를 압도적인 성량과 감정선으로 열창한다",
+   "ja": {
+    "summary": "イェジュンがミュージカル『フランケンシュタイン』の楽曲「君の夢の中で」を、圧倒的な声量と豊かな感情表現で熱唱する",
+    "keywords": [
+     "君の夢の中で",
+     "フランケンシュタイン",
+     "声量",
+     "感情表現"
+    ],
+    "queries": [
+     "イェジュン 君の夢の中で 生歌",
+     "イェジュン ミュージカル 舞台"
+    ]
+   },
+   "en": {
+    "summary": "Yejun performs “In Your Dreams” from the musical Frankenstein with impressive vocal power and expressive emotion",
+    "keywords": [
+     "In Your Dreams",
+     "Frankenstein",
+     "vocal power",
+     "emotional expression"
+    ],
+    "queries": [
+     "Yejun In Your Dreams live",
+     "Yejun musical performance"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊以驚人的音量和充沛情感演唱音樂劇《科學怪人》選曲〈在你的夢裡〉",
+    "keywords": [
+     "在你的夢裡",
+     "科學怪人",
+     "音量",
+     "情感表現"
+    ],
+    "queries": [
+     "藝俊 在你的夢裡 現場演唱",
+     "藝俊 音樂劇舞台"
+    ]
+   }
+  },
+  {
+   "start": 2818,
+   "ko": "예준의 무대에 노아가 디즈니 동화를 보는 기분이었다며 채팅창도 난리 났고 당장 뮤지컬계로 보내야 한다고 극찬한다",
+   "ja": {
+    "summary": "イェジュンの歌にノアがディズニーの童話を見ているようだったと絶賛し、コメント欄も盛り上がり今すぐミュージカル界に送るべきだと言う",
+    "keywords": [
+     "ディズニー童話",
+     "声量",
+     "ミュージカル",
+     "スピーカー"
+    ],
+    "queries": [
+     "ノア イェジュン ディズニー",
+     "イェジュン 君の夢の中で 反応"
+    ]
+   },
+   "en": {
+    "summary": "Noah praises Yejun’s performance as like watching a Disney fairy tale; comments erupt, and he says Yejun should enter musical theatre immediately",
+    "keywords": [
+     "Disney fairy tale",
+     "vocal power",
+     "musical theatre",
+     "speaker"
+    ],
+    "queries": [
+     "Noah Yejun Disney fairy tale",
+     "Yejun In Your Dreams reaction"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊表演後諾亞盛讚像看了一部迪士尼童話，留言區也沸騰了，直呼應該立即送他去音樂劇界",
+    "keywords": [
+     "迪士尼童話",
+     "音量",
+     "音樂劇",
+     "喇叭"
+    ],
+    "queries": [
+     "諾亞 藝俊 迪士尼童話",
+     "藝俊 在你的夢裡 反應"
+    ]
+   }
+  },
+  {
+   "start": 3026,
+   "ko": "감기가 나아 오랜만에 노래하는 노아가 지킬 앤 하이드의 유명한 넘버 지금 이 순간을 소개한다",
+   "ja": {
+    "summary": "風邪から回復して久々に歌うノアが、『ジキル＆ハイド』の有名なミュージカルナンバー「時が来た」を紹介する",
+    "keywords": [
+     "ジキル＆ハイド",
+     "時が来た",
+     "風邪から回復",
+     "ミュージカル"
+    ],
+    "queries": [
+     "ノア 時が来た 曲紹介",
+     "ノア ジキル＆ハイド"
+    ]
+   },
+   "en": {
+    "summary": "Noah, singing again after recovering from a cold, introduces the famous number “This Is the Moment” from the musical Jekyll & Hyde",
+    "keywords": [
+     "Jekyll & Hyde",
+     "This Is the Moment",
+     "cold recovery",
+     "musical theatre"
+    ],
+    "queries": [
+     "Noah This Is the Moment introduction",
+     "Noah Jekyll & Hyde"
+    ]
+   },
+   "tw": {
+    "summary": "感冒痊癒後久違唱歌的諾亞，介紹音樂劇《變身怪醫》的知名選曲〈This Is the Moment〉",
+    "keywords": [
+     "變身怪醫",
+     "This Is the Moment",
+     "感冒痊癒",
+     "音樂劇"
+    ],
+    "queries": [
+     "諾亞 This Is the Moment 介紹",
+     "諾亞 變身怪醫"
+    ]
+   }
+  },
+  {
+   "start": 3108,
+   "ko": "노아가 뮤지컬 지킬 앤 하이드의 지금 이 순간을 폭풍 성량과 긴 고음으로 열창한다",
+   "ja": {
+    "summary": "ノアがミュージカル『ジキル＆ハイド』の「時が来た」を、爆発的な声量と長く伸ばす高音で力強く熱唱する",
+    "keywords": [
+     "時が来た",
+     "ジキル＆ハイド",
+     "高音",
+     "ロングトーン",
+     "声量"
+    ],
+    "queries": [
+     "ノア 時が来た 生歌",
+     "ノア ミュージカル 高音"
+    ]
+   },
+   "en": {
+    "summary": "Noah delivers a powerful rendition of “This Is the Moment” from Jekyll & Hyde, with explosive vocal power and sustained high notes",
+    "keywords": [
+     "This Is the Moment",
+     "Jekyll & Hyde",
+     "high notes",
+     "sustained notes",
+     "vocal power"
+    ],
+    "queries": [
+     "Noah This Is the Moment live",
+     "Noah musical high notes"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞以爆發力十足的歌聲與延長高音，熱唱音樂劇《變身怪醫》的〈This Is the Moment〉",
+    "keywords": [
+     "變身怪醫",
+     "This Is the Moment",
+     "高音",
+     "長音",
+     "音量"
+    ],
+    "queries": [
+     "諾亞 This Is the Moment 現場演唱",
+     "諾亞 音樂劇 高音"
+    ]
+   }
+  },
+  {
+   "start": 3290,
+   "ko": "열창 후 어지럽다는 노아가 마지막에 뒤돌아 연주자들을 보며 지휘하는 퍼포먼스를 따라 했다고 설명한다",
+   "ja": {
+    "summary": "熱唱後に目が回ると話すノアが、最後に後ろを向いて演奏者たちを見ながら指揮するような演出をまねたと説明する",
+    "keywords": [
+     "めまい",
+     "指揮",
+     "演奏者",
+     "パフォーマンス",
+     "10秒"
+    ],
+    "queries": [
+     "ノア 時が来た めまい",
+     "ノア 指揮 パフォーマンス"
+    ]
+   },
+   "en": {
+    "summary": "Feeling dizzy after his performance, Noah explains he copied the ending gesture of turning toward the musicians as if conducting them",
+    "keywords": [
+     "dizziness",
+     "conducting",
+     "musicians",
+     "performance gesture",
+     "ten seconds"
+    ],
+    "queries": [
+     "Noah This Is the Moment dizziness",
+     "Noah conducting performance"
+    ]
+   },
+   "tw": {
+    "summary": "熱唱後諾亞說自己頭暈，解釋最後轉身望向樂手、像在指揮的表演動作是參考原舞台模仿的",
+    "keywords": [
+     "頭暈",
+     "指揮",
+     "樂手",
+     "表演動作",
+     "10秒"
+    ],
+    "queries": [
+     "諾亞 This Is the Moment 頭暈",
+     "諾亞 指揮表演"
+    ]
+   }
+  },
+  {
+   "start": 3462,
+   "ko": "예준이 2024년에는 뮤지컬뿐만 아니라 재즈, 락, 힙합 등 여러 테마로 미니콘서트를 열겠다고 예고한다",
+   "ja": {
+    "summary": "イェジュンは2024年にはミュージカルだけでなく、ジャズやロック、ヒップホップなど様々なテーマのミニコンサートを開くと予告する",
+    "keywords": [
+     "ミニコンサート",
+     "2024年",
+     "ジャズ",
+     "ロック",
+     "ヒップホップ",
+     "R&B"
+    ],
+    "queries": [
+     "イェジュン 2024 ミニコンサート",
+     "PLAVE ヒップホップフェス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun announces plans for 2024 mini concerts with different themes, including musical theatre, jazz, rock, and hip-hop",
+    "keywords": [
+     "mini concerts",
+     "2024",
+     "jazz",
+     "rock",
+     "hip-hop",
+     "R&B"
+    ],
+    "queries": [
+     "Yejun 2024 mini concerts",
+     "PLAVE hip-hop festival"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊預告2024年不只音樂劇，也會推出爵士、搖滾、嘻哈等不同主題的迷你演唱會",
+    "keywords": [
+     "迷你演唱會",
+     "2024年",
+     "爵士",
+     "搖滾",
+     "嘻哈",
+     "R&B"
+    ],
+    "queries": [
+     "藝俊 2024 迷你演唱會",
+     "PLAVE 嘻哈音樂節"
+    ]
+   }
+  },
+  {
+   "start": 3560,
+   "ko": "다음 콘텐츠 볼링 게임을 앞두고 노아가 은호와 하민의 실력을 지적하며 180점 자신감을 내비친다",
+   "ja": {
+    "summary": "次のボウリングゲームを前にノアがウノとハミンの実力を指摘し、ハミンは106点、自分なら180点も狙えると自信を見せる",
+    "keywords": [
+     "ボウリング",
+     "106点",
+     "180点",
+     "投球フォーム",
+     "スコア"
+    ],
+    "queries": [
+     "ノア ハミン ボウリング 106点",
+     "ノア ボウリング 180点"
+    ]
+   },
+   "en": {
+    "summary": "Before bowling, Noah criticises Eunho and Hamin’s skills, mentioning Hamin’s 106 points and confidently claiming he might be able to score 180",
+    "keywords": [
+     "bowling",
+     "106 points",
+     "180 points",
+     "bowling form",
+     "score"
+    ],
+    "queries": [
+     "Noah Hamin bowling 106 points",
+     "Noah bowling 180 points"
+    ]
+   },
+   "tw": {
+    "summary": "保齡球遊戲開始前，諾亞點評銀虎和河玟的實力，提到河玟只有106分，自信自己有機會拿180分",
+    "keywords": [
+     "保齡球",
+     "106分",
+     "180分",
+     "投球姿勢",
+     "分數"
+    ],
+    "queries": [
+     "諾亞 河玟 保齡球106分",
+     "諾亞 保齡球180分"
+    ]
+   }
+  },
+  {
+   "start": 3912,
+   "ko": "밤비의 차례에 노아가 또랑으로 가라며 장난을 치고 예준이 시간 끌기 기술이라며 놀린다",
+   "ja": {
+    "summary": "バンビの番にノアがガターに落ちろといたずらっぽく言い、イェジュンも時間稼ぎの技だとからかう",
+    "keywords": [
+     "ガター",
+     "時間稼ぎ",
+     "ボウリング",
+     "投球"
+    ],
+    "queries": [
+     "ノア バンビ ガター",
+     "イェジュン バンビ 時間稼ぎ"
+    ]
+   },
+   "en": {
+    "summary": "On Bamby’s turn, Noah jokingly tells him to hit the gutter, and Yejun teases that he is using a time-wasting technique",
+    "keywords": [
+     "gutter",
+     "time-wasting technique",
+     "bowling",
+     "throw"
+    ],
+    "queries": [
+     "Noah Bamby gutter",
+     "Yejun Bamby time-wasting"
+    ]
+   },
+   "tw": {
+    "summary": "輪到斑比投球時，諾亞鬧著叫他洗溝，藝俊也調侃這是故意拖延時間的技巧",
+    "keywords": [
+     "洗溝",
+     "拖延時間",
+     "保齡球",
+     "投球"
+    ],
+    "queries": [
+     "諾亞 斑比 洗溝",
+     "藝俊 斑比 拖延時間"
+    ]
+   }
+  },
+  {
+   "start": 4184,
+   "ko": "예능으로 치자는 노아와 달리 예준이 진지하게 치겠다고 선언하자 멤버들이 웃음을 터뜨린다",
+   "ja": {
+    "summary": "バラエティだから面白く投げようと言うノアに対してイェジュンが真剣に投げると宣言し、メンバーが笑い出す",
+    "keywords": [
+     "バラエティ",
+     "真剣勝負",
+     "ボウリング",
+     "牽制"
+    ],
+    "queries": [
+     "イェジュン ボウリング 真剣",
+     "ノア バラエティ 脱落"
+    ]
+   },
+   "en": {
+    "summary": "Noah says bowling should be entertaining for the show, but Yejun declares he will play seriously instead, making the members laugh",
+    "keywords": [
+     "variety show",
+     "serious competition",
+     "bowling",
+     "rivalry"
+    ],
+    "queries": [
+     "Yejun serious bowling",
+     "Noah variety show elimination"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說保齡球是綜藝應該搞笑地玩，藝俊卻宣告自己要認真打，讓成員們笑了出來",
+    "keywords": [
+     "綜藝",
+     "認真比賽",
+     "保齡球",
+     "互相牽制"
+    ],
+    "queries": [
+     "藝俊 保齡球 認真打",
+     "諾亞 綜藝 淘汰"
+    ]
+   }
+  },
+  {
+   "start": 4924,
+   "ko": "마지막 턴에서 치열한 접전 끝에 노아가 역전승으로 1등을 차지하며 예준의 이전 기록 이야기를 나눈다",
+   "ja": {
+    "summary": "最後のターンで接戦を繰り広げた末、ノアが逆転して一位になり、イェジュンの過去の168点の記録について話す",
+    "keywords": [
+     "逆転勝利",
+     "一位",
+     "ボウリング",
+     "168点",
+     "記録"
+    ],
+    "queries": [
+     "ノア ボウリング 逆転 一位",
+     "イェジュン ボウリング 168点"
+    ]
+   },
+   "en": {
+    "summary": "After a close final turn, Noah comes from behind to take first place, and they discuss Yejun’s previous bowling record of 168 points",
+    "keywords": [
+     "comeback victory",
+     "first place",
+     "bowling",
+     "168 points",
+     "record"
+    ],
+    "queries": [
+     "Noah bowling comeback first place",
+     "Yejun bowling 168 points"
+    ]
+   },
+   "tw": {
+    "summary": "最後一輪經過激烈拉鋸，諾亞逆轉獲得第一名，大家聊起藝俊之前拿下168分的紀錄",
+    "keywords": [
+     "逆轉勝",
+     "第一名",
+     "保齡球",
+     "168分",
+     "紀錄"
+    ],
+    "queries": [
+     "諾亞 保齡球 逆轉第一",
+     "藝俊 保齡球168分"
+    ]
+   }
+  },
+  {
+   "start": 5170,
+   "ko": "장애물 볼링 중 은호의 기운을 받던 노아가 제스처 오류로 공이 그냥 굴러가 영핀이 되자 억울해한다",
+   "ja": {
+    "summary": "障害物ボウリングでウノの力をもらおうとしたノアが、ジェスチャー認識の誤作動でボールが転がり0本になって悔しがる",
+    "keywords": [
+     "障害物ボウリング",
+     "ジェスチャー認識",
+     "誤作動",
+     "0本"
+    ],
+    "queries": [
+     "ノア ボウリング 0本",
+     "ノア ジェスチャー 投げてない"
+    ]
+   },
+   "en": {
+    "summary": "During obstacle bowling, Noah asks Eunho for energy but a gesture recognition glitch rolls his ball for zero pins, leaving him indignant",
+    "keywords": [
+     "obstacle bowling",
+     "gesture recognition",
+     "glitch",
+     "zero pins"
+    ],
+    "queries": [
+     "Noah obstacle bowling zero pins",
+     "Noah didn’t throw gesture"
+    ]
+   },
+   "tw": {
+    "summary": "障礙保齡球中諾亞想借銀虎的力量，結果動作辨識出錯導致球自行滾出、0支球瓶，讓他喊冤",
+    "keywords": [
+     "障礙保齡球",
+     "動作辨識",
+     "判定錯誤",
+     "0支球瓶"
+    ],
+    "queries": [
+     "諾亞 保齡球0支球瓶",
+     "諾亞 動作誤判 沒投"
+    ]
+   }
+  },
+  {
+   "start": 5496,
+   "ko": "채팅을 보던 멤버들이 은호에게 위버스 답장과 랩 이야기, 끝나고 소고기 먹냐는 질문으로 티키타카한다",
+   "ja": {
+    "summary": "コメントを見ながらメンバーがウノのWeverse返信やラップの話、配信後に牛肉を食べるかという質問で軽快にやり取りする",
+    "keywords": [
+     "Weverse",
+     "返信",
+     "ラップ",
+     "牛肉",
+     "配信後の食事"
+    ],
+    "queries": [
+     "ノア ウノ ラップ",
+     "イェジュン 牛肉 食べる"
+    ]
+   },
+   "en": {
+    "summary": "The members banter with Eunho in the comments about a Weverse reply, rapping, and whether they will eat beef after the stream",
+    "keywords": [
+     "Weverse",
+     "reply",
+     "rap",
+     "beef",
+     "post-stream meal"
+    ],
+    "queries": [
+     "Noah Eunho rap",
+     "Yejun beef after stream"
+    ]
+   },
+   "tw": {
+    "summary": "成員們看留言時和銀虎來回吐槽Weverse回覆、饒舌及直播結束後是否要去吃牛肉",
+    "keywords": [
+     "Weverse",
+     "回覆",
+     "饒舌",
+     "牛肉",
+     "直播後聚餐"
+    ],
+    "queries": [
+     "諾亞 銀虎 饒舌",
+     "藝俊 結束吃牛肉"
+    ]
+   }
+  },
+  {
+   "start": 5818,
+   "ko": "밤비가 어려운 볼링 코스에서 길이 보인다며 공을 멋지게 보내자 노아가 앞사람을 다 보고 치니 제일 유리하다고 한다",
+   "ja": {
+    "summary": "難しいボウリングコースでバンビが道が見えると宣言して見事に投球すると、ノアが前の人のデータを見たから一番有利だと言う",
+    "keywords": [
+     "道が見える",
+     "データ",
+     "ボウリング",
+     "障害物コース"
+    ],
+    "queries": [
+     "バンビ 道が見える",
+     "ノア バンビ データ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he sees a path through a tricky bowling course and makes an impressive throw; Noah argues he has the advantage of seeing earlier attempts",
+    "keywords": [
+     "seeing the path",
+     "data",
+     "bowling",
+     "obstacle course"
+    ],
+    "queries": [
+     "Bamby seeing the path",
+     "Noah Bamby bowling data"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在高難度保齡球關卡說自己看得見路並漂亮投球，諾亞說他先看過前面的人累積數據，所以最有利",
+    "keywords": [
+     "看得見路",
+     "數據",
+     "保齡球",
+     "障礙關卡"
+    ],
+    "queries": [
+     "斑比 看得見路",
+     "諾亞 斑比 保齡球數據"
+    ]
+   }
+  },
+  {
+   "start": 6256,
+   "ko": "최대표 자격을 걸고 밤비가 스트라이크에 성공하자 못 쳤으면 최사원으로 강등시키려 했다고 놀린다",
+   "ja": {
+    "summary": "チェ代表の資格を賭けてバンビがストライクを決めると、失敗していたらチェ社員に降格するつもりだったとからかわれる",
+    "keywords": [
+     "代表資格",
+     "社員に降格",
+     "ストライク",
+     "ボウリング"
+    ],
+    "queries": [
+     "バンビ チェ代表 チェ社員",
+     "ノア バンビ ストライク"
+    ]
+   },
+   "en": {
+    "summary": "Bamby strikes with his CEO title at stake, and the members joke that they would have demoted him to Employee Chae if he failed",
+    "keywords": [
+     "CEO qualification",
+     "demotion",
+     "strike",
+     "bowling"
+    ],
+    "queries": [
+     "Bamby CEO Chae Employee Chae",
+     "Noah Bamby strike"
+    ]
+   },
+   "tw": {
+    "summary": "斑比以代表資格為賭注成功打出全倒，其他人笑稱如果沒打中，就要把他降級成「蔡職員」",
+    "keywords": [
+     "代表資格",
+     "降級",
+     "全倒",
+     "保齡球"
+    ],
+    "queries": [
+     "斑比 蔡代表 蔡職員",
+     "諾亞 斑比 全倒"
+    ]
+   }
+  },
+  {
+   "start": 6334,
+   "ko": "기계 고장 탓을 하는 노아에게 장인은 장비를 탓하지 않는다고 놀린 뒤 밤비의 장애물 볼링 1등이 확정된다",
+   "ja": {
+    "summary": "機械の故障を理由にするノアに職人は道具のせいにしないとからかい、バンビの障害物ボウリング一位が確定する",
+    "keywords": [
+     "機械の故障",
+     "道具のせい",
+     "ラグ",
+     "障害物ボウリング",
+     "一位"
+    ],
+    "queries": [
+     "ノア ボウリング 機械故障",
+     "バンビ 障害物ボウリング 一位"
+    ]
+   },
+   "en": {
+    "summary": "Noah blames a machine glitch and gets teased that masters don’t blame their equipment; Bamby is confirmed as the obstacle bowling winner",
+    "keywords": [
+     "machine glitch",
+     "blaming equipment",
+     "lag",
+     "obstacle bowling",
+     "first place"
+    ],
+    "queries": [
+     "Noah bowling machine glitch",
+     "Bamby obstacle bowling first place"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把失誤怪在機器故障上，被吐槽高手不會怪裝備，隨後確定斑比拿下障礙保齡球第一名",
+    "keywords": [
+     "機器故障",
+     "怪裝備",
+     "延遲",
+     "障礙保齡球",
+     "第一名"
+    ],
+    "queries": [
+     "諾亞 保齡球 機器故障",
+     "斑比 障礙保齡球第一"
+    ]
+   }
+  },
+  {
+   "start": 6452,
+   "ko": "뮤지컬 의상으로 갈아입고 캡처 타임을 진행하다가 노아가 멋있는 표정에 눈 경련이 온다며 웃는다",
+   "ja": {
+    "summary": "ミュージカル衣装に着替えて撮影タイムをする中、ノアが格好いい表情を作りすぎて目がけいれんすると笑う",
+    "keywords": [
+     "撮影タイム",
+     "ミュージカルポーズ",
+     "目のけいれん",
+     "格好いい表情"
+    ],
+    "queries": [
+     "ノア 撮影タイム 目のけいれん",
+     "PLAVE ミュージカル 撮影"
+    ]
+   },
+   "en": {
+    "summary": "The members change into musical outfits for screenshot time, and Noah laughs that trying to look cool made his eyes twitch",
+    "keywords": [
+     "screenshot time",
+     "musical theatre pose",
+     "eye twitch",
+     "cool expression"
+    ],
+    "queries": [
+     "Noah screenshot time eye twitch",
+     "PLAVE musical screenshot time"
+    ]
+   },
+   "tw": {
+    "summary": "換上音樂劇服裝進行截圖時間時，諾亞笑說太努力擺帥氣表情，眼睛都快抽搐了",
+    "keywords": [
+     "截圖時間",
+     "音樂劇姿勢",
+     "眼睛抽搐",
+     "帥氣表情"
+    ],
+    "queries": [
+     "諾亞 截圖時間 眼睛抽搐",
+     "PLAVE 音樂劇截圖"
+    ]
+   }
+  },
+  {
+   "start": 6585,
+   "ko": "어제 올라온 커버곡 가끔 연락하던 애를 마지막 곡으로 소개하며 노아가 강제 취침 인사를 건넨다",
+   "ja": {
+    "summary": "昨日公開されたカバー曲「時々連絡していた子」（原題訳）を最後の曲として紹介し、ノアが強制就寝の挨拶をする",
+    "keywords": [
+     "時々連絡していた子",
+     "カバー曲",
+     "強制就寝",
+     "エンディング"
+    ],
+    "queries": [
+     "イェジュン 時々連絡していた子 カバー",
+     "ノア 強制就寝"
+    ]
+   },
+   "en": {
+    "summary": "They announce yesterday’s cover “Someone I Sometimes Contacted” as the closing song, and Noah gives everyone a joking mandatory bedtime greeting",
+    "keywords": [
+     "Someone I Sometimes Contacted",
+     "cover song",
+     "mandatory bedtime",
+     "ending"
+    ],
+    "queries": [
+     "Yejun Someone I Sometimes Contacted cover",
+     "Noah mandatory bedtime"
+    ]
+   },
+   "tw": {
+    "summary": "大家介紹昨天公開的翻唱曲〈偶爾聯絡的人〉為最後一首歌，諾亞還開玩笑送上強制就寢問候",
+    "keywords": [
+     "偶爾聯絡的人",
+     "翻唱曲",
+     "強制就寢",
+     "結尾"
+    ],
+    "queries": [
+     "藝俊 偶爾聯絡的人 翻唱",
+     "諾亞 強制就寢"
+    ]
+   }
+  },
+  {
+   "start": 6641,
+   "ko": "방송 후 새벽 3시에서 5시까지 스케줄이 남았다며 예전에 7시에 끝나고 다음 날 아팠던 레전드 썰을 푼다",
+   "ja": {
+    "summary": "配信後も明け方3時から5時まで予定があると話し、以前朝7時に仕事が終わり翌日に体調を崩した出来事を振り返る",
+    "keywords": [
+     "深夜スケジュール",
+     "明け方3時",
+     "明け方5時",
+     "朝7時退勤",
+     "体調不良"
+    ],
+    "queries": [
+     "PLAVE 朝7時退勤",
+     "イェジュン 翌日 体調不良"
+    ]
+   },
+   "en": {
+    "summary": "The members say work may finish between 3 and 5 a.m. and recall once finishing at 7 a.m. and feeling ill the next day",
+    "keywords": [
+     "overnight schedule",
+     "3 a.m.",
+     "5 a.m.",
+     "7 a.m. finish",
+     "feeling ill"
+    ],
+    "queries": [
+     "PLAVE 7 a.m. finish",
+     "Yejun ill next day"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說直播後的工作可能凌晨3點到5點才結束，還回想曾經忙到早上7點、隔天身體不舒服的事",
+    "keywords": [
+     "深夜行程",
+     "凌晨3點",
+     "凌晨5點",
+     "早上7點下班",
+     "身體不舒服"
+    ],
+    "queries": [
+     "PLAVE 早上7點下班",
+     "藝俊 隔天身體不舒服"
+    ]
+   }
+  },
+  {
+   "start": 6704,
+   "ko": "더 사랑하는 사람이 져주는 거라는 드립과 종이 인형 놀리기를 끝으로 아스테룸 뮤지컬의 밤 방송을 마친다",
+   "ja": {
+    "summary": "より愛している方が譲るという冗談や、ペラペラの紙人形だというからかいで、アステルムミュージカルの夜の配信を締めくくる",
+    "keywords": [
+     "愛している方が譲る",
+     "紙人形",
+     "有酸素運動",
+     "アステルム"
+    ],
+    "queries": [
+     "ノア 愛している方が譲る",
+     "PLAVE 紙人形 エンディング"
+    ]
+   },
+   "en": {
+    "summary": "They end Asterum Musical Night with jokes that whoever loves more gives in, followed by teasing about being a paper doll",
+    "keywords": [
+     "whoever loves more gives in",
+     "paper doll",
+     "cardio",
+     "Asterum"
+    ],
+    "queries": [
+     "Noah whoever loves more gives in",
+     "PLAVE paper doll ending"
+    ]
+   },
+   "tw": {
+    "summary": "大家以愛得更多的人會讓步的玩笑，還有紙片人調侃，為Asterum音樂劇之夜直播畫下句點",
+    "keywords": [
+     "愛得更多就讓步",
+     "紙片人",
+     "有氧運動",
+     "Asterum"
+    ],
+    "queries": [
+     "諾亞 愛得更多讓步",
+     "PLAVE 紙片人 結尾"
     ]
    }
   }

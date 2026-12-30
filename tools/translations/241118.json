@@ -3,6 +3,995 @@
  "date": "2024-11-18",
  "episodes": [
   {
+   "start": 413,
+   "ko": "예준이 존박의 '네 생각'을 첫 곡으로 고르고 한 소절 부르며 아침에 눈 뜨면 비밀을 생각한다고 한다",
+   "ja": {
+    "summary": "イェジュンがジョン・パクの「Thought of You」を1曲目に選び、一節歌いながら朝起きて考えることは秘密だと話す",
+    "keywords": [
+     "選曲",
+     "ジョン・パク",
+     "Thought of You",
+     "秘密"
+    ],
+    "queries": [
+     "イェジュン ジョン・パク 選曲",
+     "イェジュン 朝 秘密"
+    ]
+   },
+   "en": {
+    "summary": "Yejun picks John Park’s “Thought of You” as the first song, sings a line, and keeps what he thinks about each morning secret",
+    "keywords": [
+     "song pick",
+     "John Park",
+     "Thought of You",
+     "secret"
+    ],
+    "queries": [
+     "Yejun John Park song",
+     "Yejun morning secret"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊選John Park的〈Thought of You〉作為第一首歌，哼唱一段並說早上醒來想的事是秘密",
+    "keywords": [
+     "選曲",
+     "John Park",
+     "Thought of You",
+     "秘密"
+    ],
+    "queries": [
+     "藝俊 John Park 選曲",
+     "藝俊 早上 秘密"
+    ]
+   }
+  },
+  {
+   "start": 507,
+   "ko": "예준과 하민이 노래 나갈 동안 보여준 애교는 본 운동 전 워밍업이며 진자이 각오를 다진다고 한다",
+   "ja": {
+    "summary": "イェジュンとハミンが曲中にお披露目した愛嬌は本番前のウォーミングアップだと言い、本気で挑む覚悟を決める",
+    "keywords": [
+     "愛嬌",
+     "ウォーミングアップ",
+     "本気",
+     "覚悟"
+    ],
+    "queries": [
+     "イェジュン ハミン 愛嬌 ウォーミングアップ",
+     "ハミン プロ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin call their aegyo during the song just a warm-up before the real workout, bracing themselves to go all out",
+    "keywords": [
+     "aegyo",
+     "warm-up",
+     "serious",
+     "resolve"
+    ],
+    "queries": [
+     "Yejun Hamin aegyo warm-up",
+     "Hamin pro"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟說播歌時展現的撒嬌只是正式運動前的暖身，兩人做好了認真上場的覺悟",
+    "keywords": [
+     "撒嬌",
+     "暖身",
+     "認真",
+     "覺悟"
+    ],
+    "queries": [
+     "藝俊 河玟 撒嬌 暖身",
+     "河玟 專業"
+    ]
+   }
+  },
+  {
+   "start": 638,
+   "ko": "예준이 추위를 이기는 법으로 따뜻한 옷과 보온병 어묵국물을 추천하고 바다에 살아 한강은 못 간다고 한다",
+   "ja": {
+    "summary": "イェジュンが寒さ対策に暖かい服と水筒のおでんスープを勧め、海に住んでいるので漢江には行けないと話す",
+    "keywords": [
+     "寒さ対策",
+     "おでんスープ",
+     "海",
+     "漢江"
+    ],
+    "queries": [
+     "イェジュン 寒さ対策",
+     "イェジュン 海 漢江"
+    ]
+   },
+   "en": {
+    "summary": "Yejun recommends warm clothes and thermos fish-cake broth for the cold, joking he lives in the sea so he can’t visit the Han River",
+    "keywords": [
+     "cold weather",
+     "fish-cake broth",
+     "sea",
+     "Han River"
+    ],
+    "queries": [
+     "Yejun beat the cold",
+     "Yejun sea Han River"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊推薦穿保暖衣物和帶保溫瓶魚板湯來抗寒，還說自己住在海裡所以不能去漢江",
+    "keywords": [
+     "抗寒",
+     "魚板湯",
+     "大海",
+     "漢江"
+    ],
+    "queries": [
+     "藝俊 抗寒秘訣",
+     "藝俊 大海 漢江"
+    ]
+   }
+  },
+  {
+   "start": 720,
+   "ko": "하민이 추위를 이기는 법으로 집에 있기와 겨울바람 환기를 꼽고 이불 덮고 에어컨 키는 느낌을 좋아한다고 한다",
+   "ja": {
+    "summary": "ハミンが寒さ対策に「家から出ないこと」と冬風の換気を挙げ、布団をかぶってエアコンをつける感覚が好きだと話す",
+    "keywords": [
+     "寒さ対策",
+     "換気",
+     "冬風",
+     "インドア"
+    ],
+    "queries": [
+     "ハミン 冬 換気",
+     "ハミン 寒さ対策"
+    ]
+   },
+   "en": {
+    "summary": "Hamin beats the cold by staying home and briefly airing out the room with winter wind while wrapped in a blanket",
+    "keywords": [
+     "cold weather",
+     "ventilation",
+     "winter wind",
+     "homebody"
+    ],
+    "queries": [
+     "Hamin winter ventilation",
+     "Hamin cold tip"
+    ]
+   },
+   "tw": {
+    "summary": "河玟的抗寒秘訣是不出門和開窗通風吹冬風，他喜歡蓋棉被吹冷氣的那種感覺",
+    "keywords": [
+     "抗寒",
+     "通風",
+     "冬風",
+     "宅男"
+    ],
+    "queries": [
+     "河玟 冬天 通風",
+     "河玟 抗寒"
+    ]
+   }
+  },
+  {
+   "start": 785,
+   "ko": "예준과 하민이 겨울 국물 요리로 우동과 꽃게탕을 고르고 예준이 암꽃게와 대면대면한 사이라고 농담한다",
+   "ja": {
+    "summary": "イェジュンとハミンが冬の汁物料理にうどんとワタリガニ鍋を選び、イェジュンがメスガニとは疎遠な仲だと冗談を言う",
+    "keywords": [
+     "汁物料理",
+     "ワタリガニ鍋",
+     "メスガニ",
+     "プデチゲ"
+    ],
+    "queries": [
+     "イェジュン メスガニ 冗談",
+     "イェジュン ハミン ワタリガニ鍋"
+    ]
+   },
+   "en": {
+    "summary": "Choosing udon and crab stew for winter soups, Yejun jokes that he isn’t close with female crabs so he eats them happily",
+    "keywords": [
+     "soup",
+     "crab stew",
+     "female crab",
+     "winter food"
+    ],
+    "queries": [
+     "Yejun female crab joke",
+     "Yejun Hamin crab stew"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟選烏龍麵和花蟹湯當冬天湯品，藝俊還開玩笑說和母花蟹不熟所以吃得很開心",
+    "keywords": [
+     "湯品",
+     "花蟹湯",
+     "母花蟹",
+     "冬天美食"
+    ],
+    "queries": [
+     "藝俊 母花蟹 玩笑",
+     "藝俊 河玟 花蟹湯"
+    ]
+   }
+  },
+  {
+   "start": 945,
+   "ko": "하민이 발가락과 발바닥 모기 물린 이야기를 꺼내며 손톱 십자가는 세균 감염 때문에 안 좋다고 한다",
+   "ja": {
+    "summary": "ハミンが足の指と裏を蚊に刺された話を出し、爪で十字の跡をつけるのは細菌感染のため良くないと言う",
+    "keywords": [
+     "蚊",
+     "足の裏",
+     "十字",
+     "睡眠靴下"
+    ],
+    "queries": [
+     "ハミン 足の指 蚊",
+     "ハミン イェジュン 爪 十字"
+    ]
+   },
+   "en": {
+    "summary": "Hamin talks about getting mosquito bites on his toes and soles, warning that pressing nail crosses is bad due to bacteria",
+    "keywords": [
+     "mosquito",
+     "foot sole",
+     "nail cross",
+     "sleep socks"
+    ],
+    "queries": [
+     "Hamin toe mosquito",
+     "Hamin Yejun nail cross"
+    ]
+   },
+   "tw": {
+    "summary": "河玟聊到腳趾和腳底被蚊子叮的經驗，並提醒用指甲壓十字會因為細菌感染而不好",
+    "keywords": [
+     "蚊子",
+     "腳底",
+     "壓十字",
+     "睡眠襪"
+    ],
+    "queries": [
+     "河玟 腳趾 蚊子",
+     "河玟 藝俊 指甲十字"
+    ]
+   }
+  },
+  {
+   "start": 1075,
+   "ko": "하민이 모기가 먹은 피가 어디로 가는지 궁금해하며 배변 활동을 하냐고 예준에게 묻는다",
+   "ja": {
+    "summary": "ハミンが蚊の吸った血はどこへ行くのか気になり、排便活動もするのかとイェジュンに尋ねる",
+    "keywords": [
+     "蚊",
+     "消化",
+     "排便",
+     "好奇心"
+    ],
+    "queries": [
+     "ハミン 蚊 消化",
+     "ハミン イェジュン 蚊の血"
+    ]
+   },
+   "en": {
+    "summary": "Curious about where the blood mosquitoes drink goes, Hamin seriously asks Yejun whether mosquitoes poop",
+    "keywords": [
+     "mosquito",
+     "digestion",
+     "poop",
+     "curiosity"
+    ],
+    "queries": [
+     "Hamin mosquito digestion",
+     "Hamin Yejun mosquito"
+    ]
+   },
+   "tw": {
+    "summary": "河玟好奇蚊子吸的血去哪裡了，認真問藝俊蚊子會不會排便",
+    "keywords": [
+     "蚊子",
+     "消化",
+     "排便",
+     "好奇心"
+    ],
+    "queries": [
+     "河玟 蚊子 消化",
+     "河玟 藝俊 蚊子血"
+    ]
+   }
+  },
+  {
+   "start": 1125,
+   "ko": "예준이 모기 물린 사연에 애교 위로를 시키고 하민이 노래를 부르며 어설프게 애교를 선보인다",
+   "ja": {
+    "summary": "イェジュンが蚊に刺された便りへ愛嬌で慰めさせ、ハミンが歌いながらぎこちなく愛嬌を披露する",
+    "keywords": [
+     "愛嬌",
+     "慰め",
+     "テンション",
+     "照れ"
+    ],
+    "queries": [
+     "ハミン 愛嬌 慰め",
+     "イェジュン ハミン 愛嬌基準"
+    ]
+   },
+   "en": {
+    "summary": "Yejun makes Hamin comfort the mosquito-bite listener with aegyo, leading Hamin to sing an awkward, shy attempt",
+    "keywords": [
+     "aegyo",
+     "comfort",
+     "energy",
+     "embarrassed"
+    ],
+    "queries": [
+     "Hamin aegyo comfort",
+     "Yejun Hamin aegyo rule"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊要河玟用撒嬌安慰被蚊子叮的聽眾，河玟只好邊唱邊尷尬地展示撒嬌",
+    "keywords": [
+     "撒嬌",
+     "安慰",
+     "氣氛",
+     "尷尬"
+    ],
+    "queries": [
+     "河玟 撒嬌 安慰",
+     "藝俊 河玟 撒嬌標準"
+    ]
+   }
+  },
+  {
+   "start": 1174,
+   "ko": "예준이 소녀시대 노래를 소개하며 밥사효에 밤비와 하민이 출연한 촬영 소감을 살짝 듣는다",
+   "ja": {
+    "summary": "イェジュンが少女時代の曲を紹介しながら、『バプサヒョ』にバンビとハミンが出演した撮影の感想を少し聞く",
+    "keywords": [
+     "バプサヒョ",
+     "少女時代",
+     "バンビ",
+     "撮影"
+    ],
+    "queries": [
+     "ハミン バプサヒョ 感想",
+     "イェジュン ハミン バプサヒョ"
+    ]
+   },
+   "en": {
+    "summary": "Introducing Girls’ Generation’s “FOREVER 1,” Yejun briefly asks Hamin about filming “Bapsahyo” with Bamby",
+    "keywords": [
+     "Bapsahyo",
+     "Girls’ Generation",
+     "Bamby",
+     "filming"
+    ],
+    "queries": [
+     "Hamin Bapsahyo review",
+     "Yejun Hamin Bapsahyo"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊介紹少女時代的歌時，順便問河玟和斑比一起出演《Bapsahyo》的拍攝感想",
+    "keywords": [
+     "Bapsahyo",
+     "少女時代",
+     "斑比",
+     "拍攝"
+    ],
+    "queries": [
+     "河玟 Bapsahyo 感想",
+     "藝俊 河玟 Bapsahyo"
+    ]
+   }
+  },
+  {
+   "start": 1460,
+   "ko": "예준과 하민이 플리 제외하고 사랑하는 것으로 자기 자신을 꼽으며 예준은 플리가 어나더 레벨이라고 한다",
+   "ja": {
+    "summary": "イェジュンとハミンがPLLI以外で愛するものに自分自身を挙げ、イェジュンはPLLIは別次元だと言う",
+    "keywords": [
+     "愛",
+     "自己愛",
+     "別次元",
+     "PLLI"
+    ],
+    "queries": [
+     "イェジュン 自己愛",
+     "ハミン 兄さんくらい"
+    ]
+   },
+   "en": {
+    "summary": "Aside from PLLI, both Yejun and Hamin pick themselves as what they love most, with Yejun calling PLLI another level",
+    "keywords": [
+     "love",
+     "self-love",
+     "another level",
+     "PLLI"
+    ],
+    "queries": [
+     "Yejun self-love",
+     "Hamin self-love"
+    ]
+   },
+   "tw": {
+    "summary": "除了PLLI之外，藝俊和河玟都選「自己」為最愛，藝俊並說PLLI是不同次元的愛",
+    "keywords": [
+     "愛",
+     "自愛",
+     "不同次元",
+     "PLLI"
+    ],
+    "queries": [
+     "藝俊 自愛",
+     "河玟 自愛"
+    ]
+   }
+  },
+  {
+   "start": 1549,
+   "ko": "하민 닮은 검은 고양이 사연을 읽고 예준과 하민이 지식 없이 반려동물을 키우면 안 된다고 공감한다",
+   "ja": {
+    "summary": "ハミンに似た黒猫の便りを読み、イェジュンとハミンが知識なしでペットを飼ってはいけないと共感する",
+    "keywords": [
+     "猫",
+     "ペット",
+     "縁",
+     "責任感"
+    ],
+    "queries": [
+     "イェジュン ハミン ペット",
+     "ハミン 黒猫"
+    ]
+   },
+   "en": {
+    "summary": "Reading a letter about a black cat resembling Hamin, they agree people shouldn’t raise pets without proper knowledge",
+    "keywords": [
+     "cat",
+     "pet",
+     "bond",
+     "responsibility"
+    ],
+    "queries": [
+     "Yejun Hamin pets",
+     "Hamin black cat"
+    ]
+   },
+   "tw": {
+    "summary": "讀到一隻長得像河玟的黑貓來信後，兩人很有共鳴地表示沒做足功課不能隨便養寵物",
+    "keywords": [
+     "貓",
+     "寵物",
+     "緣分",
+     "責任感"
+    ],
+    "queries": [
+     "藝俊 河玟 寵物",
+     "河玟 黑貓"
+    ]
+   }
+  },
+  {
+   "start": 1645,
+   "ko": "김밥 사연에 예준이 묵참과 멸치청양고추, 김밥전을 좋아한다고 하고 하민이 땡초와 소세지를 꼽는다",
+   "ja": {
+    "summary": "キンパの便りでイェジュンが熟成キムチツナ・じゃこ青唐辛子・キンパジョンを好み、ハミンが青唐辛子とソーセージを挙げる",
+    "keywords": [
+     "キンパ",
+     "熟成キムチツナ",
+     "青唐辛子",
+     "キンパジョン"
+    ],
+    "queries": [
+     "イェジュン 推しキンパ",
+     "ハミン 青唐辛子キンパ"
+    ]
+   },
+   "en": {
+    "summary": "Talking favorite gimbap, Yejun picks aged kimchi tuna, anchovy chili, and fried gimbap, while Hamin picks chili and sausage",
+    "keywords": [
+     "gimbap",
+     "kimchi tuna",
+     "chili",
+     "pan-fried gimbap"
+    ],
+    "queries": [
+     "Yejun favorite gimbap",
+     "Hamin chili gimbap"
+    ]
+   },
+   "tw": {
+    "summary": "聊到最愛的飯捲，藝俊選老泡菜鮪魚、小魚乾辣椒和煎飯捲，河玟則選辣椒和香腸飯捲",
+    "keywords": [
+     "飯捲",
+     "老泡菜鮪魚",
+     "辣椒",
+     "煎飯捲"
+    ],
+    "queries": [
+     "藝俊 最愛飯捲",
+     "河玟 辣椒飯捲"
+    ]
+   }
+  },
+  {
+   "start": 1730,
+   "ko": "떡볶이 튀김으로 김말이와 오징어튀김을 두고 고민하다 야채튀김이 자리를 너무 많이 차지한다고 한다",
+   "ja": {
+    "summary": "トッポッキの天ぷらで春巻き揚げとイカ天を比べながら、野菜天は場所を取りすぎると話す",
+    "keywords": [
+     "天ぷら",
+     "春巻き揚げ",
+     "イカ天",
+     "野菜天"
+    ],
+    "queries": [
+     "イェジュン ハミン 天ぷら 好み",
+     "ハミン 野菜天"
+    ]
+   },
+   "en": {
+    "summary": "Debating tteokbokki fries between gimmari and squid, they joke that vegetable tempura takes up way too much space",
+    "keywords": [
+     "fried food",
+     "gimmari",
+     "squid",
+     "veggie tempura"
+    ],
+    "queries": [
+     "Yejun Hamin fried food",
+     "Hamin veggie tempura"
+    ]
+   },
+   "tw": {
+    "summary": "討論辣炒年糕配的炸物時，兩人在海苔冬粉捲和魷魚之間猶豫，並笑說蔬菜天婦羅太佔位置",
+    "keywords": [
+     "炸物",
+     "海苔冬粉捲",
+     "魷魚",
+     "蔬菜天婦羅"
+    ],
+    "queries": [
+     "藝俊 河玟 炸物喜好",
+     "河玟 蔬菜天婦羅"
+    ]
+   }
+  },
+  {
+   "start": 1930,
+   "ko": "붕어빵과 찐빵 중 팥붕을 고른 예준과 하민이 피자맛과 초콜릿맛 붕어빵 이야기를 나눈다",
+   "ja": {
+    "summary": "プンオパンとあんまんからあんこ派を選んだ2人が、ピザ味とチョコ味のプンオパンについて話す",
+    "keywords": [
+     "プンオパン",
+     "あんこ派",
+     "ピザ味",
+     "チョコ味"
+    ],
+    "queries": [
+     "イェジュン ハミン あんこ派",
+     "ハミン チョコ プンオパン"
+    ]
+   },
+   "en": {
+    "summary": "Picking red bean bungeoppang over steamed buns, Yejun and Hamin chat about trying pizza and chocolate flavors",
+    "keywords": [
+     "bungeoppang",
+     "red bean",
+     "pizza flavor",
+     "chocolate flavor"
+    ],
+    "queries": [
+     "Yejun Hamin red bean",
+     "Hamin choco bungeoppang"
+    ]
+   },
+   "tw": {
+    "summary": "兩人在鯛魚燒和包子中都選了紅豆鯛魚燒，還聊到披薩口味和巧克力口味的鯛魚燒",
+    "keywords": [
+     "鯛魚燒",
+     "紅豆派",
+     "披薩口味",
+     "巧克力口味"
+    ],
+    "queries": [
+     "藝俊 河玟 紅豆派",
+     "河玟 巧克力鯛魚燒"
+    ]
+   }
+  },
+  {
+   "start": 2020,
+   "ko": "밤고구마와 호박고구마를 고르다 하민이 고구마 호박, 호구마라고 말실수를 해 웃음을 준다",
+   "ja": {
+    "summary": "栗サツマイモとかぼちゃサツマイモを選ぶ場面で、ハミンが「サツマイモかぼちゃ」「ホグマ」と言い間違えて笑わせる",
+    "keywords": [
+     "サツマイモ",
+     "栗サツマイモ",
+     "かぼちゃサツマイモ",
+     "ホグマ"
+    ],
+    "queries": [
+     "ハミン ホグマ",
+     "イェジュン 栗サツマイモ"
+    ]
+   },
+   "en": {
+    "summary": "Choosing between chestnut and pumpkin sweet potatoes, Hamin cracks everyone up by accidentally saying “hoguma”",
+    "keywords": [
+     "sweet potato",
+     "chestnut",
+     "pumpkin",
+     "hoguma"
+    ],
+    "queries": [
+     "Hamin hoguma",
+     "Yejun chestnut sweet potato"
+    ]
+   },
+   "tw": {
+    "summary": "選擇栗子地瓜還是南瓜地瓜時，河玟口誤講成「地瓜南瓜」、「南地瓜」逗笑全場",
+    "keywords": [
+     "地瓜",
+     "栗子地瓜",
+     "南瓜地瓜",
+     "口誤"
+    ],
+    "queries": [
+     "河玟 南地瓜",
+     "藝俊 栗子地瓜"
+    ]
+   }
+  },
+  {
+   "start": 2065,
+   "ko": "예준이 애교 톤을 코칭하며 반키를 올리라고 시키자 하민이 저는 아기입니다라고 외치고 집에 가려 한다",
+   "ja": {
+    "summary": "イェジュンが愛嬌トーンを指導して半音上げさせると、ハミンが「はい！赤ちゃんです！」と叫んで帰りそうになる",
+    "keywords": [
+     "愛嬌",
+     "コーチング",
+     "赤ちゃん",
+     "トーン"
+    ],
+    "queries": [
+     "ハミン 赤ちゃんです",
+     "イェジュン 愛嬌 コーチング"
+    ]
+   },
+   "en": {
+    "summary": "As Yejun coaches his aegyo pitch up half a key, Hamin shouts “Yes, I’m a baby!” and pretends to walk out",
+    "keywords": [
+     "aegyo",
+     "coaching",
+     "baby",
+     "pitch"
+    ],
+    "queries": [
+     "Hamin I am a baby",
+     "Yejun aegyo coaching"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊指導河玟撒嬌要升半個音，河玟大喊「對！我是寶寶！」後害羞到想直接回家",
+    "keywords": [
+     "撒嬌",
+     "指導",
+     "寶寶",
+     "音調"
+    ],
+    "queries": [
+     "河玟 我是寶寶",
+     "藝俊 撒嬌指導"
+    ]
+   }
+  },
+  {
+   "start": 2150,
+   "ko": "커피 취향 질문에 예준이 피곤할 때 카페인이 확 올라오는 탄맛 커피를 대용량으로 마신다고 한다",
+   "ja": {
+    "summary": "コーヒーの好みで、イェジュンが疲れた時はカフェインが効く焦げ味コーヒーを大容量で飲むと話す",
+    "keywords": [
+     "コーヒー",
+     "酸味",
+     "焦げ味",
+     "カフェイン"
+    ],
+    "queries": [
+     "イェジュン 焦げ味コーヒー",
+     "ハミン コーヒー 好み"
+    ]
+   },
+   "en": {
+    "summary": "Asked about coffee taste, Yejun says when he’s exhausted he drinks a large, burnt-roast coffee for a quick caffeine kick",
+    "keywords": [
+     "coffee",
+     "acidity",
+     "burnt roast",
+     "caffeine"
+    ],
+    "queries": [
+     "Yejun burnt coffee",
+     "Hamin coffee taste"
+    ]
+   },
+   "tw": {
+    "summary": "聊到咖啡口味，藝俊說自己很累時會喝超大杯的焦苦味咖啡，讓咖啡因瞬間衝上來",
+    "keywords": [
+     "咖啡",
+     "酸味",
+     "焦苦味",
+     "咖啡因"
+    ],
+    "queries": [
+     "藝俊 焦苦咖啡",
+     "河玟 咖啡口味"
+    ]
+   }
+  },
+  {
+   "start": 2275,
+   "ko": "하민이 예준과 은호가 수빈이 진행하는 최애 최애를 촬영했다고 알리고 예준이 재밌었다고 소감을 전한다",
+   "ja": {
+    "summary": "ハミンがイェジュンとウノがスビン進行の『推しの推し』を撮影したことを知らせ、イェジュンが楽しかったと感想を語る",
+    "keywords": [
+     "推しの推し",
+     "ウノ",
+     "スビン",
+     "撮影"
+    ],
+    "queries": [
+     "イェジュン ウノ 推しの推し",
+     "イェジュン 推しの推し 感想"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares that Yejun and Eunho filmed Soobin’s show “My Bias’s Bias,” and Yejun says he laughed a lot",
+    "keywords": [
+     "My Bias’s Bias",
+     "Eunho",
+     "Soobin",
+     "filming"
+    ],
+    "queries": [
+     "Yejun Eunho My Bias’s Bias",
+     "Yejun Soobin show"
+    ]
+   },
+   "tw": {
+    "summary": "河玟透露藝俊和銀虎拍攝了秀彬主持的《本命的本命》，藝俊說過程非常好笑",
+    "keywords": [
+     "本命的本命",
+     "銀虎",
+     "秀彬",
+     "拍攝"
+    ],
+    "queries": [
+     "藝俊 銀虎 本命的本命",
+     "藝俊 本命的本命 感想"
+    ]
+   }
+  },
+  {
+   "start": 2515,
+   "ko": "케미 밀착취재에서 예준이 하민에게 찜이라고 쓴 게 대게찜을 뜻하고 하민 거를 보고 썼다고 솔직히 말한다",
+   "ja": {
+    "summary": "ケミ密着取材でイェジュンがハミンに書いた「チム」はズワイガニ蒸しのことで、ハミンの回答を見たと正直に明かす",
+    "keywords": [
+     "ケミ",
+     "ズワイガニ蒸し",
+     "正直",
+     "カンニング"
+    ],
+    "queries": [
+     "イェジュン ハミン ズワイガニ蒸し",
+     "イェジュン 正直"
+    ]
+   },
+   "en": {
+    "summary": "In their chemistry quiz, Yejun explains his note “jjim” meant steamed snow crab and admits he peeked at Hamin’s answer",
+    "keywords": [
+     "chemistry",
+     "steamed crab",
+     "honest",
+     "peeking"
+    ],
+    "queries": [
+     "Yejun Hamin snow crab",
+     "Yejun peeking"
+    ]
+   },
+   "tw": {
+    "summary": "默契採訪中，藝俊說寫給河玟的「蒸」是指清蒸雪蟹，並坦承自己是偷看河玟答案寫的",
+    "keywords": [
+     "默契",
+     "清蒸雪蟹",
+     "誠實",
+     "偷看"
+    ],
+    "queries": [
+     "藝俊 河玟 清蒸雪蟹",
+     "藝俊 偷看"
+    ]
+   }
+  },
+  {
+   "start": 2640,
+   "ko": "하민이 예준과 닮은 점으로 섬세함을 꼽으며 5인 방송에서 대칭을 맞추는 비밀 행동을 알아봐준다",
+   "ja": {
+    "summary": "ハミンがイェジュンとの共通点に「繊細さ」を挙げ、5人配信で対称を整える秘密の行動を見抜く",
+    "keywords": [
+     "繊細さ",
+     "対称",
+     "共通点",
+     "秘密"
+    ],
+    "queries": [
+     "ハミン イェジュン 対称",
+     "イェジュン 繊細さ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin picks “thoughtfulness” as their similarity, noticing Yejun’s secret habit of shifting spots for symmetry during 5-member lives",
+    "keywords": [
+     "thoughtfulness",
+     "symmetry",
+     "similarity",
+     "secret"
+    ],
+    "queries": [
+     "Hamin Yejun symmetry",
+     "Yejun thoughtful"
+    ]
+   },
+   "tw": {
+    "summary": "河玟選「細心」當兩人的相似點，還揭露了藝俊在五人直播中會默默調整對稱的小習慣",
+    "keywords": [
+     "細心",
+     "對稱",
+     "相似點",
+     "秘密"
+    ],
+    "queries": [
+     "河玟 藝俊 對稱",
+     "藝俊 細心"
+    ]
+   }
+  },
+  {
+   "start": 2745,
+   "ko": "예준이 하민과 닮은 점으로 점잖고 차분함을 꼽고 게임할 때는 본능이 깨어나 예외라고 한다",
+   "ja": {
+    "summary": "イェジュンがハミンとの共通点に「穏やかで落ち着いている」を挙げ、ゲーム中は本能が目覚めて例外だと言う",
+    "keywords": [
+     "上品",
+     "落ち着き",
+     "ゲーム",
+     "本能"
+    ],
+    "queries": [
+     "イェジュン ハミン 落ち着き",
+     "イェジュン ゲーム 本能"
+    ]
+   },
+   "en": {
+    "summary": "Yejun calls both of them calm and composed, adding that gaming is an exception where their instincts awaken",
+    "keywords": [
+     "calm",
+     "composed",
+     "gaming",
+     "instinct"
+    ],
+    "queries": [
+     "Yejun Hamin calm",
+     "Yejun gaming instinct"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說兩人的相似點是沉穩冷靜，但玩遊戲時會喚醒本能所以算是例外",
+    "keywords": [
+     "沉穩",
+     "冷靜",
+     "遊戲",
+     "本能"
+    ],
+    "queries": [
+     "藝俊 河玟 沉穩",
+     "藝俊 遊戲本能"
+    ]
+   }
+  },
+  {
+   "start": 2860,
+   "ko": "우정 질문지에서 예준이 하민의 장점으로 흡수력, 단점은 없음, 취미는 언어공부라고 소개한다",
+   "ja": {
+    "summary": "友情の質問紙でイェジュンがハミンの長所を「吸収力」、短所を「なし」、趣味を「語学学習」と紹介する",
+    "keywords": [
+     "友情質問紙",
+     "吸収力",
+     "語学学習",
+     "グルメ店"
+    ],
+    "queries": [
+     "イェジュン ハミン 短所なし",
+     "イェジュン ハミン 語学学習"
+    ]
+   },
+   "en": {
+    "summary": "In the friendship questionnaire, Yejun lists Hamin’s strength as “fast learning,” weakness as “none,” and hobby as “language study”",
+    "keywords": [
+     "friendship questionnaire",
+     "fast learner",
+     "language study",
+     "foodie"
+    ],
+    "queries": [
+     "Yejun Hamin no weakness",
+     "Yejun Hamin language"
+    ]
+   },
+   "tw": {
+    "summary": "友情問卷中，藝俊寫下河玟的優點是「吸收力」、缺點是「沒有」、興趣是「學語言」",
+    "keywords": [
+     "友情問卷",
+     "吸收力",
+     "學語言",
+     "美食店"
+    ],
+    "queries": [
+     "藝俊 河玟 沒缺點",
+     "藝俊 河玟 學語言"
+    ]
+   }
+  },
+  {
+   "start": 2980,
+   "ko": "하민이 예준의 단점으로 뻣뻣함을 꼽고 UFC를 보며 곱도리탕과 국밥을 먹었던 추억을 떠올린다",
+   "ja": {
+    "summary": "ハミンがイェジュンの短所に「硬さ」を挙げ、UFCを見ながらコプドリタンとクッパを食べた思い出を語る",
+    "keywords": [
+     "友情質問紙",
+     "硬い",
+     "UFC",
+     "コプドリタン"
+    ],
+    "queries": [
+     "ハミン イェジュン 硬い",
+     "イェジュン ハミン UFC"
+    ]
+   },
+   "en": {
+    "summary": "Hamin jokes Yejun’s weakness is being stiff and recalls eating gopdoritang and gukbap together while watching UFC",
+    "keywords": [
+     "friendship questionnaire",
+     "stiff",
+     "UFC",
+     "gopdoritang"
+    ],
+    "queries": [
+     "Hamin Yejun stiff",
+     "Yejun Hamin UFC"
+    ]
+   },
+   "tw": {
+    "summary": "河玟吐槽藝俊的缺點是「身體僵硬」，並回憶起兩人一起看UFC配肥腸辣燉雞湯和湯飯的時光",
+    "keywords": [
+     "友情問卷",
+     "僵硬",
+     "UFC",
+     "肥腸辣燉雞湯"
+    ],
+    "queries": [
+     "河玟 藝俊 僵硬",
+     "藝俊 河玟 UFC"
+    ]
+   }
+  },
+  {
    "start": 3060,
    "ko": "하민이 택시 타고 편의점에 들렀다가 예준이 카드를 단말기에 꽂아두고 택시에 두고 왔다고 착각한 일화를 푼다",
    "ja": {
@@ -44,6 +1033,950 @@
     "queries": [
      "藝俊 便利商店 卡",
      "河玟 計程車 卡"
+    ]
+   }
+  },
+  {
+   "start": 3155,
+   "ko": "예준이 하민에게 공식 축구 게임 패배를 언급하고 김치찌개 국물까지 싹싹 먹는 습관을 얘기한다",
+   "ja": {
+    "summary": "イェジュンがハミンとの公式サッカーゲームでの勝利に触れ、キムチチゲのスープまで完食する習慣を話す",
+    "keywords": [
+     "サッカーゲーム",
+     "敗北",
+     "キムチチゲ",
+     "スープ"
+    ],
+    "queries": [
+     "イェジュン ハミン サッカーゲーム",
+     "ハミン 完食"
+    ]
+   },
+   "en": {
+    "summary": "Yejun brings up beating Hamin in an official soccer game and talks about his habit of finishing all kimchi stew broth",
+    "keywords": [
+     "soccer game",
+     "defeat",
+     "kimchi stew",
+     "broth"
+    ],
+    "queries": [
+     "Yejun Hamin soccer game",
+     "Hamin dishwashing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊提起曾在正式足球遊戲贏過河玟，並聊到自己連泡菜鍋湯底都會喝光的習慣",
+    "keywords": [
+     "足球遊戲",
+     "落敗",
+     "泡菜鍋",
+     "湯底"
+    ],
+    "queries": [
+     "藝俊 河玟 足球遊戲",
+     "河玟 喝光湯"
+    ]
+   }
+  },
+  {
+   "start": 3280,
+   "ko": "예준이 하민에게 기쁠 때 고기, 슬플 때 국밥, 매일 우유를 사주겠다며 흑돼지 오겹살을 대접하겠다고 한다",
+   "ja": {
+    "summary": "イェジュンがハミンに嬉しい時は肉、悲しい時はクッパ、毎日は牛乳をおごると言い、黒豚サムギョプサルをご馳走したいと話す",
+    "keywords": [
+     "肉",
+     "クッパ",
+     "牛乳",
+     "オギョプサル"
+    ],
+    "queries": [
+     "イェジュン ハミン 牛乳",
+     "イェジュン ハミン オギョプサル"
+    ]
+   },
+   "en": {
+    "summary": "Yejun promises to buy Hamin meat when happy, gukbap when sad, and milk daily, wanting to treat him to black pork belly",
+    "keywords": [
+     "meat",
+     "gukbap",
+     "milk",
+     "pork belly"
+    ],
+    "queries": [
+     "Yejun Hamin milk",
+     "Yejun Hamin pork belly"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說河玟開心時請吃肉、難過時請喝湯飯、每天請喝牛奶，還想請他吃黑豬肉五花",
+    "keywords": [
+     "肉",
+     "湯飯",
+     "牛奶",
+     "五花肉"
+    ],
+    "queries": [
+     "藝俊 河玟 牛奶",
+     "藝俊 河玟 黑豬肉"
+    ]
+   }
+  },
+  {
+   "start": 3445,
+   "ko": "예준과 하민이 운동 전 아르기닌과 마그네슘 등 챙겨 먹는 영양제를 공유하고 빈속에 먹지 말라고 당부한다",
+   "ja": {
+    "summary": "イェジュンとハミンが運動前のアルギニンやマグネシウムなど愛飲するサプリを共有し、空腹時は避けるよう注意する",
+    "keywords": [
+     "サプリ",
+     "アルギニン",
+     "マグネシウム",
+     "健康"
+    ],
+    "queries": [
+     "イェジュン ハミン サプリ",
+     "ハミン アルギニン"
+    ]
+   },
+   "en": {
+    "summary": "They share the supplements they take, including arginine before workouts and magnesium, warning not to take them on an empty stomach",
+    "keywords": [
+     "supplements",
+     "arginine",
+     "magnesium",
+     "health"
+    ],
+    "queries": [
+     "Yejun Hamin supplements",
+     "Hamin arginine"
+    ]
+   },
+   "tw": {
+    "summary": "兩人分享平常吃的保健品，包含運動前的精氨酸與鎂，並提醒千萬別空腹吃",
+    "keywords": [
+     "保健品",
+     "精氨酸",
+     "鎂",
+     "健康"
+    ],
+    "queries": [
+     "藝俊 河玟 保健品",
+     "河玟 精氨酸"
+    ]
+   }
+  },
+  {
+   "start": 3550,
+   "ko": "하민이 예준에게 기쁠 때 더 웃게 해주고 슬플 때 우는 모습도 잘생겼다고 말하며 힘을 주겠다고 한다",
+   "ja": {
+    "summary": "ハミンがイェジュンに嬉しい時はもっと笑わせたいと言い、悲しい時は「泣く顔もイケメン」と励ますと話す",
+    "keywords": [
+     "イケメン",
+     "ギャグ",
+     "とことん",
+     "ピッハミン"
+    ],
+    "queries": [
+     "ハミン イェジュン 泣く顔",
+     "イェジュン ハミン イケメン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he wants to make Yejun laugh harder when happy and comfort him when sad by saying he looks handsome even crying",
+    "keywords": [
+     "handsome",
+     "comedy",
+     "all out",
+     "Bit-Hamin"
+    ],
+    "queries": [
+     "Hamin Yejun crying handsome",
+     "Yejun Hamin handsome"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說藝俊開心時想逗他笑得更開心，難過時會說「哭起來也很帥」來給他力量",
+    "keywords": [
+     "帥氣",
+     "搞笑",
+     "到底",
+     "光河玟"
+    ],
+    "queries": [
+     "河玟 藝俊 哭起來帥",
+     "藝俊 河玟 帥氣"
+    ]
+   }
+  },
+  {
+   "start": 3895,
+   "ko": "딸기우유 닉네임에 하민이 애교를 시도하다 예준이 직접 시범을 보여주고 하민이 다시 따라 한다",
+   "ja": {
+    "summary": "「いちご牛乳」のニックネームでハミンが愛嬌に苦戦すると、イェジュンが手本を見せハミンが再び真似する",
+    "keywords": [
+     "いちご牛乳",
+     "愛嬌",
+     "お手本",
+     "創作"
+    ],
+    "queries": [
+     "イェジュン いちご牛乳 愛嬌",
+     "ハミン いちご牛乳"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin struggles with aegyo for a “strawberry milk” nickname, Yejun demonstrates it himself for Hamin to follow",
+    "keywords": [
+     "strawberry milk",
+     "aegyo",
+     "demo",
+     "adlib"
+    ],
+    "queries": [
+     "Yejun strawberry milk aegyo",
+     "Hamin strawberry milk"
+    ]
+   },
+   "tw": {
+    "summary": "面對「草莓牛奶」暱稱河玟撒嬌卡關，藝俊親自示範一次後讓河玟重新學著做",
+    "keywords": [
+     "草莓牛奶",
+     "撒嬌",
+     "示範",
+     "創作"
+    ],
+    "queries": [
+     "藝俊 草莓牛奶 撒嬌",
+     "河玟 草莓牛奶"
+    ]
+   }
+  },
+  {
+   "start": 4045,
+   "ko": "서로 어떤 선생님이었는지 묻자 하민이 예준을 서민정 선생님 같다고 하고 예준이 하민을 튜토리얼이라 한다",
+   "ja": {
+    "summary": "互いにどんな先生だったか問われ、ハミンがイェジュンをソ・ミンジョン先生みたいだと言い、イェジュンはハミンを「チュートリアル」と評する",
+    "keywords": [
+     "先生",
+     "優等生",
+     "ソ・ミンジョン",
+     "チュートリアル"
+    ],
+    "queries": [
+     "ハミン イェジュン ソ・ミンジョン",
+     "イェジュン ハミン チュートリアル"
+    ]
+   },
+   "en": {
+    "summary": "Asked what teachers they were to each other, Hamin compares Yejun to Ms. Seo Min-jung while Yejun calls Hamin a “tutorial”",
+    "keywords": [
+     "teacher",
+     "model student",
+     "Seo Min-jung",
+     "tutorial"
+    ],
+    "queries": [
+     "Hamin Yejun Seo Min-jung",
+     "Yejun Hamin tutorial"
+    ]
+   },
+   "tw": {
+    "summary": "被問到彼此是哪種老師，河玟說藝俊像徐敏靜老師一樣親切，藝俊則形容河玟簡直是「教學範本」",
+    "keywords": [
+     "老師",
+     "模範生",
+     "徐敏靜",
+     "教學範本"
+    ],
+    "queries": [
+     "河玟 藝俊 徐敏靜",
+     "藝俊 河玟 教學範本"
+    ]
+   }
+  },
+  {
+   "start": 4230,
+   "ko": "예준이 공기 70% 요청에 박지윤의 성인식을 부르다 플리여 이리와요라고 개사해버린다",
+   "ja": {
+    "summary": "イェジュンが空気70%のリクエストでパク・ジユンの「成人式」を歌う途中、「PLLIよ、こっちおいで」と替え歌してしまう",
+    "keywords": [
+     "成人式",
+     "空気70%",
+     "替え歌",
+     "歌"
+    ],
+    "queries": [
+     "イェジュン 成人式",
+     "イェジュン PLLI こっちおいで"
+    ]
+   },
+   "en": {
+    "summary": "Singing Park Ji-yoon’s “Coming of Age Ceremony” with 70% air, Yejun changes the lyrics to “PLLI, come over here”",
+    "keywords": [
+     "Coming of Age",
+     "70% air",
+     "lyric change",
+     "song"
+    ],
+    "queries": [
+     "Yejun Coming of Age",
+     "Yejun PLLI lyric"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊應要求用70%氣音唱朴志胤的〈成人禮〉，唱到一半直接改詞成「PLLI啊，過來吧」",
+    "keywords": [
+     "成人禮",
+     "70%氣音",
+     "改詞",
+     "唱歌"
+    ],
+    "queries": [
+     "藝俊 成人禮",
+     "藝俊 PLLI 過來吧"
+    ]
+   }
+  },
+  {
+   "start": 4290,
+   "ko": "평행세계에서 하민이 맏형이면 예준은 밤라인에 들어간다고 하고 밤비가 버블로 보고 있다고 전한다",
+   "ja": {
+    "summary": "平行世界でハミンが長男ならイェジュンはバムラインに入ると話し、バンビがbubbleで見ていると伝える",
+    "keywords": [
+     "平行世界",
+     "バムライン",
+     "バンビ",
+     "Bubble"
+    ],
+    "queries": [
+     "イェジュン バムライン",
+     "ハミン バンビ Bubble"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he’d join Bam line if Hamin were the eldest in a parallel world, noting Bamby is watching on Bubble",
+    "keywords": [
+     "parallel world",
+     "Bam line",
+     "Bamby",
+     "Bubble"
+    ],
+    "queries": [
+     "Yejun Bam line",
+     "Hamin Bamby Bubble"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說平行世界裡若河玟是大哥他就會進斑line，並透露斑比正在Bubble上看直播",
+    "keywords": [
+     "平行世界",
+     "斑line",
+     "斑比",
+     "Bubble"
+    ],
+    "queries": [
+     "藝俊 斑line",
+     "河玟 斑比 Bubble"
+    ]
+   }
+  },
+  {
+   "start": 4400,
+   "ko": "하민이 느그 서장 남천동 살제 성대모사에 냥을 붙여 귀엽게 도전하고 얼굴이 빨개진다",
+   "ja": {
+    "summary": "ハミンが映画の「お前の署長、南川洞に住んでるな」のモノマネに「ニャン」を付けて可愛く挑戦し、顔を真っ赤にする",
+    "keywords": [
+     "モノマネ",
+     "南川洞",
+     "ニャン",
+     "赤面"
+    ],
+    "queries": [
+     "ハミン 署長 ニャン",
+     "ハミン モノマネ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin attempts a classic movie voice impression while adding cute “nyang” sounds, turning bright red from embarrassment",
+    "keywords": [
+     "impression",
+     "Namcheon-dong",
+     "meow",
+     "blushing"
+    ],
+    "queries": [
+     "Hamin Namcheon-dong nyang",
+     "Hamin impression"
+    ]
+   },
+   "tw": {
+    "summary": "河玟挑戰經典電影台詞的聲音模仿並加上「喵」，可愛到自己臉都爆紅",
+    "keywords": [
+     "聲音模仿",
+     "南川洞",
+     "喵",
+     "臉紅"
+    ],
+    "queries": [
+     "河玟 南川洞 喵",
+     "河玟 聲音模仿"
+    ]
+   }
+  },
+  {
+   "start": 4460,
+   "ko": "밖에서 데이트 대 집에서 데이트 질문에 예준과 하민이 1차 밖, 2차 집을 거쳐 집에 한 표를 던진다",
+   "ja": {
+    "summary": "「外デート vs 家デート」の質問で、イェジュンとハミンが1次会外・2次会家を経て最終的に家を選ぶ",
+    "keywords": [
+     "デート",
+     "内向的",
+     "インドア",
+     "冬"
+    ],
+    "queries": [
+     "イェジュン ハミン デート",
+     "イェジュン 家デート"
+    ]
+   },
+   "en": {
+    "summary": "Asked to choose between outdoor or home dates, the introverted duo suggest doing both before ultimately voting for home",
+    "keywords": [
+     "date",
+     "introvert",
+     "homebody",
+     "winter"
+    ],
+    "queries": [
+     "Yejun Hamin date",
+     "Yejun home date"
+    ]
+   },
+   "tw": {
+    "summary": "被問到「外出約會 vs 居家約會」，內向的兩人先說第一攤外出第二攤回家，最後都投給在家約會",
+    "keywords": [
+     "約會",
+     "內向",
+     "宅男",
+     "冬天"
+    ],
+    "queries": [
+     "藝俊 河玟 約會",
+     "藝俊 居家約會"
+    ]
+   }
+  },
+  {
+   "start": 4600,
+   "ko": "예준이 건강을 위해 PT 40회를 결제했다고 밝히고 하민은 일주일에 5번 혼자 운동한다고 한다",
+   "ja": {
+    "summary": "イェジュンが健康のためPTを40回分契約したと明かし、ハミンは週5回1人で運動していると話す",
+    "keywords": [
+     "PT",
+     "40回",
+     "契約",
+     "ジム"
+    ],
+    "queries": [
+     "イェジュン PT 40回",
+     "ハミン 運動 5回"
+    ]
+   },
+   "en": {
+    "summary": "Yejun reveals he paid for 40 personal training sessions for his health, while Hamin says he works out alone five times a week",
+    "keywords": [
+     "PT",
+     "40 sessions",
+     "gym",
+     "health"
+    ],
+    "queries": [
+     "Yejun PT 40 sessions",
+     "Hamin workout"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊透露為了健康一口氣買了40堂PT教練課，河玟則表示現在喜歡一週自己運動五次",
+    "keywords": [
+     "PT",
+     "40堂",
+     "健身房",
+     "健康"
+    ],
+    "queries": [
+     "藝俊 PT 40堂",
+     "河玟 運動五次"
+    ]
+   }
+  },
+  {
+   "start": 4790,
+   "ko": "노라인식 개그에 스며든다는 질문에 하민이 거짓 스며듬과 사회생활이라고 답해 예준이 칭찬한다",
+   "ja": {
+    "summary": "ノラインのギャグに染まったかという質問に、ハミンが「偽りの浸透・社会生活」と答えイェジュンが褒める",
+    "keywords": [
+     "ノライン",
+     "ギャグ",
+     "社会生活",
+     "水と油"
+    ],
+    "queries": [
+     "ハミン ノライン ギャグ",
+     "ハミン 社会生活"
+    ]
+   },
+   "en": {
+    "summary": "Asked if he’s getting absorbed into No line jokes, Hamin calls it “fake absorption and office politics,” earning Yejun’s praise",
+    "keywords": [
+     "No line",
+     "jokes",
+     "politeness",
+     "oil and water"
+    ],
+    "queries": [
+     "Hamin No line jokes",
+     "Hamin office politics"
+    ]
+   },
+   "tw": {
+    "summary": "被問是否被諾line幽默同化，河玟回答「假裝被同化」與「社會生活」，讓藝俊大讚很會回答",
+    "keywords": [
+     "諾line",
+     "幽默",
+     "社會生活",
+     "水火不容"
+    ],
+    "queries": [
+     "河玟 諾line 幽默",
+     "河玟 社會生活"
+    ]
+   }
+  },
+  {
+   "start": 4910,
+   "ko": "예준이 콘서트에서 하민이 스태프에게 플리 안전을 부탁한 멘트에 감동했다고 하고 하민이 비하인드를 푼다",
+   "ja": {
+    "summary": "イェジュンがコンサートでハミンがスタッフにPLLIの安全をお願いしたコメントに感動したと話し、ハミンが裏話を明かす",
+    "keywords": [
+     "コンサート",
+     "安全",
+     "スタッフ",
+     "配慮"
+    ],
+    "queries": [
+     "イェジュン ハミン コンサート コメント",
+     "ハミン 安全"
+    ]
+   },
+   "en": {
+    "summary": "Yejun shares how moved he was when Hamin asked concert staff to keep PLLI safe, and Hamin explains the behind-the-scenes story",
+    "keywords": [
+     "concert",
+     "safety",
+     "staff",
+     "thoughtful"
+    ],
+    "queries": [
+     "Yejun Hamin concert safety",
+     "Hamin staff"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說在演唱會上聽到河玟拜託工作人員保護PLLI安全很感動，河玟分享了當時的幕後想法",
+    "keywords": [
+     "演唱會",
+     "安全",
+     "工作人員",
+     "貼心"
+    ],
+    "queries": [
+     "藝俊 河玟 演唱會安全",
+     "河玟 工作人員"
+    ]
+   }
+  },
+  {
+   "start": 5090,
+   "ko": "콘서트 영화 개봉을 언급하며 자신들이 무대 하는 모습이 궁금해 영화관에 가고 싶다고 한다",
+   "ja": {
+    "summary": "コンサート映画の公開に触れ、自分たちのステージを見るのが気になって映画館に行きたいと話す",
+    "keywords": [
+     "コンサート",
+     "映画館",
+     "チケッティング",
+     "ステージ"
+    ],
+    "queries": [
+     "イェジュン ハミン 映画館",
+     "ハミン チケッティング"
+    ]
+   },
+   "en": {
+    "summary": "Mentioning the concert movie release, they say they’re curious to see themselves on stage and want to visit the theater",
+    "keywords": [
+     "concert",
+     "theater",
+     "ticketing",
+     "stage"
+    ],
+    "queries": [
+     "Yejun Hamin movie theater",
+     "Hamin ticketing"
+    ]
+   },
+   "tw": {
+    "summary": "提到演唱會電影即將上映，兩人表示也很好奇自己站在舞台上的模樣，好想去電影院看",
+    "keywords": [
+     "演唱會",
+     "電影院",
+     "搶票",
+     "舞台"
+    ],
+    "queries": [
+     "藝俊 河玟 電影院",
+     "河玟 搶票"
+    ]
+   }
+  },
+  {
+   "start": 5385,
+   "ko": "예준은 하민에게 저음의 하우스 풍 노래를, 하민은 예준에게 빡센 랩을 추천한다",
+   "ja": {
+    "summary": "イェジュンはハミンに低音のハウス風曲を、ハミンはイェジュンに激しいラップを勧め合う",
+    "keywords": [
+     "ジャンル",
+     "激しいラップ",
+     "ハウス",
+     "低音"
+    ],
+    "queries": [
+     "ハミン イェジュン 激しいラップ",
+     "イェジュン ハミン 低音"
+    ]
+   },
+   "en": {
+    "summary": "Yejun recommends a sultry, low-toned house track for Hamin, while Hamin says he wants to hear Yejun do hardcore rap",
+    "keywords": [
+     "genre",
+     "hardcore rap",
+     "house music",
+     "low tone"
+    ],
+    "queries": [
+     "Hamin Yejun hardcore rap",
+     "Yejun Hamin low tone"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊推薦河玟挑戰低音的House風格歌曲，河玟則想看藝俊嘗試超炸的Rap",
+    "keywords": [
+     "曲風",
+     "激烈Rap",
+     "House",
+     "低音"
+    ],
+    "queries": [
+     "河玟 藝俊 Rap",
+     "藝俊 河玟 低音"
+    ]
+   }
+  },
+  {
+   "start": 5590,
+   "ko": "하민이 예준의 선한 첫인상에 반했다고 하고 예준이 붙임성 좋은 하민과 연습생 때 공포게임 추억을 푼다",
+   "ja": {
+    "summary": "ハミンがイェジュンの優しい第一印象に惹かれたと言い、イェジュンは人懐っこいハミンと練習生時代のホラーゲームの思い出を語る",
+    "keywords": [
+     "第一印象",
+     "練習生",
+     "ホラーゲーム"
+    ],
+    "queries": [
+     "ハミン イェジュン 第一印象",
+     "イェジュン ハミン 練習生"
+    ]
+   },
+   "en": {
+    "summary": "Hamin recalls falling for Yejun’s kind first impression, while Yejun reminisces about friendly Hamin and playing horror games as trainees",
+    "keywords": [
+     "first impression",
+     "trainee",
+     "horror game"
+    ],
+    "queries": [
+     "Hamin Yejun first impression",
+     "Yejun Hamin trainee"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說被藝俊善良的第一印象吸引，藝俊則回憶起練習生時期親切的河玟與一起玩恐怖遊戲的往事",
+    "keywords": [
+     "第一印象",
+     "練習生",
+     "恐怖遊戲"
+    ],
+    "queries": [
+     "河玟 藝俊 第一印象",
+     "藝俊 河玟 練習生"
+    ]
+   }
+  },
+  {
+   "start": 5795,
+   "ko": "다른 학교에서 만났으면 어떻게 친해졌을까 묻자 복도에서 축구와 게임 얘기로 친해졌을 거라고 한다",
+   "ja": {
+    "summary": "別の学校で出会っていたらどう仲良くなったか聞かれ、廊下でサッカーやゲームの話をして親しくなっただろうと話す",
+    "keywords": [
+     "学校",
+     "廊下",
+     "サッカー",
+     "ゲーム"
+    ],
+    "queries": [
+     "イェジュン ハミン 学生時代",
+     "ハミン 廊下"
+    ]
+   },
+   "en": {
+    "summary": "Asked how they’d become friends at school, they guess they’d bond in the hallway chatting about soccer and video games",
+    "keywords": [
+     "school",
+     "hallway",
+     "soccer",
+     "gaming"
+    ],
+    "queries": [
+     "Yejun Hamin school days",
+     "Hamin hallway"
+    ]
+   },
+   "tw": {
+    "summary": "被問到如果在別的學校相遇會怎麼變熟，兩人猜應該會在走廊聊足球和遊戲而成為好友",
+    "keywords": [
+     "學校",
+     "走廊",
+     "足球",
+     "遊戲"
+    ],
+    "queries": [
+     "藝俊 河玟 學生時代",
+     "河玟 走廊"
+    ]
+   }
+  },
+  {
+   "start": 5885,
+   "ko": "고영이와 강어지 말장난을 하던 예준이 하민에게 대표이사 직급을 주고 하민은 예준을 투자자로 삼는다",
+   "ja": {
+    "summary": "「猫」と「犬」の可愛い言い間違い遊びから、イェジュンがハミンに代表取締役の役職を渡し、ハミンはイェジュンを投資家にする",
+    "keywords": [
+     "猫",
+     "犬",
+     "代表取締役",
+     "投資家"
+    ],
+    "queries": [
+     "イェジュン ハミン 代表取締役",
+     "イェジュン 投資家"
+    ]
+   },
+   "en": {
+    "summary": "After playful wordplay with cute spellings of cat and dog, Yejun appoints Hamin CEO while Hamin names Yejun his investor",
+    "keywords": [
+     "cat",
+     "dog",
+     "CEO",
+     "investor"
+    ],
+    "queries": [
+     "Yejun Hamin CEO",
+     "Yejun investor"
+    ]
+   },
+   "tw": {
+    "summary": "玩完貓咪和小狗的可愛錯字梗後，藝俊給河玟「代表董事」職稱，河玟則讓藝俊當「投資人」",
+    "keywords": [
+     "貓咪",
+     "小狗",
+     "代表董事",
+     "投資人"
+    ],
+    "queries": [
+     "藝俊 河玟 代表董事",
+     "藝俊 投資人"
+    ]
+   }
+  },
+  {
+   "start": 6115,
+   "ko": "하민이 예준의 귀여운 점으로 1m 안의 립밤과 핸드폰을 못 찾는 걸 꼽고 시야가 좁다고 놀린다",
+   "ja": {
+    "summary": "ハミンがイェジュンの可愛いところとして1m以内のリップクリームとスマホを見つけられないことを挙げ、視野が狭いとからかう",
+    "keywords": [
+     "リップクリーム",
+     "スマホ",
+     "紛失",
+     "視野"
+    ],
+    "queries": [
+     "ハミン イェジュン リップクリーム",
+     "イェジュン 視野"
+    ]
+   },
+   "en": {
+    "summary": "Hamin calls it cute that Yejun loses his lip balm and phone within a meter, teasing him for having narrow vision",
+    "keywords": [
+     "lip balm",
+     "phone",
+     "losing things",
+     "vision"
+    ],
+    "queries": [
+     "Hamin Yejun lip balm",
+     "Yejun narrow vision"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說藝俊可愛的地方是找不到1公尺內的護唇膏和手機，還吐槽他視野太窄",
+    "keywords": [
+     "護唇膏",
+     "手機",
+     "弄丟",
+     "視野"
+    ],
+    "queries": [
+     "河玟 藝俊 護唇膏",
+     "藝俊 視野窄"
+    ]
+   }
+  },
+  {
+   "start": 6890,
+   "ko": "너의 바다를 듣고 예준과 하민이 잔잔한 겨울 밤바다와 새벽바다가 좋다고 이야기를 나눈다",
+   "ja": {
+    "summary": "「Your Sea」を聴いた後、イェジュンとハミンが穏やかな冬の夜の海や明け方の海が好きだと話す",
+    "keywords": [
+     "Your Sea",
+     "君の海",
+     "夜の海",
+     "冬の海",
+     "明け方の海"
+    ],
+    "queries": [
+     "イェジュン ハミン Your Sea",
+     "イェジュン 夜の海"
+    ]
+   },
+   "en": {
+    "summary": "After listening to “Your Sea,” Yejun and Hamin share their love for calm winter night seas and peaceful dawn oceans",
+    "keywords": [
+     "Your Sea",
+     "night sea",
+     "winter ocean",
+     "dawn sea"
+    ],
+    "queries": [
+     "Yejun Hamin Your Sea",
+     "Yejun night sea"
+    ]
+   },
+   "tw": {
+    "summary": "聽完〈你的海〉之後，藝俊和河玟聊起兩人最喜歡平靜的冬夜大海與凌晨的大海",
+    "keywords": [
+     "你的海",
+     "夜海",
+     "冬海",
+     "凌晨海"
+    ],
+    "queries": [
+     "藝俊 河玟 你的海",
+     "藝俊 夜海"
+    ]
+   }
+  },
+  {
+   "start": 6960,
+   "ko": "예준과 하민이 프리랜서라 요일 개념이 없다며 플레이디오 덕에 월요일을 안다고 하고 토요일을 꼽는다",
+   "ja": {
+    "summary": "イェジュンとハミンがフリーランスなので曜日感覚がなく、PL:RADIOのおかげで月曜日だと分かると話し、土曜日を推し曜日に選ぶ",
+    "keywords": [
+     "月曜日",
+     "フリーランス",
+     "曜日",
+     "土曜日"
+    ],
+    "queries": [
+     "イェジュン ハミン フリーランス",
+     "イェジュン 土曜日"
+    ]
+   },
+   "en": {
+    "summary": "Saying freelancers lose track of days and PL:RADIO reminds them it’s Monday, both pick Saturday as their favorite day",
+    "keywords": [
+     "Monday",
+     "freelancer",
+     "weekday",
+     "Saturday"
+    ],
+    "queries": [
+     "Yejun Hamin freelancer",
+     "Yejun Saturday"
+    ]
+   },
+   "tw": {
+    "summary": "兩人笑稱身為自由工作者沒有星期概念，靠PL:RADIO才知道是週一，並一致最喜歡星期六",
+    "keywords": [
+     "星期一",
+     "自由工作者",
+     "星期",
+     "星期六"
+    ],
+    "queries": [
+     "藝俊 河玟 自由工作者",
+     "藝俊 星期六"
+    ]
+   }
+  },
+  {
+   "start": 7200,
+   "ko": "마무리하며 하민이 애교가 기억에 남는다고 하고 예준이 떨려서 수전증이 왔다며 나루토 흉내를 낸다",
+   "ja": {
+    "summary": "エンディングでハミンが愛嬌が印象的だと言い、イェジュンが緊張で手が震えたとナルトの真似をする",
+    "keywords": [
+     "愛嬌",
+     "手の震え",
+     "ナルト",
+     "エンディング"
+    ],
+    "queries": [
+     "ハミン 手の震え",
+     "イェジュン ナルト"
+    ]
+   },
+   "en": {
+    "summary": "Wrapping up, Hamin picks aegyo as the most memorable part, and Yejun jokes his hands are shaking from nerves, referencing Naruto",
+    "keywords": [
+     "aegyo",
+     "shaking hands",
+     "Naruto",
+     "ending"
+    ],
+    "queries": [
+     "Hamin shaking hands",
+     "Yejun Naruto"
+    ]
+   },
+   "tw": {
+    "summary": "結尾時河玟說最難忘的是撒嬌，藝俊說自己緊張到手抖，還突然模仿起火影忍者",
+    "keywords": [
+     "撒嬌",
+     "手抖",
+     "火影忍者",
+     "結尾"
+    ],
+    "queries": [
+     "河玟 手抖",
+     "藝俊 火影忍者"
     ]
    }
   }
