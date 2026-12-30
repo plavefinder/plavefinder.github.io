@@ -2,6 +2,10 @@
  "설명": "영어 화면 문구. text는 [index.html의 한국어, 번역], page는 검색에 쓰는 말",
  "text": [
   [
+   "<li>추천 장면과 키워드 및 장면 설명은 AI가 자막을 분석한 내용으로, 오류가 있을 수 있습니다.</li>",
+   "<li>Suggested moments, keywords and scene descriptions were created by AI from the subtitles and may contain errors.</li>"
+  ],
+  [
    "<p class=\"since\">Since 2026. 자막과 영상 등 PLAVE 콘텐츠의 모든 권리는 VLAST에 있습니다.</p>",
    "<p class=\"since\">Since 2026. All rights to PLAVE content, including subtitles and videos, belong to VLAST.</p>"
   ],
@@ -146,8 +150,8 @@
    "hidden>Show more videos<"
   ],
   [
-   "<summary>검색 방법</summary>",
-   "<summary>Search tips</summary>"
+   "<summary>검색 방법 및 안내사항</summary>",
+   "<summary>Search tips &amp; notes</summary>"
   ],
   [
    "단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.</li>\n<li>‘20초 이내’는 검색한 키워드가 서로 다른 대사에서 20초 이내에 등장하는 장면이에요.",
@@ -166,8 +170,8 @@
    "Select a timestamp to start playback 2 seconds before the scene.</li>\n<li>Select “Show Korean” to see the original Korean subtitles alongside the English translation."
   ],
   [
-   "별을 누르면 장면이 저장되고 첫 화면에 모입니다. 지금 쓰는 브라우저에만 저장됩니다.",
-   "Select ☆ to save a scene. Saved scenes appear on the home page and are stored only in your current browser."
+   "별을 누르면 장면이 저장되고 첫 화면에 모입니다. <br class=\"mo\">저장한 장면에서 ‘펼치기’를 누르면 자막도 볼 수 있습니다.<br>지금 쓰는 브라우저에만 저장됩니다.",
+   "Select ☆ to save a scene. Saved scenes appear on the home page. <br class=\"mo\">Select “Open” to view the subtitles, then “Show Korean” to see the original Korean.<br>Saved scenes are stored only in your current browser."
   ],
   [
    "PLLI가 만든 비공식 사이트입니다.<br>자막 출처:",
