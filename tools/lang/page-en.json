@@ -63,7 +63,7 @@
   ],
   [
    "플레이브 라이브에서 찾고 싶은 순간을 찾아드려요",
-   "Find the PLAVE live moments you want to see again."
+   "Find your favorite moments from PLAVE’s livestreams."
   ],
   [
    "aria-label=\"찾는 방법\"",
@@ -79,7 +79,7 @@
   ],
   [
    "placeholder=\"유튜브 라이브에서 찾고싶은 키워드\" aria-label=\"찾을 단어\"",
-   "placeholder=\"Type any words you remember\" aria-label=\"Words to search\""
+   "placeholder=\"Enter any keywords you remember\" aria-label=\"Keywords to search\""
   ],
   [
    "aria-label=\"검색어 지우기\"",
@@ -99,7 +99,7 @@
   ],
   [
    "aria-label=\"멤버\"><option value=\"\">모든 멤버<",
-   "aria-label=\"Member\"><option value=\"\">Members<"
+   "aria-label=\"Member\"><option value=\"\">All members<"
   ],
   [
    "label=\"누구 이야기인지\"",
@@ -111,7 +111,7 @@
   ],
   [
    "aria-label=\"정렬\"><option value=\"auto\">관련도순<",
-   "aria-label=\"Sort\"><option value=\"auto\">Relevant<"
+   "aria-label=\"Sort\"><option value=\"auto\">Relevance<"
   ],
   [
    ">최신순<",
@@ -139,27 +139,27 @@
   ],
   [
    "단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.",
-   "Type several words to find scenes where they come up together, in any order."
+   "Enter multiple keywords in any order to find scenes where they appear together.</li>\n<li>“Within 20s” means your keywords come up in separate lines within 20 seconds."
   ],
   [
    "검색 결과에서 ‘은호 이야기’를 고르면 은호가 주인공인 장면만, ‘은호’를 고르면 은호가 말한 것으로 확인되는 대사만 나옵니다.",
-   "In the results, choose “About Eunho” for scenes about him, or “Eunho” for lines identified as his."
+   "Filter results by member.<br>· “About Eunho”: scenes about Eunho<br>· “Eunho”: scenes where Eunho speaks"
   ],
   [
    "띄어쓰기나 대소문자는 구분하지 않습니다.",
-   "Capital letters don’t matter, and forms like “dance” and “dancing” are matched together. You can also search in Korean."
+   "Searches are case-insensitive. Related word forms, such as “dance” and “dancing,” are also matched.</li>\n<li>You can also search in Korean."
   ],
   [
    "시간을 누르면 그 장면 2초 전부터 재생됩니다.",
-   "Tap a time to play from 2 seconds before that moment."
+   "Select a timestamp to start playback 2 seconds before the scene.</li>\n<li>Select “Show Korean” to see the original Korean subtitles alongside the English translation."
   ],
   [
    "별을 누르면 장면이 저장되고 첫 화면에 모입니다. 지금 쓰는 브라우저에만 저장됩니다.",
-   "Tap the star to save a scene. Saved scenes appear on the home screen and are kept only in this browser."
+   "Select ☆ to save a scene. Saved scenes appear on the home page and are stored only in your current browser."
   ],
   [
    "팬이 만든 비공식 페이지입니다.<br>자막 출처:",
-   "An unofficial page made by a fan.<br>Subtitles from:"
+   "An unofficial fan-made website.<br>Subtitle source:"
   ],
   [
    "<br>제보·의견:",
@@ -171,7 +171,7 @@
   ],
   [
    "'앞뒤 대화'",
-   "'More lines'"
+   "'Show context'"
   ],
   [
    "'여는 중…'",
@@ -183,11 +183,11 @@
   ],
   [
    "'가까운 대사'",
-   "'Nearby lines'"
+   "'Within 20s'"
   ],
   [
    "`대사에는 없지만 ‘${key}’ 장면이에요`",
-   "`Not in the lines, but this scene is about “${key}”`"
+   "`Related to “${key}”`"
   ],
   [
    "n + '곳'",
@@ -259,7 +259,7 @@
   ],
   [
    "'추천 키워드 에피소드', tips, '다른 키워드'",
-   "'Try these', tips, 'Show others'"
+   "'Suggested searches', tips, 'Shuffle'"
   ],
   [
    "'혹시 이 말인가요?'",
@@ -287,7 +287,7 @@
   ],
   [
    "'최초 검색 시 한 번만 자막을 다운로드합니다.'",
-   "'Subtitles are downloaded only once, on your first search.'"
+   "'Subtitles are downloaded when you first search.'"
   ],
   [
    "'다시 받기'",
@@ -319,7 +319,7 @@
   ],
   [
    "(wide.matches ? '' : '플레이브 ') + '유튜브 라이브에서 찾고싶은 키워드'",
-   "(wide.matches ? 'Type any words you remember' : 'Words you remember from a live')"
+   "(wide.matches ? 'Enter any keywords you remember' : 'Search PLAVE livestreams')"
   ],
   [
    "'자막을 열지 못했어요. 새로고침해 주세요'",
@@ -367,7 +367,7 @@
   ],
   [
    ".side{display:flex;",
-   "@media(max-width:480px){.bar select{font-size:14px;padding-left:9px;padding-right:2px;max-width:31vw}#who{width:auto}#bar>div{display:flex;flex-wrap:nowrap;gap:6px;width:100%}#bar select{flex:1 1 0;min-width:0}}.nb{display:inline-block}@media(min-width:760px){.lead .nb{display:inline}}.side{display:flex;"
+   "@media(max-width:480px){#bar>div{display:flex;flex-wrap:nowrap;gap:6px;width:100%}#bar select{flex:1.1 1 0;width:auto;min-width:0;max-width:none;font-size:13px;padding-left:9px;padding-right:2px}#bar #year{flex-grow:.8}}@media(max-width:389px){.hero h2{font-size:19px!important}}@media(min-width:760px){.lead{white-space:nowrap}}.nb{display:inline-block}@media(min-width:760px){.lead .nb{display:inline}}.side{display:flex;"
   ],
   [
    ".hero h2{font-size:38px;",

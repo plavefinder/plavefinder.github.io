@@ -6,14 +6,14 @@
    "start": 793,
    "ko": "하민이 싱크대 역류와 현관문 고장으로 하루에 수리를 두 번 부르고 화장실 불도 안 꺼져 와르르 맨션이라고 한다",
    "ja": {
-    "summary": "ハミンの家でシンクの逆流と玄関ドアの故障が重なり、一日に2回も修理を呼んで「ガラガラマンション」だと話す",
+    "summary": "ハミンが、シンクの逆流や玄関ドアの故障で1日に2回も修理が必要になり、自宅がボロボロになってきたと冗談を言う",
     "keywords": [
      "シンク",
      "逆流",
      "玄関",
      "故障",
      "修理",
-     "マンション"
+     "ボロボロ"
     ],
     "queries": [
      "ハミン 家 故障",
@@ -21,29 +21,29 @@
     ]
    },
    "en": {
-    "summary": "Hamin calls his place a “crumbling mansion” after his sink backs up and his front door breaks, calling for repairs twice in one day",
+    "summary": "Hamin jokes that his apartment is falling apart after his sink backs up and his front door breaks, requiring two repairs in one day",
     "keywords": [
+     "apartment falling apart",
      "sink",
      "clogged sink",
      "front door",
      "broken",
-     "repair",
-     "crumbling mansion"
+     "repair"
     ],
     "queries": [
-     "Hamin crumbling mansion",
+     "Hamin apartment falling apart",
      "Hamin sink repair"
     ]
    },
    "tw": {
-    "summary": "河玟家水槽倒灌、大門又壞掉，一天叫了兩次維修，說自己家是「崩塌公寓」",
+    "summary": "河玟家的水槽倒灌，連大門也壞了，一天就得修兩次，讓他忍不住開玩笑說家裡快散架了",
     "keywords": [
      "水槽",
      "倒灌",
      "大門",
      "故障",
      "維修",
-     "崩塌公寓"
+     "快散架"
     ],
     "queries": [
      "河玟 家裡 故障",

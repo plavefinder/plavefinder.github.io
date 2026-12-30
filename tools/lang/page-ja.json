@@ -87,7 +87,7 @@
   ],
   [
    "placeholder=\"유튜브 라이브에서 찾고싶은 키워드\" aria-label=\"찾을 단어\"",
-   "placeholder=\"覚えているキーワードを入力\" aria-label=\"検索キーワード\""
+   "placeholder=\"覚えているキーワードやセリフを入力\" aria-label=\"検索キーワード\""
   ],
   [
    "aria-label=\"검색어 지우기\"",
@@ -171,7 +171,7 @@
   ],
   [
    ">많이 나온 순<",
-   ">多い順<"
+   ">シーン数順<"
   ],
   [
    "aria-label=\"최근 검색어, 추천 키워드 에피소드, 저장한 장면\"",
@@ -187,7 +187,7 @@
   ],
   [
    "단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.",
-   "複数のキーワードを入力すると、順番に関係なく、それらが一緒に出てくるシーンを検索できます。"
+   "複数のキーワードを入力すると、順番に関係なく、それらが一緒に出てくるシーンを検索できます。</li>\n<li>「20秒以内」と表示されるシーンでは、入力したキーワードが20秒以内の別々のセリフに出てきます。"
   ],
   [
    "검색 결과에서 ‘은호 이야기’를 고르면 은호가 주인공인 장면만, ‘은호’를 고르면 은호가 말한 것으로 확인되는 대사만 나옵니다.",
@@ -219,7 +219,7 @@
   ],
   [
    ".side{display:flex;",
-   ".nb{display:inline-block}@media(min-width:860px){.lead{white-space:nowrap;font-size:16px}.lead .nb{display:inline}}.side{display:flex;"
+   "@media(max-width:480px){#bar>div{display:flex;flex-wrap:nowrap;gap:6px;width:100%}#bar select{flex:1 1 0;width:auto;min-width:0;max-width:none;font-size:13px;padding-left:9px;padding-right:2px}}.nb{display:inline-block}@media(min-width:860px){.lead{white-space:nowrap;font-size:16px}.lead .nb{display:inline}}.side{display:flex;"
   ],
   [
    "'앞뒤 대화'",
@@ -235,11 +235,11 @@
   ],
   [
    "'가까운 대사'",
-   "'近いセリフ'"
+   "'20秒以内'"
   ],
   [
    "`대사에는 없지만 ‘${key}’ 장면이에요`",
-   "`「${key}」に関連するシーンです`"
+   "`「${key}」に関連するシーン`"
   ],
   [
    "n + '곳'",
@@ -371,7 +371,7 @@
   ],
   [
    "(wide.matches ? '' : '플레이브 ') + '유튜브 라이브에서 찾고싶은 키워드'",
-   "(wide.matches ? '覚えているキーワードを入力' : 'PLAVEの配信をキーワードで検索')"
+   "(wide.matches ? '覚えているキーワードやセリフを入力' : 'PLAVEの配信をキーワードで検索')"
   ],
   [
    "'자막을 열지 못했어요. 새로고침해 주세요'",
@@ -568,6 +568,6 @@
    ]
   ],
   "inKo": "韓国語も表示",
-  "noKo": "韓国語を隠す"
+  "noKo": "韓国語を非表示"
  }
 }
