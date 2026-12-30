@@ -25,7 +25,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 .star{float:right;width:44px;height:44px;margin:-9px -10px 0 2px;padding:0;border:0;background:none;color:var(--sub);cursor:pointer}.star svg{display:block;width:23px;height:23px;margin:auto;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}.star[aria-pressed=true]{color:light-dark(#f2a200,#ffc63d)}.star[aria-pressed=true] svg{fill:currentColor}
 #home .saved{display:block;background:var(--card);border-radius:16px;box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}#home .saved>div{gap:0 11px;flex-wrap:nowrap;align-items:center;padding:9px 4px 9px 12px}#home .saved>div+div{border-top:1px solid var(--line)}.saved .play{flex:none;min-width:86px;padding:0 9px;font-size:14px}.saved p{flex:1;min-width:0;margin:0;font-size:15px;line-height:1.45}.saved small{display:block;color:var(--sub);font-size:13px}.saved b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:600;overflow-wrap:anywhere}#home .saved .del{flex:none;width:40px;padding:0;background:none;box-shadow:none;color:var(--sub);font-size:19px;font-weight:400}
 #home .saved>div{flex-wrap:wrap}#home .saved .see{display:block;width:100%;min-height:44px;padding:0;background:none;box-shadow:none;border-radius:6px;text-align:left;white-space:normal;font-size:15px;line-height:1.45}.see i{font-style:normal;color:var(--link);margin-left:4px;text-decoration:underline;text-underline-offset:3px}.see[aria-expanded=true] b{-webkit-line-clamp:none}#home .saved .lines{flex:0 0 100%;box-sizing:border-box;grid-template-columns:64px minmax(0,1fr);margin:8px 0 4px;padding-right:10px}
-.side{display:flex;align-items:center;gap:10px;flex:none}.lang{display:flex;align-items:center;min-height:36px;padding:0 10px;border-radius:10px;background:var(--chip);color:var(--link);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.quote .ko{font-size:14px;color:var(--sub)}.top{gap:8px!important}.top h1{flex:none}.wrap .side{flex:0 1 auto;min-width:0}#info{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lang{flex:none}.ttl p>*,.ttl p::before{white-space:nowrap}@media(max-width:480px){.wrap .head .ttl p{gap:10px;font-size:13px}}@media(max-width:410px){.wrap .logo{font-size:17px;gap:5px}.wrap .logo img{width:26px;height:26px;margin-right:1px}.side{gap:6px}.wrap .side span{font-size:12px}.lang{padding:0 8px;font-size:12px}}@media(max-width:374px){.wrap .hero h2{font-size:19px}}
+.side{display:flex;align-items:center;gap:10px;flex:none}.lang{display:flex;align-items:center;min-height:36px;padding:0 10px;border-radius:10px;background:var(--chip);color:var(--link);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.ko{display:block;font-size:14px;line-height:1.5;color:var(--sub)}.noko .ko{display:none}.top{gap:8px!important}.top h1{flex:none}.wrap .side{flex:0 1 auto;min-width:0}#info{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lang{flex:none}.ttl p>*,.ttl p::before{white-space:nowrap}@media(max-width:480px){.wrap .head .ttl p{gap:10px;font-size:13px}}@media(max-width:410px){.wrap .logo{font-size:17px;gap:5px}.wrap .logo img{width:26px;height:26px;margin-right:1px}.side{gap:6px}.wrap .side span{font-size:12px}.lang{padding:0 8px;font-size:12px}}@media(max-width:374px){.wrap .hero h2{font-size:19px}}
 #who{width:112px}@media(max-width:480px){#who{width:110px;padding-left:8px;padding-right:2px;font-size:13px}}
 #home .copy{display:block;margin:12px auto 0;padding:0 22px;color:var(--link);border:1.5px solid var(--line)}#home .copy.ok{background:var(--ac);color:#fff}
 </style></head><body><div class="wrap">
@@ -374,18 +374,28 @@ function speech(v, [i, j, level, label, , from, key], words) {
   if (key) right.append(el('p', 'why', `대사에는 없지만 ‘${key}’ 장면이에요`));
   const quote = el('dl', 'quote'), to = Math.min(j, i + 7);
   for (let k = i; k <= to; k++) { const dd = marked(text[k], words), w = WHO[v.s[k]]; if (w) { const n = el('span', 'who'), dot = el('i'); dot.style.background = w[1]; n.append(dot, w[0]); dd.prepend(n); } quote.append(dd); }
-  const inKo = l => { for (let k = i; k <= to; k++) { const d = marked(l[k], J() ? [] : words); d.className = 'ko'; d.lang = 'ko'; quote.append(d); } };
-  if (JA && !J()) inKo(v.lines);
+  // 일본어판: 한국어 원문을 같은 줄 바로 밑에 붙인다. 펼친 대화에도 같이
+  const rows = []; let ko = null;
+  const inKo = () => { if (ko) for (const r of rows) if (!r[2]) { const p = el('span', 'ko'); p.lang = 'ko'; p.append(...marked(ko[r[0]], J() ? [] : words).childNodes); r[1].append(p); r[2] = p; } };
+  if (JA) quote.querySelectorAll('dd').forEach((d, n) => rows.push([i + n, d]));
+  if (JA && !J()) { ko = v.lines; inKo(); }
   lines.hidden = true; say.setAttribute('aria-expanded', 'false');
   say.onclick = async () => {
     if (v.x == null) { say.textContent = '여는 중…'; try { await loadWhole(v); } catch { say.textContent = '앞뒤 대화'; return; } }
     v.lines ??= v.x.split('\n');
-    if (!lines.childNodes.length) for (let k = 0; k < v.t.length; k++) if (v.t[k] >= v.t[i] - 15 && v.t[k] <= v.t[j] + 30) lines.append(...line(v, k, marked(text[k], words)));
-    lines.hidden = !lines.hidden; quote.hidden = !lines.hidden; say.textContent = lines.hidden ? '앞뒤 대화' : '접기'; say.setAttribute('aria-expanded', String(!lines.hidden));
+    if (!lines.childNodes.length) for (let k = 0; k < v.t.length; k++) if (v.t[k] >= v.t[i] - 15 && v.t[k] <= v.t[j] + 30) { const d = marked(text[k], words); lines.append(...line(v, k, d)); if (JA) rows.push([k, d]); }
+    inKo(); lines.hidden = !lines.hidden; quote.hidden = !lines.hidden; say.textContent = lines.hidden ? '앞뒤 대화' : '접기'; say.setAttribute('aria-expanded', String(!lines.hidden));
   };
   right.append(quote, lines);
   const foot = el('div', 'keys'); foot.append(say);
-  if (JA && J()) { const ko = el('button', '', P.inKo); ko.onclick = async () => { ko.disabled = true; try { await loadB(v, 'ko'); } catch { ko.disabled = false; return; } inKo(v.B.ko.x.split('\n')); ko.remove(); }; foot.append(ko); }
+  if (JA) {
+    const b = el('button', '', J() ? P.inKo : P.noKo), old = J() ? null : ko; let on = !!old;
+    b.onclick = async () => {
+      if (!on && !ko) { b.disabled = true; try { await loadB(v, 'ko'); ko = v.B.ko.x.split('\n'); } catch { return; } finally { b.disabled = false; } inKo(); }
+      on = !on; right.classList.toggle('noko', !on); b.textContent = on ? P.noKo : P.inKo;
+    };
+    foot.append(b);
+  }
   const seg = v.k?.find(k => k[0] <= i && k[1] >= i);
   if (seg) { for (const w of seg[2].split(' ')) { const b = el('button', '', '#' + w); b.onclick = () => go(w); foot.append(b); } }
   right.append(foot); c.append(left, right); return c;
