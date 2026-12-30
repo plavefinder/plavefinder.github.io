@@ -29,7 +29,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 #home .saved>div{flex-wrap:wrap}#home .saved .see{display:block;width:100%;min-height:44px;padding:0;background:none;box-shadow:none;border-radius:6px;text-align:left;white-space:normal;font-size:15px;line-height:1.45}.see i{font-style:normal;color:var(--link);margin-left:4px;text-decoration:underline;text-underline-offset:3px}.see[aria-expanded=true] b{-webkit-line-clamp:none}#home .saved .lines{flex:0 0 100%;box-sizing:border-box;grid-template-columns:64px minmax(0,1fr);margin:8px 0 4px;padding-right:10px}
 .side{display:flex;align-items:center;gap:10px;flex:none}.lang{display:flex;align-items:center;min-height:36px;padding:0 10px;border-radius:10px;background:var(--chip);color:var(--link);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.ko{display:block;font-size:14px;line-height:1.5;color:var(--sub)}.noko .ko{display:none}.top{gap:8px!important}.top h1{flex:none}.wrap .side{flex:0 1 auto;min-width:0}#info{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.langs{position:relative;flex:none}.langs[open]{padding:0!important}summary.lang{gap:5px;min-height:38px;padding:0 10px;list-style:none;cursor:pointer}summary.lang::-webkit-details-marker{display:none}.lang svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}.langs div{position:absolute;right:0;top:44px;z-index:9;min-width:140px;padding:6px;border-radius:14px;background:var(--card);box-shadow:0 8px 28px #0003}.langs a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;color:var(--ink);font-size:15px;text-decoration:none;white-space:nowrap}.langs a:hover{background:var(--chip)}.langs a[aria-current]{color:var(--link);font-weight:700;background:var(--chip)}@media(max-width:480px){.lang b{display:none}summary.lang{width:40px;padding:0;justify-content:center}}.ttl p>*,.ttl p::before{white-space:nowrap}@media(max-width:480px){.wrap .head .ttl p{gap:10px;font-size:13px}}@media(max-width:410px){.wrap .logo{font-size:17px;gap:5px}.wrap .logo img{width:26px;height:26px;margin-right:1px}.side{gap:6px}.wrap .side span{font-size:12px}.lang{padding:0 8px;font-size:12px}}@media(max-width:374px){.wrap .hero h2{font-size:19px}}
 #who{width:112px}@media(max-width:480px){#who{width:110px;padding-left:8px;padding-right:2px;font-size:13px}}
-#home .copy{display:block;margin:12px auto 0;padding:0 22px;color:var(--link);border:1.5px solid var(--line)}#home .copy.ok{background:var(--ac);color:#fff}
+#home .copy{display:block;position:relative;min-height:34px;margin:12px auto 0;padding:0 14px;border-radius:11px;font-size:13px;color:var(--link);border:1px solid var(--line);box-shadow:none}#home .copy::after{content:'';position:absolute;inset:-6px}#home .copy.ok{background:var(--ac);color:#fff}
 </style></head><body><div class="wrap">
 <style>
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0}
@@ -531,7 +531,7 @@ function fillLines(box, v, from, to) {
 }
 function shelf(h) {              // 첫 화면의 저장한 장면: 최근 3개만 보이고, 더 보기를 누르면 전부
   if (!saved().length) return;
-  const t = el('h3', '', '저장한 장면'), box = el('div', 'saved'), more = el('button', 'wipe'), copy = el('button', 'copy', '목록 복사'); let all = false, timer; more.type = copy.type = 'button';
+  const t = el('h3', '', '저장한 장면'), box = el('div', 'saved'), more = el('button', 'wipe'), copy = el('button', 'copy', '저장한 장면 복사'); let all = false, timer; more.type = copy.type = 'button';
   const fill = () => {
     const l = saved(); if (!l.length) { [t, box, copy].forEach(e => e.remove()); h.hidden = !h.childNodes.length; return; }
     more.hidden = l.length <= 3; more.textContent = all ? '접기' : `더 보기 (${l.length.toLocaleString()})`;
@@ -552,7 +552,7 @@ function shelf(h) {              // 첫 화면의 저장한 장면: 최근 3개�
   more.onclick = () => { all = !all; fill(); };
   copy.onclick = async () => {
     const l = saved(), ok = await copyText([`PLAVE Live Finder에서 저장한 장면 ${l.length}개`, ...l.map(x => `${dots(x.d)} ${hms(x.t)}\n${x.s}\n${x.yt ? `https://youtu.be/${x.yt}?t=${Math.max(0, x.t - 2)}` : link(x)}`)].join('\n\n'));
-    copy.textContent = ok ? '✓ 복사했어요' : '복사하지 못했어요'; copy.classList.toggle('ok', ok); clearTimeout(timer); timer = setTimeout(() => { copy.textContent = '목록 복사'; copy.classList.remove('ok'); }, 2000);
+    copy.textContent = ok ? '✓ 복사했어요' : '복사하지 못했어요'; copy.classList.toggle('ok', ok); clearTimeout(timer); timer = setTimeout(() => { copy.textContent = '저장한 장면 복사'; copy.classList.remove('ok'); }, 2000);
   };
   t.append(more); h.append(t, box, copy); fill();
 }
