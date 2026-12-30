@@ -16,6 +16,8 @@
 :root{color-scheme:light dark;--bg:light-dark(#f5f6fd,#14142a);--card:light-dark(#fff,#1f1f3b);--ink:light-dark(#1f2145,#eeeeff);--sub:light-dark(#5d6180,#a9acd0);--line:light-dark(#e9e9f4,#33345a);--ac:light-dark(#5748c0,#6a5ad6);--link:light-dark(#4b3bb0,#c3b9ff);--chip:light-dark(#f0edff,#2d2b58);--hl:light-dark(#ffe08a,#7a5c10)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+html{scrollbar-gutter:stable}
+footer .since{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:13px}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:860px;margin:auto;padding:0 16px 48px}
@@ -60,7 +62,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 </g><g class="b"><g transform="translate(118 64) scale(0.66)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2f9bff"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g><g class="b"><g transform="translate(300 56) scale(0.72)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#8a35ff"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g></g><g class="b"><g transform="translate(313 148) scale(0.62)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#ff7fd6"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g><g class="b"><g transform="translate(98 136) scale(0.63)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#f04a4a"/><g fill="#fff"><circle cx="-17" r="5.5"/><circle r="5.5"/><circle cx="17" r="5.5"/></g></g></g><g class="b"><g transform="translate(130 201) scale(0.6)"><path class="hm" transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2b2b3d"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g></g></svg>
 <p class="lead"><span class="nb">從 PLAVE 的直播中，</span><span class="nb">找到你想重看的片段。</span></p>
 <div class="mode" role="group" aria-label="搜尋方式"><button id="mWord" aria-pressed="true">關鍵字</button><button id="mStory" aria-pressed="false">故事</button></div>
-<form id="form"><div class="box"><input id="q" type="search" placeholder="輸入你記得的關鍵字" aria-label="搜尋關鍵字" autocomplete="off" enterkeyhint="search"><button id="clear" type="button" aria-label="清除搜尋文字" hidden>×</button><button id="find" type="submit" aria-label="搜尋" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></div><button id="run" hidden>搜尋</button></form>
+<form id="form"><div class="box"><input id="q" type="search" placeholder="輸入你記得的關鍵字" aria-label="搜尋關鍵字" autocomplete="off" enterkeyhint="search"><button id="clear" type="button" aria-label="清除搜尋文字" hidden>×</button><button id="find" type="submit" aria-label="搜尋" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button><div id="past" hidden></div></div><button id="run" hidden>搜尋</button></form>
 <div class="tags" id="tags"></div>
 </section>
 <style>
@@ -110,9 +112,19 @@ footer{margin-top:28px;word-break:normal;overflow-wrap:anywhere}footer li{margin
 #rel .swap{background:none;box-shadow:inset 0 0 0 1.5px var(--link)}
 #home h3{display:flex;justify-content:space-between;align-items:center}#home h3 .wipe{min-height:36px;margin:-8px 0;padding:0 4px;background:none;box-shadow:none;color:var(--sub);font-size:14px;font-weight:500}#home div button{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#home .mine{display:flex;max-width:100%;border-radius:14px;background:var(--card);box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}#home .mine button{background:none;box-shadow:none;padding-right:2px;min-width:0}#home .mine .del{flex:none;width:38px;padding:0 4px 0 0;color:var(--sub);font-size:19px;font-weight:400}#home .mine button:hover{color:var(--link)}
 #q:not(:placeholder-shown){padding-right:100px}#clear{right:51px}#find{position:absolute;right:7px;top:7px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--ac);color:#fff}#find svg{position:static;width:22px}
+/* 장면 모음 */
+#home .cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#home .cats button{display:flex;align-items:center;gap:10px;min-height:58px;padding:0 14px;border-radius:16px;text-align:left;white-space:normal;line-height:1.25;font-size:16px;font-weight:700}.cats svg,.cell svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}.cats svg{flex:none;width:26px;height:26px;stroke-width:2;color:var(--link)}
+@media(max-width:380px){#home .cats button{gap:8px;padding:0 11px;letter-spacing:-.02em}}
+@media(min-width:760px){#home .cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* 최근 검색어: 검색창을 눌렀을 때만 */
+.hero{z-index:2}#past{position:absolute;z-index:3;left:0;right:0;top:calc(100% + 6px);padding:6px;border-radius:16px;background:var(--card);box-shadow:0 10px 30px light-dark(#4b3bb033,#0009)}#past p{display:flex;justify-content:space-between;align-items:center;margin:0;padding:0 4px 0 12px;font-size:14px;color:var(--sub)}#past p button{min-height:44px;padding:0 8px;background:none}#past div{display:flex}#past div button{min-height:44px;background:none;border-radius:10px}#past div button:first-child{flex:1;padding:0 12px;text-align:left;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#past div button:last-child{flex:none;width:44px;color:var(--sub);font-size:19px}#past button:hover{background:var(--chip)}
+.cat,#main{margin-top:2px}.back{display:block;min-height:44px;padding:0 4px;background:none;color:var(--link);font-weight:700}.cat h2{margin:0 4px 12px;font-size:24px;line-height:1.3;letter-spacing:-.03em}.cat h2 small{margin-left:7px;font-size:15px;font-weight:500;color:var(--sub);letter-spacing:0}
+.pick{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}.pick::-webkit-scrollbar{display:none}.pick button{flex:1 0 auto;min-height:44px;padding:0 10px;border-radius:12px;background:var(--card);font-size:14px;font-weight:700;white-space:nowrap}.pick i{display:inline-block;width:8px;height:8px;margin-right:5px;border-radius:50%;box-shadow:0 0 0 1px light-dark(#fff,#ffffffa0)}.pick button[aria-pressed=true]{background:var(--ac);color:#fff}
+.turn{display:flex;justify-content:space-between;align-items:center;margin:10px 0}.turn button,.turn select,.again{min-height:44px;padding:0 14px;border-radius:12px;background:var(--chip);color:var(--link);font-size:15px;font-weight:700}.turn select{border:0;padding:0 8px}.again{display:block;width:100%;min-height:50px;margin:4px 0 20px}
+.cell{margin-bottom:10px;padding:15px 15px 12px;border-radius:18px;background:var(--card);box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}.cell>p{margin:0 0 8px;word-break:keep-all;font-weight:700;line-height:1.5;overflow-wrap:anywhere}.cell .foot{display:flex;align-items:center;gap:12px;clear:both}.cell .foot small{font-size:13.5px;color:var(--sub);font-variant-numeric:tabular-nums}.cell .foot .say{margin:0;color:var(--link)}.cell .foot .play{margin-left:auto;min-width:92px;padding:0 12px}.cell .lines{margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}
 </style>
 <main>
-<div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="年份"><option value="">所有年份</option></select><select id="who" aria-label="成員"><option value="">所有成員</option><optgroup label="關於誰"><option value="이야기-예준">關於藝俊</option><option value="이야기-노아">關於諾亞</option><option value="이야기-밤비">關於斑比</option><option value="이야기-은호">關於銀虎</option><option value="이야기-하민">關於河玟</option></optgroup><optgroup label="誰說的"><option value="1">藝俊</option><option value="2">諾亞</option><option value="3">斑比</option><option value="4">銀虎</option><option value="5">河玟</option></optgroup></select><select id="sort" aria-label="排序"><option value="auto">最相關</option><option value="new">最新</option><option value="old">最舊</option><option value="many">片段最多</option></select></div></div>
+<button id="main" class="back" type="button" hidden></button><div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="年份"><option value="">所有年份</option></select><select id="who" aria-label="成員"><option value="">所有成員</option><optgroup label="關於誰"><option value="이야기-예준">關於藝俊</option><option value="이야기-노아">關於諾亞</option><option value="이야기-밤비">關於斑比</option><option value="이야기-은호">關於銀虎</option><option value="이야기-하민">關於河玟</option></optgroup><optgroup label="誰說的"><option value="1">藝俊</option><option value="2">諾亞</option><option value="3">斑比</option><option value="4">銀虎</option><option value="5">河玟</option></optgroup></select><select id="sort" aria-label="排序"><option value="auto">最相關</option><option value="new">最新</option><option value="old">最舊</option><option value="many">片段最多</option></select></div></div>
 <div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="最近搜尋、推薦關鍵字、收藏片段" hidden></section><button id="more" hidden>看更多影片</button>
 </main>
 <footer><p id="foot"></p>
@@ -125,7 +137,7 @@ footer{margin-top:28px;word-break:normal;overflow-wrap:anywhere}footer li{margin
 <li>點選「顯示韓文」，即可同時查看繁體中文字幕和韓文原文。</li>
 <li>點選 ☆ 即可收藏片段，並在首頁查看。<br>※收藏內容僅儲存在目前使用的瀏覽器中。</li>
 </ul></details>
-<p class="end">這是粉絲製作的非官方網站。<br>字幕來源： <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>意見回饋： <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p></footer>
+<p class="end">這是 PLLI 製作的非官方網站。<br>字幕來源： <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>意見回饋： <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p><p class="since">Since 2026. 字幕、影片等 PLAVE 內容的所有權利均屬於 VLAST。</p></footer>
 </div>
 <script>window.PAGE = {"lang":"tw","simp":"砾礫苌萇缄緘畴疇鹮䴉蛰蟄鹏鵬禀稟娆嬈皑皚撷擷蛊蠱桩樁蝎蠍椭橢籁籟诨諢擞擻鹃鵑琏璉赝贗龌齷龊齪荨蕁驹駒铱銥冯馮惮憚芜蕪酝醞闽閩讹訛赂賂庐廬虱蝨颅顱馍饃辘轆闵閔铋鉍岿巋鲪鮶抡掄泞濘诙詼颓頹癫癲鸳鴛鸯鴦螨蟎蹒蹣阂閡澜瀾蹿躥贿賄咛嚀谴譴懑懣惭慚蓟薊疖癤仑崙粝糲瑶瑤镳鑣渎瀆垄壟镕鎔骏駿阎閻蜕蛻撸擼轧軋啬嗇谛諦毂轂轿轎镊鑷籼秈闺閨糍餈锂鋰觅覓烨燁瓮甕县縣诩詡厮廝驿驛毙斃钧鈞岘峴怅悵妩嫵弥彌斓斕揽攬蚀蝕碱鹼疱皰萦縈莹瑩浃浹亵褻锉銼吕呂鲮鯪袅嫋跄蹌飒颯讼訟帧幀铰鉸钿鈿镀鍍缤繽瘪癟搂摟饵餌苏蘇绉縐铂鉑镯鐲猬蝟鲥鰣聋聾掺摻巩鞏缉緝镐鎬彦彥罂罌窜竄怼懟烬燼胫脛觑覷诲誨参參荫蔭诣詣缴繳贬貶迁遷瞩矚藓蘚浊濁沦淪诬誣赎贖啸嘯赁賃鲤鯉坞塢镶鑲斋齋鲽鰈缅緬纫紉佣傭铬鉻驻駐辍輟濑瀨馊餿堕墮黾黽掸撣厦廈颇頗鲶鯰毁毀筝箏轩軒槛檻涣渙锣鑼寝寢鸵鴕凄悽鹊鵲邓鄧槟檳贻貽鲈鱸悯憫诽誹谤謗敛斂鲂魴铠鎧荆荊鹉鵡锹鍬镲鑔羟羥哝噥涛濤禄祿舆輿疮瘡窑窯颧顴陨隕滨濱矫矯缜縝肮骯坛壇坝壩贫貧锚錨赃贓笃篤肾腎卤滷箫簫辫辮镰鐮锄鋤旷曠凛凜脐臍纶綸仆僕踊踴诃訶馁餒贱賤鲻鯔躯軀宪憲崭嶄癞癩涡渦脓膿淀澱鲔鮪飕颼枣棗潇瀟冈岡雳靂窥窺钠鈉伫佇忏懺殴毆渍漬颚顎犸獁抠摳橱櫥赐賜舰艦鹌鵪鹑鶉龈齦岗崗钦欽苇葦咏詠鬓鬢钙鈣铝鋁涤滌轶軼馒饅娅婭鹦鸚兑兌茎莖稣穌鹫鷲阀閥蝾蠑鳎鰨埚堝搁擱烩燴绞絞肴餚髋髖沥瀝债債鳀鯷粮糧钞鈔骆駱蕴蘊觊覬觎覦桨槳獭獺厢廂鳍鰭讳諱颌頜斩斬缚縛矶磯湾灣贩販桧檜硕碩缀綴赘贅缆纜髅髏铲鏟筛篩辟闢坟墳赔賠狭狹蹑躡炽熾捣搗晋晉缕縷呕嘔雇僱庞龐滥濫岭嶺喽嘍哗嘩辙轍挞撻馋饞吨噸禅禪酿釀荟薈贷貸蚝蠔钝鈍讽諷俭儉绸綢栅柵驴驢痪瘓汹洶偿償跷蹺烁爍鳄鱷纲綱耸聳庙廟渔漁珑瓏鲑鮭驯馴瞒瞞诅詛缭繚鉴鑑榈櫚铛鐺鲭鯖犷獷渊淵届屆谚諺铅鉛嘱囑栖棲昼晝胧朧荡蕩钳鉗绣繡锏鐧窃竊驭馭舱艙琼瓊锤錘镁鎂枫楓劝勸帜幟饲飼屿嶼嚣囂隶隸驰馳杨楊嘤嚶谍諜祸禍汇彙怂慫泻瀉屉屜鼹鼴顽頑饥飢骇駭诵誦饶饒砖磚锥錐颠顛诠詮绎繹粪糞艳豔阁閣蛎蠣谋謀逻邏岂豈摊攤鳕鱈铭銘鳅鰍琐瑣绅紳胁脅衔銜贯貫盏盞呛嗆捞撈纷紛悦悅莲蓮诡詭绊絆挚摯诈詐滩灘叽嘰栋棟瘫癱巅巔荚莢庄莊龚龔荞蕎渗滲锦錦锈鏽铜銅帐帳踪蹤靓靚鸥鷗溅濺驳駁挣掙筹籌帘簾拨撥赵趙缪繆税稅贞貞脉脈辅輔绰綽骚騷炼鍊伪偽鹤鶴抚撫鳃鰓韧韌谬謬诸諸浑渾筑築刹剎钉釘狮獅穷窮笼籠矿礦泼潑饪飪厂廠叁叄邮郵纱紗恒恆侦偵怜憐衅釁侣侶窝窩谊誼胀脹焕煥陈陳获獲蚂螞拦攔径徑盗盜郑鄭颖穎牺犧壶壺镭鐳垒壘匀勻栏欄秃禿厕廁蚁蟻驱驅锡錫啧嘖飙飆愤憤暧曖唠嘮浏瀏勋勳惧懼践踐叹嘆翘翹谜謎馅餡册冊韦韋蛮蠻腊臘缠纏鲍鮑滤濾鳗鰻攒攢恳懇镖鏢涩澀吴吳扩擴陆陸纤纖携攜烛燭贡貢轴軸绳繩馈饋孙孫赠贈灾災钩鉤遥遙惨慘腌醃颂頌谦謙鲷鯛滞滯剥剝谨謹趋趨绷繃剑劍锯鋸译譯泄洩浇澆啰囉蝇蠅竖豎呐吶诱誘搅攪绽綻宠寵绘繪柠檸鲨鯊财財辞辭锐銳杠槓逊遜辉輝绵綿挠撓霉黴辩辯纽紐榄欖悬懸苍蒼叙敘嘘噓丛叢轨軌肃肅壳殼窍竅鲫鯽拢攏晓曉荧熒兽獸鸦鴉鹳鸛惫憊鹅鵝烟煙贾賈凑湊骤驟皱皺棱稜抛拋鸽鴿洒灑耻恥誉譽瘾癮鹰鷹阔闊坠墜祷禱绩績浅淺罢罷芦蘆韵韻损損涌湧灿燦览覽钻鑽掷擲镇鎮伦倫并並迹跡懒懶惩懲哔嗶献獻骄驕阴陰残殘忧憂龟龜绑綁衬襯废廢壮壯轰轟缝縫碍礙钓釣赖賴宁寧柜櫃泽澤账賬闷悶谣謠溃潰袭襲诀訣辆輛鸭鴨党黨娱娛潜潛卢盧农農颈頸畅暢诊診赏賞颁頒卫衛尸屍晒曬脏臟铺鋪乡鄉丧喪竞競敌敵迈邁呗唄绒絨驶駛婴嬰页頁颊頰递遞频頻锋鋒剂劑夺奪牵牽雾霧炉爐贤賢蜡蠟谐諧济濟虫蟲仪儀妆妝销銷腾騰桥橋谅諒猎獵尘塵驼駝签籤仓倉灭滅罚罰缓緩侠俠纹紋卧臥唤喚协協访訪励勵亿億袜襪构構疗療齿齒绕繞鸣鳴伞傘咨諮捡撿赚賺乔喬扰擾闲閒肿腫详詳夹夾扬揚浓濃烂爛颤顫艰艱凤鳳凭憑亏虧赋賦犹猶涨漲羡羨凯凱叠疊齐齊织織户戶临臨囱囪占佔挤擠宫宮载載旧舊违違鸟鳥档檔贪貪驾駕阵陣拟擬询詢肠腸宾賓聪聰鲸鯨飘飄腻膩骂罵综綜玛瑪痒癢删刪劳勞钢鋼龄齡炖燉咙嚨锁鎖缘緣睁睜寿壽兰蘭渐漸墙牆葱蔥础礎兹茲异異爷爺谓謂纠糾杂雜篮籃萤螢储儲刘劉厨廚萝蘿跃躍额額樱櫻扫掃扑撲沟溝针針丢丟胶膠钮鈕权權宽寬余餘华華货貨烫燙阅閱稳穩赌賭币幣杰傑庆慶彻徹岛島范範饱飽挂掛恋戀贺賀园園营營库庫欧歐洁潔军軍谱譜缩縮订訂诗詩乌烏润潤寻尋纯純胆膽怀懷苹蘋挥揮抢搶俩倆补補药藥锅鍋医醫哑啞隐隱执執属屬冻凍撑撐绪緒骑騎晕暈码碼铃鈴笔筆络絡饰飾积積层層饿餓恶惡恼惱绿綠楼樓湿溼拥擁网網鲁魯诶誒馆館饺餃倾傾购購盘盤饮飲触觸顿頓铁鐵颗顆则則验驗众眾肤膚奋奮尴尷挡擋迟遲虚虛败敗尝嘗职職责責喷噴阶階务務纳納荣榮圆圓厅廳争爭顶頂纸紙侧側鲜鮮复復遗遺规規归歸叶葉养養龙龍仅僅净淨闻聞项項历歷闭閉骗騙弯彎赞讚极極严嚴赶趕涂塗丽麗课課暂暫滚滾训訓产產弃棄劲勁烧燒脱脫莱萊诚誠娇嬌键鍵树樹闹鬧愿願猪豬泪淚联聯测測卖賣议議厌厭奥奧险險优優惯慣书書维維裤褲乱亂报報软軟资資夸誇区區灵靈纪紀杀殺汉漢却卻贵貴摆擺灯燈尽盡罗羅价價盖蓋顾顧摇搖贝貝锻鍛绍紹证證虑慮检檢减減枪槍响響护護谎謊麦麥闪閃领領围圍岁歲呜嗚费費贴貼块塊环環诞誕阳陽坚堅猫貓摄攝负負胜勝设設饼餅讶訝识識哟喲忆憶讨討圣聖毕畢丰豐团團荐薦创創蓝藍许許术術据據预預断斷导導辑輯镜鏡显顯讲講举舉双雙输輸讯訊择擇压壓状狀弹彈坏壞质質温溫启啟轮輪误誤态態萨薩较較约約终終统統哒噠钱錢脑腦颜顏奖獎释釋组組称稱烦煩业業顺順黄黃独獨够夠伤傷标標级級宝寶吓嚇梦夢视視读讀离離义義观觀丝絲际際赛賽亲親静靜礼禮国國处處脸臉担擔计計飞飛门門发發伟偉辈輩师師惊驚谈談细細队隊汤湯酱醬厉厲远遠数數妈媽适適强強势勢图圖钟鐘帮幫换換万萬满滿剧劇编編传傳与與广廣疯瘋条條专專兴興赢贏绝絕击擊调調轻輕帅帥达達评評虽雖况況车車脚腳尔爾韩韓录錄装裝随隨红紅热熱词詞将將紧緊决決简簡连連战戰语語画畫线線鸡雞类類号號内內转轉风風运運饭飯诉訴继繼单單买買几幾写寫办辦场場续續体體张張带帶马馬员員于於学學论論谁誰机機记記习習练練节節戏戲选選电電须須题題儿兒总總长長声聲关關备備见見无無乐樂气氣两兩问問头頭难難东東准準变變从從结結认認刚剛边邊亚亞进進动動艺藝应應诺諾经經间間银銀别別确確请請让讓爱愛试試欢歡该該给給听聽当當谢謝种種实實错錯话話开開还還觉覺过過点點对對时時现現会會没沒为為说說样樣吗嗎们們来來么麼个個这這臺台裏裡着著爲為綫線麪麵啓啟喫吃","who":{"1":"藝俊","2":"諾亞","3":"斑比","4":"銀虎","5":"河玟"},"names":{"1":["藝俊","南藝俊","禮俊","yejun","예준"],"2":["諾亞","韓諾亞","諾阿","noah"],"3":["斑比","蔡斑比","班比","bamby","bambi","豐玖","奉九","鳳九","蔡豐玖","蔡奉九","bonggu"],"4":["銀虎","都銀虎","恩浩","都恩浩","eunho"],"5":["河玟","柳河玟","劉河玟","夏玟","河旻","hamin","kkamgo"]},"called":{"1":["藝俊","yejun"],"2":["諾亞","noah"],"3":["斑比","bamby","豐玖","奉九"],"4":["銀虎","恩浩","eunho"],"5":["河玟","hamin"]},"filler":["的","了","在","是","有","說","講","聊","聊到","說到","講到","提到","時候","的時候","時","那次","那段","那場","哪次","哪場","哪一場","什麼","什麼時候","片段","影片","直播","話題","故事","事情","事","一下","一個","個","和","跟","與","被","把","給","對","也","都","就","還","很","好","要","會","去","來","到","這","那","他","你","我","們","我們","他們","大家","自己","然後","因為","所以","但是","可是","嗎","呢","吧","啊","裡","裡面","上","下","中","著","過"],"like":[["跳舞","舞蹈","編舞","舞"],["哭","眼淚","流淚","淚"],["笑","大笑","爆笑"],["生氣","鬧彆扭","鬧脾氣"],["練習","排練","彩排"],["洗澡","淋浴","沖澡"],["吵架","爭吵","吵"],["好吃","美味"],["可愛","萌"],["恐怖","可怕","害怕"],["說謊","騙"],["生日","壽星"],["做菜","料理","煮"],["喝酒","酒","啤酒","燒酒"],["禮物","送"],["感冒","生病"],["睡覺","睡著","睡"],["便利商店","超商"],["飯糰","三角飯糰"],["地瓜","番薯"],["鳳梨","菠蘿"],["馬鈴薯","土豆","洋芋"],["泡麵","拉麵","方便麵"],["品質","質量"],["影片","視頻"],["計程車","出租車"],["捷運","地鐵"]],"inKo":"顯示韓文","noKo":"隱藏韓文"};</script>
 <script>
@@ -484,7 +496,7 @@ function switcher(raw, topic) {
   box.hidden = !swap.textContent;
 }
 // 최근 검색어: 이 기기의 브라우저에만 저장하고 밖으로 보내지 않는다
-const RECENT = JA ? 'plave-recent-' + L : 'plave-recent', MAX = 10;
+const RECENT = JA ? 'plave-recent-' + L : 'plave-recent', MAX = 5;
 let sure = false, saveTimer;           // sure: 엔터나 버튼으로 확실히 검색한 말
 function recent() { try { const l = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(l) ? l.filter(w => typeof w === 'string').slice(0, MAX) : []; } catch { return []; } }
 function setRecent(l) { try { localStorage.setItem(RECENT, JSON.stringify(l.slice(0, MAX))); } catch {} }
@@ -537,30 +549,75 @@ function found1(raw) {            // 결과가 나온 말만 남긴다. 치는 �
   saveTimer = setTimeout(() => { if ($('q').value.trim() === raw) remember(raw); }, 2000);
 }
 function ask(w) { $('q').value = w; plain = false; open = null; sure = true; search(); scrollTo(0, 0); }
-// 추천어: tools/tips.txt에서 10개씩. 한 바퀴 다 보여주기 전에는 같은 말이 다시 나오지 않고, 한 멤버는 세 개까지만
+// 추천어: tools/tips.txt에서 6개씩. 한 바퀴 다 보여주기 전에는 같은 말이 다시 나오지 않고, 한 멤버는 두 개까지만
 let deck = [];
 function deal() {
   const all = M.tips || [], who = w => JA ? Object.values(P.who).find(n => w.includes(n)) || '' : (w.match(/예준|노아|밤비|봉구|은호|하민/) || [''])[0].replace('봉구', '밤비'), out = [], n = {}, rest = [];
   if (deck.length < 60) { const s = new Set(deck), more = all.filter(w => !s.has(w)); for (let i = more.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [more[i], more[j]] = [more[j], more[i]]; } deck.push(...more); }
   const had = new Set(recent().map(norm));      // 최근 검색어에 있는 말은 빼고 추천한다
-  for (const w of deck) { const k = who(w); if (out.length < 10 && (n[k] || 0) < 3 && !had.has(norm(w))) { out.push(w); n[k] = (n[k] || 0) + 1; } else rest.push(w); }
+  for (const w of deck) { const k = who(w); if (out.length < 6 && (n[k] || 0) < 2 && !had.has(norm(w))) { out.push(w); n[k] = (n[k] || 0) + 1; } else rest.push(w); }
   deck = rest; return out;
 }
+function drop(title, mine, label) {      // 검색창이 비어 있을 때 누르면 그 아래에 뜬다
+  const box = $('past'), p = el('p', '', title), x = el('button', '', label); x.type = 'button'; x.onclick = () => { setRecent([]); box.hidden = true; }; p.append(x);
+  box.replaceChildren(p, ...mine.map(w => {
+    const d = el('div'), b = el('button', '', w), k = el('button', '', '×'); b.type = k.type = 'button'; b.onclick = () => { $('q').blur(); ask(w); }; k.setAttribute('aria-label', '刪除 ' + w);
+    k.onclick = () => { setRecent(recent().filter(r => r !== w)); past(); }; d.append(b, k); return d;
+  })); box.hidden = !mine.length;
+}
+function past() { const mine = V.length && mode === 'word' && !$('q').value ? recent() : []; drop('最近的搜尋', mine, '清除全部'); }
 function home(on) {
-  const h = $('home'), mine = on ? recent() : [], tips = on ? deal() : []; h.hidden = !mine.length && !tips.length && !(on && saved().length); h.replaceChildren();
-  const gone = (...e) => { e.forEach(x => x.remove()); h.hidden = !h.childNodes.length; };
-  const row = (title, words, label, act, one) => {
+  const h = $('home'), tips = on ? deal() : []; h.hidden = !tips.length && !(on && (saved().length || M?.cats?.length)); h.replaceChildren();
+  const row = (title, words, label, act) => {
     const t = el('h3', '', title), d = el('div'), x = el('button', 'wipe', label);
-    const fill = l => d.replaceChildren(...l.map(w => {
-      const b = el('button', '', w); b.type = 'button'; b.onclick = () => ask(w); if (!one) return b;
-      const c = el('span', 'mine'), k = el('button', 'del', '×'); k.type = 'button'; k.setAttribute('aria-label', '刪除 ' + w);
-      k.onclick = () => { setRecent(recent().filter(r => r !== w)); c.remove(); if (!d.childNodes.length) gone(t, d); }; c.append(b, k); return c;
-    }));
-    x.type = 'button'; x.onclick = () => one ? (setRecent([]), gone(t, d)) : act(fill); t.append(x); fill(words); h.append(t, d);
+    const fill = l => d.replaceChildren(...l.map(w => { const b = el('button', '', w); b.type = 'button'; b.onclick = () => ask(w); return b; }));
+    x.type = 'button'; x.onclick = () => act(fill); t.append(x); fill(words); h.append(t, d);
   };
-  if (mine.length) row('最近的搜尋', mine, '清除全部', null, true);
+  if (on && M?.cats?.length) h.append(el('h3', '', CAT.ask), shelves());
   if (tips.length) row('推薦關鍵字', tips, '換一批', fill => fill(deal()));
   if (on) shelf(h);
+}
+// ---- 장면 모음: tools/cats.json의 규칙으로 나눈 에피소드. 누른 모음의 파일 하나만 받는다 ----
+const CAT = { ask: '看看這些片段吧？', home: '‹ 主畫面', all: '全部', next: '換一批', none: '沒有符合的片段', say: '前後對話', shut: '收合', wait: '載入中…', fail: '無法載入，再按一次', n: '個', member: '成員' };
+const ICON = { fun: '<circle cx="15" cy="15" r="12"/><path d="M9 17c2 5 10 5 12 0zM10.5 11v.5M19.5 11v.5"/>', song: '<path d="M11 22V7l13-3v15"/><circle cx="8" cy="22" r="3"/><circle cx="21" cy="19" r="3"/>', food: '<path d="M4 15h22a11 11 0 0 1-22 0zM11 10c-2-3 2-3 0-6M18 10c-2-3 2-3 0-6"/>', game: '<rect x="3" y="8" width="24" height="15" rx="7"/><path d="M8 15.500h5M10.500 13v5M20 14v.2M22.500 17v.2"/>', touch: '<path d="M15 25C-4 13 9 1 15 10c6-9 19 3 0 15z"/>', behind: '<rect x="3" y="8" width="17" height="14" rx="3"/><path d="M20 13l7-4v12l-7-4"/>', daily: '<circle cx="15" cy="15" r="5.500"/><path d="M15 3v3M15 24v3M3 15h3M24 15h3M6.500 6.500l2 2M21.500 21.500l2 2M6.500 23.500l2-2M21.500 8.500l2-2"/>', plli: '<path d="M7 5h16a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5H7a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z"/><path d="M15 17.500c-7-4.500-2-9 0-5.500 2-3.500 7 1 0 5.500z"/>' };
+let cat = null, catWho = 0, catYear = '', catDeck = [], catAt = 0; const catRows = {};
+function shelves() {
+  const d = el('div', 'cats');
+  for (const [k, name] of M.cats) { const b = el('button'); b.type = 'button'; b.innerHTML = `<svg viewBox="0 0 30 30" aria-hidden="true">${ICON[k] || ''}</svg>`; b.append(name); b.onclick = () => openCat(k); d.append(b); }
+  return d;
+}
+function openCat(k) { cat = k; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; $('year').value = $('who').value = ''; history.pushState({ cat: k }, ''); search(); scrollTo(0, 0); }
+addEventListener('popstate', e => { cat = e.state?.cat || null; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; setMode('word'); scrollTo(0, 0); });
+const mix = l => { for (let i = l.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [l[i], l[j]] = [l[j], l[i]]; } return l; };
+async function showCat() {
+  const [k, name, n, first, mark] = M.cats.find(c => c[0] === cat), box = el('section', 'cat'), back = el('button', 'back', CAT.home), h = el('h2', '', name), num = el('small'), who = el('div', 'pick'), turn = el('div', 'turn'), next = el('button', '', CAT.next), year = $('year').cloneNode(true), list = el('div'), again = el('button', 'again', CAT.next);
+  back.type = next.type = again.type = 'button'; back.onclick = () => history.state?.cat ? history.back() : (cat = null, search()); h.append(num); year.removeAttribute('id'); year.value = catYear;
+  who.setAttribute('role', 'group'); who.setAttribute('aria-label', CAT.member);
+  for (const w of [0, 1, 2, 3, 4, 5]) { const b = el('button', '', w ? '' : CAT.all); b.type = 'button'; if (w) { const i = el('i'); i.style.background = WHO[w][1]; b.append(i, WHO[w][0]); } b.setAttribute('aria-pressed', String(catWho === w)); b.onclick = () => { catWho = w; who.querySelectorAll('button').forEach((x, i) => x.setAttribute('aria-pressed', String(i === w))); deal1(); }; who.append(b); }
+  turn.append(next, year); box.append(back, h, who, turn, list, again); again.hidden = true; $('out').replaceChildren(box);
+  const page = () => {
+    if (catAt >= catDeck.length) catAt = 0;
+    const part = catDeck.slice(catAt, catAt + 10); catAt += 10; list.replaceChildren(...part.map(cell)); if (!part.length) list.append(el('p', 'note', CAT.none)); again.hidden = next.hidden = catDeck.length <= 10;
+  };
+  const deal1 = () => {      // 골라 둔 장면을 먼저, 나머지는 섞어서
+    const all = catRows[k].filter(([r]) => (!catWho || r[3] >> catWho - 1 & 1) && V[r[0]].date.startsWith(catYear));
+    catDeck = [...mix(all.filter(([, i]) => i < first)), ...mix(all.filter(([, i]) => i >= first))]; catAt = 0; num.textContent = catDeck.length.toLocaleString() + CAT.n; page();
+  };
+  next.onclick = page; again.onclick = () => { page(); box.scrollIntoView(); }; year.onchange = () => { catYear = year.value; deal1(); };
+  num.textContent = n.toLocaleString() + CAT.n;
+  if (!catRows[k]) { list.append(el('p', 'note', CAT.wait)); try { catRows[k] = (await get((JA ? L + '/' : '') + `cat-${k}.json`, mark)).map((r, i) => [r, i]); } catch { const b = el('button', 'again', CAT.fail); b.onclick = () => cat === k && showCat(); list.replaceChildren(b); return; } }
+  if (cat !== k || !box.isConnected) return;
+  if (catDeck.length) { catAt = Math.max(0, catAt - 10); num.textContent = catDeck.length.toLocaleString() + CAT.n; page(); } else deal1();
+}
+function cell([[vi, t, c, , s]]) {
+  const v = V[vi], a = el('article', 'cell'), f = el('div', 'foot'), say = el('button', 'say', CAT.say), lines = el('dl', 'lines'); say.type = 'button'; lines.hidden = true; say.setAttribute('aria-expanded', 'false');
+  say.onclick = async () => {      // 누른 장면이 든 자막 파일 하나만 받는다
+    if (JA ? !v.B[L] : v.x == null) { say.textContent = CAT.wait; try { await (JA ? loadB(v, L) : loadWhole(v)); } catch { say.textContent = CAT.fail; return; } }
+    const text = body1(v);
+    if (!lines.childNodes.length) for (let n = 0; n < v.t.length; n++) if (v.t[n] >= c - 15 && v.t[n] <= c + 35) lines.append(...line(v, n, marked(text[n], [])));
+    lines.hidden = !lines.hidden; say.textContent = lines.hidden ? CAT.say : CAT.shut; say.setAttribute('aria-expanded', String(!lines.hidden));
+  };
+  f.append(el('small', '', dots(v.date)), say, out('play', '▶ ' + hms(t), link(v, t))); a.append(star(v, t, s, c), el('p', '', s), f, lines); return a;
 }
 function render() {
   if (JA && !J()) {                     // 한글로 찾았을 때: 보여 줄 방송의 일본어 자막을 받은 뒤에 그린다
@@ -659,11 +716,11 @@ function preferPhrase(groups, raw, words, core) {
 }
 function search() {
   if (mode === 'story') { $('rel').hidden = true; home(false); return showStory(); }
-  $('note').hidden = true;
+  $('note').hidden = $('past').hidden = true;
   const raw = $('q').value.trim(); if (JA) turn(/[가-힣]/.test(raw) ? 'ko' : L); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
-  $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = !needle;
-  $('rel').hidden = true; home(!needle && V.length);
-  if (!needle) return;
+  $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = $('main').hidden = !needle;
+  $('rel').hidden = true; if (needle || !M?.cats?.some(c => c[0] === cat)) cat = V.length ? null : cat; home(!needle && V.length && !cat);
+  if (!needle) { if (cat && V.length) showCat(); return; }
   if (!V.length) { $('count').textContent = '請稍等'; return; }
   const y = $('year').value, o = $('sort').value; let total = 0;
   const who = $('who').value, words = terms(raw), about = who.startsWith('이야기-') && who.slice(4), by = about ? (v, i) => (EP[v.id] || []).some(e => e[5].includes(about) && v.t[i] >= e[0] && v.t[i] < e[1]) : who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
@@ -727,7 +784,7 @@ async function get(f, mark) {
 }
 async function tidy() {
   try {
-    const box = await caches.open(JA ? store + '-' + L : store), keep = new Set([...M.files, ['scenes.json', M.scenes], [JA ? L + '/episodes.json' : 'episodes.json', M.episodes]].map(([f, h]) => new URL(`data/${f}?v=${h}`, document.baseURI).href));
+    const box = await caches.open(JA ? store + '-' + L : store), keep = new Set([...M.files, ...(M.cats || []).map(c => [`${JA ? L + '/' : ''}cat-${c[0]}.json`, c[4]]), ['scenes.json', M.scenes], [JA ? L + '/episodes.json' : 'episodes.json', M.episodes]].map(([f, h]) => new URL(`data/${f}?v=${h}`, document.baseURI).href));
     for (const q of await box.keys()) if (!keep.has(q.url)) await box.delete(q);
   } catch {}
 }
@@ -774,7 +831,7 @@ async function load() {
   $('info').textContent = `${V.length} 部影片`;
   $('foot').replaceChildren('本站使用 PLAVE LiveCap 提供的字幕。 ', el('br', 'mo'), '翻譯、搜尋結果及發言者標示可能有誤。');
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + ' 年', k));
-  search(); tidy();
+  cat = history.state?.cat || null; search(); tidy();
 }
 // ---- 이야기로 찾기: Claude가 찾을 말을 정하고 → 자막에서 후보를 고르고 → Claude가 읽고 판단 ----
 const BATCH = 45, SPAN = 60;
@@ -937,15 +994,19 @@ $('q').placeholder = hint();
 tags();
 (async () => { try { sample = await window.claude?.use?.('sample') || null; } catch {} if (mode === 'story' && !found && !job) showStory(); })();
 // 치는 동안에는 찾지 않고, 엔터나 돋보기를 눌렀을 때만 찾는다. 다 지우면 처음 화면으로
-$('q').oninput = () => { plain = false; sure = false; clearTimeout(saveTimer); clearTimeout(timer); const t = $('q').value.trim(); $('clear').hidden = $('find').hidden = !$('q').value; if (!t && mode === 'word') search(); };
+$('q').oninput = () => { plain = false; sure = false; clearTimeout(saveTimer); clearTimeout(timer); const t = $('q').value.trim(); $('clear').hidden = $('find').hidden = !$('q').value; if (!t && mode === 'word') search(); past(); };
 // 왼쪽 위 이름을 누르면 처음 화면으로 (다시 불러오지 않아서 트래픽이 들지 않는다)
 $('out').addEventListener('click', () => { const w = $('q').value; if (w.trim() && norm(w.trim()) === needle && mode === 'word') { clearTimeout(saveTimer); remember(w); } }, true);
 $('logo').onclick = e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-  e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false; back = null;
+  e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false; back = null; cat = null; if (history.state?.cat) history.replaceState(null, '');
   $('q').value = ''; $('year').value = ''; $('who').value = ''; $('sort').value = 'auto'; $('q').blur();
   setMode('word'); scrollTo(0, 0);
 };
+$('q').addEventListener('focus', past); $('q').addEventListener('click', past);
+for (const n of ['pointerdown', 'focusin']) document.addEventListener(n, e => { if (!e.target.closest?.('.box')) $('past').hidden = true; });
+$('q').addEventListener('keydown', e => { if (e.key === 'Escape') $('past').hidden = true; });
+$('main').textContent = CAT.home; $('main').onclick = () => $('logo').click();
 $('clear').onclick = () => { $('q').value = ''; job?.abort(); job = null; $('run').disabled = false; found = null; search(); $('q').focus(); };
 $('year').onchange = $('who').onchange = $('sort').onchange = search; $('more').onclick = render;
 const hot = window.claude?.hot;
