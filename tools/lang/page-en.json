@@ -66,7 +66,7 @@
    "<h2>When was that again?</h2>"
   ],
   [
-   "플레이브 라이브에서 찾고 싶은 순간을 찾아드려요",
+   "플레이브 라이브에서 다시 보고 싶은 순간을 찾아드려요",
    "Find your favorite moments from PLAVE’s livestreams."
   ],
   [
@@ -82,7 +82,7 @@
    ">Story<"
   ],
   [
-   "placeholder=\"유튜브 라이브에서 찾고싶은 키워드\" aria-label=\"찾을 단어\"",
+   "placeholder=\"유튜브 라이브에서 찾고 싶은 키워드\" aria-label=\"찾을 단어\"",
    "placeholder=\"Enter any keywords you remember\" aria-label=\"Keywords to search\""
   ],
   [
@@ -142,7 +142,7 @@
    "<summary>Search tips</summary>"
   ],
   [
-   "단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.",
+   "단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.</li>\n<li>‘20초 이내’는 검색한 키워드가 서로 다른 대사에서 20초 이내에 등장하는 장면이에요.",
    "Enter multiple keywords in any order to find scenes where they appear together.</li>\n<li>“Within 20s” means your keywords come up in separate lines within 20 seconds."
   ],
   [
@@ -186,7 +186,7 @@
    "'Close'"
   ],
   [
-   "'가까운 대사'",
+   "'20초 이내'",
    "'Within 20s'"
   ],
   [
@@ -322,7 +322,7 @@
    "k, k"
   ],
   [
-   "(wide.matches ? '' : '플레이브 ') + '유튜브 라이브에서 찾고싶은 키워드'",
+   "(wide.matches ? '' : '플레이브 ') + '유튜브 라이브에서 찾고 싶은 키워드'",
    "(wide.matches ? 'Enter any keywords you remember' : 'Search PLAVE livestreams')"
   ],
   [

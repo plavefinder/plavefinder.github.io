@@ -58,9 +58,9 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 
 <circle r="60" fill="url(#h)"/><path d="M-38-20A43 43 0 0 1-12-41" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="8" stroke-linecap="round"/><path d="M-14-26L26-2-14 22Z" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
 </g><g class="b"><g transform="translate(118 64) scale(0.66)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2f9bff"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g><g class="b"><g transform="translate(300 56) scale(0.72)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#8a35ff"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g></g><g class="b"><g transform="translate(313 148) scale(0.62)"><path transform="scale(1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#ff7fd6"/><path d="M-22-6H22M-22 7H8" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g><g class="b"><g transform="translate(98 136) scale(0.63)"><path transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#f04a4a"/><g fill="#fff"><circle cx="-17" r="5.5"/><circle r="5.5"/><circle cx="17" r="5.5"/></g></g></g><g class="b"><g transform="translate(130 201) scale(0.6)"><path class="hm" transform="scale(-1 1)" d="M-24-27H24A18 18 0 0 1 42-9V9A18 18 0 0 1 24 27H-6L-24 42V27A18 18 0 0 1-42 9V-9A18 18 0 0 1-24-27" fill="#2b2b3d"/><path d="M-8-12L14 0-8 12Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></g></g></svg>
-<p class="lead">플레이브 라이브에서 찾고 싶은 순간을 찾아드려요</p>
+<p class="lead">플레이브 라이브에서 다시 보고 싶은 순간을 찾아드려요</p>
 <div class="mode" role="group" aria-label="찾는 방법"><button id="mWord" aria-pressed="true">단어로 찾기</button><button id="mStory" aria-pressed="false">이야기로 찾기</button></div>
-<form id="form"><div class="box"><input id="q" type="search" placeholder="유튜브 라이브에서 찾고싶은 키워드" aria-label="찾을 단어" autocomplete="off" enterkeyhint="search"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button><button id="find" type="submit" aria-label="검색" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></div><button id="run" hidden>이 이야기 찾기</button></form>
+<form id="form"><div class="box"><input id="q" type="search" placeholder="유튜브 라이브에서 찾고 싶은 키워드" aria-label="찾을 단어" autocomplete="off" enterkeyhint="search"><button id="clear" type="button" aria-label="검색어 지우기" hidden>×</button><button id="find" type="submit" aria-label="검색" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button></div><button id="run" hidden>이 이야기 찾기</button></form>
 <div class="tags" id="tags"></div>
 </section>
 <style>
@@ -118,6 +118,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 <footer><p id="foot"></p>
 <details><summary>검색 방법</summary><ul>
 <li>단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.</li>
+<li>‘20초 이내’는 검색한 키워드가 서로 다른 대사에서 20초 이내에 등장하는 장면이에요.</li>
 <li>검색 결과에서 ‘은호 이야기’를 고르면 은호가 주인공인 장면만, ‘은호’를 고르면 은호가 말한 것으로 확인되는 대사만 나옵니다.</li>
 <li>띄어쓰기나 대소문자는 구분하지 않습니다.</li>
 <li>시간을 누르면 그 장면 2초 전부터 재생됩니다.</li>
@@ -422,7 +423,7 @@ function top(v, n) {
 function speech(v, [i, j, level, label, , from, key], words) {
   const c = el('div', 'hit'), left = el('div', 'left'), right = el('div'), lines = el('dl', 'lines'), say = el('button', 'say', '앞뒤 대화'), text = body1(v); v.lines ??= v.x.split('\n');
   if (JA && label && !J()) label = jlabel(v, label);
-  left.append(out('play', '▶ ' + hms(from ?? v.t[i]), link(v, from ?? v.t[i]))); if (level === 1) left.append(el('small', '', '가까운 대사'));
+  left.append(out('play', '▶ ' + hms(from ?? v.t[i]), link(v, from ?? v.t[i]))); if (level === 1) left.append(el('small', '', '20초 이내'));
   right.append(star(v, from ?? v.t[i], label || text[i], v.t[i]));
   if (label) right.append(el('p', 'label', label));
   if (key) right.append(el('p', 'why', `대사에는 없지만 ‘${key}’ 장면이에요`));
@@ -778,7 +779,7 @@ const BATCH = 45, SPAN = 60;
 function note(text, btn) { const p = el('p', '', text); $('note').replaceChildren(p, ...(btn ? [btn] : [])); $('note').hidden = false; }
 // 검색창 안내 문구: 폰에는 제목 밑 설명이 없어서 '플레이브'까지 적는다
 const wide = matchMedia('(min-width:760px)');
-function hint() { return (wide.matches ? '' : '플레이브 ') + '유튜브 라이브에서 찾고싶은 키워드'; }
+function hint() { return (wide.matches ? '' : '플레이브 ') + '유튜브 라이브에서 찾고 싶은 키워드'; }
 wide.onchange = () => { if (mode === 'word') $('q').placeholder = hint(); };
 function setMode(m) {
   if (m !== mode) { job?.abort(); job = null; found = null; }
