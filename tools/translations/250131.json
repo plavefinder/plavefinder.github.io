@@ -1,0 +1,1678 @@
+{
+ "videoId": "Y7poX0m-Pc8",
+ "date": "2025-01-31",
+ "episodes": [
+  {
+   "start": 136,
+   "ko": "예준이 컴백 전 배운 신기술 목소리를 선보이고 멤버들이 목관리를 당부한다",
+   "ja": {
+    "summary": "イェジュンがカムバ前に習った新技の声を披露し、メンバーが喉のケアを促す",
+    "keywords": [
+     "新技",
+     "声",
+     "喉のケア",
+     "ヘリウムガス"
+    ],
+    "queries": [
+     "イェジュン 新技 声",
+     "イェジュン 喉のケア"
+    ]
+   },
+   "en": {
+    "summary": "Yejun shows off a new helium-like voice trick he practiced before the comeback, and the members remind him to protect his throat",
+    "keywords": [
+     "voice trick",
+     "vocal care",
+     "helium"
+    ],
+    "queries": [
+     "Yejun voice trick",
+     "Yejun vocal care"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊展示回歸前練的新技巧聲音，成員們提醒他要好好保護喉嚨",
+    "keywords": [
+     "新技巧",
+     "聲音",
+     "護嗓",
+     "氦氣"
+    ],
+    "queries": [
+     "藝俊 新技巧 聲音",
+     "藝俊 護嗓"
+    ]
+   }
+  },
+  {
+   "start": 205,
+   "ko": "예준이 용궁에 다녀왔다며 방언 톤을 보여주고 노아가 톤을 분석한다",
+   "ja": {
+    "summary": "イェジュンが竜宮に帰ったとして方言トーンを見せ、ノアが声のトーンを分析する",
+    "keywords": [
+     "竜宮",
+     "方言",
+     "声のトーン",
+     "旧正月連休"
+    ],
+    "queries": [
+     "イェジュン 竜宮 方言",
+     "イェジュン 声のトーン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he visited the Dragon Palace and mimics the dialect tone, while Noah analyzes his pitch",
+    "keywords": [
+     "Dragon Palace",
+     "dialect",
+     "voice tone",
+     "Lunar New Year"
+    ],
+    "queries": [
+     "Yejun Dragon Palace dialect",
+     "Yejun voice tone"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己回龍宮過年並示範方言腔調，諾亞則分析他的音調",
+    "keywords": [
+     "龍宮",
+     "方言",
+     "音調",
+     "農曆新年"
+    ],
+    "queries": [
+     "藝俊 龍宮 方言",
+     "藝俊 音調"
+    ]
+   }
+  },
+  {
+   "start": 270,
+   "ko": "밤비가 가족과 바비큐와 요구르트를 먹었다고 하자 노아가 견제한다",
+   "ja": {
+    "summary": "バンビが家族とバーベキューとヨーグルトを楽しんだと言うと、ノアが牽制する",
+    "keywords": [
+     "バーベキュー",
+     "ヨーグルト",
+     "家族",
+     "牽制"
+    ],
+    "queries": [
+     "バンビ ヨーグルト 牽制",
+     "ノア バンビ 牽制"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says he had barbecue and yogurt with his family, Noah playfully accuses him of practicing to rival him",
+    "keywords": [
+     "barbecue",
+     "yogurt",
+     "family",
+     "rivalry"
+    ],
+    "queries": [
+     "Bamby yogurt rivalry",
+     "Noah Bamby tease"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說過年和家人吃了烤肉和優酪乳，諾亞開玩笑說他在牽制自己",
+    "keywords": [
+     "烤肉",
+     "優酪乳",
+     "家人",
+     "牽制"
+    ],
+    "queries": [
+     "斑比 優酪乳 牽制",
+     "諾亞 斑比 牽制"
+    ]
+   }
+  },
+  {
+   "start": 346,
+   "ko": "예준이 설 음식 중 금방 구운 육전이 가장 맛있었다고 말한다",
+   "ja": {
+    "summary": "イェジュンが旧正月の料理の中で、焼きたてのユクジョンが一番美味しかったと話す",
+    "keywords": [
+     "ユクジョン",
+     "お正月料理",
+     "名節"
+    ],
+    "queries": [
+     "イェジュン ユクジョン",
+     "イェジュン お正月料理"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says freshly pan-fried beef pancake (yukjeon) was the most delicious Lunar New Year dish",
+    "keywords": [
+     "yukjeon",
+     "beef pancake",
+     "Lunar New Year food"
+    ],
+    "queries": [
+     "Yejun yukjeon",
+     "Yejun holiday food"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說過年料理裡，剛煎好的肉煎餅最讓人難忘",
+    "keywords": [
+     "肉煎餅",
+     "年菜",
+     "農曆新年"
+    ],
+    "queries": [
+     "藝俊 肉煎餅",
+     "藝俊 年菜"
+    ]
+   }
+  },
+  {
+   "start": 369,
+   "ko": "예준이 엄마와 맥주를 마셨다고 하자 노아와 밤비가 요구르트 얘기를 잇는다",
+   "ja": {
+    "summary": "イェジュンが母とビールを飲んだと言うと、ノアとバンビがヨーグルトの話を続ける",
+    "keywords": [
+     "ビール",
+     "ヨーグルト",
+     "母",
+     "旧正月連休"
+    ],
+    "queries": [
+     "イェジュン 母 ビール",
+     "イェジュン ビール"
+    ]
+   },
+   "en": {
+    "summary": "Yejun mentions having a beer with his mom, leading Noah and Bamby to continue their “yogurt” drink talk",
+    "keywords": [
+     "beer",
+     "yogurt",
+     "mom",
+     "Lunar New Year"
+    ],
+    "queries": [
+     "Yejun mom beer",
+     "Yejun drink talk"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說和媽媽喝了啤酒，諾亞與斑比接著延續「優酪乳」飲料話題",
+    "keywords": [
+     "啤酒",
+     "優酪乳",
+     "媽媽",
+     "農曆新年"
+    ],
+    "queries": [
+     "藝俊 媽媽 啤酒",
+     "藝俊 喝酒 話題"
+    ]
+   }
+  },
+  {
+   "start": 559,
+   "ko": "예준이 떡국을 반 그릇만 먹고 용궁에서는 나이를 안 먹는다고 주장한다",
+   "ja": {
+    "summary": "イェジュンがトッククを半分だけ食べ、竜宮では年を取らないと主張する",
+    "keywords": [
+     "トックク",
+     "年齢",
+     "竜宮",
+     "ソウル"
+    ],
+    "queries": [
+     "イェジュン トックク 年齢",
+     "イェジュン 竜宮 年齢"
+    ]
+   },
+   "en": {
+    "summary": "Yejun eats only half a bowl of rice cake soup and claims he doesn’t age in the Dragon Palace",
+    "keywords": [
+     "tteokguk",
+     "age",
+     "Dragon Palace",
+     "Seoul"
+    ],
+    "queries": [
+     "Yejun tteokguk age",
+     "Yejun Dragon Palace age"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊只吃半碗年糕湯，並主張在龍宮不會變老",
+    "keywords": [
+     "年糕湯",
+     "年齡",
+     "龍宮",
+     "首爾"
+    ],
+    "queries": [
+     "藝俊 年糕湯 年齡",
+     "藝俊 龍宮 年齡"
+    ]
+   }
+  },
+  {
+   "start": 639,
+   "ko": "밤비가 친구와 심야 스키장에 가서 세 번만 탔다고 털어놓는다",
+   "ja": {
+    "summary": "バンビが友達と深夜のスキー場へ行き、3回しか滑れなかったと打ち明ける",
+    "keywords": [
+     "スキー場",
+     "深夜",
+     "リフト",
+     "友達"
+    ],
+    "queries": [
+     "バンビ スキー場 3回",
+     "バンビ 深夜 スキー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares that he went to a ski resort with a friend late at night but only got to ride three times",
+    "keywords": [
+     "ski resort",
+     "late night",
+     "friend"
+    ],
+    "queries": [
+     "Bamby ski three times",
+     "Bamby night ski"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享和朋友半夜去滑雪場，結果只滑了三趟就關門的遺憾",
+    "keywords": [
+     "滑雪場",
+     "深夜",
+     "朋友"
+    ],
+    "queries": [
+     "斑比 滑雪場 三趟",
+     "斑比 深夜 滑雪"
+    ]
+   }
+  },
+  {
+   "start": 840,
+   "ko": "밤비가 어릴 때 잔디 스키장에서 배웠다며 스키 실력을 자랑한다",
+   "ja": {
+    "summary": "バンビが子どもの頃に芝スキー場で習ったとして、スキーの腕前を自慢する",
+    "keywords": [
+     "スキー",
+     "芝スキー場",
+     "レッスン",
+     "自慢"
+    ],
+    "queries": [
+     "バンビ スキー 腕前",
+     "バンビ 芝スキー場"
+    ]
+   },
+   "en": {
+    "summary": "Bamby brags about his skiing skills, revealing he took lessons at a grass ski slope as a kid",
+    "keywords": [
+     "skiing",
+     "grass ski slope",
+     "lesson",
+     "brag"
+    ],
+    "queries": [
+     "Bamby skiing skill",
+     "Bamby grass slope"
+    ]
+   },
+   "tw": {
+    "summary": "斑比炫耀自己小時候在草地滑雪場學過滑雪，技術很好",
+    "keywords": [
+     "滑雪",
+     "草地滑雪場",
+     "課程",
+     "炫耀"
+    ],
+    "queries": [
+     "斑比 滑雪 技術",
+     "斑比 草地滑雪場"
+    ]
+   }
+  },
+  {
+   "start": 968,
+   "ko": "예준이 플레이디오를 보며 은호의 랩에 엄마가 웃었다고 전한다",
+   "ja": {
+    "summary": "イェジュンがPL:RADIOを見ていたとき、ウノのラップに母が爆笑したと伝える",
+    "keywords": [
+     "PL:RADIO",
+     "ラップ",
+     "母",
+     "Pixel World"
+    ],
+    "queries": [
+     "イェジュン 母 ラップ",
+     "イェジュン PL:RADIO"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says his mom burst out laughing at Eunho’s “Pixel World” rap while watching PL:RADIO",
+    "keywords": [
+     "PL:RADIO",
+     "rap",
+     "mom",
+     "Pixel World"
+    ],
+    "queries": [
+     "Yejun mom rap",
+     "Yejun PL:RADIO"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說和媽媽一起看PL:RADIO時，銀虎的〈Pixel World〉饒舌讓媽媽笑翻",
+    "keywords": [
+     "PL:RADIO",
+     "饒舌",
+     "媽媽",
+     "Pixel World"
+    ],
+    "queries": [
+     "藝俊 媽媽 饒舌",
+     "藝俊 PL:RADIO"
+    ]
+   }
+  },
+  {
+   "start": 1068,
+   "ko": "노아와 예준이 치킨 취향을 말하며 뼈와 순살을 두고 토론한다",
+   "ja": {
+    "summary": "ノアとイェジュンがチキンの好みを語り、骨付き派と骨なし派で議論する",
+    "keywords": [
+     "チキン",
+     "骨付き",
+     "骨なし",
+     "好み"
+    ],
+    "queries": [
+     "イェジュン ノア チキン",
+     "ノア 骨なし チキン"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun share their fried chicken preferences and debate bone-in versus boneless",
+    "keywords": [
+     "chicken",
+     "bone-in",
+     "boneless",
+     "preference"
+    ],
+    "queries": [
+     "Yejun Noah chicken",
+     "Noah boneless chicken"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊分享炸雞口味偏好，並討論帶骨派與無骨派",
+    "keywords": [
+     "炸雞",
+     "帶骨",
+     "無骨",
+     "偏好"
+    ],
+    "queries": [
+     "藝俊 諾亞 炸雞",
+     "諾亞 無骨 炸雞"
+    ]
+   }
+  },
+  {
+   "start": 1200,
+   "ko": "노아가 닭가슴살을 너무 먹어 뻑뻑살에 PTSD가 온다고 말한다",
+   "ja": {
+    "summary": "ノアが鶏むね肉を食べすぎて、パサパサした肉にPTSDが来ると話す",
+    "keywords": [
+     "鶏むね肉",
+     "パサパサ",
+     "PTSD",
+     "食事"
+    ],
+    "queries": [
+     "ノア 鶏むね肉 PTSD",
+     "ノア パサパサ肉"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he ate so much chicken breast that dry meat gives him PTSD",
+    "keywords": [
+     "chicken breast",
+     "dry meat",
+     "PTSD",
+     "diet"
+    ],
+    "queries": [
+     "Noah chicken breast PTSD",
+     "Noah dry meat"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說雞胸肉吃太多，現在吃到乾柴的肉都會有PTSD",
+    "keywords": [
+     "雞胸肉",
+     "乾柴肉",
+     "PTSD",
+     "飲食"
+    ],
+    "queries": [
+     "諾亞 雞胸肉 PTSD",
+     "諾亞 乾柴肉"
+    ]
+   }
+  },
+  {
+   "start": 1352,
+   "ko": "멤버들이 추구미를 고르며 노아가 꾸밈없는 방송을 하자고 강조한다",
+   "ja": {
+    "summary": "メンバーが理想像を選びながら、ノアが飾らない放送をしようと強調する",
+    "keywords": [
+     "理想像",
+     "放送",
+     "正直",
+     "メンバー"
+    ],
+    "queries": [
+     "ノア 理想像 放送",
+     "メンバー 理想像"
+    ]
+   },
+   "en": {
+    "summary": "As the members choose which teammate’s life they want to try, Noah emphasizes keeping the broadcast honest and unscripted",
+    "keywords": [
+     "ideal vibe",
+     "broadcast",
+     "honest",
+     "members"
+    ],
+    "queries": [
+     "Noah honest broadcast",
+     "PLAVE pick vibe"
+    ]
+   },
+   "tw": {
+    "summary": "成員們挑選想體驗的生活形象時，諾亞強調節目要誠實、不刻意做效果",
+    "keywords": [
+     "理想形象",
+     "節目",
+     "誠實",
+     "成員"
+    ],
+    "queries": [
+     "諾亞 誠實 節目",
+     "成員 理想形象"
+    ]
+   }
+  },
+  {
+   "start": 1423,
+   "ko": "밤비가 하민의 고양이 친구들이 부럽다며 라이프 스타일을 언급한다",
+   "ja": {
+    "summary": "バンビがハミンの猫の友達が多いライフスタイルを羨ましいと話す",
+    "keywords": [
+     "猫",
+     "友達",
+     "理想像"
+    ],
+    "queries": [
+     "バンビ ハミン 猫",
+     "バンビ 理想像"
+    ]
+   },
+   "en": {
+    "summary": "Bamby mentions he is curious about Hamin’s lifestyle of always having lots of cat friends around",
+    "keywords": [
+     "cats",
+     "friends",
+     "ideal vibe"
+    ],
+    "queries": [
+     "Bamby Hamin cats",
+     "Bamby ideal vibe"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己很羨慕河玟身邊總有很多貓咪朋友的生活方式",
+    "keywords": [
+     "貓咪",
+     "朋友",
+     "理想形象"
+    ],
+    "queries": [
+     "斑比 河玟 貓咪",
+     "斑比 理想形象"
+    ]
+   }
+  },
+  {
+   "start": 1510,
+   "ko": "노아가 은호가 물건을 살 때 답을 정해두고 물어본다고 폭로한다",
+   "ja": {
+    "summary": "ノアが、ウノは買い物をするときに答えを決めてから聞いてくると明かす",
+    "keywords": [
+     "買い物",
+     "悩み"
+    ],
+    "queries": [
+     "ノア ウノ 買い物",
+     "ウノ 悩み"
+    ]
+   },
+   "en": {
+    "summary": "Noah reveals that Eunho already has his mind made up whenever he asks the members for shopping advice",
+    "keywords": [
+     "shopping",
+     "dilemma"
+    ],
+    "queries": [
+     "Noah Eunho shopping",
+     "Eunho advice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料銀虎買東西時，其實早有答案才來問大家意見",
+    "keywords": [
+     "購物",
+     "煩惱"
+    ],
+    "queries": [
+     "諾亞 銀虎 購物",
+     "銀虎 意見"
+    ]
+   }
+  },
+  {
+   "start": 1635,
+   "ko": "노아가 밤비를 특이하다며 추구미로 꼽고 밤비가 해명한다",
+   "ja": {
+    "summary": "ノアがバンビを独特だとして理想像に選び、バンビが弁解する",
+    "keywords": [
+     "理想像",
+     "独特",
+     "弁解"
+    ],
+    "queries": [
+     "ノア バンビ 理想像",
+     "バンビ 弁解"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks Bamby as his ideal vibe because he is unique, and Bamby jokingly defends himself",
+    "keywords": [
+     "ideal vibe",
+     "unique",
+     "defense"
+    ],
+    "queries": [
+     "Noah Bamby vibe",
+     "Bamby defend"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞因為覺得斑比很特別而選他當理想形象，斑比連忙解釋",
+    "keywords": [
+     "理想形象",
+     "特別",
+     "解釋"
+    ],
+    "queries": [
+     "諾亞 斑比 形象",
+     "斑比 解釋"
+    ]
+   }
+  },
+  {
+   "start": 1780,
+   "ko": "밤비가 하민을 따라갔다가 모니터를 샀다고 밝히며 쇼핑 성향을 말한다",
+   "ja": {
+    "summary": "バンビがハミンについて行ってモニターを買ったと明かし、買い物スタイルを語る",
+    "keywords": [
+     "モニター",
+     "買い物",
+     "機材"
+    ],
+    "queries": [
+     "バンビ モニター 購入",
+     "ハミン 買い物"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals he tagged along with Hamin and ended up buying a monitor, talking about their shopping habits",
+    "keywords": [
+     "monitor",
+     "shopping",
+     "gear"
+    ],
+    "queries": [
+     "Bamby buy monitor",
+     "Hamin shopping habit"
+    ]
+   },
+   "tw": {
+    "summary": "斑比透露跟著河玟去逛街後也買了螢幕，並聊到兩人的購物風格",
+    "keywords": [
+     "螢幕",
+     "購物",
+     "設備"
+    ],
+    "queries": [
+     "斑比 買 螢幕",
+     "河玟 購物風格"
+    ]
+   }
+  },
+  {
+   "start": 1957,
+   "ko": "노아가 아버지와 돌침대를 분해하다가 논쟁 끝에 사과를 받았다고 말한다",
+   "ja": {
+    "summary": "ノアが父と石ベッドを解体する際、口論の末に謝罪を受けたと話す",
+    "keywords": [
+     "石ベッド",
+     "父",
+     "解体",
+     "謝罪"
+    ],
+    "queries": [
+     "ノア 石ベッド 父",
+     "ノア 解体"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares that while disassembling a stone bed with his dad, they argued over how to take it apart and his dad ended up apologizing",
+    "keywords": [
+     "stone bed",
+     "dad",
+     "disassemble",
+     "apology"
+    ],
+    "queries": [
+     "Noah stone bed dad",
+     "Noah disassemble"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享和爸爸拆解石頭床時發生爭執，最後證明他對了並獲得爸爸道歉",
+    "keywords": [
+     "石頭床",
+     "爸爸",
+     "拆解",
+     "道歉"
+    ],
+    "queries": [
+     "諾亞 石頭床 爸爸",
+     "諾亞 拆解"
+    ]
+   }
+  },
+  {
+   "start": 2120,
+   "ko": "노아가 동생까지 나서서 자기 말이 맞았다며 승리를 자축한다",
+   "ja": {
+    "summary": "ノアが弟の証言もあって自分の主張が正しかったと、勝利を喜ぶ",
+    "keywords": [
+     "石ベッド",
+     "弟",
+     "勝利",
+     "謝罪"
+    ],
+    "queries": [
+     "ノア 石ベッド 勝利",
+     "ノア 弟 証言"
+    ]
+   },
+   "en": {
+    "summary": "Noah celebrates winning the stone-bed debate with his younger brother backing him up",
+    "keywords": [
+     "stone bed",
+     "brother",
+     "victory",
+     "apology"
+    ],
+    "queries": [
+     "Noah stone bed win",
+     "Noah brother backup"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞表示連弟弟都站他這邊證明他是對的，開心慶祝勝利",
+    "keywords": [
+     "石頭床",
+     "弟弟",
+     "勝利",
+     "道歉"
+    ],
+    "queries": [
+     "諾亞 石頭床 勝利",
+     "諾亞 弟弟 證詞"
+    ]
+   }
+  },
+  {
+   "start": 2240,
+   "ko": "노아가 침대 설치가 끝나 바닥 생활을 마치고 후기를 예고한다",
+   "ja": {
+    "summary": "ノアがベッドの設置を終えて床生活から卒業し、感想を予告する",
+    "keywords": [
+     "ベッド",
+     "床",
+     "感想",
+     "設置"
+    ],
+    "queries": [
+     "ノア ベッド 感想",
+     "ノア 床生活"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares that his new bed is finally installed, ending his floor-sleeping days, and promises a review",
+    "keywords": [
+     "bed",
+     "floor",
+     "review",
+     "installation"
+    ],
+    "queries": [
+     "Noah bed review",
+     "Noah floor sleeping"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞宣布床終於安裝完成，結束睡地板的日子，並預告會分享心得",
+    "keywords": [
+     "床",
+     "地板",
+     "心得",
+     "安裝"
+    ],
+    "queries": [
+     "諾亞 床 心得",
+     "諾亞 睡地板"
+    ]
+   }
+  },
+  {
+   "start": 2354,
+   "ko": "멤버들이 가요대제전 무대를 함께 보며 정장 착장과 안무를 얘기한다",
+   "ja": {
+    "summary": "メンバーが歌謡大校慶のステージを一緒に見ながら、スーツ衣装と振り付けを語る",
+    "keywords": [
+     "歌謡大校慶",
+     "スーツ",
+     "ステージ",
+     "振り付け"
+    ],
+    "queries": [
+     "メンバー 歌謡大校慶 ステージ",
+     "ノア スーツ"
+    ]
+   },
+   "en": {
+    "summary": "The members watch their MBC Gayo Daejejeon stage together, talking about their suits and choreography",
+    "keywords": [
+     "Gayo Daejejeon",
+     "suits",
+     "stage",
+     "choreography"
+    ],
+    "queries": [
+     "PLAVE Gayo Daejejeon stage",
+     "Noah suit"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起回看歌謠大校慶舞台，聊到西裝造型與編舞",
+    "keywords": [
+     "歌謠大校慶",
+     "西裝",
+     "舞台",
+     "編舞"
+    ],
+    "queries": [
+     "成員 歌謠大校慶 舞台",
+     "諾亞 西裝"
+    ]
+   }
+  },
+  {
+   "start": 2485,
+   "ko": "노아가 무대에서 박자를 살짝 놓쳤지만 안 틀린 척 넘겼다고 말한다",
+   "ja": {
+    "summary": "ノアがステージでリズムを少し外したが、何事もなかったかのように乗り切ったと話す",
+    "keywords": [
+     "リズム",
+     "ミス",
+     "ステージ",
+     "歌謡大校慶"
+    ],
+    "queries": [
+     "ノア リズム ミス",
+     "ノア ステージ ミス"
+    ]
+   },
+   "en": {
+    "summary": "Noah admits he slightly missed the beat on stage but played it off like nothing happened",
+    "keywords": [
+     "beat",
+     "mistake",
+     "stage",
+     "Gayo Daejejeon"
+    ],
+    "queries": [
+     "Noah beat mistake",
+     "Noah stage slip"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞坦承舞台上稍微慢了拍，但裝作沒事順利帶過",
+    "keywords": [
+     "拍子",
+     "失誤",
+     "舞台",
+     "歌謠大校慶"
+    ],
+    "queries": [
+     "諾亞 拍子 失誤",
+     "諾亞 舞台 失誤"
+    ]
+   }
+  },
+  {
+   "start": 2515,
+   "ko": "예준이 사녹 때 플리의 응원과 질서 유지에 감사 인사를 전한다",
+   "ja": {
+    "summary": "イェジュンが事前収録時のPLLIの応援とマナーに感謝を伝える",
+    "keywords": [
+     "事前収録",
+     "応援",
+     "マナー",
+     "感謝"
+    ],
+    "queries": [
+     "イェジュン 事前収録 応援",
+     "イェジュン マナー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun thanks PLLI for their loud cheers and great orderliness during the pre-recording",
+    "keywords": [
+     "pre-recording",
+     "cheering",
+     "order",
+     "thanks"
+    ],
+    "queries": [
+     "Yejun pre-recording thanks",
+     "Yejun PLLI cheers"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊感謝PLLI在預錄時的應援聲與良好的秩序",
+    "keywords": [
+     "預錄",
+     "應援",
+     "秩序",
+     "感謝"
+    ],
+    "queries": [
+     "藝俊 預錄 應援",
+     "藝俊 秩序 稱讚"
+    ]
+   }
+  },
+  {
+   "start": 2670,
+   "ko": "예준이 직캠을 보며 하민만 두 대를 때렸다며 장난을 친다",
+   "ja": {
+    "summary": "イェジュンがチッケムを見ながら、ハミンだけ2回叩いたと冗談を言う",
+    "keywords": [
+     "チッケム",
+     "演技",
+     "ステージ"
+    ],
+    "queries": [
+     "イェジュン ハミン チッケム",
+     "イェジュン 演技"
+    ]
+   },
+   "en": {
+    "summary": "Watching his fancam, Yejun jokes that he hit Hamin twice instead of once during the stage",
+    "keywords": [
+     "fancam",
+     "acting",
+     "stage"
+    ],
+    "queries": [
+     "Yejun Hamin fancam",
+     "Yejun acting"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊看著直拍開玩笑說，舞台上別人都打一下，唯獨打了河玟兩下",
+    "keywords": [
+     "直拍",
+     "演技",
+     "舞台"
+    ],
+    "queries": [
+     "藝俊 河玟 直拍",
+     "藝俊 演技"
+    ]
+   }
+  },
+  {
+   "start": 2830,
+   "ko": "멤버들이 개인 직캠을 보며 안무가 변질됐다고 놀린다",
+   "ja": {
+    "summary": "メンバーが個人チッケムを見ながら、振り付けが「変質した」とからかう",
+    "keywords": [
+     "チッケム",
+     "振り付け",
+     "変質",
+     "再解釈"
+    ],
+    "queries": [
+     "メンバー 振り付け 変質",
+     "ノア 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "Watching individual fancams, the members tease each other that the choreography has “mutated”",
+    "keywords": [
+     "fancam",
+     "choreography",
+     "changed",
+     "reinterpretation"
+    ],
+    "queries": [
+     "PLAVE choreo mutated",
+     "Noah dance tease"
+    ]
+   },
+   "tw": {
+    "summary": "成員們看個人直拍時互相調侃，說編舞已經「變質」了",
+    "keywords": [
+     "直拍",
+     "編舞",
+     "變質",
+     "重新詮釋"
+    ],
+    "queries": [
+     "成員 編舞 變質",
+     "諾亞 編舞"
+    ]
+   }
+  },
+  {
+   "start": 3000,
+   "ko": "노아가 웃음을 참으려다 변질된 동작의 이유로 하민을 지목한다",
+   "ja": {
+    "summary": "ノアが笑いをこらえようとして動きが変わった理由に、ハミンを挙げる",
+    "keywords": [
+     "笑い",
+     "変質",
+     "振り付け"
+    ],
+    "queries": [
+     "ノア 笑い我慢",
+     "ノア ハミン 指名"
+    ]
+   },
+   "en": {
+    "summary": "Noah blames Hamin for making him laugh and causing his choreography to change on stage",
+    "keywords": [
+     "laughing",
+     "choreo change",
+     "dance"
+    ],
+    "queries": [
+     "Noah hold laugh",
+     "Noah blame Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞指出動作變質是因為河玟讓他快笑場，只好努力憋笑",
+    "keywords": [
+     "憋笑",
+     "變質",
+     "編舞"
+    ],
+    "queries": [
+     "諾亞 憋笑",
+     "諾亞 怪 河玟"
+    ]
+   }
+  },
+  {
+   "start": 3220,
+   "ko": "노아가 밤비를 밀친 이유를 설명하며 대형을 맞추려 했다고 한다",
+   "ja": {
+    "summary": "ノアがバンビを押した理由を、フォーメーションを整えるためだったと説明する",
+    "keywords": [
+     "フォーメーション",
+     "押す",
+     "ステージ"
+    ],
+    "queries": [
+     "ノア バンビ 押す理由",
+     "ノア フォーメーション"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains he pushed Bamby during the performance to fix their formation line",
+    "keywords": [
+     "formation",
+     "push",
+     "stage"
+    ],
+    "queries": [
+     "Noah push Bamby",
+     "Noah formation"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋在舞台上推斑比是為了對齊隊形",
+    "keywords": [
+     "隊形",
+     "推人",
+     "舞台"
+    ],
+    "queries": [
+     "諾亞 推 斑比",
+     "諾亞 隊形"
+    ]
+   }
+  },
+  {
+   "start": 3350,
+   "ko": "밤비의 직캠을 보며 노아가 표정과 스킬을 칭찬한다",
+   "ja": {
+    "summary": "バンビのチッケムを見ながら、ノアが表情とダンスのスキルを褒める",
+    "keywords": [
+     "チッケム",
+     "表情",
+     "スキル"
+    ],
+    "queries": [
+     "バンビ チッケム 称賛",
+     "ノア バンビ スキル"
+    ]
+   },
+   "en": {
+    "summary": "Watching Bamby’s fancam, Noah praises his facial expressions and refined dance skills",
+    "keywords": [
+     "fancam",
+     "expression",
+     "skill"
+    ],
+    "queries": [
+     "Bamby fancam praise",
+     "Noah Bamby skill"
+    ]
+   },
+   "tw": {
+    "summary": "看斑比直拍時，諾亞稱讚他的表情管理與舞蹈技巧",
+    "keywords": [
+     "直拍",
+     "表情",
+     "技巧"
+    ],
+    "queries": [
+     "斑比 直拍 稱讚",
+     "諾亞 斑比 技巧"
+    ]
+   }
+  },
+  {
+   "start": 3540,
+   "ko": "노아가 밤비의 키가 작아서 더 멋있어 보인다고 농담한다",
+   "ja": {
+    "summary": "ノアがバンビは背が低いからこそダンスがかっこよく見えると冗談を言う",
+    "keywords": [
+     "身長",
+     "ダンス",
+     "冗談"
+    ],
+    "queries": [
+     "ノア バンビ 身長",
+     "バンビ 小柄"
+    ]
+   },
+   "en": {
+    "summary": "Noah jokes that Bamby’s shorter height is a blessing that makes his dancing look cooler",
+    "keywords": [
+     "height",
+     "dance",
+     "joke"
+    ],
+    "queries": [
+     "Noah Bamby height",
+     "Bamby dance joke"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞開玩笑說斑比個子小反而讓跳舞看起來更帥氣",
+    "keywords": [
+     "身高",
+     "舞蹈",
+     "玩笑"
+    ],
+    "queries": [
+     "諾亞 斑比 身高",
+     "斑比 舞蹈 玩笑"
+    ]
+   }
+  },
+  {
+   "start": 3821,
+   "ko": "은호의 직캠을 보며 멤버들이 동작을 닭 모이 먹기에 비유한다",
+   "ja": {
+    "summary": "ウノのチッケムを見ながら、メンバーが動きを「鶏がエサをついばむ」ことに例える",
+    "keywords": [
+     "チッケム",
+     "振り付け",
+     "例え"
+    ],
+    "queries": [
+     "ウノ チッケム 例え",
+     "メンバー 鶏 エサ"
+    ]
+   },
+   "en": {
+    "summary": "Watching Eunho’s fancam, the members compare one of his moves to a chicken pecking feed",
+    "keywords": [
+     "fancam",
+     "move",
+     "comparison"
+    ],
+    "queries": [
+     "Eunho fancam chicken",
+     "PLAVE pecking joke"
+    ]
+   },
+   "tw": {
+    "summary": "看銀虎直拍時，成員們把他的動作比喻成「雞在啄飼料」",
+    "keywords": [
+     "直拍",
+     "編舞",
+     "比喻"
+    ],
+    "queries": [
+     "銀虎 直拍 比喻",
+     "成員 雞啄飼料"
+    ]
+   }
+  },
+  {
+   "start": 3860,
+   "ko": "밤비가 안무가 시선으로 은호의 색깔과 4위 이유를 설명한다",
+   "ja": {
+    "summary": "バンビが振付師の目線で、ウノの個性と4位になった理由を説明する",
+    "keywords": [
+     "振り付け",
+     "4位",
+     "個性"
+    ],
+    "queries": [
+     "バンビ ウノ 4位",
+     "ウノ 振り付け 個性"
+    ]
+   },
+   "en": {
+    "summary": "From a choreographer’s view, Bamby explains Eunho’s personal style and why he ranked fourth",
+    "keywords": [
+     "choreography",
+     "4th place",
+     "style"
+    ],
+    "queries": [
+     "Bamby Eunho 4th",
+     "Eunho dance style"
+    ]
+   },
+   "tw": {
+    "summary": "斑比以編舞師的角度分析銀虎的個人風格以及排第四名的原因",
+    "keywords": [
+     "編舞",
+     "第四名",
+     "風格"
+    ],
+    "queries": [
+     "斑比 銀虎 第四名",
+     "銀虎 編舞 風格"
+    ]
+   }
+  },
+  {
+   "start": 4203,
+   "ko": "하민의 직캠을 보며 멤버들이 묵직한 그루브와 고릴라를 언급한다",
+   "ja": {
+    "summary": "ハミンのチッケムを見ながら、メンバーが重厚なグルーヴとゴリラに言及する",
+    "keywords": [
+     "チッケム",
+     "グルーヴ",
+     "ゴリラ"
+    ],
+    "queries": [
+     "ハミン チッケム ゴリラ",
+     "ノア ハミン グルーヴ"
+    ]
+   },
+   "en": {
+    "summary": "Watching Hamin’s fancam, the members praise his heavy groove and joke he looks like a gorilla",
+    "keywords": [
+     "fancam",
+     "groove",
+     "gorilla"
+    ],
+    "queries": [
+     "Hamin fancam gorilla",
+     "Noah Hamin groove"
+    ]
+   },
+   "tw": {
+    "summary": "看河玟直拍時，成員們稱讚他沉穩的律動感並笑稱像大猩猩",
+    "keywords": [
+     "直拍",
+     "律動感",
+     "大猩猩"
+    ],
+    "queries": [
+     "河玟 直拍 大猩猩",
+     "諾亞 河玟 律動感"
+    ]
+   }
+  },
+  {
+   "start": 4409,
+   "ko": "멤버들이 대기실 비하인드에서 은호의 텐션과 바닥 눕기를 얘기한다",
+   "ja": {
+    "summary": "メンバーが楽屋の裏話で、ウノのテンションの高さと床に寝転がる癖を語る",
+    "keywords": [
+     "楽屋",
+     "テンション",
+     "床"
+    ],
+    "queries": [
+     "ウノ 楽屋 テンション",
+     "メンバー 楽屋"
+    ]
+   },
+   "en": {
+    "summary": "Sharing backstage stories, the members talk about Eunho’s high energy and habit of lying on the floor",
+    "keywords": [
+     "waiting room",
+     "energy",
+     "floor"
+    ],
+    "queries": [
+     "Eunho waiting room",
+     "PLAVE backstage"
+    ]
+   },
+   "tw": {
+    "summary": "成員們聊起待機室幕後，提到銀虎的高張力與喜歡躺地板的習慣",
+    "keywords": [
+     "待機室",
+     "氣氛",
+     "地板"
+    ],
+    "queries": [
+     "銀虎 待機室",
+     "成員 待機室 幕後"
+    ]
+   }
+  },
+  {
+   "start": 4460,
+   "ko": "예준이 대기실에서 카메라가 있어서 팔굽혀펴기를 했다고 밝힌다",
+   "ja": {
+    "summary": "イェジュンが楽屋でカメラが回っていたので腕立て伏せをしたと明かす",
+    "keywords": [
+     "腕立て伏せ",
+     "楽屋",
+     "カメラ",
+     "サービス精神"
+    ],
+    "queries": [
+     "イェジュン 腕立て伏せ",
+     "イェジュン 楽屋"
+    ]
+   },
+   "en": {
+    "summary": "Yejun admits he did push-ups in the waiting room purely as showmanship for the camera",
+    "keywords": [
+     "push-ups",
+     "waiting room",
+     "camera",
+     "showmanship"
+    ],
+    "queries": [
+     "Yejun push-ups",
+     "Yejun camera showmanship"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊坦承在待機室做伏地挺身是因為有鏡頭在拍、為了節目效果",
+    "keywords": [
+     "伏地挺身",
+     "待機室",
+     "鏡頭",
+     "表現欲"
+    ],
+    "queries": [
+     "藝俊 伏地挺身",
+     "藝俊 待機室"
+    ]
+   }
+  },
+  {
+   "start": 4610,
+   "ko": "노아가 컴백 전 마지막 라이브라며 스페셜 비디오 아일랜드를 소개한다",
+   "ja": {
+    "summary": "ノアがカムバ前最後のライブだと伝え、スペシャルビデオ「Island」を紹介する",
+    "keywords": [
+     "カムバ",
+     "ライブ",
+     "Island",
+     "スペシャルビデオ"
+    ],
+    "queries": [
+     "ノア カムバ ライブ",
+     "ノア Island 紹介"
+    ]
+   },
+   "en": {
+    "summary": "Noah notes this is the last live before the comeback and introduces the “Island” special video",
+    "keywords": [
+     "comeback",
+     "live",
+     "Island",
+     "special video"
+    ],
+    "queries": [
+     "Noah comeback live",
+     "Noah Island video"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞表示這是回歸前最後一場直播，並介紹〈Island〉特別影片",
+    "keywords": [
+     "回歸",
+     "直播",
+     "Island",
+     "特別影片"
+    ],
+    "queries": [
+     "諾亞 回歸 直播",
+     "諾亞 Island 介紹"
+    ]
+   }
+  },
+  {
+   "start": 4930,
+   "ko": "노아와 예준이 아일랜드 작업 비화와 작곡즈 고충을 털어놓는다",
+   "ja": {
+    "summary": "ノアとイェジュンが「Island」制作の裏話と、作曲ズとしての苦労を打ち明ける",
+    "keywords": [
+     "Island",
+     "作曲ズ",
+     "録音",
+     "裏話"
+    ],
+    "queries": [
+     "ノア イェジュン Island",
+     "作曲ズ 録音"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun share behind-the-scenes struggles from working on “Island” as the composer line",
+    "keywords": [
+     "Island",
+     "composer line",
+     "recording",
+     "struggle"
+    ],
+    "queries": [
+     "Noah Yejun Island",
+     "composer line struggle"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與藝俊分享製作〈Island〉的秘辛以及作曲組的辛苦",
+    "keywords": [
+     "Island",
+     "作曲組",
+     "錄音",
+     "秘辛"
+    ],
+    "queries": [
+     "諾亞 藝俊 Island",
+     "作曲組 錄音"
+    ]
+   }
+  },
+  {
+   "start": 5060,
+   "ko": "멤버들이 트랙리스트를 보며 크로마 드리프트와 DASH를 설명한다",
+   "ja": {
+    "summary": "メンバーがトラックリストを見ながら、「Chroma Drift」と「Dash」を説明する",
+    "keywords": [
+     "トラックリスト",
+     "Chroma Drift",
+     "Dash",
+     "カムバ"
+    ],
+    "queries": [
+     "ノア Chroma Drift",
+     "ノア Dash 説明"
+    ]
+   },
+   "en": {
+    "summary": "Looking at the tracklist, the members explain “Chroma Drift” and their title track “Dash”",
+    "keywords": [
+     "tracklist",
+     "Chroma Drift",
+     "Dash",
+     "comeback"
+    ],
+    "queries": [
+     "Noah Chroma Drift",
+     "Noah Dash explain"
+    ]
+   },
+   "tw": {
+    "summary": "成員們看著曲目表介紹〈Chroma Drift〉與主打歌〈Dash〉",
+    "keywords": [
+     "曲目表",
+     "Chroma Drift",
+     "Dash",
+     "回歸"
+    ],
+    "queries": [
+     "諾亞 Chroma Drift",
+     "諾亞 Dash 介紹"
+    ]
+   }
+  },
+  {
+   "start": 5280,
+   "ko": "멤버들이 하라메를 들으며 콘셉트와 틱톡 안무 스포를 주고받는다",
+   "ja": {
+    "summary": "メンバーがハイライトメドレーを聴きながら、コンセプトやTikTokの振付スポを交わす",
+    "keywords": [
+     "ハイライトメドレー",
+     "スポ",
+     "TikTok",
+     "振り付け"
+    ],
+    "queries": [
+     "ノア バンビ スポ",
+     "ハイライトメドレー TikTok"
+    ]
+   },
+   "en": {
+    "summary": "Listening to the highlight medley, the members trade concept hints and TikTok choreography spoilers",
+    "keywords": [
+     "highlight medley",
+     "spoiler",
+     "TikTok",
+     "choreography"
+    ],
+    "queries": [
+     "Noah Bamby spoiler",
+     "highlight medley TikTok"
+    ]
+   },
+   "tw": {
+    "summary": "成員們聽著精華串燒，互相討論概念並偷爆雷TikTok編舞",
+    "keywords": [
+     "精華串燒",
+     "爆雷",
+     "TikTok",
+     "編舞"
+    ],
+    "queries": [
+     "諾亞 斑比 爆雷",
+     "精華串燒 TikTok"
+    ]
+   }
+  },
+  {
+   "start": 5500,
+   "ko": "예준이 12시 32분 기타 연주에 적재에게 감사를 전한다",
+   "ja": {
+    "summary": "イェジュンが「12:32 (A to T)」のギター演奏を担当したJukjaeに感謝を伝える",
+    "keywords": [
+     "Jukjae",
+     "ギター",
+     "12:32",
+     "リリース"
+    ],
+    "queries": [
+     "イェジュン Jukjae 感謝",
+     "イェジュン 12:32"
+    ]
+   },
+   "en": {
+    "summary": "Yejun thanks Jukjae for playing guitar on “12:32 (A to T)” and promises more details after release",
+    "keywords": [
+     "Jukjae",
+     "guitar",
+     "12:32",
+     "release"
+    ],
+    "queries": [
+     "Yejun Jukjae thanks",
+     "Yejun 12:32"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊感謝Jukjae為〈12:32 (A to T)〉演奏吉他，並說發行後再分享細節",
+    "keywords": [
+     "Jukjae",
+     "吉他",
+     "12:32",
+     "發行"
+    ],
+    "queries": [
+     "藝俊 Jukjae 感謝",
+     "藝俊 12:32"
+    ]
+   }
+  },
+  {
+   "start": 5605,
+   "ko": "멤버들이 깜짝 등장한 친구들을 부르며 컴백 3일 전을 알린다",
+   "ja": {
+    "summary": "メンバーがサプライズ登場した小さな仲間たちを呼びながら、カムバ3日前を知らせる",
+    "keywords": [
+     "カムバ",
+     "仲間たち",
+     "おやつ",
+     "スポ"
+    ],
+    "queries": [
+     "ノア 仲間たち 呼ぶ",
+     "カムバ3日前"
+    ]
+   },
+   "en": {
+    "summary": "The members call over the little creatures that popped up and announce their comeback is three days away",
+    "keywords": [
+     "comeback",
+     "creatures",
+     "snacks",
+     "spoiler"
+    ],
+    "queries": [
+     "Noah calling creatures",
+     "comeback D-3"
+    ]
+   },
+   "tw": {
+    "summary": "成員們呼喚驚喜現身的小傢伙們，並提醒回歸倒數三天",
+    "keywords": [
+     "回歸",
+     "小傢伙",
+     "點心",
+     "爆雷"
+    ],
+    "queries": [
+     "諾亞 呼喚 小傢伙",
+     "回歸倒數三天"
+    ]
+   }
+  },
+  {
+   "start": 5720,
+   "ko": "밤비가 도파민 중독 게임을 소개하다가 돌발 상황에 당황한다",
+   "ja": {
+    "summary": "バンビが「ドーパミン中毒ゲーム」を紹介している途中、突発的な事態に戸惑う",
+    "keywords": [
+     "ゲーム",
+     "ドーパミン",
+     "マリオパーティ",
+     "動揺"
+    ],
+    "queries": [
+     "バンビ ドーパミン ゲーム",
+     "バンビ ゲーム紹介"
+    ]
+   },
+   "en": {
+    "summary": "Bamby starts introducing a “dopamine-addiction” party game, then gets startled when something unexpected happens",
+    "keywords": [
+     "game",
+     "dopamine",
+     "Mario Party",
+     "startled"
+    ],
+    "queries": [
+     "Bamby dopamine game",
+     "Bamby startled"
+    ]
+   },
+   "tw": {
+    "summary": "斑比剛開始介紹「多巴胺中毒遊戲」，卻突然遇到突發狀況而慌張",
+    "keywords": [
+     "遊戲",
+     "多巴胺",
+     "瑪利歐派對",
+     "慌張"
+    ],
+    "queries": [
+     "斑比 多巴胺 遊戲",
+     "斑比 慌張"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2171 @@
+{
+ "videoId": "yTaNfKkgCtI",
+ "date": "2025-03-27",
+ "episodes": [
+  {
+   "start": 100,
+   "ko": "은호가 투명 안전벨트를 언급하며 아스테룸시티 드라이브 유의사항을 전수한다",
+   "ja": {
+    "summary": "ウノが透明シートベルトに言及しながら、アステルムシティでのドライブの注意事項を伝授する",
+    "keywords": [
+     "透明シートベルト",
+     "ドライブ",
+     "注意事項"
+    ],
+    "queries": [
+     "ウノ 透明シートベルト",
+     "ウノ ドライブ 注意事項"
+    ]
+   },
+   "en": {
+    "summary": "Eunho mentions invisible seatbelts while sharing Asterum City driving tips",
+    "keywords": [
+     "invisible seatbelt",
+     "drive",
+     "tips"
+    ],
+    "queries": [
+     "Eunho invisible seatbelt",
+     "Eunho driving tips"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎提到透明安全帶，並傳授在Asterum City開車兜風的注意事項",
+    "keywords": [
+     "透明安全帶",
+     "開車兜風",
+     "注意事項"
+    ],
+    "queries": [
+     "銀虎 透明安全帶",
+     "銀虎 開車 注意事項"
+    ]
+   }
+  },
+  {
+   "start": 192,
+   "ko": "밤비가 내비게이션 브라이언에게 노래를 요청하다가 귀엽게 말하라는 요구에 당황한다",
+   "ja": {
+    "summary": "バンビがナビのブライアンに曲をリクエストすると、「もう少し可愛く言ってください」と言われて戸惑う",
+    "keywords": [
+     "ブライアン",
+     "ナビ",
+     "可愛く",
+     "風が吹いたらいいな"
+    ],
+    "queries": [
+     "バンビ ブライアン 可愛く",
+     "バンビ ナビ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gets flustered when navigation assistant Brian tells him to ask more cutely for a song",
+    "keywords": [
+     "Brian",
+     "navigation",
+     "cute",
+     "song request"
+    ],
+    "queries": [
+     "Bamby Brian cute",
+     "Bamby navigation"
+    ]
+   },
+   "tw": {
+    "summary": "斑比向導航布萊恩點歌，卻被要求「再說可愛一點」而感到慌張",
+    "keywords": [
+     "布萊恩",
+     "導航",
+     "可愛",
+     "希望微風吹拂"
+    ],
+    "queries": [
+     "斑比 布萊恩 可愛",
+     "斑比 導航"
+    ]
+   }
+  },
+  {
+   "start": 439,
+   "ko": "예준이 퇴근길에는 앨범 노래를 안 듣고 방송길에만 커버곡을 듣는다고 단호하게 말한다",
+   "ja": {
+    "summary": "イェジュンが、退勤道ではアルバムの曲を聴かず、放送の行き道だけカバー曲を聴くときっぱり言う",
+    "keywords": [
+     "退勤道",
+     "放送の行き道",
+     "カバー曲",
+     "収録曲"
+    ],
+    "queries": [
+     "イェジュン 退勤道 歌",
+     "イェジュン アルバム 聴かない"
+    ]
+   },
+   "en": {
+    "summary": "Yejun firmly states that he never listens to their album tracks on the way home, only cover songs on the way to broadcasts",
+    "keywords": [
+     "commute home",
+     "broadcast commute",
+     "cover song",
+     "album"
+    ],
+    "queries": [
+     "Yejun commute song",
+     "Yejun never listens album"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊斬釘截鐵地說下班路上不聽專輯裡的歌，只有在去直播的路上才聽翻唱曲",
+    "keywords": [
+     "下班路",
+     "直播路",
+     "翻唱曲",
+     "收錄曲"
+    ],
+    "queries": [
+     "藝俊 下班路 歌",
+     "藝俊 不聽專輯"
+    ]
+   }
+  },
+  {
+   "start": 501,
+   "ko": "은호가 5명이 놀러가면 자신이 운전을 하고 노아에게 주차 훈수를 들었다고 한다",
+   "ja": {
+    "summary": "ウノが5人で遊びに行く時は自分が運転し、ノアから駐車について口出しされたと話す",
+    "keywords": [
+     "運転",
+     "駐車",
+     "口出し",
+     "1種免許"
+    ],
+    "queries": [
+     "ウノ ノア 駐車 口出し",
+     "ウノ 運転 上手い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he always drives when the five go out together, and Noah always nags him about parking",
+    "keywords": [
+     "driving",
+     "parking",
+     "nagging",
+     "Class 1 license"
+    ],
+    "queries": [
+     "Eunho Noah parking",
+     "Eunho driving"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說五個人出去玩都是他開車，還被諾亞在旁邊指導停車",
+    "keywords": [
+     "開車",
+     "停車",
+     "指手畫腳",
+     "第一種駕照"
+    ],
+    "queries": [
+     "銀虎 諾亞 停車",
+     "銀虎 開車技術"
+    ]
+   }
+  },
+  {
+   "start": 676,
+   "ko": "예준이 PT에서 벤치프레스 80kg을 두 개 성공했고 은호는 체스트프레스 70kg 12개를 했다고 한다",
+   "ja": {
+    "summary": "イェジュンがPTでベンチプレス80kgを2回成功し、ウノはチェストプレス70kgを12回やったと話す",
+    "keywords": [
+     "ベンチプレス",
+     "チェストプレス",
+     "筋トレ",
+     "PT"
+    ],
+    "queries": [
+     "イェジュン ベンチプレス 80kg",
+     "ウノ チェストプレス 70kg"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he hit two reps of 80kg on the bench press during PT, while Eunho did 12 reps of 70kg on the chest press",
+    "keywords": [
+     "bench press",
+     "chest press",
+     "workout",
+     "PT"
+    ],
+    "queries": [
+     "Yejun bench press 80kg",
+     "Eunho chest press 70kg"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說在教練課成功做了兩下80公斤臥推，銀虎則做了12下70公斤推胸",
+    "keywords": [
+     "臥推",
+     "推胸",
+     "重訓",
+     "教練課"
+    ],
+    "queries": [
+     "藝俊 臥推 80公斤",
+     "銀虎 推胸 70公斤"
+    ]
+   }
+  },
+  {
+   "start": 931,
+   "ko": "예준이 밤비의 차를 가장 편하다고 고르자 은호가 스릴러 취향이라며 자신은 로코라고 한다",
+   "ja": {
+    "summary": "イェジュンがバンビの車を一番快適だと選ぶと、ウノがスリラー好きだと言って自分はラブコメだと主張する",
+    "keywords": [
+     "運転",
+     "スリラー",
+     "ラブコメ",
+     "選曲センス"
+    ],
+    "queries": [
+     "イェジュン バンビ 運転 選択",
+     "ウノ ラブコメ"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun picks Bamby’s driving as the most comfortable, Eunho jokes he prefers thrillers while calling himself a rom-com",
+    "keywords": [
+     "driving",
+     "thriller",
+     "rom-com",
+     "music taste"
+    ],
+    "queries": [
+     "Yejun Bamby driving choice",
+     "Eunho rom-com"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊選斑比的車坐起來最舒服，銀虎笑說他是驚悚片愛好者，還說自己像浪漫喜劇",
+    "keywords": [
+     "開車",
+     "驚悚片",
+     "浪漫喜劇",
+     "選歌品味"
+    ],
+    "queries": [
+     "藝俊 選斑比開車",
+     "銀虎 浪漫喜劇"
+    ]
+   }
+  },
+  {
+   "start": 1103,
+   "ko": "은호가 면허를 따자마자 30분 거리를 2시간 반 걸려 집에 간 초보운전 일화를 푼다",
+   "ja": {
+    "summary": "ウノが免許を取ってすぐ、30分の道のりを2時間半かけて帰宅した初心者運転の話を明かす",
+    "keywords": [
+     "初心者運転",
+     "道に迷う",
+     "運転免許"
+    ],
+    "queries": [
+     "ウノ 2時間半 運転",
+     "ウノ 初心者運転"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares a rookie driving story about taking two and a half hours to get home on a 30-minute route right after getting his license",
+    "keywords": [
+     "rookie driving",
+     "lost",
+     "driver’s license"
+    ],
+    "queries": [
+     "Eunho 2.5 hours driving",
+     "Eunho rookie driver"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享剛考到駕照就上路，結果原本30分鐘的路程開了兩個半小時才到家的菜鳥駕駛經歷",
+    "keywords": [
+     "新手駕駛",
+     "迷路",
+     "駕照"
+    ],
+    "queries": [
+     "銀虎 開車 兩個半小時",
+     "銀虎 新手駕駛"
+    ]
+   }
+  },
+  {
+   "start": 1162,
+   "ko": "밤비가 1종 면허 시험에서 트럭을 몰다 브레이크가 밟혀 떨어지고 은호도 기능에서 떨어졌다고 한다",
+   "ja": {
+    "summary": "バンビが1種免許の試験でトラックを運転中にブレーキを踏まれて落ち、ウノも技能試験で落ちたと話す",
+    "keywords": [
+     "1種免許",
+     "技能試験",
+     "路上試験",
+     "不合格"
+    ],
+    "queries": [
+     "バンビ 1種免許 不合格",
+     "ウノ 縦列駐車 不合格"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he failed his Class 1 license test when the examiner hit the brake, and Eunho says he failed the skills test too",
+    "keywords": [
+     "Class 1 license",
+     "skills test",
+     "road test",
+     "fail"
+    ],
+    "queries": [
+     "Bamby Class 1 fail",
+     "Eunho parallel parking fail"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說考第一種駕照開卡車時被考官踩煞車而不及格，銀虎也說自己在場地考被刷掉了",
+    "keywords": [
+     "第一種駕照",
+     "場地考",
+     "路考",
+     "不及格"
+    ],
+    "queries": [
+     "斑比 第一種駕照 沒過",
+     "銀虎 路邊停車 沒過"
+    ]
+   }
+  },
+  {
+   "start": 1303,
+   "ko": "예준이 도로주행 시험 때 코스별 유튜브 영상을 달달 외워서 연습했다고 한다",
+   "ja": {
+    "summary": "イェジュンが路上試験の時、コース別のYouTube動画を徹底的に覚えて練習したと話す",
+    "keywords": [
+     "路上試験",
+     "YouTube",
+     "コース",
+     "努力家"
+    ],
+    "queries": [
+     "イェジュン 路上試験 YouTube",
+     "イェジュン 運転 努力家"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he practiced for his road test by thoroughly memorizing YouTube videos of every test course",
+    "keywords": [
+     "road test",
+     "YouTube",
+     "course",
+     "hard worker"
+    ],
+    "queries": [
+     "Yejun road test YouTube",
+     "Yejun hard worker"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說考路考時，他把各條路線的YouTube影片背得滾瓜爛熟來練習",
+    "keywords": [
+     "路考",
+     "YouTube",
+     "路線",
+     "努力派"
+    ],
+    "queries": [
+     "藝俊 路考 YouTube",
+     "藝俊 開車 努力"
+    ]
+   }
+  },
+  {
+   "start": 1345,
+   "ko": "밤비가 운전면허 필기시험에서 97점을 받았다고 하자 은호가 80 몇 점이라도 실전이라고 한다",
+   "ja": {
+    "summary": "バンビが筆記試験で97点だったと言うと、ウノが80点台でも人生は本番だと言い返す",
+    "keywords": [
+     "筆記試験",
+     "97点",
+     "本番",
+     "免許"
+    ],
+    "queries": [
+     "バンビ 筆記試験 97点",
+     "ウノ 人生は本番"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says he scored 97 on the written test, Eunho replies that even in the 80s, real life is what counts",
+    "keywords": [
+     "written test",
+     "97 points",
+     "real life",
+     "license"
+    ],
+    "queries": [
+     "Bamby written test 97",
+     "Eunho real life"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己筆試考了97分，銀虎回說就算80幾分，人生還是看實戰的",
+    "keywords": [
+     "筆試",
+     "97分",
+     "實戰",
+     "駕照"
+    ],
+    "queries": [
+     "斑比 筆試 97分",
+     "銀虎 人生看實戰"
+    ]
+   }
+  },
+  {
+   "start": 1458,
+   "ko": "은호가 운전 6개월 차에 새벽 고속도로 터널 앞에서 고라니를 피한 아찔한 일화를 푼다",
+   "ja": {
+    "summary": "ウノが運転歴6か月の頃、明け方の高速道路のトンネル前でキバノロを避けたヒヤッとする話を明かす",
+    "keywords": [
+     "キバノロ",
+     "高速道路",
+     "初心者運転",
+     "トンネル"
+    ],
+    "queries": [
+     "ウノ キバノロ",
+     "ウノ 高速道路 事故"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recalls a close call six months into driving when he swerved to avoid a water deer in front of a highway tunnel at dawn",
+    "keywords": [
+     "water deer",
+     "highway",
+     "rookie driving",
+     "tunnel"
+    ],
+    "queries": [
+     "Eunho water deer",
+     "Eunho highway close call"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享開車6個月時，凌晨在高速公路隧道前閃避獐子的驚險經歷",
+    "keywords": [
+     "獐子",
+     "高速公路",
+     "新手駕駛",
+     "隧道"
+    ],
+    "queries": [
+     "銀虎 獐子",
+     "銀虎 高速公路 驚險"
+    ]
+   }
+  },
+  {
+   "start": 1577,
+   "ko": "예준이 엄마 돌고래와 물회를 먹으러 갔다가 옆 차와 1cm 붙게 주차한 일화를 푼다",
+   "ja": {
+    "summary": "イェジュンが母イルカとムルフェを食べに行き、隣の車と1cmの距離に駐車した話を明かす",
+    "keywords": [
+     "母イルカ",
+     "ムルフェ",
+     "駐車",
+     "1cm"
+    ],
+    "queries": [
+     "イェジュン ムルフェ 駐車",
+     "イェジュン 1cm 駐車"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells a story about taking his mom dolphin out for mulhoe and accidentally parking just 1cm away from the next car",
+    "keywords": [
+     "mom dolphin",
+     "mulhoe",
+     "parking",
+     "1cm"
+    ],
+    "queries": [
+     "Yejun mulhoe parking",
+     "Yejun 1cm parking"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊分享帶海豚媽媽去吃水拌生魚片時，差點撞上旁邊車子、停到只剩1公分的經歷",
+    "keywords": [
+     "海豚媽媽",
+     "水拌生魚片",
+     "停車",
+     "1公分"
+    ],
+    "queries": [
+     "藝俊 水拌生魚片 停車",
+     "藝俊 1公分 停車"
+    ]
+   }
+  },
+  {
+   "start": 1680,
+   "ko": "밤비가 초보 시절 사이드 브레이크를 올린 채 운전해 연기가 나서 도망친 일화를 푼다",
+   "ja": {
+    "summary": "バンビが初心者時代にサイドブレーキを引いたまま運転して煙が出たため逃げ出した話を明かす",
+    "keywords": [
+     "サイドブレーキ",
+     "煙",
+     "初心者運転",
+     "変わり者"
+    ],
+    "queries": [
+     "バンビ サイドブレーキ 煙",
+     "バンビ 火事 逃げる"
+    ]
+   },
+   "en": {
+    "summary": "Bamby admits that as a rookie he drove with the parking brake on until smoke came out and he ran away yelling fire",
+    "keywords": [
+     "parking brake",
+     "smoke",
+     "rookie driving",
+     "oddball"
+    ],
+    "queries": [
+     "Bamby parking brake smoke",
+     "Bamby ran away fire"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享新手時期拉著手煞車開車，結果冒煙了還以為失火趕快逃跑的往事",
+    "keywords": [
+     "手煞車",
+     "冒煙",
+     "新手駕駛",
+     "怪咖"
+    ],
+    "queries": [
+     "斑比 手煞車 冒煙",
+     "斑比 失火 逃跑"
+    ]
+   }
+  },
+  {
+   "start": 1743,
+   "ko": "은호가 타이어가 터져 고가차도에 세우고 경찰관이 전복될 뻔했다고 말한 일화를 푼다",
+   "ja": {
+    "summary": "ウノがタイヤがパンクして高架道路に停め、警察官に横転するところだったと言われた話を明かす",
+    "keywords": [
+     "タイヤ",
+     "高架道路",
+     "警察官",
+     "横転"
+    ],
+    "queries": [
+     "ウノ タイヤ パンク",
+     "ウノ 高架道路"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares how his tire blew out on an overpass and a police officer told him the car could have flipped over",
+    "keywords": [
+     "tire",
+     "overpass",
+     "police officer",
+     "flipped over"
+    ],
+    "queries": [
+     "Eunho blown tire",
+     "Eunho overpass police"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享輪胎爆胎停在高架橋上，警察說如果在高速公路可能會翻車的驚險經歷",
+    "keywords": [
+     "輪胎",
+     "高架橋",
+     "警察",
+     "翻車"
+    ],
+    "queries": [
+     "銀虎 爆胎",
+     "銀虎 高架橋 警察"
+    ]
+   }
+  },
+  {
+   "start": 1824,
+   "ko": "은호와 밤비가 밤에 으슥한 산길에서 차를 세우라고 쫓아온 낯선 아저씨 일화를 푼다",
+   "ja": {
+    "summary": "ウノとバンビが夜、暗い山道で車を止めろと追いかけてきた見知らぬおじさんの話を明かす",
+    "keywords": [
+     "山道",
+     "おじさん",
+     "鳥肌",
+     "チョルボズ"
+    ],
+    "queries": [
+     "ウノ バンビ 山道 おじさん",
+     "バンビ 足震え"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Bamby recall a creepy night on a dark mountain road when a strange man chased them telling them to stop",
+    "keywords": [
+     "mountain road",
+     "stranger",
+     "creepy",
+     "scaredy cats"
+    ],
+    "queries": [
+     "Eunho Bamby mountain man",
+     "Bamby shaking legs"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和斑比分享晚上在昏暗山路上，遇到陌生大叔追著叫他們停車的恐怖經歷",
+    "keywords": [
+     "山路",
+     "大叔",
+     "毛骨悚然",
+     "膽小鬼"
+    ],
+    "queries": [
+     "銀虎 斑比 山路 大叔",
+     "斑比 腳發抖"
+    ]
+   }
+  },
+  {
+   "start": 1970,
+   "ko": "은호가 귀신은 해를 가할 수 없다는 기사가 없다며 사람이 더 무섭다고 T적 논리를 편다",
+   "ja": {
+    "summary": "ウノが幽霊は危害を加えられないというニュースがないから人間の方が怖いというT的論理を展開する",
+    "keywords": [
+     "幽霊",
+     "人間",
+     "MBTI",
+     "T的思考"
+    ],
+    "queries": [
+     "ウノ 幽霊 人間",
+     "ウノ T的論理"
+    ]
+   },
+   "en": {
+    "summary": "Eunho uses T-type logic to argue that humans are scarier than ghosts since there’s no news of ghosts harming anyone",
+    "keywords": [
+     "ghost",
+     "human",
+     "MBTI",
+     "T logic"
+    ],
+    "queries": [
+     "Eunho ghost vs human",
+     "Eunho T logic"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎用T人邏輯表示沒有新聞報過鬼會害人，所以人比鬼更可怕",
+    "keywords": [
+     "鬼",
+     "人類",
+     "MBTI",
+     "T人邏輯"
+    ],
+    "queries": [
+     "銀虎 鬼 人類",
+     "銀虎 T人邏輯"
+    ]
+   }
+  },
+  {
+   "start": 2138,
+   "ko": "밤비가 운전대를 잡자 은호가 장난감 자동차를 운전하는 꼬마 같다며 놀린다",
+   "ja": {
+    "summary": "バンビがハンドルを握ると、ウノがおもちゃの車を運転する子どもみたいだとからかう",
+    "keywords": [
+     "運転",
+     "おもちゃの車",
+     "子ども",
+     "ドリフト"
+    ],
+    "queries": [
+     "バンビ おもちゃの車",
+     "ウノ バンビ 運転 からかう"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby takes the wheel, Eunho teases him for looking like a little kid driving a toy car",
+    "keywords": [
+     "driving",
+     "toy car",
+     "kid",
+     "drift"
+    ],
+    "queries": [
+     "Bamby toy car",
+     "Eunho teasing Bamby driving"
+    ]
+   },
+   "tw": {
+    "summary": "斑比一握方向盤，銀虎就笑他像在開玩具車的小朋友",
+    "keywords": [
+     "開車",
+     "玩具車",
+     "小朋友",
+     "甩尾"
+    ],
+    "queries": [
+     "斑比 玩具車",
+     "銀虎 笑斑比開車"
+    ]
+   }
+  },
+  {
+   "start": 2269,
+   "ko": "밤비가 운전을 못한다는 댓글에 반박하며 음악 후렴에 맞춰 속도를 올린다",
+   "ja": {
+    "summary": "バンビが運転が下手だというコメントに反論し、音楽のサビに合わせてスピードを上げる",
+    "keywords": [
+     "1種免許",
+     "スピード",
+     "サビ",
+     "ドライブ"
+    ],
+    "queries": [
+     "バンビ ボング 運転 下手",
+     "バンビ 130 コーナリング"
+    ]
+   },
+   "en": {
+    "summary": "Bamby pushes back against comments saying he can’t drive and speeds up on the chorus of the song",
+    "keywords": [
+     "Class 1",
+     "speed",
+     "chorus",
+     "drive"
+    ],
+    "queries": [
+     "Bamby bad driver comment",
+     "Bamby speeding up"
+    ]
+   },
+   "tw": {
+    "summary": "斑比反駁說他不會開車的留言，配合音樂副歌把速度加快",
+    "keywords": [
+     "第一種駕照",
+     "速度",
+     "副歌",
+     "開車兜風"
+    ],
+    "queries": [
+     "斑比 Bonggu 不會開車",
+     "斑比 加速"
+    ]
+   }
+  },
+  {
+   "start": 2425,
+   "ko": "은호가 속도 130에서 코너링을 하는 밤비의 운전에 놀라 소리친다",
+   "ja": {
+    "summary": "ウノが時速130kmでコーナリングするバンビの運転に驚いて叫ぶ",
+    "keywords": [
+     "コーナリング",
+     "スピード違反",
+     "130",
+     "ドリフト"
+    ],
+    "queries": [
+     "バンビ 130 コーナリング",
+     "ウノ バンビ 運転 驚く"
+    ]
+   },
+   "en": {
+    "summary": "Eunho screams in shock as Bamby takes a corner at 130 km/h",
+    "keywords": [
+     "cornering",
+     "speeding",
+     "130",
+     "drift"
+    ],
+    "queries": [
+     "Bamby 130 cornering",
+     "Eunho shocked driving"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被斑比用時速130過彎的技術嚇到尖叫",
+    "keywords": [
+     "過彎",
+     "超速",
+     "130",
+     "甩尾"
+    ],
+    "queries": [
+     "斑比 130 過彎",
+     "銀虎 嚇到"
+    ]
+   }
+  },
+  {
+   "start": 2462,
+   "ko": "밤비가 아빠 차를 훔쳤냐는 댓글에 해명하던 중 차에서 배그 총 맞는 소리가 난다",
+   "ja": {
+    "summary": "バンビが父の車を盗んだのかというコメントに釈明している途中、車でPUBGの銃弾が当たる音がする",
+    "keywords": [
+     "父の車",
+     "PUBG",
+     "銃声",
+     "DMR"
+    ],
+    "queries": [
+     "バンビ 父の車 盗んだ",
+     "ウノ DMR 銃声"
+    ]
+   },
+   "en": {
+    "summary": "While Bamby defends himself against comments asking if he stole his dad’s car, a PUBG gunshot sound rings out",
+    "keywords": [
+     "dad’s car",
+     "PUBG",
+     "gunshot",
+     "DMR"
+    ],
+    "queries": [
+     "Bamby stole dad car",
+     "Eunho DMR gunshot"
+    ]
+   },
+   "tw": {
+    "summary": "斑比正在解釋自己不是偷開爸爸的車，結果車子卻發出絕地求生中槍的聲音",
+    "keywords": [
+     "爸爸的車",
+     "絕地求生",
+     "槍聲",
+     "DMR"
+    ],
+    "queries": [
+     "斑比 偷開爸爸車",
+     "銀虎 DMR 槍聲"
+    ]
+   }
+  },
+  {
+   "start": 2618,
+   "ko": "밤비가 팔이 짧고 등을 붙이면 다리가 안 닿아 남친 느낌이 안 난다고 투덜댄다",
+   "ja": {
+    "summary": "バンビが腕が短くて背中をつけると足が届かず、彼氏感が出ないとぼやく",
+    "keywords": [
+     "彼氏感",
+     "腕が短い",
+     "足が届かない",
+     "運転席"
+    ],
+    "queries": [
+     "バンビ 彼氏感",
+     "バンビ 足が届かない"
+    ]
+   },
+   "en": {
+    "summary": "Bamby complains he can’t give off “boyfriend vibes” because his arms are too short and his feet don’t reach if he leans back",
+    "keywords": [
+     "boyfriend vibes",
+     "short arms",
+     "driver’s seat"
+    ],
+    "queries": [
+     "Bamby boyfriend vibes",
+     "Bamby feet don’t reach"
+    ]
+   },
+   "tw": {
+    "summary": "斑比抱怨自己手臂太短，靠著椅背腳就踩不到，根本沒有男友感",
+    "keywords": [
+     "男友感",
+     "手太短",
+     "腳踩不到",
+     "駕駛座"
+    ],
+    "queries": [
+     "斑比 男友感",
+     "斑比 腳踩不到"
+    ]
+   }
+  },
+  {
+   "start": 2709,
+   "ko": "은호가 과자 부스러기 먹는 동승자와 자기 노래만 크게 트는 동승자 밸런스 게임을 낸다",
+   "ja": {
+    "summary": "ウノがお菓子のくずをこぼす同乗者と自分の曲だけ大音量で流す同乗者のバランスゲームを出す",
+    "keywords": [
+     "バランスゲーム",
+     "お菓子のくず",
+     "同乗者",
+     "車内清掃"
+    ],
+    "queries": [
+     "ウノ バランスゲーム",
+     "イェジュン バンビ バランスゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Eunho poses a balance game: a passenger who drops cookie crumbs versus one who blasts only their own music",
+    "keywords": [
+     "balance game",
+     "crumbs",
+     "passenger",
+     "car wash"
+    ],
+    "queries": [
+     "Eunho balance game",
+     "Yejun Bamby balance game"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎出二選一題目：在車上掉餅乾屑的乘客 vs. 只放自己歌且開超大聲的乘客",
+    "keywords": [
+     "二選一",
+     "餅乾屑",
+     "乘客",
+     "車內清潔"
+    ],
+    "queries": [
+     "銀虎 二選一",
+     "藝俊 斑比 二選一"
+    ]
+   }
+  },
+  {
+   "start": 2849,
+   "ko": "예준과 밤비가 드라마 폭싹 속았수다 이야기를 나누고 은호가 가정의 달 눈물 일화를 꺼낸다",
+   "ja": {
+    "summary": "イェジュンとバンビがドラマ『おつかれさま』の話をし、ウノが家族の月で泣いた話を持ち出す",
+    "keywords": [
+     "おつかれさま",
+     "ドラマ",
+     "家族の月",
+     "涙"
+    ],
+    "queries": [
+     "バンビ イェジュン おつかれさま",
+     "ウノ 家族の月"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Bamby talk about the drama When Life Gives You Tangerines, and Eunho brings up their Family Month tears",
+    "keywords": [
+     "When Life Gives You Tangerines",
+     "drama",
+     "Family Month",
+     "tears"
+    ],
+    "queries": [
+     "Bamby Yejun Tangerines drama",
+     "Eunho Family Month"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和斑比聊到韓劇《苦盡柑來遇見你》，銀虎也提到他們家庭月直播感動落淚的事",
+    "keywords": [
+     "苦盡柑來遇見你",
+     "韓劇",
+     "家庭月",
+     "眼淚"
+    ],
+    "queries": [
+     "斑比 藝俊 苦盡柑來遇見你",
+     "銀虎 家庭月"
+    ]
+   }
+  },
+  {
+   "start": 3090,
+   "ko": "은호가 휴게소에서 라면 소떡소떡 회오리 감자 알감자까지 먹는 코스를 읊는다",
+   "ja": {
+    "summary": "ウノがサービスエリアでラーメン、ソトクソトク、トルネードポテト、じゃがバターまで食べるコースを語る",
+    "keywords": [
+     "サービスエリア",
+     "ソトクソトク",
+     "トルネードポテト",
+     "じゃがバター"
+    ],
+    "queries": [
+     "ウノ サービスエリア コース",
+     "イェジュン 練り物 ケチャップ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho lists his full rest-stop food course, from ramen and sotteok-sotteok to tornado potatoes and baby potatoes",
+    "keywords": [
+     "rest stop",
+     "sotteok sotteok",
+     "tornado potato",
+     "baby potato"
+    ],
+    "queries": [
+     "Eunho rest stop course",
+     "Yejun fish cake ketchup"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎如數家珍地說出自己在休息站從拉麵、年糕香腸串、旋轉薯塔一路吃到小馬鈴薯的行程",
+    "keywords": [
+     "休息站",
+     "年糕香腸串",
+     "旋轉薯塔",
+     "小馬鈴薯"
+    ],
+    "queries": [
+     "銀虎 休息站 行程",
+     "藝俊 魚板 番茄醬"
+    ]
+   }
+  },
+  {
+   "start": 3174,
+   "ko": "예준 밤비 은호가 휴게소에서 먹는 우동 짜장면 알감자 호두과자 등 취향을 나눈다",
+   "ja": {
+    "summary": "イェジュン、バンビ、ウノがサービスエリアで食べるうどん、ジャージャー麺、じゃがバター、くるみ饅頭の好みを語り合う",
+    "keywords": [
+     "サービスエリア",
+     "うどん",
+     "じゃがバター",
+     "くるみ饅頭",
+     "塩"
+    ],
+    "queries": [
+     "イェジュン じゃがバター 本音",
+     "ウノ サービスエリア ご飯"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho share their favorite rest-stop foods like udon, jajangmyeon, baby potatoes, and walnut cakes",
+    "keywords": [
+     "rest stop",
+     "udon",
+     "baby potato",
+     "walnut cake",
+     "salt"
+    ],
+    "queries": [
+     "Yejun baby potato opinion",
+     "Eunho rest stop food"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比和銀虎分享自己在休息站吃烏龍麵、炸醬麵、小馬鈴薯、核桃燒的喜好",
+    "keywords": [
+     "休息站",
+     "烏龍麵",
+     "小馬鈴薯",
+     "核桃燒",
+     "鹽"
+    ],
+    "queries": [
+     "藝俊 小馬鈴薯 真心話",
+     "銀虎 休息站 食物"
+    ]
+   }
+  },
+  {
+   "start": 3392,
+   "ko": "은호가 팔을 거치하고 운전하는 법을 알려주고 새벽 고속도로에서 듣는 드라이브송을 고른다",
+   "ja": {
+    "summary": "ウノが腕を置いて運転する方法を教え、明け方の高速道路で聴くドライブソングを選ぶ",
+    "keywords": [
+     "ドライブソング",
+     "明け方",
+     "高速道路",
+     "Broccoli you too"
+    ],
+    "queries": [
+     "ウノ ドライブソング",
+     "ウノ Broccoli you too"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shows how to rest your arm while driving and picks his favorite early-morning highway driving song",
+    "keywords": [
+     "driving song",
+     "dawn",
+     "highway",
+     "Broccoli you too"
+    ],
+    "queries": [
+     "Eunho driving song",
+     "Eunho Broccoli you too"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎教大家怎麼靠著手臂開車，並選了凌晨在高速公路上聽的兜風愛歌",
+    "keywords": [
+     "兜風歌",
+     "凌晨",
+     "高速公路",
+     "Broccoli you too"
+    ],
+    "queries": [
+     "銀虎 兜風歌",
+     "銀虎 Broccoli you too"
+    ]
+   }
+  },
+  {
+   "start": 3498,
+   "ko": "예준이 어릴 때 대형 쓰레기차가 웅장하고 트랜스포머 같아서 드림카였다고 한다",
+   "ja": {
+    "summary": "イェジュンが子どもの頃、大型ゴミ収集車が迫力があってトランスフォーマーみたいなのでドリームカーだったと話す",
+    "keywords": [
+     "ドリームカー",
+     "ゴミ収集車",
+     "トランスフォーマー",
+     "子どもの頃"
+    ],
+    "queries": [
+     "イェジュン ドリームカー ゴミ収集車",
+     "イェジュン 子どもの頃"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says his dream car as a kid was a large garbage truck because it looked mighty and like a Transformer",
+    "keywords": [
+     "dream car",
+     "garbage truck",
+     "Transformer",
+     "childhood"
+    ],
+    "queries": [
+     "Yejun dream car garbage truck",
+     "Yejun childhood dream"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說小時候因為大型垃圾車很霸氣、像變形金剛，所以把它當成夢想車",
+    "keywords": [
+     "夢想車",
+     "垃圾車",
+     "變形金剛",
+     "小時候"
+    ],
+    "queries": [
+     "藝俊 夢想車 垃圾車",
+     "藝俊 小時候"
+    ]
+   }
+  },
+  {
+   "start": 3593,
+   "ko": "밤비가 어릴 때 아빠 차 뒷자리에서 옷걸이를 잡고 운전하는 흉내를 냈다고 한다",
+   "ja": {
+    "summary": "バンビが子どもの頃、父の車の後部座席でハンガーを持って運転するマネをしていたと話す",
+    "keywords": [
+     "父の車",
+     "ハンガー",
+     "運転マネ",
+     "子どもの頃"
+    ],
+    "queries": [
+     "バンビ ハンガー 運転",
+     "バンビ ドライビングDNA"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says that as a kid he used to hold a clothes hanger in the back seat of his dad’s car and pretend to drive",
+    "keywords": [
+     "dad’s car",
+     "hanger",
+     "pretend driving",
+     "driving DNA"
+    ],
+    "queries": [
+     "Bamby hanger driving",
+     "Bamby driving DNA"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說小時候坐爸爸車的後座時，常拿著衣架模仿開車",
+    "keywords": [
+     "爸爸的車",
+     "衣架",
+     "模仿開車",
+     "小時候"
+    ],
+    "queries": [
+     "斑比 衣架 開車",
+     "斑比 開車DNA"
+    ]
+   }
+  },
+  {
+   "start": 3710,
+   "ko": "밤비가 봉준호 감독의 영화 미키17을 잠을 줄여서 봤다고 하자 은호와 예준이 놀란다",
+   "ja": {
+    "summary": "バンビがポン・ジュノ監督の映画『ミッキー17』を睡眠時間を削って観たと言うと、ウノとイェジュンが驚く",
+    "keywords": [
+     "ミッキー17",
+     "ポン・ジュノ",
+     "映画",
+     "文化生活"
+    ],
+    "queries": [
+     "バンビ ミッキー17",
+     "バンビ ポン・ジュノ 映画"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Yejun are surprised when Bamby says he cut back on sleep to watch Bong Joon-ho’s movie Mickey 17",
+    "keywords": [
+     "Mickey 17",
+     "Bong Joon-ho",
+     "movie",
+     "culture"
+    ],
+    "queries": [
+     "Bamby Mickey 17",
+     "Bamby Bong Joon-ho movie"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己減少睡眠去看了奉俊昊導演的電影《米奇17號》，銀虎和藝俊都很驚訝",
+    "keywords": [
+     "米奇17號",
+     "奉俊昊",
+     "電影",
+     "文化生活"
+    ],
+    "queries": [
+     "斑比 米奇17號",
+     "斑比 奉俊昊 電影"
+    ]
+   }
+  },
+  {
+   "start": 3801,
+   "ko": "예준이 옛날에 노아가 말없이 엉따를 틀어줬다고 하자 은호가 노아의 반응을 흉내 낸다",
+   "ja": {
+    "summary": "イェジュンが以前ノアに無言でシートヒーターをつけてもらったと言うと、ウノがノアの反応をモノマネする",
+    "keywords": [
+     "シートヒーター",
+     "ブロマンス",
+     "モノマネ"
+    ],
+    "queries": [
+     "イェジュン ノア シートヒーター",
+     "ウノ ノア モノマネ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says Noah once quietly turned on the heated seat for him, and Eunho imitates how Noah would react",
+    "keywords": [
+     "heated seat",
+     "bromance",
+     "impression"
+    ],
+    "queries": [
+     "Yejun Noah heated seat",
+     "Eunho Noah impression"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說以前諾亞曾默默幫他開加熱座椅，銀虎就模仿諾亞會有的反應",
+    "keywords": [
+     "加熱座椅",
+     "兄弟情",
+     "模仿聲音"
+    ],
+    "queries": [
+     "藝俊 諾亞 加熱座椅",
+     "銀虎 諾亞 模仿聲音"
+    ]
+   }
+  },
+  {
+   "start": 3863,
+   "ko": "엉따와 에어컨 중 고르는 질문에 예준이 에어컨이 없으면 여름에 못 탄다고 한다",
+   "ja": {
+    "summary": "シートヒーターとエアコンのどちらを選ぶか聞かれ、イェジュンがエアコンがないと夏に乗れないと答える",
+    "keywords": [
+     "シートヒーター",
+     "エアコン",
+     "バランスゲーム",
+     "夏"
+    ],
+    "queries": [
+     "イェジュン シートヒーター エアコン",
+     "バンビ シートヒーター エアコン"
+    ]
+   },
+   "en": {
+    "summary": "Asked to choose between heated seats and air conditioning, Yejun says you can’t ride in summer without AC",
+    "keywords": [
+     "heated seat",
+     "air conditioning",
+     "balance game",
+     "summer"
+    ],
+    "queries": [
+     "Yejun heated seat AC",
+     "Bamby heated seat AC"
+    ]
+   },
+   "tw": {
+    "summary": "被問到加熱座椅跟冷氣要選哪一個時，藝俊說沒有冷氣夏天根本沒辦法坐車",
+    "keywords": [
+     "加熱座椅",
+     "冷氣",
+     "二選一",
+     "夏天"
+    ],
+    "queries": [
+     "藝俊 加熱座椅 冷氣",
+     "斑比 加熱座椅 冷氣"
+    ]
+   }
+  },
+  {
+   "start": 4192,
+   "ko": "Pink Venom을 들으며 노아의 치즈 섞은 코러스와 하민의 노래를 칭찬한다",
+   "ja": {
+    "summary": "「Pink Venom」を聴きながら、ノアのチーズを混ぜたコーラスとハミンの歌を褒める",
+    "keywords": [
+     "Pink Venom",
+     "チーズ"
+    ],
+    "queries": [
+     "ウノ ノア チーズ コーラス",
+     "ウノ ハミン 褒める"
+    ]
+   },
+   "en": {
+    "summary": "Listening to “Pink Venom,” they praise Noah’s “cheesy” chorus and Hamin’s singing",
+    "keywords": [
+     "Pink Venom",
+     "cheese"
+    ],
+    "queries": [
+     "Eunho Noah cheese chorus",
+     "Eunho Hamin praise"
+    ]
+   },
+   "tw": {
+    "summary": "邊聽《Pink Venom》，邊稱讚諾亞混了起司感的合音和河玟的歌聲",
+    "keywords": [
+     "Pink Venom",
+     "起司"
+    ],
+    "queries": [
+     "銀虎 諾亞 起司 合音",
+     "銀虎 河玟 稱讚"
+    ]
+   }
+  },
+  {
+   "start": 4603,
+   "ko": "Chroma Drift의 색소폰 연주 부분을 들으며 은호가 고구마튀김 홍보송을 부른다",
+   "ja": {
+    "summary": "「Chroma Drift」のサックス部分を聴きながら、ウノがサツマイモ天ぷらのPRソングを歌う",
+    "keywords": [
+     "Chroma Drift",
+     "サツマイモ天ぷら",
+     "PR",
+     "VLAST"
+    ],
+    "queries": [
+     "ウノ サツマイモ天ぷら 歌",
+     "イェジュン VLAST 500ウォン"
+    ]
+   },
+   "en": {
+    "summary": "During the saxophone part of “Chroma Drift,” Eunho sings a promotional song for fried sweet potato",
+    "keywords": [
+     "Chroma Drift",
+     "sweet potato fries",
+     "promo",
+     "VLAST"
+    ],
+    "queries": [
+     "Eunho fried sweet potato song",
+     "Yejun VLAST 500 won"
+    ]
+   },
+   "tw": {
+    "summary": "聽到《Chroma Drift》的薩克斯風演奏時，銀虎唱起炸地瓜的宣傳歌",
+    "keywords": [
+     "Chroma Drift",
+     "炸地瓜",
+     "宣傳",
+     "VLAST"
+    ],
+    "queries": [
+     "銀虎 炸地瓜 歌",
+     "藝俊 VLAST 500元"
+    ]
+   }
+  },
+  {
+   "start": 4900,
+   "ko": "달리던 차의 기름이 떨어져 차가 서자 셀카를 찍고 예준의 집으로 간다",
+   "ja": {
+    "summary": "走っていた車のガソリンが切れて止まってしまい、セルカを撮ってイェジュンの家へ向かう",
+    "keywords": [
+     "ガソリン",
+     "セルカ",
+     "ドライブ",
+     "イェジュンの家"
+    ],
+    "queries": [
+     "イェジュン ガソリンない",
+     "バンビ セルカタイム"
+    ]
+   },
+   "en": {
+    "summary": "Their car runs out of gas and stops, so they take selfies before heading to Yejun’s house",
+    "keywords": [
+     "gas",
+     "selfie",
+     "drive",
+     "Yejun’s house"
+    ],
+    "queries": [
+     "Yejun out of gas",
+     "Bamby selfie time"
+    ]
+   },
+   "tw": {
+    "summary": "開著開著車子沒油停下來了，於是他們拍了自拍後前往藝俊家",
+    "keywords": [
+     "汽油",
+     "自拍",
+     "開車兜風",
+     "藝俊家"
+    ],
+    "queries": [
+     "藝俊 沒油了",
+     "斑比 自拍時間"
+    ]
+   }
+  },
+  {
+   "start": 4945,
+   "ko": "예준이 방송을 위해 설거지와 빨래 청소를 해뒀다며 깨끗해진 집을 공개한다",
+   "ja": {
+    "summary": "イェジュンが配信のために皿洗いと洗濯・掃除をしておいたと、きれいになった家を公開する",
+    "keywords": [
+     "イェジュンの家",
+     "掃除",
+     "皿洗い",
+     "洗濯"
+    ],
+    "queries": [
+     "イェジュン 家 公開",
+     "イェジュン 配信 掃除"
+    ]
+   },
+   "en": {
+    "summary": "Yejun reveals his clean house, saying he did the dishes, laundry, and vacuuming for the broadcast",
+    "keywords": [
+     "Yejun’s house",
+     "cleaning",
+     "dishes",
+     "laundry"
+    ],
+    "queries": [
+     "Yejun house reveal",
+     "Yejun live cleaning"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊公開打掃乾淨的家，說為了直播事先洗了碗、洗了衣服還打掃過",
+    "keywords": [
+     "藝俊家",
+     "打掃",
+     "洗碗",
+     "洗衣服"
+    ],
+    "queries": [
+     "藝俊 公開家",
+     "藝俊 直播 打掃"
+    ]
+   }
+  },
+  {
+   "start": 5042,
+   "ko": "플레이브가 유튜브 구독자 100만 돌파를 축하하고 은호가 즉석에서 5행시를 한다",
+   "ja": {
+    "summary": "PLAVEがYouTube登録者100万人突破を祝い、ウノがその場で5行詩を披露する",
+    "keywords": [
+     "登録者100万人",
+     "お祝い",
+     "5行詩",
+     "YouTube"
+    ],
+    "queries": [
+     "PLAVE 登録者 100万人",
+     "ウノ 100万人 5行詩"
+    ]
+   },
+   "en": {
+    "summary": "PLAVE celebrates surpassing 1 million YouTube subscribers, and Eunho improvises a five-line acrostic poem",
+    "keywords": [
+     "1M subscribers",
+     "celebration",
+     "acrostic poem",
+     "YouTube"
+    ],
+    "queries": [
+     "PLAVE 1 million subscribers",
+     "Eunho 1M poem"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE慶祝YouTube訂閱破百萬，銀虎即興作了一首五行詩",
+    "keywords": [
+     "訂閱破百萬",
+     "慶祝",
+     "五行詩",
+     "YouTube"
+    ],
+    "queries": [
+     "PLAVE 訂閱 100萬",
+     "銀虎 100萬 五行詩"
+    ]
+   }
+  },
+  {
+   "start": 5296,
+   "ko": "멤버들이 엠카운트다운 Pink Venom 무대의 코러스 작업과 안무 수정 비하인드를 푼다",
+   "ja": {
+    "summary": "メンバーが『M COUNTDOWN』の「Pink Venom」ステージのコーラス制作と振り付け修正の裏話を話す",
+    "keywords": [
+     "M COUNTDOWN",
+     "Pink Venom",
+     "コーラス",
+     "振り付け修正"
+    ],
+    "queries": [
+     "イェジュン バンビ Mカ Pink Venom",
+     "ハミン キック 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "The members share behind-the-scenes stories of the chorus work and choreography revisions for their M Countdown “Pink Venom” stage",
+    "keywords": [
+     "M Countdown",
+     "Pink Venom",
+     "chorus",
+     "choreography"
+    ],
+    "queries": [
+     "Yejun Bamby M Countdown Pink Venom",
+     "Hamin kick dance"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享《M COUNTDOWN》〈Pink Venom〉舞台的合音製作與編舞修改幕後故事",
+    "keywords": [
+     "M COUNTDOWN",
+     "Pink Venom",
+     "合音",
+     "修改編舞"
+    ],
+    "queries": [
+     "藝俊 斑比 M COUNTDOWN Pink Venom",
+     "河玟 踢腿 編舞"
+    ]
+   }
+  },
+  {
+   "start": 5456,
+   "ko": "은호와 예준이 멤버들의 컨디션 난조와 촬영 날짜를 미루며 Pink Venom을 준비한 일화를 푼다",
+   "ja": {
+    "summary": "ウノとイェジュンが、メンバーの体調不良や撮影日の延期を経て「Pink Venom」を準備した話を明かす",
+    "keywords": [
+     "体調不良",
+     "練習",
+     "撮影延期",
+     "Pink Venom"
+    ],
+    "queries": [
+     "ウノ Pink Venom 体調",
+     "イェジュン 撮影日"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Yejun talk about preparing “Pink Venom” while dealing with poor condition and postponing the filming date",
+    "keywords": [
+     "poor condition",
+     "practice",
+     "filming delay",
+     "Pink Venom"
+    ],
+    "queries": [
+     "Eunho Pink Venom condition",
+     "Yejun filming date"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和藝俊分享成員們狀態不好、還延後拍攝日期才完成〈Pink Venom〉準備的經歷",
+    "keywords": [
+     "狀態不好",
+     "練習",
+     "延後拍攝",
+     "Pink Venom"
+    ],
+    "queries": [
+     "銀虎 Pink Venom 狀態",
+     "藝俊 拍攝日期"
+    ]
+   }
+  },
+  {
+   "start": 5541,
+   "ko": "은호가 연습 때 헤매던 날 하민이 단체방에 장문을 보내고 노아가 위로한 감동 일화를 푼다",
+   "ja": {
+    "summary": "ウノが練習で苦戦した日にハミンがグループチャットに長文を送り、ノアが慰めた感動の話を明かす",
+    "keywords": [
+     "グループチャット",
+     "長文",
+     "慰め"
+    ],
+    "queries": [
+     "ハミン グループチャット 長文",
+     "ノア そんなこと言うな"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares a touching story about Hamin sending a long message to the group chat after a rough practice and Noah comforting him",
+    "keywords": [
+     "group chat",
+     "long message",
+     "comfort"
+    ],
+    "queries": [
+     "Hamin group chat message",
+     "Noah comforting Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享練習卡關那天河玟在群組發了長文、諾亞安慰他的感人故事",
+    "keywords": [
+     "群組",
+     "長文",
+     "安慰"
+    ],
+    "queries": [
+     "河玟 群組 長文",
+     "諾亞 不要說這種話"
+    ]
+   }
+  },
+  {
+   "start": 5653,
+   "ko": "은호가 연습 중 노아가 완벽하다고 한 뒤 틀리자 은호 탓을 했다고 폭로한다",
+   "ja": {
+    "summary": "ウノが練習中にノアが「完璧」と言った後に間違え、ウノのせいにしたと明かす",
+    "keywords": [
+     "練習",
+     "人のせい",
+     "暴露"
+    ],
+    "queries": [
+     "ウノ ノア 練習 暴露",
+     "ノア ウノが押した"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals that during practice, Noah declared himself “perfect” and then blamed Eunho after making a mistake",
+    "keywords": [
+     "practice",
+     "blaming others",
+     "story"
+    ],
+    "queries": [
+     "Eunho Noah practice story",
+     "Noah blamed Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎爆料練習時諾亞說自己已經完美了，結果出錯就怪說是銀虎推了他",
+    "keywords": [
+     "練習",
+     "怪別人",
+     "爆料"
+    ],
+    "queries": [
+     "銀虎 諾亞 練習 爆料",
+     "諾亞 怪銀虎推他"
+    ]
+   }
+  },
+  {
+   "start": 5683,
+   "ko": "예준이 초심을 다지기 위해 데뷔 전 연습했던 지하 1층 연습실을 빌려 연습했다고 한다",
+   "ja": {
+    "summary": "イェジュンが初心を取り戻すため、デビュー前に練習していた地下1階の練習室を借りて練習したと話す",
+    "keywords": [
+     "初心",
+     "練習室",
+     "待ってるね",
+     "地下1階"
+    ],
+    "queries": [
+     "イェジュン 待ってるね 練習室",
+     "バンビ コーヒー じゃんけん"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says that to regain their beginner’s mindset, they rented the dusty B1 practice room where they practiced before debut",
+    "keywords": [
+     "beginner’s mindset",
+     "practice room",
+     "Wait for you",
+     "basement"
+    ],
+    "queries": [
+     "Yejun Wait for you practice room",
+     "Bamby coffee rock paper scissors"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說為了找回初心，他們特地租了出道前練習〈等你〉的地下一樓練習室來練習",
+    "keywords": [
+     "初心",
+     "練習室",
+     "等你",
+     "地下一樓"
+    ],
+    "queries": [
+     "藝俊 等你 練習室",
+     "斑比 咖啡 猜拳"
+    ]
+   }
+  },
+  {
+   "start": 5897,
+   "ko": "은호가 여섯 번째 여름을 준비할 때 큰 책임감을 처음 느꼈다고 돌아본다",
+   "ja": {
+    "summary": "ウノが「6番目の夏」を準備していた時、初めて大きな責任感を感じたと振り返る",
+    "keywords": [
+     "6番目の夏",
+     "責任感",
+     "カルグンム",
+     "初心"
+    ],
+    "queries": [
+     "ウノ 責任感",
+     "ウノ 6番目の夏 練習"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recalls feeling a huge sense of responsibility for the first time while preparing “The 6th Summer”",
+    "keywords": [
+     "The 6th Summer",
+     "responsibility",
+     "synchronized dance",
+     "mindset"
+    ],
+    "queries": [
+     "Eunho responsibility",
+     "Eunho 6th Summer practice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎回顧準備《第六個夏天》時，第一次感受到非常巨大的責任感",
+    "keywords": [
+     "第六個夏天",
+     "責任感",
+     "刀群舞",
+     "初心"
+    ],
+    "queries": [
+     "銀虎 責任感",
+     "銀虎 第六個夏天 練習"
+    ]
+   }
+  },
+  {
+   "start": 5943,
+   "ko": "예준이 옛날 연습실들을 하나씩 돌며 초심을 찾는 도장깨기를 하자고 한다",
+   "ja": {
+    "summary": "イェジュンが昔の練習室を一つずつ巡って初心を探す“道場破り”をしようと提案する",
+    "keywords": [
+     "練習室",
+     "道場破り",
+     "初心",
+     "思い出"
+    ],
+    "queries": [
+     "イェジュン 練習室 道場破り",
+     "PLAVE 練習室"
+    ]
+   },
+   "en": {
+    "summary": "Yejun suggests visiting their old practice rooms one by one like a “dojo-breaking” tour to revisit their roots",
+    "keywords": [
+     "practice room",
+     "dojo tour",
+     "beginner’s mindset",
+     "nostalgia"
+    ],
+    "queries": [
+     "Yejun practice room tour",
+     "PLAVE old practice rooms"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊提議把以前的練習室一間一間跑遍，來一場找回初心的「踢館」行程",
+    "keywords": [
+     "練習室",
+     "踢館",
+     "初心",
+     "回憶"
+    ],
+    "queries": [
+     "藝俊 練習室 踢館",
+     "PLAVE 練習室"
+    ]
+   }
+  },
+  {
+   "start": 6030,
+   "ko": "예준이 2025년의 4분의 1이 지났다고 하자 멤버들이 시간이 너무 빠르다며 놀란다",
+   "ja": {
+    "summary": "イェジュンが2025年の4分の1が過ぎたと言うと、メンバーが時間が経つのが早すぎると驚く",
+    "keywords": [
+     "2周年",
+     "時間",
+     "2025年",
+     "4分の1"
+    ],
+    "queries": [
+     "イェジュン 2025年 4分の1",
+     "ウノ 3周年"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun points out that a quarter of 2025 has already passed, the members are shocked at how fast time flies",
+    "keywords": [
+     "2nd anniversary",
+     "time",
+     "2025",
+     "quarter"
+    ],
+    "queries": [
+     "Yejun 2025 quarter",
+     "Eunho 3rd anniversary"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說2025年已經過了四分之一，成員們都驚訝時間過得太快",
+    "keywords": [
+     "2週年",
+     "時間",
+     "2025年",
+     "四分之一"
+    ],
+    "queries": [
+     "藝俊 2025年 四分之一",
+     "銀虎 3週年"
+    ]
+   }
+  },
+  {
+   "start": 6117,
+   "ko": "은호와 예준 밤비가 대기실 간식 바의 제로 식혜와 저칼로리 케첩을 극찬한다",
+   "ja": {
+    "summary": "ウノ、イェジュン、バンビが楽屋の軽食バーにあるゼロカロリーのシッケと低カロリーケチャップを絶賛する",
+    "keywords": [
+     "ゼロシッケ",
+     "ケチャップ",
+     "軽食バー",
+     "カロリー"
+    ],
+    "queries": [
+     "イェジュン ゼロシッケ",
+     "イェジュン 低カロリー ケチャップ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho, Yejun, and Bamby rave about the zero-sugar sikhye and low-calorie ketchup at their waiting room snack bar",
+    "keywords": [
+     "zero sikhye",
+     "ketchup",
+     "snack bar",
+     "calories"
+    ],
+    "queries": [
+     "Yejun zero sikhye",
+     "Yejun low calorie ketchup"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎、藝俊和斑比大讚待機室點心吧的零卡甜米露和低卡番茄醬",
+    "keywords": [
+     "零卡甜米露",
+     "番茄醬",
+     "點心吧",
+     "熱量"
+    ],
+    "queries": [
+     "藝俊 零卡甜米露",
+     "藝俊 低卡 番茄醬"
+    ]
+   }
+  },
+  {
+   "start": 6271,
+   "ko": "은호가 노아가 자신의 강된장을 나트륨을 덜어준다며 서리해 간다고 폭로한다",
+   "ja": {
+    "summary": "ウノが、ノアに「ナトリウムを減らしてやる」と言って自分のカンデンジャンをこっそり食べられると明かす",
+    "keywords": [
+     "カンデンジャン",
+     "ナトリウム",
+     "つまみ食い"
+    ],
+    "queries": [
+     "ウノ ノア カンデンジャン",
+     "ノア ナトリウム"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals that Noah sneaks bites of his gangdoenjang, claiming he’s helping him cut down on sodium",
+    "keywords": [
+     "gangdoenjang",
+     "sodium",
+     "stealing food"
+    ],
+    "queries": [
+     "Eunho Noah gangdoenjang",
+     "Noah sodium"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎爆料諾亞會說要幫他減少鈉含量，然後偷挖他的大醬來吃",
+    "keywords": [
+     "大醬",
+     "鈉含量",
+     "偷吃"
+    ],
+    "queries": [
+     "銀虎 諾亞 大醬",
+     "諾亞 鈉含量"
+    ]
+   }
+  },
+  {
+   "start": 6384,
+   "ko": "예준이 Pink Venom 연습 때 부러진 머리띠를 새로 4개 샀다고 한다",
+   "ja": {
+    "summary": "イェジュンが「Pink Venom」の練習中に折れたカチューシャを新しく4つ買ったと話す",
+    "keywords": [
+     "カチューシャ",
+     "破損",
+     "4つ",
+     "Pink Venom"
+    ],
+    "queries": [
+     "イェジュン カチューシャ 4つ",
+     "イェジュン Pink Venom カチューシャ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he bought four new headbands after breaking his during “Pink Venom” practice",
+    "keywords": [
+     "headband",
+     "broken",
+     "four",
+     "Pink Venom"
+    ],
+    "queries": [
+     "Yejun four headbands",
+     "Yejun Pink Venom headband"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說因為在練習〈Pink Venom〉時把髮箍弄斷了，所以新買了4個",
+    "keywords": [
+     "髮箍",
+     "弄斷",
+     "4個",
+     "Pink Venom"
+    ],
+    "queries": [
+     "藝俊 髮箍 4個",
+     "藝俊 Pink Venom 髮箍"
+    ]
+   }
+  },
+  {
+   "start": 6441,
+   "ko": "밤비가 예준의 본서남 시절이 떠오르는 커피 게임을 가져오고 은호도 서울 출생 말실수를 고백한다",
+   "ja": {
+    "summary": "バンビがイェジュンの“ソウル出身”時代を思い出すコーヒーゲームを持ってきて、ウノもソウル生まれと言い間違えた過去を明かす",
+    "keywords": [
+     "グッドコーヒーグレートコーヒー",
+     "言い間違い",
+     "ソウル生まれ"
+    ],
+    "queries": [
+     "イェジュン コーヒーゲーム",
+     "ウノ ソウル生まれ 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Bamby brings a coffee game reminding them of Yejun’s “Seoul native” slip, and Eunho also admits to once accidentally saying he was born in Seoul",
+    "keywords": [
+     "coffee game",
+     "slip of the tongue",
+     "born in Seoul"
+    ],
+    "queries": [
+     "Yejun coffee game",
+     "Eunho born in Seoul slip"
+    ]
+   },
+   "tw": {
+    "summary": "斑比帶來讓人想起藝俊「首爾男」往事的咖啡遊戲，銀虎也自爆以前曾不小心說錯自己出生於首爾",
+    "keywords": [
+     "好咖啡好味道",
+     "說錯話",
+     "首爾出生"
+    ],
+    "queries": [
+     "藝俊 咖啡遊戲",
+     "銀虎 首爾出生 說錯話"
+    ]
+   }
+  },
+  {
+   "start": 6646,
+   "ko": "은호가 예준이 밤비에게 선물한 커피머신을 오브제로 쓴다고 하자 자신의 크리스마스 애장품도 오브제라고 한다",
+   "ja": {
+    "summary": "バンビがイェジュンにもらったコーヒーメーカーをオブジェにしていると話すと、ウノもクリスマスに選んだ愛用品がオブジェになっていると明かす",
+    "keywords": [
+     "コーヒーメーカー",
+     "オブジェ",
+     "クリスマス愛用品"
+    ],
+    "queries": [
+     "バンビ コーヒーメーカー オブジェ",
+     "ウノ 愛用品 オブジェ"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho asks if Bamby uses the coffee machine Yejun gifted as decor, he says his own Christmas gift item is also just decor",
+    "keywords": [
+     "coffee machine",
+     "decor",
+     "Christmas gift"
+    ],
+    "queries": [
+     "Bamby coffee machine decor",
+     "Eunho Christmas gift decor"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎問起藝俊送斑比的咖啡機是不是被當擺設了，結果自己也說聖誕節選的愛用品現在也只是擺設",
+    "keywords": [
+     "咖啡機",
+     "擺設",
+     "聖誕節愛用品"
+    ],
+    "queries": [
+     "斑比 咖啡機 擺設",
+     "銀虎 愛用品 擺設"
+    ]
+   }
+  },
+  {
+   "start": 7052,
+   "ko": "예준이 과거 카페 알바 경력을 살려 탬핑 디테일을 설명하지만 손님 인내심이 바닥나 실패한다",
+   "ja": {
+    "summary": "イェジュンが過去のカフェバイト経験を活かしてタンピングの細かさを説明するが、客の忍耐が限界になり失敗する",
+    "keywords": [
+     "バリスタ",
+     "タンピング",
+     "カフェバイト",
+     "客"
+    ],
+    "queries": [
+     "イェジュン バリスタ タンピング",
+     "イェジュン コーヒーゲーム 失敗"
+    ]
+   },
+   "en": {
+    "summary": "Yejun uses his past cafe part-time experience to explain tamping details, but fails when the customer runs out of patience",
+    "keywords": [
+     "barista",
+     "tamping",
+     "cafe job",
+     "customer"
+    ],
+    "queries": [
+     "Yejun barista tamping",
+     "Yejun coffee game fail"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊運用以前咖啡廳打工的經驗講解壓粉細節，但因為客人耐心耗盡而失敗了",
+    "keywords": [
+     "咖啡師",
+     "壓粉",
+     "咖啡廳打工",
+     "客人"
+    ],
+    "queries": [
+     "藝俊 咖啡師 壓粉",
+     "藝俊 咖啡遊戲 失敗"
+    ]
+   }
+  },
+  {
+   "start": 7479,
+   "ko": "은호가 카페 이름을 칼다방으로 짓고 순수한 커피로 에스프레소 대신 얼음 넣은 커피를 만들어 1등을 한다",
+   "ja": {
+    "summary": "ウノがカフェの名前を「カルダバン」にして、「純粋なコーヒー」にエスプレッソの代わりに氷を入れたコーヒーを作って1位になる",
+    "keywords": [
+     "カルダバン",
+     "純粋なコーヒー",
+     "氷",
+     "1位"
+    ],
+    "queries": [
+     "ウノ カルダバン",
+     "ウノ 純粋なコーヒー 1位"
+    ]
+   },
+   "en": {
+    "summary": "Eunho names his cafe “Kaldabang” and takes 1st place by putting ice in espresso as a “pure coffee”",
+    "keywords": [
+     "Kaldabang",
+     "pure coffee",
+     "ice",
+     "1st place"
+    ],
+    "queries": [
+     "Eunho Kaldabang",
+     "Eunho pure coffee 1st"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把咖啡廳取名為「刀茶房」，並在義式濃縮咖啡裡加冰塊做成「純粹的咖啡」拿下第一名",
+    "keywords": [
+     "刀茶房",
+     "純粹的咖啡",
+     "冰塊",
+     "第一名"
+    ],
+    "queries": [
+     "銀虎 刀茶房",
+     "銀虎 純粹的咖啡 第一名"
+    ]
+   }
+  }
+ ]
+}

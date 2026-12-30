@@ -1,0 +1,2356 @@
+{
+ "videoId": "Lpa-wDMmHjA",
+ "date": "2025-03-31",
+ "episodes": [
+  {
+   "start": 373,
+   "ko": "은호가 스스로를 가나디라고 소개하자 노아가 그냥 가나디가 돼버렸다고 받아친다",
+   "ja": {
+    "summary": "ウノが自らを「カナディ」と紹介すると、ノアがそのままカナディになってしまったとツッコむ",
+    "keywords": [
+     "カナディ",
+     "あだ名",
+     "自己紹介"
+    ],
+    "queries": [
+     "ウノ カナディ 紹介",
+     "ノア ウノ カナディ"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho introduces himself as “Ganadi,” Noah jokes that he has simply become Ganadi now",
+    "keywords": [
+     "Ganadi",
+     "nickname",
+     "intro"
+    ],
+    "queries": [
+     "Eunho Ganadi intro",
+     "Noah Eunho Ganadi"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎自稱是「Ganadi」，諾亞吐槽說他就這樣直接變成Ganadi了",
+    "keywords": [
+     "Ganadi",
+     "綽號",
+     "自我介紹"
+    ],
+    "queries": [
+     "銀虎 Ganadi 介紹",
+     "諾亞 銀虎 Ganadi"
+    ]
+   }
+  },
+  {
+   "start": 406,
+   "ko": "노아가 멘트를 하자 예준이 목소리까지 왜 이렇게 잘생겼냐고 칭찬한다",
+   "ja": {
+    "summary": "ノアがコメントを読むと、イェジュンが声までどうしてそんなにかっこいいのかと褒める",
+    "keywords": [
+     "声",
+     "褒める",
+     "コンジュンディ",
+     "ムルマンディ"
+    ],
+    "queries": [
+     "イェジュン ノア 声 褒める",
+     "ノア 声 かっこいい"
+    ]
+   },
+   "en": {
+    "summary": "After Noah reads a line smoothly, Yejun compliments him, asking why even his voice is so handsome",
+    "keywords": [
+     "voice",
+     "praise",
+     "Gongjundi",
+     "Mulmandi"
+    ],
+    "queries": [
+     "Yejun Noah voice compliment",
+     "Noah handsome voice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞一開口念台詞，藝俊就稱讚他怎麼連聲音都這麼帥",
+    "keywords": [
+     "聲音",
+     "稱讚",
+     "Gongjundi",
+     "水餃D"
+    ],
+    "queries": [
+     "藝俊 諾亞 聲音 稱讚",
+     "諾亞 聲音 帥"
+    ]
+   }
+  },
+  {
+   "start": 516,
+   "ko": "멤버들이 플리에게 자극을 준 자신들의 명언을 에코와 함께 한 명씩 낭독한다",
+   "ja": {
+    "summary": "メンバーがPLLIに刺激を与えた自分たちの名言をエコー付きで一人ずつ朗読する",
+    "keywords": [
+     "名言",
+     "一言",
+     "Bubble",
+     "新芽"
+    ],
+    "queries": [
+     "PLAVE 刺激 一言",
+     "ハミン 新芽 名言"
+    ]
+   },
+   "en": {
+    "summary": "The members read out their own quotes that inspired PLLIs, one by one with dramatic echo",
+    "keywords": [
+     "quote",
+     "Bubble",
+     "sprout",
+     "PL:RADIO"
+    ],
+    "queries": [
+     "PLAVE inspiring quote",
+     "Hamin sprout quote"
+    ]
+   },
+   "tw": {
+    "summary": "成員們搭配回音效果，一一朗讀曾經激勵過PLLI的自己說過的名言",
+    "keywords": [
+     "名言",
+     "一句話",
+     "Bubble",
+     "新芽"
+    ],
+    "queries": [
+     "PLAVE 激勵 一句話",
+     "河玟 新芽 名言"
+    ]
+   }
+  },
+  {
+   "start": 636,
+   "ko": "밤비가 드라마 폭싹 속았수다를 보며 울었다고 하자 멤버들이 밤비는 울보라고 놀린다",
+   "ja": {
+    "summary": "バンビがドラマ『おつかれさま』を見て泣いたと言うと、メンバーが泣き虫だとからかう",
+    "keywords": [
+     "おつかれさま",
+     "泣き虫",
+     "ドラマ",
+     "済州島"
+    ],
+    "queries": [
+     "バンビ おつかれさま 泣き虫",
+     "PLAVE ドラマ ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby admits he cried watching When Life Gives You Tangerines, the members tease him for being a crybaby",
+    "keywords": [
+     "When Life Gives You Tangerines",
+     "crybaby",
+     "drama",
+     "Jeju"
+    ],
+    "queries": [
+     "Bamby crybaby drama",
+     "PLAVE drama spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "斑比承認看韓劇《苦盡柑來遇見你》看到哭，成員們就笑他是愛哭鬼",
+    "keywords": [
+     "苦盡柑來遇見你",
+     "愛哭鬼",
+     "韓劇",
+     "濟州島"
+    ],
+    "queries": [
+     "斑比 苦盡柑來遇見你 愛哭鬼",
+     "PLAVE 韓劇 爆雷"
+    ]
+   }
+  },
+  {
+   "start": 750,
+   "ko": "밤비가 인생의 회전목마와 카펜터스의 Close to you를 자극받은 곡으로 추천한다",
+   "ja": {
+    "summary": "バンビが「人生のメリーゴーランド」とカーペンターズの「Close to You」を刺激を受けた曲として勧める",
+    "keywords": [
+     "人生のメリーゴーランド",
+     "Close to You",
+     "ニューヨーカー",
+     "おすすめ曲"
+    ],
+    "queries": [
+     "バンビ 人生のメリーゴーランド",
+     "バンビ ニューヨーカー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recommends “Merry-Go-Round of Life” and the Carpenters’ “Close to You” as songs that inspired him",
+    "keywords": [
+     "Merry-Go-Round of Life",
+     "Close to You",
+     "New Yorker",
+     "recommend"
+    ],
+    "queries": [
+     "Bamby Merry Go Round",
+     "Bamby New Yorker"
+    ]
+   },
+   "tw": {
+    "summary": "斑比推薦《人生的旋轉木馬》和木匠兄妹的《Close to You》作為帶給他啟發的歌曲",
+    "keywords": [
+     "人生的旋轉木馬",
+     "Close to You",
+     "紐約客",
+     "推薦曲"
+    ],
+    "queries": [
+     "斑比 人生的旋轉木馬",
+     "斑比 紐約客"
+    ]
+   }
+  },
+  {
+   "start": 836,
+   "ko": "밤비가 담다디를 추천하고 이상은 선배님의 무대를 예술 같다고 극찬하며 안무를 고민한다",
+   "ja": {
+    "summary": "バンビが「ダムダディ」を勧め、イ・サンウンのステージを芸術のようだと絶賛して振り付けに悩む",
+    "keywords": [
+     "ダムダディ",
+     "バムダディ",
+     "イ・サンウン",
+     "ダンラズ"
+    ],
+    "queries": [
+     "バンビ ダムダディ おすすめ",
+     "PLAVE ダンラズ 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recommends “Damdadi,” praises Lee Sang-eun’s performance as pure art, and reflects on choreography",
+    "keywords": [
+     "Damdadi",
+     "BamDadi",
+     "Lee Sang-eun",
+     "Danlaz"
+    ],
+    "queries": [
+     "Bamby Damdadi",
+     "PLAVE Danlaz choreography"
+    ]
+   },
+   "tw": {
+    "summary": "斑比推薦《Damdadi》，大讚李尚恩的舞台根本是藝術，並思考編舞方向",
+    "keywords": [
+     "Damdadi",
+     "BamDadi",
+     "李尚恩",
+     "舞蹈line"
+    ],
+    "queries": [
+     "斑比 Damdadi 推薦",
+     "PLAVE 舞蹈line 編舞"
+    ]
+   }
+  },
+  {
+   "start": 925,
+   "ko": "은호가 안무즈를 언급하자 하민과 멤버들이 댄라즈라고 정정하며 안무가가 아니라고 한다",
+   "ja": {
+    "summary": "ウノが「振付ズ」と言うと、ハミンとメンバーが「ダンラズ」だと訂正し、振付家ではないと言う",
+    "keywords": [
+     "ダンラズ",
+     "振付ズ",
+     "訂正",
+     "歌手"
+    ],
+    "queries": [
+     "ハミン ダンラズ 訂正",
+     "ウノ 振付ズ ミス"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho calls them the “choreo line,” Hamin and the members correct him to “Danlaz” and say they’re singers",
+    "keywords": [
+     "Danlaz",
+     "choreo line",
+     "correction",
+     "singer"
+    ],
+    "queries": [
+     "Hamin Danlaz correction",
+     "Eunho slip"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎提到「編舞組」時，河玟和成員們糾正說是「舞蹈line」，強調自己不是編舞家而是歌手",
+    "keywords": [
+     "舞蹈line",
+     "編舞組",
+     "糾正",
+     "歌手"
+    ],
+    "queries": [
+     "河玟 舞蹈line 糾正",
+     "銀虎 編舞組 口誤"
+    ]
+   }
+  },
+  {
+   "start": 1121,
+   "ko": "은호가 풋살을 풀타임 뛰고 골을 많이 넣었다고 하자 밤비와 노아가 반응한다",
+   "ja": {
+    "summary": "ウノがフットサルにフル出場してたくさんゴールを決めたと言うと、バンビとノアが反応する",
+    "keywords": [
+     "フットサル",
+     "サッカー",
+     "ゴール",
+     "ドリブル"
+    ],
+    "queries": [
+     "ウノ フットサル 実力",
+     "バンビ ウノ フットサル"
+    ]
+   },
+   "en": {
+    "summary": "Eunho boasts about playing a full futsal match and scoring lots of goals, drawing reactions from Bamby and Noah",
+    "keywords": [
+     "futsal",
+     "soccer",
+     "goal",
+     "dribble"
+    ],
+    "queries": [
+     "Eunho futsal skills",
+     "Bamby Eunho futsal"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎炫耀自己踢室內五人制足球打滿全場還進了很多球，斑比和諾亞紛紛回應",
+    "keywords": [
+     "五人制足球",
+     "足球",
+     "進球",
+     "盤球"
+    ],
+    "queries": [
+     "銀虎 五人制足球 實力",
+     "斑比 銀虎 足球"
+    ]
+   }
+  },
+  {
+   "start": 1167,
+   "ko": "멤버들이 은호의 운동 실력을 칭찬하다가 하민이 농구와 펀치를 못한다고 놀린다",
+   "ja": {
+    "summary": "メンバーがウノの運動神経を褒めた後、ハミンがバスケとパンチマシンが苦手だとからかう",
+    "keywords": [
+     "運動",
+     "バスケ",
+     "パンチマシン",
+     "野球"
+    ],
+    "queries": [
+     "ハミン バスケ パンチ",
+     "ウノ 運動神経"
+    ]
+   },
+   "en": {
+    "summary": "After praising Eunho’s athleticism, the members tease Hamin for being bad at basketball and punching machines",
+    "keywords": [
+     "sports",
+     "basketball",
+     "punch machine",
+     "baseball"
+    ],
+    "queries": [
+     "Hamin basketball punch",
+     "Eunho athleticism"
+    ]
+   },
+   "tw": {
+    "summary": "成員們稱讚銀虎的運動神經後，反過來調侃河玟不擅長籃球和打拳擊機",
+    "keywords": [
+     "運動",
+     "籃球",
+     "拳擊機",
+     "棒球"
+    ],
+    "queries": [
+     "河玟 籃球 拳擊機",
+     "銀虎 運動神經"
+    ]
+   }
+  },
+  {
+   "start": 1300,
+   "ko": "은호가 신디사이저 파형인 sawtooth 파형을 설명하자 하민이 소파형이라고 되묻는다",
+   "ja": {
+    "summary": "ウノがシンセサイザーの波形「sawtooth（ノコギリ波）」を説明すると、ハミンが「ソファ型？」と聞き返す",
+    "keywords": [
+     "sawtooth",
+     "ソファ型",
+     "波形",
+     "シンセサイザー"
+    ],
+    "queries": [
+     "ハミン ソファ型 聞き間違い",
+     "ウノ sawtooth 説明"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho explains a “sawtooth” synthesizer waveform, Hamin mishears and asks, “Sofa-type?”",
+    "keywords": [
+     "sawtooth",
+     "sofa type",
+     "waveform",
+     "synthesizer"
+    ],
+    "queries": [
+     "Hamin sofa type",
+     "Eunho sawtooth"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋合成器的鋸齒波「sawtooth」時，河玟聽錯反問是不是「沙發型」",
+    "keywords": [
+     "sawtooth",
+     "沙發型",
+     "波形",
+     "合成器"
+    ],
+    "queries": [
+     "河玟 沙發型 聽錯",
+     "銀虎 sawtooth 解釋"
+    ]
+   }
+  },
+  {
+   "start": 1419,
+   "ko": "하민이 공부 방송에서 가사를 공부한 곡이라는 제보에 은호가 두 명인 것처럼 답한다",
+   "ja": {
+    "summary": "ハミンが勉強配信で歌詞を勉強した曲だという情報に、ウノが二人いるように答える",
+    "keywords": [
+     "Study With Me",
+     "歌詞勉強",
+     "動揺"
+    ],
+    "queries": [
+     "ウノ 動揺する目つき",
+     "ハミン Study With Me 曲"
+    ]
+   },
+   "en": {
+    "summary": "When told Hamin studied the song’s lyrics on his Study With Me stream, Eunho reacts as if two people are answering",
+    "keywords": [
+     "Study With Me",
+     "lyrics study",
+     "flustered"
+    ],
+    "queries": [
+     "Eunho flustered",
+     "Hamin Study With Me"
+    ]
+   },
+   "tw": {
+    "summary": "被爆料河玟曾在讀書直播學過這首歌的歌詞時，銀虎慌張地回答到像身體裡有兩個人",
+    "keywords": [
+     "Study With Me",
+     "學歌詞",
+     "慌張"
+    ],
+    "queries": [
+     "銀虎 慌張眼神",
+     "河玟 Study With Me 歌"
+    ]
+   }
+  },
+  {
+   "start": 1440,
+   "ko": "노아가 아까 펀치 얘기가 나올 때부터 하민이 개구리 표정이었다고 놀린다",
+   "ja": {
+    "summary": "ノアが、さっきパンチマシンの話が出た時からハミンがカエル顔だったとからかう",
+    "keywords": [
+     "カエル顔",
+     "パンチマシン",
+     "鍛錬",
+     "からかい"
+    ],
+    "queries": [
+     "ハミン カエル顔",
+     "ノア ハミン からかい"
+    ]
+   },
+   "en": {
+    "summary": "Noah teases Hamin for having a “frog face” ever since they brought up the punching machine",
+    "keywords": [
+     "frog face",
+     "punch machine",
+     "teasing"
+    ],
+    "queries": [
+     "Hamin frog face",
+     "Noah teasing Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞調侃河玟從剛剛聊到拳擊機開始就一直是「青蛙臉」",
+    "keywords": [
+     "青蛙臉",
+     "拳擊機",
+     "鍛鍊",
+     "調侃"
+    ],
+    "queries": [
+     "河玟 青蛙臉",
+     "諾亞 調侃河玟"
+    ]
+   }
+  },
+  {
+   "start": 1630,
+   "ko": "은호가 스스로에게 엄격하다고 말하다가 춤에는 친절하다고 밝혀 멤버들이 웃는다",
+   "ja": {
+    "summary": "ウノが自分に厳しいと言いつつダンスには優しいと明かし、メンバーが笑う",
+    "keywords": [
+     "厳しい",
+     "優しい",
+     "ダンス",
+     "情熱"
+    ],
+    "queries": [
+     "ウノ ダンス 優しい",
+     "ハミン ウノ 練習"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he is strict with himself, then admits he is gentle toward dancing, making the members laugh",
+    "keywords": [
+     "strict",
+     "gentle",
+     "dance",
+     "passion"
+    ],
+    "queries": [
+     "Eunho gentle to dance",
+     "Hamin Eunho practice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己對自己很嚴格，但隨即坦承對跳舞很寬容，讓成員們笑翻",
+    "keywords": [
+     "嚴格",
+     "寬容",
+     "跳舞",
+     "熱情"
+    ],
+    "queries": [
+     "銀虎 跳舞 寬容",
+     "河玟 銀虎 練習"
+    ]
+   }
+  },
+  {
+   "start": 1701,
+   "ko": "하민이 힘들 때 치킨을 선물하고 혼잣말로 인사한다고 하자 은호가 특이하다고 놀린다",
+   "ja": {
+    "summary": "ハミンが大変な時にチキンを自分にご褒美としてあげ、独り言で挨拶すると言うと、ウノが変わっているとからかう",
+    "keywords": [
+     "チキン",
+     "独り言",
+     "自分へのご褒美",
+     "優しい"
+    ],
+    "queries": [
+     "ハミン チキン 独り言",
+     "ウノ ハミン 病院"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he treats himself to chicken when times are tough and talks to himself out loud, and Eunho jokes he’s unusual",
+    "keywords": [
+     "chicken",
+     "talking to self",
+     "treat",
+     "gentle"
+    ],
+    "queries": [
+     "Hamin chicken talking",
+     "Eunho Hamin joke"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說累的時候會買炸雞犒賞自己，還會自言自語打招呼，銀虎笑說他真特別",
+    "keywords": [
+     "炸雞",
+     "自言自語",
+     "犒賞",
+     "溫柔"
+    ],
+    "queries": [
+     "河玟 炸雞 自言自語",
+     "銀虎 河玟 醫院"
+    ]
+   }
+  },
+  {
+   "start": 1781,
+   "ko": "은호가 중2때 비를 맞으며 혼잣말을 하고 엄마에게 혼났던 일화를 털어놓는다",
+   "ja": {
+    "summary": "ウノが中2の時に雨に打たれながら独り言を言って、母に怒られた話を明かす",
+    "keywords": [
+     "中2",
+     "雨に打たれる",
+     "独り言",
+     "母"
+    ],
+    "queries": [
+     "ウノ 中2 雨",
+     "ウノ 独り言 失敗"
+    ]
+   },
+   "en": {
+    "summary": "Eunho confesses that in middle school he walked in the rain muttering to himself and got scolded by his mom",
+    "keywords": [
+     "middle school",
+     "rain",
+     "talking to self",
+     "mom"
+    ],
+    "queries": [
+     "Eunho middle school rain",
+     "Eunho talking fail"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎自爆國二時曾經淋雨自言自語，結果被媽媽發現挨罵",
+    "keywords": [
+     "國二",
+     "淋雨",
+     "自言自語",
+     "媽媽"
+    ],
+    "queries": [
+     "銀虎 國二 淋雨",
+     "銀虎 自言自語 失敗"
+    ]
+   }
+  },
+  {
+   "start": 1927,
+   "ko": "하민이 설거지 후 노래를 틀고 책을 읽는다고 하자 노아가 남주 드라마를 찍는다고 놀린다",
+   "ja": {
+    "summary": "ハミンが皿洗い後に音楽を流して本を読むと言うと、ノアが主人公のドラマを撮っているとからかう",
+    "keywords": [
+     "Coffee",
+     "皿洗い",
+     "読書",
+     "主人公"
+    ],
+    "queries": [
+     "ハミン 皿洗い 読書",
+     "ノア ハミン 主人公"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin says he listens to music and reads after doing the dishes, Noah teases him for filming a male-lead drama",
+    "keywords": [
+     "Coffee",
+     "dishes",
+     "reading",
+     "male lead"
+    ],
+    "queries": [
+     "Hamin dishes reading",
+     "Noah Hamin drama"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說洗完碗會放音樂看書，諾亞笑他根本在自導自演男主角偶像劇",
+    "keywords": [
+     "Coffee",
+     "洗碗",
+     "看書",
+     "男主角"
+    ],
+    "queries": [
+     "河玟 洗碗 看書",
+     "諾亞 河玟 男主角"
+    ]
+   }
+  },
+  {
+   "start": 2017,
+   "ko": "하민이 하루에 한번씩을 추천하고 노아가 뭘 하라는지 묻자 잘 모른다고 사과한다",
+   "ja": {
+    "summary": "ハミンが「一日に一度ずつ」を勧め、ノアに何をする曲か聞かれるとよく分からないと謝る",
+    "keywords": [
+     "一日に一度ずつ",
+     "歌詞",
+     "歯磨き"
+    ],
+    "queries": [
+     "ハミン 一日に一度ずつ 歌詞",
+     "ウノ 歯磨き ネタ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin recommends “Once a Day,” and when Noah asks what the lyrics tell you to do once a day, he apologizes for not knowing",
+    "keywords": [
+     "Once a Day",
+     "lyrics",
+     "brushing teeth"
+    ],
+    "queries": [
+     "Hamin Once a Day lyrics",
+     "Eunho toothbrush joke"
+    ]
+   },
+   "tw": {
+    "summary": "河玟推薦《一天一次》，結果被諾亞問歌詞是要一天做一次什麼時，道歉說自己也不太清楚",
+    "keywords": [
+     "一天一次",
+     "歌詞",
+     "刷牙"
+    ],
+    "queries": [
+     "河玟 一天一次 歌詞",
+     "銀虎 刷牙 梗"
+    ]
+   }
+  },
+  {
+   "start": 2142,
+   "ko": "하민이 예준은 일 끝나면 거의 노이즈캔슬링이라며 퇴근 후 노래를 안 듣는다고 놀린다",
+   "ja": {
+    "summary": "ハミンが、イェジュンは仕事が終わるとまるでノイズキャンセリングだと言って、退勤後に音楽を聴かないことをからかう",
+    "keywords": [
+     "退勤道",
+     "出勤道",
+     "ノイズキャンセリング",
+     "音楽"
+    ],
+    "queries": [
+     "ハミン イェジュン ノイズキャンセリング",
+     "イェジュン 音楽聴かない"
+    ]
+   },
+   "en": {
+    "summary": "Hamin jokes that Yejun turns into “noise cancellation” after work because he never listens to music on the way home",
+    "keywords": [
+     "commute home",
+     "commute",
+     "noise cancelling",
+     "music"
+    ],
+    "queries": [
+     "Hamin Yejun noise cancelling",
+     "Yejun no music"
+    ]
+   },
+   "tw": {
+    "summary": "河玟笑說藝俊下班後簡直像開了降噪模式，完全不聽音樂",
+    "keywords": [
+     "下班路",
+     "上班路",
+     "降噪",
+     "音樂"
+    ],
+    "queries": [
+     "河玟 藝俊 降噪",
+     "藝俊 不聽音樂"
+    ]
+   }
+  },
+  {
+   "start": 2208,
+   "ko": "은호가 풋살할 때 같은 팀이 아닌 밤비가 패스를 외쳐서 이어폰을 끼겠다고 한다",
+   "ja": {
+    "summary": "ウノがフットサルの時、別チームのバンビがパスを叫ぶのでイヤホンをして行くと宣言する",
+    "keywords": [
+     "フットサル",
+     "パス",
+     "妨害工作",
+     "イヤホン"
+    ],
+    "queries": [
+     "ウノ バンビ フットサル パス",
+     "バンビ フェイク"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he’ll wear earphones to futsal next time because Bamby shouts for passes even when they’re on opposite teams",
+    "keywords": [
+     "futsal",
+     "pass",
+     "sabotage",
+     "earphones"
+    ],
+    "queries": [
+     "Eunho Bamby futsal pass",
+     "Bamby fake pass"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說踢足球時斑比明明不同隊還一直喊傳球，以後要戴耳機去踢",
+    "keywords": [
+     "五人制足球",
+     "傳球",
+     "干擾",
+     "耳機"
+    ],
+    "queries": [
+     "銀虎 斑比 足球 傳球",
+     "斑比 假裝"
+    ]
+   }
+  },
+  {
+   "start": 2265,
+   "ko": "노아가 기타로 처음 연습해 잊을 수 없다던 곡의 제목을 까먹어 은호가 놀린다",
+   "ja": {
+    "summary": "ノアがギターで初めて練習して忘れられないと言った曲のタイトルを忘れてしまい、ウノがからかう",
+    "keywords": [
+     "ギター",
+     "僕と一緒に歩かないか",
+     "物忘れ",
+     "ミス"
+    ],
+    "queries": [
+     "ノア ギター 曲 忘れた",
+     "ウノ ノア からかい"
+    ]
+   },
+   "en": {
+    "summary": "Noah forgets the title of the “unforgettable” song he first learned on guitar, and Eunho teases him",
+    "keywords": [
+     "guitar",
+     "unforgettable",
+     "forgetful",
+     "slip"
+    ],
+    "queries": [
+     "Noah forgot guitar song",
+     "Eunho teasing Noah"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞忘記了自己說過用吉他第一次練習、永遠忘不了的歌名，被銀虎大肆調侃",
+    "keywords": [
+     "吉他",
+     "跟我一起走吧",
+     "健忘",
+     "出錯"
+    ],
+    "queries": [
+     "諾亞 吉他 忘記歌名",
+     "銀虎 調侃諾亞"
+    ]
+   }
+  },
+  {
+   "start": 2311,
+   "ko": "노아가 면접에서 계속 떨어지던 플리가 맛있는 걸 먹고 버텼다는 사연을 읽는다",
+   "ja": {
+    "summary": "ノアが、面接に落ち続けていたPLLIが美味しいものを食べて乗り越えたというお便りを読む",
+    "keywords": [
+     "就活",
+     "面接落ち",
+     "アンナチュラル",
+     "美味しいもの"
+    ],
+    "queries": [
+     "ノア 美味しいもの食べて寝る",
+     "イェジュン 自尊心 お金"
+    ]
+   },
+   "en": {
+    "summary": "Noah reads a story about a PLLI who survived repeated job interview rejections by eating delicious food",
+    "keywords": [
+     "job hunting",
+     "interview rejection",
+     "Unnatural",
+     "food"
+    ],
+    "queries": [
+     "Noah eat well sleep well",
+     "Yejun self-esteem"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞念了PLLI在面試一直落榜時，靠吃美食撐過來的投稿",
+    "keywords": [
+     "求職",
+     "面試落榜",
+     "法醫女王",
+     "美食"
+    ],
+    "queries": [
+     "諾亞 吃美食睡覺",
+     "藝俊 自尊心 花錢"
+    ]
+   }
+  },
+  {
+   "start": 2381,
+   "ko": "노아가 절망할 때 운동하고 잘래라고 답하자 멤버들이 평소 습관이라며 공감한다",
+   "ja": {
+    "summary": "ノアが絶望した時は「運動して寝る」と答えると、メンバーが普段の口癖だと共感する",
+    "keywords": [
+     "運動",
+     "絶望",
+     "パンプアップ",
+     "エイプリルフール"
+    ],
+    "queries": [
+     "ノア 運動して寝る",
+     "ノア 4月 運動"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he would “work out and sleep” when feeling hopeless, and the members agree it’s his usual habit",
+    "keywords": [
+     "workout",
+     "despair",
+     "pump up",
+     "April Fools"
+    ],
+    "queries": [
+     "Noah workout and sleep",
+     "Noah April workout"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說絕望時會「運動完再睡」，成員們都附和說這就是他平時的口頭禪",
+    "keywords": [
+     "運動",
+     "絕望",
+     "充血",
+     "愚人節"
+    ],
+    "queries": [
+     "諾亞 運動完再睡",
+     "諾亞 4月 運動"
+    ]
+   }
+  },
+  {
+   "start": 2437,
+   "ko": "하민이 절망할 시간이 있으면 절망하고 자겠다고 하자 노아가 다음날 루틴과 엮는다",
+   "ja": {
+    "summary": "ハミンが「絶望する時間があるなら絶望して寝る」と言うと、ノアが翌朝のルーティンと繋げる",
+    "keywords": [
+     "絶望",
+     "一日に一度ずつ",
+     "ルーティン",
+     "解消"
+    ],
+    "queries": [
+     "ハミン 絶望して寝る",
+     "ノア ハミン ボケ"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin says he’ll “just despair and sleep,” Noah connects it to his morning song routine",
+    "keywords": [
+     "despair",
+     "Once a Day",
+     "routine",
+     "coping"
+    ],
+    "queries": [
+     "Hamin despair and sleep",
+     "Noah Hamin joke"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說有時間絕望不如直接絕望完去睡，諾亞馬上幫他接上下一天的日常行程",
+    "keywords": [
+     "絕望",
+     "一天一次",
+     "日常",
+     "排解"
+    ],
+    "queries": [
+     "河玟 絕望完睡覺",
+     "諾亞 河玟 接梗"
+    ]
+   }
+  },
+  {
+   "start": 2522,
+   "ko": "밤비가 절망할 때 카페에 가고 사람들을 구경하며 엿듣기도 한다고 밝힌다",
+   "ja": {
+    "summary": "バンビが絶望した時はカフェに行き、人々を観察したり盗み聞きしたりすると明かす",
+    "keywords": [
+     "カフェ",
+     "コーヒー",
+     "盗み聞き",
+     "ルーティン"
+    ],
+    "queries": [
+     "バンビ カフェ ルーティン",
+     "バンビ 英語勉強 盗み聞き"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares that when he feels down he goes to a cafe, watches people, and sometimes overhears their conversations",
+    "keywords": [
+     "cafe",
+     "coffee",
+     "eavesdropping",
+     "routine"
+    ],
+    "queries": [
+     "Bamby cafe routine",
+     "Bamby overhearing English"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享絕望時會去咖啡廳看人，有時候還會不小心聽到別人的對話",
+    "keywords": [
+     "咖啡廳",
+     "咖啡",
+     "偷聽",
+     "日常"
+    ],
+    "queries": [
+     "斑比 咖啡廳 日常",
+     "斑比 偷聽學英文"
+    ]
+   }
+  },
+  {
+   "start": 2655,
+   "ko": "하민이 밤 10시에 친구와 커피를 마신다는 노아에게 집으로 오지 말라고 거절했다한다",
+   "ja": {
+    "summary": "ハミンが、夜10時に友達とコーヒーを飲むと言うノアに「家に来ないで」と断った話を明かす",
+    "keywords": [
+     "夜10時",
+     "コーヒー",
+     "お断り",
+     "約束"
+    ],
+    "queries": [
+     "ハミン ノア 約束 断る",
+     "ノア 夜10時 コーヒー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals he turned down Noah’s visit after Noah said he was meeting a friend for coffee at 10 p.m",
+    "keywords": [
+     "10 p.m.",
+     "coffee",
+     "rejection",
+     "plans"
+    ],
+    "queries": [
+     "Hamin rejected Noah",
+     "Noah 10pm coffee"
+    ]
+   },
+   "tw": {
+    "summary": "河玟爆料諾亞說晚上10點要跟朋友喝咖啡再去他家，被他直接拒絕說別來",
+    "keywords": [
+     "晚上10點",
+     "咖啡",
+     "拒絕",
+     "約定"
+    ],
+    "queries": [
+     "河玟 拒絕諾亞",
+     "諾亞 晚上10點 咖啡"
+    ]
+   }
+  },
+  {
+   "start": 2756,
+   "ko": "예준이 삼소하고 잘래라고 말하자 멤버들이 술 세 병으로 오해했다가 삼겹살임을 안다",
+   "ja": {
+    "summary": "イェジュンが「サムソして寝る」と言うと、メンバーが酒3本と勘違いしたがサムギョプサルのことだと分かる",
+    "keywords": [
+     "サムソ",
+     "サムギョプサル",
+     "勘違い",
+     "ソウル男"
+    ],
+    "queries": [
+     "イェジュン サムソ 勘違い",
+     "ハミン イェジュン ソウル男"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun says he’d do “samso and sleep,” the members mistake it for three bottles of alcohol before learning it means pork belly",
+    "keywords": [
+     "samso",
+     "samgyeopsal",
+     "misunderstanding",
+     "Seoul guy"
+    ],
+    "queries": [
+     "Yejun samso mix-up",
+     "Hamin Yejun Seoul guy"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說要「samso完再睡」，成員們誤以為是三瓶酒，後來才知道是烤五花肉配燒酒",
+    "keywords": [
+     "samso",
+     "五花肉",
+     "誤會",
+     "首爾男"
+    ],
+    "queries": [
+     "藝俊 samso 誤會",
+     "河玟 藝俊 首爾男"
+    ]
+   }
+  },
+  {
+   "start": 2838,
+   "ko": "노아가 요구르트에 아픔을 담는다고 했다가 4위 발언으로 이어져 하민이 말린다",
+   "ja": {
+    "summary": "ノアがヨーグルトに痛みを込めると言ってから「4位」発言に繋げようとし、ハミンに止められる",
+    "keywords": [
+     "ヨーグルト",
+     "4位",
+     "制止",
+     "時間遅延"
+    ],
+    "queries": [
+     "ノア ヨーグルト 4位",
+     "ハミン ノア 止める"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he puts his pain into yogurt and tries to bring up his “4th place” story, getting stopped by Hamin",
+    "keywords": [
+     "yogurt",
+     "4th place",
+     "stopping",
+     "stalling"
+    ],
+    "queries": [
+     "Noah yogurt 4th place",
+     "Hamin stops Noah"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說會把痛苦放進優酪乳裡，還想接「第4名」的話題，被河玟急忙制止",
+    "keywords": [
+     "優酪乳",
+     "第4名",
+     "制止",
+     "拖時間"
+    ],
+    "queries": [
+     "諾亞 優酪乳 第4名",
+     "河玟 阻止諾亞"
+    ]
+   }
+  },
+  {
+   "start": 2942,
+   "ko": "노아가 요네즈 켄시의 레몬을 추천하고 은호가 일본어 뜻 테스트로 하민을 확인한다",
+   "ja": {
+    "summary": "ノアが米津玄師の「Lemon」を勧め、ウノが日本語の意味テストでハミンを確認する",
+    "keywords": [
+     "Lemon",
+     "米津玄師",
+     "日本語",
+     "テスト"
+    ],
+    "queries": [
+     "ウノ ハミン 日本語テスト",
+     "ノア Lemon おすすめ"
+    ]
+   },
+   "en": {
+    "summary": "Noah recommends Kenshi Yonezu’s “Lemon,” and Eunho quizzes Hamin on the meaning of a Japanese lyric",
+    "keywords": [
+     "Lemon",
+     "Kenshi Yonezu",
+     "Japanese",
+     "quiz"
+    ],
+    "queries": [
+     "Eunho Hamin Japanese quiz",
+     "Noah Lemon"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞推薦米津玄師的《Lemon》，銀虎用日文意思小考來測試河玟",
+    "keywords": [
+     "Lemon",
+     "米津玄師",
+     "日文",
+     "測試"
+    ],
+    "queries": [
+     "銀虎 河玟 日文測試",
+     "諾亞 Lemon 推薦"
+    ]
+   }
+  },
+  {
+   "start": 3030,
+   "ko": "멤버들이 레몬의 기계음 포인트를 찾다가 RIZZ의 베이베와 비슷하다고 이야기한다",
+   "ja": {
+    "summary": "メンバーが「Lemon」の機械音のポイントを探しているうち、「RIZZ」の「ベイベー」に似ていると話す",
+    "keywords": [
+     "Lemon",
+     "機械音",
+     "RIZZ",
+     "ディテール"
+    ],
+    "queries": [
+     "PLAVE Lemon 機械音",
+     "ウノ RIZZ ベイベー"
+    ]
+   },
+   "en": {
+    "summary": "The members look for the robotic sound in “Lemon” and compare it to the “baby” part in “RIZZ”",
+    "keywords": [
+     "Lemon",
+     "robotic sound",
+     "RIZZ",
+     "detail"
+    ],
+    "queries": [
+     "PLAVE Lemon sound",
+     "Eunho RIZZ baby"
+    ]
+   },
+   "tw": {
+    "summary": "成員們尋找《Lemon》裡的機械音亮點，並說跟〈RIZZ〉裡的「寶貝」很像",
+    "keywords": [
+     "Lemon",
+     "機械音",
+     "RIZZ",
+     "細節"
+    ],
+    "queries": [
+     "PLAVE Lemon 機械音",
+     "銀虎 RIZZ 寶貝"
+    ]
+   }
+  },
+  {
+   "start": 3142,
+   "ko": "은호가 플리들이 노아의 레몬 커버를 기다린다며 안 하면 큰일 나겠다고 한다",
+   "ja": {
+    "summary": "ウノが、PLLIたちがノアの「Lemon」カバーを待っているから歌わないと大変だと言う",
+    "keywords": [
+     "Lemon",
+     "カバー",
+     "待っている"
+    ],
+    "queries": [
+     "ノア Lemon カバー",
+     "ウノ ノア Lemon"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tells Noah that PLLIs are waiting for his “Lemon” cover, so he’ll be in trouble if he doesn’t do it",
+    "keywords": [
+     "Lemon",
+     "cover",
+     "waiting"
+    ],
+    "queries": [
+     "Noah Lemon cover",
+     "Eunho Noah Lemon"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說PLLI們都在等諾亞翻唱《Lemon》，不唱的話就糟糕了",
+    "keywords": [
+     "Lemon",
+     "翻唱",
+     "等待"
+    ],
+    "queries": [
+     "諾亞 Lemon 翻唱",
+     "銀虎 諾亞 Lemon"
+    ]
+   }
+  },
+  {
+   "start": 3228,
+   "ko": "예준이 추천한 편지를 노라인이 불렀던 걸 깜빡했다가 곧바로 가사를 기억해낸다",
+   "ja": {
+    "summary": "イェジュンが勧めた「手紙」をノラインが歌ったことを忘れていたが、すぐに歌詞を思い出す",
+    "keywords": [
+     "手紙",
+     "キム・グァンジン",
+     "ノライン",
+     "忘れっぽい"
+    ],
+    "queries": [
+     "イェジュン 手紙 忘れた",
+     "ノア ノライン 手紙"
+    ]
+   },
+   "en": {
+    "summary": "Yejun forgets that No line sang his recommended song “The Letter,” but quickly remembers the lyrics",
+    "keywords": [
+     "The Letter",
+     "Kim Kwangjin",
+     "No line",
+     "forgetful"
+    ],
+    "queries": [
+     "Yejun forgot The Letter",
+     "Noah No line The Letter"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊忘了諾line唱過他推薦的《信》，但隨即又想起了歌詞",
+    "keywords": [
+     "信",
+     "Kim Kwangjin",
+     "諾line",
+     "健忘"
+    ],
+    "queries": [
+     "藝俊 忘記 信",
+     "諾亞 諾line 信"
+    ]
+   }
+  },
+  {
+   "start": 3261,
+   "ko": "예준이 제이홉과 미겔의 Sweet Dreams를 추천하며 미겔이 자신의 아이돌이었다고 한다",
+   "ja": {
+    "summary": "イェジュンがj-hopeとMiguelの「Sweet Dreams」を勧め、Miguelが自分のアイドルだったと話す",
+    "keywords": [
+     "Sweet Dreams",
+     "j-hope",
+     "Miguel",
+     "おすすめ曲"
+    ],
+    "queries": [
+     "イェジュン Sweet Dreams",
+     "イェジュン Miguel アイドル"
+    ]
+   },
+   "en": {
+    "summary": "Yejun recommends “Sweet Dreams” by j-hope and Miguel, calling Miguel his personal idol",
+    "keywords": [
+     "Sweet Dreams",
+     "j-hope",
+     "Miguel",
+     "recommendation"
+    ],
+    "queries": [
+     "Yejun Sweet Dreams",
+     "Yejun Miguel idol"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊推薦j-hope和Miguel的《Sweet Dreams》，並說Miguel曾是自己的偶像",
+    "keywords": [
+     "Sweet Dreams",
+     "j-hope",
+     "Miguel",
+     "推薦曲"
+    ],
+    "queries": [
+     "藝俊 Sweet Dreams",
+     "藝俊 Miguel 偶像"
+    ]
+   }
+  },
+  {
+   "start": 3349,
+   "ko": "은호가 최유리 선배님과 예준 모두 목소리에 서사가 있어 망한 사랑 수식어가 붙었다한다",
+   "ja": {
+    "summary": "ウノがチェ・ユリとイェジュンはどちらも声に物語があるから「失敗した恋」という呼び名がついたと話す",
+    "keywords": [
+     "チェ・ユリ",
+     "声",
+     "物語",
+     "失敗した恋"
+    ],
+    "queries": [
+     "ウノ イェジュン 失敗した恋",
+     "ノア イェジュン 物語"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says both Choi Yu-ree and Yejun have storytelling voices, which is why Yejun got the “failed love” nickname",
+    "keywords": [
+     "Choi Yu-ree",
+     "voice",
+     "narrative",
+     "failed love"
+    ],
+    "queries": [
+     "Eunho Yejun failed love",
+     "Noah Yejun voice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說Choi Yu-ree前輩和藝俊的聲音都有故事感，所以才會有「失敗的愛情」這個稱號",
+    "keywords": [
+     "Choi Yu-ree",
+     "聲音",
+     "故事感",
+     "失敗的愛情"
+    ],
+    "queries": [
+     "銀虎 藝俊 失敗的愛情",
+     "諾亞 藝俊 故事感"
+    ]
+   }
+  },
+  {
+   "start": 3473,
+   "ko": "예준이 한강을 말하자 멤버들이 잠실 콘서트와 한남동 유엔빌리지를 언급하며 놀린다",
+   "ja": {
+    "summary": "イェジュンが漢江と言うと、メンバーが蚕室コンサートや漢南洞のUN Villageを持ち出して茶化す",
+    "keywords": [
+     "漢江",
+     "蚕室",
+     "UN Village",
+     "テラ勉強"
+    ],
+    "queries": [
+     "イェジュン 漢江 UN Village",
+     "PLAVE テラ人"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun mentions the Han River, the members tease him by bringing up Jamsil and Hannam-dong’s UN Village",
+    "keywords": [
+     "Han River",
+     "Jamsil",
+     "UN Village",
+     "Terra"
+    ],
+    "queries": [
+     "Yejun Han River UN Village",
+     "PLAVE Terra native"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊提到漢江後，成員們便拿蠶室演唱會和漢南洞UN Village出來調侃他",
+    "keywords": [
+     "漢江",
+     "蠶室",
+     "UN Village",
+     "學習Terra"
+    ],
+    "queries": [
+     "藝俊 漢江 UN Village",
+     "PLAVE Terra人"
+    ]
+   }
+  },
+  {
+   "start": 3552,
+   "ko": "하민이 댓글 요청을 받아 최유리의 당신은 누구시길래를 트로트 버전으로 부른다",
+   "ja": {
+    "summary": "ハミンがコメントのリクエストを受け、チェ・ユリの曲をトロットバージョンで歌う",
+    "keywords": [
+     "トロット",
+     "カバー",
+     "ライブ"
+    ],
+    "queries": [
+     "ハミン トロット カバー",
+     "ウノ ハミン 渋い"
+    ]
+   },
+   "en": {
+    "summary": "After a comment request, Hamin sings Choi Yu-ree’s song in a trot style",
+    "keywords": [
+     "trot",
+     "cover",
+     "live",
+     "Choi Yu-ree"
+    ],
+    "queries": [
+     "Hamin trot cover",
+     "Eunho Hamin trot"
+    ]
+   },
+   "tw": {
+    "summary": "河玟應留言要求，用Trot演歌風格翻唱了Choi Yu-ree的歌曲",
+    "keywords": [
+     "Trot",
+     "翻唱",
+     "現場演唱"
+    ],
+    "queries": [
+     "河玟 Trot 翻唱",
+     "銀虎 河玟 夠味"
+    ]
+   }
+  },
+  {
+   "start": 3828,
+   "ko": "플레이디오 32회만의 첫 게스트 적재가 출연해 출연 계기와 인사말을 나눈다",
+   "ja": {
+    "summary": "PL:RADIO第32回にして初のゲストとしてJukjaeが登場し、出演のきっかけや挨拶を交わす",
+    "keywords": [
+     "Jukjae",
+     "初ゲスト",
+     "PL:RADIO",
+     "32回"
+    ],
+    "queries": [
+     "Jukjae PL:RADIO 初ゲスト",
+     "PLAVE Jukjae 挨拶"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae appears as PL:RADIO’s very first guest on episode 32 and greets the members",
+    "keywords": [
+     "Jukjae",
+     "first guest",
+     "PL:RADIO",
+     "episode 32"
+    ],
+    "queries": [
+     "Jukjae PL:RADIO first guest",
+     "PLAVE Jukjae intro"
+    ]
+   },
+   "tw": {
+    "summary": "PL:RADIO第32集迎來首位來賓Jukjae，大家聊起出演契機並互相打招呼",
+    "keywords": [
+     "Jukjae",
+     "首位來賓",
+     "PL:RADIO",
+     "32集"
+    ],
+    "queries": [
+     "Jukjae PL:RADIO 首位來賓",
+     "PLAVE Jukjae 問候"
+    ]
+   }
+  },
+  {
+   "start": 4020,
+   "ko": "적재가 12시 32분 기타 세션 참여 과정과 플레이브의 디테일한 피드백을 칭찬한다",
+   "ja": {
+    "summary": "Jukjaeが「12:32」のギターセッションに参加した過程と、PLAVEの細かいフィードバックを褒める",
+    "keywords": [
+     "12:32",
+     "ギター",
+     "フィードバック",
+     "褒める"
+    ],
+    "queries": [
+     "Jukjae 12:32 裏話",
+     "PLAVE Jukjae 制作"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae talks about joining the guitar session for “12:32” and praises PLAVE’s detailed feedback",
+    "keywords": [
+     "12:32",
+     "guitar",
+     "feedback",
+     "praise"
+    ],
+    "queries": [
+     "Jukjae 12:32 behind",
+     "PLAVE Jukjae session"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae分享參與《12:32》吉他錄音的過程，並稱讚PLAVE給的回饋非常細膩",
+    "keywords": [
+     "12:32",
+     "吉他",
+     "回饋",
+     "稱讚"
+    ],
+    "queries": [
+     "Jukjae 12:32 幕後",
+     "PLAVE Jukjae 合作"
+    ]
+   }
+  },
+  {
+   "start": 4094,
+   "ko": "적재가 멤버별 첫인상을 말하다가 핑크를 좋아한다하자 밤비가 사랑한다고 고백한다",
+   "ja": {
+    "summary": "Jukjaeがメンバーごとの第一印象を話してピンクが好きだと言うと、バンビが「愛してます」と告白する",
+    "keywords": [
+     "第一印象",
+     "ピンク",
+     "告白",
+     "Jukjae"
+    ],
+    "queries": [
+     "Jukjae PLAVE 第一印象",
+     "バンビ Jukjae 告白"
+    ]
+   },
+   "en": {
+    "summary": "As Jukjae shares his first impressions and says he likes pink, Bamby suddenly confesses his love",
+    "keywords": [
+     "first impression",
+     "pink",
+     "confession",
+     "Jukjae"
+    ],
+    "queries": [
+     "Jukjae PLAVE first impression",
+     "Bamby Jukjae love"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae說出對成員們的第一印象並表示自己喜歡粉紅色後，斑比立刻告白說愛他",
+    "keywords": [
+     "第一印象",
+     "粉紅色",
+     "告白",
+     "Jukjae"
+    ],
+    "queries": [
+     "Jukjae PLAVE 第一印象",
+     "斑比 Jukjae 告白"
+    ]
+   }
+  },
+  {
+   "start": 4167,
+   "ko": "적재의 MBTI가 INTP로 밝혀지고 밤비도 INFP와 INTP 사이임을 알게 된다",
+   "ja": {
+    "summary": "JukjaeのMBTIがINTPだと分かり、バンビもINFPとINTPを行き来していることが判明する",
+    "keywords": [
+     "MBTI",
+     "INTP",
+     "内向型",
+     "Jukjae"
+    ],
+    "queries": [
+     "Jukjae バンビ MBTI",
+     "PLAVE 内向型"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae reveals his MBTI is INTP, and Bamby finds out he switches between INFP and INTP",
+    "keywords": [
+     "MBTI",
+     "INTP",
+     "introvert",
+     "Jukjae"
+    ],
+    "queries": [
+     "Jukjae Bamby MBTI",
+     "PLAVE introverts"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae透露自己的MBTI是INTP，斑比也發現自己在INFP和INTP之間遊走",
+    "keywords": [
+     "MBTI",
+     "INTP",
+     "內向型",
+     "Jukjae"
+    ],
+    "queries": [
+     "Jukjae 斑比 MBTI",
+     "PLAVE 內向型"
+    ]
+   }
+  },
+  {
+   "start": 4331,
+   "ko": "적재가 첫 추천곡으로 Mitski의 My Love Mine All Mine을 소개하고 영향을 받았다고 한다",
+   "ja": {
+    "summary": "Jukjaeが最初のおすすめ曲としてMitskiの「My Love Mine All Mine」を紹介し、影響を受けたと話す",
+    "keywords": [
+     "Jukjae",
+     "Mitski",
+     "おすすめ曲",
+     "アコースティック"
+    ],
+    "queries": [
+     "Jukjae おすすめ曲 Mitski",
+     "Jukjae 影響を受けた曲"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae introduces Mitski’s “My Love Mine All Mine” as his first recommendation and says it influenced his work",
+    "keywords": [
+     "Jukjae",
+     "Mitski",
+     "recommendation",
+     "acoustic"
+    ],
+    "queries": [
+     "Jukjae Mitski recommend",
+     "Jukjae inspired song"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae介紹Mitski的《My Love Mine All Mine》作為首推曲，並說它深深影響了自己的創作",
+    "keywords": [
+     "Jukjae",
+     "Mitski",
+     "推薦曲",
+     "不插電"
+    ],
+    "queries": [
+     "Jukjae 推薦 Mitski",
+     "Jukjae 受影響的歌"
+    ]
+   }
+  },
+  {
+   "start": 4802,
+   "ko": "적재와 멤버들이 쇼츠 트렌드에도 타협하지 않고 곡 길이를 지키는 소신을 나눈다",
+   "ja": {
+    "summary": "Jukjaeとメンバーが、ショーツ動画の流行にも妥協せず曲の長さを守る信念を語り合う",
+    "keywords": [
+     "曲の長さ",
+     "妥協",
+     "トレンド",
+     "作曲"
+    ],
+    "queries": [
+     "PLAVE 曲の長さ 信念",
+     "イェジュン 妥協しない曲"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae and the members share their belief in keeping song lengths uncompromised despite the short-form trend",
+    "keywords": [
+     "song length",
+     "compromise",
+     "trend",
+     "composing"
+    ],
+    "queries": [
+     "PLAVE song length",
+     "Yejun uncompromised song"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae和成員們分享即使面臨短影音潮流，仍不妥協並堅持歌曲長度的信念",
+    "keywords": [
+     "歌曲長度",
+     "妥協",
+     "潮流",
+     "作曲"
+    ],
+    "queries": [
+     "PLAVE 歌曲長度 信念",
+     "藝俊 不妥協的歌"
+    ]
+   }
+  },
+  {
+   "start": 4996,
+   "ko": "하민이 적재의 추천곡 소개가 음식 이야기를 들려주는 오마카세 같다고 비유한다",
+   "ja": {
+    "summary": "ハミンが、Jukjaeのおすすめ曲紹介を料理の話を聞かせてくれるおまかせのようだと例える",
+    "keywords": [
+     "Jukjae",
+     "おまかせ",
+     "おすすめ曲",
+     "例え"
+    ],
+    "queries": [
+     "ハミン Jukjae おまかせ",
+     "ハミン おまかせ 例え"
+    ]
+   },
+   "en": {
+    "summary": "Hamin compares Jukjae’s song introductions to an omakase chef sharing stories about each dish",
+    "keywords": [
+     "Jukjae",
+     "omakase",
+     "recommendation",
+     "analogy"
+    ],
+    "queries": [
+     "Hamin Jukjae omakase",
+     "Hamin omakase analogy"
+    ]
+   },
+   "tw": {
+    "summary": "河玟將Jukjae介紹推薦曲的方式比喻成主廚說菜的無菜單料理",
+    "keywords": [
+     "Jukjae",
+     "無菜單料理",
+     "推薦曲",
+     "比喻"
+    ],
+    "queries": [
+     "河玟 Jukjae 無菜單料理",
+     "河玟 無菜單比喻"
+    ]
+   }
+  },
+  {
+   "start": 5164,
+   "ko": "음악 디깅을 이야기하다가 휴대폰이 말을 듣는다는 대화 중 밤비가 생각도 뜬다한다",
+   "ja": {
+    "summary": "音楽ディギングの話からスマホが会話を聞いているという流れになり、バンビが考えたことも出てくると言う",
+    "keywords": [
+     "ディギング",
+     "アルゴリズム",
+     "スマホ",
+     "思考"
+    ],
+    "queries": [
+     "バンビ 思考 広告",
+     "PLAVE ディギング 説明"
+    ]
+   },
+   "en": {
+    "summary": "Talking about music digging and phones listening in, Bamby says even things he just thought of pop up as ads",
+    "keywords": [
+     "digging",
+     "algorithm",
+     "smartphone",
+     "thoughts"
+    ],
+    "queries": [
+     "Bamby mind reading ads",
+     "PLAVE digging"
+    ]
+   },
+   "tw": {
+    "summary": "聊到挖掘音樂和手機會偷聽對話時，斑比竟說有時連自己剛想到的事都會跳出來",
+    "keywords": [
+     "挖歌",
+     "演算法",
+     "手機",
+     "想法"
+    ],
+    "queries": [
+     "斑比 思考 廣告",
+     "PLAVE 挖歌 說明"
+    ]
+   }
+  },
+  {
+   "start": 5327,
+   "ko": "적재가 디안젤로의 The Door를 추천하며 완벽주의 작업 방식을 이야기한다",
+   "ja": {
+    "summary": "Jukjaeがディアンジェロの「The Door」を勧め、完璧主義な制作スタイルについて話す",
+    "keywords": [
+     "Jukjae",
+     "ディアンジェロ",
+     "The Door",
+     "完璧主義"
+    ],
+    "queries": [
+     "Jukjae ディアンジェロ",
+     "Jukjae 完璧主義"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae recommends D’Angelo’s “The Door” and talks about the artist’s perfectionist recording process",
+    "keywords": [
+     "Jukjae",
+     "D’Angelo",
+     "The Door",
+     "perfectionism"
+    ],
+    "queries": [
+     "Jukjae D’Angelo",
+     "Jukjae perfectionist"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae推薦D’Angelo的《The Door》，並談及他完美主義的製作方式",
+    "keywords": [
+     "Jukjae",
+     "D’Angelo",
+     "The Door",
+     "完美主義"
+    ],
+    "queries": [
+     "Jukjae D’Angelo",
+     "Jukjae 完美主義者"
+    ]
+   }
+  },
+  {
+   "start": 5870,
+   "ko": "플레이브가 적재의 기타 라이브 반주에 맞춰 12시 32분을 최초 공개로 부른다",
+   "ja": {
+    "summary": "PLAVEがJukjaeの生ギター伴奏に合わせて「12:32」を初公開ライブで披露する",
+    "keywords": [
+     "12:32",
+     "ライブ",
+     "初公開",
+     "ギター"
+    ],
+    "queries": [
+     "PLAVE Jukjae 12:32 ライブ",
+     "Jukjae 楽譜 実物"
+    ]
+   },
+   "en": {
+    "summary": "PLAVE performs “12:32” live for the first time accompanied by Jukjae on acoustic guitar",
+    "keywords": [
+     "12:32",
+     "live",
+     "first reveal",
+     "guitar"
+    ],
+    "queries": [
+     "PLAVE Jukjae 12:32 live",
+     "Jukjae sheet music"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE配合Jukjae的現場吉他伴奏，首次公開演唱《12:32》現場版",
+    "keywords": [
+     "12:32",
+     "現場演唱",
+     "首次公開",
+     "吉他"
+    ],
+    "queries": [
+     "PLAVE Jukjae 12:32 現場",
+     "Jukjae 樂譜 實體"
+    ]
+   }
+  },
+  {
+   "start": 6040,
+   "ko": "적재가 12시 32분 기타를 살살 치고 마이크를 키워 녹음한 방법을 직접 들려준다",
+   "ja": {
+    "summary": "Jukjaeが「12:32」のギターを優しく弾き、マイク感度を上げて録音した方法を実演する",
+    "keywords": [
+     "12:32",
+     "ギター録音",
+     "Jukjae",
+     "裏話"
+    ],
+    "queries": [
+     "Jukjae 12:32 ギター録音",
+     "Jukjae 小さく録音"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae demonstrates how he played softly and turned up the mic gain to record the guitar for “12:32”",
+    "keywords": [
+     "12:32",
+     "guitar recording",
+     "Jukjae",
+     "behind the scenes"
+    ],
+    "queries": [
+     "Jukjae 12:32 guitar recording",
+     "Jukjae soft guitar"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae現場示範《12:32》時如何輕輕彈奏吉他並放大麥克風收音來錄製",
+    "keywords": [
+     "12:32",
+     "吉他錄音",
+     "Jukjae",
+     "幕後"
+    ],
+    "queries": [
+     "Jukjae 12:32 吉他錄音",
+     "Jukjae 小聲錄音"
+    ]
+   }
+  },
+  {
+   "start": 6192,
+   "ko": "적재가 스웨덴 송캠프에서 정재라는 이름 때문에 육육개로 불렸던 일화를 들려준다",
+   "ja": {
+    "summary": "Jukjaeがスウェーデンのソングキャンプで、Jの発音の違いから「66個（ユギュッケ）」のように呼ばれた話を明かす",
+    "keywords": [
+     "スウェーデン",
+     "ソングキャンプ",
+     "66個",
+     "発音"
+    ],
+    "queries": [
+     "Jukjae スウェーデン 66個",
+     "Jukjae ソングキャンプ 9曲"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae shares that at a Swedish song camp his name came out sounding like “Yukyukgae” (66) because of how J is pronounced there",
+    "keywords": [
+     "Sweden",
+     "song camp",
+     "66",
+     "pronunciation"
+    ],
+    "queries": [
+     "Jukjae Sweden 66",
+     "Jukjae song camp 9 songs"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae分享在瑞典音樂營時，因為當地J的發音不同，名字被唸成像韓文「66個」的趣事",
+    "keywords": [
+     "瑞典",
+     "音樂營",
+     "66個",
+     "發音"
+    ],
+    "queries": [
+     "Jukjae 瑞典 66個",
+     "Jukjae 音樂營 9首歌"
+    ]
+   }
+  },
+  {
+   "start": 6356,
+   "ko": "적재가 스웨덴에서 2주 동안 9곡을 썼다고 하자 멤버들이 반성한다",
+   "ja": {
+    "summary": "Jukjaeがスウェーデンで2週間の間に9曲書いたと明かすと、メンバーが反省する",
+    "keywords": [
+     "Jukjae",
+     "ソングキャンプ",
+     "9曲",
+     "インスピレーション"
+    ],
+    "queries": [
+     "Jukjae 2週間 9曲",
+     "ウノ Jukjae 反省"
+    ]
+   },
+   "en": {
+    "summary": "The members reflect on themselves after Jukjae says he wrote nine songs in two weeks in Sweden",
+    "keywords": [
+     "Jukjae",
+     "song camp",
+     "9 songs",
+     "inspiration"
+    ],
+    "queries": [
+     "Jukjae 2 weeks 9 songs",
+     "Eunho reflecting"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae說自己在瑞典兩週內寫了9首歌，成員們聽了都開始自我反省",
+    "keywords": [
+     "Jukjae",
+     "音樂營",
+     "9首歌",
+     "靈感"
+    ],
+    "queries": [
+     "Jukjae 兩週 9首歌",
+     "銀虎 反省"
+    ]
+   }
+  },
+  {
+   "start": 6515,
+   "ko": "은호가 롤을 좋아하냐는 질문에 배그보다 오늘부로 롤이 제일 좋다고 태세 전환한다",
+   "ja": {
+    "summary": "ウノがLoLが好きか聞かれると、PUBGより今日からLoLが一番好きだと即座に鞍替えする",
+    "keywords": [
+     "LoL",
+     "PUBG",
+     "ゲーム",
+     "鞍替え"
+    ],
+    "queries": [
+     "ウノ LoL 鞍替え",
+     "Jukjae ウノ ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Asked if he likes League of Legends, Eunho immediately switches sides from PUBG and declares LoL his favorite",
+    "keywords": [
+     "LoL",
+     "PUBG",
+     "game",
+     "switching sides"
+    ],
+    "queries": [
+     "Eunho LoL switch",
+     "Jukjae Eunho game"
+    ]
+   },
+   "tw": {
+    "summary": "被問到喜不喜歡玩LOL時，銀虎立刻從絕地求生變心，說從今天起最喜歡LOL",
+    "keywords": [
+     "LOL",
+     "絕地求生",
+     "遊戲",
+     "變心"
+    ],
+    "queries": [
+     "銀虎 LOL 變心",
+     "Jukjae 銀虎 遊戲"
+    ]
+   }
+  },
+  {
+   "start": 6768,
+   "ko": "적재가 별 보러 가자를 쓸 때 잠이 안 와서 차를 타고 별을 보러 다녔다고 한다",
+   "ja": {
+    "summary": "Jukjaeが「星を見に行こう」を書いた当時、眠れなくて車で星を見に通っていたと明かす",
+    "keywords": [
+     "星を見に行こう",
+     "Jukjae",
+     "裏話",
+     "ロマン"
+    ],
+    "queries": [
+     "Jukjae 星を見に行こう 裏話",
+     "ウノ 星を見に行こう 質問"
+    ]
+   },
+   "en": {
+    "summary": "Jukjae reveals that when writing “Let’s Go See the Stars,” he couldn’t sleep and often drove out to watch stars",
+    "keywords": [
+     "Let’s Go See the Stars",
+     "Jukjae",
+     "romance",
+     "behind"
+    ],
+    "queries": [
+     "Jukjae star watching behind",
+     "Eunho question"
+    ]
+   },
+   "tw": {
+    "summary": "Jukjae分享寫〈去看星星吧〉時，因為睡不著而常常開車出去看星星的經歷",
+    "keywords": [
+     "去看星星吧",
+     "Jukjae",
+     "幕後",
+     "浪漫"
+    ],
+    "queries": [
+     "Jukjae 去看星星吧 幕後",
+     "銀虎 提問"
+    ]
+   }
+  },
+  {
+   "start": 6848,
+   "ko": "플레이브가 적재의 기타 반주에 맞춰 대표곡 별보러가자를 라이브로 함께 부른다",
+   "ja": {
+    "summary": "PLAVEがJukjaeのギター伴奏に合わせて代表曲「星を見に行こう」をライブで一緒に歌う",
+    "keywords": [
+     "星を見に行こう",
+     "ライブ",
+     "ギター",
+     "Jukjae"
+    ],
+    "queries": [
+     "PLAVE 星を見に行こう ライブ",
+     "Jukjae ギター伴奏"
+    ]
+   },
+   "en": {
+    "summary": "PLAVE sings Jukjae’s signature hit “Let’s Go See the Stars” live together with his guitar accompaniment",
+    "keywords": [
+     "Let’s Go See the Stars",
+     "live",
+     "guitar",
+     "Jukjae"
+    ],
+    "queries": [
+     "PLAVE stars live",
+     "Jukjae guitar live"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE配合Jukjae的吉他伴奏，一起現場演唱代表作〈去看星星吧〉",
+    "keywords": [
+     "去看星星吧",
+     "現場演唱",
+     "吉他",
+     "Jukjae"
+    ],
+    "queries": [
+     "PLAVE 去看星星吧 現場",
+     "Jukjae 吉他伴奏"
+    ]
+   }
+  },
+  {
+   "start": 7203,
+   "ko": "하민이 별 보러 가자를 부를 때 긴장해서 주먹을 세게 쥐어 옷이 젖었다고 한다",
+   "ja": {
+    "summary": "ハミンが「星を見に行こう」を歌う時、緊張して拳を強く握りすぎて服が濡れたと明かす",
+    "keywords": [
+     "緊張",
+     "拳",
+     "星を見に行こう",
+     "ライブ"
+    ],
+    "queries": [
+     "ハミン 拳 緊張",
+     "ハミン 星を見に行こう 緊張"
+    ]
+   },
+   "en": {
+    "summary": "Hamin admits he was so nervous singing “Let’s Go See the Stars” that he clenched his fists tight and soaked his clothes",
+    "keywords": [
+     "nervous",
+     "fists",
+     "Let’s Go See the Stars",
+     "live"
+    ],
+    "queries": [
+     "Hamin clenched fists",
+     "Hamin nervous singing"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說唱〈去看星星吧〉時因為太緊張，拳頭握得太緊還弄濕了衣服",
+    "keywords": [
+     "緊張",
+     "拳頭",
+     "去看星星吧",
+     "現場演唱"
+    ],
+    "queries": [
+     "河玟 拳頭 緊張",
+     "河玟 去看星星吧 緊張"
+    ]
+   }
+  },
+  {
+   "start": 7255,
+   "ko": "팬 반응 중 천사의 목소리 같은 휘파람 주인공이 은호로 밝혀지고 적재가 칭찬한다",
+   "ja": {
+    "summary": "ファンからの反応で、天使の声のような口笛の主がウノだと分かり、Jukjaeが褒める",
+    "keywords": [
+     "口笛",
+     "天使の声",
+     "サンプリング",
+     "星を見に行こう"
+    ],
+    "queries": [
+     "ウノ 星を見に行こう 口笛",
+     "イェジュン 口笛 サンプル"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is revealed to be the “angelic” whistler praised in fan reactions, and Jukjae compliments him",
+    "keywords": [
+     "whistle",
+     "angelic voice",
+     "sampling",
+     "Let’s Go See the Stars"
+    ],
+    "queries": [
+     "Eunho whistle star song",
+     "Yejun whistle sample"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲反應中提到像天使聲音般的口哨聲原來是銀虎吹的，Jukjae也大加稱讚",
+    "keywords": [
+     "口哨",
+     "天使的聲音",
+     "取樣",
+     "去看星星吧"
+    ],
+    "queries": [
+     "銀虎 去看星星吧 口哨",
+     "藝俊 口哨 取樣"
+    ]
+   }
+  },
+  {
+   "start": 7331,
+   "ko": "멤버들이 별 보러 가자에서 가성과 진성을 오가는 부분이 어려웠다고 말한다",
+   "ja": {
+    "summary": "メンバーが「星を見に行こう」で裏声と地声を行き来する部分が難しかったと話す",
+    "keywords": [
+     "星を見に行こう",
+     "裏声",
+     "地声",
+     "練習"
+    ],
+    "queries": [
+     "ノア 裏声 地声",
+     "イェジュン 星を見に行こう 難しい"
+    ]
+   },
+   "en": {
+    "summary": "The members say switching smoothly between falsetto and chest voice in “Let’s Go See the Stars” was challenging",
+    "keywords": [
+     "Let’s Go See the Stars",
+     "falsetto",
+     "chest voice",
+     "practice"
+    ],
+    "queries": [
+     "Noah falsetto chest voice",
+     "Yejun hard song"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說在〈去看星星吧〉中切換假音和真音的部分非常困難",
+    "keywords": [
+     "去看星星吧",
+     "假音",
+     "真音",
+     "練習"
+    ],
+    "queries": [
+     "諾亞 假音 真音",
+     "藝俊 去看星星吧 難度"
+    ]
+   }
+  },
+  {
+   "start": 7465,
+   "ko": "예준이 적재와 함께 작업하고 싶다고 하자 노아가 하려던 말을 뺏겼다고 한다",
+   "ja": {
+    "summary": "イェジュンがJukjaeと一緒に制作したいと言うと、ノアが言おうとしていた言葉を奪われたと話す",
+    "keywords": [
+     "Jukjae",
+     "コラボ",
+     "最後の挨拶",
+     "感想"
+    ],
+    "queries": [
+     "イェジュン Jukjae 制作",
+     "ノア Jukjae コラボ"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun says he wants to work on a song with Jukjae, Noah says Yejun stole the exact line he wanted to say",
+    "keywords": [
+     "Jukjae",
+     "collaboration",
+     "farewell",
+     "thoughts"
+    ],
+    "queries": [
+     "Yejun Jukjae collab",
+     "Noah stole line"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說想跟Jukjae一起做音樂，諾亞立刻說藝俊搶了他原本要講的話",
+    "keywords": [
+     "Jukjae",
+     "合作",
+     "結尾問候",
+     "感想"
+    ],
+    "queries": [
+     "藝俊 Jukjae 合作",
+     "諾亞 搶話"
+    ]
+   }
+  }
+ ]
+}

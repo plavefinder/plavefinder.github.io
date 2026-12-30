@@ -1,0 +1,2262 @@
+{
+ "videoId": "Il7XsEU_LqU",
+ "date": "2024-03-21",
+ "episodes": [
+  {
+   "start": 77,
+   "ko": "밤비가 암산을 잘한다고 자신했지만 하민이 11 곱하기 1을 아까 틀렸다고 놀린다",
+   "ja": {
+    "summary": "バンビは暗算が得意だと自信を見せるが、ハミンからさっき11かける1を間違えたじゃないかとからかわれる",
+    "keywords": [
+     "暗算",
+     "掛け算",
+     "11かける1",
+     "九九"
+    ],
+    "queries": [
+     "バンビ 暗算 掛け算",
+     "ハミン 九九 11かける1"
+    ]
+   },
+   "en": {
+    "summary": "Bamby confidently says he is good at mental arithmetic, but Hamin teases him for getting 11 times 1 wrong earlier",
+    "keywords": [
+     "mental arithmetic",
+     "multiplication",
+     "11 times 1",
+     "times tables"
+    ],
+    "queries": [
+     "Bamby mental arithmetic multiplication",
+     "Hamin times tables 11 times 1"
+    ]
+   },
+   "tw": {
+    "summary": "斑比自信滿滿地說自己很會心算，卻被河玟吐槽剛才連11乘以1都答錯",
+    "keywords": [
+     "心算",
+     "乘法",
+     "11乘以1",
+     "九九乘法"
+    ],
+    "queries": [
+     "斑比 心算 乘法",
+     "河玟 九九乘法 11乘以1"
+    ]
+   }
+  },
+  {
+   "start": 108,
+   "ko": "두 멤버가 콘서트 일반 예매 동시 접속자 13만 명 소식에 놀라며 감사와 위로를 전한다",
+   "ja": {
+    "summary": "コンサートの一般販売に13万人が同時接続したという知らせに二人は驚き、ファンに感謝しながら慰めの言葉をかける",
+    "keywords": [
+     "コンサート",
+     "一般販売",
+     "13万人",
+     "同時接続",
+     "キャンセル分"
+    ],
+    "queries": [
+     "ハミン コンサート 一般販売",
+     "バンビ キャンセル分 同時接続"
+    ]
+   },
+   "en": {
+    "summary": "They are amazed that 130,000 people accessed the public concert ticket sale at once and express gratitude and comfort to fans",
+    "keywords": [
+     "concert",
+     "public ticket sale",
+     "130000 simultaneous users",
+     "canceled tickets"
+    ],
+    "queries": [
+     "Hamin concert public ticket sale",
+     "Bamby canceled tickets 130000 simultaneous users"
+    ]
+   },
+   "tw": {
+    "summary": "兩人聽到演唱會一般售票有13萬人同時上線而驚訝，也向粉絲表達感謝並安慰沒搶到票的人",
+    "keywords": [
+     "演唱會",
+     "一般售票",
+     "13萬人",
+     "同時上線",
+     "退票"
+    ],
+    "queries": [
+     "河玟 演唱會 一般售票",
+     "斑比 退票 同時上線"
+    ]
+   }
+  },
+  {
+   "start": 211,
+   "ko": "하민이 예준의 컨디션 난조로 오늘 방송에 불참해 집에서 휴식 중이라고 전한다",
+   "ja": {
+    "summary": "ハミンが体調不良でイェジュンは本日の配信に参加できず、自宅で休養を取っているとファンに説明する",
+    "keywords": [
+     "体調不良",
+     "配信欠席",
+     "自宅休養",
+     "回復"
+    ],
+    "queries": [
+     "ハミン 体調不良 配信欠席",
+     "バンビ 回復 自宅休養"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells fans that Yejun is absent from today’s broadcast because he is unwell and is currently resting at home",
+    "keywords": [
+     "poor health",
+     "broadcast absence",
+     "resting at home",
+     "recovery"
+    ],
+    "queries": [
+     "Hamin poor health broadcast absence",
+     "Bamby recovery resting at home"
+    ]
+   },
+   "tw": {
+    "summary": "河玟向粉絲說明藝俊因身體狀況不好而未能參與今天的直播，目前正在家休息",
+    "keywords": [
+     "身體狀況",
+     "缺席直播",
+     "在家休息",
+     "恢復"
+    ],
+    "queries": [
+     "河玟 身體狀況 缺席直播",
+     "斑比 恢復 在家休息"
+    ]
+   }
+  },
+  {
+   "start": 279,
+   "ko": "햇빛을 보고 기분이 좋아졌다는 이야기에 비타민 D와 아스테룸을 엮어 티격태격한다",
+   "ja": {
+    "summary": "日差しを浴びて気分がよくなったという話から、ビタミンDとアステルムにも同じ効果があるのかをめぐって二人が言い合う",
+    "keywords": [
+     "日差し",
+     "ビタミンD",
+     "アステルム",
+     "気分"
+    ],
+    "queries": [
+     "バンビ 日差し ビタミンD",
+     "ハミン 気分 アステルム"
+    ]
+   },
+   "en": {
+    "summary": "They discuss how sunlight lifted their mood, then playfully debate whether sunlight in Asterum provides vitamin D in the same way",
+    "keywords": [
+     "sunlight",
+     "vitamin D",
+     "Asterum",
+     "mood"
+    ],
+    "queries": [
+     "Bamby sunlight vitamin D",
+     "Hamin mood Asterum"
+    ]
+   },
+   "tw": {
+    "summary": "聊到曬太陽讓心情變好，兩人把維生素D和Asterum連在一起，為當地日照有沒有相同效果而鬥嘴",
+    "keywords": [
+     "陽光",
+     "維生素D",
+     "Asterum",
+     "心情"
+    ],
+    "queries": [
+     "斑比 陽光 維生素D",
+     "河玟 心情 Asterum"
+    ]
+   }
+  },
+  {
+   "start": 366,
+   "ko": "하민이 어제 축구 게임에서 질수록 옷을 벗으며 몸풀기라고 변명한 밤비를 놀린다",
+   "ja": {
+    "summary": "ハミンは前日のサッカーゲームで負けるたびに服を一枚ずつ脱ぎ、まだウォーミングアップだと言い訳したバンビをからかう",
+    "keywords": [
+     "サッカーゲーム",
+     "ウォーミングアップ",
+     "靴下",
+     "負け"
+    ],
+    "queries": [
+     "ハミン サッカーゲーム ウォーミングアップ",
+     "バンビ 負け 靴下"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teases Bamby for taking off more clothing every time he lost yesterday’s soccer game and excusing it as still warming up",
+    "keywords": [
+     "soccer game",
+     "warm-up",
+     "socks",
+     "losing"
+    ],
+    "queries": [
+     "Hamin soccer game warm-up",
+     "Bamby losing socks"
+    ]
+   },
+   "tw": {
+    "summary": "河玟調侃斑比昨天玩足球遊戲，越輸就越把衣服一件件脫掉，還辯稱自己只是在暖身",
+    "keywords": [
+     "足球遊戲",
+     "暖身",
+     "襪子",
+     "輸球"
+    ],
+    "queries": [
+     "河玟 足球遊戲 暖身",
+     "斑比 輸球 襪子"
+    ]
+   }
+  },
+  {
+   "start": 463,
+   "ko": "어제 라디오에서 밤 라인이 되겠다고 한 하민과 예 라인을 언급한 밤비가 방송 멘트라며 받아친다",
+   "ja": {
+    "summary": "前日のラジオでバムラインになると言ったハミンと、イェラインを希望したバンビがお互いに放送用の発言だと切り返す",
+    "keywords": [
+     "ラジオ",
+     "バムライン",
+     "イェライン",
+     "放送用発言"
+    ],
+    "queries": [
+     "バンビ ラジオ バムライン",
+     "ハミン 放送用発言 イェライン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin said he would join the Bam line on yesterday’s radio, while Bamby mentioned the Ye line; both dismiss it as broadcast talk",
+    "keywords": [
+     "radio",
+     "Bam line",
+     "Ye line",
+     "broadcast remarks"
+    ],
+    "queries": [
+     "Bamby radio Bam line",
+     "Hamin broadcast remarks Ye line"
+    ]
+   },
+   "tw": {
+    "summary": "河玟昨天上廣播說要加入斑line，斑比也曾提到想加入藝line，兩人互相回嘴說只是節目效果",
+    "keywords": [
+     "廣播",
+     "斑line",
+     "藝line",
+     "節目效果"
+    ],
+    "queries": [
+     "斑比 廣播 斑line",
+     "河玟 節目效果 藝line"
+    ]
+   }
+  },
+  {
+   "start": 500,
+   "ko": "하민이 평양냉면을 먹다 밤비가 고개를 틀어 애교를 부렸다고 폭로하고 밤비가 재연한다",
+   "ja": {
+    "summary": "ハミンが平壌冷麺を食べたときにバンビが首を傾けて愛嬌を振りまいたことを明かし、バンビがその場面を再現する",
+    "keywords": [
+     "平壌冷麺",
+     "愛嬌",
+     "首を傾ける",
+     "肩を2回振る"
+    ],
+    "queries": [
+     "ハミン 平壌冷麺 愛嬌",
+     "バンビ 肩を2回振る 首を傾ける"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals that Bamby tilted his head and did aegyo while eating Pyongyang naengmyeon, and Bamby reenacts the cute moment",
+    "keywords": [
+     "Pyongyang naengmyeon",
+     "aegyo",
+     "head tilt",
+     "two shoulder shakes"
+    ],
+    "queries": [
+     "Hamin Pyongyang naengmyeon aegyo",
+     "Bamby two shoulder shakes head tilt"
+    ]
+   },
+   "tw": {
+    "summary": "河玟透露吃平壤冷麵時斑比歪頭撒嬌的經過，斑比也在直播中重現當時的動作",
+    "keywords": [
+     "平壤冷麵",
+     "撒嬌",
+     "歪頭",
+     "抖肩兩次"
+    ],
+    "queries": [
+     "河玟 平壤冷麵 撒嬌",
+     "斑比 抖肩兩次 歪頭"
+    ]
+   }
+  },
+  {
+   "start": 599,
+   "ko": "오빠처럼 보이고 싶었던 하민이 이제는 해명하지 않고 성숙하게 행동하겠다며 원칙을 세운다",
+   "ja": {
+    "summary": "オッパらしく見えたいハミンは、今後は言い訳をせず大人らしく振る舞うと決め、オッパの第一原則を立てる",
+    "keywords": [
+     "オッパ感",
+     "第一原則",
+     "言い訳しない",
+     "大人らしさ"
+    ],
+    "queries": [
+     "バンビ オッパ感 第一原則",
+     "ハミン 大人らしさ 言い訳しない"
+    ]
+   },
+   "en": {
+    "summary": "Wanting to seem more like an older brother, Hamin resolves to stop explaining himself and act more maturely, establishing his first principle",
+    "keywords": [
+     "older brother image",
+     "first principle",
+     "no explanations",
+     "maturity"
+    ],
+    "queries": [
+     "Bamby older brother image first principle",
+     "Hamin maturity no explanations"
+    ]
+   },
+   "tw": {
+    "summary": "一直想有哥哥感的河玟決定今後不再解釋、要表現得更成熟，並訂下自己的第一條哥哥原則",
+    "keywords": [
+     "哥哥感",
+     "第一條原則",
+     "不再解釋",
+     "成熟"
+    ],
+    "queries": [
+     "斑比 哥哥感 第一條原則",
+     "河玟 成熟 不再解釋"
+    ]
+   }
+  },
+  {
+   "start": 648,
+   "ko": "하민이 멤버 중 가장 오빠 같은 사람으로 은호를 꼽고 노아는 언니 느낌이라고 말한다",
+   "ja": {
+    "summary": "ハミンがメンバーの中で最もオッパらしい人としてウノを選び、ノアはむしろお姉さんのような感じだと話す",
+    "keywords": [
+     "オッパ度",
+     "お姉さん",
+     "成熟した話し方",
+     "お姫様"
+    ],
+    "queries": [
+     "ハミン オッパ度 お姉さん",
+     "ウノ お姫様 成熟した話し方"
+    ]
+   },
+   "en": {
+    "summary": "Hamin picks Eunho as the member who feels most like an older brother and says Noah gives off more of an older sister vibe",
+    "keywords": [
+     "older brother ranking",
+     "older sister",
+     "mature speech",
+     "princess"
+    ],
+    "queries": [
+     "Hamin older brother ranking older sister",
+     "Eunho princess mature speech"
+    ]
+   },
+   "tw": {
+    "summary": "河玟選出成員之中最有哥哥感的是銀虎，反而覺得諾亞比較像姊姊，有種公主的感覺",
+    "keywords": [
+     "哥哥排名",
+     "姊姊",
+     "成熟語氣",
+     "公主"
+    ],
+    "queries": [
+     "河玟 哥哥排名 姊姊",
+     "銀虎 公主 成熟語氣"
+    ]
+   }
+  },
+  {
+   "start": 768,
+   "ko": "하민이 형과 있으면 자기가 오빠처럼 보인다며 놀리자 밤비가 오빠 강의를 해주겠다고 받아친다",
+   "ja": {
+    "summary": "ハミンはバンビと一緒にいると自分のほうがオッパらしく見えるとからかい、バンビはオッパ講座をすると切り返す",
+    "keywords": [
+     "オッパ感",
+     "オッパ講座",
+     "可愛らしさ",
+     "二人比較"
+    ],
+    "queries": [
+     "ハミン オッパ感 オッパ講座",
+     "バンビ 二人比較 可愛らしさ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teases Bamby that he looks more like an older brother when they are together, and Bamby counters by offering an older brother lesson",
+    "keywords": [
+     "older brother vibes",
+     "older brother lesson",
+     "cuteness",
+     "comparison"
+    ],
+    "queries": [
+     "Hamin older brother vibes older brother lesson",
+     "Bamby comparison cuteness"
+    ]
+   },
+   "tw": {
+    "summary": "河玟調侃和斑比站在一起時自己比較有哥哥感，斑比則回嘴說要開一堂哥哥感教學課",
+    "keywords": [
+     "哥哥感",
+     "哥哥教學",
+     "可愛感",
+     "兩人比較"
+    ],
+    "queries": [
+     "河玟 哥哥感 哥哥教學",
+     "斑比 兩人比較 可愛感"
+    ]
+   }
+  },
+  {
+   "start": 908,
+   "ko": "두 멤버가 응원봉 이미지를 공개하며 검은색이 아닌 흰색이고 무게가 꽤 있다고 설명한다",
+   "ja": {
+    "summary": "二人が公式ペンライトの画像を公開し、色は黒ではなく実際は白色だということと、かなり重さがあることを説明する",
+    "keywords": [
+     "ペンライト",
+     "公開画像",
+     "白色",
+     "重さ"
+    ],
+    "queries": [
+     "ハミン ペンライト 公開画像",
+     "バンビ 重さ 白色"
+    ]
+   },
+   "en": {
+    "summary": "They reveal an image of their light stick and explain that it is actually white rather than black and has considerable weight",
+    "keywords": [
+     "light stick",
+     "reveal image",
+     "white color",
+     "weight"
+    ],
+    "queries": [
+     "Hamin light stick reveal image",
+     "Bamby weight white color"
+    ]
+   },
+   "tw": {
+    "summary": "兩人公開官方應援棒的圖片，說明它其實是白色而不是黑色，拿起來也相當有重量",
+    "keywords": [
+     "應援棒",
+     "公開圖片",
+     "白色",
+     "重量"
+    ],
+    "queries": [
+     "河玟 應援棒 公開圖片",
+     "斑比 重量 白色"
+    ]
+   }
+  },
+  {
+   "start": 986,
+   "ko": "응원봉 실물을 가져와 불을 켜고 색이 바뀌는 모습을 보여주며 샘플이라 무겁다고 해명한다",
+   "ja": {
+    "summary": "ペンライトの現物を持ってきて点灯させ、色が変わる様子を見せながら、これはサンプルなので重いと説明する",
+    "keywords": [
+     "ペンライト",
+     "現物",
+     "色変更",
+     "サンプル"
+    ],
+    "queries": [
+     "ハミン ペンライト 現物",
+     "バンビ サンプル 色変更"
+    ]
+   },
+   "en": {
+    "summary": "They bring out the actual light stick, switch it on to show changing colors, and clarify that it is heavy because it is a sample",
+    "keywords": [
+     "light stick",
+     "actual product",
+     "color changes",
+     "sample"
+    ],
+    "queries": [
+     "Hamin light stick actual product",
+     "Bamby sample color changes"
+    ]
+   },
+   "tw": {
+    "summary": "兩人拿來應援棒實體，打開燈展示變換顏色的效果，並解釋因為這是樣品所以才比較重",
+    "keywords": [
+     "應援棒",
+     "實體",
+     "變換顏色",
+     "樣品"
+    ],
+    "queries": [
+     "河玟 應援棒 實體",
+     "斑比 樣品 變換顏色"
+    ]
+   }
+  },
+  {
+   "start": 1072,
+   "ko": "덤벨 모티브 응원봉의 양쪽 불빛을 쌍절곤이나 이소룡처럼 활용하는 법을 시연한다",
+   "ja": {
+    "summary": "ダンベルをモチーフにしたペンライトが両端で光ることを活かし、ヌンチャクやブルース・リーのような使い方を実演する",
+    "keywords": [
+     "ダンベル",
+     "ペンライト両端点灯",
+     "ヌンチャク",
+     "ブルース・リー"
+    ],
+    "queries": [
+     "ハミン ダンベル ペンライト両端点灯",
+     "バンビ ブルース・リー ヌンチャク"
+    ]
+   },
+   "en": {
+    "summary": "They demonstrate using both glowing ends of the dumbbell-inspired light stick to cheer like nunchucks or imitate Bruce Lee’s moves",
+    "keywords": [
+     "dumbbell",
+     "dual-ended light stick",
+     "nunchucks",
+     "Bruce Lee"
+    ],
+    "queries": [
+     "Hamin dumbbell dual-ended light stick",
+     "Bamby Bruce Lee nunchucks"
+    ]
+   },
+   "tw": {
+    "summary": "兩人示範啞鈴造型應援棒兩端都能發光的用法，可以像雙截棍一樣揮舞，也可模仿李小龍",
+    "keywords": [
+     "啞鈴",
+     "雙端發光",
+     "雙截棍",
+     "李小龍"
+    ],
+    "queries": [
+     "河玟 啞鈴 雙端發光",
+     "斑比 李小龍 雙截棍"
+    ]
+   }
+  },
+  {
+   "start": 1137,
+   "ko": "하민이 양손에 응원봉을 들고 응원법을 시범 보이자 밤비가 남예준이 할까 봐 걱정한다",
+   "ja": {
+    "summary": "ハミンが両手にペンライトを持って応援方法を実演すると、バンビはイェジュンが本当にやってしまうのではと心配する",
+    "keywords": [
+     "ペンライト2本",
+     "応援方法",
+     "両手",
+     "自宅トレーニング"
+    ],
+    "queries": [
+     "ハミン ペンライト2本 応援方法",
+     "バンビ 自宅トレーニング 両手"
+    ]
+   },
+   "en": {
+    "summary": "Hamin demonstrates a cheer with a light stick in each hand, prompting Bamby to worry that Yejun might actually perform it",
+    "keywords": [
+     "two light sticks",
+     "cheering method",
+     "both hands",
+     "home workout"
+    ],
+    "queries": [
+     "Hamin two light sticks cheering method",
+     "Bamby home workout both hands"
+    ]
+   },
+   "tw": {
+    "summary": "河玟雙手各拿一支應援棒示範應援方式，斑比卻擔心藝俊真的會照著這套動作做",
+    "keywords": [
+     "兩支應援棒",
+     "應援方式",
+     "雙手",
+     "居家健身"
+    ],
+    "queries": [
+     "河玟 兩支應援棒 應援方式",
+     "斑比 居家健身 雙手"
+    ]
+   }
+  },
+  {
+   "start": 1244,
+   "ko": "두 멤버가 덤벨봉 외에 팔뚝 깎기, 맥스봉, 천하장사, 쫀득이 등 응원봉 별명을 두고 수다 떤다",
+   "ja": {
+    "summary": "二人がダンベル棒のほか、腕削り、マックスボン、チョナジャンサ、チョンドゥギなど、筋トレや食品を連想させる愛称を話す",
+    "keywords": [
+     "ダンベル棒",
+     "腕削り",
+     "マックスボン",
+     "チョナジャンサ",
+     "チョンドゥギ"
+    ],
+    "queries": [
+     "ハミン ダンベル棒 腕削り",
+     "バンビ チョンドゥギ チョナジャンサ"
+    ]
+   },
+   "en": {
+    "summary": "They discuss light stick nicknames besides dumbbell stick, including arm trimmer, Maxbong, Cheonhajangsa sausage, and Jjondeugi chewy snacks",
+    "keywords": [
+     "dumbbell stick",
+     "arm trimmer",
+     "Maxbong",
+     "Cheonhajangsa",
+     "Jjondeugi"
+    ],
+    "queries": [
+     "Hamin dumbbell stick arm trimmer",
+     "Bamby Jjondeugi Cheonhajangsa"
+    ]
+   },
+   "tw": {
+    "summary": "兩人聊啞鈴棒以外的暱稱，包括修手臂器、Maxbong、Cheonhajangsa魚肉香腸和Jjondeugi零食",
+    "keywords": [
+     "啞鈴棒",
+     "修手臂器",
+     "Maxbong",
+     "Cheonhajangsa",
+     "Jjondeugi"
+    ],
+    "queries": [
+     "河玟 啞鈴棒 修手臂器",
+     "斑比 Jjondeugi Cheonhajangsa"
+    ]
+   }
+  },
+  {
+   "start": 1341,
+   "ko": "댓글에서 나온 아병과 라스봉을 마음에 들어 하며 밤비가 라스봉을 공식 애칭처럼 외친다",
+   "ja": {
+    "summary": "コメントから出たダンベル棒の略称アビョンとラスボンを気に入り、バンビはラスボンを正式な愛称のように叫ぶ",
+    "keywords": [
+     "アビョン",
+     "ラスボン",
+     "ダンベル棒",
+     "愛称"
+    ],
+    "queries": [
+     "ハミン アビョン ラスボン",
+     "バンビ 愛称 ダンベル棒"
+    ]
+   },
+   "en": {
+    "summary": "They like the suggested nicknames Abyong, short for dumbbell stick, and Lasbong, with Bamby shouting Lasbong as if it were the official nickname",
+    "keywords": [
+     "Abyong",
+     "Lasbong",
+     "dumbbell stick",
+     "nickname"
+    ],
+    "queries": [
+     "Hamin Abyong Lasbong",
+     "Bamby nickname dumbbell stick"
+    ]
+   },
+   "tw": {
+    "summary": "兩人喜歡留言提出的Abyong（啞鈴棒縮寫）和Lasbong，斑比更像宣布正式暱稱一樣喊出Lasbong",
+    "keywords": [
+     "Abyong",
+     "Lasbong",
+     "啞鈴棒",
+     "暱稱"
+    ],
+    "queries": [
+     "河玟 Abyong Lasbong",
+     "斑比 暱稱 啞鈴棒"
+    ]
+   }
+  },
+  {
+   "start": 1458,
+   "ko": "평양봉, 여의봉, 면봉, 한석봉, 내 연봉 등 팬들이 던지는 응원봉 별명 드립을 읽으며 웃는다",
+   "ja": {
+    "summary": "平壌棒、如意棒、綿棒、書家ハン・ソクボン、自分の年俸など、ファンが投稿するペンライトの語呂合わせを読んで笑う",
+    "keywords": [
+     "平壌棒",
+     "如意棒",
+     "綿棒",
+     "ハン・ソクボン",
+     "年俸"
+    ],
+    "queries": [
+     "ハミン 平壌棒 如意棒",
+     "バンビ 年俸 ハン・ソクボン"
+    ]
+   },
+   "en": {
+    "summary": "They laugh at light stick puns from fans including Pyongyangbong, magic staff, cotton swab, calligrapher Han Seokbong, and my annual salary",
+    "keywords": [
+     "Pyongyangbong",
+     "magic staff",
+     "cotton swab",
+     "Han Seokbong",
+     "annual salary"
+    ],
+    "queries": [
+     "Hamin Pyongyangbong magic staff",
+     "Bamby annual salary Han Seokbong"
+    ]
+   },
+   "tw": {
+    "summary": "兩人笑讀粉絲的應援棒諧音梗，包括平壤棒、如意棒、棉花棒、書法家韓石峯和我的年薪",
+    "keywords": [
+     "平壤棒",
+     "如意棒",
+     "棉花棒",
+     "韓石峯",
+     "年薪"
+    ],
+    "queries": [
+     "河玟 平壤棒 如意棒",
+     "斑比 年薪 韓石峯"
+    ]
+   }
+  },
+  {
+   "start": 1690,
+   "ko": "음악중심 하민 직캠 리뷰를 시작해 마리오 파티와 윙크, 눈빛을 코멘트한다",
+   "ja": {
+    "summary": "音楽中心で撮られたハミンのチッケムを見始め、マリオパーティから得た着想やウインク、目力についてコメントする",
+    "keywords": [
+     "音楽中心",
+     "チッケム",
+     "マリオパーティ",
+     "ウインク",
+     "目力"
+    ],
+    "queries": [
+     "ハミン 音楽中心 チッケム",
+     "バンビ 目力 ウインク"
+    ]
+   },
+   "en": {
+    "summary": "They begin reviewing Hamin’s Music Core fancam, commenting on his Mario Party inspiration, wink, and the expressions in his eyes",
+    "keywords": [
+     "Music Core",
+     "fancam",
+     "Mario Party",
+     "wink",
+     "gaze"
+    ],
+    "queries": [
+     "Hamin Music Core fancam",
+     "Bamby gaze wink"
+    ]
+   },
+   "tw": {
+    "summary": "兩人開始回顧河玟的音樂中心直拍，評論從瑪利歐派對取得的靈感、眨眼和眼神表現",
+    "keywords": [
+     "音樂中心",
+     "直拍",
+     "瑪利歐派對",
+     "眨眼",
+     "眼神"
+    ],
+    "queries": [
+     "河玟 音樂中心 直拍",
+     "斑比 眼神 眨眼"
+    ]
+   }
+  },
+  {
+   "start": 1866,
+   "ko": "하민이 무대에서 눈을 감은 이유가 햇빛이나 밝은 조명을 보면 재채기가 나기 때문이라고 밝힌다",
+   "ja": {
+    "summary": "ハミンはステージで目を閉じた理由について、日差しや強い照明を見続けるとくしゃみが出るためだったと話す",
+    "keywords": [
+     "日差し",
+     "くしゃみ",
+     "強い照明",
+     "目を閉じる"
+    ],
+    "queries": [
+     "ハミン 日差し くしゃみ",
+     "バンビ 目を閉じる 強い照明"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains he closed his eyes onstage because looking at sunlight or bright stage lighting makes him want to sneeze",
+    "keywords": [
+     "sunlight",
+     "sneeze",
+     "bright lighting",
+     "closing eyes"
+    ],
+    "queries": [
+     "Hamin sunlight sneeze",
+     "Bamby closing eyes bright lighting"
+    ]
+   },
+   "tw": {
+    "summary": "河玟解釋自己在舞台上閉眼，是因為看到陽光或明亮燈光一段時間後就會想打噴嚏",
+    "keywords": [
+     "陽光",
+     "打噴嚏",
+     "明亮燈光",
+     "閉眼"
+    ],
+    "queries": [
+     "河玟 陽光 打噴嚏",
+     "斑比 閉眼 明亮燈光"
+    ]
+   }
+  },
+  {
+   "start": 1964,
+   "ko": "밤비가 찡그린 하민의 표정을 칭찬하자 하민이 멘트를 재활용한다며 받아친다",
+   "ja": {
+    "summary": "バンビがハミンの顔をしかめる表情演技を褒めると、ハミンは先ほどと同じ褒め言葉を使い回していると切り返す",
+    "keywords": [
+     "表情演技",
+     "しかめ顔",
+     "コメント使い回し",
+     "チッケム"
+    ],
+    "queries": [
+     "ハミン 表情演技 しかめ顔",
+     "バンビ チッケム コメント使い回し"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby praises Hamin’s grimacing facial expression, Hamin counters that Bamby seems to keep recycling the same remarks from earlier",
+    "keywords": [
+     "facial acting",
+     "grimace",
+     "recycled remarks",
+     "fancam"
+    ],
+    "queries": [
+     "Hamin facial acting grimace",
+     "Bamby fancam recycled remarks"
+    ]
+   },
+   "tw": {
+    "summary": "斑比稱讚河玟皺眉的表情演技，河玟卻回嘴說他的稱讚用語似乎一直在重複使用",
+    "keywords": [
+     "表情演技",
+     "皺眉",
+     "重複用語",
+     "直拍"
+    ],
+    "queries": [
+     "河玟 表情演技 皺眉",
+     "斑比 直拍 重複用語"
+    ]
+   }
+  },
+  {
+   "start": 2061,
+   "ko": "예상치 못한 표정으로 반전을 주는 하민과 멤버들을 위해 숨어 이동하는 팀워크를 감탄한다",
+   "ja": {
+    "summary": "予想外の表情で意外な魅力を見せるハミンや、ほかのメンバーのために身を隠しながら移動するチームワークに感心する",
+    "keywords": [
+     "意外な表情",
+     "チームワーク",
+     "隠れて移動",
+     "チッケム"
+    ],
+    "queries": [
+     "ハミン 意外な表情 チームワーク",
+     "バンビ チッケム 隠れて移動"
+    ]
+   },
+   "en": {
+    "summary": "They admire how Hamin surprises viewers with unexpected expressions and how the members move out of sight for one another as teamwork",
+    "keywords": [
+     "unexpected expressions",
+     "teamwork",
+     "hidden movements",
+     "fancam"
+    ],
+    "queries": [
+     "Hamin unexpected expressions teamwork",
+     "Bamby fancam hidden movements"
+    ]
+   },
+   "tw": {
+    "summary": "兩人讚賞河玟用意想不到的表情營造反差，也感嘆成員會為彼此躲著移動的團隊默契",
+    "keywords": [
+     "反差表情",
+     "團隊默契",
+     "躲著移動",
+     "直拍"
+    ],
+    "queries": [
+     "河玟 反差表情 團隊默契",
+     "斑比 直拍 躲著移動"
+    ]
+   }
+  },
+  {
+   "start": 2156,
+   "ko": "무대 중 왜 자신을 쳐다봤냐는 하민의 질문에 밤비가 하민의 표정이 궁금했다고 답한다",
+   "ja": {
+    "summary": "ステージ上でなぜ自分を見ていたのかとハミンが質問すると、バンビはそのときのハミンの表情が気になったと答える",
+    "keywords": [
+     "ステージ",
+     "視線",
+     "表情",
+     "チッケム"
+    ],
+    "queries": [
+     "ハミン ステージ 視線",
+     "バンビ チッケム 表情"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks why Bamby was looking at him during the stage, and Bamby replies that he was curious about Hamin’s expression",
+    "keywords": [
+     "stage",
+     "gaze",
+     "facial expression",
+     "fancam"
+    ],
+    "queries": [
+     "Hamin stage gaze",
+     "Bamby fancam facial expression"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問斑比為什麼表演時看著自己，斑比回答說只是好奇河玟當時會露出什麼樣的表情",
+    "keywords": [
+     "舞台",
+     "視線",
+     "表情",
+     "直拍"
+    ],
+    "queries": [
+     "河玟 舞台 視線",
+     "斑比 直拍 表情"
+    ]
+   }
+  },
+  {
+   "start": 2250,
+   "ko": "사라졌다 나타나는 구간에 대해 밤비는 햄버거를, 하민은 친친 라디오를 다녀왔다고 상황극을 한다",
+   "ja": {
+    "summary": "姿が消えてまた登場する区間について、バンビはハンバーガーを食べに、ハミンは「親しい友達」ラジオへ行ったと寸劇をする",
+    "keywords": [
+     "ハンバーガー",
+     "「親しい友達」ラジオ",
+     "寸劇",
+     "ピラミッド"
+    ],
+    "queries": [
+     "ハミン ハンバーガー 「親しい友達」ラジオ",
+     "バンビ ピラミッド 寸劇"
+    ]
+   },
+   "en": {
+    "summary": "Discussing the disappearing and reappearing section, Bamby jokes about going for a hamburger and Hamin roleplays having visited “Close Friend” radio",
+    "keywords": [
+     "hamburger",
+     "“Close Friend” radio",
+     "roleplay",
+     "pyramid"
+    ],
+    "queries": [
+     "Hamin hamburger “Close Friend” radio",
+     "Bamby pyramid roleplay"
+    ]
+   },
+   "tw": {
+    "summary": "談到舞台消失後再現身的段落，斑比開玩笑說去吃了漢堡，河玟則演起剛去親密朋友廣播的情境劇",
+    "keywords": [
+     "漢堡",
+     "親密朋友廣播",
+     "情境劇",
+     "金字塔"
+    ],
+    "queries": [
+     "河玟 漢堡 親密朋友廣播",
+     "斑比 金字塔 情境劇"
+    ]
+   }
+  },
+  {
+   "start": 2489,
+   "ko": "직캠 리뷰를 마치며 밤비가 하민의 매력을 종잡을 수 없다며 코에 닿은 하트와 브이라인을 칭찬한다",
+   "ja": {
+    "summary": "チッケム鑑賞の最後に、バンビがハミンは魅力がつかみきれない人だと言い、鼻に触れるハートとVラインを褒める",
+    "keywords": [
+     "チッケム",
+     "つかみきれない魅力",
+     "鼻ハート",
+     "Vライン"
+    ],
+    "queries": [
+     "ハミン チッケム つかみきれない魅力",
+     "バンビ Vライン 鼻ハート"
+    ]
+   },
+   "en": {
+    "summary": "Wrapping up the fancam review, Bamby says Hamin’s charm is unpredictable and praises the heart touching his nose and his V-shaped jawline",
+    "keywords": [
+     "fancam",
+     "unpredictable charm",
+     "nose heart",
+     "V-shaped jawline"
+    ],
+    "queries": [
+     "Hamin fancam unpredictable charm",
+     "Bamby V-shaped jawline nose heart"
+    ]
+   },
+   "tw": {
+    "summary": "直拍回顧結束時，斑比說河玟的魅力讓人摸不透，並稱讚愛心碰到鼻子的動作及V字下顎線",
+    "keywords": [
+     "直拍",
+     "摸不透的魅力",
+     "鼻子愛心",
+     "V字下顎線"
+    ],
+    "queries": [
+     "河玟 直拍 摸不透的魅力",
+     "斑比 V字下顎線 鼻子愛心"
+    ]
+   }
+  },
+  {
+   "start": 2592,
+   "ko": "릴레이 댄스를 보며 하민이 밤비에게 많이 밟혔던 일을 언급하고 밤비가 미안해한다",
+   "ja": {
+    "summary": "リレーダンスを見ながら、ハミンがバンビに何度も足を踏まれたことを話すと、バンビが申し訳なさそうに謝る",
+    "keywords": [
+     "リレーダンス",
+     "踏まれる",
+     "あざ",
+     "謝罪"
+    ],
+    "queries": [
+     "ハミン リレーダンス 踏まれる",
+     "バンビ 謝罪 あざ"
+    ]
+   },
+   "en": {
+    "summary": "While watching the relay dance, Hamin recalls being stepped on many times by Bamby, who feels sorry and apologizes",
+    "keywords": [
+     "relay dance",
+     "stepped on",
+     "bruises",
+     "apology"
+    ],
+    "queries": [
+     "Hamin relay dance stepped on",
+     "Bamby apology bruises"
+    ]
+   },
+   "tw": {
+    "summary": "回顧接力舞蹈時，河玟提起當時被斑比踩了很多次的經過，斑比也很不好意思地道歉",
+    "keywords": [
+     "接力舞蹈",
+     "被踩",
+     "瘀青",
+     "道歉"
+    ],
+    "queries": [
+     "河玟 接力舞蹈 被踩",
+     "斑比 道歉 瘀青"
+    ]
+   }
+  },
+  {
+   "start": 2740,
+   "ko": "키 차이 때문에 통과할 때 안 숙여도 된다는 밤비와 윙크는 플리에게만 한다는 말을 나눈다",
+   "ja": {
+    "summary": "身長差のおかげで通り抜けるときにかがむ必要がないというバンビと、ウインクはPLLIにだけするという話を交わす",
+    "keywords": [
+     "身長差",
+     "かがまず通る",
+     "ウインク",
+     "リレーダンス"
+    ],
+    "queries": [
+     "ハミン 身長差 かがまず通る",
+     "バンビ リレーダンス ウインク"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says their height difference means he does not need to duck when passing underneath, and they discuss winking only at PLLI",
+    "keywords": [
+     "height difference",
+     "no ducking",
+     "wink",
+     "relay dance"
+    ],
+    "queries": [
+     "Hamin height difference no ducking",
+     "Bamby relay dance wink"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說因身高差，通過時甚至不需要彎腰，兩人也聊到只會對PLLI眨眼的說法",
+    "keywords": [
+     "身高差",
+     "不需彎腰",
+     "眨眼",
+     "接力舞蹈"
+    ],
+    "queries": [
+     "河玟 身高差 不需彎腰",
+     "斑比 接力舞蹈 眨眼"
+    ]
+   }
+  },
+  {
+   "start": 2816,
+   "ko": "밤비가 허벅지가 단단한 하민에게만 안기듯 앉을 수 있고 예준은 안 닿는다고 비하인드를 푼다",
+   "ja": {
+    "summary": "バンビが太ももがしっかりしたハミンにだけ抱かれるように座れ、イェジュンでは届かないという振付の裏側を語る",
+    "keywords": [
+     "太もも",
+     "振付",
+     "座る動き",
+     "信頼"
+    ],
+    "queries": [
+     "ハミン 太もも 振付",
+     "バンビ 信頼 座る動き"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains he can sit as if being held only with Hamin’s sturdy thighs supporting him, whereas he cannot reach Yejun’s",
+    "keywords": [
+     "thighs",
+     "choreography",
+     "sitting move",
+     "trust"
+    ],
+    "queries": [
+     "Hamin thighs choreography",
+     "Bamby trust sitting move"
+    ]
+   },
+   "tw": {
+    "summary": "斑比透露只有河玟的大腿夠結實，能讓他像被抱著般坐上去，藝俊的大腿則搆不到",
+    "keywords": [
+     "大腿",
+     "編舞",
+     "坐下動作",
+     "信任"
+    ],
+    "queries": [
+     "河玟 大腿 編舞",
+     "斑比 信任 坐下動作"
+    ]
+   }
+  },
+  {
+   "start": 2877,
+   "ko": "하민이 밤비를 생각하며 짠 안무 의도를 설명하고 예준의 1차원적인 순수한 표현력을 칭찬한다",
+   "ja": {
+    "summary": "ハミンがバンビを思い浮かべて作った振付の意図を説明し、イェジュンの素直で直線的な表現力も褒める",
+    "keywords": [
+     "振付制作",
+     "表現力",
+     "素直な表現",
+     "振付の意図"
+    ],
+    "queries": [
+     "ハミン 振付制作 表現力",
+     "バンビ 振付の意図 素直な表現"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains his intentions when making choreography with Bamby in mind, and praises Yejun’s straightforward and pure way of expressing things",
+    "keywords": [
+     "choreography creation",
+     "expressiveness",
+     "straightforward interpretation",
+     "choreographic intent"
+    ],
+    "queries": [
+     "Hamin choreography creation expressiveness",
+     "Bamby choreographic intent straightforward interpretation"
+    ]
+   },
+   "tw": {
+    "summary": "河玟解釋自己想著斑比來編舞的用意，也稱讚藝俊單純又直接的表現方式",
+    "keywords": [
+     "編舞創作",
+     "表現力",
+     "單純詮釋",
+     "編舞用意"
+    ],
+    "queries": [
+     "河玟 編舞創作 表現力",
+     "斑比 編舞用意 單純詮釋"
+    ]
+   }
+  },
+  {
+   "start": 3020,
+   "ko": "은호를 생각하며 짠 안무와 불의 가장 뜨거운 파란색을 비유한 하민의 시적인 표현을 밤비가 극찬한다",
+   "ja": {
+    "summary": "ウノをイメージした振付や、最も熱い炎の青色にたとえたハミンの詩的な表現を、バンビが絶賛する",
+    "keywords": [
+     "振付制作",
+     "青い炎",
+     "最も熱い色",
+     "詩的表現"
+    ],
+    "queries": [
+     "ハミン 振付制作 青い炎",
+     "バンビ 詩的表現 最も熱い色"
+    ]
+   },
+   "en": {
+    "summary": "Bamby highly praises Hamin’s choreography made with Eunho in mind and his poetic comparison to the hottest blue color of a flame",
+    "keywords": [
+     "choreography creation",
+     "blue flame",
+     "hottest color",
+     "poetic expression"
+    ],
+    "queries": [
+     "Hamin choreography creation blue flame",
+     "Bamby poetic expression hottest color"
+    ]
+   },
+   "tw": {
+    "summary": "斑比大力稱讚河玟以銀虎為靈感編的舞，以及將火焰最熱的藍色融入其中的詩意比喻",
+    "keywords": [
+     "編舞創作",
+     "藍色火焰",
+     "最熱顏色",
+     "詩意表達"
+    ],
+    "queries": [
+     "河玟 編舞創作 藍色火焰",
+     "斑比 詩意表達 最熱顏色"
+    ]
+   }
+  },
+  {
+   "start": 3105,
+   "ko": "예준의 춤 실력이 늘었다고 칭찬하고 허리를 뒤로 접어 일어나는 코어 힘에 감탄한다",
+   "ja": {
+    "summary": "イェジュンのダンスの実力が伸びたと褒め、腰を後ろに反らした状態から起き上がる体幹の強さに感心する",
+    "keywords": [
+     "ダンスの成長",
+     "体幹",
+     "腰を反らす",
+     "柔軟性"
+    ],
+    "queries": [
+     "ハミン ダンスの成長 体幹",
+     "バンビ 柔軟性 腰を反らす"
+    ]
+   },
+   "en": {
+    "summary": "They praise Yejun’s improved dancing skills and marvel at his core strength, which allows him to rise after bending his waist backward",
+    "keywords": [
+     "dance improvement",
+     "core strength",
+     "backbend",
+     "flexibility"
+    ],
+    "queries": [
+     "Hamin dance improvement core strength",
+     "Bamby flexibility backbend"
+    ]
+   },
+   "tw": {
+    "summary": "兩人稱讚藝俊的舞蹈實力進步，還感嘆他腰部向後彎折後仍能起身的核心力量",
+    "keywords": [
+     "舞蹈進步",
+     "核心力量",
+     "後彎",
+     "柔軟度"
+    ],
+    "queries": [
+     "河玟 舞蹈進步 核心力量",
+     "斑比 柔軟度 後彎"
+    ]
+   }
+  },
+  {
+   "start": 3257,
+   "ko": "에펠타워 안무를 피사의 사탑이라고 놀리고 혼자 바나나 껍질 아이템전을 했다며 장난친다",
+   "ja": {
+    "summary": "エッフェル塔の振付がピサの斜塔のようだとからかい、バナナの皮で一人だけアイテム戦をしていたと冗談を言う",
+    "keywords": [
+     "エッフェル塔",
+     "ピサの斜塔",
+     "バナナの皮",
+     "アイテム戦"
+    ],
+    "queries": [
+     "ハミン エッフェル塔 ピサの斜塔",
+     "バンビ アイテム戦 バナナの皮"
+    ]
+   },
+   "en": {
+    "summary": "They tease the Eiffel Tower choreography for resembling the Leaning Tower of Pisa and joke that someone played an item race alone with banana peels",
+    "keywords": [
+     "Eiffel Tower",
+     "Leaning Tower of Pisa",
+     "banana peel",
+     "item race"
+    ],
+    "queries": [
+     "Hamin Eiffel Tower Leaning Tower of Pisa",
+     "Bamby item race banana peel"
+    ]
+   },
+   "tw": {
+    "summary": "兩人吐槽艾菲爾鐵塔的舞步像比薩斜塔，還開玩笑說有人自己玩了香蕉皮道具賽",
+    "keywords": [
+     "艾菲爾鐵塔",
+     "比薩斜塔",
+     "香蕉皮",
+     "道具賽"
+    ],
+    "queries": [
+     "河玟 艾菲爾鐵塔 比薩斜塔",
+     "斑比 道具賽 香蕉皮"
+    ]
+   }
+  },
+  {
+   "start": 3383,
+   "ko": "은호의 골반 안무와 38.9%의 절제된 파워풀, 회색 양말 디테일을 짚으며 칭찬한다",
+   "ja": {
+    "summary": "ウノの骨盤を動かす振付と38.9%に抑えたパワフルさ、グレーの靴下という細部に注目して褒める",
+    "keywords": [
+     "骨盤の振付",
+     "38.9%",
+     "抑えたパワー",
+     "グレーの靴下"
+    ],
+    "queries": [
+     "ハミン 骨盤の振付 38.9%",
+     "バンビ グレーの靴下 抑えたパワー"
+    ]
+   },
+   "en": {
+    "summary": "They praise Eunho’s pelvic choreography, his restrained 38.9% level of power, and even point out the small detail of his gray socks",
+    "keywords": [
+     "pelvic choreography",
+     "38.9%",
+     "restrained power",
+     "gray socks"
+    ],
+    "queries": [
+     "Hamin pelvic choreography 38.9%",
+     "Bamby gray socks restrained power"
+    ]
+   },
+   "tw": {
+    "summary": "兩人稱讚銀虎的骨盆舞步和克制在38.9%的力量感，也注意到灰色襪子的細節",
+    "keywords": [
+     "骨盆舞步",
+     "38.9%",
+     "克制力量",
+     "灰色襪子"
+    ],
+    "queries": [
+     "河玟 骨盆舞步 38.9%",
+     "斑比 灰色襪子 克制力量"
+    ]
+   }
+  },
+  {
+   "start": 3524,
+   "ko": "다섯 명이 함께할 때가 가장 멋있다며 콘서트 퍼포먼스와 동선을 둘이 열심히 준비 중이라고 전한다",
+   "ja": {
+    "summary": "5人で一緒にいるときが一番格好いいと話し、二人がコンサートでのパフォーマンスと動線を一生懸命準備していると伝える",
+    "keywords": [
+     "5人のパフォーマンス",
+     "コンサート",
+     "動線",
+     "準備"
+    ],
+    "queries": [
+     "ハミン 5人のパフォーマンス コンサート",
+     "バンビ 準備 動線"
+    ]
+   },
+   "en": {
+    "summary": "They say the group looks coolest when all five are together and that the two are working hard preparing concert performances and stage routes",
+    "keywords": [
+     "five members",
+     "concert performance",
+     "stage routes",
+     "preparation"
+    ],
+    "queries": [
+     "Hamin five members concert performance",
+     "Bamby preparation stage routes"
+    ]
+   },
+   "tw": {
+    "summary": "兩人說五位成員一起表演時最帥，並透露他們正努力準備演唱會的表演內容及舞台走位",
+    "keywords": [
+     "五人合體",
+     "演唱會表演",
+     "舞台走位",
+     "準備"
+    ],
+    "queries": [
+     "河玟 五人合體 演唱會表演",
+     "斑比 準備 舞台走位"
+    ]
+   }
+  },
+  {
+   "start": 3616,
+   "ko": "멤버들이 안무를 다 외워오면 밤비와 하민이 또 수정해서 노아가 힘들어했던 연습 일화를 푼다",
+   "ja": {
+    "summary": "メンバーが振付を全部覚えてくるとバンビとハミンがまた変更するため、ノアが苦労していた練習の話をする",
+    "keywords": [
+     "振付変更",
+     "練習",
+     "振付暗記",
+     "修正"
+    ],
+    "queries": [
+     "ハミン 振付変更 練習",
+     "バンビ 修正 振付暗記"
+    ]
+   },
+   "en": {
+    "summary": "They recall Noah struggling in rehearsals because whenever the members finished memorizing the choreography, Bamby and Hamin would change it again",
+    "keywords": [
+     "choreography revisions",
+     "rehearsal",
+     "memorizing choreography",
+     "changes"
+    ],
+    "queries": [
+     "Hamin choreography revisions rehearsal",
+     "Bamby changes memorizing choreography"
+    ]
+   },
+   "tw": {
+    "summary": "兩人分享練習時的經過，每當成員已背熟編舞，斑比和河玟又會修改，讓諾亞練得很辛苦",
+    "keywords": [
+     "修改編舞",
+     "練習",
+     "背熟編舞",
+     "修正"
+    ],
+    "queries": [
+     "河玟 修改編舞 練習",
+     "斑比 修正 背熟編舞"
+    ]
+   }
+  },
+  {
+   "start": 3730,
+   "ko": "댄라즈가 웨이브 오브 러브 대신 버추얼 아이돌 챌린지 안무를 알려주겠다고 선언한다",
+   "ja": {
+    "summary": "ダンラズがWAY 4 LUVのチャレンジは難しいため、代わりにVirtual Idolのチャレンジ振付を教えると宣言する",
+    "keywords": [
+     "ダンラズ",
+     "WAY 4 LUV",
+     "Virtual Idol",
+     "ダンス講座"
+    ],
+    "queries": [
+     "ハミン ダンラズ WAY 4 LUV",
+     "バンビ ダンス講座 Virtual Idol"
+    ]
+   },
+   "en": {
+    "summary": "Danlaz decide that the WAY 4 LUV challenge is difficult and announce they will teach the Virtual Idol challenge choreography instead",
+    "keywords": [
+     "Danlaz",
+     "WAY 4 LUV",
+     "Virtual Idol",
+     "dance tutorial"
+    ],
+    "queries": [
+     "Hamin Danlaz WAY 4 LUV",
+     "Bamby dance tutorial Virtual Idol"
+    ]
+   },
+   "tw": {
+    "summary": "Danlaz表示WAY 4 LUV舞蹈挑戰難度較高，因此宣布改教Virtual Idol的挑戰舞步",
+    "keywords": [
+     "Danlaz",
+     "WAY 4 LUV",
+     "Virtual Idol",
+     "舞蹈教學"
+    ],
+    "queries": [
+     "河玟 Danlaz WAY 4 LUV",
+     "斑比 舞蹈教學 Virtual Idol"
+    ]
+   }
+  },
+  {
+   "start": 3926,
+   "ko": "하민이 버추얼 아이돌 안무를 가르치다 몸에서 나는 소리와 빠른 진도에 밤비가 엉덩이가 탈출한다고 외친다",
+   "ja": {
+    "summary": "ハミンがVirtual Idolの振付を教える途中、関節の音やハイペースの進度にバンビが「お尻が脱出する」と叫ぶ",
+    "keywords": [
+     "Virtual Idol",
+     "振付講座",
+     "体から鳴る音",
+     "お尻が脱出"
+    ],
+    "queries": [
+     "ハミン Virtual Idol 振付講座",
+     "バンビ お尻が脱出 体から鳴る音"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches Virtual Idol choreography, and Bamby reacts to body noises and the fast pace by shouting that his butt is escaping",
+    "keywords": [
+     "Virtual Idol",
+     "choreography lesson",
+     "body noises",
+     "escaping butt"
+    ],
+    "queries": [
+     "Hamin Virtual Idol choreography lesson",
+     "Bamby escaping butt body noises"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教授Virtual Idol舞步時，因身體發出聲音又進度很快，斑比大喊自己的屁股要逃走了",
+    "keywords": [
+     "Virtual Idol",
+     "舞蹈教學",
+     "身體聲音",
+     "屁股逃走"
+    ],
+    "queries": [
+     "河玟 Virtual Idol 舞蹈教學",
+     "斑比 屁股逃走 身體聲音"
+    ]
+   }
+  },
+  {
+   "start": 4153,
+   "ko": "버추얼 아이돌 후렴 포인트 동작을 음악에 맞춰 시연하며 박자만 맞으면 된다고 설명한다",
+   "ja": {
+    "summary": "Virtual Idolのサビのポイントとなる動きを音楽に合わせて実演し、各自のスタイルで拍子さえ合えばいいと説明する",
+    "keywords": [
+     "Virtual Idol",
+     "サビ",
+     "ポイント振付",
+     "拍子"
+    ],
+    "queries": [
+     "ハミン Virtual Idol サビ",
+     "バンビ 拍子 ポイント振付"
+    ]
+   },
+   "en": {
+    "summary": "They demonstrate the key chorus moves of Virtual Idol to music, explaining that dancers can use their own style as long as the beat matches",
+    "keywords": [
+     "Virtual Idol",
+     "chorus",
+     "key moves",
+     "beat"
+    ],
+    "queries": [
+     "Hamin Virtual Idol chorus",
+     "Bamby beat key moves"
+    ]
+   },
+   "tw": {
+    "summary": "兩人配合音樂示範Virtual Idol副歌的重點動作，說明可以用自己的風格跳，只要對上節拍即可",
+    "keywords": [
+     "Virtual Idol",
+     "副歌",
+     "重點舞步",
+     "節拍"
+    ],
+    "queries": [
+     "河玟 Virtual Idol 副歌",
+     "斑比 節拍 重點舞步"
+    ]
+   }
+  },
+  {
+   "start": 4385,
+   "ko": "각자만의 색깔로 버추얼 아이돌 챌린지를 추며 작은 버전과 달려라 봉구 버전을 선보인다",
+   "ja": {
+    "summary": "それぞれの個性を活かしてVirtual Idolのチャレンジを踊り、動きを小さくした版や走れボング版も披露する",
+    "keywords": [
+     "Virtual Idol",
+     "小さい動き版",
+     "走れ版",
+     "フリースタイル"
+    ],
+    "queries": [
+     "ハミン Virtual Idol 小さい動き版",
+     "バンビ フリースタイル 走れ版"
+    ]
+   },
+   "en": {
+    "summary": "They dance the Virtual Idol challenge in their individual styles, including a smaller movement version and a “Run Bonggu” version",
+    "keywords": [
+     "Virtual Idol",
+     "smaller movement version",
+     "running version",
+     "freestyle"
+    ],
+    "queries": [
+     "Hamin Virtual Idol smaller movement version",
+     "Bamby freestyle running version"
+    ]
+   },
+   "tw": {
+    "summary": "兩人用各自風格跳Virtual Idol挑戰舞蹈，還展示小動作版本及「奔跑吧Bonggu」版本",
+    "keywords": [
+     "Virtual Idol",
+     "小動作版",
+     "奔跑版",
+     "自由風格"
+    ],
+    "queries": [
+     "河玟 Virtual Idol 小動作版",
+     "斑比 自由風格 奔跑版"
+    ]
+   }
+  },
+  {
+   "start": 4603,
+   "ko": "댄라즈가 뉴스쿨과 올드스쿨 챌린지 영상을 보고 각자 파트를 나눠 안무를 따기 시작한다",
+   "ja": {
+    "summary": "ダンラズがニュースクール対オールドスクールのチャレンジ動画を鑑賞し、担当パートを分けて実際に振付を覚え始める",
+    "keywords": [
+     "ニュースクール",
+     "オールドスクール",
+     "ダンラズ",
+     "振付を覚える"
+    ],
+    "queries": [
+     "ハミン ニュースクール オールドスクール",
+     "バンビ 振付を覚える ダンラズ"
+    ]
+   },
+   "en": {
+    "summary": "Danlaz watch the new school versus old school dance challenge video, divide the parts between them, and start learning the choreography",
+    "keywords": [
+     "new school",
+     "old school",
+     "Danlaz",
+     "learning choreography"
+    ],
+    "queries": [
+     "Hamin new school old school",
+     "Bamby learning choreography Danlaz"
+    ]
+   },
+   "tw": {
+    "summary": "Danlaz觀看新派對上舊派的舞蹈挑戰影片，兩人分配各自段落後開始學習舞步",
+    "keywords": [
+     "新派舞蹈",
+     "舊派舞蹈",
+     "Danlaz",
+     "學舞步"
+    ],
+    "queries": [
+     "河玟 新派舞蹈 舊派舞蹈",
+     "斑比 學舞步 Danlaz"
+    ]
+   }
+  },
+  {
+   "start": 4941,
+   "ko": "리허설부터 38.9%, 48.9%, 88.9%로 강도를 올리며 뉴스쿨과 올드스쿨 챌린지를 맞춰본다",
+   "ja": {
+    "summary": "リハーサルから38.9%、48.9%、88.9%へと強度を上げながら、ニュースクールとオールドスクールの振付を合わせる",
+    "keywords": [
+     "リハーサル",
+     "38.9%",
+     "48.9%",
+     "88.9%",
+     "ニュースクール",
+     "オールドスクール"
+    ],
+    "queries": [
+     "ハミン リハーサル 38.9%",
+     "バンビ オールドスクール ニュースクール"
+    ]
+   },
+   "en": {
+    "summary": "During rehearsal, they increase the intensity from 38.9% to 48.9% and then 88.9% while practicing the new school and old school challenge together",
+    "keywords": [
+     "rehearsal",
+     "38.9%",
+     "48.9%",
+     "88.9%",
+     "new school",
+     "old school"
+    ],
+    "queries": [
+     "Hamin rehearsal 38.9%",
+     "Bamby old school new school"
+    ]
+   },
+   "tw": {
+    "summary": "兩人在彩排中依序將力道從38.9%提高到48.9%、88.9%，一起磨合新派與舊派挑戰舞步",
+    "keywords": [
+     "彩排",
+     "38.9%",
+     "48.9%",
+     "88.9%",
+     "新派",
+     "舊派"
+    ],
+    "queries": [
+     "河玟 彩排 38.9%",
+     "斑比 舊派 新派"
+    ]
+   }
+  },
+  {
+   "start": 5207,
+   "ko": "뉴스쿨과 올드스쿨의 차이를 이야기하고 파트를 서로 바꿔서 추기로 결정한다",
+   "ja": {
+    "summary": "ニュースクールとオールドスクールの動きやグルーヴの違いについて話し合い、担当していたパートを交換して踊ることにする",
+    "keywords": [
+     "ニュースクール",
+     "オールドスクール",
+     "パート交換",
+     "グルーヴ"
+    ],
+    "queries": [
+     "ハミン ニュースクール オールドスクール",
+     "バンビ グルーヴ パート交換"
+    ]
+   },
+   "en": {
+    "summary": "They discuss the differences in groove and movement between new school and old school dancing, then decide to switch their assigned parts",
+    "keywords": [
+     "new school",
+     "old school",
+     "part switch",
+     "groove"
+    ],
+    "queries": [
+     "Hamin new school old school",
+     "Bamby groove part switch"
+    ]
+   },
+   "tw": {
+    "summary": "兩人討論新派和舊派舞蹈的律動與動作差異，最後決定互換各自負責的段落來跳",
+    "keywords": [
+     "新派",
+     "舊派",
+     "互換段落",
+     "律動"
+    ],
+    "queries": [
+     "河玟 新派 舊派",
+     "斑比 律動 互換段落"
+    ]
+   }
+  },
+  {
+   "start": 5631,
+   "ko": "파트를 바꿔서 춰본 뒤 붐뱁과 트랩 같다며 즐거워하고 반대로 한 게 더 잘 맞는다는 반응을 본다",
+   "ja": {
+    "summary": "パートを交換して踊るとブーンバップとトラップのようだと楽しみ、逆にしたほうが合っているという反応を見る",
+    "keywords": [
+     "ブーンバップ",
+     "トラップ",
+     "パート交換",
+     "好評"
+    ],
+    "queries": [
+     "ハミン ブーンバップ トラップ",
+     "バンビ 好評 パート交換"
+    ]
+   },
+   "en": {
+    "summary": "After switching dance parts, they enjoy the contrast between boom bap and trap and notice feedback saying the reversed roles suit them better",
+    "keywords": [
+     "boom bap",
+     "trap",
+     "part switch",
+     "positive feedback"
+    ],
+    "queries": [
+     "Hamin boom bap trap",
+     "Bamby positive feedback part switch"
+    ]
+   },
+   "tw": {
+    "summary": "互換段落跳完後，兩人覺得像Boom Bap和Trap般有趣，也看到觀眾說交換後更適合的反應",
+    "keywords": [
+     "Boom Bap",
+     "Trap",
+     "互換段落",
+     "好評"
+    ],
+    "queries": [
+     "河玟 Boom Bap Trap",
+     "斑比 好評 互換段落"
+    ]
+   }
+  },
+  {
+   "start": 5757,
+   "ko": "오빠라고 부르는 댓글에 반응하지 않겠다며 티격태격한 뒤 흑백영화 같은 배경을 적용한다",
+   "ja": {
+    "summary": "オッパというコメントには反応しないと言って二人で言い合ったあと、白黒映画のような背景をダンス画面に適用する",
+    "keywords": [
+     "オッパコメント",
+     "反応しない",
+     "白黒映画",
+     "背景"
+    ],
+    "queries": [
+     "ハミン オッパコメント 反応しない",
+     "バンビ 背景 白黒映画"
+    ]
+   },
+   "en": {
+    "summary": "They bicker about not responding to comments calling them older brothers, then apply a black-and-white movie-style background to their dance screen",
+    "keywords": [
+     "older brother comments",
+     "no response",
+     "black-and-white film",
+     "background"
+    ],
+    "queries": [
+     "Hamin older brother comments no response",
+     "Bamby background black-and-white film"
+    ]
+   },
+   "tw": {
+    "summary": "兩人說不會理會叫哥哥的留言而互相鬥嘴，隨後將舞蹈畫面套用成黑白電影般的背景",
+    "keywords": [
+     "哥哥留言",
+     "不回應",
+     "黑白電影",
+     "背景"
+    ],
+    "queries": [
+     "河玟 哥哥留言 不回應",
+     "斑比 背景 黑白電影"
+    ]
+   }
+  },
+  {
+   "start": 5861,
+   "ko": "손이 안 맞고 박자가 틀리기도 했지만 재도전 끝에 챌린지를 성공적으로 마친다",
+   "ja": {
+    "summary": "手の動きが合わなかったり拍子を間違えたりしたものの、再挑戦するうちにダンスチャレンジを無事に成功させる",
+    "keywords": [
+     "ニュースクール",
+     "ダンスチャレンジ",
+     "手の動き",
+     "拍子",
+     "再挑戦"
+    ],
+    "queries": [
+     "ハミン ニュースクール ダンスチャレンジ",
+     "バンビ 再挑戦 拍子"
+    ]
+   },
+   "en": {
+    "summary": "Although their hand movements fail to match and they miss the beat sometimes, they successfully complete the dance challenge after trying again",
+    "keywords": [
+     "new school",
+     "dance challenge",
+     "hand movements",
+     "beat",
+     "retry"
+    ],
+    "queries": [
+     "Hamin new school dance challenge",
+     "Bamby retry beat"
+    ]
+   },
+   "tw": {
+    "summary": "雖然兩人的手部動作對不上，有時還跳錯節拍，但經過重新挑戰後成功完成這次舞蹈",
+    "keywords": [
+     "新派",
+     "舞蹈挑戰",
+     "手部動作",
+     "節拍",
+     "重試"
+    ],
+    "queries": [
+     "河玟 新派 舞蹈挑戰",
+     "斑比 重試 節拍"
+    ]
+   }
+  },
+  {
+   "start": 6095,
+   "ko": "라스봉이 나왔으니 기다릴게 응원법이 없다며 즉흥으로 아이디어를 스케치해보기로 한다",
+   "ja": {
+    "summary": "ペンライトのラスボンが公開されたのに「待ってるね」の応援方法がまだないと気づき、その場でアイデアを考えることにする",
+    "keywords": [
+     "ラスボン",
+     "待ってるね",
+     "応援方法",
+     "即興制作"
+    ],
+    "queries": [
+     "ハミン ラスボン 待ってるね",
+     "バンビ 即興制作 応援方法"
+    ]
+   },
+   "en": {
+    "summary": "With Lasbong revealed, they realize Wait for you still has no fan chant and decide to sketch out ideas spontaneously",
+    "keywords": [
+     "Lasbong",
+     "Wait for you",
+     "fan chant",
+     "improvised planning"
+    ],
+    "queries": [
+     "Hamin Lasbong Wait for you",
+     "Bamby improvised planning fan chant"
+    ]
+   },
+   "tw": {
+    "summary": "兩人發現Lasbong已經公開，但〈等你〉仍沒有應援口號，於是決定即興構思應援方式",
+    "keywords": [
+     "Lasbong",
+     "等你",
+     "應援口號",
+     "即興構思"
+    ],
+    "queries": [
+     "河玟 Lasbong 等你",
+     "斑比 即興構思 應援口號"
+    ]
+   }
+  },
+  {
+   "start": 6465,
+   "ko": "곡 초반의 오 뭐야 추임새를 바퀴벌레 본 느낌 말고 집중되게 넣자며 첫 포인트를 잡는다",
+   "ja": {
+    "summary": "曲の冒頭に「え、何？」の掛け声を入れる際、ゴキブリを見たような感じではなく注意を引けるように最初のポイントを決める",
+    "keywords": [
+     "曲の冒頭",
+     "え何",
+     "ゴキブリ",
+     "応援方法"
+    ],
+    "queries": [
+     "ハミン 曲の冒頭 え何",
+     "バンビ 応援方法 ゴキブリ"
+    ]
+   },
+   "en": {
+    "summary": "They set the first fan chant cue, saying the opening “Oh, what?” should catch attention rather than sound like someone saw a cockroach",
+    "keywords": [
+     "song opening",
+     "Oh what",
+     "cockroach",
+     "fan chant"
+    ],
+    "queries": [
+     "Hamin song opening Oh what",
+     "Bamby fan chant cockroach"
+    ]
+   },
+   "tw": {
+    "summary": "兩人訂出第一個應援重點，討論曲子開頭的「喔，什麼？」喊聲要讓人集中注意力，而不是像看見蟑螂",
+    "keywords": [
+     "歌曲開頭",
+     "喔什麼",
+     "蟑螂",
+     "應援口號"
+    ],
+    "queries": [
+     "河玟 歌曲開頭 喔什麼",
+     "斑比 應援口號 蟑螂"
+    ]
+   }
+  },
+  {
+   "start": 6820,
+   "ko": "가자 추임새를 넣기로 하고 멤버 이름 대신 플리가 하고 싶은 말을 낭독하는 응원법을 제안한다",
+   "ja": {
+    "summary": "勢いのある掛け声を入れることに決め、メンバーの名前を唱える代わりにPLLIが伝えたいことを朗読する応援方法を提案する",
+    "keywords": [
+     "掛け声",
+     "レッツゴー",
+     "PLLI朗読",
+     "応援方法"
+    ],
+    "queries": [
+     "ハミン 掛け声 レッツゴー",
+     "バンビ 応援方法 PLLI朗読"
+    ]
+   },
+   "en": {
+    "summary": "They decide on an energetic let’s go shout and suggest fans recite whatever PLLI want to say instead of chanting the members’ names",
+    "keywords": [
+     "energetic shout",
+     "let’s go",
+     "PLLI recitation",
+     "fan chant"
+    ],
+    "queries": [
+     "Hamin energetic shout let’s go",
+     "Bamby fan chant PLLI recitation"
+    ]
+   },
+   "tw": {
+    "summary": "兩人決定加入有氣勢的出發喊聲，並提議不要喊成員名字，而讓PLLI朗讀想對成員說的話",
+    "keywords": [
+     "喊聲",
+     "出發",
+     "PLLI朗讀",
+     "應援口號"
+    ],
+    "queries": [
+     "河玟 喊聲 出發",
+     "斑比 應援口號 PLLI朗讀"
+    ]
+   }
+  },
+  {
+   "start": 6914,
+   "ko": "얘들아 안녕 나는 플리야로 시작하는 답가 형식의 응원법 멘트를 함께 만든다",
+   "ja": {
+    "summary": "「みんなこんにちは、私はPLLIだよ」から始まる、曲への返事のような形の応援メッセージを二人で考えて作る",
+    "keywords": [
+     "返歌",
+     "応援メッセージ",
+     "PLLI",
+     "歌詞作り"
+    ],
+    "queries": [
+     "ハミン 返歌 応援メッセージ",
+     "バンビ 歌詞作り PLLI"
+    ]
+   },
+   "en": {
+    "summary": "They work together on a reply-song style fan chant, beginning with “Hey guys, I’m PLLI” as a greeting to the members",
+    "keywords": [
+     "reply song",
+     "fan chant message",
+     "PLLI",
+     "writing"
+    ],
+    "queries": [
+     "Hamin reply song fan chant message",
+     "Bamby writing PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "兩人一起創作回應歌曲形式的應援詞，以「孩子們好，我是PLLI」作為應援的開頭",
+    "keywords": [
+     "回應歌曲",
+     "應援詞",
+     "PLLI",
+     "創作"
+    ],
+    "queries": [
+     "河玟 回應歌曲 應援詞",
+     "斑比 創作 PLLI"
+    ]
+   }
+  },
+  {
+   "start": 7120,
+   "ko": "음악에 맞춰 만든 답가 응원법을 연습하며 레이백으로 박자를 타라고 조율한다",
+   "ja": {
+    "summary": "音楽に合わせて作った返歌形式の応援メッセージを練習し、レイドバックで少し後ろに拍子を取るように調整する",
+    "keywords": [
+     "返歌",
+     "応援練習",
+     "レイドバック",
+     "拍子"
+    ],
+    "queries": [
+     "ハミン 返歌 応援練習",
+     "バンビ 拍子 レイドバック"
+    ]
+   },
+   "en": {
+    "summary": "They practice the reply-song fan chant they wrote to music and adjust its delivery, asking fans to use a laid-back rhythmic feel",
+    "keywords": [
+     "reply song",
+     "fan chant practice",
+     "laid-back rhythm",
+     "beat"
+    ],
+    "queries": [
+     "Hamin reply song fan chant practice",
+     "Bamby beat laid-back rhythm"
+    ]
+   },
+   "tw": {
+    "summary": "兩人配著音樂練習創作的回應歌曲式應援詞，調整節奏時請大家用layback稍微落後節拍的方式喊",
+    "keywords": [
+     "回應歌曲",
+     "應援練習",
+     "layback",
+     "節拍"
+    ],
+    "queries": [
+     "河玟 回應歌曲 應援練習",
+     "斑比 節拍 layback"
+    ]
+   }
+  },
+  {
+   "start": 7224,
+   "ko": "완성한 기다릴게 응원법을 처음부터 끝까지 음악과 함께 총정리해 부른다",
+   "ja": {
+    "summary": "完成した「待ってるね」の応援方法を、曲の最初から最後まで音楽と合わせて通しで歌い、全体をおさらいする",
+    "keywords": [
+     "待ってるね",
+     "応援方法完成",
+     "通し練習",
+     "音楽"
+    ],
+    "queries": [
+     "ハミン 待ってるね 応援方法完成",
+     "バンビ 音楽 通し練習"
+    ]
+   },
+   "en": {
+    "summary": "They review the completed Wait for you fan chant in full, singing it along with the music from beginning to end",
+    "keywords": [
+     "Wait for you",
+     "completed fan chant",
+     "full run-through",
+     "music"
+    ],
+    "queries": [
+     "Hamin Wait for you completed fan chant",
+     "Bamby music full run-through"
+    ]
+   },
+   "tw": {
+    "summary": "兩人將完成的〈等你〉應援口號從頭到尾配合音樂一起喊唱，完整複習一次所有段落",
+    "keywords": [
+     "等你",
+     "應援完成",
+     "完整練習",
+     "音樂"
+    ],
+    "queries": [
+     "河玟 等你 應援完成",
+     "斑比 音樂 完整練習"
+    ]
+   }
+  },
+  {
+   "start": 7570,
+   "ko": "엔딩곡으로 뉴스쿨 버추얼 아이돌을 선정해 우리가 맵다며 신나게 부르고 춤춘다",
+   "ja": {
+    "summary": "エンディング曲にニュースクール版のVirtual Idolを選び、自分たちは辛口だと盛り上がりながら歌って踊る",
+    "keywords": [
+     "Virtual Idol",
+     "ニュースクール",
+     "エンディング曲",
+     "辛口"
+    ],
+    "queries": [
+     "ハミン Virtual Idol ニュースクール",
+     "バンビ 辛口 エンディング曲"
+    ]
+   },
+   "en": {
+    "summary": "They choose the new school version of Virtual Idol as the closing song and excitedly sing and dance, joking that they are spicy",
+    "keywords": [
+     "Virtual Idol",
+     "new school",
+     "closing song",
+     "spicy style"
+    ],
+    "queries": [
+     "Hamin Virtual Idol new school",
+     "Bamby spicy style closing song"
+    ]
+   },
+   "tw": {
+    "summary": "兩人選擇新派版Virtual Idol當結尾歌曲，興奮地邊唱邊跳，還開玩笑說自己很辣",
+    "keywords": [
+     "Virtual Idol",
+     "新派",
+     "結尾歌曲",
+     "辣味風格"
+    ],
+    "queries": [
+     "河玟 Virtual Idol 新派",
+     "斑比 辣味風格 結尾歌曲"
+    ]
+   }
+  },
+  {
+   "start": 7619,
+   "ko": "버추얼 아이돌을 끝까지 따라 부르며 마지막 인사를 건네고 방송을 마무리한다",
+   "ja": {
+    "summary": "Virtual Idolを最後まで一緒に口ずさみながら、ファンにおやすみなさいと最後の挨拶をして配信を締めくくる",
+    "keywords": [
+     "Virtual Idol",
+     "合唱",
+     "おやすみ",
+     "エンディング"
+    ],
+    "queries": [
+     "ハミン Virtual Idol 合唱",
+     "バンビ エンディング おやすみ"
+    ]
+   },
+   "en": {
+    "summary": "They sing along to Virtual Idol through the end of the track, give fans a final goodnight greeting, and conclude the livestream",
+    "keywords": [
+     "Virtual Idol",
+     "sing-along",
+     "good night",
+     "closing"
+    ],
+    "queries": [
+     "Hamin Virtual Idol sing-along",
+     "Bamby closing good night"
+    ]
+   },
+   "tw": {
+    "summary": "兩人一路跟唱Virtual Idol到最後，向粉絲道晚安並送上最後的問候，為這場直播畫下句點",
+    "keywords": [
+     "Virtual Idol",
+     "跟唱",
+     "晚安",
+     "結尾"
+    ],
+    "queries": [
+     "河玟 Virtual Idol 跟唱",
+     "斑比 結尾 晚安"
+    ]
+   }
+  }
+ ]
+}
