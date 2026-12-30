@@ -3,6 +3,993 @@
  "date": "2026-01-12",
  "episodes": [
   {
+   "start": 278,
+   "ko": "쁜라인이 월요병을 퇴치하러 왔다며 달콤 멘트를 시도하지만 노아는 달콤과 거리가 멀다 하고 밤비는 자신은 새콤이라고 한다",
+   "ja": {
+    "summary": "プンラインが月曜病を退治しに来たと言い甘いコメントを試みるが、ノアは甘さとは遠いと言いバンビは自分は甘酸っぱいと言う",
+    "keywords": [
+     "月曜病",
+     "甘いコメント",
+     "甘酸っぱい",
+     "プンライン"
+    ],
+    "queries": [
+     "バンビ 月曜病",
+     "ノア 甘いコメント"
+    ]
+   },
+   "en": {
+    "summary": "The Pretty line arrives to cure the Monday blues with sweet lines, but Noah says he’s far from sweet while Bamby calls himself sour-sweet",
+    "keywords": [
+     "Monday blues",
+     "sweet line",
+     "sour",
+     "Pretty line"
+    ],
+    "queries": [
+     "Bamby Monday blues",
+     "Noah sweet line"
+    ]
+   },
+   "tw": {
+    "summary": "漂亮line說要來擊退星期一症候群並試著說甜言蜜語，但諾亞說自己離甜很遠，斑比則說自己是酸的",
+    "keywords": [
+     "星期一症候群",
+     "甜言蜜語",
+     "酸",
+     "漂亮line"
+    ],
+    "queries": [
+     "斑比 星期一症候群",
+     "諾亞 甜言蜜語"
+    ]
+   }
+  },
+  {
+   "start": 420,
+   "ko": "멤버를 맛으로 비유하며 은호는 크롬색이라 쇠 맛과 피 맛이고 하민은 검은 조약돌이라 돌멩이 맛일 것 같다고 한다",
+   "ja": {
+    "summary": "メンバーを味に例え、ウノはクロム色なので鉄の味と血の味、ハミンは黒い小石なので石ころの味がしそうだと話す",
+    "keywords": [
+     "メンバーの味",
+     "鉄の味",
+     "血の味",
+     "石ころの味"
+    ],
+    "queries": [
+     "ノア ウノ 鉄の味",
+     "ハミン 石ころの味"
+    ]
+   },
+   "en": {
+    "summary": "Comparing the members to flavors, they joke chrome-colored Eunho tastes like iron and blood while black-pebble Hamin tastes like a rock",
+    "keywords": [
+     "member flavors",
+     "iron taste",
+     "blood taste",
+     "pebble taste"
+    ],
+    "queries": [
+     "Noah Eunho iron",
+     "Hamin rock taste"
+    ]
+   },
+   "tw": {
+    "summary": "把成員比喻成味道，說鉻金屬色的銀虎有鐵味和血味，黑鵝卵石的河玟則像石頭味",
+    "keywords": [
+     "成員味道",
+     "鐵味",
+     "血味",
+     "石頭味"
+    ],
+    "queries": [
+     "諾亞 銀虎 鐵味",
+     "河玟 石頭味"
+    ]
+   }
+  },
+  {
+   "start": 542,
+   "ko": "예준이 위버스에 방송으로 보니 새삼 잘생겼다고 쓰자 실제론 별로냐고 따지고 1등 신랑감 자리에서 내려올 때가 됐다고 한다",
+   "ja": {
+    "summary": "イェジュンがWeverseに「放送で見ると改めてカッコいい」と書くと実物はイマイチかと問い詰め、1等新郎候補から降りる時だとからかう",
+    "keywords": [
+     "イェジュンWeverse",
+     "1等新郎候補",
+     "彼氏候補",
+     "おい"
+    ],
+    "queries": [
+     "イェジュン 改めてカッコいい",
+     "ノア 1等彼氏候補"
+    ]
+   },
+   "en": {
+    "summary": "After Yejun posts on Weverse that they look “surprisingly handsome on stream,” they tease him about meaning they look bad in person and dethrone his ideal husband title",
+    "keywords": [
+     "Yejun Weverse",
+     "ideal husband",
+     "boyfriend material"
+    ],
+    "queries": [
+     "Yejun handsome post",
+     "Noah husband title"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在Weverse發文說「在直播裡看意外地很帥」，兩人追問是不是本人不好看，並調侃他該讓出最佳新郎的寶座了",
+    "keywords": [
+     "藝俊Weverse",
+     "最佳新郎",
+     "最佳男友"
+    ],
+    "queries": [
+     "藝俊 意外很帥",
+     "諾亞 最佳男友"
+    ]
+   }
+  },
+  {
+   "start": 683,
+   "ko": "밤비가 큰맘 먹고 산 재킷이 어깨 라인이 없어 머리만 커 보였다며 노아가 예준의 홍대 시절 옷걸이 핏이 떠올랐다고 한다",
+   "ja": {
+    "summary": "バンビが思い切って買ったジャケットが肩のラインがなく頭だけ大きく見え、ノアがイェジュンの弘大時代のハンガーフィットを思い出したと話す",
+    "keywords": [
+     "バンビジャケット",
+     "肩",
+     "僧帽筋フィット",
+     "ハンガーフィット",
+     "飲み会"
+    ],
+    "queries": [
+     "バンビ ジャケット 話",
+     "イェジュン ハンガーフィット"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s splurge jacket lacked shoulder lines and made his head look huge, reminding Noah of Yejun’s past awkward “hanger fit”",
+    "keywords": [
+     "Bamby jacket",
+     "shoulders",
+     "hanger fit",
+     "dinner"
+    ],
+    "queries": [
+     "Bamby jacket story",
+     "Yejun hanger fit"
+    ]
+   },
+   "tw": {
+    "summary": "斑比狠下心買的外套沒有肩線讓頭看起來超大，諾亞說讓他想起藝俊以前的衣架子版型",
+    "keywords": [
+     "斑比外套",
+     "肩膀",
+     "衣架子版型",
+     "聚餐"
+    ],
+    "queries": [
+     "斑比 外套 故事",
+     "藝俊 衣架子"
+    ]
+   }
+  },
+  {
+   "start": 945,
+   "ko": "예준이 그 옷은 당근하라고 쓰고 노아는 멤버들이 차례로 지적해 므메미무 핏이라는 말까지 들은 밤비가 가슴 아파했다고 한다",
+   "ja": {
+    "summary": "イェジュンがその服はフリマで売れと書き込み、メンバーに次々指摘されムメミムフィットと言われたバンビが心を痛めたとノアが語る",
+    "keywords": [
+     "フリマで売れ",
+     "ムメミムフィット",
+     "バンビジャケット",
+     "挑戦は良かった"
+    ],
+    "queries": [
+     "バンビ ムメミムフィット",
+     "イェジュン フリマで売れ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun posts telling Bamby to sell the jacket secondhand, and Noah says Bamby was heartbroken after everyone called it an “MMMM fit”",
+    "keywords": [
+     "sell secondhand",
+     "MMMM fit",
+     "Bamby jacket",
+     "good try"
+    ],
+    "queries": [
+     "Bamby MMMM fit",
+     "Yejun sell jacket"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊發文叫他把那件衣服拿去二手賣掉，諾亞說被成員輪流吐槽像MMMM版型後斑比其實很傷心",
+    "keywords": [
+     "二手賣掉",
+     "MMMM版型",
+     "斑比外套",
+     "嘗試很好"
+    ],
+    "queries": [
+     "斑比 MMMM版型",
+     "藝俊 二手賣掉"
+    ]
+   }
+  },
+  {
+   "start": 1080,
+   "ko": "머리 손질에 실패한 밤비에게 노아가 앞머리를 삼각형으로 모아 한 번에 말리는 드라이 방법과 롤 사용법을 알려 준다",
+   "ja": {
+    "summary": "髪のセットに失敗したバンビに、ノアが前髪を三角に集めて一気に乾かすドライ法とカーラーの使い方を教える",
+    "keywords": [
+     "ドライ",
+     "ロールブラシ",
+     "前髪",
+     "ワックス"
+    ],
+    "queries": [
+     "ノア ドライ方法",
+     "バンビ 髪セット失敗"
+    ]
+   },
+   "en": {
+    "summary": "After Bamby fails at styling his hair, Noah teaches him how to gather bangs into a triangle to blow-dry at once and how to use a hair roller",
+    "keywords": [
+     "blow dry",
+     "round brush",
+     "bangs",
+     "hair wax"
+    ],
+    "queries": [
+     "Noah hair drying",
+     "Bamby bad hair"
+    ]
+   },
+   "tw": {
+    "summary": "對於抓頭髮失敗的斑比，諾亞教他把瀏海集中成三角形一次吹乾的技巧與髮捲用法",
+    "keywords": [
+     "吹頭髮",
+     "圓梳",
+     "瀏海",
+     "髮蠟"
+    ],
+    "queries": [
+     "諾亞 吹頭髮技巧",
+     "斑比 髮型失敗"
+    ]
+   }
+  },
+  {
+   "start": 1176,
+   "ko": "50만 원 넘게 주고 산 바버 재킷을 두고 밤비가 점원이 뒤로 넘어갈 정도로 잘 어울린다고 했다며 제대로 속았다고 한다",
+   "ja": {
+    "summary": "50万ウォン超えのバブアーのジャケットをめぐり、バンビが店員がひっくり返るほど似合うと言ったと騙されたと語る",
+    "keywords": [
+     "50万ウォン",
+     "バブアー",
+     "店員",
+     "完全に騙された"
+    ],
+    "queries": [
+     "バンビ バブアー 50万ウォン",
+     "バンビ 店員"
+    ]
+   },
+   "en": {
+    "summary": "Talking about his 500,000-won Barbour jacket, Bamby says he was totally tricked by a clerk who acted stunned by how good it looked",
+    "keywords": [
+     "500k won",
+     "Barbour",
+     "store clerk",
+     "tricked"
+    ],
+    "queries": [
+     "Bamby Barbour jacket",
+     "Bamby clerk tricked"
+    ]
+   },
+   "tw": {
+    "summary": "說起花了超過50萬韓元買的Barbour外套，斑比表示店員誇張讚嘆超適合害他整個被騙了",
+    "keywords": [
+     "50萬韓元",
+     "Barbour",
+     "店員",
+     "被騙了"
+    ],
+    "queries": [
+     "斑比 Barbour外套",
+     "斑比 店員稱讚"
+    ]
+   }
+  },
+  {
+   "start": 1350,
+   "ko": "하민은 태어나서부터 머리를 가운데로 모은 전문가라 모류까지 가운데로 휘었다고 노아가 놀린다",
+   "ja": {
+    "summary": "ハミンは生まれてからずっと髪を中央に集めるプロなので、毛流まで中央に曲がっているとノアがからかう",
+    "keywords": [
+     "ハミン髪",
+     "中央に集める",
+     "毛流",
+     "セット"
+    ],
+    "queries": [
+     "ハミン 髪 中央",
+     "ノア ハミン 毛流"
+    ]
+   },
+   "en": {
+    "summary": "Noah teases Hamin for being a lifelong pro at pulling his hair to the center, joking that even his hair growth direction bends inward",
+    "keywords": [
+     "Hamin hair",
+     "center styling",
+     "hair direction"
+    ],
+    "queries": [
+     "Hamin hair center",
+     "Noah Hamin hair"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞調侃河玟從出生開始就是把頭髮往中間撥的專家，連髮流都已經往中間長歪了",
+    "keywords": [
+     "河玟頭髮",
+     "往中間撥",
+     "髮流",
+     "造型"
+    ],
+    "queries": [
+     "河玟 頭髮 中間",
+     "諾亞 河玟 髮流"
+    ]
+   }
+  },
+  {
+   "start": 1405,
+   "ko": "회식 날 예준은 동네 슈퍼 가는 차림이었고 코트를 입은 노아를 견제하던 하민이 벨트를 왜 안 했냐고 물었다가 배웠다고 한다",
+   "ja": {
+    "summary": "飲み会の日イェジュンは近所のスーパーに行く格好で、コートのノアを牽制したハミンがベルトをしてない理由を聞き納得したと言う",
+    "keywords": [
+     "飲み会ファッション",
+     "イェジュンウィンドブレーカー",
+     "ノアコート",
+     "ベルト",
+     "牽制"
+    ],
+    "queries": [
+     "イェジュン スーパーファッション",
+     "ハミン ノア ベルト"
+    ]
+   },
+   "en": {
+    "summary": "Yejun dressed like he was going to a corner store for the team dinner, while Hamin eyed coat-wearing Noah and understood why he skipped a belt",
+    "keywords": [
+     "dinner fashion",
+     "windbreaker",
+     "Noah coat",
+     "belt"
+    ],
+    "queries": [
+     "Yejun dinner outfit",
+     "Hamin Noah belt"
+    ]
+   },
+   "tw": {
+    "summary": "聚餐當天藝俊穿得像去樓下超商，而穿大衣的諾亞被河玟牽制問幹嘛不繫皮帶，聽完解釋後也服氣了",
+    "keywords": [
+     "聚餐穿搭",
+     "藝俊風衣",
+     "諾亞大衣",
+     "皮帶",
+     "牽制"
+    ],
+    "queries": [
+     "藝俊 超商穿搭",
+     "河玟 諾亞 皮帶"
+    ]
+   }
+  },
+  {
+   "start": 1580,
+   "ko": "예준이 보낸 카톡을 노아가 한 달 동안 안 읽었다는 제보에 확인해 보니 별것 아닌 웃음 답장이라 해명할 게 없다고 한다",
+   "ja": {
+    "summary": "イェジュンからのカカオトークをノアが1ヶ月未読だったとの情報に確認すると、大したことない笑いの返事で釈明することはないと言う",
+    "keywords": [
+     "カカオトーク",
+     "未読無視",
+     "釈明",
+     "オッケー"
+    ],
+    "queries": [
+     "ノア イェジュン カカオ 1ヶ月",
+     "ノア 釈明"
+    ]
+   },
+   "en": {
+    "summary": "Checking reports that he ignored Yejun’s KakaoTalk for a month, Noah shows it was just a casual “okay haha” reply needing no explanation",
+    "keywords": [
+     "KakaoTalk",
+     "unread",
+     "explanation",
+     "okay reply"
+    ],
+    "queries": [
+     "Noah Yejun unread",
+     "Noah text excuse"
+    ]
+   },
+   "tw": {
+    "summary": "被舉報一個月沒讀藝俊的KakaoTalk訊息，諾亞確認後發現只是沒什麼大不了的回覆，覺得沒必要解釋",
+    "keywords": [
+     "KakaoTalk",
+     "未讀",
+     "解釋",
+     "好的"
+    ],
+    "queries": [
+     "諾亞 藝俊 一個月未讀",
+     "諾亞 解釋"
+    ]
+   }
+  },
+  {
+   "start": 1780,
+   "ko": "은호가 노아와의 마지막 개인톡이 11월이라고 밝히자 맨날 보는데 개인톡 할 일이 없고 개인톡은 은호만 한다고 한다",
+   "ja": {
+    "summary": "ウノがノアとの最後の個人チャットが11月だと明かすと、毎日会うから個人チャットする用事がないと話す",
+    "keywords": [
+     "個人チャット",
+     "グループチャット"
+    ],
+    "queries": [
+     "ウノ ノア 個人チャット",
+     "ウノ 個人チャット多い"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho reveals his last private text with Noah was in November, Noah says they see each other daily so there’s no need for DMs",
+    "keywords": [
+     "private text",
+     "group chat",
+     "daily"
+    ],
+    "queries": [
+     "Eunho Noah DM",
+     "Eunho texts a lot"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎揭露和諾亞最後一次私訊是在11月，諾亞說每天都見面沒什麼好私訊的，只有銀虎最愛傳私訊",
+    "keywords": [
+     "私訊",
+     "群組"
+    ],
+    "queries": [
+     "銀虎 諾亞 私訊",
+     "銀虎 愛私訊"
+    ]
+   }
+  },
+  {
+   "start": 1874,
+   "ko": "밤비가 기가 빨려서 예약에 1년 걸리는 한의원에 갔더니 다 같이 둘러앉아 침을 맞고 선생님이 무슨 말이든 다 된다고 했다고 한다",
+   "ja": {
+    "summary": "バンビが気を取られすぎて予約1年待ちの韓医院に行ったら、みんなで囲んで鍼を打ち先生が何でも「全部治る」と言ったと話す",
+    "keywords": [
+     "韓医院",
+     "鍼",
+     "気疲れ",
+     "全部治る",
+     "1年予約"
+    ],
+    "queries": [
+     "バンビ 韓医院",
+     "バンビ 全部治る"
+    ]
+   },
+   "en": {
+    "summary": "Bamby visited a 1-year-wait Korean medicine clinic for drained energy, where patients sat in a circle for acupuncture and the doctor said “everything works”",
+    "keywords": [
+     "Korean clinic",
+     "acupuncture",
+     "drained energy",
+     "1 year wait"
+    ],
+    "queries": [
+     "Bamby clinic",
+     "Bamby acupuncture"
+    ]
+   },
+   "tw": {
+    "summary": "斑比因為太容易耗盡能量去了預約要等一年的韓醫院，結果大家圍坐著針灸，醫生不管什麼病都說「全都行」",
+    "keywords": [
+     "韓醫院",
+     "針灸",
+     "能量耗盡",
+     "等一年"
+    ],
+    "queries": [
+     "斑比 韓醫院",
+     "斑比 全都行"
+    ]
+   }
+  },
+  {
+   "start": 2175,
+   "ko": "한의원에서 맥을 짚은 밤비가 잠을 잘 자는 것이 가장 좋다는 말을 들었다고 하고 노아는 당연한 말이라며 불신의 표정을 짓는다",
+   "ja": {
+    "summary": "韓医院で脈を診てもらったバンビが「よく寝るのが一番」と言われたと話し、ノアは当たり前だと不信な顔をする",
+    "keywords": [
+     "脈診",
+     "睡眠",
+     "手足温める",
+     "不信の表情"
+    ],
+    "queries": [
+     "バンビ よく寝るのが一番",
+     "ノア 不信の表情"
+    ]
+   },
+   "en": {
+    "summary": "After getting his pulse checked, Bamby shares the doctor told him sleeping well is best, drawing a skeptical look from Noah for stating the obvious",
+    "keywords": [
+     "pulse check",
+     "good sleep",
+     "warm hands",
+     "skeptical"
+    ],
+    "queries": [
+     "Bamby good sleep",
+     "Noah skeptical look"
+    ]
+   },
+   "tw": {
+    "summary": "在韓醫院把脈後斑比說醫生告訴他睡好覺最重要，諾亞一臉不信任地吐槽這不是廢話嗎",
+    "keywords": [
+     "把脈",
+     "睡覺",
+     "手腳保暖",
+     "不信任表情"
+    ],
+    "queries": [
+     "斑比 睡好最重要",
+     "諾亞 不信任"
+    ]
+   }
+  },
+  {
+   "start": 2288,
+   "ko": "어르신들이 가득한 한의원에서 WAY 4 LUV와 여섯 번째 여름이 가야금 연주로 계속 흘러나와 밤비가 놀랐다고 한다",
+   "ja": {
+    "summary": "お年寄りだらけの韓医院でWAY 4 LUVと6番目の夏がカヤグム演奏で流れ続け、バンビが驚いたと話す",
+    "keywords": [
+     "韓医院",
+     "カヤグム版",
+     "WAY4LUV",
+     "6番目の夏"
+    ],
+    "queries": [
+     "バンビ 韓医院 カヤグム WAY 4 LUV"
+    ]
+   },
+   "en": {
+    "summary": "At a Korean medicine clinic full of seniors, Bamby was shocked to hear gayageum covers of “WAY 4 LUV” and “The 6th Summer” playing continuously",
+    "keywords": [
+     "clinic",
+     "gayageum version",
+     "WAY 4 LUV",
+     "The 6th Summer"
+    ],
+    "queries": [
+     "Bamby clinic gayageum",
+     "PLAVE gayageum"
+    ]
+   },
+   "tw": {
+    "summary": "在滿滿長輩的韓醫院裡居然一直播放伽倻琴版的《WAY 4 LUV》和《第六個夏天》，讓斑比超驚訝",
+    "keywords": [
+     "韓醫院",
+     "伽倻琴版",
+     "WAY 4 LUV",
+     "第六個夏天"
+    ],
+    "queries": [
+     "斑比 韓醫院 伽倻琴",
+     "PLAVE 伽倻琴"
+    ]
+   }
+  },
+  {
+   "start": 2430,
+   "ko": "노아가 예전에 춤 연습하다 삔 무릎이 스님 같은 한의사가 놓은 긴 장침 한 방에 나았던 경험을 이야기한다",
+   "ja": {
+    "summary": "ノアが以前ダンス練習で痛めた膝を、お坊さんのような韓医師の長鍼一発で治した経験を語る",
+    "keywords": [
+     "長鍼",
+     "膝",
+     "韓医院",
+     "お坊さん風",
+     "ビリッ"
+    ],
+    "queries": [
+     "ノア 膝 長鍼",
+     "ノア 韓医院"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls how a monk-like Korean medicine doctor cured his sprained knee from dance practice in a single session with a long acupuncture needle",
+    "keywords": [
+     "long needle",
+     "knee injury",
+     "clinic",
+     "monk-like"
+    ],
+    "queries": [
+     "Noah knee needle",
+     "Noah acupuncture"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享以前練舞扭傷膝蓋，被像僧侶一樣的韓醫師用一記長針就治好的神奇經歷",
+    "keywords": [
+     "長針",
+     "膝蓋",
+     "韓醫院",
+     "僧侶感",
+     "電到"
+    ],
+    "queries": [
+     "諾亞 膝蓋 長針",
+     "諾亞 韓醫院"
+    ]
+   }
+  },
+  {
+   "start": 2700,
+   "ko": "밤비가 우쥬레코드에서 노아가 부른 흰수염고래를 칭찬하고 노아는 위로가 되는 메시지를 전하고 싶어 고른 곡이라고 한다",
+   "ja": {
+    "summary": "バンビが「ウジュレコード」でノアが歌った「シロナガスクジラ」を褒め、ノアは慰めになるメッセージを伝えたくて選んだと話す",
+    "keywords": [
+     "ウジュレコード",
+     "シロナガスクジラ",
+     "選曲",
+     "慰め"
+    ],
+    "queries": [
+     "ノア シロナガスクジラ",
+     "バンビ イルカ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby praises Noah’s “Blue Whale” cover on Wooju Record, and Noah says he picked it to deliver a comforting message",
+    "keywords": [
+     "Wooju Record",
+     "song choice",
+     "comfort",
+     "cover"
+    ],
+    "queries": [
+     "Noah Wooju Record",
+     "Noah whale song"
+    ]
+   },
+   "tw": {
+    "summary": "斑比稱讚諾亞在《Wooju Record》唱的《藍鯨》，諾亞說因為想傳遞安慰人心的訊息才選這首歌",
+    "keywords": [
+     "Wooju Record",
+     "藍鯨",
+     "選曲",
+     "安慰"
+    ],
+    "queries": [
+     "諾亞 藍鯨",
+     "諾亞 Wooju Record"
+    ]
+   }
+  },
+  {
+   "start": 2834,
+   "ko": "노아가 무대 만족도를 8점이라고 하며 고음을 쉽게 내면 닭이나 비둘기처럼 들려서 저음처럼 멋있는 톤을 유지하는 게 어렵다고 한다",
+   "ja": {
+    "summary": "ノアがステージ満足度を8点とし、高音を楽に出すと鶏や鳩みたいになるので低音のようにカッコいいトーンを保つのが難しいと言う",
+    "keywords": [
+     "高音",
+     "トーン",
+     "満足度8点",
+     "発声",
+     "鳩"
+    ],
+    "queries": [
+     "ノア 高音 悩み",
+     "ノア 満足度8点"
+    ]
+   },
+   "en": {
+    "summary": "Rating his stage an 8 out of 10, Noah explains that pushing high notes easily can sound like a chicken or pigeon instead of a stylish low tone",
+    "keywords": [
+     "high notes",
+     "tone",
+     "8 out of 10",
+     "vocal",
+     "pigeon"
+    ],
+    "queries": [
+     "Noah high notes",
+     "Noah vocal tone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞給舞台表現打8分，說高音如果輕鬆唱會像雞或鴿子，要像低音那樣維持帥氣音色其實很難",
+    "keywords": [
+     "高音",
+     "音色",
+     "滿意度8分",
+     "發聲",
+     "鴿子"
+    ],
+    "queries": [
+     "諾亞 高音 煩惱",
+     "諾亞 滿意度8分"
+    ]
+   }
+  },
+  {
+   "start": 2975,
+   "ko": "노아는 모든 장르를 잘하는 브루노 마스가 롤모델이라 하고 밤비는 저스틴 비버의 말하는 듯한 발성을 좋아한다고 한다",
+   "ja": {
+    "summary": "ノアは全ジャンル上手いブルーノ・マーズがロールモデルと言い、バンビはジャスティン・ビーバーの話すような発声が好きと言う",
+    "keywords": [
+     "ブルーノ・マーズ",
+     "ジャスティン・ビーバー",
+     "ロールモデル",
+     "トーン作り"
+    ],
+    "queries": [
+     "ノア ブルーノ・マーズ",
+     "バンビ ジャスティン・ビーバー"
+    ]
+   },
+   "en": {
+    "summary": "Noah names versatile Bruno Mars as his role model, while Bamby admires Justin Bieber’s conversational vocal style",
+    "keywords": [
+     "Bruno Mars",
+     "Justin Bieber",
+     "role model",
+     "tone"
+    ],
+    "queries": [
+     "Noah Bruno Mars",
+     "Bamby Justin Bieber"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說全能的Bruno Mars是他的榜樣，斑比則說喜歡Justin Bieber那種像說話一樣的發聲方式",
+    "keywords": [
+     "Bruno Mars",
+     "Justin Bieber",
+     "榜樣",
+     "音色"
+    ],
+    "queries": [
+     "諾亞 Bruno Mars",
+     "斑比 Justin Bieber"
+    ]
+   }
+  },
+  {
+   "start": 3150,
+   "ko": "노아와 밤비가 테라를 넘어 은하계를 정복하고 화성에서도 플레이브 노래가 울려 퍼지게 하겠다고 한다",
+   "ja": {
+    "summary": "ノアとバンビがテラを超えて銀河系を征服し、火星でもPLAVEの歌が響き渡るようにすると語る",
+    "keywords": [
+     "銀河系征服",
+     "火星",
+     "イーロン・マスク"
+    ],
+    "queries": [
+     "ノア 銀河系征服",
+     "バンビ 火星で歌う"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Bamby ambitiously plan to conquer the galaxy beyond Terra so PLAVE’s songs echo all the way on Mars",
+    "keywords": [
+     "conquer galaxy",
+     "Mars",
+     "Elon Musk",
+     "Terra"
+    ],
+    "queries": [
+     "Noah galaxy conquest",
+     "Bamby Mars song"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比放話要超越Terra征服銀河系，讓PLAVE的歌聲連在火星上都能響徹雲霄",
+    "keywords": [
+     "征服銀河系",
+     "火星",
+     "伊隆馬斯克"
+    ],
+    "queries": [
+     "諾亞 征服銀河系",
+     "斑比 火星唱歌"
+    ]
+   }
+  },
+  {
+   "start": 3190,
+   "ko": "우쥬레코드를 보고 온 새 팬에게 인사하며 쁜라의 뜻은 예쁜 조합이라고 알려 주고 다른 멤버는 칙칙폭폭하다고 한다",
+   "ja": {
+    "summary": "ウジュレコードを見て来た新ファンに挨拶し、「プンラ」は綺麗な組み合わせという意味だと教え、他メンバーは汗臭そうと言う",
+    "keywords": [
+     "ニュープリ",
+     "プンラ",
+     "綺麗な組み合わせ",
+     "汗臭い"
+    ],
+    "queries": [
+     "ノア ニュープリ",
+     "プンラ 意味"
+    ]
+   },
+   "en": {
+    "summary": "Greeting new PLLI from Wooju Record, they explain “Pretty line” means a pretty combination and tease that the other members are rowdy",
+    "keywords": [
+     "new PLLI",
+     "Pretty line",
+     "meaning",
+     "tease"
+    ],
+    "queries": [
+     "Noah new PLLI",
+     "Pretty line meaning"
+    ]
+   },
+   "tw": {
+    "summary": "向看了《Wooju Record》來的新粉絲打招呼，解釋漂亮line的意思是漂亮組合，並笑說其他成員很陽剛",
+    "keywords": [
+     "新PLLI",
+     "漂亮line",
+     "漂亮組合"
+    ],
+    "queries": [
+     "諾亞 新PLLI",
+     "漂亮line 意思"
+    ]
+   }
+  },
+  {
+   "start": 3385,
+   "ko": "쫀득이만 먹지 않냐는 말에 밤비가 동생들 사 준 두바이 요아정이 너무 맛있어 혼자 다 먹었다고 디저트 사랑을 증명한다",
+   "ja": {
+    "summary": "チョンディギしか食べないと言われたバンビが、弟たちに奢ったドバイヨアジョンが美味しすぎて1人で全部食べたとデザート愛を証明する",
+    "keywords": [
+     "デザート",
+     "ドバイヨアジョン",
+     "クレープ",
+     "チョンディギ"
+    ],
+    "queries": [
+     "バンビ ドバイヨアジョン",
+     "バンビ デザート"
+    ]
+   },
+   "en": {
+    "summary": "Defending his dessert love beyond jjondigi, Bamby admits he ate all of the Dubai Yoajung he bought to treat the younger members",
+    "keywords": [
+     "dessert",
+     "Dubai Yoajung",
+     "crepe",
+     "jjondigi"
+    ],
+    "queries": [
+     "Bamby Dubai Yoajung",
+     "Bamby dessert"
+    ]
+   },
+   "tw": {
+    "summary": "被說只會吃Jjondigi的斑比證明自己對甜點是真心的，坦承請弟弟們吃的杜拜優格冰淇淋太好吃結果被他自己吃光",
+    "keywords": [
+     "甜點",
+     "杜拜優格冰淇淋",
+     "可麗餅",
+     "Jjondigi"
+    ],
+    "queries": [
+     "斑比 杜拜優格冰淇淋",
+     "斑比 甜點"
+    ]
+   }
+  },
+  {
+   "start": 3468,
+   "ko": "노아가 디저트 티어를 매기며 케이크는 밀도까지 따져 못 고르겠다고 하고 두쫀쿠는 겉의 마시멜로가 잘못됐다고 한다",
+   "ja": {
+    "summary": "ノアがデザートのティアを付け、ケーキは密度まで気にして選べないと言い、ドゥチョンクは外のマシュマロが間違いだと言う",
+    "keywords": [
+     "デザートティア",
+     "グレーズド",
+     "ドゥチョンク",
+     "塩パン",
+     "ドバイピンス"
+    ],
+    "queries": [
+     "ノア デザートティア",
+     "ノア ドゥチョンク"
+    ]
+   },
+   "en": {
+    "summary": "Ranking desserts in a tier list, Noah gets picky about cake density and says the outer marshmallow on Dubai chewy cookies is a flaw",
+    "keywords": [
+     "dessert tier",
+     "glazed donut",
+     "Dujjonku",
+     "marshmallow"
+    ],
+    "queries": [
+     "Noah dessert tier",
+     "Noah Dujjonku"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞排甜點梯隊，說蛋糕連密度都要挑很難選，並吐槽杜拜Q餅外面的棉花糖根本做錯了",
+    "keywords": [
+     "甜點梯隊",
+     "糖霜甜甜圈",
+     "杜拜Q餅",
+     "鹽可頌"
+    ],
+    "queries": [
+     "諾亞 甜點梯隊",
+     "諾亞 杜拜Q餅"
+    ]
+   }
+  },
+  {
+   "start": 3865,
+   "ko": "술떡을 좋아한다는 노아가 케이크와 아이스크림까지 다 넣는 크레페를 끝판왕이라 하고 은호의 생크림케이크 항의는 무시한다",
+   "ja": {
+    "summary": "シルトックが好きと言うノアがケーキやアイスまで全部入るクレープをラスボスと呼び、ウノの生クリームケーキへの抗議は無視する",
+    "keywords": [
+     "クレープ",
+     "シルトック",
+     "ラスボス",
+     "生クリームケーキ"
+    ],
+    "queries": [
+     "ノア クレープ ラスボス",
+     "ウノ 生クリームケーキ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, who loves sulteok, crowns crepes as the ultimate boss for fitting cake and ice cream inside, ignoring Eunho’s protest over whipped cream cake",
+    "keywords": [
+     "crepe",
+     "sulteok",
+     "final boss",
+     "cream cake"
+    ],
+    "queries": [
+     "Noah crepe boss",
+     "Eunho cream cake"
+    ]
+   },
+   "tw": {
+    "summary": "說喜歡酒糕的諾亞把什麼都能包的可麗餅封為最終BOSS，並無視銀虎對鮮奶油蛋糕的抗議",
+    "keywords": [
+     "可麗餅",
+     "酒糕",
+     "最終BOSS",
+     "鮮奶油蛋糕"
+    ],
+    "queries": [
+     "諾亞 可麗餅 BOSS",
+     "銀虎 鮮奶油蛋糕"
+    ]
+   }
+  },
+  {
    "start": 4145,
    "ko": "밤비 디저트 티어에서 두쫀쿠가 S이고 소금빵은 무슨 맛인지 모르겠다고 하자 노아가 애 입맛이라고 한다",
    "ja": {
@@ -47,6 +1034,605 @@
     "queries": [
      "斑比 甜點排行",
      "斑比 鹽可頌"
+    ]
+   }
+  },
+  {
+   "start": 4384,
+   "ko": "팥을 싫어하는 밤비가 앙금은 사람에게도 품지 않는다며 시루떡과 호두과자는 못 먹고 백설기와 구운 인절미는 좋아한다고 한다",
+   "ja": {
+    "summary": "あんこが嫌いなバンビが「人にも恨み(あんこ)は抱かない」と言い、シルトックとくるみ饅頭は食べられず白雪糕と焼きインジョルミは好きだと言う",
+    "keywords": [
+     "小豆",
+     "あんこ",
+     "シルトック",
+     "インジョルミ",
+     "くるみ饅頭"
+    ],
+    "queries": [
+     "バンビ 小豆嫌い",
+     "バンビ あんこ"
+    ]
+   },
+   "en": {
+    "summary": "Disliking red bean paste, Bamby puns that he never holds grudges (anggeum) against people either, preferring baekseolgi and grilled injeolmi",
+    "keywords": [
+     "red bean",
+     "paste",
+     "sulteok",
+     "injeolmi",
+     "walnut cake"
+    ],
+    "queries": [
+     "Bamby red bean",
+     "Bamby no grudges"
+    ]
+   },
+   "tw": {
+    "summary": "討厭紅豆的斑比說對人也不記仇（韓文同音），不能吃紅豆年糕和核桃燒，但喜歡白雪糕和烤黃豆糕",
+    "keywords": [
+     "紅豆",
+     "內餡",
+     "紅豆年糕",
+     "黃豆糕",
+     "核桃燒"
+    ],
+    "queries": [
+     "斑比 討厭紅豆",
+     "斑比 不記仇"
+    ]
+   }
+  },
+  {
+   "start": 4598,
+   "ko": "노아가 크레페 가게를 차려 두바이 크레페를 팔겠다고 했다가 이미 있다는 걸 알고 큰 크레페 영상을 보며 감탄한다",
+   "ja": {
+    "summary": "ノアがクレープ屋を開いてドバイクレープを売ると言ったがすでにあると知り、巨大なクレープ動画を見て感嘆する",
+    "keywords": [
+     "クレープ屋",
+     "ドバイクレープ",
+     "ビジネス",
+     "ヌテラ"
+    ],
+    "queries": [
+     "ノア クレープ屋",
+     "バンビ ヌテラクレープ"
+    ]
+   },
+   "en": {
+    "summary": "Noah plans to open a crepe shop selling “Dubai crepes,” only to learn they already exist as he marvels at a giant crepe video",
+    "keywords": [
+     "crepe shop",
+     "Dubai crepe",
+     "business",
+     "Nutella"
+    ],
+    "queries": [
+     "Noah crepe shop",
+     "Bamby Nutella crepe"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要開可麗餅店賣杜拜可麗餅，結果發現早就有了，只好盯著巨大可麗餅影片驚嘆",
+    "keywords": [
+     "可麗餅店",
+     "杜拜可麗餅",
+     "生意",
+     "Nutella"
+    ],
+    "queries": [
+     "諾亞 可麗餅店",
+     "斑比 Nutella可麗餅"
+    ]
+   }
+  },
+  {
+   "start": 4694,
+   "ko": "노아가 콩 담백면과 카카오와 라이스페이퍼로 살 안 찌는 두쫀쿠를 만들어 강남에서 만 원 주고 샀다고 속여 나눠 주겠다고 한다",
+   "ja": {
+    "summary": "ノアが大豆麺とカカオとライスペーパーで太らないドゥチョンクを作り、江南で1万ウォンで買ったと騙して配ると言う",
+    "keywords": [
+     "ダイエットドゥチョンク",
+     "大豆麺",
+     "ライスペーパー",
+     "アルロース"
+    ],
+    "queries": [
+     "ノア ドゥチョンク作り",
+     "ノア ダイエット"
+    ]
+   },
+   "en": {
+    "summary": "Noah plans to make diet Dubai chewy cookies using soy noodles, cacao, and rice paper, and joke he bought them in Gangnam for 10,000 won",
+    "keywords": [
+     "diet Dujjonku",
+     "soy noodles",
+     "rice paper",
+     "Gangnam"
+    ],
+    "queries": [
+     "Noah make Dujjonku",
+     "Noah diet cookie"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要用豆漿麵、可可和米紙做不發胖的杜拜Q餅，再騙大家是去江南花一萬韓元買的",
+    "keywords": [
+     "減肥杜拜Q餅",
+     "豆漿麵",
+     "米紙",
+     "阿洛酮糖"
+    ],
+    "queries": [
+     "諾亞 做杜拜Q餅",
+     "諾亞 減肥"
+    ]
+   }
+  },
+  {
+   "start": 4925,
+   "ko": "노아가 쫀득이를 정말 제일 좋아하냐고 추궁하자 밤비가 시그니처라 걸쳐 있다고 하고 양갱은 설국열차 때문에 싫어졌다고 한다",
+   "ja": {
+    "summary": "ノアがチョンディギを本当に一番好きか追及するとバンビは看板だから引っかかっていると言い、羊羹は「スノーピアサー」のせいで嫌いになったと話す",
+    "keywords": [
+     "チョンディギ",
+     "看板",
+     "羊羹",
+     "スノーピアサー"
+    ],
+    "queries": [
+     "バンビ チョンディギ 看板",
+     "バンビ 羊羹 スノーピアサー"
+    ]
+   },
+   "en": {
+    "summary": "Pressed by Noah on whether jjondigi is truly his favorite, Bamby says it’s just his signature item, adding he went off yanggaeng because of the movie Snowpiercer",
+    "keywords": [
+     "jjondigi",
+     "signature",
+     "yanggaeng",
+     "Snowpiercer"
+    ],
+    "queries": [
+     "Bamby jjondigi",
+     "Bamby Snowpiercer"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞逼問斑比是不是真的最愛Jjondigi，斑比說只是招牌才擺在那，並說羊羹是因為《末日列車》才變討厭的",
+    "keywords": [
+     "Jjondigi",
+     "招牌",
+     "羊羹",
+     "末日列車"
+    ],
+    "queries": [
+     "斑比 Jjondigi",
+     "斑比 末日列車"
+    ]
+   }
+  },
+  {
+   "start": 5080,
+   "ko": "두쫀쿠 먹방 ASMR을 하면서 노아가 겉이 떡이냐 마시멜로냐를 두고 두 집을 비교하고 밤비는 노아가 둘리 할아버지 같다고 한다",
+   "ja": {
+    "summary": "ドゥチョンクのモッパンASMRをしながらノアが外側が餅かマシュマロかで2店舗を比べ、バンビはノアがドゥーリーのおじいさんみたいだと言う",
+    "keywords": [
+     "ドゥチョンクモッパン",
+     "ASMR",
+     "餅",
+     "マシュマロ",
+     "ドゥーリー"
+    ],
+    "queries": [
+     "ノア バンビ ドゥチョンク",
+     "ノア ドゥーリーおじいさん"
+    ]
+   },
+   "en": {
+    "summary": "Doing a Dubai chewy cookie ASMR mukbang, Noah compares two shops over whether the shell is rice cake or marshmallow, while Bamby says he looks like Dooly’s grandpa",
+    "keywords": [
+     "Dujjonku mukbang",
+     "ASMR",
+     "rice cake",
+     "marshmallow"
+    ],
+    "queries": [
+     "Noah Bamby Dujjonku",
+     "Noah Dooly grandpa"
+    ]
+   },
+   "tw": {
+    "summary": "邊做杜拜Q餅吃播ASMR邊比較兩家外皮是年糕還是棉花糖，斑比笑說諾亞吃起來像小恐龍多利的爺爺",
+    "keywords": [
+     "杜拜Q餅吃播",
+     "ASMR",
+     "年糕",
+     "棉花糖",
+     "多利"
+    ],
+    "queries": [
+     "諾亞 斑比 杜拜Q餅",
+     "諾亞 多利爺爺"
+    ]
+   }
+  },
+  {
+   "start": 5648,
+   "ko": "두쫀쿠 먹방이 지금까지 한 콘텐츠 중 제일 좋았다며 네 집을 먹어 본 노아가 첫 번째 집을 레전드로 꼽는다",
+   "ja": {
+    "summary": "ドゥチョンクのモッパンが今までで一番良かったと言い、4軒食べたノアが1軒目をレジェンドに選ぶ",
+    "keywords": [
+     "ドゥチョンク",
+     "レジェンド",
+     "4軒",
+     "味評価"
+    ],
+    "queries": [
+     "ノア ドゥチョンク レジェンド",
+     "プンライン 最高"
+    ]
+   },
+   "en": {
+    "summary": "Calling the Dubai chewy cookie mukbang their best content ever, Noah ranks the first shop as a legend out of four shops he’s tried",
+    "keywords": [
+     "Dujjonku",
+     "legend",
+     "four shops",
+     "review"
+    ],
+    "queries": [
+     "Noah Dujjonku legend",
+     "Pretty line best"
+    ]
+   },
+   "tw": {
+    "summary": "稱讚杜拜Q餅吃播是至今最棒的企劃，吃過四家的諾亞把第一家封為傳奇",
+    "keywords": [
+     "杜拜Q餅",
+     "傳奇",
+     "四家",
+     "評測"
+    ],
+    "queries": [
+     "諾亞 杜拜Q餅 傳奇",
+     "漂亮line 最棒"
+    ]
+   }
+  },
+  {
+   "start": 5735,
+   "ko": "쁜라인의 수장을 정하자는 밤비에게 노아가 쁜라인은 노라인의 레이블 같은 거라며 귀라라면 밤비지만 쁜라는 자신이라고 한다",
+   "ja": {
+    "summary": "プンラインの首長を決めようと言うバンビに、ノアがプンラインはノラインのレーベルみたいなもので可愛ラインならバンビだがプンラインは自分だと言う",
+    "keywords": [
+     "プンライン首長",
+     "ノラインレーベル",
+     "可愛ライン"
+    ],
+    "queries": [
+     "プンライン 首長",
+     "ノア ノライン レーベル"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby wants to pick a Pretty line leader, Noah says Pretty line is like a sub-label of No line—Bamby fits “cute line,” so Noah is the leader",
+    "keywords": [
+     "Pretty line leader",
+     "No line label",
+     "cute line"
+    ],
+    "queries": [
+     "Pretty line leader",
+     "Noah No line"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提議選漂亮line的隊長，諾亞說漂亮line像諾line的子品牌，可愛line才適合斑比，漂亮line隊長當然是自己",
+    "keywords": [
+     "漂亮line隊長",
+     "諾line子品牌",
+     "可愛line"
+    ],
+    "queries": [
+     "漂亮line 隊長",
+     "諾亞 諾line"
+    ]
+   }
+  },
+  {
+   "start": 5842,
+   "ko": "어려운 디저트 이름 빨리 읽기에서 밤비는 2분 넘게 걸리고 노아는 랩으로 32초 만에 끝내 압승한다",
+   "ja": {
+    "summary": "難しいデザート名の早口言葉でバンビは2分以上かかり、ノアはラップで32秒で終え圧勝する",
+    "keywords": [
+     "発音ゲーム",
+     "デザート名",
+     "ラップ",
+     "32秒"
+    ],
+    "queries": [
+     "ノア デザート名 ラップ",
+     "バンビ 発音ゲーム 2分15秒"
+    ]
+   },
+   "en": {
+    "summary": "In a tricky dessert-name speed-reading game, Bamby takes over two minutes while Noah breezes through it like a rap in 32 seconds",
+    "keywords": [
+     "pronunciation game",
+     "dessert names",
+     "rap",
+     "32s"
+    ],
+    "queries": [
+     "Noah dessert rap",
+     "Bamby 2m15s"
+    ]
+   },
+   "tw": {
+    "summary": "在困難甜點名稱快唸比賽中，斑比花了超過兩分鐘，諾亞則像唸饒舌一樣32秒完勝",
+    "keywords": [
+     "發音遊戲",
+     "甜點名稱",
+     "饒舌",
+     "32秒"
+    ],
+    "queries": [
+     "諾亞 甜點饒舌",
+     "斑比 2分15秒"
+    ]
+   }
+  },
+  {
+   "start": 6198,
+   "ko": "제시어를 설명하는 게임에서 밤비가 머랭쿠키를 은호가 자꾸 뭐라고 말하는 것이라고 설명했는데 노아가 맞힌다",
+   "ja": {
+    "summary": "お題説明ゲームでバンビがメレンゲクッキーを「ウノがいつも何か言ってるやつ」と説明したのにノアが当ててしまう",
+    "keywords": [
+     "お題説明",
+     "メレンゲクッキー",
+     "フルタン",
+     "タンフル"
+    ],
+    "queries": [
+     "バンビ メレンゲクッキー",
+     "ノア フルタン"
+    ]
+   },
+   "en": {
+    "summary": "In a word-guessing game, Bamby describes meringue cookies as “what Eunho always says,” and Noah somehow guesses it correctly",
+    "keywords": [
+     "guessing game",
+     "meringue cookie",
+     "clue"
+    ],
+    "queries": [
+     "Bamby meringue clue",
+     "Noah meringue guess"
+    ]
+   },
+   "tw": {
+    "summary": "在比手畫腳猜題中，斑比把馬林糖描述成「銀虎老是在碎唸的那個」，沒想到諾亞居然真的猜對了",
+    "keywords": [
+     "猜題遊戲",
+     "馬林糖",
+     "提示"
+    ],
+    "queries": [
+     "斑比 馬林糖 提示",
+     "諾亞 猜對"
+    ]
+   }
+  },
+  {
+   "start": 6368,
+   "ko": "노아가 티라미수를 온갖 말로 설명해도 밤비가 치즈케이크만 말하다 시간을 넘겨 일부러 그러냐고 답답해한다",
+   "ja": {
+    "summary": "ノアがティラミスをあらゆる言葉で説明してもバンビがチーズケーキとばかり答え時間切れになり、わざとだろうと呆れる",
+    "keywords": [
+     "お題説明",
+     "ティラミス",
+     "チャレンジ",
+     "ホットク"
+    ],
+    "queries": [
+     "ノア ティラミス 説明",
+     "バンビ チーズケーキ"
+    ]
+   },
+   "en": {
+    "summary": "Even after Noah gives every clue imaginable for tiramisu, Bamby only guesses cheesecake until time runs out, frustrating Noah",
+    "keywords": [
+     "guessing game",
+     "tiramisu",
+     "cheesecake",
+     "challenge"
+    ],
+    "queries": [
+     "Noah tiramisu clue",
+     "Bamby cheesecake"
+    ]
+   },
+   "tw": {
+    "summary": "不管諾亞怎麼用盡各種方式形容提拉米蘇，斑比都一直狂猜起司蛋糕直到時間結束，讓諾亞崩潰問他是不是故意的",
+    "keywords": [
+     "猜題遊戲",
+     "提拉米蘇",
+     "起司蛋糕",
+     "挑戰"
+    ],
+    "queries": [
+     "諾亞 提拉米蘇",
+     "斑比 起司蛋糕"
+    ]
+   }
+  },
+  {
+   "start": 6535,
+   "ko": "봉숭아 노래에 맞춰 즉석에서 달콤한 안무를 지어 추고 서로 자기가 더 달콤했다고 주장한다",
+   "ja": {
+    "summary": "「ホウセンカ」に合わせ即興で甘い振り付けを作って踊り、互いに自分の方が甘かったと主張する",
+    "keywords": [
+     "ホウセンカ",
+     "即興振付",
+     "甘い対決"
+    ],
+    "queries": [
+     "バンビ ノア ホウセンカ",
+     "ノア 自分が甘い"
+    ]
+   },
+   "en": {
+    "summary": "Making up sweet choreography on the spot to “Balsam,” both Noah and Bamby insist their own dance was sweeter",
+    "keywords": [
+     "Balsam",
+     "freestyle dance",
+     "sweet battle"
+    ],
+    "queries": [
+     "Bamby Noah Balsam",
+     "Noah sweet dance"
+    ]
+   },
+   "tw": {
+    "summary": "配合歌曲《鳳仙花》即興編出甜蜜舞蹈，兩人互相主張自己跳得更甜",
+    "keywords": [
+     "鳳仙花",
+     "即興編舞",
+     "甜蜜對決"
+    ],
+    "queries": [
+     "斑比 諾亞 鳳仙花",
+     "諾亞 更甜"
+    ]
+   }
+  },
+  {
+   "start": 6684,
+   "ko": "구구단 Chococo 챌린지를 입에 초콜릿을 묻히고 따라 추면서 춘장이라고 부르고 한 박자 늦게 추기로 한다",
+   "ja": {
+    "summary": "gugudan「Chococo」チャレンジを口にチョコをつけて踊り、チュンジャンと呼んで1拍遅れで踊ることにする",
+    "keywords": [
+     "Chococo",
+     "gugudan",
+     "チュンジャン",
+     "1拍遅れ"
+    ],
+    "queries": [
+     "バンビ ノア チュンジャン",
+     "プンライン Chococo"
+    ]
+   },
+   "en": {
+    "summary": "Doing the gugudan “Chococo” challenge with chocolate smeared on their mouths, they call it black bean paste and dance a beat behind",
+    "keywords": [
+     "Chococo",
+     "gugudan",
+     "chunjang",
+     "one beat late"
+    ],
+    "queries": [
+     "Bamby Noah chunjang",
+     "Pretty line Chococo"
+    ]
+   },
+   "tw": {
+    "summary": "嘴巴抹著巧克力跳gugudan《Chococo》挑戰，把它叫作炸醬並決定慢一拍來跳",
+    "keywords": [
+     "Chococo",
+     "gugudan",
+     "炸醬",
+     "慢一拍"
+    ],
+    "queries": [
+     "斑比 諾亞 炸醬",
+     "漂亮line Chococo"
+    ]
+   }
+  },
+  {
+   "start": 7076,
+   "ko": "꿈빛 파티시엘 주제곡 안무를 따라 추다가 춘장이 지워졌다며 밤비가 다시 묻히고 오고 머리에 한계가 왔다고 한다",
+   "ja": {
+    "summary": "「夢色パティシエール」の主題歌の振付を真似するうち、チュンジャンが消えたとバンビが付け直してきて頭が限界だと言う",
+    "keywords": [
+     "夢色パティシエール",
+     "IU",
+     "振付",
+     "チュンジャン"
+    ],
+    "queries": [
+     "ノア バンビ 夢色パティシエール",
+     "バンビ チュンジャン"
+    ]
+   },
+   "en": {
+    "summary": "While learning the “My Dream Is a Patissiere” dance, Bamby steps away to reapply his “black bean paste” and says his brain hit its limit",
+    "keywords": [
+     "Patissiere",
+     "IU",
+     "choreography",
+     "chunjang"
+    ],
+    "queries": [
+     "Noah Bamby Patissiere",
+     "Bamby chunjang"
+    ]
+   },
+   "tw": {
+    "summary": "跟著跳《夢色蛋糕師》主題曲舞蹈時，斑比說炸醬掉了跑去補塗，並崩潰喊腦袋快到極限了",
+    "keywords": [
+     "夢色蛋糕師",
+     "IU",
+     "編舞",
+     "炸醬"
+    ],
+    "queries": [
+     "諾亞 斑比 夢色蛋糕師",
+     "斑比 炸醬"
+    ]
+   }
+  },
+  {
+   "start": 7486,
+   "ko": "수장 대결은 플리 판정으로 무승부가 되고 달콤 특집 엔딩곡으로 소녀시대의 Kissing You를 고른다",
+   "ja": {
+    "summary": "首長対決はPLLIの判定で引き分けとなり、甘い特集のエンディング曲に少女時代の「Kissing You」を選ぶ",
+    "keywords": [
+     "引き分け",
+     "Kissing You",
+     "少女時代",
+     "甘い特集"
+    ],
+    "queries": [
+     "プンライン 首長 引き分け",
+     "ノア Kissing You"
+    ]
+   },
+   "en": {
+    "summary": "The leader battle ends in a draw by PLLI’s vote, and they pick Girls’ Generation’s “Kissing You” as the sweet special ending song",
+    "keywords": [
+     "draw",
+     "Kissing You",
+     "Girls’ Generation",
+     "ending"
+    ],
+    "queries": [
+     "Pretty line draw",
+     "Noah Kissing You"
+    ]
+   },
+   "tw": {
+    "summary": "隊長對決由PLLI判定為平手，甜蜜特輯的片尾曲則選了少女時代的《Kissing You》",
+    "keywords": [
+     "平手",
+     "Kissing You",
+     "少女時代",
+     "甜蜜特輯"
+    ],
+    "queries": [
+     "漂亮line 平手",
+     "諾亞 Kissing You"
     ]
    }
   }

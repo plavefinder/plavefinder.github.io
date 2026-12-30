@@ -1,0 +1,1574 @@
+{
+ "videoId": "y1KuyYaGcW8",
+ "date": "2026-04-13",
+ "episodes": [
+  {
+   "start": 977,
+   "ko": "칼리고에게 부서진 아스테룸에서 플레이브가 돌아왔다고 인사하고 플리의 사랑으로 다시 짓겠다고 한다",
+   "ja": {
+    "summary": "Caligoに壊されたアステルムでPLAVEが戻ってきたと挨拶し、PLLIの愛で再建すると話す",
+    "keywords": [
+     "カムバック",
+     "Caligo",
+     "アステルム",
+     "再建"
+    ],
+    "queries": [
+     "PLAVE Caligoカムバック",
+     "アステルム 再建"
+    ]
+   },
+   "en": {
+    "summary": "PLAVE greets fans in Asterum destroyed by Caligo and says they will rebuild it with PLLI’s love",
+    "keywords": [
+     "comeback",
+     "Caligo",
+     "Asterum",
+     "rebuild"
+    ],
+    "queries": [
+     "PLAVE Caligo comeback",
+     "Asterum rebuild"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE在被Caligo破壞的Asterum打招呼宣告回歸，並表示會用PLLI的愛重建",
+    "keywords": [
+     "回歸",
+     "Caligo",
+     "Asterum",
+     "重建"
+    ],
+    "queries": [
+     "PLAVE Caligo回歸",
+     "Asterum 重建"
+    ]
+   }
+  },
+  {
+   "start": 1075,
+   "ko": "파티클을 큐티클이라고 말해서 노아어에 빠졌다는 말과 함께 운석이냐 손톱이냐고 묻는다",
+   "ja": {
+    "summary": "パーティクルをキューティクルと言い間違え、ノア語にハマったと言われ隕石か爪かと聞き返される",
+    "keywords": [
+     "キューティクル",
+     "パーティクル",
+     "言い間違い"
+    ],
+    "queries": [
+     "ノア語 キューティクル",
+     "キューティクル パーティクル"
+    ]
+   },
+   "en": {
+    "summary": "A member says cuticle instead of particle, blamed on catching Noah’s language, and asks if it means meteors or nails",
+    "keywords": [
+     "cuticle",
+     "particle",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Noah language cuticle",
+     "cuticle particle"
+    ]
+   },
+   "tw": {
+    "summary": "成員把粒子(particle)說成指緣死皮(cuticle)，被說是染上諾亞語並反問是指隕石還是指甲",
+    "keywords": [
+     "指緣死皮",
+     "粒子",
+     "口誤"
+    ],
+    "queries": [
+     "諾亞語 指緣死皮",
+     "粒子 指緣死皮"
+    ]
+   }
+  },
+  {
+   "start": 1145,
+   "ko": "타이틀곡 본 새비지를 처음 라이브로 부르고 드디어 몸이 근질거렸다고 한다",
+   "ja": {
+    "summary": "タイトル曲Born Savageを初ライブ披露し、ようやく体がウズウズしていたと話す",
+    "keywords": [
+     "Born Savage",
+     "初ライブ",
+     "ステージ"
+    ],
+    "queries": [
+     "Born Savage 初ライブ",
+     "PLAVE カムバックステージ"
+    ]
+   },
+   "en": {
+    "summary": "PLAVE performs the title track Born Savage live for the first time and says they were itching to show it",
+    "keywords": [
+     "Born Savage",
+     "first live",
+     "stage"
+    ],
+    "queries": [
+     "Born Savage first live",
+     "Born Savage comeback stage"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE首次現場演唱主打歌Born Savage，並表示終於等到這一天、早就手癢想表現了",
+    "keywords": [
+     "Born Savage",
+     "首唱",
+     "舞台"
+    ],
+    "queries": [
+     "Born Savage 首唱",
+     "Born Savage 回歸舞台"
+    ]
+   }
+  },
+  {
+   "start": 1410,
+   "ko": "밤비가 본 새비지 소개를 읽다가 얼터너티브의 뜻을 묻자 네이티브한 말이라고 한다",
+   "ja": {
+    "summary": "バンビがBorn Savageの紹介を読みながらオルタナティブの意味を聞かれ、ネイティブな言葉だと答える",
+    "keywords": [
+     "オルタナティブ",
+     "ネイティブ",
+     "曲紹介",
+     "MC"
+    ],
+    "queries": [
+     "バンビ オルタナティブ ネイティブ",
+     "バンビ 曲紹介"
+    ]
+   },
+   "en": {
+    "summary": "While reading the Born Savage intro, Bamby is asked what alternative means and replies it is a native word",
+    "keywords": [
+     "alternative",
+     "native",
+     "song intro",
+     "MC"
+    ],
+    "queries": [
+     "Bamby alternative native",
+     "Bamby song intro"
+    ]
+   },
+   "tw": {
+    "summary": "斑比唸Born Savage歌曲介紹時被問到alternative是什麼意思，他回答那是道地的(native)詞",
+    "keywords": [
+     "alternative",
+     "native",
+     "歌曲介紹",
+     "MC"
+    ],
+    "queries": [
+     "斑比 alternative native",
+     "斑比 歌曲介紹"
+    ]
+   }
+  },
+  {
+   "start": 1500,
+   "ko": "칼리고 의상을 자랑하면서 예준은 옷깃을 절대 포기하지 못해 꿀이라는 말을 듣고 밤비는 앞만 보려고 모자를 썼다고 한다",
+   "ja": {
+    "summary": "Caligoの衣装を自慢し、イェジュンは襟を絶対に手放せず「ハチミツ」と言われ、バンビは前だけ見るため帽子を被ったと話す",
+    "keywords": [
+     "衣装自慢",
+     "ハチミツ",
+     "襟",
+     "帽子"
+    ],
+    "queries": [
+     "バンビ 前だけ見る 帽子",
+     "イェジュン 襟 ハチミツ"
+    ]
+   },
+   "en": {
+    "summary": "Showing off their Caligo outfits, Yejun refuses to drop his collar and gets called honey, while Bamby wears a hood to look only ahead",
+    "keywords": [
+     "outfit",
+     "honey",
+     "collar",
+     "hood"
+    ],
+    "queries": [
+     "Bamby hood look ahead",
+     "Yejun collar honey"
+    ]
+   },
+   "tw": {
+    "summary": "炫耀Caligo服裝時，藝俊絕不放棄立領被說像蜂蜜，斑比則說戴帽子是為了只往前看",
+    "keywords": [
+     "服裝炫耀",
+     "蜂蜜",
+     "領子",
+     "帽子"
+    ],
+    "queries": [
+     "斑比 帽子 只往前看",
+     "藝俊 領子 蜂蜜"
+    ]
+   }
+  },
+  {
+   "start": 1650,
+   "ko": "멤버들이 새 능력으로 소리를 보여 주는데 예준의 소리는 라면 끓는 소리라는 말을 듣는다",
+   "ja": {
+    "summary": "メンバーが新能力の音を披露するが、イェジュンの音はラーメンが沸騰する音だと言われる",
+    "keywords": [
+     "新能力",
+     "ラーメン",
+     "効果音",
+     "オオカミ"
+    ],
+    "queries": [
+     "イェジュン ラーメン 沸騰音",
+     "PLAVE 新能力"
+    ]
+   },
+   "en": {
+    "summary": "The members demonstrate sounds for their new powers, and Yejun’s sound is teased as boiling ramen water",
+    "keywords": [
+     "new power",
+     "ramen",
+     "sound effect",
+     "wolf"
+    ],
+    "queries": [
+     "Yejun boiling ramen sound",
+     "PLAVE new powers"
+    ]
+   },
+   "tw": {
+    "summary": "成員展示新能力的音效，但藝俊發出的聲音被笑說像在煮泡麵",
+    "keywords": [
+     "新能力",
+     "泡麵",
+     "音效",
+     "狼"
+    ],
+    "queries": [
+     "藝俊 煮泡麵 聲音",
+     "PLAVE 新能力"
+    ]
+   }
+  },
+  {
+   "start": 1905,
+   "ko": "앨범 실물을 한 명씩 자랑하는데 하민은 비비를 13호로 발랐냐는 말을 듣는다",
+   "ja": {
+    "summary": "アルバム実物を一人ずつ自慢する中、ハミンはBBクリーム13号を塗ったのかと言われる",
+    "keywords": [
+     "アルバム自慢",
+     "BBクリーム",
+     "13号",
+     "CD"
+    ],
+    "queries": [
+     "ハミン 13号 BBクリーム",
+     "Caligo Pt.2 アルバム"
+    ]
+   },
+   "en": {
+    "summary": "While showing off the physical album one by one, Hamin is teased for looking like he wore shade 13 BB cream",
+    "keywords": [
+     "album reveal",
+     "BB cream",
+     "shade 13",
+     "CD"
+    ],
+    "queries": [
+     "Hamin shade 13 BB cream",
+     "Caligo Pt.2 album"
+    ]
+   },
+   "tw": {
+    "summary": "成員輪流炫耀實體專輯，河玟因為照片看起來很白被虧是不是擦了13號BB霜",
+    "keywords": [
+     "專輯炫耀",
+     "BB霜",
+     "13號",
+     "CD"
+    ],
+    "queries": [
+     "河玟 13號 BB霜",
+     "Caligo Pt.2 專輯"
+    ]
+   }
+  },
+  {
+   "start": 2230,
+   "ko": "은호가 그런 것 같아를 들으며 집에서 가운을 입고 러그 위에서 혼자 춤을 췄다고 한다",
+   "ja": {
+    "summary": "ウノが収録曲を聴きながら家でガウンを着てラグの上で一人踊っていたと話す",
+    "keywords": [
+     "ガウン",
+     "パジャマ",
+     "ダンス"
+    ],
+    "queries": [
+     "ウノ ガウン ダンス",
+     "ウノ ラグ ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he got so excited listening to the track that he danced alone on his rug wearing a robe at home",
+    "keywords": [
+     "robe",
+     "pajamas",
+     "dance"
+    ],
+    "queries": [
+     "Eunho robe dance",
+     "Eunho rug dance"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說在家聽著收錄曲太興奮，穿著居家浴袍在地毯上獨自跳舞",
+    "keywords": [
+     "浴袍",
+     "睡衣",
+     "舞蹈"
+    ],
+    "queries": [
+     "銀虎 浴袍 跳舞",
+     "銀虎 地毯 跳舞"
+    ]
+   }
+  },
+  {
+   "start": 2300,
+   "ko": "그런 것 같아를 라이브로 부르고 은호가 집에서 추던 춤을 보여 준다",
+   "ja": {
+    "summary": "ウノが家で踊っていたダンスを披露しつつ、ニュージャックスウィングの曲をライブで歌う",
+    "keywords": [
+     "ニュージャックスウィング",
+     "ライブ",
+     "ダンス"
+    ],
+    "queries": [
+     "ウノ 家 ダンス",
+     "PLAVE ライブ"
+    ]
+   },
+   "en": {
+    "summary": "PLAVE performs the retro new jack swing track live while Eunho shows off the dance he did at home",
+    "keywords": [
+     "new jack swing",
+     "live",
+     "dance"
+    ],
+    "queries": [
+     "Eunho home dance",
+     "PLAVE new jack swing live"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE現場演唱帶有復古New Jack Swing風格的收錄曲，銀虎也展示了他在家跳的舞",
+    "keywords": [
+     "New Jack Swing",
+     "現場",
+     "舞蹈"
+    ],
+    "queries": [
+     "銀虎 在家 跳舞",
+     "PLAVE 收錄曲 首唱"
+    ]
+   }
+  },
+  {
+   "start": 2590,
+   "ko": "라이브 시청자가 3만 명을 넘자 멤버들이 서로 이름을 바꿔 소개하고 은호가 여러 명이 된다",
+   "ja": {
+    "summary": "ライブ視聴者が3万人を超え、メンバーが互いの名前を入れ替えて自己紹介してウノが複数人になる",
+    "keywords": [
+     "自己紹介",
+     "3万人",
+     "同姓同名"
+    ],
+    "queries": [
+     "バンビ リーダー イェジュン",
+     "配信 3万人"
+    ]
+   },
+   "en": {
+    "summary": "After live viewers pass 30,000, the members swap names to introduce themselves, resulting in multiple Eunhos",
+    "keywords": [
+     "introduction",
+     "30k viewers",
+     "same name"
+    ],
+    "queries": [
+     "Bamby leader Yejun",
+     "live 30000 viewers"
+    ]
+   },
+   "tw": {
+    "summary": "直播觀眾突破3萬人，成員互換名字自我介紹，結果出現好幾個銀虎",
+    "keywords": [
+     "自我介紹",
+     "3萬人",
+     "同名同姓"
+    ],
+    "queries": [
+     "斑比 隊長 藝俊",
+     "直播 3萬人"
+    ]
+   }
+  },
+  {
+   "start": 2765,
+   "ko": "밤비가 오늘 방송의 옥에 티는 모자를 벗은 거라고 하자 다들 우리도 벗었다고 한다",
+   "ja": {
+    "summary": "バンビが今日の放送の「玉に瑕」は帽子を脱いだことだと言うと、全員も脱いだと返す",
+    "keywords": [
+     "玉に瑕",
+     "帽子",
+     "MC"
+    ],
+    "queries": [
+     "バンビ 玉に瑕",
+     "バンビ 帽子 脱ぐ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says the flaw of today’s broadcast is that he took off his hat, and the others reply they took things off too",
+    "keywords": [
+     "flaw",
+     "hat",
+     "MC"
+    ],
+    "queries": [
+     "Bamby broadcast flaw",
+     "Bamby took off hat"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說今天直播的瑕疵是他把帽子脫掉了，結果大家都說自己也脫了裝備",
+    "keywords": [
+     "瑕疵",
+     "帽子",
+     "MC"
+    ],
+    "queries": [
+     "斑比 瑕疵",
+     "斑比 脫帽子"
+    ]
+   }
+  },
+  {
+   "start": 2885,
+   "ko": "본 새비지라는 제목은 검색해도 안 나오는 말로 짓고 싶어서 한 시간 넘게 찾았고 가제는 록스타였다고 한다",
+   "ja": {
+    "summary": "Born Savageの曲名は検索に出ない言葉にしたくて1時間以上探し、仮題は「ロックスター」だったと話す",
+    "keywords": [
+     "曲名",
+     "ロックスター",
+     "作曲ビハインド",
+     "Born Savage"
+    ],
+    "queries": [
+     "Born Savage 曲名 ビハインド",
+     "Born Savage 仮題 ロックスター"
+    ]
+   },
+   "en": {
+    "summary": "They explain they spent over an hour finding a unique title for Born Savage, whose working title was Rockstar",
+    "keywords": [
+     "song title",
+     "Rockstar",
+     "composing story",
+     "Born Savage"
+    ],
+    "queries": [
+     "Born Savage title story",
+     "Born Savage Rockstar"
+    ]
+   },
+   "tw": {
+    "summary": "成員說為了讓Born Savage搜尋不到重複結果找了一小時以上，且最初的暫定歌名是Rockstar",
+    "keywords": [
+     "歌名",
+     "Rockstar",
+     "作曲幕後",
+     "Born Savage"
+    ],
+    "queries": [
+     "Born Savage 歌名 幕後",
+     "Born Savage 暫定歌名"
+    ]
+   }
+  },
+  {
+   "start": 3125,
+   "ko": "본 새비지가 너무 안 풀려서 작곡즈의 눈에 빛이 없어졌고 빨리 퇴근하려고 하다가 루나 하츠가 나왔다고 한다",
+   "ja": {
+    "summary": "Born Savageが難航して作曲ズの瞳の光が消え、早く退勤しようとしているうちにLunar Heartsが生まれたと話す",
+    "keywords": [
+     "作業",
+     "瞳孔",
+     "退勤",
+     "Lunar Hearts"
+    ],
+    "queries": [
+     "作曲ズ 瞳孔",
+     "Lunar Hearts 退勤"
+    ]
+   },
+   "en": {
+    "summary": "Getting stuck on Born Savage left the composer line lifeless-eyed, and rushing to go home led to creating Lunar Hearts",
+    "keywords": [
+     "recording",
+     "glazed eyes",
+     "clock out",
+     "Lunar Hearts"
+    ],
+    "queries": [
+     "composer line glazed eyes",
+     "Lunar Hearts go home"
+    ]
+   },
+   "tw": {
+    "summary": "因為Born Savage寫不出來導致作曲組兩眼無神，想趕快下班反而意外寫出了Lunar Hearts",
+    "keywords": [
+     "製作",
+     "眼神空洞",
+     "下班",
+     "Lunar Hearts"
+    ],
+    "queries": [
+     "作曲組 眼神空洞",
+     "Lunar Hearts 下班"
+    ]
+   }
+  },
+  {
+   "start": 3265,
+   "ko": "조명이 어두워서 하민이 까맣게 보이자 코난의 범인 같다고 한다",
+   "ja": {
+    "summary": "照明が暗くてハミンが真っ黒に見え、コナンの犯人のようだと話す",
+    "keywords": [
+     "コナンの犯人",
+     "照明",
+     "カムゴ"
+    ],
+    "queries": [
+     "ハミン コナン 犯人",
+     "ハミン カムゴ"
+    ]
+   },
+   "en": {
+    "summary": "With dim lighting making Hamin look pitch black, he jokes that he looks like the culprit from Detective Conan",
+    "keywords": [
+     "Conan culprit",
+     "lighting",
+     "Kkamgo"
+    ],
+    "queries": [
+     "Hamin Conan culprit",
+     "Hamin black cat"
+    ]
+   },
+   "tw": {
+    "summary": "因為燈光太暗讓河玟看起來黑漆漆的，他笑稱自己像《名偵探柯南》裡的犯人",
+    "keywords": [
+     "柯南犯人",
+     "燈光",
+     "Kkamgo"
+    ],
+    "queries": [
+     "河玟 柯南 犯人",
+     "河玟 黑貓"
+    ]
+   }
+  },
+  {
+   "start": 3535,
+   "ko": "노아가 대시는 힘든 상황을 깨는 곡이고 본 새비지는 네가 정답이라는 용기를 주는 곡이라고 한다",
+   "ja": {
+    "summary": "ノアがDashは苦しい状況を壊す曲で、Born Savageは君が正解だと勇気をくれる曲だと話す",
+    "keywords": [
+     "Dash",
+     "Born Savage",
+     "メッセージ",
+     "勇気"
+    ],
+    "queries": [
+     "ノア Born Savage 意味",
+     "Dash Born Savage 違い"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains Dash is about breaking through hardship, while Born Savage encourages listeners that they are the right answer",
+    "keywords": [
+     "Dash",
+     "Born Savage",
+     "message",
+     "courage"
+    ],
+    "queries": [
+     "Noah Born Savage meaning",
+     "Dash Born Savage difference"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋Dash是打破困境的歌，而Born Savage則是給予勇氣、告訴你「你就是正確答案」的歌",
+    "keywords": [
+     "Dash",
+     "Born Savage",
+     "訊息",
+     "勇氣"
+    ],
+    "queries": [
+     "諾亞 Born Savage 意義",
+     "Dash Born Savage 差異"
+    ]
+   }
+  },
+  {
+   "start": 3700,
+   "ko": "노아가 야생적으로 살라고 하자 갑자기 정글로 가면 안 된다며 장그래까지 말장난이 이어진다",
+   "ja": {
+    "summary": "ノアが野生的に生きろと言うと、急にジャングルへ行くなとツッコミが入り「チャングレ」まで駄洒落が続く",
+    "keywords": [
+     "ジャングル",
+     "野生",
+     "チャングレ",
+     "駄洒落"
+    ],
+    "queries": [
+     "ノア 野生的に生きろ",
+     "ジャングル チャングレ"
+    ]
+   },
+   "en": {
+    "summary": "When Noah says to live wildly, members warn against going to the jungle and spin puns all the way to Jang Geu-rae",
+    "keywords": [
+     "jungle",
+     "wild",
+     "Jang Geu-rae",
+     "pun"
+    ],
+    "queries": [
+     "Noah live wildly",
+     "jungle Jang Geu-rae"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞要大家像野獸般活著，被吐槽別突然跑去叢林，甚至一路諧音梗歪樓到「張克萊」",
+    "keywords": [
+     "叢林",
+     "野生",
+     "張克萊",
+     "諧音梗"
+    ],
+    "queries": [
+     "諾亞 野生生活",
+     "叢林 張克萊"
+    ]
+   }
+  },
+  {
+   "start": 3825,
+   "ko": "은호가 본 새비지에서 가장 힘들게 나온 부분이 해결됐을 때 소리를 질러 목이 나갔다고 한다",
+   "ja": {
+    "summary": "ウノがBorn Savageで一番苦労した部分が解決した時、叫びすぎて喉を痛めたと話す",
+    "keywords": [
+     "Bパート",
+     "ドーパミン",
+     "叫ぶ",
+     "Born Savage"
+    ],
+    "queries": [
+     "ウノ 喉 叫ぶ",
+     "Born Savage Bパート"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he yelled so hard that he lost his voice when they finally solved the hardest part of Born Savage",
+    "keywords": [
+     "B part",
+     "dopamine",
+     "screaming",
+     "Born Savage"
+    ],
+    "queries": [
+     "Eunho lost voice screaming",
+     "Born Savage B part"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說Born Savage最難產的B段終於完成時，他興奮到大吼結果把嗓子喊啞了",
+    "keywords": [
+     "B段",
+     "多巴胺",
+     "尖叫",
+     "Born Savage"
+    ],
+    "queries": [
+     "銀虎 喊啞",
+     "Born Savage B段"
+    ]
+   }
+  },
+  {
+   "start": 3910,
+   "ko": "3일 동안 노래로 해 보다가 포기하고 은호의 따발총 랩이 탄생했다고 한다",
+   "ja": {
+    "summary": "3日間ボーカルで試して諦めた結果、ウノのマシンガンラップが誕生したと話す",
+    "keywords": [
+     "マシンガンラップ",
+     "ウノラップ",
+     "Born Savage"
+    ],
+    "queries": [
+     "ウノ マシンガンラップ 誕生",
+     "Born Savage ラップ"
+    ]
+   },
+   "en": {
+    "summary": "After trying vocals on that section for three days and failing, they switched ideas and created Eunho’s rapid-fire rap",
+    "keywords": [
+     "rapid-fire rap",
+     "Eunho rap",
+     "Born Savage"
+    ],
+    "queries": [
+     "Eunho rapid-fire rap",
+     "Born Savage rap story"
+    ]
+   },
+   "tw": {
+    "summary": "原本試了三天想用唱的但失敗放棄，最後才誕生了銀虎的機關槍Rap",
+    "keywords": [
+     "機關槍Rap",
+     "銀虎Rap",
+     "Born Savage"
+    ],
+    "queries": [
+     "銀虎 機關槍Rap 誕生",
+     "Born Savage Rap"
+    ]
+   }
+  },
+  {
+   "start": 4070,
+   "ko": "멤버들이 은호의 따발 랩에 돌아가며 도전하고 하민은 기침을 참는 랩을 한다",
+   "ja": {
+    "summary": "メンバーがウノのマシンガンラップに順番に挑戦し、ハミンは咳をこらえるラップをする",
+    "keywords": [
+     "マシンガンラップ",
+     "咳ラップ",
+     "挑戦"
+    ],
+    "queries": [
+     "マシンガンラップ チャレンジ",
+     "ハミン 咳ラップ"
+    ]
+   },
+   "en": {
+    "summary": "Members take turns trying Eunho’s rapid-fire rap challenge, while Hamin brings up a cough-holding rap",
+    "keywords": [
+     "rapid-fire rap",
+     "cough rap",
+     "challenge"
+    ],
+    "queries": [
+     "rapid-fire rap challenge",
+     "Hamin cough rap"
+    ]
+   },
+   "tw": {
+    "summary": "成員輪流挑戰銀虎的機關槍Rap，河玟則提到像忍住咳嗽的「咳嗽Rap」",
+    "keywords": [
+     "機關槍Rap",
+     "咳嗽Rap",
+     "挑戰"
+    ],
+    "queries": [
+     "機關槍Rap 挑戰",
+     "河玟 咳嗽Rap"
+    ]
+   }
+  },
+  {
+   "start": 4455,
+   "ko": "노아가 가이드에서 은호가 후렴을 너무 잘 불러서 비슷하게 부르려고 애썼다고 솔직하게 말한다",
+   "ja": {
+    "summary": "ノアはガイドでウノがサビを上手く歌ったため、似た雰囲気にしようと努力したと率直に話す",
+    "keywords": [
+     "ガイド",
+     "サビ",
+     "褒め",
+     "パート"
+    ],
+    "queries": [
+     "ノア ウノ ガイド サビ",
+     "ノア 率直"
+    ]
+   },
+   "en": {
+    "summary": "Noah honestly admits Eunho sang the chorus guide so well that he tried hard to capture that exact vibe",
+    "keywords": [
+     "guide",
+     "chorus",
+     "praise",
+     "part"
+    ],
+    "queries": [
+     "Noah Eunho guide chorus",
+     "Noah honest"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞坦白說銀虎在Demo唱副歌時唱得太好，所以自己錄音時很努力想唱出那個感覺",
+    "keywords": [
+     "Demo",
+     "副歌",
+     "稱讚",
+     "分配"
+    ],
+    "queries": [
+     "諾亞 銀虎 Demo副歌",
+     "諾亞 坦白"
+    ]
+   }
+  },
+  {
+   "start": 4695,
+   "ko": "은호가 노아의 아우 소리가 부러워서 이불을 덮고 연습하다가 한 번 성공하고 잤다고 한다",
+   "ja": {
+    "summary": "ウノがノアの「アウ」の声が羨ましく、布団を被って練習して一度成功してから寝たと話す",
+    "keywords": [
+     "アウ",
+     "布団",
+     "練習",
+     "負けず嫌い"
+    ],
+    "queries": [
+     "ウノ 布団 アウ",
+     "ウノ アウ 練習"
+    ]
+   },
+   "en": {
+    "summary": "Envying Noah’s wolf howl sound, Eunho practiced under his blanket until he nailed it once and finally went to sleep",
+    "keywords": [
+     "howl",
+     "blanket",
+     "practice",
+     "competitive"
+    ],
+    "queries": [
+     "Eunho blanket howl",
+     "Eunho howl practice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎羨慕諾亞的狼嚎「阿嗚」聲，躲在棉被裡一直練習到成功一次才去睡覺",
+    "keywords": [
+     "狼嚎",
+     "棉被",
+     "練習",
+     "好勝心"
+    ],
+    "queries": [
+     "銀虎 棉被 狼嚎",
+     "銀虎 狼嚎 練習"
+    ]
+   }
+  },
+  {
+   "start": 4785,
+   "ko": "에너제틱 부분의 소리를 만들려고 음높이와 속도를 하나하나 계산해서 이과 같았다고 한다",
+   "ja": {
+    "summary": "Energeticの部分の音を作るため音高と速度を一つずつ計算し、理系のようだったと話す",
+    "keywords": [
+     "Energetic",
+     "理系",
+     "逆算",
+     "作曲ビハインド"
+    ],
+    "queries": [
+     "Energetic 数学的",
+     "作曲ズ 理系"
+    ]
+   },
+   "en": {
+    "summary": "To recreate the sound in Energetic, they calculated pitch and speed one by one like math nerds",
+    "keywords": [
+     "Energetic",
+     "science nerd",
+     "calculation",
+     "composing"
+    ],
+    "queries": [
+     "Energetic math",
+     "composer line science"
+    ]
+   },
+   "tw": {
+    "summary": "為了做出Energetic那段的音效，他們一個個計算音高跟速度，過程像理科生一樣",
+    "keywords": [
+     "Energetic",
+     "理科",
+     "計算",
+     "作曲幕後"
+    ],
+    "queries": [
+     "Energetic 數學",
+     "作曲組 理科"
+    ]
+   }
+  },
+  {
+   "start": 5050,
+   "ko": "봄 새비지라고 하자 여름이면 여름 새비지라고 말장난한다",
+   "ja": {
+    "summary": "「春Savage」と言い間違えたことから、夏なら「夏Savage」と駄洒落が続く",
+    "keywords": [
+     "春Savage",
+     "駄洒落"
+    ],
+    "queries": [
+     "春 Savage",
+     "夏 Savage"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says Spring Savage by mistake, the members joke that summer would be Summer Savage",
+    "keywords": [
+     "Spring Savage",
+     "pun"
+    ],
+    "queries": [
+     "Spring Savage",
+     "Summer Savage"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把Born Savage說成「春Savage」，成員順著開玩笑說夏天就是「夏Savage」",
+    "keywords": [
+     "春Savage",
+     "諧音梗"
+    ],
+    "queries": [
+     "春 Savage",
+     "夏 Savage"
+    ]
+   }
+  },
+  {
+   "start": 5110,
+   "ko": "은호가 체력을 길러야겠다고 하면서도 운동은 하고 싶을 때 시작하겠다고 한다",
+   "ja": {
+    "summary": "ウノが体力をつけないといけないと言いつつ、運動はやりたくなった時に始めると話す",
+    "keywords": [
+     "運動",
+     "体力",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ 運動 やりたくなったら",
+     "ウノ 体力作り"
+    ]
+   },
+   "en": {
+    "summary": "Eunho admits he needs to build stamina, yet says he will start working out whenever he feels like it",
+    "keywords": [
+     "workout",
+     "stamina",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho workout later",
+     "Eunho stamina"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說真的該練體力了，但被問何時開始卻說等想運動的時候再開始",
+    "keywords": [
+     "運動",
+     "體力",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 運動 想做再做",
+     "銀虎 體力"
+    ]
+   }
+  },
+  {
+   "start": 5240,
+   "ko": "하민이 본 새비지 안무에 좀비처럼 죽지 않는 모습을 숨겨 놓았다고 한다",
+   "ja": {
+    "summary": "ハミンがBorn Savageの振り付けにゾンビのように死なない姿を隠しておいたと話す",
+    "keywords": [
+     "ゾンビ",
+     "振り付け",
+     "ストーリー",
+     "Born Savage"
+    ],
+    "queries": [
+     "ハミン ゾンビ 振り付け",
+     "Born Savage 振り付け スポ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says they hid zombie-like, undying movements in the Born Savage choreography to continue the Dash story",
+    "keywords": [
+     "zombie",
+     "choreography",
+     "lore",
+     "Born Savage"
+    ],
+    "queries": [
+     "Hamin zombie choreography",
+     "Born Savage dance lore"
+    ]
+   },
+   "tw": {
+    "summary": "河玟表示在Born Savage的編舞中藏了許多像殭屍一樣打不死、死而復生的故事細節",
+    "keywords": [
+     "殭屍",
+     "編舞",
+     "故事線",
+     "Born Savage"
+    ],
+    "queries": [
+     "河玟 殭屍 編舞",
+     "Born Savage 編舞 爆雷"
+    ]
+   }
+  },
+  {
+   "start": 5690,
+   "ko": "은호가 밤비의 말을 분석해서 일단은 이렇게라고 하면 어차피 바뀌니까 외우지 않는다고 한다",
+   "ja": {
+    "summary": "ウノがバンビの発言を分析し、「一応こうする」と言ったらどうせ変わるから覚えないと話す",
+    "keywords": [
+     "バンビ取説",
+     "フィックス",
+     "振り付け修正"
+    ],
+    "queries": [
+     "ウノ バンビ 一応",
+     "バンビ フィックス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals he cracked Bamby’s code: whenever Bamby says “for now,” it always changes so he skips memorizing it",
+    "keywords": [
+     "Bamby manual",
+     "fixed",
+     "choreography edit"
+    ],
+    "queries": [
+     "Eunho Bamby for now",
+     "Bamby fixed"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說他已經摸透斑比了，只要斑比說「先這樣學」，反正一定會改所以乾脆不記",
+    "keywords": [
+     "斑比說明書",
+     "定案",
+     "修改編舞"
+    ],
+    "queries": [
+     "銀虎 斑比 先這樣",
+     "斑比 定案"
+    ]
+   }
+  },
+  {
+   "start": 5950,
+   "ko": "은호가 안무 아이디어를 백 가지나 내는데 밤비가 안 봐 준다고 서운해한다",
+   "ja": {
+    "summary": "ウノが振り付けアイデアを100個くらい出しているのに、バンビが見てくれないと拗ねる",
+    "keywords": [
+     "振り付けアイデア",
+     "無反応",
+     "エンターテイナー"
+    ],
+    "queries": [
+     "ウノ 振り付けアイデア 100個",
+     "ウノ バンビ 拗ねる"
+    ]
+   },
+   "en": {
+    "summary": "Eunho complains that he pitches about a hundred choreography ideas, but Bamby barely looks at them",
+    "keywords": [
+     "choreography ideas",
+     "no reaction",
+     "showman"
+    ],
+    "queries": [
+     "Eunho 100 dance ideas",
+     "Eunho Bamby ignore"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎委屈地說自己提了一百個編舞點子，但斑比都不看他",
+    "keywords": [
+     "編舞點子",
+     "沒反應",
+     "綜藝魂"
+    ],
+    "queries": [
+     "銀虎 100個編舞點子",
+     "銀虎 斑比 不看"
+    ]
+   }
+  },
+  {
+   "start": 6170,
+   "ko": "예준만 낼 수 있는 아주 낮은 소리는 이불을 덮고 연습해도 안 된다고 한다",
+   "ja": {
+    "summary": "イェジュンしか出せない超低音は、布団を被って練習しても出ないと話す",
+    "keywords": [
+     "低音",
+     "Lunar Hearts"
+    ],
+    "queries": [
+     "イェジュン 低音 布団",
+     "イェジュンにしかできない"
+    ]
+   },
+   "en": {
+    "summary": "The members say Yejun’s ultra-low part in Lunar Hearts is impossible to copy even under a blanket",
+    "keywords": [
+     "low note",
+     "Lunar Hearts"
+    ],
+    "queries": [
+     "Yejun low note blanket",
+     "only Yejun can sing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說藝俊在Lunar Hearts裡的超低音，就算躲在棉被裡怎麼練都唱不出來",
+    "keywords": [
+     "低音",
+     "Lunar Hearts"
+    ],
+    "queries": [
+     "藝俊 低音 棉被",
+     "只有藝俊能唱"
+    ]
+   }
+  },
+  {
+   "start": 6200,
+   "ko": "밤비가 노아의 흥흥흥과 하민의 그런 것 같아를 칭찬하고 하민이 녹음 때 작두를 탔다고 한다",
+   "ja": {
+    "summary": "バンビがノアの曲やハミンの曲を褒め、ハミンは録音時に神がかったと話す",
+    "keywords": [
+     "キリングパート",
+     "褒め",
+     "録音"
+    ],
+    "queries": [
+     "ハミン 神がかった",
+     "ハミン キリングパート"
+    ]
+   },
+   "en": {
+    "summary": "Bamby praises Noah’s and Hamin’s standout parts, and the members say Hamin was completely on fire during recording",
+    "keywords": [
+     "killing part",
+     "praise",
+     "recording"
+    ],
+    "queries": [
+     "Hamin on fire recording",
+     "Bamby praise Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "斑比稱讚諾亞在《哼哼哼》和河玟在收錄曲的表現，大家說河玟錄音那天簡直像開外掛",
+    "keywords": [
+     "亮點部分",
+     "稱讚",
+     "錄音"
+    ],
+    "queries": [
+     "河玟 開外掛",
+     "河玟 錄音 亮點"
+    ]
+   }
+  },
+  {
+   "start": 6430,
+   "ko": "밤비가 루나 하츠에서 마음껏의 껏을 못 부르고 다시 할게요만 계속했다고 한다",
+   "ja": {
+    "summary": "バンビがLunar Heartsで「心ゆくまで」の発音がうまくいかず、「やり直します」ばかり言っていたと話す",
+    "keywords": [
+     "発音",
+     "Lunar Hearts",
+     "やり直し",
+     "録音"
+    ],
+    "queries": [
+     "バンビ 発音 録音",
+     "バンビ やり直します"
+    ]
+   },
+   "en": {
+    "summary": "Noah mimics how Bamby struggled with one Korean syllable in Lunar Hearts and kept restarting in the booth",
+    "keywords": [
+     "pronunciation",
+     "Lunar Hearts",
+     "restart",
+     "recording"
+    ],
+    "queries": [
+     "Bamby Lunar Hearts pronunciation",
+     "Bamby restart"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞模仿斑比在錄Lunar Hearts時一直卡在某個高音字，不斷喊「我重來」",
+    "keywords": [
+     "發音",
+     "Lunar Hearts",
+     "重來",
+     "錄音"
+    ],
+    "queries": [
+     "斑比 Lunar Hearts 發音",
+     "斑比 重來"
+    ]
+   }
+  },
+  {
+   "start": 6555,
+   "ko": "꽃송이들의 퍼레이드를 녹음하면서 예준이 졸면서 도왔고 가사가 뚬 아니면 따라서 어려웠다고 한다",
+   "ja": {
+    "summary": "「花たちのパレード」の録音をイェジュンがうとうとしながら手伝い、歌詞が「トゥム」か「タ」ばかりで難しかったと話す",
+    "keywords": [
+     "花たちのパレード",
+     "アカペラ",
+     "歌詞",
+     "録音"
+    ],
+    "queries": [
+     "アカペラ 歌詞",
+     "PLAVE アカペラ 録音"
+    ]
+   },
+   "en": {
+    "summary": "Yejun helped record Parade of Blossoms while half asleep, and the members struggled because the acapella lyrics were just sounds like doom and tta",
+    "keywords": [
+     "Parade of Blossoms",
+     "acapella",
+     "lyrics",
+     "recording"
+    ],
+    "queries": [
+     "acapella doom tta lyrics",
+     "Parade of Blossoms recording"
+    ]
+   },
+   "tw": {
+    "summary": "錄製《花朵們的遊行》時藝俊邊打瞌睡邊幫忙，成員們說歌詞全都是「督」或「搭」，非常難唱",
+    "keywords": [
+     "花朵們的遊行",
+     "阿卡貝拉",
+     "歌詞",
+     "錄音"
+    ],
+    "queries": [
+     "阿卡貝拉 歌詞",
+     "花朵們的遊行 錄音"
+    ]
+   }
+  },
+  {
+   "start": 6700,
+   "ko": "은호가 아파서 집에서 쉴 때 미안해서 한두 시간마다 녹음이 어떠냐고 물었다고 한다",
+   "ja": {
+    "summary": "ウノが体調不良で自宅で休んでいた時、申し訳なくて1〜2時間おきに録音を気にして電話したと話す",
+    "keywords": [
+     "風邪",
+     "申し訳なさ",
+     "録音"
+    ],
+    "queries": [
+     "ウノ 録音 どうですか",
+     "ウノ 体調不良"
+    ]
+   },
+   "en": {
+    "summary": "While sick at home, Eunho felt so bad that he called every hour or two to check how recording was going",
+    "keywords": [
+     "sick",
+     "apologetic",
+     "recording"
+    ],
+    "queries": [
+     "Eunho how is recording",
+     "Eunho sick sorry"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說生病在家休息時覺得很抱歉，每隔一兩小時就打電話問錄音還好嗎",
+    "keywords": [
+     "生病",
+     "抱歉",
+     "錄音"
+    ],
+    "queries": [
+     "銀虎 錄音還好嗎",
+     "銀虎 生病抱歉"
+    ]
+   }
+  },
+  {
+   "start": 6755,
+   "ko": "노아가 이미 음반을 인쇄했는데도 꽃송이들의 퍼레이드 음원에 손가락 소리를 더 넣어 두 버전이 됐다고 한다",
+   "ja": {
+    "summary": "ノアがCD印刷後に花たちのパレードの音源へ指パッチンを追加し、2バージョンになったと話す",
+    "keywords": [
+     "スナップ",
+     "CDバージョン",
+     "音源バージョン",
+     "花たちのパレード"
+    ],
+    "queries": [
+     "花たちのパレード CD 音源 違い",
+     "ノア スナップ"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares they added finger snaps after the CDs went to print, leaving two versions of Parade of Blossoms",
+    "keywords": [
+     "finger snap",
+     "CD version",
+     "streaming version",
+     "Parade of Blossoms"
+    ],
+    "queries": [
+     "Parade of Blossoms CD vs streaming",
+     "Noah snaps"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說CD印好後又在《花朵們的遊行》音源加了彈指聲，所以現在有兩個版本",
+    "keywords": [
+     "彈指",
+     "CD版本",
+     "音源版本",
+     "花朵們的遊行"
+    ],
+    "queries": [
+     "花朵們的遊行 CD 音源 差異",
+     "諾亞 彈指"
+    ]
+   }
+  },
+  {
+   "start": 7000,
+   "ko": "은호가 아파서 없을 때 멤버들이 꽃송이들의 퍼레이드에서 가장 어려운 화음을 은호에게 맡기고 전화로 꼬셨다고 한다",
+   "ja": {
+    "summary": "ウノが病気で不在の間、メンバーが一番難しいハモリをウノに任せて電話で説得したと話す",
+    "keywords": [
+     "犠牲パート",
+     "ハモリ",
+     "電話",
+     "808"
+    ],
+    "queries": [
+     "ウノ 犠牲パート",
+     "ウノ 電話 説得"
+    ]
+   },
+   "en": {
+    "summary": "While Eunho was out sick, the members assigned him the hardest harmony in Parade of Blossoms and sweet-talked him on the phone",
+    "keywords": [
+     "sacrifice part",
+     "harmony",
+     "phone call"
+    ],
+    "queries": [
+     "Eunho hardest harmony",
+     "Eunho phone call"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎生病不在時，成員把《花朵們的遊行》最難的和聲派給他，還打電話吹捧說服他",
+    "keywords": [
+     "犧牲部分",
+     "和聲",
+     "電話"
+    ],
+    "queries": [
+     "銀虎 最難和聲",
+     "銀虎 電話 說服"
+    ]
+   }
+  },
+  {
+   "start": 7600,
+   "ko": "은호와 노아가 그런 것 같아에서 음악을 잠깐 멈출지 말지로 의견이 갈렸다고 한다",
+   "ja": {
+    "summary": "ウノとノアが曲の中で一瞬音楽を止めるかどうか意見が割れ、多数決で決めたと話す",
+    "keywords": [
+     "意見の相違",
+     "多数決",
+     "作曲ズ"
+    ],
+    "queries": [
+     "ウノ ノア 意見対立",
+     "作曲ズ 多数決"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho disagreed on whether to add a musical break in the track, so the trio usually settles things by vote",
+    "keywords": [
+     "disagreement",
+     "majority vote",
+     "composer line"
+    ],
+    "queries": [
+     "Eunho Noah break disagreement",
+     "composer line vote"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎為了收錄曲中要不要留一段音樂空白而意見分歧，平常三人都是多數決",
+    "keywords": [
+     "意見分歧",
+     "多數決",
+     "作曲組"
+    ],
+    "queries": [
+     "銀虎 諾亞 意見不合",
+     "作曲組 多數決"
+    ]
+   }
+  },
+  {
+   "start": 8030,
+   "ko": "노아가 우리의 1초가 플리의 1년이라며 세계관을 즉석에서 만들고 원래 있던 이야기라고 한다",
+   "ja": {
+    "summary": "ノアが「僕らの1秒はPLLIの1年」と世界観を即興で作り、前からあった話だと主張する",
+    "keywords": [
+     "世界観",
+     "1秒1年",
+     "年齢",
+     "創作"
+    ],
+    "queries": [
+     "ノア 世界観 創作",
+     "僕らの1秒 PLLIの1年"
+    ]
+   },
+   "en": {
+    "summary": "Noah invents on the spot that one second for them equals one year for PLLI, insisting it was always the lore",
+    "keywords": [
+     "lore",
+     "1 second 1 year",
+     "age",
+     "made up"
+    ],
+    "queries": [
+     "Noah lore made up",
+     "1 second 1 year PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞即興編出「我們的1秒是PLLI的1年」的世界觀，還堅稱原本就有這設定",
+    "keywords": [
+     "世界觀",
+     "1秒1年",
+     "年齡",
+     "編造"
+    ],
+    "queries": [
+     "諾亞 編造世界觀",
+     "我們的1秒 PLLI的1年"
+    ]
+   }
+  },
+  {
+   "start": 8160,
+   "ko": "밤비가 날씨와 벚꽃 이야기를 한참 하다가 자기는 지지 않는 벚꽃이라고 고백한다",
+   "ja": {
+    "summary": "バンビが天気や桜の話を長く続けた後、自分は散らない桜だと語る",
+    "keywords": [
+     "散らない桜",
+     "感想",
+     "桜"
+    ],
+    "queries": [
+     "バンビ 散らない桜",
+     "バンビ 桜 トーク"
+    ]
+   },
+   "en": {
+    "summary": "After rambling about the weather and cherry blossoms, Bamby confesses that he is a cherry blossom that never falls",
+    "keywords": [
+     "never-fading cherry blossom",
+     "weather"
+    ],
+    "queries": [
+     "Bamby never-fading cherry blossom",
+     "Bamby cherry blossom"
+    ]
+   },
+   "tw": {
+    "summary": "斑比聊了半天天氣跟櫻花，最後告白說自己是「不會凋謝的櫻花」",
+    "keywords": [
+     "不會凋謝的櫻花",
+     "心得",
+     "櫻花"
+    ],
+    "queries": [
+     "斑比 不凋謝的櫻花",
+     "斑比 櫻花"
+    ]
+   }
+  },
+  {
+   "start": 8385,
+   "ko": "하민과 밤비가 서로 자기야라고 부르자 왜 맨날 자기라고 하냐는 말을 듣는다",
+   "ja": {
+    "summary": "ハミンとバンビが互いを「ダーリン」と呼び合い、なぜ毎日そう呼ぶのかとツッコまれる",
+    "keywords": [
+     "ダーリン",
+     "愛称",
+     "スクショタイム"
+    ],
+    "queries": [
+     "ハミン バンビ ダーリン",
+     "マンネズ 愛称"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin and Bamby call each other “darling,” the others tease them for always using that pet name",
+    "keywords": [
+     "darling",
+     "pet name",
+     "screenshot time"
+    ],
+    "queries": [
+     "Hamin Bamby darling",
+     "maknae line nickname"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和斑比互叫「親愛的」，被其他成員吐槽為什麼每天都要這樣叫",
+    "keywords": [
+     "親愛的",
+     "暱稱",
+     "截圖時間"
+    ],
+    "queries": [
+     "河玟 斑比 親愛的",
+     "忙內line 暱稱"
+    ]
+   }
+  }
+ ]
+}

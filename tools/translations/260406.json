@@ -1,0 +1,1484 @@
+{
+ "videoId": "EP5Eg_qWYPw",
+ "date": "2026-04-06",
+ "episodes": [
+  {
+   "start": 189,
+   "ko": "노아가 소스를 뺀 스테이크 덮밥은 완벽한 식단이라고 하자 은호가 버터가 들어갔다고 한다",
+   "ja": {
+    "summary": "ノアがソースを抜いたステーキ丼は完璧な食事だと言うと、ウノがバターが入っていると指摘する",
+    "keywords": [
+     "ステーキ丼",
+     "ソース",
+     "バター",
+     "食事管理"
+    ],
+    "queries": [
+     "ノア ステーキ丼",
+     "ウノ バター"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls his sauceless steak rice bowl a perfect diet meal, until Eunho points out it’s cooked with butter",
+    "keywords": [
+     "steak bowl",
+     "sauce",
+     "butter",
+     "diet"
+    ],
+    "queries": [
+     "Noah steak bowl",
+     "Eunho butter"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說去醬的牛排蓋飯是完美減脂餐，結果銀虎指出裡面加了奶油",
+    "keywords": [
+     "牛排蓋飯",
+     "醬汁",
+     "奶油",
+     "減脂"
+    ],
+    "queries": [
+     "諾亞 牛排蓋飯",
+     "銀虎 奶油"
+    ]
+   }
+  },
+  {
+   "start": 312,
+   "ko": "은호가 먹는 라볶이 컵라면을 한입 먹은 노아가 매운 라면까지 다 먹고 후회한다",
+   "ja": {
+    "summary": "ウノの食べていたラッポッキのカップ麺を一口もらったノアが、辛いラーメンまで完食して後悔する",
+    "keywords": [
+     "ラッポッキ",
+     "ジンラーメン",
+     "MZ",
+     "食べすぎ"
+    ],
+    "queries": [
+     "ウノ せいで ラーメン",
+     "ノア ラッポッキ 一口"
+    ]
+   },
+   "en": {
+    "summary": "After trying one bite of Eunho’s cup rabokki, Noah ends up finishing a spicy ramen too and regrets it",
+    "keywords": [
+     "rabokki",
+     "Jin Ramen",
+     "MZ",
+     "overeating"
+    ],
+    "queries": [
+     "Noah rabokki bite",
+     "Eunho ramen fault"
+    ]
+   },
+   "tw": {
+    "summary": "吃了一口銀虎的辣炒年糕泡麵後，諾亞連辣泡麵都吃光，直呼好後悔",
+    "keywords": [
+     "辣炒年糕麵",
+     "辛泡麵",
+     "MZ",
+     "吃太多"
+    ],
+    "queries": [
+     "諾亞 辣炒年糕麵",
+     "銀虎 害吃泡麵"
+    ]
+   }
+  },
+  {
+   "start": 465,
+   "ko": "노아가 자기만 배가 나왔는지 확인하려고 은호와 하민의 배를 만져 보고 안심했다고 한다",
+   "ja": {
+    "summary": "ノアが自分だけお腹が出ているか確認しようとウノとハミンのお腹を触り、安心したと話す",
+    "keywords": [
+     "お腹",
+     "階級",
+     "比較",
+     "ダイエット"
+    ],
+    "queries": [
+     "ノア お腹 触る",
+     "ウノ お腹 同じ"
+    ]
+   },
+   "en": {
+    "summary": "Noah pokes Eunho and Hamin’s bellies to check if only his is bloated, then feels relieved",
+    "keywords": [
+     "belly",
+     "frame",
+     "comparison",
+     "diet"
+    ],
+    "queries": [
+     "Noah poke belly",
+     "Eunho belly same"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞為了確認是不是只有自己肚子變大，摸了銀虎和河玟的肚子後鬆了口氣",
+    "keywords": [
+     "肚子",
+     "體型",
+     "比較",
+     "減肥"
+    ],
+    "queries": [
+     "諾亞 摸肚子",
+     "銀虎 肚子一樣"
+    ]
+   }
+  },
+  {
+   "start": 560,
+   "ko": "노아가 요즘 밤비는 막 살아서 최대로 망가졌다고 폭로한다",
+   "ja": {
+    "summary": "ノアが最近のバンビは好き勝手に生きていて過去最高に崩れていると暴露する",
+    "keywords": [
+     "自由奔放",
+     "暴露"
+    ],
+    "queries": [
+     "ノア バンビ 崩れた",
+     "バンビ 適当に生きる"
+    ]
+   },
+   "en": {
+    "summary": "Noah exposes that Bamby has been living recklessly lately and is at his peak “fallen apart” state",
+    "keywords": [
+     "reckless",
+     "expose"
+    ],
+    "queries": [
+     "Noah Bamby fallen apart",
+     "Bamby reckless"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料最近斑比過得超放縱，狀態是認識以來最崩壞的時候",
+    "keywords": [
+     "放縱",
+     "爆料"
+    ],
+    "queries": [
+     "諾亞 斑比 崩壞",
+     "斑比 放縱"
+    ]
+   }
+  },
+  {
+   "start": 620,
+   "ko": "노아와 은호가 1년 내내 몸을 똑같이 유지하는 예준을 얄밉다고 하고 나머지 멤버는 고무줄이라고 한다",
+   "ja": {
+    "summary": "ノアとウノが一年中体型を維持するイェジュンを憎たらしいと言い、他のメンバーはゴム紐だと言う",
+    "keywords": [
+     "体型管理",
+     "ゴム紐",
+     "憎たらしい"
+    ],
+    "queries": [
+     "イェジュン 365日 同じ体",
+     "イェジュン お腹"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho jokingly resent Yejun for staying the exact same weight all year while everyone else fluctuates like rubber bands",
+    "keywords": [
+     "body management",
+     "rubber band",
+     "envious"
+    ],
+    "queries": [
+     "Yejun 365 days body",
+     "Yejun weight"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎說藝俊一年四季維持同一個身材很討人厭，其他成員都像橡皮筋一樣",
+    "keywords": [
+     "身材管理",
+     "橡皮筋"
+    ],
+    "queries": [
+     "藝俊 365天 同身材",
+     "藝俊 肚子"
+    ]
+   }
+  },
+  {
+   "start": 945,
+   "ko": "새 앨범 수록곡의 장르를 숨기려고 꽃송이들의 퍼레이드는 트로트, 본 새비지는 발라드라고 거짓말한다",
+   "ja": {
+    "summary": "アルバム収録曲のジャンルを隠すため、「花たちのパレード」はトロット、「Born Savage」はバラードだと嘘をつく",
+    "keywords": [
+     "ネタバレ",
+     "トロット",
+     "バラード",
+     "ヘビメタ",
+     "嘘"
+    ],
+    "queries": [
+     "花たちのパレード トロット",
+     "ノア Born Savage バラード"
+    ]
+   },
+   "en": {
+    "summary": "To hide album genres, they lie that “Parade of Blossoms” is trot and “Born Savage” is a ballad",
+    "keywords": [
+     "spoiler",
+     "trot",
+     "ballad",
+     "heavy metal",
+     "lie"
+    ],
+    "queries": [
+     "Parade of Blossoms trot",
+     "Born Savage ballad"
+    ]
+   },
+   "tw": {
+    "summary": "為了隱藏新專輯曲風，大家撒謊說《花朵們的遊行》是演歌、《Born Savage》是抒情歌",
+    "keywords": [
+     "爆雷",
+     "演歌",
+     "抒情歌",
+     "重金屬",
+     "說謊"
+    ],
+    "queries": [
+     "花朵們的遊行 演歌",
+     "Born Savage 抒情歌"
+    ]
+   }
+  },
+  {
+   "start": 1300,
+   "ko": "은호가 그런 것 같아를 들으면서 집에서 혼자 춤을 춘다고 한다",
+   "ja": {
+    "summary": "ウノが「そんな気がする」を聴きながら家で一人踊っていると話す",
+    "keywords": [
+     "そんな気がする",
+     "家ダンス",
+     "騒音"
+    ],
+    "queries": [
+     "ウノ 家で一人ダンス",
+     "ウノ そんな気がする ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho admits he dances alone at home in his pajamas whenever he listens to the track",
+    "keywords": [
+     "dancing at home",
+     "pajamas",
+     "noise"
+    ],
+    "queries": [
+     "Eunho dances alone",
+     "Eunho pajamas dance"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說在家聽著那首歌的時候，都會穿著睡衣自己一個人跳舞",
+    "keywords": [
+     "家裡跳舞",
+     "睡衣",
+     "樓層噪音"
+    ],
+    "queries": [
+     "銀虎 在家跳舞",
+     "銀虎 一個人跳舞"
+    ]
+   }
+  },
+  {
+   "start": 1350,
+   "ko": "하민이 흥흥흥 노래방 영상에서 너무 부끄러워서 말이 느려졌고 은호는 0.5배속인 줄 알았다고 한다",
+   "ja": {
+    "summary": "ハミンが「Hmph hmph hmph」のカラオケ映像で照れて早口になれず、ウノは0.5倍速かと思ったと言う",
+    "keywords": [
+     "フンフンフン",
+     "デュエットカラオケ",
+     "0.5倍速",
+     "照れ"
+    ],
+    "queries": [
+     "ハミン 0.5倍速",
+     "ハミン PLLI あの歌知ってる"
+    ]
+   },
+   "en": {
+    "summary": "Hamin got so shy in the duet karaoke video that he spoke slowly, making Eunho think playback was at 0.5x speed",
+    "keywords": [
+     "Hmph hmph hmph",
+     "duet karaoke",
+     "0.5x speed",
+     "shy"
+    ],
+    "queries": [
+     "Hamin 0.5x speed",
+     "Hamin karaoke video"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在《哼哼哼》KTV影片裡害羞到講話變超慢，讓銀虎以為自己調到0.5倍速",
+    "keywords": [
+     "哼哼哼",
+     "合唱KTV",
+     "0.5倍速",
+     "害羞"
+    ],
+    "queries": [
+     "河玟 0.5倍速",
+     "河玟 KTV影片"
+    ]
+   }
+  },
+  {
+   "start": 1650,
+   "ko": "하민의 발음이 자기 말투를 따라 한 것이라며 노아가 하민어라고 하고 발음이 아기 같다는 댓글을 읽는다",
+   "ja": {
+    "summary": "ノアがハミンの発音を自分の真似だと言って「ハミン語」と呼び、赤ちゃんみたいというコメントを読む",
+    "keywords": [
+     "ハミン語",
+     "発音",
+     "赤ちゃん"
+    ],
+    "queries": [
+     "ハミン語",
+     "ハミン アルア 発音"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls Hamin’s pronunciation “Hamin language,” reading comments saying he sounds like a baby",
+    "keywords": [
+     "Hamin language",
+     "pronunciation",
+     "baby"
+    ],
+    "queries": [
+     "Hamin language",
+     "Hamin pronunciation baby"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說河玟的發音是學他的「河玟語」，還唸出說他像小寶寶的留言",
+    "keywords": [
+     "河玟語",
+     "發音",
+     "小寶寶"
+    ],
+    "queries": [
+     "河玟語",
+     "河玟 發音像寶寶"
+    ]
+   }
+  },
+  {
+   "start": 1760,
+   "ko": "노아가 노래방 영상에서 파이팅 플리짱이라고 한 것이 옛날 게임 아이디 같다고 놀림받는다",
+   "ja": {
+    "summary": "ノアがカラオケ映像で「ファイティン、PLLIちゃん」と言ったのが昔のゲームIDみたいだといじられる",
+    "keywords": [
+     "PLLIちゃん",
+     "ファイティン",
+     "スペース"
+    ],
+    "queries": [
+     "ノア PLLIちゃん",
+     "ノア ファイティン PLLIちゃん"
+    ]
+   },
+   "en": {
+    "summary": "Noah gets teased because saying “Fighting PLLI-jjang” in the karaoke video sounded like an old game username",
+    "keywords": [
+     "PLLI-jjang",
+     "fighting",
+     "spacing"
+    ],
+    "queries": [
+     "Noah PLLI-jjang",
+     "Noah fighting username"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在KTV影片說「加油PLLI醬」，被笑很像以前線上遊戲的帳號ID",
+    "keywords": [
+     "PLLI醬",
+     "加油",
+     "空格"
+    ],
+    "queries": [
+     "諾亞 PLLI醬",
+     "諾亞 遊戲ID"
+    ]
+   }
+  },
+  {
+   "start": 1888,
+   "ko": "노아가 윈드러너 선수 출신이라는 말을 듣고 은호와 하민이 놀린다",
+   "ja": {
+    "summary": "ノアがウィンドランナーの元プロだという話を持ち出され、ウノとハミンにいじられる",
+    "keywords": [
+     "ウィンドランナー",
+     "元選手",
+     "ゲーム"
+    ],
+    "queries": [
+     "ノア ウィンドランナー 選手",
+     "ノア クッキーラン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin tease Noah about claiming to be a retired Wind Runner pro",
+    "keywords": [
+     "Wind Runner",
+     "retired pro",
+     "game"
+    ],
+    "queries": [
+     "Noah Wind Runner pro",
+     "Noah Cookie Run"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟拿諾亞自稱是Wind Runner退役選手的事猛虧他",
+    "keywords": [
+     "Wind Runner",
+     "選手出身",
+     "遊戲"
+    ],
+    "queries": [
+     "諾亞 Wind Runner 選手",
+     "諾亞 跑跑薑餅人"
+    ]
+   }
+  },
+  {
+   "start": 2030,
+   "ko": "하민이 컴백 전에 마음을 가꾸고 있다고 하자 노아와 은호가 말없이 웃음을 참는다",
+   "ja": {
+    "summary": "ハミンがカムバ前にメンタルを整えていると言うと、ノアとウノが無言で笑いをこらえる",
+    "keywords": [
+     "メンタル管理",
+     "末っ子",
+     "笑い我慢"
+    ],
+    "queries": [
+     "ハミン メンタルケア",
+     "ハミン 目で怒ってる"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin says he’s cultivating his mindset before the comeback, Noah and Eunho silently hold back laughter",
+    "keywords": [
+     "mindset",
+     "maknae",
+     "try not to laugh"
+    ],
+    "queries": [
+     "Hamin mindset care",
+     "Noah Eunho hold laugh"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說回歸前正在調整心態，結果諾亞和銀虎在一旁默默憋笑",
+    "keywords": [
+     "心態管理",
+     "忙內",
+     "憋笑"
+    ],
+    "queries": [
+     "河玟 心態管理",
+     "諾亞銀虎憋笑"
+    ]
+   }
+  },
+  {
+   "start": 2140,
+   "ko": "노아의 친구가 확실히 잘하십니다라고 말하는 버릇이 멤버들 사이에서 유행한다고 한다",
+   "ja": {
+    "summary": "ノアの友人の「確かに上手です」という口癖がメンバーの間で流行っていると話す",
+    "keywords": [
+     "ノアの友人",
+     "流行語",
+     "確かに"
+    ],
+    "queries": [
+     "ノア 友人 流行語",
+     "確かに上手です"
+    ]
+   },
+   "en": {
+    "summary": "They share that Noah’s friend’s habit of saying “you’re definitely good” has become a running meme among them",
+    "keywords": [
+     "Noah’s friend",
+     "catchphrase",
+     "meme"
+    ],
+    "queries": [
+     "Noah friend meme",
+     "definitely good"
+    ]
+   },
+   "tw": {
+    "summary": "大家說諾亞朋友的口頭禪「確實很厲害呢」最近在成員之間大流行",
+    "keywords": [
+     "諾亞朋友",
+     "流行語",
+     "確實"
+    ],
+    "queries": [
+     "諾亞朋友 流行語",
+     "確實很厲害"
+    ]
+   }
+  },
+  {
+   "start": 2280,
+   "ko": "은호가 젊은 사람들 사이에서 씨앗호떡과 황금 잉어빵이 유행이라고 해서 몇 년도에서 왔냐는 말을 듣는다",
+   "ja": {
+    "summary": "ウノが若者の間でシードホットクや黄金たい焼きが流行していると言い、いつの時代から来たのかと言われる",
+    "keywords": [
+     "MZ",
+     "シードホットク",
+     "たい焼き",
+     "流行"
+    ],
+    "queries": [
+     "ウノ シードホットク たい焼き",
+     "ウノ MZじゃない"
+    ]
+   },
+   "en": {
+    "summary": "Eunho claims seed hotteok and golden fish bread are trendy among MZ youth, making them ask what year he’s from",
+    "keywords": [
+     "MZ",
+     "seed hotteok",
+     "fish bread",
+     "trend"
+    ],
+    "queries": [
+     "Eunho seed hotteok",
+     "Eunho not MZ"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說年輕人間很流行堅果糖餅和黃金鯛魚燒，被笑問到底是哪個年代來的",
+    "keywords": [
+     "MZ",
+     "堅果糖餅",
+     "鯛魚燒",
+     "流行"
+    ],
+    "queries": [
+     "銀虎 堅果糖餅",
+     "銀虎 不是MZ"
+    ]
+   }
+  },
+  {
+   "start": 2335,
+   "ko": "하민은 식단 카레를 먹고 노아는 비빔면도 맵다고 한다",
+   "ja": {
+    "summary": "ハミンはダイエットカレーを食べ、ノアはビビン麺も辛いと話す",
+    "keywords": [
+     "ダイエットカレー",
+     "ブルダック",
+     "ビビン麺",
+     "辛いもの"
+    ],
+    "queries": [
+     "ノア ビビン麺 辛い",
+     "ハミン ダイエットカレー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin talks about eating 100-calorie diet curry while Noah admits even bibimmyeon tastes spicy to him",
+    "keywords": [
+     "diet curry",
+     "Buldak",
+     "bibimmyeon",
+     "spicy"
+    ],
+    "queries": [
+     "Noah bibimmyeon spicy",
+     "Hamin diet curry"
+    ]
+   },
+   "tw": {
+    "summary": "河玟吃著100卡減脂咖哩，諾亞則說自己連拌冷麵都覺得辣",
+    "keywords": [
+     "減脂咖哩",
+     "火雞麵",
+     "拌冷麵",
+     "辣"
+    ],
+    "queries": [
+     "諾亞 拌冷麵 辣",
+     "河玟 減脂咖哩"
+    ]
+   }
+  },
+  {
+   "start": 2480,
+   "ko": "노아와 은호가 밤비는 유행하는 디저트를 다 먹어야 하고 하루에 일곱 끼를 먹는다고 한다",
+   "ja": {
+    "summary": "ノアとウノが、バンビは流行りのデザートを全部食べたがり、1日7食は食べると話す",
+    "keywords": [
+     "デザート",
+     "トレンド",
+     "7食",
+     "リス"
+    ],
+    "queries": [
+     "バンビ 7食 食べる",
+     "バンビ トレンド デザート"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho say Bamby feels pressured to try every trendy dessert and eats around 7 meals a day like a squirrel",
+    "keywords": [
+     "dessert",
+     "trend",
+     "7 meals",
+     "squirrel"
+    ],
+    "queries": [
+     "Bamby 7 meals",
+     "Bamby trendy desserts"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎說斑比看到流行甜點一定要吃，一天吃七餐像松鼠一樣",
+    "keywords": [
+     "甜點",
+     "流行",
+     "七餐",
+     "松鼠"
+    ],
+    "queries": [
+     "斑比 一天七餐",
+     "斑比 流行甜點"
+    ]
+   }
+  },
+  {
+   "start": 2610,
+   "ko": "노아가 쓴 향수가 다 팔려서 회사로부터 손편지와 향수를 선물받고 온몸에 뿌리고 왔다고 한다",
+   "ja": {
+    "summary": "ノアが使っている香水が完売してブランドから手紙と香水をもらい、全身につけてきたと話す",
+    "keywords": [
+     "香水",
+     "ヴァンクリーフ",
+     "完売",
+     "手紙"
+    ],
+    "queries": [
+     "ノア 香水 完売",
+     "ノア ヴァンクリーフ"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares that after his perfume sold out, the brand gifted him a bottle and handwritten letter, so he sprayed it everywhere",
+    "keywords": [
+     "perfume",
+     "Van Cleef",
+     "sold out",
+     "letter"
+    ],
+    "queries": [
+     "Noah perfume sold out",
+     "Noah Van Cleef gift"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說他用的香水賣到缺貨，收到品牌送的手寫信跟香水，今天噴了滿身過來",
+    "keywords": [
+     "香水",
+     "梵克雅寶",
+     "缺貨",
+     "手寫信"
+    ],
+    "queries": [
+     "諾亞 香水 缺貨",
+     "諾亞 梵克雅寶"
+    ]
+   }
+  },
+  {
+   "start": 2840,
+   "ko": "은호가 벚꽃을 로드뷰로 구경했다고 해서 불꽃놀이도 로드뷰로 보라는 말을 듣는다",
+   "ja": {
+    "summary": "ウノが桜をロードビューで見たと言い、花火もロードビューで見ろといじられる",
+    "keywords": [
+     "ロードビュー",
+     "桜",
+     "石村湖"
+    ],
+    "queries": [
+     "ウノ ロードビュー 桜",
+     "ウノ ロードビュー"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho says he viewed cherry blossoms on Street View, they joke he should watch fireworks that way too",
+    "keywords": [
+     "Street View",
+     "cherry blossom",
+     "Seokchon Lake"
+    ],
+    "queries": [
+     "Eunho Street View blossoms",
+     "Eunho Street View"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己用街景服務賞櫻，被吐槽那煙火也用街景看算了",
+    "keywords": [
+     "街景",
+     "櫻花",
+     "石村湖"
+    ],
+    "queries": [
+     "銀虎 街景 賞櫻",
+     "銀虎 街景"
+    ]
+   }
+  },
+  {
+   "start": 2960,
+   "ko": "벚꽃은 밤이 좋은지 낮이 좋은지 이야기하다가 은호가 밤에는 장미인지 개나리인지 모른다고 한다",
+   "ja": {
+    "summary": "桜は夜がいいか昼がいいか話し、ウノが夜はバラかレンギョウか分からないと言う",
+    "keywords": [
+     "桜",
+     "昼",
+     "夜"
+    ],
+    "queries": [
+     "ウノ 桜 夜 昼",
+     "ウノ バラか分からない"
+    ]
+   },
+   "en": {
+    "summary": "Debating day versus night cherry blossoms, Eunho says at night you can’t even tell if they’re roses or forsythias",
+    "keywords": [
+     "cherry blossom",
+     "day",
+     "night"
+    ],
+    "queries": [
+     "Eunho day night blossom",
+     "Eunho roses night"
+    ]
+   },
+   "tw": {
+    "summary": "討論白天還是晚上賞櫻好，銀虎說晚上根本分不出是玫瑰還是迎春花",
+    "keywords": [
+     "櫻花",
+     "白天",
+     "晚上"
+    ],
+    "queries": [
+     "銀虎 櫻花 白天晚上",
+     "銀虎 玫瑰"
+    ]
+   }
+  },
+  {
+   "start": 3140,
+   "ko": "플리가 모은 돌을 하나씩 고르는데 하민은 퇴사하고 싶은 마음을 눌러 주는 돌을 고른다",
+   "ja": {
+    "summary": "PLLIが集めた石を1つずつ選び、ハミンは退職したい気持ちを抑える石を引き当てる",
+    "keywords": [
+     "石",
+     "退職抑制石",
+     "効能"
+    ],
+    "queries": [
+     "ハミン 退職衝動抑制石",
+     "石選び"
+    ]
+   },
+   "en": {
+    "summary": "Picking stones collected by PLLI, Hamin draws one that suppresses the urge to quit his job",
+    "keywords": [
+     "stone",
+     "quit job inhibitor",
+     "effect"
+    ],
+    "queries": [
+     "Hamin quit job stone",
+     "stone effect"
+    ]
+   },
+   "tw": {
+    "summary": "大家選取PLLI收集的石頭，結果河玟抽到抑制離職衝動的石頭",
+    "keywords": [
+     "石頭",
+     "抑制離職石",
+     "效能"
+    ],
+    "queries": [
+     "河玟 抑制離職石",
+     "石頭效能"
+    ]
+   }
+  },
+  {
+   "start": 3465,
+   "ko": "은호가 근손실을 막아 주는 돌을 고르자 이미 다 녹아서 막을 근육이 없다고 하고 예준은 막대기라고 한다",
+   "ja": {
+    "summary": "ウノが筋損失を防ぐ石を選ぶと、もう溶けて守る筋肉がないと言われ、イェジュンは棒だと言われる",
+    "keywords": [
+     "筋損失",
+     "石",
+     "イェジュン 棒"
+    ],
+    "queries": [
+     "ウノ 筋損失防御石",
+     "イェジュン 棒 つらら"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho picks a muscle-loss prevention stone, they tease him he has no muscle left and call Yejun a stick",
+    "keywords": [
+     "muscle loss",
+     "stone",
+     "Yejun stick"
+    ],
+    "queries": [
+     "Eunho muscle stone",
+     "Yejun icicle stick"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎抽到防止掉肌肉的石頭，被笑肌肉早融光沒得防，還說藝俊像根冰柱",
+    "keywords": [
+     "掉肌肉",
+     "石頭",
+     "藝俊 冰柱"
+    ],
+    "queries": [
+     "銀虎 防掉肌石",
+     "藝俊 冰柱"
+    ]
+   }
+  },
+  {
+   "start": 3600,
+   "ko": "방송 중에 흥흥흥 뮤직비디오가 천만 조회를 넘어 박수를 치는데 타이틀곡이 밀릴까 걱정한다",
+   "ja": {
+    "summary": "配信中に「Hmph hmph hmph」のMVが1000万回再生を突破して拍手するが、タイトル曲が押されないか心配する",
+    "keywords": [
+     "フンフンフン",
+     "1000万回",
+     "お祝い"
+    ],
+    "queries": [
+     "フンフンフン MV 1000万",
+     "PLAVE 1000万回"
+    ]
+   },
+   "en": {
+    "summary": "Mid-live, the “Hmph hmph hmph” MV hits 10 million views, making them worry it’ll outshine the title track",
+    "keywords": [
+     "Hmph hmph hmph",
+     "10 million views",
+     "celebration"
+    ],
+    "queries": [
+     "Hmph hmph hmph 10M views",
+     "MV celebration"
+    ]
+   },
+   "tw": {
+    "summary": "直播中《哼哼哼》MV突破千萬觀看，大家鼓掌同時又擔心主打歌會不會被壓過",
+    "keywords": [
+     "哼哼哼",
+     "千萬觀看",
+     "慶祝"
+    ],
+    "queries": [
+     "哼哼哼 MV 千萬",
+     "突破千萬觀看"
+    ]
+   }
+  },
+  {
+   "start": 3815,
+   "ko": "노아가 고른 돌의 효능이 상대에게 위압감을 주는 기싸움이라 그냥 노아라는 말을 듣는다",
+   "ja": {
+    "summary": "ノアが選んだ石の効能が相手に威圧感を与える気迫系で、ただのノアだと言われる",
+    "keywords": [
+     "気迫",
+     "威圧感",
+     "石",
+     "不死鳥"
+    ],
+    "queries": [
+     "ノア 威圧感 石",
+     "ノア そのもの"
+    ]
+   },
+   "en": {
+    "summary": "The stone Noah picks intimidates opponents with fiery presence, so they laugh that it’s literally just Noah",
+    "keywords": [
+     "intimidation",
+     "aura",
+     "stone",
+     "phoenix"
+    ],
+    "queries": [
+     "Noah intimidation stone",
+     "Noah stone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞抽到的石頭效能是給對手壓迫感，被大家笑說根本就是諾亞本人",
+    "keywords": [
+     "氣場",
+     "壓迫感",
+     "石頭",
+     "不死鳥"
+    ],
+    "queries": [
+     "諾亞 壓迫感石",
+     "諾亞 本人"
+    ]
+   }
+  },
+  {
+   "start": 4000,
+   "ko": "노아가 흥흥흥을 부르는 방법을 가사에 표시하며 가르치고 뒤집는 소리를 돼지 꼬랑지라고 부른다",
+   "ja": {
+    "summary": "ノアが「Hmph hmph hmph」の歌い方を歌詞に書き込みながら教え、裏返す声を「豚のしっぽ」と呼ぶ",
+    "keywords": [
+     "フンフンフン",
+     "ボイストレーニング",
+     "豚のしっぽ",
+     "ビブラート"
+    ],
+    "queries": [
+     "ノア ボイストレーニング",
+     "ノア 豚のしっぽ"
+    ]
+   },
+   "en": {
+    "summary": "Noah gives a vocal lesson marking up the lyrics, calling a flipped vocal ornament a “pig’s tail”",
+    "keywords": [
+     "Hmph hmph hmph",
+     "vocal lesson",
+     "pig tail",
+     "vibrato"
+    ],
+    "queries": [
+     "Noah vocal training",
+     "Noah pig tail"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在歌詞上做記號教唱《哼哼哼》，把尾音上揚的轉音叫做「豬尾巴」",
+    "keywords": [
+     "哼哼哼",
+     "聲樂教學",
+     "豬尾巴",
+     "抖音"
+    ],
+    "queries": [
+     "諾亞 聲樂教學",
+     "諾亞 豬尾巴"
+    ]
+   }
+  },
+  {
+   "start": 4370,
+   "ko": "노아와 하민이 잔 비브라토를 연습하는 법을 알려 주며 처음에는 염소 소리가 날 수 있다고 한다",
+   "ja": {
+    "summary": "ノアとハミンが細かいビブラートの練習法を教え、最初はヤギの声になるかもしれないと話す",
+    "keywords": [
+     "ビブラート",
+     "ヤギ",
+     "スポンジボブ"
+    ],
+    "queries": [
+     "ノア ビブラート ヤギ",
+     "ハミン ビブラート 練習"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin teach light vibrato techniques, joking you might sound like a goat at first",
+    "keywords": [
+     "vibrato",
+     "goat",
+     "SpongeBob"
+    ],
+    "queries": [
+     "Noah vibrato goat",
+     "Hamin vibrato tip"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟教大家怎麼練細抖音，笑說一開始可能會像山羊叫",
+    "keywords": [
+     "抖音",
+     "山羊",
+     "海綿寶寶"
+    ],
+    "queries": [
+     "諾亞 抖音 山羊",
+     "河玟 抖音練習"
+    ]
+   }
+  },
+  {
+   "start": 4560,
+   "ko": "노아가 삐진 예준의 두두 표정을 흉내 내며 입꼬리를 내리고 노래하면 소리가 달라진다고 한다",
+   "ja": {
+    "summary": "ノアが拗ねたイェジュンのドゥドゥ顔を真似て、口角を下げて歌うと声が変わると話す",
+    "keywords": [
+     "ドゥドゥ",
+     "拗ね",
+     "口角",
+     "モノマネ"
+    ],
+    "queries": [
+     "ノア ドゥドゥ モノマネ",
+     "僕今水餃子だ"
+    ]
+   },
+   "en": {
+    "summary": "Noah mimics Yejun’s pouting Dudu face to show how dropping your mouth corners changes vocal tone",
+    "keywords": [
+     "Dudu",
+     "pout",
+     "mouth corners",
+     "impression"
+    ],
+    "queries": [
+     "Noah Dudu impression",
+     "Yejun vocal tone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞模仿藝俊生悶氣的Dudu表情，說嘴角往下拉唱歌聲音就會不一樣",
+    "keywords": [
+     "Dudu",
+     "生悶氣",
+     "嘴角",
+     "模仿"
+    ],
+    "queries": [
+     "諾亞 模仿Dudu",
+     "我現在是水餃"
+    ]
+   }
+  },
+  {
+   "start": 4860,
+   "ko": "노아가 한숨이 나와의 한숨을 너무 짜증 나지도 답답하지도 않게 쉬어야 한다고 해서 은호가 힘들었다고 한다",
+   "ja": {
+    "summary": "ノアが「ため息が出る」のため息をイライラしすぎず重くもしないように求め、ウノが大変だったと話す",
+    "keywords": [
+     "ため息",
+     "ディレクション",
+     "フンフンフン"
+    ],
+    "queries": [
+     "ノア ため息 ディレクション",
+     "ウノ ため息 練習"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains his picky directing for the song’s sigh, and Eunho remembers how exhausting it was to nail",
+    "keywords": [
+     "sigh",
+     "directing",
+     "Hmph hmph hmph"
+    ],
+    "queries": [
+     "Noah sigh directing",
+     "Eunho sigh practice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞要求歌詞裡的嘆氣不能太煩躁也不能太沉重，銀虎說當初錄這句超痛苦",
+    "keywords": [
+     "嘆氣",
+     "指導",
+     "哼哼哼"
+    ],
+    "queries": [
+     "諾亞 嘆氣指導",
+     "銀虎 嘆氣練習"
+    ]
+   }
+  },
+  {
+   "start": 4985,
+   "ko": "노아와 은호가 예준이 흥흥흥의 낮은 소리에서는 두두를 버리고 멋있게 불렀다고 칭찬한다",
+   "ja": {
+    "summary": "ノアとウノが、イェジュンは低音パートでドゥドゥを捨ててカッコよく歌っていたと褒める",
+    "keywords": [
+     "低音",
+     "ドゥドゥ",
+     "褒める"
+    ],
+    "queries": [
+     "イェジュン ドゥドゥ 捨てる",
+     "イェジュン フンフンフン 低音"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho praise Yejun for ditching his Dudu persona to deliver a sleek low-tone verse",
+    "keywords": [
+     "low tone",
+     "Dudu",
+     "praise"
+    ],
+    "queries": [
+     "Yejun ditch Dudu",
+     "Yejun low tone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎稱讚藝俊在低音部分拋棄了Dudu形象，唱得超級帥氣",
+    "keywords": [
+     "低音",
+     "Dudu",
+     "稱讚"
+    ],
+    "queries": [
+     "藝俊 拋棄Dudu",
+     "藝俊 低音"
+    ]
+   }
+  },
+  {
+   "start": 5235,
+   "ko": "노아가 흥흥흥을 부를 때는 입술이 나와야 한다며 은호의 얼굴을 보면서 지도했다고 한다",
+   "ja": {
+    "summary": "ノアが「Hmph hmph hmph」を歌う時は唇を突き出さないといけないと、ウノの顔を見て指導したと話す",
+    "keywords": [
+     "フンフンフン",
+     "唇",
+     "ディレクション",
+     "可愛さ"
+    ],
+    "queries": [
+     "ノア 唇 突き出す",
+     "ウノ 唇"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains you have to pout your lips while singing the chorus, staring straight at Eunho’s face during directing",
+    "keywords": [
+     "Hmph hmph hmph",
+     "lips",
+     "directing",
+     "cute"
+    ],
+    "queries": [
+     "Noah pout lips",
+     "Eunho directing"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說唱《哼哼哼》時一定要嘟嘴，錄音時都盯著銀虎的臉指導",
+    "keywords": [
+     "哼哼哼",
+     "嘴唇",
+     "指導",
+     "可愛"
+    ],
+    "queries": [
+     "諾亞 嘟嘴指導",
+     "銀虎 哭哭"
+    ]
+   }
+  },
+  {
+   "start": 5640,
+   "ko": "노아와 은호가 하민의 랩을 기침 랩이라고 부르자 하민이 이비인후과에 가겠다며 이름을 바꿔 달라고 한다",
+   "ja": {
+    "summary": "ノアとウノがハミンのラップを「咳ラップ」と呼ぶと、ハミンが耳鼻科に行くから名前を変えてほしいと言う",
+    "keywords": [
+     "咳ラップ",
+     "耳鼻科",
+     "ハミンラップ"
+    ],
+    "queries": [
+     "ハミン 咳ラップ",
+     "ハミン 耳鼻科"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho call Hamin’s style “cough rap,” making him joke he’ll visit an ENT clinic and ask for a cooler name",
+    "keywords": [
+     "cough rap",
+     "ENT clinic",
+     "Hamin rap"
+    ],
+    "queries": [
+     "Hamin cough rap",
+     "Hamin ENT clinic"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎把河玟的Rap叫做「咳嗽Rap」，河玟說要去耳鼻喉科看診，拜託幫他換個名稱",
+    "keywords": [
+     "咳嗽Rap",
+     "耳鼻喉科",
+     "河玟Rap"
+    ],
+    "queries": [
+     "河玟 咳嗽Rap",
+     "河玟 耳鼻喉科"
+    ]
+   }
+  },
+  {
+   "start": 6080,
+   "ko": "세 명이 협동 게임을 시작하며 서로 탓하지 말고 안아 주기로 약속했는데 바로 누구였냐고 따진다",
+   "ja": {
+    "summary": "3人が協力ゲームを始め、責めずに抱きしめ合おうと約束したのにすぐ誰のせいか問い詰める",
+    "keywords": [
+     "トリの冒険",
+     "協力ゲーム",
+     "ハグ"
+    ],
+    "queries": [
+     "ノウンハ トリの冒険",
+     "抱きしめる約束"
+    ]
+   },
+   "en": {
+    "summary": "Starting a co-op game, they promise to hug instead of blaming each other—then immediately point fingers",
+    "keywords": [
+     "Tori’s Adventure",
+     "co-op game",
+     "hug"
+    ],
+    "queries": [
+     "Noeunha Tori’s Adventure",
+     "promise to hug"
+    ]
+   },
+   "tw": {
+    "summary": "三人開始玩合作遊戲，說好不怪罪要互相擁抱，結果馬上開始抓戰犯",
+    "keywords": [
+     "Tori的冒險",
+     "合作遊戲",
+     "擁抱"
+    ],
+    "queries": [
+     "諾銀河 Tori的冒險",
+     "說好要擁抱"
+    ]
+   }
+  },
+  {
+   "start": 6380,
+   "ko": "게임을 하다가 노아가 심장이 빨리 뛴다며 심장에 무리가 안 가게 해 달라고 한다",
+   "ja": {
+    "summary": "ゲーム中にノアが心臓がバクバクすると言い、心臓に負担をかけないでくれと訴える",
+    "keywords": [
+     "心臓",
+     "ゲーム",
+     "緊張"
+    ],
+    "queries": [
+     "ノア 心臓 バクバク",
+     "心臓 負担"
+    ]
+   },
+   "en": {
+    "summary": "Mid-game, Noah says his heart is pounding and pleads for the others not to stress him out",
+    "keywords": [
+     "heart",
+     "game",
+     "nervous"
+    ],
+    "queries": [
+     "Noah heart pounding",
+     "game stress"
+    ]
+   },
+   "tw": {
+    "summary": "玩遊戲玩到一半諾亞說心跳超快，拜託大家別讓他的心臟負荷太重",
+    "keywords": [
+     "心臟",
+     "遊戲",
+     "緊張"
+    ],
+    "queries": [
+     "諾亞 心跳超快",
+     "心臟負荷"
+    ]
+   }
+  },
+  {
+   "start": 7010,
+   "ko": "게임을 하다가 손가락이 마음대로 움직였다고 변명하자 손가락과 싸웠냐고 한다",
+   "ja": {
+    "summary": "ゲーム中に指が勝手に動いたと言い訳し、指と喧嘩したのかと突っ込まれる",
+    "keywords": [
+     "指",
+     "言い訳",
+     "ゲーム"
+    ],
+    "queries": [
+     "指 勝手に動く",
+     "指 仲直り"
+    ]
+   },
+   "en": {
+    "summary": "Blaming a mistake on his finger moving on its own, he gets asked if he’s fighting with his own finger",
+    "keywords": [
+     "finger",
+     "excuse",
+     "game"
+    ],
+    "queries": [
+     "finger moved itself",
+     "fighting finger"
+    ]
+   },
+   "tw": {
+    "summary": "玩遊戲失誤辯稱是手指自己動了，被笑問是不是跟手指吵架了",
+    "keywords": [
+     "手指",
+     "藉口",
+     "遊戲"
+    ],
+    "queries": [
+     "手指自己動",
+     "跟手指和好"
+    ]
+   }
+  },
+  {
+   "start": 7560,
+   "ko": "쪼그려 앉아 게임을 하던 멤버들이 무릎이 아프다고 한다",
+   "ja": {
+    "summary": "しゃがみ込んでゲームをしていたメンバーたちが膝が痛いと話す",
+    "keywords": [
+     "膝",
+     "ゲーム",
+     "トリの冒険"
+    ],
+    "queries": [
+     "ノア 膝 大丈夫",
+     "ゲーム 膝 痛い"
+    ]
+   },
+   "en": {
+    "summary": "Crouching during the intense co-op game, the members suddenly notice their knees hurt",
+    "keywords": [
+     "knees",
+     "game",
+     "Tori’s Adventure"
+    ],
+    "queries": [
+     "Noah knees hurt",
+     "crouching game"
+    ]
+   },
+   "tw": {
+    "summary": "蹲著專心玩遊戲的成員們，突然紛紛喊著膝蓋好痛",
+    "keywords": [
+     "膝蓋",
+     "遊戲",
+     "Tori的冒險"
+    ],
+    "queries": [
+     "諾亞 膝蓋沒事嗎",
+     "玩遊戲膝蓋痛"
+    ]
+   }
+  },
+  {
+   "start": 8775,
+   "ko": "노아가 감독이 되어 은호와 하민을 아바타처럼 조종하자 갑자기 게임을 잘한다",
+   "ja": {
+    "summary": "ノアが監督になってウノとハミンをアバターのように操ると、急にゲームがうまくいく",
+    "keywords": [
+     "監督",
+     "アバター",
+     "指揮"
+    ],
+    "queries": [
+     "ノア 監督 アバター",
+     "ノア 指揮 ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "When Noah turns into a director guiding Eunho and Hamin like avatars, they suddenly cruise through the game",
+    "keywords": [
+     "director",
+     "avatar",
+     "command"
+    ],
+    "queries": [
+     "Noah director avatar",
+     "Noah commands game"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞變成導演像操控虛擬分身一樣指揮銀虎和河玟，結果突然超順",
+    "keywords": [
+     "導演",
+     "分身",
+     "指揮"
+    ],
+    "queries": [
+     "諾亞 導演 分身",
+     "諾亞 指揮遊戲"
+    ]
+   }
+  },
+  {
+   "start": 9870,
+   "ko": "1시간 3분 만에 협동 게임을 깨고 칼리고 파트 2가 대박 나는 주문이라고 한다",
+   "ja": {
+    "summary": "1時間3分かけて協力ゲームをクリアし、Caligo Part 2が大ヒットするおまじないだと言う",
+    "keywords": [
+     "成功",
+     "1時間3分",
+     "大ヒット"
+    ],
+    "queries": [
+     "トリの冒険 成功",
+     "ノウンハ 1時間3分"
+    ]
+   },
+   "en": {
+    "summary": "Clearing the co-op game after 1 hour and 3 minutes, they call it a good-luck spell for Caligo Part 2",
+    "keywords": [
+     "clear",
+     "1 hour 3 minutes",
+     "hit"
+    ],
+    "queries": [
+     "Tori’s Adventure clear",
+     "Noeunha 1h 3m"
+    ]
+   },
+   "tw": {
+    "summary": "花了一小時三分終於通關合作遊戲，大家說這是祝《Caligo Part 2》大賣的咒語",
+    "keywords": [
+     "通關",
+     "1小時3分",
+     "大賣"
+    ],
+    "queries": [
+     "Tori的冒險 通關",
+     "諾銀河 1小時3分"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1439 @@
+{
+ "videoId": "R0bxmegTRLw",
+ "date": "2026-04-09",
+ "episodes": [
+  {
+   "start": 157,
+   "ko": "예준이 베리즈 방송을 듀듀로 시작하며 이해하려고 하지 말고 느끼라고 하자 밤비가 두더지냐고 묻는다",
+   "ja": {
+    "summary": "イェジュンがベリーズ配信を「デュデュ」で始め、理解せず感じろと言うとバンビがモグラか尋ねる",
+    "keywords": [
+     "デュデュ",
+     "ドゥドゥ",
+     "モグラ",
+     "オープニング"
+    ],
+    "queries": [
+     "イェジュン デュデュ",
+     "イェジュン モグラ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun opens the Berryz live with “Dyudyu,” telling Bamby to feel it while Bamby asks if he means a mole",
+    "keywords": [
+     "Dyudyu",
+     "Dudu",
+     "mole",
+     "opening"
+    ],
+    "queries": [
+     "Yejun Dyudyu",
+     "Yejun mole"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊用「Dyudyu」開啟Berryz直播，叫斑比別理解要用感受的，斑比問是不是鼴鼠",
+    "keywords": [
+     "Dyudyu",
+     "Dudu",
+     "鼴鼠",
+     "開場"
+    ],
+    "queries": [
+     "藝俊 Dyudyu",
+     "藝俊 鼴鼠"
+    ]
+   }
+  },
+  {
+   "start": 235,
+   "ko": "예준이 벚꽃 산책을 하다가 위버스와 버블이 안 돼서 플리에게 카톡을 할 뻔했다고 한다",
+   "ja": {
+    "summary": "イェジュンが桜の散歩中にWeverseとBubbleが止まり、PLLIにカカオトークしそうになったと話す",
+    "keywords": [
+     "散歩",
+     "桜",
+     "Weverseエラー",
+     "プレイリスト"
+    ],
+    "queries": [
+     "イェジュン 桜 散歩",
+     "イェジュン PLLI カカオ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says Bubble suddenly went down during his cherry blossom walk and he nearly texted PLLI on KakaoTalk",
+    "keywords": [
+     "walk",
+     "cherry blossom",
+     "Weverse error",
+     "playlist"
+    ],
+    "queries": [
+     "Yejun blossom walk",
+     "Yejun KakaoTalk PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說賞櫻散步時Bubble突然斷線，差點直接傳KakaoTalk給PLLI",
+    "keywords": [
+     "散步",
+     "櫻花",
+     "Weverse異常",
+     "歌單"
+    ],
+    "queries": [
+     "藝俊 賞櫻散步",
+     "藝俊 差點傳Kakao"
+    ]
+   }
+  },
+  {
+   "start": 385,
+   "ko": "밤비가 벚꽃 구경은 거울만 보면 된다며 꽃 애교를 보여 준다",
+   "ja": {
+    "summary": "バンビが花見は鏡を見ればいいと言い、花の愛嬌を見せる",
+    "keywords": [
+     "桜",
+     "鏡",
+     "花愛嬌"
+    ],
+    "queries": [
+     "バンビ 鏡 桜",
+     "バンビ 花愛嬌"
+    ]
+   },
+   "en": {
+    "summary": "Bamby claims he doesn’t need to view cherry blossoms since he has a mirror, then shows off a flower pose",
+    "keywords": [
+     "cherry blossom",
+     "mirror",
+     "flower aegyo"
+    ],
+    "queries": [
+     "Bamby mirror blossoms",
+     "Bamby flower aegyo"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說賞櫻只要照鏡子就好，並展示了花朵撒嬌",
+    "keywords": [
+     "櫻花",
+     "鏡子",
+     "花朵撒嬌"
+    ],
+    "queries": [
+     "斑比 照鏡子賞櫻",
+     "斑比 花朵撒嬌"
+    ]
+   }
+  },
+  {
+   "start": 560,
+   "ko": "밤비가 계속 배가 고프다고 짜증을 내면서 많이 먹는 건 복이 들어온 것이라고 한다",
+   "ja": {
+    "summary": "バンビがずっとお腹が空くとイライラし、たくさん食べるのは福が入ってきた証拠だと言う",
+    "keywords": [
+     "空腹",
+     "食欲",
+     "リス",
+     "福"
+    ],
+    "queries": [
+     "バンビ 福が入った",
+     "バンビ ずっと空腹"
+    ]
+   },
+   "en": {
+    "summary": "Grumbling about constantly feeling hungry, Bamby insists eating a lot means good fortune is coming",
+    "keywords": [
+     "hungry",
+     "appetite",
+     "squirrel",
+     "fortune"
+    ],
+    "queries": [
+     "Bamby good fortune eating",
+     "Bamby always hungry"
+    ]
+   },
+   "tw": {
+    "summary": "斑比抱怨一直覺得肚子餓很煩躁，又說吃很多代表福氣來了",
+    "keywords": [
+     "肚子餓",
+     "食慾",
+     "松鼠",
+     "福氣"
+    ],
+    "queries": [
+     "斑比 福氣來了",
+     "斑比 一直餓"
+    ]
+   }
+  },
+  {
+   "start": 605,
+   "ko": "밤비가 테니스 체험 때는 칭찬을 많이 받았는데 회원권을 끊고 나서 지적만 받았다고 한다",
+   "ja": {
+    "summary": "バンビがテニス体験では褒められたのに、会員権を買った途端に指摘ばかりされたと話す",
+    "keywords": [
+     "テニス",
+     "会員権",
+     "指摘"
+    ],
+    "queries": [
+     "バンビ テニス 指摘",
+     "バンビ テニス 会員権"
+    ]
+   },
+   "en": {
+    "summary": "Bamby laughs that his tennis coach praised him on the trial day, then started criticizing everything once he signed up",
+    "keywords": [
+     "tennis",
+     "membership",
+     "criticism"
+    ],
+    "queries": [
+     "Bamby tennis coach",
+     "Bamby tennis membership"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說網球體驗課時一直被誇，結果辦完會員馬上被瘋狂糾正動作",
+    "keywords": [
+     "網球",
+     "會員",
+     "糾正"
+    ],
+    "queries": [
+     "斑比 網球 糾正",
+     "斑比 網球 會員"
+    ]
+   }
+  },
+  {
+   "start": 705,
+   "ko": "밤비가 헬스장 사물함 열쇠를 집에 가져와서 회사에 오기 전에 돌려주고 왔다고 한다",
+   "ja": {
+    "summary": "バンビがジムのロッカーの鍵を家に持ち帰ってしまい、出社前に返しに行ったと話す",
+    "keywords": [
+     "ジム",
+     "鍵",
+     "ロッカー",
+     "ランニング"
+    ],
+    "queries": [
+     "バンビ ジム 鍵",
+     "バンビ ロッカー 鍵"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he accidentally took his gym locker key home and had to return it before heading to work",
+    "keywords": [
+     "gym",
+     "key",
+     "locker",
+     "running"
+    ],
+    "queries": [
+     "Bamby gym key",
+     "Bamby locker key"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說不小心把健身房置物櫃鑰匙帶回家，來公司前還先跑去還",
+    "keywords": [
+     "健身房",
+     "鑰匙",
+     "置物櫃",
+     "慢跑"
+    ],
+    "queries": [
+     "斑比 健身房 鑰匙",
+     "斑比 置物櫃鑰匙"
+    ]
+   }
+  },
+  {
+   "start": 785,
+   "ko": "밤비가 요가를 처음 배우는 이야기를 하고 예준은 발가락 접기를 하며 유연하다고 자랑한다",
+   "ja": {
+    "summary": "バンビがヨガ初心者の話をし、イェジュンが足の指を折りたたんで柔軟だと自慢する",
+    "keywords": [
+     "ヨガ",
+     "柔軟性",
+     "足の指"
+    ],
+    "queries": [
+     "イェジュン 足指 曲げる",
+     "バンビ ヨガ"
+    ]
+   },
+   "en": {
+    "summary": "As Bamby talks about being a yoga beginner, Yejun proudly bends his toes to prove he’s flexible",
+    "keywords": [
+     "yoga",
+     "flexibility",
+     "toes"
+    ],
+    "queries": [
+     "Yejun bend toes",
+     "Bamby yoga"
+    ]
+   },
+   "tw": {
+    "summary": "斑比聊著初學瑜珈的心得，藝俊則折起腳趾炫耀自己很柔軟",
+    "keywords": [
+     "瑜珈",
+     "柔軟度",
+     "腳趾"
+    ],
+    "queries": [
+     "藝俊 折腳趾",
+     "斑比 瑜珈"
+    ]
+   }
+  },
+  {
+   "start": 895,
+   "ko": "예준이 물에 살다 와서 수영을 배울 필요는 없지만 옷을 벗는 게 싫다고 한다",
+   "ja": {
+    "summary": "イェジュンが水の世界出身だから水泳を習う必要はないが、服を脱ぐのが嫌だと話す",
+    "keywords": [
+     "水泳",
+     "ラッシュガード",
+     "恥ずかしさ"
+    ],
+    "queries": [
+     "イェジュン 水泳 脱がない",
+     "イェジュン ラッシュガード"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he doesn’t need swimming lessons since he’s from the sea, though he refuses to swim without a rash guard",
+    "keywords": [
+     "swimming",
+     "rash guard",
+     "shy"
+    ],
+    "queries": [
+     "Yejun swimming shy",
+     "Yejun rash guard"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己來自海裡不用學游泳，但很不喜歡脫衣服",
+    "keywords": [
+     "游泳",
+     "防磨衣",
+     "害羞"
+    ],
+    "queries": [
+     "藝俊 游泳 不脫衣服",
+     "藝俊 防磨衣"
+    ]
+   }
+  },
+  {
+   "start": 1038,
+   "ko": "예준이 용궁 친구가 아스테룸에 놀러 온 이야기를 하다가 자꾸 서울이라고 말실수한다",
+   "ja": {
+    "summary": "イェジュンが龍宮の友達がアステルムに遊びに来た話で、ついソウルと言い間違えてしまう",
+    "keywords": [
+     "龍宮の友人",
+     "ランニングシューズ",
+     "ソウル",
+     "言い間違い"
+    ],
+    "queries": [
+     "イェジュン 龍宮 友人",
+     "イェジュン ソウル 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Telling a story about a Dragon Palace friend visiting Asterum, Yejun keeps slipping up and saying “Seoul”",
+    "keywords": [
+     "Dragon Palace friend",
+     "running shoes",
+     "Seoul",
+     "slip"
+    ],
+    "queries": [
+     "Yejun Dragon Palace friend",
+     "Yejun Seoul slip"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊講著龍宮朋友來Asterum玩的事，卻一直口誤說成「首爾」",
+    "keywords": [
+     "龍宮朋友",
+     "跑鞋",
+     "首爾",
+     "口誤"
+    ],
+    "queries": [
+     "藝俊 龍宮朋友",
+     "藝俊 首爾 口誤"
+    ]
+   }
+  },
+  {
+   "start": 1135,
+   "ko": "밤비가 유행하는 초코 감자칩을 먹고 단맛과 짠맛이 기가 막히다고 한다",
+   "ja": {
+    "summary": "バンビが流行りのチョコポテトチップスを食べて、甘じょっぱさが最高だと話す",
+    "keywords": [
+     "チョコポテチ",
+     "甘じょっぱい",
+     "デザート",
+     "流行"
+    ],
+    "queries": [
+     "バンビ チョコポテチ",
+     "バンビ 甘じょっぱい"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares that he tried trendy chocolate-covered potato chips and loved the sweet-and-salty combo",
+    "keywords": [
+     "chocolate chips",
+     "sweet and salty",
+     "dessert",
+     "trend"
+    ],
+    "queries": [
+     "Bamby chocolate chips",
+     "Bamby sweet salty"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說吃了最近流行的巧克力洋芋片，甜鹹滋味簡直絕配",
+    "keywords": [
+     "巧克力洋芋片",
+     "甜鹹",
+     "甜點",
+     "流行"
+    ],
+    "queries": [
+     "斑比 巧克力洋芋片",
+     "斑比 甜鹹"
+    ]
+   }
+  },
+  {
+   "start": 1215,
+   "ko": "예준이 중고 거래에서 물건을 직접 분리해 주고 고맙다고 버터떡을 세 개나 받았다고 한다",
+   "ja": {
+    "summary": "イェジュンがフリマアプリで商品を解体して渡し、お礼にバター餅を3つももらったと話す",
+    "keywords": [
+     "キャロットマーケット",
+     "フリマ",
+     "バター餅"
+    ],
+    "queries": [
+     "イェジュン フリマ バター餅",
+     "イェジュン 取引"
+    ]
+   },
+   "en": {
+    "summary": "Yejun shares he dismantled a secondhand item for a buyer and received three butter rice cakes as a thank-you",
+    "keywords": [
+     "Karrot Market",
+     "secondhand",
+     "butter tteok"
+    ],
+    "queries": [
+     "Yejun Karrot butter tteok",
+     "Yejun secondhand"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說在二手交易平台幫買家拆好東西，結果對方送了三個奶油年糕當謝禮",
+    "keywords": [
+     "二手交易",
+     "奶油年糕",
+     "胡蘿蔔"
+    ],
+    "queries": [
+     "藝俊 二手交易 奶油年糕",
+     "藝俊 胡蘿蔔"
+    ]
+   }
+  },
+  {
+   "start": 1325,
+   "ko": "밤비가 커피 테이블을 나눔했는데 차에 안 들어가자 받은 사람이 발로 다리를 부러뜨려 가져갔다고 한다",
+   "ja": {
+    "summary": "バンビがコーヒーテーブルを譲った際、車に入らないと相手が足で脚を折って持ち帰ったと話す",
+    "keywords": [
+     "フリマ",
+     "譲渡",
+     "コーヒーテーブル"
+    ],
+    "queries": [
+     "バンビ テーブル 譲渡",
+     "脚 折って"
+    ]
+   },
+   "en": {
+    "summary": "Giving away a coffee table, Bamby watched in shock as the buyer snapped off its legs with his foot to fit it in the car",
+    "keywords": [
+     "secondhand",
+     "giveaway",
+     "coffee table"
+    ],
+    "queries": [
+     "Bamby table giveaway",
+     "snapped legs"
+    ]
+   },
+   "tw": {
+    "summary": "斑比免費送出咖啡桌，結果對方塞不進車子，直接用腳踩斷桌腳搬走",
+    "keywords": [
+     "二手交易",
+     "贈送",
+     "咖啡桌"
+    ],
+    "queries": [
+     "斑比 送咖啡桌",
+     "踩斷桌腳"
+    ]
+   }
+  },
+  {
+   "start": 1405,
+   "ko": "예준이 중고 거래 앱에서 플레이브 물건을 구경하며 플리들끼리 바꾸는 건 좋지만 노쇼는 하지 말자고 한다",
+   "ja": {
+    "summary": "イェジュンがフリマアプリでPLAVEグッズを眺め、交換はいいけど無断キャンセルはダメだと言う",
+    "keywords": [
+     "フリマ",
+     "グッズ交換",
+     "ドタキャン"
+    ],
+    "queries": [
+     "イェジュン フリマ ドタキャン",
+     "イェジュン フリマ PLAVE"
+    ]
+   },
+   "en": {
+    "summary": "Yejun browses PLAVE goods on resale apps, approving of trades while reminding PLLI never to ghost a meetup",
+    "keywords": [
+     "secondhand",
+     "merch trade",
+     "no-show"
+    ],
+    "queries": [
+     "Yejun merch no-show",
+     "Yejun Karrot PLAVE"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在二手平台看PLAVE周邊，說交換可以但絕對不要放鴿子",
+    "keywords": [
+     "二手交易",
+     "周邊交換",
+     "放鴿子"
+    ],
+    "queries": [
+     "藝俊 二手平台 放鴿子",
+     "藝俊 二手平台 PLAVE"
+    ]
+   }
+  },
+  {
+   "start": 1580,
+   "ko": "노아가 자기 두두를 따라 한 소리를 들은 예준은 플리를 위해 하는 거라서 아무렇지 않다고 한다",
+   "ja": {
+    "summary": "ノアが自分のドゥドゥを真似た音声を聞いたイェジュンは、PLLIのためなので気にしないと話す",
+    "keywords": [
+     "ドゥドゥ",
+     "水餃子",
+     "モノマネ"
+    ],
+    "queries": [
+     "ノア ドゥドゥ モノマネ",
+     "イェジュン ドゥドゥ PLLIのため"
+    ]
+   },
+   "en": {
+    "summary": "Hearing audio of Noah mimicking his Dudu voice, Yejun says he doesn’t mind since he does it for PLLI",
+    "keywords": [
+     "Dudu",
+     "dumpling",
+     "impression"
+    ],
+    "queries": [
+     "Noah Dudu mimic",
+     "Yejun Dudu for PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "聽到諾亞模仿自己Dudu的音檔，藝俊說他是為了PLLI才做的所以完全不介意",
+    "keywords": [
+     "Dudu",
+     "水餃",
+     "模仿"
+    ],
+    "queries": [
+     "諾亞 模仿Dudu",
+     "藝俊 為了PLLI"
+    ]
+   }
+  },
+  {
+   "start": 1755,
+   "ko": "밤비가 예준의 듀듀는 허벅지에 소름이 돋고 노아의 애교는 뒷목에 소름이 돋는다고 비교한다",
+   "ja": {
+    "summary": "バンビが、イェジュンのデュデュは太ももに、ノアの愛嬌は首の後ろに鳥肌が立つと比べる",
+    "keywords": [
+     "鳥肌",
+     "デュデュ",
+     "ノラ",
+     "比較"
+    ],
+    "queries": [
+     "バンビ 鳥肌 部位",
+     "イェジュン ノア 愛嬌 比較"
+    ]
+   },
+   "en": {
+    "summary": "Bamby compares their aegyo, saying Yejun gives him goosebumps on his thighs while Noah’s hit the back of his neck",
+    "keywords": [
+     "goosebumps",
+     "Dyudyu",
+     "Nora",
+     "comparison"
+    ],
+    "queries": [
+     "Bamby goosebumps spots",
+     "Yejun Noah aegyo"
+    ]
+   },
+   "tw": {
+    "summary": "斑比比較兩人的撒嬌，說藝俊讓他大腿起雞皮疙瘩，諾亞是後頸起雞皮疙瘩",
+    "keywords": [
+     "雞皮疙瘩",
+     "Dyudyu",
+     "Nora",
+     "比較"
+    ],
+    "queries": [
+     "斑比 雞皮疙瘩部位",
+     "藝俊諾亞撒嬌"
+    ]
+   }
+  },
+  {
+   "start": 2130,
+   "ko": "노래 제목을 두고 달의 심장을 왜 바쳤는지 이야기한다",
+   "ja": {
+    "summary": "曲タイトルをめぐり、なぜ月の心臓を捧げたのかを語り合う",
+    "keywords": [
+     "Lunar Hearts",
+     "月の心臓",
+     "ハイライトメドレー"
+    ],
+    "queries": [
+     "イェジュン 月の心臓",
+     "Caligo Part2 メドレー"
+    ]
+   },
+   "en": {
+    "summary": "They talk about the album track “Lunar Hearts” and why the lyrics speak of offering the moon’s heart",
+    "keywords": [
+     "Lunar Hearts",
+     "moon heart",
+     "highlight medley"
+    ],
+    "queries": [
+     "Yejun Lunar Hearts",
+     "Caligo Part 2 medley"
+    ]
+   },
+   "tw": {
+    "summary": "兩人聊到歌名《Lunar Hearts》，好奇為什麼要獻出月亮的心臟",
+    "keywords": [
+     "Lunar Hearts",
+     "月亮的心臟",
+     "試聽"
+    ],
+    "queries": [
+     "藝俊 月亮的心臟",
+     "Caligo Part2 試聽"
+    ]
+   }
+  },
+  {
+   "start": 2550,
+   "ko": "서로 얼마나 아는지 맞히는 문제에서 예준이 서로 생일도 몰라 인터넷으로 찾아보려 했다고 폭로한다",
+   "ja": {
+    "summary": "お互いをどれだけ知るか当てる問題で、イェジュンが誕生日を知らずネットで調べようとしたと暴露する",
+    "keywords": [
+     "友情テスト",
+     "誕生日",
+     "ナムウィキ"
+    ],
+    "queries": [
+     "イェジュン バンビ 誕生日",
+     "バンビ 7月15日"
+    ]
+   },
+   "en": {
+    "summary": "In a friendship quiz, Yejun exposes they didn’t know each other’s birthdays and tried looking them up online",
+    "keywords": [
+     "friendship quiz",
+     "birthday",
+     "Namuwiki"
+    ],
+    "queries": [
+     "Yejun Bamby birthday",
+     "Bamby July 15"
+    ]
+   },
+   "tw": {
+    "summary": "默契大考驗裡，藝俊爆料兩人原本不知道彼此生日，還想上網查維基",
+    "keywords": [
+     "默契考驗",
+     "生日",
+     "維基"
+    ],
+    "queries": [
+     "藝俊 斑比 生日",
+     "斑比 7月15日"
+    ]
+   }
+  },
+  {
+   "start": 2760,
+   "ko": "밤비가 예준이 좋아하는 계절을 여름이라고 했지만 예준은 지난겨울이 행복해서 겨울을 골랐다",
+   "ja": {
+    "summary": "バンビはイェジュンの好きな季節を夏と答えるが、イェジュンは去年の冬が幸せだったと冬を選ぶ",
+    "keywords": [
+     "季節",
+     "冬",
+     "夏",
+     "友情テスト"
+    ],
+    "queries": [
+     "イェジュン 冬 好き",
+     "イェジュン 好きな季節"
+    ]
+   },
+   "en": {
+    "summary": "Bamby guesses summer is Yejun’s favorite season, but Yejun picks winter because last winter felt happy",
+    "keywords": [
+     "season",
+     "winter",
+     "summer",
+     "quiz"
+    ],
+    "queries": [
+     "Yejun loves winter",
+     "Yejun favorite season"
+    ]
+   },
+   "tw": {
+    "summary": "斑比猜藝俊最喜歡的季節是夏天，但藝俊說去年冬天很幸福所以選冬天",
+    "keywords": [
+     "季節",
+     "冬天",
+     "夏天",
+     "默契考驗"
+    ],
+    "queries": [
+     "藝俊 喜歡冬天",
+     "藝俊 最愛季節"
+    ]
+   }
+  },
+  {
+   "start": 2865,
+   "ko": "예준이 간장게장이 근본이고 양념게장은 무침이라고 소신발언을 한다",
+   "ja": {
+    "summary": "イェジュンがカンジャンケジャンこそ王道で、ヤンニョムケジャンは和え物だと持論を述べる",
+    "keywords": [
+     "カンジャンケジャン",
+     "ヤンニョムケジャン",
+     "持論"
+    ],
+    "queries": [
+     "イェジュン カンジャンケジャン",
+     "イェジュン ヤンニョム 和え物"
+    ]
+   },
+   "en": {
+    "summary": "Yejun drops a hot take that soy sauce crab is the real deal while spicy crab is just seasoned side dish",
+    "keywords": [
+     "soy crab",
+     "spicy crab",
+     "hot take"
+    ],
+    "queries": [
+     "Yejun soy crab",
+     "Yejun spicy crab"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊大膽發言說醬油蟹才是經典，辣味蟹根本只是涼拌菜",
+    "keywords": [
+     "醬油蟹",
+     "辣味蟹",
+     "個人見解"
+    ],
+    "queries": [
+     "藝俊 醬油蟹",
+     "藝俊 辣味蟹涼拌"
+    ]
+   }
+  },
+  {
+   "start": 3000,
+   "ko": "고기와 회 중에 고르다가 밤비가 소고기와 연애하고 돼지고기와 결혼하는 거냐고 한다",
+   "ja": {
+    "summary": "肉と刺身で迷いつつ、バンビが牛肉と恋愛して豚肉と結婚する感じかと例える",
+    "keywords": [
+     "肉",
+     "刺身",
+     "恋愛",
+     "結婚"
+    ],
+    "queries": [
+     "牛肉と恋愛 豚肉と結婚",
+     "バンビ 刺身"
+    ]
+   },
+   "en": {
+    "summary": "Choosing between meat and sashimi, Bamby asks if beef is for dating while pork is for marriage",
+    "keywords": [
+     "meat",
+     "sashimi",
+     "dating",
+     "marriage"
+    ],
+    "queries": [
+     "date beef marry pork",
+     "Bamby sashimi"
+    ]
+   },
+   "tw": {
+    "summary": "在肉跟生魚片之間二選一，斑比問是不是「跟牛肉談戀愛、跟豬肉結婚」",
+    "keywords": [
+     "肉",
+     "生魚片",
+     "戀愛",
+     "結婚"
+    ],
+    "queries": [
+     "牛肉戀愛 豬肉結婚",
+     "斑比 生魚片"
+    ]
+   }
+  },
+  {
+   "start": 3110,
+   "ko": "플리가 밤비와 연애하고 예준과 결혼하겠다고 하자 밤비가 왜 자기는 평생은 안 되냐고 서운해한다",
+   "ja": {
+    "summary": "PLLIがバンビと恋愛してイェジュンと結婚すると言うと、バンビがなぜ自分は一生ダメなのかと拗ねる",
+    "keywords": [
+     "恋愛",
+     "結婚",
+     "寂しさ",
+     "遅刻"
+    ],
+    "queries": [
+     "ボングと恋愛 イェジュンと結婚",
+     "バンビ なぜダメ"
+    ]
+   },
+   "en": {
+    "summary": "When PLLI say they’d date Bamby and marry Yejun, Bamby pouts asking why he isn’t marriage material",
+    "keywords": [
+     "dating",
+     "marriage",
+     "sulking",
+     "late"
+    ],
+    "queries": [
+     "date Bamby marry Yejun",
+     "Bamby why not"
+    ]
+   },
+   "tw": {
+    "summary": "看到PLLI說要跟斑比戀愛、跟藝俊結婚，斑比難過問為什麼自己不能走一輩子",
+    "keywords": [
+     "戀愛",
+     "結婚",
+     "難過",
+     "遲到"
+    ],
+    "queries": [
+     "斑比戀愛 藝俊結婚",
+     "斑比 為什麼不行"
+    ]
+   }
+  },
+  {
+   "start": 3320,
+   "ko": "예준은 갑자기 전화가 오면 두렵다고 하고 은호는 윗옷 벗은 운동 사진을 보낸다고 한다",
+   "ja": {
+    "summary": "イェジュンは急な着信が怖いと話し、ウノは上半身裸の筋トレ写真を送ってくると明かす",
+    "keywords": [
+     "電話恐怖症",
+     "メッセージ",
+     "バイブ",
+     "ウノ写真"
+    ],
+    "queries": [
+     "イェジュン 電話恐怖症",
+     "ウノ 筋トレ写真 カカオ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun admits he gets anxious over sudden phone calls, and they joke Eunho texts shirtless gym photos",
+    "keywords": [
+     "phone anxiety",
+     "text",
+     "vibrate",
+     "Eunho photo"
+    ],
+    "queries": [
+     "Yejun phone anxiety",
+     "Eunho gym photo"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說突然接到電話會害怕，並爆料銀虎會傳裸上身健身照給他們",
+    "keywords": [
+     "電話恐懼症",
+     "簡訊",
+     "震動",
+     "銀虎照片"
+    ],
+    "queries": [
+     "藝俊 電話恐懼症",
+     "銀虎 健身照"
+    ]
+   }
+  },
+  {
+   "start": 3420,
+   "ko": "영화관에서 밤비는 맨 앞자리와 중간 구역 옆자리를 좋아하고 예준은 통로 쪽이 좋다고 한다",
+   "ja": {
+    "summary": "映画館でバンビは最前列と中央ブロックの端を好み、イェジュンは通路側がいいと話す",
+    "keywords": [
+     "映画館",
+     "座席",
+     "通路"
+    ],
+    "queries": [
+     "バンビ 映画館 席",
+     "イェジュン 通路 席"
+    ]
+   },
+   "en": {
+    "summary": "At the movies, Bamby likes the very front or middle side seats, while Yejun always prefers the aisle",
+    "keywords": [
+     "movie theater",
+     "seat",
+     "aisle"
+    ],
+    "queries": [
+     "Bamby theater seat",
+     "Yejun aisle seat"
+    ]
+   },
+   "tw": {
+    "summary": "在電影院，斑比喜歡第一排跟中間區域的邊邊，藝俊則一定選靠走道",
+    "keywords": [
+     "電影院",
+     "座位",
+     "走道"
+    ],
+    "queries": [
+     "斑比 電影院座位",
+     "藝俊 走道"
+    ]
+   }
+  },
+  {
+   "start": 3655,
+   "ko": "예준이 냉동고에 말린 오징어와 문어가 있다며 집이 해산물 무한 리필 같다고 한다",
+   "ja": {
+    "summary": "イェジュンが冷凍庫にスルメとタコが残っていて、実家が海鮮食べ放題みたいだと話す",
+    "keywords": [
+     "冷凍庫",
+     "イカ",
+     "タコ",
+     "海鮮"
+    ],
+    "queries": [
+     "イェジュン 海鮮食べ放題",
+     "イェジュン 冷凍庫 タコ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun checks his freezer stocked with dried squid and octopus, joking his home is an all-you-can-eat seafood buffet",
+    "keywords": [
+     "freezer",
+     "squid",
+     "octopus",
+     "seafood"
+    ],
+    "queries": [
+     "Yejun seafood buffet",
+     "Yejun freezer octopus"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說冷凍庫裡還有魷魚乾跟章魚，家裡簡直像海鮮吃到飽",
+    "keywords": [
+     "冷凍庫",
+     "魷魚",
+     "章魚",
+     "海鮮"
+    ],
+    "queries": [
+     "藝俊 海鮮吃到飽",
+     "藝俊 冷凍庫章魚"
+    ]
+   }
+  },
+  {
+   "start": 3750,
+   "ko": "예준이 다이소에서 앞접시와 건전지와 립밤을 산다며 꿀템이 많다고 한다",
+   "ja": {
+    "summary": "イェジュンがダイソーで取り皿や電池、リップクリームを買うと便利アイテムを語る",
+    "keywords": [
+     "ダイソー",
+     "取り皿",
+     "リップクリーム"
+    ],
+    "queries": [
+     "イェジュン ダイソー",
+     "イェジュン ダイソー 取り皿"
+    ]
+   },
+   "en": {
+    "summary": "Yejun praises Daiso for great finds, listing small plates, batteries, and lip balm as his go-to buys",
+    "keywords": [
+     "Daiso",
+     "small plates",
+     "lip balm"
+    ],
+    "queries": [
+     "Yejun Daiso finds",
+     "Yejun Daiso plates"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說大創有很多好物，平常會買分裝盤、電池跟護唇膏",
+    "keywords": [
+     "大創",
+     "分裝盤",
+     "護唇膏"
+    ],
+    "queries": [
+     "藝俊 大創",
+     "藝俊 大創分裝盤"
+    ]
+   }
+  },
+  {
+   "start": 3900,
+   "ko": "예준이 밤비를 처음 봤을 때 딱 붙는 반팔에 팬티인 줄 알 만큼 짧은 바지를 입고 왔다고 한다",
+   "ja": {
+    "summary": "イェジュンがバンビに初めて会った時、ピタピタのTシャツにパンツかと思うほど短い短パンだったと言う",
+    "keywords": [
+     "第一印象",
+     "短パン",
+     "ボング"
+    ],
+    "queries": [
+     "バンビ 第一印象 パンツ",
+     "イェジュン バンビ 第一印象"
+    ]
+   },
+   "en": {
+    "summary": "Yejun remembers Bamby showing up to their first meeting in a tight tee and shorts so short he thought they were underwear",
+    "keywords": [
+     "first impression",
+     "shorts",
+     "Bonggu"
+    ],
+    "queries": [
+     "Bamby first impression shorts",
+     "Yejun Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說第一次見到斑比時，他穿著超貼身T恤跟短到像內褲的短褲",
+    "keywords": [
+     "第一印象",
+     "短褲",
+     "Bonggu"
+    ],
+    "queries": [
+     "斑比 第一印象 內褲",
+     "藝俊 斑比第一印象"
+    ]
+   }
+  },
+  {
+   "start": 4060,
+   "ko": "밤비가 예준은 뭘 해도 웃긴 사람이라고 하자 예준은 자기는 웃긴 사람이 아니라고 한다",
+   "ja": {
+    "summary": "バンビがイェジュンは何をしても面白い人だと言うと、イェジュンは自分は面白くないと否定する",
+    "keywords": [
+     "面白い",
+     "第一印象",
+     "褒める"
+    ],
+    "queries": [
+     "バンビ イェジュン 面白い",
+     "イェジュン 面白くない"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby says Yejun is effortlessly hilarious, Yejun insists he isn’t actually a funny guy",
+    "keywords": [
+     "funny",
+     "first impression",
+     "praise"
+    ],
+    "queries": [
+     "Bamby Yejun funny",
+     "Yejun not funny"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說藝俊不管做什麼都超好笑，藝俊卻否認自己不是搞笑的人",
+    "keywords": [
+     "好笑",
+     "第一印象",
+     "稱讚"
+    ],
+    "queries": [
+     "斑比 藝俊好笑",
+     "藝俊 不好笑"
+    ]
+   }
+  },
+  {
+   "start": 4195,
+   "ko": "밤비가 60점을 받아 베리즈의 리더 대장베리가 된다",
+   "ja": {
+    "summary": "バンビが60点を取ってベリーズのリーダー「隊長ベリー」に就任する",
+    "keywords": [
+     "隊長ベリー",
+     "60点",
+     "首長"
+    ],
+    "queries": [
+     "バンビ 隊長ベリー",
+     "ベリーズ リーダー"
+    ]
+   },
+   "en": {
+    "summary": "Scoring 60 points on the quiz, Bamby becomes “Captain Berry,” the leader of Berryz",
+    "keywords": [
+     "Captain Berry",
+     "60 points",
+     "leader"
+    ],
+    "queries": [
+     "Bamby Captain Berry",
+     "Berryz leader"
+    ]
+   },
+   "tw": {
+    "summary": "斑比拿到60分，正式成為Berryz的隊長「隊長Berry」",
+    "keywords": [
+     "隊長Berry",
+     "60分",
+     "隊長"
+    ],
+    "queries": [
+     "斑比 隊長Berry",
+     "Berryz隊長"
+    ]
+   }
+  },
+  {
+   "start": 4480,
+   "ko": "예준과 밤비가 토리의 모험 게임을 188번 만에 깬 노은하에 도전하는데 노아와 하민이 갑자기 나타나 놀라게 한다",
+   "ja": {
+    "summary": "イェジュンとバンビが188回でクリアしたノウンハに挑むと、ノアとハミンが突然現れて驚かせる",
+    "keywords": [
+     "トリの冒険",
+     "協力ゲーム",
+     "サプライズ登場"
+    ],
+    "queries": [
+     "ベリーズ トリの冒険",
+     "ハミン サプライズ"
+    ]
+   },
+   "en": {
+    "summary": "As Yejun and Bamby attempt Tori’s Adventure, Noah and Hamin suddenly pop in and scare them half to death",
+    "keywords": [
+     "Tori’s Adventure",
+     "co-op game",
+     "surprise"
+    ],
+    "queries": [
+     "Berryz Tori’s Adventure",
+     "Hamin surprise"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和斑比挑戰諾銀河的遊戲紀錄時，諾亞和河玟突然現身嚇壞兩人",
+    "keywords": [
+     "Tori的冒險",
+     "合作遊戲",
+     "驚喜登場"
+    ],
+    "queries": [
+     "Berryz Tori的冒險",
+     "河玟 驚喜登場"
+    ]
+   }
+  },
+  {
+   "start": 4770,
+   "ko": "노아와 하민이 해설자가 되어 예준과 밤비의 게임을 아이들 장기자랑 수준이라고 놀린다",
+   "ja": {
+    "summary": "ノアとハミンが解説者になり、イェジュンとバンビのゲームを子供の隠し芸レベルだといじる",
+    "keywords": [
+     "解説",
+     "アマチュア",
+     "誤答ノート"
+    ],
+    "queries": [
+     "ハン・ノア 解説委員",
+     "ノア ハミン 解説"
+    ]
+   },
+   "en": {
+    "summary": "Turning into commentators, Noah and Hamin roast Yejun and Bamby’s gameplay as kids’ talent-show level",
+    "keywords": [
+     "commentary",
+     "amateur",
+     "roast"
+    ],
+    "queries": [
+     "Han Noah commentator",
+     "Noah Hamin commentary"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟當起球評，毒舌說藝俊和斑比的技術根本是小朋友才藝表演等級",
+    "keywords": [
+     "球評",
+     "業餘",
+     "錯題本"
+    ],
+    "queries": [
+     "韓諾亞 球評",
+     "諾亞河玟球評"
+    ]
+   }
+  },
+  {
+   "start": 5920,
+   "ko": "예준이 게임을 낭만 있게 하고 싶다고 하고 밤비는 돌다리도 건드려서 건너라고 한다",
+   "ja": {
+    "summary": "イェジュンがゲームをロマンチックにやりたいと言い、バンビが石橋は叩いて渡れと言う",
+    "keywords": [
+     "ロマン",
+     "石橋",
+     "ゲーム"
+    ],
+    "queries": [
+     "イェジュン ロマン ゲーム",
+     "バンビ 石橋"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he wants to play with romance, while Bamby advises taking things extra carefully",
+    "keywords": [
+     "romance",
+     "stone bridge",
+     "game"
+    ],
+    "queries": [
+     "Yejun romantic gaming",
+     "Bamby careful game"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說想浪漫地玩遊戲，斑比則說連石橋都要敲一敲再過",
+    "keywords": [
+     "浪漫",
+     "石橋",
+     "遊戲"
+    ],
+    "queries": [
+     "藝俊 浪漫玩遊戲",
+     "斑比 敲石橋"
+    ]
+   }
+  },
+  {
+   "start": 6190,
+   "ko": "노아가 하민에게 돈가스를 사 주면서 더 찔 데가 없다고 해서 그게 무슨 뜻이냐고 따진다",
+   "ja": {
+    "summary": "ノアがハミンにトンカツをおごりながら「これ以上太るところがない」と言い、どういう意味かと問い詰められる",
+    "keywords": [
+     "トンカツ",
+     "太るところがない",
+     "ダイエット"
+    ],
+    "queries": [
+     "ノア ハミン トンカツ",
+     "太るところがない"
+    ]
+   },
+   "en": {
+    "summary": "Treating Hamin to tonkatsu, Noah tells him there’s “nowhere left to gain weight,” sparking confused teasing",
+    "keywords": [
+     "tonkatsu",
+     "weight comment",
+     "diet"
+    ],
+    "queries": [
+     "Noah Hamin tonkatsu",
+     "nowhere left to gain"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞請河玟吃豬排時說「你沒有地方可以再胖了」，被追問到底是什麼意思",
+    "keywords": [
+     "豬排",
+     "沒地方再胖",
+     "減肥"
+    ],
+    "queries": [
+     "諾亞 河玟 豬排",
+     "沒地方再胖"
+    ]
+   }
+  },
+  {
+   "start": 6350,
+   "ko": "해설하던 노아와 하민이 직접 시범을 보이자 밤비가 세 번 안에 깨면 예준이 고기를 산다고 한다",
+   "ja": {
+    "summary": "解説していたノアとハミンが実演を始めると、バンビが3回以内にクリアしたらイェジュンが肉をおごると言う",
+    "keywords": [
+     "実演",
+     "肉賭け",
+     "トリの冒険"
+    ],
+    "queries": [
+     "バンビ イェジュン 肉おごる",
+     "ノア ハミン 実演"
+    ]
+   },
+   "en": {
+    "summary": "When commentators Noah and Hamin step up to demo, Bamby bets Yejun’s treat on meat if they clear it in three tries",
+    "keywords": [
+     "demo",
+     "meat bet",
+     "Tori’s Adventure"
+    ],
+    "queries": [
+     "Bamby Yejun meat bet",
+     "Noah Hamin demo"
+    ]
+   },
+   "tw": {
+    "summary": "球評諾亞和河玟親自示範，斑比加碼說三次內過關藝俊就請吃肉",
+    "keywords": [
+     "示範",
+     "請吃肉",
+     "Tori的冒險"
+    ],
+    "queries": [
+     "斑比 藝俊請吃肉",
+     "諾亞河玟示範"
+    ]
+   }
+  },
+  {
+   "start": 6960,
+   "ko": "베리즈가 플레이브에서 처음으로 3단계를 깼다고 자랑한다",
+   "ja": {
+    "summary": "ベリーズがPLAVEで初めてステージ3をクリアしたと自慢する",
+    "keywords": [
+     "ステージ3",
+     "新記録",
+     "138トライ"
+    ],
+    "queries": [
+     "ベリーズ ステージ3 成功",
+     "トリの冒険 ステージ3"
+    ]
+   },
+   "en": {
+    "summary": "Berryz proudly celebrate becoming the first members in PLAVE to clear stage 3 after 138 tries",
+    "keywords": [
+     "stage 3",
+     "new record",
+     "138 tries"
+    ],
+    "queries": [
+     "Berryz stage 3 clear",
+     "Tori’s Adventure record"
+    ]
+   },
+   "tw": {
+    "summary": "Berryz得意宣布他們成為PLAVE第一個通關第三關的組合",
+    "keywords": [
+     "第三關",
+     "新紀錄",
+     "138次"
+    ],
+    "queries": [
+     "Berryz 通關第三關",
+     "Tori的冒險 新紀錄"
+    ]
+   }
+  },
+  {
+   "start": 7085,
+   "ko": "동물 잠옷을 입은 예준이 꼬리를 내릴 수 있는 능력이 있다고 자랑한다",
+   "ja": {
+    "summary": "動物パジャマを着たイェジュンが、尻尾を下げられる能力があると自慢する",
+    "keywords": [
+     "動物パジャマ",
+     "尻尾"
+    ],
+    "queries": [
+     "イェジュン 尻尾 下げる",
+     "ベリーズ 動物パジャマ"
+    ]
+   },
+   "en": {
+    "summary": "Wearing animal pajamas, Yejun shows off his special ability to move his plush tail down on command",
+    "keywords": [
+     "animal pajamas",
+     "tail"
+    ],
+    "queries": [
+     "Yejun tail trick",
+     "Berryz animal pajamas"
+    ]
+   },
+   "tw": {
+    "summary": "穿著動物睡衣的藝俊炫耀自己擁有讓尾巴垂下來的超能力",
+    "keywords": [
+     "動物睡衣",
+     "尾巴"
+    ],
+    "queries": [
+     "藝俊 垂尾巴",
+     "Berryz 動物睡衣"
+    ]
+   }
+  }
+ ]
+}

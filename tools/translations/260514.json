@@ -3,6 +3,209 @@
  "date": "2026-05-14",
  "episodes": [
   {
+   "start": 225,
+   "ko": "밤비가 악플 방지 위원장이 되어 멤버가 안 좋은 말을 하면 마스크를 씌워 소리를 막는 장치를 준비한다",
+   "ja": {
+    "summary": "バンビがアンチコメント防止委員長になり、メンバーが悪い発言をするとマスクを着けて声を遮断する装置を用意する",
+    "keywords": [
+     "アンチ防止委員会",
+     "マスク",
+     "ミュート"
+    ],
+    "queries": [
+     "バンビ アンチ防止委員長",
+     "PLAVE マスク ミュート"
+    ]
+   },
+   "en": {
+    "summary": "Bamby becomes the anti-hate-comment committee chair and prepares a device that puts a mask on members to mute bad comments",
+    "keywords": [
+     "anti-hate committee",
+     "mask",
+     "mute"
+    ],
+    "queries": [
+     "Bamby anti-hate chair",
+     "PLAVE mask mute"
+    ]
+   },
+   "tw": {
+    "summary": "斑比成為防惡評委員長，準備了在成員說不好聽的話時戴上口罩阻擋聲音的裝置",
+    "keywords": [
+     "防惡評委員會",
+     "口罩",
+     "靜音"
+    ],
+    "queries": [
+     "斑比 防惡評委員長",
+     "PLAVE 口罩 靜音"
+    ]
+   }
+  },
+  {
+   "start": 395,
+   "ko": "노아가 다마고치는 2주를 못 간다고 하고 밤비는 잃어버렸다가 겨우 찾았다고 털어놓는다",
+   "ja": {
+    "summary": "ノアがたまごっちは2週間持たないと言い、バンビはなくしてやっと見つけたと打ち明ける",
+    "keywords": [
+     "たまごっち",
+     "2週間",
+     "紛失"
+    ],
+    "queries": [
+     "ノア たまごっち 2週間",
+     "バンビ たまごっち なくした"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Tamagotchis don’t last two weeks, and Bamby confesses he lost his before barely finding it",
+    "keywords": [
+     "Tamagotchi",
+     "two weeks",
+     "lost"
+    ],
+    "queries": [
+     "Noah Tamagotchi two weeks",
+     "Bamby lost Tamagotchi"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說塔麻可吉撐不過兩週，斑比則坦言自己弄丟了又好不容易才找回來",
+    "keywords": [
+     "塔麻可吉",
+     "兩週",
+     "弄丟"
+    ],
+    "queries": [
+     "諾亞 塔麻可吉 兩週",
+     "斑比 塔麻可吉 弄丟"
+    ]
+   }
+  },
+  {
+   "start": 545,
+   "ko": "예준의 다마고치 덕구가 별로 떠나고 밤비의 핑구에게는 비밀로 하기로 한다",
+   "ja": {
+    "summary": "イェジュンのたまごっち・ドックが星になり、バンビのピングには秘密にすることにする",
+    "keywords": [
+     "たまごっち",
+     "ドック",
+     "ピング",
+     "秘密"
+    ],
+    "queries": [
+     "イェジュン ドック",
+     "ドック ピング 秘密"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s Tamagotchi Deokgu goes to the stars, and they decide to keep it a secret from Bamby’s Pingu",
+    "keywords": [
+     "Tamagotchi",
+     "Deokgu",
+     "Pingu",
+     "secret"
+    ],
+    "queries": [
+     "Yejun Deokgu",
+     "Deokgu Pingu secret"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊的塔麻可吉德九去當星星了，他們決定對斑比的企鵝Pinggu保密",
+    "keywords": [
+     "塔麻可吉",
+     "德九",
+     "Pinggu",
+     "秘密"
+    ],
+    "queries": [
+     "藝俊 德九",
+     "德九 Pinggu 秘密"
+    ]
+   }
+  },
+  {
+   "start": 690,
+   "ko": "은호가 다마고치가 자꾸 울어서 이름을 울먹이로 지었다고 하고 노아는 버려지면 그때 해 보겠다고 한다",
+   "ja": {
+    "summary": "ウノはたまごっちがよく泣くので「ウルモギ（涙目）」と名付けたと言い、ノアは捨てられたらその時やってみると話す",
+    "keywords": [
+     "たまごっち",
+     "ウルモギ",
+     "遺物"
+    ],
+    "queries": [
+     "ウノ たまごっち ウルモギ",
+     "ノア たまごっち 遺物"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he named his Tamagotchi Ulmeogi because it cries so much, and Noah says he’ll try it once it’s abandoned",
+    "keywords": [
+     "Tamagotchi",
+     "Ulmeogi",
+     "relic"
+    ],
+    "queries": [
+     "Eunho Tamagotchi Ulmeogi",
+     "Noah Tamagotchi relic"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說因為塔麻可吉一直哭所以取名叫哭包，諾亞說等他們不玩丟掉時再來玩看看",
+    "keywords": [
+     "塔麻可吉",
+     "哭包",
+     "遺物"
+    ],
+    "queries": [
+     "銀虎 塔麻可吉 哭包",
+     "諾亞 塔麻可吉 遺物"
+    ]
+   }
+  },
+  {
+   "start": 850,
+   "ko": "은호와 예준이 다마고치는 먹이에 따라 모습이 달라진다고 하고 떠난 게 아니라 독립한 거라며 위로한다",
+   "ja": {
+    "summary": "ウノとイェジュンがたまごっちはエサで姿が変わると話し、去ったのではなく独立したのだと慰め合う",
+    "keywords": [
+     "たまごっち",
+     "エサ",
+     "独立"
+    ],
+    "queries": [
+     "ウノ たまごっち ポリープ",
+     "ドック 独立"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Yejun say Tamagotchis evolve differently depending on food, comforting each other that Deokgu didn’t die but moved out",
+    "keywords": [
+     "Tamagotchi",
+     "food",
+     "independent"
+    ],
+    "queries": [
+     "Eunho Tamagotchi polyp",
+     "Deokgu independent"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和藝俊說塔麻可吉會根據食物長出不同樣子，並安慰彼此說牠不是離開而是獨立了",
+    "keywords": [
+     "塔麻可吉",
+     "食物",
+     "獨立"
+    ],
+    "queries": [
+     "銀虎 塔麻可吉 息肉",
+     "德九 獨立"
+    ]
+   }
+  },
+  {
    "start": 1025,
    "ko": "일본에 다녀온 멤버들이 이치란 라멘 그릇 이야기를 하자 노아가 이천에서 도자기로 만들라고 한다",
    "ja": {
@@ -51,6 +254,1460 @@
     "queries": [
      "諾亞 一蘭 拉麵",
      "PLAVE 一蘭"
+    ]
+   }
+  },
+  {
+   "start": 1235,
+   "ko": "일본에서 같은 방을 쓴 밤비가 아침마다 커튼을 열고 자기 계발 강의를 틀어서 은호가 힘들었다고 한다",
+   "ja": {
+    "summary": "日本で同室だったバンビが毎朝カーテンを開けて自己啓発講座を流すので、ウノは大変だったと話す",
+    "keywords": [
+     "日本旅行",
+     "ルームメイト",
+     "日光",
+     "講座"
+    ],
+    "queries": [
+     "ウノ バンビ ルームメイト",
+     "バンビ 朝 日光"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says sharing a room in Japan with Bamby was tough because Bamby opened the curtains and played self-improvement lectures every morning",
+    "keywords": [
+     "Japan trip",
+     "roommate",
+     "sunlight",
+     "lecture"
+    ],
+    "queries": [
+     "Eunho Bamby roommate",
+     "Bamby morning sunlight"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說在日本和斑比同房很辛苦，因為斑比每天早上都拉開窗簾還播自我成長講座",
+    "keywords": [
+     "日本旅行",
+     "室友",
+     "陽光",
+     "講座"
+    ],
+    "queries": [
+     "銀虎 斑比 室友",
+     "斑比 早上 陽光"
+    ]
+   }
+  },
+  {
+   "start": 1300,
+   "ko": "노아와 방을 쓴 하민이 자고 일어났는데 너무 깜깜해서 눈이 잘못된 줄 알았다고 한다",
+   "ja": {
+    "summary": "ノアと同室だったハミンが、起きたら真っ暗すぎて目がおかしくなったのかと思ったと話す",
+    "keywords": [
+     "日本旅行",
+     "暗室",
+     "アイマスク",
+     "ルームメイト"
+    ],
+    "queries": [
+     "ハミン ノア 部屋 暗室",
+     "ハミン 目がおかしい"
+    ]
+   },
+   "en": {
+    "summary": "Hamin, who roomed with Noah, says the room was so dark when he woke up that he thought something was wrong with his eyes",
+    "keywords": [
+     "Japan trip",
+     "dark room",
+     "sleep mask",
+     "roommate"
+    ],
+    "queries": [
+     "Hamin Noah dark room",
+     "Hamin thought blind"
+    ]
+   },
+   "tw": {
+    "summary": "和諾亞同房的河玟說，起床時房間太黑了，還以為自己的眼睛出了問題",
+    "keywords": [
+     "日本旅行",
+     "暗房",
+     "眼罩",
+     "室友"
+    ],
+    "queries": [
+     "河玟 諾亞 暗房",
+     "河玟 以為眼睛壞掉"
+    ]
+   }
+  },
+  {
+   "start": 1360,
+   "ko": "하민은 옆에서 코를 골아도 자고 노아는 하민이 깰까 봐 조심조심 걸었다고 한다",
+   "ja": {
+    "summary": "ハミンは隣でいびきをかかれても眠れると言い、ノアはハミンを起こさないよう慎重に歩いたと話す",
+    "keywords": [
+     "眠り",
+     "いびき",
+     "ルームメイト",
+     "配慮"
+    ],
+    "queries": [
+     "ハミン 眠り",
+     "ノア 静かに歩く"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he can sleep even if someone snores beside him, while Noah says he walked super carefully not to wake Hamin",
+    "keywords": [
+     "light sleeper",
+     "snoring",
+     "roommate",
+     "considerate"
+    ],
+    "queries": [
+     "Hamin snoring sleep",
+     "Noah walked quietly"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說就算旁邊有人打呼也能睡著，諾亞則說自己為了不吵醒河玟走得非常小心",
+    "keywords": [
+     "淺眠",
+     "打呼",
+     "室友",
+     "體貼"
+    ],
+    "queries": [
+     "河玟 打呼 睡覺",
+     "諾亞 小心走路"
+    ]
+   }
+  },
+  {
+   "start": 1450,
+   "ko": "노아가 칫솔과 샴푸까지 준비해 둔 하민의 준비성에 감탄하고 하민은 노아가 온도 1도까지 알아챈다고 한다",
+   "ja": {
+    "summary": "ノアは歯ブラシやシャンプーまで用意したハミンの準備性に感心し、ハミンはノアが1度の温度差にも気づくと話す",
+    "keywords": [
+     "準備性",
+     "ルームメイト",
+     "加湿器",
+     "敏感"
+    ],
+    "queries": [
+     "ノア ハミン 準備性",
+     "ノア 1度の差"
+    ]
+   },
+   "en": {
+    "summary": "Noah admires Hamin’s preparedness for setting up toothbrushes and shampoo, and Hamin says Noah notices even a 1-degree difference",
+    "keywords": [
+     "preparedness",
+     "roommate",
+     "humidifier",
+     "sensitive"
+    ],
+    "queries": [
+     "Noah Hamin prepared",
+     "Noah 1 degree"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞稱讚河玟連牙刷和洗髮精都準備好的周到，河玟則說諾亞連溫差1度都察覺得到",
+    "keywords": [
+     "準備周到",
+     "室友",
+     "加濕器",
+     "敏感"
+    ],
+    "queries": [
+     "諾亞 河玟 準備周到",
+     "諾亞 1度溫差"
+    ]
+   }
+  },
+  {
+   "start": 1595,
+   "ko": "은호가 로션을 거칠게 때리듯 발라야 피부가 강해진다고 밤비에게 보여 준다",
+   "ja": {
+    "summary": "ウノが化粧水や乳液は叩くように雑に塗るほうが肌が強くなるとバンビに見せる",
+    "keywords": [
+     "乳液",
+     "スキンケア",
+     "雑に"
+    ],
+    "queries": [
+     "ウノ 乳液 塗り方",
+     "ウノ 雑に塗る"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shows Bamby his skincare method, claiming you have to slap lotion on roughly to make your skin stronger",
+    "keywords": [
+     "lotion",
+     "skincare",
+     "roughly"
+    ],
+    "queries": [
+     "Eunho lotion routine",
+     "Eunho rough skincare"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎向斑比示範抹乳液的方法，說要粗魯地拍打才能讓皮膚變強壯",
+    "keywords": [
+     "乳液",
+     "保養",
+     "粗魯"
+    ],
+    "queries": [
+     "銀虎 抹乳液 方法",
+     "銀虎 粗魯保養"
+    ]
+   }
+  },
+  {
+   "start": 1660,
+   "ko": "일본 숙소에서 늦게 합류한 하민에게 요구르트를 마신 은호가 붙자고 했다가 못 들은 걸로 해 달라고 반복한다",
+   "ja": {
+    "summary": "日本の宿で遅れて合流したハミンに、ヨーグルトを飲んだウノが「タイマン張ろう」と言っては「聞かなかったことにして」を繰り返す",
+    "keywords": [
+     "日本旅行",
+     "ヨーグルト",
+     "宿",
+     "喧嘩"
+    ],
+    "queries": [
+     "ウノ 勝負しよう",
+     "ウノ 聞かなかったことにして"
+    ]
+   },
+   "en": {
+    "summary": "At the hotel in Japan, Eunho after yogurt drinks keeps challenging latecomer Hamin to a fight, then asks him to forget it",
+    "keywords": [
+     "Japan trip",
+     "yogurt drink",
+     "hotel",
+     "fight"
+    ],
+    "queries": [
+     "Eunho challenge Hamin",
+     "Eunho forget I said that"
+    ]
+   },
+   "tw": {
+    "summary": "在日本住宿處，喝了優酪乳的銀虎一直向晚到的河玟下戰帖說要單挑，又反覆說當作沒聽到",
+    "keywords": [
+     "日本旅行",
+     "優酪乳",
+     "住宿",
+     "單挑"
+    ],
+    "queries": [
+     "銀虎 河玟 單挑",
+     "銀虎 當作沒聽到"
+    ]
+   }
+  },
+  {
+   "start": 1790,
+   "ko": "일본 숙소에서 집에 가려던 은호가 벽에서 문고리를 찾으며 카드까지 찍는 걸 멤버들이 보며 웃는다",
+   "ja": {
+    "summary": "日本の宿で帰ろうとしたウノが壁でドアノブを探し、カードキーまでかざす姿をメンバーが見て笑う",
+    "keywords": [
+     "ドアノブ",
+     "日本旅行",
+     "ヨーグルト",
+     "壁"
+    ],
+    "queries": [
+     "ウノ ドアノブ",
+     "ウノ 壁 ドアノブ"
+    ]
+   },
+   "en": {
+    "summary": "Members laugh remembering how Eunho tried to go home at the hotel in Japan by looking for a doorknob on the wall and tapping his card key",
+    "keywords": [
+     "doorknob",
+     "Japan trip",
+     "yogurt drink",
+     "wall"
+    ],
+    "queries": [
+     "Eunho doorknob story",
+     "Eunho wall keycard"
+    ]
+   },
+   "tw": {
+    "summary": "成員們笑著回想銀虎在日本住宿處想回家時，竟然在牆上找門把還拿房卡去刷",
+    "keywords": [
+     "門把",
+     "日本旅行",
+     "優酪乳",
+     "牆壁"
+    ],
+    "queries": [
+     "銀虎 門把",
+     "銀虎 牆壁 刷卡"
+    ]
+   }
+  },
+  {
+   "start": 2025,
+   "ko": "밤비가 일본에서 매니저에게 여기서 누가 제일 최악이냐고 한 시간 동안 물어봤다고 한다",
+   "ja": {
+    "summary": "バンビが日本でマネージャーに「この中で誰が一番最悪か」と1時間ずっと聞いていたと話す",
+    "keywords": [
+     "誰が一番最悪",
+     "マネージャー",
+     "日本旅行",
+     "ヨーグルト"
+    ],
+    "queries": [
+     "バンビ 誰が一番最悪",
+     "マネージャー 質問"
+    ]
+   },
+   "en": {
+    "summary": "They share that Bamby kept asking the manager “Who is the worst here?” for an hour in Japan",
+    "keywords": [
+     "who is worst",
+     "manager",
+     "Japan trip",
+     "yogurt drink"
+    ],
+    "queries": [
+     "Bamby who is worst",
+     "manager Japan"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說斑比在日本一直問經紀人「這裡面誰最糟糕」，足足問了一個小時",
+    "keywords": [
+     "誰最糟糕",
+     "經紀人",
+     "日本旅行",
+     "優酪乳"
+    ],
+    "queries": [
+     "斑比 誰最糟糕",
+     "經紀人 日本"
+    ]
+   }
+  },
+  {
+   "start": 2185,
+   "ko": "은호가 밤비의 코골이를 공사장 소리로 착각할 만큼 시끄러워서 잠을 못 잤다고 한다",
+   "ja": {
+    "summary": "ウノがバンビのいびきを工事現場の音と勘違いするほどうるさくて眠れなかったと話す",
+    "keywords": [
+     "いびき",
+     "工事現場",
+     "ルームメイト"
+    ],
+    "queries": [
+     "バンビ いびき 工事現場",
+     "ウノ 眠れなかった"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Bamby’s snoring was so loud he mistook it for a construction site and couldn’t sleep",
+    "keywords": [
+     "snoring",
+     "construction site",
+     "roommate"
+    ],
+    "queries": [
+     "Bamby snoring construction",
+     "Eunho couldn’t sleep"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說斑比的打呼聲大到他以為是施工現場，吵得睡不著覺",
+    "keywords": [
+     "打呼",
+     "施工現場",
+     "室友"
+    ],
+    "queries": [
+     "斑比 打呼 施工現場",
+     "銀虎 睡不著"
+    ]
+   }
+  },
+  {
+   "start": 2240,
+   "ko": "노아가 요구르트를 꺾어 마시는 횟수를 세고 정량으로 재는 기계와 심판까지 두고 대결하자고 한다",
+   "ja": {
+    "summary": "ノアがヨーグルトを薄めて飲む回数を数え、定量で測る機械と審判を置いて対決しようと言う",
+    "keywords": [
+     "ヨーグルト",
+     "対決",
+     "定量",
+     "薄め飲み"
+    ],
+    "queries": [
+     "ヨーグルト 定量 対決",
+     "ノア 数える"
+    ]
+   },
+   "en": {
+    "summary": "Noah counts how many times they dilute their yogurt drinks and suggests a match with a measuring machine and referee",
+    "keywords": [
+     "yogurt drink",
+     "match",
+     "exact amount",
+     "count"
+    ],
+    "queries": [
+     "yogurt drink match",
+     "Noah exact measurement"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞數著大家稀釋優酪乳的次數，提議放一台定量機和裁判來比賽",
+    "keywords": [
+     "優酪乳",
+     "對決",
+     "定量",
+     "稀釋"
+    ],
+    "queries": [
+     "優酪乳 定量 對決",
+     "諾亞 計算次數"
+    ]
+   }
+  },
+  {
+   "start": 2455,
+   "ko": "노아가 비싼 인형 키링을 앞에 두고 고민하자 밤비가 사 주겠다고 해서 자존심에 결국 산다",
+   "ja": {
+    "summary": "ノアが高い人形キーホルダーの前で悩んでいると、バンビが「買ってあげますよ」と言ったせいでプライドから結局買う",
+    "keywords": [
+     "キーホルダー",
+     "買い物",
+     "日本旅行",
+     "悩み"
+    ],
+    "queries": [
+     "ノア キーホルダー 悩み",
+     "バンビ 買ってあげる"
+    ]
+   },
+   "en": {
+    "summary": "Noah hesitates over a pricey plush keyring, then buys it out of pride after Bamby offers to pay for him",
+    "keywords": [
+     "keyring",
+     "shopping",
+     "Japan trip",
+     "hesitate"
+    ],
+    "queries": [
+     "Noah keyring pride",
+     "Bamby offer to buy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞對著昂貴的娃娃吊飾猶豫不決，結果斑比說要買給他，諾亞為了面子只好買下來",
+    "keywords": [
+     "吊飾",
+     "購物",
+     "日本旅行",
+     "猶豫"
+    ],
+    "queries": [
+     "諾亞 吊飾 猶豫",
+     "斑比 我買給你"
+    ]
+   }
+  },
+  {
+   "start": 2540,
+   "ko": "밤비가 놀림받기 싫어서 모자를 바로 샀는데 노아가 어려 보이려고 노력하는 느낌이라고 한다",
+   "ja": {
+    "summary": "バンビがからかわれるのが嫌で帽子を即購入したが、ノアが「若く見せようと頑張ってる感じ」と言う",
+    "keywords": [
+     "帽子",
+     "買い物",
+     "日本旅行"
+    ],
+    "queries": [
+     "バンビ 帽子 買い物",
+     "ノア 若く見せよう"
+    ]
+   },
+   "en": {
+    "summary": "Bamby immediately buys a hat to avoid teasing, and Noah says it looks like he’s trying hard to look younger",
+    "keywords": [
+     "hat",
+     "shopping",
+     "Japan trip"
+    ],
+    "queries": [
+     "Bamby hat shopping",
+     "Noah trying look young"
+    ]
+   },
+   "tw": {
+    "summary": "斑比不想被嘲笑立刻買了帽子，結果諾亞說看起來像在努力裝年輕",
+    "keywords": [
+     "帽子",
+     "購物",
+     "日本旅行"
+    ],
+    "queries": [
+     "斑比 買帽子",
+     "諾亞 裝年輕"
+    ]
+   }
+  },
+  {
+   "start": 2650,
+   "ko": "은호가 비행기 대신 어디로든 문으로 갔다고 하고 편의점 티셔츠를 샀는데 크리스탈은 못 사서 후회한다",
+   "ja": {
+    "summary": "ウノが飛行機の代わりに「どこでもドア」で行ったと言い、コンビニのTシャツを買ったがクリスタルを買いそびれて後悔する",
+    "keywords": [
+     "コンビニTシャツ",
+     "クリスタル",
+     "日本旅行"
+    ],
+    "queries": [
+     "ウノ コンビニ Tシャツ",
+     "ウノ どこでもドア"
+    ]
+   },
+   "en": {
+    "summary": "Eunho jokes he took the Anywhere Door instead of a plane and bought a convenience store T-shirt, regretting missing a crystal",
+    "keywords": [
+     "convenience store T-shirt",
+     "crystal",
+     "Japan trip"
+    ],
+    "queries": [
+     "Eunho convenience store shirt",
+     "Eunho Anywhere Door"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎開玩笑說自己是靠任意門去的不是搭飛機，還買了便利商店T恤，但沒買到水晶很後悔",
+    "keywords": [
+     "便利商店T恤",
+     "水晶",
+     "日本旅行"
+    ],
+    "queries": [
+     "銀虎 便利商店T恤",
+     "銀虎 任意門"
+    ]
+   }
+  },
+  {
+   "start": 2800,
+   "ko": "은호가 도자기부였다고 하자 하민이 손을 떠는데 되냐고 묻고 은호는 떨려서 손맛이 난다고 한다",
+   "ja": {
+    "summary": "ウノが陶芸部だったと言うとハミンが手震えてるのに大丈夫かと聞き、ウノは震えるから手触りが出ると返す",
+    "keywords": [
+     "陶芸部",
+     "手の震え",
+     "手触り"
+    ],
+    "queries": [
+     "ウノ 陶芸部",
+     "ウノ 手の震え 陶芸"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho says he was in the pottery club, Hamin asks if his shaky hands allow it, and Eunho claims the shaking adds handmade texture",
+    "keywords": [
+     "pottery club",
+     "shaky hands",
+     "texture"
+    ],
+    "queries": [
+     "Eunho pottery club",
+     "Eunho shaky hands"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己以前是陶藝社，河玟問他手抖沒關係嗎，銀虎說抖一下才更有手感",
+    "keywords": [
+     "陶藝社",
+     "手抖",
+     "手感"
+    ],
+    "queries": [
+     "銀虎 陶藝社",
+     "銀虎 手抖 陶藝"
+    ]
+   }
+  },
+  {
+   "start": 2860,
+   "ko": "밤비가 재생기도 없이 지브리 엘피를 두 장 샀다고 한다",
+   "ja": {
+    "summary": "バンビがプレーヤーもないのにジブリのLPレコードを2枚買ったと話す",
+    "keywords": [
+     "LP",
+     "ジブリ",
+     "買い物"
+    ],
+    "queries": [
+     "バンビ ジブリ LP",
+     "バンビ LPレコード"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he bought two Ghibli LP records even though he doesn’t own a turntable",
+    "keywords": [
+     "LP",
+     "Ghibli",
+     "shopping"
+    ],
+    "queries": [
+     "Bamby Ghibli LP",
+     "Bamby vinyl record"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己沒有黑膠唱機，卻買了兩張吉卜力的黑膠唱片",
+    "keywords": [
+     "黑膠唱片",
+     "吉卜力",
+     "購物"
+    ],
+    "queries": [
+     "斑比 吉卜力 黑膠",
+     "斑比 黑膠唱片"
+    ]
+   }
+  },
+  {
+   "start": 2920,
+   "ko": "대시 콘서트 영화 예고편을 함께 보며 은호가 대사를 다 외웠다고 한다",
+   "ja": {
+    "summary": "Dashのコンサート映画の予告編を一緒に見ながら、ウノがセリフを全部覚えたと言う",
+    "keywords": [
+     "コンサート映画",
+     "予告編",
+     "コチョクドーム"
+    ],
+    "queries": [
+     "コンサート映画 予告編",
+     "ウノ セリフ 暗記"
+    ]
+   },
+   "en": {
+    "summary": "Watching the Dash concert movie trailer together, Eunho says he memorized all the lines",
+    "keywords": [
+     "concert movie",
+     "trailer",
+     "Gocheok Dome"
+    ],
+    "queries": [
+     "concert movie trailer",
+     "Eunho memorized lines"
+    ]
+   },
+   "tw": {
+    "summary": "大家一起看Dash演唱會電影預告片，銀虎說自己連台詞都全背起來了",
+    "keywords": [
+     "演唱會電影",
+     "預告片",
+     "高尺巨蛋"
+    ],
+    "queries": [
+     "演唱會電影 預告片",
+     "銀虎 背台詞"
+    ]
+   }
+  },
+  {
+   "start": 3060,
+   "ko": "은호가 비싼 로밍은 낭만이라며 이심을 안 쓰자 노아가 차라리 그 돈을 자기에게 달라고 한다",
+   "ja": {
+    "summary": "ウノが高いローミングはロマンだと言ってeSIMを使わないため、ノアがそのお金を自分にくれた方がいいと言う",
+    "keywords": [
+     "ローミング",
+     "eSIM",
+     "ロマン"
+    ],
+    "queries": [
+     "ウノ ローミング ロマン",
+     "ノア そのお金くれ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho refuses eSIMs saying expensive roaming is romantic, so Noah tells him to just give him that money instead",
+    "keywords": [
+     "roaming",
+     "eSIM",
+     "romantic"
+    ],
+    "queries": [
+     "Eunho roaming eSIM",
+     "Noah give me money"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說貴的漫遊是浪漫而不用eSIM，諾亞便說不如把那些錢給他",
+    "keywords": [
+     "漫遊",
+     "eSIM",
+     "浪漫"
+    ],
+    "queries": [
+     "銀虎 漫遊 浪漫",
+     "諾亞 給我錢"
+    ]
+   }
+  },
+  {
+   "start": 3190,
+   "ko": "노아가 영화관 특별관 스크린X를 설명하는데 은호는 옆 벽에 비추는 게 뭐가 좋은지 이해를 못 한다",
+   "ja": {
+    "summary": "ノアが映画館の特別館ScreenXを説明するが、ウノは横の壁に映す何が嬉しいのか理解できない",
+    "keywords": [
+     "4DX",
+     "ScreenX",
+     "映画館",
+     "壁"
+    ],
+    "queries": [
+     "ノア 4DX",
+     "ウノ ScreenX 壁"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains the ScreenX theater format, while Eunho doesn’t understand what’s good about projecting on the side walls",
+    "keywords": [
+     "4DX",
+     "ScreenX",
+     "movie theater",
+     "wall"
+    ],
+    "queries": [
+     "Noah 4DX ScreenX",
+     "Eunho side walls"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋電影院的特殊廳ScreenX，但銀虎不懂投影在旁邊牆壁上有什麼好",
+    "keywords": [
+     "4DX",
+     "ScreenX",
+     "電影院",
+     "牆壁"
+    ],
+    "queries": [
+     "諾亞 4DX",
+     "銀虎 ScreenX 牆壁"
+    ]
+   }
+  },
+  {
+   "start": 3395,
+   "ko": "회식비 100만 원을 걸고 협동 게임을 시작하며 한우 오마카세부터 장어까지 회식 메뉴를 고른다",
+   "ja": {
+    "summary": "打ち上げ代100万ウォンをかけて協力ゲームを始め、韓牛おまかせからウナギまでメニューを選ぶ",
+    "keywords": [
+     "打ち上げ代",
+     "100万ウォン",
+     "協力ゲーム",
+     "メニュー"
+    ],
+    "queries": [
+     "PLAVE 打ち上げ代 100万ウォン",
+     "打ち上げ メニュー"
+    ]
+   },
+   "en": {
+    "summary": "They start a co-op game for a 1-million-won team dinner budget, picking menus from Hanwoo omakase to eel",
+    "keywords": [
+     "dinner budget",
+     "1 million won",
+     "co-op game",
+     "menu"
+    ],
+    "queries": [
+     "PLAVE dinner budget",
+     "team dinner menu"
+    ]
+   },
+   "tw": {
+    "summary": "為了贏得100萬韓元聚餐費開始合作遊戲，並挑選從韓牛無菜單到鰻魚的聚餐菜單",
+    "keywords": [
+     "聚餐費",
+     "100萬韓元",
+     "合作遊戲",
+     "菜單"
+    ],
+    "queries": [
+     "PLAVE 聚餐費 100萬",
+     "聚餐菜單"
+    ]
+   }
+  },
+  {
+   "start": 3690,
+   "ko": "오토튠이 걸린 마이크로 대시를 웃지 않고 불러야 하는데 밤비가 웃어서 첫 판부터 진다",
+   "ja": {
+    "summary": "オートチューンがかかったマイクで笑わずDashを歌うゲームで、バンビが笑ってしまい初戦から負ける",
+    "keywords": [
+     "オートチューン",
+     "笑い我慢",
+     "Dash",
+     "打ち上げ代"
+    ],
+    "queries": [
+     "オートチューン 笑い我慢 Dash",
+     "バンビ 笑ってない"
+    ]
+   },
+   "en": {
+    "summary": "In a game to sing Dash without laughing into an Auto-Tune mic, Bamby laughs and they lose the first round",
+    "keywords": [
+     "Auto-Tune",
+     "try not to laugh",
+     "Dash",
+     "dinner budget"
+    ],
+    "queries": [
+     "Auto-Tune Dash laugh",
+     "Bamby first round"
+    ]
+   },
+   "tw": {
+    "summary": "要用掛著自動調音的麥克風忍笑唱完Dash，結果斑比笑了第一局就輸掉",
+    "keywords": [
+     "自動調音",
+     "忍笑",
+     "Dash",
+     "聚餐費"
+    ],
+    "queries": [
+     "自動調音 忍笑 Dash",
+     "斑比 沒笑"
+    ]
+   }
+  },
+  {
+   "start": 3965,
+   "ko": "이 밤을 빌려 말해요 가사가 엄마와 참깨라면으로 바뀌어 있어서 마지막 소절에 노아가 웃음을 터뜨린다",
+   "ja": {
+    "summary": "「この夜を借りて言います」の歌詞が「ママ」や「ごまラーメン」に変わっていて、最後の小節でノアが吹き出す",
+    "keywords": [
+     "歌詞変更",
+     "ごまラーメン",
+     "ママ",
+     "笑い我慢"
+    ],
+    "queries": [
+     "ごまラーメン 笑い我慢",
+     "歌詞 ママ"
+    ]
+   },
+   "en": {
+    "summary": "The lyrics of “Borrowing This Night” are changed to “mom” and “sesame ramen,” making Noah burst out laughing on the final line",
+    "keywords": [
+     "lyric change",
+     "sesame ramen",
+     "mom",
+     "try not to laugh"
+    ],
+    "queries": [
+     "sesame ramen laugh",
+     "Noah last line"
+    ]
+   },
+   "tw": {
+    "summary": "〈借用這夜晚〉的歌詞被改成媽媽和芝麻泡麵，諾亞在最後一小節破功大笑",
+    "keywords": [
+     "改詞",
+     "芝麻泡麵",
+     "媽媽",
+     "忍笑"
+    ],
+    "queries": [
+     "芝麻泡麵 忍笑",
+     "諾亞 破功"
+    ]
+   }
+  },
+  {
+   "start": 4300,
+   "ko": "뿌를 부르는데 엄마 아빠 사랑하는 이유로 가사가 바뀌고 직원들까지 난입해서 또 실패한다",
+   "ja": {
+    "summary": "BBUUを歌うが歌詞が「パパママを愛する理由」に変わり、スタッフまで乱入してまた失敗する",
+    "keywords": [
+     "BBUU",
+     "笑い我慢",
+     "ドゥドゥ",
+     "乱入"
+    ],
+    "queries": [
+     "BBUU 笑い我慢",
+     "スタッフ 乱入"
+    ]
+   },
+   "en": {
+    "summary": "They sing BBUU with lyrics changed to “reasons I love mom and dad,” and staff even barge in, making them fail again",
+    "keywords": [
+     "BBUU",
+     "try not to laugh",
+     "Dudu",
+     "barge in"
+    ],
+    "queries": [
+     "BBUU laugh fail",
+     "staff barge in"
+    ]
+   },
+   "tw": {
+    "summary": "唱BBUU時歌詞變成愛爸媽的理由，連工作人員都衝進來鬧場導致再度失敗",
+    "keywords": [
+     "BBUU",
+     "忍笑",
+     "Dudu",
+     "鬧場"
+    ],
+    "queries": [
+     "BBUU 忍笑",
+     "工作人員 闖入"
+    ]
+   }
+  },
+  {
+   "start": 4640,
+   "ko": "글자와 색이 다른 색깔 이름 읽기에서 주황을 헷갈리고 검흥이라는 없는 색까지 말해서 웃는다",
+   "ja": {
+    "summary": "文字と色が違う色読みゲームでオレンジに迷い、「コムフン」という存在しない色まで言って笑う",
+    "keywords": [
+     "色読み",
+     "コムフン",
+     "オレンジ",
+     "打ち上げ代"
+    ],
+    "queries": [
+     "色読みゲーム コムフン",
+     "オレンジ 迷う"
+    ]
+   },
+   "en": {
+    "summary": "In a color-reading game, they get confused by orange and laugh when someone invents the nonexistent color “Geomheung”",
+    "keywords": [
+     "color reading",
+     "Geomheung",
+     "orange",
+     "dinner budget"
+    ],
+    "queries": [
+     "color reading Geomheung",
+     "orange confusion"
+    ]
+   },
+   "tw": {
+    "summary": "在文字與顏色不同的念色遊戲中搞混橘色，還說出不存在的「黑洪色」逗笑大家",
+    "keywords": [
+     "念色遊戲",
+     "黑洪色",
+     "橘色",
+     "聚餐費"
+    ],
+    "queries": [
+     "念色遊戲 黑洪色",
+     "橘色 搞混"
+    ]
+   }
+  },
+  {
+   "start": 5020,
+   "ko": "단어 25개를 외우는 게임에서 노아가 동화로 만들어 읽어 주겠다고 했다가 시간만 다 쓴다",
+   "ja": {
+    "summary": "25個の単語を覚えるゲームで、ノアが童話にして読んであげると言ったまま時間切れになる",
+    "keywords": [
+     "暗記ゲーム",
+     "童話",
+     "小細工"
+    ],
+    "queries": [
+     "ノア 童話 暗記",
+     "恐竜 はがき ジャージャー麺"
+    ]
+   },
+   "en": {
+    "summary": "In a 25-word memory game, Noah offers to turn them into a fairy tale and ends up wasting all the time",
+    "keywords": [
+     "memory game",
+     "fairy tale",
+     "trick"
+    ],
+    "queries": [
+     "Noah fairy tale memory",
+     "25 words"
+    ]
+   },
+   "tw": {
+    "summary": "在背誦25個單字的遊戲中，諾亞說要編成童話故事念給大家聽，結果把時間全耗光了",
+    "keywords": [
+     "記憶遊戲",
+     "童話",
+     "耍小聰明"
+    ],
+    "queries": [
+     "諾亞 童話 背單字",
+     "25個單字"
+    ]
+   }
+  },
+  {
+   "start": 5500,
+   "ko": "암기 게임을 다시 하는데 노아가 단어로 만든 이야기를 중얼거려서 멤버들이 음소거해 달라고 한다",
+   "ja": {
+    "summary": "暗記ゲームの再挑戦でノアが作った話をぶつぶつ呟き、メンバーからミュートにしてほしいと言われる",
+    "keywords": [
+     "暗記ゲーム",
+     "つぶやき",
+     "ミュート"
+    ],
+    "queries": [
+     "ノア ミュート",
+     "暗記 つぶやき"
+    ]
+   },
+   "en": {
+    "summary": "Retrying the memory game, Noah mutters his made-up story so loudly the members ask to mute him",
+    "keywords": [
+     "memory game",
+     "muttering",
+     "mute"
+    ],
+    "queries": [
+     "Noah mute memory",
+     "muttering story"
+    ]
+   },
+   "tw": {
+    "summary": "重玩記憶遊戲時，諾亞一直碎碎念自己編的故事，成員們忍不住要求把他靜音",
+    "keywords": [
+     "記憶遊戲",
+     "碎碎念",
+     "靜音"
+    ],
+    "queries": [
+     "諾亞 靜音",
+     "背單字 碎碎念"
+    ]
+   }
+  },
+  {
+   "start": 5790,
+   "ko": "밤비가 네 글자 스피드 퀴즈에서 설명을 못해서 믹스커피를 카페인이라고 하고 곰돌이 자동차가 나온다",
+   "ja": {
+    "summary": "バンビが4文字スピードクイズの説明が苦手で、ミックスコーヒーを「カフェイン」と言い「くまの車」まで飛び出す",
+    "keywords": [
+     "スピードクイズ",
+     "説明",
+     "ミックスコーヒー",
+     "カプチーノ"
+    ],
+    "queries": [
+     "バンビ スピードクイズ",
+     "バンビ くまの車"
+    ]
+   },
+   "en": {
+    "summary": "Bamby struggles to explain four-letter words in speed quiz, calling instant mix coffee “caffeine” and sparking “bear car”",
+    "keywords": [
+     "speed quiz",
+     "explanation",
+     "mix coffee",
+     "cappuccino"
+    ],
+    "queries": [
+     "Bamby speed quiz",
+     "Bamby caffeine"
+    ]
+   },
+   "tw": {
+    "summary": "斑比不擅長四字詞快問快答的說明，把三合一咖啡講成咖啡因，還跑出小熊汽車",
+    "keywords": [
+     "快問快答",
+     "說明",
+     "三合一咖啡",
+     "卡布奇諾"
+    ],
+    "queries": [
+     "斑比 快問快答",
+     "斑比 小熊汽車"
+    ]
+   }
+  },
+  {
+   "start": 6200,
+   "ko": "노아가 회식비 계산을 마음대로 해서 어디 나라 계산법이냐는 말을 듣는다",
+   "ja": {
+    "summary": "ノアが打ち上げ代の計算を都合よく進め、「どこの国の計算法だ」とツッコまれる",
+    "keywords": [
+     "計算法",
+     "打ち上げ代",
+     "言葉の魔術師"
+    ],
+    "queries": [
+     "ノア 計算法",
+     "どこの国の計算法"
+    ]
+   },
+   "en": {
+    "summary": "Noah makes up dinner-budget math on the spot, getting asked which country’s math he’s using",
+    "keywords": [
+     "math",
+     "dinner budget",
+     "word magician"
+    ],
+    "queries": [
+     "Noah weird math",
+     "dinner budget"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞隨心所欲計算聚餐費，被大家吐槽「這是哪一國的算法」",
+    "keywords": [
+     "算法",
+     "聚餐費",
+     "語言魔術師"
+    ],
+    "queries": [
+     "諾亞 算法",
+     "哪一國的算法"
+    ]
+   }
+  },
+  {
+   "start": 6295,
+   "ko": "하민이 스피드 퀴즈 설명을 맡아 날씨와 해바라기를 설명하지만 멤버들이 못 맞힌다",
+   "ja": {
+    "summary": "ハミンがスピードクイズの説明役になり天気やひまわりを説明するが、メンバーが答えられない",
+    "keywords": [
+     "スピードクイズ",
+     "ひまわり",
+     "説明"
+    ],
+    "queries": [
+     "ハミン スピードクイズ 説明",
+     "ハミン ひまわり"
+    ]
+   },
+   "en": {
+    "summary": "Hamin takes over explaining words like weather and sunflower in speed quiz, but the members can’t guess them",
+    "keywords": [
+     "speed quiz",
+     "sunflower",
+     "explanation"
+    ],
+    "queries": [
+     "Hamin speed quiz",
+     "Hamin sunflower"
+    ]
+   },
+   "tw": {
+    "summary": "河玟負責在快問快答說明天氣和向日葵，但成員們都猜不出來",
+    "keywords": [
+     "快問快答",
+     "向日葵",
+     "說明"
+    ],
+    "queries": [
+     "河玟 快問快答 說明",
+     "河玟 向日葵"
+    ]
+   }
+  },
+  {
+   "start": 6600,
+   "ko": "삼선 슬리퍼를 발로 던져 과녁을 맞히는 게임에서 멤버들이 6만 원을 노리지만 만 원만 딴다",
+   "ja": {
+    "summary": "3本ラインのサンダルを足で蹴って的を狙うゲームで、6万ウォンを狙うが1万ウォンしか取れない",
+    "keywords": [
+     "サンダル投げ",
+     "的当て",
+     "サムディダス",
+     "打ち上げ代"
+    ],
+    "queries": [
+     "サンダル投げ",
+     "サムディダス"
+    ]
+   },
+   "en": {
+    "summary": "In a game kicking three-stripe slippers at a target, they aim for 60,000 won but only win 10,000 won",
+    "keywords": [
+     "slipper kicking",
+     "target",
+     "Samdidas",
+     "dinner budget"
+    ],
+    "queries": [
+     "slipper target game",
+     "Samdidas"
+    ]
+   },
+   "tw": {
+    "summary": "用腳踢三線拖鞋射靶的遊戲中，大家瞄準6萬韓元卻只贏到1萬韓元",
+    "keywords": [
+     "踢拖鞋",
+     "射靶",
+     "三線拖鞋",
+     "聚餐費"
+    ],
+    "queries": [
+     "踢拖鞋 遊戲",
+     "三線拖鞋"
+    ]
+   }
+  },
+  {
+   "start": 7045,
+   "ko": "회식비를 더 벌려고 참가비를 내고 슬리퍼를 다시 던지면서 도박이라는 말을 듣는다",
+   "ja": {
+    "summary": "打ち上げ代を増やそうと参加費を払ってサンダルを蹴り直し、「賭博だ」と言われる",
+    "keywords": [
+     "サンダル投げ",
+     "賭博",
+     "参加費"
+    ],
+    "queries": [
+     "サンダル 賭博",
+     "PLAVE 参加費"
+    ]
+   },
+   "en": {
+    "summary": "Paying entry fees to kick slippers again for more dinner money, they get called out for gambling",
+    "keywords": [
+     "slipper kicking",
+     "gambling",
+     "entry fee"
+    ],
+    "queries": [
+     "slipper gambling",
+     "PLAVE entry fee"
+    ]
+   },
+   "tw": {
+    "summary": "為了賺更多聚餐費付了參加費再踢一次拖鞋，被說是賭博",
+    "keywords": [
+     "踢拖鞋",
+     "賭博",
+     "參加費"
+    ],
+    "queries": [
+     "拖鞋 賭博",
+     "PLAVE 參加費"
+    ]
+   }
+  },
+  {
+   "start": 7420,
+   "ko": "협동 게임으로 100만 원 중 36만 원을 벌어서 한우 대신 삼겹살을 먹기로 한다",
+   "ja": {
+    "summary": "協力ゲームで100万ウォン中36万ウォンを獲得し、韓牛の代わりにサムギョプサルを食べることにする",
+    "keywords": [
+     "打ち上げ代",
+     "36万ウォン",
+     "サムギョプサル"
+    ],
+    "queries": [
+     "打ち上げ代 36万ウォン",
+     "PLAVE サムギョプサル"
+    ]
+   },
+   "en": {
+    "summary": "Winning 360,000 won out of 1 million in the co-op game, they decide to eat samgyeopsal instead of Hanwoo",
+    "keywords": [
+     "dinner budget",
+     "360000 won",
+     "samgyeopsal"
+    ],
+    "queries": [
+     "dinner budget 360k",
+     "PLAVE samgyeopsal"
+    ]
+   },
+   "tw": {
+    "summary": "合作遊戲在100萬韓元中贏得36萬，決定不吃韓牛改吃五花肉",
+    "keywords": [
+     "聚餐費",
+     "36萬韓元",
+     "五花肉"
+    ],
+    "queries": [
+     "聚餐費 36萬",
+     "PLAVE 五花肉"
+    ]
+   }
+  },
+  {
+   "start": 7500,
+   "ko": "게임을 방해한 스파이가 있었다고 해서 은호와 하민을 의심하는데 진짜 스파이는 예준이었다",
+   "ja": {
+    "summary": "ゲームを妨害したスパイがいると聞いてウノとハミンを疑うが、本当のスパイはイェジュンだった",
+    "keywords": [
+     "スパイ",
+     "どんでん返し",
+     "打ち上げ代"
+    ],
+    "queries": [
+     "イェジュン スパイ",
+     "PLAVE スパイ"
+    ]
+   },
+   "en": {
+    "summary": "Told there was a spy sabotaging the games, they suspect Eunho and Hamin, only to learn Yejun was the real spy",
+    "keywords": [
+     "spy",
+     "plot twist",
+     "dinner budget"
+    ],
+    "queries": [
+     "Yejun real spy",
+     "PLAVE spy"
+    ]
+   },
+   "tw": {
+    "summary": "聽說有臥底妨礙遊戲後大家懷疑銀虎和河玟，結果真正的臥底竟是藝俊",
+    "keywords": [
+     "臥底",
+     "反轉",
+     "聚餐費"
+    ],
+    "queries": [
+     "藝俊 臥底",
+     "PLAVE 臥底"
+    ]
+   }
+  },
+  {
+   "start": 7680,
+   "ko": "스파이가 아닌데 스파이처럼 행동한 은호에게 이유를 묻자 재미로 했다고 해서 모두 소름 돋아 한다",
+   "ja": {
+    "summary": "スパイではないのにスパイのように振る舞ったウノに理由を聞くと「面白半分でやった」と言い、全員がゾッとする",
+    "keywords": [
+     "スパイ",
+     "疑い",
+     "面白半分"
+    ],
+    "queries": [
+     "ウノ スパイのふり",
+     "ウノ 面白半分"
+    ]
+   },
+   "en": {
+    "summary": "When asked why he acted like a spy even though he wasn’t one, Eunho says he did it for fun, giving everyone chills",
+    "keywords": [
+     "spy",
+     "suspicion",
+     "for fun"
+    ],
+    "queries": [
+     "Eunho fake spy",
+     "Eunho for fun"
+    ]
+   },
+   "tw": {
+    "summary": "問不是臥底卻表現得像臥底的銀虎原因，他說只是覺得好玩，讓大家都起雞皮疙瘩",
+    "keywords": [
+     "臥底",
+     "懷疑",
+     "好玩"
+    ],
+    "queries": [
+     "銀虎 假裝臥底",
+     "銀虎 覺得好玩"
+    ]
+   }
+  },
+  {
+   "start": 7865,
+   "ko": "스이세이가 플레이브 노래를 불러 준 이야기를 하고 켄의 라디오를 들으며 마친다",
+   "ja": {
+    "summary": "すいせいがPLAVEの曲を歌ってくれた話をし、KENの「Radio」を聴いて配信を終える",
+    "keywords": [
+     "すいせい",
+     "KEN",
+     "Radio",
+     "チャレンジ"
+    ],
+    "queries": [
+     "すいせい PLAVE 歌",
+     "KEN Radio"
+    ]
+   },
+   "en": {
+    "summary": "They talk about Suisei singing PLAVE’s song and wrap up the live listening to VIXX Ken’s “Radio”",
+    "keywords": [
+     "Suisei",
+     "Ken",
+     "Radio",
+     "challenge"
+    ],
+    "queries": [
+     "Suisei PLAVE song",
+     "Ken Radio"
+    ]
+   },
+   "tw": {
+    "summary": "聊到星街彗星翻唱了PLAVE的歌，並聽著KEN的〈Radio〉結束直播",
+    "keywords": [
+     "星街彗星",
+     "KEN",
+     "Radio",
+     "挑戰"
+    ],
+    "queries": [
+     "星街彗星 PLAVE",
+     "KEN Radio"
+    ]
+   }
+  },
+  {
+   "start": 8085,
+   "ko": "하민이 예전에 축구 선수로도 스카우트를 받았지만 태권도를 골랐다고 하고 신발로 공 띄우기를 해 본다",
+   "ja": {
+    "summary": "ハミンが昔サッカー選手としてもスカウトされたがテコンドーを選んだと話し、靴でリフティングを試す",
+    "keywords": [
+     "サッカー選手",
+     "スカウト",
+     "リフティング"
+    ],
+    "queries": [
+     "ハミン サッカー選手",
+     "ハミン スカウト"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he was scouted for soccer too when younger but chose taekwondo, then tries juggling with a shoe",
+    "keywords": [
+     "soccer player",
+     "scouted",
+     "juggling"
+    ],
+    "queries": [
+     "Hamin soccer scout",
+     "Hamin shoe juggling"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說以前也曾被足球隊挖角但選了跆拳道，並試著用鞋子顛球",
+    "keywords": [
+     "足球選手",
+     "挖角",
+     "顛球"
+    ],
+    "queries": [
+     "河玟 足球選手",
+     "河玟 挖角"
     ]
    }
   }

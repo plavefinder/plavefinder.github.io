@@ -3,6 +3,1519 @@
  "date": "2026-01-15",
  "episodes": [
   {
+   "start": 219,
+   "ko": "정장을 입은 예은하가 스윗하고 위트 있게 점잖은 방송을 하겠다며 목요일 라이브를 시작한다",
+   "ja": {
+    "summary": "スーツ姿のイェウナがスイートでウィットに富んだ上品な放送をすると言い、木曜ライブを始める",
+    "keywords": [
+     "スーツ",
+     "じゃないよ",
+     "ウィット",
+     "木曜ライブ"
+    ],
+    "queries": [
+     "ウノ じゃないよ",
+     "イェウナ スーツ"
+    ]
+   },
+   "en": {
+    "summary": "Dressed in suits, Yejun, Eunho, and Hamin kick off their Thursday live promising a sweet, witty, and classy broadcast",
+    "keywords": [
+     "suits",
+     "witty",
+     "classy",
+     "Thursday live"
+    ],
+    "queries": [
+     "Yejun Eunho Hamin suits",
+     "Thursday live"
+    ]
+   },
+   "tw": {
+    "summary": "穿著西裝的藝銀河說要帶來甜蜜又風趣的斯文直播，拉開週四直播的序幕",
+    "keywords": [
+     "西裝",
+     "不是喔",
+     "風趣",
+     "週四直播"
+    ],
+    "queries": [
+     "藝銀河 西裝",
+     "週四直播"
+    ]
+   }
+  },
+  {
+   "start": 267,
+   "ko": "예준이 아침 운동을 시작하고 하민은 하루 두 탕을 뛴다는데 은호는 2주에 한 번 운동한다고 하고 내일 PT까지 취소하게 된다",
+   "ja": {
+    "summary": "イェジュンが朝トレを始めハミンは1日2回行くと言う中、ウノは2週間に1回運動すると言い明日のPTまでキャンセルすることになる",
+    "keywords": [
+     "朝トレ",
+     "1日2回",
+     "2週間に1回",
+     "PTキャンセル",
+     "大胸筋"
+    ],
+    "queries": [
+     "ウノ 2週間に1回 運動",
+     "ウノ PTキャンセル"
+    ]
+   },
+   "en": {
+    "summary": "While Yejun starts morning workouts and Hamin goes twice a day, Eunho says he works out once every two weeks and even cancels tomorrow’s PT",
+    "keywords": [
+     "morning workout",
+     "twice a day",
+     "PT cancel",
+     "gym"
+    ],
+    "queries": [
+     "Eunho workout",
+     "Eunho cancels PT"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊開始晨練、河玟一天跑兩攤，銀虎卻說兩週運動一次，還順勢取消了明天的健身課",
+    "keywords": [
+     "晨練",
+     "一天兩攤",
+     "兩週一次",
+     "取消PT",
+     "胸肌"
+    ],
+    "queries": [
+     "銀虎 兩週一次 運動",
+     "銀虎 取消PT"
+    ]
+   }
+  },
+  {
+   "start": 425,
+   "ko": "하민이 어제 장어 1kg을 먹었다며 두 마리밖에 안 된다고 하고 셋은 장어는 소금구이라고 입을 모은다",
+   "ja": {
+    "summary": "ハミンが昨日ウナギ1kgを食べて2匹しかなかったと言い、3人ともウナギは塩焼きだと声を揃える",
+    "keywords": [
+     "ウナギ1kg",
+     "塩焼き",
+     "タレ焼き",
+     "ウナギ汁"
+    ],
+    "queries": [
+     "ハミン ウナギ 1kg",
+     "ウノ ウナギは塩"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says the 1kg of eel he ate yesterday was only two pieces, and all three agree that salt-grilled eel is the classic best",
+    "keywords": [
+     "eel 1kg",
+     "salt grilled",
+     "sauce grilled",
+     "eel soup"
+    ],
+    "queries": [
+     "Hamin 1kg eel",
+     "Eunho salt eel"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說昨天吃了1公斤鰻魚其實只有兩條，三人都異口同聲說鰻魚就是要吃鹽烤的",
+    "keywords": [
+     "鰻魚1公斤",
+     "鹽烤",
+     "醬烤",
+     "鰻魚湯"
+    ],
+    "queries": [
+     "河玟 鰻魚1公斤",
+     "銀虎 鹽烤鰻魚"
+    ]
+   }
+  },
+  {
+   "start": 518,
+   "ko": "코스모폴리탄 커버 촬영에서 하민이 세 명의 머리를 받치느라 힘들었는데 노아가 자기가 제일 힘들다고 했다고 하고 예준은 장어 포즈라는 말을 듣는다",
+   "ja": {
+    "summary": "Cosmopolitanの表紙撮影でハミンが3人の頭を支えて大変だったのにノアが一番大変だったと言い、イェジュンはウナギポーズと言われる",
+    "keywords": [
+     "Cosmopolitan",
+     "グラビア",
+     "ウナギポーズ",
+     "体幹",
+     "左腕"
+    ],
+    "queries": [
+     "PLAVE Cosmopolitan",
+     "イェジュン ウナギポーズ"
+    ]
+   },
+   "en": {
+    "summary": "In their Cosmopolitan cover shoot, Hamin held up three members’ heads while Noah claimed it was hardest for him, and Yejun is teased for his “eel pose”",
+    "keywords": [
+     "Cosmopolitan",
+     "photoshoot",
+     "eel pose",
+     "core"
+    ],
+    "queries": [
+     "PLAVE Cosmopolitan",
+     "Yejun eel pose"
+    ]
+   },
+   "tw": {
+    "summary": "拍攝《Cosmopolitan》封面時河玟撐著三顆頭超累，諾亞卻說自己最辛苦，藝俊還被虧像鰻魚姿勢",
+    "keywords": [
+     "Cosmopolitan",
+     "畫報",
+     "鰻魚姿勢",
+     "核心"
+    ],
+    "queries": [
+     "PLAVE Cosmopolitan",
+     "藝俊 鰻魚姿勢"
+    ]
+   }
+  },
+  {
+   "start": 706,
+   "ko": "날씨가 좋아 즐거웠던 두 번째 화보를 보며 하민의 모자가 헌터캡인지 베레모인지 헷갈리고 밤비는 꼬마 대장 같다고 한다",
+   "ja": {
+    "summary": "天気がよくて楽しかった2枚目のグラビアを見ながら、ハミンの帽子がハンターキャップかベレー帽か迷い、バンビは小さな隊長みたいだと言う",
+    "keywords": [
+     "グラビア",
+     "ハンターキャップ",
+     "ベレー帽",
+     "小さな隊長"
+    ],
+    "queries": [
+     "ハミン ハンターキャップ",
+     "バンビ 小さな隊長"
+    ]
+   },
+   "en": {
+    "summary": "Looking at their sunny second photoshoot cut, they debate whether Hamin’s hat is a hunter cap or beret and say Bamby looks like a little captain",
+    "keywords": [
+     "photoshoot",
+     "hunter cap",
+     "beret",
+     "little captain"
+    ],
+    "queries": [
+     "Hamin hunter cap",
+     "Bamby little captain"
+    ]
+   },
+   "tw": {
+    "summary": "看著天氣超好的第二張畫報，大家猶豫河玟戴的是獵人帽還是貝雷帽，並說斑比像個小小隊長",
+    "keywords": [
+     "畫報",
+     "獵人帽",
+     "貝雷帽",
+     "小小隊長"
+    ],
+    "queries": [
+     "河玟 獵人帽",
+     "斑比 小小隊長"
+    ]
+   }
+  },
+  {
+   "start": 788,
+   "ko": "은호가 눈 다래끼를 직접 짰다가 두 배로 부어 장 보러 간 김에 안과에 갔다고 한다",
+   "ja": {
+    "summary": "ウノがものもらいを自分で潰したら2倍に腫れ、買い物に出たついでの眼科に行ったと話す",
+    "keywords": [
+     "ものもらい",
+     "眼科",
+     "買い物",
+     "セルフ"
+    ],
+    "queries": [
+     "ウノ ものもらい",
+     "ウノ 買い物ついで 眼科"
+    ]
+   },
+   "en": {
+    "summary": "Eunho admits he popped his own eye stye, causing it to swell twice as big, so he dropped by an eye clinic while out grocery shopping",
+    "keywords": [
+     "eye stye",
+     "eye clinic",
+     "grocery shopping",
+     "self"
+    ],
+    "queries": [
+     "Eunho eye stye",
+     "Eunho eye clinic"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己擠了針眼結果腫成兩倍大，後來是去採買時順便看到眼科才進去看醫生",
+    "keywords": [
+     "針眼",
+     "眼科",
+     "採買",
+     "自己擠"
+    ],
+    "queries": [
+     "銀虎 針眼",
+     "銀虎 順便看眼科"
+    ]
+   }
+  },
+  {
+   "start": 870,
+   "ko": "집에 소독수도 면봉도 없다는 은호가 소독 대신 판콜에이를 먹을까 고민했다고 해 예준과 하민을 놀라게 한다",
+   "ja": {
+    "summary": "家に消毒液も綿棒もないと言うウノが、消毒代わりにパンコールAを飲もうか悩んだと話しイェジュンとハミンを驚かせる",
+    "keywords": [
+     "綿棒",
+     "消毒液",
+     "パンコールA",
+     "ウノの家"
+    ],
+    "queries": [
+     "ウノ 綿棒ない家",
+     "ウノ パンコールA"
+    ]
+   },
+   "en": {
+    "summary": "With neither antiseptic nor cotton swabs at home, Eunho shocks Yejun and Hamin by saying he almost drank Pancold-A to disinfect his stye",
+    "keywords": [
+     "cotton swab",
+     "antiseptic",
+     "Pancold-A",
+     "Eunho house"
+    ],
+    "queries": [
+     "Eunho no swabs",
+     "Eunho Pancold-A"
+    ]
+   },
+   "tw": {
+    "summary": "家裡既沒有消毒水也沒有棉花棒的銀虎，說差點想喝感冒藥「Pancol-A」來消毒，嚇壞藝俊和河玟",
+    "keywords": [
+     "棉花棒",
+     "消毒水",
+     "Pancol-A",
+     "銀虎家"
+    ],
+    "queries": [
+     "銀虎 沒棉花棒",
+     "銀虎 感冒藥消毒"
+    ]
+   }
+  },
+  {
+   "start": 966,
+   "ko": "은호가 연고는 손으로 끊어 바르고 남으면 허벅지에 보습으로 바른다며 천 원짜리 면봉 선물도 끝까지 거절한다",
+   "ja": {
+    "summary": "ウノが軟膏は手で塗って余ったら太ももに保湿として塗ると言い、1000ウォンの綿棒のプレゼントも最後まで断る",
+    "keywords": [
+     "綿棒拒否",
+     "軟膏",
+     "保湿",
+     "ルーティン"
+    ],
+    "queries": [
+     "ウノ 綿棒拒否",
+     "ウノ 軟膏 太もも"
+    ]
+   },
+   "en": {
+    "summary": "Eunho insists he applies ointment with his hands, rubs leftover cream on his thighs to moisturize, and firmly refuses even a 1,000-won pack of cotton swabs",
+    "keywords": [
+     "refuse swabs",
+     "ointment",
+     "moisturizer",
+     "routine"
+    ],
+    "queries": [
+     "Eunho refuse swabs",
+     "Eunho ointment thigh"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說藥膏都直接用手擦，剩下的就順便抹大腿保濕，連價值一千韓元的棉花棒禮物也堅持拒絕",
+    "keywords": [
+     "拒絕棉花棒",
+     "藥膏",
+     "保濕",
+     "習慣"
+    ],
+    "queries": [
+     "銀虎 拒絕棉花棒",
+     "銀虎 藥膏 大腿"
+    ]
+   }
+  },
+  {
+   "start": 1157,
+   "ko": "화장솜이 없는 은호가 무대 화장을 리무버 묻힌 휴지나 세정 티슈로 지운다고 하고 노아도 집에 와서 놀랐다고 한다",
+   "ja": {
+    "summary": "コットンがないウノがステージメイクをリムーバー付きのティッシュや洗顔シートで落とすと言い、ノアも家に来て驚いたと話す",
+    "keywords": [
+     "コットン",
+     "リムーバー",
+     "洗顔シート",
+     "ノア訪問"
+    ],
+    "queries": [
+     "ウノ コットンない",
+     "ウノ 感性"
+    ]
+   },
+   "en": {
+    "summary": "Without cotton pads, Eunho says he removes stage makeup with makeup remover on tissue or cleansing wipes, which even shocked Noah during a visit",
+    "keywords": [
+     "cotton pads",
+     "remover",
+     "cleansing wipe"
+    ],
+    "queries": [
+     "Eunho no pads",
+     "Eunho makeup removal"
+    ]
+   },
+   "tw": {
+    "summary": "家裡沒有化妝棉的銀虎說都用沾了卸妝水的衛生紙或潔顏巾卸舞台妝，連諾亞來他家都嚇了一跳",
+    "keywords": [
+     "化妝棉",
+     "卸妝水",
+     "潔顏巾",
+     "諾亞來訪"
+    ],
+    "queries": [
+     "銀虎 沒化妝棉",
+     "銀虎 卸妝"
+    ]
+   }
+  },
+  {
+   "start": 1279,
+   "ko": "은호가 락스를 맨손으로 문질러 코피 얼룩을 지웠다가 어머니께 혼났다고 하고 예준은 위험하면 플리에게 버블로 물어보라고 한다",
+   "ja": {
+    "summary": "ウノが漂白剤を素手でこすって鼻血の汚れを落とし母に怒られたと話し、イェジュンは危なければPLLIにBubbleで聞けと言う",
+    "keywords": [
+     "漂白剤",
+     "素手",
+     "鼻血の汚れ",
+     "Bubbleして"
+    ],
+    "queries": [
+     "ウノ 漂白剤 素手",
+     "イェジュン Bubbleして"
+    ]
+   },
+   "en": {
+    "summary": "Eunho admits he scrubbed a nosebleed stain with bleach using his bare hands and got scolded by his mom; Yejun tells him to ask PLLI on Bubble first",
+    "keywords": [
+     "bleach",
+     "bare hands",
+     "nosebleed stain",
+     "Bubble"
+    ],
+    "queries": [
+     "Eunho bare hands bleach",
+     "Yejun ask PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說曾徒手沾漂白水刷鼻血污漬被媽媽罵，藝俊叫他以後有危險記得先發Bubble問PLLI",
+    "keywords": [
+     "漂白水",
+     "徒手",
+     "鼻血污漬",
+     "發Bubble"
+    ],
+    "queries": [
+     "銀虎 徒手漂白水",
+     "藝俊 問PLLI"
+    ]
+   }
+  },
+  {
+   "start": 1389,
+   "ko": "은호가 소독수와 식염수를 같은 것으로 알고 아세톤까지 꺼내 각종 수들의 세계관이 충돌한다",
+   "ja": {
+    "summary": "ウノが消毒液と食塩水を同じものと思い込みアセトンまで持ち出し、様々な「水」の世界観が衝突する",
+    "keywords": [
+     "食塩水",
+     "消毒液",
+     "アセトン",
+     "世界観衝突"
+    ],
+    "queries": [
+     "ウノ 食塩水 消毒液",
+     "イェジュン 世界観"
+    ]
+   },
+   "en": {
+    "summary": "Confusing saline solution with antiseptic and even bringing up acetone, Eunho causes a hilarious collision of every kind of “solution”",
+    "keywords": [
+     "saline",
+     "antiseptic",
+     "acetone",
+     "confusion"
+    ],
+    "queries": [
+     "Eunho saline antiseptic",
+     "Yejun water types"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把生理食鹽水和消毒水搞混還扯出丙酮，讓各種「水」的世界觀大混亂",
+    "keywords": [
+     "生理食鹽水",
+     "消毒水",
+     "丙酮",
+     "世界觀衝突"
+    ],
+    "queries": [
+     "銀虎 生理食鹽水 消毒水"
+    ]
+   }
+  },
+  {
+   "start": 1488,
+   "ko": "은호가 클렌징폼은 비비크림을 발랐을 때만 쓰는 줄 알고 바디워시로 세수했다가 하민과 노아에게 배웠다고 한다",
+   "ja": {
+    "summary": "ウノが洗顔フォームはBBクリームを塗った時だけ使うと思いボディソープで洗顔していたが、ハミンとノアに教わったと話す",
+    "keywords": [
+     "洗顔フォーム",
+     "ボディソープ",
+     "BBクリーム",
+     "洗顔",
+     "イソップ"
+    ],
+    "queries": [
+     "ウノ 洗顔フォーム ボディソープ",
+     "ウノ クレンジングオイル"
+    ]
+   },
+   "en": {
+    "summary": "Thinking cleanser was only for BB cream, Eunho used to wash his face with body wash before Hamin and Noah taught him proper skincare",
+    "keywords": [
+     "face wash",
+     "body wash",
+     "BB cream",
+     "Aesop"
+    ],
+    "queries": [
+     "Eunho body wash face",
+     "Eunho Aesop oil"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎以前以為洗面乳只有擦BB霜才要用，平常都用沐浴乳洗臉，後來才跟河玟和諾亞學會保養",
+    "keywords": [
+     "洗面乳",
+     "沐浴乳",
+     "BB霜",
+     "洗臉",
+     "Aesop"
+    ],
+    "queries": [
+     "銀虎 沐浴乳洗臉",
+     "銀虎 卸妝油"
+    ]
+   }
+  },
+  {
+   "start": 1605,
+   "ko": "예준과 노아가 우쥬레코드에 출연해 달달달 떨며 노래했다고 하고 은호는 노아의 흰수염고래를 따라 부르다 목에서 피 맛이 났다고 한다",
+   "ja": {
+    "summary": "イェジュンとノアがウジュレコードに出演し震えながら歌ったと話し、ウノはノアの「シロナガスクジラ」を真似して血の味がしたと言う",
+    "keywords": [
+     "ウジュレコード",
+     "シロナガスクジラ",
+     "木",
+     "マッテョンズ",
+     "震え"
+    ],
+    "queries": [
+     "イェジュン ノア ウジュレコード",
+     "ウノ シロナガスクジラ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah recall trembling nervously on Wooju Record, while Eunho says he tasted blood trying to imitate Noah’s “Blue Whale”",
+    "keywords": [
+     "Wooju Record",
+     "whale song",
+     "nervous",
+     "taste blood"
+    ],
+    "queries": [
+     "Yejun Noah Wooju",
+     "Eunho blood taste"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和諾亞說上《Wooju Record》時抖著唱歌，銀虎說學諾亞唱《藍鯨》唱到喉嚨有血味",
+    "keywords": [
+     "Wooju Record",
+     "藍鯨",
+     "大哥line",
+     "發抖"
+    ],
+    "queries": [
+     "藝俊 諾亞 Wooju",
+     "銀虎 血味"
+    ]
+   }
+  },
+  {
+   "start": 1780,
+   "ko": "드디어 정수기를 산 하민이 10ml 단위로 물이 나와 좋다고 하고 은호는 요리하는 사람에게 살균수는 필수라고 한다",
+   "ja": {
+    "summary": "ついに浄水器を買ったハミンが10ml単位で水が出て良いと話し、ウノは料理する人に除菌水は必須だと言う",
+    "keywords": [
+     "浄水器",
+     "10ml",
+     "除菌水",
+     "装備"
+    ],
+    "queries": [
+     "ハミン 浄水器 設置",
+     "ウノ 浄水器 除菌水"
+    ]
+   },
+   "en": {
+    "summary": "Having finally bought a water purifier, Hamin loves its 10ml measurement option, while Eunho insists sterilizing water is a must for cooks",
+    "keywords": [
+     "water purifier",
+     "10ml",
+     "sterilizing water",
+     "gear"
+    ],
+    "queries": [
+     "Hamin purifier 10ml",
+     "Eunho sterilizing"
+    ]
+   },
+   "tw": {
+    "summary": "終於裝了飲水機的河玟稱讚能精準出水10ml超方便，銀虎則說會做菜的人一定要有殺菌水功能",
+    "keywords": [
+     "飲水機",
+     "10ml",
+     "殺菌水",
+     "裝備"
+    ],
+    "queries": [
+     "河玟 飲水機 10ml",
+     "銀虎 殺菌水"
+    ]
+   }
+  },
+  {
+   "start": 1871,
+   "ko": "예준이 오래된 정수기의 파란 불빛과 소리가 부엌 조명 같다며 바꾸면 서운할 것 같다고 한다",
+   "ja": {
+    "summary": "イェジュンが古い浄水器の青い光と音がキッチンの照明のようで、変えたら寂しくなりそうだと話す",
+    "keywords": [
+     "浄水器",
+     "青い光",
+     "味元",
+     "音"
+    ],
+    "queries": [
+     "イェジュン 浄水器 青い光",
+     "ウノ 味元 牽制"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says his old water purifier’s bright blue light and chime feel like part of his kitchen, admitting he’d miss them if he upgraded",
+    "keywords": [
+     "water purifier",
+     "blue light",
+     "chime",
+     "nostalgia"
+    ],
+    "queries": [
+     "Yejun blue light",
+     "Yejun old purifier"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說舊飲水機的藍光和提示音就像廚房的照明一樣，要是換掉了感覺會很捨不得",
+    "keywords": [
+     "飲水機",
+     "藍光",
+     "味元",
+     "聲音"
+    ],
+    "queries": [
+     "藝俊 飲水機 藍光",
+     "銀虎 味元"
+    ]
+   }
+  },
+  {
+   "start": 1963,
+   "ko": "은호가 얼음은 직접 얼려 먹는 기다림의 미학이 있다며 얼음 정수기는 감성이 없다고 한다",
+   "ja": {
+    "summary": "ウノが氷は自分で凍らせて食べる「待ちの美学」があり、製氷浄水器は感性がないと話す",
+    "keywords": [
+     "製氷浄水器",
+     "アナログ感性",
+     "待ちの美学"
+    ],
+    "queries": [
+     "ウノ 氷 感性",
+     "ウノ 待ちの美学"
+    ]
+   },
+   "en": {
+    "summary": "Eunho insists ice tastes better when frozen by hand for the “art of waiting,” arguing that ice-making purifiers lack charm",
+    "keywords": [
+     "ice purifier",
+     "analog vibe",
+     "patience",
+     "ice"
+    ],
+    "queries": [
+     "Eunho ice vibe",
+     "Eunho analog ice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說冰塊要自己結冰才叫「等待的美學」，覺得製冰飲水機太沒有感性了",
+    "keywords": [
+     "製冰飲水機",
+     "復古感性",
+     "等待的美學"
+    ],
+    "queries": [
+     "銀虎 冰塊 感性",
+     "銀虎 等待美學"
+    ]
+   }
+  },
+  {
+   "start": 2136,
+   "ko": "예준은 라면과 밥에 수돗물을 쓰고 은호는 어릴 때부터 정수기만 써서 물맛이 다르다고 해 정수저라는 말을 듣는다",
+   "ja": {
+    "summary": "イェジュンはラーメンとご飯に水道水を使い、ウノは子供の頃から浄水器だけなので水の味が違うと言い「浄さじ(おぼっちゃま)」と言われる",
+    "keywords": [
+     "水道水",
+     "浄さじ",
+     "水の味",
+     "ラーメン",
+     "アリス"
+    ],
+    "queries": [
+     "イェジュン 水道水 ラーメン",
+     "ウノ 浄さじ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun uses tap water for ramen and rice, while Eunho says he grew up strictly on purified water, earning the nickname “purifier spoon”",
+    "keywords": [
+     "tap water",
+     "purifier spoon",
+     "water taste",
+     "ramen"
+    ],
+    "queries": [
+     "Yejun tap water",
+     "Eunho purifier spoon"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊煮泡麵和煮飯都用自來水，銀虎說從小只喝過濾水對水味超敏感，被笑是「飲水機湯匙」",
+    "keywords": [
+     "自來水",
+     "飲水機湯匙",
+     "水味",
+     "泡麵",
+     "阿里水"
+    ],
+    "queries": [
+     "藝俊 自來水 泡麵",
+     "銀虎 飲水機湯匙"
+    ]
+   }
+  },
+  {
+   "start": 2288,
+   "ko": "기억에 남는 맛있는 물로 하민은 축구하고 마신 학교 수돗물을 예준은 공항 식수대 물을 은호는 등산길 약수를 꼽는다",
+   "ja": {
+    "summary": "記憶に残る美味しい水に、ハミンはサッカー後に飲んだ学校の水道水、イェジュンは空港の冷水機、ウノは登山の湧き水を挙げる",
+    "keywords": [
+     "美味しい水",
+     "学校の水道",
+     "空港の冷水機",
+     "湧き水",
+     "空港の香り"
+    ],
+    "queries": [
+     "イェジュン 空港の水",
+     "ハミン サッカー 水道水"
+    ]
+   },
+   "en": {
+    "summary": "For the best water they remember, Hamin picks school tap water after soccer, Yejun picks airport drinking fountains, and Eunho picks mountain spring water",
+    "keywords": [
+     "best water",
+     "school tap",
+     "airport fountain",
+     "spring"
+    ],
+    "queries": [
+     "Yejun airport water",
+     "Hamin soccer water"
+    ]
+   },
+   "tw": {
+    "summary": "說到印象最深刻的好喝的水，河玟選踢完球喝的學校自來水，藝俊選機場飲水機，銀虎選爬山山泉水",
+    "keywords": [
+     "好喝的水",
+     "學校自來水",
+     "機場飲水機",
+     "山泉水"
+    ],
+    "queries": [
+     "藝俊 機場的水",
+     "河玟 踢球喝水"
+    ]
+   }
+  },
+  {
+   "start": 2434,
+   "ko": "면세점에 가면 사지도 않을 선글라스를 꼭 써 본다고 하고 밤비는 은호의 뜨거운 물 샤워를 따라 했다가 피부가 안 좋아졌다고 한다",
+   "ja": {
+    "summary": "免税店では買わないサングラスを必ず試着すると話し、バンビはウノの熱いシャワーを真似して肌が荒れたと語る",
+    "keywords": [
+     "免税店",
+     "サングラス試着",
+     "バンビ肌",
+     "化粧品"
+    ],
+    "queries": [
+     "ウノ 免税店 サングラス",
+     "バンビ ウノ ルーティン"
+    ]
+   },
+   "en": {
+    "summary": "They confess to always trying on duty-free sunglasses without buying, and mention Bamby’s skin broke out after copying Eunho’s hot-water routine",
+    "keywords": [
+     "duty free",
+     "sunglasses",
+     "Bamby skin",
+     "cosmetics"
+    ],
+    "queries": [
+     "Eunho sunglasses",
+     "Bamby hot water skin"
+    ]
+   },
+   "tw": {
+    "summary": "大家招認去免稅店一定會試戴根本不買的太陽眼鏡，並爆料斑比學銀虎洗熱水澡結果皮膚變差",
+    "keywords": [
+     "免稅店",
+     "試戴墨鏡",
+     "斑比皮膚",
+     "化妝品"
+    ],
+    "queries": [
+     "銀虎 免稅店 墨鏡",
+     "斑比 皮膚"
+    ]
+   }
+  },
+  {
+   "start": 2583,
+   "ko": "흑백요리사를 보고 감동한 하민이 손님을 위해 음식을 만드는 셰프와 무대를 준비하는 가수가 비슷하다고 말한다",
+   "ja": {
+    "summary": "「白と黒のスプーン」を見て感動したハミンが、客のために料理を作るシェフとステージを準備する歌手は似ていると語る",
+    "keywords": [
+     "白と黒のスプーン",
+     "感動",
+     "シェフと歌手",
+     "本好き"
+    ],
+    "queries": [
+     "ハミン 白と黒のスプーン",
+     "ウノ ハミン 本好き"
+    ]
+   },
+   "en": {
+    "summary": "Moved by Culinary Class Wars, Hamin compares chefs crafting dishes for diners to singers preparing stages for fans",
+    "keywords": [
+     "Culinary Class Wars",
+     "moved",
+     "chef and singer"
+    ],
+    "queries": [
+     "Hamin Culinary Class Wars",
+     "Eunho Hamin book"
+    ]
+   },
+   "tw": {
+    "summary": "看了《黑白大廚》超感動的河玟，覺得為客人準備料理的主廚和為粉絲準備舞台的歌手其實很相似",
+    "keywords": [
+     "黑白大廚",
+     "感動",
+     "主廚與歌手",
+     "愛書人"
+    ],
+    "queries": [
+     "河玟 黑白大廚 感動",
+     "銀虎 河玟"
+    ]
+   }
+  },
+  {
+   "start": 2756,
+   "ko": "하민이 흑백요리사 성우 자리가 탐난다며 이번 미션은 요리 지옥입니다와 축하드립니다를 흉내 낸다",
+   "ja": {
+    "summary": "ハミンが「白と黒のスプーン」の声優のポジションが欲しいと言い、「今回のミッションは料理地獄です」と「おめでとうございます」を真似する",
+    "keywords": [
+     "白と黒のスプーン",
+     "声優",
+     "モノマネ",
+     "料理地獄"
+    ],
+    "queries": [
+     "ハミン モノマネ",
+     "ハミン 料理地獄"
+    ]
+   },
+   "en": {
+    "summary": "Hamin covets the narrator role on Culinary Class Wars, impersonating “This mission is cooking hell” and “Congratulations”",
+    "keywords": [
+     "Culinary Class Wars",
+     "voice actor",
+     "impression"
+    ],
+    "queries": [
+     "Hamin voice impression",
+     "Hamin cooking hell"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說超想當《黑白大廚》的配音員，並現場模仿「這次的任務是料理地獄」與「恭喜您」",
+    "keywords": [
+     "黑白大廚",
+     "配音員",
+     "模仿",
+     "料理地獄"
+    ],
+    "queries": [
+     "河玟 黑白大廚 模仿",
+     "河玟 料理地獄"
+    ]
+   }
+  },
+  {
+   "start": 2805,
+   "ko": "하민이 최강록 셰프 레시피로 갈치조림과 무조림을 만들며 처음으로 갈치 뼈를 감으로 발라냈다고 한다",
+   "ja": {
+    "summary": "ハミンがチェ・ガンロクシェフのレシピで太刀魚の煮付けと大根の煮物を作り、初めて感で太刀魚の骨を取ったと話す",
+    "keywords": [
+     "太刀魚の煮付け",
+     "大根の煮物",
+     "チェ・ガンロク",
+     "魚さばき"
+    ],
+    "queries": [
+     "ハミン 太刀魚の煮付け",
+     "ハミン チェ・ガンロク"
+    ]
+   },
+   "en": {
+    "summary": "Following Chef Choi Kang-rok’s recipe for braised hairtail and radish, Hamin says he deboned the hairtail purely by instinct for the first time",
+    "keywords": [
+     "braised hairtail",
+     "radish",
+     "Choi Kang-rok",
+     "debone"
+    ],
+    "queries": [
+     "Hamin braised hairtail",
+     "Hamin Choi recipe"
+    ]
+   },
+   "tw": {
+    "summary": "河玟照著崔康祿主廚的食譜做辣燉白帶魚和蘿蔔，說自己第一次靠感覺就把魚刺剔除乾淨",
+    "keywords": [
+     "辣燉白帶魚",
+     "燉蘿蔔",
+     "崔康祿",
+     "處理魚刺"
+    ],
+    "queries": [
+     "河玟 辣燉白帶魚",
+     "河玟 崔康祿"
+    ]
+   }
+  },
+  {
+   "start": 2944,
+   "ko": "은호가 파스타 원데이 클래스 방송에서 먹방 없이 끝낸 건 타이트한 방송을 추구해서라고 하자 하민이 수셰프를 자청한다",
+   "ja": {
+    "summary": "ウノがパスタのワンデイクラス放送をモッパンなしで終えたのはタイトな放送を目指したからだとし、ハミンがスーシェフに立候補する",
+    "keywords": [
+     "パスタクックバン",
+     "モッパン",
+     "ワンデイクラス",
+     "PD"
+    ],
+    "queries": [
+     "ウノ パスタ ワンデイクラス",
+     "ウノ モッパンしない"
+    ]
+   },
+   "en": {
+    "summary": "Eunho explains he skipped eating on his pasta cooking live to keep the pacing tight, prompting Hamin to volunteer as his sous-chef",
+    "keywords": [
+     "pasta live",
+     "mukbang",
+     "one-day class",
+     "PD"
+    ],
+    "queries": [
+     "Eunho pasta class",
+     "Eunho no mukbang"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋義大利麵教學直播沒吃播是為了讓節奏更緊湊，河玟馬上自告奮勇要當他的副主廚",
+    "keywords": [
+     "義大利麵直播",
+     "吃播",
+     "一日課程",
+     "製作人"
+    ],
+    "queries": [
+     "銀虎 義大利麵 直播",
+     "銀虎 沒吃播"
+    ]
+   }
+  },
+  {
+   "start": 3092,
+   "ko": "예준이 흑백요리사를 보고 수셰프가 무슨 일을 하는지 찾아봤다고 하고 은호는 엄격한 주방 세계에 관심이 생겼다고 한다",
+   "ja": {
+    "summary": "イェジュンが「白と黒のスプーン」を見てスーシェフの仕事を調べたと話し、ウノは厳しい厨房の世界に興味が湧いたと言う",
+    "keywords": [
+     "スーシェフ",
+     "白と黒のスプーン",
+     "厨房",
+     "ファインダイニング"
+    ],
+    "queries": [
+     "イェジュン スーシェフ",
+     "ウノ シェフの世界"
+    ]
+   },
+   "en": {
+    "summary": "Yejun shares he looked up what a sous-chef actually does after watching Culinary Class Wars, while Eunho gets curious about strict fine-dining kitchens",
+    "keywords": [
+     "sous-chef",
+     "Culinary Class Wars",
+     "fine dining"
+    ],
+    "queries": [
+     "Yejun sous-chef",
+     "Eunho chef world"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說看完《黑白大廚》後還去查了副主廚的工作內容，銀虎也表示對嚴格的廚房世界產生興趣",
+    "keywords": [
+     "副主廚",
+     "黑白大廚",
+     "廚房",
+     "精緻餐飲"
+    ],
+    "queries": [
+     "藝俊 副主廚",
+     "銀虎 主廚世界"
+    ]
+   }
+  },
+  {
+   "start": 3223,
+   "ko": "은호가 스테이크를 너무 잘 구워 가족은 물론 하민의 지인에게까지 사진을 보냈다고 하고 갈치조림과 대결하자고 한다",
+   "ja": {
+    "summary": "ウノがステーキを完璧に焼いて家族だけでなくハミンの知人にまで写真を送ったと話し、太刀魚の煮付けと対決しようと言う",
+    "keywords": [
+     "ステーキ",
+     "自慢",
+     "カン・レオ",
+     "対決"
+    ],
+    "queries": [
+     "ウノ ステーキ 自慢",
+     "ウノ ハミン 知人 写真"
+    ]
+   },
+   "en": {
+    "summary": "Eunho proudly says he cooked a steak so well he sent photos to his family and even Hamin’s acquaintance, challenging Hamin’s braised hairtail",
+    "keywords": [
+     "steak",
+     "bragging",
+     "photo",
+     "braised hairtail"
+    ],
+    "queries": [
+     "Eunho steak photo",
+     "Eunho Hamin friend"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說牛排煎得太成功不只傳給家人連河玟的熟人都收到了照片，並提議拿來和辣燉白帶魚對決",
+    "keywords": [
+     "牛排",
+     "炫耀",
+     "照片",
+     "辣燉白帶魚"
+    ],
+    "queries": [
+     "銀虎 牛排 炫耀",
+     "銀虎 河玟 熟人"
+    ]
+   }
+  },
+  {
+   "start": 3370,
+   "ko": "냉장고를 털어 된장국을 끓였다는 예준이 라면에도 미원을 한 꼬집 넣으면 신세계가 열린다며 사탕수수로 만든다고 추천한다",
+   "ja": {
+    "summary": "冷蔵庫を空っぽにして味噌汁を作ったイェジュンが、ラーメンにも味元をひとつまみ入れると新世界が開けるとサトウキビ由来と勧める",
+    "keywords": [
+     "冷蔵庫整理",
+     "味噌汁",
+     "味元",
+     "ラーメン",
+     "サトウキビ"
+    ],
+    "queries": [
+     "イェジュン 味元 ラーメン",
+     "イェジュン 味噌汁"
+    ]
+   },
+   "en": {
+    "summary": "Having made doenjang soup to clear out his fridge, Yejun recommends adding a pinch of Miwon (MSG) to ramen, saying it’s made from sugarcane",
+    "keywords": [
+     "fridge cleanout",
+     "doenjang soup",
+     "Miwon",
+     "ramen"
+    ],
+    "queries": [
+     "Yejun Miwon ramen",
+     "Yejun MSG soup"
+    ]
+   },
+   "tw": {
+    "summary": "清冰箱煮了大醬湯的藝俊，推薦煮泡麵時加一小撮味元會打開新世界，並說這是甘蔗做的",
+    "keywords": [
+     "清冰箱",
+     "大醬湯",
+     "味元",
+     "泡麵",
+     "甘蔗"
+    ],
+    "queries": [
+     "藝俊 味元 泡麵",
+     "藝俊 大醬湯"
+    ]
+   }
+  },
+  {
+   "start": 3622,
+   "ko": "편의점 콜라보 빵을 맛본 후기로 하민과 은호는 애플 페이스트리를 예준은 레몬 파운드를 1등으로 꼽는다",
+   "ja": {
+    "summary": "コンビニコラボパンの感想で、ハミンとウノはアップルペストリーを、イェジュンはレモンパウンドを1位に選ぶ",
+    "keywords": [
+     "GS25",
+     "コラボパン",
+     "アップルペストリー",
+     "レモンパウンド",
+     "シール"
+    ],
+    "queries": [
+     "PLAVE パン 感想",
+     "イェジュン レモンパウンド"
+    ]
+   },
+   "en": {
+    "summary": "Reviewing their GS25 collab breads, Hamin and Eunho pick the apple pastry as number one, while Yejun chooses the lemon pound cake",
+    "keywords": [
+     "GS25",
+     "collab bread",
+     "apple pastry",
+     "lemon pound"
+    ],
+    "queries": [
+     "PLAVE bread review",
+     "Yejun lemon pound"
+    ]
+   },
+   "tw": {
+    "summary": "分享超商聯名麵包試吃心得，河玟和銀虎把蘋果派選為第一，藝俊則最喜歡檸檬磅蛋糕",
+    "keywords": [
+     "GS25",
+     "聯名麵包",
+     "蘋果派",
+     "檸檬磅蛋糕"
+    ],
+    "queries": [
+     "PLAVE 麵包 心得",
+     "藝俊 檸檬磅蛋糕"
+    ]
+   }
+  },
+  {
+   "start": 3864,
+   "ko": "집에서 냉장고를 뜯어 왔다며 앞치마를 입은 세 사람이 냉털단이 되어 1등 신랑감 예준의 냉장고부터 연다",
+   "ja": {
+    "summary": "家から冷蔵庫を外してきたと言いエプロン姿の3人が「ネントル団」となり、1等新郎候補イェジュンの冷蔵庫から開ける",
+    "keywords": [
+     "冷蔵庫公開",
+     "ネントル団",
+     "エプロン",
+     "1等新郎候補"
+    ],
+    "queries": [
+     "イェウナ 冷蔵庫公開",
+     "ネントル団"
+    ]
+   },
+   "en": {
+    "summary": "Wearing aprons as the “fridge raiders,” the trio jokes they brought their home fridges and starts by opening ideal husband Yejun’s fridge",
+    "keywords": [
+     "fridge reveal",
+     "apron",
+     "fridge raiders"
+    ],
+    "queries": [
+     "Yejun Eunho Hamin fridge",
+     "fridge reveal"
+    ]
+   },
+   "tw": {
+    "summary": "說把家裡的冰箱拆過來了，穿上圍裙的三人組成清冰箱團，第一個打開最佳新郎藝俊的冰箱",
+    "keywords": [
+     "公開冰箱",
+     "清冰箱團",
+     "圍裙",
+     "最佳新郎"
+    ],
+    "queries": [
+     "藝銀河 公開冰箱",
+     "清冰箱團"
+    ]
+   }
+  },
+  {
+   "start": 3978,
+   "ko": "예준 냉장고에서 아버지가 보낸 사과와 생강과 달걀이 나오고 쌀통째 넣은 쌀로 밥을 지어 소분해 먹는다고 한다",
+   "ja": {
+    "summary": "イェジュンの冷蔵庫から父が送ったリンゴや生姜と卵が出てきて、米びつごと入れた米で炊いたご飯を小分けにして食べていると話す",
+    "keywords": [
+     "イェジュン冷蔵庫",
+     "リンゴ",
+     "生姜",
+     "米びつ",
+     "小分け"
+    ],
+    "queries": [
+     "イェジュン 冷蔵庫",
+     "イェジュン 父 リンゴ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s fridge holds apples sent by his dad, ginger, and eggs, plus rice stored in its container that he cooks and freezes in portions",
+    "keywords": [
+     "Yejun fridge",
+     "dad apples",
+     "ginger",
+     "meal prep"
+    ],
+    "queries": [
+     "Yejun fridge",
+     "Yejun dad apples"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊的冰箱裡出現爸爸寄來的蘋果、生薑和雞蛋，他還把整桶米冰在裡面，煮好飯後會分裝冷凍",
+    "keywords": [
+     "藝俊冰箱",
+     "蘋果",
+     "生薑",
+     "米桶",
+     "分裝"
+    ],
+    "queries": [
+     "藝俊 冰箱",
+     "藝俊 爸爸 蘋果"
+    ]
+   }
+  },
+  {
+   "start": 4208,
+   "ko": "예준이 마트 사장님에게 배운 대로 송화버섯 대를 찢어 참기름장에 찍어 먹으면 미친 맛이라며 하민에게도 해 줬다고 한다",
+   "ja": {
+    "summary": "イェジュンがスーパーの店主に教わった通り松茸風きのこの軸を裂いてごま油塩につけると絶品だと語り、ハミンにも作ってあげたと言う",
+    "keywords": [
+     "松花きのこ",
+     "ごま油塩",
+     "きのこ保存"
+    ],
+    "queries": [
+     "イェジュン 松花きのこ",
+     "イェジュン きのこ ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun shares a store owner’s tip to shred songhwa mushroom stems and dip them in sesame oil and salt, saying he made it for Hamin too",
+    "keywords": [
+     "songhwa mushroom",
+     "sesame oil salt",
+     "tip"
+    ],
+    "queries": [
+     "Yejun mushroom tip",
+     "Yejun Hamin mushroom"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊分享超市老闆教的方法，把松花菇梗撕開沾香油鹽吃超級美味，說以前也弄給河玟吃過",
+    "keywords": [
+     "松花菇",
+     "香油鹽",
+     "香菇保存"
+    ],
+    "queries": [
+     "藝俊 松花菇",
+     "藝俊 河玟 香菇"
+    ]
+   }
+  },
+  {
+   "start": 4361,
+   "ko": "예준 냉장고의 콜라가 리뷰 이벤트로 받은 펩시라는 게 밝혀지고 부모님이 멤버들까지 챙겨 보내 주는 즙이 나온다",
+   "ja": {
+    "summary": "イェジュンの冷蔵庫のコーラがレビューイベントのペプシだと判明し、両親がメンバーの分まで送ってくれる健康エキスが出てくる",
+    "keywords": [
+     "ペプシ",
+     "レビューイベント",
+     "ゼロコーラ",
+     "キキョウエキス",
+     "両親"
+    ],
+    "queries": [
+     "イェジュン ペプシ レビュー",
+     "イェジュン 両親 エキス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s cola turns out to be Pepsi from a delivery review event, and his fridge also holds healthy juice packs his parents send for all the members",
+    "keywords": [
+     "Pepsi",
+     "review event",
+     "zero cola",
+     "juice packs"
+    ],
+    "queries": [
+     "Yejun Pepsi review",
+     "Yejun parents juice"
+    ]
+   },
+   "tw": {
+    "summary": "發現藝俊冰箱裡的可樂是寫好評送的百事可樂，還翻出爸媽連成員份都一起寄的養生飲",
+    "keywords": [
+     "百事可樂",
+     "好評活動",
+     "零卡可樂",
+     "桔梗汁",
+     "爸媽"
+    ],
+    "queries": [
+     "藝俊 百事可樂",
+     "藝俊 爸媽 養生飲"
+    ]
+   }
+  },
+  {
+   "start": 4457,
+   "ko": "하민이 햇반에 닭가슴살과 스리라차와 치폴레 소스를 섞는 조합을 알려 주고 예준은 요즘 빠진 양갈비를 꺼낸다",
+   "ja": {
+    "summary": "ハミンがヘッバンに鶏むね肉とシラチャとチポレソースを混ぜる組み合わせを教え、イェジュンは最近ハマっているラムチョップを取り出す",
+    "keywords": [
+     "シラチャ",
+     "チポレ",
+     "鶏むね肉",
+     "ラムチョップ",
+     "アワビ"
+    ],
+    "queries": [
+     "ハミン シラチャ チポレ",
+     "イェジュン ラムチョップ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares his mix of instant rice, chicken breast, sriracha, and chipotle sauce, while Yejun pulls out his current obsession, lamb chops",
+    "keywords": [
+     "sriracha",
+     "chipotle",
+     "chicken breast",
+     "lamb chops"
+    ],
+    "queries": [
+     "Hamin sriracha mix",
+     "Yejun lamb chops"
+    ]
+   },
+   "tw": {
+    "summary": "河玟分享即食飯配雞胸肉、是拉差醬和奇波雷醬的吃法，藝俊則拿出最近超迷的羊排",
+    "keywords": [
+     "是拉差醬",
+     "奇波雷醬",
+     "雞胸肉",
+     "羊排",
+     "鮑魚"
+    ],
+    "queries": [
+     "河玟 是拉差 奇波雷",
+     "藝俊 羊排"
+    ]
+   }
+  },
+  {
+   "start": 4631,
+   "ko": "은호 냉장고에서 랩도 안 씌운 치킨과 두부가 나오자 은호가 에어링 중이고 냉장고 맛이 밴 치킨도 감성으로 먹는다고 한다",
+   "ja": {
+    "summary": "ウノの冷蔵庫からラップなしのチキンと豆腐が出てきて、ウノは「エアリング中」で冷蔵庫の匂いが移ったチキンも感性で食べると話す",
+    "keywords": [
+     "ウノ冷蔵庫",
+     "チキン",
+     "豆腐エアリング",
+     "感性"
+    ],
+    "queries": [
+     "ウノ 冷蔵庫 チキン",
+     "ウノ 豆腐 エアリング"
+    ]
+   },
+   "en": {
+    "summary": "Unwrapped chicken and tofu appear in Eunho’s fridge; Eunho calls it “airing” and insists he enjoys day-old fridge-flavored chicken for the vibe",
+    "keywords": [
+     "Eunho fridge",
+     "unwrapped chicken",
+     "tofu",
+     "airing"
+    ],
+    "queries": [
+     "Eunho fridge chicken",
+     "Eunho tofu airing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎冰箱裡翻出沒包保鮮膜的炸雞和豆腐，銀虎說那是在「醒豆腐」，還說吸了冰箱味的炸雞也很有感覺",
+    "keywords": [
+     "銀虎冰箱",
+     "炸雞",
+     "豆腐醒菜",
+     "感覺"
+    ],
+    "queries": [
+     "銀虎 冰箱 炸雞",
+     "銀虎 豆腐"
+    ]
+   }
+  },
+  {
+   "start": 4853,
+   "ko": "채소는 하루 이틀 안에 다 쓸 만큼만 산다는 은호가 설탕과 소금은 어머니를 따라 의미 없이 냉장고에 넣는다고 한다",
+   "ja": {
+    "summary": "野菜は1〜2日で使い切る分だけ買うと言うウノが、砂糖と塩は母を真似て意味もなく冷蔵庫に入れていると話す",
+    "keywords": [
+     "ウノ冷蔵庫",
+     "野菜",
+     "賞味期限",
+     "塩"
+    ],
+    "queries": [
+     "ウノ 野菜 新鮮",
+     "ウノ 砂糖 塩 冷蔵庫"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he only buys enough veggies for a day or two, adding he stores sugar and salt in the fridge for no reason just like his mom",
+    "keywords": [
+     "Eunho fridge",
+     "vegetables",
+     "expiration",
+     "salt"
+    ],
+    "queries": [
+     "Eunho fresh veggies",
+     "Eunho salt fridge"
+    ]
+   },
+   "tw": {
+    "summary": "說蔬菜只買一兩天內能吃完的量的銀虎，卻學媽媽沒什麼特別理由就把糖和鹽也冰進冰箱",
+    "keywords": [
+     "銀虎冰箱",
+     "蔬菜",
+     "保存期限",
+     "鹽"
+    ],
+    "queries": [
+     "銀虎 蔬菜 新鮮",
+     "銀虎 糖鹽 冰箱"
+    ]
+   }
+  },
+  {
+   "start": 5005,
+   "ko": "냉동 피자가 없으면 불안하다는 은호의 냉동실에서 닭다리와 인생템 돌관동 떡볶이와 유니 짜장이 쏟아진다",
+   "ja": {
+    "summary": "冷凍ピザがないと不安だというウノの冷凍庫から、鶏もも肉や人生アイテムのドルグァンドントッポッキとユニチャジャンが溢れ出す",
+    "keywords": [
+     "ウノ冷凍庫",
+     "冷凍ピザ",
+     "ドルグァンドン",
+     "トッポッキ",
+     "麺サラン"
+    ],
+    "queries": [
+     "ウノ 冷凍ピザ",
+     "ウノ トッポッキ"
+    ]
+   },
+   "en": {
+    "summary": "Saying he feels anxious without frozen pizza, Eunho’s freezer overflows with chicken drumsticks, his favorite tteokbokki, and jjajang",
+    "keywords": [
+     "Eunho freezer",
+     "frozen pizza",
+     "tteokbokki",
+     "drumsticks"
+    ],
+    "queries": [
+     "Eunho frozen pizza",
+     "Eunho freezer items"
+    ]
+   },
+   "tw": {
+    "summary": "說沒有冷凍披薩會不安的銀虎，冷凍庫裡翻出雞腿、人生必備的辣炒年糕和炸醬麵",
+    "keywords": [
+     "銀虎冷凍庫",
+     "冷凍披薩",
+     "辣炒年糕",
+     "雞腿"
+    ],
+    "queries": [
+     "銀虎 冷凍披薩",
+     "銀虎 辣炒年糕"
+    ]
+   }
+  },
+  {
    "start": 5208,
    "ko": "바나나와 고구마뿐인 하민 냉장고를 보고 예준과 은호가 평소엔 배달 음식이 두 개는 있었다며 방송용 MSG를 쳤다고 의심한다",
    "ja": {
@@ -47,6 +1560,562 @@
     "queries": [
      "河玟 冰箱",
      "河玟 香蕉 地瓜"
+    ]
+   }
+  },
+  {
+   "start": 5513,
+   "ko": "하민 냉동실에서 항정살과 채끝과 아이스크림이 나오고 하민은 계란말이에 소질이 있다고 자랑한다",
+   "ja": {
+    "summary": "ハミンの冷凍庫から豚トロやサーロインとアイスが出てきて、ハミンは卵焼きに才能があると自慢する",
+    "keywords": [
+     "ハミン冷凍庫",
+     "豚トロ",
+     "卵焼き",
+     "ポンタ",
+     "タンクボーイ"
+    ],
+    "queries": [
+     "ハミン 卵焼き",
+     "ハミン 冷凍庫 肉"
+    ]
+   },
+   "en": {
+    "summary": "Hamin’s freezer is stocked with pork jowl, striploin, and ice cream, and Hamin brags about his talent for making rolled omelets",
+    "keywords": [
+     "Hamin freezer",
+     "pork jowl",
+     "rolled omelet",
+     "ice cream"
+    ],
+    "queries": [
+     "Hamin rolled omelet",
+     "Hamin freezer meat"
+    ]
+   },
+   "tw": {
+    "summary": "河玟冷凍庫裡出現松阪豬、紐約客牛排和冰棒，河玟還自豪說自己對煎蛋捲很有天分",
+    "keywords": [
+     "河玟冷凍庫",
+     "松阪豬",
+     "煎蛋捲",
+     "冰棒"
+    ],
+    "queries": [
+     "河玟 煎蛋捲",
+     "河玟 冷凍庫 肉"
+    ]
+   }
+  },
+  {
+   "start": 5700,
+   "ko": "세 냉장고의 재료로 심사위원을 만족시킬 레시피 대결을 시작하고 예준이 밤 9시 자취생을 위한 고기 만찬을 주문한다",
+   "ja": {
+    "summary": "3人の冷蔵庫の食材で審査員を満足させるレシピ対決を始め、イェジュンが夜9時の一人暮らし向け肉ご馳走を注文する",
+    "keywords": [
+     "レシピ対決",
+     "一人暮らし",
+     "肉ご馳走",
+     "審査員"
+    ],
+    "queries": [
+     "イェウナ 冷蔵庫をお願い",
+     "イェジュン 肉ご馳走"
+    ]
+   },
+   "en": {
+    "summary": "Using ingredients from all three fridges, they start a recipe battle, and Yejun orders a 9 PM meat feast for someone living alone",
+    "keywords": [
+     "recipe battle",
+     "living alone",
+     "meat feast",
+     "judge"
+    ],
+    "queries": [
+     "Yejun Eunho Hamin cook",
+     "Yejun meat feast"
+    ]
+   },
+   "tw": {
+    "summary": "用三個冰箱的食材開始滿足評審的食譜對決，藝俊點題要一道晚上9點適合獨居族享用的肉類盛宴",
+    "keywords": [
+     "食譜對決",
+     "獨居族",
+     "肉類盛宴",
+     "評審"
+    ],
+    "queries": [
+     "藝銀河 拜託了冰箱",
+     "藝俊 肉類盛宴"
+    ]
+   }
+  },
+  {
+   "start": 6256,
+   "ko": "예준이 혀에 혓바늘이 많이 나 오늘 발음이 잘 안 된다고 털어놓는다",
+   "ja": {
+    "summary": "イェジュンが舌に口内炎がたくさんできて今日は発音がうまくできないと打ち明ける",
+    "keywords": [
+     "口内炎",
+     "発音",
+     "舌"
+    ],
+    "queries": [
+     "イェジュン 口内炎"
+    ]
+   },
+   "en": {
+    "summary": "Yejun confesses he has several sores on his tongue today, making it hard for him to pronounce words clearly",
+    "keywords": [
+     "tongue sore",
+     "pronunciation",
+     "tongue"
+    ],
+    "queries": [
+     "Yejun tongue sore"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊坦承舌頭長了好多嘴破，今天發音都講不太清楚",
+    "keywords": [
+     "嘴破",
+     "發音",
+     "舌頭"
+    ],
+    "queries": [
+     "藝俊 嘴破"
+    ]
+   }
+  },
+  {
+   "start": 6392,
+   "ko": "하민이 항정살과 삼겹살을 조려 밥에 얹고 와사비와 송화버섯을 곁들인 항겹살 조림 볶음밥을 설명한다",
+   "ja": {
+    "summary": "ハミンが豚トロとサムギョプサルを煮詰めてご飯に乗せ、わさびと松花きのこを添えた「ハングョプサル煮詰めチャーハン」を説明する",
+    "keywords": [
+     "ハングョプサルチャーハン",
+     "豚トロ",
+     "わさび",
+     "レシピ"
+    ],
+    "queries": [
+     "ハミン ハングョプサル チャーハン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin presents “hangyeopsal braised fried rice,” topping rice with braised pork jowl and pork belly, wasabi, and songhwa mushrooms",
+    "keywords": [
+     "pork jowl",
+     "pork belly",
+     "fried rice",
+     "wasabi",
+     "recipe"
+    ],
+    "queries": [
+     "Hamin braised rice",
+     "Hamin pork recipe"
+    ]
+   },
+   "tw": {
+    "summary": "河玟介紹用松阪豬和五花肉滷煮後蓋在飯上，再配上山葵與松花菇的「松五肉滷炒飯」",
+    "keywords": [
+     "松五肉滷炒飯",
+     "松阪豬",
+     "山葵",
+     "食譜"
+    ],
+    "queries": [
+     "河玟 松五肉滷炒飯"
+    ]
+   }
+  },
+  {
+   "start": 6540,
+   "ko": "은호가 너에게 따뜻함 한 스푼을 선물해주고 싶어라는 이름으로 삼겹살 김치 두부 삼합과 계란밥을 설명하고 사연에 감동한 예준에게 승리를 얻는다",
+   "ja": {
+    "summary": "ウノが「君に温かさをひとさじプレゼントしたい」という名でサムギョプサル・キムチ・豆腐の三合と卵ご飯を説明し、ストーリーに感動したイェジュンに勝利する",
+    "keywords": [
+     "ノッタハンソン",
+     "豚キムチ豆腐",
+     "醤油卵ご飯",
+     "ウノ勝利"
+    ],
+    "queries": [
+     "ウノ 温かさひとさじ",
+     "ウノ レシピ勝利"
+    ]
+   },
+   "en": {
+    "summary": "Eunho pitches pork belly, kimchi, tofu, and egg rice titled “A Spoonful of Warmth for You,” winning Yejun over with the touching story",
+    "keywords": [
+     "pork tofu kimchi",
+     "egg rice",
+     "Eunho win",
+     "recipe"
+    ],
+    "queries": [
+     "Eunho warmth spoonful",
+     "Eunho recipe win"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎以「想送你一匙溫暖」為名介紹五花肉泡菜豆腐三合與醬油蛋飯，感人的故事讓他成功贏得藝俊青睞",
+    "keywords": [
+     "一匙溫暖",
+     "豆腐泡菜五花肉",
+     "醬油蛋飯",
+     "銀虎獲勝"
+    ],
+    "queries": [
+     "銀虎 一匙溫暖",
+     "銀虎 食譜獲勝"
+    ]
+   }
+  },
+  {
+   "start": 6997,
+   "ko": "은호가 밤늦게 퇴근한 직장인이 먹을 자극적이지만 다음 날 얼굴이 안 붓는 소고기 요리를 주문한다",
+   "ja": {
+    "summary": "ウノが夜遅く退勤した会社員が食べる、刺激的だけど翌日顔がむくまない牛肉料理を注文する",
+    "keywords": [
+     "会社員夜食",
+     "牛肉",
+     "むくみ",
+     "審査員ウノ"
+    ],
+    "queries": [
+     "ウノ 会社員 夜食"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s judge challenge asks for a flavorful late-night beef dish for an office worker that won’t cause facial bloating the next morning",
+    "keywords": [
+     "office worker",
+     "late-night meal",
+     "beef",
+     "bloating"
+    ],
+    "queries": [
+     "Eunho beef challenge",
+     "Eunho judge"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎給的題目是適合深夜下班的上班族吃的牛肉料理，要夠重口味但隔天臉又不能水腫",
+    "keywords": [
+     "上班族宵夜",
+     "牛肉",
+     "水腫",
+     "評審銀虎"
+    ],
+    "queries": [
+     "銀虎 上班族 宵夜"
+    ]
+   }
+  },
+  {
+   "start": 7464,
+   "ko": "예준이 꼬치 기계에 소고기와 대파와 버섯을 굽고 고슬고슬한 밥을 짓는 예준이 형이라는 요리로 은호를 감동시킨다",
+   "ja": {
+    "summary": "イェジュンが串焼き機で牛肉と長ネギときのこを焼き、ふっくらご飯を炊く「イェジュン兄さん」という料理でウノを感動させる",
+    "keywords": [
+     "イェジュン兄さん",
+     "串焼き",
+     "ソパソパ",
+     "ご飯",
+     "炒めキムチ"
+    ],
+    "queries": [
+     "イェジュン イェジュン兄さん 料理",
+     "イェジュン 牛肉串"
+    ]
+   },
+   "en": {
+    "summary": "Yejun moves Eunho with a dish named “Yejun hyung,” grilling beef, green onion, and mushrooms on a skewer machine with freshly cooked rice",
+    "keywords": [
+     "Yejun hyung",
+     "skewers",
+     "beef",
+     "fresh rice",
+     "dish"
+    ],
+    "queries": [
+     "Yejun hyung dish",
+     "Yejun beef skewer"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊用烤串機烤牛肉、大蔥和香菇，再配上一鍋Q彈白飯，以名為「藝俊哥」的料理讓銀虎超感動",
+    "keywords": [
+     "藝俊哥",
+     "烤串",
+     "牛肉",
+     "白飯",
+     "炒泡菜"
+    ],
+    "queries": [
+     "藝俊 藝俊哥 料理",
+     "藝俊 牛肉串"
+    ]
+   }
+  },
+  {
+   "start": 7700,
+   "ko": "하민이 하루의 끝은 채끝이라며 채끝 스테이크와 굴렀던 달걀말이에 냉동피자와 우유까지 낸 채끝인간으로 승리한다",
+   "ja": {
+    "summary": "ハミンが一日の終わりはサーロインだと「サーロインステーキ」と転がった卵焼き、冷凍ピザと牛乳まで出した「チェック人間」で勝利する",
+    "keywords": [
+     "チェック人間",
+     "卵焼き",
+     "冷凍ピザ",
+     "牛乳",
+     "ハミン勝利"
+    ],
+    "queries": [
+     "ハミン チェック人間",
+     "ハミン 冷凍ピザ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wins with “Striploin Human,” serving striploin steak, rolled omelet, frozen pizza, and milk as a comforting end to a hard workday",
+    "keywords": [
+     "striploin human",
+     "omelet",
+     "frozen pizza",
+     "Hamin win"
+    ],
+    "queries": [
+     "Hamin striploin human",
+     "Hamin recipe win"
+    ]
+   },
+   "tw": {
+    "summary": "河玟以「一天的盡頭就是紐約客」端出牛排、蛋捲、冷凍披薩和牛奶的「紐約客人類」成功獲勝",
+    "keywords": [
+     "紐約客人類",
+     "蛋捲",
+     "冷凍披薩",
+     "牛奶",
+     "河玟獲勝"
+    ],
+    "queries": [
+     "河玟 紐約客人類",
+     "河玟 冷凍披薩"
+    ]
+   }
+  },
+  {
+   "start": 8063,
+   "ko": "마지막 심사위원 하민이 하루의 시작에 먹을 사과 요리를 주문하자 은호가 미리 사과드리겠다고 자신한다",
+   "ja": {
+    "summary": "最後の審査員ハミンが一日の始まりに食べるリンゴ料理を注文すると、ウノが「あらかじめ謝罪します」と自信を見せる",
+    "keywords": [
+     "リンゴ地獄",
+     "朝食",
+     "オマンジャ",
+     "審査員ハミン"
+    ],
+    "queries": [
+     "ハミン リンゴ地獄",
+     "ウノ あらかじめ謝罪"
+    ]
+   },
+   "en": {
+    "summary": "When final judge Hamin requests an apple dish to start the day, Eunho confidently declares, “I apologize in advance”",
+    "keywords": [
+     "apple hell",
+     "breakfast",
+     "Hamin judge",
+     "confident"
+    ],
+    "queries": [
+     "Hamin apple hell",
+     "Eunho apologize"
+    ]
+   },
+   "tw": {
+    "summary": "最後一位評審河玟點題適合一天開始吃的蘋果料理，銀虎自信滿滿地說「我先跟大家道歉（韓文與蘋果同音）」",
+    "keywords": [
+     "蘋果地獄",
+     "早餐",
+     "評審河玟",
+     "自信"
+    ],
+    "queries": [
+     "河玟 蘋果地獄",
+     "銀虎 先道歉"
+    ]
+   }
+  },
+  {
+   "start": 8432,
+   "ko": "사과 요리에 당황한 예준이 사과할게요 미안합니다라는 이름으로 먹다 남은 치킨 오야코동에 깎은 사과를 곁들인다",
+   "ja": {
+    "summary": "リンゴ料理に焦ったイェジュンが「謝罪しますごめんなさい」という名で残りチキンの親子丼に剥いたリンゴを添える",
+    "keywords": [
+     "謝罪します",
+     "親子丼",
+     "残りチキン",
+     "リンゴ"
+    ],
+    "queries": [
+     "イェジュン 謝罪します",
+     "イェジュン 親子丼"
+    ]
+   },
+   "en": {
+    "summary": "Flustered by the apple theme, Yejun titles his dish “I Apologize, I’m Sorry,” making leftover-chicken oyakodon with peeled apple on the side",
+    "keywords": [
+     "apologize",
+     "oyakodon",
+     "leftover chicken",
+     "apple"
+    ],
+    "queries": [
+     "Yejun oyakodon",
+     "Yejun apple dish"
+    ]
+   },
+   "tw": {
+    "summary": "被蘋果題目難倒的藝俊取名「我道歉對不起」，用吃剩的炸雞做親子丼並配上一旁削好的蘋果",
+    "keywords": [
+     "我道歉",
+     "親子丼",
+     "剩炸雞",
+     "蘋果"
+    ],
+    "queries": [
+     "藝俊 親子丼",
+     "藝俊 蘋果料理"
+    ]
+   }
+  },
+  {
+   "start": 8606,
+   "ko": "은호가 속을 판 사과에 과일과 마요네즈를 버무린 사라과와 양배추로 닭가슴살을 감싼 패딩을 입은 넓은 가슴의 유하민을 선보인다",
+   "ja": {
+    "summary": "ウノが中身をくり抜いたリンゴに果物とマヨネーズを和えた「サラグァ」と、キャベツで鶏むね肉を包んだ「ダウンを着た広い胸のユ・ハミン」を披露する",
+    "keywords": [
+     "サラグァ",
+     "ダウンを着たユ・ハミン",
+     "キャベツ",
+     "サラダ"
+    ],
+    "queries": [
+     "ウノ サラグァ",
+     "ウノ ダウンを着たユ・ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho presents “Saragwa” (hollowed apple salad) and “Broad-Chested Yu Hamin in a Puffer Jacket” (cabbage-wrapped chicken breast)",
+    "keywords": [
+     "saragwa",
+     "apple salad",
+     "cabbage",
+     "chicken breast"
+    ],
+    "queries": [
+     "Eunho apple salad",
+     "Eunho puffer Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎端出挖空蘋果拌水果美乃滋的「沙拉果」，以及用高麗菜包雞胸肉的「穿著羽絨衣的寬胸柳河玟」",
+    "keywords": [
+     "沙拉果",
+     "穿羽絨衣的柳河玟",
+     "高麗菜",
+     "沙拉"
+    ],
+    "queries": [
+     "銀虎 沙拉果",
+     "銀虎 羽絨衣河玟"
+    ]
+   }
+  },
+  {
+   "start": 8782,
+   "ko": "하민이 예준의 사과는 락앤락에만 있어 아쉽다며 은호를 우승자로 뽑고 셋이 흑백요리사식 소감을 말한다",
+   "ja": {
+    "summary": "ハミンがイェジュンのリンゴはタッパーに入ったままで惜しいとウノを優勝者に選び、3人で白と黒のスプーン風の感想を語る",
+    "keywords": [
+     "ウノ優勝",
+     "オーバークック",
+     "審査評",
+     "感想"
+    ],
+    "queries": [
+     "ウノ リンゴ地獄 優勝",
+     "ハミン 審査評"
+    ]
+   },
+   "en": {
+    "summary": "Hamin picks Eunho as the winner because Yejun’s apple sat in a container, and the trio gives dramatic Culinary Class Wars-style speeches",
+    "keywords": [
+     "Eunho win",
+     "overcooked",
+     "judging",
+     "speech"
+    ],
+    "queries": [
+     "Eunho apple win",
+     "Hamin judging"
+    ]
+   },
+   "tw": {
+    "summary": "河玟覺得藝俊的蘋果只是裝在保鮮盒裡很可惜而選了銀虎獲勝，三人還學《黑白大廚》發表感言",
+    "keywords": [
+     "銀虎獲勝",
+     "過熟",
+     "評語",
+     "感言"
+    ],
+    "queries": [
+     "銀虎 蘋果地獄 冠軍",
+     "河玟 評語"
+    ]
+   }
+  },
+  {
+   "start": 9037,
+   "ko": "방송 시간이 오버쿡 됐다며 셰프들에게 감사와 응원을 전하고 MAIN DISH를 엔딩곡으로 고른다",
+   "ja": {
+    "summary": "放送時間がオーバークックしたと言い、シェフたちへ感謝と応援を伝えて「MAIN DISH」をエンディング曲に選ぶ",
+    "keywords": [
+     "オーバークック",
+     "シェフ応援",
+     "MAIN DISH",
+     "エンディング"
+    ],
+    "queries": [
+     "イェウナ エンディング MAIN DISH",
+     "イェジュン シェフ応援"
+    ]
+   },
+   "en": {
+    "summary": "Saying the live stream time was “overcooked,” they thank and cheer on chefs worldwide before picking “MAIN DISH” as the ending song",
+    "keywords": [
+     "overcooked",
+     "chefs",
+     "MAIN DISH",
+     "ending song"
+    ],
+    "queries": [
+     "Yejun Eunho Hamin ending",
+     "MAIN DISH"
+    ]
+   },
+   "tw": {
+    "summary": "笑說直播時間也煮過頭了，向全世界的廚師致謝與加油，最後選《MAIN DISH》作為片尾曲",
+    "keywords": [
+     "煮過頭",
+     "廚師加油",
+     "MAIN DISH",
+     "片尾曲"
+    ],
+    "queries": [
+     "藝銀河 片尾 MAIN DISH",
+     "藝俊 廚師加油"
     ]
    }
   }

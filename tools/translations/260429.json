@@ -1,0 +1,1537 @@
+{
+ "videoId": "deIPnhyVgiY",
+ "date": "2026-04-29",
+ "episodes": [
+  {
+   "start": 211,
+   "ko": "밤비가 방송 시간에 자고 있다가 깨어나 이 방송을 본 적이 있다고 이상한 소리를 한다",
+   "ja": {
+    "summary": "バンビが配信時間に寝ていて起き、この配信を見たことがあると不思議なことを言い出す",
+    "keywords": [
+     "遅刻",
+     "居眠り",
+     "夢",
+     "コント"
+    ],
+    "queries": [
+     "バンビ 配信 寝る",
+     "バンビ デジャヴ"
+    ]
+   },
+   "en": {
+    "summary": "Caught sleeping when the live starts, Bamby wakes up claiming he has seen this exact broadcast before",
+    "keywords": [
+     "late",
+     "sleeping",
+     "dream",
+     "skit"
+    ],
+    "queries": [
+     "Bamby sleeping live",
+     "Bamby deja vu"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在直播時間睡覺被叫醒，突然說自己好像在哪裡看過這場直播",
+    "keywords": [
+     "遲到",
+     "睡覺",
+     "夢境",
+     "情境劇"
+    ],
+    "queries": [
+     "斑比 直播睡覺",
+     "斑比 既視感"
+    ]
+   }
+  },
+  {
+   "start": 350,
+   "ko": "플레이브가 빌보드 200에서 145위를 하고 여러 차트에 오른 소식을 전하며 플리에게 절한다",
+   "ja": {
+    "summary": "PLAVEがBillboard 200で145位に入り、複数チャートにランクインしたことを伝えPLLIに挨拶する",
+    "keywords": [
+     "Billboard 200",
+     "145位",
+     "チャート"
+    ],
+    "queries": [
+     "PLAVE Billboard 200",
+     "145位"
+    ]
+   },
+   "en": {
+    "summary": "They announce PLAVE entered the Billboard 200 at #145 along with several other charts, wanting to bow in thanks to PLLI",
+    "keywords": [
+     "Billboard 200",
+     "145th",
+     "chart"
+    ],
+    "queries": [
+     "PLAVE Billboard 200",
+     "Billboard 145"
+    ]
+   },
+   "tw": {
+    "summary": "他們宣布PLAVE空降Billboard 200第145名並登上多個榜單，興奮地說要向PLLI行大禮",
+    "keywords": [
+     "Billboard 200",
+     "145名",
+     "榜單"
+    ],
+    "queries": [
+     "PLAVE Billboard 200",
+     "145名"
+    ]
+   }
+  },
+  {
+   "start": 520,
+   "ko": "은호가 빌보드 진입을 고마워하며 영어로 소감을 말하고 노아가 한국어로 통역한다",
+   "ja": {
+    "summary": "ウノがBillboard入りの感謝を英語で語り、ノアが韓国語に通訳する",
+    "keywords": [
+     "英語コメント",
+     "通訳",
+     "Billboard"
+    ],
+    "queries": [
+     "ウノ 英語コメント",
+     "ノア 通訳"
+    ]
+   },
+   "en": {
+    "summary": "Eunho delivers a heartfelt English thank-you speech for the Billboard news, and Noah smoothly translates it into Korean",
+    "keywords": [
+     "English speech",
+     "translation",
+     "Billboard"
+    ],
+    "queries": [
+     "Eunho English speech",
+     "Noah Korean translation"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎代表大家用流利英文感謝全球PLLI讓他們打入Billboard，再由諾亞翻成韓文",
+    "keywords": [
+     "英文感言",
+     "翻譯",
+     "Billboard"
+    ],
+    "queries": [
+     "銀虎 英文感言",
+     "諾亞 翻譯"
+    ]
+   }
+  },
+  {
+   "start": 745,
+   "ko": "행복해서 콧물 눈물을 흘린 은호를 두고 예준과 밤비와 하민이 밤에 놀이동산에 갔다고 한다",
+   "ja": {
+    "summary": "幸せで涙と鼻水を流したウノを除き、イェジュン、バンビ、ハミンが夜に遊園地へ行ったと話す",
+    "keywords": [
+     "遊園地",
+     "シンドバッドの冒険",
+     "ウノ涙"
+    ],
+    "queries": [
+     "イェジュン バンビ ハミン 遊園地",
+     "ウノ 涙"
+    ]
+   },
+   "en": {
+    "summary": "After Eunho got happily emotional and cried, Yejun, Bamby, and Hamin went to an amusement park and rode Sindbad’s Adventure",
+    "keywords": [
+     "amusement park",
+     "Sindbad",
+     "Eunho tears"
+    ],
+    "queries": [
+     "Yejun Bamby Hamin park",
+     "Eunho happy tears"
+    ]
+   },
+   "tw": {
+    "summary": "大家提到銀虎太幸福哭到流鼻水的那天，藝俊、斑比和河玟三人去了遊樂園搭辛巴達歷險記",
+    "keywords": [
+     "遊樂園",
+     "辛巴達",
+     "銀虎落淚"
+    ],
+    "queries": [
+     "藝俊 斑比 河玟 遊樂園",
+     "銀虎 哭到流鼻水"
+    ]
+   }
+  },
+  {
+   "start": 875,
+   "ko": "은호가 신밧드의 모험을 너무 많이 타서 용과 해적이 나오는 위치까지 다 외운다",
+   "ja": {
+    "summary": "ウノがシンドバッドの冒険に乗りすぎて、竜や海賊の出る場所まで全部覚えていると話す",
+    "keywords": [
+     "シンドバッドの冒険",
+     "アトラクション"
+    ],
+    "queries": [
+     "ウノ シンドバッド",
+     "ウノ 竜 3匹"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he has ridden Sindbad’s Adventure so many times that he memorized exactly where the dragons and pirates appear",
+    "keywords": [
+     "Sindbad ride",
+     "amusement park"
+    ],
+    "queries": [
+     "Eunho Sindbad memorized",
+     "Eunho dragons"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己搭過太多次辛巴達歷險記，連噴火龍跟海盜在哪裡出現都背得滾瓜爛熟",
+    "keywords": [
+     "辛巴達歷險記",
+     "遊樂設施"
+    ],
+    "queries": [
+     "銀虎 辛巴達",
+     "銀虎 三條龍"
+    ]
+   }
+  },
+  {
+   "start": 965,
+   "ko": "음악중심 마지막 무대에서 하트를 남발하고 싶었지만 후반부에만 하기로 한 뒷이야기",
+   "ja": {
+    "summary": "音楽中心のラストステージでハートを連発したかったが、後半だけに絞った裏話を話す",
+    "keywords": [
+     "音楽中心",
+     "ハート",
+     "ビハインド"
+    ],
+    "queries": [
+     "PLAVE 音楽中心 ハート",
+     "ハート 連発"
+    ]
+   },
+   "en": {
+    "summary": "They share that everyone got eager and spammed hearts during practice, so they decided to save them for the second half",
+    "keywords": [
+     "Music Core",
+     "hearts",
+     "behind the scenes"
+    ],
+    "queries": [
+     "PLAVE Music Core hearts",
+     "heart spam"
+    ]
+   },
+   "tw": {
+    "summary": "他們分享在音樂中心末放練習時大家狂比愛心，最後決定忍到第二段後半才開始發射愛心",
+    "keywords": [
+     "音樂中心",
+     "愛心",
+     "幕後"
+    ],
+    "queries": [
+     "PLAVE 音樂中心 愛心",
+     "狂比愛心"
+    ]
+   }
+  },
+  {
+   "start": 1100,
+   "ko": "노아가 연습할 때 처음부터 끝까지 100으로 추는 밤비에게 감동받는다고 한다",
+   "ja": {
+    "summary": "ノアが練習で最初から最後まで100%で踊るバンビに感動すると話す",
+    "keywords": [
+     "練習",
+     "体力",
+     "褒め"
+    ],
+    "queries": [
+     "ノア バンビ 練習 感動",
+     "バンビ 100%"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he is genuinely moved watching Bamby always dance at 100% energy from start to finish during practice",
+    "keywords": [
+     "practice",
+     "stamina",
+     "praise"
+    ],
+    "queries": [
+     "Noah Bamby practice",
+     "Bamby 100 percent"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說每次看斑比練習從頭到尾都用100%的體力在跳，都覺得非常感動",
+    "keywords": [
+     "練習",
+     "體力",
+     "稱讚"
+    ],
+    "queries": [
+     "諾亞 斑比 練習 感動",
+     "斑比 100%"
+    ]
+   }
+  },
+  {
+   "start": 1240,
+   "ko": "은호가 자기는 춤을 보는 견문이 넓다고 하다가 견자단이 되고 견문이 불여일색이라는 말까지 한다",
+   "ja": {
+    "summary": "ウノが見聞が広いと言おうとしてドニー・イェンの名前になり、ことわざも言い間違える",
+    "keywords": [
+     "見聞",
+     "ドニー・イェン",
+     "言い間違い",
+     "Bada",
+     "Riehata"
+    ],
+    "queries": [
+     "ウノ 見聞 ドニー・イェン",
+     "ウノ 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho boasts about his eye for dance, spawning puns on Donnie Yen and mixing up a Korean proverb",
+    "keywords": [
+     "knowledge",
+     "Donnie Yen",
+     "slip",
+     "Bada",
+     "Riehata"
+    ],
+    "queries": [
+     "Eunho Donnie Yen pun",
+     "Eunho proverb slip"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎誇自己看舞的「見聞」廣闊，結果被歪樓成甄子丹還不小心把成語講錯",
+    "keywords": [
+     "見聞",
+     "甄子丹",
+     "口誤",
+     "Bada",
+     "Riehata"
+    ],
+    "queries": [
+     "銀虎 見聞 甄子丹",
+     "銀虎 成語口誤"
+    ]
+   }
+  },
+  {
+   "start": 1340,
+   "ko": "본 새비지와 대시와 카쿠렌보 중 가장 힘든 안무를 고르다가 은호는 목에서 피맛이 난다고 한다",
+   "ja": {
+    "summary": "Born SavageとDashとHide and Seekの中で一番キツい振り付けを選び、ウノは血の味がすると言う",
+    "keywords": [
+     "振り付け難易度",
+     "Born Savage",
+     "Dash",
+     "Hide and Seek"
+    ],
+    "queries": [
+     "一番キツい振り付け",
+     "ウノ 血の味"
+    ]
+   },
+   "en": {
+    "summary": "Ranking their hardest dances, they narrow it down to Dash and Born Savage, which leaves Eunho tasting blood in his throat",
+    "keywords": [
+     "dance difficulty",
+     "Born Savage",
+     "Dash",
+     "Hide and Seek"
+    ],
+    "queries": [
+     "hardest dance ranking",
+     "Eunho taste blood"
+    ]
+   },
+   "tw": {
+    "summary": "票選Born Savage、Dash和Hide and Seek哪首舞最累，銀虎直呼跳完喉嚨都會有鐵鏽血味",
+    "keywords": [
+     "編舞難度",
+     "Born Savage",
+     "Dash",
+     "Hide and Seek"
+    ],
+    "queries": [
+     "最累編舞",
+     "銀虎 血味"
+    ]
+   }
+  },
+  {
+   "start": 1470,
+   "ko": "하민이 안무는 힘들지 않다고 하자 노아가 뮤직비디오 때 다리가 부글부글 떨렸다고 폭로한다",
+   "ja": {
+    "summary": "ハミンが振り付けは大変じゃないと言うと、ノアがMV撮影で足がブルブル震えていたと暴露する",
+    "keywords": [
+     "震え",
+     "MV",
+     "強がり"
+    ],
+    "queries": [
+     "ハミン 足 ブルブル",
+     "ノア ハミン 暴露"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin acts unfazed by the tough choreography, Noah exposes that his legs were visibly shaking during the MV shoot",
+    "keywords": [
+     "shaking",
+     "music video",
+     "bluff"
+    ],
+    "queries": [
+     "Hamin shaking legs",
+     "Noah exposes Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "河玟裝作跳舞完全不累，諾亞立刻爆料拍MV時明明看到他的腳抖到像燒開水一樣",
+    "keywords": [
+     "發抖",
+     "MV",
+     "逞強"
+    ],
+    "queries": [
+     "河玟 腳發抖",
+     "諾亞 爆料河玟"
+    ]
+   }
+  },
+  {
+   "start": 1640,
+   "ko": "본 새비지 연습 때 밤비가 안무를 자꾸 틀려서 하민이 형은 틀리면 안 된다고 하고 들어와를 계속 말해 준다",
+   "ja": {
+    "summary": "練習でバンビが振り付けをよく間違え、ハミンが「入って！」と毎回叫んでいたと話す",
+    "keywords": [
+     "振り付けミス",
+     "入って"
+    ],
+    "queries": [
+     "バンビ 振り付けミス",
+     "ハミン 入って"
+    ]
+   },
+   "en": {
+    "summary": "Hamin jokes he practically dances for five people because he has to cue Bamby and the others in real time like ventriloquism",
+    "keywords": [
+     "dance mistake",
+     "cue"
+    ],
+    "queries": [
+     "Bamby dance mistake",
+     "Hamin cueing"
+    ]
+   },
+   "tw": {
+    "summary": "河玟笑說跳舞時簡直像一個人兼五份工，得隨時用腹語提醒斑比和其他人進拍子",
+    "keywords": [
+     "跳舞失誤",
+     "進拍"
+    ],
+    "queries": [
+     "斑比 跳舞失誤",
+     "河玟 提醒進拍"
+    ]
+   }
+  },
+  {
+   "start": 1800,
+   "ko": "은호가 멋있게 걸어 나온 줄 알았는데 플리가 뽀짝뽀짝 효과음을 넣은 영상에서 꽃게처럼 보인다",
+   "ja": {
+    "summary": "ウノがカッコよく歩いたつもりだったのに、PLLIが効果音をつけた動画でカニのように見えたと嘆く",
+    "keywords": [
+     "効果音",
+     "カニ",
+     "動線",
+     "ショート"
+    ],
+    "queries": [
+     "ウノ カニ",
+     "ウノ 効果音 ショート"
+    ]
+   },
+   "en": {
+    "summary": "Eunho complains that fans put cute sound effects over his fierce walk, turning him into a hilarious crab",
+    "keywords": [
+     "sound effect",
+     "crab",
+     "blocking",
+     "Shorts"
+    ],
+    "queries": [
+     "Eunho crab walk",
+     "Eunho cute SFX Shorts"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎崩潰說自己明明很帥氣地走出來，卻被PLLI配上有夠可愛的音效看起來像螃蟹",
+    "keywords": [
+     "音效",
+     "螃蟹",
+     "走位",
+     "短影音"
+    ],
+    "queries": [
+     "銀虎 螃蟹走路",
+     "銀虎 可愛音效"
+    ]
+   }
+  },
+  {
+   "start": 2110,
+   "ko": "밤비가 도토리 폭탄 퍼포먼스를 발음하다가 자꾸 틀려서 일부러 그러냐는 말을 듣는다",
+   "ja": {
+    "summary": "バンビが早口言葉に苦戦し、わざとやっているのかとからかわれる",
+    "keywords": [
+     "早口言葉",
+     "滑舌"
+    ],
+    "queries": [
+     "バンビ 早口言葉",
+     "滑舌 チャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "The members try a tricky Korean tongue twister about acorn bombs, teasing Bamby when he stumbles over the words",
+    "keywords": [
+     "tongue twister",
+     "pronunciation"
+    ],
+    "queries": [
+     "Bamby tongue twister",
+     "acorn bomb"
+    ]
+   },
+   "tw": {
+    "summary": "成員輪流挑戰超難繞口令「橡實炸彈表演」，斑比一直唸錯被笑是不是故意的",
+    "keywords": [
+     "繞口令",
+     "咬字"
+    ],
+    "queries": [
+     "斑比 繞口令",
+     "橡實炸彈表演"
+    ]
+   }
+  },
+  {
+   "start": 2225,
+   "ko": "멤버들이 짜고 노아 목소리를 예준 목소리라고 우겨서 예준이 자기 귀를 의심한다",
+   "ja": {
+    "summary": "メンバーが結託してノアの声をイェジュンの声だと言い張り、イェジュンが自分の耳を疑う",
+    "keywords": [
+     "ドッキリ",
+     "声",
+     "OST"
+    ],
+    "queries": [
+     "イェジュン ドッキリ",
+     "声 聞き分け"
+    ]
+   },
+   "en": {
+    "summary": "Without planning ahead, the members unanimously gaslight Yejun into thinking Noah’s singing voice is actually his own",
+    "keywords": [
+     "prank",
+     "voice",
+     "OST"
+    ],
+    "queries": [
+     "Yejun voice prank",
+     "Noah voice gaslight"
+    ]
+   },
+   "tw": {
+    "summary": "成員們毫無排練卻默契十足，集體瞎掰諾亞的歌聲其實是藝俊唱的，讓藝俊懷疑人生",
+    "keywords": [
+     "整人",
+     "聲音",
+     "OST"
+    ],
+    "queries": [
+     "藝俊 聲音整人",
+     "諾亞聲音"
+    ]
+   }
+  },
+  {
+   "start": 2550,
+   "ko": "은호가 제주도에서 톳짜장을 먹었다며 톳 하나로 반복 개그를 한다",
+   "ja": {
+    "summary": "ウノが済州島でヒジキジャージャー麺を食べた話で、ヒジキの一言だけで笑いを押し切る",
+    "keywords": [
+     "済州島",
+     "ヒジキジャージャー麺",
+     "天丼"
+    ],
+    "queries": [
+     "ウノ ヒジキジャージャー麺",
+     "ウノ 天丼"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recaps their Jeju trip solely with “tot” (hijiki noodles), winning laughs purely by stubborn repetition",
+    "keywords": [
+     "Jeju",
+     "hijiki jjajang",
+     "repetition gag"
+    ],
+    "queries": [
+     "Eunho Jeju hijiki",
+     "Eunho repetition gag"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎聊濟州島旅遊時硬是用「羊棲菜炸醬麵」的「羊棲菜」一個字撐場，成為重複梗教科書",
+    "keywords": [
+     "濟州島",
+     "羊棲菜炸醬麵",
+     "重複梗"
+    ],
+    "queries": [
+     "銀虎 羊棲菜炸醬麵",
+     "銀虎 重複梗"
+    ]
+   }
+  },
+  {
+   "start": 2660,
+   "ko": "제주도에서 고기를 구워 준 사장님이 계속 생색을 내고 아침에 찬물로 샤워한 추억을 말한다",
+   "ja": {
+    "summary": "済州島で肉を焼いてくれた店主が恩着せがましく、朝に冷水シャワーを浴びた思い出を語る",
+    "keywords": [
+     "済州島",
+     "焼肉",
+     "店主",
+     "冷水シャワー"
+    ],
+    "queries": [
+     "済州島 焼肉 店主",
+     "ハミン ウノ 冷水シャワー"
+    ]
+   },
+   "en": {
+    "summary": "They fondly recall a Jeju restaurant owner acting like he did them a favor grilling meat, plus their freezing cold morning shower",
+    "keywords": [
+     "Jeju",
+     "BBQ",
+     "owner",
+     "cold shower"
+    ],
+    "queries": [
+     "Jeju BBQ owner",
+     "Hamin Eunho cold shower"
+    ]
+   },
+   "tw": {
+    "summary": "成員回憶濟州島烤肉老闆一邊幫忙烤一邊討功勞，還有河玟跟銀虎早上洗冷水澡的慘痛記憶",
+    "keywords": [
+     "濟州島",
+     "烤肉",
+     "老闆",
+     "冷水澡"
+    ],
+    "queries": [
+     "濟州島 烤肉老闆",
+     "河玟 銀虎 冷水澡"
+    ]
+   }
+  },
+  {
+   "start": 2800,
+   "ko": "제주도 전시관에서 노아가 나오자마자 세 글자만 말했고 해변에서 스쿠터를 타며 트로트를 틀었다고 한다",
+   "ja": {
+    "summary": "済州島の展示館を出た瞬間、ノアが三文字で「やられた」とだけ言ったと暴露される",
+    "keywords": [
+     "済州島",
+     "ミュージアム",
+     "三文字"
+    ],
+    "queries": [
+     "ノア ミュージアム 三文字",
+     "済州島 展示館"
+    ]
+   },
+   "en": {
+    "summary": "They laugh recalling Noah stepped out of a Jeju light museum and summed up the whole trip with one word: scammed",
+    "keywords": [
+     "Jeju",
+     "museum",
+     "disappointed"
+    ],
+    "queries": [
+     "Noah Jeju museum",
+     "scammed trip"
+    ]
+   },
+   "tw": {
+    "summary": "大家笑說雨天隨便找間濟州島美術館進去，結果一走出來諾亞只冷冷吐出「被騙了，走吧」",
+    "keywords": [
+     "濟州島",
+     "美術館",
+     "失望"
+    ],
+    "queries": [
+     "諾亞 濟州島美術館",
+     "被騙了"
+    ]
+   }
+  },
+  {
+   "start": 2950,
+   "ko": "예준은 겨울에도 신는 슬리퍼로 뽕을 뽑았다고 하고 노아는 점점 얇아지는 나시 끈을 보고 자기를 따라 한다고 한다",
+   "ja": {
+    "summary": "イェジュンは冬でも履くスリッパを履き倒したと言い、ノアは細くなるハミンのタンクトップを突っ込む",
+    "keywords": [
+     "スリッパ",
+     "タンクトップ",
+     "流行"
+    ],
+    "queries": [
+     "イェジュン スリッパ",
+     "ノア タンクトップ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun boasts he got maximum use out of his year-round slippers, while Noah teases Hamin’s increasingly thin tank top straps",
+    "keywords": [
+     "slippers",
+     "tank top",
+     "fashion"
+    ],
+    "queries": [
+     "Yejun year-round slippers",
+     "Noah thin straps"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊驕傲說他那雙冬天也在穿的拖鞋超回本，諾亞則吐槽河玟的背心肩帶越來越細是在學他",
+    "keywords": [
+     "拖鞋",
+     "背心",
+     "穿搭"
+    ],
+    "queries": [
+     "藝俊 拖鞋",
+     "諾亞 細肩帶背心"
+    ]
+   }
+  },
+  {
+   "start": 3065,
+   "ko": "은호의 딱 붙는 청바지가 비둘기 핏이라며 고개를 까딱이며 걸어야 한다고 놀린다",
+   "ja": {
+    "summary": "ウノのぴったりしたジーンズが「ハトのシルエット」だと言われ、首を振って歩けとからかわれる",
+    "keywords": [
+     "デニム",
+     "ハトフィット",
+     "スキニー",
+     "下半身"
+    ],
+    "queries": [
+     "ウノ ハトフィット",
+     "ウノ デニム"
+    ]
+   },
+   "en": {
+    "summary": "Teasing Eunho’s slim denim-on-denim look as a “pigeon fit,” they urge him to train legs and bob his head while walking",
+    "keywords": [
+     "denim",
+     "pigeon fit",
+     "skinny jeans",
+     "legs"
+    ],
+    "queries": [
+     "Eunho pigeon fit",
+     "Eunho denim look"
+    ]
+   },
+   "tw": {
+    "summary": "成員吐槽銀虎穿合身牛仔褲搭皮鞋像「鴿子比例」，叫他記得邊走路邊點頭還要練腿",
+    "keywords": [
+     "牛仔裝",
+     "鴿子比例",
+     "緊身褲",
+     "練腿"
+    ],
+    "queries": [
+     "銀虎 鴿子比例",
+     "銀虎 牛仔裝"
+    ]
+   }
+  },
+  {
+   "start": 3280,
+   "ko": "밤비가 무서운 영화 살목지를 보러 갔다가 인공지능에게 물어보고 짱구를 봤다고 한다",
+   "ja": {
+    "summary": "バンビがホラー映画を見に行き、AIに相談した結果クレヨンしんちゃんを見たと話す",
+    "keywords": [
+     "ホラー映画",
+     "クレヨンしんちゃん",
+     "映画",
+     "GPT"
+    ],
+    "queries": [
+     "バンビ クレヨンしんちゃん",
+     "バンビ GPT"
+    ]
+   },
+   "en": {
+    "summary": "Bamby went to see a hit horror movie with a friend, but after asking ChatGPT they switched tickets to Crayon Shin-chan",
+    "keywords": [
+     "horror movie",
+     "Crayon Shin-chan",
+     "ChatGPT"
+    ],
+    "queries": [
+     "Bamby Crayon Shin-chan",
+     "Bamby ChatGPT movie"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和朋友本來要去挑戰看恐怖片《殺木池》，結果問完ChatGPT建議後當場改看《蠟筆小新》",
+    "keywords": [
+     "恐怖片",
+     "蠟筆小新",
+     "電影",
+     "GPT"
+    ],
+    "queries": [
+     "斑比 蠟筆小新",
+     "斑比 問GPT"
+    ]
+   }
+  },
+  {
+   "start": 3350,
+   "ko": "예준은 귀신이 나오면 기절한다면서도 플리가 옆에 있으면 다 물리치겠다고 한다",
+   "ja": {
+    "summary": "イェジュンはお化けが出たら気絶すると言いつつ、PLLIが隣にいれば全部倒すと話す",
+    "keywords": [
+     "お化け",
+     "気絶",
+     "PLLI"
+    ],
+    "queries": [
+     "イェジュン お化け 倒す",
+     "イェジュン 気絶"
+    ]
+   },
+   "en": {
+    "summary": "After joking he would faint at ghosts, Yejun insists he could defeat them all if PLLI were right beside him",
+    "keywords": [
+     "ghost",
+     "faint",
+     "PLLI"
+    ],
+    "queries": [
+     "Yejun defeat ghosts",
+     "Yejun faint"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊雖然怕鬼怕得要命，但嘴硬說只要PLLI在身邊他就能把鬼全部打跑",
+    "keywords": [
+     "鬼",
+     "暈倒",
+     "PLLI"
+    ],
+    "queries": [
+     "藝俊 打鬼",
+     "藝俊 暈倒"
+    ]
+   }
+  },
+  {
+   "start": 3575,
+   "ko": "공포 체험에서 노아가 뒤에 숨었던 일과 은호가 예준을 직원으로 착각한 이야기를 한다",
+   "ja": {
+    "summary": "ホラー体験でノアが後ろに隠れていたことや、ウノがイェジュンをスタッフと勘違いした話を語る",
+    "keywords": [
+     "ホラー体験",
+     "お化け",
+     "勘違い"
+    ],
+    "queries": [
+     "ウノ イェジュン スタッフ 勘違い",
+     "ノア お化け屋敷"
+    ]
+   },
+   "en": {
+    "summary": "They expose Noah for hiding behind Hamin in a haunted house and Eunho thinking Yejun’s scream was a paid actor",
+    "keywords": [
+     "haunted house",
+     "ghost",
+     "mistake"
+    ],
+    "queries": [
+     "Eunho Yejun actor mistake",
+     "Noah scared"
+    ]
+   },
+   "tw": {
+    "summary": "成員爆料去鬼屋時諾亞躲在河玟背後，銀虎還把藝俊的尖叫聲誤認成鬼屋工讀生",
+    "keywords": [
+     "鬼屋",
+     "鬼",
+     "誤會"
+    ],
+    "queries": [
+     "銀虎 藝俊 誤認工讀生",
+     "諾亞 鬼屋"
+    ]
+   }
+  },
+  {
+   "start": 3680,
+   "ko": "은호와 하민이 무서워한 롤러코스터를 노아가 우리는 세계 1위 가수가 될 거라며 타게 했다고 한다",
+   "ja": {
+    "summary": "怖がるウノとハミンに、ノアが「世界1位の歌手になるのに」とええじゃないかに乗せたと話す",
+    "keywords": [
+     "ジェットコースター",
+     "ええじゃないか",
+     "富士急",
+     "世界1位"
+    ],
+    "queries": [
+     "ノア 世界1位 ジェットコースター",
+     "ウノ ええじゃないか"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recalls Noah convincing him and Hamin to ride Fuji-Q’s Eejanaika by asking how future #1 singers could skip the #1 coaster",
+    "keywords": [
+     "rollercoaster",
+     "Eejanaika",
+     "Fuji-Q",
+     "#1"
+    ],
+    "queries": [
+     "Noah Eejanaika #1",
+     "Eunho Fuji-Q"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎爆料當時跟河玟超怕雲霄飛車，諾亞卻說「都要當世界第一歌手了不搭世界第一嗎」硬拉他們上車",
+    "keywords": [
+     "雲霄飛車",
+     "Eejanaika",
+     "富士急",
+     "世界第一"
+    ],
+    "queries": [
+     "諾亞 世界第一 雲霄飛車",
+     "銀虎 富士急"
+    ]
+   }
+  },
+  {
+   "start": 3985,
+   "ko": "악플 대신 칭찬만 하는 선플의 밤에서 하민에게 식단을 계속하면 좋겠다는 말을 칭찬이라고 한다",
+   "ja": {
+    "summary": "褒め合うだけの「良いコメの夜」で、ハミンに食事制限を続けてほしいと褒め言葉のように言う",
+    "keywords": [
+     "良いコメの夜",
+     "褒め",
+     "食事制限"
+    ],
+    "queries": [
+     "良いコメの夜 ハミン",
+     "PLAVE 褒め"
+    ]
+   },
+   "en": {
+    "summary": "In a “nice comments night” of praise only, a member tells Hamin he hopes he keeps up his diet all year and insists it’s a compliment",
+    "keywords": [
+     "nice comments",
+     "praise",
+     "diet"
+    ],
+    "queries": [
+     "nice comments night Hamin",
+     "PLAVE praise"
+    ]
+   },
+   "tw": {
+    "summary": "在只准說好話的「善評之夜」，有成員對河玟說希望今年繼續飲食控制，還堅稱這是稱讚",
+    "keywords": [
+     "善評之夜",
+     "稱讚",
+     "飲控"
+    ],
+    "queries": [
+     "善評之夜 河玟",
+     "PLAVE 稱讚"
+    ]
+   }
+  },
+  {
+   "start": 4260,
+   "ko": "선플의 밤에서 멤버들이 은호는 가끔 과하지만 플레이브에 꼭 필요한 소통거리라고 칭찬한다",
+   "ja": {
+    "summary": "良いコメの夜でウノはたまにやり過ぎだが、PLAVEに欠かせない存在だと褒める",
+    "keywords": [
+     "良いコメの夜",
+     "天丼"
+    ],
+    "queries": [
+     "良いコメの夜 ウノ",
+     "ウノ 褒め"
+    ]
+   },
+   "en": {
+    "summary": "During nice comments night, the members praise Eunho’s endless energy as essential to PLAVE even when he goes overboard",
+    "keywords": [
+     "nice comments",
+     "energy"
+    ],
+    "queries": [
+     "nice comments night Eunho",
+     "PLAVE praise"
+    ]
+   },
+   "tw": {
+    "summary": "在善評之夜，成員們稱讚銀虎雖然偶爾太誇張，但他是PLAVE不可或缺的氣氛製造機",
+    "keywords": [
+     "善評之夜",
+     "稱讚"
+    ],
+    "queries": [
+     "善評之夜 銀虎",
+     "PLAVE 稱讚"
+    ]
+   }
+  },
+  {
+   "start": 4450,
+   "ko": "선플의 밤에서 멤버들이 밤비에게 부르면 나와 줘서 고맙고 진행 능력이 10점 올랐다고 칭찬한다",
+   "ja": {
+    "summary": "良いコメの夜でバンビに呼べば出てくれてありがとう、MC力が10点上がったと褒める",
+    "keywords": [
+     "良いコメの夜",
+     "MC"
+    ],
+    "queries": [
+     "良いコメの夜 バンビ",
+     "バンビ MC 10点"
+    ]
+   },
+   "en": {
+    "summary": "The members thank Bamby for always hanging out when called, and Yejun happily raises his MC score by 10 points",
+    "keywords": [
+     "nice comments",
+     "MC"
+    ],
+    "queries": [
+     "nice comments night Bamby",
+     "Bamby MC 10 points"
+    ]
+   },
+   "tw": {
+    "summary": "在善評之夜，河玟謝謝斑比隨叫隨到，藝俊也大方給斑比的主持功力加了10分",
+    "keywords": [
+     "善評之夜",
+     "MC"
+    ],
+    "queries": [
+     "善評之夜 斑比",
+     "斑比 MC 10分"
+    ]
+   }
+  },
+  {
+   "start": 4540,
+   "ko": "선플의 밤에서 노아를 우겨 드신다고 칭찬 같은 놀림을 한다",
+   "ja": {
+    "summary": "良いコメの夜で、ノアが言い張る癖を「食べ物を押し込む」と掛けていじる",
+    "keywords": [
+     "良いコメの夜",
+     "言い張り"
+    ],
+    "queries": [
+     "良いコメの夜 ノア",
+     "ノア 褒め"
+    ]
+   },
+   "en": {
+    "summary": "In nice comments night, members playfully disguise roasting Noah’s stubbornness and protein eating as heartfelt praise",
+    "keywords": [
+     "nice comments",
+     "stubborn"
+    ],
+    "queries": [
+     "nice comments night Noah",
+     "Noah protein"
+    ]
+   },
+   "tw": {
+    "summary": "在善評之夜，成員們把諾亞愛硬凹跟狂塞蛋白質的習慣包裝成稱讚來調侃他",
+    "keywords": [
+     "善評之夜",
+     "硬凹"
+    ],
+    "queries": [
+     "善評之夜 諾亞",
+     "諾亞 蛋白質"
+    ]
+   }
+  },
+  {
+   "start": 4860,
+   "ko": "밤비가 교관처럼 멤버들의 무기 이름과 쓰는 법을 설명한다",
+   "ja": {
+    "summary": "バンビが教官のようにメンバーの武器の名前と使い方を説明する",
+    "keywords": [
+     "武器",
+     "Caligo",
+     "教官"
+    ],
+    "queries": [
+     "バンビ 武器 説明",
+     "Caligo 武器"
+    ]
+   },
+   "en": {
+    "summary": "Acting like a strict drill instructor, Bamby explains each member’s weapon name and special abilities for fighting Caligo",
+    "keywords": [
+     "weapons",
+     "Caligo",
+     "instructor"
+    ],
+    "queries": [
+     "Bamby weapon briefing",
+     "Caligo weapons"
+    ]
+   },
+   "tw": {
+    "summary": "斑比化身嚴格教官，向成員說明各自用來對抗Caligo的武器名稱與技能",
+    "keywords": [
+     "武器",
+     "Caligo",
+     "教官"
+    ],
+    "queries": [
+     "斑比 武器說明",
+     "Caligo 武器"
+    ]
+   }
+  },
+  {
+   "start": 5205,
+   "ko": "플리가 댓글로 하트를 보내면 멤버들이 회복하는 게임 방법을 설명한다",
+   "ja": {
+    "summary": "PLLIがコメントでハートを送るとメンバーが回復するゲームルールを説明する",
+    "keywords": [
+     "PLLIハート",
+     "回復",
+     "Caligo"
+    ],
+    "queries": [
+     "PLLI ハート 回復",
+     "Caligo ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains the game rule: when members struggle, PLLI can spam colored heart comments to heal and charge them up",
+    "keywords": [
+     "PLLI hearts",
+     "heal",
+     "Caligo"
+    ],
+    "queries": [
+     "PLLI heart heal",
+     "Caligo battle rule"
+    ]
+   },
+   "tw": {
+    "summary": "斑比介紹遊戲規則，當成員快撐不住時，PLLI在留言區刷愛心就能幫大家補血",
+    "keywords": [
+     "PLLI愛心",
+     "補血",
+     "Caligo"
+    ],
+    "queries": [
+     "PLLI 愛心 補血",
+     "Caligo 規則"
+    ]
+   }
+  },
+  {
+   "start": 5400,
+   "ko": "커피를 가지러 간 멤버들이 어디로든 문을 열었더니 이상한 섬에 와 있다",
+   "ja": {
+    "summary": "コーヒーを取りに行ったメンバーがどこでもドアを開けたら、見知らぬ島に着くコントをする",
+    "keywords": [
+     "どこでもドア",
+     "島",
+     "コント"
+    ],
+    "queries": [
+     "どこでもドア 島",
+     "Caligo 島"
+    ]
+   },
+   "en": {
+    "summary": "Opening a magic door to grab coffee, the members end up stranded on a mysterious island ready to fight Caligo",
+    "keywords": [
+     "magic door",
+     "island",
+     "skit"
+    ],
+    "queries": [
+     "magic door island",
+     "Caligo island skit"
+    ]
+   },
+   "tw": {
+    "summary": "原本要去拿咖啡的成員開了任意門，結果來到陌生荒島準備迎戰Caligo",
+    "keywords": [
+     "任意門",
+     "荒島",
+     "情境劇"
+    ],
+    "queries": [
+     "任意門 荒島",
+     "Caligo 荒島"
+    ]
+   }
+  },
+  {
+   "start": 5600,
+   "ko": "칼리고와 싸우면서 은호가 때릴 때마다 신인 아이돌 플레이브라고 인사한다",
+   "ja": {
+    "summary": "Caligoと戦いながら、ウノが殴るたびに新人アイドルPLAVEですと挨拶する",
+    "keywords": [
+     "Caligo",
+     "戦闘ゲーム",
+     "挨拶"
+    ],
+    "queries": [
+     "ウノ 新人アイドル PLAVE",
+     "Caligo 戦闘"
+    ]
+   },
+   "en": {
+    "summary": "Fighting off hordes of Caligo, Eunho hilariously greets enemies with “Hello, we are rookie idol PLAVE” with every punch",
+    "keywords": [
+     "Caligo",
+     "battle game",
+     "greeting"
+    ],
+    "queries": [
+     "Eunho rookie idol greeting",
+     "Caligo battle"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎跟Caligo對打時，每打一拳就大喊「大家好我們是新人偶像PLAVE」",
+    "keywords": [
+     "Caligo",
+     "戰鬥遊戲",
+     "打招呼"
+    ],
+    "queries": [
+     "銀虎 新人偶像打招呼",
+     "Caligo 戰鬥"
+    ]
+   }
+  },
+  {
+   "start": 6050,
+   "ko": "예준이 지팡이를 프로펠러처럼 휘둘러 칼리고를 해치운다",
+   "ja": {
+    "summary": "イェジュンが杖をプロペラのように振り回してCaligoを倒す",
+    "keywords": [
+     "杖",
+     "プロペラ",
+     "Caligo"
+    ],
+    "queries": [
+     "イェジュン 杖 プロペラ",
+     "Caligo 戦闘"
+    ]
+   },
+   "en": {
+    "summary": "Yejun surprises everyone by spinning his wizard staff like a propeller and wiping out waves of Caligo",
+    "keywords": [
+     "staff",
+     "propeller",
+     "Caligo"
+    ],
+    "queries": [
+     "Yejun propeller staff",
+     "Caligo battle"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊意外地把法杖當成螺旋槳狂甩，把Caligo打得落花流水",
+    "keywords": [
+     "法杖",
+     "螺旋槳",
+     "Caligo"
+    ],
+    "queries": [
+     "藝俊 螺旋槳法杖",
+     "Caligo 戰鬥"
+    ]
+   }
+  },
+  {
+   "start": 6170,
+   "ko": "하민이 발차기만으로 칼리고를 쓰러뜨려 누워서 해도 이기겠다는 말을 듣는다",
+   "ja": {
+    "summary": "ハミンがキックだけでCaligoを倒し、寝ながらでも勝てると言われる",
+    "keywords": [
+     "キック",
+     "Caligo",
+     "戦闘ゲーム"
+    ],
+    "queries": [
+     "ハミン キック Caligo",
+     "ハミン 最強"
+    ]
+   },
+   "en": {
+    "summary": "Hamin dominates the Caligo horde purely with kicks, making members joke he could win just lying down",
+    "keywords": [
+     "kick",
+     "Caligo",
+     "battle game"
+    ],
+    "queries": [
+     "Hamin Caligo kicks",
+     "Hamin strongest"
+    ]
+   },
+   "tw": {
+    "summary": "河玟光靠踢腿就把Caligo打爆，被哥哥們笑說躺著做仰臥起坐都能贏",
+    "keywords": [
+     "踢腿",
+     "Caligo",
+     "戰鬥遊戲"
+    ],
+    "queries": [
+     "河玟 踢腿 Caligo",
+     "河玟 最強"
+    ]
+   }
+  },
+  {
+   "start": 6335,
+   "ko": "노아가 활 대신 총으로 싸우는데 구르기만 하다가 지친다",
+   "ja": {
+    "summary": "ノアが弓の代わりに銃で戦うが、転がってばかりで疲れてしまう",
+    "keywords": [
+     "ローリング",
+     "銃",
+     "Caligo"
+    ],
+    "queries": [
+     "ノア ローリング",
+     "ノア 銃 Caligo"
+    ]
+   },
+   "en": {
+    "summary": "Swapping his bow for twin guns, Noah rolls around nonstop until he runs out of stamina and becomes a ghost",
+    "keywords": [
+     "rolling",
+     "guns",
+     "Caligo"
+    ],
+    "queries": [
+     "Noah rolling guns",
+     "Noah Caligo battle"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞放棄弓箭改拿雙槍上陣，結果一直翻滾閃避累到體力耗盡變幽靈",
+    "keywords": [
+     "翻滾",
+     "雙槍",
+     "Caligo"
+    ],
+    "queries": [
+     "諾亞 翻滾",
+     "諾亞 雙槍"
+    ]
+   }
+  },
+  {
+   "start": 6555,
+   "ko": "밤비가 활로 하늘만 쏘다가 결국 활로 때리기 시작한다",
+   "ja": {
+    "summary": "バンビが弓で空ばかり撃ち、しまいには弓で直接殴り始める",
+    "keywords": [
+     "弓",
+     "空撃ち",
+     "Caligo"
+    ],
+    "queries": [
+     "バンビ 弓 空",
+     "バンビ 弓 殴る"
+    ]
+   },
+   "en": {
+    "summary": "Struggling with Noah’s bow, Bamby shoots arrows straight into the sky before giving up and swinging the bow directly",
+    "keywords": [
+     "bow",
+     "sky shot",
+     "Caligo"
+    ],
+    "queries": [
+     "Bamby shooting sky",
+     "Bamby swinging bow"
+    ]
+   },
+   "tw": {
+    "summary": "斑比拿著諾亞的弓一直往天上亂射，最後乾脆直接拿弓去敲怪",
+    "keywords": [
+     "弓箭",
+     "射天空",
+     "Caligo"
+    ],
+    "queries": [
+     "斑比 射天空",
+     "斑比 拿弓打"
+    ]
+   }
+  },
+  {
+   "start": 6780,
+   "ko": "플레이브가 거대 칼리고와 싸우다 유령이 되고 플리의 하트로 살아나 이긴다",
+   "ja": {
+    "summary": "PLAVEが巨大Caligoと戦って幽霊になり、PLLIのハートで蘇って勝利する",
+    "keywords": [
+     "巨大Caligo",
+     "ボス戦",
+     "幽霊",
+     "PLLIハート"
+    ],
+    "queries": [
+     "巨大Caligo ボス戦",
+     "Caligo 5対1"
+    ]
+   },
+   "en": {
+    "summary": "Facing a giant boss Caligo, the members turn into ghosts until PLLI heals them with hearts to secure victory",
+    "keywords": [
+     "giant Caligo",
+     "boss fight",
+     "ghost",
+     "PLLI hearts"
+    ],
+    "queries": [
+     "giant Caligo boss",
+     "5v1 Caligo victory"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE聯手迎戰巨大Caligo大魔王，一度全變幽靈最後靠著PLLI的愛心補血成功獲勝",
+    "keywords": [
+     "巨大Caligo",
+     "魔王戰",
+     "幽靈",
+     "PLLI愛心"
+    ],
+    "queries": [
+     "巨大Caligo 魔王戰",
+     "Caligo 5打1"
+    ]
+   }
+  },
+  {
+   "start": 7400,
+   "ko": "칼리고 활동을 마치며 멤버들이 한 명씩 소감을 말하고 은호는 일상의 지루함을 풀어 주고 싶었다고 한다",
+   "ja": {
+    "summary": "Caligo活動を終えメンバーが一人ずつ感想を語り、ウノは日常の退屈を吹き飛ばしたかったと話す",
+    "keywords": [
+     "Caligo",
+     "感想",
+     "締め"
+    ],
+    "queries": [
+     "Caligo 感想",
+     "ウノ Caligo 感想"
+    ]
+   },
+   "en": {
+    "summary": "Wrapping up Caligo Pt.1 and Pt.2, each member shares heartfelt words, with Eunho wishing to lift away fans’ daily boredom",
+    "keywords": [
+     "Caligo",
+     "reflection",
+     "finale"
+    ],
+    "queries": [
+     "Caligo ending thoughts",
+     "Eunho message"
+    ]
+   },
+   "tw": {
+    "summary": "為Caligo活動畫下句點，成員輪流發表感言，銀虎說希望能幫PLLI趕走日常的無聊",
+    "keywords": [
+     "Caligo",
+     "感言",
+     "結尾"
+    ],
+    "queries": [
+     "Caligo 結尾感言",
+     "銀虎 感言"
+    ]
+   }
+  },
+  {
+   "start": 7605,
+   "ko": "노아가 이 콘텐츠를 위해 두 달 넘게 준비한 제작진에게 고마워한다",
+   "ja": {
+    "summary": "ノアがこのコンテンツのため2〜3ヶ月準備した制作陣に感謝を伝える",
+    "keywords": [
+     "制作陣",
+     "感謝",
+     "VLAST"
+    ],
+    "queries": [
+     "ノア 制作陣 感謝",
+     "Caligo ゲーム 制作"
+    ]
+   },
+   "en": {
+    "summary": "Noah sincerely thanks the VLAST tech and production staff who worked ten hours a day for three months on this live",
+    "keywords": [
+     "staff",
+     "thanks",
+     "VLAST"
+    ],
+    "queries": [
+     "Noah thanks staff",
+     "VLAST production team"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞特地向為了這場直播準備了兩三個月、每天工作十小時的VLAST技術與製作團隊致謝",
+    "keywords": [
+     "製作團隊",
+     "感謝",
+     "VLAST"
+    ],
+    "queries": [
+     "諾亞 感謝製作團隊",
+     "VLAST 技術團隊"
+    ]
+   }
+  }
+ ]
+}

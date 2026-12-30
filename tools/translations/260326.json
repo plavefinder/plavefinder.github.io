@@ -3,6 +3,833 @@
  "date": "2026-03-26",
  "episodes": [
   {
+   "start": 150,
+   "ko": "노아가 3년 만에 아스테룸이 빛나는 밤에를 다시 열고 치즈 발성은 흑역사라서 이제 방송부 3학년 선배로 하겠다고 한다",
+   "ja": {
+    "summary": "ノアが3年ぶりに「アステルムが輝く夜に」を再開し、チーズ発声は黒歴史なので放送部の3年生先輩でいくと話す",
+    "keywords": [
+     "アビッパム",
+     "DJ",
+     "チーズノア",
+     "放送部先輩",
+     "黒歴史"
+    ],
+    "queries": [
+     "ノア チーズ 黒歴史",
+     "ノア 放送部 先輩"
+    ]
+   },
+   "en": {
+    "summary": "Noah revives “Asterum’s Starry Night” after 3 years, calling his cheese voice a dark past and switching to a college broadcasting club senior concept",
+    "keywords": [
+     "A-bit-bam",
+     "DJ",
+     "cheese Noah",
+     "broadcasting senior",
+     "dark past"
+    ],
+    "queries": [
+     "Noah cheese dark past",
+     "Noah broadcasting senior"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞時隔3年重啟《Asterum閃耀的夜晚》，說起司發音是黑歷史，改用大學廣播社大三學長設定",
+    "keywords": [
+     "A-bit-bam",
+     "DJ",
+     "起司諾亞",
+     "廣播社學長",
+     "黑歷史"
+    ],
+    "queries": [
+     "諾亞 起司 黑歷史",
+     "諾亞 廣播社學長"
+    ]
+   }
+  },
+  {
+   "start": 545,
+   "ko": "노아가 다른 멤버들의 1인 방송을 평가하며 하민은 혼자 있으면 재미없고 은호는 노래만 하고 밤비는 홍당무라고 한다",
+   "ja": {
+    "summary": "ノアが他メンバーの個人配信を評価し、ハミンは一人だとつまらなく、ウノは歌ばかりで、バンビは赤面症だと言う",
+    "keywords": [
+     "個人配信",
+     "評価",
+     "赤面"
+    ],
+    "queries": [
+     "ノア メンバー 配信 評価",
+     "バンビ リンゴ"
+    ]
+   },
+   "en": {
+    "summary": "Noah reviews the members’ solo lives, saying Hamin is boring alone, Eunho only sings, and Bamby blushes like a beet",
+    "keywords": [
+     "solo live",
+     "review",
+     "blushing"
+    ],
+    "queries": [
+     "Noah members live review",
+     "Bamby blushing beet"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞評價其他成員的個人直播，說河玟自己一人很無聊、銀虎一直唱歌、斑比像紅蘿蔔一樣臉紅",
+    "keywords": [
+     "個人直播",
+     "評價",
+     "臉紅"
+    ],
+    "queries": [
+     "諾亞 成員 直播 評價",
+     "斑比 臉紅"
+    ]
+   }
+  },
+  {
+   "start": 604,
+   "ko": "노아가 예준의 바른 1등 신랑감 이미지는 일부러 만든 것이라며 깨부숴 줘야 한다고 한다",
+   "ja": {
+    "summary": "ノアがイェジュンの誠実な理想の夫イメージはわざと作ったものなので壊すべきだと話す",
+    "keywords": [
+     "理想の夫",
+     "誠実イメージ",
+     "コンサルティング"
+    ],
+    "queries": [
+     "イェジュン 誠実 イメージ",
+     "ノア イェジュン 誠実じゃない"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Yejun’s upright “ideal husband” image is staged and needs to be broken down",
+    "keywords": [
+     "ideal husband",
+     "upright image",
+     "consulting"
+    ],
+    "queries": [
+     "Yejun upright image",
+     "Noah Yejun not upright"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說藝俊正直的一等新郎形象是刻意營造的，必須幫他打破",
+    "keywords": [
+     "一等新郎",
+     "正直形象",
+     "顧問"
+    ],
+    "queries": [
+     "藝俊 正直 形象",
+     "諾亞 藝俊 不正直"
+    ]
+   }
+  },
+  {
+   "start": 735,
+   "ko": "노아가 시간이 가는 게 슬퍼서 컴백을 안 했으면 좋겠다고 하고 플리가 늙지 않게 금단의 마법을 배우겠다고 한다",
+   "ja": {
+    "summary": "ノアが時間の経過が悲しくてカムバしたくないと言い、PLLIが老けないよう禁断の魔法を学ぶと話す",
+    "keywords": [
+     "カムバ",
+     "時間",
+     "禁断の魔法",
+     "1秒1年"
+    ],
+    "queries": [
+     "ノア カムバ したくない",
+     "ノア 禁断の魔法"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he doesn’t want to make a comeback because time passing makes him sad, joking he’ll learn forbidden magic to keep PLLI young",
+    "keywords": [
+     "comeback",
+     "time",
+     "forbidden magic",
+     "1 second 1 year"
+    ],
+    "queries": [
+     "Noah no comeback",
+     "Noah forbidden magic"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說時間流逝很讓人難過，真希望不要回歸，還說要去學禁忌魔法讓PLLI不會變老",
+    "keywords": [
+     "回歸",
+     "時間",
+     "禁忌魔法",
+     "1秒1年"
+    ],
+    "queries": [
+     "諾亞 不想回歸",
+     "諾亞 禁忌魔法"
+    ]
+   }
+  },
+  {
+   "start": 1040,
+   "ko": "노아가 예준이 두두 애교를 부리면 은호가 옆에서 정신이 나간다고 한다",
+   "ja": {
+    "summary": "ノアが、イェジュンがドゥドゥ愛嬌をすると隣でウノがパニックになると話す",
+    "keywords": [
+     "ドゥドゥ",
+     "愛嬌",
+     "鳥肌"
+    ],
+    "queries": [
+     "ウノ ドゥドゥ メンタル",
+     "イェジュン ドゥドゥが丸い"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Eunho loses his mind whenever Yejun does his “Dudu” aegyo right next to him",
+    "keywords": [
+     "Dudu",
+     "aegyo",
+     "goosebumps"
+    ],
+    "queries": [
+     "Eunho Dudu mental",
+     "Yejun Dudu round"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說只要藝俊在旁邊做「Dudu」撒嬌，銀虎就會精神崩潰",
+    "keywords": [
+     "Dudu",
+     "撒嬌",
+     "雞皮疙瘩"
+    ],
+    "queries": [
+     "銀虎 Dudu 崩潰",
+     "藝俊 Dudu 圓圓"
+    ]
+   }
+  },
+  {
+   "start": 1140,
+   "ko": "노아가 자기와 밤비는 타고난 예쁨이 있어 괜찮지만 하민은 덩치가 커서 애교에 거부감이 든다고 비밀 이야기를 한다",
+   "ja": {
+    "summary": "ノアが自分とバンビは生まれつき可愛いから大丈夫だが、ハミンは体が大きくて愛嬌に抵抗感があると秘密の話をする",
+    "keywords": [
+     "愛嬌",
+     "プンライン",
+     "秘密"
+    ],
+    "queries": [
+     "ノア ハミン 体格 愛嬌",
+     "ノア 秘密の話"
+    ]
+   },
+   "en": {
+    "summary": "Noah spills a secret, saying he and Bamby are naturally cute, while Hamin’s big build makes his aegyo feel awkward",
+    "keywords": [
+     "aegyo",
+     "Pretty line",
+     "secret"
+    ],
+    "queries": [
+     "Noah Hamin build aegyo",
+     "Noah secret talk"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞偷偷說自己和斑比天生漂亮所以沒關係，但河玟體格太大，撒嬌讓人有點抗拒",
+    "keywords": [
+     "撒嬌",
+     "漂亮line",
+     "秘密"
+    ],
+    "queries": [
+     "諾亞 河玟 體格 撒嬌",
+     "諾亞 秘密"
+    ]
+   }
+  },
+  {
+   "start": 1350,
+   "ko": "노아가 위버스 라이브를 하느라 칼리고 영상 공개 시간을 넘겼지만 오히려 좋았다고 우긴다",
+   "ja": {
+    "summary": "ノアがWeverseライブのせいでCaligo映像の公開時間を過ぎたが、むしろ良かったと言い張る",
+    "keywords": [
+     "ウィバライブ",
+     "ティージング",
+     "むしろ良い",
+     "Caligo"
+    ],
+    "queries": [
+     "ノア ウィバライブ ティージング",
+     "ノア むしろ良い"
+    ]
+   },
+   "en": {
+    "summary": "Noah runs past the Caligo prologue drop time during his Weverse live, yet insists it worked out even better",
+    "keywords": [
+     "Weverse live",
+     "teaser",
+     "actually good",
+     "Caligo"
+    ],
+    "queries": [
+     "Noah Weverse live teaser",
+     "Noah even better"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞開Weverse直播錯過Caligo預告公開時間，卻硬拗說反而更好",
+    "keywords": [
+     "Weverse直播",
+     "預告",
+     "反而更好",
+     "Caligo"
+    ],
+    "queries": [
+     "諾亞 Weverse直播 預告",
+     "諾亞 反而更好"
+    ]
+   }
+  },
+  {
+   "start": 1540,
+   "ko": "노아가 므메미무 친구들의 이름을 외우려고 하는데 두 개를 틀린다",
+   "ja": {
+    "summary": "ノアがムメミムたちの名前を覚えようとするが、2つ間違える",
+    "keywords": [
+     "ムメミム",
+     "名前暗記",
+     "ミャミ"
+    ],
+    "queries": [
+     "ノア ムメミム 名前",
+     "ミェム ムァ ミム ムモ ミャミ"
+    ]
+   },
+   "en": {
+    "summary": "Noah tries to memorize all the MMMM characters’ names and gets two wrong",
+    "keywords": [
+     "MMMM",
+     "memorizing names",
+     "Meowmi"
+    ],
+    "queries": [
+     "Noah MMMM names",
+     "Myemu Muhmo Mimu Muhmo Meowmi"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞試著背下MMMM朋友們的名字，結果錯了兩個",
+    "keywords": [
+     "MMMM",
+     "背名字",
+     "Meowmi"
+    ],
+    "queries": [
+     "諾亞 MMMM 名字",
+     "Myemu Muhmo Mimu Muhmo Meowmi"
+    ]
+   }
+  },
+  {
+   "start": 1672,
+   "ko": "예준이 넥타이를 목 끝까지 채우면 한 달 동안 노아를 모시는 동생이 되겠다고 위버스에 올린다",
+   "ja": {
+    "summary": "イェジュンが、ネクタイを首元まで締めたら1か月間ノアに仕える弟になるとWeverseに投稿する",
+    "keywords": [
+     "ネクタイ",
+     "Weverse",
+     "弟",
+     "賭け"
+    ],
+    "queries": [
+     "ノア ネクタイ",
+     "イェジュン 1か月 弟"
+    ]
+   },
+   "en": {
+    "summary": "Yejun posts on Weverse that if Noah buttons his tie all the way up, he’ll serve him as a little brother for a month",
+    "keywords": [
+     "tie",
+     "Weverse",
+     "younger brother",
+     "bet"
+    ],
+    "queries": [
+     "Noah tie",
+     "Yejun one month brother"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在Weverse發文說，只要諾亞把領帶繫到最緊，自己就當一個月伺候諾亞的弟弟",
+    "keywords": [
+     "領帶",
+     "Weverse",
+     "弟弟",
+     "打賭"
+    ],
+    "queries": [
+     "諾亞 領帶",
+     "藝俊 一個月 弟弟"
+    ]
+   }
+  },
+  {
+   "start": 1800,
+   "ko": "노아가 밤비와 미므는 이름이 안 맞는다며 아스테룸 동사무소에서 개명하라고 한다",
+   "ja": {
+    "summary": "ノアがバンビとミムの名前が合わないと言って、アステルムの役所へ改名しに行くよう言う",
+    "keywords": [
+     "ミム",
+     "改名",
+     "役所"
+    ],
+    "queries": [
+     "ノア ミム 改名",
+     "アステルム 役所"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Bamby and Mimu’s names don’t match and tells him to rename Mimu at the Asterum community center",
+    "keywords": [
+     "Mimu",
+     "rename",
+     "community center"
+    ],
+    "queries": [
+     "Noah Mimu rename",
+     "Asterum community center"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說斑比跟Mimu的名字不搭，叫他去Asterum區公所改名",
+    "keywords": [
+     "Mimu",
+     "改名",
+     "區公所"
+    ],
+    "queries": [
+     "諾亞 Mimu 改名",
+     "Asterum 區公所"
+    ]
+   }
+  },
+  {
+   "start": 2005,
+   "ko": "노아가 곡을 알려 달라는 플리에게 타이틀곡은 발라드라고 하고 한 소절만 부른다",
+   "ja": {
+    "summary": "ノアが曲を教えてほしいと言うPLLIにタイトル曲はバラードだと話し、1フレーズだけ歌う",
+    "keywords": [
+     "ネタバレ",
+     "バラード",
+     "タイトル曲"
+    ],
+    "queries": [
+     "ノア タイトル曲 バラード スポ",
+     "ノア 1フレーズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah tells PLLI asking for spoilers that the title track is a ballad and sings a single line",
+    "keywords": [
+     "spoiler",
+     "ballad",
+     "title track"
+    ],
+    "queries": [
+     "Noah title track ballad spoiler",
+     "Noah one line"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞對想聽爆雷的PLLI說主打歌是抒情歌，並只唱了一小段",
+    "keywords": [
+     "爆雷",
+     "抒情歌",
+     "主打歌"
+    ],
+    "queries": [
+     "諾亞 主打歌 抒情歌 爆雷",
+     "諾亞 一小段"
+    ]
+   }
+  },
+  {
+   "start": 2100,
+   "ko": "노아가 플리가 듣고 싶어 하던 태연의 투 엑스를 부른다",
+   "ja": {
+    "summary": "ノアがPLLIの聴きたがっていたテヨンの「To. X」を歌う",
+    "keywords": [
+     "To. X",
+     "テヨン",
+     "カバー",
+     "歌"
+    ],
+    "queries": [
+     "ノア To. X",
+     "ノア テヨン カバー"
+    ]
+   },
+   "en": {
+    "summary": "Noah sings Taeyeon’s “To. X,” which PLLI had been wanting to hear",
+    "keywords": [
+     "To. X",
+     "Taeyeon",
+     "cover",
+     "song"
+    ],
+    "queries": [
+     "Noah To. X",
+     "Noah Taeyeon cover"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞演唱了PLLI一直很想聽的太妍《To. X》",
+    "keywords": [
+     "To. X",
+     "太妍",
+     "翻唱",
+     "歌"
+    ],
+    "queries": [
+     "諾亞 To. X",
+     "諾亞 太妍 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 2450,
+   "ko": "노아가 아직 실력이 부족하다며 랩을 연습하겠다고 하고 녹음하면서 노래가 늘었다고 한다",
+   "ja": {
+    "summary": "ノアがまだ実力不足だとラップの練習をすると話し、録音しながら歌が上達したと語る",
+    "keywords": [
+     "ラップ練習",
+     "歌練習",
+     "MCノア"
+    ],
+    "queries": [
+     "ノア ラップ練習",
+     "ノア 歌 上達"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he’ll practice rapping since he’s still lacking, and shares how recording helped improve his singing",
+    "keywords": [
+     "rap practice",
+     "singing practice",
+     "MC Noah"
+    ],
+    "queries": [
+     "Noah rap practice",
+     "Noah singing improved"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己實力還不夠會再練習Rap，並表示錄音的過程讓唱歌進步很多",
+    "keywords": [
+     "練Rap",
+     "練唱歌",
+     "MC諾亞"
+    ],
+    "queries": [
+     "諾亞 練Rap",
+     "諾亞 唱歌進步"
+    ]
+   }
+  },
+  {
+   "start": 2658,
+   "ko": "노아가 자기는 귀여움과 거리가 먼데 플리가 계속 귀엽다고 해서 세뇌당하는 것 같다고 한다",
+   "ja": {
+    "summary": "ノアが自分は可愛さとは無縁なのに、PLLIが可愛いと言い続けるので洗脳されそうだと話す",
+    "keywords": [
+     "可愛さ",
+     "洗脳",
+     "PLLI"
+    ],
+    "queries": [
+     "ノア 俺可愛いのか",
+     "ノア 洗脳"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he’s far from cute, yet PLLI calling him cute all the time feels like brainwashing",
+    "keywords": [
+     "cute",
+     "brainwashed",
+     "PLLI"
+    ],
+    "queries": [
+     "Noah am I cute",
+     "Noah brainwashed"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己跟可愛扯不上邊，但PLLI一直說他可愛，感覺快被洗腦了",
+    "keywords": [
+     "可愛",
+     "洗腦",
+     "PLLI"
+    ],
+    "queries": [
+     "諾亞 我可愛嗎",
+     "諾亞 洗腦"
+    ]
+   }
+  },
+  {
+   "start": 2915,
+   "ko": "노아가 노아 궁전에서 파카는 타고 다니고 포징이는 반려 삐약이고 뫄는 간택당했다고 설명한다",
+   "ja": {
+    "summary": "ノアがノア宮殿ではパカに乗って移動し、ポジンイはペットのヒヨコで、ムァは選ばれたと説明する",
+    "keywords": [
+     "ノア宮殿",
+     "パカ",
+     "ポジンイ",
+     "ムァ",
+     "選別"
+    ],
+    "queries": [
+     "ノア宮殿 パカ",
+     "ポジンイ ペットヒヨコ"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains that in Noah’s palace he rides Paka, Pojingi is his pet chick, and Muhmo was chosen by him",
+    "keywords": [
+     "Noah palace",
+     "Paka",
+     "Pojingi",
+     "Muhmo",
+     "chosen"
+    ],
+    "queries": [
+     "Noah palace Paka",
+     "Pojingi pet chick"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋在諾亞宮殿裡他騎著Paka移動，Pojingi是寵物小雞，Mwa是被他選中的",
+    "keywords": [
+     "諾亞宮殿",
+     "Paka",
+     "Pojingi",
+     "Muhmo",
+     "選中"
+    ],
+    "queries": [
+     "諾亞宮殿 Paka",
+     "Pojingi 寵物小雞"
+    ]
+   }
+  },
+  {
+   "start": 3040,
+   "ko": "은호가 노아에게 울프독을 닮았다고 하자 노아가 강아지인지 늑대인지 헷갈려한다",
+   "ja": {
+    "summary": "ウノがノアにウルフドッグに似ていると言うと、ノアが犬なのか狼なのか混乱する",
+    "keywords": [
+     "ウルフドッグ",
+     "そっくり",
+     "Weverse"
+    ],
+    "queries": [
+     "ノア ウルフドッグ",
+     "ウノ ノア ウルフドッグ"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho tells Noah he looks like a wolfdog, Noah gets confused over whether it’s a dog or a wolf",
+    "keywords": [
+     "wolfdog",
+     "lookalike",
+     "Weverse"
+    ],
+    "queries": [
+     "Noah wolfdog",
+     "Eunho Noah wolfdog"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說諾亞長得像狼犬，讓諾亞搞混牠到底是狗還是狼",
+    "keywords": [
+     "狼犬",
+     "撞臉",
+     "Weverse"
+    ],
+    "queries": [
+     "諾亞 狼犬",
+     "銀虎 諾亞 狼犬"
+    ]
+   }
+  },
+  {
+   "start": 3125,
+   "ko": "노아가 은호를 따라 먹은 경양식 돈가스를 격양식이라고 말해서 화난 돈가스라고 놀림받는다",
+   "ja": {
+    "summary": "ノアがウノの真似をして食べた軽洋食トンカツを「激昂食」と言い間違え、怒ったトンカツだといじられる",
+    "keywords": [
+     "軽洋食トンカツ",
+     "激昂食",
+     "言い間違い",
+     "チャムケラーメン"
+    ],
+    "queries": [
+     "ノア 激昂食 トンカツ",
+     "怒ったトンカツ"
+    ]
+   },
+   "en": {
+    "summary": "Noah mispronounces the Western-style pork cutlet he ate after Eunho as “enraged-style” and gets teased about “angry tonkatsu”",
+    "keywords": [
+     "tonkatsu",
+     "mispronunciation",
+     "angry cutlet",
+     "sesame ramen"
+    ],
+    "queries": [
+     "Noah angry tonkatsu",
+     "Noah mispronunciation"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把跟著銀虎吃的「輕洋食豬排」說成「激昂食」，被調侃是生氣的豬排",
+    "keywords": [
+     "輕洋食豬排",
+     "激昂食",
+     "口誤",
+     "芝麻泡麵"
+    ],
+    "queries": [
+     "諾亞 激昂食 豬排",
+     "生氣的豬排"
+    ]
+   }
+  },
+  {
+   "start": 3245,
+   "ko": "노아가 자기가 플리라면 최애는 한노아라고 하고 발음을 놀리는 밤비에게 자격이 없다고 한다",
+   "ja": {
+    "summary": "ノアがもし自分がPLLIなら推しはハン・ノアだと言い、発音をからかうバンビには資格がないと言う",
+    "keywords": [
+     "推し",
+     "発音"
+    ],
+    "queries": [
+     "ノア 推し ハン・ノア",
+     "ノア バンビ 発音 資格"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks himself as his bias if he were a PLLI and tells Bamby he has no right to tease his pronunciation",
+    "keywords": [
+     "bias",
+     "pronunciation"
+    ],
+    "queries": [
+     "Noah bias Han Noah",
+     "Noah Bamby pronunciation"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說如果自己是PLLI，本命一定是韓諾亞，並說斑比沒資格笑他的發音",
+    "keywords": [
+     "本命",
+     "發音"
+    ],
+    "queries": [
+     "諾亞 本命 韓諾亞",
+     "諾亞 斑比 發音 資格"
+    ]
+   }
+  },
+  {
+   "start": 3364,
+   "ko": "노아가 밤비 자랑 때문에 요거트 아이스크림을 먹기 시작했다며 벌집꿀은 종이 씹는 느낌이라고 한다",
+   "ja": {
+    "summary": "ノアがバンビの自慢のせいでヨーグルトアイスを食べ始めたと言い、蜂の巣は紙を噛む感じだと話す",
+    "keywords": [
+     "ヨーグルトアイス",
+     "蜂の巣",
+     "トッピング",
+     "オレオミント"
+    ],
+    "queries": [
+     "ノア ヨーグルトアイス",
+     "ノア 蜂の巣 紙"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he started eating yogurt ice cream because of Bamby bragging, and honeycomb feels like chewing paper",
+    "keywords": [
+     "yogurt ice cream",
+     "honeycomb",
+     "toppings",
+     "Oreo mint"
+    ],
+    "queries": [
+     "Noah yogurt ice cream",
+     "Noah honeycomb paper"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說因為斑比一直炫耀才開始吃優格冰淇淋，並說蜂巢吃起來像在嚼紙",
+    "keywords": [
+     "優格冰淇淋",
+     "蜂巢",
+     "配料",
+     "Oreo薄荷"
+    ],
+    "queries": [
+     "諾亞 優格冰淇淋",
+     "諾亞 蜂巢 紙"
+    ]
+   }
+  },
+  {
+   "start": 3725,
+   "ko": "노아가 젤리를 얼려 먹는 방법을 플리에게 배운다",
+   "ja": {
+    "summary": "ノアがグミを凍らせて食べる方法をPLLIに教わる",
+    "keywords": [
+     "冷凍グミ",
+     "サイダー",
+     "デザート"
+    ],
+    "queries": [
+     "ノア 冷凍グミ",
+     "ノア グミ サイダー"
+    ]
+   },
+   "en": {
+    "summary": "Noah learns from PLLI how to soak gummies in Sprite and freeze them",
+    "keywords": [
+     "frozen gummies",
+     "cider",
+     "dessert"
+    ],
+    "queries": [
+     "Noah frozen gummies",
+     "Noah gummy cider"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞向PLLI學習把軟糖泡汽水後冷凍的吃法",
+    "keywords": [
+     "冷凍軟糖",
+     "汽水",
+     "甜點"
+    ],
+    "queries": [
+     "諾亞 冷凍軟糖",
+     "諾亞 軟糖 汽水"
+    ]
+   }
+  },
+  {
    "start": 3920,
    "ko": "노아가 자기가 했던 이상한 말들을 다시 맞혀 보면서 스스로 심각하다고 놀란다",
    "ja": {
@@ -42,6 +869,629 @@
     "queries": [
      "諾亞語 猜謎",
      "諾亞 胖該胖該"
+    ]
+   }
+  },
+  {
+   "start": 4390,
+   "ko": "노아와 밤비가 나눈 세기세기라는 말의 뜻을 아무도 몰라서 바보들의 대화 같다고 한다",
+   "ja": {
+    "summary": "ノアとバンビが交わした「セギセギ」の意味を誰も知らず、おバカ同士の会話みたいだと話す",
+    "keywords": [
+     "セギセギ",
+     "クオッカ",
+     "ノア語"
+    ],
+    "queries": [
+     "セギセギ",
+     "ノア バンビ おバカ会話"
+    ]
+   },
+   "en": {
+    "summary": "No one knows what “Segi Segi” meant between Noah and Bamby, so Noah jokes it sounds like fools talking",
+    "keywords": [
+     "Segi Segi",
+     "quokka",
+     "Noah language"
+    ],
+    "queries": [
+     "Segi Segi",
+     "Noah Bamby fools talking"
+    ]
+   },
+   "tw": {
+    "summary": "沒有人知道諾亞和斑比說的「世紀世紀」是什麼意思，諾亞笑說簡直像笨蛋的對話",
+    "keywords": [
+     "世紀世紀",
+     "短尾矮袋鼠",
+     "諾亞語"
+    ],
+    "queries": [
+     "世紀世紀",
+     "諾亞 斑比 笨蛋對話"
+    ]
+   }
+  },
+  {
+   "start": 4640,
+   "ko": "노아가 자기는 다 잘해서 얄밉다며 크러쉬의 미워를 부르고 플리가 밉다는 건 좋아서라고 해명한다",
+   "ja": {
+    "summary": "ノアが自分は何でもできて憎たらしいとCrushの「Ego(ミウォ)」を歌い、PLLIが憎いのは好きだからだと弁明する",
+    "keywords": [
+     "ミウォ",
+     "Ego",
+     "Crush",
+     "カバー",
+     "六角形"
+    ],
+    "queries": [
+     "ノア ミウォ",
+     "ノア Crush カバー"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls himself annoyingly perfect and sings Crush’s “Ego,” clarifying he only says he hates PLLI because he likes them",
+    "keywords": [
+     "Ego",
+     "Crush",
+     "cover",
+     "all-rounder"
+    ],
+    "queries": [
+     "Noah Ego",
+     "Noah Crush cover"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己什麼都會太討人厭而唱起Crush的《Ego》，並解釋說討厭PLLI是因為喜歡",
+    "keywords": [
+     "Ego",
+     "Crush",
+     "翻唱",
+     "六邊形"
+    ],
+    "queries": [
+     "諾亞 Ego",
+     "諾亞 Crush 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 4905,
+   "ko": "노아가 자기가 쓰는 립밤을 알려 주며 스틱형이 한 번 바르면 오래간다고 한다",
+   "ja": {
+    "summary": "ノアが使っているリップクリームを教え、スティック型は一度塗れば長持ちすると話す",
+    "keywords": [
+     "リップクリーム",
+     "ロクシタン",
+     "お揃いアイテム"
+    ],
+    "queries": [
+     "ノア リップクリーム",
+     "ノア お揃い"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares his favorite L’Occitane lip balm, saying the stick type lasts a long time after one swipe",
+    "keywords": [
+     "lip balm",
+     "L’Occitane",
+     "matching item"
+    ],
+    "queries": [
+     "Noah lip balm",
+     "Noah L’Occitane"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享自己用的護唇膏，說條狀塗一次可以維持很久",
+    "keywords": [
+     "護唇膏",
+     "歐舒丹",
+     "同款"
+    ],
+    "queries": [
+     "諾亞 護唇膏",
+     "諾亞 同款"
+    ]
+   }
+  },
+  {
+   "start": 5117,
+   "ko": "노아가 선물받은 반클리프 향수를 다시 사려고 매장에 몇 번이나 갔지만 못 샀다고 한다",
+   "ja": {
+    "summary": "ノアがプレゼントされたヴァンクリーフの香水を買い直そうと何度も店に行ったが買えなかったと話す",
+    "keywords": [
+     "香水",
+     "ヴァンクリーフ",
+     "店舗"
+    ],
+    "queries": [
+     "ノア 香水",
+     "ノア ヴァンクリーフ 店舗"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he visited Van Cleef stores several times trying to rebuy a gifted perfume but couldn’t find it",
+    "keywords": [
+     "perfume",
+     "Van Cleef",
+     "store"
+    ],
+    "queries": [
+     "Noah perfume",
+     "Noah Van Cleef store"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說想回購別人送的梵克雅寶香水，去了好幾次門市都沒買到",
+    "keywords": [
+     "香水",
+     "梵克雅寶",
+     "門市"
+    ],
+    "queries": [
+     "諾亞 香水",
+     "諾亞 梵克雅寶 門市"
+    ]
+   }
+  },
+  {
+   "start": 5450,
+   "ko": "노아가 머리를 쓸어 넘기며 향수를 듬뿍 뿌리는 자기만의 방법을 보여 준다",
+   "ja": {
+    "summary": "ノアが髪をかき上げながら香水をたっぷりつける自分流の方法を見せる",
+    "keywords": [
+     "香水のつけ方",
+     "ネクタイ",
+     "髪"
+    ],
+    "queries": [
+     "ノア 香水 つけ方",
+     "ノア 来た 香り"
+    ]
+   },
+   "en": {
+    "summary": "Noah demonstrates his signature way of spraying plenty of perfume while sweeping back his hair",
+    "keywords": [
+     "perfume routine",
+     "tie",
+     "hair"
+    ],
+    "queries": [
+     "Noah perfume spray",
+     "Noah scent routine"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞示範自己撥著頭髮、大量噴灑香水的獨門方法",
+    "keywords": [
+     "噴香水方法",
+     "領帶",
+     "頭髮"
+    ],
+    "queries": [
+     "諾亞 噴香水方法",
+     "諾亞 香味"
+    ]
+   }
+  },
+  {
+   "start": 5530,
+   "ko": "노아가 감기 조심하라며 건조기를 켜라고 했다가 가습기로 고치고 이기찬의 감기를 부른다",
+   "ja": {
+    "summary": "ノアが風邪に気をつけろと言って乾燥機をつけるよう言い間違い、加湿器に訂正してイ・ギチャンの「風邪」を歌う",
+    "keywords": [
+     "乾燥機",
+     "加湿器",
+     "言い間違い",
+     "風邪",
+     "イ・ギチャン"
+    ],
+    "queries": [
+     "ノア 乾燥機 加湿器",
+     "ノア 風邪 カバー"
+    ]
+   },
+   "en": {
+    "summary": "Noah accidentally says to turn on a dryer instead of a humidifier to avoid colds, then sings Lee Ki-chan’s “Cold”",
+    "keywords": [
+     "dryer",
+     "humidifier",
+     "mispronunciation",
+     "Cold",
+     "Lee Ki-chan"
+    ],
+    "queries": [
+     "Noah dryer humidifier",
+     "Noah Cold cover"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提醒大家小心感冒時誤說要開「烘衣機」，趕緊更正為加濕器並演唱李基燦的《感冒》",
+    "keywords": [
+     "烘衣機",
+     "加濕器",
+     "口誤",
+     "感冒",
+     "李基燦"
+    ],
+    "queries": [
+     "諾亞 烘衣機 加濕器",
+     "諾亞 感冒 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 5805,
+   "ko": "노아가 알려 준 립밤이 바로 품절되자 자기가 만들어야겠다고 한다",
+   "ja": {
+    "summary": "ノアが紹介したリップクリームがすぐ売り切れになり、自分で作るしかないと話す",
+    "keywords": [
+     "リップクリーム",
+     "売り切れ",
+     "オリーブヤング"
+    ],
+    "queries": [
+     "ノア リップ 売り切れ",
+     "ノア リップ 作る"
+    ]
+   },
+   "en": {
+    "summary": "When the lip balm Noah recommended sells out right away, he jokes he’ll just have to make his own",
+    "keywords": [
+     "lip balm",
+     "sold out",
+     "Olive Young"
+    ],
+    "queries": [
+     "Noah lip balm sold out",
+     "Noah make lip balm"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞推薦的護唇膏立刻賣到缺貨，讓他笑說乾脆自己做好了",
+    "keywords": [
+     "護唇膏",
+     "缺貨",
+     "Olive Young"
+    ],
+    "queries": [
+     "諾亞 護唇膏 缺貨",
+     "諾亞 自己做護唇膏"
+    ]
+   }
+  },
+  {
+   "start": 5925,
+   "ko": "악마가 된 노아가 귀여운 챌린지를 하는데 동작을 자꾸 까먹어서 금붕어라고 한다",
+   "ja": {
+    "summary": "悪魔になったノアが可愛いチャレンジをするが、振り付けをすぐ忘れて金魚だと話す",
+    "keywords": [
+     "悪魔ノア",
+     "チャレンジ",
+     "金魚",
+     "記憶力"
+    ],
+    "queries": [
+     "悪魔ノア",
+     "ノア 金魚"
+    ]
+   },
+   "en": {
+    "summary": "Devil Noah tries a cute challenge but keeps forgetting the moves, calling himself a goldfish",
+    "keywords": [
+     "devil Noah",
+     "challenge",
+     "goldfish",
+     "memory"
+    ],
+    "queries": [
+     "devil Noah",
+     "Noah goldfish"
+    ]
+   },
+   "tw": {
+    "summary": "變身惡魔的諾亞挑戰可愛舞步，卻一直忘記動作自稱是金魚腦",
+    "keywords": [
+     "惡魔諾亞",
+     "挑戰",
+     "金魚",
+     "記憶力"
+    ],
+    "queries": [
+     "惡魔諾亞",
+     "諾亞 金魚"
+    ]
+   }
+  },
+  {
+   "start": 6377,
+   "ko": "천사가 된 노아가 앙탈 챌린지와 티티를 추면서 금붕어 시험을 통과했다고 한다",
+   "ja": {
+    "summary": "天使になったノアが愛嬌チャレンジと「TT」を踊り、金魚テストに合格したと話す",
+    "keywords": [
+     "天使ノア",
+     "甘えチャレンジ",
+     "TT"
+    ],
+    "queries": [
+     "天使ノア",
+     "ノア 甘えチャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "Angel Noah dances the Overdrive challenge and “TT,” declaring he passed the goldfish memory test",
+    "keywords": [
+     "angel Noah",
+     "cute challenge",
+     "TT"
+    ],
+    "queries": [
+     "angel Noah",
+     "Noah Overdrive challenge"
+    ]
+   },
+   "tw": {
+    "summary": "變身天使的諾亞跳了撒嬌挑戰和《TT》，說自己通過了金魚測試",
+    "keywords": [
+     "天使諾亞",
+     "撒嬌挑戰",
+     "TT"
+    ],
+    "queries": [
+     "天使諾亞",
+     "諾亞 撒嬌挑戰"
+    ]
+   }
+  },
+  {
+   "start": 6642,
+   "ko": "노아가 천사와 악마 중에 고르라고 하며 페노메코의 걘 아니야를 부른다",
+   "ja": {
+    "summary": "ノアが天使と悪魔のどちらがいいか尋ね、PENOMECOの「NO(ケン・アニヤ)」を歌う",
+    "keywords": [
+     "ケンアニヤ",
+     "PENOMECO",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ケンアニヤ",
+     "ノア PENOMECO カバー"
+    ]
+   },
+   "en": {
+    "summary": "Noah asks PLLI to choose between angel and devil and sings PENOMECO’s “He’s Not It”",
+    "keywords": [
+     "PENOMECO",
+     "cover",
+     "angel",
+     "devil"
+    ],
+    "queries": [
+     "Noah PENOMECO cover",
+     "Noah angel devil"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞叫大家在天使與惡魔之間二選一，並演唱PENOMECO的《He’s Not It》",
+    "keywords": [
+     "不是他",
+     "PENOMECO",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 不是他",
+     "諾亞 PENOMECO 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 6920,
+   "ko": "노아가 완벽하지 않으면 긴장하지만 실수하는 모습도 보여 주는 게 인간미라고 말한다",
+   "ja": {
+    "summary": "ノアが完璧でないと緊張するが、失敗する姿を見せるのも人間味だと語る",
+    "keywords": [
+     "緊張",
+     "ミス",
+     "人間味",
+     "心がけ"
+    ],
+    "queries": [
+     "ノア 緊張 ほぐし方",
+     "ノア 人間味"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he gets nervous if unprepared, yet showing mistakes is what makes them human",
+    "keywords": [
+     "nervous",
+     "mistake",
+     "human touch",
+     "mindset"
+    ],
+    "queries": [
+     "Noah nervous routine",
+     "Noah human side"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說沒有做到完美就會緊張，但展現失誤的模樣才是有人情味",
+    "keywords": [
+     "緊張",
+     "失誤",
+     "人情味",
+     "心態"
+    ],
+    "queries": [
+     "諾亞 緩解緊張",
+     "諾亞 人情味"
+    ]
+   }
+  },
+  {
+   "start": 7240,
+   "ko": "노아가 목을 하도 많이 긁어서 성대에 굳은살이 생겼다며 목 관리는 따로 안 한다고 한다",
+   "ja": {
+    "summary": "ノアが声を張りすぎて声帯にタコができたと言い、喉のケアは特にしていないと話す",
+    "keywords": [
+     "喉ケア",
+     "しゃがれ声",
+     "タコ",
+     "声帯"
+    ],
+    "queries": [
+     "ノア 喉ケア",
+     "ノア 声帯 タコ"
+    ]
+   },
+   "en": {
+    "summary": "Noah says his vocal cords grew calluses from raspy singing, so he doesn’t do special throat care",
+    "keywords": [
+     "throat care",
+     "raspy voice",
+     "calluses",
+     "vocal cords"
+    ],
+    "queries": [
+     "Noah throat care",
+     "Noah vocal cord calluses"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說常常用嘶吼唱腔讓聲帶長繭了，平常沒有特別保養喉嚨",
+    "keywords": [
+     "護嗓",
+     "沙啞音",
+     "繭",
+     "聲帶"
+    ],
+    "queries": [
+     "諾亞 護嗓",
+     "諾亞 聲帶長繭"
+    ]
+   }
+  },
+  {
+   "start": 7470,
+   "ko": "노아가 목이 안 쉬는 발성으로 말하다가 하룰라라 노아 같다며 이상하다고 한다",
+   "ja": {
+    "summary": "ノアが喉が枯れない発声で話していて、ハルララノアみたいで変だと話す",
+    "keywords": [
+     "ハルララ",
+     "発声",
+     "ミュージカル"
+    ],
+    "queries": [
+     "ハルララ ノア",
+     "ノア ミュージカル 口調"
+    ]
+   },
+   "en": {
+    "summary": "Speaking in a resonant voice to save his throat, Noah says it sounds weirdly like a musical",
+    "keywords": [
+     "Harulala",
+     "vocalization",
+     "musical"
+    ],
+    "queries": [
+     "Harulala Noah",
+     "Noah musical tone"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用不傷喉嚨的發聲方式說話，笑說感覺像哈魯拉拉諾亞很奇怪",
+    "keywords": [
+     "哈魯拉拉",
+     "發聲",
+     "音樂劇"
+    ],
+    "queries": [
+     "哈魯拉拉 諾亞",
+     "諾亞 音樂劇 語氣"
+    ]
+   }
+  },
+  {
+   "start": 7735,
+   "ko": "노아가 플리를 처음 만난 날이 생각나서 낮은 목소리로 사랑해도 될까요를 부른다",
+   "ja": {
+    "summary": "ノアがPLLIに初めて会った日を思い出し、低い声で「愛してもいいですか」を歌う",
+    "keywords": [
+     "愛してもいいですか",
+     "ユリサンジャ",
+     "低音",
+     "カバー"
+    ],
+    "queries": [
+     "ノア 愛してもいいですか",
+     "ノア 低音"
+    ]
+   },
+   "en": {
+    "summary": "Thinking of the day he first met PLLI, Noah sings “May I Love You?” in a low voice",
+    "keywords": [
+     "May I Love You",
+     "Yurisangja",
+     "low tone",
+     "cover"
+    ],
+    "queries": [
+     "Noah May I Love You",
+     "Noah low voice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞想起初次遇見PLLI的那天，用低沉的嗓音唱起《可以愛你嗎》",
+    "keywords": [
+     "可以愛你嗎",
+     "玻璃箱子",
+     "低音",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 可以愛你嗎",
+     "諾亞 低音"
+    ]
+   }
+  },
+  {
+   "start": 8035,
+   "ko": "노아가 방송 마지막에 향수 이름을 찾아서 네롤리라고 알려 주고 세 개를 사 두겠다고 한다",
+   "ja": {
+    "summary": "ノアが配信の最後に香水の名前を見つけて「ネロリ」と教え、3つ買いだめすると話す",
+    "keywords": [
+     "香水",
+     "ネロリ",
+     "ベテルギウス"
+    ],
+    "queries": [
+     "ノア ネロリ",
+     "ノア 香水 名前"
+    ]
+   },
+   "en": {
+    "summary": "At the end of the live, Noah finds his perfume’s name, “Neroli Amara,” and vows to stock up on three",
+    "keywords": [
+     "perfume",
+     "Neroli Amara",
+     "Betelgeuse"
+    ],
+    "queries": [
+     "Noah Neroli",
+     "Noah perfume name"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在直播最後終於找到香水名稱叫「橙花(Neroli)」，說要一次囤三瓶",
+    "keywords": [
+     "香水",
+     "橙花",
+     "Betelgeuse"
+    ],
+    "queries": [
+     "諾亞 橙花",
+     "諾亞 香水 名字"
     ]
    }
   }

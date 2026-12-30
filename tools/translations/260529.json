@@ -3,6 +3,123 @@
  "date": "2026-05-29",
  "episodes": [
   {
+   "start": 269,
+   "ko": "노아와 은호가 오토튠 방송 리허설을 너무 열심히 하다가 3분 지각했다고 사과한다",
+   "ja": {
+    "summary": "ノアとウノがオートチューン配信のリハを頑張りすぎて3分遅刻したと謝る",
+    "keywords": [
+     "遅刻",
+     "リハ",
+     "オートチューン配信"
+    ],
+    "queries": [
+     "ノア ウノ 3分遅刻",
+     "オートチューン リハ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho apologize for being 3 minutes late after rehearsing too hard for the Auto-Tune live",
+    "keywords": [
+     "late",
+     "rehearsal",
+     "Auto-Tune live"
+    ],
+    "queries": [
+     "Noah Eunho 3 min late",
+     "rehearsal"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎道歉說因為自動調音直播彩排太認真而遲到了3分鐘",
+    "keywords": [
+     "遲到",
+     "彩排",
+     "自動調音直播"
+    ],
+    "queries": [
+     "諾亞 銀虎 遲到3分鐘",
+     "彩排"
+    ]
+   }
+  },
+  {
+   "start": 430,
+   "ko": "오토튠 방송은 처음에 실수로 오토튠이 걸린 사고에서 시작됐다고 한다",
+   "ja": {
+    "summary": "オートチューン配信は最初、誤ってかけてしまったハプニングから始まったと話す",
+    "keywords": [
+     "オートチューン配信",
+     "始まり",
+     "ハプニング"
+    ],
+    "queries": [
+     "オートチューン配信 始まり",
+     "由来"
+    ]
+   },
+   "en": {
+    "summary": "They recall that the Auto-Tune lives originally started from an accidental filter mishap",
+    "keywords": [
+     "Auto-Tune live",
+     "origin",
+     "accident"
+    ],
+    "queries": [
+     "Auto-Tune live origin",
+     "accidental"
+    ]
+   },
+   "tw": {
+    "summary": "他們說自動調音直播最初是因為不小心掛錯效果的意外而開始的",
+    "keywords": [
+     "自動調音直播",
+     "起源",
+     "意外"
+    ],
+    "queries": [
+     "自動調音直播 起源",
+     "意外"
+    ]
+   }
+  },
+  {
+   "start": 480,
+   "ko": "하민과 예준의 오토튠 방송 얘기를 하며 노아가 하민은 어릴 때 홍시를 많이 먹은 것 같다고 한다",
+   "ja": {
+    "summary": "ハミンとイェジュンのオートチューン配信を話題にし、ノアがハミンは昔熟し柿をたくさん食べたみたいだと言う",
+    "keywords": [
+     "オートチューン",
+     "熟し柿"
+    ],
+    "queries": [
+     "ハミン 熟し柿",
+     "ハミン イェジュン オートチューン"
+    ]
+   },
+   "en": {
+    "summary": "Talking about Hamin and Yejun’s Auto-Tune live, Noah jokes Hamin must have eaten lots of soft persimmons as a kid",
+    "keywords": [
+     "Auto-Tune",
+     "persimmon"
+    ],
+    "queries": [
+     "Hamin persimmon joke",
+     "Auto-Tune"
+    ]
+   },
+   "tw": {
+    "summary": "聊到河玟和藝俊的自動調音直播，諾亞笑說河玟小時候一定吃了很多軟柿子",
+    "keywords": [
+     "自動調音",
+     "軟柿子"
+    ],
+    "queries": [
+     "河玟 軟柿子",
+     "自動調音"
+    ]
+   }
+  },
+  {
    "start": 540,
    "ko": "노아가 은호는 본업할 때는 늑대, 나머지 시간은 강아지라서 늑댕이라고 정리한다",
    "ja": {
@@ -46,6 +163,1162 @@
     "queries": [
      "銀虎 狼 小狗",
      "銀虎 小狗"
+    ]
+   }
+  },
+  {
+   "start": 610,
+   "ko": "은호가 생일곡으로 레드 아이를 고른 이유와 예준이 떠오를 수밖에 없었다는 이야기를 한다",
+   "ja": {
+    "summary": "ウノが誕生日曲に「Red Eye」を選んだ理由や、イェジュンを思い出さざるを得なかった話をする",
+    "keywords": [
+     "Red Eye",
+     "誕生日曲"
+    ],
+    "queries": [
+     "ウノ Red Eye 理由",
+     "ウノ Red Eye イェジュン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho explains why he chose “Red Eye” as his birthday cover and jokes he couldn’t help thinking of Yejun",
+    "keywords": [
+     "Red Eye",
+     "birthday song"
+    ],
+    "queries": [
+     "Eunho Red Eye reason",
+     "Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說明生日曲選〈Red Eye〉的原因，笑說很難不聯想到藝俊",
+    "keywords": [
+     "Red Eye",
+     "生日曲"
+    ],
+    "queries": [
+     "銀虎 Red Eye 原因",
+     "藝俊"
+    ]
+   }
+  },
+  {
+   "start": 885,
+   "ko": "은호가 레드 아이는 보고 싶어서 밤 비행기를 끊는 노래라고 설명하고 신혼여행 댓글에 웃었다고 한다",
+   "ja": {
+    "summary": "ウノが「Red Eye」は会いたくて夜行便を取る歌だと説明し、「新婚旅行」コメントに笑ったと話す",
+    "keywords": [
+     "Red Eye",
+     "夜行便",
+     "新婚旅行",
+     "コメント"
+    ],
+    "queries": [
+     "ウノ 新婚旅行 コメント",
+     "Red Eye 歌詞"
+    ]
+   },
+   "en": {
+    "summary": "Eunho explains “Red Eye” is about taking an overnight flight to see someone, laughing at a fan’s honeymoon comment",
+    "keywords": [
+     "Red Eye",
+     "overnight flight",
+     "honeymoon"
+    ],
+    "queries": [
+     "Eunho honeymoon comment",
+     "Red Eye lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋〈Red Eye〉是太想念對方而搭紅眼班機的歌，還被「新婚旅行」留言逗笑",
+    "keywords": [
+     "Red Eye",
+     "紅眼班機",
+     "新婚旅行",
+     "留言"
+    ],
+    "queries": [
+     "銀虎 新婚旅行 留言",
+     "Red Eye 歌詞"
+    ]
+   }
+  },
+  {
+   "start": 985,
+   "ko": "하민이 베이비 돈 크라이 연습을 진두지휘하며 백현 애드립을 자기가 하겠다고 했다고 은호가 전한다",
+   "ja": {
+    "summary": "ハミンが「Baby Don’t Cry」の練習を陣頭指揮し、ベクヒョンのアドリブを自分がやると言ったとウノが伝える",
+    "keywords": [
+     "Baby Don’t Cry",
+     "陣頭指揮",
+     "アドリブ",
+     "練習"
+    ],
+    "queries": [
+     "ハミン 陣頭指揮",
+     "ハミン ベクヒョン アドリブ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Hamin directed the “Baby Don’t Cry” practice and claimed Baekhyun’s ad-lib part for himself",
+    "keywords": [
+     "Baby Don’t Cry",
+     "directing",
+     "ad-lib"
+    ],
+    "queries": [
+     "Hamin Baekhyun adlib",
+     "directing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說河玟親自指揮〈Baby Don’t Cry〉練習，還搶著要唱伯賢的即興高音",
+    "keywords": [
+     "Baby Don’t Cry",
+     "指揮",
+     "即興",
+     "練習"
+    ],
+    "queries": [
+     "河玟 指揮練習",
+     "河玟 伯賢高音"
+    ]
+   }
+  },
+  {
+   "start": 1105,
+   "ko": "노아가 예밤하 방송에 숨어 있다가 달려가 밤비와 하민을 기절 직전까지 놀래킨 뒷이야기를 한다",
+   "ja": {
+    "summary": "ノアがイェバンハの配信に隠れて走り込み、バンビとハミンを気絶寸前まで驚かせた裏話を語る",
+    "keywords": [
+     "ドッキリ",
+     "イェバンハ",
+     "裏話"
+    ],
+    "queries": [
+     "ノア イェバンハ ドッキリ",
+     "ノア 裏話"
+    ]
+   },
+   "en": {
+    "summary": "Noah shares behind-the-scenes of hiding on YeBamHa’s live and scaring Bamby and Hamin half to death",
+    "keywords": [
+     "prank",
+     "YeBamHa",
+     "behind the scenes"
+    ],
+    "queries": [
+     "Noah YeBamHa prank",
+     "scare story"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享躲在藝斑河直播裡衝出來，把斑比和河玟嚇到快暈倒的幕後故事",
+    "keywords": [
+     "嚇人",
+     "藝斑河",
+     "幕後"
+    ],
+    "queries": [
+     "諾亞 藝斑河 嚇人",
+     "幕後"
+    ]
+   }
+  },
+  {
+   "start": 1325,
+   "ko": "하민이 같이 부르고 싶던 노래를 노아가 생일곡으로 혼자 불러서 서운해했다고 한다",
+   "ja": {
+    "summary": "一緒に歌いたかった曲をノアが誕生日曲で1人で歌ってしまい、ハミンが寂しがっていたと話す",
+    "keywords": [
+     "When I Was Your Man",
+     "誕生日曲",
+     "寂しい"
+    ],
+    "queries": [
+     "ノア ハミン When I Was Your Man",
+     "ハミン 寂しい"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Hamin was sulky because Noah sang a song they wanted to duet alone as his birthday cover",
+    "keywords": [
+     "When I Was Your Man",
+     "birthday song",
+     "sulky"
+    ],
+    "queries": [
+     "Noah Hamin duet",
+     "birthday cover"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說河玟想一起合唱的歌被他拿去當生日曲獨唱，讓河玟覺得很可惜",
+    "keywords": [
+     "When I Was Your Man",
+     "生日曲",
+     "可惜"
+    ],
+    "queries": [
+     "諾亞 河玟 合唱",
+     "生日曲"
+    ]
+   }
+  },
+  {
+   "start": 1390,
+   "ko": "방송 중에 은호가 코피가 나서 코를 지져야 하나 이야기하고 노아가 병원에 꼭 가라고 한다",
+   "ja": {
+    "summary": "配信中にウノが鼻血を出し、粘膜を焼くべきか相談するウノにノアが病院へ行けと勧める",
+    "keywords": [
+     "鼻血",
+     "レーザー",
+     "病院",
+     "乾燥"
+    ],
+    "queries": [
+     "ウノ 鼻血",
+     "ウノ 鼻 焼く"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gets a nosebleed mid-live and wonders if he needs cauterization, prompting Noah to urge him to see a doctor",
+    "keywords": [
+     "nosebleed",
+     "laser",
+     "hospital",
+     "dry"
+    ],
+    "queries": [
+     "Eunho nosebleed live",
+     "Noah doctor"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎直播中流鼻血並猶豫要不要電燒，諾亞叮嚀他一定要去看醫生",
+    "keywords": [
+     "流鼻血",
+     "雷射",
+     "醫院",
+     "乾燥"
+    ],
+    "queries": [
+     "銀虎 直播流鼻血",
+     "諾亞 醫生"
+    ]
+   }
+  },
+  {
+   "start": 1725,
+   "ko": "사진을 보고 어떤 방송인지 맞히는 기억력 테스트에서 노아가 자신만만해한다",
+   "ja": {
+    "summary": "写真を見てどの配信か当てる記憶力テストで、ノアが自信満々な様子を見せる",
+    "keywords": [
+     "記憶力テスト",
+     "写真クイズ"
+    ],
+    "queries": [
+     "ノア 記憶力テスト",
+     "ノア ウノ 記憶力"
+    ]
+   },
+   "en": {
+    "summary": "In a photo memory quiz guessing past broadcasts, Noah shows off his confidence",
+    "keywords": [
+     "memory quiz",
+     "photo quiz"
+    ],
+    "queries": [
+     "Noah memory quiz",
+     "confident"
+    ]
+   },
+   "tw": {
+    "summary": "在看照片猜哪場直播的記憶力測驗中，諾亞顯得信心滿滿",
+    "keywords": [
+     "記憶力測驗",
+     "照片問答"
+    ],
+    "queries": [
+     "諾亞 記憶力測驗",
+     "信心滿滿"
+    ]
+   }
+  },
+  {
+   "start": 1850,
+   "ko": "은호의 생일을 23일이라고 틀린 노아와 멤버 생일을 모르는 은호가 서로 심각하다고 한다",
+   "ja": {
+    "summary": "ウノの誕生日を23日と間違えたノアとメンバーの誕生日を知らないウノが、お互い深刻だと言い合う",
+    "keywords": [
+     "誕生日クイズ",
+     "メンバー誕生日",
+     "不正解"
+    ],
+    "queries": [
+     "ノア ウノ 誕生日 間違い",
+     "ウノ 誕生日"
+    ]
+   },
+   "en": {
+    "summary": "Noah gets Eunho’s birthday wrong as the 23rd and Eunho forgets members’ birthdays, calling each other hopeless",
+    "keywords": [
+     "birthday quiz",
+     "member birthday",
+     "wrong"
+    ],
+    "queries": [
+     "Noah Eunho birthday wrong",
+     "quiz"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把銀虎生日記成23號，銀虎也忘記成員生日，兩人互相吐槽很嚴重",
+    "keywords": [
+     "生日問答",
+     "成員生日",
+     "答錯"
+    ],
+    "queries": [
+     "諾亞 銀虎 生日答錯",
+     "成員生日"
+    ]
+   }
+  },
+  {
+   "start": 2200,
+   "ko": "노아가 자기가 그린 그림을 못 알아보고 이건 그림이 아니라 실수라고 우긴다",
+   "ja": {
+    "summary": "ノアが自分の描いた絵に気づかず、「これは絵じゃなくてミスだ」と言い張る",
+    "keywords": [
+     "絵",
+     "記憶力テスト",
+     "ミス"
+    ],
+    "queries": [
+     "ノア 自分の絵 気づかない",
+     "ノア 絵 ミス"
+    ]
+   },
+   "en": {
+    "summary": "Noah fails to recognize his own drawing and stubbornly insists it isn’t a drawing, just a mistake",
+    "keywords": [
+     "drawing",
+     "memory quiz",
+     "mistake"
+    ],
+    "queries": [
+     "Noah own drawing",
+     "mistake excuse"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞沒認出自己畫的畫，還硬凹說那不是畫只是失誤",
+    "keywords": [
+     "畫作",
+     "記憶力測驗",
+     "失誤"
+    ],
+    "queries": [
+     "諾亞 沒認出自己的畫",
+     "失誤"
+    ]
+   }
+  },
+  {
+   "start": 2290,
+   "ko": "노아가 멤버들 그림 실력을 비교하면서 자기는 타고났고 밤비는 시간을 많이 쏟는다고 한다",
+   "ja": {
+    "summary": "ノアがメンバーの画力を比べながら、自分は天才肌でバンビは時間をかけるタイプだと言う",
+    "keywords": [
+     "画力",
+     "比較",
+     "自慢"
+    ],
+    "queries": [
+     "ノア 画力",
+     "ノア バンビ 絵"
+    ]
+   },
+   "en": {
+    "summary": "Comparing drawing skills, Noah claims he’s naturally talented while Bamby just pours lots of time into it",
+    "keywords": [
+     "drawing skill",
+     "compare",
+     "boast"
+    ],
+    "queries": [
+     "Noah drawing skill",
+     "Bamby art"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞比較成員畫功，說自己是天賦型而斑比是花時間型的",
+    "keywords": [
+     "畫功",
+     "比較",
+     "自誇"
+    ],
+    "queries": [
+     "諾亞 畫功",
+     "諾亞 斑比 畫畫"
+    ]
+   }
+  },
+  {
+   "start": 2590,
+   "ko": "밤비의 게임 닉네임 캡틴봉비를 비웃다가 플리가 지어 준 이름이라는 걸 알고 급히 칭찬한다",
+   "ja": {
+    "summary": "バンビのゲーム名「キャプテンボンビ」を笑っていたが、PLLIが付けた名前だと知って急に褒め出す",
+    "keywords": [
+     "キャプテンボンビ",
+     "メイプル",
+     "ニックネーム",
+     "手のひら返し"
+    ],
+    "queries": [
+     "ノア ウノ キャプテンボンビ",
+     "バンビ ニックネーム"
+    ]
+   },
+   "en": {
+    "summary": "They laugh at Bamby’s MapleStory nickname “Captain Bongbi” until learning PLLI named it, immediately praising it",
+    "keywords": [
+     "Captain Bongbi",
+     "MapleStory",
+     "nickname"
+    ],
+    "queries": [
+     "Noah Eunho Captain Bongbi",
+     "PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "原本嘲笑斑比的楓之谷暱稱「隊長斑比」，得知是PLLI取的後立刻改口猛誇",
+    "keywords": [
+     "隊長斑比",
+     "楓之谷",
+     "暱稱",
+     "態度大轉變"
+    ],
+    "queries": [
+     "諾亞 銀虎 隊長斑比",
+     "斑比 暱稱"
+    ]
+   }
+  },
+  {
+   "start": 2890,
+   "ko": "은호의 다마고치가 14살이 됐는데 노아는 2주 만에 유물이 될 줄 알았다고 한다",
+   "ja": {
+    "summary": "ウノのたまごっちが14歳になったが、ノアが2週間で遺物になると予言通りだと言う",
+    "keywords": [
+     "たまごっち",
+     "遺物",
+     "予言"
+    ],
+    "queries": [
+     "ウノ たまごっち",
+     "ノア たまごっち 遺物"
+    ]
+   },
+   "en": {
+    "summary": "After Eunho’s Tamagotchi passes away around age 14, Noah boasts his two-week relic prediction came true",
+    "keywords": [
+     "Tamagotchi",
+     "relic",
+     "prediction"
+    ],
+    "queries": [
+     "Eunho Tamagotchi",
+     "Noah prediction"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎的塔麻可吉到14歲就離開了，諾亞得意說果然兩週就變遺物",
+    "keywords": [
+     "塔麻可吉",
+     "遺物",
+     "預言"
+    ],
+    "queries": [
+     "銀虎 塔麻可吉",
+     "諾亞 預言"
+    ]
+   }
+  },
+  {
+   "start": 2950,
+   "ko": "노아 아버지가 홈쇼핑에서 승마 운동 기구를 샀다가 고대 유물이 돼서 노아 동생이 놀린 이야기",
+   "ja": {
+    "summary": "ノアの父が通販で乗馬マシンを買って古代の遺物になり、ノアの弟がからかった話を語る",
+    "keywords": [
+     "通販",
+     "乗馬マシン",
+     "父",
+     "弟",
+     "古代の遺物"
+    ],
+    "queries": [
+     "ノア 父 通販",
+     "ノア 古代の遺物"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls his dad buying a horse-riding fitness machine on TV shopping and his younger brother calling it an ancient relic",
+    "keywords": [
+     "TV shopping",
+     "fitness machine",
+     "dad",
+     "brother"
+    ],
+    "queries": [
+     "Noah dad shopping",
+     "ancient relic"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說爸爸曾在電視購物買騎馬機後來變成古代遺物，還被弟弟吐槽",
+    "keywords": [
+     "電視購物",
+     "騎馬機",
+     "爸爸",
+     "弟弟",
+     "古代遺物"
+    ],
+    "queries": [
+     "諾亞 爸爸 電視購物",
+     "古代遺物"
+    ]
+   }
+  },
+  {
+   "start": 3220,
+   "ko": "노아가 운동을 일주일 쉰 밤비에게 몸이 꺼졌다고 하자 밤비가 다음 날부터 다시 운동을 시작한다",
+   "ja": {
+    "summary": "ノアが筋トレを1週間休んだバンビに「体が萎んだ」と言い、バンビが翌日からまた始めると話す",
+    "keywords": [
+     "筋トレ",
+     "筋分解"
+    ],
+    "queries": [
+     "ノア バンビ 筋トレ小言",
+     "バンビ 萎んだ"
+    ]
+   },
+   "en": {
+    "summary": "After Noah tells Bamby he shrank during a week off from working out, Bamby immediately resumes hitting the gym",
+    "keywords": [
+     "workout",
+     "muscle loss"
+    ],
+    "queries": [
+     "Noah Bamby shrank",
+     "resume gym"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞對休息一週的斑比說身材縮水了，斑比隔天就默默重回健身房",
+    "keywords": [
+     "健身",
+     "掉肌肉"
+    ],
+    "queries": [
+     "諾亞 斑比 身材縮水",
+     "重回健身"
+    ]
+   }
+  },
+  {
+   "start": 3305,
+   "ko": "노아와 은호가 푸시업은 하루에 20개씩 5세트로 시작하고 무리하지 말라고 한다",
+   "ja": {
+    "summary": "ノアとウノが腕立て伏せは1日20回を5セットから始め、無理はするなとアドバイスする",
+    "keywords": [
+     "腕立て伏せ",
+     "トレーニング",
+     "無理禁物"
+    ],
+    "queries": [
+     "ノア 腕立て伏せ",
+     "ウノ 腕立て伏せ 100回"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho advise starting push-ups with 5 sets of 20 a day and not overdoing it",
+    "keywords": [
+     "push-ups",
+     "workout tip",
+     "pace yourself"
+    ],
+    "queries": [
+     "Noah pushups",
+     "Eunho 100 pushups"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎建議伏地挺身從一天20下做5組開始，不要太勉強",
+    "keywords": [
+     "伏地挺身",
+     "健身法",
+     "不要勉強"
+    ],
+    "queries": [
+     "諾亞 伏地挺身",
+     "銀虎 100下"
+    ]
+   }
+  },
+  {
+   "start": 3490,
+   "ko": "예준이 추천한 용각산을 노아가 먹자마자 목이 풀렸다고 하고 은호는 위약 효과를 의심했다",
+   "ja": {
+    "summary": "イェジュンおすすめの龍角散をノアが食べたらすぐ喉が楽になったと言い、ウノは偽薬効果を疑う",
+    "keywords": [
+     "龍角散",
+     "喉ケア",
+     "偽薬効果"
+    ],
+    "queries": [
+     "ノア 龍角散 おすすめ",
+     "龍角散 偽薬効果"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Yejun’s recommended Ryukakusan immediately soothed his throat, though Eunho suspects the placebo effect",
+    "keywords": [
+     "Ryukakusan",
+     "throat care",
+     "placebo"
+    ],
+    "queries": [
+     "Noah Ryukakusan",
+     "Yejun rec"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說吃了藝俊推薦的龍角散喉嚨馬上去痰舒服多了，銀虎則懷疑是安慰劑效應",
+    "keywords": [
+     "龍角散",
+     "護喉",
+     "安慰劑效應"
+    ],
+    "queries": [
+     "諾亞 龍角散",
+     "藝俊推薦"
+    ]
+   }
+  },
+  {
+   "start": 3637,
+   "ko": "은호와 노아가 목을 풀려고 크러쉬의 우아해를 오토튠으로 부른다",
+   "ja": {
+    "summary": "ウノとノアが喉を慣らすため、Crushの「Woo Ah」をオートチューンで歌う",
+    "keywords": [
+     "Woo Ah",
+     "Crush",
+     "オートチューン",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ウノ Woo Ah",
+     "ノライン Woo Ah"
+    ]
+   },
+   "en": {
+    "summary": "To warm up their voices, Eunho and Noah cover Crush’s “Woo Ah” with Auto-Tune",
+    "keywords": [
+     "Woo Ah",
+     "Crush",
+     "Auto-Tune",
+     "cover"
+    ],
+    "queries": [
+     "Noah Eunho Woo Ah",
+     "Crush cover"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞為了開嗓，用自動調音翻唱Crush的〈Woo Ah〉",
+    "keywords": [
+     "Woo Ah",
+     "Crush",
+     "自動調音",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 銀虎 Woo Ah",
+     "諾line 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 3900,
+   "ko": "노아가 200번 넘게 들었다는 애쉬 아일랜드의 멜로디를 은호와 오토튠으로 부른다",
+   "ja": {
+    "summary": "ノアが200回以上聴いたというASH ISLANDの「Melody」をウノとオートチューンで歌う",
+    "keywords": [
+     "Melody",
+     "ASH ISLAND",
+     "オートチューン",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ウノ Melody",
+     "ノライン Melody"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho cover ASH ISLAND’s “Melody” with Auto-Tune, which Noah listened to over 200 times",
+    "keywords": [
+     "Melody",
+     "ASH ISLAND",
+     "Auto-Tune",
+     "cover"
+    ],
+    "queries": [
+     "Noah Eunho Melody",
+     "200 times"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎用自動調音翻唱了諾亞聽了超過200遍的ASH ISLAND〈Melody〉",
+    "keywords": [
+     "Melody",
+     "ASH ISLAND",
+     "自動調音",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 銀虎 Melody",
+     "聽200遍"
+    ]
+   }
+  },
+  {
+   "start": 4320,
+   "ko": "노아와 은호가 Moonwalkin'을 부르고 은호가 들어가는 부분을 놓쳐 아쉬워하며 다시 부른다",
+   "ja": {
+    "summary": "ノアとウノが「Moonwalkin’」を歌い、ウノが入りを逃して悔しがりながらもう一度歌う",
+    "keywords": [
+     "Moonwalkin",
+     "LNGSHOT",
+     "オートチューン",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ウノ Moonwalkin",
+     "ウノ 歌い直し"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho sing “Moonwalkin’,” with Eunho regretting a missed cue and wanting to redo it",
+    "keywords": [
+     "Moonwalkin",
+     "LNGSHOT",
+     "Auto-Tune",
+     "cover"
+    ],
+    "queries": [
+     "Noah Eunho Moonwalkin",
+     "missed cue"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎唱〈Moonwalkin’〉，銀虎錯過進拍點懊惱地想再唱一次",
+    "keywords": [
+     "Moonwalkin",
+     "LNGSHOT",
+     "自動調音",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 銀虎 Moonwalkin",
+     "銀虎 重唱"
+    ]
+   }
+  },
+  {
+   "start": 4640,
+   "ko": "노아와 은호가 저스틴 비버와 더 키드 라로이의 스테이를 오토튠으로 부른다",
+   "ja": {
+    "summary": "ノアとウノがザ・キッド・ラロイ＆ジャスティン・ビーバーの「STAY」をオートチューンで歌う",
+    "keywords": [
+     "STAY",
+     "ジャスティンビーバー",
+     "オートチューン",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ウノ STAY",
+     "ノライン STAY"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho cover The Kid LAROI and Justin Bieber’s “STAY” with Auto-Tune",
+    "keywords": [
+     "STAY",
+     "Justin Bieber",
+     "Auto-Tune",
+     "cover"
+    ],
+    "queries": [
+     "Noah Eunho STAY",
+     "Auto-Tune"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎用自動調音翻唱The Kid LAROI與小賈斯汀的〈STAY〉",
+    "keywords": [
+     "STAY",
+     "小賈斯汀",
+     "自動調音",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 銀虎 STAY",
+     "諾line STAY"
+    ]
+   }
+  },
+  {
+   "start": 4855,
+   "ko": "노아가 생일 방송 때 목이 떠서 아쉬웠던 앤 줄라이를 은호와 다시 부른다",
+   "ja": {
+    "summary": "ノアが誕生日配信で喉が不調で悔しかった「And July」をウノと再び歌う",
+    "keywords": [
+     "And July",
+     "Heize",
+     "オートチューン",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ウノ And July",
+     "ノライン And July"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho cover Heize’s “And July,” a song Noah regretted due to throat issues on his birthday live",
+    "keywords": [
+     "And July",
+     "Heize",
+     "Auto-Tune",
+     "cover"
+    ],
+    "queries": [
+     "Noah Eunho And July",
+     "redo"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎合唱〈And July〉，彌補諾亞在生日直播時嗓子狀況不好的遺憾",
+    "keywords": [
+     "And July",
+     "Heize",
+     "自動調音",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 銀虎 And July",
+     "彌補遺憾"
+    ]
+   }
+  },
+  {
+   "start": 5200,
+   "ko": "은호가 저스틴 비버의 쏘리를 오토튠으로 부르며 영어로 플러팅한다",
+   "ja": {
+    "summary": "ウノがジャスティン・ビーバーの「Sorry」をオートチューンで歌いながら英語で口説き文句する",
+    "keywords": [
+     "Sorry",
+     "ジャスティンビーバー",
+     "口説き文句",
+     "カバー"
+    ],
+    "queries": [
+     "ウノ Sorry",
+     "ウノ 口説き文句"
+    ]
+   },
+   "en": {
+    "summary": "Eunho covers Justin Bieber’s “Sorry” with Auto-Tune while flirting in English",
+    "keywords": [
+     "Sorry",
+     "Justin Bieber",
+     "flirting",
+     "cover"
+    ],
+    "queries": [
+     "Eunho Sorry cover",
+     "English flirting"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎用自動調音翻唱小賈斯汀的〈Sorry〉，還順便用英文撩人",
+    "keywords": [
+     "Sorry",
+     "小賈斯汀",
+     "撩人",
+     "翻唱"
+    ],
+    "queries": [
+     "銀虎 Sorry",
+     "英文撩人"
+    ]
+   }
+  },
+  {
+   "start": 5480,
+   "ko": "노아가 요즘 매일 듣는 세이 마이 네임을 부르고 다시 알앤비 연습을 한다고 한다",
+   "ja": {
+    "summary": "ノアが最近毎日聴いている「SAY MY NAME」を歌い、またR&Bを練習していると話す",
+    "keywords": [
+     "SAY MY NAME",
+     "DIMO REX",
+     "R&B",
+     "カバー"
+    ],
+    "queries": [
+     "ノア SAY MY NAME",
+     "ノア R&B 練習"
+    ]
+   },
+   "en": {
+    "summary": "Noah sings “SAY MY NAME” by DIMO REX, sharing he’s been listening to and practicing R&B again lately",
+    "keywords": [
+     "SAY MY NAME",
+     "DIMO REX",
+     "R&B",
+     "cover"
+    ],
+    "queries": [
+     "Noah SAY MY NAME",
+     "R&B practice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞翻唱最近每天聽的〈SAY MY NAME〉，並說最近重新開始練習R&B",
+    "keywords": [
+     "SAY MY NAME",
+     "DIMO REX",
+     "R&B",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 SAY MY NAME",
+     "練習R&B"
+    ]
+   }
+  },
+  {
+   "start": 5950,
+   "ko": "은호와 노아가 걘 아니야를 부르다가 은호가 마이크를 던지고 노아가 퍼포먼스를 보여 준다",
+   "ja": {
+    "summary": "ウノとノアが「He’s Not It」を歌い、ウノがマイクを投げノアがパフォーマンスを見せる",
+    "keywords": [
+     "He’s Not It",
+     "ZICO",
+     "PENOMECO",
+     "マイク"
+    ],
+    "queries": [
+     "ウノ マイク投げ",
+     "ノア パフォーマンス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Noah perform Zico and Penomeco’s “He’s Not It,” with Eunho tossing his mic and Noah putting on a show",
+    "keywords": [
+     "Zico",
+     "Penomeco",
+     "mic toss",
+     "cover"
+    ],
+    "queries": [
+     "Eunho mic drop",
+     "Noah performance"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和諾亞表演ZICO與PENOMECO的《He’s Not It》，銀虎丟麥克風而諾亞大秀舞台",
+    "keywords": [
+     "ZICO",
+     "PENOMECO",
+     "丟麥克風",
+     "翻唱"
+    ],
+    "queries": [
+     "銀虎 丟麥克風",
+     "諾亞 表演"
+    ]
+   }
+  },
+  {
+   "start": 6470,
+   "ko": "노아와 은호가 허리춤을 가사가 기억 안 나는 채로 프리스타일로 부른다",
+   "ja": {
+    "summary": "ノアとウノが歌詞を覚えていないまま「腰回り 」をフリースタイルで歌う",
+    "keywords": [
+     "腰回り",
+     "OVAN",
+     "フリースタイル",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ウノ フリースタイル",
+     "OVAN カバー"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho freestyle their way through OVAN’s song without remembering the lyrics",
+    "keywords": [
+     "OVAN",
+     "freestyle",
+     "cover"
+    ],
+    "queries": [
+     "Noah Eunho freestyle",
+     "forgot lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎在沒記住歌詞的情況下，用即興方式唱完OVAN的歌",
+    "keywords": [
+     "OVAN",
+     "即興",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 銀虎 即興",
+     "忘詞"
+    ]
+   }
+  },
+  {
+   "start": 6760,
+   "ko": "노아와 은호가 크러쉬의 미워를 앵콜로 부르며 2절은 프리스타일로 하겠다고 한다",
+   "ja": {
+    "summary": "ノアとウノがCrushの「Ego 」をアンコールで歌い、2番はフリースタイルにすると言う",
+    "keywords": [
+     "Ego",
+     "Crush",
+     "アンコール",
+     "カバー"
+    ],
+    "queries": [
+     "ノア ウノ Crush Ego",
+     "アンコール"
+    ]
+   },
+   "en": {
+    "summary": "For an encore, Noah and Eunho cover Crush’s “Ego,” promising to freestyle the second verse",
+    "keywords": [
+     "Ego",
+     "Crush",
+     "encore",
+     "cover"
+    ],
+    "queries": [
+     "Noah Eunho Crush Ego",
+     "encore"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎安可翻唱Crush的〈Ego〉，說第二段要自由發揮",
+    "keywords": [
+     "Ego",
+     "Crush",
+     "安可",
+     "翻唱"
+    ],
+    "queries": [
+     "諾亞 銀虎 Ego",
+     "安可"
+    ]
+   }
+  },
+  {
+   "start": 7180,
+   "ko": "노래를 부를수록 목이 풀리자 노아와 은호가 용각산 파워라며 광고를 기다린다",
+   "ja": {
+    "summary": "歌うほど喉が楽になり、ノアとウノが「龍角散パワーだ」と言ってCMを待ち望む",
+    "keywords": [
+     "龍角散",
+     "CM",
+     "喉ケア"
+    ],
+    "queries": [
+     "龍角散パワー",
+     "ノア ウノ 龍角散 CM"
+    ]
+   },
+   "en": {
+    "summary": "As their throats loosen up while singing, Noah and Eunho credit “Ryukakusan power” and hope for a commercial deal",
+    "keywords": [
+     "Ryukakusan",
+     "ad",
+     "throat care"
+    ],
+    "queries": [
+     "Ryukakusan power",
+     "ad deal"
+    ]
+   },
+   "tw": {
+    "summary": "越唱嗓子越開，諾亞和銀虎直呼「龍角散威力」還喊話等待廣告邀約",
+    "keywords": [
+     "龍角散",
+     "廣告",
+     "護喉"
+    ],
+    "queries": [
+     "龍角散威力",
+     "諾亞 銀虎 廣告"
+    ]
+   }
+  },
+  {
+   "start": 7290,
+   "ko": "지각했으니 두 곡을 더 하자며 문워킹과 멜로디를 앵콜로 부르고 방송을 마친다",
+   "ja": {
+    "summary": "遅刻したから2曲多くやろうと、「Moonwalkin’」と「Melody」をアンコールで歌い配信を終える",
+    "keywords": [
+     "アンコール",
+     "Melody",
+     "Moonwalkin",
+     "締め"
+    ],
+    "queries": [
+     "オートチューン配信 アンコール",
+     "ノライン"
+    ]
+   },
+   "en": {
+    "summary": "Since they were late, they do both “Moonwalkin’” and “Melody” as encores before wrapping up the stream",
+    "keywords": [
+     "encore",
+     "Melody",
+     "Moonwalkin",
+     "ending"
+    ],
+    "queries": [
+     "Noah Eunho encore",
+     "two songs"
+    ]
+   },
+   "tw": {
+    "summary": "因為遲到了所以決定多唱兩首，安可了〈Moonwalkin’〉和〈Melody〉結束直播",
+    "keywords": [
+     "安可",
+     "Melody",
+     "Moonwalkin",
+     "結尾"
+    ],
+    "queries": [
+     "諾亞 銀虎 安可",
+     "兩首歌"
     ]
    }
   }

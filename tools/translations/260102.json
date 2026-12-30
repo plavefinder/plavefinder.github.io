@@ -3,6 +3,1412 @@
  "date": "2026-01-02",
  "episodes": [
   {
+   "start": 268,
+   "ko": "2026년 말띠 해를 맞아 밤비가 자신을 양띠와 사슴띠라고 했다가 말띠라고 번복해 멤버들에게 놀림을 받는다",
+   "ja": {
+    "summary": "2026年の午年を迎え、バンビが自分を未年と鹿年と言った後に午年と言い直しメンバーにからかわれる",
+    "keywords": [
+     "午年",
+     "未年",
+     "鹿年",
+     "丙午年"
+    ],
+    "queries": [
+     "バンビ 鹿年 未年",
+     "バンビ 午年"
+    ]
+   },
+   "en": {
+    "summary": "For the 2026 Year of the Horse, Bamby claims to be born in the Year of the Sheep and Deer before correcting it to Horse, getting teased by the members",
+    "keywords": [
+     "Year of the Horse",
+     "sheep",
+     "deer",
+     "2026"
+    ],
+    "queries": [
+     "Bamby deer zodiac",
+     "Bamby sheep zodiac"
+    ]
+   },
+   "tw": {
+    "summary": "迎接2026馬年，斑比先說自己屬羊和屬鹿，之後才改口屬馬，被成員們嘲笑",
+    "keywords": [
+     "馬年",
+     "羊年",
+     "鹿年",
+     "丙午年"
+    ],
+    "queries": [
+     "斑比 鹿年 羊年",
+     "斑比 馬年"
+    ]
+   }
+  },
+  {
+   "start": 361,
+   "ko": "새해 첫날 10분 미만으로 사랑하는 사람들에게 연락했고 단톡방에서 노아의 사랑한다는 말에 요구르트 드립을 치려 했다고 한다",
+   "ja": {
+    "summary": "元日に10分未満で愛する人に連絡し、グループチャットでノアの「愛してる」にヨーグルトのボケをかまそうとしたと話す",
+    "keywords": [
+     "新年連絡",
+     "グループチャット",
+     "ヨーグルト",
+     "VVIP"
+    ],
+    "queries": [
+     "ウノ ヨーグルト",
+     "ウノ 新年連絡 10分"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he spent under 10 minutes messaging loved ones on New Year’s and almost joked about yogurt drink after Noah wrote “I love you” in the group chat",
+    "keywords": [
+     "New Year message",
+     "group chat",
+     "yogurt drink",
+     "VVIP"
+    ],
+    "queries": [
+     "Eunho yogurt drink",
+     "Eunho New Year 10min"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說元旦只花了不到10分鐘聯絡摯愛的人，原本還想在諾亞於群組說愛大家後接優酪乳哏",
+    "keywords": [
+     "新年聯絡",
+     "群組",
+     "優酪乳",
+     "VVIP"
+    ],
+    "queries": [
+     "銀虎 優酪乳",
+     "銀虎 新年聯絡 10分"
+    ]
+   }
+  },
+  {
+   "start": 447,
+   "ko": "예준이 새해와 명절에는 PC로 사촌들과 지인들에게 카톡과 전화를 다 돌린다고 하자 멤버들이 스케줄 같다며 놀란다",
+   "ja": {
+    "summary": "イェジュンが新年や名節にPCでいとこや知人へカカオトークと電話を全部かけると話し、メンバーがスケジュールみたいだと驚く",
+    "keywords": [
+     "PCカカオトーク",
+     "いとこ電話",
+     "1等新郎候補",
+     "新年挨拶"
+    ],
+    "queries": [
+     "イェジュン PCカカオトーク",
+     "イェジュン いとこ電話"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he uses a PC to message and call all his cousins and acquaintances on holidays, leaving the members stunned that it sounds like a work schedule",
+    "keywords": [
+     "PC KakaoTalk",
+     "cousins call",
+     "ideal husband",
+     "holiday greetings"
+    ],
+    "queries": [
+     "Yejun PC KakaoTalk",
+     "Yejun calls cousins"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說過年過節會用電腦把堂表親和親友的KakaoTalk與電話全部聯絡一遍，成員驚呼根本像在跑行程",
+    "keywords": [
+     "電腦KakaoTalk",
+     "堂表親電話",
+     "最佳新郎",
+     "新年問候"
+    ],
+    "queries": [
+     "藝俊 電腦KakaoTalk",
+     "藝俊 打電話給親戚"
+    ]
+   }
+  },
+  {
+   "start": 520,
+   "ko": "밤비가 매뉴얼을 복사해 이름만 바꾸거나 해 뜨는 사진으로 새해 인사를 보낸다고 은호와 하민이 몰아간다",
+   "ja": {
+    "summary": "バンビがマニュアルをコピペして名前だけ変えたり、日の出の写真で新年の挨拶を送っているとウノとハミンが追及する",
+    "keywords": [
+     "コピペ",
+     "新年挨拶",
+     "マニュアル",
+     "日の出写真"
+    ],
+    "queries": [
+     "バンビ 新年挨拶 コピペ",
+     "バンビ 日の出写真"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin tease Bamby for copying and pasting a template with just the name changed, or sending sunrise photos as New Year’s greetings",
+    "keywords": [
+     "copy paste",
+     "New Year greeting",
+     "template",
+     "sunrise photo"
+    ],
+    "queries": [
+     "Bamby copy paste",
+     "Bamby sunrise photo"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟起鬨說斑比都複製貼上範本只改名字，或是只傳日出照片當作新年問候",
+    "keywords": [
+     "複製貼上",
+     "新年問候",
+     "範本",
+     "日出照片"
+    ],
+    "queries": [
+     "斑比 複製貼上",
+     "斑比 日出照片"
+    ]
+   }
+  },
+  {
+   "start": 590,
+   "ko": "은호가 사촌 동생들에게 MZ 세트를 사주고 드래곤머니를 줬다고 하자 노아와 은호가 밤비는 쫀디기로 해결할 거라며 놀린다",
+   "ja": {
+    "summary": "ウノがいとこたちにMZセットをご馳走しお年玉をあげたと話すと、ノアとウノはバンビならチョンディギで済ませるだろうとからかう",
+    "keywords": [
+     "MZセット",
+     "お年玉",
+     "チョンディギ",
+     "いとこ"
+    ],
+    "queries": [
+     "ウノ MZセット",
+     "バンビ チョンディギ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he bought his younger cousins an MZ meal set and gave them allowance, so Noah and Eunho joke Bamby would just hand out jjondigi",
+    "keywords": [
+     "MZ set",
+     "New Year money",
+     "jjondigi",
+     "cousins"
+    ],
+    "queries": [
+     "Eunho MZ set",
+     "Bamby jjondigi"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說請表弟妹吃MZ套餐還給了壓歲錢，諾亞和銀虎就調侃斑比一定只會用Jjondigi打發",
+    "keywords": [
+     "MZ套餐",
+     "壓歲錢",
+     "Jjondigi",
+     "表弟妹"
+    ],
+    "queries": [
+     "銀虎 MZ套餐",
+     "斑比 Jjondigi"
+    ]
+   }
+  },
+  {
+   "start": 683,
+   "ko": "하민이 새해에 부모님께 현금을 드렸다고 말한 뒤 전자레인지에 김치찌개를 돌리다 녹은 플라스틱을 그냥 먹어 체했다고 한다",
+   "ja": {
+    "summary": "ハミンが両親に現金をあげたと話した後、電子レンジでキムチチゲを温めて溶けたプラスチックをそのまま食べ胃もたれしたと明かす",
+    "keywords": [
+     "キムチチゲ",
+     "プラスチック",
+     "電子レンジ",
+     "胃もたれ"
+    ],
+    "queries": [
+     "ハミン キムチチゲ プラスチック",
+     "ハミン 胃もたれ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin mentions giving his parents cash for New Year’s, then admits he got indigestion after eating kimchi stew containing plastic melted in the microwave",
+    "keywords": [
+     "kimchi stew",
+     "melted plastic",
+     "microwave",
+     "indigestion"
+    ],
+    "queries": [
+     "Hamin kimchi stew plastic",
+     "Hamin indigestion"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說過年包現金給爸媽，接著坦承用微波爐熱泡菜鍋時塑膠融化，自己照樣吃掉結果消化不良",
+    "keywords": [
+     "泡菜鍋",
+     "塑膠融化",
+     "微波爐",
+     "消化不良"
+    ],
+    "queries": [
+     "河玟 泡菜鍋 塑膠",
+     "河玟 消化不良"
+    ]
+   }
+  },
+  {
+   "start": 737,
+   "ko": "은호가 가족들과 한 보드게임을 설명하자 멤버들이 사보타지라고 맞혀 은호가 놀란다",
+   "ja": {
+    "summary": "ウノが家族と遊んだボードゲームを説明するとメンバーが「サボタージュ」と当ててウノが驚く",
+    "keywords": [
+     "ボードゲーム",
+     "サボタージュ",
+     "海賊",
+     "宝カード"
+    ],
+    "queries": [
+     "ウノ サボタージュ",
+     "ウノ 家族 ボードゲーム"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho describes a board game he played with his family, the members immediately guess Saboteur, leaving Eunho surprised",
+    "keywords": [
+     "board game",
+     "Saboteur",
+     "pirates",
+     "treasure card"
+    ],
+    "queries": [
+     "Eunho Saboteur",
+     "Eunho board game"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎描述和家人玩的桌遊，結果成員秒猜是《矮人礦坑》，讓銀虎嚇了一跳",
+    "keywords": [
+     "桌遊",
+     "矮人礦坑",
+     "海盜",
+     "寶藏卡"
+    ],
+    "queries": [
+     "銀虎 矮人礦坑",
+     "銀虎 桌遊"
+    ]
+   }
+  },
+  {
+   "start": 811,
+   "ko": "노아가 새해 첫날 집에서 가족들과 트로트 방송을 보며 소름이 돋았다고 하며 나중에 트로트의 밤을 하자고 제안한다",
+   "ja": {
+    "summary": "ノアが元日に家で家族とトロット番組を見て鳥肌が立ったと語り、今度トロットの夜をやろうと提案する",
+    "keywords": [
+     "トロット",
+     "おうち時間",
+     "ヒーリング",
+     "トロットの夜"
+    ],
+    "queries": [
+     "ノア トロット",
+     "ハミン トロットの夜"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he got goosebumps watching a trot show at home with his family on New Year’s Day and suggests hosting a trot night later",
+    "keywords": [
+     "trot music",
+     "staying home",
+     "healing",
+     "trot night"
+    ],
+    "queries": [
+     "Noah trot",
+     "Hamin trot night"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說元旦在家陪家人看Trot節目看到起雞皮疙瘩，提議以後也來辦一場Trot之夜",
+    "keywords": [
+     "Trot",
+     "宅在家",
+     "療癒",
+     "Trot之夜"
+    ],
+    "queries": [
+     "諾亞 Trot",
+     "河玟 Trot之夜"
+    ]
+   }
+  },
+  {
+   "start": 904,
+   "ko": "멤버들이 부모님이 자주 보시는 TV 프로그램으로 당구와 나는 자연인이다 극한직업 격투기를 꼽는다",
+   "ja": {
+    "summary": "メンバーたちが両親がよく見るテレビ番組として、ビリヤード、「私は自然人だ」、「極限職業」、格闘技を挙げる",
+    "keywords": [
+     "親のTV",
+     "ビリヤード",
+     "自然人",
+     "極限職業"
+    ],
+    "queries": [
+     "イェジュン 私は自然人だ",
+     "ウノ 父 ビリヤード"
+    ]
+   },
+   "en": {
+    "summary": "The members list billiards, I Am a Natural Person, Extreme Job, and martial arts as the TV shows their parents watch most",
+    "keywords": [
+     "parents TV",
+     "billiards",
+     "Natural Person",
+     "Extreme Job"
+    ],
+    "queries": [
+     "Yejun Natural Person",
+     "Eunho dad billiards"
+    ]
+   },
+   "tw": {
+    "summary": "成員們舉出爸媽最常看的電視節目，包含撞球、《我是自然人》、《極限職業》和格鬥賽",
+    "keywords": [
+     "爸媽電視",
+     "撞球",
+     "自然人",
+     "極限職業"
+    ],
+    "queries": [
+     "藝俊 我是自然人",
+     "銀虎 爸爸 撞球"
+    ]
+   }
+  },
+  {
+   "start": 1111,
+   "ko": "새해 소원과 계획을 이야기하며 노아는 아이스크림 케이크 초를 불었고 은호는 신전떡볶이와 함께 종소리를 들었다고 한다",
+   "ja": {
+    "summary": "新年の願いや計画を語り、ノアはアイスケーキのろうそくを吹き消し、ウノはシンジョントッポッキを食べながら除夜の鐘を聞いたと話す",
+    "keywords": [
+     "新年の願い",
+     "アイスケーキ",
+     "シンジョントッポッキ",
+     "除夜の鐘"
+    ],
+    "queries": [
+     "ノア アイスケーキ",
+     "ウノ シンジョントッポッキ"
+    ]
+   },
+   "en": {
+    "summary": "Talking about New Year’s wishes, Noah says he blew out candles on an ice cream cake, while Eunho ate Sinjeon tteokbokki listening to the New Year’s bell",
+    "keywords": [
+     "New Year wish",
+     "ice cream cake",
+     "Sinjeon tteokbokki",
+     "New Year bell"
+    ],
+    "queries": [
+     "Noah ice cream cake",
+     "Eunho Sinjeon tteokbokki"
+    ]
+   },
+   "tw": {
+    "summary": "聊到新年願望與計畫，諾亞說吹了冰淇淋蛋糕蠟燭，銀虎則說邊吃神殿辣炒年糕邊聽跨年鐘聲",
+    "keywords": [
+     "新年願望",
+     "冰淇淋蛋糕",
+     "神殿辣炒年糕",
+     "跨年鐘聲"
+    ],
+    "queries": [
+     "諾亞 冰淇淋蛋糕",
+     "銀虎 神殿辣炒年糕"
+    ]
+   }
+  },
+  {
+   "start": 1266,
+   "ko": "하민이 매월 1일마다 그 달에 태어난 플리에게 생일 축하를 건네는 2026년 계획을 정리했다고 한다",
+   "ja": {
+    "summary": "ハミンが毎月1日にその月生まれのPLLIへ誕生日のお祝いをする2026年の計画をまとめたと話す",
+    "keywords": [
+     "PLLI誕生日",
+     "毎月1日",
+     "新年計画",
+     "優しい"
+    ],
+    "queries": [
+     "ハミン PLLI 誕生日祝い",
+     "ハミン 毎月1日"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares that his 2026 plan is to wish PLLI born in each month a happy birthday on the 1st of every month",
+    "keywords": [
+     "PLLI birthday",
+     "1st of month",
+     "2026 plan",
+     "sweet"
+    ],
+    "queries": [
+     "Hamin PLLI birthday",
+     "Hamin 1st of month"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說整理好了2026年的計畫，要在每個月1號向當月壽星PLLI獻上生日祝福",
+    "keywords": [
+     "PLLI生日",
+     "每月1號",
+     "新年計畫",
+     "貼心"
+    ],
+    "queries": [
+     "河玟 PLLI生日祝福",
+     "河玟 每月1號"
+    ]
+   }
+  },
+  {
+   "start": 1316,
+   "ko": "새해 첫 곡으로 밤비는 말 달리자 은호는 사마죄를 들었다고 하고 예준은 아직 듣지 않았다고 한다",
+   "ja": {
+    "summary": "新年1曲目にバンビは「馬よ走れ」、ウノは「サマジェ」を聴いたと話し、イェジュンはまだ聴いていないと言う",
+    "keywords": [
+     "新年1曲目",
+     "馬よ走れ",
+     "サマジェ",
+     "自己愛"
+    ],
+    "queries": [
+     "ウノ サマジェ 新年1曲目",
+     "イェジュン 新年1曲目"
+    ]
+   },
+   "en": {
+    "summary": "For their first song of the New Year, Bamby listened to “Run Horse, Run,” Eunho listened to “Samajoe,” and Yejun hasn’t listened to one yet",
+    "keywords": [
+     "first song of year",
+     "Run Horse",
+     "Run",
+     "Samajoe",
+     "self-love"
+    ],
+    "queries": [
+     "Eunho Samajoe song",
+     "Yejun first song"
+    ]
+   },
+   "tw": {
+    "summary": "新年第一首歌斑比聽了《馬兒跑吧》，銀虎聽了《Samajoe》，藝俊則說自己還沒聽",
+    "keywords": [
+     "新年第一首歌",
+     "馬兒跑吧",
+     "Samajoe",
+     "自戀"
+    ],
+    "queries": [
+     "銀虎 Samajoe 新年歌",
+     "藝俊 新年第一首歌"
+    ]
+   }
+  },
+  {
+   "start": 1488,
+   "ko": "가요대제전 무대 연습 중 밤비가 하늘을 날다 내려오는 장면에서 은호가 밤비 겨드랑이에 팔을 넣어 웃겼던 일화를 푼다",
+   "ja": {
+    "summary": "歌謡大祭典の練習中、バンビが空から降りてくる場面でウノがバンビの脇に腕を入れて笑いを誘った逸話を語る",
+    "keywords": [
+     "歌謡大祭典",
+     "ワイヤー",
+     "演技指導",
+     "脇の下"
+    ],
+    "queries": [
+     "ウノ バンビ 脇",
+     "ノア バンビ行った"
+    ]
+   },
+   "en": {
+    "summary": "During Gayo Daejejeon rehearsals for Bamby’s flying descent scene, Eunho made everyone laugh by putting his arm under Bamby’s armpit",
+    "keywords": [
+     "Gayo Daejejeon",
+     "wire",
+     "acting",
+     "armpit"
+    ],
+    "queries": [
+     "Eunho Bamby armpit",
+     "Noah Bamby rehearsal"
+    ]
+   },
+   "tw": {
+    "summary": "分享歌謠大祭典彩排時，在斑比從天而降的橋段中，銀虎把手臂伸進斑比腋下引起爆笑的插曲",
+    "keywords": [
+     "歌謠大祭典",
+     "吊鋼絲",
+     "演技指導",
+     "腋下"
+    ],
+    "queries": [
+     "銀虎 斑比 腋下",
+     "諾亞 斑比彩排"
+    ]
+   }
+  },
+  {
+   "start": 1688,
+   "ko": "플레이브가 기부 문화와 나눔의 가치를 알린 공로로 대한민국 사회공헌대상을 수상하고 팬 투표 1위 소감을 전한다",
+   "ja": {
+    "summary": "PLAVEが寄付文化と分かち合いの価値を広めた功労で大韓民国社会貢献大賞を受賞し、ファン投票1位の感想を伝える",
+    "keywords": [
+     "社会貢献大賞",
+     "受賞感想",
+     "ファン投票1位",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE 社会貢献大賞",
+     "PLAVE 受賞感想"
+    ]
+   },
+   "en": {
+    "summary": "PLAVE wins the Korea Social Contribution Grand Prize for promoting donation and sharing, expressing gratitude to PLLI for voting them first",
+    "keywords": [
+     "Social Contribution Award",
+     "acceptance speech",
+     "fan vote",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE social award",
+     "PLAVE thank PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE因宣揚捐贈文化與分享價值榮獲大韓民國社會貢獻大賞，並發表粉絲投票第一名的得獎感言",
+    "keywords": [
+     "社會貢獻大賞",
+     "得獎感言",
+     "粉絲投票第一",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE 社會貢獻大賞",
+     "PLAVE 得獎感言"
+    ]
+   }
+  },
+  {
+   "start": 1814,
+   "ko": "롤링페이퍼를 공개하던 중 멤버들이 노아와 은호의 악필을 보고 필기체와 막체라고 놀리며 웃는다",
+   "ja": {
+    "summary": "寄せ書きを公開する中、メンバーたちがノアとウノの悪筆を見て「筆記体」と「雑字」とからかい笑う",
+    "keywords": [
+     "寄せ書き",
+     "字が汚い",
+     "筆記体",
+     "雑字"
+    ],
+    "queries": [
+     "ノア 筆記体 雑字",
+     "ウノ 字体"
+    ]
+   },
+   "en": {
+    "summary": "While revealing the rolling paper, the members tease Noah and Eunho’s messy handwriting, calling them “cursive” and “scribble style”",
+    "keywords": [
+     "rolling paper",
+     "handwriting",
+     "cursive",
+     "scribble"
+    ],
+    "queries": [
+     "Noah cursive handwriting",
+     "Eunho messy writing"
+    ]
+   },
+   "tw": {
+    "summary": "公開留言板時，成員們看到諾亞和銀虎的醜字，笑稱是「草寫體」和「亂寫體」",
+    "keywords": [
+     "留言板",
+     "字醜",
+     "草寫體",
+     "亂寫體"
+    ],
+    "queries": [
+     "諾亞 草寫體 亂寫體",
+     "銀虎 字跡"
+    ]
+   }
+  },
+  {
+   "start": 1902,
+   "ko": "예준의 롤링페이퍼에서 노아의 이 육년 발음을 놀리고 밤비의 나는 솔로 드립과 은호 하민의 맛집 투어 약속을 읽는다",
+   "ja": {
+    "summary": "イェジュンの寄せ書きでノアの「ニ・ロク年」の発音をからかい、バンビの「私はSOLO」ボケとウノ＆ハミンのグルメツアーの約束を読む",
+    "keywords": [
+     "寄せ書き",
+     "私はSOLO",
+     "グルメツアー"
+    ],
+    "queries": [
+     "イェジュン 寄せ書き",
+     "バンビ 私はSOLO"
+    ]
+   },
+   "en": {
+    "summary": "Reading Yejun’s rolling paper, they tease Noah’s pronunciation of “26” and read Bamby’s I Am Solo joke plus Eunho and Hamin’s food tour promises",
+    "keywords": [
+     "rolling paper",
+     "I Am Solo",
+     "food tour"
+    ],
+    "queries": [
+     "Yejun rolling paper",
+     "Bamby I Am Solo"
+    ]
+   },
+   "tw": {
+    "summary": "在藝俊的留言板中，成員調侃諾亞把26唸成「二六」，並唸出斑比的《我是SOLO》哏及銀虎和河玟的美食之旅約定",
+    "keywords": [
+     "留言板",
+     "我是SOLO",
+     "美食之旅"
+    ],
+    "queries": [
+     "藝俊 留言板",
+     "斑比 我是SOLO"
+    ]
+   }
+  },
+  {
+   "start": 2007,
+   "ko": "노아의 롤링페이퍼에서 은호가 녀 자에 획을 세 개 그은 글씨가 지렁이 같고 막필이라며 멤버들이 놀린다",
+   "ja": {
+    "summary": "ノアの寄せ書きで、ウノが「ニョ」の字に横棒を3本引いた字がミミズみたいで雑字だとメンバーにからかわれる",
+    "keywords": [
+     "寄せ書き",
+     "ウノの字",
+     "雑字",
+     "アイデンティティ"
+    ],
+    "queries": [
+     "ウノ ノア 寄せ書き",
+     "ウノ 雑字"
+    ]
+   },
+   "en": {
+    "summary": "In Noah’s rolling paper, the members tease Eunho’s messy handwriting, pointing out a syllable where he drew three horizontal strokes like a worm",
+    "keywords": [
+     "rolling paper",
+     "Eunho handwriting",
+     "messy",
+     "strokes"
+    ],
+    "queries": [
+     "Eunho Noah message",
+     "Eunho handwriting"
+    ]
+   },
+   "tw": {
+    "summary": "在諾亞的留言板中，銀虎把字多畫了一筆看起來像蚯蚓，被成員笑虧是超級亂寫體",
+    "keywords": [
+     "留言板",
+     "銀虎字跡",
+     "亂寫體",
+     "特色"
+    ],
+    "queries": [
+     "銀虎 諾亞 留言板",
+     "銀虎 亂寫體"
+    ]
+   }
+  },
+  {
+   "start": 2108,
+   "ko": "밤비가 노아에게 아름다운 크랙이라고 쓰자 노아가 크랙은 싫다며 밤비가 오늘도 맞고 왔다고 폭로한다",
+   "ja": {
+    "summary": "バンビがノアに「美しいクラック」と書くと、ノアはクラックは嫌だと言いバンビが今日も打ってきたと暴露する",
+    "keywords": [
+     "寄せ書き",
+     "ノアのクラック",
+     "笑い声",
+     "暴露"
+    ],
+    "queries": [
+     "ノア 美しいクラック",
+     "バンビ 今日も打ってきた"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby writes “beautiful crack” to Noah, Noah rejects it and exposes that Bamby also got a procedure done today",
+    "keywords": [
+     "rolling paper",
+     "Noah crack",
+     "laugh",
+     "expose"
+    ],
+    "queries": [
+     "Noah beautiful crack",
+     "Bamby procedure"
+    ]
+   },
+   "tw": {
+    "summary": "斑比寫給諾亞「美麗的裂紋」，諾亞表示不喜歡裂紋，並爆料斑比今天也去打了",
+    "keywords": [
+     "留言板",
+     "諾亞裂紋",
+     "笑聲",
+     "爆料"
+    ],
+    "queries": [
+     "諾亞 美麗裂紋",
+     "斑比 今天也去打"
+    ]
+   }
+  },
+  {
+   "start": 2204,
+   "ko": "하민이 노아와 쇼핑하러 가자고 쓰자 노아가 과거 옷 순위와 절약정신을 언급하며 구차한 변명을 한다",
+   "ja": {
+    "summary": "ハミンがノアと買い物に行こうと書くと、ノアが過去の服の順位と節約精神を持ち出して苦しい言い訳をする",
+    "keywords": [
+     "買い物",
+     "節約精神",
+     "服の順位",
+     "苦しい言い訳"
+    ],
+    "queries": [
+     "ノア 苦しい言い訳",
+     "ハミン ノア 買い物"
+    ]
+   },
+   "en": {
+    "summary": "When Hamin writes that they should go shopping together, Noah brings up past fashion rankings and frugality to make weak excuses",
+    "keywords": [
+     "shopping",
+     "frugality",
+     "fashion ranking",
+     "excuse"
+    ],
+    "queries": [
+     "Noah weak excuse",
+     "Hamin Noah shopping"
+    ]
+   },
+   "tw": {
+    "summary": "河玟寫說要和諾亞去逛街，諾亞搬出以前的穿搭排名和節儉精神硬拗解釋",
+    "keywords": [
+     "逛街",
+     "節儉精神",
+     "穿搭排名",
+     "硬拗"
+    ],
+    "queries": [
+     "諾亞 硬拗",
+     "河玟 諾亞 逛街"
+    ]
+   }
+  },
+  {
+   "start": 2300,
+   "ko": "밤비의 롤링페이퍼에서 노아가 너도 같이 여행이나 가자고 쓴 걸 두고 조인하는 느낌이냐며 멤버들이 놀린다",
+   "ja": {
+    "summary": "バンビの寄せ書きでノアが「お前も一緒に旅行にでも行こう」と書いたことを、合流する感じだとメンバーがからかう",
+    "keywords": [
+     "寄せ書き",
+     "旅行",
+     "合流"
+    ],
+    "queries": [
+     "ノア バンビ 旅行",
+     "バンビ 寄せ書き"
+    ]
+   },
+   "en": {
+    "summary": "On Bamby’s rolling paper, the members tease Noah for writing “come along on a trip too,” saying it sounds like an afterthought invite",
+    "keywords": [
+     "rolling paper",
+     "trip",
+     "join in"
+    ],
+    "queries": [
+     "Noah Bamby trip",
+     "Bamby message"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在斑比留言板寫「你也一起去旅行吧」，成員們調侃聽起來像順便找他入夥",
+    "keywords": [
+     "留言板",
+     "旅行",
+     "入夥"
+    ],
+    "queries": [
+     "諾亞 斑比 旅行",
+     "斑比 留言板"
+    ]
+   }
+  },
+  {
+   "start": 2445,
+   "ko": "은호의 롤링페이퍼에서도 노아가 따라와라고만 적고 ㅋㅋㅋ를 복사 붙여넣기한 게 들통난다",
+   "ja": {
+    "summary": "ウノの寄せ書きでもノアが「ついて来い」とだけ書き、「www」をコピペしていたことがバレる",
+    "keywords": [
+     "寄せ書き",
+     "ついて来い",
+     "コピペ",
+     "気分転換"
+    ],
+    "queries": [
+     "ノア 寄せ書き コピペ",
+     "ウノ 寄せ書き"
+    ]
+   },
+   "en": {
+    "summary": "On Eunho’s rolling paper too, Noah gets caught just writing “come along” and copying and pasting his laughter characters",
+    "keywords": [
+     "rolling paper",
+     "come along",
+     "copy paste",
+     "trip"
+    ],
+    "queries": [
+     "Noah copy paste",
+     "Eunho message"
+    ]
+   },
+   "tw": {
+    "summary": "在銀虎的留言板上，諾亞也被抓包只寫「跟上來」而且笑聲符號還是複製貼上的",
+    "keywords": [
+     "留言板",
+     "跟上來",
+     "複製貼上",
+     "散心"
+    ],
+    "queries": [
+     "諾亞 複製貼上",
+     "銀虎 留言板"
+    ]
+   }
+  },
+  {
+   "start": 2631,
+   "ko": "노아가 하민에게 쓴 롤링페이퍼에서 따라와를 따라해로만 바꾼 복붙 흔적이 발견된다",
+   "ja": {
+    "summary": "ノアがハミンに書いた寄せ書きで、「ついて来い」を「真似しろ」にだけ変えたコピペの痕跡が見つかる",
+    "keywords": [
+     "寄せ書き",
+     "真似しろ",
+     "コピペ"
+    ],
+    "queries": [
+     "ノア 真似しろ コピペ",
+     "ハミン 寄せ書き"
+    ]
+   },
+   "en": {
+    "summary": "In the rolling paper Noah wrote for Hamin, the members spot a copy-paste trace where he only changed “come along” to “copy me”",
+    "keywords": [
+     "rolling paper",
+     "copy me",
+     "copy paste"
+    ],
+    "queries": [
+     "Noah copy me",
+     "Hamin message"
+    ]
+   },
+   "tw": {
+    "summary": "在諾亞寫給河玟的留言板上，被發現只是把「跟上來」改成「照著學」的複製貼上痕跡",
+    "keywords": [
+     "留言板",
+     "照著學",
+     "複製貼上"
+    ],
+    "queries": [
+     "諾亞 照著學",
+     "河玟 留言板"
+    ]
+   }
+  },
+  {
+   "start": 2694,
+   "ko": "예준의 다정한 롤링페이퍼를 본 하민이 과거 체했을 때 예준이 요구르트 먹인다고 놀린 일화를 폭로한다",
+   "ja": {
+    "summary": "イェジュンの優しい寄せ書きを見たハミンが、過去に胃もたれした時「ヨーグルトを飲ませる」とからかわれた話を暴露する",
+    "keywords": [
+     "ヨーグルト",
+     "胃もたれ",
+     "形式的コメント",
+     "寄せ書き"
+    ],
+    "queries": [
+     "イェジュン ヨーグルト",
+     "ハミン 胃もたれ"
+    ]
+   },
+   "en": {
+    "summary": "Seeing Yejun’s sweet rolling paper message, Hamin exposes how Yejun once teased him about feeding him yogurt drink when he had indigestion",
+    "keywords": [
+     "yogurt drink",
+     "indigestion",
+     "scripted comment",
+     "rolling paper"
+    ],
+    "queries": [
+     "Yejun yogurt drink",
+     "Hamin indigestion"
+    ]
+   },
+   "tw": {
+    "summary": "河玟看到藝俊溫暖的留言板後，爆料以前自己消化不良時藝俊曾開玩笑說要給他喝優酪乳",
+    "keywords": [
+     "優酪乳",
+     "消化不良",
+     "客套話",
+     "留言板"
+    ],
+    "queries": [
+     "藝俊 優酪乳",
+     "河玟 消化不良"
+    ]
+   }
+  },
+  {
+   "start": 2737,
+   "ko": "노아가 롤링페이퍼 3단 구성 규칙을 해명하고 하민의 오빠 하민 문장이 심금을 울리는지 멤버들이 따진다",
+   "ja": {
+    "summary": "ノアが寄せ書きの3段構成ルールを釈明し、ハミンへの「オッパ・ハミン」が心に響くのかメンバーが問い詰める",
+    "keywords": [
+     "寄せ書き",
+     "オッパ・ハミン",
+     "心に響く",
+     "釈明"
+    ],
+    "queries": [
+     "ノア オッパハミン",
+     "ノア 寄せ書き"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains his three-step rolling paper rule, and the members question whether writing “oppa Hamin” to Hamin is actually touching",
+    "keywords": [
+     "rolling paper",
+     "oppa Hamin",
+     "touching",
+     "explanation"
+    ],
+    "queries": [
+     "Noah oppa Hamin",
+     "Noah rolling paper"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋留言板的三段式規則，成員們則追問寫給河玟的「歐巴河玟」到底哪裡觸動人心",
+    "keywords": [
+     "留言板",
+     "歐巴河玟",
+     "觸動人心",
+     "解釋"
+    ],
+    "queries": [
+     "諾亞 歐巴河玟",
+     "諾亞 留言板"
+    ]
+   }
+  },
+  {
+   "start": 2881,
+   "ko": "은호가 하민에게 형식적인 롤링페이퍼를 써놓고 읽을 때만 감성 연기 톤을 넣어 멤버들이 비웃는다",
+   "ja": {
+    "summary": "ウノがハミンに形式的な寄せ書きを書いておきながら、読む時だけ感情的な演技トーンを入れメンバーに笑われる",
+    "keywords": [
+     "寄せ書き",
+     "MSG演技",
+     "トーン演技",
+     "形式的"
+    ],
+    "queries": [
+     "ウノ 寄せ書き",
+     "ウノ ライブMSG"
+    ]
+   },
+   "en": {
+    "summary": "Eunho writes a generic rolling paper message for Hamin but adds overly emotional acting only when reading it aloud, making the members laugh",
+    "keywords": [
+     "rolling paper",
+     "MSG acting",
+     "voice acting",
+     "generic"
+    ],
+    "queries": [
+     "Eunho rolling paper",
+     "Eunho Hamin message"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎給河玟寫了很敷衍的留言，唸的時候卻硬加感性演技語氣，讓成員們笑翻",
+    "keywords": [
+     "留言板",
+     "MSG演技",
+     "語氣演技",
+     "敷衍"
+    ],
+    "queries": [
+     "銀虎 留言板",
+     "銀虎 河玟留言"
+    ]
+   }
+  },
+  {
+   "start": 2992,
+   "ko": "멤버들이 캠핑장에서 새해 맞이 복주머니 족구인 복구를 원바운드 규칙으로 시작한다",
+   "ja": {
+    "summary": "メンバーたちがキャンプ場で新年迎えの福袋チョック「ボック」をワンバウンドのルールで始める",
+    "keywords": [
+     "福袋チョック",
+     "ボック",
+     "ワンバウンド",
+     "ピカチュウバレー"
+    ],
+    "queries": [
+     "PLAVE 福袋チョック",
+     "PLAVE ボック"
+    ]
+   },
+   "en": {
+    "summary": "At a campsite, the members start a New Year lucky pouch foot volleyball game called “bokgu” with one-bounce rules",
+    "keywords": [
+     "lucky pouch",
+     "foot volleyball",
+     "bokgu",
+     "one bounce"
+    ],
+    "queries": [
+     "PLAVE bokgu",
+     "PLAVE foot volleyball"
+    ]
+   },
+   "tw": {
+    "summary": "成員們在露營場用單彈規則開始新年福袋足排球「福球」遊戲",
+    "keywords": [
+     "福袋足排球",
+     "福球",
+     "單彈",
+     "皮卡丘打排球"
+    ],
+    "queries": [
+     "PLAVE 福袋足排球",
+     "PLAVE 福球"
+    ]
+   }
+  },
+  {
+   "start": 3099,
+   "ko": "복주머니 원바운드 연습 게임에서 하민이 첫 판에 미끄러지고 노아가 우기며 빠진 뒤 예준이 1등을 차지한다",
+   "ja": {
+    "summary": "福袋ワンバウンドの練習ゲームでハミンが初回に滑り、ノアが言い訳して抜けたあとイェジュンが1位を取る",
+    "keywords": [
+     "チョック",
+     "ワンバウンド",
+     "言い訳",
+     "勢い"
+    ],
+    "queries": [
+     "ノア チョック 勢い",
+     "イェジュン チョック 1位"
+    ]
+   },
+   "en": {
+    "summary": "In the lucky pouch one-bounce practice game, Hamin slips in the first round, Noah argues and drops out, and Yejun takes first place",
+    "keywords": [
+     "foot volleyball",
+     "one bounce",
+     "excuse",
+     "momentum"
+    ],
+    "queries": [
+     "Noah foot volleyball",
+     "Yejun first place"
+    ]
+   },
+   "tw": {
+    "summary": "在福袋單彈練習賽中，河玟第一輪滑倒，諾亞硬拗後退出，最後由藝俊拿下第一名",
+    "keywords": [
+     "足排球",
+     "單彈",
+     "硬拗",
+     "氣勢"
+    ],
+    "queries": [
+     "諾亞 足排球",
+     "藝俊 第一名"
+    ]
+   }
+  },
+  {
+   "start": 3345,
+   "ko": "2대2 족구 첫 경기에서 VCR 판독 소동 끝에 노아와 은호의 노라인 팀이 5대1로 승리한다",
+   "ja": {
+    "summary": "2対2のチョック初戦でVCR判定騒動の末、ノアとウノのノラインチームが5対1で勝利する",
+    "keywords": [
+     "チョック",
+     "ノライン",
+     "VCR判定",
+     "勝利"
+    ],
+    "queries": [
+     "ノライン チョック 勝利",
+     "PLAVE VCR"
+    ]
+   },
+   "en": {
+    "summary": "In the first 2-vs-2 foot volleyball match, after a VCR review commotion, Noah and Eunho’s No line team wins 5 to 1",
+    "keywords": [
+     "foot volleyball",
+     "No line",
+     "VCR review",
+     "win"
+    ],
+    "queries": [
+     "No line foot volleyball",
+     "PLAVE VCR"
+    ]
+   },
+   "tw": {
+    "summary": "在2對2足排球首戰中，經過VCR重播判定風波後，諾亞與銀虎的諾line隊以5比1獲勝",
+    "keywords": [
+     "足排球",
+     "諾line",
+     "VCR判定",
+     "勝利"
+    ],
+    "queries": [
+     "諾line 足排球",
+     "PLAVE VCR"
+    ]
+   }
+  },
+  {
+   "start": 3602,
+   "ko": "결승전에서 공이 테라로 날아가 아스테룸 아웃이 나오고 듀스 접전 끝에 노라인 팀이 또 승리한다",
+   "ja": {
+    "summary": "決勝戦でボールがテラへ飛び「アステルムアウト」が出て、ジュースの接戦の末ノラインチームが再び勝利する",
+    "keywords": [
+     "チョック",
+     "アステルムアウト",
+     "ジュース",
+     "テラ"
+    ],
+    "queries": [
+     "ウノ アステルムアウト",
+     "PLAVE チョック 決勝"
+    ]
+   },
+   "en": {
+    "summary": "In the finals, the ball flies to Terra for an “Asterum out,” and after a close deuce, the No line team wins again",
+    "keywords": [
+     "foot volleyball",
+     "Asterum out",
+     "deuce",
+     "Terra"
+    ],
+    "queries": [
+     "Eunho Asterum out",
+     "PLAVE finals"
+    ]
+   },
+   "tw": {
+    "summary": "在決賽中球飛到Terra出現「Asterum出界」，經過平分激戰後諾line隊再度獲勝",
+    "keywords": [
+     "足排球",
+     "Asterum出界",
+     "平分",
+     "Terra"
+    ],
+    "queries": [
+     "銀虎 Asterum出界",
+     "PLAVE 決賽"
+    ]
+   }
+  },
+  {
+   "start": 3845,
+   "ko": "팀을 바꿔 진행한 족구에서 하민의 롤리팝 서브가 맹활약하며 듀스 끝에 하민 팀이 승리한다",
+   "ja": {
+    "summary": "チームを替えて行ったチョックで、ハミンの「ロリポップサーブ」が大活躍しジュースの末ハミンチームが勝利する",
+    "keywords": [
+     "チョック",
+     "ロリポップサーブ",
+     "ユ・ハミン",
+     "ジュース"
+    ],
+    "queries": [
+     "ハミン ロリポップサーブ",
+     "ハミン チョック"
+    ]
+   },
+   "en": {
+    "summary": "After switching teams, Hamin’s “Lollipop Serve” shines in foot volleyball, leading his team to victory after a deuce",
+    "keywords": [
+     "foot volleyball",
+     "lollipop serve",
+     "deuce"
+    ],
+    "queries": [
+     "Hamin lollipop serve",
+     "Hamin foot volleyball"
+    ]
+   },
+   "tw": {
+    "summary": "換隊進行的足排球賽中，河玟的「棒棒糖發球」大顯神威，在平分後帶領隊伍獲勝",
+    "keywords": [
+     "足排球",
+     "棒棒糖發球",
+     "平分"
+    ],
+    "queries": [
+     "河玟 棒棒糖發球",
+     "河玟 足排球"
+    ]
+   }
+  },
+  {
+   "start": 4200,
+   "ko": "밤비와 은호가 같은 팀으로 호흡을 맞추다 마이 콜 실수로 엇갈리고 하민이 공을 한 번도 못 차는 상황이 벌어진다",
+   "ja": {
+    "summary": "バンビとウノが同じチームで呼吸を合わせるもマイコールミスで食い違い、ハミンが一度もボールを蹴れない事態になる",
+    "keywords": [
+     "チョック",
+     "マイコール",
+     "呼吸不一致"
+    ],
+    "queries": [
+     "バンビ ウノ マイコール",
+     "ハミン ボール蹴れず"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Eunho team up but miscommunicate on calling “mine,” leaving Hamin unable to kick the ball even once",
+    "keywords": [
+     "foot volleyball",
+     "mine call",
+     "miscommunication"
+    ],
+    "queries": [
+     "Bamby Eunho mine",
+     "Hamin foot volleyball"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和銀虎同隊配合卻因喊球失誤而頻頻錯過，導致河玟一次球都沒踢到",
+    "keywords": [
+     "足排球",
+     "喊球失誤",
+     "默契不佳"
+    ],
+    "queries": [
+     "斑比 銀虎 喊球",
+     "河玟 沒踢到球"
+    ]
+   }
+  },
+  {
+   "start": 4345,
+   "ko": "하민이 야심작 서브 소다팝을 선보이고 9대7 듀스 접전 끝에 콜팝 수비를 성공시켜 하민 밤비 팀이 이긴다",
+   "ja": {
+    "summary": "ハミンが自信作のサーブ「ソーダポップ」を披露し、9対7のジュース接戦の末「コルポップ」守備を成功させハミン＆バンビチームが勝つ",
+    "keywords": [
+     "チョック",
+     "ソーダポップ",
+     "コルポップ",
+     "9対7"
+    ],
+    "queries": [
+     "ハミン ソーダポップ",
+     "バンビ コルポップ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin debuts his signature “Soda Pop” serve, and after a 9-7 deuce, a “Colpop” defense helps Hamin and Bamby’s team win",
+    "keywords": [
+     "foot volleyball",
+     "soda pop serve",
+     "colpop",
+     "9 to 7"
+    ],
+    "queries": [
+     "Hamin soda pop",
+     "Bamby colpop"
+    ]
+   },
+   "tw": {
+    "summary": "河玟展現得意技「汽水發球」，並在9比7平分激戰後靠著「可樂炸雞」防守成功，與斑比聯手獲勝",
+    "keywords": [
+     "足排球",
+     "汽水發球",
+     "可樂炸雞",
+     "9比7"
+    ],
+    "queries": [
+     "河玟 汽水發球",
+     "斑比 可樂炸雞"
+    ]
+   }
+  },
+  {
+   "start": 4602,
+   "ko": "마지막 3대2 족구에서 작곡즈가 듀스 접전 끝에 노라인과 밤비 팀을 꺾고 승리한다",
+   "ja": {
+    "summary": "最後の3対2のチョックで、作曲ズがジュースの接戦の末ノラインとバンビのチームを下し勝利する",
+    "keywords": [
+     "チョック",
+     "作曲ズ",
+     "3対2",
+     "最終勝利"
+    ],
+    "queries": [
+     "PLAVE 作曲ズ 勝利",
+     "チョック 最終勝者"
+    ]
+   },
+   "en": {
+    "summary": "In the final 3-vs-2 foot volleyball match, the composer trio defeats the No line and Bamby team after a close deuce",
+    "keywords": [
+     "foot volleyball",
+     "composer line",
+     "3 vs 2",
+     "final win"
+    ],
+    "queries": [
+     "PLAVE composer line",
+     "foot volleyball winner"
+    ]
+   },
+   "tw": {
+    "summary": "在最後的3對2足排球賽中，作曲組在平分激戰後擊敗諾line與斑比隊奪冠",
+    "keywords": [
+     "足排球",
+     "作曲組",
+     "3對2",
+     "最終勝利"
+    ],
+    "queries": [
+     "PLAVE 作曲組",
+     "足排球 冠軍"
+    ]
+   }
+  },
+  {
    "start": 4895,
    "ko": "복주머니를 들고 단체 인증샷과 개인 셀카를 찍으며 은호가 고구마 하트 포즈를 선보인다",
    "ja": {
@@ -46,6 +1452,436 @@
     "queries": [
      "銀虎 地瓜愛心",
      "PLAVE 福袋"
+    ]
+   }
+  },
+  {
+   "start": 5068,
+   "ko": "복주머니가 제멋대로 날아다니며 멤버들을 의자로 이끌어 타로집으로 이동하고 노아가 의자에 감전된 듯 떤다",
+   "ja": {
+    "summary": "福袋が勝手に飛び回りメンバーを椅子へ導いてタロット屋へ移動し、ノアが椅子に感電したように震える",
+    "keywords": [
+     "福袋",
+     "クィディッチ",
+     "タロット屋",
+     "感電椅子"
+    ],
+    "queries": [
+     "ノア 椅子 感電",
+     "福袋 クィディッチ"
+    ]
+   },
+   "en": {
+    "summary": "The lucky pouch flies around on its own, leading the members to chairs in a tarot shop where Noah shakes as if electrocuted",
+    "keywords": [
+     "lucky pouch",
+     "Quidditch",
+     "tarot shop",
+     "electric chair"
+    ],
+    "queries": [
+     "Noah chair shock",
+     "lucky pouch Quidditch"
+    ]
+   },
+   "tw": {
+    "summary": "福袋自己亂飛並引導成員坐上椅子移動到塔羅店，諾亞坐在椅子上抖得像觸電一樣",
+    "keywords": [
+     "福袋",
+     "魁地奇",
+     "塔羅店",
+     "觸電椅"
+    ],
+    "queries": [
+     "諾亞 椅子 觸電",
+     "福袋 魁地奇"
+    ]
+   }
+  },
+  {
+   "start": 5358,
+   "ko": "타로 술사로 변신한 노아가 달 카드를 아스테룸과 테라인이 랍스타를 구워 먹는 그림으로 해석한다",
+   "ja": {
+    "summary": "タロット占い師に変身したノアが、月のカードを「アステルムとテラ人がロブスターを焼いて食べる絵」と解釈する",
+    "keywords": [
+     "タロット",
+     "月のカード",
+     "アステルム",
+     "ロブスター"
+    ],
+    "queries": [
+     "ノア タロット 月のカード",
+     "ノア ロブスター"
+    ]
+   },
+   "en": {
+    "summary": "Transformed into a tarot reader, Noah interprets the Moon card as Asterum and Terrans roasting lobster to eat",
+    "keywords": [
+     "tarot",
+     "moon card",
+     "Asterum",
+     "lobster"
+    ],
+    "queries": [
+     "Noah tarot moon",
+     "Noah lobster"
+    ]
+   },
+   "tw": {
+    "summary": "變身塔羅師的諾亞，把月亮牌解讀成Asterum和地球人一起烤龍蝦吃的圖",
+    "keywords": [
+     "塔羅",
+     "月亮牌",
+     "Asterum",
+     "龍蝦"
+    ],
+    "queries": [
+     "諾亞 塔羅 月亮牌",
+     "諾亞 龍蝦"
+    ]
+   }
+  },
+  {
+   "start": 5576,
+   "ko": "노아가 달 카드의 늑대와 사슴을 은호와 밤비로 지목하며 사슴이 늑대에게 잡아먹힌다고 해석해 웃음을 준다",
+   "ja": {
+    "summary": "ノアが月のカードの狼と鹿をウノとバンビと指名し、鹿が狼に食べられると解釈して笑いを誘う",
+    "keywords": [
+     "タロット",
+     "狼",
+     "鹿",
+     "さすが"
+    ],
+    "queries": [
+     "ウノ 狼の匂い",
+     "バンビ 死んだ鹿"
+    ]
+   },
+   "en": {
+    "summary": "Noah identifies the wolf and deer on the Moon card as Eunho and Bamby, joking that the deer gets eaten by the wolf",
+    "keywords": [
+     "tarot",
+     "wolf",
+     "deer",
+     "reading"
+    ],
+    "queries": [
+     "Eunho wolf smell",
+     "Bamby deer tarot"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把月亮牌上的狼和鹿指為銀虎和斑比，並解讀鹿會被狼吃掉引起爆笑",
+    "keywords": [
+     "塔羅",
+     "狼",
+     "鹿",
+     "不愧是"
+    ],
+    "queries": [
+     "銀虎 狼味",
+     "斑比 鹿 塔羅"
+    ]
+   }
+  },
+  {
+   "start": 5731,
+   "ko": "노아가 왕 카드를 자신이라고 주장하며 레이저 제모 때문에 뒷머리를 떼서 수염에 심겠다고 한다",
+   "ja": {
+    "summary": "ノアが王のカードを自分だと主張し、レーザー脱毛のため後ろ髪を移植してヒゲを生やすと語る",
+    "keywords": [
+     "タロット",
+     "王のカード",
+     "レーザー脱毛",
+     "ヒゲ"
+    ],
+    "queries": [
+     "ノア 後ろ髪 ヒゲ",
+     "ノア 王のカード"
+    ]
+   },
+   "en": {
+    "summary": "Noah claims the King card represents him and says he will transplant hair from the back of his head to grow a beard due to laser hair removal",
+    "keywords": [
+     "tarot",
+     "king card",
+     "laser removal",
+     "beard"
+    ],
+    "queries": [
+     "Noah beard hair",
+     "Noah king card"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞主張國王牌就是自己，並說因為做過雷射除毛，要把後腦勺的頭髮移來種鬍子",
+    "keywords": [
+     "塔羅",
+     "國王牌",
+     "雷射除毛",
+     "鬍子"
+    ],
+    "queries": [
+     "諾亞 後腦勺 鬍子",
+     "諾亞 國王牌"
+    ]
+   }
+  },
+  {
+   "start": 5894,
+   "ko": "완전한 사랑 카드를 보고 칼리고 습격 상황극을 벌이다 노아가 2026년에는 밤비를 조심하라고 결론짓는다",
+   "ja": {
+    "summary": "「完全な愛」のカードを見てCaligo襲撃の寸劇を繰り広げ、ノアが2026年はバンビに気をつけろと結論づける",
+    "keywords": [
+     "タロット",
+     "完全な愛",
+     "Caligo",
+     "バンビ注意"
+    ],
+    "queries": [
+     "ノア バンビに気をつけろ",
+     "PLAVE タロット寸劇"
+    ]
+   },
+   "en": {
+    "summary": "Seeing the “Perfect Love” card, they act out a Caligo attack skit, and Noah concludes to watch out for Bamby in 2026",
+    "keywords": [
+     "tarot",
+     "perfect love",
+     "Caligo",
+     "watch out for Bamby"
+    ],
+    "queries": [
+     "Noah watch out Bamby",
+     "PLAVE tarot skit"
+    ]
+   },
+   "tw": {
+    "summary": "看到「完全的愛」牌後展開Caligo襲擊小劇場，諾亞總結2026年要小心斑比",
+    "keywords": [
+     "塔羅",
+     "完全的愛",
+     "Caligo",
+     "小心斑比"
+    ],
+    "queries": [
+     "諾亞 小心斑比",
+     "PLAVE 塔羅小劇場"
+    ]
+   }
+  },
+  {
+   "start": 6048,
+   "ko": "포징이로 변신한 노아의 운세를 하민과 멤버들이 봐주며 하민 수호자 모방과 반역 스토리 상황극을 펼친다",
+   "ja": {
+    "summary": "ポジンイに変身したノアの運勢をハミンとメンバーが占い、ハミンの守護者モノマネと反逆の寸劇を繰り広げる",
+    "keywords": [
+     "ポジンイ",
+     "タロット",
+     "吊られた男",
+     "守護者"
+    ],
+    "queries": [
+     "ノア ポジンイ タロット",
+     "ハミン モノマネ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and the members read the fortune of Noah transformed into Pojingi, acting out a skit of guardian mimicry and rebellion",
+    "keywords": [
+     "Pojingi",
+     "tarot",
+     "hanged man",
+     "guardian"
+    ],
+    "queries": [
+     "Noah Pojingi tarot",
+     "Hamin copycat"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和成員們幫變身成Pojingi的諾亞算運勢，上演模仿守護者與叛變的小劇場",
+    "keywords": [
+     "Pojingi",
+     "塔羅",
+     "吊人",
+     "守護者"
+    ],
+    "queries": [
+     "諾亞 Pojingi 塔羅",
+     "河玟 模仿"
+    ]
+   }
+  },
+  {
+   "start": 6450,
+   "ko": "노아가 카드를 하민의 반역으로 풀이하며 하민이 왕관을 녹여 사자로 바꿨다고 우긴다",
+   "ja": {
+    "summary": "ノアがカードをハミンの反逆と解釈し、ハミンが王冠を溶かしてライオンに変えたと言い張る",
+    "keywords": [
+     "タロット",
+     "反逆",
+     "王冠",
+     "守護者"
+    ],
+    "queries": [
+     "ノア ハミン反逆",
+     "ウノ 吊られた5人"
+    ]
+   },
+   "en": {
+    "summary": "Noah interprets the cards as Hamin’s rebellion, insisting that Hamin melted the crown and reshaped it into a lion",
+    "keywords": [
+     "tarot",
+     "rebellion",
+     "crown",
+     "guardian"
+    ],
+    "queries": [
+     "Noah Hamin rebellion",
+     "Eunho hanged man"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把牌解讀成河玟叛變，硬說河玟把皇冠融掉改成獅子的形狀",
+    "keywords": [
+     "塔羅",
+     "叛變",
+     "皇冠",
+     "守護者"
+    ],
+    "queries": [
+     "諾亞 河玟 叛變",
+     "銀虎 五個吊人"
+    ]
+   }
+  },
+  {
+   "start": 6583,
+   "ko": "플리를 위한 타로에서 힘 세계 완전한 사랑 카드가 나오자 노아가 포탈과 노아 궁전 그리고 밤비의 큰 사랑을 해석한다",
+   "ja": {
+    "summary": "PLLIのためのタロットで力・世界・完全な愛が出て、ノアがポータルとノア宮殿、そしてバンビの大きな愛を解釈する",
+    "keywords": [
+     "PLLIタロット",
+     "完全な愛",
+     "ノア宮殿",
+     "ポータル"
+    ],
+    "queries": [
+     "ノア PLLIタロット",
+     "ノア バンビ 大きな愛"
+    ]
+   },
+   "en": {
+    "summary": "Drawing Strength, The World, and Perfect Love for PLLI, Noah interprets them as a portal, Noah’s palace, and Bamby’s overwhelming love",
+    "keywords": [
+     "PLLI tarot",
+     "perfect love",
+     "Noah palace",
+     "portal"
+    ],
+    "queries": [
+     "Noah PLLI tarot",
+     "Noah Bamby love"
+    ]
+   },
+   "tw": {
+    "summary": "幫PLLI算的塔羅抽到力量、世界、完全的愛，諾亞解讀為傳送門、諾亞宮殿與斑比巨大的愛",
+    "keywords": [
+     "PLLI塔羅",
+     "完全的愛",
+     "諾亞宮殿",
+     "傳送門"
+    ],
+    "queries": [
+     "諾亞 PLLI塔羅",
+     "諾亞 斑比 巨大的愛"
+    ]
+   }
+  },
+  {
+   "start": 6906,
+   "ko": "타로 의자에서 캡처 타임을 진행하던 중 노아가 기억을 잃고 깨어나 옥장판을 찾으며 멤버들이 각자 포즈를 취한다",
+   "ja": {
+    "summary": "タロット椅子でスクショタイム中、ノアが記憶を失って目を覚まし玉マットを探し、メンバーが各自ポーズを取る",
+    "keywords": [
+     "スクショタイム",
+     "記憶喪失",
+     "玉マット",
+     "カエル"
+    ],
+    "queries": [
+     "ノア 記憶喪失",
+     "ハミン 玉マット"
+    ]
+   },
+   "en": {
+    "summary": "During screenshot time on the tarot chairs, Noah wakes up acting amnesiac and looking for a jade mat while the members pose",
+    "keywords": [
+     "screenshot time",
+     "amnesia",
+     "jade mat",
+     "frog"
+    ],
+    "queries": [
+     "Noah amnesia",
+     "Hamin jade mat"
+    ]
+   },
+   "tw": {
+    "summary": "在塔羅椅上進行截圖時間時，諾亞突然失憶醒來找玉石墊，成員們各自擺姿勢",
+    "keywords": [
+     "截圖時間",
+     "失憶",
+     "玉石墊",
+     "青蛙"
+    ],
+    "queries": [
+     "諾亞 失憶",
+     "河玟 玉石墊"
+    ]
+   }
+  },
+  {
+   "start": 7170,
+   "ko": "2026년 첫 라이브를 마무리하며 엔딩곡으로 멈추지 않아를 듣고 새해 인사를 전한다",
+   "ja": {
+    "summary": "2026年初ライブを締めくくり、エンディング曲「We Don’t Stop」を聴きながら新年の挨拶を伝える",
+    "keywords": [
+     "エンディング",
+     "We Don’t Stop",
+     "赤兎馬",
+     "新年挨拶"
+    ],
+    "queries": [
+     "PLAVE 260102 エンディング",
+     "PLAVE We Don’t Stop"
+    ]
+   },
+   "en": {
+    "summary": "Wrapping up their first live of 2026, they play “We Don’t Stop” as the ending song and share New Year’s greetings",
+    "keywords": [
+     "ending song",
+     "We Don’t Stop",
+     "red horse",
+     "New Year"
+    ],
+    "queries": [
+     "PLAVE 260102 ending",
+     "PLAVE We Don’t Stop"
+    ]
+   },
+   "tw": {
+    "summary": "結束2026年首場直播，聽著片尾曲《We Don’t Stop》向大家送上新年問候",
+    "keywords": [
+     "片尾曲",
+     "We Don’t Stop",
+     "赤兔馬",
+     "新年問候"
+    ],
+    "queries": [
+     "PLAVE 260102 片尾曲",
+     "PLAVE We Don’t Stop"
     ]
    }
   }
