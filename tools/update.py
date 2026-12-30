@@ -325,6 +325,35 @@ def episodes(V):
     return out
 
 
+def cats(V, ep):
+    """첫 화면의 장면 모음(tools/cats.json). 에피소드 키워드로 자동으로 나눈다. 앞에 picks, 나머지는 방송 순서"""
+    p, out = TOOLS / 'cats.json', {}
+    if not p.exists():
+        return [], out
+    who, rows = ['예준', '노아', '밤비', '은호', '하민'], []
+    for vi, v in enumerate(V):
+        ks = [(e, e[4].split('|')) for e in ep.get(v['id'], [])]
+        n = {}
+        for _, ws in ks:
+            for w in set(ws):
+                n[w] = n.get(w, 0) + 1
+        for e, ws in ks:
+            # 띄어쓴 말은 추천 검색어라서 뺀다. 한 방송 전체에 붙은 말(생일 등)은 설명에도 나올 때만 본다
+            flat = re.sub(r'\W', '', e[3])
+            rows.append((vi, e, [(w, n[w] < 8 or w in flat) for w in ws if ' ' not in w]))
+    out['list'] = []
+    for c in read(p)['cats']:
+        rx, no = re.compile(c['rx']), re.compile(c['not'] or '(?!)')
+        first = {(d, t): k for k, (d, t) in enumerate(map(tuple, c['picks']))}
+        mine = [[vi, e[0], times(V[vi])[e[2]], sum(1 << who.index(m) for m in e[5] if m in who), e[3]]
+                for vi, e, ws in rows if (V[vi]['date'][2:].replace('-', ''), e[0]) in first or any((ok or c['key'] == 'game') and rx.search(w) and not no.search(w) for w, ok in ws)]
+        rank = lambda r: first.get((V[r[0]]['date'][2:].replace('-', ''), r[1]), 999)
+        mine.sort(key=rank)
+        out[f"cat-{c['key']}.json"] = dump(mine)
+        out['list'].append([c['key'], c['name'], len(mine), sum(rank(r) < 999 for r in mine)])
+    return out.pop('list'), out
+
+
 def words_in(name):
     """tools 폴더의 목록 파일. 빈 줄과 #으로 시작하는 설명은 건너뛴다"""
     p = TOOLS / name
@@ -376,12 +405,15 @@ def publish(files, state, model=None):
     nick = lambda w: re.sub('님$', '', w) in names or w.endswith('님') and not TITLES.fullmatch(w[:-1])
     near = {k: [w for w in ws if not nick(w)] for k, ws in read(DATA / 'related.json').items() if not nick(k)}
     out['related.json'] = dump({k: ws for k, ws in near.items() if ws})
-    out['episodes.json'] = dump(episodes(V))
+    ep = episodes(V)
+    out['episodes.json'] = dump(ep)
+    groups, extra = cats(V, ep)
+    out.update(extra)
     mark = lambda n: hashlib.sha1(out[n].encode()).hexdigest()[:10]
     tips = TOOLS / 'tips.txt'            # 첫 화면 추천어. 한 줄에 하나씩
     tips = [w.strip() for w in tips.read_text('utf-8-sig').splitlines() if w.strip()] if tips.exists() else []
     out['manifest.json'] = json.dumps({
-        'tips': tips,
+        'tips': tips, 'cats': [[k, name['ko'], n, first, mark(f'cat-{k}.json')] for k, name, n, first in groups],
         'rows': sum(len(v['d']) for v in V),
         'files': [[n, mark(n), len(vs)] for n, vs in files],
         'scenes': mark('scenes.json'), 'related': mark('related.json'), 'episodes': mark('episodes.json'),

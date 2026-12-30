@@ -137,9 +137,17 @@ def build(lang, folder, name, ko, state, files):
         out[n] = u.lines(rows)
     ep, count = episodes(V, lang)
     out['episodes.json'] = u.dump(ep)
+    groups, order = [], [v['id'] for v in V]
+    text = {i: {r[0]: r[3] for r in rows} for i, rows in ep.items()}
+    names = {c['key']: c['name'] for c in u.read(u.TOOLS / 'cats.json')['cats']} if (u.TOOLS / 'cats.json').exists() else {}
+    for k, _, _, first, _ in ko.get('cats', []):       # 한국어판과 같은 장면 모음. 번역한 장면만 넣는다
+        rows = [(n, [*r[:4], text[order[r[0]]][r[1]]]) for n, r in enumerate(u.read(u.DATA / f'cat-{k}.json')) if r[1] in text.get(order[r[0]], {})]
+        out[f'cat-{k}.json'] = u.dump([r for _, r in rows])
+        groups.append([k, names[k][lang], len(rows), sum(n < first for n, _ in rows)])
     mark = lambda n: hashlib.sha1(out[n].encode()).hexdigest()[:10]
     out['manifest.json'] = u.dump({
         'tips': list(dict.fromkeys(w for b in blocks('tips.txt') for w in b.get(lang, []))), 'terms': [w for w, _ in W],
+        'cats': [[*g, mark(f'cat-{g[0]}.json')] for g in groups],
         'files': [[f'{lang}/{n}', mark(n), len(vs)] for n, vs in files], 'episodes': mark('episodes.json'),
         'ko': {'files': ko['files'], 'episodes': ko['episodes']}, 'videos': ko['videos']})
     out['state.json'] = json.dumps({i: done[i] for i in sorted(done) if i in sig}, indent=0)
