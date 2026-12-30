@@ -1,0 +1,2507 @@
+{
+ "videoId": "Y6rjPy8XLAo",
+ "date": "2025-04-10",
+ "episodes": [
+  {
+   "start": 165,
+   "ko": "은호가 코가 막혀 감기 이슈를 전하며 플리들에게 감기 조심을 당부한다",
+   "ja": {
+    "summary": "ウノが鼻詰まりの風邪事情を伝え、PLLIたちに風邪に気をつけるよう呼びかける",
+    "keywords": [
+     "風邪",
+     "鼻詰まり",
+     "ハプニング",
+     "PLLI"
+    ],
+    "queries": [
+     "ウノ 風邪 鼻詰まり",
+     "ウノ 咳払い 了承"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares his stuffy nose cold update and reminds PLLI to watch out for colds",
+    "keywords": [
+     "cold",
+     "stuffy nose",
+     "update",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho cold stuffy nose",
+     "Eunho cough note"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎傳達鼻塞的感冒近況，並提醒PLLI們小心別感冒",
+    "keywords": [
+     "感冒",
+     "鼻塞",
+     "近況",
+     "PLLI"
+    ],
+    "queries": [
+     "銀虎 感冒鼻塞",
+     "銀虎 輕咳見諒"
+    ]
+   }
+  },
+  {
+   "start": 289,
+   "ko": "은호가 야생 늑대 무리에서는 칙칙이 대신 풀잎으로 콧물을 뺀다고 한다",
+   "ja": {
+    "summary": "ウノが野生の狼の群れではスプレーの代わりに草の葉で鼻水を取ると話す",
+    "keywords": [
+     "野生の狼",
+     "草の葉",
+     "鼻水",
+     "設定"
+    ],
+    "queries": [
+     "ウノ 野生の狼 草の葉",
+     "ウノ 鼻水 抜き方"
+    ]
+   },
+   "en": {
+    "summary": "Eunho claims wild wolf packs use blades of grass instead of nasal spray to clear runny noses",
+    "keywords": [
+     "wild wolf",
+     "grass blade",
+     "runny nose",
+     "lore"
+    ],
+    "queries": [
+     "Eunho wild wolf grass",
+     "Eunho clear nose"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說野生狼群不用噴鼻器，而是用草葉來把鼻涕清出來",
+    "keywords": [
+     "野生狼",
+     "草葉",
+     "鼻涕",
+     "設定"
+    ],
+    "queries": [
+     "銀虎 野生狼草葉",
+     "銀虎 清鼻涕"
+    ]
+   }
+  },
+  {
+   "start": 370,
+   "ko": "은호가 오토바이를 타다 벚꽃을 봤고 늑대 무리 우두머리를 동생에게 넘겼다고 한다",
+   "ja": {
+    "summary": "ウノがバイクに乗っている時に桜を見て、狼の群れのボスを弟に譲ったと話す",
+    "keywords": [
+     "桜",
+     "バイク",
+     "狼の群れ",
+     "ボス"
+    ],
+    "queries": [
+     "ウノ バイク 桜",
+     "ウノ 狼 ボス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he saw cherry blossoms while riding a motorcycle and passed leadership of his wolf pack to his younger brother",
+    "keywords": [
+     "cherry blossom",
+     "motorcycle",
+     "wolf pack",
+     "leader"
+    ],
+    "queries": [
+     "Eunho motorcycle blossom",
+     "Eunho wolf leader"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說騎重機時看到了櫻花，並把狼群首領的位子讓給了弟弟",
+    "keywords": [
+     "櫻花",
+     "機車",
+     "狼群",
+     "首領"
+    ],
+    "queries": [
+     "銀虎 機車櫻花",
+     "銀虎 狼群首領"
+    ]
+   }
+  },
+  {
+   "start": 413,
+   "ko": "하민이 예준 은호 하민 조합을 잠기돌이라 부르며 탄생 1주년을 이야기한다",
+   "ja": {
+    "summary": "ハミンがイェジュン、ウノ、ハミンの組み合わせをチャムギドルと呼び誕生1周年を語る",
+    "keywords": [
+     "チャムギドル",
+     "組み合わせ",
+     "1周年",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン チャムギドル 誕生日",
+     "PLAVE チャムギドル"
+    ]
+   },
+   "en": {
+    "summary": "Hamin calls the Yejun, Eunho, and Hamin trio “Jamgidol” and talks about their first anniversary",
+    "keywords": [
+     "Jamgidol",
+     "trio",
+     "1st anniversary",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Jamgidol birthday",
+     "PLAVE Jamgidol"
+    ]
+   },
+   "tw": {
+    "summary": "河玟把藝俊、銀虎、河玟組合稱為Jamgidol，並聊到誕生1週年",
+    "keywords": [
+     "Jamgidol",
+     "組合",
+     "1週年",
+     "誕辰"
+    ],
+    "queries": [
+     "河玟 Jamgidol 誕辰",
+     "PLAVE Jamgidol"
+    ]
+   }
+  },
+  {
+   "start": 475,
+   "ko": "예준이 제철 주꾸미의 쌀알을 언급하며 제철 음식을 많이 먹으라고 한다",
+   "ja": {
+    "summary": "イェジュンが旬のイイダコの米粒のような卵に触れ、旬の食べ物をたくさん食べるよう勧める",
+    "keywords": [
+     "イイダコ",
+     "旬の食べ物",
+     "米粒",
+     "食べ物"
+    ],
+    "queries": [
+     "イェジュン 旬 イイダコ",
+     "イェジュン イイダコ おすすめ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun mentions the rice-like roe inside seasonal webfoot octopus and encourages eating seasonal foods",
+    "keywords": [
+     "webfoot octopus",
+     "seasonal food",
+     "rice roe",
+     "food"
+    ],
+    "queries": [
+     "Yejun seasonal octopus",
+     "Yejun octopus pick"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊提到當季小章魚裡像米粒般的卵，鼓勵大家多吃當季美食",
+    "keywords": [
+     "小章魚",
+     "當季食物",
+     "米粒",
+     "食物"
+    ],
+    "queries": [
+     "藝俊 當季小章魚",
+     "藝俊 推薦小章魚"
+    ]
+   }
+  },
+  {
+   "start": 533,
+   "ko": "예준이 밤비가 은호의 현미 가래떡을 훔치려 했지만 은호가 목숨같이 지켰다고 한다",
+   "ja": {
+    "summary": "イェジュンが、バンビがウノの玄米餅を盗もうとしたがウノが命懸けで守ったと話す",
+    "keywords": [
+     "玄米餅",
+     "チートデイ",
+     "ダイエット"
+    ],
+    "queries": [
+     "ウノ 玄米餅 バンビ",
+     "イェジュン 玄米餅"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says Bamby tried to steal Eunho’s brown rice tteok, but Eunho guarded it with his life",
+    "keywords": [
+     "brown rice tteok",
+     "cheat day",
+     "diet"
+    ],
+    "queries": [
+     "Eunho rice cake Bamby",
+     "Yejun rice cake"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說斑比想偷吃銀虎的糙米年糕，但銀虎拚死守住了",
+    "keywords": [
+     "糙米年糕",
+     "放縱日",
+     "減肥"
+    ],
+    "queries": [
+     "銀虎 糙米年糕 斑比",
+     "藝俊 糙米年糕"
+    ]
+   }
+  },
+  {
+   "start": 644,
+   "ko": "은호가 노아에게 어디로든 문을 빌려 서울 대모산입구와 양재천에 다녀왔다고 한다",
+   "ja": {
+    "summary": "ウノがノアからどこでもドアを借りてソウルの大母山入口と良才川に行ってきたと話す",
+    "keywords": [
+     "大母山入口",
+     "良才川",
+     "どこでもドア"
+    ],
+    "queries": [
+     "ウノ 大母山入口 良才川",
+     "ウノ ソウル 桜"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he borrowed Noah’s Anywhere Door to visit Daemosan Station and Yangjaecheon in Seoul",
+    "keywords": [
+     "Daemosan",
+     "Yangjaecheon",
+     "Anywhere Door"
+    ],
+    "queries": [
+     "Eunho Daemosan Yangjaecheon",
+     "Eunho Seoul blossom"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說向諾亞借了任意門去首爾的大母山入口站和良才川賞櫻",
+    "keywords": [
+     "大母山入口",
+     "良才川",
+     "任意門"
+    ],
+    "queries": [
+     "銀虎 大母山入口 良才川",
+     "銀虎 首爾賞櫻"
+    ]
+   }
+  },
+  {
+   "start": 721,
+   "ko": "은호가 마법의 망토를 쓰고 테라에서 키링을 단 플리를 봤다고 한다",
+   "ja": {
+    "summary": "ウノが魔法のマントを着てテラでキーホルダーを付けたPLLIを見かけたと言う",
+    "keywords": [
+     "魔法のマント",
+     "キーホルダー",
+     "人形",
+     "PLLI"
+    ],
+    "queries": [
+     "ウノ 魔法のマント PLLI",
+     "ウノ キーホルダー 目撃"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he wore an invisibility cloak on Terra and spotted a PLLI carrying a PLAVE keyring",
+    "keywords": [
+     "magic cloak",
+     "keyring",
+     "doll",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho magic cloak PLLI",
+     "Eunho keyring spot"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己披著隱形斗篷去Terra，親眼看到包包掛著吊飾的PLLI",
+    "keywords": [
+     "魔法斗篷",
+     "吊飾",
+     "娃娃",
+     "PLLI"
+    ],
+    "queries": [
+     "銀虎 魔法斗篷 PLLI",
+     "銀虎 目擊吊飾"
+    ]
+   }
+  },
+  {
+   "start": 813,
+   "ko": "예준이 플리와 벚꽃놀이를 가면 꽃잎이 흩날릴 때 사진을 찍고 싶다고 한다",
+   "ja": {
+    "summary": "イェジュンがPLLIとお花見に行ったら花びらが舞う瞬間に写真を撮りたいと話す",
+    "keywords": [
+     "お花見",
+     "写真",
+     "花びら",
+     "PLLI"
+    ],
+    "queries": [
+     "イェジュン お花見 写真",
+     "イェジュン 桜 舞う瞬間"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says if he goes cherry blossom viewing with PLLI, he wants to take a photo as petals scatter",
+    "keywords": [
+     "cherry blossom",
+     "photo",
+     "petals",
+     "PLLI"
+    ],
+    "queries": [
+     "Yejun blossom photo",
+     "Yejun scattering petals"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說如果和PLLI去賞櫻，想在花瓣紛飛的瞬間拍下照片",
+    "keywords": [
+     "賞櫻",
+     "照片",
+     "花瓣",
+     "PLLI"
+    ],
+    "queries": [
+     "藝俊 賞櫻拍照",
+     "藝俊 花瓣紛飛"
+    ]
+   }
+  },
+  {
+   "start": 868,
+   "ko": "하민이 한강에서 자전거를 타고 한강 라면을 먹어보고 싶다고 한다",
+   "ja": {
+    "summary": "ハミンが漢江で自転車に乗り、漢江ラーメンを食べてみたいと話す",
+    "keywords": [
+     "漢江",
+     "自転車",
+     "漢江ラーメン",
+     "タルンイ"
+    ],
+    "queries": [
+     "ハミン 漢江ラーメン",
+     "イェジュン タルンイ YouTube"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he wants to ride a bike along the Han River and try Han River instant ramen",
+    "keywords": [
+     "Han River",
+     "bike",
+     "Han River ramen",
+     "Ttareungi"
+    ],
+    "queries": [
+     "Hamin Han River ramen",
+     "Yejun Ttareungi YouTube"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說想在漢江騎腳踏車，並試試看漢江泡麵",
+    "keywords": [
+     "漢江",
+     "腳踏車",
+     "漢江泡麵",
+     "Ttareungi"
+    ],
+    "queries": [
+     "河玟 漢江泡麵",
+     "藝俊 Ttareungi YouTube"
+    ]
+   }
+  },
+  {
+   "start": 962,
+   "ko": "하민이 위버스 댓글을 보며 뒤에 있는 밤비가 칭찬 감옥에 갇혀있다고 놀린다",
+   "ja": {
+    "summary": "ハミンがWeverseのコメントを見ながら、後ろにいるバンビが褒め監獄に閉じ込められているとからかう",
+    "keywords": [
+     "褒め監獄",
+     "5人配信",
+     "ノイキャン"
+    ],
+    "queries": [
+     "ハミン バンビ 褒め監獄",
+     "PLAVE 5人配信"
+    ]
+   },
+   "en": {
+    "summary": "Hamin checks Weverse comments and jokes that Bamby in the back is locked inside praise prison",
+    "keywords": [
+     "praise prison",
+     "5-member live",
+     "noise canceling"
+    ],
+    "queries": [
+     "Hamin Bamby praise prison",
+     "PLAVE 5-member live"
+    ]
+   },
+   "tw": {
+    "summary": "河玟看著Weverse留言，調侃後面的斑比被關在稱讚監獄裡",
+    "keywords": [
+     "稱讚監獄",
+     "五人直播",
+     "降噪"
+    ],
+    "queries": [
+     "河玟 斑比 稱讚監獄",
+     "PLAVE 五人直播"
+    ]
+   }
+  },
+  {
+   "start": 1008,
+   "ko": "예준과 하민이 같은 코치님에게 PT를 받는 사실을 방송에서 공개한다",
+   "ja": {
+    "summary": "イェジュンとハミンが同じコーチからパーソナルトレーニングを受けていることを公開する",
+    "keywords": [
+     "PT",
+     "運動",
+     "コーチ",
+     "ジム"
+    ],
+    "queries": [
+     "イェジュン ハミン PT 公開",
+     "ハミン ウェイト コア"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin reveal on air that they both take personal training from the same coach",
+    "keywords": [
+     "PT",
+     "workout",
+     "coach",
+     "gym"
+    ],
+    "queries": [
+     "Yejun Hamin PT reveal",
+     "Hamin core workout"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟在直播中公開兩人跟著同一位教練做一對一重訓",
+    "keywords": [
+     "PT",
+     "運動",
+     "教練",
+     "健身房"
+    ],
+    "queries": [
+     "藝俊 河玟 公開PT",
+     "河玟 核心訓練"
+    ]
+   }
+  },
+  {
+   "start": 1096,
+   "ko": "하민이 예전엔 운동으로 관리했지만 요즘은 식단으로 몸의 프레임을 다듬는다고 한다",
+   "ja": {
+    "summary": "ハミンが以前は運動で管理していたが、最近は食事で体のフレームを整えていると話す",
+    "keywords": [
+     "食事管理",
+     "コア運動",
+     "体調管理",
+     "バランス"
+    ],
+    "queries": [
+     "ハミン 食事管理",
+     "ハミン コア運動"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he used to manage his body through workouts, but now focuses on diet and balance",
+    "keywords": [
+     "diet",
+     "core workout",
+     "body care",
+     "balance"
+    ],
+    "queries": [
+     "Hamin diet care",
+     "Hamin core workout"
+    ]
+   },
+   "tw": {
+    "summary": "河玟表示以前靠運動管理身材，最近則靠飲食調整體態與平衡",
+    "keywords": [
+     "飲食",
+     "核心運動",
+     "身材管理",
+     "平衡"
+    ],
+    "queries": [
+     "河玟 飲食管理",
+     "河玟 核心運動"
+    ]
+   }
+  },
+  {
+   "start": 1143,
+   "ko": "은호가 PT 후 복근 100회 나머지 수업을 받아 혼난 느낌이 들었다고 한다",
+   "ja": {
+    "summary": "ウノがPT後に腹筋100回の居残りトレーニングをさせられ、叱られた気分だったと話す",
+    "keywords": [
+     "PT",
+     "腹筋",
+     "居残り",
+     "寂しさ"
+    ],
+    "queries": [
+     "ウノ 腹筋100回 寂しい",
+     "イェジュン ウノ PT"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he felt scolded after being given 100 extra abs reps like detention after PT",
+    "keywords": [
+     "PT",
+     "abs",
+     "detention",
+     "hurt feelings"
+    ],
+    "queries": [
+     "Eunho 100 abs hurt",
+     "Yejun Eunho PT"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說PT後被留下來多做100下腹肌，感覺像留校察看被罵了一樣",
+    "keywords": [
+     "PT",
+     "腹肌",
+     "留校",
+     "委屈"
+    ],
+    "queries": [
+     "銀虎 100下腹肌 委屈",
+     "藝俊 銀虎 PT"
+    ]
+   }
+  },
+  {
+   "start": 1235,
+   "ko": "예준이 복근을 왕자라고 불러 올드스쿨이라는 반응을 듣는다",
+   "ja": {
+    "summary": "イェジュンが腹筋を「王」の字と呼び、オールドスクールだという反応を受ける",
+    "keywords": [
+     "腹筋",
+     "王の字",
+     "オールドスクール",
+     "シックスパック"
+    ],
+    "queries": [
+     "イェジュン 王の字 腹筋",
+     "ハミン イェジュン 王の字"
+    ]
+   },
+   "en": {
+    "summary": "Yejun calls abs a “Wang (king) shape” and gets teased for sounding old-school",
+    "keywords": [
+     "abs",
+     "Wang shape",
+     "old-school",
+     "six pack"
+    ],
+    "queries": [
+     "Yejun Wang abs",
+     "Hamin Yejun Wang"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把腹肌稱為「王」字腹肌，被笑說太老派了",
+    "keywords": [
+     "腹肌",
+     "王字",
+     "老派",
+     "六塊肌"
+    ],
+    "queries": [
+     "藝俊 王字腹肌",
+     "河玟 藝俊 王字"
+    ]
+   }
+  },
+  {
+   "start": 1270,
+   "ko": "은호가 운동을 쉬는 노아의 근손실과 체스트 프레스 무게를 궁금해한다",
+   "ja": {
+    "summary": "ウノが運動を休んでいるノアの筋損失とチェストプレスの重量を気にする",
+    "keywords": [
+     "筋損失",
+     "チェストプレス",
+     "運動"
+    ],
+    "queries": [
+     "ウノ ノア 筋損失",
+     "PLAVE ノア 運動"
+    ]
+   },
+   "en": {
+    "summary": "Eunho wonders how much muscle loss Noah has and his current chest press weight while taking a break",
+    "keywords": [
+     "muscle loss",
+     "chest press",
+     "workout"
+    ],
+    "queries": [
+     "Eunho Noah muscle loss",
+     "PLAVE Noah workout"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎好奇休息沒運動的諾亞掉了多少肌肉，以及現在臥推能推多重",
+    "keywords": [
+     "掉肌肉",
+     "臥推",
+     "運動"
+    ],
+    "queries": [
+     "銀虎 諾亞 掉肌肉",
+     "PLAVE 諾亞 運動"
+    ]
+   }
+  },
+  {
+   "start": 1349,
+   "ko": "은호가 플레이디오에서 노아와 밤비가 리쥬란과 보톡스 썰을 푼 것에 놀란다",
+   "ja": {
+    "summary": "ウノがPL:RADIOでノアとバンビがリジュランやボトックスの話をしたことに驚く",
+    "keywords": [
+     "肌管理",
+     "リジュラン",
+     "ボトックス",
+     "PL:RADIO"
+    ],
+    "queries": [
+     "ウノ ノア バンビ 皮膚科",
+     "PLAVE リジュラン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is shocked that Noah and Bamby talked about Rejuran and Botox on PL:RADIO",
+    "keywords": [
+     "skincare",
+     "Rejuran",
+     "Botox",
+     "PL:RADIO"
+    ],
+    "queries": [
+     "Eunho Noah Bamby clinic",
+     "PLAVE Rejuran"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎對諾亞和斑比在PL:RADIO聊到麗珠蘭和肉毒桿菌感到震驚",
+    "keywords": [
+     "皮膚管理",
+     "麗珠蘭",
+     "肉毒桿菌",
+     "PL:RADIO"
+    ],
+    "queries": [
+     "銀虎 諾亞 斑比 皮膚科",
+     "PLAVE 麗珠蘭"
+    ]
+   }
+  },
+  {
+   "start": 1434,
+   "ko": "예준이 피부과를 다녀온 뒤 화장품을 흡수시키며 꼼꼼히 바르게 됐다고 한다",
+   "ja": {
+    "summary": "イェジュンが皮膚科に行ってから、化粧品を吸収させながら丁寧に塗るようになったと話す",
+    "keywords": [
+     "肌管理",
+     "皮膚科",
+     "保湿クリーム",
+     "吸収"
+    ],
+    "queries": [
+     "イェジュン 肌管理",
+     "イェジュン 吸収する隙"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says after visiting a dermatologist, he now carefully applies skincare letting each layer absorb",
+    "keywords": [
+     "skincare",
+     "dermatologist",
+     "moisturizer",
+     "absorb"
+    ],
+    "queries": [
+     "Yejun skincare",
+     "Yejun absorption time"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說去完皮膚科後，開始會讓保養品吸收再仔細塗抹下一層",
+    "keywords": [
+     "皮膚管理",
+     "皮膚科",
+     "保濕霜",
+     "吸收"
+    ],
+    "queries": [
+     "藝俊 皮膚管理",
+     "藝俊 吸收時間"
+    ]
+   }
+  },
+  {
+   "start": 1503,
+   "ko": "은호가 클렌징폼 대신 비누로 세수하고 로션도 가끔 바른다고 한다",
+   "ja": {
+    "summary": "ウノが洗顔料の代わりに石鹸で顔を洗い、ローションもたまにしか塗らないと話す",
+    "keywords": [
+     "洗顔",
+     "石鹸",
+     "洗顔料",
+     "ローション"
+    ],
+    "queries": [
+     "ウノ 石鹸 洗顔",
+     "ウノ ローション"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he washes his face with bar soap instead of cleanser and only occasionally applies lotion",
+    "keywords": [
+     "face wash",
+     "soap",
+     "cleanser",
+     "lotion"
+    ],
+    "queries": [
+     "Eunho soap face wash",
+     "Eunho lotion"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說平常不用洗面乳而是用肥皂洗臉，乳液也偶爾才擦",
+    "keywords": [
+     "洗臉",
+     "肥皂",
+     "洗面乳",
+     "乳液"
+    ],
+    "queries": [
+     "銀虎 肥皂洗臉",
+     "銀虎 乳液"
+    ]
+   }
+  },
+  {
+   "start": 1556,
+   "ko": "예준과 하민이 양치와 샴푸 린스 순서 등 세세한 샤워 루틴을 설명한다",
+   "ja": {
+    "summary": "イェジュンとハミンが歯磨きやシャンプー、リンスの順番など細かいシャワールーティンを説明する",
+    "keywords": [
+     "シャワールーティン",
+     "歯磨き",
+     "シャンプー",
+     "リンス"
+    ],
+    "queries": [
+     "イェジュン シャワールーティン",
+     "ハミン シャワールーティン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin explain their detailed shower routines, including the exact order of brushing teeth, shampoo, and rinse",
+    "keywords": [
+     "shower routine",
+     "brushing teeth",
+     "shampoo",
+     "rinse"
+    ],
+    "queries": [
+     "Yejun shower routine",
+     "Hamin shower routine"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟詳細說明刷牙、洗髮與潤髮順序等細緻的洗澡流程",
+    "keywords": [
+     "洗澡流程",
+     "刷牙",
+     "洗髮精",
+     "潤髮乳"
+    ],
+    "queries": [
+     "藝俊 洗澡流程",
+     "河玟 洗澡流程"
+    ]
+   }
+  },
+  {
+   "start": 1752,
+   "ko": "은호가 OST를 틀고 차가운 물이 튈까 봐 뒤로 피해 샤워한다고 한다",
+   "ja": {
+    "summary": "ウノがOSTを流しながら冷たい水が跳ねないよう後ろに避けてシャワーすると話す",
+    "keywords": [
+     "シャワールーティン",
+     "OST",
+     "冷水",
+     "タヌクワン"
+    ],
+    "queries": [
+     "ウノ シャワー OST",
+     "ウノ タヌクワン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he plays drama OSTs and steps back to avoid cold water splashes while showering",
+    "keywords": [
+     "shower routine",
+     "OST",
+     "cold water",
+     "warm wolf king"
+    ],
+    "queries": [
+     "Eunho shower OST",
+     "Hamin cold wolf king"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說洗澡會播OST，為了不被冷水噴到會躲到後面等熱水",
+    "keywords": [
+     "洗澡流程",
+     "OST",
+     "冷水",
+     "暖狼王"
+    ],
+    "queries": [
+     "銀虎 洗澡OST",
+     "銀虎 暖狼王"
+    ]
+   }
+  },
+  {
+   "start": 1894,
+   "ko": "하민이 찬물에 들어갈 때 심장에 바로 물을 대는 건 위험하다고 알려준다",
+   "ja": {
+    "summary": "ハミンが冷水に入る時に心臓に直接水をかけるのは危険だと教える",
+    "keywords": [
+     "冷水",
+     "心臓",
+     "プール",
+     "コツ"
+    ],
+    "queries": [
+     "ハミン 心臓 冷水",
+     "ハミン 水温チェック"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares a safety tip that splashing cold water directly onto your chest is dangerous before entering a pool",
+    "keywords": [
+     "cold water",
+     "heart",
+     "pool",
+     "tip"
+    ],
+    "queries": [
+     "Hamin heart cold water",
+     "Hamin water temp"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提醒大家下冷水前直接把水潑在心臟位置非常危險",
+    "keywords": [
+     "冷水",
+     "心臟",
+     "泳池",
+     "小知識"
+    ],
+    "queries": [
+     "河玟 心臟冷水",
+     "河玟 測水溫"
+    ]
+   }
+  },
+  {
+   "start": 2025,
+   "ko": "은호가 물 온도를 맞추고 뒤로 가서 샴푸하는 샤워 방식을 재연한다",
+   "ja": {
+    "summary": "ウノが水温を合わせて後ろに下がりシャンプーするシャワー方法を再現する",
+    "keywords": [
+     "シャワールーティン",
+     "滝",
+     "シャンプー",
+     "柔軟性"
+    ],
+    "queries": [
+     "ウノ 滝 シャワー",
+     "ハミン ウノ シャワー柔軟性"
+    ]
+   },
+   "en": {
+    "summary": "Eunho acts out how he adjusts the water temperature and steps back to shampoo like avoiding a waterfall",
+    "keywords": [
+     "shower routine",
+     "waterfall",
+     "shampoo",
+     "flexibility"
+    ],
+    "queries": [
+     "Eunho waterfall shower",
+     "Hamin Eunho flexibility"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎示範調好水溫後像閃躲瀑布一樣退到後面洗頭的洗澡方式",
+    "keywords": [
+     "洗澡流程",
+     "瀑布",
+     "洗髮",
+     "柔軟度"
+    ],
+    "queries": [
+     "銀虎 瀑布洗澡",
+     "河玟 銀虎 柔軟度"
+    ]
+   }
+  },
+  {
+   "start": 2106,
+   "ko": "은호가 트리트먼트는 머리끝에만 하고 5~6분 만에 끝나는 샤워 순서를 설명한다",
+   "ja": {
+    "summary": "ウノがトリートメントは毛先だけにし、5〜6分で終わるシャワーの順番を説明する",
+    "keywords": [
+     "シャワールーティン",
+     "トリートメント",
+     "ボディソープ",
+     "背中"
+    ],
+    "queries": [
+     "ウノ シャワー5分",
+     "ウノ 背中 洗い方"
+    ]
+   },
+   "en": {
+    "summary": "Eunho explains his 5–6 minute shower order, applying hair treatment only to the ends",
+    "keywords": [
+     "shower routine",
+     "treatment",
+     "body wash",
+     "back"
+    ],
+    "queries": [
+     "Eunho 5-minute shower",
+     "Eunho wash back"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說明護髮只抹髮尾，5到6分鐘就能完成的洗澡順序",
+    "keywords": [
+     "洗澡流程",
+     "護髮",
+     "沐浴乳",
+     "背部"
+    ],
+    "queries": [
+     "銀虎 5分鐘洗澡",
+     "銀虎 洗背方式"
+    ]
+   }
+  },
+  {
+   "start": 2343,
+   "ko": "은호가 뜨거운 물로 샤워해 밤비가 화상 입을 뻔하며 따라 했다고 한다",
+   "ja": {
+    "summary": "ウノが熱いお湯でシャワーを浴びるため、バンビが火傷しそうになりながら真似したと話す",
+    "keywords": [
+     "シャワー温度",
+     "熱いお湯",
+     "肌の秘訣"
+    ],
+    "queries": [
+     "ウノ 熱いお湯 バンビ",
+     "バンビ 火傷 シャワー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Bamby nearly burned himself trying Eunho’s hot shower temperature, thinking it was his skincare secret",
+    "keywords": [
+     "shower temp",
+     "hot water",
+     "skin secret"
+    ],
+    "queries": [
+     "Eunho hot water Bamby",
+     "Bamby burn shower"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己洗澡水太燙，斑比為了學皮膚秘訣跟著洗差點燙傷",
+    "keywords": [
+     "水溫",
+     "熱水",
+     "皮膚秘訣"
+    ],
+    "queries": [
+     "銀虎 熱水斑比",
+     "斑比 燙傷洗澡"
+    ]
+   }
+  },
+  {
+   "start": 2451,
+   "ko": "예준이 사바사 대신 외바외라는 말을 만들어 하민과 은호가 감탄한다",
+   "ja": {
+    "summary": "イェジュンが「サバサ（人による）」の代わりに「ウェバウェ（宇宙人による）」という言葉を作り2人が感心する",
+    "keywords": [
+     "ウェバウェ",
+     "サバサ",
+     "ケバケ",
+     "歌詞"
+    ],
+    "queries": [
+     "イェジュン ウェバウェ",
+     "ウノ ケバケ ウェバウェ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun coins “Webawe” (alien by alien) instead of “Sabasa” (person by person), impressing Hamin and Eunho",
+    "keywords": [
+     "Webawe",
+     "Sabasa",
+     "case by case",
+     "lyrics"
+    ],
+    "queries": [
+     "Yejun Webawe",
+     "Eunho case by case"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把「因人而異」改成「因外星人而異」的外ba外，讓河玟和銀虎相當佩服",
+    "keywords": [
+     "外ba外",
+     "因人而異",
+     "視情況",
+     "歌詞"
+    ],
+    "queries": [
+     "藝俊 外ba外",
+     "銀虎 視情況外ba外"
+    ]
+   }
+  },
+  {
+   "start": 2578,
+   "ko": "하민과 멤버들이 샤워 후 슬리퍼 인사이드로 바닥 물기를 민다고 한다",
+   "ja": {
+    "summary": "ハミンとメンバーたちがシャワー後、スリッパのインサイドで床の水気を押すと話す",
+    "keywords": [
+     "水気除去",
+     "スリッパ",
+     "インサイド",
+     "シャワー"
+    ],
+    "queries": [
+     "ハミン インサイド 水気",
+     "イェジュン スリッパ インサイド"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and the members say they push water off the bathroom floor with the inside edge of their slippers",
+    "keywords": [
+     "floor water",
+     "slippers",
+     "inside kick",
+     "shower"
+    ],
+    "queries": [
+     "Hamin inside kick water",
+     "Yejun slipper inside"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和成員們說洗完澡會用拖鞋內側把地板上的水撥進排水孔",
+    "keywords": [
+     "刮水",
+     "拖鞋",
+     "內側",
+     "洗澡"
+    ],
+    "queries": [
+     "河玟 內側撥水",
+     "藝俊 拖鞋內側"
+    ]
+   }
+  },
+  {
+   "start": 2638,
+   "ko": "은호가 샤워와 피부 관리는 자신 말고 예라인을 따라 하라고 플리들에게 말한다",
+   "ja": {
+    "summary": "ウノがシャワーや肌管理は自分ではなくイェラインを真似してほしいとPLLIに話す",
+    "keywords": [
+     "シャワールーティン",
+     "管理法",
+     "イェライン",
+     "PLLI"
+    ],
+    "queries": [
+     "ウノ 真似しないで",
+     "ウノ イェライン ルーティン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tells PLLI to follow Ye line’s shower and skincare routines instead of copying him",
+    "keywords": [
+     "shower routine",
+     "skincare",
+     "Ye line",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho don’t follow me",
+     "Eunho Ye line routine"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎呼籲PLLI洗澡和皮膚管理要學藝line，千萬不要學自己",
+    "keywords": [
+     "洗澡流程",
+     "保養法",
+     "藝line",
+     "PLLI"
+    ],
+    "queries": [
+     "銀虎 別學我",
+     "銀虎 藝line流程"
+    ]
+   }
+  },
+  {
+   "start": 2669,
+   "ko": "하민이 버블 토너로 바꾸고 피부가 좋아졌다고 자랑한다",
+   "ja": {
+    "summary": "ハミンがバブルトナーに変えてから肌の調子が良くなったと自慢する",
+    "keywords": [
+     "バブルトナー",
+     "肌",
+     "レイヤード",
+     "自慢"
+    ],
+    "queries": [
+     "ハミン バブルトナー",
+     "ハミン 肌 自慢"
+    ]
+   },
+   "en": {
+    "summary": "Hamin boasts that his skin improved after switching to a bubble toner and layering it",
+    "keywords": [
+     "bubble toner",
+     "skin",
+     "layering",
+     "boast"
+    ],
+    "queries": [
+     "Hamin bubble toner",
+     "Hamin skin boast"
+    ]
+   },
+   "tw": {
+    "summary": "河玟自誇換成泡泡化妝水後皮膚變好了",
+    "keywords": [
+     "泡泡化妝水",
+     "皮膚",
+     "疊擦",
+     "自誇"
+    ],
+    "queries": [
+     "河玟 泡泡化妝水",
+     "河玟 自誇皮膚"
+    ]
+   }
+  },
+  {
+   "start": 2715,
+   "ko": "하민이 만우절 플레젠트 비하인드 오디션 영상을 리뷰하겠다고 한다",
+   "ja": {
+    "summary": "ハミンがエイプリルフールのPLAVEオーディション動画をレビューすると話す",
+    "keywords": [
+     "エイプリルフール",
+     "オーディション",
+     "裏話"
+    ],
+    "queries": [
+     "ハミン オーディション レビュー",
+     "PLAVE エイプリルフール オーディション"
+    ]
+   },
+   "en": {
+    "summary": "Hamin announces they will review the April Fools’ behind-the-scenes audition videos",
+    "keywords": [
+     "April Fools",
+     "audition",
+     "behind-the-scenes"
+    ],
+    "queries": [
+     "Hamin audition review",
+     "PLAVE April Fools audition"
+    ]
+   },
+   "tw": {
+    "summary": "河玟宣布要回顧愚人節的試鏡幕後影片",
+    "keywords": [
+     "愚人節",
+     "試鏡",
+     "幕後"
+    ],
+    "queries": [
+     "河玟 試鏡回顧",
+     "PLAVE 愚人節試鏡"
+    ]
+   }
+  },
+  {
+   "start": 2890,
+   "ko": "예준이 오디션에서 선보인 예샷 랩과 눈빛 연기를 멤버들과 다시 본다",
+   "ja": {
+    "summary": "イェジュンがオーディションで見せたイェショットラップと眼差しの演技をメンバーたちと見返す",
+    "keywords": [
+     "イェショットラップ",
+     "オーディション",
+     "気勢",
+     "フリースタイル"
+    ],
+    "queries": [
+     "イェジュン イェショットラップ",
+     "イェジュン オーディション"
+    ]
+   },
+   "en": {
+    "summary": "The members rewatch Yejun’s “Yeshot rap” and intense gaze acting from his audition video",
+    "keywords": [
+     "Yeshot rap",
+     "audition",
+     "energy",
+     "freestyle"
+    ],
+    "queries": [
+     "Yejun Yeshot rap",
+     "Yejun audition review"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起重看藝俊在試鏡影片中展現的藝Shot饒舌與眼神演技",
+    "keywords": [
+     "藝Shot饒舌",
+     "試鏡",
+     "氣勢",
+     "即興"
+    ],
+    "queries": [
+     "藝俊 藝Shot饒舌",
+     "藝俊 試鏡回顧"
+    ]
+   }
+  },
+  {
+   "start": 2956,
+   "ko": "은호가 만우절 오디션 때 노아와 정적으로 찍고 악수했던 이야기를 해명한다",
+   "ja": {
+    "summary": "ウノがエイプリルフールのオーディションでノアと静かに撮って握手した話を釈明する",
+    "keywords": [
+     "エイプリルフール",
+     "ノライン",
+     "握手",
+     "釈明"
+    ],
+    "queries": [
+     "ウノ ノア 握手",
+     "ウノ オーディション 後悔"
+    ]
+   },
+   "en": {
+    "summary": "Eunho clarifies the story about filming the April Fools’ audition seriously with Noah and shaking hands",
+    "keywords": [
+     "April Fools",
+     "No line",
+     "handshake",
+     "clarify"
+    ],
+    "queries": [
+     "Eunho Noah handshake",
+     "Eunho audition regret"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋愚人節試鏡時和諾亞一起正經拍攝並握手的經過",
+    "keywords": [
+     "愚人節",
+     "諾line",
+     "握手",
+     "解釋"
+    ],
+    "queries": [
+     "銀虎 諾亞 握手",
+     "銀虎 試鏡後悔"
+    ]
+   }
+  },
+  {
+   "start": 3165,
+   "ko": "은호가 오디션 영상에서 소속사 이름을 vnd라고 잘못 말한 것을 발견한다",
+   "ja": {
+    "summary": "ウノがオーディション動画で事務所名を「vnd」と言い間違えていたことに気づく",
+    "keywords": [
+     "オーディション",
+     "vnd",
+     "VLAST",
+     "言い間違い"
+    ],
+    "queries": [
+     "ウノ vnd ミス",
+     "ウノ オーディション 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho discovers he mispronounced the agency name as “vnd” in his audition video",
+    "keywords": [
+     "audition",
+     "vnd",
+     "VLAST",
+     "slip of tongue"
+    ],
+    "queries": [
+     "Eunho vnd mistake",
+     "Eunho audition mistake"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎發現在試鏡影片中把公司名稱念錯成「vnd」了",
+    "keywords": [
+     "試鏡",
+     "vnd",
+     "VLAST",
+     "口誤"
+    ],
+    "queries": [
+     "銀虎 vnd 失誤",
+     "銀虎 試鏡口誤"
+    ]
+   }
+  },
+  {
+   "start": 3327,
+   "ko": "은호가 하민의 막걸리 한잔을 라면으로 헷갈려 라막이라는 말이 나온다",
+   "ja": {
+    "summary": "ウノがハミンの『マッコリ一杯』をラーメンと勘違いし、「ラマク」という言葉が生まれる",
+    "keywords": [
+     "マッコリ一杯",
+     "ラーメン",
+     "ラマク",
+     "言い間違い"
+    ],
+    "queries": [
+     "ウノ ラーメン マッコリ",
+     "ハミン ラマク"
+    ]
+   },
+   "en": {
+    "summary": "Eunho confuses Hamin’s song “A Glass of Makgeolli” with ramen, coining the word “ramak”",
+    "keywords": [
+     "A Glass of Makgeolli",
+     "ramen",
+     "ramak",
+     "mistake"
+    ],
+    "queries": [
+     "Eunho ramen makgeolli",
+     "Hamin ramak"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把河玟唱的〈一杯馬格利〉記成拉麵，意外造出「拉馬」一詞",
+    "keywords": [
+     "一杯馬格利",
+     "拉麵",
+     "拉馬",
+     "口誤"
+    ],
+    "queries": [
+     "銀虎 拉麵 馬格利",
+     "河玟 拉馬"
+    ]
+   }
+  },
+  {
+   "start": 3419,
+   "ko": "멤버들이 만우절 오디션에서 가장 인상 깊었던 멤버로 밤비를 꼽는다",
+   "ja": {
+    "summary": "メンバーたちがエイプリルフールのオーディションで最も印象的だったメンバーにバンビを選ぶ",
+    "keywords": [
+     "エイプリルフール",
+     "ボング",
+     "インパクト"
+    ],
+    "queries": [
+     "イェジュン バンビ オーディション",
+     "ウノ バンビ 正常か"
+    ]
+   },
+   "en": {
+    "summary": "The members pick Bamby as the most memorable participant from the April Fools’ auditions",
+    "keywords": [
+     "April Fools",
+     "Bonggu",
+     "impact"
+    ],
+    "queries": [
+     "Yejun Bamby audition",
+     "Eunho Bamby normal"
+    ]
+   },
+   "tw": {
+    "summary": "成員們選出斑比為愚人節試鏡中最讓人印象深刻的成員",
+    "keywords": [
+     "愚人節",
+     "Bonggu",
+     "衝擊"
+    ],
+    "queries": [
+     "藝俊 斑比 試鏡",
+     "銀虎 斑比 正常嗎"
+    ]
+   }
+  },
+  {
+   "start": 3616,
+   "ko": "하민이 메인 콘텐츠인 좌뇌 우뇌 말랑해져라 리듬게임을 소개한다",
+   "ja": {
+    "summary": "ハミンがメインコンテンツである左脳・右脳やわらかくなれリズムゲームを紹介する",
+    "keywords": [
+     "左脳右脳",
+     "リズムゲーム",
+     "メイン企画",
+     "頭脳"
+    ],
+    "queries": [
+     "ハミン 左脳右脳 ゲーム",
+     "PLAVE リズムゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin introduces the main content: a rhythm game designed to soften and train the left and right brains",
+    "keywords": [
+     "left right brain",
+     "rhythm game",
+     "main content",
+     "brain"
+    ],
+    "queries": [
+     "Hamin brain game",
+     "PLAVE rhythm game"
+    ]
+   },
+   "tw": {
+    "summary": "河玟介紹本集主企劃「讓左右腦變柔軟」節奏遊戲",
+    "keywords": [
+     "左右腦",
+     "節奏遊戲",
+     "主企劃",
+     "大腦"
+    ],
+    "queries": [
+     "河玟 左右腦遊戲",
+     "PLAVE 節奏遊戲"
+    ]
+   }
+  },
+  {
+   "start": 3815,
+   "ko": "예준이 양손 도형 그리기에서 크기가 다른 삼각김밥을 그려 놀림받는다",
+   "ja": {
+    "summary": "イェジュンが両手での図形描きで大きさの違うおにぎりを描いてからかわれる",
+    "keywords": [
+     "図形描き",
+     "おにぎり",
+     "全州ビビンバ",
+     "左脳右脳"
+    ],
+    "queries": [
+     "イェジュン おにぎり",
+     "ウノ 1500ウォン おにぎり"
+    ]
+   },
+   "en": {
+    "summary": "Yejun draws two different-sized triangle kimbaps while drawing shapes with both hands and gets teased",
+    "keywords": [
+     "drawing shapes",
+     "triangle kimbap",
+     "bibimbap",
+     "brain"
+    ],
+    "queries": [
+     "Yejun triangle kimbap",
+     "Eunho 1500 won kimbap"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在雙手畫圖形時畫出大小不同的三角飯糰而遭到調侃",
+    "keywords": [
+     "畫圖形",
+     "三角飯糰",
+     "全州拌飯",
+     "左右腦"
+    ],
+    "queries": [
+     "藝俊 三角飯糰",
+     "銀虎 1500韓元飯糰"
+    ]
+   }
+  },
+  {
+   "start": 3947,
+   "ko": "은호가 네모와 동그라미를 동시에 그리다 정체불명의 작품을 완성한다",
+   "ja": {
+    "summary": "ウノが四角と丸を同時に描いて正体不明の作品を完成させる",
+    "keywords": [
+     "図形描き",
+     "レッドアイズ",
+     "ブラックホール",
+     "作品"
+    ],
+    "queries": [
+     "ウノ 四角 丸",
+     "イェジュン レッドアイズ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tries drawing a square and circle at the same time and creates an unrecognizable piece of art",
+    "keywords": [
+     "drawing shapes",
+     "Red Eyes",
+     "black hole",
+     "artwork"
+    ],
+    "queries": [
+     "Eunho square circle",
+     "Yejun Red Eyes"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎同時畫正方形和圓形，結果完成一幅不知名的藝術作品",
+    "keywords": [
+     "畫圖形",
+     "Red Eyes",
+     "黑洞",
+     "作品"
+    ],
+    "queries": [
+     "銀虎 方形圓形",
+     "藝俊 Red Eyes"
+    ]
+   }
+  },
+  {
+   "start": 4120,
+   "ko": "은호가 하민을 만능 육각형 아이돌이라며 육각형을 그리라고 하자 하민이 별을 그린다",
+   "ja": {
+    "summary": "ウノがハミンを万能六角形アイドルだからと六角形を描かせようとするが、ハミンが星を描く",
+    "keywords": [
+     "図形描き",
+     "六角形",
+     "星",
+     "左脳右脳"
+    ],
+    "queries": [
+     "ハミン 六角形アイドル",
+     "ハミン 星 描き"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tells Hamin, an all-rounder hexagonal idol, to draw a hexagon, so Hamin ends up drawing a star",
+    "keywords": [
+     "drawing shapes",
+     "hexagon",
+     "star",
+     "brain"
+    ],
+    "queries": [
+     "Hamin hexagon idol",
+     "Hamin draw star"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說河玟是全能六角形偶像要他畫六邊形，河玟最後改畫星星",
+    "keywords": [
+     "畫圖形",
+     "六邊形",
+     "星星",
+     "左右腦"
+    ],
+    "queries": [
+     "河玟 六角形偶像",
+     "河玟 畫星星"
+    ]
+   }
+  },
+  {
+   "start": 4235,
+   "ko": "은호가 하트와 동그라미를 그리다 우상향하는 하트들을 완성한다",
+   "ja": {
+    "summary": "ウノがハートと丸を描いて右肩上がりのハートたちを完成させる",
+    "keywords": [
+     "図形描き",
+     "ハート",
+     "右肩上がり",
+     "オークション"
+    ],
+    "queries": [
+     "ウノ 右肩上がり ハート",
+     "ハミン オークション"
+    ]
+   },
+   "en": {
+    "summary": "Eunho attempts a heart and circle together, creating a series of hearts trending upward",
+    "keywords": [
+     "drawing shapes",
+     "heart",
+     "upward trend",
+     "auction"
+    ],
+    "queries": [
+     "Eunho upward hearts",
+     "Hamin auction"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎同時畫愛心和圓形，結果畫出一排往右上攀升的愛心",
+    "keywords": [
+     "畫圖形",
+     "愛心",
+     "右上攀升",
+     "拍賣"
+    ],
+    "queries": [
+     "銀虎 攀升愛心",
+     "河玟 拍賣"
+    ]
+   }
+  },
+  {
+   "start": 4322,
+   "ko": "예준이 하트와 동그라미를 함께 그리자 하민이 누가 찍어 누른 동그라미 같다고 놀린다",
+   "ja": {
+    "summary": "イェジュンがハートと丸を一緒に描くと、ハミンが誰かに押しつぶされた丸のようだとからかう",
+    "keywords": [
+     "図形描き",
+     "ハート",
+     "丸",
+     "りんご"
+    ],
+    "queries": [
+     "イェジュン ハート 丸",
+     "ハミン イェジュン 丸"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun draws a heart and circle together, Hamin teases that it looks like a squished circle or an apple",
+    "keywords": [
+     "drawing shapes",
+     "heart",
+     "circle",
+     "apple"
+    ],
+    "queries": [
+     "Yejun heart circle",
+     "Hamin Yejun circle"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊同時畫愛心和圓形，河玟調侃那看起來像被誰壓扁的圓形",
+    "keywords": [
+     "畫圖形",
+     "愛心",
+     "圓形",
+     "蘋果"
+    ],
+    "queries": [
+     "藝俊 愛心圓形",
+     "河玟 藝俊 圓形"
+    ]
+   }
+  },
+  {
+   "start": 4504,
+   "ko": "하민이 좁은 식당 배려로 왼손 젓가락질을 연습하고 있다고 한다",
+   "ja": {
+    "summary": "ハミンが狭い食堂への配慮で左手の箸使いを練習していると話す",
+    "keywords": [
+     "左手",
+     "箸",
+     "配慮",
+     "頭脳"
+    ],
+    "queries": [
+     "ハミン 左手 箸",
+     "ウノ ハミン 煩わしい"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he practices using chopsticks with his left hand to be considerate in cramped restaurants",
+    "keywords": [
+     "left hand",
+     "chopsticks",
+     "consideration",
+     "brain"
+    ],
+    "queries": [
+     "Hamin left hand chopsticks",
+     "Eunho Hamin extra"
+    ]
+   },
+   "tw": {
+    "summary": "河玟表示為了體諒狹窄餐廳的隔壁座，最近正在練習用左手拿筷子",
+    "keywords": [
+     "左手",
+     "筷子",
+     "體諒",
+     "大腦"
+    ],
+    "queries": [
+     "河玟 左手筷子",
+     "銀虎 河玟 麻煩"
+    ]
+   }
+  },
+  {
+   "start": 4545,
+   "ko": "멤버들이 펜으로 책상을 두드리는 양손 리듬치기 웜업 게임을 한다",
+   "ja": {
+    "summary": "メンバーたちがペンで机を叩く両手リズム打ちのウォームアップゲームをする",
+    "keywords": [
+     "リズム打ち",
+     "ペン",
+     "準備運動",
+     "ドラム"
+    ],
+    "queries": [
+     "ハミン 両手 リズム打ち",
+     "ウノ 創作演奏"
+    ]
+   },
+   "en": {
+    "summary": "The members play a warm-up game tapping different rhythms on the desk with both hands using pens",
+    "keywords": [
+     "tapping rhythm",
+     "pen",
+     "warm-up",
+     "drums"
+    ],
+    "queries": [
+     "Hamin rhythm tap",
+     "Eunho original beat"
+    ]
+   },
+   "tw": {
+    "summary": "成員們用筆敲擊桌子進行雙手節奏暖身遊戲",
+    "keywords": [
+     "打節奏",
+     "筆",
+     "暖身",
+     "打鼓"
+    ],
+    "queries": [
+     "河玟 雙手節奏",
+     "銀虎 原創演奏"
+    ]
+   }
+  },
+  {
+   "start": 4711,
+   "ko": "은호가 꽁트 딸기 게임 전 딸기 뚜왈기라고 말해 귀엽다는 반응을 얻는다",
+   "ja": {
+    "summary": "ウノがコントいちごゲームの前に「いちご トゥワルギ」と言って可愛いという反応を得る",
+    "keywords": [
+     "コントいちご",
+     "トゥワルギ",
+     "愛嬌",
+     "リズムゲーム"
+    ],
+    "queries": [
+     "ウノ いちご トゥワルギ",
+     "ハミン ウノ 可愛い"
+    ]
+   },
+   "en": {
+    "summary": "Before the skit strawberry game, Eunho says “strawberry ttwalgi” in a cute voice, winning adorable reactions",
+    "keywords": [
+     "skit strawberry",
+     "ttwalgi",
+     "aegyo",
+     "rhythm game"
+    ],
+    "queries": [
+     "Eunho strawberry ttwalgi",
+     "Hamin Eunho cute"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在情境草莓遊戲前說出「草莓ttwalgi」，獲得很可愛的反應",
+    "keywords": [
+     "情境草莓",
+     "ttwalgi",
+     "撒嬌",
+     "節奏遊戲"
+    ],
+    "queries": [
+     "銀虎 草莓ttwalgi",
+     "河玟 銀虎 可愛"
+    ]
+   }
+  },
+  {
+   "start": 4851,
+   "ko": "하민이 비트 만들다 좌뇌를 너무 써서 전두엽과 후두엽이 아프다고 한다",
+   "ja": {
+    "summary": "ハミンがビートを作りながら左脳を使いすぎて前頭葉と後頭葉が痛いと話す",
+    "keywords": [
+     "前頭葉",
+     "後頭葉",
+     "過負荷",
+     "ビート"
+    ],
+    "queries": [
+     "ハミン 前頭葉 後頭葉",
+     "ハミン 左脳 過負荷"
+    ]
+   },
+   "en": {
+    "summary": "While making beats, Hamin complains his frontal and occipital lobes hurt from overusing his left brain",
+    "keywords": [
+     "frontal lobe",
+     "occipital lobe",
+     "overload",
+     "beat"
+    ],
+    "queries": [
+     "Hamin frontal occipital",
+     "Hamin brain overload"
+    ]
+   },
+   "tw": {
+    "summary": "河玟做節奏做到左腦使用過度，直呼前額葉跟後腦葉都在痛",
+    "keywords": [
+     "前額葉",
+     "後腦葉",
+     "過載",
+     "節奏"
+    ],
+    "queries": [
+     "河玟 前額葉 後腦葉",
+     "河玟 左腦過載"
+    ]
+   }
+  },
+  {
+   "start": 5285,
+   "ko": "은호가 꽁트 딸기 게임에서 예라인을 분열시키는 멘트를 선보인다",
+   "ja": {
+    "summary": "ウノがコントいちごゲームでイェラインを分裂させるコメントを披露する",
+    "keywords": [
+     "コントいちご",
+     "イェライン",
+     "分裂",
+     "MSG"
+    ],
+    "queries": [
+     "ウノ イェライン 分裂",
+     "イェジュン ウノ 攻撃"
+    ]
+   },
+   "en": {
+    "summary": "Eunho delivers a cheeky line during the skit strawberry game aimed at stirring drama inside Ye line",
+    "keywords": [
+     "skit strawberry",
+     "Ye line",
+     "drama",
+     "MSG"
+    ],
+    "queries": [
+     "Eunho Ye line split",
+     "Yejun Eunho attack"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在情境草莓遊戲中展現企圖分裂藝line的辛辣台詞",
+    "keywords": [
+     "情境草莓",
+     "藝line",
+     "分裂",
+     "MSG"
+    ],
+    "queries": [
+     "銀虎 藝line分裂",
+     "藝俊 銀虎 攻擊"
+    ]
+   }
+  },
+  {
+   "start": 5412,
+   "ko": "마트에서 하는 말 콩트 딸기 게임에서 은호가 다시다를 외치고 뜻을 해명한다",
+   "ja": {
+    "summary": "スーパーで言う言葉のコントいちごゲームで、ウノが「ダシダ」と叫んで意味を釈明する",
+    "keywords": [
+     "コントいちご",
+     "スーパー",
+     "ダシダ",
+     "釈明"
+    ],
+    "queries": [
+     "ウノ ダシダ",
+     "ウノ コントいちご スーパー"
+    ]
+   },
+   "en": {
+    "summary": "In the supermarket-themed skit strawberry game, Eunho yells “Dashida” seasoning and has to explain himself",
+    "keywords": [
+     "skit strawberry",
+     "supermarket",
+     "Dashida",
+     "explain"
+    ],
+    "queries": [
+     "Eunho Dashida",
+     "Eunho strawberry market"
+    ]
+   },
+   "tw": {
+    "summary": "在超市對話的情境草莓遊戲中，銀虎喊出「牛肉粉」並急忙解釋意思",
+    "keywords": [
+     "情境草莓",
+     "超市",
+     "牛肉粉",
+     "解釋"
+    ],
+    "queries": [
+     "銀虎 牛肉粉",
+     "銀虎 情境草莓 超市"
+    ]
+   }
+  },
+  {
+   "start": 5522,
+   "ko": "하민이 콩트 딸기 게임에서 생강차 1 플러스 1이라고 받아친다",
+   "ja": {
+    "summary": "ハミンがコントいちごゲームで「生姜茶1プラス1」と返す",
+    "keywords": [
+     "コントいちご",
+     "生姜茶",
+     "スーパー",
+     "1プラス1"
+    ],
+    "queries": [
+     "ハミン 生姜茶",
+     "ハミン コントいちご"
+    ]
+   },
+   "en": {
+    "summary": "Hamin follows up in the skit strawberry game with “ginger tea is buy one get one”",
+    "keywords": [
+     "skit strawberry",
+     "ginger tea",
+     "market",
+     "BOGO"
+    ],
+    "queries": [
+     "Hamin ginger tea",
+     "Hamin skit strawberry"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在情境草莓遊戲中接招喊出「薑茶買一送一」",
+    "keywords": [
+     "情境草莓",
+     "薑茶",
+     "超市",
+     "買一送一"
+    ],
+    "queries": [
+     "河玟 薑茶",
+     "河玟 情境草莓"
+    ]
+   }
+  },
+  {
+   "start": 5592,
+   "ko": "회식에서 하는 말 콩트 딸기 게임이 노아와 밤비 구도로 끝난다",
+   "ja": {
+    "summary": "打ち上げで言う言葉のコントいちごゲームがノアとバンビの構図で終わる",
+    "keywords": [
+     "コントいちご",
+     "打ち上げ"
+    ],
+    "queries": [
+     "ハミン バンビ 相手にならない",
+     "ウノ ノア バンビ"
+    ]
+   },
+   "en": {
+    "summary": "The company dinner skit strawberry game inevitably turns into a Noah versus Bamby storyline",
+    "keywords": [
+     "skit strawberry",
+     "dinner"
+    ],
+    "queries": [
+     "Hamin Bamby no match",
+     "Eunho Noah Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "聚餐對話的情境草莓遊戲最後又演變成諾亞和斑比的對決戲碼",
+    "keywords": [
+     "情境草莓",
+     "聚餐"
+    ],
+    "queries": [
+     "河玟 斑比不是對手",
+     "銀虎 諾亞 斑比"
+    ]
+   }
+  },
+  {
+   "start": 5691,
+   "ko": "하민이 다음 게임으로 태고의 달인을 소개한다",
+   "ja": {
+    "summary": "ハミンが次のゲームとして『太鼓の達人』を紹介する",
+    "keywords": [
+     "太鼓の達人",
+     "リズムゲーム",
+     "ゲーム紹介"
+    ],
+    "queries": [
+     "ハミン 太鼓の達人",
+     "PLAVE 太鼓の達人"
+    ]
+   },
+   "en": {
+    "summary": "Hamin introduces Taiko no Tatsujin as the next game for the broadcast",
+    "keywords": [
+     "Taiko no Tatsujin",
+     "rhythm game",
+     "intro"
+    ],
+    "queries": [
+     "Hamin Taiko no Tatsujin",
+     "PLAVE Taiko"
+    ]
+   },
+   "tw": {
+    "summary": "河玟介紹下一個遊戲為《太鼓之達人》",
+    "keywords": [
+     "太鼓之達人",
+     "節奏遊戲",
+     "遊戲介紹"
+    ],
+    "queries": [
+     "河玟 太鼓之達人",
+     "PLAVE 太鼓"
+    ]
+   }
+  },
+  {
+   "start": 5876,
+   "ko": "예준이 설거지의 달인이라고 자신하고 은호는 정리정돈의 달인이라고 하다 웃음이 터진다",
+   "ja": {
+    "summary": "イェジュンが皿洗いの達人と自信を見せ、ウノは整理整頓の達人と言って吹き出す",
+    "keywords": [
+     "達人",
+     "皿洗い",
+     "整理整頓",
+     "自慢"
+    ],
+    "queries": [
+     "イェジュン 皿洗い 達人",
+     "ウノ 整理整頓 達人"
+    ]
+   },
+   "en": {
+    "summary": "Yejun boasts he’s a master of washing dishes, while Eunho cracks up claiming to be a master of tidying up",
+    "keywords": [
+     "master",
+     "dishes",
+     "tidying",
+     "boast"
+    ],
+    "queries": [
+     "Yejun dishwashing master",
+     "Eunho tidying master"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊自信是洗碗達人，銀虎說自己是整理達人結果自己笑場",
+    "keywords": [
+     "達人",
+     "洗碗",
+     "整理",
+     "自誇"
+    ],
+    "queries": [
+     "藝俊 洗碗達人",
+     "銀虎 整理達人"
+    ]
+   }
+  },
+  {
+   "start": 6165,
+   "ko": "예준이 은호와의 태고의 달인 댄스홀 대결에서 발까지 쓰며 춤을 춘다",
+   "ja": {
+    "summary": "イェジュンがウノとの太鼓の達人『Dance Hall』対決で足まで使って踊る",
+    "keywords": [
+     "太鼓の達人",
+     "ダンスホール",
+     "ショーマンシップ",
+     "Just Dance"
+    ],
+    "queries": [
+     "イェジュン 太鼓の達人 ダンス",
+     "イェジュン Just Dance"
+    ]
+   },
+   "en": {
+    "summary": "Yejun uses even his feet to dance during his Taiko no Tatsujin “Dance Hall” battle against Eunho",
+    "keywords": [
+     "Taiko no Tatsujin",
+     "Dance Hall",
+     "showmanship",
+     "Just Dance"
+    ],
+    "queries": [
+     "Yejun Taiko dance",
+     "Yejun Just Dance"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和銀虎在《太鼓之達人》〈Dance Hall〉對決中連腳都用上邊打邊跳",
+    "keywords": [
+     "太鼓之達人",
+     "Dance Hall",
+     "舞台魅力",
+     "Just Dance"
+    ],
+    "queries": [
+     "藝俊 太鼓跳舞",
+     "藝俊 Just Dance"
+    ]
+   }
+  },
+  {
+   "start": 6255,
+   "ko": "예준과 하민이 귀여워서 미안해로 태고의 달인 대결을 펼친다",
+   "ja": {
+    "summary": "イェジュンとハミンが『可愛くてごめん』で太鼓の達人対決を繰り広げる",
+    "keywords": [
+     "太鼓の達人",
+     "可愛くてごめん",
+     "イェショット"
+    ],
+    "queries": [
+     "イェジュン ハミン 可愛くてごめん",
+     "ウノ ノア 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin face off in Taiko no Tatsujin to “Sorry for Being Cute”",
+    "keywords": [
+     "Taiko no Tatsujin",
+     "Sorry for Being Cute",
+     "Yeshot"
+    ],
+    "queries": [
+     "Yejun Hamin Sorry Cute",
+     "Eunho Noah excuse"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟用〈這麼可愛真是抱歉〉進行《太鼓之達人》對決",
+    "keywords": [
+     "太鼓之達人",
+     "這麼可愛真是抱歉",
+     "藝Shot"
+    ],
+    "queries": [
+     "藝俊 河玟 這麼可愛",
+     "銀虎 諾亞 藉口"
+    ]
+   }
+  },
+  {
+   "start": 6606,
+   "ko": "하민이 사쿠란보 어려움 난이도 대결에서 예준을 이긴다",
+   "ja": {
+    "summary": "ハミンが『さくらんぼ』むずかしい難易度の対決でイェジュンに勝つ",
+    "keywords": [
+     "太鼓の達人",
+     "さくらんぼ",
+     "むずかしい",
+     "勝利"
+    ],
+    "queries": [
+     "ハミン さくらんぼ",
+     "イェジュン ハミン 太鼓の達人"
+    ]
+   },
+   "en": {
+    "summary": "Hamin beats Yejun in a hard-difficulty Taiko no Tatsujin match to “Sakuranbo”",
+    "keywords": [
+     "Taiko no Tatsujin",
+     "Sakuranbo",
+     "hard mode",
+     "win"
+    ],
+    "queries": [
+     "Hamin Sakuranbo",
+     "Yejun Hamin Taiko"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在《太鼓之達人》〈櫻桃〉困難難度對決中擊敗藝俊",
+    "keywords": [
+     "太鼓之達人",
+     "櫻桃",
+     "困難",
+     "獲勝"
+    ],
+    "queries": [
+     "河玟 櫻桃",
+     "藝俊 河玟 太鼓"
+    ]
+   }
+  },
+  {
+   "start": 6800,
+   "ko": "예준과 은호가 마지막 곡을 귀신 난이도로 잘못 골라 하민과 연합한다",
+   "ja": {
+    "summary": "イェジュンとウノが最後の曲をおに難易度で誤って選び、ハミンと連合する",
+    "keywords": [
+     "太鼓の達人",
+     "おに難易度",
+     "連合",
+     "有酸素"
+    ],
+    "queries": [
+     "イェジュン ウノ おに難易度",
+     "ハミン 太鼓の達人 連合"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Eunho accidentally pick demon mode for the last song and team up with Hamin",
+    "keywords": [
+     "Taiko no Tatsujin",
+     "Oni mode",
+     "team up",
+     "cardio"
+    ],
+    "queries": [
+     "Yejun Eunho Oni mode",
+     "Hamin Taiko team"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和銀虎不小心把最後一首歌選成鬼難度，便和河玟聯手挑戰",
+    "keywords": [
+     "太鼓之達人",
+     "鬼難度",
+     "聯手",
+     "有氧"
+    ],
+    "queries": [
+     "藝俊 銀虎 鬼難度",
+     "河玟 太鼓聯手"
+    ]
+   }
+  },
+  {
+   "start": 7058,
+   "ko": "멤버들이 칭찬 감옥 속 밤비와 함께 5인 방송 캡처 타임을 가진다",
+   "ja": {
+    "summary": "褒め監獄にいるバンビと一緒に5人配信のスクショタイムを持つ",
+    "keywords": [
+     "スクショタイム",
+     "褒め監獄",
+     "5人配信"
+    ],
+    "queries": [
+     "PLAVE スクショタイム バンビ",
+     "イェジュン 褒め監獄"
+    ]
+   },
+   "en": {
+    "summary": "The members have a five-member broadcast screenshot time with Bamby locked in praise prison",
+    "keywords": [
+     "screenshot time",
+     "praise prison",
+     "5-member live"
+    ],
+    "queries": [
+     "PLAVE screenshot Bamby",
+     "Yejun praise prison"
+    ]
+   },
+   "tw": {
+    "summary": "成員們和關在稱讚監獄裡的斑比一起進行五人直播截圖時間",
+    "keywords": [
+     "截圖時間",
+     "稱讚監獄",
+     "五人直播"
+    ],
+    "queries": [
+     "PLAVE 截圖斑比",
+     "藝俊 稱讚監獄"
+    ]
+   }
+  },
+  {
+   "start": 7194,
+   "ko": "하민이 끝곡으로 예준의 벚꽃 엔딩 커버를 틀고 인사를 나눈다",
+   "ja": {
+    "summary": "ハミンが最後の曲にイェジュンの『桜エンディング』カバーを流して挨拶を交わす",
+    "keywords": [
+     "桜エンディング",
+     "カバー",
+     "最後の曲",
+     "外初"
+    ],
+    "queries": [
+     "イェジュン 桜エンディング カバー",
+     "ハミン 最後の曲"
+    ]
+   },
+   "en": {
+    "summary": "Hamin plays Yejun’s cover of “Cherry Blossom Ending” as the closing song and says goodbye",
+    "keywords": [
+     "Cherry Blossom Ending",
+     "cover",
+     "closing song",
+     "early alien"
+    ],
+    "queries": [
+     "Yejun Cherry Blossom cover",
+     "Hamin closing song"
+    ]
+   },
+   "tw": {
+    "summary": "河玟播放藝俊翻唱的〈櫻花結局〉作為結尾曲並道別",
+    "keywords": [
+     "櫻花結局",
+     "翻唱",
+     "結尾曲",
+     "外初"
+    ],
+    "queries": [
+     "藝俊 櫻花結局翻唱",
+     "河玟 結尾曲"
+    ]
+   }
+  },
+  {
+   "start": 7305,
+   "ko": "멤버들이 소풍 도시락과 슬러시, 짜요짜요, 모기 이야기를 나눈다",
+   "ja": {
+    "summary": "遠足のお弁当やスラッシュ、チャヨチャヨ、蚊の話をする",
+    "keywords": [
+     "遠足",
+     "いなり寿司",
+     "スラッシュ",
+     "チャヨチャヨ"
+    ],
+    "queries": [
+     "イェジュン スラッシュ 青",
+     "ハミン 蚊"
+    ]
+   },
+   "en": {
+    "summary": "The members chat about picnic lunchboxes, slushies, Jjayojjayo yogurt, and mosquitoes",
+    "keywords": [
+     "picnic",
+     "inari sushi",
+     "slushie",
+     "yogurt"
+    ],
+    "queries": [
+     "Yejun blue slushie",
+     "Hamin mosquito"
+    ]
+   },
+   "tw": {
+    "summary": "成員們聊起郊遊便當、冰沙、優格棒和蚊子的話題",
+    "keywords": [
+     "郊遊",
+     "豆皮壽司",
+     "冰沙",
+     "優格棒"
+    ],
+    "queries": [
+     "藝俊 藍色冰沙",
+     "河玟 蚊子"
+    ]
+   }
+  },
+  {
+   "start": 7355,
+   "ko": "멤버들이 잘생긴 사람 접기와 주말 비 소식을 이야기하며 방송을 마친다",
+   "ja": {
+    "summary": "イケメンの人折ってや週末の雨予報の話をしながら配信を終える",
+    "keywords": [
+     "イケメン折る",
+     "週末雨",
+     "桜",
+     "締め"
+    ],
+    "queries": [
+     "PLAVE イケメンの人折って",
+     "イェジュン 週末 雨"
+    ]
+   },
+   "en": {
+    "summary": "They play “put a finger down if handsome,” talk about weekend rain, and wrap up the live",
+    "keywords": [
+     "finger down handsome",
+     "weekend rain",
+     "cherry blossom",
+     "closing"
+    ],
+    "queries": [
+     "PLAVE handsome finger down",
+     "Yejun weekend rain"
+    ]
+   },
+   "tw": {
+    "summary": "成員們玩起「帥的人折手指」並聊到週末下雨預報後結束直播",
+    "keywords": [
+     "帥的人折手指",
+     "週末下雨",
+     "櫻花",
+     "收尾"
+    ],
+    "queries": [
+     "PLAVE 帥哥折手指",
+     "藝俊 週末下雨"
+    ]
+   }
+  }
+ ]
+}

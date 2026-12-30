@@ -1,0 +1,2352 @@
+{
+ "videoId": "UEEXMtY9P5o",
+ "date": "2025-06-19",
+ "episodes": [
+  {
+   "start": 104,
+   "ko": "멤버들이 플리의 두 번째 생일을 축하하는 노래를 부르고 함께 초를 분다",
+   "ja": {
+    "summary": "メンバーたちがPLLIの2歳の誕生日を祝う歌を歌い、一緒にろうそくを吹き消す",
+    "keywords": [
+     "誕生日祝い",
+     "PLLI",
+     "ケーキ",
+     "ろうそく"
+    ],
+    "queries": [
+     "PLAVE PLLI 誕生日祝い",
+     "PLLI 2周年 ケーキ"
+    ]
+   },
+   "en": {
+    "summary": "The members sing happy birthday for PLLI’s second anniversary and blow out the candles together",
+    "keywords": [
+     "happy birthday",
+     "PLLI",
+     "cake",
+     "candles"
+    ],
+    "queries": [
+     "PLAVE PLLI birthday",
+     "PLLI 2nd anniversary"
+    ]
+   },
+   "tw": {
+    "summary": "成員們為PLLI兩歲生日唱生日快樂歌，並一起吹滅蠟燭",
+    "keywords": [
+     "慶生",
+     "PLLI",
+     "蛋糕",
+     "蠟燭"
+    ],
+    "queries": [
+     "PLAVE PLLI 生日快樂",
+     "PLLI 兩週年 蛋糕"
+    ]
+   }
+  },
+  {
+   "start": 211,
+   "ko": "멤버들이 직접 그린 플리 생일 케이크의 그림들을 보며 평가하고 장난친다",
+   "ja": {
+    "summary": "メンバーたちが自ら描いたPLLIの誕生日ケーキの絵を見て、評価し合いながらふざける",
+    "keywords": [
+     "ケーキ",
+     "絵",
+     "盗作",
+     "ディテール"
+    ],
+    "queries": [
+     "PLAVE ケーキ 絵 評価",
+     "ノア ハミン 盗作"
+    ]
+   },
+   "en": {
+    "summary": "The members look over and playfully critique the drawings each of them made on PLLI’s birthday cake",
+    "keywords": [
+     "cake",
+     "drawing",
+     "plagiarism",
+     "detail"
+    ],
+    "queries": [
+     "PLAVE cake drawings",
+     "Noah Hamin critique"
+    ]
+   },
+   "tw": {
+    "summary": "成員們看著彼此親手畫在PLLI生日蛋糕上的圖案，互相評分開玩笑",
+    "keywords": [
+     "蛋糕",
+     "畫畫",
+     "抄襲",
+     "細節"
+    ],
+    "queries": [
+     "PLAVE 蛋糕 畫作",
+     "諾亞 河玟 評分"
+    ]
+   }
+  },
+  {
+   "start": 376,
+   "ko": "은호가 밤비의 케이크 그림을 참고했다고 고백하자 멤버들이 똑같다며 놀린다",
+   "ja": {
+    "summary": "ウノがバンビのケーキの絵を参考にしたと告白し、メンバーから「全く同じ」とからかわれる",
+    "keywords": [
+     "リファレンス",
+     "良心告白"
+    ],
+    "queries": [
+     "ウノ バンビ 絵 リファレンス",
+     "ウノ 告白"
+    ]
+   },
+   "en": {
+    "summary": "Eunho confesses he referenced Bamby’s cake drawing, and the members tease him that it’s basically identical",
+    "keywords": [
+     "reference",
+     "confession"
+    ],
+    "queries": [
+     "Eunho Bamby drawing",
+     "Eunho reference"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎坦白自己參考了斑比的蛋糕畫作，被成員們調侃根本一模一樣",
+    "keywords": [
+     "參考",
+     "良心告白"
+    ],
+    "queries": [
+     "銀虎 斑比 畫作",
+     "銀虎 參考"
+    ]
+   }
+  },
+  {
+   "start": 491,
+   "ko": "십카페에 간 이야기를 하던 중 은호가 포스트 말론 낙서와 모자 착용 일화를 말한다",
+   "ja": {
+    "summary": "10カフェに行った話の中で、ウノがポスト・マローンの落書きや帽子についてのエピソードを語る",
+    "keywords": [
+     "10カフェ",
+     "ポスト・マローン",
+     "帽子",
+     "デザート"
+    ],
+    "queries": [
+     "PLAVE 10カフェ 落書き",
+     "ウノ ポスト・マローン"
+    ]
+   },
+   "en": {
+    "summary": "While talking about visiting 10 Cafe, Eunho brings up his Post Malone doodle and hat story",
+    "keywords": [
+     "10 Cafe",
+     "Post Malone",
+     "hat",
+     "dessert"
+    ],
+    "queries": [
+     "PLAVE 10 Cafe",
+     "Eunho Post Malone"
+    ]
+   },
+   "tw": {
+    "summary": "聊起去十咖啡廳的趣事時，銀虎提到Post Malone的塗鴉和帽子小故事",
+    "keywords": [
+     "十咖啡廳",
+     "Post Malone",
+     "帽子",
+     "甜點"
+    ],
+    "queries": [
+     "PLAVE 十咖啡廳",
+     "銀虎 Post Malone"
+    ]
+   }
+  },
+  {
+   "start": 650,
+   "ko": "귀뚜라미 소리가 안 들린다는 멤버들에게 은호가 귀지를 파주겠다고 장난친다",
+   "ja": {
+    "summary": "コオロギの声が聞こえないと言うメンバーに、ウノが耳かきをしてあげると冗談を言う",
+    "keywords": [
+     "コオロギ",
+     "耳垢",
+     "綿棒",
+     "キャンプ"
+    ],
+    "queries": [
+     "ウノ 耳垢 綿棒",
+     "PLAVE コオロギ"
+    ]
+   },
+   "en": {
+    "summary": "When the members can’t hear the crickets, Eunho jokes that he’ll clean their ears with a cotton swab",
+    "keywords": [
+     "crickets",
+     "earwax",
+     "cotton swab",
+     "camping"
+    ],
+    "queries": [
+     "Eunho earwax joke",
+     "PLAVE crickets"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說聽不到蟋蟀聲，銀虎開玩笑說要拿棉花棒幫大家挖耳屎",
+    "keywords": [
+     "蟋蟀",
+     "耳屎",
+     "棉花棒",
+     "露營"
+    ],
+    "queries": [
+     "銀虎 挖耳屎",
+     "PLAVE 蟋蟀"
+    ]
+   }
+  },
+  {
+   "start": 733,
+   "ko": "노아가 책을 읽었다며 로맨틱한 멘트를 하자 은호가 감탄하고 노라인을 언급한다",
+   "ja": {
+    "summary": "ノアが本を読んだとロマンチックなコメントを言うと、ウノが感心してノラインに触れる",
+    "keywords": [
+     "シナリオ",
+     "読書",
+     "ノライン"
+    ],
+    "queries": [
+     "ノア シナリオ コメント",
+     "ノア 読書"
+    ]
+   },
+   "en": {
+    "summary": "When Noah delivers a romantic line saying he read a book, Eunho admires it and mentions No line",
+    "keywords": [
+     "scenario",
+     "reading",
+     "No line"
+    ],
+    "queries": [
+     "Noah romantic line",
+     "Noah read book"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己看了書並講出浪漫台詞，銀虎佩服之餘也提到諾line",
+    "keywords": [
+     "劇本",
+     "讀書",
+     "諾line"
+    ],
+    "queries": [
+     "諾亞 浪漫台詞",
+     "諾亞 讀書"
+    ]
+   }
+  },
+  {
+   "start": 952,
+   "ko": "노아의 기타 반주에 맞춰 멤버들이 플리를 위한 Dear. PLLI를 부른다",
+   "ja": {
+    "summary": "ノアのギター伴奏に合わせて、メンバーたちがPLLIのための「Dear PLLI」を歌う",
+    "keywords": [
+     "ギター",
+     "ライブ",
+     "歌",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE Dear PLLI ギター",
+     "ノア ギター 演奏"
+    ]
+   },
+   "en": {
+    "summary": "The members sing “Dear PLLI” live to Noah’s acoustic guitar accompaniment",
+    "keywords": [
+     "guitar",
+     "live",
+     "song",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE Dear PLLI guitar",
+     "Noah guitar playing"
+    ]
+   },
+   "tw": {
+    "summary": "成員們伴隨著諾亞的吉他伴奏，現場演唱獻給PLLI的「Dear PLLI」",
+    "keywords": [
+     "吉他",
+     "現場演唱",
+     "歌曲",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE Dear PLLI 吉他",
+     "諾亞 彈吉他"
+    ]
+   }
+  },
+  {
+   "start": 1000,
+   "ko": "하민이 기타에 집중한 노아를 놀리고 밤비가 기타가 날아다닌다며 순간이동을 한다",
+   "ja": {
+    "summary": "ハミンがギターに集中するノアをからかい、バンビはギターが飛んでいると瞬間移動して見せる",
+    "keywords": [
+     "ギター",
+     "コナン",
+     "瞬間移動",
+     "冗談"
+    ],
+    "queries": [
+     "ハミン ノア コナン",
+     "バンビ 瞬間移動"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teases Noah for focusing so hard on the guitar, and Bamby teleports joking that the guitar is floating",
+    "keywords": [
+     "guitar",
+     "Conan",
+     "teleport",
+     "joke"
+    ],
+    "queries": [
+     "Hamin Noah Conan",
+     "Bamby teleport"
+    ]
+   },
+   "tw": {
+    "summary": "河玟調侃太專注彈吉他的諾亞像柯南睡著一樣，斑比則開玩笑說吉他在飛並表演瞬移",
+    "keywords": [
+     "吉他",
+     "柯南",
+     "瞬移",
+     "玩笑"
+    ],
+    "queries": [
+     "河玟 諾亞 柯南",
+     "斑比 瞬移"
+    ]
+   }
+  },
+  {
+   "start": 1122,
+   "ko": "하민이 플리로그를 찾아보며 하민 보고 있니라는 말을 자주 본다고 한다",
+   "ja": {
+    "summary": "ハミンがPLLIログを見ていて「ハミン見てる？」という言葉をよく見かけると話す",
+    "keywords": [
+     "PLLIログ",
+     "コメント",
+     "PPT",
+     "推し発表会"
+    ],
+    "queries": [
+     "ハミン PLLIログ",
+     "ハミン 見てる"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he often sees comments asking “Hamin, are you watching?” while browsing PLLI vlogs",
+    "keywords": [
+     "PLLI log",
+     "comment",
+     "PPT",
+     "bias presentation"
+    ],
+    "queries": [
+     "Hamin PLLI log",
+     "Hamin watching"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說自己在看PLLI日常影片時，常常看到「河玟有在看嗎？」的留言",
+    "keywords": [
+     "PLLI日常",
+     "留言",
+     "PPT",
+     "本命發表會"
+    ],
+    "queries": [
+     "河玟 PLLI日常",
+     "河玟 在看嗎"
+    ]
+   }
+  },
+  {
+   "start": 1190,
+   "ko": "밤비가 우리는 플리의 시간에 살고 있다는 제목으로 최애 발표회 PPT를 시작한다",
+   "ja": {
+    "summary": "バンビが「私たちはPLLIの時間に生きている」というタイトルで推し発表会PPTを始める",
+    "keywords": [
+     "PPT",
+     "推し発表会",
+     "PLLI",
+     "プルトゥンイ"
+    ],
+    "queries": [
+     "バンビ 推し発表会",
+     "PLAVE プルトゥンイ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby starts his bias-presentation PPT titled “We Are Living in PLLI’s Time”",
+    "keywords": [
+     "PPT",
+     "bias presentation",
+     "PLLI",
+     "Pldungi"
+    ],
+    "queries": [
+     "Bamby PPT presentation",
+     "PLAVE Pldungi"
+    ]
+   },
+   "tw": {
+    "summary": "斑比以「我們活在PLLI的時間裡」為題，開始他的本命發表會簡報",
+    "keywords": [
+     "PPT",
+     "本命發表會",
+     "PLLI",
+     "普嘟伊"
+    ],
+    "queries": [
+     "斑比 本命發表會",
+     "PLAVE 普嘟伊"
+    ]
+   }
+  },
+  {
+   "start": 1352,
+   "ko": "플리 발음으로 웃게 된다는 밤비에게 멤버들이 PPT 사진이 안 웃고 있다고 놀린다",
+   "ja": {
+    "summary": "PLLIの発音で笑顔になると言うバンビに、メンバーがPPTの写真が笑っていないとからかう",
+    "keywords": [
+     "PLLI",
+     "写真",
+     "口の形",
+     "表情"
+    ],
+    "queries": [
+     "バンビ PLLI 写真",
+     "ハミン 写真"
+    ]
+   },
+   "en": {
+    "summary": "After Bamby says saying “PLLI” makes him smile, the members tease him that he isn’t smiling in his PPT photo",
+    "keywords": [
+     "PLLI",
+     "photo",
+     "mouth shape",
+     "expression"
+    ],
+    "queries": [
+     "Bamby PPT photo",
+     "Hamin PLLI smile"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說念PLLI這個詞會自然微笑，被成員們調侃簡報上的照片根本沒在笑",
+    "keywords": [
+     "PLLI",
+     "照片",
+     "嘴型",
+     "表情"
+    ],
+    "queries": [
+     "斑比 PLLI 照片",
+     "河玟 沒笑"
+    ]
+   }
+  },
+  {
+   "start": 1476,
+   "ko": "밤비가 아스테룸 속담과 포탈 공사를 언급하자 노아가 마나는 한우라며 놀린다",
+   "ja": {
+    "summary": "バンビがアステルムのことわざやポータル工事に触れると、ノアがマナは韓牛だとからかう",
+    "keywords": [
+     "ポータル",
+     "マナ",
+     "韓牛",
+     "タンパク質"
+    ],
+    "queries": [
+     "ノア マナ 韓牛",
+     "バンビ ポータル 工事"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby mentions reinforcing the Asterum portal, Noah jokes that his mana comes from Korean beef",
+    "keywords": [
+     "portal",
+     "mana",
+     "Korean beef",
+     "protein"
+    ],
+    "queries": [
+     "Noah mana beef",
+     "Bamby portal"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提到Asterum的傳送門施工時，諾亞開玩笑說自己的魔力來源是韓牛",
+    "keywords": [
+     "傳送門",
+     "魔力",
+     "韓牛",
+     "蛋白質"
+    ],
+    "queries": [
+     "諾亞 魔力 韓牛",
+     "斑比 傳送門"
+    ]
+   }
+  },
+  {
+   "start": 1567,
+   "ko": "멤버들이 밤비에게 앉아서 물구나무 서며 애교를 요구하자 밤비가 도전했다 실패한다",
+   "ja": {
+    "summary": "メンバーたちがバンビに座って逆立ちしながら愛嬌を要求し、バンビが挑戦するが失敗する",
+    "keywords": [
+     "逆立ち",
+     "愛嬌",
+     "魔法",
+     "失敗"
+    ],
+    "queries": [
+     "バンビ 逆立ち 愛嬌",
+     "ノア 魔法 脚"
+    ]
+   },
+   "en": {
+    "summary": "The members ask Bamby to do aegyo while doing a seated handstand, and he tries before falling over",
+    "keywords": [
+     "handstand",
+     "aegyo",
+     "magic",
+     "fail"
+    ],
+    "queries": [
+     "Bamby handstand aegyo",
+     "Noah magic"
+    ]
+   },
+   "tw": {
+    "summary": "成員們要求斑比坐著倒立兼撒嬌，斑比挑戰結果以失敗收場",
+    "keywords": [
+     "倒立",
+     "撒嬌",
+     "魔法",
+     "失敗"
+    ],
+    "queries": [
+     "斑比 倒立 撒嬌",
+     "諾亞 魔法"
+    ]
+   }
+  },
+  {
+   "start": 1681,
+   "ko": "예준이 스시를 상품으로 걸고 플리에게 입덕한 이유 퀴즈를 내서 귀여워서라고 답한다",
+   "ja": {
+    "summary": "イェジュンがお寿司を賞品に「PLLIに沼落ちした理由」クイズを出し、「可愛いから」と答える",
+    "keywords": [
+     "寿司",
+     "入沼",
+     "クイズ",
+     "可愛い"
+    ],
+    "queries": [
+     "イェジュン 寿司 クイズ",
+     "イェジュン 入沼 理由"
+    ]
+   },
+   "en": {
+    "summary": "Yejun offers sushi as a prize for a quiz on why he fell for PLLI, revealing the answer is simply “because they’re cute”",
+    "keywords": [
+     "sushi",
+     "fan",
+     "quiz",
+     "cute"
+    ],
+    "queries": [
+     "Yejun sushi quiz",
+     "Yejun PLLI cute"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊拿出壽司當獎品，出題讓大家猜自己入坑PLLI的原因，答案是「因為很可愛」",
+    "keywords": [
+     "壽司",
+     "入坑",
+     "猜謎",
+     "可愛"
+    ],
+    "queries": [
+     "藝俊 壽司 猜謎",
+     "藝俊 入坑原因"
+    ]
+   }
+  },
+  {
+   "start": 1816,
+   "ko": "예준이 앵콜 랩과 조각송으로 자신이 래퍼라고 주장하며 과거 영상을 함께 본다",
+   "ja": {
+    "summary": "イェジュンがアンコールラップとチョガクソングを証拠にラッパーだと主張し、過去映像を見る",
+    "keywords": [
+     "ラッパー",
+     "アンコールラップ",
+     "チョガクソング",
+     "フリースタイル"
+    ],
+    "queries": [
+     "イェジュン ラッパー",
+     "イェジュン チョガクソング"
+    ]
+   },
+   "en": {
+    "summary": "Yejun claims he’s a rapper citing his encore rap and “Piece Song” before they watch the throwback clip",
+    "keywords": [
+     "rapper",
+     "encore rap",
+     "freestyle",
+     "clip"
+    ],
+    "queries": [
+     "Yejun rapper claim",
+     "Yejun Piece Song"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊以安可饒舌和碎片歌為證據自稱是饒舌擔當，並一起重溫過去影片",
+    "keywords": [
+     "饒舌",
+     "安可饒舌",
+     "碎片歌",
+     "即興"
+    ],
+    "queries": [
+     "藝俊 饒舌擔當",
+     "藝俊 碎片歌"
+    ]
+   }
+  },
+  {
+   "start": 1997,
+   "ko": "예준이 플리랑 친해지는 법을 설명하다 급하게 끝내자 멤버들이 MC 연장을 언급한다",
+   "ja": {
+    "summary": "イェジュンがPLLIと仲良くなる方法を説明しつつ急に終わらせると、メンバーがMC続投に触れる",
+    "keywords": [
+     "PLLI",
+     "仲良くなる方法",
+     "MC",
+     "続投"
+    ],
+    "queries": [
+     "イェジュン PLLI 仲良くなる",
+     "ウノ MC 続投"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun wraps up his tips on getting close to PLLI abruptly, the members joke about extending his MC contract",
+    "keywords": [
+     "PLLI",
+     "getting close",
+     "MC",
+     "extension"
+    ],
+    "queries": [
+     "Yejun PLLI tips",
+     "Eunho MC extension"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊講解和PLLI變親近的方法卻草草結束，成員們順勢開玩笑提到MC續任",
+    "keywords": [
+     "PLLI",
+     "變親近",
+     "MC",
+     "續任"
+    ],
+    "queries": [
+     "藝俊 和PLLI變親近",
+     "銀虎 MC續任"
+    ]
+   }
+  },
+  {
+   "start": 2093,
+   "ko": "은호가 플리, 2주년 삼행시를 하고 노아도 리액션 삼행시에 도전해 웃음을 준다",
+   "ja": {
+    "summary": "ウノがPLLIと2周年で三行詩を披露し、ノアもリアクション三行詩に挑んで笑いを誘う",
+    "keywords": [
+     "二行詩",
+     "三行詩",
+     "続投",
+     "サンクリーム"
+    ],
+    "queries": [
+     "ウノ 2周年 三行詩",
+     "ノア リアクション 三行詩"
+    ]
+   },
+   "en": {
+    "summary": "Eunho performs acrostic poems for PLLI and the 2nd anniversary, and Noah jumps in with a funny one for “reaction”",
+    "keywords": [
+     "two-line poem",
+     "three-line poem",
+     "sunscreen"
+    ],
+    "queries": [
+     "Eunho acrostic poem",
+     "Noah reaction poem"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎挑戰PLLI二行詩與兩週年三行詩，諾亞也接著挑戰反應三行詩逗笑大家",
+    "keywords": [
+     "二行詩",
+     "三行詩",
+     "續任",
+     "防曬乳"
+    ],
+    "queries": [
+     "銀虎 兩週年 三行詩",
+     "諾亞 反應三行詩"
+    ]
+   }
+  },
+  {
+   "start": 2250,
+   "ko": "은호가 바지락 칼국수 맛집을 플리에게 양보했다며 못 가게 됐다고 고백한다",
+   "ja": {
+    "summary": "ウノがバカル（あさりカルグクス）の名店をPLLIに譲ったため、もう行けなくなったと話す",
+    "keywords": [
+     "あさりカルグクス",
+     "バカル",
+     "名店",
+     "譲る"
+    ],
+    "queries": [
+     "ウノ バカル 譲る",
+     "ウノ テラ 名店"
+    ]
+   },
+   "en": {
+    "summary": "Eunho confesses he can’t visit his favorite clam kalguksu restaurant anymore after giving the spot away to PLLI",
+    "keywords": [
+     "clam noodles",
+     "bakal",
+     "favorite spot",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho bakal restaurant",
+     "Eunho Terra food"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎坦白因為把超愛的蛤蜊刀切麵名店介紹給PLLI，自己現在去不了了",
+    "keywords": [
+     "蛤蜊刀切麵",
+     "Bakal",
+     "美食店",
+     "禮讓"
+    ],
+    "queries": [
+     "銀虎 Bakal 禮讓",
+     "銀虎 美食"
+    ]
+   }
+  },
+  {
+   "start": 2332,
+   "ko": "은호가 버블에 적은 메뉴판이 짜장면 시리즈라며 멤버들이 놀리고 부대찌개를 고른다",
+   "ja": {
+    "summary": "ウノがBubbleに書いたメニュー表がジャージャー麺だらけだとからかわれ、プデチゲを選ぶ",
+    "keywords": [
+     "メニュー表",
+     "Bubble",
+     "ジャージャー麺",
+     "プデチゲ"
+    ],
+    "queries": [
+     "ウノ Bubble メニュー表",
+     "ウノ ジャージャー麺"
+    ]
+   },
+   "en": {
+    "summary": "The members tease Eunho that the menu list he wrote on Bubble is full of jjajangmyeon variations before he picks budae jjigae",
+    "keywords": [
+     "menu list",
+     "Bubble",
+     "jjajangmyeon",
+     "budae jjigae"
+    ],
+    "queries": [
+     "Eunho Bubble menu",
+     "Eunho jjajangmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在Bubble寫的菜單被成員調侃全是炸醬麵系列，最後他選了部隊鍋",
+    "keywords": [
+     "菜單",
+     "Bubble",
+     "炸醬麵",
+     "部隊鍋"
+    ],
+    "queries": [
+     "銀虎 Bubble 菜單",
+     "銀虎 炸醬麵"
+    ]
+   }
+  },
+  {
+   "start": 2457,
+   "ko": "밤비가 노아가 눈썹 가위와 눈썹 칼로 머리를 잘라주려 했다며 억울해한다",
+   "ja": {
+    "summary": "バンビが、ノアが眉ハサミと眉カミソリで髪を切ろうとしたと言って悔しがる",
+    "keywords": [
+     "美容",
+     "眉ハサミ",
+     "眉カミソリ",
+     "バイク"
+    ],
+    "queries": [
+     "ノア 眉カミソリ 散髪",
+     "ウノ バイク マジック"
+    ]
+   },
+   "en": {
+    "summary": "Bamby complains that Noah tried to cut his hair using eyebrow scissors and an eyebrow razor",
+    "keywords": [
+     "haircut",
+     "eyebrow scissors",
+     "eyebrow razor",
+     "motorcycle"
+    ],
+    "queries": [
+     "Noah eyebrow razor hair",
+     "Eunho motorcycle"
+    ]
+   },
+   "tw": {
+    "summary": "斑比委屈地說諾亞之前竟然想用修眉剪刀跟修眉刀幫他剪頭髮",
+    "keywords": [
+     "美髮",
+     "修眉剪刀",
+     "修眉刀",
+     "機車"
+    ],
+    "queries": [
+     "諾亞 修眉刀 剪髮",
+     "銀虎 機車"
+    ]
+   }
+  },
+  {
+   "start": 2598,
+   "ko": "은호가 갑자기 영화 보자고 해도 함께 봐주는 플리에게 입덕했다고 말한다",
+   "ja": {
+    "summary": "ウノが急に映画を見ようと誘っても一緒に見てくれるPLLIに入沼したと語る",
+    "keywords": [
+     "映画",
+     "カバー",
+     "ゼロ食品",
+     "Bubble"
+    ],
+    "queries": [
+     "ウノ PLLI 入沼",
+     "ウノ ゼロ食品"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he fell for PLLI because they always watch movies with him even when he asks out of the blue",
+    "keywords": [
+     "movie",
+     "cover",
+     "zero-calorie food",
+     "Bubble"
+    ],
+    "queries": [
+     "Eunho PLLI fan",
+     "Eunho movie night"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說就算自己臨時約看電影，PLLI也願意陪他一起看，因此徹底入坑",
+    "keywords": [
+     "電影",
+     "翻唱",
+     "零卡食品",
+     "Bubble"
+    ],
+    "queries": [
+     "銀虎 入坑PLLI",
+     "銀虎 零卡食品"
+    ]
+   }
+  },
+  {
+   "start": 2683,
+   "ko": "하민이 PPT를 시작하며 텐션을 올리자 멤버들이 동공이 확장됐다며 놀린다",
+   "ja": {
+    "summary": "ハミンがPPTを始めながらテンションを上げると、メンバーから瞳孔が開いているとからかわれる",
+    "keywords": [
+     "PPT",
+     "テンション",
+     "瞳孔開大",
+     "メリーゴーランド"
+    ],
+    "queries": [
+     "ハミン メリーゴーランド 目",
+     "ハミン 瞳孔"
+    ]
+   },
+   "en": {
+    "summary": "As Hamin starts his PPT with high energy, the members tease him that his pupils are dilated like a merry-go-round",
+    "keywords": [
+     "PPT",
+     "energy",
+     "dilated pupils",
+     "merry-go-round"
+    ],
+    "queries": [
+     "Hamin dilated pupils",
+     "Hamin PPT energy"
+    ]
+   },
+   "tw": {
+    "summary": "河玟精神飽滿地開始簡報時，被成員調侃眼神像旋轉木馬一樣瞳孔放大",
+    "keywords": [
+     "PPT",
+     "興奮",
+     "瞳孔放大",
+     "旋轉木馬"
+    ],
+    "queries": [
+     "河玟 旋轉木馬 眼神",
+     "河玟 瞳孔放大"
+    ]
+   }
+  },
+  {
+   "start": 2770,
+   "ko": "하민이 플리를 위해 피아노와 일본어, 녹음을 연습하며 더 나은 사람이 되고 싶다고 한다",
+   "ja": {
+    "summary": "ハミンがPLLIのためにピアノや日本語、録音を練習し、もっといい人になりたいと語る",
+    "keywords": [
+     "ピアノ",
+     "日本語",
+     "録音",
+     "成長"
+    ],
+    "queries": [
+     "ハミン PLLI 成長",
+     "ハミン 日本語"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares that he practices piano, Japanese, and recording because PLLI makes him want to become a better person",
+    "keywords": [
+     "piano",
+     "Japanese",
+     "recording",
+     "growth"
+    ],
+    "queries": [
+     "Hamin PLLI growth",
+     "Hamin Japanese"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說為了PLLI不斷練習鋼琴、日文和錄音，希望能成為更好的人",
+    "keywords": [
+     "鋼琴",
+     "日文",
+     "錄音",
+     "成長"
+    ],
+    "queries": [
+     "河玟 成長",
+     "河玟 日文"
+    ]
+   }
+  },
+  {
+   "start": 2942,
+   "ko": "멤버들이 플리를 좋아하는 이유로 내 편이 되어 줄 때와 웃기다고 해 줄 때 등을 고른다",
+   "ja": {
+    "summary": "メンバーたちがPLLIを好きな理由に「いつも味方でいてくれる」「面白いと言ってくれる」などを選ぶ",
+    "keywords": [
+     "推しの理由",
+     "味方",
+     "面白い",
+     "PPT"
+    ],
+    "queries": [
+     "ウノ 面白い",
+     "イェジュン 味方"
+    ]
+   },
+   "en": {
+    "summary": "The members pick their favorite reasons for loving PLLI, such as always being on their side and calling them funny",
+    "keywords": [
+     "bias reason",
+     "always on my side",
+     "funny",
+     "PPT"
+    ],
+    "queries": [
+     "Eunho funny PLLI",
+     "Yejun on my side"
+    ]
+   },
+   "tw": {
+    "summary": "成員們挑出最喜歡PLLI的原因，包括「總是站在我這邊」與「稱讚我很好笑」",
+    "keywords": [
+     "本命原因",
+     "站在我這邊",
+     "好笑",
+     "PPT"
+    ],
+    "queries": [
+     "銀虎 好笑",
+     "藝俊 站在我這邊"
+    ]
+   }
+  },
+  {
+   "start": 3063,
+   "ko": "바나나를 세 갈래로 까는 이야기가 나오자 노아가 바나나 썬 눈썹칼로 머리를 잘라주겠다고 한다",
+   "ja": {
+    "summary": "バナナを3つに裂く話から、ノアがバナナを切った眉カミソリで前髪を切ると冗談を言う",
+    "keywords": [
+     "バナナ",
+     "3つ",
+     "眉カミソリ",
+     "ハイライト"
+    ],
+    "queries": [
+     "PLAVE バナナ 3つ",
+     "ノア バンビ ハイライト"
+    ]
+   },
+   "en": {
+    "summary": "Talking about splitting bananas into three parts, Noah jokes he’ll cut Bamby’s bangs with the same eyebrow razor",
+    "keywords": [
+     "banana",
+     "three parts",
+     "eyebrow razor",
+     "highlights"
+    ],
+    "queries": [
+     "PLAVE banana split",
+     "Noah Bamby bangs"
+    ]
+   },
+   "tw": {
+    "summary": "聊到把香蕉分成三瓣的話題，諾亞開玩笑說要用切過香蕉的修眉刀幫斑比剪瀏海",
+    "keywords": [
+     "香蕉",
+     "三瓣",
+     "修眉刀",
+     "挑染"
+    ],
+    "queries": [
+     "PLAVE 香蕉三瓣",
+     "諾亞 斑比 瀏海"
+    ]
+   }
+  },
+  {
+   "start": 3195,
+   "ko": "밤비가 웃다 침을 떨어뜨렸다고 하자 멤버들이 타박하고 뿌셔뿌셔 유행어로 장난친다",
+   "ja": {
+    "summary": "バンビが笑ってツバを落としたと言いメンバーに突っ込まれ、「プショプショ」の流行語でふざける",
+    "keywords": [
+     "Bubble",
+     "ツバ",
+     "プショプショ"
+    ],
+    "queries": [
+     "バンビ スマホ ツバ",
+     "ノア プショプショ"
+    ]
+   },
+   "en": {
+    "summary": "After Bamby says he laughed so hard spit fell on his phone, the members tease him and joke about “Ppusyeo Ppusyeo”",
+    "keywords": [
+     "Bubble",
+     "spit",
+     "Ppusyeo Ppusyeo"
+    ],
+    "queries": [
+     "Bamby phone spit",
+     "Noah Ppusyeo"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說笑到口水滴在手機上遭到成員吐槽，大家還拿「碎碎念(Ppusyeo)」流行語開玩笑",
+    "keywords": [
+     "Bubble",
+     "口水",
+     "碎碎念"
+    ],
+    "queries": [
+     "斑比 手機 口水",
+     "諾亞 Ppusyeo"
+    ]
+   }
+  },
+  {
+   "start": 3316,
+   "ko": "노아가 PT 대신 운동 붐을 이야기하고 PPT를 진행하며 얼굴이 빨개진다고 말한다",
+   "ja": {
+    "summary": "ノアがPTの代わりに運動ブームの話をし、PPTを進めながら顔が赤くなると話す",
+    "keywords": [
+     "PT",
+     "運動",
+     "PPL",
+     "プレッシャー"
+    ],
+    "queries": [
+     "ノア 運動ブーム",
+     "ノア 顔 赤い"
+    ]
+   },
+   "en": {
+    "summary": "Noah brings up their workout boom instead of PT and mentions his face turning red while presenting his PPT",
+    "keywords": [
+     "PT",
+     "workout",
+     "PPL",
+     "pressure"
+    ],
+    "queries": [
+     "Noah workout boom",
+     "Noah red face"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞沒聊健身課程反而聊起運動熱潮，並在簡報時說自己害羞到臉紅",
+    "keywords": [
+     "健身",
+     "運動",
+     "PPL",
+     "壓力"
+    ],
+    "queries": [
+     "諾亞 運動熱潮",
+     "諾亞 臉紅"
+    ]
+   }
+  },
+  {
+   "start": 3476,
+   "ko": "노아가 홍대 버스킹에서 체조경기장까지 간 스토리를 말하며 인기 부정기를 털어놓는다",
+   "ja": {
+    "summary": "ノアが弘大の路上ライブから体操競技場までの歩みを語り、人気否定期を打ち明ける",
+    "keywords": [
+     "路上ライブ",
+     "体操競技場",
+     "人気否定期",
+     "アドラコン"
+    ],
+    "queries": [
+     "ノア 人気否定期",
+     "PLAVE 体操競技場"
+    ]
+   },
+   "en": {
+    "summary": "Noah reflects on going from Hongdae busking to KSPO Dome and admits he’s still in denial about their popularity",
+    "keywords": [
+     "busking",
+     "KSPO Dome",
+     "denial",
+     "concert"
+    ],
+    "queries": [
+     "Noah popularity denial",
+     "PLAVE KSPO Dome"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞回顧從弘大街頭駐唱走到體操競技場的歷程，並坦白自己仍處於人氣否定期",
+    "keywords": [
+     "街頭駐唱",
+     "體操競技場",
+     "人氣否定期",
+     "演唱會"
+    ],
+    "queries": [
+     "諾亞 人氣否定期",
+     "PLAVE 體操競技場"
+    ]
+   }
+  },
+  {
+   "start": 3647,
+   "ko": "노아가 1위와 매진 등 기적 같은 일들을 언급하며 플리에게 사랑한다고 PPT를 마친다",
+   "ja": {
+    "summary": "ノアが1位や完売など奇跡のような出来事を振り返り、PLLIに「愛してる」と伝えてPPTを終える",
+    "keywords": [
+     "1位",
+     "完売",
+     "トゥルーマン・ショー",
+     "日本デビュー"
+    ],
+    "queries": [
+     "ノア トゥルーマン・ショー",
+     "ノア PPT 最後"
+    ]
+   },
+   "en": {
+    "summary": "Noah wraps up his PPT mentioning miracles like #1 wins and sold-out shows, telling PLLI “I love you”",
+    "keywords": [
+     "#1 win",
+     "sold out",
+     "Japan debut",
+     "PPT"
+    ],
+    "queries": [
+     "Noah PPT ending",
+     "Noah I love you PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞回顧一位與完售等奇蹟般的事蹟，對PLLI說出我愛你並結束簡報",
+    "keywords": [
+     "一位",
+     "完售",
+     "楚門的世界",
+     "日本出道"
+    ],
+    "queries": [
+     "諾亞 楚門的世界",
+     "諾亞 PPT 結尾"
+    ]
+   }
+  },
+  {
+   "start": 3710,
+   "ko": "은호가 인기 부정기 때문에 아스테룸 버스킹에서 노래를 부를 뻔했다고 말한다",
+   "ja": {
+    "summary": "ウノが人気否定期のせいで、アステルムの路上ライブに飛び入りで歌いそうになったと明かす",
+    "keywords": [
+     "路上ライブ",
+     "人気否定期",
+     "歌",
+     "Bubble"
+    ],
+    "queries": [
+     "ウノ 路上ライブ",
+     "ウノ 人気否定期"
+    ]
+   },
+   "en": {
+    "summary": "Eunho admits he was so in denial about his popularity that he almost jumped into an Asterum busking performance",
+    "keywords": [
+     "busking",
+     "denial",
+     "singing",
+     "Bubble"
+    ],
+    "queries": [
+     "Eunho busking story",
+     "Eunho popularity"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎坦白因為還處於人氣否定期，在Asterum差點就跑去參加街頭駐唱了",
+    "keywords": [
+     "街頭駐唱",
+     "人氣否定期",
+     "唱歌",
+     "Bubble"
+    ],
+    "queries": [
+     "銀虎 街頭駐唱",
+     "銀虎 人氣否定期"
+    ]
+   }
+  },
+  {
+   "start": 3805,
+   "ko": "버스킹을 하고 싶다는 은호에게 노아가 모자를 쓰고 뮤지컬 창법으로 부르라고 한다",
+   "ja": {
+    "summary": "路上ライブをしたいと言うウノに、ノアが帽子を深くかぶってミュージカル唱法で歌えばと勧める",
+    "keywords": [
+     "路上ライブ",
+     "ミュージカル唱法",
+     "変装"
+    ],
+    "queries": [
+     "ノア ウノ ミュージカル唱法",
+     "ウノ 路上ライブ 変装"
+    ]
+   },
+   "en": {
+    "summary": "To Eunho who wants to busk, Noah suggests pulling a cap down low and singing in a musical-theater style",
+    "keywords": [
+     "busking",
+     "musical style",
+     "disguise"
+    ],
+    "queries": [
+     "Noah Eunho musical",
+     "Eunho busking disguise"
+    ]
+   },
+   "tw": {
+    "summary": "對於想街頭駐唱的銀虎，諾亞建議他壓低帽子並用音樂劇唱法來偽裝",
+    "keywords": [
+     "街頭駐唱",
+     "音樂劇唱法",
+     "變裝"
+    ],
+    "queries": [
+     "諾亞 銀虎 音樂劇唱法",
+     "銀虎 變裝"
+    ]
+   }
+  },
+  {
+   "start": 3913,
+   "ko": "멤버들이 일본 데뷔 쇼케이스와 컴백 라이브로 바빴던 이번 주 소감을 나눈다",
+   "ja": {
+    "summary": "メンバーたちが日本デビューショーケースやカムバック配信で忙しかった今週の感想を語り合う",
+    "keywords": [
+     "日本デビュー",
+     "ショーケース",
+     "カムバ",
+     "体操競技場"
+    ],
+    "queries": [
+     "PLAVE 日本デビュー ショーケース",
+     "PLAVE 3日連続"
+    ]
+   },
+   "en": {
+    "summary": "The members share how hectic yet happy the week was with the Japan debut showcase and comeback live",
+    "keywords": [
+     "Japan debut",
+     "showcase",
+     "comeback",
+     "KSPO Dome"
+    ],
+    "queries": [
+     "PLAVE Japan showcase",
+     "PLAVE 3 days"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享本週忙於日本出道Showcase與回歸直播的感想",
+    "keywords": [
+     "日本出道",
+     "Showcase",
+     "回歸",
+     "體操競技場"
+    ],
+    "queries": [
+     "PLAVE 日本出道 Showcase",
+     "PLAVE 連續三天"
+    ]
+   }
+  },
+  {
+   "start": 4067,
+   "ko": "밤비가 카쿠렌보 뮤직비디오 천만 뷰 돌파 소식을 전하자 멤버들이 놀라며 감사해한다",
+   "ja": {
+    "summary": "バンビが「かくれんぼ」MVの1000万回再生突破を伝え、メンバーたちが驚きながら感謝する",
+    "keywords": [
+     "かくれんぼ",
+     "1000万回",
+     "MV",
+     "Dash"
+    ],
+    "queries": [
+     "PLAVE かくれんぼ 1000万回",
+     "イェジュン MV 再生数"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares that the “Hide and Seek” MV surpassed 10 million views, leaving the members stunned and grateful",
+    "keywords": [
+     "Hide and Seek",
+     "10 million",
+     "MV",
+     "Dash"
+    ],
+    "queries": [
+     "PLAVE 10 million views",
+     "Yejun MV views"
+    ]
+   },
+   "tw": {
+    "summary": "斑比傳達「捉迷藏」MV突破千萬點閱的消息，成員們驚訝又感謝",
+    "keywords": [
+     "捉迷藏",
+     "千萬點閱",
+     "MV",
+     "Dash"
+    ],
+    "queries": [
+     "PLAVE 捉迷藏 千萬",
+     "藝俊 MV 點閱"
+    ]
+   }
+  },
+  {
+   "start": 4185,
+   "ko": "노아가 자신에게는 매일이 플리 생일이라며 멋진 말을 하고 은호에게 리액션을 요구한다",
+   "ja": {
+    "summary": "ノアが「自分にとっては毎日がPLLIの誕生日」とカッコよく決め、ウノにリアクションを求める",
+    "keywords": [
+     "PLLI誕生日",
+     "コメント",
+     "ノライン",
+     "掛け合い"
+    ],
+    "queries": [
+     "ノア 毎日がPLLIの誕生日",
+     "ノア ウノ リアクション"
+    ]
+   },
+   "en": {
+    "summary": "Noah delivers a smooth line saying every day is PLLI’s birthday to him, then demands a reaction from Eunho",
+    "keywords": [
+     "PLLI birthday",
+     "smooth line",
+     "No line",
+     "banter"
+    ],
+    "queries": [
+     "Noah every day birthday",
+     "Noah Eunho reaction"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞帥氣說出對自己而言每天都是PLLI的生日，接著要求銀虎給出反應",
+    "keywords": [
+     "PLLI生日",
+     "情話",
+     "諾line",
+     "互動"
+    ],
+    "queries": [
+     "諾亞 每天都是PLLI生日",
+     "諾亞 銀虎 反應"
+    ]
+   }
+  },
+  {
+   "start": 4272,
+   "ko": "은호가 플리로그와 뮤직비디오 리액션 영상을 많이 찾아본다고 말한다",
+   "ja": {
+    "summary": "ウノがPLLIログやMVリアクション動画をたくさんチェックしていると話す",
+    "keywords": [
+     "PLLIログ",
+     "リアクション",
+     "MV",
+     "かくれんぼ"
+    ],
+    "queries": [
+     "ウノ PLLIログ",
+     "ウノ MV リアクション"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he watches lots of PLLI vlogs and MV reaction videos",
+    "keywords": [
+     "PLLI log",
+     "reaction",
+     "MV",
+     "Hide and Seek"
+    ],
+    "queries": [
+     "Eunho PLLI log",
+     "Eunho MV reaction"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己平時會找很多PLLI日常影片和MV反應影片來看",
+    "keywords": [
+     "PLLI日常",
+     "反應影片",
+     "MV",
+     "捉迷藏"
+    ],
+    "queries": [
+     "銀虎 PLLI日常",
+     "銀虎 MV 反應"
+    ]
+   }
+  },
+  {
+   "start": 4368,
+   "ko": "노아가 태권도 3단이라며 도장에서 10분간 배를 때렸다고 하자 멤버들이 빨간 띠라고 놀린다",
+   "ja": {
+    "summary": "ノアがテコンドー3段だと言い道場で10分間お腹を叩いていたと語ると、メンバーが赤帯だとからかう",
+    "keywords": [
+     "テコンドー",
+     "3段",
+     "丹田",
+     "赤腹"
+    ],
+    "queries": [
+     "ノア テコンドー 3段",
+     "ノア 赤腹"
+    ]
+   },
+   "en": {
+    "summary": "Noah insists he’s a 3rd-dan Taekwondo black belt who punched his stomach for 10 minutes, and gets teased as a red belt",
+    "keywords": [
+     "taekwondo",
+     "3rd dan",
+     "stomach",
+     "red belt"
+    ],
+    "queries": [
+     "Noah taekwondo 3rd dan",
+     "Noah red belt"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞堅稱自己是跆拳道三段，在道館會敲肚子十分鐘，被成員調侃只是紅帶",
+    "keywords": [
+     "跆拳道",
+     "三段",
+     "丹田",
+     "紅肚"
+    ],
+    "queries": [
+     "諾亞 跆拳道 三段",
+     "諾亞 紅帶"
+    ]
+   }
+  },
+  {
+   "start": 4502,
+   "ko": "멤버들이 플리 생일날 각자 먹은 새우탕 컵라면, 닭가슴살, ABC 주스 등을 이야기한다",
+   "ja": {
+    "summary": "メンバーたちがPLLIの誕生日に食べたエビ湯カップ麺、鶏むね肉、ABCジュースなどの話を交わす",
+    "keywords": [
+     "誕生日ごはん",
+     "エビ湯",
+     "鶏むね肉",
+     "ABCジュース"
+    ],
+    "queries": [
+     "ウノ エビ湯 カップ麺",
+     "バンビ ABCジュース"
+    ]
+   },
+   "en": {
+    "summary": "The members share what they ate on PLLI’s birthday, including shrimp cup ramen, chicken breast, and ABC juice",
+    "keywords": [
+     "birthday meal",
+     "shrimp ramen",
+     "chicken breast",
+     "ABC juice"
+    ],
+    "queries": [
+     "Eunho shrimp ramen",
+     "Bamby ABC juice"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享在PLLI生日當天各自吃的鮮蝦湯泡麵、雞胸肉與ABC果汁等食物",
+    "keywords": [
+     "生日餐",
+     "鮮蝦湯泡麵",
+     "雞胸肉",
+     "ABC果汁"
+    ],
+    "queries": [
+     "銀虎 鮮蝦湯泡麵",
+     "斑比 ABC果汁"
+    ]
+   }
+  },
+  {
+   "start": 4648,
+   "ko": "밤비가 아침에 물과 ABC 주스를 마시고 출근길에 견과류를 먹는 루틴을 말한다",
+   "ja": {
+    "summary": "バンビが朝に水とABCジュースを飲み、出勤時にナッツを食べるルーティンを明かす",
+    "keywords": [
+     "朝ルーティン",
+     "ABCジュース",
+     "ナッツ",
+     "出勤"
+    ],
+    "queries": [
+     "バンビ ナッツ",
+     "バンビ 朝ルーティン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares his daily morning routine of drinking water and ABC juice and bringing nuts on his commute",
+    "keywords": [
+     "morning routine",
+     "ABC juice",
+     "nuts",
+     "commute"
+    ],
+    "queries": [
+     "Bamby nuts commute",
+     "Bamby morning routine"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分享每天早上喝水跟ABC果汁、上班路上吃堅果的日常習慣",
+    "keywords": [
+     "早晨習慣",
+     "ABC果汁",
+     "堅果",
+     "上班"
+    ],
+    "queries": [
+     "斑比 堅果",
+     "斑比 早晨習慣"
+    ]
+   }
+  },
+  {
+   "start": 4712,
+   "ko": "멤버들이 지금 먹고 싶은 음식으로 부대찌개, 마라샹궈, 평양냉면, 아귀찜을 꼽고 이야기한다",
+   "ja": {
+    "summary": "メンバーたちが今食べたいものとしてプデチゲ、麻辣香鍋、平壌冷麺、アグチムを挙げて語る",
+    "keywords": [
+     "プデチゲ",
+     "麻辣香鍋",
+     "平壌冷麺",
+     "アグチム"
+    ],
+    "queries": [
+     "イェジュン 麻辣香鍋 辛さ",
+     "ハミン アグチム"
+    ]
+   },
+   "en": {
+    "summary": "The members name what they’re craving right now: budae jjigae, mala xiang guo, Pyongyang cold noodles, and braised monkfish",
+    "keywords": [
+     "budae jjigae",
+     "mala xiang guo",
+     "cold noodles",
+     "monkfish"
+    ],
+    "queries": [
+     "Yejun mala xiang guo",
+     "Hamin cravings"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享此刻最想吃的美食：部隊鍋、麻辣香鍋、平壤冷麵與安康魚燉菜",
+    "keywords": [
+     "部隊鍋",
+     "麻辣香鍋",
+     "平壤冷麵",
+     "安康魚燉菜"
+    ],
+    "queries": [
+     "藝俊 麻辣香鍋",
+     "河玟 想吃的食物"
+    ]
+   }
+  },
+  {
+   "start": 4983,
+   "ko": "멤버들이 순살과 뼈 치킨 취향에 이어 하와이안 피자와 파인애플 토핑으로 논쟁한다",
+   "ja": {
+    "summary": "メンバーたちが骨なしと骨付きチキンの好みに続き、ハワイアンピザとパイナップルで論争する",
+    "keywords": [
+     "骨なし",
+     "骨付き",
+     "ハワイアンピザ",
+     "パイナップル"
+    ],
+    "queries": [
+     "PLAVE ハワイアンピザ",
+     "ウノ 骨なしチキン"
+    ]
+   },
+   "en": {
+    "summary": "After debating boneless vs. bone-in chicken, the members argue over Hawaiian pizza and pineapple toppings",
+    "keywords": [
+     "boneless",
+     "bone-in",
+     "Hawaiian pizza",
+     "pineapple"
+    ],
+    "queries": [
+     "PLAVE Hawaiian pizza",
+     "Eunho boneless chicken"
+    ]
+   },
+   "tw": {
+    "summary": "成員們繼討論無骨與帶骨炸雞後，接著為夏威夷披薩和鳳梨配料展開爭論",
+    "keywords": [
+     "無骨",
+     "帶骨",
+     "夏威夷披薩",
+     "鳳梨"
+    ],
+    "queries": [
+     "PLAVE 夏威夷披薩",
+     "銀虎 無骨炸雞"
+    ]
+   }
+  },
+  {
+   "start": 5131,
+   "ko": "노아가 음식은 입에 들어가면 다 똑같다는 경지 이론으로 파인애플 피자를 옹호한다",
+   "ja": {
+    "summary": "ノアが「口に入れば全部同じ」という境地理論でパイナップルピザを擁護する",
+    "keywords": [
+     "パイナップルピザ",
+     "境地",
+     "グルメ",
+     "論争"
+    ],
+    "queries": [
+     "ノア 口に入れば同じ",
+     "ノア パイナップルピザ"
+    ]
+   },
+   "en": {
+    "summary": "Noah defends pineapple pizza with his “enlightened” theory that everything mixes together and tastes the same in your mouth",
+    "keywords": [
+     "pineapple pizza",
+     "enlightened",
+     "foodie",
+     "debate"
+    ],
+    "queries": [
+     "Noah pineapple pizza",
+     "Noah food theory"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞以「吃進嘴裡都一樣」的境界理論來為鳳梨披薩辯護",
+    "keywords": [
+     "鳳梨披薩",
+     "境界",
+     "美食家",
+     "爭論"
+    ],
+    "queries": [
+     "諾亞 吃進嘴裡都一樣",
+     "諾亞 鳳梨披薩"
+    ]
+   }
+  },
+  {
+   "start": 5295,
+   "ko": "남은 6개월 목표로 하민은 취두부 같은 안 먹어본 음식, 노아는 발성 통달과 애니 보기를 꼽는다",
+   "ja": {
+    "summary": "残り半年の目標に、ハミンは臭豆腐など未経験の食べ物、ノアは発声の極意とアニメ鑑賞を挙げる",
+    "keywords": [
+     "下半期",
+     "目標",
+     "臭豆腐",
+     "発声"
+    ],
+    "queries": [
+     "ハミン 臭豆腐",
+     "ノア 発声"
+    ]
+   },
+   "en": {
+    "summary": "For their next six-month goals, Hamin wants to try new foods like stinky tofu while Noah aims to master vocals and binge anime",
+    "keywords": [
+     "six-month goal",
+     "stinky tofu",
+     "vocals",
+     "anime"
+    ],
+    "queries": [
+     "Hamin stinky tofu",
+     "Noah vocal goal"
+    ]
+   },
+   "tw": {
+    "summary": "談到接下來半年的目標，河玟想挑戰臭豆腐等沒吃過的食物，諾亞想精通發聲與追動漫",
+    "keywords": [
+     "下半年",
+     "目標",
+     "臭豆腐",
+     "發聲"
+    ],
+    "queries": [
+     "河玟 臭豆腐",
+     "諾亞 發聲"
+    ]
+   }
+  },
+  {
+   "start": 5457,
+   "ko": "멤버들이 스케줄 후 자신에게 보상하는 법으로 야식, 러닝, 캠핑 유튜브, 일본어 공부를 말한다",
+   "ja": {
+    "summary": "スケジュール後の自分へのご褒美として、夜食、ランニング、キャンプ動画、日本語勉強を挙げる",
+    "keywords": [
+     "ご褒美",
+     "ランニング",
+     "夜食",
+     "キャンプ"
+    ],
+    "queries": [
+     "バンビ ランニング キャンプ",
+     "イェジュン ストレス"
+    ]
+   },
+   "en": {
+    "summary": "The members share how they reward themselves after busy schedules, from late-night snacks and running to camping videos and Japanese study",
+    "keywords": [
+     "reward",
+     "running",
+     "late-night snack",
+     "camping"
+    ],
+    "queries": [
+     "Bamby running camping",
+     "Yejun stress relief"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享忙完行程後犒賞自己的方式，包括宵夜、慢跑、露營影片和學日文",
+    "keywords": [
+     "犒賞",
+     "慢跑",
+     "宵夜",
+     "露營"
+    ],
+    "queries": [
+     "斑比 慢跑 露營",
+     "藝俊 舒壓"
+    ]
+   }
+  },
+  {
+   "start": 5710,
+   "ko": "멤버들이 수영 실력을 평가하며 노아는 기술이 좋고 하민은 감각, 밤비는 힘이 들어갔다고 한다",
+   "ja": {
+    "summary": "メンバーたちが水泳の実力を評価し、ノアは技術派、ハミンは感覚派、バンビは力が入っていると話す",
+    "keywords": [
+     "水泳",
+     "クロール",
+     "イルカ"
+    ],
+    "queries": [
+     "PLAVE 水泳 実力",
+     "ノア 水泳 評価"
+    ]
+   },
+   "en": {
+    "summary": "They evaluate each other’s swimming skills: Noah has good technique, Hamin has natural feel, and Bamby is too tense",
+    "keywords": [
+     "swimming",
+     "freestyle",
+     "dolphin"
+    ],
+    "queries": [
+     "PLAVE swimming skills",
+     "Noah freestyle"
+    ]
+   },
+   "tw": {
+    "summary": "成員們互相評價游泳實力，諾亞技術最好、河玟靠感覺、斑比則是身體太緊繃",
+    "keywords": [
+     "游泳",
+     "自由式",
+     "海豚"
+    ],
+    "queries": [
+     "PLAVE 游泳實力",
+     "諾亞 游泳"
+    ]
+   }
+  },
+  {
+   "start": 6007,
+   "ko": "멤버들이 라이브로 우리 영화를 부른 뒤 은호와 멤버들이 가사와 음이탈 실수를 이야기한다",
+   "ja": {
+    "summary": "ライブで「Our Movie」を歌った後、ウノたちが歌詞や音外しのミスを振り返る",
+    "keywords": [
+     "Our Movie",
+     "ライブ",
+     "音外し",
+     "歌詞ミス"
+    ],
+    "queries": [
+     "PLAVE Our Movie ライブ",
+     "ウノ 音外し"
+    ]
+   },
+   "en": {
+    "summary": "After singing “Our Movie” live, Eunho and the members laugh about missed lyrics and voice cracks",
+    "keywords": [
+     "Our Movie",
+     "live",
+     "voice crack",
+     "lyrics mistake"
+    ],
+    "queries": [
+     "PLAVE Our Movie live",
+     "Eunho voice crack"
+    ]
+   },
+   "tw": {
+    "summary": "成員們現場演唱完「Our Movie」後，聊起銀虎和大家的歌詞與破音失誤",
+    "keywords": [
+     "Our Movie",
+     "現場演唱",
+     "破音",
+     "忘詞"
+    ],
+    "queries": [
+     "PLAVE Our Movie 現場",
+     "銀虎 破音"
+    ]
+   }
+  },
+  {
+   "start": 6233,
+   "ko": "멤버들이 캠핑 경험을 나누다 멧돼지와 호랑이가 오면 3단 배 때리기로 이긴다고 장난친다",
+   "ja": {
+    "summary": "キャンプ経験を話しながら、イノシシやトラが来たら3段のお腹叩きで勝てると冗談を言う",
+    "keywords": [
+     "キャンプ",
+     "ギア",
+     "トラ",
+     "イノシシ"
+    ],
+    "queries": [
+     "ウノ キャンプ ギア",
+     "ノア トラ 3段"
+    ]
+   },
+   "en": {
+    "summary": "Talking about camping gear, they joke that Noah could fight off wild boars and tigers with his 3rd-dan stomach hits",
+    "keywords": [
+     "camping",
+     "gear",
+     "tiger",
+     "wild boar"
+    ],
+    "queries": [
+     "Eunho camping gear",
+     "Noah tiger joke"
+    ]
+   },
+   "tw": {
+    "summary": "成員們聊起露營經驗，開玩笑說遇到山豬或老虎可以用跆拳道三段敲肚子擊退",
+    "keywords": [
+     "露營",
+     "裝備",
+     "老虎",
+     "山豬"
+    ],
+    "queries": [
+     "銀虎 露營裝備",
+     "諾亞 老虎 三段"
+    ]
+   }
+  },
+  {
+   "start": 6539,
+   "ko": "플리들이 준비한 12시 32분 떼창 이벤트가 나오자 멤버들이 깜짝 놀라며 감동한다",
+   "ja": {
+    "summary": "PLLIが用意した「12:32」の合唱イベントが流れると、メンバーたちが驚き感動する",
+    "keywords": [
+     "12時32分",
+     "合唱",
+     "サプライズ",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE 12時32分 PLLI",
+     "PLLI サプライズ 反応"
+    ]
+   },
+   "en": {
+    "summary": "When the fan-prepared “12:32” group-singing surprise plays, the members are shocked and deeply moved",
+    "keywords": [
+     "12:32",
+     "fan singalong",
+     "surprise",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE 12:32 surprise",
+     "PLLI event reaction"
+    ]
+   },
+   "tw": {
+    "summary": "當PLLI準備的「12:32」大合唱驚喜播出時，成員們既驚訝又感動不已",
+    "keywords": [
+     "12點32分",
+     "大合唱",
+     "驚喜",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE 12點32分 驚喜",
+     "PLLI 應援"
+    ]
+   }
+  },
+  {
+   "start": 6705,
+   "ko": "플리가 연습한다는 말을 보고도 이벤트인 줄 몰랐던 멤버들이 서프라이즈가 대성공이라고 한다",
+   "ja": {
+    "summary": "PLLIが練習している投稿を見ても気づかなかったメンバーたちが、サプライズは大成功だと喜ぶ",
+    "keywords": [
+     "12時32分",
+     "サプライズ",
+     "Bubble",
+     "PLLI"
+    ],
+    "queries": [
+     "ハミン サプライズ 大成功",
+     "ノア 12時32分"
+    ]
+   },
+   "en": {
+    "summary": "Realizing they missed all the hints on Bubble about PLLI practicing, the members declare the surprise a huge success",
+    "keywords": [
+     "12:32",
+     "surprise",
+     "Bubble",
+     "PLLI"
+    ],
+    "queries": [
+     "Hamin surprise success",
+     "Noah missed hints"
+    ]
+   },
+   "tw": {
+    "summary": "發現就算看到PLLI說在練習也沒猜到是驚喜活動，成員們直呼這場驚喜大成功",
+    "keywords": [
+     "12點32分",
+     "驚喜",
+     "Bubble",
+     "PLLI"
+    ],
+    "queries": [
+     "河玟 驚喜大成功",
+     "諾亞 12點32分"
+    ]
+   }
+  },
+  {
+   "start": 6880,
+   "ko": "멤버들이 1년 뒤의 나와 플리에게 쓰는 타임캡슐 편지를 작성하고 서로의 편지를 궁금해한다",
+   "ja": {
+    "summary": "メンバーたちが1年後の自分とPLLIへのタイムカプセルの手紙を書き、互いの内容を気にする",
+    "keywords": [
+     "タイムカプセル",
+     "手紙",
+     "2026年",
+     "イェジュン 森"
+    ],
+    "queries": [
+     "PLAVE タイムカプセル 手紙",
+     "ノア 手紙"
+    ]
+   },
+   "en": {
+    "summary": "The members write time capsule letters to themselves and PLLI one year from now, curiously peeking at each other’s screens",
+    "keywords": [
+     "time capsule",
+     "letter",
+     "2026",
+     "Forest"
+    ],
+    "queries": [
+     "PLAVE time capsule letter",
+     "Noah letter"
+    ]
+   },
+   "tw": {
+    "summary": "成員們寫下給一年後的自己與PLLI的時空膠囊信件，並好奇彼此寫了什麼",
+    "keywords": [
+     "時空膠囊",
+     "信件",
+     "2026年",
+     "藝俊 森林"
+    ],
+    "queries": [
+     "PLAVE 時空膠囊 信件",
+     "諾亞 信件"
+    ]
+   }
+  },
+  {
+   "start": 7211,
+   "ko": "은호와 예준이 1년 뒤에도 노래하고 춤추며 플리에게 행복을 주고 있을 거라고 말한다",
+   "ja": {
+    "summary": "ウノとイェジュンが、1年後も歌って踊ってPLLIに幸せを届けているはずだと語る",
+    "keywords": [
+     "1年後",
+     "タイムカプセル",
+     "未来",
+     "新アルバム"
+    ],
+    "queries": [
+     "ウノ 1年後",
+     "イェジュン 1年後"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Yejun say that a year from now they’ll still be singing, dancing, and bringing happiness to PLLI",
+    "keywords": [
+     "one year later",
+     "time capsule",
+     "future",
+     "album"
+    ],
+    "queries": [
+     "Eunho one year later",
+     "Yejun future"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和藝俊表示一年後大家依然會繼續唱歌跳舞，帶給PLLI幸福",
+    "keywords": [
+     "一年後",
+     "時空膠囊",
+     "未來",
+     "新專輯"
+    ],
+    "queries": [
+     "銀虎 一年後",
+     "藝俊 未來"
+    ]
+   }
+  },
+  {
+   "start": 7335,
+   "ko": "1년 뒤 고척돔에 도전하자고 이야기하며 은호가 예준에게 올해는 참돔을 먹자고 한다",
+   "ja": {
+    "summary": "1年後に高尺ドームに挑戦しようと語り合い、ウノがイェジュンに今年は真鯛を食べようと誘う",
+    "keywords": [
+     "高尺ドーム",
+     "真鯛",
+     "刺身",
+     "目標"
+    ],
+    "queries": [
+     "イェジュン 高尺ドーム 目標",
+     "ウノ 真鯛"
+    ]
+   },
+   "en": {
+    "summary": "They set a goal to perform at Gocheok Dome next year, and Eunho asks Yejun to eat red sea bream sashimi together this year",
+    "keywords": [
+     "Gocheok Dome",
+     "sea bream",
+     "sashimi",
+     "goal"
+    ],
+    "queries": [
+     "Yejun Gocheok Dome",
+     "Eunho sea bream"
+    ]
+   },
+   "tw": {
+    "summary": "大家許下明年挑戰高尺巨蛋的目標，銀虎則約藝俊今年先一起去吃真鯛生魚片",
+    "keywords": [
+     "高尺巨蛋",
+     "真鯛",
+     "生魚片",
+     "目標"
+    ],
+    "queries": [
+     "藝俊 高尺巨蛋",
+     "銀虎 真鯛"
+    ]
+   }
+  },
+  {
+   "start": 7658,
+   "ko": "타임캡슐 이야기를 하던 하민과 밤비가 현재는 존재하지 않는다며 시간 철학을 나눈다",
+   "ja": {
+    "summary": "タイムカプセルの話から、ハミンとバンビが「現在は存在しない」と時間哲学を語る",
+    "keywords": [
+     "時間",
+     "哲学",
+     "現在",
+     "タイムカプセル"
+    ],
+    "queries": [
+     "バンビ 現在は存在しない",
+     "ハミン 時間 哲学"
+    ]
+   },
+   "en": {
+    "summary": "Talking about the time capsule, Hamin and Bamby dive into philosophy, declaring that the present does not exist",
+    "keywords": [
+     "time",
+     "philosophy",
+     "present",
+     "time capsule"
+    ],
+    "queries": [
+     "Bamby present doesn’t exist",
+     "Hamin philosophy"
+    ]
+   },
+   "tw": {
+    "summary": "聊著時空膠囊，河玟和斑比竟然開啟時間哲學，說出「現在並不存在」",
+    "keywords": [
+     "時間",
+     "哲學",
+     "現在",
+     "時空膠囊"
+    ],
+    "queries": [
+     "斑比 現在不存在",
+     "河玟 時間哲學"
+    ]
+   }
+  },
+  {
+   "start": 7700,
+   "ko": "멤버들이 편지를 디스크로 추출해 마법을 써서 우주로 날려 보내는 타임캡슐 의식을 한다",
+   "ja": {
+    "summary": "メンバーたちが手紙をディスクに抽出し、魔法で宇宙へ飛ばすタイムカプセルの儀式を行う",
+    "keywords": [
+     "ディスク",
+     "タイムカプセル",
+     "魔法",
+     "宇宙"
+    ],
+    "queries": [
+     "PLAVE タイムカプセル ディスク",
+     "ハミン 魔法"
+    ]
+   },
+   "en": {
+    "summary": "The members extract their letters into glowing discs and use magic to launch them into space as a time capsule ritual",
+    "keywords": [
+     "disc",
+     "time capsule",
+     "magic",
+     "space"
+    ],
+    "queries": [
+     "PLAVE time capsule disc",
+     "Hamin magic"
+    ]
+   },
+   "tw": {
+    "summary": "成員們將信件提取成光碟，並用魔法發射到宇宙進行時空膠囊儀式",
+    "keywords": [
+     "光碟",
+     "時空膠囊",
+     "魔法",
+     "宇宙"
+    ],
+    "queries": [
+     "PLAVE 時空膠囊 光碟",
+     "河玟 魔法"
+    ]
+   }
+  },
+  {
+   "start": 7945,
+   "ko": "플리도 참여할 수 있는 타임캡슐 웹페이지 Post Love Live Infinity를 소개한다",
+   "ja": {
+    "summary": "PLLIも参加できるタイムカプセルのWebページ「Post Love Live Infinity」を紹介する",
+    "keywords": [
+     "Webページ",
+     "タイムカプセル",
+     "PLLI",
+     "お知らせ"
+    ],
+    "queries": [
+     "PLAVE タイムカプセル サイト",
+     "Post Love Live Infinity"
+    ]
+   },
+   "en": {
+    "summary": "They introduce “Post Love Live Infinity,” a web page where PLLI can also leave time capsule letters",
+    "keywords": [
+     "webpage",
+     "time capsule",
+     "PLLI",
+     "notice"
+    ],
+    "queries": [
+     "PLAVE time capsule page",
+     "Post Love Live Infinity"
+    ]
+   },
+   "tw": {
+    "summary": "成員們介紹PLLI也能一起參與的時空膠囊網頁「Post Love Live Infinity」",
+    "keywords": [
+     "網頁",
+     "時空膠囊",
+     "PLLI",
+     "公告"
+    ],
+    "queries": [
+     "PLAVE 時空膠囊 網頁",
+     "Post Love Live Infinity"
+    ]
+   }
+  },
+  {
+   "start": 8247,
+   "ko": "엔딩곡으로 플리의 12시 32분을 다시 들으며 악몽을 안 꿀 것 같다며 감상평을 나눈다",
+   "ja": {
+    "summary": "エンディング曲にPLLIの「12:32」をもう一度聴きながら、悪夢を見なさそうだと感想を語る",
+    "keywords": [
+     "12時32分",
+     "エンディング曲",
+     "ハモり",
+     "悪夢"
+    ],
+    "queries": [
+     "PLAVE 12時32分 聴き直し",
+     "ウノ 悪夢"
+    ]
+   },
+   "en": {
+    "summary": "Replaying PLLI’s “12:32” as the ending song, they say listening to it before bed will keep nightmares away",
+    "keywords": [
+     "12:32",
+     "ending song",
+     "harmony",
+     "nightmare"
+    ],
+    "queries": [
+     "PLAVE 12:32 replay",
+     "Eunho nightmare"
+    ]
+   },
+   "tw": {
+    "summary": "結尾曲重播PLLI唱的「12:32」，成員們笑說聽這首入睡應該不會做惡夢",
+    "keywords": [
+     "12點32分",
+     "結尾曲",
+     "和聲",
+     "惡夢"
+    ],
+    "queries": [
+     "PLAVE 12點32分 重聽",
+     "銀虎 惡夢"
+    ]
+   }
+  }
+ ]
+}
