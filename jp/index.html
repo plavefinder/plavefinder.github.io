@@ -117,13 +117,14 @@ footer{margin-top:28px;word-break:normal;overflow-wrap:anywhere}footer li{margin
 </main>
 <footer><p id="foot"></p>
 <details><summary>検索のコツ</summary><ul>
-<li>複数の言葉を入れると、順番に関係なく一緒に出てくるシーンを探します。</li>
-<li>検索結果で「ウノの話」を選ぶとウノが主役のシーンだけ、「ウノ」を選ぶとウノが話したと確認できるセリフだけが出ます。</li>
-<li>ひらがな・カタカナ、大文字・小文字は区別しません。韓国語（ハングル）でも検索できます。</li>
-<li>時間を押すと、そのシーンの2秒前から再生されます。</li>
-<li>☆を押すとシーンが保存され、トップ画面にまとまります。今お使いのブラウザにだけ保存されます。</li>
+<li>複数のキーワードを入力すると、順番に関係なく、それらが一緒に出てくるシーンを検索できます。</li>
+<li>メンバー別に検索結果を絞り込めます。<br>・「ウノの話」：ウノが話題の中心になっているシーン<br>・「ウノ」：ウノが話しているシーン</li>
+<li>ひらがな・カタカナ、英字の大文字・小文字は区別されません。韓国語でも検索できます。</li>
+<li>タイムスタンプを押すと、そのシーンの2秒前から再生されます。</li>
+<li>「韓国語も表示」を押すと、日本語字幕と韓国語字幕を一緒に確認できます。</li>
+<li>☆を押すと、シーンを保存できます。保存したシーンはトップページで確認できます。<br>※お使いのブラウザにのみ保存されます。</li>
 </ul></details>
-<p class="end">ファンが作った非公式ページです。<br>字幕の提供元: <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>ご意見・ご報告: <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p></footer>
+<p class="end">ファンが運営する非公式サイトです。<br>字幕提供元： <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>ご意見・不具合のご連絡： <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p></footer>
 </div>
 <script>window.PAGE = {"lang":"ja","who":{"1":"イェジュン","2":"ノア","3":"バンビ","4":"ウノ","5":"ハミン"},"names":{"1":["イェジュン","イエジュン","ナムイェジュン","ナムイェジュン","ナムリーダー","yejun","예준"],"2":["ノア","ハンノア","noah"],"3":["バンビ","チェバンビ","チェボング","ボング","ポング","bamby"],"4":["ウノ","ドウノ","トウノ","ドウノ","ウンホ","eunho"],"5":["ハミン","ユハミン","ユハミン","カムゴ","hamin"]},"called":{"1":["イェジュン"],"2":["ノア"],"3":["バンビ","ボング"],"4":["ウノ","ウンホ"],"5":["ハミン"]},"filler":["話","こと","時","とき","シーン","場面","動画","ライブ","配信","回","放送","エピソード","いつ","もの","やつ","する","した","して","いる","ある","なる","言う","言った","です","ます","から","ので","けど","だけ","ながら","ときに","という","みたいな","んだ","さん"],"like":[["ダンス","踊","振り付け","振付"],["泣","涙","号泣","ウルウル"],["笑","爆笑","ツボ"],["拗ね","すね","いじけ","スネ"],["練習","レッスン"],["来日","日本に来","日本に行","日本出張","日本へ"],["驚","びっくり","ビックリ"],["風呂","シャワー"],["喧嘩","けんか","ケンカ","言い合い"],["美味し","おいし","旨"],["可愛","かわい"],["怖","ホラー"],["嘘","ウソ"],["褒め","称賛"],["誕生日","バースデー"],["料理","作っ"],["酒","ビール","飲み"]],"inKo":"韓国語も表示","noKo":"韓国語を隠す"};</script>
 <script>
@@ -416,7 +417,7 @@ function top(v, n) {
   const h = el('div', 'head'), d = el('div', 'date', v.date.slice(0, 4)), t = el('div', 'ttl'), l = el('p');
   l.dataset.d = v.date.replaceAll('-', '. ');
   d.append(el('b', '', v.date.slice(5).replace('-', '.')));
-  if (n) l.append(el('span', '', n + 'か所'));
+  if (n) l.append(el('span', '', n + 'シーン'));
   l.append(out('', 'LiveCap ↗', `${BASE}/watch/?stream=${encodeURIComponent(v.id)}`), out('', 'YouTube ↗', link(v)));
   t.append(l, el('h3', '', cut(v.title))); h.append(d, t); return h;
 }
@@ -426,7 +427,7 @@ function speech(v, [i, j, level, label, , from, key], words) {
   left.append(out('play', '▶ ' + hms(from ?? v.t[i]), link(v, from ?? v.t[i]))); if (level === 1) left.append(el('small', '', '近いセリフ'));
   right.append(star(v, from ?? v.t[i], label || text[i], v.t[i]));
   if (label) right.append(el('p', 'label', label));
-  if (key) right.append(el('p', 'why', `セリフにはありませんが「${key}」のシーンです`));
+  if (key) right.append(el('p', 'why', `「${key}」に関連するシーンです`));
   const quote = el('dl', 'quote'), to = Math.min(j, i + 7);
   for (let k = i; k <= to; k++) { const dd = marked(text[k], words), w = WHO[v.s[k]]; if (w) { const n = el('span', 'who'), dot = el('i'); dot.style.background = w[1]; n.append(dot, w[0]); dd.prepend(n); } quote.append(dd); }
   // 일본어판: 한국어 원문을 같은 줄 바로 밑에 붙인다. 펼친 대화에도 같이
@@ -457,7 +458,7 @@ function speech(v, [i, j, level, label, , from, key], words) {
 }
 function card({ v, hits, words }) {
   const c = el('article', 'card'), more = el('button', 'say'); let n = 0; c.append(top(v, hits.length), more);
-  const add = k => { for (const h of hits.slice(n, n + k)) more.before(speech(v, h, words)); n += k; more.hidden = n >= hits.length; more.textContent = `この動画であと${hits.length - n}か所見る`; };
+  const add = k => { for (const h of hits.slice(n, n + k)) more.before(speech(v, h, words)); n += k; more.hidden = n >= hits.length; more.textContent = `ほかの${hits.length - n}シーンを見る`; };
   add(topic?.hand ? 9 : 3); more.onclick = () => add(20); return c;
 }
 function go(w) { setMode('word'); $('q').value = w; plain = true; open = null; sure = true; search(); scrollTo(0, 0); }
@@ -494,7 +495,7 @@ function setSaved(l) { try { localStorage.setItem(SAVED, JSON.stringify(l)); ret
 const twin = (a, b) => a.id === b.id && a.t === b.t;
 function star(v, t, s, c) {      // t: 재생할 시간, c: 보여 준 대사의 시간
   const me = { id: v.id, yt: v.yt, d: v.date, t, c, s: s.slice(0, 200) }, b = el('button', 'star'); b.type = 'button'; b.innerHTML = STAR;
-  const show = on => { b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? '保存を取り消す' : 'このシーンを保存'); b.title = on ? '保存を取り消す' : 'このシーンを保存'; };
+  const show = on => { b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? '保存を解除' : 'このシーンを保存'); b.title = on ? '保存を解除' : 'このシーンを保存'; };
   b.onclick = () => { const l = saved(), on = l.some(x => twin(x, me)); if (setSaved(on ? l.filter(x => !twin(x, me)) : [me, ...l])) show(!on); else note('このブラウザには保存できません。保存容量がいっぱいか、制限されています。'); };
   show(saved().some(x => twin(x, me))); return b;
 }
@@ -515,7 +516,7 @@ function shelf(h) {              // 첫 화면의 저장한 장면: 최근 3개�
       const see = el('button', 'see'), tip = el('i', '', '開く'), lines = el('dl', 'lines'), day = el('small', '', dots(x.d) + ' '); see.type = 'button'; see.title = 'セリフを見る'; lines.hidden = true; see.setAttribute('aria-expanded', 'false');
       see.onclick = async () => {      // 누른 장면이 든 자막 파일 하나만 받는다
         const v = V.find(v => v.id === x.id); if (!v) { tip.textContent = 'セリフが見つかりません'; return; }
-        if (JA ? !v.B[L] : v.x == null) { tip.textContent = '読み込み中…'; try { await (JA ? loadB(v, L) : loadWhole(v)); } catch { tip.textContent = '読み込めませんでした。もう一度押す'; return; } }
+        if (JA ? !v.B[L] : v.x == null) { tip.textContent = '読み込み中…'; try { await (JA ? loadB(v, L) : loadWhole(v)); } catch { tip.textContent = '読み込みに失敗しました。再試行'; return; } }
         const text = body1(v), c = Number.isFinite(x.c) ? x.c : x.t + 10;
         if (!lines.childNodes.length) for (let n = 0; n < v.t.length; n++) if (v.t[n] >= c - 15 && v.t[n] <= c + 35) lines.append(...line(v, n, marked(text[n], [])));
         lines.hidden = !lines.hidden; tip.textContent = lines.hidden ? '開く' : '閉じる'; see.title = lines.hidden ? 'セリフを見る' : 'セリフを閉じる'; see.setAttribute('aria-expanded', String(!lines.hidden));
@@ -753,7 +754,7 @@ function loadYear(y) {       // 연도를 고르면 그 해 자막만 받는다
   if (loading?.y === y && loading.b === book) return loading.p;
   const at = book, list = missing(y), all = list.length; let done = 0;
   const tick = () => { if (mode === 'word' && !$('bar').hidden) $('count').textContent = `字幕を読み込み中 ${Math.round(done / all * 100)}%`; };
-  tick(); note('字幕のダウンロードは最初の検索時の一度だけです。');
+  tick(); note('初回検索時に字幕データをダウンロードします。');
   const p = Promise.all([loadEp(), ...[1, 2, 3, 4].map(async () => { while (list.length) { await loadFile(list.shift(), at); done++; tick(); } })]).finally(() => { loading = null; });
   loading = { y, p, b: at }; return p;
 }
@@ -770,7 +771,7 @@ async function load() {
   const pile = l => { let from = 0; return l.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; }); }; FILES = pile(M.files);
   if (JA) { FS[L] = FILES; FS.ko = pile(M.ko.files); ready = RS[L]; setTerms(M.terms); }
   $('info').textContent = `動画${V.length}本`;
-  $('foot').replaceChildren('字幕はPLAVE LiveCapが提供する日本語字幕をそのまま表示しています。 ', el('br', 'mo'), '翻訳・検索結果・話者の推定に誤りがある場合があります。');
+  $('foot').replaceChildren('字幕はPLAVE LiveCapのものをそのまま使用しています。 ', el('br', 'mo'), '翻訳や検索結果、話者の判定に誤りが含まれる場合があります。');
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '年', k));
   search(); tidy();
 }
@@ -779,7 +780,7 @@ const BATCH = 45, SPAN = 60;
 function note(text, btn) { const p = el('p', '', text); $('note').replaceChildren(p, ...(btn ? [btn] : [])); $('note').hidden = false; }
 // 검색창 안내 문구: 폰에는 제목 밑 설명이 없어서 '플레이브'까지 적는다
 const wide = matchMedia('(min-width:760px)');
-function hint() { return (wide.matches ? '覚えているキーワードを入力' : 'PLAVEライブで覚えてるキーワード入力'); }
+function hint() { return (wide.matches ? '覚えているキーワードを入力' : 'PLAVEの配信をキーワードで検索'); }
 wide.onchange = () => { if (mode === 'word') $('q').placeholder = hint(); };
 function setMode(m) {
   if (m !== mode) { job?.abort(); job = null; found = null; }
