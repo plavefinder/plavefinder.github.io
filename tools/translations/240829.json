@@ -1,0 +1,1980 @@
+{
+ "videoId": "CHeyDRdkENQ",
+ "date": "2024-08-29",
+ "episodes": [
+  {
+   "start": 103,
+   "ko": "노아가 오늘 밤비가 결석했다며 쫄병이 결석하면 소처럼 일해야 한다고 놀린다",
+   "ja": {
+    "summary": "ノアが今日はバンビが欠席だと話し、下っ端が休むなら牛のように働けとからかう",
+    "keywords": [
+     "ノライン",
+     "欠席",
+     "下っ端",
+     "牛のように働く"
+    ],
+    "queries": [
+     "ノア バンビ 欠席",
+     "ノア バムライン いじり"
+    ]
+   },
+   "en": {
+    "summary": "Noah jokes that Bamby is absent today and says a minion skipping work has to work like a cow",
+    "keywords": [
+     "No line",
+     "absent",
+     "minion",
+     "work like a cow"
+    ],
+    "queries": [
+     "Noah Bamby absent",
+     "Noah teasing Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞開玩笑說斑比今天缺席，並說小弟敢缺席的話就要像牛一樣工作",
+    "keywords": [
+     "諾line",
+     "缺席",
+     "小弟",
+     "像牛一樣工作"
+    ],
+    "queries": [
+     "諾亞 斑比 缺席",
+     "諾亞 虧斑line"
+    ]
+   }
+  },
+  {
+   "start": 223,
+   "ko": "밤비가 8월 25일부로 밤라인 체험권이 끝나 수장과 팀장, 쫄병 역할을 다 맡게 됐다고 선언한다",
+   "ja": {
+    "summary": "バンビが8月25日付でバムラインの体験期間が終わり、トップとチーム長と下っ端を全部兼ねると宣言する",
+    "keywords": [
+     "バムライン",
+     "トップ",
+     "チーム長",
+     "下っ端脱出"
+    ],
+    "queries": [
+     "バンビ バムライン 復帰",
+     "バンビ 下っ端脱出"
+    ]
+   },
+   "en": {
+    "summary": "Bamby announces his trial ended August 25, declaring he is back as leader, manager, and minion of Bam line all at once",
+    "keywords": [
+     "Bam line",
+     "leader",
+     "manager",
+     "minion escape"
+    ],
+    "queries": [
+     "Bamby Bam line return",
+     "Bamby minion escape"
+    ]
+   },
+   "tw": {
+    "summary": "斑比宣布8月25日起體驗期結束，以後斑line的頭目、組長和小弟全都由他包辦",
+    "keywords": [
+     "斑line",
+     "頭目",
+     "組長",
+     "脫離小弟"
+    ],
+    "queries": [
+     "斑比 斑line 回歸",
+     "斑比 脫離小弟"
+    ]
+   }
+  },
+  {
+   "start": 294,
+   "ko": "은호가 밤라인 팀장을 하며 아무것도 안 했다고 말하며 형 쫄병 만들기 게임이었다고 밝힌다",
+   "ja": {
+    "summary": "ウノがバムラインのチーム長で何もしなかったと話し、「兄を下っ端にするゲーム」だったと明かす",
+    "keywords": [
+     "バムライン",
+     "チーム長",
+     "イェジュン",
+     "下っ端作り"
+    ],
+    "queries": [
+     "ウノ バムライン チーム長",
+     "ウノ 兄 下っ端"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he did nothing as Bam line manager, revealing it was just a game to turn Bamby into a minion",
+    "keywords": [
+     "Bam line",
+     "manager",
+     "Yejun",
+     "minion game"
+    ],
+    "queries": [
+     "Eunho Bam line manager",
+     "Eunho minion game"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說當斑line組長什麼都沒做，坦承那只是「把哥變成小弟」的遊戲",
+    "keywords": [
+     "斑line",
+     "組長",
+     "藝俊",
+     "變小弟"
+    ],
+    "queries": [
+     "銀虎 斑line 組長",
+     "銀虎 小弟遊戲"
+    ]
+   }
+  },
+  {
+   "start": 364,
+   "ko": "은호가 노아에게 배울 화법으로 말이 안 되는 말 되게 하기와 핑계대기를 꼽으며 미꾸라지 화법이라고 부른다",
+   "ja": {
+    "summary": "ウノがノアに学ぶ話術として、無理な話を通すことと言い訳を挙げ「ドジョウ話術」と呼ぶ",
+    "keywords": [
+     "ドジョウ話術",
+     "言い訳",
+     "ファクト",
+     "ノライン"
+    ],
+    "queries": [
+     "ウノ ノア ドジョウ話術",
+     "ノア 言い訳 反論"
+    ]
+   },
+   "en": {
+    "summary": "Eunho names making nonsense sound logical and making excuses as skills from Noah, calling it “loach talk”",
+    "keywords": [
+     "loach talk",
+     "excuse",
+     "fact",
+     "No line"
+    ],
+    "queries": [
+     "Eunho Noah loach talk",
+     "Noah excuse"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把「把沒道理說成有道理」和「找藉口」列為向諾亞學的話術，稱作「泥鰍話術」",
+    "keywords": [
+     "泥鰍話術",
+     "藉口",
+     "事實",
+     "諾line"
+    ],
+    "queries": [
+     "銀虎 諾亞 泥鰍話術",
+     "諾亞 反駁"
+    ]
+   }
+  },
+  {
+   "start": 431,
+   "ko": "은호가 하민의 웃긴 말 때문에 노아가 문 앞에서 웃다 넘어지고 하민 탓을 했던 일화를 전한다",
+   "ja": {
+    "summary": "ウノがハミンの面白い一言でノアがドアの前で笑って転び、ハミンのせいにしたエピソードを話す",
+    "keywords": [
+     "エピソード",
+     "転倒",
+     "ハミン",
+     "笑い"
+    ],
+    "queries": [
+     "ウノ ノア 転倒 ハミン",
+     "ノア ドア前 転ぶ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tells how Noah burst out laughing at Hamin’s joke, tripped at the door, and playfully blamed Hamin",
+    "keywords": [
+     "story",
+     "tripped",
+     "Hamin",
+     "laugh"
+    ],
+    "queries": [
+     "Eunho Noah tripped Hamin",
+     "Noah door fall"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎分享諾亞因為河玟講笑話笑到在門口跌倒，事後還開玩笑怪到河玟頭上的往事",
+    "keywords": [
+     "往事",
+     "跌倒",
+     "河玟",
+     "笑"
+    ],
+    "queries": [
+     "銀虎 諾亞 跌倒 河玟",
+     "諾亞 門口跌倒"
+    ]
+   }
+  },
+  {
+   "start": 568,
+   "ko": "노아가 예라인은 환승연애를 찍고 있으며 둘 다 필요할 때만 찾는 사회생활 사이라고 놀린다",
+   "ja": {
+    "summary": "ノアがイェラインは「乗り換え恋愛」を撮っていると言い、必要な時だけ頼るビジネス関係だとからかう",
+    "keywords": [
+     "イェライン",
+     "乗り換え恋愛",
+     "ビジネス",
+     "ノライン"
+    ],
+    "queries": [
+     "ノア イェライン 乗り換え恋愛",
+     "ノア イェライン いじり"
+    ]
+   },
+   "en": {
+    "summary": "Noah jokes that Ye line is filming “EXchange” and is just a business relationship they only use when needed",
+    "keywords": [
+     "Ye line",
+     "EXchange",
+     "business",
+     "No line"
+    ],
+    "queries": [
+     "Noah Ye line EXchange",
+     "Noah Ye line tease"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞開玩笑說藝line在拍《換乘戀愛》，兩個人根本是只在需要時才找彼此的社會生活關係",
+    "keywords": [
+     "藝line",
+     "換乘戀愛",
+     "社會生活",
+     "諾line"
+    ],
+    "queries": [
+     "諾亞 藝line 換乘戀愛",
+     "諾亞 虧藝line"
+    ]
+   }
+  },
+  {
+   "start": 722,
+   "ko": "은호가 노아와 밤비와 덤벨로 가슴 운동을 했는데 잘 안 먹어 머신 운동을 선호한다고 말한다",
+   "ja": {
+    "summary": "ウノがノアとバンビとダンベルで胸を鍛えたが効かず、マシンの方が好きだと話す",
+    "keywords": [
+     "ジム",
+     "ダンベル",
+     "胸トレ",
+     "マシン"
+    ],
+    "queries": [
+     "ウノ ダンベル 胸トレ",
+     "ウノ マシン 好み"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says doing chest workouts with dumbbells alongside Noah and Bamby didn’t hit well, so he prefers machines",
+    "keywords": [
+     "gym",
+     "dumbbell",
+     "chest workout",
+     "machine"
+    ],
+    "queries": [
+     "Eunho dumbbell chest",
+     "Eunho machine preference"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說昨天跟諾亞和斑比用啞鈴練胸沒什麼感覺，他還是比較喜歡用機械器材",
+    "keywords": [
+     "健身房",
+     "啞鈴",
+     "練胸",
+     "器材"
+    ],
+    "queries": [
+     "銀虎 啞鈴 練胸",
+     "銀虎 喜歡器材"
+    ]
+   }
+  },
+  {
+   "start": 782,
+   "ko": "멤버들이 엠카운트다운 2위와 1위 후보에 오른 것에 감사하며 플리에게 미안해하지 말라고 전한다",
+   "ja": {
+    "summary": "メンバーがMカ2位と1位候補に感謝し、PLLIに謝らないでほしいと伝える",
+    "keywords": [
+     "Mカウントダウン",
+     "2位",
+     "1位候補",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE Mカ 2位 感想",
+     "ノア Mカ 感謝"
+    ]
+   },
+   "en": {
+    "summary": "Members thank fans for ranking 2nd and being nominated for 1st on M Countdown, telling PLLI not to feel sorry",
+    "keywords": [
+     "M Countdown",
+     "second place",
+     "nominee",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE M Countdown 2nd",
+     "Noah thanks PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "成員們感謝拿下M Countdown二位與一位候補，要PLLI不要覺得抱歉",
+    "keywords": [
+     "M Countdown",
+     "二位",
+     "一位候補",
+     "PLLI"
+    ],
+    "queries": [
+     "PLAVE M Countdown 二位",
+     "諾亞 感謝"
+    ]
+   }
+  },
+  {
+   "start": 872,
+   "ko": "은호가 2위 감사 절을 혼자 먼저 해 노아에게 얍삽하다고 놀림받은 뒤 셋이 함께 큰절을 올린다",
+   "ja": {
+    "summary": "ウノが2位感謝のお辞儀を1人先にやってセコいとからかわれ、その後3人揃って深くお辞儀する",
+    "keywords": [
+     "お辞儀",
+     "感謝",
+     "セコい",
+     "2位"
+    ],
+    "queries": [
+     "ウノ お辞儀 セコい",
+     "PLAVE Mカ お辞儀"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gets teased for being sneaky by bowing for 2nd place alone first, so all three bow deeply together",
+    "keywords": [
+     "bow",
+     "thanks",
+     "sneaky",
+     "second place"
+    ],
+    "queries": [
+     "Eunho bow sneaky",
+     "PLAVE M Countdown bow"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎搶先一個人跪拜感謝二位被虧很心機，隨後三人一起行大禮",
+    "keywords": [
+     "跪拜",
+     "感謝",
+     "心機",
+     "二位"
+    ],
+    "queries": [
+     "銀虎 搶先跪拜",
+     "PLAVE 二位 跪拜"
+    ]
+   }
+  },
+  {
+   "start": 1007,
+   "ko": "밤비가 포토그레이 촬영 때 은호가 계속 눈을 뒤집고 반대 포즈를 해서 NG가 났다고 폭로한다",
+   "ja": {
+    "summary": "バンビがフォトグレイ撮影時、ウノがずっと白目をむいたり逆のポーズをしてNGが出たと話す",
+    "keywords": [
+     "フォトグレイ",
+     "白目",
+     "NG",
+     "撮影"
+    ],
+    "queries": [
+     "バンビ ウノ フォトグレイ NG",
+     "ウノ 白目"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recalls Eunho kept rolling his eyes and striking opposite poses during their Photogray shoot, causing bloopers",
+    "keywords": [
+     "Photogray",
+     "eye roll",
+     "NG",
+     "shoot"
+    ],
+    "queries": [
+     "Bamby Eunho Photogray NG",
+     "Eunho eye roll"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說拍Photogray時，銀虎一直翻白眼又做相反姿勢害得一直NG",
+    "keywords": [
+     "Photogray",
+     "翻白眼",
+     "NG",
+     "拍攝"
+    ],
+    "queries": [
+     "斑比 銀虎 Photogray NG",
+     "銀虎 翻白眼"
+    ]
+   }
+  },
+  {
+   "start": 1076,
+   "ko": "노아가 포토그레이 촬영 때 소리를 안 내고 쭈뼛대는 은호를 코칭해 줬고 본인 색깔대로 잘했다고 칭찬한다",
+   "ja": {
+    "summary": "ノアがフォトグレイ撮影でモジモジするウノを指導し、自分の色に変えて上手にできたと褒める",
+    "keywords": [
+     "フォトグレイ",
+     "コーチング",
+     "モジモジ",
+     "ロボット"
+    ],
+    "queries": [
+     "ノア ウノ フォトグレイ 指導",
+     "ウノ ロボット"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls coaching a shy, awkward Eunho during the Photogray shoot and praising how well he adapted it to his own style",
+    "keywords": [
+     "Photogray",
+     "coaching",
+     "awkward",
+     "robot"
+    ],
+    "queries": [
+     "Noah Eunho Photogray coach",
+     "Eunho awkward"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說拍Photogray時指導害羞僵硬的銀虎，稱讚他很快就轉變成自己的風格做得很好",
+    "keywords": [
+     "Photogray",
+     "指導",
+     "僵硬",
+     "機器人"
+    ],
+    "queries": [
+     "諾亞 銀虎 Photogray 指導",
+     "銀虎 僵硬"
+    ]
+   }
+  },
+  {
+   "start": 1198,
+   "ko": "갑자기 나타난 칼리고를 밤비가 말 뒷발차기 킥으로 물리치고 은호가 푸키킥이라고 이름 붙인다",
+   "ja": {
+    "summary": "突然現れたCaligoをバンビが馬の後ろ蹴りで撃退し、ウノが「プキキック」と名付ける",
+    "keywords": [
+     "Caligo",
+     "後ろ蹴り",
+     "プキキック",
+     "ハミン"
+    ],
+    "queries": [
+     "バンビ Caligo 後ろ蹴り",
+     "ウノ プキキック"
+    ]
+   },
+   "en": {
+    "summary": "When Caligo suddenly appears, Bamby drives it away with a horse back-kick that Eunho names the “Puki kick”",
+    "keywords": [
+     "Caligo",
+     "back kick",
+     "Puki kick",
+     "Hamin"
+    ],
+    "queries": [
+     "Bamby Caligo back kick",
+     "Eunho Puki kick"
+    ]
+   },
+   "tw": {
+    "summary": "Caligo突然出現時，斑比使出馬後踢將其擊退，銀虎還幫它取名「Puki踢」",
+    "keywords": [
+     "Caligo",
+     "後踢",
+     "Puki踢",
+     "河玟"
+    ],
+    "queries": [
+     "斑比 Caligo 後踢",
+     "銀虎 Puki踢"
+    ]
+   }
+  },
+  {
+   "start": 1350,
+   "ko": "멤버들이 유튜브 플리로그와 포토그레이를 찍으러 멀리서 와준 팬들에게 고마움을 전한다",
+   "ja": {
+    "summary": "メンバーがYouTubeのPLLIログや、遠くからフォトグレイを撮りに来てくれたファンに感謝を伝える",
+    "keywords": [
+     "PLLIログ",
+     "フォトグレイ",
+     "YouTube",
+     "感謝"
+    ],
+    "queries": [
+     "ノア PLLIログ 言及",
+     "ウノ フォトグレイ PLLI"
+    ]
+   },
+   "en": {
+    "summary": "Members thank fans for posting PLLI vlogs on YouTube and traveling far just to take Photogray photos with them",
+    "keywords": [
+     "PLLI vlog",
+     "Photogray",
+     "YouTube",
+     "thanks"
+    ],
+    "queries": [
+     "Noah PLLI vlog mention",
+     "Eunho Photogray PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "成員們感謝粉絲在YouTube上傳PLLI Vlog，也感謝特地遠道而來拍Photogray的粉絲",
+    "keywords": [
+     "PLLI Vlog",
+     "Photogray",
+     "YouTube",
+     "感謝"
+    ],
+    "queries": [
+     "諾亞 提到 PLLI Vlog",
+     "銀虎 Photogray 感謝"
+    ]
+   }
+  },
+  {
+   "start": 1528,
+   "ko": "은호가 누른 사레레를 직접 해보고 불신이 사라졌다고 말하자 노아가 밤비의 도인 같은 몸 변화를 언급한다",
+   "ja": {
+    "summary": "ウノが「押すサイドレイズ」を試し不信が消えたと話し、ノアがバンビの仙人みたいな体の変化に触れる",
+    "keywords": [
+     "サイドレイズ",
+     "仙人",
+     "ボディビル"
+    ],
+    "queries": [
+     "ウノ サイドレイズ",
+     "ノア バンビ 仙人"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says trying Noah’s “pressed lateral raise” erased his doubts, while Noah notes Bamby’s body shifting from hermit to bodybuilder",
+    "keywords": [
+     "lateral raise",
+     "hermit",
+     "bodybuilding",
+     "workout"
+    ],
+    "queries": [
+     "Eunho lateral raise",
+     "Noah Bamby body"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說親自試了諾亞教的「壓式側平舉」後消除懷疑，諾亞也提到斑比的身材正從仙人變成健美風格",
+    "keywords": [
+     "側平舉",
+     "仙人",
+     "健美",
+     "健身"
+    ],
+    "queries": [
+     "銀虎 壓式側平舉",
+     "諾亞 斑比 身材"
+    ]
+   }
+  },
+  {
+   "start": 1647,
+   "ko": "은호가 위버스에 올린 머슬메모리 글에 노아가 답장하지 않았다고 서운해하자 노아가 알림을 한 번에 지워서 못 봤다고 해명한다",
+   "ja": {
+    "summary": "ウノがWeverseのマッスルメモリー投稿にノアが返信しなかったと拗ね、ノアは通知を消して見ていなかったと釈明する",
+    "keywords": [
+     "Weverse",
+     "マッスルメモリー",
+     "通知",
+     "釈明"
+    ],
+    "queries": [
+     "ウノ ノア Weverse 3日",
+     "ノア 通知 消去"
+    ]
+   },
+   "en": {
+    "summary": "Eunho sulks that Noah didn’t reply to his muscle memory Weverse post, and Noah explains he cleared notifications and missed it",
+    "keywords": [
+     "Weverse",
+     "muscle memory",
+     "notification",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho Noah Weverse",
+     "Noah notification clear"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎抱怨諾亞沒回他Weverse的肌肉記憶貼文，諾亞澄清是一次滑掉通知沒看到",
+    "keywords": [
+     "Weverse",
+     "肌肉記憶",
+     "通知",
+     "澄清"
+    ],
+    "queries": [
+     "銀虎 諾亞 Weverse",
+     "諾亞 沒看通知"
+    ]
+   }
+  },
+  {
+   "start": 1799,
+   "ko": "밤비가 은호가 쫄티 같은 머슬티를 색깔별로 사서 입고 와 몸이 좋아졌다고 칭찬하며 6개월 뒤 늑대가 된다고 말한다",
+   "ja": {
+    "summary": "バンビが、ウノが色違いでピチピチのマッスルTを買って着ており、体が良くなって6ヶ月後に狼になると話す",
+    "keywords": [
+     "マッスルT",
+     "ピチT",
+     "マッスルメモリー",
+     "狼"
+    ],
+    "queries": [
+     "バンビ ウノ マッスルT",
+     "ウノ 6ヶ月後 狼"
+    ]
+   },
+   "en": {
+    "summary": "Bamby praises Eunho’s physique in his tight muscle tees bought in several colors, joking he’ll become a wolf in six months",
+    "keywords": [
+     "muscle tee",
+     "tight shirt",
+     "muscle memory",
+     "wolf"
+    ],
+    "queries": [
+     "Bamby Eunho muscle tee",
+     "Eunho wolf 6 months"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說銀虎包色買了緊身肌肉T來穿，稱讚他身材變好6個月後就會變成狼",
+    "keywords": [
+     "肌肉T",
+     "緊身衣",
+     "肌肉記憶",
+     "狼"
+    ],
+    "queries": [
+     "斑比 銀虎 肌肉T",
+     "銀虎 6個月變狼"
+    ]
+   }
+  },
+  {
+   "start": 1935,
+   "ko": "은호가 머슬티를 입고 왔을 때 노아가 등보다 가슴이 너무 없다고 솔직하게 피드백했다고 폭로한다",
+   "ja": {
+    "summary": "ウノがマッスルTを着てきた時、ノアから背中より胸筋がなさすぎると率直に言われたと話す",
+    "keywords": [
+     "胸筋",
+     "大胸筋",
+     "フィードバック",
+     "率直"
+    ],
+    "queries": [
+     "ウノ ノア 胸がない",
+     "ノア 大胸筋 フィードバック"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares that when he wore his muscle tee, Noah bluntly told him his chest was lacking compared to his back",
+    "keywords": [
+     "chest",
+     "pectorals",
+     "feedback",
+     "honest"
+    ],
+    "queries": [
+     "Eunho Noah no chest",
+     "Noah honest feedback"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說穿肌肉T去的時候，被諾亞很誠實地回饋說比起背部胸肌太少了",
+    "keywords": [
+     "胸肌",
+     "大胸肌",
+     "回饋",
+     "誠實"
+    ],
+    "queries": [
+     "銀虎 諾亞 沒胸肌",
+     "諾亞 大胸肌"
+    ]
+   }
+  },
+  {
+   "start": 2053,
+   "ko": "은호가 춤 연습 전 웨이트 한 시간 하자는 말을 했다가 예준에게 우리 가수라는 말을 들었던 일화를 전한다",
+   "ja": {
+    "summary": "ウノがダンス練習前に1時間筋トレしようと言い、イェジュンから「俺たち歌手だよ」と言われた話を明かす",
+    "keywords": [
+     "筋トレ",
+     "有酸素",
+     "イェジュン",
+     "歌手"
+    ],
+    "queries": [
+     "ウノ 筋トレ ダンス練習",
+     "イェジュン 歌手"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recalls suggesting an hour of weights before dance practice, prompting Yejun to remind him, “We’re singers!”",
+    "keywords": [
+     "weight training",
+     "cardio",
+     "Yejun",
+     "singer"
+    ],
+    "queries": [
+     "Eunho weights dance practice",
+     "Yejun singer"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說練舞前曾提議先重訓一小時，結果被藝俊提醒「我們是歌手啊」",
+    "keywords": [
+     "重訓",
+     "有氧",
+     "藝俊",
+     "歌手"
+    ],
+    "queries": [
+     "銀虎 重訓 練舞",
+     "藝俊 我們是歌手"
+    ]
+   }
+  },
+  {
+   "start": 2146,
+   "ko": "하체 운동 다음 날 안무 연습을 하던 노아가 춤추다가 쥐가 나서 쓰러졌던 일화를 멤버들이 재연한다",
+   "ja": {
+    "summary": "脚トレの翌日に振り付け練習をしていたノアが、踊っている途中で脚がつって倒れたエピソードを再現する",
+    "keywords": [
+     "脚トレ",
+     "つる",
+     "振り付け練習",
+     "転倒"
+    ],
+    "queries": [
+     "ノア 踊ってつる",
+     "ノア 脚トレ 翌日"
+    ]
+   },
+   "en": {
+    "summary": "The members reenact the time Noah got a leg cramp and collapsed mid-dance the day after doing leg day",
+    "keywords": [
+     "leg day",
+     "cramp",
+     "dance practice",
+     "collapse"
+    ],
+    "queries": [
+     "Noah dance cramp",
+     "Noah leg day"
+    ]
+   },
+   "tw": {
+    "summary": "成員們重現諾亞練完腿隔天練舞，結果跳到一半腳抽筋當場倒下的往事",
+    "keywords": [
+     "練腿",
+     "抽筋",
+     "練舞",
+     "倒下"
+    ],
+    "queries": [
+     "諾亞 跳舞抽筋",
+     "諾亞 練腿 隔天"
+    ]
+   }
+  },
+  {
+   "start": 2240,
+   "ko": "하민이 두 달째 다이어트라며 닭가슴살과 치킨을 오가다가 스스로 막 살기로 했다고 선언한 유래를 설명한다",
+   "ja": {
+    "summary": "ハミンが2ヶ月ダイエットと言いながら鶏むね肉とチキンを行き来し、自分で「適当に生きる」と宣言した経緯を語る",
+    "keywords": [
+     "ハミン",
+     "ダイエット",
+     "適当に生きる",
+     "チキン"
+    ],
+    "queries": [
+     "ノア ハミン 適当に生きる",
+     "ハミン ダイエット チキン"
+    ]
+   },
+   "en": {
+    "summary": "They explain how Hamin bounced between chicken breast and fried chicken on a two-month diet before declaring he’d live carelessly",
+    "keywords": [
+     "Hamin",
+     "diet",
+     "live carelessly",
+     "chicken"
+    ],
+    "queries": [
+     "Noah Hamin careless",
+     "Hamin diet chicken"
+    ]
+   },
+   "tw": {
+    "summary": "他們說明河玟減肥兩個月卻在雞胸肉和炸雞間徘徊，最後自己宣布要隨便過生活的由來",
+    "keywords": [
+     "河玟",
+     "減肥",
+     "隨便過",
+     "炸雞"
+    ],
+    "queries": [
+     "諾亞 河玟 隨便過",
+     "河玟 減肥 炸雞"
+    ]
+   }
+  },
+  {
+   "start": 2414,
+   "ko": "멤버들이 예준이 생각보다 힘이 세고 마지막 무게에서 입을 벌리며 거품을 내는 돌고래 습관이 있다고 놀린다",
+   "ja": {
+    "summary": "メンバーがイェジュンは意外と力持ちで、限界重量で口を開けて泡を吹くイルカ癖があるとからかう",
+    "keywords": [
+     "イェジュン",
+     "ジム",
+     "イルカ",
+     "ナメクジ"
+    ],
+    "queries": [
+     "イェジュン 運動 イルカ",
+     "ノア イェジュン 背中"
+    ]
+   },
+   "en": {
+    "summary": "Members note Yejun is surprisingly strong and tease his habit of opening his mouth like a dolphin on heavy reps",
+    "keywords": [
+     "Yejun",
+     "gym",
+     "dolphin",
+     "slug"
+    ],
+    "queries": [
+     "Yejun workout dolphin",
+     "Noah Yejun back"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說藝俊意外地力氣很大，還虧他舉到極限時會張嘴吐泡泡像海豚",
+    "keywords": [
+     "藝俊",
+     "健身房",
+     "海豚",
+     "蛞蝓"
+    ],
+    "queries": [
+     "藝俊 運動 海豚",
+     "諾亞 藝俊 背"
+    ]
+   }
+  },
+  {
+   "start": 2501,
+   "ko": "노아가 33.6kg 덤벨을 들 때 두 명이 올려주는 황제헬스를 해야 한다고 밝히며 은호 얼굴이 웃겨서 못 들었다고 주장한다",
+   "ja": {
+    "summary": "ノアが33.6kgダンベルを2人に乗せてもらう「皇帝トレ」が必要だと話し、ウノの顔が面白くて上がらなかったと主張する",
+    "keywords": [
+     "33.6kg",
+     "皇帝トレ",
+     "ダンベル",
+     "補助"
+    ],
+    "queries": [
+     "ノア 皇帝トレ ダンベル",
+     "ウノ ノア 補助"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he needs “emperor lifting” with two helpers to lift 33.6 kg dumbbells, blaming Eunho’s funny face for failing",
+    "keywords": [
+     "33.6kg",
+     "emperor lift",
+     "dumbbell",
+     "spot"
+    ],
+    "queries": [
+     "Noah emperor lift",
+     "Eunho Noah spot"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說舉33.6kg啞鈴需要兩個人幫他放上來的「皇帝健身」，還說沒舉起來是因為銀虎的臉太好笑",
+    "keywords": [
+     "33.6kg",
+     "皇帝健身",
+     "啞鈴",
+     "補重"
+    ],
+    "queries": [
+     "諾亞 皇帝健身 啞鈴",
+     "銀虎 諾亞 補重"
+    ]
+   }
+  },
+  {
+   "start": 2686,
+   "ko": "욕실 슬리퍼를 신는다 벗는다 밸런스 게임에서 밤비와 은호는 벗는다고 하고 노아는 끝까지 신는다고 답한다",
+   "ja": {
+    "summary": "風呂用スリッパを「履く・脱ぐ」のバランスゲームで、バンビとウノは脱ぎ、ノアは最後まで履くと答える",
+    "keywords": [
+     "バランスゲーム",
+     "風呂用スリッパ",
+     "シャワー",
+     "乾式"
+    ],
+    "queries": [
+     "PLAVE スリッパ バランスゲーム",
+     "ノア スリッパ 履く"
+    ]
+   },
+   "en": {
+    "summary": "In a balance game on wearing bathroom slippers while showering, Bamby and Eunho take them off while Noah keeps them on",
+    "keywords": [
+     "balance game",
+     "bathroom slippers",
+     "shower",
+     "dry bathroom"
+    ],
+    "queries": [
+     "PLAVE slippers balance game",
+     "Noah shower slippers"
+    ]
+   },
+   "tw": {
+    "summary": "在洗澡穿不穿浴室拖鞋的二選一中，斑比和銀虎選擇脫掉，諾亞則堅持全程穿著",
+    "keywords": [
+     "二選一",
+     "浴室拖鞋",
+     "洗澡",
+     "乾濕分離"
+    ],
+    "queries": [
+     "PLAVE 拖鞋 二選一",
+     "諾亞 洗澡 穿拖鞋"
+    ]
+   }
+  },
+  {
+   "start": 2865,
+   "ko": "은호가 샴푸와 폼클렌징을 하고 바디워시까지 한 번에 하는 올인원 샤워 순서를 공개하자 형들이 경악한다",
+   "ja": {
+    "summary": "ウノがシャンプーと洗顔料、ボディソープまで一気に済ませるオールインワン手順を公開し、兄たちが驚く",
+    "keywords": [
+     "シャワー手順",
+     "オールインワン",
+     "フットシャンプー",
+     "洗顔"
+    ],
+    "queries": [
+     "ウノ オールインワン シャワー",
+     "ウノ フットシャンプー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shocks the hyungs by sharing his all-in-one shower routine where shampoo, cleanser, and body wash happen all at once",
+    "keywords": [
+     "shower routine",
+     "all-in-one",
+     "foot shampoo",
+     "cleanser"
+    ],
+    "queries": [
+     "Eunho all-in-one shower",
+     "Eunho foot shampoo"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎公開洗髮、洗面乳和沐浴乳一次搞定的All-in-one洗澡順序，讓哥哥們大驚",
+    "keywords": [
+     "洗澡順序",
+     "All-in-one",
+     "洗腳慕斯",
+     "洗面乳"
+    ],
+    "queries": [
+     "銀虎 All-in-one 洗澡",
+     "銀虎 洗腳慕斯"
+    ]
+   }
+  },
+  {
+   "start": 2960,
+   "ko": "밤비가 맨발로 들어가 샴푸가 몸에 안 닿게 씻고 트리트먼트를 하는 자신만의 샤워 순서를 설명한다",
+   "ja": {
+    "summary": "バンビが裸足で入り、シャンプーが体に触れないように洗ってトリートメントもする自分の手順を説明する",
+    "keywords": [
+     "裸足",
+     "シャワー手順",
+     "トリートメント",
+     "バスマット"
+    ],
+    "queries": [
+     "バンビ 裸足 シャワー",
+     "バンビ トリートメント"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains his shower routine: going in barefoot, keeping shampoo off his body, and applying hair treatment",
+    "keywords": [
+     "barefoot",
+     "shower routine",
+     "hair treatment",
+     "bath mat"
+    ],
+    "queries": [
+     "Bamby barefoot shower",
+     "Bamby hair treatment"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說明自己光腳進去洗澡、絕不讓洗髮精碰到身體並會護髮的洗澡順序",
+    "keywords": [
+     "光腳",
+     "洗澡順序",
+     "護髮",
+     "地墊"
+    ],
+    "queries": [
+     "斑比 光腳 洗澡",
+     "斑比 護髮"
+    ]
+   }
+  },
+  {
+   "start": 3128,
+   "ko": "노아가 손님이 신어 병균이 묻은 욕실화를 샤워할 때 같이 씻는 자신이 제일 깔끔하다고 주장한다",
+   "ja": {
+    "summary": "ノアが汚れた浴室スリッパをシャワー時に一緒に洗う自分が一番清潔だと主張する",
+    "keywords": [
+     "浴室スリッパ",
+     "雑菌",
+     "水虫",
+     "清潔"
+    ],
+    "queries": [
+     "ノア 浴室スリッパ 雑菌",
+     "ノア 一番清潔"
+    ]
+   },
+   "en": {
+    "summary": "Noah argues he is the cleanest because he washes the germy bathroom slippers together with his feet during his shower",
+    "keywords": [
+     "bathroom slippers",
+     "germs",
+     "clean",
+     "shower"
+    ],
+    "queries": [
+     "Noah slippers germs",
+     "Noah cleanest"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞主張洗澡時順便把沾滿細菌的浴室拖鞋洗乾淨的自己才是最乾淨的",
+    "keywords": [
+     "浴室拖鞋",
+     "細菌",
+     "乾淨",
+     "洗澡"
+    ],
+    "queries": [
+     "諾亞 拖鞋 細菌",
+     "諾亞 最乾淨"
+    ]
+   }
+  },
+  {
+   "start": 3214,
+   "ko": "올인원 샤워에 이어 양치를 언제 하는지 이야기하며 은호는 물 맞으면서 중간에, 노아는 물 온도 맞출 때, 밤비는 항상 먼저 한다고 한다",
+   "ja": {
+    "summary": "歯磨きするタイミングについて、ウノは水を浴びる途中、ノアは温度調節中、バンビはいつも最初だと話す",
+    "keywords": [
+     "歯磨き",
+     "シャワー手順",
+     "シャンプー",
+     "オールインワン"
+    ],
+    "queries": [
+     "ウノ 歯磨き シャンプー",
+     "PLAVE 歯磨き 順番"
+    ]
+   },
+   "en": {
+    "summary": "Talking about when they brush their teeth, Eunho does it mid-shower, Noah while checking water temperature, and Bamby always first",
+    "keywords": [
+     "brushing teeth",
+     "shower routine",
+     "shampoo",
+     "all-in-one"
+    ],
+    "queries": [
+     "Eunho brush shampoo",
+     "PLAVE brush order"
+    ]
+   },
+   "tw": {
+    "summary": "聊到什麼時候刷牙，銀虎說沖水中途刷、諾亞是在調水溫時，斑比則是永遠最先刷",
+    "keywords": [
+     "刷牙",
+     "洗澡順序",
+     "洗髮精",
+     "All-in-one"
+    ],
+    "queries": [
+     "銀虎 刷牙 洗髮精",
+     "PLAVE 刷牙順序"
+    ]
+   }
+  },
+  {
+   "start": 3464,
+   "ko": "노아의 챌린지 영상을 보던 은호가 나무 젓가락 4개가 상호작용하는 것 같다고 말해 노아가 인정한다",
+   "ja": {
+    "summary": "ノアのチャレンジ映像を見たウノが「割り箸4本が動いているみたい」と言い、ノアも認める",
+    "keywords": [
+     "チャレンジ",
+     "割り箸",
+     "蝶ノア",
+     "ダンスライン"
+    ],
+    "queries": [
+     "ウノ ノア 割り箸",
+     "ノア 割り箸行進曲"
+    ]
+   },
+   "en": {
+    "summary": "Watching Noah’s challenge video, Eunho says it looks like four wooden chopsticks interacting, and Noah agrees",
+    "keywords": [
+     "challenge",
+     "wooden chopsticks",
+     "butterfly Noah",
+     "dance line"
+    ],
+    "queries": [
+     "Eunho Noah chopsticks",
+     "Noah chopstick march"
+    ]
+   },
+   "tw": {
+    "summary": "看著諾亞的挑戰影片，銀虎說像4根免洗筷在互動，連諾亞自己也承認",
+    "keywords": [
+     "挑戰",
+     "免洗筷",
+     "蝴蝶諾亞",
+     "舞線"
+    ],
+    "queries": [
+     "銀虎 諾亞 免洗筷",
+     "諾亞 筷子進行曲"
+    ]
+   }
+  },
+  {
+   "start": 3631,
+   "ko": "플레이브 단체 챌린지에서 밤비가 하민의 뒤통수를 때린 장면이 리허설까지 한 합의된 꿀밤이라고 해명한다",
+   "ja": {
+    "summary": "PLAVE団体チャレンジでバンビがハミンの後頭部を叩いた場面は、リハーサル済みの合意のデコピンだと釈明する",
+    "keywords": [
+     "団体チャレンジ",
+     "後頭部",
+     "デコピン",
+     "合意"
+    ],
+    "queries": [
+     "PLAVE 団体チャレンジ ハミン",
+     "ノア デコピン 合意"
+    ]
+   },
+   "en": {
+    "summary": "They explain that Bamby hitting the back of Hamin’s head in the group challenge was a rehearsed, agreed-upon tap",
+    "keywords": [
+     "group challenge",
+     "back of head",
+     "head tap",
+     "agreed"
+    ],
+    "queries": [
+     "PLAVE group challenge Hamin",
+     "Noah head tap"
+    ]
+   },
+   "tw": {
+    "summary": "針對團體挑戰中斑比打河玟後腦勺的畫面，他們澄清那是彩排過的「合意輕敲」",
+    "keywords": [
+     "團體挑戰",
+     "後腦勺",
+     "敲頭",
+     "合意"
+    ],
+    "queries": [
+     "PLAVE 團體挑戰 河玟",
+     "諾亞 敲頭 合意"
+    ]
+   }
+  },
+  {
+   "start": 3867,
+   "ko": "밤비가 차은수 선배님과 챌린지를 찍으며 너무 열정적이셔서 땀이 났고 연락하겠다고 하셨지만 아직 연락이 없다고 말한다",
+   "ja": {
+    "summary": "バンビがチャ・ウンス先輩とのチャレンジで熱意に押され汗をかいたと話し、連絡をまだ待っていると明かす",
+    "keywords": [
+     "チャ・ウンス",
+     "パク・ミョンス",
+     "チャレンジ"
+    ],
+    "queries": [
+     "バンビ チャ・ウンス チャレンジ",
+     "バンビ 連絡待ち"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recalls sweating from Cha Eunsoo’s passionate challenge filming, adding he’s still waiting for the promised contact",
+    "keywords": [
+     "Cha Eunsoo",
+     "Park Myungsoo",
+     "challenge",
+     "behind"
+    ],
+    "queries": [
+     "Bamby Cha Eunsoo challenge",
+     "Bamby waiting call"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說和車銀秀前輩拍挑戰時對方太熱情讓他狂流汗，並說還在等對方說好的聯絡",
+    "keywords": [
+     "車銀秀",
+     "朴明洙",
+     "挑戰"
+    ],
+    "queries": [
+     "斑比 車銀秀 挑戰",
+     "斑比 等聯絡"
+    ]
+   }
+  },
+  {
+   "start": 4116,
+   "ko": "은호가 라디오 건물에서 챌린지를 찍기 전 재채기를 했다가 늑대 하울링 소리로 민원 신고가 들어왔다고 말한다",
+   "ja": {
+    "summary": "ウノがラジオ局の建物でチャレンジ前にくしゃみをしたら、狼の遠吠えと勘違いされ苦情が来たと話す",
+    "keywords": [
+     "ラジオ",
+     "くしゃみ",
+     "遠吠え",
+     "苦情"
+    ],
+    "queries": [
+     "ウノ 狼 遠吠え 苦情",
+     "ウノ くしゃみ 通報"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says a sneeze before filming a challenge at a radio station sounded like a wolf howling and triggered a complaint",
+    "keywords": [
+     "radio",
+     "sneeze",
+     "howling",
+     "complaint"
+    ],
+    "queries": [
+     "Eunho wolf howl complaint",
+     "Eunho sneeze"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說在廣播大樓拍挑戰前打了個噴嚏，結果被誤以為是狼嚎還遭到投訴",
+    "keywords": [
+     "廣播",
+     "噴嚏",
+     "狼嚎",
+     "投訴"
+    ],
+    "queries": [
+     "銀虎 狼嚎 投訴",
+     "銀虎 噴嚏"
+    ]
+   }
+  },
+  {
+   "start": 4296,
+   "ko": "예준과 투어스 영재의 챌린지를 본 은호와 노아가 아이솔레이션이 때밀이 춤 같고 엘레강스하게 바꿨다고 피드백한다",
+   "ja": {
+    "summary": "イェジュンとTWSヨンジェのチャレンジを見たウノとノアが、アイソレーションが垢すりダンスみたいだと指摘する",
+    "keywords": [
+     "TWS",
+     "ヨンジェ",
+     "イェジュン",
+     "フィードバック"
+    ],
+    "queries": [
+     "ウノ イェジュン 垢すりダンス",
+     "ノア イェジュン 振付"
+    ]
+   },
+   "en": {
+    "summary": "Watching Yejun’s challenge with TWS Youngjae, Eunho and Noah joke his isolation looks like a scrub-towel dance",
+    "keywords": [
+     "TWS",
+     "Youngjae",
+     "Yejun",
+     "feedback"
+    ],
+    "queries": [
+     "Eunho Yejun scrub dance",
+     "Noah Yejun feedback"
+    ]
+   },
+   "tw": {
+    "summary": "看藝俊與TWS英宰的挑戰影片時，銀虎和諾亞吐槽藝俊的律動像搓澡舞",
+    "keywords": [
+     "TWS",
+     "英宰",
+     "藝俊",
+     "回饋"
+    ],
+    "queries": [
+     "銀虎 藝俊 搓澡舞",
+     "諾亞 藝俊 編舞"
+    ]
+   }
+  },
+  {
+   "start": 4440,
+   "ko": "르세라핌 사쿠라와 챌린지를 찍은 밤비가 벚꽃 이펙트를 써서 쌍벚꽃이 됐다고 소개한다",
+   "ja": {
+    "summary": "LE SSERAFIMサクラとチャレンジを撮ったバンビが、桜エフェクトを使って「ダブル桜」になったと紹介する",
+    "keywords": [
+     "サクラ",
+     "LE SSERAFIM",
+     "桜",
+     "エフェクト"
+    ],
+    "queries": [
+     "バンビ サクラ ダブル桜",
+     "バンビ 桜エフェクト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shares that he used a cherry blossom effect when filming the challenge with LE SSERAFIM’s Sakura, making it double cherry blossoms",
+    "keywords": [
+     "Sakura",
+     "LE SSERAFIM",
+     "cherry blossom",
+     "effect"
+    ],
+    "queries": [
+     "Bamby Sakura double blossom",
+     "Bamby cherry blossom"
+    ]
+   },
+   "tw": {
+    "summary": "和LE SSERAFIMSAKURA拍挑戰的斑比說，自己還加了櫻花特效變成「雙倍櫻花」",
+    "keywords": [
+     "櫻花",
+     "LE SSERAFIM",
+     "櫻花特效"
+    ],
+    "queries": [
+     "斑比 SAKURA 雙倍櫻花",
+     "斑比 櫻花特效"
+    ]
+   }
+  },
+  {
+   "start": 4515,
+   "ko": "하민의 위버스에 붙은 ㅎ 하나와 ㅋ 하나 논쟁 중 팬들이 ㅋ으로 도배하자 은호가 플리는 다 된다고 말한다",
+   "ja": {
+    "summary": "ハミンのWeverseの笑いの文字「ㅎ」「ㅋ」を1つだけ付けた論争中、ファンが「ㅋ」で埋め尽くすとウノがPLLIは何でもありだと言う",
+    "keywords": [
+     "Weverse",
+     "1文字の笑い",
+     "コメント連打",
+     "PLLI"
+    ],
+    "queries": [
+     "ウノ 1文字の笑い PLLI",
+     "ハミン Weverse 1文字の笑い"
+    ]
+   },
+   "en": {
+    "summary": "Amid a debate over single-letter laughs on Hamin’s Weverse post, fans spam them and Eunho says PLLI can do anything",
+    "keywords": [
+     "Weverse",
+     "laugh",
+     "spam",
+     "PLLI"
+    ],
+    "queries": [
+     "Eunho single laugh PLLI",
+     "Hamin Weverse laugh"
+    ]
+   },
+   "tw": {
+    "summary": "在河玟Weverse貼文的單字笑聲爭論中，粉絲狂刷ㅋ讓銀虎笑稱PLLI怎樣都行",
+    "keywords": [
+     "Weverse",
+     "單字笑",
+     "刷屏",
+     "PLLI"
+    ],
+    "queries": [
+     "銀虎 單字笑 PLLI",
+     "河玟 Weverse 笑"
+    ]
+   }
+  },
+  {
+   "start": 4753,
+   "ko": "은호가 음소거 상태로 노래를 재생해 박자에 맞춰 춤을 추는 펌프업 더 볼륨 타이밍 댄스 게임을 소개한다",
+   "ja": {
+    "summary": "ウノが消音状態で曲を流して拍子に合わせて踊る「Pump Up The Volume!」タイミングダンスゲームを紹介する",
+    "keywords": [
+     "Pump Up The Volume",
+     "タイミングダンスゲーム",
+     "願い事",
+     "ルール"
+    ],
+    "queries": [
+     "ウノ タイミングダンスゲーム",
+     "PLAVE 消音ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho introduces the “Pump Up The Volume!” timing dance game where members dance to muted tracks on beat",
+    "keywords": [
+     "Pump Up The Volume",
+     "timing dance",
+     "wish",
+     "rules"
+    ],
+    "queries": [
+     "Eunho timing dance game",
+     "PLAVE muted dance"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎介紹將歌曲靜音、靠抓節拍跳舞的《Pump Up The Volume!》節奏舞蹈遊戲",
+    "keywords": [
+     "Pump Up The Volume",
+     "節奏舞蹈",
+     "許願",
+     "規則"
+    ],
+    "queries": [
+     "銀虎 節奏舞蹈遊戲",
+     "PLAVE 靜音跳舞"
+    ]
+   }
+  },
+  {
+   "start": 4866,
+   "ko": "눈이 부은 노아가 힘든 날 피자 한 판을 다 먹었고 오늘도 셋이 피자를 먹었다며 막 살았다고 고백한다",
+   "ja": {
+    "summary": "目がむくんだノアが、大変な日にピザを1ホール食べ、今日も3人で食べたから適当に生きていると明かす",
+    "keywords": [
+     "むくみ",
+     "ピザ",
+     "適当に生きる",
+     "テキサス"
+    ],
+    "queries": [
+     "ノア ピザ 1ホール むくみ",
+     "ノア 適当に生きる"
+    ]
+   },
+   "en": {
+    "summary": "Puffy-eyed Noah admits he ate a whole pizza on a tough day and they ate pizza again today, confessing he lived carelessly",
+    "keywords": [
+     "puffy eyes",
+     "pizza",
+     "live carelessly",
+     "Texas"
+    ],
+    "queries": [
+     "Noah whole pizza puffiness",
+     "Noah careless pizza"
+    ]
+   },
+   "tw": {
+    "summary": "眼睛浮腫的諾亞坦承累的那天自己吃了一整張披薩，今天三人又吃了披薩",
+    "keywords": [
+     "浮腫",
+     "披薩",
+     "隨便過",
+     "德州"
+    ],
+    "queries": [
+     "諾亞 整張披薩 浮腫",
+     "諾亞 披薩"
+    ]
+   }
+  },
+  {
+   "start": 5109,
+   "ko": "첫 번째 주자 노아가 음소거된 펌프업 더 볼륨에서 중간에 살짝 느려졌지만 마지막까지 박자를 완벽히 맞춘다",
+   "ja": {
+    "summary": "トップバッターのノアが消音の「Pump Up The Volume!」で、途中で少し遅れつつも最後まで完璧に拍子を合わせる",
+    "keywords": [
+     "Pump Up The Volume",
+     "消音",
+     "拍子",
+     "ノア"
+    ],
+    "queries": [
+     "ノア 消音 成功",
+     "ノア 目を閉じてダンス"
+    ]
+   },
+   "en": {
+    "summary": "First up, Noah nails the muted “Pump Up The Volume!” timing, drifting slightly mid-song before landing right on beat",
+    "keywords": [
+     "Pump Up The Volume",
+     "muted",
+     "beat",
+     "Noah"
+    ],
+    "queries": [
+     "Noah muted success",
+     "Noah eyes closed dance"
+    ]
+   },
+   "tw": {
+    "summary": "第一位登場的諾亞挑戰靜音《Pump Up The Volume!》，雖然中途稍微變慢但最後完美對上拍子",
+    "keywords": [
+     "Pump Up The Volume",
+     "靜音",
+     "節拍",
+     "諾亞"
+    ],
+    "queries": [
+     "諾亞 靜音 成功",
+     "諾亞 閉眼跳舞"
+    ]
+   }
+  },
+  {
+   "start": 5341,
+   "ko": "5만 번 들었다고 자신한 밤비가 Watch Me Woo 벌스를 착각해 후렴이 끝날 때까지 춤을 한 번도 못 추고 탈락한다",
+   "ja": {
+    "summary": "5万回聴いたと自信満々だったバンビが「Watch Me Woo!」のヴァースを勘違いし、一度も踊れず脱落する",
+    "keywords": [
+     "Watch Me Woo",
+     "5万回",
+     "脱落",
+     "ヴァース勘違い"
+    ],
+    "queries": [
+     "バンビ Watch Me Woo 5万回",
+     "バンビ 脱落"
+    ]
+   },
+   "en": {
+    "summary": "Confident after listening 50,000 times, Bamby mistakes the verse of “Watch Me Woo!” and gets eliminated without dancing once",
+    "keywords": [
+     "Watch Me Woo",
+     "50000 times",
+     "eliminated",
+     "verse mistake"
+    ],
+    "queries": [
+     "Bamby Watch Me Woo 50k",
+     "Bamby eliminated"
+    ]
+   },
+   "tw": {
+    "summary": "自誇聽了5萬次的斑比誤判《Watch Me Woo!》主歌，結果連一次都沒跳到就淘汰",
+    "keywords": [
+     "Watch Me Woo",
+     "5萬次",
+     "淘汰",
+     "誤判"
+    ],
+    "queries": [
+     "斑比 Watch Me Woo 5萬次",
+     "斑比 淘汰"
+    ]
+   }
+  },
+  {
+   "start": 5572,
+   "ko": "노아가 버추얼 아이돌 음소거 댄스에서도 중간에 살짝 나갔다가 후렴에 다시 완벽하게 박자를 맞춘다",
+   "ja": {
+    "summary": "ノアが「Virtual Idol」の消音ダンスでも途中で少しズレた後、サビで再び完璧に拍子を合わせる",
+    "keywords": [
+     "Virtual Idol",
+     "消音",
+     "拍子",
+     "カンニング疑惑"
+    ],
+    "queries": [
+     "ノア Virtual Idol 消音",
+     "ウノ ノア カンニング"
+    ]
+   },
+   "en": {
+    "summary": "Noah drifts slightly during the muted “Virtual Idol” challenge too, then locks back onto the beat perfectly for the chorus",
+    "keywords": [
+     "Virtual Idol",
+     "muted",
+     "beat",
+     "cheating suspicion"
+    ],
+    "queries": [
+     "Noah Virtual Idol muted",
+     "Eunho Noah cheating"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在靜音《Virtual Idol》挑戰中也稍微跑拍，卻在副歌再度完美對上節拍",
+    "keywords": [
+     "Virtual Idol",
+     "靜音",
+     "節拍",
+     "作弊懷疑"
+    ],
+    "queries": [
+     "諾亞 Virtual Idol 靜音",
+     "銀虎 懷疑作弊"
+    ]
+   }
+  },
+  {
+   "start": 5725,
+   "ko": "한여름의 MerryPLLIstmas 프리템포 구간에서 음악이 끊기자 은호가 BPM을 못 세고 틀려 억울해한다",
+   "ja": {
+    "summary": "真夏の「Merry PLLIstmas」フリーテンポ区間で曲が切れ、ウノがBPMを数えられず外して悔しがる",
+    "keywords": [
+     "Merry PLLIstmas",
+     "フリーテンポ",
+     "BPM",
+     "悔しい"
+    ],
+    "queries": [
+     "ウノ Merry PLLIstmas フリーテンポ",
+     "ウノ BPM"
+    ]
+   },
+   "en": {
+    "summary": "When “Merry PLLIstmas” cuts out during the free-tempo section, Eunho can’t count the BPM and feels frustrated missing it",
+    "keywords": [
+     "Merry PLLIstmas",
+     "free tempo",
+     "BPM",
+     "frustrated"
+    ],
+    "queries": [
+     "Eunho Merry PLLIstmas tempo",
+     "Eunho BPM"
+    ]
+   },
+   "tw": {
+    "summary": "《Merry PLLIstmas》在自由節拍區間靜音，銀虎數不到BPM跳錯後直呼不甘心",
+    "keywords": [
+     "Merry PLLIstmas",
+     "自由節拍",
+     "BPM",
+     "不甘心"
+    ],
+    "queries": [
+     "銀虎 Merry PLLIstmas 節拍",
+     "銀虎 BPM"
+    ]
+   }
+  },
+  {
+   "start": 5784,
+   "ko": "6만 번 들었다던 밤비가 여섯 번째 여름 음소거 댄스에서 중간에 멜로디를 늘려가다 마지막에 겨우 맞춘다",
+   "ja": {
+    "summary": "6万回聴いたというバンビが「6番目の夏」の消音ダンスでメロディを引き延ばし、最後に何とか合わせる",
+    "keywords": [
+     "6番目の夏",
+     "6万回",
+     "消音",
+     "メロディ"
+    ],
+    "queries": [
+     "バンビ 6番目の夏 6万回",
+     "バンビ 最後合わせる"
+    ]
+   },
+   "en": {
+    "summary": "Claiming 60,000 listens, Bamby stretches out the melody during muted “The 6th Summer” and barely lands on beat at the end",
+    "keywords": [
+     "The 6th Summer",
+     "60000 times",
+     "muted",
+     "melody"
+    ],
+    "queries": [
+     "Bamby 6th Summer 60k",
+     "Bamby barely hits"
+    ]
+   },
+   "tw": {
+    "summary": "自稱聽了6萬次的斑比在靜音《第六個夏天》拖長旋律，最後勉強對上節拍",
+    "keywords": [
+     "第六個夏天",
+     "6萬次",
+     "靜音",
+     "旋律"
+    ],
+    "queries": [
+     "斑比 第六個夏天 6萬次",
+     "斑比 最後對上"
+    ]
+   }
+  },
+  {
+   "start": 6039,
+   "ko": "노아가 가장 어려운 MerryPLLIstmas 연주 구간에서 끊긴 채로 후렴 박자를 정확히 맞춰 압도적 1등으로 인정받는다",
+   "ja": {
+    "summary": "ノアが最難関の「Merry PLLIstmas」演奏区間で切れたままサビの拍子を正確に合わせ、圧倒的1位と認められる",
+    "keywords": [
+     "Merry PLLIstmas",
+     "圧倒的1位",
+     "演奏区間",
+     "納得"
+    ],
+    "queries": [
+     "ノア Merry PLLIstmas 1位",
+     "ノア 演奏区間 成功"
+    ]
+   },
+   "en": {
+    "summary": "Noah nails the chorus beat of “Merry PLLIstmas” even after cutting out during the hardest instrumental part, securing an overwhelming win",
+    "keywords": [
+     "Merry PLLIstmas",
+     "first place",
+     "instrumental",
+     "win"
+    ],
+    "queries": [
+     "Noah Merry PLLIstmas win",
+     "Noah instrumental"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在最難的《Merry PLLIstmas》間奏靜音後依然精準對上副歌拍子，獲得壓倒性第一名",
+    "keywords": [
+     "Merry PLLIstmas",
+     "壓倒性第一",
+     "間奏",
+     "佩服"
+    ],
+    "queries": [
+     "諾亞 Merry PLLIstmas 第一",
+     "諾亞 間奏 成功"
+    ]
+   }
+  },
+  {
+   "start": 6377,
+   "ko": "기다릴게 음소거 댄스에서 멤버들의 방해 속에 밤비가 한 마디를 놓쳐 최종 3등이 되고 노아 1등, 은호 2등으로 확정된다",
+   "ja": {
+    "summary": "「待ってるね」の消音ダンスで妨害の中バンビが1小節逃して最下位になり、ノア1位、ウノ2位が確定する",
+    "keywords": [
+     "待ってるね",
+     "妨害",
+     "最終順位",
+     "願い事券"
+    ],
+    "queries": [
+     "PLAVE 消音ゲーム 順位",
+     "ノア 1位 バンビ 3位"
+    ]
+   },
+   "en": {
+    "summary": "Amid distractions during muted “Wait for you,” Bamby misses a bar and finishes last, locking in Noah 1st and Eunho 2nd",
+    "keywords": [
+     "Wait for you",
+     "distraction",
+     "final rank",
+     "wish ticket"
+    ],
+    "queries": [
+     "PLAVE muted game rank",
+     "Noah 1st Bamby 3rd"
+    ]
+   },
+   "tw": {
+    "summary": "在靜音《等你》遭到干擾的斑比漏了一小節墊底，確定諾亞第一、銀虎第二",
+    "keywords": [
+     "等你",
+     "干擾",
+     "最終排名",
+     "許願券"
+    ],
+    "queries": [
+     "PLAVE 靜音遊戲排名",
+     "諾亞 第一 斑比 第三"
+    ]
+   }
+  },
+  {
+   "start": 6428,
+   "ko": "박자 게임 꼴찌 밤비가 1, 2등의 소원을 들어주게 되자 은호가 쫄다구 한 번 더 하면 된다고 놀린다",
+   "ja": {
+    "summary": "拍子ゲーム最下位のバンビが1・2位の願いを聞くことになり、ウノが「また下っ端をやればいい」とからかう",
+    "keywords": [
+     "願い事券",
+     "罰ゲーム",
+     "下っ端",
+     "買収合併"
+    ],
+    "queries": [
+     "バンビ 願い事",
+     "ウノ 下っ端 もう一回"
+    ]
+   },
+   "en": {
+    "summary": "Finishing last, Bamby owes wishes to first and second place, and Eunho jokes he can just be a minion again",
+    "keywords": [
+     "wish ticket",
+     "penalty",
+     "minion",
+     "takeover"
+    ],
+    "queries": [
+     "Bamby grant wish",
+     "Eunho minion again"
+    ]
+   },
+   "tw": {
+    "summary": "節拍遊戲墊底的斑比必須實現前兩名的願望，銀虎笑說再當一次小弟就好",
+    "keywords": [
+     "許願券",
+     "處罰",
+     "小弟",
+     "併購"
+    ],
+    "queries": [
+     "斑比 實現願望",
+     "銀虎 再當小弟"
+    ]
+   }
+  },
+  {
+   "start": 6712,
+   "ko": "밤비의 Watch Me Woo 재도전 중 노아가 하민이 만든 아빠가 통닭 사왔다 드립으로 방해하고 콘서트에서 웃음을 참기 힘들다고 말한다",
+   "ja": {
+    "summary": "バンビの「Watch Me Woo!」再挑戦中、ノアがハミンの「パパがチキン買ってきた」ネタで妨害し、コンサートで笑いを堪えられないと言う",
+    "keywords": [
+     "パパがチキン買ってきた",
+     "ハミン",
+     "ドンキーコング",
+     "コンサート"
+    ],
+    "queries": [
+     "ノア パパがチキン買ってきた",
+     "ハミン チキン ネタ"
+    ]
+   },
+   "en": {
+    "summary": "During Bamby’s “Watch Me Woo!” retry, Noah distracts him with Hamin’s “Dad bought chicken” joke, saying he can’t stop laughing at concerts",
+    "keywords": [
+     "Dad bought chicken",
+     "Hamin",
+     "Donkey Kong",
+     "concert"
+    ],
+    "queries": [
+     "Noah dad bought chicken",
+     "Hamin chicken joke"
+    ]
+   },
+   "tw": {
+    "summary": "在斑比重新挑戰《Watch Me Woo!》時，諾亞用河玟的「爸爸買炸雞回來了」梗干擾，說演唱會上會笑到唱不下去",
+    "keywords": [
+     "爸爸買炸雞回來了",
+     "河玟",
+     "咚奇剛",
+     "演唱會"
+    ],
+    "queries": [
+     "諾亞 爸爸買炸雞",
+     "河玟 炸雞梗"
+    ]
+   }
+  },
+  {
+   "start": 6978,
+   "ko": "멤버들이 엠카 2위 기념 수상 소감과 앵콜 무대처럼 PUTV를 들으며 플리와 가족들에게 감사 인사를 전하고 방송을 마친다",
+   "ja": {
+    "summary": "メンバーがMカ2位記念の受賞感想とアンコールステージのように「Pump Up The Volume!」を聴きながらPLLIと家族に感謝し放送を終える",
+    "keywords": [
+     "Mカ2位",
+     "受賞感想",
+     "アンコールステージ",
+     "終了"
+    ],
+    "queries": [
+     "PLAVE Mカ2位 アンコール",
+     "バンビ いとこ 聞こえるか"
+    ]
+   },
+   "en": {
+    "summary": "Members treat “Pump Up The Volume!” like an encore stage for their M Countdown 2nd place, thanking PLLI and families before signing off",
+    "keywords": [
+     "M Countdown 2nd",
+     "speech",
+     "encore stage",
+     "outro"
+    ],
+    "queries": [
+     "PLAVE M Countdown encore",
+     "Bamby cousin listen"
+    ]
+   },
+   "tw": {
+    "summary": "成員們把《Pump Up The Volume!》當成M Countdown二位安可舞台，感謝PLLI與家人後結束直播",
+    "keywords": [
+     "M Countdown 二位",
+     "得獎感言",
+     "安可舞台",
+     "結束"
+    ],
+    "queries": [
+     "PLAVE M Countdown 安可",
+     "斑比 表弟聽見沒"
+    ]
+   }
+  }
+ ]
+}

@@ -990,6 +990,995 @@
      "畫畫騙子 恐龍"
     ]
    }
+  },
+  {
+   "start": 3021,
+   "ko": "공룡 그림의 비밀이 밝혀지자 노아는 기역에 이빨, 예준은 글자 공룡의 이응과 요를 합쳤다고 해명한다",
+   "ja": {
+    "summary": "恐竜の絵の秘密が明かされ、ノアはハングル1文字に歯を描いたと、イェジュンは文字の「恐竜」のハングルの丸い部分を合わせたと釈明する",
+    "keywords": [
+     "恐竜",
+     "ハングル",
+     "釈明",
+     "ヒレ"
+    ],
+    "queries": [
+     "イェジュン 恐竜 文字",
+     "ノア 恐竜 歯"
+    ]
+   },
+   "en": {
+    "summary": "After the secret behind the dinosaur drawing is revealed, Noah says he drew teeth on a Korean letter, and Yejun explains he merged two letters from the Korean word for “dinosaur”",
+    "keywords": [
+     "dinosaur",
+     "Korean letter",
+     "explanation",
+     "fin"
+    ],
+    "queries": [
+     "Yejun dinosaur letter",
+     "Noah dinosaur teeth"
+    ]
+   },
+   "tw": {
+    "summary": "恐龍畫作的秘密揭曉後，諾亞解釋自己在一個韓文字母上畫了牙齒，藝俊則說是把韓文「恐龍」的兩個字母合在一起",
+    "keywords": [
+     "恐龍",
+     "韓文字",
+     "解釋",
+     "鰭"
+    ],
+    "queries": [
+     "藝俊 恐龍 文字",
+     "諾亞 恐龍 牙齒"
+    ]
+   }
+  },
+  {
+   "start": 3316,
+   "ko": "세 번째 라이어 게임에서 은호가 라이어로 지목됐지만 아이돌과 가수 중에 아이돌을 맞히며 선방한다",
+   "ja": {
+    "summary": "3回目のライアーゲームでウノがライアーに指名されるが、アイドルと歌手の中からアイドルを当てて健闘する",
+    "keywords": [
+     "ライアーゲーム",
+     "アイドル",
+     "勘",
+     "正解"
+    ],
+    "queries": [
+     "ウノ アイドル 正解",
+     "ハミン アイドル 絵"
+    ]
+   },
+   "en": {
+    "summary": "In the third Liar Game, Eunho is picked as the liar but still does well by correctly guessing “idol” between idol and singer",
+    "keywords": [
+     "Liar Game",
+     "idol",
+     "instinct",
+     "correct answer"
+    ],
+    "queries": [
+     "Eunho idol guess",
+     "Hamin idol drawing"
+    ]
+   },
+   "tw": {
+    "summary": "第三次騙子遊戲中銀虎被指認為騙子，但他在偶像與歌手之間猜中「偶像」表現不錯",
+    "keywords": [
+     "騙子遊戲",
+     "偶像",
+     "眼力",
+     "答對"
+    ],
+    "queries": [
+     "銀虎 偶像 答對",
+     "河玟 偶像 畫"
+    ]
+   }
+  },
+  {
+   "start": 3487,
+   "ko": "아이돌 그림을 두고 은호가 돌머리라서 넣은 거냐는 농담이 나온다",
+   "ja": {
+    "summary": "アイドルの絵をめぐって、ウノが石頭だから入れたのかという冗談が飛び出す",
+    "keywords": [
+     "石頭",
+     "アイドル",
+     "冗談",
+     "固い"
+    ],
+    "queries": [
+     "イェジュン ウノ 石頭",
+     "ハミン 石頭"
+    ]
+   },
+   "en": {
+    "summary": "Looking at the idol drawing, members joke that they put Eunho in because he has a hard head (dol-meori, a pun on “idol”)",
+    "keywords": [
+     "hard head",
+     "idol",
+     "joke",
+     "pun"
+    ],
+    "queries": [
+     "Yejun Eunho hard head",
+     "Hamin stone head"
+    ]
+   },
+   "tw": {
+    "summary": "看著偶像的畫，成員們開玩笑問是不是因為銀虎腦袋硬（韓文石頭與偶像諧音）才放進去的",
+    "keywords": [
+     "石頭腦袋",
+     "偶像",
+     "玩笑",
+     "諧音"
+    ],
+    "queries": [
+     "藝俊 銀虎 石頭腦袋",
+     "河玟 石頭"
+    ]
+   }
+  },
+  {
+   "start": 3860,
+   "ko": "마지막 라이어 게임에서 하민이 지목된 가운데 멤버들이 Way for Love를 외치다 실제 정답 Red Eyes가 공개된다",
+   "ja": {
+    "summary": "最後のライアーゲームでハミンが指名され、メンバーが「WAY 4 LUV」と叫ぶ中、本当の正解「Red Eyes」が明かされる",
+    "keywords": [
+     "ライアーゲーム",
+     "Red Eyes",
+     "WAY 4 LUV",
+     "演技"
+    ],
+    "queries": [
+     "イェジュン Red Eyes",
+     "ハミン 最後のライアー"
+    ]
+   },
+   "en": {
+    "summary": "In the final Liar Game, Hamin is accused while members shout “WAY 4 LUV,” before the actual answer is revealed to be “Red Eyes”",
+    "keywords": [
+     "Liar Game",
+     "Red Eyes",
+     "WAY 4 LUV",
+     "acting"
+    ],
+    "queries": [
+     "Yejun Red Eyes",
+     "Hamin final liar"
+    ]
+   },
+   "tw": {
+    "summary": "最後一局騙子遊戲中河玟被指認，成員們喊著「WAY 4 LUV」，最後揭曉正確答案其實是「Red Eyes」",
+    "keywords": [
+     "騙子遊戲",
+     "Red Eyes",
+     "WAY 4 LUV",
+     "演技"
+    ],
+    "queries": [
+     "藝俊 Red Eyes",
+     "河玟 最後 騙子"
+    ]
+   }
+  },
+  {
+   "start": 4316,
+   "ko": "하민이 흑백요리사를 보고 안대 쓰고 과자 재료를 맞히는 흑백 외계인 게임을 제안한다",
+   "ja": {
+    "summary": "ハミンが『白と黒のスプーン』を見て、目隠しでお菓子の材料を当てる「白黒宇宙人」ゲームを提案する",
+    "keywords": [
+     "白黒宇宙人",
+     "白と黒のスプーン",
+     "お菓子",
+     "目隠し"
+    ],
+    "queries": [
+     "ハミン 白黒宇宙人",
+     "白黒宇宙人 ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Inspired by Culinary Class Wars, Hamin suggests the “Black and White Alien” game where they guess crushed snack ingredients while blindfolded",
+    "keywords": [
+     "Black and White Alien",
+     "Culinary Class Wars",
+     "snack",
+     "blindfold"
+    ],
+    "queries": [
+     "Hamin Black and White Alien",
+     "snack blindfold game"
+    ]
+   },
+   "tw": {
+    "summary": "河玟看了《黑白大廚》後，提議玩戴上眼罩猜餅乾材料的「黑白外星人」遊戲",
+    "keywords": [
+     "黑白外星人",
+     "黑白大廚",
+     "餅乾",
+     "眼罩"
+    ],
+    "queries": [
+     "河玟 黑白外星人",
+     "黑白外星人 遊戲"
+    ]
+   }
+  },
+  {
+   "start": 4451,
+   "ko": "예준이 최애 과자로 고래밥을 꼽자 노아가 친구들을 다 먹어버리며 과자화시켰다고 놀린다",
+   "ja": {
+    "summary": "イェジュンが一番好きなお菓子にクジラご飯を挙げると、ノアが友達を全部食べてお菓子化したとからかう",
+    "keywords": [
+     "クジラご飯",
+     "お菓子化",
+     "好きなお菓子",
+     "辛いセウカン"
+    ],
+    "queries": [
+     "イェジュン クジラご飯",
+     "ノア イェジュン クジラご飯"
+    ]
+   },
+   "en": {
+    "summary": "When Yejun picks Whale Bob snacks as his favorite, Noah teases him for eating all his friends and turning them into snacks",
+    "keywords": [
+     "Whale Bob",
+     "favorite snack",
+     "tease",
+     "spicy shrimp crackers"
+    ],
+    "queries": [
+     "Yejun Whale Bob",
+     "Noah Yejun snack joke"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把鯨魚飯餅乾選為最愛，諾亞虧他把朋友都吃掉還變成餅乾了",
+    "keywords": [
+     "鯨魚飯",
+     "最愛餅乾",
+     "開玩笑",
+     "辣蝦味先"
+    ],
+    "queries": [
+     "藝俊 鯨魚飯",
+     "諾亞 藝俊 餅乾"
+    ]
+   }
+  },
+  {
+   "start": 4559,
+   "ko": "밤비가 오란다를 먹다 교정기가 세 번 빠졌다고 말하고 은호와 하민이 좋아하는 과자를 이야기한다",
+   "ja": {
+    "summary": "バンビがオランダを食べて矯正器具が3回取れたと話し、ウノとハミンが好きなお菓子を語る",
+    "keywords": [
+     "オランダ",
+     "矯正",
+     "フレンチパイ",
+     "ダイジェ"
+    ],
+    "queries": [
+     "バンビ オランダ 矯正",
+     "ウノ フレンチパイ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says his braces came off three times while eating Oranda snacks, and Eunho and Hamin share their favorite snacks",
+    "keywords": [
+     "Oranda",
+     "braces",
+     "French Pie",
+     "Diget"
+    ],
+    "queries": [
+     "Bamby Oranda braces",
+     "Eunho French Pie"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己吃Oranda餅乾時矯正器掉了三次，銀虎和河玟也聊起喜歡的餅乾",
+    "keywords": [
+     "Oranda",
+     "矯正器",
+     "法國派",
+     "Diget"
+    ],
+    "queries": [
+     "斑比 Oranda 矯正器",
+     "銀虎 法國派"
+    ]
+   }
+  },
+  {
+   "start": 4641,
+   "ko": "은호가 흑백요리사 우승자가 나폴리 맛피아라고 스포를 해버리자 하민과 밤비가 당황한다",
+   "ja": {
+    "summary": "ウノが『白と黒のスプーン』の優勝者をナポリマフィアだとネタバレしてしまい、ハミンとバンビが慌てる",
+    "keywords": [
+     "白と黒のスプーン",
+     "ネタバレ",
+     "優勝者",
+     "ナポリマフィア"
+    ],
+    "queries": [
+     "ウノ 白と黒のスプーン ネタバレ",
+     "ナポリマフィア ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho accidentally spoils that Napoli Matfia won Culinary Class Wars, leaving Hamin and Bamby flustered",
+    "keywords": [
+     "Culinary Class Wars",
+     "spoiler",
+     "winner",
+     "Napoli Matfia"
+    ],
+    "queries": [
+     "Eunho Culinary Class Wars spoiler",
+     "Napoli Matfia spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎不小心爆雷《黑白大廚》的冠軍是拿坡里美味黑手黨，讓河玟和斑比嚇了一跳",
+    "keywords": [
+     "黑白大廚",
+     "爆雷",
+     "冠軍",
+     "拿坡里美味黑手黨"
+    ],
+    "queries": [
+     "銀虎 黑白大廚 爆雷",
+     "拿坡里美味黑手黨 爆雷"
+    ]
+   }
+  },
+  {
+   "start": 4715,
+   "ko": "흑백 외계인 게임을 위해 예준은 잠기돌, 노아는 나플리마피아, 밤비는 트리플삐끼따, 은호는 중식먹신, 하민은 급식으로 닉네임을 정한다",
+   "ja": {
+    "summary": "白黒宇宙人ゲームのため、イェジュンはチャムギドル、ノアはナプリマフィア、バンビはトリプルピキタ、ウノは中華食べ神、ハミンは給食にニックネームを決める",
+    "keywords": [
+     "ニックネーム",
+     "チャムギドル",
+     "トリプルピキタ",
+     "中華食べ神"
+    ],
+    "queries": [
+     "PLAVE 白黒宇宙人 ニックネーム",
+     "イェジュン チャムギドル"
+    ]
+   },
+   "en": {
+    "summary": "For the game, Yejun picks Jamgidol, Noah picks Na-PLLI-Matfia, Bamby picks Triple Ppikkita, Eunho picks Chinese Food God, and Hamin picks School Lunch as nicknames",
+    "keywords": [
+     "nickname",
+     "Jamgidol",
+     "Triple Ppikkita",
+     "Chinese Food God"
+    ],
+    "queries": [
+     "PLAVE Black and White Alien nickname",
+     "Yejun Jamgidol"
+    ]
+   },
+   "tw": {
+    "summary": "為了黑白外星人遊戲，藝俊取名Jamgidol、諾亞是拿PLLI黑手黨、斑比是Triple Ppikkita、銀虎是中餐吃神、河玟是營養午餐",
+    "keywords": [
+     "綽號",
+     "Jamgidol",
+     "Triple Ppikkita",
+     "中餐吃神"
+    ],
+    "queries": [
+     "PLAVE 黑白外星人 綽號",
+     "藝俊 Jamgidol"
+    ]
+   }
+  },
+  {
+   "start": 4945,
+   "ko": "1라운드 연습게임에서 하민이 안대를 쓰고 카라멜 콘 땅콩을 맞히며 생존한다",
+   "ja": {
+    "summary": "1ラウンドの練習ゲームで、ハミンが目隠しをしてキャラメルコーンピーナッツを当てて生存する",
+    "keywords": [
+     "白黒宇宙人",
+     "1ラウンド",
+     "キャラメルコーンピーナッツ",
+     "生存"
+    ],
+    "queries": [
+     "ハミン キャラメルコーンピーナッツ",
+     "ハミン お菓子当て"
+    ]
+   },
+   "en": {
+    "summary": "In the Round 1 practice game, Hamin puts on a blindfold, correctly guesses Caramel Corn Peanut, and survives",
+    "keywords": [
+     "Black and White Alien",
+     "round 1",
+     "Caramel Corn Peanut",
+     "survive"
+    ],
+    "queries": [
+     "Hamin Caramel Corn Peanut",
+     "Hamin snack guess"
+    ]
+   },
+   "tw": {
+    "summary": "第一回合練習賽中，河玟戴上眼罩猜中焦糖玉米花生餅乾，成功存活",
+    "keywords": [
+     "黑白外星人",
+     "第一回合",
+     "焦糖玉米花生",
+     "存活"
+    ],
+    "queries": [
+     "河玟 焦糖玉米花生",
+     "河玟 猜餅乾"
+    ]
+   }
+  },
+  {
+   "start": 5164,
+   "ko": "밤비가 1라운드에서 콘초를 바나나킥으로 틀리자 노아가 매운 걸 잘 먹는 이유가 혀가 둔해서라고 놀린다",
+   "ja": {
+    "summary": "バンビが1ラウンドでコンチョをバナナキックと間違え、ノアに辛いものが平気なのは舌が鈍いからだとからかわれる",
+    "keywords": [
+     "コンチョ",
+     "バナナキック",
+     "舌",
+     "辛さ"
+    ],
+    "queries": [
+     "バンビ コンチョ 失敗",
+     "ノア バンビ 舌"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby misguesses Corncho as Banana Kick in Round 1, Noah teases him that he handles spicy food well because his tongue is numb",
+    "keywords": [
+     "Corncho",
+     "Banana Kick",
+     "numb tongue",
+     "spicy food"
+    ],
+    "queries": [
+     "Bamby Corncho wrong",
+     "Noah Bamby tongue"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在第一回合把Corncho猜錯成香蕉條，諾亞虧他很能吃辣是因為舌頭太遲鈍",
+    "keywords": [
+     "Corncho",
+     "香蕉條",
+     "舌頭麻痺",
+     "吃辣"
+    ],
+    "queries": [
+     "斑比 Corncho 猜錯",
+     "諾亞 斑比 舌頭"
+    ]
+   }
+  },
+  {
+   "start": 5311,
+   "ko": "노아가 자신의 혀가 날카롭다며 1라운드 스윙칩을 단번에 맞힌다",
+   "ja": {
+    "summary": "ノアが自分の舌は鋭いと自信を見せ、1ラウンドのスイングチップを一発で当てる",
+    "keywords": [
+     "スイングチップ",
+     "鋭い舌",
+     "正解",
+     "味覚"
+    ],
+    "queries": [
+     "ノア スイングチップ 正解",
+     "ノア 鋭い舌"
+    ]
+   },
+   "en": {
+    "summary": "Noah boasts that his tongue is sharp and gets Swing Chip right on the first try in Round 1",
+    "keywords": [
+     "Swing Chip",
+     "sharp tongue",
+     "correct answer",
+     "taste"
+    ],
+    "queries": [
+     "Noah Swing Chip correct",
+     "Noah sharp tongue"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞自誇舌頭很敏銳，在第一回合一口就猜中Swing Chip洋芋片",
+    "keywords": [
+     "Swing Chip",
+     "敏銳舌頭",
+     "答對",
+     "味覺"
+    ],
+    "queries": [
+     "諾亞 Swing Chip 答對",
+     "諾亞 舌頭"
+    ]
+   }
+  },
+  {
+   "start": 5346,
+   "ko": "예준이 1라운드에서 꿀꽈배기를 이븐하다며 맞히고 가루로 부서진 과자의 식감을 칭찬한다",
+   "ja": {
+    "summary": "イェジュンが1ラウンドでクルクァベギをイーブンだと当て、粉々に砕かれたお菓子の食感を褒める",
+    "keywords": [
+     "クルクァベギ",
+     "イーブン",
+     "正解",
+     "味覚"
+    ],
+    "queries": [
+     "イェジュン クルクァベギ 正解",
+     "イェジュン イーブン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun calls Honey Twist “even” and guesses it correctly in Round 1 while praising the texture of the crushed snack",
+    "keywords": [
+     "Honey Twist",
+     "even",
+     "correct answer",
+     "texture"
+    ],
+    "queries": [
+     "Yejun Honey Twist correct",
+     "Yejun even"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在第一回合說蜂蜜麻花捲很「均勻（even）」並答對，稱讚壓碎後餅乾的口感",
+    "keywords": [
+     "蜂蜜麻花捲",
+     "even",
+     "答對",
+     "味覺"
+    ],
+    "queries": [
+     "藝俊 蜂蜜麻花捲 答對",
+     "藝俊 even"
+    ]
+   }
+  },
+  {
+   "start": 5478,
+   "ko": "은호가 1라운드에서 바나나킥을 냄새만으로 이미 알았다며 빠르게 맞힌다",
+   "ja": {
+    "summary": "ウノが1ラウンドでバナナキックを匂いだけですでに分かったと言い、素早く当てる",
+    "keywords": [
+     "バナナキック",
+     "匂い",
+     "正解",
+     "味覚"
+    ],
+    "queries": [
+     "ウノ バナナキック 正解",
+     "ウノ 匂い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho quickly guesses Banana Kick in Round 1, claiming he already knew it just from the smell",
+    "keywords": [
+     "Banana Kick",
+     "smell",
+     "correct answer",
+     "palate"
+    ],
+    "queries": [
+     "Eunho Banana Kick correct",
+     "Eunho smell"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在第一回合光靠聞味道就知道是香蕉條，迅速答對",
+    "keywords": [
+     "香蕉條",
+     "味道",
+     "答對",
+     "美食家"
+    ],
+    "queries": [
+     "銀虎 香蕉條 答對",
+     "銀虎 聞味道"
+    ]
+   }
+  },
+  {
+   "start": 5691,
+   "ko": "2라운드에서 하민이 떡볶이 과자와 짱구를 외쳐 기본 재료 짱구를 맞히고 히든 재료는 양파링으로 공개된다",
+   "ja": {
+    "summary": "2ラウンドでハミンがトッポッキ菓子とチャングを叫んで基本材料のチャングを当て、隠し材料はヤンパリングと明かされる",
+    "keywords": [
+     "2ラウンド",
+     "チャング",
+     "ヤンパリング",
+     "隠し材料"
+    ],
+    "queries": [
+     "ハミン チャング 正解",
+     "ヤンパリング 隠し材料"
+    ]
+   },
+   "en": {
+    "summary": "In Round 2, Hamin guesses tteokbokki snack and Jjanggu, getting the base snack Jjanggu right, while the hidden ingredient is revealed to be Onion Rings",
+    "keywords": [
+     "round 2",
+     "Jjanggu",
+     "Onion Rings",
+     "hidden ingredient"
+    ],
+    "queries": [
+     "Hamin Jjanggu correct",
+     "Onion Rings hidden"
+    ]
+   },
+   "tw": {
+    "summary": "第二回合河玟喊出辣炒年糕餅乾和壯哥，猜中基礎材料壯哥，隱藏材料則揭曉是洋蔥圈",
+    "keywords": [
+     "第二回合",
+     "壯哥",
+     "洋蔥圈",
+     "隱藏材料"
+    ],
+    "queries": [
+     "河玟 壯哥 答對",
+     "洋蔥圈 隱藏材料"
+    ]
+   }
+  },
+  {
+   "start": 5944,
+   "ko": "밤비가 2라운드에서 자갈치와 꽃게랑을 외쳤다가 틀리고 감자깡을 맞히며 히든 재료는 오징어칩으로 밝혀진다",
+   "ja": {
+    "summary": "バンビが2ラウンドでチャガルチとコッケランを叫んで外し、カムジャカンを当てた後、隠し材料がイカチップと判明する",
+    "keywords": [
+     "2ラウンド",
+     "チャガルチ",
+     "カムジャカン",
+     "イカチップ"
+    ],
+    "queries": [
+     "バンビ チャガルチ コッケラン",
+     "バンビ カムジャカン"
+    ]
+   },
+   "en": {
+    "summary": "In Round 2, Bamby misses with Jagalchi and Kkokkerang before guessing Gamjakkang right, and the hidden ingredient turns out to be Squid Chips",
+    "keywords": [
+     "round 2",
+     "Jagalchi",
+     "Gamjakkang",
+     "Squid Chips"
+    ],
+    "queries": [
+     "Bamby Jagalchi Kkokkerang",
+     "Bamby Gamjakkang"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在第二回合喊出章魚餅和螃蟹餅乾猜錯後答對馬鈴薯條，隱藏材料則揭曉是魷魚片",
+    "keywords": [
+     "第二回合",
+     "章魚餅",
+     "馬鈴薯條",
+     "魷魚片"
+    ],
+    "queries": [
+     "斑比 章魚餅 螃蟹餅",
+     "斑比 馬鈴薯條"
+    ]
+   }
+  },
+  {
+   "start": 6120,
+   "ko": "노아가 2라운드에서 콘칩과 카라멜콘 땅콩을 외쳤다가 다이제와 콘칩이 정답으로 나오자 미래까지 걸며 억울해한다",
+   "ja": {
+    "summary": "ノアが2ラウンドでコーンチップとキャラメルコーンピーナッツと叫ぶが、正解がダイジェとコーンチップで悔しがる",
+    "keywords": [
+     "2ラウンド",
+     "ダイジェ",
+     "コーンチップ",
+     "悔しい"
+    ],
+    "queries": [
+     "ノア ダイジェ 悔しい",
+     "ノア コーンチップ ダイジェ"
+    ]
+   },
+   "en": {
+    "summary": "Noah guesses Corn Chip and Caramel Corn Peanut in Round 2, only to be devastated when the answer turns out to be Diget and Corn Chip",
+    "keywords": [
+     "round 2",
+     "Diget",
+     "Corn Chip",
+     "frustrated"
+    ],
+    "queries": [
+     "Noah Diget frustrated",
+     "Noah Corn Chip Diget"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在第二回合喊出玉米片和焦糖玉米花生，結果正確答案是Diget和玉米片，讓他超不甘心",
+    "keywords": [
+     "第二回合",
+     "Diget",
+     "玉米片",
+     "不甘心"
+    ],
+    "queries": [
+     "諾亞 Diget 不甘心",
+     "諾亞 玉米片 Diget"
+    ]
+   }
+  },
+  {
+   "start": 6429,
+   "ko": "밤비가 곱배기로 준 2라운드 과자에서 예준이 조리퐁을 맞히고 신맛이 나는 히든 재료 오감자를 아깝게 놓친다",
+   "ja": {
+    "summary": "バンビが大盛りで渡した2ラウンドのお菓子で、イェジュンがジョリポンを当て、酸味のある隠し材料オガムジャを惜しくも逃す",
+    "keywords": [
+     "2ラウンド",
+     "ジョリポン",
+     "オガムジャ",
+     "酸味"
+    ],
+    "queries": [
+     "イェジュン ジョリポン オガムジャ",
+     "イェジュン オガムジャ 酸味"
+    ]
+   },
+   "en": {
+    "summary": "From a huge spoonful Bamby gives him in Round 2, Yejun guesses Jolly Pong right but narrowly misses the sour hidden ingredient, O-Gamja",
+    "keywords": [
+     "round 2",
+     "Jolly Pong",
+     "O-Gamja",
+     "sour"
+    ],
+    "queries": [
+     "Yejun Jolly Pong O-Gamja",
+     "Yejun O-Gamja sour"
+    ]
+   },
+   "tw": {
+    "summary": "在斑比給的一大匙第二回合餅乾中，藝俊猜中了爆米花Jolly Pong，卻可惜錯過帶點酸味的隱藏材料O-Gamja",
+    "keywords": [
+     "第二回合",
+     "Jolly Pong",
+     "O-Gamja",
+     "酸味"
+    ],
+    "queries": [
+     "藝俊 Jolly Pong O-Gamja",
+     "藝俊 O-Gamja 酸味"
+    ]
+   }
+  },
+  {
+   "start": 6650,
+   "ko": "2라운드에서 은호가 콘초와 땅콩을 외쳤으나 정답은 새우깡과 칸초로 밝혀진다",
+   "ja": {
+    "summary": "2ラウンドでウノがコンチョとピーナッツと叫ぶが、正解はセウカンとカンチョだと判明する",
+    "keywords": [
+     "2ラウンド",
+     "セウカン",
+     "カンチョ",
+     "脱落"
+    ],
+    "queries": [
+     "ウノ セウカン カンチョ",
+     "ノア カンチョ 組み合わせ"
+    ]
+   },
+   "en": {
+    "summary": "In Round 2, Eunho guesses Corncho and peanut, but the correct answers are revealed to be Saeukkang and Kancho",
+    "keywords": [
+     "round 2",
+     "Saeukkang",
+     "Kancho",
+     "eliminated"
+    ],
+    "queries": [
+     "Eunho Saeukkang Kancho",
+     "Noah Kancho mix"
+    ]
+   },
+   "tw": {
+    "summary": "第二回合銀虎喊出Corncho和花生，結果正確答案揭曉是蝦味先和Kancho巧克力餅乾",
+    "keywords": [
+     "第二回合",
+     "蝦味先",
+     "Kancho",
+     "淘汰"
+    ],
+    "queries": [
+     "銀虎 蝦味先 Kancho",
+     "諾亞 Kancho 組合"
+    ]
+   }
+  },
+  {
+   "start": 7802,
+   "ko": "다섯 명이 동시에 먹은 3스타 최종 라운드의 정답이 카라멜콘 땅콩, 스윙칩, 알새우칩으로 공개된다",
+   "ja": {
+    "summary": "5人が同時に食べた3つ星最終ラウンドの正解が、キャラメルコーンピーナッツ、スイングチップ、アルセウチップと発表される",
+    "keywords": [
+     "3つ星",
+     "アルセウチップ",
+     "スイングチップ",
+     "キャラメルコーンピーナッツ"
+    ],
+    "queries": [
+     "PLAVE 3つ星 正解",
+     "ウノ 白黒宇宙人"
+    ]
+   },
+   "en": {
+    "summary": "The answers for the final 3-star round, which all five ate simultaneously, are revealed to be Caramel Corn Peanut, Swing Chip, and Alseuchip",
+    "keywords": [
+     "3-star",
+     "Alseuchip",
+     "Swing Chip",
+     "Caramel Corn Peanut"
+    ],
+    "queries": [
+     "PLAVE 3-star answer",
+     "Eunho Black and White Alien"
+    ]
+   },
+   "tw": {
+    "summary": "五人同時試吃的三星最終回合答案揭曉，分別是焦糖玉米花生、Swing Chip和厚切蝦片",
+    "keywords": [
+     "三星",
+     "厚切蝦片",
+     "Swing Chip",
+     "焦糖玉米花生"
+    ],
+    "queries": [
+     "PLAVE 三星 答案",
+     "銀虎 黑白外星人"
+    ]
+   }
+  },
+  {
+   "start": 7970,
+   "ko": "밤비가 제일 안 좋아하는 알새우칩을 맞혀 0개를 면하고 예준은 봉구가 다 틀렸어야 놀리는데라며 아쉬워한다",
+   "ja": {
+    "summary": "バンビが一番苦手なアルセウチップを当てて0個を免れ、イェジュンはボングが全問外せばからかえたのにと残念がる",
+    "keywords": [
+     "アルセウチップ",
+     "ボング",
+     "好きなお菓子",
+     "からかい"
+    ],
+    "queries": [
+     "バンビ アルセウチップ 正解",
+     "イェジュン ボング からかい"
+    ]
+   },
+   "en": {
+    "summary": "Bamby avoids getting zero points by guessing his least favorite snack, Alseuchip, while Yejun wishes Bonggu had missed everything so he could tease him",
+    "keywords": [
+     "Alseuchip",
+     "Bonggu",
+     "least favorite",
+     "tease"
+    ],
+    "queries": [
+     "Bamby Alseuchip correct",
+     "Yejun Bonggu tease"
+    ]
+   },
+   "tw": {
+    "summary": "斑比猜中自己最不喜歡的厚切蝦片免於掛蛋，藝俊則惋惜地說如果Bonggu全錯就能虧他了",
+    "keywords": [
+     "厚切蝦片",
+     "Bonggu",
+     "最討厭",
+     "開玩笑"
+    ],
+    "queries": [
+     "斑比 厚切蝦片 答對",
+     "藝俊 Bonggu 開玩笑"
+    ]
+   }
+  },
+  {
+   "start": 8084,
+   "ko": "엔딩곡을 고르다 노아가 다이제를 말했으면 달랐을까라며 플레이브의 달랐을까를 선곡한다",
+   "ja": {
+    "summary": "エンディング曲を選ぶ中、ノアがダイジェと言っていれば違ったかなと語り、PLAVEの「What If」を選曲する",
+    "keywords": [
+     "What If",
+     "ダイジェ",
+     "エンディング曲",
+     "選曲"
+    ],
+    "queries": [
+     "PLAVE What If 選曲",
+     "ノア ダイジェ What If"
+    ]
+   },
+   "en": {
+    "summary": "Choosing the ending song, Noah wonders if things would have been different if he said Diget, picking PLAVE’s “What If”",
+    "keywords": [
+     "What If",
+     "Diget",
+     "ending song",
+     "song pick"
+    ],
+    "queries": [
+     "PLAVE What If pick",
+     "Noah Diget What If"
+    ]
+   },
+   "tw": {
+    "summary": "選擇片尾曲時，諾亞說要是剛剛喊了Diget結果會不會不同，於是選了PLAVE的〈What If〉",
+    "keywords": [
+     "What If",
+     "Diget",
+     "片尾曲",
+     "選歌"
+    ],
+    "queries": [
+     "PLAVE What If 選歌",
+     "諾亞 Diget What If"
+    ]
+   }
+  },
+  {
+   "start": 8180,
+   "ko": "멤버들이 다음에 만나면 라면 스프, 소스, 우유 브랜드, 제로 음료 맞추기 게임을 해보자며 방송을 마무리한다",
+   "ja": {
+    "summary": "メンバーが次に会ったらラーメンスープ、ソース、牛乳ブランド、ゼロ飲料当てゲームをしようと話して配信を終える",
+    "keywords": [
+     "ラーメンスープ",
+     "ゼロ飲料",
+     "牛乳",
+     "次のゲーム"
+    ],
+    "queries": [
+     "PLAVE ラーメンスープ",
+     "PLAVE ゼロ飲料"
+    ]
+   },
+   "en": {
+    "summary": "The members wrap up the broadcast by suggesting ramen soup powder, sauce, milk brand, and zero-sugar drink guessing games for next time",
+    "keywords": [
+     "ramen soup powder",
+     "zero drink",
+     "milk",
+     "next game"
+    ],
+    "queries": [
+     "PLAVE ramen soup game",
+     "PLAVE zero drink"
+    ]
+   },
+   "tw": {
+    "summary": "成員們約好下次見面要玩猜泡麵調味粉、醬料、牛奶品牌和零卡飲料的遊戲後結束直播",
+    "keywords": [
+     "泡麵調味粉",
+     "零卡飲料",
+     "牛奶",
+     "下次遊戲"
+    ],
+    "queries": [
+     "PLAVE 泡麵調味粉",
+     "PLAVE 零卡飲料"
+    ]
+   }
   }
  ]
 }

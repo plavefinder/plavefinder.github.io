@@ -1,0 +1,1970 @@
+{
+ "videoId": "_JtHxSqhqsg",
+ "date": "2024-02-19",
+ "episodes": [
+  {
+   "start": 64,
+   "ko": "방송이 시작된 줄 모르고 버블을 보내다가 렉 때문에 타자가 느린 노아를 하민이 놀린다",
+   "ja": {
+    "summary": "配信が始まったことに気づかずBubbleを送り続け、ラグでタイピングが遅くなったノアをハミンがからかう",
+    "keywords": [
+     "Bubble",
+     "ラグ",
+     "タイピング",
+     "遅刻"
+    ],
+    "queries": [
+     "ノア Bubble ラグ",
+     "ハミン タイピング"
+    ]
+   },
+   "en": {
+    "summary": "Noah keeps sending Bubble messages unaware that the livestream has begun, and Hamin teases him about his typing slowing down because of lag",
+    "keywords": [
+     "Bubble",
+     "lag",
+     "typing",
+     "late arrival"
+    ],
+    "queries": [
+     "Noah Bubble lag",
+     "Hamin typing speed"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞沒發現直播已開始，還在傳Bubble訊息，河玟笑他因為延遲而打字很慢",
+    "keywords": [
+     "Bubble",
+     "延遲",
+     "打字",
+     "遲到"
+    ],
+    "queries": [
+     "諾亞 Bubble 延遲",
+     "河玟 打字"
+    ]
+   }
+  },
+  {
+   "start": 148,
+   "ko": "은호가 쓴 안경을 두고 노아가 알이 없는 것 같다고 의심하자 은호가 특별 렌즈라고 우긴다",
+   "ja": {
+    "summary": "ウノの眼鏡にレンズが入っていないのではとノアが疑うと、ウノは特殊なレンズを使っているのだと言い張る",
+    "keywords": [
+     "眼鏡",
+     "ブルーライト",
+     "特殊レンズ"
+    ],
+    "queries": [
+     "ウノ 眼鏡 レンズ",
+     "ノア レンズなし"
+    ]
+   },
+   "en": {
+    "summary": "Noah suspects that Eunho’s glasses have no lenses in them, but Eunho insists that they are fitted with special lenses",
+    "keywords": [
+     "glasses",
+     "blue light",
+     "special lenses"
+    ],
+    "queries": [
+     "Eunho glasses lenses",
+     "Noah lensless glasses"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞懷疑銀虎戴的眼鏡沒有鏡片，銀虎卻堅稱自己使用的是特殊鏡片",
+    "keywords": [
+     "眼鏡",
+     "藍光",
+     "特殊鏡片"
+    ],
+    "queries": [
+     "銀虎 眼鏡 鏡片",
+     "諾亞 無鏡片"
+    ]
+   }
+  },
+  {
+   "start": 178,
+   "ko": "하민이 테라의 비전 기술을 언급하자 노아와 은호가 마블 캐릭터 비전과 헷갈리며 능청을 떤다",
+   "ja": {
+    "summary": "ハミンがテラのビジョン技術に言及すると、ノアとウノはマーベル作品のヴィジョンと勘違いしてとぼける",
+    "keywords": [
+     "ビジョン技術",
+     "ヴィジョン",
+     "サノス",
+     "テラ"
+    ],
+    "queries": [
+     "ハミン テラ ビジョン技術",
+     "ノア ウノ サノス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin mentions Terra’s vision technology, prompting Noah and Eunho to jokingly confuse it with the Marvel character Vision who fought Thanos",
+    "keywords": [
+     "vision technology",
+     "Marvel Vision",
+     "Thanos",
+     "Terra"
+    ],
+    "queries": [
+     "Hamin Terra vision technology",
+     "Noah Eunho Thanos"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提到Terra的視覺技術，諾亞和銀虎故意裝傻，將它與漫威角色幻視搞混",
+    "keywords": [
+     "視覺技術",
+     "幻視",
+     "薩諾斯",
+     "Terra"
+    ],
+    "queries": [
+     "河玟 Terra 視覺技術",
+     "諾亞 銀虎 薩諾斯"
+    ]
+   }
+  },
+  {
+   "start": 253,
+   "ko": "운전 이야기를 꺼낸 은호가 휠 긁힐까 봐 걱정하자 노아가 아스테룸에서는 마법으로 고친다고 한다",
+   "ja": {
+    "summary": "運転の話でウノが車のホイールに傷が付くのを心配すると、ノアはアステルムなら魔法で直せると話す",
+    "keywords": [
+     "運転",
+     "ホイールの傷",
+     "魔法修理",
+     "アステルム"
+    ],
+    "queries": [
+     "ウノ ホイールの傷",
+     "ノア 魔法修理"
+    ]
+   },
+   "en": {
+    "summary": "Eunho brings up driving and worries about scratching his wheels, but Noah claims that such damage can be repaired magically in Asterum",
+    "keywords": [
+     "driving",
+     "scratched wheels",
+     "magical repair",
+     "Asterum"
+    ],
+    "queries": [
+     "Eunho scratched wheels",
+     "Noah magical repair"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎聊起開車時擔心刮傷輪圈，諾亞便說在Asterum可以用魔法修理",
+    "keywords": [
+     "開車",
+     "輪圈刮傷",
+     "魔法修理",
+     "Asterum"
+    ],
+    "queries": [
+     "銀虎 輪圈刮傷",
+     "諾亞 魔法修理"
+    ]
+   }
+  },
+  {
+   "start": 336,
+   "ko": "노아가 찌그러진 차는 뚫어뽕으로 펴면 된다고 하고 필요하면 파카를 시켜 테라에서 구해 오겠다고 한다",
+   "ja": {
+    "summary": "ノアがへこんだ車はラバーカップで直せると説明し、必要ならパカに頼んでテラから取ってきてもらうと言う",
+    "keywords": [
+     "車のへこみ",
+     "ラバーカップ",
+     "パカ",
+     "テラ"
+    ],
+    "queries": [
+     "ノア ラバーカップ 車",
+     "ノア パカ テラ"
+    ]
+   },
+   "en": {
+    "summary": "Noah says a car dent can be pulled out using a plunger and offers to send Paka to Terra to fetch one if needed",
+    "keywords": [
+     "car dent",
+     "plunger",
+     "Paka",
+     "Terra"
+    ],
+    "queries": [
+     "Noah plunger car repair",
+     "Noah Paka Terra"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說車子的凹痕可以用吸盤式通馬桶器修好，需要的話就叫Paka去Terra拿一個回來",
+    "keywords": [
+     "車子凹痕",
+     "通馬桶器",
+     "Paka",
+     "Terra"
+    ],
+    "queries": [
+     "諾亞 通馬桶器 修車",
+     "諾亞 Paka Terra"
+    ]
+   }
+  },
+  {
+   "start": 455,
+   "ko": "은호가 한터 뮤지엄 어워즈에서 플리 함성소리에 놀랐다며 Virtual Artist 특별상 수상 소감을 전한다",
+   "ja": {
+    "summary": "ウノがHanteo Music AwardsでのPLLIの大歓声に驚いたと語り、Virtual Artist部門特別賞の受賞感想を伝える",
+    "keywords": [
+     "Hanteo Music Awards",
+     "Virtual Artist",
+     "特別賞",
+     "大歓声"
+    ],
+    "queries": [
+     "ウノ Virtual Artist 特別賞",
+     "ウノ Hanteo Music Awards"
+    ]
+   },
+   "en": {
+    "summary": "Eunho recalls being astonished by PLLI’s cheers at the Hanteo Music Awards and shares his feelings about receiving the Virtual Artist special award",
+    "keywords": [
+     "Hanteo Music Awards",
+     "Virtual Artist",
+     "special award",
+     "fan cheers"
+    ],
+    "queries": [
+     "Eunho Virtual Artist special award",
+     "Eunho Hanteo Music Awards"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說在Hanteo Music Awards聽到PLLI熱烈歡呼，並分享獲Virtual Artist特別獎的感言",
+    "keywords": [
+     "Hanteo Music Awards",
+     "Virtual Artist",
+     "特別獎",
+     "粉絲歡呼"
+    ],
+    "queries": [
+     "銀虎 Virtual Artist 特別獎",
+     "銀虎 Hanteo Music Awards"
+    ]
+   }
+  },
+  {
+   "start": 536,
+   "ko": "하민이 응원법 이야기를 꺼내자 은호와 노아가 별명을 넣어 바꾼 어려운 버전 응원법을 만든다",
+   "ja": {
+    "summary": "ハミンが掛け声の話を持ち出すと、ウノとノアがメンバーのあだ名を盛り込んだ難易度の高い掛け声を作る",
+    "keywords": [
+     "掛け声",
+     "ナムじいさん",
+     "シルバーホ",
+     "涙"
+    ],
+    "queries": [
+     "ハミン 掛け声",
+     "ノア ウノ あだ名 掛け声"
+    ]
+   },
+   "en": {
+    "summary": "Hamin brings up fan chants, and Eunho and Noah invent a more difficult version featuring the members' nicknames and tricky timing",
+    "keywords": [
+     "fan chant",
+     "Grandpa Nam",
+     "Silverho",
+     "difficult rhythm"
+    ],
+    "queries": [
+     "Hamin fan chant",
+     "Noah Eunho nickname chant"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提到應援口號，銀虎和諾亞便加入成員綽號，創造了一套難度更高的應援版本",
+    "keywords": [
+     "應援口號",
+     "南爺爺",
+     "Silverho",
+     "高難度節奏"
+    ],
+    "queries": [
+     "河玟 應援口號",
+     "諾亞 銀虎 綽號應援"
+    ]
+   }
+  },
+  {
+   "start": 707,
+   "ko": "컨셉 포토를 보던 노아가 벨트를 두 개 맨 이유를 묻고 장갑 재질을 두고 멤버들이 이야기를 나눈다",
+   "ja": {
+    "summary": "コンセプトフォトを見ていたノアがベルトを2本も着けた理由を尋ね、メンバーたちが手袋の素材について語り合う",
+    "keywords": [
+     "コンセプトフォト",
+     "ベルト2本",
+     "スエード",
+     "ゴム手袋"
+    ],
+    "queries": [
+     "ノア ベルト2本",
+     "ウノ 手袋 素材"
+    ]
+   },
+   "en": {
+    "summary": "While looking through concept photos, Noah wonders why two belts were worn, and the members discuss the material used for the gloves",
+    "keywords": [
+     "concept photo",
+     "two belts",
+     "suede",
+     "rubber gloves"
+    ],
+    "queries": [
+     "Noah two belts",
+     "Eunho glove material"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞看概念照時納悶為何繫了兩條皮帶，成員們接著討論手套是什麼材質",
+    "keywords": [
+     "概念照",
+     "兩條皮帶",
+     "麂皮",
+     "橡膠手套"
+    ],
+    "queries": [
+     "諾亞 兩條皮帶",
+     "銀虎 手套材質"
+    ]
+   }
+  },
+  {
+   "start": 826,
+   "ko": "나침반을 든 자신의 컨셉 포토를 보던 노아가 복압 벨트와 초커를 두고 설명하며 웃음을 준다",
+   "ja": {
+    "summary": "コンパスを持った自身のコンセプトフォトを眺めるノアが、腹圧ベルトとチョーカーについて説明して笑わせる",
+    "keywords": [
+     "コンセプトフォト",
+     "コンパス",
+     "腹圧ベルト",
+     "チョーカー"
+    ],
+    "queries": [
+     "ノア コンセプトフォト コンパス",
+     "ノア 腹圧ベルト"
+    ]
+   },
+   "en": {
+    "summary": "Noah examines his concept photo featuring a compass and amuses the members with his explanations of the lifting belt and choker",
+    "keywords": [
+     "concept photo",
+     "compass",
+     "lifting belt",
+     "choker"
+    ],
+    "queries": [
+     "Noah concept photo compass",
+     "Noah lifting belt choker"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞端詳自己拿指南針的概念照，解說腹壓腰帶和頸鍊的造型，逗得大家發笑",
+    "keywords": [
+     "概念照",
+     "指南針",
+     "腹壓腰帶",
+     "頸鍊"
+    ],
+    "queries": [
+     "諾亞 概念照 指南針",
+     "諾亞 腹壓腰帶"
+    ]
+   }
+  },
+  {
+   "start": 929,
+   "ko": "은호가 장갑 안 낀 노아를 섹시하다고 하자 노아가 쇄골에 비를 모아 마신다고 너스레를 떤다",
+   "ja": {
+    "summary": "手袋をしていないノアがセクシーだとウノが褒めると、ノアは鎖骨に雨水をためて飲むのだととぼける",
+    "keywords": [
+     "鎖骨",
+     "雨水",
+     "手袋",
+     "アステルム"
+    ],
+    "queries": [
+     "ノア 鎖骨 雨水",
+     "ウノ ノア 手袋"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls Noah sexy for not wearing gloves, and Noah jokes that he collects rainwater in his collarbone and drinks it",
+    "keywords": [
+     "collarbone",
+     "rainwater",
+     "gloves",
+     "Asterum"
+    ],
+    "queries": [
+     "Noah collarbone rainwater",
+     "Eunho Noah gloves"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎稱讚沒戴手套的諾亞很性感，諾亞則一本正經地說自己會在鎖骨積雨水來喝",
+    "keywords": [
+     "鎖骨",
+     "雨水",
+     "手套",
+     "Asterum"
+    ],
+    "queries": [
+     "諾亞 鎖骨 雨水",
+     "銀虎 諾亞 手套"
+    ]
+   }
+  },
+  {
+   "start": 987,
+   "ko": "단체 포토를 보던 노아와 은호가 예준이 제일 잘 나왔다며 머리에 무스를 바른 비밀을 폭로한다",
+   "ja": {
+    "summary": "集合写真を見たノアとウノがイェジュンが一番よく撮れていると褒め、髪にムースを塗っている秘密を暴露する",
+    "keywords": [
+     "集合写真",
+     "ヘアムース",
+     "ヘアセット",
+     "肩"
+    ],
+    "queries": [
+     "イェジュン 集合写真 ヘアムース",
+     "ノア ウノ 髪の秘密"
+    ]
+   },
+   "en": {
+    "summary": "Looking at a group photo, Noah and Eunho say Yejun looks the best and reveal his secret of styling his hair with mousse",
+    "keywords": [
+     "group photo",
+     "hair mousse",
+     "hair styling",
+     "shoulders"
+    ],
+    "queries": [
+     "Yejun group photo hair mousse",
+     "Noah Eunho hair secret"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎看團體照時稱讚藝俊拍得最好，還爆料他會在頭髮上抹慕斯的秘密",
+    "keywords": [
+     "團體照",
+     "頭髮慕斯",
+     "髮型整理",
+     "肩膀"
+    ],
+    "queries": [
+     "藝俊 團體照 慕斯",
+     "諾亞 銀虎 髮型秘密"
+    ]
+   }
+  },
+  {
+   "start": 1082,
+   "ko": "최애 단체 포토라며 좋아하던 노아가 은호의 치명적인 표정을 보고 정차 중 포즈냐고 놀린다",
+   "ja": {
+    "summary": "お気に入りの集合写真だと喜んでいたノアがウノの色気のある表情に注目し、停車中のポーズなのかとからかう",
+    "keywords": [
+     "集合写真",
+     "セクシーな表情",
+     "停車",
+     "運転"
+    ],
+    "queries": [
+     "ノア お気に入り集合写真",
+     "ウノ 停車ポーズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah admires his favorite group photo and teases Eunho about his smoldering expression, asking whether it is his pose while stopped in a car",
+    "keywords": [
+     "group photo",
+     "smoldering expression",
+     "stopped car",
+     "driving"
+    ],
+    "queries": [
+     "Noah favorite group photo",
+     "Eunho stopped car pose"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞開心地說這是最喜歡的團體照，看見銀虎魅惑的表情後，笑問是不是停車時的姿勢",
+    "keywords": [
+     "團體照",
+     "魅惑表情",
+     "停車",
+     "開車"
+    ],
+    "queries": [
+     "諾亞 最愛團體照",
+     "銀虎 停車姿勢"
+    ]
+   }
+  },
+  {
+   "start": 1185,
+   "ko": "18종 면허를 가진 은호가 파카의 성질 때문에 파카면허 시험에서 떨어졌던 일화를 털어놓는다",
+   "ja": {
+    "summary": "18種類の免許を持つウノが、気性の荒いパカを扱う免許試験に落ちてしまったエピソードを打ち明ける",
+    "keywords": [
+     "18種類の免許",
+     "パカ免許",
+     "受け身",
+     "不合格"
+    ],
+    "queries": [
+     "ウノ 18種類の免許",
+     "ウノ パカ免許 不合格"
+    ]
+   },
+   "en": {
+    "summary": "Eunho, who holds 18 kinds of licenses, reveals that he failed the Paka licensing test because of Paka’s difficult temperament",
+    "keywords": [
+     "18 licenses",
+     "Paka license",
+     "breakfall",
+     "failed test"
+    ],
+    "queries": [
+     "Eunho 18 licenses",
+     "Eunho Paka license failure"
+    ]
+   },
+   "tw": {
+    "summary": "持有18種駕照的銀虎透露，因為Paka脾氣很難應付，他曾經沒通過Paka駕照考試",
+    "keywords": [
+     "18種駕照",
+     "Paka駕照",
+     "受身",
+     "考試落榜"
+    ],
+    "queries": [
+     "銀虎 18種駕照",
+     "銀虎 Paka駕照"
+    ]
+   }
+  },
+  {
+   "start": 1263,
+   "ko": "노아가 사진 속 무릎이 빛난다며 자랑하고 안전벨트 대신 마법 결계와 시각 포기 패션을 언급한다",
+   "ja": {
+    "summary": "ノアが写真で膝が光っていると自慢し、シートベルト代わりの魔法の結界や片目を隠す視覚放棄ファッションを語る",
+    "keywords": [
+     "光る膝",
+     "魔法ベルト",
+     "魔法の結界",
+     "視覚放棄ファッション"
+    ],
+    "queries": [
+     "ノア 光る膝",
+     "ノア 魔法ベルト 視覚放棄"
+    ]
+   },
+   "en": {
+    "summary": "Noah boasts that his knees shine in the photo, describing the magical barrier used instead of seat belts and his vision-sacrificing fashion",
+    "keywords": [
+     "shining knees",
+     "magic seat belt",
+     "magical barrier",
+     "vision-sacrificing fashion"
+    ],
+    "queries": [
+     "Noah shining knees",
+     "Noah magic seat belt"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞自豪地說照片裡膝蓋在發光，還聊到代替安全帶的魔法結界，以及遮住單眼的放棄視覺時尚",
+    "keywords": [
+     "發光膝蓋",
+     "魔法安全帶",
+     "魔法結界",
+     "放棄視覺時尚"
+    ],
+    "queries": [
+     "諾亞 發光膝蓋",
+     "諾亞 魔法安全帶"
+    ]
+   }
+  },
+  {
+   "start": 1367,
+   "ko": "예준의 물만두 표정을 본 뒤 노아가 하민의 머리가 가운데로 모이는 이유를 궁금해하고 은호가 오토바이를 권한다",
+   "ja": {
+    "summary": "イェジュンの水餃子のような表情を見た後、ノアがハミンの髪が中央に集まる理由を尋ね、ウノがバイクを勧める",
+    "keywords": [
+     "水餃子の表情",
+     "髪の生え方",
+     "ヘアスタイル",
+     "バイク"
+    ],
+    "queries": [
+     "イェジュン 水餃子の表情",
+     "ハミン 髪型 バイク"
+    ]
+   },
+   "en": {
+    "summary": "After noticing Yejun’s dumpling-like expression, Noah asks why Hamin’s hair gathers in the middle, and Eunho suggests he ride a motorcycle",
+    "keywords": [
+     "dumpling expression",
+     "hair growth",
+     "hairstyle",
+     "motorcycle"
+    ],
+    "queries": [
+     "Yejun dumpling expression",
+     "Hamin hairstyle motorcycle"
+    ]
+   },
+   "tw": {
+    "summary": "看了藝俊像水餃般的表情後，諾亞好奇河玟的頭髮為何集中在中央，銀虎則推薦他騎機車",
+    "keywords": [
+     "水餃表情",
+     "頭髮生長方向",
+     "髮型",
+     "機車"
+    ],
+    "queries": [
+     "藝俊 水餃表情",
+     "河玟 髮型 機車"
+    ]
+   }
+  },
+  {
+   "start": 1490,
+   "ko": "밤비의 컨셉 포토를 보며 은호가 자동차에 걸터앉지 말라고 잔소리하자 노아가 잘 나왔으니 용서한다고 한다",
+   "ja": {
+    "summary": "バンビのコンセプトフォトを見てウノが車に腰掛けるなと小言を言うと、ノアは格好よく撮れたので許すと返す",
+    "keywords": [
+     "コンセプトフォト",
+     "車に腰掛ける",
+     "ゴーグル",
+     "代表"
+    ],
+    "queries": [
+     "バンビ 車に腰掛ける",
+     "ウノ ノア コンセプトフォト"
+    ]
+   },
+   "en": {
+    "summary": "Looking at Bamby’s concept photo, Eunho scolds him for sitting on the car, but Noah forgives him because the photo looks good",
+    "keywords": [
+     "concept photo",
+     "sitting on car",
+     "goggles",
+     "CEO"
+    ],
+    "queries": [
+     "Bamby sitting on car",
+     "Eunho Noah concept photo"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎看斑比的概念照時碎念不要坐在車上，諾亞則說照片拍得很好，就原諒他吧",
+    "keywords": [
+     "概念照",
+     "坐在車上",
+     "護目鏡",
+     "代表"
+    ],
+    "queries": [
+     "斑比 坐車上",
+     "銀虎 諾亞 概念照"
+    ]
+   }
+  },
+  {
+   "start": 1583,
+   "ko": "은호가 밤비 말투 성대모사를 선보이고 하민이 예준 성대모사를 하자 노아가 할매 같다고 놀린다",
+   "ja": {
+    "summary": "ウノがバンビの口調のモノマネを披露し、続いてハミンがイェジュンのモノマネをするとノアがおばあさんみたいだとからかう",
+    "keywords": [
+     "モノマネ",
+     "口調",
+     "おばあさん"
+    ],
+    "queries": [
+     "ウノ バンビ モノマネ",
+     "ハミン イェジュン おばあさん"
+    ]
+   },
+   "en": {
+    "summary": "Eunho imitates Bamby’s way of speaking, followed by Hamin doing an impression of Yejun, which Noah teases sounds like an old lady",
+    "keywords": [
+     "voice impressions",
+     "speech mannerisms",
+     "grandma"
+    ],
+    "queries": [
+     "Eunho Bamby impression",
+     "Hamin Yejun grandma"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎模仿斑比說話的語氣，河玟也模仿藝俊，諾亞聽了便笑他像老奶奶",
+    "keywords": [
+     "模仿聲音",
+     "說話語氣",
+     "老奶奶"
+    ],
+    "queries": [
+     "銀虎 斑比 模仿",
+     "河玟 藝俊 老奶奶"
+    ]
+   }
+  },
+  {
+   "start": 1648,
+   "ko": "하민이 우울해서 빵 샀다는 상황극을 던지자 노아와 은호가 F와 T의 반응을 오가며 티격태격한다",
+   "ja": {
+    "summary": "ハミンが落ち込んでパンを買ったという設定を出し、ノアとウノはMBTIのFとTの反応を行き来しながら言い争う",
+    "keywords": [
+     "MBTI",
+     "落ち込んでパンを買った",
+     "FとT",
+     "即興劇"
+    ],
+    "queries": [
+     "ハミン 落ち込んでパン",
+     "ノア ウノ MBTI F T"
+    ]
+   },
+   "en": {
+    "summary": "Hamin poses the scenario of buying bread because he felt down, and Noah and Eunho bicker while switching between MBTI F and T responses",
+    "keywords": [
+     "MBTI",
+     "bought bread because sad",
+     "F versus T",
+     "roleplay"
+    ],
+    "queries": [
+     "Hamin sad bought bread",
+     "Noah Eunho MBTI F T"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提出「心情不好所以買了麵包」的情境，諾亞和銀虎在MBTI的F與T反應之間來回拌嘴",
+    "keywords": [
+     "MBTI",
+     "心情不好買麵包",
+     "F與T",
+     "情境演出"
+    ],
+    "queries": [
+     "河玟 心情不好買麵包",
+     "諾亞 銀虎 MBTI F T"
+    ]
+   }
+  },
+  {
+   "start": 1864,
+   "ko": "은호가 노아는 빵 샀다고 하면 적립했냐고 물을 것 같다며 놀리고 노아가 알뜰한 면모를 강조한다",
+   "ja": {
+    "summary": "パンを買ったと聞けばノアはポイントを貯めたか聞きそうだとウノがからかい、ノアは節約家ぶりをアピールする",
+    "keywords": [
+     "ポイント",
+     "ポイント還元",
+     "節約",
+     "MBTI"
+    ],
+    "queries": [
+     "ウノ ノア ポイント",
+     "ノア 節約"
+    ]
+   },
+   "en": {
+    "summary": "Eunho teases that Noah would ask whether he earned loyalty points after buying bread, and Noah emphasizes how thrifty he is",
+    "keywords": [
+     "loyalty points",
+     "point accumulation",
+     "frugality",
+     "MBTI"
+    ],
+    "queries": [
+     "Eunho Noah loyalty points",
+     "Noah frugality"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎笑說諾亞聽到有人買麵包，肯定會先問有沒有集點，諾亞則強調自己很節省",
+    "keywords": [
+     "集點",
+     "會員點數",
+     "節省",
+     "MBTI"
+    ],
+    "queries": [
+     "銀虎 諾亞 集點",
+     "諾亞 節省"
+    ]
+   }
+  },
+  {
+   "start": 1946,
+   "ko": "은호가 예준을 소분쟁이라고 부르자 노아가 소금쟁이로 잘못 듣고 음식 안 남기는 습관을 말한다",
+   "ja": {
+    "summary": "ウノがイェジュンを小分け好きと呼ぶと、ノアはアメンボと聞き間違え、食べ物を残さない自身の習慣を話す",
+    "keywords": [
+     "小分け",
+     "アメンボ",
+     "聞き間違い",
+     "食品ロス"
+    ],
+    "queries": [
+     "ウノ イェジュン 小分け",
+     "ノア 食べ残し"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls Yejun a portioning enthusiast, Noah mishears it as “water strider,” and then discusses his habit of not wasting food",
+    "keywords": [
+     "food portioning",
+     "water strider",
+     "misheard word",
+     "food waste"
+    ],
+    "queries": [
+     "Eunho Yejun food portioning",
+     "Noah food waste"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說藝俊是分裝狂，諾亞卻聽成水黽，接著聊起自己不浪費食物、不剩飯菜的習慣",
+    "keywords": [
+     "食物分裝",
+     "水黽",
+     "聽錯",
+     "食物浪費"
+    ],
+    "queries": [
+     "銀虎 藝俊 食物分裝",
+     "諾亞 不浪費食物"
+    ]
+   }
+  },
+  {
+   "start": 2050,
+   "ko": "멤버들의 식사 스타일을 이야기하며 밤비는 허세가 있고 노아는 느린 반면 은호와 예준은 빨리 먹는다고 한다",
+   "ja": {
+    "summary": "メンバーの食事スタイルを語る中、バンビは格好をつけ、ノアは食べるのが遅く、ウノとイェジュンは速いと話す",
+    "keywords": [
+     "食べる速さ",
+     "格好つけ",
+     "三角おにぎり",
+     "箸"
+    ],
+    "queries": [
+     "バンビ 三角おにぎり",
+     "ノア ウノ 食べる速さ"
+    ]
+   },
+   "en": {
+    "summary": "The members compare eating habits: Bamby likes showing off, Noah eats slowly, while Eunho and Yejun tend to finish their meals quickly",
+    "keywords": [
+     "eating speed",
+     "showing off",
+     "triangular rice ball",
+     "chopsticks"
+    ],
+    "queries": [
+     "Bamby triangular rice ball",
+     "Noah Eunho eating speed"
+    ]
+   },
+   "tw": {
+    "summary": "成員們比較吃飯方式，斑比愛耍帥、諾亞吃得慢，銀虎和藝俊則吃得很快",
+    "keywords": [
+     "吃飯速度",
+     "耍帥",
+     "三角飯糰",
+     "筷子"
+    ],
+    "queries": [
+     "斑比 三角飯糰",
+     "諾亞 銀虎 吃飯速度"
+    ]
+   }
+  },
+  {
+   "start": 2301,
+   "ko": "샤워 전 스쿼트 100개를 하라는 노아에게 은호가 황당해하자 샤워하면서 운동하자는 결론을 낸다",
+   "ja": {
+    "summary": "シャワー前にスクワットを100回と勧めるノアにウノがあきれると、シャワーを浴びながら運動しようという結論になる",
+    "keywords": [
+     "スクワット100回",
+     "シャワー",
+     "自宅トレーニング"
+    ],
+    "queries": [
+     "ノア スクワット100回",
+     "ウノ シャワー 運動"
+    ]
+   },
+   "en": {
+    "summary": "Noah recommends doing 100 squats before showering, leaving Eunho baffled, and they end up suggesting exercising while in the shower",
+    "keywords": [
+     "100 squats",
+     "shower",
+     "home workout"
+    ],
+    "queries": [
+     "Noah 100 squats",
+     "Eunho shower workout"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞建議洗澡前做100下深蹲，銀虎覺得荒唐，最後他們乾脆提議邊洗澡邊運動",
+    "keywords": [
+     "100下深蹲",
+     "洗澡",
+     "居家運動"
+    ],
+    "queries": [
+     "諾亞 100下深蹲",
+     "銀虎 洗澡運動"
+    ]
+   }
+  },
+  {
+   "start": 2517,
+   "ko": "운동을 위해 은호가 안경을 벗자 하민도 벗냐고 묻고 노아가 본드로 붙였냐며 아스테룸 고정 기능이라 장난친다",
+   "ja": {
+    "summary": "運動のためウノが眼鏡を外すとハミンも外すか尋ね、ノアは接着剤やアステルムの固定機能について冗談を言う",
+    "keywords": [
+     "眼鏡",
+     "接着剤",
+     "固定機能",
+     "ストレッチ"
+    ],
+    "queries": [
+     "ウノ 眼鏡 外す",
+     "ノア アステルム固定機能"
+    ]
+   },
+   "en": {
+    "summary": "Eunho removes his glasses for exercise, Hamin asks about taking them off, and Noah jokes about glue and Asterum’s magical fixing function",
+    "keywords": [
+     "glasses",
+     "glue",
+     "fixing function",
+     "stretching"
+    ],
+    "queries": [
+     "Eunho removing glasses",
+     "Noah Asterum fixing function"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎為了運動摘下眼鏡，河玟詢問是否也要摘，諾亞打趣說是用膠黏住或靠Asterum固定功能",
+    "keywords": [
+     "眼鏡",
+     "膠水",
+     "固定功能",
+     "伸展"
+    ],
+    "queries": [
+     "銀虎 摘眼鏡",
+     "諾亞 Asterum固定功能"
+    ]
+   }
+  },
+  {
+   "start": 2611,
+   "ko": "은호가 층간소음을 주의하라며 4가지 유산소 루틴을 소개하고 쉬는 시간 5초로 점핑잭을 시작한다",
+   "ja": {
+    "summary": "ウノが階下への騒音に気を付けるよう呼びかけ、4種の有酸素運動を紹介して休憩5秒でジャンピングジャックを始める",
+    "keywords": [
+     "有酸素運動4種",
+     "ジャンピングジャック",
+     "階下への騒音",
+     "5秒休憩"
+    ],
+    "queries": [
+     "ウノ 有酸素運動4種",
+     "ウノ ジャンピングジャック 5秒"
+    ]
+   },
+   "en": {
+    "summary": "Eunho warns viewers about noise for downstairs neighbors, introduces four cardio exercises and starts jumping jacks with five-second breaks between exercises",
+    "keywords": [
+     "four cardio exercises",
+     "jumping jacks",
+     "downstairs noise",
+     "five-second breaks"
+    ],
+    "queries": [
+     "Eunho four cardio exercises",
+     "Eunho jumping jacks five seconds"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎提醒留意樓層間的噪音，介紹四種有氧運動，並以五秒休息的節奏開始做開合跳",
+    "keywords": [
+     "四種有氧運動",
+     "開合跳",
+     "樓層噪音",
+     "五秒休息"
+    ],
+    "queries": [
+     "銀虎 四種有氧運動",
+     "銀虎 開合跳 五秒"
+    ]
+   }
+  },
+  {
+   "start": 2869,
+   "ko": "은호의 5초 휴식 유산소에 하민과 노아가 플리들이 힘들다고 7초와 10초로 늘려 달라고 타협한다",
+   "ja": {
+    "summary": "ウノの休憩5秒の有酸素運動はPLLIにはきついとハミンとノアが訴え、7秒と10秒への延長を交渉する",
+    "keywords": [
+     "有酸素運動",
+     "5秒休憩",
+     "7秒",
+     "10秒"
+    ],
+    "queries": [
+     "ウノ 有酸素運動 5秒",
+     "ハミン ノア 休憩延長"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and Noah argue Eunho’s five-second cardio breaks are too demanding for PLLI and negotiate extending the breaks to seven and ten seconds",
+    "keywords": [
+     "cardio",
+     "five-second breaks",
+     "seven seconds",
+     "ten seconds"
+    ],
+    "queries": [
+     "Eunho five-second cardio",
+     "Hamin Noah longer breaks"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和諾亞覺得銀虎有氧運動只休息五秒對PLLI太辛苦，協商延長到七秒和十秒",
+    "keywords": [
+     "有氧運動",
+     "五秒休息",
+     "七秒",
+     "十秒"
+    ],
+    "queries": [
+     "銀虎 五秒有氧",
+     "河玟 諾亞 延長休息"
+    ]
+   }
+  },
+  {
+   "start": 2951,
+   "ko": "노아가 스쿼트 자세를 알려주고 은호와 함께 허리를 펴는 올바른 스쿼트 꿀팁을 전수한다",
+   "ja": {
+    "summary": "ノアがスクワットの姿勢を教え、ウノと一緒に腰を伸ばした正しいフォームで行うためのコツを伝授する",
+    "keywords": [
+     "スクワット",
+     "筋力トレーニング",
+     "ヒップ",
+     "正しいフォーム"
+    ],
+    "queries": [
+     "ノア スクワット 姿勢",
+     "ウノ スクワット フォーム"
+    ]
+   },
+   "en": {
+    "summary": "Noah teaches proper squat posture and joins Eunho in sharing tips for doing the exercise with correct form and a straight back",
+    "keywords": [
+     "squats",
+     "strength training",
+     "hips",
+     "correct form"
+    ],
+    "queries": [
+     "Noah squat posture",
+     "Eunho squat form"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞教大家深蹲姿勢，並和銀虎一起分享伸直腰背、維持正確姿勢的深蹲訣竅",
+    "keywords": [
+     "深蹲",
+     "肌力訓練",
+     "臀部",
+     "正確姿勢"
+    ],
+    "queries": [
+     "諾亞 深蹲姿勢",
+     "銀虎 深蹲訣竅"
+    ]
+   }
+  },
+  {
+   "start": 3233,
+   "ko": "노아가 의자를 활용한 삼두 운동을 알려주며 힘들수록 발을 몸에 가까이 두라고 시범을 보인다",
+   "ja": {
+    "summary": "ノアが椅子を使った上腕三頭筋のトレーニングを教え、きついと感じる場合は足を体に近づける方法を実演する",
+    "keywords": [
+     "椅子トレーニング",
+     "上腕三頭筋",
+     "足の位置"
+    ],
+    "queries": [
+     "ノア 椅子 上腕三頭筋",
+     "ノア 足の位置"
+    ]
+   },
+   "en": {
+    "summary": "Noah demonstrates a chair-based triceps exercise and shows how to make it easier by moving the feet closer to the body",
+    "keywords": [
+     "chair workout",
+     "triceps",
+     "foot placement"
+    ],
+    "queries": [
+     "Noah chair triceps workout",
+     "Noah foot placement"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞教大家利用椅子訓練三頭肌，示範若覺得太吃力，就把腳移到更靠近身體的位置",
+    "keywords": [
+     "椅子運動",
+     "三頭肌",
+     "腳的位置"
+    ],
+    "queries": [
+     "諾亞 椅子 三頭肌",
+     "諾亞 腳的位置"
+    ]
+   }
+  },
+  {
+   "start": 3335,
+   "ko": "노아가 의자를 이용한 어깨 운동을 가르치며 머리를 집어넣으라고 코칭하고 3명이 함께 시범을 보인다",
+   "ja": {
+    "summary": "ノアが椅子を使った肩のトレーニングを教え、頭を内側に入れるよう指導しながら3人で一緒に実演する",
+    "keywords": [
+     "肩トレーニング",
+     "ショルダープレス",
+     "椅子",
+     "頭の位置"
+    ],
+    "queries": [
+     "ノア 椅子 肩トレーニング",
+     "ハミン ウノ 肩 実演"
+    ]
+   },
+   "en": {
+    "summary": "Noah teaches a shoulder exercise using a chair, coaches proper head positioning, and all three members demonstrate the exercise together",
+    "keywords": [
+     "shoulder workout",
+     "shoulder press",
+     "chair",
+     "head position"
+    ],
+    "queries": [
+     "Noah chair shoulder workout",
+     "Hamin Eunho shoulder demonstration"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞教大家利用椅子做肩部訓練，提醒頭要往內縮，接著三人一起示範動作",
+    "keywords": [
+     "肩部訓練",
+     "肩推",
+     "椅子",
+     "頭部位置"
+    ],
+    "queries": [
+     "諾亞 椅子 肩部訓練",
+     "河玟 銀虎 肩部示範"
+    ]
+   }
+  },
+  {
+   "start": 3687,
+   "ko": "하민이 태권도 겨루기 스텝을 가르치며 뒤꿈치를 떼라고 하자 은호가 MMA 배우려다 말았다고 한다",
+   "ja": {
+    "summary": "ハミンがテコンドーの組手のステップを教えてかかとを浮かせるよう指導すると、ウノはMMAを習いかけたと話す",
+    "keywords": [
+     "テコンドー",
+     "組手",
+     "ステップ",
+     "MMA"
+    ],
+    "queries": [
+     "ハミン テコンドー かかと",
+     "ウノ MMA"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches taekwondo sparring footwork and tells the others to keep their heels raised, while Eunho says he almost started learning MMA",
+    "keywords": [
+     "taekwondo",
+     "sparring",
+     "footwork",
+     "MMA"
+    ],
+    "queries": [
+     "Hamin taekwondo raised heels",
+     "Eunho MMA"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教跆拳道對打步法，提醒腳跟要抬起，銀虎則說自己曾想學MMA但最後沒學",
+    "keywords": [
+     "跆拳道",
+     "對打",
+     "步法",
+     "MMA"
+    ],
+    "queries": [
+     "河玟 跆拳道 腳跟",
+     "銀虎 MMA"
+    ]
+   }
+  },
+  {
+   "start": 3883,
+   "ko": "하민이 박수에 맞춰 앞뒤로 뛰는 투스텝을 가르치고 노아가 가볍게 뛰라며 아비오를 언급한다",
+   "ja": {
+    "summary": "ハミンが手拍子に合わせて前後に跳ぶツーステップを教え、ノアは軽く跳ぶよう助言して合いの手を入れる",
+    "keywords": [
+     "テコンドー",
+     "ツーステップ",
+     "手拍子",
+     "軽い足運び"
+    ],
+    "queries": [
+     "ハミン テコンドー ツーステップ",
+     "ノア 軽いステップ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches forward and backward two-step footwork using claps as cues, while Noah advises the others to keep their steps light",
+    "keywords": [
+     "taekwondo",
+     "two-step",
+     "clapping cues",
+     "light footwork"
+    ],
+    "queries": [
+     "Hamin taekwondo two-step",
+     "Noah light footwork"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教大家配合拍手前後跳的兩步步法，諾亞也在旁提醒跳躍的動作要輕盈",
+    "keywords": [
+     "跆拳道",
+     "兩步步法",
+     "拍手指令",
+     "輕盈步伐"
+    ],
+    "queries": [
+     "河玟 跆拳道 兩步步法",
+     "諾亞 輕盈步伐"
+    ]
+   }
+  },
+  {
+   "start": 4137,
+   "ko": "하민이 돌려차기 시범을 보며 중심과 시선을 앞에 둬야 하는 이유를 설명하고 멤버들을 칭찬한다",
+   "ja": {
+    "summary": "ハミンが回し蹴りの実演を見ながら、重心を安定させて目線を前方に向ける理由を説明し、メンバーを褒める",
+    "keywords": [
+     "テコンドー",
+     "回し蹴り",
+     "重心",
+     "前方への目線"
+    ],
+    "queries": [
+     "ハミン 回し蹴り",
+     "ハミン 前方への目線"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains the importance of balance and keeping one’s gaze forward while demonstrating roundhouse kicks, then praises the other members",
+    "keywords": [
+     "taekwondo",
+     "roundhouse kick",
+     "balance",
+     "forward gaze"
+    ],
+    "queries": [
+     "Hamin roundhouse kick",
+     "Hamin forward gaze"
+    ]
+   },
+   "tw": {
+    "summary": "河玟示範回旋踢時說明保持重心並讓視線朝前的原因，接著稱讚成員們做得很好",
+    "keywords": [
+     "跆拳道",
+     "回旋踢",
+     "重心",
+     "視線朝前"
+    ],
+    "queries": [
+     "河玟 回旋踢",
+     "河玟 視線朝前"
+    ]
+   }
+  },
+  {
+   "start": 4365,
+   "ko": "하민이 회축 뒤후리기를 가르치자 노아가 태권과 태권도의 차이를 묻고 은호가 기합으로 짜장면을 외친다",
+   "ja": {
+    "summary": "ハミンが回転後ろ回し蹴りを教えると、ノアはテコンとテコンドーの違いを尋ね、ウノは気合いでジャージャー麺と叫ぶ",
+    "keywords": [
+     "テコンドー",
+     "回転後ろ回し蹴り",
+     "ジャージャー麺",
+     "気合い"
+    ],
+    "queries": [
+     "ハミン 回転後ろ回し蹴り",
+     "ウノ ジャージャー麺 気合い"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches a spinning hook kick, Noah asks the difference between taekwon and taekwondo, and Eunho shouts “jjajangmyeon” as his battle cry",
+    "keywords": [
+     "taekwondo",
+     "spinning hook kick",
+     "jjajangmyeon",
+     "battle cry"
+    ],
+    "queries": [
+     "Hamin spinning hook kick",
+     "Eunho jjajangmyeon battle cry"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教旋轉後勾踢，諾亞問跆拳與跆拳道的差別，銀虎則把炸醬麵當作出招時的喊聲",
+    "keywords": [
+     "跆拳道",
+     "旋轉後勾踢",
+     "炸醬麵",
+     "喊聲"
+    ],
+    "queries": [
+     "河玟 旋轉後勾踢",
+     "銀虎 炸醬麵 喊聲"
+    ]
+   }
+  },
+  {
+   "start": 4853,
+   "ko": "자유 발차기 루틴에서 은호가 쌍절곤을 꺼내고 노아가 카포에라인 척 태권도를 선보여 웃음을 준다",
+   "ja": {
+    "summary": "自由に蹴り技を披露するルーティンでウノがヌンチャクを取り出し、ノアはカポエイラのふりをしてテコンドーを披露する",
+    "keywords": [
+     "自由蹴り技",
+     "ヌンチャク",
+     "カポエイラ",
+     "テコンドー"
+    ],
+    "queries": [
+     "ウノ ヌンチャク",
+     "ノア カポエイラ"
+    ]
+   },
+   "en": {
+    "summary": "During the freestyle kicking routine, Eunho brings out nunchucks and Noah amuses everyone by pretending to perform capoeira before switching to taekwondo",
+    "keywords": [
+     "freestyle kicks",
+     "nunchucks",
+     "capoeira",
+     "taekwondo"
+    ],
+    "queries": [
+     "Eunho nunchucks",
+     "Noah capoeira"
+    ]
+   },
+   "tw": {
+    "summary": "自由踢腿環節中銀虎拿出雙節棍，諾亞假裝跳卡波耶拉卻展現跆拳道，逗得大家發笑",
+    "keywords": [
+     "自由踢腿",
+     "雙節棍",
+     "卡波耶拉",
+     "跆拳道"
+    ],
+    "queries": [
+     "銀虎 雙節棍",
+     "諾亞 卡波耶拉"
+    ]
+   }
+  },
+  {
+   "start": 5055,
+   "ko": "태권도 소감 뒤 노아가 540도를 580도로 잘못 말하고 하민이 3단차기와 멋진 발차기 시범을 보인다",
+   "ja": {
+    "summary": "テコンドーの感想を話した後、ノアが540度を580度と言い間違え、ハミンが三段蹴りなど見事な蹴り技を実演する",
+    "keywords": [
+     "540度蹴り",
+     "580度の言い間違い",
+     "三段蹴り",
+     "テコンドー"
+    ],
+    "queries": [
+     "ノア 580度 言い間違い",
+     "ハミン 540度 三段蹴り"
+    ]
+   },
+   "en": {
+    "summary": "After sharing impressions of taekwondo, Noah mistakenly says 580 degrees instead of 540, and Hamin demonstrates impressive kicks including a triple kick",
+    "keywords": [
+     "540-degree kick",
+     "580-degree mistake",
+     "triple kick",
+     "taekwondo"
+    ],
+    "queries": [
+     "Noah 580-degree mistake",
+     "Hamin 540-degree triple kick"
+    ]
+   },
+   "tw": {
+    "summary": "分享跆拳道心得後，諾亞把540度說成580度，河玟則示範三段踢等帥氣踢技",
+    "keywords": [
+     "540度踢",
+     "580度口誤",
+     "三段踢",
+     "跆拳道"
+    ],
+    "queries": [
+     "諾亞 580度口誤",
+     "河玟 540度 三段踢"
+    ]
+   }
+  },
+  {
+   "start": 5259,
+   "ko": "노아가 닭주스 레시피를 소개하자 하민이 첫 만남 때 텀블러에서 이상한 냄새가 났던 썰을 폭로한다",
+   "ja": {
+    "summary": "ノアが鶏肉ジュースのレシピを紹介すると、ハミンが初対面の時にタンブラーから変なにおいがした話を暴露する",
+    "keywords": [
+     "鶏肉ジュース",
+     "キム・ジョングク",
+     "初対面",
+     "タンブラー"
+    ],
+    "queries": [
+     "ノア 鶏肉ジュース レシピ",
+     "ハミン 初対面 タンブラー"
+    ]
+   },
+   "en": {
+    "summary": "As Noah introduces his chicken juice recipe, Hamin reveals that he noticed a strange smell coming from Noah’s tumbler when they first met",
+    "keywords": [
+     "chicken juice",
+     "Kim Jong Kook",
+     "first meeting",
+     "tumbler"
+    ],
+    "queries": [
+     "Noah chicken juice recipe",
+     "Hamin first meeting tumbler"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞介紹雞肉果汁食譜時，河玟爆料兩人初次見面時，曾聞到諾亞隨行杯裡散發怪味",
+    "keywords": [
+     "雞肉果汁",
+     "金鐘國",
+     "初次見面",
+     "隨行杯"
+    ],
+    "queries": [
+     "諾亞 雞肉果汁食譜",
+     "河玟 初次見面 隨行杯"
+    ]
+   }
+  },
+  {
+   "start": 5457,
+   "ko": "노아가 닭가슴살과 바나나, 딸기를 넣어 닭주스를 만들며 멤버들이 재료와 잡내 제거로 농담을 주고받는다",
+   "ja": {
+    "summary": "ノアが鶏むね肉とバナナ、イチゴを入れて鶏肉ジュースを作り、メンバーたちは材料や臭みの取り方で冗談を交わす",
+    "keywords": [
+     "鶏肉ジュース",
+     "鶏むね肉",
+     "バナナ",
+     "イチゴ",
+     "臭み取り"
+    ],
+    "queries": [
+     "ノア 鶏肉ジュース 材料",
+     "ハミン ウノ 臭み取り"
+    ]
+   },
+   "en": {
+    "summary": "Noah makes chicken juice with chicken breast, banana and strawberries as the members exchange jokes about the ingredients and removing unwanted smells",
+    "keywords": [
+     "chicken juice",
+     "chicken breast",
+     "banana",
+     "strawberries",
+     "odor removal"
+    ],
+    "queries": [
+     "Noah chicken juice ingredients",
+     "Hamin Eunho odor removal"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用雞胸肉、香蕉和草莓做雞肉果汁，成員們則拿食材和去腥方式彼此開玩笑",
+    "keywords": [
+     "雞肉果汁",
+     "雞胸肉",
+     "香蕉",
+     "草莓",
+     "去腥"
+    ],
+    "queries": [
+     "諾亞 雞肉果汁食材",
+     "河玟 銀虎 去腥"
+    ]
+   }
+  },
+  {
+   "start": 5722,
+   "ko": "익은 닭가슴살의 물을 버리려다 뜨거워서 못 잡자 노아가 뒤집게를 찾으며 우당탕탕 믹서기에 넣는다",
+   "ja": {
+    "summary": "火を通した鶏むね肉の水を捨てようとして熱くてつかめず、ノアがフライ返しを探しながら慌ててミキサーに入れる",
+    "keywords": [
+     "鶏むね肉",
+     "熱湯",
+     "フライ返し",
+     "ミキサー"
+    ],
+    "queries": [
+     "ノア 鶏むね肉 熱い",
+     "ノア フライ返し ミキサー"
+    ]
+   },
+   "en": {
+    "summary": "Unable to grab the cooked chicken breast while draining the hot water, Noah searches for a spatula and clumsily transfers it into the blender",
+    "keywords": [
+     "chicken breast",
+     "hot water",
+     "spatula",
+     "blender"
+    ],
+    "queries": [
+     "Noah hot chicken breast",
+     "Noah spatula blender"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞想倒掉煮熟雞胸肉的水，卻因為太燙無法拿取，手忙腳亂地找鍋鏟將肉放入果汁機",
+    "keywords": [
+     "雞胸肉",
+     "熱水",
+     "鍋鏟",
+     "果汁機"
+    ],
+    "queries": [
+     "諾亞 雞胸肉 太燙",
+     "諾亞 鍋鏟 果汁機"
+    ]
+   }
+  },
+  {
+   "start": 6016,
+   "ko": "닭주스를 갈아본 멤버들이 색깔을 보고 팥죽과 사약 같다며 놀리고 노아가 기념사진을 찍으라고 한다",
+   "ja": {
+    "summary": "ミキサーで混ぜた鶏肉ジュースの色を見たメンバーたちが小豆がゆや毒薬みたいだとからかい、ノアは記念撮影を勧める",
+    "keywords": [
+     "鶏肉ジュース",
+     "小豆がゆ",
+     "毒薬",
+     "記念撮影"
+    ],
+    "queries": [
+     "ノア 鶏肉ジュース 小豆がゆ",
+     "ウノ ハミン 毒薬"
+    ]
+   },
+   "en": {
+    "summary": "After seeing the blended chicken juice’s color, the members compare it to red bean porridge and poison, while Noah suggests taking a commemorative photo",
+    "keywords": [
+     "chicken juice",
+     "red bean porridge",
+     "poison",
+     "commemorative photo"
+    ],
+    "queries": [
+     "Noah chicken juice red bean porridge",
+     "Eunho Hamin poison"
+    ]
+   },
+   "tw": {
+    "summary": "成員們看到打好的雞肉果汁顏色，笑說像紅豆粥或毒藥，諾亞則叫大家拍張紀念照",
+    "keywords": [
+     "雞肉果汁",
+     "紅豆粥",
+     "毒藥",
+     "紀念照"
+    ],
+    "queries": [
+     "諾亞 雞肉果汁 紅豆粥",
+     "銀虎 河玟 毒藥"
+    ]
+   }
+  },
+  {
+   "start": 6269,
+   "ko": "은호가 명성 마이너스 1인 노아를 놀리며 베이컨 토마토 파스타 재료를 찾고 치킨스톡을 발견한다",
+   "ja": {
+    "summary": "ウノが評判マイナス1を取ったノアをからかい、ベーコントマトパスタの材料を探してチキンストックを見つける",
+    "keywords": [
+     "ベーコントマトパスタ",
+     "チキンストック",
+     "評判マイナス1"
+    ],
+    "queries": [
+     "ウノ ベーコントマトパスタ",
+     "ノア 評判マイナス1"
+    ]
+   },
+   "en": {
+    "summary": "Eunho teases Noah for receiving a reputation score of minus one, searches for bacon tomato pasta ingredients and discovers the chicken stock",
+    "keywords": [
+     "bacon tomato pasta",
+     "chicken stock",
+     "reputation minus one"
+    ],
+    "queries": [
+     "Eunho bacon tomato pasta",
+     "Noah reputation minus one"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎取笑料理聲望得負一分的諾亞，再找培根番茄義大利麵食材，並發現雞高湯",
+    "keywords": [
+     "培根番茄義大利麵",
+     "雞高湯",
+     "聲望負一"
+    ],
+    "queries": [
+     "銀虎 培根番茄義大利麵",
+     "諾亞 聲望負一"
+    ]
+   }
+  },
+  {
+   "start": 6660,
+   "ko": "은호가 썬 재료를 팬에 넣으려다 옆에 쏟자 주워서 넣으며 폼폼으로 씻었다고 너스레를 떤다",
+   "ja": {
+    "summary": "ウノが切った材料をフライパンの横にこぼし、拾って入れながらフォームフォームで洗ったものだととぼける",
+    "keywords": [
+     "パスタ",
+     "材料をこぼす",
+     "フォームフォーム",
+     "衛生"
+    ],
+    "queries": [
+     "ウノ パスタ 材料をこぼす",
+     "ウノ フォームフォーム"
+    ]
+   },
+   "en": {
+    "summary": "Eunho spills his chopped ingredients beside the pan, picks them up and jokes that they have already been washed with Foam Foam",
+    "keywords": [
+     "pasta",
+     "spilled ingredients",
+     "Foam Foam",
+     "hygiene"
+    ],
+    "queries": [
+     "Eunho pasta spilled ingredients",
+     "Eunho Foam Foam"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把切好的食材倒在平底鍋旁邊，撿起來放進鍋裡，還打趣說已用Foam Foam洗過",
+    "keywords": [
+     "義大利麵",
+     "食材灑出",
+     "Foam Foam",
+     "衛生"
+    ],
+    "queries": [
+     "銀虎 義大利麵 食材灑出",
+     "銀虎 Foam Foam"
+    ]
+   }
+  },
+  {
+   "start": 6874,
+   "ko": "은호가 면수를 버려 재료 반을 날리고 당황하자 노아가 닭육수를 면수 대신 넣으라고 놀린다",
+   "ja": {
+    "summary": "ウノがパスタのゆで汁を捨てて材料の半分を失い慌てると、ノアが代わりに鶏のだし汁を入れればいいとからかう",
+    "keywords": [
+     "パスタのゆで汁",
+     "鶏のだし汁",
+     "材料半減",
+     "ベーコン"
+    ],
+    "queries": [
+     "ウノ パスタ ゆで汁",
+     "ノア 鶏のだし汁"
+    ]
+   },
+   "en": {
+    "summary": "Eunho panics after discarding the pasta water and losing half his ingredients, while Noah teasingly suggests using chicken broth as a substitute",
+    "keywords": [
+     "pasta water",
+     "chicken broth",
+     "lost ingredients",
+     "bacon"
+    ],
+    "queries": [
+     "Eunho pasta water mistake",
+     "Noah chicken broth"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎倒掉煮麵水，結果一半食材跟著流失而慌了手腳，諾亞笑他可以拿雞高湯代替煮麵水",
+    "keywords": [
+     "煮麵水",
+     "雞高湯",
+     "食材流失",
+     "培根"
+    ],
+    "queries": [
+     "銀虎 煮麵水失誤",
+     "諾亞 雞高湯"
+    ]
+   }
+  },
+  {
+   "start": 7022,
+   "ko": "은호가 파스타 소스를 다 흘려 알리오올리오로 종목을 변경하고 서빙 결과 명성 마이너스 34를 받는다",
+   "ja": {
+    "summary": "ウノはパスタソースを全部こぼしてアーリオ・オーリオに変更し、料理を提供した結果は評判マイナス34となる",
+    "keywords": [
+     "アーリオ・オーリオ",
+     "ソースをこぼす",
+     "評判マイナス34",
+     "地獄パスタ"
+    ],
+    "queries": [
+     "ウノ アーリオ・オーリオ",
+     "ウノ 評判マイナス34"
+    ]
+   },
+   "en": {
+    "summary": "After spilling all the pasta sauce, Eunho changes the dish to aglio e olio and receives a reputation score of minus 34 when serving it",
+    "keywords": [
+     "aglio e olio",
+     "spilled sauce",
+     "reputation minus 34",
+     "disastrous pasta"
+    ],
+    "queries": [
+     "Eunho aglio e olio",
+     "Eunho reputation minus 34"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把義大利麵醬汁全灑了，改做蒜香義大利麵，上菜後得到負34分的聲望",
+    "keywords": [
+     "蒜香義大利麵",
+     "醬汁灑出",
+     "聲望負34",
+     "地獄義大利麵"
+    ],
+    "queries": [
+     "銀虎 蒜香義大利麵",
+     "銀虎 聲望負34"
+    ]
+   }
+  },
+  {
+   "start": 7220,
+   "ko": "하민이 정석대로 참치 스테이크를 하겠다고 하자 노아와 은호가 닭주스와 파스타를 비하했다며 장난친다",
+   "ja": {
+    "summary": "ハミンがマグロステーキを正攻法で作ると宣言すると、ノアとウノは鶏肉ジュースとパスタをけなしたと冗談を言う",
+    "keywords": [
+     "マグロステーキ",
+     "王道レシピ",
+     "塩コショウ",
+     "鶏肉ジュース"
+    ],
+    "queries": [
+     "ハミン マグロステーキ",
+     "ノア ウノ 王道レシピ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin announces that he will make tuna steak properly, prompting Noah and Eunho to jokingly accuse him of insulting their chicken juice and pasta",
+    "keywords": [
+     "tuna steak",
+     "proper recipe",
+     "salt and pepper",
+     "chicken juice"
+    ],
+    "queries": [
+     "Hamin tuna steak",
+     "Noah Eunho proper recipe"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說要按正統食譜做鮪魚排，諾亞和銀虎便開玩笑指控他貶低自己的雞肉果汁和義大利麵",
+    "keywords": [
+     "鮪魚排",
+     "正統食譜",
+     "鹽與胡椒",
+     "雞肉果汁"
+    ],
+    "queries": [
+     "河玟 鮪魚排",
+     "諾亞 銀虎 正統食譜"
+    ]
+   }
+  },
+  {
+   "start": 7618,
+   "ko": "하민이 오레가노 가지를 찾자 은호가 논현까지 드립을 치고 완성된 요리가 명성 플러스 1을 받는다",
+   "ja": {
+    "summary": "ハミンがオレガノの枝を探すとウノがノンヒョンまでという言葉遊びをし、完成した料理は評判プラス1を獲得する",
+    "keywords": [
+     "オレガノの枝",
+     "ノンヒョン",
+     "言葉遊び",
+     "評判プラス1"
+    ],
+    "queries": [
+     "ハミン オレガノの枝",
+     "ウノ ノンヒョン 言葉遊び"
+    ]
+   },
+   "en": {
+    "summary": "Hamin searches for an oregano sprig, Eunho makes a pun involving Nonhyeon, and the completed dish earns a reputation score of plus one",
+    "keywords": [
+     "oregano sprig",
+     "Nonhyeon pun",
+     "reputation plus one"
+    ],
+    "queries": [
+     "Hamin oregano sprig",
+     "Eunho Nonhyeon pun"
+    ]
+   },
+   "tw": {
+    "summary": "河玟尋找奧勒岡葉枝時，銀虎用論峴地名玩諧音梗，最後完成的料理獲得聲望正一分",
+    "keywords": [
+     "奧勒岡葉枝",
+     "論峴諧音梗",
+     "聲望正一"
+    ],
+    "queries": [
+     "河玟 奧勒岡葉枝",
+     "銀虎 論峴諧音"
+    ]
+   }
+  },
+  {
+   "start": 7909,
+   "ko": "은호가 여름에 노아가 좀 갔을 수도 있는 닭주스를 먹으라고 줘서 한 입 먹고 버렸다고 폭로한다",
+   "ja": {
+    "summary": "ウノが夏に少し傷んだかもしれないノアの鶏肉ジュースを渡され、ひと口飲んで捨てたことを暴露する",
+    "keywords": [
+     "鶏肉ジュース",
+     "傷んだ食べ物",
+     "夏",
+     "酸味"
+    ],
+    "queries": [
+     "ウノ 鶏肉ジュース ひと口",
+     "ノア 夏 鶏肉ジュース"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals that Noah gave him potentially spoiled chicken juice one summer, which he tasted once before throwing the rest away",
+    "keywords": [
+     "chicken juice",
+     "spoiled food",
+     "summer",
+     "sour taste"
+    ],
+    "queries": [
+     "Eunho chicken juice one sip",
+     "Noah summer chicken juice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎爆料夏天時諾亞曾給他可能已變質的雞肉果汁，他只喝了一口就把剩下的倒掉了",
+    "keywords": [
+     "雞肉果汁",
+     "食物變質",
+     "夏天",
+     "酸味"
+    ],
+    "queries": [
+     "銀虎 雞肉果汁 一口",
+     "諾亞 夏天 雞肉果汁"
+    ]
+   }
+  },
+  {
+   "start": 8061,
+   "ko": "엔딩곡으로 이진아의 냠냠냠을 선곡한 노아와 멤버들이 닭주스 가사로 개사해 부르며 방송을 마친다",
+   "ja": {
+    "summary": "最後にイ・ジナの「Yum Yum Yum」を選んだノアたちが、鶏肉ジュースの替え歌で配信を締めくくる",
+    "keywords": [
+     "Yum Yum Yum",
+     "イ・ジナ",
+     "鶏肉ジュース替え歌",
+     "エンディング"
+    ],
+    "queries": [
+     "ノア Yum Yum Yum",
+     "ウノ ハミン 鶏肉ジュース替え歌"
+    ]
+   },
+   "en": {
+    "summary": "Noah selects Lee Jin Ah’s “Yum Yum Yum” as the closing song, and the members end the broadcast by improvising chicken juice-themed lyrics",
+    "keywords": [
+     "Yum Yum Yum",
+     "Lee Jin Ah",
+     "chicken juice parody",
+     "closing song"
+    ],
+    "queries": [
+     "Noah Yum Yum Yum",
+     "Eunho Hamin chicken juice parody"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞選擇李珍雅的《Yum Yum Yum》作為結尾曲，成員們即興改成雞肉果汁主題歌詞，結束直播",
+    "keywords": [
+     "Yum Yum Yum",
+     "李珍雅",
+     "雞肉果汁改編",
+     "結尾曲"
+    ],
+    "queries": [
+     "諾亞 Yum Yum Yum",
+     "銀虎 河玟 雞肉果汁改編"
+    ]
+   }
+  }
+ ]
+}

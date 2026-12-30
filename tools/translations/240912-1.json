@@ -1,0 +1,178 @@
+{
+ "videoId": "mX7kCcbnRvU",
+ "date": "2024-09-12",
+ "episodes": [
+  {
+   "start": 99,
+   "ko": "예준이 생일을 맞아 오랜만에 목소리로 인사하고 콘서트가 곧이라 목을 아끼며 방송하겠다고 한다",
+   "ja": {
+    "summary": "イェジュンが誕生日を迎えて久しぶりに声で挨拶し、コンサート直前のため喉を大事にしながら配信すると話す",
+    "keywords": [
+     "誕生日",
+     "喉管理",
+     "久しぶり",
+     "コンサート"
+    ],
+    "queries": [
+     "イェジュン 喉 回復",
+     "イェジュン 誕生日 挨拶"
+    ]
+   },
+   "en": {
+    "summary": "Yejun greets fans with his voice for the first time in a while on his birthday and says he will save his throat before the concert",
+    "keywords": [
+     "birthday",
+     "throat care",
+     "long time no see",
+     "concert"
+    ],
+    "queries": [
+     "Yejun throat recovery",
+     "Yejun birthday greeting"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在生日久違地用聲音問候大家，表示演唱會即將到來會好好保護喉嚨進行直播",
+    "keywords": [
+     "生日",
+     "護嗓",
+     "好久不見",
+     "演唱會"
+    ],
+    "queries": [
+     "藝俊 喉嚨 恢復",
+     "藝俊 生日 問候"
+    ]
+   }
+  },
+  {
+   "start": 166,
+   "ko": "예준이 검정 셔츠에 안경을 쓰고 나와 방송할 때는 빛이 반사돼서 안경알을 빼는 게 룰이라고 알려준다",
+   "ja": {
+    "summary": "イェジュンが黒シャツに眼鏡姿で登場し、配信中は光が反射するのでレンズを外すのがルールだと教える",
+    "keywords": [
+     "眼鏡",
+     "黒シャツ",
+     "レンズ",
+     "ファッション"
+    ],
+    "queries": [
+     "イェジュン 眼鏡 レンズなし",
+     "イェジュン 黒シャツ 眼鏡"
+    ]
+   },
+   "en": {
+    "summary": "Yejun appears in a black shirt and glasses, explaining that removing the lenses is a rule to avoid light glare on stream",
+    "keywords": [
+     "glasses",
+     "black shirt",
+     "lens",
+     "fashion"
+    ],
+    "queries": [
+     "Yejun lensless glasses",
+     "Yejun black shirt glasses"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊穿著黑襯衫戴眼鏡現身，說明直播時為了避免反光把鏡片拿掉是規矩",
+    "keywords": [
+     "眼鏡",
+     "黑襯衫",
+     "鏡片",
+     "穿搭"
+    ],
+    "queries": [
+     "藝俊 眼鏡 無鏡片",
+     "藝俊 黑襯衫 眼鏡"
+    ]
+   }
+  },
+  {
+   "start": 237,
+   "ko": "예준이 생일 아이템으로 어떤 탈을 가져왔는지 맞혀 보라고 하다가 만두 헬멧을 공개한다",
+   "ja": {
+    "summary": "イェジュンが誕生日アイテムとして何の被り物を持ってきたか当てさせ、餃子ヘルメットを公開する",
+    "keywords": [
+     "餃子ヘルメット",
+     "誕生日アイテム",
+     "水餃子",
+     "被り物"
+    ],
+    "queries": [
+     "イェジュン 餃子ヘルメット 公開",
+     "イェジュン 誕生日 ヘルメット"
+    ]
+   },
+   "en": {
+    "summary": "Yejun has fans guess which birthday headgear he brought and reveals a dumpling helmet",
+    "keywords": [
+     "dumpling helmet",
+     "birthday item",
+     "boiled dumpling",
+     "headgear"
+    ],
+    "queries": [
+     "Yejun dumpling helmet reveal",
+     "Yejun birthday helmet"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊要大家猜他帶了什麼生日道具頭套，隨後公開了水餃安全帽",
+    "keywords": [
+     "水餃安全帽",
+     "生日道具",
+     "水餃",
+     "頭套"
+    ],
+    "queries": [
+     "藝俊 水餃安全帽 公開",
+     "藝俊 生日 安全帽"
+    ]
+   }
+  },
+  {
+   "start": 581,
+   "ko": "처음 시도한 4K 방송에 렉이 걸리자 예준이 최대한 안 움직이겠다고 하다가 방송을 껐다 켜기로 한다",
+   "ja": {
+    "summary": "初めて試みた4K配信が重くなり、イェジュンは極力動かないと言った後に配信をつけ直すことにする",
+    "keywords": [
+     "4K",
+     "ラグ",
+     "Caligo",
+     "放送事故"
+    ],
+    "queries": [
+     "イェジュン 4K 配信",
+     "イェジュン 誕生日 配信 ラグ"
+    ]
+   },
+   "en": {
+    "summary": "When his first 4K stream lags, Yejun tries to stay still before deciding to restart the broadcast",
+    "keywords": [
+     "4K",
+     "lag",
+     "Caligo",
+     "stream issue"
+    ],
+    "queries": [
+     "Yejun 4K stream",
+     "Yejun birthday stream lag"
+    ]
+   },
+   "tw": {
+    "summary": "首次嘗試4K直播卻卡頓，藝俊說會盡量不動後決定重開直播",
+    "keywords": [
+     "4K",
+     "卡頓",
+     "Caligo",
+     "直播事故"
+    ],
+    "queries": [
+     "藝俊 4K 直播",
+     "藝俊 生日 直播 卡頓"
+    ]
+   }
+  }
+ ]
+}
