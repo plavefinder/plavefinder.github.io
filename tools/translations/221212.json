@@ -3,6 +3,859 @@
  "date": "2022-12-12",
  "episodes": [
   {
+   "start": 123,
+   "ko": "두 달 만에 만난 팬들의 근황을 듣고 매일 일하는 팬을 응원한다",
+   "ja": {
+    "summary": "イェジュン、2か月ぶりに近況を聞き毎日働くファンにエール",
+    "keywords": [
+     "2か月",
+     "仕事"
+    ],
+    "queries": [
+     "イェジュン 2か月",
+     "イェジュン 仕事"
+    ]
+   },
+   "en": {
+    "summary": "Yejun catches up after two months and cheers on a fan who works every day",
+    "keywords": [
+     "two months",
+     "work"
+    ],
+    "queries": [
+     "Yejun two months",
+     "Yejun two months work"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊隔兩個月問大家近況，替每天上班的粉絲打氣",
+    "keywords": [
+     "兩個月",
+     "上班",
+     "打氣"
+    ],
+    "queries": [
+     "藝俊 兩個月",
+     "藝俊 上班"
+    ]
+   }
+  },
+  {
+   "start": 257,
+   "ko": "하루 한 끼만 먹는다는 채팅에 세 끼 다 먹어야 한다고 한다",
+   "ja": {
+    "summary": "イェジュン、1日1食の人に3食きちんと食べてと声をかける",
+    "keywords": [
+     "1日1食",
+     "3食",
+     "声"
+    ],
+    "queries": [
+     "イェジュン 1日1食",
+     "イェジュン 3食"
+    ]
+   },
+   "en": {
+    "summary": "Yejun urges a viewer eating once a day to have all three meals",
+    "keywords": [
+     "one meal",
+     "three meals"
+    ],
+    "queries": [
+     "Yejun one meal",
+     "Yejun three meals"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊叮嚀一天只吃一餐的觀眾要吃滿三餐",
+    "keywords": [
+     "一天一餐",
+     "三餐"
+    ],
+    "queries": [
+     "藝俊 一天一餐",
+     "藝俊 三餐"
+    ]
+   }
+  },
+  {
+   "start": 326,
+   "ko": "방송이 끝나면 배고플 것 같다며 야식을 추천받다가 김치전에 관심을 보인다",
+   "ja": {
+    "summary": "イェジュン、配信後の夜食候補でキムチチヂミが気になる",
+    "keywords": [
+     "キムチチヂミ",
+     "夜食"
+    ],
+    "queries": [
+     "イェジュン キムチチヂミ",
+     "イェジュン 夜食"
+    ]
+   },
+   "en": {
+    "summary": "Kimchi pancakes catch Yejun’s eye among suggestions for a late-night snack",
+    "keywords": [
+     "kimchi pancake",
+     "late night snack",
+     "pancakes"
+    ],
+    "queries": [
+     "Yejun kimchi pancake",
+     "Yejun late night snack"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊徵求下播後的宵夜推薦，對泡菜煎餅心動",
+    "keywords": [
+     "泡菜煎餅",
+     "宵夜"
+    ],
+    "queries": [
+     "藝俊 泡菜煎餅",
+     "藝俊 宵夜"
+    ]
+   }
+  },
+  {
+   "start": 471,
+   "ko": "예준이 멤버들이 차례로 꾸밀 크리스마스 트리를 연대 책임 트리라고 소개한다",
+   "ja": {
+    "summary": "イェジュン、順番に飾るクリスマスツリーを連帯責任ツリーと紹介",
+    "keywords": [
+     "連帯責任",
+     "クリスマスツリー"
+    ],
+    "queries": [
+     "イェジュン 連帯責任",
+     "イェジュン 連帯責任 クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun dubs the Christmas tree they’ll decorate in turns the shared responsibility tree",
+    "keywords": [
+     "shared responsibility",
+     "Christmas tree"
+    ],
+    "queries": [
+     "Yejun shared responsibility",
+     "Yejun shared responsibility Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把成員輪流布置的聖誕樹叫作連帶責任樹",
+    "keywords": [
+     "連帶責任",
+     "聖誕樹"
+    ],
+    "queries": [
+     "藝俊 連帶責任",
+     "藝俊 連帶責任 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 614,
+   "ko": "부모님이 선물을 주셨던 어린 시절을 떠올리며 산타를 믿었는지 답한다",
+   "ja": {
+    "summary": "イェジュン、両親のプレゼントを思い出しサンタを信じていたか答える",
+    "keywords": [
+     "サンタ",
+     "クリスマス",
+     "プレゼント"
+    ],
+    "queries": [
+     "イェジュン サンタ",
+     "イェジュン クリスマス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun recalls childhood gifts from his parents when asked about believing in Santa",
+    "keywords": [
+     "Santa",
+     "Christmas",
+     "childhood",
+     "gifts",
+     "parents"
+    ],
+    "queries": [
+     "Yejun Santa",
+     "Yejun Santa Christmas"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被問信不信聖誕老人，回想小時候爸媽送的禮物",
+    "keywords": [
+     "聖誕老人",
+     "聖誕節",
+     "小時候",
+     "禮物"
+    ],
+    "queries": [
+     "藝俊 聖誕老人",
+     "藝俊 聖誕節"
+    ]
+   }
+  },
+  {
+   "start": 681,
+   "ko": "산타에게 받고 싶은 선물은 크리스마스에 어울리는 예쁜 연습복이다",
+   "ja": {
+    "summary": "イェジュン、サンタに欲しいのはクリスマスに合うかわいい練習着",
+    "keywords": [
+     "練習着",
+     "クリスマス",
+     "サンタ"
+    ],
+    "queries": [
+     "イェジュン 練習着",
+     "イェジュン クリスマス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun wants cute festive practice clothes from Santa",
+    "keywords": [
+     "practice clothes",
+     "Christmas",
+     "cute",
+     "Santa"
+    ],
+    "queries": [
+     "Yejun practice clothes",
+     "Yejun practice clothes Christmas"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊想跟聖誕老人要適合聖誕節的漂亮練習服",
+    "keywords": [
+     "練習服",
+     "聖誕節",
+     "聖誕老人"
+    ],
+    "queries": [
+     "藝俊 練習服",
+     "藝俊 聖誕節"
+    ]
+   }
+  },
+  {
+   "start": 791,
+   "ko": "노아가 이미 스포를 해서 자기가 더 말하면 혼난다고 한다",
+   "ja": {
+    "summary": "イェジュン、ノアがもうネタバレしたからこれ以上話すと叱られると一言",
+    "keywords": [
+     "ネタバレ",
+     "クリスマス"
+    ],
+    "queries": [
+     "イェジュン ネタバレ",
+     "イェジュン クリスマス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he’ll get in trouble for saying more after Noah’s spoiler",
+    "keywords": [
+     "spoiler",
+     "Christmas"
+    ],
+    "queries": [
+     "Yejun spoiler",
+     "Yejun spoiler Christmas"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說諾亞已經爆雷，再講就要挨罵了",
+    "keywords": [
+     "爆雷",
+     "聖誕節",
+     "挨罵"
+    ],
+    "queries": [
+     "藝俊 爆雷",
+     "藝俊 聖誕節"
+    ]
+   }
+  },
+  {
+   "start": 814,
+   "ko": "크리스마스에 자기와 놀아 줄 팬을 모집한다",
+   "ja": {
+    "summary": "イェジュン、クリスマスに一緒に遊ぶファンを募集",
+    "keywords": [
+     "クリスマス",
+     "ファン募集"
+    ],
+    "queries": [
+     "イェジュン クリスマス",
+     "イェジュン ファン募集"
+    ]
+   },
+   "en": {
+    "summary": "Yejun looks for fans to spend Christmas with",
+    "keywords": [
+     "Christmas",
+     "fans wanted"
+    ],
+    "queries": [
+     "Yejun Christmas fans wanted",
+     "Yejun fans wanted"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊徵求願意陪他過聖誕節的粉絲",
+    "keywords": [
+     "聖誕節",
+     "徵人"
+    ],
+    "queries": [
+     "藝俊 聖誕節",
+     "藝俊 徵人"
+    ]
+   }
+  },
+  {
+   "start": 898,
+   "ko": "첫눈을 못 봤다며 팬들에게 얼마나 내렸는지 묻는다",
+   "ja": {
+    "summary": "イェジュン、初雪を見逃しどれだけ降ったか質問",
+    "keywords": [
+     "初雪",
+     "雪"
+    ],
+    "queries": [
+     "イェジュン 初雪",
+     "イェジュン 雪"
+    ]
+   },
+   "en": {
+    "summary": "Yejun missed the first snow and asks how much fell",
+    "keywords": [
+     "first snow",
+     "snow"
+    ],
+    "queries": [
+     "Yejun first snow",
+     "Yejun first snow snow"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊錯過初雪，問大家下了多少",
+    "keywords": [
+     "初雪",
+     "下雪"
+    ],
+    "queries": [
+     "藝俊 初雪",
+     "藝俊 下雪"
+    ]
+   }
+  },
+  {
+   "start": 980,
+   "ko": "노랑통닭에서 살짝 나는 카레 맛을 짚는다",
+   "ja": {
+    "summary": "イェジュン、ノランチキンのほのかなカレー味を指摘",
+    "keywords": [
+     "ノランチキン",
+     "カレー"
+    ],
+    "queries": [
+     "イェジュン ノランチキン",
+     "イェジュン カレー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun notices a hint of curry in Norang Tongdak chicken",
+    "keywords": [
+     "Norang Tongdak",
+     "curry",
+     "chicken"
+    ],
+    "queries": [
+     "Yejun Norang Tongdak",
+     "Yejun curry"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊吃出Norang Tongdak炸雞淡淡的咖哩味",
+    "keywords": [
+     "Norang Tongdak",
+     "咖哩",
+     "炸雞"
+    ],
+    "queries": [
+     "藝俊 Norang Tongdak",
+     "藝俊 咖哩"
+    ]
+   }
+  },
+  {
+   "start": 1017,
+   "ko": "눈오리 만드는 도구의 이름을 묻고 몇백 개씩 만든 사람을 본 기억을 꺼낸다",
+   "ja": {
+    "summary": "イェジュン、雪アヒルの道具の名前を聞き何百個も作った人を思い出す",
+    "keywords": [
+     "雪アヒル",
+     "雪遊び"
+    ],
+    "queries": [
+     "イェジュン 雪アヒル",
+     "イェジュン 雪遊び"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks what the snow duck mold is called and recalls someone making hundreds",
+    "keywords": [
+     "snow duck",
+     "snow"
+    ],
+    "queries": [
+     "Yejun snow duck",
+     "Yejun snow duck snow"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊問雪鴨模具叫什麼，想起看過有人做了幾百隻",
+    "keywords": [
+     "雪鴨",
+     "玩雪"
+    ],
+    "queries": [
+     "藝俊 雪鴨",
+     "藝俊 玩雪"
+    ]
+   }
+  },
+  {
+   "start": 1132,
+   "ko": "네다섯 살 때 이미 산타의 정체를 알았다며 부모님이 사 준 장난감을 떠올린다",
+   "ja": {
+    "summary": "イェジュン、4、5歳でサンタの正体を知り両親の買ったおもちゃを回想",
+    "keywords": [
+     "サンタ",
+     "おもちゃ"
+    ],
+    "queries": [
+     "イェジュン サンタ",
+     "イェジュン おもちゃ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun knew Santa’s identity at four or five and recalls toys his parents bought",
+    "keywords": [
+     "Santa",
+     "toys",
+     "parents"
+    ],
+    "queries": [
+     "Yejun Santa",
+     "Yejun toys"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊四五歲就知道聖誕老人的真面目，想起爸媽買的玩具",
+    "keywords": [
+     "聖誕老人",
+     "玩具"
+    ],
+    "queries": [
+     "藝俊 聖誕老人",
+     "藝俊 玩具"
+    ]
+   }
+  },
+  {
+   "start": 1256,
+   "ko": "제로 콜라와 일반 콜라는 맛이 다르다고 한다",
+   "ja": {
+    "summary": "イェジュン、ゼロコーラと普通のコーラは味が違うと主張",
+    "keywords": [
+     "ゼロコーラ",
+     "コーラ"
+    ],
+    "queries": [
+     "イェジュン ゼロコーラ",
+     "イェジュン コーラ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says zero sugar cola tastes different from regular cola",
+    "keywords": [
+     "Coke Zero",
+     "cola",
+     "sugar"
+    ],
+    "queries": [
+     "Yejun Coke Zero",
+     "Yejun cola"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說零卡可樂和一般可樂味道不同",
+    "keywords": [
+     "零卡可樂",
+     "可樂"
+    ],
+    "queries": [
+     "藝俊 零卡可樂",
+     "藝俊 可樂"
+    ]
+   }
+  },
+  {
+   "start": 1344,
+   "ko": "슈붕과 팥붕 중 무조건 팥붕을 고르고 동네 붕어빵 가격을 비교한다",
+   "ja": {
+    "summary": "イェジュン、たい焼きはクリームより断然あんこ派で近所の値段を比較",
+    "keywords": [
+     "あんこたい焼き",
+     "たい焼き",
+     "あんこ"
+    ],
+    "queries": [
+     "イェジュン あんこたい焼き",
+     "イェジュン たい焼き"
+    ]
+   },
+   "en": {
+    "summary": "Yejun chooses red bean over custard bungeoppang and compares local prices",
+    "keywords": [
+     "red bean",
+     "bungeoppang"
+    ],
+    "queries": [
+     "Yejun red bean",
+     "Yejun bungeoppang"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊鯛魚燒堅定選紅豆不選奶油，還比較附近的價格",
+    "keywords": [
+     "紅豆鯛魚燒",
+     "鯛魚燒",
+     "紅豆"
+    ],
+    "queries": [
+     "藝俊 紅豆鯛魚燒",
+     "藝俊 鯛魚燒"
+    ]
+   }
+  },
+  {
+   "start": 1417,
+   "ko": "단팥과 양갱을 좋아한다던 예준에게 슈붕에 사과하라는 반응이 돌아온다",
+   "ja": {
+    "summary": "イェジュン、あんこと羊羹好きにクリームたい焼きに謝れとの声",
+    "keywords": [
+     "羊羹",
+     "たい焼き",
+     "あんこ",
+     "声"
+    ],
+    "queries": [
+     "イェジュン 羊羹",
+     "イェジュン たい焼き"
+    ]
+   },
+   "en": {
+    "summary": "Chat demands an apology to custard bungeoppang after Yejun praises red beans and yokan",
+    "keywords": [
+     "yokan",
+     "bungeoppang",
+     "red bean",
+     "apology"
+    ],
+    "queries": [
+     "Yejun yokan",
+     "Yejun bungeoppang"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說喜歡紅豆和羊羹，被要求向奶油鯛魚燒道歉",
+    "keywords": [
+     "羊羹",
+     "鯛魚燒",
+     "紅豆"
+    ],
+    "queries": [
+     "藝俊 羊羹",
+     "藝俊 鯛魚燒"
+    ]
+   }
+  },
+  {
+   "start": 1551,
+   "ko": "가장 자주 먹는 신라면과 별개로 매운 라면을 좋아하면 틈새라면을 추천한다",
+   "ja": {
+    "summary": "イェジュン、普段は辛ラーメン、激辛好きにはトゥムセラーメンを推薦",
+    "keywords": [
+     "トゥムセラーメン",
+     "辛ラーメン"
+    ],
+    "queries": [
+     "イェジュン トゥムセラーメン",
+     "イェジュン 辛ラーメン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun usually eats Shin Ramyun but recommends Teumsae for spice lovers",
+    "keywords": [
+     "Teumsae",
+     "Shin Ramyun"
+    ],
+    "queries": [
+     "Yejun Teumsae",
+     "Yejun Shin Ramyun"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊最常吃辛拉麵，愛吃辣的人推薦縫隙拉麵",
+    "keywords": [
+     "縫隙拉麵",
+     "辛拉麵",
+     "辣"
+    ],
+    "queries": [
+     "藝俊 縫隙拉麵",
+     "藝俊 辛拉麵"
+    ]
+   }
+  },
+  {
+   "start": 1602,
+   "ko": "사슴 같다는 말에 오늘은 루돌프라고 답한다",
+   "ja": {
+    "summary": "イェジュン、鹿みたいと言われ今日はルドルフと回答",
+    "keywords": [
+     "ルドルフ",
+     "鹿"
+    ],
+    "queries": [
+     "イェジュン ルドルフ",
+     "イェジュン 鹿"
+    ]
+   },
+   "en": {
+    "summary": "When fans say he looks like a deer, Yejun says he’s Rudolph today",
+    "keywords": [
+     "Rudolph",
+     "deer"
+    ],
+    "queries": [
+     "Yejun Rudolph",
+     "Yejun deer"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被說像鹿，回答今天是魯道夫",
+    "keywords": [
+     "魯道夫",
+     "鹿"
+    ],
+    "queries": [
+     "藝俊 魯道夫",
+     "藝俊 鹿"
+    ]
+   }
+  },
+  {
+   "start": 1630,
+   "ko": "예준이 틈새라면 광고 모델이 목표라며 멤버 중에 자기가 매운 걸 제일 잘 먹는다고 한다",
+   "ja": {
+    "summary": "イェジュン、トゥムセラーメンのCMを狙いグループ一の辛さ耐性を自負",
+    "keywords": [
+     "トゥムセラーメン",
+     "CM"
+    ],
+    "queries": [
+     "イェジュン トゥムセラーメン",
+     "イェジュン CM"
+    ]
+   },
+   "en": {
+    "summary": "Yejun wants to model for Teumsae Ramyun and claims the group’s highest spice tolerance",
+    "keywords": [
+     "Teumsae",
+     "model"
+    ],
+    "queries": [
+     "Yejun Teumsae",
+     "Yejun model"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊想當縫隙拉麵代言人，自認團內最能吃辣",
+    "keywords": [
+     "縫隙拉麵",
+     "代言人",
+     "辣"
+    ],
+    "queries": [
+     "藝俊 縫隙拉麵",
+     "藝俊 代言人"
+    ]
+   }
+  },
+  {
+   "start": 1705,
+   "ko": "맛을 느낄 수 있을 정도로 매운 걸 좋아하고 엽떡은 오리지널로 먹는다",
+   "ja": {
+    "summary": "イェジュン、味が分かる辛さが好みでヨプトッはオリジナル",
+    "keywords": [
+     "ヨプトッ",
+     "辛いもの",
+     "好み"
+    ],
+    "queries": [
+     "イェジュン ヨプトッ",
+     "イェジュン 辛いもの"
+    ]
+   },
+   "en": {
+    "summary": "Yejun likes heat that leaves room for flavor and orders original Yupdduk",
+    "keywords": [
+     "Yupdduk",
+     "spicy food",
+     "flavor"
+    ],
+    "queries": [
+     "Yejun Yupdduk",
+     "Yejun spicy food"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊愛吃還嚐得到味道的辣，辣炒年糕點原味",
+    "keywords": [
+     "辣炒年糕",
+     "吃辣"
+    ],
+    "queries": [
+     "藝俊 辣炒年糕",
+     "藝俊 吃辣"
+    ]
+   }
+  },
+  {
+   "start": 1810,
+   "ko": "장식 스무 개를 달기로 하고 첫 번째로 좋아하는 돌고래를 고른다",
+   "ja": {
+    "summary": "イェジュン、飾り20個の最初は大好きなイルカ",
+    "keywords": [
+     "イルカ",
+     "クリスマスツリー",
+     "飾り"
+    ],
+    "queries": [
+     "イェジュン イルカ",
+     "イェジュン イルカ クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun picks his beloved dolphin first out of 20 ornaments",
+    "keywords": [
+     "dolphin",
+     "Christmas tree",
+     "ornaments"
+    ],
+    "queries": [
+     "Yejun dolphin",
+     "Yejun dolphin Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊要掛20個裝飾，第一個選了最愛的海豚",
+    "keywords": [
+     "海豚",
+     "聖誕樹",
+     "裝飾"
+    ],
+    "queries": [
+     "藝俊 海豚",
+     "藝俊 海豚 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 1852,
+   "ko": "키가 크다며 하트 장식을 달 곳을 고른다",
+   "ja": {
+    "summary": "イェジュン、背の高さをアピールしハートの飾りの位置を選ぶ",
+    "keywords": [
+     "ハート",
+     "クリスマスツリー",
+     "飾り"
+    ],
+    "queries": [
+     "イェジュン ハート",
+     "イェジュン ハート クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun mentions his height while choosing where to hang a heart",
+    "keywords": [
+     "heart",
+     "Christmas tree",
+     "height"
+    ],
+    "queries": [
+     "Yejun heart",
+     "Yejun heart Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己很高，挑掛愛心裝飾的位置",
+    "keywords": [
+     "愛心",
+     "聖誕樹",
+     "裝飾"
+    ],
+    "queries": [
+     "藝俊 愛心",
+     "藝俊 愛心 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 1886,
+   "ko": "전구를 찾다가 랜덤 장식에 기대를 걸지만 전구가 나오지 않는다",
+   "ja": {
+    "summary": "イェジュン、ランダム飾りに期待するも電球は出ず",
+    "keywords": [
+     "電球",
+     "クリスマスツリー",
+     "飾り",
+     "期待"
+    ],
+    "queries": [
+     "イェジュン 電球",
+     "イェジュン 電球 クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun hopes for lights from the random ornament draw but gets none",
+    "keywords": [
+     "lights",
+     "Christmas tree",
+     "ornament"
+    ],
+    "queries": [
+     "Yejun lights",
+     "Yejun lights Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊期待隨機裝飾抽到燈泡，結果沒抽到",
+    "keywords": [
+     "燈泡",
+     "聖誕樹",
+     "裝飾"
+    ],
+    "queries": [
+     "藝俊 燈泡",
+     "藝俊 燈泡 聖誕樹"
+    ]
+   }
+  },
+  {
    "start": 1962,
    "ko": "돌고래를 좋아하는 이유를 물 능력과 연결하고 물을 얼려 트리에 눈을 내리겠다고 한다",
    "ja": {
@@ -45,6 +898,685 @@
     "queries": [
      "藝俊 水魔法",
      "藝俊 海豚"
+    ]
+   }
+  },
+  {
+   "start": 2109,
+   "ko": "트리를 돌려 예준 사랑해 문구를 한가운데로 가져온다",
+   "ja": {
+    "summary": "ツリーを回して「イェジュン愛してる」を中央へ",
+    "keywords": [
+     "イェジュン愛してる",
+     "クリスマスツリー"
+    ],
+    "queries": [
+     "イェジュン イェジュン愛してる",
+     "イェジュン イェジュン愛してる クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun turns the tree to center “I love you, Yejun”",
+    "keywords": [
+     "love you Yejun",
+     "Christmas tree"
+    ],
+    "queries": [
+     "Yejun love you Yejun",
+     "Yejun love you Yejun Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "轉動聖誕樹把「藝俊我愛你」移到正中央",
+    "keywords": [
+     "藝俊我愛你",
+     "聖誕樹"
+    ],
+    "queries": [
+     "藝俊 藝俊我愛你",
+     "藝俊 藝俊我愛你 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 2208,
+   "ko": "예준이 한노아 바보라고 적힌 쿠키를 주문해 트리 밑에 몰래 숨긴다",
+   "ja": {
+    "summary": "イェジュン、「ハン・ノアのバカ」クッキーを注文しツリーの下に隠す",
+    "keywords": [
+     "ハンノアのバカ",
+     "クリスマスツリー",
+     "クッキー"
+    ],
+    "queries": [
+     "イェジュン ハンノアのバカ",
+     "イェジュン ハンノアのバカ クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun orders a “Silly Han Noah” cookie and hides it under the tree",
+    "keywords": [
+     "Silly Han Noah",
+     "Christmas tree",
+     "cookie"
+    ],
+    "queries": [
+     "Yejun Silly Han Noah",
+     "Yejun Silly Han Noah Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊訂「韓諾亞笨蛋」餅乾偷偷藏在樹下",
+    "keywords": [
+     "韓諾亞笨蛋",
+     "聖誕樹",
+     "餅乾"
+    ],
+    "queries": [
+     "藝俊 韓諾亞笨蛋",
+     "藝俊 韓諾亞笨蛋 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 2287,
+   "ko": "예준이 굴뚝 파티셰에게 플레이브 대박나자 쿠키를 주문한다",
+   "ja": {
+    "summary": "イェジュン、煙突のパティシエに「PLAVE大成功しよう」クッキーを注文",
+    "keywords": [
+     "パティシエ",
+     "クリスマスツリー",
+     "クッキー",
+     "煙突",
+     "成功"
+    ],
+    "queries": [
+     "イェジュン パティシエ",
+     "イェジュン パティシエ クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks the chimney pastry chef for a “Let’s make it big, PLAVE” cookie",
+    "keywords": [
+     "pastry chef",
+     "Christmas tree",
+     "cookie",
+     "chimney"
+    ],
+    "queries": [
+     "Yejun pastry chef",
+     "Yejun pastry chef Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊向煙囪甜點師訂「PLAVE大紅吧」餅乾",
+    "keywords": [
+     "甜點師",
+     "聖誕樹",
+     "餅乾",
+     "煙囪"
+    ],
+    "queries": [
+     "藝俊 甜點師",
+     "藝俊 甜點師 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 2409,
+   "ko": "예준이 봉구는 손이 안 닿는다는 말에 봉구방구 쿠키를 주문한다",
+   "ja": {
+    "summary": "イェジュン、ボングは届かないと言われ「ボングのおなら」クッキーを注文",
+    "keywords": [
+     "ボングのおなら",
+     "クリスマスツリー",
+     "クッキー",
+     "ポングパング"
+    ],
+    "queries": [
+     "イェジュン ボングのおなら",
+     "イェジュン ボングのおなら クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun orders a rhyming “Bonggu Banggu” fart cookie after hearing Bonggu can’t reach",
+    "keywords": [
+     "Bonggu Banggu",
+     "Christmas tree",
+     "cookie",
+     "fart"
+    ],
+    "queries": [
+     "Yejun Bonggu Banggu",
+     "Yejun Bonggu Banggu Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊聽說Bonggu搆不到，就訂了玩韓文諧音的「Bonggu Banggu」放屁餅乾",
+    "keywords": [
+     "Bonggu放屁",
+     "聖誕樹",
+     "餅乾",
+     "Bonggu Banggu"
+    ],
+    "queries": [
+     "藝俊 Bonggu放屁",
+     "藝俊 Bonggu放屁 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 2553,
+   "ko": "예준이 도은호 깐따삐야라고 적힌 쿠키를 주문한다",
+   "ja": {
+    "summary": "イェジュンが「ド・ウノ カンタッピヤ」と書いたクッキーを注文",
+    "keywords": [
+     "カンタッピヤ",
+     "クリスマスツリー",
+     "クッキー"
+    ],
+    "queries": [
+     "イェジュン カンタッピヤ",
+     "イェジュン カンタッピヤ クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun orders a cookie reading “Do Eunho Kkanttappiya”",
+    "keywords": [
+     "Kkanttappiya",
+     "Christmas tree",
+     "cookie"
+    ],
+    "queries": [
+     "Yejun Kkanttappiya",
+     "Yejun Kkanttappiya Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊訂了寫著「都銀虎 Kkanttappiya」的餅乾",
+    "keywords": [
+     "Kkanttappiya",
+     "聖誕樹",
+     "餅乾"
+    ],
+    "queries": [
+     "藝俊 Kkanttappiya",
+     "藝俊 Kkanttappiya 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 2600,
+   "ko": "굴뚝 파티셰가 밤비한테서 왜 그런 쿠키를 만드냐는 카톡이 왔다고 하자 예준이 막아 주겠다고 한다",
+   "ja": {
+    "summary": "イェジュン、バンビからクッキーに抗議のカトクが来たパティシエを守ると約束",
+    "keywords": [
+     "カトク",
+     "クリスマスツリー",
+     "クッキー",
+     "パティシエ"
+    ],
+    "queries": [
+     "イェジュン カトク",
+     "イェジュン カトク クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun promises to protect the chimney baker when Bamby questions the cookies on KakaoTalk",
+    "keywords": [
+     "KakaoTalk",
+     "Christmas tree",
+     "cookie",
+     "chimney"
+    ],
+    "queries": [
+     "Yejun KakaoTalk",
+     "Yejun KakaoTalk Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "斑比傳KakaoTalk質問為何做這種餅乾，藝俊答應保護煙囪甜點師",
+    "keywords": [
+     "KakaoTalk",
+     "聖誕樹",
+     "餅乾",
+     "煙囪"
+    ],
+    "queries": [
+     "藝俊 KakaoTalk",
+     "藝俊 KakaoTalk 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 2741,
+   "ko": "예준에게 하고 싶은 말을 굽자고 했더니 굴뚝에서 퇴근 요청이 온다",
+   "ja": {
+    "summary": "イェジュン、自分への伝言を焼いてと頼むと煙突から退勤希望が届く",
+    "keywords": [
+     "退勤",
+     "クリスマスツリー",
+     "クッキー",
+     "煙突"
+    ],
+    "queries": [
+     "イェジュン 退勤",
+     "イェジュン 退勤 クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun invites a baked message for himself and the chimney asks to clock out",
+    "keywords": [
+     "clock out",
+     "Christmas tree",
+     "cookie",
+     "chimney"
+    ],
+    "queries": [
+     "Yejun clock out",
+     "Yejun clock out Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊請煙囪烤出想對自己說的話，收到想下班的請求",
+    "keywords": [
+     "下班",
+     "聖誕樹",
+     "餅乾",
+     "煙囪"
+    ],
+    "queries": [
+     "藝俊 下班",
+     "藝俊 下班 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 2825,
+   "ko": "예준이 아직 공개되지 않은 마지막 멤버 빨리 보고 싶어 쿠키를 주문한다",
+   "ja": {
+    "summary": "イェジュン、未公開の最後のメンバーに早く会いたいとクッキーを注文",
+    "keywords": [
+     "最後のメンバー",
+     "クリスマスツリー",
+     "クッキー"
+    ],
+    "queries": [
+     "イェジュン 最後のメンバー",
+     "イェジュン 最後のメンバー クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun orders a cookie saying he can’t wait to see the last unrevealed member",
+    "keywords": [
+     "last member",
+     "Christmas tree",
+     "cookie"
+    ],
+    "queries": [
+     "Yejun last member",
+     "Yejun last member Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊訂餅乾寫想快點見到最後一位未公開成員",
+    "keywords": [
+     "最後一位成員",
+     "聖誕樹",
+     "餅乾"
+    ],
+    "queries": [
+     "藝俊 最後一位成員",
+     "藝俊 最後一位成員 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 2929,
+   "ko": "다 같이 행복해야 한다며 마지막 쿠키에 행복을 담는다",
+   "ja": {
+    "summary": "イェジュン、みんなで幸せにと最後のクッキーに願いを込める",
+    "keywords": [
+     "幸せ",
+     "クリスマスツリー",
+     "クッキー"
+    ],
+    "queries": [
+     "イェジュン 幸せ",
+     "イェジュン 幸せ クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun dedicates the last cookie to everyone’s happiness",
+    "keywords": [
+     "happiness",
+     "Christmas tree",
+     "cookie"
+    ],
+    "queries": [
+     "Yejun happiness",
+     "Yejun happiness Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把希望大家都幸福的心願放進最後一片餅乾",
+    "keywords": [
+     "幸福",
+     "聖誕樹",
+     "餅乾",
+     "心願"
+    ],
+    "queries": [
+     "藝俊 幸福",
+     "藝俊 幸福 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 3065,
+   "ko": "안에는 눈이 오고 밖에는 별똥별이 보이는 트리를 감상한다",
+   "ja": {
+    "summary": "イェジュン、中は雪、外は流れ星のツリーを鑑賞",
+    "keywords": [
+     "流れ星",
+     "クリスマスツリー",
+     "雪"
+    ],
+    "queries": [
+     "イェジュン 流れ星",
+     "イェジュン 流れ星 クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun admires the tree with snow indoors and shooting stars outside",
+    "keywords": [
+     "shooting stars",
+     "Christmas tree",
+     "snow"
+    ],
+    "queries": [
+     "Yejun shooting stars",
+     "Yejun shooting stars Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊欣賞聖誕樹，屋裡下雪屋外有流星",
+    "keywords": [
+     "流星",
+     "聖誕樹",
+     "下雪"
+    ],
+    "queries": [
+     "藝俊 流星",
+     "藝俊 流星 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 3167,
+   "ko": "노아에게 쿠키를 만든 사람이 예준이라고 절대 말하지 말라며 약속을 받는다",
+   "ja": {
+    "summary": "イェジュン、クッキーの作者が自分だとノアに言わない約束を取り付ける",
+    "keywords": [
+     "秘密",
+     "クリスマスツリー",
+     "クッキー"
+    ],
+    "queries": [
+     "イェジュン 秘密",
+     "イェジュン 秘密 クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun makes fans promise not to tell Noah he made the cookie",
+    "keywords": [
+     "secret",
+     "Christmas tree",
+     "promise",
+     "cookie"
+    ],
+    "queries": [
+     "Yejun secret",
+     "Yejun secret Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊要大家保證不告訴諾亞餅乾是他做的",
+    "keywords": [
+     "保密",
+     "聖誕樹",
+     "餅乾"
+    ],
+    "queries": [
+     "藝俊 保密",
+     "藝俊 保密 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 3228,
+   "ko": "멤버들이 트리를 완성하면 팬들에게 선물하고 싶다고 한다",
+   "ja": {
+    "summary": "イェジュン、全員で完成させたツリーをファンに贈りたいと話す",
+    "keywords": [
+     "プレゼント",
+     "クリスマスツリー"
+    ],
+    "queries": [
+     "イェジュン プレゼント",
+     "イェジュン プレゼント クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun wants to give fans the tree once all the members finish it",
+    "keywords": [
+     "gift",
+     "Christmas tree"
+    ],
+    "queries": [
+     "Yejun gift",
+     "Yejun gift Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊想等成員完成聖誕樹後送給粉絲",
+    "keywords": [
+     "禮物",
+     "聖誕樹"
+    ],
+    "queries": [
+     "藝俊 禮物",
+     "藝俊 禮物 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 3297,
+   "ko": "쌓인 눈은 녹을 거라며 버티다가 결국 치우겠다고 한다",
+   "ja": {
+    "summary": "イェジュン、雪は解けると言い張るも結局雪かきを約束",
+    "keywords": [
+     "雪かき",
+     "クリスマスツリー"
+    ],
+    "queries": [
+     "イェジュン 雪かき",
+     "イェジュン 雪かき クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun finally agrees to clear the snow after insisting it’ll melt",
+    "keywords": [
+     "snow",
+     "Christmas tree"
+    ],
+    "queries": [
+     "Yejun snow Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊本來堅持積雪會融化，最後答應清雪",
+    "keywords": [
+     "清雪",
+     "聖誕樹"
+    ],
+    "queries": [
+     "藝俊 清雪",
+     "藝俊 清雪 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 3413,
+   "ko": "예준 사랑해와 은호 문구가 보이는 각도에서 캡처 타임을 갖는다",
+   "ja": {
+    "summary": "「イェジュン愛してる」とウノの文字を入れて撮影タイム",
+    "keywords": [
+     "スクショ",
+     "クリスマスツリー",
+     "文字",
+     "撮影"
+    ],
+    "queries": [
+     "イェジュン スクショ",
+     "イェジュン スクショ クリスマスツリー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun poses for screenshots showing “I love you, Yejun” and Eunho’s name",
+    "keywords": [
+     "screenshot",
+     "Christmas tree",
+     "screenshots"
+    ],
+    "queries": [
+     "Yejun screenshot",
+     "Yejun screenshot Christmas tree"
+    ]
+   },
+   "tw": {
+    "summary": "調到看得到「藝俊我愛你」和銀虎字樣的角度讓大家截圖",
+    "keywords": [
+     "截圖",
+     "聖誕樹"
+    ],
+    "queries": [
+     "藝俊 截圖",
+     "藝俊 截圖 聖誕樹"
+    ]
+   }
+  },
+  {
+   "start": 3595,
+   "ko": "예준이 차가운 된장찌개에 직접 도전해 봤는데 그건 아니라고 한다",
+   "ja": {
+    "summary": "イェジュン、冷たい味噌チゲを試したけど無理と報告",
+    "keywords": [
+     "アイス味噌チゲ",
+     "試食",
+     "味噌チゲ"
+    ],
+    "queries": [
+     "イェジュン アイス味噌チゲ",
+     "イェジュン 試食"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tried cold soybean paste stew and wasn’t sold",
+    "keywords": [
+     "cold soybean stew",
+     "tried it",
+     "soybean stew"
+    ],
+    "queries": [
+     "Yejun cold soybean stew",
+     "Yejun tried it"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊親自試了冷大醬湯，覺得真的不行",
+    "keywords": [
+     "冷大醬湯",
+     "試吃",
+     "大醬湯"
+    ],
+    "queries": [
+     "藝俊 冷大醬湯",
+     "藝俊 試吃"
+    ]
+   }
+  },
+  {
+   "start": 3786,
+   "ko": "볼터치를 했냐는 질문에 하지 않았다고 답한다",
+   "ja": {
+    "summary": "イェジュン、チークを塗ったか聞かれ否定",
+    "keywords": [
+     "チーク",
+     "ほっぺ"
+    ],
+    "queries": [
+     "イェジュン チーク",
+     "イェジュン ほっぺ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he isn’t wearing blush",
+    "keywords": [
+     "blush",
+     "cheeks"
+    ],
+    "queries": [
+     "Yejun blush",
+     "Yejun cheeks"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被問有沒有擦腮紅，回答沒有",
+    "keywords": [
+     "腮紅",
+     "臉頰"
+    ],
+    "queries": [
+     "藝俊 腮紅",
+     "藝俊 臉頰"
+    ]
+   }
+  },
+  {
+   "start": 3856,
+   "ko": "다른 멤버들이 자기 이름으로 무언가를 쓰면 꼭 알려 달라고 부탁한다",
+   "ja": {
+    "summary": "イェジュン、他のメンバーが自分の名前で何か書いたら教えてと頼む",
+    "keywords": [
+     "名前",
+     "メンバー"
+    ],
+    "queries": [
+     "イェジュン 名前",
+     "イェジュン メンバー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks for a heads-up if the others write anything using his name",
+    "keywords": [
+     "members",
+     "my name"
+    ],
+    "queries": [
+     "Yejun members",
+     "Yejun my name"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊拜託大家看到其他成員用他的名字寫東西就通知他",
+    "keywords": [
+     "名字",
+     "成員"
+    ],
+    "queries": [
+     "藝俊 名字",
+     "藝俊 成員"
     ]
    }
   }
