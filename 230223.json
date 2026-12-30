@@ -1,0 +1,1657 @@
+{
+ "videoId": "UwAcgi9e0s4",
+ "date": "2023-02-23",
+ "episodes": [
+  {
+   "start": 212,
+   "ko": "은호가 멤버 중 유일한 동생 하민을 소개한다",
+   "ja": {
+    "summary": "ウノ、自分より年下はグループ唯一とハミンを紹介",
+    "keywords": [
+     "年下",
+     "グループ唯一",
+     "末っ子",
+     "弟紹介"
+    ],
+    "queries": [
+     "ウノ 年下 グループ唯一",
+     "ウノ 年下 末っ子"
+    ]
+   },
+   "en": {
+    "summary": "Eunho introduces Hamin as the only member younger than him",
+    "keywords": [
+     "younger",
+     "Youngest member",
+     "Little brother"
+    ],
+    "queries": [
+     "Eunho younger Youngest member",
+     "Eunho younger Little brother"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎介紹團內唯一比自己年紀小的河玟",
+    "keywords": [
+     "唯一",
+     "年紀小",
+     "忙內",
+     "弟弟"
+    ],
+    "queries": [
+     "銀虎 唯一 年紀小",
+     "銀虎 唯一 忙內"
+    ]
+   }
+  },
+  {
+   "start": 271,
+   "ko": "하민이 옆에 있는 은호가 제일 좋다고 답한다",
+   "ja": {
+    "summary": "ハミン、隣の席のウノが一番好きと答える",
+    "keywords": [
+     "好きな兄",
+     "隣の席",
+     "推し選び"
+    ],
+    "queries": [
+     "ハミン 隣の人が一番好き",
+     "ハミン 好きな兄 隣"
+    ]
+   },
+   "en": {
+    "summary": "Hamin picks Eunho sitting beside him as his favorite",
+    "keywords": [
+     "favorite older member",
+     "sitting together",
+     "person beside him"
+    ],
+    "queries": [
+     "Hamin favorite member sitting beside me",
+     "Hamin favorite older brother"
+    ]
+   },
+   "tw": {
+    "summary": "河玟回答最喜歡坐在隔壁的銀虎",
+    "keywords": [
+     "最愛的哥哥",
+     "坐隔壁",
+     "最喜歡誰"
+    ],
+    "queries": [
+     "河玟 最喜歡坐旁邊的人",
+     "河玟 選最愛的哥哥"
+    ]
+   }
+  },
+  {
+   "start": 383,
+   "ko": "은호가 몸에 열이 많아 요즘 춥지 않다고 한다",
+   "ja": {
+    "summary": "ウノ、暑がりで最近は寒くないと話す",
+    "keywords": [
+     "暑がり",
+     "寒くない",
+     "体感温度",
+     "寒さ"
+    ],
+    "queries": [
+     "ウノ 暑がり 寒くない",
+     "ウノ 暑がり 体感温度"
+    ]
+   },
+   "en": {
+    "summary": "Eunho runs hot so he hasn’t felt cold lately",
+    "keywords": [
+     "felt cold",
+     "Body temperature",
+     "Cold weather"
+    ],
+    "queries": [
+     "Eunho felt cold Body temperature",
+     "Eunho felt cold Cold weather"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎體質怕熱，最近都不覺得冷",
+    "keywords": [
+     "怕熱",
+     "不覺得冷",
+     "體感溫度",
+     "怕冷"
+    ],
+    "queries": [
+     "銀虎 怕熱 不覺得冷",
+     "銀虎 怕熱 體感溫度"
+    ]
+   }
+  },
+  {
+   "start": 501,
+   "ko": "방송 전에 은호가 불꽃을 쓴 걸 두고 추워서 그랬냐는 말이 나오자 은호가 하민이 추워해서 그랬다고 둘러댄다",
+   "ja": {
+    "summary": "ウノ、配信前の炎はハミンが寒がっていたからとごまかす",
+    "keywords": [
+     "炎",
+     "寒がっていた",
+     "体感温度"
+    ],
+    "queries": [
+     "ウノ 炎 寒がっていた",
+     "ウノ 炎 体感温度"
+    ]
+   },
+   "en": {
+    "summary": "Eunho claims his pre-show flames were for Hamin who felt cold",
+    "keywords": [
+     "pre-show flames",
+     "felt cold",
+     "Body temperature"
+    ],
+    "queries": [
+     "Eunho pre-show flames felt cold",
+     "Eunho pre-show flames Body temperature"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎辯稱開播前放火焰是因為河玟怕冷",
+    "keywords": [
+     "放火焰",
+     "怕冷",
+     "體感溫度"
+    ],
+    "queries": [
+     "銀虎 放火焰 怕冷",
+     "銀虎 放火焰 體感溫度"
+    ]
+   }
+  },
+  {
+   "start": 630,
+   "ko": "은호와 하민이 키 차이는 1cm인데 앉은키가 달라 보인다고 한다",
+   "ja": {
+    "summary": "ウノとハミン、身長差1cmなのに座高が違って見えると話す",
+    "keywords": [
+     "身長差1cm",
+     "座高",
+     "身長比較"
+    ],
+    "queries": [
+     "ウノ 身長差1cm 座高",
+     "ウノ 身長差1cm 身長比較"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin look different sitting down despite a 1 cm height difference",
+    "keywords": [
+     "sitting down",
+     "1 cm height difference",
+     "Height comparison"
+    ],
+    "queries": [
+     "Eunho sitting down 1 cm height difference",
+     "Eunho sitting down Height comparison"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟身高只差1公分，坐高看起來卻不同",
+    "keywords": [
+     "1 公分",
+     "坐高",
+     "身高比較"
+    ],
+    "queries": [
+     "銀虎 1 公分 坐高",
+     "銀虎 1 公分 身高比較"
+    ]
+   }
+  },
+  {
+   "start": 782,
+   "ko": "은호가 하민이 방송 밖에서 보여 주는 카리스마를 칭찬한다",
+   "ja": {
+    "summary": "ウノ、ハミンの配信外のカリスマ性を絶賛",
+    "keywords": [
+     "配信外",
+     "カリスマ性",
+     "末っ子"
+    ],
+    "queries": [
+     "ウノ 配信外 カリスマ性",
+     "ウノ 配信外 末っ子"
+    ]
+   },
+   "en": {
+    "summary": "Eunho praises Hamin’s off-camera charisma",
+    "keywords": [
+     "off-camera",
+     "charisma",
+     "Youngest member"
+    ],
+    "queries": [
+     "Eunho off-camera charisma",
+     "Eunho off-camera Youngest member"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎稱讚河玟私下很有氣場",
+    "keywords": [
+     "私下",
+     "氣場",
+     "忙內"
+    ],
+    "queries": [
+     "銀虎 私下 氣場",
+     "銀虎 私下 忙內"
+    ]
+   }
+  },
+  {
+   "start": 943,
+   "ko": "은호와 하민이 갑자기 PC방 같다는 반응에 어리둥절해한다",
+   "ja": {
+    "summary": "ウノとハミン、突然ネットカフェみたいと言われ困惑",
+    "keywords": [
+     "ネットカフェ",
+     "困惑",
+     "PCバン"
+    ],
+    "queries": [
+     "ウノ ネットカフェ 困惑",
+     "ウノ ネットカフェ PCバン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin are puzzled by the sudden internet café comparison",
+    "keywords": [
+     "puzzled",
+     "internet café",
+     "PC bang"
+    ],
+    "queries": [
+     "Eunho puzzled internet café",
+     "Eunho puzzled PC bang"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟突然被說像網咖，一頭霧水",
+    "keywords": [
+     "網咖",
+     "霧水",
+     "韓國網咖"
+    ],
+    "queries": [
+     "銀虎 網咖 霧水",
+     "銀虎 韓國網咖 霧水"
+    ]
+   }
+  },
+  {
+   "start": 1057,
+   "ko": "은호가 하민이 아무리 랩을 잘해도 귀여운 동생이라고 한다",
+   "ja": {
+    "summary": "ウノ、ラップがいくら上手くてもハミンはかわいい弟",
+    "keywords": [
+     "ラップ",
+     "かわいい弟",
+     "末っ子"
+    ],
+    "queries": [
+     "ウノ ラップ かわいい弟",
+     "ウノ ラップ 末っ子"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says no amount of rap skill makes Hamin any less of a cute little brother",
+    "keywords": [
+     "rap skill",
+     "cute little brother",
+     "Youngest member"
+    ],
+    "queries": [
+     "Eunho rap skill cute little brother",
+     "Eunho rap skill Youngest member"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎覺得河玟饒舌再厲害也是可愛弟弟",
+    "keywords": [
+     "饒舌",
+     "可愛弟弟",
+     "忙內"
+    ],
+    "queries": [
+     "銀虎 饒舌 可愛弟弟",
+     "銀虎 饒舌 忙內"
+    ]
+   }
+  },
+  {
+   "start": 1105,
+   "ko": "은호와 하민이 함께 부를 곡으로 요즘 것들을 제안한다",
+   "ja": {
+    "summary": "ウノとハミン、デュエットに『Yozm Gang』を提案",
+    "keywords": [
+     "デュエット",
+     "Yozm Gang"
+    ],
+    "queries": [
+     "ウノ デュエット Yozm Gang",
+     "ウノ デュエット"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin suggest Yozm Gang for a duet",
+    "keywords": [
+     "Yozm Gang",
+     "duet"
+    ],
+    "queries": [
+     "Eunho Yozm Gang duet",
+     "Eunho Yozm Gang"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟提議合唱〈Yozm Gang〉",
+    "keywords": [
+     "合唱",
+     "Yozm Gang"
+    ],
+    "queries": [
+     "銀虎 合唱 Yozm Gang",
+     "銀虎 合唱"
+    ]
+   }
+  },
+  {
+   "start": 1156,
+   "ko": "은호와 하민이 노르신은 방송 시청 금지라고 농담한다",
+   "ja": {
+    "summary": "ウノとハミン、ノルシンは視聴禁止と冗談",
+    "keywords": [
+     "ノルシン",
+     "視聴禁止",
+     "視聴制限"
+    ],
+    "queries": [
+     "ウノ ノルシン 視聴禁止",
+     "ウノ ノルシン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin playfully ban Noreushin from watching",
+    "keywords": [
+     "Noreushin",
+     "Viewing restriction"
+    ],
+    "queries": [
+     "Eunho Noreushin Viewing restriction",
+     "Eunho Noreushin"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟開玩笑說Noreushin禁止收看",
+    "keywords": [
+     "Noreushin",
+     "禁止收看",
+     "收看限制"
+    ],
+    "queries": [
+     "銀虎 Noreushin 禁止收看",
+     "銀虎 Noreushin"
+    ]
+   }
+  },
+  {
+   "start": 1287,
+   "ko": "은호가 하민에게 영비 파트는 입술을 튕겨야 한다고 시범을 보인다",
+   "ja": {
+    "summary": "ウノ、Young Bパートで唇を弾くお手本をハミンに見せる",
+    "keywords": [
+     "Young B",
+     "唇を弾く"
+    ],
+    "queries": [
+     "ウノ Young B 唇を弾く",
+     "ウノ Young B"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shows Hamin the lip flick for Young B’s part",
+    "keywords": [
+     "lip flick",
+     "Young B"
+    ],
+    "queries": [
+     "Eunho lip flick Young B",
+     "Eunho lip flick"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎示範給河玟看，唱Young B的部分嘴唇要怎麼彈",
+    "keywords": [
+     "Young B",
+     "彈嘴唇"
+    ],
+    "queries": [
+     "銀虎 Young B 彈嘴唇",
+     "銀虎 Young B"
+    ]
+   }
+  },
+  {
+   "start": 1493,
+   "ko": "은호와 하민이 PC방에서 코인 노래방으로 넘어왔다고 농담한다",
+   "ja": {
+    "summary": "ウノとハミン、ネットカフェからコインカラオケに移ったとボケる",
+    "keywords": [
+     "ネットカフェ",
+     "コインカラオケ",
+     "PCバン"
+    ],
+    "queries": [
+     "ウノ ネットカフェ コインカラオケ",
+     "ウノ ネットカフェ PCバン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin pretend to move from an internet café to coin karaoke",
+    "keywords": [
+     "internet café",
+     "coin karaoke",
+     "PC bang"
+    ],
+    "queries": [
+     "Eunho internet café coin karaoke",
+     "Eunho internet café PC bang"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟笑說從網咖轉場到投幣式KTV",
+    "keywords": [
+     "網咖",
+     "投幣式 KTV",
+     "韓國網咖"
+    ],
+    "queries": [
+     "銀虎 網咖 投幣式 KTV",
+     "銀虎 韓國網咖 投幣式 KTV"
+    ]
+   }
+  },
+  {
+   "start": 1506,
+   "ko": "하민이 동점이냐는 질문에 형이 이겼다고 바로 양보한다",
+   "ja": {
+    "summary": "ハミン、引き分けかと聞かれ即座に兄の勝ちと譲る",
+    "keywords": [
+     "引き分け",
+     "兄の勝ち",
+     "勝敗判定"
+    ],
+    "queries": [
+     "ハミン 引き分け 兄の勝ち",
+     "ハミン 引き分け"
+    ]
+   },
+   "en": {
+    "summary": "Hamin immediately gives the win to Eunho when asked about a tie",
+    "keywords": [
+     "tie",
+     "Tiebreak"
+    ],
+    "queries": [
+     "Hamin tie Rap battle",
+     "Hamin Tiebreak Rap battle"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被問是否平手，馬上讓步說哥哥贏了",
+    "keywords": [
+     "平手",
+     "哥哥贏了",
+     "勝負判定"
+    ],
+    "queries": [
+     "河玟 平手 哥哥贏了",
+     "河玟 平手"
+    ]
+   }
+  },
+  {
+   "start": 1590,
+   "ko": "은호가 공중도덕을 고르고 더콰이엇을 언급하며 랩을 시작한다",
+   "ja": {
+    "summary": "ウノ、『Public Morals』を選びThe Quiettに触れてラップ開始",
+    "keywords": [
+     "Public Morals",
+     "The Quiett",
+     "公共道徳"
+    ],
+    "queries": [
+     "ウノ Public Morals The Quiett",
+     "ウノ Public Morals"
+    ]
+   },
+   "en": {
+    "summary": "Eunho picks Public Morals and mentions The Quiett before rapping",
+    "keywords": [
+     "Public Morals",
+     "The Quiett"
+    ],
+    "queries": [
+     "Eunho Public Morals The Quiett",
+     "Eunho Public Morals"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎選了〈Public Morals〉，提到The Quiett後開饒",
+    "keywords": [
+     "Public Morals",
+     "The Quiett",
+     "公共道德"
+    ],
+    "queries": [
+     "銀虎 Public Morals The Quiett",
+     "銀虎 Public Morals"
+    ]
+   }
+  },
+  {
+   "start": 1886,
+   "ko": "은호와 하민이 훅이 없어 랩이 유난히 길었다고 한다",
+   "ja": {
+    "summary": "ウノとハミン、フックなしでラップが特に長かったと話す",
+    "keywords": [
+     "フックなし",
+     "ラップ"
+    ],
+    "queries": [
+     "ウノ フックなし ラップ",
+     "ウノ フックなし"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin say the rap verse felt extra long with no hook",
+    "keywords": [
+     "rap verse",
+     "no hook"
+    ],
+    "queries": [
+     "Eunho rap verse no hook",
+     "Eunho rap verse"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟覺得沒有副歌讓饒舌段落特別長",
+    "keywords": [
+     "沒有副歌",
+     "饒舌段落"
+    ],
+    "queries": [
+     "銀虎 沒有副歌 饒舌段落",
+     "銀虎 沒有副歌"
+    ]
+   }
+  },
+  {
+   "start": 1906,
+   "ko": "은호와 하민이 긴 랩을 소화한 은호를 랩계의 박지성에 비유한다",
+   "ja": {
+    "summary": "ウノとハミン、長いラップをこなしたウノをラップ界のパク・チソンに例える",
+    "keywords": [
+     "長いラップ",
+     "パク・チソン"
+    ],
+    "queries": [
+     "ウノ 長いラップ パク・チソン",
+     "ウノ 長いラップ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin dub Eunho the Park Ji-sung of rap after his marathon verse",
+    "keywords": [
+     "Park Ji-sung",
+     "marathon verse"
+    ],
+    "queries": [
+     "Eunho Park Ji-sung marathon verse",
+     "Eunho Park Ji-sung"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟把唱完超長饒舌的銀虎比作饒舌界的朴智星",
+    "keywords": [
+     "超長饒舌",
+     "朴智星"
+    ],
+    "queries": [
+     "銀虎 超長饒舌 朴智星",
+     "銀虎 超長饒舌"
+    ]
+   }
+  },
+  {
+   "start": 1935,
+   "ko": "하민이 두 후보 중 Selfmade Orange를 고른다",
+   "ja": {
+    "summary": "ハミン、2曲からSelfmade Orangeを選ぶ",
+    "keywords": [
+     "2曲",
+     "Selfmade Orange"
+    ],
+    "queries": [
+     "ハミン 2曲 Selfmade Orange",
+     "ハミン 2曲"
+    ]
+   },
+   "en": {
+    "summary": "Hamin chooses Selfmade Orange from two tracks",
+    "keywords": [
+     "Selfmade Orange",
+     "two tracks"
+    ],
+    "queries": [
+     "Hamin Selfmade Orange two tracks",
+     "Hamin Selfmade Orange"
+    ]
+   },
+   "tw": {
+    "summary": "河玟從兩首歌中選了Selfmade Orange",
+    "keywords": [
+     "兩首歌",
+     "Selfmade Orange"
+    ],
+    "queries": [
+     "河玟 兩首歌 Selfmade Orange",
+     "河玟 兩首歌"
+    ]
+   }
+  },
+  {
+   "start": 2174,
+   "ko": "은호가 하민의 목소리가 녹음본을 듣는 것 같았다고 극찬한다",
+   "ja": {
+    "summary": "ウノ、ハミンの歌声は音源そのものと絶賛",
+    "keywords": [
+     "歌声",
+     "音源そのもの"
+    ],
+    "queries": [
+     "ウノ 歌声 音源そのもの",
+     "ウノ 歌声"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Hamin’s voice sounds just like a studio recording",
+    "keywords": [
+     "voice",
+     "studio recording"
+    ],
+    "queries": [
+     "Eunho voice studio recording",
+     "Eunho voice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎大讚河玟的聲音像在聽錄音版",
+    "keywords": [
+     "聲音",
+     "錄音版"
+    ],
+    "queries": [
+     "銀虎 聲音 錄音版",
+     "銀虎 聲音"
+    ]
+   }
+  },
+  {
+   "start": 2297,
+   "ko": "은호와 하민이 랩 배틀 마무리 곡으로 죽일놈을 함께 부른다",
+   "ja": {
+    "summary": "ウノとハミン、ラップバトルの締めに『Guilty』を一緒に歌う",
+    "keywords": [
+     "Guilty",
+     "Dynamic Duo"
+    ],
+    "queries": [
+     "ウノ ラップバトル Guilty",
+     "ウノ ラップバトル Dynamic Duo"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin close the rap battle by singing Guilty together",
+    "keywords": [
+     "rap battle",
+     "Guilty",
+     "Dynamic Duo"
+    ],
+    "queries": [
+     "Eunho rap battle Guilty",
+     "Eunho rap battle Dynamic Duo"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟合唱〈Guilty〉為饒舌對決收尾",
+    "keywords": [
+     "Guilty",
+     "Dynamic Duo"
+    ],
+    "queries": [
+     "銀虎 Guilty Dynamic Duo",
+     "銀虎 Guilty"
+    ]
+   }
+  },
+  {
+   "start": 2477,
+   "ko": "은호와 하민이 블루 체크 안무를 보며 도전을 준비한다",
+   "ja": {
+    "summary": "ウノとハミン、Blue Checkの振り付けを見て挑戦準備",
+    "keywords": [
+     "Blue Check",
+     "振り付け",
+     "ダンス宿題"
+    ],
+    "queries": [
+     "ウノ Blue Check 振り付け",
+     "ウノ Blue Check ダンス宿題"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin study the Blue Check choreography before trying it",
+    "keywords": [
+     "Blue Check",
+     "choreography",
+     "Dance homework"
+    ],
+    "queries": [
+     "Eunho Blue Check choreography",
+     "Eunho Blue Check Dance homework"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟看Blue Check的舞步準備挑戰",
+    "keywords": [
+     "Blue Check",
+     "舞步",
+     "舞蹈作業"
+    ],
+    "queries": [
+     "銀虎 Blue Check 舞步",
+     "銀虎 Blue Check 舞蹈作業"
+    ]
+   }
+  },
+  {
+   "start": 2547,
+   "ko": "하민이 은호에게 왼발 뒤꿈치를 고정하라고 알려 준다",
+   "ja": {
+    "summary": "ハミン、ウノに左足のかかと固定を指導",
+    "keywords": [
+     "左足",
+     "かかと固定",
+     "BLUE CHECK",
+     "ダンス宿題"
+    ],
+    "queries": [
+     "ハミン 左足 かかと固定",
+     "ハミン 左足 BLUE CHECK"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells Eunho to keep his left heel planted",
+    "keywords": [
+     "left heel",
+     "planted",
+     "BLUE CHECK",
+     "Dance homework"
+    ],
+    "queries": [
+     "Hamin left heel planted",
+     "Hamin left heel BLUE CHECK"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教銀虎把左腳跟固定住",
+    "keywords": [
+     "左腳跟",
+     "固定住",
+     "BLUE CHECK",
+     "舞蹈作業"
+    ],
+    "queries": [
+     "河玟 左腳跟 固定住",
+     "河玟 左腳跟 BLUE CHECK"
+    ]
+   }
+  },
+  {
+   "start": 2649,
+   "ko": "하민이 은호에게 골반을 잡는 동작도 된다고 설명한다",
+   "ja": {
+    "summary": "ハミン、ウノに腰に手を添える動きでもいいと説明",
+    "keywords": [
+     "腰",
+     "手を添える",
+     "BLUE CHECK",
+     "ダンス宿題"
+    ],
+    "queries": [
+     "ハミン 腰 手を添える",
+     "ハミン 腰 BLUE CHECK"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells Eunho he can also hold his hips",
+    "keywords": [
+     "hips",
+     "BLUE CHECK",
+     "Dance homework"
+    ],
+    "queries": [
+     "Hamin hips BLUE CHECK",
+     "Hamin hips Dance homework"
+    ]
+   },
+   "tw": {
+    "summary": "河玟告訴銀虎也可以用手扶著骨盆",
+    "keywords": [
+     "手扶著",
+     "骨盆",
+     "BLUE CHECK",
+     "舞蹈作業"
+    ],
+    "queries": [
+     "河玟 手扶著 骨盆",
+     "河玟 手扶著 BLUE CHECK"
+    ]
+   }
+  },
+  {
+   "start": 2869,
+   "ko": "은호와 하민이 복잡한 스텝을 뺀 동작이 이제 공식 춤이라고 우긴다",
+   "ja": {
+    "summary": "ウノとハミン、難しいステップを省いた版が公式ダンスだと言い張る",
+    "keywords": [
+     "難しいステップ",
+     "公式ダンス",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "ウノ 難しいステップ 公式ダンス",
+     "ウノ 難しいステップ BLUE CHECK"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin insist the version without tricky steps is now the official dance",
+    "keywords": [
+     "tricky steps",
+     "official dance",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "Eunho tricky steps official dance",
+     "Eunho tricky steps BLUE CHECK"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟堅稱省略複雜腳步的版本才是官方舞步",
+    "keywords": [
+     "複雜腳步",
+     "官方舞步",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "銀虎 複雜腳步 官方舞步",
+     "銀虎 複雜腳步 BLUE CHECK"
+    ]
+   }
+  },
+  {
+   "start": 2985,
+   "ko": "은호가 나머지 수업을 받고 다음 방송에 보여 주겠다고 한다",
+   "ja": {
+    "summary": "ウノ、補習を受けて次回披露すると約束",
+    "keywords": [
+     "補習",
+     "次回披露",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "ウノ 補習 次回披露",
+     "ウノ 補習 BLUE CHECK"
+    ]
+   },
+   "en": {
+    "summary": "Eunho promises a dance demo next time after extra lessons",
+    "keywords": [
+     "dance demo",
+     "extra lessons",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "Eunho dance demo extra lessons",
+     "Eunho dance demo BLUE CHECK"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎答應先補課，下次表演給大家看",
+    "keywords": [
+     "補課",
+     "下次表演",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "銀虎 補課 下次表演",
+     "銀虎 補課 BLUE CHECK"
+    ]
+   }
+  },
+  {
+   "start": 3083,
+   "ko": "은호와 하민이 은호의 열정만큼은 박재범 못지않다는 평을 읽는다",
+   "ja": {
+    "summary": "ウノとハミン、ウノの情熱だけはパク・ジェボム並みという声を読む",
+    "keywords": [
+     "情熱",
+     "パク・ジェボム",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "ウノ 情熱 パク・ジェボム",
+     "ウノ 情熱 BLUE CHECK"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin read that Eunho rivals Jay Park in enthusiasm at least",
+    "keywords": [
+     "Jay Park",
+     "enthusiasm",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "Eunho Jay Park enthusiasm",
+     "Eunho Jay Park BLUE CHECK"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟唸到有人說銀虎至少熱情不輸Jay Park",
+    "keywords": [
+     "熱情",
+     "Jay Park",
+     "BLUE CHECK"
+    ],
+    "queries": [
+     "銀虎 熱情 Jay Park",
+     "銀虎 熱情 BLUE CHECK"
+    ]
+   }
+  },
+  {
+   "start": 3266,
+   "ko": "은호와 하민이 오른손을 치며 파이팅 해야지 동작을 맞춘다",
+   "ja": {
+    "summary": "ウノとハミン、右手を叩いて『Fighting』の振りを合わせる",
+    "keywords": [
+     "右手",
+     "Fighting",
+     "ダンスレッスン",
+     "BSS"
+    ],
+    "queries": [
+     "ウノ 右手 Fighting",
+     "ウノ 右手 ダンスレッスン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin sync their right-hand taps for Fighting",
+    "keywords": [
+     "right-hand taps",
+     "Fighting",
+     "Dance lesson",
+     "BSS"
+    ],
+    "queries": [
+     "Eunho right-hand taps Fighting",
+     "Eunho right-hand taps Dance lesson"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟拍右手對齊〈Fighting〉的動作",
+    "keywords": [
+     "右手",
+     "Fighting",
+     "舞蹈教學",
+     "BSS"
+    ],
+    "queries": [
+     "銀虎 右手 Fighting",
+     "銀虎 右手 舞蹈教學"
+    ]
+   }
+  },
+  {
+   "start": 3444,
+   "ko": "은호가 자기는 춤을 추는 멤버가 아니라고 강조한다",
+   "ja": {
+    "summary": "ウノ、自分はダンス担当じゃないと念押し",
+    "keywords": [
+     "ダンス担当",
+     "念押し",
+     "ダンスレッスン"
+    ],
+    "queries": [
+     "ウノ ダンス担当 念押し",
+     "ウノ ダンス担当 ダンスレッスン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho insists he’s not a dancer in the dance lineup",
+    "keywords": [
+     "not a dancer",
+     "dance lineup",
+     "Dance lesson"
+    ],
+    "queries": [
+     "Eunho not a dancer dance lineup",
+     "Eunho not a dancer Dance lesson"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎強調自己不是團內的舞蹈擔當",
+    "keywords": [
+     "團內",
+     "舞蹈擔當",
+     "舞蹈教學"
+    ],
+    "queries": [
+     "銀虎 團內 舞蹈擔當",
+     "銀虎 團內 舞蹈教學"
+    ]
+   }
+  },
+  {
+   "start": 3539,
+   "ko": "은호와 하민이 춤 수업을 끝내고 고민 타파를 시작한다",
+   "ja": {
+    "summary": "ウノとハミン、ダンスレッスンを終えお悩み相談へ",
+    "keywords": [
+     "ダンスレッスン",
+     "コーナー切り替え"
+    ],
+    "queries": [
+     "ウノ ダンスレッスン コーナー切り替え",
+     "ウノ ダンスレッスン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin switch from dance class to advice time",
+    "keywords": [
+     "dance class",
+     "advice time",
+     "Dance lesson",
+     "Segment change"
+    ],
+    "queries": [
+     "Eunho dance class advice time",
+     "Eunho dance class Dance lesson"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟結束舞蹈課，開始煩惱相談",
+    "keywords": [
+     "舞蹈課",
+     "煩惱相談",
+     "舞蹈教學",
+     "單元轉換"
+    ],
+    "queries": [
+     "銀虎 舞蹈課 煩惱相談",
+     "銀虎 舞蹈課 舞蹈教學"
+    ]
+   }
+  },
+  {
+   "start": 3581,
+   "ko": "하민이 오랜만에 먹은 과자가 맛있었다고 한다",
+   "ja": {
+    "summary": "ハミン、久々のお菓子がおいしかったと話す",
+    "keywords": [
+     "お菓子",
+     "おいしかった",
+     "久々のおやつ",
+     "おやつの味"
+    ],
+    "queries": [
+     "ハミン お菓子 おいしかった",
+     "ハミン お菓子 久々のおやつ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin enjoyed a snack he hadn’t had in ages",
+    "keywords": [
+     "snack",
+     "in ages",
+     "Nostalgic snack",
+     "Snack flavor"
+    ],
+    "queries": [
+     "Hamin snack in ages",
+     "Hamin Nostalgic snack in ages"
+    ]
+   },
+   "tw": {
+    "summary": "河玟覺得久違的零食很好吃",
+    "keywords": [
+     "久違零食",
+     "零食口味",
+     "懷念的味道"
+    ],
+    "queries": [
+     "河玟 久違零食 好吃",
+     "河玟 好久沒吃的零食"
+    ]
+   }
+  },
+  {
+   "start": 3777,
+   "ko": "은호와 하민이 자기 목소리를 듣기 싫다는 고민에 공감하며 각자의 색을 짚는다",
+   "ja": {
+    "summary": "ウノとハミン、自分の声が苦手な気持ちに共感し声の個性を語る",
+    "keywords": [
+     "自分の声",
+     "声の個性"
+    ],
+    "queries": [
+     "ウノ 自分の声 声の個性",
+     "ウノ 自分の声"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin relate to disliking their own voices and discuss distinct vocal colors",
+    "keywords": [
+     "own voices",
+     "vocal colors"
+    ],
+    "queries": [
+     "Eunho own voices vocal colors",
+     "Eunho own voices"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟懂不愛聽自己聲音的感受，聊各自的音色特色",
+    "keywords": [
+     "自己聲音",
+     "音色特色"
+    ],
+    "queries": [
+     "銀虎 自己聲音 音色特色",
+     "銀虎 自己聲音"
+    ]
+   }
+  },
+  {
+   "start": 3924,
+   "ko": "은호와 하민이 오랜만에 청첩장을 주며 밥을 사겠다는 연락을 주제로 상담한다",
+   "ja": {
+    "summary": "ウノとハミン、久々の連絡が結婚式の招待状と食事の誘いという相談に答える",
+    "keywords": [
+     "結婚式の招待状",
+     "食事の誘い"
+    ],
+    "queries": [
+     "ウノ 結婚式の招待状 食事の誘い",
+     "ウノ 結婚式の招待状"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin discuss an old contact offering a meal to deliver a wedding invitation",
+    "keywords": [
+     "meal",
+     "wedding invitation"
+    ],
+    "queries": [
+     "Eunho meal wedding invitation",
+     "Eunho meal"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟討論久沒聯絡的人突然約請吃飯送喜帖",
+    "keywords": [
+     "請吃飯",
+     "喜帖"
+    ],
+    "queries": [
+     "銀虎 請吃飯 喜帖",
+     "銀虎 請吃飯"
+    ]
+   }
+  },
+  {
+   "start": 4117,
+   "ko": "은호와 하민이 운전대만 잡으면 손에 땀이 난다는 사연을 읽는다",
+   "ja": {
+    "summary": "ウノとハミン、ハンドルを握るたび手汗が出るという相談を読む",
+    "keywords": [
+     "ハンドル",
+     "手汗"
+    ],
+    "queries": [
+     "ウノ ハンドル 手汗",
+     "ウノ ハンドル"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin read about sweaty palms behind the steering wheel",
+    "keywords": [
+     "sweaty palms",
+     "steering wheel"
+    ],
+    "queries": [
+     "Eunho sweaty palms steering wheel",
+     "Eunho sweaty palms"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟唸出一握方向盤就手心冒汗的困擾",
+    "keywords": [
+     "方向盤",
+     "手心冒汗"
+    ],
+    "queries": [
+     "銀虎 方向盤 手心冒汗",
+     "銀虎 方向盤"
+    ]
+   }
+  },
+  {
+   "start": 4183,
+   "ko": "은호가 하민의 차를 사라는 조언에 구매를 부추긴다며 제동을 건다",
+   "ja": {
+    "summary": "ウノ、ハミンの車を買う案に購入をあおるなと待った",
+    "keywords": [
+     "車を買う",
+     "購入をあおる"
+    ],
+    "queries": [
+     "ウノ 車を買う 購入をあおる",
+     "ウノ 車を買う"
+    ]
+   },
+   "en": {
+    "summary": "Eunho stops Hamin from pushing a car purchase",
+    "keywords": [
+     "pushing",
+     "car purchase"
+    ],
+    "queries": [
+     "Eunho pushing car purchase",
+     "Eunho pushing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎制止河玟勸人買車，怕他鼓吹消費",
+    "keywords": [
+     "買車",
+     "鼓吹消費"
+    ],
+    "queries": [
+     "銀虎 買車 鼓吹消費",
+     "銀虎 買車"
+    ]
+   }
+  },
+  {
+   "start": 4383,
+   "ko": "은호와 하민이 멍을 때릴 시간을 따로 정해 두자고 권한다",
+   "ja": {
+    "summary": "ウノとハミン、ぼーっとするための時間を決めるよう勧める",
+    "keywords": [
+     "ぼーっとする",
+     "時間を決める"
+    ],
+    "queries": [
+     "ウノ ぼーっとする 時間を決める",
+     "ウノ ぼーっとする"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin suggest setting aside time for zoning out",
+    "keywords": [
+     "setting aside time",
+     "zoning out"
+    ],
+    "queries": [
+     "Eunho setting aside time zoning out",
+     "Eunho setting aside time"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟建議特別排時間放空",
+    "keywords": [
+     "排時間",
+     "放空"
+    ],
+    "queries": [
+     "銀虎 排時間 放空",
+     "銀虎 排時間"
+    ]
+   }
+  },
+  {
+   "start": 4433,
+   "ko": "은호와 하민이 대표 아들에게 한마디 할지 퇴사할지 고민하는 사연을 읽는다",
+   "ja": {
+    "summary": "ウノとハミン、社長の息子に一言言うか退職するかの相談を読む",
+    "keywords": [
+     "社長の息子",
+     "退職"
+    ],
+    "queries": [
+     "ウノ 社長の息子 退職",
+     "ウノ 社長の息子"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin read about confronting the CEO’s son or quitting",
+    "keywords": [
+     "CEO’s son",
+     "quitting"
+    ],
+    "queries": [
+     "Eunho CEO’s son quitting",
+     "Eunho CEO’s son"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟唸出該找老闆兒子理論還是離職的煩惱",
+    "keywords": [
+     "老闆兒子",
+     "離職"
+    ],
+    "queries": [
+     "銀虎 老闆兒子 離職",
+     "銀虎 老闆兒子"
+    ]
+   }
+  },
+  {
+   "start": 4491,
+   "ko": "은호와 하민이 사수에게 그만두고 싶을 정도로 힘들다고 털어놓는 방법을 제안한다",
+   "ja": {
+    "summary": "ウノとハミン、辞めたいほどつらいと指導役に打ち明ける案を出す",
+    "keywords": [
+     "辞めたい",
+     "指導役"
+    ],
+    "queries": [
+     "ウノ 辞めたい 指導役",
+     "ウノ 辞めたい"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin suggest telling a work mentor things are bad enough to quit",
+    "keywords": [
+     "work mentor",
+     "quit"
+    ],
+    "queries": [
+     "Eunho work mentor quit",
+     "Eunho work mentor"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟建議向帶人的前輩坦白壓力大到想離職",
+    "keywords": [
+     "帶人的前輩",
+     "想離職"
+    ],
+    "queries": [
+     "銀虎 帶人的前輩 想離職",
+     "銀虎 帶人的前輩"
+    ]
+   }
+  },
+  {
+   "start": 4667,
+   "ko": "은호와 하민이 직접 사연을 읽어 보니 크게 공감됐다고 한다",
+   "ja": {
+    "summary": "ウノとハミン、相談文を直接読んで深く共感したと話す",
+    "keywords": [
+     "相談文",
+     "共感"
+    ],
+    "queries": [
+     "ウノ 相談文 共感",
+     "ウノ 相談文"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin found the advice letters especially relatable when reading them personally",
+    "keywords": [
+     "advice letters",
+     "empathy",
+     "listener concerns"
+    ],
+    "queries": [
+     "Eunho relating to listeners",
+     "Eunho reading concerns in person"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟親自讀煩惱投稿後特別有共鳴",
+    "keywords": [
+     "煩惱投稿",
+     "共鳴"
+    ],
+    "queries": [
+     "銀虎 煩惱投稿 共鳴",
+     "銀虎 煩惱投稿"
+    ]
+   }
+  },
+  {
+   "start": 4741,
+   "ko": "은호와 하민이 결혼하려면 팬도 버추얼이 돼야 하냐는 질문을 받는다",
+   "ja": {
+    "summary": "ウノとハミン、結婚するにはファンもバーチャル化が必要か聞かれる",
+    "keywords": [
+     "結婚",
+     "バーチャル化",
+     "結婚観"
+    ],
+    "queries": [
+     "ウノ 結婚 バーチャル化",
+     "ウノ 結婚観 バーチャル化"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin are asked if fans must go virtual to marry them",
+    "keywords": [
+     "go virtual",
+     "marry",
+     "Marriage"
+    ],
+    "queries": [
+     "Eunho go virtual marry",
+     "Eunho go virtual Marriage"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟被問粉絲想結婚是否也得虛擬化",
+    "keywords": [
+     "結婚",
+     "虛擬化",
+     "婚姻觀"
+    ],
+    "queries": [
+     "銀虎 結婚 虛擬化",
+     "銀虎 結婚 婚姻觀"
+    ]
+   }
+  },
+  {
+   "start": 4772,
+   "ko": "은호와 하민이 평생 함께 간다는 점에서 데뷔가 결혼과 같다고 답한다",
+   "ja": {
+    "summary": "ウノとハミン、一生一緒という意味でデビューは結婚と答える",
+    "keywords": [
+     "一生一緒",
+     "デビューは結婚",
+     "結婚観"
+    ],
+    "queries": [
+     "ウノ 一生一緒 デビューは結婚",
+     "ウノ 一生一緒 結婚観"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin compare debut to marriage because it means staying together for life",
+    "keywords": [
+     "debut to marriage",
+     "staying together for life",
+     "Marriage"
+    ],
+    "queries": [
+     "Eunho debut to marriage staying together for life",
+     "Eunho Marriage staying together for life"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟回答出道就像結婚，因為要相伴一生",
+    "keywords": [
+     "出道就像結婚",
+     "相伴一生",
+     "婚姻觀"
+    ],
+    "queries": [
+     "銀虎 出道就像結婚 相伴一生",
+     "銀虎 出道就像結婚 婚姻觀"
+    ]
+   }
+  },
+  {
+   "start": 4881,
+   "ko": "은호와 하민이 버스를 타고 다닌다고 한다",
+   "ja": {
+    "summary": "ウノとハミン、移動手段はバスだと明かす",
+    "keywords": [
+     "移動手段",
+     "バス",
+     "公共交通"
+    ],
+    "queries": [
+     "ウノ 移動手段 バス",
+     "ウノ 移動手段 公共交通"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin say they get around by bus",
+    "keywords": [
+     "get around",
+     "bus",
+     "Public transit"
+    ],
+    "queries": [
+     "Eunho get around bus",
+     "Eunho get around Public transit"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟透露平常搭公車代步",
+    "keywords": [
+     "搭公車",
+     "代步",
+     "大眾運輸"
+    ],
+    "queries": [
+     "銀虎 搭公車 代步",
+     "銀虎 搭公車 大眾運輸"
+    ]
+   }
+  },
+  {
+   "start": 4965,
+   "ko": "은호와 하민이 원래 방송 종료 시각이 8시 반이었다고 밝힌다",
+   "ja": {
+    "summary": "ウノとハミン、終了予定はもともと8時半だったと明かす",
+    "keywords": [
+     "終了予定",
+     "8時半",
+     "延長配信",
+     "終了時刻"
+    ],
+    "queries": [
+     "ウノ 終了予定 8時半",
+     "ウノ 終了予定 延長配信"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin reveal the scheduled ending was 8:30",
+    "keywords": [
+     "scheduled ending",
+     "8:30",
+     "Stream overtime",
+     "Scheduled finish"
+    ],
+    "queries": [
+     "Eunho scheduled ending 8:30",
+     "Eunho scheduled ending Stream overtime"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟透露原本預計8點半下播",
+    "keywords": [
+     "8 點半",
+     "延長直播",
+     "原訂結束時間"
+    ],
+    "queries": [
+     "銀虎 8 點半 延長直播",
+     "銀虎 8 點半 原訂結束時間"
+    ]
+   }
+  },
+  {
+   "start": 5161,
+   "ko": "은호가 곧 다시 보고 싶다는 뜻으로 keshi의 Too Soon을 마지막 곡으로 고른다",
+   "ja": {
+    "summary": "ウノ、またすぐ会いたいと最後にkeshiのToo Soonを選ぶ",
+    "keywords": [
+     "keshi",
+     "Too Soon",
+     "エンディング曲"
+    ],
+    "queries": [
+     "ウノ keshi Too Soon",
+     "ウノ keshi エンディング曲"
+    ]
+   },
+   "en": {
+    "summary": "Eunho closes with keshi’s Too Soon hoping to meet again soon",
+    "keywords": [
+     "keshi",
+     "Too Soon",
+     "Closing track"
+    ],
+    "queries": [
+     "Eunho keshi Too Soon",
+     "Eunho keshi Closing track"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎希望很快再見，選keshi的Too Soon當最後一首",
+    "keywords": [
+     "keshi",
+     "Too Soon",
+     "片尾曲"
+    ],
+    "queries": [
+     "銀虎 keshi Too Soon",
+     "銀虎 keshi 片尾曲"
+    ]
+   }
+  }
+ ]
+}
