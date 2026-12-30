@@ -3,6 +3,1206 @@
  "date": "2025-02-13",
  "episodes": [
   {
+   "start": 216,
+   "ko": "노아와 예준이 하민의 턱 근육과 보톡스 얘기로 놀린다",
+   "ja": {
+    "summary": "ノアとイェジュンがハミンのあごの筋肉とボトックスの話題でからかう",
+    "keywords": [
+     "あごの筋肉",
+     "ボトックス",
+     "ポージング",
+     "体格"
+    ],
+    "queries": [
+     "ハミン あご 筋肉",
+     "イェジュン ハミン ボトックス"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun tease Hamin about his jaw muscles and joke about why he doesn’t get Botox",
+    "keywords": [
+     "jaw muscle",
+     "Botox",
+     "posing",
+     "build"
+    ],
+    "queries": [
+     "Hamin jaw muscle",
+     "Yejun Hamin Botox"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和藝俊拿河玟的下顎肌肉與肉毒桿菌開他玩笑",
+    "keywords": [
+     "下顎肌",
+     "肉毒桿菌",
+     "擺姿勢",
+     "體格"
+    ],
+    "queries": [
+     "河玟 下顎肌",
+     "藝俊 河玟 肉毒"
+    ]
+   }
+  },
+  {
+   "start": 351,
+   "ko": "뮤직비디오 상처가 케찹인지 얘기하다 밤비 팔 상처를 본다",
+   "ja": {
+    "summary": "MVの傷がケチャップかどうか話す中、バンビの腕の傷跡に話題が移る",
+    "keywords": [
+     "傷",
+     "ケチャップ",
+     "MV",
+     "前腕筋"
+    ],
+    "queries": [
+     "ノア 傷 ケチャップ",
+     "バンビ 腕 傷"
+    ]
+   },
+   "en": {
+    "summary": "While joking about whether the wounds in the MV are ketchup, the members notice a mark on Bamby’s arm and tease him",
+    "keywords": [
+     "wound",
+     "ketchup",
+     "MV",
+     "forearm"
+    ],
+    "queries": [
+     "Noah ketchup wound",
+     "Bamby arm mark"
+    ]
+   },
+   "tw": {
+    "summary": "成員們聊著MV裡的傷口是不是番茄醬，接著注意到斑比手臂上的痕跡並開他玩笑",
+    "keywords": [
+     "傷口",
+     "番茄醬",
+     "MV",
+     "前臂肌"
+    ],
+    "queries": [
+     "諾亞 傷口 番茄醬",
+     "斑比 手臂 傷口"
+    ]
+   }
+  },
+  {
+   "start": 601,
+   "ko": "쇼챔피언 1위 소감을 말하다가 2월 첫 소감 순서로 노아를 몰아간다",
+   "ja": {
+    "summary": "「SHOW CHAMPION」1位の感想を話す際、2月最初の感想順はノアからだと押し付ける",
+    "keywords": [
+     "SHOW CHAMPION",
+     "1位",
+     "感想",
+     "作戦"
+    ],
+    "queries": [
+     "イェジュン ノア 感想",
+     "SHOW CHAMPION 1位 感想"
+    ]
+   },
+   "en": {
+    "summary": "While sharing thoughts on winning first place on “Show Champion,” the members gang up on Noah to go first in February",
+    "keywords": [
+     "Show Champion",
+     "first place",
+     "speech",
+     "scheme"
+    ],
+    "queries": [
+     "Yejun Noah speech",
+     "Show Champion 1st place"
+    ]
+   },
+   "tw": {
+    "summary": "成員們發表《Show Champion》一位感言時，合謀規定二月第一個說感言的一律是諾亞",
+    "keywords": [
+     "Show Champion",
+     "一位",
+     "感言",
+     "陷阱"
+    ],
+    "queries": [
+     "藝俊 諾亞 感言",
+     "Show Champion 一位 感言"
+    ]
+   }
+  },
+  {
+   "start": 795,
+   "ko": "미니 3집 초동 103만 장을 축하하고 기사에 난 통장 잔고를 말한다",
+   "ja": {
+    "summary": "ミニ3集の初動103万枚を祝い、記事に出たバンビの口座残高の話題で盛り上がる",
+    "keywords": [
+     "初動",
+     "103万枚",
+     "記事",
+     "口座残高"
+    ],
+    "queries": [
+     "バンビ 口座残高 記事",
+     "Caligo 初動 103万枚"
+    ]
+   },
+   "en": {
+    "summary": "The members celebrate 1.03 million first-week sales for their 3rd mini album and laugh about an article covering Bamby’s bank balance",
+    "keywords": [
+     "first week sales",
+     "1.03 million",
+     "article",
+     "bank balance"
+    ],
+    "queries": [
+     "Bamby bank balance",
+     "Caligo 1.03 million"
+    ]
+   },
+   "tw": {
+    "summary": "成員們慶祝迷你三輯首週銷量突破103萬張，還聊到報導裡寫出的斑比存款餘額",
+    "keywords": [
+     "首週銷量",
+     "103萬張",
+     "新聞",
+     "存款餘額"
+    ],
+    "queries": [
+     "斑比 存款 餘額",
+     "Caligo 首週 103萬張"
+    ]
+   }
+  },
+  {
+   "start": 901,
+   "ko": "양꼬치 먹다가 플레이브가 결성됐다는 기사와 노아의 부탁을 말한다",
+   "ja": {
+    "summary": "「羊肉串を食べている時にPLAVEが結成された」という記事と、ノアの必死の頼みを話す",
+    "keywords": [
+     "羊肉串",
+     "結成",
+     "記事",
+     "膝"
+    ],
+    "queries": [
+     "ウノ 羊肉串 記事",
+     "ハミン ノア 膝"
+    ]
+   },
+   "en": {
+    "summary": "Eunho talks about the article claiming PLAVE formed over lamb skewers, and Hamin jokes that Noah begged him on his knees to join",
+    "keywords": [
+     "lamb skewers",
+     "formation",
+     "article",
+     "knees"
+    ],
+    "queries": [
+     "Eunho lamb skewers",
+     "Hamin Noah knees"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎聊到「吃羊肉串時組成PLAVE」的新聞標題，河玟則開玩笑說諾亞當初是下跪求他加入的",
+    "keywords": [
+     "羊肉串",
+     "組成",
+     "新聞",
+     "下跪"
+    ],
+    "queries": [
+     "銀虎 羊肉串 新聞",
+     "河玟 諾亞 下跪"
+    ]
+   }
+  },
+  {
+   "start": 1035,
+   "ko": "멜론 20억 스트리밍을 1억 시간으로 환산하다가 계산 실수를 한다",
+   "ja": {
+    "summary": "Melon20億回ストリーミングを1億時間に換算する途中、バンビが計算を間違えてしまう",
+    "keywords": [
+     "20億回",
+     "ストリーミング",
+     "計算",
+     "暗算"
+    ],
+    "queries": [
+     "バンビ 計算ミス",
+     "Melon 20億 ストリーミング"
+    ]
+   },
+   "en": {
+    "summary": "While converting 2 billion Melon streams into 100 million hours, Bamby misreads the numbers and slips up on the math",
+    "keywords": [
+     "2 billion",
+     "streaming",
+     "math",
+     "misread"
+    ],
+    "queries": [
+     "Bamby math mistake",
+     "Melon 2 billion streams"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把Melon 20億次串流換算成1億小時時不小心看錯數字，鬧出算數失誤",
+    "keywords": [
+     "20億次",
+     "串流",
+     "計算",
+     "心算"
+    ],
+    "queries": [
+     "斑比 算錯",
+     "Melon 20億 串流"
+    ]
+   }
+  },
+  {
+   "start": 1235,
+   "ko": "엠카 3위 소감 뒤 노아의 머리가 고정 안 돼 뚜껑 같다고 놀린다",
+   "ja": {
+    "summary": "「M COUNTDOWN」3位の感想の後、髪を固めていないノアの頭がフタみたいだとからかう",
+    "keywords": [
+     "M COUNTDOWN",
+     "3位",
+     "髪",
+     "フタ"
+    ],
+    "queries": [
+     "ノア 髪 フタ",
+     "バンビ ハミン フタ"
+    ]
+   },
+   "en": {
+    "summary": "After thanking fans for third place on “M Countdown,” the members tease Noah’s unstyled hair for looking like a lid",
+    "keywords": [
+     "M Countdown",
+     "third place",
+     "hair",
+     "lid"
+    ],
+    "queries": [
+     "Noah hair lid",
+     "Bamby Hamin hair"
+    ]
+   },
+   "tw": {
+    "summary": "發表《M Countdown》第三名感言後，成員們吐槽諾亞沒定型的頭髮像個蓋子",
+    "keywords": [
+     "M Countdown",
+     "第三名",
+     "頭髮",
+     "蓋子"
+    ],
+    "queries": [
+     "諾亞 頭髮 蓋子",
+     "斑比 河玟 蓋子"
+    ]
+   }
+  },
+  {
+   "start": 1395,
+   "ko": "내 생에 아름다운 커버 이벤트와 힙합 톤이었던 믹스 비하인드를 말한다",
+   "ja": {
+    "summary": "「Beautiful Moment」カバーのサプライズイベントや、最初はヒップホップ調だったミックスの裏話を明かす",
+    "keywords": [
+     "カバー曲",
+     "ミックス",
+     "イベント",
+     "バラード"
+    ],
+    "queries": [
+     "ノア カバー曲 ミックス",
+     "ウノ ノア 嘘"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains the surprise behind his “Beautiful Moment” cover and shares that the first mix accidentally sounded too much like hip-hop",
+    "keywords": [
+     "cover song",
+     "mix",
+     "event",
+     "ballad"
+    ],
+    "queries": [
+     "Noah cover mix",
+     "Noah hip-hop ballad"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞分享翻唱《Beautiful Moment》驚喜企劃，以及起初混音太像嘻哈風格的幕後故事",
+    "keywords": [
+     "翻唱曲",
+     "混音",
+     "驚喜",
+     "抒情歌"
+    ],
+    "queries": [
+     "諾亞 翻唱 混音",
+     "銀虎 諾亞 惡作劇"
+    ]
+   }
+  },
+  {
+   "start": 1419,
+   "ko": "인급음 9위에 플레이브 곡들이 많이 오른 것을 보고 뿌듯해한다",
+   "ja": {
+    "summary": "人気急上昇中の音楽9位にPLAVEの曲がたくさん入っているのを見て誇らしく思う",
+    "keywords": [
+     "急上昇音楽",
+     "9位",
+     "Dash",
+     "カバー曲"
+    ],
+    "queries": [
+     "ノア 急上昇音楽 9位",
+     "PLAVE 急上昇"
+    ]
+   },
+   "en": {
+    "summary": "The members feel proud seeing so many PLAVE songs, including “Dash” and Noah’s cover, charting high on YouTube’s trending music",
+    "keywords": [
+     "trending music",
+     "9th place",
+     "Dash",
+     "cover song"
+    ],
+    "queries": [
+     "Noah trending music",
+     "PLAVE trending 9th"
+    ]
+   },
+   "tw": {
+    "summary": "成員們看到熱門音樂榜第9名與許多PLAVE歌曲都上榜，感到非常開心又驕傲",
+    "keywords": [
+     "熱門音樂",
+     "第9名",
+     "Dash",
+     "翻唱曲"
+    ],
+    "queries": [
+     "諾亞 熱門音樂 第9名",
+     "PLAVE 熱門榜"
+    ]
+   }
+  },
+  {
+   "start": 1475,
+   "ko": "예준이 아침 7시 반 기상과 언어 수업 등 갓생 계획을 밝힌다",
+   "ja": {
+    "summary": "イェジュンが朝7時半起床や語学レッスンなどの「充実生活」計画を明かす",
+    "keywords": [
+     "充実生活",
+     "起床",
+     "語学レッスン",
+     "スケジュール"
+    ],
+    "queries": [
+     "イェジュン 充実生活 計画",
+     "イェジュン 朝 起床"
+    ]
+   },
+   "en": {
+    "summary": "Yejun shares his productive daily routine plan, including waking up at 7:30 a.m. and taking language lessons",
+    "keywords": [
+     "productive life",
+     "wake up",
+     "language class",
+     "schedule"
+    ],
+    "queries": [
+     "Yejun morning routine",
+     "Yejun language class"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊公開自己的「充實人生」計畫，包含早上七點半起床和上語言課",
+    "keywords": [
+     "充實人生",
+     "起床",
+     "語言課",
+     "行程"
+    ],
+    "queries": [
+     "藝俊 充實人生 計畫",
+     "藝俊 早起"
+    ]
+   }
+  },
+  {
+   "start": 1694,
+   "ko": "노아가 노화 때문에 햇빛을 피하고 빛 하민 D를 언급한다",
+   "ja": {
+    "summary": "ノアが老化を気にして日差しを避けていると話し、「ピッハミンディ（光ハミンD）」に言及する",
+    "keywords": [
+     "日差し",
+     "老化",
+     "ビタミンD",
+     "プリンセス"
+    ],
+    "queries": [
+     "ノア 日差し 老化",
+     "ノア 光ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Noah jokes that he avoids sunlight to prevent aging and says he gets all his vitamin D from “Light Hamin D”",
+    "keywords": [
+     "sunlight",
+     "aging",
+     "vitamin D",
+     "princess"
+    ],
+    "queries": [
+     "Noah sunlight aging",
+     "Noah vitamin D Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞開玩笑說怕老化所以不太曬太陽，還說有「光河玟D」就不缺維他命D",
+    "keywords": [
+     "陽光",
+     "老化",
+     "維他命D",
+     "公主"
+    ],
+    "queries": [
+     "諾亞 陽光 老化",
+     "諾亞 維他命D"
+    ]
+   }
+  },
+  {
+   "start": 1809,
+   "ko": "닭가슴살 대신 악마의 음식을 먹어 곰주가 된 노아와 하민을 놀린다",
+   "ja": {
+    "summary": "鶏むね肉の代わりに悪魔の食べ物を食べて「クマ姫」になったノアとハミンをからかう",
+    "keywords": [
+     "クマ姫",
+     "鶏むね肉",
+     "誘惑",
+     "振り付け"
+    ],
+    "queries": [
+     "ノア クマ姫 鶏むね肉",
+     "ハミン ノア 誘惑"
+    ]
+   },
+   "en": {
+    "summary": "The members tease Noah and Hamin for turning into “bear princesses” after eating tasty food instead of chicken breast",
+    "keywords": [
+     "bear princess",
+     "chicken breast",
+     "temptation"
+    ],
+    "queries": [
+     "Noah bear princess",
+     "Hamin chicken breast"
+    ]
+   },
+   "tw": {
+    "summary": "成員們吐槽諾亞和河玟不吃雞胸肉改吃邪惡美食，變成了「熊主」",
+    "keywords": [
+     "熊主",
+     "雞胸肉",
+     "誘惑",
+     "編舞"
+    ],
+    "queries": [
+     "諾亞 熊主 雞胸肉",
+     "河玟 諾亞 誘惑"
+    ]
+   }
+  },
+  {
+   "start": 1866,
+   "ko": "라면 먹기 전 짜증 내는 멤버들의 태도와 변호사 같은 변명을 폭로한다",
+   "ja": {
+    "summary": "ラーメンを食べる前にイライラしたふりをするメンバーの態度と弁護士のような言い訳を明かす",
+    "keywords": [
+     "ラーメン",
+     "イライラ",
+     "言い訳",
+     "チートデイ"
+    ],
+    "queries": [
+     "イェジュン ラーメン イライラ",
+     "ウノ ラーメン 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Yejun exposes how the members act annoyed and make lawyer-like excuses whenever they want to eat ramen",
+    "keywords": [
+     "ramen",
+     "annoyed",
+     "excuse",
+     "cheat day"
+    ],
+    "queries": [
+     "Yejun ramen annoyed",
+     "Eunho ramen excuse"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊爆料成員們每次想吃泡麵前都會先假裝心情煩躁，再像律師一樣找藉口辯護",
+    "keywords": [
+     "泡麵",
+     "煩躁",
+     "藉口",
+     "放縱日"
+    ],
+    "queries": [
+     "藝俊 泡麵 煩躁",
+     "銀虎 泡麵 藉口"
+    ]
+   }
+  },
+  {
+   "start": 1999,
+   "ko": "짜장면이 맛없어 짜증 났던 일에 은호가 공감하자 대문자 에프라고 한다",
+   "ja": {
+    "summary": "ジャージャー麺が不味くて腹が立った話にウノが共感し、ノアが「大文字のF」と評価する",
+    "keywords": [
+     "ジャージャー麺",
+     "共感",
+     "MBTI",
+     "Fタイプ"
+    ],
+    "queries": [
+     "ノア ウノ Fタイプ",
+     "ウノ 大文字 F"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho strongly relates to Noah being upset over bad jajangmyeon, Noah calls him a capital “F”",
+    "keywords": [
+     "jajangmyeon",
+     "empathy",
+     "MBTI",
+     "feeling type"
+    ],
+    "queries": [
+     "Noah Eunho MBTI",
+     "Eunho capital F"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說點到難吃的炸醬麵很氣，銀虎超有共鳴，被諾亞稱作「大寫的F」",
+    "keywords": [
+     "炸醬麵",
+     "共鳴",
+     "MBTI",
+     "F人"
+    ],
+    "queries": [
+     "諾亞 銀虎 F人",
+     "銀虎 大寫 F"
+    ]
+   }
+  },
+  {
+   "start": 2056,
+   "ko": "한노아 2025 1편의 성인식 앵콜 요청에 노아가 연습하러 자리를 비운다",
+   "ja": {
+    "summary": "「ハン・ノア2025」第1弾の「成人式」アンコール要求に、ノアが練習するため席を外す",
+    "keywords": [
+     "成人式",
+     "アンコール",
+     "練習",
+     "トーク"
+    ],
+    "queries": [
+     "ノア 成人式 アンコール",
+     "バンビ 成人式"
+    ]
+   },
+   "en": {
+    "summary": "Asked for an encore of “Coming of Age Ceremony” from Han Noah 2025, Noah steps aside to quickly practice the dance",
+    "keywords": [
+     "Coming of Age Ceremony",
+     "encore",
+     "practice"
+    ],
+    "queries": [
+     "Noah encore dance",
+     "Bamby Coming of Age"
+    ]
+   },
+   "tw": {
+    "summary": "被要求安可《韓諾亞2025》第一篇的〈成人禮〉，諾亞便先暫離現場去練習",
+    "keywords": [
+     "成人禮",
+     "安可",
+     "練習",
+     "聊天"
+    ],
+    "queries": [
+     "諾亞 成人禮 安可",
+     "斑比 成人禮"
+    ]
+   }
+  },
+  {
+   "start": 2098,
+   "ko": "예준의 위플래시 안무를 보고 은호가 견제가 됐다고 하고 예준은 연습을 많이 했다고 한다",
+   "ja": {
+    "summary": "イェジュンの「Whiplash」の振り付けを見てウノが牽制されたと話し、イェジュンはたくさん練習したと答える",
+    "keywords": [
+     "Whiplash",
+     "振り付け",
+     "牽制",
+     "練習"
+    ],
+    "queries": [
+     "ウノ イェジュン Whiplash",
+     "イェジュン Whiplash 練習"
+    ]
+   },
+   "en": {
+    "summary": "Eunho admits he felt threatened after watching Yejun dance “Whiplash,” and Yejun says he practiced it a lot",
+    "keywords": [
+     "Whiplash",
+     "choreography",
+     "rival",
+     "practice"
+    ],
+    "queries": [
+     "Eunho Yejun Whiplash",
+     "Yejun Whiplash practice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說看了藝俊跳〈Whiplash〉後感到很有危機感，藝俊則笑說自己練了很久",
+    "keywords": [
+     "Whiplash",
+     "編舞",
+     "危機感",
+     "練習"
+    ],
+    "queries": [
+     "銀虎 藝俊 Whiplash",
+     "藝俊 Whiplash 練習"
+    ]
+   }
+  },
+  {
+   "start": 2173,
+   "ko": "노아가 샵에서 헤어 고정하는 동안 라디오쇼 콘셉트로 시간을 때운다",
+   "ja": {
+    "summary": "ノアがサロンで髪をセットしている間、メンバーたちがラジオ番組風のコントで場をつなぐ",
+    "keywords": [
+     "ラジオ",
+     "ヘアセット",
+     "スプレー",
+     "ワックス"
+    ],
+    "queries": [
+     "ハミン ノア ラジオ",
+     "ノア サロン セット"
+    ]
+   },
+   "en": {
+    "summary": "While Noah gets his hair fixed with spray off-camera, the members fill the airtime with a radio show skit",
+    "keywords": [
+     "radio",
+     "hairspray",
+     "wax",
+     "skit"
+    ],
+    "queries": [
+     "Hamin Noah radio",
+     "Noah hairspray skit"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞趁空去髮廊定型頭髮期間，成員們用廣播節目短劇幫忙撐住場面",
+    "keywords": [
+     "廣播",
+     "定型噴霧",
+     "髮蠟",
+     "短劇"
+    ],
+    "queries": [
+     "河玟 諾亞 廣播",
+     "諾亞 髮廊 定型"
+    ]
+   }
+  },
+  {
+   "start": 2288,
+   "ko": "결제 얘기가 나오자 600만 원대 잔고를 가진 밤비에게 밤카를 요구한다",
+   "ja": {
+    "summary": "支払いの話が出ると、口座残高600万ウォン台のバンビに「バムカ(バンビのカード)」を要求する",
+    "keywords": [
+     "支払い",
+     "バムカ",
+     "口座残高",
+     "家賃"
+    ],
+    "queries": [
+     "バンビ バムカ 支払い",
+     "ハミン バムカ 要求"
+    ]
+   },
+   "en": {
+    "summary": "When it’s time to pay for the hair styling, the members jokingly ask Bamby—who has 6.7 million won—for his card",
+    "keywords": [
+     "payment",
+     "Bamby card",
+     "balance",
+     "rent"
+    ],
+    "queries": [
+     "Bamby card payment",
+     "Hamin asks Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "聊到誰要結帳時，成員們起鬨要擁有600多萬韓元存款的斑比掏出「斑卡」買單",
+    "keywords": [
+     "結帳",
+     "斑卡",
+     "存款餘額",
+     "房租"
+    ],
+    "queries": [
+     "斑比 斑卡 結帳",
+     "河玟 討 斑卡"
+    ]
+   }
+  },
+  {
+   "start": 2467,
+   "ko": "노아와 밤비가 성인식 안무를 틀리지 않고 마쳐 라면값이 굳는다",
+   "ja": {
+    "summary": "ノアとバンビが「成人式」を間違えずに踊り切り、ラーメン代が浮いたと冗談を言う",
+    "keywords": [
+     "成人式",
+     "振り付け",
+     "ラーメン",
+     "成功"
+    ],
+    "queries": [
+     "ノア バンビ 成人式",
+     "ノア ラーメン代"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Bamby pull off “Coming of Age Ceremony” without mistakes, joking that they saved themselves from buying ramen",
+    "keywords": [
+     "Coming of Age Ceremony",
+     "choreography",
+     "ramen",
+     "success"
+    ],
+    "queries": [
+     "Noah Bamby dance",
+     "Noah ramen joke"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比零失誤跳完〈成人禮〉，大家開玩笑說省下一筆泡麵錢了",
+    "keywords": [
+     "成人禮",
+     "編舞",
+     "泡麵",
+     "成功"
+    ],
+    "queries": [
+     "諾亞 斑比 成人禮",
+     "諾亞 泡麵錢"
+    ]
+   }
+  },
+  {
+   "start": 2573,
+   "ko": "박명수 라디오쇼 출연 소감과 딩동댕을 받은 은호의 일화를 말한다",
+   "ja": {
+    "summary": "パク・ミョンスのラジオ出演の感想や、唯一合格のチャイムをもらったウノのエピソードを話す",
+    "keywords": [
+     "パク・ミョンス",
+     "ラジオショー",
+     "合格チャイム",
+     "一発芸"
+    ],
+    "queries": [
+     "バンビ パク・ミョンス ラジオ",
+     "ウノ 合格チャイム"
+    ]
+   },
+   "en": {
+    "summary": "The members reflect on appearing on Park Myung-soo’s radio show, where Eunho was the only one to get a passing ding",
+    "keywords": [
+     "Park Myung-soo",
+     "radio show",
+     "ding",
+     "talent show"
+    ],
+    "queries": [
+     "Bamby Park Myung-soo",
+     "Eunho radio ding"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享出演朴明洙廣播節目的感想，以及只有銀虎拿到合格叮咚聲的插曲",
+    "keywords": [
+     "朴明洙",
+     "廣播秀",
+     "叮咚",
+     "才藝表演"
+    ],
+    "queries": [
+     "斑比 朴明洙 廣播",
+     "銀虎 叮咚"
+    ]
+   }
+  },
+  {
+   "start": 2765,
+   "ko": "코스모폴리탄 표지 촬영을 기뻐하며 예준이 멤버들 사인을 받아간다",
+   "ja": {
+    "summary": "「Cosmopolitan」の表紙撮影を喜び、イェジュンがメンバーたちからサインをもらって回る",
+    "keywords": [
+     "Cosmopolitan",
+     "表紙",
+     "サイン",
+     "雑誌"
+    ],
+    "queries": [
+     "イェジュン Cosmopolitan サイン",
+     "ウノ Cosmopolitan 表紙"
+    ]
+   },
+   "en": {
+    "summary": "The members celebrate landing the cover of “Cosmopolitan,” and Yejun asks everyone to sign his two copies",
+    "keywords": [
+     "Cosmopolitan",
+     "cover",
+     "autograph",
+     "magazine"
+    ],
+    "queries": [
+     "Yejun Cosmopolitan sign",
+     "PLAVE Cosmopolitan cover"
+    ]
+   },
+   "tw": {
+    "summary": "成員們開心慶祝登上《Cosmopolitan》雜誌封面，藝俊還拿了兩本找大家簽名",
+    "keywords": [
+     "Cosmopolitan",
+     "封面",
+     "簽名",
+     "雜誌"
+    ],
+    "queries": [
+     "藝俊 Cosmopolitan 簽名",
+     "銀虎 Cosmopolitan 封面"
+    ]
+   }
+  },
+  {
+   "start": 2891,
+   "ko": "하민의 전매특허 포즈를 두고 50% 지분 얘기와 삼각형 팁을 나눈다",
+   "ja": {
+    "summary": "ハミンのお決まりのポーズをめぐって「50%貢献」の冗談や、三角形のコツを共有する",
+    "keywords": [
+     "ポーズ",
+     "三角形",
+     "モデル",
+     "貢献度"
+    ],
+    "queries": [
+     "ハミン ポーズ 三角形",
+     "ノア ハミン ポーズ"
+    ]
+   },
+   "en": {
+    "summary": "The members joke about Hamin’s signature pose taking up 50% of the shoot, and Hamin shares his triangle posing tip",
+    "keywords": [
+     "pose",
+     "triangle",
+     "model"
+    ],
+    "queries": [
+     "Hamin triangle pose",
+     "Noah Hamin pose"
+    ]
+   },
+   "tw": {
+    "summary": "大家拿河玟的招牌姿勢佔了一半版面開玩笑，河玟也現場傳授「三角形」擺拍秘訣",
+    "keywords": [
+     "姿勢",
+     "三角形",
+     "模特兒"
+    ],
+    "queries": [
+     "河玟 姿勢 三角形",
+     "諾亞 河玟 姿勢"
+    ]
+   }
+  },
+  {
+   "start": 3108,
+   "ko": "중고거래 상황극과 뮤비 헬멧 연기를 얘기하다 로맨스 대사를 선보인다",
+   "ja": {
+    "summary": "中古取引の寸劇やMVでヘルメットを脱ぐ演技の話題から、ウノがロマンスのセリフを披露する",
+    "keywords": [
+     "演技",
+     "寸劇",
+     "ロマンス",
+     "ヘルメット"
+    ],
+    "queries": [
+     "ウノ 演技 ロマンス",
+     "ハミン ウノ ヘルメット"
+    ]
+   },
+   "en": {
+    "summary": "After praising Eunho’s helmet-removal scene in the MV, the members get him to act out cheesy romance movie lines",
+    "keywords": [
+     "acting",
+     "skit",
+     "romance",
+     "helmet"
+    ],
+    "queries": [
+     "Eunho romance acting",
+     "Hamin Eunho helmet"
+    ]
+   },
+   "tw": {
+    "summary": "成員們稱讚銀虎在MV裡摘安全帽的演技，接著拱銀虎現場演一段浪漫愛情台詞",
+    "keywords": [
+     "演技",
+     "短劇",
+     "浪漫",
+     "安全帽"
+    ],
+    "queries": [
+     "銀虎 演技 浪漫",
+     "河玟 銀虎 安全帽"
+    ]
+   }
+  },
+  {
+   "start": 3205,
+   "ko": "대쉬 퍼뮤 공개 당시 홍게라면 먹방과 보컬레슨 밖 시청 후기를 전한다",
+   "ja": {
+    "summary": "「Dash」パフォーマンスMV公開時、紅ズワイガニラーメンのモッパンやボイトレの外で見た感想を伝える",
+    "keywords": [
+     "Dash",
+     "パフォーマンスMV",
+     "カニラーメン",
+     "ボイトレ"
+    ],
+    "queries": [
+     "ウノ カニラーメン Dash",
+     "ハミン バンビ MV"
+    ]
+   },
+   "en": {
+    "summary": "The members share where they watched the “Dash” performance MV drop, from eating crab ramen to shivering outside vocal class",
+    "keywords": [
+     "Dash",
+     "performance MV",
+     "crab ramen",
+     "vocal class"
+    ],
+    "queries": [
+     "Eunho crab ramen Dash",
+     "Hamin Bamby MV"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分享〈Dash〉表演版MV公開當下各自在幹嘛，有人看紅蟹泡麵吃播，有人在聲樂課外發抖",
+    "keywords": [
+     "Dash",
+     "表演版MV",
+     "紅蟹泡麵",
+     "聲樂課"
+    ],
+    "queries": [
+     "銀虎 紅蟹泡麵 Dash",
+     "河玟 斑比 MV"
+    ]
+   }
+  },
+  {
+   "start": 3507,
+   "ko": "대쉬 퍼뮤를 6시간 찍는 동안 하민의 윽 소리를 30번 들었다고 노아가 말한다",
+   "ja": {
+    "summary": "「Dash」パフォーマンスMVを6時間撮る間、ハミンの「うっ」という声を30回聞いたとノアが話す",
+    "keywords": [
+     "Dash",
+     "パフォーマンスMV",
+     "撮影",
+     "体力"
+    ],
+    "queries": [
+     "ノア ハミン 声",
+     "ハミン MV 6時間"
+    ]
+   },
+   "en": {
+    "summary": "Noah says that during the grueling 6-hour “Dash” performance MV shoot, he heard Hamin groan from exhaustion 30 times",
+    "keywords": [
+     "Dash",
+     "performance MV",
+     "filming",
+     "stamina"
+    ],
+    "queries": [
+     "Noah Hamin groan",
+     "Hamin 6 hours shoot"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞笑說拍攝〈Dash〉表演版MV的六小時裡，大概聽了河玟喊了30次「呃啊」",
+    "keywords": [
+     "Dash",
+     "表演版MV",
+     "拍攝",
+     "體力"
+    ],
+    "queries": [
+     "諾亞 河玟 哀嚎",
+     "河玟 MV 六小時"
+    ]
+   }
+  },
+  {
+   "start": 3580,
+   "ko": "대쉬 도입부에서 마주 누운 예준의 표정 때문에 하민이 웃음을 참기 힘들었다고 한다",
+   "ja": {
+    "summary": "「Dash」の冒頭で向かい合って横たわるイェジュンの表情のせいで、ハミンが笑いをこらえるのが大変だったと話す",
+    "keywords": [
+     "導入部",
+     "表情",
+     "笑いこらえ",
+     "鼻の穴"
+    ],
+    "queries": [
+     "ハミン イェジュン 表情 笑い",
+     "イェジュン 鼻の穴"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares how hard it was to hold back laughter during the intro because of Yejun’s blank face and flared nostrils",
+    "keywords": [
+     "intro",
+     "expression",
+     "holding laughter",
+     "nostrils"
+    ],
+    "queries": [
+     "Hamin Yejun intro",
+     "Yejun funny face"
+    ]
+   },
+   "tw": {
+    "summary": "河玟透露開場時和藝俊面對面躺著，藝俊故意擺出搞笑表情讓他差點忍不住笑場",
+    "keywords": [
+     "開場",
+     "表情",
+     "忍笑",
+     "鼻孔"
+    ],
+    "queries": [
+     "河玟 藝俊 忍笑",
+     "藝俊 搞笑 表情"
+    ]
+   }
+  },
+  {
+   "start": 3645,
+   "ko": "밤비가 피에타 장면에서 은호의 콧바람을 맞았다고 하자 은호가 다리 떨림도 연기였다고 한다",
+   "ja": {
+    "summary": "ピエタの場面でウノの鼻息を浴びたというバンビに、ウノが足の震えも演技だったと主張する",
+    "keywords": [
+     "鼻息",
+     "導入部",
+     "演技",
+     "怒り"
+    ],
+    "queries": [
+     "バンビ ウノ 鼻息",
+     "ウノ 足 震え 演技"
+    ]
+   },
+   "en": {
+    "summary": "When Bamby jokes he felt Eunho’s hot nose breath in the opening scene, Eunho insists his shaking legs were also acting",
+    "keywords": [
+     "nose breath",
+     "intro",
+     "acting",
+     "rage"
+    ],
+    "queries": [
+     "Bamby Eunho breath",
+     "Eunho leg acting"
+    ]
+   },
+   "tw": {
+    "summary": "斑比笑說在開場倒地的畫面裡一直被銀虎的鼻息吹到，銀虎堅稱連腿發抖都是演技",
+    "keywords": [
+     "鼻息",
+     "開場",
+     "演技",
+     "憤怒"
+    ],
+    "queries": [
+     "斑比 銀虎 鼻息",
+     "銀虎 腿抖 演技"
+    ]
+   }
+  },
+  {
+   "start": 3795,
+   "ko": "밤비가 노아의 눈 장면을 오버워치 시메트라에 비유한다",
+   "ja": {
+    "summary": "バンビがノアの瞳のアップシーンを、ゲーム「オーバーウォッチ」のシンメトラに例える",
+    "keywords": [
+     "シンメトラ",
+     "オーバーウォッチ",
+     "瞳の色",
+     "演出"
+    ],
+    "queries": [
+     "バンビ シンメトラ",
+     "ノア 目 シンメトラ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby compares the close-up shot of Noah’s glowing blue eye to Symmetra from the game “Overwatch”",
+    "keywords": [
+     "Symmetra",
+     "Overwatch",
+     "eye color",
+     "directing"
+    ],
+    "queries": [
+     "Bamby Symmetra",
+     "Noah Overwatch eye"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把諾亞眼睛發光的特寫畫面，比喻成遊戲《鬥陣特攻》裡的辛梅塔",
+    "keywords": [
+     "辛梅塔",
+     "鬥陣特攻",
+     "瞳色",
+     "畫面"
+    ],
+    "queries": [
+     "斑比 辛梅塔",
+     "諾亞 眼睛 辛梅塔"
+    ]
+   }
+  },
+  {
    "start": 3890,
    "ko": "은호가 발을 콩콩 세게 구르는 동작의 잔기술을 공개한다",
    "ja": {
