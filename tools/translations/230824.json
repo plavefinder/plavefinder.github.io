@@ -1,0 +1,3331 @@
+{
+ "videoId": "00RxiB_Tb-g",
+ "date": "2023-08-24",
+ "episodes": [
+  {
+   "start": 138,
+   "ko": "플레이브 다섯 멤버가 잠시 라디오로 방송을 진행하겠다고 알린다",
+   "ja": {
+    "summary": "メンバーたち、しばらくラジオ形式で配信すると告知",
+    "keywords": [
+     "ラジオ形式",
+     "音声チェック"
+    ],
+    "queries": [
+     "PLAVE ラジオ形式 音声チェック",
+     "PLAVE ラジオ形式"
+    ]
+   },
+   "en": {
+    "summary": "The members announce a temporary radio-format livestream",
+    "keywords": [
+     "radio-format livestream",
+     "comeback livestream",
+     "audio check"
+    ],
+    "queries": [
+     "PLAVE radio-format livestream comeback livestream",
+     "PLAVE radio-format livestream audio check"
+    ]
+   },
+   "tw": {
+    "summary": "成員們公告先以電台形式直播",
+    "keywords": [
+     "電台形式",
+     "音訊確認"
+    ],
+    "queries": [
+     "PLAVE 電台形式 音訊確認",
+     "PLAVE 電台形式"
+    ]
+   }
+  },
+  {
+   "start": 269,
+   "ko": "노아가 컴백 소감을 부탁받고 너무 빨리 스포하지 말자는 말이 나온다",
+   "ja": {
+    "summary": "ノア、カムバックの感想を求められ早すぎるネタバレは避けようという流れになる",
+    "keywords": [
+     "ネタバレ",
+     "音声チェック"
+    ],
+    "queries": [
+     "ノア ネタバレ 音声チェック",
+     "ノア ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "Noah is asked about the comeback, prompting a warning against early spoilers",
+    "keywords": [
+     "comeback",
+     "spoilers",
+     "comeback livestream",
+     "audio check"
+    ],
+    "queries": [
+     "Noah comeback spoilers",
+     "Noah comeback livestream spoilers"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞被問回歸感想，大家提醒別太早爆雷",
+    "keywords": [
+     "回歸感想",
+     "爆雷",
+     "音訊確認"
+    ],
+    "queries": [
+     "諾亞 回歸感想 爆雷",
+     "諾亞 回歸感想"
+    ]
+   }
+  },
+  {
+   "start": 336,
+   "ko": "플레이브 다섯 멤버가 음악중심 출연 기사가 나왔는지 확인한다",
+   "ja": {
+    "summary": "メンバーたち、ショー！音楽中心出演の記事が出たか確認",
+    "keywords": [
+     "ショー！音楽中心",
+     "音声チェック"
+    ],
+    "queries": [
+     "PLAVE ショー！音楽中心 音声チェック",
+     "PLAVE ショー！音楽中心"
+    ]
+   },
+   "en": {
+    "summary": "The members check whether the Show! Music Core appearance article is out",
+    "keywords": [
+     "Show! Music Core",
+     "comeback livestream",
+     "audio check"
+    ],
+    "queries": [
+     "PLAVE Show! Music Core comeback livestream",
+     "PLAVE Show! Music Core audio check"
+    ]
+   },
+   "tw": {
+    "summary": "成員們確認Show！音樂中心出演新聞是否公開",
+    "keywords": [
+     "Show！音樂中心",
+     "音訊確認"
+    ],
+    "queries": [
+     "PLAVE Show！音樂中心 音訊確認",
+     "PLAVE Show！音樂中心"
+    ]
+   }
+  },
+  {
+   "start": 431,
+   "ko": "하민이 5인 방송 때마다 목소리가 잘 안 들리는 이유를 멤버들이 묻는다",
+   "ja": {
+    "summary": "ハミン、5人配信のたびに声が聞こえにくい理由を尋ねられる",
+    "keywords": [
+     "声が聞こえにくい",
+     "音声チェック"
+    ],
+    "queries": [
+     "ハミン 声が聞こえにくい 音声チェック",
+     "ハミン 声が聞こえにくい"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is asked why his voice is hard to hear in every five-member stream",
+    "keywords": [
+     "voice is hard to hear",
+     "comeback livestream",
+     "audio check"
+    ],
+    "queries": [
+     "Hamin voice is hard to hear comeback livestream",
+     "Hamin voice is hard to hear audio check"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被問為何每次五人直播都聽不清聲音",
+    "keywords": [
+     "聽不清聲音",
+     "音訊確認"
+    ],
+    "queries": [
+     "河玟 聽不清聲音 音訊確認",
+     "河玟 聽不清聲音"
+    ]
+   }
+  },
+  {
+   "start": 488,
+   "ko": "은호가 하민에 이어 목소리가 작다는 말에 마이크 상태를 점검한다",
+   "ja": {
+    "summary": "ウノ、ハミンに続いて声が小さいと言われマイクを点検",
+    "keywords": [
+     "マイク",
+     "音声チェック"
+    ],
+    "queries": [
+     "ウノ マイク 音声チェック",
+     "ウノ マイク"
+    ]
+   },
+   "en": {
+    "summary": "Eunho checks his microphone after being told he is quiet too",
+    "keywords": [
+     "microphone",
+     "comeback livestream",
+     "audio check"
+    ],
+    "queries": [
+     "Eunho microphone comeback livestream",
+     "Eunho microphone audio check"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎繼河玟後也被說聲音小，檢查麥克風",
+    "keywords": [
+     "麥克風",
+     "音訊確認"
+    ],
+    "queries": [
+     "銀虎 麥克風 音訊確認",
+     "銀虎 麥克風"
+    ]
+   }
+  },
+  {
+   "start": 594,
+   "ko": "하민이 멤버들이 볼링을 가장 잘 치는 사람으로 인정한다",
+   "ja": {
+    "summary": "ハミン、ボウリングが一番上手だとメンバーに認められる",
+    "keywords": [
+     "ボウリング",
+     "筋肉の話",
+     "ボウリング1位"
+    ],
+    "queries": [
+     "ハミン ボウリング 筋肉の話",
+     "ハミン ボウリング1位 筋肉の話"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is acknowledged as the best bowler among the members",
+    "keywords": [
+     "bowler",
+     "bowling",
+     "workout discussion",
+     "best bowler"
+    ],
+    "queries": [
+     "Hamin bowler bowling",
+     "Hamin bowler workout discussion"
+    ]
+   },
+   "tw": {
+    "summary": "河玟獲成員公認是保齡球最強",
+    "keywords": [
+     "保齡球",
+     "肌肉話題",
+     "保齡球第一"
+    ],
+    "queries": [
+     "河玟 保齡球 肌肉話題",
+     "河玟 保齡球第一 肌肉話題"
+    ]
+   }
+  },
+  {
+   "start": 639,
+   "ko": "노아가 팔이 안 올라간다고 미리 말한 뒤 10분 만에 전완근을 언급했다고 놀림받는다",
+   "ja": {
+    "summary": "ノア、腕が上がらないと先に言い、10分で前腕筋を話題にしたとからかわれる",
+    "keywords": [
+     "前腕筋",
+     "ボウリング",
+     "筋肉の話"
+    ],
+    "queries": [
+     "ノア 前腕筋 ボウリング",
+     "ノア 前腕筋 筋肉の話"
+    ]
+   },
+   "en": {
+    "summary": "Noah is teased for saying he could not lift his arm, then mentioning forearm muscles ten minutes later",
+    "keywords": [
+     "forearm muscles",
+     "bowling",
+     "workout discussion"
+    ],
+    "queries": [
+     "Noah forearm muscles bowling",
+     "Noah forearm muscles workout discussion"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞被虧先說手臂抬不起來，十分鐘後就聊前臂肌肉",
+    "keywords": [
+     "前臂肌肉",
+     "保齡球",
+     "肌肉話題"
+    ],
+    "queries": [
+     "諾亞 前臂肌肉 保齡球",
+     "諾亞 前臂肌肉 肌肉話題"
+    ]
+   }
+  },
+  {
+   "start": 679,
+   "ko": "밤비가 요즘 운동한다는 말에 펌핑과 혈액 순환으로 설명이 이어진다",
+   "ja": {
+    "summary": "バンビ、最近運動することからパンプアップと血行の話になる",
+    "keywords": [
+     "パンプアップ",
+     "血行",
+     "ボウリング",
+     "筋肉の話"
+    ],
+    "queries": [
+     "バンビ パンプアップ 血行",
+     "バンビ パンプアップ ボウリング"
+    ]
+   },
+   "en": {
+    "summary": "Bamby sparks a discussion of muscle pump and blood circulation after mentioning workouts",
+    "keywords": [
+     "muscle pump",
+     "blood circulation",
+     "bowling",
+     "workout discussion"
+    ],
+    "queries": [
+     "Bamby muscle pump blood circulation",
+     "Bamby muscle pump bowling"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提到最近運動，延伸到肌肉充血及血液循環",
+    "keywords": [
+     "肌肉充血",
+     "血液循環",
+     "保齡球",
+     "肌肉話題"
+    ],
+    "queries": [
+     "斑比 肌肉充血 血液循環",
+     "斑比 肌肉充血 保齡球"
+    ]
+   }
+  },
+  {
+   "start": 745,
+   "ko": "은호와 하민이 뜨거운 탕에 제일 먼저 들어가 앉았다고 한다",
+   "ja": {
+    "summary": "ウノとハミン、熱い湯船に最初に入って座ったと言われる",
+    "keywords": [
+     "熱い湯船",
+     "サウナ",
+     "団結会"
+    ],
+    "queries": [
+     "ウノ 熱い湯船 サウナ",
+     "ウノ 熱い湯船 団結会"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Hamin are said to be first to sit in the hot bath",
+    "keywords": [
+     "hot bath",
+     "sauna",
+     "team bonding"
+    ],
+    "queries": [
+     "Eunho hot bath sauna",
+     "Eunho hot bath team bonding"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和河玟被說最先坐進熱水池",
+    "keywords": [
+     "熱水池",
+     "三溫暖",
+     "團建活動"
+    ],
+    "queries": [
+     "銀虎 熱水池 三溫暖",
+     "銀虎 熱水池 團建活動"
+    ]
+   }
+  },
+  {
+   "start": 805,
+   "ko": "예준이 온탕에 들어가면서 낸 소리 때문에 멤버들을 웃긴다",
+   "ja": {
+    "summary": "イェジュン、温かい風呂に入る時の声でメンバーを笑わせる",
+    "keywords": [
+     "温かい風呂",
+     "サウナ",
+     "団結会"
+    ],
+    "queries": [
+     "イェジュン 温かい風呂 サウナ",
+     "イェジュン 温かい風呂 団結会"
+    ]
+   },
+   "en": {
+    "summary": "Yejun makes everyone laugh with the sound he made entering the warm bath",
+    "keywords": [
+     "warm bath",
+     "sauna",
+     "team bonding"
+    ],
+    "queries": [
+     "Yejun warm bath sauna",
+     "Yejun warm bath team bonding"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊進溫水池時發出的聲音逗笑成員",
+    "keywords": [
+     "溫水池",
+     "三溫暖",
+     "團建活動"
+    ],
+    "queries": [
+     "藝俊 溫水池 三溫暖",
+     "藝俊 溫水池 團建活動"
+    ]
+   }
+  },
+  {
+   "start": 829,
+   "ko": "노아가 냉탕에 들어갈 때 보여 준 반응이 다시 소환된다",
+   "ja": {
+    "summary": "ノア、水風呂に入った時の反応を再び振り返られる",
+    "keywords": [
+     "水風呂",
+     "サウナ",
+     "団結会"
+    ],
+    "queries": [
+     "ノア 水風呂 サウナ",
+     "ノア 水風呂 団結会"
+    ]
+   },
+   "en": {
+    "summary": "Noah has his reaction to entering the cold bath recalled",
+    "keywords": [
+     "cold bath",
+     "sauna",
+     "team bonding"
+    ],
+    "queries": [
+     "Noah cold bath sauna",
+     "Noah cold bath team bonding"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞進冷水池的反應再次被提起",
+    "keywords": [
+     "冷水池",
+     "三溫暖",
+     "團建活動"
+    ],
+    "queries": [
+     "諾亞 冷水池 三溫暖",
+     "諾亞 冷水池 團建活動"
+    ]
+   }
+  },
+  {
+   "start": 920,
+   "ko": "예준이 사라진 줄 알았는데 복도에서 자고 있는 모습으로 발견된다",
+   "ja": {
+    "summary": "イェジュン、いなくなったと思ったら廊下で寝ていたと発見される",
+    "keywords": [
+     "廊下で寝ていた",
+     "サウナ",
+     "団結会"
+    ],
+    "queries": [
+     "イェジュン 廊下で寝ていた サウナ",
+     "イェジュン 廊下で寝ていた 団結会"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is found sleeping in the hallway after disappearing",
+    "keywords": [
+     "sleeping in the hallway",
+     "sauna",
+     "team bonding"
+    ],
+    "queries": [
+     "Yejun sleeping in the hallway sauna",
+     "Yejun sleeping in the hallway team bonding"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊以為不見了，結果被發現睡在走廊",
+    "keywords": [
+     "睡在走廊",
+     "三溫暖",
+     "團建活動"
+    ],
+    "queries": [
+     "藝俊 睡在走廊 三溫暖",
+     "藝俊 睡在走廊 團建活動"
+    ]
+   }
+  },
+  {
+   "start": 961,
+   "ko": "밤비가 자다 추워서 자리를 옮기던 중 60도가 넘는 방이 언급된다",
+   "ja": {
+    "summary": "バンビ、寝ていて寒くなり移動した話で60度超えの部屋が出る",
+    "keywords": [
+     "60度超えの部屋",
+     "サウナ",
+     "団結会"
+    ],
+    "queries": [
+     "バンビ 60度超えの部屋 サウナ",
+     "バンビ 60度超えの部屋 団結会"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recalls moving because he was cold while asleep, mentioning a room over 60 degrees",
+    "keywords": [
+     "room over 60 degrees",
+     "sauna",
+     "team bonding"
+    ],
+    "queries": [
+     "Bamby room over 60 degrees sauna",
+     "Bamby room over 60 degrees team bonding"
+    ]
+   },
+   "tw": {
+    "summary": "斑比睡到覺得冷而換位置，提及超過60度的房間",
+    "keywords": [
+     "超過60度的房間",
+     "三溫暖",
+     "團建活動"
+    ],
+    "queries": [
+     "斑比 超過60度的房間 三溫暖",
+     "斑比 超過60度的房間 團建活動"
+    ]
+   }
+  },
+  {
+   "start": 1134,
+   "ko": "플레이브 다섯 멤버가 곡 소개 중 3탄까지 가자는 말과 함께 운동송이라고 장난친다",
+   "ja": {
+    "summary": "メンバーたち、曲紹介中に第3弾まで行こうと筋トレソングだと冗談",
+    "keywords": [
+     "筋トレソング",
+     "サウナ",
+     "団結会"
+    ],
+    "queries": [
+     "PLAVE 筋トレソング サウナ",
+     "PLAVE 筋トレソング 団結会"
+    ]
+   },
+   "en": {
+    "summary": "The members joke about a third installment and call it a workout song during track introductions",
+    "keywords": [
+     "workout song",
+     "sauna",
+     "team bonding"
+    ],
+    "queries": [
+     "PLAVE workout song sauna",
+     "PLAVE workout song team bonding"
+    ]
+   },
+   "tw": {
+    "summary": "成員們介紹歌曲時開玩笑要做到第三彈，稱為健身歌",
+    "keywords": [
+     "健身歌",
+     "三溫暖",
+     "團建活動"
+    ],
+    "queries": [
+     "PLAVE 健身歌 三溫暖",
+     "PLAVE 健身歌 團建活動"
+    ]
+   }
+  },
+  {
+   "start": 1209,
+   "ko": "플레이브 다섯 멤버가 멀리 떠나지는 못했지만 단합대회로 사우나를 택하길 잘했다고 한다",
+   "ja": {
+    "summary": "メンバーたち、遠出はできなかったが団結会にサウナを選んでよかったと話す",
+    "keywords": [
+     "団結会",
+     "サウナ",
+     "疲労回復"
+    ],
+    "queries": [
+     "PLAVE 団結会 サウナ",
+     "PLAVE 団結会 疲労回復"
+    ]
+   },
+   "en": {
+    "summary": "The members say choosing a sauna for team bonding was a good call despite not traveling far",
+    "keywords": [
+     "sauna",
+     "team bonding",
+     "rest after exercise"
+    ],
+    "queries": [
+     "PLAVE sauna team bonding",
+     "PLAVE sauna rest after exercise"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說沒辦法遠行，但選三溫暖當團建活動很棒",
+    "keywords": [
+     "三溫暖",
+     "團建活動",
+     "休息放鬆"
+    ],
+    "queries": [
+     "PLAVE 三溫暖 團建活動",
+     "PLAVE 三溫暖 休息放鬆"
+    ]
+   }
+  },
+  {
+   "start": 1242,
+   "ko": "플레이브 다섯 멤버가 네 번째 곡 Dear. PLLI는 만들 때부터 플리를 위한 선물이었다고 한다",
+   "ja": {
+    "summary": "メンバーたち、4曲目Dear. PLLIは制作当初からファンへの贈り物だったと話す",
+    "keywords": [
+     "アルバム収録曲",
+     "アステルム The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE Dear. PLLI アルバム収録曲",
+     "PLAVE Dear. PLLI アステルム The Shape of Things to Come"
+    ]
+   },
+   "en": {
+    "summary": "The members say track four, Dear. PLLI, was a gift for fans from the beginning",
+    "keywords": [
+     "gift for fans",
+     "album track",
+     "Asterum The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE Dear. PLLI gift for fans",
+     "PLAVE Dear. PLLI album track"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說第四首Dear. PLLI從製作之初就是送給粉絲的禮物",
+    "keywords": [
+     "送給粉絲的禮物",
+     "專輯收錄曲",
+     "Asterum The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE Dear. PLLI 送給粉絲的禮物",
+     "PLAVE Dear. PLLI 專輯收錄曲"
+    ]
+   }
+  },
+  {
+   "start": 1302,
+   "ko": "플레이브 다섯 멤버가 플리의 목소리와 사랑이 자신들의 플레이리스트라며 Dear My Playlist와 Be My Playlist 두 표현을 소개한다",
+   "ja": {
+    "summary": "メンバーたち、PLLIの声と愛が自分たちのプレイリストだとDear My PlaylistとBe My Playlistを紹介",
+    "keywords": [
+     "Dear My Playlist",
+     "Be My Playlist",
+     "アルバム収録曲",
+     "アステルム The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE Dear My Playlist Be My Playlist",
+     "PLAVE Dear My Playlist アルバム収録曲"
+    ]
+   },
+   "en": {
+    "summary": "The members say PLLI’s voices and love are their playlist, explaining Dear My Playlist and Be My Playlist",
+    "keywords": [
+     "Dear My Playlist",
+     "Be My Playlist",
+     "album track",
+     "Asterum The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE Dear My Playlist Be My Playlist",
+     "PLAVE Dear My Playlist album track"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說PLLI的聲音和愛是自己的播放清單，介紹Dear My Playlist與Be My Playlist",
+    "keywords": [
+     "Dear My Playlist",
+     "Be My Playlist",
+     "專輯收錄曲",
+     "Asterum The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE Dear My Playlist Be My Playlist",
+     "PLAVE Dear My Playlist 專輯收錄曲"
+    ]
+   }
+  },
+  {
+   "start": 1338,
+   "ko": "플레이브 다섯 멤버가 마지막 곡 외계어 송은 아직 플리가 전부 들어보지 못한 곡이라고 소개한다",
+   "ja": {
+    "summary": "メンバーたち、最後の宇宙語ソングはまだPLLIが全編聴けていない曲だと紹介",
+    "keywords": [
+     "宇宙語ソング",
+     "アルバム収録曲",
+     "アステルム The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE 宇宙語ソング アルバム収録曲",
+     "PLAVE 宇宙語ソング アステルム The Shape of Things to Come"
+    ]
+   },
+   "en": {
+    "summary": "The members introduce Alien Song as the final track PLLI have not heard in full",
+    "keywords": [
+     "Alien Song",
+     "album track",
+     "Asterum The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE Alien Song album track",
+     "PLAVE Alien Song Asterum The Shape of Things to Come"
+    ]
+   },
+   "tw": {
+    "summary": "成員們介紹最後一首 外星語歌，PLLI還沒聽過完整版",
+    "keywords": [
+     "外星語歌",
+     "專輯收錄曲",
+     "Asterum The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE 外星語歌 專輯收錄曲",
+     "PLAVE 外星語歌 Asterum The Shape of Things to Come"
+    ]
+   }
+  },
+  {
+   "start": 1410,
+   "ko": "플레이브 다섯 멤버가 사운드클라우드에 공개하는 대신 외계어 송을 CD에만 담아 특별함을 살렸다고 설명한다",
+   "ja": {
+    "summary": "メンバーたち、宇宙語ソングをSoundCloudではなくCD限定にして特別感を出したと説明",
+    "keywords": [
+     "宇宙語ソング",
+     "CD限定",
+     "アルバム収録曲",
+     "アステルム The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE 宇宙語ソング CD限定",
+     "PLAVE 宇宙語ソング アルバム収録曲"
+    ]
+   },
+   "en": {
+    "summary": "The members explain keeping Alien Song CD-only rather than releasing it on SoundCloud",
+    "keywords": [
+     "Alien Song",
+     "CD-only",
+     "album track",
+     "Asterum The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE Alien Song CD-only",
+     "PLAVE Alien Song album track"
+    ]
+   },
+   "tw": {
+    "summary": "成員們解釋 外星語歌 不放SoundCloud，而以CD限定增添特別感",
+    "keywords": [
+     "外星語歌",
+     "CD限定",
+     "專輯收錄曲",
+     "Asterum The Shape of Things to Come"
+    ],
+    "queries": [
+     "PLAVE 外星語歌 CD限定",
+     "PLAVE 外星語歌 專輯收錄曲"
+    ]
+   }
+  },
+  {
+   "start": 1509,
+   "ko": "플레이브 다섯 멤버가 동시 시청자 1만 9700명을 확인하고 다 함께 인사한다",
+   "ja": {
+    "summary": "メンバーたち、同時視聴1万9700人を確認して全員で挨拶",
+    "keywords": [
+     "同時視聴1万9700人",
+     "全員集合"
+    ],
+    "queries": [
+     "PLAVE 同時視聴1万9700人 全員集合",
+     "PLAVE 同時視聴1万9700人"
+    ]
+   },
+   "en": {
+    "summary": "The members see 19,700 concurrent viewers and greet everyone together",
+    "keywords": [
+     "19,700 concurrent viewers",
+     "comeback live",
+     "full group"
+    ],
+    "queries": [
+     "PLAVE 19,700 concurrent viewers comeback live",
+     "PLAVE 19,700 concurrent viewers full group"
+    ]
+   },
+   "tw": {
+    "summary": "成員們確認同時觀看19,700人後一起打招呼",
+    "keywords": [
+     "同時觀看19,700人",
+     "全員集合"
+    ],
+    "queries": [
+     "PLAVE 同時觀看19,700人 全員集合",
+     "PLAVE 同時觀看19,700人"
+    ]
+   }
+  },
+  {
+   "start": 1528,
+   "ko": "플레이브 다섯 멤버가 다 같이 파워레인저 포즈를 맞춘다",
+   "ja": {
+    "summary": "メンバーたち、全員でパワーレンジャーのポーズを合わせる",
+    "keywords": [
+     "パワーレンジャー",
+     "全員集合"
+    ],
+    "queries": [
+     "PLAVE パワーレンジャー 全員集合",
+     "PLAVE パワーレンジャー"
+    ]
+   },
+   "en": {
+    "summary": "The members strike matching Power Rangers poses",
+    "keywords": [
+     "Power Rangers poses",
+     "comeback live",
+     "full group"
+    ],
+    "queries": [
+     "PLAVE Power Rangers poses comeback live",
+     "PLAVE Power Rangers poses full group"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起擺出金剛戰士姿勢",
+    "keywords": [
+     "金剛戰士",
+     "全員集合"
+    ],
+    "queries": [
+     "PLAVE 金剛戰士 全員集合",
+     "PLAVE 金剛戰士"
+    ]
+   }
+  },
+  {
+   "start": 1592,
+   "ko": "플레이브 다섯 멤버가 유튜브 구독자 40만 명 돌파 소식에 놀란다",
+   "ja": {
+    "summary": "メンバーたち、YouTube登録者40万人突破の知らせに驚く",
+    "keywords": [
+     "40万人突破",
+     "全員集合"
+    ],
+    "queries": [
+     "PLAVE 40万人突破 全員集合",
+     "PLAVE 40万人突破"
+    ]
+   },
+   "en": {
+    "summary": "The members are amazed by reaching 400,000 YouTube subscribers",
+    "keywords": [
+     "400,000 YouTube subscribers",
+     "comeback live",
+     "full group"
+    ],
+    "queries": [
+     "PLAVE 400,000 YouTube subscribers comeback live",
+     "PLAVE 400,000 YouTube subscribers full group"
+    ]
+   },
+   "tw": {
+    "summary": "成員們對YouTube訂閱突破40萬感到驚訝",
+    "keywords": [
+     "訂閱突破40萬",
+     "全員集合"
+    ],
+    "queries": [
+     "PLAVE 訂閱突破40萬 全員集合",
+     "PLAVE 訂閱突破40萬"
+    ]
+   }
+  },
+  {
+   "start": 1697,
+   "ko": "플레이브 다섯 멤버가 코로 숨 쉬는 방법을 연구해야겠다고 한다",
+   "ja": {
+    "summary": "メンバーたち、鼻呼吸の方法を研究しようと話す",
+    "keywords": [
+     "鼻呼吸",
+     "呼吸法",
+     "鼻で息を吸う"
+    ],
+    "queries": [
+     "PLAVE 鼻呼吸 呼吸法",
+     "PLAVE 鼻呼吸 鼻で息を吸う"
+    ]
+   },
+   "en": {
+    "summary": "The members say they should study how to breathe through the nose",
+    "keywords": [
+     "breathe through the nose",
+     "nose breathing",
+     "breathing method",
+     "inhaling through the nose"
+    ],
+    "queries": [
+     "PLAVE breathe through the nose nose breathing",
+     "PLAVE breathe through the nose breathing method"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說要研究鼻子呼吸的方法",
+    "keywords": [
+     "鼻子呼吸",
+     "呼吸方式",
+     "鼻子吸氣"
+    ],
+    "queries": [
+     "PLAVE 鼻子呼吸 呼吸方式",
+     "PLAVE 鼻子呼吸 鼻子吸氣"
+    ]
+   }
+  },
+  {
+   "start": 1847,
+   "ko": "플레이브 다섯 멤버가 뮤직비디오 화면이 바뀌자 레전드 장면이라고 외친다",
+   "ja": {
+    "summary": "メンバーたち、MVの画面が切り替わり伝説のシーンだと叫ぶ",
+    "keywords": [
+     "伝説のシーン",
+     "The 6th Summer",
+     "MV鑑賞"
+    ],
+    "queries": [
+     "PLAVE 伝説のシーン The 6th Summer",
+     "PLAVE 伝説のシーン MV鑑賞"
+    ]
+   },
+   "en": {
+    "summary": "The members call an MV transition a legendary scene",
+    "keywords": [
+     "legendary scene",
+     "The 6th Summer",
+     "music video review"
+    ],
+    "queries": [
+     "PLAVE legendary scene The 6th Summer",
+     "PLAVE legendary scene music video review"
+    ]
+   },
+   "tw": {
+    "summary": "成員們MV切換畫面時大喊是經典場面",
+    "keywords": [
+     "經典場面",
+     "The 6th Summer",
+     "MV欣賞"
+    ],
+    "queries": [
+     "PLAVE 經典場面 The 6th Summer",
+     "PLAVE 經典場面 MV欣賞"
+    ]
+   }
+  },
+  {
+   "start": 2005,
+   "ko": "플레이브 다섯 멤버가 뮤직비디오를 만든 감독에게 다 같이 감사한다",
+   "ja": {
+    "summary": "メンバーたち、MVを作った監督にそろって感謝",
+    "keywords": [
+     "監督",
+     "The 6th Summer",
+     "MV鑑賞"
+    ],
+    "queries": [
+     "PLAVE 監督 The 6th Summer",
+     "PLAVE 監督 MV鑑賞"
+    ]
+   },
+   "en": {
+    "summary": "The members thank the music video director together",
+    "keywords": [
+     "music video director",
+     "The 6th Summer",
+     "music video review"
+    ],
+    "queries": [
+     "PLAVE music video director The 6th Summer",
+     "PLAVE music video director music video review"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起感謝MV導演",
+    "keywords": [
+     "MV導演",
+     "The 6th Summer",
+     "MV欣賞"
+    ],
+    "queries": [
+     "PLAVE MV導演 The 6th Summer",
+     "PLAVE MV導演 MV欣賞"
+    ]
+   }
+  },
+  {
+   "start": 2025,
+   "ko": "플레이브 다섯 멤버가 뮤비 속 메리골드의 첫 번째 꽃말로 헤어진 친구에게 보내는 마음을 소개한다",
+   "ja": {
+    "summary": "メンバーたち、マリーゴールドの一つ目の花言葉として別れた友への思いを紹介",
+    "keywords": [
+     "マリーゴールド",
+     "The 6th Summer",
+     "MV鑑賞"
+    ],
+    "queries": [
+     "PLAVE マリーゴールド The 6th Summer",
+     "PLAVE マリーゴールド MV鑑賞"
+    ]
+   },
+   "en": {
+    "summary": "The members explain the first marigold flower meaning as feelings toward a departed friend",
+    "keywords": [
+     "marigold flower meaning",
+     "The 6th Summer",
+     "music video review"
+    ],
+    "queries": [
+     "PLAVE marigold flower meaning The 6th Summer",
+     "PLAVE marigold flower meaning music video review"
+    ]
+   },
+   "tw": {
+    "summary": "成員們介紹萬壽菊第一個花語是對分別友人的心意",
+    "keywords": [
+     "萬壽菊",
+     "花語"
+    ],
+    "queries": [
+     "PLAVE 萬壽菊 花語",
+     "PLAVE 萬壽菊"
+    ]
+   }
+  },
+  {
+   "start": 2038,
+   "ko": "플레이브 다섯 멤버가 두 번째 꽃말이 반드시 오고야 말 행복이라고 설명한다",
+   "ja": {
+    "summary": "メンバーたち、二つ目の花言葉は必ず訪れる幸せだと説明",
+    "keywords": [
+     "必ず訪れる幸せ",
+     "The 6th Summer",
+     "MV鑑賞"
+    ],
+    "queries": [
+     "PLAVE 必ず訪れる幸せ The 6th Summer",
+     "PLAVE 必ず訪れる幸せ MV鑑賞"
+    ]
+   },
+   "en": {
+    "summary": "The members give the second flower meaning as happiness that will surely come",
+    "keywords": [
+     "happiness that will surely come",
+     "The 6th Summer",
+     "music video review"
+    ],
+    "queries": [
+     "PLAVE happiness that will surely come The 6th Summer",
+     "PLAVE happiness that will surely come music video review"
+    ]
+   },
+   "tw": {
+    "summary": "成員們解釋第二個花語是一定會到來的幸福",
+    "keywords": [
+     "一定會到來的幸福",
+     "The 6th Summer",
+     "MV欣賞"
+    ],
+    "queries": [
+     "PLAVE 一定會到來的幸福 The 6th Summer",
+     "PLAVE 一定會到來的幸福 MV欣賞"
+    ]
+   }
+  },
+  {
+   "start": 2071,
+   "ko": "플레이브 다섯 멤버가 다른 나라로 이사해 헤어져야 하는 친구를 예로 들어 뮤비를 해석한다",
+   "ja": {
+    "summary": "メンバーたち、他国に引っ越し別れる友達を例にMVを解釈",
+    "keywords": [
+     "友達",
+     "The 6th Summer",
+     "MV鑑賞"
+    ],
+    "queries": [
+     "PLAVE 友達 The 6th Summer",
+     "PLAVE 友達 MV鑑賞"
+    ]
+   },
+   "en": {
+    "summary": "The members interpret the music video through a friend moving abroad and parting",
+    "keywords": [
+     "friend moving abroad",
+     "The 6th Summer",
+     "music video review"
+    ],
+    "queries": [
+     "PLAVE friend moving abroad The 6th Summer",
+     "PLAVE friend moving abroad music video review"
+    ]
+   },
+   "tw": {
+    "summary": "成員們舉朋友移居國外而分別的例子解讀MV",
+    "keywords": [
+     "朋友移居國外",
+     "The 6th Summer",
+     "MV欣賞"
+    ],
+    "queries": [
+     "PLAVE 朋友移居國外 The 6th Summer",
+     "PLAVE 朋友移居國外 MV欣賞"
+    ]
+   }
+  },
+  {
+   "start": 2209,
+   "ko": "밤비가 뮤비에서 왜 그렇게 많이 울었느냐는 질문을 받는다",
+   "ja": {
+    "summary": "バンビ、MVでなぜあんなに泣いたのか尋ねられる",
+    "keywords": [
+     "泣いた",
+     "The 6th Summer",
+     "MV鑑賞"
+    ],
+    "queries": [
+     "バンビ 泣いた The 6th Summer",
+     "バンビ 泣いた MV鑑賞"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is asked why he cried so much in the music video",
+    "keywords": [
+     "cried so much",
+     "The 6th Summer",
+     "music video review"
+    ],
+    "queries": [
+     "Bamby cried so much The 6th Summer",
+     "Bamby cried so much music video review"
+    ]
+   },
+   "tw": {
+    "summary": "斑比被問為何在MV裡哭得那麼厲害",
+    "keywords": [
+     "哭得那麼厲害",
+     "The 6th Summer",
+     "MV欣賞"
+    ],
+    "queries": [
+     "斑比 哭得那麼厲害 The 6th Summer",
+     "斑比 哭得那麼厲害 MV欣賞"
+    ]
+   }
+  },
+  {
+   "start": 2223,
+   "ko": "밤비가 은호에게 안기는 부분에서 사실은 업어치기를 하려 했다고 농담한다",
+   "ja": {
+    "summary": "バンビ、ウノに抱きつく場面では実は背負い投げするつもりだったと冗談",
+    "keywords": [
+     "背負い投げ",
+     "The 6th Summer",
+     "MV鑑賞"
+    ],
+    "queries": [
+     "バンビ 背負い投げ The 6th Summer",
+     "バンビ 背負い投げ MV鑑賞"
+    ]
+   },
+   "en": {
+    "summary": "Bamby jokes he actually intended a shoulder throw when hugging Eunho",
+    "keywords": [
+     "shoulder throw",
+     "The 6th Summer",
+     "music video review"
+    ],
+    "queries": [
+     "Bamby shoulder throw The 6th Summer",
+     "Bamby shoulder throw music video review"
+    ]
+   },
+   "tw": {
+    "summary": "斑比開玩笑說抱住銀虎那幕其實想使出過肩摔",
+    "keywords": [
+     "過肩摔",
+     "The 6th Summer",
+     "MV欣賞"
+    ],
+    "queries": [
+     "斑比 過肩摔 The 6th Summer",
+     "斑比 過肩摔 MV欣賞"
+    ]
+   }
+  },
+  {
+   "start": 2277,
+   "ko": "플레이브 다섯 멤버가 뮤비를 함께 보고 이어서 신곡을 직접 부르기로 한다",
+   "ja": {
+    "summary": "メンバーたち、MVを一緒に見た後新曲生歌を歌うことにする",
+    "keywords": [
+     "新曲生歌",
+     "ライブ歌唱"
+    ],
+    "queries": [
+     "PLAVE 新曲生歌 ライブ歌唱",
+     "PLAVE 新曲生歌"
+    ]
+   },
+   "en": {
+    "summary": "The members decide to perform the new song live after watching the MV",
+    "keywords": [
+     "new song live",
+     "live vocals"
+    ],
+    "queries": [
+     "PLAVE new song live live vocals",
+     "PLAVE new song live"
+    ]
+   },
+   "tw": {
+    "summary": "成員們一起看完MV後決定現場演唱新歌",
+    "keywords": [
+     "現場演唱新歌",
+     "現場演唱"
+    ],
+    "queries": [
+     "PLAVE 現場演唱新歌 The 6th Summer",
+     "PLAVE 現場演唱 The 6th Summer"
+    ]
+   }
+  },
+  {
+   "start": 2343,
+   "ko": "플레이브 다섯 멤버가 여섯 번째 여름 라이브를 시작한다",
+   "ja": {
+    "summary": "メンバーたち、The 6th Summerの生歌を始める",
+    "keywords": [
+     "ライブ歌唱",
+     "5人の生歌"
+    ],
+    "queries": [
+     "PLAVE The 6th Summer ライブ歌唱",
+     "PLAVE The 6th Summer 5人の生歌"
+    ]
+   },
+   "en": {
+    "summary": "The members begin performing The 6th Summer live",
+    "keywords": [
+     "live vocals",
+     "full-group live vocals"
+    ],
+    "queries": [
+     "PLAVE The 6th Summer live vocals",
+     "PLAVE The 6th Summer full-group live vocals"
+    ]
+   },
+   "tw": {
+    "summary": "成員們開始現場演唱The 6th Summer",
+    "keywords": [
+     "現場演唱",
+     "五人現場演唱"
+    ],
+    "queries": [
+     "PLAVE The 6th Summer 現場演唱",
+     "PLAVE The 6th Summer 五人現場演唱"
+    ]
+   }
+  },
+  {
+   "start": 2621,
+   "ko": "플레이브 다섯 멤버가 라이브가 어땠는지 물으며 밖에 비가 오는지 확인한다",
+   "ja": {
+    "summary": "メンバーたち、生歌の感想を聞き外で雨が降っているか確認",
+    "keywords": [
+     "雨",
+     "ライブ歌唱"
+    ],
+    "queries": [
+     "PLAVE 雨 ライブ歌唱",
+     "PLAVE 雨"
+    ]
+   },
+   "en": {
+    "summary": "The members ask how the live vocals were and check if it is raining outside",
+    "keywords": [
+     "live vocals",
+     "raining"
+    ],
+    "queries": [
+     "PLAVE live vocals raining",
+     "PLAVE live vocals"
+    ]
+   },
+   "tw": {
+    "summary": "成員們詢問現場演唱感想，確認外面有沒有下雨",
+    "keywords": [
+     "現場演唱",
+     "下雨"
+    ],
+    "queries": [
+     "PLAVE 現場演唱 下雨",
+     "PLAVE 現場演唱"
+    ]
+   }
+  },
+  {
+   "start": 2683,
+   "ko": "예준이 도입부 목소리가 빗방울인 줄 알았다는 말을 듣는다",
+   "ja": {
+    "summary": "イェジュン、冒頭の声が雨粒かと思ったと言われる",
+    "keywords": [
+     "雨粒",
+     "ライブ歌唱"
+    ],
+    "queries": [
+     "イェジュン 雨粒 ライブ歌唱",
+     "イェジュン 雨粒"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is told his opening vocals sounded like raindrops",
+    "keywords": [
+     "raindrops",
+     "live vocals"
+    ],
+    "queries": [
+     "Yejun raindrops live vocals",
+     "Yejun raindrops"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被說開頭的歌聲像雨滴",
+    "keywords": [
+     "雨滴",
+     "現場演唱"
+    ],
+    "queries": [
+     "藝俊 雨滴 現場演唱",
+     "藝俊 雨滴"
+    ]
+   }
+  },
+  {
+   "start": 2733,
+   "ko": "은호가 타이틀곡 초고음이 3옥타브 라플랫, 즉 솔샵까지 올라간다고 소개된다",
+   "ja": {
+    "summary": "ウノ、タイトル曲の高音が3オクターブのA♭（G♯）に達すると紹介される",
+    "keywords": [
+     "3オクターブのA♭（G♯）",
+     "ライブ歌唱",
+     "高音域"
+    ],
+    "queries": [
+     "ウノ 3オクターブのA♭（G♯） ライブ歌唱",
+     "ウノ 3オクターブのA♭（G♯）"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is introduced as reaching A-flat (G-sharp) in what the members call the third octave of the title track",
+    "keywords": [
+     "A-flat (G-sharp)",
+     "live vocals",
+     "high register"
+    ],
+    "queries": [
+     "Eunho A-flat (G-sharp) live vocals",
+     "Eunho A-flat (G-sharp)"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被介紹主打曲超高音達到第三個八度的降A（升G）",
+    "keywords": [
+     "第三個八度的降A（升G）",
+     "現場演唱",
+     "高音域"
+    ],
+    "queries": [
+     "銀虎 第三個八度的降A（升G） 現場演唱",
+     "銀虎 第三個八度的降A（升G）"
+    ]
+   }
+  },
+  {
+   "start": 2903,
+   "ko": "플레이브 다섯 멤버가 나머지 안무는 음악중심에서 확인해 달라고 한다",
+   "ja": {
+    "summary": "メンバーたち、残りの振付はショー！音楽中心で見てほしいと言う",
+    "keywords": [
+     "ショー！音楽中心",
+     "ライブ歌唱"
+    ],
+    "queries": [
+     "PLAVE ショー！音楽中心 ライブ歌唱",
+     "PLAVE ショー！音楽中心"
+    ]
+   },
+   "en": {
+    "summary": "The members ask fans to watch the remaining choreography on Show! Music Core",
+    "keywords": [
+     "choreography",
+     "Show! Music Core",
+     "live vocals"
+    ],
+    "queries": [
+     "PLAVE choreography Show! Music Core",
+     "PLAVE choreography"
+    ]
+   },
+   "tw": {
+    "summary": "成員們請大家在Show！音樂中心看剩下的編舞",
+    "keywords": [
+     "Show！音樂中心",
+     "編舞",
+     "現場演唱"
+    ],
+    "queries": [
+     "PLAVE Show！音樂中心 編舞",
+     "PLAVE Show！音樂中心"
+    ]
+   }
+  },
+  {
+   "start": 3029,
+   "ko": "플레이브 다섯 멤버가 학교 콘셉트에 맞춘 앨범을 한 명씩 살펴보기로 한다",
+   "ja": {
+    "summary": "メンバーたち、学校コンセプトのアルバムを1人ずつ確認する",
+    "keywords": [
+     "学校コンセプト",
+     "アルバム紹介",
+     "学生時代",
+     "個別アルバム紹介"
+    ],
+    "queries": [
+     "PLAVE 学校コンセプト アルバム紹介",
+     "PLAVE 学校コンセプト 学生時代"
+    ]
+   },
+   "en": {
+    "summary": "The members decide to examine the school-concept album member by member",
+    "keywords": [
+     "school-concept album",
+     "school concept",
+     "album unboxing",
+     "student concept",
+     "individual album review"
+    ],
+    "queries": [
+     "PLAVE school-concept album school concept",
+     "PLAVE school-concept album album unboxing"
+    ]
+   },
+   "tw": {
+    "summary": "成員們決定逐一查看校園概念專輯",
+    "keywords": [
+     "校園概念專輯",
+     "校園概念",
+     "專輯開箱",
+     "學生時期",
+     "逐一介紹專輯"
+    ],
+    "queries": [
+     "PLAVE 校園概念專輯 專輯開箱",
+     "PLAVE 專輯開箱 校園概念"
+    ]
+   }
+  },
+  {
+   "start": 3079,
+   "ko": "하민이 앨범 배경에서 자기 이름이 적힌 낙서가 발견된다",
+   "ja": {
+    "summary": "ハミン、アルバム背景で自分の名前の落書きが見つかる",
+    "keywords": [
+     "落書き",
+     "学校コンセプト",
+     "アルバム紹介"
+    ],
+    "queries": [
+     "ハミン 落書き 学校コンセプト",
+     "ハミン 落書き アルバム紹介"
+    ]
+   },
+   "en": {
+    "summary": "Hamin has graffiti of his name discovered in the album background",
+    "keywords": [
+     "graffiti of his name",
+     "school concept",
+     "album unboxing"
+    ],
+    "queries": [
+     "Hamin graffiti of his name school concept",
+     "Hamin graffiti of his name album unboxing"
+    ]
+   },
+   "tw": {
+    "summary": "河玟專輯背景發現寫著自己名字的塗鴉",
+    "keywords": [
+     "塗鴉",
+     "校園概念",
+     "專輯開箱"
+    ],
+    "queries": [
+     "河玟 塗鴉 校園概念",
+     "河玟 塗鴉 專輯開箱"
+    ]
+   }
+  },
+  {
+   "start": 3167,
+   "ko": "플레이브 다섯 멤버가 가방 속에 얇은 나시와 닭가슴살이 세트로 들어 있다는 말을 한다",
+   "ja": {
+    "summary": "メンバーたち、かばんに薄いタンクトップと鶏むね肉がセットで入ると話す",
+    "keywords": [
+     "タンクトップ",
+     "鶏むね肉",
+     "学校コンセプト",
+     "アルバム紹介"
+    ],
+    "queries": [
+     "PLAVE タンクトップ 鶏むね肉",
+     "PLAVE タンクトップ 学校コンセプト"
+    ]
+   },
+   "en": {
+    "summary": "The members say a thin tank top and chicken breast are a set in the bag",
+    "keywords": [
+     "tank top",
+     "chicken breast",
+     "school concept",
+     "album unboxing"
+    ],
+    "queries": [
+     "PLAVE tank top chicken breast",
+     "PLAVE tank top school concept"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說包包裡一組是薄背心跟雞胸肉",
+    "keywords": [
+     "背心",
+     "雞胸肉",
+     "校園概念",
+     "專輯開箱"
+    ],
+    "queries": [
+     "PLAVE 背心 雞胸肉",
+     "PLAVE 背心 校園概念"
+    ]
+   }
+  },
+  {
+   "start": 3233,
+   "ko": "예준과 밤비가 운동하러 가자는 말에 밤비는 렛츠고, 예준은 갈까 난 좋아라고 했다고 한다",
+   "ja": {
+    "summary": "イェジュンとバンビ、運動の誘いにバンビはLet’s go、イェジュンは行く？いいよと答えたと話題になる",
+    "keywords": [
+     "Let’s go",
+     "行く？いいよ",
+     "学校コンセプト",
+     "アルバム紹介"
+    ],
+    "queries": [
+     "イェジュン Let’s go 行く？いいよ",
+     "イェジュン Let’s go 学校コンセプト"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Bamby are recalled responding to a workout invitation with Let’s go and Shall we? I’m in",
+    "keywords": [
+     "Let’s go",
+     "Shall we? I’m in",
+     "school concept",
+     "album unboxing"
+    ],
+    "queries": [
+     "Yejun Let’s go Shall we? I’m in",
+     "Yejun Let’s go school concept"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和斑比被提到受邀運動時斑比說Let’s go，藝俊說要去嗎？我可以",
+    "keywords": [
+     "Let’s go",
+     "要去嗎？我可以",
+     "校園概念",
+     "專輯開箱"
+    ],
+    "queries": [
+     "藝俊 Let’s go 要去嗎？我可以",
+     "藝俊 Let’s go 校園概念"
+    ]
+   }
+  },
+  {
+   "start": 3301,
+   "ko": "플레이브 다섯 멤버가 한우를 먹기 직전에 운동해 펌핑한 상태로 단백질을 먹자고 한다",
+   "ja": {
+    "summary": "メンバーたち、韓牛を食べる直前に運動しパンプアップしてからタンパク質を摂ろうと話す",
+    "keywords": [
+     "韓牛",
+     "学校コンセプト",
+     "アルバム紹介"
+    ],
+    "queries": [
+     "PLAVE 韓牛 学校コンセプト",
+     "PLAVE 韓牛 アルバム紹介"
+    ]
+   },
+   "en": {
+    "summary": "The members suggest working out right before hanwoo beef to eat protein while pumped",
+    "keywords": [
+     "hanwoo beef",
+     "school concept",
+     "album unboxing"
+    ],
+    "queries": [
+     "PLAVE hanwoo beef school concept",
+     "PLAVE hanwoo beef album unboxing"
+    ]
+   },
+   "tw": {
+    "summary": "成員們提議吃韓牛前先運動，肌肉充血時再吃蛋白質",
+    "keywords": [
+     "韓牛",
+     "校園概念",
+     "專輯開箱"
+    ],
+    "queries": [
+     "PLAVE 韓牛 校園概念",
+     "PLAVE 韓牛 專輯開箱"
+    ]
+   }
+  },
+  {
+   "start": 3346,
+   "ko": "은호가 디어 플리의 휘파람이 누구냐는 질문의 주인공이 된다",
+   "ja": {
+    "summary": "ウノ、Dear. PLLIの口笛は誰かという質問の中心になる",
+    "keywords": [
+     "口笛",
+     "口笛クイズ"
+    ],
+    "queries": [
+     "ウノ Dear. PLLI 口笛",
+     "ウノ Dear. PLLI 口笛クイズ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho becomes the subject of the whistle question in Dear. PLLI",
+    "keywords": [
+     "whistle",
+     "whistle quiz"
+    ],
+    "queries": [
+     "Eunho whistle Dear. PLLI",
+     "Eunho whistle quiz Dear. PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎成為Dear. PLLI中口哨是誰吹的話題主角",
+    "keywords": [
+     "口哨",
+     "口哨猜謎"
+    ],
+    "queries": [
+     "銀虎 Dear. PLLI 口哨",
+     "銀虎 Dear. PLLI 口哨猜謎"
+    ]
+   }
+  },
+  {
+   "start": 3364,
+   "ko": "플레이브 다섯 멤버가 휘파람의 주인공을 맞히는 팬들에게 픽셀월드에서도 휘파람을 불었다고 한다",
+   "ja": {
+    "summary": "メンバーたち、口笛の主を当てるファンにPixel Worldでも吹いたとヒントを出す",
+    "keywords": [
+     "Pixel World",
+     "口笛"
+    ],
+    "queries": [
+     "PLAVE Pixel World 口笛",
+     "PLAVE Pixel World"
+    ]
+   },
+   "en": {
+    "summary": "The members give fans guessing the whistle a hint that it also appears in Pixel World",
+    "keywords": [
+     "whistle",
+     "Pixel World"
+    ],
+    "queries": [
+     "PLAVE whistle Pixel World",
+     "PLAVE whistle"
+    ]
+   },
+   "tw": {
+    "summary": "成員們提示猜口哨主人的粉絲，在Pixel World也吹過",
+    "keywords": [
+     "口哨",
+     "Pixel World"
+    ],
+    "queries": [
+     "PLAVE 口哨 Pixel World",
+     "PLAVE 口哨"
+    ]
+   }
+  },
+  {
+   "start": 3395,
+   "ko": "은호가 휘파람을 아마 한 번에 녹음했을 거라는 말이 나온다",
+   "ja": {
+    "summary": "ウノ、口笛をおそらく一発録りしたと言われる",
+    "keywords": [
+     "口笛",
+     "一発録り"
+    ],
+    "queries": [
+     "ウノ 口笛 一発録り",
+     "ウノ 口笛"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is said to have likely recorded the whistle in one take",
+    "keywords": [
+     "whistle",
+     "one take"
+    ],
+    "queries": [
+     "Eunho whistle one take",
+     "Eunho whistle"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被說口哨大概一次錄好",
+    "keywords": [
+     "口哨",
+     "一次錄好"
+    ],
+    "queries": [
+     "銀虎 口哨 一次錄好",
+     "銀虎 口哨"
+    ]
+   }
+  },
+  {
+   "start": 3463,
+   "ko": "은호가 Dear. PLLI의 휘파람을 녹음한 멤버로 공개된다",
+   "ja": {
+    "summary": "ウノ、Dear. PLLIの口笛を録音したメンバーだと明かされる",
+    "keywords": [
+     "口笛",
+     "口笛録音"
+    ],
+    "queries": [
+     "ウノ Dear. PLLI 口笛",
+     "ウノ Dear. PLLI 口笛録音"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is revealed as the member who recorded the whistle in Dear. PLLI",
+    "keywords": [
+     "whistle",
+     "whistle recording"
+    ],
+    "queries": [
+     "Eunho whistle Dear. PLLI",
+     "Eunho whistle recording Dear. PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎公開是Dear. PLLI的口哨錄音成員",
+    "keywords": [
+     "口哨",
+     "口哨錄音"
+    ],
+    "queries": [
+     "銀虎 Dear. PLLI 口哨",
+     "銀虎 Dear. PLLI 口哨錄音"
+    ]
+   }
+  },
+  {
+   "start": 3546,
+   "ko": "플레이브 다섯 멤버가 한 명이 화장실에 간 사이 낙곱새를 제일 매운 단계로 주문했다고 한다",
+   "ja": {
+    "summary": "メンバーたち、1人がトイレにいる間にナッコプセを最高の辛さで注文したと話す",
+    "keywords": [
+     "ナッコプセ",
+     "最高の辛さ",
+     "激辛料理"
+    ],
+    "queries": [
+     "PLAVE ナッコプセ 最高の辛さ",
+     "PLAVE ナッコプセ 激辛料理"
+    ]
+   },
+   "en": {
+    "summary": "The members say they ordered nakgopsae at the hottest spice level while one member was in the restroom",
+    "keywords": [
+     "nakgopsae",
+     "hottest spice level",
+     "extra spicy food"
+    ],
+    "queries": [
+     "PLAVE nakgopsae hottest spice level",
+     "PLAVE nakgopsae extra spicy food"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說趁一人去廁所點了章魚牛腸蝦鍋的最辣等級",
+    "keywords": [
+     "章魚牛腸蝦鍋",
+     "最辣等級",
+     "超辣料理"
+    ],
+    "queries": [
+     "PLAVE 章魚牛腸蝦鍋 最辣等級",
+     "PLAVE 章魚牛腸蝦鍋 超辣料理"
+    ]
+   }
+  },
+  {
+   "start": 3587,
+   "ko": "예준·밤비·하민이 강매운 낙곱새를 끝까지 먹은 세 사람으로 꼽힌다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、激辛ナッコプセを最後まで食べた3人として挙がる",
+    "keywords": [
+     "ナッコプセ",
+     "激辛料理",
+     "完食"
+    ],
+    "queries": [
+     "イェジュン ナッコプセ 激辛料理",
+     "イェジュン ナッコプセ 完食"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin are identified as the three who finished the extra-spicy nakgopsae",
+    "keywords": [
+     "extra-spicy nakgopsae",
+     "nakgopsae",
+     "extra spicy food",
+     "finished the whole dish"
+    ],
+    "queries": [
+     "Yejun extra-spicy nakgopsae extra spicy food",
+     "Yejun extra spicy food nakgopsae"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟被點名是吃完超辣章魚牛腸蝦鍋的三人",
+    "keywords": [
+     "超辣章魚牛腸蝦鍋",
+     "章魚牛腸蝦鍋",
+     "超辣料理",
+     "全吃完"
+    ],
+    "queries": [
+     "藝俊 超辣章魚牛腸蝦鍋 超辣料理",
+     "藝俊 超辣料理 章魚牛腸蝦鍋"
+    ]
+   }
+  },
+  {
+   "start": 3605,
+   "ko": "예준이 낙곱새를 먹고 어지러워하는 은호에게 우유를 먹어야 하는 것 아니냐고 묻는다",
+   "ja": {
+    "summary": "イェジュン、ナッコプセでめまいがするウノに牛乳を飲まなくていいか尋ねる",
+    "keywords": [
+     "ナッコプセ",
+     "牛乳",
+     "激辛料理"
+    ],
+    "queries": [
+     "イェジュン ナッコプセ 牛乳",
+     "イェジュン ナッコプセ 激辛料理"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks dizzy Eunho whether he needs milk after eating nakgopsae",
+    "keywords": [
+     "milk",
+     "nakgopsae",
+     "extra spicy food"
+    ],
+    "queries": [
+     "Yejun milk nakgopsae",
+     "Yejun milk extra spicy food"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊問吃完章魚牛腸蝦鍋頭暈的銀虎是否要喝牛奶",
+    "keywords": [
+     "章魚牛腸蝦鍋",
+     "牛奶",
+     "超辣料理"
+    ],
+    "queries": [
+     "藝俊 章魚牛腸蝦鍋 牛奶",
+     "藝俊 章魚牛腸蝦鍋 超辣料理"
+    ]
+   }
+  },
+  {
+   "start": 3634,
+   "ko": "플레이브 다섯 멤버가 앞서 넷이 매운맛을 먹어 본 경험 때문에 강매운을 시켰다고 한다",
+   "ja": {
+    "summary": "メンバーたち、以前4人で辛い味を食べた経験から激辛を注文したと話す",
+    "keywords": [
+     "激辛",
+     "ナッコプセ",
+     "激辛料理"
+    ],
+    "queries": [
+     "PLAVE 激辛 ナッコプセ",
+     "PLAVE 激辛料理 ナッコプセ"
+    ]
+   },
+   "en": {
+    "summary": "The members say they ordered extra spicy because four had tried the spicy version before",
+    "keywords": [
+     "extra spicy",
+     "nakgopsae",
+     "extra spicy food"
+    ],
+    "queries": [
+     "PLAVE extra spicy nakgopsae",
+     "PLAVE extra spicy food nakgopsae"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說因之前四人吃過辣味才點超辣",
+    "keywords": [
+     "超辣",
+     "章魚牛腸蝦鍋",
+     "超辣料理"
+    ],
+    "queries": [
+     "PLAVE 超辣 章魚牛腸蝦鍋",
+     "PLAVE 超辣料理 章魚牛腸蝦鍋"
+    ]
+   }
+  },
+  {
+   "start": 3710,
+   "ko": "플레이브 다섯 멤버가 물을 한 모금 마시고 I Just Love Ya 라이브를 준비한다",
+   "ja": {
+    "summary": "メンバーたち、水を一口飲みI Just Love Yaの生歌を準備",
+    "keywords": [
+     "I Just Love Ya",
+     "ボーカル録音",
+     "水を飲む"
+    ],
+    "queries": [
+     "PLAVE I Just Love Ya ボーカル録音",
+     "PLAVE I Just Love Ya 水を飲む"
+    ]
+   },
+   "en": {
+    "summary": "The members sip water and prepare to sing I Just Love Ya live",
+    "keywords": [
+     "I Just Love Ya",
+     "vocal recording",
+     "sip of water"
+    ],
+    "queries": [
+     "PLAVE I Just Love Ya vocal recording",
+     "PLAVE I Just Love Ya sip of water"
+    ]
+   },
+   "tw": {
+    "summary": "成員們喝口水準備現場唱I Just Love Ya",
+    "keywords": [
+     "I Just Love Ya",
+     "人聲錄音",
+     "喝口水"
+    ],
+    "queries": [
+     "PLAVE I Just Love Ya 人聲錄音",
+     "PLAVE I Just Love Ya 喝口水"
+    ]
+   }
+  },
+  {
+   "start": 3974,
+   "ko": "플레이브 다섯 멤버가 곡을 마치고 소름이 돋았다며 보컬을 많이 쌓았다고 말한다",
+   "ja": {
+    "summary": "メンバーたち、歌い終えて鳥肌が立ったと話しボーカルの重ね録りに触れる",
+    "keywords": [
+     "ボーカルの重ね録り",
+     "I Just Love Ya",
+     "ボーカル録音"
+    ],
+    "queries": [
+     "PLAVE ボーカルの重ね録り I Just Love Ya",
+     "PLAVE ボーカルの重ね録り ボーカル録音"
+    ]
+   },
+   "en": {
+    "summary": "The members say they got goosebumps and discuss the layered vocals",
+    "keywords": [
+     "layered vocals",
+     "I Just Love Ya",
+     "vocal recording"
+    ],
+    "queries": [
+     "PLAVE layered vocals I Just Love Ya",
+     "PLAVE layered vocals vocal recording"
+    ]
+   },
+   "tw": {
+    "summary": "成員們唱完起雞皮疙瘩，提到有很多人聲疊錄",
+    "keywords": [
+     "人聲疊錄",
+     "I Just Love Ya",
+     "人聲錄音"
+    ],
+    "queries": [
+     "PLAVE 人聲疊錄 I Just Love Ya",
+     "PLAVE 人聲疊錄 人聲錄音"
+    ]
+   }
+  },
+  {
+   "start": 3992,
+   "ko": "플레이브 다섯 멤버가 다 같이 녹음실에 들어갔을 때 몰래 녹음한 파일이 있다고 밝힌다",
+   "ja": {
+    "summary": "メンバーたち、全員が録音室に入った時のこっそり録音したファイルがあると明かす",
+    "keywords": [
+     "こっそり録音したファイル",
+     "I Just Love Ya",
+     "ボーカル録音"
+    ],
+    "queries": [
+     "PLAVE こっそり録音したファイル I Just Love Ya",
+     "PLAVE こっそり録音したファイル ボーカル録音"
+    ]
+   },
+   "en": {
+    "summary": "The members reveal a secret recording file from when all entered the recording studio",
+    "keywords": [
+     "secret recording file",
+     "I Just Love Ya",
+     "vocal recording"
+    ],
+    "queries": [
+     "PLAVE secret recording file I Just Love Ya",
+     "PLAVE secret recording file vocal recording"
+    ]
+   },
+   "tw": {
+    "summary": "成員們透露大家進錄音室時有偷偷錄下的檔案",
+    "keywords": [
+     "偷偷錄下的檔案",
+     "I Just Love Ya",
+     "人聲錄音"
+    ],
+    "queries": [
+     "PLAVE 偷偷錄下的檔案 I Just Love Ya",
+     "PLAVE 偷偷錄下的檔案 人聲錄音"
+    ]
+   }
+  },
+  {
+   "start": 4126,
+   "ko": "하민이 멤버에게 도넛을 먹여 주는 장면이 촬영 중 기억으로 언급된다",
+   "ja": {
+    "summary": "ハミン、撮影の思い出としてメンバーにドーナツを食べさせた場面が挙がる",
+    "keywords": [
+     "ドーナツを食べさせた",
+     "バンドコンセプト",
+     "アルバム撮影"
+    ],
+    "queries": [
+     "ハミン ドーナツを食べさせた バンドコンセプト",
+     "ハミン ドーナツを食べさせた アルバム撮影"
+    ]
+   },
+   "en": {
+    "summary": "Hamin has his scene feeding a doughnut to a member recalled",
+    "keywords": [
+     "feeding a doughnut",
+     "band concept",
+     "album shoot"
+    ],
+    "queries": [
+     "Hamin feeding a doughnut band concept",
+     "Hamin feeding a doughnut album shoot"
+    ]
+   },
+   "tw": {
+    "summary": "河玟拍攝回憶提到餵成員吃甜甜圈的畫面",
+    "keywords": [
+     "餵成員吃甜甜圈",
+     "樂團概念",
+     "專輯拍攝"
+    ],
+    "queries": [
+     "河玟 餵成員吃甜甜圈 樂團概念",
+     "河玟 餵成員吃甜甜圈 專輯拍攝"
+    ]
+   }
+  },
+  {
+   "start": 4202,
+   "ko": "예준이 자기소개 중 CD가 떨어지자 깨뜨렸다는 말이 나온다",
+   "ja": {
+    "summary": "イェジュン、自己紹介中にCDを落とし割ったと言われる",
+    "keywords": [
+     "CD",
+     "バンドコンセプト",
+     "アルバム撮影"
+    ],
+    "queries": [
+     "イェジュン CD バンドコンセプト",
+     "イェジュン CD アルバム撮影"
+    ]
+   },
+   "en": {
+    "summary": "Yejun drops a CD during his introduction and is told he broke it",
+    "keywords": [
+     "CD",
+     "band concept",
+     "album shoot"
+    ],
+    "queries": [
+     "Yejun CD band concept",
+     "Yejun CD album shoot"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊自我介紹時CD掉落，被說摔破了",
+    "keywords": [
+     "CD掉落",
+     "樂團概念",
+     "專輯拍攝"
+    ],
+    "queries": [
+     "藝俊 CD掉落 樂團概念",
+     "藝俊 CD掉落 專輯拍攝"
+    ]
+   }
+  },
+  {
+   "start": 4261,
+   "ko": "노아가 키보드의 키를 보드 타듯 내려간다는 말장난과 함께 소개된다",
+   "ja": {
+    "summary": "ノア、キーボードのキーをボードのように下るというダジャレで紹介される",
+    "keywords": [
+     "キーボード",
+     "バンドコンセプト",
+     "アルバム撮影"
+    ],
+    "queries": [
+     "ノア キーボード バンドコンセプト",
+     "ノア キーボード アルバム撮影"
+    ]
+   },
+   "en": {
+    "summary": "Noah is introduced with a keyboard pun about sliding down the keys like riding a board",
+    "keywords": [
+     "keyboard",
+     "band concept",
+     "album shoot"
+    ],
+    "queries": [
+     "Noah keyboard band concept",
+     "Noah keyboard album shoot"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞以鍵盤的Key像滑板一路滑下的雙關登場",
+    "keywords": [
+     "鍵盤",
+     "樂團概念",
+     "專輯拍攝"
+    ],
+    "queries": [
+     "諾亞 鍵盤 樂團概念",
+     "諾亞 鍵盤 專輯拍攝"
+    ]
+   }
+  },
+  {
+   "start": 4380,
+   "ko": "은호가 드럼을 치는 밴드 멤버로 자신을 소개한다",
+   "ja": {
+    "summary": "ウノ、バンドでドラムを担当すると自己紹介",
+    "keywords": [
+     "ドラム",
+     "バンドコンセプト",
+     "アルバム撮影"
+    ],
+    "queries": [
+     "ウノ ドラム バンドコンセプト",
+     "ウノ ドラム アルバム撮影"
+    ]
+   },
+   "en": {
+    "summary": "Eunho introduces himself as the band’s drummer",
+    "keywords": [
+     "drummer",
+     "band concept",
+     "album shoot"
+    ],
+    "queries": [
+     "Eunho drummer band concept",
+     "Eunho drummer album shoot"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎自我介紹是樂團的鼓手",
+    "keywords": [
+     "鼓手",
+     "樂團概念",
+     "專輯拍攝"
+    ],
+    "queries": [
+     "銀虎 鼓手 樂團概念",
+     "銀虎 鼓手 專輯拍攝"
+    ]
+   }
+  },
+  {
+   "start": 4418,
+   "ko": "은호가 예준이 같이 하자고 해서 좋아하는 형을 따라 하게 됐다고 한다",
+   "ja": {
+    "summary": "ウノ、イェジュンに誘われ好きな兄について始めたと話す",
+    "keywords": [
+     "バンド加入",
+     "好きな兄"
+    ],
+    "queries": [
+     "ウノ バンドコンセプト アルバム撮影",
+     "ウノ バンドコンセプト バンド加入"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he followed his favorite older member after Yejun invited him to join the band",
+    "keywords": [
+     "join the band",
+     "joining the band",
+     "favorite older member"
+    ],
+    "queries": [
+     "Eunho join the band band concept",
+     "Eunho join the band album shoot"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說藝俊邀他一起，便跟著喜歡的哥哥加入樂團",
+    "keywords": [
+     "加入樂團",
+     "喜歡的哥哥"
+    ],
+    "queries": [
+     "銀虎 加入樂團 樂團概念",
+     "銀虎 加入樂團 專輯拍攝"
+    ]
+   }
+  },
+  {
+   "start": 4439,
+   "ko": "하민이 베이스 담당이라고 인사하고 남자 주인공 같다는 칭찬을 듣는다",
+   "ja": {
+    "summary": "ハミン、ベース担当と挨拶し男性主人公みたいだと褒められる",
+    "keywords": [
+     "ベース",
+     "男性主人公"
+    ],
+    "queries": [
+     "ハミン ベース 男性主人公",
+     "ハミン ベース"
+    ]
+   },
+   "en": {
+    "summary": "Hamin introduces himself as the bassist and is praised for looking like a male lead",
+    "keywords": [
+     "bassist",
+     "male lead"
+    ],
+    "queries": [
+     "Hamin bassist male lead",
+     "Hamin bassist"
+    ]
+   },
+   "tw": {
+    "summary": "河玟介紹自己是貝斯手，被稱讚像男主角",
+    "keywords": [
+     "貝斯手",
+     "男主角"
+    ],
+    "queries": [
+     "河玟 貝斯手 男主角",
+     "河玟 貝斯手"
+    ]
+   }
+  },
+  {
+   "start": 4594,
+   "ko": "플레이브 다섯 멤버가 뚝스도 떼창 녹음 현장을 따로 녹음해 뒀다는 소식에 놀란다",
+   "ja": {
+    "summary": "メンバーたち、スタッフも合唱録音の現場を別途録音したと知り驚く",
+    "keywords": [
+     "合唱録音",
+     "バンドコンセプト",
+     "アルバム撮影"
+    ],
+    "queries": [
+     "PLAVE 合唱録音 バンドコンセプト",
+     "PLAVE 合唱録音 アルバム撮影"
+    ]
+   },
+   "en": {
+    "summary": "The members are surprised the staff also recorded the group singalong session separately",
+    "keywords": [
+     "group singalong session",
+     "band concept",
+     "album shoot"
+    ],
+    "queries": [
+     "PLAVE group singalong session band concept",
+     "PLAVE group singalong session album shoot"
+    ]
+   },
+   "tw": {
+    "summary": "成員們得知工作人員也另外錄下大合唱錄音現場而驚訝",
+    "keywords": [
+     "大合唱錄音現場",
+     "樂團概念",
+     "專輯拍攝"
+    ],
+    "queries": [
+     "PLAVE 大合唱錄音現場 樂團概念",
+     "PLAVE 大合唱錄音現場 專輯拍攝"
+    ]
+   }
+  },
+  {
+   "start": 4737,
+   "ko": "플레이브 다섯 멤버가 안무와 작곡부터 녹음, 후반 작업까지 유독 기억에 남는 앨범이라고 한다",
+   "ja": {
+    "summary": "メンバーたち、振付・作曲から録音・ポストプロダクションまで特に印象深いアルバムと話す",
+    "keywords": [
+     "ポストプロダクション",
+     "バンドコンセプト",
+     "アルバム撮影"
+    ],
+    "queries": [
+     "PLAVE ポストプロダクション バンドコンセプト",
+     "PLAVE ポストプロダクション アルバム撮影"
+    ]
+   },
+   "en": {
+    "summary": "The members say the album stands out from choreography and composing to recording and post-production",
+    "keywords": [
+     "choreography and composing",
+     "band concept",
+     "album shoot"
+    ],
+    "queries": [
+     "PLAVE choreography and composing band concept",
+     "PLAVE choreography and composing album shoot"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說從編舞作曲到錄音和後製都特別難忘",
+    "keywords": [
+     "後製",
+     "樂團概念",
+     "專輯拍攝"
+    ],
+    "queries": [
+     "PLAVE 後製 樂團概念",
+     "PLAVE 後製 專輯拍攝"
+    ]
+   }
+  },
+  {
+   "start": 4805,
+   "ko": "플레이브 다섯 멤버가 차트 화면에서 9위라는 숫자를 발견한다",
+   "ja": {
+    "summary": "メンバーたち、チャート画面で9位を発見",
+    "keywords": [
+     "9位",
+     "音楽チャート",
+     "カムバック成績"
+    ],
+    "queries": [
+     "PLAVE 9位 音楽チャート",
+     "PLAVE 9位 カムバック成績"
+    ]
+   },
+   "en": {
+    "summary": "The members spot number nine on the chart screen",
+    "keywords": [
+     "number nine",
+     "music charts",
+     "comeback results"
+    ],
+    "queries": [
+     "PLAVE number nine music charts",
+     "PLAVE number nine comeback results"
+    ]
+   },
+   "tw": {
+    "summary": "成員們在榜單上發現第9名",
+    "keywords": [
+     "第9名",
+     "音樂排行榜",
+     "回歸成績"
+    ],
+    "queries": [
+     "PLAVE 第9名 音樂排行榜",
+     "PLAVE 第9名 回歸成績"
+    ]
+   }
+  },
+  {
+   "start": 4859,
+   "ko": "플레이브 다섯 멤버가 벅스 1위라는 소식에 몇 번이나 되묻는다",
+   "ja": {
+    "summary": "メンバーたち、Bugs 1位の知らせに何度も聞き返す",
+    "keywords": [
+     "Bugs 1位",
+     "音楽チャート",
+     "カムバック成績"
+    ],
+    "queries": [
+     "PLAVE Bugs 1位 音楽チャート",
+     "PLAVE Bugs 1位 カムバック成績"
+    ]
+   },
+   "en": {
+    "summary": "The members ask repeatedly after hearing number one on Bugs",
+    "keywords": [
+     "number one on Bugs",
+     "music charts",
+     "comeback results"
+    ],
+    "queries": [
+     "PLAVE number one on Bugs music charts",
+     "PLAVE number one on Bugs comeback results"
+    ]
+   },
+   "tw": {
+    "summary": "成員們聽到Bugs第一名後反覆確認",
+    "keywords": [
+     "Bugs第一名",
+     "音樂排行榜",
+     "回歸成績"
+    ],
+    "queries": [
+     "PLAVE Bugs第一名 音樂排行榜",
+     "PLAVE Bugs第一名 回歸成績"
+    ]
+   }
+  },
+  {
+   "start": 4973,
+   "ko": "플레이브 다섯 멤버가 플리를 부르며 팬송 라이브를 시작한다",
+   "ja": {
+    "summary": "メンバーたち、PLLIを呼びながらファンソングの生歌を開始",
+    "keywords": [
+     "ファンソング",
+     "録音エピソード"
+    ],
+    "queries": [
+     "PLAVE ファンソング 録音エピソード",
+     "PLAVE ファンソング"
+    ]
+   },
+   "en": {
+    "summary": "The members call out to PLLI and start the fan song live",
+    "keywords": [
+     "fan song",
+     "recording session"
+    ],
+    "queries": [
+     "PLAVE fan song recording session",
+     "PLAVE fan song"
+    ]
+   },
+   "tw": {
+    "summary": "成員們呼喚PLLI開始現場演唱粉絲歌",
+    "keywords": [
+     "粉絲歌",
+     "錄音過程"
+    ],
+    "queries": [
+     "PLAVE 粉絲歌 錄音過程",
+     "PLAVE 粉絲歌"
+    ]
+   }
+  },
+  {
+   "start": 5236,
+   "ko": "예준이 랩을 너무 잘해 깜짝 놀랐다는 동생들의 칭찬을 듣는다",
+   "ja": {
+    "summary": "イェジュン、ラップが上手すぎて驚いたと弟たちに褒められる",
+    "keywords": [
+     "ラップ",
+     "録音エピソード"
+    ],
+    "queries": [
+     "イェジュン ラップ 録音エピソード",
+     "イェジュン ラップ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is praised by younger members for his surprisingly good rap",
+    "keywords": [
+     "rap",
+     "recording session"
+    ],
+    "queries": [
+     "Yejun rap recording session",
+     "Yejun rap"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被弟弟們稱讚饒舌好到嚇一跳",
+    "keywords": [
+     "饒舌",
+     "錄音過程"
+    ],
+    "queries": [
+     "藝俊 饒舌 錄音過程",
+     "藝俊 饒舌"
+    ]
+   }
+  },
+  {
+   "start": 5297,
+   "ko": "노아가 처음 부른 파트를 다시 녹음하게 된 과정을 멤버들과 돌아본다",
+   "ja": {
+    "summary": "ノア、最初のパートを再録音することになった経緯を振り返る",
+    "keywords": [
+     "再録音",
+     "録音エピソード"
+    ],
+    "queries": [
+     "ノア 再録音 録音エピソード",
+     "ノア 再録音"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls with the members why he had to rerecord his first part",
+    "keywords": [
+     "rerecord his first part",
+     "recording session"
+    ],
+    "queries": [
+     "Noah rerecord his first part recording session",
+     "Noah rerecord his first part"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞與成員回顧為何重錄第一段",
+    "keywords": [
+     "重錄第一段",
+     "錄音過程"
+    ],
+    "queries": [
+     "諾亞 重錄第一段 錄音過程",
+     "諾亞 重錄第一段"
+    ]
+   }
+  },
+  {
+   "start": 5324,
+   "ko": "노아가 영어 발음을 반복하다 어려워한 녹음 과정이 공개된다",
+   "ja": {
+    "summary": "ノア、英語の発音を何度も繰り返して苦戦した録音過程が公開される",
+    "keywords": [
+     "英語の発音",
+     "録音エピソード"
+    ],
+    "queries": [
+     "ノア 英語の発音 録音エピソード",
+     "ノア 英語の発音"
+    ]
+   },
+   "en": {
+    "summary": "Noah has his recording struggle with repeated English pronunciation revealed",
+    "keywords": [
+     "English pronunciation",
+     "recording session"
+    ],
+    "queries": [
+     "Noah English pronunciation recording session",
+     "Noah English pronunciation"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞錄音時反覆練英文發音仍遇到困難的過程被公開",
+    "keywords": [
+     "英文發音",
+     "錄音過程"
+    ],
+    "queries": [
+     "諾亞 英文發音 錄音過程",
+     "諾亞 英文發音"
+    ]
+   }
+  },
+  {
+   "start": 5355,
+   "ko": "예준이 짧은 구절을 100번쯤 반복한 일로 멤버들의 웃음을 산다",
+   "ja": {
+    "summary": "イェジュン、短いフレーズを約100回繰り返したことを笑われる",
+    "keywords": [
+     "100回",
+     "録音エピソード"
+    ],
+    "queries": [
+     "イェジュン 100回 録音エピソード",
+     "イェジュン 100回"
+    ]
+   },
+   "en": {
+    "summary": "Yejun makes everyone laugh for repeating a short phrase about 100 times",
+    "keywords": [
+     "100 times",
+     "recording session"
+    ],
+    "queries": [
+     "Yejun 100 times recording session",
+     "Yejun 100 times"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊短句重複約100次讓成員笑翻",
+    "keywords": [
+     "100次",
+     "錄音過程"
+    ],
+    "queries": [
+     "藝俊 100次 錄音過程",
+     "藝俊 100次"
+    ]
+   }
+  },
+  {
+   "start": 5457,
+   "ko": "플레이브 다섯 멤버가 플레이리스트라는 표현에 여러 의미를 담았다고 한다",
+   "ja": {
+    "summary": "メンバーたち、プレイリストという言葉に複数の意味を込めたと話す",
+    "keywords": [
+     "プレイリスト",
+     "録音エピソード"
+    ],
+    "queries": [
+     "PLAVE プレイリスト 録音エピソード",
+     "PLAVE プレイリスト"
+    ]
+   },
+   "en": {
+    "summary": "The members say the term playlist carries multiple meanings",
+    "keywords": [
+     "playlist",
+     "recording session"
+    ],
+    "queries": [
+     "PLAVE playlist recording session",
+     "PLAVE playlist"
+    ]
+   },
+   "tw": {
+    "summary": "成員們說在播放清單這個詞包含多重意義",
+    "keywords": [
+     "播放清單",
+     "錄音過程"
+    ],
+    "queries": [
+     "PLAVE 播放清單 錄音過程",
+     "PLAVE 播放清單"
+    ]
+   }
+  },
+  {
+   "start": 5512,
+   "ko": "플레이브 다섯 멤버가 학교도 지난번 별장처럼 할머니가 빌려 주셨다는 설정을 이어 간다",
+   "ja": {
+    "summary": "メンバーたち、学校も前回の別荘同様おばあちゃんが貸したという設定を続ける",
+    "keywords": [
+     "おばあちゃんが貸した",
+     "学校コンセプト",
+     "別荘"
+    ],
+    "queries": [
+     "PLAVE おばあちゃんが貸した 学校コンセプト",
+     "PLAVE おばあちゃんが貸した 別荘"
+    ]
+   },
+   "en": {
+    "summary": "The members continue the running premise that grandma lent them the school as she did the villa",
+    "keywords": [
+     "grandma lent them the school",
+     "school concept",
+     "villa"
+    ],
+    "queries": [
+     "PLAVE grandma lent them the school school concept",
+     "PLAVE grandma lent them the school villa"
+    ]
+   },
+   "tw": {
+    "summary": "成員們延續像上次別墅一樣奶奶借出學校的設定",
+    "keywords": [
+     "奶奶借出學校",
+     "校園概念",
+     "別墅"
+    ],
+    "queries": [
+     "PLAVE 奶奶借出學校 校園概念",
+     "PLAVE 奶奶借出學校 別墅"
+    ]
+   }
+  },
+  {
+   "start": 5596,
+   "ko": "플레이브 다섯 멤버가 다섯 명이 늘 모여 있어서 오히려 편한 것 아니냐는 질문을 받는다",
+   "ja": {
+    "summary": "メンバーたち、いつも5人一緒だからむしろ楽なのではと聞かれる",
+    "keywords": [
+     "5人一緒",
+     "5人配信",
+     "メンバーの関係"
+    ],
+    "queries": [
+     "PLAVE 5人一緒 5人配信",
+     "PLAVE 5人一緒 メンバーの関係"
+    ]
+   },
+   "en": {
+    "summary": "The members are asked whether being together as five all the time is actually easier",
+    "keywords": [
+     "together as five",
+     "full-group live",
+     "group dynamics"
+    ],
+    "queries": [
+     "PLAVE together as five full-group live",
+     "PLAVE together as five group dynamics"
+    ]
+   },
+   "tw": {
+    "summary": "成員們被問是不是因為一直五人聚在一起反而更自在",
+    "keywords": [
+     "五人聚在一起",
+     "五人直播",
+     "團員相處"
+    ],
+    "queries": [
+     "PLAVE 五人聚在一起 五人直播",
+     "PLAVE 五人聚在一起 團員相處"
+    ]
+   }
+  },
+  {
+   "start": 5778,
+   "ko": "플레이브 다섯 멤버가 물을 채워 무게를 조절하고 목마르면 마실 수도 있는 덤벨 응원봉을 제안한다",
+   "ja": {
+    "summary": "メンバーたち、水を入れて重さを変え喉が渇けば飲めるダンベルペンライトを提案",
+    "keywords": [
+     "ダンベルペンライト",
+     "ペンライト",
+     "ダンベル",
+     "水入りペンライト"
+    ],
+    "queries": [
+     "PLAVE ダンベルペンライト 水入りペンライト",
+     "PLAVE ペンライト ダンベル"
+    ]
+   },
+   "en": {
+    "summary": "The members suggest a dumbbell light stick filled with drinkable water for adjustable weight",
+    "keywords": [
+     "dumbbell light stick",
+     "light stick",
+     "dumbbell",
+     "water-filled light stick"
+    ],
+    "queries": [
+     "PLAVE dumbbell light stick water-filled light stick",
+     "PLAVE light stick dumbbell"
+    ]
+   },
+   "tw": {
+    "summary": "成員們提議裝水調重量、口渴還能喝的啞鈴應援棒",
+    "keywords": [
+     "啞鈴應援棒",
+     "應援棒",
+     "啞鈴",
+     "裝水應援棒"
+    ],
+    "queries": [
+     "PLAVE 啞鈴應援棒 裝水應援棒",
+     "PLAVE 應援棒 啞鈴"
+    ]
+   }
+  },
+  {
+   "start": 5822,
+   "ko": "플레이브 다섯 멤버가 불을 켜면 응원봉 속 물이 에메랄드빛으로 빛나는 기능을 상상한다",
+   "ja": {
+    "summary": "メンバーたち、ペンライト内部の水がエメラルド色に光る機能を想像",
+    "keywords": [
+     "エメラルド色",
+     "ペンライト",
+     "ダンベル"
+    ],
+    "queries": [
+     "PLAVE エメラルド色 ペンライト",
+     "PLAVE エメラルド色 ダンベル"
+    ]
+   },
+   "en": {
+    "summary": "The members imagine water inside the light stick glowing emerald green",
+    "keywords": [
+     "emerald green",
+     "light stick",
+     "dumbbell"
+    ],
+    "queries": [
+     "PLAVE emerald green light stick",
+     "PLAVE emerald green dumbbell"
+    ]
+   },
+   "tw": {
+    "summary": "成員們想像開燈後應援棒裡的水會亮祖母綠色",
+    "keywords": [
+     "祖母綠色",
+     "應援棒",
+     "啞鈴"
+    ],
+    "queries": [
+     "PLAVE 祖母綠色 應援棒",
+     "PLAVE 祖母綠色 啞鈴"
+    ]
+   }
+  },
+  {
+   "start": 5955,
+   "ko": "노아가 팬에게 결혼하자는 댓글을 받는다",
+   "ja": {
+    "summary": "ノア、ファンから結婚してというコメントを受ける",
+    "keywords": [
+     "結婚して",
+     "ファンからの告白",
+     "プロポーズ",
+     "結婚コメント"
+    ],
+    "queries": [
+     "ノア 結婚して ファンからの告白",
+     "ノア 結婚して プロポーズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah receives a fan comment asking him to marry them",
+    "keywords": [
+     "marry them",
+     "fan confession",
+     "marriage proposal",
+     "marriage comment"
+    ],
+    "queries": [
+     "Noah marry them fan confession",
+     "Noah marry them marriage proposal"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞收到粉絲求婚留言",
+    "keywords": [
+     "求婚",
+     "粉絲告白",
+     "求婚留言"
+    ],
+    "queries": [
+     "諾亞 求婚 粉絲告白",
+     "諾亞 求婚留言 粉絲告白"
+    ]
+   }
+  },
+  {
+   "start": 6151,
+   "ko": "플레이브 다섯 멤버가 콘서트에서 신나게 응원한 뒤 목에 담이 걸리는 상황을 상상한다",
+   "ja": {
+    "summary": "メンバーたち、コンサートで熱烈に応援して首を寝違える状況を想像",
+    "keywords": [
+     "首を寝違える",
+     "コンサート応援",
+     "首の痛み"
+    ],
+    "queries": [
+     "PLAVE 首を寝違える コンサート応援",
+     "PLAVE 首を寝違える 首の痛み"
+    ]
+   },
+   "en": {
+    "summary": "The members imagine getting a stiff neck from cheering hard at a concert",
+    "keywords": [
+     "stiff neck",
+     "concert cheering",
+     "neck stiffness"
+    ],
+    "queries": [
+     "PLAVE stiff neck concert cheering",
+     "PLAVE stiff neck neck stiffness"
+    ]
+   },
+   "tw": {
+    "summary": "成員們想像演唱會應援太嗨後脖子落枕",
+    "keywords": [
+     "脖子落枕",
+     "演唱會應援",
+     "脖子痠痛"
+    ],
+    "queries": [
+     "PLAVE 脖子落枕 演唱會應援",
+     "PLAVE 脖子落枕 脖子痠痛"
+    ]
+   }
+  },
+  {
+   "start": 6209,
+   "ko": "예준이 길게 읽던 말이 결국 예준에게 사귀자는 고백으로 끝난다",
+   "ja": {
+    "summary": "イェジュン、長く読んだコメントが結局自分への交際の告白で終わる",
+    "keywords": [
+     "交際の告白",
+     "ファンからの告白",
+     "プロポーズ"
+    ],
+    "queries": [
+     "イェジュン 交際の告白 ファンからの告白",
+     "イェジュン 交際の告白 プロポーズ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun reads a long message that ends by asking him to date the fan",
+    "keywords": [
+     "date the fan",
+     "fan confession",
+     "marriage proposal"
+    ],
+    "queries": [
+     "Yejun date the fan fan confession",
+     "Yejun date the fan marriage proposal"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊唸完一大段留言，結果是對自己的交往告白",
+    "keywords": [
+     "交往告白",
+     "粉絲告白",
+     "求婚"
+    ],
+    "queries": [
+     "藝俊 交往告白 粉絲告白",
+     "藝俊 交往告白 求婚"
+    ]
+   }
+  },
+  {
+   "start": 6353,
+   "ko": "하민이 앨범 발매일에 다섯 명이 함께 인사해서 영광이라고 한다",
+   "ja": {
+    "summary": "ハミン、アルバム発売日に5人で挨拶できて光栄だと話す",
+    "keywords": [
+     "アルバム発売日",
+     "カムバック",
+     "5人集合"
+    ],
+    "queries": [
+     "ハミン アルバム発売日 カムバック",
+     "ハミン アルバム発売日 5人集合"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says it is an honor to greet fans as five on album release day",
+    "keywords": [
+     "album release day",
+     "comeback",
+     "full-group greeting"
+    ],
+    "queries": [
+     "Hamin album release day comeback",
+     "Hamin album release day full-group greeting"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說能在專輯發行日五人一起打招呼很榮幸",
+    "keywords": [
+     "專輯發行日",
+     "回歸",
+     "五人集合"
+    ],
+    "queries": [
+     "河玟 專輯發行日 回歸",
+     "河玟 專輯發行日 五人集合"
+    ]
+   }
+  },
+  {
+   "start": 6401,
+   "ko": "플레이브 다섯 멤버가 오후 6시가 되자마자 플리 반응을 지켜봤다고 한다",
+   "ja": {
+    "summary": "メンバーたち、午後6時になった瞬間からPLLIの反応を見ていたと明かす",
+    "keywords": [
+     "午後6時",
+     "アルバム発売日",
+     "カムバック"
+    ],
+    "queries": [
+     "PLAVE 午後6時 アルバム発売日",
+     "PLAVE 午後6時 カムバック"
+    ]
+   },
+   "en": {
+    "summary": "The members say they watched PLLI’s reactions from exactly 6 PM",
+    "keywords": [
+     "6 PM",
+     "album release day",
+     "comeback"
+    ],
+    "queries": [
+     "PLAVE 6 PM album release day",
+     "PLAVE 6 PM comeback"
+    ]
+   },
+   "tw": {
+    "summary": "成員們透露下午6點一到便觀察PLLI反應",
+    "keywords": [
+     "下午6點",
+     "專輯發行日",
+     "回歸"
+    ],
+    "queries": [
+     "PLAVE 下午6點 專輯發行日",
+     "PLAVE 下午6點 回歸"
+    ]
+   }
+  },
+  {
+   "start": 6541,
+   "ko": "은호가 많은 일이 있어 짧기도 길기도 했던 준비 기간을 돌아본다",
+   "ja": {
+    "summary": "ウノ、様々なことがあって短くも長くも感じた準備期間を振り返る",
+    "keywords": [
+     "準備期間",
+     "アルバム発売日",
+     "カムバック"
+    ],
+    "queries": [
+     "ウノ 準備期間 アルバム発売日",
+     "ウノ 準備期間 カムバック"
+    ]
+   },
+   "en": {
+    "summary": "Eunho looks back on the preparation period that felt both short and long",
+    "keywords": [
+     "preparation period",
+     "album release day",
+     "comeback"
+    ],
+    "queries": [
+     "Eunho preparation period album release day",
+     "Eunho preparation period comeback"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎回顧經歷許多事、感覺既短又長的準備期間",
+    "keywords": [
+     "準備期間",
+     "專輯發行日",
+     "回歸"
+    ],
+    "queries": [
+     "銀虎 準備期間 專輯發行日",
+     "銀虎 準備期間 回歸"
+    ]
+   }
+  },
+  {
+   "start": 6679,
+   "ko": "플레이브 다섯 멤버가 지금의 사랑을 앞으로도 당연하게 생각하지 않겠다고 다짐한다",
+   "ja": {
+    "summary": "メンバーたち、今の愛を今後も当たり前と思わないと誓う",
+    "keywords": [
+     "当たり前と思わない",
+     "アルバム発売日",
+     "カムバック"
+    ],
+    "queries": [
+     "PLAVE 当たり前と思わない アルバム発売日",
+     "PLAVE 当たり前と思わない カムバック"
+    ]
+   },
+   "en": {
+    "summary": "The members promise never to take the love for granted",
+    "keywords": [
+     "take the love for granted",
+     "album release day",
+     "comeback"
+    ],
+    "queries": [
+     "PLAVE take the love for granted album release day",
+     "PLAVE take the love for granted comeback"
+    ]
+   },
+   "tw": {
+    "summary": "成員們承諾今後也不會將這份愛視為理所當然",
+    "keywords": [
+     "將這份愛視為理所當然",
+     "專輯發行日",
+     "回歸"
+    ],
+    "queries": [
+     "PLAVE 將這份愛視為理所當然 專輯發行日",
+     "PLAVE 將這份愛視為理所當然 回歸"
+    ]
+   }
+  },
+  {
+   "start": 6703,
+   "ko": "플레이브 다섯 멤버가 학생 콘셉트로 단체 캡처 타임을 시작한다",
+   "ja": {
+    "summary": "メンバーたち、学生コンセプトで全員のスクショタイムを始める",
+    "keywords": [
+     "学生コンセプト",
+     "スクショタイム",
+     "制服"
+    ],
+    "queries": [
+     "PLAVE 学生コンセプト スクショタイム",
+     "PLAVE 学生コンセプト 制服"
+    ]
+   },
+   "en": {
+    "summary": "The members start group screenshot time in the school concept",
+    "keywords": [
+     "screenshot time",
+     "student concept",
+     "school uniform"
+    ],
+    "queries": [
+     "PLAVE screenshot time student concept",
+     "PLAVE screenshot time school uniform"
+    ]
+   },
+   "tw": {
+    "summary": "成員們以學生概念開始團體截圖時間",
+    "keywords": [
+     "學生概念",
+     "截圖時間",
+     "制服"
+    ],
+    "queries": [
+     "PLAVE 學生概念 截圖時間",
+     "PLAVE 學生概念 制服"
+    ]
+   }
+  },
+  {
+   "start": 6809,
+   "ko": "플레이브 다섯 멤버가 펌핑된 파카를 직접 그렸다고 설명한다",
+   "ja": {
+    "summary": "メンバーたち、パンプアップしたアルパカを自分たちで描いたと説明",
+    "keywords": [
+     "パンプアップしたアルパカ",
+     "学生コンセプト",
+     "スクショタイム"
+    ],
+    "queries": [
+     "PLAVE パンプアップしたアルパカ 学生コンセプト",
+     "PLAVE パンプアップしたアルパカ スクショタイム"
+    ]
+   },
+   "en": {
+    "summary": "The members explain they drew the pumped-up alpaca themselves",
+    "keywords": [
+     "pumped-up alpaca",
+     "student concept",
+     "screenshot time"
+    ],
+    "queries": [
+     "PLAVE pumped-up alpaca student concept",
+     "PLAVE pumped-up alpaca screenshot time"
+    ]
+   },
+   "tw": {
+    "summary": "成員們解釋肌肉充血的羊駝是自己畫的",
+    "keywords": [
+     "肌肉充血的羊駝",
+     "學生概念",
+     "截圖時間"
+    ],
+    "queries": [
+     "PLAVE 肌肉充血的羊駝 學生概念",
+     "PLAVE 肌肉充血的羊駝 截圖時間"
+    ]
+   }
+  },
+  {
+   "start": 6939,
+   "ko": "플레이브 다섯 멤버가 화면을 가까이 보다가 코딩 화면이 보인다는 채팅을 확인한다",
+   "ja": {
+    "summary": "メンバーたち、画面に近づいてコード画面が見えるというコメントを確認",
+    "keywords": [
+     "コード画面",
+     "学生コンセプト",
+     "スクショタイム"
+    ],
+    "queries": [
+     "PLAVE コード画面 学生コンセプト",
+     "PLAVE コード画面 スクショタイム"
+    ]
+   },
+   "en": {
+    "summary": "The members look closer and notice a comment saying the coding screen is visible",
+    "keywords": [
+     "coding screen",
+     "student concept",
+     "screenshot time"
+    ],
+    "queries": [
+     "PLAVE coding screen student concept",
+     "PLAVE coding screen screenshot time"
+    ]
+   },
+   "tw": {
+    "summary": "成員們靠近畫面發現留言說看得到程式碼畫面",
+    "keywords": [
+     "程式碼畫面",
+     "學生概念",
+     "截圖時間"
+    ],
+    "queries": [
+     "PLAVE 程式碼畫面 學生概念",
+     "PLAVE 程式碼畫面 截圖時間"
+    ]
+   }
+  },
+  {
+   "start": 7093,
+   "ko": "플레이브 다섯 멤버가 오랜만에 픽셀월드를 라이브 엔딩곡으로 준비했다고 한다",
+   "ja": {
+    "summary": "メンバーたち、久しぶりにPixel Worldをエンディング曲に用意したと告げる",
+    "keywords": [
+     "Pixel World",
+     "エンディング曲",
+     "久しぶりの曲"
+    ],
+    "queries": [
+     "PLAVE Pixel World エンディング曲",
+     "PLAVE Pixel World 久しぶりの曲"
+    ]
+   },
+   "en": {
+    "summary": "The members announce Pixel World as the closing song after a long time",
+    "keywords": [
+     "Pixel World",
+     "closing song",
+     "long-awaited song"
+    ],
+    "queries": [
+     "PLAVE Pixel World closing song",
+     "PLAVE Pixel World long-awaited song"
+    ]
+   },
+   "tw": {
+    "summary": "成員們宣布久違準備Pixel World作結尾曲",
+    "keywords": [
+     "Pixel World",
+     "結尾曲",
+     "久違歌曲"
+    ],
+    "queries": [
+     "PLAVE Pixel World 結尾曲",
+     "PLAVE Pixel World 久違歌曲"
+    ]
+   }
+  },
+  {
+   "start": 7321,
+   "ko": "플레이브 다섯 멤버가 픽셀월드를 부른 뒤 다 같이 고맙다고 인사한다",
+   "ja": {
+    "summary": "メンバーたち、Pixel Worldを歌った後皆で感謝を伝える",
+    "keywords": [
+     "Pixel World",
+     "エンディング曲",
+     "ファンへの感謝"
+    ],
+    "queries": [
+     "PLAVE Pixel World エンディング曲",
+     "PLAVE Pixel World ファンへの感謝"
+    ]
+   },
+   "en": {
+    "summary": "The members thank everyone after performing Pixel World",
+    "keywords": [
+     "Pixel World",
+     "closing song",
+     "thanks to fans"
+    ],
+    "queries": [
+     "PLAVE Pixel World closing song",
+     "PLAVE Pixel World thanks to fans"
+    ]
+   },
+   "tw": {
+    "summary": "成員們唱完Pixel World後一起道謝",
+    "keywords": [
+     "Pixel World",
+     "結尾曲",
+     "感謝粉絲"
+    ],
+    "queries": [
+     "PLAVE Pixel World 結尾曲",
+     "PLAVE Pixel World 感謝粉絲"
+    ]
+   }
+  }
+ ]
+}

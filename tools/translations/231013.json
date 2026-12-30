@@ -1,0 +1,2159 @@
+{
+ "videoId": "JFjl62lfMWA",
+ "date": "2023-10-13",
+ "episodes": [
+  {
+   "start": 82,
+   "ko": "예준이 목소리가 들리지 않는다는 반응을 확인한다",
+   "ja": {
+    "summary": "イェジュンが配信の冒頭で、声が聞こえない、マイクが遠いという視聴者の反応を確認する",
+    "keywords": [
+     "マイク",
+     "音声トラブル",
+     "声が遠い"
+    ],
+    "queries": [
+     "イェジュン マイク 音声トラブル",
+     "イェジュン マイク 声が遠い"
+    ]
+   },
+   "en": {
+    "summary": "Yejun checks viewers’ reports that they cannot hear his voice clearly and that his microphone sounds distant",
+    "keywords": [
+     "Microphone",
+     "Audio trouble",
+     "Distant voice"
+    ],
+    "queries": [
+     "Yejun Microphone Audio trouble",
+     "Yejun Microphone Distant voice"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在直播開場確認觀眾反映聽不見他的聲音、麥克風收音距離太遠的問題",
+    "keywords": [
+     "麥克風",
+     "收音問題",
+     "聲音太遠"
+    ],
+    "queries": [
+     "藝俊 麥克風 收音問題",
+     "藝俊 麥克風 聲音太遠"
+    ]
+   }
+  },
+  {
+   "start": 220,
+   "ko": "예준·노아·밤비가 소고기까지 포기하고 왔다는 플리의 글을 읽는다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビが、PLAVEを見るために牛肉を諦めてきたというPLLIの投稿を読み上げる",
+    "keywords": [
+     "牛肉",
+     "タンパク質",
+     "視聴者投稿"
+    ],
+    "queries": [
+     "イェジュン 牛肉 タンパク質",
+     "ノア 牛肉 視聴者投稿"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby read a PLLI’s comment about giving up beef to watch PLAVE, calling the wasted protein a shame",
+    "keywords": [
+     "Beef",
+     "Wasted protein",
+     "Viewer comment"
+    ],
+    "queries": [
+     "Yejun Beef Wasted protein",
+     "Noah Beef Viewer comment"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比讀到PLLI為了看PLAVE而放棄吃牛肉的留言，還惋惜蛋白質被浪費",
+    "keywords": [
+     "牛肉",
+     "蛋白質浪費",
+     "觀眾留言"
+    ],
+    "queries": [
+     "藝俊 牛肉 蛋白質浪費",
+     "諾亞 牛肉 觀眾留言"
+    ]
+   }
+  },
+  {
+   "start": 320,
+   "ko": "예준·노아·밤비가 오디오를 재정비한 뒤 돌아오겠다고 알린다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビは音声の不具合を直すため、一時的に配信を中断してから戻ると知らせる",
+    "keywords": [
+     "音響調整",
+     "配信中断",
+     "機材"
+    ],
+    "queries": [
+     "イェジュン 音響調整 配信中断",
+     "ノア 音響調整 機材"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby tell viewers they will temporarily stop the broadcast to fix the audio and return shortly",
+    "keywords": [
+     "Audio adjustment",
+     "Broadcast interruption",
+     "Equipment"
+    ],
+    "queries": [
+     "Yejun Audio adjustment Broadcast interruption",
+     "Noah Audio adjustment Equipment"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比向觀眾說明將稍微暫停直播，重新調整收音設備之後再回來",
+    "keywords": [
+     "收音調整",
+     "暫停直播",
+     "設備"
+    ],
+    "queries": [
+     "藝俊 收音調整 暫停直播",
+     "諾亞 收音調整 設備"
+    ]
+   }
+  },
+  {
+   "start": 854,
+   "ko": "예준·노아·밤비가 재정비 후 컴백을 외치며 돌아온다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビが音声機材を元に戻し、カムバックと叫びながら配信に復帰する",
+    "keywords": [
+     "音響機材",
+     "配信復帰",
+     "カムバック"
+    ],
+    "queries": [
+     "イェジュン 音響機材 配信復帰",
+     "ノア 音響機材 カムバック"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby return to the broadcast shouting “Comeback” after restoring the original equipment to improve sound quality",
+    "keywords": [
+     "Audio equipment",
+     "Broadcast return",
+     "Comeback"
+    ],
+    "queries": [
+     "Yejun Audio equipment Broadcast return",
+     "Noah Audio equipment Comeback"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比恢復原本的收音設備後，高喊回歸並重新開始直播，確認聲音恢復正常",
+    "keywords": [
+     "收音設備",
+     "直播重啟",
+     "回歸"
+    ],
+    "queries": [
+     "藝俊 收音設備 直播重啟",
+     "諾亞 收音設備 回歸"
+    ]
+   }
+  },
+  {
+   "start": 1020,
+   "ko": "노아가 아줌마라는 호칭과 함께 소환된다",
+   "ja": {
+    "summary": "ノアのおばさんと呼ばれた演技が伝説的だったという話になり、他の演技と比べながら再び話題に上がる",
+    "keywords": [
+     "おばさん役",
+     "演技指導",
+     "伝説の演技"
+    ],
+    "queries": [
+     "ノア おばさん役 演技指導",
+     "ノア おばさん役 伝説の演技"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s legendary ajumma character comes up again as the members compare acting performances and discuss whether acting coaching is necessary",
+    "keywords": [
+     "Ajumma character",
+     "Acting coaching",
+     "Legendary performance"
+    ],
+    "queries": [
+     "Noah Ajumma character Acting coaching",
+     "Noah Ajumma character Legendary performance"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞被稱為大嬸的經典演技再次被提起，成員還比較演技，討論是否需要進行演技指導",
+    "keywords": [
+     "大嬸角色",
+     "演技指導",
+     "經典演技"
+    ],
+    "queries": [
+     "諾亞 大嬸角色 演技指導",
+     "諾亞 大嬸角色 經典演技"
+    ]
+   }
+  },
+  {
+   "start": 1174,
+   "ko": "예준·노아·밤비가 설탕 대체재로 스테비아를 소개한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがステビアを砂糖の代替甘味料として紹介し、エリスリトールなどにも触れる",
+    "keywords": [
+     "ステビア",
+     "砂糖代替品",
+     "エリスリトール",
+     "アルロース"
+    ],
+    "queries": [
+     "イェジュン ステビア 砂糖代替品",
+     "ノア ステビア エリスリトール"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby introduce stevia as a sugar substitute and also mention alternative sweeteners such as erythritol and allulose",
+    "keywords": [
+     "Stevia",
+     "Sugar substitute",
+     "Erythritol",
+     "Allulose"
+    ],
+    "queries": [
+     "Yejun Stevia Sugar substitute",
+     "Noah Stevia Erythritol"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比介紹甜菊糖可取代砂糖，也談到赤藻糖醇、阿洛酮糖等代糖",
+    "keywords": [
+     "甜菊糖",
+     "代糖",
+     "赤藻糖醇",
+     "阿洛酮糖"
+    ],
+    "queries": [
+     "藝俊 甜菊糖 代糖",
+     "諾亞 甜菊糖 赤藻糖醇"
+    ]
+   }
+  },
+  {
+   "start": 1342,
+   "ko": "예준·노아·밤비가 제로 탕후루가 이미 있다는 말에 놀란다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがゼロシュガーのタンフルを思いつくが、すでにレシピがあると聞いて驚く",
+    "keywords": [
+     "ゼロシュガー",
+     "タンフル",
+     "レシピ"
+    ],
+    "queries": [
+     "イェジュン ゼロシュガー タンフル",
+     "ノア ゼロシュガー レシピ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby are surprised to hear that a recipe for zero-sugar tanghulu already exists after discussing the idea",
+    "keywords": [
+     "Zero sugar",
+     "Tanghulu",
+     "Recipe"
+    ],
+    "queries": [
+     "Yejun Zero sugar Tanghulu",
+     "Noah Zero sugar Recipe"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比想到無糖糖葫蘆的點子，得知原來已經有相關食譜後大感驚訝",
+    "keywords": [
+     "無糖糖葫蘆",
+     "代糖",
+     "食譜"
+    ],
+    "queries": [
+     "藝俊 無糖糖葫蘆 代糖",
+     "諾亞 無糖糖葫蘆 食譜"
+    ]
+   }
+  },
+  {
+   "start": 1410,
+   "ko": "예준·노아·밤비가 제로 라면이라면 매일 먹겠다고 한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビはゼロカロリーのラーメンが実現したら毎日食べられると話し、代替麺にも触れる",
+    "keywords": [
+     "ゼロラーメン",
+     "豆腐麺",
+     "こんにゃく麺"
+    ],
+    "queries": [
+     "イェジュン ゼロラーメン 豆腐麺",
+     "ノア ゼロラーメン こんにゃく麺"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby say they could eat zero-calorie ramen every day if it existed, and discuss tofu and konjac noodles",
+    "keywords": [
+     "Zero-calorie ramen",
+     "Tofu noodles",
+     "Konjac noodles"
+    ],
+    "queries": [
+     "Yejun Zero-calorie ramen Tofu noodles",
+     "Noah Zero-calorie ramen Konjac noodles"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比說若有零熱量泡麵，就能每天吃，並討論豆腐麵和蒟蒻麵的口感",
+    "keywords": [
+     "零熱量泡麵",
+     "豆腐麵",
+     "蒟蒻麵"
+    ],
+    "queries": [
+     "藝俊 零熱量泡麵 豆腐麵",
+     "諾亞 零熱量泡麵 蒟蒻麵"
+    ]
+   }
+  },
+  {
+   "start": 1510,
+   "ko": "예준·노아·밤비가 컵누들 면이 곤약인지 당면인지 논쟁한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがカップヌードルの麺はこんにゃくか春雨か議論し、緑豆でんぷんだと確認する",
+    "keywords": [
+     "カップヌードル",
+     "春雨",
+     "こんにゃく麺",
+     "緑豆でんぷん"
+    ],
+    "queries": [
+     "イェジュン カップヌードル 春雨",
+     "ノア カップヌードル こんにゃく麺"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby debate whether Cup Noodle uses konjac or glass noodles before finding out they contain mung bean starch",
+    "keywords": [
+     "Cup Noodle",
+     "Glass noodles",
+     "Konjac noodles",
+     "Mung bean starch"
+    ],
+    "queries": [
+     "Yejun Cup Noodle Glass noodles",
+     "Noah Cup Noodle Konjac noodles"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比爭論杯麵的麵條是蒟蒻還是冬粉，最後確認是綠豆澱粉製成的冬粉",
+    "keywords": [
+     "杯麵",
+     "冬粉",
+     "蒟蒻麵",
+     "綠豆澱粉"
+    ],
+    "queries": [
+     "藝俊 杯麵 冬粉",
+     "諾亞 杯麵 蒟蒻麵"
+    ]
+   }
+  },
+  {
+   "start": 1666,
+   "ko": "예준·노아·밤비가 이날 먹은 카레가 아비꼬였다고 밝힌다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがその日にカレーを食べたことを明かし、店はアステルムにもできたアビコだと話す",
+    "keywords": [
+     "アビコ",
+     "カレー",
+     "アステルム"
+    ],
+    "queries": [
+     "イェジュン アビコ カレー",
+     "ノア アビコ アステルム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby reveal they ate curry from Abiko that day, mentioning that the restaurant had also opened in Asterum",
+    "keywords": [
+     "Abiko",
+     "Curry",
+     "Asterum"
+    ],
+    "queries": [
+     "Yejun Abiko Curry",
+     "Noah Abiko Asterum"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比透露當天吃了Abiko咖哩，還說這間店也在Asterum開了分店",
+    "keywords": [
+     "Abiko",
+     "咖哩",
+     "Asterum"
+    ],
+    "queries": [
+     "藝俊 Abiko 咖哩",
+     "諾亞 Abiko Asterum"
+    ]
+   }
+  },
+  {
+   "start": 1682,
+   "ko": "예준과 밤비는 2.5단계, 노아는 0단계인 아기 맛을 먹었다고 한다",
+   "ja": {
+    "summary": "イェジュンとバンビはカレーの辛さ2.5を選び、ノアは辛さゼロの赤ちゃん向けを選んでいたと話す",
+    "keywords": [
+     "カレー",
+     "辛さ0",
+     "赤ちゃん向け",
+     "辛さ2.5"
+    ],
+    "queries": [
+     "ノア カレー 辛さ0",
+     "イェジュン カレー 赤ちゃん向け"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Bamby say they chose curry at spice level 2.5, while Noah picked the non-spicy level zero, called the baby level",
+    "keywords": [
+     "Curry",
+     "Spice level zero",
+     "Baby level",
+     "Spice level 2.5"
+    ],
+    "queries": [
+     "Noah Curry Spice level zero",
+     "Yejun Curry Baby level"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和斑比選了辣度2.5的咖哩，諾亞則選完全不辣的0級，還把寶寶級說成寶寶口味",
+    "keywords": [
+     "咖哩",
+     "辣度0級",
+     "寶寶級",
+     "辣度2.5"
+    ],
+    "queries": [
+     "諾亞 咖哩 辣度0級",
+     "藝俊 咖哩 寶寶級"
+    ]
+   }
+  },
+  {
+   "start": 1780,
+   "ko": "노아가 커버를 올린 뒤 플리들이 쓴 글을 3시간 동안 읽었다고 한다",
+   "ja": {
+    "summary": "ノアが前日に『私の思春期へ』のカバーを公開した後、PLLIからの投稿を3時間ずっと読んだと話す",
+    "keywords": [
+     "私の思春期へ",
+     "カバー曲",
+     "3時間",
+     "ファン投稿"
+    ],
+    "queries": [
+     "ノア 私の思春期へ カバー曲",
+     "ノア 私の思春期へ 3時間"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he spent three hours reading messages from PLLI after releasing his cover of To My Youth the previous day",
+    "keywords": [
+     "To My Youth",
+     "Cover song",
+     "Three hours",
+     "Fan messages"
+    ],
+    "queries": [
+     "Noah To My Youth Cover song",
+     "Noah To My Youth Three hours"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說前一天發布翻唱歌曲《致我的思春期》後，花了整整三個小時閱讀PLLI寫的留言",
+    "keywords": [
+     "致我的思春期",
+     "翻唱歌曲",
+     "三小時",
+     "粉絲留言"
+    ],
+    "queries": [
+     "諾亞 致我的思春期 翻唱歌曲",
+     "諾亞 致我的思春期 三小時"
+    ]
+   }
+  },
+  {
+   "start": 1816,
+   "ko": "노아가 새벽 3시에 휴대폰 빛이 눈부셨다는 농담 뒤에 플리 글에 감동했다고 고백한다",
+   "ja": {
+    "summary": "ノアは深夜3時にスマホの光がまぶしかったと冗談を言った後、PLLIの投稿に感動して涙が出たと話す",
+    "keywords": [
+     "深夜3時",
+     "スマホの光",
+     "涙",
+     "私の思春期へ"
+    ],
+    "queries": [
+     "ノア 深夜3時 スマホの光",
+     "ノア 深夜3時 涙"
+    ]
+   },
+   "en": {
+    "summary": "Noah jokes about his phone’s bright screen at 3 a.m. before admitting that PLLI’s messages about his cover moved him to tears",
+    "keywords": [
+     "3 a.m.",
+     "Phone screen",
+     "Tears",
+     "To My Youth"
+    ],
+    "queries": [
+     "Noah 3 a.m. Phone screen",
+     "Noah 3 a.m. Tears"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞先開玩笑說凌晨三點被手機亮光刺眼，接著坦言讀到PLLI對翻唱歌曲的留言感動落淚",
+    "keywords": [
+     "凌晨三點",
+     "手機亮光",
+     "感動落淚",
+     "致我的思春期"
+    ],
+    "queries": [
+     "諾亞 凌晨三點 手機亮光",
+     "諾亞 凌晨三點 感動落淚"
+    ]
+   }
+  },
+  {
+   "start": 2018,
+   "ko": "은호가 아이디어를 내고 편곡 마무리를 맡는다",
+   "ja": {
+    "summary": "ウノが配信のジングルのアイデアを出したため、アレンジの仕上げを担当することになったと紹介される",
+    "keywords": [
+     "ジングル",
+     "アレンジ",
+     "仕上げ",
+     "アイデア"
+    ],
+    "queries": [
+     "ノア ジングル アレンジ",
+     "ウノ ジングル 仕上げ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho offers an idea for the broadcast’s theme jingle and is given responsibility for finishing the arrangement based on it",
+    "keywords": [
+     "Broadcast jingle",
+     "Arrangement",
+     "Finishing touches"
+    ],
+    "queries": [
+     "Noah Broadcast jingle Arrangement",
+     "Eunho Broadcast jingle Finishing touches"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎提出直播主題短曲的點子，因此由銀虎負責完成編曲的最後階段，之後再公開完整版",
+    "keywords": [
+     "直播主題短曲",
+     "編曲",
+     "最後階段"
+    ],
+    "queries": [
+     "諾亞 直播主題短曲 編曲",
+     "銀虎 直播主題短曲 最後階段"
+    ]
+   }
+  },
+  {
+   "start": 2208,
+   "ko": "밤비가 예라인과 노라인에 이어 밤라인 출범을 선언한다",
+   "ja": {
+    "summary": "バンビがイェラインとノラインに続いて新たなバムラインの発足を宣言し、発足式を始める",
+    "keywords": [
+     "バムライン",
+     "発足宣言",
+     "発足式",
+     "イェライン",
+     "ノライン"
+    ],
+    "queries": [
+     "バンビ バムライン 発足宣言",
+     "バンビ バムライン 発足式"
+    ]
+   },
+   "en": {
+    "summary": "Bamby announces the launch of his own Bam line, following the already established Ye line and No line, and holds an inaugural ceremony",
+    "keywords": [
+     "Bam line",
+     "Launch announcement",
+     "Inaugural ceremony",
+     "Ye line",
+     "No line"
+    ],
+    "queries": [
+     "Bamby Bam line Launch announcement",
+     "Bamby Bam line Inaugural ceremony"
+    ]
+   },
+   "tw": {
+    "summary": "斑比繼藝line與諾line之後，宣布斑line正式成立，還特別準備了盛大的成立宣告儀式",
+    "keywords": [
+     "斑line",
+     "成立宣告",
+     "成立儀式",
+     "藝line",
+     "諾line"
+    ],
+    "queries": [
+     "斑比 斑line 成立宣告",
+     "斑比 斑line 成立儀式"
+    ]
+   }
+  },
+  {
+   "start": 2408,
+   "ko": "하민이 MC로 데뷔한 뒤 영입 비용이 화제가 된다",
+   "ja": {
+    "summary": "ハミンがMCとしてデビューしたことで価値が上がり、バムラインに迎えるための移籍金が冗談交じりに話題になる",
+    "keywords": [
+     "MCデビュー",
+     "移籍金",
+     "バムライン"
+    ],
+    "queries": [
+     "イェジュン MCデビュー 移籍金",
+     "ハミン MCデビュー バムライン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin’s value is said to have risen since his MC debut, prompting a playful discussion about the transfer fee to Bam line",
+    "keywords": [
+     "MC debut",
+     "Transfer fee",
+     "Bam line"
+    ],
+    "queries": [
+     "Yejun MC debut Transfer fee",
+     "Hamin MC debut Bam line"
+    ]
+   },
+   "tw": {
+    "summary": "河玟以主持人身分出道後身價大漲，成員們開玩笑討論斑line要花多少轉會費才能挖角他",
+    "keywords": [
+     "主持人出道",
+     "轉會費",
+     "斑line"
+    ],
+    "queries": [
+     "藝俊 主持人出道 轉會費",
+     "河玟 主持人出道 斑line"
+    ]
+   }
+  },
+  {
+   "start": 2442,
+   "ko": "하민이 3,400억을 줘도 하민을 이적시킬 수 없다는 답이 나온다",
+   "ja": {
+    "summary": "ハミンをバムラインに迎えるために3400億ウォンを払ってもらっても、家族なので移籍は無理だと冗談を言う",
+    "keywords": [
+     "3400億ウォン",
+     "移籍拒否",
+     "バムライン"
+    ],
+    "queries": [
+     "イェジュン 3400億ウォン 移籍拒否",
+     "ハミン 3400億ウォン バムライン"
+    ]
+   },
+   "en": {
+    "summary": "The members joke that Hamin cannot transfer to Bam line even for 340 billion won because they are already family",
+    "keywords": [
+     "340 billion won",
+     "Transfer refusal",
+     "Bam line"
+    ],
+    "queries": [
+     "Yejun 340 billion won Transfer refusal",
+     "Hamin 340 billion won Bam line"
+    ]
+   },
+   "tw": {
+    "summary": "成員開玩笑說即使付出3400億韓元也無法讓河玟轉到斑line，因為彼此已經是家人",
+    "keywords": [
+     "3400億韓元",
+     "拒絕轉會",
+     "斑line"
+    ],
+    "queries": [
+     "藝俊 3400億韓元 拒絕轉會",
+     "河玟 3400億韓元 斑line"
+    ]
+   }
+  },
+  {
+   "start": 2482,
+   "ko": "은호가 밤라인으로 옮기면 어떤 대접을 받을지 형들이 가정한다",
+   "ja": {
+    "summary": "ウノがバムラインへ移籍したらどう扱われるかを兄たちが想像し、歓迎式もなく床に座らされると冗談を言う",
+    "keywords": [
+     "バムライン",
+     "移籍",
+     "歓迎式",
+     "床に座る"
+    ],
+    "queries": [
+     "ノア バムライン 移籍",
+     "ウノ バムライン 歓迎式"
+    ]
+   },
+   "en": {
+    "summary": "The older members imagine Eunho transferring to Bam line and joke that he would get no welcome ceremony and sit on the floor",
+    "keywords": [
+     "Bam line",
+     "Transfer",
+     "Welcome ceremony",
+     "Sitting on floor"
+    ],
+    "queries": [
+     "Noah Bam line Transfer",
+     "Eunho Bam line Welcome ceremony"
+    ]
+   },
+   "tw": {
+    "summary": "哥哥們想像銀虎若轉到斑line會受到什麼待遇，還開玩笑說沒有歡迎儀式、只能自己坐地板",
+    "keywords": [
+     "斑line",
+     "轉會",
+     "歡迎儀式",
+     "坐地板"
+    ],
+    "queries": [
+     "諾亞 斑line 轉會",
+     "銀虎 斑line 歡迎儀式"
+    ]
+   }
+  },
+  {
+   "start": 2704,
+   "ko": "밤비가 직접 초대 손님이 돼 선포식 축하 공연을 준비한다",
+   "ja": {
+    "summary": "バンビが自らバムライン発足式の招待ゲストになり、チャレンジダンスでお祝いのステージを準備する",
+    "keywords": [
+     "発足式",
+     "バムライン",
+     "招待ゲスト",
+     "チャレンジダンス"
+    ],
+    "queries": [
+     "バンビ 発足式 バムライン",
+     "バンビ 発足式 招待ゲスト"
+    ]
+   },
+   "en": {
+    "summary": "Bamby becomes the invited guest at his own Bam line inauguration and prepares a celebratory performance featuring a dance challenge",
+    "keywords": [
+     "Inauguration",
+     "Bam line",
+     "Invited guest",
+     "Dance challenge"
+    ],
+    "queries": [
+     "Bamby Inauguration Bam line",
+     "Bamby Inauguration Invited guest"
+    ]
+   },
+   "tw": {
+    "summary": "斑比自己當斑line成立儀式的特邀嘉賓，準備之前跳過的舞蹈挑戰作為祝賀表演",
+    "keywords": [
+     "成立儀式",
+     "斑line",
+     "特邀嘉賓",
+     "舞蹈挑戰"
+    ],
+    "queries": [
+     "斑比 成立儀式 斑line",
+     "斑比 成立儀式 特邀嘉賓"
+    ]
+   }
+  },
+  {
+   "start": 2802,
+   "ko": "예준·노아·밤비가 계약을 깨면 누가 위약금을 받는지 따진다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビが発足式の契約違反で違約金が発生した場合、誰が受け取るかを話し合う",
+    "keywords": [
+     "違約金",
+     "契約違反",
+     "発足式",
+     "バムライン"
+    ],
+    "queries": [
+     "イェジュン 違約金 契約違反",
+     "ノア 違約金 発足式"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby discuss who would receive the contract penalty if the performance agreement at the inauguration were broken",
+    "keywords": [
+     "Contract penalty",
+     "Breach of contract",
+     "Inauguration",
+     "Bam line"
+    ],
+    "queries": [
+     "Yejun Contract penalty Breach of contract",
+     "Noah Contract penalty Inauguration"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比討論成立儀式的表演合約若違約，究竟要由誰支付及領取違約金",
+    "keywords": [
+     "違約金",
+     "合約違約",
+     "成立儀式",
+     "斑line"
+    ],
+    "queries": [
+     "藝俊 違約金 合約違約",
+     "諾亞 違約金 成立儀式"
+    ]
+   }
+  },
+  {
+   "start": 2980,
+   "ko": "예준이 하민에게 밥을 사 준 일을 예라인 복지로 내세운다",
+   "ja": {
+    "summary": "イェジュンがハミンによくおいしい食事をごちそうしていることを、イェラインの福利厚生として挙げる",
+    "keywords": [
+     "イェライン",
+     "福利厚生",
+     "食事のおごり"
+    ],
+    "queries": [
+     "ノア イェライン 福利厚生",
+     "イェジュン イェライン 食事のおごり"
+    ]
+   },
+   "en": {
+    "summary": "Yejun highlights regularly treating Hamin to delicious meals as one of the benefits of being a member of Ye line",
+    "keywords": [
+     "Ye line",
+     "Membership benefits",
+     "Treating to meals"
+    ],
+    "queries": [
+     "Noah Ye line Membership benefits",
+     "Yejun Ye line Treating to meals"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把經常請河玟吃好吃的食物，作為加入藝line能獲得的福利待遇來介紹",
+    "keywords": [
+     "藝line",
+     "福利待遇",
+     "請客吃飯"
+    ],
+    "queries": [
+     "諾亞 藝line 福利待遇",
+     "藝俊 藝line 請客吃飯"
+    ]
+   }
+  },
+  {
+   "start": 3016,
+   "ko": "노아가 은호의 근육 성장을 도왔다고 노라인 복지를 설명한다",
+   "ja": {
+    "summary": "ノアはウノの筋肉が成長するようトレーニングを手伝ったと話し、それをノラインの福利厚生に挙げる",
+    "keywords": [
+     "ノライン",
+     "筋肉増強",
+     "トレーニング",
+     "福利厚生"
+    ],
+    "queries": [
+     "ノア ノライン 筋肉増強",
+     "ウノ ノライン トレーニング"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains that helping Eunho build muscle through training and encouragement is one of the benefits of No line",
+    "keywords": [
+     "No line",
+     "Muscle growth",
+     "Personal training",
+     "Membership benefits"
+    ],
+    "queries": [
+     "Noah No line Muscle growth",
+     "Eunho No line Personal training"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己曾指導銀虎運動、幫助他提升肌肉量，把這項服務當作諾line的福利待遇",
+    "keywords": [
+     "諾line",
+     "肌肉成長",
+     "運動指導",
+     "福利待遇"
+    ],
+    "queries": [
+     "諾亞 諾line 肌肉成長",
+     "銀虎 諾line 運動指導"
+    ]
+   }
+  },
+  {
+   "start": 3170,
+   "ko": "밤비가 밤라인은 혼자 가겠다고 선언한다",
+   "ja": {
+    "summary": "バンビが平壌冷麺を一緒に食べる人を募った後、バムラインは一人で運営していくと宣言する",
+    "keywords": [
+     "バムライン",
+     "一人会社",
+     "平壌冷麺"
+    ],
+    "queries": [
+     "バンビ バムライン 一人会社",
+     "バンビ バムライン 平壌冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks if anyone wants to eat Pyongyang cold noodles together and then declares that he will run Bam line alone",
+    "keywords": [
+     "Bam line",
+     "One-person company",
+     "Pyongyang cold noodles"
+    ],
+    "queries": [
+     "Bamby Bam line One-person company",
+     "Bamby Bam line Pyongyang cold noodles"
+    ]
+   },
+   "tw": {
+    "summary": "斑比募集願意陪他吃平壤冷麵的人之後，宣布斑line要先自己一個人經營",
+    "keywords": [
+     "斑line",
+     "一人公司",
+     "平壤冷麵"
+    ],
+    "queries": [
+     "斑比 斑line 一人公司",
+     "斑比 斑line 平壤冷麵"
+    ]
+   }
+  },
+  {
+   "start": 3302,
+   "ko": "하민이 할 일이 너무 많다는 이유로 영입 논의에 제동이 걸린다",
+   "ja": {
+    "summary": "ハミンには今やるべき仕事が多すぎるという理由から、バムラインに迎える話はいったん止められる",
+    "keywords": [
+     "バムライン",
+     "勧誘",
+     "多忙な予定",
+     "移籍"
+    ],
+    "queries": [
+     "イェジュン バムライン 勧誘",
+     "ハミン バムライン 多忙な予定"
+    ]
+   },
+   "en": {
+    "summary": "The proposal to recruit Hamin to Bam line is put on hold because he already has too many tasks to handle",
+    "keywords": [
+     "Bam line",
+     "Recruitment",
+     "Busy schedule",
+     "Transfer"
+    ],
+    "queries": [
+     "Yejun Bam line Recruitment",
+     "Hamin Bam line Busy schedule"
+    ]
+   },
+   "tw": {
+    "summary": "由於河玟目前要處理的事情實在太多，邀請他加入斑line的挖角討論暫時停止",
+    "keywords": [
+     "斑line",
+     "挖角",
+     "忙碌行程",
+     "轉會"
+    ],
+    "queries": [
+     "藝俊 斑line 挖角",
+     "河玟 斑line 忙碌行程"
+    ]
+   }
+  },
+  {
+   "start": 3424,
+   "ko": "밤비가 동생 라인이 아닌 형 라인으로 재분류된다",
+   "ja": {
+    "summary": "バンビはバムラインのリーダーになったことで、弟ラインではなく兄ラインの一員だと位置づけ直される",
+    "keywords": [
+     "兄ライン",
+     "弟ライン",
+     "バムライン",
+     "リーダー"
+    ],
+    "queries": [
+     "バンビ 兄ライン 弟ライン",
+     "バンビ 兄ライン バムライン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is reclassified as part of the hyung line rather than the dongsaeng line now that he leads his own Bam line",
+    "keywords": [
+     "Hyung line",
+     "Dongsaeng line",
+     "Bam line",
+     "Leadership"
+    ],
+    "queries": [
+     "Bamby Hyung line Dongsaeng line",
+     "Bamby Hyung line Bam line"
+    ]
+   },
+   "tw": {
+    "summary": "斑比成為斑line的領導者之後，被重新歸類為哥哥line的一員，不再只是弟弟line",
+    "keywords": [
+     "哥哥line",
+     "弟弟line",
+     "斑line",
+     "領導者"
+    ],
+    "queries": [
+     "斑比 哥哥line 弟弟line",
+     "斑比 哥哥line 斑line"
+    ]
+   }
+  },
+  {
+   "start": 3612,
+   "ko": "예준·노아·밤비가 피치가 눈을 너무 치켜떴다고 평가한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティのキャラクターを選ぶ際、ピーチの目がつり上がりすぎだと評する",
+    "keywords": [
+     "ピーチ姫",
+     "キャラクター選択",
+     "つり目",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン ピーチ姫 キャラクター選択",
+     "ノア ピーチ姫 つり目"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby comment that Princess Peach’s eyes look too sharply upturned while choosing characters in Mario Party",
+    "keywords": [
+     "Princess Peach",
+     "Character selection",
+     "Upturned eyes",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Princess Peach Character selection",
+     "Noah Princess Peach Upturned eyes"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比選擇《瑪利歐派對》角色時，評論碧姬公主的眼睛挑得太高、看得有點負擔",
+    "keywords": [
+     "碧姬公主",
+     "角色選擇",
+     "上挑眼睛",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 碧姬公主 角色選擇",
+     "諾亞 碧姬公主 上挑眼睛"
+    ]
+   }
+  },
+  {
+   "start": 3812,
+   "ko": "예준·노아·밤비가 먼저 가면 오히려 불리하다는 전략을 세운다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティでは先に進む方が後から追いつかれるため不利だと作戦を練る",
+    "keywords": [
+     "先頭の不利",
+     "追い上げ",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 先頭の不利 追い上げ",
+     "ノア 先頭の不利 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby discuss strategy in Mario Party, reasoning that going first can be a disadvantage because opponents can catch up",
+    "keywords": [
+     "First-player disadvantage",
+     "Catching up",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun First-player disadvantage Catching up",
+     "Noah First-player disadvantage Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比討論《瑪利歐派對》的移動策略，認為先走反而不利，因為會被後方玩家追上",
+    "keywords": [
+     "先走不利",
+     "後方追趕",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 先走不利 後方追趕",
+     "諾亞 先走不利 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 4062,
+   "ko": "예준·노아·밤비가 상대의 스타와 코인을 빼앗을 기회를 얻는다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビはマリオパーティで選んだ相手のスターやコインを奪える機会を得る",
+    "keywords": [
+     "スター強奪",
+     "コイン強奪",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン スター強奪 コイン強奪",
+     "ノア スター強奪 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby get a chance in Mario Party to steal either a star or coins from an opponent of their choice",
+    "keywords": [
+     "Stealing stars",
+     "Stealing coins",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Stealing stars Stealing coins",
+     "Noah Stealing stars Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》中獲得機會，可以選擇對手並搶走對方的星星或金幣",
+    "keywords": [
+     "搶奪星星",
+     "搶奪金幣",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 搶奪星星 搶奪金幣",
+     "諾亞 搶奪星星 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 4274,
+   "ko": "노아가 다른 두 사람이 반노아 구호까지 외치는 견제 대상이 된다",
+   "ja": {
+    "summary": "マリオパーティでノアが他の二人に警戒され、反ノアの連合を組むかのような掛け声まで上がる",
+    "keywords": [
+     "対抗連合",
+     "掛け声",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "ノア 対抗連合 掛け声",
+     "ノア 対抗連合 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Noah becomes the target of the other two players in Mario Party, prompting them to chant an anti-Noah slogan",
+    "keywords": [
+     "Opposition alliance",
+     "Team chant",
+     "Mario Party"
+    ],
+    "queries": [
+     "Noah Opposition alliance Team chant",
+     "Noah Opposition alliance Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在《瑪利歐派對》成為另外兩人的重點防範對象，兩人甚至喊出反諾亞的聯盟口號",
+    "keywords": [
+     "對抗聯盟",
+     "聯盟口號",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "諾亞 對抗聯盟 聯盟口號",
+     "諾亞 對抗聯盟 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 4540,
+   "ko": "예준·노아·밤비가 순위가 뒤집히지 않게 1등 사수에 나선다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティで順位が逆転しないよう、首位を守ることを目標にする",
+    "keywords": [
+     "首位防衛",
+     "順位逆転",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 首位防衛 順位逆転",
+     "ノア 首位防衛 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby focus on protecting first place in Mario Party so the standings do not get overturned",
+    "keywords": [
+     "Defending first place",
+     "Ranking reversal",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Defending first place Ranking reversal",
+     "Noah Defending first place Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》中以守住第一名為目標，避免目前的排名遭到逆轉",
+    "keywords": [
+     "守住第一名",
+     "排名逆轉",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 守住第一名 排名逆轉",
+     "諾亞 守住第一名 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 4710,
+   "ko": "예준·노아·밤비가 상대가 이동 거리까지 계산하고 움직인 걸 눈치챈다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティで相手が移動距離まで計算して進んでいたことに気づく",
+    "keywords": [
+     "AIプレイヤー",
+     "移動距離",
+     "経路計算",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン AIプレイヤー 移動距離",
+     "ノア AIプレイヤー 経路計算"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby realize that the AI opponent in Mario Party had calculated its travel distance before choosing its route",
+    "keywords": [
+     "AI player",
+     "Travel distance",
+     "Route calculation",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun AI player Travel distance",
+     "Noah AI player Route calculation"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比發現《瑪利歐派對》中的AI對手早就算好移動距離，才選擇那條路線",
+    "keywords": [
+     "AI玩家",
+     "移動距離",
+     "路線計算",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 AI玩家 移動距離",
+     "諾亞 AI玩家 路線計算"
+    ]
+   }
+  },
+  {
+   "start": 4940,
+   "ko": "예준·노아·밤비가 바로 쳐야 9가 나온다는 비법을 내놓는다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティのサイコロをすぐに叩けば9が出るという独自のコツを語る",
+    "keywords": [
+     "サイコロ",
+     "9",
+     "タイミング",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン サイコロ 9",
+     "ノア サイコロ タイミング"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby share a supposed trick for rolling a nine in Mario Party by hitting the dice block immediately",
+    "keywords": [
+     "Dice block",
+     "Number nine",
+     "Timing",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Dice block Number nine",
+     "Noah Dice block Timing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》中說出擲骰子的秘訣，認為立刻按下就能擲出9",
+    "keywords": [
+     "骰子",
+     "數字9",
+     "按下時機",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 骰子 數字9",
+     "諾亞 骰子 按下時機"
+    ]
+   }
+  },
+  {
+   "start": 5198,
+   "ko": "예준·노아·밤비가 한 번에 9개를 뜯겼다며 억울해한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティで一度にコインを9枚も奪われたことに怒り、不満を漏らす",
+    "keywords": [
+     "コイン9枚",
+     "コイン強奪",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン コイン9枚 コイン強奪",
+     "ノア コイン9枚 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby react indignantly after nine coins are taken in one go during their game of Mario Party",
+    "keywords": [
+     "Nine coins",
+     "Coin theft",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Nine coins Coin theft",
+     "Noah Nine coins Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》中看到一次被搶走9枚金幣，對這個結果感到相當不服氣",
+    "keywords": [
+     "9枚金幣",
+     "金幣搶奪",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 9枚金幣 金幣搶奪",
+     "諾亞 9枚金幣 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 5440,
+   "ko": "예준·노아·밤비가 덩치로 보면 펭귄을 날려야 한다고 항의한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビはマリオパーティで体格差を考えればペンギンを吹き飛ばせるはずだと抗議する",
+    "keywords": [
+     "ペンギン",
+     "体格差",
+     "体当たり",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン ペンギン 体格差",
+     "ノア ペンギン 体当たり"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby protest that their bulky characters should be able to knock penguins aside in the Mario Party minigame",
+    "keywords": [
+     "Penguins",
+     "Size difference",
+     "Body collision",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Penguins Size difference",
+     "Noah Penguins Body collision"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》小遊戲中抗議，照角色的體型差距應該能撞飛企鵝才對",
+    "keywords": [
+     "企鵝",
+     "體型差距",
+     "身體碰撞",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 企鵝 體型差距",
+     "諾亞 企鵝 身體碰撞"
+    ]
+   }
+  },
+  {
+   "start": 5458,
+   "ko": "밤비가 거의 치트키라는 평가를 받는다",
+   "ja": {
+    "summary": "バンビはマリオパーティのペンギンを突破するミニゲームで腕前を発揮し、ほぼチート級だと評される",
+    "keywords": [
+     "ペンギン",
+     "チート級",
+     "ミニゲーム",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "バンビ ペンギン チート級",
+     "バンビ ペンギン ミニゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shows such impressive skill at getting past penguins in Mario Party that the others describe him as practically a cheat code",
+    "keywords": [
+     "Penguin obstacle",
+     "Cheat code",
+     "Minigame",
+     "Mario Party"
+    ],
+    "queries": [
+     "Bamby Penguin obstacle Cheat code",
+     "Bamby Penguin obstacle Minigame"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在《瑪利歐派對》的企鵝障礙小遊戲中展現實力，被其他人形容簡直是開了外掛",
+    "keywords": [
+     "企鵝障礙",
+     "外掛等級",
+     "小遊戲",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "斑比 企鵝障礙 外掛等級",
+     "斑比 企鵝障礙 小遊戲"
+    ]
+   }
+  },
+  {
+   "start": 5676,
+   "ko": "예준·노아·밤비가 제일 세 보이는 상대를 골라야 한다고 큰소리친다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティでは一番強そうに見える相手を選ぶべきだと自信満々に主張する",
+    "keywords": [
+     "強敵選択",
+     "見極め",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 強敵選択 見極め",
+     "ノア 強敵選択 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby confidently claim that the way to win in Mario Party is to pick the opponent who looks strongest",
+    "keywords": [
+     "Picking strong opponents",
+     "Judging opponents",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Picking strong opponents Judging opponents",
+     "Noah Picking strong opponents Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》中自信地說，應該挑看起來最強的對手才有機會獲勝",
+    "keywords": [
+     "選擇強敵",
+     "判斷對手",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 選擇強敵 判斷對手",
+     "諾亞 選擇強敵 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 5752,
+   "ko": "밤비가 연습 그만하고 빨리 누르라는 재촉을 받는다",
+   "ja": {
+    "summary": "バンビがマリオパーティのミニゲームを練習していると、他のメンバーから早くボタンを押すよう急かされる",
+    "keywords": [
+     "ミニゲーム練習",
+     "ボタン操作",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "バンビ ミニゲーム練習 ボタン操作",
+     "バンビ ミニゲーム練習 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is urged by the other members to stop practicing and press the button quickly to start the Mario Party minigame",
+    "keywords": [
+     "Minigame practice",
+     "Button press",
+     "Mario Party"
+    ],
+    "queries": [
+     "Bamby Minigame practice Button press",
+     "Bamby Minigame practice Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在《瑪利歐派對》小遊戲練習時，被其他成員催促別再練習、趕快按下按鈕開始",
+    "keywords": [
+     "小遊戲練習",
+     "按下按鈕",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "斑比 小遊戲練習 按下按鈕",
+     "斑比 小遊戲練習 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 6038,
+   "ko": "예준·노아·밤비가 1인자 자리를 내주지 않겠다고 선언한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビはマリオパーティの首位争いで、絶対にトップの座は渡さないと宣言する",
+    "keywords": [
+     "首位争い",
+     "トップの座",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 首位争い トップの座",
+     "ノア 首位争い マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby declare that they will never surrender the top player’s position as competition heats up in Mario Party",
+    "keywords": [
+     "First-place battle",
+     "Top position",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun First-place battle Top position",
+     "Noah First-place battle Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》的排名競爭中宣告，絕對不會把第一名的寶座讓給別人",
+    "keywords": [
+     "第一名之爭",
+     "冠軍寶座",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 第一名之爭 冠軍寶座",
+     "諾亞 第一名之爭 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 6292,
+   "ko": "예준·노아·밤비가 14개나 맞힌 결과에 놀란다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティのミニゲームで14個も正解した結果に驚き、その腕前を認める",
+    "keywords": [
+     "14個正解",
+     "ミニゲーム",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 14個正解 ミニゲーム",
+     "ノア 14個正解 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby are amazed at a result of fourteen correct answers in the Mario Party minigame and acknowledge the skill involved",
+    "keywords": [
+     "Fourteen correct answers",
+     "Minigame",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Fourteen correct answers Minigame",
+     "Noah Fourteen correct answers Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》小遊戲中看到竟然答對14個，驚訝之餘也認可這個實力",
+    "keywords": [
+     "答對14個",
+     "小遊戲",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 答對14個 小遊戲",
+     "諾亞 答對14個 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 6558,
+   "ko": "예준·노아·밤비가 긴말할 필요 없다며 승부에 들어간다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビはマリオパーティのミニゲームで長く説明する必要はないと言い、すぐに勝負を始める",
+    "keywords": [
+     "ミニゲーム開始",
+     "即勝負",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン ミニゲーム開始 即勝負",
+     "ノア ミニゲーム開始 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby say there is no need for a long explanation before jumping straight into their Mario Party minigame battle",
+    "keywords": [
+     "Minigame start",
+     "Straight into battle",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Minigame start Straight into battle",
+     "Noah Minigame start Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》小遊戲開始前說不必多做解釋，隨即展開對決",
+    "keywords": [
+     "小遊戲開始",
+     "直接對決",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 小遊戲開始 直接對決",
+     "諾亞 小遊戲開始 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 6594,
+   "ko": "예준이 막판 4턴을 앞두고 한 판을 이긴다",
+   "ja": {
+    "summary": "イェジュンがマリオパーティの残り4ターンを迎える直前にミニゲームで勝利し、まだ逆転の可能性があると話す",
+    "keywords": [
+     "残り4ターン",
+     "ミニゲーム勝利",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 残り4ターン ミニゲーム勝利",
+     "イェジュン 残り4ターン マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun wins a Mario Party minigame just before the final four turns, with the others noting there is still a chance to turn things around",
+    "keywords": [
+     "Final four turns",
+     "Minigame victory",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Final four turns Minigame victory",
+     "Yejun Final four turns Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在《瑪利歐派對》剩下最後4回合前贏了一場小遊戲，大家表示仍有最後逆轉的機會",
+    "keywords": [
+     "最後4回合",
+     "小遊戲勝利",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 最後4回合 小遊戲勝利",
+     "藝俊 最後4回合 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 6676,
+   "ko": "예준·노아·밤비가 숫자 10 대신 왜 8을 골랐느냐며 따진다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビはマリオパーティのサイコロで、なぜ10ではなく8を狙うのかと問いかける",
+    "keywords": [
+     "サイコロ",
+     "数字8",
+     "数字10",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン サイコロ 数字8",
+     "ノア サイコロ 数字10"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby question why someone is aiming for eight instead of ten while planning dice moves in Mario Party",
+    "keywords": [
+     "Dice",
+     "Number eight",
+     "Number ten",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Dice Number eight",
+     "Noah Dice Number ten"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》討論骰子的移動策略，追問為何要選8而不直接選10",
+    "keywords": [
+     "骰子",
+     "數字8",
+     "數字10",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 骰子 數字8",
+     "諾亞 骰子 數字10"
+    ]
+   }
+  },
+  {
+   "start": 6941,
+   "ko": "예준·노아·밤비가 서로 먼저 점프해 보라며 미룬다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティのミニゲームでうまくジャンプできず、お互いに先に跳ぶよう促す",
+    "keywords": [
+     "ジャンプ",
+     "協力ミニゲーム",
+     "操作",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン ジャンプ 協力ミニゲーム",
+     "ノア ジャンプ 操作"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby struggle to jump in a Mario Party minigame, telling one another to try going first",
+    "keywords": [
+     "Jumping",
+     "Cooperative minigame",
+     "Controls",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Jumping Cooperative minigame",
+     "Noah Jumping Controls"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》小遊戲中無法順利跳躍，互相催促對方先跳一次試試",
+    "keywords": [
+     "跳躍",
+     "合作小遊戲",
+     "操作",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 跳躍 合作小遊戲",
+     "諾亞 跳躍 操作"
+    ]
+   }
+  },
+  {
+   "start": 7187,
+   "ko": "예준·노아·밤비가 후보가 둘뿐인데도 무작위 선택을 선언한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティの選択肢は二つだけなのに、ランダムに決めると言い出す",
+    "keywords": [
+     "ランダム選択",
+     "二択",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン ランダム選択 二択",
+     "ノア ランダム選択 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby decide to let a random choice settle the matter in Mario Party despite having only two options",
+    "keywords": [
+     "Random selection",
+     "Two options",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Random selection Two options",
+     "Noah Random selection Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》明明只有兩個選項，卻仍決定以隨機方式選擇",
+    "keywords": [
+     "隨機選擇",
+     "兩個選項",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 隨機選擇 兩個選項",
+     "諾亞 隨機選擇 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 7413,
+   "ko": "예준·노아·밤비가 동전 수 차이가 작아진 막판 순위를 살핀다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティの終盤でコインの差が小さくなり、接戦の順位を確認する",
+    "keywords": [
+     "コイン差",
+     "終盤接戦",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン コイン差 終盤接戦",
+     "ノア コイン差 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby examine the standings near the end of Mario Party as the difference in coin totals becomes smaller",
+    "keywords": [
+     "Coin difference",
+     "Close finish",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Coin difference Close finish",
+     "Noah Coin difference Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》進入尾聲時查看排名，因為彼此持有的金幣數差距縮小",
+    "keywords": [
+     "金幣差距",
+     "最後拉鋸戰",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 金幣差距 最後拉鋸戰",
+     "諾亞 金幣差距 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 7593,
+   "ko": "밤비가 세 개짜리 주사위를 쓰라는 훈수를 받는다",
+   "ja": {
+    "summary": "バンビはマリオパーティの最後のターンを前に、トリプルサイコロのアイテムを使うようアドバイスされる",
+    "keywords": [
+     "トリプルサイコロ",
+     "アイテム使用",
+     "最終ターン",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "バンビ トリプルサイコロ アイテム使用",
+     "バンビ トリプルサイコロ 最終ターン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is advised to use the triple dice item before the remaining turn in the final stage of Mario Party",
+    "keywords": [
+     "Triple dice",
+     "Item use",
+     "Final turn",
+     "Mario Party"
+    ],
+    "queries": [
+     "Bamby Triple dice Item use",
+     "Bamby Triple dice Final turn"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在《瑪利歐派對》接近最後回合時，被其他人建議使用可以擲三顆骰子的道具",
+    "keywords": [
+     "三顆骰子",
+     "使用道具",
+     "最後回合",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "斑比 三顆骰子 使用道具",
+     "斑比 三顆骰子 最後回合"
+    ]
+   }
+  },
+  {
+   "start": 7675,
+   "ko": "밤비가 아직 슈퍼스타 자격이 없다는 말에 놀림받는다",
+   "ja": {
+    "summary": "バンビはマリオパーティで好機を逃し、まだスーパースターになる資格がないと言われてからかわれる",
+    "keywords": [
+     "スーパースター",
+     "好機を逃す",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "バンビ スーパースター 好機を逃す",
+     "バンビ スーパースター マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby misses an opportunity in Mario Party and gets teased that he still does not have what it takes to be a superstar",
+    "keywords": [
+     "Superstar",
+     "Missed opportunity",
+     "Mario Party"
+    ],
+    "queries": [
+     "Bamby Superstar Missed opportunity",
+     "Bamby Superstar Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在《瑪利歐派對》中錯失大好機會，被其他人調侃還沒有成為超級巨星的資格",
+    "keywords": [
+     "超級巨星",
+     "錯失機會",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "斑比 超級巨星 錯失機會",
+     "斑比 超級巨星 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 7909,
+   "ko": "예준·노아·밤비가 목적지가 보이지 않는다며 당황한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビがマリオパーティのミニゲームで行き先が見えないと言い、慌てながらプレイする",
+    "keywords": [
+     "目的地",
+     "視界",
+     "ミニゲーム",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 目的地 視界",
+     "ノア 目的地 ミニゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby become flustered during a Mario Party minigame because they cannot see where they need to go",
+    "keywords": [
+     "Destination",
+     "Limited visibility",
+     "Minigame",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Destination Limited visibility",
+     "Noah Destination Minigame"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》小遊戲中看不見要前往的目的地，手忙腳亂地操作",
+    "keywords": [
+     "目的地",
+     "視野受限",
+     "小遊戲",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 目的地 視野受限",
+     "諾亞 目的地 小遊戲"
+    ]
+   }
+  },
+  {
+   "start": 8021,
+   "ko": "예준·노아·밤비가 주사위에서 1이 나올 수 없다는 점을 뒤늦게 깨닫는다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビはマリオパーティのサイコロで1が出ることはあり得ないと遅れて気がつく",
+    "keywords": [
+     "サイコロ",
+     "数字1",
+     "最終盤",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン サイコロ 数字1",
+     "ノア サイコロ 最終盤"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby belatedly realize that rolling a one is impossible with the dice in this part of Mario Party",
+    "keywords": [
+     "Dice",
+     "Number one",
+     "Final stage",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Dice Number one",
+     "Noah Dice Final stage"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比在《瑪利歐派對》遊戲最後階段，才發現目前使用的骰子不可能擲出1",
+    "keywords": [
+     "骰子",
+     "數字1",
+     "最後階段",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 骰子 數字1",
+     "諾亞 骰子 最後階段"
+    ]
+   }
+  },
+  {
+   "start": 8275,
+   "ko": "예준이 최종 1등을 발표한다",
+   "ja": {
+    "summary": "イェジュンはマリオパーティで最後に逆転し、自分が最終的に1位になったという結果を発表する",
+    "keywords": [
+     "最終1位",
+     "逆転勝利",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 最終1位 逆転勝利",
+     "イェジュン 最終1位 マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun announces that he has finished in first place after a last-minute change in the final standings of Mario Party",
+    "keywords": [
+     "Final first place",
+     "Comeback victory",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Final first place Comeback victory",
+     "Yejun Final first place Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊公布自己在《瑪利歐派對》的最終排名為第一名，成功在遊戲尾聲取得逆轉勝利",
+    "keywords": [
+     "最終第一名",
+     "逆轉勝利",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 最終第一名 逆轉勝利",
+     "藝俊 最終第一名 瑪利歐派對"
+    ]
+   }
+  },
+  {
+   "start": 8292,
+   "ko": "예준·노아·밤비가 예준의 우승으로 백덤블링 세리머니가 무산됐다고 농담한다",
+   "ja": {
+    "summary": "イェジュン、ノア、バンビはイェジュンがマリオパーティで優勝したため、予定のバク宙セレモニーがなくなったと冗談を言う",
+    "keywords": [
+     "バク宙",
+     "優勝セレモニー",
+     "腹筋公開",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン バク宙 優勝セレモニー",
+     "ノア バク宙 腹筋公開"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Noah and Bamby joke that Yejun’s Mario Party victory ruined the planned backflip celebrations and the chance to reveal abs",
+    "keywords": [
+     "Backflip",
+     "Victory celebration",
+     "Ab reveal",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Backflip Victory celebration",
+     "Noah Backflip Ab reveal"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、諾亞和斑比開玩笑說，由於藝俊贏了《瑪利歐派對》，原本的後空翻慶祝和公開腹肌計畫都泡湯了",
+    "keywords": [
+     "後空翻",
+     "勝利慶祝",
+     "公開腹肌",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 後空翻 勝利慶祝",
+     "諾亞 後空翻 公開腹肌"
+    ]
+   }
+  },
+  {
+   "start": 8456,
+   "ko": "노아가 전날 올린 커버곡 나의 사춘기에게가 엔딩으로 선정된다",
+   "ja": {
+    "summary": "ノアが前日に公開したカバー曲『私の思春期へ』が、今日の配信の締めくくりに流す曲として選ばれる",
+    "keywords": [
+     "私の思春期へ",
+     "カバー曲",
+     "エンディング曲"
+    ],
+    "queries": [
+     "ノア 私の思春期へ カバー曲",
+     "ノア 私の思春期へ エンディング曲"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s cover of To My Youth, released the previous day, is chosen as the closing song for the day’s livestream",
+    "keywords": [
+     "To My Youth",
+     "Cover song",
+     "Closing song"
+    ],
+    "queries": [
+     "Noah To My Youth Cover song",
+     "Noah To My Youth Closing song"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞前一天發布的翻唱歌曲《致我的思春期》，獲選為當天直播結尾播放的最後一首歌曲",
+    "keywords": [
+     "致我的思春期",
+     "翻唱歌曲",
+     "結尾歌曲"
+    ],
+    "queries": [
+     "諾亞 致我的思春期 翻唱歌曲",
+     "諾亞 致我的思春期 結尾歌曲"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2286 @@
+{
+ "videoId": "P1Jm7QauVO0",
+ "date": "2023-09-25",
+ "episodes": [
+  {
+   "start": 99,
+   "ko": "노아가 목소리가 작다는 제보를 받는다",
+   "ja": {
+    "summary": "秋夕配信の冒頭、ノアが視聴者から声が小さいという報告を受け、マイクの音量を確認する",
+    "keywords": [
+     "マイク",
+     "音量",
+     "声が小さい",
+     "秋夕"
+    ],
+    "queries": [
+     "ノア マイク 音量",
+     "ノア マイク 声が小さい"
+    ]
+   },
+   "en": {
+    "summary": "During the Chuseok livestream, Noah receives reports from viewers that his voice is too quiet and checks his microphone",
+    "keywords": [
+     "Microphone",
+     "Volume",
+     "Quiet voice",
+     "Chuseok"
+    ],
+    "queries": [
+     "Noah Microphone Volume",
+     "Noah Microphone Quiet voice"
+    ]
+   },
+   "tw": {
+    "summary": "中秋直播開場時，諾亞收到觀眾反映他的聲音太小聲，於是確認麥克風音量",
+    "keywords": [
+     "麥克風",
+     "音量",
+     "聲音太小",
+     "中秋"
+    ],
+    "queries": [
+     "諾亞 麥克風 音量",
+     "諾亞 麥克風 聲音太小"
+    ]
+   }
+  },
+  {
+   "start": 253,
+   "ko": "플레이브 다섯 멤버가 소리가 잘 들리면 분홍색 하트를 보내 달라고 한다",
+   "ja": {
+    "summary": "PLAVEの5人が順番に音声を確認し、バンビの声がよく聞こえたらピンクのハートを送ってほしいと頼む",
+    "keywords": [
+     "ピンクのハート",
+     "音声確認",
+     "マイク",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン ピンクのハート 音声確認",
+     "ノア ピンクのハート マイク"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members check their audio one by one, asking viewers to send pink hearts if Bamby’s voice is clear",
+    "keywords": [
+     "Pink hearts",
+     "Audio check",
+     "Microphone",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Pink hearts Audio check",
+     "Noah Pink hearts Microphone"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員依序測試音效，請觀眾在聽清楚斑比聲音時傳送粉紅色愛心",
+    "keywords": [
+     "粉紅愛心",
+     "音效測試",
+     "麥克風",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 粉紅愛心 音效測試",
+     "諾亞 粉紅愛心 麥克風"
+    ]
+   }
+  },
+  {
+   "start": 451,
+   "ko": "밤비와 예준이 두 사람의 목소리가 멀리 들린다는 반응을 확인한다",
+   "ja": {
+    "summary": "バンビとイェジュンの声が遠くから聞こえるようだという視聴者の反応を確認し、音響について話す",
+    "keywords": [
+     "マイク",
+     "声が遠い",
+     "音響",
+     "秋夕"
+    ],
+    "queries": [
+     "バンビ マイク 声が遠い",
+     "イェジュン マイク 音響"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Yejun check viewer feedback reporting that their voices sound distant during the Chuseok livestream",
+    "keywords": [
+     "Microphone",
+     "Distant voices",
+     "Audio",
+     "Chuseok"
+    ],
+    "queries": [
+     "Bamby Microphone Distant voices",
+     "Yejun Microphone Audio"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和藝俊確認觀眾的留言，得知中秋直播中兩人的聲音聽起來像是從遠處傳來",
+    "keywords": [
+     "麥克風",
+     "聲音太遠",
+     "音效",
+     "中秋"
+    ],
+    "queries": [
+     "斑比 麥克風 聲音太遠",
+     "藝俊 麥克風 音效"
+    ]
+   }
+  },
+  {
+   "start": 645,
+   "ko": "플레이브 다섯 멤버가 티끌 모아 태산이라는 속담을 꺼낸다",
+   "ja": {
+    "summary": "PLAVEの5人がペンライトの光を振り返り、塵も積もれば山となるということわざをPLLIに当てはめる",
+    "keywords": [
+     "塵も積もれば山となる",
+     "ペンライト",
+     "ことわざ",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン 塵も積もれば山となる ペンライト",
+     "ノア 塵も積もれば山となる ことわざ"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members recall the concert light sticks and use a Korean proverb about gathering dust into a mountain to praise PLLI",
+    "keywords": [
+     "Dust makes a mountain",
+     "Light sticks",
+     "Proverb",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Dust makes a mountain Light sticks",
+     "Noah Dust makes a mountain Proverb"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員回想演唱會應援棒的燈光，提起積少成多的諺語，笑說PLLI聚集成泰山",
+    "keywords": [
+     "積少成多",
+     "泰山",
+     "應援棒",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 積少成多 泰山",
+     "諾亞 積少成多 應援棒"
+    ]
+   }
+  },
+  {
+   "start": 780,
+   "ko": "노아가 집이 크니 거기서 공연하자는 제안을 받는다",
+   "ja": {
+    "summary": "ノアは家がとても広いからそこでPLAVEの単独コンサートを開こうとメンバーから提案される",
+    "keywords": [
+     "自宅コンサート",
+     "高尺スカイドーム",
+     "広い家",
+     "秋夕"
+    ],
+    "queries": [
+     "ノア 自宅コンサート 高尺スカイドーム",
+     "ノア 自宅コンサート 広い家"
+    ]
+   },
+   "en": {
+    "summary": "Noah receives a suggestion to hold PLAVE’s solo concert at his house because the members say it is so large",
+    "keywords": [
+     "House concert",
+     "Gocheok Sky Dome",
+     "Huge house",
+     "Chuseok"
+    ],
+    "queries": [
+     "Noah House concert Gocheok Sky Dome",
+     "Noah House concert Huge house"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞被成員提議把PLAVE單獨演唱會辦在他家，因為大家說他的家非常大",
+    "keywords": [
+     "自宅演唱會",
+     "高尺巨蛋",
+     "大房子",
+     "中秋"
+    ],
+    "queries": [
+     "諾亞 自宅演唱會 高尺巨蛋",
+     "諾亞 自宅演唱會 大房子"
+    ]
+   }
+  },
+  {
+   "start": 875,
+   "ko": "플레이브 다섯 멤버가 플리들이 콘서트 인트로를 봤을지 궁금해한다",
+   "ja": {
+    "summary": "PLAVEの5人はIDOL RADIOコンサートで初公開したイントロをPLLIが見てくれたか気になり、感想を尋ねる",
+    "keywords": [
+     "IDOL RADIOコンサート",
+     "イントロ",
+     "初公開",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン IDOL RADIOコンサート イントロ",
+     "ノア IDOL RADIOコンサート 初公開"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members wonder if PLLI saw the intro first revealed at the IDOL RADIO concert and ask what they thought",
+    "keywords": [
+     "IDOL RADIO concert",
+     "Intro",
+     "First reveal",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun IDOL RADIO concert Intro",
+     "Noah IDOL RADIO concert First reveal"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員好奇PLLI是否看過IDOL RADIO演唱會首次公開的開場演出，並詢問感想",
+    "keywords": [
+     "IDOL RADIO演唱會",
+     "開場演出",
+     "首次公開"
+    ],
+    "queries": [
+     "藝俊 IDOL RADIO演唱會 開場演出",
+     "諾亞 IDOL RADIO演唱會 首次公開"
+    ]
+   }
+  },
+  {
+   "start": 930,
+   "ko": "은호가 다음 콘서트 인트로를 맡아 보라는 제안을 받는다",
+   "ja": {
+    "summary": "ウノがコンサートのイントロの動きを再現していると、次の公演ではそれをイントロとして担当してみてほしいと提案される",
+    "keywords": [
+     "コンサートイントロ",
+     "動きの再現",
+     "次の公演",
+     "秋夕"
+    ],
+    "queries": [
+     "ウノ コンサートイントロ 動きの再現",
+     "ウノ コンサートイントロ 次の公演"
+    ]
+   },
+   "en": {
+    "summary": "As Eunho recreates an intro gesture, the members suggest that he take charge of the intro for their next concert",
+    "keywords": [
+     "Concert intro",
+     "Gesture reenactment",
+     "Next concert",
+     "Chuseok"
+    ],
+    "queries": [
+     "Eunho Concert intro Gesture reenactment",
+     "Eunho Concert intro Next concert"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎重現開場動作時，被成員提議下次演唱會就由他負責開場，表演這個動作",
+    "keywords": [
+     "演唱會開場",
+     "重現動作",
+     "下次演出",
+     "中秋"
+    ],
+    "queries": [
+     "銀虎 演唱會開場 重現動作",
+     "銀虎 演唱會開場 下次演出"
+    ]
+   }
+  },
+  {
+   "start": 1147,
+   "ko": "플레이브 다섯 멤버가 한 해 동안 모은 곡식과 추석을 연결해 설명한다",
+   "ja": {
+    "summary": "PLAVEの5人が一年かけて集めた穀物と秋夕の関係を説明し、翌年の豊作を願う意味にも触れる",
+    "keywords": [
+     "穀物",
+     "収穫",
+     "豊作祈願",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン 穀物 収穫",
+     "ノア 穀物 豊作祈願"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members connect Chuseok with a year’s harvest and explain the tradition of wishing for another good harvest next year",
+    "keywords": [
+     "Grain",
+     "Harvest",
+     "Harvest wishes",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Grain Harvest",
+     "Noah Grain Harvest wishes"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員將一整年收成的穀物與韓國中秋節連結，談到祈求來年豐收的意義",
+    "keywords": [
+     "穀物",
+     "收成",
+     "祈求豐收",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 穀物 收成",
+     "諾亞 穀物 祈求豐收"
+    ]
+   }
+  },
+  {
+   "start": 1373,
+   "ko": "노아가 다음 단독 콘서트 커피차를 사비로 쏠 후보가 된다",
+   "ja": {
+    "summary": "ノアは次の単独コンサートで自腹でコーヒートラックを出す候補となり、4万杯の用意を頼まれる",
+    "keywords": [
+     "コーヒートラック",
+     "自腹",
+     "単独コンサート",
+     "4万杯"
+    ],
+    "queries": [
+     "ノア コーヒートラック 自腹",
+     "ノア コーヒートラック 単独コンサート"
+    ]
+   },
+   "en": {
+    "summary": "Noah becomes the candidate to pay for a coffee truck at their next solo concert, with 40,000 cups proposed",
+    "keywords": [
+     "Coffee truck",
+     "Personal expense",
+     "Solo concert",
+     "40,000 cups"
+    ],
+    "queries": [
+     "Noah Coffee truck Personal expense",
+     "Noah Coffee truck Solo concert"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞成為下次單獨演唱會自掏腰包請咖啡餐車的人選，大家還提議準備四萬杯咖啡",
+    "keywords": [
+     "咖啡餐車",
+     "自掏腰包",
+     "單獨演唱會",
+     "四萬杯"
+    ],
+    "queries": [
+     "諾亞 咖啡餐車 自掏腰包",
+     "諾亞 咖啡餐車 單獨演唱會"
+    ]
+   }
+  },
+  {
+   "start": 1393,
+   "ko": "노아가 커피 4만 잔은 쉽지 않다는 현실적인 계산에 부딪힌다",
+   "ja": {
+    "summary": "ノアは次のコンサートのためにコーヒー4万杯を用意するのは簡単ではないと現実的な問題に直面する",
+    "keywords": [
+     "コーヒー4万杯",
+     "コーヒートラック",
+     "規模",
+     "秋夕"
+    ],
+    "queries": [
+     "ノア コーヒー4万杯 コーヒートラック",
+     "ノア コーヒー4万杯 規模"
+    ]
+   },
+   "en": {
+    "summary": "Noah faces the practical challenge of preparing 40,000 cups of coffee for the next concert, realizing the scale is not easy",
+    "keywords": [
+     "40,000 coffees",
+     "Coffee truck",
+     "Scale",
+     "Chuseok"
+    ],
+    "queries": [
+     "Noah 40,000 coffees Coffee truck",
+     "Noah 40,000 coffees Scale"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞面對下次演唱會準備四萬杯咖啡的實際問題，發現這樣的數量並不容易應付",
+    "keywords": [
+     "四萬杯咖啡",
+     "咖啡餐車",
+     "規模",
+     "中秋"
+    ],
+    "queries": [
+     "諾亞 四萬杯咖啡 咖啡餐車",
+     "諾亞 四萬杯咖啡 規模"
+    ]
+   }
+  },
+  {
+   "start": 1515,
+   "ko": "플레이브 다섯 멤버가 아기 이름을 플리들과 같이 지어 보자고 한다",
+   "ja": {
+    "summary": "PLAVEの5人が新しく現れた小さな赤ちゃんの名前をPLLIと一緒に考えようと呼び掛け、プレスを候補に挙げる",
+    "keywords": [
+     "赤ちゃんの命名",
+     "プレス",
+     "名前候補",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン 赤ちゃんの命名 プレス",
+     "ノア 赤ちゃんの命名 名前候補"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members invite PLLI to help name their new little baby and settle on Press as a candidate",
+    "keywords": [
+     "Baby naming",
+     "Press",
+     "Name suggestion",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Baby naming Press",
+     "Noah Baby naming Name suggestion"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員邀請PLLI一起幫新出現的小寶寶取名，討論後暫時決定叫Press",
+    "keywords": [
+     "寶寶取名",
+     "Press",
+     "名字提案",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 寶寶取名 Press",
+     "諾亞 寶寶取名 名字提案"
+    ]
+   }
+  },
+  {
+   "start": 1557,
+   "ko": "예준과 노아가 지난 둘의 방송에서 캥거루 싸움에만 15분을 썼다고 놀림받는다",
+   "ja": {
+    "summary": "イェジュンとノアが前回の2人配信でカンガルーとの戦いの話だけに15分も使ったとからかわれる",
+    "keywords": [
+     "カンガルーとの戦い",
+     "15分",
+     "2人配信",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン カンガルーとの戦い 15分",
+     "ノア カンガルーとの戦い 2人配信"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah are teased for spending about 15 minutes of their previous duo livestream talking about fighting a kangaroo",
+    "keywords": [
+     "Kangaroo fight",
+     "15 minutes",
+     "Duo livestream",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Kangaroo fight 15 minutes",
+     "Noah Kangaroo fight Duo livestream"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和諾亞被成員吐槽，上次雙人直播光是討論如何跟袋鼠打架就花了大約十五分鐘",
+    "keywords": [
+     "袋鼠打架",
+     "十五分鐘",
+     "雙人直播",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 袋鼠打架 十五分鐘",
+     "諾亞 袋鼠打架 雙人直播"
+    ]
+   }
+  },
+  {
+   "start": 1656,
+   "ko": "예준이 낙곱새를 먹었다는 말로 식생활 질문을 받는다",
+   "ja": {
+    "summary": "イェジュンがナッコプセを食べたという発言をめぐり、タコやエビなど海の仲間を食べたのかと質問される",
+    "keywords": [
+     "ナッコプセ",
+     "タコ",
+     "エビ",
+     "海の仲間"
+    ],
+    "queries": [
+     "イェジュン ナッコプセ タコ",
+     "イェジュン ナッコプセ エビ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is questioned about his food choices after mentioning nakgopsae, a dish with octopus, tripe, and shrimp, because of his sea friends",
+    "keywords": [
+     "Nakgopsae",
+     "Octopus",
+     "Shrimp",
+     "Sea friends"
+    ],
+    "queries": [
+     "Yejun Nakgopsae Octopus",
+     "Yejun Nakgopsae Shrimp"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊因提到吃過章魚牛腸鮮蝦鍋，被成員追問是否吃了海洋裡的朋友，例如章魚或蝦子",
+    "keywords": [
+     "章魚牛腸鮮蝦鍋",
+     "章魚",
+     "蝦子",
+     "海洋朋友"
+    ],
+    "queries": [
+     "藝俊 章魚牛腸鮮蝦鍋 章魚",
+     "藝俊 章魚牛腸鮮蝦鍋 蝦子"
+    ]
+   }
+  },
+  {
+   "start": 1792,
+   "ko": "플레이브 다섯 멤버가 깨송편을 받아 감사 인사를 한다",
+   "ja": {
+    "summary": "PLAVEの5人が秋夕のゴマ入りソンピョンを受け取り、甘いゴマ餡を話題にしながらお礼を言う",
+    "keywords": [
+     "ゴマ入りソンピョン",
+     "甘い餡",
+     "おばあちゃん",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン ゴマ入りソンピョン 甘い餡",
+     "ノア ゴマ入りソンピョン おばあちゃん"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members receive sesame-filled songpyeon for Chuseok, discuss the sweet sesame filling and express their thanks",
+    "keywords": [
+     "Sesame songpyeon",
+     "Sweet filling",
+     "Grandmother",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Sesame songpyeon Sweet filling",
+     "Noah Sesame songpyeon Grandmother"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員收到中秋節的芝麻松糕，一邊聊甜甜的芝麻餡，一邊向送禮的人道謝",
+    "keywords": [
+     "芝麻松糕",
+     "甜餡",
+     "奶奶",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 芝麻松糕 甜餡",
+     "諾亞 芝麻松糕 奶奶"
+    ]
+   }
+  },
+  {
+   "start": 1884,
+   "ko": "플레이브 다섯 멤버가 고기 대신 두부를 추가하는 선택지를 제안한다",
+   "ja": {
+    "summary": "PLAVEの5人が豆腐の好みを話し、牛肉入り味噌チゲを頼む際に肉ではなく豆腐を追加する選択肢を挙げる",
+    "keywords": [
+     "豆腐の追加",
+     "牛肉入り味噌チゲ",
+     "豆ご飯",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン 豆腐の追加 牛肉入り味噌チゲ",
+     "ノア 豆腐の追加 豆ご飯"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members discuss their preference for tofu, suggesting extra tofu rather than extra meat when ordering beef doenjang stew",
+    "keywords": [
+     "Extra tofu",
+     "Beef doenjang stew",
+     "Bean rice",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Extra tofu Beef doenjang stew",
+     "Noah Extra tofu Bean rice"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員談起對豆腐的喜愛，提到點牛肉大醬鍋時，不加肉而選擇多加豆腐的方式",
+    "keywords": [
+     "加豆腐",
+     "牛肉大醬鍋",
+     "豆飯",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 加豆腐 牛肉大醬鍋",
+     "諾亞 加豆腐 豆飯"
+    ]
+   }
+  },
+  {
+   "start": 2001,
+   "ko": "플레이브 다섯 멤버가 송편을 던지면 어떡하느냐며 당황한다",
+   "ja": {
+    "summary": "PLAVEの5人がソンピョンを食べようとしたところ、なぜ投げるのか、投げたら困ると慌てて声を上げる",
+    "keywords": [
+     "ソンピョン",
+     "投げる",
+     "餅のハプニング",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン ソンピョン 投げる",
+     "ノア ソンピョン 餅のハプニング"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members react in surprise when songpyeon appears to be thrown, asking why anyone would throw it instead of eating it",
+    "keywords": [
+     "Songpyeon",
+     "Throwing",
+     "Rice cake mishap",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Songpyeon Throwing",
+     "Noah Songpyeon Rice cake mishap"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員正準備吃松糕，看到松糕似乎被丟出去時慌張地問，怎麼可以丟松糕",
+    "keywords": [
+     "松糕",
+     "丟松糕",
+     "意外狀況",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 松糕 丟松糕",
+     "諾亞 松糕 意外狀況"
+    ]
+   }
+  },
+  {
+   "start": 2119,
+   "ko": "은호가 손에서 불이 나오는 능력으로 주목받는다",
+   "ja": {
+    "summary": "ウノが手から火を出せるという設定の能力で注目され、メンバーからソンピョンを温めてほしいと言われる",
+    "keywords": [
+     "手から火",
+     "ソンピョン",
+     "温める",
+     "特殊能力"
+    ],
+    "queries": [
+     "ウノ 手から火 ソンピョン",
+     "ウノ 手から火 温める"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s fictional ability to produce fire from his hands becomes the focus as members ask him to warm their songpyeon",
+    "keywords": [
+     "Fire hands",
+     "Songpyeon",
+     "Warming",
+     "Special power"
+    ],
+    "queries": [
+     "Eunho Fire hands Songpyeon",
+     "Eunho Fire hands Warming"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎手中能冒出火焰的設定能力受到成員注目，大家還請他幫忙把手裡的松糕加熱",
+    "keywords": [
+     "手中冒火",
+     "松糕",
+     "加熱",
+     "特殊能力"
+    ],
+    "queries": [
+     "銀虎 手中冒火 松糕",
+     "銀虎 手中冒火 加熱"
+    ]
+   }
+  },
+  {
+   "start": 2223,
+   "ko": "플레이브 다섯 멤버가 손으로 잡히지 않는 송편에 애를 먹는다",
+   "ja": {
+    "summary": "PLAVEの5人がつるつる滑るソンピョンをうまく手でつかめず、何度も試しながら苦戦する",
+    "keywords": [
+     "滑るソンピョン",
+     "手でつかむ",
+     "投げる",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン 滑るソンピョン 手でつかむ",
+     "ノア 滑るソンピョン 投げる"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members struggle to grab slippery songpyeon with their hands, trying repeatedly as the rice cakes keep slipping away",
+    "keywords": [
+     "Slippery songpyeon",
+     "Grabbing",
+     "Throwing",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Slippery songpyeon Grabbing",
+     "Noah Slippery songpyeon Throwing"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員想把滑溜溜的松糕抓在手裡，卻沒辦法順利抓住，只能反覆嘗試",
+    "keywords": [
+     "滑溜松糕",
+     "徒手抓取",
+     "丟松糕",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 滑溜松糕 徒手抓取",
+     "諾亞 滑溜松糕 丟松糕"
+    ]
+   }
+  },
+  {
+   "start": 2421,
+   "ko": "플레이브 다섯 멤버가 송편 안에서 나오는 깨와 콩을 따서 깨콩이라는 이름을 제안한다",
+   "ja": {
+    "summary": "PLAVEの5人がゲームのチーム分けにソンピョンの餡のゴマと豆を使い、ケコンという名前を提案する",
+    "keywords": [
+     "ケコン",
+     "ゴマと豆",
+     "チーム分け",
+     "ソンピョン"
+    ],
+    "queries": [
+     "イェジュン ケコン ゴマと豆",
+     "ノア ケコン チーム分け"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members suggest dividing the teams by sesame and bean songpyeon fillings, proposing the combined name Kkaekong",
+    "keywords": [
+     "Kkaekong",
+     "Sesame and beans",
+     "Team selection",
+     "Songpyeon"
+    ],
+    "queries": [
+     "Yejun Kkaekong Sesame and beans",
+     "Noah Kkaekong Team selection"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員提議依松糕內餡的芝麻與豆子分隊，並提出兩種餡料合成的名稱Kkaekong",
+    "keywords": [
+     "Kkaekong",
+     "芝麻與豆子",
+     "分隊",
+     "松糕"
+    ],
+    "queries": [
+     "藝俊 Kkaekong 芝麻與豆子",
+     "諾亞 Kkaekong 分隊"
+    ]
+   }
+  },
+  {
+   "start": 2507,
+   "ko": "밤비가 깨밤비라는 별명을 얻는다",
+   "ja": {
+    "summary": "バンビがソンピョンのゴマチームに入り、ゴマを意味するケと名前を合わせたケバンビという愛称を得る",
+    "keywords": [
+     "ゴマチーム",
+     "ソンピョン",
+     "ゴマ餡",
+     "秋夕"
+    ],
+    "queries": [
+     "バンビ ゴマチーム ソンピョン",
+     "バンビ ゴマチーム ゴマ餡"
+    ]
+   },
+   "en": {
+    "summary": "Bamby receives the nickname Kkae-Bamby, combining the Korean word for sesame with his name, after getting the sesame team filling",
+    "keywords": [
+     "Sesame team",
+     "Songpyeon",
+     "Sesame filling",
+     "Chuseok"
+    ],
+    "queries": [
+     "Bamby Sesame team Songpyeon",
+     "Bamby Sesame team Sesame filling"
+    ]
+   },
+   "tw": {
+    "summary": "斑比分到芝麻隊後獲得Kkae-Bamby的暱稱，把韓文的芝麻和他的名字結合起來",
+    "keywords": [
+     "芝麻隊",
+     "松糕",
+     "芝麻餡",
+     "中秋"
+    ],
+    "queries": [
+     "斑比 芝麻隊 松糕",
+     "斑比 芝麻隊 芝麻餡"
+    ]
+   }
+  },
+  {
+   "start": 2591,
+   "ko": "밤비와 노아가 둘이 깨팀으로 묶인다",
+   "ja": {
+    "summary": "ソンピョンの餡によってチームを分けた結果、バンビとノアの2人がゴマチームの仲間になる",
+    "keywords": [
+     "ゴマチーム",
+     "ソンピョンの餡",
+     "チーム分け",
+     "秋夕"
+    ],
+    "queries": [
+     "バンビ ゴマチーム ソンピョンの餡",
+     "ノア ゴマチーム チーム分け"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Noah become teammates on the sesame team after the members divide themselves according to the fillings in their songpyeon",
+    "keywords": [
+     "Sesame team",
+     "Songpyeon fillings",
+     "Team selection",
+     "Chuseok"
+    ],
+    "queries": [
+     "Bamby Sesame team Songpyeon fillings",
+     "Noah Sesame team Team selection"
+    ]
+   },
+   "tw": {
+    "summary": "成員按照松糕內餡分隊後，斑比和諾亞兩人同樣拿到芝麻餡，因此成為芝麻隊的隊友",
+    "keywords": [
+     "芝麻隊",
+     "松糕內餡",
+     "分隊",
+     "中秋"
+    ],
+    "queries": [
+     "斑比 芝麻隊 松糕內餡",
+     "諾亞 芝麻隊 分隊"
+    ]
+   }
+  },
+  {
+   "start": 2739,
+   "ko": "플레이브 다섯 멤버가 이긴 팀의 상품을 테라 명품이라고 소개한다",
+   "ja": {
+    "summary": "PLAVEの5人がゲームの勝利チームに贈られる賞品をテラの高級品と紹介し、焼肉用の韓牛だと明かす",
+    "keywords": [
+     "テラの高級品",
+     "韓牛",
+     "賞品",
+     "焼肉"
+    ],
+    "queries": [
+     "イェジュン テラの高級品 韓牛",
+     "ノア テラの高級品 賞品"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members introduce the winning team’s prize as a luxury item from Terra, revealing it is Korean beef for grilling",
+    "keywords": [
+     "Terra luxury item",
+     "Korean beef",
+     "Prize",
+     "Grilling"
+    ],
+    "queries": [
+     "Yejun Terra luxury item Korean beef",
+     "Noah Terra luxury item Prize"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員介紹勝隊的獎品是Terra的高級品，原來是可以拿來燒烤的韓牛",
+    "keywords": [
+     "Terra精品",
+     "韓牛",
+     "獎品",
+     "烤肉"
+    ],
+    "queries": [
+     "藝俊 Terra精品 韓牛",
+     "諾亞 Terra精品 獎品"
+    ]
+   }
+  },
+  {
+   "start": 2825,
+   "ko": "플레이브 다섯 멤버가 팀 대표를 정해 팔씨름부터 하기로 한다",
+   "ja": {
+    "summary": "PLAVEの5人が各チームから代表者を1人ずつ出すことを決め、最初の種目として腕相撲を選ぶ",
+    "keywords": [
+     "腕相撲",
+     "チーム代表",
+     "対戦種目",
+     "韓牛"
+    ],
+    "queries": [
+     "イェジュン 腕相撲 チーム代表",
+     "ノア 腕相撲 対戦種目"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members decide to send one representative per team and choose arm wrestling as their first event",
+    "keywords": [
+     "Arm wrestling",
+     "Team representative",
+     "First event",
+     "Korean beef"
+    ],
+    "queries": [
+     "Yejun Arm wrestling Team representative",
+     "Noah Arm wrestling First event"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員決定每隊派出一名代表參賽，並將比腕力選為第一項對決的競賽項目",
+    "keywords": [
+     "比腕力",
+     "隊伍代表",
+     "第一項競賽",
+     "韓牛"
+    ],
+    "queries": [
+     "藝俊 比腕力 隊伍代表",
+     "諾亞 比腕力 第一項競賽"
+    ]
+   }
+  },
+  {
+   "start": 2913,
+   "ko": "플레이브 다섯 멤버가 손 대신 팔목을 잡고 해 보자고 한다",
+   "ja": {
+    "summary": "PLAVEの5人が手首に不安のある人にも配慮し、腕相撲で手を握る代わりに手首をつかむ方式を提案する",
+    "keywords": [
+     "腕相撲",
+     "手首をつかむ",
+     "ルール変更",
+     "ケガ予防"
+    ],
+    "queries": [
+     "イェジュン 腕相撲 手首をつかむ",
+     "ノア 腕相撲 ルール変更"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members propose gripping wrists instead of hands during arm wrestling to accommodate a member with wrist concerns",
+    "keywords": [
+     "Arm wrestling",
+     "Wrist grip",
+     "Rule change",
+     "Injury prevention"
+    ],
+    "queries": [
+     "Yejun Arm wrestling Wrist grip",
+     "Noah Arm wrestling Rule change"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員為了顧及手腕狀況不佳的人，提議比腕力時不要握手，改成抓住手腕",
+    "keywords": [
+     "比腕力",
+     "抓手腕",
+     "更改規則",
+     "避免受傷"
+    ],
+    "queries": [
+     "藝俊 比腕力 抓手腕",
+     "諾亞 比腕力 更改規則"
+    ]
+   }
+  },
+  {
+   "start": 3155,
+   "ko": "플레이브 다섯 멤버가 헬스장에도 비슷한 운동이 있다고 설명한다",
+   "ja": {
+    "summary": "PLAVEの5人が脚の力を競って苦戦しながら、ジムにも似た動きのトレーニング種目があると説明する",
+    "keywords": [
+     "ジム",
+     "脚の筋トレ",
+     "下半身",
+     "力比べ"
+    ],
+    "queries": [
+     "イェジュン ジム 脚の筋トレ",
+     "ノア ジム 下半身"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members struggle through a leg strength contest and explain that gyms have an exercise with similar movements",
+    "keywords": [
+     "Gym",
+     "Leg strength",
+     "Lower body",
+     "Strength contest"
+    ],
+    "queries": [
+     "Yejun Gym Leg strength",
+     "Noah Gym Lower body"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員進行比腿部力量的競賽時，說健身房也有類似動作的訓練項目",
+    "keywords": [
+     "健身房",
+     "腿部訓練",
+     "下半身",
+     "力量競賽"
+    ],
+    "queries": [
+     "藝俊 健身房 腿部訓練",
+     "諾亞 健身房 下半身"
+    ]
+   }
+  },
+  {
+   "start": 3239,
+   "ko": "하민이 유하민을 이겨라의 상대로 도전을 받는다",
+   "ja": {
+    "summary": "ハミンの力の強さが話題になり、番外編としてユ・ハミンを倒せという企画で兄たちから挑戦を受ける",
+    "keywords": [
+     "番外対戦",
+     "力比べ",
+     "脚の力",
+     "挑戦"
+    ],
+    "queries": [
+     "ハミン 番外対戦 力比べ",
+     "ハミン 番外対戦 脚の力"
+    ]
+   },
+   "en": {
+    "summary": "Hamin’s incredible strength inspires the older members to challenge him in an extra contest called Beat Yu Hamin",
+    "keywords": [
+     "Bonus match",
+     "Strength contest",
+     "Leg strength",
+     "Challenge"
+    ],
+    "queries": [
+     "Hamin Bonus match Strength contest",
+     "Hamin Bonus match Leg strength"
+    ]
+   },
+   "tw": {
+    "summary": "河玟驚人的力量成為話題，哥哥們提議加開名為打敗柳河玟的額外對決，向他發起挑戰",
+    "keywords": [
+     "額外對決",
+     "力量競賽",
+     "腿部力量",
+     "挑戰"
+    ],
+    "queries": [
+     "河玟 額外對決 力量競賽",
+     "河玟 額外對決 腿部力量"
+    ]
+   }
+  },
+  {
+   "start": 3419,
+   "ko": "플레이브 다섯 멤버가 승부에 몰입해 얼굴이 빨개진 순간을 다시 보여 달라고 한다",
+   "ja": {
+    "summary": "PLAVEの5人が勝負に集中して顔が真っ赤になった瞬間を振り返り、その時の表情をもう一度見せてほしいと頼む",
+    "keywords": [
+     "真っ赤な顔",
+     "勝負の表情",
+     "気迫",
+     "力比べ"
+    ],
+    "queries": [
+     "イェジュン 真っ赤な顔 勝負の表情",
+     "ノア 真っ赤な顔 気迫"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members recall a face turning bright red during the intense match and ask to see the expression again",
+    "keywords": [
+     "Red face",
+     "Competitive expression",
+     "Fighting spirit",
+     "Strength contest"
+    ],
+    "queries": [
+     "Yejun Red face Competitive expression",
+     "Noah Red face Fighting spirit"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員回顧競賽中太過投入而臉都變紅的瞬間，並請當事人再重現一次表情",
+    "keywords": [
+     "臉變紅",
+     "競賽表情",
+     "氣勢",
+     "力量競賽"
+    ],
+    "queries": [
+     "藝俊 臉變紅 競賽表情",
+     "諾亞 臉變紅 氣勢"
+    ]
+   }
+  },
+  {
+   "start": 3557,
+   "ko": "플레이브 다섯 멤버가 중심을 최대한 낮춰 버티는 작전을 쓴다",
+   "ja": {
+    "summary": "PLAVEの5人が手のひらで押し合う勝負に臨み、重心をできるだけ低くして押されないようにする作戦を使う",
+    "keywords": [
+     "重心を下げる",
+     "手のひら相撲",
+     "バランス",
+     "スクワット"
+    ],
+    "queries": [
+     "イェジュン 重心を下げる 手のひら相撲",
+     "ノア 重心を下げる バランス"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members use a strategy of lowering their center of gravity as much as possible to resist being pushed",
+    "keywords": [
+     "Lower center of gravity",
+     "Palm wrestling",
+     "Balance",
+     "Squat"
+    ],
+    "queries": [
+     "Yejun Lower center of gravity Palm wrestling",
+     "Noah Lower center of gravity Balance"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員進行手掌推擠競賽時，採取盡量降低重心的戰術，努力站穩不被推下去",
+    "keywords": [
+     "降低重心",
+     "手掌推擠",
+     "平衡",
+     "深蹲"
+    ],
+    "queries": [
+     "藝俊 降低重心 手掌推擠",
+     "諾亞 降低重心 平衡"
+    ]
+   }
+  },
+  {
+   "start": 3677,
+   "ko": "플레이브 다섯 멤버가 이 승부 때문에 고기를 뺏길 수도 있었다며 아쉬워한다",
+   "ja": {
+    "summary": "PLAVEの5人が相撲ゲームを振り返り、この勝負だけで賞品の肉を失っていたら悔しかっただろうと話す",
+    "keywords": [
+     "相撲ゲーム",
+     "韓牛の賞品",
+     "追加ゲーム",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン 相撲ゲーム 韓牛の賞品",
+     "ノア 相撲ゲーム 追加ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members say it would have been disappointing to lose the beef prize over this one wrestling game",
+    "keywords": [
+     "Wrestling game",
+     "Korean beef prize",
+     "Extra game",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Wrestling game Korean beef prize",
+     "Noah Wrestling game Extra game"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員回顧相撲競賽，感嘆若只因這一場比賽就失去作為獎品的肉，會很可惜",
+    "keywords": [
+     "相撲競賽",
+     "韓牛獎品",
+     "加賽",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 相撲競賽 韓牛獎品",
+     "諾亞 相撲競賽 加賽"
+    ]
+   }
+  },
+  {
+   "start": 3735,
+   "ko": "플레이브 다섯 멤버가 변조된 목소리로 웃음을 참으며 끝까지 불러야 하는 규칙을 듣는다",
+   "ja": {
+    "summary": "PLAVEの5人がランダムカラオケのルールを聞き、変調された声で笑いをこらえながら最後まで歌うことになる",
+    "keywords": [
+     "ランダムカラオケ",
+     "音声変調",
+     "笑いをこらえる",
+     "得点"
+    ],
+    "queries": [
+     "イェジュン ランダムカラオケ 音声変調",
+     "ノア ランダムカラオケ 笑いをこらえる"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members learn the random karaoke rules: finish singing with a voice changer without laughing, and earn the highest score",
+    "keywords": [
+     "Random karaoke",
+     "Voice changer",
+     "Don’t laugh",
+     "Score"
+    ],
+    "queries": [
+     "Yejun Random karaoke Voice changer",
+     "Noah Random karaoke Don’t laugh"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員聽取隨機卡拉OK規則：必須以變聲後的聲音忍住笑唱到最後，分數高的隊伍獲勝",
+    "keywords": [
+     "隨機卡拉OK",
+     "變聲",
+     "忍住笑",
+     "分數"
+    ],
+    "queries": [
+     "藝俊 隨機卡拉OK 變聲",
+     "諾亞 隨機卡拉OK 忍住笑"
+    ]
+   }
+  },
+  {
+   "start": 3967,
+   "ko": "은호가 콩팀 대표로 Pixel World를 부르게 된다",
+   "ja": {
+    "summary": "ウノがランダムカラオケで豆チームの代表としてPixel Worldを歌うことになり、笑わないよう真剣に挑む",
+    "keywords": [
+     "Pixel World",
+     "豆チーム",
+     "ランダムカラオケ",
+     "選曲"
+    ],
+    "queries": [
+     "ウノ Pixel World 豆チーム",
+     "ウノ Pixel World ランダムカラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is chosen to sing Pixel World as the bean team’s representative in random karaoke, vowing to stay serious and not laugh",
+    "keywords": [
+     "Pixel World",
+     "Bean team",
+     "Random karaoke",
+     "Song choice"
+    ],
+    "queries": [
+     "Eunho Pixel World Bean team",
+     "Eunho Pixel World Random karaoke"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被選為豆子隊的代表，在隨機卡拉OK中演唱Pixel World，決心認真挑戰不笑場",
+    "keywords": [
+     "Pixel World",
+     "豆子隊",
+     "隨機卡拉OK",
+     "選曲"
+    ],
+    "queries": [
+     "銀虎 Pixel World 豆子隊",
+     "銀虎 Pixel World 隨機卡拉OK"
+    ]
+   }
+  },
+  {
+   "start": 4179,
+   "ko": "은호가 픽셀월드 점수가 0점이라니 말이 안 된다며 항의한다",
+   "ja": {
+    "summary": "ウノがPixel Worldを歌った結果が0点なのはあり得ないと抗議し、機械の不具合まで疑われる",
+    "keywords": [
+     "Pixel World",
+     "0点",
+     "カラオケ採点",
+     "機械の不具合"
+    ],
+    "queries": [
+     "ウノ Pixel World 0点",
+     "ウノ Pixel World カラオケ採点"
+    ]
+   },
+   "en": {
+    "summary": "Eunho protests that his zero score for Pixel World makes no sense, and the members suspect a scoring machine error",
+    "keywords": [
+     "Pixel World",
+     "Zero score",
+     "Karaoke scoring",
+     "Machine error"
+    ],
+    "queries": [
+     "Eunho Pixel World Zero score",
+     "Eunho Pixel World Karaoke scoring"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎演唱Pixel World後抗議得到零分實在不合理，成員甚至懷疑是計分機器出錯",
+    "keywords": [
+     "Pixel World",
+     "零分",
+     "卡拉OK計分",
+     "機器出錯"
+    ],
+    "queries": [
+     "銀虎 Pixel World 零分",
+     "銀虎 Pixel World 卡拉OK計分"
+    ]
+   }
+  },
+  {
+   "start": 4239,
+   "ko": "밤비가 깨팀 응원을 받으며 노래할 차례를 맞는다",
+   "ja": {
+    "summary": "バンビがゴマチームから応援を受けながらランダムカラオケに出場し、歌い方を確認して自分の番に挑む",
+    "keywords": [
+     "ゴマチーム",
+     "ランダムカラオケ",
+     "応援",
+     "歌い方"
+    ],
+    "queries": [
+     "バンビ ゴマチーム ランダムカラオケ",
+     "バンビ ゴマチーム 応援"
+    ]
+   },
+   "en": {
+    "summary": "Bamby takes his turn in random karaoke with support from the sesame team, checking how he is supposed to sing",
+    "keywords": [
+     "Sesame team",
+     "Random karaoke",
+     "Cheering",
+     "Singing style"
+    ],
+    "queries": [
+     "Bamby Sesame team Random karaoke",
+     "Bamby Sesame team Cheering"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在芝麻隊的加油聲中迎來隨機卡拉OK的演唱回合，確認該怎麼唱後準備挑戰",
+    "keywords": [
+     "芝麻隊",
+     "隨機卡拉OK",
+     "加油",
+     "演唱方式"
+    ],
+    "queries": [
+     "斑比 芝麻隊 隨機卡拉OK",
+     "斑比 芝麻隊 加油"
+    ]
+   }
+  },
+  {
+   "start": 4456,
+   "ko": "밤비가 노래를 마치고 감사 인사를 전한다",
+   "ja": {
+    "summary": "バンビがランダムカラオケで歌い終え、韓牛を全員に贈るという知らせを聞いて感謝の言葉を伝える",
+    "keywords": [
+     "ランダムカラオケ",
+     "韓牛の賞品",
+     "歌唱終了",
+     "感謝"
+    ],
+    "queries": [
+     "バンビ ランダムカラオケ 韓牛の賞品",
+     "バンビ ランダムカラオケ 歌唱終了"
+    ]
+   },
+   "en": {
+    "summary": "Bamby expresses his thanks after finishing his random karaoke performance and hearing the news that everyone will receive Korean beef",
+    "keywords": [
+     "Random karaoke",
+     "Korean beef prize",
+     "Song ending",
+     "Thanks"
+    ],
+    "queries": [
+     "Bamby Random karaoke Korean beef prize",
+     "Bamby Random karaoke Song ending"
+    ]
+   },
+   "tw": {
+    "summary": "斑比唱完隨機卡拉OK的歌曲，聽到大家都能獲得韓牛獎品的消息後，向送禮的人道謝",
+    "keywords": [
+     "隨機卡拉OK",
+     "韓牛獎品",
+     "演唱結束",
+     "道謝"
+    ],
+    "queries": [
+     "斑比 隨機卡拉OK 韓牛獎品",
+     "斑比 隨機卡拉OK 演唱結束"
+    ]
+   }
+  },
+  {
+   "start": 4491,
+   "ko": "플레이브 다섯 멤버가 윌리엄이라고 한 게 장난이었는지 따진다",
+   "ja": {
+    "summary": "PLAVEの5人がブリリアントをブリリアムと呼ぶネタについて、ウィリアムと言ったのはわざとだったのか確認する",
+    "keywords": [
+     "ウィリアム",
+     "ブリリアム",
+     "ブリリアント",
+     "言い間違い"
+    ],
+    "queries": [
+     "イェジュン ウィリアム ブリリアム",
+     "ノア ウィリアム ブリリアント"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members question whether saying William was deliberate while discussing the wordplay on Brilliant and Brilliant pronounced Brilliam",
+    "keywords": [
+     "William",
+     "Brilliam",
+     "Brilliant",
+     "Wordplay"
+    ],
+    "queries": [
+     "Yejun William Brilliam",
+     "Noah William Brilliant"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員談到Brilliant與Brilliam的諧音梗，追問剛剛說William是不是故意開玩笑",
+    "keywords": [
+     "William",
+     "Brilliam",
+     "Brilliant",
+     "諧音梗"
+    ],
+    "queries": [
+     "藝俊 William Brilliam",
+     "諾亞 William Brilliant"
+    ]
+   }
+  },
+  {
+   "start": 4759,
+   "ko": "플레이브 다섯 멤버가 기타를 치며 노래하는 느낌으로 소나기를 부르자고 한다",
+   "ja": {
+    "summary": "PLAVEの5人はギターを弾きながら歌うような雰囲気で、みんなで夕立という曲を歌ってみようと提案する",
+    "keywords": [
+     "夕立",
+     "ギター",
+     "選曲",
+     "生歌"
+    ],
+    "queries": [
+     "イェジュン 夕立 ギター",
+     "ノア 夕立 選曲"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members suggest singing a song called Sudden Shower together, with the feeling of performing alongside a guitar",
+    "keywords": [
+     "Sudden Shower",
+     "Guitar",
+     "Song selection",
+     "Live singing"
+    ],
+    "queries": [
+     "Yejun Sudden Shower Guitar",
+     "Noah Sudden Shower Song selection"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員提議用彷彿邊彈吉他邊唱歌的氛圍，一起演唱名為《陣雨》的歌曲",
+    "keywords": [
+     "陣雨",
+     "吉他",
+     "選曲",
+     "現場演唱"
+    ],
+    "queries": [
+     "藝俊 陣雨 吉他",
+     "諾亞 陣雨 選曲"
+    ]
+   }
+  },
+  {
+   "start": 4894,
+   "ko": "플레이브 다섯 멤버가 소나기 시작과 함께 반주가 좋다고 감탄한다",
+   "ja": {
+    "summary": "PLAVEの5人は夕立の歌唱を始め、曲の伴奏がとてもいいと喜びながら歌い出す準備をする",
+    "keywords": [
+     "夕立",
+     "伴奏",
+     "歌い出し",
+     "カラオケ"
+    ],
+    "queries": [
+     "イェジュン 夕立 伴奏",
+     "ノア 夕立 歌い出し"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members begin their performance of Sudden Shower and immediately express how much they like the instrumental accompaniment",
+    "keywords": [
+     "Sudden Shower",
+     "Instrumental accompaniment",
+     "Song opening",
+     "Karaoke"
+    ],
+    "queries": [
+     "Yejun Sudden Shower Instrumental accompaniment",
+     "Noah Sudden Shower Song opening"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員開始演唱《陣雨》時，一聽到歌曲的伴奏就發出感嘆，稱讚伴奏非常好聽",
+    "keywords": [
+     "陣雨",
+     "伴奏",
+     "歌曲開頭",
+     "卡拉OK"
+    ],
+    "queries": [
+     "藝俊 陣雨 伴奏",
+     "諾亞 陣雨 歌曲開頭"
+    ]
+   }
+  },
+  {
+   "start": 5186,
+   "ko": "플레이브 다섯 멤버가 소나기를 마치고 키를 덜 낮춘 것 같다고 한다",
+   "ja": {
+    "summary": "PLAVEの5人が夕立を歌い終え、思ったよりもキーを下げきれていなかったのではないかと話し合う",
+    "keywords": [
+     "夕立",
+     "キー調整",
+     "音程",
+     "高音"
+    ],
+    "queries": [
+     "イェジュン 夕立 キー調整",
+     "ノア 夕立 音程"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members finish singing Sudden Shower and wonder if the song’s key was not lowered quite enough",
+    "keywords": [
+     "Sudden Shower",
+     "Key adjustment",
+     "Pitch",
+     "High notes"
+    ],
+    "queries": [
+     "Yejun Sudden Shower Key adjustment",
+     "Noah Sudden Shower Pitch"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員唱完《陣雨》後，懷疑剛剛調整歌曲音調時好像降得不夠低",
+    "keywords": [
+     "陣雨",
+     "降調",
+     "音準",
+     "高音"
+    ],
+    "queries": [
+     "藝俊 陣雨 降調",
+     "諾亞 陣雨 音準"
+    ]
+   }
+  },
+  {
+   "start": 5280,
+   "ko": "플레이브 다섯 멤버가 추억 하면 떠오르는 추억을 추석 하면 떠오르는 추억으로 정정한다",
+   "ja": {
+    "summary": "PLAVEの5人が思い出から連想する思い出という言い間違いを、秋夕から連想する思い出と言い直す",
+    "keywords": [
+     "秋夕の思い出",
+     "言い間違い",
+     "家族",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン 秋夕の思い出 言い間違い",
+     "ノア 秋夕の思い出 家族"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members correct a slip asking about memories associated with memories to asking about memories associated with Chuseok",
+    "keywords": [
+     "Chuseok memories",
+     "Verbal slip",
+     "Family",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Chuseok memories Verbal slip",
+     "Noah Chuseok memories Family"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員將口誤的想到回憶時想起的回憶，修正為想到中秋節時會想起的回憶",
+    "keywords": [
+     "中秋回憶",
+     "口誤",
+     "家庭",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 中秋回憶 口誤",
+     "諾亞 中秋回憶 家庭"
+    ]
+   }
+  },
+  {
+   "start": 5414,
+   "ko": "예준이 허리 치료비가 다시 화제에 오른다",
+   "ja": {
+    "summary": "イェジュンの脚を組むポーズをめぐって腰の治療費が再び話題になり、本人は腰を痛めていないと説明する",
+    "keywords": [
+     "腰の治療費",
+     "脚を組む",
+     "ポーズ",
+     "2400万ウォン"
+    ],
+    "queries": [
+     "イェジュン 腰の治療費 脚を組む",
+     "イェジュン 腰の治療費 ポーズ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s crossed-leg pose brings up jokes about his back treatment expenses again, and he explains he has not injured his back",
+    "keywords": [
+     "Back treatment costs",
+     "Crossed legs",
+     "Pose",
+     "24 million won"
+    ],
+    "queries": [
+     "Yejun Back treatment costs Crossed legs",
+     "Yejun Back treatment costs Pose"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊翹腳的姿勢讓腰部治療費再次成為話題，他也澄清其實自己的腰並沒有受傷",
+    "keywords": [
+     "腰部治療費",
+     "翹腳",
+     "姿勢",
+     "2400萬韓元"
+    ],
+    "queries": [
+     "藝俊 腰部治療費 翹腳",
+     "藝俊 腰部治療費 姿勢"
+    ]
+   }
+  },
+  {
+   "start": 5629,
+   "ko": "플레이브 다섯 멤버가 춥지도 덥지도 않은 바람이 발 쪽으로 드는 느낌을 묘사한다",
+   "ja": {
+    "summary": "PLAVEの5人が雨の音や土の香りとともに、寒くも暑くもない秋の風が足元に入る心地よさを表現する",
+    "keywords": [
+     "秋の風",
+     "足元",
+     "雨音",
+     "濡れた土の香り"
+    ],
+    "queries": [
+     "イェジュン 秋の風 足元",
+     "ノア 秋の風 雨音"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members describe the pleasant feeling of a neither cold nor hot breeze reaching their feet alongside rain sounds",
+    "keywords": [
+     "Autumn breeze",
+     "Feet",
+     "Rain sounds",
+     "Wet soil scent"
+    ],
+    "queries": [
+     "Yejun Autumn breeze Feet",
+     "Noah Autumn breeze Rain sounds"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員描述聞著雨後泥土香、聽著雨聲，不冷不熱的秋風從腳邊吹進來的舒適感",
+    "keywords": [
+     "秋風",
+     "腳邊",
+     "雨聲",
+     "濕土香"
+    ],
+    "queries": [
+     "藝俊 秋風 腳邊",
+     "諾亞 秋風 雨聲"
+    ]
+   }
+  },
+  {
+   "start": 5708,
+   "ko": "플레이브 다섯 멤버가 대기실 핸드워시가 이솝 제품이라고 밝힌다",
+   "ja": {
+    "summary": "PLAVEの5人が控室のハンドウォッシュはイソップの商品だということを知り、自然な香りにも言及する",
+    "keywords": [
+     "イソップ",
+     "ハンドウォッシュ",
+     "控室",
+     "自然な香り"
+    ],
+    "queries": [
+     "イェジュン イソップ ハンドウォッシュ",
+     "ノア イソップ 控室"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members discover that the hand wash in their waiting room is from Aesop and mention its natural scent",
+    "keywords": [
+     "Aesop",
+     "Hand wash",
+     "Waiting room",
+     "Natural scent"
+    ],
+    "queries": [
+     "Yejun Aesop Hand wash",
+     "Noah Aesop Waiting room"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員得知休息室的洗手乳是Aesop的產品，也談到它帶有自然的香氣",
+    "keywords": [
+     "Aesop",
+     "洗手乳",
+     "休息室",
+     "自然香氣"
+    ],
+    "queries": [
+     "藝俊 Aesop 洗手乳",
+     "諾亞 Aesop 休息室"
+    ]
+   }
+  },
+  {
+   "start": 5920,
+   "ko": "노아가 작업실 근처 아이스크림 가게에서 있었던 일의 주인공이 된다",
+   "ja": {
+    "summary": "ノアの作業室近くのアイス店で、クッキー＆クリーム味のもちアイスを見つけた時の出来事が話題になる",
+    "keywords": [
+     "作業室",
+     "アイス店",
+     "もちアイス",
+     "クッキー＆クリーム"
+    ],
+    "queries": [
+     "ノア 作業室 アイス店",
+     "ノア 作業室 もちアイス"
+    ]
+   },
+   "en": {
+    "summary": "Noah becomes the subject of a story about finding cookies and cream mochi ice cream at a shop near his studio",
+    "keywords": [
+     "Studio",
+     "Ice cream shop",
+     "Mochi ice cream",
+     "Cookies and cream"
+    ],
+    "queries": [
+     "Noah Studio Ice cream shop",
+     "Noah Studio Mochi ice cream"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在工作室附近的冰淇淋店發現餅乾奶油口味麻糬冰淇淋時發生的趣事，成了成員們的話題",
+    "keywords": [
+     "工作室",
+     "冰淇淋店",
+     "麻糬冰淇淋",
+     "餅乾奶油"
+    ],
+    "queries": [
+     "諾亞 工作室 冰淇淋店",
+     "諾亞 工作室 麻糬冰淇淋"
+    ]
+   }
+  },
+  {
+   "start": 5980,
+   "ko": "노아가 안 먹겠다는 동생에게 한 입만 먹어 보라고 계속 권한다",
+   "ja": {
+    "summary": "ノアが珍しいアイスの味を弟メンバーにも知ってほしくて、いらないと言われても一口だけと繰り返し勧める",
+    "keywords": [
+     "一口だけ",
+     "もちアイス",
+     "珍しい味",
+     "食べる勧め"
+    ],
+    "queries": [
+     "ノア 一口だけ もちアイス",
+     "ノア 一口だけ 珍しい味"
+    ]
+   },
+   "en": {
+    "summary": "Noah repeatedly urges a younger member to try just one bite of the rare ice cream flavor despite the younger member declining",
+    "keywords": [
+     "Just one bite",
+     "Mochi ice cream",
+     "Rare flavor",
+     "Food offer"
+    ],
+    "queries": [
+     "Noah Just one bite Mochi ice cream",
+     "Noah Just one bite Rare flavor"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞想讓弟弟成員品嚐稀有口味的冰淇淋，即使對方拒絕，仍不斷勸他只吃一口就好",
+    "keywords": [
+     "只吃一口",
+     "麻糬冰淇淋",
+     "稀有口味",
+     "勸吃"
+    ],
+    "queries": [
+     "諾亞 只吃一口 麻糬冰淇淋",
+     "諾亞 只吃一口 稀有口味"
+    ]
+   }
+  },
+  {
+   "start": 6181,
+   "ko": "밤비가 좋아하는 아이스크림으로 뉴욕 치즈케이크가 언급된다",
+   "ja": {
+    "summary": "バンビの好きなサーティワンのアイスの味としてニューヨークチーズケーキが挙げられ、他の味とも比べる",
+    "keywords": [
+     "ニューヨークチーズケーキ",
+     "サーティワン",
+     "アイス",
+     "味の好み"
+    ],
+    "queries": [
+     "バンビ ニューヨークチーズケーキ サーティワン",
+     "バンビ ニューヨークチーズケーキ アイス"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s favorite Baskin-Robbins ice cream flavor is mentioned as New York Cheesecake during a discussion comparing different flavors",
+    "keywords": [
+     "New York Cheesecake",
+     "Baskin-Robbins",
+     "Ice cream",
+     "Flavor preference"
+    ],
+    "queries": [
+     "Bamby New York Cheesecake Baskin-Robbins",
+     "Bamby New York Cheesecake Ice cream"
+    ]
+   },
+   "tw": {
+    "summary": "成員在比較各種冰淇淋口味時，提到斑比喜歡的31冰淇淋口味是紐約起司蛋糕",
+    "keywords": [
+     "紐約起司蛋糕",
+     "31冰淇淋",
+     "冰淇淋",
+     "口味偏好"
+    ],
+    "queries": [
+     "斑比 紐約起司蛋糕 31冰淇淋",
+     "斑比 紐約起司蛋糕 冰淇淋"
+    ]
+   }
+  },
+  {
+   "start": 6284,
+   "ko": "은호가 엄마는 외계인을 고른다",
+   "ja": {
+    "summary": "ウノがサーティワンの推しアイスにママは宇宙人を選び、ママはオオカミという名前に変えようと冗談を言う",
+    "keywords": [
+     "ママは宇宙人",
+     "ママはオオカミ",
+     "サーティワン",
+     "アイス"
+    ],
+    "queries": [
+     "ウノ ママは宇宙人 ママはオオカミ",
+     "ウノ ママは宇宙人 サーティワン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho chooses Mom Is an Alien as his favorite Baskin-Robbins flavor, joking that the menu name should become Mom Is a Wolf",
+    "keywords": [
+     "Mom Is an Alien",
+     "Mom Is a Wolf",
+     "Baskin-Robbins",
+     "Ice cream"
+    ],
+    "queries": [
+     "Eunho Mom Is an Alien Mom Is a Wolf",
+     "Eunho Mom Is an Alien Baskin-Robbins"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎選擇31冰淇淋的媽媽是外星人當作最愛口味，還開玩笑想把名稱改成媽媽是狼",
+    "keywords": [
+     "媽媽是外星人",
+     "媽媽是狼",
+     "31冰淇淋",
+     "冰淇淋"
+    ],
+    "queries": [
+     "銀虎 媽媽是外星人 媽媽是狼",
+     "銀虎 媽媽是外星人 31冰淇淋"
+    ]
+   }
+  },
+  {
+   "start": 6384,
+   "ko": "플레이브 다섯 멤버가 엄마는 외계인 과자가 들어가는 음료를 설명한다",
+   "ja": {
+    "summary": "PLAVEの5人がサーティワンのママは宇宙人の菓子が入ったドリンクについて、その材料や味を説明する",
+    "keywords": [
+     "ママは宇宙人",
+     "ブラスト",
+     "クッキー",
+     "サーティワン"
+    ],
+    "queries": [
+     "イェジュン ママは宇宙人 ブラスト",
+     "ノア ママは宇宙人 クッキー"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members explain a Baskin-Robbins drink containing Mom Is an Alien candy and discuss the combination of ingredients and flavors",
+    "keywords": [
+     "Mom Is an Alien",
+     "Blast drink",
+     "Cookies",
+     "Baskin-Robbins"
+    ],
+    "queries": [
+     "Yejun Mom Is an Alien Blast drink",
+     "Noah Mom Is an Alien Cookies"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員說明加有31冰淇淋媽媽是外星人脆球的飲品，並談到不同食材融合的味道",
+    "keywords": [
+     "媽媽是外星人",
+     "Blast飲品",
+     "餅乾",
+     "31冰淇淋"
+    ],
+    "queries": [
+     "藝俊 媽媽是外星人 Blast飲品",
+     "諾亞 媽媽是外星人 餅乾"
+    ]
+   }
+  },
+  {
+   "start": 6564,
+   "ko": "플레이브 다섯 멤버가 능력을 쓰지 않았다는 말이 나온다",
+   "ja": {
+    "summary": "PLAVEの5人が公演でジェスチャーがいつもと違ったことを振り返り、設定上の能力を使わなかったと話す",
+    "keywords": [
+     "特殊能力",
+     "公演ジェスチャー",
+     "ポーション",
+     "秋夕"
+    ],
+    "queries": [
+     "イェジュン 特殊能力 公演ジェスチャー",
+     "ノア 特殊能力 ポーション"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members recall a different concert gesture and joke that a member did not use his fictional special ability",
+    "keywords": [
+     "Special power",
+     "Concert gesture",
+     "Potion",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Special power Concert gesture",
+     "Noah Special power Potion"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員回顧演出時做了和以往不同的手勢，並提到當時沒有使用設定中的超能力",
+    "keywords": [
+     "超能力",
+     "演出手勢",
+     "藥水",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 超能力 演出手勢",
+     "諾亞 超能力 藥水"
+    ]
+   }
+  },
+  {
+   "start": 6750,
+   "ko": "플레이브 다섯 멤버가 소원은 비밀로 하고 행동으로 보여 주겠다고 한다",
+   "ja": {
+    "summary": "PLAVEの5人が秋夕の満月に願った内容は秘密にして、今後の行動でPLLIに見せると約束する",
+    "keywords": [
+     "満月",
+     "願い事",
+     "秘密",
+     "行動で示す"
+    ],
+    "queries": [
+     "イェジュン 満月 願い事",
+     "ノア 満月 秘密"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members promise to keep their Chuseok full moon wishes secret and instead show PLLI through their future actions",
+    "keywords": [
+     "Full moon",
+     "Wishes",
+     "Secret",
+     "Actions",
+     "Chuseok"
+    ],
+    "queries": [
+     "Yejun Full moon Wishes",
+     "Noah Full moon Secret"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員決定將中秋滿月下許的願望保密，承諾未來以實際行動讓PLLI看見",
+    "keywords": [
+     "滿月",
+     "許願",
+     "保密",
+     "實際行動",
+     "中秋"
+    ],
+    "queries": [
+     "藝俊 滿月 許願",
+     "諾亞 滿月 保密"
+    ]
+   }
+  },
+  {
+   "start": 6884,
+   "ko": "플레이브 다섯 멤버가 버블을 말하려다 첫 글자부터 나오지 않았다고 한다",
+   "ja": {
+    "summary": "PLAVEの5人がBubbleと言おうとしたのに最初の音でつまずいたと話し、何度も発音を試す",
+    "keywords": [
+     "Bubble",
+     "発音",
+     "最初の音",
+     "言い間違い"
+    ],
+    "queries": [
+     "イェジュン Bubble 発音",
+     "ノア Bubble 最初の音"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members discuss getting stuck on the first syllable while trying to say Bubble, then repeat its pronunciation",
+    "keywords": [
+     "Bubble",
+     "Pronunciation",
+     "First syllable",
+     "Verbal slip"
+    ],
+    "queries": [
+     "Yejun Bubble Pronunciation",
+     "Noah Bubble First syllable"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員提到本來想說Bubble，卻連第一個音節都沒能說出來，之後反覆練習發音",
+    "keywords": [
+     "Bubble",
+     "發音",
+     "第一音節",
+     "口誤"
+    ],
+    "queries": [
+     "藝俊 Bubble 發音",
+     "諾亞 Bubble 第一音節"
+    ]
+   }
+  },
+  {
+   "start": 7079,
+   "ko": "하민이 아시안게임 선발 선수처럼 소개된다",
+   "ja": {
+    "summary": "ハミンはアジア大会のサッカーを見て選手気分になり、アジア大会の先発選手のような紹介をされる",
+    "keywords": [
+     "アジア大会",
+     "サッカー",
+     "先発出場",
+     "選手紹介"
+    ],
+    "queries": [
+     "ハミン アジア大会 サッカー",
+     "ハミン アジア大会 先発出場"
+    ]
+   },
+   "en": {
+    "summary": "Hamin gets into a football player’s mindset after watching the Asian Games and is introduced as if he were a starting player",
+    "keywords": [
+     "Asian Games",
+     "Football",
+     "Starting player",
+     "Player introduction"
+    ],
+    "queries": [
+     "Hamin Asian Games Football",
+     "Hamin Asian Games Starting player"
+    ]
+   },
+   "tw": {
+    "summary": "河玟看完亞運足球賽後很想踢足球，被成員以亞運先發選手的方式介紹，假裝準備出賽",
+    "keywords": [
+     "亞運",
+     "足球",
+     "先發出賽",
+     "選手介紹"
+    ],
+    "queries": [
+     "河玟 亞運 足球",
+     "河玟 亞運 先發出賽"
+    ]
+   }
+  },
+  {
+   "start": 7207,
+   "ko": "플레이브 다섯 멤버가 뒤로 와야 한다며 마지막 위치를 맞춘다",
+   "ja": {
+    "summary": "PLAVEの5人が満月が見える最後の立ち位置を合わせるため、もう少し後ろに下がるよう声を掛け合う",
+    "keywords": [
+     "満月",
+     "立ち位置",
+     "後ろに下がる",
+     "集合写真"
+    ],
+    "queries": [
+     "イェジュン 満月 立ち位置",
+     "ノア 満月 後ろに下がる"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members adjust their final group position by telling one another to move back so the moon is visible",
+    "keywords": [
+     "Full moon",
+     "Group position",
+     "Moving back",
+     "Group photo"
+    ],
+    "queries": [
+     "Yejun Full moon Group position",
+     "Noah Full moon Moving back"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員互相提醒站位要再往後退，調整最後的集合位置，讓畫面中的滿月可以被看見",
+    "keywords": [
+     "滿月",
+     "集合站位",
+     "往後退",
+     "合照"
+    ],
+    "queries": [
+     "藝俊 滿月 集合站位",
+     "諾亞 滿月 往後退"
+    ]
+   }
+  },
+  {
+   "start": 7456,
+   "ko": "플레이브 다섯 멤버가 추석 특집을 마치고 인사를 건넨다",
+   "ja": {
+    "summary": "PLAVEの5人が秋夕特集の配信を締めくくり、視聴してくれたPLLIに向けて別れの挨拶をする",
+    "keywords": [
+     "秋夕特集",
+     "配信終了",
+     "別れの挨拶",
+     "満月"
+    ],
+    "queries": [
+     "イェジュン 秋夕特集 配信終了",
+     "ノア 秋夕特集 別れの挨拶"
+    ]
+   },
+   "en": {
+    "summary": "The five PLAVE members wrap up their special Chuseok livestream and say goodbye to PLLI who have been watching them",
+    "keywords": [
+     "Chuseok special",
+     "Livestream closing",
+     "Farewell",
+     "Full moon"
+    ],
+    "queries": [
+     "Yejun Chuseok special Livestream closing",
+     "Noah Chuseok special Farewell"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE五位成員結束中秋節特別直播，向一路收看節目的PLLI道別並送上最後問候",
+    "keywords": [
+     "中秋特輯",
+     "直播結束",
+     "道別",
+     "滿月"
+    ],
+    "queries": [
+     "藝俊 中秋特輯 直播結束",
+     "諾亞 中秋特輯 道別"
+    ]
+   }
+  }
+ ]
+}

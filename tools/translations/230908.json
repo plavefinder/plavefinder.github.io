@@ -1,0 +1,1797 @@
+{
+ "videoId": "sQy39xHBERA",
+ "date": "2023-09-08",
+ "episodes": [
+  {
+   "start": 145,
+   "ko": "플레이브 다섯 멤버가 강당에 모이자 오늘 팬미팅을 하느냐는 질문을 받는다",
+   "ja": {
+    "summary": "メンバーたち、講堂に集合し今日はファンミーティングかと聞かれる",
+    "keywords": [
+     "ファンミーティング",
+     "講堂",
+     "5人配信"
+    ],
+    "queries": [
+     "PLAVE ファンミーティング 講堂",
+     "PLAVE ファンミーティング 5人配信"
+    ]
+   },
+   "en": {
+    "summary": "The members gather in the auditorium and are asked if today is a fan meeting",
+    "keywords": [
+     "auditorium",
+     "full-group livestream",
+     "fan meeting"
+    ],
+    "queries": [
+     "PLAVE auditorium full-group livestream",
+     "PLAVE auditorium fan meeting"
+    ]
+   },
+   "tw": {
+    "summary": "成員們集合在禮堂時被問今天是不是粉絲見面會",
+    "keywords": [
+     "禮堂",
+     "五人直播",
+     "粉絲見面會"
+    ],
+    "queries": [
+     "PLAVE 禮堂 五人直播",
+     "PLAVE 禮堂 粉絲見面會"
+    ]
+   }
+  },
+  {
+   "start": 235,
+   "ko": "플레이브 다섯 멤버가 준비한 게 많아서 2시간을 넘길 수도 있다고 예고한다",
+   "ja": {
+    "summary": "メンバーたち、準備が多く2時間を超えるかもしれないと予告",
+    "keywords": [
+     "2時間",
+     "講堂",
+     "5人配信"
+    ],
+    "queries": [
+     "PLAVE 2時間 講堂",
+     "PLAVE 2時間 5人配信"
+    ]
+   },
+   "en": {
+    "summary": "The members warn the planned activities may run over two hours",
+    "keywords": [
+     "over two hours",
+     "auditorium",
+     "full-group livestream"
+    ],
+    "queries": [
+     "PLAVE over two hours auditorium",
+     "PLAVE over two hours full-group livestream"
+    ]
+   },
+   "tw": {
+    "summary": "成員們預告準備很多內容，可能超過兩小時",
+    "keywords": [
+     "超過兩小時",
+     "禮堂",
+     "五人直播"
+    ],
+    "queries": [
+     "PLAVE 超過兩小時 禮堂",
+     "PLAVE 超過兩小時 五人直播"
+    ]
+   }
+  },
+  {
+   "start": 505,
+   "ko": "플레이브 다섯 멤버가 제로 슈가 콜라가 살이 덜 찌는지 토론한다",
+   "ja": {
+    "summary": "メンバーたち、ゼロシュガーコーラと体重の関係を議論する",
+    "keywords": [
+     "ゼロシュガーコーラ",
+     "飲食と運動",
+     "健康談義"
+    ],
+    "queries": [
+     "PLAVE ゼロシュガーコーラ 飲食と運動",
+     "PLAVE ゼロシュガーコーラ 健康談義"
+    ]
+   },
+   "en": {
+    "summary": "The members debate how zero-sugar cola relates to weight",
+    "keywords": [
+     "zero-sugar cola",
+     "food and exercise",
+     "fitness discussion"
+    ],
+    "queries": [
+     "PLAVE zero-sugar cola food and exercise",
+     "PLAVE zero-sugar cola fitness discussion"
+    ]
+   },
+   "tw": {
+    "summary": "成員們討論無糖可樂與體重的關係",
+    "keywords": [
+     "無糖可樂",
+     "飲食運動",
+     "健身話題"
+    ],
+    "queries": [
+     "PLAVE 無糖可樂 飲食運動",
+     "PLAVE 無糖可樂 健身話題"
+    ]
+   }
+  },
+  {
+   "start": 675,
+   "ko": "밤비가 봉구라는 이름 덕에 밥버거와 봉구비어까지 소환된다",
+   "ja": {
+    "summary": "バンビ、ボングという名前からボングパプバーガーやボングビールまで話題になる",
+    "keywords": [
+     "飲食と運動",
+     "健康談義",
+     "ライスバーガー",
+     "ビール店",
+     "名前の語呂合わせ"
+    ],
+    "queries": [
+     "バンビ 飲食と運動 健康談義",
+     "バンビ 飲食と運動 ライスバーガー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby has his Bonggu name evoke Bonggu’s Rice Burger and Bonggu Beer",
+    "keywords": [
+     "food and exercise",
+     "fitness discussion",
+     "rice burger",
+     "beer pub",
+     "name wordplay"
+    ],
+    "queries": [
+     "Bamby food and exercise fitness discussion",
+     "Bamby food and exercise rice burger"
+    ]
+   },
+   "tw": {
+    "summary": "斑比因Bonggu這名字連Bonggu飯堡和Bonggu啤酒都被提起",
+    "keywords": [
+     "飲食運動",
+     "健身話題",
+     "飯堡",
+     "啤酒店",
+     "名字諧音"
+    ],
+    "queries": [
+     "斑比 飲食運動 健身話題",
+     "斑比 飲食運動 飯堡"
+    ]
+   }
+  },
+  {
+   "start": 879,
+   "ko": "플레이브 다섯 멤버가 천국의 계단을 보통 1시간 이상 한다는 말에 운동 강도와 시간을 비교한다",
+   "ja": {
+    "summary": "メンバーたち、ステアクライマーを普段1時間以上するという発言から運動の強度と時間を比較",
+    "keywords": [
+     "ステアクライマー",
+     "飲食と運動",
+     "健康談義"
+    ],
+    "queries": [
+     "PLAVE ステアクライマー 飲食と運動",
+     "PLAVE ステアクライマー 健康談義"
+    ]
+   },
+   "en": {
+    "summary": "The members compare exercise intensity and duration after a claim of over an hour on the stair climber",
+    "keywords": [
+     "stair climber",
+     "food and exercise",
+     "fitness discussion"
+    ],
+    "queries": [
+     "PLAVE stair climber food and exercise",
+     "PLAVE stair climber fitness discussion"
+    ]
+   },
+   "tw": {
+    "summary": "成員們聽到平常做登階機超過一小時後比較運動強度和時間",
+    "keywords": [
+     "登階機",
+     "飲食運動",
+     "健身話題"
+    ],
+    "queries": [
+     "PLAVE 登階機 飲食運動",
+     "PLAVE 登階機 健身話題"
+    ]
+   }
+  },
+  {
+   "start": 1025,
+   "ko": "하민이 사우나 대화에서 자기 차례가 빠져 서운해한다",
+   "ja": {
+    "summary": "ハミン、サウナの話で自分の番が飛ばされ寂しがる",
+    "keywords": [
+     "寂しがる",
+     "サウナ",
+     "団結会",
+     "話を飛ばす"
+    ],
+    "queries": [
+     "ハミン 寂しがる サウナ",
+     "ハミン 寂しがる 団結会"
+    ]
+   },
+   "en": {
+    "summary": "Hamin feels left out when his turn in the sauna story is skipped",
+    "keywords": [
+     "sauna story",
+     "sauna",
+     "team bonding",
+     "skipping a turn"
+    ],
+    "queries": [
+     "Hamin sauna story team bonding",
+     "Hamin team bonding sauna"
+    ]
+   },
+   "tw": {
+    "summary": "河玟聊三溫暖時跳過自己，感到委屈",
+    "keywords": [
+     "三溫暖",
+     "團建活動",
+     "跳過順序"
+    ],
+    "queries": [
+     "河玟 三溫暖 團建活動",
+     "河玟 三溫暖 跳過順序"
+    ]
+   }
+  },
+  {
+   "start": 1193,
+   "ko": "플레이브 다섯 멤버가 바타가 입었던 옷을 누가 입었는지 따진다",
+   "ja": {
+    "summary": "メンバーたち、バタが着ていた服を誰が着たのか議論",
+    "keywords": [
+     "バタ",
+     "衣装",
+     "衣装の色"
+    ],
+    "queries": [
+     "PLAVE バタ 衣装",
+     "PLAVE バタ 衣装の色"
+    ]
+   },
+   "en": {
+    "summary": "The members debate who wore the outfit Vata had worn",
+    "keywords": [
+     "Vata",
+     "outfit",
+     "outfit colors"
+    ],
+    "queries": [
+     "PLAVE Vata outfit",
+     "PLAVE Vata outfit colors"
+    ]
+   },
+   "tw": {
+    "summary": "成員們討論誰穿過Vata的衣服",
+    "keywords": [
+     "Vata",
+     "服裝",
+     "服裝配色"
+    ],
+    "queries": [
+     "PLAVE Vata 服裝",
+     "PLAVE Vata 服裝配色"
+    ]
+   }
+  },
+  {
+   "start": 1299,
+   "ko": "플레이브 다섯 멤버가 분홍색 이니셜과 신발 색을 맞춘 이유를 밝힌다",
+   "ja": {
+    "summary": "メンバーたち、ピンクのイニシャルと靴の色を合わせた理由を明かす",
+    "keywords": [
+     "ピンクのイニシャル",
+     "衣装",
+     "衣装の色"
+    ],
+    "queries": [
+     "PLAVE ピンクのイニシャル 衣装",
+     "PLAVE ピンクのイニシャル 衣装の色"
+    ]
+   },
+   "en": {
+    "summary": "The members explain why the pink initials match the shoe color",
+    "keywords": [
+     "pink initials",
+     "outfit",
+     "outfit colors"
+    ],
+    "queries": [
+     "PLAVE pink initials outfit",
+     "PLAVE pink initials outfit colors"
+    ]
+   },
+   "tw": {
+    "summary": "成員們揭曉粉紅字母與鞋子配色相同的原因",
+    "keywords": [
+     "粉紅字母",
+     "服裝",
+     "服裝配色"
+    ],
+    "queries": [
+     "PLAVE 粉紅字母 服裝",
+     "PLAVE 粉紅字母 服裝配色"
+    ]
+   }
+  },
+  {
+   "start": 1461,
+   "ko": "플레이브 다섯 멤버가 입을 벌려 별을 많이 먹는 게임을 시작한다",
+   "ja": {
+    "summary": "メンバーたち、口を開けて多くの星を食べるゲームを開始",
+    "keywords": [
+     "星を食べるゲーム",
+     "身長",
+     "大きく口を開ける"
+    ],
+    "queries": [
+     "PLAVE 星を食べるゲーム 身長",
+     "PLAVE 星を食べるゲーム 大きく口を開ける"
+    ]
+   },
+   "en": {
+    "summary": "The members start a game of catching stars with their mouths",
+    "keywords": [
+     "catching stars with their mouths",
+     "star-catching game",
+     "height",
+     "opening mouth wide"
+    ],
+    "queries": [
+     "PLAVE catching stars with their mouths star-catching game",
+     "PLAVE catching stars with their mouths height"
+    ]
+   },
+   "tw": {
+    "summary": "成員們開始張嘴吃星星遊戲",
+    "keywords": [
+     "吃星星遊戲",
+     "身高",
+     "張大嘴"
+    ],
+    "queries": [
+     "PLAVE 吃星星遊戲 身高",
+     "PLAVE 吃星星遊戲 張大嘴"
+    ]
+   }
+  },
+  {
+   "start": 1651,
+   "ko": "예준이 키가 예준만 했으면 별을 다 먹었을 거라는 말에 비교 대상으로 등장한다",
+   "ja": {
+    "summary": "イェジュン、同じ身長なら星を全部食べられたという発言の比較対象になる",
+    "keywords": [
+     "星を食べるゲーム",
+     "身長",
+     "身長比較"
+    ],
+    "queries": [
+     "イェジュン 星を食べるゲーム 身長",
+     "イェジュン 星を食べるゲーム 身長比較"
+    ]
+   },
+   "en": {
+    "summary": "Yejun becomes a height comparison when someone says being as tall as him would catch all the stars",
+    "keywords": [
+     "star-catching game",
+     "height",
+     "height comparison"
+    ],
+    "queries": [
+     "Yejun star-catching game height",
+     "Yejun star-catching game height comparison"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊成為身高比較對象，被說有他那麼高就能吃光星星",
+    "keywords": [
+     "身高比較",
+     "吃星星遊戲",
+     "身高"
+    ],
+    "queries": [
+     "藝俊 身高比較 吃星星遊戲",
+     "藝俊 身高 吃星星遊戲"
+    ]
+   }
+  },
+  {
+   "start": 1793,
+   "ko": "플레이브 다섯 멤버가 별을 먹으려고 머리카락까지 세울 궁리를 한다",
+   "ja": {
+    "summary": "メンバーたち、星を食べるため髪まで逆立てる方法を考える",
+    "keywords": [
+     "逆立てる",
+     "星を食べるゲーム",
+     "身長"
+    ],
+    "queries": [
+     "PLAVE 逆立てる 星を食べるゲーム",
+     "PLAVE 逆立てる 身長"
+    ]
+   },
+   "en": {
+    "summary": "The members even consider spiking their hair to catch more stars",
+    "keywords": [
+     "spiking their hair",
+     "star-catching game",
+     "height"
+    ],
+    "queries": [
+     "PLAVE spiking their hair star-catching game",
+     "PLAVE spiking their hair height"
+    ]
+   },
+   "tw": {
+    "summary": "成員們為吃星星連把頭髮豎起來都想到了",
+    "keywords": [
+     "把頭髮豎起來",
+     "吃星星遊戲",
+     "身高"
+    ],
+    "queries": [
+     "PLAVE 把頭髮豎起來 吃星星遊戲",
+     "PLAVE 把頭髮豎起來 身高"
+    ]
+   }
+  },
+  {
+   "start": 1983,
+   "ko": "플레이브 다섯 멤버가 몸에 붙은 포스트잇을 떨어뜨리는 규칙을 소개한다",
+   "ja": {
+    "summary": "メンバーたち、体についた付箋を落とすルールを紹介",
+    "keywords": [
+     "付箋を落とす",
+     "付箋ゲーム"
+    ],
+    "queries": [
+     "PLAVE 付箋を落とす 付箋ゲーム",
+     "PLAVE 付箋を落とす"
+    ]
+   },
+   "en": {
+    "summary": "The members explain rules for shaking sticky notes off their bodies",
+    "keywords": [
+     "shaking sticky notes",
+     "sticky note game"
+    ],
+    "queries": [
+     "PLAVE shaking sticky notes sticky note game",
+     "PLAVE shaking sticky notes"
+    ]
+   },
+   "tw": {
+    "summary": "成員們介紹甩掉身上便利貼的規則",
+    "keywords": [
+     "便利貼",
+     "便利貼遊戲"
+    ],
+    "queries": [
+     "PLAVE 便利貼 對決",
+     "PLAVE 對決 便利貼遊戲"
+    ]
+   }
+  },
+  {
+   "start": 2059,
+   "ko": "플레이브 다섯 멤버가 3대 2로 갈려 포스트잇 대결을 준비한다",
+   "ja": {
+    "summary": "メンバーたち、3対2に分かれて付箋対決を準備",
+    "keywords": [
+     "3対2",
+     "付箋対決",
+     "付箋ゲーム"
+    ],
+    "queries": [
+     "PLAVE 3対2 付箋ゲーム",
+     "PLAVE 3対2"
+    ]
+   },
+   "en": {
+    "summary": "The members split three versus two for the sticky-note match",
+    "keywords": [
+     "three versus two",
+     "sticky note game"
+    ],
+    "queries": [
+     "PLAVE three versus two sticky note game",
+     "PLAVE three versus two"
+    ]
+   },
+   "tw": {
+    "summary": "成員們分成三對二準備便利貼對決",
+    "keywords": [
+     "三對二",
+     "便利貼對決",
+     "便利貼遊戲"
+    ],
+    "queries": [
+     "PLAVE 三對二 便利貼遊戲",
+     "PLAVE 三對二"
+    ]
+   }
+  },
+  {
+   "start": 2263,
+   "ko": "예준이 만만한 상대로 지목돼 도발을 받는다",
+   "ja": {
+    "summary": "イェジュン、手ごわくない相手として指名され挑発を受ける",
+    "keywords": [
+     "付箋ゲーム",
+     "挑発"
+    ],
+    "queries": [
+     "イェジュン 付箋ゲーム 挑発",
+     "イェジュン 付箋ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is challenged as an easy opponent",
+    "keywords": [
+     "easy opponent",
+     "sticky note game",
+     "taunting opponent"
+    ],
+    "queries": [
+     "Yejun easy opponent sticky note game",
+     "Yejun easy opponent"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被點名是好對付的對手而遭挑釁",
+    "keywords": [
+     "好對付的對手",
+     "便利貼遊戲",
+     "挑釁對手"
+    ],
+    "queries": [
+     "藝俊 好對付的對手 便利貼遊戲",
+     "藝俊 好對付的對手"
+    ]
+   }
+  },
+  {
+   "start": 2471,
+   "ko": "플레이브 다섯 멤버가 포스트잇 접착력이 약한 게 아니냐고 의심한다",
+   "ja": {
+    "summary": "メンバーたち、付箋の粘着力が弱いのではないかと疑う",
+    "keywords": [
+     "粘着力",
+     "付箋ゲーム"
+    ],
+    "queries": [
+     "PLAVE 粘着力 付箋ゲーム",
+     "PLAVE 粘着力"
+    ]
+   },
+   "en": {
+    "summary": "The members suspect the sticky notes have weak adhesive",
+    "keywords": [
+     "sticky notes",
+     "sticky note game"
+    ],
+    "queries": [
+     "PLAVE sticky notes sticky note game",
+     "PLAVE sticky notes"
+    ]
+   },
+   "tw": {
+    "summary": "成員們懷疑便利貼的黏性太弱",
+    "keywords": [
+     "黏性",
+     "便利貼遊戲"
+    ],
+    "queries": [
+     "PLAVE 黏性 便利貼遊戲",
+     "PLAVE 黏性"
+    ]
+   }
+  },
+  {
+   "start": 2657,
+   "ko": "플레이브 다섯 멤버가 컵떡볶이와 피카츄를 사 먹으러 가자고 한다",
+   "ja": {
+    "summary": "メンバーたち、カップトッポッキとピカチュウ揚げを買いに行こうと話す",
+    "keywords": [
+     "カップトッポッキ",
+     "ピカチュウ揚げ",
+     "学校のおやつ",
+     "トッポッキ"
+    ],
+    "queries": [
+     "PLAVE カップトッポッキ ピカチュウ揚げ",
+     "PLAVE カップトッポッキ 学校のおやつ"
+    ]
+   },
+   "en": {
+    "summary": "The members suggest getting cup tteokbokki and Pikachu-shaped fried snacks",
+    "keywords": [
+     "cup tteokbokki",
+     "Pikachu-shaped fried snacks",
+     "school snacks",
+     "tteokbokki"
+    ],
+    "queries": [
+     "PLAVE cup tteokbokki Pikachu-shaped fried snacks",
+     "PLAVE cup tteokbokki school snacks"
+    ]
+   },
+   "tw": {
+    "summary": "成員們提議去買杯裝辣炒年糕和皮卡丘炸物",
+    "keywords": [
+     "杯裝辣炒年糕",
+     "皮卡丘炸物",
+     "校園零食",
+     "辣炒年糕"
+    ],
+    "queries": [
+     "PLAVE 杯裝辣炒年糕 皮卡丘炸物",
+     "PLAVE 杯裝辣炒年糕 校園零食"
+    ]
+   }
+  },
+  {
+   "start": 2851,
+   "ko": "플레이브 다섯 멤버가 언젠가 뮤직뱅크 무대에 서는 날을 상상한다",
+   "ja": {
+    "summary": "メンバーたち、いつかミュージックバンクのステージに立つ日を想像",
+    "keywords": [
+     "ミュージックバンク",
+     "Music Bank",
+     "音楽番組",
+     "音楽番組出演"
+    ],
+    "queries": [
+     "PLAVE ミュージックバンク Music Bank",
+     "PLAVE ミュージックバンク 音楽番組"
+    ]
+   },
+   "en": {
+    "summary": "The members imagine the day they perform on Music Bank",
+    "keywords": [
+     "Music Bank",
+     "music show",
+     "music show appearance"
+    ],
+    "queries": [
+     "PLAVE Music Bank music show",
+     "PLAVE Music Bank music show appearance"
+    ]
+   },
+   "tw": {
+    "summary": "成員們想像有天登上Music Bank舞台",
+    "keywords": [
+     "Music Bank",
+     "音樂節目",
+     "音樂節目出演"
+    ],
+    "queries": [
+     "PLAVE Music Bank 音樂節目",
+     "PLAVE Music Bank 音樂節目出演"
+    ]
+   }
+  },
+  {
+   "start": 3069,
+   "ko": "플레이브 다섯 멤버가 NCT 안무를 제작한 선생님과 실기 심사를 시작한다",
+   "ja": {
+    "summary": "メンバーたち、NCTの振付を作った先生と実技審査を開始",
+    "keywords": [
+     "実技審査",
+     "NCT",
+     "審査員"
+    ],
+    "queries": [
+     "PLAVE 実技審査 振付の評価",
+     "PLAVE 振付の評価 ダンス実技審査"
+    ]
+   },
+   "en": {
+    "summary": "The members begin a practical dance evaluation with a teacher who choreographed for NCT",
+    "keywords": [
+     "practical dance evaluation",
+     "NCT",
+     "dance judges"
+    ],
+    "queries": [
+     "PLAVE practical dance evaluation choreography feedback",
+     "PLAVE choreography feedback dance evaluation"
+    ]
+   },
+   "tw": {
+    "summary": "成員們與替NCT編舞的老師開始舞蹈實技評審",
+    "keywords": [
+     "NCT",
+     "舞蹈評審"
+    ],
+    "queries": [
+     "PLAVE 舞蹈實技評審 編舞評價",
+     "PLAVE 舞蹈實技評審 NCT"
+    ]
+   }
+  },
+  {
+   "start": 3251,
+   "ko": "플레이브 다섯 멤버가 심사위원에게 함께 일한 지 11년이 됐다는 설명을 듣는다",
+   "ja": {
+    "summary": "メンバーたち、審査員から一緒に仕事をして11年だと聞く",
+    "keywords": [
+     "11年",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "PLAVE 11年 ダンス実技審査",
+     "PLAVE 11年 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "The members hear from the judges that they have worked together for 11 years",
+    "keywords": [
+     "11 years",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "PLAVE 11 years dance evaluation",
+     "PLAVE 11 years choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "成員們聽評審說已一起工作11年",
+    "keywords": [
+     "11年",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "PLAVE 11年 舞蹈實技評審",
+     "PLAVE 11年 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 3367,
+   "ko": "플레이브 다섯 멤버가 노아·하민·밤비·예준·은호 순으로 실기를 준비한다",
+   "ja": {
+    "summary": "メンバーたち、ノア、ハミン、バンビ、イェジュン、ウノの順で実技を準備",
+    "keywords": [
+     "実技",
+     "実技の順番"
+    ],
+    "queries": [
+     "ノア 実技 振付の評価",
+     "ノア 振付の評価 ダンス実技審査"
+    ]
+   },
+   "en": {
+    "summary": "The members prepare performances in order: Noah, Hamin, Bamby, Yejun, Eunho",
+    "keywords": [
+     "dance evaluation",
+     "choreography feedback",
+     "performance order"
+    ],
+    "queries": [
+     "Noah dance evaluation choreography feedback",
+     "Noah dance evaluation performance order"
+    ]
+   },
+   "tw": {
+    "summary": "成員們準備實技表演，順序為諾亞、河玟、斑比、藝俊、銀虎",
+    "keywords": [
+     "實技表演",
+     "實技順序"
+    ],
+    "queries": [
+     "諾亞 實技表演 舞蹈實技評審",
+     "諾亞 實技表演 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 3583,
+   "ko": "노아가 무대를 마친 뒤 심사위원이 엑소 월드투어에 3년간 참여한 경력을 듣는다",
+   "ja": {
+    "summary": "ノア、審査後に審査員がEXOワールドツアーに3年参加した経歴を聞く",
+    "keywords": [
+     "EXOワールドツアー",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "ノア EXOワールドツアー ダンス実技審査",
+     "ノア EXOワールドツアー 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "Noah hears after his performance that the judge worked on EXO’s world tour for three years",
+    "keywords": [
+     "world tour",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "Noah world tour dance evaluation",
+     "Noah world tour choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞表演完聽到評審曾參與EXO世界巡演三年",
+    "keywords": [
+     "EXO世界巡演",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "諾亞 EXO世界巡演 舞蹈實技評審",
+     "諾亞 EXO世界巡演 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 3817,
+   "ko": "하민이 키가 큰데도 동작의 완성도가 높다는 평가를 받는다",
+   "ja": {
+    "summary": "ハミン、背が高くても動きの完成度が高いと評される",
+    "keywords": [
+     "動きの完成度",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "ハミン 動きの完成度 ダンス実技審査",
+     "ハミン 動きの完成度 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is praised for the precision of his moves despite his height",
+    "keywords": [
+     "precision of his moves",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "Hamin precision of his moves dance evaluation",
+     "Hamin precision of his moves choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被評為身高高卻有很高的動作完成度",
+    "keywords": [
+     "動作完成度",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "河玟 動作完成度 舞蹈實技評審",
+     "河玟 動作完成度 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 3997,
+   "ko": "밤비가 춤을 출 때 밸런스가 좋다는 칭찬을 듣는다",
+   "ja": {
+    "summary": "バンビ、踊る時のバランスがよいと褒められる",
+    "keywords": [
+     "バランス",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "バンビ バランス ダンス実技審査",
+     "バンビ バランス 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is praised for his dance balance",
+    "keywords": [
+     "dance balance",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "Bamby dance balance dance evaluation",
+     "Bamby dance balance choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "斑比被稱讚跳舞的平衡感好",
+    "keywords": [
+     "平衡感",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "斑比 平衡感 舞蹈實技評審",
+     "斑比 平衡感 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 4053,
+   "ko": "밤비와 하민이 둘 다 완전 메인이라는 평가를 받는다",
+   "ja": {
+    "summary": "バンビとハミン、2人とも完全にメインダンサーだと評される",
+    "keywords": [
+     "メインダンサー",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "バンビ メインダンサー ダンス実技審査",
+     "バンビ メインダンサー 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin are both judged to be true main dancers",
+    "keywords": [
+     "main dancers",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "Bamby main dancers dance evaluation",
+     "Bamby main dancers choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和河玟兩人皆被評為完全是主舞",
+    "keywords": [
+     "主舞",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "斑比 主舞 舞蹈實技評審",
+     "斑比 主舞 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 4177,
+   "ko": "예준이 안무를 직접 땄느냐는 질문을 받는다",
+   "ja": {
+    "summary": "イェジュン、振付を自分で覚えたのか尋ねられる",
+    "keywords": [
+     "自分で覚えた",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "イェジュン 自分で覚えた ダンス実技審査",
+     "イェジュン 自分で覚えた 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is asked if he picked up the choreography independently",
+    "keywords": [
+     "choreography independently",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "Yejun choreography independently dance evaluation",
+     "Yejun choreography independently choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被問是否自己抓編舞動作",
+    "keywords": [
+     "自己抓編舞動作",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "藝俊 自己抓編舞動作 舞蹈實技評審",
+     "藝俊 自己抓編舞動作 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 4395,
+   "ko": "은호가 동작 이해도를 더 높이기 위한 조언을 듣는다",
+   "ja": {
+    "summary": "ウノ、動きの理解度をさらに高める助言を受ける",
+    "keywords": [
+     "理解度",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "ウノ 理解度 ダンス実技審査",
+     "ウノ 理解度 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "Eunho receives advice on improving his understanding of movements",
+    "keywords": [
+     "understanding of movements",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "Eunho understanding of movements dance evaluation",
+     "Eunho understanding of movements choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎獲得提升動作理解度的建議",
+    "keywords": [
+     "動作理解度",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "銀虎 動作理解度 舞蹈實技評審",
+     "銀虎 動作理解度 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 4577,
+   "ko": "플레이브 다섯 멤버가 속으로 박자를 세며 춘 게 티가 났는지 확인한다",
+   "ja": {
+    "summary": "メンバーたち、心の中で拍を数えながら踊ったのが分かったか尋ねる",
+    "keywords": [
+     "拍を数えながら踊った",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "PLAVE 拍を数えながら踊った ダンス実技審査",
+     "PLAVE 拍を数えながら踊った 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "The members ask whether the judges noticed them counting beats mentally",
+    "keywords": [
+     "counting beats mentally",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "PLAVE counting beats mentally dance evaluation",
+     "PLAVE counting beats mentally choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "成員們確認評審是否看得出在心中數拍子跳舞",
+    "keywords": [
+     "在心中數拍子",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "PLAVE 在心中數拍子 舞蹈實技評審",
+     "PLAVE 在心中數拍子 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 4657,
+   "ko": "플레이브 다섯 멤버가 다섯 명 모두 1등이라는 결과를 듣는다",
+   "ja": {
+    "summary": "メンバーたち、全員が1位という結果を聞く",
+    "keywords": [
+     "ダンス実技審査",
+     "振付の評価",
+     "同率1位"
+    ],
+    "queries": [
+     "PLAVE ダンス実技審査 振付の評価",
+     "PLAVE ダンス実技審査 同率1位"
+    ]
+   },
+   "en": {
+    "summary": "The members hear that all five placed first",
+    "keywords": [
+     "dance evaluation",
+     "choreography feedback",
+     "joint first place"
+    ],
+    "queries": [
+     "PLAVE dance evaluation choreography feedback",
+     "PLAVE dance evaluation joint first place"
+    ]
+   },
+   "tw": {
+    "summary": "成員們得知五人都是第一名",
+    "keywords": [
+     "第一名",
+     "並列第一"
+    ],
+    "queries": [
+     "PLAVE 第一名 舞蹈實技評審",
+     "PLAVE 第一名 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 4835,
+   "ko": "노아가 자기 상징색이 보라색이라고 짚는다",
+   "ja": {
+    "summary": "ノア、自分の担当カラーは紫だと指摘",
+    "keywords": [
+     "紫",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "ノア 紫 ダンス実技審査",
+     "ノア 紫 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "Noah points out his signature color is purple",
+    "keywords": [
+     "purple",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "Noah purple dance evaluation",
+     "Noah purple choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞指出自己的代表色是紫色",
+    "keywords": [
+     "紫色",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "諾亞 紫色 舞蹈實技評審",
+     "諾亞 紫色 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 5011,
+   "ko": "은호가 춤을 보자마자 동작을 딴 것 같다는 말을 듣는다",
+   "ja": {
+    "summary": "ウノ、ダンスを見てすぐに振付を覚えたようだと言われる",
+    "keywords": [
+     "振付を覚えた",
+     "ダンス実技審査",
+     "振付の評価"
+    ],
+    "queries": [
+     "ウノ 振付を覚えた ダンス実技審査",
+     "ウノ 振付を覚えた 振付の評価"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is told he seemed to pick up the choreography immediately on seeing it",
+    "keywords": [
+     "choreography immediately",
+     "dance evaluation",
+     "choreography feedback"
+    ],
+    "queries": [
+     "Eunho choreography immediately dance evaluation",
+     "Eunho choreography immediately choreography feedback"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被說看完舞蹈就馬上抓到動作",
+    "keywords": [
+     "抓到動作",
+     "舞蹈實技評審",
+     "編舞評價"
+    ],
+    "queries": [
+     "銀虎 抓到動作 舞蹈實技評審",
+     "銀虎 抓到動作 編舞評價"
+    ]
+   }
+  },
+  {
+   "start": 5170,
+   "ko": "플레이브 다섯 멤버가 쇼츠에 쓸 포즈가 달라진 걸 짚는다",
+   "ja": {
+    "summary": "メンバーたち、ショート動画用のポーズが変わったことを指摘",
+    "keywords": [
+     "ショート動画",
+     "カメラポーズ"
+    ],
+    "queries": [
+     "PLAVE ショート動画 カメラポーズ",
+     "PLAVE ショート動画"
+    ]
+   },
+   "en": {
+    "summary": "The members notice the pose for short-form video changed",
+    "keywords": [
+     "short-form video",
+     "short video",
+     "camera pose"
+    ],
+    "queries": [
+     "PLAVE short-form video short video",
+     "PLAVE short-form video"
+    ]
+   },
+   "tw": {
+    "summary": "成員們指出短影音用的姿勢變了",
+    "keywords": [
+     "短影音",
+     "鏡頭姿勢"
+    ],
+    "queries": [
+     "PLAVE 短影音 鏡頭姿勢",
+     "PLAVE 短影音"
+    ]
+   }
+  },
+  {
+   "start": 5344,
+   "ko": "플레이브 다섯 멤버가 화가 나면 주먹을 쓰는 대결 방식을 파악한다",
+   "ja": {
+    "summary": "メンバーたち、怒るとパンチを使う対決方式を理解",
+    "keywords": [
+     "パンチ",
+     "ショート動画"
+    ],
+    "queries": [
+     "PLAVE パンチ ショート動画",
+     "PLAVE パンチ"
+    ]
+   },
+   "en": {
+    "summary": "The members figure out the match mechanic of using punches when angry",
+    "keywords": [
+     "punches",
+     "short video"
+    ],
+    "queries": [
+     "PLAVE punches short video",
+     "PLAVE punches"
+    ]
+   },
+   "tw": {
+    "summary": "成員們搞懂生氣時就用拳頭的對決方式",
+    "keywords": [
+     "拳頭",
+     "短影音"
+    ],
+    "queries": [
+     "PLAVE 拳頭 短影音",
+     "PLAVE 拳頭"
+    ]
+   }
+  },
+  {
+   "start": 5445,
+   "ko": "하민이 예준에게 형 호칭을 빼고 나오라고 외친다",
+   "ja": {
+    "summary": "ハミン、イェジュンに兄という呼び方をやめて出てこいと叫ぶ",
+    "keywords": [
+     "ショート動画",
+     "呼び捨て"
+    ],
+    "queries": [
+     "ハミン ショート動画 呼び捨て",
+     "ハミン ショート動画"
+    ]
+   },
+   "en": {
+    "summary": "Hamin calls Yejun out while dropping the older brother honorific",
+    "keywords": [
+     "older brother honorific",
+     "short video",
+     "dropping honorific"
+    ],
+    "queries": [
+     "Hamin older brother honorific short video",
+     "Hamin older brother honorific"
+    ]
+   },
+   "tw": {
+    "summary": "河玟大喊藝俊不用叫哥了，直接出來",
+    "keywords": [
+     "直接出來",
+     "短影音",
+     "不叫哥"
+    ],
+    "queries": [
+     "河玟 直接出來 短影音",
+     "河玟 直接出來"
+    ]
+   }
+  },
+  {
+   "start": 5609,
+   "ko": "하민이 녹음할 때 예준이 좋다고 했던 말을 재현한다",
+   "ja": {
+    "summary": "ハミン、録音時にイェジュンがよいと言った言葉を再現",
+    "keywords": [
+     "再現",
+     "ショート動画"
+    ],
+    "queries": [
+     "ハミン 再現 ショート動画",
+     "ハミン 再現"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reenacts Yejun saying it was good during recording",
+    "keywords": [
+     "recording",
+     "short video"
+    ],
+    "queries": [
+     "Hamin recording short video",
+     "Hamin recording"
+    ]
+   },
+   "tw": {
+    "summary": "河玟重現錄音時藝俊說好的錄音對話",
+    "keywords": [
+     "錄音對話",
+     "短影音"
+    ],
+    "queries": [
+     "河玟 錄音對話 短影音",
+     "河玟 錄音對話"
+    ]
+   }
+  },
+  {
+   "start": 5759,
+   "ko": "하민이 한 번만 더 해보고 싶다던 당시 상황을 꺼낸다",
+   "ja": {
+    "summary": "ハミン、もう一回だけやってみたいと言った時の状況を振り返る",
+    "keywords": [
+     "一回だけ",
+     "ショート動画"
+    ],
+    "queries": [
+     "ハミン 一回だけ ショート動画",
+     "ハミン 一回だけ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin recalls wanting to try one more take",
+    "keywords": [
+     "one more take",
+     "short video"
+    ],
+    "queries": [
+     "Hamin one more take short video",
+     "Hamin one more take"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提起當時想再錄一次的情況",
+    "keywords": [
+     "再錄一次",
+     "短影音"
+    ],
+    "queries": [
+     "河玟 再錄一次 短影音",
+     "河玟 再錄一次"
+    ]
+   }
+  },
+  {
+   "start": 5996,
+   "ko": "밤비가 은호가 집에 놀러 와서 자고 가도 되겠냐고 물었던 일을 꺼낸다",
+   "ja": {
+    "summary": "バンビ、ウノが家に遊びに来て泊まってもいいかと聞いた話を出す",
+    "keywords": [
+     "泊まってもいいか",
+     "Nike",
+     "短パン貸し借り"
+    ],
+    "queries": [
+     "バンビ 泊まってもいいか Nike",
+     "バンビ 泊まってもいいか 短パン貸し借り"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recalls Eunho visiting his house and asking to sleep over",
+    "keywords": [
+     "sleep over",
+     "Nike",
+     "borrowed shorts"
+    ],
+    "queries": [
+     "Bamby sleep over Nike",
+     "Bamby sleep over borrowed shorts"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提起銀虎來家裡玩，問可不可以過夜",
+    "keywords": [
+     "過夜",
+     "Nike",
+     "借短褲"
+    ],
+    "queries": [
+     "斑比 過夜 Nike",
+     "斑比 過夜 借短褲"
+    ]
+   }
+  },
+  {
+   "start": 6029,
+   "ko": "밤비가 은호에게 빌려준 옷이 주문한 나이키 반바지였다고 밝힌다",
+   "ja": {
+    "summary": "バンビ、貸した服が注文したNikeの短パンだったと明かす",
+    "keywords": [
+     "Nikeの短パン",
+     "Nike",
+     "短パン貸し借り"
+    ],
+    "queries": [
+     "バンビ Nikeの短パン 短パン貸し借り",
+     "バンビ 短パン貸し借り Nike"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals the borrowed clothing was Nike shorts he had ordered",
+    "keywords": [
+     "Nike shorts",
+     "Nike",
+     "borrowed shorts"
+    ],
+    "queries": [
+     "Bamby Nike shorts borrowed shorts",
+     "Bamby borrowed shorts Nike"
+    ]
+   },
+   "tw": {
+    "summary": "斑比透露借出去的是訂購的Nike短褲",
+    "keywords": [
+     "Nike短褲",
+     "Nike",
+     "借短褲"
+    ],
+    "queries": [
+     "斑比 Nike短褲 借短褲",
+     "斑比 借短褲 Nike"
+    ]
+   }
+  },
+  {
+   "start": 6086,
+   "ko": "은호가 밤비에게 빌린 반바지를 그대로 입고 집에 간 일이 폭로된다",
+   "ja": {
+    "summary": "ウノ、バンビから借りた短パンを着たまま帰ったことを明かされる",
+    "keywords": [
+     "短パン",
+     "Nike",
+     "短パン貸し借り"
+    ],
+    "queries": [
+     "ウノ 短パン Nike",
+     "ウノ 短パン貸し借り Nike"
+    ]
+   },
+   "en": {
+    "summary": "Eunho has it revealed he went home wearing Bamby’s borrowed shorts",
+    "keywords": [
+     "shorts",
+     "Nike",
+     "borrowed shorts"
+    ],
+    "queries": [
+     "Eunho shorts Nike",
+     "Eunho borrowed shorts Nike"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被爆料穿著向斑比借的短褲直接回家",
+    "keywords": [
+     "短褲",
+     "Nike",
+     "借短褲"
+    ],
+    "queries": [
+     "銀虎 短褲 Nike",
+     "銀虎 借短褲 Nike"
+    ]
+   }
+  },
+  {
+   "start": 6164,
+   "ko": "밤비와 은호가 빌린 옷을 말린 뒤 다시 세탁하는 과정까지 따진다",
+   "ja": {
+    "summary": "借りた服を乾かしてからもう一度洗濯した流れまで、バンビとウノの話を細かく確かめる",
+    "keywords": [
+     "洗濯",
+     "Nike",
+     "短パン貸し借り"
+    ],
+    "queries": [
+     "バンビ 洗濯 Nike",
+     "バンビ 洗濯 短パン貸し借り"
+    ]
+   },
+   "en": {
+    "summary": "The story of Bamby lending Eunho clothes is traced all the way through drying them and washing them again",
+    "keywords": [
+     "washing them again",
+     "Nike",
+     "borrowed shorts"
+    ],
+    "queries": [
+     "Bamby washing them again Nike",
+     "Bamby washing them again borrowed shorts"
+    ]
+   },
+   "tw": {
+    "summary": "連銀虎向斑比借的衣服晾乾後又重新洗過的過程都追問",
+    "keywords": [
+     "重新清洗",
+     "Nike",
+     "借短褲"
+    ],
+    "queries": [
+     "銀虎 重新清洗 Nike",
+     "銀虎 重新清洗 借短褲"
+    ]
+   }
+  },
+  {
+   "start": 6278,
+   "ko": "은호가 시원한 방에서 사라졌다가 소금방에서 자는 모습으로 발견된다",
+   "ja": {
+    "summary": "ウノ、涼しい部屋から消え塩サウナで寝ているところを発見される",
+    "keywords": [
+     "塩サウナ",
+     "睡眠",
+     "昼寝"
+    ],
+    "queries": [
+     "ウノ 塩サウナ 睡眠",
+     "ウノ 塩サウナ 昼寝"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is found asleep in the salt sauna after disappearing from a cool room",
+    "keywords": [
+     "salt sauna",
+     "sleeping",
+     "nap"
+    ],
+    "queries": [
+     "Eunho salt sauna sleeping",
+     "Eunho salt sauna nap"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎從涼房消失後被發現在鹽房睡覺",
+    "keywords": [
+     "鹽房",
+     "睡覺",
+     "午睡"
+    ],
+    "queries": [
+     "銀虎 鹽房 睡覺",
+     "銀虎 鹽房 午睡"
+    ]
+   }
+  },
+  {
+   "start": 6368,
+   "ko": "은호가 대결 끝에 승리를 선언받는다",
+   "ja": {
+    "summary": "ウノ、対決後に勝利宣言される",
+    "keywords": [
+     "勝利宣言",
+     "対決の結果",
+     "勝者",
+     "ボクシング"
+    ],
+    "queries": [
+     "ウノ 勝利宣言 対決の結果",
+     "ウノ 勝利宣言 勝者"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is declared the winner of the match",
+    "keywords": [
+     "winner of the match",
+     "match result",
+     "boxing"
+    ],
+    "queries": [
+     "Eunho winner of the match match result",
+     "Eunho winner of the match boxing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎對決結束後被宣布獲勝",
+    "keywords": [
+     "獲勝",
+     "對決結果",
+     "獲勝者",
+     "拳擊"
+    ],
+    "queries": [
+     "銀虎 獲勝 對決結果",
+     "銀虎 獲勝者 對決結果"
+    ]
+   }
+  },
+  {
+   "start": 6575,
+   "ko": "플레이브 다섯 멤버가 사려고 했지만 못 샀다는 플리들의 반응을 읽는다",
+   "ja": {
+    "summary": "メンバーたち、買いたかったが買えなかったというPLLIの反応を読む",
+    "keywords": [
+     "購入できなかった",
+     "ファン反応",
+     "売り切れ"
+    ],
+    "queries": [
+     "PLAVE 購入できなかった ファン反応",
+     "PLAVE 購入できなかった 売り切れ"
+    ]
+   },
+   "en": {
+    "summary": "The members read PLLI’s reactions to being unable to buy what they wanted",
+    "keywords": [
+     "unable to buy",
+     "fan responses",
+     "sold out"
+    ],
+    "queries": [
+     "PLAVE unable to buy fan responses",
+     "PLAVE unable to buy sold out"
+    ]
+   },
+   "tw": {
+    "summary": "成員們唸出PLLI想買卻沒買到的反應",
+    "keywords": [
+     "沒買到",
+     "粉絲反應",
+     "售罄"
+    ],
+    "queries": [
+     "PLAVE 沒買到 粉絲反應",
+     "PLAVE 沒買到 售罄"
+    ]
+   }
+  },
+  {
+   "start": 6760,
+   "ko": "예준이 비리비리에서 이름을 부르는 댓글을 읽어 달라는 요청을 받는다",
+   "ja": {
+    "summary": "イェジュン、bilibiliで名前を呼ぶコメントを読んでほしいと頼まれる",
+    "keywords": [
+     "bilibili",
+     "名前を呼ぶ",
+     "名前のコメント"
+    ],
+    "queries": [
+     "イェジュン bilibili 名前を呼ぶ",
+     "イェジュン bilibili 名前のコメント"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is asked to read a bilibili comment calling his name",
+    "keywords": [
+     "bilibili",
+     "calling a name",
+     "name comment"
+    ],
+    "queries": [
+     "Yejun bilibili calling a name",
+     "Yejun bilibili name comment"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊收到要唸bilibili上喊名字留言的請求",
+    "keywords": [
+     "bilibili",
+     "喊名字",
+     "名字留言"
+    ],
+    "queries": [
+     "藝俊 bilibili 喊名字",
+     "藝俊 bilibili 名字留言"
+    ]
+   }
+  },
+  {
+   "start": 6999,
+   "ko": "플레이브 다섯 멤버가 다음 날 새벽 라디오 일정을 언급한다",
+   "ja": {
+    "summary": "メンバーたち、翌日の早朝ラジオ出演に触れる",
+    "keywords": [
+     "ラジオ出演",
+     "The 6th Summer",
+     "早朝"
+    ],
+    "queries": [
+     "PLAVE ラジオ出演 The 6th Summer",
+     "PLAVE ラジオ出演 早朝"
+    ]
+   },
+   "en": {
+    "summary": "The members mention the next morning’s early radio appearance",
+    "keywords": [
+     "radio appearance",
+     "The 6th Summer",
+     "early morning"
+    ],
+    "queries": [
+     "PLAVE radio appearance The 6th Summer",
+     "PLAVE radio appearance early morning"
+    ]
+   },
+   "tw": {
+    "summary": "成員們提到隔天凌晨的廣播行程",
+    "keywords": [
+     "廣播行程",
+     "The 6th Summer",
+     "凌晨"
+    ],
+    "queries": [
+     "PLAVE 廣播行程 The 6th Summer",
+     "PLAVE 廣播行程 凌晨"
+    ]
+   }
+  },
+  {
+   "start": 7148,
+   "ko": "플레이브 다섯 멤버가 일본 라디오에서 여섯 번째 여름이 나왔다는 소식을 듣는다",
+   "ja": {
+    "summary": "メンバーたち、日本のラジオでThe 6th Summerが流れたと知る",
+    "keywords": [
+     "日本のラジオ",
+     "The 6th Summer",
+     "ラジオ出演"
+    ],
+    "queries": [
+     "PLAVE 日本のラジオ The 6th Summer",
+     "PLAVE 日本のラジオ ラジオ出演"
+    ]
+   },
+   "en": {
+    "summary": "The members learn The 6th Summer was played on Japanese radio",
+    "keywords": [
+     "The 6th Summer",
+     "Japanese radio",
+     "radio appearance"
+    ],
+    "queries": [
+     "PLAVE The 6th Summer Japanese radio",
+     "PLAVE The 6th Summer radio appearance"
+    ]
+   },
+   "tw": {
+    "summary": "成員們得知日本廣播播放了The 6th Summer",
+    "keywords": [
+     "日本廣播",
+     "The 6th Summer",
+     "廣播行程"
+    ],
+    "queries": [
+     "PLAVE 日本廣播 The 6th Summer",
+     "PLAVE 日本廣播 廣播行程"
+    ]
+   }
+  }
+ ]
+}

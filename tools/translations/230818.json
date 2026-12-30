@@ -1,0 +1,2521 @@
+{
+ "videoId": "du31scnE0p0",
+ "date": "2023-08-18",
+ "episodes": [
+  {
+   "start": 81,
+   "ko": "예준·밤비·하민이 비가 오면 무슨 노래부터 떠오르는지 묻는다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、雨の日に最初に浮かぶ曲を聞く",
+    "keywords": [
+     "雨の日の曲",
+     "雨音",
+     "雨の日"
+    ],
+    "queries": [
+     "イェジュン 雨の日の曲 雨音",
+     "イェジュン 雨の日 雨音"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin ask which song first comes to mind on rainy days",
+    "keywords": [
+     "rainy days",
+     "rainy day song",
+     "rain sounds",
+     "rainy weather"
+    ],
+    "queries": [
+     "Yejun rainy days rain sounds",
+     "Yejun rain sounds rainy day song"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟問下雨時最先想到的歌曲",
+    "keywords": [
+     "雨天歌曲",
+     "雨聲",
+     "下雨天"
+    ],
+    "queries": [
+     "藝俊 雨天歌曲 雨聲",
+     "藝俊 雨天歌曲 下雨天"
+    ]
+   }
+  },
+  {
+   "start": 269,
+   "ko": "예준·밤비·하민이 시골 소년에서 서울 소년으로 돌아온 이동 수단을 소개한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、田舎の少年からソウルの少年に戻るどこでもドアを紹介",
+    "keywords": [
+     "どこでもドア",
+     "田舎少年",
+     "ソウル"
+    ],
+    "queries": [
+     "イェジュン どこでもドア 田舎少年",
+     "イェジュン どこでもドア ソウル"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin show the Anywhere Door used to return from country boys to Seoul boys",
+    "keywords": [
+     "Anywhere Door",
+     "Seoul boys",
+     "country boys",
+     "Seoul"
+    ],
+    "queries": [
+     "Yejun Anywhere Door Seoul boys",
+     "Yejun Anywhere Door country boys"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟介紹從鄉下少年回到首爾少年的任意門",
+    "keywords": [
+     "任意門",
+     "鄉下少年",
+     "首爾"
+    ],
+    "queries": [
+     "藝俊 任意門 鄉下少年",
+     "藝俊 任意門 首爾"
+    ]
+   }
+  },
+  {
+   "start": 388,
+   "ko": "밤비가 멤버들을 데리고 자신이 추천한 평양냉면을 먹으러 간다",
+   "ja": {
+    "summary": "バンビ、自分がおすすめした平壌冷麺をみんなで食べに行く",
+    "keywords": [
+     "平壌冷麺",
+     "冷麺の食べ方",
+     "みんなで外食"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺 冷麺の食べ方",
+     "バンビ 平壌冷麺 みんなで外食"
+    ]
+   },
+   "en": {
+    "summary": "Bamby takes the members out for his recommended Pyongyang cold noodles",
+    "keywords": [
+     "Pyongyang cold noodles",
+     "cold noodle eating",
+     "group meal"
+    ],
+    "queries": [
+     "Bamby Pyongyang cold noodles cold noodle eating",
+     "Bamby Pyongyang cold noodles group meal"
+    ]
+   },
+   "tw": {
+    "summary": "斑比帶大家去吃自己推薦的平壤冷麵",
+    "keywords": [
+     "平壤冷麵",
+     "冷麵吃法",
+     "團體聚餐"
+    ],
+    "queries": [
+     "斑比 平壤冷麵 冷麵吃法",
+     "斑比 平壤冷麵 團體聚餐"
+    ]
+   }
+  },
+  {
+   "start": 405,
+   "ko": "예준이 국물까지 가장 먼저 비웠다고 한다",
+   "ja": {
+    "summary": "イェジュン、スープまで一番に完食したと話す",
+    "keywords": [
+     "スープ",
+     "完食",
+     "平壌冷麺",
+     "冷麺の食べ方"
+    ],
+    "queries": [
+     "イェジュン スープ 完食",
+     "イェジュン スープ 平壌冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he was first to finish even the broth",
+    "keywords": [
+     "broth",
+     "Pyongyang cold noodles",
+     "cold noodle eating"
+    ],
+    "queries": [
+     "Yejun broth Pyongyang cold noodles",
+     "Yejun broth cold noodle eating"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己最快連湯都喝光，整碗吃完",
+    "keywords": [
+     "湯",
+     "整碗吃完",
+     "平壤冷麵",
+     "冷麵吃法"
+    ],
+    "queries": [
+     "藝俊 湯 整碗吃完",
+     "藝俊 湯 平壤冷麵"
+    ]
+   }
+  },
+  {
+   "start": 447,
+   "ko": "하민이 처음에는 무슨 맛인지 잘 모르겠고 보통 냉면이 더 맛있는 것 같았다고 한다",
+   "ja": {
+    "summary": "ハミン、初めは味がよく分からず普通の冷麺のほうがおいしいと思ったと話す",
+    "keywords": [
+     "冷麺",
+     "平壌冷麺",
+     "冷麺の食べ方",
+     "咸興冷麺",
+     "初めて食べた味"
+    ],
+    "queries": [
+     "ハミン 冷麺の食べ方 平壌冷麺",
+     "ハミン 平壌冷麺 咸興冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he initially preferred ordinary cold noodles to the unfamiliar Pyongyang cold noodles",
+    "keywords": [
+     "cold noodles",
+     "Pyongyang cold noodles",
+     "cold noodle eating",
+     "Hamhung cold noodles",
+     "first taste"
+    ],
+    "queries": [
+     "Hamin cold noodles cold noodle eating",
+     "Hamin cold noodle eating Pyongyang cold noodles"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說第一次吃平壤冷麵沒吃懂，覺得一般冷麵比較好吃",
+    "keywords": [
+     "平壤冷麵",
+     "冷麵吃法",
+     "咸興冷麵",
+     "初次口味"
+    ],
+    "queries": [
+     "河玟 平壤冷麵 冷麵吃法",
+     "河玟 平壤冷麵 咸興冷麵"
+    ]
+   }
+  },
+  {
+   "start": 460,
+   "ko": "하민이 노아에게 고무 씹는 것처럼 너무 맛없게 먹는다는 말을 듣는다",
+   "ja": {
+    "summary": "ハミン、ノアにゴムをかむように冷麺をまずそうに食べると言われる",
+    "keywords": [
+     "ゴム",
+     "平壌冷麺",
+     "冷麺の食べ方"
+    ],
+    "queries": [
+     "ハミン ゴム 平壌冷麺",
+     "ハミン ゴム 冷麺の食べ方"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is teased by Noah for eating cold noodles as if chewing rubber",
+    "keywords": [
+     "rubber",
+     "Pyongyang cold noodles",
+     "cold noodle eating"
+    ],
+    "queries": [
+     "Hamin rubber Pyongyang cold noodles",
+     "Hamin rubber cold noodle eating"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被諾亞虧吃冷麵像在嚼橡膠",
+    "keywords": [
+     "嚼橡膠",
+     "平壤冷麵",
+     "冷麵吃法"
+    ],
+    "queries": [
+     "河玟 嚼橡膠 平壤冷麵",
+     "河玟 嚼橡膠 冷麵吃法"
+    ]
+   }
+  },
+  {
+   "start": 474,
+   "ko": "밤비가 평양냉면을 먹을 때 겨자와 식초는 쳐다보지도 말고 면도 자르지 말라고 한다",
+   "ja": {
+    "summary": "バンビ、平壌冷麺にはからしも酢も見向きせず麺も切らないようにと言う",
+    "keywords": [
+     "平壌冷麺",
+     "からし",
+     "酢",
+     "冷麺の食べ方"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺 からし",
+     "バンビ 平壌冷麺 酢"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says not to touch mustard or vinegar or cut the cold noodles",
+    "keywords": [
+     "mustard",
+     "vinegar",
+     "cold noodles",
+     "Pyongyang cold noodles",
+     "cold noodle eating"
+    ],
+    "queries": [
+     "Bamby mustard vinegar",
+     "Bamby mustard cold noodles"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說吃平壤冷麵連芥末和醋都別看，也別剪麵",
+    "keywords": [
+     "平壤冷麵",
+     "芥末",
+     "醋",
+     "冷麵吃法"
+    ],
+    "queries": [
+     "斑比 平壤冷麵 芥末",
+     "斑比 平壤冷麵 醋"
+    ]
+   }
+  },
+  {
+   "start": 681,
+   "ko": "예준·밤비·하민이 하이라이트 메들리가 인기 급상승 동영상 15위에 오른 것을 확인한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、ハイライトメドレーが急上昇15位に入ったことを確認",
+    "keywords": [
+     "ハイライトメドレー",
+     "急上昇15位",
+     "ティーザー"
+    ],
+    "queries": [
+     "イェジュン ハイライトメドレー 急上昇15位",
+     "イェジュン ハイライトメドレー ティーザー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin check that the highlight medley reached trending number 15",
+    "keywords": [
+     "highlight medley",
+     "trending number 15",
+     "teaser"
+    ],
+    "queries": [
+     "Yejun highlight medley trending number 15",
+     "Yejun highlight medley teaser"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟確認精華組曲登上發燒影片第15名",
+    "keywords": [
+     "精華組曲",
+     "發燒影片第15名",
+     "預告影片"
+    ],
+    "queries": [
+     "藝俊 精華組曲 發燒影片第15名",
+     "藝俊 精華組曲 預告影片"
+    ]
+   }
+  },
+  {
+   "start": 694,
+   "ko": "예준·밤비·하민이 하라메가 무슨 뜻인지 처음부터 알았는지 서로 묻는다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、ハラメの意味を最初から知っていたか聞き合う",
+    "keywords": [
+     "ハラメ",
+     "ハイライトメドレー",
+     "ティーザー"
+    ],
+    "queries": [
+     "イェジュン ハラメ ハイライトメドレー",
+     "イェジュン ハラメ ティーザー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin ask whether they knew Harame meant highlight medley",
+    "keywords": [
+     "Harame",
+     "highlight medley",
+     "teaser"
+    ],
+    "queries": [
+     "Yejun Harame highlight medley",
+     "Yejun Harame teaser"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟互問是否一開始就懂Harame是精華組曲簡稱",
+    "keywords": [
+     "Harame",
+     "精華組曲簡稱",
+     "精華組曲",
+     "預告影片"
+    ],
+    "queries": [
+     "藝俊 Harame 精華組曲簡稱",
+     "藝俊 Harame 精華組曲"
+    ]
+   }
+  },
+  {
+   "start": 863,
+   "ko": "하민이 베이스를 치는 장면이 특히 기억에 남는다는 말을 듣는다",
+   "ja": {
+    "summary": "ハミン、ベースを弾く場面が特に印象に残ったと言われる",
+    "keywords": [
+     "ベース",
+     "ハイライトメドレー",
+     "ティーザー"
+    ],
+    "queries": [
+     "ハミン ベース ハイライトメドレー",
+     "ハミン ベース ティーザー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin hears that his bass guitar scene was particularly memorable",
+    "keywords": [
+     "bass guitar",
+     "highlight medley",
+     "teaser"
+    ],
+    "queries": [
+     "Hamin bass guitar highlight medley",
+     "Hamin bass guitar teaser"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被說彈貝斯的畫面印象最深",
+    "keywords": [
+     "彈貝斯",
+     "精華組曲",
+     "預告影片"
+    ],
+    "queries": [
+     "河玟 彈貝斯 精華組曲",
+     "河玟 彈貝斯 預告影片"
+    ]
+   }
+  },
+  {
+   "start": 1002,
+   "ko": "예준·밤비·하민이 손으로는 잘 쓰지만 컴퓨터 마우스로 쓰는 건 어렵다고 한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、手書きは得意でもマウスで書くのは難しいと話す",
+    "keywords": [
+     "手書き",
+     "マウス",
+     "手書き文字",
+     "パソコン"
+    ],
+    "queries": [
+     "イェジュン 手書き マウス",
+     "イェジュン 手書き文字 マウス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin say handwriting with a computer mouse is difficult",
+    "keywords": [
+     "handwriting",
+     "mouse",
+     "handwritten letters",
+     "computer"
+    ],
+    "queries": [
+     "Yejun handwriting mouse",
+     "Yejun handwriting handwritten letters"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟說手寫字沒問題，但用滑鼠寫很難",
+    "keywords": [
+     "手寫字",
+     "滑鼠",
+     "手寫字體",
+     "電腦"
+    ],
+    "queries": [
+     "藝俊 手寫字 滑鼠",
+     "藝俊 手寫字體 滑鼠"
+    ]
+   }
+  },
+  {
+   "start": 1205,
+   "ko": "하민이 형들도 실력이 많이 늘었다고 평한다",
+   "ja": {
+    "summary": "ハミン、兄たちのダンスもかなり上達したと評価",
+    "keywords": [
+     "ダンス実力",
+     "グルーヴ",
+     "ダンスの成長"
+    ],
+    "queries": [
+     "ハミン ダンス実力 グルーヴ",
+     "ハミン ダンス実力 ダンスの成長"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says the older members have improved their dancing a lot",
+    "keywords": [
+     "dance skills",
+     "groove",
+     "dance improvement"
+    ],
+    "queries": [
+     "Hamin dance skills groove",
+     "Hamin dance skills dance improvement"
+    ]
+   },
+   "tw": {
+    "summary": "河玟稱讚哥哥們的舞蹈進步很多",
+    "keywords": [
+     "舞蹈實力",
+     "律動",
+     "舞蹈進步"
+    ],
+    "queries": [
+     "河玟 舞蹈實力 律動",
+     "河玟 舞蹈實力 舞蹈進步"
+    ]
+   }
+  },
+  {
+   "start": 1403,
+   "ko": "예준·밤비·하민이 아직도 혼자 다닐 때 신곡을 듣는다며 먼저 들어서 미안하다고 한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、一人で出歩く時も新曲The 6th Summerを聴いていると先に聴いたことを謝る",
+    "keywords": [
+     "The 6th Summer",
+     "新曲先行試聴",
+     "一人で聴く"
+    ],
+    "queries": [
+     "イェジュン The 6th Summer 新曲先行試聴",
+     "イェジュン The 6th Summer 一人で聴く"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin say they still listen to The 6th Summer when alone and apologize for hearing it early",
+    "keywords": [
+     "The 6th Summer",
+     "new song preview",
+     "listening alone"
+    ],
+    "queries": [
+     "Yejun The 6th Summer new song preview",
+     "Yejun The 6th Summer listening alone"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟說獨自外出時仍會聽新歌The 6th Summer，為搶先聽到道歉",
+    "keywords": [
+     "The 6th Summer",
+     "新歌試聽",
+     "獨自聽歌"
+    ],
+    "queries": [
+     "藝俊 The 6th Summer 新歌試聽",
+     "藝俊 The 6th Summer 獨自聽歌"
+    ]
+   }
+  },
+  {
+   "start": 1517,
+   "ko": "밤비가 금쪽이라는 단어에서 나온 밤쪽이라는 별명이 잘 어울린다는 말을 듣는다",
+   "ja": {
+    "summary": "バンビ、金の子に由来するバムチョギというあだ名が似合うと言われる",
+    "keywords": [
+     "金の子",
+     "韓国語のあだ名",
+     "あだ名が似合う"
+    ],
+    "queries": [
+     "バンビ 金の子 韓国語のあだ名",
+     "バンビ 金の子 あだ名が似合う"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is told the nickname Bamjjogi, a play on Geumjjogi (a precious but challenging child), suits him",
+    "keywords": [
+     "Geumjjogi",
+     "Korean nickname",
+     "fitting nickname"
+    ],
+    "queries": [
+     "Bamby Geumjjogi Korean nickname",
+     "Bamby Geumjjogi fitting nickname"
+    ]
+   },
+   "tw": {
+    "summary": "斑比被說源於韓語Geumjjogi（寶貝孩子）的綽號Bamjjogi很適合他",
+    "keywords": [
+     "Geumjjogi",
+     "金貴寶貝",
+     "韓語綽號",
+     "綽號很適合"
+    ],
+    "queries": [
+     "斑比 Geumjjogi 金貴寶貝",
+     "斑比 Geumjjogi 韓語綽號"
+    ]
+   }
+  },
+  {
+   "start": 1642,
+   "ko": "예준·밤비·하민이 여섯 번째 여름의 6 다음은 정국의 Seven이라며 연결고리를 찾는다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、The 6th Summerの6の次はジョングクのSevenとつなげる",
+    "keywords": [
+     "The 6th Summer",
+     "Seven",
+     "新曲先行試聴"
+    ],
+    "queries": [
+     "イェジュン The 6th Summer Seven",
+     "イェジュン The 6th Summer 新曲先行試聴"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin connect the six in The 6th Summer to Jungkook’s Seven",
+    "keywords": [
+     "The 6th Summer",
+     "Seven",
+     "new song preview"
+    ],
+    "queries": [
+     "Yejun The 6th Summer Seven",
+     "Yejun The 6th Summer new song preview"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟把The 6th Summer的6接到柾國的Seven",
+    "keywords": [
+     "The 6th Summer",
+     "Seven",
+     "新歌試聽"
+    ],
+    "queries": [
+     "藝俊 The 6th Summer Seven",
+     "藝俊 The 6th Summer 新歌試聽"
+    ]
+   }
+  },
+  {
+   "start": 1721,
+   "ko": "예준·밤비·하민이 KCON LA 부스가 오전 10시에 열린다고 안내한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、KCON LAのブースは午前10時からと案内",
+    "keywords": [
+     "KCON LA",
+     "午前10時",
+     "イベントブース"
+    ],
+    "queries": [
+     "イェジュン KCON LA 午前10時",
+     "イェジュン KCON LA イベントブース"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin announce that the KCON LA booth opens at 10 AM",
+    "keywords": [
+     "KCON LA booth",
+     "10 AM",
+     "KCON LA",
+     "event booth"
+    ],
+    "queries": [
+     "Yejun KCON LA booth 10 AM",
+     "Yejun KCON LA 10 AM"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟公告KCON LA攤位早上10點開放",
+    "keywords": [
+     "KCON LA攤位",
+     "10點",
+     "KCON LA",
+     "活動攤位"
+    ],
+    "queries": [
+     "藝俊 KCON LA攤位 10點",
+     "藝俊 KCON LA 10點"
+    ]
+   }
+  },
+  {
+   "start": 1842,
+   "ko": "예준·밤비·하민이 조금 전 입었던 옷이 마음에 들었다고 말한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、少し前に着ていた衣装が気に入ったと話す",
+    "keywords": [
+     "衣装",
+     "衣装レビュー",
+     "服の好み"
+    ],
+    "queries": [
+     "イェジュン 衣装 服の好み",
+     "イェジュン 服の好み 衣装レビュー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin say they liked the outfits worn a little earlier",
+    "keywords": [
+     "outfits",
+     "outfit review",
+     "clothing preferences"
+    ],
+    "queries": [
+     "Yejun outfits outfit review",
+     "Yejun outfits clothing preferences"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟說很喜歡剛才穿的服裝",
+    "keywords": [
+     "服裝",
+     "服裝回顧",
+     "穿搭喜好"
+    ],
+    "queries": [
+     "藝俊 服裝 穿搭喜好",
+     "藝俊 穿搭喜好 服裝回顧"
+    ]
+   }
+  },
+  {
+   "start": 1984,
+   "ko": "노아와 예준이 노아와 연애하고 예준과 결혼한다는 선택지에 등장한다",
+   "ja": {
+    "summary": "ノアとイェジュン、ノアと恋愛してイェジュンと結婚するという恋愛と結婚の選択肢に登場",
+    "keywords": [
+     "恋愛と結婚",
+     "二択",
+     "結婚相手",
+     "恋人"
+    ],
+    "queries": [
+     "ノア 恋愛と結婚 二択",
+     "ノア 恋愛と結婚 結婚相手"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Yejun come up in the choice of dating Noah and marrying Yejun",
+    "keywords": [
+     "dating versus marriage",
+     "two choices",
+     "marriage partner",
+     "dating partner"
+    ],
+    "queries": [
+     "Noah dating versus marriage two choices",
+     "Noah dating versus marriage marriage partner"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和藝俊出現在和諾亞交往、和藝俊結婚的戀愛與婚姻選項中",
+    "keywords": [
+     "戀愛與婚姻",
+     "二選一",
+     "結婚對象",
+     "交往對象"
+    ],
+    "queries": [
+     "諾亞 戀愛與婚姻 二選一",
+     "諾亞 戀愛與婚姻 結婚對象"
+    ]
+   }
+  },
+  {
+   "start": 2100,
+   "ko": "예준·밤비·하민이 노아와 연애하고 예준과 결혼한다는 선택지를 다시 이야기한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、ノアと恋愛しイェジュンと結婚する選択肢を再び話す",
+    "keywords": [
+     "恋愛",
+     "結婚",
+     "恋愛と結婚",
+     "二択"
+    ],
+    "queries": [
+     "イェジュン 恋愛 結婚",
+     "イェジュン 恋愛 二択"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin revisit the choice of dating Noah and marrying Yejun",
+    "keywords": [
+     "dating",
+     "marrying",
+     "dating versus marriage",
+     "two choices"
+    ],
+    "queries": [
+     "Yejun dating marrying",
+     "Yejun dating versus marriage marrying"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟再次聊到和諾亞交往、和藝俊結婚的選項",
+    "keywords": [
+     "交往",
+     "結婚",
+     "戀愛與婚姻",
+     "二選一"
+    ],
+    "queries": [
+     "藝俊 交往 結婚",
+     "藝俊 交往 戀愛與婚姻"
+    ]
+   }
+  },
+  {
+   "start": 2204,
+   "ko": "밤비가 어떻게 이런 사람이 있느냐며 신기해하는 반응을 얻는다",
+   "ja": {
+    "summary": "バンビ、こんな人がいるのかと不思議がられる",
+    "keywords": [
+     "不思議がられる",
+     "意外な反応",
+     "愛らしさ",
+     "こんな人がいる"
+    ],
+    "queries": [
+     "バンビ 不思議がられる 意外な反応",
+     "バンビ 不思議がられる 愛らしさ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gets an amazed reaction of how someone like him exists",
+    "keywords": [
+     "amazed reaction",
+     "cuteness",
+     "how can someone exist"
+    ],
+    "queries": [
+     "Bamby amazed reaction cuteness",
+     "Bamby amazed reaction how can someone exist"
+    ]
+   },
+   "tw": {
+    "summary": "斑比讓人驚嘆怎麼會有這麼神奇的人",
+    "keywords": [
+     "神奇的人",
+     "驚奇反應",
+     "可愛模樣",
+     "怎麼會有這種人"
+    ],
+    "queries": [
+     "斑比 神奇的人 驚奇反應",
+     "斑比 神奇的人 可愛模樣"
+    ]
+   }
+  },
+  {
+   "start": 2473,
+   "ko": "은호가 이 동작은 은호가 못 한다는 도발의 대상이 된다",
+   "ja": {
+    "summary": "ウノ、このダンス動作はできないはずだと挑発される",
+    "keywords": [
+     "ダンス動作",
+     "ダンス実力",
+     "グルーヴ"
+    ],
+    "queries": [
+     "ウノ ダンス動作 ダンス実力",
+     "ウノ ダンス動作 グルーヴ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is challenged that he cannot do this dance move",
+    "keywords": [
+     "dance move",
+     "dance skills",
+     "groove"
+    ],
+    "queries": [
+     "Eunho dance move dance skills",
+     "Eunho dance move groove"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被挑釁說做不到這個舞蹈動作",
+    "keywords": [
+     "舞蹈動作",
+     "舞蹈實力",
+     "律動"
+    ],
+    "queries": [
+     "銀虎 舞蹈動作 舞蹈實力",
+     "銀虎 舞蹈動作 律動"
+    ]
+   }
+  },
+  {
+   "start": 2534,
+   "ko": "예준이 입만 벌리면 그루브가 나온다며 1등 4위로 불린다",
+   "ja": {
+    "summary": "イェジュン、口を開くだけでグルーヴが出ると1位の4位と呼ばれる",
+    "keywords": [
+     "グルーヴ",
+     "1位の4位",
+     "ダンス実力"
+    ],
+    "queries": [
+     "イェジュン グルーヴ 1位の4位",
+     "イェジュン グルーヴ ダンス実力"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is called first-place fourth because opening his mouth gives him groove",
+    "keywords": [
+     "first-place fourth",
+     "groove",
+     "dance skills"
+    ],
+    "queries": [
+     "Yejun first-place fourth groove",
+     "Yejun first-place fourth dance skills"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被稱為第一名第四名，只要張嘴就有律動",
+    "keywords": [
+     "第一名第四名",
+     "張嘴",
+     "舞蹈實力",
+     "律動"
+    ],
+    "queries": [
+     "藝俊 第一名第四名 張嘴",
+     "藝俊 第一名第四名 舞蹈實力"
+    ]
+   }
+  },
+  {
+   "start": 2643,
+   "ko": "예준·밤비·하민이 조금 있다가 직접 증명해 보이겠다고 예고한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、少し後で実際に実力を証明すると予告",
+    "keywords": [
+     "実力を証明",
+     "ダンス実力",
+     "グルーヴ"
+    ],
+    "queries": [
+     "イェジュン 実力を証明 ダンス実力",
+     "イェジュン 実力を証明 グルーヴ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin promise to prove their skills a little later",
+    "keywords": [
+     "prove their skills",
+     "dance skills",
+     "groove"
+    ],
+    "queries": [
+     "Yejun prove their skills dance skills",
+     "Yejun prove their skills groove"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟預告等一下會親自證明實力",
+    "keywords": [
+     "證明實力",
+     "舞蹈實力",
+     "律動"
+    ],
+    "queries": [
+     "藝俊 證明實力 舞蹈實力",
+     "藝俊 證明實力 律動"
+    ]
+   }
+  },
+  {
+   "start": 2805,
+   "ko": "예준·밤비·하민이 목이 일자로 길다는 말에서 황새 게임으로 넘어간다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、首が真っすぐ長いという話からコウノトリゲームへ移る",
+    "keywords": [
+     "コウノトリゲーム",
+     "距離記録",
+     "長い首"
+    ],
+    "queries": [
+     "イェジュン コウノトリゲーム 距離記録",
+     "イェジュン コウノトリゲーム 長い首"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin move from talking about a long straight neck to the stork game",
+    "keywords": [
+     "long straight neck",
+     "long neck"
+    ],
+    "queries": [
+     "Yejun long straight neck stork game",
+     "Yejun long straight neck distance record"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟從脖子筆直又長聊到鸛鳥遊戲",
+    "keywords": [
+     "脖子筆直又長",
+     "長脖子"
+    ],
+    "queries": [
+     "藝俊 脖子筆直又長 鸛鳥遊戲",
+     "藝俊 脖子筆直又長 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 2915,
+   "ko": "하민이 첫 판을 연습으로 해 달라고 하다 방향키도 모른다고 놀림받는다",
+   "ja": {
+    "summary": "ハミン、初戦を練習にしてほしいと頼み方向キーも知らないとからかわれる",
+    "keywords": [
+     "方向キー",
+     "コウノトリゲーム",
+     "距離記録"
+    ],
+    "queries": [
+     "ハミン 方向キー コウノトリゲーム",
+     "ハミン 方向キー 距離記録"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks for a practice round and is teased for not knowing the arrow keys",
+    "keywords": [
+     "arrow keys",
+     "stork game",
+     "distance record"
+    ],
+    "queries": [
+     "Hamin arrow keys stork game",
+     "Hamin arrow keys distance record"
+    ]
+   },
+   "tw": {
+    "summary": "河玟請求第一輪算練習，卻被虧連方向鍵都不知道",
+    "keywords": [
+     "方向鍵",
+     "鸛鳥遊戲",
+     "距離紀錄"
+    ],
+    "queries": [
+     "河玟 方向鍵 鸛鳥遊戲",
+     "河玟 方向鍵 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 3069,
+   "ko": "하민이 황새 게임 110m 기록의 주인공으로 언급된다",
+   "ja": {
+    "summary": "ハミン、コウノトリゲームの110m記録を持つと話題になる",
+    "keywords": [
+     "コウノトリゲーム",
+     "110m",
+     "距離記録"
+    ],
+    "queries": [
+     "ハミン コウノトリゲーム 110m",
+     "ハミン コウノトリゲーム 距離記録"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is credited with a 110-meter record in the stork game",
+    "keywords": [
+     "110-meter",
+     "stork game",
+     "distance record"
+    ],
+    "queries": [
+     "Hamin 110-meter stork game",
+     "Hamin 110-meter distance record"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被提到是鸛鳥遊戲110公尺紀錄保持者",
+    "keywords": [
+     "鸛鳥遊戲110公尺",
+     "鸛鳥遊戲",
+     "距離紀錄"
+    ],
+    "queries": [
+     "河玟 鸛鳥遊戲110公尺 距離紀錄",
+     "河玟 距離紀錄 鸛鳥遊戲"
+    ]
+   }
+  },
+  {
+   "start": 3187,
+   "ko": "밤비가 게임을 하다가 평양냉면만 먹었다는 놀림을 받는다",
+   "ja": {
+    "summary": "バンビ、ゲーム中に平壌冷麺ばかり食べたとからかわれる",
+    "keywords": [
+     "平壌冷麺",
+     "コウノトリゲーム",
+     "距離記録"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺 コウノトリゲーム",
+     "バンビ 平壌冷麺 距離記録"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is teased for just eating Pyongyang cold noodles during the game",
+    "keywords": [
+     "Pyongyang cold noodles",
+     "stork game",
+     "distance record"
+    ],
+    "queries": [
+     "Bamby Pyongyang cold noodles stork game",
+     "Bamby Pyongyang cold noodles distance record"
+    ]
+   },
+   "tw": {
+    "summary": "斑比玩遊戲時被虧只吃了平壤冷麵",
+    "keywords": [
+     "平壤冷麵",
+     "鸛鳥遊戲",
+     "距離紀錄"
+    ],
+    "queries": [
+     "斑比 平壤冷麵 鸛鳥遊戲",
+     "斑比 平壤冷麵 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 3293,
+   "ko": "예준·밤비·하민이 블래스트 대 플레이브 구도를 제안한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、VLAST対PLAVEの対決を提案",
+    "keywords": [
+     "VLAST対PLAVE",
+     "コウノトリゲーム",
+     "距離記録"
+    ],
+    "queries": [
+     "イェジュン VLAST対PLAVE コウノトリゲーム",
+     "イェジュン VLAST対PLAVE 距離記録"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin suggest a VLAST versus PLAVE match",
+    "keywords": [
+     "VLAST versus PLAVE",
+     "stork game",
+     "distance record"
+    ],
+    "queries": [
+     "Yejun VLAST versus PLAVE stork game",
+     "Yejun VLAST versus PLAVE distance record"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟提議VLAST對戰PLAVE",
+    "keywords": [
+     "VLAST對戰PLAVE",
+     "鸛鳥遊戲",
+     "距離紀錄"
+    ],
+    "queries": [
+     "藝俊 VLAST對戰PLAVE 鸛鳥遊戲",
+     "藝俊 VLAST對戰PLAVE 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 3441,
+   "ko": "밤비가 키보드로 63m쯤 갔던 기록을 다시 평가받는다",
+   "ja": {
+    "summary": "バンビ、キーボードで約63m進んだ記録を改めて評価される",
+    "keywords": [
+     "キーボード",
+     "63m"
+    ],
+    "queries": [
+     "バンビ キーボード 63m",
+     "バンビ キーボード"
+    ]
+   },
+   "en": {
+    "summary": "Bamby has his roughly 63-meter keyboard record reassessed",
+    "keywords": [
+     "63-meter",
+     "keyboard"
+    ],
+    "queries": [
+     "Bamby 63-meter keyboard",
+     "Bamby 63-meter"
+    ]
+   },
+   "tw": {
+    "summary": "斑比用鍵盤走約63公尺的紀錄再次被評價",
+    "keywords": [
+     "鍵盤",
+     "63公尺"
+    ],
+    "queries": [
+     "斑比 鍵盤 63公尺",
+     "斑比 鍵盤"
+    ]
+   }
+  },
+  {
+   "start": 3465,
+   "ko": "예준과 하민이 6m와 110m 기록을 두고 실제로 보여 준 거리와 평소 실력이 다르다며 실랑이한다",
+   "ja": {
+    "summary": "イェジュンとハミン、6mと110mの記録をめぐり実際の距離と普段の実力が違うと言い合う",
+    "keywords": [
+     "6m",
+     "110m"
+    ],
+    "queries": [
+     "イェジュン 6m 110m",
+     "イェジュン 6m"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin argue over the difference between their 6-meter and 110-meter records and actual skill",
+    "keywords": [
+     "6-meter",
+     "110-meter"
+    ],
+    "queries": [
+     "Yejun 6-meter 110-meter",
+     "Yejun 6-meter"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟為6公尺與110公尺爭論實際表現和平常實力不同",
+    "keywords": [
+     "6公尺",
+     "110公尺"
+    ],
+    "queries": [
+     "藝俊 6公尺 110公尺",
+     "藝俊 6公尺"
+    ]
+   }
+  },
+  {
+   "start": 3654,
+   "ko": "예준·밤비·하민이 최고 기록 대신 30m를 먼저 넘는 사람을 1등으로 하자고 한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、最高記録ではなく先に30mを超えた人を1位にしようと提案",
+    "keywords": [
+     "30m",
+     "コウノトリゲーム",
+     "距離記録"
+    ],
+    "queries": [
+     "イェジュン 30m コウノトリゲーム",
+     "イェジュン 30m 距離記録"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin suggest the first to exceed 30 meters wins rather than going for the record",
+    "keywords": [
+     "30 meters",
+     "stork game",
+     "distance record"
+    ],
+    "queries": [
+     "Yejun 30 meters stork game",
+     "Yejun 30 meters distance record"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟提議不拚最高紀錄，先超過30公尺就是第一名",
+    "keywords": [
+     "30公尺",
+     "鸛鳥遊戲",
+     "距離紀錄"
+    ],
+    "queries": [
+     "藝俊 30公尺 鸛鳥遊戲",
+     "藝俊 30公尺 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 3778,
+   "ko": "예준·밤비·하민이 셋이 같이 30m를 채우자는 제안까지 나온다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、3人合計で30mを達成しようという案まで出る",
+    "keywords": [
+     "30m",
+     "コウノトリゲーム",
+     "距離記録"
+    ],
+    "queries": [
+     "イェジュン 30m コウノトリゲーム",
+     "イェジュン 30m 距離記録"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin even suggest reaching 30 meters combined as a team of three",
+    "keywords": [
+     "30 meters combined",
+     "stork game",
+     "distance record"
+    ],
+    "queries": [
+     "Yejun 30 meters combined stork game",
+     "Yejun 30 meters combined distance record"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟甚至提議三人合計30公尺就好",
+    "keywords": [
+     "合計30公尺",
+     "鸛鳥遊戲",
+     "距離紀錄"
+    ],
+    "queries": [
+     "藝俊 合計30公尺 鸛鳥遊戲",
+     "藝俊 合計30公尺 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 3914,
+   "ko": "예준·밤비·하민이 18m라는 외침이 욕처럼 들려 되묻는다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、18mという叫びが悪口に聞こえて聞き返す",
+    "keywords": [
+     "18m",
+     "コウノトリゲーム",
+     "距離記録"
+    ],
+    "queries": [
+     "イェジュン 18m コウノトリゲーム",
+     "イェジュン 18m 距離記録"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin ask again because shouting 18 meters sounds like a swear word in Korean",
+    "keywords": [
+     "18 meters",
+     "stork game",
+     "distance record"
+    ],
+    "queries": [
+     "Yejun 18 meters stork game",
+     "Yejun 18 meters distance record"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟因為喊18公尺的韓語發音像髒話而反問",
+    "keywords": [
+     "18公尺",
+     "鸛鳥遊戲",
+     "距離紀錄"
+    ],
+    "queries": [
+     "藝俊 18公尺 鸛鳥遊戲",
+     "藝俊 18公尺 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 3952,
+   "ko": "하민이 예준이 110m를 못 믿겠다고 하자 형은 6m라고 반박한다",
+   "ja": {
+    "summary": "ハミン、イェジュンが110mを疑うと兄は6mだと反論",
+    "keywords": [
+     "6m",
+     "コウノトリゲーム",
+     "距離記録"
+    ],
+    "queries": [
+     "ハミン 6m コウノトリゲーム",
+     "ハミン 6m 距離記録"
+    ]
+   },
+   "en": {
+    "summary": "Hamin counters Yejun’s doubts about 110 meters by reminding him of his 6 meters",
+    "keywords": [
+     "110 meters",
+     "6 meters"
+    ],
+    "queries": [
+     "Hamin 110 meters 6 meters",
+     "Hamin 110 meters"
+    ]
+   },
+   "tw": {
+    "summary": "河玟藝俊不信110公尺時反駁哥哥只有6公尺",
+    "keywords": [
+     "6公尺",
+     "鸛鳥遊戲",
+     "距離紀錄"
+    ],
+    "queries": [
+     "河玟 6公尺 鸛鳥遊戲",
+     "河玟 6公尺 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 4012,
+   "ko": "예준·밤비·하민이 뚝스까지 게임에 빠지자 2m만 가고 그만하라고 한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、スタッフ（トゥクス）までゲームに夢中になり2mでやめろと言う",
+    "keywords": [
+     "スタッフ（トゥクス）",
+     "2m",
+     "トゥクス"
+    ],
+    "queries": [
+     "イェジュン スタッフ（トゥクス） 2m",
+     "イェジュン スタッフ（トゥクス）"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin tell the staff (Dduks) to stop after 2 meters when they get absorbed in the game",
+    "keywords": [
+     "staff (Dduks)",
+     "2 meters",
+     "Dduks"
+    ],
+    "queries": [
+     "Yejun staff (Dduks) 2 meters",
+     "Yejun staff (Dduks)"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟提到連工作人員Dduks都玩入迷，叫他走2公尺就停",
+    "keywords": [
+     "2公尺",
+     "Dduks"
+    ],
+    "queries": [
+     "藝俊 2公尺 鸛鳥遊戲",
+     "藝俊 2公尺 距離紀錄"
+    ]
+   }
+  },
+  {
+   "start": 4068,
+   "ko": "예준이 하루 만에 노래가 확 바뀌지는 않는다며 원 포인트 레슨을 시작한다",
+   "ja": {
+    "summary": "イェジュン、1日で歌が変わるわけではないとワンポイントレッスンを開始",
+    "keywords": [
+     "ワンポイントレッスン",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン ワンポイントレッスン ボーカルレッスン",
+     "イェジュン ワンポイントレッスン キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun starts a one-point vocal lesson, saying singing will not change in a day",
+    "keywords": [
+     "one-point vocal lesson",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun one-point vocal lesson Kim Bumsoo I Miss You",
+     "Yejun Kim Bumsoo I Miss You vocal lesson"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊開始重點歌唱教學，說唱功不會一天就改變",
+    "keywords": [
+     "重點歌唱教學",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 重點歌唱教學 金範秀想你",
+     "藝俊 金範秀想你 歌唱教學"
+    ]
+   }
+  },
+  {
+   "start": 4128,
+   "ko": "예준이 첫 수업 곡으로 김범수의 보고 싶다 1절을 고른다",
+   "ja": {
+    "summary": "イェジュン、最初の課題曲にキム・ボムスの会いたいの1番を選ぶ",
+    "keywords": [
+     "会いたい",
+     "1番"
+    ],
+    "queries": [
+     "イェジュン 会いたい 1番",
+     "イェジュン 会いたい"
+    ]
+   },
+   "en": {
+    "summary": "Yejun chooses verse one of Kim Bumsoo’s I Miss You for the first vocal lesson",
+    "keywords": [
+     "I Miss You",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun I Miss You vocal lesson",
+     "Yejun Kim Bumsoo I Miss You vocal lesson"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊選金範秀的想你第一段作第一首歌唱教材",
+    "keywords": [
+     "想你",
+     "歌唱教材"
+    ],
+    "queries": [
+     "藝俊 想你 歌唱教材",
+     "藝俊 想你"
+    ]
+   }
+  },
+  {
+   "start": 4370,
+   "ko": "하민이 첫 시범을 마치고 예준에게 일단 너무 잘한다는 말을 듣는다",
+   "ja": {
+    "summary": "ハミン、初めて歌い終えイェジュンにとても上手だと歌唱評価を受ける",
+    "keywords": [
+     "歌唱評価",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "ハミン 歌唱評価 ボーカルレッスン",
+     "ハミン 歌唱評価 キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Hamin receives vocal praise from Yejun after his first demonstration",
+    "keywords": [
+     "vocal praise",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Hamin vocal praise vocal lesson",
+     "Hamin vocal praise Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "河玟第一次示範完就得到藝俊的歌唱稱讚",
+    "keywords": [
+     "歌唱稱讚",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "河玟 歌唱稱讚 歌唱教學",
+     "河玟 歌唱稱讚 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 4410,
+   "ko": "예준이 말에 음을 붙여 전달하는 게 노래라며 먼저 음정과 박자를 지키자고 한다",
+   "ja": {
+    "summary": "イェジュン、言葉に音を付けて伝えるのが歌なのでまず音程とリズムを守ろうと言う",
+    "keywords": [
+     "音程",
+     "リズム"
+    ],
+    "queries": [
+     "イェジュン 音程 リズム",
+     "イェジュン 音程"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says singing conveys words through notes, so start with pitch and rhythm",
+    "keywords": [
+     "pitch",
+     "rhythm"
+    ],
+    "queries": [
+     "Yejun pitch rhythm",
+     "Yejun pitch"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說唱歌是用音符傳遞語言，先顧好音準和節奏",
+    "keywords": [
+     "音準",
+     "節奏"
+    ],
+    "queries": [
+     "藝俊 音準 節奏",
+     "藝俊 音準"
+    ]
+   }
+  },
+  {
+   "start": 4552,
+   "ko": "예준이 하민이 음을 끌어 올리는 지점이 조금 느리니 더 빨리 시작해 보라고 한다",
+   "ja": {
+    "summary": "イェジュン、ハミンの音をしゃくり上げるタイミングが遅いので早く始めようと助言",
+    "keywords": [
+     "音をしゃくり上げる",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 音をしゃくり上げる ボーカルレッスン",
+     "イェジュン 音をしゃくり上げる キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells Hamin to start the pitch bend earlier",
+    "keywords": [
+     "pitch bend",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun pitch bend vocal lesson",
+     "Yejun pitch bend Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊建議河玟的滑音上揚再提早一點",
+    "keywords": [
+     "滑音上揚",
+     "提早"
+    ],
+    "queries": [
+     "藝俊 滑音上揚 提早",
+     "藝俊 滑音上揚"
+    ]
+   }
+  },
+  {
+   "start": 4706,
+   "ko": "예준이 하민에게 한 번 들이마신 호흡을 너무 아끼지 말라고 한다",
+   "ja": {
+    "summary": "イェジュン、ハミンに吸った息を節約しすぎないよう助言",
+    "keywords": [
+     "息",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 息 ボーカルレッスン",
+     "イェジュン 息 キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells Hamin not to conserve his breath too much",
+    "keywords": [
+     "breath",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun breath vocal lesson",
+     "Yejun breath Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊提醒河玟別過度省氣",
+    "keywords": [
+     "省氣",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 省氣 歌唱教學",
+     "藝俊 省氣 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 4750,
+   "ko": "예준이 하민에게 너무 많이 들이쉬지 말고 70% 정도만 채워 보라고 한다",
+   "ja": {
+    "summary": "イェジュン、息を吸いすぎず70%くらいにするようハミンに助言",
+    "keywords": [
+     "70%",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 70% ボーカルレッスン",
+     "イェジュン 70% キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells Hamin to inhale to about 70 percent rather than too much",
+    "keywords": [
+     "70 percent",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun 70 percent vocal lesson",
+     "Yejun 70 percent Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊教河玟不要吸太滿，約七成氣息即可",
+    "keywords": [
+     "七成氣息",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 七成氣息 歌唱教學",
+     "藝俊 七成氣息 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 4826,
+   "ko": "예준이 하민에게 코와 입 중 어디로 숨을 쉬는 게 편한지 묻는다",
+   "ja": {
+    "summary": "イェジュン、ハミンに鼻呼吸と口呼吸のどちらが楽か尋ねる",
+    "keywords": [
+     "鼻呼吸",
+     "口呼吸"
+    ],
+    "queries": [
+     "イェジュン 鼻呼吸 口呼吸",
+     "イェジュン 鼻呼吸"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks Hamin whether nose breathing or mouth breathing feels easier",
+    "keywords": [
+     "nose breathing",
+     "mouth breathing"
+    ],
+    "queries": [
+     "Yejun nose breathing mouth breathing",
+     "Yejun nose breathing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊問河玟用鼻子呼吸或嘴巴呼吸哪個比較舒服",
+    "keywords": [
+     "鼻子呼吸",
+     "嘴巴呼吸"
+    ],
+    "queries": [
+     "藝俊 鼻子呼吸 嘴巴呼吸",
+     "藝俊 鼻子呼吸"
+    ]
+   }
+  },
+  {
+   "start": 4912,
+   "ko": "밤비가 1절을 부르려다 가사가 보이지 않는다고 당황한다",
+   "ja": {
+    "summary": "バンビ、1番を歌おうとして歌詞が見えないと慌てる",
+    "keywords": [
+     "歌詞が見えない",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "バンビ 歌詞が見えない ボーカルレッスン",
+     "バンビ 歌詞が見えない キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Bamby panics because he cannot see the lyrics when starting verse one",
+    "keywords": [
+     "cannot see the lyrics",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Bamby cannot see the lyrics vocal lesson",
+     "Bamby cannot see the lyrics Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "斑比要唱第一段才發現看不到歌詞而慌張",
+    "keywords": [
+     "看不到歌詞",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "斑比 看不到歌詞 歌唱教學",
+     "斑比 看不到歌詞 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 5020,
+   "ko": "예준이 밤비에게도 첫 음정과 박자를 가장 먼저 잡으라고 한다",
+   "ja": {
+    "summary": "イェジュン、バンビにも最初の音程とリズムをまず合わせるように言う",
+    "keywords": [
+     "音程",
+     "リズム"
+    ],
+    "queries": [
+     "イェジュン 音程 リズム",
+     "イェジュン 音程"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells Bamby to focus on pitch and rhythm at the start",
+    "keywords": [
+     "pitch",
+     "rhythm"
+    ],
+    "queries": [
+     "Yejun pitch rhythm",
+     "Yejun pitch"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊也提醒斑比先抓住第一個音的音準與節奏",
+    "keywords": [
+     "第一個音",
+     "音準與節奏"
+    ],
+    "queries": [
+     "藝俊 第一個音 音準與節奏",
+     "藝俊 第一個音"
+    ]
+   }
+  },
+  {
+   "start": 5108,
+   "ko": "밤비가 후렴에서 목에 힘이 많이 들어가는 게 고민이라고 한다",
+   "ja": {
+    "summary": "バンビ、サビで喉に力が入ることに悩んでいると話す",
+    "keywords": [
+     "喉に力が入る",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "バンビ 喉に力が入る ボーカルレッスン",
+     "バンビ 喉に力が入る キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says throat tension in the chorus is his concern",
+    "keywords": [
+     "throat tension",
+     "chorus"
+    ],
+    "queries": [
+     "Bamby throat tension chorus",
+     "Bamby throat tension"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說煩惱唱副歌時喉嚨太用力",
+    "keywords": [
+     "副歌",
+     "喉嚨太用力"
+    ],
+    "queries": [
+     "斑比 副歌 喉嚨太用力",
+     "斑比 副歌"
+    ]
+   }
+  },
+  {
+   "start": 5142,
+   "ko": "예준이 하민의 경우에는 밴딩을 조금 일찍 시작하는 게 좋다고 비교한다",
+   "ja": {
+    "summary": "イェジュン、ハミンの場合はしゃくりを少し早めるとよいと比較",
+    "keywords": [
+     "しゃくり",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン しゃくり ボーカルレッスン",
+     "イェジュン しゃくり キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun compares Hamin’s case, where the pitch bend should start earlier",
+    "keywords": [
+     "pitch bend",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun pitch bend vocal lesson",
+     "Yejun pitch bend Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊比較河玟的情況，認為滑音要再早一點",
+    "keywords": [
+     "滑音",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 滑音 歌唱教學",
+     "藝俊 滑音 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 5292,
+   "ko": "예준이 밤비가 끝음을 길게 잡지 않도록 해당 부분을 버려 보라고 한다",
+   "ja": {
+    "summary": "イェジュン、バンビに語尾の音を長く伸ばさず切ってみるよう勧める",
+    "keywords": [
+     "語尾の音",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 語尾の音 ボーカルレッスン",
+     "イェジュン 語尾の音 キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells Bamby to release the ending note instead of holding it",
+    "keywords": [
+     "ending note",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun ending note vocal lesson",
+     "Yejun ending note Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊建議斑比不要把尾音拖太長",
+    "keywords": [
+     "尾音",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 尾音 歌唱教學",
+     "藝俊 尾音 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 5418,
+   "ko": "예준이 밤비가 처음 부를 때 호흡이 살짝 떴다고 짚는다",
+   "ja": {
+    "summary": "イェジュン、バンビが歌い始めた時に息が浮いたと指摘",
+    "keywords": [
+     "息が浮いた",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 息が浮いた ボーカルレッスン",
+     "イェジュン 息が浮いた キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun points out Bamby sounded slightly breathy at the start",
+    "keywords": [
+     "breathy",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun breathy vocal lesson",
+     "Yejun breathy Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊指出斑比開口時氣息有點浮",
+    "keywords": [
+     "氣息有點浮",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 氣息有點浮 歌唱教學",
+     "藝俊 氣息有點浮 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 5570,
+   "ko": "예준이 정하지 않은 곳에서 숨을 쉬면 뒤가 흔들릴 수 있다고 설명한다",
+   "ja": {
+    "summary": "イェジュン、決めていない場所で息を吸うと後半が不安定になるとブレス位置を説明",
+    "keywords": [
+     "ブレス位置",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン ブレス位置 ボーカルレッスン",
+     "イェジュン ブレス位置 キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains that unplanned breath placement can destabilize later notes",
+    "keywords": [
+     "breath placement",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun breath placement vocal lesson",
+     "Yejun breath placement Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊解釋在沒安排的地方換氣會讓後半不穩",
+    "keywords": [
+     "換氣",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 換氣 歌唱教學",
+     "藝俊 換氣 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 5664,
+   "ko": "하민이 후렴을 편안하게 부른다는 칭찬을 받는다",
+   "ja": {
+    "summary": "ハミン、サビを楽に歌えていると褒められる",
+    "keywords": [
+     "サビ",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "ハミン サビ ボーカルレッスン",
+     "ハミン サビ キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is praised for singing the chorus with ease",
+    "keywords": [
+     "chorus",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Hamin chorus vocal lesson",
+     "Hamin chorus Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被稱讚副歌唱得很輕鬆",
+    "keywords": [
+     "副歌",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "河玟 副歌 歌唱教學",
+     "河玟 副歌 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 5866,
+   "ko": "예준이 하민의 후렴은 숨이 부족해 소리가 끊기니 끝처리를 보완하라고 한다",
+   "ja": {
+    "summary": "イェジュン、ハミンのサビは息不足で音が途切れるので語尾処理を改善するよう助言",
+    "keywords": [
+     "語尾処理",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 語尾処理 ボーカルレッスン",
+     "イェジュン 語尾処理 キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells Hamin to improve note endings because his breath runs out in the chorus",
+    "keywords": [
+     "note endings",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun note endings vocal lesson",
+     "Yejun note endings Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊提醒河玟副歌因氣不夠而斷音，要改善尾音處理",
+    "keywords": [
+     "尾音處理",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 尾音處理 歌唱教學",
+     "藝俊 尾音處理 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 5972,
+   "ko": "예준이 하민에게 숨이 딸린 이유가 처음부터 충분히 채우지 못했기 때문이라고 설명한다",
+   "ja": {
+    "summary": "イェジュン、ハミンに最初から十分息を吸っていないことが息切れの原因だと説明",
+    "keywords": [
+     "息を吸っていない",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 息を吸っていない ボーカルレッスン",
+     "イェジュン 息を吸っていない キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains Hamin is running out of breath because he did not inhale enough initially",
+    "keywords": [
+     "inhale enough",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun inhale enough vocal lesson",
+     "Yejun inhale enough Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊解釋河玟氣不夠是因一開始沒吸足",
+    "keywords": [
+     "氣不夠",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 氣不夠 歌唱教學",
+     "藝俊 氣不夠 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 6052,
+   "ko": "밤비가 후렴 레슨 차례가 오자 무릎을 꿇으라는 말이 나온다",
+   "ja": {
+    "summary": "バンビ、サビのレッスン順が来るとひざまずくように言われる",
+    "keywords": [
+     "ひざまずく",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "バンビ ひざまずく ボーカルレッスン",
+     "バンビ ひざまずく キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is told to kneel when it is his turn for the chorus lesson",
+    "keywords": [
+     "kneel",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Bamby kneel vocal lesson",
+     "Bamby kneel Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "斑比輪到副歌教學時被叫跪下",
+    "keywords": [
+     "副歌教學",
+     "跪下"
+    ],
+    "queries": [
+     "斑比 副歌教學 跪下",
+     "斑比 副歌教學"
+    ]
+   }
+  },
+  {
+   "start": 6140,
+   "ko": "예준이 밤비에게 마이크를 쓰니 목소리를 무조건 크게 낼 필요는 없다고 설명한다",
+   "ja": {
+    "summary": "イェジュン、マイクを使うので無理に大声を出さなくていいとバンビに説明",
+    "keywords": [
+     "マイク",
+     "大声"
+    ],
+    "queries": [
+     "イェジュン マイク 大声",
+     "イェジュン マイク"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains to Bamby that a microphone means he need not sing loudly",
+    "keywords": [
+     "microphone",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun microphone vocal lesson",
+     "Yejun microphone Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊解釋斑比有麥克風，不必硬把音量放大",
+    "keywords": [
+     "麥克風",
+     "音量"
+    ],
+    "queries": [
+     "藝俊 麥克風 音量",
+     "藝俊 麥克風"
+    ]
+   }
+  },
+  {
+   "start": 6184,
+   "ko": "예준이 밤비가 중음에서 소리를 일부러 얇게 내는 경향을 발음과 연결해 설명한다",
+   "ja": {
+    "summary": "イェジュン、バンビが中音域で意図的に細い音を出す傾向と発音の関係を説明",
+    "keywords": [
+     "中音域",
+     "発音"
+    ],
+    "queries": [
+     "イェジュン 中音域 発音",
+     "イェジュン 中音域"
+    ]
+   },
+   "en": {
+    "summary": "Yejun links Bamby’s tendency toward a thin tone in the midrange to pronunciation",
+    "keywords": [
+     "thin tone",
+     "midrange"
+    ],
+    "queries": [
+     "Yejun thin tone midrange",
+     "Yejun thin tone"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊從發音解釋斑比在中音域刻意讓聲音變薄的傾向",
+    "keywords": [
+     "發音",
+     "中音域"
+    ],
+    "queries": [
+     "藝俊 發音 中音域",
+     "藝俊 發音"
+    ]
+   }
+  },
+  {
+   "start": 6366,
+   "ko": "예준이 밤비에게 중간에 숨을 쉬더라도 계속 연주하는 느낌으로 이어 가라고 한다",
+   "ja": {
+    "summary": "イェジュン、バンビに途中で息を吸っても演奏を続ける感覚でつなぐよう助言",
+    "keywords": [
+     "演奏を続ける",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 演奏を続ける ボーカルレッスン",
+     "イェジュン 演奏を続ける キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells Bamby to keep musical phrasing flowing even during a breath",
+    "keywords": [
+     "musical phrasing",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun musical phrasing vocal lesson",
+     "Yejun musical phrasing Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊教斑比即使中途換氣也要像持續演奏一樣連貫",
+    "keywords": [
+     "持續演奏",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 持續演奏 歌唱教學",
+     "藝俊 持續演奏 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 6450,
+   "ko": "예준이 밤비가 다시 부를 때 조금 더 약하게 해 보라고 한다",
+   "ja": {
+    "summary": "イェジュン、バンビが歌い直す時に少し弱く歌うように助言",
+    "keywords": [
+     "弱く歌う",
+     "ボーカルレッスン",
+     "キム・ボムス「会いたい」"
+    ],
+    "queries": [
+     "イェジュン 弱く歌う ボーカルレッスン",
+     "イェジュン 弱く歌う キム・ボムス「会いたい」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks Bamby to sing a little more softly on the retry",
+    "keywords": [
+     "more softly",
+     "vocal lesson",
+     "Kim Bumsoo I Miss You"
+    ],
+    "queries": [
+     "Yejun more softly vocal lesson",
+     "Yejun more softly Kim Bumsoo I Miss You"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊請斑比重唱時放輕力道",
+    "keywords": [
+     "放輕力道",
+     "歌唱教學",
+     "金範秀想你"
+    ],
+    "queries": [
+     "藝俊 放輕力道 歌唱教學",
+     "藝俊 放輕力道 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 6658,
+   "ko": "예준이 레슨을 마치고 간장게장과 후춧가루 같았다는 평을 듣는다",
+   "ja": {
+    "summary": "イェジュン、レッスン後にカンジャンケジャンとこしょうのようだったと評される",
+    "keywords": [
+     "カンジャンケジャン",
+     "こしょう"
+    ],
+    "queries": [
+     "イェジュン カンジャンケジャン こしょう",
+     "イェジュン カンジャンケジャン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun receives feedback that the lesson was like soy-marinated crab and pepper",
+    "keywords": [
+     "soy-marinated crab",
+     "pepper"
+    ],
+    "queries": [
+     "Yejun soy-marinated crab pepper",
+     "Yejun soy-marinated crab"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊課程結束後被評為像醬油蟹加胡椒粉",
+    "keywords": [
+     "醬油蟹",
+     "胡椒粉"
+    ],
+    "queries": [
+     "藝俊 醬油蟹 胡椒粉",
+     "藝俊 醬油蟹"
+    ]
+   }
+  },
+  {
+   "start": 6722,
+   "ko": "예준이 정한 곳에서 숨을 쉬어야 뒤쪽 음과 끝처리가 무너지지 않는다고 정리한다",
+   "ja": {
+    "summary": "イェジュン、決めたブレス位置を守れば後半の音と語尾処理が崩れないとまとめる",
+    "keywords": [
+     "ブレス位置",
+     "語尾処理"
+    ],
+    "queries": [
+     "イェジュン ブレス位置 語尾処理",
+     "イェジュン ブレス位置"
+    ]
+   },
+   "en": {
+    "summary": "Yejun summarizes that planned breath placement protects later notes and note endings",
+    "keywords": [
+     "breath placement",
+     "note endings"
+    ],
+    "queries": [
+     "Yejun breath placement note endings",
+     "Yejun breath placement"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊總結照安排換氣才不會讓後段和尾音崩掉",
+    "keywords": [
+     "換氣",
+     "尾音"
+    ],
+    "queries": [
+     "藝俊 換氣 尾音",
+     "藝俊 換氣"
+    ]
+   }
+  },
+  {
+   "start": 6796,
+   "ko": "예준이 9월 아이돌 생일 2위로 스크린에 나온다는 소식을 듣고 되묻는다",
+   "ja": {
+    "summary": "イェジュン、9月のアイドル誕生日投票2位でスクリーンに登場すると聞いて確認",
+    "keywords": [
+     "2位",
+     "スクリーン",
+     "誕生日投票",
+     "広告スクリーン"
+    ],
+    "queries": [
+     "イェジュン 2位 スクリーン",
+     "イェジュン 2位 誕生日投票"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks again after hearing he placed second in the September birthday vote and will appear on a screen",
+    "keywords": [
+     "September birthday vote",
+     "birthday vote",
+     "ad screen"
+    ],
+    "queries": [
+     "Yejun September birthday vote ad screen",
+     "Yejun ad screen birthday vote"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊聽到九月生日投票第二名會登上螢幕後再確認",
+    "keywords": [
+     "九月生日投票第二名",
+     "螢幕",
+     "生日投票",
+     "廣告螢幕"
+    ],
+    "queries": [
+     "藝俊 九月生日投票第二名 螢幕",
+     "藝俊 生日投票 螢幕"
+    ]
+   }
+  },
+  {
+   "start": 6933,
+   "ko": "예준·밤비·하민이 레슨이 끝나고 캡처 타임을 시작한다",
+   "ja": {
+    "summary": "イェジュン・バンビ・ハミン、レッスン後にスクショタイムを開始",
+    "keywords": [
+     "スクショタイム",
+     "レッスン終了",
+     "記念写真"
+    ],
+    "queries": [
+     "イェジュン スクショタイム レッスン終了",
+     "イェジュン スクショタイム 記念写真"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Hamin begin screenshot time after the lesson",
+    "keywords": [
+     "screenshot time",
+     "vocal lesson ending",
+     "group photo"
+    ],
+    "queries": [
+     "Yejun screenshot time vocal lesson ending",
+     "Yejun screenshot time group photo"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、河玟歌唱教學結束後開始截圖時間",
+    "keywords": [
+     "截圖時間",
+     "歌唱教學結束",
+     "紀念合照"
+    ],
+    "queries": [
+     "藝俊 截圖時間 歌唱教學結束",
+     "藝俊 截圖時間 紀念合照"
+    ]
+   }
+  },
+  {
+   "start": 6980,
+   "ko": "하민이 황새 게임을 잘해서 잘생겼다는 엉뚱한 칭찬을 듣는다",
+   "ja": {
+    "summary": "ハミン、コウノトリゲームが上手だからイケメンだという変わった褒め言葉をもらう",
+    "keywords": [
+     "コウノトリゲーム",
+     "距離記録",
+     "イケメンの理由"
+    ],
+    "queries": [
+     "ハミン コウノトリゲーム 距離記録",
+     "ハミン コウノトリゲーム イケメンの理由"
+    ]
+   },
+   "en": {
+    "summary": "Hamin gets the odd compliment that he is handsome because he excels at the stork game",
+    "keywords": [
+     "stork game",
+     "distance record",
+     "reason for being handsome"
+    ],
+    "queries": [
+     "Hamin stork game distance record",
+     "Hamin stork game reason for being handsome"
+    ]
+   },
+   "tw": {
+    "summary": "河玟收到因為鸛鳥遊戲玩得好所以很帥的奇妙稱讚",
+    "keywords": [
+     "鸛鳥遊戲",
+     "距離紀錄",
+     "帥氣的原因"
+    ],
+    "queries": [
+     "河玟 鸛鳥遊戲 距離紀錄",
+     "河玟 鸛鳥遊戲 帥氣的原因"
+    ]
+   }
+  }
+ ]
+}

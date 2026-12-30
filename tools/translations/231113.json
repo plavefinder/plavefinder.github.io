@@ -1,0 +1,2227 @@
+{
+ "videoId": "KOIkmkeHKkk",
+ "date": "2023-11-13",
+ "episodes": [
+  {
+   "start": 148,
+   "ko": "노아·은호·하민이 포징이를 먹지 않고 키운다고 설명한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが鶏のポジンイについて、食べるためではなくペットとして飼っているのだと説明する",
+    "keywords": [
+     "ポジンイ",
+     "鶏",
+     "ペット"
+    ],
+    "queries": [
+     "ハミン ポジンイ 鶏",
+     "ウノ ポジンイ ペット"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin explain that the chicken Pojingi is being raised as a pet rather than for food",
+    "keywords": [
+     "Pojingi",
+     "Pet chicken",
+     "Raising a chicken"
+    ],
+    "queries": [
+     "Hamin Pojingi Pet chicken",
+     "Eunho Pojingi Raising a chicken"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟解釋小雞Pojingi是養來當寵物的，並不是要把牠吃掉",
+    "keywords": [
+     "Pojingi",
+     "寵物雞",
+     "養雞"
+    ],
+    "queries": [
+     "河玟 Pojingi 寵物雞",
+     "銀虎 Pojingi 養雞"
+    ]
+   }
+  },
+  {
+   "start": 240,
+   "ko": "은호가 라면 사리를 먹고 제육도 주문해도 되냐고 묻는다",
+   "ja": {
+    "summary": "ウノがプデチゲのラーメンを食べ、ご飯三杯とスープの話をしたうえで豚肉炒めも注文していいかと尋ねる",
+    "keywords": [
+     "プデチゲ",
+     "ラーメン追加",
+     "豚肉炒め",
+     "ご飯三杯"
+    ],
+    "queries": [
+     "ウノ プデチゲ ラーメン追加",
+     "ウノ プデチゲ 豚肉炒め"
+    ]
+   },
+   "en": {
+    "summary": "Eunho asks whether he can order spicy stir-fried pork too after eating ramen noodles, three bowls of rice and the stew broth",
+    "keywords": [
+     "Budae jjigae",
+     "Extra ramen noodles",
+     "Spicy stir-fried pork",
+     "Three bowls of rice"
+    ],
+    "queries": [
+     "Eunho Budae jjigae Extra ramen noodles",
+     "Eunho Budae jjigae Spicy stir-fried pork"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎吃了部隊鍋的加點泡麵後，提到三碗飯和湯，還問能不能再點辣炒豬肉",
+    "keywords": [
+     "部隊鍋",
+     "加點泡麵",
+     "辣炒豬肉",
+     "三碗飯"
+    ],
+    "queries": [
+     "銀虎 部隊鍋 加點泡麵",
+     "銀虎 部隊鍋 辣炒豬肉"
+    ]
+   }
+  },
+  {
+   "start": 368,
+   "ko": "은호가 다이어트 중 부대찌개 한 입에 눈빛이 달라진 모습을 형이 재현한다",
+   "ja": {
+    "summary": "食事管理中だったウノがプデチゲを一口食べた瞬間に目つきが変わった様子を、兄メンバーが再現する",
+    "keywords": [
+     "プデチゲ",
+     "一口",
+     "目つきの変化",
+     "食事管理"
+    ],
+    "queries": [
+     "ウノ プデチゲ 一口",
+     "ウノ プデチゲ 目つきの変化"
+    ]
+   },
+   "en": {
+    "summary": "An older member reenacts how Eunho’s eyes lit up the moment he tasted a bite of budae jjigae while managing his diet",
+    "keywords": [
+     "Budae jjigae",
+     "First bite",
+     "Eyes lighting up"
+    ],
+    "queries": [
+     "Eunho Budae jjigae First bite",
+     "Eunho Budae jjigae Eyes lighting up"
+    ]
+   },
+   "tw": {
+    "summary": "哥哥成員重現銀虎在飲食控制期間吃下一口部隊鍋後，眼神瞬間變得不一樣的表情",
+    "keywords": [
+     "部隊鍋",
+     "吃一口",
+     "眼神變化"
+    ],
+    "queries": [
+     "銀虎 部隊鍋 吃一口",
+     "銀虎 部隊鍋 眼神變化"
+    ]
+   }
+  },
+  {
+   "start": 430,
+   "ko": "노아·은호·하민이 세 명이서 라면 사리 하나를 나눠 먹었다고 해명한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがプデチゲのラーメンを追加した件について、三人で一つを分け合っただけだと釈明する",
+    "keywords": [
+     "プデチゲ",
+     "ラーメン追加",
+     "三人で一つ"
+    ],
+    "queries": [
+     "ノア プデチゲ ラーメン追加",
+     "ウノ プデチゲ 三人で一つ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin clarify that the three of them shared just one portion of extra ramen noodles in the stew",
+    "keywords": [
+     "Budae jjigae",
+     "Extra ramen noodles",
+     "One portion for three"
+    ],
+    "queries": [
+     "Noah Budae jjigae Extra ramen noodles",
+     "Eunho Budae jjigae One portion for three"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟澄清部隊鍋並沒有加點很多泡麵，而是三個人一起分吃一份麵",
+    "keywords": [
+     "部隊鍋",
+     "加點泡麵",
+     "三人分一份"
+    ],
+    "queries": [
+     "諾亞 部隊鍋 加點泡麵",
+     "銀虎 部隊鍋 三人分一份"
+    ]
+   }
+  },
+  {
+   "start": 586,
+   "ko": "예준이 스포하면 안 된다더니 직접 했다는 지적을 받는다",
+   "ja": {
+    "summary": "イェジュンがネタバレしてはいけないと言っていたのに、自分で月曜日の配信をばらしたと指摘される",
+    "keywords": [
+     "月曜日の配信",
+     "ネタバレ",
+     "イルカのたとえ"
+    ],
+    "queries": [
+     "ハミン 月曜日の配信 ネタバレ",
+     "イェジュン 月曜日の配信 イルカのたとえ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is called out for revealing the Monday livestream himself, even though he had previously told others not to give spoilers",
+    "keywords": [
+     "Monday livestream",
+     "Spoiler",
+     "Dolphin comparison"
+    ],
+    "queries": [
+     "Hamin Monday livestream Spoiler",
+     "Yejun Monday livestream Dolphin comparison"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被指出明明提醒大家不能爆雷，最後卻自己先透露星期一有直播的消息",
+    "keywords": [
+     "星期一直播",
+     "爆雷",
+     "海豚比喻"
+    ],
+    "queries": [
+     "河玟 星期一直播 爆雷",
+     "藝俊 星期一直播 海豚比喻"
+    ]
+   }
+  },
+  {
+   "start": 683,
+   "ko": "하민이 똑똑하다며 칭찬 감옥에 갇힌다",
+   "ja": {
+    "summary": "ハミンが賢いと繰り返し褒められ、逃げられないほど称賛されるおなじみの褒め監獄に入れられる",
+    "keywords": [
+     "褒め監獄",
+     "賢い",
+     "繰り返す称賛"
+    ],
+    "queries": [
+     "ハミン 褒め監獄 賢い",
+     "ハミン 褒め監獄 繰り返す称賛"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is repeatedly praised for being smart and finds himself trapped in the members’ familiar playful praise prison",
+    "keywords": [
+     "praise prison",
+     "Being smart",
+     "Repeated compliments"
+    ],
+    "queries": [
+     "Hamin praise prison Being smart",
+     "Hamin praise prison Repeated compliments"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被眾人稱讚頭腦聰明，彷彿陷入大家不斷稱讚、無法逃離的稱讚監獄",
+    "keywords": [
+     "稱讚監獄",
+     "頭腦聰明",
+     "連續稱讚"
+    ],
+    "queries": [
+     "河玟 稱讚監獄 頭腦聰明",
+     "河玟 稱讚監獄 連續稱讚"
+    ]
+   }
+  },
+  {
+   "start": 696,
+   "ko": "은호가 노아에게 늑대와 댕댕이를 합친 늑댕이라는 별명을 얻는다",
+   "ja": {
+    "summary": "ウノがノアからオオカミと子犬を合わせたヌクデンイというあだ名をもらい、名前の由来を教えてもらう",
+    "keywords": [
+     "ヌクデンイ",
+     "オオカミ",
+     "子犬",
+     "合成語"
+    ],
+    "queries": [
+     "ウノ ヌクデンイ オオカミ",
+     "ノア ヌクデンイ 子犬"
+    ]
+   },
+   "en": {
+    "summary": "Eunho receives the nickname Neukdaengi from Noah, combining the Korean words for wolf and puppy because he has traits of both",
+    "keywords": [
+     "Neukdaengi",
+     "Wolf",
+     "Puppy",
+     "Portmanteau"
+    ],
+    "queries": [
+     "Eunho Neukdaengi Wolf",
+     "Noah Neukdaengi Puppy"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎獲得諾亞取的暱稱Neukdaengi，結合韓文的狼與狗狗，形容他兼具兩種特質",
+    "keywords": [
+     "Neukdaengi",
+     "狼",
+     "狗狗",
+     "合成詞"
+    ],
+    "queries": [
+     "銀虎 Neukdaengi 狼",
+     "諾亞 Neukdaengi 狗狗"
+    ]
+   }
+  },
+  {
+   "start": 828,
+   "ko": "노아가 힌트를 달라고 하면 흰색이라고 답해 일부러 헷갈리게 한다는 말을 듣는다",
+   "ja": {
+    "summary": "ノアはヒントを求められるたびに白色と答えて、わざと相手を混乱させる作戦を使っていると指摘される",
+    "keywords": [
+     "白色のヒント",
+     "ネタバレ対策",
+     "混乱させる"
+    ],
+    "queries": [
+     "ノア 白色のヒント ネタバレ対策",
+     "ノア 白色のヒント 混乱させる"
+    ]
+   },
+   "en": {
+    "summary": "Noah is accused of deliberately confusing everyone by always answering “white” whenever someone asks him for a hint",
+    "keywords": [
+     "White hint",
+     "Spoiler avoidance",
+     "Misdirection"
+    ],
+    "queries": [
+     "Noah White hint Spoiler avoidance",
+     "Noah White hint Misdirection"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞被指出每次大家詢問提示時，他都回答白色，故意用這個策略讓人摸不著頭緒",
+    "keywords": [
+     "白色提示",
+     "防止爆雷",
+     "混淆策略"
+    ],
+    "queries": [
+     "諾亞 白色提示 防止爆雷",
+     "諾亞 白色提示 混淆策略"
+    ]
+   }
+  },
+  {
+   "start": 977,
+   "ko": "노아·은호·하민이 요즘 형의 커버곡을 많이 듣는다고 밝힌다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが最近よく聴いている音楽について話し、兄メンバーの曲やカバー曲を挙げる",
+    "keywords": [
+     "カバー曲",
+     "最近聴く曲",
+     "メンバーの歌"
+    ],
+    "queries": [
+     "ハミン カバー曲 最近聴く曲",
+     "ノア カバー曲 メンバーの歌"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin discuss the music they have been listening to lately, mentioning an older member’s songs and covers",
+    "keywords": [
+     "Cover songs",
+     "Recent listening",
+     "Member’s songs"
+    ],
+    "queries": [
+     "Hamin Cover songs Recent listening",
+     "Noah Cover songs Member’s songs"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟聊到最近常聽的音樂，提及其中一位哥哥的歌曲及翻唱曲",
+    "keywords": [
+     "翻唱曲",
+     "最近常聽的歌",
+     "成員歌曲"
+    ],
+    "queries": [
+     "河玟 翻唱曲 最近常聽的歌",
+     "諾亞 翻唱曲 成員歌曲"
+    ]
+   }
+  },
+  {
+   "start": 1170,
+   "ko": "노아·은호·하민이 받은 상을 카페에 전시해 플리들이 볼 수 있게 하자는 아이디어를 낸다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが今後もらった賞をカフェなどに飾り、PLLIが見に来られるようにしたいと提案する",
+    "keywords": [
+     "受賞トロフィー",
+     "カフェ展示",
+     "ファンの見学"
+    ],
+    "queries": [
+     "ノア 受賞トロフィー カフェ展示",
+     "ウノ 受賞トロフィー ファンの見学"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin suggest displaying awards they receive at a cafe someday so PLLI can come and see them",
+    "keywords": [
+     "Awards",
+     "Cafe exhibition",
+     "Fan viewing"
+    ],
+    "queries": [
+     "Noah Awards Cafe exhibition",
+     "Eunho Awards Fan viewing"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟提議未來可以把收到的獎項放在咖啡廳等場所展示，方便PLLI前來欣賞",
+    "keywords": [
+     "獎項展示",
+     "咖啡廳",
+     "粉絲參觀"
+    ],
+    "queries": [
+     "諾亞 獎項展示 咖啡廳",
+     "銀虎 獎項展示 粉絲參觀"
+    ]
+   }
+  },
+  {
+   "start": 1300,
+   "ko": "은호가 동작이 다르다고 지적하는 노아의 말투를 재현한다",
+   "ja": {
+    "summary": "ウノがノアのモノマネを披露し、振り付けの動きが違うと注意される時の口調や態度を再現する",
+    "keywords": [
+     "モノマネ",
+     "振り付け指導",
+     "動きの指摘"
+    ],
+    "queries": [
+     "ウノ モノマネ 振り付け指導",
+     "ノア モノマネ 動きの指摘"
+    ]
+   },
+   "en": {
+    "summary": "Eunho impersonates Noah, recreating his tone and manner when correcting Eunho for doing a choreography move differently from the others",
+    "keywords": [
+     "Voice impression",
+     "Choreography correction",
+     "Dance movements"
+    ],
+    "queries": [
+     "Eunho Voice impression Choreography correction",
+     "Noah Voice impression Dance movements"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎模仿諾亞平常指導舞蹈的口氣，重現諾亞指出他的編舞動作不一樣時的模樣",
+    "keywords": [
+     "聲音模仿",
+     "編舞指導",
+     "動作糾正"
+    ],
+    "queries": [
+     "銀虎 聲音模仿 編舞指導",
+     "諾亞 聲音模仿 動作糾正"
+    ]
+   }
+  },
+  {
+   "start": 1481,
+   "ko": "하민이 노아가 너무 웃겨서 소리도 못 내고 웃던 모습을 떠올린다",
+   "ja": {
+    "summary": "弟メンバーがノアの本当にツボに入った時の笑い方を思い出し、声が出ないほど笑っていた様子を再現する",
+    "keywords": [
+     "無音の笑い",
+     "笑い方の再現",
+     "食事中"
+    ],
+    "queries": [
+     "ノア 無音の笑い 笑い方の再現",
+     "ノア 無音の笑い 食事中"
+    ]
+   },
+   "en": {
+    "summary": "Younger members recall Noah laughing so hard during a meal that no sound came out, and imitate his distinctive silent laughter",
+    "keywords": [
+     "Silent laughter",
+     "Laugh imitation",
+     "Mealtime"
+    ],
+    "queries": [
+     "Noah Silent laughter Laugh imitation",
+     "Noah Silent laughter Mealtime"
+    ]
+   },
+   "tw": {
+    "summary": "弟弟們回想諾亞吃飯時被逗得笑到發不出聲音的樣子，並重現他獨特的無聲笑法",
+    "keywords": [
+     "無聲大笑",
+     "笑聲模仿",
+     "吃飯時"
+    ],
+    "queries": [
+     "諾亞 無聲大笑 笑聲模仿",
+     "諾亞 無聲大笑 吃飯時"
+    ]
+   }
+  },
+  {
+   "start": 1573,
+   "ko": "노아가 알파카의 노래교실을 열겠다고 선언한다",
+   "ja": {
+    "summary": "ノアがアルパカの歌教室を開くと宣言し、以前のレッスンとは違った自分の教え方を披露しようとする",
+    "keywords": [
+     "アルパカの歌教室",
+     "ボーカルレッスン",
+     "開講"
+    ],
+    "queries": [
+     "ノア アルパカの歌教室 ボーカルレッスン",
+     "ノア アルパカの歌教室 開講"
+    ]
+   },
+   "en": {
+    "summary": "Noah announces the opening of his Alpaca Singing Class and prepares to demonstrate his own approach to teaching vocals",
+    "keywords": [
+     "Alpaca Singing Class",
+     "Vocal lesson",
+     "Class opening"
+    ],
+    "queries": [
+     "Noah Alpaca Singing Class Vocal lesson",
+     "Noah Alpaca Singing Class Class opening"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞宣布開設羊駝歌唱教室，準備以自己的方式示範歌唱教學，展現不同於先前課程的風格",
+    "keywords": [
+     "羊駝歌唱教室",
+     "歌唱課",
+     "開課"
+    ],
+    "queries": [
+     "諾亞 羊駝歌唱教室 歌唱課",
+     "諾亞 羊駝歌唱教室 開課"
+    ]
+   }
+  },
+  {
+   "start": 1656,
+   "ko": "하민이 노아의 노래 스타일도 닮고 싶다고 한다",
+   "ja": {
+    "summary": "ハミンが兄たちから歌を学ぶ立場として、ノアの歌唱スタイルにも憧れ、作業室に行って教わっていると話す",
+    "keywords": [
+     "ボーカルスタイル",
+     "作業室",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ハミン ボーカルスタイル 作業室",
+     "ノア ボーカルスタイル ボーカルレッスン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he wants to learn Noah’s singing style too and often visits Noah’s studio to learn from him",
+    "keywords": [
+     "Vocal style",
+     "Studio visits",
+     "Vocal lesson"
+    ],
+    "queries": [
+     "Hamin Vocal style Studio visits",
+     "Noah Vocal style Vocal lesson"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說自己正在向哥哥們學唱歌，也想學習諾亞的歌唱風格，平常會到工作室請教他",
+    "keywords": [
+     "歌唱風格",
+     "工作室",
+     "歌唱課"
+    ],
+    "queries": [
+     "河玟 歌唱風格 工作室",
+     "諾亞 歌唱風格 歌唱課"
+    ]
+   }
+  },
+  {
+   "start": 1760,
+   "ko": "노아가 가사를 책처럼 읽고 전달할 메시지부터 파악한다고 설명한다",
+   "ja": {
+    "summary": "ノアが歌詞の伝わり方を重視し、まず本を読むように歌詞を読んで、伝えたいメッセージを理解すると説明する",
+    "keywords": [
+     "歌詞の読み方",
+     "メッセージ",
+     "感情移入",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ノア 歌詞の読み方 メッセージ",
+     "ノア 歌詞の読み方 感情移入"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains that he reads lyrics like a book to understand their message first, before putting himself into the emotions",
+    "keywords": [
+     "Reading lyrics",
+     "Song message",
+     "Emotional interpretation"
+    ],
+    "queries": [
+     "Noah Reading lyrics Song message",
+     "Noah Reading lyrics Emotional interpretation"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞重視歌詞的傳達力，說自己會先像讀書一樣閱讀歌詞，理解歌曲想傳達的訊息",
+    "keywords": [
+     "閱讀歌詞",
+     "歌曲訊息",
+     "情感投入"
+    ],
+    "queries": [
+     "諾亞 閱讀歌詞 歌曲訊息",
+     "諾亞 閱讀歌詞 情感投入"
+    ]
+   }
+  },
+  {
+   "start": 2038,
+   "ko": "노아가 음정과 박자를 정확히 지키는 단계부터 짚는다",
+   "ja": {
+    "summary": "ノアが歌の表現に進む前の段階として、まず音程とリズムをすべて正確に守ることが大切だと説明する",
+    "keywords": [
+     "音程",
+     "リズム",
+     "歌の基礎",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ノア 音程 リズム",
+     "ノア 音程 歌の基礎"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains that accurately following the pitch and rhythm is the first step before working on the expressive aspects of singing",
+    "keywords": [
+     "Pitch",
+     "Rhythm",
+     "Vocal fundamentals"
+    ],
+    "queries": [
+     "Noah Pitch Rhythm",
+     "Noah Pitch Vocal fundamentals"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在歌唱課中先講解基本功，說在進一步處理歌曲表現前，要先確實掌握音準和節奏",
+    "keywords": [
+     "音準",
+     "節奏",
+     "歌唱基本功"
+    ],
+    "queries": [
+     "諾亞 音準 節奏",
+     "諾亞 音準 歌唱基本功"
+    ]
+   }
+  },
+  {
+   "start": 2131,
+   "ko": "노아가 노래하다 빨라지는 자신을 알아차리면 여유를 가지라고 한다",
+   "ja": {
+    "summary": "ノアが歌っている途中でテンポが速くなったと気づいたら、余裕を持とうと意識するのが大切だと話す",
+    "keywords": [
+     "テンポが速くなる",
+     "余裕",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ノア テンポが速くなる 余裕",
+     "ノア テンポが速くなる ボーカルレッスン"
+    ]
+   },
+   "en": {
+    "summary": "Noah says singers should notice when they start speeding up and remind themselves to relax while practicing a song",
+    "keywords": [
+     "Speeding up",
+     "Tempo control",
+     "Vocal lesson"
+    ],
+    "queries": [
+     "Noah Speeding up Tempo control",
+     "Noah Speeding up Vocal lesson"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說唱歌時若發現自己的速度越來越快，就要提醒自己放輕鬆，練習保持從容的節奏",
+    "keywords": [
+     "唱歌加速",
+     "節奏控制",
+     "保持從容"
+    ],
+    "queries": [
+     "諾亞 唱歌加速 節奏控制",
+     "諾亞 唱歌加速 保持從容"
+    ]
+   }
+  },
+  {
+   "start": 2230,
+   "ko": "은호가 하민에게도 녹음하는 것이 중요하다고 했다고 밝힌다",
+   "ja": {
+    "summary": "ウノがハミンにも録音の大切さを伝えたと明かし、自分の歌を録音して確認する練習の話をする",
+    "keywords": [
+     "歌の録音",
+     "モニタリング",
+     "練習方法"
+    ],
+    "queries": [
+     "ハミン 歌の録音 モニタリング",
+     "ウノ 歌の録音 練習方法"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he has also told Hamin that recording is important, discussing the value of listening back during vocal practice",
+    "keywords": [
+     "Vocal recording",
+     "Playback monitoring",
+     "Practice methods"
+    ],
+    "queries": [
+     "Hamin Vocal recording Playback monitoring",
+     "Eunho Vocal recording Practice methods"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎透露自己也曾告訴河玟錄音的重要性，並談到錄下歌聲後回聽檢查的練習方法",
+    "keywords": [
+     "歌唱錄音",
+     "回聽檢查",
+     "練習方法"
+    ],
+    "queries": [
+     "河玟 歌唱錄音 回聽檢查",
+     "銀虎 歌唱錄音 練習方法"
+    ]
+   }
+  },
+  {
+   "start": 2312,
+   "ko": "노아가 수업곡으로 성시경의 너의 모든 순간을 가져온다",
+   "ja": {
+    "summary": "ノアがテラの弘大で路上ライブをした時に歌ったソン・シギョンの『君のすべての瞬間』をレッスン曲に選ぶ",
+    "keywords": [
+     "君のすべての瞬間",
+     "ソン・シギョン",
+     "弘大の路上ライブ"
+    ],
+    "queries": [
+     "ノア 君のすべての瞬間 ソン・シギョン",
+     "ノア 君のすべての瞬間 弘大の路上ライブ"
+    ]
+   },
+   "en": {
+    "summary": "Noah chooses Sung Si-kyung’s “Every Moment of You” for the lesson, a song he performed while busking in Hongdae on Terra",
+    "keywords": [
+     "Every Moment of You",
+     "Sung Si-kyung",
+     "Hongdae busking"
+    ],
+    "queries": [
+     "Noah Every Moment of You Sung Si-kyung",
+     "Noah Every Moment of You Hongdae busking"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞選擇成始璄的《你的每個瞬間》作為教學曲，提到以前在Terra弘大街頭表演時唱過",
+    "keywords": [
+     "你的每個瞬間",
+     "成始璄",
+     "弘大街頭表演"
+    ],
+    "queries": [
+     "諾亞 你的每個瞬間 成始璄",
+     "諾亞 你的每個瞬間 弘大街頭表演"
+    ]
+   }
+  },
+  {
+   "start": 2325,
+   "ko": "노아가 너의 모든 순간 원곡 템포를 약 69 BPM으로 기억한다",
+   "ja": {
+    "summary": "ノアが『君のすべての瞬間』の原曲を約69 BPMと記憶していたが、70 BPMと言い直す",
+    "keywords": [
+     "君のすべての瞬間",
+     "69 BPM",
+     "70 BPM",
+     "テンポ"
+    ],
+    "queries": [
+     "ノア 君のすべての瞬間 69 BPM",
+     "ノア 君のすべての瞬間 70 BPM"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls the original tempo of “Every Moment of You” as about 69 BPM, then corrects himself to 70 BPM",
+    "keywords": [
+     "Every Moment of You",
+     "69 BPM",
+     "70 BPM",
+     "Tempo"
+    ],
+    "queries": [
+     "Noah Every Moment of You 69 BPM",
+     "Noah Every Moment of You 70 BPM"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞原先記得《你的每個瞬間》原曲速度約為69 BPM，隨後改口說應該是70 BPM",
+    "keywords": [
+     "你的每個瞬間",
+     "69 BPM",
+     "70 BPM",
+     "速度"
+    ],
+    "queries": [
+     "諾亞 你的每個瞬間 69 BPM",
+     "諾亞 你的每個瞬間 70 BPM"
+    ]
+   }
+  },
+  {
+   "start": 2444,
+   "ko": "노아가 소리를 뒤로 보냈다가 헤드 보이스로 연결한 뒤 앞으로 빼는 방법을 설명한다",
+   "ja": {
+    "summary": "ノアが声を後ろに入れてからヘッドボイスにつなげ、回すようにして前に出すという発声の感覚を説明する",
+    "keywords": [
+     "ヘッドボイス",
+     "声の方向",
+     "発声",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ノア ヘッドボイス 声の方向",
+     "ノア ヘッドボイス 発声"
+    ]
+   },
+   "en": {
+    "summary": "Noah describes how he feels the sound move backward, connect to head voice, then circle around and come forward again",
+    "keywords": [
+     "Head voice",
+     "Sound placement",
+     "Vocal technique"
+    ],
+    "queries": [
+     "Noah Head voice Sound placement",
+     "Noah Head voice Vocal technique"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說明自己的發聲感受，先將聲音往後帶，再連接到頭聲，最後繞回前方送出聲音",
+    "keywords": [
+     "頭聲",
+     "聲音位置",
+     "發聲技巧"
+    ],
+    "queries": [
+     "諾亞 頭聲 聲音位置",
+     "諾亞 頭聲 發聲技巧"
+    ]
+   }
+  },
+  {
+   "start": 2498,
+   "ko": "노아·은호·하민이 입술이 떨려 코까지 간지럽다며 웃는다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが発声練習で唇が震えると鼻まで刺激され、鼻がむずむずすると笑いながら話す",
+    "keywords": [
+     "唇の振動",
+     "鼻のむずむず",
+     "発声練習"
+    ],
+    "queries": [
+     "ノア 唇の振動 鼻のむずむず",
+     "ウノ 唇の振動 発声練習"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin laugh about how the vibrating lips during vocal practice tickle their noses as well",
+    "keywords": [
+     "Lip vibration",
+     "Ticklish nose",
+     "Vocal exercise"
+    ],
+    "queries": [
+     "Noah Lip vibration Ticklish nose",
+     "Eunho Lip vibration Vocal exercise"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟練習發聲時笑說，嘴唇震動會連帶碰到鼻子，害鼻子也跟著發癢",
+    "keywords": [
+     "嘴唇震動",
+     "鼻子發癢",
+     "發聲練習"
+    ],
+    "queries": [
+     "諾亞 嘴唇震動 鼻子發癢",
+     "銀虎 嘴唇震動 發聲練習"
+    ]
+   }
+  },
+  {
+   "start": 2677,
+   "ko": "노아가 하민이 예상보다 고음이 잘되고 연습하며 더 늘었다고 칭찬한다",
+   "ja": {
+    "summary": "ノアがハミンは予想以上に高音がよく出て、最近の高音練習でさらに上達していると褒める",
+    "keywords": [
+     "高音",
+     "高音練習",
+     "歌唱力の成長"
+    ],
+    "queries": [
+     "ハミン 高音 高音練習",
+     "ノア 高音 歌唱力の成長"
+    ]
+   },
+   "en": {
+    "summary": "Noah praises Hamin for hitting high notes better than expected and says his high register has improved through recent practice",
+    "keywords": [
+     "High notes",
+     "Vocal practice",
+     "Vocal improvement"
+    ],
+    "queries": [
+     "Hamin High notes Vocal practice",
+     "Noah High notes Vocal improvement"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞稱讚河玟的高音比預期中唱得還好，並表示最近練習高音後已經有了明顯進步",
+    "keywords": [
+     "高音",
+     "高音練習",
+     "歌唱進步"
+    ],
+    "queries": [
+     "河玟 高音 高音練習",
+     "諾亞 高音 歌唱進步"
+    ]
+   }
+  },
+  {
+   "start": 2731,
+   "ko": "노아가 너의 모든 순간을 직접 불러 보이겠다고 한다",
+   "ja": {
+    "summary": "ノアが発声練習を終え、レッスンで取り上げる『君のすべての瞬間』を一度お手本として歌うと告げる",
+    "keywords": [
+     "君のすべての瞬間",
+     "歌唱のお手本",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ノア 君のすべての瞬間 歌唱のお手本",
+     "ノア 君のすべての瞬間 ボーカルレッスン"
+    ]
+   },
+   "en": {
+    "summary": "Noah finishes the vocal warm-up and announces that he will sing “Every Moment of You” once as a demonstration",
+    "keywords": [
+     "Every Moment of You",
+     "Vocal demonstration",
+     "Warm-up"
+    ],
+    "queries": [
+     "Noah Every Moment of You Vocal demonstration",
+     "Noah Every Moment of You Warm-up"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞結束開嗓練習後，宣布要先將歌唱課的教學曲《你的每個瞬間》完整示範演唱一次",
+    "keywords": [
+     "你的每個瞬間",
+     "示範演唱",
+     "開嗓"
+    ],
+    "queries": [
+     "諾亞 你的每個瞬間 示範演唱",
+     "諾亞 你的每個瞬間 開嗓"
+    ]
+   }
+  },
+  {
+   "start": 2917,
+   "ko": "노아가 가사와 감정에 집중하는 게 몰입감의 이유라는 평을 듣는다",
+   "ja": {
+    "summary": "ノアが歌詞と感情に集中して歌うからこそ、音程を合わせるだけではない没入感が生まれると評価される",
+    "keywords": [
+     "歌詞の伝達",
+     "感情表現",
+     "没入感"
+    ],
+    "queries": [
+     "ノア 歌詞の伝達 感情表現",
+     "ノア 歌詞の伝達 没入感"
+    ]
+   },
+   "en": {
+    "summary": "Noah is told that focusing on lyrics and emotion makes his singing immersive, rather than sounding like he merely matches notes",
+    "keywords": [
+     "Lyric delivery",
+     "Emotional interpretation",
+     "Immersion"
+    ],
+    "queries": [
+     "Noah Lyric delivery Emotional interpretation",
+     "Noah Lyric delivery Immersion"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞受到稱讚，大家認為他專注於歌詞和情感，唱歌並不只是對準音符，因此特別有沉浸感",
+    "keywords": [
+     "歌詞傳達",
+     "情感表現",
+     "沉浸感"
+    ],
+    "queries": [
+     "諾亞 歌詞傳達 情感表現",
+     "諾亞 歌詞傳達 沉浸感"
+    ]
+   }
+  },
+  {
+   "start": 3030,
+   "ko": "노아가 앞을 약하게 부르고 뒤를 세게 부르는 차이를 설명한다",
+   "ja": {
+    "summary": "ノアが最初は弱く歌い、後半は強く歌うことで、一番の中でも感情の流れや起承転結を作れると説明する",
+    "keywords": [
+     "歌の強弱",
+     "感情の流れ",
+     "起承転結"
+    ],
+    "queries": [
+     "ノア 歌の強弱 感情の流れ",
+     "ノア 歌の強弱 起承転結"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains that he sings the earlier phrase softly and the later phrase strongly to shape the emotional progression",
+    "keywords": [
+     "Vocal dynamics",
+     "Emotional progression",
+     "Contrasting phrases"
+    ],
+    "queries": [
+     "Noah Vocal dynamics Emotional progression",
+     "Noah Vocal dynamics Contrasting phrases"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋前段唱得較輕、後段唱得較強，是為了在第一段歌曲中做出情感變化與起承轉合",
+    "keywords": [
+     "歌唱強弱",
+     "情感變化",
+     "起承轉合"
+    ],
+    "queries": [
+     "諾亞 歌唱強弱 情感變化",
+     "諾亞 歌唱強弱 起承轉合"
+    ]
+   }
+  },
+  {
+   "start": 3142,
+   "ko": "노아가 피아노 연주자가 보컬에 맞춰 주는 방식을 설명한다",
+   "ja": {
+    "summary": "ノアが本来はピアノ奏者が歌い手に合わせるものだと説明し、伴奏に流されずボーカルが主導する感覚を語る",
+    "keywords": [
+     "ピアノ伴奏",
+     "歌との合わせ方",
+     "ボーカル主導"
+    ],
+    "queries": [
+     "ノア ピアノ伴奏 歌との合わせ方",
+     "ノア ピアノ伴奏 ボーカル主導"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains that a pianist normally follows the vocalist, and describes wanting the recorded accompaniment to feel as though it follows him",
+    "keywords": [
+     "Piano accompaniment",
+     "Vocal timing",
+     "Leading accompaniment"
+    ],
+    "queries": [
+     "Noah Piano accompaniment Vocal timing",
+     "Noah Piano accompaniment Leading accompaniment"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋鋼琴伴奏者通常會配合主唱，並說自己希望唱歌時像是由主唱帶著伴奏走",
+    "keywords": [
+     "鋼琴伴奏",
+     "主唱節奏",
+     "主唱帶動伴奏"
+    ],
+    "queries": [
+     "諾亞 鋼琴伴奏 主唱節奏",
+     "諾亞 鋼琴伴奏 主唱帶動伴奏"
+    ]
+   }
+  },
+  {
+   "start": 3245,
+   "ko": "은호가 노아에게 기본적으로 가진 게 많다는 칭찬을 받는다",
+   "ja": {
+    "summary": "ウノがノアのロックボーカルを学びたいと話すと、ノアから基本的に多くのものを持っていると褒められる",
+    "keywords": [
+     "ロックボーカル",
+     "歌唱の才能",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ウノ ロックボーカル 歌唱の才能",
+     "ノア ロックボーカル ボーカルレッスン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho wants to learn Noah’s rock vocals and receives praise from Noah for already having many natural strengths as a singer",
+    "keywords": [
+     "Rock vocals",
+     "Natural talent",
+     "Vocal lesson"
+    ],
+    "queries": [
+     "Eunho Rock vocals Natural talent",
+     "Noah Rock vocals Vocal lesson"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎表示想向諾亞學習搖滾唱腔，諾亞則稱讚銀虎本來就擁有很多歌唱上的優勢",
+    "keywords": [
+     "搖滾唱腔",
+     "歌唱優勢",
+     "歌唱課"
+    ],
+    "queries": [
+     "銀虎 搖滾唱腔 歌唱優勢",
+     "諾亞 搖滾唱腔 歌唱課"
+    ]
+   }
+  },
+  {
+   "start": 3431,
+   "ko": "노아가 호흡 30과 소리 70의 비율로 곡의 기승전결을 살리자고 한다",
+   "ja": {
+    "summary": "ノアが曲の終盤は呼吸を30、声を70くらいにすると、歌の起承転結がよりはっきりすると提案する",
+    "keywords": [
+     "呼吸30",
+     "声70",
+     "起承転結",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ノア 呼吸30 声70",
+     "ノア 呼吸30 起承転結"
+    ]
+   },
+   "en": {
+    "summary": "Noah suggests a ratio of about 30 percent breath and 70 percent sound toward the ending to emphasize the song’s emotional progression",
+    "keywords": [
+     "30 percent breath",
+     "70 percent sound",
+     "Emotional progression"
+    ],
+    "queries": [
+     "Noah 30 percent breath 70 percent sound",
+     "Noah 30 percent breath Emotional progression"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提議歌曲尾段可以採用氣息30、聲音70左右的比例，讓整首歌的起承轉合更加明顯",
+    "keywords": [
+     "氣息30",
+     "聲音70",
+     "起承轉合"
+    ],
+    "queries": [
+     "諾亞 氣息30 聲音70",
+     "諾亞 氣息30 起承轉合"
+    ]
+   }
+  },
+  {
+   "start": 3486,
+   "ko": "은호가 R&B에 잘 맞는 목소리라는 평가를 받는다",
+   "ja": {
+    "summary": "ウノがR&Bに適した声質だと評価され、洗練されたポップ調の曲も得意な歌い手だと言われる",
+    "keywords": [
+     "R&B",
+     "声質",
+     "ポップ調",
+     "ボーカルレッスン"
+    ],
+    "queries": [
+     "ウノ R&B 声質",
+     "ウノ R&B ポップ調"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is praised for having a voice suited to R&B and is described as especially good at refined, pop-style songs",
+    "keywords": [
+     "R&B",
+     "Vocal tone",
+     "Pop songs"
+    ],
+    "queries": [
+     "Eunho R&B Vocal tone",
+     "Eunho R&B Pop songs"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被評為擁有非常適合R&B的聲線，也很擅長較有流行感、風格細緻的歌曲",
+    "keywords": [
+     "R&B",
+     "聲線",
+     "流行歌曲"
+    ],
+    "queries": [
+     "銀虎 R&B 聲線",
+     "銀虎 R&B 流行歌曲"
+    ]
+   }
+  },
+  {
+   "start": 3590,
+   "ko": "노아가 은호가 라이브를 정말 잘한다고 강조한다",
+   "ja": {
+    "summary": "ノアが喉の調子が普段と違うウノに対し、ウノは本当にライブが上手いと視聴者に繰り返し強調する",
+    "keywords": [
+     "ライブ歌唱力",
+     "喉の乾燥",
+     "歌唱レッスン"
+    ],
+    "queries": [
+     "ウノ ライブ歌唱力 喉の乾燥",
+     "ノア ライブ歌唱力 歌唱レッスン"
+    ]
+   },
+   "en": {
+    "summary": "Noah repeatedly emphasizes to viewers that Eunho sings very well live, while Eunho struggles with a dry throat that day",
+    "keywords": [
+     "Live vocal skills",
+     "Dry throat",
+     "Vocal lesson"
+    ],
+    "queries": [
+     "Eunho Live vocal skills Dry throat",
+     "Noah Live vocal skills Vocal lesson"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎當天喉嚨較乾影響歌唱狀態，諾亞向觀眾反覆強調銀虎平常的現場演唱實力真的很好",
+    "keywords": [
+     "現場演唱實力",
+     "喉嚨乾燥",
+     "歌唱課"
+    ],
+    "queries": [
+     "銀虎 現場演唱實力 喉嚨乾燥",
+     "諾亞 現場演唱實力 歌唱課"
+    ]
+   }
+  },
+  {
+   "start": 3740,
+   "ko": "은호가 노래를 원래 잘하는 멤버라며 명불허전이라는 평가를 받는다",
+   "ja": {
+    "summary": "ウノが元々歌が上手いメンバーとして名に恥じない実力だと評価され、バラードでの表現について助言を受ける",
+    "keywords": [
+     "名に恥じない実力",
+     "バラード",
+     "R&Bらしさ"
+    ],
+    "queries": [
+     "ウノ 名に恥じない実力 バラード",
+     "ウノ 名に恥じない実力 R&Bらしさ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho receives praise as a singer who lives up to his reputation and receives feedback about expressing ballads with less R&B styling",
+    "keywords": [
+     "Vocal reputation",
+     "Ballad interpretation",
+     "R&B styling"
+    ],
+    "queries": [
+     "Eunho Vocal reputation Ballad interpretation",
+     "Eunho Vocal reputation R&B styling"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎被稱讚原本就很會唱歌、果然名不虛傳，並獲得關於抒情歌中R&B唱腔的建議",
+    "keywords": [
+     "名不虛傳",
+     "抒情歌",
+     "R&B唱腔"
+    ],
+    "queries": [
+     "銀虎 名不虛傳 抒情歌",
+     "銀虎 名不虛傳 R&B唱腔"
+    ]
+   }
+  },
+  {
+   "start": 3855,
+   "ko": "노아가 동생들에게 베텔기우스를 배우고 싶다는 요청을 받는다",
+   "ja": {
+    "summary": "ノアが弟メンバーから日本語のカバー曲『ベテルギウス』を習いたいとリクエストされ、歌唱指導に入る",
+    "keywords": [
+     "ベテルギウス",
+     "日本語の歌",
+     "ロックボーカル"
+    ],
+    "queries": [
+     "ノア ベテルギウス 日本語の歌",
+     "ノア ベテルギウス ロックボーカル"
+    ]
+   },
+   "en": {
+    "summary": "Noah receives requests from the younger members to teach his Japanese cover of “Betelgeuse” despite the difficulty of singing in Japanese",
+    "keywords": [
+     "Betelgeuse",
+     "Japanese song",
+     "Rock vocals"
+    ],
+    "queries": [
+     "Noah Betelgeuse Japanese song",
+     "Noah Betelgeuse Rock vocals"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞收到弟弟們的點歌教學要求，即使日文歌曲有難度，他們仍然想學他的翻唱曲《Betelgeuse》",
+    "keywords": [
+     "Betelgeuse",
+     "日文歌曲",
+     "搖滾唱腔"
+    ],
+    "queries": [
+     "諾亞 Betelgeuse 日文歌曲",
+     "諾亞 Betelgeuse 搖滾唱腔"
+    ]
+   }
+  },
+  {
+   "start": 3915,
+   "ko": "노아가 음을 천천히 꺾는 부분을 짚는다",
+   "ja": {
+    "summary": "ノアが音をゆっくり曲げるベンディングと、ロックでは素早く音を引き上げるベンディングとの違いを解説する",
+    "keywords": [
+     "ベンディング",
+     "音の曲げ方",
+     "ロックとバラード"
+    ],
+    "queries": [
+     "ノア ベンディング 音の曲げ方",
+     "ノア ベンディング ロックとバラード"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains slow pitch bending in ballads and contrasts it with the faster bending used in rock to maintain tension",
+    "keywords": [
+     "Pitch bending",
+     "Bending speed",
+     "Rock and ballads"
+    ],
+    "queries": [
+     "Noah Pitch bending Bending speed",
+     "Noah Pitch bending Rock and ballads"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞講解抒情歌曲中較慢的滑音技巧，並比較搖滾歌曲快速拉高音符以維持張力的唱法",
+    "keywords": [
+     "滑音",
+     "滑音速度",
+     "搖滾與抒情歌"
+    ],
+    "queries": [
+     "諾亞 滑音 滑音速度",
+     "諾亞 滑音 搖滾與抒情歌"
+    ]
+   }
+  },
+  {
+   "start": 4125,
+   "ko": "노아가 공기는 10만 쓰고 소리를 90으로 끌고 가는 방법을 설명한다",
+   "ja": {
+    "summary": "ノアが『ベテルギウス』のライブ練習では、息を使う箇所と空気10・声90で歌う箇所を考えると説明する",
+    "keywords": [
+     "ベテルギウス",
+     "空気10",
+     "声90",
+     "呼吸配分"
+    ],
+    "queries": [
+     "ノア ベテルギウス 空気10",
+     "ノア ベテルギウス 声90"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains how he plans breath distribution for “Betelgeuse,” describing passages where he would use about 10 percent air and 90 percent sound",
+    "keywords": [
+     "Betelgeuse",
+     "10 percent air",
+     "90 percent sound",
+     "Breath distribution"
+    ],
+    "queries": [
+     "Noah Betelgeuse 10 percent air",
+     "Noah Betelgeuse 90 percent sound"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞以《Betelgeuse》為例說明演唱時的氣息分配，有些段落會用空氣10、聲音90的比例",
+    "keywords": [
+     "Betelgeuse",
+     "空氣10",
+     "聲音90",
+     "氣息分配"
+    ],
+    "queries": [
+     "諾亞 Betelgeuse 空氣10",
+     "諾亞 Betelgeuse 聲音90"
+    ]
+   }
+  },
+  {
+   "start": 4271,
+   "ko": "노아가 동생에게 평소에도 자주 듣는 팬이라는 고백을 듣는다",
+   "ja": {
+    "summary": "ノアが弟メンバーから『ベテルギウス』を普段からよく聴いていて、もともとファンなのだと打ち明けられる",
+    "keywords": [
+     "ベテルギウス",
+     "普段から聴く曲",
+     "ファンの発言"
+    ],
+    "queries": [
+     "ノア ベテルギウス 普段から聴く曲",
+     "ノア ベテルギウス ファンの発言"
+    ]
+   },
+   "en": {
+    "summary": "Noah hears a younger member say he regularly listens to Noah’s “Betelgeuse” cover and has long been a fan of his singing",
+    "keywords": [
+     "Betelgeuse",
+     "Regular listening",
+     "Fan admission"
+    ],
+    "queries": [
+     "Noah Betelgeuse Regular listening",
+     "Noah Betelgeuse Fan admission"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞聽到弟弟表示平常就經常聽他翻唱的《Betelgeuse》，還坦言自己就是他的粉絲",
+    "keywords": [
+     "Betelgeuse",
+     "平常常聽",
+     "粉絲發言"
+    ],
+    "queries": [
+     "諾亞 Betelgeuse 平常常聽",
+     "諾亞 Betelgeuse 粉絲發言"
+    ]
+   }
+  },
+  {
+   "start": 4464,
+   "ko": "하민이 막내 차례가 되자 스스로 0점이라며 긴장한다",
+   "ja": {
+    "summary": "ハミンが末っ子の順番になって『ベテルギウス』に挑戦しようとするが、自分は0点だと言って緊張する",
+    "keywords": [
+     "ベテルギウス",
+     "末っ子の順番",
+     "0点"
+    ],
+    "queries": [
+     "ハミン ベテルギウス 末っ子の順番",
+     "ハミン ベテルギウス 0点"
+    ]
+   },
+   "en": {
+    "summary": "Hamin becomes nervous when it is the youngest member’s turn to try singing “Betelgeuse” and gives himself a score of zero",
+    "keywords": [
+     "Betelgeuse",
+     "Youngest member’s turn",
+     "Zero points"
+    ],
+    "queries": [
+     "Hamin Betelgeuse Youngest member’s turn",
+     "Hamin Betelgeuse Zero points"
+    ]
+   },
+   "tw": {
+    "summary": "輪到忙內河玟挑戰《Betelgeuse》時，他顯得很緊張，還沒開始就先說自己是零分",
+    "keywords": [
+     "Betelgeuse",
+     "忙內順序",
+     "零分"
+    ],
+    "queries": [
+     "河玟 Betelgeuse 忙內順序",
+     "河玟 Betelgeuse 零分"
+    ]
+   }
+  },
+  {
+   "start": 4588,
+   "ko": "하민이 곡을 익히면 훨씬 잘할 수 있다는 격려를 받는다",
+   "ja": {
+    "summary": "ハミンが『ベテルギウス』をまだ十分に覚えていないだけで、曲に慣れればもっと上手く歌えると励まされる",
+    "keywords": [
+     "ベテルギウス",
+     "曲の習熟",
+     "歌唱練習"
+    ],
+    "queries": [
+     "ハミン ベテルギウス 曲の習熟",
+     "ハミン ベテルギウス 歌唱練習"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is encouraged that he will sing “Betelgeuse” much better once he knows the song well and becomes familiar with it",
+    "keywords": [
+     "Betelgeuse",
+     "Song familiarity",
+     "Vocal practice"
+    ],
+    "queries": [
+     "Hamin Betelgeuse Song familiarity",
+     "Hamin Betelgeuse Vocal practice"
+    ]
+   },
+   "tw": {
+    "summary": "河玟受到鼓勵，現在只是還不熟悉《Betelgeuse》這首歌，等熟悉旋律和唱法後就能唱得更好",
+    "keywords": [
+     "Betelgeuse",
+     "熟悉歌曲",
+     "歌唱練習"
+    ],
+    "queries": [
+     "河玟 Betelgeuse 熟悉歌曲",
+     "河玟 Betelgeuse 歌唱練習"
+    ]
+   }
+  },
+  {
+   "start": 4602,
+   "ko": "은호가 목소리를 긁는 기술이 늘어 하민이 연습법을 물어볼 상대로 꼽힌다",
+   "ja": {
+    "summary": "ウノが声をかすれさせる歌唱表現で上達したと評価され、ハミンが練習方法を聞く相手として勧められる",
+    "keywords": [
+     "かすれ声",
+     "ロックボーカル",
+     "練習方法"
+    ],
+    "queries": [
+     "ウノ かすれ声 ロックボーカル",
+     "ハミン かすれ声 練習方法"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is praised for improving his raspy vocal technique, and Hamin is encouraged to ask Eunho about how he practiced it",
+    "keywords": [
+     "Raspy vocals",
+     "Rock vocals",
+     "Practice methods"
+    ],
+    "queries": [
+     "Eunho Raspy vocals Rock vocals",
+     "Hamin Raspy vocals Practice methods"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎的搖滾沙啞唱腔進步很多，因此被推薦為河玟可以請教相關練習方法的對象",
+    "keywords": [
+     "沙啞唱腔",
+     "搖滾歌唱",
+     "練習方法"
+    ],
+    "queries": [
+     "銀虎 沙啞唱腔 搖滾歌唱",
+     "河玟 沙啞唱腔 練習方法"
+    ]
+   }
+  },
+  {
+   "start": 4782,
+   "ko": "노아·은호·하민이 예준과 공동 2등이라 주장하다 뒤에서 1등이라는 말을 듣는다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが以前のゲームでイェジュンと同率2位だったと言うと、後ろから1位だと突っ込まれる",
+    "keywords": [
+     "同率2位",
+     "最下位",
+     "クレイジーアーケード"
+    ],
+    "queries": [
+     "ノア 同率2位 最下位",
+     "ウノ 同率2位 クレイジーアーケード"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin bring up a claimed joint second place with Yejun, only to hear that it was first from the bottom",
+    "keywords": [
+     "Joint second place",
+     "Last place",
+     "Crazy Arcade"
+    ],
+    "queries": [
+     "Noah Joint second place Last place",
+     "Eunho Joint second place Crazy Arcade"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟提起先前與藝俊並列第二名的成績，卻被吐槽其實是倒數第一",
+    "keywords": [
+     "並列第二",
+     "倒數第一",
+     "爆爆王"
+    ],
+    "queries": [
+     "諾亞 並列第二 倒數第一",
+     "銀虎 並列第二 爆爆王"
+    ]
+   }
+  },
+  {
+   "start": 4888,
+   "ko": "노아가 뚝스와 크레이지 아케이드 대결을 준비한다",
+   "ja": {
+    "summary": "ノアがスタッフのトゥクスとクレイジーアーケードで対決することになり、ゲームを始める準備をする",
+    "keywords": [
+     "クレイジーアーケード",
+     "スタッフ対決",
+     "ゲーム準備"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード スタッフ対決",
+     "ノア クレイジーアーケード ゲーム準備"
+    ]
+   },
+   "en": {
+    "summary": "Noah prepares for a competitive round of Crazy Arcade against the staff known as Dduks, getting ready to start the game",
+    "keywords": [
+     "Crazy Arcade",
+     "Staff match",
+     "Game setup"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Staff match",
+     "Noah Crazy Arcade Game setup"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞準備和被稱為Dduks的工作人員進行《爆爆王》對決，開始為遊戲比賽做準備",
+    "keywords": [
+     "爆爆王",
+     "工作人員對決",
+     "遊戲準備"
+    ],
+    "queries": [
+     "諾亞 爆爆王 工作人員對決",
+     "諾亞 爆爆王 遊戲準備"
+    ]
+   }
+  },
+  {
+   "start": 5078,
+   "ko": "하민이 초록색 캐릭터로 소개된다",
+   "ja": {
+    "summary": "ハミンがクレイジーアーケードの対戦中に緑色のキャラクターを操作しているプレイヤーだと紹介される",
+    "keywords": [
+     "クレイジーアーケード",
+     "緑色のキャラクター",
+     "プレイヤー識別"
+    ],
+    "queries": [
+     "ハミン クレイジーアーケード 緑色のキャラクター",
+     "ハミン クレイジーアーケード プレイヤー識別"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is introduced as the player controlling the green character in Crazy Arcade so viewers can identify him during the match",
+    "keywords": [
+     "Crazy Arcade",
+     "Green character",
+     "Player identification"
+    ],
+    "queries": [
+     "Hamin Crazy Arcade Green character",
+     "Hamin Crazy Arcade Player identification"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在《爆爆王》對戰中被介紹為操作綠色角色的玩家，讓觀眾知道畫面中哪一個角色是他",
+    "keywords": [
+     "爆爆王",
+     "綠色角色",
+     "玩家辨識"
+    ],
+    "queries": [
+     "河玟 爆爆王 綠色角色",
+     "河玟 爆爆王 玩家辨識"
+    ]
+   }
+  },
+  {
+   "start": 5270,
+   "ko": "노아·은호·하민이 하늘에서 실드가 날아왔다고 주장한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがクレイジーアーケードの対戦で、シールドのアイテムが空から飛んできたと主張する",
+    "keywords": [
+     "クレイジーアーケード",
+     "シールド",
+     "空から飛ぶアイテム"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード シールド",
+     "ウノ クレイジーアーケード 空から飛ぶアイテム"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin claim that a shield item came flying down from the sky during their Crazy Arcade match",
+    "keywords": [
+     "Crazy Arcade",
+     "Shield item",
+     "Falling item"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Shield item",
+     "Eunho Crazy Arcade Falling item"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟在《爆爆王》的對戰過程中，聲稱有護盾道具從天空中飛了過來",
+    "keywords": [
+     "爆爆王",
+     "護盾道具",
+     "天空掉落道具"
+    ],
+    "queries": [
+     "諾亞 爆爆王 護盾道具",
+     "銀虎 爆爆王 天空掉落道具"
+    ]
+   }
+  },
+  {
+   "start": 5398,
+   "ko": "노아·은호·하민이 뚝스 1번이 사기를 쳤다며 항의한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがクレイジーアーケードでスタッフ側のトゥクス1番も不正をしたと言って抗議する",
+    "keywords": [
+     "クレイジーアーケード",
+     "トゥクス1番",
+     "不正疑惑"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード トゥクス1番",
+     "ウノ クレイジーアーケード 不正疑惑"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin protest during Crazy Arcade, claiming that the staff player known as Dduks number one cheated as well",
+    "keywords": [
+     "Crazy Arcade",
+     "Dduks number one",
+     "Cheating claim"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Dduks number one",
+     "Eunho Crazy Arcade Cheating claim"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟玩《爆爆王》時出聲抗議，聲稱工作人員隊的Dduks一號也有作弊",
+    "keywords": [
+     "爆爆王",
+     "Dduks一號",
+     "作弊質疑"
+    ],
+    "queries": [
+     "諾亞 爆爆王 Dduks一號",
+     "銀虎 爆爆王 作弊質疑"
+    ]
+   }
+  },
+  {
+   "start": 5600,
+   "ko": "노아·은호·하민이 쉽게 죽지 않겠다며 버틴다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがクレイジーアーケードの対戦中、そう簡単にはやられないと宣言して粘り強く戦う",
+    "keywords": [
+     "クレイジーアーケード",
+     "生き残り",
+     "粘り強い対戦"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード 生き残り",
+     "ウノ クレイジーアーケード 粘り強い対戦"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin insist that they will not go down easily and keep fighting to survive the Crazy Arcade round",
+    "keywords": [
+     "Crazy Arcade",
+     "Staying alive",
+     "Determined play"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Staying alive",
+     "Eunho Crazy Arcade Determined play"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟在《爆爆王》的對戰中宣稱不會輕易被淘汰，繼續努力在場上撐下去",
+    "keywords": [
+     "爆爆王",
+     "場上生存",
+     "堅持對戰"
+    ],
+    "queries": [
+     "諾亞 爆爆王 場上生存",
+     "銀虎 爆爆王 堅持對戰"
+    ]
+   }
+  },
+  {
+   "start": 5815,
+   "ko": "노아·은호·하민이 유령에게 닿아도 죽는다는 걸 깨닫는다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがクレイジーアーケードで幽霊に襲われ、幽霊に触れるだけでもやられることに気づく",
+    "keywords": [
+     "クレイジーアーケード",
+     "幽霊",
+     "接触で脱落"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード 幽霊",
+     "ウノ クレイジーアーケード 接触で脱落"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin discover during Crazy Arcade that touching a ghost can also eliminate a player from the round",
+    "keywords": [
+     "Crazy Arcade",
+     "Ghost",
+     "Contact elimination"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Ghost",
+     "Eunho Crazy Arcade Contact elimination"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟在《爆爆王》遇到幽靈襲擊後，才發現即使只是碰到幽靈也會遭到淘汰",
+    "keywords": [
+     "爆爆王",
+     "幽靈",
+     "碰觸淘汰"
+    ],
+    "queries": [
+     "諾亞 爆爆王 幽靈",
+     "銀虎 爆爆王 碰觸淘汰"
+    ]
+   }
+  },
+  {
+   "start": 5994,
+   "ko": "노아·은호·하민이 오랜만에 크아를 한다며 반가워한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがクレイジーアーケードを本当に久しぶりに遊んでいると話しながら、対戦を続ける",
+    "keywords": [
+     "クレイジーアーケード",
+     "久々のプレイ",
+     "アイテム不足"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード 久々のプレイ",
+     "ウノ クレイジーアーケード アイテム不足"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin enjoy returning to Crazy Arcade after a long time away while continuing to compete for items",
+    "keywords": [
+     "Crazy Arcade",
+     "Returning to play",
+     "Item shortage"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Returning to play",
+     "Eunho Crazy Arcade Item shortage"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟感嘆真的很久沒有玩《爆爆王》，一邊回味遊戲一邊繼續進行道具對戰",
+    "keywords": [
+     "爆爆王",
+     "睽違已久再玩",
+     "道具不足"
+    ],
+    "queries": [
+     "諾亞 爆爆王 睽違已久再玩",
+     "銀虎 爆爆王 道具不足"
+    ]
+   }
+  },
+  {
+   "start": 6185,
+   "ko": "노아·은호·하민이 3대 2라는 점수와 다음 판 승리 조건을 확인한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがクレイジーアーケードの得点は3対2で、次の試合に勝てば決着がつくと確認する",
+    "keywords": [
+     "クレイジーアーケード",
+     "3対2",
+     "勝利条件"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード 3対2",
+     "ウノ クレイジーアーケード 勝利条件"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin confirm the Crazy Arcade score is three to two and that winning the next round would finish the match",
+    "keywords": [
+     "Crazy Arcade",
+     "Three to two",
+     "Match point"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Three to two",
+     "Eunho Crazy Arcade Match point"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟確認《爆爆王》目前比分為三比二，只要下一局獲勝就能結束整場對決",
+    "keywords": [
+     "爆爆王",
+     "三比二",
+     "賽末點"
+    ],
+    "queries": [
+     "諾亞 爆爆王 三比二",
+     "銀虎 爆爆王 賽末點"
+    ]
+   }
+  },
+  {
+   "start": 6441,
+   "ko": "노아·은호·하민이 이번이 진짜 마지막이냐며 한 판을 더 시작한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが3対3に追いつかれ、クレイジーアーケードで本当に最後の一戦なのかと確認して始める",
+    "keywords": [
+     "クレイジーアーケード",
+     "3対3",
+     "最終戦"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード 3対3",
+     "ウノ クレイジーアーケード 最終戦"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin reach a three-to-three tie and start what they ask is genuinely the final Crazy Arcade round",
+    "keywords": [
+     "Crazy Arcade",
+     "Three-to-three tie",
+     "Final round"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Three-to-three tie",
+     "Eunho Crazy Arcade Final round"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟在《爆爆王》打成三比三平手，再次確認這次是否真的是最後一局後開戰",
+    "keywords": [
+     "爆爆王",
+     "三比三平手",
+     "最後一局"
+    ],
+    "queries": [
+     "諾亞 爆爆王 三比三平手",
+     "銀虎 爆爆王 最後一局"
+    ]
+   }
+  },
+  {
+   "start": 6512,
+   "ko": "은호가 날아갔다는 중계의 주인공이 된다",
+   "ja": {
+    "summary": "ウノがクレイジーアーケードの終盤で突然やられ、飛んでいったと仲間に実況されてしまう",
+    "keywords": [
+     "クレイジーアーケード",
+     "吹き飛ばされる",
+     "脱落"
+    ],
+    "queries": [
+     "ウノ クレイジーアーケード 吹き飛ばされる",
+     "ウノ クレイジーアーケード 脱落"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is suddenly eliminated during the final Crazy Arcade rounds, and a teammate announces that he has been sent flying",
+    "keywords": [
+     "Crazy Arcade",
+     "Sent flying",
+     "Elimination"
+    ],
+    "queries": [
+     "Eunho Crazy Arcade Sent flying",
+     "Eunho Crazy Arcade Elimination"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在《爆爆王》接近尾聲的對戰中突然遭到淘汰，其他成員還即時轉播他飛出去的情況",
+    "keywords": [
+     "爆爆王",
+     "飛出去",
+     "淘汰"
+    ],
+    "queries": [
+     "銀虎 爆爆王 飛出去",
+     "銀虎 爆爆王 淘汰"
+    ]
+   }
+  },
+  {
+   "start": 6759,
+   "ko": "노아·은호·하민이 상대는 큰 모니터를 보고 한다며 장비 차이를 지적한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンがクレイジーアーケードの相手チームは大きなモニターで遊んでいると設備の差を指摘する",
+    "keywords": [
+     "クレイジーアーケード",
+     "大型モニター",
+     "設備の差"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード 大型モニター",
+     "ウノ クレイジーアーケード 設備の差"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin point out that the opposing Crazy Arcade team uses a bigger monitor, blaming the difference in equipment",
+    "keywords": [
+     "Crazy Arcade",
+     "Large monitor",
+     "Equipment difference"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Large monitor",
+     "Eunho Crazy Arcade Equipment difference"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟指出《爆爆王》對手使用較大的螢幕，認為雙方設備及視野大小有差異",
+    "keywords": [
+     "爆爆王",
+     "大螢幕",
+     "設備差異"
+    ],
+    "queries": [
+     "諾亞 爆爆王 大螢幕",
+     "銀虎 爆爆王 設備差異"
+    ]
+   }
+  },
+  {
+   "start": 6831,
+   "ko": "노아·은호·하민이 캐시를 쓴 사람을 이겼다고 위안하면서도 최종 패배를 인정한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが課金した相手にも勝てたと自分たちを慰めつつ、クレイジーアーケードの最終的な敗北を認める",
+    "keywords": [
+     "クレイジーアーケード",
+     "課金プレイヤー",
+     "敗北",
+     "セレモニー"
+    ],
+    "queries": [
+     "ノア クレイジーアーケード 課金プレイヤー",
+     "ウノ クレイジーアーケード 敗北"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin console themselves for beating a paying player but ultimately acknowledge their overall defeat in Crazy Arcade",
+    "keywords": [
+     "Crazy Arcade",
+     "Paying player",
+     "Defeat",
+     "Celebration pose"
+    ],
+    "queries": [
+     "Noah Crazy Arcade Paying player",
+     "Eunho Crazy Arcade Defeat"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟以曾打贏課金玩家來安慰自己，但最後仍承認《爆爆王》整場對決輸了",
+    "keywords": [
+     "爆爆王",
+     "課金玩家",
+     "最終落敗",
+     "慶祝姿勢"
+    ],
+    "queries": [
+     "諾亞 爆爆王 課金玩家",
+     "銀虎 爆爆王 最終落敗"
+    ]
+   }
+  },
+  {
+   "start": 7082,
+   "ko": "노아·은호·하민이 남은 기간 마음을 차분히 정리하고 감기를 조심하라고 응원한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが大学修学能力試験を控える受験生に、残りの日々は心を落ち着けて風邪に気をつけてと応援する",
+    "keywords": [
+     "大学修学能力試験",
+     "受験生",
+     "風邪予防"
+    ],
+    "queries": [
+     "ノア 大学修学能力試験 受験生",
+     "ウノ 大学修学能力試験 風邪予防"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin encourage students facing the Korean college entrance exam to stay calm during the remaining days and avoid catching colds",
+    "keywords": [
+     "Korean college entrance exam",
+     "Test takers",
+     "Cold prevention"
+    ],
+    "queries": [
+     "Noah Korean college entrance exam Test takers",
+     "Eunho Korean college entrance exam Cold prevention"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟鼓勵準備韓國大學入學考試的考生，剩下的日子保持心情平靜、當心別感冒",
+    "keywords": [
+     "韓國大學入學考試",
+     "考生",
+     "預防感冒"
+    ],
+    "queries": [
+     "諾亞 韓國大學入學考試 考生",
+     "銀虎 韓國大學入學考試 預防感冒"
+    ]
+   }
+  },
+  {
+   "start": 7187,
+   "ko": "노아·은호·하민이 시험을 보고 돌아올 고3 플리들을 떠올린다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが高校3年生のPLLIが大学修学能力試験を終えて戻ってくるのを待つと伝える",
+    "keywords": [
+     "高校3年生",
+     "大学修学能力試験",
+     "待ってるね"
+    ],
+    "queries": [
+     "ノア 高校3年生 大学修学能力試験",
+     "ウノ 高校3年生 待ってるね"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin say they will wait for PLLI in their final high school year to return after taking the entrance exam",
+    "keywords": [
+     "High school seniors",
+     "College entrance exam",
+     "Wait for you"
+    ],
+    "queries": [
+     "Noah High school seniors College entrance exam",
+     "Eunho High school seniors Wait for you"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟表示會等高三考生PLLI考完韓國大學入學考試後回來，並選擇歌曲《等你》",
+    "keywords": [
+     "高三考生",
+     "韓國大學入學考試",
+     "等你"
+    ],
+    "queries": [
+     "諾亞 高三考生 韓國大學入學考試",
+     "銀虎 高三考生 等你"
+    ]
+   }
+  },
+  {
+   "start": 7425,
+   "ko": "노아·은호·하민이 시험 파이팅을 외치며 마무리한다",
+   "ja": {
+    "summary": "ノア、ウノ、ハミンが試験を受ける視聴者たちに頑張ってとエールを送り、体調を気遣いながら配信を締めくくる",
+    "keywords": [
+     "試験へのエール",
+     "受験生",
+     "喉の体調"
+    ],
+    "queries": [
+     "ノア 試験へのエール 受験生",
+     "ウノ 試験へのエール 喉の体調"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Eunho and Hamin cheer on viewers taking their exams, wish them good night and end the livestream with words of encouragement",
+    "keywords": [
+     "Exam encouragement",
+     "Test takers",
+     "Throat care"
+    ],
+    "queries": [
+     "Noah Exam encouragement Test takers",
+     "Eunho Exam encouragement Throat care"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、銀虎和河玟大喊考試加油，向考生觀眾送上祝福並提醒注意喉嚨狀況，為直播畫下句點",
+    "keywords": [
+     "考試加油",
+     "考生",
+     "喉嚨保養"
+    ],
+    "queries": [
+     "諾亞 考試加油 考生",
+     "銀虎 考試加油 喉嚨保養"
+    ]
+   }
+  }
+ ]
+}
