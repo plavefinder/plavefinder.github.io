@@ -6,13 +6,14 @@
    "start": 5182,
    "ko": "은호가 점심과 저녁 사이에 중간 점심을 만들어 바지락 칼국수를 넣는다",
    "ja": {
-    "summary": "ウノが昼食と夕食の間に「中間ランチ」を作り、アサリのカルグクスを入れる",
+    "summary": "ウノが昼食と夕食の間に「中間ランチ」を新設し、メニューにアサリのカルグクスを加える",
     "keywords": [
      "ランチ",
      "昼ごはん",
      "カルグクス",
      "献立",
-     "ダイエット"
+     "中間ランチ",
+     "アサリ"
     ],
     "queries": [
      "ウノ お昼ごはん 2回",
@@ -20,7 +21,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho invents a “middle lunch” between lunch and dinner and fills it with clam kalguksu",
+    "summary": "Eunho squeezes in a “middle lunch” between lunch and dinner and puts clam kalguksu on the menu",
     "keywords": [
      "second lunch",
      "middle lunch",
@@ -34,7 +35,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎在午餐和晚餐之間加了一頓「中間午餐」，還排了蛤蜊刀切麵",
+    "summary": "銀虎在午餐和晚餐之間多排了一頓「中間午餐」，菜單上還有蛤蜊刀切麵",
     "keywords": [
      "中間午餐",
      "兩頓午餐",

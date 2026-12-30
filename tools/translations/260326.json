@@ -6,7 +6,7 @@
    "start": 3920,
    "ko": "노아가 자기가 했던 이상한 말들을 다시 맞혀 보면서 스스로 심각하다고 놀란다",
    "ja": {
-    "summary": "ノアが過去に言った変な言葉「ノア語」を自分で当ててみて、自分でも深刻だと驚く",
+    "summary": "ノアが自分の変な言葉「ノア語」を当てるクイズに挑戦し、自分でもこんなにひどいのかと驚く",
     "keywords": [
      "ノア語",
      "パンゲパンゲ",
@@ -19,7 +19,7 @@
     ]
    },
    "en": {
-    "summary": "Noah tries to guess his own odd phrases, “Noah language”, and is shocked at how serious it is",
+    "summary": "Noah tries to guess his own odd phrases, known as “Noah language”, and can’t believe how bad they are",
     "keywords": [
      "Noah language",
      "Panggae Panggae",
@@ -32,7 +32,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞重新猜自己說過的怪話「諾亞語」，連自己都嚇到，覺得很嚴重",
+    "summary": "諾亞挑戰猜自己以前說過的怪話「諾亞語」，連自己都嚇一跳，沒想到這麼誇張",
     "keywords": [
      "諾亞語",
      "胖該胖該",

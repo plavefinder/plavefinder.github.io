@@ -20,13 +20,13 @@
     ]
    },
    "en": {
-    "summary": "Noah calls effervescent vitamins “bubble vitamins” and says he’s doing an Orthomol challenge",
+    "summary": "Noah gets a laugh by calling effervescent vitamins “bubble vitamins” and says he’s doing the “Sassomol” vitamin challenge",
     "keywords": [
      "effervescent vitamin",
      "bubble vitamin",
      "vitamin C",
-     "Orthomol",
-     "slip of the tongue"
+     "slip of the tongue",
+     "Sassomol"
     ],
     "queries": [
      "Noah bubble vitamin",
@@ -34,13 +34,14 @@
     ]
    },
    "tw": {
-    "summary": "諾亞把發泡錠說成「氣泡維他命」逗笑大家，還說自己正在挑戰吃 Orthomol",
+    "summary": "諾亞把發泡錠說成「氣泡維他命」逗笑大家，還說自己正在進行「사쏘몰」維他命挑戰",
     "keywords": [
      "發泡錠",
      "氣泡維他命",
      "維他命",
      "維他命C",
-     "口誤"
+     "口誤",
+     "Sassomol"
     ],
     "queries": [
      "諾亞 氣泡維他命",
@@ -57,7 +58,9 @@
      "芸術高校",
      "売店",
      "番長",
-     "設定"
+     "設定",
+     "ワルル",
+     "ノワール"
     ],
     "queries": [
      "イェジュン ファンマクチュン",
@@ -65,14 +68,15 @@
     ]
    },
    "en": {
-    "summary": "Yejun makes up a story that Hwang Makchun and Kwak Gitae were school bosses who met at their arts high school snack shop",
+    "summary": "Yejun makes up a backstory where Hwang Makchun and Kwak Gitae were school bosses who met at their arts high school snack shop, with fathers named Wareureu and Noir",
     "keywords": [
      "Hwang Makchun",
      "Kwak Gitae",
      "arts high school",
      "snack shop",
      "Noir",
-     "sequel"
+     "sequel",
+     "Wareureu"
     ],
     "queries": [
      "Yejun Hwang Makchun",
@@ -80,7 +84,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊設定黃莫春和郭基泰是在藝術高中福利社認識的老大，父親分別叫 Wareureu 和 Noir",
+    "summary": "藝俊替黃莫春和郭基泰編了背景故事：兩人是在藝術高中福利社認識的老大，父親分別叫 Wareureu 和 Noir",
     "keywords": [
      "黃莫春",
      "郭基泰",
@@ -88,7 +92,8 @@
      "福利社",
      "老大",
      "設定",
-     "Noir"
+     "Noir",
+     "Wareureu"
     ],
     "queries": [
      "藝俊 黃莫春",

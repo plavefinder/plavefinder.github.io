@@ -6,7 +6,7 @@
    "start": 5208,
    "ko": "바나나와 고구마뿐인 하민 냉장고를 보고 예준과 은호가 평소엔 배달 음식이 두 개는 있었다며 방송용 MSG를 쳤다고 의심한다",
    "ja": {
-    "summary": "バナナとさつまいもしかないハミンの冷蔵庫を見て、イェジュンとウノが配信用に「盛った」のではと疑う",
+    "summary": "ハミンの冷蔵庫にバナナやさつまいもしかないのを見て、イェジュンとウノが、いつもは出前が2つはあったのに配信用に「盛った」と疑う",
     "keywords": [
      "冷蔵庫",
      "バナナ",
@@ -20,14 +20,15 @@
     ]
    },
    "en": {
-    "summary": "Seeing only bananas and sweet potatoes in Hamin’s fridge, Yejun and Eunho suspect he staged it for the live",
+    "summary": "Seeing only bananas and sweet potatoes in Hamin’s fridge, when there are usually at least two takeout dishes, Yejun and Eunho suspect he staged it for the live",
     "keywords": [
      "fridge",
      "refrigerator",
      "banana",
      "sweet potato",
      "delivery food",
-     "staged"
+     "staged",
+     "takeout"
     ],
     "queries": [
      "Hamin fridge",
@@ -35,7 +36,7 @@
     ]
    },
    "tw": {
-    "summary": "看到河玟的冰箱只有香蕉和地瓜，藝俊和銀虎懷疑他是為了直播做效果",
+    "summary": "河玟的冰箱平常至少有兩樣外送，這次卻只有香蕉和地瓜，藝俊和銀虎懷疑他是為了直播做效果",
     "keywords": [
      "冰箱",
      "香蕉",

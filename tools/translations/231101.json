@@ -6,7 +6,7 @@
    "start": 1994,
    "ko": "예준이 착한 사람만 보이는 편지지라고 장난친다",
    "ja": {
-    "summary": "イェジュンが誕生日の手紙を「心のきれいな人にだけ見える便せん」だとふざける",
+    "summary": "イェジュンが「この便せんは心のきれいな人にしか見えない」と冗談を言う",
     "keywords": [
      "便せん",
      "手紙",
@@ -20,7 +20,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun jokes that his birthday letter is on paper only kind-hearted people can see",
+    "summary": "Yejun jokes that only kind-hearted people can see the letter paper he used for the birthday letter",
     "keywords": [
      "letter paper",
      "letter",
@@ -34,7 +34,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊開玩笑說，生日信用的是只有善良的人才看得見的信紙",
+    "summary": "藝俊開玩笑說，這張信紙只有心地善良的人才看得見",
     "keywords": [
      "信紙",
      "信",
@@ -64,12 +64,13 @@
     ]
    },
    "en": {
-    "summary": "Hamin says Eunho’s three-line poem answer “Mindaman” still makes him laugh",
+    "summary": "Hamin still cracks up at “Mindaman”, Eunho’s line from a three-line poem game (a Korean acrostic)",
     "keywords": [
      "Mindaman",
      "three-line poem",
      "birthday",
-     "funny"
+     "funny",
+     "acrostic"
     ],
     "queries": [
      "Eunho Mindaman",
@@ -77,7 +78,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟說銀虎三行詩的答案「Mindaman」到現在還是很好笑",
+    "summary": "河玟說，銀虎玩三行詩時接的那句「Mindaman」，現在想起來還是很好笑",
     "keywords": [
      "Mindaman",
      "三行詩",

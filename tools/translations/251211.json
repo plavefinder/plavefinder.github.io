@@ -49,13 +49,14 @@
    "start": 3018,
    "ko": "밤비가 헬스장 관장 콘셉트로 목도리 도마뱀 복근 운동을 시키고 펌프 업 더 볼륨에 맞춰 팔굽혀펴기를 한다",
    "ja": {
-    "summary": "ジムの館長になりきったバンビが、エリマキトカゲの腹筋運動や、Pump Up The Volumeに合わせた腕立て伏せをさせる",
+    "summary": "ジムの館長になりきったバンビが「エリマキトカゲ」の腹筋運動を教え、「Pump Up The Volume!」に合わせて一緒に腕立て伏せをする",
     "keywords": [
      "エリマキトカゲ",
      "腹筋",
      "腕立て伏せ",
      "体幹トレーニング",
-     "ジム"
+     "ジム",
+     "Pump Up The Volume"
     ],
     "queries": [
      "バンビ エリマキトカゲ",
@@ -63,13 +64,14 @@
     ]
    },
    "en": {
-    "summary": "Acting as a gym owner, Bamby makes them do the frilled lizard ab workout and push-ups to Pump Up The Volume",
+    "summary": "Acting as a gym owner, Bamby leads the frilled lizard ab workout and joins in for push-ups to “Pump Up The Volume!”",
     "keywords": [
      "frilled lizard",
      "core workout",
      "abs",
      "push-ups",
-     "gym"
+     "gym",
+     "Pump Up The Volume"
     ],
     "queries": [
      "Bamby frilled lizard",
@@ -83,7 +85,8 @@
      "腹肌",
      "核心運動",
      "伏地挺身",
-     "健身房"
+     "健身房",
+     "Pump Up The Volume"
     ],
     "queries": [
      "斑比 傘蜥蜴",

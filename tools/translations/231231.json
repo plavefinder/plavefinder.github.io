@@ -6,13 +6,15 @@
    "start": 1638,
    "ko": "왜요 후렴 멜로디가 나오자마자 예준이 작업실에서 안무까지 만들며 회사에 안무비를 청구해야 한다고 진지하게 말했다고 한다",
    "ja": {
-    "summary": "「WHY?」のサビのメロディーができた途端に振り付けまで作ったイェジュンが、会社に振り付け代を請求しないとと真顔で言ったという話",
+    "summary": "「WHY?」のサビのメロディーができた途端、イェジュンが作業室で振り付けまで作り、会社に振り付け代を請求しなきゃと真顔で言ったそうだ",
     "keywords": [
      "振り付け代",
      "請求",
      "サビ",
      "作業室",
-     "作曲"
+     "作曲",
+     "WHY",
+     "振付代"
     ],
     "queries": [
      "イェジュン 振り付け代",
@@ -20,12 +22,13 @@
     ]
    },
    "en": {
-    "summary": "As soon as the “WHY?” chorus was written, Yejun even made up the choreography and said with a straight face that he should bill the company for it",
+    "summary": "As soon as the “WHY?” chorus melody came together in the studio, Yejun made up the choreography too and said with a straight face that he should bill the company for it",
     "keywords": [
      "choreography fee",
      "bill the company",
      "chorus",
-     "studio"
+     "studio",
+     "WHY"
     ],
     "queries": [
      "Yejun choreography fee",
@@ -33,12 +36,13 @@
     ]
    },
    "tw": {
-    "summary": "《WHY?》副歌旋律一出來，藝俊連舞都編好了，還一臉認真地說要跟公司請編舞費",
+    "summary": "〈WHY?〉的副歌旋律一出來，藝俊就在工作室連舞都編好了，還一臉認真地說要跟公司請編舞費",
     "keywords": [
      "編舞費",
      "請款",
      "副歌",
-     "工作室"
+     "工作室",
+     "WHY"
     ],
     "queries": [
      "藝俊 編舞費",
@@ -50,7 +54,7 @@
    "start": 1831,
    "ko": "녹음실 유리 너머로 형들 목소리가 안 들려 하민이 불안했다고 하고 예준이 복화술을 한 거라고 장난친다",
    "ja": {
-    "summary": "録音室のガラス越しで兄さんたちの声が聞こえず不安だったというハミンに、イェジュンが「腹話術だよ」とふざける",
+    "summary": "ハミンが、録音室のガラス越しに兄さんたちの声が聞こえず不安だったと話すと、イェジュンが「腹話術だよ」とふざける",
     "keywords": [
      "腹話術",
      "録音室",
@@ -76,12 +80,13 @@
     ]
    },
    "tw": {
-    "summary": "河玟說隔著錄音室的玻璃聽不到哥哥們的聲音很不安，藝俊開玩笑說那是腹語",
+    "summary": "河玟說，隔著錄音室的玻璃聽不到哥哥們的聲音，讓他很不安，藝俊就開玩笑說那是腹語術",
     "keywords": [
      "腹語",
      "錄音室",
      "錄音",
-     "不安"
+     "不安",
+     "腹語術"
     ],
     "queries": [
      "藝俊 腹語",
@@ -107,7 +112,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby tries to name a water park with a huge slide but says “Caviar pirates”, and nobody understands him",
+    "summary": "Bamby tries to name a water park with a giant slide, but all he comes up with is “Caviar Pirates”, and nobody knows what he means",
     "keywords": [
      "caviar",
      "Caribbean Bay",
@@ -139,14 +144,15 @@
    "start": 3496,
    "ko": "새해까지 3분이 남자 노아가 3분 카레라고 하고 2024는 사리곰탕이라며 말장난을 한다",
    "ja": {
-    "summary": "新年まで残り3分になると、ノアが「3分カレー」とダジャレを言い、2024はサリコムタン麺だとふざける",
+    "summary": "年明けまであと3分と聞いたノアが「3分カレー」と返し、2024年の「サ（4）」にかけた「サリコムタン」というダジャレも飛び出す",
     "keywords": [
      "3分カレー",
      "サリコムタン",
      "カウントダウン",
      "ダジャレ",
      "大晦日",
-     "年越し"
+     "年越し",
+     "2024"
     ],
     "queries": [
      "ノア 3分カレー",
@@ -154,13 +160,14 @@
     ]
    },
    "en": {
-    "summary": "With three minutes left until New Year, Noah says “3-minute curry” and jokes that 2024 is Sarigomtang noodles",
+    "summary": "With three minutes left until New Year, Noah quips “3-minute curry”, and the “sa” (four) in 2024 gets turned into “Sarigomtang”, a beef bone soup",
     "keywords": [
      "3 minute curry",
      "Sarigomtang",
      "countdown",
      "pun",
-     "New Year"
+     "New Year",
+     "2024"
     ],
     "queries": [
      "Noah 3 minute curry",
@@ -168,14 +175,17 @@
     ]
    },
    "tw": {
-    "summary": "離新年只剩三分鐘，諾亞說「三分鐘咖哩」，還開玩笑說 2024 是牛骨湯麵",
+    "summary": "離新年只剩三分鐘，諾亞接了句「三分鐘咖哩」，還有人拿 2024 的「4」（韓文念 sa）玩諧音梗，變成「사리곰탕」（牛骨湯麵）",
     "keywords": [
      "三分鐘咖哩",
      "3分鐘咖哩",
      "牛骨湯麵",
      "倒數",
      "冷笑話",
-     "跨年"
+     "跨年",
+     "2024",
+     "諧音梗",
+     "Sarigomtang"
     ],
     "queries": [
      "諾亞 三分鐘咖哩",

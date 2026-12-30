@@ -11,7 +11,8 @@
      "オオカミ",
      "子犬",
      "わんこ",
-     "あだ名"
+     "あだ名",
+     "ヌクテンイ"
     ],
     "queries": [
      "ウノ オオカミ わんこ",
@@ -19,12 +20,14 @@
     ]
    },
    "en": {
-    "summary": "Noah sums it up: Eunho is a wolf when he works and a puppy the rest of the time",
+    "summary": "Noah calls Eunho “Neukdaengi”, a wolf-puppy, because he’s a wolf when he works and a puppy the rest of the time",
     "keywords": [
      "wolf",
      "puppy",
      "wolf dog",
-     "nickname"
+     "nickname",
+     "Neukdaengi",
+     "wolf pup"
     ],
     "queries": [
      "Eunho wolf puppy",
@@ -32,12 +35,13 @@
     ]
    },
    "tw": {
-    "summary": "諾亞總結說，銀虎工作時是狼，其他時間是小狗，所以是「狼狗狗」",
+    "summary": "諾亞說銀虎工作時是狼，其他時間是小狗，所以叫他「狼狗狗」（늑댕이）",
     "keywords": [
      "狼",
      "小狗",
      "狗狗",
-     "綽號"
+     "綽號",
+     "狼狗狗"
     ],
     "queries": [
      "銀虎 狼 小狗",
