@@ -1,0 +1,55 @@
+{
+ "videoId": "ND_RYGRrLjI",
+ "date": "2025-12-15",
+ "episodes": [
+  {
+   "start": 793,
+   "ko": "하민이 싱크대 역류와 현관문 고장으로 하루에 수리를 두 번 부르고 화장실 불도 안 꺼져 와르르 맨션이라고 한다",
+   "ja": {
+    "summary": "ハミンの家でシンクの逆流と玄関ドアの故障が重なり、一日に2回も修理を呼んで「ガラガラマンション」だと話す",
+    "keywords": [
+     "シンク",
+     "逆流",
+     "玄関",
+     "故障",
+     "修理",
+     "マンション"
+    ],
+    "queries": [
+     "ハミン 家 故障",
+     "ハミン シンク 逆流"
+    ]
+   },
+   "en": {
+    "summary": "Hamin calls his place a “crumbling mansion” after his sink backs up and his front door breaks, calling for repairs twice in one day",
+    "keywords": [
+     "sink",
+     "clogged sink",
+     "front door",
+     "broken",
+     "repair",
+     "crumbling mansion"
+    ],
+    "queries": [
+     "Hamin crumbling mansion",
+     "Hamin sink repair"
+    ]
+   },
+   "tw": {
+    "summary": "河玟家水槽倒灌、大門又壞掉，一天叫了兩次維修，說自己家是「崩塌公寓」",
+    "keywords": [
+     "水槽",
+     "倒灌",
+     "大門",
+     "故障",
+     "維修",
+     "崩塌公寓"
+    ],
+    "queries": [
+     "河玟 家裡 故障",
+     "河玟 水槽 倒灌"
+    ]
+   }
+  }
+ ]
+}

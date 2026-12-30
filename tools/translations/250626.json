@@ -1,0 +1,55 @@
+{
+ "videoId": "5drj4KxZ8wk",
+ "date": "2025-06-26",
+ "episodes": [
+  {
+   "start": 2329,
+   "ko": "밤비와 예준이 일본에서 매운 카레 10단계와 15단계를 먹었다며 맵부심 토크를 펼친다",
+   "ja": {
+    "summary": "バンビとイェジュンが日本で激辛カレーの10辛と15辛を食べたと、辛さ自慢をする",
+    "keywords": [
+     "カレー",
+     "激辛",
+     "15辛",
+     "10辛",
+     "辛い物",
+     "日本"
+    ],
+    "queries": [
+     "イェジュン カレー 15辛",
+     "バンビ 激辛カレー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Yejun brag about eating level 10 and level 15 spicy curry in Japan",
+    "keywords": [
+     "spicy curry",
+     "curry",
+     "level 15",
+     "level 10",
+     "spice tolerance",
+     "Japan"
+    ],
+    "queries": [
+     "Yejun curry level 15",
+     "Bamby spicy curry"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和藝俊炫耀自己在日本吃了 10 級和 15 級的辣咖哩",
+    "keywords": [
+     "辣咖哩",
+     "咖哩",
+     "15級",
+     "10級",
+     "吃辣",
+     "日本"
+    ],
+    "queries": [
+     "藝俊 咖哩 15級",
+     "斑比 辣咖哩"
+    ]
+   }
+  }
+ ]
+}

@@ -487,9 +487,9 @@ if __name__ == '__main__':
         main()
     except SystemExit as e:
         code = e.code
-    try:                        # 일본어판은 따로. 문제가 생겨도 한국어판은 그대로 올라간다
-        import build_ja
-        build_ja.run()
+    try:                        # 다른 언어 페이지는 따로. 문제가 생겨도 한국어판은 그대로 올라간다
+        import build_langs
+        build_langs.run()
     except Exception as e:
-        print(f'일본어판을 만들지 못함: {e!r}')
+        print(f'다른 언어 페이지를 만들지 못함: {e!r}')
     sys.exit(code)

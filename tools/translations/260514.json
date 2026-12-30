@@ -1,0 +1,54 @@
+{
+ "videoId": "_nvy5qRTGIU",
+ "date": "2026-05-14",
+ "episodes": [
+  {
+   "start": 1025,
+   "ko": "일본에 다녀온 멤버들이 이치란 라멘 그릇 이야기를 하자 노아가 이천에서 도자기로 만들라고 한다",
+   "ja": {
+    "summary": "日本に行ってきたメンバーが一蘭ラーメンの器の話をすると、ノアが陶器の街イチョンで作ってもらえと言う",
+    "keywords": [
+     "一蘭",
+     "ラーメン",
+     "器",
+     "陶器",
+     "日本旅行"
+    ],
+    "queries": [
+     "ノア 一蘭 ラーメン",
+     "PLAVE 一蘭"
+    ]
+   },
+   "en": {
+    "summary": "The members talk about Ichiran ramen bowls from Japan, and Noah says to get them made in Icheon, the pottery city",
+    "keywords": [
+     "Ichiran",
+     "ramen",
+     "bowl",
+     "pottery",
+     "Icheon",
+     "Japan trip"
+    ],
+    "queries": [
+     "Noah Ichiran ramen",
+     "PLAVE Ichiran"
+    ]
+   },
+   "tw": {
+    "summary": "去過日本的成員們聊到一蘭拉麵的碗，諾亞說可以去陶瓷之鄉利川訂做",
+    "keywords": [
+     "一蘭",
+     "拉麵",
+     "碗",
+     "陶瓷",
+     "利川",
+     "日本行"
+    ],
+    "queries": [
+     "諾亞 一蘭 拉麵",
+     "PLAVE 一蘭"
+    ]
+   }
+  }
+ ]
+}

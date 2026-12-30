@@ -1,0 +1,52 @@
+{
+ "videoId": "xNvb_kFruc0",
+ "date": "2023-11-09",
+ "episodes": [
+  {
+   "start": 3852,
+   "ko": "예준이 잡은 물고기를 7배 넘게 팔았다며 남태공을 자처한다",
+   "ja": {
+    "summary": "イェジュンが釣った魚を7倍以上で売り、釣り名人「ナム太公」を名乗る",
+    "keywords": [
+     "釣り",
+     "魚",
+     "7倍",
+     "どうぶつの森",
+     "釣り名人"
+    ],
+    "queries": [
+     "イェジュン 釣り",
+     "イェジュン どうぶつの森"
+    ]
+   },
+   "en": {
+    "summary": "Yejun sells his fish for over seven times the price and calls himself a master angler, “Nam Taegong”",
+    "keywords": [
+     "fishing",
+     "fish",
+     "seven times",
+     "Animal Crossing",
+     "angler"
+    ],
+    "queries": [
+     "Yejun fishing",
+     "Yejun Animal Crossing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把釣到的魚用七倍以上的價錢賣掉，自稱釣魚高手「南太公」",
+    "keywords": [
+     "釣魚",
+     "魚",
+     "七倍",
+     "動物森友會",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 釣魚",
+     "藝俊 動物森友會"
+    ]
+   }
+  }
+ ]
+}

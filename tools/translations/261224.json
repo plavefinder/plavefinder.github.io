@@ -1,0 +1,52 @@
+{
+ "videoId": "urnNVApQHdU",
+ "date": "2026-12-24",
+ "episodes": [
+  {
+   "start": 2787,
+   "ko": "은호가 멤버들이 좋아하는 양식을 물으며 디저트 만드는 직업을 휘낭시에라고 한다",
+   "ja": {
+    "summary": "メンバーの好きな洋食を聞いていたウノが、デザートを作る職業を「フィナンシェ」だと言う",
+    "keywords": [
+     "フィナンシェ",
+     "パティシエ",
+     "洋食",
+     "職業",
+     "言い間違い"
+    ],
+    "queries": [
+     "ウノ フィナンシェ",
+     "ウノ パティシエ"
+    ]
+   },
+   "en": {
+    "summary": "Asking about the members’ favorite Western food, Eunho says the job of making desserts is called “financier”",
+    "keywords": [
+     "financier",
+     "pastry chef",
+     "patissier",
+     "Western food",
+     "job"
+    ],
+    "queries": [
+     "Eunho financier",
+     "Eunho pastry chef"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎問成員喜歡的西餐時，把做甜點的職業說成「費南雪」",
+    "keywords": [
+     "費南雪",
+     "甜點師",
+     "西餐",
+     "職業",
+     "口誤"
+    ],
+    "queries": [
+     "銀虎 費南雪",
+     "銀虎 甜點師"
+    ]
+   }
+  }
+ ]
+}

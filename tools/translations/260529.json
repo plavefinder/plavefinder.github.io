@@ -1,0 +1,49 @@
+{
+ "videoId": "FJgYDi6GwKw",
+ "date": "2026-05-29",
+ "episodes": [
+  {
+   "start": 540,
+   "ko": "노아가 은호는 본업할 때는 늑대, 나머지 시간은 강아지라서 늑댕이라고 정리한다",
+   "ja": {
+    "summary": "ノアが、ウノは仕事の時はオオカミ、それ以外は子犬だから「ヌクテンイ（オオカミわんこ）」だとまとめる",
+    "keywords": [
+     "オオカミ",
+     "子犬",
+     "わんこ",
+     "あだ名"
+    ],
+    "queries": [
+     "ウノ オオカミ わんこ",
+     "ウノ 子犬"
+    ]
+   },
+   "en": {
+    "summary": "Noah sums it up: Eunho is a wolf when he works and a puppy the rest of the time",
+    "keywords": [
+     "wolf",
+     "puppy",
+     "wolf dog",
+     "nickname"
+    ],
+    "queries": [
+     "Eunho wolf puppy",
+     "Eunho puppy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞總結說，銀虎工作時是狼，其他時間是小狗，所以是「狼狗狗」",
+    "keywords": [
+     "狼",
+     "小狗",
+     "狗狗",
+     "綽號"
+    ],
+    "queries": [
+     "銀虎 狼 小狗",
+     "銀虎 小狗"
+    ]
+   }
+  }
+ ]
+}

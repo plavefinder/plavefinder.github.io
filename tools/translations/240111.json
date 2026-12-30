@@ -1,0 +1,52 @@
+{
+ "videoId": "HY2EgIaC9ZE",
+ "date": "2024-01-11",
+ "episodes": [
+  {
+   "start": 432,
+   "ko": "노아가 삼각김밥을 데우는 20초 동안 은호가 다 먹어서 주머니에 숨긴 줄 알고 놀랐다고 한다",
+   "ja": {
+    "summary": "三角おにぎりを温める20秒の間にウノが全部食べてしまい、ポケットに隠したのかと思って驚いたとノアが話す",
+    "keywords": [
+     "三角おにぎり",
+     "おにぎり",
+     "20秒",
+     "ポケット",
+     "早食い"
+    ],
+    "queries": [
+     "ウノ おにぎり 20秒",
+     "ノア ウノ おにぎり"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Eunho finished everything in the 20 seconds it took to heat a triangle kimbap, so fast he thought Eunho had hidden it in his pocket",
+    "keywords": [
+     "triangle kimbap",
+     "20 seconds",
+     "pocket",
+     "eats fast",
+     "cup noodles"
+    ],
+    "queries": [
+     "Eunho triangle kimbap 20 seconds",
+     "Noah Eunho triangle kimbap"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說微波三角飯糰的 20 秒內，銀虎就全吃光了，還以為他藏在口袋裡",
+    "keywords": [
+     "三角飯糰",
+     "飯糰",
+     "20秒",
+     "口袋",
+     "吃很快"
+    ],
+    "queries": [
+     "銀虎 飯糰 20秒",
+     "諾亞 銀虎 飯糰"
+    ]
+   }
+  }
+ ]
+}

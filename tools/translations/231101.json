@@ -1,0 +1,94 @@
+{
+ "videoId": "XGPFGClyQQk",
+ "date": "2023-11-01",
+ "episodes": [
+  {
+   "start": 1994,
+   "ko": "예준이 착한 사람만 보이는 편지지라고 장난친다",
+   "ja": {
+    "summary": "イェジュンが誕生日の手紙を「心のきれいな人にだけ見える便せん」だとふざける",
+    "keywords": [
+     "便せん",
+     "手紙",
+     "心のきれいな人",
+     "誕生日",
+     "いたずら"
+    ],
+    "queries": [
+     "イェジュン 便せん",
+     "イェジュン 手紙 いたずら"
+    ]
+   },
+   "en": {
+    "summary": "Yejun jokes that his birthday letter is on paper only kind-hearted people can see",
+    "keywords": [
+     "letter paper",
+     "letter",
+     "kind people",
+     "birthday",
+     "prank"
+    ],
+    "queries": [
+     "Yejun letter paper",
+     "Yejun letter kind people"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊開玩笑說，生日信用的是只有善良的人才看得見的信紙",
+    "keywords": [
+     "信紙",
+     "信",
+     "善良的人",
+     "生日",
+     "惡作劇"
+    ],
+    "queries": [
+     "藝俊 信紙",
+     "藝俊 善良的人 信"
+    ]
+   }
+  },
+  {
+   "start": 6236,
+   "ko": "하민이 은호의 삼행시 답인 민다맨이 아직도 웃기다고 한다",
+   "ja": {
+    "summary": "ハミンが、ウノの三行詩の答え「ミンダマン」が今でも面白いと話す",
+    "keywords": [
+     "ミンダマン",
+     "三行詩",
+     "誕生日"
+    ],
+    "queries": [
+     "ウノ ミンダマン",
+     "ウノ 三行詩"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says Eunho’s three-line poem answer “Mindaman” still makes him laugh",
+    "keywords": [
+     "Mindaman",
+     "three-line poem",
+     "birthday",
+     "funny"
+    ],
+    "queries": [
+     "Eunho Mindaman",
+     "Eunho three-line poem"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說銀虎三行詩的答案「Mindaman」到現在還是很好笑",
+    "keywords": [
+     "Mindaman",
+     "三行詩",
+     "生日",
+     "好笑"
+    ],
+    "queries": [
+     "銀虎 Mindaman",
+     "銀虎 三行詩"
+    ]
+   }
+  }
+ ]
+}

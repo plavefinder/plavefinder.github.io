@@ -1,0 +1,53 @@
+{
+ "videoId": "HOuPgVBBHPg",
+ "date": "2026-01-15",
+ "episodes": [
+  {
+   "start": 5208,
+   "ko": "바나나와 고구마뿐인 하민 냉장고를 보고 예준과 은호가 평소엔 배달 음식이 두 개는 있었다며 방송용 MSG를 쳤다고 의심한다",
+   "ja": {
+    "summary": "バナナとさつまいもしかないハミンの冷蔵庫を見て、イェジュンとウノが配信用に「盛った」のではと疑う",
+    "keywords": [
+     "冷蔵庫",
+     "バナナ",
+     "さつまいも",
+     "出前",
+     "盛る"
+    ],
+    "queries": [
+     "ハミン 冷蔵庫",
+     "ハミン バナナ さつまいも"
+    ]
+   },
+   "en": {
+    "summary": "Seeing only bananas and sweet potatoes in Hamin’s fridge, Yejun and Eunho suspect he staged it for the live",
+    "keywords": [
+     "fridge",
+     "refrigerator",
+     "banana",
+     "sweet potato",
+     "delivery food",
+     "staged"
+    ],
+    "queries": [
+     "Hamin fridge",
+     "Hamin banana sweet potato"
+    ]
+   },
+   "tw": {
+    "summary": "看到河玟的冰箱只有香蕉和地瓜，藝俊和銀虎懷疑他是為了直播做效果",
+    "keywords": [
+     "冰箱",
+     "香蕉",
+     "地瓜",
+     "外送",
+     "做效果"
+    ],
+    "queries": [
+     "河玟 冰箱",
+     "河玟 香蕉 地瓜"
+    ]
+   }
+  }
+ ]
+}

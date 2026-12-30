@@ -1,0 +1,51 @@
+{
+ "videoId": "wN-NPrAHoKA",
+ "date": "2024-11-18",
+ "episodes": [
+  {
+   "start": 3060,
+   "ko": "하민이 택시 타고 편의점에 들렀다가 예준이 카드를 단말기에 꽂아두고 택시에 두고 왔다고 착각한 일화를 푼다",
+   "ja": {
+    "summary": "コンビニのカード端末にカードを挿したままだったイェジュンが、タクシーに忘れたと勘違いした話をハミンが暴露する",
+    "keywords": [
+     "コンビニ",
+     "カード",
+     "タクシー",
+     "忘れ物",
+     "暴露"
+    ],
+    "queries": [
+     "イェジュン コンビニ カード",
+     "ハミン タクシー カード"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells how Yejun left his card in the convenience store card reader and thought he’d left it in the taxi",
+    "keywords": [
+     "convenience store",
+     "card",
+     "taxi",
+     "lost card"
+    ],
+    "queries": [
+     "Yejun convenience store card",
+     "Hamin taxi card"
+    ]
+   },
+   "tw": {
+    "summary": "河玟爆料藝俊把卡插在便利商店的刷卡機上，卻以為是掉在計程車裡",
+    "keywords": [
+     "便利商店",
+     "超商",
+     "信用卡",
+     "計程車",
+     "爆料"
+    ],
+    "queries": [
+     "藝俊 便利商店 卡",
+     "河玟 計程車 卡"
+    ]
+   }
+  }
+ ]
+}

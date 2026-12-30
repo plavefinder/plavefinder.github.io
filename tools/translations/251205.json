@@ -1,0 +1,141 @@
+{
+ "videoId": "rUZ7bexo_v4",
+ "date": "2025-12-05",
+ "episodes": [
+  {
+   "start": 956,
+   "ko": "은호가 태풍상사를 폭풍상사로 잘못 말하자 노아와 하민이 장풍상사도 있냐며 놀린다",
+   "ja": {
+    "summary": "ウノがドラマ「台風商事」を「暴風商事」と言い間違え、ノアとハミンに「掌風商事もあるの？」とからかわれる",
+    "keywords": [
+     "台風商事",
+     "暴風商事",
+     "言い間違い",
+     "ドラマ"
+    ],
+    "queries": [
+     "ウノ 台風商事",
+     "ウノ 言い間違い 台風商事"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls the drama “Typhoon Family” “Storm Company”, and Noah and Hamin tease him about it",
+    "keywords": [
+     "Typhoon Family",
+     "Typhoon Company",
+     "Storm Company",
+     "wrong name",
+     "drama"
+    ],
+    "queries": [
+     "Eunho Typhoon Family",
+     "Eunho Storm Company"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把韓劇《颱風商社》說成《暴風商社》，被諾亞和河玟虧說是不是還有《掌風商社》",
+    "keywords": [
+     "颱風商社",
+     "暴風商社",
+     "掌風商社",
+     "口誤",
+     "韓劇"
+    ],
+    "queries": [
+     "銀虎 颱風商社",
+     "銀虎 口誤 暴風商社"
+    ]
+   }
+  },
+  {
+   "start": 1919,
+   "ko": "하민이 작용 반작용 같은 고급 어휘를 쓰고 메모해 둔다며 MC꿈나무 줄임말 엠꿈을 얻는다",
+   "ja": {
+    "summary": "「作用・反作用」のような難しい言葉をメモしているというハミンが、「MCの夢の木」を略して「エムックム」と呼ばれる",
+    "keywords": [
+     "作用反作用",
+     "MC",
+     "難しい言葉",
+     "あだ名",
+     "メモ"
+    ],
+    "queries": [
+     "ハミン エムックム",
+     "ハミン 作用反作用"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he writes down fancy words like “action and reaction” and gets the nickname “Emkkum”, short for “MC in the making”",
+    "keywords": [
+     "action and reaction",
+     "fancy words",
+     "MC",
+     "nickname",
+     "Emkkum"
+    ],
+    "queries": [
+     "Hamin Emkkum",
+     "Hamin action reaction"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說會把「作用力與反作用力」這種高級詞彙記下來，因此得到「MC 小苗」的簡稱「Emkkum」",
+    "keywords": [
+     "作用力",
+     "反作用力",
+     "高級詞彙",
+     "MC",
+     "綽號",
+     "Emkkum"
+    ],
+    "queries": [
+     "河玟 Emkkum",
+     "河玟 反作用力"
+    ]
+   }
+  },
+  {
+   "start": 4236,
+   "ko": "방송 내내 수줍게 웃던 노아가 크랙 때문에 보톡스를 맞았다가 얼굴 표정이 잘 안 지어진다고 고백한다",
+   "ja": {
+    "summary": "配信中ずっと照れたように笑っていたノアが、口元のしわにボトックスを打って表情がうまく作れないと告白する",
+    "keywords": [
+     "ボトックス",
+     "しわ",
+     "表情",
+     "告白"
+    ],
+    "queries": [
+     "ノア ボトックス",
+     "ノア 表情"
+    ]
+   },
+   "en": {
+    "summary": "Noah, who smiled shyly the whole live, confesses that he got Botox and can’t move his face properly",
+    "keywords": [
+     "Botox",
+     "facial expression",
+     "confession",
+     "wrinkles"
+    ],
+    "queries": [
+     "Noah Botox",
+     "Noah facial expression"
+    ]
+   },
+   "tw": {
+    "summary": "整場直播都害羞笑著的諾亞坦承，自己打了肉毒桿菌，臉做不太出表情",
+    "keywords": [
+     "肉毒桿菌",
+     "肉毒",
+     "表情",
+     "坦承"
+    ],
+    "queries": [
+     "諾亞 肉毒桿菌",
+     "諾亞 表情"
+    ]
+   }
+  }
+ ]
+}
