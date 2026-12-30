@@ -3,6 +3,608 @@
  "date": "2023-11-01",
  "episodes": [
   {
+   "start": 100,
+   "ko": "하민이 생일 방송을 시작하며 볼륨을 낮추라고 당부한다",
+   "ja": {
+    "summary": "ハミンが誕生日配信を始め、音量を下げるよう呼びかける",
+    "keywords": [
+     "音量",
+     "オープニング",
+     "音",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 音量 オープニング",
+     "ハミン 誕生日 音"
+    ]
+   },
+   "en": {
+    "summary": "Hamin kicks off his birthday live by telling PLLI to turn the volume down",
+    "keywords": [
+     "volume",
+     "opening",
+     "sound",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin volume opening",
+     "Hamin birthday sound"
+    ]
+   },
+   "tw": {
+    "summary": "河玟開啟生日直播，先提醒大家把音量調低",
+    "keywords": [
+     "音量",
+     "開場",
+     "聲音",
+     "生日"
+    ],
+    "queries": [
+     "河玟 音量 開場",
+     "河玟 生日 聲音"
+    ]
+   }
+  },
+  {
+   "start": 292,
+   "ko": "하민이 자기 축하 인사를 녹화해 두었다가 플리 생일에 쓰라고 한다",
+   "ja": {
+    "summary": "ハミンが自分のお祝いメッセージを録画してPLLIの誕生日に使ってと話す",
+    "keywords": [
+     "誕生日祝い",
+     "録画",
+     "PLLI",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 録画 PLLI",
+     "ハミン 誕生日祝い 録画"
+    ]
+   },
+   "en": {
+    "summary": "Hamin suggests recording his birthday greeting to replay on PLLI’s own birthdays",
+    "keywords": [
+     "birthday greeting",
+     "record",
+     "PLLI",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin record greeting",
+     "Hamin PLLI birthday"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說可以把他的祝賀錄下來，等PLLI生日時再放",
+    "keywords": [
+     "生日祝福",
+     "錄影",
+     "PLLI",
+     "生日"
+    ],
+    "queries": [
+     "河玟 錄影 祝福",
+     "河玟 PLLI 生日"
+    ]
+   }
+  },
+  {
+   "start": 310,
+   "ko": "하민이 태국에서 온 플리의 축하를 읽는다",
+   "ja": {
+    "summary": "ハミンがタイや香港のPLLIからの祝福コメントを読む",
+    "keywords": [
+     "タイ",
+     "香港",
+     "祝福",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン タイ 祝福",
+     "ハミン 香港 PLLI"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reads birthday wishes from Thai and Hong Kong PLLI and reacts to prison jokes",
+    "keywords": [
+     "Thailand",
+     "Hong Kong",
+     "wishes",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Thailand wishes",
+     "Hamin Hong Kong PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "河玟念出泰國與香港PLLI的祝賀，順便回應監獄梗",
+    "keywords": [
+     "泰國",
+     "香港",
+     "祝福",
+     "生日"
+    ],
+    "queries": [
+     "河玟 泰國 祝福",
+     "河玟 香港 PLLI"
+    ]
+   }
+  },
+  {
+   "start": 558,
+   "ko": "하민이 미리 기다렸다는 플리에게 자신도 기다렸다고 한다",
+   "ja": {
+    "summary": "ハミンが先に待っていたPLLIに自分もずっと待っていたと伝える",
+    "keywords": [
+     "待機",
+     "ときめき",
+     "待ち時間",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 待機 誕生日",
+     "ハミン 待ち時間 PLLI"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells waiting PLLI he was excited to celebrate his birthday solo live",
+    "keywords": [
+     "waiting",
+     "excitement",
+     "solo live",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin waiting live",
+     "Hamin solo birthday"
+    ]
+   },
+   "tw": {
+    "summary": "河玟對提早等他的PLLI說自己也很期待這場生日直播",
+    "keywords": [
+     "等待",
+     "心動",
+     "個人直播",
+     "生日"
+    ],
+    "queries": [
+     "河玟 等待 直播",
+     "河玟 個人 生日"
+    ]
+   }
+  },
+  {
+   "start": 718,
+   "ko": "하민이 생일이라 받은 특별한 선물이 마음에 든다고 한다",
+   "ja": {
+    "summary": "ハミンが誕生日にもらった特別なプレゼントを気に入り、ラジオ裏話もする",
+    "keywords": [
+     "プレゼント",
+     "特別",
+     "感謝",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン プレゼント 感謝",
+     "ハミン ラジオ 裏話"
+    ]
+   },
+   "en": {
+    "summary": "Hamin likes his special birthday gift and shares behind-the-scenes stories from Idol Radio",
+    "keywords": [
+     "gift",
+     "special",
+     "thanks",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin birthday gift",
+     "Hamin Idol Radio"
+    ]
+   },
+   "tw": {
+    "summary": "河玟很喜歡收到的特別生日禮物，還聊起偶像廣播花絮",
+    "keywords": [
+     "禮物",
+     "特別",
+     "感謝",
+     "生日"
+    ],
+    "queries": [
+     "河玟 生日 禮物",
+     "河玟 廣播 花絮"
+    ]
+   }
+  },
+  {
+   "start": 902,
+   "ko": "하민이 밤비가 왜요 왜요 왜 안무를 또 틀린 순간을 짚는다",
+   "ja": {
+    "summary": "ハミンがバンビが「Why?」の振り付けをまた間違えた瞬間を指摘する",
+    "keywords": [
+     "Why?",
+     "振り付け",
+     "ミス",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン バンビ ミス",
+     "ハミン Why? 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "Hamin points out Bamby flubbing “Why?” choreography again before sharing gym stories",
+    "keywords": [
+     "Why?",
+     "choreography",
+     "mistake",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Bamby mistake",
+     "Hamin gym story"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提到斑比又跳錯《Why?》走位，接著聊起健身房趣事",
+    "keywords": [
+     "Why?",
+     "舞蹈",
+     "失誤",
+     "生日"
+    ],
+    "queries": [
+     "河玟 斑比 失誤",
+     "河玟 健身房 趣事"
+    ]
+   }
+  },
+  {
+   "start": 1006,
+   "ko": "하민이 노아와 함께 운동해 보니 무게와 자세는 좋지만 체력이 아쉬웠다고 평한다",
+   "ja": {
+    "summary": "ハミンがノアとジムへ行き、重量やフォームは良いが体力が惜しかったと評する",
+    "keywords": [
+     "ジム",
+     "フォーム",
+     "体力",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ノア ジム",
+     "ハミン 体力 フォーム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin praises Noah’s weights and form at the gym while noting his stamina fell short",
+    "keywords": [
+     "gym",
+     "form",
+     "stamina",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Noah gym",
+     "Hamin stamina review"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說和諾亞去健身房，重量與姿勢不錯但體力稍嫌可惜",
+    "keywords": [
+     "健身房",
+     "姿勢",
+     "體力",
+     "生日"
+    ],
+    "queries": [
+     "河玟 諾亞 健身房",
+     "河玟 體力 評價"
+    ]
+   }
+  },
+  {
+   "start": 1106,
+   "ko": "하민이 다음에 사 달라는 예준과 이제 살 때 아니냐는 노아를 비교한다",
+   "ja": {
+    "summary": "ハミンが次におごるイェジュンと、そろそろ払う番だというノアを比べる",
+    "keywords": [
+     "会計",
+     "食事代",
+     "違い",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 会計 比較",
+     "ハミン 牛肉 ノア"
+    ]
+   },
+   "en": {
+    "summary": "Hamin compares Yejun offering to pay next with Noah telling him it’s his turn to buy beef",
+    "keywords": [
+     "bill",
+     "meal",
+     "comparison",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin meal bill",
+     "Hamin Noah beef"
+    ]
+   },
+   "tw": {
+    "summary": "河玟比較下次請客的藝俊，與要他請吃牛肉的諾亞",
+    "keywords": [
+     "結帳",
+     "餐費",
+     "比較",
+     "生日"
+    ],
+    "queries": [
+     "河玟 餐費 比較",
+     "河玟 諾亞 牛肉"
+    ]
+   }
+  },
+  {
+   "start": 1160,
+   "ko": "하민이 엔딩곡을 준비하느라 며칠 동안 밤을 새웠다고 밝힌다",
+   "ja": {
+    "summary": "ハミンがエンディング曲の準備で何日も徹夜したと明かす",
+    "keywords": [
+     "エンディング曲",
+     "徹夜",
+     "プレゼント",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン エンディング曲 徹夜",
+     "ハミン プレゼント 録音"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals he stayed up for days preparing the ending song as a birthday gift",
+    "keywords": [
+     "ending song",
+     "all-nighter",
+     "gift",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin ending song",
+     "Hamin all-nighter"
+    ]
+   },
+   "tw": {
+    "summary": "河玟透露為了準備生日當作禮物的結尾曲，連熬了好幾天夜",
+    "keywords": [
+     "結尾曲",
+     "熬夜",
+     "禮物",
+     "生日"
+    ],
+    "queries": [
+     "河玟 結尾曲 熬夜",
+     "河玟 禮物 錄音"
+    ]
+   }
+  },
+  {
+   "start": 1196,
+   "ko": "하민이 노아 집에서 잠깐 잤다고 한다",
+   "ja": {
+    "summary": "ハミンがノアの家で仮眠をとり、寝言で言い争ったと話す",
+    "keywords": [
+     "ノアの家",
+     "仮眠",
+     "寝言",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ノアの家 仮眠",
+     "ハミン 寝言 休憩"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he napped at Noah’s place after recording and argued over sleep-talking",
+    "keywords": [
+     "Noah’s place",
+     "nap",
+     "sleep-talking",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Noah nap",
+     "Hamin sleep-talking"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說錄完音在諾亞家補眠，還為了說夢話拌嘴",
+    "keywords": [
+     "諾亞家",
+     "補眠",
+     "說夢話",
+     "生日"
+    ],
+    "queries": [
+     "河玟 諾亞家 補眠",
+     "河玟 說夢話 拌嘴"
+    ]
+   }
+  },
+  {
+   "start": 1400,
+   "ko": "하민이 포토카드 사진이 엄청 많다고 놀란다",
+   "ja": {
+    "summary": "ハミンがトレカ写真の多さに驚き、配布ルールを聞く",
+    "keywords": [
+     "トレカ",
+     "写真",
+     "配布",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン トレカ 配布",
+     "ハミン 写真 ルール"
+    ]
+   },
+   "en": {
+    "summary": "Hamin marvels at how many photocards fans make and asks about giveaway rules",
+    "keywords": [
+     "photocards",
+     "photos",
+     "giveaway",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin photocard giveaway",
+     "Hamin rules"
+    ]
+   },
+   "tw": {
+    "summary": "河玟驚訝小卡照片數量龐大，順便問起發放與猜拳規則",
+    "keywords": [
+     "小卡",
+     "照片",
+     "發放",
+     "生日"
+    ],
+    "queries": [
+     "河玟 小卡 發放",
+     "河玟 規則 猜拳"
+    ]
+   }
+  },
+  {
+   "start": 1644,
+   "ko": "하민이 생일 축하 연락을 제일 먼저 한 형으로 예준을 꼽는다",
+   "ja": {
+    "summary": "ハミンが誕生日メッセージを最初に返した兄としてイェジュンを挙げる",
+    "keywords": [
+     "誕生日祝い",
+     "1番",
+     "連絡",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン イェジュン 1番",
+     "ハミン 連絡 長文"
+    ]
+   },
+   "en": {
+    "summary": "Hamin names Yejun first to reply at 10 p.m. and reads his worried long message",
+    "keywords": [
+     "birthday wish",
+     "first",
+     "text",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Yejun text",
+     "Hamin first reply"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說10點傳訊後最快回的是藝俊，還念出對方擔心的長文",
+    "keywords": [
+     "生日祝福",
+     "第一名",
+     "訊息",
+     "生日"
+    ],
+    "queries": [
+     "河玟 藝俊 訊息",
+     "河玟 第一名 回覆"
+    ]
+   }
+  },
+  {
+   "start": 1854,
+   "ko": "예준이 직접 방송에 나타나 예준이라고 인사한다",
+   "ja": {
+    "summary": "イェジュンが配信にサプライズ登場し、ケーキや花を祝う",
+    "keywords": [
+     "サプライズ登場",
+     "現場",
+     "ケーキ",
+     "誕生日"
+    ],
+    "queries": [
+     "イェジュン サプライズ登場 誕生日",
+     "ハミン ケーキ 現場"
+    ]
+   },
+   "en": {
+    "summary": "Yejun makes a secret surprise appearance on Hamin’s live to celebrate with cake",
+    "keywords": [
+     "surprise guest",
+     "live",
+     "cake",
+     "birthday"
+    ],
+    "queries": [
+     "Yejun surprise guest",
+     "Hamin cake"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊祕密驚喜現身直播間，一起慶生並展示蛋糕",
+    "keywords": [
+     "驚喜現身",
+     "現場",
+     "蛋糕",
+     "生日"
+    ],
+    "queries": [
+     "藝俊 驚喜現身",
+     "河玟 蛋糕 現場"
+    ]
+   }
+  },
+  {
+   "start": 1938,
+   "ko": "예준이 늘 전화로 축하했지만 오늘은 직접 편지를 읽고 싶었다고 한다",
+   "ja": {
+    "summary": "イェジュンがいつもは電話だが今日は直接手紙を読みたいと話す",
+    "keywords": [
+     "手紙",
+     "訪問",
+     "朗読",
+     "誕生日"
+    ],
+    "queries": [
+     "イェジュン 手紙 朗読",
+     "ハミン 手紙 訪問"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he usually calls on birthdays but wanted to read a letter in person",
+    "keywords": [
+     "letter",
+     "visit",
+     "reading",
+     "birthday"
+    ],
+    "queries": [
+     "Yejun letter reading",
+     "Hamin visit"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說平常都用電話祝賀，今天想親自念信給河玟聽",
+    "keywords": [
+     "信件",
+     "探班",
+     "朗讀",
+     "生日"
+    ],
+    "queries": [
+     "藝俊 信件 朗讀",
+     "河玟 探班 生日"
+    ]
+   }
+  },
+  {
    "start": 1994,
    "ko": "예준이 착한 사람만 보이는 편지지라고 장난친다",
    "ja": {
@@ -49,6 +651,1595 @@
    }
   },
   {
+   "start": 2056,
+   "ko": "예준이 편지를 읽기 전 스윗소로우의 아무리 생각해도 난 너를 틀어 달라고 한다",
+   "ja": {
+    "summary": "イェジュンが手紙を読む前に、BGMとしてSweet Sorrowの「いくら考えても僕は君を」を流してほしいと頼む",
+    "keywords": [
+     "手紙",
+     "Sweet Sorrow",
+     "BGM",
+     "誕生日"
+    ],
+    "queries": [
+     "イェジュン 手紙 BGM",
+     "ハミン 手紙 音楽"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks for Sweet Sorrow’s “No Matter How I Think About It” as background music before reading his letter",
+    "keywords": [
+     "letter",
+     "Sweet Sorrow",
+     "BGM",
+     "birthday"
+    ],
+    "queries": [
+     "Yejun letter BGM",
+     "Hamin music"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊念信前請工作人員放Sweet Sorrow的《不管怎麼想，我還是你》當背景音樂",
+    "keywords": [
+     "信件",
+     "Sweet Sorrow",
+     "配樂",
+     "生日"
+    ],
+    "queries": [
+     "藝俊 信件 配樂",
+     "河玟 音樂 生日"
+    ]
+   }
+  },
+  {
+   "start": 2106,
+   "ko": "예준이 막내 하민이 어쩔 땐 가장 맏형 같다고 편지에 쓴다",
+   "ja": {
+    "summary": "イェジュンが手紙で末っ子ハミンが時に一番の長男みたいだとつづる",
+    "keywords": [
+     "兄組",
+     "末っ子",
+     "手紙",
+     "誕生日"
+    ],
+    "queries": [
+     "イェジュン 手紙 末っ子",
+     "ハミン 兄組 手紙"
+    ]
+   },
+   "en": {
+    "summary": "Yejun writes in his letter that youngest member Hamin sometimes feels like the eldest",
+    "keywords": [
+     "eldest",
+     "maknae",
+     "letter",
+     "birthday"
+    ],
+    "queries": [
+     "Yejun letter maknae",
+     "Hamin eldest"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在信裡寫到忙內河玟有時候像最可靠的大哥",
+    "keywords": [
+     "大哥",
+     "忙內",
+     "信件",
+     "生日"
+    ],
+    "queries": [
+     "藝俊 信件 忙內",
+     "河玟 大哥 信件"
+    ]
+   }
+  },
+  {
+   "start": 2155,
+   "ko": "예준이 세상에서 하민을 가장 아끼는 예준이라고 편지를 마친다",
+   "ja": {
+    "summary": "イェジュンが世界で一番ハミンを大切に思うイェジュンと手紙を締める",
+    "keywords": [
+     "署名",
+     "大切",
+     "手紙",
+     "誕生日"
+    ],
+    "queries": [
+     "イェジュン 手紙 署名",
+     "ハミン 手紙 感謝"
+    ]
+   },
+   "en": {
+    "summary": "Yejun signs off his letter as the one who treasures Hamin most in the world",
+    "keywords": [
+     "signature",
+     "cherish",
+     "letter",
+     "birthday"
+    ],
+    "queries": [
+     "Yejun letter signature",
+     "Hamin thanks"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊以「世界上最珍惜河玟的藝俊」替這封信作結",
+    "keywords": [
+     "簽名",
+     "珍惜",
+     "信件",
+     "生日"
+    ],
+    "queries": [
+     "藝俊 信件 簽名",
+     "河玟 信件 感謝"
+    ]
+   }
+  },
+  {
+   "start": 2304,
+   "ko": "하민이 두 번째로 연락한 멤버가 은호였다고 밝힌다",
+   "ja": {
+    "summary": "ハミンが2番目に連絡してきたメンバーはウノだったと明かす",
+    "keywords": [
+     "連絡順",
+     "2番",
+     "返信",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ウノ 2番",
+     "ハミン 連絡順 返信"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals Eunho was second to reply six minutes later and checks his texts",
+    "keywords": [
+     "order",
+     "second",
+     "reply",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Eunho reply",
+     "Hamin second text"
+    ]
+   },
+   "tw": {
+    "summary": "河玟透露過了6分鐘第2個回覆的是銀虎，接著公開訊息",
+    "keywords": [
+     "順序",
+     "第二名",
+     "回覆",
+     "生日"
+    ],
+    "queries": [
+     "河玟 銀虎 回覆",
+     "河玟 第二名 訊息"
+    ]
+   }
+  },
+  {
+   "start": 2393,
+   "ko": "하민이 은호의 연락에 5점 만점에 2점을 매긴다",
+   "ja": {
+    "summary": "ハミンがウノの連絡に5点満点中2点をつけ、バンビの連絡も紹介する",
+    "keywords": [
+     "5点満点",
+     "2点",
+     "連絡",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ウノ 2点",
+     "ハミン バンビ 連絡"
+    ]
+   },
+   "en": {
+    "summary": "Hamin rates Eunho’s text two out of five before reading Bamby’s third-place reply",
+    "keywords": [
+     "rating",
+     "two points",
+     "text",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Eunho rating",
+     "Hamin Bamby text"
+    ]
+   },
+   "tw": {
+    "summary": "河玟給銀虎的訊息打2分，接著公布第3名聯絡的斑比",
+    "keywords": [
+     "評分",
+     "2分",
+     "訊息",
+     "生日"
+    ],
+    "queries": [
+     "河玟 銀虎 評分",
+     "河玟 斑比 訊息"
+    ]
+   }
+  },
+  {
+   "start": 2462,
+   "ko": "밤비가 전화 대신 대왕 모둠 초밥을 같이 먹자고 제안한다",
+   "ja": {
+    "summary": "バンビが電話の代わりに特大盛り合わせ寿司を一緒に食べようと誘う",
+    "keywords": [
+     "特大盛り合わせ",
+     "寿司",
+     "招待",
+     "誕生日"
+    ],
+    "queries": [
+     "バンビ 寿司 招待",
+     "ハミン 寿司 特大盛り合わせ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby texts at 10:28 p.m. inviting Hamin to share a giant sushi platter instead of calling",
+    "keywords": [
+     "platter",
+     "sushi",
+     "invite",
+     "birthday"
+    ],
+    "queries": [
+     "Bamby sushi invite",
+     "Hamin platter"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在10點28分傳訊，改約一起吃超豪華綜合壽司拼盤",
+    "keywords": [
+     "拼盤",
+     "壽司",
+     "邀約",
+     "生日"
+    ],
+    "queries": [
+     "斑比 壽司 邀約",
+     "河玟 拼盤 壽司"
+    ]
+   }
+  },
+  {
+   "start": 2475,
+   "ko": "밤비와 하민이 초밥을 먹인 뒤 밤라인 영입을 꺼낼 거냐는 의심을 받는다",
+   "ja": {
+    "summary": "バンビが寿司を食べさせたあとにバムライン勧誘を持ち出すのではと疑われる",
+    "keywords": [
+     "バムライン",
+     "寿司",
+     "勧誘",
+     "誕生日"
+    ],
+    "queries": [
+     "バンビ バムライン 寿司",
+     "ハミン 寿司 勧誘"
+    ]
+   },
+   "en": {
+    "summary": "Hamin jokes that Bamby lures him with sushi only to recruit him for Bam line",
+    "keywords": [
+     "Bam line",
+     "sushi",
+     "recruit",
+     "birthday"
+    ],
+    "queries": [
+     "Bamby Bam line",
+     "Hamin sushi recruit"
+    ]
+   },
+   "tw": {
+    "summary": "河玟懷疑斑比先請吃壽司，再趁機拉他進斑line",
+    "keywords": [
+     "斑line",
+     "壽司",
+     "拉攏",
+     "生日"
+    ],
+    "queries": [
+     "斑比 斑line",
+     "河玟 壽司 拉攏"
+    ]
+   }
+  },
+  {
+   "start": 2629,
+   "ko": "하민이 노아가 마지막으로 연락했다고 밝힌다",
+   "ja": {
+    "summary": "ハミンがノアが一番最後に連絡してきたと明かす",
+    "keywords": [
+     "最後",
+     "連絡順",
+     "カカオトーク",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ノア 最後",
+     "ハミン 連絡順 カカオトーク"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals Noah was last to reply at 2 a.m. and jokes about a wall between them",
+    "keywords": [
+     "last",
+     "order",
+     "texts",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Noah last",
+     "Hamin text order"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說凌晨2點最後才收到諾亞的訊息，笑稱兩人有道牆",
+    "keywords": [
+     "最後",
+     "順序",
+     "訊息",
+     "生日"
+    ],
+    "queries": [
+     "河玟 諾亞 最後",
+     "河玟 順序 訊息"
+    ]
+   }
+  },
+  {
+   "start": 2696,
+   "ko": "하민이 노아 기준으로는 장문의 메시지가 왔다고 설명한다",
+   "ja": {
+    "summary": "ハミンがノア基準では長文のメッセージが届いたと説明する",
+    "keywords": [
+     "長文",
+     "カカオトーク",
+     "距離感",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ノア 長文",
+     "ハミン 長文 感動"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reads Noah’s surprisingly warm long message and says he felt moved",
+    "keywords": [
+     "long text",
+     "messages",
+     "touched",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Noah long text",
+     "Hamin touched"
+    ]
+   },
+   "tw": {
+    "summary": "河玟念出以諾亞來說算很長的訊息，直呼被哥哥暖到",
+    "keywords": [
+     "長文",
+     "訊息",
+     "感動",
+     "生日"
+    ],
+    "queries": [
+     "河玟 諾亞 長文",
+     "河玟 感動 訊息"
+    ]
+   }
+  },
+  {
+   "start": 2871,
+   "ko": "하민이 힘들 때 예준을 찾아가거나 전화하겠다고 한다",
+   "ja": {
+    "summary": "ハミンがつらいときはイェジュンを訪ねるか電話すると話す",
+    "keywords": [
+     "つらいとき",
+     "電話",
+     "頼り",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 電話 頼り",
+     "ハミン つらいとき 電話"
+    ]
+   },
+   "en": {
+    "summary": "Hamin promises to call or visit Yejun when things really get tough instead of pranking",
+    "keywords": [
+     "tough times",
+     "call",
+     "support",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin call Yejun",
+     "Hamin support"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說真的難受時會去找藝俊或打電話，不再拿訊息開玩笑",
+    "keywords": [
+     "難受時",
+     "通話",
+     "依靠",
+     "生日"
+    ],
+    "queries": [
+     "河玟 打電話 藝俊",
+     "河玟 依靠 生日"
+    ]
+   }
+  },
+  {
+   "start": 2909,
+   "ko": "하민이 전날 커버가 올라온 오르막길을 예준에게 들려주겠다고 한다",
+   "ja": {
+    "summary": "ハミンが前日にカバーが公開された「Uphill Road」をイェジュンに聴かせると話す",
+    "keywords": [
+     "Uphill Road",
+     "カバー",
+     "ライブ",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン Uphill Road カバー",
+     "ハミン Uphill Road ライブ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin offers to sing his “Uphill Road” cover for Yejun before the call wraps up",
+    "keywords": [
+     "Uphill Road",
+     "cover",
+     "live",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Uphill Road",
+     "Hamin cover live"
+    ]
+   },
+   "tw": {
+    "summary": "河玟趁藝俊離開前，打算唱前一天公開翻唱的《Uphill Road》",
+    "keywords": [
+     "Uphill Road",
+     "翻唱",
+     "現場",
+     "生日"
+    ],
+    "queries": [
+     "河玟 Uphill Road",
+     "河玟 翻唱 現場"
+    ]
+   }
+  },
+  {
+   "start": 2968,
+   "ko": "하민이 오르막길을 부를 때 중간에 화음을 넣어 달라고 예준에게 부탁한다",
+   "ja": {
+    "summary": "ハミンが「Uphill Road」を歌うとき途中でハモリを入れてほしいと頼む",
+    "keywords": [
+     "Uphill Road",
+     "ハモリ",
+     "デュエット",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン Uphill Road ハモリ",
+     "ハミン ハモリ 依頼"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks Yejun to jump in with harmony midway through “Uphill Road”",
+    "keywords": [
+     "Uphill Road",
+     "harmony",
+     "duet",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin harmony request",
+     "Hamin duet"
+    ]
+   },
+   "tw": {
+    "summary": "河玟請藝俊在唱《Uphill Road》中途幫忙合音或接唱",
+    "keywords": [
+     "Uphill Road",
+     "合音",
+     "合唱",
+     "生日"
+    ],
+    "queries": [
+     "河玟 合音 請求",
+     "河玟 合唱 生日"
+    ]
+   }
+  },
+  {
+   "start": 2997,
+   "ko": "하민이 반주를 다시 요청한 뒤 오르막길 첫 소절을 시작한다",
+   "ja": {
+    "summary": "ハミンが伴奏を頼み直して「Uphill Road」の歌い出しを始める",
+    "keywords": [
+     "Uphill Road",
+     "伴奏",
+     "ライブ",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン Uphill Road 歌い出し",
+     "ハミン 伴奏 ライブ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks for the backing track again and starts the opening lines of “Uphill Road”",
+    "keywords": [
+     "Uphill Road",
+     "backing track",
+     "live",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin track restart",
+     "Hamin opening"
+    ]
+   },
+   "tw": {
+    "summary": "河玟重新要了一次伴奏，接著唱出《Uphill Road》第一句",
+    "keywords": [
+     "Uphill Road",
+     "伴奏",
+     "現場",
+     "生日"
+    ],
+    "queries": [
+     "河玟 伴奏 重來",
+     "河玟 開唱 生日"
+    ]
+   }
+  },
+  {
+   "start": 3297,
+   "ko": "하민이 허전할 수 있던 생일 방송을 꽉 채워 준 예준에게 고마워한다",
+   "ja": {
+    "summary": "ハミンが寂しくなりそうだった誕生日配信を埋めてくれたイェジュンに感謝する",
+    "keywords": [
+     "ゲスト",
+     "感謝",
+     "見送り",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン イェジュン 見送り",
+     "ハミン ゲスト 感謝"
+    ]
+   },
+   "en": {
+    "summary": "Hamin thanks Yejun for filling the birthday broadcast and sees him off",
+    "keywords": [
+     "guest",
+     "thanks",
+     "goodbye",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin thank Yejun",
+     "Hamin goodbye"
+    ]
+   },
+   "tw": {
+    "summary": "河玟感謝藝俊填滿原本可能冷清的生日直播，並送他離開",
+    "keywords": [
+     "來賓",
+     "感謝",
+     "送別",
+     "生日"
+    ],
+    "queries": [
+     "河玟 感謝 藝俊",
+     "河玟 送別 生日"
+    ]
+   }
+  },
+  {
+   "start": 3476,
+   "ko": "하민이 노래를 듣고 트로트도 불러 달라는 요청이 왔다고 한다",
+   "ja": {
+    "summary": "ハミンが歌のあとにトロットも歌ってほしいというリクエストが届いたと話す",
+    "keywords": [
+     "トロット",
+     "リクエスト",
+     "歌い方",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン トロット リクエスト",
+     "ハミン トロット 歌い方"
+    ]
+   },
+   "en": {
+    "summary": "Hamin mentions fans asking for trot after his ballad and reads birthday comments",
+    "keywords": [
+     "trot",
+     "request",
+     "singing",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin trot request",
+     "Hamin comments"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提到唱完歌後收到想聽演歌的點歌，並回應聊天室祝福",
+    "keywords": [
+     "演歌",
+     "點歌",
+     "唱腔",
+     "生日"
+    ],
+    "queries": [
+     "河玟 演歌 點歌",
+     "河玟 留言 生日"
+    ]
+   }
+  },
+  {
+   "start": 3633,
+   "ko": "하민이 첫 전화 손님으로 은호를 소개한다",
+   "ja": {
+    "summary": "ハミンが最初の電話ゲストとしてウノを紹介する",
+    "keywords": [
+     "祝福電話",
+     "つなぐ",
+     "挨拶",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ウノ 電話",
+     "ハミン 祝福電話 挨拶"
+    ]
+   },
+   "en": {
+    "summary": "Hamin introduces Eunho as his first birthday phone guest and checks his mic volume",
+    "keywords": [
+     "birthday call",
+     "guest",
+     "greeting",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Eunho call",
+     "Hamin phone guest"
+    ]
+   },
+   "tw": {
+    "summary": "河玟介紹第一位祝賀來電是銀虎，並請大家調整音量",
+    "keywords": [
+     "祝賀電話",
+     "連線",
+     "問候",
+     "生日"
+    ],
+    "queries": [
+     "河玟 銀虎 來電",
+     "河玟 電話 問候"
+    ]
+   }
+  },
+  {
+   "start": 3747,
+   "ko": "은호가 하민이 전화를 받지 않아 힘든 일이 있나 걱정했다고 한다",
+   "ja": {
+    "summary": "ウノがハミンが電話に出ずにつらいことがあるのか心配したと話す",
+    "keywords": [
+     "不在着信",
+     "心配",
+     "連絡",
+     "誕生日"
+    ],
+    "queries": [
+     "ウノ 心配 電話",
+     "ハミン 不在着信 心配"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he worried Hamin was hurting when calls went unanswered and didn’t want to rush him",
+    "keywords": [
+     "missed call",
+     "worry",
+     "text",
+     "birthday"
+    ],
+    "queries": [
+     "Eunho worry call",
+     "Hamin missed call"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說河玟沒接電話很擔心對方是不是難過，怕催促才先等",
+    "keywords": [
+     "未接來電",
+     "擔心",
+     "聯絡",
+     "生日"
+    ],
+    "queries": [
+     "銀虎 擔心 來電",
+     "河玟 未接 擔心"
+    ]
+   }
+  },
+  {
+   "start": 3831,
+   "ko": "하민이 은호에게 밤 10시에 예준에게 힘들다고 보내 보라고 한다",
+   "ja": {
+    "summary": "ハミンがウノに夜10時にイェジュンへつらいと送ってみるよう勧める",
+    "keywords": [
+     "夜10時",
+     "メッセージ",
+     "いたずら",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン イェジュン いたずら",
+     "ウノ 夜10時 メッセージ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin dares Eunho to text Yejun “I’m struggling” at 10 p.m. and recalls recording",
+    "keywords": [
+     "10 p.m.",
+     "text",
+     "prank",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin 10pm prank",
+     "Eunho text dare"
+    ]
+   },
+   "tw": {
+    "summary": "河玟拱銀虎晚上10點傳「哥我好累」給藝俊，順便聊起錄音回憶",
+    "keywords": [
+     "晚上10點",
+     "訊息",
+     "玩笑",
+     "生日"
+    ],
+    "queries": [
+     "河玟 10點 玩笑",
+     "銀虎 訊息 挑戰"
+    ]
+   }
+  },
+  {
+   "start": 4020,
+   "ko": "은호가 메시지는 두 번째였지만 방송 중 전화는 1등을 차지한다",
+   "ja": {
+    "summary": "ウノはメッセージは2番目だったが、配信中の電話では1位になる",
+    "keywords": [
+     "電話1位",
+     "祝福",
+     "順位",
+     "誕生日"
+    ],
+    "queries": [
+     "ウノ 電話 1位",
+     "ハミン 祝福 順位"
+    ]
+   },
+   "en": {
+    "summary": "Eunho was second to text but takes first place for calling during the live",
+    "keywords": [
+     "first call",
+     "wish",
+     "ranking",
+     "birthday"
+    ],
+    "queries": [
+     "Eunho first call",
+     "Hamin wish rank"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎傳訊排第2，但直播中打電話搶下第1名",
+    "keywords": [
+     "來電第一",
+     "祝福",
+     "排名",
+     "生日"
+    ],
+    "queries": [
+     "銀虎 來電 第一",
+     "河玟 祝福 排名"
+    ]
+   }
+  },
+  {
+   "start": 4078,
+   "ko": "하민이 은호는 봉구와 또 다른 느낌으로 귀엽다고 한다",
+   "ja": {
+    "summary": "ハミンがウノはボングとはまた違うかわいさがあると話す",
+    "keywords": [
+     "かわいさ",
+     "ボング",
+     "違い",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ウノ かわいさ",
+     "ハミン ボング 違い"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says Eunho has a different kind of cuteness from Bonggu before Bamby calls",
+    "keywords": [
+     "cuteness",
+     "Bonggu",
+     "difference",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Eunho cute",
+     "Hamin Bonggu diff"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說銀虎有跟Bonggu不一樣的可愛，接著斑比打來",
+    "keywords": [
+     "可愛",
+     "Bonggu",
+     "差異",
+     "生日"
+    ],
+    "queries": [
+     "河玟 銀虎 可愛",
+     "河玟 Bonggu 差異"
+    ]
+   }
+  },
+  {
+   "start": 4205,
+   "ko": "밤비가 하민 씨라고 부르며 정중하게 생일을 축하한다",
+   "ja": {
+    "summary": "バンビがハミンさんと呼び、丁寧な口調で誕生日を祝う",
+    "keywords": [
+     "誕生日祝い",
+     "電話",
+     "敬語",
+     "誕生日"
+    ],
+    "queries": [
+     "バンビ 敬語 祝い",
+     "ハミン 電話 敬語"
+    ]
+   },
+   "en": {
+    "summary": "Bamby calls Hamin “ssi” and politely wishes him a happy birthday on the phone",
+    "keywords": [
+     "birthday wish",
+     "call",
+     "polite",
+     "birthday"
+    ],
+    "queries": [
+     "Bamby polite call",
+     "Hamin birthday"
+    ]
+   },
+   "tw": {
+    "summary": "斑比用敬語叫河玟「氏」，客客氣氣在電話裡祝他生日快樂",
+    "keywords": [
+     "生日祝福",
+     "來電",
+     "敬語",
+     "生日"
+    ],
+    "queries": [
+     "斑比 敬語 來電",
+     "河玟 生日 祝福"
+    ]
+   }
+  },
+  {
+   "start": 4436,
+   "ko": "밤비가 유하민 삼행시의 민을 민트초코로 마무리한다",
+   "ja": {
+    "summary": "バンビがユ・ハミンのあいうえお作文の「ミン」をチョコミントで締める",
+    "keywords": [
+     "あいうえお作文",
+     "チョコミント",
+     "ユ・ハミン",
+     "誕生日"
+    ],
+    "queries": [
+     "バンビ チョコミント 作文",
+     "ハミン あいうえお作文 チョコミント"
+    ]
+   },
+   "en": {
+    "summary": "Bamby finishes his acrostic poem for Yu Hamin with mint chocolate",
+    "keywords": [
+     "acrostic poem",
+     "mint choco",
+     "birthday"
+    ],
+    "queries": [
+     "Bamby mint choco",
+     "Hamin poem"
+    ]
+   },
+   "tw": {
+    "summary": "斑比用薄荷巧克力收尾，完成「柳河玟」的三行詩",
+    "keywords": [
+     "三行詩",
+     "薄荷巧克力",
+     "生日"
+    ],
+    "queries": [
+     "斑比 薄荷巧克力",
+     "河玟 三行詩"
+    ]
+   }
+  },
+  {
+   "start": 4449,
+   "ko": "하민이 민트초코는 싫어하지도 좋아하지도 않는다고 답한다",
+   "ja": {
+    "summary": "ハミンがチョコミントは嫌いでも好きでもないと答える",
+    "keywords": [
+     "チョコミント",
+     "好み",
+     "好悪",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン チョコミント 好み",
+     "ハミン 好悪 チョコミント"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he neither hates nor loves mint choco before Bamby shares a farewell note",
+    "keywords": [
+     "mint choco",
+     "taste",
+     "preference",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin mint choco",
+     "Bamby farewell"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說對薄荷巧克力不討厭也不算喜歡，斑比隨後送上祝福",
+    "keywords": [
+     "薄荷巧克力",
+     "喜好",
+     "評價",
+     "生日"
+    ],
+    "queries": [
+     "河玟 薄荷巧克力",
+     "斑比 祝福 結尾"
+    ]
+   }
+  },
+  {
+   "start": 4521,
+   "ko": "밤비가 하민 말투가 점점 MC 같아진다고 한다",
+   "ja": {
+    "summary": "バンビがハミンの話し方がだんだんMCっぽくなっていると評する",
+    "keywords": [
+     "MC",
+     "話し方",
+     "進行",
+     "誕生日"
+    ],
+    "queries": [
+     "バンビ MC 話し方",
+     "ハミン 進行 MC"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says Hamin’s tone is starting to sound like a seasoned MC",
+    "keywords": [
+     "MC",
+     "speech",
+     "hosting",
+     "birthday"
+    ],
+    "queries": [
+     "Bamby MC tone",
+     "Hamin hosting"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說河玟主持久了，說話語氣越來越像主持人",
+    "keywords": [
+     "主持人",
+     "語氣",
+     "主持",
+     "生日"
+    ],
+    "queries": [
+     "斑比 主持人 語氣",
+     "河玟 主持 生日"
+    ]
+   }
+  },
+  {
+   "start": 4689,
+   "ko": "하민이 예준이 편지를 두고 간 걸 발견한다",
+   "ja": {
+    "summary": "ハミンがイェジュンが手紙を置いていったことに気づく",
+    "keywords": [
+     "手紙",
+     "置き忘れ",
+     "発見",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 手紙 発見",
+     "イェジュン 置き忘れ 手紙"
+    ]
+   },
+   "en": {
+    "summary": "Hamin notices Yejun left his letter behind before replaying past clips",
+    "keywords": [
+     "letter",
+     "left behind",
+     "replay",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin letter found",
+     "Yejun replay"
+    ]
+   },
+   "tw": {
+    "summary": "河玟發現藝俊把信留在桌上，接著回顧過去片段",
+    "keywords": [
+     "信件",
+     "遺留",
+     "回顧",
+     "生日"
+    ],
+    "queries": [
+     "河玟 信件 發現",
+     "藝俊 回顧 片段"
+    ]
+   }
+  },
+  {
+   "start": 4836,
+   "ko": "하민이 노아가 가끔 쓰는 애교 섞인 말투를 소개한다",
+   "ja": {
+    "summary": "ハミンがノアが時々使う愛嬌まじりの話し方を再現する",
+    "keywords": [
+     "愛嬌",
+     "話し方",
+     "モノマネ",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ノア 愛嬌",
+     "ハミン モノマネ 愛嬌"
+    ]
+   },
+   "en": {
+    "summary": "Hamin imitates the cute speech Noah uses sometimes and jokes about burger banter",
+    "keywords": [
+     "aegyo",
+     "speech",
+     "impression",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Noah aegyo",
+     "Hamin burger joke"
+    ]
+   },
+   "tw": {
+    "summary": "河玟模仿諾亞偶爾撒嬌的語氣，順便聊起漢堡拌嘴",
+    "keywords": [
+     "撒嬌",
+     "語氣",
+     "模仿",
+     "生日"
+    ],
+    "queries": [
+     "河玟 諾亞 撒嬌",
+     "河玟 模仿 漢堡"
+    ]
+   }
+  },
+  {
+   "start": 4986,
+   "ko": "하민이 은호가 선지를 먹지 않는다는 말을 꺼낸다",
+   "ja": {
+    "summary": "ハミンがウノはソンジを食べないという話題を持ち出す",
+    "keywords": [
+     "ソンジ",
+     "偏食",
+     "食べ物",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ウノ ソンジ",
+     "ハミン 偏食 ソンジ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin brings up Eunho not eating coagulated blood soup and how the catchphrase started",
+    "keywords": [
+     "blood soup",
+     "picky",
+     "catchphrase",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Eunho blood",
+     "Hamin catchphrase"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提起銀虎不吃血塊（牛血凍），順帶聊起流行語由來",
+    "keywords": [
+     "血塊",
+     "挑食",
+     "流行語",
+     "生日"
+    ],
+    "queries": [
+     "河玟 銀虎 血塊",
+     "河玟 流行語 生日"
+    ]
+   }
+  },
+  {
+   "start": 5176,
+   "ko": "하민이 못하는 모습도 숨기지 않으려고 어려운 노래에 도전했다고 한다",
+   "ja": {
+    "summary": "ハミンが苦手な姿も隠さないために難しい曲に挑戦したと話す",
+    "keywords": [
+     "ボーカル",
+     "挑戦",
+     "難曲",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 難曲 挑戦",
+     "ハミン ボーカル 成長"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he took on tough songs as a trainee to show growth without hiding flaws",
+    "keywords": [
+     "vocal",
+     "challenge",
+     "growth",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin vocal growth",
+     "Hamin challenge"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說練習生時挑戰難歌，是想展現成長不逃避不足",
+    "keywords": [
+     "唱功",
+     "挑戰",
+     "成長",
+     "生日"
+    ],
+    "queries": [
+     "河玟 唱功 成長",
+     "河玟 挑戰 生日"
+    ]
+   }
+  },
+  {
+   "start": 5291,
+   "ko": "하민이 연습생 때 불렀던 노래를 다시 들려주겠다고 한다",
+   "ja": {
+    "summary": "ハミンが練習生時代に歌った曲をもう一度聴かせると話す",
+    "keywords": [
+     "練習生",
+     "再挑戦",
+     "選曲",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 練習生 選曲",
+     "ハミン 再挑戦 歌"
+    ]
+   },
+   "en": {
+    "summary": "Hamin prepares to sing a song from his trainee days to compare his growth",
+    "keywords": [
+     "trainee",
+     "revisit",
+     "song choice",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin trainee song",
+     "Hamin revisit"
+    ]
+   },
+   "tw": {
+    "summary": "河玟打算再唱一次練習生時期的歌，對比現在的狀態",
+    "keywords": [
+     "練習生",
+     "重唱",
+     "選歌",
+     "生日"
+    ],
+    "queries": [
+     "河玟 練習生 選歌",
+     "河玟 重唱 生日"
+    ]
+   }
+  },
+  {
+   "start": 5338,
+   "ko": "하민이 윤종신의 좋니를 고른다",
+   "ja": {
+    "summary": "ハミンがユン・ジョンシンの「Like It」を選ぶ",
+    "keywords": [
+     "Like It",
+     "ユン・ジョンシン",
+     "選曲",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン Like It 選曲",
+     "ハミン ユン・ジョンシン 選曲"
+    ]
+   },
+   "en": {
+    "summary": "Hamin chooses Yoon Jong-shin’s “Like It” after warming up his throat",
+    "keywords": [
+     "Like It",
+     "Yoon Jong-shin",
+     "song choice",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Like It",
+     "Hamin Yoon Jong-shin"
+    ]
+   },
+   "tw": {
+    "summary": "河玟潤嗓後挑了尹鍾信的《Like It》",
+    "keywords": [
+     "Like It",
+     "尹鍾信",
+     "選歌",
+     "生日"
+    ],
+    "queries": [
+     "河玟 Like It 選歌",
+     "河玟 尹鍾信 選歌"
+    ]
+   }
+  },
+  {
+   "start": 5351,
+   "ko": "하민이 좋니 반주를 요청하고 노래를 시작한다",
+   "ja": {
+    "summary": "ハミンが「Like It」の伴奏を頼み、歌い始める",
+    "keywords": [
+     "Like It",
+     "伴奏",
+     "ライブ",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン Like It ライブ",
+     "ハミン 伴奏 歌"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks for the backing track and begins singing “Like It” live",
+    "keywords": [
+     "Like It",
+     "backing track",
+     "live",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Like It live",
+     "Hamin track"
+    ]
+   },
+   "tw": {
+    "summary": "河玟請工作人員放伴奏，正式開唱《Like It》",
+    "keywords": [
+     "Like It",
+     "伴奏",
+     "現場",
+     "生日"
+    ],
+    "queries": [
+     "河玟 Like It 現場",
+     "河玟 伴奏 演唱"
+    ]
+   }
+  },
+  {
+   "start": 5647,
+   "ko": "하민이 좋니를 마치고 감사 인사를 한다",
+   "ja": {
+    "summary": "ハミンが「Like It」を歌い終えて感謝を伝える",
+    "keywords": [
+     "Like It",
+     "完唱",
+     "感謝",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン Like It 感謝",
+     "ハミン 完唱 挨拶"
+    ]
+   },
+   "en": {
+    "summary": "Hamin finishes “Like It” and thanks PLLI for listening",
+    "keywords": [
+     "Like It",
+     "finish",
+     "thanks",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Like It thanks",
+     "Hamin finish"
+    ]
+   },
+   "tw": {
+    "summary": "河玟唱完《Like It》後向大家道謝",
+    "keywords": [
+     "Like It",
+     "唱完",
+     "感謝",
+     "生日"
+    ],
+    "queries": [
+     "河玟 Like It 感謝",
+     "河玟 唱完 致謝"
+    ]
+   }
+  },
+  {
+   "start": 5678,
+   "ko": "하민이 보컬을 배우기도 전에 좋니에 도전한 자신의 패기에 놀란다",
+   "ja": {
+    "summary": "ハミンがボーカルを学ぶ前から「Like It」に挑んだ度胸に驚く",
+    "keywords": [
+     "練習生",
+     "度胸",
+     "高音",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 練習生 度胸",
+     "ハミン 高音 挑戦"
+    ]
+   },
+   "en": {
+    "summary": "Hamin marvels at his trainee nerve for tackling “Like It” before vocal lessons",
+    "keywords": [
+     "trainee",
+     "nerve",
+     "high notes",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin trainee nerve",
+     "Hamin high notes"
+    ]
+   },
+   "tw": {
+    "summary": "河玟驚訝自己還沒學唱歌就敢挑戰《Like It》的膽量",
+    "keywords": [
+     "練習生",
+     "膽量",
+     "高音",
+     "生日"
+    ],
+    "queries": [
+     "河玟 練習生 膽量",
+     "河玟 高音 挑戰"
+    ]
+   }
+  },
+  {
+   "start": 5804,
+   "ko": "노아가 방송 시간에 맞춰 알람까지 맞췄다고 해명한다",
+   "ja": {
+    "summary": "ノアが配信時間に合わせてアラームまでかけていたと釈明する",
+    "keywords": [
+     "アラーム",
+     "電話",
+     "睡眠",
+     "誕生日"
+    ],
+    "queries": [
+     "ノア アラーム 睡眠",
+     "ハミン ノア 電話"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains he set an alarm for the live but dozed off after resting all day",
+    "keywords": [
+     "alarm",
+     "call",
+     "sleep",
+     "birthday"
+    ],
+    "queries": [
+     "Noah alarm sleep",
+     "Hamin Noah call"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋有設鬧鐘但休息太舒服睡著了，隨後聊起錄音",
+    "keywords": [
+     "鬧鐘",
+     "來電",
+     "補眠",
+     "生日"
+    ],
+    "queries": [
+     "諾亞 鬧鐘 補眠",
+     "河玟 諾亞 來電"
+    ]
+   }
+  },
+  {
+   "start": 5985,
+   "ko": "노아가 하민이 직접 자신의 노래를 디렉팅하는 모습에서 성장을 느꼈다고 한다",
+   "ja": {
+    "summary": "ノアがハミンが自分で歌をディレクションする姿に成長を感じたと話す",
+    "keywords": [
+     "セルフディレクション",
+     "成長",
+     "ボーカル",
+     "誕生日"
+    ],
+    "queries": [
+     "ノア セルフディレクション 成長",
+     "ハミン ボーカル 評価"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he felt proud watching Hamin self-direct and re-record his vocals",
+    "keywords": [
+     "self-direct",
+     "growth",
+     "vocal",
+     "birthday"
+    ],
+    "queries": [
+     "Noah self-direct",
+     "Hamin vocal growth"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說看到河玟自己聽錄音、抓缺點重錄，感受到成長",
+    "keywords": [
+     "自我引導",
+     "成長",
+     "唱功",
+     "生日"
+    ],
+    "queries": [
+     "諾亞 自我引導",
+     "河玟 唱功 成長"
+    ]
+   }
+  },
+  {
+   "start": 6014,
+   "ko": "하민이 생일을 앞둔 자신에게 소고기를 얻어먹은 노아를 놀린다",
+   "ja": {
+    "summary": "ハミンが誕生日前の自分に牛肉をおごらせたノアをからかう",
+    "keywords": [
+     "牛肉",
+     "誕生日",
+     "会計",
+     "祝い"
+    ],
+    "queries": [
+     "ハミン ノア 牛肉",
+     "ノア 誕生日 会計"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teases Noah for letting him pay for beef right before his birthday",
+    "keywords": [
+     "beef",
+     "birthday",
+     "bill",
+     "tease"
+    ],
+    "queries": [
+     "Hamin Noah beef",
+     "Noah birthday bill"
+    ]
+   },
+   "tw": {
+    "summary": "河玟吐槽諾亞在自己生日前夕讓他請吃牛肉",
+    "keywords": [
+     "牛肉",
+     "生日",
+     "結帳",
+     "吐槽"
+    ],
+    "queries": [
+     "河玟 諾亞 牛肉",
+     "諾亞 生日 結帳"
+    ]
+   }
+  },
+  {
+   "start": 6223,
+   "ko": "하민이 노아의 삼행시는 0점에 가깝다고 평가한다",
+   "ja": {
+    "summary": "ハミンがノアのあいうえお作文は0点に近いと評価する",
+    "keywords": [
+     "あいうえお作文",
+     "0点",
+     "採点",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ノア 0点",
+     "ノア あいうえお作文 採点"
+    ]
+   },
+   "en": {
+    "summary": "Hamin rates Noah’s acrostic poem close to zero and laughs off the pun",
+    "keywords": [
+     "acrostic poem",
+     "zero",
+     "score",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Noah zero",
+     "Noah poem score"
+    ]
+   },
+   "tw": {
+    "summary": "河玟評諾亞的三行詩接近零分，順便吐槽諧音梗",
+    "keywords": [
+     "三行詩",
+     "零分",
+     "評分",
+     "生日"
+    ],
+    "queries": [
+     "河玟 諾亞 零分",
+     "諾亞 三行詩 評分"
+    ]
+   }
+  },
+  {
    "start": 6236,
    "ko": "하민이 은호의 삼행시 답인 민다맨이 아직도 웃기다고 한다",
    "ja": {
@@ -88,6 +2279,522 @@
     "queries": [
      "銀虎 Mindaman",
      "銀虎 三行詩"
+    ]
+   }
+  },
+  {
+   "start": 6258,
+   "ko": "하민이 노래에 이어 랩으로 멋진 모습을 보여 주겠다고 한다",
+   "ja": {
+    "summary": "ハミンが歌に続いてラップでもかっこいい姿を見せると話す",
+    "keywords": [
+     "ラップ",
+     "誕生日",
+     "ステージ",
+     "練習"
+    ],
+    "queries": [
+     "ハミン ラップ ステージ",
+     "ハミン 練習 ラップ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he prepared a rap next to make up for past regret",
+    "keywords": [
+     "rap",
+     "birthday",
+     "stage",
+     "practice"
+    ],
+    "queries": [
+     "Hamin rap stage",
+     "Hamin practice"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說唱完歌接著用饒舌展現帥氣一面，彌補上次遺憾",
+    "keywords": [
+     "饒舌",
+     "生日",
+     "舞台",
+     "練習"
+    ],
+    "queries": [
+     "河玟 饒舌 舞台",
+     "河玟 練習 饒舌"
+    ]
+   }
+  },
+  {
+   "start": 6422,
+   "ko": "하민이 예전에 방송에서 춘 곡 위주로 춤을 추천받는다",
+   "ja": {
+    "summary": "ハミンが過去の配信で踊った曲を中心にダンスリクエストを募る",
+    "keywords": [
+     "ダンス",
+     "リクエスト",
+     "振り付け",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ダンス リクエスト",
+     "ハミン 振り付け 選曲"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks for dance requests, preferably songs he has already danced on air",
+    "keywords": [
+     "dance",
+     "request",
+     "choreography",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin dance request",
+     "Hamin choreo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟徵求跳舞點歌，偏好以前在直播跳過的曲目",
+    "keywords": [
+     "舞蹈",
+     "點歌",
+     "舞步",
+     "生日"
+    ],
+    "queries": [
+     "河玟 舞蹈 點歌",
+     "河玟 舞步 選曲"
+    ]
+   }
+  },
+  {
+   "start": 6615,
+   "ko": "하민이 미리 음원을 준비하지 않고 즉흥으로 춤을 추는 중이라고 한다",
+   "ja": {
+    "summary": "ハミンが「Baggy Jeans」などを踊り、音源を準備せず即興でやっていると説明する",
+    "keywords": [
+     "Baggy Jeans",
+     "即興",
+     "音源",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン Baggy Jeans",
+     "ハミン ダンス 音源"
+    ]
+   },
+   "en": {
+    "summary": "Hamin dances to “Baggy Jeans” and explains he is doing it all impromptu, without any tracks prepared",
+    "keywords": [
+     "Baggy Jeans",
+     "freestyle",
+     "audio",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin Baggy Jeans",
+     "Hamin audio"
+    ]
+   },
+   "tw": {
+    "summary": "河玟跳起《Baggy Jeans》等歌曲，並說明沒有事先準備音檔、全是即興",
+    "keywords": [
+     "Baggy Jeans",
+     "即興",
+     "音檔",
+     "生日"
+    ],
+    "queries": [
+     "河玟 Baggy Jeans",
+     "河玟 舞蹈 音檔"
+    ]
+   }
+  },
+  {
+   "start": 6829,
+   "ko": "하민이 마음을 다시 다잡겠다고 말한다",
+   "ja": {
+    "summary": "ハミンが初心を思い出し、気持ちを引き締め直すと話す",
+    "keywords": [
+     "決意",
+     "初心",
+     "気持ち",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 決意 初心",
+     "ハミン 気持ち 振り返り"
+    ]
+   },
+   "en": {
+    "summary": "Hamin looks back on trainee remarks to steady his mindset for debut and growth",
+    "keywords": [
+     "resolve",
+     "mindset",
+     "trainee",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin resolve",
+     "Hamin trainee mindset"
+    ]
+   },
+   "tw": {
+    "summary": "河玟回顧練習生時期的話，重新整理心情與初衷",
+    "keywords": [
+     "決心",
+     "初衷",
+     "心態",
+     "生日"
+    ],
+    "queries": [
+     "河玟 決心 初衷",
+     "河玟 心態 回顧"
+    ]
+   }
+  },
+  {
+   "start": 6933,
+   "ko": "하민이 처음엔 걱정이 많았지만 형들과 지내며 생각이 달라졌다고 한다",
+   "ja": {
+    "summary": "ハミンが最初は不安だったが兄たちと過ごして考えが変わったと話す",
+    "keywords": [
+     "メンバー",
+     "不安",
+     "適応",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン メンバー 適応",
+     "ハミン 不安 感謝"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he worried at first but gained confidence with his hyungs as a virtual group",
+    "keywords": [
+     "members",
+     "worry",
+     "virtual",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin member bond",
+     "Hamin worry"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說起初很不安，但跟著哥哥們練習後改觀並聊起虛擬團體",
+    "keywords": [
+     "成員",
+     "不安",
+     "適應",
+     "生日"
+    ],
+    "queries": [
+     "河玟 成員 適應",
+     "河玟 不安 感謝"
+    ]
+   }
+  },
+  {
+   "start": 7139,
+   "ko": "하민이 모두의 기대를 충족시킬 수는 없다는 고민을 나눈다",
+   "ja": {
+    "summary": "ハミンが全員の期待を完璧には満たせないという悩みを分かち合う",
+    "keywords": [
+     "期待",
+     "悩み",
+     "満足",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 期待 悩み",
+     "ハミン 感謝 努力"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shares that while they can’t meet every wish, the team works hard for PLLI",
+    "keywords": [
+     "expectations",
+     "worry",
+     "effort",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin expectations",
+     "Hamin effort"
+    ]
+   },
+   "tw": {
+    "summary": "河玟坦承無法滿足每個人期待，但團隊會努力回饋PLLI",
+    "keywords": [
+     "期待",
+     "煩惱",
+     "努力",
+     "生日"
+    ],
+    "queries": [
+     "河玟 期待 煩惱",
+     "河玟 努力 感謝"
+    ]
+   }
+  },
+  {
+   "start": 7209,
+   "ko": "하민이 생일 카페를 보면 플리들이 어떻게 준비했을지 생각한다고 한다",
+   "ja": {
+    "summary": "ハミンがセンイルカフェを見てPLLIの準備過程に感心すると話す",
+    "keywords": [
+     "センイルカフェ",
+     "準備",
+     "感謝",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン センイルカフェ 感謝",
+     "ハミン 準備 PLLI"
+    ]
+   },
+   "en": {
+    "summary": "Hamin admires how much planning PLLI put into birthday cafes and thanks them",
+    "keywords": [
+     "birthday cafe",
+     "prep",
+     "thanks",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin birthday cafe",
+     "Hamin thanks"
+    ]
+   },
+   "tw": {
+    "summary": "河玟看到應援咖啡廳，佩服PLLI用心籌備並表達感謝",
+    "keywords": [
+     "應援咖啡廳",
+     "籌備",
+     "感謝",
+     "生日"
+    ],
+    "queries": [
+     "河玟 應援咖啡廳",
+     "河玟 籌備 感謝"
+    ]
+   }
+  },
+  {
+   "start": 7405,
+   "ko": "하민이 방금 강아지 소리가 들리지 않았느냐고 묻는다",
+   "ja": {
+    "summary": "ハミンがさっき犬の鳴き声がしなかったか尋ねる",
+    "keywords": [
+     "犬",
+     "声",
+     "気づき",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 犬 声",
+     "ハミン 気づき 誕生日"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks if viewers heard a dog bark and laughs about his birthday live",
+    "keywords": [
+     "dog",
+     "sound",
+     "notice",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin dog sound",
+     "Hamin notice"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問大家剛才是不是聽到狗叫聲，邊笑談生日直播",
+    "keywords": [
+     "小狗",
+     "聲音",
+     "察覺",
+     "生日"
+    ],
+    "queries": [
+     "河玟 小狗 聲音",
+     "河玟 察覺 生日"
+    ]
+   }
+  },
+  {
+   "start": 7535,
+   "ko": "하민이 케이크를 가져와 같이 찍어도 되느냐고 묻는다",
+   "ja": {
+    "summary": "ハミンがケーキを持ってきて一緒に撮っていいか聞く",
+    "keywords": [
+     "ケーキ",
+     "写真",
+     "スクショ",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン ケーキ スクショ",
+     "ハミン 写真 ケーキ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks to bring his cake closer for screenshots and poses vertically",
+    "keywords": [
+     "cake",
+     "photo",
+     "screenshots",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin cake photos",
+     "Hamin poses"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問能不能把蛋糕拿近一點一起截圖，還擺出直式姿勢",
+    "keywords": [
+     "蛋糕",
+     "照片",
+     "截圖",
+     "生日"
+    ],
+    "queries": [
+     "河玟 蛋糕 截圖",
+     "河玟 姿勢 生日"
+    ]
+   }
+  },
+  {
+   "start": 7671,
+   "ko": "하민이 직접 녹음한 파일을 올리고 엔딩곡을 틀겠다고 한다",
+   "ja": {
+    "summary": "ハミンが自分で録音したファイルを上げてエンディング曲を流すと話す",
+    "keywords": [
+     "録音",
+     "メッセージ",
+     "エンディング",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 録音 エンディング",
+     "ハミン メッセージ 公開"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he will upload his self-recorded file with a note and play the ending song",
+    "keywords": [
+     "recording",
+     "note",
+     "ending",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin recording note",
+     "Hamin ending"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說會上傳自己錄的檔案並附上留言，再放結尾曲",
+    "keywords": [
+     "錄音",
+     "留言",
+     "結尾",
+     "生日"
+    ],
+    "queries": [
+     "河玟 錄音 留言",
+     "河玟 結尾 生日"
+    ]
+   }
+  },
+  {
+   "start": 7713,
+   "ko": "하민이 플리들만 선물을 준비한 게 아니라며 자신도 준비했다고 한다",
+   "ja": {
+    "summary": "ハミンがPLLIだけでなく自分もプレゼントを用意したと話す",
+    "keywords": [
+     "プレゼント",
+     "お返し",
+     "音源",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン プレゼント 音源",
+     "ハミン お返し 誕生日"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he prepared a small gift track for PLLI too before uploading",
+    "keywords": [
+     "gift",
+     "track",
+     "upload",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin gift track",
+     "Hamin upload"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說不只PLLI送禮，他也準備了小禮物音檔要上傳",
+    "keywords": [
+     "禮物",
+     "音檔",
+     "上傳",
+     "生日"
+    ],
+    "queries": [
+     "河玟 禮物 音檔",
+     "河玟 上傳 生日"
+    ]
+   }
+  },
+  {
+   "start": 7982,
+   "ko": "하민이 마지막 선물을 들려준 뒤 감사 인사를 전한다",
+   "ja": {
+    "summary": "ハミンが最後のプレゼントを聴かせたあと感謝を伝える",
+    "keywords": [
+     "誕生日",
+     "締め",
+     "感謝",
+     "エンディング"
+    ],
+    "queries": [
+     "ハミン 誕生日 締め",
+     "ハミン 感謝 エンディング"
+    ]
+   },
+   "en": {
+    "summary": "Hamin closes his birthday broadcast with warm thanks after sharing the final track",
+    "keywords": [
+     "birthday",
+     "closing",
+     "thanks",
+     "ending"
+    ],
+    "queries": [
+     "Hamin birthday closing",
+     "Hamin thanks"
+    ]
+   },
+   "tw": {
+    "summary": "河玟播完最後的禮物音檔後，溫柔道謝並結束生日直播",
+    "keywords": [
+     "生日",
+     "收尾",
+     "感謝",
+     "結尾"
+    ],
+    "queries": [
+     "河玟 生日 收尾",
+     "河玟 感謝 結尾"
     ]
    }
   }

@@ -3,6 +3,995 @@
  "date": "2023-11-09",
  "episodes": [
   {
+   "start": 77,
+   "ko": "예준과 하민이 별다른 수식어 없이 예라인으로 소개한다",
+   "ja": {
+    "summary": "イェジュンとハミンが余計な修飾語なしでイェラインとして配信を始める",
+    "keywords": [
+     "イェライン",
+     "ヒーリング",
+     "組み合わせ",
+     "挨拶"
+    ],
+    "queries": [
+     "イェジュン イェライン 挨拶",
+     "ハミン イェライン ヒーリング"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin introduce their broadcast simply as Ye line and aim for a calm healing vibe",
+    "keywords": [
+     "Ye line",
+     "healing",
+     "duo",
+     "opening"
+    ],
+    "queries": [
+     "Yejun Ye line opening",
+     "Hamin healing live"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟不用多餘修飾，直接以藝line開場並定調療癒直播",
+    "keywords": [
+     "藝line",
+     "療癒",
+     "組合",
+     "開場"
+    ],
+    "queries": [
+     "藝俊 藝line 開場",
+     "河玟 療癒 直播"
+    ]
+   }
+  },
+  {
+   "start": 307,
+   "ko": "예준이 하민의 밈을 힌트로 알려준다",
+   "ja": {
+    "summary": "イェジュンが、当時生まれたハミンのミームをヒントとして教える",
+    "keywords": [
+     "レジェンド",
+     "ヒント",
+     "制服",
+     "応援法"
+    ],
+    "queries": [
+     "イェジュン ヒント ハミン",
+     "ハミン レジェンド 制服"
+    ]
+   },
+   "en": {
+    "summary": "Yejun drops a hint about a legendary Hamin meme from back when they were making the “Why?” fanchant",
+    "keywords": [
+     "legend",
+     "hint",
+     "uniform",
+     "cheer"
+    ],
+    "queries": [
+     "Yejun hint Hamin meme",
+     "Hamin legend meme"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊提示當時誕生的河玟傳奇迷因",
+    "keywords": [
+     "傳奇",
+     "提示",
+     "制服",
+     "應援"
+    ],
+    "queries": [
+     "藝俊 提示 河玟",
+     "河玟 傳奇 迷因"
+    ]
+   }
+  },
+  {
+   "start": 547,
+   "ko": "하민이 예준을 닮아 열정맨으로 산다고 답한다",
+   "ja": {
+    "summary": "ハミンがイェジュンに似て情熱マンとして暮らしていると答える",
+    "keywords": [
+     "情熱マン",
+     "近況",
+     "練習",
+     "幸せ"
+    ],
+    "queries": [
+     "ハミン 情熱マン 近況",
+     "イェジュン 情熱マン 練習"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he has been living as a passion-driven guy like Yejun amid busy rehearsals",
+    "keywords": [
+     "passion",
+     "update",
+     "practice",
+     "happiness"
+    ],
+    "queries": [
+     "Hamin passion update",
+     "Yejun practice"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說自己像藝俊一樣過著熱血生活，聊起練習與近況",
+    "keywords": [
+     "熱血",
+     "近況",
+     "練習",
+     "幸福"
+    ],
+    "queries": [
+     "河玟 熱血 近況",
+     "藝俊 練習 近況"
+    ]
+   }
+  },
+  {
+   "start": 735,
+   "ko": "예준이 하민에게 남이 듣는 목소리는 녹음한 소리에 가깝다고 설명한다",
+   "ja": {
+    "summary": "イェジュンがハミンに他人が聞く声は録音した音に近いと説明する",
+    "keywords": [
+     "録音",
+     "声",
+     "ボーカル",
+     "慣れ"
+    ],
+    "queries": [
+     "イェジュン 録音 声",
+     "ハミン 録音 ボーカル"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains that recorded audio is closer to how others hear you than your own ears",
+    "keywords": [
+     "recording",
+     "voice",
+     "vocal",
+     "monitor"
+    ],
+    "queries": [
+     "Yejun recording voice",
+     "Hamin vocal monitor"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊向河玟解釋，錄音檔才接近別人聽到的真實聲音",
+    "keywords": [
+     "錄音",
+     "聲音",
+     "唱功",
+     "監聽"
+    ],
+    "queries": [
+     "藝俊 錄音 聲音",
+     "河玟 唱功 監聽"
+    ]
+   }
+  },
+  {
+   "start": 837,
+   "ko": "하민이 예준이 디렉을 볼 때 핵심을 이해하기 쉽게 말한다고 한다",
+   "ja": {
+    "summary": "ハミンがイェジュンのディレクションは核心が分かりやすいと話す",
+    "keywords": [
+     "ディレクション",
+     "核心",
+     "ボーカル",
+     "発音"
+    ],
+    "queries": [
+     "イェジュン ディレクション 核心",
+     "ハミン ディレクション ボーカル"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says Yejun’s vocal directing hits the core clearly with warm and cold cues",
+    "keywords": [
+     "directing",
+     "core",
+     "vocal",
+     "pronunciation"
+    ],
+    "queries": [
+     "Yejun vocal directing",
+     "Hamin core cues"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說藝俊配唱抓重點很直覺，能用冷暖情緒帶出畫面",
+    "keywords": [
+     "配唱",
+     "核心",
+     "唱腔",
+     "發音"
+    ],
+    "queries": [
+     "藝俊 配唱 重點",
+     "河玟 唱腔 理解"
+    ]
+   }
+  },
+  {
+   "start": 1009,
+   "ko": "예준과 하민이 본보기 선배로 지민과 태민을 나란히 언급한다",
+   "ja": {
+    "summary": "イェジュンとハミンがお手本の先輩としてジミンとテミンを並べて挙げる",
+    "keywords": [
+     "ジミン",
+     "テミン",
+     "先輩",
+     "脊髄手術"
+    ],
+    "queries": [
+     "イェジュン ジミン テミン",
+     "ハミン 先輩 脊髄手術"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin name Jimin and Taemin as role-model seniors before chatting about spinal surgery costs",
+    "keywords": [
+     "Jimin",
+     "Taemin",
+     "seniors",
+     "surgery"
+    ],
+    "queries": [
+     "Yejun Jimin Taemin",
+     "Hamin seniors surgery"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟舉出智旻與泰民當榜樣前輩，隨後聊到脊椎手術費用",
+    "keywords": [
+     "智旻",
+     "泰民",
+     "前輩",
+     "手術"
+    ],
+    "queries": [
+     "藝俊 智旻 泰民",
+     "河玟 前輩 手術"
+    ]
+   }
+  },
+  {
+   "start": 1193,
+   "ko": "하민이 굵은 바늘도 무서워하지 않아 겁이 없다는 평을 듣는다",
+   "ja": {
+    "summary": "ハミンが太い針も怖がらず度胸があると評される",
+    "keywords": [
+     "注射",
+     "度胸",
+     "インフルエンザ",
+     "安心"
+    ],
+    "queries": [
+     "ハミン 注射 度胸",
+     "イェジュン 注射 インフルエンザ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says Hamin has nerves of steel for not fearing thick needles during shots",
+    "keywords": [
+     "injection",
+     "courage",
+     "flu",
+     "banter"
+    ],
+    "queries": [
+     "Hamin injection courage",
+     "Yejun flu shot"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被誇連粗針頭都不怕，展現出十足膽量",
+    "keywords": [
+     "打針",
+     "膽量",
+     "流感",
+     "玩笑"
+    ],
+    "queries": [
+     "河玟 打針 膽量",
+     "藝俊 流感 打針"
+    ]
+   }
+  },
+  {
+   "start": 1225,
+   "ko": "예준과 하민이 주삿바늘에서 술버릇으로 질문을 바꾼다",
+   "ja": {
+    "summary": "イェジュンとハミンが注射の話から酒癖の質問へ言葉をすり替える",
+    "keywords": [
+     "注射",
+     "酒癖",
+     "言葉遊び",
+     "歯磨き"
+    ],
+    "queries": [
+     "イェジュン 注射 酒癖",
+     "ハミン 言葉遊び 酒癖"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin turn a pun on “jusa” from shots into drinking habits",
+    "keywords": [
+     "injection",
+     "drinking habit",
+     "pun",
+     "brushing"
+    ],
+    "queries": [
+     "Yejun drinking habit",
+     "Hamin pun joke"
+    ]
+   },
+   "tw": {
+    "summary": "兩人把「打針／酒癖」同音梗從打針話題轉向酒癖",
+    "keywords": [
+     "打針",
+     "酒癖",
+     "雙關",
+     "刷牙"
+    ],
+    "queries": [
+     "藝俊 酒癖 雙關",
+     "河玟 打針 酒癖"
+    ]
+   }
+  },
+  {
+   "start": 1467,
+   "ko": "예준과 하민이 보드가 일자가 되자 갑자기 빨라져 넘어지지 않으려 했다고 한다",
+   "ja": {
+    "summary": "イェジュンとハミンがスノーボードが一直線になり急に速くなったと語る",
+    "keywords": [
+     "スノーボード",
+     "ゲレンデ",
+     "速度",
+     "そり"
+    ],
+    "queries": [
+     "ハミン スノーボード 速度",
+     "イェジュン そり ゲレンデ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin recounts speeding up when his snowboard lined straight, while Yejun prefers sledding",
+    "keywords": [
+     "snowboard",
+     "slope",
+     "speed",
+     "sledding"
+    ],
+    "queries": [
+     "Hamin snowboard speed",
+     "Yejun sledding slope"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說滑雪板變直線時突然衝很快，藝俊則覺得玩雪橇更讚",
+    "keywords": [
+     "滑雪板",
+     "雪場",
+     "速度",
+     "雪橇"
+    ],
+    "queries": [
+     "河玟 滑雪板 速度",
+     "藝俊 雪橇 雪場"
+    ]
+   }
+  },
+  {
+   "start": 1609,
+   "ko": "예준과 하민이 대화만으로 26분이 흘렀다고 놀란다",
+   "ja": {
+    "summary": "イェジュンとハミンが雑談だけで26分経ったと驚く",
+    "keywords": [
+     "26分",
+     "トーク",
+     "釣り",
+     "流れ"
+    ],
+    "queries": [
+     "イェジュン 26分 トーク",
+     "ハミン 26分 釣り"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin are surprised 26 minutes passed just chatting before moving to fishing",
+    "keywords": [
+     "26 minutes",
+     "talk",
+     "fishing",
+     "flow"
+    ],
+    "queries": [
+     "Yejun 26-minute talk",
+     "Hamin fishing chat"
+    ]
+   },
+   "tw": {
+    "summary": "兩人驚訝光聊天就過了26分鐘，接著轉向釣魚話題",
+    "keywords": [
+     "26分鐘",
+     "聊天",
+     "釣魚",
+     "節奏"
+    ],
+    "queries": [
+     "藝俊 26分鐘 聊天",
+     "河玟 釣魚 話題"
+    ]
+   }
+  },
+  {
+   "start": 1737,
+   "ko": "예준과 하민이 회사에 있는 닌텐도 스위치로 동물의 숲을 준비한다",
+   "ja": {
+    "summary": "イェジュンとハミンが会社のNintendo Switchであつ森を準備する",
+    "keywords": [
+     "Nintendo Switch",
+     "会社",
+     "あつ森",
+     "博物館"
+    ],
+    "queries": [
+     "イェジュン Nintendo Switch あつ森",
+     "ハミン 会社 あつ森"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin set up Animal Crossing on the office Nintendo Switch and talk past saves",
+    "keywords": [
+     "Nintendo Switch",
+     "office",
+     "Animal Crossing",
+     "museum"
+    ],
+    "queries": [
+     "Yejun Switch Animal Crossing",
+     "Hamin office save"
+    ]
+   },
+   "tw": {
+    "summary": "兩人用公司的Nintendo Switch準備《集合啦！動物森友會》",
+    "keywords": [
+     "Nintendo Switch",
+     "公司",
+     "動森",
+     "博物館"
+    ],
+    "queries": [
+     "藝俊 Switch 動森",
+     "河玟 公司 動森"
+    ]
+   }
+  },
+  {
+   "start": 1882,
+   "ko": "예준과 하민이 분홍 벽지 쪽이 하민이고 파란 머리가 예준이라고 알려 준다",
+   "ja": {
+    "summary": "ハミンがピンクの壁紙側がハミンで、イェジュンが青い髪だと教える",
+    "keywords": [
+     "キャラクター",
+     "ピンクの壁紙",
+     "青い髪",
+     "あつ森"
+    ],
+    "queries": [
+     "ハミン ピンクの壁紙 キャラ",
+     "イェジュン 青い髪 キャラ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin points out his character by the pink wallpaper while Yejun identifies his blue hair",
+    "keywords": [
+     "character",
+     "pink wallpaper",
+     "blue hair",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Hamin pink wallpaper",
+     "Yejun blue hair"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說明粉紅壁紙那邊是自己，藝俊則認出藍髮角色",
+    "keywords": [
+     "角色",
+     "粉紅壁紙",
+     "藍髮",
+     "動森"
+    ],
+    "queries": [
+     "河玟 粉紅壁紙 角色",
+     "藝俊 藍髮 角色"
+    ]
+   }
+  },
+  {
+   "start": 1895,
+   "ko": "예준과 하민이 양양섬을 구경시켜 주겠다며 방부터 공개한다",
+   "ja": {
+    "summary": "イェジュンとハミンがヤンヤン島を見せようと部屋から公開する",
+    "keywords": [
+     "ヤンヤン島",
+     "島ツアー",
+     "部屋",
+     "あつ森"
+    ],
+    "queries": [
+     "ハミン ヤンヤン島 部屋",
+     "イェジュン 島ツアー 部屋"
+    ]
+   },
+   "en": {
+    "summary": "Hamin starts a tour of Yangyang Island from his room while Yejun watches",
+    "keywords": [
+     "Yangyang Island",
+     "island tour",
+     "room",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Hamin Yangyang Island",
+     "Yejun room tour"
+    ]
+   },
+   "tw": {
+    "summary": "兩人打算逛逛Yangyang島，先從河玟的房間介紹起",
+    "keywords": [
+     "Yangyang島",
+     "逛島",
+     "房間",
+     "動森"
+    ],
+    "queries": [
+     "河玟 Yangyang島 房間",
+     "藝俊 逛島 房間"
+    ]
+   }
+  },
+  {
+   "start": 1928,
+   "ko": "예준과 하민이 게임 속 스파이더맨 옷을 직접 디자인했다고 설명한다",
+   "ja": {
+    "summary": "イェジュンとハミンがゲーム内のスパイダーマン服を自作したと説明する",
+    "keywords": [
+     "スパイダーマン",
+     "服",
+     "デザイン",
+     "あつ森"
+    ],
+    "queries": [
+     "ハミン スパイダーマン デザイン",
+     "イェジュン スパイダーマン 服"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shows off his custom Spider-Man outfit design as they visit Nook’s shop",
+    "keywords": [
+     "Spider-Man",
+     "outfit",
+     "design",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Hamin Spider-Man design",
+     "Yejun outfit"
+    ]
+   },
+   "tw": {
+    "summary": "兩人說明遊戲裡的蜘蛛人服裝是自己設計的，順便逛商店",
+    "keywords": [
+     "蜘蛛人",
+     "服裝",
+     "設計",
+     "動森"
+    ],
+    "queries": [
+     "河玟 蜘蛛人 設計",
+     "藝俊 蜘蛛人 服裝"
+    ]
+   }
+  },
+  {
+   "start": 2163,
+   "ko": "예준과 하민이 아픈 주민 아이다에게 약을 챙겨 줬다고 한다",
+   "ja": {
+    "summary": "イェジュンとハミンが体調不良の住民アイダに薬を届けたと話す",
+    "keywords": [
+     "アイダ",
+     "薬",
+     "住民",
+     "あつ森"
+    ],
+    "queries": [
+     "ハミン アイダ 薬",
+     "イェジュン アイダ 住民"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he took care of sick villager Ida with medicine before visiting Yejun’s island",
+    "keywords": [
+     "Ida",
+     "medicine",
+     "villager",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Hamin Ida medicine",
+     "Yejun villager visit"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說幫生病的島民艾達送了藥，接著準備去藝俊的島",
+    "keywords": [
+     "艾達",
+     "藥",
+     "島民",
+     "動森"
+    ],
+    "queries": [
+     "河玟 艾達 藥",
+     "藝俊 島民 拜訪"
+    ]
+   }
+  },
+  {
+   "start": 2342,
+   "ko": "하민이 오후 8시 40분 비 소식을 전하는 역장으로 변신한다",
+   "ja": {
+    "summary": "ハミンが午後8時40分の雨予報を伝える駅長に変身する",
+    "keywords": [
+     "8時40分",
+     "天気予報",
+     "駅長",
+     "あつ森"
+    ],
+    "queries": [
+     "ハミン 8時40分 駅長",
+     "イェジュン 8時40分 雨"
+    ]
+   },
+   "en": {
+    "summary": "Hamin roleplays as a station master announcing rain at 8:40 p.m. while catching bugs",
+    "keywords": [
+     "8:40",
+     "weather forecast",
+     "station master",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Hamin station master",
+     "Yejun rain forecast"
+    ]
+   },
+   "tw": {
+    "summary": "河玟化身站長播報晚上8點40分有雨，邊在島上抓蟲",
+    "keywords": [
+     "8點40分",
+     "天氣預報",
+     "站長",
+     "動森"
+    ],
+    "queries": [
+     "河玟 8點40分 站長",
+     "藝俊 天氣預報 雨"
+    ]
+   }
+  },
+  {
+   "start": 2524,
+   "ko": "예준과 하민이 자기 집이 어디인지 묻는다",
+   "ja": {
+    "summary": "イェジュンとハミンが自分の家がどこにあるか探し回る",
+    "keywords": [
+     "家",
+     "道案内",
+     "島",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン 家 島",
+     "ハミン 家 道案内"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin figure out how to enter the house and rearrange furniture inside",
+    "keywords": [
+     "house",
+     "directions",
+     "island",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun house island",
+     "Hamin directions"
+    ]
+   },
+   "tw": {
+    "summary": "兩人搞不清楚家門位置與動線，進屋後還聊起擺設",
+    "keywords": [
+     "家",
+     "路線",
+     "島",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 家 島",
+     "河玟 路線 擺設"
+    ]
+   }
+  },
+  {
+   "start": 2624,
+   "ko": "예준과 하민이 비가 오니 화장실은 밖에서 해결하자는 농담을 한다",
+   "ja": {
+    "summary": "イェジュンとハミンが雨だからトイレは外で済ませようと冗談を言う",
+    "keywords": [
+     "雨",
+     "トイレ",
+     "屋外",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン 雨 トイレ",
+     "ハミン 屋外 トイレ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin joke that rain takes care of outdoor bathroom breaks naturally",
+    "keywords": [
+     "rain",
+     "restroom",
+     "outdoors",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun rain restroom",
+     "Hamin outdoor joke"
+    ]
+   },
+   "tw": {
+    "summary": "兩人開玩笑說下雨天在外面解決剛好自然淨化",
+    "keywords": [
+     "下雨",
+     "廁所",
+     "戶外",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 下雨 廁所",
+     "河玟 戶外 玩笑"
+    ]
+   }
+  },
+  {
+   "start": 2762,
+   "ko": "예준과 하민이 낚시 대결 전에 떡밥이 없는 걸 확인한다",
+   "ja": {
+    "summary": "イェジュンとハミンが釣り対決の前に撒き餌がないか確認する",
+    "keywords": [
+     "釣り",
+     "撒き餌",
+     "準備",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン 釣り 撒き餌",
+     "ハミン 釣り 準備"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin check bait counts before their fishing showdown and banter over small fish",
+    "keywords": [
+     "fishing",
+     "bait",
+     "preparation",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun fishing bait",
+     "Hamin prep"
+    ]
+   },
+   "tw": {
+    "summary": "兩人釣魚對決前確認魚飼料數量，還誇口不抓小魚",
+    "keywords": [
+     "釣魚",
+     "魚飼料",
+     "準備",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 釣魚 魚飼料",
+     "河玟 準備 釣魚"
+    ]
+   }
+  },
+  {
+   "start": 2950,
+   "ko": "예준이 낚시 중 농어회가 맛있다고 설명한다",
+   "ja": {
+    "summary": "イェジュンが釣り中にスズキの刺身がおいしいと説明する",
+    "keywords": [
+     "スズキの刺身",
+     "釣り",
+     "味",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン スズキ 釣り",
+     "ハミン 釣り 撒き餌"
+    ]
+   },
+   "en": {
+    "summary": "Yejun praises sea bass sashimi mid-contest while Hamin uses bait for bigger catches",
+    "keywords": [
+     "sea bass",
+     "fishing",
+     "taste",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun sea bass fishing",
+     "Hamin bait"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊釣魚時大讚鱸魚生魚片好吃，河玟則撒飼料拚大魚",
+    "keywords": [
+     "鱸魚生魚片",
+     "釣魚",
+     "口感",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 鱸魚 釣魚",
+     "河玟 魚飼料 釣魚"
+    ]
+   }
+  },
+  {
+   "start": 3164,
+   "ko": "예준과 하민이 잡은 물고기의 이름과 크기를 확인한다",
+   "ja": {
+    "summary": "イェジュンとハミンが釣った魚の名前とサイズを確かめる",
+    "keywords": [
+     "釣り",
+     "魚",
+     "サイズ",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン 魚 サイズ",
+     "ハミン 釣り 魚"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin check the names and sizes of their catches during the timer",
+    "keywords": [
+     "fishing",
+     "fish",
+     "size",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun fish size",
+     "Hamin fishing catch"
+    ]
+   },
+   "tw": {
+    "summary": "兩人確認釣上來的魚名與體型，互相搶大魚",
+    "keywords": [
+     "釣魚",
+     "魚",
+     "尺寸",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 魚 尺寸",
+     "河玟 釣魚 搶魚"
+    ]
+   }
+  },
+  {
+   "start": 3436,
+   "ko": "예준과 하민이 매운탕거리도 안 되는 크기는 잡지 않는다며 큰소리친다",
+   "ja": {
+    "summary": "イェジュンとハミンがメウンタンの材料にもならない大きさは釣らないと強がる",
+    "keywords": [
+     "メウンタン",
+     "小魚",
+     "強がり",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン メウンタン 強がり",
+     "ハミン 釣り 2分"
+    ]
+   },
+   "en": {
+    "summary": "Yejun boasts he skips anything too small for spicy fish stew as two minutes remain",
+    "keywords": [
+     "fish stew",
+     "small fish",
+     "bravado",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun fish stew",
+     "Hamin two minutes"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊放話連煮辣魚湯都嫌小的魚不抓，兩人拚最後兩分鐘",
+    "keywords": [
+     "辣魚湯",
+     "小魚",
+     "逞強",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 辣魚湯 逞強",
+     "河玟 釣魚 兩分鐘"
+    ]
+   }
+  },
+  {
+   "start": 3626,
+   "ko": "하민이 비교할 필요도 없이 졌다며 다음 종목을 제안한다",
+   "ja": {
+    "summary": "ハミンが比べなくても負けたと認め、次の種目を提案する",
+    "keywords": [
+     "釣り",
+     "敗北",
+     "潜水",
+     "あつ森"
+    ],
+    "queries": [
+     "ハミン 釣り 敗北",
+     "イェジュン 潜水 ショップ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin concedes defeat in fishing and suggests diving next after buying a wetsuit",
+    "keywords": [
+     "fishing",
+     "defeat",
+     "diving",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Hamin fishing defeat",
+     "Yejun diving shop"
+    ]
+   },
+   "tw": {
+    "summary": "河玟認輸說不用比也知道輸了，提議改去買潛水衣潜水",
+    "keywords": [
+     "釣魚",
+     "落敗",
+     "潛水",
+     "動森"
+    ],
+    "queries": [
+     "河玟 釣魚 落敗",
+     "藝俊 潛水 商店"
+    ]
+   }
+  },
+  {
    "start": 3852,
    "ko": "예준이 잡은 물고기를 7배 넘게 팔았다며 남태공을 자처한다",
    "ja": {
@@ -45,6 +1034,995 @@
     "queries": [
      "藝俊 釣魚",
      "藝俊 動物森友會"
+    ]
+   }
+  },
+  {
+   "start": 4088,
+   "ko": "예준과 하민이 수달 아저씨를 만나면 이기는 잠수 대결을 정한다",
+   "ja": {
+    "summary": "イェジュンとハミンがラッコに会えたら勝ちの潜水対決を決める",
+    "keywords": [
+     "ラッコ",
+     "ホタテ",
+     "潜水",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン ラッコ 潜水",
+     "ハミン ホタテ 潜水"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin set a diving contest where meeting Pascal the otter wins",
+    "keywords": [
+     "otter",
+     "scallop",
+     "diving",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun otter diving",
+     "Hamin scallop"
+    ]
+   },
+   "tw": {
+    "summary": "兩人約定潛水對決，遇到海獺就算贏",
+    "keywords": [
+     "海獺",
+     "扇貝",
+     "潛水",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 海獺 潛水",
+     "河玟 扇貝 潛水"
+    ]
+   }
+  },
+  {
+   "start": 4236,
+   "ko": "예준과 하민이 가리비가 나오자 수달이 오기 전에 승리부터 선언한다",
+   "ja": {
+    "summary": "イェジュンとハミンがホタテが出るとラッコを待たずに勝利宣言する",
+    "keywords": [
+     "ホタテ",
+     "勝利",
+     "ラッコ",
+     "あつ森"
+    ],
+    "queries": [
+     "ハミン ホタテ 勝利",
+     "イェジュン 潜水 ホタテ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin claims victory right after spotting scallops before Pascal even shows up",
+    "keywords": [
+     "scallop",
+     "victory",
+     "otter",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Hamin scallop victory",
+     "Yejun diving"
+    ]
+   },
+   "tw": {
+    "summary": "看到扇貝還沒等海獺出現，河玟就先宣布勝利",
+    "keywords": [
+     "扇貝",
+     "勝利",
+     "海獺",
+     "動森"
+    ],
+    "queries": [
+     "河玟 扇貝 勝利",
+     "藝俊 潛水 扇貝"
+    ]
+   }
+  },
+  {
+   "start": 4292,
+   "ko": "예준과 하민이 기포를 따라가 전복을 잡자 전복죽을 떠올린다",
+   "ja": {
+    "summary": "イェジュンとハミンが気泡を追ってアワビを捕まえ、アワビ粥を思い浮かべる",
+    "keywords": [
+     "アワビ",
+     "気泡",
+     "アワビ粥",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン アワビ粥 潜水",
+     "ハミン アワビ 気泡"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin chase bubbles to catch abalone and immediately crave abalone porridge",
+    "keywords": [
+     "abalone",
+     "bubbles",
+     "porridge",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun abalone porridge",
+     "Hamin bubbles"
+    ]
+   },
+   "tw": {
+    "summary": "兩人追著氣泡抓到鮑魚，立刻想到鮑魚粥",
+    "keywords": [
+     "鮑魚",
+     "氣泡",
+     "鮑魚粥",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 鮑魚粥 潛水",
+     "河玟 鮑魚 氣泡"
+    ]
+   }
+  },
+  {
+   "start": 4588,
+   "ko": "예준과 하민이 굴을 넣은 매생이국밥 맛을 극찬한다",
+   "ja": {
+    "summary": "イェジュンとハミンがカキ入りメセンイクッパの味を絶賛する",
+    "keywords": [
+     "カキ",
+     "メセンイクッパ",
+     "海",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン カキ クッパ",
+     "ハミン 海 潜水"
+    ]
+   },
+   "en": {
+    "summary": "Yejun raves about maesaeng-i rice soup with oysters while chasing fast sea creatures",
+    "keywords": [
+     "oyster",
+     "rice soup",
+     "sea",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun oyster soup",
+     "Hamin sea diving"
+    ]
+   },
+   "tw": {
+    "summary": "兩人邊追海產邊大讚加了牡蠣的海苔湯飯",
+    "keywords": [
+     "牡蠣",
+     "湯飯",
+     "海",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 牡蠣 湯飯",
+     "河玟 海 潛水"
+    ]
+   }
+  },
+  {
+   "start": 4692,
+   "ko": "예준과 하민이 너무 빨라 문어인 줄 알았던 북쪽분홍새우를 잡는다",
+   "ja": {
+    "summary": "イェジュンとハミンが速すぎてタコだと思ったホッコクアカエビを捕まえる",
+    "keywords": [
+     "ホッコクアカエビ",
+     "タコ",
+     "追跡",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン ホッコクアカエビ タコ",
+     "ハミン 追跡 潜水"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin catch a fast northern pink shrimp they first mistook for an octopus",
+    "keywords": [
+     "pink shrimp",
+     "octopus",
+     "chase",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun pink shrimp",
+     "Hamin octopus chase"
+    ]
+   },
+   "tw": {
+    "summary": "兩人抓到原本以為是章魚、快到不行的甜蝦",
+    "keywords": [
+     "甜蝦",
+     "章魚",
+     "追逐",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 甜蝦 章魚",
+     "河玟 追逐 潛水"
+    ]
+   }
+  },
+  {
+   "start": 4892,
+   "ko": "예준과 하민이 다른 섬에 놀러 오면 기증을 할 수 없는지 묻는다",
+   "ja": {
+    "summary": "イェジュンとハミンが他の島に遊びに来ると寄贈できないのか確かめる",
+    "keywords": [
+     "博物館",
+     "寄贈",
+     "ゲスト",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン 博物館 ゲスト",
+     "ハミン 寄贈 島"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin find out visitors can’t donate to the museum and start a skit",
+    "keywords": [
+     "museum",
+     "donation",
+     "guest",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun museum guest",
+     "Hamin donation"
+    ]
+   },
+   "tw": {
+    "summary": "兩人發現來別島作客不能捐贈博物館，順勢演起短劇",
+    "keywords": [
+     "博物館",
+     "捐贈",
+     "訪客",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 博物館 訪客",
+     "河玟 捐贈 島"
+    ]
+   }
+  },
+  {
+   "start": 5002,
+   "ko": "예준과 하민이 멀리서 40분이나 걸려 왔다며 기름값이라도 빼 달라고 흥정한다",
+   "ja": {
+    "summary": "イェジュンとハミンが40分かかったと言ってガソリン代だけでも値引き交渉する",
+    "keywords": [
+     "ガソリン代",
+     "40分",
+     "値引き",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン ガソリン代 値引き",
+     "ハミン 40分 取引"
+    ]
+   },
+   "en": {
+    "summary": "Yejun haggles to knock off gas money claiming the flight took 40 minutes",
+    "keywords": [
+     "gas money",
+     "40 minutes",
+     "haggle",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun gas haggle",
+     "Hamin 40-minute trade"
+    ]
+   },
+   "tw": {
+    "summary": "兩人演交易短劇，說飛了40分鐘想殺價扣油錢",
+    "keywords": [
+     "油錢",
+     "40分鐘",
+     "殺價",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 油錢 殺價",
+     "河玟 40分鐘 交易"
+    ]
+   }
+  },
+  {
+   "start": 5236,
+   "ko": "예준과 하민이 손님이 있는 동안 박물관에 기증할 수 없다는 걸 알게 된다",
+   "ja": {
+    "summary": "イェジュンとハミンが来客中は博物館に寄贈できないと気づく",
+    "keywords": [
+     "博物館",
+     "寄贈",
+     "来客",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン 博物館 来客",
+     "ハミン 寄贈 サメ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin confirm museum donations pause while guests are around and tour the tanks",
+    "keywords": [
+     "museum",
+     "donation",
+     "visitors",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun museum visitors",
+     "Hamin shark tour"
+    ]
+   },
+   "tw": {
+    "summary": "兩人確認有訪客時博物館暫停捐贈，改去逛水族區",
+    "keywords": [
+     "博物館",
+     "捐贈",
+     "訪客",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 博物館 訪客",
+     "河玟 捐贈 鯊魚"
+    ]
+   }
+  },
+  {
+   "start": 5448,
+   "ko": "예준과 하민이 자기 집에 있는 친구라며 주민을 알아본다",
+   "ja": {
+    "summary": "イェジュンとハミンが自分の家にいる住民だと気づいて笑い合う",
+    "keywords": [
+     "住民",
+     "家",
+     "友達",
+     "あつ森"
+    ],
+    "queries": [
+     "イェジュン 住民 家",
+     "ハミン 島民 友達"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin mix up which villager lives where while heading back toward the airport",
+    "keywords": [
+     "villager",
+     "house",
+     "friend",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Yejun villager house",
+     "Hamin airport"
+    ]
+   },
+   "tw": {
+    "summary": "兩人往機場走時搞混哪位島民住誰家，邊聊抓氣球禮物",
+    "keywords": [
+     "島民",
+     "家",
+     "朋友",
+     "動森"
+    ],
+    "queries": [
+     "藝俊 島民 家",
+     "河玟 機場 路線"
+    ]
+   }
+  },
+  {
+   "start": 5568,
+   "ko": "예준과 하민이 잠수복을 챙겨 간 게 아니라 입고 비행기를 탔다고 한다",
+   "ja": {
+    "summary": "イェジュンとハミンが潜水スーツは持参ではなく着たまま飛行機に乗ったと話す",
+    "keywords": [
+     "潜水スーツ",
+     "飛行機",
+     "着用",
+     "あつ森"
+    ],
+    "queries": [
+     "ハミン 潜水スーツ 飛行機",
+     "イェジュン 着用 帰島"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he wore his wetsuit onto the plane rather than packing it before returning home",
+    "keywords": [
+     "wetsuit",
+     "plane",
+     "wearing",
+     "Animal Crossing"
+    ],
+    "queries": [
+     "Hamin wetsuit plane",
+     "Yejun return"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說潛水衣不是用提的而是直接穿去搭飛機，隨後回島",
+    "keywords": [
+     "潛水衣",
+     "飛機",
+     "穿著",
+     "動森"
+    ],
+    "queries": [
+     "河玟 潛水衣 飛機",
+     "藝俊 回島 動森"
+    ]
+   }
+  },
+  {
+   "start": 5766,
+   "ko": "하민이 예준에게 가르칠 안무로 태민의 Guilty를 소개한다",
+   "ja": {
+    "summary": "ハミンがイェジュンに教える振り付けとしてテミンの「Guilty」を紹介する",
+    "keywords": [
+     "Guilty",
+     "テミン",
+     "選曲",
+     "ダンス"
+    ],
+    "queries": [
+     "ハミン Guilty テミン",
+     "イェジュン Guilty 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "Hamin introduces Taemin’s “Guilty” as the choreography he will teach Yejun",
+    "keywords": [
+     "Guilty",
+     "Taemin",
+     "song choice",
+     "dance"
+    ],
+    "queries": [
+     "Hamin Guilty Taemin",
+     "Yejun Guilty dance"
+    ]
+   },
+   "tw": {
+    "summary": "河玟介紹要教藝俊的舞蹈是泰民的《Guilty》",
+    "keywords": [
+     "Guilty",
+     "泰民",
+     "選歌",
+     "舞蹈"
+    ],
+    "queries": [
+     "河玟 Guilty 泰民",
+     "藝俊 Guilty 舞蹈"
+    ]
+   }
+  },
+  {
+   "start": 5868,
+   "ko": "하민이 곡이 밝은지 어두운지부터 생각해 보라고 한다",
+   "ja": {
+    "summary": "ハミンが曲の雰囲気が明るいか暗いかから考えるよう促す",
+    "keywords": [
+     "曲調",
+     "雰囲気",
+     "表現",
+     "Guilty"
+    ],
+    "queries": [
+     "ハミン 曲調 Guilty",
+     "イェジュン 雰囲気 ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks Yejun whether the track feels bright or dark before demonstrating the choreo",
+    "keywords": [
+     "mood",
+     "vibe",
+     "expression",
+     "Guilty"
+    ],
+    "queries": [
+     "Hamin Guilty mood",
+     "Yejun dance vibe"
+    ]
+   },
+   "tw": {
+    "summary": "河玟先讓藝俊判斷曲風偏亮還是偏暗，再示範動作",
+    "keywords": [
+     "曲風",
+     "氛圍",
+     "表現",
+     "Guilty"
+    ],
+    "queries": [
+     "河玟 Guilty 曲風",
+     "藝俊 氛圍 舞蹈"
+    ]
+   }
+  },
+  {
+   "start": 6020,
+   "ko": "하민이 오른손과 오른발의 방향을 짚어 준다",
+   "ja": {
+    "summary": "ハミンが右手と右足の向きや視線のポイントを伝える",
+    "keywords": [
+     "右手",
+     "右足",
+     "方向",
+     "Guilty"
+    ],
+    "queries": [
+     "ハミン 右手 右足",
+     "イェジュン 視線 Guilty"
+    ]
+   },
+   "en": {
+    "summary": "Hamin guides right-hand and right-foot placement plus diagonal eye lines for “Guilty”",
+    "keywords": [
+     "right hand",
+     "right foot",
+     "direction",
+     "Guilty"
+    ],
+    "queries": [
+     "Hamin right hand foot",
+     "Yejun eye line"
+    ]
+   },
+   "tw": {
+    "summary": "河玟講解右手右腳方向，以及斜向視線的細節",
+    "keywords": [
+     "右手",
+     "右腳",
+     "方向",
+     "Guilty"
+    ],
+    "queries": [
+     "河玟 右手 右腳",
+     "藝俊 視線 Guilty"
+    ]
+   }
+  },
+  {
+   "start": 6142,
+   "ko": "하민이 왼발을 오른발 앞으로 보내는 동작을 가르친다",
+   "ja": {
+    "summary": "ハミンが左足を右足の前へ出すステップを教える",
+    "keywords": [
+     "左足",
+     "ステップ",
+     "交差",
+     "Guilty"
+    ],
+    "queries": [
+     "ハミン 左足 ステップ",
+     "イェジュン 交差 Guilty"
+    ]
+   },
+   "en": {
+    "summary": "Hamin breaks down sliding the left foot across in front of the right and practicing slowly",
+    "keywords": [
+     "left foot",
+     "step",
+     "slide",
+     "Guilty"
+    ],
+    "queries": [
+     "Hamin left foot step",
+     "Yejun slide"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教學左腳往前交叉並滑步的拍子與慢動作",
+    "keywords": [
+     "左腳",
+     "步伐",
+     "交叉",
+     "Guilty"
+    ],
+    "queries": [
+     "河玟 左腳 步伐",
+     "藝俊 交叉 Guilty"
+    ]
+   }
+  },
+  {
+   "start": 6420,
+   "ko": "하민이 다리까지 웨이브를 넣으면 좋다고 시범을 보인다",
+   "ja": {
+    "summary": "ハミンが脚までウェーブを入れると良いと実演する",
+    "keywords": [
+     "脚",
+     "ウェーブ",
+     "ディテール",
+     "Guilty"
+    ],
+    "queries": [
+     "ハミン 脚 ウェーブ",
+     "イェジュン ウェーブ Guilty"
+    ]
+   },
+   "en": {
+    "summary": "Hamin demonstrates adding a leg wave to match the arm movement in “Guilty”",
+    "keywords": [
+     "legs",
+     "wave",
+     "detail",
+     "Guilty"
+    ],
+    "queries": [
+     "Hamin leg wave",
+     "Yejun arm wave"
+    ]
+   },
+   "tw": {
+    "summary": "河玟示範連腿部都帶出波浪，讓整體更立體",
+    "keywords": [
+     "腿部",
+     "波浪",
+     "細節",
+     "Guilty"
+    ],
+    "queries": [
+     "河玟 腿部 波浪",
+     "藝俊 手臂 Guilty"
+    ]
+   }
+  },
+  {
+   "start": 6554,
+   "ko": "하민이 세 번 한 뒤 크로스하는 순서를 알려 준다",
+   "ja": {
+    "summary": "ハミンが3回動いたあとにクロスする順番を教える",
+    "keywords": [
+     "3回",
+     "クロス",
+     "カウント",
+     "Guilty"
+    ],
+    "queries": [
+     "ハミン 3回 クロス",
+     "イェジュン カウント Guilty"
+    ]
+   },
+   "en": {
+    "summary": "Hamin walks through counting three hits before crossing and checking the sequence with music",
+    "keywords": [
+     "three counts",
+     "cross",
+     "sequence",
+     "Guilty"
+    ],
+    "queries": [
+     "Hamin three counts",
+     "Yejun cross sequence"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說明做三次動作再接交叉的順序，並配樂練習",
+    "keywords": [
+     "三次",
+     "交叉",
+     "拍子",
+     "Guilty"
+    ],
+    "queries": [
+     "河玟 三次 交叉",
+     "藝俊 拍子 Guilty"
+    ]
+   }
+  },
+  {
+   "start": 6740,
+   "ko": "하민이 무릎을 안으로 모으는 포인트를 알려 준다",
+   "ja": {
+    "summary": "ハミンが膝を内側に寄せるポイントを教える",
+    "keywords": [
+     "膝",
+     "内側",
+     "ポイント",
+     "Guilty"
+    ],
+    "queries": [
+     "ハミン 膝 内側",
+     "イェジュン BOOM Guilty"
+    ]
+   },
+   "en": {
+    "summary": "Hamin points out pulling the knees inward on the BOOM hit and sharpening counts",
+    "keywords": [
+     "knees",
+     "inward",
+     "point",
+     "Guilty"
+    ],
+    "queries": [
+     "Hamin knees inward",
+     "Yejun BOOM count"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提醒在BOOM拍子把膝蓋往內收，並加快俐落度",
+    "keywords": [
+     "膝蓋",
+     "內收",
+     "重點",
+     "Guilty"
+    ],
+    "queries": [
+     "河玟 膝蓋 內收",
+     "藝俊 BOOM 拍子"
+    ]
+   }
+  },
+  {
+   "start": 6866,
+   "ko": "예준이 하민에게 잘한다는 칭찬을 듣는다",
+   "ja": {
+    "summary": "イェジュンがハミンに褒められ、ハミンはウノの「4位も狙えそう、でもGet A Guitarができないと」という自慢まじりの冷やかしも伝える",
+    "keywords": [
+     "Get A Guitar",
+     "褒め言葉",
+     "ダンス4位",
+     "Guilty"
+    ],
+    "queries": [
+     "イェジュン 褒め言葉 Guilty",
+     "ハミン ウノ 自慢"
+    ]
+   },
+   "en": {
+    "summary": "Yejun gets praised by Hamin, who also passes on Eunho’s teasing that he could aim for 4th place but there is still “Get A Guitar”",
+    "keywords": [
+     "Get A Guitar",
+     "praise",
+     "dance 4th",
+     "Guilty"
+    ],
+    "queries": [
+     "Yejun choreo praise",
+     "Hamin Eunho brag"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊獲得河玟稱讚，河玟也轉述銀虎的調侃，說他可以挑戰第4名，但還有《Get A Guitar》這關",
+    "keywords": [
+     "Get A Guitar",
+     "稱讚",
+     "舞蹈第4名",
+     "Guilty"
+    ],
+    "queries": [
+     "藝俊 舞蹈 稱讚",
+     "河玟 銀虎 炫耀"
+    ]
+   }
+  },
+  {
+   "start": 6879,
+   "ko": "하민이 예준에게 오늘은 길티에 집중하라고 하며 은호의 견제를 의식한다",
+   "ja": {
+    "summary": "ハミンがイェジュンに今日はGuiltyに集中しようと言い、ウノの牽制を意識する",
+    "keywords": [
+     "牽制",
+     "Guilty",
+     "集中",
+     "音楽"
+    ],
+    "queries": [
+     "ハミン 牽制 Guilty",
+     "イェジュン 集中 音楽"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells Yejun to focus on “Guilty” while joking about Eunho’s rivalry",
+    "keywords": [
+     "rivalry",
+     "Guilty",
+     "focus",
+     "music"
+    ],
+    "queries": [
+     "Hamin Guilty rivalry",
+     "Yejun focus music"
+    ]
+   },
+   "tw": {
+    "summary": "河玟要藝俊今天專注練《Guilty》，順便調侃銀虎的較勁",
+    "keywords": [
+     "較勁",
+     "Guilty",
+     "專注",
+     "音樂"
+    ],
+    "queries": [
+     "河玟 Guilty 較勁",
+     "藝俊 專注 音樂"
+    ]
+   }
+  },
+  {
+   "start": 7065,
+   "ko": "하민이 박자를 더 신경 써서 안무를 보여 주겠다고 한다",
+   "ja": {
+    "summary": "ハミンがビートをより意識して振り付けを見せると話す",
+    "keywords": [
+     "ビート",
+     "模範",
+     "音楽",
+     "Guilty"
+    ],
+    "queries": [
+     "ハミン ビート Guilty",
+     "イェジュン 模範 音楽"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he will pay closer attention to the beat while demonstrating the section",
+    "keywords": [
+     "beat",
+     "demo",
+     "music",
+     "Guilty"
+    ],
+    "queries": [
+     "Hamin beat demo",
+     "Yejun music run"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說會更留意節拍再示範一次，陪藝俊一起練",
+    "keywords": [
+     "節拍",
+     "示範",
+     "音樂",
+     "Guilty"
+    ],
+    "queries": [
+     "河玟 節拍 示範",
+     "藝俊 音樂 練習"
+    ]
+   }
+  },
+  {
+   "start": 7315,
+   "ko": "예준이 다음 안무를 혼자 따 오는 숙제를 받는다",
+   "ja": {
+    "summary": "イェジュンが次の振り付けを一人で覚えてくる宿題をもらう",
+    "keywords": [
+     "宿題",
+     "独学",
+     "振り付け",
+     "Guilty"
+    ],
+    "queries": [
+     "イェジュン 宿題 Guilty",
+     "ハミン 独学 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "Yejun gets homework to learn the next choreography on his own before capturing photos",
+    "keywords": [
+     "homework",
+     "self-study",
+     "choreography",
+     "Guilty"
+    ],
+    "queries": [
+     "Yejun choreo homework",
+     "Hamin photos"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊拿到下次自己先抓舞的作業，隨後一起拍截圖",
+    "keywords": [
+     "作業",
+     "自學",
+     "舞蹈",
+     "Guilty"
+    ],
+    "queries": [
+     "藝俊 舞蹈 作業",
+     "河玟 截圖 Guilty"
+    ]
+   }
+  },
+  {
+   "start": 7483,
+   "ko": "하민이 예준에게 도움받은 만큼 갚고 싶다고 하고 보컬 레슨도 이어 가기로 한다",
+   "ja": {
+    "summary": "ハミンがイェジュンに恩返ししたいと話し、ボーカルレッスンも続けると決める",
+    "keywords": [
+     "ダンス",
+     "ボーカル",
+     "交換レッスン",
+     "来週"
+    ],
+    "queries": [
+     "ハミン 交換レッスン ダンス",
+     "イェジュン ボーカル レッスン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wants to return the favor for dance tips while keeping up vocal lessons with Yejun",
+    "keywords": [
+     "dance",
+     "vocal",
+     "exchange",
+     "lesson"
+    ],
+    "queries": [
+     "Hamin dance exchange",
+     "Yejun vocal lesson"
+    ]
+   },
+   "tw": {
+    "summary": "河玟想報答藝俊的幫忙，兩人也約好繼續上歌唱課",
+    "keywords": [
+     "舞蹈",
+     "歌唱",
+     "交換課程",
+     "課程"
+    ],
+    "queries": [
+     "河玟 舞蹈 交換",
+     "藝俊 歌唱 課程"
+    ]
+   }
+  },
+  {
+   "start": 7571,
+   "ko": "예준과 하민이 방금 한 말은 못 들은 걸로 해 달라고 부탁한다",
+   "ja": {
+    "summary": "イェジュンとハミンがさっきの発言はなかったことにしてほしいと頼む",
+    "keywords": [
+     "秘密",
+     "聞き流し",
+     "失言",
+     "Guilty"
+    ],
+    "queries": [
+     "イェジュン 失言 Guilty",
+     "ハミン 聞き流し 秘密"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Hamin ask viewers to pretend they didn’t hear the slip and keep dancing",
+    "keywords": [
+     "secret",
+     "ignore",
+     "slip",
+     "Guilty"
+    ],
+    "queries": [
+     "Yejun slip ignore",
+     "Hamin Guilty dance"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和河玟拜託大家當作沒聽到剛才的失言，繼續感受音樂",
+    "keywords": [
+     "祕密",
+     "當沒聽見",
+     "失言",
+     "Guilty"
+    ],
+    "queries": [
+     "藝俊 失言 忽略",
+     "河玟 Guilty 跳舞"
     ]
    }
   }

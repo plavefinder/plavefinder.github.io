@@ -3,6 +3,461 @@
  "date": "2023-09-14",
  "episodes": [
   {
+   "start": 129,
+   "ko": "노아·밤비·하민이 평소보다 1분 빨리 시작해 놀랐느냐고 묻는다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンがいつもより1分早く配信を始めて驚いたかと尋ねる",
+    "keywords": [
+     "1分",
+     "早め",
+     "オープニング"
+    ],
+    "queries": [
+     "ノア 1分 早く",
+     "ハミン オープニング"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin ask if fans were surprised that the broadcast started a minute early",
+    "keywords": [
+     "one minute",
+     "early start",
+     "opening"
+    ],
+    "queries": [
+     "Noah one minute early",
+     "Hamin broadcast start"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟問大家直播比平常早1分鐘開始有沒有嚇到",
+    "keywords": [
+     "1分鐘",
+     "提早開始",
+     "開場"
+    ],
+    "queries": [
+     "諾亞 提早1分鐘",
+     "河玟 開場"
+    ]
+   }
+  },
+  {
+   "start": 235,
+   "ko": "노아·밤비·하민이 먹은 메뉴가 묵은지 참치김밥이었다고 밝힌다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが食べたメニューが熟成キムチとツナのキンパだったと明かす",
+    "keywords": [
+     "熟成キムチ",
+     "ツナキンパ",
+     "キンパ事件"
+    ],
+    "queries": [
+     "ノア 熟成キムチ キンパ",
+     "ハミン ツナキンパ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin reveal the gimbap they ate was aged kimchi and tuna gimbap",
+    "keywords": [
+     "aged kimchi",
+     "tuna gimbap",
+     "gimbap incident"
+    ],
+    "queries": [
+     "Noah aged kimchi gimbap",
+     "Hamin tuna gimbap"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟透露今天吃的飯捲是老泡菜鮪魚飯捲",
+    "keywords": [
+     "老泡菜",
+     "鮪魚飯捲",
+     "飯捲事件"
+    ],
+    "queries": [
+     "諾亞 老泡菜 飯捲",
+     "河玟 鮪魚飯捲"
+    ]
+   }
+  },
+  {
+   "start": 413,
+   "ko": "하민이 봉구 형과 옷을 고르다 특이했던 점을 꺼낸다",
+   "ja": {
+    "summary": "ハミンがボングと服を選びに行った時、その場で服を脱いで試着していて驚いたと話す",
+    "keywords": [
+     "ボング",
+     "ショッピング",
+     "服屋"
+    ],
+    "queries": [
+     "ハミン ボング 服屋",
+     "ボング ショッピング"
+    ]
+   },
+   "en": {
+    "summary": "Hamin talks about being shocked when Bonggu took off his clothes right in the middle of a store while shopping",
+    "keywords": [
+     "Bonggu",
+     "shopping",
+     "clothing store"
+    ],
+    "queries": [
+     "Hamin Bonggu shopping",
+     "Bonggu clothing store"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提到和Bonggu去挑衣服時，對Bonggu在店裡直接脫衣服試穿感到驚訝",
+    "keywords": [
+     "Bonggu",
+     "逛街",
+     "服飾店"
+    ],
+    "queries": [
+     "河玟 Bonggu 服飾店",
+     "Bonggu 逛街"
+    ]
+   }
+  },
+  {
+   "start": 638,
+   "ko": "노아가 매일 같은 옷을 입고 다닌다는 지적을 받는다",
+   "ja": {
+    "summary": "ノアが毎日同じ服を着ているという指摘を受ける",
+    "keywords": [
+     "クローゼット",
+     "同じ服",
+     "ファッション"
+    ],
+    "queries": [
+     "ノア 同じ服",
+     "ハミン ノア ファッション"
+    ]
+   },
+   "en": {
+    "summary": "Noah gets called out for wearing the exact same clothes every day",
+    "keywords": [
+     "same outfit",
+     "closet",
+     "fashion"
+    ],
+    "queries": [
+     "Noah same clothes",
+     "Hamin Noah fashion"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞被點名每天都穿一樣的衣服",
+    "keywords": [
+     "衣櫃",
+     "同一件",
+     "穿搭"
+    ],
+    "queries": [
+     "諾亞 同一件衣服",
+     "河玟 諾亞 穿搭"
+    ]
+   }
+  },
+  {
+   "start": 852,
+   "ko": "노아·밤비·하민이 절인 계란 비빔밥을 추천한다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが漬け卵ビビンバをおすすめする",
+    "keywords": [
+     "漬け卵",
+     "ビビンバ",
+     "おすすめ"
+    ],
+    "queries": [
+     "バンビ 漬け卵 ビビンバ",
+     "ノア おすすめ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin recommend marinated egg bibimbap",
+    "keywords": [
+     "marinated egg",
+     "bibimbap",
+     "recommendation"
+    ],
+    "queries": [
+     "Bamby marinated egg bibimbap",
+     "Noah recommendation"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟推薦醃蛋拌飯",
+    "keywords": [
+     "醃蛋",
+     "拌飯",
+     "推薦"
+    ],
+    "queries": [
+     "斑比 醃蛋 拌飯",
+     "諾亞 推薦"
+    ]
+   }
+  },
+  {
+   "start": 1035,
+   "ko": "밤비가 학생으로 호명되며 시험에 돌입한다",
+   "ja": {
+    "summary": "バンビが学生として呼ばれ、金融常識テストに挑戦する",
+    "keywords": [
+     "受験生",
+     "指名",
+     "金融テスト"
+    ],
+    "queries": [
+     "バンビ 金融テスト",
+     "ノア バンビ 指名"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is called up as a student and begins the financial literacy test",
+    "keywords": [
+     "student",
+     "called up",
+     "finance test"
+    ],
+    "queries": [
+     "Bamby finance test",
+     "Noah calls Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "斑比被點名為學生，開始挑戰金融常識測驗",
+    "keywords": [
+     "考生",
+     "點名",
+     "金融測驗"
+    ],
+    "queries": [
+     "斑比 金融測驗",
+     "諾亞 點名 斑比"
+    ]
+   }
+  },
+  {
+   "start": 1127,
+   "ko": "노아·밤비·하민이 10만 원에 이자 3만 원을 더해 13만 원으로 계산한다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが10万ウォンに利子3万ウォンを足して13万ウォンと計算する",
+    "keywords": [
+     "利子",
+     "3万ウォン",
+     "13万ウォン",
+     "金融テスト"
+    ],
+    "queries": [
+     "バンビ 利子 13万ウォン",
+     "ノア 利子 3万ウォン"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin read a problem about adding 30,000 won interest to 100,000 won for 130,000 won",
+    "keywords": [
+     "interest",
+     "30000 won",
+     "130000 won",
+     "finance test"
+    ],
+    "queries": [
+     "Bamby 130000 won",
+     "Noah interest problem"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟計算借10萬韓元加3萬韓元利息等於13萬韓元",
+    "keywords": [
+     "利息",
+     "3萬韓元",
+     "13萬韓元",
+     "金融測驗"
+    ],
+    "queries": [
+     "斑比 利息 13萬韓元",
+     "諾亞 3萬韓元"
+    ]
+   }
+  },
+  {
+   "start": 1256,
+   "ko": "노아·밤비·하민이 연 5% 금리의 6개월 만기 문제를 푼다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが年利5%で6か月満期の積立問題に取り組む",
+    "keywords": [
+     "金利",
+     "5パーセント",
+     "6か月",
+     "金融テスト"
+    ],
+    "queries": [
+     "バンビ 金利 6か月",
+     "ハミン 金利 5パーセント"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin tackle a problem about a 6-month installment savings plan with 5% annual interest",
+    "keywords": [
+     "interest rate",
+     "5 percent",
+     "6 months",
+     "finance test"
+    ],
+    "queries": [
+     "Bamby 6 months interest",
+     "Hamin 5 percent"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟解一道年利率5%、6個月到期的定存題目",
+    "keywords": [
+     "利率",
+     "5%",
+     "6個月",
+     "金融測驗"
+    ],
+    "queries": [
+     "斑比 利率 6個月",
+     "河玟 5% 利率"
+    ]
+   }
+  },
+  {
+   "start": 1479,
+   "ko": "노아·밤비·하민이 부모님이 주식을 한 주씩 주는 경우를 예로 든다",
+   "ja": {
+    "summary": "バンビが、海外では両親が株を1株ずつプレゼントする例を挙げる",
+    "keywords": [
+     "株",
+     "両親",
+     "1株",
+     "金融テスト"
+    ],
+    "queries": [
+     "バンビ 株 1株",
+     "ノア 株 両親"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gives the example of parents gifting their kids one share of stock each",
+    "keywords": [
+     "stock",
+     "parents",
+     "one share",
+     "finance test"
+    ],
+    "queries": [
+     "Bamby one share stock",
+     "Noah stock parents"
+    ]
+   },
+   "tw": {
+    "summary": "斑比舉例在國外父母會送小孩一股股票當禮物",
+    "keywords": [
+     "股票",
+     "父母",
+     "一股",
+     "金融測驗"
+    ],
+    "queries": [
+     "斑比 股票 一股",
+     "諾亞 父母 股票"
+    ]
+   }
+  },
+  {
+   "start": 1685,
+   "ko": "노아·밤비·하민이 매달 30만 원씩 6개월을 넣는 조건을 다시 확인한다",
+   "ja": {
+    "summary": "ノアが毎月30万ウォンずつ6か月預ける条件を再び確認する",
+    "keywords": [
+     "積立",
+     "30万ウォン",
+     "6か月",
+     "金融テスト"
+    ],
+    "queries": [
+     "ノア 積立 30万ウォン",
+     "バンビ 積立 6か月"
+    ]
+   },
+   "en": {
+    "summary": "Noah rechecks the condition of depositing 300,000 won every month for six months",
+    "keywords": [
+     "savings",
+     "300000 won",
+     "6 months",
+     "finance test"
+    ],
+    "queries": [
+     "Noah 300000 won savings",
+     "Bamby 6 months"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞重新確認每月存30萬韓元、存6個月的條件",
+    "keywords": [
+     "定存",
+     "30萬韓元",
+     "6個月",
+     "金融測驗"
+    ],
+    "queries": [
+     "諾亞 定存 30萬韓元",
+     "斑比 6個月"
+    ]
+   }
+  },
+  {
+   "start": 1888,
+   "ko": "노아·밤비·하민이 동현이가 17살에 서울에서 카드를 만들 수 있을지 따진다",
+   "ja": {
+    "summary": "ノアが、17歳になったらソウルでカードを作れるのかどうかと考える",
+    "keywords": [
+     "17歳",
+     "カード",
+     "ソウル",
+     "金融テスト"
+    ],
+    "queries": [
+     "ノア 17歳 カード",
+     "ハミン 17歳 ソウル"
+    ]
+   },
+   "en": {
+    "summary": "Noah ponders whether turning 17 allows someone to get a card in Seoul",
+    "keywords": [
+     "age 17",
+     "card",
+     "Seoul",
+     "finance test"
+    ],
+    "queries": [
+     "Noah 17 card",
+     "Hamin Seoul card"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞討論17歲是否能在首爾辦卡",
+    "keywords": [
+     "17歲",
+     "卡片",
+     "首爾",
+     "金融測驗"
+    ],
+    "queries": [
+     "諾亞 17歲 辦卡",
+     "河玟 首爾 卡片"
+    ]
+   }
+  },
+  {
    "start": 1974,
    "ko": "하민이 건물주라는 별명을 얻는다",
    "ja": {
@@ -46,6 +501,370 @@
    }
   },
   {
+   "start": 2112,
+   "ko": "노아·밤비·하민이 매달 30만 원씩 넣는 문제에서 추가로 더한 금액을 짚는다",
+   "ja": {
+    "summary": "ハミンが毎月30万ウォンずつ預ける問題で、余計に足した金額を指摘する",
+    "keywords": [
+     "積立",
+     "採点",
+     "元金",
+     "金融テスト"
+    ],
+    "queries": [
+     "ハミン 積立 採点",
+     "ノア 元金"
+    ]
+   },
+   "en": {
+    "summary": "Hamin points out the extra amount Noah added in the 300,000-won-per-month savings problem",
+    "keywords": [
+     "savings",
+     "grading",
+     "principal",
+     "finance test"
+    ],
+    "queries": [
+     "Hamin savings grading",
+     "Noah extra amount"
+    ]
+   },
+   "tw": {
+    "summary": "河玟指出諾亞在每月存30萬韓元的題目裡多加了金額",
+    "keywords": [
+     "定存",
+     "批改",
+     "本金",
+     "金融測驗"
+    ],
+    "queries": [
+     "河玟 定存 批改",
+     "諾亞 本金"
+    ]
+   }
+  },
+  {
+   "start": 2218,
+   "ko": "노아·밤비·하민이 신용을 쓰지 않아도 점수가 나오는지 답을 맞춰 본다",
+   "ja": {
+    "summary": "ノアが、クレジットを使わなくても信用スコアが出るのか答え合わせをする",
+    "keywords": [
+     "信用スコア",
+     "等級",
+     "採点",
+     "金融テスト"
+    ],
+    "queries": [
+     "ノア 信用スコア",
+     "ハミン 信用等級"
+    ]
+   },
+   "en": {
+    "summary": "Noah checks the answer on whether a credit score exists even without using credit",
+    "keywords": [
+     "credit score",
+     "rating",
+     "grading",
+     "finance test"
+    ],
+    "queries": [
+     "Noah credit score",
+     "Hamin credit rating"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞對答案確認即使不使用信用額度也會不會有信用分數",
+    "keywords": [
+     "信用分數",
+     "等級",
+     "批改",
+     "金融測驗"
+    ],
+    "queries": [
+     "諾亞 信用分數",
+     "河玟 信用等級"
+    ]
+   }
+  },
+  {
+   "start": 2423,
+   "ko": "하민이 1층은 노아, 2층은 밤비에게 배정하는 상상을 한다",
+   "ja": {
+    "summary": "ハミンが大家になったら1階をノア、2階をバンビに割り当てる想像をする",
+    "keywords": [
+     "大家",
+     "階割り当て",
+     "2階",
+     "金融テスト"
+    ],
+    "queries": [
+     "ハミン 大家 2階",
+     "ハミン ノア 1階"
+    ]
+   },
+   "en": {
+    "summary": "Hamin imagines becoming a building owner and giving the 1st floor to Noah and 2nd floor to Bamby",
+    "keywords": [
+     "building owner",
+     "floor assignment",
+     "2nd floor",
+     "finance test"
+    ],
+    "queries": [
+     "Hamin building owner",
+     "Hamin Noah 1st floor"
+    ]
+   },
+   "tw": {
+    "summary": "河玟想像當上包租公後要把1樓給諾亞、2樓給斑比",
+    "keywords": [
+     "包租公",
+     "樓層分配",
+     "2樓",
+     "金融測驗"
+    ],
+    "queries": [
+     "河玟 包租公 樓層",
+     "河玟 諾亞 1樓"
+    ]
+   }
+  },
+  {
+   "start": 2502,
+   "ko": "노아·밤비·하민이 SNS 대리 입금에 관한 문제를 읽는다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンがSNSでの代理入金に関する問題を読み上げる",
+    "keywords": [
+     "代理入金",
+     "SNS",
+     "金融テスト"
+    ],
+    "queries": [
+     "ノア 代理入金 SNS",
+     "ハミン 代理入金"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin read a test question about proxy deposits on social media",
+    "keywords": [
+     "proxy deposit",
+     "SNS",
+     "finance test"
+    ],
+    "queries": [
+     "Noah SNS deposit",
+     "Hamin proxy deposit"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟唸出關於SNS代匯款的題目",
+    "keywords": [
+     "代匯款",
+     "SNS",
+     "金融測驗"
+    ],
+    "queries": [
+     "諾亞 SNS 代匯款",
+     "河玟 代匯款"
+    ]
+   }
+  },
+  {
+   "start": 2772,
+   "ko": "노아·밤비·하민이 채점한 시험지 점수를 받아 볼 때의 기분을 설명한다",
+   "ja": {
+    "summary": "ハミンが採点されたテストの点数を受け取る時の気持ちを説明する",
+    "keywords": [
+     "テスト用紙",
+     "点数",
+     "採点"
+    ],
+    "queries": [
+     "ハミン テスト 点数",
+     "ノア 採点 気持ち"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains how it feels to receive graded test scores",
+    "keywords": [
+     "test paper",
+     "score",
+     "grading"
+    ],
+    "queries": [
+     "Hamin test score",
+     "Noah grading feelings"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說明收到批改完考卷分數時的心情",
+    "keywords": [
+     "考卷",
+     "分數",
+     "批改"
+    ],
+    "queries": [
+     "河玟 考卷 分數",
+     "諾亞 批改 心情"
+    ]
+   }
+  },
+  {
+   "start": 2850,
+   "ko": "예준이 문제를 풀던 동생들 사이에서 피해를 보지 않는 멤버로 거론된다",
+   "ja": {
+    "summary": "ノアに教わることになったイェジュンが、損はしていないメンバーとして挙げられる",
+    "keywords": [
+     "損",
+     "正解"
+    ],
+    "queries": [
+     "ハミン イェジュン 損",
+     "ノア イェジュン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is mentioned as a member who doesn’t lose out when Noah teaches him",
+    "keywords": [
+     "loss",
+     "benefit"
+    ],
+    "queries": [
+     "Hamin Yejun benefit",
+     "Noah Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被提起在讓諾亞教導的過程中並沒有吃虧",
+    "keywords": [
+     "吃虧",
+     "好處"
+    ],
+    "queries": [
+     "河玟 藝俊 吃虧",
+     "諾亞 藝俊"
+    ]
+   }
+  },
+  {
+   "start": 3075,
+   "ko": "밤비가 자기 팀 노래를 모르냐는 놀림을 받는다",
+   "ja": {
+    "summary": "バンビが自分たちのグループの歌を知らないのかとからかわれる",
+    "keywords": [
+     "歌詞",
+     "バース",
+     "クイズ"
+    ],
+    "queries": [
+     "バンビ 歌詞 クイズ",
+     "ハミン バンビ 歌"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gets teased for not knowing his own group’s song lyrics",
+    "keywords": [
+     "lyrics",
+     "verse",
+     "quiz"
+    ],
+    "queries": [
+     "Bamby lyrics quiz",
+     "Hamin teases Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "斑比被調侃是不是不知道自己團體的歌",
+    "keywords": [
+     "歌詞",
+     "主歌",
+     "猜題"
+    ],
+    "queries": [
+     "斑比 歌詞 猜題",
+     "河玟 調侃 斑比"
+    ]
+   }
+  },
+  {
+   "start": 3201,
+   "ko": "노아와 밤비가 노아는 ISTJ, 밤비는 INFP라고 답을 확인한다",
+   "ja": {
+    "summary": "ノアとバンビが、ノアはISTJ、バンビはINFPだと答え合わせをする",
+    "keywords": [
+     "MBTI",
+     "ISTJ",
+     "INFP"
+    ],
+    "queries": [
+     "ノア MBTI ISTJ",
+     "バンビ MBTI INFP"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Bamby confirm their MBTI types: Noah is ISTJ and Bamby is INFP",
+    "keywords": [
+     "MBTI",
+     "ISTJ",
+     "INFP"
+    ],
+    "queries": [
+     "Noah MBTI ISTJ",
+     "Bamby MBTI INFP"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比確認答案，諾亞是ISTJ、斑比是INFP",
+    "keywords": [
+     "MBTI",
+     "ISTJ",
+     "INFP"
+    ],
+    "queries": [
+     "諾亞 MBTI ISTJ",
+     "斑比 MBTI INFP"
+    ]
+   }
+  },
+  {
+   "start": 3304,
+   "ko": "밤비와 은호가 둘의 순서를 바꿔 적은 답 때문에 누가 먼저였는지 따진다",
+   "ja": {
+    "summary": "バンビとウノの順番を逆に書いた答えのせいで、どちらが先だったか問いただされる",
+    "keywords": [
+     "合流",
+     "順番",
+     "クイズ"
+    ],
+    "queries": [
+     "バンビ ウノ 順番",
+     "バンビ 合流 クイズ"
+    ]
+   },
+   "en": {
+    "summary": "Because Bamby and Eunho’s order was swapped in the answer, they double-check who joined first",
+    "keywords": [
+     "joining order",
+     "quiz"
+    ],
+    "queries": [
+     "Bamby Eunho order",
+     "Bamby joining quiz"
+    ]
+   },
+   "tw": {
+    "summary": "因為答案裡把斑比和銀虎的順序寫反了，大家爭論誰先加入",
+    "keywords": [
+     "加入順序",
+     "猜題"
+    ],
+    "queries": [
+     "斑比 銀虎 順序",
+     "斑比 加入 猜題"
+    ]
+   }
+  },
+  {
    "start": 3525,
    "ko": "노아가 알파카가 가진 능력을 모두 고르는 문제를 낸다",
    "ja": {
@@ -85,6 +904,1091 @@
     "queries": [
      "諾亞 羊駝 能力",
      "諾亞 羊駝 猜謎"
+    ]
+   }
+  },
+  {
+   "start": 3619,
+   "ko": "노아가 동생들이 파카를 너무 모른다고 서운해한다",
+   "ja": {
+    "summary": "ノアが弟たちに対して、パカのことを知らなさすぎると寂しがる",
+    "keywords": [
+     "パカ",
+     "寂しい",
+     "不正解"
+    ],
+    "queries": [
+     "ノア パカ 不正解",
+     "ノア パカ 寂しい"
+    ]
+   },
+   "en": {
+    "summary": "Noah feels hurt that the younger members know so little about Paka",
+    "keywords": [
+     "Paka",
+     "hurt",
+     "wrong answer"
+    ],
+    "queries": [
+     "Noah Paka wrong",
+     "Noah sad Paka"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞對弟弟們太不了解Paka感到傷心",
+    "keywords": [
+     "Paka",
+     "傷心",
+     "答錯"
+    ],
+    "queries": [
+     "諾亞 Paka 答錯",
+     "諾亞 Paka 傷心"
+    ]
+   }
+  },
+  {
+   "start": 3851,
+   "ko": "과거 발언의 주인공을 맞히는 문제에서 은호가 한 말이라는 답이 나온다",
+   "ja": {
+    "summary": "過去の発言の主を当てる問題で、ウノが言った言葉だという答えが出る",
+    "keywords": [
+     "ワールドカップ",
+     "発言",
+     "クイズ"
+    ],
+    "queries": [
+     "ウノ ワールドカップ 発言",
+     "ハミン ウノ クイズ"
+    ]
+   },
+   "en": {
+    "summary": "In a quiz guessing who said a past quote, Eunho turns out to be the answer",
+    "keywords": [
+     "World Cup",
+     "quote",
+     "quiz"
+    ],
+    "queries": [
+     "Eunho quote quiz",
+     "Hamin Eunho World Cup"
+    ]
+   },
+   "tw": {
+    "summary": "在猜過去發言主角的題目中，答案揭曉是銀虎說的話",
+    "keywords": [
+     "世界盃",
+     "發言",
+     "猜題"
+    ],
+    "queries": [
+     "銀虎 世界盃 發言",
+     "河玟 銀虎 猜題"
+    ]
+   }
+  },
+  {
+   "start": 3969,
+   "ko": "밤비와 하민이 빛에 비친 먼지까지 표현했다는 대사를 재현한다",
+   "ja": {
+    "summary": "バンビとハミンが「光に照らされたホコリまで表現した」というセリフを再現する",
+    "keywords": [
+     "光",
+     "ホコリ",
+     "セリフ"
+    ],
+    "queries": [
+     "バンビ 光 ホコリ",
+     "ハミン ホコリ セリフ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin reenact the line about expressing even dust particles in the light",
+    "keywords": [
+     "light",
+     "dust",
+     "line"
+    ],
+    "queries": [
+     "Bamby light dust",
+     "Hamin dust line"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和河玟重現「連照在光裡的灰塵都表現出來了」的台詞",
+    "keywords": [
+     "光",
+     "灰塵",
+     "台詞"
+    ],
+    "queries": [
+     "斑比 光 灰塵",
+     "河玟 灰塵 台詞"
+    ]
+   }
+  },
+  {
+   "start": 4143,
+   "ko": "노아·밤비·하민이 플레이브 노래를 먼저 들을 수 있다는 보기를 읽는다",
+   "ja": {
+    "summary": "ハミンが「PLAVEの曲を最初に聴ける」という選択肢を読み上げる",
+    "keywords": [
+     "新曲",
+     "先行試聴",
+     "クイズ"
+    ],
+    "queries": [
+     "ハミン 新曲 クイズ",
+     "ノア 先行試聴"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reads the quiz option saying the best part is getting to hear PLAVE’s songs first",
+    "keywords": [
+     "new song",
+     "listen first",
+     "quiz"
+    ],
+    "queries": [
+     "Hamin PLAVE song first",
+     "Noah quiz"
+    ]
+   },
+   "tw": {
+    "summary": "河玟唸出「能最先聽到PLAVE的歌」這個選項",
+    "keywords": [
+     "新歌",
+     "搶先聽",
+     "猜題"
+    ],
+    "queries": [
+     "河玟 新歌 搶先聽",
+     "諾亞 猜題"
+    ]
+   }
+  },
+  {
+   "start": 4283,
+   "ko": "노아·밤비·하민이 시험 뒤 바닥 청소 당첨을 알린다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンがテスト後に床掃除が当たったことを知らせる",
+    "keywords": [
+     "床掃除",
+     "当選",
+     "罰ゲーム"
+    ],
+    "queries": [
+     "ハミン 床掃除 罰ゲーム",
+     "ノア 床掃除"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin announce the floor-cleaning penalty after the test",
+    "keywords": [
+     "floor cleaning",
+     "penalty",
+     "result"
+    ],
+    "queries": [
+     "Hamin floor cleaning",
+     "Noah cleaning penalty"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟宣布測驗後拖地板的懲罰人選",
+    "keywords": [
+     "擦地板",
+     "中獎",
+     "懲罰"
+    ],
+    "queries": [
+     "河玟 擦地板 懲罰",
+     "諾亞 擦地板"
+    ]
+   }
+  },
+  {
+   "start": 4461,
+   "ko": "노아가 PC방에서도 드라마를 볼 것 같다는 말을 듣는다",
+   "ja": {
+    "summary": "ノアがネットカフェに行ってもドラマを見ていそうだとハミンに言われる",
+    "keywords": [
+     "ネットカフェ",
+     "ドラマ",
+     "想像"
+    ],
+    "queries": [
+     "ノア ネットカフェ ドラマ",
+     "ハミン ノア 想像"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says Noah seems like the type to watch dramas even at a PC bang",
+    "keywords": [
+     "PC bang",
+     "drama",
+     "guess"
+    ],
+    "queries": [
+     "Noah PC bang drama",
+     "Hamin Noah PC bang"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說諾亞感覺就算去網咖也會看韓劇",
+    "keywords": [
+     "網咖",
+     "連續劇",
+     "想像"
+    ],
+    "queries": [
+     "諾亞 網咖 連續劇",
+     "河玟 諾亞 網咖"
+    ]
+   }
+  },
+  {
+   "start": 4577,
+   "ko": "노아·밤비·하민이 불냉면을 먹으러 PC방에 가서 1시간을 끊은 일과 짜파게티를 언급한다",
+   "ja": {
+    "summary": "バンビが激辛冷麺を食べるためにネットカフェを1時間利用した話をし、ノアはチャパゲティを挙げる",
+    "keywords": [
+     "ネットカフェ",
+     "激辛冷麺",
+     "チャパゲティ"
+    ],
+    "queries": [
+     "ノア ネットカフェ チャパゲティ",
+     "バンビ 激辛冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recalls paying for an hour at a PC bang just to eat spicy cold noodles, while Noah picks Chapagetti",
+    "keywords": [
+     "PC bang",
+     "spicy cold noodles",
+     "Chapagetti"
+    ],
+    "queries": [
+     "Noah PC bang Chapagetti",
+     "Bamby spicy naengmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說曾為了吃辣冷麵特地去網咖開1小時，諾亞則說會點Chapagetti",
+    "keywords": [
+     "網咖",
+     "辣冷麵",
+     "Chapagetti"
+    ],
+    "queries": [
+     "諾亞 網咖 Chapagetti",
+     "斑比 辣冷麵"
+    ]
+   }
+  },
+  {
+   "start": 4809,
+   "ko": "노아가 약속한 춤 숙제를 위해 연습을 많이 했다는 소개를 받는다",
+   "ja": {
+    "summary": "ノアが約束していたダンスの宿題のためにたくさん練習したと紹介される",
+    "keywords": [
+     "宿題",
+     "ダンス",
+     "練習",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア ダンス 宿題",
+     "ハミン ノア 練習"
+    ]
+   },
+   "en": {
+    "summary": "Noah is introduced as having practiced hard for his promised dance homework",
+    "keywords": [
+     "homework",
+     "dance",
+     "practice",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah dance homework",
+     "Hamin Noah practice"
+    ]
+   },
+   "tw": {
+    "summary": "大家介紹諾亞為了約定好的舞蹈作業練習了很久",
+    "keywords": [
+     "作業",
+     "跳舞",
+     "練習",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 舞蹈 作業",
+     "河玟 諾亞 練習"
+    ]
+   }
+  },
+  {
+   "start": 5025,
+   "ko": "하민이 연습한 춤이 호시의 Spider라고 소개한다",
+   "ja": {
+    "summary": "ハミンが練習したダンスとしてホシの「Spider」を紹介する",
+    "keywords": [
+     "ホシ",
+     "Spider",
+     "振り付け",
+     "カラオケ"
+    ],
+    "queries": [
+     "ハミン ホシ Spider",
+     "ハミン 振り付け カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin introduces the dance he practiced as Hoshi’s “Spider”",
+    "keywords": [
+     "Hoshi",
+     "Spider",
+     "choreography",
+     "karaoke"
+    ],
+    "queries": [
+     "Hamin Hoshi Spider",
+     "Hamin choreography karaoke"
+    ]
+   },
+   "tw": {
+    "summary": "河玟介紹自己準備的舞蹈是Hoshi的《Spider》",
+    "keywords": [
+     "Hoshi",
+     "Spider",
+     "編舞",
+     "KTV"
+    ],
+    "queries": [
+     "河玟 Hoshi Spider",
+     "河玟 KTV 編舞"
+    ]
+   }
+  },
+  {
+   "start": 5147,
+   "ko": "밤비가 다음 주자로 나서 무슨 곡을 골랐을지 기대를 모은다",
+   "ja": {
+    "summary": "バンビが次の順番になり、どの曲を選んだのか期待を集める",
+    "keywords": [
+     "選曲",
+     "ダンス",
+     "カラオケ"
+    ],
+    "queries": [
+     "バンビ 選曲 カラオケ",
+     "バンビ ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Bamby steps up next, building excitement over which song he picked",
+    "keywords": [
+     "song choice",
+     "dance",
+     "karaoke"
+    ],
+    "queries": [
+     "Bamby song choice",
+     "Bamby karaoke dance"
+    ]
+   },
+   "tw": {
+    "summary": "斑比作為下一棒登場，讓人期待他選了什麼歌",
+    "keywords": [
+     "選曲",
+     "跳舞",
+     "KTV"
+    ],
+    "queries": [
+     "斑比 選曲 KTV",
+     "斑比 跳舞"
+    ]
+   }
+  },
+  {
+   "start": 5307,
+   "ko": "노아·밤비·하민이 목을 풀다 오히려 쉬었다며 30초를 요청한다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが喉をほぐそうとして逆に嗄れてしまい、30秒欲しいと言う",
+    "keywords": [
+     "喉ほぐし",
+     "30秒",
+     "嗄れ声",
+     "カラオケ"
+    ],
+    "queries": [
+     "バンビ 喉 嗄れる",
+     "ノア 30秒 カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin say their voices got hoarse while warming up and ask for 30 seconds",
+    "keywords": [
+     "warm up",
+     "30 seconds",
+     "hoarse voice",
+     "karaoke"
+    ],
+    "queries": [
+     "Bamby hoarse voice",
+     "Noah 30 seconds karaoke"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟說開嗓開到反而沙啞，請求給他們30秒",
+    "keywords": [
+     "開嗓",
+     "30秒",
+     "沙啞",
+     "KTV"
+    ],
+    "queries": [
+     "斑比 喉嚨 沙啞",
+     "諾亞 30秒 KTV"
+    ]
+   }
+  },
+  {
+   "start": 5377,
+   "ko": "노아·밤비·하민이 헤어지자 말해를 고르고 플리한테 하는 말은 아니라고 덧붙인다",
+   "ja": {
+    "summary": "ノアが「Let’s Say Goodbye」を選び、PLLIに向けて言っているわけではないと付け加える",
+    "keywords": [
+     "Let’s Say Goodbye",
+     "選曲",
+     "バラード",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア Let’s Say Goodbye",
+     "ハミン カラオケ バラード"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks “Let’s Say Goodbye” and adds that it’s definitely not directed at PLLI",
+    "keywords": [
+     "Let’s Say Goodbye",
+     "song choice",
+     "ballad",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah Let’s Say Goodbye",
+     "Hamin karaoke ballad"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞選了《說分手吧》，並補充說不是對PLLI說的",
+    "keywords": [
+     "說分手吧",
+     "選曲",
+     "抒情歌",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 說分手吧",
+     "河玟 KTV 抒情歌"
+    ]
+   }
+  },
+  {
+   "start": 5633,
+   "ko": "노아·밤비·하민이 헤어지자 말해를 마치고 인사한다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが「Let’s Say Goodbye」を歌い終えて挨拶する",
+    "keywords": [
+     "Let’s Say Goodbye",
+     "感謝",
+     "完唱",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア Let’s Say Goodbye 完唱",
+     "ハミン カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin finish singing “Let’s Say Goodbye” and thank everyone",
+    "keywords": [
+     "Let’s Say Goodbye",
+     "finish",
+     "thank you",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah finishes song",
+     "Hamin karaoke thanks"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟唱完《說分手吧》後向大家致意",
+    "keywords": [
+     "說分手吧",
+     "感謝",
+     "唱完",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 唱完 說分手吧",
+     "河玟 KTV 感謝"
+    ]
+   }
+  },
+  {
+   "start": 5649,
+   "ko": "노아·밤비·하민이 분위기를 띄우려 Red Sun을 고른다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが雰囲気を盛り上げようと「Red Sun」を選ぶ",
+    "keywords": [
+     "Red Sun",
+     "ヒップホップ",
+     "選曲",
+     "カラオケ"
+    ],
+    "queries": [
+     "ハミン Red Sun",
+     "ノア ヒップホップ カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin pick “Red Sun” to hype up the mood",
+    "keywords": [
+     "Red Sun",
+     "hip-hop",
+     "song choice",
+     "karaoke"
+    ],
+    "queries": [
+     "Hamin Red Sun",
+     "Noah hip-hop karaoke"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟為了炒熱氣氛選了《Red Sun》",
+    "keywords": [
+     "Red Sun",
+     "嘻哈",
+     "選曲",
+     "KTV"
+    ],
+    "queries": [
+     "河玟 Red Sun",
+     "諾亞 嘻哈 KTV"
+    ]
+   }
+  },
+  {
+   "start": 5840,
+   "ko": "노아·밤비·하민이 노래방에서는 역시 랩을 해야 한다며 다음 곡도 랩으로 이어간다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンがカラオケではやっぱりラップだと言い、次の曲もラップで続ける",
+    "keywords": [
+     "ラップ",
+     "盛り上がり",
+     "カラオケ"
+    ],
+    "queries": [
+     "バンビ カラオケ ラップ",
+     "ノア ラップ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin agree that karaoke calls for rap and keep the rap vibe going",
+    "keywords": [
+     "rap",
+     "hype",
+     "karaoke"
+    ],
+    "queries": [
+     "Bamby karaoke rap",
+     "Noah rap vibe"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟說KTV果然就是要唱饒舌，下一首也繼續唱饒舌",
+    "keywords": [
+     "饒舌",
+     "嗨",
+     "KTV"
+    ],
+    "queries": [
+     "斑比 KTV 饒舌",
+     "諾亞 饒舌"
+    ]
+   }
+  },
+  {
+   "start": 6050,
+   "ko": "밤비가 원래 랩 출신이라고 받아친다",
+   "ja": {
+    "summary": "バンビが「もともとラップ出身だ」とノアとハミンに言い返す",
+    "keywords": [
+     "ラップ",
+     "出身",
+     "ギャップ",
+     "カラオケ"
+    ],
+    "queries": [
+     "バンビ ラップ 出身",
+     "ハミン バンビ ラップ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby jokes back that he originally came from a rap background",
+    "keywords": [
+     "rap",
+     "background",
+     "twist",
+     "karaoke"
+    ],
+    "queries": [
+     "Bamby rap background",
+     "Hamin surprised Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "斑比回嘴說自己本來就是饒舌出身的",
+    "keywords": [
+     "饒舌",
+     "出身",
+     "反轉",
+     "KTV"
+    ],
+    "queries": [
+     "斑比 饒舌 出身",
+     "河玟 斑比 饒舌"
+    ]
+   }
+  },
+  {
+   "start": 6082,
+   "ko": "노아·밤비·하민이 다이나믹 듀오의 뱀을 골라 랩을 이어간다",
+   "ja": {
+    "summary": "ノアがDynamic Duoの「Baaam」を選んでラップを続ける",
+    "keywords": [
+     "Dynamic Duo",
+     "Baaam",
+     "ラップ",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア Dynamic Duo Baaam",
+     "ノア ラップ カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks Dynamic Duo’s “Baaam” to keep the rap going",
+    "keywords": [
+     "Dynamic Duo",
+     "Baaam",
+     "rap",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah Baaam rap",
+     "Noah karaoke rap"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞選了Dynamic Duo的《Baaam》繼續唱饒舌",
+    "keywords": [
+     "Dynamic Duo",
+     "Baaam",
+     "饒舌",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 Dynamic Duo Baaam",
+     "諾亞 KTV 饒舌"
+    ]
+   }
+  },
+  {
+   "start": 6290,
+   "ko": "하민이 선곡 목록에서 나얼의 바람기억을 발견한다",
+   "ja": {
+    "summary": "ハミンが選曲リストでNaulの「Memory of the Wind」を見つける",
+    "keywords": [
+     "Memory of the Wind",
+     "ナオル",
+     "高音",
+     "カラオケ"
+    ],
+    "queries": [
+     "ハミン Memory of the Wind",
+     "バンビ ナオル 高音"
+    ]
+   },
+   "en": {
+    "summary": "Hamin spots Naul’s “Memory of the Wind” in the karaoke song list",
+    "keywords": [
+     "Memory of the Wind",
+     "Naul",
+     "high notes",
+     "karaoke"
+    ],
+    "queries": [
+     "Hamin Memory of the Wind",
+     "Bamby Naul high notes"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在歌單裡發現Naul的《風的記憶》",
+    "keywords": [
+     "風的記憶",
+     "Naul",
+     "高音",
+     "KTV"
+    ],
+    "queries": [
+     "河玟 風的記憶",
+     "斑比 Naul 高音"
+    ]
+   }
+  },
+  {
+   "start": 6504,
+   "ko": "하민이 두성을 썼더니 어지럽다고 한다",
+   "ja": {
+    "summary": "ハミンが頭声を使ったせいでめまいがすると話す",
+    "keywords": [
+     "頭声",
+     "めまい",
+     "ダンスメンバー",
+     "カラオケ"
+    ],
+    "queries": [
+     "ハミン 頭声 めまい",
+     "ハミン ダンスメンバー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he feels dizzy from using so much head voice",
+    "keywords": [
+     "head voice",
+     "dizzy",
+     "dance member",
+     "karaoke"
+    ],
+    "queries": [
+     "Hamin head voice dizzy",
+     "Hamin dance member"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說用了太多頭聲導致頭暈",
+    "keywords": [
+     "頭聲",
+     "頭暈",
+     "舞蹈擔當",
+     "KTV"
+    ],
+    "queries": [
+     "河玟 頭聲 頭暈",
+     "河玟 舞蹈擔當"
+    ]
+   }
+  },
+  {
+   "start": 6528,
+   "ko": "노아가 예준도 불렀던 사랑은 늘 도망가를 자기 느낌으로 부르겠다고 한다",
+   "ja": {
+    "summary": "ノアがイェジュンも歌った「Love Always Runs Away」を自分なりに歌うと言う",
+    "keywords": [
+     "Love Always Runs Away",
+     "イム・ヨンウン",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア Love Always Runs Away",
+     "ノア イェジュン カバー"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he will sing his own version of “Love Always Runs Away,” which Yejun also sang",
+    "keywords": [
+     "Love Always Runs Away",
+     "Lim Young-woong",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah Love Always Runs Away",
+     "Noah Yejun cover"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要用自己的感覺唱藝俊也唱過的《Love Always Runs Away》",
+    "keywords": [
+     "Love Always Runs Away",
+     "林英雄",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 Love Always Runs Away",
+     "諾亞 藝俊 翻唱"
+    ]
+   }
+  },
+  {
+   "start": 6782,
+   "ko": "노아가 랩을 하고 나니 노래가 잘 안 된다고 털어놓는다",
+   "ja": {
+    "summary": "ノアがラップをした後だと歌がうまくいかないと打ち明ける",
+    "keywords": [
+     "ラップ",
+     "バラード",
+     "呼吸",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア ラップ バラード",
+     "ノア 呼吸 カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Noah admits it’s hard to sing well right after rapping",
+    "keywords": [
+     "rap",
+     "ballad",
+     "breath",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah rap ballad",
+     "Noah karaoke breath"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞坦言唱完饒舌之後歌變得不太好唱",
+    "keywords": [
+     "饒舌",
+     "抒情歌",
+     "呼吸",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 饒舌 抒情歌",
+     "諾亞 呼吸 KTV"
+    ]
+   }
+  },
+  {
+   "start": 6886,
+   "ko": "하민이 노래방에서 바람기억을 부른 이유를 밝힌다",
+   "ja": {
+    "summary": "ハミンがカラオケで「Memory of the Wind」を歌った理由を明かす",
+    "keywords": [
+     "Memory of the Wind",
+     "挑戦",
+     "理由",
+     "カラオケ"
+    ],
+    "queries": [
+     "ハミン Memory of the Wind 理由",
+     "ハミン 挑戦"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals the reason he sang “Memory of the Wind” at karaoke",
+    "keywords": [
+     "Memory of the Wind",
+     "challenge",
+     "reason",
+     "karaoke"
+    ],
+    "queries": [
+     "Hamin Memory of the Wind reason",
+     "Hamin challenge"
+    ]
+   },
+   "tw": {
+    "summary": "河玟透露自己在KTV唱《風的記憶》的理由",
+    "keywords": [
+     "風的記憶",
+     "挑戰",
+     "理由",
+     "KTV"
+    ],
+    "queries": [
+     "河玟 風的記憶 理由",
+     "河玟 挑戰"
+    ]
+   }
+  },
+  {
+   "start": 7086,
+   "ko": "노아·밤비·하민이 플리들의 추천곡으로 Tears가 나오자 도전할지 고민한다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンがPLLIのおすすめ曲に「Tears」が出て挑戦するか迷う",
+    "keywords": [
+     "Tears",
+     "おすすめ曲",
+     "高音",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア Tears 高音",
+     "バンビ おすすめ曲"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin hesitate over whether to try “Tears” after PLLI recommend it",
+    "keywords": [
+     "Tears",
+     "recommended song",
+     "high notes",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah Tears high notes",
+     "Bamby song request"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟看到PLLI推薦《Tears》後猶豫要不要挑戰",
+    "keywords": [
+     "Tears",
+     "推薦曲",
+     "高音",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 Tears 高音",
+     "斑比 推薦曲"
+    ]
+   }
+  },
+  {
+   "start": 7272,
+   "ko": "노아·밤비·하민이 응급실도 키를 높여 부르자고 제안한다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが「Emergency Room」もキーを上げて歌おうと提案する",
+    "keywords": [
+     "Emergency Room",
+     "キー上げ",
+     "高音",
+     "カラオケ"
+    ],
+    "queries": [
+     "バンビ Emergency Room キー",
+     "ノア 高音 カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin suggest raising the key to sing “Emergency Room” as well",
+    "keywords": [
+     "Emergency Room",
+     "raise key",
+     "high notes",
+     "karaoke"
+    ],
+    "queries": [
+     "Bamby Emergency Room key",
+     "Noah raise key"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟提議《急診室》也升key來唱",
+    "keywords": [
+     "急診室",
+     "升key",
+     "高音",
+     "KTV"
+    ],
+    "queries": [
+     "斑比 急診室 升key",
+     "諾亞 KTV 高音"
+    ]
+   }
+  },
+  {
+   "start": 7561,
+   "ko": "노아·밤비·하민이 응급실을 마치고 플리들에게 인사한다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンが「Emergency Room」を歌い終えてPLLIに挨拶する",
+    "keywords": [
+     "Emergency Room",
+     "感謝",
+     "締め",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア Emergency Room 締め",
+     "ハミン カラオケ 感謝"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin wrap up “Emergency Room” and say goodbye to PLLI",
+    "keywords": [
+     "Emergency Room",
+     "thanks",
+     "wrap up",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah Emergency Room bye",
+     "Hamin karaoke wrap up"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟唱完《急診室》後向PLLI道別",
+    "keywords": [
+     "急診室",
+     "感謝",
+     "結尾",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 急診室 結尾",
+     "河玟 KTV 感謝"
+    ]
+   }
+  },
+  {
+   "start": 7701,
+   "ko": "노아·밤비·하민이 엔딩곡에 맞춰 틱톡 챌린지 춤을 구상한다",
+   "ja": {
+    "summary": "ノア、バンビ、ハミンがエンディング曲に合わせてTikTokチャレンジのダンスを考える",
+    "keywords": [
+     "TikTok",
+     "チャレンジ",
+     "トロット"
+    ],
+    "queries": [
+     "ノア TikTok チャレンジ",
+     "ハミン トロット ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Noah, Bamby, and Hamin come up with a TikTok challenge dance to the ending song",
+    "keywords": [
+     "TikTok",
+     "challenge",
+     "trot"
+    ],
+    "queries": [
+     "Noah TikTok challenge",
+     "Hamin trot dance"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞、斑比和河玟配合片尾曲構思TikTok挑戰的舞蹈",
+    "keywords": [
+     "TikTok",
+     "挑戰",
+     "演歌"
+    ],
+    "queries": [
+     "諾亞 TikTok 挑戰",
+     "河玟 演歌 舞蹈"
     ]
    }
   }

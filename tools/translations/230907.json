@@ -3,6 +3,446 @@
  "date": "2023-09-07",
  "episodes": [
   {
+   "start": 131,
+   "ko": "노아가 마법을 써서 옆으로 왔다고 한다",
+   "ja": {
+    "summary": "ノアが魔法を使ってハミンの横へ移動してきたと言う",
+    "keywords": [
+     "魔法",
+     "移動",
+     "オープニング"
+    ],
+    "queries": [
+     "ノア 魔法 移動",
+     "ノア オープニング"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he used his magic to pop right over next to Hamin",
+    "keywords": [
+     "magic",
+     "move",
+     "opening"
+    ],
+    "queries": [
+     "Noah magic opening",
+     "Noah next to Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說他施展魔法瞬間移動到河玟旁邊",
+    "keywords": [
+     "魔法",
+     "移動",
+     "開場"
+    ],
+    "queries": [
+     "諾亞 魔法 移動",
+     "諾亞 開場"
+    ]
+   }
+  },
+  {
+   "start": 283,
+   "ko": "노아와 하민이 집이 1층이면 오히려 좋은 점도 있다고 한다",
+   "ja": {
+    "summary": "ノアとハミンが、家が1階ならむしろ良い点もあると話す",
+    "keywords": [
+     "1階",
+     "家",
+     "メリット"
+    ],
+    "queries": [
+     "ノア 1階 家",
+     "ハミン 1階 メリット"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin talk about the perks of living on the first floor",
+    "keywords": [
+     "first floor",
+     "home",
+     "pros"
+    ],
+    "queries": [
+     "Noah first floor",
+     "Hamin living first floor"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟說住在一樓反而也有好處",
+    "keywords": [
+     "一樓",
+     "家",
+     "優點"
+    ],
+    "queries": [
+     "諾亞 一樓 優點",
+     "河玟 住一樓"
+    ]
+   }
+  },
+  {
+   "start": 497,
+   "ko": "노아와 하민이 힘이 닿는 날까지 힘이 되고 싶다고 말한다",
+   "ja": {
+    "summary": "ノアとハミンが、力が及ぶ日までPLLIの力になりたいと言う",
+    "keywords": [
+     "PLLI",
+     "応援",
+     "力"
+    ],
+    "queries": [
+     "ノア PLLI 力",
+     "ハミン PLLI 応援"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin say they want to be a source of strength for PLLI as long as they can",
+    "keywords": [
+     "PLLI",
+     "support",
+     "strength"
+    ],
+    "queries": [
+     "Noah PLLI strength",
+     "Hamin support PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟說只要能力所及，就會一直成為PLLI的力量",
+    "keywords": [
+     "PLLI",
+     "應援",
+     "力量"
+    ],
+    "queries": [
+     "諾亞 PLLI 力量",
+     "河玟 應援 PLLI"
+    ]
+   }
+  },
+  {
+   "start": 635,
+   "ko": "노아와 하민이 너무 늦지 않게 선물하겠다면서도 스포는 아낀다",
+   "ja": {
+    "summary": "ノアとハミンが、あまり遅くならないうちにプレゼントすると言いながらもネタバレは控える",
+    "keywords": [
+     "プレゼント",
+     "予告",
+     "ネタバレ"
+    ],
+    "queries": [
+     "ノア プレゼント ネタバレ",
+     "ハミン 予告"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin promise a gift won’t take too long while holding back spoilers",
+    "keywords": [
+     "gift",
+     "preview",
+     "spoiler"
+    ],
+    "queries": [
+     "Noah gift spoiler",
+     "Hamin no spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟表示不會讓大家等太久會送上禮物，同時忍住不爆雷",
+    "keywords": [
+     "禮物",
+     "預告",
+     "爆雷"
+    ],
+    "queries": [
+     "諾亞 禮物 爆雷",
+     "河玟 忍住爆雷"
+    ]
+   }
+  },
+  {
+   "start": 795,
+   "ko": "노아와 하민이 공식 팬카페 5만 명을 기념해 오만이라는 말로 랩을 만든다",
+   "ja": {
+    "summary": "ノアとハミンが公式ファンカフェ5万人を記念して「5万」でラップを作る",
+    "keywords": [
+     "ファンカフェ",
+     "5万人",
+     "ラップ"
+    ],
+    "queries": [
+     "ノア ファンカフェ 5万",
+     "ハミン 5万 ラップ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin make up a rap using the word “50,000” to celebrate 50,000 fancafe members",
+    "keywords": [
+     "fancafe",
+     "50000",
+     "rap"
+    ],
+    "queries": [
+     "Noah 50000 rap",
+     "Hamin fancafe rap"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟為了慶祝官方咖5萬人，用「5萬」編了一段饒舌",
+    "keywords": [
+     "官咖",
+     "5萬人",
+     "饒舌"
+    ],
+    "queries": [
+     "諾亞 官咖 5萬",
+     "河玟 5萬 饒舌"
+    ]
+   }
+  },
+  {
+   "start": 908,
+   "ko": "노아와 하민이 5만 명 모두에게 해 줄 수 있을지 되묻는다",
+   "ja": {
+    "summary": "ハミンが、ノアが5万人全員を抱きしめられるのか聞き返す",
+    "keywords": [
+     "ファンカフェ",
+     "5万人",
+     "公約"
+    ],
+    "queries": [
+     "ハミン 5万人 公約",
+     "ノア ファンカフェ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks Noah if he really plans to hug all 50,000 fans at once",
+    "keywords": [
+     "fancafe",
+     "50000",
+     "promise"
+    ],
+    "queries": [
+     "Hamin 50000 promise",
+     "Noah hug fans"
+    ]
+   },
+   "tw": {
+    "summary": "河玟反問諾亞真的能抱完5萬個人嗎",
+    "keywords": [
+     "官咖",
+     "5萬人",
+     "公約"
+    ],
+    "queries": [
+     "河玟 5萬人 公約",
+     "諾亞 抱粉絲"
+    ]
+   }
+  },
+  {
+   "start": 1167,
+   "ko": "노아와 하민이 5만 명을 넘겼으니 공약을 기다리겠다는 글을 읽는다",
+   "ja": {
+    "summary": "ノアとハミンが5万人を超えたから公約を待っているというコメントを読む",
+    "keywords": [
+     "公約",
+     "5万人",
+     "待機"
+    ],
+    "queries": [
+     "ノア 公約 5万人",
+     "ハミン 公約 滝"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin read a comment saying fans are waiting for the 50,000-member promise",
+    "keywords": [
+     "promise",
+     "50000",
+     "waiting"
+    ],
+    "queries": [
+     "Noah 50000 promise",
+     "Hamin waterfall training"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟唸出超過5萬人了很期待實現公約的留言",
+    "keywords": [
+     "公約",
+     "5萬人",
+     "等待"
+    ],
+    "queries": [
+     "諾亞 5萬人 公約",
+     "河玟 等待公約"
+    ]
+   }
+  },
+  {
+   "start": 1352,
+   "ko": "노아와 하민이 시작부터 연어 스테이크가 급식으로 나오는 학교가 어디냐고 놀란다",
+   "ja": {
+    "summary": "ノアとハミンが最初からサーモンステーキが給食に出る学校はどこかと驚く",
+    "keywords": [
+     "給食",
+     "サーモンステーキ",
+     "ワールドカップ"
+    ],
+    "queries": [
+     "ノア 給食 サーモンステーキ",
+     "ハミン 給食 ワールドカップ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin are shocked right away, asking what school serves salmon steak for lunch",
+    "keywords": [
+     "school lunch",
+     "salmon steak",
+     "world cup"
+    ],
+    "queries": [
+     "Noah salmon steak",
+     "Hamin school lunch"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟一開始就驚呼哪間學校的營養午餐會出現鮭魚排",
+    "keywords": [
+     "營養午餐",
+     "鮭魚排",
+     "世界盃"
+    ],
+    "queries": [
+     "諾亞 鮭魚排 午餐",
+     "河玟 營養午餐"
+    ]
+   }
+  },
+  {
+   "start": 1469,
+   "ko": "노아와 하민이 떡볶이에 라면 사리를 찍어 먹는 조합을 말한다",
+   "ja": {
+    "summary": "ノアとハミンがトッポッキにラーメンの麺をつけて食べる組み合わせを話す",
+    "keywords": [
+     "トッポッキ",
+     "ラーメン",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ノア トッポッキ ラーメン",
+     "ハミン 給食 ワールドカップ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin talk about dipping ramen noodles into tteokbokki sauce",
+    "keywords": [
+     "tteokbokki",
+     "ramen noodles",
+     "school lunch world cup"
+    ],
+    "queries": [
+     "Noah tteokbokki ramen",
+     "Hamin tteokbokki"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟分享吃辣炒年糕時沾拉麵麵條的組合",
+    "keywords": [
+     "辣炒年糕",
+     "拉麵",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "諾亞 辣炒年糕 拉麵",
+     "河玟 沾醬"
+    ]
+   }
+  },
+  {
+   "start": 1561,
+   "ko": "노아와 하민이 후라이드에 양념을 뿌려 먹는 경우와 양념치킨을 비교한다",
+   "ja": {
+    "summary": "ノアとハミンがフライドチキンにタレをかけるのとヤンニョムチキンを比較する",
+    "keywords": [
+     "フライドチキン",
+     "ヤンニョムチキン",
+     "タレ"
+    ],
+    "queries": [
+     "ノア ヤンニョムチキン",
+     "ハミン フライド タレ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin debate whether fried chicken with sauce poured on is the same as yangnyeom chicken",
+    "keywords": [
+     "fried chicken",
+     "yangnyeom chicken",
+     "sauce"
+    ],
+    "queries": [
+     "Noah yangnyeom chicken",
+     "Hamin fried chicken sauce"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟比較原味炸雞淋醬跟洋釀炸雞是不是一樣",
+    "keywords": [
+     "原味炸雞",
+     "洋釀炸雞",
+     "醬汁"
+    ],
+    "queries": [
+     "諾亞 洋釀炸雞",
+     "河玟 炸雞 醬汁"
+    ]
+   }
+  },
+  {
+   "start": 1811,
+   "ko": "노아와 하민이 매콤한 바싹불고기에 콘치즈가 올라간 메뉴를 살펴본다",
+   "ja": {
+    "summary": "ノアとハミンがコーンチーズがのったピリ辛プルコギのメニューを見る",
+    "keywords": [
+     "コーンチーズ",
+     "プルコギ",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ノア コーンチーズ プルコギ",
+     "ハミン 給食"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin look at a lunch menu featuring spicy bulgogi topped with corn cheese",
+    "keywords": [
+     "corn cheese",
+     "bulgogi",
+     "school lunch world cup"
+    ],
+    "queries": [
+     "Noah corn cheese",
+     "Hamin spicy bulgogi"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟看著放了玉米起司的微辣烤肉菜單",
+    "keywords": [
+     "玉米起司",
+     "烤肉",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "諾亞 玉米起司 烤肉",
+     "河玟 營養午餐"
+    ]
+   }
+  },
+  {
    "start": 1941,
    "ko": "노아와 하민이 파닭을 먹다가 파가 목에 걸렸던 경험을 나눈다",
    "ja": {
@@ -46,6 +486,1222 @@
     "queries": [
      "諾亞 河玟 蔥絲炸雞",
      "河玟 蔥 喉嚨"
+    ]
+   }
+  },
+  {
+   "start": 2184,
+   "ko": "노아와 하민이 뚝스가 루꼴라 샌드위치를 먹고 울었다고 전한다",
+   "ja": {
+    "summary": "ノアとハミンが、トゥクスがルッコラサンドイッチを食べて泣いたと伝える",
+    "keywords": [
+     "ルッコラ",
+     "サンドイッチ",
+     "トゥクス"
+    ],
+    "queries": [
+     "ノア ルッコラ トゥクス",
+     "ハミン サンドイッチ"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin share that Dduks cried from how good the arugula sandwich was",
+    "keywords": [
+     "arugula",
+     "sandwich",
+     "Dduks"
+    ],
+    "queries": [
+     "Noah arugula sandwich",
+     "Hamin Dduks cried"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟透露Dduks吃了芝麻葉三明治好吃到哭",
+    "keywords": [
+     "芝麻葉",
+     "三明治",
+     "Dduks"
+    ],
+    "queries": [
+     "諾亞 芝麻葉 三明治",
+     "河玟 Dduks 哭"
+    ]
+   }
+  },
+  {
+   "start": 2405,
+   "ko": "노아와 하민이 냉두부가 아이스 된장찌개에 들어 있다고 농담한다",
+   "ja": {
+    "summary": "ノアとハミンが冷奴はアイス味噌チゲに入っていると冗談を言う",
+    "keywords": [
+     "冷奴",
+     "アイス味噌チゲ",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ノア アイス味噌チゲ",
+     "ハミン 冷奴"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin joke that cold tofu goes into iced soybean paste stew",
+    "keywords": [
+     "cold tofu",
+     "iced doenjang jjigae",
+     "school lunch"
+    ],
+    "queries": [
+     "Noah iced stew",
+     "Hamin cold tofu"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟開玩笑說冷豆腐是加在冰大醬湯裡的",
+    "keywords": [
+     "冷豆腐",
+     "冰大醬湯",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "諾亞 冰大醬湯",
+     "河玟 冷豆腐"
+    ]
+   }
+  },
+  {
+   "start": 2532,
+   "ko": "노아와 하민이 조금만 먹어도 배부른 느낌을 물린다고 해야 하는지 고민한다",
+   "ja": {
+    "summary": "ハミンが少し食べただけでお腹いっぱいになる感覚を「くどい」と言うべきか迷う",
+    "keywords": [
+     "満腹感",
+     "くどい",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ハミン 満腹感",
+     "ノア チーズラーメン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wonders if “getting sick of it” is the right way to describe getting full fast",
+    "keywords": [
+     "fullness",
+     "greasy",
+     "school lunch world cup"
+    ],
+    "queries": [
+     "Hamin gets full fast",
+     "Noah cheese ramen"
+    ]
+   },
+   "tw": {
+    "summary": "河玟煩惱吃一點就飽的感覺是不是該用「膩」來形容",
+    "keywords": [
+     "飽足感",
+     "膩",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "河玟 容易飽",
+     "諾亞 起司拉麵"
+    ]
+   }
+  },
+  {
+   "start": 2803,
+   "ko": "노아와 하민이 메뉴 사진 위에 깨까지 털어 얹었다고 설명한다",
+   "ja": {
+    "summary": "ノアとハミンがメニュー写真の上にゴマまでふりかけられていると説明する",
+    "keywords": [
+     "ゴマ",
+     "トッピング",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ノア ゴマ トッピング",
+     "ハミン 給食"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin joke about the sesame seeds sprinkled over the menu photo",
+    "keywords": [
+     "sesame",
+     "topping",
+     "school lunch world cup"
+    ],
+    "queries": [
+     "Noah sesame topping",
+     "Hamin lunch photo"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟說明菜單照片上連芝麻都灑上去了",
+    "keywords": [
+     "芝麻",
+     "配料",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "諾亞 芝麻 配料",
+     "河玟 午餐照片"
+    ]
+   }
+  },
+  {
+   "start": 2882,
+   "ko": "노아와 하민이 바비큐 소스 자체를 별로 좋아하지 않는다는 의견을 나눈다",
+   "ja": {
+    "summary": "ノアとハミンがバーベキューソース自体があまり好きではないと意見を交わす",
+    "keywords": [
+     "バーベキューソース",
+     "苦手",
+     "好み"
+    ],
+    "queries": [
+     "ノア バーベキューソース",
+     "ハミン 苦手"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin share that they aren’t big fans of barbecue sauce itself",
+    "keywords": [
+     "barbecue sauce",
+     "dislike",
+     "taste"
+    ],
+    "queries": [
+     "Noah BBQ sauce",
+     "Hamin sauce dislike"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟交換意見說自己其實不太喜歡烤肉醬本身",
+    "keywords": [
+     "烤肉醬",
+     "不喜歡",
+     "口味"
+    ],
+    "queries": [
+     "諾亞 烤肉醬",
+     "河玟 口味"
+    ]
+   }
+  },
+  {
+   "start": 3035,
+   "ko": "노아와 하민이 고기말이구이와 스팸구이 중 하나를 고른다",
+   "ja": {
+    "summary": "ノアとハミンが肉巻き焼きとスパム焼きのどちらかを選ぶ",
+    "keywords": [
+     "肉巻き",
+     "スパム",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ノア スパム 肉巻き",
+     "ハミン 給食"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin choose between grilled meat rolls and grilled Spam",
+    "keywords": [
+     "meat rolls",
+     "Spam",
+     "school lunch world cup"
+    ],
+    "queries": [
+     "Noah Spam meat roll",
+     "Hamin lunch pick"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟在肉捲燒和午餐肉之間做選擇",
+    "keywords": [
+     "肉捲",
+     "午餐肉",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "諾亞 午餐肉 肉捲",
+     "河玟 營養午餐"
+    ]
+   }
+  },
+  {
+   "start": 3259,
+   "ko": "노아와 하민이 플리들은 압도적으로 탕수육을 고른다고 전한다",
+   "ja": {
+    "summary": "ノアとハミンが、PLLIは圧倒的に酢豚を選んでいると伝える",
+    "keywords": [
+     "酢豚",
+     "投票",
+     "PLLI",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ノア 酢豚 PLLI",
+     "ハミン 投票"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin say PLLI overwhelmingly voted for sweet and sour pork",
+    "keywords": [
+     "sweet and sour pork",
+     "vote",
+     "PLLI"
+    ],
+    "queries": [
+     "Noah tangsuyuk vote",
+     "Hamin PLLI pick"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟表示PLLI壓倒性地選擇糖醋肉",
+    "keywords": [
+     "糖醋肉",
+     "投票",
+     "PLLI",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "諾亞 糖醋肉 投票",
+     "河玟 PLLI 選擇"
+    ]
+   }
+  },
+  {
+   "start": 3422,
+   "ko": "노아와 하민이 친구들 앞에서 부른 노래에 만점과 A+를 준다",
+   "ja": {
+    "summary": "ノアとハミンが友達の前で歌った歌唱試験に満点とA+をつける",
+    "keywords": [
+     "歌",
+     "満点",
+     "Aプラス",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ノア 歌 Aプラス",
+     "ハミン 歌唱試験 満点"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin imagine getting a perfect score and an A+ on a singing test",
+    "keywords": [
+     "singing",
+     "perfect score",
+     "A plus"
+    ],
+    "queries": [
+     "Noah A plus singing",
+     "Hamin perfect score"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟想像在同學面前唱歌拿到滿分和A+",
+    "keywords": [
+     "唱歌",
+     "滿分",
+     "A+",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "諾亞 唱歌 A+",
+     "河玟 歌唱 滿分"
+    ]
+   }
+  },
+  {
+   "start": 3571,
+   "ko": "노아와 하민이 첫눈에 1등으로 찍었던 연어 스테이크를 최종 우승 메뉴로 뽑는다",
+   "ja": {
+    "summary": "ノアとハミンが最初から1位と予想していたサーモンステーキを最終優勝に選ぶ",
+    "keywords": [
+     "サーモンステーキ",
+     "優勝",
+     "給食ワールドカップ"
+    ],
+    "queries": [
+     "ノア サーモンステーキ 優勝",
+     "ハミン 給食 優勝"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin crown salmon steak, their day-one pick, as the final winner",
+    "keywords": [
+     "salmon steak",
+     "winner",
+     "school lunch world cup"
+    ],
+    "queries": [
+     "Noah salmon steak winner",
+     "Hamin lunch winner"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟把一開始就看好的鮭魚排選為最終冠軍",
+    "keywords": [
+     "鮭魚排",
+     "冠軍",
+     "營養午餐世界盃"
+    ],
+    "queries": [
+     "諾亞 鮭魚排 冠軍",
+     "河玟 午餐 冠軍"
+    ]
+   }
+  },
+  {
+   "start": 3751,
+   "ko": "예준이 거짓말하면 너무 티가 나는 형으로 꼽힌다",
+   "ja": {
+    "summary": "イェジュンが嘘をつくとすぐに顔に出てバレる兄として挙げられる",
+    "keywords": [
+     "嘘",
+     "表情",
+     "バレる"
+    ],
+    "queries": [
+     "イェジュン 嘘 バレる",
+     "ハミン イェジュン 嘘"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is named as the member who makes it way too obvious when he lies",
+    "keywords": [
+     "lie",
+     "expression",
+     "obvious"
+    ],
+    "queries": [
+     "Yejun obvious liar",
+     "Hamin Yejun lie"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊被點名是說謊時太容易被看出來的哥哥",
+    "keywords": [
+     "說謊",
+     "表情",
+     "破綻"
+    ],
+    "queries": [
+     "藝俊 說謊 破綻",
+     "河玟 藝俊 說謊"
+    ]
+   }
+  },
+  {
+   "start": 3984,
+   "ko": "노아와 하민이 옆에 앉은 멤버가 불편할까 봐 앞으로 나왔다고 설명한다",
+   "ja": {
+    "summary": "ノアとハミンが、隣に座ったメンバーが窮屈じゃないよう前に出たんだと説明する",
+    "keywords": [
+     "チッケム",
+     "席",
+     "配慮"
+    ],
+    "queries": [
+     "ノア チッケム 配慮",
+     "ハミン 席"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin explain they scooted forward so the member sitting beside them wouldn’t feel cramped",
+    "keywords": [
+     "fancam",
+     "seat",
+     "considerate"
+    ],
+    "queries": [
+     "Noah fancam seat",
+     "Hamin scooted forward"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟解釋是怕旁邊的成員不舒服才往前坐的",
+    "keywords": [
+     "直拍",
+     "座位",
+     "體貼"
+    ],
+    "queries": [
+     "諾亞 直拍 體貼",
+     "河玟 座位"
+    ]
+   }
+  },
+  {
+   "start": 4142,
+   "ko": "노아와 하민이 혼자만 손이 아래에서 위로 올라가는 순간을 찾아낸다",
+   "ja": {
+    "summary": "ノアが、イェジュンだけ手が下から上に上がっている瞬間を見つける",
+    "keywords": [
+     "手の動き",
+     "方向",
+     "チッケム"
+    ],
+    "queries": [
+     "ノア 手の動き チッケム",
+     "イェジュン 方向"
+    ]
+   },
+   "en": {
+    "summary": "Noah spots the moment where only Yejun’s hand goes up from the bottom instead of down",
+    "keywords": [
+     "hand move",
+     "direction",
+     "fancam"
+    ],
+    "queries": [
+     "Noah hand direction",
+     "Yejun fancam mistake"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞抓到只有藝俊的手是從下往上舉的瞬間",
+    "keywords": [
+     "手勢",
+     "方向",
+     "直拍"
+    ],
+    "queries": [
+     "諾亞 手勢 方向",
+     "藝俊 直拍 失誤"
+    ]
+   }
+  },
+  {
+   "start": 4419,
+   "ko": "노아와 하민이 교복 재킷을 연상한 동작인데 여름이라 재킷이 없었다고 한다",
+   "ja": {
+    "summary": "ノアとハミンが、制服のジャケットをイメージした振り付けだが夏でジャケットがなかったと話す",
+    "keywords": [
+     "制服",
+     "ジャケット",
+     "振り付け",
+     "チッケム"
+    ],
+    "queries": [
+     "ノア 制服 振り付け",
+     "ハミン ジャケット"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin explain the move was meant to mimic a school jacket, though they didn’t wear one in summer",
+    "keywords": [
+     "uniform",
+     "jacket",
+     "choreography",
+     "fancam"
+    ],
+    "queries": [
+     "Noah uniform dance",
+     "Hamin jacket move"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟說明原本是聯想校服外套的動作，但夏天所以沒有外套",
+    "keywords": [
+     "校服",
+     "外套",
+     "編舞",
+     "直拍"
+    ],
+    "queries": [
+     "諾亞 校服 編舞",
+     "河玟 外套 動作"
+    ]
+   }
+  },
+  {
+   "start": 4596,
+   "ko": "노아와 하민이 에스컬레이터를 타고 뛰는 모습과 계단으로 내려오는 동작을 비교한다",
+   "ja": {
+    "summary": "ノアとハミンが、エスカレーターを駆け下りる姿と階段で降りる動作を比較する",
+    "keywords": [
+     "エスカレーター",
+     "階段",
+     "振り付け",
+     "チッケム"
+    ],
+    "queries": [
+     "ノア エスカレーター",
+     "ハミン 階段 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin compare running down an escalator with taking the stairs in the choreography",
+    "keywords": [
+     "escalator",
+     "stairs",
+     "choreography",
+     "fancam"
+    ],
+    "queries": [
+     "Noah escalator dance",
+     "Hamin stairs move"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟比較跑下手扶梯的樣子跟走樓梯的動作",
+    "keywords": [
+     "手扶梯",
+     "樓梯",
+     "編舞",
+     "直拍"
+    ],
+    "queries": [
+     "諾亞 手扶梯 舞蹈",
+     "河玟 樓梯 動作"
+    ]
+   }
+  },
+  {
+   "start": 4795,
+   "ko": "밤비가 직캠을 보던 두 사람에게 가슴이 크다는 평을 듣는다",
+   "ja": {
+    "summary": "直拍を見ていた2人が、バンビは胸筋が大きいと評する",
+    "keywords": [
+     "胸筋",
+     "体格",
+     "チッケム"
+    ],
+    "queries": [
+     "バンビ 胸筋 チッケム",
+     "ハミン バンビ 体格"
+    ]
+   },
+   "en": {
+    "summary": "While watching the fancam, Noah and Hamin comment that Bamby has big, well-trained pecs",
+    "keywords": [
+     "pecs",
+     "build",
+     "fancam"
+    ],
+    "queries": [
+     "Bamby pecs",
+     "Hamin Bamby build"
+    ]
+   },
+   "tw": {
+    "summary": "在看直拍的兩人評價斑比胸肌很大",
+    "keywords": [
+     "胸肌",
+     "體格",
+     "直拍"
+    ],
+    "queries": [
+     "斑比 胸肌 直拍",
+     "河玟 斑比 體格"
+    ]
+   }
+  },
+  {
+   "start": 4940,
+   "ko": "노아와 하민이 몸만 틀고 손을 미리 내미는 타이밍을 짚는다",
+   "ja": {
+    "summary": "ノアとハミンが体だけひねって手を先に出すタイミングを指摘する",
+    "keywords": [
+     "手",
+     "動線",
+     "タイミング",
+     "チッケム"
+    ],
+    "queries": [
+     "ノア 手 タイミング",
+     "ハミン 動線"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin point out the timing for turning the body and reaching out early",
+    "keywords": [
+     "hand",
+     "blocking",
+     "timing",
+     "fancam"
+    ],
+    "queries": [
+     "Noah hand timing",
+     "Hamin turn body"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟指出只要轉動身體並提前伸手的時機",
+    "keywords": [
+     "手",
+     "走位",
+     "時機",
+     "直拍"
+    ],
+    "queries": [
+     "諾亞 伸手 時機",
+     "河玟 走位"
+    ]
+   }
+  },
+  {
+   "start": 5078,
+   "ko": "노아와 하민이 무대 위쪽에 보이는 UFO를 가리킨다",
+   "ja": {
+    "summary": "ノアとハミンがステージの上の方に見えるUFOを指さす",
+    "keywords": [
+     "UFO",
+     "宇宙",
+     "ステージ",
+     "チッケム"
+    ],
+    "queries": [
+     "ノア UFO ステージ",
+     "ハミン UFO"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin point out an imaginary UFO hovering above the stage",
+    "keywords": [
+     "UFO",
+     "alien",
+     "stage",
+     "fancam"
+    ],
+    "queries": [
+     "Noah UFO stage",
+     "Hamin alien UFO"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟指著舞台上方看到的UFO",
+    "keywords": [
+     "UFO",
+     "外星",
+     "舞台",
+     "直拍"
+    ],
+    "queries": [
+     "諾亞 UFO 舞台",
+     "河玟 外星 UFO"
+    ]
+   }
+  },
+  {
+   "start": 5314,
+   "ko": "노아와 하민이 급박한 느낌을 내려 빨리 달렸더니 멈출 때 숨이 찼다고 한다",
+   "ja": {
+    "summary": "ノアが切迫した感じを出そうと全力で走ったら止まる時に息が切れたと話す",
+    "keywords": [
+     "チッケム",
+     "走り",
+     "急停止"
+    ],
+    "queries": [
+     "ノア チッケム 急停止",
+     "ハミン 走り"
+    ]
+   },
+   "en": {
+    "summary": "Noah says sprinting to look urgent left him out of breath when he had to stop suddenly",
+    "keywords": [
+     "fancam",
+     "running",
+     "sudden stop"
+    ],
+    "queries": [
+     "Noah sudden stop",
+     "Hamin running breath"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說為了表現急迫感跑太快，停下來的時候喘不過氣",
+    "keywords": [
+     "直拍",
+     "奔跑",
+     "急停"
+    ],
+    "queries": [
+     "諾亞 直拍 急停",
+     "河玟 奔跑"
+    ]
+   }
+  },
+  {
+   "start": 5459,
+   "ko": "노아와 하민이 각자 음정과 안무를 한 번에 따는 서로의 능력을 부러워한다",
+   "ja": {
+    "summary": "ノアとハミンが、音程や振り付けを一度で覚えられるお互いの才能を羨ましがる",
+    "keywords": [
+     "振り付け",
+     "音程",
+     "才能"
+    ],
+    "queries": [
+     "ノア 音程 才能",
+     "ハミン 振り付け"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin envy each other’s talent for picking up pitch or choreography on the first try",
+    "keywords": [
+     "choreography",
+     "pitch",
+     "talent"
+    ],
+    "queries": [
+     "Noah pitch talent",
+     "Hamin dance talent"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟羨慕彼此能一次記住音準或編舞的才能",
+    "keywords": [
+     "編舞",
+     "音準",
+     "才能"
+    ],
+    "queries": [
+     "諾亞 音準 才能",
+     "河玟 編舞 天賦"
+    ]
+   }
+  },
+  {
+   "start": 5663,
+   "ko": "하민이 노아에게 동작을 더 크게 하라고 한다",
+   "ja": {
+    "summary": "ハミンがノアにもっと動作を大きくするよう指導する",
+    "keywords": [
+     "動作",
+     "大きさ",
+     "レッスン"
+    ],
+    "queries": [
+     "ハミン ノア 動作",
+     "ノア レッスン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells Noah to make his dance movements even bigger",
+    "keywords": [
+     "movement",
+     "size",
+     "lesson"
+    ],
+    "queries": [
+     "Hamin Noah bigger move",
+     "Noah dance lesson"
+    ]
+   },
+   "tw": {
+    "summary": "河玟要諾亞把動作做得再大一點",
+    "keywords": [
+     "動作",
+     "幅度",
+     "教學"
+    ],
+    "queries": [
+     "河玟 諾亞 動作大",
+     "諾亞 舞蹈教學"
+    ]
+   }
+  },
+  {
+   "start": 5748,
+   "ko": "하민이 노아에게 힘을 20%만 써서 춰 보라고 한다",
+   "ja": {
+    "summary": "ハミンがノアに力を20%だけ使って踊ってみるようアドバイスする",
+    "keywords": [
+     "20パーセント",
+     "力抜き",
+     "ダンス"
+    ],
+    "queries": [
+     "ハミン 20パーセント",
+     "ノア 力抜き ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells Noah to try dancing using only 20% of his energy",
+    "keywords": [
+     "20 percent",
+     "relax",
+     "dance"
+    ],
+    "queries": [
+     "Hamin 20 percent dance",
+     "Noah relax move"
+    ]
+   },
+   "tw": {
+    "summary": "河玟叫諾亞試著只用20%的力氣跳舞",
+    "keywords": [
+     "20%",
+     "放鬆",
+     "跳舞"
+    ],
+    "queries": [
+     "河玟 20% 跳舞",
+     "諾亞 放鬆 跳舞"
+    ]
+   }
+  },
+  {
+   "start": 5957,
+   "ko": "하민이 오른발이 나갈 수 있게 왼발을 당겨 주는 거라고 설명한다",
+   "ja": {
+    "summary": "ハミンが右足を出せるように左足を引くのだと説明する",
+    "keywords": [
+     "右足",
+     "左足",
+     "ステップ"
+    ],
+    "queries": [
+     "ハミン 右足 ステップ",
+     "ハミン 左足"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains that you pull the left foot back so the right foot can step out",
+    "keywords": [
+     "right foot",
+     "left foot",
+     "step"
+    ],
+    "queries": [
+     "Hamin right foot step",
+     "Hamin left foot"
+    ]
+   },
+   "tw": {
+    "summary": "河玟解釋說為了讓右腳出去才要先把左腳往回拉",
+    "keywords": [
+     "右腳",
+     "左腳",
+     "舞步"
+    ],
+    "queries": [
+     "河玟 右腳 舞步",
+     "河玟 左腳"
+    ]
+   }
+  },
+  {
+   "start": 6189,
+   "ko": "하민이 첫 박자를 맞추기 힘들면 두 번째부터 들어가라고 알려 준다",
+   "ja": {
+    "summary": "ハミンが最初の拍子を合わせにくければ2拍目から入ればいいと教える",
+    "keywords": [
+     "カウント",
+     "拍子",
+     "スタート"
+    ],
+    "queries": [
+     "ハミン カウント 拍子",
+     "ハミン 2拍目"
+    ]
+   },
+   "en": {
+    "summary": "Hamin tells Noah to come in on beat two if the first beat is hard to catch",
+    "keywords": [
+     "count",
+     "beat",
+     "start"
+    ],
+    "queries": [
+     "Hamin beat two",
+     "Hamin count rhythm"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教導如果第一個拍子不好抓，從第二拍進去就好",
+    "keywords": [
+     "數拍",
+     "拍子",
+     "開始"
+    ],
+    "queries": [
+     "河玟 數拍 拍子",
+     "河玟 第二拍"
+    ]
+   }
+  },
+  {
+   "start": 6296,
+   "ko": "하민이 앞꿈치부터 지그시 누르는 요령을 알려 준다",
+   "ja": {
+    "summary": "ハミンがつま先からじわっと押すコツを教える",
+    "keywords": [
+     "つま先",
+     "足裏",
+     "重心"
+    ],
+    "queries": [
+     "ハミン つま先 重心",
+     "ハミン 足裏"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches the trick of pressing down softly starting from the toes",
+    "keywords": [
+     "toes",
+     "foot",
+     "weight"
+    ],
+    "queries": [
+     "Hamin toes trick",
+     "Hamin press toes"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教導從腳尖開始輕輕踩下去的訣竅",
+    "keywords": [
+     "腳尖",
+     "腳底",
+     "重心"
+    ],
+    "queries": [
+     "河玟 腳尖 訣竅",
+     "河玟 腳底 重心"
+    ]
+   }
+  },
+  {
+   "start": 6545,
+   "ko": "하민이 시선과 왼쪽 어깨를 동시에 옮기라고 한다",
+   "ja": {
+    "summary": "ハミンが視線と左肩を同時に動かすよう指導する",
+    "keywords": [
+     "視線",
+     "左肩",
+     "タイミング"
+    ],
+    "queries": [
+     "ハミン 視線 左肩",
+     "ハミン タイミング"
+    ]
+   },
+   "en": {
+    "summary": "Hamin instructs Noah to move his gaze and left shoulder at the exact same time",
+    "keywords": [
+     "gaze",
+     "left shoulder",
+     "timing"
+    ],
+    "queries": [
+     "Hamin gaze shoulder",
+     "Hamin timing"
+    ]
+   },
+   "tw": {
+    "summary": "河玟指導要同時移動視線和左肩",
+    "keywords": [
+     "視線",
+     "左肩",
+     "時機"
+    ],
+    "queries": [
+     "河玟 視線 左肩",
+     "河玟 時機"
+    ]
+   }
+  },
+  {
+   "start": 6699,
+   "ko": "노아가 두 번째부터 정신 차리라는 주문을 받는다",
+   "ja": {
+    "summary": "ノアが2回目から気を引き締めろと注文を受ける",
+    "keywords": [
+     "2回目",
+     "反復",
+     "集中"
+    ],
+    "queries": [
+     "ノア 2回目 集中",
+     "ハミン 反復"
+    ]
+   },
+   "en": {
+    "summary": "Noah is told to stay sharp starting from the second round",
+    "keywords": [
+     "second time",
+     "repeat",
+     "focus"
+    ],
+    "queries": [
+     "Noah second time focus",
+     "Hamin repeat"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞被要求從第二次開始要打起精神",
+    "keywords": [
+     "第二次",
+     "重複",
+     "專注"
+    ],
+    "queries": [
+     "諾亞 第二次 專注",
+     "河玟 重複"
+    ]
+   }
+  },
+  {
+   "start": 6972,
+   "ko": "노아가 머리로는 동작을 알겠다고 말한다",
+   "ja": {
+    "summary": "ノアが頭では動きがわかったと話す",
+    "keywords": [
+     "頭",
+     "体",
+     "暗記"
+    ],
+    "queries": [
+     "ノア 頭 動き",
+     "ノア 暗記"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he understands the moves in his head now",
+    "keywords": [
+     "head",
+     "body",
+     "memorize"
+    ],
+    "queries": [
+     "Noah knows in head",
+     "Noah dance memory"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說腦袋已經知道動作怎麼跳了",
+    "keywords": [
+     "腦袋",
+     "身體",
+     "記憶"
+    ],
+    "queries": [
+     "諾亞 腦袋 記得",
+     "諾亞 動作 記憶"
+    ]
+   }
+  },
+  {
+   "start": 7116,
+   "ko": "노아가 늦어져도 한 말은 무조건 지킨다고 한다",
+   "ja": {
+    "summary": "ノアが遅くなっても一度言ったことは必ず守ると話す",
+    "keywords": [
+     "約束",
+     "時間",
+     "練習"
+    ],
+    "queries": [
+     "ノア 約束 練習",
+     "ハミン 約束"
+    ]
+   },
+   "en": {
+    "summary": "Noah promises that no matter how late it gets, he always keeps his word",
+    "keywords": [
+     "promise",
+     "time",
+     "practice"
+    ],
+    "queries": [
+     "Noah keeps promise",
+     "Hamin Noah practice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說就算變晚了，說出口的話也一定會做到",
+    "keywords": [
+     "約定",
+     "時間",
+     "練習"
+    ],
+    "queries": [
+     "諾亞 約定 練習",
+     "河玟 約定"
+    ]
+   }
+  },
+  {
+   "start": 7222,
+   "ko": "노아가 자기 이름이 곧 장르라는 평과 노르신이라는 별명을 얻는다",
+   "ja": {
+    "summary": "ノアが「自分の名前がそのままジャンル」という評価と「ノルシン」というあだ名を得る",
+    "keywords": [
+     "ジャンル",
+     "ノルシン",
+     "あだ名"
+    ],
+    "queries": [
+     "ノア ジャンル ノア",
+     "ノア ノルシン あだ名"
+    ]
+   },
+   "en": {
+    "summary": "Noah gets praised as his own genre and earns the nickname “Noreushin” (Noah + elder)",
+    "keywords": [
+     "genre",
+     "Noreushin",
+     "nickname"
+    ],
+    "queries": [
+     "Noah own genre",
+     "Noah Noreushin nickname"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞獲得「名字本身就是一種風格」的評價和「Noreushin」的綽號",
+    "keywords": [
+     "風格",
+     "Noreushin",
+     "綽號"
+    ],
+    "queries": [
+     "諾亞 風格 諾亞",
+     "諾亞 Noreushin 綽號"
+    ]
+   }
+  },
+  {
+   "start": 7483,
+   "ko": "노아와 하민이 플리들이 힘내서 기다리길 바라며 I Just Love Ya를 고른다",
+   "ja": {
+    "summary": "ノアとハミンがPLLIに元気に待っていてほしくて「I Just Love Ya」を選ぶ",
+    "keywords": [
+     "I Just Love Ya",
+     "エンディング",
+     "応援"
+    ],
+    "queries": [
+     "ノア I Just Love Ya",
+     "ハミン エンディング 応援"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin pick “I Just Love Ya” to cheer PLLI on while waiting",
+    "keywords": [
+     "I Just Love Ya",
+     "ending",
+     "cheer"
+    ],
+    "queries": [
+     "Noah I Just Love Ya",
+     "Hamin ending song"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟希望PLLI打起精神等待，於是選了《I Just Love Ya》",
+    "keywords": [
+     "I Just Love Ya",
+     "片尾",
+     "應援"
+    ],
+    "queries": [
+     "諾亞 I Just Love Ya",
+     "河玟 片尾 應援"
     ]
    }
   }

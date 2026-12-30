@@ -130,11 +130,11 @@
     "keywords": [
      "振り付け",
      "難易度",
-     "Merry PLLItmas"
+     "Merry PLLIstmas"
     ],
     "queries": [
      "バンビ 振り付け 簡単",
-     "ノア Merry PLLItmas 振り付け"
+     "ノア Merry PLLIstmas 振り付け"
     ]
    },
    "en": {
@@ -142,11 +142,11 @@
     "keywords": [
      "choreography",
      "difficulty",
-     "Merry PLLItmas"
+     "Merry PLLIstmas"
     ],
     "queries": [
      "Bamby choreography easy",
-     "Noah Merry PLLItmas dance"
+     "Noah Merry PLLIstmas dance"
     ]
    },
    "tw": {
@@ -154,11 +154,11 @@
     "keywords": [
      "編舞",
      "難度",
-     "Merry PLLItmas"
+     "Merry PLLIstmas"
     ],
     "queries": [
      "斑比 編舞 簡單",
-     "諾亞 Merry PLLItmas 編舞"
+     "諾亞 Merry PLLIstmas 編舞"
     ]
    }
   },
@@ -244,7 +244,7 @@
   },
   {
    "start": 978,
-   "ko": "은호가 샤워할 때 거울을 보며 운동한 부위를 확인하라는 조언을 받는다",
+   "ko": "은호가 샤워할 때 거울을 보며 그날 춘 춤을 복습하라는 말을 노아에게 늘 듣는다고 한다",
    "ja": {
     "summary": "ウノはノアから、シャワーの時に鏡を見ながらその日のダンスを復習するよう言われていると話す",
     "keywords": [
@@ -326,38 +326,38 @@
    "start": 1406,
    "ko": "노아와 밤비가 메리 플리스마스를 들은 주변 반응을 전한다",
    "ja": {
-    "summary": "ノアとバンビがMerry PLLItmasを聴いた周囲の反応を伝える",
+    "summary": "ノアとバンビがMerry PLLIstmasを聴いた周囲の反応を伝える",
     "keywords": [
-     "Merry PLLItmas",
+     "Merry PLLIstmas",
      "反応",
      "歌"
     ],
     "queries": [
-     "ノア Merry PLLItmas 反応",
+     "ノア Merry PLLIstmas 反応",
      "バンビ 歌 反応"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby share the reactions from people around them after listening to Merry PLLItmas",
+    "summary": "Noah and Bamby share the reactions from people around them after listening to Merry PLLIstmas",
     "keywords": [
-     "Merry PLLItmas",
+     "Merry PLLIstmas",
      "reaction",
      "song"
     ],
     "queries": [
-     "Noah Merry PLLItmas reaction",
+     "Noah Merry PLLIstmas reaction",
      "Bamby song reaction"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比轉達周圍人聽完Merry PLLItmas後的反應",
+    "summary": "諾亞和斑比轉達周圍人聽完Merry PLLIstmas後的反應",
     "keywords": [
-     "Merry PLLItmas",
+     "Merry PLLIstmas",
      "反應",
      "歌曲"
     ],
     "queries": [
-     "諾亞 Merry PLLItmas 反應",
+     "諾亞 Merry PLLIstmas 反應",
      "斑比 歌曲 反應"
     ]
    }
@@ -1324,7 +1324,7 @@
   },
   {
    "start": 5550,
-   "ko": "예준이 두 사람이 남예준을 떨어뜨리는 작전을 짠다",
+   "ko": "노아와 밤비가 예준을 떨어뜨리는 합동 작전을 짠다",
    "ja": {
     "summary": "ノアとバンビが、イェジュンを落とすための合同作戦を立てる",
     "keywords": [
