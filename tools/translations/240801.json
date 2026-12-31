@@ -916,7 +916,7 @@
    "start": 2760,
    "ko": "게임 대기가 길어지자 예준이 점프 공간의 팬 닉네임을 부르며 손 흔들기, 박수 등 즉석 인터뷰를 진행한다",
    "ja": {
-    "summary": "待機時間が長引き、イェジュンがジャンプ空間のファンに手を振る・拍手するなどの即興インタビューを行う",
+    "summary": "ゲームの待ち時間が長引き、イェジュンがゲーム内の待機スペースにいるファンのニックネームを呼び、手を振ったり拍手したりしてもらう即興インタビューを行う",
     "keywords": [
      "インタビュー",
      "プチョヘンザップ",
@@ -929,7 +929,7 @@
     ]
    },
    "en": {
-    "summary": "As the wait drags on, Yejun holds impromptu interviews with fans in the jump space, asking them to wave and clap",
+    "summary": "As the game wait drags on, Yejun calls out fans’ usernames in the in-game waiting area and holds impromptu interviews, asking them to wave or clap",
     "keywords": [
      "interview",
      "put your hands up",
@@ -942,7 +942,7 @@
     ]
    },
    "tw": {
-    "summary": "等待時間變長，藝俊便在遊戲空間裡對粉絲進行即興採訪，請大家揮手或拍手",
+    "summary": "遊戲等待時間變長，藝俊便叫出遊戲等候區內粉絲的暱稱，即興採訪他們，請大家揮手或拍手",
     "keywords": [
      "採訪",
      "舉起手來",

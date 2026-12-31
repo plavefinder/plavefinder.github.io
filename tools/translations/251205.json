@@ -926,7 +926,7 @@
    "start": 2716,
    "ko": "노아가 AI 제미나이를 언급하자 하민이 실제 친구나 재미있는 아이로 착각해 폭소를 유발한다",
    "ja": {
-    "summary": "ノアがAIのGeminiに言及すると、ハミンが実在の友達や「面白い子」だと勘違いして爆笑を誘う",
+    "summary": "ノアがAIのGeminiに触れると、ハミンは友達の名前か、韓国語で響きの似た「面白い子」だと勘違いし、爆笑を誘う",
     "keywords": [
      "Gemini",
      "AI",
@@ -939,7 +939,7 @@
     ]
    },
    "en": {
-    "summary": "When Noah mentions AI Gemini, Hamin mistakes it for a real friend or a “funny kid,” sparking laughter",
+    "summary": "When Noah mentions the AI Gemini, Hamin thinks it’s a friend or “a funny kid” because of the similar Korean sounds, making everyone laugh",
     "keywords": [
      "Gemini",
      "AI",
@@ -952,7 +952,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞提到AI工具Gemini，河玟誤以為是現實朋友或「有趣的小孩」引發爆笑",
+    "summary": "諾亞提到AI Gemini，河玟卻因韓文發音相近，誤以為是朋友或「有趣的孩子」，逗得大家大笑",
     "keywords": [
      "Gemini",
      "AI",

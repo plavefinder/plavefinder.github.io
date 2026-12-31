@@ -47,9 +47,9 @@
   },
   {
    "start": 204,
-   "ko": "예준이 자신을 댄스 가수라고 소개하자 하민이 웃음을 참으려다 재채기한 거라고 해명한다",
+   "ko": "예준이 자신을 댄스 가수라고 소개하자 하민이 웃음을 참느라 웃은 게 아니라 재채기한 거라고 해명한다",
    "ja": {
-    "summary": "イェジュンが自分をダンス歌手だと紹介すると、ハミンが笑いをこらえようとしてくしゃみが出たのだと弁明する",
+    "summary": "イェジュンが自分をダンス歌手だと紹介すると、ハミンが笑いをこらえながら、笑ったのではなくくしゃみが出ただけだと弁明する",
     "keywords": [
      "ダンス歌手",
      "くしゃみ",
@@ -62,7 +62,7 @@
     ]
    },
    "en": {
-    "summary": "When Yejun introduces himself as a dance singer, Hamin explains that he sneezed rather than trying to hold back laughter",
+    "summary": "When Yejun introduces himself as a dance singer, Hamin holds back his laughter and insists he only sneezed",
     "keywords": [
      "dance singer",
      "sneeze",
@@ -75,7 +75,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊介紹自己是唱跳歌手後，河玟辯解說是為了忍笑結果不小心打噴嚏",
+    "summary": "藝俊介紹自己是唱跳歌手後，河玟忍著笑，辯解說自己不是在笑，只是打了噴嚏",
     "keywords": [
      "唱跳歌手",
      "打噴嚏",

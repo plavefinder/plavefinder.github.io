@@ -369,7 +369,9 @@ def cats(V, ep):
     row = lambda vi, e: [vi, e[0], times(V[vi])[e[2]], sum(1 << who.index(m) for m in e[5] if m in who), e[3]]
     if 'start' in book:      # 입덕 추천: 적어 둔 순서대로
         have = {(V[vi]['date'][2:].replace('-', ''), e[0]): (vi, e) for vi, e, _ in rows}
-        out['cat-start.json'] = dump([row(*have[d, t]) for d, t in book['start']['picks'] if (d, t) in have])
+        only = book['start'].get('only', {})      # 이 모음에서만 멤버 표시를 바꿀 장면
+        rows1 = [(row(*have[d, t]), only.get(f'{d}:{t}')) for d, t in book['start']['picks'] if (d, t) in have]
+        out['cat-start.json'] = dump([r if w is None else [*r[:3], sum(1 << who.index(m) for m in w), r[4]] for r, w in rows1])
     if 'any' in book:        # 아무 장면: 어느 모음에도 없는 장면. 방송 번호로 고르게 나눈 파일 하나만 받는다
         part = [[] for _ in range(ANY)]
         for vi, e, _ in rows:

@@ -393,7 +393,7 @@
    "start": 1204,
    "ko": "노아가 뉴플리를 위해 감이 없다는 뜻의 홍시 밈이 어떻게 만들어졌는지 설명한다",
    "ja": {
-    "summary": "ノアが新規PLLIのために、「センスがない」という意味の熟柿ミームの由来を説明する",
+    "summary": "ノアが新規PLLIに「ホンシ（熟した柿）」ミームの由来を説明する。韓国語の「カム」は柿と勘の両方を意味し、「勘がない」とかけている",
     "keywords": [
      "熟柿",
      "新規PLLI",
@@ -406,7 +406,7 @@
     ]
    },
    "en": {
-    "summary": "Noah explains to new PLLI how the “hongsi” (persimmon) meme meaning clueless originated",
+    "summary": "Noah explains the “hongsi” (ripe persimmon) meme to new fans: gam means both persimmon and sense in Korean, so “no gam” means having no sense",
     "keywords": [
      "hongsi",
      "new PLLI",
@@ -419,7 +419,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞向新粉解釋代表「沒眼色、沒sense」的紅柿迷因是怎麼來的",
+    "summary": "諾亞向新PLLI解釋「hongsi（熟柿）」迷因的由來：韓文的「gam」既指柿子也指直覺，和「沒有直覺」玩雙關",
     "keywords": [
      "紅柿",
      "新粉",
@@ -1430,7 +1430,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞詳細示範不會折到腰的深蹲與弓箭步髖鉸鏈動作",
+    "summary": "諾亞詳細示範深蹲與弓箭步的髖鉸鏈動作（從髖部彎曲），避免腰部過度後仰",
     "keywords": [
      "深蹲",
      "弓箭步",

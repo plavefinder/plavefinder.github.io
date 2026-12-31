@@ -1207,7 +1207,7 @@
    "start": 3790,
    "ko": "하민이 태권도 대신 태검도로 칼싸움 게임을 하고 왼손만으로 이긴다",
    "ja": {
-    "summary": "ハミンがテコンドーの代わりに「テ剣道」で剣術ゲームをし、左手だけで勝つ",
+    "summary": "ハミンがテコンドーならぬテゴムド（剣道をかけた造語）で剣の対戦ゲームをし、左手だけで勝つ",
     "keywords": [
      "剣術",
      "テ剣道",
@@ -1220,7 +1220,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin plays a sword-fighting game using “taegumdo” instead of taekwondo and wins left-handed",
+    "summary": "Hamin plays a sword-fighting game using “taegumdo” (a sword-themed pun on taekwondo) and wins with just his left hand",
     "keywords": [
      "sword fight",
      "taegumdo",

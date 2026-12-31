@@ -1401,7 +1401,7 @@
    "start": 5153,
    "ko": "파워J 예준과 파워P 은호가 서로의 계획성과 추진력을 칭찬하며 예준이 타이트한 일정에 미안함과 고마움을 전한다",
    "ja": {
-    "summary": "パワーJのイェジュンとパワーPのウノがお互いの計画性と推進力を褒め、イェジュンが過密日程への感謝と謝罪を伝える",
+    "summary": "計画派（MBTIのJ）のイェジュンと柔軟派（P）のウノが互いの計画性と行動力を褒め、イェジュンがタイトな日程への謝罪と感謝を伝える",
     "keywords": [
      "パワーJ",
      "パワーP",
@@ -1414,7 +1414,7 @@
     ]
    },
    "en": {
-    "summary": "Extreme J Yejun and extreme P Eunho praise each other’s planning and drive, while Yejun apologizes for the tight schedule and thanks him",
+    "summary": "Yejun, a strong planner (MBTI J), and Eunho, a spontaneous type (P), praise each other’s planning and drive. Yejun apologizes for the tight schedule and thanks him",
     "keywords": [
      "MBTI J",
      "MBTI P",
@@ -1427,7 +1427,7 @@
     ]
    },
    "tw": {
-    "summary": "極度J人藝俊和極度P人銀虎稱讚彼此的計畫性與執行力，藝俊也對緊湊行程表達歉意與感謝",
+    "summary": "偏好計畫的藝俊（MBTI的J型）和隨性派銀虎（P型）稱讚彼此的計畫性與行動力，藝俊也對緊湊行程表達歉意和感謝",
     "keywords": [
      "極度J",
      "極度P",
