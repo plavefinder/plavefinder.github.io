@@ -11,7 +11,7 @@
   ],
   [
    "const CAT = { ask: '이런 장면은 어때요?', home: '‹ 메인화면', all: '전체', next: '다른 장면', none: '여기에 맞는 장면이 없어요', say: '앞뒤 대화', shut: '접기', wait: '여는 중…', fail: '받지 못했어요. 다시 누르기', n: '개', member: '멤버', short: {} };",
-   "const CAT = { ask: 'How about these moments?', home: '‹ Home', all: 'All', next: 'Show others', none: 'No moments match', say: 'Show context', shut: 'Hide', wait: 'Loading…', fail: 'Couldn’t load. Tap to retry', n: '', member: 'Member', short: { song: 'Music', behind: 'Behind', any: 'Discover' } };"
+   "const CAT = { ask: 'How about these moments?', home: '‹ Home', all: 'All', next: 'Show others', none: 'No moments match', say: 'Show context', shut: 'Hide', wait: 'Loading…', fail: 'Couldn’t load. Tap to retry', n: '', member: 'Member', short: { song: 'Music', behind: 'Behind', any: 'Discover', start: 'For new PLLI' } };"
   ],
   [
    "<html lang=\"ko\"><head>",
@@ -94,7 +94,7 @@
    ">Story<"
   ],
   [
-   "placeholder=\"유튜브 라이브에서 찾고 싶은 키워드\" aria-label=\"찾을 단어\"",
+   "placeholder=\"유튜브 라이브에서 찾고 싶은 키워드 입력\" aria-label=\"찾을 단어\"",
    "placeholder=\"Enter any keywords you remember\" aria-label=\"Keywords to search\""
   ],
   [
@@ -334,7 +334,7 @@
    "k, k"
   ],
   [
-   "(wide.matches ? '' : '플레이브 ') + '유튜브 라이브에서 찾고 싶은 키워드'",
+   "(wide.matches ? '유튜브 라이브에서 찾고 싶은 키워드 입력' : '플레이브 유튜브 라이브에서 키워드 검색')",
    "(wide.matches ? 'Enter any keywords you remember' : 'Search PLAVE livestreams')"
   ],
   [
