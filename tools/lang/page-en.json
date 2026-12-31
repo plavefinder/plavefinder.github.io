@@ -2,8 +2,8 @@
  "설명": "영어 화면 문구. text는 [index.html의 한국어, 번역], page는 검색에 쓰는 말",
  "text": [
   [
-   "<li>추천 장면과 키워드 및 장면 설명은 AI가 자막을 분석한 내용으로, 오류가 있을 수 있습니다.</li>",
-   "<li>Suggested moments, keywords and scene descriptions were created by AI from the subtitles and may contain errors.</li>"
+   "<details><summary>이용 방법 및 안내사항</summary>\n<h4>검색하기</h4><ul>\n<li>멤버 이름과 기억나는 단어를 함께 넣어 보세요. 순서와 띄어쓰기는 상관없습니다.</li>\n<li>‘20초 이내’는 검색어가 서로 다른 대사에서 20초 이내에 나온 장면입니다.</li>\n<li>검색 결과에서 ‘은호 이야기’는 은호가 중심인 장면, ‘은호’는 은호가 말한 장면입니다.</li>\n</ul>\n<h4>장면 둘러보기</h4><ul>\n<li>추천 장면은 멤버와 연도로 골라 볼 수 있습니다.</li>\n<li>숨은 장면은 무작위로 하나씩 나옵니다.</li>\n<li>재생 시간을 누르면 유튜브에서 그 장면 2초 전부터 재생됩니다.</li>\n</ul>\n<h4>장면 저장하기</h4><ul>\n<li>☆을 누르면 저장됩니다. 저장한 장면은 첫 화면에서 자막을 보거나 영상 링크와 함께 복사할 수 있습니다.</li>\n<li>검색창을 누르면 최근 검색어를 보거나 지울 수 있습니다.</li>\n<li>저장한 장면과 최근 검색어는 지금 쓰는 브라우저에만 남으며, 사이트 데이터를 지우면 사라집니다.</li>\n</ul>\n</details>\n<p class=\"care\">자막은 PLAVE LiveCap에서 제공한 원본 그대로 표시합니다.<br>AI 기반 추천과 장면 설명, 검색 결과, 화자 추정에는 오류가 있을 수 있습니다.</p>",
+   "<details><summary>How to use</summary>\n<h4>Search</h4><ul>\n<li>Try a member’s name with keywords you remember, in any order. You can also search in Korean.</li>\n<li>“Within 20s” means your keywords come up in separate lines within 20 seconds.</li>\n<li>In the results, “About Eunho” shows scenes about Eunho, and “Eunho” shows scenes where he speaks.</li>\n</ul>\n<h4>Explore</h4><ul>\n<li>Filter suggested moments by member or year.</li>\n<li>Discover hidden moments one at a time, at random.</li>\n<li>Select a timestamp to watch on YouTube from 2 seconds before the scene.</li>\n<li>Select “Show Korean” to see the original Korean subtitles too.</li>\n</ul>\n<h4>Save</h4><ul>\n<li>Select ☆ to save a scene. On the home page, you can view its subtitles or copy your saved scenes with video links.</li>\n<li>Select the search box to view or clear recent searches.</li>\n<li>Saved scenes and recent searches stay in your current browser only and are lost if you clear site data.</li>\n</ul>\n</details>\n<p class=\"care\">Korean and English subtitles are shown as provided by PLAVE LiveCap.<br>AI-based suggestions and scene descriptions, translations, search results and speaker labels may contain errors.</p>"
   ],
   [
    "<p class=\"since\">Since 2026. 자막과 영상 등 PLAVE 콘텐츠의 모든 권리는 VLAST에 있습니다.</p>",
@@ -148,30 +148,6 @@
   [
    "hidden>영상 더 보기<",
    "hidden>Show more videos<"
-  ],
-  [
-   "<summary>검색 방법 및 안내사항</summary>",
-   "<summary>Search tips &amp; notes</summary>"
-  ],
-  [
-   "단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.</li>\n<li>‘20초 이내’는 검색한 키워드가 서로 다른 대사에서 20초 이내에 등장하는 장면이에요.",
-   "Enter multiple keywords in any order to find scenes where they appear together.</li>\n<li>“Within 20s” means your keywords come up in separate lines within 20 seconds."
-  ],
-  [
-   "검색 결과에서 ‘은호 이야기’를 고르면 은호가 주인공인 장면만, ‘은호’를 고르면 은호가 말한 것으로 확인되는 대사만 나옵니다.",
-   "Filter results by member.<br>· “About Eunho”: scenes about Eunho<br>· “Eunho”: scenes where Eunho speaks"
-  ],
-  [
-   "띄어쓰기나 대소문자는 구분하지 않습니다.",
-   "Searches are case-insensitive. Related word forms, such as “dance” and “dancing,” are also matched.</li>\n<li>You can also search in Korean."
-  ],
-  [
-   "시간을 누르면 그 장면 2초 전부터 재생됩니다.",
-   "Select a timestamp to start playback 2 seconds before the scene.</li>\n<li>Select “Show Korean” to see the original Korean subtitles alongside the English translation."
-  ],
-  [
-   "별을 누르면 장면이 저장되고 첫 화면에 모입니다. <br class=\"mo\">저장한 장면에서 ‘펼치기’를 누르면 자막도 볼 수 있습니다.<br>지금 쓰는 브라우저에만 저장됩니다.",
-   "Select ☆ to save a scene. Saved scenes appear on the home page. <br class=\"mo\">Select “Open” to view the subtitles, then “Show Korean” to see the original Korean.<br>Saved scenes are stored only in your current browser."
   ],
   [
    "PLLI가 만든 비공식 사이트입니다.<br>자막 출처:",
@@ -320,14 +296,6 @@
   [
    "영상 ${V.length}개`;",
    "${V.length} videos`;"
-  ],
-  [
-   "'자막은 PLAVE LiveCap에서 제공한 원본 그대로 표시합니다. '",
-   "'Subtitles are shown exactly as provided by PLAVE LiveCap. '"
-  ],
-  [
-   "'검색 결과와 화자 추정에 오류가 있을 수 있습니다.'",
-   "'Translations, search results and speaker labels may contain errors.'"
   ],
   [
    "k + '년', k",

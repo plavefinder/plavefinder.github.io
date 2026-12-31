@@ -105,7 +105,7 @@ summary{cursor:pointer;color:var(--link);min-height:44px;padding-top:10px}detail
 .hit .say{margin:0;min-height:36px;padding:0;color:var(--link)}.hit+.say{margin-top:4px}
 @media(max-width:480px){.logo{font-size:19px;white-space:nowrap}.top span{font-size:13px}.card{padding:14px 13px}.ttl p span{margin:0}.play{min-height:44px}}
 #q:placeholder-shown{padding-right:10px!important}
-footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{margin-bottom:6px}footer .end{margin-top:14px;line-height:1.8}footer a{color:var(--link)}details[open]{padding-bottom:10px}
+footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{margin-bottom:6px}footer h4{margin:14px 0 6px;font-size:14px;color:var(--ink)}footer .care{margin:12px 0 0;line-height:1.7}footer .end{margin-top:14px;line-height:1.8}footer a{color:var(--link)}details[open]{padding-bottom:10px}
 .top h1{margin:0;font-size:inherit}.logo{color:inherit;text-decoration:none;min-height:44px;margin:-7px 0;border-radius:10px}
 @media(min-width:760px){#home button{padding:0 12px}}
 @media(min-width:760px){.mo{display:none}}
@@ -130,16 +130,24 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 <button id="main" class="back" type="button" hidden></button><div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="연도"><option value="">전체 연도</option></select><select id="who" aria-label="멤버"><option value="">모든 멤버</option><optgroup label="누구 이야기인지"><option value="이야기-예준">예준 이야기</option><option value="이야기-노아">노아 이야기</option><option value="이야기-밤비">밤비 이야기</option><option value="이야기-은호">은호 이야기</option><option value="이야기-하민">하민 이야기</option></optgroup><optgroup label="누가 말했는지"><option value="1">예준</option><option value="2">노아</option><option value="3">밤비</option><option value="4">은호</option><option value="5">하민</option></optgroup></select><select id="sort" aria-label="정렬"><option value="auto">관련도순</option><option value="new">최신순</option><option value="old">오래된순</option><option value="many">많이 나온 순</option></select></div></div>
 <div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="최근 검색어, 추천 키워드 에피소드, 저장한 장면" hidden></section><button id="more" hidden>영상 더 보기</button>
 </main>
-<footer><p id="foot"></p>
-<details><summary>검색 방법 및 안내사항</summary><ul>
-<li>단어를 여러 개 넣으면 순서에 상관없이 같이 나온 장면을 찾습니다.</li>
-<li>‘20초 이내’는 검색한 키워드가 서로 다른 대사에서 20초 이내에 등장하는 장면이에요.</li>
-<li>검색 결과에서 ‘은호 이야기’를 고르면 은호가 주인공인 장면만, ‘은호’를 고르면 은호가 말한 것으로 확인되는 대사만 나옵니다.</li>
-<li>띄어쓰기나 대소문자는 구분하지 않습니다.</li>
-<li>시간을 누르면 그 장면 2초 전부터 재생됩니다.</li>
-<li>별을 누르면 장면이 저장되고 첫 화면에 모입니다. <br class="mo">저장한 장면에서 ‘펼치기’를 누르면 자막도 볼 수 있습니다.<br>지금 쓰는 브라우저에만 저장됩니다.</li>
-<li>추천 장면과 키워드 및 장면 설명은 AI가 자막을 분석한 내용으로, 오류가 있을 수 있습니다.</li>
-</ul></details>
+<footer><details><summary>이용 방법 및 안내사항</summary>
+<h4>검색하기</h4><ul>
+<li>멤버 이름과 기억나는 단어를 함께 넣어 보세요. 순서와 띄어쓰기는 상관없습니다.</li>
+<li>‘20초 이내’는 검색어가 서로 다른 대사에서 20초 이내에 나온 장면입니다.</li>
+<li>검색 결과에서 ‘은호 이야기’는 은호가 중심인 장면, ‘은호’는 은호가 말한 장면입니다.</li>
+</ul>
+<h4>장면 둘러보기</h4><ul>
+<li>추천 장면은 멤버와 연도로 골라 볼 수 있습니다.</li>
+<li>숨은 장면은 무작위로 하나씩 나옵니다.</li>
+<li>재생 시간을 누르면 유튜브에서 그 장면 2초 전부터 재생됩니다.</li>
+</ul>
+<h4>장면 저장하기</h4><ul>
+<li>☆을 누르면 저장됩니다. 저장한 장면은 첫 화면에서 자막을 보거나 영상 링크와 함께 복사할 수 있습니다.</li>
+<li>검색창을 누르면 최근 검색어를 보거나 지울 수 있습니다.</li>
+<li>저장한 장면과 최근 검색어는 지금 쓰는 브라우저에만 남으며, 사이트 데이터를 지우면 사라집니다.</li>
+</ul>
+</details>
+<p class="care">자막은 PLAVE LiveCap에서 제공한 원본 그대로 표시합니다.<br>AI 기반 추천과 장면 설명, 검색 결과, 화자 추정에는 오류가 있을 수 있습니다.</p>
 <p class="end">PLLI가 만든 비공식 사이트입니다.<br>자막 출처: <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>제보·의견: <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p><p class="since">Since 2026. 자막과 영상 등 PLAVE 콘텐츠의 모든 권리는 VLAST에 있습니다.</p></footer>
 </div>
 <script>
@@ -868,7 +876,6 @@ async function load() {
   const pile = l => { let from = 0; return l.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; }); }; FILES = pile(M.files);
   if (JA) { FS[L] = FILES; FS.ko = pile(M.ko.files); ready = RS[L]; setTerms(M.terms); }
   $('info').textContent = `영상 ${V.length}개`;
-  $('foot').replaceChildren('자막은 PLAVE LiveCap에서 제공한 원본 그대로 표시합니다. ', el('br', 'mo'), '검색 결과와 화자 추정에 오류가 있을 수 있습니다.');
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '년', k));
   cat = history.state?.cat || null; search(); tidy();
 }
