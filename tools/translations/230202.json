@@ -598,11 +598,13 @@
     "keywords": [
      "チャパゲティ",
      "1.5袋",
-     "ラーメン対決"
+     "ラーメン対決",
+     "ごま油"
     ],
     "queries": [
      "ハミン チャパゲティ",
-     "ハミン 1.5袋"
+     "ハミン 1.5袋",
+     "ハミン ごま油"
     ]
    },
    "en": {
@@ -610,11 +612,13 @@
     "keywords": [
      "1.5 packs",
      "Chapagetti",
-     "ramen tournament"
+     "ramen tournament",
+     "sesame oil"
     ],
     "queries": [
      "Hamin 1.5 packs",
-     "Hamin Chapagetti"
+     "Hamin Chapagetti",
+     "Hamin Chapagetti sesame oil"
     ]
    },
    "tw": {
@@ -623,11 +627,13 @@
      "炸醬麵",
      "一包半",
      "泡麵世界盃",
-     "Chapagetti"
+     "Chapagetti",
+     "麻油"
     ],
     "queries": [
      "河玟 炸醬麵",
-     "河玟 一包半"
+     "河玟 一包半",
+     "河玟 炸醬麵 麻油"
     ]
    }
   },
@@ -2188,7 +2194,7 @@
    "start": 5526,
    "ko": "하민이 세상에서 가장 가난한 왕의 정답으로 최저임금을 공개한다",
    "ja": {
-    "summary": "ハミン、最も貧しい王の答えは韓国語で王と賃金をかけた最低賃金",
+    "summary": "ハミン、「世界一貧しい王」というなぞなぞの答えを最低賃金と発表。韓国語の「イムグム」が王と賃金の両方を意味するダジャレ",
     "keywords": [
      "王",
      "最低賃金",
@@ -2201,7 +2207,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin reveals the poorest king is “minimum wage,” a Korean pun on king and wages",
+    "summary": "Hamin gives “minimum wage” as the answer to the poorest king riddle, playing on the Korean homonym imgeum, meaning both king and wage",
     "keywords": [
      "king",
      "minimum wage",
@@ -2214,7 +2220,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟最窮的國王是最低工資，利用韓文國王與工資同音",
+    "summary": "河玟公布「世界上最窮的國王」的答案是最低工資，因為韓文 imgeum 同時可指國王和工資",
     "keywords": [
      "國王",
      "最低工資",

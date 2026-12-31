@@ -109,8 +109,7 @@
     "keywords": [
      "wolf hat",
      "clam",
-     "gift",
-     "joke"
+     "gift"
     ],
     "queries": [
      "Eunho wolf hat",
@@ -316,7 +315,6 @@
     "summary": "Eunho asks Bamby to let him speak casually all live, accept all his jokes, and avoid sighing at him",
     "keywords": [
      "casual speech",
-     "jokes",
      "reaction"
     ],
     "queries": [
@@ -383,40 +381,37 @@
    "ja": {
     "summary": "ウノがイェジュン、ノア、バンビのモノマネをし、バンビに似ていると認めるよう迫る",
     "keywords": [
-     "モノマネ",
-     "イェジュン",
-     "ノア",
-     "バンビ"
+     "モノマネ"
     ],
     "queries": [
      "ウノ メンバー モノマネ",
-     "ウノ バンビ モノマネ"
+     "ウノ バンビ モノマネ",
+     "ウノ イェジュン モノマネ",
+     "ウノ ノア モノマネ"
     ]
    },
    "en": {
     "summary": "Eunho does impressions of Yejun, Noah, and Bamby, pressing Bamby to admit how spot-on it is",
     "keywords": [
-     "impressions",
-     "Yejun",
-     "Noah",
-     "Bamby"
+     "impressions"
     ],
     "queries": [
      "Eunho member impressions",
-     "Eunho Bamby impression"
+     "Eunho Bamby impression",
+     "Eunho Yejun impression",
+     "Eunho Noah impression"
     ]
    },
    "tw": {
     "summary": "銀虎模仿藝俊、諾亞跟斑比，逼斑比承認真的很像",
     "keywords": [
-     "模仿",
-     "藝俊",
-     "諾亞",
-     "斑比"
+     "模仿"
     ],
     "queries": [
      "銀虎 成員 模仿",
-     "銀虎 斑比 模仿"
+     "銀虎 斑比 模仿",
+     "銀虎 模仿藝俊",
+     "銀虎 模仿諾亞"
     ]
    }
   },
@@ -727,8 +722,7 @@
     "summary": "Hamin jokes he is inside the cake and tries to clock out, only to be teased about clocking out without clocking in",
     "keywords": [
      "cake",
-     "clock out",
-     "joke"
+     "clock out"
     ],
     "queries": [
      "Hamin inside cake",
@@ -1349,8 +1343,7 @@
     "summary": "Bamby fails his Do Eunho acrostic poem with “horororo,” claiming it is just the sound he makes when he feels happy",
     "keywords": [
      "acrostic poem",
-     "horororo",
-     "joke"
+     "horororo"
     ],
     "queries": [
      "Bamby Eunho poem",

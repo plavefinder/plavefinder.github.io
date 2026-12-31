@@ -179,8 +179,7 @@
     "keywords": [
      "テキサス",
      "ニンニクフレーク",
-     "少しずつ",
-     "バンビ"
+     "少しずつ"
     ],
     "queries": [
      "イェジュン テキサス レシピ",
@@ -192,8 +191,7 @@
     "keywords": [
      "Texas",
      "garlic flakes",
-     "bit by bit",
-     "Bamby"
+     "bit by bit"
     ],
     "queries": [
      "Yejun Texas recipe",
@@ -205,8 +203,7 @@
     "keywords": [
      "Texas",
      "蒜片",
-     "一點一點",
-     "斑比"
+     "一點一點"
     ],
     "queries": [
      "藝俊 Texas 食譜",
@@ -263,7 +260,6 @@
    "ja": {
     "summary": "イェジュンが配信開始からまだ30分経っていないので、ノアの時差ならリアタイ視聴だと言う",
     "keywords": [
-     "ノア",
      "時差",
      "リアタイ",
      "配信"
@@ -276,7 +272,6 @@
    "en": {
     "summary": "Yejun says it has not even been 30 minutes yet, so in Noah’s time zone he caught the stream right on time",
     "keywords": [
-     "Noah",
      "time zone",
      "live watch",
      "stream"
@@ -289,7 +284,6 @@
    "tw": {
     "summary": "藝俊說直播才開始不到30分鐘，照諾亞時差算算是準時收看首播",
     "keywords": [
-     "諾亞",
      "時差",
      "首播",
      "直播"
@@ -387,7 +381,6 @@
     "summary": "イェジュンがノバムウンハラジオでバンビが見せた悲しい愛嬌を映像で確認しながら真似する",
     "keywords": [
      "愛嬌",
-     "バンビ",
      "悲しい愛嬌",
      "ノバムウンハ"
     ],
@@ -400,7 +393,6 @@
     "summary": "Yejun watches Bamby’s sad aegyo demonstration from the radio show and copies it",
     "keywords": [
      "aegyo",
-     "Bamby",
      "sad aegyo",
      "radio"
     ],
@@ -413,7 +405,6 @@
     "summary": "藝俊一邊看斑比在廣播示範的悲傷撒嬌影片，一邊照著模仿",
     "keywords": [
      "撒嬌",
-     "斑比",
      "悲傷撒嬌",
      "廣播"
     ],
@@ -430,7 +421,6 @@
     "summary": "イェジュンがノアの『サム、マイウェイ』風愛嬌を見て、ふと我に返りそうになるのを我慢してやり切る",
     "keywords": [
      "愛嬌",
-     "ノア",
      "サムマイウェイ",
      "ふと我に返る"
     ],
@@ -443,7 +433,6 @@
     "summary": "Yejun watches Noah’s Fight for My Way aegyo and fights off a reality check to finish doing it",
     "keywords": [
      "aegyo",
-     "Noah",
      "Fight for My Way",
      "reality check"
     ],
@@ -456,7 +445,6 @@
     "summary": "藝俊看完諾亞的《三流之路》撒嬌，強忍住現實衝擊還是硬著頭皮做完",
     "keywords": [
      "撒嬌",
-     "諾亞",
      "三流之路",
      "現實衝擊"
     ],
@@ -473,7 +461,6 @@
     "summary": "イェジュンがハミンの怒った南川洞方言の愛嬌を見て、警察署のコント仕立てで真似する",
     "keywords": [
      "愛嬌",
-     "ハミン",
      "南川洞",
      "方言"
     ],
@@ -486,7 +473,6 @@
     "summary": "Yejun watches Hamin’s angry Namcheon-dong dialect aegyo and copies it as a police station skit",
     "keywords": [
      "aegyo",
-     "Hamin",
      "Namcheon-dong",
      "dialect"
     ],
@@ -499,7 +485,6 @@
     "summary": "藝俊看完河玟生氣的南川洞方言撒嬌，用警察局情境劇的方式模仿",
     "keywords": [
      "撒嬌",
-     "河玟",
      "南川洞",
      "方言"
     ],
@@ -516,7 +501,6 @@
     "summary": "イェジュンがウノの「胃が空いてラーメン4袋食べたい」という愛嬌を振り付けまで学んで真似する",
     "keywords": [
      "愛嬌",
-     "ウノ",
      "ラーメン",
      "胃"
     ],
@@ -529,7 +513,6 @@
     "summary": "Yejun copies Eunho’s “stomach is empty so I want four packs of ramen” aegyo, including the choreography",
     "keywords": [
      "aegyo",
-     "Eunho",
      "ramen",
      "stomach"
     ],
@@ -542,7 +525,6 @@
     "summary": "藝俊連舞蹈都學起來，模仿銀虎的「胃空了想吃四包泡麵」撒嬌",
     "keywords": [
      "撒嬌",
-     "銀虎",
      "泡麵",
      "胃"
     ],
@@ -560,8 +542,7 @@
     "keywords": [
      "愛嬌",
      "南川洞",
-     "再挑戦",
-     "ハミン"
+     "再挑戦"
     ],
     "queries": [
      "イェジュン 南川洞 愛嬌 再挑戦",
@@ -573,8 +554,7 @@
     "keywords": [
      "aegyo",
      "Namcheon-dong",
-     "retry",
-     "Hamin"
+     "retry"
     ],
     "queries": [
      "Yejun dialect aegyo retry",
@@ -586,8 +566,7 @@
     "keywords": [
      "撒嬌",
      "南川洞",
-     "再次挑戰",
-     "河玟"
+     "再次挑戰"
     ],
     "queries": [
      "藝俊 南川洞 撒嬌 重試",
@@ -603,8 +582,7 @@
     "keywords": [
      "テキサス",
      "クッパ",
-     "バカル",
-     "バンビ"
+     "バカル"
     ],
     "queries": [
      "イェジュン クッパ テキサス",
@@ -616,8 +594,7 @@
     "keywords": [
      "Texas",
      "gukbap",
-     "bakal",
-     "Bamby"
+     "bakal"
     ],
     "queries": [
      "Yejun gukbap vs Texas",
@@ -629,8 +606,7 @@
     "keywords": [
      "Texas",
      "湯飯",
-     "Bakal",
-     "斑比"
+     "Bakal"
     ],
     "queries": [
      "藝俊 湯飯 Texas",
@@ -684,7 +660,6 @@
    "ja": {
     "summary": "バンビがサプライズ登場し、魚介類とウサギ頭・クジラ尾の動物が描かれた手作りケーキを渡す",
     "keywords": [
-     "バンビ",
      "誕生日ケーキ",
      "海外通販",
      "海鮮"
@@ -697,7 +672,6 @@
    "en": {
     "summary": "Bamby makes a surprise appearance with a handmade cake decorated with seafood and a rabbit-headed whale creature",
     "keywords": [
-     "Bamby",
      "birthday cake",
      "overseas shipping",
      "seafood"
@@ -710,7 +684,6 @@
    "tw": {
     "summary": "斑比驚喜登場，送上畫有海鮮以及兔頭鯨魚尾動物的手作蛋糕",
     "keywords": [
-     "斑比",
      "生日蛋糕",
      "海淘",
      "海鮮"
@@ -772,8 +745,7 @@
     "keywords": [
      "冷イェジュン",
      "顎ライン",
-     "ロングコート",
-     "バンビ"
+     "ロングコート"
     ],
     "queries": [
      "イェジュン 冷イェジュン 顎ライン",
@@ -785,8 +757,7 @@
     "keywords": [
      "cold Yejun",
      "jawline",
-     "long coat",
-     "Bamby"
+     "long coat"
     ],
     "queries": [
      "Yejun sharp jawline",
@@ -798,8 +769,7 @@
     "keywords": [
      "冷藝俊",
      "下顎線",
-     "長大衣",
-     "斑比"
+     "長大衣"
     ],
     "queries": [
      "藝俊 冷藝俊 下顎線",
@@ -815,7 +785,6 @@
     "keywords": [
      "冷イェジュン",
      "テキサス",
-     "バンビ",
      "誕生日プレゼント"
     ],
     "queries": [
@@ -828,7 +797,6 @@
     "keywords": [
      "cold Yejun",
      "Texas",
-     "Bamby",
      "birthday gift"
     ],
     "queries": [
@@ -841,7 +809,6 @@
     "keywords": [
      "冷藝俊",
      "Texas",
-     "斑比",
      "生日禮物"
     ],
     "queries": [
@@ -858,8 +825,7 @@
     "keywords": [
      "冷バンビ",
      "温バンビ",
-     "シボック",
-     "バンビ"
+     "シボック"
     ],
     "queries": [
      "イェジュン 冷バンビ 温バンビ",
@@ -871,8 +837,7 @@
     "keywords": [
      "cold Bamby",
      "warm Bamby",
-     "chic expression",
-     "Bamby"
+     "chic expression"
     ],
     "queries": [
      "Yejun cold vs warm Bamby",
@@ -884,8 +849,7 @@
     "keywords": [
      "冷斑比",
      "溫斑比",
-     "冷酷表情",
-     "斑比"
+     "冷酷表情"
     ],
     "queries": [
      "藝俊 冷斑比 溫斑比",
@@ -899,7 +863,6 @@
    "ja": {
     "summary": "ウノがバースデーソングを歌いながら登場し、イェジュンが泣かずに配信を頑張っているとからかう",
     "keywords": [
-     "ウノ",
      "誕生日祝い",
      "イルカ",
      "登場"
@@ -912,7 +875,6 @@
    "en": {
     "summary": "Eunho enters singing Happy Birthday and teases Yejun for doing the stream so well without crying",
     "keywords": [
-     "Eunho",
      "birthday song",
      "dolphin",
      "entrance"
@@ -925,7 +887,6 @@
    "tw": {
     "summary": "銀虎唱著生日快樂歌登場，調侃藝俊居然沒哭還很會直播",
     "keywords": [
-     "銀虎",
      "生日快樂",
      "海豚",
      "登場"
@@ -942,7 +903,6 @@
    "ja": {
     "summary": "ウノが1日に「ツーサックス」するイェジュンに驚き、「テキサス」にろうそくを立てて持ってこようとしたと話す",
     "keywords": [
-     "ウノ",
      "テキサス",
      "ツーサックス",
      "驚き"
@@ -955,7 +915,6 @@
    "en": {
     "summary": "Eunho is shocked that Yejun eats “Texas” twice a day and says he almost brought one with birthday candles on it",
     "keywords": [
-     "Eunho",
      "Texas",
      "two-xas",
      "shocked"
@@ -968,7 +927,6 @@
    "tw": {
     "summary": "銀虎對藝俊一天吃兩次「Texas」感到震驚，說差點要把蠟燭插在上面拿進來",
     "keywords": [
-     "銀虎",
      "Texas",
      "Two-xas",
      "震驚"
@@ -985,7 +943,6 @@
    "ja": {
     "summary": "ウノがイェジュンのラーメン4袋の愛嬌はディテールが足りないと言い、胃のウェーブを直接見せる",
     "keywords": [
-     "ウノ",
      "愛嬌",
      "胃ウェーブ",
      "手本"
@@ -998,7 +955,6 @@
    "en": {
     "summary": "Eunho says Yejun’s four-ramen aegyo lacks detail and demonstrates the stomach wave himself",
     "keywords": [
-     "Eunho",
      "aegyo",
      "stomach wave",
      "demo"
@@ -1011,7 +967,6 @@
    "tw": {
     "summary": "銀虎說藝俊的四包泡麵撒嬌不夠到位，親自示範胃部的波浪動作",
     "keywords": [
-     "銀虎",
      "撒嬌",
      "胃波浪",
      "示範"
@@ -1030,12 +985,12 @@
     "keywords": [
      "ラップ教室",
      "Pixel World",
-     "歌詞",
-     "ウノ"
+     "歌詞"
     ],
     "queries": [
      "イェジュン ラップ教室",
-     "イェジュン Pixel World 歌詞"
+     "イェジュン Pixel World 歌詞",
+     "ウノ ラップ教室 Pixel World"
     ]
    },
    "en": {
@@ -1043,12 +998,12 @@
     "keywords": [
      "rap class",
      "Pixel World",
-     "lyrics",
-     "Eunho"
+     "lyrics"
     ],
     "queries": [
      "Yejun rap class",
-     "Yejun Pixel World lyrics"
+     "Yejun Pixel World lyrics",
+     "Eunho Pixel World rap lesson"
     ]
    },
    "tw": {
@@ -1056,12 +1011,12 @@
     "keywords": [
      "饒舌課",
      "Pixel World",
-     "歌詞",
-     "銀虎"
+     "歌詞"
     ],
     "queries": [
      "藝俊 饒舌課",
-     "藝俊 Pixel World 歌詞"
+     "藝俊 Pixel World 歌詞",
+     "銀虎 Pixel World 饒舌課"
     ]
    }
   },
@@ -1116,8 +1071,7 @@
     "keywords": [
      "絶対音感",
      "ピアノ",
-     "Cシャープ",
-     "ウノ"
+     "Cシャープ"
     ],
     "queries": [
      "ウノ Cシャープ 絶対音感",
@@ -1129,8 +1083,7 @@
     "keywords": [
      "perfect pitch",
      "piano",
-     "C sharp",
-     "Eunho"
+     "C sharp"
     ],
     "queries": [
      "Eunho C sharp pitch",
@@ -1142,8 +1095,7 @@
     "keywords": [
      "絕對音感",
      "鋼琴",
-     "升C",
-     "銀虎"
+     "升C"
     ],
     "queries": [
      "銀虎 升C 絕對音感",
@@ -1159,8 +1111,7 @@
     "keywords": [
      "手本ラップ",
      "間の美学",
-     "リップクリーム",
-     "ウノ"
+     "リップクリーム"
     ],
     "queries": [
      "イェジュン Pixel World 手本",
@@ -1172,8 +1123,7 @@
     "keywords": [
      "rap demo",
      "beauty of pauses",
-     "lip balm",
-     "Eunho"
+     "lip balm"
     ],
     "queries": [
      "Yejun Pixel World demo",
@@ -1185,8 +1135,7 @@
     "keywords": [
      "示範饒舌",
      "停頓美學",
-     "護唇膏",
-     "銀虎"
+     "護唇膏"
     ],
     "queries": [
      "藝俊 Pixel World 示範",
@@ -1202,8 +1151,7 @@
     "keywords": [
      "Pixel World",
      "4行詩",
-     "豚カルグクス",
-     "ウノ"
+     "豚カルグクス"
     ],
     "queries": [
      "ウノ Pixel World 4行詩",
@@ -1215,8 +1163,7 @@
     "keywords": [
      "Pixel World",
      "acrostic poem",
-     "pork kalguksu",
-     "Eunho"
+     "pork kalguksu"
     ],
     "queries": [
      "Eunho Pixel World poem",
@@ -1228,8 +1175,7 @@
     "keywords": [
      "Pixel World",
      "四行詩",
-     "豬肉刀削麵",
-     "銀虎"
+     "豬肉刀削麵"
     ],
     "queries": [
      "銀虎 Pixel World 四行詩",
@@ -1243,7 +1189,6 @@
    "ja": {
     "summary": "ノアが登場し、3限目「ナム・イェジュンの家事イケメン生情報」の題名を聞いてなぜ誕生日に講義をするのか尋ねる",
     "keywords": [
-     "ノア",
      "生情報",
      "家事イケメン",
      "略語"
@@ -1256,7 +1201,6 @@
    "en": {
     "summary": "Noah appears, hears the third class topic on Yejun’s housekeeping tips, and asks why he is lecturing on his birthday",
     "keywords": [
-     "Noah",
      "life hacks",
      "housekeeping",
      "abbreviation"
@@ -1269,7 +1213,6 @@
    "tw": {
     "summary": "諾亞登場聽到第三堂課「南藝俊的居家暖男生活情報」，好奇為什麼生日要上課",
     "keywords": [
-     "諾亞",
      "生活情報",
      "居家暖男",
      "縮寫"
@@ -1288,8 +1231,7 @@
     "keywords": [
      "小分け",
      "冷凍室",
-     "密閉容器",
-     "ノア"
+     "密閉容器"
     ],
     "queries": [
      "イェジュン 冷凍室 小分け",
@@ -1301,8 +1243,7 @@
     "keywords": [
      "portioning",
      "freezer",
-     "airtight container",
-     "Noah"
+     "airtight container"
     ],
     "queries": [
      "Yejun freezer storage",
@@ -1314,8 +1255,7 @@
     "keywords": [
      "分裝",
      "冷凍庫",
-     "保鮮盒",
-     "諾亞"
+     "保鮮盒"
     ],
     "queries": [
      "藝俊 冷凍庫 分裝",
@@ -1331,8 +1271,7 @@
     "keywords": [
      "果物ナイフ",
      "掃除のコツ",
-     "ロボット掃除機",
-     "ノア"
+     "ロボット掃除機"
     ],
     "queries": [
      "イェジュン 果物ナイフ 韻",
@@ -1344,8 +1283,7 @@
     "keywords": [
      "fruit knife",
      "cleaning tip",
-     "robot vacuum",
-     "Noah"
+     "robot vacuum"
     ],
     "queries": [
      "Yejun knife tip",
@@ -1357,8 +1295,7 @@
     "keywords": [
      "水果刀",
      "打掃秘訣",
-     "掃地機器人",
-     "諾亞"
+     "掃地機器人"
     ],
     "queries": [
      "藝俊 水果刀 雙關",
@@ -1417,8 +1354,7 @@
     "keywords": [
      "シルビキムチ",
      "冷蔵庫",
-     "麗水",
-     "ノア"
+     "麗水"
     ],
     "queries": [
      "イェジュン ノア シルビキムチ",
@@ -1430,8 +1366,7 @@
     "keywords": [
      "silbi kimchi",
      "fridge",
-     "Yeosu",
-     "Noah"
+     "Yeosu"
     ],
     "queries": [
      "Yejun Noah silbi kimchi",
@@ -1443,8 +1378,7 @@
     "keywords": [
      "實秘泡菜",
      "冰箱",
-     "麗水",
-     "諾亞"
+     "麗水"
     ],
     "queries": [
      "藝俊 諾亞 實秘泡菜",
@@ -1460,8 +1394,7 @@
     "keywords": [
      "イメージ刷新",
      "水餃子帽",
-     "まとめ",
-     "ノア"
+     "まとめ"
     ],
     "queries": [
      "ノア イェジュン 講義 まとめ",
@@ -1473,8 +1406,7 @@
     "keywords": [
      "image refresh",
      "dumpling hat",
-     "recap",
-     "Noah"
+     "recap"
     ],
     "queries": [
      "Noah lecture recap",
@@ -1486,8 +1418,7 @@
     "keywords": [
      "形象刷新",
      "水餃帽",
-     "總結",
-     "諾亞"
+     "總結"
     ],
     "queries": [
      "諾亞 藝俊 講座 總結",
@@ -1501,7 +1432,6 @@
    "ja": {
     "summary": "ハミンが登場して残り2か月の自分の誕生日を宣伝し、4限目のダンスクラスを始める",
     "keywords": [
-     "ハミン",
      "誕生日宣伝",
      "ダンスクラス",
      "Pixel World"
@@ -1514,7 +1444,6 @@
    "en": {
     "summary": "Hamin appears, promotes his own birthday two months away, and starts the fourth class dance lesson",
     "keywords": [
-     "Hamin",
      "birthday promo",
      "dance class",
      "Pixel World"
@@ -1527,7 +1456,6 @@
    "tw": {
     "summary": "河玟登場宣傳自己再過兩個月的生日，隨後開始第四堂舞蹈課",
     "keywords": [
-     "河玟",
      "生日宣傳",
      "舞蹈課",
      "Pixel World"
@@ -1546,8 +1474,7 @@
     "keywords": [
      "振付",
      "Pixel World",
-     "高速回し",
-     "ハミン"
+     "高速回し"
     ],
     "queries": [
      "イェジュン ハミン Pixel World 振付",
@@ -1559,8 +1486,7 @@
     "keywords": [
      "choreography",
      "Pixel World",
-     "spin",
-     "Hamin"
+     "spin"
     ],
     "queries": [
      "Yejun Hamin Pixel World dance",
@@ -1572,8 +1498,7 @@
     "keywords": [
      "編舞",
      "Pixel World",
-     "雙轉",
-     "河玟"
+     "雙轉"
     ],
     "queries": [
      "藝俊 河玟 Pixel World 編舞",
@@ -1589,8 +1514,7 @@
     "keywords": [
      "振付",
      "オマージュ",
-     "今日明日明後日",
-     "ハミン"
+     "今日明日明後日"
     ],
     "queries": [
      "イェジュン オマージュ 振付",
@@ -1602,8 +1526,7 @@
     "keywords": [
      "choreography",
      "homage",
-     "days dance",
-     "Hamin"
+     "days dance"
     ],
     "queries": [
      "Yejun homage dance",
@@ -1615,8 +1538,7 @@
     "keywords": [
      "編舞",
      "致敬",
-     "今天明天後天",
-     "河玟"
+     "今天明天後天"
     ],
     "queries": [
      "藝俊 致敬 舞蹈",
@@ -1632,8 +1554,7 @@
     "keywords": [
      "Pixel World",
      "合同ダンス",
-     "家事",
-     "ハミン"
+     "家事"
     ],
     "queries": [
      "イェジュン ハミン 合同ダンス",
@@ -1645,8 +1566,7 @@
     "keywords": [
      "Pixel World",
      "duo dance",
-     "housekeeping",
-     "Hamin"
+     "housekeeping"
     ],
     "queries": [
      "Yejun Hamin duo dance",
@@ -1658,8 +1578,7 @@
     "keywords": [
      "Pixel World",
      "雙人舞",
-     "不會做家事",
-     "河玟"
+     "不會做家事"
     ],
     "queries": [
      "藝俊 河玟 雙人舞",
@@ -1673,7 +1592,6 @@
    "ja": {
     "summary": "ハミンがイェジュンの喉を心配し、セルカ教室でスクショタイムを開いてくれる",
     "keywords": [
-     "ハミン",
      "セルカ教室",
      "スクショタイム",
      "喉の状態"
@@ -1686,7 +1604,6 @@
    "en": {
     "summary": "Worried about Yejun’s throat, Hamin opens a screenshot time with a quick selfie class",
     "keywords": [
-     "Hamin",
      "selfie class",
      "screenshot time",
      "throat condition"
@@ -1699,7 +1616,6 @@
    "tw": {
     "summary": "河玟擔心藝俊的喉嚨狀況，開起自拍教室幫他進行截圖時間",
     "keywords": [
-     "河玟",
      "自拍教室",
      "截圖時間",
      "喉嚨狀況"
@@ -1718,8 +1634,7 @@
     "keywords": [
      "俯瞰ショット",
      "イルカウサギケーキ",
-     "セルカ",
-     "ハミン"
+     "セルカ"
     ],
     "queries": [
      "イェジュン 俯瞰ショット",
@@ -1731,8 +1646,7 @@
     "keywords": [
      "high angle",
      "dolphin rabbit cake",
-     "selfie",
-     "Hamin"
+     "selfie"
     ],
     "queries": [
      "Yejun high angle selfie",
@@ -1744,8 +1658,7 @@
     "keywords": [
      "俯拍",
      "鯨兔蛋糕",
-     "自拍",
-     "河玟"
+     "自拍"
     ],
     "queries": [
      "藝俊 俯拍",

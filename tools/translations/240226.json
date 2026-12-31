@@ -737,7 +737,7 @@
    "start": 2671,
    "ko": "뮤비 운전 신에서 팔을 걸친 은호의 면허 부심과 한가위 말실수, 허리 아픈 촬영을 이야기한다",
    "ja": {
-    "summary": "MVの運転シーンで腕を乗せたウノの免許自慢や、のんびりという言葉を秋夕と言い間違えたこと、腰の痛い撮影を語る",
+    "summary": "メンバーがMVの運転シーンでのウノの免許自慢（18種までという冗談）、秋夕という言い間違い、腰痛の中での撮影について語る",
     "keywords": [
      "運転シーン",
      "運転免許",
@@ -746,11 +746,12 @@
     ],
     "queries": [
      "ノア 運転シーン 運転免許",
-     "ウノ 秋夕 腰痛"
+     "ウノ 秋夕 腰痛",
+     "ウノ 18種 免許"
     ]
    },
    "en": {
-    "summary": "They discuss Eunho’s confident driving posture in the music video, a slip of the tongue involving Chuseok and filming with back pain",
+    "summary": "They discuss Eunho’s confident driving posture in the MV, his joke about having up to 18 types of licenses, a Chuseok slip and filming with back pain",
     "keywords": [
      "driving scene",
      "driving license",
@@ -759,11 +760,12 @@
     ],
     "queries": [
      "Noah driving scene driving license",
-     "Eunho Chuseok slip back pain"
+     "Eunho Chuseok slip back pain",
+     "Eunho 18 license types"
     ]
    },
    "tw": {
-    "summary": "成員聊到MV銀虎搭著手臂開車的駕照自豪感、誤說中秋節的口誤，以及拍攝時腰痠痛的經歷",
+    "summary": "成員聊到MV中銀虎開車的架勢、開玩笑說有18種駕照、中秋節口誤，以及腰痛時的拍攝經歷",
     "keywords": [
      "開車場景",
      "駕照",
@@ -772,7 +774,8 @@
     ],
     "queries": [
      "諾亞 開車場景 駕照",
-     "銀虎 中秋節口誤 腰痛"
+     "銀虎 中秋節口誤 腰痛",
+     "銀虎 18種駕照"
     ]
    }
   },

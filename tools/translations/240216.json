@@ -1695,12 +1695,14 @@
    "start": 6616,
    "ko": "예준이 더현대를 덜현대라고 말실수하자 하민과 함께 사과하며 모월현대라고 장난친다",
    "ja": {
-    "summary": "イェジュンがザ・現代の名前を「より少ない現代」と言い間違え、ハミンと謝罪しながら「某月現代」とさらにふざける",
+    "summary": "イェジュンがThe Hyundai（ド・ヒョンデ）を「トル・ヒョンデ」と言い間違え、ハミンと謝りながらさらに「某月現代」とふざける",
     "keywords": [
      "ザ・現代",
      "言い間違い",
      "某月現代",
-     "ポップアップストア"
+     "ポップアップストア",
+     "The Hyundai",
+     "トル・ヒョンデ"
     ],
     "queries": [
      "イェジュン ザ・現代 言い間違い",
@@ -1713,7 +1715,8 @@
      "The Hyundai",
      "Less Hyundai",
      "Some Month Hyundai",
-     "pop-up store"
+     "pop-up store",
+     "Deol Hyundai"
     ],
     "queries": [
      "Yejun Less Hyundai",
@@ -1726,7 +1729,8 @@
      "The Hyundai",
      "Less Hyundai",
      "某月現代",
-     "快閃店"
+     "快閃店",
+     "Deol Hyundai"
     ],
     "queries": [
      "藝俊 Less Hyundai",

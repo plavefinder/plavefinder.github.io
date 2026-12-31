@@ -178,12 +178,13 @@
    "start": 372,
    "ko": "하민이 말한 하프 윌리엄을 노아가 윌리엄 대표님이 반이 된 거냐고 오해했다가 뒤늦게 알아듣고 웃는다",
    "ja": {
-    "summary": "ハミンが言ったハーフウィリアムを、ウィリアム代表が半分になったという意味だと勘違いしたノアが後から理解して笑う",
+    "summary": "ハミンの「ハーフウィリアム」（ハーフミリオン＝50万との言葉遊び）を、ノアがウィリアム代表が半分になったのかと勘違いして笑う",
     "keywords": [
      "ハーフウィリアム",
      "ウィリアム代表",
      "聞き間違い",
-     "50万枚"
+     "50万枚",
+     "ハーフミリオン"
     ],
     "queries": [
      "ノア ハーフウィリアム ウィリアム代表",
@@ -204,12 +205,13 @@
     ]
    },
    "tw": {
-    "summary": "河玟說出Half William時，諾亞誤以為William代表變成一半，之後才恍然大悟這個雙關笑話",
+    "summary": "河玟說Half William，是Half Million（50萬）的諧音梗；諾亞誤以為William代表變成一半，恍然大悟後大笑",
     "keywords": [
      "Half William",
      "William代表",
      "誤會",
-     "50萬張"
+     "50萬張",
+     "Half Million"
     ],
     "queries": [
      "諾亞 Half William William代表",
@@ -1903,7 +1905,9 @@
      "イルカ",
      "生臭い",
      "会社",
-     "刺身の聞き間違い"
+     "刺身の聞き間違い",
+     "フェサ",
+     "フェ"
     ],
     "queries": [
      "ノア イルカ 生臭い",
@@ -1916,11 +1920,14 @@
      "dolphin",
      "fishy smell",
      "company",
-     "sashimi misunderstanding"
+     "sashimi misunderstanding",
+     "hoesa",
+     "hoe"
     ],
     "queries": [
      "Noah dolphin fishy smell",
-     "Hamin company sashimi misunderstanding"
+     "Hamin company sashimi misunderstanding",
+     "Hamin sashimi company pun"
     ]
    },
    "tw": {
@@ -1929,11 +1936,14 @@
      "海豚",
      "腥味",
      "公司",
-     "生魚片誤聽"
+     "生魚片誤聽",
+     "hoesa",
+     "hoe"
     ],
     "queries": [
      "諾亞 海豚 腥味",
-     "河玟 公司 生魚片誤聽"
+     "河玟 公司 生魚片誤聽",
+     "河玟 生魚片 公司 諧音"
     ]
    }
   },

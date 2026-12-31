@@ -431,12 +431,16 @@
    "start": 1715,
    "ko": "예준이 공식 팬클럽 명 공모 후보였던 플로라 플레어 플레저 플리 플린을 읽으며 1년을 되돌아본다",
    "ja": {
-    "summary": "イェジュンが公式ファンクラブ名の公募候補を読み上げながら、この1年間を振り返る",
+    "summary": "イェジュンが公式ファンクラブ名の公募候補、フローラ、フレア、プレジャー、PLLI、プリン（読み）を紹介し、1年を振り返る",
     "keywords": [
      "ファンクラブ名",
      "PLLI",
      "公募",
-     "候補"
+     "候補",
+     "フローラ",
+     "フレア",
+     "プレジャー",
+     "プリン"
     ],
     "queries": [
      "PLAVE ファンクラブ 候補",
@@ -444,12 +448,16 @@
     ]
    },
    "en": {
-    "summary": "Yejun reads through the past fan club name candidates as the members look back on the past year",
+    "summary": "Yejun reads the candidate fan club names (phonetic forms: Flora, Flare, Pleasure, PLLI and Pllin) as the members look back on the past year",
     "keywords": [
      "fan club name",
      "PLLI",
      "candidates",
-     "1st year"
+     "1st year",
+     "Flora",
+     "Flare",
+     "Pleasure",
+     "Pllin"
     ],
     "queries": [
      "PLAVE fan club names",
@@ -457,12 +465,16 @@
     ]
    },
    "tw": {
-    "summary": "藝俊念出官方粉絲名徵選時的候選名單，回顧過去這一年",
+    "summary": "藝俊念出官方粉絲名的候選名單（依發音：Flora、Flare、Pleasure、PLLI、Pllin），回顧過去這一年",
     "keywords": [
      "粉絲名",
      "PLLI",
      "徵選",
-     "候選"
+     "候選",
+     "Flora",
+     "Flare",
+     "Pleasure",
+     "Pllin"
     ],
     "queries": [
      "PLAVE 粉絲名候選",
@@ -957,8 +969,7 @@
     "keywords": [
      "Caligo",
      "jealousy",
-     "fee",
-     "joke"
+     "fee"
     ],
     "queries": [
      "Hamin Caligo jealous",
@@ -1288,7 +1299,8 @@
     "keywords": [
      "沼落ちクイズ",
      "4位決定戦",
-     "不正解"
+     "不正解",
+     "海に行こうか"
     ],
     "queries": [
      "バンビ 海",
@@ -1296,16 +1308,18 @@
     ]
    },
    "en": {
-    "summary": "Guessing the top three moments, Bamby and Eunho shout funny wrong answers including their dance 4th-place match",
+    "summary": "In a quiz about the top three moments fans fell for PLAVE, Bamby and Eunho guess “Shall we go to the sea?” and the dance fourth-place match, both wrong answers",
     "keywords": [
      "quiz",
      "top 3",
      "wrong answer",
-     "4th place"
+     "4th place",
+     "Shall we go to the sea"
     ],
     "queries": [
      "Bamby wrong answer",
-     "Eunho dance match"
+     "Eunho dance match",
+     "Bamby sea"
     ]
    },
    "tw": {
@@ -1313,7 +1327,8 @@
     "keywords": [
      "入坑問答",
      "第四名爭奪戰",
-     "答錯"
+     "答錯",
+     "去海邊嗎"
     ],
     "queries": [
      "斑比 去海邊",
@@ -1619,11 +1634,15 @@
    "start": 5686,
    "ko": "노아의 쌍둥어 자리와 오공원 말실수 모음집 사연을 읽으며 멤버들이 인간적인 모습을 좋아해 준다고 한다",
    "ja": {
-    "summary": "ノアの「双子座」や「500ウォン」などの言い間違い集のお便りを読み、人間味を好んでくれると話す",
+    "summary": "ノアの言い間違い「サンドゥンオ座」「オゴンウォン」をまとめたお便りを読み、メンバーは人間味を好んでもらえていると話す",
     "keywords": [
      "言い間違い",
      "まとめ",
-     "人間味"
+     "人間味",
+     "サンドゥンオ座",
+     "オゴンウォン",
+     "ssangdungeo jari",
+     "ogongwon"
     ],
     "queries": [
      "ノア 言い間違い",
@@ -1631,11 +1650,14 @@
     ]
    },
    "en": {
-    "summary": "Reading about Noah’s compilation of slips of the tongue, the members say fans love their relatable, human side",
+    "summary": "The members read a fan’s compilation of Noah’s slips, including ssangdungeo jari (a mispronunciation of Gemini) and ogongwon, and say fans like their human side",
     "keywords": [
      "slip of tongue",
      "compilation",
-     "human side"
+     "human side",
+     "ssangdungeo jari",
+     "ogongwon",
+     "Gemini mispronunciation"
     ],
     "queries": [
      "Noah slips of tongue",
@@ -1643,11 +1665,14 @@
     ]
    },
    "tw": {
-    "summary": "讀到諾亞的口誤合集來信，成員們笑說粉絲就是喜歡大家真實有人情味的一面",
+    "summary": "成員讀到諾亞的口誤合集，包括ssangdungeo jari（把雙子座念錯）和ogongwon，笑說粉絲喜歡他們真實的一面",
     "keywords": [
      "口誤",
      "合集",
-     "人情味"
+     "人情味",
+     "ssangdungeo jari",
+     "ogongwon",
+     "雙子座口誤"
     ],
     "queries": [
      "諾亞 口誤合集",

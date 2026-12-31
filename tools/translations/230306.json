@@ -384,11 +384,13 @@
     "keywords": [
      "thisisneverthat",
      "149,000ウォン",
-     "買い物予算"
+     "買い物予算",
+     "20万ウォン"
     ],
     "queries": [
      "バンビ thisisneverthat 149,000ウォン",
-     "バンビ thisisneverthat"
+     "バンビ thisisneverthat",
+     "ウノ 電話 おすすめ"
     ]
    },
    "en": {
@@ -396,23 +398,27 @@
     "keywords": [
      "thisisneverthat",
      "₩149,000",
-     "Shopping budget"
+     "Shopping budget",
+     "₩200,000"
     ],
     "queries": [
      "Bamby thisisneverthat ₩149,000",
-     "Bamby thisisneverthat"
+     "Bamby thisisneverthat",
+     "Eunho phone recommendation"
     ]
    },
    "tw": {
-    "summary": "斑比銀虎來電推薦149,000韓元的thisisneverthat，預算20萬韓元先加購物車",
+    "summary": "銀虎來電推薦149,000韓元的thisisneverthat衣服，斑比說預算只有20萬韓元，先放進購物車",
     "keywords": [
      "149,000 韓元",
      "thisisneverthat",
-     "購物預算"
+     "購物預算",
+     "20萬韓元"
     ],
     "queries": [
      "斑比 149,000 韓元 thisisneverthat",
-     "斑比 149,000 韓元"
+     "斑比 149,000 韓元",
+     "銀虎 來電 推薦"
     ]
    }
   },

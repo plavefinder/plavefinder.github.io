@@ -795,7 +795,7 @@
    "start": 3567,
    "ko": "노아가 예준과 은호 등 멤버들이 모여 뜨거운 여름날 플레이브가 탄생했다고 돌아본다",
    "ja": {
-    "summary": "ノア、メンバーが集まった暑い夏にPLAVE誕生と振り返る",
+    "summary": "ノア、イェジュンやウノなどのメンバーが集まった暑い夏の日にPLAVEが誕生したと振り返る",
     "keywords": [
      "暑い夏",
      "PLAVE誕生"
@@ -806,7 +806,7 @@
     ]
    },
    "en": {
-    "summary": "Noah recalls PLAVE’s formation as the members gathered in a hot summer",
+    "summary": "Noah recalls how PLAVE came together on a hot summer day as Yejun, Eunho and the other members gathered",
     "keywords": [
      "PLAVE’s formation",
      "hot summer"
@@ -817,7 +817,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞回顧成員在炎熱夏日相聚，PLAVE誕生",
+    "summary": "諾亞回顧藝俊、銀虎等成員在炎熱夏日相聚，PLAVE就此誕生",
     "keywords": [
      "炎熱夏日",
      "PLAVE 誕生"
@@ -1056,36 +1056,45 @@
    "start": 4560,
    "ko": "노아가 예준과 은호가 신청한 NCT 127의 Road Trip과 포맨의 후회한다를 소개한다",
    "ja": {
-    "summary": "ノア、NCT 127のRoad Tripと4MENのI Regret Itを紹介",
+    "summary": "ノア、イェジュンとウノからのリクエスト、NCT 127のRoad Tripと4MENのI Regret Itを紹介する",
     "keywords": [
      "NCT 127",
-     "Road Trip"
+     "Road Trip",
+     "4MEN",
+     "I Regret It"
     ],
     "queries": [
      "ノア NCT 127 Road Trip",
-     "ノア NCT 127"
+     "ノア NCT 127",
+     "イェジュン ウノ リクエスト"
     ]
    },
    "en": {
-    "summary": "Noah introduces NCT 127’s Road Trip and 4MEN’s I Regret It requested by members",
+    "summary": "Noah introduces Yejun and Eunho’s song requests, NCT 127’s Road Trip and 4MEN’s I Regret It",
     "keywords": [
      "NCT 127",
-     "Road Trip"
+     "Road Trip",
+     "4MEN",
+     "I Regret It"
     ],
     "queries": [
      "Noah NCT 127 Road Trip",
-     "Noah NCT 127"
+     "Noah NCT 127",
+     "Yejun Eunho song requests"
     ]
    },
    "tw": {
-    "summary": "諾亞介紹成員點播的NCT 127的Road Trip與4MEN的I Regret It",
+    "summary": "諾亞介紹藝俊和銀虎點播的NCT 127〈Road Trip〉與4MEN〈I Regret It〉",
     "keywords": [
      "NCT 127",
-     "Road Trip"
+     "Road Trip",
+     "4MEN",
+     "I Regret It"
     ],
     "queries": [
      "諾亞 NCT 127 Road Trip",
-     "諾亞 NCT 127"
+     "諾亞 NCT 127",
+     "藝俊 銀虎 點歌"
     ]
    }
   },

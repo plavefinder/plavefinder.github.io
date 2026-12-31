@@ -1108,12 +1108,13 @@
    "start": 4446,
    "ko": "밤비가 울지 않겠다고 다짐하며 어머니 편지를 읽다가 달려가는을 팔려가는으로 잘못 읽어 웃음을 준다",
    "ja": {
-    "summary": "バンビが泣かないと誓い母の手紙を読むが、「走っていく」を「売れていく」と読み間違えて笑いを誘う",
+    "summary": "バンビが泣かないと誓い母の手紙を読むが、「走っていく」を「売られていく」と読み間違えて笑いを誘う",
     "keywords": [
      "ボング",
      "母親",
      "手紙",
-     "言い間違い"
+     "言い間違い",
+     "パルリョガヌン"
     ],
     "queries": [
      "バンビ 母の手紙",
@@ -1121,29 +1122,33 @@
     ]
    },
    "en": {
-    "summary": "Vowing not to cry while reading his mom’s letter, Bamby misreads “running” as “selling out,” sparking laughter",
+    "summary": "Vowing not to cry while reading his mom’s letter, Bamby misreads “running along” as “being sold off,” sparking laughter",
     "keywords": [
      "Bonggu",
      "mom",
      "letter",
-     "slip-up"
+     "slip-up",
+     "pallyeoganeun"
     ],
     "queries": [
      "Bamby mom letter",
-     "Bamby misread"
+     "Bamby misread",
+     "Bamby being sold off"
     ]
    },
    "tw": {
-    "summary": "斑比發誓不哭並唸出媽媽的信，卻把「奔跑」唸成「賣掉」引發全場爆笑",
+    "summary": "斑比發誓不哭並唸出媽媽的信，卻把「奔跑而去」唸成「被賣走」，引發爆笑",
     "keywords": [
      "Bonggu",
      "媽媽",
      "信",
-     "口誤"
+     "口誤",
+     "pallyeoganeun"
     ],
     "queries": [
      "斑比 媽媽的信",
-     "斑比 唸錯"
+     "斑比 唸錯",
+     "斑比 被賣走"
     ]
    }
   },
@@ -1244,7 +1249,6 @@
    "en": {
     "summary": "After Bamby jokes Eunho should stop worrying his mom, Eunho delivers a sincere message to his parents",
     "keywords": [
-     "joke",
      "parents"
     ],
     "queries": [

@@ -1145,7 +1145,8 @@
      "チャレンジ",
      "寸劇",
      "言い間違い",
-     "陣頭指揮"
+     "陣頭指揮",
+     "ジョンドゥジウィ"
     ],
     "queries": [
      "ノア 言い間違い",
@@ -1153,12 +1154,14 @@
     ]
    },
    "en": {
-    "summary": "Starting a director roleplay for challenge filming, Noah gets teased for mispronouncing “take the lead” in Korean",
+    "summary": "As the members roleplay a challenge filming director, Noah gets teased for saying jeondujiwi instead of jindujihwi, meaning leading from the front",
     "keywords": [
      "challenge",
      "roleplay",
      "slip of tongue",
-     "director"
+     "director",
+     "jeondujiwi",
+     "jindujihwi"
     ],
     "queries": [
      "Noah mispronunciation",
@@ -1166,12 +1169,14 @@
     ]
    },
    "tw": {
-    "summary": "開始挑戰拍攝的導演情境劇時，諾亞把「陣頭指揮」念錯被成員們笑",
+    "summary": "開始挑戰拍攝的導演情境劇時，諾亞把韓文「陣頭指揮」jindujihwi念成jeondujiwi，被成員們調侃",
     "keywords": [
      "挑戰",
      "情境劇",
      "口誤",
-     "陣頭指揮"
+     "陣頭指揮",
+     "jeondujiwi",
+     "jindujihwi"
     ],
     "queries": [
      "諾亞 口誤",

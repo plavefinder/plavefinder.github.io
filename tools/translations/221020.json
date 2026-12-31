@@ -318,7 +318,8 @@
     "keywords": [
      "ヨプトッ",
      "チキン",
-     "顔"
+     "顔",
+     "キョチョンチキン"
     ],
     "queries": [
      "バンビ ヨプトッ",
@@ -331,7 +332,8 @@
      "Yupdduk",
      "chicken",
      "face",
-     "spicy"
+     "spicy",
+     "Kyochon chicken"
     ],
     "queries": [
      "Bamby Yupdduk",
@@ -339,10 +341,12 @@
     ]
    },
    "tw": {
-    "summary": "斑比被說像會點辣炒年糕配炸雞，反問自己長得又辣又鹹嗎",
+    "summary": "斑比被說像會點辣炒年糕配橋村炸雞，反問自己長得又辣又鹹嗎",
     "keywords": [
      "辣炒年糕",
-     "炸雞"
+     "炸雞",
+     "橋村炸雞",
+     "Yupdduk"
     ],
     "queries": [
      "斑比 辣炒年糕",
@@ -1009,40 +1013,37 @@
    "start": 2443,
    "ko": "밤비가 소리 벗고 반스 질러라고 말장난하며 음악을 튼다",
    "ja": {
-    "summary": "バンビ、「声を脱いでVANSを叫べ」と言葉を入れ替えて音楽を流す",
+    "summary": "バンビ、「声を出して、パンツを脱いで」の動詞をわざと入れ替えた冗談を言い、音楽を流す",
     "keywords": [
-     "バンズ",
      "言葉遊び",
      "声",
-     "音楽"
+     "音楽",
+     "言い間違い"
     ],
     "queries": [
-     "バンビ バンズ",
      "バンビ 言葉遊び"
     ]
    },
    "en": {
-    "summary": "Bamby swaps words to shout “Take off your voice and scream Vans” before hitting play",
+    "summary": "Bamby jokingly swaps the verbs in “scream” and “take off your underpants,” then starts the music",
     "keywords": [
-     "Vans",
      "wordplay",
-     "scream"
+     "scream",
+     "mixed-up words"
     ],
     "queries": [
-     "Bamby Vans",
      "Bamby wordplay"
     ]
    },
    "tw": {
-    "summary": "斑比故意把詞顛倒喊「脫掉聲音，大喊Vans」再放音樂",
+    "summary": "斑比故意把「放聲尖叫」和「脫內褲」的動詞說反，接著請人放音樂",
     "keywords": [
-     "Vans",
      "諧音梗",
      "聲音",
-     "音樂"
+     "音樂",
+     "說反"
     ],
     "queries": [
-     "斑比 Vans",
      "斑比 諧音梗"
     ]
    }

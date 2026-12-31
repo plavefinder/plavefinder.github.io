@@ -11,7 +11,8 @@
      "オープニング曲",
      "待ってるね",
      "3人配信",
-     "デビュー後の配信"
+     "デビュー後の配信",
+     "Wait for you"
     ],
     "queries": [
      "ノア オープニング曲 待ってるね",
@@ -1327,11 +1328,13 @@
     "keywords": [
      "ナムウィキ",
      "嫌いな人",
-     "人物リンク"
+     "人物リンク",
+     "失礼な人"
     ],
     "queries": [
      "ノア ナムウィキ 嫌いな人",
-     "ノア ナムウィキ 人物リンク"
+     "ノア ナムウィキ 人物リンク",
+     "ウノ バンビ ナムウィキ"
     ]
    },
    "en": {
@@ -1339,11 +1342,13 @@
     "keywords": [
      "disliked person",
      "NamuWiki",
-     "Profile link"
+     "Profile link",
+     "rude person"
     ],
     "queries": [
      "Noah disliked person NamuWiki",
-     "Noah disliked person Profile link"
+     "Noah disliked person Profile link",
+     "Eunho Bamby NamuWiki"
     ]
    },
    "tw": {
@@ -1352,11 +1357,13 @@
      "NamuWiki",
      "討厭的人",
      "納木維基",
-     "人物連結"
+     "人物連結",
+     "沒禮貌的人"
     ],
     "queries": [
      "諾亞 NamuWiki 討厭的人",
-     "諾亞 NamuWiki 納木維基"
+     "諾亞 NamuWiki 納木維基",
+     "銀虎 斑比 納木維基"
     ]
    }
   },
@@ -1368,11 +1375,13 @@
     "keywords": [
      "長身イケメン",
      "リンク先",
-     "ナムウィキ"
+     "ナムウィキ",
+     "無限ループ"
     ],
     "queries": [
      "ノア 長身イケメン リンク先",
-     "ノア 長身イケメン ナムウィキ"
+     "ノア 長身イケメン ナムウィキ",
+     "バンビ ウノ 長身イケメン"
     ]
    },
    "en": {
@@ -1380,11 +1389,13 @@
     "keywords": [
      "link",
      "tall handsome guy",
-     "NamuWiki"
+     "NamuWiki",
+     "infinite loop"
     ],
     "queries": [
      "Noah link tall handsome guy",
-     "Noah link NamuWiki"
+     "Noah link NamuWiki",
+     "Bamby Eunho tall handsome guy"
     ]
    },
    "tw": {
@@ -1392,11 +1403,13 @@
     "keywords": [
      "高個子帥哥",
      "連結",
-     "納木維基"
+     "納木維基",
+     "無限循環"
     ],
     "queries": [
      "諾亞 高個子帥哥 連結",
-     "諾亞 高個子帥哥 納木維基"
+     "諾亞 高個子帥哥 納木維基",
+     "斑比 銀虎 高個子帥哥"
     ]
    }
   },

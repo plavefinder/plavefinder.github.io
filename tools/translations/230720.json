@@ -410,16 +410,16 @@
    "start": 1717,
    "ko": "밤비가 평소 술을 그렇게 마시는 편이 아니었다며 회식 때 모습이 언급된다",
    "ja": {
-    "summary": "イェジュンとノア、会食でのバンビは普段ほど酒を飲むタイプではないと話す",
+    "summary": "イェジュンとノア、バンビは普段あまり酒を飲まないタイプだが会食では意外だったと振り返る",
     "keywords": [
      "酒を飲むタイプ",
-     "視聴者数",
      "会食",
-     "普段の飲酒"
+     "普段の飲酒",
+     "酒量"
     ],
     "queries": [
-     "イェジュン 酒を飲むタイプ 視聴者数",
-     "イェジュン 酒を飲むタイプ 会食"
+     "イェジュン 酒を飲むタイプ 会食",
+     "バンビ 会食 酒"
     ]
    },
    "en": {
@@ -427,12 +427,12 @@
     "keywords": [
      "group dinner",
      "does not drink much",
-     "viewer count",
-     "drinking habits"
+     "drinking habits",
+     "alcohol tolerance"
     ],
     "queries": [
      "Yejun group dinner does not drink much",
-     "Yejun group dinner viewer count"
+     "Bamby group dinner drinking"
     ]
    },
    "tw": {
@@ -440,12 +440,12 @@
     "keywords": [
      "聚餐",
      "不太喝酒",
-     "觀眾人數",
-     "平常喝酒習慣"
+     "平常喝酒習慣",
+     "酒量"
     ],
     "queries": [
      "藝俊 聚餐 不太喝酒",
-     "藝俊 聚餐 觀眾人數"
+     "斑比 聚餐 酒量"
     ]
    }
   },
@@ -496,7 +496,8 @@
     "summary": "イェジュンとノア、ボディプロフィール撮影時は水着か下着かを議論",
     "keywords": [
      "ボディプロフィール",
-     "水着"
+     "水着",
+     "マッヒョンズ"
     ],
     "queries": [
      "イェジュン ボディプロフィール 水着",
@@ -507,7 +508,9 @@
     "summary": "Yejun and Noah debate swimwear versus underwear for a fitness photoshoot",
     "keywords": [
      "swimwear",
-     "fitness photoshoot"
+     "fitness photoshoot",
+     "hyung line",
+     "eldest duo"
     ],
     "queries": [
      "Yejun swimwear fitness photoshoot",
@@ -518,7 +521,9 @@
     "summary": "藝俊和諾亞討論拍健身形象照時要穿泳衣還是內褲",
     "keywords": [
      "健身形象照",
-     "泳衣"
+     "泳衣",
+     "大哥組",
+     "大哥line"
     ],
     "queries": [
      "藝俊 健身形象照 泳衣",
@@ -1690,7 +1695,8 @@
     "keywords": [
      "高音対決",
      "ボーカルライン",
-     "高音1位"
+     "高音1位",
+     "マッヒョンズ"
     ],
     "queries": [
      "ノア 高音対決 ボーカルライン",
@@ -1703,7 +1709,9 @@
      "high-note contest",
      "ranking",
      "vocal line",
-     "high-note winner"
+     "high-note winner",
+     "hyung line",
+     "eldest duo"
     ],
     "queries": [
      "Noah high-note contest ranking",
@@ -1716,7 +1724,9 @@
      "高音對決",
      "第一名",
      "主唱組",
-     "高音冠軍"
+     "高音冠軍",
+     "大哥組",
+     "大哥line"
     ],
     "queries": [
      "諾亞 高音對決 第一名",
@@ -1732,7 +1742,8 @@
     "keywords": [
      "カラオケ",
      "予定外",
-     "歌唱配信"
+     "歌唱配信",
+     "マッヒョンズ"
     ],
     "queries": [
      "ウノ カラオケ 予定外",
@@ -1744,7 +1755,9 @@
     "keywords": [
      "karaoke",
      "unexpected guest",
-     "vocal performance"
+     "vocal performance",
+     "hyung line",
+     "eldest duo"
     ],
     "queries": [
      "Eunho karaoke unexpected guest",
@@ -1756,7 +1769,9 @@
     "keywords": [
      "卡拉OK",
      "意外來賓",
-     "歌唱直播"
+     "歌唱直播",
+     "大哥組",
+     "大哥line"
     ],
     "queries": [
      "銀虎 卡拉OK 意外來賓",

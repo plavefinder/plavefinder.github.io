@@ -6,7 +6,7 @@
    "start": 150,
    "ko": "첫 합방에서 하민이 자기는 나이가 없으니 반말하지 말라고 하자 노아가 하민을 0세로 하기로 한다",
    "ja": {
-    "summary": "年齢はないからタメ口禁止と言うハミンをノアが0歳に決定",
+    "summary": "ハミンが年齢はないからタメ口はやめてと言うと、ノアが0歳に決める",
     "keywords": [
      "タメ口",
      "0歳"
@@ -28,7 +28,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟說沒年齡別對他用平語，諾亞乾脆定為0歲",
+    "summary": "河玟說自己沒有年齡，別對他用非敬語；諾亞乾脆把他定為0歲",
     "keywords": [
      "平語",
      "0歲"
@@ -230,7 +230,7 @@
    "start": 826,
    "ko": "노아와 하민이 22살이면 무슨 띠냐는 질문에 검은띠와 빨간띠로 대답한다",
    "ja": {
-    "summary": "ノア＆ハミン、22歳の干支を聞かれ黒帯と赤帯と回答。韓国語では干支も帯も同じ「ティ」",
+    "summary": "ノアとハミン、22歳なら何年生まれの干支かと聞かれ、韓国語で干支と帯を表す「ティ」の言葉遊びで黒帯と赤帯と答える",
     "keywords": [
      "黒帯",
      "赤帯",
@@ -242,7 +242,7 @@
     ]
    },
    "en": {
-    "summary": "Asked about their zodiac signs at 22, Noah and Hamin answer black belt and red belt because “tti” means both zodiac sign and belt in Korean",
+    "summary": "Noah and Hamin answer a question about the zodiac sign of a 22-year-old with black belt and red belt, playing on the Korean word for both a zodiac sign and a belt",
     "keywords": [
      "black belt",
      "red belt",
@@ -254,7 +254,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟被問22歲的生肖，回答黑帶和紅帶，因為韓文的生肖和腰帶都叫tti",
+    "summary": "諾亞和河玟被問22歲屬什麼生肖，利用韓文的生肖和腰帶同音，回答黑帶、紅帶",
     "keywords": [
      "黑帶",
      "紅帶",
@@ -1810,7 +1810,7 @@
    "start": 5584,
    "ko": "노아와 하민이 노아는 오레 대신 와타시를 쓴 게 의외라는 채팅을 읽고 일본어 1인칭을 비교한다",
    "ja": {
-    "summary": "ノアが俺でなく私を使ったのは意外との声に一人称を比較",
+    "summary": "ノアとハミン、ノアが「俺」でなく「私」を使ったのは意外というコメントを読み、日本語の一人称を比較する",
     "keywords": [
      "俺",
      "私"
@@ -1821,7 +1821,7 @@
     ]
    },
    "en": {
-    "summary": "Fans expected Noah to use ore instead of watashi, sparking a Japanese pronoun comparison",
+    "summary": "Noah and Hamin compare Japanese first-person pronouns after a viewer says they expected Noah to use ore rather than watashi",
     "keywords": [
      "ore",
      "watashi"
@@ -1832,7 +1832,7 @@
     ]
    },
    "tw": {
-    "summary": "觀眾意外諾亞用私不用俺，兩人比較日文第一人稱",
+    "summary": "諾亞和河玟看到觀眾意外諾亞用「私」而非「俺」的留言，兩人比較日文第一人稱",
     "keywords": [
      "私",
      "俺"
@@ -2038,7 +2038,7 @@
    "start": 6436,
    "ko": "노아와 하민이 캡처 타임을 열자 하민의 눈웃음을 부탁하는 채팅이 올라온다",
    "ja": {
-    "summary": "スクショタイムにハミンの目笑いをリクエストされる",
+    "summary": "ノアとハミンがスクショタイムを始めると、ハミンの笑った目を見たいというリクエストが来る",
     "keywords": [
      "スクショタイム",
      "目笑い"
@@ -2049,7 +2049,7 @@
     ]
    },
    "en": {
-    "summary": "Fans request Hamin’s eye smile during screenshot time",
+    "summary": "Noah and Hamin start screenshot time, and fans request Hamin’s eye smile",
     "keywords": [
      "eye smile",
      "screenshot time"
@@ -2060,7 +2060,7 @@
     ]
    },
    "tw": {
-    "summary": "截圖時間觀眾想看河玟的笑眼",
+    "summary": "諾亞和河玟開始截圖時間，觀眾想看河玟的笑眼",
     "keywords": [
      "截圖時間",
      "笑眼"

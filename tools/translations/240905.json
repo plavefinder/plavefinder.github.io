@@ -96,7 +96,6 @@
     "keywords": [
      "筋弛緩剤",
      "回復",
-     "イェジュン",
      "筋肉痛"
     ],
     "queries": [
@@ -109,7 +108,6 @@
     "keywords": [
      "muscle relaxant",
      "recovery",
-     "Yejun",
      "muscle soreness"
     ],
     "queries": [
@@ -122,7 +120,6 @@
     "keywords": [
      "肌肉鬆弛劑",
      "恢復",
-     "藝俊",
      "痠痛"
     ],
     "queries": [
@@ -483,12 +480,12 @@
     "keywords": [
      "適当ハミン",
      "適当に生きる",
-     "釈明",
-     "ノア"
+     "釈明"
     ],
     "queries": [
      "ハミン 適当ハミン",
-     "ハミン 釈明"
+     "ハミン 釈明",
+     "ノア ハミン 適当に生きる"
     ]
    },
    "en": {
@@ -496,12 +493,12 @@
     "keywords": [
      "careless Hamin",
      "living carelessly",
-     "clarification",
-     "Noah"
+     "clarification"
     ],
     "queries": [
      "Hamin careless Hamin",
-     "Hamin clarification"
+     "Hamin clarification",
+     "Noah Hamin live carelessly"
     ]
    },
    "tw": {
@@ -509,12 +506,12 @@
     "keywords": [
      "隨便河玟",
      "隨便過",
-     "澄清",
-     "諾亞"
+     "澄清"
     ],
     "queries": [
      "河玟 隨便河玟",
-     "河玟 澄清"
+     "河玟 澄清",
+     "諾亞 河玟 隨便過"
     ]
    }
   },
@@ -612,7 +609,6 @@
     "keywords": [
      "クチャラー",
      "鶏むね肉",
-     "ノア",
      "指摘"
     ],
     "queries": [
@@ -625,7 +621,6 @@
     "keywords": [
      "loud chewing",
      "chicken breast",
-     "Noah",
      "call out"
     ],
     "queries": [
@@ -638,7 +633,6 @@
     "keywords": [
      "吧唧嘴",
      "雞胸肉",
-     "諾亞",
      "爆料"
     ],
     "queries": [
@@ -826,7 +820,6 @@
     "summary": "楽屋でウノに黙ってと言った件について、バンビはウノが求める答えを聞くまで終わらないためノアの代わりに止めたと釈明する",
     "keywords": [
      "楽屋",
-     "ウノ",
      "答え待ち",
      "ふわふわ"
     ],
@@ -839,7 +832,6 @@
     "summary": "Explaining why he told Eunho to stop talking backstage, Bamby says he stepped in for Noah because Eunho won’t stop until he hears the answer he wants",
     "keywords": [
      "waiting room",
-     "Eunho",
      "fishing for answer",
      "soft"
     ],
@@ -852,7 +844,6 @@
     "summary": "針對在待機室叫銀虎別講話的事，斑比澄清因為銀虎是「答定你」型，所以他替諾亞出面阻止",
     "keywords": [
      "待機室",
-     "銀虎",
      "答定你",
      "軟綿綿"
     ],
@@ -1082,8 +1073,7 @@
     "keywords": [
      "LE SSERAFIM",
      "CRAZY",
-     "チャレンジ",
-     "バンビ"
+     "チャレンジ"
     ],
     "queries": [
      "バンビ LE SSERAFIM CRAZY",
@@ -1095,8 +1085,7 @@
     "keywords": [
      "LE SSERAFIM",
      "CRAZY",
-     "challenge",
-     "Bamby"
+     "challenge"
     ],
     "queries": [
      "Bamby LE SSERAFIM CRAZY",
@@ -1108,8 +1097,7 @@
     "keywords": [
      "LE SSERAFIM",
      "CRAZY",
-     "挑戰",
-     "斑比"
+     "挑戰"
     ],
     "queries": [
      "斑比 LE SSERAFIM CRAZY",
@@ -1125,8 +1113,7 @@
     "keywords": [
      "OH MY GIRL",
      "チャレンジ",
-     "フリースタイル",
-     "ハミン"
+     "フリースタイル"
     ],
     "queries": [
      "ハミン OH MY GIRL チャレンジ",
@@ -1138,8 +1125,7 @@
     "keywords": [
      "OH MY GIRL",
      "challenge",
-     "freestyle",
-     "Hamin"
+     "freestyle"
     ],
     "queries": [
      "Hamin OH MY GIRL challenge",
@@ -1151,8 +1137,7 @@
     "keywords": [
      "OH MY GIRL",
      "挑戰",
-     "自由發揮",
-     "河玟"
+     "自由發揮"
     ],
     "queries": [
      "河玟 OH MY GIRL 挑戰",
@@ -1253,8 +1238,6 @@
     "summary": "鉄拳1回戦でポールを選んだイェジュンが、巌竜を選んだバンビを下して初勝利を収める",
     "keywords": [
      "鉄拳",
-     "イェジュン",
-     "バンビ",
      "ポール",
      "巌竜"
     ],
@@ -1267,8 +1250,6 @@
     "summary": "In the first Tekken match, Yejun picks Paul and defeats Bamby’s Ganryu to take the opening win",
     "keywords": [
      "Tekken",
-     "Yejun",
-     "Bamby",
      "Paul",
      "Ganryu"
     ],
@@ -1281,8 +1262,6 @@
     "summary": "在《鐵拳》第一場比賽中，選保羅的藝俊擊敗選巖龍的斑比拿下首勝",
     "keywords": [
      "鐵拳",
-     "藝俊",
-     "斑比",
      "保羅",
      "巖龍"
     ],
@@ -1299,9 +1278,7 @@
     "summary": "鉄拳の試合で、ポールを使うイェジュンがジャック7を選んだハミンを壁に追い込み、練習試合だと締める",
     "keywords": [
      "鉄拳",
-     "ジャック7",
-     "イェジュン",
-     "ハミン"
+     "ジャック7"
     ],
     "queries": [
      "ハミン イェジュン 鉄拳",
@@ -1312,9 +1289,7 @@
     "summary": "In Tekken, Yejun using Paul corners Hamin’s Jack-7 against the wall before they agree it was just a warm-up match",
     "keywords": [
      "Tekken",
-     "Jack-7",
-     "Yejun",
-     "Hamin"
+     "Jack-7"
     ],
     "queries": [
      "Hamin Yejun Tekken",
@@ -1325,9 +1300,7 @@
     "summary": "在《鐵拳》比賽中，藝俊用保羅把選傑克7的河玟逼到牆邊，最後說是練習賽",
     "keywords": [
      "鐵拳",
-     "傑克7",
-     "藝俊",
-     "河玟"
+     "傑克7"
     ],
     "queries": [
      "河玟 藝俊 鐵拳",
@@ -1343,8 +1316,7 @@
     "keywords": [
      "鉄拳",
      "エディ",
-     "デビル仁",
-     "バンビ"
+     "デビル仁"
     ],
     "queries": [
      "バンビ エディ",
@@ -1356,8 +1328,7 @@
     "keywords": [
      "Tekken",
      "Eddy",
-     "Devil Jin",
-     "Bamby"
+     "Devil Jin"
     ],
     "queries": [
      "Bamby Eddy",
@@ -1369,8 +1340,7 @@
     "keywords": [
      "鐵拳",
      "艾迪",
-     "惡魔仁",
-     "斑比"
+     "惡魔仁"
     ],
     "queries": [
      "斑比 艾迪",
@@ -1686,8 +1656,7 @@
     "keywords": [
      "FIFA",
      "レアル・マドリード",
-     "リバプール",
-     "イェジュン"
+     "リバプール"
     ],
     "queries": [
      "ハミン イェジュン FIFA",
@@ -1699,8 +1668,7 @@
     "keywords": [
      "FIFA",
      "Real Madrid",
-     "Liverpool",
-     "Yejun"
+     "Liverpool"
     ],
     "queries": [
      "Hamin Yejun FIFA",
@@ -1712,8 +1680,7 @@
     "keywords": [
      "FIFA",
      "皇家馬德里",
-     "利物浦",
-     "藝俊"
+     "利物浦"
     ],
     "queries": [
      "河玟 藝俊 FIFA",
@@ -1814,12 +1781,12 @@
     "keywords": [
      "スクショタイム",
      "ゲーム順位",
-     "セレモニー",
-     "ノア"
+     "セレモニー"
     ],
     "queries": [
      "PLAVE ゲーム順位",
-     "イェジュン セレモニー"
+     "イェジュン セレモニー",
+     "ノア ゲーム順位 スクショ"
     ]
    },
    "en": {
@@ -1827,12 +1794,12 @@
     "keywords": [
      "screenshot time",
      "game ranking",
-     "celebration",
-     "Noah"
+     "celebration"
     ],
     "queries": [
      "PLAVE game ranking",
-     "Yejun celebration"
+     "Yejun celebration",
+     "Noah game ranking screenshot"
     ]
    },
    "tw": {
@@ -1840,12 +1807,12 @@
     "keywords": [
      "截圖時間",
      "遊戲排名",
-     "慶祝動作",
-     "諾亞"
+     "慶祝動作"
     ],
     "queries": [
      "PLAVE 遊戲排名",
-     "藝俊 慶祝"
+     "藝俊 慶祝",
+     "諾亞 遊戲排名 截圖"
     ]
    }
   },

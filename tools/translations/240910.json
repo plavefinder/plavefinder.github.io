@@ -224,7 +224,6 @@
     "summary": "バンビがノアの筋トレの便りを読み、今日は練習がハードなので無理そうだと断る",
     "keywords": [
      "筋トレ",
-     "ノア",
      "便り",
      "平壌冷麺"
     ],
@@ -237,7 +236,6 @@
     "summary": "Bamby reads Noah’s message asking to work out and turns him down because today’s practice is tough",
     "keywords": [
      "workout",
-     "Noah",
      "letter",
      "Pyongyang naengmyeon"
     ],
@@ -250,7 +248,6 @@
     "summary": "斑比讀到諾亞約健身的來信，因為今天練習強度高而婉拒了",
     "keywords": [
      "健身",
-     "諾亞",
      "來信",
      "平壤冷麵"
     ],
@@ -267,7 +264,6 @@
     "summary": "バンビがマッサージ20回券を買ってほしいというウノの便りに、連絡を切りたいと返す",
     "keywords": [
      "マッサージ",
-     "ウノ",
      "便り",
      "平壌冷麺"
     ],
@@ -280,7 +276,6 @@
     "summary": "When Eunho writes asking for a 20-session massage pass, Bamby jokes he wants to cut contact instead",
     "keywords": [
      "massage",
-     "Eunho",
      "letter",
      "Pyongyang naengmyeon"
     ],
@@ -293,7 +288,6 @@
     "summary": "銀虎來信討20次按摩券，斑比回嗆說想跟他斷絕聯絡",
     "keywords": [
      "按摩",
-     "銀虎",
      "來信",
      "平壤冷麵"
     ],
@@ -310,7 +304,6 @@
     "summary": "バンビがハミンの鉄拳の便りを読み、偶然出た強力な必殺技の動きを再現する",
     "keywords": [
      "鉄拳",
-     "ハミン",
      "必殺技",
      "ゲーム"
     ],
@@ -323,7 +316,6 @@
     "summary": "Bamby reads Hamin’s Tekken message and reenacts a strong special move he pulled off by chance",
     "keywords": [
      "Tekken",
-     "Hamin",
      "special move",
      "game"
     ],
@@ -336,7 +328,6 @@
     "summary": "斑比讀完河玟的《鐵拳》來信，當場重現自己偶然使出的強力必殺技動作",
     "keywords": [
      "鐵拳",
-     "河玟",
      "必殺技",
      "遊戲"
     ],
@@ -1098,8 +1089,7 @@
     "keywords": [
      "four-line poem",
      "Haejuseyo",
-     "afterlife river",
-     "joke"
+     "afterlife river"
     ],
     "queries": [
      "PLAVE four-line poem",

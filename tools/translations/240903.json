@@ -1170,7 +1170,6 @@
     "summary": "ウノとノアがおしゃべり好きだと話し、楽屋でバンビに「もう黙って」と言われたエピソードを語る",
     "keywords": [
      "おしゃべり",
-     "バンビ",
      "楽屋",
      "気疲れ"
     ],
@@ -1183,7 +1182,6 @@
     "summary": "Noah and Eunho laugh about how talkative they are, recalling when Bamby flatly told Eunho to stop talking backstage",
     "keywords": [
      "chatting",
-     "Bamby",
      "waiting room",
      "drained"
     ],
@@ -1196,7 +1194,6 @@
     "summary": "諾亞和銀虎說兩人很愛聊天，爆出斑比在待機室面無表情叫銀虎別再講話的往事",
     "keywords": [
      "聊天",
-     "斑比",
      "待機室",
      "心累"
     ],
@@ -1300,7 +1297,6 @@
     "keywords": [
      "Caligo",
      "寸劇",
-     "ハミン",
      "猫用チュール"
     ],
     "queries": [
@@ -1313,7 +1309,6 @@
     "keywords": [
      "Caligo",
      "roleplay",
-     "Hamin",
      "cat treat"
     ],
     "queries": [
@@ -1326,7 +1321,6 @@
     "keywords": [
      "Caligo",
      "情境劇",
-     "河玟",
      "貓條"
     ],
     "queries": [
@@ -1729,7 +1723,6 @@
     "keywords": [
      "ジム",
      "重量",
-     "バンビ",
      "プライド"
     ],
     "queries": [
@@ -1742,7 +1735,6 @@
     "keywords": [
      "gym",
      "weights",
-     "Bamby",
      "pride"
     ],
     "queries": [
@@ -1755,7 +1747,6 @@
     "keywords": [
      "健身房",
      "重量",
-     "斑比",
      "自尊心"
     ],
     "queries": [
@@ -1770,7 +1761,6 @@
    "ja": {
     "summary": "ノアとウノがバンビのクール病をモノマネしてからかい、音楽の時はウノが兄のようだと話す",
     "keywords": [
-     "バンビ",
      "クール病",
      "コーチング",
      "音楽"
@@ -1783,7 +1773,6 @@
    "en": {
     "summary": "Noah and Eunho imitate and tease Bamby’s “cool disease,” while Noah praises Eunho’s professionalism with music",
     "keywords": [
-     "Bamby",
      "cool disease",
      "coaching",
      "music"
@@ -1796,7 +1785,6 @@
    "tw": {
     "summary": "諾亞和銀虎模仿並調侃斑比愛裝酷的「酷病」，並稱讚銀虎做音樂時很專業",
     "keywords": [
-     "斑比",
      "酷病",
      "指導",
      "音樂"

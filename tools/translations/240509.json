@@ -645,7 +645,7 @@
    "start": 1353,
    "ko": "은호가 어린이날 장난감을 사주고 싶었는데 플리가 1층 명품관 왓츠 미우를 외쳐 당황했다고 한다",
    "ja": {
-    "summary": "こどもの日におもちゃを買ってあげたいと言ったら、PLLIが1階ブランド館を叫び戸惑ったとウノが話す",
+    "summary": "ウノ、こどもの日におもちゃを買ってあげたいと言ったらPLLIが1階のブランド館と「Watch Me Woo」を口にして戸惑ったと話す",
     "keywords": [
      "こどもの日",
      "ワッチミウ",
@@ -829,15 +829,17 @@
     ]
    },
    "en": {
-    "summary": "Mentioning Noah’s squat joke, Eunho says he would’ve backed it up with a three-part harmony if he were there",
+    "summary": "Eunho mentions Noah’s squat joke and says that if he had been there, he would have added a harmony a third away",
     "keywords": [
      "squat",
      "full squat",
-     "harmony"
+     "harmony",
+     "harmony in thirds"
     ],
     "queries": [
      "Eunho Noah squat",
-     "Eunho full squat"
+     "Eunho full squat",
+     "Eunho Noah third harmony"
     ]
    },
    "tw": {

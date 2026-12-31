@@ -582,8 +582,7 @@
     "keywords": [
      "ゲーム序列",
      "身長",
-     "可愛さ",
-     "イェジュン"
+     "可愛さ"
     ],
     "queries": [
      "ハミン バンビ ゲーム序列",
@@ -595,8 +594,7 @@
     "keywords": [
      "game ranking",
      "height",
-     "cuteness",
-     "Yejun"
+     "cuteness"
     ],
     "queries": [
      "Hamin Bamby game ranking",
@@ -608,8 +606,7 @@
     "keywords": [
      "遊戲排名",
      "身高",
-     "可愛",
-     "藝俊"
+     "可愛"
     ],
     "queries": [
      "河玟 斑比 遊戲排名",
@@ -989,8 +986,7 @@
     "keywords": [
      "late-night snack",
      "cheetah",
-     "leopard",
-     "joke"
+     "leopard"
     ],
     "queries": [
      "Bamby Hamin snack",
@@ -1148,25 +1144,29 @@
    "start": 4541,
    "ko": "멤버들에게 안무를 가르쳐 줄 때 하민의 티칭 능력이 어마하다고 말하다가 밤비가 어마어마로 말실수를 한다",
    "ja": {
-    "summary": "メンバーに振り付けを教える時、ハミンの指導力が「すごい（オマオマ）」と言おうとしてバンビが「オマ」と言い間違える",
+    "summary": "バンビがハミンの振り付け指導力を褒めようとして「オマオマヘヨ（すごいです）」を「オマヘヨ」と言い間違えると、ハミンが魅力があふれすぎだと言う",
     "keywords": [
      "指導",
      "オマオマ",
      "言い間違い",
-     "振り付け"
+     "振り付け",
+     "オマヘヨ"
     ],
     "queries": [
      "バンビ オマヘヨ",
-     "ハミン 振り付け 指導"
+     "ハミン 振り付け 指導",
+     "ハミン ダンス指導"
     ]
    },
    "en": {
-    "summary": "While praising Hamin’s teaching skills as amazing (“eoma-eoma-hae-yo”), Bamby slips up and drops half the word, saying “eoma-hae-yo”",
+    "summary": "Praising how well Hamin teaches choreography, Bamby says “eoma-haeyo” instead of “eoma-eoma-haeyo” (amazing), and Hamin says he’s overflowing with charm",
     "keywords": [
      "teaching",
      "slip of the tongue",
      "word error",
-     "choreo"
+     "choreo",
+     "eoma-haeyo",
+     "eoma-eoma-haeyo"
     ],
     "queries": [
      "Bamby eoma-haeyo",
@@ -1174,11 +1174,13 @@
     ]
    },
    "tw": {
-    "summary": "誇獎河玟教舞能力很厲害（eoma-eoma-haeyo）時，斑比口誤少講了一個音，變成「eoma-haeyo」",
+    "summary": "斑比稱讚河玟教舞能力時，把「eoma-eoma-haeyo（非常厲害）」口誤說成「eoma-haeyo」，河玟說他魅力太滿了",
     "keywords": [
      "教學",
      "口誤",
-     "編舞"
+     "編舞",
+     "eoma-haeyo",
+     "eoma-eoma-haeyo"
     ],
     "queries": [
      "斑比 eoma-haeyo",
@@ -1388,8 +1390,7 @@
     "keywords": [
      "first impression",
      "current impression",
-     "icebreaker",
-     "joke"
+     "icebreaker"
     ],
     "queries": [
      "Hamin Bamby first impression",
@@ -1431,7 +1432,6 @@
     "keywords": [
      "getting close",
      "sociability",
-     "joke",
      "chilliness"
     ],
     "queries": [

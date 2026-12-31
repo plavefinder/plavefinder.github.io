@@ -1883,7 +1883,7 @@
    "start": 5501,
    "ko": "예준과 은호가 ‘고백하는 남갱갱’이라는 그림 주제를 보고 누가 예준을 그릴지 정한다",
    "ja": {
-    "summary": "告白するナムギャンギャンのお題に誰がイェジュンを描くか相談",
+    "summary": "イェジュンとウノ、「告白するナムギャンギャン」のお題を見て、どちらがイェジュンを描くか相談する",
     "keywords": [
      "告白",
      "ナムギャンギャン",
@@ -1896,7 +1896,7 @@
     ]
    },
    "en": {
-    "summary": "The prompt “Nam Gang Gang making a love confession” raises who draws Yejun",
+    "summary": "Yejun and Eunho get the prompt “Nam Gang Gang making a love confession” and discuss who will draw Yejun",
     "keywords": [
      "Nam Gang Gang",
      "love confession",
@@ -1909,7 +1909,7 @@
     ]
    },
    "tw": {
-    "summary": "看到南Gang Gang告白的題目，討論誰畫藝俊",
+    "summary": "藝俊和銀虎看到「南Gang Gang告白」的題目，討論誰來畫藝俊",
     "keywords": [
      "南Gang Gang",
      "告白",
@@ -2012,7 +2012,7 @@
    "start": 5898,
    "ko": "예준과 은호가 무슨 꽃인지 묻자 예준 꽃이라는 답을 정답으로 받아들인다",
    "ja": {
-    "summary": "何の花か聞いてイェジュンの花を正解に",
+    "summary": "イェジュンとウノ、何の花か尋ねて「イェジュンの花」という答えを正解にする",
     "keywords": [
      "花",
      "イェジュンの花",
@@ -2038,7 +2038,7 @@
     ]
    },
    "tw": {
-    "summary": "問這是什麼花，接受藝俊花為正解",
+    "summary": "藝俊和銀虎問這是什麼花，接受「藝俊花」為正解",
     "keywords": [
      "花",
      "藝俊花",
@@ -2313,7 +2313,7 @@
    "start": 6776,
    "ko": "예준과 은호가 갈틱폰의 예시 문장으로 방귀 뀌는 봉구를 보는 예준을 든다",
    "ja": {
-    "summary": "Gartic Phoneの例文はボングのおならを見るイェジュン",
+    "summary": "イェジュンとウノ、Gartic Phoneの例文に「おならをするボングを見るイェジュン」を挙げる",
     "keywords": [
      "ボング",
      "おなら",
@@ -2339,7 +2339,7 @@
     ]
    },
    "tw": {
-    "summary": "用藝俊看著Bonggu放屁當Gartic Phone例句",
+    "summary": "藝俊和銀虎用「藝俊看著Bonggu放屁」當Gartic Phone例句",
     "keywords": [
      "Bonggu",
      "放屁",

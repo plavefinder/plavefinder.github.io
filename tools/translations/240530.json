@@ -177,7 +177,7 @@
    "start": 502,
    "ko": "감기 기운이 있는 은호와 통화한 하민이 레슨 페이로 맛있는 걸 사주기로 했고 차돌 된장찌개를 먹었다고 전한다",
    "ja": {
-    "summary": "風邪気味のウノと通話したハミンが、レッスン代として美味しいものを奢る約束をし、チャドル味噌チゲを食べたと伝える",
+    "summary": "ハミンが風邪気味のウノと電話した話をし、あとで練習する時にウノがレッスン代として美味しいものを奢ってくれることになったと言う",
     "keywords": [
      "ウノ風邪",
      "チャドル味噌チゲ",
@@ -186,11 +186,12 @@
     ],
     "queries": [
      "ハミン ウノ 風邪 通話",
-     "ウノ チャドル味噌チゲ"
+     "ウノ チャドル味噌チゲ",
+     "ウノ ハミン レッスン お礼"
     ]
    },
    "en": {
-    "summary": "Hamin calls Eunho who has a cold, promising to buy him good food as a lesson fee and sharing that Eunho ate brisket soybean paste stew",
+    "summary": "Hamin talks about his call with Eunho, who feels a cold coming on, and says Eunho will treat him to good food at practice later as a lesson fee",
     "keywords": [
      "Eunho cold",
      "brisket stew",
@@ -199,11 +200,12 @@
     ],
     "queries": [
      "Hamin Eunho cold call",
-     "Eunho brisket stew"
+     "Eunho brisket stew",
+     "Eunho treat Hamin lesson fee"
     ]
    },
    "tw": {
-    "summary": "河玟和感冒的銀虎通話，說好要請好吃的當學費，並轉述銀虎吃了牛胸肉大醬湯",
+    "summary": "河玟聊到和有點感冒的銀虎通電話，說銀虎答應之後練習時請他吃好吃的當作學費",
     "keywords": [
      "銀虎感冒",
      "牛胸肉大醬湯",
@@ -212,7 +214,8 @@
     ],
     "queries": [
      "河玟 銀虎 感冒通話",
-     "銀虎 牛胸肉大醬湯"
+     "銀虎 牛胸肉大醬湯",
+     "銀虎 請河玟 吃飯"
     ]
    }
   },
@@ -1538,12 +1541,14 @@
    "start": 5596,
    "ko": "물고기 이름이 키다리게로 나오자 멤버들이 기다릴게로 받아치며 말장난을 한다",
    "ja": {
-    "summary": "魚の名前が「キダリゲ（待ってるよ）」と出ると、メンバーが「キダリルケ（待つからね）」とダジャレで返す",
+    "summary": "ゲームで脚の長いカニ「キダリゲ」が出ると、メンバーが「キダリルケ（待ってるね）」とダジャレで返す",
     "keywords": [
      "キダリゲ",
      "待ってるよ",
      "ダジャレ",
-     "魚"
+     "魚",
+     "脚の長いカニ",
+     "Kidarige"
     ],
     "queries": [
      "ハミン キダリゲ",
@@ -1551,12 +1556,15 @@
     ]
    },
    "en": {
-    "summary": "When a fish name pops up sounding like “waiting crab,” the members riff on it with puns on “Wait for you”",
+    "summary": "When the game shows a long-legged crab called kidarige, the members play on its sound with gidarilge, the Korean title of “Wait for you”",
     "keywords": [
      "waiting crab",
      "Wait for you",
      "pun",
-     "fish"
+     "fish",
+     "long-legged crab",
+     "kidarige",
+     "gidarilge"
     ],
     "queries": [
      "Hamin crab pun",
@@ -1564,12 +1572,14 @@
     ]
    },
    "tw": {
-    "summary": "看到魚的名字出現像「等你」的長腳蟹後，成員們接梗玩起了《等你》的雙關語",
+    "summary": "遊戲出現長腳蟹（kidarige）時，成員們拿韓文歌名gidarilge（等你）玩諧音梗",
     "keywords": [
      "長腳蟹",
      "等你",
      "雙關語",
-     "魚"
+     "魚",
+     "kidarige",
+     "gidarilge"
     ],
     "queries": [
      "河玟 長腳蟹",

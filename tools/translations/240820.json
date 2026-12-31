@@ -1025,7 +1025,8 @@
      "言い間違い",
      "焼きそば",
      "前腕筋",
-     "カスタネット"
+     "カスタネット",
+     "ヤッキ練習"
     ],
     "queries": [
      "ノア 焼きそば 言い間違い",
@@ -1033,12 +1034,14 @@
     ]
    },
    "en": {
-    "summary": "Noah’s slip of the tongue gets teased as wanting yakisoba, and Yejun says playing castanets worked out his forearms",
+    "summary": "When Noah says “yakki practice” instead of “instrument practice” (akki), the others ask if he wants yakisoba; Yejun says practicing castanets exercised his forearms",
     "keywords": [
      "slip of tongue",
      "yakisoba",
      "forearms",
-     "castanets"
+     "castanets",
+     "yakki practice",
+     "akki yakki"
     ],
     "queries": [
      "Noah yakisoba mistake",
@@ -1046,12 +1049,14 @@
     ]
    },
    "tw": {
-    "summary": "諾亞口誤說成「炒麵練習」被虧想吃日式炒麵，藝俊則說敲響板練到了前臂肌",
+    "summary": "諾亞把「樂器練習」（akki）說成「yakki練習」，被虧是不是想吃日式炒麵；藝俊則說練響板練到了前臂肌",
     "keywords": [
      "口誤",
      "日式炒麵",
      "前臂肌",
-     "響板"
+     "響板",
+     "yakki練習",
+     "akki yakki"
     ],
     "queries": [
      "諾亞 炒麵 口誤",
@@ -1281,7 +1286,9 @@
      "ポムポプ",
      "PUTV",
      "略称",
-     "新曲"
+     "新曲",
+     "Pump Up The Volume!",
+     "Peompeop"
     ],
     "queries": [
      "ポムポプ 意味",
@@ -1294,7 +1301,9 @@
      "abbreviation",
      "PUTV",
      "new song",
-     "Korean"
+     "Korean",
+     "Peompeop",
+     "Pump Up The Volume!"
     ],
     "queries": [
      "PUTV abbreviation",
@@ -1307,7 +1316,9 @@
      "簡稱",
      "PUTV",
      "新歌",
-     "Peompeob"
+     "Peompeob",
+     "Pump Up The Volume!",
+     "Peompeop"
     ],
     "queries": [
      "PUTV 簡稱",
@@ -1445,12 +1456,15 @@
    "start": 4780,
    "ko": "다이써, 닭갈비집, 캐나다 식당 등 온갖 곳에서 노래가 나온다는 말에 기뻐하다 노아가 테러 정복이라고 말실수를 한다",
    "ja": {
-    "summary": "あちこちの店で曲が流れると喜ぶ中、ノアがテラ征服を「テロ征服」と言い間違える",
+    "summary": "ダイソーやタッカルビ店、カナダの飲食店などで曲が流れると喜ぶ中、ノアが「テラ征服」を「テロ征服」と言い間違える",
     "keywords": [
      "テロ征服",
      "テラ征服",
      "言い間違い",
-     "お店"
+     "お店",
+     "ダイソー",
+     "タッカルビ",
+     "カナダ 飲食店"
     ],
     "queries": [
      "ノア テロ征服",
@@ -1458,12 +1472,15 @@
     ]
    },
    "en": {
-    "summary": "Rejoicing that their song plays in stores everywhere, Noah accidentally says “terror conquest” instead of “Terra conquest”",
+    "summary": "The members rejoice that their songs play at places from Daiso and dakgalbi restaurants to a restaurant in Canada; Noah accidentally says “terror conquest” instead of “Terra conquest”",
     "keywords": [
      "terror conquest",
      "Terra conquest",
      "mistake",
-     "stores"
+     "stores",
+     "Daiso",
+     "dakgalbi restaurant",
+     "Canada restaurant"
     ],
     "queries": [
      "Noah terror conquest",
@@ -1471,12 +1488,15 @@
     ]
    },
    "tw": {
-    "summary": "聽到各地商店都在播自己的歌很開心，諾亞卻口誤把「征服Terra」說成「征服恐怖攻擊」",
+    "summary": "成員聽到大創、辣炒雞排店、加拿大餐廳等都在播他們的歌很開心，諾亞卻把「征服Terra」口誤說成「征服恐怖攻擊」",
     "keywords": [
      "恐怖攻擊",
      "征服Terra",
      "口誤",
-     "商店"
+     "商店",
+     "大創",
+     "辣炒雞排店",
+     "加拿大餐廳"
     ],
     "queries": [
      "諾亞 征服Terra 口誤",

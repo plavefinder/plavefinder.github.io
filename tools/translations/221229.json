@@ -149,11 +149,13 @@
      "クリスマス",
      "マッテョンズ",
      "ボング",
-     "デビュー"
+     "デビュー",
+     "歌の練習"
     ],
     "queries": [
      "イェジュン クリスマス",
-     "イェジュン ボング"
+     "イェジュン ボング",
+     "バンビ 歌の練習"
     ]
    },
    "en": {
@@ -163,11 +165,13 @@
      "hyung line",
      "vocals",
      "Bonggu",
-     "debut"
+     "debut",
+     "vocal practice"
     ],
     "queries": [
      "Yejun Christmas vocals",
-     "Yejun vocals"
+     "Yejun vocals",
+     "Bamby vocal practice"
     ]
    },
    "tw": {
@@ -175,11 +179,13 @@
     "keywords": [
      "聖誕節",
      "大哥line",
-     "Bonggu"
+     "Bonggu",
+     "練歌"
     ],
     "queries": [
      "藝俊 聖誕節",
-     "藝俊 Bonggu"
+     "藝俊 Bonggu",
+     "斑比 練歌"
     ]
    }
   },
@@ -525,11 +531,12 @@
    "start": 1057,
    "ko": "예준과 노아가 예준의 콧구멍이 안 보이는 이유를 돌고래라 아가미가 있어서라고 농담한다",
    "ja": {
-    "summary": "イェジュンの鼻の穴が見えないのはイルカでエラがあるからと冗談",
+    "summary": "イェジュンとノア、イェジュンはイルカでエラがあるから鼻の穴が見えないのだと冗談を言う",
     "keywords": [
      "エラ",
      "マッテョンズ",
-     "イルカ"
+     "イルカ",
+     "鼻の穴"
     ],
     "queries": [
      "イェジュン エラ",
@@ -541,7 +548,8 @@
     "keywords": [
      "gills",
      "hyung line",
-     "dolphin"
+     "dolphin",
+     "nostrils"
     ],
     "queries": [
      "Yejun gills",
@@ -549,11 +557,12 @@
     ]
    },
    "tw": {
-    "summary": "笑說看不到藝俊鼻孔是因為海豚有鰓",
+    "summary": "藝俊和諾亞笑說看不到藝俊的鼻孔，是因為海豚有鰓",
     "keywords": [
      "魚鰓",
      "大哥line",
-     "海豚"
+     "海豚",
+     "鼻孔"
     ],
     "queries": [
      "藝俊 魚鰓",
@@ -1235,8 +1244,7 @@
      "トレカ"
     ],
     "queries": [
-     "ノア ノアのトレカ",
-     "ノア ノアのトレカ トレカ"
+     "ノア トレカ 選択"
     ]
    },
    "en": {
@@ -1247,7 +1255,7 @@
     ],
     "queries": [
      "Noah photocard",
-     "Noah photocard photocard"
+     "choose Noah photocard"
     ]
    },
    "tw": {
@@ -1258,8 +1266,7 @@
      "小卡"
     ],
     "queries": [
-     "諾亞 諾亞小卡",
-     "諾亞 諾亞小卡 小卡"
+     "諾亞 小卡 選擇"
     ]
    }
   },
@@ -1363,7 +1370,9 @@
      "マッテョンズ",
      "ビー玉レース",
      "Twitch",
-     "ゲーム"
+     "ゲーム",
+     "参加コマンド",
+     "チャット入力"
     ],
     "queries": [
      "イェジュン ビー玉レース Twitch",
@@ -1376,7 +1385,9 @@
     "keywords": [
      "hyung line",
      "marble race",
-     "Twitch"
+     "Twitch",
+     "raffle command",
+     "Twitch command"
     ],
     "queries": [
      "Yejun marble race Twitch",
@@ -1389,7 +1400,9 @@
     "keywords": [
      "大哥line",
      "彈珠賽",
-     "Twitch"
+     "Twitch",
+     "參加指令",
+     "聊天室指令"
     ],
     "queries": [
      "藝俊 彈珠賽 Twitch",
@@ -1639,13 +1652,15 @@
    "start": 3791,
    "ko": "노아가 예준의 아가미에 비빈 포카와 자기가 뽀뽀한 포카 중에 고르라고 하고 예준은 새것이라고 해명한다",
    "ja": {
-    "summary": "ノアがイェジュンのエラ付きか自分のキス付きか選ばせイェジュンは新品と弁明",
+    "summary": "ノアがイェジュンのエラにこすりつけたトレカと自分がキスしたトレカのどちらかを選ばせ、イェジュンは新品だと弁明",
     "keywords": [
      "エラ",
      "マッテョンズ",
      "ビー玉レース",
      "トレカ",
-     "エラ ビー玉レース"
+     "エラ ビー玉レース",
+     "キス",
+     "新品トレカ"
     ],
     "queries": [
      "ノア エラ",
@@ -1660,7 +1675,9 @@
      "hyung line",
      "marble race",
      "photocard",
-     "gills marble race"
+     "gills marble race",
+     "photocard kiss",
+     "new photocard"
     ],
     "queries": [
      "Noah gills",
@@ -1675,7 +1692,9 @@
      "大哥line",
      "彈珠賽",
      "小卡",
-     "魚鰓 彈珠賽"
+     "魚鰓 彈珠賽",
+     "親小卡",
+     "全新小卡"
     ],
     "queries": [
      "諾亞 魚鰓",
@@ -1876,7 +1895,7 @@
    "start": 4437,
    "ko": "예준의 입술이 닿은 포카를 달라는 요청에 노아가 아가미가 닿은 카드로 바꿔 말한다",
    "ja": {
-    "summary": "イェジュンの唇付きトレカの注文をノアがエラ付きに変更",
+    "summary": "イェジュンの唇が触れたトレカが欲しいというリクエストを、ノアがエラが触れたカードと言い換える",
     "keywords": [
      "唇",
      "マッテョンズ",
@@ -1920,12 +1939,14 @@
    "start": 4482,
    "ko": "노아가 예준이 포카를 코에 대고 냄새를 맡았다고 몰아가자 예준이 모함이라고 한다",
    "ja": {
-    "summary": "ノアがトレカを嗅いだとからかいイェジュンが濡れ衣と反論",
+    "summary": "ノアがイェジュンはトレカのにおいをかいだとからかい、イェジュンは濡れ衣だと反論",
     "keywords": [
      "匂い",
      "マッテョンズ",
      "トレカ",
-     "匂い トレカ"
+     "匂い トレカ",
+     "濡れ衣",
+     "においをかぐ"
     ],
     "queries": [
      "ノア 匂い",
@@ -1939,7 +1960,9 @@
      "sniffing",
      "hyung line",
      "photocard",
-     "sniffing photocard"
+     "sniffing photocard",
+     "false accusation",
+     "smelling photocard"
     ],
     "queries": [
      "Noah sniffing",
@@ -1952,7 +1975,9 @@
     "keywords": [
      "聞小卡",
      "大哥line",
-     "小卡"
+     "小卡",
+     "喊冤",
+     "聞小卡味道"
     ],
     "queries": [
      "諾亞 聞小卡",

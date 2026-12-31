@@ -261,7 +261,7 @@
    "start": 694,
    "ko": "하민이 운동 후 예준에게 연어 구이와 오차즈케를 해줬다고 하자 노아가 대흉근 맛보러 가고 연어까지 먹으면 금상첨화라며 부러워하고 근상첨화와 밤비 생기 말장난이 나온다",
    "ja": {
-    "summary": "ハミンが運動後に鮭の塩焼きとお茶漬けを作ったと話し、ノアが「錦上添花」をもじって筋上添花ダジャレが出る",
+    "summary": "ハミンが運動後にイェジュンに鮭の塩焼きとお茶漬けを作ったと話すと、ノアが大胸筋トレーニングと鮭をセットにした「錦上添花」の話をし、「筋上添花」のダジャレが出る",
     "keywords": [
      "鮭の塩焼き",
      "お茶漬け",
@@ -270,24 +270,28 @@
     ],
     "queries": [
      "ノア 筋上添花",
-     "ハミン 鮭 お茶漬け"
+     "ハミン 鮭 お茶漬け",
+     "イェジュン お茶漬け"
     ]
    },
    "en": {
-    "summary": "Hamin says he made grilled salmon and ochazuke for Yejun, sparking a muscle-pun version of “icing on the cake”",
+    "summary": "Hamin says he made grilled salmon and ochazuke for Yejun after their workout; Noah suggests training pecs and eating salmon, prompting a muscle pun on the Korean idiom for icing on the cake",
     "keywords": [
      "grilled salmon",
      "ochazuke",
      "pecs",
-     "wordplay"
+     "wordplay",
+     "geunsangcheomhwa"
     ],
     "queries": [
      "Noah muscle pun",
-     "Hamin salmon ochazuke"
+     "Hamin salmon ochazuke",
+     "Yejun Hamin ochazuke",
+     "Noah pecs salmon"
     ]
    },
    "tw": {
-    "summary": "河玟說運動後弄了烤鮭魚和茶泡飯給藝俊，引發諾亞的「筋上添花」諧音梗",
+    "summary": "河玟說運動後烤鮭魚、做茶泡飯給藝俊；諾亞提議練胸大肌再吃鮭魚，引出「錦上添花」變「筋上添花」的諧音梗",
     "keywords": [
      "烤鮭魚",
      "茶泡飯",
@@ -296,7 +300,8 @@
     ],
     "queries": [
      "諾亞 筋上添花",
-     "河玟 鮭魚 茶泡飯"
+     "河玟 鮭魚 茶泡飯",
+     "藝俊 河玟 茶泡飯"
     ]
    }
   },

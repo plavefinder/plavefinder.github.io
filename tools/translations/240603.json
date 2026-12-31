@@ -1397,7 +1397,6 @@
     "summary": "For a worry about soulless reactions, Hamin names Noah as a joke and says he keeps showing things until he gets the reaction he wants",
     "keywords": [
      "soulless reaction",
-     "joke",
      "empathy"
     ],
     "queries": [
@@ -1479,7 +1478,6 @@
     "keywords": [
      "buzz cut",
      "refusal practice",
-     "joke",
      "agree"
     ],
     "queries": [
@@ -1548,7 +1546,7 @@
    "start": 6941,
    "ko": "하민이 밤비처럼 책을 많이 읽겠다고 하자 밤비가 오해하지 말라며 책 많이 안 읽는다고 강조한다",
    "ja": {
-    "summary": "ハミンがバンビのように本をたくさん読むと言うと、バンビが誤解しないでと本は読まないと強調する",
+    "summary": "ハミンがバンビのように本をたくさん読むと言うと、バンビが誤解しないで、自分はそんなに本を読まないと強調する",
     "keywords": [
      "読書",
      "誤解",
@@ -1567,8 +1565,8 @@
      "happiness frequency"
     ],
     "queries": [
-     "Bamby doesn’t read books",
-     "Bamby happiness frequency"
+     "Bamby happiness frequency",
+     "Bamby doesn’t read much"
     ]
    },
    "tw": {

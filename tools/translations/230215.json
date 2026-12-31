@@ -117,7 +117,7 @@
    "start": 348,
    "ko": "노아와 밤비가 자리에서 일어나 피지크 포즈를 잡자고 한다",
    "ja": {
-    "summary": "ノア、立ち上がってフィジークのポーズを取ろうと提案",
+    "summary": "ノアとバンビ、立ち上がってフィジークのポーズを取る",
     "keywords": [
      "フィジーク",
      "ポーズ"
@@ -139,7 +139,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞提議站起來擺健體姿勢",
+    "summary": "諾亞和斑比站起來擺健體姿勢",
     "keywords": [
      "健體",
      "姿勢"
@@ -191,7 +191,7 @@
    "start": 740,
    "ko": "노아와 밤비가 노아의 바지가 슬랙스인지 레깅스인지 따진다",
    "ja": {
-    "summary": "ノアのパンツはスラックスかレギンスかで議論",
+    "summary": "ノアとバンビ、ノアのパンツがスラックスかレギンスかを議論する",
     "keywords": [
      "スラックス",
      "レギンス"
@@ -213,7 +213,7 @@
     ]
    },
    "tw": {
-    "summary": "討論諾亞穿的是西裝褲還是內搭褲",
+    "summary": "諾亞和斑比討論諾亞穿的是西裝褲還是內搭褲",
     "keywords": [
      "西裝褲",
      "內搭褲"
@@ -1243,9 +1243,9 @@
   },
   {
    "start": 4210,
-   "ko": "노아와 밤비가 게임에서 이기려면 조작 키를 바꾸면 된다고 한다",
+   "ko": "노아가 보통 이럴 때 조작 키를 바꾸면 이긴다고 했지만 굳이 안 바꾸고 정석으로 하겠다고 한다",
    "ja": {
-    "summary": "ノア、ゲームに勝つにはキー設定を変えればいいと話す",
+    "summary": "ノア、こういう時は操作キーを変えると勝てると言いつつ、あえて変えずに正攻法でいくと話す",
     "keywords": [
      "勝つ",
      "キー設定",
@@ -1257,7 +1257,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Bamby say remapping the keys is the way to win",
+    "summary": "Noah says switching keys usually wins in moments like this, but chooses to keep them and play it straight",
     "keywords": [
      "remapping the keys",
      "win",
@@ -1269,7 +1269,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞說想贏遊戲，改按鍵設定就好",
+    "summary": "諾亞說這種時候通常換按鍵就會贏，但還是決定不換，正正當當地打",
     "keywords": [
      "贏",
      "按鍵設定",
@@ -1362,7 +1362,7 @@
    "start": 4492,
    "ko": "노아와 밤비가 노랫말이 밥 세 끼로 들리는 대목을 짚는다",
    "ja": {
-    "summary": "ノア、歌詞が「ご飯3食」に聞こえる空耳ポイントを紹介",
+    "summary": "ノアとバンビ、曲の歌詞が韓国語の「パプセッキ（ご飯3食）」のように聞こえる空耳について話す",
     "keywords": [
      "ご飯3食",
      "空耳"
@@ -1373,7 +1373,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Bamby point out the misheard lyric that sounds like “three meals” in Korean",
+    "summary": "Noah and Bamby discuss a misheard lyric that sounds like the Korean words for three meals",
     "keywords": [
      "misheard lyric",
      "three meals"
@@ -1384,7 +1384,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞指出歌詞聽起來像韓文「三餐飯」的空耳片段",
+    "summary": "諾亞和斑比討論歌詞聽起來像韓文「吃三餐」的空耳片段",
     "keywords": [
      "三餐飯",
      "空耳"
@@ -1582,9 +1582,9 @@
   },
   {
    "start": 5348,
-   "ko": "노아와 밤비가 중간에 부장님 춤까지 보여 줬다고 정리한다",
+   "ko": "밤비가 아저씨 같았다고 하자 노아가 수긍하며 중간에 부장님 춤까지 보여 줬다고 정리한다",
    "ja": {
-    "summary": "ノア、途中で部長のダンスまで披露したと振り返る",
+    "summary": "バンビにおじさんっぽかったと言われたノアが認め、途中で部長ダンスまで見せたとまとめる",
     "keywords": [
      "部長",
      "ダンス"
@@ -1595,7 +1595,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Bamby recall even doing a boss dance along the way",
+    "summary": "Bamby says they came off a bit like old men, and Noah agrees, adding that he even did the office manager dance",
     "keywords": [
      "boss",
      "dance"
@@ -1606,7 +1606,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞回顧中途還表演了部長舞蹈",
+    "summary": "斑比說感覺有點像大叔，諾亞也認同，還說自己中途連部長舞都跳了",
     "keywords": [
      "部長",
      "舞蹈"
@@ -1621,7 +1621,7 @@
    "start": 5379,
    "ko": "노아와 밤비가 마지막 곡으로 빅뱅의 IF YOU를 고른다",
    "ja": {
-    "summary": "バンビ、最後の曲にBIGBANGの『IF YOU』を選ぶ",
+    "summary": "バンビがノアに、最後の曲はBIGBANGの「IF YOU」にしようと提案する",
     "keywords": [
      "BIGBANG",
      "IF YOU"
@@ -1643,7 +1643,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比最後一首選了BIGBANG的〈IF YOU〉",
+    "summary": "斑比提議和諾亞把BIGBANG的〈IF YOU〉當作最後一首歌",
     "keywords": [
      "BIGBANG",
      "IF YOU"

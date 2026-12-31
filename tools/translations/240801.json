@@ -269,7 +269,8 @@
      "ジャク",
      "言い間違い",
      "チョルボズ",
-     "チョルミョン"
+     "チョルミョン",
+     "ジャコン"
     ],
     "queries": [
      "ノア ジャコン ジャク",
@@ -277,29 +278,35 @@
     ]
    },
    "en": {
-    "summary": "Noah accidentally calls their original content “jjak” (zipper) instead of “jakon,” then teases scaredy cats Yejun and Bamby",
+    "summary": "Noah accidentally calls their self-produced content (jakon) “jakeu,” sounding like the Korean word for a zipper; they tease scaredy-cat duo Yejun and Bamby about jjolmyeon noodles",
     "keywords": [
      "zipper",
      "slip of tongue",
      "scaredy cats",
-     "spicy noodles"
+     "spicy noodles",
+     "jakeu",
+     "jjolmyeon"
     ],
     "queries": [
      "Noah jakon slip of tongue",
-     "Bamby scaredy cats"
+     "Bamby scaredy cats",
+     "Bamby jjolmyeon"
     ]
    },
    "tw": {
-    "summary": "諾亞把自製內容「自綜」口誤講成「拉鍊」，接著又拿膽小鬼組藝俊和斑比的筋麵話題開玩笑",
+    "summary": "諾亞把自製綜藝的韓文簡稱jakon說成像拉鍊的jakeu，又拿膽小鬼組藝俊和斑比聊起韓式勁麵（jjolmyeon）來開玩笑",
     "keywords": [
      "拉鍊",
      "口誤",
      "膽小鬼組",
-     "筋麵"
+     "筋麵",
+     "jakeu",
+     "jjolmyeon"
     ],
     "queries": [
      "諾亞 自綜 拉鍊 口誤",
-     "斑比 膽小鬼組"
+     "斑比 膽小鬼組",
+     "斑比 勁麵"
     ]
    }
   },
@@ -1435,7 +1442,9 @@
     ],
     "queries": [
      "ノア ウノ 病気になるぞ",
-     "ウノ 3分シャワー"
+     "ウノ 3分シャワー",
+     "ハミン 引っ越し祝い",
+     "ウノ 2分58秒"
     ]
    },
    "en": {
@@ -1449,7 +1458,9 @@
     ],
     "queries": [
      "Noah Eunho gonna get sick",
-     "Eunho 3 minute shower"
+     "Eunho 3 minute shower",
+     "Hamin housewarming",
+     "Eunho 2 minutes 58 seconds"
     ]
    },
    "tw": {
@@ -1463,7 +1474,9 @@
     ],
     "queries": [
      "諾亞 銀虎 你會生病",
-     "銀虎 3分鐘洗澡"
+     "銀虎 3分鐘洗澡",
+     "河玟 喬遷",
+     "銀虎 2分58秒"
     ]
    }
   },

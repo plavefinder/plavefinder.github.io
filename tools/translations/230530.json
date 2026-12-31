@@ -996,7 +996,8 @@
     "summary": "イェジュンとハミン、1番PLAVEと2番「待ってるね」を比べ投票多数の後者を仮採用",
     "keywords": [
      "待ってるね",
-     "投票多数"
+     "投票多数",
+     "Wait for you"
     ],
     "queries": [
      "イェジュン 待ってるね 投票多数",
@@ -1110,34 +1111,41 @@
     "keywords": [
      "呼び名",
      "呼び方",
-     "名前掛け声"
+     "名前掛け声",
+     "ボング",
+     "ボンビ"
     ],
     "queries": [
      "イェジュン 呼び名 Why?",
-     "イェジュン 呼び名 掛け声"
+     "イェジュン 呼び名 掛け声",
+     "バンビ 掛け声"
     ]
    },
    "en": {
     "summary": "Yejun and Hamin debate which nickname, Bonggu, Bongby or Bamby, to chant",
     "keywords": [
      "name options",
-     "name chant"
+     "name chant",
+     "Bongby"
     ],
     "queries": [
      "Yejun Why? fan chant",
-     "Yejun Why? name options"
+     "Yejun Why? name options",
+     "Bamby fan chant"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟討論應援稱呼要喊Bonggu、Bongby還是Bamby",
+    "summary": "藝俊和河玟討論斑比的應援稱呼要喊Bonggu、Bongby還是斑比",
     "keywords": [
      "應援稱呼",
      "稱呼選擇",
-     "姓名應援"
+     "姓名應援",
+     "Bongby"
     ],
     "queries": [
      "藝俊 應援稱呼 Why?",
-     "藝俊 應援稱呼 應援口號"
+     "藝俊 應援稱呼 應援口號",
+     "斑比 應援稱呼"
     ]
    }
   },

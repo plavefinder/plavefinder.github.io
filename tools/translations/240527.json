@@ -562,40 +562,37 @@
    "ja": {
     "summary": "ハミンが経験者イェジュンにコツを聞くと、兄たちがアステルムのタクシーラジオみたいだと突然褒め監獄を開く",
     "keywords": [
-     "ウノ",
-     "ハミン",
-     "イェジュン",
-     "経験者"
+     "経験者",
+     "褒め監獄"
     ],
     "queries": [
      "ハミン アステルム タクシー",
-     "ハミン 38分目"
+     "ハミン 38分目",
+     "ハミン イェジュン DJ コツ"
     ]
    },
    "en": {
     "summary": "Hamin asks veteran Yejun for tips, and the members suddenly praise him saying it sounded like Asterum taxi radio",
     "keywords": [
-     "Eunho",
-     "Hamin",
-     "Yejun",
-     "veteran"
+     "veteran",
+     "praise prison"
     ],
     "queries": [
      "Hamin Asterum taxi",
-     "Hamin 38 minutes"
+     "Hamin 38 minutes",
+     "Hamin Yejun DJ tips"
     ]
    },
    "tw": {
     "summary": "河玟向有經驗的藝俊請教秘訣，哥哥們卻突然稱讚說像Asterum計程車廣播，開啟稱讚監獄",
     "keywords": [
-     "銀虎",
-     "河玟",
-     "藝俊",
-     "有經驗"
+     "有經驗",
+     "稱讚監獄"
     ],
     "queries": [
      "河玟 Asterum 計程車",
-     "河玟 38分鐘"
+     "河玟 38分鐘",
+     "河玟 藝俊 DJ秘訣"
     ]
    }
   },
@@ -679,40 +676,37 @@
    "ja": {
     "summary": "ウノがBubbleのASMRモッパンの才能を自慢すると、ノアがゆっくり噛めと言いイェジュンが早食いに共感する",
     "keywords": [
-     "ウノ",
-     "ノア",
-     "イェジュン",
-     "ASMR"
+     "ASMR",
+     "Bubble ASMR"
     ],
     "queries": [
      "ウノ ASMR モッパン",
-     "イェジュン 早食い"
+     "イェジュン 早食い",
+     "ノア ゆっくり噛む"
     ]
    },
    "en": {
     "summary": "When Eunho boasts of his Bubble ASMR eating skills, Noah tells him to chew slowly while Yejun relates to eating fast",
     "keywords": [
-     "Eunho",
-     "Noah",
-     "Yejun",
-     "ASMR"
+     "ASMR",
+     "Bubble ASMR"
     ],
     "queries": [
      "Eunho ASMR mukbang",
-     "Yejun fast eater"
+     "Yejun fast eater",
+     "Noah chew slowly"
     ]
    },
    "tw": {
     "summary": "銀虎炫耀Bubble ASMR吃播才能，諾亞建議他咬慢一點，藝俊則很認同吃快才好吃",
     "keywords": [
-     "銀虎",
-     "諾亞",
-     "藝俊",
-     "ASMR"
+     "ASMR",
+     "Bubble ASMR"
     ],
     "queries": [
      "銀虎 ASMR 吃播",
-     "藝俊 吃快"
+     "藝俊 吃快",
+     "諾亞 慢慢咬"
     ]
    }
   },
@@ -720,42 +714,39 @@
    "start": 2785,
    "ko": "하민이 물만디와 빛하민디 애칭의 뜻을 설명하고 노아가 햇빛 못 봐서 빛이 됐다고 놀린다",
    "ja": {
-    "summary": "ハミンがムルマンディと光ハミンディのあだ名の意味を説明し、ノアが日に当たらないから光になったとからかう",
+    "summary": "イェジュンがムルマンディ、ハミンが光ハミンディの愛称の意味を説明すると、ノアがハミンに、褒め監獄に長くいて日に当たれず光になったんだと言う",
     "keywords": [
-     "ハミン",
-     "イェジュン",
-     "ノア",
      "あだ名"
     ],
     "queries": [
      "ムルマンディ 意味",
-     "光ハミンディ 意味"
+     "光ハミンディ 意味",
+     "イェジュン ムルマンディ",
+     "ハミン 光ハミンディ"
     ]
    },
    "en": {
-    "summary": "Hamin explains the Mulmandi and Light Hamin-D nicknames, and Noah teases he became “light” for missing sunlight",
+    "summary": "Yejun explains his nickname Mulmandi and Hamin explains Light Hamin-D; Noah tells Hamin he turned into light after so long in praise prison without sunlight",
     "keywords": [
-     "Hamin",
-     "Yejun",
-     "Noah",
      "nickname"
     ],
     "queries": [
      "Mulmandi meaning",
-     "Light Hamin-D meaning"
+     "Light Hamin-D meaning",
+     "Yejun Mulmandi",
+     "Hamin Light Hamin-D"
     ]
    },
    "tw": {
-    "summary": "河玟解釋Mulmandi和光河玟D的暱稱由來，諾亞開玩笑說他曬不到太陽才變成光",
+    "summary": "藝俊解釋Mulmandi、河玟解釋光河玟D的暱稱由來，諾亞對河玟說他是在稱讚監獄待太久曬不到太陽，才變成了光",
     "keywords": [
-     "河玟",
-     "藝俊",
-     "諾亞",
      "暱稱"
     ],
     "queries": [
      "Mulmandi 意思",
-     "光河玟D 意思"
+     "光河玟D 意思",
+     "藝俊 Mulmandi",
+     "河玟 光河玟D"
     ]
    }
   },
@@ -922,40 +913,40 @@
    "ja": {
     "summary": "ハミンがベクヒョンの「Bambi」の後にクンジャンディに触れると、イェジュンが細マッチョみたいだと返す",
     "keywords": [
-     "ハミン",
-     "イェジュン",
      "ノア",
-     "クンジャンディ"
+     "クンジャンディ",
+     "ベクヒョン Bambi"
     ],
     "queries": [
      "ノア クンジャンディ",
-     "イェジュン 細マッチョ"
+     "イェジュン 細マッチョ",
+     "ハミン クンジャンディ"
     ]
    },
    "en": {
     "summary": "After Baekhyun’s “Bambi,” Hamin mentions “Geunjandi,” and Yejun jokes it sounds like lean muscle",
     "keywords": [
-     "Hamin",
-     "Yejun",
      "Noah",
-     "Geunjandi"
+     "Geunjandi",
+     "Baekhyun Bambi"
     ],
     "queries": [
      "Noah Geunjandi",
-     "Yejun lean muscle"
+     "Yejun lean muscle",
+     "Hamin Geunjandi"
     ]
    },
    "tw": {
     "summary": "在伯賢的《Bambi》之後河玟提到「Geunjandi」，藝俊接話說聽起來很像精瘦肌肉",
     "keywords": [
-     "河玟",
-     "藝俊",
      "諾亞",
-     "Geunjandi"
+     "Geunjandi",
+     "伯賢 Bambi"
     ],
     "queries": [
      "諾亞 Geunjandi",
-     "藝俊 精瘦肌肉"
+     "藝俊 精瘦肌肉",
+     "河玟 Geunjandi"
     ]
    }
   },
@@ -1313,40 +1304,39 @@
    "ja": {
     "summary": "ハミンがティッシュ風の「チャル・プルリジ」、ウノが「ドドルフィン」、バンビが「来週また会いましょうPLLIz」候補を出す",
     "keywords": [
-     "ハミン",
-     "ウノ",
-     "バンビ",
-     "締めコメント"
+     "締めコメント",
+     "PLLIz"
     ],
     "queries": [
      "ウノ ドドルフィン",
-     "バンビ PLLIズ"
+     "バンビ PLLIズ",
+     "ハミン チャル・プルリジ"
     ]
    },
    "en": {
     "summary": "For closing line options, Hamin offers a tissue pun, Eunho suggests “Do-dolphin,” and Bamby gives “See you next week, PLLIz”",
     "keywords": [
-     "Hamin",
-     "Eunho",
-     "Bamby",
-     "closing line"
+     "closing line",
+     "jal pulliji",
+     "PLLIz"
     ],
     "queries": [
      "Eunho Dodolphin",
-     "Bamby PLLIz"
+     "Bamby PLLIz",
+     "Hamin tissue pun"
     ]
    },
    "tw": {
     "summary": "河玟提出像衛生紙的「好好解開吧PLLI」、銀虎提「都多芬」、斑比提「下週再見PLLIz」的結尾台詞候選",
     "keywords": [
-     "河玟",
-     "銀虎",
-     "斑比",
-     "結尾台詞"
+     "結尾台詞",
+     "jal pulliji",
+     "PLLIz"
     ],
     "queries": [
      "銀虎 都多芬",
-     "斑比 PLLIz"
+     "斑比 PLLIz",
+     "河玟 衛生紙雙關"
     ]
    }
   },
@@ -1467,40 +1457,38 @@
    "ja": {
     "summary": "夜食トークでウノがアルコプチャンを挙げ、バンビはキングストロベリー、ノアは食事制限中でピザを恋しがる",
     "keywords": [
-     "ウノ",
-     "バンビ",
-     "ノア",
-     "夜食"
+     "夜食",
+     "野菜なし コプチャン"
     ],
     "queries": [
      "ウノ アルコプチャン",
-     "バンビ キングストロベリー"
+     "バンビ キングストロベリー",
+     "ノア ピザ"
     ]
    },
    "en": {
     "summary": "During late-night snack talk, Eunho mentions grilled intestines, Bamby says king strawberry, and dieting Noah misses pizza",
     "keywords": [
-     "Eunho",
-     "Bamby",
-     "Noah",
-     "late-night snack"
+     "late-night snack",
+     "gopchang without vegetables"
     ],
     "queries": [
      "Eunho intestines",
-     "Bamby king strawberry"
+     "Bamby king strawberry",
+     "Noah pizza"
     ]
    },
    "tw": {
-    "summary": "聊到宵夜時銀虎說想吃烤腸，斑比說草莓王，飲食控制中的諾亞則非常想念披薩",
+    "summary": "聊到宵夜時銀虎說想吃不加蔬菜的烤豬腸，斑比提到大草莓，飲食控制中的諾亞想念披薩",
     "keywords": [
-     "銀虎",
-     "斑比",
-     "諾亞",
-     "宵夜"
+     "宵夜",
+     "烤豬腸"
     ],
     "queries": [
      "銀虎 烤腸",
-     "斑比 草莓王"
+     "斑比 草莓王",
+     "諾亞 披薩",
+     "銀虎 豬腸"
     ]
    }
   },
@@ -1547,40 +1535,37 @@
    "ja": {
     "summary": "トッポッキの餅派バンビと練り物派イェジュンが3対2に分かれ、ノアの別食べ法とウノのサンチュ包み法が出る",
     "keywords": [
-     "ウノ",
-     "ノア",
-     "イェジュン",
-     "トッポッキ"
+     "トッポッキ",
+     "3対2"
     ],
     "queries": [
      "PLAVE 餅派 練り物派",
-     "ウノ サンチュ包み"
+     "ウノ サンチュ包み",
+     "ノア 別々に食べる"
     ]
    },
    "en": {
     "summary": "Members split 3-to-2 between rice cakes (Bamby) and fish cakes (Yejun), sharing Noah’s eating style and Eunho’s lettuce wrap method",
     "keywords": [
-     "Eunho",
-     "Noah",
-     "Yejun",
-     "tteokbokki"
+     "tteokbokki",
+     "3 to 2"
     ],
     "queries": [
      "PLAVE tteokbokki debate",
-     "Eunho lettuce wrap"
+     "Eunho lettuce wrap",
+     "Noah eat separately"
     ]
    },
    "tw": {
-    "summary": "辣炒年糕的年糕派斑比與魚板派藝俊分成3比2，還分享了諾亞的分開吃法與銀虎的生菜包肉吃法",
+    "summary": "辣炒年糕的年糕派斑比與魚板派藝俊分成3比2，諾亞分享分開吃法，銀虎則分享用生菜包著吃的方法",
     "keywords": [
-     "銀虎",
-     "諾亞",
-     "藝俊",
-     "辣炒年糕"
+     "辣炒年糕",
+     "3比2"
     ],
     "queries": [
      "PLAVE 年糕派 魚板派",
-     "銀虎 生菜包飯"
+     "銀虎 生菜包辣炒年糕",
+     "諾亞 分開吃"
     ]
    }
   },
@@ -1590,9 +1575,6 @@
    "ja": {
     "summary": "ハミンがゲストとして最高のメンバーに名脇役のバンビを選ぶと、ウノがセンスがないとからかう",
     "keywords": [
-     "ハミン",
-     "バンビ",
-     "ウノ",
      "ゲスト"
     ],
     "queries": [
@@ -1603,22 +1585,16 @@
    "en": {
     "summary": "When Hamin picks Bamby as the best guest for his supporting role, Eunho jokingly says Hamin has no eye for talent",
     "keywords": [
-     "Hamin",
-     "Bamby",
-     "Eunho",
      "guest"
     ],
     "queries": [
      "Hamin best guest Bamby",
-     "Eunho joke"
+     "Eunho no eye for talent"
     ]
    },
    "tw": {
     "summary": "河玟選出最棒的來賓是可以畫龍點睛的斑比，銀虎開玩笑說他沒眼光",
     "keywords": [
-     "河玟",
-     "斑比",
-     "銀虎",
      "來賓"
     ],
     "queries": [
@@ -1636,11 +1612,13 @@
      "バンビ",
      "ハミン",
      "イェジュン",
-     "月曜薬"
+     "月曜薬",
+     "アンジュ"
     ],
     "queries": [
      "バンビ 夜のおつまみ",
-     "ハミン 月曜薬"
+     "ハミン 月曜薬",
+     "イェジュン 月曜病 特効薬"
     ]
    },
    "en": {
@@ -1649,11 +1627,13 @@
      "Bamby",
      "Hamin",
      "Yejun",
-     "resolution"
+     "resolution",
+     "anju snack settle"
     ],
     "queries": [
      "Bamby anju pun",
-     "Hamin Monday cure"
+     "Hamin Monday cure",
+     "Yejun Monday cure"
     ]
    },
    "tw": {
@@ -1662,11 +1642,13 @@
      "斑比",
      "河玟",
      "藝俊",
-     "週一藥"
+     "週一藥",
+     "anju"
     ],
     "queries": [
      "斑比 下酒菜 雙關",
-     "河玟 週一藥"
+     "河玟 週一藥",
+     "藝俊 週一症候群 解藥"
     ]
    }
   },

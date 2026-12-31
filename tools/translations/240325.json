@@ -608,7 +608,7 @@
    "start": 1675,
    "ko": "응원봉 애칭을 보다가 노아가 대도 않는이라고 말실수를 하고 내 연봉을 좋아한다",
    "ja": {
-    "summary": "ペンライトの愛称を見ながらノアが「デドデヌン」を「デドアンヌン」と言い間違え、候補の「ネヨンボン（私の年俸）」を気に入る",
+    "summary": "ノアがペンライトの愛称を見ながら「デドアンヌン」と言い間違え、「ネヨンボン（私の年俸）」を気に入る",
     "keywords": [
      "ペンライト愛称",
      "デドアンヌン",
@@ -617,11 +617,12 @@
     ],
     "queries": [
      "ノア ペンライト愛称",
-     "バンビ デドアンヌン 言い間違い"
+     "バンビ デドアンヌン 言い間違い",
+     "ノア デドアンヌン"
     ]
    },
    "en": {
-    "summary": "While reviewing light stick nicknames, Noah says “daedo anneun” instead of “daedo doeneun” and likes “nae yeonbong,” a pun meaning my annual salary",
+    "summary": "While reviewing light stick nicknames, Noah makes the verbal slip “daedo anneun” and likes “nae yeonbong,” a pun meaning my annual salary",
     "keywords": [
      "light stick nickname",
      "daedo anneun",
@@ -630,11 +631,12 @@
     ],
     "queries": [
      "Noah light stick nickname",
-     "Bamby daedo anneun verbal slip"
+     "Bamby daedo anneun verbal slip",
+     "Noah daedo anneun"
     ]
    },
    "tw": {
-    "summary": "諾亞看應援棒暱稱時把daedo doeneun說成daedo anneun，並很喜歡nae yeonbong（年薪）",
+    "summary": "諾亞看應援棒暱稱時口誤說daedo anneun，並喜歡nae yeonbong（我的年薪）",
     "keywords": [
      "應援棒暱稱",
      "daedo anneun",
@@ -643,7 +645,8 @@
     ],
     "queries": [
      "諾亞 應援棒暱稱",
-     "斑比 daedo anneun 口誤"
+     "斑比 daedo anneun 口誤",
+     "諾亞 daedo anneun"
     ]
    }
   },

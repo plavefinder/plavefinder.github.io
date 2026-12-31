@@ -531,33 +531,39 @@
     "summary": "イェジュン、ノアが最後の挨拶をする瞬間に泣いてるのと繰り返す",
     "keywords": [
      "泣いてるの",
-     "繰り返す"
+     "繰り返す",
+     "ノロロン"
     ],
     "queries": [
      "イェジュン 泣いてるの 繰り返す",
-     "イェジュン 泣いてるの"
+     "イェジュン 泣いてるの",
+     "ノア 泣いてるの"
     ]
    },
    "en": {
     "summary": "Yejun repeatedly asks are you crying as Noah tries to say goodbye",
     "keywords": [
      "are you crying",
-     "say goodbye"
+     "say goodbye",
+     "Nororong"
     ],
     "queries": [
      "Yejun are you crying say goodbye",
-     "Yejun are you crying"
+     "Yejun are you crying",
+     "Noah are you crying"
     ]
    },
    "tw": {
-    "summary": "藝俊諾亞要道別時不停重複問你哭了嗎",
+    "summary": "藝俊趁諾亞準備道別時，不停重複問「你哭了嗎？」",
     "keywords": [
      "重複問",
-     "你哭了嗎"
+     "你哭了嗎",
+     "Nororong"
     ],
     "queries": [
      "藝俊 重複問 你哭了嗎",
-     "藝俊 重複問"
+     "藝俊 重複問",
+     "諾亞 你哭了嗎"
     ]
    }
   },

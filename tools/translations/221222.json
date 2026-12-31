@@ -120,32 +120,41 @@
     "summary": "ノア、イェジュンならもっと雪を積もらせるべきと残雪をほこりに例える",
     "keywords": [
      "雪",
-     "ツリー"
+     "ツリー",
+     "ほこり",
+     "雪を積もらせる"
     ],
     "queries": [
      "ノア 雪",
-     "ノア ツリー"
+     "ノア ツリー",
+     "ノア ほこり"
     ]
    },
    "en": {
     "summary": "Noah says Yejun should have kept the snow falling and compares what’s left to dust",
     "keywords": [
      "snow",
-     "Christmas tree"
+     "Christmas tree",
+     "dust",
+     "snow buildup"
     ],
     "queries": [
-     "Noah snow Christmas tree"
+     "Noah snow Christmas tree",
+     "Noah dust"
     ]
    },
    "tw": {
     "summary": "諾亞說藝俊應該讓雪一直下，剩下的雪像灰塵",
     "keywords": [
      "雪",
-     "聖誕樹"
+     "聖誕樹",
+     "灰塵",
+     "積雪"
     ],
     "queries": [
      "諾亞 雪",
-     "諾亞 雪 聖誕樹"
+     "諾亞 雪 聖誕樹",
+     "諾亞 灰塵"
     ]
    }
   },
@@ -1100,7 +1109,9 @@
     "summary": "ノア、グループへの言葉に「PLAVEデビューしよう」を注文",
     "keywords": [
      "デビュー",
-     "クリスマスツリー"
+     "クリスマスツリー",
+     "クッキー",
+     "デビューしよう"
     ],
     "queries": [
      "ノア デビュー クリスマスツリー"
@@ -1122,7 +1133,8 @@
     "keywords": [
      "出道",
      "聖誕樹",
-     "餅乾"
+     "餅乾",
+     "PLAVE出道吧"
     ],
     "queries": [
      "諾亞 出道 聖誕樹"

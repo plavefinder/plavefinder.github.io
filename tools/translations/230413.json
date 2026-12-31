@@ -246,11 +246,13 @@
    "start": 690,
    "ko": "노아·밤비·은호가 아삭한 토스트를 먹었다며 딸기잼과 사과잼으로 말장난한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、サクサクトーストからイチゴジャムとリンゴジャムで言葉遊び",
+    "summary": "ノア・バンビ・ウノ、サクサクのトーストを食べたと話し、イチゴジャムと「謝罪／リンゴ」をかけたリンゴジャムで冗談を言う",
     "keywords": [
      "イチゴジャム",
      "リンゴジャム",
-     "食事メニュー"
+     "食事メニュー",
+     "トースト",
+     "謝罪ジャム"
     ],
     "queries": [
      "ノア イチゴジャム リンゴジャム",
@@ -258,11 +260,13 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho play with strawberry jam and apple jam after crunchy toast",
+    "summary": "Noah, Bamby, and Eunho talk about crunchy toast and joke with strawberry jam and apple jam, punning on the Korean word for apple/apology",
     "keywords": [
      "strawberry jam",
      "apple jam",
-     "Meal choices"
+     "Meal choices",
+     "toast",
+     "apple apology pun"
     ],
     "queries": [
      "Noah strawberry jam apple jam",
@@ -270,11 +274,13 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎聊酥脆吐司，拿草莓果醬和蘋果果醬玩諧音",
+    "summary": "諾亞、斑比、銀虎聊酥脆吐司，拿草莓果醬和蘋果果醬開玩笑；韓文的蘋果和道歉同音",
     "keywords": [
      "草莓果醬",
      "蘋果果醬",
-     "餐點"
+     "餐點",
+     "吐司",
+     "蘋果 道歉"
     ],
     "queries": [
      "諾亞 草莓果醬 蘋果果醬",

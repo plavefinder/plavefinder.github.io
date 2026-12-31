@@ -152,7 +152,6 @@
     "keywords": [
      "9th grade",
      "school",
-     "joke",
      "encouragement"
     ],
     "queries": [
@@ -355,7 +354,9 @@
      "虫",
      "サムスコ",
      "アステルム",
-     "褒め監獄"
+     "褒め監獄",
+     "人間サムスコ",
+     "虫退治"
     ],
     "queries": [
      "ハミン 虫 嫌い",
@@ -368,7 +369,9 @@
      "bugs",
      "Samsco",
      "Asterum",
-     "Praise Prison"
+     "Praise Prison",
+     "human pest control",
+     "human Samsco"
     ],
     "queries": [
      "Hamin hates bugs",
@@ -381,7 +384,9 @@
      "蟲",
      "Samsco",
      "Asterum",
-     "稱讚監獄"
+     "稱讚監獄",
+     "害蟲防治",
+     "人類Samsco"
     ],
     "queries": [
      "河玟 討厭蟲",
@@ -1505,7 +1510,9 @@
      "カバー",
      "むせる",
      "ダジャレ",
-     "夏"
+     "夏",
+     "サレ",
+     "サレイ"
     ],
     "queries": [
      "イェジュン Summer カバー",
@@ -1519,11 +1526,13 @@
      "cover",
      "coughing",
      "pun",
-     "summer"
+     "sare sarye pun"
     ],
     "queries": [
      "Yejun Summer cover",
-     "Yejun Hamin pun"
+     "Yejun Hamin pun",
+     "Yejun choking",
+     "Hamin reward pun"
     ]
    },
    "tw": {
@@ -1533,11 +1542,14 @@
      "翻唱",
      "嗆到",
      "諧音梗",
-     "夏天"
+     "夏天",
+     "sare sarye"
     ],
     "queries": [
      "藝俊 Summer 翻唱",
-     "藝俊 嗆到 諧音梗"
+     "藝俊 嗆到 諧音梗",
+     "藝俊 嗆到",
+     "河玟 謝禮"
     ]
    }
   },
@@ -1716,7 +1728,9 @@
      "一人飯",
      "一人焼肉",
      "しゃぶしゃぶ",
-     "ダジャレ"
+     "ダジャレ",
+     "各しゃぶ",
+     "しゃぶしゃぶしゃぶ"
     ],
     "queries": [
      "イェジュン ハミン 一人飯",
@@ -1724,12 +1738,14 @@
     ]
    },
    "en": {
-    "summary": "Choosing a solo buffet over an amusement park, they talk about solo BBQ and joke about calling solo shabu-shabu “single shabu”",
+    "summary": "Yejun and Hamin choose eating at a buffet alone over an amusement park, discuss solo BBQ, and joke that individual hotpots are “gak shabu” and three people mean “shabu-shabu-shabu”",
     "keywords": [
      "solo dining",
      "solo BBQ",
      "shabu-shabu",
-     "pun"
+     "pun",
+     "gak shabu",
+     "shabu-shabu-shabu"
     ],
     "queries": [
      "Yejun Hamin solo dining",
@@ -1737,12 +1753,14 @@
     ]
    },
    "tw": {
-    "summary": "在獨自吃吃到飽對去遊樂園中選了吃到飽，並聊起獨自吃烤肉的經驗，還把一人涮涮鍋稱為「各涮」開諧音玩笑",
+    "summary": "藝俊和河玟在獨自吃到飽或去遊樂園之間選了吃到飽，討論一人烤肉，還開玩笑說一人一鍋叫「各涮」，三人就叫「涮涮涮」",
     "keywords": [
      "獨食",
      "獨自吃烤肉",
      "涮涮鍋",
-     "諧音梗"
+     "諧音梗",
+     "各涮",
+     "涮涮涮"
     ],
     "queries": [
      "藝俊 河玟 獨食",

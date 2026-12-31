@@ -1335,12 +1335,13 @@
    "start": 3930,
    "ko": "하민이 노아가 다른 곡을 하라고 해서 힘들었다고 말하자 노아가 실력이 많이 늘었다고 칭찬하고 말실수로 웃음을 준다",
    "ja": {
-    "summary": "ハミンがノアに別の曲にしろと言われて大変だったと話すと、ノアがすごく上手くなったと褒めて言い間違いで笑わせる",
+    "summary": "ハミンが別の曲を提案されて苦労したと話すと、ノアが上達を褒め、センターに寄った髪を「前に寄った髪」と言い間違える",
     "keywords": [
      "称賛",
      "歌唱力",
      "言い間違い",
-     "前に寄った"
+     "前に寄った",
+     "センターに寄った髪"
     ],
     "queries": [
      "ハミン ノア 称賛",
@@ -1348,29 +1349,33 @@
     ]
    },
    "en": {
-    "summary": "Hamin says it was tough when Noah suggested another song; Noah praises how much he improved and slips up for laughs",
+    "summary": "Hamin says Noah suggested another song and it was tough; Noah praises his singing improvement and calls his center-parted hair “hair swept forward” by mistake",
     "keywords": [
      "praise",
      "singing skill",
      "slip of tongue",
-     "hair forward"
+     "hair forward",
+     "center hair"
     ],
     "queries": [
      "Hamin Noah praise",
-     "Noah slip of tongue"
+     "Noah slip of tongue",
+     "Noah hair swept forward"
     ]
    },
    "tw": {
-    "summary": "河玟說諾亞曾建議他換歌讓他很辛苦，諾亞稱讚他進步很多，還口誤逗笑大家",
+    "summary": "河玟說諾亞曾建議他換歌，讓他很辛苦；諾亞稱讚他唱功進步，卻把往中間集中的頭髮說成往前集中的頭髮",
     "keywords": [
      "稱讚",
      "歌唱實力",
      "口誤",
-     "往前集中"
+     "往前集中",
+     "中間集中"
     ],
     "queries": [
      "河玟 諾亞 稱讚",
-     "諾亞 口誤"
+     "諾亞 口誤",
+     "諾亞 頭髮往前"
     ]
    }
   },
@@ -1555,7 +1560,9 @@
      "雨のラプソディ",
      "イム・ジェヒョン",
      "ソルチャ",
-     "延長戦"
+     "延長戦",
+     "Rhapsody of Sadness",
+     "ジャージャー麺"
     ],
     "queries": [
      "ハミン 雨のラプソディ",
@@ -1563,16 +1570,18 @@
     ]
    },
    "en": {
-    "summary": "For the encore, Hamin sings Lim Jae-hyun’s “Rhapsody of Sadness,” and Noah gives him the nickname “Ssoljja”",
+    "summary": "In the extra time, Hamin sings Lim Jae-hyun’s “Rhapsody of Sadness”; Noah jokes about jjajangmyeon pouring out, leading to the nickname “Ssoljja”",
     "keywords": [
      "Rhapsody of Sadness",
      "Lim Jae-hyun",
      "Ssoljja",
-     "extra time"
+     "extra time",
+     "jjajangmyeon"
     ],
     "queries": [
      "Hamin Rhapsody of Sadness",
-     "Noah Ssoljja"
+     "Noah Ssoljja",
+     "Noah Ssoljja noodles"
     ]
    },
    "tw": {
@@ -1581,7 +1590,9 @@
      "雨的狂想曲",
      "林在鉉",
      "Ssoljja",
-     "加時賽"
+     "加時賽",
+     "Rhapsody of Sadness",
+     "炸醬麵"
     ],
     "queries": [
      "河玟 雨的狂想曲",

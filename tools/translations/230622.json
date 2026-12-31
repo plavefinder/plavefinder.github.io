@@ -352,33 +352,40 @@
     "summary": "ウノ、好きなのはアサリカルグクス、苦手なのはメセンイと鶏の足",
     "keywords": [
      "アサリカルグクス",
-     "鶏の足"
+     "鶏の足",
+     "メセンイ"
     ],
     "queries": [
      "ウノ アサリカルグクス 鶏の足",
-     "ウノ アサリカルグクス"
+     "ウノ アサリカルグクス",
+     "ウノ メセンイ"
     ]
    },
    "en": {
     "summary": "Eunho likes clam kalguksu and dislikes seaweed fulvescens and chicken feet",
     "keywords": [
      "clam kalguksu",
-     "chicken feet"
+     "chicken feet",
+     "maesaengi"
     ],
     "queries": [
      "Eunho clam kalguksu chicken feet",
-     "Eunho clam kalguksu"
+     "Eunho clam kalguksu",
+     "Eunho maesaengi"
     ]
    },
    "tw": {
     "summary": "銀虎最愛蛤蜊刀切麵，不愛細綠藻和雞爪",
     "keywords": [
      "蛤蜊刀切麵",
-     "雞爪"
+     "雞爪",
+     "細綠藻",
+     "maesaengi"
     ],
     "queries": [
      "銀虎 蛤蜊刀切麵 雞爪",
-     "銀虎 蛤蜊刀切麵"
+     "銀虎 蛤蜊刀切麵",
+     "銀虎 細綠藻"
     ]
    }
   },

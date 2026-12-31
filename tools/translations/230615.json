@@ -483,7 +483,8 @@
     ],
     "queries": [
      "バンビ 末っ子ライン ダンスライン",
-     "バンビ 末っ子ライン"
+     "バンビ 末っ子ライン",
+     "ウノ ハミン ダンスライン"
     ]
    },
    "en": {
@@ -494,18 +495,20 @@
     ],
     "queries": [
      "Eunho dance styles maknae line",
-     "Eunho dance styles"
+     "Eunho dance styles",
+     "Eunho Hamin dance lines"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟聽到銀虎河玟的忙內line舞蹈線條相似",
+    "summary": "斑比、銀虎、河玟收到留言，說忙內line的銀虎和河玟舞蹈動作線條很像",
     "keywords": [
      "忙內line",
      "舞蹈線條"
     ],
     "queries": [
      "斑比 忙內line 舞蹈線條",
-     "斑比 忙內line"
+     "斑比 忙內line",
+     "銀虎 河玟 舞蹈線條"
     ]
    }
   },

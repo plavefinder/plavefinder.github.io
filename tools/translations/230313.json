@@ -278,11 +278,14 @@
     "keywords": [
      "背中",
      "待ってるね",
-     "MV鑑賞"
+     "MV鑑賞",
+     "バイク",
+     "Wait for you"
     ],
     "queries": [
      "イェジュン 背中 待ってるね",
-     "イェジュン 背中 MV鑑賞"
+     "イェジュン 背中 MV鑑賞",
+     "バンビ ウノ 背中"
     ]
    },
    "en": {
@@ -290,23 +293,27 @@
     "keywords": [
      "back",
      "Wait for you",
-     "MV reaction"
+     "MV reaction",
+     "motorcycle"
     ],
     "queries": [
      "Yejun back Wait for you",
-     "Yejun back MV reaction"
+     "Yejun back MV reaction",
+     "Bamby Eunho back"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟唸出問斑比銀虎的背怎麼樣的提問",
+    "summary": "藝俊、斑比、河玟唸出一則問斑比「銀虎的背感覺怎麼樣」的提問",
     "keywords": [
      "背",
      "等你",
-     "MV解析"
+     "MV解析",
+     "機車"
     ],
     "queries": [
      "藝俊 背 等你",
-     "藝俊 背 MV解析"
+     "藝俊 背 MV解析",
+     "斑比 銀虎 背"
     ]
    }
   },
@@ -536,11 +543,12 @@
    "start": 2042,
    "ko": "멤버들이 기다릴게 3단 고음의 주인공으로 밤비를 지목한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、『「待ってるね」』の3段高音はバンビと明かす",
+    "summary": "イェジュン・バンビ・ハミン、「待ってるね」の3段高音はバンビと明かす",
     "keywords": [
      "待ってるね",
      "3段高音",
-     "MV鑑賞"
+     "MV鑑賞",
+     "Wait for you"
     ],
     "queries": [
      "イェジュン 待ってるね 3段高音",

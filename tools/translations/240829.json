@@ -96,25 +96,27 @@
     "keywords": [
      "バムライン",
      "チーム長",
-     "イェジュン",
      "下っ端作り"
     ],
     "queries": [
      "ウノ バムライン チーム長",
-     "ウノ 兄 下っ端"
+     "ウノ 兄 下っ端",
+     "イェジュン バムライン リーダー",
+     "バンビ 下っ端"
     ]
    },
    "en": {
-    "summary": "Eunho says he did nothing as Bam line manager, revealing it was just a game to turn Bamby into a minion",
+    "summary": "Eunho says he did nothing as Bam line manager because leader Yejun did nothing, and reveals it was a game to turn their older member Bamby into a minion",
     "keywords": [
      "Bam line",
      "manager",
-     "Yejun",
      "minion game"
     ],
     "queries": [
      "Eunho Bam line manager",
-     "Eunho minion game"
+     "Eunho minion game",
+     "Yejun Bam line leader",
+     "Bamby minion"
     ]
    },
    "tw": {
@@ -122,12 +124,13 @@
     "keywords": [
      "斑line",
      "組長",
-     "藝俊",
      "變小弟"
     ],
     "queries": [
      "銀虎 斑line 組長",
-     "銀虎 小弟遊戲"
+     "銀虎 小弟遊戲",
+     "藝俊 斑line 首領",
+     "斑比 小弟"
     ]
    }
   },
@@ -182,7 +185,6 @@
     "keywords": [
      "エピソード",
      "転倒",
-     "ハミン",
      "笑い"
     ],
     "queries": [
@@ -195,7 +197,6 @@
     "keywords": [
      "story",
      "tripped",
-     "Hamin",
      "laugh"
     ],
     "queries": [
@@ -208,7 +209,6 @@
     "keywords": [
      "往事",
      "跌倒",
-     "河玟",
      "笑"
     ],
     "queries": [
@@ -483,8 +483,7 @@
     "keywords": [
      "Caligo",
      "後ろ蹴り",
-     "プキキック",
-     "ハミン"
+     "プキキック"
     ],
     "queries": [
      "バンビ Caligo 後ろ蹴り",
@@ -496,8 +495,7 @@
     "keywords": [
      "Caligo",
      "back kick",
-     "Puki kick",
-     "Hamin"
+     "Puki kick"
     ],
     "queries": [
      "Bamby Caligo back kick",
@@ -509,8 +507,7 @@
     "keywords": [
      "Caligo",
      "後踢",
-     "Puki踢",
-     "河玟"
+     "Puki踢"
     ],
     "queries": [
      "斑比 Caligo 後踢",
@@ -740,7 +737,6 @@
     "keywords": [
      "筋トレ",
      "有酸素",
-     "イェジュン",
      "歌手"
     ],
     "queries": [
@@ -753,7 +749,6 @@
     "keywords": [
      "weight training",
      "cardio",
-     "Yejun",
      "singer"
     ],
     "queries": [
@@ -766,7 +761,6 @@
     "keywords": [
      "重訓",
      "有氧",
-     "藝俊",
      "歌手"
     ],
     "queries": [
@@ -824,7 +818,6 @@
    "ja": {
     "summary": "ハミンが2ヶ月ダイエットと言いながら鶏むね肉とチキンを行き来し、自分で「適当に生きる」と宣言した経緯を語る",
     "keywords": [
-     "ハミン",
      "ダイエット",
      "適当に生きる",
      "チキン"
@@ -837,7 +830,6 @@
    "en": {
     "summary": "They explain how Hamin bounced between chicken breast and fried chicken on a two-month diet before declaring he’d live carelessly",
     "keywords": [
-     "Hamin",
      "diet",
      "live carelessly",
      "chicken"
@@ -850,7 +842,6 @@
    "tw": {
     "summary": "他們說明河玟減肥兩個月卻在雞胸肉和炸雞間徘徊，最後自己宣布要隨便過生活的由來",
     "keywords": [
-     "河玟",
      "減肥",
      "隨便過",
      "炸雞"
@@ -867,7 +858,6 @@
    "ja": {
     "summary": "メンバーがイェジュンは意外と力持ちで、限界重量で口を開けて泡を吹くイルカ癖があるとからかう",
     "keywords": [
-     "イェジュン",
      "ジム",
      "イルカ",
      "ナメクジ"
@@ -880,7 +870,6 @@
    "en": {
     "summary": "Members note Yejun is surprisingly strong and tease his habit of opening his mouth like a dolphin on heavy reps",
     "keywords": [
-     "Yejun",
      "gym",
      "dolphin",
      "slug"
@@ -893,7 +882,6 @@
    "tw": {
     "summary": "成員們說藝俊意外地力氣很大，還虧他舉到極限時會張嘴吐泡泡像海豚",
     "keywords": [
-     "藝俊",
      "健身房",
      "海豚",
      "蛞蝓"
@@ -1340,7 +1328,6 @@
     "keywords": [
      "TWS",
      "ヨンジェ",
-     "イェジュン",
      "フィードバック"
     ],
     "queries": [
@@ -1353,7 +1340,6 @@
     "keywords": [
      "TWS",
      "Youngjae",
-     "Yejun",
      "feedback"
     ],
     "queries": [
@@ -1366,7 +1352,6 @@
     "keywords": [
      "TWS",
      "英宰",
-     "藝俊",
      "回饋"
     ],
     "queries": [
@@ -1421,38 +1406,46 @@
    "start": 4515,
    "ko": "하민의 위버스에 붙은 ㅎ 하나와 ㅋ 하나 논쟁 중 팬들이 ㅋ으로 도배하자 은호가 플리는 다 된다고 말한다",
    "ja": {
-    "summary": "ハミンのWeverseの笑いの文字「ㅎ」「ㅋ」を1つだけ付けた論争中、ファンが「ㅋ」で埋め尽くすとウノがPLLIは何でもありだと言う",
+    "summary": "ハミンのWeverseで韓国語の笑い文字を1文字だけ付けるのはどうかと議論になり、ファンが連打するとウノがPLLIなら何でもいいと言う",
     "keywords": [
      "Weverse",
      "1文字の笑い",
      "コメント連打",
-     "PLLI"
+     "PLLI",
+     "hieut",
+     "kieuk"
     ],
     "queries": [
      "ウノ 1文字の笑い PLLI",
-     "ハミン Weverse 1文字の笑い"
+     "ハミン Weverse 1文字の笑い",
+     "ハミン Weverse 笑い文字"
     ]
    },
    "en": {
-    "summary": "Amid a debate over single-letter laughs on Hamin’s Weverse post, fans spam them and Eunho says PLLI can do anything",
+    "summary": "The members debate whether a single-letter Korean laugh on Hamin’s Weverse feels cold; fans spam them and Eunho says anything goes for PLLI",
     "keywords": [
      "Weverse",
      "laugh",
      "spam",
-     "PLLI"
+     "PLLI",
+     "hieut",
+     "kieuk"
     ],
     "queries": [
      "Eunho single laugh PLLI",
-     "Hamin Weverse laugh"
+     "Hamin Weverse laugh",
+     "Eunho single k laugh"
     ]
    },
    "tw": {
-    "summary": "在河玟Weverse貼文的單字笑聲爭論中，粉絲狂刷ㅋ讓銀虎笑稱PLLI怎樣都行",
+    "summary": "河玟的Weverse貼文引發「只打一個韓文笑聲字母」的爭論，粉絲狂刷洗版，銀虎笑說只要是PLLI怎樣都可以",
     "keywords": [
      "Weverse",
      "單字笑",
-     "刷屏",
-     "PLLI"
+     "PLLI",
+     "洗版",
+     "hieut",
+     "kieuk"
     ],
     "queries": [
      "銀虎 單字笑 PLLI",
@@ -1554,8 +1547,7 @@
     "keywords": [
      "Pump Up The Volume",
      "消音",
-     "拍子",
-     "ノア"
+     "拍子"
     ],
     "queries": [
      "ノア 消音 成功",
@@ -1567,8 +1559,7 @@
     "keywords": [
      "Pump Up The Volume",
      "muted",
-     "beat",
-     "Noah"
+     "beat"
     ],
     "queries": [
      "Noah muted success",
@@ -1580,8 +1571,7 @@
     "keywords": [
      "Pump Up The Volume",
      "靜音",
-     "節拍",
-     "諾亞"
+     "節拍"
     ],
     "queries": [
      "諾亞 靜音 成功",
@@ -1897,7 +1887,6 @@
     "summary": "バンビの「Watch Me Woo!」再挑戦中、ノアがハミンの「パパがチキン買ってきた」ネタで妨害し、コンサートで笑いを堪えられないと言う",
     "keywords": [
      "パパがチキン買ってきた",
-     "ハミン",
      "ドンキーコング",
      "コンサート"
     ],
@@ -1910,7 +1899,6 @@
     "summary": "During Bamby’s “Watch Me Woo!” retry, Noah distracts him with Hamin’s “Dad bought chicken” joke, saying he can’t stop laughing at concerts",
     "keywords": [
      "Dad bought chicken",
-     "Hamin",
      "Donkey Kong",
      "concert"
     ],
@@ -1923,7 +1911,6 @@
     "summary": "在斑比重新挑戰《Watch Me Woo!》時，諾亞用河玟的「爸爸買炸雞回來了」梗干擾，說演唱會上會笑到唱不下去",
     "keywords": [
      "爸爸買炸雞回來了",
-     "河玟",
      "咚奇剛",
      "演唱會"
     ],

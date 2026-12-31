@@ -878,18 +878,21 @@
     ],
     "queries": [
      "イェジュン 酢 からし",
-     "イェジュン 酢"
+     "イェジュン 酢",
+     "バンビ 平壌冷麺 酢"
     ]
    },
    "en": {
     "summary": "Yejun, Bamby, and Eunho debate why Pyongyang cold noodle restaurants serve vinegar and mustard",
     "keywords": [
      "vinegar",
-     "mustard"
+     "mustard",
+     "Pyongyang cold noodles"
     ],
     "queries": [
      "Yejun vinegar mustard",
-     "Yejun vinegar"
+     "Yejun vinegar",
+     "Bamby cold noodles vinegar"
     ]
    },
    "tw": {
@@ -900,7 +903,8 @@
     ],
     "queries": [
      "藝俊 醋 芥末",
-     "藝俊 醋"
+     "藝俊 醋",
+     "斑比 平壤冷麵 醋"
     ]
    }
   },
@@ -1092,38 +1096,46 @@
   },
   {
    "start": 3225,
-   "ko": "밤비가 을밀대 이름을 음질로 바꾼 말장난에 휘말린다",
+   "ko": "밤비가 엄마가 움짤을 움찔이라고 부르며 링크를 보내준다고 한다",
    "ja": {
-    "summary": "バンビ、乙密台を音質に変える言葉遊びに巻き込まれる",
+    "summary": "バンビ、母が動く画像「ウムチャル」を「ウムッチル（ビクッ）」と言い間違えてリンクを送ってくると話す",
     "keywords": [
-     "音質",
-     "言葉遊び"
+     "動く画像",
+     "GIF",
+     "ウムチャル",
+     "ウムッチル",
+     "母"
     ],
     "queries": [
-     "バンビ 音質 言葉遊び",
-     "バンビ 音質"
+     "バンビ 母 GIF",
+     "バンビ 母 ウムチャル"
     ]
    },
    "en": {
-    "summary": "Bamby gets caught in an Eulmildae pun changing the name to sound quality",
+    "summary": "Bamby shares that his mom calls short clips (umjjal) “umjjil,” the Korean word for flinching, when sending him links",
     "keywords": [
-     "Eulmildae",
-     "sound quality"
+     "GIF",
+     "umjjal",
+     "umjjil",
+     "mom"
     ],
     "queries": [
-     "Bamby Eulmildae sound quality",
-     "Bamby Eulmildae"
+     "Bamby mom GIF",
+     "Bamby mom umjjal"
     ]
    },
    "tw": {
-    "summary": "斑比被捲入把乙密臺名字改成音質的文字梗",
+    "summary": "斑比說媽媽會把動圖（umjjal）說成「umjjil」（韓文嚇一跳抖一下的意思），還傳連結給他",
     "keywords": [
-     "乙密臺",
-     "音質"
+     "動圖",
+     "GIF",
+     "umjjal",
+     "umjjil",
+     "媽媽"
     ],
     "queries": [
-     "斑比 乙密臺 音質",
-     "斑比 乙密臺"
+     "斑比 媽媽 動圖",
+     "斑比 媽媽 umjjal"
     ]
    }
   },
@@ -1138,7 +1150,8 @@
     ],
     "queries": [
      "バンビ 皿洗い 器を空にする",
-     "バンビ 皿洗い"
+     "バンビ 皿洗い",
+     "バンビ 平壌冷麺 完食"
     ]
    },
    "en": {
@@ -1161,7 +1174,8 @@
     ],
     "queries": [
      "斑比 吃個精光 洗過一樣",
-     "斑比 吃個精光"
+     "斑比 吃個精光",
+     "斑比 平壤冷麵 吃光"
     ]
    }
   },
@@ -2444,7 +2458,8 @@
     "summary": "イェジュン・バンビ・ウノ、PLLIを待つ意味で「待ってるね」をエンディング曲に選ぶ",
     "keywords": [
      "待ってるね",
-     "エンディング曲"
+     "エンディング曲",
+     "Wait for you"
     ],
     "queries": [
      "イェジュン 待ってるね エンディング曲",

@@ -50,7 +50,7 @@
    "start": 197,
    "ko": "예준이 22살 연습생 남예준이라고 자기소개를 한다",
    "ja": {
-    "summary": "22歳の練習生ナム・イェジュンと自己紹介",
+    "summary": "イェジュン、22歳の練習生ナム・イェジュンと自己紹介",
     "keywords": [
      "22歳",
      "練習生"
@@ -72,7 +72,7 @@
     ]
    },
    "tw": {
-    "summary": "自我介紹是22歲的練習生南藝俊",
+    "summary": "藝俊自我介紹是22歲的練習生南藝俊",
     "keywords": [
      "22歲",
      "練習生"
@@ -256,11 +256,11 @@
     "summary": "Seeing their plans take shape and reading a comment about a five-member debut makes it feel real for Yejun",
     "keywords": [
      "debut",
-     "Reading"
+     "five-member group",
+     "debut preparation"
     ],
     "queries": [
-     "Yejun debut Reading",
-     "Yejun Reading"
+     "Yejun five-member debut"
     ]
    },
    "tw": {

@@ -627,34 +627,39 @@
     "keywords": [
      "雑談",
      "ゲーム",
-     "自宅"
+     "自宅",
+     "配信準備なし"
     ],
     "queries": [
      "ノア 雑談",
-     "ノア 雑談 ゲーム"
+     "ノア 雑談 ゲーム",
+     "ノア 配信準備"
     ]
    },
    "en": {
     "summary": "Noah came to chat at home while Yejun had prepared games",
     "keywords": [
-     "chat",
-     "game",
-     "home"
+     "unprepared livestream",
+     "talking with fans",
+     "internet games"
     ],
     "queries": [
-     "Noah chat",
-     "Noah game"
+     "Noah no preparation",
+     "Yejun game preparation"
     ]
    },
    "tw": {
-    "summary": "諾亞藝俊準備了遊戲，自己只打算在家聊天",
+    "summary": "諾亞說跟會準備遊戲的藝俊不同，自己沒特別準備，只想在家和粉絲聊天",
     "keywords": [
      "聊天",
-     "遊戲"
+     "遊戲",
+     "沒準備直播"
     ],
     "queries": [
      "諾亞 聊天",
-     "諾亞 聊天 遊戲"
+     "諾亞 聊天 遊戲",
+     "諾亞 沒準備",
+     "藝俊 準備遊戲"
     ]
    }
   },
@@ -1192,22 +1197,26 @@
     "keywords": [
      "物まね",
      "イ・ギョンヨン",
-     "練習"
+     "練習",
+     "ホ・ギョンヨン"
     ],
     "queries": [
      "ノア 物まね イ・ギョンヨン",
-     "ノア イ・ギョンヨン"
+     "ノア イ・ギョンヨン",
+     "ノア ホ・ギョンヨン"
     ]
    },
    "en": {
     "summary": "Noah clarifies he’s practicing an impression of Lee Kyung-young, not Heo Kyung-young",
     "keywords": [
      "impression",
-     "Lee Kyung-young"
+     "Lee Kyung-young",
+     "Heo Kyung-young"
     ],
     "queries": [
      "Noah impression Lee Kyung-young",
-     "Noah Lee Kyung-young"
+     "Noah Lee Kyung-young",
+     "Noah Heo Kyung-young"
     ]
    },
    "tw": {
@@ -1215,11 +1224,13 @@
     "keywords": [
      "模仿",
      "李璟榮",
-     "練習"
+     "練習",
+     "許京寧"
     ],
     "queries": [
      "諾亞 模仿 李璟榮",
-     "諾亞 李璟榮"
+     "諾亞 李璟榮",
+     "諾亞 許京寧"
     ]
    }
   },
@@ -1343,36 +1354,45 @@
    "start": 4408,
    "ko": "줄여 쓴 잔나비 신청곡을 보고 뜨여라는 노래가 있냐고 되묻는다",
    "ja": {
-    "summary": "ノア、JANNABIの略称リクエスト「トゥヨ」を見て、そんな曲があるのか質問",
+    "summary": "ノア、JANNABIの曲「熱い夏の夜は過ぎ、残ったものはみすぼらしいけれど」の略称「トゥヨ」を見て曲名かと聞き返す",
     "keywords": [
      "JANNABI",
-     "リクエスト"
+     "リクエスト",
+     "トゥヨ",
+     "略称"
     ],
     "queries": [
      "ノア JANNABI",
-     "ノア JANNABI リクエスト"
+     "ノア JANNABI リクエスト",
+     "ノア トゥヨ"
     ]
    },
    "en": {
-    "summary": "Noah asks if Jannabi really has a song called “Tteuyeo” after an abbreviated request",
+    "summary": "Noah wonders whether “Tteuyeo” is a Jannabi song title before realizing it abbreviates their long summer-night song title",
     "keywords": [
      "Jannabi",
-     "request"
+     "request",
+     "Tteuyeo",
+     "song title abbreviation"
     ],
     "queries": [
      "Noah Jannabi",
-     "Noah Jannabi request"
+     "Noah Jannabi request",
+     "Noah Tteuyeo"
     ]
    },
    "tw": {
-    "summary": "諾亞看到Jannabi歌名縮寫的點歌，反問有〈Tteuyeo〉這首歌嗎",
+    "summary": "諾亞看到Jannabi夏夜那首歌的縮寫「Tteuyeo」，反問是不是有這首歌，才發現是長歌名的簡稱",
     "keywords": [
      "Jannabi",
-     "點歌"
+     "點歌",
+     "Tteuyeo",
+     "歌名縮寫"
     ],
     "queries": [
      "諾亞 Jannabi",
-     "諾亞 點歌"
+     "諾亞 點歌",
+     "諾亞 Tteuyeo"
     ]
    }
   },

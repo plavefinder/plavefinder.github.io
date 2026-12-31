@@ -1083,7 +1083,9 @@
     "keywords": [
      "陣頭指揮",
      "言い間違い",
-     "徹頭徹尾"
+     "徹頭徹尾",
+     "ジョンドゥジフィ",
+     "チルドゥチルミ"
     ],
     "queries": [
      "ウノ チルドゥチルミ",
@@ -1091,11 +1093,15 @@
     ]
    },
    "en": {
-    "summary": "Eunho mispronounces “leading from the front” and “thoroughly” in Korean, making everyone burst out laughing",
+    "summary": "Eunho says jeondujihwi instead of jindujihwi (taking the lead), and childuchilmi instead of cheolducheolmi (being thorough), making everyone laugh",
     "keywords": [
      "slip of tongue",
      "thorough",
-     "Korean idiom"
+     "Korean idiom",
+     "jeondujihwi",
+     "jindujihwi",
+     "childuchilmi",
+     "cheolducheolmi"
     ],
     "queries": [
      "Eunho Korean mistake",
@@ -1103,16 +1109,19 @@
     ]
    },
    "tw": {
-    "summary": "銀虎把「陣頭指揮」說成「全頭指揮」，又把「徹頭徹尾」說成「七頭七尾」，引發爆笑",
+    "summary": "銀虎把韓文「陣頭指揮」jindujihwi念成jeondujihwi，又把「徹頭徹尾」cheolducheolmi念成childuchilmi，讓大家笑翻",
     "keywords": [
      "陣頭指揮",
      "徹頭徹尾",
      "七頭七尾",
-     "口誤"
+     "口誤",
+     "jeondujihwi",
+     "childuchilmi"
     ],
     "queries": [
      "銀虎 七頭七尾",
-     "銀虎 口誤"
+     "銀虎 口誤",
+     "銀虎 全頭指揮"
     ]
    }
   },

@@ -1059,7 +1059,8 @@
     "summary": "イェジュン・ノア・ウノ、マネージャー提案でイェジュンとノアの姓名相性を確認",
     "keywords": [
      "マネージャー提案",
-     "姓名相性"
+     "姓名相性",
+     "マッヒョンズ"
     ],
     "queries": [
      "イェジュン マネージャー提案 姓名相性",
@@ -1070,7 +1071,9 @@
     "summary": "Yejun, Noah, and Eunho test Yejun and Noah’s name match at the manager’s suggestion",
     "keywords": [
      "name match",
-     "manager’s suggestion"
+     "manager’s suggestion",
+     "hyung line",
+     "eldest duo"
     ],
     "queries": [
      "Yejun name match manager’s suggestion",
@@ -1083,7 +1086,9 @@
      "經紀人提議",
      "姓名配對",
      "派系招募",
-     "簡報"
+     "簡報",
+     "大哥組",
+     "大哥line"
     ],
     "queries": [
      "藝俊 經紀人提議 姓名配對",
@@ -1135,7 +1140,8 @@
     "summary": "ノア、イェジュンと92%で一瞬ときめいたと話す",
     "keywords": [
      "92%",
-     "ときめいた"
+     "ときめいた",
+     "マッヒョンズ"
     ],
     "queries": [
      "ノア 92% ときめいた",
@@ -1146,7 +1152,9 @@
     "summary": "Noah admits a brief attraction to Yejun after scoring 92%",
     "keywords": [
      "brief attraction",
-     "92%"
+     "92%",
+     "hyung line",
+     "eldest duo"
     ],
     "queries": [
      "Noah brief attraction 92%",
@@ -1157,7 +1165,9 @@
     "summary": "諾亞和藝俊測出92%，坦言有一瞬間心動",
     "keywords": [
      "92%",
-     "心動"
+     "心動",
+     "大哥組",
+     "大哥line"
     ],
     "queries": [
      "諾亞 92% 心動",
@@ -2134,7 +2144,9 @@
     "keywords": [
      "アサリカルグクス",
      "麻辣湯",
-     "苦手な食べ物"
+     "苦手な食べ物",
+     "メセンイ汁",
+     "鶏の足"
     ],
     "queries": [
      "ウノ アサリカルグクス 麻辣湯",
@@ -2146,7 +2158,9 @@
     "keywords": [
      "clam noodles",
      "malatang",
-     "Food dislikes"
+     "Food dislikes",
+     "maesaengi soup",
+     "chicken feet"
     ],
     "queries": [
      "Eunho clam noodles malatang",
@@ -2158,7 +2172,9 @@
     "keywords": [
      "蛤蜊刀切麵",
      "麻辣燙",
-     "不敢吃的食物"
+     "不敢吃的食物",
+     "細綠藻湯",
+     "雞爪"
     ],
     "queries": [
      "銀虎 蛤蜊刀切麵 麻辣燙",
@@ -2238,7 +2254,9 @@
     "keywords": [
      "海藻湯",
      "綠色怪物",
-     "不敢吃的食物"
+     "不敢吃的食物",
+     "細綠藻湯",
+     "maesaengi"
     ],
     "queries": [
      "銀虎 海藻湯 綠色怪物",

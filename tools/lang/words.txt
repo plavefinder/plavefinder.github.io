@@ -59,7 +59,7 @@ tw: Berryz, 莓莓z, 莓果組
 
 ko: 맏형즈
 ja: マッテョンズ, マッヒョンズ, 長男ズ, 兄組
-en: hyung line, eldest line, eldest hyungs, Big Bros
+en: hyung line, eldest line, eldest hyungs, Big Bros, eldest duo
 tw: 大哥line, 大哥組, 哥哥line
 
 ko: 파국즈
@@ -79,7 +79,7 @@ tw: 貓貓z, 貓貓組, 喵喵組
 
 ko: 작곡즈
 ja: 作曲ズ, チャッコクズ
-en: composer line, composer trio, Composer Duo, producer line
+en: composer line, composer trio, Composer Duo, producer line, Jakgokz
 tw: 作曲組, 作曲line, 作曲z
 
 ko: 동생즈
@@ -95,7 +95,7 @@ tw: 忙內line, 忙內組, 老么組
 ko: 댄라즈
 ja: デンラズ, ダンラズ, ダンスライン
 en: dance line, Dance Duo, Danlaz
-tw: 舞蹈line, 跳舞組, 舞蹈組, 舞蹈擔當
+tw: 舞蹈line, 跳舞組, 舞蹈組, 舞蹈擔當, Danlaz
 
 ko: 노라인
 ja: ノライン
@@ -109,13 +109,13 @@ tw: 藝line
 
 ko: 쁜라인
 ja: プンライン, プンラ
-en: Pretty line, Pretty Duo
-tw: 漂亮line, 靚line, 美人line
+en: Pretty line, Pretty Duo, Ppeun line
+tw: 漂亮line, 靚line, 美人line, Ppeun line
 
 ko: 쫄보즈
 ja: チョルボズ, 臆病ズ
-en: scaredy cats, scaredy cat duo, chicken duo
-tw: 膽小鬼z, 膽小鬼組, 膽小組
+en: scaredy cats, scaredy cat duo, chicken duo, Jjolboz
+tw: 膽小鬼z, 膽小鬼組, 膽小組, Jjolboz
 
 # 노래
 
@@ -230,6 +230,31 @@ ko: 도봉구
 ja: トボング
 en: Dobonggu, Do Bonggu
 tw: 道峰區, 都奉九, Dobonggu
+
+ko: 틈새라면
+ja: トゥムセラーメン, Teumsae
+en: Teumsae, Teumsae Ramyun
+tw: 縫隙拉麵, Teumsae
+
+ko: 마니또
+ja: マニト
+en: Manitto, Manito
+tw: 小天使, Manitto
+
+ko: 도미외
+ja: トミウェ, ドミウェ
+en: Domiwoe
+tw: Domiwoe
+
+ko: 오세이사
+ja: 今夜、世界からこの恋が消えても, セカコイ
+en: Oseisa, Even If This Love Disappears from the World Tonight
+tw: Oseisa, 今夜就算這份愛戀從世界上消失
+
+ko: 웅냥냥
+ja: ウンニャンニャン
+en: ungnyangnyang
+tw: ungnyangnyang
 
 ko: 꼬만춤, 꼬만춤이냐
 ja: コッマンチュム, コマンダンス

@@ -599,12 +599,14 @@
    "start": 1793,
    "ko": "은호가 야근 법카 1.5만 원 메뉴로 수제버거, 야채곱창, 김치찜, 샐러드 파스타 등을 추천한다",
    "ja": {
-    "summary": "ウノが残業時の法人カード1.5万ウォン枠のメニューとして、手作りバーガーや野菜コプチャン、キムチチムなどを勧める",
+    "summary": "ウノが残業時の法人カード1.5万ウォン枠で、手作りバーガー、野菜コプチャン、キムチ蒸し煮、サラダパスタなどを勧める",
     "keywords": [
      "法人カード",
      "手作りバーガー",
      "コプチャン",
-     "キムチチム"
+     "キムチチム",
+     "サラダパスタ",
+     "キムチ蒸し煮"
     ],
     "queries": [
      "ウノ 法人カード 夕食",
@@ -612,12 +614,15 @@
     ]
    },
    "en": {
-    "summary": "For a 15,000-won corporate card overtime meal, Eunho recommends a handmade burger set, stir-fried tripe, kimchi stew, and more",
+    "summary": "Eunho recommends handmade burger sets, vegetable gopchang, braised kimchi and salad pasta for a 15,000-won overtime meal on the corporate card",
     "keywords": [
      "corporate card",
      "handmade burger",
      "tripe",
-     "kimchi stew"
+     "kimchi stew",
+     "salad pasta",
+     "braised kimchi",
+     "₩15,000"
     ],
     "queries": [
      "Eunho corporate card meal",
@@ -625,12 +630,15 @@
     ]
    },
    "tw": {
-    "summary": "銀虎推薦加班刷公司卡一萬五千韓元的晚餐，可以選漢堡套餐、炒大腸或泡菜燉肉",
+    "summary": "銀虎推薦加班刷公司卡15,000韓元以內的晚餐：手工漢堡套餐、蔬菜炒豬腸、燉泡菜和沙拉義大利麵等",
     "keywords": [
      "公司卡",
      "漢堡",
      "蔬菜肥腸",
-     "泡菜燉肉"
+     "泡菜燉肉",
+     "沙拉義大利麵",
+     "燉泡菜",
+     "15,000韓元"
     ],
     "queries": [
      "銀虎 公司卡晚餐",

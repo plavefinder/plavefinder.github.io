@@ -1359,7 +1359,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎藝俊準備歌還有鋼琴，讚嘆他什麼都會",
+    "summary": "銀虎看到藝俊不只準備了歌曲，還準備鋼琴，讚嘆他什麼都會",
     "keywords": [
      "鋼琴",
      "什麼都會",
@@ -1379,11 +1379,14 @@
     "keywords": [
      "柵",
      "盾",
-     "イェライン"
+     "イェライン",
+     "ドクルー",
+     "Do Crew"
     ],
     "queries": [
      "イェジュン 柵 盾",
-     "イェジュン 柵 イェライン"
+     "イェジュン 柵 イェライン",
+     "ウノ ドクルー 解散"
     ]
    },
    "en": {
@@ -1391,23 +1394,27 @@
     "keywords": [
      "fence",
      "shield",
-     "Ye line"
+     "Ye line",
+     "Do Crew"
     ],
     "queries": [
      "Yejun fence shield",
-     "Yejun fence Ye line"
+     "Yejun fence Ye line",
+     "Eunho disband Do Crew"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎藝俊把 藝line比作柵欄保護罩，銀虎問是否要解散Do Crew",
+    "summary": "藝俊把藝line比喻成柵欄和保護罩，銀虎問是否要解散Do Crew",
     "keywords": [
      "柵欄",
      "保護罩",
-     "藝line"
+     "藝line",
+     "Do Crew"
     ],
     "queries": [
      "藝俊 柵欄 保護罩",
-     "藝俊 柵欄 藝line"
+     "藝俊 柵欄 藝line",
+     "銀虎 解散Do Crew"
     ]
    }
   },
@@ -1588,7 +1595,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎河玟推薦任韓別的On This Road音太高，猶豫要不要挑戰",
+    "summary": "銀虎覺得河玟推薦的任韓別〈On This Road〉音太高，猶豫要不要挑戰",
     "keywords": [
      "On This Road",
      "挑戰高音"

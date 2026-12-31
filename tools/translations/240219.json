@@ -822,7 +822,9 @@
      "小分け",
      "アメンボ",
      "聞き間違い",
-     "食品ロス"
+     "食品ロス",
+     "ソブンジェンイ",
+     "ソグムジェンイ"
     ],
     "queries": [
      "ウノ イェジュン 小分け",
@@ -835,7 +837,9 @@
      "food portioning",
      "water strider",
      "misheard word",
-     "food waste"
+     "food waste",
+     "sobunjaengi",
+     "sogeumjaengi"
     ],
     "queries": [
      "Eunho Yejun food portioning",
@@ -848,7 +852,9 @@
      "食物分裝",
      "水黽",
      "聽錯",
-     "食物浪費"
+     "食物浪費",
+     "sobunjaengi",
+     "sogeumjaengi"
     ],
     "queries": [
      "銀虎 藝俊 食物分裝",

@@ -1000,11 +1000,13 @@
      "済州島",
      "海岸道路",
      "波",
-     "トンネル言い間違い"
+     "トンネル言い間違い",
+     "neolteo"
     ],
     "queries": [
      "ノア 済州島 海岸道路",
-     "ノア 波 トンネル言い間違い"
+     "ノア 波 トンネル言い間違い",
+     "バンビ ネルト"
     ]
    },
    "en": {
@@ -1013,11 +1015,13 @@
      "Jeju Island",
      "coastal road",
      "waves",
-     "tunnel slip"
+     "tunnel slip",
+     "neolteo"
     ],
     "queries": [
      "Noah Jeju Island coastal road",
-     "Noah waves tunnel slip"
+     "Noah waves tunnel slip",
+     "Bamby tunnel slip"
     ]
    },
    "tw": {
@@ -1026,11 +1030,13 @@
      "濟州島",
      "海岸道路",
      "海浪",
-     "隧道口誤"
+     "隧道口誤",
+     "neolteo"
     ],
     "queries": [
      "諾亞 濟州島 海岸道路",
-     "諾亞 海浪 隧道口誤"
+     "諾亞 海浪 隧道口誤",
+     "斑比 隧道口誤"
     ]
    }
   },
@@ -1043,7 +1049,9 @@
      "釜山",
      "広安大橋",
      "広安里",
-     "ミルミョン"
+     "ミルミョン",
+     "ブサム",
+     "クァンサン大橋"
     ],
     "queries": [
      "イェジュン 釜山 広安大橋",
@@ -1056,7 +1064,9 @@
      "Busan",
      "Gwangan Bridge",
      "Gwangalli",
-     "milmyeon"
+     "milmyeon",
+     "Busam",
+     "Gwangsan Bridge"
     ],
     "queries": [
      "Yejun Busan Gwangan Bridge",
@@ -1069,7 +1079,9 @@
      "釜山",
      "廣安大橋",
      "廣安里",
-     "小麥冷麵"
+     "小麥冷麵",
+     "Busam",
+     "Gwangsan Bridge"
     ],
     "queries": [
      "藝俊 釜山 廣安大橋",

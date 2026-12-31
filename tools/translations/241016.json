@@ -721,9 +721,7 @@
     "summary": "ハミンが自分が教えた「Armageddon」チャレンジを、イェジュンとウノと一緒にその場でステージ上で踊る",
     "keywords": [
      "Armageddon",
-     "チャレンジ",
-     "イェジュン",
-     "ウノ"
+     "チャレンジ"
     ],
     "queries": [
      "ハミン イェジュン ウノ Armageddon",
@@ -734,9 +732,7 @@
     "summary": "Hamin dances the “Armageddon” challenge on the spot with Yejun and Eunho, whom he previously taught",
     "keywords": [
      "Armageddon",
-     "challenge",
-     "Yejun",
-     "Eunho"
+     "challenge"
     ],
     "queries": [
      "Hamin Yejun Eunho Armageddon",
@@ -747,9 +743,7 @@
     "summary": "河玟和之前教過的藝俊、銀虎一起，當場在舞台上跳起了〈Armageddon〉挑戰",
     "keywords": [
      "Armageddon",
-     "挑戰",
-     "藝俊",
-     "銀虎"
+     "挑戰"
     ],
     "queries": [
      "河玟 藝俊 銀虎 Armageddon",
@@ -1527,7 +1521,6 @@
    "ja": {
     "summary": "ノアが、ハミンは公式の場以外では歌がめちゃくちゃ上手いと言い、もうすぐ才能が爆発しそうだと心から応援する",
     "keywords": [
-     "ハミン",
      "絶賛",
      "ポテンシャル",
      "アステルムボーイ"
@@ -1540,7 +1533,6 @@
    "en": {
     "summary": "Noah sincerely cheers Hamin on, saying he sings amazingly well off-camera and is about to unleash his full potential",
     "keywords": [
-     "Hamin",
      "praise",
      "potential",
      "Asterum boy"
@@ -1553,7 +1545,6 @@
    "tw": {
     "summary": "諾亞真心鼓勵河玟，說他在非正式場合唱歌超級好聽，感覺很快就要爆發潛力了",
     "keywords": [
-     "河玟",
      "稱讚",
      "潛力",
      "Asterum男孩"
@@ -1608,12 +1599,14 @@
    "start": 3929,
    "ko": "은호와 밤비가 예준의 '달랐을까' 파트를 탐내며 따라 부르다가 예준에게 '장기남'이라는 별명을 붙인다",
    "ja": {
-    "summary": "ウノとバンビがイェジュンの「What If」のパートを羨ましがって真似して歌い、イェジュンに「臓器男」というあだ名をつける",
+    "summary": "ウノとバンビがイェジュンの「What If」のパートを羨ましがって歌い、イェジュンに「臓器男」「失恋専門家」というあだ名が出る",
     "keywords": [
      "What If",
      "臓器男",
      "ビブラート",
-     "訴求力"
+     "訴求力",
+     "失恋専門家",
+     "マンハンサラン専門家"
     ],
     "queries": [
      "イェジュン 臓器男",
@@ -1621,12 +1614,14 @@
     ]
    },
    "en": {
-    "summary": "Eunho and Bamby cover Yejun’s “What If” part out of envy and nickname him “Organ Man” for his gut-wrenching delivery",
+    "summary": "Eunho and Bamby envy and imitate Yejun’s part in “What If”; the nicknames “Organ Man” and “failed-love expert” come up for his expressive singing",
     "keywords": [
      "What If",
      "Organ Man",
      "vibrato",
-     "emotion"
+     "emotion",
+     "failed love expert",
+     "Jangginam"
     ],
     "queries": [
      "Yejun Organ Man",
@@ -1634,12 +1629,14 @@
     ]
    },
    "tw": {
-    "summary": "銀虎和斑比羨慕地模仿藝俊在〈What If〉裡的段落，還幫藝俊取了「臟器男」的綽號",
+    "summary": "銀虎和斑比羨慕地模仿藝俊在〈What If〉的段落，還出現「臟器男」和「失戀專家」兩個綽號",
     "keywords": [
      "What If",
      "臟器男",
      "顫音",
-     "感染力"
+     "感染力",
+     "失戀專家",
+     "Jangginam"
     ],
     "queries": [
      "藝俊 臟器男",
@@ -2080,7 +2077,6 @@
     "keywords": [
      "クレーンゲーム",
      "ピンク色",
-     "バンビ",
      "ドーパミン"
     ],
     "queries": [
@@ -2093,7 +2089,6 @@
     "keywords": [
      "claw machine",
      "pink plushie",
-     "Bamby",
      "dopamine"
     ],
     "queries": [
@@ -2106,7 +2101,6 @@
     "keywords": [
      "夾娃娃機",
      "粉紅色",
-     "斑比",
      "多巴胺"
     ],
     "queries": [

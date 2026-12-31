@@ -955,7 +955,6 @@
     "summary": "ウノがPICO PARKで道を塞いでどいてくれず、ノアとメンバーがもどかしがる",
     "keywords": [
      "PICO PARK",
-     "ウノ",
      "通せんぼ",
      "ヴィラン"
     ],
@@ -968,7 +967,6 @@
     "summary": "Noah and the members grow frustrated when Eunho blocks the path and refuses to move in PICO PARK",
     "keywords": [
      "PICO PARK",
-     "Eunho",
      "blocking",
      "villain"
     ],
@@ -981,7 +979,6 @@
     "summary": "銀虎在《PICO PARK》裡擋住路不讓開，讓諾亞和其他成員急得跳腳",
     "keywords": [
      "PICO PARK",
-     "銀虎",
      "擋路",
      "反派"
     ],
@@ -1085,7 +1082,6 @@
     "keywords": [
      "X-MEN",
      "PICO PARK",
-     "ウノ",
      "ゲーム"
     ],
     "queries": [
@@ -1098,7 +1094,6 @@
     "keywords": [
      "X-Man",
      "PICO PARK",
-     "Eunho",
      "game"
     ],
     "queries": [
@@ -1111,7 +1106,6 @@
     "keywords": [
      "X戰警",
      "PICO PARK",
-     "銀虎",
      "遊戲"
     ],
     "queries": [
@@ -1171,8 +1165,7 @@
     "keywords": [
      "PICO PARK",
      "ボス戦",
-     "盾",
-     "ノア"
+     "盾"
     ],
     "queries": [
      "ノア 盾",
@@ -1184,8 +1177,7 @@
     "keywords": [
      "PICO PARK",
      "boss fight",
-     "shield",
-     "Noah"
+     "shield"
     ],
     "queries": [
      "Noah shield role",
@@ -1197,8 +1189,7 @@
     "keywords": [
      "PICO PARK",
      "Boss戰",
-     "盾牌",
-     "諾亞"
+     "盾牌"
     ],
     "queries": [
      "諾亞 盾牌",
@@ -1214,8 +1205,7 @@
     "keywords": [
      "PICO PARK",
      "ミサイル",
-     "クセ強",
-     "バンビ"
+     "クセ強"
     ],
     "queries": [
      "バンビ クセ強",
@@ -1227,8 +1217,7 @@
     "keywords": [
      "PICO PARK",
      "missile",
-     "blocked",
-     "Bamby"
+     "blocked"
     ],
     "queries": [
      "Bamby dodge missile",
@@ -1240,8 +1229,7 @@
     "keywords": [
      "PICO PARK",
      "飛彈",
-     "奇葩",
-     "斑比"
+     "奇葩"
     ],
     "queries": [
      "斑比 奇葩朋友",
@@ -1429,7 +1417,6 @@
     "keywords": [
      "カートライダー",
      "木",
-     "ウノ",
      "無効"
     ],
     "queries": [
@@ -1442,7 +1429,6 @@
     "keywords": [
      "KartRider",
      "tree",
-     "Eunho",
      "invalid"
     ],
     "queries": [
@@ -1455,7 +1441,6 @@
     "keywords": [
      "跑跑卡丁車",
      "樹",
-     "銀虎",
      "無效"
     ],
     "queries": [
@@ -1514,7 +1499,6 @@
     "summary": "ハミンが「僕の画面を見せてください」とPDに叫び、ノアがもう1周多く走ってしまう",
     "keywords": [
      "カートライダー",
-     "ハミン",
      "PD",
      "画面"
     ],
@@ -1527,7 +1511,6 @@
     "summary": "Hamin yells to the PD asking to show his screen, while Noah accidentally drives an extra lap",
     "keywords": [
      "KartRider",
-     "Hamin",
      "PD",
      "screen"
     ],
@@ -1540,7 +1523,6 @@
     "summary": "河玟對著PD大喊「請給我畫面」，而諾亞卻不小心多跑了一圈",
     "keywords": [
      "跑跑卡丁車",
-     "河玟",
      "PD",
      "畫面"
     ],

@@ -254,7 +254,7 @@
    "start": 788,
    "ko": "하루 차이면 95퍼센트 맞혔다는 주장에 아예 모르는 것보다 더 얄밉다고 한다",
    "ja": {
-    "summary": "ノア、誕生日を1日外して95％正解と言い張る方が知らないより悔しいと反論",
+    "summary": "ノア、誕生日を1日外して95％正解と言い張る方が、知らないより腹が立つと反論",
     "keywords": [
      "95％",
      "プロフィール"
@@ -766,41 +766,50 @@
    "start": 2201,
    "ko": "생일에 이어 혈액형도 비염으로 외우면서 묘한 암기 문장이 완성된다",
    "ja": {
-    "summary": "イェジュン、血液型も鼻炎で覚え奇妙な語呂合わせが完成",
+    "summary": "ノア、イェジュンの誕生日の覚え方にB型と鼻炎（韓国語の語呂合わせ）も加える",
     "keywords": [
      "鼻炎",
      "プロフィール",
-     "血液型"
+     "血液型",
+     "B型",
+     "十二指腸"
     ],
     "queries": [
      "イェジュン 鼻炎",
-     "イェジュン 鼻炎 プロフィール"
+     "イェジュン 鼻炎 プロフィール",
+     "ノア 鼻炎"
     ]
    },
    "en": {
-    "summary": "Adding a Korean pun on rhinitis to remember Yejun’s blood type completes the bizarre birthday mnemonic",
+    "summary": "Noah adds a Korean pun on rhinitis to remember Yejun’s type B blood, completing the birthday mnemonic",
     "keywords": [
      "rhinitis",
      "profile",
      "blood type",
-     "birthday"
+     "birthday",
+     "type B blood",
+     "duodenum"
     ],
     "queries": [
      "Yejun rhinitis",
-     "Yejun rhinitis profile"
+     "Yejun rhinitis profile",
+     "Noah blood type mnemonic"
     ]
    },
    "tw": {
-    "summary": "藝俊再用鼻炎記血型，湊成奇妙的生日口訣",
+    "summary": "諾亞又用鼻炎的韓文諧音記藝俊的B型血，湊成奇妙的生日口訣",
     "keywords": [
      "鼻炎",
      "個人檔案",
      "血型",
-     "生日"
+     "生日",
+     "B型血",
+     "十二指腸"
     ],
     "queries": [
      "藝俊 鼻炎",
-     "藝俊 鼻炎 個人檔案"
+     "藝俊 鼻炎 個人檔案",
+     "諾亞 鼻炎"
     ]
    }
   },

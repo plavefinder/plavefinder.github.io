@@ -878,33 +878,39 @@
     "summary": "イェジュン・ウノ・ハミン、ウノは一杯飲んで帰宅する道を踊ったのかと聞かれる",
     "keywords": [
      "一杯飲んで",
-     "帰宅する道"
+     "帰宅する道",
+     "マッコリ"
     ],
     "queries": [
      "イェジュン 一杯飲んで 帰宅する道",
-     "イェジュン 一杯飲んで"
+     "イェジュン 一杯飲んで",
+     "ウノ 一杯飲んで 帰宅"
     ]
    },
    "en": {
     "summary": "Eunho is asked if his dance was about heading home after a drink",
     "keywords": [
      "way home",
-     "having a drink"
+     "having a drink",
+     "makgeolli"
     ],
     "queries": [
      "Eunho way home having a drink",
-     "Eunho way home"
+     "Eunho way home",
+     "Eunho dance way home"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟銀虎被問是否用舞蹈表達喝一杯後的回家路",
+    "summary": "河玟問銀虎是不是用舞蹈表達喝了一杯後回家的路",
     "keywords": [
      "喝一杯",
-     "回家路"
+     "回家路",
+     "馬格利酒"
     ],
     "queries": [
      "藝俊 喝一杯 回家路",
-     "藝俊 喝一杯"
+     "藝俊 喝一杯",
+     "銀虎 喝一杯 回家路"
     ]
    }
   },
@@ -986,9 +992,9 @@
   },
   {
    "start": 4477,
-   "ko": "예준이 열정은 앞섰지만 춤에도 기승전결이 필요하다는 조언을 듣는다",
+   "ko": "하민이 은호는 에너지가 좋지만 춤에는 기승전결이 필요하다며 예준에게 투표한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、イェジュンは情熱が先行したがダンスにも起承転結が必要と助言される",
+    "summary": "ハミン、ウノは熱量が高いがイェジュンは緩急があって見やすく、ダンスには起承転結が必要だとイェジュンに投票",
     "keywords": [
      "起承転結",
      "助言"
@@ -999,7 +1005,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun hears that his passion came first but a dance also needs a story arc",
+    "summary": "Hamin votes for Yejun, saying Eunho had great energy but Yejun gave viewers room to breathe and a dance needs a story arc",
     "keywords": [
      "narrative structure",
      "dance storytelling"
@@ -1010,7 +1016,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟藝俊被建議光有熱情不夠，舞蹈也需要起承轉合",
+    "summary": "河玟說銀虎能量很好，但藝俊有讓觀眾喘息的段落，舞蹈需要起承轉合，因此投給藝俊",
     "keywords": [
      "起承轉合",
      "敘事"
@@ -1065,7 +1071,8 @@
     "summary": "イェジュン、第1ラウンド勝者になりポッピンイェジュンのあだ名を得る",
     "keywords": [
      "第1ラウンド勝者",
-     "あだ名"
+     "あだ名",
+     "ポッピンイェジュン"
     ],
     "queries": [
      "イェジュン 第1ラウンド勝者 あだ名",
@@ -1080,14 +1087,16 @@
     ],
     "queries": [
      "Yejun round one popping",
-     "Yejun round one"
+     "Yejun round one",
+     "Poppin Yejun"
     ]
    },
    "tw": {
     "summary": "藝俊成為第一輪勝者，得到「Poppin藝俊」的稱號",
     "keywords": [
      "第一輪勝者",
-     "震感舞"
+     "震感舞",
+     "Poppin藝俊"
     ],
     "queries": [
      "藝俊 第一輪勝者 震感舞",
@@ -1383,7 +1392,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟、諾亞、斑比決定依河玟諾亞斑比順序公開最後票數",
+    "summary": "河玟、諾亞、斑比決定依序公開河玟、諾亞、斑比的最後票數",
     "keywords": [
      "最後票數",
      "舞蹈排名",

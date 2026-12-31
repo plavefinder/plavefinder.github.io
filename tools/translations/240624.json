@@ -1791,12 +1791,14 @@
    "start": 6614,
    "ko": "노아가 투모로우바이투게더 곡명을 내일에게 기다릴게라고 잘못 읽자 은호가 지적한다",
    "ja": {
-    "summary": "ノアがTXTの曲名を「明日へ待つから」と読み間違え、ウノが指摘する",
+    "summary": "ノアがTXTの「I’ll See You There Tomorrow」（ネイレソ キダリルケ）を「ネイレゲ キダリルケ」と読み間違え、ウノが指摘する",
     "keywords": [
      "言い間違い",
      "TXT",
      "曲名",
-     "DJ"
+     "DJ",
+     "I’ll See You There Tomorrow",
+     "ネイレゲ キダリルケ"
     ],
     "queries": [
      "ノア 言い間違い",
@@ -1804,12 +1806,14 @@
     ]
    },
    "en": {
-    "summary": "Noah misreads the title of TXT’s song on air, and Eunho quickly points out the mistake",
+    "summary": "Noah misreads TXT’s “I’ll See You There Tomorrow” (naeileseo gidarilge) as naeilege gidarilge, and Eunho corrects him",
     "keywords": [
      "slip of tongue",
      "TXT",
      "song title",
-     "DJ"
+     "DJ",
+     "I’ll See You There Tomorrow",
+     "naeilege gidarilge"
     ],
     "queries": [
      "Noah TXT title",
@@ -1817,12 +1821,14 @@
     ]
    },
    "tw": {
-    "summary": "諾亞把TXT的歌名念錯成「向明天等你」，銀虎立刻糾正他",
+    "summary": "諾亞把TXT〈I’ll See You There Tomorrow〉的韓文歌名naeileseo gidarilge念成naeilege gidarilge，銀虎立刻糾正他",
     "keywords": [
      "口誤",
      "TXT",
      "歌名",
-     "DJ"
+     "DJ",
+     "I’ll See You There Tomorrow",
+     "naeilege gidarilge"
     ],
     "queries": [
      "諾亞 念錯歌名",

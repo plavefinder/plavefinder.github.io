@@ -1116,22 +1116,26 @@
     "keywords": [
      "184cm",
      "ソウル",
-     "身長"
+     "身長",
+     "方言"
     ],
     "queries": [
      "ウノ 184cm",
-     "ウノ ソウル"
+     "ウノ ソウル",
+     "ウノ 方言"
     ]
    },
    "en": {
     "summary": "Eunho is 184 cm tall, born in Seoul and speaks without a regional dialect",
     "keywords": [
      "184cm",
-     "Seoul"
+     "Seoul",
+     "regional dialect"
     ],
     "queries": [
      "Eunho 184cm",
-     "Eunho Seoul"
+     "Eunho Seoul",
+     "Eunho dialect"
     ]
    },
    "tw": {
@@ -1139,11 +1143,13 @@
     "keywords": [
      "184公分",
      "首爾",
-     "身高"
+     "身高",
+     "方言"
     ],
     "queries": [
      "銀虎 184公分",
-     "銀虎 首爾"
+     "銀虎 首爾",
+     "銀虎 方言"
     ]
    }
   },

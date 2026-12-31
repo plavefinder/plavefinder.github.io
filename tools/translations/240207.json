@@ -183,7 +183,10 @@
      "アルバム予約販売",
      "ハイライトメドレー",
      "略語",
-     "カムバック用語"
+     "カムバック用語",
+     "ハラメ",
+     "Harame",
+     "イェパン"
     ],
     "queries": [
      "ノア ハイライトメドレー 勉強",
@@ -196,11 +199,14 @@
      "album preorders",
      "highlight medley",
      "abbreviations",
-     "comeback terminology"
+     "comeback terminology",
+     "harame",
+     "yepan"
     ],
     "queries": [
      "Noah highlight medley abbreviation",
-     "PLAVE album preorder shorthand"
+     "PLAVE album preorder shorthand",
+     "Noah harame"
     ]
    },
    "tw": {
@@ -209,11 +215,14 @@
      "專輯預購",
      "精華試聽組曲",
      "簡稱",
-     "回歸術語"
+     "回歸術語",
+     "harame",
+     "yepan"
     ],
     "queries": [
      "諾亞精華試聽組曲簡稱",
-     "PLAVE專輯預購術語"
+     "PLAVE專輯預購術語",
+     "諾亞 harame"
     ]
    }
   },

@@ -556,7 +556,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun teases Bamby for slipping up in the intro and encourages PLLI to help him relax",
+    "summary": "Yejun teases Bamby for saying “Bamby’s birthday has arrived” in the intro, and asks fans to help him relax",
     "keywords": [
      "slip of tongue",
      "teasing",
@@ -564,15 +564,17 @@
     ],
     "queries": [
      "Yejun teases Bamby",
-     "Bamby intro mistake"
+     "Bamby intro mistake",
+     "Bamby birthday has arrived"
     ]
    },
    "tw": {
-    "summary": "藝俊調侃斑比在開場口誤說「斑比來了生日」，要大家幫忙讓他放鬆",
+    "summary": "藝俊調侃斑比開場時口誤說了像「斑比的生日來了」的話，請大家幫他放鬆",
     "keywords": [
      "口誤",
      "調侃",
-     "開場"
+     "開場",
+     "斑比生日來了"
     ],
     "queries": [
      "藝俊 調侃 斑比 口誤",
@@ -721,8 +723,7 @@
     "keywords": [
      "aegyo",
      "Zero Two",
-     "decline",
-     "chat"
+     "decline"
     ],
     "queries": [
      "Bamby Zero Two decline",

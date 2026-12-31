@@ -55,7 +55,8 @@
      "呼ぶ",
      "カムバック配信",
      "名前呼び",
-     "視聴者挨拶"
+     "視聴者挨拶",
+     "マッヒョンズ"
     ],
     "queries": [
      "イェジュン 呼ぶ カムバック配信",
@@ -69,7 +70,9 @@
      "both names",
      "comeback stream",
      "name call",
-     "viewer greeting"
+     "viewer greeting",
+     "hyung line",
+     "eldest duo"
     ],
     "queries": [
      "Yejun calling both names",
@@ -82,7 +85,9 @@
      "喊名字",
      "回歸直播",
      "點名",
-     "回應觀眾"
+     "回應觀眾",
+     "大哥組",
+     "大哥line"
     ],
     "queries": [
      "藝俊 喊名字 回歸直播",
@@ -233,7 +238,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞說藝俊銀虎起初以一般風格填詞",
+    "summary": "諾亞說藝俊和銀虎起初以一般風格填詞",
     "keywords": [
      "一般風格",
      "填詞"
@@ -325,7 +330,8 @@
     "summary": "ウノ、兄たちの制作トークが面白くて電話したと言う",
     "keywords": [
      "制作トーク",
-     "電話"
+     "電話",
+     "マッヒョンズ"
     ],
     "queries": [
      "ウノ 制作トーク 電話",
@@ -336,7 +342,9 @@
     "summary": "Eunho says he called because the older members’ songwriting discussion was fun",
     "keywords": [
      "called",
-     "songwriting discussion"
+     "songwriting discussion",
+     "hyung line",
+     "eldest duo"
     ],
     "queries": [
      "Eunho called songwriting discussion",
@@ -347,7 +355,9 @@
     "summary": "銀虎說哥哥們聊音樂製作很好玩才打電話",
     "keywords": [
      "音樂製作",
-     "打電話"
+     "打電話",
+     "大哥組",
+     "大哥line"
     ],
     "queries": [
      "銀虎 音樂製作 打電話",

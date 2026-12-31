@@ -609,11 +609,13 @@
    "start": 1493,
    "ko": "은호가 밤비를 안아 달라는 요청에 천 원과 천만 원 농담이 오가자 형을 안아 주겠다고 한다",
    "ja": {
-    "summary": "千ウォンと1千万ウォンの冗談の末ウノがバンビをハグすると宣言",
+    "summary": "ウノ、千ウォンと1千万ウォンの冗談の末、バンビをハグすると宣言",
     "keywords": [
      "ハグ",
      "トンセンズ",
-     "トレカ"
+     "トレカ",
+     "1000ウォン",
+     "1000万ウォン"
     ],
     "queries": [
      "ウノ ハグ",
@@ -625,7 +627,9 @@
     "keywords": [
      "hug",
      "dongsaeng line",
-     "photocard"
+     "photocard",
+     "1000 won",
+     "10 million won"
     ],
     "queries": [
      "Eunho hug",
@@ -637,7 +641,9 @@
     "keywords": [
      "抱抱",
      "弟弟line",
-     "小卡"
+     "小卡",
+     "一千韓元",
+     "一千萬韓元"
     ],
     "queries": [
      "銀虎 抱抱",
@@ -703,7 +709,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho show the PLAVE and name backs of photocards for two winners each, four total",
+    "summary": "Bamby and Eunho give photocards to two winners each, four total, and show that PLAVE and their names are printed on the back",
     "keywords": [
      "four winners",
      "dongsaeng line",
@@ -717,7 +723,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎兩人各送兩位共4位小卡，背面有PLAVE和名字",
+    "summary": "斑比和銀虎各送小卡給兩位得主，共四位，並介紹背面印有PLAVE和名字",
     "keywords": [
      "四位得主",
      "弟弟line",
@@ -968,7 +974,9 @@
     "keywords": [
      "トンセンズ",
      "トレカ",
-     "火"
+     "火",
+     "参加コマンド",
+     "抽選"
     ],
     "queries": [
      "ウノ トレカ 火",
@@ -980,7 +988,9 @@
     "keywords": [
      "dongsaeng line",
      "photocard",
-     "fire"
+     "fire",
+     "raffle command",
+     "Twitch raffle"
     ],
     "queries": [
      "Eunho photocard fire"
@@ -991,7 +1001,9 @@
     "keywords": [
      "弟弟line",
      "小卡",
-     "火"
+     "火",
+     "抽獎指令",
+     "聊天室指令"
     ],
     "queries": [
      "銀虎 小卡 火"
