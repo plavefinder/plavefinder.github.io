@@ -1331,9 +1331,9 @@
   },
   {
    "start": 4460,
-   "ko": "예준이 대기실에서 카메라가 있어서 팔굽혀펴기를 했다고 밝힌다",
+   "ko": "예준이 카메라가 앞에 있어서 대기실에서 팔굽혀펴기를 했다고 밝힌다",
    "ja": {
-    "summary": "イェジュンが楽屋でカメラが回っていたので腕立て伏せをしたと明かす",
+    "summary": "カメラが回っていたので楽屋で腕立て伏せをしたと、イェジュンが打ち明ける",
     "keywords": [
      "腕立て伏せ",
      "楽屋",
@@ -1346,7 +1346,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun admits he did push-ups in the waiting room purely as showmanship for the camera",
+    "summary": "Yejun admits he only did push-ups in the waiting room because the camera was on him",
     "keywords": [
      "push-ups",
      "waiting room",
@@ -1359,7 +1359,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊坦承在待機室做伏地挺身是因為有鏡頭在拍、為了節目效果",
+    "summary": "藝俊坦承是因為有鏡頭在拍，才在待機室做伏地挺身",
     "keywords": [
      "伏地挺身",
      "待機室",

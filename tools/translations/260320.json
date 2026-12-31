@@ -281,7 +281,7 @@
    "start": 1200,
    "ko": "밤비가 책에 밑줄을 긋고 공책에 쓰며 읽지만 끝까지 안 읽어서 집에 있는 책은 장식이라고 한다",
    "ja": {
-    "summary": "バンビが本に線を引いてノートに書くが最後まで読まないため、家の本はオブジェだと話す",
+    "summary": "バンビが本に線を引いてノートに書くが最後まで読まないため、家の本は飾りだと話す",
     "keywords": [
      "読書",
      "ブックタワー",
@@ -294,7 +294,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby admits he underlines books and takes notes without finishing them, calling his home book tower mere decor",
+    "summary": "Bamby says he underlines books and takes notes but rarely finishes them, so the stack of books at home is just decor",
     "keywords": [
      "reading",
      "book tower",

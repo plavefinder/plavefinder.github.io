@@ -996,9 +996,9 @@
   },
   {
    "start": 3630,
-   "ko": "벽을 사이에 두고 같은 동작을 맞히는 텔레파시 게임에서 네 개만 통한 밤비가 너랑 여기까지였냐고 서운해한다",
+   "ko": "밤비와 은호가 벽을 사이에 두고 같은 동작을 하는 텔레파시 게임에서 네 개만 맞자, 밤비가 우리 여기까지였냐며 서운해한다",
    "ja": {
-    "summary": "壁を挟んで同じ動きをするテレパシーゲームで4つしか合わず、バンビはウノにここまでだったのかと拗ねる",
+    "summary": "バンビとウノが壁を挟んで同じ動きをするテレパシーゲームで4つしか合わず、バンビが「僕たち、ここまでだったのか」と寂しがる",
     "keywords": [
      "テレパシーゲーム",
      "動き当て",
@@ -1011,7 +1011,7 @@
     ]
    },
    "en": {
-    "summary": "In a telepathy game matching poses across a wall, they only match four times and Bamby sulks, asking Eunho if this is as far as they go",
+    "summary": "Bamby and Eunho try to strike the same poses on either side of a wall, but match only four times, and a disappointed Bamby asks if this is as far as they go",
     "keywords": [
      "telepathy game",
      "matching poses",
@@ -1024,7 +1024,7 @@
     ]
    },
    "tw": {
-    "summary": "隔牆做相同動作的心電感應遊戲只對中四題，斑比對銀虎鬧脾氣問我們就到這裡了嗎",
+    "summary": "斑比和銀虎隔著牆做相同動作，默契遊戲只對上四題，斑比失落地問：「我們就到這裡了嗎？」",
     "keywords": [
      "心電感應遊戲",
      "動作配對",

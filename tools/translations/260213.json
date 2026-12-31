@@ -49,7 +49,7 @@
    "start": 630,
    "ko": "은호가 아파서 방송에 못 나왔는데 노아는 은호가 계속 나오고 싶다고 전화해서 말렸다고 한다",
    "ja": {
-    "summary": "ウノが体調不良で配信を欠席し、ノアは出たがるウノからの電話を「休め」と断ったと話す",
+    "summary": "ウノが体調不良で配信を欠席し、出たいと何度も電話してくるウノをノアが止めたと話す",
     "keywords": [
      "ウノ欠席",
      "風邪",
@@ -62,7 +62,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho misses the live broadcast due to illness, and Noah says he told a persistent Eunho over the phone to rest",
+    "summary": "Eunho misses the livestream because he’s sick, and Noah says Eunho kept calling to say he wanted to join, but he talked him out of it",
     "keywords": [
      "Eunho absent",
      "cold",
@@ -75,7 +75,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎因身體不適缺席直播，諾亞說他打電話一直想來，最後被自己強硬勸退要他好好休息",
+    "summary": "銀虎因身體不適缺席直播，諾亞說銀虎一直打電話說想來，最後被他勸住了",
     "keywords": [
      "銀虎缺席",
      "感冒",
