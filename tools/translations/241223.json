@@ -266,7 +266,6 @@
    "ja": {
     "summary": "イェジュンが、バンビは勉強ができてもテストのマーク欄がズレて学年5位だったはずだと細かく推理する",
     "keywords": [
-     "バンビ",
      "解答用紙",
      "学年5位",
      "ふと我に返る"
@@ -279,7 +278,6 @@
    "en": {
     "summary": "Yejun guesses in detail that Bamby was smart in school but probably shifted his answer sheet rows to end up 5th",
     "keywords": [
-     "Bamby",
      "answer sheet",
      "5th place",
      "reality check"
@@ -292,7 +290,6 @@
    "tw": {
     "summary": "藝俊細膩推理說斑比雖然會讀書，但可能劃錯答案卡才變成全校第5名",
     "keywords": [
-     "斑比",
      "答案卡",
      "全校第5名",
      "現實衝擊"
@@ -309,7 +306,6 @@
    "ja": {
     "summary": "ハミンが、運動に全振りして勉強をしなかったけれど成績は悪くなかったと主張する",
     "keywords": [
-     "ハミン",
      "学生時代",
      "運動",
      "成績"
@@ -322,7 +318,6 @@
    "en": {
     "summary": "Hamin claims that he put all his focus into sports instead of studying, yet his grades were still not bad",
     "keywords": [
-     "Hamin",
      "school days",
      "sports",
      "grades"
@@ -335,7 +330,6 @@
    "tw": {
     "summary": "河玟主張自己因為把心力全放在運動上沒讀書，但成績其實還不錯",
     "keywords": [
-     "河玟",
      "學生時代",
      "運動",
      "成績"
@@ -352,7 +346,6 @@
    "ja": {
     "summary": "ノアがバンビは独特だから勉強も独特だったはずとからかうと、ハミンが記述式で文句を言いそうだと乗っかる",
     "keywords": [
-     "バンビ",
      "記述式",
      "職員室",
      "正論"
@@ -365,7 +358,6 @@
    "en": {
     "summary": "Noah teases that Bamby is quirky so he probably studied weirdly, and Hamin adds he would argue over essay scores",
     "keywords": [
-     "Bamby",
      "essay question",
      "teachers’ room",
      "blunt truth"
@@ -378,7 +370,6 @@
    "tw": {
     "summary": "諾亞調侃斑比很特別所以讀書方式應該也很特別，河玟還補刀說他感覺會去辦公室爭申論題分數",
     "keywords": [
-     "斑比",
      "申論題",
      "辦公室",
      "直白"
@@ -395,7 +386,6 @@
    "ja": {
     "summary": "バンビが、ノアは学生時代におちょくったりサボったりしていそうだとし、トッポッキやネットカフェに言及する",
     "keywords": [
-     "ノア",
      "おちょくる",
      "サボる",
      "トッポッキ"
@@ -408,7 +398,6 @@
    "en": {
     "summary": "Bamby guesses Noah was cheeky and slacked off in school, mentioning skipping class for tteokbokki and PC bangs",
     "keywords": [
-     "Noah",
      "cheeky",
      "slacking off",
      "tteokbokki"
@@ -421,7 +410,6 @@
    "tw": {
     "summary": "斑比猜諾亞學生時代應該愛耍嘴皮子又愛偷懶，還提到辣炒年糕和網咖",
     "keywords": [
-     "諾亞",
      "耍嘴皮子",
      "偷懶",
      "辣炒年糕"
@@ -438,7 +426,6 @@
    "ja": {
     "summary": "ウノが数学で100点を取ったこともあるが、数学を諦めた後に勘で答えて3.8点を取った話を明かす",
     "keywords": [
-     "ウノ",
      "数学",
      "100点",
      "3.8点"
@@ -451,7 +438,6 @@
    "en": {
     "summary": "Eunho reveals he once scored 100 in math, but later gave up on the subject and got 3.8 points by guessing",
     "keywords": [
-     "Eunho",
      "math",
      "100 points",
      "3.8 points"
@@ -464,7 +450,6 @@
    "tw": {
     "summary": "銀虎公開自己數學曾考過100分，但放棄數學後全靠用猜的只拿了3.8分的故事",
     "keywords": [
-     "銀虎",
      "數學",
      "放棄數學",
      "3.8分"
@@ -481,7 +466,6 @@
    "ja": {
     "summary": "勉強ができそうなメンバー5位の正解が1.4%のバンビと判明し、全員が驚いて大爆笑する",
     "keywords": [
-     "バンビ",
      "1.4%",
      "勉強5位",
      "正解"
@@ -494,7 +478,6 @@
    "en": {
     "summary": "Everyone bursts out laughing in shock when Bamby is revealed as the 5th-place answer for studying with just 1.4%",
     "keywords": [
-     "Bamby",
      "1.4%",
      "studying 5th",
      "answer"
@@ -507,7 +490,6 @@
    "tw": {
     "summary": "最會讀書的成員第5名揭曉為僅1.4%得票的斑比，大家又驚又笑成一團",
     "keywords": [
-     "斑比",
      "1.4%",
      "讀書第5名",
      "正解"
@@ -526,7 +508,6 @@
     "keywords": [
      "イメージ作り",
      "理想の夫",
-     "ノア",
      "褒め監獄"
     ],
     "queries": [
@@ -539,7 +520,6 @@
     "keywords": [
      "image making",
      "husband material",
-     "Noah",
      "praise prison"
     ],
     "queries": [
@@ -552,7 +532,6 @@
     "keywords": [
      "形象包裝",
      "模範老公",
-     "諾亞",
      "稱讚監獄"
     ],
     "queries": [
@@ -610,7 +589,6 @@
    "ja": {
     "summary": "サンタを信じていそうなメンバー4位の正解が5%のウノと公開され、理由が紹介される",
     "keywords": [
-     "ウノ",
      "5%",
      "サンタ4位",
      "正解"
@@ -623,7 +601,6 @@
    "en": {
     "summary": "Eunho is revealed as the 4th-place answer for believing in Santa with 5% of votes, and the reasons are shared",
     "keywords": [
-     "Eunho",
      "5%",
      "Santa 4th",
      "answer"
@@ -636,7 +613,6 @@
    "tw": {
     "summary": "最晚相信聖誕老公公的第4名揭曉為5%的銀虎，隨後也公開了理由",
     "keywords": [
-     "銀虎",
      "5%",
      "聖誕老公公第4名",
      "正解"
@@ -696,7 +672,6 @@
    "ja": {
     "summary": "仲良くなるのに時間がかかる3位の正解がノアと発表され、ジムとパカの理由が笑いを誘う",
     "keywords": [
-     "ノア",
      "ジム",
      "パカ",
      "正解"
@@ -709,7 +684,6 @@
    "en": {
     "summary": "Noah is revealed as 3rd place for taking long to get close, with funny reasons mentioning the gym and alpaca",
     "keywords": [
-     "Noah",
      "gym",
      "alpaca",
      "answer"
@@ -722,7 +696,6 @@
    "tw": {
     "summary": "變熟需要最久時間的第3名揭曉為諾亞，提到健身房和羊駝的理由讓大家笑翻",
     "keywords": [
-     "諾亞",
      "健身房",
      "羊駝",
      "正解"
@@ -739,7 +712,6 @@
    "ja": {
     "summary": "ドライブ企画の1位バンビから2位ハミン、4位ウノ、5位イェジュンまで順位と機転の利いた理由が公開される",
     "keywords": [
-     "バンビ",
      "黙秘修行",
      "沈黙ニャン",
      "わんこ"
@@ -752,7 +724,6 @@
    "en": {
     "summary": "The full rankings and witty reasons for the drive question are revealed, from 1st Bamby to 2nd Hamin, 4th Eunho, and 5th Yejun",
     "keywords": [
-     "Bamby",
      "silent retreat",
      "quiet cat",
      "puppy energy"
@@ -765,7 +736,6 @@
    "tw": {
     "summary": "兜風問答從第1名斑比到第2名河玟、第4名銀虎、第5名藝俊的排名與機智理由陸續公開",
     "keywords": [
-     "斑比",
      "沉默修行",
      "安靜貓",
      "活潑狗狗"
@@ -782,7 +752,6 @@
    "ja": {
     "summary": "涙が少なくてプレゼントを一番もらいそうなメンバー2位の正解がハミンと判明する",
     "keywords": [
-     "ハミン",
      "涙",
      "プレゼント",
      "1位ウノ"
@@ -795,7 +764,6 @@
    "en": {
     "summary": "Hamin is revealed as 2nd place for crying the least and receiving the most Christmas presents from Santa",
     "keywords": [
-     "Hamin",
      "tears",
      "presents",
      "1st Eunho"
@@ -808,7 +776,6 @@
    "tw": {
     "summary": "最不愛哭、應該會收到最多聖誕禮物的第2名揭曉為河玟",
     "keywords": [
-     "河玟",
      "眼淚",
      "禮物",
      "第1名銀虎"
@@ -825,7 +792,6 @@
    "ja": {
     "summary": "5位で公認の泣き虫になったバンビが、自分は泣かないのに誤解だと悔しがる",
     "keywords": [
-     "バンビ",
      "泣き虫",
      "涙5位",
      "誤解"
@@ -838,7 +804,6 @@
    "en": {
     "summary": "Bamby, ranked 5th and labeled the official crybaby, protests that it is a misunderstanding and he does not cry",
     "keywords": [
-     "Bamby",
      "crybaby",
      "tears 5th",
      "misunderstanding"
@@ -851,7 +816,6 @@
    "tw": {
     "summary": "排第5名變成公認愛哭鬼的斑比，委屈表示自己不會哭，大家誤會他了",
     "keywords": [
-     "斑比",
      "愛哭鬼",
      "眼淚第5名",
      "誤會"
@@ -911,7 +875,6 @@
    "ja": {
     "summary": "料理1位の正解がイェジュンと出ると、バンビが自分はステーキやラーメン以外にもテンジャンチゲが作れると反論する",
     "keywords": [
-     "イェジュン",
      "料理1位",
      "調味料",
      "コンサル"
@@ -924,7 +887,6 @@
    "en": {
     "summary": "Yejun wins 1st place for cooking, while Bamby insists he can make doenjang jjigae besides just steak and ramyeon",
     "keywords": [
-     "Yejun",
      "cooking 1st",
      "seasoning",
      "consulting"
@@ -937,7 +899,6 @@
    "tw": {
     "summary": "料理第1名揭曉為藝俊，斑比則反駁說自己除了牛排和泡麵之外還會煮大醬湯",
     "keywords": [
-     "藝俊",
      "料理第1名",
      "調味料",
      "諮詢"
@@ -954,7 +915,6 @@
    "ja": {
     "summary": "料理5位がまたも1.4%のバンビと判明し、メンバーたちがトッポッキにクラゲを入れるネタでからかう",
     "keywords": [
-     "バンビ",
      "料理5位",
      "1.4%",
      "クラゲ"
@@ -967,7 +927,6 @@
    "en": {
     "summary": "When Bamby ranks 5th in cooking again with 1.4%, the members tease him with a joke about putting jellyfish in tteokbokki",
     "keywords": [
-     "Bamby",
      "cooking 5th",
      "1.4%",
      "jellyfish"
@@ -980,7 +939,6 @@
    "tw": {
     "summary": "料理第5名又以1.4%揭曉為斑比，成員們拿在辣炒年糕裡加海蜇皮的哏開他玩笑",
     "keywords": [
-     "斑比",
      "料理第5名",
      "1.4%",
      "海蜇皮"
@@ -997,7 +955,6 @@
    "ja": {
     "summary": "勉強1位のイェジュンが53.5%を記録し、メンバーたちはバイト時代からのブランディングのおかげだと分析する",
     "keywords": [
-     "イェジュン",
      "勉強1位",
      "ブランディング",
      "53.5%"
@@ -1010,7 +967,6 @@
    "en": {
     "summary": "Yejun takes 1st place in studying with 53.5%, and the members credit it to his branding since his part-time job days",
     "keywords": [
-     "Yejun",
      "studying 1st",
      "branding",
      "53.5%"
@@ -1023,7 +979,6 @@
    "tw": {
     "summary": "藝俊以53.5%拿下讀書第1名，成員們分析這是從他打工時期就開始的品牌形象打造",
     "keywords": [
-     "藝俊",
      "讀書第1名",
      "品牌形象",
      "53.5%"
@@ -1040,7 +995,6 @@
    "ja": {
     "summary": "配信中にウノが鼻血が少し出たと言ってティッシュを頼むと、メンバーたちが鼻をほじりすぎだからとからかう",
     "keywords": [
-     "ウノ",
      "鼻血",
      "ティッシュ",
      "掛け合い"
@@ -1053,7 +1007,6 @@
    "en": {
     "summary": "Eunho asks for a tissue mid-broadcast saying he has a slight nosebleed, and the members tease him for picking his nose too hard",
     "keywords": [
-     "Eunho",
      "nosebleed",
      "tissue",
      "banter"
@@ -1066,7 +1019,6 @@
    "tw": {
     "summary": "直播中銀虎說自己流了一點鼻血跟大家要衛生紙，成員們虧他是挖鼻孔挖太用力",
     "keywords": [
-     "銀虎",
      "鼻血",
      "衛生紙",
      "鬥嘴"
@@ -1083,7 +1035,6 @@
    "ja": {
     "summary": "サンタを信じていそうなメンバー1位がバンビと公開され、1位と5位を行き来する極端な結果に笑う",
     "keywords": [
-     "バンビ",
      "サンタ1位",
      "高麗人参",
      "極端"
@@ -1096,7 +1047,6 @@
    "en": {
     "summary": "Bamby is revealed as 1st place for believing in Santa, and everyone laughs at his extreme results swinging between 1st and 5th",
     "keywords": [
-     "Bamby",
      "Santa 1st",
      "wild ginseng",
      "extremes"
@@ -1109,7 +1059,6 @@
    "tw": {
     "summary": "最相信聖誕老公公的第1名揭曉為斑比，大家對他總是在第1和第5名間徘徊的極端結果笑翻",
     "keywords": [
-     "斑比",
      "聖誕老公公第1名",
      "山參",
      "極端"
@@ -1127,7 +1076,6 @@
     "summary": "ピンチョンディのバンビが2部コーナー「PLAVEの声が聞こえる」を紹介し、最初の問題を出す",
     "keywords": [
      "ピンチョンディ",
-     "バンビ",
      "コント",
      "クイズ"
     ],
@@ -1140,7 +1088,6 @@
     "summary": "Pingjjondi Bamby introduces the part 2 corner “I Can Hear PLAVE’s Voice” and presents the first question",
     "keywords": [
      "Pingjjondi",
-     "Bamby",
      "skit",
      "quiz"
     ],
@@ -1153,7 +1100,6 @@
     "summary": "Pingjjondi斑比介紹第二部單元〈聽見PLAVE的聲音〉，並出第一道題目",
     "keywords": [
      "Pingjjondi",
-     "斑比",
      "情境劇",
      "問答"
     ],
@@ -1169,7 +1115,6 @@
    "ja": {
     "summary": "バンビの一言「あ」の演技を聞き、飲食店の店員が気づかない3番が正解だと判明する",
     "keywords": [
-     "バンビ",
      "あ",
      "飲食店",
      "演技"
@@ -1182,7 +1127,6 @@
    "en": {
     "summary": "After watching Bamby act out a single “ah,” answer 3—being ignored by a restaurant server—is revealed as correct",
     "keywords": [
-     "Bamby",
      "ah",
      "restaurant",
      "acting"
@@ -1195,7 +1139,6 @@
    "tw": {
     "summary": "聽完斑比只用一聲「啊」的演技後，揭曉正解是叫店員都沒被注意到的第3個選項",
     "keywords": [
-     "斑比",
      "啊",
      "餐廳",
      "演技"
@@ -1212,7 +1155,6 @@
    "ja": {
     "summary": "ウノの「うん」の演技を聞き、肉がよく焼けたか聞かれた1番が正解で全員が得点する",
     "keywords": [
-     "ウノ",
      "肉",
      "演技",
      "全員一致"
@@ -1225,7 +1167,6 @@
    "en": {
     "summary": "After hearing Eunho act out “yeah,” everyone scores by picking answer 1: being asked if the meat is grilled well",
     "keywords": [
-     "Eunho",
      "meat",
      "acting",
      "unanimous"
@@ -1238,7 +1179,6 @@
    "tw": {
     "summary": "聽完銀虎「嗯」的演技後，全員都猜中正解是第1個選項——被問到肉有沒有烤好",
     "keywords": [
-     "銀虎",
      "烤肉",
      "演技",
      "全員答對"
@@ -1255,7 +1195,6 @@
    "ja": {
     "summary": "ハミンの「あんにょん」の演技をめぐり、鏡の前でのうぬぼれか近所の赤ちゃんか議論した後、3番の赤ちゃんと判明する",
     "keywords": [
-     "ハミン",
      "あんにょん",
      "AI",
      "近所の赤ちゃん"
@@ -1268,7 +1207,6 @@
    "en": {
     "summary": "They debate whether Hamin’s “hi” is aimed at himself in the mirror or a neighbor’s baby, revealing answer 3—the baby—is correct",
     "keywords": [
-     "Hamin",
      "hi",
      "AI",
      "neighbor baby"
@@ -1281,7 +1219,6 @@
    "tw": {
     "summary": "大家爭論河玟的「哈囉」是對鏡子自我陶醉還是對鄰居寶寶說的，最後揭曉正解是第3個選項的寶寶",
     "keywords": [
-     "河玟",
      "哈囉",
      "AI",
      "鄰居寶寶"
@@ -1341,7 +1278,6 @@
    "ja": {
     "summary": "ノアの「あ、知らない」の演技をめぐり、背中の筋肉が小さくなったという1番が正解と公開される",
     "keywords": [
-     "ノア",
      "あ知らない",
      "背筋",
      "筋トレ"
@@ -1354,7 +1290,6 @@
    "en": {
     "summary": "For Noah’s “oh, I don’t know” acting, answer 1—being told his back muscles got smaller—is revealed as the right answer",
     "keywords": [
-     "Noah",
      "I don’t know",
      "back muscles",
      "workout"
@@ -1367,7 +1302,6 @@
    "tw": {
     "summary": "圍繞諾亞「啊，不知道」的演技，最後揭曉正解是第1個選項——被說背肌變小了",
     "keywords": [
-     "諾亞",
      "啊不知道",
      "背肌",
      "健身"
@@ -1384,7 +1318,6 @@
    "ja": {
     "summary": "ノアが「可愛いふりをしてるの？」という4番の選択肢で愛嬌版「あ、知らない」を披露し、愛嬌コンサルを受ける",
     "keywords": [
-     "ノア",
      "愛嬌",
      "ノラ",
      "コンサル"
@@ -1397,7 +1330,6 @@
    "en": {
     "summary": "Noah tries an aegyo version of “I don’t know” for option 4—whether he’s acting cute—and gets aegyo consulting",
     "keywords": [
-     "Noah",
      "aegyo",
      "Nora",
      "consulting"
@@ -1410,7 +1342,6 @@
    "tw": {
     "summary": "諾亞用第4個選項「你是裝可愛還是天生可愛？」示範撒嬌版「啊，不知道」，並接受撒嬌諮詢",
     "keywords": [
-     "諾亞",
      "撒嬌",
      "諾拉",
      "諮詢"
@@ -1427,7 +1358,6 @@
    "ja": {
     "summary": "イェジュンの魂のない「あ、本当」の演技を聞き、他人のTMIを聞き流す4番を全員が当てる",
     "keywords": [
-     "イェジュン",
      "あ本当",
      "TMI",
      "リアクション"
@@ -1440,7 +1370,6 @@
    "en": {
     "summary": "After hearing Yejun’s soulless “oh really,” everyone correctly picks answer 4: brushing off someone’s boring TMI",
     "keywords": [
-     "Yejun",
      "oh really",
      "TMI",
      "reaction"
@@ -1453,7 +1382,6 @@
    "tw": {
     "summary": "聽完藝俊毫無靈魂的「啊，真的嗎」演技後，全員都猜中正解是第4個選項——左耳進右耳出聽別人TMI",
     "keywords": [
-     "藝俊",
      "啊真的嗎",
      "TMI",
      "反應"
@@ -1470,7 +1398,6 @@
    "ja": {
     "summary": "イェジュンが恋愛番組や宝くじ当選、別れ話に対するドーパミン爆発版の「あ、本当」の演技を再演する",
     "keywords": [
-     "イェジュン",
      "ドーパミン",
      "宝くじ",
      "別れ"
@@ -1483,7 +1410,6 @@
    "en": {
     "summary": "Yejun re-enacts high-dopamine versions of “oh really” for a dating show couple, winning the lottery, and a breakup",
     "keywords": [
-     "Yejun",
      "dopamine",
      "lottery",
      "breakup"
@@ -1496,7 +1422,6 @@
    "tw": {
     "summary": "藝俊重新演繹多巴胺爆表版的「啊，真的嗎」，分別示範戀綜配對成功、中樂透和分手消息",
     "keywords": [
-     "藝俊",
      "多巴胺",
      "樂透",
      "分手"

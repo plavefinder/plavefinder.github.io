@@ -742,8 +742,7 @@
     "keywords": [
      "Uphill Road",
      "comment",
-     "solo live",
-     "chat"
+     "solo live"
     ],
     "queries": [
      "Hamin solo live",
@@ -783,8 +782,7 @@
     "summary": "Reading Eunho’s Weverse comment calling him “oppa,” Hamin jokes he should just join the live instead",
     "keywords": [
      "Weverse",
-     "oppa",
-     "joke"
+     "oppa"
     ],
     "queries": [
      "Hamin Eunho Weverse comment",
@@ -1215,7 +1213,8 @@
     "keywords": [
      "誕生日",
      "トルベンイ",
-     "お菓子"
+     "お菓子",
+     "Dolbaengi"
     ],
     "queries": [
      "バンビ トルベンイ お菓子",
@@ -1223,11 +1222,12 @@
     ]
    },
    "en": {
-    "summary": "Bamby says Hamin’s birthday lasts until the 5th so fans should only adore him, then talks about a crunchy snack",
+    "summary": "Bamby says Hamin’s birthday lasts until the 5th and fans should focus only on him, not the other four; he also talks about a snack he calls Dolbaengi",
     "keywords": [
      "birthday",
      "snack",
-     "crunchy"
+     "crunchy",
+     "Dolbaengi snack"
     ],
     "queries": [
      "Bamby crunchy snack",
@@ -1235,11 +1235,12 @@
     ]
    },
    "tw": {
-    "summary": "斑比說生日算到5號叫大家別想其他4人只寵河玟，並聊起正在吃的硬餅乾",
+    "summary": "斑比說河玟的生日算到5日，叫大家別想其他4人只寵河玟，還聊起叫Dolbaengi的零食",
     "keywords": [
      "生日",
      "餅乾",
-     "零食"
+     "零食",
+     "Dolbaengi 零食"
     ],
     "queries": [
      "斑比 餅乾",

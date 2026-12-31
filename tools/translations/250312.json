@@ -961,7 +961,10 @@
      "2周年フード",
      "トッティスン",
      "ハンピチ",
-     "ヨーグルト"
+     "ヨーグルト",
+     "tteok-twi-sun",
+     "haempichi",
+     "ハンバーガー ピザ チキン"
     ],
     "queries": [
      "PLAVE トッティスン",
@@ -974,7 +977,9 @@
      "2nd anniversary food",
      "tteokbokki set",
      "combo",
-     "yogurt"
+     "yogurt",
+     "tteok-twi-sun",
+     "haempichi"
     ],
     "queries": [
      "PLAVE tteoktwisun",
@@ -987,7 +992,10 @@
      "二週年食物",
      "年糕炸物血腸",
      "漢披炸",
-     "優酪乳"
+     "優酪乳",
+     "tteok-twi-sun",
+     "haempichi",
+     "漢堡 披薩 炸雞"
     ],
     "queries": [
      "PLAVE 年糕炸物血腸",
@@ -1750,7 +1758,7 @@
     ]
    },
    "en": {
-    "summary": "Anchor Hamin reports that Yejun hit a 500kg Big 3 lift total and Eunho’s dance style became identical to his own",
+    "summary": "In the future news, anchor Hamin reports that Yejun hit a 500kg Big 3 lift total and Eunho’s dance style became identical to his own",
     "keywords": [
      "Nonjunghwamul News",
      "500kg total",
@@ -2478,7 +2486,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho wraps up promising to stay together forever through their 200th anniversary as “Wait for you” plays",
+    "summary": "Eunho wraps up by asking fans to stay together forever through their 20th and 200th anniversaries as “Wait for you” plays",
     "keywords": [
      "2nd anniversary",
      "closing",

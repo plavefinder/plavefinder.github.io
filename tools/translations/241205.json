@@ -181,7 +181,6 @@
     "summary": "ウノがリハーサルでハミンのトーンが低すぎて、もっと上げてと頼んだと明かす",
     "keywords": [
      "MMA",
-     "ハミン",
      "リハーサル",
      "低いトーン"
     ],
@@ -194,7 +193,6 @@
     "summary": "Eunho reveals Hamin’s voice was too low during rehearsal, so he asked him to raise the tone",
     "keywords": [
      "MMA",
-     "Hamin",
      "rehearsal",
      "tone"
     ],
@@ -207,7 +205,6 @@
     "summary": "銀虎透露彩排時河玟的聲音太低沉，所以請他把音調拉高一點",
     "keywords": [
      "MMA",
-     "河玟",
      "彩排",
      "音調"
     ],
@@ -524,7 +521,6 @@
    "ja": {
     "summary": "ウノがグラビアのノアの背中と肩に力が入っている表情を指摘してからかう",
     "keywords": [
-     "ノア",
      "広背筋",
      "グラビア",
      "ピアス"
@@ -537,7 +533,6 @@
    "en": {
     "summary": "Eunho points out and teases Noah for flexing his back and shoulders in the anan photoshoot",
     "keywords": [
-     "Noah",
      "back muscles",
      "photoshoot",
      "piercing"
@@ -550,7 +545,6 @@
    "tw": {
     "summary": "銀虎指著畫報虧諾亞背肌和肩膀都在用力憋著表情",
     "keywords": [
-     "諾亞",
      "背肌",
      "畫報",
      "耳洞"
@@ -568,7 +562,6 @@
     "summary": "ウノがハミンのananグラビアで自分の手が綺麗に写ったのでアイコンにしたが変えたと話す",
     "keywords": [
      "anan",
-     "ハミン",
      "手",
      "指輪"
     ],
@@ -581,7 +574,6 @@
     "summary": "Eunho says he used Hamin’s anan photo as his profile because his own hand looked pretty, before changing it back",
     "keywords": [
      "anan",
-     "Hamin",
      "hand",
      "ring"
     ],
@@ -594,7 +586,6 @@
     "summary": "銀虎說因為河玟的anan畫報裡自己的手拍得很漂亮就拿來當頭貼，後來又換掉了",
     "keywords": [
      "anan",
-     "河玟",
      "手",
      "戒指"
     ],
@@ -1300,7 +1291,6 @@
     "keywords": [
      "ケランパン",
      "タンパク質",
-     "ノア",
      "好み"
     ],
     "queries": [
@@ -1313,7 +1303,6 @@
     "keywords": [
      "egg bread",
      "protein",
-     "Noah",
      "preference"
     ],
     "queries": [
@@ -1326,7 +1315,6 @@
     "keywords": [
      "雞蛋麵包",
      "蛋白質",
-     "諾亞",
      "口味"
     ],
     "queries": [
@@ -1600,7 +1588,6 @@
     "summary": "ウノがホラーゲームになると口数が増えるとバンビをからかうと、バンビは誤解だと返す",
     "keywords": [
      "ホラーゲーム",
-     "バンビ",
      "おしゃべり",
      "強がり"
     ],
@@ -1613,7 +1600,6 @@
     "summary": "Eunho teases Bamby for suddenly talking a lot during horror games, while Bamby insists it’s a misunderstanding",
     "keywords": [
      "horror game",
-     "Bamby",
      "talkative",
      "bluff"
     ],
@@ -1626,7 +1612,6 @@
     "summary": "銀虎虧斑比一玩恐怖遊戲話就變超多，斑比急忙辯解說是誤會",
     "keywords": [
      "恐怖遊戲",
-     "斑比",
      "話多",
      "裝鎮定"
     ],
@@ -1683,12 +1668,13 @@
    "start": 6999,
    "ko": "은호가 게임 속 홈 스윗 홈 글자를 홈술통이라고 잘못 읽는다",
    "ja": {
-    "summary": "ウノがゲーム内の「Home Sweet Home」を「ホームスルタン(家飲み酒場)」と読み間違える",
+    "summary": "ウノがゲーム内の「Home Sweet Home」を「ホームスルトン」と読み間違え、メンバーが一人飲みの酒樽みたいだと笑う",
     "keywords": [
      "Home Sweet Home",
      "読み間違い",
      "言い間違い",
-     "ホラーゲーム"
+     "ホラーゲーム",
+     "ホームスルトン"
     ],
     "queries": [
      "ウノ ホームスルタン",
@@ -1696,12 +1682,13 @@
     ]
    },
    "en": {
-    "summary": "Eunho misreads “Home Sweet Home” in the game as “home drinking barrel,” cracking everyone up",
+    "summary": "Eunho misreads the game text “Home Sweet Home” as “hom sultong,” prompting jokes about a drinking barrel",
     "keywords": [
      "Home Sweet Home",
      "misreading",
      "slip of tongue",
-     "horror"
+     "horror",
+     "hom sultong"
     ],
     "queries": [
      "Eunho misread Home Sweet Home",
@@ -1709,12 +1696,13 @@
     ]
    },
    "tw": {
-    "summary": "銀虎把遊戲裡的「Home Sweet Home」看錯唸成「獨酌酒桶」，笑翻全場",
+    "summary": "銀虎把遊戲裡的「Home Sweet Home」看錯唸成hom sultong，成員們接著開起獨酌酒桶的玩笑",
     "keywords": [
      "Home Sweet Home",
      "看錯",
      "口誤",
-     "恐怖遊戲"
+     "恐怖遊戲",
+     "hom sultong"
     ],
     "queries": [
      "銀虎 獨酌酒桶",

@@ -23,8 +23,7 @@
     "keywords": [
      "MC",
      "read the room",
-     "Noah Bamby Hamin",
-     "joke"
+     "Noah Bamby Hamin"
     ],
     "queries": [
      "Noah 2nd gen MC",
@@ -53,8 +52,7 @@
     "keywords": [
      "スポ",
      "録音",
-     "ラジオ",
-     "イェジュン"
+     "ラジオ"
     ],
     "queries": [
      "ノア イェジュン スポ",
@@ -66,8 +64,7 @@
     "keywords": [
      "spoiler",
      "recording",
-     "radio",
-     "Yejun"
+     "radio"
     ],
     "queries": [
      "Noah Yejun spoiler",
@@ -79,8 +76,7 @@
     "keywords": [
      "爆雷",
      "錄音",
-     "廣播",
-     "藝俊"
+     "廣播"
     ],
     "queries": [
      "諾亞 藝俊爆雷",
@@ -774,12 +770,13 @@
    "start": 2256,
    "ko": "하민이 boyfriend 커버 때 은호가 발음을 봐줬다고 하며 겨울 냄새 나는 추천곡을 소개한다",
    "ja": {
-    "summary": "ハミンが「Boyfriend」カバーでウノが発音を見てくれたと話し、冬の匂いがするおすすめ曲を紹介する",
+    "summary": "ハミンが「Boyfriend」のカバーでウノが発音と録音を手伝ってくれたと話し、冬の匂いがするI’llの「Don’t Wanna Fall」を紹介する",
     "keywords": [
      "Boyfriend",
-     "ウノ",
      "おすすめ曲",
-     "冬の匂い"
+     "冬の匂い",
+     "Don’t Wanna Fall",
+     "I’ll"
     ],
     "queries": [
      "ハミン ウノ 発音",
@@ -787,12 +784,13 @@
     ]
    },
    "en": {
-    "summary": "Hamin says Eunho coached his pronunciation for “Boyfriend” and recommends a track that smells like winter",
+    "summary": "Hamin says Eunho coached his pronunciation and recorded his “Boyfriend” cover, then recommends I’ll’s “Don’t Wanna Fall,” a song that feels like winter",
     "keywords": [
      "Boyfriend",
-     "Eunho",
      "recommendation",
-     "winter scent"
+     "winter scent",
+     "Don’t Wanna Fall",
+     "I’ll"
     ],
     "queries": [
      "Hamin Eunho pronunciation",
@@ -800,12 +798,13 @@
     ]
    },
    "tw": {
-    "summary": "河玟提到翻唱〈Boyfriend〉時銀虎幫忙看了發音，並推薦一首有冬天氣息的歌",
+    "summary": "河玟提到翻唱〈Boyfriend〉時銀虎幫忙指導發音與錄音，接著推薦I’ll的〈Don’t Wanna Fall〉，說很有冬天的氣息",
     "keywords": [
      "Boyfriend",
-     "銀虎",
      "推薦曲",
-     "冬天氣息"
+     "冬天氣息",
+     "Don’t Wanna Fall",
+     "I’ll"
     ],
     "queries": [
      "河玟 銀虎發音",
@@ -834,7 +833,6 @@
     "keywords": [
      "No line",
      "Bam line",
-     "jokes",
      "leader duo"
     ],
     "queries": [
@@ -905,8 +903,6 @@
    "ja": {
     "summary": "イェジュンとウノの意見を伝え、ウノが「バンビは自分より弟っぽい」と真顔で答えたと明かす",
     "keywords": [
-     "イェジュン",
-     "ウノ",
      "弟組",
      "兄組"
     ],
@@ -918,8 +914,6 @@
    "en": {
     "summary": "They share Yejun’s and Eunho’s votes, noting Eunho deadpanned that Bamby feels even younger than himself",
     "keywords": [
-     "Yejun",
-     "Eunho",
      "dongsaeng line",
      "hyung line"
     ],
@@ -931,8 +925,6 @@
    "tw": {
     "summary": "轉述藝俊與銀虎的看法，爆料銀虎一臉認真地說斑比比自己還像弟弟",
     "keywords": [
-     "藝俊",
-     "銀虎",
      "弟弟組",
      "哥哥組"
     ],
@@ -948,8 +940,6 @@
    "ja": {
     "summary": "練習中にウノがギャグを言うと、バンビが「大きくなって何になるつもりだ」とからかうとハミンが話す",
     "keywords": [
-     "ウノ",
-     "バンビ",
      "練習室",
      "からかい"
     ],
@@ -961,8 +951,6 @@
    "en": {
     "summary": "Hamin shares that when Eunho cracks jokes during practice, Bamby teases him by asking what he wants to be when he grows up",
     "keywords": [
-     "Eunho",
-     "Bamby",
      "practice room",
      "teasing"
     ],
@@ -974,8 +962,6 @@
    "tw": {
     "summary": "河玟分享說，練習時銀虎講笑話，斑比就會開玩笑問他長大後想當什麼",
     "keywords": [
-     "銀虎",
-     "斑比",
      "練習室",
      "開玩笑"
     ],
@@ -1464,7 +1450,6 @@
    "ja": {
     "summary": "バンビが、最近一緒に3kmを走ったウノは半分で倒れたものの、歩いて最後まで完走したと話す",
     "keywords": [
-     "ウノ",
      "3km",
      "走り勝負",
      "負けず嫌い"
@@ -1477,7 +1462,6 @@
    "en": {
     "summary": "Bamby says Eunho ran 3km with him recently, collapsed halfway, but still walked to finish the distance",
     "keywords": [
-     "Eunho",
      "3km",
      "running bet",
      "grit"
@@ -1490,7 +1474,6 @@
    "tw": {
     "summary": "斑比說最近和銀虎一起跑3公里，銀虎跑一半就倒了，但還是走完全程",
     "keywords": [
-     "銀虎",
      "3公里",
      "跑步打賭",
      "毅力"
@@ -1508,9 +1491,7 @@
     "summary": "ノアとメンバーがイェジュンの「森」カバーとウノのカバーを聴き、自然派な選曲とメンバーの実力を褒める",
     "keywords": [
      "森",
-     "カバー曲",
-     "イェジュン",
-     "ウノ"
+     "カバー曲"
     ],
     "queries": [
      "ノア イェジュン 森",
@@ -1521,9 +1502,7 @@
     "summary": "Noah and the members listen to Yejun’s “Forest” cover and Eunho’s cover, praising the nature-themed picks and their skills",
     "keywords": [
      "Forest",
-     "cover song",
-     "Yejun",
-     "Eunho"
+     "cover song"
     ],
     "queries": [
      "Noah Yejun Forest",
@@ -1534,9 +1513,7 @@
     "summary": "諾亞和成員們聽著藝俊翻唱的〈森林〉與銀虎的翻唱，稱讚充滿自然感的選曲和實力",
     "keywords": [
      "森林",
-     "翻唱",
-     "藝俊",
-     "銀虎"
+     "翻唱"
     ],
     "queries": [
      "諾亞 藝俊 森林",
@@ -1766,9 +1743,7 @@
     "summary": "ノアが以前バンビを、そして今日ハミンを驚かせてハミンが転んだ話とボイスメモに触れる",
     "keywords": [
      "ドッキリ",
-     "ボイスメモ",
-     "ハミン",
-     "バンビ"
+     "ボイスメモ"
     ],
     "queries": [
      "ノア ハミン 驚かせる",
@@ -1779,9 +1754,7 @@
     "summary": "Noah mentions startling Bamby in the past, the voice memo of it, and startling Hamin today so hard he fell",
     "keywords": [
      "startled",
-     "voice memo",
-     "Hamin",
-     "Bamby"
+     "voice memo"
     ],
     "queries": [
      "Noah startled Hamin",
@@ -1792,9 +1765,7 @@
     "summary": "諾亞提起以前嚇斑比的語音備忘錄，以及今天嚇到河玟害他跌倒的事",
     "keywords": [
      "嚇人",
-     "語音備忘錄",
-     "河玟",
-     "斑比"
+     "語音備忘錄"
     ],
     "queries": [
      "諾亞 嚇河玟",
@@ -1811,7 +1782,9 @@
      "フィンヌン",
      "発音",
      "スケッチ",
-     "Merry PLLIstmas"
+     "Merry PLLIstmas",
+     "hwin-nun",
+     "huin-nun"
     ],
     "queries": [
      "ノア フィンヌン 発音",
@@ -1819,12 +1792,14 @@
     ]
    },
    "en": {
-    "summary": "Noah makes everyone laugh by revealing he uploaded the “Merry PLLIstmas” sketch with his mispronunciation of “white snow”",
+    "summary": "Noah reveals he left the original mispronunciation hwin-nun (bent snow) instead of huin-nun (white snow) in his “Merry PLLIstmas” recording sketch, before Hamin corrected him",
     "keywords": [
      "Hwinnun",
      "pronunciation",
      "sketch",
-     "Merry PLLIstmas"
+     "Merry PLLIstmas",
+     "hwin-nun",
+     "huin-nun"
     ],
     "queries": [
      "Noah Hwinnun pronunciation",
@@ -1832,12 +1807,14 @@
     ]
    },
    "tw": {
-    "summary": "諾亞笑說自己在〈Merry PLLIstmas〉初稿裡把「白雪」唸歪成「hwinnun」，就直接上傳了",
+    "summary": "諾亞笑說〈Merry PLLIstmas〉錄音草稿裡把白雪huin-nun唸成像「彎曲的雪」的hwin-nun，河玟指導前的版本就原樣上傳了",
     "keywords": [
      "唸歪",
      "發音",
      "初稿",
-     "Merry PLLIstmas"
+     "Merry PLLIstmas",
+     "hwin-nun",
+     "huin-nun"
     ],
     "queries": [
      "諾亞 白雪 發音",

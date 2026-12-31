@@ -135,12 +135,14 @@
    "start": 920,
    "ko": "노아가 반죽만 있는 붕어빵 오해를 해명하고 아이스된장찌개를 추천한다",
    "ja": {
-    "summary": "ノアが「生地だけのたい焼き」の誤解を釈明し、冷たいテンジャンチゲを勧める",
+    "summary": "ノアが生地だけのたい焼きという誤解を釈明し、冷たいテンジャンチゲを温かいご飯と食べる話を、ポリグルビと冷たいお茶漬けに例える",
     "keywords": [
      "たい焼き",
      "釈明",
      "冷たいテンジャンチゲ",
-     "麦飯"
+     "ポリグルビ",
+     "冷たいお茶漬け",
+     "カスタード たい焼き"
     ],
     "queries": [
      "ノア たい焼き 釈明",
@@ -148,12 +150,15 @@
     ]
    },
    "en": {
-    "summary": "Noah clears up the “plain batter bungeoppang” misunderstanding and recommends eating cold doenjang jjigae",
+    "summary": "Noah clears up the plain-batter bungeoppang misunderstanding and compares cold doenjang stew with warm rice to bori gulbi (barley-aged dried yellow croaker) with cold tea rice",
     "keywords": [
      "bungeoppang",
      "clarification",
      "cold doenjang jjigae",
-     "food"
+     "food",
+     "bori gulbi",
+     "custard bungeoppang",
+     "cold tea rice"
     ],
     "queries": [
      "Noah plain bungeoppang",
@@ -161,12 +166,15 @@
     ]
    },
    "tw": {
-    "summary": "諾亞澄清「只有麵糊的鯛魚燒」的誤會，並推薦冰大醬湯",
+    "summary": "諾亞澄清只有麵糊的鯛魚燒誤會，談到冰大醬湯配熱飯，並以大麥熟成的黃花魚乾配冰茶泡飯為例",
     "keywords": [
      "鯛魚燒",
      "澄清",
      "冰大醬湯",
-     "美食"
+     "美食",
+     "bori gulbi",
+     "卡士達鯛魚燒",
+     "冰茶泡飯"
     ],
     "queries": [
      "諾亞 鯛魚燒 澄清",

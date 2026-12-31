@@ -8,8 +8,6 @@
    "ja": {
     "summary": "ノアが1人配信だと嘘をついていたが、隠れていたウノにお尻が見えていたとバラされる",
     "keywords": [
-     "ノア",
-     "ウノ",
      "クジラ",
      "悪魔の編集",
      "バレる"
@@ -22,8 +20,6 @@
    "en": {
     "summary": "Noah pretends to do a solo live, but hiding Eunho exposes that Noah’s butt was visible the whole time",
     "keywords": [
-     "Noah",
-     "Eunho",
      "whale",
      "evil editing",
      "busted"
@@ -36,8 +32,6 @@
    "tw": {
     "summary": "諾亞假裝自己獨自直播，結果被躲起來的銀虎拆穿他一開始屁股就露出來了",
     "keywords": [
-     "諾亞",
-     "銀虎",
      "鯨魚",
      "惡魔剪輯",
      "穿幫"
@@ -54,43 +48,41 @@
    "ja": {
     "summary": "ノアがウノの家「サイバーパンクシティ」を「サポンシ」と略し、ウノが斬新さに驚く",
     "keywords": [
-     "ノア",
-     "ウノ",
      "サポンシ",
      "サイバーパンク",
      "略語"
     ],
     "queries": [
      "ノア サポンシ",
-     "ノア サイバーパンク 略語"
+     "ノア サイバーパンク 略語",
+     "ウノ サポンシ"
     ]
    },
    "en": {
     "summary": "Noah shortens Eunho’s house name “Cyberpunk City” to “Sapongsi,” leaving Eunho amazed at the new abbreviation",
     "keywords": [
-     "Noah",
-     "Eunho",
      "Sapongsi",
      "Cyberpunk",
      "abbreviation"
     ],
     "queries": [
      "Noah Sapongsi",
-     "Noah Cyberpunk shortcut"
+     "Noah Cyberpunk shortcut",
+     "Eunho Sapongsi"
     ]
    },
    "tw": {
     "summary": "諾亞把銀虎家的「賽博龐克市」簡稱成「賽龐市」，讓銀虎驚嘆他的新造詞",
     "keywords": [
-     "諾亞",
-     "銀虎",
      "賽龐市",
      "賽博龐克",
-     "簡稱"
+     "簡稱",
+     "Sapongsi"
     ],
     "queries": [
      "諾亞 賽龐市",
-     "諾亞 賽博龐克 簡稱"
+     "諾亞 賽博龐克 簡稱",
+     "銀虎 賽龐市"
     ]
    }
   },
@@ -100,7 +92,6 @@
    "ja": {
     "summary": "ウノがチームPLAVEのパーカーが暖かくて冬を乗り切れると言い、VLASTショップで売るのかと冗談を言う",
     "keywords": [
-     "ウノ",
      "パーカー",
      "チームPLAVE",
      "VLASTショップ",
@@ -114,11 +105,9 @@
    "en": {
     "summary": "Eunho praises how warm the Team PLAVE hoodie is for winter and jokes about whether it’s sold at VLAST shop",
     "keywords": [
-     "Eunho",
      "hoodie",
      "Team PLAVE",
-     "VLAST shop",
-     "joke"
+     "VLAST shop"
     ],
     "queries": [
      "Eunho Team PLAVE hoodie",
@@ -128,7 +117,6 @@
    "tw": {
     "summary": "銀虎稱讚Team PLAVE連帽衫超保暖很適合過冬，還開玩笑說是不是在VLAST shop賣的",
     "keywords": [
-     "銀虎",
      "連帽衫",
      "Team PLAVE",
      "VLAST shop",
@@ -146,7 +134,6 @@
    "ja": {
     "summary": "ノアがバンビの体調不良による欠席を伝え、ウノと一緒に仮病だ、背中に筋肉の酸素ボンベがあるとからかう",
     "keywords": [
-     "バンビ",
      "仮病",
      "酸素ボンベ",
      "体調不良",
@@ -160,7 +147,6 @@
    "en": {
     "summary": "Noah announces Bamby’s absence due to poor condition, then jokes with Eunho that he’s faking and has muscle oxygen tanks",
     "keywords": [
-     "Bamby",
      "faking",
      "oxygen tank",
      "sick",
@@ -174,7 +160,6 @@
    "tw": {
     "summary": "諾亞公告斑比因身體不適缺席，隨後和銀虎開玩笑說他在裝病、背上還裝著肌肉氧氣筒",
     "keywords": [
-     "斑比",
      "裝病",
      "氧氣筒",
      "身體不適",
@@ -284,7 +269,6 @@
    "ja": {
     "summary": "ノアとウノが壁に貼られたイェジュンの写真の圧が強い目つきを「メドゥーサのようだ」とからかう",
     "keywords": [
-     "イェジュン",
      "目つき",
      "メドゥーサ",
      "狂気",
@@ -298,7 +282,6 @@
    "en": {
     "summary": "Noah and Eunho tease the intense gaze of Yejun’s photo on the wall, comparing it to Medusa’s petrifying eyes",
     "keywords": [
-     "Yejun",
      "gaze",
      "Medusa",
      "madness",
@@ -312,7 +295,6 @@
    "tw": {
     "summary": "諾亞和銀虎吐槽牆上藝俊照片的眼神太有壓迫感，簡直像梅杜莎一樣讓人動彈不得",
     "keywords": [
-     "藝俊",
      "眼神",
      "梅杜莎",
      "瘋狂",
@@ -330,7 +312,6 @@
    "ja": {
     "summary": "イェジュンがbubbleで「悪夢は気勢」と言うと、ノアがウノに写真と1分間のにらめっこをするよう助言する",
     "keywords": [
-     "イェジュン",
      "Bubble",
      "悪夢は気勢",
      "にらめっこ",
@@ -344,7 +325,6 @@
    "en": {
     "summary": "When Yejun says on Bubble that “nightmares are about momentum,” Noah tells Eunho to stare down the photo for a minute",
     "keywords": [
-     "Yejun",
      "Bubble",
      "nightmares momentum",
      "staring contest",
@@ -358,7 +338,6 @@
    "tw": {
     "summary": "藝俊在Bubble說「惡夢靠的是氣勢」，諾亞建議銀虎睡前去跟照片對看一分鐘",
     "keywords": [
-     "藝俊",
      "Bubble",
      "惡夢靠氣勢",
      "瞪眼比賽",
@@ -376,7 +355,6 @@
    "ja": {
     "summary": "ノアが部屋のイェジュンの写真・等身大パネル・トロフィーが三角形を作り、バミューダトライアングルに閉じ込められたと言う",
     "keywords": [
-     "イェジュン",
      "等身大パネル",
      "トロフィー",
      "バミューダトライアングル",
@@ -390,7 +368,6 @@
    "en": {
     "summary": "Noah points out that Yejun’s photo, standee, and trophy form a triangle, trapping Eunho in the “Bermuda Triangle”",
     "keywords": [
-     "Yejun",
      "standee",
      "trophy",
      "Bermuda Triangle",
@@ -404,7 +381,6 @@
    "tw": {
     "summary": "諾亞發現房內藝俊的照片、人形立牌和獎盃組成三角形，說銀虎被困在百慕達三角洲裡了",
     "keywords": [
-     "藝俊",
      "人形立牌",
      "獎盃",
      "百慕達三角洲",
@@ -422,9 +398,6 @@
    "ja": {
     "summary": "ノアが次の誕生日コンテンツで勝って自分を部屋に置けと言い、ハミンの靴の絵はイェジュンの気に押されていると話す",
     "keywords": [
-     "ノア",
-     "イェジュン",
-     "ハミン",
      "イェライン",
      "靴の絵"
     ],
@@ -436,9 +409,6 @@
    "en": {
     "summary": "Noah tells Eunho to win his next birthday game to place him in the room, saying Hamin’s shoe drawing is overpowered by Yejun",
     "keywords": [
-     "Noah",
-     "Yejun",
-     "Hamin",
      "Ye line",
      "shoe drawing"
     ],
@@ -450,9 +420,6 @@
    "tw": {
     "summary": "諾亞要銀虎在下次生日企劃贏下來把自己擺進房間，還說河玟的鞋子畫被藝俊的氣勢壓制了",
     "keywords": [
-     "諾亞",
-     "藝俊",
-     "河玟",
      "藝line",
      "鞋子畫"
     ],
@@ -514,7 +481,6 @@
    "ja": {
     "summary": "ノアがバンビの少年美あるトーンでOSTのメインを任せたと言うと、ウノは歌詞の「ナンナンナ」が植物育てのバンビに合うと言う",
     "keywords": [
-     "バンビ",
      "ナンナンナ",
      "植物",
      "脳内設定",
@@ -528,7 +494,6 @@
    "en": {
     "summary": "Noah says Bamby got the main OST part for his boyish tone, and Eunho jokes the “nan-nan-na” lyrics fit plant-loving Bamby",
     "keywords": [
-     "Bamby",
      "nan-nan-na",
      "plants",
      "headcanon",
@@ -542,7 +507,6 @@
    "tw": {
     "summary": "諾亞說因為斑比有少年感音色才讓他當OST主唱，銀虎則笑說歌詞「南南南」很適合種植物的斑比",
     "keywords": [
-     "斑比",
      "南南南",
      "植物",
      "腦補",
@@ -609,12 +573,12 @@
      "ダメになったイェジュン",
      "26秒の男",
      "言い間違い",
-     "1分8秒",
-     "バンビ"
+     "1分8秒"
     ],
     "queries": [
      "ノア ダメになったイェジュン",
-     "ウノ 26秒の男"
+     "ウノ 26秒の男",
+     "ノア バンビ 反応"
     ]
    },
    "en": {
@@ -623,12 +587,12 @@
      "ruined Yejun",
      "26-second man",
      "slip of tongue",
-     "1m8s",
-     "Bamby"
+     "1m8s"
     ],
     "queries": [
      "Noah ruined Yejun",
-     "Eunho 26 second man"
+     "Eunho 26 second man",
+     "Noah Bamby reaction"
     ]
    },
    "tw": {
@@ -637,12 +601,12 @@
      "失敗的藝俊",
      "26秒的男人",
      "口誤",
-     "1分8秒",
-     "斑比"
+     "1分8秒"
     ],
     "queries": [
      "諾亞 失敗的藝俊",
-     "銀虎 26秒的男人"
+     "銀虎 26秒的男人",
+     "諾亞 模仿斑比"
     ]
    }
   },
@@ -652,7 +616,6 @@
    "ja": {
     "summary": "ハミンがWeverseに「たくさん褒められた」と先に書いたため、ノアが順番が来る前に褒め言葉を催促したとからかう",
     "keywords": [
-     "ハミン",
      "Weverse",
      "褒め催促",
      "褒め監獄",
@@ -666,7 +629,6 @@
    "en": {
     "summary": "After Hamin posts on Weverse that he got lots of praise, Noah teases him for fishing for compliments before his turn",
     "keywords": [
-     "Hamin",
      "Weverse",
      "fishing compliments",
      "praise prison",
@@ -680,7 +642,6 @@
    "tw": {
     "summary": "河玟先在Weverse發文說自己收穫很多稱讚，諾亞吐槽他沒讀懂空氣、提前討誇",
     "keywords": [
-     "河玟",
      "Weverse",
      "討誇",
      "稱讚監獄",
@@ -744,43 +705,40 @@
    "ja": {
     "summary": "ノアがイェジュンのプレコーラスとバンビのメインパートを褒め、ハミンのWeverse投稿に涙を拭けと冗談を言う",
     "keywords": [
-     "イェジュン",
-     "バンビ",
-     "ハミン",
      "プレコーラス",
      "紫ハート"
     ],
     "queries": [
      "ノア ウノ イェジュン プレコーラス",
-     "ノア イェジュン 道連れ"
+     "ノア イェジュン 道連れ",
+     "バンビ メインパート",
+     "ハミン Weverse 涙"
     ]
    },
    "en": {
     "summary": "Noah praises Yejun’s pre-chorus and Bamby’s main part while joking for Hamin to wipe his tears on Weverse",
     "keywords": [
-     "Yejun",
-     "Bamby",
-     "Hamin",
      "pre-chorus",
      "purple heart"
     ],
     "queries": [
      "Noah Eunho Yejun pre-chorus",
-     "Noah Yejun drag down"
+     "Noah Yejun drag down",
+     "Bamby main part",
+     "Hamin Weverse tears"
     ]
    },
    "tw": {
     "summary": "諾亞稱讚藝俊的導歌與斑比的主唱段落，並開玩笑要Weverse上的河玟擦乾眼淚",
     "keywords": [
-     "藝俊",
-     "斑比",
-     "河玟",
      "導歌",
      "紫愛心"
     ],
     "queries": [
      "諾亞 銀虎 藝俊 導歌",
-     "諾亞 藝俊 拖下水"
+     "諾亞 藝俊 拖下水",
+     "斑比 主要段落",
+     "河玟 Weverse 眼淚"
     ]
    }
   },
@@ -790,7 +748,6 @@
    "ja": {
     "summary": "ノアとウノがハミンの歌の実力がすごく伸びたと褒め、緊張さえ解ければ爆発するだろうと話す",
     "keywords": [
-     "ハミン",
      "歌唱力",
      "称賛",
      "緊張",
@@ -804,7 +761,6 @@
    "en": {
     "summary": "Noah and Eunho praise Hamin’s huge vocal improvement, saying he’ll explode with talent once he stops getting nervous",
     "keywords": [
-     "Hamin",
      "vocals",
      "praise",
      "nervous",
@@ -818,7 +774,6 @@
    "tw": {
     "summary": "諾亞和銀虎大讚河玟唱功進步超多，只要克服緊張感就一定會大爆發",
     "keywords": [
-     "河玟",
      "唱功",
      "稱讚",
      "緊張",
@@ -838,13 +793,12 @@
     "keywords": [
      "ヒョヨン",
      "バプサヒョ",
-     "バンビ",
-     "ハミン",
      "ファクト"
     ],
     "queries": [
      "ノア ハン・ノア ファクト",
-     "ノア ウノ バプサヒョ"
+     "ノア ウノ バプサヒョ",
+     "バンビ ハミン バプサヒョ"
     ]
    },
    "en": {
@@ -852,13 +806,12 @@
     "keywords": [
      "Hyoyeon",
      "Bapsahyo",
-     "Bamby",
-     "Hamin",
      "facts"
     ],
     "queries": [
      "Noah Han Noah facts",
-     "Noah Eunho Bapsahyo"
+     "Noah Eunho Bapsahyo",
+     "Bamby Hamin Bapsahyo"
     ]
    },
    "tw": {
@@ -866,13 +819,12 @@
     "keywords": [
      "孝淵",
      "Bapsahyo",
-     "斑比",
-     "河玟",
      "事實"
     ],
     "queries": [
      "諾亞 韓諾亞 事實",
-     "諾亞 銀虎 Bapsahyo"
+     "諾亞 銀虎 Bapsahyo",
+     "斑比 河玟 Bapsahyo"
     ]
    }
   },
@@ -882,7 +834,6 @@
    "ja": {
     "summary": "ノアとウノがバンビはヒョヨン先輩に無限にフラッティングしていたとからかい、メンバー内の1位を話す",
     "keywords": [
-     "バンビ",
      "ヒョヨン",
      "フラッティング",
      "Bubble",
@@ -896,7 +847,6 @@
    "en": {
     "summary": "Noah and Eunho tease Bamby for endlessly flirting with Hyoyeon and debate who is PLAVE’s No.1 flirt",
     "keywords": [
-     "Bamby",
      "Hyoyeon",
      "flirting",
      "Bubble",
@@ -910,7 +860,6 @@
    "tw": {
     "summary": "諾亞和銀虎吐槽斑比對孝淵前輩瘋狂撩妹，並討論成員中誰才是撩人第一名",
     "keywords": [
-     "斑比",
      "孝淵",
      "撩人",
      "Bubble",
@@ -974,8 +923,6 @@
    "ja": {
     "summary": "ノアがバンビを末っ子と勘違いし、ハミンの「喧嘩の強い末っ子」のあだ名やダンベル応援棒、ウノの狼種族の順位を話す",
     "keywords": [
-     "バンビ",
-     "ハミン",
      "喧嘩の強い末っ子",
      "ダンベル応援棒",
      "狼"
@@ -988,8 +935,6 @@
    "en": {
     "summary": "Noah mistakes Bamby for the maknae, then discusses Hamin’s “strong fighter maknae” title, dumbbell lightstick, and wolf rankings",
     "keywords": [
-     "Bamby",
-     "Hamin",
      "fighter maknae",
      "dumbbell lightstick",
      "wolf"
@@ -1002,8 +947,6 @@
    "tw": {
     "summary": "諾亞誤把斑比當成忙內，接著討論河玟「很會打架的忙內」封號、啞鈴手燈與銀虎的狼族戰力排名",
     "keywords": [
-     "斑比",
-     "河玟",
      "很會打架的忙內",
      "啞鈴手燈",
      "狼"
@@ -1020,7 +963,6 @@
    "ja": {
     "summary": "ノアがハミンの誕生日感謝祭で自分の色塗りがうまくいき、ユ・ハベクの絵に圧勝したと自慢する",
     "keywords": [
-     "ハミン",
      "誕生日感謝祭",
      "色塗り",
      "ユ・ハベク",
@@ -1034,7 +976,6 @@
    "en": {
     "summary": "Noah brags that his great coloring skills overwhelmingly beat Hamin’s drawing during Hamin’s birthday special",
     "keywords": [
-     "Hamin",
      "birthday special",
      "coloring",
      "Yoo Habaek",
@@ -1048,7 +989,6 @@
    "tw": {
     "summary": "諾亞炫耀自己在河玟生日感謝祭上靠著出色的塗色技巧，壓倒性贏過河玟的畫作",
     "keywords": [
-     "河玟",
      "生日感謝祭",
      "塗色",
      "柳河白",
@@ -1066,43 +1006,40 @@
    "ja": {
     "summary": "ノアとウノがハミンからイェジュンへ贈られたひまわりの絵が赤すぎて、太陽や果物のライチみたいだとからかう",
     "keywords": [
-     "ハミン",
-     "イェジュン",
      "ひまわり",
      "太陽",
      "ライチ"
     ],
     "queries": [
      "ノア ウノ ハミン ひまわり",
-     "ノア ひまわり 太陽"
+     "ノア ひまわり 太陽",
+     "イェジュン ハミン ひまわり 絵"
     ]
    },
    "en": {
     "summary": "Noah and Eunho tease that Hamin’s sunflower gift painting for Yejun is so red it looks like the sun or a lychee",
     "keywords": [
-     "Hamin",
-     "Yejun",
      "sunflower",
      "sun",
      "lychee"
     ],
     "queries": [
      "Noah Eunho Hamin sunflower",
-     "Noah sunflower sun"
+     "Noah sunflower sun",
+     "Yejun Hamin sunflower gift painting"
     ]
    },
    "tw": {
     "summary": "諾亞和銀虎吐槽河玟送給藝俊的向日葵畫作太紅，看起來根本像太陽或水果荔枝",
     "keywords": [
-     "河玟",
-     "藝俊",
      "向日葵",
      "太陽",
      "荔枝"
     ],
     "queries": [
      "諾亞 銀虎 河玟 向日葵",
-     "諾亞 向日葵 太陽"
+     "諾亞 向日葵 太陽",
+     "藝俊 河玟 向日葵 畫作"
     ]
    }
   },
@@ -1112,8 +1049,6 @@
    "ja": {
     "summary": "ハミンがノアに贈ったウノの証明写真リメイク画を見て、耳が大きすぎてAirPodsが落ちそうだと評する",
     "keywords": [
-     "ハミン",
-     "ウノ",
      "証明写真",
      "耳",
      "ペチャンコ"
@@ -1126,8 +1061,6 @@
    "en": {
     "summary": "Looking at Hamin’s remake of Eunho’s ID photo drawing gifted to Noah, they joke his ears are so huge AirPods would fall out",
     "keywords": [
-     "Hamin",
-     "Eunho",
      "ID photo",
      "ears",
      "squished"
@@ -1140,8 +1073,6 @@
    "tw": {
     "summary": "看著河玟送給諾亞的銀虎證件照升級版畫作，諾亞笑說耳朵太大，戴AirPods一定會掉出來",
     "keywords": [
-     "河玟",
-     "銀虎",
      "證件照",
      "耳朵",
      "壓扁"
@@ -1158,8 +1089,6 @@
    "ja": {
     "summary": "ノアとウノがハミンからバンビへ贈られた風水のお守りの絵を見て、気が良いと合格を出す",
     "keywords": [
-     "ハミン",
-     "バンビ",
      "風水",
      "お守り",
      "合格"
@@ -1172,8 +1101,6 @@
    "en": {
     "summary": "Noah and Eunho approve Hamin’s feng shui talisman drawing gifted to Bamby, saying it radiates good energy",
     "keywords": [
-     "Hamin",
-     "Bamby",
      "feng shui",
      "talisman",
      "pass"
@@ -1186,8 +1113,6 @@
    "tw": {
     "summary": "諾亞和銀虎看了河玟畫給斑比的風水符咒，覺得氣場很不錯而給予合格評價",
     "keywords": [
-     "河玟",
-     "斑比",
      "風水",
      "符咒",
      "合格"
@@ -1204,8 +1129,6 @@
    "ja": {
     "summary": "ハミンが描いたウノのBubbleアイコンの長い鼻と目の横の黒いもみあげを見て、寝ながら描いたのかと不合格を出す",
     "keywords": [
-     "ハミン",
-     "ウノ",
      "Bubbleアイコン",
      "もみあげ",
      "不合格"
@@ -1218,8 +1141,6 @@
    "en": {
     "summary": "They fail Hamin’s Bubble profile drawing of Eunho, teasing his long nose and black sideburns drawn next to the eyes",
     "keywords": [
-     "Hamin",
-     "Eunho",
      "Bubble profile",
      "sideburns",
      "fail"
@@ -1232,8 +1153,6 @@
    "tw": {
     "summary": "看到河玟畫的銀虎Bubble頭貼有著長鼻子和長在眼旁的黑鬢角，兩人笑問是不是打瞌睡畫的並判不合格",
     "keywords": [
-     "河玟",
-     "銀虎",
      "Bubble頭貼",
      "鬢角",
      "不合格"
@@ -1344,7 +1263,6 @@
     "keywords": [
      "ノライン",
      "バムライン",
-     "イェジュン",
      "ドーパミン",
      "MC"
     ],
@@ -1358,7 +1276,6 @@
     "keywords": [
      "No line",
      "Bam line",
-     "Yejun",
      "dopamine",
      "MC"
     ],
@@ -1372,7 +1289,6 @@
     "keywords": [
      "諾line",
      "斑line",
-     "藝俊",
      "多巴胺",
      "MC"
     ],
@@ -1388,7 +1304,6 @@
    "ja": {
     "summary": "ハミンがノラインのギャグに染まったのは社会生活だという便りに、2人が「オタク否定期間」だとイェラインの笑いを分析する",
     "keywords": [
-     "ハミン",
      "ノラインギャグ",
      "イェラインギャグ",
      "否定期間",
@@ -1402,7 +1317,6 @@
    "en": {
     "summary": "Hearing Hamin claims he only laughs at No line jokes out of politeness, they call it denial and analyze Ye line humor",
     "keywords": [
-     "Hamin",
      "No line jokes",
      "Ye line jokes",
      "denial",
@@ -1416,7 +1330,6 @@
    "tw": {
     "summary": "對於河玟說笑倒在諾line梗只是「社會生活」，兩人笑稱是「入坑否定期」，還分析起藝line的幽默",
     "keywords": [
-     "河玟",
      "諾line梗",
      "藝line梗",
      "入坑否定期",
@@ -1480,7 +1393,6 @@
    "ja": {
     "summary": "イェジュンがWeverseで「続投は気勢、操作に期待」と書くと、ノアが公正な投票を強調しつつPLLIが望むならやると話す",
     "keywords": [
-     "イェジュン",
      "続投は気勢",
      "操作期待",
      "Weverse",
@@ -1494,7 +1406,6 @@
    "en": {
     "summary": "When Yejun posts “re-election is momentum, expect rigging” on Weverse, Noah stresses fair voting yet agrees if PLLI want it",
     "keywords": [
-     "Yejun",
      "re-election momentum",
      "rigging",
      "Weverse",
@@ -1508,7 +1419,6 @@
    "tw": {
     "summary": "藝俊在Weverse發文說「連任靠氣勢、敬請期待黑箱」，諾亞強調公平投票，但若PLLI要他做也會答應",
     "keywords": [
-     "藝俊",
      "連任靠氣勢",
      "期待黑箱",
      "Weverse",
@@ -1661,8 +1571,7 @@
      "Walk You Home",
      "本物",
      "偽物",
-     "中間",
-     "ウノ"
+     "中間"
     ],
     "queries": [
      "ウノ Walk You Home オートチューン",
@@ -1675,8 +1584,7 @@
      "Walk You Home",
      "real",
      "fake",
-     "halfway",
-     "Eunho"
+     "halfway"
     ],
     "queries": [
      "Eunho Walk You Home",
@@ -1689,8 +1597,7 @@
      "送你回家",
      "認真版",
      "假唱版",
-     "中間版",
-     "銀虎"
+     "中間版"
     ],
     "queries": [
      "銀虎 送你回家 Auto-Tune",
@@ -2026,7 +1933,6 @@
    "ja": {
     "summary": "スクショタイム中に本物のイェジュンがサプライズ登場し、等身大パネルを持ち帰ると言い、豚スープご飯はMAMA後に食べると話す",
     "keywords": [
-     "イェジュン",
      "サプライズ登場",
      "等身大パネル",
      "豚スープご飯",
@@ -2040,7 +1946,6 @@
    "en": {
     "summary": "During screenshot time, the real Yejun makes a surprise visit to reclaim his standee and says he’ll eat pork soup rice after MAMA",
     "keywords": [
-     "Yejun",
      "surprise visit",
      "standee",
      "pork soup rice",
@@ -2054,7 +1959,6 @@
    "tw": {
     "summary": "截圖時間到一半藝俊本人驚喜現身，說要把人形立牌帶走，並決定等MAMA結束再吃豬肉湯飯",
     "keywords": [
-     "藝俊",
      "驚喜現身",
      "人形立牌",
      "豬肉湯飯",

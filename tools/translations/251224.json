@@ -225,7 +225,9 @@
     "keywords": [
      "Even If This Love",
      "OST",
-     "leak"
+     "leak",
+     "Oseisa",
+     "Even If This Love Disappears from the World Tonight"
     ],
     "queries": [
      "Yejun OST leak",
@@ -263,7 +265,9 @@
     "summary": "During Noah’s quiz on the full title of “Even If This Love Disappears,” Bamby guesses wrong before correcting it, and Eunho confesses he almost slipped too",
     "keywords": [
      "movie title",
-     "quiz"
+     "quiz",
+     "Oseisa",
+     "Even If This Love Disappears from the World Tonight"
     ],
     "queries": [
      "Bamby movie title quiz",
@@ -274,7 +278,9 @@
     "summary": "在諾亞出的電影全名猜題中，斑比說錯後才答對，銀虎也坦言自己差點把「愛戀」講成「人」",
     "keywords": [
      "電影全名",
-     "猜題"
+     "猜題",
+     "Oseisa",
+     "今夜，就算這份愛戀從世界上消失"
     ],
     "queries": [
      "斑比 電影全名 猜題",
@@ -298,7 +304,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby accidentally calls the movie a drama, then quickly recovers saying its genre is drama, impressing Noah with his quick wit",
+    "summary": "Bamby accidentally calls Even If This Love Disappears from the World Tonight a TV drama, then quickly recovers by saying its genre is drama; Noah praises his quick thinking",
     "keywords": [
      "movie title",
      "slip of tongue",
@@ -310,7 +316,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比口誤把電影說成電視劇，隨即機智補救說是「劇情片類型」，讓諾亞驚呼反應變快了",
+    "summary": "斑比口誤把《今夜，就算這份愛戀從世界上消失》說成電視劇，立刻補救說它的類型是劇情片，讓諾亞驚訝他反應變快了",
     "keywords": [
      "電影",
      "口誤",
@@ -369,12 +375,13 @@
    "start": 904,
    "ko": "하민이 11월 5일 천 일 기념 라이브에서 뽑은 마니또 규칙을 설명하며 들키면 모든 멤버에게 같은 선물을 줘야 한다고 한다",
    "ja": {
-    "summary": "11月5日の1000日記念配信で引いたマニトのルールをハミンが説明し、バレたら全員に同じプレゼントを渡すと言う",
+    "summary": "ハミンが1000日記念配信で引いたマニトのルールを説明し、マニトだとバレたらほかのメンバーにも同じプレゼントを渡すと言う",
     "keywords": [
      "マニト",
      "ルール",
      "罰ゲーム",
-     "聴聞会"
+     "聴聞会",
+     "12月5日 デビュー1000日"
     ],
     "queries": [
      "PLAVE マニト ルール",
@@ -382,12 +389,13 @@
     ]
    },
    "en": {
-    "summary": "Hamin explains the Secret Santa rules drawn on their 1,000th-day live: anyone caught must buy the same gift for every member",
+    "summary": "Hamin explains the Manitto (Secret Santa) rules drawn on their 1,000th-day live: anyone found out must give the other members the same gift too",
     "keywords": [
      "Secret Santa",
      "rules",
      "penalty",
-     "hearing"
+     "hearing",
+     "December 5 debut 1000 days"
     ],
     "queries": [
      "PLAVE Secret Santa rules",
@@ -395,12 +403,13 @@
     ]
    },
    "tw": {
-    "summary": "河玟說明11月5日千日紀念直播抽的小天使規則，只要被猜中就得送所有成員一樣的禮物",
+    "summary": "河玟說明千日紀念直播抽的小天使規則，小天使身分被發現的話，也得送其他成員一樣的禮物",
     "keywords": [
      "小天使",
      "規則",
      "處罰",
-     "聽證會"
+     "聽證會",
+     "12月5日 出道千日"
     ],
     "queries": [
      "PLAVE 小天使 規則",
@@ -426,7 +435,8 @@
     "summary": "Reading the Secret Santa hearing script, Hamin mentions Defconn, and Bamby immediately plays along as Mayor Nam Defconn from “I Am Solo”",
     "keywords": [
      "I Am Solo",
-     "Defconn"
+     "Defconn",
+     "Manitto"
     ],
     "queries": [
      "Hamin Defconn joke",
@@ -467,7 +477,8 @@
      "Secret Santa",
      "subtle",
      "sweet",
-     "gift box"
+     "gift box",
+     "Manitto"
     ],
     "queries": [
      "Hamin Secret Santa brag",
@@ -506,7 +517,8 @@
     "summary": "Yejun guesses Hamin as his Secret Santa because Hamin bought him beef, and the members tease Hamin he’ll have to buy beef for everyone",
     "keywords": [
      "beef",
-     "Secret Santa"
+     "Secret Santa",
+     "Manitto"
     ],
     "queries": [
      "Yejun Hamin beef",
@@ -568,40 +580,35 @@
    "ja": {
     "summary": "ノアが適当に買った感じだとからかっていたハミンが、香りが好きそうだからと最終的にウノをマニトに指名する",
     "keywords": [
-     "ハミン",
-     "ノア",
-     "ウノ",
      "香水"
     ],
     "queries": [
      "ハミン ウノ 指名",
-     "ハミン ノア 適当に買った"
+     "ハミン ノア 適当に買った",
+     "ハミン 香水 マニト"
     ]
    },
    "en": {
     "summary": "After teasing Noah that the gift looks lazily bought, Hamin ultimately guesses Eunho as his Secret Santa because of the scent vibe",
     "keywords": [
-     "Hamin",
-     "Noah",
-     "Eunho",
-     "perfume"
+     "perfume",
+     "Manitto"
     ],
     "queries": [
      "Hamin guesses Eunho",
-     "Hamin teases Noah"
+     "Hamin teases Noah",
+     "Hamin perfume Secret Santa"
     ]
    },
    "tw": {
     "summary": "河玟先調侃看起來像是諾亞隨便買的，最後覺得跟香氣有關而指認銀虎是自己的小天使",
     "keywords": [
-     "河玟",
-     "諾亞",
-     "銀虎",
      "香水"
     ],
     "queries": [
      "河玟 指認 銀虎",
-     "河玟 諾亞 隨便買"
+     "河玟 諾亞 隨便買",
+     "河玟 香水 小天使"
     ]
    }
   },
@@ -623,7 +630,8 @@
     "summary": "Holding a massive box, Eunho is sure Bamby is his Secret Santa for being unnecessarily dramatic and guesses it holds 200 heat packs",
     "keywords": [
      "gift box",
-     "heat pack"
+     "heat pack",
+     "Manitto"
     ],
     "queries": [
      "Eunho guesses Bamby",
@@ -660,7 +668,8 @@
     "summary": "After trying to abstain, Bamby recalls Yejun cheering for him during Pikachu Volleyball and names Yejun as his Secret Santa",
     "keywords": [
      "abstain",
-     "Pikachu Volleyball"
+     "Pikachu Volleyball",
+     "Manitto"
     ],
     "queries": [
      "Bamby guesses Yejun",
@@ -699,7 +708,8 @@
     "keywords": [
      "perfume sample",
      "plastic",
-     "Secret Santa"
+     "Secret Santa",
+     "Manitto"
     ],
     "queries": [
      "Noah tastes gift box",
@@ -725,40 +735,35 @@
    "ja": {
     "summary": "誰も選べずにいたノアが、バンビと相互マニトなら面白いというイェジュンの言葉にそのままバンビを指名する",
     "keywords": [
-     "ノア",
-     "バンビ",
-     "イェジュン",
      "マニト"
     ],
     "queries": [
      "ノア バンビ マニト 指名",
-     "ノア ウィリアム 代表"
+     "ノア ウィリアム 代表",
+     "ノア バンビ 相互マニト"
     ]
    },
    "en": {
     "summary": "Unable to decide, Noah randomly picks Bamby after Yejun remarks it would be funny if they drew each other",
     "keywords": [
-     "Noah",
-     "Bamby",
-     "Yejun",
-     "Secret Santa"
+     "Secret Santa",
+     "Manitto"
     ],
     "queries": [
      "Noah picks Bamby",
-     "Noah William"
+     "Noah William",
+     "Noah Bamby mutual Secret Santa"
     ]
    },
    "tw": {
     "summary": "遲遲選不出來的諾亞聽到藝俊說跟斑比互相抽中會很有趣，便直接猜了斑比",
     "keywords": [
-     "諾亞",
-     "斑比",
-     "藝俊",
      "小天使"
     ],
     "queries": [
      "諾亞 猜 斑比",
-     "諾亞 互抽"
+     "諾亞 互抽",
+     "諾亞 斑比 互為小天使"
     ]
    }
   },
@@ -1121,7 +1126,8 @@
     "summary": "Bamby says he neatly lined up Noah’s shoes outside every schedule, only for Noah to admit he was annoyed wondering who kept moving them",
     "keywords": [
      "shoes",
-     "Secret Santa"
+     "Secret Santa",
+     "Manitto"
     ],
     "queries": [
      "Bamby Noah shoes",
@@ -1714,11 +1720,12 @@
    "start": 6587,
    "ko": "크리스마스를 12분 앞두고 루돌프를 기다리며 하민은 은호도 같이 있어야 하는데라며 아쉬워한다",
    "ja": {
-    "summary": "クリスマスまであと12分でトナカイを待ちながら、ウノも一緒にいるべきだったのにとハミンが残念がる",
+    "summary": "クリスマスまであと12分、ルドルフを待ちながらハミンがウノも一緒にいられたらよかったのにと残念がる",
     "keywords": [
      "トナカイ",
      "クリスマス",
-     "配達"
+     "配達",
+     "ルドルフ 12分"
     ],
     "queries": [
      "ハミン ウノ兄さんも一緒に",
@@ -1726,11 +1733,12 @@
     ]
    },
    "en": {
-    "summary": "Waiting for the reindeer twelve minutes before Christmas, Hamin wishes Eunho could be there with them too",
+    "summary": "Waiting for Rudolph twelve minutes before Christmas, Hamin wishes Eunho could be there with them too",
     "keywords": [
      "reindeer",
      "Christmas",
-     "delivery"
+     "delivery",
+     "Rudolph 12 minutes"
     ],
     "queries": [
      "Hamin misses Eunho",
@@ -1738,11 +1746,12 @@
     ]
    },
    "tw": {
-    "summary": "距離聖誕節還有12分鐘，成員們邊等馴鹿邊遺憾地說銀虎哥也在這裡就好了",
+    "summary": "距離聖誕節還有12分鐘，大家等著魯道夫時，河玟遺憾地說銀虎哥也應該在這裡",
     "keywords": [
      "馴鹿",
      "聖誕節",
-     "外送"
+     "外送",
+     "魯道夫 12分鐘"
     ],
     "queries": [
      "河玟 銀虎哥也應該在",
@@ -2037,13 +2046,10 @@
    "start": 8156,
    "ko": "멤버들이 마법사처럼 살금살금 플리 집에 몰래 들어가 트리 밑에 선물을 놓고 옷장까지 뒤진다",
    "ja": {
-    "summary": "魔法使いのようにこっそりPLLIの家に忍び込み、ツリーの下にプレゼントを置いてクローゼットまで覗く",
+    "summary": "クリスマスの寸劇で、メンバーが魔法使いのようにPLLIの家に忍び込む演出をし、ツリーの下にプレゼントを置き、クローゼットも覗く",
     "keywords": [
-     "ノア",
-     "イェジュン",
-     "ハミン",
-     "バンビ",
-     "PLLIの家"
+     "PLLIの家",
+     "PLLI プレゼント クリスマスツリー"
     ],
     "queries": [
      "PLAVE PLLIの家 潜入",
@@ -2051,13 +2057,10 @@
     ]
    },
    "en": {
-    "summary": "Sneaking into PLLI’s house like wizards, the members place the gift under the tree and even peek inside the closet",
+    "summary": "In a Christmas roleplay, the members sneak into a staged PLLI home like wizards, leave presents under the tree, and peek into the closet",
     "keywords": [
-     "Noah",
-     "Yejun",
-     "Hamin",
-     "Bamby",
-     "PLLI house"
+     "PLLI house",
+     "PLLI Christmas tree secret delivery"
     ],
     "queries": [
      "PLAVE sneak into PLLI house",
@@ -2065,13 +2068,10 @@
     ]
    },
    "tw": {
-    "summary": "成員們像魔法師一樣躡手躡腳溜進PLLI家，把禮物放在聖誕樹下，連衣櫃都打開來看",
+    "summary": "在聖誕節情境劇中，成員扮成魔法師悄悄進入劇中的PLLI家，把禮物放在聖誕樹下，還查看衣櫃",
     "keywords": [
-     "諾亞",
-     "藝俊",
-     "河玟",
-     "斑比",
-     "PLLI家"
+     "PLLI家",
+     "PLLI 聖誕樹 送禮"
     ],
     "queries": [
      "PLAVE 溜進PLLI家",

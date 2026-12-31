@@ -350,16 +350,17 @@
    "start": 1174,
    "ko": "예준이 소녀시대 노래를 소개하며 밥사효에 밤비와 하민이 출연한 촬영 소감을 살짝 듣는다",
    "ja": {
-    "summary": "イェジュンが少女時代の曲を紹介しながら、『バプサヒョ』にバンビとハミンが出演した撮影の感想を少し聞く",
+    "summary": "イェジュンが少女時代の「FOREVER 1」を紹介し、『バプサヒョ』にバンビとハミンが出演した撮影の感想を聞く",
     "keywords": [
      "バプサヒョ",
      "少女時代",
-     "バンビ",
-     "撮影"
+     "撮影",
+     "FOREVER 1"
     ],
     "queries": [
      "ハミン バプサヒョ 感想",
-     "イェジュン ハミン バプサヒョ"
+     "イェジュン ハミン バプサヒョ",
+     "バンビ バプサヒョ"
     ]
    },
    "en": {
@@ -367,25 +368,27 @@
     "keywords": [
      "Bapsahyo",
      "Girls’ Generation",
-     "Bamby",
-     "filming"
+     "filming",
+     "FOREVER 1"
     ],
     "queries": [
      "Hamin Bapsahyo review",
-     "Yejun Hamin Bapsahyo"
+     "Yejun Hamin Bapsahyo",
+     "Bamby Bapsahyo"
     ]
    },
    "tw": {
-    "summary": "藝俊介紹少女時代的歌時，順便問河玟和斑比一起出演《Bapsahyo》的拍攝感想",
+    "summary": "藝俊介紹少女時代的〈FOREVER 1〉，順便問河玟和斑比一起出演《Bapsahyo》的拍攝感想",
     "keywords": [
      "Bapsahyo",
      "少女時代",
-     "斑比",
-     "拍攝"
+     "拍攝",
+     "FOREVER 1"
     ],
     "queries": [
      "河玟 Bapsahyo 感想",
-     "藝俊 河玟 Bapsahyo"
+     "藝俊 河玟 Bapsahyo",
+     "斑比 Bapsahyo"
     ]
    }
   },
@@ -621,12 +624,13 @@
     ]
    },
    "en": {
-    "summary": "Choosing between chestnut and pumpkin sweet potatoes, Hamin cracks everyone up by accidentally saying “hoguma”",
+    "summary": "Choosing between chestnut-like and pumpkin sweet potatoes, Hamin accidentally reverses the words to “sweet potato pumpkin” and then says “hoguma,” making everyone laugh",
     "keywords": [
      "sweet potato",
      "chestnut",
      "pumpkin",
-     "hoguma"
+     "hoguma",
+     "sweet potato pumpkin"
     ],
     "queries": [
      "Hamin hoguma",
@@ -634,16 +638,18 @@
     ]
    },
    "tw": {
-    "summary": "選擇栗子地瓜還是南瓜地瓜時，河玟口誤講成「地瓜南瓜」、「南地瓜」逗笑全場",
+    "summary": "選擇栗子地瓜還是南瓜地瓜時，河玟把詞序說反成「地瓜南瓜」，又說出hoguma，逗笑大家",
     "keywords": [
      "地瓜",
      "栗子地瓜",
      "南瓜地瓜",
-     "口誤"
+     "口誤",
+     "hoguma"
     ],
     "queries": [
      "河玟 南地瓜",
-     "藝俊 栗子地瓜"
+     "藝俊 栗子地瓜",
+     "河玟 地瓜南瓜"
     ]
    }
   },
@@ -740,7 +746,6 @@
     "summary": "ハミンがイェジュンとウノがスビン進行の『推しの推し』を撮影したことを知らせ、イェジュンが楽しかったと感想を語る",
     "keywords": [
      "推しの推し",
-     "ウノ",
      "スビン",
      "撮影"
     ],
@@ -753,7 +758,6 @@
     "summary": "Hamin shares that Yejun and Eunho filmed Soobin’s show “My Bias’s Bias,” and Yejun says he laughed a lot",
     "keywords": [
      "My Bias’s Bias",
-     "Eunho",
      "Soobin",
      "filming"
     ],
@@ -766,7 +770,6 @@
     "summary": "河玟透露藝俊和銀虎拍攝了秀彬主持的《本命的本命》，藝俊說過程非常好笑",
     "keywords": [
      "本命的本命",
-     "銀虎",
      "秀彬",
      "拍攝"
     ],
@@ -1345,7 +1348,6 @@
     "keywords": [
      "平行世界",
      "バムライン",
-     "バンビ",
      "Bubble"
     ],
     "queries": [
@@ -1358,7 +1360,6 @@
     "keywords": [
      "parallel world",
      "Bam line",
-     "Bamby",
      "Bubble"
     ],
     "queries": [
@@ -1371,7 +1372,6 @@
     "keywords": [
      "平行世界",
      "斑line",
-     "斑比",
      "Bubble"
     ],
     "queries": [
@@ -1529,7 +1529,6 @@
     "summary": "Asked if he’s getting absorbed into No line jokes, Hamin calls it “fake absorption and office politics,” earning Yejun’s praise",
     "keywords": [
      "No line",
-     "jokes",
      "politeness",
      "oil and water"
     ],
@@ -1773,7 +1772,9 @@
      "猫",
      "犬",
      "代表取締役",
-     "投資家"
+     "投資家",
+     "コヨンイ",
+     "カンオジ"
     ],
     "queries": [
      "イェジュン ハミン 代表取締役",
@@ -1786,7 +1787,9 @@
      "cat",
      "dog",
      "CEO",
-     "investor"
+     "investor",
+     "goyeongi",
+     "gangeoji"
     ],
     "queries": [
      "Yejun Hamin CEO",
@@ -1799,7 +1802,9 @@
      "貓咪",
      "小狗",
      "代表董事",
-     "投資人"
+     "投資人",
+     "goyeongi",
+     "gangeoji"
     ],
     "queries": [
      "藝俊 河玟 代表董事",

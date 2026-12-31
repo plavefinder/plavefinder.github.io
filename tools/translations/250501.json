@@ -192,8 +192,7 @@
     "keywords": [
      "Gold Play Button",
      "vibranium",
-     "gold taste",
-     "joke"
+     "gold taste"
     ],
     "queries": [
      "Noah bites Gold Play Button",
@@ -1125,7 +1124,9 @@
     "keywords": [
      "チェ高級",
      "チェクッサル",
-     "ダジャレ"
+     "ダジャレ",
+     "chaegogeup",
+     "chaekkeutsal"
     ],
     "queries": [
      "バンビ チェクッサル",
@@ -1138,7 +1139,10 @@
      "Chae grade",
      "steak",
      "dad joke",
-     "pun"
+     "pun",
+     "chaegogeup",
+     "chaekkeutsal",
+     "striploin"
     ],
     "queries": [
      "Bamby steak joke",
@@ -1146,11 +1150,15 @@
     ]
    },
    "tw": {
-    "summary": "接續「最高級」與「蔡高級」的諧音梗，斑比一路加碼說只吃「蔡」肉(嫩肩肉)",
+    "summary": "接續最高級（choegogeup）與Chaegogeup的諧音梗，斑比又說自己只吃Chaekkeutsal（牛外脊肉、紐約客牛排），一路加碼玩梗",
     "keywords": [
      "蔡高級",
      "牛肉",
-     "諧音梗"
+     "諧音梗",
+     "chaegogeup",
+     "chaekkeutsal",
+     "紐約客牛排",
+     "牛外脊肉"
     ],
     "queries": [
      "斑比 牛肉諧音梗",
@@ -1994,8 +2002,7 @@
     "keywords": [
      "selfie time",
      "screenshot time",
-     "cameraman",
-     "joke"
+     "cameraman"
     ],
     "queries": [
      "PLAVE screenshot time",

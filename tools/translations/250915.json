@@ -97,7 +97,9 @@
      "MC",
      "ユ・ジェソク",
      "ファミリーがやってきた",
-     "ノルシン"
+     "ノルシン",
+     "Family Outing",
+     "パットット"
     ],
     "queries": [
      "ノア ファミリーがやってきた",
@@ -110,7 +112,9 @@
      "MC",
      "Yoo Jae-suk",
      "Family Outing",
-     "old soul"
+     "old soul",
+     "Noreushin",
+     "paetteot"
     ],
     "queries": [
      "Noah Family Outing",
@@ -118,12 +122,15 @@
     ]
    },
    "tw": {
-    "summary": "諾亞說為了當MC藝俊特地研究劉在錫的《家族的誕生》，展現不像01年生的綜藝資歷",
+    "summary": "諾亞說為了MC藝俊，特地從劉在錫的《家族的誕生》開始研究主持，還炫耀自己不像2001年出生的綜藝觀看資歷",
     "keywords": [
      "MC",
      "劉在錫",
      "家族的誕生",
-     "老靈魂"
+     "老靈魂",
+     "Noreushin",
+     "Family Outing",
+     "paetteot"
     ],
     "queries": [
      "諾亞 家族的誕生",
@@ -281,8 +288,7 @@
     "keywords": [
      "Kakurenbo",
      "Hide and Seek",
-     "difference",
-     "joke"
+     "difference"
     ],
     "queries": [
      "Eunho Kakurenbo difference",
@@ -1639,7 +1645,8 @@
      "氷鬼",
      "チェングラン",
      "公園",
-     "スパイダーマン"
+     "スパイダーマン",
+     "jjaenggeurang"
     ],
     "queries": [
      "ハミン あだ名 スパイダーマン",
@@ -1652,7 +1659,8 @@
      "freeze tag",
      "playground",
      "escape game",
-     "Spider-Man"
+     "Spider-Man",
+     "jjaenggeurang"
     ],
     "queries": [
      "Hamin nickname Spider-Man",
@@ -1665,7 +1673,8 @@
      "冰凍鬼抓人",
      "解凍",
      "遊樂場",
-     "蜘蛛人"
+     "蜘蛛人",
+     "jjaenggeurang"
     ],
     "queries": [
      "河玟 綽號 蜘蛛人",
@@ -2026,7 +2035,9 @@
      "だるまさんがころんだ",
      "発音ミス",
      "片付けの花",
-     "ソウル市財産"
+     "ソウル市財産",
+     "danggu banggu",
+     "chukgu chiul"
     ],
     "queries": [
      "ノア ビリヤードの花 おなら",
@@ -2039,7 +2050,9 @@
      "red light green light",
      "mispronunciation",
      "cleaning flower",
-     "billiards"
+     "billiards",
+     "danggu banggu",
+     "chukgu chiul"
     ],
     "queries": [
      "Noah billiards flower",
@@ -2052,7 +2065,9 @@
      "一二三木頭人",
      "發音失誤",
      "撞球花",
-     "足球花"
+     "足球花",
+     "danggu banggu",
+     "chukgu chiul"
     ],
     "queries": [
      "諾亞 撞球花 放屁",
@@ -2198,7 +2213,8 @@
      "ユサンスル",
      "有酸素",
      "発音ミス",
-     "だるまさんがころんだ"
+     "だるまさんがころんだ",
+     "yusanseul yusanso"
     ],
     "queries": [
      "ウノ ユサンスルの花",
@@ -2211,7 +2227,8 @@
      "yusanseul",
      "cardio",
      "mispronunciation",
-     "red light green light"
+     "red light green light",
+     "yusanseul yusanso"
     ],
     "queries": [
      "Eunho yusanseul flower",
@@ -2224,7 +2241,8 @@
      "溜三絲",
      "有氧運動",
      "發音失誤",
-     "一二三木頭人"
+     "一二三木頭人",
+     "yusanseul yusanso"
     ],
     "queries": [
      "銀虎 溜三絲花",
@@ -2456,7 +2474,8 @@
      "発音ミス",
      "痙攣",
      "シュンランガム",
-     "感想"
+     "感想",
+     "shwinrangam"
     ],
     "queries": [
      "ノア イェジュン シュンランガム",
@@ -2469,7 +2488,9 @@
      "mispronunciation",
      "cramp",
      "spoiled groom",
-     "feedback"
+     "feedback",
+     "shwinrangam",
+     "sinrangam"
     ],
     "queries": [
      "Noah Yejun spoiled groom",
@@ -2482,7 +2503,9 @@
      "發音失誤",
      "抽筋",
      "酸掉的新郎",
-     "感想"
+     "感想",
+     "shwinrangam",
+     "sinrangam"
     ],
     "queries": [
      "諾亞 藝俊 酸掉的新郎",

@@ -267,12 +267,14 @@
    "start": 875,
    "ko": "일본 친구와 카페에서 일본어로 얘기하다 포카를 받고 아리가또라고 답한 플리 사연을 노아가 읽는다",
    "ja": {
-    "summary": "カフェで日本語を話していたらトレカをもらい、思わず「ありがとうございます」と答えたという投稿をノアが紹介する",
+    "summary": "ノアが、韓国のカフェで日本人の友人と日本語で話していた韓国のファンが、日本人だと思われてトレカをもらい、日本語でお礼を言ったという投稿を紹介する",
     "keywords": [
      "日本語",
      "トレカ",
      "カフェ",
-     "エピソード"
+     "エピソード",
+     "日本人と間違われた",
+     "韓国 カフェ トレカ"
     ],
     "queries": [
      "ノア カフェ トレカ",
@@ -280,12 +282,14 @@
     ]
    },
    "en": {
-    "summary": "Noah reads a story about a fan speaking Japanese at a cafe, receiving a photocard, and replying in Japanese",
+    "summary": "Noah reads a story about a Korean fan who was mistaken for a Japanese fan while speaking Japanese with a Japanese friend at a cafe in Korea, received a photocard, and thanked them in Japanese",
     "keywords": [
      "Japanese",
      "photocard",
      "cafe",
-     "fan story"
+     "fan story",
+     "mistaken for Japanese fan",
+     "Korean cafe Japanese friend"
     ],
     "queries": [
      "Noah cafe photocard",
@@ -293,12 +297,14 @@
     ]
    },
    "tw": {
-    "summary": "諾亞介紹了粉絲在咖啡廳講日文時收到小卡，不小心用日文回答謝謝的小故事",
+    "summary": "諾亞念出一位韓國粉絲的投稿：在韓國咖啡廳跟日本朋友說日文時被誤認為日本粉絲，收到小卡後便用日文道謝",
     "keywords": [
      "日文",
      "小卡",
      "咖啡廳",
-     "趣事"
+     "趣事",
+     "誤認日本粉絲",
+     "韓國咖啡廳 小卡"
     ],
     "queries": [
      "諾亞 咖啡廳 小卡",
@@ -370,8 +376,7 @@
     "keywords": [
      "sandwich",
      "thumbtack",
-     "dinner",
-     "joke"
+     "dinner"
     ],
     "queries": [
      "Eunho thumbtack sandwich",
@@ -556,7 +561,8 @@
      "炸醬泡麵",
      "浣熊麵",
      "煩躁",
-     "忍耐"
+     "忍耐",
+     "Neoguri"
     ],
     "queries": [
      "諾亞 炸醬泡麵",
@@ -611,7 +617,7 @@
    "start": 1668,
    "ko": "닭가슴살 조리법 질문에 은호가 근육에 밥을 주는 것이라는 노아의 말을 인용하며 또띠아를 추천한다",
    "ja": {
-    "summary": "鶏胸肉の調理法の質問に、ノアが筋肉に餌を与える感覚だと言い、ウノがトルティーヤを勧める",
+    "summary": "鶏胸肉の調理法を聞かれたウノが、ノアの「筋肉に餌を与える」という言葉を引用し、野菜とシラチャーソースを使ったトルティーヤを勧める",
     "keywords": [
      "鶏胸肉",
      "トルティーヤ",
@@ -620,11 +626,12 @@
     ],
     "queries": [
      "ノア 鶏胸肉 調理法",
-     "ウノ トルティーヤ レシピ"
+     "ウノ トルティーヤ レシピ",
+     "ウノ シラチャーソース"
     ]
    },
    "en": {
-    "summary": "Asked for chicken breast recipes, Noah calls it feeding muscles while Eunho recommends wrapping it in a tortilla",
+    "summary": "Asked about chicken breast recipes, Eunho quotes Noah’s idea of feeding his muscles and recommends a tortilla with vegetables and sriracha",
     "keywords": [
      "chicken breast",
      "tortilla",
@@ -633,11 +640,12 @@
     ],
     "queries": [
      "Noah chicken breast",
-     "Eunho tortilla recipe"
+     "Eunho tortilla recipe",
+     "Eunho sriracha tortilla"
     ]
    },
    "tw": {
-    "summary": "被問到雞胸肉食譜時，諾亞說那是餵肌肉吃飯，銀虎則推薦用墨西哥餅皮捲著吃",
+    "summary": "被問到雞胸肉食譜時，銀虎引用諾亞餵肌肉吃飯的說法，推薦用墨西哥餅皮搭配蔬菜和是拉差辣椒醬",
     "keywords": [
      "雞胸肉",
      "墨西哥餅皮",
@@ -646,7 +654,8 @@
     ],
     "queries": [
      "諾亞 雞胸肉 食譜",
-     "銀虎 墨西哥餅皮"
+     "銀虎 墨西哥餅皮",
+     "銀虎 是拉差辣椒醬"
     ]
    }
   },
@@ -1381,7 +1390,8 @@
      "歌詞",
      "語感",
      "ガイド",
-     "裏話"
+     "裏話",
+     "manchi mankeum"
     ],
     "queries": [
      "ノア 歌詞 語感",
@@ -1394,7 +1404,8 @@
      "lyrics",
      "nuance",
      "guide vocal",
-     "behind"
+     "behind",
+     "manchi mankeum"
     ],
     "queries": [
      "Noah lyric nuance",
@@ -1407,7 +1418,8 @@
      "歌詞",
      "語感",
      "導唱",
-     "秘辛"
+     "秘辛",
+     "manchi mankeum"
     ],
     "queries": [
      "諾亞 歌詞 語感",
@@ -1702,11 +1714,14 @@
      "一遍過",
      "錄音",
      "Dash",
-     "Watch Me Woo"
+     "Watch Me Woo",
+     "第一遍錄音",
+     "一次錄成"
     ],
     "queries": [
      "銀虎 一遍過 錄音",
-     "諾亞 稱讚 銀虎"
+     "諾亞 稱讚 銀虎",
+     "銀虎 第一遍錄音"
     ]
    }
   },

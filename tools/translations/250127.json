@@ -352,11 +352,13 @@
     "keywords": [
      "英語発音",
      "ディレクション",
-     "録音"
+     "録音",
+     "3時間"
     ],
     "queries": [
      "ハミン 英語 発音",
-     "ウノ 発音 ディレクション"
+     "ウノ 発音 ディレクション",
+     "ウノ share 発音"
     ]
    },
    "en": {
@@ -368,7 +370,8 @@
     ],
     "queries": [
      "Hamin English directing",
-     "Eunho share pronunciation"
+     "Eunho share pronunciation",
+     "Eunho share three hours"
     ]
    },
    "tw": {
@@ -380,7 +383,8 @@
     ],
     "queries": [
      "河玟 英文 指導",
-     "銀虎 share 發音"
+     "銀虎 share 發音",
+     "銀虎 share 三小時"
     ]
    }
   },
@@ -445,7 +449,6 @@
    "en": {
     "summary": "Eunho jokes in Bamby’s style that if schedules overlap, he would call the company to postpone them",
     "keywords": [
-     "joke",
      "schedule",
      "company"
     ],
@@ -945,8 +948,7 @@
     "keywords": [
      "famous line",
      "acting",
-     "Temptation of Wolves",
-     "joke"
+     "Temptation of Wolves"
     ],
     "queries": [
      "Eunho movie lines",
@@ -1065,7 +1067,8 @@
      "名セリフ",
      "演技",
      "あだ名",
-     "CYK"
+     "CYK",
+     "Cold-blooded Yaong King"
     ],
     "queries": [
      "ハミン 名セリフ",
@@ -1078,7 +1081,8 @@
      "famous line",
      "acting",
      "nickname",
-     "CYK"
+     "CYK",
+     "Cold-blooded Yaong King"
     ],
     "queries": [
      "Hamin famous line",
@@ -1091,7 +1095,8 @@
      "名台詞",
      "演技",
      "綽號",
-     "CYK"
+     "CYK",
+     "Cold-blooded Yaong King"
     ],
     "queries": [
      "河玟 名台詞",
@@ -1625,8 +1630,7 @@
     "keywords": [
      "chicken",
      "5 days a week",
-     "bet",
-     "joke"
+     "bet"
     ],
     "queries": [
      "Hamin 5 days chicken",
@@ -1696,10 +1700,7 @@
    "ja": {
     "summary": "ウノとハミンがメンバーごとの理想像を選び、ノアの言い張る性格について話す",
     "keywords": [
-     "理想像",
-     "ノア",
-     "バンビ",
-     "イェジュン"
+     "理想像"
     ],
     "queries": [
      "ウノ メンバー 理想像",
@@ -1709,10 +1710,7 @@
    "en": {
     "summary": "Eunho and Hamin pick each member’s ideal vibe and talk about how Noah stubbornly insists on his opinions",
     "keywords": [
-     "ideal vibe",
-     "Noah",
-     "Bamby",
-     "Yejun"
+     "ideal vibe"
     ],
     "queries": [
      "Eunho member vibe",
@@ -1722,10 +1720,7 @@
    "tw": {
     "summary": "銀虎和河玟挑選成員各自想模仿的形象，並提到諾亞愛硬拗的個性",
     "keywords": [
-     "理想形象",
-     "諾亞",
-     "斑比",
-     "藝俊"
+     "理想形象"
     ],
     "queries": [
      "銀虎 成員 形象",

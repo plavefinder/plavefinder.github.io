@@ -2068,7 +2068,8 @@
      "晩餐歌",
      "tuki.",
      "だからね",
-     "発音"
+     "発音",
+     "Bansanka"
     ],
     "queries": [
      "バンビ 晩餐歌 だからね",
@@ -2081,7 +2082,8 @@
      "Bansanka",
      "tuki.",
      "dakara ne",
-     "pronunciation"
+     "pronunciation",
+     "晩餐歌"
     ],
     "queries": [
      "Bamby Bansanka pronunciation",
@@ -2094,7 +2096,10 @@
      "晚餐歌",
      "tuki.",
      "因為嘛",
-     "發音"
+     "發音",
+     "晩餐歌",
+     "Bansanka",
+     "dakara ne"
     ],
     "queries": [
      "斑比 晚餐歌 發音",
@@ -2381,8 +2386,7 @@
     "keywords": [
      "dance practice",
      "music",
-     "stop",
-     "joke"
+     "stop"
     ],
     "queries": [
      "Hamin music stop",

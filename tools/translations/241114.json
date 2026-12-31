@@ -135,42 +135,39 @@
    "start": 193,
    "ko": "예준과 노아가 애교 배틀 얘기를 하며 은호에게 방송을 보지 말라고 했다고 한다",
    "ja": {
-    "summary": "イェジュンとノアが愛嬌バトルの話をし、ウノには配信を見ないでくれと言われたと明かす",
+    "summary": "ウノ、イェジュンとノアが愛嬌バトルについて話し、自分に配信を見ないでくれと言ってきたと明かす",
     "keywords": [
      "愛嬌バトル",
-     "イェジュン",
-     "ノア",
      "スポ禁止"
     ],
     "queries": [
      "ウノ 愛嬌バトル ノア",
-     "ウノ 配信 見るな"
+     "ウノ 配信 見るな",
+     "イェジュン ノア 愛嬌バトル"
     ]
    },
    "en": {
     "summary": "Eunho shares that Yejun and Noah talked about an aegyo battle and told him not to watch the broadcast so he’d stay surprised",
     "keywords": [
      "aegyo battle",
-     "Yejun",
-     "Noah",
      "no spoilers"
     ],
     "queries": [
      "Eunho aegyo battle",
-     "Eunho don’t watch"
+     "Eunho don’t watch",
+     "Yejun Noah aegyo battle"
     ]
    },
    "tw": {
     "summary": "銀虎透露藝俊和諾亞聊起撒嬌對決，還叮嚀他別看直播才能保持現場驚喜",
     "keywords": [
      "撒嬌對決",
-     "藝俊",
-     "諾亞",
      "禁止爆雷"
     ],
     "queries": [
      "銀虎 撒嬌對決",
-     "銀虎 別看直播"
+     "銀虎 別看直播",
+     "藝俊 諾亞 撒嬌對決"
     ]
    }
   },
@@ -483,12 +480,12 @@
     "keywords": [
      "歌詞",
      "Watch Me Woo",
-     "筆跡確認文",
-     "イェジュン"
+     "筆跡確認文"
     ],
     "queries": [
      "ハミン 熱い息は夢に",
-     "バンビ Watch Me Woo"
+     "バンビ Watch Me Woo",
+     "イェジュン 筆跡確認 息 夢"
     ]
    },
    "en": {
@@ -496,12 +493,12 @@
     "keywords": [
      "lyrics",
      "Watch Me Woo",
-     "exam phrase",
-     "Yejun"
+     "exam phrase"
     ],
     "queries": [
      "Hamin breath dream lyric",
-     "Bamby Watch Me Woo"
+     "Bamby Watch Me Woo",
+     "Yejun breath dream exam phrase"
     ]
    },
    "tw": {
@@ -509,12 +506,12 @@
     "keywords": [
      "歌詞",
      "Watch Me Woo",
-     "確認句",
-     "藝俊"
+     "確認句"
     ],
     "queries": [
      "河玟 呼吸夢想歌詞",
-     "斑比 Watch Me Woo"
+     "斑比 Watch Me Woo",
+     "藝俊 呼吸 夢想 確認句"
     ]
    }
   },
@@ -570,7 +567,8 @@
      "お酒",
      "二重整形",
      "サンス駅",
-     "勘違い"
+     "勘違い",
+     "ssangsu"
     ],
     "queries": [
      "ウノ サンス駅",
@@ -578,29 +576,33 @@
     ]
    },
    "en": {
-    "summary": "Hamin suggests learning to drink from parents as adults, while Eunho hilariously mistakes “double eyelid surgery” for a subway station",
+    "summary": "Hamin suggests learning about drinking from parents after becoming an adult, while Eunho mistakes the Korean abbreviation ssangsu for double-eyelid surgery for a station name",
     "keywords": [
      "alcohol",
      "eyelid surgery",
      "Sangsu station",
-     "mixup"
+     "mixup",
+     "ssangsu"
     ],
     "queries": [
      "Eunho Sangsu station",
-     "Hamin drink parents"
+     "Hamin drink parents",
+     "Eunho ssangsu station"
     ]
    },
    "tw": {
-    "summary": "河玟建議成年後可以跟爸媽學喝酒，銀虎卻把留言的「割雙眼皮」誤會成地鐵站名",
+    "summary": "河玟建議成年後向爸媽學習喝酒；銀虎卻把留言裡代表割雙眼皮的韓文簡稱ssangsu誤認成捷運站名",
     "keywords": [
      "喝酒",
      "雙眼皮",
      "站名",
-     "誤會"
+     "誤會",
+     "ssangsu"
     ],
     "queries": [
      "銀虎 雙眼皮誤會",
-     "河玟 爸媽學喝酒"
+     "河玟 爸媽學喝酒",
+     "銀虎 捷運站 雙眼皮"
     ]
    }
   },
@@ -999,7 +1001,6 @@
     "keywords": [
      "録音",
      "Weverse",
-     "イェジュン",
      "Forgotten"
     ],
     "queries": [
@@ -1012,7 +1013,6 @@
     "keywords": [
      "recording",
      "Weverse",
-     "Yejun",
      "Forgotten"
     ],
     "queries": [
@@ -1025,7 +1025,6 @@
     "keywords": [
      "錄音",
      "Weverse",
-     "藝俊",
      "被遺忘"
     ],
     "queries": [
@@ -1558,8 +1557,7 @@
     "keywords": [
      "マリオパーティ",
      "ピコピコハンマー",
-     "キャサリン",
-     "ウノ"
+     "キャサリン"
     ],
     "queries": [
      "ハミン ウノだけ狙う",
@@ -1571,8 +1569,7 @@
     "keywords": [
      "Mario Party",
      "hammer",
-     "Birdo",
-     "Eunho"
+     "Birdo"
     ],
     "queries": [
      "Hamin targeting Eunho",
@@ -1584,8 +1581,7 @@
     "keywords": [
      "瑪利歐派對",
      "玩具槌",
-     "凱瑟琳",
-     "銀虎"
+     "凱瑟琳"
     ],
     "queries": [
      "河玟 只攻銀虎",

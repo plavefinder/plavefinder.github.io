@@ -350,12 +350,14 @@
    "start": 1115,
    "ko": "하민이 잉글리쉬 브랙퍼스트 티를 마셨다고 하자 노아가 약숫물 대신 약숫말이라 말실수하고 수돗물 맛이라고 한다",
    "ja": {
-    "summary": "イングリッシュブレックファストティーにノアが湧き水を言い間違い、水道水っぽいと評する",
+    "summary": "ハミンがイングリッシュブレックファストティーを飲んだと話すと、ノアが湧き水を指す韓国語をヤクスンマルと言い間違え、水道水みたいな味だと話す",
     "keywords": [
      "紅茶",
      "湧き水",
      "水道水",
-     "言い間違い"
+     "言い間違い",
+     "ヤクスンマル",
+     "yaksunmal"
     ],
     "queries": [
      "ハミン 紅茶",
@@ -363,12 +365,14 @@
     ]
    },
    "en": {
-    "summary": "Talking about English Breakfast tea, Noah mispronounces “spring water” and says the tea tastes slightly like tap water",
+    "summary": "When Hamin mentions English Breakfast tea, Noah says yaksunmal instead of yaksunmul (spring water) and compares the taste to tap water",
     "keywords": [
      "black tea",
      "spring water",
      "tap water",
-     "slip of tongue"
+     "slip of tongue",
+     "yaksunmal",
+     "yaksunmul"
     ],
     "queries": [
      "Hamin breakfast tea",
@@ -376,12 +380,14 @@
     ]
    },
    "tw": {
-    "summary": "河玟說喝了英式早餐茶，諾亞口誤講錯山泉水並評價茶喝起來像自來水",
+    "summary": "河玟提到喝英式早餐茶，諾亞把韓文山泉水yaksunmul口誤說成yaksunmal，並說味道像自來水",
     "keywords": [
      "紅茶",
      "山泉水",
      "自來水",
-     "口誤"
+     "口誤",
+     "yaksunmal",
+     "yaksunmul"
     ],
     "queries": [
      "河玟 早餐茶",
@@ -1703,12 +1709,13 @@
    "start": 5710,
    "ko": "노라인(노아, 은호)과 예밤하 팀이 오르골 1절 팀전을 벌여 둘 다 37%로 동점을 기록한다",
    "ja": {
-    "summary": "ノライン(ノア・ウノ)とイェバムハのチーム戦で、両方37%の引き分けに終わる",
+    "summary": "ノライン（ノア・ウノ）とイェバムハチームがオルゴールの1番でチーム対戦し、双方37%で引き分ける",
     "keywords": [
      "オルゴール",
      "チーム戦",
      "ノライン",
-     "同点"
+     "同点",
+     "オルゴール 37%"
     ],
     "queries": [
      "PLAVE オルゴール チーム戦",
@@ -1716,12 +1723,13 @@
     ]
    },
    "en": {
-    "summary": "In a music box team battle, No line (Noah and Eunho) ties Yejun-Bamby-Hamin at 37% each",
+    "summary": "No line (Noah and Eunho) and the Yejun-Bamby-Hamin team face off in a music box first-verse battle and tie at 37%",
     "keywords": [
      "music box",
      "team battle",
      "No line",
-     "tie"
+     "tie",
+     "music box 37% tie"
     ],
     "queries": [
      "PLAVE music box battle",
@@ -1729,12 +1737,13 @@
     ]
    },
    "tw": {
-    "summary": "音樂盒分組對決，諾line（諾亞、銀虎）與藝斑河隊竟同時以37%平手",
+    "summary": "諾line（諾亞、銀虎）與藝斑河隊在音樂盒第一段進行分組對決，雙方以37%平手",
     "keywords": [
      "音樂盒",
      "分組戰",
      "諾line",
-     "平手"
+     "平手",
+     "音樂盒 37% 平手"
     ],
     "queries": [
      "PLAVE 音樂盒 對決",

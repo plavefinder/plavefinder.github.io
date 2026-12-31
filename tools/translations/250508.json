@@ -178,7 +178,7 @@
    "start": 576,
    "ko": "하민이 룰을 설명하다가 패자부활자라고 말실수를 하고 노아에게 꾸형이라고 불리며 놀림받는다",
    "ja": {
-    "summary": "ハミンがルール説明中に「敗者復活者」と言い間違え、ノアが「ダイエットのせいで舌が回らないようだ」とからかう",
+    "summary": "ハミンがルール説明中に言い間違えると、ノアがダイエットで舌が回らないとからかい、クヒョンの自分がやると名乗り出るが、自分も言い間違える",
     "keywords": [
      "言い間違い",
      "敗者復活戦",
@@ -187,11 +187,12 @@
     ],
     "queries": [
      "ハミン ルール説明 言い間違い",
-     "ノア ダイエット 舌"
+     "ノア ダイエット 舌",
+     "ノア クヒョン"
     ]
    },
    "en": {
-    "summary": "Hamin slips up saying “repechage person” while explaining the rules, and Noah teases that dieting has tied his tongue",
+    "summary": "Hamin slips up explaining the rules; Noah teases that dieting has tied his tongue and steps in as “Kku-hyung,” only to slip up himself",
     "keywords": [
      "slip of tongue",
      "repechage",
@@ -200,11 +201,12 @@
     ],
     "queries": [
      "Hamin rule slip",
-     "Noah diet tongue"
+     "Noah diet tongue",
+     "Noah Kku-hyung"
     ]
    },
    "tw": {
-    "summary": "河玟說明規則時口誤說成「敗部復活者」，被諾亞虧是不是減肥減到舌頭打結",
+    "summary": "河玟說明規則時口誤，諾亞虧他減肥減到舌頭打結，自稱Kku-hyung要親自示範，結果自己也口誤",
     "keywords": [
      "口誤",
      "敗部復活戰",
@@ -213,7 +215,8 @@
     ],
     "queries": [
      "河玟 規則口誤",
-     "諾亞 減肥 舌頭"
+     "諾亞 減肥 舌頭",
+     "諾亞 Kku-hyung"
     ]
    }
   },

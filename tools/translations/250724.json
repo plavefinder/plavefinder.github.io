@@ -948,7 +948,8 @@
      "PumpUpTheVolume",
      "ボング",
      "チェボング",
-     "立ち位置"
+     "立ち位置",
+     "チェ・ボング"
     ],
     "queries": [
      "バンビ チェ・ボング マイナス3点",
@@ -974,7 +975,8 @@
      "PumpUpTheVolume",
      "Bonggu",
      "蔡Bonggu",
-     "走位"
+     "走位",
+     "Chae Bonggu"
     ],
     "queries": [
      "斑比 蔡Bonggu 負3分",
@@ -1072,12 +1074,13 @@
    "start": 2545,
    "ko": "Dash 챌린지 버전까지 끝나고 하민 3점, 예준과 노아 5점, 밤비 6점으로 밤비가 1라운드 꼴찌가 된다",
    "ja": {
-    "summary": "Dashチャレンジバージョンまで終わり、ハミン3点、イェジュンとノア5点、バンビ6点でバンビが1ラウンド最下位になる",
+    "summary": "ランダムプレイダンス対決で「Dash」チャレンジ版を全員が間違え、ハミン-3点、イェジュンとノア-5点、バンビ-6点でバンビが1ラウンド最下位になる",
     "keywords": [
      "Dashチャレンジ",
      "1ラウンド",
      "結果",
-     "最下位"
+     "最下位",
+     "マイナス3点 5点 6点"
     ],
     "queries": [
      "バンビ 1ラウンド 最下位",
@@ -1085,12 +1088,13 @@
     ]
    },
    "en": {
-    "summary": "After the Dash challenge version, Bamby places last in round 1 with minus 6, behind Hamin (3) and Yejun and Noah (5)",
+    "summary": "In the random play dance battle, everyone gets the “Dash” challenge version wrong: Hamin -3, Yejun and Noah -5, and Bamby -6, putting Bamby last in round 1",
     "keywords": [
      "Dash challenge",
      "round 1",
      "result",
-     "last place"
+     "last place",
+     "minus 3 5 6 points"
     ],
     "queries": [
      "Bamby round 1 last place",
@@ -1098,12 +1102,13 @@
     ]
    },
    "tw": {
-    "summary": "連Dash挑戰版都結束後，河玟扣3分、藝俊和諾亞扣5分、斑比扣6分，由斑比拿下第一回合墊底",
+    "summary": "隨機播放舞蹈對決中，〈Dash〉挑戰版全員跳錯，河玟-3分、藝俊和諾亞-5分、斑比-6分，斑比成為第一回合最後一名",
     "keywords": [
      "Dash挑戰版",
      "第一回合",
      "結果",
-     "墊底"
+     "墊底",
+     "扣3分 5分 6分"
     ],
     "queries": [
      "斑比 第一回合 墊底",

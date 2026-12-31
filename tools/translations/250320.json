@@ -942,7 +942,8 @@
      "Bubble",
      "ボムリョッタ",
      "発音",
-     "聞き間違い"
+     "聞き間違い",
+     "beomuryeotda"
     ],
     "queries": [
      "ウノ Bubble 聞き間違い",
@@ -955,7 +956,8 @@
      "Bubble",
      "misheard",
      "pronunciation",
-     "mix"
+     "mix",
+     "beomuryeotda"
     ],
     "queries": [
      "Eunho mishears Bubble",
@@ -968,7 +970,8 @@
      "Bubble",
      "拌一拌",
      "發音",
-     "聽錯"
+     "聽錯",
+     "beomuryeotda"
     ],
     "queries": [
      "銀虎 聽錯 Bubble",

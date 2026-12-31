@@ -1255,7 +1255,8 @@
      "チャヌクワン",
      "あだ名",
      "チャルフクワン",
-     "聞き間違い"
+     "聞き間違い",
+     "チャルフクワン 聞き間違い"
     ],
     "queries": [
      "ウノ チャヌクワン",
@@ -1268,11 +1269,13 @@
      "Chaneukwang",
      "nickname",
      "Clay King",
-     "mishearing"
+     "mishearing",
+     "chalheukwang"
     ],
     "queries": [
      "Eunho Chaneukwang",
-     "Noah clay king"
+     "Noah clay king",
+     "Noah clay wolf king"
     ]
    },
    "tw": {
@@ -1281,7 +1284,9 @@
      "冷狼王",
      "外號",
      "黏土王",
-     "聽錯"
+     "聽錯",
+     "Chaneukwang",
+     "chalheukwang"
     ],
     "queries": [
      "銀虎 冷狼王",

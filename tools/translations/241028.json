@@ -138,8 +138,6 @@
     "summary": "イェジュンが「テキサス」を食べるのが幸せだと話すと、ウノとハミンがドン引きして逃げたと明かす",
     "keywords": [
      "テキサス",
-     "ウノ",
-     "ハミン",
      "逃げる"
     ],
     "queries": [
@@ -151,8 +149,6 @@
     "summary": "Yejun says eating “Texas” is his happiness, sharing that Eunho and Hamin freaked out and ran away when invited",
     "keywords": [
      "Texas",
-     "Eunho",
-     "Hamin",
      "run away"
     ],
     "queries": [
@@ -164,8 +160,6 @@
     "summary": "藝俊說吃「德州」是他的幸福，還爆料銀虎和河玟嚇到逃跑了",
     "keywords": [
      "德州",
-     "銀虎",
-     "河玟",
      "逃跑"
     ],
     "queries": [
@@ -739,7 +733,6 @@
     "summary": "バンビとイェジュンがお腹から食べるプンオパン性格テストの結果を見て、ウノとそっくりだと言う",
     "keywords": [
      "プンオパン",
-     "ウノ",
      "積極的",
      "明るい"
     ],
@@ -752,7 +745,6 @@
     "summary": "Bamby and Yejun read the result for eating bungeoppang from the belly and say it sounds just like Eunho",
     "keywords": [
      "bungeoppang",
-     "Eunho",
      "active",
      "cheerful"
     ],
@@ -765,7 +757,6 @@
     "summary": "斑比和藝俊看到從肚子開始吃的鯛魚燒測驗結果，覺得跟銀虎一模一樣",
     "keywords": [
      "鯛魚燒",
-     "銀虎",
      "積極",
      "開朗"
     ],
@@ -1172,8 +1163,6 @@
     "summary": "イェジュンとバンビがPLAVE内の「褒め妖精」にイェジュンとハミンを挙げる",
     "keywords": [
      "褒め妖精",
-     "ハミン",
-     "イェジュン",
      "メンバー"
     ],
     "queries": [
@@ -1185,8 +1174,6 @@
     "summary": "Yejun and Bamby name Yejun and Hamin as the compliment fairies in PLAVE",
     "keywords": [
      "compliment fairy",
-     "Hamin",
-     "Yejun",
      "members"
     ],
     "queries": [
@@ -1198,8 +1185,6 @@
     "summary": "藝俊和斑比選出藝俊和河玟是PLAVE裡的稱讚精靈",
     "keywords": [
      "稱讚精靈",
-     "河玟",
-     "藝俊",
      "成員"
     ],
     "queries": [
@@ -1259,8 +1244,7 @@
     "keywords": [
      "ウノチャンス",
      "電話",
-     "人間関係",
-     "ウノ"
+     "人間関係"
     ],
     "queries": [
      "バンビ ウノ 電話して",
@@ -1272,8 +1256,7 @@
     "keywords": [
      "Eunho chance",
      "phone call",
-     "relationships",
-     "Eunho"
+     "relationships"
     ],
     "queries": [
      "Bamby call Eunho",
@@ -1285,8 +1268,7 @@
     "keywords": [
      "銀虎機會",
      "電話",
-     "人際關係",
-     "銀虎"
+     "人際關係"
     ],
     "queries": [
      "斑比 銀虎 打電話",
@@ -1300,7 +1282,6 @@
    "ja": {
     "summary": "ウノが電話に出てPUBG中なのがバレ、「左のP1」はピザ1切れだと苦しい言い訳をする",
     "keywords": [
-     "ウノ",
      "電話",
      "PUBG",
      "ピザ"
@@ -1313,7 +1294,6 @@
    "en": {
     "summary": "Eunho gets caught playing PUBG during the phone call and tries to claim “P1 on the left” means a slice of pizza",
     "keywords": [
-     "Eunho",
      "phone call",
      "PUBG",
      "pizza"
@@ -1326,7 +1306,6 @@
    "tw": {
     "summary": "銀虎接起電話被抓包在玩《絕地求生》，硬拗「左邊P1」是指一塊披薩",
     "keywords": [
-     "銀虎",
      "電話",
      "絕地求生",
      "披薩"
@@ -1343,7 +1322,6 @@
    "ja": {
     "summary": "ウノがチームメンバーに近づく方法として、スモークグレネードを焚いて中に入って話すようアドバイスする",
     "keywords": [
-     "ウノ",
      "スモークグレネード",
      "PUBG",
      "アドバイス"
@@ -1356,7 +1334,6 @@
    "en": {
     "summary": "Eunho advises approaching teammates by throwing a smoke grenade and going inside to talk",
     "keywords": [
-     "Eunho",
      "smoke grenade",
      "PUBG",
      "advice"
@@ -1369,7 +1346,6 @@
    "tw": {
     "summary": "銀虎建議靠近隊友的方法是先丟煙霧彈，再進去裡面聊天",
     "keywords": [
-     "銀虎",
      "煙霧彈",
      "絕地求生",
      "建議"
@@ -1386,7 +1362,6 @@
    "ja": {
     "summary": "ウノがPUBG上達のコツとして、音量を最大にして絶対にビビらない気迫だと語る",
     "keywords": [
-     "ウノ",
      "PUBG",
      "コツ",
      "気迫"
@@ -1399,7 +1374,6 @@
    "en": {
     "summary": "Eunho says the secret to getting good at PUBG is turning the volume all the way up and keeping fearless energy",
     "keywords": [
-     "Eunho",
      "PUBG",
      "tip",
      "mindset"
@@ -1412,7 +1386,6 @@
    "tw": {
     "summary": "銀虎說玩好《絕地求生》的秘訣是把聲音開到最大，並保持絕不退縮的氣勢",
     "keywords": [
-     "銀虎",
      "絕地求生",
      "秘訣",
      "氣勢"
@@ -1429,8 +1402,6 @@
    "ja": {
     "summary": "ウノがバンビの口座残高の利子でチキンが食べられるかと聞き、マウスとゲーミングチェアをねだる",
     "keywords": [
-     "ウノ",
-     "バンビ",
      "口座残高",
      "ゲーミングチェア"
     ],
@@ -1442,8 +1413,6 @@
    "en": {
     "summary": "Eunho asks if the interest on Bamby’s bank balance can buy fried chicken and asks for a mouse and gaming chair",
     "keywords": [
-     "Eunho",
-     "Bamby",
      "bank balance",
      "gaming chair"
     ],
@@ -1455,8 +1424,6 @@
    "tw": {
     "summary": "銀虎問斑比戶頭的利息能不能買炸雞，並撒嬌要他買滑鼠和電競椅",
     "keywords": [
-     "銀虎",
-     "斑比",
      "戶頭餘額",
      "電競椅"
     ],
@@ -1643,7 +1610,6 @@
    "ja": {
     "summary": "バンビが今年の大きな目標として勉強をしていると明かし、内容は秘密だと言葉を濁す",
     "keywords": [
-     "バンビ",
      "勉強",
      "目標",
      "秘密"
@@ -1656,7 +1622,6 @@
    "en": {
     "summary": "Bamby mentions he’s studying as a big goal this year but keeps the details a secret",
     "keywords": [
-     "Bamby",
      "studying",
      "goal",
      "secret"
@@ -1669,7 +1634,6 @@
    "tw": {
     "summary": "斑比說今年的大目標是讀書，但保密不說細節",
     "keywords": [
-     "斑比",
      "讀書",
      "目標",
      "秘密"
@@ -1815,7 +1779,6 @@
    "ja": {
     "summary": "イェジュンがハミンのBubbleステータスメッセージ「11月1日僕の誕生日」に触れ、イェラインのトップとして宣伝する",
     "keywords": [
-     "ハミン",
      "誕生日",
      "イェライン",
      "Bubble"
@@ -1828,7 +1791,6 @@
    "en": {
     "summary": "Yejun points out Hamin’s Bubble status “Nov 1 is my birthday” and promotes it as leader of the Ye line",
     "keywords": [
-     "Hamin",
      "birthday",
      "Ye line",
      "Bubble"
@@ -1841,7 +1803,6 @@
    "tw": {
     "summary": "藝俊提到河玟的Bubble狀態訊息「11月1日我生日」，以藝line首長身分幫忙宣傳",
     "keywords": [
-     "河玟",
      "生日",
      "藝line",
      "Bubble"

@@ -900,7 +900,6 @@
     "summary": "ウノが似ている点に食べる速さを挙げると、ノアが「イェジュンは噛むふりでもするがウノは飲んでいる」と言った話をイェジュンが伝える",
     "keywords": [
      "食べる速さ",
-     "ノア",
      "ハンバーガー",
      "三角おにぎり"
     ],
@@ -913,7 +912,6 @@
     "summary": "Eunho picks eating speed as a similarity, and Yejun repeats Noah’s remark that Yejun at least pretends to chew while Eunho drinks food",
     "keywords": [
      "eating speed",
-     "Noah",
      "hamburger",
      "gimbap"
     ],
@@ -926,7 +924,6 @@
     "summary": "銀虎說相似點是吃東西速度，藝俊轉述諾亞的話：「藝俊至少還會裝作有嚼，銀虎根本是用喝的」",
     "keywords": [
      "吃飯速度",
-     "諾亞",
      "漢堡",
      "三角飯糰"
     ],
@@ -1074,7 +1071,9 @@
      "We Don’t Stop",
      "群舞",
      "ダンラズ",
-     "デンラズ"
+     "デンラズ",
+     "Danlaz",
+     "Daengraz"
     ],
     "queries": [
      "イェジュン ウノ We Don’t Stop 群舞",
@@ -1087,7 +1086,8 @@
      "Don’t Stop",
      "choreography",
      "Danlaz",
-     "Daengraz"
+     "Daengraz",
+     "We Don’t Stop"
     ],
     "queries": [
      "Yejun Eunho Don’t Stop dance",
@@ -1284,9 +1284,7 @@
     "summary": "「デンラズ」がデンデンズとダンスラインの合成語と知った2人が、バンビとハミンをキバノロと猫の「ゴゴズ」と呼ぶ",
     "keywords": [
      "デンラズ",
-     "ゴゴズ",
-     "バンビ",
-     "ハミン"
+     "ゴゴズ"
     ],
     "queries": [
      "イェジュン ウノ デンラズ 意味",
@@ -1297,9 +1295,7 @@
     "summary": "Learning “Daengraz” blends Daengdaengz and dance line, they nickname Bamby and Hamin “Gogoz” for water deer (gorani) and cat (goyangi)",
     "keywords": [
      "Daengraz",
-     "Gogoz",
-     "Bamby",
-     "Hamin"
+     "Gogoz"
     ],
     "queries": [
      "Yejun Eunho Daengraz",
@@ -1310,9 +1306,7 @@
     "summary": "得知「Daengraz」是狗狗z加舞蹈line的合成詞後，兩人幫斑比和河玟取名「高高z」（獐子gorani與貓goyangi）",
     "keywords": [
      "狗狗舞蹈z",
-     "高高z",
-     "斑比",
-     "河玟"
+     "高高z"
     ],
     "queries": [
      "藝俊 銀虎 合成詞",
@@ -1625,7 +1619,6 @@
     "summary": "イェジュンが鶏むね肉を「材料」と呼んだ話と、ノアが「筋肉にご飯をあげるんだ」と言った話を再現する",
     "keywords": [
      "鶏むね肉",
-     "ノア",
      "プロテイン",
      "筋肉"
     ],
@@ -1638,7 +1631,6 @@
     "summary": "They reenact Yejun calling chicken breast an “ingredient” and Noah saying protein is simply “feeding your muscles”",
     "keywords": [
      "chicken breast",
-     "Noah",
      "protein",
      "muscle"
     ],
@@ -1651,7 +1643,6 @@
     "summary": "他們重演藝俊把雞胸肉叫成「食材」，以及諾亞說吃雞胸肉和蛋白飲是「餵肌肉吃飯」的往事",
     "keywords": [
      "雞胸肉",
-     "諾亞",
      "高蛋白",
      "肌肉"
     ],

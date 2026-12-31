@@ -135,12 +135,13 @@
    "start": 780,
    "ko": "예준과 하민이 드라마 김부장 이야기를 극찬하자 노아가 김부장으로 살아남기로 오해해 웃음을 준다",
    "ja": {
-    "summary": "イェジュンとハミンがドラマ「キム部長」を絶賛すると、ノアが「キム部長として生き残る」と勘違いして笑わせる",
+    "summary": "イェジュンとハミンがドラマ「ソウルに自宅があり大企業に勤めるキム部長の話」を絶賛し、ノアは題名をキム部長として生き残る話だと勘違いする",
     "keywords": [
      "キム部長",
      "リュ・スンリョン",
      "キム・ナクス",
-     "ドラマ"
+     "ドラマ",
+     "ソウル 自宅 大企業 キム部長"
     ],
     "queries": [
      "イェジュン ハミン キム部長",
@@ -148,12 +149,13 @@
     ]
    },
    "en": {
-    "summary": "When Yejun and Hamin praise the drama Manager Kim, Noah mistakes its title for Surviving as Manager Kim",
+    "summary": "Yejun and Hamin praise the drama about Manager Kim who owns a home in Seoul and works at a large corporation; Noah mistakes the title for Surviving as Manager Kim",
     "keywords": [
      "Manager Kim",
      "Ryu Seung-ryong",
      "Kim Nak-su",
-     "drama"
+     "drama",
+     "Manager Kim Seoul corporate job"
     ],
     "queries": [
      "Yejun Hamin Manager Kim",
@@ -161,12 +163,13 @@
     ]
    },
    "tw": {
-    "summary": "藝俊與河玟大讚韓劇《金部長的故事》，諾亞卻誤聽成《以金部長身分存活》引發笑聲",
+    "summary": "藝俊與河玟大讚描寫在首爾有房、任職大企業的金部長的韓劇，諾亞卻誤以為劇名是以金部長身分存活",
     "keywords": [
      "金部長",
      "柳承龍",
      "金樂洙",
-     "韓劇"
+     "韓劇",
+     "首爾 自有房 大企業 金部長"
     ],
     "queries": [
      "藝俊 河玟 金部長",
@@ -273,7 +276,9 @@
      "Weverseライブ",
      "ASMR",
      "ナマズ男",
-     "言葉遊び"
+     "言葉遊び",
+     "megi nam",
+     "megyineun"
     ],
     "queries": [
      "ノア ウノ ナマズ男",
@@ -286,7 +291,9 @@
      "Weverse live",
      "ASMR",
      "catfish guy",
-     "wordplay"
+     "wordplay",
+     "megi nam",
+     "megyineun"
     ],
     "queries": [
      "Noah Eunho catfish guy",
@@ -299,7 +306,9 @@
      "Weverse直播",
      "ASMR",
      "鯰魚男",
-     "雙關"
+     "雙關",
+     "megi nam",
+     "megyineun"
     ],
     "queries": [
      "諾亞 銀虎 鯰魚男",
@@ -1261,13 +1270,14 @@
    "start": 3696,
    "ko": "앙콘 가사 실수 토크에서 은호의 럴러브 발음과 하민의 일곱 번째 여름 랩 실수가 폭로된다",
    "ja": {
-    "summary": "アンコンの歌詞ミス話で、ウノの「ラルラブ」という発音ミスとハミンの「7番目の夏」ラップミスが暴かれる",
+    "summary": "アンコンの歌詞ミスの話で、ウノのラルラブという発音ミスと、「6番目の夏」でハミンが7番目の夏と口走ったラップミスが明かされる",
     "keywords": [
      "歌詞ミス",
      "WAY 4 LUV",
      "ラルラブ",
      "7番目の夏",
-     "6番目の夏"
+     "6番目の夏",
+     "6番目の夏 7番目 言い間違い"
     ],
     "queries": [
      "ウノ ラルラブ",
@@ -1275,7 +1285,7 @@
     ]
    },
    "en": {
-    "summary": "In the encore concert lyric mistake talk, Eunho’s “Lul-love” pronunciation slip and Hamin’s “The 7th Summer” rap error get exposed",
+    "summary": "During encore concert talk, Eunho’s Lul-love pronunciation slip and Hamin’s accidental seventh-summer wording while rapping The 6th Summer are revealed",
     "keywords": [
      "lyric mistake",
      "WAY 4 LUV",
@@ -1285,17 +1295,19 @@
     ],
     "queries": [
      "Eunho Lul-love",
-     "Hamin 7th Summer"
+     "Hamin 7th Summer",
+     "The 6th Summer Hamin mistake"
     ]
    },
    "tw": {
-    "summary": "安可演唱會歌詞失誤話題中，銀虎的「Lul-love」發音失誤和河玟的「第七個夏天」饒舌失誤被爆出",
+    "summary": "安可演唱會聊到歌詞失誤，銀虎的Lul-love發音口誤，以及河玟唱〈第六個夏天〉饒舌時誤說成第七個夏天的失誤被爆出",
     "keywords": [
      "歌詞失誤",
      "WAY 4 LUV",
      "Lul-love",
      "第七個夏天",
-     "第六個夏天"
+     "第六個夏天",
+     "第六個夏天 第七個夏天 口誤"
     ],
     "queries": [
      "銀虎 Lul-love",
@@ -2027,7 +2039,8 @@
      "Secret Santa",
      "note",
      "Christmas",
-     "drew himself"
+     "drew himself",
+     "Manitto"
     ],
     "queries": [
      "PLAVE Secret Santa draw",
@@ -2070,7 +2083,8 @@
      "Secret Santa",
      "gift",
      "music box",
-     "100k won"
+     "100k won",
+     "Manitto"
     ],
     "queries": [
      "Eunho Bamby music box",

@@ -1296,16 +1296,17 @@
    "start": 4886,
    "ko": "하민이 브라이언에게 Dash를 아냐고 묻자 브라이언이 멤버별 수식어와 빌보드 글로벌 200 진입을 읊어준다",
    "ja": {
-    "summary": "ハミンがブライアンにDashを知っているか尋ねると、メンバーのキャッチコピーとビルボード200入りを語る",
+    "summary": "ハミンがブライアンに「Dash」を知っているか尋ねると、メンバーのキャッチコピーとBillboard Global 200入りを語る",
     "keywords": [
      "ブライアン",
      "Dash",
      "ビルボード",
-     "メンバー紹介"
+     "メンバー紹介",
+     "PLAVE Billboard Global 200",
+     "Billboard Global 200"
     ],
     "queries": [
-     "ブライアン PLAVE Dash",
-     "PLAVE ビルボード 200"
+     "ブライアン PLAVE Dash"
     ]
    },
    "en": {
@@ -1314,24 +1315,26 @@
      "Brian",
      "Dash",
      "Billboard",
-     "member intro"
+     "member intro",
+     "PLAVE Billboard Global 200",
+     "Billboard Global 200"
     ],
     "queries": [
-     "Brian PLAVE Dash",
-     "PLAVE Billboard 200"
+     "Brian PLAVE Dash"
     ]
    },
    "tw": {
-    "summary": "河玟問布萊恩知不知道《Dash》，布萊恩隨即唸出成員稱號與告示牌200大紀錄",
+    "summary": "河玟問布萊恩知不知道〈Dash〉，布萊恩隨即唸出成員稱號與打進告示牌全球200大單曲榜的紀錄",
     "keywords": [
      "布萊恩",
      "Dash",
      "告示牌",
-     "成員介紹"
+     "成員介紹",
+     "PLAVE 告示牌全球200",
+     "Billboard Global 200"
     ],
     "queries": [
-     "布萊恩 PLAVE Dash",
-     "PLAVE 告示牌200"
+     "布萊恩 PLAVE Dash"
     ]
    }
   },

@@ -132,12 +132,14 @@
    "start": 710,
    "ko": "신비 복숭아와 자두, 수박씨까지 먹는 은호의 식습관과 자두씨 말장난을 나눈다",
    "ja": {
-    "summary": "神秘の桃とスモモ、スイカの種まで食べるウノの食習慣と、スモモの種(ノア氏)のダジャレで盛り上がる",
+    "summary": "神秘（シンビ）桃やスモモ、スイカの種まで食べるウノの話から、韓国語の種と敬称が同じ発音のssiであることを使ってノア氏まで飲み込んだと冗談を言う",
     "keywords": [
      "神秘の桃",
      "スイカの種",
      "スモモ",
-     "ノア氏"
+     "ノア氏",
+     "ssi 種 敬称",
+     "シンビ桃"
     ],
     "queries": [
      "ウノ スイカの種 食感",
@@ -145,29 +147,33 @@
     ]
    },
    "en": {
-    "summary": "They talk about Shinbi peaches, plums, and Eunho eating watermelon seeds, leading to a wordplay joke about swallowing “Noah-ssi”",
+    "summary": "They discuss Shinbi peaches, plums and Eunho eating watermelon seeds; Eunho jokes he swallowed Noah-ssi, playing on the Korean word ssi for both seed and an honorific",
     "keywords": [
      "Shinbi peach",
      "watermelon seed",
      "plum",
-     "Noah-ssi"
+     "Noah-ssi",
+     "ssi seed honorific"
     ],
     "queries": [
      "Eunho watermelon seed",
-     "Eunho Noah pun"
+     "Eunho Noah pun",
+     "Eunho swallowed Noah-ssi"
     ]
    },
    "tw": {
-    "summary": "聊起神秘水蜜桃、李子以及銀虎連西瓜籽都吃的習慣，還玩了「李子籽／諾亞氏」的雙關梗",
+    "summary": "聊到神秘水蜜桃、李子，還有銀虎連西瓜籽都吃；銀虎用韓文籽和敬稱同音的ssi開玩笑說把諾亞先生也吞下去了",
     "keywords": [
      "神秘水蜜桃",
      "西瓜籽",
      "李子",
-     "諾亞氏"
+     "諾亞氏",
+     "ssi 籽 敬稱"
     ],
     "queries": [
      "銀虎 西瓜籽口感",
-     "銀虎 吞掉諾亞氏"
+     "銀虎 吞掉諾亞氏",
+     "銀虎 吞掉諾亞先生"
     ]
    }
   },
@@ -782,7 +788,9 @@
      "ティンドン",
      "ハラミサンド",
      "アン・ソンジェ",
-     "カート"
+     "カート",
+     "10回 カート",
+     "アン・ソンジェ ハラミ"
     ],
     "queries": [
      "ウノ ハラミサンド",
@@ -795,7 +803,9 @@
      "ding-dong",
      "steak sandwich",
      "Chef Ahn",
-     "cart"
+     "cart",
+     "Ahn Sung-jae steak sandwich",
+     "cart ten times"
     ],
     "queries": [
      "Eunho steak sandwich",
@@ -808,7 +818,9 @@
      "叮咚",
      "橫膈膜肉三明治",
      "安成宰主廚",
-     "購物車"
+     "購物車",
+     "安成宰 三明治",
+     "購物車 10次"
     ],
     "queries": [
      "銀虎 橫膈膜肉三明治",

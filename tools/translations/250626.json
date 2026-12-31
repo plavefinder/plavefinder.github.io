@@ -23,8 +23,7 @@
     "keywords": [
      "clouds",
      "moving",
-     "banter",
-     "joke"
+     "banter"
     ],
     "queries": [
      "Yejun Noah clouds",
@@ -661,7 +660,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun’s Japanese pronunciation sounds like the Korean ointment Fucidin, so the members tease him about getting hurt",
+    "summary": "Yejun’s pronunciation of the Japanese word fushigi sounds like the Korean ointment Fucidin, so the members tease him about getting hurt",
     "keywords": [
      "Japanese",
      "pronunciation",
@@ -674,7 +673,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊的日文發音聽起來像韓國藥膏「Fucidin」，被成員們調侃是不是受傷了",
+    "summary": "藝俊把日文的fushigi（不可思議）唸得像韓國藥膏Fucidin，被成員調侃是不是受傷了",
     "keywords": [
      "日文",
      "發音",
@@ -1546,7 +1545,8 @@
      "スリッパ",
      "靴下",
      "足デコ男",
-     "280"
+     "280",
+     "balkkunam"
     ],
     "queries": [
      "イェジュン 足デコ男",
@@ -1558,7 +1558,9 @@
     "keywords": [
      "slippers",
      "socks",
-     "foot decor"
+     "foot decor",
+     "balkkunam",
+     "280"
     ],
     "queries": [
      "Yejun foot decor",
@@ -1571,7 +1573,8 @@
      "拖鞋",
      "襪子",
      "腳飾男",
-     "280"
+     "280",
+     "balkkunam"
     ],
     "queries": [
      "藝俊 腳飾男",
@@ -2257,12 +2260,13 @@
     "keywords": [
      "A to T Japan",
      "予告",
-     "マズイない",
-     "週間スケジュール"
+     "週間スケジュール",
+     "まずい",
+     "mazui eopda"
     ],
     "queries": [
      "PLAVE A to T Japan",
-     "ノア マズイない"
+     "ノア 日本語 暗記法"
     ]
    },
    "en": {
@@ -2271,11 +2275,13 @@
      "A to T Japan",
      "preview",
      "Japanese",
-     "weekly schedule"
+     "weekly schedule",
+     "mazui eopda"
     ],
     "queries": [
      "PLAVE A to T Japan",
-     "Noah Japanese"
+     "Noah Japanese",
+     "Noah Japanese mnemonic"
     ]
    },
    "tw": {
@@ -2283,12 +2289,14 @@
     "keywords": [
      "A to T Japan",
      "預告",
-     "沒有不好吃",
-     "週間行程表"
+     "週間行程表",
+     "不好吃",
+     "mazui eopda"
     ],
     "queries": [
      "PLAVE A to T Japan",
-     "諾亞 日文"
+     "諾亞 日文",
+     "諾亞 日文記憶法"
     ]
    }
   }

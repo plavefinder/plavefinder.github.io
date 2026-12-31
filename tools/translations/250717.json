@@ -1366,7 +1366,8 @@
      "応援歌",
      "チェ・ボング",
      "キアン84",
-     "気合を集めて"
+     "気合を集めて",
+     "キハプ モアソ キアン84"
     ],
     "queries": [
      "バンビ チェ・ボング 応援歌",
@@ -1379,7 +1380,9 @@
      "cheer song",
      "Chae Bonggu",
      "Kian84",
-     "gather spirit"
+     "gather spirit",
+     "gihap moaseo",
+     "Kian84 cheer"
     ],
     "queries": [
      "Bamby Chae Bonggu cheer",
@@ -1392,7 +1395,10 @@
      "應援歌",
      "蔡Bonggu",
      "旗安84",
-     "集氣"
+     "集氣",
+     "Chae Bonggu",
+     "gihap moaseo",
+     "旗安84 應援"
     ],
     "queries": [
      "斑比 蔡Bonggu 應援歌",
@@ -1404,12 +1410,13 @@
    "start": 4385,
    "ko": "1라운드 양손 드리블에서 은호 4초, 밤비 8초에 이어 하민이 11초로 1등을 한다",
    "ja": {
-    "summary": "1ラウンドの両手ドリブルでウノ4秒、バンビ8秒に続き、ハミンが11秒で1位になる",
+    "summary": "両手ドリブルの1ラウンドでウノ4秒、バンビ8秒、ハミン11秒を記録。ハミンは真剣すぎたと1秒引く冗談を言われるが1位になる",
     "keywords": [
      "バスケ",
      "両手ドリブル",
      "ドキュメンタリー",
-     "勝負欲"
+     "勝負欲",
+     "4秒 8秒 11秒"
     ],
     "queries": [
      "ハミン 両手ドリブル 1位",
@@ -1417,29 +1424,33 @@
     ]
    },
    "en": {
-    "summary": "In Round 1 two-hand dribbling, Eunho gets 4 seconds and Bamby gets 8, while Hamin wins with 11 seconds",
+    "summary": "In the two-handed dribbling round, Eunho lasts 4 seconds, Bamby 8 and Hamin 11. They joke about deducting a second for Hamin taking it too seriously, but he still wins",
     "keywords": [
      "basketball",
      "two-hand dribble",
      "serious mode",
-     "competitive"
+     "competitive",
+     "four eight eleven seconds"
     ],
     "queries": [
      "Hamin dribble win",
-     "Eunho 4 seconds"
+     "Eunho 4 seconds",
+     "Hamin dribble one second deduction"
     ]
    },
    "tw": {
-    "summary": "第一回合雙手運球中，銀虎4秒、斑比8秒，河玟以11秒奪得第一",
+    "summary": "雙手運球第一回合銀虎撐4秒、斑比8秒、河玟11秒；成員開玩笑說他太認真要扣1秒，但還是第一名",
     "keywords": [
      "籃球",
      "雙手運球",
      "認真模式",
-     "勝負欲"
+     "勝負欲",
+     "4秒 8秒 11秒"
     ],
     "queries": [
      "河玟 雙手運球 第一",
-     "銀虎 4秒"
+     "銀虎 4秒",
+     "河玟 運球 扣1秒"
     ]
    }
   },

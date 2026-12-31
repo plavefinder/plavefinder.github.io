@@ -224,7 +224,7 @@
    "start": 1048,
    "ko": "휴대폰 배터리 10% 떨어져도 충전 안 하는 멤버와 전기장판, 보조배터리 질문에 이미지 게임처럼 답한다",
    "ja": {
-    "summary": "スマホ残量10%でも充電しないメンバーや電気毛布、モバイルバッテリーの質問にイメージゲーム感覚で答える",
+    "summary": "スマホの電池残量が10%減っても充電しないメンバーや電気毛布、モバイルバッテリーの質問にイメージゲーム感覚で答える",
     "keywords": [
      "バッテリー",
      "電気毛布",
@@ -237,7 +237,7 @@
     ]
    },
    "en": {
-    "summary": "They answer questions on leaving phones at 10%, electric blankets, and power banks like an image game",
+    "summary": "They answer image-game questions about who won’t charge a phone after its battery drops by 10%, who uses an electric blanket, and who uses a power bank",
     "keywords": [
      "battery",
      "electric blanket",
@@ -250,7 +250,7 @@
     ]
    },
    "tw": {
-    "summary": "針對手機剩10%也不充電、電熱毯與行動電源等問題，成員們像玩形象遊戲一樣作答",
+    "summary": "成員像玩形象遊戲一樣回答手機電量掉了10%也不充電、電熱毯及行動電源等問題",
     "keywords": [
      "電量",
      "電熱毯",
@@ -876,16 +876,19 @@
     ]
    },
    "en": {
-    "summary": "Recapping last week’s Show & Prove, Noah slips up saying “wangjungwanjeon” and teases Bamby for missing the variety cue",
+    "summary": "Recapping last week’s Show & Prove Pikachu Volleyball broadcast, Noah says wangjungwanjeon instead of wangjungwangjeon (championship), then teases Bamby for missing the variety cue",
     "keywords": [
      "Show & Prove",
      "Pikachu Volleyball",
      "slip of tongue",
-     "tease"
+     "tease",
+     "wangjungwanjeon",
+     "wangjungwangjeon"
     ],
     "queries": [
      "Noah slip of tongue",
-     "Bamby variety cue"
+     "Bamby variety cue",
+     "Noah championship slip"
     ]
    },
    "tw": {
@@ -894,7 +897,8 @@
      "Show & Prove",
      "皮卡丘排球",
      "王中完全",
-     "口誤"
+     "口誤",
+     "wangjungwanjeon"
     ],
     "queries": [
      "諾亞 王中完全 口誤",

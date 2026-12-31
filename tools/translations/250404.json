@@ -318,8 +318,7 @@
     "keywords": [
      "internal vocal",
      "image training",
-     "vocal lesson",
-     "joke"
+     "vocal lesson"
     ],
     "queries": [
      "Hamin internal vocal",
@@ -513,12 +512,13 @@
    "start": 1141,
    "ko": "하민이 엠카운트다운 핑크베놈 공개일을 37일이라고 말실수하고 3월 27일 줄임말 유하밈이라고 우긴다",
    "ja": {
-    "summary": "ハミンがMカの『Pink Venom』公開日を37日と言い間違え、3月27日の略語「ユハミーム」だと言い張る",
+    "summary": "ハミンがM COUNTDOWNの「Pink Venom」公開日を37日と言い間違え、バンビが3月27日の略だと合わせると、新しく作ったミーム「ユハミーム」だと言い張る",
     "keywords": [
      "Pink Venom",
      "37日",
      "言い間違い",
-     "ユハミーム"
+     "ユハミーム",
+     "3月27日"
     ],
     "queries": [
      "ハミン 37日 言い間違い",
@@ -526,29 +526,34 @@
     ]
    },
    "en": {
-    "summary": "Hamin misspeaks the M Countdown “Pink Venom” release date as the 37th and insists it’s an abbreviation “Yuha-meme” for March 27",
+    "summary": "Hamin says the M Countdown “Pink Venom” video came out on the “37th”; when Bamby covers for him as short for March 27, he insists it’s a new meme, “Yuha-meme”",
     "keywords": [
      "Pink Venom",
      "37th",
      "slip of tongue",
-     "Yuha-meme"
+     "Yuha-meme",
+     "March 27"
     ],
     "queries": [
      "Hamin 37th mistake",
-     "Hamin Yuha-meme"
+     "Hamin Yuha-meme",
+     "Hamin 37th Yuha-meme"
     ]
    },
    "tw": {
-    "summary": "河玟口誤把M Countdown〈Pink Venom〉公開日說成37日，並硬拗是3月27日的縮寫「柳河迷」",
+    "summary": "河玟把M Countdown〈Pink Venom〉公開日口誤說成37日，斑比幫腔說是3月27日的縮寫，他便硬拗這是新創的迷因「Yuha-meme」",
     "keywords": [
      "Pink Venom",
      "37日",
      "口誤",
-     "柳河迷"
+     "柳河迷",
+     "3月27日",
+     "Yuha-meme"
     ],
     "queries": [
      "河玟 37日 口誤",
-     "河玟 柳河迷"
+     "河玟 柳河迷",
+     "河玟 37日迷因"
     ]
    }
   },

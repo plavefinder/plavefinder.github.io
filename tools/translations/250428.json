@@ -259,7 +259,8 @@
     "keywords": [
      "言い間違い",
      "四つ葉のクローバー",
-     "七つ葉"
+     "七つ葉",
+     "チルゴップイプ"
     ],
     "queries": [
      "バンビ 言い間違い",
@@ -267,11 +268,13 @@
     ]
    },
    "en": {
-    "summary": "When Bamby mispronounces “seven-leaf clover” in Korean, Eunho teases him that he can’t see straight",
+    "summary": "Bamby says chilgopip instead of ilgopip (seven leaves), prompting Eunho to tease him",
     "keywords": [
      "slip of tongue",
      "four-leaf clover",
-     "seven-leaf"
+     "seven-leaf",
+     "chilgopip",
+     "ilgopip"
     ],
     "queries": [
      "Bamby clover slip",
@@ -279,11 +282,13 @@
     ]
    },
    "tw": {
-    "summary": "斑比把七葉草口誤唸錯，被銀虎虧他是不是眼花了",
+    "summary": "斑比把韓文七片葉子ilgopip口誤唸成chilgopip，被銀虎虧他是不是眼花了",
     "keywords": [
      "口誤",
      "四葉草",
-     "七葉草"
+     "七葉草",
+     "chilgopip",
+     "ilgopip"
     ],
     "queries": [
      "斑比 七葉草口誤",
@@ -1749,7 +1754,8 @@
      "サプライズ登場",
      "クム・ジャンディ",
      "ムルマンディ",
-     "パクトンブック"
+     "パクトンブック",
+     "Bakdongbuk"
     ],
     "queries": [
      "イェジュン PL:RADIO サプライズ登場",
@@ -1762,7 +1768,8 @@
      "surprise visit",
      "Geum Jandi",
      "Mulmandi",
-     "Bakdongbook"
+     "Bakdongbook",
+     "Bakdongbuk"
     ],
     "queries": [
      "Yejun PL:RADIO surprise",
@@ -1775,7 +1782,9 @@
      "驚喜探班",
      "金絲草",
      "Mulmandi",
-     "朴東福"
+     "Bakdongbook",
+     "Bakdongbuk",
+     "Geum Jandi"
     ],
     "queries": [
      "藝俊 PL:RADIO 驚喜",

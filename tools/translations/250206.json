@@ -527,7 +527,8 @@
      "ハートチャレンジ",
      "TikTok",
      "倍速",
-     "振り付け"
+     "振り付け",
+     "2倍速 1.5倍速"
     ],
     "queries": [
      "バンビ ハートチャレンジ",
@@ -535,12 +536,13 @@
     ]
    },
    "en": {
-    "summary": "After demonstrating Bamby’s “Dash” heart challenge, they lock it in as a sped-up TikTok idea",
+    "summary": "After demonstrating Bamby’s Dash heart challenge, they settle on 2x and 1.5x speed versions for TikTok",
     "keywords": [
      "heart challenge",
      "TikTok",
      "sped up",
-     "choreography"
+     "choreography",
+     "Dash 2x 1.5x"
     ],
     "queries": [
      "Bamby heart challenge",
@@ -548,12 +550,13 @@
     ]
    },
    "tw": {
-    "summary": "示範斑比推的〈Dash〉愛心挑戰後，決定拍成2倍速的TikTok短片",
+    "summary": "示範斑比推的〈Dash〉愛心挑戰後，決定拍成2倍速和1.5倍速的TikTok短片",
     "keywords": [
      "愛心挑戰",
      "TikTok",
      "倍速",
-     "編舞"
+     "編舞",
+     "Dash 2倍速 1.5倍速"
     ],
     "queries": [
      "斑比 愛心挑戰",
@@ -613,7 +616,8 @@
      "レンチキュラー",
      "アルバム",
      "言い間違い",
-     "3D"
+     "3D",
+     "パラントゥーラー"
     ],
     "queries": [
      "ノア レンチキュラー 紹介",
@@ -626,7 +630,8 @@
      "lenticular",
      "album",
      "slip-up",
-     "3D"
+     "3D",
+     "paran-tular"
     ],
     "queries": [
      "Noah lenticular album",
@@ -639,7 +644,8 @@
      "光柵變圖",
      "專輯",
      "口誤",
-     "3D"
+     "3D",
+     "paran-tular"
     ],
     "queries": [
      "諾亞 光柵變圖 專輯",
@@ -785,7 +791,9 @@
      "発音",
      "英語",
      "トラウマ",
-     "録音"
+     "録音",
+     "Island",
+     "シェリー"
     ],
     "queries": [
      "ハミン 英語 発音",
@@ -798,7 +806,9 @@
      "pronunciation",
      "English",
      "struggle",
-     "recording"
+     "recording",
+     "Island",
+     "Sherry pronunciation"
     ],
     "queries": [
      "Hamin English struggle",
@@ -811,7 +821,9 @@
      "發音",
      "英文",
      "挫折",
-     "錄音"
+     "錄音",
+     "Island",
+     "Sherry 發音"
     ],
     "queries": [
      "河玟 英文 發音",

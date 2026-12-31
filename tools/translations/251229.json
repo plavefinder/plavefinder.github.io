@@ -163,7 +163,9 @@
      "movie abbreviation",
      "OST",
      "quiz",
-     "admit"
+     "admit",
+     "Oseisa",
+     "Even If This Love Disappears from the World Tonight"
     ],
     "queries": [
      "Hamin Noah movie quiz",
@@ -206,7 +208,9 @@
      "movie OST",
      "recording",
      "ASMR vocals",
-     "accident"
+     "accident",
+     "Oseisa",
+     "Even If This Love Disappears from the World Tonight"
     ],
     "queries": [
      "Yejun OST recording",
@@ -219,7 +223,9 @@
      "電影OST",
      "錄音",
      "ASMR唱法",
-     "碰巧"
+     "碰巧",
+     "Oseisa",
+     "今夜，就算這份愛戀從世界上消失"
     ],
     "queries": [
      "藝俊 OST 錄音",
@@ -249,7 +255,8 @@
      "Secret Santa",
      "gift",
      "lamb skewer machine",
-     "jade mat"
+     "jade mat",
+     "Manitto"
     ],
     "queries": [
      "Eunho jade mat mistake",
@@ -292,7 +299,8 @@
      "Secret Santa",
      "tree",
      "cleaning",
-     "cloth aesthetic"
+     "cloth aesthetic",
+     "Manitto"
     ],
     "queries": [
      "Bamby Christmas tree",
@@ -473,8 +481,7 @@
     "keywords": [
      "sagging",
      "ribs",
-     "Eunho fashion",
-     "joke"
+     "Eunho fashion"
     ],
     "queries": [
      "Hamin sagging opposite",
@@ -805,7 +812,8 @@
      "健康な植物",
      "滑舌",
      "発音",
-     "収録秘話"
+     "収録秘話",
+     "健康な植物 4回"
     ],
     "queries": [
      "バンビ 健康な植物",
@@ -822,7 +830,8 @@
     ],
     "queries": [
      "Bamby healthy plant",
-     "Yejun acting"
+     "Yejun acting",
+     "Bamby healthy plant four takes"
     ]
    },
    "tw": {
@@ -835,7 +844,8 @@
     ],
     "queries": [
      "斑比 健康的植物",
-     "藝俊 演技"
+     "藝俊 演技",
+     "斑比 健康的植物 四次錄音"
     ]
    }
   },
@@ -1350,12 +1360,14 @@
    "start": 3840,
    "ko": "노아의 뇌 구조 공개 중 은호가 문회라는 오타를 발견하고 글로도 발음이 휘고 샌다고 놀린다",
    "ja": {
-    "summary": "ノアの脳内メーカーで「ムネ」という誤字をウノが見つけ、文章でも発音が滑って漏れているとからかう",
+    "summary": "ノアの脳内図でウノが「ムヌェ（munhoe）」という誤字を発見し、文字でも発音が崩れるとからかい、ハミンはタコの刺身の略かと冗談を言う",
     "keywords": [
      "ノア脳内メーカー",
      "ムネ",
      "誤字",
-     "発音"
+     "発音",
+     "munhoe",
+     "タコの刺身"
     ],
     "queries": [
      "ノア ムネ 誤字",
@@ -1363,11 +1375,13 @@
     ]
    },
    "en": {
-    "summary": "Eunho spots a typo in Noah’s brain map and teases him that his pronunciation even slips and leaks in writing",
+    "summary": "Eunho spots the typo munhoe in Noah’s brain map and teases him that his pronunciation even slips in writing; Hamin jokes that it might be short for octopus sashimi",
     "keywords": [
      "Noah brain map",
      "typo",
-     "pronunciation"
+     "pronunciation",
+     "munhoe",
+     "octopus sashimi typo"
     ],
     "queries": [
      "Noah typo brain map",
@@ -1375,11 +1389,13 @@
     ]
    },
    "tw": {
-    "summary": "銀虎在諾亞的腦內構造裡抓到錯字，調侃諾亞連寫字都會「大舌頭」漏風",
+    "summary": "銀虎在諾亞的腦內圖發現錯字munhoe，虧他寫字也會口齒不清，河玟還開玩笑問是不是章魚生魚片的縮寫",
     "keywords": [
      "諾亞腦內構造",
      "錯字",
-     "發音"
+     "發音",
+     "munhoe",
+     "章魚生魚片 錯字"
     ],
     "queries": [
      "諾亞 錯字 腦內構造",

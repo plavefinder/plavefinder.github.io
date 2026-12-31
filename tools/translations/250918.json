@@ -350,40 +350,37 @@
    "ja": {
     "summary": "ノアがメンバーの家のベッドに全部寝てみた結果、ウノのが最高でハミンのベッドでは酔ったと話す",
     "keywords": [
-     "ノア",
-     "ウノ",
-     "ハミン",
      "ベッド"
     ],
     "queries": [
      "ノア ウノ ベッド 雲",
-     "ノア ハミン ベッド 酔った"
+     "ノア ハミン ベッド 酔った",
+     "ウノ 雲のようなベッド",
+     "ハミン ベッド 酔う"
     ]
    },
    "en": {
     "summary": "Noah says after trying every member’s bed, Eunho’s feels like a cloud while Hamin’s made him seasick",
     "keywords": [
-     "Noah",
-     "Eunho",
-     "Hamin",
      "bed"
     ],
     "queries": [
      "Noah Eunho cloud bed",
-     "Noah Hamin seasick"
+     "Noah Hamin seasick",
+     "Eunho cloud bed",
+     "Hamin bed motion sickness"
     ]
    },
    "tw": {
     "summary": "諾亞說睡遍成員家的床後，覺得銀虎的床像雲一樣最棒，睡河玟的床卻暈床了",
     "keywords": [
-     "諾亞",
-     "銀虎",
-     "河玟",
      "床"
     ],
     "queries": [
      "諾亞 銀虎 床 雲朵",
-     "諾亞 河玟 暈床"
+     "諾亞 河玟 暈床",
+     "銀虎 雲朵床",
+     "河玟 床 暈"
     ]
    }
   },
@@ -627,40 +624,37 @@
    "ja": {
     "summary": "ハミンは10時間の睡眠ソングを流して寝る必要があり、イェジュンとノアは静かでないと寝られないと話す",
     "keywords": [
-     "ハミン",
-     "イェジュン",
-     "ノア",
      "睡眠ソング"
     ],
     "queries": [
      "ハミン 睡眠ソング",
-     "ノア 褒め監獄"
+     "ノア 褒め監獄",
+     "ハミン 10時間 睡眠音楽",
+     "イェジュン ノア 静か"
     ]
    },
    "en": {
     "summary": "Hamin needs 10-hour sleep music to fall asleep, whereas Yejun and Noah need complete silence",
     "keywords": [
-     "Hamin",
-     "Yejun",
-     "Noah",
      "sleep music"
     ],
     "queries": [
      "Hamin sleep music",
-     "Noah praise prison"
+     "Noah praise prison",
+     "Hamin 10-hour sleep music",
+     "Yejun Noah sleep in silence"
     ]
    },
    "tw": {
     "summary": "河玟說要放10小時的助眠音樂才睡得著，藝俊和諾亞則要安靜才能睡",
     "keywords": [
-     "河玟",
-     "藝俊",
-     "諾亞",
      "助眠音樂"
     ],
     "queries": [
      "河玟 助眠音樂",
-     "諾亞 稱讚監獄"
+     "諾亞 稱讚監獄",
+     "河玟 10小時助眠音樂",
+     "藝俊 諾亞 安靜睡覺"
     ]
    }
   },
@@ -668,42 +662,36 @@
    "start": 1593,
    "ko": "밤비가 침대에 혼자 누워야 잘 잔다고 하자 노아가 하민과 같이 잤던 일을 꺼낸다",
    "ja": {
-    "summary": "バンビがベッドに1人で寝ないと眠れないと言うと、ノアがハミンと一緒に寝た時の話を持ち出す",
+    "summary": "バンビがベッドに1人で寝ないと眠れないと言うと、ノアが以前バンビとハミンが同じベッドに横になったことを持ち出す",
     "keywords": [
-     "バンビ",
-     "ノア",
-     "ハミン",
      "睡眠"
     ],
     "queries": [
      "バンビ 1人で寝る",
-     "バンビ 王子様"
+     "バンビ 王子様",
+     "バンビ ハミン 一緒に寝る"
     ]
    },
    "en": {
-    "summary": "When Bamby says he can only sleep alone in a bed, Noah brings up the time he slept next to Hamin",
+    "summary": "When Bamby says he can only sleep alone in a bed, Noah brings up a time Bamby and Hamin lay in the same bed",
     "keywords": [
-     "Bamby",
-     "Noah",
-     "Hamin",
      "sleep"
     ],
     "queries": [
      "Bamby sleep alone",
-     "Bamby prince"
+     "Bamby prince",
+     "Bamby Hamin sharing a bed"
     ]
    },
    "tw": {
-    "summary": "斑比說自己一定要一個人睡床才睡得著，諾亞便提起他之前跟河玟一起睡的事",
+    "summary": "斑比說自己一定要獨自在床上才能睡著，諾亞便提到以前斑比和河玟曾躺在同一張床的事",
     "keywords": [
-     "斑比",
-     "諾亞",
-     "河玟",
      "睡覺"
     ],
     "queries": [
      "斑比 一個人睡",
-     "斑比 王子"
+     "斑比 王子",
+     "斑比 河玟 同床"
     ]
    }
   },
@@ -713,40 +701,34 @@
    "ja": {
     "summary": "ハミンがイェジュンのいびきは途中で息が止まりそうで、生死確認をしていると話す",
     "keywords": [
-     "ハミン",
-     "イェジュン",
-     "ノア",
      "いびき"
     ],
     "queries": [
      "ハミン イェジュン いびき",
-     "イェジュン 生死確認"
+     "イェジュン 生死確認",
+     "ハミン イェジュン 息"
     ]
    },
    "en": {
     "summary": "Hamin jokes that Yejun’s snoring pauses like he stops breathing, so he checks to make sure he’s alive",
     "keywords": [
-     "Hamin",
-     "Yejun",
-     "Noah",
      "snoring"
     ],
     "queries": [
      "Hamin Yejun snoring",
-     "Yejun alive check"
+     "Yejun alive check",
+     "Hamin checks Yejun breathing"
     ]
    },
    "tw": {
     "summary": "河玟說藝俊打呼會突然沒聲音像斷氣一樣，讓他忍不住要確認生死",
     "keywords": [
-     "河玟",
-     "藝俊",
-     "諾亞",
      "打呼"
     ],
     "queries": [
      "河玟 藝俊 打呼",
-     "藝俊 確認生死"
+     "藝俊 確認生死",
+     "河玟 確認藝俊 呼吸"
     ]
    }
   },
@@ -942,42 +924,42 @@
    "start": 2221,
    "ko": "은호가 하민 집에서 해장으로 콩국수를 시켰다가 소금이 없어 못 먹은 노아 일화를 말한다",
    "ja": {
-    "summary": "ウノがハミンの家で酔い覚ましにコングクスを頼んだのに、塩がなくて食べられなかったノアの逸話を話す",
+    "summary": "ウノがハミンの家で酔い覚ましにコングクスを頼んだノアが塩がなくて食べられなかった話をすると、ハミンは塩はあったがノアが食べなかったと反論する",
     "keywords": [
-     "ウノ",
-     "ノア",
-     "ハミン",
-     "コングクス"
+     "コングクス",
+     "ピンクソルト",
+     "味塩"
     ],
     "queries": [
      "ノア コングクス 塩",
-     "ハミン ピンクソルト"
+     "ハミン ピンクソルト",
+     "ウノ ハミン コングクス"
     ]
    },
    "en": {
-    "summary": "Eunho tells the story of Noah ordering kongguksu for a hangover at Hamin’s house and refusing to eat without salt",
+    "summary": "Eunho recalls Noah ordering kongguksu at Hamin’s house for a hangover and refusing it over the lack of salt; Hamin says he did have salt but Noah didn’t want that kind",
     "keywords": [
-     "Eunho",
-     "Noah",
-     "Hamin",
-     "kongguksu"
+     "kongguksu",
+     "pink salt",
+     "seasoned salt"
     ],
     "queries": [
      "Noah kongguksu salt",
-     "Hamin pink salt"
+     "Hamin pink salt",
+     "Eunho Noah Hamin kongguksu"
     ]
    },
    "tw": {
-    "summary": "銀虎講起諾亞在河玟家點了豆漿麵解酒，卻因為沒有鹽而拒吃的往事",
+    "summary": "銀虎回憶諾亞在河玟家點豆漿麵解酒，卻因為沒有鹽而不吃；河玟反駁說家裡其實有鹽，只是諾亞不想用那種鹽",
     "keywords": [
-     "銀虎",
-     "諾亞",
-     "河玟",
-     "豆漿麵"
+     "豆漿麵",
+     "玫瑰鹽",
+     "調味鹽"
     ],
     "queries": [
      "諾亞 豆漿麵 鹽",
-     "河玟 玫瑰鹽"
+     "河玟 玫瑰鹽",
+     "銀虎 諾亞 河玟 豆漿麵"
     ]
    }
   },
@@ -1179,7 +1161,8 @@
     ],
     "queries": [
      "ウノ サナギ",
-     "バンビ 父 サナギ"
+     "バンビ 父 サナギ",
+     "ウノ サナギ 正体"
     ]
    },
    "en": {
@@ -1192,7 +1175,8 @@
     ],
     "queries": [
      "Eunho silkworm pupae",
-     "Bamby dad pupae"
+     "Bamby dad pupae",
+     "Eunho silkworm pupae identity"
     ]
    },
    "tw": {
@@ -1205,7 +1189,8 @@
     ],
     "queries": [
      "銀虎 蠶蛹",
-     "斑比 爸爸 蠶蛹"
+     "斑比 爸爸 蠶蛹",
+     "銀虎 蠶蛹 真面目"
     ]
    }
   },
@@ -1215,40 +1200,34 @@
    "ja": {
     "summary": "ノアが真冬に警備員のおじさんが鼻水を弾丸のように飛ばすのを見てカルチャーショックを受けたと話す",
     "keywords": [
-     "ノア",
-     "ウノ",
-     "ハミン",
      "警備員"
     ],
     "queries": [
      "ノア 警備員 鼻水",
-     "ハミン スパイダーマン"
+     "ハミン スパイダーマン",
+     "ノア 冬 警備員 鼻水"
     ]
    },
    "en": {
     "summary": "Noah shares he got culture shock watching a security guard launch snot like bullets in midwinter",
     "keywords": [
-     "Noah",
-     "Eunho",
-     "Hamin",
      "security guard"
     ],
     "queries": [
      "Noah security guard snot",
-     "Hamin Spider-Man"
+     "Hamin Spider-Man",
+     "Noah winter security guard snot"
     ]
    },
    "tw": {
     "summary": "諾亞說大冬天看到警衛伯伯把鼻涕像子彈一樣噴射出去，讓他受到極大文化衝擊",
     "keywords": [
-     "諾亞",
-     "銀虎",
-     "河玟",
      "警衛伯伯"
     ],
     "queries": [
      "諾亞 警衛 鼻涕",
-     "河玟 蜘蛛人"
+     "河玟 蜘蛛人",
+     "諾亞 冬天 警衛 鼻涕"
     ]
    }
   },
@@ -1375,40 +1354,34 @@
    "ja": {
     "summary": "ウノとハミンがお互いに難しい英語歌詞の問題と「Hide and Seek」を逆再生で出し合う",
     "keywords": [
-     "ウノ",
-     "ハミン",
-     "ノア",
      "逆再生"
     ],
     "queries": [
      "ウノ 逆再生 問題",
-     "ハミン Hide and Seek 逆再生"
+     "ハミン Hide and Seek 逆再生",
+     "ウノ ハミン 逆再生"
     ]
    },
    "en": {
     "summary": "Eunho and Hamin challenge each other with tricky English lyrics and “Hide and Seek” in reverse audio",
     "keywords": [
-     "Eunho",
-     "Hamin",
-     "Noah",
      "reverse audio"
     ],
     "queries": [
      "Eunho reverse quiz",
-     "Hamin Hide and Seek reverse"
+     "Hamin Hide and Seek reverse",
+     "Eunho Hamin reverse audio"
     ]
    },
    "tw": {
     "summary": "銀虎和河玟互相出很難的英文歌詞和《Hide and Seek》來玩倒播挑戰",
     "keywords": [
-     "銀虎",
-     "河玟",
-     "諾亞",
      "倒播"
     ],
     "queries": [
      "銀虎 倒播 題目",
-     "河玟 捉迷藏 倒播"
+     "河玟 捉迷藏 倒播",
+     "銀虎 河玟 倒播"
     ]
    }
   },
@@ -1498,9 +1471,6 @@
    "ja": {
     "summary": "メンバーたちのリクエストでノアが「ノラはただ可愛く生まれただけなのに」の逆再生に挑戦する",
     "keywords": [
-     "ノア",
-     "ウノ",
-     "バンビ",
      "ノラ"
     ],
     "queries": [
@@ -1511,22 +1481,17 @@
    "en": {
     "summary": "At the members’ request, Noah attempts his viral cute line “Nora was just born pretty” in reverse audio",
     "keywords": [
-     "Noah",
-     "Eunho",
-     "Bamby",
      "Nora"
     ],
     "queries": [
      "Noah Nora reverse",
-     "Noah impression"
+     "Noah impression",
+     "Noah Nora born pretty reverse"
     ]
    },
    "tw": {
     "summary": "應成員們要求，諾亞挑戰「諾拉只是天生漂亮而已」這句台詞的倒播",
     "keywords": [
-     "諾亞",
-     "銀虎",
-     "斑比",
      "諾拉"
     ],
     "queries": [
@@ -1584,40 +1549,34 @@
    "ja": {
     "summary": "バンビが「パパがチキンを買ってきた」の逆再生をうまくこなし、最後に「PLLI愛してる」で締めくくる",
     "keywords": [
-     "バンビ",
-     "ハミン",
-     "ノア",
      "逆再生"
     ],
     "queries": [
      "バンビ パパがチキン",
-     "PLAVE PLLI 愛してる"
+     "PLAVE PLLI 愛してる",
+     "バンビ パパ チキン 逆再生"
     ]
    },
    "en": {
     "summary": "Bamby nails “Dad bought fried chicken” in reverse audio, and they finish the game with “I love you, PLLI”",
     "keywords": [
-     "Bamby",
-     "Hamin",
-     "Noah",
      "reverse audio"
     ],
     "queries": [
      "Bamby fried chicken reverse",
-     "PLAVE love you PLLI"
+     "PLAVE love you PLLI",
+     "Bamby dad fried chicken reverse"
     ]
    },
    "tw": {
     "summary": "斑比成功挑戰「爸爸買炸雞回來了」的倒播，最後以「PLLI我愛你」作結",
     "keywords": [
-     "斑比",
-     "河玟",
-     "諾亞",
      "倒播"
     ],
     "queries": [
      "斑比 爸爸買炸雞",
-     "PLAVE PLLI我愛你"
+     "PLAVE PLLI我愛你",
+     "斑比 爸爸 炸雞 倒播"
     ]
    }
   },
@@ -2079,40 +2038,36 @@
    "ja": {
     "summary": "記憶力ステージでノアが何度も忘れてしまい、メンバーたちに「金魚ズ」とからかわれる",
     "keywords": [
-     "ノア",
-     "ハミン",
-     "ウノ",
      "金魚ズ"
     ],
     "queries": [
      "ノア 金魚ズ",
-     "ハミン 間違えたことない"
+     "ハミン 間違えたことない",
+     "ノア 記憶力 金魚"
     ]
    },
    "en": {
     "summary": "During a memory stage, Noah keeps forgetting his spot and gets teased as the “goldfish line”",
     "keywords": [
-     "Noah",
-     "Hamin",
-     "Eunho",
-     "goldfish"
+     "goldfish",
+     "Geumbungeoz"
     ],
     "queries": [
      "Noah goldfish",
-     "Hamin never wrong"
+     "Hamin never wrong",
+     "Noah memory goldfish"
     ]
    },
    "tw": {
     "summary": "在記憶力關卡中諾亞一直忘記位置，被成員們調侃是「金魚組」",
     "keywords": [
-     "諾亞",
-     "河玟",
-     "銀虎",
-     "金魚組"
+     "金魚組",
+     "Geumbungeoz"
     ],
     "queries": [
      "諾亞 金魚組",
-     "河玟 沒錯過"
+     "河玟 沒錯過",
+     "諾亞 記憶力 金魚"
     ]
    }
   },

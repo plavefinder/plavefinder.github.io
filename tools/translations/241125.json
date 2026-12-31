@@ -138,7 +138,6 @@
     "summary": "ウノが夜11時に起きたあと徹夜して昼にまた寝たと話し、ノアも朝に寝ると明かす",
     "keywords": [
      "徹夜",
-     "ノア",
      "睡眠パターン",
      "昼寝"
     ],
@@ -151,7 +150,6 @@
     "summary": "Eunho shares he woke up at 11 p.m., pulled an all-nighter, and slept at noon, adding that Noah sleeps in the morning too",
     "keywords": [
      "all-nighter",
-     "Noah",
      "sleep pattern",
      "nap"
     ],
@@ -164,7 +162,6 @@
     "summary": "銀虎說晚上11點起床後熬夜到中午才又睡，並說諾亞也都是早上睡覺",
     "keywords": [
      "熬夜",
-     "諾亞",
      "睡眠作息",
      "午睡"
     ],
@@ -395,7 +392,6 @@
    "ja": {
     "summary": "バンビがイェジュンの「バーガー食べに来たのか」という言葉に触れ、今日イェジュンに少し会ったと話す",
     "keywords": [
-     "イェジュン",
      "バーガー",
      "Weverse",
      "目撃談"
@@ -408,7 +404,6 @@
    "en": {
     "summary": "Bamby brings up Yejun asking on Weverse if they came to eat burgers and says he saw Yejun briefly today",
     "keywords": [
-     "Yejun",
      "burger",
      "Weverse",
      "sighting"
@@ -421,7 +416,6 @@
    "tw": {
     "summary": "斑比提到藝俊問他們是不是來吃漢堡，並說今天有稍微見到藝俊",
     "keywords": [
-     "藝俊",
      "漢堡",
      "Weverse",
      "目擊"
@@ -782,8 +776,6 @@
     "summary": "イェジュン、ノア、バンビの兄ラインがバーガー好きだとし、大人の味覚だとバンビが主張する",
     "keywords": [
      "兄ライン",
-     "イェジュン",
-     "ノア",
      "大人の味覚"
     ],
     "queries": [
@@ -795,8 +787,6 @@
     "summary": "Bamby claims that because Yejun, Noah, and Bamby like burgers, the hyung line has mature taste buds",
     "keywords": [
      "hyung line",
-     "Yejun",
-     "Noah",
      "mature taste"
     ],
     "queries": [
@@ -808,8 +798,6 @@
     "summary": "斑比說藝俊、諾亞、斑比這組哥哥line都喜歡漢堡，證明是大人口味",
     "keywords": [
      "哥哥line",
-     "藝俊",
-     "諾亞",
      "大人口味"
     ],
     "queries": [
@@ -869,8 +857,7 @@
     "keywords": [
      "ダンスライン",
      "Gentoチャレンジ",
-     "角度",
-     "ハミン"
+     "角度"
     ],
     "queries": [
      "ウノ バンビ ダンスライン",
@@ -882,8 +869,7 @@
     "keywords": [
      "dance line",
      "Gento challenge",
-     "angle",
-     "Hamin"
+     "angle"
     ],
     "queries": [
      "Eunho Bamby dance angle",
@@ -895,8 +881,7 @@
     "keywords": [
      "舞線",
      "Gento挑戰",
-     "角度",
-     "河玟"
+     "角度"
     ],
     "queries": [
      "銀虎 斑比 舞線",
@@ -1731,8 +1716,6 @@
     "summary": "最後の便りでマッテョンズより愛嬌がマイルドだったと言われ、イェジュンとノアの配信を見ると話す",
     "keywords": [
      "マッテョンズ",
-     "イェジュン",
-     "ノア",
      "愛嬌"
     ],
     "queries": [
@@ -1744,8 +1727,6 @@
     "summary": "Hearing their aegyo was milder than the hyung line’s in the final letter, they say they must watch Yejun and Noah’s broadcast",
     "keywords": [
      "hyung line",
-     "Yejun",
-     "Noah",
      "aegyo"
     ],
     "queries": [
@@ -1757,8 +1738,6 @@
     "summary": "在最後一封來信中被說撒嬌比大哥line溫和，兩人表示一定要去補看藝俊和諾亞的節目",
     "keywords": [
      "大哥line",
-     "藝俊",
-     "諾亞",
      "撒嬌"
     ],
     "queries": [

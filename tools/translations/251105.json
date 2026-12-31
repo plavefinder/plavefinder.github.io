@@ -1381,7 +1381,9 @@
      "言い間違い",
      "加入申請書",
      "シュインイル",
-     "バンビ語"
+     "バンビ語",
+     "gaipsisseoseo",
+     "shwingil"
     ],
     "queries": [
      "バンビ 加入申請書 言い間違い",
@@ -1394,7 +1396,9 @@
      "slip of tongue",
      "application form",
      "slurred birthday",
-     "Bamby language"
+     "Bamby language",
+     "gaipsisseoseo",
+     "shwingil"
     ],
     "queries": [
      "Bamby application form mistake",
@@ -1407,7 +1411,9 @@
      "口誤",
      "入會申請書",
      "生日快樂",
-     "斑比語"
+     "斑比語",
+     "gaipsisseoseo",
+     "shwingil"
     ],
     "queries": [
      "斑比 入會申請書 口誤",
@@ -1596,7 +1602,8 @@
      "大学カジョジェ",
      "言い間違い",
      "口説き文句",
-     "先輩感"
+     "先輩感",
+     "daehak gajoje"
     ],
     "queries": [
      "ノア 大学カジョジェ",
@@ -1604,12 +1611,13 @@
     ]
    },
    "en": {
-    "summary": "Noah mispronounces “University Song Festival,” while Yejun flirts with a freshman who says they have a fever",
+    "summary": "Noah accidentally calls the University Song Festival daehak gajoje instead of daehak gayoje; Yejun flirts with a freshman who says they have a fever",
     "keywords": [
      "University Song Festival",
      "slip of tongue",
      "flirting",
-     "senior vibe"
+     "senior vibe",
+     "daehak gajoje"
     ],
     "queries": [
      "Noah song festival mistake",
@@ -1617,12 +1625,13 @@
     ]
    },
    "tw": {
-    "summary": "諾亞把大學歌謠祭口誤說錯，藝俊則對說發燒的新生說出撩人的學長台詞",
+    "summary": "諾亞把大學歌謠祭daehak gayoje口誤說成daehak gajoje，藝俊則對說發燒的新生說出撩人的學長台詞",
     "keywords": [
      "大學歌謠祭",
      "口誤",
      "撩粉",
-     "學長感"
+     "學長感",
+     "daehak gajoje"
     ],
     "queries": [
      "諾亞 大學歌謠祭 口誤",
@@ -1768,7 +1777,8 @@
      "シュインイプセン",
      "発音ミス",
      "コメント",
-     "掛け合い"
+     "掛け合い",
+     "shwinipsaeng"
     ],
     "queries": [
      "ノア シュインイプセン",
@@ -1781,7 +1791,8 @@
      "slurred freshman",
      "pronunciation error",
      "comment",
-     "banter"
+     "banter",
+     "shwinipsaeng"
     ],
     "queries": [
      "Noah slurred freshman",
@@ -1794,7 +1805,8 @@
      "新生",
      "發音口誤",
      "留言",
-     "拌嘴"
+     "拌嘴",
+     "shwinipsaeng"
     ],
     "queries": [
      "諾亞 新生 發音",
@@ -2006,7 +2018,8 @@
      "蔡Bonggu",
      "PLV物產",
      "Young Forty-Three",
-     "情境劇"
+     "情境劇",
+     "Chae Bonggu"
     ],
     "queries": [
      "斑比 蔡Bonggu代表",

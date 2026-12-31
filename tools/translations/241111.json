@@ -64,7 +64,6 @@
    "en": {
     "summary": "Told his gaze at the chat looked sultry during the song, Yejun playfully reenacts his cheeky, teasing face",
     "keywords": [
-     "chat",
      "expression",
      "cheeky face",
      "eye contact"
@@ -307,12 +306,15 @@
    "start": 905,
    "ko": "감 말리라는 아버지 말씀을 간바레로 오해한 사연에 노아가 외할머니의 사투리를 따라 한다",
    "ja": {
-    "summary": "「柿を干せ」という父の言葉を「頑張れ」と勘違いした便りに、ノアが母方の祖母の方言を真似る",
+    "summary": "干し柿を見ておけという父の言葉を「頑張れ」と勘違いした便りに、ノアが「カム・バレイ！」と言ったはずだと方言を真似る",
     "keywords": [
      "方言",
      "頑張れ",
      "早く",
-     "祖母"
+     "祖母",
+     "カムバレ",
+     "サゲサゲ",
+     "干し柿"
     ],
     "queries": [
      "ノア 方言",
@@ -320,12 +322,15 @@
     ]
    },
    "en": {
-    "summary": "Reading a story mishearing a dialect phrase for drying persimmons as “ganbare,” Noah mimics his grandmother’s dialect",
+    "summary": "In a story where a dad’s request to check the dried persimmons was misheard as “ganbare,” Noah says it must have been “gam baraei!” and mimics the dialect",
     "keywords": [
      "dialect",
      "ganbare",
      "hurry up",
-     "grandmother"
+     "grandmother",
+     "gambare",
+     "ssagessagae",
+     "dried persimmons"
     ],
     "queries": [
      "Noah dialect",
@@ -333,12 +338,15 @@
     ]
    },
    "tw": {
-    "summary": "聽到把父親叫他「看柿子乾了沒」誤聽成日文「Ganbare（加油）」的來信，諾亞模仿起外婆的方言",
+    "summary": "來信提到爸爸要家人看看柿餅，卻被誤聽成日文「加油（ganbare）」，諾亞說應該是「gam baraei！」並模仿起方言",
     "keywords": [
      "方言",
      "加油",
      "快點",
-     "外婆"
+     "外婆",
+     "gambare",
+     "ssagessagae",
+     "柿餅"
     ],
     "queries": [
      "諾亞 方言",
@@ -1163,7 +1171,6 @@
    "ja": {
     "summary": "イェジュンとノアは自分たちの犠牲でバンビからデータが蓄積されたと言い、バンビのゼロツーは自爆だと話す",
     "keywords": [
-     "バンビ",
      "ゼロツー",
      "トゥワーク",
      "恩恵者"
@@ -1176,7 +1183,6 @@
    "en": {
     "summary": "Yejun and Noah say their sacrifices built data starting from Bamby, calling Bamby’s Zero Two dance a self-inflicted move",
     "keywords": [
-     "Bamby",
      "Zero Two",
      "twerking",
      "beneficiary"
@@ -1189,7 +1195,6 @@
    "tw": {
     "summary": "藝俊和諾亞說因為他們兩個的犧牲，斑比開始才累積了經驗數據，並吐槽斑比跳Zero Two是自爆",
     "keywords": [
-     "斑比",
      "Zero Two",
      "抖臀舞",
      "受惠者"
@@ -1292,7 +1297,6 @@
    "ja": {
     "summary": "配信画面の調子がおかしくなると、メンバーたちはハミンに猫たちを放すよう呼びかける",
     "keywords": [
-     "ハミン",
      "猫",
      "Caligo",
      "褒め監獄"
@@ -1305,7 +1309,6 @@
    "en": {
     "summary": "When the stream screen glitches, the members call out to Hamin to let the cats loose",
     "keywords": [
-     "Hamin",
      "cats",
      "Caligo",
      "praise prison"
@@ -1318,7 +1321,6 @@
    "tw": {
     "summary": "直播畫面出現異常時，成員們呼叫河玟把貓咪們放出來",
     "keywords": [
-     "河玟",
      "貓咪",
      "Caligo",
      "稱讚監獄"
@@ -1509,7 +1511,6 @@
     "keywords": [
      "初対面",
      "連絡漏れ",
-     "ウノ",
      "合流秘話"
     ],
     "queries": [
@@ -1522,7 +1523,6 @@
     "keywords": [
      "first meeting",
      "missed call",
-     "Eunho",
      "joining story"
     ],
     "queries": [
@@ -1535,7 +1535,6 @@
     "keywords": [
      "初次見面",
      "漏聯絡",
-     "銀虎",
      "加入幕後"
     ],
     "queries": [
@@ -1637,7 +1636,6 @@
     "summary": "作曲ズのイェジュン、ノア、ウノはそれぞれ違う宇宙人のようで、3人集まらないと理想の音楽ができないと話す",
     "keywords": [
      "作曲ズ",
-     "ウノ",
      "宇宙人",
      "音楽作業"
     ],
@@ -1650,7 +1648,6 @@
     "summary": "Composer line Yejun, Noah, and Eunho feel like different aliens, saying all three are needed to make the music they want",
     "keywords": [
      "composer line",
-     "Eunho",
      "alien",
      "music making"
     ],
@@ -1663,7 +1660,6 @@
     "summary": "作曲組的藝俊、諾亞、銀虎說彼此像是不同的外星人，必須三個人一起才能做出想要的音樂",
     "keywords": [
      "作曲組",
-     "銀虎",
      "外星人",
      "音樂製作"
     ],

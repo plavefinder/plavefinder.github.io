@@ -536,8 +536,7 @@
     "keywords": [
      "Nani ga suki",
      "choco mint",
-     "yorimo Hamini",
-     "joke"
+     "yorimo Hamini"
     ],
     "queries": [
      "Bamby Nani ga suki",
@@ -774,12 +773,13 @@
    "start": 2785,
    "ko": "밤비가 하민의 오빠 지수를 입 열면 20%, 소신 발언은 0%라고 하다가 끝까지 밀고 나가자고 한다",
    "ja": {
-    "summary": "バンビがハミンの「お兄ちゃん指数」は口を開くと20%、本音では0%だと言いつつ最後まで貫こうと話す",
+    "summary": "バンビがハミンのお兄ちゃん指数は黙っていると100%、口を開くと20%、本音では0%だと評し、最後まで貫こうと話す",
     "keywords": [
      "お兄ちゃん指数",
      "目指す姿",
      "本音",
-     "マンネ"
+     "マンネ",
+     "100% 20% 0%"
     ],
     "queries": [
      "バンビ ハミン お兄ちゃん指数",
@@ -787,7 +787,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby says Hamin’s “oppa index” is 0% honestly, though he encourages him to keep pushing the concept to the end",
+    "summary": "Bamby rates Hamin’s oppa index at 100% when silent, 20% when he speaks, and 0% as his honest assessment, then encourages him to keep it up",
     "keywords": [
      "oppa index",
      "vibe",
@@ -796,11 +796,12 @@
     ],
     "queries": [
      "Bamby Hamin oppa index",
-     "Hamin failed oppa"
+     "Hamin failed oppa",
+     "Hamin oppa 100% 20% 0%"
     ]
    },
    "tw": {
-    "summary": "斑比說河玟的哥哥指數說實話是0%，但還是鼓勵他把這個人設堅持到底",
+    "summary": "斑比評河玟的哥哥指數不開口100%、一開口20%，真心話是0%，但仍鼓勵他堅持到底",
     "keywords": [
      "哥哥指數",
      "追求風格",
@@ -809,7 +810,8 @@
     ],
     "queries": [
      "斑比 河玟 哥哥指數",
-     "河玟 哥哥人設失敗"
+     "河玟 哥哥人設失敗",
+     "河玟 哥哥指數 100% 20% 0%"
     ]
    }
   },

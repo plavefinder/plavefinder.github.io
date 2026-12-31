@@ -94,7 +94,6 @@
    "ja": {
     "summary": "ノアが昨日ウノがサプライズ登場し明け方まで作曲ズが作業したと話し、バンビの「クム・ジャンディ」発言をまとめる",
     "keywords": [
-     "ウノ",
      "作曲ズ",
      "チェ・ジュンピョ",
      "クム・ジャンディ"
@@ -107,7 +106,6 @@
    "en": {
     "summary": "Noah says Eunho popped in and the composer line worked until dawn, wrapping up Bamby’s “Geum Jandi” comment",
     "keywords": [
-     "Eunho",
      "composer line",
      "Chae Junpyo",
      "Geum Jandi"
@@ -120,7 +118,6 @@
    "tw": {
     "summary": "諾亞提到昨天銀虎驚喜現身，作曲組一路忙到凌晨，並幫斑比的「金絲草」發言做總結",
     "keywords": [
-     "銀虎",
      "作曲組",
      "蔡俊表",
      "金絲草"
@@ -139,8 +136,7 @@
     "keywords": [
      "プルモギ",
      "芽",
-     "謝罪",
-     "イェジュン"
+     "謝罪"
     ],
     "queries": [
      "ハミン 芽 謝罪",
@@ -152,8 +148,7 @@
     "keywords": [
      "Pulmogi",
      "sprout",
-     "apology",
-     "Yejun"
+     "apology"
     ],
     "queries": [
      "Hamin sprout apology",
@@ -165,8 +160,7 @@
     "keywords": [
      "Pulmogi",
      "嫩芽",
-     "道歉",
-     "藝俊"
+     "道歉"
     ],
     "queries": [
      "河玟 嫩芽 道歉",

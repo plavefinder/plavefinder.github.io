@@ -50,7 +50,8 @@
     "keywords": [
      "トミウェ",
      "三行詩",
-     "タイの刺身"
+     "タイの刺身",
+     "Domihoe"
     ],
     "queries": [
      "ウノ トミウェ 三行詩",
@@ -62,7 +63,9 @@
     "keywords": [
      "Domiwoe",
      "three-line poem",
-     "sea bream"
+     "sea bream",
+     "Domihoe",
+     "sea bream sashimi"
     ],
     "queries": [
      "Eunho Domiwoe poem",
@@ -74,7 +77,9 @@
     "keywords": [
      "都迷外",
      "三行詩",
-     "鯛魚生魚片"
+     "鯛魚生魚片",
+     "Domiwoe",
+     "Domiwoe Domihoe"
     ],
     "queries": [
      "銀虎 都迷外 三行詩",
@@ -173,7 +178,8 @@
     "keywords": [
      "言い間違い",
      "発音",
-     "ヘシャヤデ"
+     "ヘシャヤデ",
+     "haeshayade"
     ],
     "queries": [
      "ノア 覚悟ヘシャヤデ",
@@ -197,7 +203,8 @@
     "keywords": [
      "口誤",
      "發音",
-     "發音失誤"
+     "發音失誤",
+     "haeshayade"
     ],
     "queries": [
      "諾亞 覺悟口誤",
@@ -776,7 +783,8 @@
     "keywords": [
      "スィンサン",
      "発音ミス",
-     "ランニングシューズ"
+     "ランニングシューズ",
+     "sinsang swinsang"
     ],
     "queries": [
      "ノア スィンサン",
@@ -788,7 +796,8 @@
     "keywords": [
      "swinsang",
      "pronunciation slip",
-     "running shoes"
+     "running shoes",
+     "sinsang swinsang"
     ],
     "queries": [
      "Noah swinsang",
@@ -800,7 +809,8 @@
     "keywords": [
      "發音失誤",
      "過期",
-     "跑鞋"
+     "跑鞋",
+     "sinsang swinsang"
     ],
     "queries": [
      "諾亞 酸掉",
@@ -1049,7 +1059,8 @@
      "都迷外",
      "規則說明",
      "選票",
-     "差額發放"
+     "差額發放",
+     "Domiwoe"
     ],
     "queries": [
      "都迷外 選票規則",
@@ -1089,7 +1100,8 @@
     "keywords": [
      "外星人類冰壺",
      "推車",
-     "0分"
+     "0分",
+     "Domiwoe"
     ],
     "queries": [
      "都迷外 外星人類冰壺",
@@ -1132,7 +1144,8 @@
      "冰壺",
      "3分",
      "風",
-     "都迷外"
+     "都迷外",
+     "Domiwoe"
     ],
     "queries": [
      "諾亞 斑比 冰壺",
@@ -1338,7 +1351,8 @@
     "keywords": [
      "冰壺",
      "第三回合",
-     "打屁股"
+     "打屁股",
+     "Domiwoe"
     ],
     "queries": [
      "銀虎 打屁股 冰壺",
@@ -1352,40 +1366,34 @@
    "ja": {
     "summary": "ハミンが3ラウンドで5点を獲得し、バンビは1点、イェジュンは3点を取って接戦が続く",
     "keywords": [
-     "カーリング",
-     "ハミン",
-     "バンビ",
-     "イェジュン"
+     "カーリング"
     ],
     "queries": [
      "ハミン カーリング 5点",
-     "イェジュン カーリング 3点"
+     "イェジュン カーリング 3点",
+     "バンビ カーリング 1点"
     ]
    },
    "en": {
     "summary": "Hamin scores 5 points in Round 3, Bamby gets 1, and Yejun gets 3 as the tight race continues",
     "keywords": [
-     "curling",
-     "Hamin",
-     "Bamby",
-     "Yejun"
+     "curling"
     ],
     "queries": [
      "Hamin curling 5 points",
-     "Yejun curling 3 points"
+     "Yejun curling 3 points",
+     "Bamby curling 1 point"
     ]
    },
    "tw": {
     "summary": "河玟在第三回合獲得5分，斑比得1分，藝俊得3分，戰況持續膠著",
     "keywords": [
-     "冰壺",
-     "河玟",
-     "斑比",
-     "藝俊"
+     "冰壺"
     ],
     "queries": [
      "河玟 冰壺 5分",
-     "藝俊 冰壺 3分"
+     "藝俊 冰壺 3分",
+     "斑比 冰壺 1分"
     ]
    }
   },
@@ -1464,7 +1472,8 @@
     "keywords": [
      "冰壺",
      "逆轉勝",
-     "第一名"
+     "第一名",
+     "Domiwoe"
     ],
     "queries": [
      "諾亞 冰壺 18分 第一",
@@ -1504,7 +1513,8 @@
     "keywords": [
      "極速猜拳",
      "規則說明",
-     "30格"
+     "30格",
+     "Domiwoe"
     ],
     "queries": [
      "都迷外 極速猜拳",
@@ -1972,7 +1982,8 @@
     "keywords": [
      "都迷外",
      "最終排名",
-     "第一名"
+     "第一名",
+     "Domiwoe"
     ],
     "queries": [
      "斑比 都迷外 第一 81分",

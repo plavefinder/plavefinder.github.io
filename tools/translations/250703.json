@@ -384,7 +384,7 @@
    "start": 884,
    "ko": "은호가 공허한 시간을 채우는 방법을 묻자 밤비가 일단 뛰라고만 했다며 슬리퍼와 셔츠 러닝을 언급한다",
    "ja": {
-    "summary": "ウノが空虚な時間の過ごし方を聞いたらバンビに「まず走れ」と言われたと話し、スリッパとシャツでのランニングに言及する",
+    "summary": "ウノが空虚な時間の過ごし方を相談したらバンビにまず走れと言われたと話し、スリッパやシャツとスラックスで走る案を口にする",
     "keywords": [
      "ランニング",
      "相談",
@@ -397,20 +397,22 @@
     ]
    },
    "en": {
-    "summary": "Eunho says Bamby told him to “just run” when he asked how to spend empty time, and mentions running in slippers and slacks",
+    "summary": "Eunho recalls asking Bamby how to spend lonely, empty time and being told to just run; he talks about the idea of running in slippers or a dress shirt and slacks",
     "keywords": [
      "running",
      "advice",
      "slippers",
-     "slacks"
+     "slacks",
+     "dress shirt slacks"
     ],
     "queries": [
      "Eunho Bamby running advice",
-     "Eunho slacks running"
+     "Eunho slacks running",
+     "Eunho shirt running"
     ]
    },
    "tw": {
-    "summary": "銀虎說向斑比請教怎麼排解空虛感，結果只得到「先去跑就對了」，還提到穿拖鞋和襯衫去跑",
+    "summary": "銀虎說向斑比請教怎麼排解空虛感，卻只得到先去跑的回答，還聊到穿拖鞋或襯衫西裝褲跑步的想法",
     "keywords": [
      "跑步",
      "諮詢",

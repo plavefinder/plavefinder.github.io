@@ -218,7 +218,6 @@
     "summary": "バンビが普段はカッとしないと言うと、ノアが「ウノが特別な行動をする時は怒る」と明かす",
     "keywords": [
      "怒り",
-     "ウノ",
      "特別な行動"
     ],
     "queries": [
@@ -230,7 +229,6 @@
     "summary": "When Bamby denies getting fired up, Noah reveals he truly loses it when Eunho acts extra quirky",
     "keywords": [
      "anger",
-     "Eunho",
      "quirky behavior"
     ],
     "queries": [
@@ -242,7 +240,6 @@
     "summary": "斑比說自己平常不太容易火大，諾亞卻爆料當銀虎做出特別行為時他真的會發火",
     "keywords": [
      "火大",
-     "銀虎",
      "特別行為"
     ],
     "queries": [
@@ -763,7 +760,6 @@
     "keywords": [
      "作曲",
      "音程",
-     "ウノ",
      "ラッツゴーPLAVE"
     ],
     "queries": [
@@ -776,7 +772,6 @@
     "keywords": [
      "composing",
      "melody",
-     "Eunho",
      "LASSGO PLAVE"
     ],
     "queries": [
@@ -789,7 +784,6 @@
     "keywords": [
      "作曲",
      "音符",
-     "銀虎",
      "LASSGO PLAVE"
     ],
     "queries": [
@@ -1107,8 +1101,7 @@
     "keywords": [
      "理性的",
      "感情",
-     "チェ道士",
-     "ウノ"
+     "チェ道士"
     ],
     "queries": [
      "バンビ チェ道士",
@@ -1120,8 +1113,7 @@
     "keywords": [
      "rational",
      "emotion",
-     "Chae Doin",
-     "Eunho"
+     "Chae Doin"
     ],
     "queries": [
      "Bamby Chae Doin",
@@ -1133,8 +1125,7 @@
     "keywords": [
      "理性",
      "情緒",
-     "蔡道人",
-     "銀虎"
+     "蔡道人"
     ],
     "queries": [
      "斑比 蔡道人",
@@ -1320,7 +1311,6 @@
     "keywords": [
      "怪魔玉",
      "プルモギ",
-     "ハミン",
      "芽"
     ],
     "queries": [
@@ -1333,7 +1323,6 @@
     "keywords": [
      "plant",
      "Pulmogi",
-     "Hamin",
      "sprout"
     ],
     "queries": [
@@ -1346,7 +1335,6 @@
     "keywords": [
      "怪魔玉",
      "Pulmogi",
-     "河玟",
      "嫩芽"
     ],
     "queries": [

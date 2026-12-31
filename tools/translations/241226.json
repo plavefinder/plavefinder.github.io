@@ -410,7 +410,9 @@
      "ハン・ジョンウォン",
      "漢江ラーメン",
      "ペク・ジョンウォン",
-     "ラーメン"
+     "ラーメン",
+     "ワンリバー",
+     "One River"
     ],
     "queries": [
      "ノア あだ名 ハンジョンウォン",
@@ -423,7 +425,8 @@
      "Han Jong-won",
      "Han River ramen",
      "Baek Jong-won",
-     "ramen"
+     "ramen",
+     "One River ramen"
     ],
     "queries": [
      "Noah nickname Han Jong-won",
@@ -436,7 +439,8 @@
      "韓種元",
      "漢江泡麵",
      "白種元",
-     "泡麵"
+     "泡麵",
+     "One River 泡麵"
     ],
     "queries": [
      "諾亞 綽號 韓種元",
@@ -666,7 +670,6 @@
     "summary": "ウノがバンビからもらったオルゴールが夜中じゅう鳴って起きたと言い、配信で競売にかけると話す",
     "keywords": [
      "オルゴール",
-     "バンビ",
      "マニト",
      "競売"
     ],
@@ -679,7 +682,6 @@
     "summary": "Eunho says the music box from Bamby kept playing at night and woke him up, so he’ll auction it on live",
     "keywords": [
      "music box",
-     "Bamby",
      "Secret Santa",
      "auction"
     ],
@@ -692,7 +694,6 @@
     "summary": "銀虎說斑比送的音樂盒半夜一直響害他驚醒，決定要在直播上拍賣掉",
     "keywords": [
      "音樂盒",
-     "斑比",
      "小天使",
      "拍賣"
     ],
@@ -710,8 +711,7 @@
     "keywords": [
      "ペットオルゴール",
      "観葉植物",
-     "ボング感性",
-     "バンビ"
+     "ボング感性"
     ],
     "queries": [
      "イェジュン ペットオルゴール",
@@ -723,8 +723,7 @@
     "keywords": [
      "pet music box",
      "pet plant",
-     "Bonggu vibe",
-     "Bamby"
+     "Bonggu vibe"
     ],
     "queries": [
      "Yejun pet music box",
@@ -736,8 +735,7 @@
     "keywords": [
      "寵物音樂盒",
      "寵物植物",
-     "Bonggu感性",
-     "斑比"
+     "Bonggu感性"
     ],
     "queries": [
      "藝俊 寵物音樂盒",
@@ -795,7 +793,6 @@
     "summary": "ノアがハミンからもらった首マッサージ機はつねるようで痛すぎると言い、新型を迷っていると話す",
     "keywords": [
      "首マッサージ機",
-     "ハミン",
      "マニト",
      "新型"
     ],
@@ -808,7 +805,6 @@
     "summary": "Noah says the neck massager from Hamin hurts like pinching and that he has been debating buying a newer model",
     "keywords": [
      "neck massager",
-     "Hamin",
      "Secret Santa",
      "new model"
     ],
@@ -821,7 +817,6 @@
     "summary": "諾亞說河玟送的頸部按摩器像在捏人一樣太痛了，一直猶豫要不要買新款",
     "keywords": [
      "頸部按摩器",
-     "河玟",
      "小天使",
      "新款"
     ],
@@ -838,8 +833,6 @@
     "summary": "ノアがウノに首マッサージ機を譲ろうと言うが、ハミンとバンビが寂しがるのではないかと話す",
     "keywords": [
      "マニト",
-     "ハミン",
-     "バンビ",
      "プレゼント交換"
     ],
     "queries": [
@@ -851,8 +844,6 @@
     "summary": "Noah offers the neck massager to Eunho, and they talk about whether Hamin and Bamby might feel hurt",
     "keywords": [
      "Secret Santa",
-     "Hamin",
-     "Bamby",
      "gift swap"
     ],
     "queries": [
@@ -864,8 +855,6 @@
     "summary": "諾亞說要把頸部按摩器讓給銀虎，並聊到河玟和斑比會不會因此難過",
     "keywords": [
      "小天使",
-     "河玟",
-     "斑比",
      "交換禮物"
     ],
     "queries": [
@@ -882,7 +871,6 @@
     "keywords": [
      "ユ・インナのラジオ",
      "コ・ヨンベ",
-     "バンビ",
      "招待状"
     ],
     "queries": [
@@ -895,7 +883,6 @@
     "keywords": [
      "Yoo In-na radio",
      "Ko Young-bae",
-     "Bamby",
      "invitation"
     ],
     "queries": [
@@ -908,7 +895,6 @@
     "keywords": [
      "劉寅娜廣播",
      "Ko Youngbae",
-     "斑比",
      "邀請函"
     ],
     "queries": [
@@ -924,7 +910,6 @@
     "summary": "ノアが、「連絡がつかない」と文句を言うバンビ自身も連絡がつかず、ダブルスタンダードだと嘆く",
     "keywords": [
      "ダブルスタンダード",
-     "バンビ",
      "連絡",
      "イライラ"
     ],
@@ -938,7 +923,6 @@
     "keywords": [
      "hypocrisy",
      "double standard",
-     "Bamby",
      "texting"
     ],
     "queries": [
@@ -950,7 +934,6 @@
     "summary": "諾亞抱怨斑比老是唸他聯絡不上，結果斑比自己也一樣，根本是雙重標準",
     "keywords": [
      "雙重標準",
-     "斑比",
      "聯絡",
      "傻眼"
     ],
@@ -1230,7 +1213,8 @@
      "プシアプ",
      "補助",
      "高重量",
-     "筋トレ"
+     "筋トレ",
+     "push-ap"
     ],
     "queries": [
      "ノア プシアプ",
@@ -1238,29 +1222,33 @@
     ]
    },
    "en": {
-    "summary": "Eunho teases Noah for saying “push-up” like a gym pro and shares how Noah laughed and put the weights down while Eunho was spotting him",
+    "summary": "Eunho teases Noah for pronouncing push-up as “push-ap” like a gym pro and says Noah put the weight down and laughed while Eunho was spotting him",
     "keywords": [
      "push-up",
      "spotting",
      "heavy weight",
-     "workout"
+     "workout",
+     "push-ap"
     ],
     "queries": [
      "Noah push-up pronunciation",
-     "Eunho Noah spotting"
+     "Eunho Noah spotting",
+     "Noah push-ap"
     ]
    },
    "tw": {
-    "summary": "銀虎調侃諾亞把「push-up」唸得像健身老手，並爆料諾亞在重訓保護時笑著把槓放下來",
+    "summary": "銀虎調侃諾亞把push-up唸成像健身老手的push-ap，並爆料諾亞在他協助重訓時放下重量後笑了",
     "keywords": [
      "伏地挺身",
      "重訓保護",
      "大重量",
-     "健身"
+     "健身",
+     "push-ap"
     ],
     "queries": [
      "諾亞 伏地挺身 發音",
-     "銀虎 諾亞 保護"
+     "銀虎 諾亞 保護",
+     "諾亞 push-ap"
     ]
    }
   },
@@ -1401,7 +1389,6 @@
     "keywords": [
      "絵日記",
      "カマキリ",
-     "ハミン",
      "星"
     ],
     "queries": [
@@ -1414,7 +1401,6 @@
     "keywords": [
      "picture diary",
      "praying mantis",
-     "Hamin",
      "stars"
     ],
     "queries": [
@@ -1427,7 +1413,6 @@
     "keywords": [
      "圖畫日記",
      "螳螂",
-     "河玟",
      "星星"
     ],
     "queries": [

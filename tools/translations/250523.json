@@ -490,8 +490,7 @@
     "summary": "Asked what he ate today, Eunho jokes he had “Zero-daeng” and CDs, then mentions Yejun",
     "keywords": [
      "Zero-daeng",
-     "CD",
-     "joke"
+     "CD"
     ],
     "queries": [
      "Eunho Zero-daeng CD",
@@ -501,13 +500,13 @@
    "tw": {
     "summary": "被問到今天吃了什麼，銀虎開玩笑說吃了「Zero-daeng」和CD，並提到藝俊",
     "keywords": [
-     "零糖魚板",
      "CD",
-     "開玩笑"
+     "開玩笑",
+     "Zero-daeng"
     ],
     "queries": [
-     "銀虎 零糖魚板 CD",
-     "銀虎 藝俊 說謊"
+     "銀虎 藝俊 說謊",
+     "銀虎 Zero-daeng CD"
     ]
    }
   },

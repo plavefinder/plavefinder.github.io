@@ -53,7 +53,8 @@
     "keywords": [
      "ネックレス",
      "ノッコリ",
-     "硬い桃"
+     "硬い桃",
+     "Nokgeori"
     ],
     "queries": [
      "バンビ 硬い桃",
@@ -77,7 +78,8 @@
     "keywords": [
      "項鍊",
      "諾項鍊",
-     "硬桃"
+     "硬桃",
+     "Nokgeori"
     ],
     "queries": [
      "斑比 硬桃派",
@@ -671,7 +673,7 @@
    "start": 2255,
    "ko": "밤비가 하민을 관찰한 일지인 밤의 하 관찰일지를 발표하며 배고플 때 필요한 건 도하민이라고 한다",
    "ja": {
-    "summary": "バンビがハミンの観察日記「バムのハ観察日誌」を発表し、お腹が空いた時に必要なのは「ドハミン」だと言う",
+    "summary": "バンビがまだ来ていない日付の「バムのハ観察日誌」を発表し、お腹が空いていそうなハミンに必要なのはドーパミンで、無関心に注意が必要だとし、一言で言えば「ドハミン」だと言う",
     "keywords": [
      "観察日誌",
      "ドーパミン",
@@ -680,33 +682,38 @@
     ],
     "queries": [
      "バンビ ハミン 観察日誌",
-     "ドハミン"
+     "ドハミン",
+     "ドーパミン ドハミン"
     ]
    },
    "en": {
-    "summary": "Bamby reads his observation log of Hamin, declaring that when Hamin is hungry, what he needs is “Dohamin”",
+    "summary": "Bamby presents a Hamin observation log dated in the future, saying the hungry-looking Hamin needs dopamine and mustn’t be ignored, and sums him up as “Dohamin”",
     "keywords": [
      "observation log",
      "dopamine",
      "Dohamin",
-     "watermelon"
+     "watermelon",
+     "dopamine Dohamin"
     ],
     "queries": [
      "Bamby Hamin log",
-     "Dohamin"
+     "Dohamin",
+     "Bamby Hamin watermelon"
     ]
    },
    "tw": {
-    "summary": "斑比發表「斑的河觀察日記」，表示河玟肚子餓時最需要的是「多河玟」",
+    "summary": "斑比發表日期還沒到的「斑的河觀察日記」，說看起來很餓的河玟需要多巴胺、要小心對他漠不關心，一句話定義就是「Dohamin」",
     "keywords": [
      "觀察日記",
      "多巴胺",
      "多河玟",
-     "西瓜"
+     "西瓜",
+     "dopamine Dohamin"
     ],
     "queries": [
      "斑比 河玟 觀察日記",
-     "多河玟"
+     "多河玟",
+     "斑比 河玟 西瓜"
     ]
    }
   },
@@ -1468,7 +1475,8 @@
      "かくれんぼ",
      "ソロダンス",
      "外付けハミン",
-     "フィギュア"
+     "フィギュア",
+     "Kakurenbo"
     ],
     "queries": [
      "バンビ かくれんぼ ソロ",
@@ -1476,16 +1484,18 @@
     ]
    },
    "en": {
-    "summary": "Hamin brilliantly interprets Bamby’s solo dance in “Hide and Seek” as the anxiety of being lost, earning the nickname “External Hamin”",
+    "summary": "Hamin interprets Bamby’s solo in Kakurenbo (Hide and Seek) as the anxiety of not being able to find the others, earning the nickname External Hamin",
     "keywords": [
      "Hide and Seek",
      "solo dance",
      "External Hamin",
-     "figure skating"
+     "figure skating",
+     "Kakurenbo"
     ],
     "queries": [
      "Bamby solo dance",
-     "External Hamin"
+     "External Hamin",
+     "Bamby Kakurenbo solo"
     ]
    },
    "tw": {
@@ -1494,11 +1504,14 @@
      "捉迷藏",
      "獨舞",
      "外接河玟",
-     "花滑"
+     "花滑",
+     "Kakurenbo",
+     "かくれんぼ"
     ],
     "queries": [
      "斑比 捉迷藏 獨舞",
-     "外接河玟"
+     "外接河玟",
+     "斑比 Kakurenbo 獨舞"
     ]
    }
   },

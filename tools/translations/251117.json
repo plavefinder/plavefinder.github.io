@@ -6,7 +6,7 @@
    "start": 278,
    "ko": "초동 109만 커리어 하이와 더블 밀리언셀러를 달성하자 멤버들이 플리에게 감사하며 큰절을 한다",
    "ja": {
-    "summary": "初動109万枚のキャリアハイとダブルミリオンセラー達成を受け、メンバーがPLLIに感謝して土下座のお辞儀をする",
+    "summary": "初動109万枚のキャリアハイとダブルミリオンセラー達成を受け、メンバーがPLLIに感謝して韓国式の大きなお辞儀をする",
     "keywords": [
      "初動",
      "109万",
@@ -1166,7 +1166,9 @@
      "目覚めラーメン",
      "言い間違い",
      "ラーメン",
-     "舌なめずり"
+     "舌なめずり",
+     "Jamkkae ramen",
+     "Kkumkkae ramen"
     ],
     "queries": [
      "ハミン 夢醒めラーメン",
@@ -1179,7 +1181,9 @@
      "wake-up ramen",
      "slip of tongue",
      "ramen",
-     "lips"
+     "lips",
+     "Jamkkae ramen",
+     "Kkumkkae ramen"
     ],
     "queries": [
      "Hamin dream ramen",
@@ -1192,7 +1196,9 @@
      "醒腦泡麵",
      "口誤",
      "泡麵",
-     "吞口水"
+     "吞口水",
+     "Jamkkae ramen",
+     "Kkumkkae ramen"
     ],
     "queries": [
      "河玟 醒夢拉麵",

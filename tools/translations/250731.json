@@ -261,7 +261,7 @@
    "start": 874,
    "ko": "초성 게임에서 훈민정음 룰에 따라 외래어를 쓰지 못하는데 은호가 바지라고 답해 멤버들이 내리라며 놀린다",
    "ja": {
-    "summary": "初声ゲームで訓民正音ルールのため外来語が使えないのに、ウノが「パジ（ズボン）」と答えてメンバーに降りろといじられる",
+    "summary": "初声ゲームで指名されたら初声をもう1つ言うルールなのに、ウノがいきなり「パジ（ズボン）」と答え、メンバーに降りろといじられる",
     "keywords": [
      "初声ゲーム",
      "訓民正音",
@@ -270,11 +270,12 @@
     ],
     "queries": [
      "ウノ 初声ゲーム ズボン",
-     "PLAVE 訓民正音ゲーム"
+     "PLAVE 訓民正音ゲーム",
+     "初声 ルール ウノ パジ"
     ]
    },
    "en": {
-    "summary": "In a no-loanword consonant game, Eunho slips up and says “baji” (pants), making everyone joke he needs to get off the van",
+    "summary": "In the consonant game, the player called on must add another consonant, but Eunho answers “baji” (pants) right away and gets teased to get off",
     "keywords": [
      "consonant game",
      "Hunminjeongeum",
@@ -283,11 +284,12 @@
     ],
     "queries": [
      "Eunho consonant game pants",
-     "PLAVE Hunminjeongeum"
+     "PLAVE Hunminjeongeum",
+     "Eunho baji consonant rule"
     ]
    },
    "tw": {
-    "summary": "在不能用外來語的訓民正音初聲遊戲中，銀虎脫口說出「褲子」，被成員們起鬨叫他下車",
+    "summary": "韓文聲母遊戲中，被點到的人要再說一個聲母，銀虎卻直接回答「baji（褲子）」，被成員起鬨叫他下車",
     "keywords": [
      "初聲遊戲",
      "訓民正音",
@@ -296,7 +298,8 @@
     ],
     "queries": [
      "銀虎 初聲遊戲 褲子",
-     "PLAVE 訓民正音"
+     "PLAVE 訓民正音",
+     "銀虎 baji 聲母規則"
     ]
    }
   },

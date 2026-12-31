@@ -475,7 +475,6 @@
      "Boyfriend",
      "レコーディング",
      "英語発音",
-     "ウノ",
      "天才"
     ],
     "queries": [
@@ -489,7 +488,6 @@
      "Boyfriend",
      "recording",
      "English pronunciation",
-     "Eunho",
      "genius"
     ],
     "queries": [
@@ -503,7 +501,6 @@
      "Boyfriend",
      "錄音",
      "英文發音",
-     "銀虎",
      "天才"
     ],
     "queries": [
@@ -518,7 +515,6 @@
    "ja": {
     "summary": "ハミンはウノが徹夜明けでぼんやりしながらもCPUがよく回り、犬のように頼もしい兄だと話す",
     "keywords": [
-     "ウノ",
      "暴走子犬",
      "犬",
      "リスペクト"
@@ -531,7 +527,6 @@
    "en": {
     "summary": "Hamin calls Eunho a reliable puppy-like hyung who still pulled off sharp producing even after pulling an all-nighter",
     "keywords": [
-     "Eunho",
      "bouncy puppy",
      "dog",
      "respect"
@@ -544,7 +539,6 @@
    "tw": {
     "summary": "河玟說銀虎就算熬夜腦袋還是轉超快，是個像大狗狗一樣可靠又令人安心的哥哥",
     "keywords": [
-     "銀虎",
      "活力小狗",
      "狗狗",
      "敬佩"
@@ -782,12 +776,12 @@
      "ノライン",
      "愛嬌宿題",
      "角度",
-     "ノア",
      "前髪ズレた"
     ],
     "queries": [
      "ハミン ノライン 宿題",
-     "誕生日 愛嬌 45度"
+     "誕生日 愛嬌 45度",
+     "ノア 前髪 愛嬌"
     ]
    },
    "en": {
@@ -796,12 +790,12 @@
      "No line",
      "aegyo homework",
      "angle",
-     "Noah",
      "bangs"
     ],
     "queries": [
      "Hamin No line homework",
-     "Hamin bangs aegyo"
+     "Hamin bangs aegyo",
+     "Noah tilted bangs aegyo"
     ]
    },
    "tw": {
@@ -810,12 +804,12 @@
      "諾line",
      "撒嬌作業",
      "角度",
-     "諾亞",
      "瀏海歪了"
     ],
     "queries": [
      "河玟 諾line 作業",
-     "河玟 瀏海撒嬌"
+     "河玟 瀏海撒嬌",
+     "諾亞 瀏海歪了"
     ]
    }
   },
@@ -1040,7 +1034,6 @@
    "ja": {
     "summary": "ハミンが2時2分に祝ったノアに数字の5だけ書こうとしたが、感動の手紙のせいでできなかったと明かす",
     "keywords": [
-     "ノア",
      "Weverse",
      "遅刻",
      "感動手紙"
@@ -1053,7 +1046,6 @@
    "en": {
     "summary": "Hamin meant to reply just “5” to Noah’s 2:02 AM post, but couldn’t because the letter was too touching",
     "keywords": [
-     "Noah",
      "Weverse",
      "late",
      "touching letter"
@@ -1066,7 +1058,6 @@
    "tw": {
     "summary": "河玟原本想對2點02分才發文的諾亞只回一個數字「5」，卻被感人的內容打動而作罷",
     "keywords": [
-     "諾亞",
      "Weverse",
      "遲到",
      "感人信"
@@ -1694,7 +1685,6 @@
      "ナムガネ",
      "テジクッパ",
      "ケーキ",
-     "イェジュン",
      "クッパケーキ",
      "ニャンニャンパンチ"
     ],
@@ -1709,7 +1699,6 @@
      "Namgane",
      "pork gukbap",
      "cake",
-     "Yejun",
      "gukbap cake",
      "meow punch"
     ],
@@ -1724,7 +1713,6 @@
      "南家",
      "豬肉湯飯",
      "蛋糕",
-     "藝俊",
      "湯飯蛋糕",
      "喵喵拳"
     ],
@@ -1740,7 +1728,6 @@
    "ja": {
     "summary": "イェジュンがハミンに塩辛いクッパ味のケーキを食べさせ、スープがない理由を「ケーキだから」と言い張る",
     "keywords": [
-     "イェジュン",
      "クッパケーキ",
      "試食",
      "塩辛い"
@@ -1753,7 +1740,6 @@
    "en": {
     "summary": "Yejun feeds Hamin the salty gukbap-flavored cake and insists there is no broth because it is a cake",
     "keywords": [
-     "Yejun",
      "gukbap cake",
      "tasting",
      "salty"
@@ -1766,7 +1752,6 @@
    "tw": {
     "summary": "藝俊餵河玟吃鹹鹹的湯飯口味蛋糕，並堅稱沒有湯是因為它是蛋糕",
     "keywords": [
-     "藝俊",
      "湯飯蛋糕",
      "試吃",
      "鹹味"
@@ -1869,7 +1854,6 @@
      "試食",
      "ケーキ",
      "テスト",
-     "イェジュン",
      "クッパケーキ"
     ],
     "queries": [
@@ -1883,7 +1867,6 @@
      "tasting",
      "cake",
      "test",
-     "Yejun",
      "gukbap cake"
     ],
     "queries": [
@@ -1897,7 +1880,6 @@
      "試吃",
      "蛋糕",
      "測試",
-     "藝俊",
      "湯飯蛋糕"
     ],
     "queries": [
@@ -1915,7 +1897,6 @@
      "イェライン",
      "笑い声",
      "電話",
-     "ノア",
      "キム・ボミン"
     ],
     "queries": [
@@ -1929,7 +1910,6 @@
      "Ye line",
      "laughter",
      "phone call",
-     "Noah",
      "Kim Bomin"
     ],
     "queries": [
@@ -1943,7 +1923,6 @@
      "藝line",
      "笑聲",
      "電話",
-     "諾亞",
      "金保珉"
     ],
     "queries": [
@@ -1998,7 +1977,6 @@
    "ja": {
     "summary": "ノアが通話で「ハミンが入ったことでPLAVEのパズルが完成した」と本心を伝え、ハミンが胸を熱くする",
     "keywords": [
-     "ノア",
      "感動",
      "本心",
      "パズル"
@@ -2011,7 +1989,6 @@
    "en": {
     "summary": "Noah sincerely tells Hamin on the phone that joining PLAVE completed the puzzle, making Hamin emotional",
     "keywords": [
-     "Noah",
      "touching",
      "sincerity",
      "puzzle"
@@ -2024,7 +2001,6 @@
    "tw": {
     "summary": "諾亞在電話中真心說因為河玟加入讓PLAVE的拼圖完整了，讓河玟很感動",
     "keywords": [
-     "諾亞",
      "感動",
      "真心",
      "拼圖"
@@ -2084,7 +2060,6 @@
      "Weverse",
      "電話",
      "コメント",
-     "ウノ",
      "腕立て伏せ",
      "ノライン"
     ],
@@ -2099,7 +2074,6 @@
      "Weverse",
      "phone call",
      "comment",
-     "Eunho",
      "push-ups",
      "No line"
     ],
@@ -2114,7 +2088,6 @@
      "Weverse",
      "電話",
      "留言",
-     "銀虎",
      "伏地挺身",
      "諾line"
     ],
@@ -2130,7 +2103,6 @@
    "ja": {
     "summary": "ウノが作業中にハミンのボーカルが格段に上達したと褒め、ゲーム用ヘッドセットや徹夜の話に触れる",
     "keywords": [
-     "ウノ",
      "ボーカル絶賛",
      "作業",
      "ゲーム用ヘッドセット"
@@ -2143,7 +2115,6 @@
    "en": {
     "summary": "Eunho praises Hamin’s vastly improved vocals during their work together and mentions his gaming headset and staying up all night",
     "keywords": [
-     "Eunho",
      "vocal praise",
      "studio work",
      "gaming headset"
@@ -2156,7 +2127,6 @@
    "tw": {
     "summary": "銀虎稱讚河玟在製作期間歌唱實力突飛猛進，並提到電競耳機和熬夜的事",
     "keywords": [
-     "銀虎",
      "稱讚唱功",
      "製作",
      "電競耳機"
@@ -2253,7 +2223,6 @@
    "ja": {
     "summary": "ウノが電話でクッパ味ケーキを選び、即興で三行詩を作る",
     "keywords": [
-     "ウノ",
      "三行詩",
      "ユ・ハジュン",
      "クッパケーキ"
@@ -2266,7 +2235,6 @@
    "en": {
     "summary": "Eunho chooses the gukbap-flavored cake over the phone and improvises a three-line poem",
     "keywords": [
-     "Eunho",
      "three-line poem",
      "Yoo Hajun",
      "gukbap cake"
@@ -2279,7 +2247,6 @@
    "tw": {
     "summary": "銀虎在電話中選了湯飯口味蛋糕，並即興作三行詩",
     "keywords": [
-     "銀虎",
      "三行詩",
      "柳河俊",
      "湯飯蛋糕"
@@ -2296,7 +2263,6 @@
    "ja": {
     "summary": "バンビが電話で500万ウォンのうち40万ウォン使ったとプレゼントを誤魔化し、テキサス味のケーキを予告する",
     "keywords": [
-     "バンビ",
      "電話",
      "500万ウォン",
      "テキサスケーキ"
@@ -2309,7 +2275,6 @@
    "en": {
     "summary": "Bamby calls and dodges questions about the gift, saying he spent 400,000 out of 5 million won, and teases a Texas-flavored cake",
     "keywords": [
-     "Bamby",
      "phone call",
      "5 million won",
      "Texas cake"
@@ -2322,7 +2287,6 @@
    "tw": {
     "summary": "斑比來電時含糊帶過禮物說500萬韓元花了40萬，並預告德州口味蛋糕",
     "keywords": [
-     "斑比",
      "電話",
      "500萬韓元",
      "德州蛋糕"
@@ -2419,7 +2383,6 @@
    "ja": {
     "summary": "バンビがダンスラインとしてハミンがいないとダメだと本心を伝えると、イェジュンが「乗り換え恋愛か」と嫉妬する",
     "keywords": [
-     "バンビ",
      "デンラズ",
      "感動",
      "乗り換え恋愛"
@@ -2432,7 +2395,6 @@
    "en": {
     "summary": "Bamby sincerely tells Hamin he can’t do without him in the dance line, and Yejun gets jealous joking if this is “EXchange”",
     "keywords": [
-     "Bamby",
      "dance line",
      "touching",
      "EXchange"
@@ -2445,7 +2407,6 @@
    "tw": {
     "summary": "斑比真心說作為舞蹈line不能沒有河玟，藝俊吃醋開玩笑說這是換乘戀愛嗎",
     "keywords": [
-     "斑比",
      "舞蹈line",
      "感動",
      "換乘戀愛"
@@ -2898,8 +2859,7 @@
      "ツーショット",
      "ソロショット",
      "スクショタイム",
-     "水をこぼす",
-     "イェジュン"
+     "水をこぼす"
     ],
     "queries": [
      "イェジュン ハミン ツーショット",
@@ -2912,8 +2872,7 @@
      "two-shot",
      "solo shot",
      "screenshot time",
-     "spilled water",
-     "Yejun"
+     "spilled water"
     ],
     "queries": [
      "Yejun Hamin two-shot",
@@ -2926,8 +2885,7 @@
      "合照",
      "個人照",
      "截圖時間",
-     "打翻水",
-     "藝俊"
+     "打翻水"
     ],
     "queries": [
      "藝俊 河玟 合照",

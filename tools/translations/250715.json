@@ -438,7 +438,8 @@
      "リス",
      "Dirty Work",
      "テト",
-     "ダンス"
+     "ダンス",
+     "チェ・ボング"
     ],
     "queries": [
      "バンビ リス Dirty Work",
@@ -451,7 +452,8 @@
      "squirrel",
      "Dirty Work",
      "Teto",
-     "dance"
+     "dance",
+     "Chae Bonggu"
     ],
     "queries": [
      "Bamby squirrel Dirty Work",
@@ -464,7 +466,8 @@
      "松鼠",
      "Dirty Work",
      "Teto",
-     "舞蹈"
+     "舞蹈",
+     "Chae Bonggu"
     ],
     "queries": [
      "斑比 松鼠 Dirty Work",
@@ -859,7 +862,8 @@
      "最愛バンビ",
      "最愛ボング",
      "コーナー",
-     "本音トーク"
+     "本音トーク",
+     "チェ・ボング"
     ],
     "queries": [
      "バンビ 最愛バンビ 最愛ボング",
@@ -872,7 +876,8 @@
      "favorite Bamby",
      "favorite Bonggu",
      "segment",
-     "heart-to-heart"
+     "heart-to-heart",
+     "Chae Bonggu"
     ],
     "queries": [
      "Bamby proud moments",
@@ -885,7 +890,8 @@
      "最愛斑比",
      "最愛Bonggu",
      "環節",
-     "真心話"
+     "真心話",
+     "Chae Bonggu"
     ],
     "queries": [
      "斑比 最愛斑比 最愛Bonggu",
@@ -1238,7 +1244,7 @@
    "start": 4119,
    "ko": "멤버들이 위버스 생일 축하 순서를 따지다가 노아의 00시 축하가 1분 만이었다며 놀린다",
    "ja": {
-    "summary": "メンバーがWeverseの誕生日祝いメッセージの順番を言い争い、ノアの00時祝賀が1分遅れだったとからかう",
+    "summary": "メンバーがWeverseの誕生日祝いの順番を議論し、ノアが短いお祝いメッセージを送るのに1分かかったとからかう",
     "keywords": [
      "Weverse",
      "誕生日祝い",
@@ -1246,11 +1252,12 @@
     ],
     "queries": [
      "PLAVE Weverse お祝い 順番",
-     "ノア 00時 祝い"
+     "ノア 00時 祝い",
+     "ノア 誕生日 1分"
     ]
    },
    "en": {
-    "summary": "Members argue over the order of Weverse birthday posts and tease Noah for posting at 00:00 a minute later",
+    "summary": "The members debate the order of their Weverse birthday wishes and tease Noah for taking a minute to send a very short birthday message",
     "keywords": [
      "Weverse",
      "birthday wish",
@@ -1258,11 +1265,12 @@
     ],
     "queries": [
      "PLAVE Weverse birthday order",
-     "Noah midnight wish"
+     "Noah midnight wish",
+     "Noah birthday message one minute"
     ]
    },
    "tw": {
-    "summary": "成員們計較Weverse慶生祝福的順序，並嘲笑諾亞的00點祝福花了1分鐘",
+    "summary": "成員們討論Weverse慶生留言的順序，還虧諾亞發一則超短的生日祝福竟花了一分鐘",
     "keywords": [
      "Weverse",
      "慶生",
@@ -1270,7 +1278,8 @@
     ],
     "queries": [
      "PLAVE Weverse 祝福 順序",
-     "諾亞 00點 祝福"
+     "諾亞 00點 祝福",
+     "諾亞 生日留言 一分鐘"
     ]
    }
   },
@@ -1346,7 +1355,8 @@
     "keywords": [
      "三行詩",
      "蔡Bonggu",
-     "Bubble"
+     "Bubble",
+     "Chae Bonggu"
     ],
     "queries": [
      "藝俊 蔡Bonggu 三行詩",
@@ -1402,7 +1412,8 @@
     "keywords": [
      "三行詩",
      "ランニング",
-     "アンチコメント"
+     "アンチコメント",
+     "チェ・ボング"
     ],
     "queries": [
      "ウノ チェ・ボング 三行詩",
@@ -1414,7 +1425,8 @@
     "keywords": [
      "acrostic poem",
      "running",
-     "hate comment"
+     "hate comment",
+     "Chae Bonggu"
     ],
     "queries": [
      "Eunho Chae Bonggu poem",
@@ -1426,7 +1438,8 @@
     "keywords": [
      "三行詩",
      "跑步",
-     "惡評"
+     "惡評",
+     "Chae Bonggu"
     ],
     "queries": [
      "銀虎 蔡Bonggu 三行詩",
@@ -1442,7 +1455,8 @@
     "keywords": [
      "三行詩",
      "ChatGPT",
-     "ポン・ジュノ"
+     "ポン・ジュノ",
+     "チェ・ボング"
     ],
     "queries": [
      "ハミン チェ・ボング 三行詩",
@@ -1454,7 +1468,8 @@
     "keywords": [
      "acrostic poem",
      "ChatGPT",
-     "Bong Joon-ho"
+     "Bong Joon-ho",
+     "Chae Bonggu"
     ],
     "queries": [
      "Hamin Chae Bonggu poem",
@@ -1466,7 +1481,8 @@
     "keywords": [
      "三行詩",
      "ChatGPT",
-     "奉俊昊"
+     "奉俊昊",
+     "Chae Bonggu"
     ],
     "queries": [
      "河玟 蔡Bonggu 三行詩",

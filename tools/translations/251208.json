@@ -906,7 +906,8 @@
      "Secret Santa",
      "locker",
      "note",
-     "cheesy"
+     "cheesy",
+     "Manitto"
     ],
     "queries": [
      "Yejun Noah locker",
@@ -949,7 +950,8 @@
      "Secret Santa",
      "confession",
      "accident",
-     "mix-up"
+     "mix-up",
+     "Manitto"
     ],
     "queries": [
      "Yejun forgot Secret Santa",
@@ -1621,40 +1623,34 @@
    "ja": {
     "summary": "ノアとイェジュンがバンビ、ウノ、ハミンにも「Good Goodbye」をやってほしいと言い、ウノのコメントを読む",
     "keywords": [
-     "バンビ",
-     "ウノ",
-     "ハミン",
      "デンラズ"
     ],
     "queries": [
      "ノア デンラズ Good Goodbye",
-     "ウノ 自信ない"
+     "ウノ 自信ない",
+     "バンビ ウノ ハミン Good Goodbye"
     ]
    },
    "en": {
     "summary": "Noah and Yejun say they want Bamby, Eunho, and Hamin to perform Good Goodbye too, reading Eunho’s reply comment",
     "keywords": [
-     "Bamby",
-     "Eunho",
-     "Hamin",
      "Danlaz"
     ],
     "queries": [
      "Noah Danlaz Good Goodbye",
-     "Eunho no confidence"
+     "Eunho no confidence",
+     "Bamby Eunho Hamin Good Goodbye"
     ]
    },
    "tw": {
     "summary": "諾亞與藝俊希望斑比、銀虎、河玟也能跳《Good Goodbye》，並念出銀虎的留言",
     "keywords": [
-     "斑比",
-     "銀虎",
-     "河玟",
      "Danlaz"
     ],
     "queries": [
      "諾亞 Danlaz Good Goodbye",
-     "銀虎 沒自信"
+     "銀虎 沒自信",
+     "斑比 銀虎 河玟 Good Goodbye"
     ]
    }
   },
@@ -1989,12 +1985,14 @@
     ]
    },
    "tw": {
-    "summary": "藝俊擲出五個1成功拿下快艇50分，諾亞超後悔以為只有5分而放棄快艇格",
+    "summary": "藝俊擲出五個1，在遊艇骰子成功拿下50分，諾亞超後悔以為只有5分而放棄那一格",
     "keywords": [
      "快艇",
      "50分",
      "逆轉",
-     "後悔"
+     "後悔",
+     "Yacht 骰子遊戲",
+     "五個1 50分"
     ],
     "queries": [
      "藝俊 快艇50分",

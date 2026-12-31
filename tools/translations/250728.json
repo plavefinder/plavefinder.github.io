@@ -622,7 +622,8 @@
     "keywords": [
      "コナン",
      "明太子",
-     "赤ちゃん口調"
+     "赤ちゃん口調",
+     "コナン ジョナン ユナン ミョンラン"
     ],
     "queries": [
      "ハミン コナン ダジャレ",
@@ -634,7 +635,8 @@
     "keywords": [
      "Conan",
      "mentaiko",
-     "baby voice"
+     "baby voice",
+     "Conan jonan yunan myeongnan"
     ],
     "queries": [
      "Hamin Conan pun",
@@ -646,7 +648,8 @@
     "keywords": [
      "柯南",
      "明太子",
-     "寶寶語氣"
+     "寶寶語氣",
+     "Conan jonan yunan myeongnan"
     ],
     "queries": [
      "河玟 柯南 諧音梗",
@@ -662,7 +665,8 @@
     "keywords": [
      "リンゴみたいな僕の顔",
      "メリーゴーラウンドの目",
-     "家事"
+     "家事",
+     "家事 カク"
     ],
     "queries": [
      "イェジュン リンゴみたいな僕の顔",
@@ -674,7 +678,8 @@
     "keywords": [
      "apple face song",
      "merry-go-round eyes",
-     "chores"
+     "chores",
+     "housework kak meme"
     ],
     "queries": [
      "Yejun apple face song",
@@ -686,7 +691,8 @@
     "keywords": [
      "像蘋果一樣的臉",
      "旋轉木馬的眼睛",
-     "家事"
+     "家事",
+     "家事 kak 迷因"
     ],
     "queries": [
      "藝俊 蘋果臉",
@@ -1241,7 +1247,8 @@
      "リジュラン",
      "ラジュラン",
      "睡眠麻酔",
-     "皮膚科"
+     "皮膚科",
+     "Rajuran"
     ],
     "queries": [
      "ウノ ラジュラン",
@@ -1267,7 +1274,8 @@
      "麗珠蘭",
      "拉珠蘭",
      "舒眠麻醉",
-     "醫美"
+     "醫美",
+     "Rajuran"
     ],
     "queries": [
      "銀虎 拉珠蘭",
@@ -1837,7 +1845,8 @@
      "手紙",
      "言い間違い",
      "統治",
-     "虫歯"
+     "虫歯",
+     "tongchi toechi chungchi"
     ],
     "queries": [
      "バンビ 月曜病 統治",
@@ -1845,12 +1854,13 @@
     ]
    },
    "en": {
-    "summary": "While writing letters to PL:RADIO, Bamby cracks everyone up by accidentally saying “ruling over Monday blues” instead of curing it",
+    "summary": "While writing letters to PL:RADIO, Bamby says tongchi (rule over) instead of toechi (drive away) Monday blues, prompting jokes about cavities (chungchi)",
     "keywords": [
      "letter",
      "slip of tongue",
      "rule",
-     "cavity"
+     "cavity",
+     "tongchi toechi chungchi"
     ],
     "queries": [
      "Bamby Monday blues rule",
@@ -1858,12 +1868,13 @@
     ]
    },
    "tw": {
-    "summary": "成員們寫信給PL:RADIO時，斑比口誤把「擊退」星期一症候群說成「統治」，引發全場爆笑",
+    "summary": "成員寫信給PL:RADIO時，斑比把擊退（toechi）星期一症候群唸成統治（tongchi），還引出蛀牙（chungchi）的諧音梗",
     "keywords": [
      "信件",
      "口誤",
      "統治",
-     "蛀牙"
+     "蛀牙",
+     "tongchi toechi chungchi"
     ],
     "queries": [
      "斑比 統治星期一症候群",
@@ -1918,7 +1929,7 @@
    "start": 7141,
    "ko": "노아가 F라고 말하자 하민이 에프킬라라고 놀리고 밤비가 발음이 아니라 단어를 모르는 거라고 통치로 맞받아친다",
    "ja": {
-    "summary": "ノアがFだと言うとハミンが「エフキラー」といじり、バンビは発音ではなく単語を知らないんだと「統治」でやり返す",
+    "summary": "ノアがFだと言うとハミンが殺虫剤「エフキラー」でいじり、PL:RADIOで成長したのであとは発音練習だけだとノアが言うと、バンビが発音ではなく単語を知らないんだと言う",
     "keywords": [
      "エフキラー",
      "統治",
@@ -1927,33 +1938,38 @@
     ],
     "queries": [
      "ノア エフキラー",
-     "バンビ ノア 統治"
+     "バンビ ノア 統治",
+     "ノア バンビ 統治 反撃"
     ]
    },
    "en": {
-    "summary": "When Noah says he’s an F, Hamin jokes “F-killer,” and Bamby claps back about “ruling” saying Noah doesn’t know words",
+    "summary": "When Noah says he’s an F, Hamin jokes “F-killer” (an insecticide); Noah says he grew a lot on PL:RADIO and just needs pronunciation practice, but Bamby says it’s the words he doesn’t know",
     "keywords": [
      "F-killer",
      "ruling",
      "slip of tongue",
-     "triggered"
+     "triggered",
+     "F-killer insecticide"
     ],
     "queries": [
      "Noah F-killer",
-     "Bamby Noah ruling"
+     "Bamby Noah ruling",
+     "Noah Bamby tongchi comeback"
     ]
    },
    "tw": {
-    "summary": "諾亞說自己是F人，河玟虧他是「F殺手」，斑比則拿「統治」反擊說他不是發音問題是不懂詞彙",
+    "summary": "諾亞說自己是F人，河玟拿殺蟲劑「F-killer」虧他；諾亞說做PL:RADIO成長很多，只差練發音，斑比卻說他不是發音問題，是不懂詞彙",
     "keywords": [
      "F殺手",
      "統治",
      "口誤",
-     "被戳到"
+     "被戳到",
+     "F-killer 殺蟲劑"
     ],
     "queries": [
      "諾亞 F殺手",
-     "斑比 諾亞 統治"
+     "斑比 諾亞 統治",
+     "諾亞 斑比 統治反擊"
     ]
    }
   },

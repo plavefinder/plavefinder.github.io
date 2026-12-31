@@ -654,16 +654,18 @@
     ]
    },
    "tw": {
-    "summary": "看著日本出道單曲的氛圍預告A，銀虎說地鐵冷氣很冷，斑比說手把太高了",
+    "summary": "看著日本出道單曲的氛圍預告A，銀虎說地下鐵冷氣很冷，斑比說吊環太高了",
     "keywords": [
      "日本出道",
      "氛圍預告",
      "捷運",
-     "手把"
+     "手把",
+     "日本地下鐵"
     ],
     "queries": [
      "PLAVE 氛圍預告 捷運",
-     "斑比 手把"
+     "斑比 手把",
+     "斑比 吊環"
     ]
    }
   },
@@ -755,7 +757,8 @@
     "keywords": [
      "コンセプトフォト",
      "タヌクワン",
-     "ポーズ再現"
+     "ポーズ再現",
+     "ttaneukwang"
     ],
     "queries": [
      "ウノ タヌクワン",
@@ -767,7 +770,8 @@
     "keywords": [
      "concept photo",
      "Taneukwang",
-     "pose"
+     "pose",
+     "ttaneukwang"
     ],
     "queries": [
      "Eunho Taneukwang",
@@ -779,7 +783,8 @@
     "keywords": [
      "概念照",
      "暖狼王",
-     "重現姿勢"
+     "重現姿勢",
+     "ttaneukwang"
     ],
     "queries": [
      "銀虎 暖狼王",
@@ -1585,10 +1590,7 @@
    "ja": {
     "summary": "ハミンが五目並べ1試合目でバンビに勝ち、ウノとの2試合目でも勝利する",
     "keywords": [
-     "五目並べ",
-     "ハミン",
-     "バンビ",
-     "ウノ"
+     "五目並べ"
     ],
     "queries": [
      "ハミン 五目並べ 勝利",
@@ -1598,10 +1600,7 @@
    "en": {
     "summary": "Hamin beats Bamby in game 1 of Omok and then takes down Eunho in game 2 as well",
     "keywords": [
-     "Omok",
-     "Hamin",
-     "Bamby",
-     "Eunho"
+     "Omok"
     ],
     "queries": [
      "Hamin Omok win",
@@ -1611,10 +1610,7 @@
    "tw": {
     "summary": "河玟在五子棋第一局贏過斑比，接著在與銀虎的第二局也拿下勝利",
     "keywords": [
-     "五子棋",
-     "河玟",
-     "斑比",
-     "銀虎"
+     "五子棋"
     ],
     "queries": [
      "河玟 五子棋 獲勝",

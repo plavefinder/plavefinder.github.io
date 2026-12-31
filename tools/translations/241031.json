@@ -223,7 +223,6 @@
    "ja": {
     "summary": "ウノとノアがカフェの壁に大きな木を描いたバンビの絵は心に響かなかったと不合格にする",
     "keywords": [
-     "バンビ",
      "木の絵",
      "不合格",
      "落書き"
@@ -236,7 +235,6 @@
    "en": {
     "summary": "Eunho and Noah say Bamby’s big tree drawing on the cafe wall didn’t move their hearts and give it a fail",
     "keywords": [
-     "Bamby",
      "tree drawing",
      "fail",
      "doodle"
@@ -249,7 +247,6 @@
    "tw": {
     "summary": "銀虎和諾亞說斑比在咖啡廳牆上畫的大樹沒打動人心，給了他不合格",
     "keywords": [
-     "斑比",
      "畫樹",
      "不合格",
      "塗鴉"
@@ -267,7 +264,6 @@
     "summary": "ノアが作業室のプロジェクト画面とハミンの鏡フォトゾーンに気づいたPLLIのセンスを褒める",
     "keywords": [
      "作業室",
-     "ハミン",
      "鏡フォトゾーン",
      "PLLIログ"
     ],
@@ -280,7 +276,6 @@
     "summary": "Noah praises PLLI’s sharp eye for recognizing the studio project screen and Hamin’s mirror photo zone",
     "keywords": [
      "studio",
-     "Hamin",
      "mirror photo zone",
      "PLLI vlog"
     ],
@@ -293,7 +288,6 @@
     "summary": "諾亞稱讚PLLI一眼就認出工作室專案畫面和河玟的鏡子拍照區很有品味",
     "keywords": [
      "工作室",
-     "河玟",
      "鏡子拍照區",
      "PLLI vlog"
     ],
@@ -526,8 +520,7 @@
     "keywords": [
      "両親",
      "学芸会",
-     "Pump Up The Volume",
-     "バンビ"
+     "Pump Up The Volume"
     ],
     "queries": [
      "ノア ウノ 両親 出し物",
@@ -539,8 +532,7 @@
     "keywords": [
      "parents",
      "talent show",
-     "Pump Up The Volume",
-     "Bamby"
+     "Pump Up The Volume"
     ],
     "queries": [
      "Noah Eunho parents talent show",
@@ -552,8 +544,7 @@
     "keywords": [
      "父母",
      "才藝發表會",
-     "Pump Up The Volume",
-     "斑比"
+     "Pump Up The Volume"
     ],
     "queries": [
      "諾亞 銀虎 父母 才藝表演",
@@ -655,7 +646,6 @@
     "keywords": [
      "プンオパン",
      "心理テスト",
-     "イェジュン",
      "泣き虫"
     ],
     "queries": [
@@ -668,7 +658,6 @@
     "keywords": [
      "bungeoppang",
      "personality test",
-     "Yejun",
      "crybaby"
     ],
     "queries": [
@@ -681,7 +670,6 @@
     "keywords": [
      "鯛魚燒",
      "心理測驗",
-     "藝俊",
      "愛哭鬼"
     ],
     "queries": [
@@ -784,12 +772,12 @@
     "keywords": [
      "ハミン誕生日",
      "褒め監獄",
-     "放送事故",
-     "イェジュン"
+     "放送事故"
     ],
     "queries": [
      "ノア 褒め監獄",
-     "ウノ ハミン 誕生日"
+     "ウノ ハミン 誕生日",
+     "イェジュン 褒め監獄"
     ]
    },
    "en": {
@@ -797,12 +785,12 @@
     "keywords": [
      "Hamin birthday",
      "praise prison",
-     "broadcast glitch",
-     "Yejun"
+     "broadcast glitch"
     ],
     "queries": [
      "Noah praise prison",
-     "Eunho Hamin birthday"
+     "Eunho Hamin birthday",
+     "Yejun praise prison"
     ]
    },
    "tw": {
@@ -810,12 +798,12 @@
     "keywords": [
      "河玟生日",
      "稱讚監獄",
-     "直播事故",
-     "藝俊"
+     "直播事故"
     ],
     "queries": [
      "諾亞 稱讚監獄",
-     "銀虎 河玟 生日"
+     "銀虎 河玟 生日",
+     "藝俊 稱讚監獄"
     ]
    }
   },
@@ -825,7 +813,6 @@
    "ja": {
     "summary": "ノアが最近ハミンがオヤジギャグを言っていて「気に入った」と言うと驚愕していたと話す",
     "keywords": [
-     "ハミン",
      "オヤジギャグ",
      "ノライン",
      "驚愕"
@@ -838,7 +825,6 @@
    "en": {
     "summary": "Noah shares that Hamin has been telling dad jokes lately and looked horrified when Noah said he approved of him",
     "keywords": [
-     "Hamin",
      "dad joke",
      "No line",
      "horrified"
@@ -851,7 +837,6 @@
    "tw": {
     "summary": "諾亞爆料河玟最近常講大叔笑話，還說他一聽到諾亞說「我很滿意」就大驚失色",
     "keywords": [
-     "河玟",
      "大叔笑話",
      "諾line",
      "驚恐"
@@ -1083,40 +1068,34 @@
    "ja": {
     "summary": "ノアとウノがメンバーの絵の順位をつけ、ノアはハミンは保留にしてバンビには勝てると自信を見せる",
     "keywords": [
-     "絵の順位",
-     "ハミン",
-     "バンビ",
-     "イェジュン"
+     "絵の順位"
     ],
     "queries": [
      "ノア 絵の順位",
-     "ウノ ミスタードー"
+     "ウノ ミスタードー",
+     "ハミン バンビ 絵の順位"
     ]
    },
    "en": {
     "summary": "Noah and Eunho rank the members’ drawing skills; Noah puts Hamin on hold and says he can definitely beat Bamby",
     "keywords": [
-     "drawing ranking",
-     "Hamin",
-     "Bamby",
-     "Yejun"
+     "drawing ranking"
     ],
     "queries": [
      "Noah drawing ranking",
-     "Eunho Mr. Dough"
+     "Eunho Mr. Dough",
+     "Hamin Bamby drawing rankings"
     ]
    },
    "tw": {
     "summary": "諾亞和銀虎幫成員的畫技排名，諾亞把河玟列為保留並自信表示能贏過斑比",
     "keywords": [
-     "畫技排名",
-     "河玟",
-     "斑比",
-     "藝俊"
+     "畫技排名"
     ],
     "queries": [
      "諾亞 畫技排名",
-     "銀虎 Mr. Dough"
+     "銀虎 Mr. Dough",
+     "河玟 斑比 畫技排名"
     ]
    }
   },
@@ -1126,7 +1105,6 @@
    "ja": {
     "summary": "ノアが配信を見ないと言うバンビを「自分のことは棚に上げている」と追及すると、ウノがバンビの誕生日電話の話を明かす",
     "keywords": [
-     "バンビ",
      "棚に上げる",
      "誕生日電話",
      "タイムライン"
@@ -1139,7 +1117,6 @@
    "en": {
     "summary": "Noah calls Bamby hypocritical for saying Noah doesn’t watch streams, and Eunho brings up a story from Bamby’s birthday call",
     "keywords": [
-     "Bamby",
      "hypocrisy",
      "birthday call",
      "timeline"
@@ -1152,7 +1129,6 @@
    "tw": {
     "summary": "諾亞指責說他不看直播的斑比是雙標，銀虎也爆出斑比生日通話時的趣事",
     "keywords": [
-     "斑比",
      "雙標",
      "生日電話",
      "時間軸"
@@ -1250,42 +1226,45 @@
    "start": 3927,
    "ko": "노아가 프로돌을 하겠다고 선언한 칼리고 말투를 흉내 내며 하민에게 거마비가 밀렸다고 상황극을 한다",
    "ja": {
-    "summary": "ノアがプロアイドルをやると宣言したCaligoの口調を真似して、ハミンに出演料を未払いにされたとコントをする",
+    "summary": "ノアがプロアイドル宣言をしたCaligoの口調を真似し、ハミンから交通費をまだもらっていないという寸劇をする",
     "keywords": [
      "Caligo",
      "コント",
      "出演料",
-     "ハミン"
+     "交通費"
     ],
     "queries": [
      "ノア Caligo コント",
-     "ウノ 出演料"
+     "ウノ 出演料",
+     "ハミン Caligo 交通費"
     ]
    },
    "en": {
-    "summary": "Noah imitates Caligo’s tone announcing he’ll become a pro idol and acts out a skit saying Hamin owes him appearance fees",
+    "summary": "Noah imitates Caligo announcing he’ll become a pro idol, acting out a skit about Hamin owing him travel expenses",
     "keywords": [
      "Caligo",
      "skit",
      "appearance fee",
-     "Hamin"
+     "travel expenses"
     ],
     "queries": [
      "Noah Caligo skit",
-     "Eunho appearance fee"
+     "Eunho appearance fee",
+     "Hamin Caligo travel expenses"
     ]
    },
    "tw": {
-    "summary": "諾亞模仿宣告要當專業偶像的Caligo語氣，演起被河玟拖欠通告費的情境劇",
+    "summary": "諾亞模仿宣告要當專業偶像的Caligo語氣，演起被河玟積欠車馬費的情境劇",
     "keywords": [
      "Caligo",
      "情境劇",
      "通告費",
-     "河玟"
+     "車馬費"
     ],
     "queries": [
      "諾亞 Caligo 情境劇",
-     "銀虎 通告費"
+     "銀虎 通告費",
+     "河玟 Caligo 車馬費"
     ]
    }
   },
