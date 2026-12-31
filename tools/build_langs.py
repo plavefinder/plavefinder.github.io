@@ -144,10 +144,13 @@ def build(lang, folder, name, ko, state, files):
         rows = [(n, [*r[:4], text[order[r[0]]][r[1]]]) for n, r in enumerate(u.read(u.DATA / f'cat-{k}.json')) if r[1] in text.get(order[r[0]], {})]
         out[f'cat-{k}.json'] = u.dump([r for _, r in rows])
         groups.append([k, names[k][lang], len(rows), sum(n < first for n, _ in rows)])
+    for k in [k for m in ko.get('more', {}) for k in (['start'] if m == 'start' else [f'any{n}' for n in range(u.ANY)])]:
+        out[f'cat-{k}.json'] = u.dump([[*r[:4], text[order[r[0]]][r[1]]] for r in u.read(u.DATA / f'cat-{k}.json') if r[1] in text.get(order[r[0]], {})])
     mark = lambda n: hashlib.sha1(out[n].encode()).hexdigest()[:10]
     out['manifest.json'] = u.dump({
         'tips': list(dict.fromkeys(w for b in blocks('tips.txt') for w in b.get(lang, []))), 'terms': [w for w, _ in W],
         'cats': [[*g, mark(f'cat-{g[0]}.json')] for g in groups],
+        'more': u.more(out, u.read(u.TOOLS / 'cats.json'), lang) if ko.get('more') else {},
         'files': [[f'{lang}/{n}', mark(n), len(vs)] for n, vs in files], 'episodes': mark('episodes.json'),
         'ko': {'files': ko['files'], 'episodes': ko['episodes']}, 'videos': ko['videos']})
     out['state.json'] = json.dumps({i: done[i] for i in sorted(done) if i in sig}, indent=0)

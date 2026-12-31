@@ -325,6 +325,20 @@ def episodes(V):
     return out
 
 
+ANY = 48      # 아무 장면이나 보기를 나눠 담는 파일 수
+
+
+def more(out, book, lang):
+    """입덕 추천과 아무 장면 버튼: {이름, 파일 표시}"""
+    sha = lambda ns: hashlib.sha1(''.join(out[n] for n in ns).encode()).hexdigest()[:10]
+    m = {}
+    if out.get('cat-start.json', '[]') != '[]':
+        m['start'] = [book['start']['name'][lang], sha(['cat-start.json']), len(json.loads(out['cat-start.json'])), book['start']['first']]
+    if 'cat-any0.json' in out:
+        m['any'] = [book['any']['name'][lang], sha([f'cat-any{n}.json' for n in range(ANY)]), ANY]
+    return m
+
+
 def cats(V, ep):
     """첫 화면의 장면 모음(tools/cats.json). 에피소드 키워드로 자동으로 나눈다. 앞에 picks, 나머지는 방송 순서"""
     p, out = TOOLS / 'cats.json', {}
@@ -341,8 +355,8 @@ def cats(V, ep):
             # 띄어쓴 말은 추천 검색어라서 뺀다. 한 방송 전체에 붙은 말(생일 등)은 설명에도 나올 때만 본다
             flat = re.sub(r'\W', '', e[3])
             rows.append((vi, e, [(w, n[w] < 8 or w in flat) for w in ws if ' ' not in w]))
-    out['list'] = []
-    for c in read(p)['cats']:
+    out['list'], used, book = [], set(), read(p)
+    for c in book['cats']:
         rx, no = re.compile(c['rx']), re.compile(c['not'] or '(?!)')
         first = {(d, t): k for k, (d, t) in enumerate(map(tuple, c['picks']))}
         mine = [[vi, e[0], times(V[vi])[e[2]], sum(1 << who.index(m) for m in e[5] if m in who), e[3]]
@@ -351,6 +365,18 @@ def cats(V, ep):
         mine.sort(key=rank)
         out[f"cat-{c['key']}.json"] = dump(mine)
         out['list'].append([c['key'], c['name'], len(mine), sum(rank(r) < 999 for r in mine)])
+        used |= {(r[0], r[1]) for r in mine}
+    row = lambda vi, e: [vi, e[0], times(V[vi])[e[2]], sum(1 << who.index(m) for m in e[5] if m in who), e[3]]
+    if 'start' in book:      # 입덕 추천: 적어 둔 순서대로
+        have = {(V[vi]['date'][2:].replace('-', ''), e[0]): (vi, e) for vi, e, _ in rows}
+        out['cat-start.json'] = dump([row(*have[d, t]) for d, t in book['start']['picks'] if (d, t) in have])
+    if 'any' in book:        # 아무 장면: 어느 모음에도 없는 장면. 방송 번호로 고르게 나눈 파일 하나만 받는다
+        part = [[] for _ in range(ANY)]
+        for vi, e, _ in rows:
+            if (vi, e[0]) not in used:
+                part[int(hashlib.sha1(f"{V[vi]['id']}:{e[0]}".encode()).hexdigest(), 16) % ANY].append(row(vi, e))
+        for n, x in enumerate(part):
+            out[f'cat-any{n}.json'] = dump(x)
     return out.pop('list'), out
 
 
@@ -414,6 +440,7 @@ def publish(files, state, model=None):
     tips = [w.strip() for w in tips.read_text('utf-8-sig').splitlines() if w.strip()] if tips.exists() else []
     out['manifest.json'] = json.dumps({
         'tips': tips, 'cats': [[k, name['ko'], n, first, mark(f'cat-{k}.json')] for k, name, n, first in groups],
+        'more': more(out, read(TOOLS / 'cats.json'), 'ko') if (TOOLS / 'cats.json').exists() else {},
         'rows': sum(len(v['d']) for v in V),
         'files': [[n, mark(n), len(vs)] for n, vs in files],
         'scenes': mark('scenes.json'), 'related': mark('related.json'), 'episodes': mark('episodes.json'),
