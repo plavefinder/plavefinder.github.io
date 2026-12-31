@@ -10,8 +10,8 @@
    "<p class=\"since\">Since 2026. 字幕や動画など、PLAVEのコンテンツに関するすべての権利はVLASTに帰属します。</p>"
   ],
   [
-   "const CAT = { ask: '이런 장면은 어때요?', home: '‹ 메인화면', all: '전체', next: '다른 장면', none: '여기에 맞는 장면이 없어요', say: '앞뒤 대화', shut: '접기', wait: '여는 중…', fail: '받지 못했어요. 다시 누르기', n: '개', member: '멤버' };",
-   "const CAT = { ask: 'こんなシーンはどう？', home: '‹ メイン画面', all: '全員', next: 'ほかのシーン', none: '当てはまるシーンがありません', say: '前後の会話', shut: '閉じる', wait: '読み込み中…', fail: '読み込めませんでした。もう一度押す', n: '件', member: 'メンバー' };"
+   "const CAT = { ask: '이런 장면은 어때요?', home: '‹ 메인화면', all: '전체', next: '다른 장면', none: '여기에 맞는 장면이 없어요', say: '앞뒤 대화', shut: '접기', wait: '여는 중…', fail: '받지 못했어요. 다시 누르기', n: '개', member: '멤버', short: {} };",
+   "const CAT = { ask: 'こんなシーンはどう？', home: '‹ ホーム', all: '全員', next: 'ほかのシーン', none: '当てはまるシーンがありません', say: '前後の会話', shut: '閉じる', wait: '読み込み中…', fail: '読み込みに失敗しました。再試行', n: '件', member: 'メンバー', short: { behind: '裏話', any: '隠れたシーン' } };"
   ],
   [
    "<html lang=\"ko\"><head>",

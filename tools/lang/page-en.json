@@ -10,8 +10,8 @@
    "<p class=\"since\">Since 2026. All rights to PLAVE content, including subtitles and videos, belong to VLAST.</p>"
   ],
   [
-   "const CAT = { ask: '이런 장면은 어때요?', home: '‹ 메인화면', all: '전체', next: '다른 장면', none: '여기에 맞는 장면이 없어요', say: '앞뒤 대화', shut: '접기', wait: '여는 중…', fail: '받지 못했어요. 다시 누르기', n: '개', member: '멤버' };",
-   "const CAT = { ask: 'How about these moments?', home: '‹ Home', all: 'All', next: 'Show others', none: 'No moments match', say: 'Show context', shut: 'Hide', wait: 'Loading…', fail: 'Couldn’t load. Tap to retry', n: '', member: 'Member' };"
+   "const CAT = { ask: '이런 장면은 어때요?', home: '‹ 메인화면', all: '전체', next: '다른 장면', none: '여기에 맞는 장면이 없어요', say: '앞뒤 대화', shut: '접기', wait: '여는 중…', fail: '받지 못했어요. 다시 누르기', n: '개', member: '멤버', short: {} };",
+   "const CAT = { ask: 'How about these moments?', home: '‹ Home', all: 'All', next: 'Show others', none: 'No moments match', say: 'Show context', shut: 'Hide', wait: 'Loading…', fail: 'Couldn’t load. Tap to retry', n: '', member: 'Member', short: { song: 'Music', behind: 'Behind', any: 'Discover' } };"
   ],
   [
    "<html lang=\"ko\"><head>",

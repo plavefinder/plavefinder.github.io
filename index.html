@@ -114,6 +114,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 #q:not(:placeholder-shown){padding-right:100px}#clear{right:51px}#find{position:absolute;right:7px;top:7px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--ac);color:#fff}#find svg{position:static;width:22px}
 /* 장면 모음 */
 #home .cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#home .cats button{display:flex;align-items:center;gap:10px;min-height:58px;padding:0 14px;border-radius:16px;text-align:left;white-space:normal;line-height:1.25;font-size:16px;font-weight:700}.cats svg,.cell svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}.cats svg{flex:none;width:26px;height:26px;stroke-width:2;color:var(--link)}
+#home .cats i{font-style:normal}#home .cats .tiny{display:none}@media(max-width:480px){#home .cats .full{display:none}#home .cats .tiny{display:inline}#home .cats button{white-space:nowrap!important}}@media(max-width:350px){#home .cats button{font-size:14px!important;gap:6px!important;padding:0 8px!important}}
 #home .two{margin-top:9px}@media(min-width:760px){#home .two{grid-template-columns:repeat(2,minmax(0,1fr))!important}#home .two button{justify-content:center}}
 @media(max-width:380px){#home .cats button{gap:8px;padding:0 11px;letter-spacing:-.02em}}
 @media(min-width:760px){#home .cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -591,17 +592,18 @@ function home(on) {
   if (on) shelf(h);
 }
 // ---- 장면 모음: tools/cats.json의 규칙으로 나눈 에피소드. 누른 모음의 파일 하나만 받는다 ----
-const CAT = { ask: '이런 장면은 어때요?', home: '‹ 메인화면', all: '전체', next: '다른 장면', none: '여기에 맞는 장면이 없어요', say: '앞뒤 대화', shut: '접기', wait: '여는 중…', fail: '받지 못했어요. 다시 누르기', n: '개', member: '멤버' };
+const CAT = { ask: '이런 장면은 어때요?', home: '‹ 메인화면', all: '전체', next: '다른 장면', none: '여기에 맞는 장면이 없어요', say: '앞뒤 대화', shut: '접기', wait: '여는 중…', fail: '받지 못했어요. 다시 누르기', n: '개', member: '멤버', short: {} };      // short: 휴대폰에서 대신 보여 줄 짧은 이름
+const label = (k, name) => CAT.short[k] ? [el('i', 'full', name), el('i', 'tiny', CAT.short[k])] : [name];
 const ICON = { start: '<path d="M13 5l2.500 6.500L22 14l-6.500 2.500L13 23l-2.500-6.500L4 14l6.500-2.500zM23 4v6M20 7h6M23 20v5M20.500 22.500h5"/>', any: '<path d="M4 9h4c7 0 7 12 14 12h4M4 21h4c2.500 0 4-1.500 5.200-3.500M17 12.500C18.200 10.500 19.700 9 22 9h4M23 5.500L26.500 9 23 12.500M23 17.500l3.500 3.500-3.500 3.500"/>', fun: '<circle cx="15" cy="15" r="12"/><path d="M9 17c2 5 10 5 12 0zM10.5 11v.5M19.5 11v.5"/>', song: '<path d="M11 22V7l13-3v15"/><circle cx="8" cy="22" r="3"/><circle cx="21" cy="19" r="3"/>', food: '<path d="M4 15h22a11 11 0 0 1-22 0zM11 10c-2-3 2-3 0-6M18 10c-2-3 2-3 0-6"/>', game: '<rect x="3" y="8" width="24" height="15" rx="7"/><path d="M8 15.500h5M10.500 13v5M20 14v.2M22.500 17v.2"/>', touch: '<path d="M15 25C-4 13 9 1 15 10c6-9 19 3 0 15z"/>', behind: '<rect x="3" y="8" width="17" height="14" rx="3"/><path d="M20 13l7-4v12l-7-4"/>', daily: '<circle cx="15" cy="15" r="5.500"/><path d="M15 3v3M15 24v3M3 15h3M24 15h3M6.500 6.500l2 2M21.500 21.500l2 2M6.500 23.500l2-2M21.500 8.500l2-2"/>', plli: '<path d="M7 5h16a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5H7a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z"/><path d="M15 17.500c-7-4.500-2-9 0-5.500 2-3.500 7 1 0 5.500z"/>' };
 let cat = null, catWho = 0, catYear = '', catDeck = [], catAt = 0; const catRows = {};
 function shelves() {
   const d = el('div', 'cats');
-  for (const [k, name] of M.cats) { const b = el('button'); b.type = 'button'; b.innerHTML = `<svg viewBox="0 0 30 30" aria-hidden="true">${ICON[k] || ''}</svg>`; b.append(name); b.onclick = () => openCat(k); d.append(b); }
+  for (const [k, name] of M.cats) { const b = el('button'); b.type = 'button'; b.innerHTML = `<svg viewBox="0 0 30 30" aria-hidden="true">${ICON[k] || ''}</svg>`; b.append(...label(k, name)); b.onclick = () => openCat(k); d.append(b); }
   return d;
 }
 function doors() {      // 입덕 추천, 아무 장면이나 보기
   const d = el('div', 'cats two');
-  for (const k of ['start', 'any']) if (M.more?.[k]) { const b = el('button'); b.type = 'button'; b.innerHTML = `<svg viewBox="0 0 30 30" aria-hidden="true">${ICON[k]}</svg>`; b.append(M.more[k][0]); b.onclick = () => openCat(k); d.append(b); }
+  for (const k of ['start', 'any']) if (M.more?.[k]) { const b = el('button'); b.type = 'button'; b.innerHTML = `<svg viewBox="0 0 30 30" aria-hidden="true">${ICON[k]}</svg>`; b.append(...label(k, M.more[k][0])); b.onclick = () => openCat(k); d.append(b); }
   return d;
 }
 const isCat = k => M?.cats?.some(c => c[0] === k) || M?.more?.[k];
