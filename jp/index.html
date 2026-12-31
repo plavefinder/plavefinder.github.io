@@ -105,7 +105,7 @@ summary{cursor:pointer;color:var(--link);min-height:44px;padding-top:10px}detail
 .hit .say{margin:0;min-height:36px;padding:0;color:var(--link)}.hit+.say{margin-top:4px}
 @media(max-width:480px){.logo{font-size:19px;white-space:nowrap}.top span{font-size:13px}.card{padding:14px 13px}.ttl p span{margin:0}.play{min-height:44px}}
 #q:placeholder-shown{padding-right:10px!important}
-footer{margin-top:28px;word-break:normal;overflow-wrap:anywhere}footer li{margin-bottom:6px}footer .end{margin-top:14px;line-height:1.8}footer a{color:var(--link)}details[open]{padding-bottom:10px}
+footer{margin-top:28px;word-break:normal;overflow-wrap:anywhere}footer li{margin-bottom:6px}footer h4{margin:14px 0 6px;font-size:14px;color:var(--ink)}footer .care{margin:12px 0 0;line-height:1.7}footer .end{margin-top:14px;line-height:1.8}footer a{color:var(--link)}details[open]{padding-bottom:10px}
 .top h1{margin:0;font-size:inherit}.logo{color:inherit;text-decoration:none;min-height:44px;margin:-7px 0;border-radius:10px}
 @media(min-width:760px){#home button{padding:0 12px}}
 @media(min-width:760px){.mo{display:none}}
@@ -130,17 +130,25 @@ footer{margin-top:28px;word-break:normal;overflow-wrap:anywhere}footer li{margin
 <button id="main" class="back" type="button" hidden></button><div class="bar" id="bar" hidden><span id="count" role="status"></span><div><select id="year" aria-label="年"><option value="">すべての年</option></select><select id="who" aria-label="メンバー"><option value="">全メンバー</option><optgroup label="誰の話か"><option value="이야기-예준">イェジュンの話</option><option value="이야기-노아">ノアの話</option><option value="이야기-밤비">バンビの話</option><option value="이야기-은호">ウノの話</option><option value="이야기-하민">ハミンの話</option></optgroup><optgroup label="誰が話したか"><option value="1">イェジュン</option><option value="2">ノア</option><option value="3">バンビ</option><option value="4">ウノ</option><option value="5">ハミン</option></optgroup></select><select id="sort" aria-label="並び順"><option value="auto">関連度順</option><option value="new">新しい順</option><option value="old">古い順</option><option value="many">シーン数順</option></select></div></div>
 <div id="rel" hidden></div><div id="out"></div><div id="note" class="note" role="status" hidden></div><section id="home" aria-label="最近の検索、おすすめキーワード、保存したシーン" hidden></section><button id="more" hidden>もっと見る</button>
 </main>
-<footer><p id="foot"></p>
-<details><summary>検索方法とご案内</summary><ul>
-<li>複数のキーワードを入力すると、順番に関係なく、それらが一緒に出てくるシーンを検索できます。</li>
-<li>「20秒以内」と表示されるシーンでは、入力したキーワードが20秒以内の別々のセリフに出てきます。</li>
-<li>メンバー別に検索結果を絞り込めます。<br>・「ウノの話」：ウノが話題の中心になっているシーン<br>・「ウノ」：ウノが話しているシーン</li>
-<li>ひらがな・カタカナ、英字の大文字・小文字は区別されません。韓国語でも検索できます。</li>
-<li>タイムスタンプを押すと、そのシーンの2秒前から再生されます。</li>
-<li>「韓国語も表示」を押すと、日本語字幕と韓国語字幕を一緒に確認できます。</li>
-<li>☆を押すと、シーンを保存できます。<br class="mo">保存したシーンはトップページで確認でき、「開く」を押すと字幕が表示されます。<br class="mo">「韓国語も表示」で韓国語字幕も確認できます。<br>※お使いのブラウザにのみ保存されます。</li>
-<li>おすすめシーンやキーワード、シーンの説明は、AIが字幕を分析して作成したものです。誤りが含まれる場合があります。</li>
-</ul></details>
+<footer><details><summary>使い方とご案内</summary>
+<h4>検索する</h4><ul>
+<li>メンバー名と覚えているキーワードを一緒に入力してみてください。順番は問いません。韓国語でも検索できます。</li>
+<li>「20秒以内」は、キーワードが20秒以内の別々のセリフに出てくるシーンです。</li>
+<li>検索結果の「ウノの話」はウノが話題の中心のシーン、「ウノ」はウノが話しているシーンです。</li>
+</ul>
+<h4>シーンを探す</h4><ul>
+<li>おすすめシーンはメンバーや年で絞り込めます。</li>
+<li>隠れたシーンはランダムに1件ずつ表示されます。</li>
+<li>タイムスタンプを押すと、YouTubeでそのシーンの2秒前から再生されます。</li>
+<li>「韓国語も表示」を押すと、韓国語字幕も一緒に確認できます。</li>
+</ul>
+<h4>シーンを保存する</h4><ul>
+<li>☆を押すと保存できます。保存したシーンはトップページで字幕を見たり、動画リンク付きでコピーしたりできます。</li>
+<li>検索欄を押すと、最近の検索を確認・削除できます。</li>
+<li>保存したシーンと最近の検索はお使いのブラウザにのみ保存され、サイトデータを削除すると消えます。</li>
+</ul>
+</details>
+<p class="care">字幕は韓国語・日本語ともに、PLAVE LiveCapのものをそのまま使用しています。<br>AIによるおすすめやシーンの説明、翻訳、検索結果、話者の判定には、誤りが含まれる場合があります。</p>
 <p class="end">PLLIが運営する非公式サイトです。<br>字幕提供元： <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>ご意見・不具合のご連絡： <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p><p class="since">Since 2026. 字幕や動画など、PLAVEのコンテンツに関するすべての権利はVLASTに帰属します。</p></footer>
 </div>
 <script>window.PAGE = {"lang":"ja","who":{"1":"イェジュン","2":"ノア","3":"バンビ","4":"ウノ","5":"ハミン"},"names":{"1":["イェジュン","イエジュン","ナムイェジュン","ナムイェジュン","ナムリーダー","yejun","예준"],"2":["ノア","ハンノア","noah"],"3":["バンビ","チェバンビ","チェボング","ボング","ポング","bamby"],"4":["ウノ","ドウノ","トウノ","ドウノ","ウンホ","eunho"],"5":["ハミン","ユハミン","ユハミン","カムゴ","hamin"]},"called":{"1":["イェジュン"],"2":["ノア"],"3":["バンビ","ボング"],"4":["ウノ","ウンホ"],"5":["ハミン"]},"filler":["話","こと","時","とき","シーン","場面","動画","ライブ","配信","回","放送","エピソード","いつ","もの","やつ","する","した","して","いる","ある","なる","言う","言った","です","ます","から","ので","けど","だけ","ながら","ときに","という","みたいな","んだ","さん"],"like":[["ダンス","踊","振り付け","振付"],["泣","涙","号泣","ウルウル"],["笑","爆笑","ツボ"],["拗ね","すね","いじけ","スネ"],["練習","レッスン"],["来日","日本に来","日本に行","日本出張","日本へ"],["驚","びっくり","ビックリ"],["風呂","シャワー"],["喧嘩","けんか","ケンカ","言い合い"],["美味し","おいし","旨"],["可愛","かわい"],["怖","ホラー"],["嘘","ウソ"],["褒め","称賛"],["誕生日","バースデー"],["料理","作っ"],["酒","ビール","飲み"]],"inKo":"韓国語も表示","noKo":"韓国語を非表示"};</script>
@@ -870,7 +878,6 @@ async function load() {
   const pile = l => { let from = 0; return l.map(([name, mark, count]) => { const f = { name, mark, count, from }; from += count; return f; }); }; FILES = pile(M.files);
   if (JA) { FS[L] = FILES; FS.ko = pile(M.ko.files); ready = RS[L]; setTerms(M.terms); }
   $('info').textContent = `動画${V.length}本`;
-  $('foot').replaceChildren('字幕はPLAVE LiveCapのものをそのまま使用しています。 ', el('br', 'mo'), '翻訳や検索結果、話者の判定に誤りが含まれる場合があります。');
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k + '年', k));
   cat = history.state?.cat || null; search(); tidy();
 }
