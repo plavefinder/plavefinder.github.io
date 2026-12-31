@@ -114,6 +114,7 @@ footer{margin-top:28px;word-break:normal;overflow-wrap:anywhere}footer li{margin
 #q:not(:placeholder-shown){padding-right:100px}#clear{right:51px}#find{position:absolute;right:7px;top:7px;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--ac);color:#fff}#find svg{position:static;width:22px}
 /* 장면 모음 */
 #home .cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#home .cats button{display:flex;align-items:center;gap:10px;min-height:58px;padding:0 14px;border-radius:16px;text-align:left;white-space:normal;line-height:1.25;font-size:16px;font-weight:700}.cats svg,.cell svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}.cats svg{flex:none;width:26px;height:26px;stroke-width:2;color:var(--link)}
+#home .two{margin-top:9px}@media(min-width:760px){#home .two{grid-template-columns:repeat(2,minmax(0,1fr))!important}#home .two button{justify-content:center}}
 @media(max-width:380px){#home .cats button{gap:8px;padding:0 11px;letter-spacing:-.02em}}
 @media(min-width:760px){#home .cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* 최근 검색어: 검색창을 눌렀을 때만 */
@@ -587,24 +588,49 @@ function home(on) {
     const fill = l => d.replaceChildren(...l.map(w => { const b = el('button', '', w); b.type = 'button'; b.onclick = () => ask(w); return b; }));
     x.type = 'button'; x.onclick = () => act(fill); t.append(x); fill(words); h.append(t, d);
   };
-  if (on && M?.cats?.length) h.append(el('h3', '', CAT.ask), shelves());
+  if (on && M?.cats?.length) h.append(el('h3', '', CAT.ask), shelves(), doors());
   if (tips.length) row('おすすめキーワード', tips, 'ほかのキーワード', fill => fill(deal()));
   if (on) shelf(h);
 }
 // ---- 장면 모음: tools/cats.json의 규칙으로 나눈 에피소드. 누른 모음의 파일 하나만 받는다 ----
 const CAT = { ask: 'こんなシーンはどう？', home: '‹ メイン画面', all: '全員', next: 'ほかのシーン', none: '当てはまるシーンがありません', say: '前後の会話', shut: '閉じる', wait: '読み込み中…', fail: '読み込めませんでした。もう一度押す', n: '件', member: 'メンバー' };
-const ICON = { fun: '<circle cx="15" cy="15" r="12"/><path d="M9 17c2 5 10 5 12 0zM10.5 11v.5M19.5 11v.5"/>', song: '<path d="M11 22V7l13-3v15"/><circle cx="8" cy="22" r="3"/><circle cx="21" cy="19" r="3"/>', food: '<path d="M4 15h22a11 11 0 0 1-22 0zM11 10c-2-3 2-3 0-6M18 10c-2-3 2-3 0-6"/>', game: '<rect x="3" y="8" width="24" height="15" rx="7"/><path d="M8 15.500h5M10.500 13v5M20 14v.2M22.500 17v.2"/>', touch: '<path d="M15 25C-4 13 9 1 15 10c6-9 19 3 0 15z"/>', behind: '<rect x="3" y="8" width="17" height="14" rx="3"/><path d="M20 13l7-4v12l-7-4"/>', daily: '<circle cx="15" cy="15" r="5.500"/><path d="M15 3v3M15 24v3M3 15h3M24 15h3M6.500 6.500l2 2M21.500 21.500l2 2M6.500 23.500l2-2M21.500 8.500l2-2"/>', plli: '<path d="M7 5h16a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5H7a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z"/><path d="M15 17.500c-7-4.500-2-9 0-5.500 2-3.500 7 1 0 5.500z"/>' };
+const ICON = { start: '<path d="M13 5l2.500 6.500L22 14l-6.500 2.500L13 23l-2.500-6.500L4 14l6.500-2.500zM23 4v6M20 7h6M23 20v5M20.500 22.500h5"/>', any: '<path d="M4 9h4c7 0 7 12 14 12h4M4 21h4c2.500 0 4-1.500 5.200-3.500M17 12.500C18.200 10.500 19.700 9 22 9h4M23 5.500L26.500 9 23 12.500M23 17.500l3.500 3.500-3.500 3.500"/>', fun: '<circle cx="15" cy="15" r="12"/><path d="M9 17c2 5 10 5 12 0zM10.5 11v.5M19.5 11v.5"/>', song: '<path d="M11 22V7l13-3v15"/><circle cx="8" cy="22" r="3"/><circle cx="21" cy="19" r="3"/>', food: '<path d="M4 15h22a11 11 0 0 1-22 0zM11 10c-2-3 2-3 0-6M18 10c-2-3 2-3 0-6"/>', game: '<rect x="3" y="8" width="24" height="15" rx="7"/><path d="M8 15.500h5M10.500 13v5M20 14v.2M22.500 17v.2"/>', touch: '<path d="M15 25C-4 13 9 1 15 10c6-9 19 3 0 15z"/>', behind: '<rect x="3" y="8" width="17" height="14" rx="3"/><path d="M20 13l7-4v12l-7-4"/>', daily: '<circle cx="15" cy="15" r="5.500"/><path d="M15 3v3M15 24v3M3 15h3M24 15h3M6.500 6.500l2 2M21.500 21.500l2 2M6.500 23.500l2-2M21.500 8.500l2-2"/>', plli: '<path d="M7 5h16a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5H7a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z"/><path d="M15 17.500c-7-4.500-2-9 0-5.500 2-3.500 7 1 0 5.500z"/>' };
 let cat = null, catWho = 0, catYear = '', catDeck = [], catAt = 0; const catRows = {};
 function shelves() {
   const d = el('div', 'cats');
   for (const [k, name] of M.cats) { const b = el('button'); b.type = 'button'; b.innerHTML = `<svg viewBox="0 0 30 30" aria-hidden="true">${ICON[k] || ''}</svg>`; b.append(name); b.onclick = () => openCat(k); d.append(b); }
   return d;
 }
-function openCat(k) { cat = k; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; $('year').value = $('who').value = ''; history.pushState({ cat: k }, ''); search(); scrollTo(0, 0); }
+function doors() {      // 입덕 추천, 아무 장면이나 보기
+  const d = el('div', 'cats two');
+  for (const k of ['start', 'any']) if (M.more?.[k]) { const b = el('button'); b.type = 'button'; b.innerHTML = `<svg viewBox="0 0 30 30" aria-hidden="true">${ICON[k]}</svg>`; b.append(M.more[k][0]); b.onclick = () => openCat(k); d.append(b); }
+  return d;
+}
+const isCat = k => M?.cats?.some(c => c[0] === k) || M?.more?.[k];
+let luck = [], luckAt = -1, bags = [];
+async function showMore() {      // 숨은 장면: 파일 하나를 골라 받아 한 장면씩
+  const k = cat, [name, mark, files] = M.more[k], box = el('section', 'cat'), back = el('button', 'back', CAT.home), list = el('div'), next = el('button', 'again', CAT.next);
+  back.type = next.type = 'button'; back.onclick = () => history.state?.cat ? history.back() : (cat = null, search());
+  box.append(back, el('h2', '', name), list, next); next.hidden = true; $('out').replaceChildren(box);
+  const pull = f => get((JA ? L + '/' : '') + `cat-${f}.json`, mark);
+  const fail = go => { const b = el('button', 'again', CAT.fail); b.onclick = go; next.hidden = true; list.replaceChildren(b); };
+  const show = () => { list.replaceChildren(cell([luck[luckAt]])); next.hidden = false; };
+  const step = async () => {
+    if (++luckAt >= luck.length) {
+      next.disabled = true; if (!list.childNodes.length) list.append(el('p', 'note', CAT.wait));
+      if (!bags.length) bags = mix([...Array(files).keys()]);      // 파일을 한 바퀴 다 돌기 전에는 같은 장면이 나오지 않는다
+      try { luck = mix(await pull('any' + bags[0])); bags.shift(); luckAt = 0; } catch { luckAt = luck.length - 1; fail(() => cat === k && step()); return; } finally { next.disabled = false; }
+    }
+    if (cat === k && box.isConnected && luck.length) show();
+  };
+  next.onclick = step; if (luckAt >= 0) show(); else step();
+}
+function openCat(k) { if (k === 'any') { luckAt = luck.length ? luckAt : -1; if (luckAt >= 0) luckAt = Math.min(luckAt + 1, luck.length - 1); } cat = k; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; $('year').value = $('who').value = ''; history.pushState({ cat: k }, ''); search(); scrollTo(0, 0); }
 addEventListener('popstate', e => { cat = e.state?.cat || null; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; setMode('word'); scrollTo(0, 0); });
 const mix = l => { for (let i = l.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [l[i], l[j]] = [l[j], l[i]]; } return l; };
 async function showCat() {
-  const [k, name, n, first, mark] = M.cats.find(c => c[0] === cat), box = el('section', 'cat'), back = el('button', 'back', CAT.home), h = el('h2', '', name), num = el('small'), who = el('div', 'pick'), turn = el('div', 'turn'), next = el('button', '', CAT.next), year = $('year').cloneNode(true), list = el('div'), again = el('button', 'again', CAT.next);
+  if (cat === 'any') return showMore();
+  const [k, name, n, first, mark] = M.cats.find(c => c[0] === cat) || (([a, m, n, f]) => [cat, a, n, f, m])(M.more[cat]), box = el('section', 'cat'), back = el('button', 'back', CAT.home), h = el('h2', '', name), num = el('small'), who = el('div', 'pick'), turn = el('div', 'turn'), next = el('button', '', CAT.next), year = $('year').cloneNode(true), list = el('div'), again = el('button', 'again', CAT.next);
   back.type = next.type = again.type = 'button'; back.onclick = () => history.state?.cat ? history.back() : (cat = null, search()); h.append(num); year.removeAttribute('id'); year.value = catYear;
   who.setAttribute('role', 'group'); who.setAttribute('aria-label', CAT.member);
   for (const w of [0, 1, 2, 3, 4, 5]) { const b = el('button', '', w ? '' : CAT.all); b.type = 'button'; if (w) { const i = el('i'); i.style.background = WHO[w][1]; b.append(i, WHO[w][0]); } b.setAttribute('aria-pressed', String(catWho === w)); b.onclick = () => { catWho = w; who.querySelectorAll('button').forEach((x, i) => x.setAttribute('aria-pressed', String(i === w))); deal1(); }; who.append(b); }
@@ -732,7 +758,7 @@ function search() {
   $('note').hidden = $('past').hidden = true;
   const raw = $('q').value.trim(); if (JA) turn(/[가-힣]/.test(raw) ? 'ko' : L); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
   $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = $('main').hidden = !needle;
-  $('rel').hidden = true; if (needle || !M?.cats?.some(c => c[0] === cat)) cat = V.length ? null : cat; home(!needle && V.length && !cat);
+  $('rel').hidden = true; if (needle || !isCat(cat)) cat = V.length ? null : cat; home(!needle && V.length && !cat);
   if (!needle) { if (cat && V.length) showCat(); return; }
   if (!V.length) { $('count').textContent = '少々お待ちください'; return; }
   const y = $('year').value, o = $('sort').value; let total = 0;
@@ -797,8 +823,8 @@ async function get(f, mark) {
 }
 async function tidy() {
   try {
-    const box = await caches.open(JA ? store + '-' + L : store), keep = new Set([...M.files, ...(M.cats || []).map(c => [`${JA ? L + '/' : ''}cat-${c[0]}.json`, c[4]]), ['scenes.json', M.scenes], [JA ? L + '/episodes.json' : 'episodes.json', M.episodes]].map(([f, h]) => new URL(`data/${f}?v=${h}`, document.baseURI).href));
-    for (const q of await box.keys()) if (!keep.has(q.url)) await box.delete(q);
+    const box = await caches.open(JA ? store + '-' + L : store), keep = new Set([...M.files, ...(M.cats || []).map(c => [`${JA ? L + '/' : ''}cat-${c[0]}.json`, c[4]]), [`${JA ? L + '/' : ''}cat-start.json`, M.more?.start?.[1]], ['scenes.json', M.scenes], [JA ? L + '/episodes.json' : 'episodes.json', M.episodes]].map(([f, h]) => new URL(`data/${f}?v=${h}`, document.baseURI).href));
+    for (const q of await box.keys()) if (!keep.has(q.url) && !(q.url.includes('cat-any') && q.url.endsWith('=' + M.more?.any?.[1]))) await box.delete(q);
   } catch {}
 }
 const loadScenes = () => scenes ??= get('scenes.json', M.scenes).then(d => {
