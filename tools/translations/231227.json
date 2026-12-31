@@ -646,39 +646,45 @@
    "start": 2395,
    "ko": "예준과 은호가 굴뚝 아저씨 덕에 뚝수라는 별명이 생긴 과정을 풀어낸다",
    "ja": {
-    "summary": "イェジュンとウノが「煙突おじさん」のおかげで「トゥクス」というあだ名が生まれた経緯を話す",
+    "summary": "イェジュンとウノが「煙突おじさん」の話から、ノアがトゥクスという呼び名をつけた経緯を振り返る",
     "keywords": [
      "煙突おじさん",
      "トゥクス",
-     "あだ名"
+     "あだ名",
+     "Dduks"
     ],
     "queries": [
      "イェジュン 煙突おじさん あだ名",
-     "イェジュン ウノ トゥクス 由来"
+     "イェジュン ウノ トゥクス 由来",
+     "ノア トゥクス 由来"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho explain how the nickname “Dduks” came to be thanks to the “chimney uncle”",
+    "summary": "Yejun and Eunho explain how Noah came up with the nickname Dduks from the story of the chimney uncle",
     "keywords": [
      "chimney uncle",
      "Dduks",
-     "nickname"
+     "nickname",
+     "Dduksu"
     ],
     "queries": [
      "Yejun chimney uncle Dduks",
-     "Eunho Dduks origin"
+     "Eunho Dduks origin",
+     "Noah Dduks origin"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎聊起託「煙囪大叔」的福才誕生「Dduks」這個綽號的過程",
+    "summary": "藝俊和銀虎回顧煙囪大叔的故事，以及諾亞怎麼因此取了Dduks這個綽號",
     "keywords": [
      "煙囪大叔",
      "Dduks",
-     "綽號"
+     "綽號",
+     "Dduksu"
     ],
     "queries": [
      "藝俊 煙囪大叔 綽號",
-     "銀虎 Dduks 由來"
+     "銀虎 Dduks 由來",
+     "諾亞 Dduks 由來"
     ]
    }
   },
@@ -2376,8 +2382,7 @@
     "summary": "Yejun and Eunho share how happy they are to have chatted endlessly about food",
     "keywords": [
      "food",
-     "happiness",
-     "chat"
+     "happiness"
     ],
     "queries": [
      "Yejun food chat",

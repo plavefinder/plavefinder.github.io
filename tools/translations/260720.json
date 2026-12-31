@@ -921,7 +921,9 @@
     "keywords": [
      "好きすぎて滅",
      "カップラーメン",
-     "衣装"
+     "衣装",
+     "Sukisugite Metsu",
+     "myeon"
     ],
     "queries": [
      "イェジュン こんな一面があるとは",
@@ -929,11 +931,12 @@
     ]
    },
    "en": {
-    "summary": "Hamin jokes he saw a new side of Yejun in “Sukisugite Metsu!” after thinking he only had cup noodles",
+    "summary": "Hamin jokes he saw a new side of Yejun in “Sukisugite Metsu!”, punning on “myeon” (side/noodles): he thought Yejun only had cup noodles",
     "keywords": [
      "Sukisugite Metsu",
      "cup noodles",
-     "outfit"
+     "outfit",
+     "myeon cup noodles"
     ],
     "queries": [
      "Yejun new side",
@@ -941,11 +944,13 @@
     ]
    },
    "tw": {
-    "summary": "河玟說在《好きすぎて滅！》看到藝俊新的一面，開玩笑說還以為他只有泡麵",
+    "summary": "河玟說在《好きすぎて滅！》看到藝俊新的一面，還拿韓文myeon（一面／麵）玩雙關，說原本以為他只有杯麵",
     "keywords": [
      "好きすぎて滅",
      "泡麵",
-     "服裝"
+     "服裝",
+     "Sukisugite Metsu",
+     "myeon 杯麵"
     ],
     "queries": [
      "藝俊 竟有這面",

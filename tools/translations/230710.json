@@ -1545,7 +1545,8 @@
     ],
     "queries": [
      "ウノ 歌詞が分からない 助けて",
-     "ウノ 歌詞が分からない"
+     "ウノ 歌詞が分からない",
+     "ウノ 助けて 歌詞"
     ]
    },
    "en": {
@@ -1556,8 +1557,8 @@
      "vocal performance"
     ],
     "queries": [
-     "Eunho does not know the lyrics karaoke",
-     "Eunho does not know the lyrics vocal performance"
+     "Eunho help with lyrics",
+     "someone asks Eunho for lyrics"
     ]
    },
    "tw": {
@@ -1568,7 +1569,8 @@
     ],
     "queries": [
      "銀虎 歌詞 幫忙",
-     "銀虎 歌詞"
+     "銀虎 歌詞",
+     "銀虎 救援 歌詞"
     ]
    }
   },

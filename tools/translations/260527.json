@@ -106,7 +106,7 @@
     ],
     "queries": [
      "lamb skewer mapo tofu",
-     "Hamin"
+     "Hamin lamb skewers"
     ]
    },
    "tw": {
@@ -818,22 +818,24 @@
   },
   {
    "start": 2960,
-   "ko": "100만 원으로 플리와 무엇을 먹을지 묻자 예준은 소고기를 굽고 하민은 부모님께 용돈을 드리고 집밥을 먹겠다고 한다",
+   "ko": "100만 원으로 플리와 무엇을 먹을지 묻자 밤비는 스위스에 가서 기차 여행하며 뷔페를 먹겠다고 하고 예준은 최상급 소고기를 구워주고 하민은 플리 부모님께 용돈을 드리고 플리 부모님의 집밥을 먹겠다고 한다",
    "ja": {
-    "summary": "100万ウォンでPLLIと何を食べるか聞かれ、イェジュンは牛肉を焼き、ハミンは両親にお小遣いを渡して家庭料理を食べると言う",
+    "summary": "100万ウォンでPLLIと何を食べるか聞かれ、バンビはスイスの列車旅でビュッフェ、イェジュンは最高級の牛肉を焼き、ハミンはPLLIの両親にお小遣いを渡して家庭料理を食べると言う",
     "keywords": [
      "100万ウォン",
      "牛肉",
      "家庭料理",
-     "デート"
+     "デート",
+     "PLLI 両親 家庭料理"
     ],
     "queries": [
      "ハミン PLLI 家庭料理",
-     "イェジュン 牛肉"
+     "イェジュン 牛肉",
+     "バンビ スイス 電車 ビュッフェ"
     ]
    },
    "en": {
-    "summary": "Asked what to eat with PLLI using 1 million won, Yejun picks grilling beef while Hamin wants homemade food with her parents",
+    "summary": "With 1 million won to eat with PLLI, Bamby picks a buffet on a Swiss train trip, Yejun would grill top-grade beef, and Hamin would treat PLLI’s parents and eat their home cooking",
     "keywords": [
      "1 million won",
      "beef",
@@ -842,11 +844,13 @@
     ],
     "queries": [
      "Hamin homemade food",
-     "Yejun beef"
+     "Yejun beef",
+     "Hamin PLLI parents home cooking",
+     "Bamby Switzerland train buffet"
     ]
    },
    "tw": {
-    "summary": "被問拿100萬韓元要跟PLLI吃什麼，藝俊說烤牛肉，河玟說要給父母零用錢吃家常菜",
+    "summary": "被問拿100萬韓元要跟PLLI吃什麼，斑比說去瑞士搭火車吃自助餐，藝俊說烤頂級牛肉，河玟說給PLLI的爸媽零用錢，再吃他們煮的家常菜",
     "keywords": [
      "100萬韓元",
      "牛肉",
@@ -855,7 +859,9 @@
     ],
     "queries": [
      "河玟 家常菜",
-     "藝俊 烤牛肉"
+     "藝俊 烤牛肉",
+     "河玟 PLLI 爸媽 家常菜",
+     "斑比 瑞士 火車 自助餐"
     ]
    }
   },

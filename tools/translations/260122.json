@@ -961,15 +961,18 @@
   },
   {
    "start": 3552,
-   "ko": "하민 남친룩 가격은 바리깡 만오천 원에 유신사 티 팔천 원인데 벨트만 백만 원이라 총 331만 원이 나온다",
+   "ko": "하민 남친룩 가격은 머리는 바리깡 삼만 원, 안경 만오천 원, 티 팔천 원, 하의는 이십육만 원, 벨트는 백만 원인데 PT 비용 이백만 원이 추가되어 총 331.3만 원이 나왔다고 한다",
    "ja": {
-    "summary": "ハミンの彼氏ルックの値段はバリカン1万5千ウォン、ユシンサのTシャツ8千ウォンなのにベルトだけ100万ウォンで合計331万ウォンになる",
+    "summary": "ハミンの彼氏ルックの値段は、バリカン3万、眼鏡1万5千、Tシャツ8千、ボトムス26万、ベルト100万ウォンに、PT代200万ウォンが加わり合計331万3千ウォンになる",
     "keywords": [
      "ハウマッチ",
      "ユシンサ",
      "ベルト100万ウォン",
      "331万ウォン",
-     "バリカン"
+     "バリカン",
+     "眼鏡 1万5千ウォン",
+     "331万3千ウォン",
+     "PTB200"
     ],
     "queries": [
      "ハミン ユシンサ",
@@ -977,29 +980,35 @@
     ]
    },
    "en": {
-    "summary": "Hamin’s boyfriend look totals 3.31 million won, pairing a 15,000-won buzzcut and 8,000-won Yushinsa tee with a million-won belt",
+    "summary": "Hamin’s boyfriend look: 30,000-won clippers, 15,000 glasses, 8,000 tee, 260,000 pants and a million-won belt, plus 2 million for PT, totaling 3.313 million won",
     "keywords": [
      "how much",
      "Yushinsa",
      "million won belt",
-     "3.31 million won"
+     "3.31 million won",
+     "3313000 won",
+     "PTB200"
     ],
     "queries": [
      "Hamin Yushinsa",
-     "Hamin million won belt"
+     "Hamin million won belt",
+     "Hamin glasses 15000 won"
     ]
    },
    "tw": {
-    "summary": "河玟男友風穿搭總價331萬韓元，推剪一萬五、Yushinsa上衣八千，卻配了一條一百萬韓元的皮帶",
+    "summary": "河玟的男友風穿搭：電推剪3萬、眼鏡1萬5千、上衣8千、褲子26萬、皮帶100萬，再加上PT費200萬，總共331萬3千韓元",
     "keywords": [
      "多少錢",
      "Yushinsa",
      "百萬皮帶",
-     "331萬"
+     "331萬",
+     "331萬3千",
+     "PTB200"
     ],
     "queries": [
      "河玟 Yushinsa",
-     "河玟 百萬皮帶"
+     "河玟 百萬皮帶",
+     "河玟 眼鏡 1萬5千"
     ]
    }
   },

@@ -263,7 +263,9 @@
      "タヤズ",
      "マヨネーズ",
      "ダジャレ",
-     "ヤタズ"
+     "ヤタズ",
+     "hajimayonnaise",
+     "tayaji mayo"
     ],
     "queries": [
      "タヤズ マヨネーズ",
@@ -276,7 +278,9 @@
      "Tayaz",
      "mayonnaise",
      "pun",
-     "Yataz"
+     "Yataz",
+     "hajimayonnaise",
+     "tayaji mayo"
     ],
     "queries": [
      "Tayaz mayonnaise",
@@ -289,7 +293,9 @@
      "Tayaz",
      "美乃滋",
      "諧音梗",
-     "Yataz"
+     "Yataz",
+     "hajimayonnaise",
+     "tayaji mayo"
     ],
     "queries": [
      "Tayaz 美乃滋",
@@ -1147,7 +1153,8 @@
     "keywords": [
      "frozen tuna",
      "neck workout",
-     "nickname"
+     "nickname",
+     "woven bamboo body pillow"
     ],
     "queries": [
      "frozen tuna Eunho",
@@ -1408,12 +1415,14 @@
    "start": 3890,
    "ko": "밤비가 차트 속보를 읽다가 푸릉 하늘의 단비라고 말하고 지니의 와지니 말장난까지 나온다",
    "ja": {
-    "summary": "チャートの速報を読みながらバンビが「プルン空の恵みの雨」と言い間違え、Genieのダジャレまで飛び出す",
+    "summary": "チャート速報を読むバンビが曲名の「Pureun」を「Pureung」と言い間違え、Genieのダジャレも飛び出す。Bugsは1〜5位をPLAVEが独占",
     "keywords": [
      "言い間違い",
      "プルン空",
      "Genie",
-     "Bugs1位"
+     "Bugs1位",
+     "Pureung Pureun",
+     "Star Trace 9位"
     ],
     "queries": [
      "プルン空の恵みの雨",
@@ -1421,12 +1430,15 @@
     ]
    },
    "en": {
-    "summary": "Bamby misreads the chart news as “Pureung Sky’s Sweet Rain,” sparking a silly pun about Genie as well",
+    "summary": "Reading the chart news, Bamby mispronounces the title “Pureun Haneurui Danbi” as “Pureung,” and a pun on Genie follows; PLAVE sweeps the Bugs top five",
     "keywords": [
      "slip of the tongue",
      "Pureung sky",
      "Genie",
-     "Bugs #1"
+     "Bugs #1",
+     "Pureun Haneurui Danbi",
+     "Pureung Pureun",
+     "Bugs top five"
     ],
     "queries": [
      "Pureung sky rain",
@@ -1434,12 +1446,15 @@
     ]
    },
    "tw": {
-    "summary": "斑比唸榜單快報時把歌名唸成「普隆天空的甘霖」，還冒出Genie的諧音梗",
+    "summary": "斑比唸榜單快報時把歌名的Pureun唸成Pureung，還冒出Genie的諧音梗，Bugs前五名全由PLAVE包辦",
     "keywords": [
      "口誤",
      "普隆天空",
      "Genie",
-     "Bugs冠軍"
+     "Bugs冠軍",
+     "Pureun Haneurui Danbi",
+     "Pureung Pureun",
+     "Bugs 前五名"
     ],
     "queries": [
      "普隆天空的甘霖",
@@ -2347,16 +2362,16 @@
    "start": 7400,
    "ko": "운전 도중 스타트레이스가 멜론 6위에 오르고 이 밤을 빌려 말해요까지 역주행해 놀란다",
    "ja": {
-    "summary": "運転中に「Star Trace」がMelon6位になり、「この夜を借りて」まで逆走してメンバーが驚く",
+    "summary": "運転中に「Star Trace」がMelon6位になり、「この夜を借りて」までチャートで再浮上し、メンバーが驚く",
     "keywords": [
      "Melon",
      "6位",
-     "逆走",
-     "この夜を借りて"
+     "この夜を借りて",
+     "再浮上",
+     "この夜を借りて 再浮上"
     ],
     "queries": [
-     "Star Trace 6位",
-     "この夜を借りて 逆走"
+     "Star Trace 6位"
     ]
    },
    "en": {
@@ -2535,7 +2550,8 @@
     "keywords": [
      "朴正浩老師",
      "錄音室",
-     "請吃飯"
+     "請吃飯",
+     "Park Jeong-ho 錄音師"
     ],
     "queries": [
      "朴正浩老師",

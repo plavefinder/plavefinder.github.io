@@ -304,12 +304,13 @@
    "start": 830,
    "ko": "노아가 유통기한을 AI에게 물어보다 말싸움까지 하는데 은호는 재민이를 진짜 친구로 오해한다",
    "ja": {
-    "summary": "賞味期限についてAIと口論するノアを見て、ウノがジェミニ（ジェミニちゃん）を実在の友達と勘違いする",
+    "summary": "賞味期限についてAIと口論したノアが「ジェミニ」と呼ぶのを聞き、ウノがGeminiのことを実在の友達だと勘違いする",
     "keywords": [
      "ジェミニ",
      "Gemini",
      "ChatGPT",
-     "AI"
+     "AI",
+     "Jaemin-i"
     ],
     "queries": [
      "ノア ジェミニ",
@@ -330,12 +331,13 @@
     ]
    },
    "tw": {
-    "summary": "諾亞跟AI爭論保存期限的問題，銀虎卻把Gemini（在敏）誤會成現實朋友",
+    "summary": "諾亞跟AI爭論保存期限，銀虎卻把他給Gemini取的暱稱Jaemin-i誤會成現實中的朋友",
     "keywords": [
      "Gemini",
      "ChatGPT",
      "AI",
-     "爭論"
+     "爭論",
+     "Jaemin-i"
     ],
     "queries": [
      "諾亞 Gemini",
@@ -2639,7 +2641,8 @@
      "ダンス",
      "Hook",
      "Aiki",
-     "クンクンカッカ"
+     "クンクンカッカ",
+     "kkung-kkung-kka-kka"
     ],
     "queries": [
      "PLAVE Hook ダンス",
@@ -2804,7 +2807,8 @@
     "keywords": [
      "言い間違い",
      "隅々まで",
-     "洗いざらい"
+     "洗いざらい",
+     "nan-nat-hago satatadak"
     ],
     "queries": [
      "バンビ ナンナタゴ",
@@ -2812,11 +2816,12 @@
     ]
    },
    "en": {
-    "summary": "Bamby mixes up two Korean idioms and slips up with a jumbled tongue-twister",
+    "summary": "Bamby combines two Korean words for being thorough and accidentally says “nan-nat-hago satatadak”",
     "keywords": [
      "slip of the tongue",
      "thoroughly",
-     "idiom mix-up"
+     "idiom mix-up",
+     "nan-nat-hago satatadak"
     ],
     "queries": [
      "Bamby tongue twister",
@@ -2824,11 +2829,12 @@
     ]
    },
    "tw": {
-    "summary": "斑比把兩個意思相近的韓文詞混在一起，說成了奇怪的詞",
+    "summary": "斑比把兩個表示澈底的韓文詞混在一起，說成nan-nat-hago satatadak",
     "keywords": [
      "口誤",
      "澈底",
-     "韓文詞混用"
+     "韓文詞混用",
+     "nan-nat-hago satatadak"
     ],
     "queries": [
      "斑比 口誤",
@@ -3090,7 +3096,8 @@
     "keywords": [
      "ダジャレ",
      "ピンピン ド・ウノ・ピン",
-     "ティニピン"
+     "ティニピン",
+     "pingping Do Eunho"
     ],
     "queries": [
      "ウノ ピンピンドウノピン",
@@ -3106,7 +3113,8 @@
     ],
     "queries": [
      "Eunho ping ping pun",
-     "Eunho Teenieping"
+     "Eunho Teenieping",
+     "pingping Do Eunho"
     ]
    },
    "tw": {
@@ -3114,7 +3122,8 @@
     "keywords": [
      "諧音梗",
      "都銀虎Ping",
-     "Teenieping"
+     "Teenieping",
+     "pingping Do Eunho"
     ],
     "queries": [
      "銀虎 都銀虎Ping",

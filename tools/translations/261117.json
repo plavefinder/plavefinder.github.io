@@ -249,27 +249,29 @@
    "start": 774,
    "ko": "밤비의 뒤죽박죽 진행이 톡톡 튀는 알밥 같아서 매력이라고 한다",
    "ja": {
-    "summary": "バンビのとっちらかった進行が、弾けるイクラ丼のようで魅力だと褒められる",
+    "summary": "バンビのとっちらかった進行が、魚卵が弾けるアルパプ（魚卵ご飯）のようで魅力だと褒められる",
     "keywords": [
      "進行",
-     "イクラ丼",
-     "魅力"
+     "魅力",
+     "アルパプ",
+     "魚卵ご飯"
     ],
     "queries": [
-     "バンビ 進行 イクラ",
-     "バンビ 進行 魅力"
+     "バンビ 進行 魅力",
+     "バンビ 進行 アルパプ"
     ]
    },
    "en": {
-    "summary": "The members tease and praise Bamby’s chaotic hosting as popping with charm like flying-fish roe rice",
+    "summary": "The members tease and praise Bamby’s chaotic hosting as popping with charm like albap, a fish roe rice dish",
     "keywords": [
      "hosting",
      "roe rice",
-     "charm"
+     "charm",
+     "albap",
+     "fish roe rice"
     ],
     "queries": [
-     "Bamby chaotic hosting",
-     "flying fish roe"
+     "Bamby chaotic hosting"
     ]
    },
    "tw": {

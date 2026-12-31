@@ -1315,9 +1315,9 @@
   },
   {
    "start": 3926,
-   "ko": "노아가 은호 딸 이름을 도자캣이라고 지어 모두 웃음을 참기 힘들어한다",
+   "ko": "자식 이름 짓기 게임에서 노아가 은호의 딸 이름을 도자캐시라고 해서 모두 웃음을 참기 힘들어한다",
    "ja": {
-    "summary": "ノアがウノの娘の名前を「ドジャ・キャット」と名付け、全員笑いを堪えるのに必死になる",
+    "summary": "子供の名付けゲームで、ノアがウノの娘の名前を「ドジャ・キャッ氏」と言い、全員笑いを堪えるのに必死になる",
     "keywords": [
      "ドジャ・キャット",
      "名付け",
@@ -1329,7 +1329,7 @@
     ]
    },
    "en": {
-    "summary": "Noah names Eunho’s hypothetical daughter “Doja Cat,” leaving everyone struggling to hold back laughter",
+    "summary": "In the baby-naming game, Noah names Eunho’s daughter “Do Ja-cat,” a Doja Cat pun, and everyone struggles not to laugh",
     "keywords": [
      "Doja Cat",
      "naming game",
@@ -1341,7 +1341,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞把銀虎女兒的名字取叫「Doja Cat」，逗得全員拚命憋笑",
+    "summary": "在幫小孩取名的遊戲中，諾亞把銀虎的女兒取名為「Doja Cat」，全員拚命憋笑",
     "keywords": [
      "Doja Cat",
      "取名",
@@ -1355,13 +1355,14 @@
   },
   {
    "start": 4041,
-   "ko": "하민의 자식 이름으로 유행가, 유로파리그, 유모차, 유남생이 나온다",
+   "ko": "자식 이름 짓기 게임에서 하민의 자식 이름으로 유행가, 유로파리그, 유모차, 유남생이 나온다",
    "ja": {
-    "summary": "ハミンの子供の名前候補として「ユ・ヘンガ」「ヨーロッパリーグ」「ユモチャ」「ユ・ナムセン」が出る",
+    "summary": "子供の名付けゲームで、ハミンの子供の名前に「ユ・ヘンガ（流行歌）」「ヨーロッパリーグ」「ユモチャ（ベビーカー）」「ユ・ナムセン」が出る",
     "keywords": [
      "ヨーロッパリーグ",
      "流行歌",
-     "ベビーカー"
+     "ベビーカー",
+     "Yoo Nam-saeng"
     ],
     "queries": [
      "ハミン 息子 名前",
@@ -1369,11 +1370,12 @@
     ]
    },
    "en": {
-    "summary": "Naming ideas for Hamin’s future son include puns like “Yoo Haengga” (hit song), “Europa League,” and “Yumocha” (stroller)",
+    "summary": "In the baby-naming game, ideas for Hamin’s child include “Yoo Haengga” (hit song), “Europa League,” “Yumocha” (stroller) and “Yoo Nam-saeng”",
     "keywords": [
      "Europa League",
      "hit song",
-     "naming game"
+     "naming game",
+     "Yoo Nam-saeng"
     ],
     "queries": [
      "Hamin son name",
@@ -1381,11 +1383,12 @@
     ]
    },
    "tw": {
-    "summary": "大家替河玟未來兒子取了一堆諧音名，像是流行歌、歐霸聯賽和嬰兒車",
+    "summary": "在幫小孩取名的遊戲中，河玟的小孩名字出現了流行歌、歐霸聯賽、嬰兒車和Yoo Nam-saeng",
     "keywords": [
      "歐霸聯賽",
      "流行歌",
-     "嬰兒車"
+     "嬰兒車",
+     "Yoo Nam-saeng"
     ],
     "queries": [
      "河玟 兒子名字",
@@ -1435,13 +1438,15 @@
   },
   {
    "start": 4388,
-   "ko": "예준의 자식 이름을 남비에 라면, 나마비루, 남남으로 지으려 한다",
+   "ko": "자식 이름 짓기 게임에서 예준의 자식 이름은 짓기 어렵다면서 남비에 라면 좀 하나 끓여주이소, 남아비루, 남기지마, 남우위키, 남우아미타불, 남남 등이 나온다",
    "ja": {
-    "summary": "イェジュンの子供の名前を「鍋ラーメン」「生ビール」「ナムナム」にしようとする",
+    "summary": "子供の名付けゲームで、イェジュンの姓「ナム」は難しいと言いながら、鍋ラーメン、ナマビール、「残すな」、ナムウィキ、南無阿弥陀仏、ナムナムなどが出る",
     "keywords": [
      "生ビール",
      "ナムナム",
-     "名付け"
+     "名付け",
+     "nam-bi ramyeon",
+     "Namu Wiki"
     ],
     "queries": [
      "イェジュン 子供 名前",
@@ -1449,11 +1454,13 @@
     ]
    },
    "en": {
-    "summary": "The members attempt naming Yejun’s future child with puns like “pot ramyeon,” “draft beer,” and “Nam Nam”",
+    "summary": "In the baby-naming game, they find Yejun’s surname Nam tricky, offering “pot ramyeon,” “nama-biru,” “Nam Gijima” (no leftovers), “Namu Wiki,” “Namu Amitabul” and “Nam Nam”",
     "keywords": [
      "draft beer",
      "pun",
-     "naming game"
+     "naming game",
+     "nam-bi ramyeon",
+     "Namu Wiki"
     ],
     "queries": [
      "Yejun baby name",
@@ -1461,11 +1468,13 @@
     ]
    },
    "tw": {
-    "summary": "成員們試圖幫藝俊小孩取諧音名，提出鍋子泡麵、生啤酒和南南",
+    "summary": "在幫小孩取名的遊戲中，大家說藝俊的姓「Nam」很難取，想出鍋子泡麵、生啤酒、「別剩下」、Namu Wiki、南無阿彌陀佛和南南等名字",
     "keywords": [
      "生啤酒",
      "南南",
-     "取名"
+     "取名",
+     "nam-bi ramyeon",
+     "Namu Wiki"
     ],
     "queries": [
      "藝俊 小孩名字",
@@ -1638,9 +1647,9 @@
   },
   {
    "start": 5575,
-   "ko": "하민이 Lowkey 안무를 10분 만에 혼자 다 외워 노아가 짜증 났다고 한다",
+   "ko": "하민이 Lowkey 안무를 10분, 15분 만에 혼자 다 외워서 노아가 짜증 났다고 한다",
    "ja": {
-    "summary": "ハミンが「Lowkey」の振り付けを10分で完璧に覚え、ノアが腹が立ったと笑う",
+    "summary": "ハミンが「Lowkey」の振り付けを10分、15分ほどで一人で全部覚え、ノアが腹が立ったと言う",
     "keywords": [
      "振り付け暗記",
      "Lowkey",
@@ -1648,11 +1657,12 @@
     ],
     "queries": [
      "ハミン 振り付け 10分",
-     "ノア 腹立った"
+     "ノア 腹立った",
+     "ハミン Lowkey 10〜15分"
     ]
    },
    "en": {
-    "summary": "Noah laughs that he felt annoyed when Hamin memorized the entire Lowkey choreography in just 10 minutes",
+    "summary": "Noah says he was annoyed when Hamin memorized the entire Lowkey choreography on his own in just 10 or 15 minutes",
     "keywords": [
      "dance memory",
      "Lowkey",
@@ -1660,11 +1670,12 @@
     ],
     "queries": [
      "Hamin learned Lowkey 10 min",
-     "Noah"
+     "Hamin Lowkey 10–15 minutes",
+     "Noah annoyed Hamin Lowkey"
     ]
    },
    "tw": {
-    "summary": "河玟只花十分鐘就把Lowkey編舞全背起來，諾亞笑說看了好氣又羨慕",
+    "summary": "河玟只花10到15分鐘就自己把Lowkey編舞全背起來，諾亞說看了好氣",
     "keywords": [
      "記舞",
      "Lowkey",
@@ -1672,7 +1683,8 @@
     ],
     "queries": [
      "河玟 10分鐘記舞",
-     "諾亞"
+     "河玟 Lowkey 10到15分鐘",
+     "諾亞 河玟 記舞"
     ]
    }
   },
@@ -1804,7 +1816,8 @@
     "keywords": [
      "春キャベツビビンバ",
      "ウォンビン",
-     "RIIZE"
+     "RIIZE",
+     "bomdong bibimbap"
     ],
     "queries": [
      "ノア ビビンバ",
@@ -1816,7 +1829,8 @@
     "keywords": [
      "spring cabbage bibimbap",
      "Wonbin",
-     "RIIZE"
+     "RIIZE",
+     "bomdong bibimbap"
     ],
     "queries": [
      "Noah Wonbin bibimbap",
@@ -1828,7 +1842,8 @@
     "keywords": [
      "春白菜拌飯",
      "元彬",
-     "RIIZE"
+     "RIIZE",
+     "bomdong bibimbap"
     ],
     "queries": [
      "諾亞 元彬 拌飯",
@@ -2040,11 +2055,12 @@
    "start": 6323,
    "ko": "노아가 포항 물회를 제일로 꼽고 은호는 물회에 왜 공깃밥이 오는지 몰랐다고 한다",
    "ja": {
-    "summary": "ノアが浦項のムルフェを絶賛し、ウノはムルフェになぜご飯が付いてくるのか知らなかったと話す",
+    "summary": "ノアが最初は汁なしで食べる浦項式ムルフェを絶賛し、ウノはなぜご飯が付いてくるのか知らなかったと話す",
     "keywords": [
      "浦項ムルフェ",
      "ご飯",
-     "刺身"
+     "刺身",
+     "浦項 ムルフェ 汁なし"
     ],
     "queries": [
      "ノア 浦項 ムルフェ",
@@ -2052,11 +2068,12 @@
     ]
    },
    "en": {
-    "summary": "Noah praises Pohang-style mulhoe (cold raw fish soup), while Eunho admits he didn’t know why rice comes with it",
+    "summary": "Noah praises Pohang-style mulhoe, a raw fish dish that starts without broth, while Eunho admits he didn’t know why rice comes with it",
     "keywords": [
      "Pohang mulhoe",
      "rice",
-     "raw fish"
+     "raw fish",
+     "Pohang mulhoe without broth"
     ],
     "queries": [
      "Noah Pohang mulhoe",
@@ -2064,15 +2081,17 @@
     ]
    },
    "tw": {
-    "summary": "諾亞大推浦項式水拌生魚片，銀虎則說自己原本不知道為什麼要附白飯",
+    "summary": "諾亞大推一開始不加湯的浦項式拌生魚片，銀虎說自己原本不知道為什麼會附白飯",
     "keywords": [
      "浦項水拌生魚片",
      "白飯",
-     "生魚片"
+     "生魚片",
+     "Pohang mulhoe",
+     "浦項 拌生魚片 不加湯"
     ],
     "queries": [
      "諾亞 浦項水拌生魚片",
-     "銀虎"
+     "銀虎 水拌生魚片 白飯"
     ]
    }
   },
@@ -2219,7 +2238,8 @@
     "keywords": [
      "Secret Santa",
      "jacket",
-     "gift"
+     "gift",
+     "Manitto"
     ],
     "queries": [
      "Hamin gift jacket Yejun",
@@ -2259,7 +2279,8 @@
     "keywords": [
      "pink tree",
      "gold",
-     "Secret Santa"
+     "Secret Santa",
+     "Manitto"
     ],
     "queries": [
      "Bamby pink tree",
@@ -2299,7 +2320,8 @@
     "keywords": [
      "Secret Santa",
      "mission",
-     "draw"
+     "draw",
+     "Manitto"
     ],
     "queries": [
      "Bamby Secret Santa mission",

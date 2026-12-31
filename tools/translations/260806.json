@@ -254,7 +254,8 @@
     "keywords": [
      "お叱り鍋",
      "チャプドリタン",
-     "食事管理"
+     "食事管理",
+     "jabdoritang"
     ],
     "queries": [
      "ノア チャプドリタン",
@@ -279,7 +280,8 @@
     "keywords": [
      "唸人湯",
      "飲食控制",
-     "諧音梗"
+     "諧音梗",
+     "jabdoritang"
     ],
     "queries": [
      "諾亞 唸人湯",
@@ -744,11 +746,13 @@
    "start": 2320,
    "ko": "은호가 플리가 만든 은호롭다를 자기 유행어로 하고 싶다고 한다",
    "ja": {
-    "summary": "ウノがPLLIの作った「ウノっぽい」を自分の流行語にしたいと話す",
+    "summary": "ウノがPLLIの作った「ウノロプタ」（韓国語の「恵み深い」にかけた言葉）を自分の流行語にしたいと話す",
     "keywords": [
      "ウノっぽい",
      "流行語",
-     "新造語"
+     "新造語",
+     "Eunhoropda",
+     "eunhyeropda"
     ],
     "queries": [
      "ウノっぽ",
@@ -756,11 +760,13 @@
     ]
    },
    "en": {
-    "summary": "Eunho says he wants to adopt the fan-made phrase “Eunho-ropda” (blessed like Eunho) as his catchphrase",
+    "summary": "Eunho says he wants the fan-made phrase Eunhoropda, a play on Korean eunhyeropda (gracious or blessed), to become his catchphrase",
     "keywords": [
      "Eunho-ropda",
      "catchphrase",
-     "PLLI"
+     "PLLI",
+     "Eunhoropda",
+     "eunhyeropda"
     ],
     "queries": [
      "Eunho catchphrase",
@@ -768,11 +774,13 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說想把PLLI發明的「銀虎ropda」當作自己的流行語",
+    "summary": "銀虎想把PLLI發明的Eunhoropda（與韓文eunhyeropda，意為充滿恩典，雙關）變成自己的流行語",
     "keywords": [
      "銀虎ropda",
      "流行語",
-     "新造詞"
+     "新造詞",
+     "Eunhoropda",
+     "eunhyeropda"
     ],
     "queries": [
      "銀虎 流行語",

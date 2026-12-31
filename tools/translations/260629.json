@@ -125,8 +125,7 @@
    "ja": {
     "summary": "ハミンが、ノアは早く来てもやることがないからとわざと遅刻するタイプだと話す",
     "keywords": [
-     "遅刻",
-     "ノア"
+     "遅刻"
     ],
     "queries": [
      "ノア わざと遅刻",
@@ -136,8 +135,7 @@
    "en": {
     "summary": "Hamin says Noah intentionally arrives late because he feels there’s nothing to do even if he comes early",
     "keywords": [
-     "late",
-     "Noah"
+     "late"
     ],
     "queries": [
      "Noah late on purpose",
@@ -147,8 +145,7 @@
    "tw": {
     "summary": "河玟說諾亞是那種覺得「就算早到也沒事做」而故意遲到的類型",
     "keywords": [
-     "遲到",
-     "諾亞"
+     "遲到"
     ],
     "queries": [
      "諾亞 故意遲到",

@@ -453,7 +453,7 @@
    "start": 1481,
    "ko": "하민이 노아가 너무 웃겨서 소리도 못 내고 웃던 모습을 떠올린다",
    "ja": {
-    "summary": "弟メンバーがノアの本当にツボに入った時の笑い方を思い出し、声が出ないほど笑っていた様子を再現する",
+    "summary": "ハミンが食事中にノアが声も出ないほど笑っていたことを思い出し、その独特な無音の笑い方を再現する",
     "keywords": [
      "無音の笑い",
      "笑い方の再現",
@@ -461,11 +461,12 @@
     ],
     "queries": [
      "ノア 無音の笑い 笑い方の再現",
-     "ノア 無音の笑い 食事中"
+     "ノア 無音の笑い 食事中",
+     "ハミン ノア 無音の笑い"
     ]
    },
    "en": {
-    "summary": "Younger members recall Noah laughing so hard during a meal that no sound came out, and imitate his distinctive silent laughter",
+    "summary": "Hamin recalls Noah laughing so hard during a meal that no sound came out, and imitates his distinctive silent laughter",
     "keywords": [
      "Silent laughter",
      "Laugh imitation",
@@ -473,11 +474,12 @@
     ],
     "queries": [
      "Noah Silent laughter Laugh imitation",
-     "Noah Silent laughter Mealtime"
+     "Noah Silent laughter Mealtime",
+     "Hamin Noah silent laughter"
     ]
    },
    "tw": {
-    "summary": "弟弟們回想諾亞吃飯時被逗得笑到發不出聲音的樣子，並重現他獨特的無聲笑法",
+    "summary": "河玟想起吃飯時諾亞笑到發不出聲音的模樣，並模仿他獨特的靜音笑法",
     "keywords": [
      "無聲大笑",
      "笑聲模仿",
@@ -485,7 +487,8 @@
     ],
     "queries": [
      "諾亞 無聲大笑 笑聲模仿",
-     "諾亞 無聲大笑 吃飯時"
+     "諾亞 無聲大笑 吃飯時",
+     "河玟 諾亞 靜音笑聲"
     ]
    }
   },

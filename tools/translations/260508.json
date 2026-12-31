@@ -424,11 +424,12 @@
    "start": 1620,
    "ko": "하민이 예준에게 전교회장 말고 전교 해장은 했냐고 말장난한다",
    "ja": {
-    "summary": "ハミンがイェジュンに生徒会長ではなく「全校二日酔いスープ（ヘジャン）」はやったかと駄洒落を言う",
+    "summary": "ハミンがイェジュンに、全校生徒会長（フェジャン）ではなく二日酔いを覚ますこと（ヘジャン）はしたのかと駄洒落を言う",
     "keywords": [
      "生徒会長",
      "ヘジャン",
-     "駄洒落"
+     "駄洒落",
+     "hoejang haejang"
     ],
     "queries": [
      "ハミン ヘジャン",
@@ -436,11 +437,13 @@
     ]
    },
    "en": {
-    "summary": "When Yejun says he never ran for student council president (hoejang), Hamin makes a pun asking about hangover soup (haejang)",
+    "summary": "When Yejun says he never ran for student council president (hoejang), Hamin makes a pun asking whether he did haejang (recovering from a hangover) instead",
     "keywords": [
      "student president",
      "hangover soup",
-     "pun"
+     "pun",
+     "hoejang haejang",
+     "miyeokguk"
     ],
     "queries": [
      "Hamin haejang pun",
@@ -452,7 +455,9 @@
     "keywords": [
      "全校會長",
      "解酒",
-     "諧音梗"
+     "諧音梗",
+     "hoejang haejang",
+     "海帶湯"
     ],
     "queries": [
      "河玟 解酒 諧音梗",
@@ -968,8 +973,7 @@
     "summary": "While waiting in line for board breaking, Eunho jokes around whispering “wanna get tteokbokki?” before winning alongside Noah",
     "keywords": [
      "board breaking",
-     "tteokbokki",
-     "chat"
+     "tteokbokki"
     ],
     "queries": [
      "Eunho tteokbokki joke",

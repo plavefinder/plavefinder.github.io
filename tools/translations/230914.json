@@ -418,12 +418,13 @@
    "start": 1888,
    "ko": "노아·밤비·하민이 동현이가 17살에 서울에서 카드를 만들 수 있을지 따진다",
    "ja": {
-    "summary": "ノアが、17歳になったらソウルでカードを作れるのかどうかと考える",
+    "summary": "ノアたちが金融クイズで、ドンヒョンという登場人物は17歳になればソウルでカードを作れるのか考える",
     "keywords": [
      "17歳",
      "カード",
      "ソウル",
-     "金融テスト"
+     "金融テスト",
+     "ドンヒョン 17歳 金融クイズ"
     ],
     "queries": [
      "ノア 17歳 カード",
@@ -431,12 +432,13 @@
     ]
    },
    "en": {
-    "summary": "Noah ponders whether turning 17 allows someone to get a card in Seoul",
+    "summary": "In a finance quiz, Noah, Bamby and Hamin debate whether a character named Donghyun can get a card in Seoul at age 17",
     "keywords": [
      "age 17",
      "card",
      "Seoul",
-     "finance test"
+     "finance test",
+     "Donghyun age 17 finance quiz"
     ],
     "queries": [
      "Noah 17 card",
@@ -444,12 +446,13 @@
     ]
    },
    "tw": {
-    "summary": "諾亞討論17歲是否能在首爾辦卡",
+    "summary": "在金融測驗中，諾亞、斑比和河玟討論題目中的東賢是否滿17歲就能在首爾辦卡",
     "keywords": [
      "17歲",
      "卡片",
      "首爾",
-     "金融測驗"
+     "金融測驗",
+     "東賢 17歲 金融考題"
     ],
     "queries": [
      "諾亞 17歲 辦卡",

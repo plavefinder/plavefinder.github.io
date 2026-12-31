@@ -307,7 +307,7 @@
    "start": 1106,
    "ko": "하민이 다음에 사 달라는 예준과 이제 살 때 아니냐는 노아를 비교한다",
    "ja": {
-    "summary": "ハミンが次におごるイェジュンと、そろそろ払う番だというノアを比べる",
+    "summary": "ハミンが、「次におごって」と言ってくれるイェジュンと、「そろそろお前が払う番じゃない？」と言うノアを比べる",
     "keywords": [
      "会計",
      "食事代",
@@ -316,11 +316,12 @@
     ],
     "queries": [
      "ハミン 会計 比較",
-     "ハミン 牛肉 ノア"
+     "ハミン 牛肉 ノア",
+     "イェジュン ノア おごる 違い"
     ]
    },
    "en": {
-    "summary": "Hamin compares Yejun offering to pay next with Noah telling him it’s his turn to buy beef",
+    "summary": "Hamin compares the way Yejun says Hamin can treat him next time with Noah asking if it is about time Hamin paid for the meal",
     "keywords": [
      "bill",
      "meal",
@@ -329,11 +330,12 @@
     ],
     "queries": [
      "Hamin meal bill",
-     "Hamin Noah beef"
+     "Hamin Noah beef",
+     "Hamin Yejun Noah who pays"
     ]
    },
    "tw": {
-    "summary": "河玟比較下次請客的藝俊，與要他請吃牛肉的諾亞",
+    "summary": "河玟比較藝俊會說下次再請我吃飯就好，諾亞則會問河玟是不是差不多該輪到他請客了",
     "keywords": [
      "結帳",
      "餐費",
@@ -342,7 +344,8 @@
     ],
     "queries": [
      "河玟 餐費 比較",
-     "河玟 諾亞 牛肉"
+     "河玟 諾亞 牛肉",
+     "河玟 藝俊 諾亞 請客差別"
     ]
    }
   },
@@ -1562,7 +1565,8 @@
      "あいうえお作文",
      "チョコミント",
      "ユ・ハミン",
-     "誕生日"
+     "誕生日",
+     "Yoo Hamin mint chocolate"
     ],
     "queries": [
      "バンビ チョコミント 作文",
@@ -1578,7 +1582,8 @@
     ],
     "queries": [
      "Bamby mint choco",
-     "Hamin poem"
+     "Hamin poem",
+     "Yoo Hamin mint chocolate"
     ]
    },
    "tw": {
@@ -1586,7 +1591,8 @@
     "keywords": [
      "三行詩",
      "薄荷巧克力",
-     "生日"
+     "生日",
+     "Yoo Hamin 薄荷巧克力"
     ],
     "queries": [
      "斑比 薄荷巧克力",

@@ -1451,12 +1451,13 @@
    "start": 4191,
    "ko": "최신 밈을 묻자 예준이 윤정아 왜요 쌤을 하고 노아는 예능에서 나온 줄 알다가 모른다는 걸 들킨다",
    "ja": {
-    "summary": "最新ミームを聞くとイェジュンが「ユンジョンア、なに先生」をやり、ノアはバラエティ発だと思って知らないのがバレる",
+    "summary": "最新ミームを聞かれイェジュンが「ユンジョンア」「なんですか、先生」のやり取りを再現し、ノアはバラエティ発だと思って知らないのがバレる",
     "keywords": [
      "ユンジョンア",
      "なに先生",
      "運動になる",
-     "ミーム"
+     "ミーム",
+     "Yunjeong-a waeyo ssaem"
     ],
     "queries": [
      "ユンジョンア なに先生",
@@ -1464,12 +1465,13 @@
     ]
    },
    "en": {
-    "summary": "Asked about the latest meme, Yejun acts out “Yunjeong-ah, yes teacher,” exposing that Noah doesn’t know it after guessing it came from a variety show",
+    "summary": "Asked about the latest meme, Yejun reenacts the exchange “Yunjeong-ah!” “What is it, teacher?”, and Noah reveals he doesn’t know it after guessing it came from a variety show",
     "keywords": [
      "Yunjeong-ah",
-     "yes teacher",
      "workout",
-     "meme"
+     "meme",
+     "Yunjeong-a waeyo ssaem",
+     "what is it teacher"
     ],
     "queries": [
      "Yunjeong-ah meme",
@@ -1477,12 +1479,13 @@
     ]
    },
    "tw": {
-    "summary": "被問到最新迷因，藝俊表演了「允貞啊 怎麼了老師」，諾亞以為出自綜藝節目結果當場露餡不知道",
+    "summary": "被問到最新迷因，藝俊模仿「允貞啊！」「老師，怎麼了？」的對話，諾亞猜是出自綜藝節目，結果露餡根本不知道",
     "keywords": [
      "允貞啊",
      "怎麼了老師",
-     "很運動",
-     "迷因"
+     "迷因",
+     "Yunjeong-a waeyo ssaem",
+     "運動量很大"
     ],
     "queries": [
      "允貞啊 怎麼了老師",

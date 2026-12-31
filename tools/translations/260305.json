@@ -412,11 +412,13 @@
    "start": 1545,
    "ko": "은호의 별명을 새로 지으려고 도롱뇽과 도더지를 고민하다가 뚜뚜로 정한다",
    "ja": {
-    "summary": "ウノの新しいあだ名をサンショウウオやモグラと悩んだ末、「トゥトゥ」に決める",
+    "summary": "ウノの新しいあだ名をサンショウウオや「ドドジ（ド・ウノ＋モグラ）」と悩んだ末、「トゥトゥ」に決める",
     "keywords": [
      "トゥトゥ",
      "あだ名",
-     "サンショウウオ"
+     "サンショウウオ",
+     "dodeoji",
+     "Dduddu"
     ],
     "queries": [
      "ウノ トゥトゥ",
@@ -424,11 +426,13 @@
     ]
    },
    "en": {
-    "summary": "Brainstorming a new nickname for Eunho from salamander to mole, they finally settle on “Dduddu”",
+    "summary": "Brainstorming a new nickname for Eunho, they consider a salamander and “dodeoji” (Do Eunho + mole) before settling on “Dduddu”",
     "keywords": [
      "Dduddu",
      "nickname",
-     "salamander"
+     "salamander",
+     "dodeoji",
+     "dorongnyong"
     ],
     "queries": [
      "Eunho Dduddu",
@@ -436,11 +440,13 @@
     ]
    },
    "tw": {
-    "summary": "為了幫銀虎取新綽號，從蠑螈苦惱到鼴鼠，最後決定叫「Dduddu」",
+    "summary": "為了幫銀虎取新綽號，從蠑螈想到「dodeoji（都銀虎＋鼴鼠）」，最後決定叫「Dduddu」",
     "keywords": [
      "Dduddu",
      "綽號",
-     "蠑螈"
+     "蠑螈",
+     "dodeoji",
+     "dorongnyong"
     ],
     "queries": [
      "銀虎 Dduddu",

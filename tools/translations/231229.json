@@ -640,7 +640,8 @@
      "研究大賞",
      "蔡Bonggu",
      "得獎",
-     "頒獎典禮"
+     "頒獎典禮",
+     "Chae Bonggu"
     ],
     "queries": [
      "斑比 研究大賞 得獎",
@@ -1081,44 +1082,47 @@
   },
   {
    "start": 3522,
-   "ko": "예준과 하민이 맏형 잡는 막내와 막내에게 꼼짝 못 하는 맏형으로 소개된다",
+   "ko": "맏형 잡는 막내와 막내에게 꼼짝 못 하는 형 조합인 노아 하민의 냥냥즈가 케미가 환상 후보로 소개된다",
    "ja": {
-    "summary": "イェジュンとハミンが長男を操る末っ子と末っ子に頭が上がらない長男として紹介される",
+    "summary": "最年長を手玉に取る末っ子と、末っ子に頭が上がらない兄の組み合わせ、ノアとハミンの「ニャンニャンズ」が「ケミが幻想」の候補に紹介される",
     "keywords": [
-     "長男",
      "末っ子",
+     "兄",
+     "ニャンニャンズ",
      "ケミが幻想",
      "アワード"
     ],
     "queries": [
-     "イェジュン 長男 ケミが幻想",
-     "イェジュン ハミン 長男 末っ子"
+     "ノア ハミン ニャンニャンズ",
+     "ノア ハミン 末っ子"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin are introduced as the maknae who handles the eldest hyung and the hyung helpless before him",
+    "summary": "Noah and Hamin’s “Nyangnyangz,” the maknae who has the eldest in hand and the hyung helpless before him, are introduced as Fantastic Chemistry nominees",
     "keywords": [
-     "eldest",
      "maknae",
+     "eldest",
+     "Nyangnyangz",
      "Fantastic Chemistry",
      "awards"
     ],
     "queries": [
-     "Yejun eldest Fantastic Chemistry",
-     "Yejun Hamin maknae"
+     "Noah Hamin Nyangnyangz",
+     "Noah Hamin maknae"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟被介紹為拿捏大哥的忙內與拿忙內沒轍的大哥",
+    "summary": "諾亞和河玟的「貓貓z」是拿捏大哥的忙內與拿忙內沒轍的哥哥組合，被介紹為「化學反應幻想獎」候選",
     "keywords": [
-     "大哥",
      "忙內",
+     "大哥",
+     "貓貓z",
      "化學反應幻想獎",
      "頒獎典禮"
     ],
     "queries": [
-     "藝俊 大哥 化學反應幻想獎",
-     "藝俊 河玟 忙內"
+     "諾亞 河玟 貓貓z",
+     "諾亞 河玟 忙內"
     ]
    }
   },
@@ -1174,7 +1178,8 @@
      "マッテョンズ",
      "ケミが幻想",
      "接戦",
-     "アワード"
+     "アワード",
+     "エゴマの葉1枚差"
     ],
     "queries": [
      "マッテョンズ カップル賞 受賞",
@@ -1182,25 +1187,29 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Noah win the PLLI-voted “Fantastic Chemistry” award by a hair’s breadth",
+    "summary": "Yejun and Noah win the PLLI-voted “Fantastic Chemistry” award by the width of a perilla leaf",
     "keywords": [
      "hyung line",
      "Fantastic Chemistry",
      "close vote",
-     "awards"
+     "awards",
+     "one perilla leaf"
     ],
     "queries": [
      "hyung line chemistry win",
-     "Yejun Noah Fantastic Chemistry"
+     "Yejun Noah Fantastic Chemistry",
+     "Yejun Noah perilla leaf award"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞以一片紫蘇葉之差獲得PLLI票選的「化學反應幻想獎」",
+    "summary": "藝俊和諾亞以一片芝麻葉之差，獲得PLLI票選的「化學反應幻想獎」",
     "keywords": [
      "大哥line",
      "化學反應幻想獎",
      "激烈競爭",
-     "頒獎典禮"
+     "頒獎典禮",
+     "芝麻葉 一片之差",
+     "最佳默契獎"
     ],
     "queries": [
      "大哥line 組合獎 得獎",

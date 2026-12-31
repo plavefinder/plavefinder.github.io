@@ -579,7 +579,7 @@
    "start": 1703,
    "ko": "노아가 녹음을 듣고 다시 하고 싶어 한 밤비를 보며 늘고 있다고 칭찬한다",
    "ja": {
-    "summary": "バンビが後ろで録音を聴いて、自分の出来に満足せずもう一度やりたいと思ったことが成長として挙げられる",
+    "summary": "ノアが、録音を聴き直して自分からもう一度やりたいと思えたバンビは確実に成長していると褒める",
     "keywords": [
      "録音の聞き直し",
      "再録音",
@@ -588,11 +588,12 @@
     ],
     "queries": [
      "バンビ 録音の聞き直し 再録音",
-     "バンビ 録音の聞き直し フィードバック"
+     "バンビ 録音の聞き直し フィードバック",
+     "ノア バンビ 録音 成長"
     ]
    },
    "en": {
-    "summary": "Bamby’s growth is noted when he listens to the recording from behind, finds his own performance lacking and wants to redo it",
+    "summary": "Noah praises Bamby’s improvement, noting that he listened back to his recording, recognized he could do better and wanted to redo it",
     "keywords": [
      "reviewing a recording",
      "rerecording",
@@ -601,11 +602,12 @@
     ],
     "queries": [
      "Bamby reviewing a recording rerecording",
-     "Bamby reviewing a recording feedback"
+     "Bamby reviewing a recording feedback",
+     "Noah praises Bamby recording"
     ]
    },
    "tw": {
-    "summary": "成員提到斑比站在後方聆聽錄音時，能察覺自己表現不夠好並想重錄，顯示他確實進步了",
+    "summary": "諾亞稱讚斑比真的進步了，因為他聽回自己的錄音，能發現自己唱得不夠好並主動想重錄",
     "keywords": [
      "聆聽錄音",
      "重錄",
@@ -614,7 +616,8 @@
     ],
     "queries": [
      "斑比 聆聽錄音 重錄",
-     "斑比 聆聽錄音 回饋"
+     "斑比 聆聽錄音 回饋",
+     "諾亞 稱讚 斑比 錄音"
     ]
    }
   },

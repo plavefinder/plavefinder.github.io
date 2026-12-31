@@ -1132,7 +1132,8 @@
     "keywords": [
      "チムドコクチ",
      "あだ名",
-     "唾"
+     "唾",
+     "chimdokkokji"
     ],
     "queries": [
      "バンビ チムドコクチ",
@@ -1144,7 +1145,8 @@
     "keywords": [
      "drool faucet",
      "nickname",
-     "drool"
+     "drool",
+     "chimdokkokji faucet"
     ],
     "queries": [
      "Bamby drool faucet",
@@ -1156,7 +1158,8 @@
     "keywords": [
      "口水龍頭",
      "綽號",
-     "口水"
+     "口水",
+     "chimdokkokji 水龍頭"
     ],
     "queries": [
      "斑比 口水龍頭",
@@ -1408,12 +1411,13 @@
    "start": 6260,
    "ko": "은호가 밤비 방송을 보다가 졸았다고 하고 넋두리와 잡도리를 헷갈린다",
    "ja": {
-    "summary": "ウノがバンビの配信を見ていて寝落ちしたと言い、「愚痴(ノクトゥリ)」と「お説教(チャプドリ)」を言い間違える",
+    "summary": "ウノがバンビの配信を見て居眠りしたと話し、二人の会話で「ノクトゥリ（愚痴）」と「チャプドリ（お説教）」の違いが話題になる",
     "keywords": [
      "誕生日電話",
      "居眠り",
      "愚痴",
-     "チャプドリ"
+     "チャプドリ",
+     "neokduri jabdori"
     ],
     "queries": [
      "ウノ バンビ 配信 居眠り",
@@ -1421,12 +1425,13 @@
     ]
    },
    "en": {
-    "summary": "Eunho admits he dozed off watching Bamby’s live and mixes up “grumbling” with “scolding”",
+    "summary": "Eunho admits he dozed off watching Bamby’s live, and their conversation turns to the difference between neokduri (grumbling) and jabdori (scolding)",
     "keywords": [
      "birthday call",
      "doze off",
      "mix-up",
-     "scolding"
+     "scolding",
+     "neokduri jabdori"
     ],
     "queries": [
      "Eunho fell asleep Bamby live",
@@ -1434,12 +1439,13 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說看斑比直播看到打瞌睡，還把「發牢騷」跟「碎念訓話」搞混",
+    "summary": "銀虎說自己看斑比直播看到打瞌睡，兩人的對話又聊到neokduri（發牢騷）和jabdori（訓話）的差別",
     "keywords": [
      "生日電話",
      "打瞌睡",
      "發牢騷",
-     "訓話"
+     "訓話",
+     "neokduri jabdori"
     ],
     "queries": [
      "銀虎 看斑比直播睡著",

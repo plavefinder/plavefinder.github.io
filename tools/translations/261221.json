@@ -124,7 +124,9 @@
      "柳河玟Show",
      "誰付錢",
      "政見",
-     "花費"
+     "花費",
+     "Yu Hamin Show",
+     "Yu Hamin Show 政見"
     ],
     "queries": [
      "柳河玟Show 政見",
@@ -577,8 +579,7 @@
     "keywords": [
      "stop provoking me",
      "question",
-     "sing-song",
-     "joke"
+     "sing-song"
     ],
     "queries": [
      "Eunho stop provoking me",
@@ -1032,13 +1033,14 @@
    "start": 3084,
    "ko": "하민이 이틀 연속 예준에게 밀치회와 고등어조림, 라멘을 대접했다고 한다",
    "ja": {
-    "summary": "ハミンが2日続けてイェジュンに、ボラの刺身「ミルチ」やサバの煮付け、ラーメンをごちそうしたと話す",
+    "summary": "ハミンが2日続けてイェジュンに、ミルチ（ボラの仲間）の刺身やサバの煮付け、一蘭風ラーメンをごちそうしたと話す",
     "keywords": [
      "ミルチ",
      "刺身",
      "サバの煮付け",
      "一蘭",
-     "ラーメン"
+     "ラーメン",
+     "一蘭風ラーメン"
     ],
     "queries": [
      "ハミン イェジュン 刺身 おごり",
@@ -1046,13 +1048,14 @@
     ]
    },
    "en": {
-    "summary": "It turns out Hamin treated Yejun two days in a row to mullet sashimi, braised mackerel and ramen",
+    "summary": "Hamin says he treated Yejun two days in a row to milchi sashimi, braised mackerel and homemade Ichiran-style ramen",
     "keywords": [
      "mullet sashimi",
      "milchi",
      "braised mackerel",
      "Ichiran",
-     "ramen"
+     "ramen",
+     "homemade Ichiran ramen"
     ],
     "queries": [
      "Hamin treats Yejun",
@@ -1060,13 +1063,14 @@
     ]
    },
    "tw": {
-    "summary": "河玟連續兩天請藝俊吃「Milchi」鯔魚生魚片、燉鯖魚和拉麵",
+    "summary": "河玟說連續兩天請藝俊吃Milchi鯔魚生魚片、燉鯖魚和自製一蘭風拉麵",
     "keywords": [
      "鯔魚生魚片",
      "Milchi",
      "燉鯖魚",
      "一蘭",
-     "拉麵"
+     "拉麵",
+     "自製一蘭風拉麵"
     ],
     "queries": [
      "河玟 請藝俊 生魚片",
@@ -1096,7 +1100,8 @@
      "sulking",
      "left out",
      "treat",
-     "Secret Santa"
+     "Secret Santa",
+     "Manitto"
     ],
     "queries": [
      "Noah feels left out",

@@ -822,12 +822,14 @@
     ]
    },
    "tw": {
-    "summary": "銀虎小時候在樂天超市拜託媽媽買《爆彈人》系列的「Battle B-Daman」彈珠玩具",
+    "summary": "銀虎回憶小時候在樂天超市拜託媽媽買Battle B-Daman彈珠人玩具",
     "keywords": [
      "B-Daman",
      "彈珠玩具",
      "樂天超市",
-     "媽媽"
+     "媽媽",
+     "Battle B-Daman",
+     "彈珠人"
     ],
     "queries": [
      "銀虎 彈珠玩具",
@@ -1334,7 +1336,8 @@
     "keywords": [
      "Secret Santa gift",
      "lotion",
-     "skincare"
+     "skincare",
+     "Manitto"
     ],
     "queries": [
      "Hamin gives Eunho lotion",
@@ -1421,7 +1424,8 @@
     "keywords": [
      "Secret Santa gift",
      "electric deep fryer",
-     "cooking oil"
+     "cooking oil",
+     "Manitto"
     ],
     "queries": [
      "Eunho gives Yejun deep fryer",
@@ -1508,7 +1512,8 @@
      "Secret Santa gift",
      "moisturizer",
      "cream",
-     "Girls’ Talk"
+     "Girls’ Talk",
+     "Manitto"
     ],
     "queries": [
      "Yejun gives Noah cream",
@@ -1538,7 +1543,8 @@
      "マニト発表",
      "勘違い",
      "3回ハグ",
-     "ごはんをおごる"
+     "ごはんをおごる",
+     "Manitto"
     ],
     "queries": [
      "ノア ミッション 忘れる",
@@ -1594,7 +1600,8 @@
     "keywords": [
      "Secret Santa gift",
      "scarf",
-     "logo"
+     "logo",
+     "Manitto"
     ],
     "queries": [
      "Noah gives Bamby scarf",
@@ -1677,7 +1684,8 @@
     "keywords": [
      "Secret Santa gift",
      "LEGO",
-     "lookalike"
+     "lookalike",
+     "Manitto"
     ],
     "queries": [
      "Bamby gives Hamin LEGO",
@@ -1719,7 +1727,8 @@
      "Secret Santa result",
      "penalty",
      "group dinner",
-     "free meal"
+     "free meal",
+     "Manitto"
     ],
     "queries": [
      "Secret Santa penalty dinner",
@@ -1878,7 +1887,8 @@
      "ハムミニ",
      "ルリル",
      "あだ名",
-     "クイズ"
+     "クイズ",
+     "Hammini Ruriru"
     ],
     "queries": [
      "ハミン あだ名",
@@ -1891,7 +1901,8 @@
      "Hammini",
      "Ruriru",
      "nickname",
-     "quiz"
+     "quiz",
+     "Hammini Ruriru"
     ],
     "queries": [
      "Hamin nickname",
@@ -1904,7 +1915,8 @@
      "Hammini",
      "Ruriru",
      "綽號",
-     "猜謎"
+     "猜謎",
+     "Hammini Ruriru"
     ],
     "queries": [
      "河玟 綽號",

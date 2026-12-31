@@ -900,9 +900,9 @@
   },
   {
    "start": 3775,
-   "ko": "예준·노아·은호가 전화 너머로 형들의 목소리를 듣고 작곡즈가 모였음을 알아챈다",
+   "ko": "하민과 밤비가 전화 너머로 예준·노아·은호의 목소리를 듣고 작곡즈가 모였음을 알아챈다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、電話越しに声が聞こえ、作曲ズが集まっていると分かる",
+    "summary": "ハミンとバンビが電話越しにイェジュン・ノア・ウノの声を聞き、作曲ズが集まっていると気づく",
     "keywords": [
      "電話",
      "作曲ズ",
@@ -910,11 +910,12 @@
     ],
     "queries": [
      "イェジュン ダンスチャレンジ 振付コピー",
-     "イェジュン ダンスチャレンジ 電話"
+     "イェジュン ダンスチャレンジ 電話",
+     "バンビ ハミン 作曲ズ 電話"
     ]
    },
    "en": {
-    "summary": "When Yejun, Noah, and Eunho’s voices come over the phone, everyone realizes the composer line is together",
+    "summary": "Hamin and Bamby hear Yejun, Noah and Eunho over the phone and realize the composer line is together",
     "keywords": [
      "over the phone",
      "phone call",
@@ -923,11 +924,12 @@
     ],
     "queries": [
      "Yejun over the phone dance challenge",
-     "Yejun over the phone choreography cover"
+     "Yejun over the phone choreography cover",
+     "Bamby Hamin composer line phone call"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎的聲音透過電話傳來，大家察覺作曲組聚在一起",
+    "summary": "河玟和斑比從電話裡聽到藝俊、諾亞、銀虎的聲音，發現作曲組聚在一起",
     "keywords": [
      "電話",
      "作曲組",
@@ -935,7 +937,8 @@
     ],
     "queries": [
      "藝俊 舞蹈挑戰 跟跳編舞",
-     "藝俊 舞蹈挑戰 電話"
+     "藝俊 舞蹈挑戰 電話",
+     "斑比 河玟 作曲組 電話"
     ]
    }
   },
@@ -1322,7 +1325,8 @@
     "keywords": [
      "スモモ",
      "韓国語のダジャレ",
-     "寝ても疲れる"
+     "寝ても疲れる",
+     "jadu jado jado"
     ],
     "queries": [
      "バンビ スイカゲーム 果物パズル",
@@ -1335,7 +1339,8 @@
      "plum (jadu)",
      "plum",
      "Korean pun",
-     "tired after sleeping"
+     "tired after sleeping",
+     "jadu jado jado"
     ],
     "queries": [
      "Bamby plum (jadu) Suika Game",
@@ -1348,7 +1353,8 @@
      "李子（jadu）",
      "李子",
      "韓語雙關",
-     "睡了還是累"
+     "睡了還是累",
+     "jadu jado jado"
     ],
     "queries": [
      "斑比 李子（jadu） 西瓜遊戲",

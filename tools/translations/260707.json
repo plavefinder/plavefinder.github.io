@@ -1274,12 +1274,13 @@
    "start": 4456,
    "ko": "노아가 스 발음에서 호흡이 빠진다며 예준에게 뒤쪽 길로 가라고 잠금 창법을 가르친다",
    "ja": {
-    "summary": "ノアが「ス」の発音で息が漏れると指摘し、イェジュンに後ろの道を通るようロック唱法を教える",
+    "summary": "ノアが「s」の発音で息が漏れると指摘し、イェジュンに息を抑える「ロック（jamgeum）唱法」を教える",
     "keywords": [
      "ロック唱法",
      "発音",
      "呼吸",
-     "講義"
+     "講義",
+     "jamgeum changbeop"
     ],
     "queries": [
      "ノア 唱法 講義",
@@ -1287,12 +1288,14 @@
     ]
    },
    "en": {
-    "summary": "Noah points out breath leaks on the “s” sound and teaches Yejun his lock technique",
+    "summary": "Noah points out that air escapes on the “s” sound and teaches Yejun his breath-locking vocal technique",
     "keywords": [
      "lock technique",
      "pronunciation",
      "breath",
-     "lesson"
+     "lesson",
+     "breath-locking technique",
+     "jamgeum changbeop"
     ],
     "queries": [
      "Noah vocal technique lesson",
@@ -1300,16 +1303,17 @@
     ]
    },
    "tw": {
-    "summary": "諾亞指出發「s」的音會漏氣，並教藝俊用鎖喉唱法控制氣息",
+    "summary": "諾亞指出發「s」的音會漏氣，並教藝俊用鎖住氣息的唱法（jamgeum）控制氣息",
     "keywords": [
-     "鎖喉唱法",
      "發音",
      "氣息",
-     "教學"
+     "教學",
+     "鎖住氣息的唱法",
+     "jamgeum changbeop"
     ],
     "queries": [
      "諾亞 唱法教學",
-     "藝俊 鎖喉唱法"
+     "藝俊 氣息控制"
     ]
    }
   },
@@ -1507,7 +1511,8 @@
      "TXT",
      "Soobin",
      "friendship",
-     "composer line"
+     "composer line",
+     "My Bias's Bias"
     ],
     "queries": [
      "Eunho Soobin friends",

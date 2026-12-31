@@ -474,7 +474,8 @@
     "keywords": [
      "movie title",
      "10CM",
-     "quiz"
+     "quiz",
+     "Oseisa"
     ],
     "queries": [
      "10CM movie title quiz",
@@ -486,7 +487,8 @@
     "keywords": [
      "電影片名",
      "10CM",
-     "問答"
+     "問答",
+     "Oseisa"
     ],
     "queries": [
      "10CM 電影片名",
@@ -609,7 +611,8 @@
     "keywords": [
      "政見",
      "口條",
-     "斑主播"
+     "斑主播",
+     "Bamnouncer"
     ],
     "queries": [
      "斑比 政見",
@@ -903,7 +906,9 @@
     "keywords": [
      "絶対音感",
      "早口言葉",
-     "滑舌"
+     "滑舌",
+     "メムミャミ ムムモミャミ",
+     "memumyami mumumomyami"
     ],
     "queries": [
      "絶対音感 ゲーム",
@@ -915,7 +920,8 @@
     "keywords": [
      "pronunciation game",
      "tongue twister",
-     "absolute pitch"
+     "absolute pitch",
+     "memumyami mumumomyami"
     ],
     "queries": [
      "PLAVE tongue twister",
@@ -927,7 +933,8 @@
     "keywords": [
      "絕對音感",
      "繞口令",
-     "口條"
+     "口條",
+     "memumyami mumumomyami"
     ],
     "queries": [
      "絕對音感遊戲",
@@ -1103,7 +1110,8 @@
     "keywords": [
      "最終対決",
      "ドラマタイトル",
-     "二重生活"
+     "二重生活",
+     "賢い二重生活"
     ],
     "queries": [
      "イェジュン ハミン 最終対決",
@@ -1115,7 +1123,8 @@
     "keywords": [
      "final showdown",
      "drama title",
-     "slip of tongue"
+     "slip of tongue",
+     "Wise Double Life"
     ],
     "queries": [
      "Yejun Hamin final",
@@ -1127,7 +1136,8 @@
     "keywords": [
      "最終對決",
      "韓劇片名",
-     "雙重生活"
+     "雙重生活",
+     "機智的雙重生活"
     ],
     "queries": [
      "藝俊 河玟 最終對決",

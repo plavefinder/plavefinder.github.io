@@ -417,11 +417,13 @@
      "カレー",
      "辛さ0",
      "赤ちゃん向け",
-     "辛さ2.5"
+     "辛さ2.5",
+     "Abiko",
+     "アビコ カレー 辛さ2.5"
     ],
     "queries": [
      "ノア カレー 辛さ0",
-     "イェジュン カレー 赤ちゃん向け"
+     "ノア カレー 赤ちゃん向け"
     ]
    },
    "en": {
@@ -430,11 +432,13 @@
      "Curry",
      "Spice level zero",
      "Baby level",
-     "Spice level 2.5"
+     "Spice level 2.5",
+     "Abiko curry"
     ],
     "queries": [
      "Noah Curry Spice level zero",
-     "Yejun Curry Baby level"
+     "Bamby Yejun spice level 2.5",
+     "Noah Curry Baby level"
     ]
    },
    "tw": {
@@ -443,11 +447,13 @@
      "咖哩",
      "辣度0級",
      "寶寶級",
-     "辣度2.5"
+     "辣度2.5",
+     "Abiko 咖哩"
     ],
     "queries": [
      "諾亞 咖哩 辣度0級",
-     "藝俊 咖哩 寶寶級"
+     "斑比 藝俊 辣度2.5",
+     "諾亞 咖哩 寶寶級"
     ]
    }
   },
@@ -666,41 +672,41 @@
   },
   {
    "start": 2442,
-   "ko": "하민이 3,400억을 줘도 하민을 이적시킬 수 없다는 답이 나온다",
+   "ko": "밤비가 하민에게 밤라인으로 오라고 하자 예준이 하민은 가족이라 3,400억을 줘도 이적 못 시킨다며 만약 하민이가 가겠다고 하면 이적료를 5,400억으로 올린다고 한다",
    "ja": {
-    "summary": "ハミンをバムラインに迎えるために3400億ウォンを払ってもらっても、家族なので移籍は無理だと冗談を言う",
+    "summary": "バンビがハミンをバムラインに誘うと、イェジュンが家族だから3400億でも移籍させられない、ハミンが行きたいと言うなら移籍金を5400億に上げると言う",
     "keywords": [
-     "3400億ウォン",
      "移籍拒否",
-     "バムライン"
+     "バムライン",
+     "3400億"
     ],
     "queries": [
-     "イェジュン 3400億ウォン 移籍拒否",
-     "ハミン 3400億ウォン バムライン"
+     "イェジュン 3400億 移籍拒否",
+     "ハミン 3400億 バムライン"
     ]
    },
    "en": {
-    "summary": "The members joke that Hamin cannot transfer to Bam line even for 340 billion won because they are already family",
+    "summary": "When Bamby invites Hamin to Bam line, Yejun says he’s family and won’t go even for 340 billion, and if Hamin wants to leave he’ll raise the fee to 540 billion",
     "keywords": [
-     "340 billion won",
      "Transfer refusal",
-     "Bam line"
+     "Bam line",
+     "340 billion"
     ],
     "queries": [
-     "Yejun 340 billion won Transfer refusal",
-     "Hamin 340 billion won Bam line"
+     "Yejun 340 billion Transfer refusal",
+     "Hamin 340 billion Bam line"
     ]
    },
    "tw": {
-    "summary": "成員開玩笑說即使付出3400億韓元也無法讓河玟轉到斑line，因為彼此已經是家人",
+    "summary": "斑比邀河玟加入斑line，藝俊說河玟是家人，出3400億也不放人，要是河玟自己想去，就把轉會費漲到5400億",
     "keywords": [
-     "3400億韓元",
      "拒絕轉會",
-     "斑line"
+     "斑line",
+     "3400億"
     ],
     "queries": [
-     "藝俊 3400億韓元 拒絕轉會",
-     "河玟 3400億韓元 斑line"
+     "藝俊 3400億 拒絕轉會",
+     "河玟 3400億 斑line"
     ]
    }
   },
@@ -1505,7 +1511,8 @@
     "keywords": [
      "ミニゲーム練習",
      "ボタン操作",
-     "マリオパーティ"
+     "マリオパーティ",
+     "チェ・ボング"
     ],
     "queries": [
      "バンビ ミニゲーム練習 ボタン操作",
@@ -1517,7 +1524,8 @@
     "keywords": [
      "Minigame practice",
      "Button press",
-     "Mario Party"
+     "Mario Party",
+     "Chae Bonggu"
     ],
     "queries": [
      "Bamby Minigame practice Button press",
@@ -1529,7 +1537,8 @@
     "keywords": [
      "小遊戲練習",
      "按下按鈕",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "Chae Bonggu"
     ],
     "queries": [
      "斑比 小遊戲練習 按下按鈕",

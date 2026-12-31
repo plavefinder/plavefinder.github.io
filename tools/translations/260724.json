@@ -185,7 +185,8 @@
      "ホッキョクグマ",
      "北部大公",
      "王子",
-     "姫"
+     "姫",
+     "bukbu daegong bukgeukgom"
     ],
     "queries": [
      "ノア ホッキョクグマ",
@@ -198,7 +199,8 @@
      "polar bear",
      "Grand Duke of the North",
      "prince",
-     "princess"
+     "princess",
+     "bukbu daegong bukgeukgom"
     ],
     "queries": [
      "Noah polar bear",
@@ -211,7 +213,8 @@
      "北極熊",
      "北部大公",
      "王子",
-     "公主"
+     "公主",
+     "bukbu daegong bukgeukgom"
     ],
     "queries": [
      "諾亞 北極熊",
@@ -1401,7 +1404,8 @@
      "トモダチコレクション",
      "ノアキャラ",
      "ク・ジュンピョ",
-     "ロード・オブ・ザ・リング"
+     "ロード・オブ・ザ・リング",
+     "Tomodachi Life"
     ],
     "queries": [
      "バンビ ノア キャラ",
@@ -1414,11 +1418,14 @@
      "Tomodachi Life",
      "Noah character",
      "Gu Junpyo",
-     "Thor"
+     "Thor",
+     "Lord of the Rings",
+     "Kim Kyung-ho"
     ],
     "queries": [
      "Bamby Noah character",
-     "Noah rich lady"
+     "Noah rich lady",
+     "Noah British woman"
     ]
    },
    "tw": {
@@ -1427,11 +1434,15 @@
      "朋友收集",
      "諾亞角色",
      "具俊表",
-     "雷神索爾"
+     "雷神索爾",
+     "魔戒",
+     "Kim Kyung-ho",
+     "Tomodachi Life"
     ],
     "queries": [
      "斑比 諾亞捏臉",
-     "諾亞 歐洲富婆"
+     "諾亞 歐洲富婆",
+     "諾亞 英國阿姨"
     ]
    }
   },
@@ -1571,7 +1582,8 @@
      "雨",
      "ラジオDJ",
      "マッコリ",
-     "星の王子さま"
+     "星の王子さま",
+     "プンライン"
     ],
     "queries": [
      "バンビ ラジオ エンディング",
@@ -1585,7 +1597,8 @@
      "rain",
      "radio DJ",
      "makgeolli",
-     "pajeon"
+     "pajeon",
+     "Ppeun line"
     ],
     "queries": [
      "Bamby radio ending",
@@ -1599,7 +1612,8 @@
      "下雨",
      "電台DJ",
      "馬格利酒",
-     "蔥煎餅"
+     "蔥煎餅",
+     "Ppeun line"
     ],
     "queries": [
      "斑比 電台 結尾",

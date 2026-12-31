@@ -49,11 +49,14 @@
    "start": 350,
    "ko": "플레이브가 빌보드 200에서 145위를 하고 여러 차트에 오른 소식을 전하며 플리에게 절한다",
    "ja": {
-    "summary": "PLAVEがBillboard 200で145位に入り、複数チャートにランクインしたことを伝えPLLIに挨拶する",
+    "summary": "PLAVEがBillboard 200で145位、Artist 100で75位、World Albumsで2位など複数チャートに入ったことを伝え、PLLIに深くお辞儀をする",
     "keywords": [
      "Billboard 200",
      "145位",
-     "チャート"
+     "チャート",
+     "Artist 100 75位",
+     "Born Savage 99位",
+     "World Albums 2位"
     ],
     "queries": [
      "PLAVE Billboard 200",
@@ -61,11 +64,14 @@
     ]
    },
    "en": {
-    "summary": "They announce PLAVE entered the Billboard 200 at #145 along with several other charts, wanting to bow in thanks to PLLI",
+    "summary": "The members share PLAVE’s Billboard news, #145 on the Billboard 200, #75 on the Artist 100, #2 on World Albums and more, and bow to PLLI in thanks",
     "keywords": [
      "Billboard 200",
      "145th",
-     "chart"
+     "chart",
+     "Artist 100 75",
+     "Born Savage 99",
+     "World Albums 2"
     ],
     "queries": [
      "PLAVE Billboard 200",
@@ -73,11 +79,14 @@
     ]
    },
    "tw": {
-    "summary": "他們宣布PLAVE空降Billboard 200第145名並登上多個榜單，興奮地說要向PLLI行大禮",
+    "summary": "成員宣布PLAVE登上Billboard 200第145名、Artist 100第75名、World Albums第2名等多個榜單，並向PLLI行大禮",
     "keywords": [
      "Billboard 200",
      "145名",
-     "榜單"
+     "榜單",
+     "Artist 100 第75名",
+     "Born Savage 第99名",
+     "World Albums 第2名"
     ],
     "queries": [
      "PLAVE Billboard 200",
@@ -495,10 +504,11 @@
    "start": 2110,
    "ko": "밤비가 도토리 폭탄 퍼포먼스를 발음하다가 자꾸 틀려서 일부러 그러냐는 말을 듣는다",
    "ja": {
-    "summary": "バンビが早口言葉に苦戦し、わざとやっているのかとからかわれる",
+    "summary": "バンビが「どんぐり爆弾パフォーマンス」という韓国語の早口言葉で何度もつまずき、わざとやっているのかとからかわれる",
     "keywords": [
      "早口言葉",
-     "滑舌"
+     "滑舌",
+     "どんぐり 爆弾 パフォーマンス"
     ],
     "queries": [
      "バンビ 早口言葉",
@@ -509,7 +519,8 @@
     "summary": "The members try a tricky Korean tongue twister about acorn bombs, teasing Bamby when he stumbles over the words",
     "keywords": [
      "tongue twister",
-     "pronunciation"
+     "pronunciation",
+     "dotori poktan performance"
     ],
     "queries": [
      "Bamby tongue twister",
@@ -520,7 +531,8 @@
     "summary": "成員輪流挑戰超難繞口令「橡實炸彈表演」，斑比一直唸錯被笑是不是故意的",
     "keywords": [
      "繞口令",
-     "咬字"
+     "咬字",
+     "dotori poktan performance"
     ],
     "queries": [
      "斑比 繞口令",

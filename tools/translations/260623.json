@@ -495,40 +495,37 @@
    "ja": {
     "summary": "ウノとノアがメンバーの食べる速さを比較し、ウノとイェジュンが速くハミンが一番ゆっくり噛むと話す",
     "keywords": [
-     "食べる速さ",
-     "ハミン",
-     "イェジュン",
-     "バンビ"
+     "食べる速さ"
     ],
     "queries": [
      "メンバー 食べる速さ",
-     "ハミン ゆっくり噛む"
+     "ハミン ゆっくり噛む",
+     "バンビ 食べる速度",
+     "イェジュン ウノ 早食い"
     ]
    },
    "en": {
     "summary": "Eunho and Noah compare eating speeds, noting Eunho and Yejun are fast while Hamin chews the slowest",
     "keywords": [
-     "eating speed",
-     "Hamin",
-     "Yejun",
-     "Bamby"
+     "eating speed"
     ],
     "queries": [
      "PLAVE eating speed",
-     "Hamin slow eater"
+     "Hamin slow eater",
+     "Bamby eating speed",
+     "Eunho Yejun fast eating"
     ]
    },
    "tw": {
     "summary": "銀虎和諾亞比較成員吃飯速度，說銀虎和藝俊吃最快，河玟則是咬最慢的",
     "keywords": [
-     "吃飯速度",
-     "河玟",
-     "藝俊",
-     "斑比"
+     "吃飯速度"
     ],
     "queries": [
      "成員 吃飯速度",
-     "河玟 慢慢咬"
+     "河玟 慢慢咬",
+     "斑比 進食速度",
+     "銀虎 藝俊 吃飯快"
     ]
    }
   },

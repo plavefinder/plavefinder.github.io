@@ -3169,41 +3169,41 @@
   },
   {
    "start": 6809,
-   "ko": "플레이브 다섯 멤버가 펌핑된 파카를 직접 그렸다고 설명한다",
+   "ko": "노아가 근육이 펌핑된 알파카 피지크를 직접 그렸는데 칠판에서 지워져서 아쉬워한다",
    "ja": {
-    "summary": "メンバーたち、パンプアップしたアルパカを自分たちで描いたと説明",
+    "summary": "ノアが筋肉ムキムキの「アルパカフィジーク」を自分で描いたのに、黒板から消されていて残念がる",
     "keywords": [
-     "パンプアップしたアルパカ",
-     "学生コンセプト",
-     "スクショタイム"
+     "アルパカフィジーク",
+     "黒板",
+     "お絵描き"
     ],
     "queries": [
-     "PLAVE パンプアップしたアルパカ 学生コンセプト",
-     "PLAVE パンプアップしたアルパカ スクショタイム"
+     "ノア アルパカ 絵",
+     "ノア アルパカフィジーク"
     ]
    },
    "en": {
-    "summary": "The members explain they drew the pumped-up alpaca themselves",
+    "summary": "Noah is sad that the “alpaca physique,” a pumped-up muscular alpaca he drew himself, has been erased from the blackboard",
     "keywords": [
-     "pumped-up alpaca",
-     "student concept",
-     "screenshot time"
+     "alpaca physique",
+     "drawing",
+     "blackboard"
     ],
     "queries": [
-     "PLAVE pumped-up alpaca student concept",
-     "PLAVE pumped-up alpaca screenshot time"
+     "Noah alpaca drawing",
+     "Noah alpaca physique"
     ]
    },
    "tw": {
-    "summary": "成員們解釋肌肉充血的羊駝是自己畫的",
+    "summary": "諾亞親手畫了肌肉爆棚的「健美羊駝」，發現從黑板上被擦掉後覺得很可惜",
     "keywords": [
-     "肌肉充血的羊駝",
-     "學生概念",
-     "截圖時間"
+     "健美羊駝",
+     "黑板",
+     "畫畫"
     ],
     "queries": [
-     "PLAVE 肌肉充血的羊駝 學生概念",
-     "PLAVE 肌肉充血的羊駝 截圖時間"
+     "諾亞 羊駝 畫",
+     "諾亞 健美羊駝"
     ]
    }
   },

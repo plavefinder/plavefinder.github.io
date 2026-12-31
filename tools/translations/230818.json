@@ -543,11 +543,13 @@
    "start": 1517,
    "ko": "밤비가 금쪽이라는 단어에서 나온 밤쪽이라는 별명이 잘 어울린다는 말을 듣는다",
    "ja": {
-    "summary": "バンビ、金の子に由来するバムチョギというあだ名が似合うと言われる",
+    "summary": "バンビが、愛おしいのに手がかかる子を指す韓国語のクムチョギをもじった「バムチョギ」が似合うといじられる",
     "keywords": [
      "金の子",
      "韓国語のあだ名",
-     "あだ名が似合う"
+     "あだ名が似合う",
+     "バムチョギ",
+     "Bamjjogi"
     ],
     "queries": [
      "バンビ 金の子 韓国語のあだ名",
@@ -559,7 +561,8 @@
     "keywords": [
      "Geumjjogi",
      "Korean nickname",
-     "fitting nickname"
+     "fitting nickname",
+     "Bamjjogi Geumjjogi"
     ],
     "queries": [
      "Bamby Geumjjogi Korean nickname",
@@ -567,12 +570,13 @@
     ]
    },
    "tw": {
-    "summary": "斑比被說源於韓語Geumjjogi（寶貝孩子）的綽號Bamjjogi很適合他",
+    "summary": "斑比被調侃很適合暱稱Bamjjogi，這是從Geumjjogi（讓人疼愛又很傷腦筋的孩子）改來的稱呼",
     "keywords": [
      "Geumjjogi",
      "金貴寶貝",
      "韓語綽號",
-     "綽號很適合"
+     "綽號很適合",
+     "Bamjjogi"
     ],
     "queries": [
      "斑比 Geumjjogi 金貴寶貝",

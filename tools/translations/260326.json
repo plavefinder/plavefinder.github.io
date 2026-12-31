@@ -880,7 +880,9 @@
     "keywords": [
      "セギセギ",
      "クオッカ",
-     "ノア語"
+     "ノア語",
+     "Segi Segi",
+     "香ばしい感じ クオッカ"
     ],
     "queries": [
      "セギセギ",
@@ -892,15 +894,17 @@
     "keywords": [
      "Segi Segi",
      "quokka",
-     "Noah language"
+     "Noah language",
+     "Segi Segi quokka"
     ],
     "queries": [
      "Segi Segi",
-     "Noah Bamby fools talking"
+     "Noah Bamby fools talking",
+     "Noah savory feeling"
     ]
    },
    "tw": {
-    "summary": "沒有人知道諾亞和斑比說的「世紀世紀」是什麼意思，諾亞笑說簡直像笨蛋的對話",
+    "summary": "沒有人知道諾亞和斑比說的「Segi Segi」是什麼意思，大家笑說簡直像笨蛋的對話",
     "keywords": [
      "世紀世紀",
      "短尾矮袋鼠",
@@ -908,7 +912,8 @@
     ],
     "queries": [
      "世紀世紀",
-     "諾亞 斑比 笨蛋對話"
+     "諾亞 斑比 笨蛋對話",
+     "諾亞 濃郁的感覺 短尾矮袋鼠"
     ]
    }
   },
@@ -1209,11 +1214,13 @@
    "start": 6377,
    "ko": "천사가 된 노아가 앙탈 챌린지와 티티를 추면서 금붕어 시험을 통과했다고 한다",
    "ja": {
-    "summary": "天使になったノアが愛嬌チャレンジと「TT」を踊り、金魚テストに合格したと話す",
+    "summary": "天使になったノアがTWS「OVERDRIVE」のアンタルチャレンジと「TT」を踊り、金魚テストに合格したと話す",
     "keywords": [
      "天使ノア",
      "甘えチャレンジ",
-     "TT"
+     "TT",
+     "TWS OVERDRIVE",
+     "TWICE TT"
     ],
     "queries": [
      "天使ノア",
@@ -1225,7 +1232,9 @@
     "keywords": [
      "angel Noah",
      "cute challenge",
-     "TT"
+     "TT",
+     "TWS OVERDRIVE",
+     "TWICE TT"
     ],
     "queries": [
      "angel Noah",
@@ -1233,11 +1242,13 @@
     ]
    },
    "tw": {
-    "summary": "變身天使的諾亞跳了撒嬌挑戰和《TT》，說自己通過了金魚測試",
+    "summary": "變身天使的諾亞跳了TWS的OVERDRIVE（撒嬌挑戰）和《TT》，說自己通過了金魚測試",
     "keywords": [
      "天使諾亞",
      "撒嬌挑戰",
-     "TT"
+     "TT",
+     "TWS OVERDRIVE",
+     "TWICE TT"
     ],
     "queries": [
      "天使諾亞",

@@ -782,7 +782,8 @@
     "keywords": [
      "Lunar Hearts",
      "ディズニー",
-     "作曲ビハインド"
+     "作曲ビハインド",
+     "Lunar Hearts 2時間"
     ],
     "queries": [
      "Lunar Hearts ビハインド",
@@ -794,7 +795,8 @@
     "keywords": [
      "Lunar Hearts",
      "Disney",
-     "composing story"
+     "composing story",
+     "Lunar Hearts two hours"
     ],
     "queries": [
      "Lunar Hearts Disney vibe",
@@ -806,7 +808,8 @@
     "keywords": [
      "Lunar Hearts",
      "迪士尼",
-     "作曲幕後"
+     "作曲幕後",
+     "Lunar Hearts 2小時"
     ],
     "queries": [
      "Lunar Hearts 迪士尼",
@@ -1163,7 +1166,8 @@
     "keywords": [
      "Energetic",
      "freestyle",
-     "Born Savage"
+     "Born Savage",
+     "Jakgokz"
     ],
     "queries": [
      "Eunho Energetic sound",
@@ -1267,11 +1271,12 @@
    "start": 7215,
    "ko": "노아가 목이 잠긴 채로 그런 것 같아를 부르며 발음을 것과 거의 중간으로 해 달라는 주문을 받는다",
    "ja": {
-    "summary": "ノアが喉が嗄れたまま歌い、発音の細かいニュアンスについて注文を受ける",
+    "summary": "ノアが喉が嗄れたまま「そんな気がする」を録音し、韓国語の「コッ」と「コ」の中間で発音してほしいと注文を受ける",
     "keywords": [
      "ディレクション",
      "発音",
-     "喉"
+     "喉",
+     "Think I Am geot geo"
     ],
     "queries": [
      "ノア 録音",
@@ -1279,11 +1284,12 @@
     ]
    },
    "en": {
-    "summary": "With a tired voice from directing, Noah steps in to sing and gets picky pronunciation notes from Yejun and Eunho",
+    "summary": "Noah records “Think I Am” with a hoarse voice and is asked to pronounce the word somewhere between “geot” and “geo”",
     "keywords": [
      "directing",
      "pronunciation",
-     "tired voice"
+     "tired voice",
+     "Think I Am geot geo"
     ],
     "queries": [
      "Noah booth recording",
@@ -1291,11 +1297,12 @@
     ]
    },
    "tw": {
-    "summary": "諾亞頂著剛指導完而疲勞的嗓子進錄音室，接受藝俊和銀虎對咬字細節的調整",
+    "summary": "諾亞頂著沙啞的嗓音錄製〈好像是那樣〉，被要求把咬字唱在「geot」和「geo」之間",
     "keywords": [
      "配唱指導",
      "咬字",
-     "沙啞"
+     "沙啞",
+     "Think I Am geot geo"
     ],
     "queries": [
      "諾亞 錄音示範",

@@ -129,11 +129,12 @@
    "start": 577,
    "ko": "하민이 생일 반지를 플리와 커플링이라며 자랑하고 돌반지라는 별명에 웃는다",
    "ja": {
-    "summary": "ハミンが誕生日リングをPLLIとのペアリングだと自慢し、「1歳の指輪」というあだ名に笑う",
+    "summary": "ハミンが誕生日リングをPLLIとのペアリングだと自慢し、韓国語の「トルバンジ」（1歳のお祝いの指輪／石の指輪）というあだ名の意味に戸惑う",
     "keywords": [
      "誕生日リング",
      "ペアリング",
-     "1歳の指輪"
+     "1歳の指輪",
+     "dolbanji 石の指輪"
     ],
     "queries": [
      "ハミン 指輪",
@@ -141,11 +142,14 @@
     ]
    },
    "en": {
-    "summary": "Hamin shows off his birthday ring as a couple ring with PLLI and laughs at its “baby ring” nickname",
+    "summary": "Hamin shows off his birthday ring as a couple ring with PLLI and wonders whether its nickname dolbanji refers to a first-birthday ring or a stone ring",
     "keywords": [
      "birthday ring",
      "couple ring",
-     "nickname"
+     "nickname",
+     "dolbanji",
+     "stone ring",
+     "first birthday ring"
     ],
     "queries": [
      "Hamin birthday ring",
@@ -153,11 +157,13 @@
     ]
    },
    "tw": {
-    "summary": "河玟炫耀生日戒指是與PLLI的情侶對戒，並笑稱不知道為什麼被叫抓周戒",
+    "summary": "河玟炫耀生日戒指是與PLLI的情侶對戒，又好奇暱稱dolbanji到底是指週歲戒指還是石頭戒指",
     "keywords": [
      "生日戒指",
      "對戒",
-     "抓周戒"
+     "抓周戒",
+     "dolbanji 石頭戒指",
+     "週歲戒指"
     ],
     "queries": [
      "河玟 生日戒指",
@@ -379,7 +385,8 @@
     "keywords": [
      "Caligo",
      "バカル",
-     "駄洒落"
+     "駄洒落",
+     "bajirak kalguksu"
     ],
     "queries": [
      "ハミン バカル",
@@ -391,7 +398,8 @@
     "keywords": [
      "Caligo",
      "bakal",
-     "pun"
+     "pun",
+     "bajirak kalguksu"
     ],
     "queries": [
      "Hamin bakal pun",
@@ -403,7 +411,8 @@
     "keywords": [
      "Caligo",
      "Bakal",
-     "諧音梗"
+     "諧音梗",
+     "bajirak kalguksu"
     ],
     "queries": [
      "河玟 Bakal",
@@ -808,36 +817,39 @@
    "start": 3545,
    "ko": "하민이 밤비에게 얻어먹을 때 밤비 표정이 맛있어서 제일 재밌다고 한다",
    "ja": {
-    "summary": "ハミンがバンビにおごってもらう時のバンビの表情が面白くて一番楽しいと話す",
+    "summary": "ハミンがバンビにおごってもらう時の表情が「おいしい」と表現し、それが一番楽しいと話す",
     "keywords": [
      "おごり",
      "バンビ表情"
     ],
     "queries": [
      "ハミン バンビ おごり",
-     "バンビ 表情"
+     "バンビ 表情",
+     "バンビ 表情 おいしい"
     ]
    },
    "en": {
-    "summary": "Hamin says getting treated to expensive food by Bamby is the most fun because of Bamby’s reaction",
+    "summary": "Hamin says being treated by Bamby is the most fun because Bamby’s expression is “tasty,” using a food metaphor for his reaction",
     "keywords": [
      "getting treated",
      "Bamby expression"
     ],
     "queries": [
      "Hamin Bamby treat",
-     "Bamby face"
+     "Bamby face",
+     "Bamby tasty expression"
     ]
    },
    "tw": {
-    "summary": "河玟說讓斑比請客最有樂趣，因為那時候斑比露出的表情最有趣",
+    "summary": "河玟說讓斑比請客最有趣，還用「表情很好吃」形容斑比當時的反應",
     "keywords": [
      "請客",
      "斑比表情"
     ],
     "queries": [
      "河玟 斑比請客",
-     "斑比表情"
+     "斑比表情",
+     "斑比 表情 很好吃"
     ]
    }
   },
@@ -967,11 +979,12 @@
    "start": 4250,
    "ko": "하민이 네 번째 사랑니를 뽑았다고 하자 오빠력이 올라가고 유치하다는 말장난까지 한다",
    "ja": {
-    "summary": "ハミンが4本目の親知らずを抜いたと言い、お兄ちゃん力が上がったと駄洒落を言う",
+    "summary": "ハミンが4本目の親知らずを抜いてお兄ちゃん力が上がったと話し、韓国語の「ユチ」（乳歯／幼稚）のダジャレを言う",
     "keywords": [
      "親知らず",
      "お兄ちゃん力",
-     "駄洒落"
+     "駄洒落",
+     "yuchi 乳歯 幼稚"
     ],
     "queries": [
      "ハミン 親知らず 4本",
@@ -979,11 +992,12 @@
     ]
    },
    "en": {
-    "summary": "Hamin says he pulled his fourth wisdom tooth, joking that his “oppa power” leveled up with a pun",
+    "summary": "Hamin says he had his fourth wisdom tooth removed and his oppa power rose, then makes a pun on Korean yuchi, meaning a baby tooth or childish",
     "keywords": [
      "wisdom tooth",
      "oppa power",
-     "pun"
+     "pun",
+     "yuchi baby tooth childish"
     ],
     "queries": [
      "Hamin wisdom tooth",
@@ -991,11 +1005,12 @@
     ]
    },
    "tw": {
-    "summary": "河玟說拔掉第四顆智齒後哥哥力上升，還順便講了雙關冷笑話",
+    "summary": "河玟說拔掉第四顆智齒後哥哥力上升，又拿韓文yuchi（乳牙／幼稚）玩雙關",
     "keywords": [
      "智齒",
      "哥哥力",
-     "雙關笑話"
+     "雙關笑話",
+     "yuchi 乳牙 幼稚"
     ],
     "queries": [
      "河玟 智齒",

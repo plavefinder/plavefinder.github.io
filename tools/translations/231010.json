@@ -398,7 +398,8 @@
      "ドングリ",
      "ドアを開ける",
      "早口言葉",
-     "発音"
+     "発音",
+     "dotori dororok"
     ],
     "queries": [
      "バンビ ドングリ ドアを開ける",
@@ -411,7 +412,8 @@
      "Acorn",
      "Opening a door",
      "Tongue twister",
-     "Pronunciation"
+     "Pronunciation",
+     "dotori dororok"
     ],
     "queries": [
      "Bamby Acorn Opening a door",
@@ -424,7 +426,8 @@
      "橡實",
      "開門",
      "繞口令",
-     "發音"
+     "發音",
+     "dotori dororok"
     ],
     "queries": [
      "斑比 橡實 開門",
@@ -484,7 +487,8 @@
      "ニンジンの早口言葉",
      "発音対決",
      "1位",
-     "ハングルの日"
+     "ハングルの日",
+     "dandanggeun"
     ],
     "queries": [
      "ハミン ニンジンの早口言葉 発音対決",
@@ -497,7 +501,8 @@
      "Carrot tongue twister",
      "Pronunciation contest",
      "First place",
-     "Hangul Day"
+     "Hangul Day",
+     "dandanggeun"
     ],
     "queries": [
      "Hamin Carrot tongue twister Pronunciation contest",
@@ -510,7 +515,8 @@
      "胡蘿蔔繞口令",
      "發音比賽",
      "第一名",
-     "韓文日"
+     "韓文日",
+     "dandanggeun"
     ],
     "queries": [
      "河玟 胡蘿蔔繞口令 發音比賽",
@@ -1253,12 +1259,13 @@
    "start": 4214,
    "ko": "밤비·은호·하민이 네넴띤을 소스로 쓸지 대답으로 쓸지 헷갈려 한다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが新語ネネムティンを混ぜ麺のソースとして使うのか、返事に使うのか迷う",
+    "summary": "バンビ、ウノ、ハミンが、ビビン麺を文字の形で崩したネット表記「ネネムティン」をクイズで考え、返事や恋人を指す言葉だと勘違いする",
     "keywords": [
      "ネネムティン",
      "ビビン麺",
      "ソース",
-     "返事"
+     "返事",
+     "Nenemttin bibimmyeon"
     ],
     "queries": [
      "バンビ ネネムティン ビビン麺",
@@ -1266,12 +1273,13 @@
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin are confused about whether Nenemttin refers to a bibim noodle sauce or an expression used as a reply",
+    "summary": "In a slang quiz, Bamby, Eunho and Hamin puzzle over “Nenemttin,” a lookalike spelling of bibimmyeon, guessing it’s a reply or means “my boyfriend”",
     "keywords": [
      "Nenemttin",
      "Bibim noodles",
      "Sauce",
-     "Reply"
+     "Reply",
+     "Nenemttin bibimmyeon boyfriend"
     ],
     "queries": [
      "Bamby Nenemttin Bibim noodles",
@@ -1279,12 +1287,13 @@
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟不確定新詞Nenemttin是指韓式拌麵的醬料，還是用來回應別人的答話",
+    "summary": "在新詞測驗中，斑比、銀虎和河玟猜Nenemttin的意思，這其實是韓文bibimmyeon（拌麵）的字形梗，卻被猜成答話或男朋友的稱呼",
     "keywords": [
      "Nenemttin",
      "韓式拌麵",
      "醬料",
-     "回答"
+     "回答",
+     "Nenemttin bibimmyeon 男朋友"
     ],
     "queries": [
      "斑比 Nenemttin 韓式拌麵",
@@ -1554,12 +1563,13 @@
    "start": 5381,
    "ko": "노아가 갑자기 통증이 왔다는 엉뚱한 해석과 함께 줄임말을 알려 준 형으로 소환된다",
    "ja": {
-    "summary": "ガプトンアルを突然痛みが来たという意味に解釈した際、ノアがその略語を教えた兄として名前を挙げられる",
+    "summary": "ガプトンアルを突然の痛みや筋肉痛だと解釈し、ノアに教わったと話すが、正解は突然口座に身に覚えのないお金が入るという略語だった",
     "keywords": [
      "ガプトンアル",
      "突然の痛み",
      "筋肉痛",
-     "略語"
+     "略語",
+     "Gaptongal 口座 入金"
     ],
     "queries": [
      "ハミン ガプトンアル 突然の痛み",
@@ -1567,29 +1577,33 @@
     ]
    },
    "en": {
-    "summary": "Noah is mentioned as the older member who taught the abbreviation Gaptongal when someone incorrectly interprets it as a sudden onset of pain",
+    "summary": "Noah comes up as the one who taught “Gaptongal”; the members guess sudden pain, but it means unexpected money landing in your bank account",
     "keywords": [
      "Gaptongal",
      "Sudden pain",
      "Muscle aches",
-     "Abbreviation"
+     "Abbreviation",
+     "Gaptongal unexpected bank deposit"
     ],
     "queries": [
      "Hamin Gaptongal Sudden pain",
-     "Eunho Gaptongal Muscle aches"
+     "Eunho Gaptongal Muscle aches",
+     "Noah Gaptongal"
     ]
    },
    "tw": {
-    "summary": "有人將縮寫Gaptongal錯解為突然疼痛時，諾亞被提到是之前教這個縮寫的哥哥",
+    "summary": "成員提到諾亞曾教過Gaptongal，把它猜成突然疼痛或肌肉痠痛；題目的正解其實是帳戶突然收到來路不明的錢",
     "keywords": [
      "Gaptongal",
      "突然疼痛",
      "肌肉痠痛",
-     "縮寫"
+     "縮寫",
+     "Gaptongal 帳戶 不明款項"
     ],
     "queries": [
      "河玟 Gaptongal 突然疼痛",
-     "銀虎 Gaptongal 肌肉痠痛"
+     "銀虎 Gaptongal 肌肉痠痛",
+     "諾亞 Gaptongal"
     ]
    }
   },

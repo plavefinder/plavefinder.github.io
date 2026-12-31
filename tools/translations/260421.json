@@ -532,11 +532,12 @@
    "start": 3330,
    "ko": "예준이 플리의 아쉬움을 듣고 아, 쉽게 또 노래를 해 줄 순 없다고 말장난한다",
    "ja": {
-    "summary": "イェジュンがPLLIの名残惜しさを聞き、「そう簡単（アシプケ）には歌わない」と駄洒落を言う",
+    "summary": "名残惜しい（アシプタ）と言うPLLIに、イェジュンが「ア、シプケ（そう簡単に）また歌うわけにはいかない」と駄洒落を言う",
     "keywords": [
      "駄洒落",
      "アンコール",
-     "名残惜しい"
+     "名残惜しい",
+     "aswipda a swipge"
     ],
     "queries": [
      "イェジュン 駄洒落 アンコール",
@@ -544,11 +545,12 @@
     ]
    },
    "en": {
-    "summary": "Hearing PLLI feel sad to say goodbye, Yejun drops a Korean pun pretending they won’t sing easily for an encore",
+    "summary": "Hearing PLLI say it’s a shame (aswipda), Yejun puns “a, swipge” (ah, so easily), joking that they can’t just sing again that easily",
     "keywords": [
      "pun",
      "encore",
-     "goodbye"
+     "goodbye",
+     "aswipda a swipge"
     ],
     "queries": [
      "Yejun encore pun",
@@ -556,11 +558,12 @@
     ]
    },
    "tw": {
-    "summary": "聽到PLLI捨不得說「可惜(aswipda)」，藝俊立刻玩諧音梗說沒那麼「容易(aswipge)」再唱",
+    "summary": "聽到PLLI捨不得（aswipda），藝俊把它拆成a, swipge（啊，輕易地），開玩笑說沒那麼容易再唱一首",
     "keywords": [
      "諧音梗",
      "安可",
-     "可惜"
+     "可惜",
+     "aswipda a swipge"
     ],
     "queries": [
      "藝俊 諧音梗 安可",
@@ -972,13 +975,14 @@
   },
   {
    "start": 4790,
-   "ko": "은호가 하민과 힙합을 하고 싶다고 하자 팀 이름을 따발 기침이라고 짓는다",
+   "ko": "은호가 하민과 듀엣으로 랩 무대를 하고 싶다고 하자 하민이 팀명을 따발 기침 어떠냐고 하자 은호가 기침 랩이랑 따발 랩 합친 노아 형 작품 아니냐고 묻는다",
    "ja": {
-    "summary": "ウノがハミンとヒップホップをやりたいと言い、ユニット名を「マシンガン咳」に決める",
+    "summary": "ウノがハミンとデュエットでラップステージをしたいと言うと、ハミンがチーム名に「マシンガン咳」を提案し、ウノが咳ラップとマシンガンラップを合わせたノアの作品ではと聞く",
     "keywords": [
      "マシンガン咳",
      "ヒップホップ",
-     "ユニット名"
+     "ユニット名",
+     "ttabal gichim"
     ],
     "queries": [
      "ウノ ハミン マシンガン咳",
@@ -986,11 +990,12 @@
     ]
    },
    "en": {
-    "summary": "When Eunho wants to do a hip-hop unit with Hamin, they name the duo “Rapid-Fire Cough”",
+    "summary": "Eunho wants to do a rap duet with Hamin, who suggests the name “Rapid-Fire Cough”; Eunho asks if it’s Noah’s creation, mixing “cough rap” and “rapid-fire rap”",
     "keywords": [
      "hip-hop",
      "unit name",
-     "rap duo"
+     "rap duo",
+     "ttabal gichim"
     ],
     "queries": [
      "Eunho Hamin unit name",
@@ -998,11 +1003,12 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說想跟河玟組嘻哈小分隊，兩人立刻把團名取為「機關槍咳嗽」",
+    "summary": "銀虎說想跟河玟合作饒舌舞台，河玟提議團名叫「機關槍咳嗽」，銀虎問這是不是諾亞把咳嗽饒舌和機關槍饒舌合起來的作品",
     "keywords": [
      "機關槍咳嗽",
      "嘻哈",
-     "團名"
+     "團名",
+     "ttabal gichim"
     ],
     "queries": [
      "銀虎 河玟 機關槍咳嗽",
@@ -1221,7 +1227,8 @@
     "keywords": [
      "パフォーマンスビデオ",
      "振り付け解釈",
-     "ゾンビ"
+     "ゾンビ",
+     "ダンラズ"
     ],
     "queries": [
      "Born Savage 振り付け ビハインド",
@@ -1245,7 +1252,8 @@
     "keywords": [
      "表演影片",
      "編舞解析",
-     "殭屍"
+     "殭屍",
+     "Danlaz"
     ],
     "queries": [
      "Born Savage 表演影片 幕後",

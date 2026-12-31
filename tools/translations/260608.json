@@ -387,12 +387,13 @@
    "start": 1715,
    "ko": "하민이 바람막이를 입고 45분 동안 야외 러닝을 했다며 공유한다고 말장난을 한다",
    "ja": {
-    "summary": "ハミンがウィンドブレーカーを着て45分間外でランニングしたと言い、「共有（空有）」とダジャレを言う",
+    "summary": "ハミンがウィンドブレーカーで45分間外を走ったと話し、空腹時の有酸素運動を略した韓国語「コンユ」と「共有（コンユ）」をかけた言葉遊びをする",
     "keywords": [
      "ランニング",
      "ウィンドブレーカー",
      "空有",
-     "ダジャレ"
+     "ダジャレ",
+     "gongyu 空腹 有酸素"
     ],
     "queries": [
      "ハミン 外ランニング",
@@ -405,7 +406,8 @@
      "running",
      "windbreaker",
      "fasted cardio",
-     "pun"
+     "pun",
+     "gongyu sharing pun"
     ],
     "queries": [
      "Hamin outdoor running",
@@ -413,12 +415,13 @@
     ]
    },
    "tw": {
-    "summary": "河玟說自己穿著防風外套在戶外跑了45分鐘，並把空腹有氧簡稱為「空有」跟「共有」玩起諧音梗",
+    "summary": "河玟說穿著防風外套在戶外跑了45分鐘，並用韓文「空腹有氧」的縮寫gongyu和同音的「分享」玩諧音梗",
     "keywords": [
      "跑步",
      "防風外套",
      "空腹有氧",
-     "諧音梗"
+     "諧音梗",
+     "gongyu 空腹有氧 分享"
     ],
     "queries": [
      "河玟 戶外跑步",
@@ -894,11 +897,12 @@
    "start": 6290,
    "ko": "하민 캐릭터의 이름을 함니로 정하고 별명은 함자님으로 짓는다",
    "ja": {
-    "summary": "ハミンのキャラ名を「ハムニ」に決め、あだ名を「ハムジャニム」にする",
+    "summary": "ハミンのキャラ名を「ハムニ」に決め、あだ名はハミンと「王子様（ワンジャニム）」をかけた「ハムジャニム」にする",
     "keywords": [
      "ハムニ",
      "ハムジャニム",
-     "キャラ名"
+     "キャラ名",
+     "Hamni Hamjanim"
     ],
     "queries": [
      "ハムニ ハムジャニム",
@@ -906,11 +910,12 @@
     ]
    },
    "en": {
-    "summary": "They name Hamin’s character “Hamni” and set his nickname to “Hamjanim”",
+    "summary": "They name Hamin’s character “Hamni” and nickname him “Hamjanim,” a play on Hamin and wangjanim (prince)",
     "keywords": [
      "Hamni",
      "Hamjanim",
-     "character name"
+     "character name",
+     "Hamni prince"
     ],
     "queries": [
      "Hamni Hamjanim",
@@ -918,11 +923,12 @@
     ]
    },
    "tw": {
-    "summary": "他們把河玟的角色取名為「河姆尼」，暱稱則取為「河子大人」",
+    "summary": "他們把河玟的角色取名為「河姆尼（Hamni）」，暱稱則是把河玟和韓文「王子」結合的「Hamjanim」",
     "keywords": [
      "河姆尼",
      "河子大人",
-     "角色名"
+     "角色名",
+     "Hamni Hamjanim 王子"
     ],
     "queries": [
      "河姆尼 河子大人",
@@ -951,8 +957,7 @@
     "keywords": [
      "Yejuni",
      "Hamni",
-     "friends",
-     "joke"
+     "friends"
     ],
     "queries": [
      "Yejuni Hamni friends",

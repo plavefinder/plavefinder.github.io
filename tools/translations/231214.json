@@ -208,37 +208,34 @@
    "ja": {
     "summary": "ノアがまだイェジュンとバンビとは一緒に運動できていないと話す",
     "keywords": [
-     "ジム",
-     "イェジュン",
-     "バンビ"
+     "ジム"
     ],
     "queries": [
      "ノア ジム バンビ",
-     "ノア ジム イェジュン"
+     "ノア ジム イェジュン",
+     "ノア イェジュン バンビ ジム"
     ]
    },
    "en": {
     "summary": "Noah says he has not been able to work out together with Yejun and Bamby yet",
     "keywords": [
-     "gym",
-     "Yejun",
-     "Bamby"
+     "gym"
     ],
     "queries": [
      "Noah gym Bamby",
-     "Noah gym Yejun"
+     "Noah gym Yejun",
+     "Noah Yejun Bamby workout"
     ]
    },
    "tw": {
     "summary": "諾亞說還沒辦法跟藝俊和斑比一起運動",
     "keywords": [
-     "健身房",
-     "藝俊",
-     "斑比"
+     "健身房"
     ],
     "queries": [
      "諾亞 健身房 斑比",
-     "諾亞 健身房 藝俊"
+     "諾亞 健身房 藝俊",
+     "諾亞 藝俊 斑比 健身"
     ]
    }
   },
@@ -254,7 +251,8 @@
     ],
     "queries": [
      "ウノ シャワー 鏡",
-     "ノア シャワー ダンス"
+     "ノア シャワー ダンス",
+     "ウノ シャワー ダンス 鏡"
     ]
    },
    "en": {
@@ -266,7 +264,9 @@
     ],
     "queries": [
      "Eunho shower mirror",
-     "Noah shower dance"
+     "Noah shower dance",
+     "Eunho shower dance",
+     "Noah Eunho shower dance"
     ]
    },
    "tw": {
@@ -278,47 +278,52 @@
     ],
     "queries": [
      "銀虎 洗澡 鏡子",
-     "諾亞 洗澡 跳舞"
+     "諾亞 洗澡 跳舞",
+     "銀虎 洗澡 跳舞 鏡子"
     ]
    }
   },
   {
    "start": 1239,
-   "ko": "노아와 밤비가 버블에서 쓰는 소통 운동의 줄임말을 소개한다",
+   "ko": "노아가 소통 방송의 줄임말인 소방을 말하려다가 버블에서 자주 쓰던 소통 운동의 줄임말인 소운으로 잘못 말한다",
    "ja": {
-    "summary": "ノアとバンビがBubbleで使う「コミュニケーション運動」の略語を紹介する",
+    "summary": "ノアがコミュニケーション配信の略「ソバン」と言おうとして、Bubbleでよく使うコミュニケーション運動の略「ソウン」と言い間違える",
     "keywords": [
      "Bubble",
-     "コミュニケーション運動",
-     "略語"
+     "ソウン",
+     "ソバン",
+     "言い間違い"
     ],
     "queries": [
-     "ノア Bubble 略語",
-     "バンビ Bubble コミュニケーション運動"
+     "ノア ソウン",
+     "ノア Bubble 言い間違い"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby introduce the abbreviation for “communication workout” they use on Bubble",
+    "summary": "Noah means to say “sobang,” short for a chatting livestream, but says “soun,” short for the “communication workout” he often uses on Bubble",
     "keywords": [
      "Bubble",
-     "communication workout",
-     "abbreviation"
+     "soun",
+     "sobang",
+     "slip of the tongue"
     ],
     "queries": [
-     "Noah Bubble abbreviation",
-     "Bamby Bubble workout"
+     "Noah soun",
+     "Noah Bubble slip"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比介紹在Bubble上使用的「溝通運動」縮寫",
+    "summary": "諾亞本來要說溝通直播的縮寫「sobang」，卻口誤說成在Bubble常用的「溝通運動」縮寫「soun」",
     "keywords": [
      "Bubble",
      "溝通運動",
-     "縮寫"
+     "soun",
+     "sobang",
+     "口誤"
     ],
     "queries": [
-     "諾亞 Bubble 縮寫",
-     "斑比 Bubble 運動"
+     "諾亞 soun",
+     "諾亞 Bubble 口誤"
     ]
    }
   },
@@ -1302,7 +1307,8 @@
     "keywords": [
      "Nutella",
      "defend",
-     "snack"
+     "snack",
+     "Ppeun line"
     ],
     "queries": [
      "Noah Nutella snack",
@@ -1314,7 +1320,8 @@
     "keywords": [
      "Nutella",
      "防禦",
-     "零食"
+     "零食",
+     "Ppeun line"
     ],
     "queries": [
      "諾亞 Nutella 零食",
@@ -1382,7 +1389,8 @@
     "keywords": [
      "last place",
      "joint operation",
-     "success"
+     "success",
+     "Ppeun line"
     ],
     "queries": [
      "Yejun last place",
@@ -1394,7 +1402,8 @@
     "keywords": [
      "最後一名",
      "聯合作戰",
-     "成功"
+     "成功",
+     "Ppeun line"
     ],
     "queries": [
      "藝俊 最後一名",
@@ -1434,7 +1443,8 @@
     "keywords": [
      "遊艇骰子",
      "骰子",
-     "益智"
+     "益智",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 遊艇骰子 益智",
@@ -1476,7 +1486,8 @@
      "結果",
      "成果",
      "分數",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 遊艇骰子 分數",
@@ -1519,7 +1530,8 @@
      "數字2",
      "總和",
      "骰子",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 遊艇骰子 數字2",
@@ -1562,7 +1574,8 @@
      "放棄",
      "0分",
      "骰子",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "銀虎 放棄 0分",
@@ -1605,7 +1618,8 @@
      "數字3",
      "搖骰子",
      "魔咒",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 數字3 魔咒",
@@ -1648,7 +1662,8 @@
      "數字",
      "判斷",
      "骰子",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 骰子 數字",
@@ -1691,7 +1706,8 @@
      "六點",
      "四條",
      "選擇",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 六點 選擇",
@@ -1734,7 +1750,8 @@
      "斜線",
      "骰子",
      "訣竅",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 斜線 訣竅",
@@ -1777,7 +1794,8 @@
      "228分",
      "最高紀錄",
      "守住",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 228分 守住",
@@ -1820,7 +1838,8 @@
      "111分",
      "慘敗",
      "最低分",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 快艇 111分",
@@ -1863,7 +1882,8 @@
      "111分",
      "194分",
      "安慰",
-     "遊艇骰子"
+     "遊艇骰子",
+     "Yacht 骰子遊戲"
     ],
     "queries": [
      "諾亞 111分 安慰",

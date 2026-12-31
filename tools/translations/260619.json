@@ -414,7 +414,9 @@
      "外国語",
      "誕生日祝い",
      "忠清道方言",
-     "フランス語"
+     "フランス語",
+     "joyeux anniversaire",
+     "joayu"
     ],
     "queries": [
      "メンバー 外国語 誕生日祝い",
@@ -427,7 +429,8 @@
      "foreign languages",
      "birthday wish",
      "Chungcheong dialect",
-     "French"
+     "French",
+     "joyeux anniversaire joayu"
     ],
     "queries": [
      "PLAVE birthday languages",
@@ -440,7 +443,8 @@
      "外語",
      "生日快樂",
      "忠清道方言",
-     "法語"
+     "法語",
+     "joyeux anniversaire joayu"
     ],
     "queries": [
      "成員 多國語言 生日快樂",
@@ -714,7 +718,6 @@
     "summary": "Hamin points out that PLLI have a cute habit of spamming dancing emojis in chat whenever he dances",
     "keywords": [
      "emoji",
-     "chat",
      "dance",
      "PLLI habit"
     ],
@@ -741,12 +744,13 @@
    "start": 2700,
    "ko": "플리들이 예준은 용궁 사투리를 쓴다고 제보하는데 예준은 이까지가 왜 사투리냐고 억울해한다",
    "ja": {
-    "summary": "PLLIがイェジュンは龍宮方言を使うと通報するが、イェジュンは「イッカジ」がなぜ方言なのかと悔しがる",
+    "summary": "PLLIからイェジュンは竜宮方言を使うと指摘され、イェジュンは「イッカジ（ここまで）」がなぜ方言なのかと抗議する",
     "keywords": [
      "イェジュンの癖",
      "方言",
      "イッカジ",
-     "龍宮方言"
+     "龍宮方言",
+     "ikkaji"
     ],
     "queries": [
      "イェジュン 龍宮方言",
@@ -754,11 +758,13 @@
     ]
    },
    "en": {
-    "summary": "When PLLI report that Yejun uses Dragon Palace dialect, Yejun protests that his phrasing isn’t a dialect",
+    "summary": "When PLLI point out Yejun uses Dragon Palace dialect, he protests that ikkaji (up to here) shouldn’t count as dialect",
     "keywords": [
      "Yejun habit",
      "dialect",
-     "Dragon Palace"
+     "Dragon Palace",
+     "ikkaji",
+     "Dragon Palace dialect ikkaji"
     ],
     "queries": [
      "Yejun dialect",
@@ -766,11 +772,13 @@
     ]
    },
    "tw": {
-    "summary": "PLLI舉報藝俊會講龍宮方言，藝俊委屈地反問哪裡算方言",
+    "summary": "PLLI說藝俊會講龍宮方言，藝俊委屈地反問ikkaji（到這裡）怎麼會算方言",
     "keywords": [
      "藝俊習慣",
      "方言",
-     "龍宮方言"
+     "龍宮方言",
+     "ikkaji",
+     "龍宮方言 到這裡"
     ],
     "queries": [
      "藝俊 龍宮方言",
@@ -994,7 +1002,8 @@
     "keywords": [
      "ノアの癖",
      "ミェ",
-     "発音"
+     "発音",
+     "ne mye"
     ],
     "queries": [
      "ノア ミェ",
@@ -1010,7 +1019,8 @@
     ],
     "queries": [
      "Noah mye",
-     "Noah ne pronunciation"
+     "Noah ne pronunciation",
+     "Noah ne mye"
     ]
    },
    "tw": {
@@ -1022,7 +1032,8 @@
     ],
     "queries": [
      "諾亞 mye",
-     "諾亞 ne發音"
+     "諾亞 ne發音",
+     "諾亞 ne mye"
     ]
    }
   },
