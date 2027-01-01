@@ -26,6 +26,10 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0}
 :focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .star{float:right;width:44px;height:44px;margin:-9px -10px 0 2px;padding:0;border:0;background:none;color:var(--sub);cursor:pointer}.star svg{display:block;width:23px;height:23px;margin:auto;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}.star[aria-pressed=true]{color:light-dark(#f2a200,#ffc63d)}.star[aria-pressed=true] svg{fill:currentColor}
+/* 공유 */
+.star.chain{width:42px;margin-right:0;margin-left:0;border-radius:12px}.star.chain svg{width:22px;height:22px;stroke-linecap:round}.star.chain[aria-expanded=true]{background:var(--chip);color:var(--link)}.got .lines{margin-top:4px}
+.share{display:flex;gap:6px}.share a,#out .share button,#home .saved .share button{display:flex;align-items:center;justify-content:center;gap:6px;box-sizing:border-box;min-height:44px;padding:0 13px;border-radius:10px;background:var(--chip);box-shadow:none;color:var(--link);font-size:14px;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap}.share svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
+.hasPop{position:relative}.pop{position:absolute;z-index:4;right:-4px;top:40px;padding:6px;border-radius:15px;background:var(--card);box-shadow:0 6px 24px light-dark(#2b1f7a40,#000c)}#home .saved .share{flex:0 0 100%;box-sizing:border-box;margin:10px 0 4px;padding-right:8px}#home .saved .share>*{flex:1 1 auto;padding:0 6px!important}.cell>.pop{top:53px}
 #home .saved{display:block;background:var(--card);border-radius:16px;box-shadow:0 3px 12px light-dark(#4b3bb010,#0003)}#home .saved>div{gap:0 11px;flex-wrap:nowrap;align-items:center;padding:9px 4px 9px 12px}#home .saved>div+div{border-top:1px solid var(--line)}.saved .play{flex:none;min-width:86px;padding:0 9px;font-size:14px}.saved p{flex:1;min-width:0;margin:0;font-size:15px;line-height:1.45}.saved small{display:block;color:var(--sub);font-size:13px}.saved b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:600;overflow-wrap:anywhere}#home .saved .del{flex:none;width:40px;padding:0;background:none;box-shadow:none;color:var(--sub);font-size:19px;font-weight:400}
 #home .saved>div{flex-wrap:wrap}#home .saved .see{display:block;width:100%;min-height:44px;padding:0;background:none;box-shadow:none;border-radius:6px;text-align:left;white-space:normal;font-size:15px;line-height:1.45}.see i{font-style:normal;color:var(--link);margin-left:4px;text-decoration:underline;text-underline-offset:3px}.see[aria-expanded=true] b{-webkit-line-clamp:none}#home .saved .lines{flex:0 0 100%;box-sizing:border-box;grid-template-columns:64px minmax(0,1fr);margin:8px 0 4px;padding-right:10px}
 @media(max-width:480px){#bar>div{display:flex;flex-wrap:nowrap;gap:6px;width:100%}#bar select{flex:1 1 0;width:auto;min-width:0;max-width:none;font-size:13px;padding-left:9px;padding-right:2px}}.nb{display:inline-block}@media(min-width:760px){.lead .nb{display:inline}}.side{display:flex;align-items:center;gap:10px;flex:none}.lang{display:flex;align-items:center;min-height:36px;padding:0 10px;border-radius:10px;background:var(--chip);color:var(--link);font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.ko{display:block;font-size:14px;line-height:1.5;color:var(--sub)}.noko .ko{display:none}.top{gap:8px!important}.top h1{flex:none}.wrap .side{flex:0 1 auto;min-width:0}#info{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.langs{position:relative;flex:none}.langs[open]{padding:0!important}summary.lang{gap:5px;min-height:38px;padding:0 10px;list-style:none;cursor:pointer}summary.lang::-webkit-details-marker{display:none}.lang svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}.langs div{position:absolute;right:0;top:44px;z-index:9;min-width:140px;padding:6px;border-radius:14px;background:var(--card);box-shadow:0 8px 28px #0003}.langs a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;color:var(--ink);font-size:15px;text-decoration:none;white-space:nowrap}.langs a:hover{background:var(--chip)}.langs a[aria-current]{color:var(--link);font-weight:700;background:var(--chip)}@media(max-width:480px){.lang b{display:none}summary.lang{width:40px;padding:0;justify-content:center}}.ttl p>*,.ttl p::before{white-space:nowrap}@media(max-width:480px){.wrap .head .ttl p{gap:10px;font-size:13px}}@media(max-width:410px){.wrap .logo{font-size:17px;gap:5px}.wrap .logo img{width:26px;height:26px;margin-right:1px}.side{gap:6px}.wrap .side span{font-size:12px}.lang{padding:0 8px;font-size:12px}}@media(max-width:374px){.wrap .hero h2{font-size:19px}}
@@ -143,12 +147,14 @@ footer{margin-top:28px;word-break:normal;overflow-wrap:anywhere}footer li{margin
 <li>點選時間戳記，即可在 YouTube 從該片段前 2 秒開始播放。</li>
 <li>點選「顯示韓文」，即可同時查看韓文原文。</li>
 </ul>
-<h4>收藏片段</h4><ul>
-<li>點選 ☆ 即可收藏。你可以在首頁查看收藏片段的字幕，或連同影片連結一起複製。</li>
+<h4>收藏與分享片段</h4><ul>
+<li>點選 ☆ 即可收藏。你可以在首頁查看收藏片段的字幕，或一次全部複製。</li>
+<li>點選 ☆ 旁的分享圖示，即可分享到 X 或複製連結。打開連結就能直接看到該片段的字幕。</li>
 <li>點選搜尋欄，即可查看或清除最近的搜尋。</li>
 <li>收藏片段和最近的搜尋只會存在目前使用的瀏覽器中，清除網站資料後就會消失。</li>
 </ul>
 </details>
+<p class="care">希望大家能從眾多 PLAVE 直播中，輕鬆找到想重溫的片段，<br>也讓新手和海外 PLLI 都能毫無負擔地認識 PLAVE 的魅力。</p>
 <p class="care">韓文與繁體中文字幕皆由 PLAVE LiveCap 提供。<br>AI 推薦與片段說明、翻譯、搜尋結果及發言者標示可能有誤。</p>
 <p class="end">這是 PLLI 製作的非官方網站。<br>字幕來源： <a href="https://plave.livecap.vlast.com" target="_blank" rel="noopener">plave.livecap.vlast.com</a><br>意見回饋： <a href="mailto:plavefinder@gmail.com">plavefinder@gmail.com</a></p><p class="since">Since 2026. 字幕、影片等 PLAVE 內容的所有權利均屬於 VLAST。</p></footer>
 </div>
@@ -451,7 +457,7 @@ function speech(v, [i, j, level, label, , from, key], words) {
   const c = el('div', 'hit'), left = el('div', 'left'), right = el('div'), lines = el('dl', 'lines'), say = el('button', 'say', '前後對話'), text = body1(v); v.lines ??= v.x.split('\n');
   if (JA && label && !J()) label = jlabel(v, label);
   left.append(out('play', '▶ ' + hms(from ?? v.t[i]), link(v, from ?? v.t[i]))); if (level === 1) left.append(el('small', '', '20 秒內'));
-  right.append(star(v, from ?? v.t[i], label || text[i], v.t[i]));
+  right.append(star(v, from ?? v.t[i], label || text[i], v.t[i]), chain(v, from ?? v.t[i], v.t[i], label || text[i]));
   if (label) right.append(el('p', 'label', label));
   if (key) right.append(el('p', 'why', `與「${key}」相關的片段`));
   const quote = el('dl', 'quote'), to = Math.min(j, i + 7);
@@ -529,6 +535,46 @@ async function copyText(x) {
   try { await navigator.clipboard.writeText(x); return true; } catch {}
   const a = el('textarea'); a.value = x; a.readOnly = true; a.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} a.remove(); return ok;
 }
+// 장면 링크: ?s=영상.재생할 초.대사의 초. 열면 메뉴 대신 그 장면만 보여 준다. 여러 장면은 &s=로 잇는다
+const SEND = { one: '分享的片段', many: '分享的片段', n: '個', go: '看看其他片段', open: '分享', x: '分享到 X', copy: '複製連結', done: '✓ 已複製', fail: '請複製下方連結', none: '找不到這個片段' };
+const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M7.500 7.500L12 3l4.500 4.500M5 12v8h14v-8"/></svg>', CHAIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3.200-3.200a4.500 4.500 0 0 0-6.400-6.400L11.500 6M14 10a4.500 4.500 0 0 0-6.400 0l-3.200 3.200a4.500 4.500 0 0 0 6.400 6.400l1.700-1.600"/></svg>';
+const SENDS = 10, PARTS = 47;      // 한 링크에 담는 장면 수, 장면 설명을 나눠 담은 파일 수(tools/update.py와 같아야 한다)
+const page = () => location.pathname.replace(/index\.html$/, '');
+const share = l => location.origin + page() + '?' + l.slice(0, SENDS).map(x => `s=${x.yt || x.id}.${x.t}${Number.isFinite(x.c) && x.c !== x.t ? '.' + x.c : ''}`).join('&');
+const asked = () => [...new Set(new URLSearchParams(location.search).getAll('s'))].map(s => s.match(/^([\w-]{1,60})\.(\d{1,6})(?:\.(\d{1,6}))?$/)).filter(Boolean).slice(0, SENDS).map(m => ({ k: m[1], t: +m[2], c: +(m[3] ?? m[2]) }));
+let got = asked();
+function sends(v, t, c, s, end) {      // X에 공유, 링크 복사
+  const url = share([{ yt: v.yt, id: v.id, t, c }]), say = s.length > 120 && /[^\x00-\u024f\u2000-\u206f]/.test(s) ? s.slice(0, 119) + '…' : s;      // 한글·한자는 X에서 두 글자로 센다
+  const x = out('', SEND.x, `https://x.com/intent/post?text=${encodeURIComponent(say + '\n')}&url=${encodeURIComponent(url)}`), b = el('button'); let timer; b.type = 'button';
+  const show = () => { b.innerHTML = CHAIN; b.append(SEND.copy); }; show(); x.onclick = () => end?.();
+  b.onclick = async () => { if (!await copyText(url)) return void prompt(SEND.fail, url); b.textContent = SEND.done; clearTimeout(timer); timer = setTimeout(() => { show(); end?.(); }, 1300); };
+  return [x, b];
+}
+let shut = null;      // 열려 있는 공유 상자를 닫는 함수
+function chain(v, t, c, s) {
+  const b = el('button', 'star chain'); b.type = 'button'; b.innerHTML = ARROW; b.title = SEND.open; b.setAttribute('aria-label', SEND.open); b.setAttribute('aria-expanded', 'false');
+  b.onclick = () => {
+    const mine = b.nextElementSibling?.classList.contains('pop'); shut?.(); if (mine) return;
+    const box = el('div', 'share pop'), end = () => { box.remove(); b.setAttribute('aria-expanded', 'false'); if (shut === end) shut = null; };
+    box.append(...sends(v, t, c, s, end)); b.parentNode.classList.add('hasPop'); b.after(box); b.setAttribute('aria-expanded', 'true'); shut = end;
+  };
+  return b;
+}
+document.addEventListener('click', e => { if (shut && !e.target.closest?.('.pop, .chain')) shut(); }); document.addEventListener('keydown', e => { if (e.key === 'Escape') shut?.(); });
+async function showGot() {
+  const mine = got, box = el('section', 'cat got'), h = el('h2', '', mine.length > 1 ? SEND.many : SEND.one), list = el('div', '', ''), go = el('button', 'again', SEND.go); go.type = 'button'; go.onclick = () => $('logo').click();
+  list.append(el('p', 'note', CAT.wait)); box.append(h, list, go); $('out').replaceChildren(box);
+  const rows = mine.map(g => [V.find(v => v.yt === g.k || v.id === g.k), g]).filter(([v]) => v), part = v => +v.date.replaceAll('-', '') % PARTS, told = {}, cells = [];
+  await Promise.all([...new Set(rows.map(([v]) => part(v)))].map(n => get((JA ? L + '/' : '') + `cat-s${n}.json`).then(o => Object.assign(told, o), () => {})));
+  for (const [v, g] of rows) {
+    const es = told[v.id] || [], e = es.find(e => e[0] === g.t) || es.findLast(e => e[0] <= g.c && g.c <= e[1]); let s = e?.[2];
+    if (!s) { try { await (JA ? loadB(v, L) : loadWhole(v)); s = body1(v)[Math.max(0, v.t.findLastIndex(x => x <= g.c))]; } catch {} }      // 설명이 없는 장면은 그 대사를 보여 준다
+    cells.push(cell([[V.indexOf(v), g.t, g.c, , s || dots(v.date)]]));
+  }
+  if (got !== mine || !box.isConnected) return;
+  if (cells.length > 1) h.append(el('small', '', cells.length + SEND.n));
+  list.replaceChildren(...(cells.length ? cells : [el('p', 'note', SEND.none)])); if (cells.length === 1) cells[0].querySelector('.say').click();
+}
 const dots = d => d.replaceAll('-', '.');
 // 저장한 장면·장면 모음에서 대화를 펼쳤을 때: 자막을 채우고, 다른 언어 페이지면 맨 위에 한국어 원문을 켜는 버튼을 둔다
 function fillLines(box, v, from, to) {
@@ -551,20 +597,20 @@ function shelf(h) {              // 첫 화면의 저장한 장면: 최근 3개�
     box.replaceChildren(...(all ? l : l.slice(0, 3)).map(x => {
       const d = el('div'), p = el('p'), k = el('button', 'del', '×'); k.type = 'button'; k.setAttribute('aria-label', '刪除 ' + x.s);
       k.onclick = () => { setSaved(saved().filter(y => !twin(x, y))); fill(); };
-      const see = el('button', 'see'), tip = el('i', '', '展開'), lines = el('dl', 'lines'), day = el('small', '', dots(x.d) + ' '); see.type = 'button'; see.title = '看台詞'; lines.hidden = true; see.setAttribute('aria-expanded', 'false');
+      const see = el('button', 'see'), tip = el('i', '', '展開'), lines = el('dl', 'lines'), day = el('small', '', dots(x.d) + ' '); see.type = 'button'; see.title = '看台詞'; const acts = el('div', 'share'); acts.append(...sends(x, x.t, x.c, x.s)); acts.hidden = lines.hidden = true; see.setAttribute('aria-expanded', 'false');
       see.onclick = async () => {      // 누른 장면이 든 자막 파일 하나만 받는다
         const v = V.find(v => v.id === x.id); if (!v) { tip.textContent = '找不到台詞'; return; }
         if (JA ? !v.B[L] : v.x == null) { tip.textContent = '載入中…'; try { await (JA ? loadB(v, L) : loadWhole(v)); } catch { tip.textContent = '載入失敗，請再點一次'; return; } }
         const c = Number.isFinite(x.c) ? x.c : x.t + 10;
         if (!lines.childNodes.length) fillLines(lines, v, c - 15, c + 35);
-        lines.hidden = !lines.hidden; tip.textContent = lines.hidden ? '展開' : '收起'; see.title = lines.hidden ? '看台詞' : '收起台詞'; see.setAttribute('aria-expanded', String(!lines.hidden));
+        acts.hidden = lines.hidden = !lines.hidden; tip.textContent = lines.hidden ? '展開' : '收起'; see.title = lines.hidden ? '看台詞' : '收起台詞'; see.setAttribute('aria-expanded', String(!lines.hidden));
       };
-      day.append(tip); see.append(day, el('b', '', x.s)); p.append(see); d.append(out('play', '▶ ' + hms(x.t), link(x, x.t)), p, k, lines); return d;
+      day.append(tip); see.append(day, el('b', '', x.s)); p.append(see); d.append(out('play', '▶ ' + hms(x.t), link(x, x.t)), p, k, acts, lines); return d;
     }));
   };
   more.onclick = () => { all = !all; fill(); };
   copy.onclick = async () => {
-    const l = saved(), ok = await copyText([`在 PLAVE Live Finder 收藏的片段 ${l.length} 個`, ...l.map(x => `${dots(x.d)} ${hms(x.t)}\n${x.s}\n${x.yt ? `https://youtu.be/${x.yt}?t=${Math.max(0, x.t - 2)}` : link(x)}`)].join('\n\n'));
+    const l = saved(), ok = await copyText([`在 PLAVE Live Finder 收藏的片段 ${l.length} 個`, ...l.map(x => `${dots(x.d)} ${hms(x.t)}\n${x.s}\n${share([x])}`)].join('\n\n'));
     copy.textContent = ok ? '✓ 已複製' : '無法複製'; copy.classList.toggle('ok', ok); clearTimeout(timer); timer = setTimeout(() => { copy.textContent = '複製已收藏的片段'; copy.classList.remove('ok'); }, 2000);
   };
   t.append(more); h.append(t, box, copy); fill();
@@ -641,10 +687,11 @@ async function showMore() {      // 숨은 장면: 파일 하나를 골라 받�
 let soon = null;      // 목록을 받기 전에 누른 모음
 function early() {      // 목록을 받기 전: 메뉴부터 그린다
   if (M || mode !== 'word' || $('q').value || history.state?.cat) return;
+  if (got.length) { document.querySelector('.hero').hidden = true; $('out').replaceChildren(el('p', 'note', CAT.wait)); return; }
   $('home').replaceChildren(el('h3', '', CAT.ask), shelves(), doors()); $('home').hidden = false;
 }
 function openCat(k) { if (!V.length) { soon = k; $('home').hidden = true; $('out').replaceChildren(el('p', 'note', CAT.wait)); return; } if (k === 'any') { luckAt = luck.length ? luckAt : -1; if (luckAt >= 0) luckAt = Math.min(luckAt + 1, luck.length - 1); } cat = k; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; $('year').value = $('who').value = ''; history.pushState({ cat: k }, ''); search(); scrollTo(0, 0); }
-addEventListener('popstate', e => { cat = e.state?.cat || null; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; setMode('word'); scrollTo(0, 0); });
+addEventListener('popstate', e => { got = asked(); cat = e.state?.cat || null; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; setMode('word'); scrollTo(0, 0); });
 const mix = l => { for (let i = l.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [l[i], l[j]] = [l[j], l[i]]; } return l; };
 async function showCat() {
   if (cat === 'any') return showMore();
@@ -674,7 +721,7 @@ function cell([[vi, t, c, , s]]) {
     if (!lines.childNodes.length) fillLines(lines, v, c - 15, c + 35);
     lines.hidden = !lines.hidden; say.textContent = lines.hidden ? CAT.say : CAT.shut; say.setAttribute('aria-expanded', String(!lines.hidden));
   };
-  f.append(el('small', '', dots(v.date)), say, out('play', '▶ ' + hms(t), link(v, t))); a.append(star(v, t, s, c), el('p', '', s), f, lines); return a;
+  f.append(el('small', '', dots(v.date)), say, out('play', '▶ ' + hms(t), link(v, t))); a.append(star(v, t, s, c), chain(v, t, c, s), el('p', '', s), f, lines); return a;
 }
 function render() {
   if (JA && !J()) {                     // 한글로 찾았을 때: 보여 줄 방송의 일본어 자막을 받은 뒤에 그린다
@@ -776,8 +823,8 @@ function search() {
   $('note').hidden = $('past').hidden = true;
   const raw = $('q').value.trim(); if (JA) turn(/[가-힣]/.test(raw) ? 'ko' : L); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
   $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = $('main').hidden = !needle;
-  $('rel').hidden = true; if (needle || !isCat(cat)) cat = V.length ? null : cat; home(!needle && V.length && !cat);
-  if (!needle) { if (cat && V.length) showCat(); else early(); return; }
+  $('rel').hidden = true; if (needle || !isCat(cat)) cat = V.length ? null : cat; const sent = !needle && got.length > 0; document.querySelector('.hero').hidden = sent; home(!needle && V.length && !cat && !sent);
+  if (!needle) { if (sent && V.length) showGot(); else if (cat && V.length) showCat(); else early(); return; }
   if (!V.length) { $('count').textContent = '請稍等'; return; }
   const y = $('year').value, o = $('sort').value; let total = 0;
   const who = $('who').value, words = terms(raw), about = who.startsWith('이야기-') && who.slice(4), by = about ? (v, i) => (EP[v.id] || []).some(e => e[5].includes(about) && v.t[i] >= e[0] && v.t[i] < e[1]) : who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
@@ -878,6 +925,7 @@ async function loadEp() { if (JA) return loadEpB(book); if (!M.episodes || Objec
 const failed = () => { const b = el('button', '', '重新載入'); b.onclick = search; $('count').textContent = '無法載入字幕'; note('請確認網路連線後再試一次。', b); };
 {     // 언어 고르기
   const m = document.querySelector('.langs'); m.querySelector(`a[lang="${document.documentElement.lang}"]`)?.setAttribute('aria-current', 'page');
+  for (const a of m.querySelectorAll('a')) { const h = a.getAttribute('href'); a.onclick = () => { a.href = h + (got.length ? location.search : ''); }; }      // 공유받은 장면은 언어를 바꿔도 그대로
   document.addEventListener('click', e => { if (!m.contains(e.target)) m.open = false; }); document.addEventListener('keydown', e => { if (e.key === 'Escape') m.open = false; });
 }
 async function load() {
@@ -1055,7 +1103,7 @@ $('q').oninput = () => { plain = false; sure = false; clearTimeout(saveTimer); c
 $('out').addEventListener('click', () => { const w = $('q').value; if (w.trim() && norm(w.trim()) === needle && mode === 'word') { clearTimeout(saveTimer); remember(w); } }, true);
 $('logo').onclick = e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-  e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false; back = null; cat = null; if (history.state?.cat) history.replaceState(null, '');
+  e.preventDefault(); clearTimeout(timer); job?.abort(); job = null; found = null; open = null; plain = false; back = null; cat = null; if (got.length) { got = []; history.pushState(null, '', page()); } else if (history.state?.cat) history.replaceState(null, '');
   $('q').value = ''; $('year').value = ''; $('who').value = ''; $('sort').value = 'auto'; $('q').blur();
   setMode('word'); scrollTo(0, 0);
 };
@@ -1069,6 +1117,6 @@ const hot = window.claude?.hot;
 hot?.snapshot?.(() => ({ q: $('q').value, mode }));
 hot?.ready?.(d => { if (d?.q) { $('q').value = d.q; d.mode === 'story' ? setMode('story') : search(); } });
 early();
-load().catch(() => { if (soon) { soon = null; $('out').replaceChildren(); early(); } $('info').textContent = '無法載入，請重新整理頁面'; });
+load().catch(() => { if (soon || got.length) { soon = null; got = []; document.querySelector('.hero').hidden = false; $('out').replaceChildren(); early(); } $('info').textContent = '無法載入，請重新整理頁面'; });
 }
 </script></body></html>
