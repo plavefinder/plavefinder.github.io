@@ -820,10 +820,23 @@ function preferPhrase(groups, raw, words, core) {
     }
   }
 }
+// 다른 언어판에서 '하민 floppy disk'처럼 한글 이름과 그 나라 말을 섞어 쓰면 이름을 그 언어로 바꿔 찾는다. 이름이 아닌 한글이 있으면 그대로 둔다
+function unmix(raw) {
+  if (!JA || !/[가-힣]/.test(raw) || (raw.replace(/[가-힣]+/g, '').match(/\p{L}/gu) || []).length < 2) return '';
+  let all = true; const t = raw.replace(/[가-힣]+/g, w => { const n = NAME.find(([, r]) => r.test(w)), x = n ? P.who[n[0]] : { 플레이브: 'PLAVE', 플리: 'PLLI' }[w]; if (!x) all = false; return ` ${x} `; });
+  return all ? t.replace(/\s+/g, ' ').trim() : '';
+}
+// '눈 오리'처럼 한 글자가 떨어져 나간 말은, 붙인 말이 장면 키워드에 있을 때만 붙여서도 찾는다
+let tagsOf, TAGS;
+function glue(words) {
+  if (J()) return null; if (tagsOf !== EP) { tagsOf = EP; TAGS = new Set(); for (const id in EP) for (const e of EP[id]) for (const k of e[4].split('|')) if (!/\s/.test(k)) TAGS.add(norm(k)); }
+  for (let i = 0; i + 1 < words.length; i++) { const [a, b] = [words[i], words[i + 1]]; if (Math.min(a.length, b.length) === 1 && a.length + b.length > 2 && !member(a) && !member(b) && TAGS.has(a + b)) return [...words.slice(0, i), a + b, ...words.slice(i + 2)]; }
+  return null;
+}
 function search() {
   if (mode === 'story') { $('rel').hidden = true; home(false); return showStory(); }
   $('note').hidden = $('past').hidden = true;
-  const raw = $('q').value.trim(); if (JA) turn(/[가-힣]/.test(raw) ? 'ko' : L); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
+  const typed = $('q').value.trim(), raw = unmix(typed) || typed; if (JA) turn(/[가-힣]/.test(raw) ? 'ko' : L); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
   $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = $('main').hidden = !needle;
   $('rel').hidden = true; if (needle || !isCat(cat)) cat = V.length ? null : cat; const sent = !needle && got.length > 0; document.querySelector('.hero').hidden = sent; home(!needle && V.length && !cat && !sent);
   if (!needle) { if (sent && V.length) showGot(); else if (cat && V.length) showCat(); else early(); return; }
@@ -831,7 +844,7 @@ function search() {
   const y = $('year').value, o = $('sort').value; let total = 0;
   const who = $('who').value, words = terms(raw), about = who.startsWith('이야기-') && who.slice(4), by = about ? (v, i) => (EP[v.id] || []).some(e => e[5].includes(about) && v.t[i] >= e[0] && v.t[i] < e[1]) : who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
   topic = open && (open.name === raw || back?.raw === raw && back.topic === open) ? open : plain ? null : pick(raw, words);
-  const again = () => { if ($('q').value.trim() === raw && mode === 'word') search(); };
+  const again = () => { if ($('q').value.trim() === typed && mode === 'word') search(); };
   if (topic && !topic.items) { $('count').textContent = '読み込み中…'; loadScenes().then(again, failed); return; }
   if (!topic && missing(y).length) { loadYear(y).then(again, failed); return; }
   if (topic) {
@@ -859,6 +872,7 @@ function search() {
     const [core, said] = gist(raw);
     if (words.length > 1 && core.join() !== words.join() && (said || !groups.some(g => g.best >= 4.95))) more(core, said ? 2.5 : 0);
     if (!total && words.length > 1 && words.some(w => DUO[w])) more([...new Set(words.flatMap(w => DUO[w] || [w]))], 0);
+    const stuck = glue(words); if (stuck && !groups.some(g => g.best >= 4.95)) more(stuck, 0);
     total+=addListed(raw,words,y,by);
     if (o==='auto') preferPhrase(groups,raw,words,core);
   }
@@ -868,8 +882,8 @@ function search() {
   if (!topic && o==='auto') captionFirst(raw,words);
   switcher(raw, topic);
   if (!total && !topic) { const near = similar(raw, y); if (near.length) { $('rel').hidden = false; $('rel').replaceChildren('もしかして：', ...near.map(w => { const b = el('button', '', w); b.onclick = () => ask(w); return b; })); } }
-  if (total) found1(raw); else sure = false;
-  $('count').textContent = total ? `動画${groups.length.toLocaleString()}本・${total.toLocaleString()}シーン` : `「${raw}」は見つかりませんでした`;
+  if (total) found1(typed); else sure = false;
+  $('count').textContent = total ? `動画${groups.length.toLocaleString()}本・${total.toLocaleString()}シーン` : `「${typed}」は見つかりませんでした`;
   render();
 }
 // ---- 자막 받기: 첫 화면은 목록만, 주제는 그 장면의 대사만, 단어 검색은 자막 파일을 받는다 ----
