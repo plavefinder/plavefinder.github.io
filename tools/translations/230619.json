@@ -83,46 +83,120 @@
   },
   {
    "start": 475,
-   "ko": "노아와 밤비가 마이크가 꺼진 것 같다는 제보를 받는다",
+   "ko": "노아와 밤비의 마이크만 안 나오자 하민이 오늘은 자기가 이끌겠다며 유재석 선배님과 같은 유씨라고 진행자 흉내를 낸다",
    "ja": {
-    "summary": "ノアとバンビ、マイクがオフになっているようだとの報告を受ける",
+    "summary": "ノアとバンビのマイクだけ入らず、ハミンが今日は自分が仕切ると言い、ユ・ジェソク先輩と同じユ氏だと司会者を気取る",
     "keywords": [
-     "マイク",
-     "オフ"
+     "マイクトラブル",
+     "司会"
     ],
     "queries": [
-     "ノア マイク オフ",
-     "ノア マイク"
+     "ハミン マイクトラブル",
+     "ハミン 司会"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby hear reports their microphones seem off",
+    "summary": "Only Hamin’s mic works, so he takes charge as host and boasts he’s a Yu just like MC Yoo Jae-suk",
     "keywords": [
-     "microphones",
-     "off"
+     "mic trouble",
+     "host"
     ],
     "queries": [
-     "Noah microphones off",
-     "Noah microphones"
+     "Hamin mic trouble",
+     "Hamin host"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比收到麥克風似乎關閉的回報",
+    "summary": "諾亞和斑比的麥克風沒聲音，河玟說今天由他主持，還說自己和劉在錫前輩同姓「柳」，學起主持人",
     "keywords": [
-     "麥克風",
-     "關閉"
+     "麥克風故障",
+     "主持"
     ],
     "queries": [
-     "諾亞 麥克風 關閉",
-     "諾亞 麥克風"
+     "河玟 麥克風故障",
+     "河玟 主持"
+    ]
+   }
+  },
+  {
+   "start": 624,
+   "ko": "100일 풍선 장식을 누가 붙였는지를 두고 노아와 하민이 서로 자기가 했다고 거짓말하다 직원이 해 줬다고 실토한다",
+   "ja": {
+    "summary": "100日記念の風船飾りを誰が付けたかで、ノアとハミンが互いに自分だと嘘をつき、結局社員がやってくれたと白状する",
+    "keywords": [
+     "風船",
+     "嘘"
+    ],
+    "queries": [
+     "ノア 風船",
+     "ノア 嘘"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin each falsely claim credit for the 100-day balloon decorations before admitting the staff put them up",
+    "keywords": [
+     "balloons",
+     "lying"
+    ],
+    "queries": [
+     "Noah balloons",
+     "Noah lying"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和河玟都謊稱100天氣球是自己貼的，最後才承認是員工布置的",
+    "keywords": [
+     "氣球",
+     "說謊"
+    ],
+    "queries": [
+     "諾亞 氣球",
+     "諾亞 說謊"
+    ]
+   }
+  },
+  {
+   "start": 656,
+   "ko": "100일을 맞아 팬덤 이름 플리를 공개하며 우리의 플레이리스트라는 뜻이고 일이 잘 풀리라는 말장난도 곁들인다",
+   "ja": {
+    "summary": "100日を記念してファンダム名「PLLI」を発表し、「僕たちのプレイリスト」という意味で、物事がうまく解ける（プルリ）という言葉遊びも添える",
+    "keywords": [
+     "ファンダム名",
+     "PLLI"
+    ],
+    "queries": [
+     "ノア ファンダム名",
+     "ノア PLLI"
+    ]
+   },
+   "en": {
+    "summary": "On day 100 they unveil the fandom name PLLI, meaning “our playlist,” with a pun wishing that everything works out for fans",
+    "keywords": [
+     "fandom name",
+     "PLLI"
+    ],
+    "queries": [
+     "Noah fandom name",
+     "Noah PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "100天當天公布粉絲名PLLI，意思是「我們的播放清單」，還用諧音祝粉絲事事順利",
+    "keywords": [
+     "粉絲名",
+     "PLLI"
+    ],
+    "queries": [
+     "諾亞 粉絲名",
+     "諾亞 PLLI"
     ]
    }
   },
   {
    "start": 701,
-   "ko": "노아·밤비·하민이 알고 보니 마흔 아니냐며 나이를 의심한다",
+   "ko": "플레이리스트를 플리라고 줄이는 말을 처음 듣는다는 하민에게 노아가 알고 보니 마흔 아니냐고 하자 하민이 그럼 정중하게 대하라고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、実は40歳ではないかと年齢を疑う",
+    "summary": "プレイリストを「プリ」と略すのを初めて聞いたというハミンに、ノアが実は40歳ではと言うと、ハミンがそれなら丁重に扱えと返す",
     "keywords": [
      "40歳",
      "年齢"
@@ -133,7 +207,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin question whether someone is actually 40 years old",
+    "summary": "Hamin has never heard “playlist” shortened that way, Noah asks if he’s secretly 40, and Hamin says to treat him with respect then",
     "keywords": [
      "40",
      "age tease"
@@ -144,7 +218,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟懷疑其實四十歲了，調侃年齡",
+    "summary": "河玟說第一次聽到把播放清單簡稱成「pli」，諾亞問他其實四十歲吧，河玟回那就請放尊重",
     "keywords": [
      "四十歲",
      "年齡"
@@ -156,39 +230,76 @@
    }
   },
   {
-   "start": 897,
-   "ko": "노아·밤비·하민이 팬들에게 쓸 메시지를 연습하다 종이를 네 장쯤 쓴 일을 꺼낸다",
+   "start": 843,
+   "ko": "밤비가 요즘 듣는 곡이 Fish in the pool이라고 하자 하민이 때가 많은 생선이냐며 가사를 멋대로 해석한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、ファン向けの文章を練習して紙4枚ほど使った話をする",
+    "summary": "バンビが最近聴いている曲は「fish in the pool」だと言うと、ハミンが垢の多い魚なのかと勝手に解釈する",
     "keywords": [
-     "紙4枚",
-     "使った"
+     "プレイリスト",
+     "魚"
     ],
     "queries": [
-     "ノア 紙4枚 使った",
-     "ノア 紙4枚"
+     "バンビ プレイリスト",
+     "バンビ 魚"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin recall using about four sheets while drafting messages for fans",
+    "summary": "Bamby’s current favorite is “fish in the pool,” and Hamin makes up his own lyrics about a fish that needs a good scrub",
     "keywords": [
-     "four sheets",
-     "drafting messages"
+     "playlist",
+     "fish"
     ],
     "queries": [
-     "Noah four sheets drafting messages",
-     "Noah four sheets"
+     "Bamby playlist",
+     "Bamby fish"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟聊到練習寫給粉絲的訊息，用了約四張紙打草稿",
+    "summary": "斑比說最近在聽〈fish in the pool〉，河玟亂解讀成一條很多垢的魚",
     "keywords": [
-     "約四張紙",
-     "打草稿"
+     "播放清單",
+     "魚"
     ],
     "queries": [
-     "諾亞 約四張紙 打草稿",
-     "諾亞 約四張紙"
+     "斑比 播放清單",
+     "斑比 魚"
+    ]
+   }
+  },
+  {
+   "start": 897,
+   "ko": "팬들에게 쓴 메시지를 제일 먼저 끝낸 노아가 대충 쓰자고 했다는 폭로가 나오자 노아는 미리 생각해 둔 프리스타일이라고 해명한다",
+   "ja": {
+    "summary": "ファンへのメッセージを最初に書き終えたノアが「適当に書こう」と言っていたと暴露され、ノアはあらかじめ考えてきたフリースタイルだと釈明する",
+    "keywords": [
+     "メッセージ",
+     "暴露"
+    ],
+    "queries": [
+     "ハミン メッセージ",
+     "ハミン 暴露"
+    ]
+   },
+   "en": {
+    "summary": "Noah finished his fan message first and gets exposed for saying “Just write whatever,” but insists it was a freestyle he’d planned in advance",
+    "keywords": [
+     "message",
+     "exposed"
+    ],
+    "queries": [
+     "Hamin message",
+     "Hamin exposed"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞最快寫完給粉絲的訊息，被爆料說過「隨便寫寫就好」，他辯稱是事先想好的即興",
+    "keywords": [
+     "訊息",
+     "爆料"
+    ],
+    "queries": [
+     "河玟 訊息",
+     "河玟 爆料"
     ]
    }
   },
@@ -231,117 +342,186 @@
   },
   {
    "start": 1264,
-   "ko": "노아·밤비·하민이 서로 토스한 걸 받아 보고 확인한 과정을 말한다",
+   "ko": "노아가 예준과 은호가 만든 트랙을 첫 느낌을 살리려고 일부러 안 듣고 있다가 100일 선물로 즉석에서 외계어 노래를 붙였다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、互いに渡したものを受け取り確認した過程を話す",
+    "summary": "ノアが、イェジュンとウノの作ったトラックを最初の感覚を生かすため聴かずにおき、100日の贈り物として即興で宇宙語の歌を乗せたと話す",
     "keywords": [
-     "渡したもの",
-     "確認した",
-     "受け渡し",
-     "相互確認"
+     "宇宙語の歌",
+     "即興"
     ],
     "queries": [
-     "ノア 渡したもの 確認した",
-     "ノア 渡したもの"
+     "ノア 宇宙語の歌",
+     "ノア 即興"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin describe how they passed things to each other and checked them",
+    "summary": "Noah avoided hearing Yejun and Eunho’s track to keep his first impression fresh, then improvised an alien-language song over it as a 100-day gift",
     "keywords": [
-     "passed things",
-     "checked",
-     "passing items",
-     "mutual checking"
+     "alien song",
+     "improvised"
     ],
     "queries": [
-     "Noah passed things checked",
-     "Noah passed things"
+     "Noah alien song",
+     "Noah improvised"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟說明彼此傳遞物品並確認的過程",
+    "summary": "諾亞為了保留第一印象，刻意不先聽藝俊和銀虎做的曲子，再即興唱上外星語當100天禮物",
     "keywords": [
-     "傳遞物品",
-     "交接物品",
-     "彼此確認"
+     "外星語歌",
+     "即興"
     ],
     "queries": [
-     "諾亞 傳遞物品 交接物品",
-     "諾亞 傳遞物品"
+     "諾亞 外星語歌",
+     "諾亞 即興"
     ]
    }
   },
   {
    "start": 1320,
-   "ko": "노아·밤비·하민이 화성에 물이 있던 시절에 가 봤다고 농담한다",
+   "ko": "화성이 지금은 메말랐지만 물이 있던 시절에 가 봤다는 노아와 밤비가 수박을 물에 담그고 알파카에게 풀을 먹였다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、火星に水があった頃に行ったと冗談",
+    "summary": "火星は今は乾いているが水があった頃に行ったというノアとバンビが、スイカを水に冷やしアルパカに草を食べさせたと話す",
     "keywords": [
      "火星",
-     "水"
+     "アルパカ"
     ],
     "queries": [
-     "ノア 火星 水",
-     "ノア 火星"
+     "ノア 火星",
+     "ノア アルパカ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin joke they visited Mars back when it had water",
+    "summary": "Noah and Bamby reminisce about visiting Mars back when it had water, chilling watermelons and letting an alpaca graze",
     "keywords": [
      "Mars",
-     "water"
+     "alpaca"
     ],
     "queries": [
-     "Noah Mars water",
-     "Noah Mars"
+     "Noah Mars",
+     "Noah alpaca"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟開玩笑說火星還有水時就去過",
+    "summary": "諾亞和斑比說火星還有水的時候去過，把西瓜泡在水裡，還帶羊駝去吃草",
     "keywords": [
      "火星",
-     "水"
+     "羊駝"
     ],
     "queries": [
-     "諾亞 火星 水",
-     "諾亞 火星"
+     "諾亞 火星",
+     "諾亞 羊駝"
     ]
    }
   },
   {
    "start": 1460,
-   "ko": "예준이 동생들의 장난에 전화번호를 잊었다는 예로 등장한다",
+   "ko": "은호에게 예준이 번호를 까먹었다고 하는 장난 댓글이 이어지자 노아가 까먹었으면 연락하지 마라고 받아친다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、弟たちの冗談でイェジュンが電話番号を忘れた例に",
+    "summary": "ウノに「イェジュンの番号を忘れた」と言ういたずらコメントが続き、ノアが忘れたなら連絡するなと返す",
     "keywords": [
-     "電話番号",
-     "忘れた"
+     "いたずらコメント",
+     "電話番号"
     ],
     "queries": [
-     "ノア 電話番号 忘れた",
+     "ノア いたずらコメント",
      "ノア 電話番号"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin cite Yejun as an example of forgetting a phone number in the younger members’ teasing",
+    "summary": "Viewers keep joking “Eunho, I forgot Yejun’s number,” and Noah answers, “If you forgot it, don’t call”",
     "keywords": [
-     "forgetting",
+     "prank comments",
      "phone number"
     ],
     "queries": [
-     "Noah forgetting phone number",
-     "Noah forgetting"
+     "Noah prank comments",
+     "Noah phone number"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟弟弟開玩笑時提到藝俊忘記電話號碼的例子",
+    "summary": "留言不斷開玩笑說「銀虎，我忘了藝俊的號碼」，諾亞回「忘了就別聯絡」",
     "keywords": [
-     "忘記",
+     "玩笑留言",
      "電話號碼"
     ],
     "queries": [
-     "諾亞 忘記 電話號碼",
-     "諾亞 忘記"
+     "諾亞 玩笑留言",
+     "諾亞 電話號碼"
+    ]
+   }
+  },
+  {
+   "start": 1510,
+   "ko": "100일 하면 생각나는 게 백숙이라는 밤비의 말에 하민이 100일에 백숙을 먹으면 알 백일 리 없다고 말장난을 하고 노아에게 센스 있다는 칭찬을 받는다",
+   "ja": {
+    "summary": "100日（ペギル）といえばペクスク（鶏の水炊き）だというバンビに、ハミンがダジャレで返し、ノアにセンスがあると褒められる",
+    "keywords": [
+     "100日",
+     "ダジャレ"
+    ],
+    "queries": [
+     "バンビ 100日",
+     "バンビ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says day 100 makes him think of baeksuk, chicken soup, and Hamin’s pun on “baek” earns Noah’s praise",
+    "keywords": [
+     "100 days",
+     "pun"
+    ],
+    "queries": [
+     "Bamby 100 days",
+     "Bamby pun"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說100天就想到白熟雞湯（baeksuk），河玟接了個諧音梗，被諾亞稱讚有sense",
+    "keywords": [
+     "100天",
+     "諧音梗"
+    ],
+    "queries": [
+     "斑比 100天",
+     "斑比 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 1602,
+   "ko": "노아가 팬덤 이름으로 치버풀을 밀었지만 후보에도 못 올랐다고 아쉬워하자 하민이 치즈 버터 풀둥이냐고 묻는다",
+   "ja": {
+    "summary": "ノアがファンダム名に「チボプル」を推したが候補にも入らなかったと残念がり、ハミンがチーズバターの略かと聞く",
+    "keywords": [
+     "ファンダム名",
+     "候補"
+    ],
+    "queries": [
+     "ノア ファンダム名",
+     "ノア 候補"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s pick for the fandom name was “Chibeopul,” which never made the shortlist, and Hamin asks if it stood for cheese and butter",
+    "keywords": [
+     "fandom name",
+     "candidate"
+    ],
+    "queries": [
+     "Noah fandom name",
+     "Noah candidate"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞推薦的粉絲名「Chibeopul」連候選都沒進，河玟問是起司加奶油的意思嗎",
+    "keywords": [
+     "粉絲名",
+     "候選"
+    ],
+    "queries": [
+     "諾亞 粉絲名",
+     "諾亞 候選"
     ]
    }
   },
@@ -497,6 +677,43 @@
     "queries": [
      "河玟 808 節拍",
      "河玟 808 饒舌表演"
+    ]
+   }
+  },
+  {
+   "start": 2061,
+   "ko": "무대 준비가 늦어지자 하민과 노아가 커다란 모기가 발을 물었다는 노래를 주고받으며 시간을 때운다",
+   "ja": {
+    "summary": "ステージの準備が遅れ、ハミンとノアが大きな蚊に足を刺されたという歌を歌い合って間をつなぐ",
+    "keywords": [
+     "蚊の歌",
+     "時間つなぎ"
+    ],
+    "queries": [
+     "ハミン 蚊の歌",
+     "ハミン 時間つなぎ"
+    ]
+   },
+   "en": {
+    "summary": "While the stage is being set up, Hamin and Noah fill the time trading lines of a song about a giant mosquito biting a foot",
+    "keywords": [
+     "mosquito song",
+     "filling time"
+    ],
+    "queries": [
+     "Hamin mosquito song",
+     "Hamin filling time"
+    ]
+   },
+   "tw": {
+    "summary": "舞台準備耽擱，河玟和諾亞接唱「超大蚊子咬了我的腳」的歌來撐場",
+    "keywords": [
+     "蚊子歌",
+     "撐場"
+    ],
+    "queries": [
+     "河玟 蚊子歌",
+     "河玟 撐場"
     ]
    }
   },
@@ -877,38 +1094,75 @@
   },
   {
    "start": 3613,
-   "ko": "밤비가 배우고 싶은 버릇을 묻는 문답에서 예의를 언급한다",
+   "ko": "대답이 너무 느렸다는 평을 들은 밤비가 댓글 끝에 ㅋ을 하나만 붙인 게 비웃는 느낌이라고 하고 노아는 예의를 갖추자고 한다",
    "ja": {
-    "summary": "バンビ、身につけたい習慣について礼儀を挙げる",
+    "summary": "答えが遅すぎたと言われたバンビが、コメントの最後の「w」が一つだけなのは鼻で笑われている感じだと言い、ノアが礼儀を守ろうと言う",
     "keywords": [
-     "習慣",
+     "コメント",
      "礼儀"
     ],
     "queries": [
-     "バンビ 習慣 礼儀",
-     "バンビ 習慣"
+     "バンビ コメント",
+     "バンビ 礼儀"
     ]
    },
    "en": {
-    "summary": "Bamby mentions manners when asked which habit he wants to learn",
+    "summary": "Criticized for slow answers, Bamby says a comment ending in a single “lol” feels like a sneer, and Noah calls for some manners",
     "keywords": [
-     "manners",
-     "habit"
+     "comment",
+     "manners"
     ],
     "queries": [
-     "Bamby manners habit",
+     "Bamby comment",
      "Bamby manners"
     ]
    },
    "tw": {
-    "summary": "斑比問想學什麼習慣時提到禮貌",
+    "summary": "被說回答太慢的斑比，覺得留言最後只有一個「w」像在嘲笑他，諾亞說大家要有禮貌",
     "keywords": [
-     "習慣",
+     "留言",
      "禮貌"
     ],
     "queries": [
-     "斑比 習慣 禮貌",
-     "斑比 習慣"
+     "斑比 留言",
+     "斑比 禮貌"
+    ]
+   }
+  },
+  {
+   "start": 3775,
+   "ko": "갖고 싶은 걸 묻자 하민이 바로 돈이라고 답해 웃음이 터지고 노아는 돈이 있으면 롤스로이스도 산다며 덤벨이라고 답한 걸 후회한다",
+   "ja": {
+    "summary": "欲しいものを聞かれたハミンが即座に「お金」と答えて爆笑になり、ノアはお金があればロールスロイスも買えると、ダンベルと答えたのを悔やむ",
+    "keywords": [
+     "お金",
+     "ダンベル"
+    ],
+    "queries": [
+     "ハミン お金",
+     "ハミン ダンベル"
+    ]
+   },
+   "en": {
+    "summary": "Asked what he wants, Hamin instantly says “Money,” and Noah, who’d said a dumbbell, realizes money could buy the Rolls-Royce too",
+    "keywords": [
+     "money",
+     "dumbbell"
+    ],
+    "queries": [
+     "Hamin money",
+     "Hamin dumbbell"
+    ]
+   },
+   "tw": {
+    "summary": "被問想要什麼，河玟秒答「錢」引發爆笑，諾亞說有錢就能買勞斯萊斯，後悔自己答了啞鈴",
+    "keywords": [
+     "錢",
+     "啞鈴"
+    ],
+    "queries": [
+     "河玟 錢",
+     "河玟 啞鈴"
     ]
    }
   },
@@ -1063,6 +1317,43 @@
    }
   },
   {
+   "start": 4264,
+   "ko": "꿈을 사진으로 붙여 두겠다던 노아가 무한일 동안 한 번은 고척돔에 가지 않겠냐고 하자 하민이 야구 보러 갈 수도 있다고 한다",
+   "ja": {
+    "summary": "夢を写真で貼っておくと言うノアが、無限の日々のうち一度は高尺ドームに行けるはずだと言うと、ハミンが野球観戦で行くかもしれないと返す",
+    "keywords": [
+     "高尺ドーム",
+     "コンサート"
+    ],
+    "queries": [
+     "ノア 高尺ドーム",
+     "ノア コンサート"
+    ]
+   },
+   "en": {
+    "summary": "Noah vows to hang a picture of their dream concert and says they’ll surely make it to Gocheok Dome someday, and Hamin adds, maybe to watch baseball",
+    "keywords": [
+     "Gocheok Dome",
+     "concert"
+    ],
+    "queries": [
+     "Noah Gocheok Dome",
+     "Noah concert"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要把演唱會夢想貼在牆上，總有一天會站上高尺巨蛋，河玟說也可能是去看棒球",
+    "keywords": [
+     "高尺巨蛋",
+     "演唱會"
+    ],
+    "queries": [
+     "諾亞 高尺巨蛋",
+     "諾亞 演唱會"
+    ]
+   }
+  },
+  {
    "start": 4400,
    "ko": "노아·밤비·하민이 택배를 시킬 때 배송 요청란에 문 앞에 놓아 달라고 적는 습관을 언급한다",
    "ja": {
@@ -1100,115 +1391,187 @@
    }
   },
   {
-   "start": 4504,
-   "ko": "노아·밤비·하민이 몸이 잠든 상태에서 가위가 눌리는 현상을 설명한다",
+   "start": 4430,
+   "ko": "어릴 때 몽유병으로 할머니 집 벨까지 눌렀던 밤비가 그 뒤로 아빠와 발목을 넥타이로 묶고 잤다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、体が眠った状態で起こる金縛りの仕組みを説明",
+    "summary": "子供の頃、夢遊病で祖母の家の呼び鈴まで押したバンビが、その後は父と足首をネクタイで結んで寝たと話す",
     "keywords": [
-     "金縛り",
-     "仕組み"
+     "夢遊病",
+     "ネクタイ"
     ],
     "queries": [
-     "ノア 金縛り 仕組み",
-     "ノア 金縛り"
+     "バンビ 夢遊病",
+     "バンビ ネクタイ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin explain sleep paralysis while the body is asleep",
+    "summary": "As a child, Bamby sleepwalked all the way to his grandmother’s doorbell, so he slept with his ankle tied to his dad’s with a necktie",
     "keywords": [
-     "sleep paralysis",
-     "body is asleep"
+     "sleepwalking",
+     "necktie"
     ],
     "queries": [
-     "Noah sleep paralysis body is asleep",
-     "Noah sleep paralysis"
+     "Bamby sleepwalking",
+     "Bamby necktie"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟解釋身體睡著時發生的鬼壓床",
+    "summary": "斑比小時候夢遊到按了奶奶家門鈴，之後就和爸爸用領帶把腳踝綁在一起睡",
     "keywords": [
-     "身體睡著",
-     "鬼壓床"
+     "夢遊",
+     "領帶"
     ],
     "queries": [
-     "諾亞 身體睡著 鬼壓床",
-     "諾亞 身體睡著"
+     "斑比 夢遊",
+     "斑比 領帶"
+    ]
+   }
+  },
+  {
+   "start": 4504,
+   "ko": "하민이 뇌는 깨어 있는데 몸이 잠든 게 가위눌림이고 그 반대가 몽유병이라고 설명해 형들을 감탄하게 한다",
+   "ja": {
+    "summary": "ハミンが、脳が起きていて体が眠っているのが金縛りで、その逆が夢遊病だと説明し、兄たちを感心させる",
+    "keywords": [
+     "金縛り",
+     "夢遊病"
+    ],
+    "queries": [
+     "ハミン 金縛り",
+     "ハミン 夢遊病"
+    ]
+   },
+   "en": {
+    "summary": "Hamin explains that sleep paralysis is an awake brain in a sleeping body and sleepwalking is the reverse, impressing the hyungs",
+    "keywords": [
+     "sleep paralysis",
+     "sleepwalking"
+    ],
+    "queries": [
+     "Hamin sleep paralysis",
+     "Hamin sleepwalking"
+    ]
+   },
+   "tw": {
+    "summary": "河玟解釋大腦醒著、身體睡著就是鬼壓床，相反就是夢遊，讓哥哥們佩服",
+    "keywords": [
+     "鬼壓床",
+     "夢遊"
+    ],
+    "queries": [
+     "河玟 鬼壓床",
+     "河玟 夢遊"
     ]
    }
   },
   {
    "start": 4540,
-   "ko": "노아·밤비·하민이 어릴 때 잠결에 옷장을 열었던 일을 두고 장난친다",
+   "ko": "잠결에 옷장을 열고 볼일을 보려 했다는 밤비의 말에 하민이 평소에도 자주 그랬냐고 놀리고 어머니가 잘 빨래해 주셨다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、子供の頃寝ぼけてクローゼットを開けた話で冗談",
+    "summary": "寝ぼけてクローゼットを開け用を足そうとしたというバンビの話に、ハミンがよくあったのかとからかい、母がきれいに洗濯してくれたと返ってくる",
     "keywords": [
      "クローゼット",
-     "100日記念",
-     "プロフィール質問"
+     "寝ぼけ"
     ],
     "queries": [
-     "ノア クローゼット 100日記念",
-     "ノア クローゼット プロフィール質問"
+     "バンビ クローゼット",
+     "バンビ 寝ぼけ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin joke about opening a closet while half asleep as a child",
+    "summary": "Bamby mentions sleepily opening the closet to use it as a toilet, Hamin teases that it must have been a habit, and Bamby says his mom did the laundry",
     "keywords": [
-     "opening a closet",
-     "half asleep"
+     "closet",
+     "half-asleep"
     ],
     "queries": [
-     "Noah opening a closet half asleep",
-     "Noah opening a closet"
+     "Bamby closet",
+     "Bamby half-asleep"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟拿小時候半夢半醒打開衣櫃的事玩笑",
+    "summary": "斑比說曾睡昏頭打開衣櫃要上廁所，河玟笑他是不是常這樣，他說媽媽都有好好洗",
     "keywords": [
-     "半夢半醒",
-     "衣櫃"
+     "衣櫃",
+     "睡迷糊"
     ],
     "queries": [
-     "諾亞 半夢半醒 衣櫃",
-     "諾亞 半夢半醒"
+     "斑比 衣櫃",
+     "斑比 睡迷糊"
+    ]
+   }
+  },
+  {
+   "start": 4632,
+   "ko": "롤스로이스 대신 덤벨을 고른 게 거짓 아니냐는 말에 노아가 바퀴를 덤벨로 만들어 빼서 이두 운동을 하겠다고 우긴다",
+   "ja": {
+    "summary": "ダンベルと答えたのは嘘だろうと疑われたノアが、ロールスロイスの車輪をダンベルにして、外して二頭筋を鍛えると言い張る",
+    "keywords": [
+     "ダンベル",
+     "ロールスロイス"
+    ],
+    "queries": [
+     "ノア ダンベル",
+     "ノア ロールスロイス"
+    ]
+   },
+   "en": {
+    "summary": "Accused of lying about wanting a dumbbell, Noah insists he’ll make dumbbells the wheels of his Rolls-Royce and pop them off for biceps curls",
+    "keywords": [
+     "dumbbell",
+     "Rolls-Royce"
+    ],
+    "queries": [
+     "Noah dumbbell",
+     "Noah Rolls-Royce"
+    ]
+   },
+   "tw": {
+    "summary": "被懷疑想要啞鈴是假話，諾亞堅稱要把勞斯萊斯的輪胎做成啞鈴，拆下來練二頭肌",
+    "keywords": [
+     "啞鈴",
+     "勞斯萊斯"
+    ],
+    "queries": [
+     "諾亞 啞鈴",
+     "諾亞 勞斯萊斯"
     ]
    }
   },
   {
    "start": 4740,
-   "ko": "노아가 이름 한노아를 운으로 삼행시를 시작한다",
+   "ko": "100일을 축하하러 전화한 은호가 한노아로 삼행시를 지어 노아 형을 치켜세우자 노아가 이 사람 진국이라며 좋아한다",
    "ja": {
-    "summary": "ノア、自分の名前で三行詩を始める",
+    "summary": "100日を祝って電話してきたウノが、「ハン・ノア」の名前であいうえお作文をしてノアを持ち上げ、ノアがこの人は本物だと喜ぶ",
     "keywords": [
-     "三行詩",
-     "始める"
+     "電話",
+     "あいうえお作文"
     ],
     "queries": [
-     "ノア 三行詩 始める",
-     "ノア 三行詩"
+     "ウノ 電話",
+     "ウノ あいうえお作文"
     ]
    },
    "en": {
-    "summary": "Noah starts a three-line acrostic using his own name syllables",
+    "summary": "Calling in to celebrate day 100, Eunho flatters Noah with an acrostic on “Han Noah,” and a delighted Noah calls him the real deal",
     "keywords": [
-     "three-line acrostic",
-     "name syllables"
+     "phone call",
+     "acrostic"
     ],
     "queries": [
-     "Noah three-line acrostic name syllables",
-     "Noah three-line acrostic"
+     "Eunho phone call",
+     "Eunho acrostic"
     ]
    },
    "tw": {
-    "summary": "諾亞用自己的名字音節作三行詩",
+    "summary": "打來祝賀100天的銀虎用「韓諾亞」作三行詩捧他，諾亞開心地說這人真夠意思",
     "keywords": [
-     "三行詩",
-     "百日紀念",
-     "個人問答"
+     "電話",
+     "三行詩"
     ],
     "queries": [
-     "諾亞 三行詩 百日紀念",
-     "諾亞 三行詩 個人問答"
+     "銀虎 電話",
+     "銀虎 三行詩"
     ]
    }
   },
@@ -1326,6 +1689,43 @@
    }
   },
   {
+   "start": 5212,
+   "ko": "밤비가 죠지의 좋아해를 감미롭게 부르고 감상을 묻자 노아가 방구 뀌는 느낌이었다고 칭찬한다",
+   "ja": {
+    "summary": "バンビがgeorgeのラブソングを甘く歌って感想を聞くと、ノアがおならをする感じだったと褒める",
+    "keywords": [
+     "感想",
+     "おなら"
+    ],
+    "queries": [
+     "ノア 感想",
+     "ノア おなら"
+    ]
+   },
+   "en": {
+    "summary": "Bamby sings a george love song sweetly and asks how it was, and Noah’s compliment is that it felt like farting",
+    "keywords": [
+     "review",
+     "fart joke"
+    ],
+    "queries": [
+     "Noah review",
+     "Noah fart joke"
+    ]
+   },
+   "tw": {
+    "summary": "斑比深情唱完george的情歌問感想，諾亞稱讚說有「放屁的感覺」",
+    "keywords": [
+     "感想",
+     "放屁"
+    ],
+    "queries": [
+     "諾亞 感想",
+     "諾亞 放屁"
+    ]
+   }
+  },
+  {
    "start": 5247,
    "ko": "예준이 예할이라는 별명으로 100일 축하 전화에 등장한다",
    "ja": {
@@ -1366,39 +1766,76 @@
    }
   },
   {
-   "start": 5498,
-   "ko": "노아·밤비·하민이 사우나에 가려던 이유로 때가 많아서라고 농담한다",
+   "start": 5340,
+   "ko": "커피를 쏘겠다던 예준이 의견은 묻지 않고 전부 아아로 하겠다고 하자마자 라떼와 디카페인 주문이 쏟아진다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、サウナに行きたかった理由は垢が多いからと冗談",
+    "summary": "コーヒーをおごるイェジュンが、意見は聞かず全員アイスアメリカーノだと言った途端、ラテやカフェインレスの注文が殺到する",
     "keywords": [
-     "サウナ",
-     "垢"
+     "コーヒー",
+     "カフェインレス"
     ],
     "queries": [
-     "ノア サウナ 垢",
-     "ノア サウナ"
+     "イェジュン コーヒー",
+     "イェジュン カフェインレス"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin joke they wanted the sauna because of too much dead skin",
+    "summary": "Yejun treats everyone to coffee, announces iced Americanos with no questions asked, and is instantly flooded with latte and decaf orders",
     "keywords": [
-     "sauna",
-     "dead skin"
+     "coffee",
+     "decaf"
     ],
     "queries": [
-     "Noah sauna dead skin",
-     "Noah sauna"
+     "Yejun coffee",
+     "Yejun decaf"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟開玩笑說因為身上污垢多才想去三溫暖",
+    "summary": "藝俊說要請喝咖啡，不問意見全點冰美式，話才說完就湧來拿鐵和低咖啡因的要求",
     "keywords": [
-     "身上污垢",
-     "三溫暖"
+     "咖啡",
+     "低咖啡因"
     ],
     "queries": [
-     "諾亞 身上污垢 三溫暖",
-     "諾亞 身上污垢"
+     "藝俊 咖啡",
+     "藝俊 低咖啡因"
+    ]
+   }
+  },
+  {
+   "start": 5473,
+   "ko": "아버지가 그럴 때가 많다고 진지하게 말하자 하민이 그래서 사우나 가려고요라고 받아쳤다가 평생 처음 보는 정색을 봤다고 한다",
+   "ja": {
+    "summary": "父が真剣に「そういう時（テ）が多い」と言ったのを、ハミンが「だからサウナに行く（垢もテ）」と返し、人生初の真顔をされたと話す",
+    "keywords": [
+     "お父さん",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ハミン お父さん",
+     "ハミン ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "His dad seriously said “There are many such times,” and Hamin punned that he’d better hit the sauna for all that grime, earning his first-ever icy stare",
+    "keywords": [
+     "dad",
+     "pun"
+    ],
+    "queries": [
+     "Hamin dad",
+     "Hamin pun"
+    ]
+   },
+   "tw": {
+    "summary": "爸爸認真說「那種時候很多」，河玟用「垢」的諧音回「所以我要去三溫暖」，結果看到爸爸生平第一次板起臉",
+    "keywords": [
+     "爸爸",
+     "諧音梗"
+    ],
+    "queries": [
+     "河玟 爸爸",
+     "河玟 諧音梗"
     ]
    }
   },
@@ -1589,6 +2026,43 @@
    }
   },
   {
+   "start": 5959,
+   "ko": "하민이 체리맛 립밤을 꺼내 저렴하니 구매하라며 갑자기 홈쇼핑을 시작하고 치실 통은 막걸리 병 같다는 말을 듣는다",
+   "ja": {
+    "summary": "ハミンがチェリーのリップを取り出し、安いので買ってくださいと突然テレビショッピングを始め、フロスの容器はマッコリの瓶みたいだと言われる",
+    "keywords": [
+     "リップ",
+     "テレビショッピング"
+    ],
+    "queries": [
+     "ハミン リップ",
+     "ハミン テレビショッピング"
+    ]
+   },
+   "en": {
+    "summary": "Hamin pulls out cherry lip balm and launches into a home shopping pitch, and his floss container gets mistaken for a makgeolli bottle",
+    "keywords": [
+     "lip balm",
+     "home shopping"
+    ],
+    "queries": [
+     "Hamin lip balm",
+     "Hamin home shopping"
+    ]
+   },
+   "tw": {
+    "summary": "河玟拿出櫻桃護唇膏，突然開起電視購物叫大家下單，牙線盒還被說像馬格利酒瓶",
+    "keywords": [
+     "護唇膏",
+     "電視購物"
+    ],
+    "queries": [
+     "河玟 護唇膏",
+     "河玟 電視購物"
+    ]
+   }
+  },
+  {
    "start": 6036,
    "ko": "하민이 식사 뒤 이 사이에 음식물이 남지 않도록 치실을 챙긴다",
    "ja": {
@@ -1700,6 +2174,117 @@
    }
   },
   {
+   "start": 6205,
+   "ko": "밤비가 가방에서 몸집만 한 게임기를 꺼내자 거의 TV 수준이라며 놀라고 노아는 전완근 운동을 겸해서 들고 다니냐고 한다",
+   "ja": {
+    "summary": "バンビが巨大なゲーム機をかばんから出し、ほぼテレビだと驚かれ、ノアが前腕を鍛えるために持ち歩くのかと言う",
+    "keywords": [
+     "ゲーム機",
+     "大きすぎ"
+    ],
+    "queries": [
+     "バンビ ゲーム機",
+     "バンビ 大きすぎ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby pulls a gigantic handheld console from his bag, practically a TV, and Noah figures he carries it to train his forearms",
+    "keywords": [
+     "game console",
+     "oversized"
+    ],
+    "queries": [
+     "Bamby game console",
+     "Bamby oversized"
+    ]
+   },
+   "tw": {
+    "summary": "斑比從包包拿出超巨大的遊戲機，簡直像電視，諾亞說是不是順便練前臂",
+    "keywords": [
+     "遊戲機",
+     "超大"
+    ],
+    "queries": [
+     "斑比 遊戲機",
+     "斑比 超大"
+    ]
+   }
+  },
+  {
+   "start": 6254,
+   "ko": "밤비가 평소에 들고 다닌다며 딸기맛 막대사탕을 꺼내자 형과 동생이 컨셉 아니냐고 의심하고 노아는 먹는 걸 본 적이 없다고 한다",
+   "ja": {
+    "summary": "バンビがいつも持ち歩いていると苺味の棒付きキャンディーを出すと、キャラ作りだろうと疑われ、ノアが食べるのを見たことがないと言う",
+    "keywords": [
+     "キャンディー",
+     "キャラ作り"
+    ],
+    "queries": [
+     "バンビ キャンディー",
+     "バンビ キャラ作り"
+    ]
+   },
+   "en": {
+    "summary": "Bamby claims he always carries strawberry lollipops, the others suspect it’s just for his image, and Noah says he’s never seen him eat one",
+    "keywords": [
+     "lollipop",
+     "image-making"
+    ],
+    "queries": [
+     "Bamby lollipop",
+     "Bamby image-making"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說平常都帶著草莓棒棒糖，大家懷疑是人設，諾亞說從沒看過他吃",
+    "keywords": [
+     "棒棒糖",
+     "人設"
+    ],
+    "queries": [
+     "斑比 棒棒糖",
+     "斑比 人設"
+    ]
+   }
+  },
+  {
+   "start": 6291,
+   "ko": "밤비가 500원짜리를 지구에서 가장 비싼 화폐라고 소개하자 노아와 하민이 그걸로 롤스로이스를 사겠다며 달려든다",
+   "ja": {
+    "summary": "バンビが500ウォン玉を地球で一番高価なお金だと紹介すると、ノアとハミンがそれでロールスロイスを買うと飛びつく",
+    "keywords": [
+     "500ウォン",
+     "ロールスロイス"
+    ],
+    "queries": [
+     "バンビ 500ウォン",
+     "バンビ ロールスロイス"
+    ]
+   },
+   "en": {
+    "summary": "Bamby presents a 500-won coin as Earth’s most valuable currency, and Noah and Hamin lunge for it to buy a Rolls-Royce",
+    "keywords": [
+     "500 won",
+     "Rolls-Royce"
+    ],
+    "queries": [
+     "Bamby 500 won",
+     "Bamby Rolls-Royce"
+    ]
+   },
+   "tw": {
+    "summary": "斑比介紹500韓元硬幣是地球最貴的貨幣，諾亞和河玟搶著要拿去買勞斯萊斯",
+    "keywords": [
+     "500韓元",
+     "勞斯萊斯"
+    ],
+    "queries": [
+     "斑比 500韓元",
+     "斑比 勞斯萊斯"
+    ]
+   }
+  },
+  {
    "start": 6339,
    "ko": "밤비가 너무 남성적인 향은 좋아하지 않는다며 톰 포드 네롤리 포르토피노를 소개한다",
    "ja": {
@@ -1737,6 +2322,43 @@
    }
   },
   {
+   "start": 6397,
+   "ko": "밤비가 디올 립밤을 꺼내자 노아와 하민이 케이스만 디올이고 속은 저렴한 립밤을 끼운 거 아니냐고 몰아간다",
+   "ja": {
+    "summary": "バンビがDiorのリップを出すと、ノアとハミンがケースだけDiorで中身は安いリップを入れ替えたのではと疑う",
+    "keywords": [
+     "Dior",
+     "見栄"
+    ],
+    "queries": [
+     "バンビ Dior",
+     "バンビ 見栄"
+    ]
+   },
+   "en": {
+    "summary": "Bamby shows off a Dior lip balm, and Noah and Hamin accuse him of refilling the fancy case with a cheap one",
+    "keywords": [
+     "Dior",
+     "showing off"
+    ],
+    "queries": [
+     "Bamby Dior",
+     "Bamby showing off"
+    ]
+   },
+   "tw": {
+    "summary": "斑比拿出Dior護唇膏，諾亞和河玟懷疑他只是把便宜的護唇膏裝進Dior殼裡",
+    "keywords": [
+     "Dior",
+     "裝闊"
+    ],
+    "queries": [
+     "斑比 Dior",
+     "斑比 裝闊"
+    ]
+   }
+  },
+  {
    "start": 6502,
    "ko": "노아·밤비·하민이 세 명의 가방을 다 열어 본 뒤 소지품 소개를 마친다",
    "ja": {
@@ -1770,6 +2392,43 @@
     "queries": [
      "諾亞 包包 隨身物品介紹",
      "諾亞 包包"
+    ]
+   }
+  },
+  {
+   "start": 6548,
+   "ko": "어디선가 들리는 은호 목소리에 노아가 아스테룸인들은 텔레파시를 할 수 있다며 들켜 버렸다고 하고 은호에게 노래까지 시킨다",
+   "ja": {
+    "summary": "どこからか聞こえるウノの声に、ノアがアステルム人はテレパシーが使えるのだとばれてしまったと言い、ウノに歌まで歌わせる",
+    "keywords": [
+     "テレパシー",
+     "アステルム"
+    ],
+    "queries": [
+     "ノア テレパシー",
+     "ノア アステルム"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s voice comes from nowhere, so Noah explains that people of Asterum use telepathy, now exposed to Earth, and even has him sing",
+    "keywords": [
+     "telepathy",
+     "Asterum"
+    ],
+    "queries": [
+     "Noah telepathy",
+     "Noah Asterum"
+    ]
+   },
+   "tw": {
+    "summary": "不知從哪傳來銀虎的聲音，諾亞說Asterum人會心電感應，這下被地球發現了，還叫他唱一段",
+    "keywords": [
+     "心電感應",
+     "Asterum"
+    ],
+    "queries": [
+     "諾亞 心電感應",
+     "諾亞 Asterum"
     ]
    }
   },
@@ -1815,39 +2474,38 @@
   },
   {
    "start": 6999,
-   "ko": "노아가 급하게 준비한 무대를 들어 준 팬들에게 고마워한다",
+   "ko": "노아가 감사해요, 준비를 많이 못해서라고 말이 꼬이자 하민이 무슨 맥락이냐고 묻고 밑밥 까는 거라는 놀림이 나온다",
    "ja": {
-    "summary": "ノア、急いで準備した舞台を聴いてくれたファンに感謝",
+    "summary": "ノアが「ありがとう、あまり準備できなくて」と言葉がつながらず、ハミンがどういう文脈かと聞き、予防線だとからかわれる",
     "keywords": [
-     "舞台",
-     "記念ライブ"
+     "言い間違い",
+     "感謝"
     ],
     "queries": [
-     "ノア 舞台 記念ライブ",
-     "ノア 舞台"
+     "ノア 言い間違い",
+     "ノア 感謝"
     ]
    },
    "en": {
-    "summary": "Noah thanks fans for listening to his hurriedly prepared performance",
+    "summary": "Noah mixes up “Thank you, because we couldn’t prepare much,” Hamin asks what the logic is there, and he’s teased for making excuses",
     "keywords": [
-     "hurriedly prepared",
-     "anniversary performance"
+     "slip of the tongue",
+     "thanks"
     ],
     "queries": [
-     "Noah hurriedly prepared anniversary performance",
-     "Noah hurriedly prepared"
+     "Noah slip of the tongue",
+     "Noah thanks"
     ]
    },
    "tw": {
-    "summary": "諾亞感謝粉絲聽了他臨時準備的演出",
+    "summary": "諾亞把話講成「謝謝大家，因為我們沒準備很多」，河玟問這是什麼邏輯，還被笑是在找藉口",
     "keywords": [
-     "臨時準備",
-     "演出",
-     "紀念演出"
+     "口誤",
+     "感謝"
     ],
     "queries": [
-     "諾亞 臨時準備 演出",
-     "諾亞 臨時準備"
+     "諾亞 口誤",
+     "諾亞 感謝"
     ]
    }
   },
@@ -1888,6 +2546,43 @@
     "queries": [
      "諾亞 自拍時間 截圖",
      "諾亞 自拍時間"
+    ]
+   }
+  },
+  {
+   "start": 7168,
+   "ko": "전날 트위터 실시간 트렌드에서 플레이브가 브루노 마스와 경쟁할 정도였다며 놀란 셋이 그의 노래를 따라 부른다",
+   "ja": {
+    "summary": "前日のTwitterトレンドでPLAVEがブルーノ・マーズと競うほどだったと驚き、3人が彼の曲を口ずさむ",
+    "keywords": [
+     "Twitterトレンド",
+     "ブルーノ・マーズ"
+    ],
+    "queries": [
+     "ノア Twitterトレンド",
+     "ノア ブルーノ・マーズ"
+    ]
+   },
+   "en": {
+    "summary": "Amazed that PLAVE rivaled Bruno Mars in the previous day’s Twitter trends, the three break into his song",
+    "keywords": [
+     "Twitter trends",
+     "Bruno Mars"
+    ],
+    "queries": [
+     "Noah Twitter trends",
+     "Noah Bruno Mars"
+    ]
+   },
+   "tw": {
+    "summary": "三人驚訝前一天推特趨勢上PLAVE竟能和火星人布魯諾競爭，還跟著唱起他的歌",
+    "keywords": [
+     "推特趨勢",
+     "火星人布魯諾"
+    ],
+    "queries": [
+     "諾亞 推特趨勢",
+     "諾亞 火星人布魯諾"
     ]
    }
   },

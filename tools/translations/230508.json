@@ -44,209 +44,297 @@
   },
   {
    "start": 319,
-   "ko": "노아와 밤비가 닭 안심을 맛있다며 뜯어 먹는 모습을 묘사한다",
+   "ko": "노아가 방송 전에 챙겨 온 양념치킨맛 닭 안심을 뜯어 먹었다며 밤비가 대단하다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、鶏ささみをおいしそうにかじる姿を描写",
+    "summary": "ノアが配信前に持参したヤンニョムチキン味の鶏ささみを食べていたと、バンビが感心する",
     "keywords": [
      "鶏ささみ",
-     "かじる",
-     "自宅訪問"
+     "ヤンニョムチキン味"
     ],
     "queries": [
-     "ノア 鶏ささみ かじる",
-     "ノア 鶏ささみ 自宅訪問"
+     "ノア 鶏ささみ",
+     "ノア ヤンニョムチキン味"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby describe biting into delicious chicken tenderloin",
+    "summary": "Bamby is impressed that Noah showed up with yangnyeom chicken–flavored tenderloin and ate it before the stream",
     "keywords": [
-     "biting into",
      "chicken tenderloin",
-     "home visit"
+     "yangnyeom flavor"
     ],
     "queries": [
-     "Noah biting into chicken tenderloin",
-     "Noah biting into home visit"
+     "Noah chicken tenderloin",
+     "Noah yangnyeom flavor"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比形容津津有味地啃雞柳的樣子",
+    "summary": "諾亞開播前吃了自己帶來的韓式辣醬炸雞口味雞里肌，斑比直說佩服",
     "keywords": [
-     "啃",
-     "雞柳",
-     "到家裡作客"
+     "雞里肌",
+     "辣醬炸雞口味"
     ],
     "queries": [
-     "諾亞 啃 雞柳",
-     "諾亞 啃 到家裡作客"
+     "諾亞 雞里肌",
+     "諾亞 辣醬炸雞口味"
     ]
    }
   },
   {
    "start": 388,
-   "ko": "노아와 밤비가 하체 운동 다음 날 다리에 알이 배는 고통을 호소한다",
+   "ko": "다리가 너무 얇다는 팬들 말이 듣기 싫어 종아리 운동을 시작한 노아가 다음 날이면 알이 배 죽겠다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、脚トレ翌日の筋肉痛を訴える",
+    "summary": "脚が細すぎると言われたくなくてふくらはぎの運動を始めたノアが、翌日は筋肉痛で死にそうだと言う",
     "keywords": [
-     "脚トレ",
-     "筋肉痛",
-     "自宅訪問",
-     "ジム"
+     "ふくらはぎ",
+     "筋肉痛"
     ],
     "queries": [
-     "ノア 脚トレ 筋肉痛",
-     "ノア 脚トレ 自宅訪問"
+     "ノア ふくらはぎ",
+     "ノア 筋肉痛"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby complain of sore legs after leg day",
+    "summary": "Tired of hearing his legs are too thin, Noah started training his calves and says the soreness the next day is killing him",
     "keywords": [
-     "sore legs",
-     "leg day",
-     "home visit",
-     "gym"
+     "calf workout",
+     "sore muscles"
     ],
     "queries": [
-     "Noah sore legs leg day",
-     "Noah sore legs home visit"
+     "Noah calf workout",
+     "Noah sore muscles"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比抱怨練腿隔天的肌肉痠痛",
+    "summary": "諾亞不想再被粉絲說腿太細，開始練小腿，結果隔天痠痛到快死掉",
     "keywords": [
-     "練腿",
-     "肌肉痠痛",
-     "到家裡作客",
+     "練小腿",
+     "肌肉痠痛"
+    ],
+    "queries": [
+     "諾亞 練小腿",
+     "諾亞 肌肉痠痛"
+    ]
+   }
+  },
+  {
+   "start": 500,
+   "ko": "끈나시를 입고 머리를 묶고 싶다는 노아가 밤비에게도 입히겠다고 하자 밤비가 헬스장에서 그러는 분들 별로라고 한다",
+   "ja": {
+    "summary": "タンクトップに結んだ髪で登場したいノアがバンビにも着せると言うと、バンビがジムでそういう人は苦手だと言う",
+    "keywords": [
+     "タンクトップ",
+     "ジム"
+    ],
+    "queries": [
+     "ノア タンクトップ",
+     "ノア ジム"
+    ]
+   },
+   "en": {
+    "summary": "Noah dreams of wearing a skinny tank top with his hair tied back and wants Bamby in one too, but Bamby isn’t a fan of gym guys like that",
+    "keywords": [
+     "tank top",
+     "gym"
+    ],
+    "queries": [
+     "Noah tank top",
+     "Noah gym"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞想穿細肩背心、綁起頭髮，還要斑比一起穿，斑比說不喜歡健身房裡那種人",
+    "keywords": [
+     "細肩背心",
      "健身房"
     ],
     "queries": [
-     "諾亞 練腿 肌肉痠痛",
-     "諾亞 練腿 到家裡作客"
+     "諾亞 細肩背心",
+     "諾亞 健身房"
     ]
    }
   },
   {
    "start": 556,
-   "ko": "노아와 밤비가 방송할 때와 평소가 다르다고 해명한다",
+   "ko": "노아가 끈나시는 팬들에게 보여 주는 직업이라 방송에서만 입겠다는 것이지 평소에는 절대 안 입는다고 해명한다",
    "ja": {
-    "summary": "ノアとバンビ、配信中と普段では違うと説明",
+    "summary": "ノアが、タンクトップは見せる仕事だから配信で着るだけで、普段は絶対に着ないと弁明する",
     "keywords": [
-     "配信中",
-     "普段",
-     "自宅訪問",
-     "プライベートと配信の違い",
-     "普段の姿"
+     "タンクトップ",
+     "弁明"
     ],
     "queries": [
-     "ノア 配信中 普段",
-     "ノア 配信中 自宅訪問"
+     "ノア タンクトップ",
+     "ノア 弁明"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby explain how they differ on stream and off camera",
+    "summary": "Noah insists the tank top is strictly for the cameras because showing off is his job, and he’d never wear one in daily life",
     "keywords": [
-     "home visit",
-     "off-camera personality",
-     "on-camera persona"
+     "tank top",
+     "excuse"
     ],
     "queries": [
-     "Noah home visit off-camera personality",
-     "Noah home visit on-camera persona"
+     "Noah tank top",
+     "Noah excuse"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比解釋直播時與私下不同",
+    "summary": "諾亞辯稱細肩背心只是因為職業需要才在直播穿，平常絕對不穿",
     "keywords": [
-     "直播時",
-     "私下",
-     "到家裡作客",
-     "私下個性",
-     "鏡頭前後差異"
+     "細肩背心",
+     "辯解"
     ],
     "queries": [
-     "諾亞 直播時 私下",
-     "諾亞 直播時 到家裡作客"
+     "諾亞 細肩背心",
+     "諾亞 辯解"
+    ]
+   }
+  },
+  {
+   "start": 608,
+   "ko": "멤버별 한복을 고르던 노아가 자기는 왕이 입는 옷이라며 곤룡포를 권룡포, 공룡포로 헷갈려 부른다",
+   "ja": {
+    "summary": "メンバーの韓服を選んでいたノアが、自分は王の衣装だと言いながら「コンリョンポ（袞龍袍）」の名前を何度も間違える",
+    "keywords": [
+     "韓服",
+     "王の衣装"
+    ],
+    "queries": [
+     "ノア 韓服",
+     "ノア 王の衣装"
+    ]
+   },
+   "en": {
+    "summary": "Picking hanbok for each member, Noah claims the king’s robe for himself but can’t get its name right",
+    "keywords": [
+     "hanbok",
+     "king’s robe"
+    ],
+    "queries": [
+     "Noah hanbok",
+     "Noah king’s robe"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞幫成員挑韓服，說自己適合國王的袞龍袍，卻一直叫錯名字",
+    "keywords": [
+     "韓服",
+     "袞龍袍"
+    ],
+    "queries": [
+     "諾亞 韓服",
+     "諾亞 袞龍袍"
     ]
    }
   },
   {
    "start": 740,
-   "ko": "노아와 밤비가 팬들이 회식 때 있었던 일을 알려 달라고 하자 입을 다문다",
+   "ko": "회식 얘기는 안 하겠다던 노아가 술찌 밤비가 잠깐 잠들었고 고기를 먹기 전에 갑자기 운동까지 했다고 폭로한다",
    "ja": {
-    "summary": "ノアとバンビ、会食の出来事を聞かれて口を閉ざす",
+    "summary": "打ち上げの話はしないと言っていたノアが、お酒に弱いバンビが寝てしまい、肉の前に急に筋トレまでしたと暴露する",
     "keywords": [
-     "会食",
-     "口を閉ざす",
-     "自宅訪問"
+     "打ち上げ",
+     "お酒に弱い"
     ],
     "queries": [
-     "ノア 会食 口を閉ざす",
-     "ノア 会食 自宅訪問"
+     "ノア 打ち上げ",
+     "ノア お酒に弱い"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby stay tight-lipped when asked about the group dinner",
+    "summary": "Noah vows to say nothing about the dinner, then reveals lightweight Bamby dozed off and even worked out before the beef",
     "keywords": [
-     "tight-lipped",
-     "group dinner",
-     "home visit"
+     "party",
+     "lightweight"
     ],
     "queries": [
-     "Noah tight-lipped group dinner",
-     "Noah tight-lipped home visit"
+     "Noah party",
+     "Noah lightweight"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比被問到聚餐的事便閉口不談",
+    "summary": "諾亞說不講聚餐的事，卻爆料酒量差的斑比睡著了，吃肉前還突然開始運動",
     "keywords": [
      "聚餐",
-     "閉口不談",
-     "到家裡作客"
+     "酒量差"
     ],
     "queries": [
-     "諾亞 聚餐 閉口不談",
-     "諾亞 聚餐 到家裡作客"
+     "諾亞 聚餐",
+     "諾亞 酒量差"
     ]
    }
   },
   {
    "start": 858,
-   "ko": "노아와 밤비가 비 때문에 아무도 안 가서 오히려 놀이기구를 탈 수 있었던 날을 떠올린다",
+   "ko": "어린이날 놀이공원에 가고 싶었던 노아가 비가 와서 텅 비었다는 걸 뒤늦게 알고 눈치 게임에서 졌다고 아쉬워한다",
    "ja": {
-    "summary": "ノアとバンビ、雨で人が少なくアトラクションに乗れた日を思い出す",
+    "summary": "こどもの日に遊園地へ行きたかったノアが、雨でガラガラだったと後から知り、読み合いに負けたと悔しがる",
     "keywords": [
-     "雨",
-     "アトラクション",
+     "こどもの日",
      "遊園地"
     ],
     "queries": [
-     "ノア 雨 アトラクション",
-     "ノア 雨 遊園地"
+     "ノア こどもの日",
+     "ノア 遊園地"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby recall rain clearing the crowds so they could enjoy the rides",
+    "summary": "Noah wanted to hit the amusement park on Children’s Day and regrets losing the guessing game: it rained and the place was empty",
     "keywords": [
-     "rain",
-     "rides",
-     "amusement park",
-     "park rides"
+     "Children’s Day",
+     "amusement park"
     ],
     "queries": [
-     "Noah rain rides",
-     "Noah rain amusement park"
+     "Noah Children’s Day",
+     "Noah amusement park"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比回想因為下雨沒什麼人，反而能玩遊樂設施",
+    "summary": "諾亞兒童節想去遊樂園，事後才知道因為下雨空蕩蕩的，懊惱自己賭輸了",
     "keywords": [
-     "下雨",
-     "遊樂設施",
+     "兒童節",
      "遊樂園"
     ],
     "queries": [
-     "諾亞 下雨 遊樂設施",
-     "諾亞 下雨 遊樂園"
+     "諾亞 兒童節",
+     "諾亞 遊樂園"
+    ]
+   }
+  },
+  {
+   "start": 920,
+   "ko": "밤비가 서울랜드를 처음 들어 본다고 하자 충격받은 노아가 하루 종일 춤만 췄냐고 한다",
+   "ja": {
+    "summary": "バンビがソウルランドを初めて聞いたと言い、衝撃を受けたノアが一日中ダンスだけしていたのかと言う",
+    "keywords": [
+     "ソウルランド",
+     "遊園地"
+    ],
+    "queries": [
+     "バンビ ソウルランド",
+     "バンビ 遊園地"
+    ]
+   },
+   "en": {
+    "summary": "Bamby has never heard of Seoul Land, and a shocked Noah asks if he spent his whole life dancing",
+    "keywords": [
+     "Seoul Land",
+     "amusement park"
+    ],
+    "queries": [
+     "Bamby Seoul Land",
+     "Bamby amusement park"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說第一次聽到首爾樂園，諾亞大受衝擊，問他是不是整天只顧著跳舞",
+    "keywords": [
+     "首爾樂園",
+     "遊樂園"
+    ],
+    "queries": [
+     "斑比 首爾樂園",
+     "斑比 遊樂園"
     ]
    }
   },
@@ -295,201 +383,297 @@
   },
   {
    "start": 1121,
-   "ko": "노아와 밤비가 스마트폰 뒤에 붙여 헬스장에서 쓸 수 있는 물건을 소개한다",
+   "ko": "운동하느라 방송을 못 봤다는 팬에게 노아가 헬스장에 붙이는 스마트폰 거치대가 있으니 그건 핑계라고 한다",
    "ja": {
-    "summary": "ノアとバンビ、スマホの背面に付けてジムで使える品を紹介",
+    "summary": "運動していて配信を見られなかったと言うファンに、ノアがジムで貼れるスマホホルダーがあるからそれは言い訳だと言う",
     "keywords": [
-     "スマホ",
-     "ジム",
-     "筋トレ用品"
+     "言い訳",
+     "ジム"
     ],
     "queries": [
-     "ノア スマホ ジム",
-     "ノア スマホ 筋トレ用品"
+     "ノア 言い訳",
+     "ノア ジム"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby introduce a gym accessory that attaches to a smartphone",
+    "summary": "To a fan who says workouts got in the way of the stream, Noah says that’s an excuse, since phones can be stuck up at the gym",
     "keywords": [
-     "gym",
-     "smartphone",
-     "gym accessories"
+     "excuse",
+     "gym"
     ],
     "queries": [
-     "Noah gym smartphone",
-     "Noah gym accessories smartphone"
+     "Noah excuse",
+     "Noah gym"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比介紹可以貼在手機背面、在健身房使用的物品",
+    "summary": "對於說因為運動沒看直播的粉絲，諾亞說有能貼在健身房的手機架，那是藉口",
     "keywords": [
-     "手機背面",
-     "健身房",
-     "健身用品"
+     "藉口",
+     "健身房"
     ],
     "queries": [
-     "諾亞 手機背面 健身房",
-     "諾亞 手機背面 健身用品"
+     "諾亞 藉口",
+     "諾亞 健身房"
+    ]
+   }
+  },
+  {
+   "start": 1222,
+   "ko": "에버랜드의 옛 이름이 자연농원이었다는 댓글에 밤비가 국민학교 시절 얘기라며 당신 몇 살이냐고 묻는다",
+   "ja": {
+    "summary": "エバーランドの昔の名前は「自然農園」だったというコメントに、バンビがあなた何歳ですかと聞く",
+    "keywords": [
+     "エバーランド",
+     "年齢"
+    ],
+    "queries": [
+     "バンビ エバーランド",
+     "バンビ 年齢"
+    ]
+   },
+   "en": {
+    "summary": "A comment says Everland used to be called Jayeon Nongwon, and Bamby asks, “Just how old are you?”",
+    "keywords": [
+     "Everland",
+     "age"
+    ],
+    "queries": [
+     "Bamby Everland",
+     "Bamby age"
+    ]
+   },
+   "tw": {
+    "summary": "留言說愛寶樂園以前叫自然農園，斑比問「你到底幾歲」",
+    "keywords": [
+     "愛寶樂園",
+     "年紀"
+    ],
+    "queries": [
+     "斑比 愛寶樂園",
+     "斑比 年紀"
     ]
    }
   },
   {
    "start": 1307,
-   "ko": "노아와 밤비가 열차가 지나는 놀이공원에 가고 싶다고 한다",
+   "ko": "밤비가 에버랜드 튤립밭은 가 봤고 이제 유니버설 스튜디오에 가고 싶다고 하자 노아는 이미 가 봤다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、列車が通る遊園地に行きたい",
+    "summary": "バンビがエバーランドのチューリップ畑は行ったから次はユニバーサル・スタジオに行きたいと言い、ノアはもう行ったと言う",
     "keywords": [
-     "列車",
-     "遊園地",
-     "アトラクション"
+     "ユニバーサル・スタジオ",
+     "チューリップ"
     ],
     "queries": [
-     "ノア 列車 遊園地",
-     "ノア 列車 アトラクション"
+     "バンビ ユニバーサル・スタジオ",
+     "バンビ チューリップ"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby want to visit an amusement park with a train",
+    "summary": "Bamby has seen Everland’s tulip fields and wants to go to Universal Studios next, and Noah says he’s already been",
     "keywords": [
-     "amusement park",
-     "train",
-     "park rides"
+     "Universal Studios",
+     "tulips"
     ],
     "queries": [
-     "Noah amusement park train",
-     "Noah amusement park park rides"
+     "Bamby Universal Studios",
+     "Bamby tulips"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比想去有列車經過的遊樂園",
+    "summary": "斑比說去過愛寶樂園的鬱金香園，接下來想去環球影城，諾亞說他已經去過",
     "keywords": [
-     "列車",
-     "遊樂園",
-     "遊樂設施"
+     "環球影城",
+     "鬱金香"
     ],
     "queries": [
-     "諾亞 列車 遊樂園",
-     "諾亞 列車 遊樂設施"
+     "斑比 環球影城",
+     "斑比 鬱金香"
     ]
    }
   },
   {
    "start": 1407,
-   "ko": "노아와 밤비가 한 번 타고 나니 다른 롤러코스터는 무섭지 않았다는 경험을 나눈다",
+   "ko": "노아가 일본 후지큐 하이랜드에서 안쪽으로 꺾여 떨어지는 롤러코스터를 타고 나니 다른 건 하나도 안 무섭다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、一度乗ったら他のジェットコースターが怖くないと話す",
+    "summary": "ノアが、日本の富士急ハイランドで内側にえぐれて落ちるコースターに乗ってからは、他が怖くなくなったと言う",
     "keywords": [
-     "ジェットコースター",
-     "怖くない",
-     "遊園地",
-     "アトラクション"
+     "富士急ハイランド",
+     "コースター"
     ],
     "queries": [
-     "ノア ジェットコースター 怖くない",
-     "ノア ジェットコースター 遊園地"
+     "ノア 富士急ハイランド",
+     "ノア コースター"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby recall no longer fearing other roller coasters after one ride",
+    "summary": "After riding a beyond-vertical coaster at Japan’s Fuji-Q Highland, Noah says no other roller coaster scares him",
     "keywords": [
-     "roller coasters",
-     "one ride",
-     "amusement park",
-     "park rides"
+     "Fuji-Q Highland",
+     "roller coaster"
     ],
     "queries": [
-     "Noah roller coasters one ride",
-     "Noah roller coasters amusement park"
+     "Noah Fuji-Q Highland",
+     "Noah roller coaster"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比說搭過一次後其他雲霄飛車就不怕了",
+    "summary": "諾亞說在日本富士急樂園坐過向內傾斜墜落的雲霄飛車後，其他的都不可怕了",
     "keywords": [
-     "雲霄飛車",
-     "不怕",
-     "遊樂園",
-     "遊樂設施"
+     "富士急樂園",
+     "雲霄飛車"
     ],
     "queries": [
-     "諾亞 雲霄飛車 不怕",
-     "諾亞 雲霄飛車 遊樂園"
+     "諾亞 富士急樂園",
+     "諾亞 雲霄飛車"
     ]
    }
   },
   {
    "start": 1521,
-   "ko": "하민이 릴레이 댄스에서 성격이 드러난 대목을 형들이 실수로 꼽는다",
+   "ko": "릴레이 댄스 끝에서 밤비가 사과하러 다가갔는데 하민이 어깨로 밀쳤다며 노아와 밤비가 성격이 나왔다고 놀린다",
    "ja": {
-    "summary": "ノアとバンビ、リレーダンスでハミンの性格が出た場面をミスとして挙げる",
+    "summary": "リレーダンスの最後、謝ろうと近づいたバンビをハミンが肩で突き飛ばし、ノアとバンビが本性が出たとからかう",
     "keywords": [
      "リレーダンス",
-     "性格",
-     "ダンス映像"
+     "肩ドン"
     ],
     "queries": [
-     "ノア リレーダンス 性格",
-     "ノア リレーダンス ダンス映像"
+     "バンビ リレーダンス",
+     "バンビ 肩ドン"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby point to Hamin’s personality showing through a relay dance mistake",
+    "summary": "At the end of the relay dance Bamby went over to apologize and Hamin shouldered him away, and they tease that his true nature came out",
     "keywords": [
-     "personality",
      "relay dance",
-     "dance footage"
+     "shoulder bump"
     ],
     "queries": [
-     "Noah personality relay dance",
-     "Noah personality dance footage"
+     "Bamby relay dance",
+     "Bamby shoulder bump"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比把河玟接力舞蹈中展現個性的地方說成失誤",
+    "summary": "接力舞最後斑比想過去道歉，卻被河玟用肩膀撞開，諾亞和斑比笑說他本性露出來了",
     "keywords": [
-     "接力舞蹈",
-     "個性",
-     "舞蹈影片"
+     "接力舞",
+     "撞肩"
     ],
     "queries": [
-     "諾亞 接力舞蹈 個性",
-     "諾亞 接力舞蹈 舞蹈影片"
+     "斑比 接力舞",
+     "斑比 撞肩"
+    ]
+   }
+  },
+  {
+   "start": 1558,
+   "ko": "어깨빵 얘기를 하자마자 하민에게 전화가 와 우리를 감시하냐고 하고, 하민은 가만히 서 있었을 뿐이라고 억울해한다",
+   "ja": {
+    "summary": "肩ドンの話をした途端ハミンから電話が来て、監視しているのかと言われ、ハミンは立っていただけだと訴える",
+    "keywords": [
+     "電話",
+     "肩ドン"
+    ],
+    "queries": [
+     "ノア 電話",
+     "ノア 肩ドン"
+    ]
+   },
+   "en": {
+    "summary": "The moment they bring up the shoulder bump Hamin calls, they accuse him of spying, and he protests he was just standing there",
+    "keywords": [
+     "phone call",
+     "shoulder bump"
+    ],
+    "queries": [
+     "Noah phone call",
+     "Noah shoulder bump"
+    ]
+   },
+   "tw": {
+    "summary": "一聊到撞肩河玟就打來，被問是不是在監視，他喊冤說自己只是站著",
+    "keywords": [
+     "電話",
+     "撞肩"
+    ],
+    "queries": [
+     "諾亞 電話",
+     "諾亞 撞肩"
     ]
    }
   },
   {
    "start": 1657,
-   "ko": "하민이 어깨에 감정을 담으려 한다며 형들이 장난친다",
+   "ko": "하민에게 너 발만 안 쓰면 내가 이긴다고 큰소리치는 밤비를 보고 노아가 봉구 어깨 부러진다고 말린다",
    "ja": {
-    "summary": "ノアとバンビ、ハミンが肩に感情を込めようとしているとからかう",
+    "summary": "ハミンに足さえ使わなければ俺が勝つと豪語するバンビを、ノアがボングの肩が折れると止める",
     "keywords": [
-     "肩",
-     "感情"
+     "肩ドン",
+     "強がり"
     ],
     "queries": [
-     "ノア 肩 感情",
-     "ノア 肩"
+     "バンビ 肩ドン",
+     "バンビ 強がり"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby tease Hamin for putting emotion into his shoulders",
+    "summary": "Bamby boasts that he’d beat Hamin as long as he doesn’t use his feet, and Noah warns that Bonggu’s shoulder will break",
     "keywords": [
-     "emotion",
-     "shoulders"
+     "shoulder bump",
+     "bluffing"
     ],
     "queries": [
-     "Noah emotion shoulders",
-     "Noah emotion"
+     "Bamby shoulder bump",
+     "Bamby bluffing"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比調侃河玟想用肩膀傳達情感",
+    "summary": "斑比嗆河玟只要不用腳自己就會贏，諾亞勸說Bonggu的肩膀會斷掉",
     "keywords": [
-     "肩膀",
-     "情感"
+     "撞肩",
+     "逞強"
     ],
     "queries": [
-     "諾亞 肩膀 情感",
-     "諾亞 肩膀"
+     "斑比 撞肩",
+     "斑比 逞強"
+    ]
+   }
+  },
+  {
+   "start": 1696,
+   "ko": "은호가 작업하던 하민에게 파스타를 해 줬다고 하자 노아가 왜 자기는 짜파게티만 해 줬냐고 서운해한다",
+   "ja": {
+    "summary": "ウノが作業中のハミンにパスタを作ったと聞き、ノアがなぜ自分にはチャパゲティだけだったのかとすねる",
+    "keywords": [
+     "パスタ",
+     "チャパゲティ"
+    ],
+    "queries": [
+     "ノア パスタ",
+     "ノア チャパゲティ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he cooked pasta for Hamin while they were working, and Noah sulks that all he ever got was Chapagetti",
+    "keywords": [
+     "pasta",
+     "Chapagetti"
+    ],
+    "queries": [
+     "Noah pasta",
+     "Noah Chapagetti"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說做了義大利麵給河玟吃，諾亞委屈地問為什麼自己只有炸醬泡麵",
+    "keywords": [
+     "義大利麵",
+     "炸醬泡麵"
+    ],
+    "queries": [
+     "諾亞 義大利麵",
+     "諾亞 炸醬泡麵"
     ]
    }
   },
@@ -534,42 +718,76 @@
    }
   },
   {
-   "start": 1899,
-   "ko": "노아와 밤비가 뉴질랜드 수도를 아는 게 똑똑한 기준이냐고 묻는다",
+   "start": 1824,
+   "ko": "서울랜드 위치를 묻는 전화에서 은호가 대답하자 노아가 컴퓨터 타자 소리가 들렸다며 방금 검색한 거 아니냐고 한다",
    "ja": {
-    "summary": "ノアとバンビ、ニュージーランドの首都を知っていれば賢いのかと問う",
+    "summary": "ソウルランドの場所を電話で聞かれたウノが答えると、ノアがタイピング音が聞こえた、今検索しただろうと言う",
     "keywords": [
-     "ニュージーランド",
-     "首都",
-     "地理クイズ"
+     "ソウルランド",
+     "検索"
     ],
     "queries": [
-     "ノア ニュージーランド 首都",
-     "ノア ニュージーランド"
+     "ノア ソウルランド",
+     "ノア 検索"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby ask if knowing New Zealand’s capital makes someone smart",
+    "summary": "Quizzed over the phone on where Seoul Land is, Eunho answers, and Noah says he just heard him typing to look it up",
     "keywords": [
-     "New Zealand",
-     "capital",
-     "geography question"
+     "Seoul Land",
+     "looking it up"
     ],
     "queries": [
-     "Noah New Zealand capital",
-     "Noah New Zealand"
+     "Noah Seoul Land",
+     "Noah looking it up"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比問知道紐西蘭首都就算聰明嗎",
+    "summary": "電話裡問首爾樂園在哪，銀虎答完，諾亞說聽到打字聲，懷疑他剛查的",
     "keywords": [
-     "紐西蘭",
-     "首都",
-     "地理題"
+     "首爾樂園",
+     "搜尋"
     ],
     "queries": [
-     "諾亞 紐西蘭 首都",
-     "諾亞 紐西蘭"
+     "諾亞 首爾樂園",
+     "諾亞 搜尋"
+    ]
+   }
+  },
+  {
+   "start": 1899,
+   "ko": "뉴질랜드 수도를 묻는 말에 웰링턴이라고 답한 노아가 잠시 헷갈려하다 그걸 왜 알아야 하냐며 서울만 알면 된다고 한다",
+   "ja": {
+    "summary": "ニュージーランドの首都を聞かれウェリントンと答えたノアが迷い出し、なぜ知る必要があるのか、ソウルだけでいいと言う",
+    "keywords": [
+     "ニュージーランド",
+     "首都"
+    ],
+    "queries": [
+     "ノア ニュージーランド",
+     "ノア 首都"
+    ]
+   },
+   "en": {
+    "summary": "Asked for New Zealand’s capital, Noah says Wellington, second-guesses himself, then decides knowing Seoul is enough",
+    "keywords": [
+     "New Zealand",
+     "capital"
+    ],
+    "queries": [
+     "Noah New Zealand",
+     "Noah capital"
+    ]
+   },
+   "tw": {
+    "summary": "被問紐西蘭首都，諾亞答威靈頓後又猶豫起來，最後說知道首爾就夠了",
+    "keywords": [
+     "紐西蘭",
+     "首都"
+    ],
+    "queries": [
+     "諾亞 紐西蘭",
+     "諾亞 首都"
     ]
    }
   },
@@ -655,9 +873,9 @@
   },
   {
    "start": 2251,
-   "ko": "노아와 밤비가 어깨에 부딪혀 날아가는 순간을 중계한다",
+   "ko": "노아가 릴레이 댄스에서 밤비가 하민의 어깨에 부딪혀 날아가기 직전이라고 중계하자 밤비는 날아가지는 않았다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、肩にぶつかり吹っ飛ぶ瞬間を実況",
+    "summary": "ノアがリレーダンスでバンビがハミンの肩にぶつかり吹っ飛ぶ直前だと実況し、バンビは吹っ飛んではいないと言う",
     "keywords": [
      "肩",
      "吹っ飛ぶ"
@@ -668,7 +886,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Bamby commentate the moment a shoulder collision sends someone flying",
+    "summary": "Noah narrates Bamby about to be sent flying by Hamin’s shoulder in the relay dance, and Bamby insists he never actually flew",
     "keywords": [
      "shoulder collision",
      "flying"
@@ -679,7 +897,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比轉播撞到肩膀後飛出去的瞬間",
+    "summary": "諾亞轉播接力舞中斑比快被河玟肩膀撞飛的瞬間，斑比堅稱沒有飛出去",
     "keywords": [
      "肩膀",
      "飛出去"
@@ -692,75 +910,112 @@
   },
   {
    "start": 2392,
-   "ko": "노아와 밤비가 안무 영상을 보며 안쪽으로 들어오기 싫었던 것 같다고 놀린다",
+   "ko": "안무 영상을 보던 밤비가 은호에게 안쪽으로 들어오라고 2천 번, 3천 번 얘기했는데 정말 들어오기 싫었나 보다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、振付映像を見て内側に入りたくなかったのだとからかう",
+    "summary": "振付動画を見ながらバンビが、ウノに内側へ入れと2千回、3千回言ったのに、本当に嫌だったみたいだと言う",
     "keywords": [
-     "振付映像",
-     "内側"
+     "振付動画",
+     "立ち位置"
     ],
     "queries": [
-     "ノア 振付映像 内側",
-     "ノア 振付映像"
+     "バンビ 振付動画",
+     "バンビ 立ち位置"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby tease that someone avoided going inside in the choreography footage",
+    "summary": "Watching the choreography video, Bamby says he told Eunho two or three thousand times to move in, so he must really not want to",
     "keywords": [
-     "inside",
-     "choreography footage"
+     "choreography video",
+     "positions"
     ],
     "queries": [
-     "Noah inside choreography footage",
-     "Noah inside"
+     "Bamby choreography video",
+     "Bamby positions"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比看編舞影片調侃似乎不想往內側走",
+    "summary": "斑比看著編舞影片說，叫銀虎往內站講了兩三千遍，看來他是真的很不想進來",
     "keywords": [
      "編舞影片",
-     "內側"
+     "站位"
     ],
     "queries": [
-     "諾亞 編舞影片 內側",
-     "諾亞 編舞影片"
+     "斑比 編舞影片",
+     "斑比 站位"
+    ]
+   }
+  },
+  {
+   "start": 2415,
+   "ko": "노아가 은호는 노래, 랩, 작곡까지 다 잘하는데 춤만 아쉽다고 하자 밤비가 춤까지 잘했으면 여기 있으면 안 된다고 한다",
+   "ja": {
+    "summary": "ノアがウノは歌もラップも作曲もできるのにダンスだけ惜しいと言うと、バンビがダンスまでできたらここにいないと言う",
+    "keywords": [
+     "ウノ",
+     "ダンス"
+    ],
+    "queries": [
+     "ノア ウノ",
+     "ノア ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Eunho can sing, rap and compose but dancing is his weak spot, and Bamby says with that too he wouldn’t even be here",
+    "keywords": [
+     "Eunho",
+     "dancing"
+    ],
+    "queries": [
+     "Noah Eunho",
+     "Noah dancing"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說銀虎唱歌、rap、作曲樣樣行，只有跳舞可惜，斑比說連舞都行就不會在這了",
+    "keywords": [
+     "銀虎",
+     "跳舞"
+    ],
+    "queries": [
+     "諾亞 銀虎",
+     "諾亞 跳舞"
     ]
    }
   },
   {
    "start": 2644,
-   "ko": "노아와 밤비가 영상을 멈춰 두 사람의 자세에 별 차이가 없다고 주장한다",
+   "ko": "안무 영상을 멈춘 노아가 정사각형 대형에서 예준이 너무 들어와 있다며 리더도 사람이니 실수할 수 있다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、映像を一時停止し二人の姿勢は大差ないと主張",
+    "summary": "振付動画を止めたノアが、四角形の隊形でイェジュンが入りすぎだと指摘し、リーダーも人間だからミスすると言う",
     "keywords": [
-     "一時停止",
-     "姿勢"
+     "振付動画",
+     "隊形"
     ],
     "queries": [
-     "ノア 一時停止 姿勢",
-     "ノア 一時停止"
+     "ノア 振付動画",
+     "ノア 隊形"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby pause the footage and insist the two poses are almost identical",
+    "summary": "Pausing the choreography video, Noah points out Yejun is too far in for the square formation, but even a leader is human",
     "keywords": [
-     "pause the footage",
-     "poses"
+     "choreography video",
+     "formation"
     ],
     "queries": [
-     "Noah pause the footage poses",
-     "Noah pause the footage"
+     "Noah choreography video",
+     "Noah formation"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比暫停影片主張兩人的姿勢差不多",
+    "summary": "諾亞暫停編舞影片，指出正方形隊形裡藝俊站得太裡面，說隊長也是人、也會失誤",
     "keywords": [
-     "暫停影片",
-     "姿勢"
+     "編舞影片",
+     "隊形"
     ],
     "queries": [
-     "諾亞 暫停影片 姿勢",
-     "諾亞 暫停影片"
+     "諾亞 編舞影片",
+     "諾亞 隊形"
     ]
    }
   },
@@ -802,6 +1057,43 @@
    }
   },
   {
+   "start": 2735,
+   "ko": "밤비가 안무 영상에서 입은 맨투맨이 무신사 주간 1위가 됐다는 소식에 두 사람이 광고주에게 밤비를 입히라고 홍보한다",
+   "ja": {
+    "summary": "バンビが振付動画で着たスウェットがムシンサ週間1位になったと聞き、2人が広告主にバンビに着せてとアピールする",
+    "keywords": [
+     "ムシンサ",
+     "広告主"
+    ],
+    "queries": [
+     "バンビ ムシンサ",
+     "バンビ 広告主"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s sweatshirt from the choreography video hit No.1 of the week on Musinsa, so they pitch advertisers: dress Bamby",
+    "keywords": [
+     "Musinsa",
+     "advertisers"
+    ],
+    "queries": [
+     "Bamby Musinsa",
+     "Bamby advertisers"
+    ]
+   },
+   "tw": {
+    "summary": "聽說斑比在編舞影片穿的大學T登上Musinsa週排行第一，兩人向廣告主喊話快讓斑比穿",
+    "keywords": [
+     "Musinsa",
+     "廣告主"
+    ],
+    "queries": [
+     "斑比 Musinsa",
+     "斑比 廣告主"
+    ]
+   }
+  },
+  {
    "start": 2869,
    "ko": "노아와 밤비가 용돈만 드렸다는 말에 돈이 최고라고 답한다",
    "ja": {
@@ -838,6 +1130,43 @@
     "queries": [
      "諾亞 零用錢 錢最好",
      "諾亞 零用錢 送禮"
+    ]
+   }
+  },
+  {
+   "start": 2885,
+   "ko": "노아가 윌리엄 대표님 영상 동을 보자고 한 말을 밤비가 똥으로 알아듣고 대표님 똥이냐고 묻는다",
+   "ja": {
+    "summary": "ノアが「ウィリアム代表の動（画）を見よう」と言ったのを、バンビが「うんち」と聞き間違え、代表のですかと聞く",
+    "keywords": [
+     "代表",
+     "聞き間違い"
+    ],
+    "queries": [
+     "バンビ 代表",
+     "バンビ 聞き間違い"
+    ]
+   },
+   "en": {
+    "summary": "Noah wants to watch a fan video for CEO William, Bamby hears “dong” as poop and asks if it’s the CEO’s",
+    "keywords": [
+     "CEO",
+     "misheard"
+    ],
+    "queries": [
+     "Bamby CEO",
+     "Bamby misheard"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說來看William代表的影片，斑比把「動」聽成「便便」，還問是代表的嗎",
+    "keywords": [
+     "代表",
+     "聽錯"
+    ],
+    "queries": [
+     "斑比 代表",
+     "斑比 聽錯"
     ]
    }
   },
@@ -883,81 +1212,75 @@
   },
   {
    "start": 3045,
-   "ko": "노아와 밤비가 자기 말을 이어 붙여 그럴싸하게 만든 편집에 감탄한다",
+   "ko": "노아가 자기 말을 짜깁기해 환승연애 출연자처럼 만든 팬 영상을 보고 진짜 나간 것 같다며 감탄한다",
    "ja": {
-    "summary": "ノアとバンビ、自分の言葉をつなぎ合わせてもっともらしくした編集に感心",
+    "summary": "ノアが、自分の発言をつなぎ合わせて「乗り換え恋愛」の出演者に仕立てたファン動画を見て、本当に出たみたいだと感心する",
     "keywords": [
-     "つなぎ合わせ",
-     "編集",
-     "映像レビュー"
+     "乗り換え恋愛",
+     "ファン動画"
     ],
     "queries": [
-     "ノア つなぎ合わせ 編集",
-     "ノア つなぎ合わせ 映像レビュー"
+     "ノア 乗り換え恋愛",
+     "ノア ファン動画"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby admire the editing that splices words into a convincing statement",
+    "summary": "Noah watches a fan edit splicing his words into the dating show “EXchange” and says it’s as if he’d really been on it",
     "keywords": [
-     "editing",
-     "splices words",
-     "video review"
+     "EXchange",
+     "fan edit"
     ],
     "queries": [
-     "Noah editing splices words",
-     "Noah editing video review"
+     "Noah EXchange",
+     "Noah fan edit"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比讚嘆把自己的話剪接成煞有其事的影片",
+    "summary": "諾亞看了粉絲把他的話剪接成《換乘戀愛》來賓的影片，驚嘆好像真的上過節目",
     "keywords": [
-     "剪接",
-     "影片剪輯",
-     "影片回顧"
+     "換乘戀愛",
+     "粉絲影片"
     ],
     "queries": [
-     "諾亞 剪接 影片剪輯",
-     "諾亞 剪接 影片回顧"
+     "諾亞 換乘戀愛",
+     "諾亞 粉絲影片"
     ]
    }
   },
   {
    "start": 3249,
-   "ko": "예준이 영상에서 말하는 분량이 적어 아쉽다는 반응이 나온다",
+   "ko": "노아와 밤비가 예준의 환승연애 패러디 영상을 보고 말투 때문에 너무 가벼운 사람처럼 보인다고 놀린다",
    "ja": {
-    "summary": "ノアとバンビ、イェジュンの発言シーンが少ないのを残念がる",
+    "summary": "ノアとバンビがイェジュン版の「乗り換え恋愛」パロディを見て、話し方のせいで軽い人に見えるとからかう",
     "keywords": [
-     "発言シーン",
-     "少ない",
-     "映像レビュー"
+     "乗り換え恋愛",
+     "イェジュン"
     ],
     "queries": [
-     "ノア 発言シーン 少ない",
-     "ノア 発言シーン 映像レビュー"
+     "ノア 乗り換え恋愛",
+     "ノア イェジュン"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby regret Yejun’s limited speaking time in the video",
+    "summary": "Noah and Bamby watch Yejun’s “EXchange” parody edit and tease that his way of talking makes him look like a player",
     "keywords": [
-     "limited",
-     "speaking time",
-     "video review"
+     "EXchange",
+     "Yejun"
     ],
     "queries": [
-     "Noah limited speaking time",
-     "Noah limited video review"
+     "Noah EXchange",
+     "Noah Yejun"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比覺得藝俊在影片中說話片段太少很可惜",
+    "summary": "諾亞和斑比看了藝俊版《換乘戀愛》惡搞影片，笑他的語氣看起來太輕浮",
     "keywords": [
-     "說話片段",
-     "太少",
-     "影片回顧"
+     "換乘戀愛",
+     "藝俊"
     ],
     "queries": [
-     "諾亞 說話片段 太少",
-     "諾亞 說話片段 影片回顧"
+     "諾亞 換乘戀愛",
+     "諾亞 藝俊"
     ]
    }
   },
@@ -1082,42 +1405,150 @@
    }
   },
   {
-   "start": 4084,
-   "ko": "노아와 밤비가 바람의 저항을 막을 수 있다며 날개에 비유한다",
+   "start": 3861,
+   "ko": "상의 탈의는 방송 심의에 걸린다는 얘기에 두 개가 보이면 안 되니 한쪽씩 패치를 붙이고 무대에 오르자고 한다",
    "ja": {
-    "summary": "ノアとバンビ、空気抵抗を防げると翼に例える",
+    "summary": "上半身裸は放送審議に引っかかるという話に、2つ見えなければいいから片方ずつパッチを貼って舞台に立とうと言う",
     "keywords": [
-     "空気抵抗",
-     "翼",
-     "衣装案"
+     "放送審議",
+     "パッチ"
     ],
     "queries": [
-     "ノア 空気抵抗 翼",
-     "ノア 空気抵抗 衣装案"
+     "ノア 放送審議",
+     "ノア パッチ"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby compare it to wings that block air resistance",
+    "summary": "Going shirtless would break broadcast rules, so they reason that if only one can show, they’ll each put a patch on one side",
     "keywords": [
-     "wings",
-     "air resistance",
-     "outfit ideas"
+     "broadcast rules",
+     "patch"
     ],
     "queries": [
-     "Noah wings air resistance",
-     "Noah wings outfit ideas"
+     "Noah broadcast rules",
+     "Noah patch"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比比喻成能阻擋空氣阻力的翅膀",
+    "summary": "聊到裸上身會違反播出規範，兩人說只要不露兩邊就好，打算一人貼一邊上台",
     "keywords": [
-     "空氣阻力",
-     "翅膀",
-     "服裝提案"
+     "播出規範",
+     "貼片"
     ],
     "queries": [
-     "諾亞 空氣阻力 翅膀",
-     "諾亞 空氣阻力 服裝提案"
+     "諾亞 播出規範",
+     "諾亞 貼片"
+    ]
+   }
+  },
+  {
+   "start": 3920,
+   "ko": "반바지 교복이 세상에 어디 있냐던 밤비에게 댓글들이 요즘은 생활복이 있다고 알려 준다",
+   "ja": {
+    "summary": "半ズボンの制服なんてあるわけないと言い張るバンビに、コメントが最近は生活服があると教える",
+    "keywords": [
+     "制服",
+     "半ズボン"
+    ],
+    "queries": [
+     "バンビ 制服",
+     "バンビ 半ズボン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby insists no school uniform comes with shorts, until the comments inform him that these days they do",
+    "keywords": [
+     "school uniform",
+     "shorts"
+    ],
+    "queries": [
+     "Bamby school uniform",
+     "Bamby shorts"
+    ]
+   },
+   "tw": {
+    "summary": "斑比堅稱哪有短褲制服，留言告訴他現在真的有生活服",
+    "keywords": [
+     "制服",
+     "短褲"
+    ],
+    "queries": [
+     "斑比 制服",
+     "斑比 短褲"
+    ]
+   }
+  },
+  {
+   "start": 3995,
+   "ko": "록 콘셉트로 변신하자던 노아가 밤비는 키를 맞추게 통나무 위에서 팔을 길게 빼고 춤추라고 한다",
+   "ja": {
+    "summary": "ロック系のコンセプトに挑戦しようと言うノアが、バンビは身長を合わせるため丸太の上で腕を長くして踊れと言う",
+    "keywords": [
+     "コンセプト",
+     "丸太"
+    ],
+    "queries": [
+     "ノア コンセプト",
+     "ノア 丸太"
+    ]
+   },
+   "en": {
+    "summary": "Pitching a rock concept, Noah suggests Bamby dance on top of a log with extra-long arms to even out their heights",
+    "keywords": [
+     "concept",
+     "log"
+    ],
+    "queries": [
+     "Noah concept",
+     "Noah log"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提議走搖滾路線，叫斑比為了配合身高站在木頭上、把手臂拉長來跳舞",
+    "keywords": [
+     "概念",
+     "木頭"
+    ],
+    "queries": [
+     "諾亞 概念",
+     "諾亞 木頭"
+    ]
+   }
+  },
+  {
+   "start": 4084,
+   "ko": "노아가 광배와 대원근을 키우면 날개뼈를 펼쳐 바람을 타고 내려올 수 있다고 하자 밤비가 날다람쥐라고 한다",
+   "ja": {
+    "summary": "ノアが広背筋と大円筋を鍛えれば肩甲骨を広げて風に乗れると言い、バンビがモモンガだと言う",
+    "keywords": [
+     "広背筋",
+     "モモンガ"
+    ],
+    "queries": [
+     "ノア 広背筋",
+     "ノア モモンガ"
+    ]
+   },
+   "en": {
+    "summary": "Noah claims that with big enough lats and teres major he could spread his shoulder blades and glide down, and Bamby calls him a flying squirrel",
+    "keywords": [
+     "lats",
+     "flying squirrel"
+    ],
+    "queries": [
+     "Noah lats",
+     "Noah flying squirrel"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說練大闊背肌和大圓肌就能展開肩胛骨乘風降落，斑比說他是飛鼠",
+    "keywords": [
+     "闊背肌",
+     "飛鼠"
+    ],
+    "queries": [
+     "諾亞 闊背肌",
+     "諾亞 飛鼠"
     ]
    }
   },
@@ -1345,6 +1776,43 @@
    }
   },
   {
+   "start": 5058,
+   "ko": "듀엣곡을 추천받는데 내 귀에 캔디, 트러블 메이커, 잔소리가 올라오자 밤비가 말도 안 된다며 거절한다",
+   "ja": {
+    "summary": "デュエット曲を募ると「私の耳にキャンディ」などの男女デュエットばかり挙がり、バンビがあり得ないと断る",
+    "keywords": [
+     "デュエット",
+     "推薦曲"
+    ],
+    "queries": [
+     "バンビ デュエット",
+     "バンビ 推薦曲"
+    ]
+   },
+   "en": {
+    "summary": "They ask for duet ideas and fans suggest couple songs like “My Ear’s Candy” and “Nagging,” which Bamby flatly refuses",
+    "keywords": [
+     "duet",
+     "song requests"
+    ],
+    "queries": [
+     "Bamby duet",
+     "Bamby song requests"
+    ]
+   },
+   "tw": {
+    "summary": "徵求合唱曲時，粉絲狂推〈My Ear’s Candy〉〈嘮叨〉等男女對唱，斑比直說太離譜",
+    "keywords": [
+     "合唱",
+     "點歌"
+    ],
+    "queries": [
+     "斑比 合唱",
+     "斑比 點歌"
+    ]
+   }
+  },
+  {
    "start": 5168,
    "ko": "노아와 밤비가 방탄소년단의 봄날을 살랑살랑 부르겠다고 예고한다",
    "ja": {
@@ -1415,6 +1883,43 @@
     "queries": [
      "斑比 Spring Day 壽命",
      "斑比 Spring Day"
+    ]
+   }
+  },
+  {
+   "start": 5476,
+   "ko": "아팠던 노아가 약을 보내 준 팬들과 직원, 멤버들의 사랑 덕분에 더 빨리 나았다며 고마워한다",
+   "ja": {
+    "summary": "体調を崩していたノアが、薬を送ってくれたファンや会社の人、メンバーの愛のおかげで早く治ったと感謝する",
+    "keywords": [
+     "感謝",
+     "回復"
+    ],
+    "queries": [
+     "ノア 感謝",
+     "ノア 回復"
+    ]
+   },
+   "en": {
+    "summary": "Noah thanks the fans who sent medicine, the staff and his members, saying all that love helped him recover faster",
+    "keywords": [
+     "gratitude",
+     "recovery"
+    ],
+    "queries": [
+     "Noah gratitude",
+     "Noah recovery"
+    ]
+   },
+   "tw": {
+    "summary": "生病的諾亞感謝送藥的粉絲、工作人員和成員，說因為大家的愛才好得更快",
+    "keywords": [
+     "感謝",
+     "康復"
+    ],
+    "queries": [
+     "諾亞 感謝",
+     "諾亞 康復"
     ]
    }
   },

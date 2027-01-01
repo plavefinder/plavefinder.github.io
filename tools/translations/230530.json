@@ -40,6 +40,80 @@
    }
   },
   {
+   "start": 232,
+   "ko": "늘 얻어먹는 하민이 한 번만 계산하게 해 달라고 하자 예준은 내 사전에 동생이 계산이란 없다고 하고, 하민은 노아는 잘 먹었다 하고 가 버리는 스타일이라고 폭로한다",
+   "ja": {
+    "summary": "いつもおごられるハミンが一度払わせてと言うと、イェジュンは自分の辞書に弟の支払いはないと言い、ハミンはノアはごちそうさまと去るタイプだと暴露する",
+    "keywords": [
+     "おごり",
+     "ノア"
+    ],
+    "queries": [
+     "ハミン おごり",
+     "ハミン ノア"
+    ]
+   },
+   "en": {
+    "summary": "Hamin begs to pay just once, Yejun says there’s no such thing in his dictionary, and Hamin reveals Noah just says “Thanks for the meal” and leaves",
+    "keywords": [
+     "treating",
+     "Noah"
+    ],
+    "queries": [
+     "Hamin treating",
+     "Hamin Noah"
+    ]
+   },
+   "tw": {
+    "summary": "老是被請客的河玟拜託讓他付一次，藝俊說自己的字典裡沒有弟弟付錢這回事，河玟爆料諾亞都說聲吃飽了就走",
+    "keywords": [
+     "請客",
+     "諾亞"
+    ],
+    "queries": [
+     "河玟 請客",
+     "河玟 諾亞"
+    ]
+   }
+  },
+  {
+   "start": 361,
+   "ko": "카톡을 해명하라는 댓글을 보고 예준과 하민이 카엘룸 톡을 줄여서 카톡이라고 부르는 걸 알고 만든 직원에게 보너스를 줘야 한다고 한다",
+   "ja": {
+    "summary": "「カトク」について釈明してというコメントで、2人がCaelumトークの略だと気づき、作った会社の人にボーナスをあげるべきだと言う",
+    "keywords": [
+     "Caelumトーク",
+     "略語"
+    ],
+    "queries": [
+     "イェジュン Caelumトーク",
+     "イェジュン 略語"
+    ]
+   },
+   "en": {
+    "summary": "Asked to explain their “KaTalk,” they realize it’s short for Caelum Talk and say whoever came up with it deserves a bonus",
+    "keywords": [
+     "Caelum Talk",
+     "abbreviation"
+    ],
+    "queries": [
+     "Yejun Caelum Talk",
+     "Yejun abbreviation"
+    ]
+   },
+   "tw": {
+    "summary": "留言要他們解釋「KaTalk」，兩人發現是Caelum Talk的簡稱，說發明的員工該領獎金",
+    "keywords": [
+     "Caelum Talk",
+     "簡稱"
+    ],
+    "queries": [
+     "藝俊 Caelum Talk",
+     "藝俊 簡稱"
+    ]
+   }
+  },
+  {
    "start": 399,
    "ko": "예준과 하민이 방송 직전까지 카엘룸 톡에서 놀다 왔다고 한다",
    "ja": {
@@ -78,9 +152,9 @@
   },
   {
    "start": 591,
-   "ko": "예준과 하민이 전날 카엘룸 톡 때문에 심장이 사라지는 줄 알았다고 한다",
+   "ko": "전날 카엘룸 톡 때문에 심장이 사라지는 줄 알았다는 팬의 말에 예준은 모르는 척하고 하민은 심장이 사라지면 안 된다고 한다",
    "ja": {
-    "summary": "イェジュンとハミン、前日のCaelumトークで心臓が消えるかと思ったと話す",
+    "summary": "前日のCaelumトークで心臓が消えるかと思ったというファンに、イェジュンはとぼけ、ハミンは心臓が消えたらだめだと言う",
     "keywords": [
      "Caelum",
      "心臓が消える"
@@ -91,7 +165,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin say the previous day’s Caelum messages nearly made their hearts disappear",
+    "summary": "A fan says the previous day’s Caelum Talk nearly stopped their heart. Yejun plays innocent, and Hamin says hearts mustn’t disappear",
     "keywords": [
      "Caelum",
      "hearts disappear"
@@ -102,7 +176,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟說昨天Caelum群組讓他們以為心臟要消失",
+    "summary": "粉絲說前一天的Caelum Talk讓人心臟差點消失，藝俊裝傻，河玟說心臟不可以消失",
     "keywords": [
      "Caelum",
      "心臟要消失"
@@ -147,6 +221,43 @@
     "queries": [
      "藝俊 每週排名 連續四週第一",
      "藝俊 每週排名"
+    ]
+   }
+  },
+  {
+   "start": 755,
+   "ko": "유튜브 구독자가 29만 명이라는 말에 하민이 팀이니까 30만이 되면 버튼을 하나 더 달라고 하고, SNS를 전부 합치면 100만 명이라고 우긴다",
+   "ja": {
+    "summary": "YouTube登録者29万人と聞き、ハミンがチームだから30万人で盾をもう一つくれと言い、SNSを全部足せば100万人だと言い張る",
+    "keywords": [
+     "YouTube登録者",
+     "盾"
+    ],
+    "queries": [
+     "ハミン YouTube登録者",
+     "ハミン 盾"
+    ]
+   },
+   "en": {
+    "summary": "With 290,000 YouTube subscribers, Hamin argues a team deserves another Play Button at 300,000 and claims all their accounts add up to a million",
+    "keywords": [
+     "YouTube subscribers",
+     "Play Button"
+    ],
+    "queries": [
+     "Hamin YouTube subscribers",
+     "Hamin Play Button"
+    ]
+   },
+   "tw": {
+    "summary": "聽到YouTube訂閱29萬，河玟說既然是團體，30萬就該再給一個獎牌，還硬說所有社群加起來有100萬人",
+    "keywords": [
+     "YouTube訂閱",
+     "獎牌"
+    ],
+    "queries": [
+     "河玟 YouTube訂閱",
+     "河玟 獎牌"
     ]
    }
   },
@@ -225,6 +336,43 @@
    }
   },
   {
+   "start": 1000,
+   "ko": "1년 뒤 콘서트에 오려고 회사를 그만두겠다는 팬들에게 예준이 인생을 최대한 책임지긴 하겠지만 퇴사는 다시 생각하라고 한다",
+   "ja": {
+    "summary": "1年後のコンサートのために会社を辞めると言うファンに、イェジュンができる限り人生の責任は取るが退職は考え直してと言う",
+    "keywords": [
+     "コンサート",
+     "退職"
+    ],
+    "queries": [
+     "イェジュン コンサート",
+     "イェジュン 退職"
+    ]
+   },
+   "en": {
+    "summary": "Fans vow to quit their jobs for a concert a year away, and Yejun says PLAVE will take as much responsibility as possible, but please reconsider",
+    "keywords": [
+     "concert",
+     "quitting a job"
+    ],
+    "queries": [
+     "Yejun concert",
+     "Yejun quitting a job"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲說為了一年後的演唱會要辭職，藝俊說會盡量為大家的人生負責，但請再考慮一下",
+    "keywords": [
+     "演唱會",
+     "辭職"
+    ],
+    "queries": [
+     "藝俊 演唱會",
+     "藝俊 辭職"
+    ]
+   }
+  },
+  {
    "start": 1187,
    "ko": "예준과 하민이 안경 색이 바뀐 게 아니라 빛에 비쳐서 그렇다고 설명한다",
    "ja": {
@@ -262,84 +410,158 @@
    }
   },
   {
-   "start": 1260,
-   "ko": "예준과 하민이 하루에 아이스크림 5개씩 먹으며 홍보하겠다고 한다",
+   "start": 1229,
+   "ko": "콘서트를 줄인 플레이브콘이 아이스크림 같다는 하민의 말에 두 사람이 하루 5개씩 먹겠다며 광고주에게 영업한다",
    "ja": {
-    "summary": "イェジュンとハミン、PRのため毎日アイスを5個食べると言う",
+    "summary": "コンサートの略「PLAVEコン」がアイスの名前みたいだとハミンが言い、2人が1日5個食べると広告主に売り込む",
     "keywords": [
-     "アイス",
-     "5個"
+     "PLAVEコン",
+     "アイス"
     ],
     "queries": [
-     "イェジュン アイス 5個",
-     "イェジュン アイス"
+     "ハミン PLAVEコン",
+     "ハミン アイス"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin say they will eat five ice creams a day to promote it",
+    "summary": "Hamin says “PLAVE Con” sounds like an ice cream cone, and the two pitch advertisers, promising to eat five a day",
     "keywords": [
-     "five",
-     "ice creams"
+     "PLAVE Con",
+     "ice cream"
     ],
     "queries": [
-     "Yejun five ice creams",
-     "Yejun five"
+     "Hamin PLAVE Con",
+     "Hamin ice cream"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟說會每天吃5支冰淇淋來宣傳",
+    "summary": "河玟說演唱會簡稱「PLAVE Con」像甜筒名稱，兩人便向廣告主推銷，保證一天吃五支",
     "keywords": [
-     "5 支",
+     "PLAVE Con",
      "冰淇淋"
     ],
     "queries": [
-     "藝俊 5 支 冰淇淋",
-     "藝俊 5 支"
+     "河玟 PLAVE Con",
+     "河玟 冰淇淋"
+    ]
+   }
+  },
+  {
+   "start": 1340,
+   "ko": "아이스크림 광고를 노리던 예준과 하민이 즉석에서 배스킨라빈스 31 게임을 하고 진 쪽은 트월킹을 하기로 한다",
+   "ja": {
+    "summary": "アイスの広告を狙う2人がその場でバスキンロビンス31ゲームを始め、負けた方がトゥワークをすることになる",
+    "keywords": [
+     "数字ゲーム",
+     "罰ゲーム"
+    ],
+    "queries": [
+     "イェジュン 数字ゲーム",
+     "イェジュン 罰ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Angling for an ice cream ad, the two start an on-the-spot round of the Baskin-Robbins 31 game, with twerking as the penalty",
+    "keywords": [
+     "number game",
+     "penalty"
+    ],
+    "queries": [
+     "Yejun number game",
+     "Yejun penalty"
+    ]
+   },
+   "tw": {
+    "summary": "想接冰淇淋廣告的兩人當場玩起31冰淇淋數數遊戲，輸的人要跳電臀舞",
+    "keywords": [
+     "數數遊戲",
+     "懲罰"
+    ],
+    "queries": [
+     "藝俊 數數遊戲",
+     "藝俊 懲罰"
+    ]
+   }
+  },
+  {
+   "start": 1410,
+   "ko": "벌칙으로 신나게 엉덩이를 흔들던 예준이 더 하려다 하민에게 옷이 찢어졌다며 저지당한다",
+   "ja": {
+    "summary": "罰ゲームでノリノリでお尻を振っていたイェジュンがさらに続けようとし、ハミンに服が破れたと止められる",
+    "keywords": [
+     "トゥワーク",
+     "服が破れた"
+    ],
+    "queries": [
+     "イェジュン トゥワーク",
+     "イェジュン 服が破れた"
+    ]
+   },
+   "en": {
+    "summary": "Yejun gets so into his penalty dance that Hamin has to stop him because his clothes have torn",
+    "keywords": [
+     "twerking",
+     "torn clothes"
+    ],
+    "queries": [
+     "Yejun twerking",
+     "Yejun torn clothes"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊開心地扭屁股接受懲罰，還想繼續時，被河玟以衣服破了為由制止",
+    "keywords": [
+     "電臀舞",
+     "衣服破了"
+    ],
+    "queries": [
+     "藝俊 電臀舞",
+     "藝俊 衣服破了"
     ]
    }
   },
   {
    "start": 1486,
-   "ko": "예준과 하민이 엉덩이에 따로 자아가 있는 것처럼 말한다",
+   "ko": "예준이 엉덩이에는 예덩이라는 다른 자아가 있어서 이름을 부르면 이유 없이 화를 내니 언급을 자제해 달라고 한다",
    "ja": {
-    "summary": "イェジュンとハミン、お尻に別の自我があるように話す",
+    "summary": "イェジュンが、お尻には「イェドンイ」という別人格がいて、名前を呼ぶと理由なく怒るから触れないでほしいと言う",
     "keywords": [
      "お尻",
-     "自我"
+     "別人格"
     ],
     "queries": [
-     "イェジュン お尻 自我",
-     "イェジュン お尻"
+     "イェジュン お尻",
+     "イェジュン 別人格"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin talk as if their butts have minds of their own",
+    "summary": "Yejun explains that his butt has a separate personality named “Yedeongi” who gets angry for no reason when mentioned",
     "keywords": [
-     "butts",
-     "minds of their own"
+     "butt",
+     "separate personality"
     ],
     "queries": [
-     "Yejun butts minds of their own",
-     "Yejun butts"
+     "Yejun butt",
+     "Yejun separate personality"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟講得像屁股擁有獨立自我",
+    "summary": "藝俊說自己的屁股有另一個人格「Yedeongi」，被提到名字就會無故生氣，請大家別提",
     "keywords": [
      "屁股",
-     "自我"
+     "另一個人格"
     ],
     "queries": [
-     "藝俊 屁股 自我",
-     "藝俊 屁股"
+     "藝俊 屁股",
+     "藝俊 另一個人格"
     ]
    }
   },
   {
    "start": 1565,
-   "ko": "예준과 하민이 귀여워의 초성 ㄱㅇㅇ을 숫자 700으로 쓰는 법을 익힌다",
+   "ko": "하민이 귀여워의 초성 ㄱㅇㅇ을 숫자 700으로 쓴다고 알려 주자 처음 듣는 예준이 007빵 게임으로 이어 간다",
    "ja": {
-    "summary": "イェジュンとハミン、かわいいの韓国語の頭文字を700で表すネットスラングを覚える",
+    "summary": "ハミンが「かわいい」の頭文字を数字の700で書くと教え、初耳のイェジュンが007ゲームに持ち込む",
     "keywords": [
      "700",
      "ネットスラング",
@@ -354,7 +576,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin learn the number slang 700 representing Korean initials for cute",
+    "summary": "Hamin teaches Yejun that “cute” in Korean initials looks like the number 700, and Yejun turns it into the “007 Bang” game",
     "keywords": [
      "number slang",
      "700",
@@ -368,7 +590,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟學會用數字700表示「好可愛」的網路用語",
+    "summary": "河玟告訴藝俊「可愛」的韓文初聲可以寫成數字700，第一次聽到的藝俊接著玩起007遊戲",
     "keywords": [
      "700",
      "網路用語",
@@ -380,6 +602,43 @@
     "queries": [
      "藝俊 700 網路用語",
      "藝俊 700 數字用語"
+    ]
+   }
+  },
+  {
+   "start": 1683,
+   "ko": "700을 귀엽게 말하던 예준에게 하민이 그럼 우리는 멋있게 가자고 해 둘이 온갖 목소리로 700을 외친다",
+   "ja": {
+    "summary": "かわいく「700」と言うイェジュンに、ハミンが自分たちはかっこよくいこうと言い、2人があらゆる声で「700」と言い合う",
+    "keywords": [
+     "700",
+     "流行語"
+    ],
+    "queries": [
+     "イェジュン 700",
+     "イェジュン 流行語"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says “700” cutely, Hamin argues they should make it cool, and they trade it in every voice they can think of",
+    "keywords": [
+     "700",
+     "catchphrase"
+    ],
+    "queries": [
+     "Yejun 700",
+     "Yejun catchphrase"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊可愛地說「700」，河玟說我們要走帥氣路線，兩人便用各種聲音輪流說700",
+    "keywords": [
+     "700",
+     "流行語"
+    ],
+    "queries": [
+     "藝俊 700",
+     "藝俊 流行語"
     ]
    }
   },
@@ -464,6 +723,43 @@
    }
   },
   {
+   "start": 1973,
+   "ko": "도레미쳤다가 도래로 잘못 적힌 댓글을 본 예준이 요즘 도래창이라는 돼지 부위가 유행한다며 뜬금없이 설명한다",
+   "ja": {
+    "summary": "「ドレ」と打ち間違えたコメントを見たイェジュンが、最近はトレチャンという豚の部位が流行っていると唐突に説明する",
+    "keywords": [
+     "豚肉",
+     "誤字"
+    ],
+    "queries": [
+     "イェジュン 豚肉",
+     "イェジュン 誤字"
+    ]
+   },
+   "en": {
+    "summary": "A typo in the comments reminds Yejun of “doraechang,” a trendy pork cut, and he launches into an explanation nobody asked for",
+    "keywords": [
+     "pork cut",
+     "typo"
+    ],
+    "queries": [
+     "Yejun pork cut",
+     "Yejun typo"
+    ]
+   },
+   "tw": {
+    "summary": "看到留言打錯字，藝俊突然介紹起最近流行的豬肉部位「doraechang」",
+    "keywords": [
+     "豬肉部位",
+     "打錯字"
+    ],
+    "queries": [
+     "藝俊 豬肉部位",
+     "藝俊 打錯字"
+    ]
+   }
+  },
+  {
    "start": 2022,
    "ko": "예준과 하민이 착한 사람에게만 보이는 가사지와 펜을 꺼냈다고 농담한다",
    "ja": {
@@ -497,6 +793,43 @@
     "queries": [
      "藝俊 歌詞紙 筆",
      "藝俊 歌詞紙"
+    ]
+   }
+  },
+  {
+   "start": 2059,
+   "ko": "인트로 전화 소리에 맞춰 팬들이 여보세요 하고 각자 하고 싶은 말을 쏟아 내는 응원법을 제안하며 회사 스트레스를 풀라고 한다",
+   "ja": {
+    "summary": "イントロの電話音に合わせてファンが「もしもし」と言い、各自好きなことを叫ぶ応援を提案し、会社のストレスを発散してと言う",
+    "keywords": [
+     "応援法",
+     "もしもし"
+    ],
+    "queries": [
+     "ハミン 応援法",
+     "ハミン もしもし"
+    ]
+   },
+   "en": {
+    "summary": "For the ringing phone intro they pitch a chant where fans yell “Hello?” then whatever they like, a perfect way to vent work stress",
+    "keywords": [
+     "fan chant",
+     "hello"
+    ],
+    "queries": [
+     "Hamin fan chant",
+     "Hamin hello"
+    ]
+   },
+   "tw": {
+    "summary": "配合前奏的電話聲，他們提議粉絲喊「喂」之後各自喊想說的話，順便發洩上班壓力",
+    "keywords": [
+     "應援法",
+     "喂"
+    ],
+    "queries": [
+     "河玟 應援法",
+     "河玟 喂"
     ]
    }
   },
@@ -616,10 +949,47 @@
    }
   },
   {
-   "start": 2827,
-   "ko": "예준이 하민의 목소리가 잘 안 들린다고 지적한다",
+   "start": 2682,
+   "ko": "하민이 자기 파트에는 갱, 스컬 같은 힙합 추임새를 넣자고 시범을 보이자 예준이 너무 세서 방송 불가일 것 같지만 좋다고 한다",
    "ja": {
-    "summary": "イェジュン、ハミンの声が聞こえにくいと指摘",
+    "summary": "ハミンが自分のパートにはヒップホップの合いの手を入れようと手本を見せ、イェジュンが強すぎて放送不可かもしれないが好きだと言う",
+    "keywords": [
+     "応援法",
+     "ヒップホップ"
+    ],
+    "queries": [
+     "ハミン 応援法",
+     "ハミン ヒップホップ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin demonstrates wild hip-hop ad-libs for fans to shout during his part, and Yejun loves it even if it might be unfit for broadcast",
+    "keywords": [
+     "fan chant",
+     "hip-hop"
+    ],
+    "queries": [
+     "Hamin fan chant",
+     "Hamin hip-hop"
+    ]
+   },
+   "tw": {
+    "summary": "河玟示範要粉絲在他的part喊嘻哈風格的墊音，藝俊說太猛了可能不能播，但他喜歡",
+    "keywords": [
+     "應援法",
+     "嘻哈"
+    ],
+    "queries": [
+     "河玟 應援法",
+     "河玟 嘻哈"
+    ]
+   }
+  },
+  {
+   "start": 2827,
+   "ko": "하민의 랩 위로 플레이브를 외치니 목소리가 전혀 안 들리자 하민이 양보하겠다고 하지만 일단 보류한다",
+   "ja": {
+    "summary": "ハミンのラップに重ねて「PLAVE」と叫ぶと声が全く聞こえず、ハミンが譲ると言うが、ひとまず保留になる",
     "keywords": [
      "聞こえにくい",
      "Why?",
@@ -631,7 +1001,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun points out Hamin’s voice is hard to hear",
+    "summary": "Chanting “PLAVE” over Hamin’s rap drowns him out completely. Hamin offers to let it go, but they put the idea on hold",
     "keywords": [
      "voice",
      "hard to hear"
@@ -642,7 +1012,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊指出河玟的聲音聽不清楚",
+    "summary": "在河玟的饒舌段大喊「PLAVE」會完全蓋過他的聲音，河玟說願意讓步，但先保留不決定",
     "keywords": [
      "聽不清楚",
      "Why?",
@@ -651,6 +1021,43 @@
     "queries": [
      "藝俊 聽不清楚 Why?",
      "藝俊 聽不清楚 應援口號"
+    ]
+   }
+  },
+  {
+   "start": 3004,
+   "ko": "왜요 왜요 왜의 마지막 왜만 외톨이라며 요를 붙여 주자는 하민의 말에 예준이 차라리 사투리로 왜유를 외치자고 한다",
+   "ja": {
+    "summary": "「ウェヨ・ウェヨ・ウェ」の最後だけ仲間外れだから「ヨ」を付けようとハミンが言い、イェジュンがいっそ方言で「ウェユ」にしようと言う",
+    "keywords": [
+     "応援法",
+     "方言"
+    ],
+    "queries": [
+     "ハミン 応援法",
+     "ハミン 方言"
+    ]
+   },
+   "en": {
+    "summary": "Hamin feels sorry for the lonely last “wae” in the hook and wants to add a “yo,” so Yejun suggests chanting it in dialect, “waeyu”",
+    "keywords": [
+     "fan chant",
+     "dialect"
+    ],
+    "queries": [
+     "Hamin fan chant",
+     "Hamin dialect"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說副歌最後一個「wae」很孤單，要幫它加上「yo」，藝俊乾脆提議用方言喊「waeyu」",
+    "keywords": [
+     "應援法",
+     "方言"
+    ],
+    "queries": [
+     "河玟 應援法",
+     "河玟 方言"
     ]
    }
   },
@@ -731,38 +1138,75 @@
   },
   {
    "start": 3365,
-   "ko": "예준과 하민이 부릅부릅을 못 하는 팬들에게 립싱크를 제안한다",
+   "ko": "입술을 떠는 부릅부릅을 못 하는 팬은 립싱크를 하라던 예준과 하민이 결국 귀여운 뿌뿌로 바꾼다",
    "ja": {
-    "summary": "イェジュンとハミン、ブロプブロプができないファンに口パクを提案",
+    "summary": "唇を震わせる音ができないファンは口パクでと言っていた2人が、結局かわいい「プップッ」に変える",
     "keywords": [
-     "ブロプブロプ",
+     "応援法",
      "口パク"
     ],
     "queries": [
-     "イェジュン ブロプブロプ 口パク",
-     "イェジュン ブロプブロプ"
+     "イェジュン 応援法",
+     "イェジュン 口パク"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin suggest lip-syncing for fans who cannot do bureup bureup",
+    "summary": "They tell fans who can’t roll the lip-trill part to lip-sync it, then settle on a cute “poo poo” instead",
     "keywords": [
-     "lip-syncing",
-     "bureup bureup"
+     "fan chant",
+     "lip-sync"
     ],
     "queries": [
-     "Yejun lip-syncing bureup bureup",
-     "Yejun lip-syncing"
+     "Yejun fan chant",
+     "Yejun lip-sync"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟建議不會bureup bureup的粉絲對嘴",
+    "summary": "原本說不會彈嘴唇音的粉絲可以對嘴，最後改成可愛的「噗噗」",
     "keywords": [
-     "bureup bureup",
+     "應援法",
      "對嘴"
     ],
     "queries": [
-     "藝俊 bureup bureup 對嘴",
-     "藝俊 bureup bureup"
+     "藝俊 應援法",
+     "藝俊 對嘴"
+    ]
+   }
+  },
+  {
+   "start": 3425,
+   "ko": "머슬 위한 프로틴 뒤의 예빠리는 꼭 외쳐야 한다며 안 하면 노아에게 혼난다고 한다",
+   "ja": {
+    "summary": "「マッスルのためのプロテイン」の後の掛け声は絶対に叫ぶべきで、やらないとノアに怒られると言う",
+    "keywords": [
+     "応援法",
+     "ノア"
+    ],
+    "queries": [
+     "イェジュン 応援法",
+     "イェジュン ノア"
+    ]
+   },
+   "en": {
+    "summary": "Fans must shout the bodybuilder “Yeah buddy” after the protein line, they say, or Noah will scold everyone",
+    "keywords": [
+     "fan chant",
+     "Noah"
+    ],
+    "queries": [
+     "Yejun fan chant",
+     "Yejun Noah"
+    ]
+   },
+   "tw": {
+    "summary": "「Muscle需要的蛋白質」後面的吆喝一定要喊，不然會被諾亞罵",
+    "keywords": [
+     "應援法",
+     "諾亞"
+    ],
+    "queries": [
+     "藝俊 應援法",
+     "藝俊 諾亞"
     ]
    }
   },
@@ -874,6 +1318,43 @@
     "queries": [
      "藝俊 歡呼 舞台場景",
      "藝俊 歡呼"
+    ]
+   }
+  },
+  {
+   "start": 3882,
+   "ko": "노아의 느끼한 브릿지 파트에 팬들이 외칠 말로 치즈 그만두세요, 근손실, 프로틴이 줄줄이 나온다",
+   "ja": {
+    "summary": "ノアの甘いブリッジパートで叫ぶ言葉として、「チーズはやめてください」「筋損失」「プロテイン」が次々挙がる",
+    "keywords": [
+     "応援法",
+     "チーズ"
+    ],
+    "queries": [
+     "イェジュン 応援法",
+     "イェジュン チーズ"
+    ]
+   },
+   "en": {
+    "summary": "For Noah’s cheesy bridge, suggested chants include “Please stop the cheese,” “Muscle loss” and “Protein”",
+    "keywords": [
+     "fan chant",
+     "cheesy"
+    ],
+    "queries": [
+     "Yejun fan chant",
+     "Yejun cheesy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞油膩的Bridge段落，大家提議喊「起司請停止」「肌肉流失」「蛋白質」",
+    "keywords": [
+     "應援法",
+     "起司"
+    ],
+    "queries": [
+     "藝俊 應援法",
+     "藝俊 起司"
     ]
    }
   },
@@ -1063,6 +1544,43 @@
     "queries": [
      "藝俊 幾乎全程 應援詞",
      "藝俊 幾乎全程"
+    ]
+   }
+  },
+  {
+   "start": 4756,
+   "ko": "하민이 만장일치를 만장통일이라고 말해 놓고 예준이 그게 뭐냐고 묻자 모른다고 얼버무린다",
+   "ja": {
+    "summary": "ハミンが「満場一致」を「満場統一」と言い間違え、イェジュンに何それと聞かれて知らないとごまかす",
+    "keywords": [
+     "言い間違い",
+     "満場一致"
+    ],
+    "queries": [
+     "ハミン 言い間違い",
+     "ハミン 満場一致"
+    ]
+   },
+   "en": {
+    "summary": "Hamin mangles the phrase for “unanimous” into “unanimous unification,” and when Yejun asks what that is, he says he doesn’t know",
+    "keywords": [
+     "slip of the tongue",
+     "unanimous"
+    ],
+    "queries": [
+     "Hamin slip of the tongue",
+     "Hamin unanimous"
+    ]
+   },
+   "tw": {
+    "summary": "河玟把「全場一致」說成「全場統一」，藝俊問那是什麼，他裝傻說不知道",
+    "keywords": [
+     "口誤",
+     "全場一致"
+    ],
+    "queries": [
+     "河玟 口誤",
+     "河玟 全場一致"
     ]
    }
   },
@@ -1258,6 +1776,43 @@
     "queries": [
      "藝俊 喉嚨 痛",
      "藝俊 喉嚨"
+    ]
+   }
+  },
+  {
+   "start": 5657,
+   "ko": "모르는 사람들도 돌아보게 하려면 오케이보다 도둑이야가 낫다는 예준의 말에 하민이 그러면 우리가 도둑이 된다고 지적한다",
+   "ja": {
+    "summary": "知らない人も振り向かせるには「オーケー」より「泥棒だ！」がいいとイェジュンが言い、ハミンがそれだと自分たちが泥棒になると指摘する",
+    "keywords": [
+     "応援法",
+     "泥棒だ"
+    ],
+    "queries": [
+     "イェジュン 応援法",
+     "イェジュン 泥棒だ"
+    ]
+   },
+   "en": {
+    "summary": "To grab strangers’ attention, Yejun says the chant should open with “Thief!”, and Hamin points out that would make them the thieves",
+    "keywords": [
+     "fan chant",
+     "thief"
+    ],
+    "queries": [
+     "Yejun fan chant",
+     "Yejun thief"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說要吸引路人注意，開頭喊「有小偷」比「OK」有效，河玟指出那樣我們就變成小偷了",
+    "keywords": [
+     "應援法",
+     "有小偷"
+    ],
+    "queries": [
+     "藝俊 應援法",
+     "藝俊 有小偷"
     ]
    }
   },

@@ -42,10 +42,47 @@
    }
   },
   {
-   "start": 336,
-   "ko": "예준과 노아가 예준인 척 노아의 전화번호를 묻는 댓글에 속을 뻔했다고 한다",
+   "start": 230,
+   "ko": "생간을 너무 좋아한다는 밤비에게 은호가 먹는 걸 한 번도 본 적이 없다며 진짜 먹을 수 있는 거 맞냐고 의심한다",
    "ja": {
-    "summary": "イェジュンとノア、イェジュンを装いノアの電話番号を聞くなりすましコメントにだまされかけたと話す",
+    "summary": "生レバーが大好きだというバンビに、ウノが食べるところを一度も見たことがないと疑う",
+    "keywords": [
+     "生レバー",
+     "疑い"
+    ],
+    "queries": [
+     "バンビ 生レバー",
+     "バンビ 疑い"
+    ]
+   },
+   "en": {
+    "summary": "Bamby claims to love raw liver, and Eunho, who has never once seen him eat it, doesn’t believe a word",
+    "keywords": [
+     "raw liver",
+     "doubt"
+    ],
+    "queries": [
+     "Bamby raw liver",
+     "Bamby doubt"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己超愛生牛肝，從沒看過他吃的銀虎懷疑到底是不是真的敢吃",
+    "keywords": [
+     "生牛肝",
+     "懷疑"
+    ],
+    "queries": [
+     "斑比 生牛肝",
+     "斑比 懷疑"
+    ]
+   }
+  },
+  {
+   "start": 336,
+   "ko": "예준인 척 노아의 전화번호를 알려 달라는 댓글을 읽은 밤비와 하민이 정말 속을 뻔했다고 한다",
+   "ja": {
+    "summary": "イェジュンのふりをしてノアの電話番号を聞くコメントを読んだバンビとハミンが、本当にだまされるところだったと言う",
     "keywords": [
      "電話番号",
      "なりすまし",
@@ -57,7 +94,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Noah almost fell for a Yejun impersonator asking for Noah’s phone number",
+    "summary": "Bamby and Hamin read a comment posing as Yejun and asking for Noah’s number, and say they almost fell for it",
     "keywords": [
      "phone number",
      "impersonation",
@@ -69,7 +106,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞說差點被冒充藝俊索取諾亞電話號碼的留言騙到",
+    "summary": "有留言假裝藝俊來要諾亞的電話號碼，斑比和河玟說差點就上當了",
     "keywords": [
      "電話號碼",
      "冒充身分",
@@ -82,42 +119,39 @@
    }
   },
   {
-   "start": 486,
-   "ko": "밤비·은호·하민이 선지가 낯선 이유를 쌍코피에 빗대자 그 피가 아니라며 반박한다",
+   "start": 449,
+   "ko": "선지 먹는 게 이해가 안 된다는 은호가 코피를 굳혀 먹는 거 아니냐고 하자 하민이 레어 고기에서 나오는 피와 똑같다고 반박한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、慣れない血の塊を両鼻の鼻血に例えられ違う血だと反論",
+    "summary": "ソンジ（牛の血）が理解できないウノが鼻血を固めて食べるようなものだと言うと、ハミンがレア肉から出る血と同じだと反論する",
     "keywords": [
-     "血の塊",
-     "両鼻の鼻血",
-     "ソンジ"
+     "ソンジ",
+     "鼻血"
     ],
     "queries": [
-     "バンビ 血の塊 両鼻の鼻血",
-     "バンビ 血の塊"
+     "ウノ ソンジ",
+     "ウノ 鼻血"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin reject comparing blood curd to a double nosebleed as a different kind of blood",
+    "summary": "Eunho says eating seonji is like eating a congealed nosebleed, and Hamin counters that it’s the same blood as in the rare steak he loves",
     "keywords": [
-     "blood curd",
-     "double nosebleed",
-     "seonji"
+     "seonji",
+     "nosebleed"
     ],
     "queries": [
-     "Bamby blood curd double nosebleed",
-     "Bamby blood curd"
+     "Eunho seonji",
+     "Eunho nosebleed"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟有人把不熟悉的血塊比作雙鼻流血，反駁不是那種血",
+    "summary": "銀虎說不懂為何有人吃血塊，就像把鼻血凝固來吃，河玟反駁說跟他愛吃的三分熟牛肉的血一樣",
     "keywords": [
      "血塊",
-     "雙鼻流血",
-     "牛血凝塊"
+     "鼻血"
     ],
     "queries": [
-     "斑比 血塊 雙鼻流血",
-     "斑比 血塊"
+     "銀虎 血塊",
+     "銀虎 鼻血"
     ]
    }
   },
@@ -199,6 +233,117 @@
    }
   },
   {
+   "start": 786,
+   "ko": "방송을 보다가 머리가 허리까지 자랐다는 탈모인 팬의 댓글을 읽은 밤비가 이럴 때 보람을 느낀다며 축하한다",
+   "ja": {
+    "summary": "配信を見ていたら髪が腰まで伸びたという薄毛のファンのコメントを読み、バンビがこういう時にやりがいを感じると祝う",
+    "keywords": [
+     "薄毛",
+     "コメント"
+    ],
+    "queries": [
+     "バンビ 薄毛",
+     "バンビ コメント"
+    ]
+   },
+   "en": {
+    "summary": "A balding viewer claims their hair grew to the waist while watching, and Bamby offers congratulations, saying moments like this make it worthwhile",
+    "keywords": [
+     "hair loss",
+     "comment"
+    ],
+    "queries": [
+     "Bamby hair loss",
+     "Bamby comment"
+    ]
+   },
+   "tw": {
+    "summary": "有掉髮粉絲留言說看直播看到頭髮長到腰，斑比恭喜他，說這種時候最有成就感",
+    "keywords": [
+     "掉髮",
+     "留言"
+    ],
+    "queries": [
+     "斑比 掉髮",
+     "斑比 留言"
+    ]
+   }
+  },
+  {
+   "start": 812,
+   "ko": "지난 방송에서 춤이 유령보다 아래라는 말을 들은 은호가 유령을 이길 방법을 묻자 밤비는 그냥 뱉은 말이라고 한다",
+   "ja": {
+    "summary": "前の配信でダンスが幽霊より下と言われたウノが勝つ方法を聞くと、バンビは口から出ただけだと言う",
+    "keywords": [
+     "ダンス序列",
+     "幽霊"
+    ],
+    "queries": [
+     "ウノ ダンス序列",
+     "ウノ 幽霊"
+    ]
+   },
+   "en": {
+    "summary": "Told last stream that his dancing ranks below a ghost, Eunho asks how to beat it, and Bamby admits he was just saying things",
+    "keywords": [
+     "dance ranking",
+     "ghost"
+    ],
+    "queries": [
+     "Eunho dance ranking",
+     "Eunho ghost"
+    ]
+   },
+   "tw": {
+    "summary": "上次直播被說跳舞輸給幽靈的銀虎問要怎麼贏，斑比說只是隨口講講",
+    "keywords": [
+     "舞蹈排名",
+     "幽靈"
+    ],
+    "queries": [
+     "銀虎 舞蹈排名",
+     "銀虎 幽靈"
+    ]
+   }
+  },
+  {
+   "start": 898,
+   "ko": "지난 방송의 연기 훈련이 너무 웃겼다는 하민이 자기도 친구랑 해 본 적이 있는데 눈물까지 흘렸다고 한다",
+   "ja": {
+    "summary": "前回の演技練習が面白すぎたというハミンが、自分も友達とやったことがあり涙まで流したと言う",
+    "keywords": [
+     "演技練習",
+     "涙"
+    ],
+    "queries": [
+     "ハミン 演技練習",
+     "ハミン 涙"
+    ]
+   },
+   "en": {
+    "summary": "Hamin found last stream’s acting drill hilarious, and reveals he once tried it with a friend and ended up in tears",
+    "keywords": [
+     "acting drill",
+     "tears"
+    ],
+    "queries": [
+     "Hamin acting drill",
+     "Hamin tears"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說上次直播的演技練習太好笑，還透露自己跟朋友試過，甚至哭了出來",
+    "keywords": [
+     "演技練習",
+     "流淚"
+    ],
+    "queries": [
+     "河玟 演技練習",
+     "河玟 流淚"
+    ]
+   }
+  },
+  {
    "start": 952,
    "ko": "노아가 명대사에 공감하지 못하고 저건 연기라고 했다는 말을 듣는다",
    "ja": {
@@ -232,6 +377,43 @@
     "queries": [
      "斑比 經典台詞 演技",
      "斑比 經典台詞"
+    ]
+   }
+  },
+  {
+   "start": 980,
+   "ko": "선짓국집에 가면 선지를 빼고 먹겠다는 은호에게 하민이 그럼 공깃밥도 밥은 빼고 공기만 달라고 하라고 한다",
+   "ja": {
+    "summary": "ソンジ入りスープの店でソンジ抜きを頼むというウノに、ハミンがそれなら茶碗ご飯もご飯抜きで茶碗だけもらえと言う",
+    "keywords": [
+     "ソンジ抜き",
+     "茶碗だけ"
+    ],
+    "queries": [
+     "ハミン ソンジ抜き",
+     "ハミン 茶碗だけ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho would order blood soup without the blood, so Hamin tells him to order a bowl of rice without the rice too",
+    "keywords": [
+     "blood soup",
+     "empty bowl"
+    ],
+    "queries": [
+     "Hamin blood soup",
+     "Hamin empty bowl"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說去血塊湯店要點不加血塊，河玟叫他乾脆白飯也別加飯、只拿個空碗",
+    "keywords": [
+     "血塊湯",
+     "空碗"
+    ],
+    "queries": [
+     "河玟 血塊湯",
+     "河玟 空碗"
     ]
    }
   },
@@ -319,45 +501,39 @@
    }
   },
   {
-   "start": 1252,
-   "ko": "밤비·은호·하민이 게임 환경을 불편한 옷을 입고 축구하는 상황에 비유한다",
+   "start": 1228,
+   "ko": "피파는 현질하면 이기는 거 아니냐는 은호에게 하민이 메시는 정장을 입고 해도 우리가 못 이긴다며 근본은 실력이라고 한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、ゲーム環境を動きにくい服でサッカーする状況に例える",
+    "summary": "「FIFA」は課金すれば勝てるのではというウノに、ハミンがメッシはスーツ姿でも自分たちは勝てない、結局は実力だと言う",
     "keywords": [
-     "動きにくい服",
-     "サッカー",
-     "Overwatch",
-     "ゲーム対戦"
+     "FIFA",
+     "メッシ"
     ],
     "queries": [
-     "バンビ 動きにくい服 サッカー",
-     "バンビ 動きにくい服 Overwatch"
+     "ハミン FIFA",
+     "ハミン メッシ"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin compare the gaming environment to playing soccer in restrictive clothes",
+    "summary": "Eunho says FIFA is pay-to-win, and Hamin argues it’s skill, since Messi would beat them even playing in a suit",
     "keywords": [
-     "soccer",
-     "restrictive clothes",
-     "Overwatch",
-     "online gaming"
+     "FIFA",
+     "Messi"
     ],
     "queries": [
-     "Bamby soccer restrictive clothes",
-     "Bamby soccer Overwatch"
+     "Hamin FIFA",
+     "Hamin Messi"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟把遊戲環境比作穿不便活動的衣服踢足球",
+    "summary": "銀虎說《FIFA》課金就會贏，河玟說梅西就算穿西裝踢我們也贏不了，根本還是實力",
     "keywords": [
-     "不便活動的衣服",
-     "足球",
-     "Overwatch",
-     "線上對戰"
+     "FIFA",
+     "梅西"
     ],
     "queries": [
-     "斑比 不便活動的衣服 足球",
-     "斑比 不便活動的衣服 Overwatch"
+     "河玟 FIFA",
+     "河玟 梅西"
     ]
    }
   },
@@ -399,47 +575,47 @@
    }
   },
   {
-   "start": 1688,
-   "ko": "밤비·은호·하민이 쉽게 보이도록 박자를 쪼개지 않고 랩 파트 동작을 큼직하게 짰다고 설명한다",
+   "start": 1682,
+   "ko": "하민이 왜요 왜요 왜 안무를 조금 대충 짰다고 양심 고백했다가 따라 하기 쉽게 간단히 짰다는 뜻이라고 급히 정정한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、簡単に見えるよう拍を割らずラップパートを大きな動きにしたと説明",
+    "summary": "ハミンが「Why?」の振付を少し適当に作ったと告白し、すぐに覚えやすくシンプルに作ったという意味だと訂正する",
     "keywords": [
-     "ラップパート",
-     "大きな動き"
+     "振付",
+     "告白"
     ],
     "queries": [
-     "バンビ ラップパート 大きな動き",
-     "バンビ ラップパート"
+     "ハミン 振付",
+     "ハミン 告白"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin explain using large moves in the rap section instead of subdividing beats",
+    "summary": "Hamin confesses he threw the “Why?” choreography together a bit, then hurriedly clarifies that he meant simple and easy to follow",
     "keywords": [
-     "large moves",
-     "rap section"
+     "choreography",
+     "confession"
     ],
     "queries": [
-     "Bamby large moves rap section",
-     "Bamby large moves"
+     "Hamin choreography",
+     "Hamin confession"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟解釋為顯得簡單，沒拆拍而用大動作編饒舌段落",
+    "summary": "河玟坦白〈Why?〉編舞編得有點隨便，又趕緊改口說是指簡單好學",
     "keywords": [
-     "大動作",
-     "饒舌段落"
+     "編舞",
+     "坦白"
     ],
     "queries": [
-     "斑比 大動作 饒舌段落",
-     "斑比 大動作"
+     "河玟 編舞",
+     "河玟 坦白"
     ]
    }
   },
   {
    "start": 1786,
-   "ko": "밤비·은호·하민이 자주 쓰는 모자를 빨아서 쓰는 거냐고 묻는다",
+   "ko": "하민의 직캠을 보던 밤비가 저 모자는 늘 쓰는 것 같다며 빨아서 쓰는 거냐고 묻는다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、よくかぶる帽子は洗っているのか尋ねる",
+    "summary": "ハミンのチッケムを見ていたバンビが、あの帽子はいつもかぶっているようだが洗っているのかと聞く",
     "keywords": [
      "帽子",
      "洗っている"
@@ -450,7 +626,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin ask if they wash the hats worn frequently",
+    "summary": "Watching Hamin’s fancam, Bamby notes he’s always in that hat and asks if it ever gets washed",
     "keywords": [
      "wash",
      "hats"
@@ -461,7 +637,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟問常戴的帽子有沒有洗",
+    "summary": "看著河玟的直拍，斑比說那頂帽子好像天天戴，問他到底有沒有洗",
     "keywords": [
      "帽子",
      "洗"
@@ -469,6 +645,41 @@
     "queries": [
      "斑比 帽子 洗",
      "斑比 帽子"
+    ]
+   }
+  },
+  {
+   "start": 1862,
+   "ko": "직캠에서 오토바이 옆을 뛰는 하민을 보고 은호와 밤비가 오토바이 속도를 생각하면 달리기가 시속 70km쯤 되는 거 아니냐고 한다",
+   "ja": {
+    "summary": "チッケムでバイクの横を走るハミンを見て、ウノとバンビがバイクの速さからすると時速70kmくらいで走っているのではと言う",
+    "keywords": [
+     "バイク",
+     "時速70km"
+    ],
+    "queries": [
+     "ウノ バイク",
+     "ウノ 時速70km"
+    ]
+   },
+   "en": {
+    "summary": "Hamin runs alongside the motorcycle in his fancam, and Eunho and Bamby calculate that he must be sprinting at about 70 km/h",
+    "keywords": [
+     "motorcycle",
+     "70 km"
+    ],
+    "queries": [
+     "Eunho motorcycle",
+     "Eunho 70 km"
+    ]
+   },
+   "tw": {
+    "summary": "直拍中河玟在機車旁奔跑，銀虎和斑比推算他的跑速應該有時速70公里",
+    "keywords": [
+     "h"
+    ],
+    "queries": [
+     "銀虎 h"
     ]
    }
   },
@@ -513,76 +724,150 @@
    }
   },
   {
-   "start": 2126,
-   "ko": "밤비·은호·하민이 플레이브 안에서 못 춘다는 말의 기준을 구분한다",
+   "start": 2001,
+   "ko": "은호 직캠을 보던 밤비가 본인 파트도 아닌데 왜 립싱크를 하냐고 묻자 은호는 혼나면서 배운 습관이라고 한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、PLAVE内でダンスが下手という基準を区別",
+    "summary": "ウノのチッケムを見たバンビが自分のパートでもないのになぜ口パクするのかと聞くと、ウノは叱られながら覚えた癖だと言う",
     "keywords": [
-     "ダンスが下手",
-     "基準"
+     "口パク",
+     "チッケム"
     ],
     "queries": [
-     "バンビ ダンスが下手 基準",
-     "バンビ ダンスが下手"
+     "バンビ 口パク",
+     "バンビ チッケム"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin distinguish the standard for being bad at dancing within PLAVE",
+    "summary": "Bamby asks why Eunho lip-syncs parts that aren’t his in the fancam, and Eunho says it’s a habit he was scolded into",
     "keywords": [
-     "standard",
-     "bad at dancing"
+     "lip-sync",
+     "fancam"
     ],
     "queries": [
-     "Bamby standard bad at dancing",
-     "Bamby standard"
+     "Bamby lip-sync",
+     "Bamby fancam"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟區分PLAVE團內不會跳舞的標準",
+    "summary": "看著銀虎的直拍，斑比問不是他的part為什麼在對嘴，銀虎說是被罵出來的習慣",
     "keywords": [
-     "不會跳舞",
-     "標準"
+     "對嘴",
+     "直拍"
     ],
     "queries": [
-     "斑比 不會跳舞 標準",
-     "斑比 不會跳舞"
+     "斑比 對嘴",
+     "斑比 直拍"
+    ]
+   }
+  },
+  {
+   "start": 2126,
+   "ko": "은호가 못 추는 게 아니라 다른 멤버들이 잘 추는 거라고 위로하자 은호가 결국 플레이브에서는 못 춘다는 거 아니냐고 한다",
+   "ja": {
+    "summary": "ウノが下手なのではなく他のメンバーが上手いだけだと慰めると、ウノがつまりPLAVEの中では下手ということだと返す",
+    "keywords": [
+     "ウノ",
+     "慰め"
+    ],
+    "queries": [
+     "ウノ ウノ",
+     "ウノ 慰め"
+    ]
+   },
+   "en": {
+    "summary": "They assure Eunho he isn’t bad, the others are just very good, and he replies that this means he’s bad within PLAVE",
+    "keywords": [
+     "Eunho",
+     "consolation"
+    ],
+    "queries": [
+     "Eunho Eunho",
+     "Eunho consolation"
+    ]
+   },
+   "tw": {
+    "summary": "大家安慰銀虎不是他跳不好，是其他人跳太好，銀虎說那結論就是在PLAVE裡跳得差嘛",
+    "keywords": [
+     "銀虎",
+     "安慰"
+    ],
+    "queries": [
+     "銀虎 銀虎",
+     "銀虎 安慰"
     ]
    }
   },
   {
    "start": 2240,
-   "ko": "밤비·은호·하민이 영상을 보다가 지금 발차기를 한 게 맞는지 묻는다",
+   "ko": "밤비의 직캠을 보던 은호가 발차기를 한 게 맞냐며 다리가 좀 짧은 것 같다고 놀리고 아기 같다는 말도 나온다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、映像を見て今の蹴りは本当にやったか尋ねる",
+    "summary": "バンビのチッケムを見たウノが、キックしたのか、足が少し短いみたいだとからかい、赤ちゃんみたいだという声も出る",
     "keywords": [
-     "蹴り",
-     "本当にやった"
+     "バンビ",
+     "キック"
     ],
     "queries": [
-     "バンビ 蹴り 本当にやった",
-     "バンビ 蹴り"
+     "ウノ バンビ",
+     "ウノ キック"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin ask whether that kick actually happened in the footage",
+    "summary": "Watching Bamby’s fancam, Eunho asks if that was really a kick and teases that his legs look short, while he’s also called a baby",
     "keywords": [
-     "kick",
-     "actually happened"
+     "Bamby",
+     "kick"
     ],
     "queries": [
-     "Bamby kick actually happened",
-     "Bamby kick"
+     "Eunho Bamby",
+     "Eunho kick"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟看影片時問剛剛踢腿真的有做嗎",
+    "summary": "看著斑比的直拍，銀虎問那真的是踢腿嗎，還笑說腿好像有點短，也有人說像小寶寶",
     "keywords": [
-     "踢腿",
-     "有做"
+     "斑比",
+     "踢腿"
     ],
     "queries": [
-     "斑比 踢腿 有做",
-     "斑比 踢腿"
+     "銀虎 斑比",
+     "銀虎 踢腿"
+    ]
+   }
+  },
+  {
+   "start": 2336,
+   "ko": "밤비 모자가 머리에 딱 붙어 있자 본드로 붙인 거 아니냐고 하고 밤비는 사실 모자는 안 썼고 여러분의 상상이라고 한다",
+   "ja": {
+    "summary": "バンビの帽子が頭にぴったりくっついていて接着剤かと聞かれ、バンビは本当はかぶっておらず皆さんの想像だと言う",
+    "keywords": [
+     "帽子",
+     "接着剤"
+    ],
+    "queries": [
+     "バンビ 帽子",
+     "バンビ 接着剤"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s cap sits so firmly they ask if it’s glued on, and he claims there’s no cap at all, only the fans’ imagination",
+    "keywords": [
+     "cap",
+     "glue"
+    ],
+    "queries": [
+     "Bamby cap",
+     "Bamby glue"
+    ]
+   },
+   "tw": {
+    "summary": "斑比的帽子緊黏在頭上，被問是不是用強力膠黏的，他說其實沒戴，是大家的想像",
+    "keywords": [
+     "帽子",
+     "強力膠"
+    ],
+    "queries": [
+     "斑比 帽子",
+     "斑比 強力膠"
     ]
    }
   },
@@ -628,9 +913,9 @@
   },
   {
    "start": 2556,
-   "ko": "밤비·은호·하민이 몸이 어디까지 꺾이냐며 코어 힘에 놀란다",
+   "ko": "노아의 직캠을 보던 하민이 코어 힘이 어디까지냐며 몸이 꺾이는 각도에 놀라고 공주 같다는 감탄도 나온다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、体がどこまで曲がるのかと体幹の強さに驚く",
+    "summary": "ノアのチッケムを見たハミンが、体幹がどれだけ強いのかと反る角度に驚き、お姫様だという声も上がる",
     "keywords": [
      "曲がる",
      "体幹"
@@ -641,7 +926,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin marvel at how far the body bends and its core strength",
+    "summary": "Hamin marvels at how far Noah bends in his fancam and how strong his core must be, and someone calls him a princess",
     "keywords": [
      "bends",
      "core strength"
@@ -652,7 +937,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟驚訝身體能彎曲多遠及核心力量",
+    "summary": "看著諾亞的直拍，河玟驚嘆核心到底多強、身體能彎成那樣，還有人讚嘆是公主",
     "keywords": [
      "彎曲",
      "核心力量"
@@ -665,9 +950,9 @@
   },
   {
    "start": 2692,
-   "ko": "밤비·은호·하민이 몸에 힘이 다 들어가면 춤이 딱딱해 보인다고 설명한다",
+   "ko": "하민이 은호는 각도를 너무 생각해서 온몸에 힘이 들어가 딱딱해 보인다며 무릎은 자연스럽게 두라고 조언한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、全身に力を入れるとダンスが硬く見えると説明",
+    "summary": "ハミンが、ウノは角度を考えすぎて全身に力が入り硬く見えるから、膝は自然にするようにと助言する",
     "keywords": [
      "力を入れる",
      "硬く見える"
@@ -678,7 +963,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin explain tensing up makes the dance look stiff",
+    "summary": "Hamin tells Eunho he thinks so hard about angles that he tenses up and looks stiff, and to just let his knees relax",
     "keywords": [
      "tensing up",
      "stiff"
@@ -689,7 +974,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟解釋全身用力會讓舞蹈僵硬",
+    "summary": "河玟建議銀虎別一直想角度，全身用力看起來很僵，膝蓋自然就好",
     "keywords": [
      "用力",
      "僵硬"
@@ -739,75 +1024,112 @@
   },
   {
    "start": 2894,
-   "ko": "밤비·은호·하민이 과하지 않은 표정과 절제된 제스처를 칭찬한다",
+   "ko": "예준의 직캠을 본 은호가 단정한 정석 미남 같다며 이게 춤 4위구나, 그래서 자신감이 있구나 하고 인정한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、控えめな表情と抑えたジェスチャーを褒める",
+    "summary": "イェジュンのチッケムを見たウノが端正な正統派イケメンのようだと言い、これがダンス4位か、だから自信があるのかと認める",
     "keywords": [
-     "控えめな表情",
-     "抑えたジェスチャー"
+     "イェジュン",
+     "ダンス4位"
     ],
     "queries": [
-     "バンビ 控えめな表情 抑えたジェスチャー",
-     "バンビ 控えめな表情"
+     "ウノ イェジュン",
+     "ウノ ダンス4位"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin praise subtle expressions and restrained gestures",
+    "summary": "Seeing Yejun’s fancam, Eunho calls him a textbook handsome man and concedes, “So this is fourth place in dancing”",
     "keywords": [
-     "subtle expressions",
-     "restrained gestures"
+     "Yejun",
+     "fourth in dancing"
     ],
     "queries": [
-     "Bamby subtle expressions restrained gestures",
-     "Bamby subtle expressions"
+     "Eunho Yejun",
+     "Eunho fourth in dancing"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟稱讚適度表情與節制手勢",
+    "summary": "看完藝俊的直拍，銀虎說他像端正的標準帥哥，承認「原來這就是舞蹈第四名，難怪有自信」",
     "keywords": [
-     "適度表情",
-     "節制手勢"
+     "藝俊",
+     "舞蹈第四名"
     ],
     "queries": [
-     "斑比 適度表情 節制手勢",
-     "斑比 適度表情"
+     "銀虎 藝俊",
+     "銀虎 舞蹈第四名"
     ]
    }
   },
   {
    "start": 2988,
-   "ko": "밤비·은호·하민이 처음 보는 사람을 위해 겐토를 혼자 다시 춰 달라고 한다",
+   "ko": "은호가 혼자 연습한 GENTO를 다시 보여 주자 밤비가 바퀴벌레 잡는 거냐고 묻고 은호는 그게 쪼라고 한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、初見の人のためGENTOを一人で再演してと頼む",
+    "summary": "ウノが一人で練習した「GENTO」をもう一度披露すると、バンビがゴキブリ退治かと聞き、ウノはそれが自分の癖だと言う",
     "keywords": [
      "GENTO",
-     "一人で再演"
+     "ゴキブリ"
     ],
     "queries": [
-     "バンビ GENTO 一人で再演",
-     "バンビ GENTO"
+     "ウノ GENTO",
+     "ウノ ゴキブリ"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin request a solo repeat of GENTO for first-time viewers",
+    "summary": "Eunho repeats the “GENTO” he practiced alone, Bamby asks if he’s squashing cockroaches, and Eunho calls it his signature flair",
     "keywords": [
-     "solo repeat",
-     "GENTO"
+     "GENTO",
+     "cockroach"
     ],
     "queries": [
-     "Bamby solo repeat GENTO",
-     "Bamby solo repeat"
+     "Eunho GENTO",
+     "Eunho cockroach"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟請為第一次看的觀眾獨自重跳GENTO",
+    "summary": "銀虎再跳一次自己偷練的〈GENTO〉，斑比問他是在打蟑螂嗎，銀虎說那是他的個人風格",
     "keywords": [
-     "獨自重跳",
-     "GENTO"
+     "GENTO",
+     "蟑螂"
     ],
     "queries": [
-     "斑比 獨自重跳 GENTO",
-     "斑比 獨自重跳"
+     "銀虎 GENTO",
+     "銀虎 蟑螂"
+    ]
+   }
+  },
+  {
+   "start": 3184,
+   "ko": "GENTO 음악에 맞춰 왜요 왜요 왜 안무를 춰 본 하민이 이걸로 바이럴을 해서 우리 안무를 더 알려야겠다고 한다",
+   "ja": {
+    "summary": "「GENTO」の曲に合わせて「Why?」の振付を踊ったハミンが、これをバズらせて自分たちの振付を広めようと言う",
+    "keywords": [
+     "GENTO",
+     "バズる"
+    ],
+    "queries": [
+     "ハミン GENTO",
+     "ハミン バズる"
+    ]
+   },
+   "en": {
+    "summary": "They dance the “Why?” choreography to “GENTO,” and Hamin plans to make it go viral so more people learn their moves",
+    "keywords": [
+     "GENTO",
+     "go viral"
+    ],
+    "queries": [
+     "Hamin GENTO",
+     "Hamin go viral"
+    ]
+   },
+   "tw": {
+    "summary": "配著〈GENTO〉的音樂跳〈Why?〉舞步，河玟說要靠這個爆紅，讓更多人認識他們的編舞",
+    "keywords": [
+     "GENTO",
+     "爆紅"
+    ],
+    "queries": [
+     "河玟 GENTO",
+     "河玟 爆紅"
     ]
    }
   },
@@ -886,10 +1208,47 @@
    }
   },
   {
-   "start": 3534,
-   "ko": "밤비·은호·하민이 NCT 노래를 샤이니 곡으로 착각하고 같은 회사라며 수습한다",
+   "start": 3492,
+   "ko": "챌린지 안무를 배운 은호가 이제 유령은 잡은 것 같다고 하자 하민이 이미 잡았다고 안심시킨다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、NCTの曲をSHINeeと間違え同じ会社だと言い訳",
+    "summary": "チャレンジの振付を覚えたウノがもう幽霊には勝てたかと聞くと、ハミンがとっくに勝ったと安心させる",
+    "keywords": [
+     "幽霊",
+     "ダンス序列"
+    ],
+    "queries": [
+     "ウノ 幽霊",
+     "ウノ ダンス序列"
+    ]
+   },
+   "en": {
+    "summary": "After learning a challenge, Eunho thinks he’s finally passed the ghost in the dance ranking, and Hamin assures him he already has",
+    "keywords": [
+     "ghost",
+     "dance ranking"
+    ],
+    "queries": [
+     "Eunho ghost",
+     "Eunho dance ranking"
+    ]
+   },
+   "tw": {
+    "summary": "學會挑戰舞步的銀虎問這下應該贏過幽靈了吧，河玟安慰說早就贏了",
+    "keywords": [
+     "幽靈",
+     "舞蹈排名"
+    ],
+    "queries": [
+     "銀虎 幽靈",
+     "銀虎 舞蹈排名"
+    ]
+   }
+  },
+  {
+   "start": 3534,
+   "ko": "은호가 NCT 노래를 샤이니 곡으로 착각하자 하민이 이따 10시 뉴스에서 보자고 놀리고 둘은 같은 SM이라 가족 같다며 수습한다",
+   "ja": {
+    "summary": "ウノがNCTの曲をSHINeeの曲と勘違いし、ハミンが10時のニュースで会おうとからかい、同じSMだから家族のようなものだと取り繕う",
     "keywords": [
      "NCT",
      "SHINee"
@@ -900,7 +1259,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin mistake an NCT song for SHINee and recover by citing their shared agency",
+    "summary": "Eunho mistakes an NCT song for SHINee’s, Hamin says he’ll see him on the 10 o’clock news, and they plead that it’s all one SM family",
     "keywords": [
      "NCT",
      "SHINee"
@@ -911,7 +1270,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟把NCT的歌認成SHINee，以同公司圓場",
+    "summary": "銀虎把NCT的歌誤認成SHINee的，河玟笑說十點新聞見，兩人趕緊說都是SM一家人來圓場",
     "keywords": [
      "NCT",
      "SHINee"
@@ -1035,39 +1394,38 @@
   },
   {
    "start": 4180,
-   "ko": "밤비·은호·하민이 다른 멤버도 스트레이 키즈 곡을 하나 하겠다고 나선다",
+   "ko": "하민이 자기도 스트레이 키즈 선배님 노래를 하겠다며 소리꾼 안무에 도전한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、別のメンバーもStray Kidsの曲を踊ると名乗り出る",
+    "summary": "ハミンが自分もStray Kids先輩の曲をやると言い、「Thunderous」の振付に挑戦する",
     "keywords": [
      "Stray Kids",
-     "踊る"
+     "Thunderous"
     ],
     "queries": [
-     "バンビ Stray Kids 踊る",
-     "バンビ Stray Kids"
+     "ハミン Stray Kids",
+     "ハミン Thunderous"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin see another member volunteer to dance to Stray Kids",
+    "summary": "Hamin volunteers for a Stray Kids song of his own and takes on the “Thunderous” choreography",
     "keywords": [
      "Stray Kids",
-     "dance challenge",
-     "dance practice"
+     "Thunderous"
     ],
     "queries": [
-     "Bamby Stray Kids dance challenge",
-     "Bamby Stray Kids dance practice"
+     "Hamin Stray Kids",
+     "Hamin Thunderous"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟另一位也自告奮勇要跳Stray Kids的歌",
+    "summary": "河玟說自己也要挑戰Stray Kids前輩的歌，跳起〈Thunderous〉",
     "keywords": [
-     "跳",
-     "Stray Kids"
+     "Stray Kids",
+     "Thunderous"
     ],
     "queries": [
-     "斑比 跳 Stray Kids",
-     "斑比 跳"
+     "河玟 Stray Kids",
+     "河玟 Thunderous"
     ]
    }
   },
@@ -1150,51 +1508,46 @@
   },
   {
    "start": 4416,
-   "ko": "밤비·은호·하민이 버스에서 내리라는 대사를 내 마음에서도 내리라는 말로 바꾼다",
+   "ko": "명예소방관을 맡은 은호가 내리라는 대사에 내 마음에서도 내리라고 덧붙이고 헬멧은 넘어질 수 있으니 쓰고 가라고 한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、バスを降りろというセリフを心からも降りろと変更",
+    "summary": "名誉消防官役のウノが「降りてください」に「僕の心からも降りて」と付け足し、転ぶかもしれないからヘルメットはかぶって行けと言う",
     "keywords": [
-     "心からも降りろ",
-     "花より男子",
-     "名誉消防士"
+     "名誉消防官",
+     "アドリブ"
     ],
     "queries": [
-     "バンビ 心からも降りろ 花より男子",
-     "バンビ 心からも降りろ 名誉消防士"
+     "ウノ 名誉消防官",
+     "ウノ アドリブ"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin change get off the bus to get off my heart",
+    "summary": "As the honorary firefighter, Eunho extends “Please get off” to “Get off my heart too,” then insists the helmet stay on in case of a fall",
     "keywords": [
-     "get off the bus",
-     "get off my heart",
-     "Boys Over Flowers",
-     "honorary firefighter"
+     "honorary firefighter",
+     "ad-lib"
     ],
     "queries": [
-     "Bamby get off the bus get off my heart",
-     "Bamby get off the bus Boys Over Flowers"
+     "Eunho honorary firefighter",
+     "Eunho ad-lib"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟把下公車台詞改成也從我心裡下去",
+    "summary": "飾演名譽消防官的銀虎在「請下車」後加了「也請從我心裡下車」，還說怕跌倒要戴安全帽走",
     "keywords": [
-     "下公車",
-     "也從我心裡下去",
-     "韓版流星花園",
-     "榮譽消防員"
+     "名譽消防官",
+     "即興"
     ],
     "queries": [
-     "斑比 下公車 也從我心裡下去",
-     "斑比 下公車 韓版流星花園"
+     "銀虎 名譽消防官",
+     "銀虎 即興"
     ]
    }
   },
   {
    "start": 4454,
-   "ko": "밤비·은호·하민이 등대가 되겠다는 대사에 소방관이면 불을 꺼야 한다고 반박한다",
+   "ko": "은호가 언제나 너의 등대가 되어 주겠다고 하자 소방관이 불을 꺼야지 왜 켜냐는 핀잔을 듣는다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、灯台になるというセリフに消防士なら消火すべきと反論",
+    "summary": "ウノがいつも君の灯台になると言うと、消防官なら火を消すべきなのになぜ灯すのかと突っ込まれる",
     "keywords": [
      "灯台",
      "消火",
@@ -1207,7 +1560,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin counter the lighthouse line by saying firefighters should put out fires",
+    "summary": "Eunho vows to always be her lighthouse and gets told that a firefighter is supposed to put lights out, not turn them on",
     "keywords": [
      "lighthouse",
      "put out fires",
@@ -1220,7 +1573,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟反駁要當燈塔的台詞，消防員應該滅火",
+    "summary": "銀虎說會永遠當你的燈塔，結果被吐槽消防員該滅火，怎麼反而點燈",
     "keywords": [
      "燈塔",
      "滅火",
@@ -1234,45 +1587,113 @@
    }
   },
   {
-   "start": 4684,
-   "ko": "밤비·은호·하민이 돈을 받으러 온 상황에서 손목 값까지 깎아 주는 연기를 한다",
+   "start": 4584,
+   "ko": "은호가 늑대소년의 명장면이라며 말을 못하던 늑대가 마지막에 배운 말로 하는 가지 마를 연기한다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、集金場面で手首の値段まで値引きする演技",
+    "summary": "ウノが映画「私のオオカミ少年」の名場面だと言い、話せなかった狼が最後に覚えた言葉で「行かないで」と言う場面を演じる",
     "keywords": [
-     "手首",
-     "値引き",
-     "花より男子",
-     "名誉消防士"
+     "オオカミ少年",
+     "行かないで"
     ],
     "queries": [
-     "バンビ 手首 値引き",
-     "バンビ 手首 花より男子"
+     "ウノ オオカミ少年",
+     "ウノ 行かないで"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin act out discounting the price of a wrist while collecting money",
+    "summary": "Eunho acts out a famous scene from “A Werewolf Boy,” where the wolf who couldn’t speak finally says “Don’t go”",
     "keywords": [
-     "discounting",
-     "wrist",
-     "Boys Over Flowers",
-     "honorary firefighter"
+     "A Werewolf Boy",
+     "don’t go"
     ],
     "queries": [
-     "Bamby discounting wrist",
-     "Bamby discounting Boys Over Flowers"
+     "Eunho A Werewolf Boy",
+     "Eunho don’t go"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟演出來收錢時連手腕的價錢都打折",
+    "summary": "銀虎演出《狼少年》的名場面：原本不會說話的狼，最後用學會的話說出「別走」",
     "keywords": [
-     "手腕",
-     "打折",
-     "韓版流星花園",
-     "榮譽消防員"
+     "狼少年",
+     "別走"
     ],
     "queries": [
-     "斑比 手腕 打折",
-     "斑比 手腕 韓版流星花園"
+     "銀虎 狼少年",
+     "銀虎 別走"
+    ]
+   }
+  },
+  {
+   "start": 4684,
+   "ko": "하민이 범죄도시의 장첸 장면을 1인 2역으로 연기하며 손목 값만큼 빚을 1000만 원 깎아 준다는 대사를 한다",
+   "ja": {
+    "summary": "ハミンが映画「犯罪都市」のチャン・チェンの場面を1人2役で演じ、手首の分だけ借金を1000万ウォンまけてやるというセリフを言う",
+    "keywords": [
+     "犯罪都市",
+     "1人2役"
+    ],
+    "queries": [
+     "ハミン 犯罪都市",
+     "ハミン 1人2役"
+    ]
+   },
+   "en": {
+    "summary": "Hamin plays both roles in a Jang Chen scene from “The Outlaws,” knocking 10 million won off a debt in exchange for a hand",
+    "keywords": [
+     "The Outlaws",
+     "two roles"
+    ],
+    "queries": [
+     "Hamin The Outlaws",
+     "Hamin two roles"
+    ]
+   },
+   "tw": {
+    "summary": "河玟一人分飾兩角演出《犯罪都市》張謙的橋段，說一隻手可以抵一千萬韓元的債",
+    "keywords": [
+     "犯罪都市",
+     "一人分飾兩角"
+    ],
+    "queries": [
+     "河玟 犯罪都市",
+     "河玟 一人分飾兩角"
+    ]
+   }
+  },
+  {
+   "start": 4724,
+   "ko": "은호가 늑대의 유혹에 나온 내가 이래서 버스를 타기가 싫어라는 대사와 문자 씹으면 죽는다는 말까지 연기한다",
+   "ja": {
+    "summary": "ウノが映画「オオカミの誘惑」の「だからバスに乗るのが嫌なんだ」というセリフや、メールを無視したら許さないというくだりまで演じる",
+    "keywords": [
+     "オオカミの誘惑",
+     "バス"
+    ],
+    "queries": [
+     "ウノ オオカミの誘惑",
+     "ウノ バス"
+    ]
+   },
+   "en": {
+    "summary": "Eunho performs lines from “Temptation of Wolves,” from “This is why I hate taking the bus” to “Ignore my texts and you’re dead”",
+    "keywords": [
+     "Temptation of Wolves",
+     "bus"
+    ],
+    "queries": [
+     "Eunho Temptation of Wolves",
+     "Eunho bus"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎演出《狼的誘惑》台詞，從「所以我才討厭搭公車」到「敢已讀不回就死定了」",
+    "keywords": [
+     "狼的誘惑",
+     "公車"
+    ],
+    "queries": [
+     "銀虎 狼的誘惑",
+     "銀虎 公車"
     ]
    }
   },
@@ -1313,6 +1734,43 @@
     "queries": [
      "斑比 Overwatch Overcooked",
      "斑比 Overwatch 合作料理"
+    ]
+   }
+  },
+  {
+   "start": 4870,
+   "ko": "오버쿡드를 앞두고 자기는 게임을 센스로 한다는 은호에게 밤비가 게임은 잘하지만 센스는 없는 스타일이라고 정리한다",
+   "ja": {
+    "summary": "「Overcooked」を前に自分はセンスでゲームをすると言うウノに、バンビがゲームは上手いがセンスはないタイプだとまとめる",
+    "keywords": [
+     "ゲームセンス",
+     "Overcooked"
+    ],
+    "queries": [
+     "バンビ ゲームセンス",
+     "バンビ Overcooked"
+    ]
+   },
+   "en": {
+    "summary": "Before Overcooked, Eunho says he plays on instinct, and Bamby sums him up as good at games but with zero sense",
+    "keywords": [
+     "game sense",
+     "Overcooked"
+    ],
+    "queries": [
+     "Bamby game sense",
+     "Bamby Overcooked"
+    ]
+   },
+   "tw": {
+    "summary": "玩《Overcooked》前銀虎說自己靠天分玩遊戲，斑比總結他是遊戲厲害但沒sense的類型",
+    "keywords": [
+     "遊戲sense",
+     "Overcooked"
+    ],
+    "queries": [
+     "斑比 遊戲sense",
+     "斑比 Overcooked"
     ]
    }
   },
@@ -1428,39 +1886,76 @@
    }
   },
   {
-   "start": 5634,
-   "ko": "밤비·은호·하민이 방금 실패한 판을 다시 할지 논의한다",
+   "start": 5524,
+   "ko": "재료를 썰던 은호가 생선인 줄 알고 들고 다닌 게 알고 보니 소화기였다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、先ほど失敗したステージをやり直すか議論",
+    "summary": "食材を切っていたウノが魚だと思って持ち歩いていたのは、実は消火器だった",
     "keywords": [
-     "失敗したステージ",
-     "やり直す"
+     "消火器",
+     "魚"
     ],
     "queries": [
-     "バンビ 失敗したステージ やり直す",
-     "バンビ 失敗したステージ"
+     "ウノ 消火器",
+     "ウノ 魚"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin discuss retrying the failed round",
+    "summary": "Eunho has been carrying around what he thought was a fish, and it turns out to be the fire extinguisher",
     "keywords": [
-     "retrying",
-     "failed round"
+     "fire extinguisher",
+     "fish"
     ],
     "queries": [
-     "Bamby retrying failed round",
-     "Bamby retrying"
+     "Eunho fire extinguisher",
+     "Eunho fish"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟討論要不要重玩失敗關卡",
+    "summary": "負責切菜的銀虎一直以為自己拿著魚，結果是滅火器",
     "keywords": [
-     "重玩",
-     "失敗關卡"
+     "滅火器",
+     "魚"
     ],
     "queries": [
-     "斑比 重玩 失敗關卡",
-     "斑比 重玩"
+     "銀虎 滅火器",
+     "銀虎 魚"
+    ]
+   }
+  },
+  {
+   "start": 5634,
+   "ko": "귀여워를 뜻하는 700점을 목표로 정한 셋이 방금 461점이 나왔는데도 바로 700에 도전하고 성공하면 소원을 들어주기로 한다",
+   "ja": {
+    "summary": "「かわいい」を意味する700点を目標にした3人が、さっき461点だったのにいきなり挑戦し、成功したら願いを聞くことにする",
+    "keywords": [
+     "700点",
+     "目標"
+    ],
+    "queries": [
+     "バンビ 700点",
+     "バンビ 目標"
+    ]
+   },
+   "en": {
+    "summary": "They aim for 700 points because 700 means “cute,” even though they just scored 461, with a wish granted if they make it",
+    "keywords": [
+     "700 points",
+     "goal"
+    ],
+    "queries": [
+     "Bamby 700 points",
+     "Bamby goal"
+    ]
+   },
+   "tw": {
+    "summary": "三人把代表「可愛」的700分定為目標，明明剛剛只有461分仍直接挑戰，成功就實現願望",
+    "keywords": [
+     "700分",
+     "目標"
+    ],
+    "queries": [
+     "斑比 700分",
+     "斑比 目標"
     ]
    }
   },
@@ -1577,9 +2072,9 @@
   },
   {
    "start": 6104,
-   "ko": "밤비·은호·하민이 설거지에도 조준이 필요하다는 말에 감히 자기에게 에임을 논하냐고 받아친다",
+   "ko": "설거지가 안 된다는 은호에게 밤비가 에임을 잘 맞추라고 하자 은호가 감히 나에게 에임을 논하냐고 받아친다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、皿洗いにもエイムが必要と聞き照準を語るなと返す",
+    "summary": "皿洗いができないと言うウノにバンビが狙いを定めろと言うと、ウノが俺にエイムを語るのかと言い返す",
     "keywords": [
      "エイム",
      "照準"
@@ -1590,7 +2085,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin hearing even dishwashing needs aim, retort not to question their accuracy",
+    "summary": "Eunho can’t get the dishwashing to work, Bamby tells him to aim properly, and he fires back, “You dare lecture me about aim?”",
     "keywords": [
      "aim",
      "accuracy"
@@ -1601,7 +2096,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟聽到洗碗也要瞄準，回嘴竟敢跟自己談準度",
+    "summary": "銀虎說洗碗一直按不到，斑比叫他好好瞄準，銀虎回嗆「竟敢跟我談瞄準」",
     "keywords": [
      "瞄準",
      "準度"
@@ -1720,6 +2215,43 @@
     "queries": [
      "斑比 700 分 成功",
      "斑比 700 分"
+    ]
+   }
+  },
+  {
+   "start": 6576,
+   "ko": "비트박스를 부탁받은 은호가 온 힘을 다해 들려주자 하민이 생선이 육지에 갓 나와 파닥대는 모습 같다고 한다",
+   "ja": {
+    "summary": "ビートボックスを頼まれたウノが全力で披露すると、ハミンが陸に上がったばかりの魚がばたつく姿みたいだと言う",
+    "keywords": [
+     "ビートボックス",
+     "魚"
+    ],
+    "queries": [
+     "ウノ ビートボックス",
+     "ウノ 魚"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gives his all to a beatbox request, and Hamin says it looked like a fish flopping around fresh out of the water",
+    "keywords": [
+     "beatbox",
+     "fish"
+    ],
+    "queries": [
+     "Eunho beatbox",
+     "Eunho fish"
+    ]
+   },
+   "tw": {
+    "summary": "被要求表演beatbox的銀虎全力以赴，河玟說像剛上岸、啪噠啪噠跳的魚",
+    "keywords": [
+     "beatbox",
+     "魚"
+    ],
+    "queries": [
+     "銀虎 beatbox",
+     "銀虎 魚"
     ]
    }
   },
@@ -2026,6 +2558,43 @@
     "queries": [
      "斑比 國家代表 跳台滑雪",
      "斑比 國家代表"
+    ]
+   }
+  },
+  {
+   "start": 7658,
+   "ko": "방송을 마치려는데 하민이 아까 범죄도시 연기에서 제일 중요한 대사를 빼먹은 게 계속 마음에 걸렸다며 다시 연기한다",
+   "ja": {
+    "summary": "配信を終える頃、ハミンがさっきの「犯罪都市」の演技で一番大事なセリフを抜かしたのが気になっていたと、もう一度演じる",
+    "keywords": [
+     "犯罪都市",
+     "完璧主義"
+    ],
+    "queries": [
+     "ハミン 犯罪都市",
+     "ハミン 完璧主義"
+    ]
+   },
+   "en": {
+    "summary": "As the stream winds down, Hamin confesses it’s been bugging him that he skipped the key line in his “The Outlaws” scene, and redoes it",
+    "keywords": [
+     "The Outlaws",
+     "perfectionist"
+    ],
+    "queries": [
+     "Hamin The Outlaws",
+     "Hamin perfectionist"
+    ]
+   },
+   "tw": {
+    "summary": "直播快結束時，河玟說剛才《犯罪都市》漏掉最重要的台詞，一直掛在心上，於是重演一次",
+    "keywords": [
+     "犯罪都市",
+     "完美主義"
+    ],
+    "queries": [
+     "河玟 犯罪都市",
+     "河玟 完美主義"
     ]
    }
   },

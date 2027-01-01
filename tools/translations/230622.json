@@ -40,6 +40,80 @@
    }
   },
   {
+   "start": 143,
+   "ko": "은호가 눈동자 색도 랩도 다 줄 수 있지만 춤 서열 4위만은 포기 못 한다고 하자 예준도 마지막 자존심이라며 물러서지 않는다",
+   "ja": {
+    "summary": "ウノが瞳の色もラップも全部あげられるがダンス序列4位だけは譲れないと言い、イェジュンも最後のプライドだと引かない",
+    "keywords": [
+     "ダンス序列",
+     "プライド"
+    ],
+    "queries": [
+     "ウノ ダンス序列",
+     "ウノ プライド"
+    ]
+   },
+   "en": {
+    "summary": "Eunho would give up his eye color and even his rap, but never fourth place in dancing, and Yejun won’t yield his last shred of pride either",
+    "keywords": [
+     "dance ranking",
+     "pride"
+    ],
+    "queries": [
+     "Eunho dance ranking",
+     "Eunho pride"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說瞳色、饒舌都能給，唯獨舞蹈第四名不能放棄，藝俊也說這是最後的自尊，不肯退讓",
+    "keywords": [
+     "舞蹈排名",
+     "自尊"
+    ],
+    "queries": [
+     "銀虎 舞蹈排名",
+     "銀虎 自尊"
+    ]
+   }
+  },
+  {
+   "start": 217,
+   "ko": "춤 꼴찌 다툼을 보고 그들만의 리그라는 댓글이 달리자 은호가 이건 프리미어리그급으로 큰 리그라고 반박한다",
+   "ja": {
+    "summary": "ダンス最下位争いを見て「内輪のリーグ」だというコメントが付き、ウノがこれはプレミアリーグ級の大きなリーグだと反論する",
+    "keywords": [
+     "ダンス序列",
+     "プレミアリーグ"
+    ],
+    "queries": [
+     "ウノ ダンス序列",
+     "ウノ プレミアリーグ"
+    ]
+   },
+   "en": {
+    "summary": "A comment calls their fight to avoid last place in dancing a tiny private league, and Eunho insists it’s on the level of the Premier League",
+    "keywords": [
+     "dance ranking",
+     "Premier League"
+    ],
+    "queries": [
+     "Eunho dance ranking",
+     "Eunho Premier League"
+    ]
+   },
+   "tw": {
+    "summary": "留言說他們爭舞蹈墊底是「自己的小聯盟」，銀虎反駁這可是英超等級的大聯盟",
+    "keywords": [
+     "舞蹈排名",
+     "英超"
+    ],
+    "queries": [
+     "銀虎 舞蹈排名",
+     "銀虎 英超"
+    ]
+   }
+  },
+  {
    "start": 273,
    "ko": "예준과 은호가 엄마가 꼴등만은 하지 말랬다며 물러서지 않는다",
    "ja": {
@@ -114,6 +188,43 @@
    }
   },
   {
+   "start": 581,
+   "ko": "왕크왕귀를 모른다는 은호가 귀가 왕 크다는 뜻이냐고 하자 예준이 최악이라며 왕 크니까 왕 귀엽다는 말이라고 알려 준다",
+   "ja": {
+    "summary": "「ワンクワンギ」を知らないウノが「耳がとても大きい」という意味かと聞き、イェジュンが最悪だと言い、大きいからすごくかわいいという意味だと教える",
+    "keywords": [
+     "流行語",
+     "勘違い"
+    ],
+    "queries": [
+     "イェジュン 流行語",
+     "イェジュン 勘違い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho guesses a slang word means “king-size ears,” and a horrified Yejun explains it’s “super big, so super cute”",
+    "keywords": [
+     "slang",
+     "misunderstanding"
+    ],
+    "queries": [
+     "Yejun slang",
+     "Yejun misunderstanding"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎不懂流行語「wangkeuwanggwi」，猜是耳朵很大，藝俊說太糟了，是「很大所以很可愛」的意思",
+    "keywords": [
+     "流行語",
+     "誤會"
+    ],
+    "queries": [
+     "藝俊 流行語",
+     "藝俊 誤會"
+    ]
+   }
+  },
+  {
    "start": 631,
    "ko": "예준과 은호가 데뷔한 지 벌써 100일이라며 시간이 빨리 갔다고 말한다",
    "ja": {
@@ -152,43 +263,75 @@
   },
   {
    "start": 836,
-   "ko": "예준과 은호가 다섯 명이 함께하는 라이브를 늘리기 위해 노력하고 있다고 한다",
+   "ko": "예준이 윌리엄 대표를 대신해 블래스트가 이사를 가서 9월부터 5인 라이브를 계속할 수 있다고 발표하자 몰랐던 은호가 깜짝 놀란다",
    "ja": {
-    "summary": "イェジュンとウノ、5人そろうライブ配信を増やす努力をしていると言う",
+    "summary": "イェジュンがウィリアム代表に代わり、VLASTが引っ越すため9月から5人ライブを続けられると発表し、知らなかったウノが驚く",
     "keywords": [
-     "5人",
-     "ライブ配信",
-     "5人配信",
-     "全員ライブ"
+     "5人ライブ",
+     "引っ越し"
     ],
     "queries": [
-     "イェジュン 5人 ライブ配信",
-     "イェジュン 5人"
+     "イェジュン 5人ライブ",
+     "イェジュン 引っ越し"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho are working toward more full-group five-member streams",
+    "summary": "Speaking for CEO William, Yejun announces that VLAST is moving, so five-member streams can happen regularly from September, stunning Eunho",
     "keywords": [
-     "full-group",
-     "five-member streams",
      "five-member stream",
-     "full group live"
+     "moving"
     ],
     "queries": [
-     "Yejun full-group five-member streams",
-     "Yejun full-group"
+     "Yejun five-member stream",
+     "Yejun moving"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎表示正在努力增加五人合體直播",
+    "summary": "藝俊代替William代表宣布VLAST要搬家，九月起可以持續五人直播，不知情的銀虎大吃一驚",
     "keywords": [
-     "五人合體",
      "五人直播",
-     "全員直播"
+     "搬家"
     ],
     "queries": [
-     "藝俊 五人合體 五人直播",
-     "藝俊 五人合體"
+     "藝俊 五人直播",
+     "藝俊 搬家"
+    ]
+   }
+  },
+  {
+   "start": 915,
+   "ko": "예준만 회사 기밀을 안다는 걸 안 은호가 라인을 잘 타야 한다며 한노아 삼행시는 외압이 있었다고 취소하고 예라인으로 갈아타려 한다",
+   "ja": {
+    "summary": "イェジュンだけが会社の機密を知っていると分かったウノが、ラインが大事だと言い、ノアのあいうえお作文は圧力があったと取り消してイェラインに乗り換えようとする",
+    "keywords": [
+     "イェライン",
+     "乗り換え"
+    ],
+    "queries": [
+     "ウノ イェライン",
+     "ウノ 乗り換え"
+    ]
+   },
+   "en": {
+    "summary": "Seeing that only Yejun gets company secrets, Eunho disowns his Noah acrostic as written under pressure and tries to defect to the Ye line",
+    "keywords": [
+     "Ye line",
+     "switching sides"
+    ],
+    "queries": [
+     "Eunho Ye line",
+     "Eunho switching sides"
+    ]
+   },
+   "tw": {
+    "summary": "發現只有藝俊知道公司機密，銀虎說選邊站很重要，宣稱諾亞的三行詩是被施壓，想改投藝line",
+    "keywords": [
+     "藝line",
+     "換陣營"
+    ],
+    "queries": [
+     "銀虎 藝line",
+     "銀虎 換陣營"
     ]
    }
   },
@@ -267,6 +410,43 @@
    }
   },
   {
+   "start": 1135,
+   "ko": "입고 나온 굿즈 티셔츠를 자랑하던 은호가 모차렐라 치즈보다 잘 늘어나고 지구까지 닿는다고 과장한다",
+   "ja": {
+    "summary": "着ているグッズのTシャツを自慢するウノが、モッツァレラチーズより伸びて地球まで届くと大げさに言う",
+    "keywords": [
+     "グッズ",
+     "チーズ"
+    ],
+    "queries": [
+     "ウノ グッズ",
+     "ウノ チーズ"
+    ]
+   },
+   "en": {
+    "summary": "Showing off the merch T-shirt he’s wearing, Eunho claims it stretches better than mozzarella, all the way to Earth",
+    "keywords": [
+     "merch",
+     "cheese"
+    ],
+    "queries": [
+     "Eunho merch",
+     "Eunho cheese"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎炫耀身上的周邊T恤，誇張地說比莫札瑞拉起司還會牽絲，可以一路拉到地球",
+    "keywords": [
+     "周邊",
+     "起司"
+    ],
+    "queries": [
+     "銀虎 周邊",
+     "銀虎 起司"
+    ]
+   }
+  },
+  {
    "start": 1279,
    "ko": "은호가 밤비의 말만은 양쪽 귀로 듣고 양쪽 귀로 흘린다고 한다",
    "ja": {
@@ -310,38 +490,38 @@
   },
   {
    "start": 1356,
-   "ko": "예준과 은호가 스낵면을 먹으면서 왜 맨날 불닭볶음면을 먹는다고 하냐며 놀린다",
+   "ko": "은호와 예준이 스낵면 먹는 밤비가 왜 맨날 불닭볶음면을 먹는다고 하냐며 밤비에 대한 마음은 애증이라고 정리한다",
    "ja": {
-    "summary": "イェジュンとウノ、スナック麺を食べながらいつもブルダック炒め麺と言うのかとからかう",
+    "summary": "ウノとイェジュンが、辛くない麺を食べているバンビがなぜいつもプルダック炒め麺だと言うのかとからかい、愛憎だとまとめる",
     "keywords": [
-     "スナック麺",
-     "ブルダック炒め麺"
+     "バンビ",
+     "辛さ自慢"
     ],
     "queries": [
-     "イェジュン スナック麺 ブルダック炒め麺",
-     "イェジュン スナック麺"
+     "ウノ バンビ",
+     "ウノ 辛さ自慢"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho tease him for claiming to eat Buldak while actually eating Snack Ramen",
+    "summary": "Eunho and Yejun expose Bamby as a mild-noodle eater who claims to live on Buldak, and Eunho sums up his feelings as love-hate",
     "keywords": [
-     "Buldak",
-     "Snack Ramen"
+     "Bamby",
+     "spicy food"
     ],
     "queries": [
-     "Yejun Buldak Snack Ramen",
-     "Yejun Buldak"
+     "Eunho Bamby",
+     "Eunho spicy food"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎笑明明吃Snack Ramen卻老說吃火雞麵",
+    "summary": "銀虎和藝俊爆料斑比明明吃不辣的泡麵，卻老說自己吃火辣雞肉炒麵，最後總結是又愛又恨",
     "keywords": [
-     "Snack Ramen",
-     "火雞麵"
+     "斑比",
+     "愛恨交織"
     ],
     "queries": [
-     "藝俊 Snack Ramen 火雞麵",
-     "藝俊 Snack Ramen"
+     "銀虎 斑比",
+     "銀虎 愛恨交織"
     ]
    }
   },
@@ -386,6 +566,43 @@
      "銀虎 蛤蜊刀切麵 雞爪",
      "銀虎 蛤蜊刀切麵",
      "銀虎 細綠藻"
+    ]
+   }
+  },
+  {
+   "start": 1594,
+   "ko": "무서워하는 게 뭐냐는 질문에 노아 형이라고 답한 은호가 당황해 너무 사랑하고 존경한다고 수습한다",
+   "ja": {
+    "summary": "怖いものを聞かれて「ノア兄さん」と答えたウノが、慌てて大好きで尊敬していると取り繕う",
+    "keywords": [
+     "ノア",
+     "怖いもの"
+    ],
+    "queries": [
+     "ウノ ノア",
+     "ウノ 怖いもの"
+    ]
+   },
+   "en": {
+    "summary": "Asked what he fears, Eunho answers “Noah,” then scrambles to add how much he loves and respects him",
+    "keywords": [
+     "Noah",
+     "what he fears"
+    ],
+    "queries": [
+     "Eunho Noah",
+     "Eunho what he fears"
+    ]
+   },
+   "tw": {
+    "summary": "被問害怕什麼，銀虎回答「諾亞哥」，又趕緊補說自己非常愛他、尊敬他",
+    "keywords": [
+     "諾亞",
+     "害怕的東西"
+    ],
+    "queries": [
+     "銀虎 諾亞",
+     "銀虎 害怕的東西"
     ]
    }
   },
@@ -465,38 +682,75 @@
   },
   {
    "start": 1856,
-   "ko": "은호가 매운 음식을 먹는 수준이 노아와 비슷하다고 한다",
+   "ko": "은호가 자기 단점은 성격이 너무 맵다는 거라며 밤비는 비교 대상이 안 되고 노아와 맵기가 비슷하다고 한다",
    "ja": {
-    "summary": "ウノ、辛いものに対する耐性はノアと同じくらいと話す",
+    "summary": "ウノが自分の短所は性格が辛口すぎることだと言い、バンビは比較にならず、辛さはノアと同じくらいだと話す",
     "keywords": [
-     "辛いもの",
-     "耐性"
+     "辛口な性格",
+     "短所"
     ],
     "queries": [
-     "ウノ 辛いもの 耐性",
-     "ウノ 辛いもの"
+     "ウノ 辛口な性格",
+     "ウノ 短所"
     ]
    },
    "en": {
-    "summary": "Eunho says his spice tolerance is similar to Noah’s",
+    "summary": "Eunho names his flaw as being too “spicy” in personality, saying Bamby is no match and his heat level is on par with Noah’s",
     "keywords": [
-     "spice tolerance",
-     "spicy food"
+     "spicy personality",
+     "flaw"
     ],
     "queries": [
-     "Eunho spice tolerance spicy food",
-     "Eunho spice tolerance"
+     "Eunho spicy personality",
+     "Eunho flaw"
     ]
    },
    "tw": {
-    "summary": "銀虎說自己吃辣耐受度和諾亞差不多",
+    "summary": "銀虎說自己的缺點是個性太「辣」，斑比根本不能比，辣度跟諾亞差不多",
     "keywords": [
-     "吃辣",
-     "耐受度"
+     "辣的個性",
+     "缺點"
     ],
     "queries": [
-     "銀虎 吃辣 耐受度",
-     "銀虎 吃辣"
+     "銀虎 辣的個性",
+     "銀虎 缺點"
+    ]
+   }
+  },
+  {
+   "start": 1924,
+   "ko": "좋아하는 꽃으로 밤비꽃을 고른 은호에게 예준이 너는 밤비를 좋아한다며 너무 좋아해서 싫은 감정이 조금 생긴 거라고 분석한다",
+   "ja": {
+    "summary": "好きな花に「バンビの花」を挙げたウノに、イェジュンがお前はバンビが好きだ、好きすぎて少し嫌な感情が生まれたのだと分析する",
+    "keywords": [
+     "バンビの花",
+     "分析"
+    ],
+    "queries": [
+     "ウノ バンビの花",
+     "ウノ 分析"
+    ]
+   },
+   "en": {
+    "summary": "Eunho picks the “Bamby flower” as his favorite, and Yejun diagnoses him with liking Bamby so much that a bit of hate crept in",
+    "keywords": [
+     "Bamby flower",
+     "analysis"
+    ],
+    "queries": [
+     "Eunho Bamby flower",
+     "Eunho analysis"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說最喜歡的花是「斑比花」，藝俊分析他就是太喜歡斑比，喜歡到產生一點討厭的情緒",
+    "keywords": [
+     "斑比花",
+     "分析"
+    ],
+    "queries": [
+     "銀虎 斑比花",
+     "銀虎 分析"
     ]
    }
   },
@@ -573,6 +827,43 @@
     "queries": [
      "銀虎 相處 最自在",
      "銀虎 相處"
+    ]
+   }
+  },
+  {
+   "start": 2132,
+   "ko": "은호가 남들보다 잘하는 건 춤, 못하는 건 랩이라고 하고 세계 최고가 된다면 댄스 크루의 수장이 되겠다고 한다",
+   "ja": {
+    "summary": "ウノが人より得意なのはダンス、苦手なのはラップだと答え、世界一になるならダンスクルーのリーダーだと言う",
+    "keywords": [
+     "ダンス",
+     "ラップ"
+    ],
+    "queries": [
+     "ウノ ダンス",
+     "ウノ ラップ"
+    ]
+   },
+   "en": {
+    "summary": "Rapper Eunho lists dancing as his strength and rap as his weakness, and would like to lead the world’s best dance crew",
+    "keywords": [
+     "dancing",
+     "rap"
+    ],
+    "queries": [
+     "Eunho dancing",
+     "Eunho rap"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己比別人強的是跳舞、弱的是饒舌，要當世界第一的話想當舞團老大",
+    "keywords": [
+     "跳舞",
+     "饒舌"
+    ],
+    "queries": [
+     "銀虎 跳舞",
+     "銀虎 饒舌"
     ]
    }
   },
@@ -685,6 +976,117 @@
     "queries": [
      "銀虎 書 五秒倒數",
      "銀虎 書"
+    ]
+   }
+  },
+  {
+   "start": 2415,
+   "ko": "최장 수면 시간이 24시간이라는 은호에게 예준이 사람이 어떻게 그러냐고 묻자 그건 잠시 죽은 거라고 한다",
+   "ja": {
+    "summary": "最長睡眠時間が24時間だというウノに、イェジュンが人がそんなに寝られるのかと聞くと、それはしばらく死んでいたのだと答える",
+    "keywords": [
+     "睡眠時間",
+     "24時間"
+    ],
+    "queries": [
+     "ウノ 睡眠時間",
+     "ウノ 24時間"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s record is 24 hours of sleep, and when Yejun asks how that’s humanly possible, he says he was briefly dead",
+    "keywords": [
+     "sleep record",
+     "24 hours"
+    ],
+    "queries": [
+     "Eunho sleep record",
+     "Eunho 24 hours"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說最長睡過24小時，藝俊問人怎麼可能睡這麼久，他說那是暫時死掉了",
+    "keywords": [
+     "睡眠時間",
+     "24小時"
+    ],
+    "queries": [
+     "銀虎 睡眠時間",
+     "銀虎 24小時"
+    ]
+   }
+  },
+  {
+   "start": 2465,
+   "ko": "평생 한 가지만 먹는다면 바지락 많이 든 칼국수를 먹겠다는 은호에게 예준이 바지락 치킨을 만들어 주겠다고 하자 그건 안 된다고 정색한다",
+   "ja": {
+    "summary": "一生一つだけ食べるなら、アサリたっぷりのカルグクスだと言うウノに、イェジュンがアサリチキンを作ると言うと、それはだめだと真顔になる",
+    "keywords": [
+     "アサリカルグクス",
+     "アサリチキン"
+    ],
+    "queries": [
+     "ウノ アサリカルグクス",
+     "ウノ アサリチキン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho would eat clam noodle soup for life, only with extra clams, and draws the line when Yejun offers to invent clam fried chicken",
+    "keywords": [
+     "clam noodles",
+     "clam chicken"
+    ],
+    "queries": [
+     "Eunho clam noodles",
+     "Eunho clam chicken"
+    ]
+   },
+   "tw": {
+    "summary": "一輩子只能吃一種的話，銀虎選加很多蛤蜊的刀切麵，藝俊說要發明蛤蜊炸雞，他認真說不行",
+    "keywords": [
+     "蛤蜊刀切麵",
+     "蛤蜊炸雞"
+    ],
+    "queries": [
+     "銀虎 蛤蜊刀切麵",
+     "銀虎 蛤蜊炸雞"
+    ]
+   }
+  },
+  {
+   "start": 2561,
+   "ko": "칼국숫집에서 은호가 면을 무엇으로 만드냐고 물어서 깜짝 놀랐다는 예준의 말에 은호는 그게 먹을지 말지를 가르는 중요한 문제라고 한다",
+   "ja": {
+    "summary": "カルグクスの店でウノがどんな麺かと店員に尋ねて驚いたというイェジュンに、ウノはそれで頼むかどうかが決まる大事な問題だと言う",
+    "keywords": [
+     "カルグクス",
+     "こだわり"
+    ],
+    "queries": [
+     "ウノ カルグクス",
+     "ウノ こだわり"
+    ]
+   },
+   "en": {
+    "summary": "Yejun was shocked when Eunho quizzed a noodle shop about its noodles, and Eunho says the answer decides whether he orders at all",
+    "keywords": [
+     "noodles",
+     "picky expert"
+    ],
+    "queries": [
+     "Eunho noodles",
+     "Eunho picky expert"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說去刀切麵店時銀虎竟問店家用什麼麵，嚇了一跳，銀虎說那是決定要不要點的關鍵",
+    "keywords": [
+     "刀切麵",
+     "講究"
+    ],
+    "queries": [
+     "銀虎 刀切麵",
+     "銀虎 講究"
     ]
    }
   },
@@ -803,6 +1205,43 @@
    }
   },
   {
+   "start": 2898,
+   "ko": "요즘 좋아하는 숫자가 7이라며 곧 7월이라서라고 했다가 스포를 의심받은 예준이 밤비 생일이 있다고 둘러댄다",
+   "ja": {
+    "summary": "最近好きな数字は7で、もうすぐ7月だからと言ってネタバレを疑われたイェジュンが、バンビの誕生日があるとごまかす",
+    "keywords": [
+     "7月",
+     "ネタバレ"
+    ],
+    "queries": [
+     "イェジュン 7月",
+     "イェジュン ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s favorite number lately is 7 “because July is coming,” and when that sounds like a spoiler, he says it’s for Bamby’s birthday",
+    "keywords": [
+     "July",
+     "spoiler"
+    ],
+    "queries": [
+     "Yejun July",
+     "Yejun spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說最近喜歡數字7，因為快七月了，被懷疑劇透後趕緊說是因為有斑比生日",
+    "keywords": [
+     "七月",
+     "劇透"
+    ],
+    "queries": [
+     "藝俊 七月",
+     "藝俊 劇透"
+    ]
+   }
+  },
+  {
    "start": 3049,
    "ko": "예준이 매운 라면을 좋아하지만 고통스러울 정도의 매운맛은 구분한다고 한다",
    "ja": {
@@ -873,6 +1312,80 @@
     "queries": [
      "藝俊 藍色 寶礦力水得",
      "藝俊 藍色"
+    ]
+   }
+  },
+  {
+   "start": 3217,
+   "ko": "예준이 가장 아끼는 물건은 첫 앨범인데 아까워서 뜯지도 못해 안에 누구 포카가 들었는지도 모른다고 한다",
+   "ja": {
+    "summary": "イェジュンが一番大事なのは最初のアルバムで、もったいなくて開けられず、誰のトレカが入っているかも知らないと言う",
+    "keywords": [
+     "初アルバム",
+     "トレカ"
+    ],
+    "queries": [
+     "イェジュン 初アルバム",
+     "イェジュン トレカ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s most treasured possession is PLAVE’s first album, still sealed, so he has no idea whose photocard is inside",
+    "keywords": [
+     "first album",
+     "photocard"
+    ],
+    "queries": [
+     "Yejun first album",
+     "Yejun photocard"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說最珍惜的是首張專輯，捨不得拆開，所以也不知道裡面是誰的小卡",
+    "keywords": [
+     "首張專輯",
+     "小卡"
+    ],
+    "queries": [
+     "藝俊 首張專輯",
+     "藝俊 小卡"
+    ]
+   }
+  },
+  {
+   "start": 3258,
+   "ko": "갖고 싶은 건 도은호라는 예준이 이제 내 사람이 됐나 싶으면 저 멀리 가 있어서 마음을 모르겠다고 한다",
+   "ja": {
+    "summary": "欲しいのはト・ウノだと言うイェジュンが、自分のものになったと思った頃には遠くに行っていて、気持ちが分からないと嘆く",
+    "keywords": [
+     "ウノ",
+     "駆け引き"
+    ],
+    "queries": [
+     "イェジュン ウノ",
+     "イェジュン 駆け引き"
+    ]
+   },
+   "en": {
+    "summary": "What Yejun wants is Do Eunho, who drifts off every time he thinks he’s finally won him over",
+    "keywords": [
+     "Eunho",
+     "push and pull"
+    ],
+    "queries": [
+     "Yejun Eunho",
+     "Yejun push and pull"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說想擁有的是都銀虎，每次覺得他終於是自己人了，他又跑得遠遠的，搞不懂他的心",
+    "keywords": [
+     "銀虎",
+     "欲擒故縱"
+    ],
+    "queries": [
+     "藝俊 銀虎",
+     "藝俊 欲擒故縱"
     ]
    }
   },
@@ -951,6 +1464,43 @@
    }
   },
   {
+   "start": 3604,
+   "ko": "투명 인간 대신 무조건 타임머신을 고른 예준이 시간을 돌려 주식을 사겠다고 한다",
+   "ja": {
+    "summary": "透明人間より絶対タイムマシンだと言うイェジュンが、時間を戻して株を買うと言う",
+    "keywords": [
+     "タイムマシン",
+     "株"
+    ],
+    "queries": [
+     "イェジュン タイムマシン",
+     "イェジュン 株"
+    ]
+   },
+   "en": {
+    "summary": "Time machine over invisibility, no contest, says Yejun, who’d go back and buy stocks",
+    "keywords": [
+     "time machine",
+     "stocks"
+    ],
+    "queries": [
+     "Yejun time machine",
+     "Yejun stocks"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊毫不猶豫選時光機而不是隱形人，說要回到過去買股票",
+    "keywords": [
+     "時光機",
+     "股票"
+    ],
+    "queries": [
+     "藝俊 時光機",
+     "藝俊 股票"
+    ]
+   }
+  },
+  {
    "start": 3624,
    "ko": "예준이 발 사이즈가 280이라고 답한다",
    "ja": {
@@ -984,6 +1534,43 @@
     "queries": [
      "藝俊 鞋碼 280 mm",
      "藝俊 鞋碼"
+    ]
+   }
+  },
+  {
+   "start": 3656,
+   "ko": "거절을 잘 못한다는 예준에게 은호가 노라인으로 와 달라고 하자 예준이 말도 안 되는 소리 하지 말라며 바로 거절한다",
+   "ja": {
+    "summary": "断るのが苦手だというイェジュンに、ウノがノラインに来てと頼むと、ばかなことを言うなと即座に断られる",
+    "keywords": [
+     "断れない",
+     "ノライン"
+    ],
+    "queries": [
+     "イェジュン 断れない",
+     "イェジュン ノライン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he can’t refuse people, so Eunho invites him to the No line and gets refused on the spot",
+    "keywords": [
+     "can’t say no",
+     "No line"
+    ],
+    "queries": [
+     "Yejun can’t say no",
+     "Yejun No line"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己不太會拒絕人，銀虎測試邀他加入諾line，結果立刻被拒絕",
+    "keywords": [
+     "拒絕",
+     "諾line"
+    ],
+    "queries": [
+     "藝俊 拒絕",
+     "藝俊 諾line"
     ]
    }
   },
@@ -1025,39 +1612,113 @@
    }
   },
   {
-   "start": 3939,
-   "ko": "예준이 아직 가야 할 길이 멀다고 말한다",
+   "start": 3800,
+   "ko": "자서전 제목을 고래는 포유류다로 정한 예준이 고래의 삶을 설명하다 막혀 다음 질문으로 넘어간다",
    "ja": {
-    "summary": "イェジュン、まだ先は長いと語る",
+    "summary": "自伝のタイトルを「クジラは哺乳類だ」に決めたイェジュンが、クジラの生き方を説明しようとして詰まり、次の質問に逃げる",
     "keywords": [
-     "先は長い",
-     "語る"
+     "自伝",
+     "クジラ"
     ],
     "queries": [
-     "イェジュン 先は長い 語る",
-     "イェジュン 先は長い"
+     "イェジュン 自伝",
+     "イェジュン クジラ"
     ]
    },
    "en": {
-    "summary": "Yejun says he still has a long way to go",
+    "summary": "Yejun titles his autobiography “Whales Are Mammals,” gets stuck explaining the life of a whale, and hurries to the next question",
     "keywords": [
-     "long way to go",
-     "journey"
+     "autobiography",
+     "whale"
     ],
     "queries": [
-     "Yejun long way to go journey",
-     "Yejun long way to go"
+     "Yejun autobiography",
+     "Yejun whale"
     ]
    },
    "tw": {
-    "summary": "藝俊表示還有很長的路要走",
+    "summary": "藝俊把自傳書名定為《鯨魚是哺乳類》，卻說不出鯨魚的一生，趕緊跳到下一題",
     "keywords": [
-     "很長的路",
-     "尚需努力"
+     "自傳",
+     "鯨魚"
     ],
     "queries": [
-     "藝俊 很長的路 尚需努力",
-     "藝俊 很長的路"
+     "藝俊 自傳",
+     "藝俊 鯨魚"
+    ]
+   }
+  },
+  {
+   "start": 3850,
+   "ko": "꿈도 안 꾸고 푹 잤다던 예준이 자기는 플리 꿈을 꿨다는 은호의 말에 갑자기 놀이동산에 간 꿈이 기억났다고 한다",
+   "ja": {
+    "summary": "夢も見ずに熟睡したと言うイェジュンが、自分はPLLIの夢を見たというウノの言葉に、急に遊園地へ行った夢を思い出したと言う",
+    "keywords": [
+     "夢",
+     "PLLI"
+    ],
+    "queries": [
+     "イェジュン 夢",
+     "イェジュン PLLI"
+    ]
+   },
+   "en": {
+    "summary": "Yejun slept dreamlessly, until Eunho says he dreamed of PLLI, and suddenly Yejun recalls a dream of them all at an amusement park",
+    "keywords": [
+     "dream",
+     "PLLI"
+    ],
+    "queries": [
+     "Yejun dream",
+     "Yejun PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說睡得很熟沒作夢，一聽銀虎說夢到PLLI，馬上改口說想起夢到一起去遊樂園",
+    "keywords": [
+     "夢",
+     "PLLI"
+    ],
+    "queries": [
+     "藝俊 夢",
+     "藝俊 PLLI"
+    ]
+   }
+  },
+  {
+   "start": 3939,
+   "ko": "자신에 대한 만족도가 70%라는 예준이 아직 갈 길이 멀다며 플리들의 만족도와 함께 쌓아 가겠다고 한다",
+   "ja": {
+    "summary": "自分への満足度は70%だというイェジュンが、まだ道のりは長いと言い、PLLIの満足度と一緒に積み上げていくと話す",
+    "keywords": [
+     "満足度",
+     "70%"
+    ],
+    "queries": [
+     "イェジュン 満足度",
+     "イェジュン 70%"
+    ]
+   },
+   "en": {
+    "summary": "Yejun rates his satisfaction with himself at 70%, saying there’s a long way to go and he’ll build it up along with PLLI’s",
+    "keywords": [
+     "satisfaction",
+     "70%"
+    ],
+    "queries": [
+     "Yejun satisfaction",
+     "Yejun 70%"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說對自己的滿意度是70%，路還很長，要和PLLI的滿意度一起累積",
+    "keywords": [
+     "滿意度",
+     "70%"
+    ],
+    "queries": [
+     "藝俊 滿意度",
+     "藝俊 70%"
     ]
    }
   },
@@ -1099,6 +1760,43 @@
    }
   },
   {
+   "start": 4084,
+   "ko": "가장 기억에 남는 선물이 데뷔라는 예준이 혼자였으면 못 했을 거라며 멤버와 직원, 플리에게 고마워하고 은호는 플레이브 하자는 전화를 떠올린다",
+   "ja": {
+    "summary": "一番の贈り物はデビューだというイェジュンが、一人ではできなかったとメンバーと社員、PLLIに感謝し、ウノがPLAVEに誘われた電話を振り返る",
+    "keywords": [
+     "デビュー",
+     "贈り物"
+    ],
+    "queries": [
+     "イェジュン デビュー",
+     "イェジュン 贈り物"
+    ]
+   },
+   "en": {
+    "summary": "Yejun calls his debut the greatest gift, impossible without the members, staff and PLLI, and Eunho recalls the call asking him to join PLAVE",
+    "keywords": [
+     "debut",
+     "gift"
+    ],
+    "queries": [
+     "Yejun debut",
+     "Yejun gift"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說最難忘的禮物是出道，沒有成員、員工和PLLI就做不到，銀虎也想起藝俊邀他加入PLAVE的那通電話",
+    "keywords": [
+     "出道",
+     "禮物"
+    ],
+    "queries": [
+     "藝俊 出道",
+     "藝俊 禮物"
+    ]
+   }
+  },
+  {
    "start": 4246,
    "ko": "은호가 연습에 한 번도 늦지 않던 예준이 못 일어났다고 해 아픈 줄 알았다고 한다",
    "ja": {
@@ -1132,6 +1830,43 @@
     "queries": [
      "銀虎 爬不起來 生病",
      "銀虎 爬不起來"
+    ]
+   }
+  },
+  {
+   "start": 4278,
+   "ko": "은호와 친해지려면 파스타를 맛있게 먹어 주고 바지락칼국수를 일주일에 다섯 번 먹으면 된다고 한다",
+   "ja": {
+    "summary": "ウノと仲良くなるには、彼のパスタをおいしく食べ、アサリカルグクスを週5回食べればいいと言う",
+    "keywords": [
+     "仲良くなる方法",
+     "パスタ"
+    ],
+    "queries": [
+     "ウノ 仲良くなる方法",
+     "ウノ パスタ"
+    ]
+   },
+   "en": {
+    "summary": "To befriend Eunho, you must enjoy his pasta and eat clam noodle soup with him five times a week",
+    "keywords": [
+     "how to befriend",
+     "pasta"
+    ],
+    "queries": [
+     "Eunho how to befriend",
+     "Eunho pasta"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說想跟他變熟，要津津有味吃他做的義大利麵，再加上一週五次蛤蜊刀切麵",
+    "keywords": [
+     "變熟的方法",
+     "義大利麵"
+    ],
+    "queries": [
+     "銀虎 變熟的方法",
+     "銀虎 義大利麵"
     ]
    }
   },
@@ -1173,6 +1908,80 @@
    }
   },
   {
+   "start": 4368,
+   "ko": "첫눈 올 때 플리들과 방송하고 싶다는 예준의 말에 감동하던 은호가 뚝스는 놀지도 못하고 일해야 한다는 걸 깨닫고 공포 영화라고 한다",
+   "ja": {
+    "summary": "初雪の日にPLLIと配信したいというイェジュンに感動したウノが、トゥクスは遊べず働くことになると気づき、ホラー映画だと言う",
+    "keywords": [
+     "初雪",
+     "トゥクス"
+    ],
+    "queries": [
+     "イェジュン 初雪",
+     "イェジュン トゥクス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun wants to stream with PLLI on the first snow. Romantic, thinks Eunho, until he realizes the Dduks would be stuck working, making it a horror movie",
+    "keywords": [
+     "first snow",
+     "Dduks"
+    ],
+    "queries": [
+     "Yejun first snow",
+     "Yejun Dduks"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說初雪時想和PLLI一起直播，銀虎正感動，發現Dduks得加班，說這根本是恐怖片",
+    "keywords": [
+     "初雪",
+     "Dduks"
+    ],
+    "queries": [
+     "藝俊 初雪",
+     "藝俊 Dduks"
+    ]
+   }
+  },
+  {
+   "start": 4497,
+   "ko": "평생 한식만 먹겠다던 예준이 평생 한 가지 음식으로는 햄버거를 골라 은호가 방금 한식이라고 하지 않았냐고 따진다",
+   "ja": {
+    "summary": "一生韓国料理だけを選んだイェジュンが、一生一つの料理ならハンバーガーだと答え、ウノがさっき韓国料理と言ったではないかと突っ込む",
+    "keywords": [
+     "韓国料理",
+     "ハンバーガー"
+    ],
+    "queries": [
+     "イェジュン 韓国料理",
+     "イェジュン ハンバーガー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun swears he’d eat only Korean food forever, then picks hamburgers as his one food for life, and Eunho demands an explanation",
+    "keywords": [
+     "Korean food",
+     "hamburger"
+    ],
+    "queries": [
+     "Yejun Korean food",
+     "Yejun hamburger"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊才說一輩子只吃韓國料理，被問只能吃一種食物時卻選漢堡，銀虎質問剛剛不是說韓食嗎",
+    "keywords": [
+     "韓國料理",
+     "漢堡"
+    ],
+    "queries": [
+     "藝俊 韓國料理",
+     "藝俊 漢堡"
+    ]
+   }
+  },
+  {
    "start": 4535,
    "ko": "예준이 맛이 다양하다는 이유로 평생 무료 치킨을 고른다",
    "ja": {
@@ -1210,39 +2019,76 @@
    }
   },
   {
-   "start": 4698,
-   "ko": "예준과 은호가 나만 믿고 따라오라는 한마디를 건넨다",
+   "start": 4584,
+   "ko": "행복이란 별거 없다는 예준의 대답을 은호가 잘못 알아듣자 예준이 내가 별거 없다는 거냐고 발끈한다",
    "ja": {
-    "summary": "イェジュンとウノ、自分だけを信じてついてきてと一言",
+    "summary": "幸せとは「大したことじゃない」というイェジュンの答えをウノが聞き違え、イェジュンが俺が大したことないのかとむきになる",
     "keywords": [
-     "信じて",
-     "ついてきて"
+     "幸せ",
+     "誤解"
     ],
     "queries": [
-     "イェジュン 信じて ついてきて",
-     "イェジュン 信じて"
+     "イェジュン 幸せ",
+     "イェジュン 誤解"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho tell fans to trust and follow them",
+    "summary": "Happiness is “nothing special,” answers Yejun, Eunho gets lost, and Yejun snaps, “So I’m nothing special?”",
     "keywords": [
-     "trust",
-     "follow them"
+     "happiness",
+     "misunderstanding"
     ],
     "queries": [
-     "Yejun trust follow them",
-     "Yejun trust"
+     "Yejun happiness",
+     "Yejun misunderstanding"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎對粉絲說只要相信並跟著他們",
+    "summary": "藝俊說幸福「沒什麼特別的」，銀虎聽錯反問，藝俊激動地說「你是說我沒什麼嗎」",
     "keywords": [
-     "相信",
-     "跟著他們"
+     "幸福",
+     "誤會"
     ],
     "queries": [
-     "藝俊 相信 跟著他們",
-     "藝俊 相信"
+     "藝俊 幸福",
+     "藝俊 誤會"
+    ]
+   }
+  },
+  {
+   "start": 4698,
+   "ko": "5년 뒤에는 월드투어를 하고 있을 것 같다는 예준에게 은호가 꼭 책임져 달라고 하자 나만 믿고 따라오라고 한다",
+   "ja": {
+    "summary": "5年後はワールドツアーをしていると思うというイェジュンに、ウノが必ず責任を取ってほしいと言うと、俺を信じてついてこいと答える",
+    "keywords": [
+     "ワールドツアー",
+     "5年後"
+    ],
+    "queries": [
+     "イェジュン ワールドツアー",
+     "イェジュン 5年後"
+    ]
+   },
+   "en": {
+    "summary": "In five years, Yejun sees PLAVE on a world tour, and when Eunho asks him to take care of them, he says, “Just trust me and follow”",
+    "keywords": [
+     "world tour",
+     "five years later"
+    ],
+    "queries": [
+     "Yejun world tour",
+     "Yejun five years later"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說五年後應該在開世界巡演，銀虎拜託他負責到底，他說「相信我，跟我走」",
+    "keywords": [
+     "世界巡演",
+     "五年後"
+    ],
+    "queries": [
+     "藝俊 世界巡演",
+     "藝俊 五年後"
     ]
    }
   },
@@ -1364,6 +2210,43 @@
    }
   },
   {
+   "start": 5260,
+   "ko": "소지품을 소개하려고 준비해 둔 가방 소환 주문 가온나를 뒤늦게 떠올린 은호와 예준이 가방이 순간 이동한 척한다",
+   "ja": {
+    "summary": "持ち物紹介用に準備したかばんを呼ぶ呪文「カオンナ」を後から思い出したウノとイェジュンが、かばんが瞬間移動してきたふりをする",
+    "keywords": [
+     "呪文",
+     "かばん"
+    ],
+    "queries": [
+     "ウノ 呪文",
+     "ウノ かばん"
+    ]
+   },
+   "en": {
+    "summary": "They belatedly remember the “gaonna” summoning spell they’d prepared for their bags and act as if the bags had teleported in",
+    "keywords": [
+     "spell",
+     "bag"
+    ],
+    "queries": [
+     "Eunho spell",
+     "Eunho bag"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和藝俊後來才想起準備好的召喚包包咒語「gaonna」，假裝包包是瞬間移動來的",
+    "keywords": [
+     "咒語",
+     "包包"
+    ],
+    "queries": [
+     "銀虎 咒語",
+     "銀虎 包包"
+    ]
+   }
+  },
+  {
    "start": 5375,
    "ko": "예준이 프로가 아니라 에어팟 3세대를 쓴다고 밝힌다",
    "ja": {
@@ -1397,6 +2280,43 @@
     "queries": [
      "藝俊 第三代 AirPods",
      "藝俊 第三代"
+    ]
+   }
+  },
+  {
+   "start": 5394,
+   "ko": "에어팟 프로 이야기를 하던 은호가 프로 식사는 잡수셨냐며 말장난을 하자 예준이 최악이라며 어떻게 받아야 하냐고 난감해한다",
+   "ja": {
+    "summary": "AirPods Proの話をしていたウノがプロにかけたダジャレを言い、イェジュンが最悪だ、どう返せばいいのかと困る",
+    "keywords": [
+     "AirPods",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ AirPods",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho makes a pun on AirPods “Pro,” and Yejun calls it the worst, at a loss for how to respond",
+    "keywords": [
+     "AirPods",
+     "pun"
+    ],
+    "queries": [
+     "Eunho AirPods",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "聊到AirPods Pro時銀虎講了諧音冷笑話，藝俊直說太糟了，不知道該怎麼接",
+    "keywords": [
+     "AirPods",
+     "冷笑話"
+    ],
+    "queries": [
+     "銀虎 AirPods",
+     "銀虎 冷笑話"
     ]
    }
   },
@@ -1660,6 +2580,43 @@
    }
   },
   {
+   "start": 6242,
+   "ko": "얼마 전 은호가 아무 날도 아닌데 고맙다며 향수를 선물했다고 예준이 공개하고 아까워서 아직 못 쓰고 있다고 한다",
+   "ja": {
+    "summary": "少し前、ウノが何でもない日に感謝の気持ちだと香水をくれたとイェジュンが明かし、もったいなくてまだ使えないと言う",
+    "keywords": [
+     "香水",
+     "贈り物"
+    ],
+    "queries": [
+     "イェジュン 香水",
+     "イェジュン 贈り物"
+    ]
+   },
+   "en": {
+    "summary": "Yejun reveals that Eunho gave him perfume on an ordinary day just to say thanks, and he hasn’t been able to bring himself to use it",
+    "keywords": [
+     "perfume",
+     "gift"
+    ],
+    "queries": [
+     "Yejun perfume",
+     "Yejun gift"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊透露不久前銀虎在普通的日子送香水道謝，他捨不得到現在還沒用",
+    "keywords": [
+     "香水",
+     "禮物"
+    ],
+    "queries": [
+     "藝俊 香水",
+     "藝俊 禮物"
+    ]
+   }
+  },
+  {
    "start": 6334,
    "ko": "은호가 헤어스프레이를 손에 먼저 뿌려 비빈 다음 머리를 세팅한다",
    "ja": {
@@ -1693,6 +2650,43 @@
     "queries": [
      "銀虎 定型噴霧 搓開",
      "銀虎 定型噴霧"
+    ]
+   }
+  },
+  {
+   "start": 6446,
+   "ko": "자기 댓글만 안 읽어 준다고 삐진 하민의 글을 확인하니 은호 형은 니베아를 눈에 바르냐는 질문이라 은호가 아이디어에 감탄한다",
+   "ja": {
+    "summary": "自分の書き込みだけ読んでくれないとすねたハミンの投稿を見ると、ウノ兄さんはニベアのリップを目に塗るのかという質問で、ウノが発想に感心する",
+    "keywords": [
+     "ハミン",
+     "すねる"
+    ],
+    "queries": [
+     "ウノ ハミン",
+     "ウノ すねる"
+    ]
+   },
+   "en": {
+    "summary": "Hamin sulks that they only skip his messages, which turn out to ask if red-eyed Eunho puts his tinted Nivea on his eyes, and Eunho applauds the idea",
+    "keywords": [
+     "Hamin",
+     "sulking"
+    ],
+    "queries": [
+     "Eunho Hamin",
+     "Eunho sulking"
+    ]
+   },
+   "tw": {
+    "summary": "河玟氣大家只漏讀他的留言，一看原來是問紅眼睛的銀虎是不是把妮維雅護唇膏塗在眼睛上，銀虎佩服這個創意",
+    "keywords": [
+     "河玟",
+     "鬧彆扭"
+    ],
+    "queries": [
+     "銀虎 河玟",
+     "銀虎 鬧彆扭"
     ]
    }
   },
@@ -1893,6 +2887,43 @@
     "queries": [
      "銀虎 音準 音源",
      "銀虎 音準"
+    ]
+   }
+  },
+  {
+   "start": 7010,
+   "ko": "은호와 예준이 손잡고 노래하는 모습이 보기 좋다는 노라인 댓글이 올라오자 예준이 신고해 달라고 하고 은호는 하민에게 미안하다고 한다",
+   "ja": {
+    "summary": "ウノとイェジュンが手をつないで歌う姿が素敵だというノラインのコメントに、イェジュンが通報してほしいと言い、ウノはハミンに謝る",
+    "keywords": [
+     "ノライン",
+     "コメント"
+    ],
+    "queries": [
+     "イェジュン ノライン",
+     "イェジュン コメント"
+    ]
+   },
+   "en": {
+    "summary": "A comment signed “the No line” admires Yejun and Eunho singing hand in hand, Yejun asks for it to be reported, and Eunho apologizes to Hamin",
+    "keywords": [
+     "No line",
+     "comment"
+    ],
+    "queries": [
+     "Yejun No line",
+     "Yejun comment"
+    ]
+   },
+   "tw": {
+    "summary": "有署名「諾line」的留言稱讚藝俊和銀虎牽手唱歌很溫馨，藝俊要大家檢舉，銀虎則向河玟道歉",
+    "keywords": [
+     "諾line",
+     "留言"
+    ],
+    "queries": [
+     "藝俊 諾line",
+     "藝俊 留言"
     ]
    }
   },

@@ -77,6 +77,43 @@
    }
   },
   {
+   "start": 369,
+   "ko": "노아가 먹겠다던 감자튀김을 남기고는 하민에게 왜 음식을 남기냐고 하자 하민이 가스라이팅이라고 하고 노아는 양보한 거라고 한다",
+   "ja": {
+    "summary": "ノアが食べると言ったポテトを残し、ハミンになぜ残すのかと言ったので、ハミンはガスライティングだと言い、ノアは譲ったのだと言う",
+    "keywords": [
+     "ポテト",
+     "ガスライティング"
+    ],
+    "queries": [
+     "ハミン ポテト",
+     "ハミン ガスライティング"
+    ]
+   },
+   "en": {
+    "summary": "Noah left the fries he’d promised to eat and asked Hamin why he wasted food. Hamin calls it gaslighting, Noah calls it generosity",
+    "keywords": [
+     "fries",
+     "gaslighting"
+    ],
+    "queries": [
+     "Hamin fries",
+     "Hamin gaslighting"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要吃薯條卻沒吃完，還問河玟為什麼剩下，河玟說這是情緒勒索，諾亞說是讓給他",
+    "keywords": [
+     "薯條",
+     "情緒勒索"
+    ],
+    "queries": [
+     "河玟 薯條",
+     "河玟 情緒勒索"
+    ]
+   }
+  },
+  {
    "start": 407,
    "ko": "노아와 하민이 햄버거 이름은 몰라도 새우가 들어갔다는 단서를 찾는다",
    "ja": {
@@ -115,38 +152,38 @@
   },
   {
    "start": 488,
-   "ko": "노아와 하민이 찬 된장찌개와 아이스 된장찌개가 다르게 들린다며 비교한다",
+   "ko": "아이스 된장찌개를 미는 노아가 아이스 아메리카노처럼 미국식으로 말한 거라고 하자 하민이 미국인이냐고 묻는다",
    "ja": {
-    "summary": "ノアとハミン、冷たいテンジャンチゲとアイステンジャンチゲの響きを比べる",
+    "summary": "アイステンジャンチゲを推すノアが、アイスアメリカーノのようなアメリカ式の言い方だと言うと、ハミンがアメリカ人ですかと聞く",
     "keywords": [
-     "テンジャンチゲ",
-     "アイス"
+     "アイステンジャンチゲ",
+     "アメリカ式"
     ],
     "queries": [
-     "ノア テンジャンチゲ アイス",
-     "ノア テンジャンチゲ"
+     "ノア アイステンジャンチゲ",
+     "ノア アメリカ式"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin compare how cold doenjang stew sounds versus iced doenjang stew",
+    "summary": "Noah defends “iced doenjang-jjigae” as American-style naming, like iced Americano, and Hamin asks if he’s American",
     "keywords": [
-     "doenjang stew",
-     "iced doenjang stew"
+     "iced doenjang-jjigae",
+     "American-style"
     ],
     "queries": [
-     "Noah doenjang stew home stream",
-     "Noah home stream iced doenjang stew"
+     "Noah iced doenjang-jjigae",
+     "Noah American-style"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟比較冷的大醬湯與冰大醬湯聽起來有何不同",
+    "summary": "力推「冰大醬湯」的諾亞說這是像冰美式一樣的美式說法，河玟反問他是美國人嗎",
     "keywords": [
-     "大醬湯",
-     "冰大醬湯"
+     "冰大醬湯",
+     "美式"
     ],
     "queries": [
-     "諾亞 大醬湯 居家直播",
-     "諾亞 居家直播 冰大醬湯"
+     "諾亞 冰大醬湯",
+     "諾亞 美式"
     ]
    }
   },
@@ -188,6 +225,43 @@
    }
   },
   {
+   "start": 649,
+   "ko": "하민이 드라마 레이스에 나온 노아의 연기를 발성에 문제가 있었다고 지적하고 치즈 발성도 인정하냐고 묻는다",
+   "ja": {
+    "summary": "ハミンが、ドラマ『レース』に出たノアの演技は発声に問題があったと指摘し、チーズ発声も認めるかと聞く",
+    "keywords": [
+     "ドラマ出演",
+     "演技"
+    ],
+    "queries": [
+     "ハミン ドラマ出演",
+     "ハミン 演技"
+    ]
+   },
+   "en": {
+    "summary": "Hamin critiques Noah’s delivery in the drama “Race” and asks if he admits to his cheesy voice as well",
+    "keywords": [
+     "Race",
+     "acting"
+    ],
+    "queries": [
+     "Hamin Race",
+     "Hamin acting"
+    ]
+   },
+   "tw": {
+    "summary": "河玟點評諾亞在影集《Race》裡的演技發聲有問題，還問他承不承認自己是「起司發聲」",
+    "keywords": [
+     "影集",
+     "演技"
+    ],
+    "queries": [
+     "河玟 影集",
+     "河玟 演技"
+    ]
+   }
+  },
+  {
    "start": 691,
    "ko": "노아가 평소 빵을 잘 안 먹지만 프로틴으로 만든 빵은 즐겨 먹는다는 대사를 재연한다",
    "ja": {
@@ -225,44 +299,113 @@
    }
   },
   {
-   "start": 799,
-   "ko": "노아와 하민이 방송을 보고 있다면 한 번 더 출연시켜 달라고 감독에게 부탁한다",
+   "start": 773,
+   "ko": "레이스 PD가 윌리엄 대표님의 친구라는 하민의 말에 노아가 자기는 낙하산이었다고 인정한다",
    "ja": {
-    "summary": "ノアとハミン、監督が見ていたらもう一度出演させてとお願い",
+    "summary": "『レース』のPDがウィリアム代表の友人だというハミンの話に、ノアがコネ出演だったと認める",
     "keywords": [
-     "もう一度",
-     "お願い",
-     "監督へのお願い",
-     "再出演"
+     "コネ出演",
+     "代表"
     ],
     "queries": [
-     "ノア もう一度 お願い",
-     "ノア もう一度"
+     "ハミン コネ出演",
+     "ハミン 代表"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin ask the director watching to cast them for another appearance",
+    "summary": "Hamin mentions the “Race” producer is CEO William’s friend, and Noah owns up to getting the part through connections",
     "keywords": [
-     "another appearance",
-     "request to director",
-     "return appearance"
+     "connections",
+     "CEO"
     ],
     "queries": [
-     "Noah another appearance request to director",
-     "Noah another appearance"
+     "Hamin connections",
+     "Hamin CEO"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟拜託正在收看的導演再給一次演出機會",
+    "summary": "河玟說《Race》的製作人是William代表的朋友，諾亞承認自己是靠關係演出",
     "keywords": [
-     "演出機會",
-     "再次出演",
-     "向導演喊話",
-     "再度出演"
+     "靠關係",
+     "代表"
     ],
     "queries": [
-     "諾亞 演出機會 再次出演",
-     "諾亞 演出機會"
+     "河玟 靠關係",
+     "河玟 代表"
+    ]
+   }
+  },
+  {
+   "start": 799,
+   "ko": "감독에게 재출연을 부탁하던 노아 옆에서 하민이 이제 낙하산이 아니라 제트기를 타겠다고 하고 둘이 서로 주연을 하겠다고 한다",
+   "ja": {
+    "summary": "監督に再出演を頼むノアの横で、ハミンがもうコネではなくジェット機で行くと言い、2人とも主演をやりたがる",
+    "keywords": [
+     "主演争い",
+     "ジェット機"
+    ],
+    "queries": [
+     "ノア 主演争い",
+     "ノア ジェット機"
+    ]
+   },
+   "en": {
+    "summary": "As Noah begs the director for another role, Hamin says he’s trading the parachute for a jet, and both insist on being the lead",
+    "keywords": [
+     "lead role",
+     "jet"
+    ],
+    "queries": [
+     "Noah lead role",
+     "Noah jet"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞拜託導演再找他演，河玟說這次不坐「降落傘」要坐噴射機，兩人還搶當主角",
+    "keywords": [
+     "主角",
+     "噴射機"
+    ],
+    "queries": [
+     "諾亞 主角",
+     "諾亞 噴射機"
+    ]
+   }
+  },
+  {
+   "start": 890,
+   "ko": "전날 방송에서 자기 커버곡이 나오는데 렉이 걸려 염소처럼 들렸다며 노아가 끊기는 소리를 흉내 낸다",
+   "ja": {
+    "summary": "前日の配信で自分のカバー曲が流れたがラグでヤギのように聞こえたと、ノアが途切れた音をまねる",
+    "keywords": [
+     "カバー曲",
+     "ラグ"
+    ],
+    "queries": [
+     "ノア カバー曲",
+     "ノア ラグ"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls his cover playing on the previous day’s stream with so much lag he sounded like a goat, and imitates it",
+    "keywords": [
+     "cover song",
+     "lag"
+    ],
+    "queries": [
+     "Noah cover song",
+     "Noah lag"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說前一天直播播他的翻唱曲時卡頓到像山羊叫，還模仿斷斷續續的聲音",
+    "keywords": [
+     "翻唱曲",
+     "卡頓"
+    ],
+    "queries": [
+     "諾亞 翻唱曲",
+     "諾亞 卡頓"
     ]
    }
   },
@@ -351,10 +494,47 @@
    }
   },
   {
-   "start": 1138,
-   "ko": "노아와 하민이 비브라토를 정박에 넣지 않고 조금씩 밀어야 한다고 설명한다",
+   "start": 1006,
+   "ko": "노아가 하민의 솔로 앨범은 트로트에 랩을 넣으면 되겠다며 기가 막히게 프로듀싱해 주겠다고 한다",
    "ja": {
-    "summary": "ノアとハミン、ビブラートを拍の頭ではなく少しずつ遅らせると解説",
+    "summary": "ノアが、ハミンのソロアルバムはトロットにラップを入れればいい、見事にプロデュースしてあげると言う",
+    "keywords": [
+     "ソロアルバム",
+     "トロット"
+    ],
+    "queries": [
+     "ノア ソロアルバム",
+     "ノア トロット"
+    ]
+   },
+   "en": {
+    "summary": "Noah pitches Hamin’s solo album as trot with rap verses and promises to produce it brilliantly",
+    "keywords": [
+     "solo album",
+     "trot"
+    ],
+    "queries": [
+     "Noah solo album",
+     "Noah trot"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說河玟的個人專輯可以做成韓式演歌加饒舌，保證幫他製作得超棒",
+    "keywords": [
+     "個人專輯",
+     "韓式演歌"
+    ],
+    "queries": [
+     "諾亞 個人專輯",
+     "諾亞 韓式演歌"
+    ]
+   }
+  },
+  {
+   "start": 1138,
+   "ko": "트로트를 혼자 연습해 본 노아가 끝 음이 박자보다 늦게 나오고 비브라토도 계속 밀려야 해서 신경 쓰느라 집중이 안 된다고 한다",
+   "ja": {
+    "summary": "トロットを一人で練習してみたノアが、語尾を遅らせビブラートもずらし続けるのに気を取られて集中できないと言う",
     "keywords": [
      "ビブラート",
      "遅らせる",
@@ -366,7 +546,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Hamin explain how to delay the vibrato slightly behind the beat",
+    "summary": "After practicing trot alone, Noah says laying back the endings and dragging the vibrato takes so much thought he can’t focus",
     "keywords": [
      "delay",
      "vibrato",
@@ -378,7 +558,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟說明顫音不要放正拍，要稍微延後",
+    "summary": "自己練過韓式演歌的諾亞說，尾音要慢半拍、抖音也要一直往後拖，顧著這些就無法專心",
     "keywords": [
      "顫音",
      "稍微延後",
@@ -387,6 +567,80 @@
     "queries": [
      "諾亞 顫音 稍微延後",
      "諾亞 顫音 韓式演歌"
+    ]
+   }
+  },
+  {
+   "start": 1225,
+   "ko": "연습생 때와 비교해 자기가 어떻게 달라졌냐는 하민의 질문에 노아가 귀여운 멍텅구리에서 귀여운 개구리가 됐다고 한다",
+   "ja": {
+    "summary": "練習生の頃と比べてどう変わったかとハミンに聞かれ、ノアがかわいいおバカさんからかわいいカエルになったと言う",
+    "keywords": [
+     "カエル",
+     "練習生時代"
+    ],
+    "queries": [
+     "ノア カエル",
+     "ノア 練習生時代"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks how he’s changed since trainee days, and Noah says he went from a cute dummy to a cute frog",
+    "keywords": [
+     "frog",
+     "trainee days"
+    ],
+    "queries": [
+     "Noah frog",
+     "Noah trainee days"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問自己跟練習生時比有什麼變化，諾亞說從可愛的呆瓜變成可愛的青蛙",
+    "keywords": [
+     "青蛙",
+     "練習生"
+    ],
+    "queries": [
+     "諾亞 青蛙",
+     "諾亞 練習生"
+    ]
+   }
+  },
+  {
+   "start": 1363,
+   "ko": "하민이 설레는 반존대를 해 보자고 하자 노아가 진지는 잡쌌어라고 해 하민이 그건 별로라고 한다",
+   "ja": {
+    "summary": "ハミンがときめく「タメ口混じりの敬語」をやろうと言うと、ノアが妙に古風な食事の挨拶をし、ハミンがそれは微妙だと言う",
+    "keywords": [
+     "タメ口混じりの敬語",
+     "寸劇"
+    ],
+    "queries": [
+     "ノア タメ口混じりの敬語",
+     "ノア 寸劇"
+    ]
+   },
+   "en": {
+    "summary": "Hamin suggests fluttery half-polite speech, Noah comes out with an old-timey “Hast thou dined?”, and Hamin isn’t impressed",
+    "keywords": [
+     "half-polite speech",
+     "skit"
+    ],
+    "queries": [
+     "Noah half-polite speech",
+     "Noah skit"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提議說讓人心動的半敬語，諾亞卻像老人家一樣問「用過膳了沒」，河玟說這個不行",
+    "keywords": [
+     "半敬語",
+     "情境劇"
+    ],
+    "queries": [
+     "諾亞 半敬語",
+     "諾亞 情境劇"
     ]
    }
   },
@@ -551,6 +805,43 @@
    }
   },
   {
+   "start": 1975,
+   "ko": "헬스에 미친 남자 친구 때문에 고민이라는 토론 주제를 읽던 하민이 이분은 노아라고 한다",
+   "ja": {
+    "summary": "ジムに夢中な彼氏に悩むという討論テーマを読んでいたハミンが、この人はノアだと言う",
+    "keywords": [
+     "討論バトル",
+     "ジム通い"
+    ],
+    "queries": [
+     "ハミン 討論バトル",
+     "ハミン ジム通い"
+    ]
+   },
+   "en": {
+    "summary": "Reading a debate prompt about a gym-obsessed boyfriend, Hamin concludes, “This person is Noah”",
+    "keywords": [
+     "debate battle",
+     "gym rat"
+    ],
+    "queries": [
+     "Hamin debate battle",
+     "Hamin gym rat"
+    ]
+   },
+   "tw": {
+    "summary": "河玟唸到「男友沉迷健身」的辯論題目，直接說這個人就是諾亞",
+    "keywords": [
+     "辯論對決",
+     "健身狂"
+    ],
+    "queries": [
+     "河玟 辯論對決",
+     "河玟 健身狂"
+    ]
+   }
+  },
+  {
    "start": 2026,
    "ko": "노아와 하민이 아침 안부 카톡까지 피지크로 보낸다는 운동 고민을 읽는다",
    "ja": {
@@ -596,81 +887,112 @@
   },
   {
    "start": 2155,
-   "ko": "노아와 하민이 같이 시간을 보내려는데 운동만 신경 쓰는 형의 사연을 다룬다",
+   "ko": "토론에서 여자 친구 입장이 된 하민이 술 한번 마시려고 운동까지 따라갔는데 나는 2순위라며 이런 헬창 남친과는 만나면 안 된다고 한다",
    "ja": {
-    "summary": "ノアとハミン、一緒に過ごしたいのに兄が筋トレばかり気にする相談を扱う",
+    "summary": "討論で彼女側に立ったハミンが、お酒のためにジムまで付き合ったのに自分は2番目だと、そんな彼氏とは別れるべきだと言う",
     "keywords": [
-     "筋トレ",
-     "気にする",
-     "筋トレ悩み"
+     "討論バトル",
+     "ジム通いの彼氏"
     ],
     "queries": [
-     "ノア 筋トレ 気にする",
-     "ノア 筋トレ悩み 気にする"
+     "ハミン 討論バトル",
+     "ハミン ジム通いの彼氏"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin discuss a concern about an older friend obsessing over workouts instead of spending time together",
+    "summary": "Arguing the girlfriend’s side, Hamin says she even joined the workout just to get a drink, still comes second, and should leave him",
     "keywords": [
-     "obsessing",
-     "workouts",
-     "fitness dilemma"
+     "debate battle",
+     "gym boyfriend"
     ],
     "queries": [
-     "Noah obsessing workouts",
-     "Noah obsessing fitness dilemma"
+     "Hamin debate battle",
+     "Hamin gym boyfriend"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟討論想一起相處，哥哥卻只在意健身的煩惱",
+    "summary": "辯論中站在女友立場的河玟說，為了喝杯酒還陪去健身，自己卻永遠排第二，這種男友不能交",
     "keywords": [
-     "在意",
-     "健身",
-     "健身煩惱"
+     "辯論對決",
+     "健身男友"
     ],
     "queries": [
-     "諾亞 在意 健身",
-     "諾亞 在意 健身煩惱"
+     "河玟 辯論對決",
+     "河玟 健身男友"
+    ]
+   }
+  },
+  {
+   "start": 2214,
+   "ko": "헬창 남친 편이 된 노아가 오늘 어깨 운동은 어땠어, 근육도 째졌어 하며 티키타카가 된다고 1인 2역으로 반론한다",
+   "ja": {
+    "summary": "ジム彼氏の味方になったノアが、「今日の肩トレどうだった？」「筋肉も裂けたよ」と一人二役で会話は成り立つと反論する",
+    "keywords": [
+     "討論バトル",
+     "一人二役"
+    ],
+    "queries": [
+     "ノア 討論バトル",
+     "ノア 一人二役"
+    ]
+   },
+   "en": {
+    "summary": "Defending the gym boyfriend, Noah plays both halves of a couple’s chat about shoulder day to prove the banter works",
+    "keywords": [
+     "debate battle",
+     "playing both parts"
+    ],
+    "queries": [
+     "Noah debate battle",
+     "Noah playing both parts"
+    ]
+   },
+   "tw": {
+    "summary": "替健身男友辯護的諾亞一人分飾兩角，演出「今天練肩如何」的對話，主張這樣也能聊得來",
+    "keywords": [
+     "辯論對決",
+     "一人分飾兩角"
+    ],
+    "queries": [
+     "諾亞 辯論對決",
+     "諾亞 一人分飾兩角"
     ]
    }
   },
   {
    "start": 2348,
-   "ko": "노아와 하민이 생각이 헬스에 지배된 사람의 입장을 설명한다",
+   "ko": "하민이 헬스에 지배된 사람은 아인슈페너를 마셨다고 해도 칼로리부터 따지며 모든 말이 운동으로 끝난다고 해 노아가 졌다고 인정한다",
    "ja": {
-    "summary": "ノアとハミン、頭が筋トレに支配される人の立場を説明",
+    "summary": "ハミンが、ジムに支配された人はアインシュペナーを飲んだと言ってもカロリーの話になり、すべて運動で終わると言い、ノアが負けを認める",
     "keywords": [
-     "筋トレ",
-     "支配される",
-     "筋トレ悩み"
+     "討論バトル",
+     "カロリー"
     ],
     "queries": [
-     "ノア 筋トレ 支配される",
-     "ノア 筋トレ悩み 支配される"
+     "ハミン 討論バトル",
+     "ハミン カロリー"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin explain the mindset of someone dominated by gym training",
+    "summary": "Hamin argues that gym-brained people turn even an Einspänner into a calorie lecture, and Noah concedes defeat",
     "keywords": [
-     "dominated",
-     "gym training",
-     "fitness dilemma"
+     "debate battle",
+     "calories"
     ],
     "queries": [
-     "Noah dominated gym training",
-     "Noah dominated fitness dilemma"
+     "Hamin debate battle",
+     "Hamin calories"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟解釋腦袋被健身支配的人的立場",
+    "summary": "河玟說滿腦子健身的人連聽到喝維也納咖啡都先算熱量，話題永遠以運動收尾，諾亞認輸",
     "keywords": [
-     "健身",
-     "支配",
-     "健身煩惱"
+     "辯論對決",
+     "熱量"
     ],
     "queries": [
-     "諾亞 健身 支配",
-     "諾亞 健身煩惱 支配"
+     "河玟 辯論對決",
+     "河玟 熱量"
     ]
    }
   },
@@ -718,6 +1040,43 @@
    }
   },
   {
+   "start": 2548,
+   "ko": "꼰대 토론에서 노아가 윌리엄 대표님이 말을 놓으라고 해도 리엄아라고는 못 하지 않냐고 예를 들었다가 한 살 차이라는 지적에 무너진다",
+   "ja": {
+    "summary": "討論でノアが、ウィリアム代表にタメ口でいいと言われても「リアム」とは呼べないと例えるが、1歳差の話だと指摘され崩れる",
+    "keywords": [
+     "討論バトル",
+     "呼び方"
+    ],
+    "queries": [
+     "ノア 討論バトル",
+     "ノア 呼び方"
+    ]
+   },
+   "en": {
+    "summary": "In the debate Noah argues you’d never call CEO William “Liam” even if he dropped formalities, until Hamin notes it’s about a one-year gap",
+    "keywords": [
+     "debate battle",
+     "William"
+    ],
+    "queries": [
+     "Noah debate battle",
+     "Noah William"
+    ]
+   },
+   "tw": {
+    "summary": "辯論時諾亞舉例，就算William代表說不用敬語也不能叫他「Liam啊」，卻被提醒題目是差一歲而破功",
+    "keywords": [
+     "辯論對決",
+     "稱呼"
+    ],
+    "queries": [
+     "諾亞 辯論對決",
+     "諾亞 稱呼"
+    ]
+   }
+  },
+  {
    "start": 2660,
    "ko": "노아와 하민이 최근 알게 된 한 살 어린 동생과의 말투 문제를 소개한다",
    "ja": {
@@ -759,172 +1118,186 @@
   },
   {
    "start": 2723,
-   "ko": "하민이 오이라는 가상의 형이 말을 놓으라고 하면 어떻게 할지 질문받는다",
+   "ko": "노아가 오이라는 형을 예로 들어 반말을 할 거냐고 묻자 하민이 며칠 전 먹은 오이소박이가 생각나 집중력을 잃는다",
    "ja": {
-    "summary": "ハミン、架空の兄オイにタメ口でいいと言われたらどうするか質問",
+    "summary": "ノアが「キュウリ」という名の兄を例にタメ口で呼ぶのかと聞くと、ハミンは数日前のオイキムチを思い出し集中力を失う",
     "keywords": [
-     "タメ口",
-     "討論コーナー",
-     "言葉遣い"
+     "キュウリ",
+     "討論バトル"
     ],
     "queries": [
-     "ハミン タメ口 討論コーナー",
-     "ハミン タメ口 言葉遣い"
+     "ハミン キュウリ",
+     "ハミン 討論バトル"
     ]
    },
    "en": {
-    "summary": "Hamin is asked what he would do if fictional older friend Oi allowed casual speech",
+    "summary": "Noah invents an older friend named “Cucumber” to test him on casual speech, and Hamin loses focus remembering cucumber kimchi",
     "keywords": [
-     "Oi",
-     "casual speech",
-     "debate segment",
-     "speech etiquette"
+     "cucumber",
+     "debate battle"
     ],
     "queries": [
-     "Hamin Oi casual speech",
-     "Hamin Oi debate segment"
+     "Hamin cucumber",
+     "Hamin debate battle"
     ]
    },
    "tw": {
-    "summary": "河玟被問虛構的哥哥Oi讓他說平語時會怎麼做",
+    "summary": "諾亞假設有個叫「小黃瓜」的哥哥，問會不會對他說半語，河玟卻想起前幾天吃的小黃瓜泡菜而分心",
     "keywords": [
-     "Oi",
-     "平語",
-     "辯論環節",
-     "說話禮節"
+     "小黃瓜",
+     "辯論對決"
     ],
     "queries": [
-     "河玟 Oi 平語",
-     "河玟 Oi 辯論環節"
+     "河玟 小黃瓜",
+     "河玟 辯論對決"
     ]
    }
   },
   {
    "start": 2886,
-   "ko": "노아와 하민이 빠른년생은 학교도 같이 들어온 경우라며 구분한다",
+   "ko": "노아가 빠른년생은 나라에서 같은 학년으로 인정했으니 괜찮지만 그게 아닌데 이름을 부르면 예의가 없는 거라고 한다",
    "ja": {
-    "summary": "ノアとハミン、早生まれは同じ学年になる場合だと区別",
+    "summary": "ノアが、早生まれは国が同学年と認めたからいいが、そうでないのに名前で呼ぶのは礼儀がないと言う",
     "keywords": [
      "早生まれ",
-     "同じ学年",
-     "討論コーナー",
-     "言葉遣い"
+     "礼儀"
     ],
     "queries": [
-     "ノア 早生まれ 同じ学年",
-     "ノア 早生まれ 討論コーナー"
+     "ノア 早生まれ",
+     "ノア 礼儀"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin distinguish early-year births as cases of starting school in the same grade",
+    "summary": "Noah accepts early-birthday kids as equals since the state put them in the same grade, but anyone else using his name is just rude",
     "keywords": [
-     "early-year births",
-     "same grade",
-     "debate segment",
-     "speech etiquette"
+     "early birthday",
+     "manners"
     ],
     "queries": [
-     "Noah early-year births same grade",
-     "Noah early-year births debate segment"
+     "Noah early birthday",
+     "Noah manners"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟區分快年生是因年初出生而提早入學成為同屆",
+    "summary": "諾亞說早生入學的人是國家認定的同屆所以可以，其他人直呼名字就是沒禮貌",
     "keywords": [
-     "年初出生",
-     "同屆",
-     "辯論環節",
-     "說話禮節"
+     "早生",
+     "禮貌"
     ],
     "queries": [
-     "諾亞 年初出生 同屆",
-     "諾亞 年初出生 辯論環節"
+     "諾亞 早生",
+     "諾亞 禮貌"
+    ]
+   }
+  },
+  {
+   "start": 2965,
+   "ko": "학교를 한 해 더 다닌 사람을 뭐라고 부르는지 몰라 꿀은생, 재수생까지 나오다 유급생에 겨우 도착한다",
+   "ja": {
+    "summary": "学校をもう1年通う人を何と呼ぶか思い出せず、変な造語や浪人生まで飛び出し、やっと留年生にたどり着く",
+    "keywords": [
+     "留年生",
+     "討論バトル"
+    ],
+    "queries": [
+     "ノア 留年生",
+     "ノア 討論バトル"
+    ]
+   },
+   "en": {
+    "summary": "Neither can recall the word for a student held back a year, so they go through made-up terms before landing on it",
+    "keywords": [
+     "held back",
+     "debate battle"
+    ],
+    "queries": [
+     "Noah held back",
+     "Noah debate battle"
+    ]
+   },
+   "tw": {
+    "summary": "兩人想不起來多讀一年的學生叫什麼，從自創詞講到重考生，最後才想到留級生",
+    "keywords": [
+     "留級生",
+     "辯論對決"
+    ],
+    "queries": [
+     "諾亞 留級生",
+     "諾亞 辯論對決"
     ]
    }
   },
   {
    "start": 3015,
-   "ko": "노아와 하민이 편하게 말하라는 허락의 범위를 놓고 의견을 나눈다",
+   "ko": "노아가 말을 편하게 하라는 것과 호칭을 편하게 하라는 건 다르다며 호칭도 괜찮은지 한 번 더 묻는 게 예의라고 한다",
    "ja": {
-    "summary": "ノアとハミン、気楽に話せと言う許可はどこまでタメ口を認めるか意見を交わす",
+    "summary": "ノアが、タメ口でいいのと呼び捨てでいいのは別で、呼び方もいいか確認するのが礼儀だと言う",
     "keywords": [
-     "許可",
-     "タメ口",
-     "討論コーナー",
-     "言葉遣い"
+     "呼び方",
+     "礼儀"
     ],
     "queries": [
-     "ノア 許可 タメ口",
-     "ノア 許可 討論コーナー"
+     "ノア 呼び方",
+     "ノア 礼儀"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin debate how far permission to use casual speech extends",
+    "summary": "Noah argues that dropping formal speech isn’t the same as dropping titles, and that it’s polite to ask about both",
     "keywords": [
-     "permission",
-     "casual speech",
-     "debate segment",
-     "speech etiquette"
+     "titles",
+     "manners"
     ],
     "queries": [
-     "Noah permission casual speech",
-     "Noah permission debate segment"
+     "Noah titles",
+     "Noah manners"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟交換對「輕鬆說話」的許可究竟能用多少平語的意見",
+    "summary": "諾亞說「可以說半語」和「可以直呼名字」不同，再確認一次稱呼才有禮貌",
     "keywords": [
-     "許可",
-     "平語",
-     "辯論環節",
-     "說話禮節"
+     "稱呼",
+     "禮貌"
     ],
     "queries": [
-     "諾亞 許可 平語",
-     "諾亞 許可 辯論環節"
+     "諾亞 稱呼",
+     "諾亞 禮貌"
     ]
    }
   },
   {
-   "start": 3142,
-   "ko": "노아와 하민이 말이 맞으면 꼰대가 아니라는 결론을 내놓는다",
+   "start": 3107,
+   "ko": "토론 중 머리를 너무 많이 쓴 하민이 자기 입장을 잊고 노아의 의견을 말해 버리자 둘 다 꼰대가 맞는지 아닌지 헷갈려 머리 아프다며 넘어간다",
    "ja": {
-    "summary": "ノアとハミン、言っていることが正しければ「説教くさい年長者（コンデ）」ではないという結論",
+    "summary": "討論で頭を使いすぎたハミンが自分の立場を忘れノアの意見を言ってしまい、2人とも混乱して頭が痛いと次へ進む",
     "keywords": [
-     "老害",
-     "討論コーナー",
-     "言葉遣い",
-     "コンデ",
-     "説教くさい"
+     "討論バトル",
+     "混乱"
     ],
     "queries": [
-     "ノア 老害 討論コーナー",
-     "ノア 老害 言葉遣い"
+     "ハミン 討論バトル",
+     "ハミン 混乱"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin conclude someone is not a kkondae if what they say is right",
+    "summary": "Hamin overworks his brain, forgets his side and argues Noah’s, and both get so confused they move on with headaches",
     "keywords": [
-     "kkondae",
-     "debate segment",
-     "speech etiquette"
+     "debate battle",
+     "confusion"
     ],
     "queries": [
-     "Noah kkondae debate segment",
-     "Noah kkondae speech etiquette"
+     "Hamin debate battle",
+     "Hamin confusion"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟認為說得有道理就不算倚老賣老",
+    "summary": "辯論到用腦過度的河玟忘了自己的立場，說成諾亞的意見，兩人越講越亂，喊頭痛後直接跳過",
     "keywords": [
-     "有道理",
-     "倚老賣老",
-     "辯論環節",
-     "說話禮節"
+     "辯論對決",
+     "混亂"
     ],
     "queries": [
-     "諾亞 有道理 倚老賣老",
-     "諾亞 有道理 辯論環節"
+     "河玟 辯論對決",
+     "河玟 混亂"
     ]
    }
   },
@@ -1116,6 +1489,43 @@
    }
   },
   {
+   "start": 3915,
+   "ko": "하민의 진또배기를 들은 노아가 나보다 잘하는 걸 인정한다며 포지션을 트로트로 바꾸라고 한다",
+   "ja": {
+    "summary": "ハミンの「ジントベギ」を聞いたノアが、自分より上手いと認め、ポジションをトロットに変えろと言う",
+    "keywords": [
+     "ジントベギ",
+     "トロット"
+    ],
+    "queries": [
+     "ノア ジントベギ",
+     "ノア トロット"
+    ]
+   },
+   "en": {
+    "summary": "After Hamin’s “Jinttobaegi,” Noah admits he’s been beaten and tells him to switch his position to trot",
+    "keywords": [
+     "Jinttobaegi",
+     "trot"
+    ],
+    "queries": [
+     "Noah Jinttobaegi",
+     "Noah trot"
+    ]
+   },
+   "tw": {
+    "summary": "聽完河玟的〈Jinttobaegi〉，諾亞承認他比自己強，叫他把定位改成韓式演歌",
+    "keywords": [
+     "Jinttobaegi",
+     "韓式演歌"
+    ],
+    "queries": [
+     "諾亞 Jinttobaegi",
+     "諾亞 韓式演歌"
+    ]
+   }
+  },
+  {
    "start": 3974,
    "ko": "노아가 진성의 안동역에서를 진성으로 부르겠다며 말장난한다",
    "ja": {
@@ -1268,6 +1678,43 @@
    }
   },
   {
+   "start": 4583,
+   "ko": "박상철의 무조건을 부르다 하민이 카피추의 개사곡을 떠올려 대서양을 건너 인도 여자를 만난다는 가사와 아기 상어 노래를 들려준다",
+   "ja": {
+    "summary": "パク・サンチョルの「無条件」から、ハミンがお笑いキャラ「カピチュ」の替え歌を思い出し、サメの家族の替え歌まで歌う",
+    "keywords": [
+     "替え歌",
+     "サメの家族"
+    ],
+    "queries": [
+     "ハミン 替え歌",
+     "ハミン サメの家族"
+    ]
+   },
+   "en": {
+    "summary": "Singing “Unconditional” reminds Hamin of comedian Kapichu’s parodies, and he performs a few lines, “Baby Shark” included",
+    "keywords": [
+     "parody song",
+     "Baby Shark"
+    ],
+    "queries": [
+     "Hamin parody song",
+     "Hamin Baby Shark"
+    ]
+   },
+   "tw": {
+    "summary": "唱〈無條件〉時河玟想起諧星Kapichu的改編歌，還唱了鯊魚寶寶的惡搞版",
+    "keywords": [
+     "改編歌",
+     "鯊魚寶寶"
+    ],
+    "queries": [
+     "河玟 改編歌",
+     "河玟 鯊魚寶寶"
+    ]
+   }
+  },
+  {
    "start": 4631,
    "ko": "노아가 박상철의 무조건이 목소리와 잘 어울린다는 평을 듣는다",
    "ja": {
@@ -1338,6 +1785,43 @@
     "queries": [
      "河玟 Jang Min-ho 連理枝",
      "河玟 Jang Min-ho"
+    ]
+   }
+  },
+  {
+   "start": 4884,
+   "ko": "하민이 부른 연리지를 노아가 우리의 사랑이 열린다는 뜻인 줄 알고 오픈 더 도어냐고 한다",
+   "ja": {
+    "summary": "ハミンが歌った「連理枝（ヨルリジ）」を、ノアが「愛が開く（ヨルリジ）」だと思い、オープン・ザ・ドアかと言う",
+    "keywords": [
+     "連理枝",
+     "聞き間違い"
+    ],
+    "queries": [
+     "ノア 連理枝",
+     "ノア 聞き間違い"
+    ]
+   },
+   "en": {
+    "summary": "Noah mishears Hamin’s song title “Yeolliji” (entwined trees) as “our love opens” and goes, “Open the door?”",
+    "keywords": [
+     "Yeolliji",
+     "misheard"
+    ],
+    "queries": [
+     "Noah Yeolliji",
+     "Noah misheard"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把河玟唱的〈連理枝〉聽成「愛情打開了」，還說是「Open the door」嗎",
+    "keywords": [
+     "連理枝",
+     "聽錯"
+    ],
+    "queries": [
+     "諾亞 連理枝",
+     "諾亞 聽錯"
     ]
    }
   },
@@ -1717,75 +2201,112 @@
   },
   {
    "start": 6391,
-   "ko": "노아와 하민이 마지막 곡은 힘을 빼고 말하듯 부르라고 코치한다",
+   "ko": "마지막 곡 소녀를 부르는 하민에게 노아가 힘을 빼고 말하듯이 불러 보라고 즉석 레슨을 한다",
    "ja": {
-    "summary": "ノアとハミン、最後の曲は力を抜いて話すように歌うと助言",
+    "summary": "最後の曲「少女」を歌うハミンに、ノアが力を抜いて話すように歌えと即席レッスンをする",
     "keywords": [
-     "力を抜いて",
-     "話すように"
+     "少女",
+     "歌のレッスン"
     ],
     "queries": [
-     "ノア 力を抜いて 話すように",
-     "ノア 力を抜いて"
+     "ノア 少女",
+     "ノア 歌のレッスン"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin coach singing the last song like speaking with a relaxed voice",
+    "summary": "As Hamin sings the last song, “A Little Girl,” Noah gives him an on-the-spot lesson: relax and sing like you’re talking",
     "keywords": [
-     "like speaking",
-     "relaxed voice"
+     "A Little Girl",
+     "vocal lesson"
     ],
     "queries": [
-     "Noah like speaking relaxed voice",
-     "Noah like speaking"
+     "Noah A Little Girl",
+     "Noah vocal lesson"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟指導最後一首要放輕鬆、像說話一樣唱",
+    "summary": "最後一首〈少女〉時，諾亞當場指導河玟放鬆、像說話一樣唱",
     "keywords": [
-     "放輕鬆",
-     "像說話一樣"
+     "少女",
+     "歌唱指導"
     ],
     "queries": [
-     "諾亞 放輕鬆 像說話一樣",
-     "諾亞 放輕鬆"
+     "諾亞 少女",
+     "諾亞 歌唱指導"
+    ]
+   }
+  },
+  {
+   "start": 6512,
+   "ko": "노래 미쳤다는 댓글이 도레미쳤다로 올라오자 노아가 도부터 도까지 칠까요라고 하고 하민은 도가 지나치시네요라고 받는다",
+   "ja": {
+    "summary": "「歌がやばい（ノレミチョッタ）」が「ドレミチョッタ」と書かれ、ノアがドからドまで弾こうかと言い、ハミンが「度（ド）が過ぎます」と返す",
+    "keywords": [
+     "ドレミ",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ノア ドレミ",
+     "ノア ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Comments turn “the song’s crazy” into a “do-re-mi” pun, Noah offers to play the whole scale, and Hamin quips he’s gone too far past “do”",
+    "keywords": [
+     "do-re-mi",
+     "pun"
+    ],
+    "queries": [
+     "Noah do-re-mi",
+     "Noah pun"
+    ]
+   },
+   "tw": {
+    "summary": "留言把「歌太扯」寫成「Do Re Mi」諧音，諾亞說要從Do彈到Do嗎，河玟回他「Do過頭了」",
+    "keywords": [
+     "Do Re Mi",
+     "諧音"
+    ],
+    "queries": [
+     "諾亞 Do Re Mi",
+     "諾亞 諧音"
     ]
    }
   },
   {
    "start": 6563,
-   "ko": "노아와 하민이 오늘 방송이면 오방알 아니냐며 미국식 발음으로 뱅송이라고 설명한다",
+   "ko": "오늘 방송 알찼다의 줄임말이 왜 오방알이 아니라 오뱅알이냐는 하민에게 노아가 방송을 미국식으로 뱅송이라고 한 거라고 우긴다",
    "ja": {
-    "summary": "ノアとハミン、オバンアルのはずと言い、放送の米国風発音でオベンアルと説明",
+    "summary": "「今日の配信は充実」の略がなぜ「オバンアル」でなく「オベンアル」なのかと聞くハミンに、ノアが「バンソン」のアメリカ式発音だと言い張る",
     "keywords": [
-     "オバンアル",
-     "オベンアル"
+     "オベンアル",
+     "アメリカ式"
     ],
     "queries": [
-     "ノア オバンアル オベンアル",
-     "ノア オバンアル"
+     "ノア オベンアル",
+     "ノア アメリカ式"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin say it should be Obangal, explaining Obaengal with an American-style pronunciation of broadcast",
+    "summary": "Hamin asks why the phrase for “a packed stream” is “obaengal,” not “obangal,” and Noah insists it’s the American way to say “bangsong”",
     "keywords": [
-     "Obangal",
-     "Obaengal"
+     "obaengal",
+     "American-style"
     ],
     "queries": [
-     "Noah Obangal Obaengal",
-     "Noah Obangal"
+     "Noah obaengal",
+     "Noah American-style"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟說應是Obangal，解釋把直播用美式口音念成baengsong就變成Obaengal",
+    "summary": "河玟問「今天直播很充實」的縮寫為何是「obaengal」，諾亞硬說是把「放送」用美式發音唸",
     "keywords": [
-     "Obangal",
-     "Obaengal"
+     "obaengal",
+     "美式發音"
     ],
     "queries": [
-     "諾亞 Obangal Obaengal",
-     "諾亞 Obangal"
+     "諾亞 obaengal",
+     "諾亞 美式發音"
     ]
    }
   },
@@ -1823,6 +2344,43 @@
     "queries": [
      "諾亞 自拍形式 截圖時間",
      "諾亞 自拍形式"
+    ]
+   }
+  },
+  {
+   "start": 6724,
+   "ko": "하민이 은호 형 몰라요라고 하자 노아가 은호가 아프다는 줄 알고 걱정하다 생일 얘기라는 걸 알게 된다",
+   "ja": {
+    "summary": "ハミンが「ウノ兄さん、知らないんですか」と言うと、ノアがウノは体調が悪いのかと勘違いし、誕生日の話だと気づく",
+    "keywords": [
+     "ウノの誕生日",
+     "勘違い"
+    ],
+    "queries": [
+     "ノア ウノの誕生日",
+     "ノア 勘違い"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says, “You don’t know about Eunho?” and Noah fears he’s sick, until he realizes it’s about his birthday",
+    "keywords": [
+     "Eunho’s birthday",
+     "misunderstanding"
+    ],
+    "queries": [
+     "Noah Eunho’s birthday",
+     "Noah misunderstanding"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說「銀虎哥的事你不知道嗎」，諾亞以為銀虎生病了，後來才知道是要過生日",
+    "keywords": [
+     "銀虎生日",
+     "誤會"
+    ],
+    "queries": [
+     "諾亞 銀虎生日",
+     "諾亞 誤會"
     ]
    }
   },

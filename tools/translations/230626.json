@@ -4,159 +4,260 @@
  "episodes": [
   {
    "start": 114,
-   "ko": "예준·은호·하민이 옷을 바꿔 입은 뒤 새 옷이 예쁘다는 댓글을 읽는다",
+   "ko": "예준과 은호만 검은 옷으로 바뀌자 하민이 세제에 먹물을 넣고 빨래를 잘못한 거 아니냐며 자기만 왕따라고 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、着替えた後新衣装がかわいいとのコメントを読む",
+    "summary": "イェジュンとウノだけ衣装が黒くなり、ハミンが洗剤に墨を入れて洗濯に失敗したのではと言い、自分だけ仲間外れだとすねる",
     "keywords": [
      "新衣装",
-     "かわいい",
-     "衣装替え",
-     "新コーデ"
+     "仲間外れ"
     ],
     "queries": [
-     "イェジュン 新衣装 かわいい",
-     "イェジュン 新衣装"
+     "ハミン 新衣装",
+     "ハミン 仲間外れ"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin read praise for pretty new outfits after changing",
+    "summary": "Only Yejun and Eunho have new black outfits, so Hamin accuses them of doing laundry with ink and sulks about being left out",
     "keywords": [
-     "pretty",
-     "new outfits",
-     "outfit change",
-     "new styling"
+     "new outfit",
+     "left out"
     ],
     "queries": [
-     "Yejun pretty new outfits",
-     "Yejun pretty"
+     "Hamin new outfit",
+     "Hamin left out"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟換裝後唸出新衣服好看的留言",
+    "summary": "只有藝俊和銀虎換了黑色衣服，河玟說他們是洗衣精加了墨汁洗壞了，還說自己被排擠",
     "keywords": [
      "新衣服",
-     "換裝",
-     "新穿搭"
+     "被排擠"
     ],
     "queries": [
-     "藝俊 新衣服 換裝",
-     "藝俊 新衣服"
+     "河玟 新衣服",
+     "河玟 被排擠"
     ]
    }
   },
   {
    "start": 291,
-   "ko": "예준·은호·하민이 플리라고 바로 대답했는데 송출 지연 때문에 고민한 것처럼 보였다고 해명한다",
+   "ko": "칼국수와 플리 중 하나를 고르라는 질문에 머뭇거린 은호가 바로 플리라고 했는데 방송이 늦게 나간 거라고 해명한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、すぐPLLIと答えたが配信遅延で悩んで見えたと釈明",
+    "summary": "カルグクスとPLLIのどちらかと聞かれてためらったウノが、すぐPLLIと答えたのに配信が遅れて流れただけだと釈明する",
     "keywords": [
-     "配信遅延",
-     "悩んで見えた"
+     "カルグクス",
+     "言い訳"
     ],
     "queries": [
-     "イェジュン 配信遅延 悩んで見えた",
-     "イェジュン 配信遅延"
+     "ウノ カルグクス",
+     "ウノ 言い訳"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin explain stream delay made their immediate PLLI answer look like hesitation",
+    "summary": "Asked to choose between kalguksu and PLLI, Eunho hesitates, then claims he said PLLI at once and the stream was just lagging",
     "keywords": [
-     "stream delay",
-     "hesitation"
+     "kalguksu",
+     "excuse"
     ],
     "queries": [
-     "Yejun stream delay hesitation",
-     "Yejun stream delay"
+     "Eunho kalguksu",
+     "Eunho excuse"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟解釋立刻回答PLLI，卻因轉播延遲看起來像在猶豫",
+    "summary": "被問刀切麵和PLLI選哪個，猶豫了一下的銀虎辯稱自己馬上就說PLLI，是直播延遲",
     "keywords": [
-     "轉播延遲",
-     "猶豫"
+     "刀切麵",
+     "辯解"
     ],
     "queries": [
-     "藝俊 轉播延遲 猶豫",
-     "藝俊 轉播延遲"
+     "銀虎 刀切麵",
+     "銀虎 辯解"
     ]
    }
   },
   {
-   "start": 464,
-   "ko": "예준·은호·하민이 면을 칼로 썰어서 칼국수라는 설명을 한다",
+   "start": 320,
+   "ko": "플리들이 올린 칼국수 사진만 봐도 맛을 안다는 은호가 국물 농도와 면까지 장문으로 평가했다고 하자 하민이 요리사인 줄 알았다고 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、麺を包丁で切るからカルグクスと説明",
+    "summary": "PLLIが載せたカルグクスの写真を見るだけで味が分かるウノが、スープの濃さや麺まで長文で評価したと言い、ハミンが料理人かと思ったと返す",
     "keywords": [
-     "麺",
-     "包丁で切る"
+     "カルグクス",
+     "料理人"
     ],
     "queries": [
-     "イェジュン 麺 包丁で切る",
-     "イェジュン 麺"
+     "ウノ カルグクス",
+     "ウノ 料理人"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin explain kalguksu is named for knife-cut noodles",
+    "summary": "Eunho can taste kalguksu from a photo alone and wrote PLLI long critiques of their broth and noodles, and Hamin took him for a chef",
     "keywords": [
-     "knife-cut",
-     "noodles"
+     "kalguksu",
+     "chef"
     ],
     "queries": [
-     "Yejun knife-cut noodles",
-     "Yejun knife-cut"
+     "Eunho kalguksu",
+     "Eunho chef"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟解釋刀切麵因以刀切麵條而得名",
+    "summary": "銀虎說光看PLLI上傳的刀切麵照片就知道味道，還長篇評論湯頭和麵條，河玟說以為他是廚師",
     "keywords": [
-     "刀切",
-     "麵條"
+     "刀切麵",
+     "廚師"
     ],
     "queries": [
-     "藝俊 刀切 麵條",
-     "藝俊 刀切"
+     "銀虎 刀切麵",
+     "銀虎 廚師"
+    ]
+   }
+  },
+  {
+   "start": 448,
+   "ko": "왜 칼국수냐는 하민의 질문에 은호가 칼로 썬 국수라고 했다가 독일의 칼 씨가 한국에 와서 먹고 반해서라는 이야기를 지어낸다",
+   "ja": {
+    "summary": "なぜカルグクスなのかというハミンに、ウノが包丁（カル）で切る麺だからと言いつつ、ドイツのカールさんが韓国で食べて惚れ込んだという話をでっち上げる",
+    "keywords": [
+     "カルグクス",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ カルグクス",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Why is it called kalguksu? Eunho explains it’s knife-cut noodles, then invents a German named Karl who came to Korea and fell for them",
+    "keywords": [
+     "kalguksu",
+     "pun"
+    ],
+    "queries": [
+     "Eunho kalguksu",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問為何叫刀切麵（kalguksu），銀虎先說是用刀切的，又瞎編是德國的Karl先生來韓國吃了愛上它",
+    "keywords": [
+     "刀切麵",
+     "諧音梗"
+    ],
+    "queries": [
+     "銀虎 刀切麵",
+     "銀虎 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 505,
+   "ko": "서든어택을 모르냐는 하민의 말에 은호가 교과서에서 봤다며 모르는 척한다",
+   "ja": {
+    "summary": "「サドンアタック」を知らないのかと聞くハミンに、ウノが教科書で見たと言ってとぼける",
+    "keywords": [
+     "サドンアタック",
+     "教科書"
+    ],
+    "queries": [
+     "ウノ サドンアタック",
+     "ウノ 教科書"
+    ]
+   },
+   "en": {
+    "summary": "Hamin can’t believe nobody knows the game Sudden Attack, and Eunho plays dumb, saying he saw it in a textbook",
+    "keywords": [
+     "Sudden Attack",
+     "textbook"
+    ],
+    "queries": [
+     "Eunho Sudden Attack",
+     "Eunho textbook"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問大家不知道《Sudden Attack》嗎，銀虎裝傻說在課本上看過",
+    "keywords": [
+     "Sudden Attack",
+     "課本"
+    ],
+    "queries": [
+     "銀虎 Sudden Attack",
+     "銀虎 課本"
     ]
    }
   },
   {
    "start": 680,
-   "ko": "예준·은호·하민이 팬이 언급한 스포가 무엇인지 묻는다",
+   "ko": "예준의 춤이 엄청 늘었다던 하민이 여름에 나올 파워풀하고 섹시한 안무 이야기를 꺼내려다 그냥 나온다고만 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、ファンのいうネタバレが何なのか尋ねる",
+    "summary": "イェジュンのダンスがかなり上達したと言うハミンが、夏に出るパワフルでセクシーな振付の話をしかけ、出るとだけ言って止める",
     "keywords": [
      "ネタバレ",
-     "何なのか",
-     "ネタバレの確認",
-     "ファンの指摘"
+     "振付"
     ],
     "queries": [
-     "イェジュン ネタバレ 何なのか",
-     "イェジュン ネタバレ"
+     "ハミン ネタバレ",
+     "ハミン 振付"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin ask what the fans’ mentioned spoiler is",
+    "summary": "Hamin praises how much Yejun’s dancing has improved, nearly spoils a powerful, sexy summer choreography, and stops at “It’s coming”",
     "keywords": [
      "spoiler",
-     "spoiler check",
-     "fan mention"
+     "choreography"
     ],
     "queries": [
-     "Yejun spoiler dance battle",
-     "Yejun spoiler check dance battle"
+     "Hamin spoiler",
+     "Hamin choreography"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟問粉絲提到的爆雷是什麼",
+    "summary": "河玟說藝俊舞技大進步，差點說出夏天要公開的有力又性感的編舞，最後只說「會出來的」",
     "keywords": [
-     "爆雷",
-     "是什麼",
-     "確認爆雷",
-     "粉絲提起"
+     "劇透",
+     "編舞"
     ],
     "queries": [
-     "藝俊 爆雷 是什麼",
-     "藝俊 爆雷"
+     "河玟 劇透",
+     "河玟 編舞"
+    ]
+   }
+  },
+  {
+   "start": 777,
+   "ko": "칼국수에는 무조건 고기만두라는 은호가 김치만두를 먹으면 칼모달이라며 논란의 중심에 서겠다고 한다",
+   "ja": {
+    "summary": "カルグクスには絶対に肉餃子だというウノが、キムチ餃子は「カルモーダル」だと言い、物議を醸しても譲らないと宣言する",
+    "keywords": [
+     "カルグクス",
+     "餃子"
+    ],
+    "queries": [
+     "ウノ カルグクス",
+     "ウノ 餃子"
+    ]
+   },
+   "en": {
+    "summary": "With kalguksu it must be meat dumplings, says Eunho, who rules kimchi dumplings a flagrant foul and stands by it, controversy or not",
+    "keywords": [
+     "kalguksu",
+     "dumplings"
+    ],
+    "queries": [
+     "Eunho kalguksu",
+     "Eunho dumplings"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎堅持吃刀切麵一定要配肉餃子，配泡菜餃子就是犯規，就算引起爭議也不改口",
+    "keywords": [
+     "刀切麵",
+     "餃子"
+    ],
+    "queries": [
+     "銀虎 刀切麵",
+     "銀虎 餃子"
     ]
    }
   },
@@ -198,10 +299,84 @@
    }
   },
   {
-   "start": 1092,
-   "ko": "예준·은호·하민이 요즘 하루 한 끼는 국밥이라는 말에 아까 햄버거를 먹지 않았냐고 묻는다",
+   "start": 892,
+   "ko": "예준이 평양냉면을 처음 먹었을 때는 냉면을 빤 물 같았는데 맛집에 가 보니 차가운 갈비탕 같아 좋아하게 됐다고 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、一日一食クッパとの話にさっきハンバーガーを食べなかったか尋ねる",
+    "summary": "イェジュンが、平壌冷麺を初めて食べた時は冷麺を洗った水のようだったが、名店で食べたら冷たいカルビタンのようで好きになったと話す",
+    "keywords": [
+     "平壌冷麺",
+     "洗った水"
+    ],
+    "queries": [
+     "イェジュン 平壌冷麺",
+     "イェジュン 洗った水"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s first Pyongyang naengmyeon tasted like noodle rinse water, but a good restaurant’s was like chilled galbitang and won him over",
+    "keywords": [
+     "Pyongyang naengmyeon",
+     "rinse water"
+    ],
+    "queries": [
+     "Yejun Pyongyang naengmyeon",
+     "Yejun rinse water"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說第一次吃平壤冷麵像洗麵水，後來在名店吃到像冰的排骨湯，才喜歡上",
+    "keywords": [
+     "平壤冷麵",
+     "洗麵水"
+    ],
+    "queries": [
+     "藝俊 平壤冷麵",
+     "藝俊 洗麵水"
+    ]
+   }
+  },
+  {
+   "start": 963,
+   "ko": "평양냉면 맛은 삼삼하다고 낮게 말해야 한다는 예준의 말에 셋이 누가 더 낮은 음을 내는지 겨룬다",
+   "ja": {
+    "summary": "平壌冷麺の味は「サムサム（あっさり）」と低い声で言うべきだとイェジュンが言い、3人が誰が一番低い声を出せるか競う",
+    "keywords": [
+     "低音対決",
+     "平壌冷麺"
+    ],
+    "queries": [
+     "イェジュン 低音対決",
+     "イェジュン 平壌冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Yejun insists the word for the noodles’ mild taste must be said in a deep voice, and the three compete to hit the lowest note",
+    "keywords": [
+     "low note contest",
+     "Pyongyang naengmyeon"
+    ],
+    "queries": [
+     "Yejun low note contest",
+     "Yejun Pyongyang naengmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說形容平壤冷麵清淡的「samsam」要用低沉嗓音講，三人開始比誰的音最低",
+    "keywords": [
+     "低音對決",
+     "平壤冷麵"
+    ],
+    "queries": [
+     "藝俊 低音對決",
+     "藝俊 平壤冷麵"
+    ]
+   }
+  },
+  {
+   "start": 1092,
+   "ko": "예준이 요즘 거의 하루 한 끼는 돼지국밥을 먹는다고 하자 은호가 아까 햄버거 드신 것 같다고 지적한다",
+   "ja": {
+    "summary": "イェジュンが最近ほぼ1日1食は豚クッパを食べていると言うと、ウノがさっきハンバーガーを食べていたようだがと突っ込む",
     "keywords": [
      "クッパ",
      "ハンバーガー"
@@ -212,7 +387,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin ask about the earlier burger after hearing of one daily meal of gukbap",
+    "summary": "Yejun says he eats pork gukbap nearly once a day, and Eunho points out it looked like a hamburger earlier",
     "keywords": [
      "burger",
      "gukbap"
@@ -223,7 +398,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟聽到每天一餐湯飯，問剛不是吃了漢堡",
+    "summary": "藝俊說最近幾乎每天一餐吃豬肉湯飯，銀虎吐槽剛剛看到他好像在吃漢堡",
     "keywords": [
      "湯飯",
      "漢堡"
@@ -235,39 +410,113 @@
    }
   },
   {
-   "start": 1295,
-   "ko": "은호가 자기 집 컴퓨터 본체를 가져오면 된다는 농담에 등장한다",
+   "start": 1148,
+   "ko": "라면만 먹는 하민에게 영양이 없다던 은호와 예준이 참외랑 수박을 넣은 과일 라면이 유행이라고 몰아간다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、ウノの家のPC本体を持って来ればいいと冗談",
+    "summary": "ラーメンばかり食べるハミンに栄養がないと言うウノとイェジュンが、マクワウリやスイカを入れた果物ラーメンが流行だと言い張る",
     "keywords": [
-     "PC本体",
-     "持って来れば"
+     "ラーメン",
+     "果物"
     ],
     "queries": [
-     "イェジュン PC本体 持って来れば",
-     "イェジュン PC本体"
+     "ウノ ラーメン",
+     "ウノ 果物"
     ]
    },
    "en": {
-    "summary": "Eunho comes up in a joke about bringing his desktop tower from home",
+    "summary": "Worried about Hamin’s ramyeon-only diet, Eunho and Yejun convince him that fruit ramyeon with melon and watermelon is the latest trend",
     "keywords": [
-     "bring",
-     "desktop tower"
+     "ramyeon",
+     "fruit"
     ],
     "queries": [
-     "Eunho bring desktop tower",
-     "Eunho bring"
+     "Eunho ramyeon",
+     "Eunho fruit"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟開玩笑把銀虎家電腦主機搬來即可",
+    "summary": "銀虎和藝俊嫌只吃泡麵的河玟沒營養，硬說加香瓜和西瓜的水果泡麵正流行",
     "keywords": [
-     "電腦主機",
-     "搬來"
+     "泡麵",
+     "水果"
     ],
     "queries": [
-     "藝俊 電腦主機 搬來",
+     "銀虎 泡麵",
+     "銀虎 水果"
+    ]
+   }
+  },
+  {
+   "start": 1295,
+   "ko": "맥북이 사라지면 은호가 가져간 거라는 말에 예준이 그러면 자기는 은호 집에 가서 컴퓨터 본체를 가져오면 된다고 한다",
+   "ja": {
+    "summary": "MacBookがなくなったらウノが持っていったのだと言われ、イェジュンがそれなら自分はウノの家からパソコン本体を持ってくると返す",
+    "keywords": [
+     "MacBook",
+     "パソコン"
+    ],
+    "queries": [
+     "イェジュン MacBook",
+     "イェジュン パソコン"
+    ]
+   },
+   "en": {
+    "summary": "If Yejun’s MacBook ever vanishes, Eunho did it, says Hamin, and Yejun says he’d just go take Eunho’s whole desktop",
+    "keywords": [
+     "MacBook",
+     "desktop"
+    ],
+    "queries": [
+     "Yejun MacBook",
+     "Yejun desktop"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說藝俊的MacBook要是不見就是銀虎拿的，藝俊說那他就去銀虎家把電腦主機搬走",
+    "keywords": [
+     "MacBook",
+     "電腦主機"
+    ],
+    "queries": [
+     "藝俊 MacBook",
      "藝俊 電腦主機"
+    ]
+   }
+  },
+  {
+   "start": 1373,
+   "ko": "좋아하는 일본어를 묻자 은호는 남자친구라는 말을 고르고 하민은 고양이 같아서 고멘네를 좋아한다고 한다",
+   "ja": {
+    "summary": "好きな日本語を聞かれ、ウノは「彼氏」を選び、ハミンは猫みたいだから「ごめんね」が好きだと言う",
+    "keywords": [
+     "日本語",
+     "ごめんね"
+    ],
+    "queries": [
+     "ハミン 日本語",
+     "ハミン ごめんね"
+    ]
+   },
+   "en": {
+    "summary": "Asked for favorite Japanese words, Eunho picks the one for “boyfriend,” and Hamin likes “gomen ne” because it sounds like a cat",
+    "keywords": [
+     "Japanese",
+     "gomen ne"
+    ],
+    "queries": [
+     "Hamin Japanese",
+     "Hamin gomen ne"
+    ]
+   },
+   "tw": {
+    "summary": "被問喜歡的日文，銀虎選了「男朋友」，河玟說喜歡「gomen ne」，因為聽起來像貓",
+    "keywords": [
+     "日文",
+     "gomen ne"
+    ],
+    "queries": [
+     "河玟 日文",
+     "河玟 gomen ne"
     ]
    }
   },
@@ -309,76 +558,187 @@
    }
   },
   {
-   "start": 1690,
-   "ko": "예준·은호·하민이 노라인 두 사람을 거론하며 서로의 소속을 따진다",
+   "start": 1539,
+   "ko": "좋아하는 과자 이야기 중 은호가 비 선배님의 깡을 좋아한다고 하자 썰렁해지고 아무도 받아 주지 않는다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、ノラインの二人を挙げ互いの所属を確認",
+    "summary": "好きなお菓子の話でウノがRain先輩の「GANG（カン）」が好きだと言い、場が凍って誰も乗ってくれない",
     "keywords": [
-     "ノライン",
-     "所属"
+     "お菓子",
+     "すべる"
     ],
     "queries": [
-     "イェジュン ノライン 所属",
-     "イェジュン ノライン"
+     "ウノ お菓子",
+     "ウノ すべる"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin question each other’s affiliation while mentioning both No line members",
+    "summary": "Talk of favorite snacks ending in “kkang” leads Eunho to say he likes Rain’s song “GANG,” and the joke falls flat",
     "keywords": [
-     "affiliation",
-     "No line"
+     "snack",
+     "joke falls flat"
     ],
     "queries": [
-     "Yejun affiliation No line",
-     "Yejun affiliation"
+     "Eunho snack",
+     "Eunho joke falls flat"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟提起 諾line兩人，追問彼此所屬小隊",
+    "summary": "聊到喜歡的零食「～kkang」，銀虎說喜歡Rain前輩的〈GANG〉，結果全場冷掉沒人接",
     "keywords": [
-     "諾line",
-     "所屬小隊"
+     "零食",
+     "冷場"
     ],
     "queries": [
-     "藝俊 諾line 所屬小隊",
-     "藝俊 諾line"
+     "銀虎 零食",
+     "銀虎 冷場"
+    ]
+   }
+  },
+  {
+   "start": 1690,
+   "ko": "지난 방송에서 예준이 은호의 손을 잡고 노래한 걸 본 하민이 별로 안 부러웠다면서도 노라인 유하민이라고 소개한다",
+   "ja": {
+    "summary": "前の配信でイェジュンがウノの手を握って歌ったのを見たハミンが、うらやましくないと言いながら「ノラインのユ・ハミンです」と名乗る",
+    "keywords": [
+     "ノライン",
+     "やきもち"
+    ],
+    "queries": [
+     "ハミン ノライン",
+     "ハミン やきもち"
+    ]
+   },
+   "en": {
+    "summary": "Hamin saw Yejun sing while holding Eunho’s hand last stream, insists he wasn’t jealous, then introduces himself as Yu Hamin of the No line",
+    "keywords": [
+     "No line",
+     "jealousy"
+    ],
+    "queries": [
+     "Hamin No line",
+     "Hamin jealousy"
+    ]
+   },
+   "tw": {
+    "summary": "看到上次藝俊牽著銀虎的手唱歌，河玟嘴上說不羨慕，卻自我介紹是「諾line柳河玟」",
+    "keywords": [
+     "諾line",
+     "吃醋"
+    ],
+    "queries": [
+     "河玟 諾line",
+     "河玟 吃醋"
     ]
    }
   },
   {
    "start": 1834,
-   "ko": "하민이 대결 준비 중 대화를 나누지 못했다는 말을 듣는다",
+   "ko": "대본을 방금 받았다는 MC 하민에게 은호와 예준이 아까 연습하느라 1시간 동안 말 한마디 못 붙였다고 폭로한다",
    "ja": {
-    "summary": "ハミン、対決準備中に会話できなかったと言われる",
+    "summary": "台本を今もらったと言うMCハミンに、ウノとイェジュンがさっき練習に夢中で1時間一言も話せなかったと暴露する",
     "keywords": [
-     "会話できなかった",
-     "言われる"
+     "MC",
+     "練習"
     ],
     "queries": [
-     "ハミン 会話できなかった 言われる",
-     "ハミン 会話できなかった"
+     "ハミン MC",
+     "ハミン 練習"
     ]
    },
    "en": {
-    "summary": "Hamin is told they couldn’t talk while preparing the match",
+    "summary": "MC Hamin claims he only just got the script, but Eunho and Yejun reveal he rehearsed so hard they couldn’t get a word in for an hour",
     "keywords": [
-     "couldn’t talk",
-     "preparing the match"
+     "MC",
+     "rehearsal"
     ],
     "queries": [
-     "Hamin couldn’t talk preparing the match",
-     "Hamin couldn’t talk"
+     "Hamin MC",
+     "Hamin rehearsal"
     ]
    },
    "tw": {
-    "summary": "河玟被說準備對決時沒能聊天",
+    "summary": "MC河玟說剛剛才拿到台本，銀虎和藝俊爆料他一直在練，一小時都跟他講不上一句話",
     "keywords": [
-     "沒能聊天",
-     "賽前準備"
+     "MC",
+     "練習"
     ],
     "queries": [
-     "河玟 沒能聊天 賽前準備",
-     "河玟 沒能聊天"
+     "河玟 MC",
+     "河玟 練習"
+    ]
+   }
+  },
+  {
+   "start": 1890,
+   "ko": "MC 하민이 예준은 리더도 보컬 1위도 심지어 전세 보증금도 줄 수 있지만 댄스 4위만은 못 준다고 소개하자 은호가 보증금이면 5등 하겠다고 한다",
+   "ja": {
+    "summary": "MCハミンが、イェジュンはリーダーも賃貸保証金も譲れるがダンス4位だけは渡せないと紹介すると、ウノが保証金をくれるなら5位でいいと言う",
+    "keywords": [
+     "保証金",
+     "ダンス序列"
+    ],
+    "queries": [
+     "ハミン 保証金",
+     "ハミン ダンス序列"
+    ]
+   },
+   "en": {
+    "summary": "MC Hamin introduces Yejun as willing to give up even his apartment deposit but not fourth place in dancing, and Eunho says he’d take fifth for the deposit",
+    "keywords": [
+     "apartment deposit",
+     "dance ranking"
+    ],
+    "queries": [
+     "Hamin apartment deposit",
+     "Hamin dance ranking"
+    ]
+   },
+   "tw": {
+    "summary": "MC河玟介紹藝俊連房子押金都能讓，唯獨舞蹈第四名不行，銀虎說給押金的話他就當第五名",
+    "keywords": [
+     "押金",
+     "舞蹈排名"
+    ],
+    "queries": [
+     "河玟 押金",
+     "河玟 舞蹈排名"
+    ]
+   }
+  },
+  {
+   "start": 2004,
+   "ko": "은호가 예준은 관심 밖이고 춤 서열 3위 노아를 노린다며 요즘 노아의 춤선이 느슨해졌다고 도발한다",
+   "ja": {
+    "summary": "ウノがイェジュンは眼中になく、ダンス序列3位のノアを狙うと言い、最近ノアの踊りが緩んできたと挑発する",
+    "keywords": [
+     "ダンス序列",
+     "挑発"
+    ],
+    "queries": [
+     "ウノ ダンス序列",
+     "ウノ 挑発"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Yejun isn’t even on his radar, he’s after third-place Noah, whose dancing has been getting sloppy lately",
+    "keywords": [
+     "dance ranking",
+     "provocation"
+    ],
+    "queries": [
+     "Eunho dance ranking",
+     "Eunho provocation"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說沒把藝俊放在眼裡，目標是舞蹈第三名諾亞，還挑釁說諾亞最近舞蹈線條鬆掉了",
+    "keywords": [
+     "舞蹈排名",
+     "挑釁"
+    ],
+    "queries": [
+     "銀虎 舞蹈排名",
+     "銀虎 挑釁"
     ]
    }
   },
@@ -421,48 +781,46 @@
   },
   {
    "start": 2172,
-   "ko": "밤비가 전화로 연결된 파이트 저지로 소개된다",
+   "ko": "심사위원으로 전화 연결된 밤비에게 예준이 커피를 가져가겠다며 잘 봐 달라고 청탁하자 밤비가 춤만 보겠다고 선을 긋는다",
    "ja": {
-    "summary": "バンビ、電話参加のファイトジャッジとして紹介される",
+    "summary": "審査員として電話がつながったバンビに、イェジュンがコーヒーを持っていくからよろしくと頼むと、バンビはダンスだけ見ると線を引く",
     "keywords": [
-     "ファイトジャッジ",
-     "ダンス序列",
-     "4位決定戦"
+     "審査員",
+     "コーヒー"
     ],
     "queries": [
-     "バンビ ファイトジャッジ ダンス序列",
-     "バンビ ファイトジャッジ 4位決定戦"
+     "イェジュン 審査員",
+     "イェジュン コーヒー"
     ]
    },
    "en": {
-    "summary": "Bamby is introduced as a fight judge joining by phone",
+    "summary": "Yejun offers judge Bamby a coffee in exchange for kindness, and Bamby says over the phone that he’ll look at the dancing alone",
     "keywords": [
-     "fight judge",
-     "dance ranking",
-     "fourth-place battle"
+     "judge",
+     "coffee bribe"
     ],
     "queries": [
-     "Bamby fight judge dance ranking",
-     "Bamby fight judge fourth-place battle"
+     "Yejun judge",
+     "Yejun coffee bribe"
     ]
    },
    "tw": {
-    "summary": "斑比被介紹為透過電話連線的鬥舞評審",
+    "summary": "斑比以評審身分接通電話，藝俊說會帶咖啡過去請他多關照，斑比劃清界線說只看舞蹈",
     "keywords": [
-     "電話連線",
-     "鬥舞評審"
+     "評審",
+     "咖啡"
     ],
     "queries": [
-     "斑比 電話連線 鬥舞評審",
-     "斑比 電話連線"
+     "藝俊 評審",
+     "藝俊 咖啡"
     ]
    }
   },
   {
    "start": 2254,
-   "ko": "밤비와 노아가 피지크 파워 댄서 노아를 연거푸 부르자 전화 너머에서 자신은 밤비라고 답한다",
+   "ko": "심사위원 노아를 아무리 불러도 자꾸 저 밤비인데요라는 대답만 돌아와 하민과 은호가 노아를 애타게 찾는다",
    "ja": {
-    "summary": "バンビとノア、フィジークパワーダンサーノアを連呼され電話で自分はバンビと訂正",
+    "summary": "審査員のノアを何度呼んでも「僕はバンビですが」という返事ばかりで、ハミンとウノが必死にノアを探す",
     "keywords": [
      "訂正",
      "ダンス序列",
@@ -474,7 +832,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby answers the phone when “physique power dancer Noah” is called again and again, saying he’s Bamby",
+    "summary": "Hamin and Eunho keep calling for judge Noah, and the only reply is “This is Bamby”",
     "keywords": [
      "physique power dancer",
      "identity correction"
@@ -485,7 +843,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比和諾亞接連喊健體力量舞者諾亞，電話那端更正身分說自己是斑比",
+    "summary": "河玟和銀虎一直呼叫評審諾亞，卻只得到「我是斑比」的回答",
     "keywords": [
      "更正身分",
      "健體舞者"
@@ -498,9 +856,9 @@
   },
   {
    "start": 2296,
-   "ko": "예준·은호·하민이 심사 중 먹는 칼국수가 돈까스와 함께 나오는 세트라고 설명한다",
+   "ko": "방송을 보다 칼국수가 먹고 싶어졌다는 밤비가 돈가스와 세트로 시킨 칼국수를 먹으면서 심사해도 되냐고 묻는다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、審査中のカルグクスはとんかつとのセットだと説明",
+    "summary": "配信を見てカルグクスが食べたくなったバンビが、とんかつとセットのカルグクスを食べながら審査してもいいかと聞く",
     "keywords": [
      "カルグクス",
      "とんかつ"
@@ -511,7 +869,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin explain the judge’s kalguksu comes in a set with pork cutlet",
+    "summary": "All the kalguksu talk made Bamby hungry, so he asks if he can judge while eating a noodle and pork cutlet set",
     "keywords": [
      "kalguksu",
      "pork cutlet"
@@ -522,7 +880,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟解釋評審時吃的刀切麵是搭炸豬排的套餐",
+    "summary": "斑比看直播看到想吃刀切麵，問能不能邊吃豬排刀切麵套餐邊當評審",
     "keywords": [
      "刀切麵",
      "炸豬排"
@@ -571,6 +929,43 @@
    }
   },
   {
+   "start": 2436,
+   "ko": "심사 기준을 묻자 노아는 지렁이처럼 꿈틀거리면 감점이라고 하고 밤비는 춤추는 태도를 보겠다고 한다",
+   "ja": {
+    "summary": "審査基準を聞かれ、ノアはミミズのようにくねくねしたら減点だと言い、バンビは踊る態度を見ると言う",
+    "keywords": [
+     "審査基準",
+     "ミミズ"
+    ],
+    "queries": [
+     "ノア 審査基準",
+     "ノア ミミズ"
+    ]
+   },
+   "en": {
+    "summary": "As judging criteria, Noah will deduct points for wriggling like a worm, and Bamby will be watching attitude",
+    "keywords": [
+     "judging criteria",
+     "worm"
+    ],
+    "queries": [
+     "Noah judging criteria",
+     "Noah worm"
+    ]
+   },
+   "tw": {
+    "summary": "被問評分標準，諾亞說像蚯蚓一樣扭來扭去就扣分，斑比說要看跳舞的態度",
+    "keywords": [
+     "評分標準",
+     "蚯蚓"
+    ],
+    "queries": [
+     "諾亞 評分標準",
+     "諾亞 蚯蚓"
+    ]
+   }
+  },
+  {
    "start": 2588,
    "ko": "하민이 두 도전자에게 40초를 채워야 한다는 규칙을 안내한다",
    "ja": {
@@ -608,10 +1003,47 @@
    }
   },
   {
-   "start": 2852,
-   "ko": "예준이 크럼프를 선택한 것만으로도 큰 점수를 주고 싶다는 평가를 받는다",
+   "start": 2626,
+   "ko": "예준이 크럼프를 추다 갑자기 몸이 떠오르며 뒤집히자 압도적인 기량을 보여 주려고 공중 부양까지 했다고 둘러댄다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、イェジュンはクランプを選んだだけでも高得点に値すると評される",
+    "summary": "イェジュンがクランプを踊る途中で急に体が浮いてひっくり返り、圧倒的な実力を見せるため空中浮遊までしたとごまかす",
+    "keywords": [
+     "クランプ",
+     "空中浮遊"
+    ],
+    "queries": [
+     "イェジュン クランプ",
+     "イェジュン 空中浮遊"
+    ]
+   },
+   "en": {
+    "summary": "Mid-krump, Yejun’s body suddenly floats and flips, and he claims he levitated to show off his overwhelming skill",
+    "keywords": [
+     "krump",
+     "levitation"
+    ],
+    "queries": [
+     "Yejun krump",
+     "Yejun levitation"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊跳Krump跳到一半身體突然飄起翻轉，辯稱是為了展現壓倒性實力才表演懸浮",
+    "keywords": [
+     "Krump",
+     "懸浮"
+    ],
+    "queries": [
+     "藝俊 Krump",
+     "藝俊 懸浮"
+    ]
+   }
+  },
+  {
+   "start": 2852,
+   "ko": "노아가 은호의 춤은 지렁이가 뱀이 되는 과정 같아 배틀에는 안 어울렸다며 크럼프를 들고 온 예준에게 표를 준다",
+   "ja": {
+    "summary": "ノアが、ウノのダンスはミミズが蛇になる過程のようでバトルには合わなかったと言い、クランプで勝負したイェジュンに票を入れる",
     "keywords": [
      "クランプ",
      "高得点"
@@ -622,7 +1054,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun is told he deserves high marks just for choosing krump",
+    "summary": "Noah says Eunho’s dance looked like a worm turning into a snake, not battle material, and votes for Yejun’s krump",
     "keywords": [
      "high marks",
      "krump"
@@ -633,7 +1065,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟評藝俊光選狂派舞就值得高分",
+    "summary": "諾亞說銀虎的舞像蚯蚓變成蛇的過程，不適合battle，把票投給跳Krump的藝俊",
     "keywords": [
      "狂派舞",
      "高分"
@@ -646,9 +1078,9 @@
   },
   {
    "start": 2990,
-   "ko": "예준과 은호가 허공에 크럼프를 했다는 지적 뒤 두 사람 모두 가능성을 인정받아 무승부 판정이 나온다",
+   "ko": "은호는 음악보다 빨랐고 예준은 흥분해서 허공에 크럼프를 했다고 지적한 하민이 둘 다 가능성을 봤다며 무승부를 준다",
    "ja": {
-    "summary": "イェジュンとウノ、空中へのクランプを指摘され二人の可能性を認めて引き分け",
+    "summary": "ウノは曲より速く、イェジュンは興奮して空中でクランプをしていたと指摘したハミンが、2人とも可能性を見たと引き分けにする",
     "keywords": [
      "クランプ",
      "引き分け"
@@ -659,7 +1091,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho are criticized for krumping at the air but earn a draw for their potential",
+    "summary": "Hamin notes Eunho rushed the beat and Yejun got carried away krumping at thin air, but sees potential in both and calls it a draw",
     "keywords": [
      "krumping at the air",
      "draw",
@@ -671,7 +1103,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎被指對空氣跳狂派舞，但兩人潛力獲肯定判為平手",
+    "summary": "河玟點評銀虎比音樂快、藝俊太激動對著空氣跳Krump，但兩人都有潛力，判為平手",
     "keywords": [
      "狂派舞",
      "平手"
@@ -720,88 +1152,158 @@
    }
   },
   {
-   "start": 3412,
-   "ko": "예준·은호·하민이 댓글창을 꺼 달라는 말에 여론도 확인하자는 의견이 맞선다",
+   "start": 3276,
+   "ko": "심사평을 부탁받은 밤비가 일단 칼국수가 너무 맛있다고 해서 춤을 즐긴 거냐 칼국수를 즐긴 거냐는 질문을 받는다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、コメント欄を消す案に世論も見るべきと反論",
+    "summary": "審査コメントを求められたバンビがまずカルグクスがとてもおいしいと言い、楽しんだのはダンスかカルグクスかと聞かれる",
     "keywords": [
-     "コメント欄",
-     "世論"
+     "バンビ",
+     "カルグクス"
     ],
     "queries": [
-     "イェジュン コメント欄 世論",
-     "イェジュン コメント欄"
+     "バンビ バンビ",
+     "バンビ カルグクス"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin debate hiding the comment section versus checking public opinion",
+    "summary": "Asked for his verdict, judge Bamby starts with how delicious the kalguksu is and is asked whether he’s enjoying the dance or the noodles",
     "keywords": [
-     "comment section",
-     "public opinion"
+     "Bamby",
+     "kalguksu"
     ],
     "queries": [
-     "Yejun comment section public opinion",
-     "Yejun comment section"
+     "Bamby Bamby",
+     "Bamby kalguksu"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟有人要關留言區，另一方認為也要看輿論",
+    "summary": "被請求講評的斑比先說刀切麵太好吃了，被問到底是在享受舞蹈還是享受麵",
     "keywords": [
-     "留言區",
-     "輿論"
+     "斑比",
+     "刀切麵"
     ],
     "queries": [
-     "藝俊 留言區 輿論",
-     "藝俊 留言區"
+     "斑比 斑比",
+     "斑比 刀切麵"
     ]
    }
   },
   {
-   "start": 3510,
-   "ko": "예준·은호·하민이 춤 대결에서 얼마나 간절한지 강조한다",
+   "start": 3412,
+   "ko": "춤을 추고 민망해진 은호와 예준이 고개를 못 드는데 하민이 스맨파인 줄 알았는데 코빅이었다는 댓글을 읽어 준다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、ダンス対決での切実さを強調",
+    "summary": "踊り終えて恥ずかしくなったウノとイェジュンが顔を上げられずにいると、ハミンが「ダンス番組かと思ったらお笑い番組だった」というコメントを読み上げる",
     "keywords": [
-     "切実さ",
-     "強調"
+     "コメント",
+     "お笑い番組"
     ],
     "queries": [
-     "イェジュン 切実さ 強調",
-     "イェジュン 切実さ"
+     "ウノ コメント",
+     "ウノ お笑い番組"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin emphasize their desperation in the dance battle",
+    "summary": "Eunho and Yejun are too embarrassed to look up, and Hamin reads a comment saying it’s less a dance competition than a comedy show",
     "keywords": [
-     "desperation",
-     "dance battle",
-     "dance ranking",
-     "fourth-place battle"
+     "comment",
+     "comedy show"
     ],
     "queries": [
-     "Yejun desperation dance battle",
-     "Yejun desperation dance ranking"
+     "Eunho comment",
+     "Eunho comedy show"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟強調對鬥舞有多迫切",
+    "summary": "跳完舞的銀虎和藝俊害羞到抬不起頭，河玟念出「以為是舞蹈競賽，原來是搞笑節目」的留言",
     "keywords": [
-     "鬥舞",
-     "迫切",
-     "舞蹈排名",
-     "第四名爭奪戰"
+     "留言",
+     "搞笑節目"
     ],
     "queries": [
-     "藝俊 鬥舞 迫切",
-     "藝俊 鬥舞 舞蹈排名"
+     "銀虎 留言",
+     "銀虎 搞笑節目"
+    ]
+   }
+  },
+  {
+   "start": 3495,
+   "ko": "춤추던 예준과 1초쯤 눈이 마주쳤다는 하민이 살려 달라는 모스 부호를 보낸 거냐며 그 간절함을 높이 산다",
+   "ja": {
+    "summary": "踊るイェジュンと1秒ほど目が合ったハミンが、助けてというモールス信号だったのかと聞き、その必死さを評価する",
+    "keywords": [
+     "モールス信号",
+     "必死"
+    ],
+    "queries": [
+     "ハミン モールス信号",
+     "ハミン 必死"
+    ]
+   },
+   "en": {
+    "summary": "Hamin locked eyes with the dancing Yejun for a second, wonders if he was blinking “save me” in Morse code, and gives credit for desperation",
+    "keywords": [
+     "Morse code",
+     "desperate"
+    ],
+    "queries": [
+     "Hamin Morse code",
+     "Hamin desperate"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說和跳舞中的藝俊對視了一秒，問他是不是在用摩斯密碼求救，並肯定這份懇切",
+    "keywords": [
+     "摩斯密碼",
+     "懇切"
+    ],
+    "queries": [
+     "河玟 摩斯密碼",
+     "河玟 懇切"
+    ]
+   }
+  },
+  {
+   "start": 3626,
+   "ko": "예준이 춤인지 개그인지 모를 몸짓을 쏟아내자 은호가 이건 개그 프로그램이지 춤이 아니라며 춤을 봐 달라고 항의한다",
+   "ja": {
+    "summary": "イェジュンがダンスかコントか分からない動きを連発し、ウノがこれはお笑い番組でダンスではない、ダンスを見てほしいと抗議する",
+    "keywords": [
+     "イェジュン",
+     "抗議"
+    ],
+    "queries": [
+     "ウノ イェジュン",
+     "ウノ 抗議"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s moves are more sketch comedy than dance, and Eunho protests, begging the judges to look at the actual dancing",
+    "keywords": [
+     "Yejun",
+     "protest"
+    ],
+    "queries": [
+     "Eunho Yejun",
+     "Eunho protest"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊做出一連串不知是舞還是搞笑的動作，銀虎抗議這是搞笑節目不是跳舞，拜託大家看舞蹈",
+    "keywords": [
+     "藝俊",
+     "抗議"
+    ],
+    "queries": [
+     "銀虎 藝俊",
+     "銀虎 抗議"
     ]
    }
   },
   {
    "start": 3700,
-   "ko": "예준·은호·하민이 심사평을 청하자 방금 칼국수를 다 먹었다는 대답이 돌아온다",
+   "ko": "심사평을 부탁하자 밤비가 방금 칼국수를 다 먹었다고 하고 은호가 컴백홈을 잘 이해했다고 칭찬한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、審査評を求めるとカルグクスを完食したと返される",
+    "summary": "審査コメントを頼まれたバンビが今カルグクスを食べ終えたと言い、ウノが「Come Back Home」をよく理解していたと褒める",
     "keywords": [
      "審査評",
      "カルグクスを完食"
@@ -812,7 +1314,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin ask for judge feedback and hear the judge just finished kalguksu",
+    "summary": "Called on to judge, Bamby reports he’s just finished his kalguksu, then praises Eunho’s grasp of “Come Back Home”",
     "keywords": [
      "judge feedback",
      "finished kalguksu"
@@ -823,7 +1325,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟詢問講評卻收到剛吃完刀切麵的回覆",
+    "summary": "輪到講評時斑比說剛好吃完刀切麵，接著稱讚銀虎對〈Come Back Home〉理解得很好",
     "keywords": [
      "講評",
      "吃完刀切麵"
@@ -835,39 +1337,76 @@
    }
   },
   {
-   "start": 3816,
-   "ko": "예준·은호·하민이 곡 이해도는 좋았지만 기본기만 하다 끝났다는 평가를 나눈다",
+   "start": 3776,
+   "ko": "밤비가 동점을 줘 버리자 결정을 떠안은 노아가 왜 나한테 떠넘기냐고 따진다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、曲の理解は良いが基本技だけで終わったと評する",
+    "summary": "バンビが同点にしてしまい、決定を押しつけられたノアがなぜ俺に丸投げするのかと詰め寄る",
     "keywords": [
-     "基本技",
-     "終わった"
+     "同点",
+     "丸投げ"
     ],
     "queries": [
-     "イェジュン 基本技 終わった",
-     "イェジュン 基本技"
+     "ノア 同点",
+     "ノア 丸投げ"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin share feedback of good song understanding but only basic moves",
+    "summary": "Bamby calls it a tie, leaving the decision to Noah, who demands to know why it got dumped on him",
     "keywords": [
-     "song understanding",
-     "basic moves"
+     "tie",
+     "passing the buck"
     ],
     "queries": [
-     "Yejun song understanding basic moves",
-     "Yejun song understanding"
+     "Noah tie",
+     "Noah passing the buck"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟交流對歌曲理解不錯但只做了基本動作就結束的評價",
+    "summary": "斑比判了平手，被迫做決定的諾亞質問為什麼把責任丟給他",
     "keywords": [
-     "基本動作",
-     "曲意理解"
+     "平手",
+     "丟給別人"
     ],
     "queries": [
-     "藝俊 基本動作 曲意理解",
-     "藝俊 基本動作"
+     "諾亞 平手",
+     "諾亞 丟給別人"
+    ]
+   }
+  },
+  {
+   "start": 3816,
+   "ko": "노아가 은호는 곡 이해가 탁월했지만 기본기만 하다 끝났고 예준은 오랑우탄 같은 행위 예술이 신선했다고 평한다",
+   "ja": {
+    "summary": "ノアが、ウノは曲の理解が抜群だったが基本だけで終わり、イェジュンはオランウータンのようなパフォーマンスが新鮮だったと評する",
+    "keywords": [
+     "審査コメント",
+     "オランウータン"
+    ],
+    "queries": [
+     "ノア 審査コメント",
+     "ノア オランウータン"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Eunho understood the song best but never got past the basics, while Yejun’s orangutan-like performance art was refreshing",
+    "keywords": [
+     "judging",
+     "orangutan"
+    ],
+    "queries": [
+     "Noah judging",
+     "Noah orangutan"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞點評銀虎對歌曲理解出色但只做了基本功，藝俊像紅毛猩猩的行為藝術則很新鮮",
+    "keywords": [
+     "評審",
+     "紅毛猩猩"
+    ],
+    "queries": [
+     "諾亞 評審",
+     "諾亞 紅毛猩猩"
     ]
    }
   },
@@ -916,9 +1455,9 @@
   },
   {
    "start": 4133,
-   "ko": "예준·은호·하민이 심사평을 듣고 상처받지 않았으면 좋겠다고 당부한다",
+   "ko": "하민이 상처받지 말라고 당부한 뒤 예준을 골라 동점이 되자 같은 노래에 둘이 동시에 춤추는 재대결을 선언한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、審査評で傷つかないでほしいと気遣う",
+    "summary": "ハミンが傷つかないでと前置きしてイェジュンを選び、同点になったため同じ曲で2人同時に踊る再対決を宣言する",
     "keywords": [
      "傷つかないで",
      "気遣う"
@@ -929,7 +1468,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin hope the judge feedback will not hurt feelings",
+    "summary": "After asking them not to be hurt, Hamin picks Yejun, making it a tie, and announces a rematch where both dance at once to the same song",
     "keywords": [
      "judge feedback",
      "hurt feelings"
@@ -940,7 +1479,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟希望聽到評審講評不要受傷",
+    "summary": "河玟先說請不要受傷，選了藝俊後變成平手，於是宣布兩人同時跳同一首歌再比一次",
     "keywords": [
      "評審講評",
      "舞蹈排名",
@@ -953,40 +1492,39 @@
    }
   },
   {
-   "start": 4407,
-   "ko": "예준·은호·하민이 7~8초가 지나서야 동작의 의미를 깨달았다고 말한다",
+   "start": 4399,
+   "ko": "둘의 춤을 처음엔 즐겁게 보던 하민이 7, 8초 뒤에 이 사람들과 같은 그룹이라는 걸 깨닫고 당황했다고 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、7～8秒後にようやく動きの意味が分かったと言う",
+    "summary": "2人のダンスを最初は楽しく見ていたハミンが、7〜8秒後にこの人たちと同じグループだと気づいて戸惑ったと言う",
     "keywords": [
-     "7～8秒",
-     "ダンス序列",
-     "4位決定戦"
+     "審査コメント",
+     "同じグループ"
     ],
     "queries": [
-     "イェジュン 7～8秒 ダンス序列",
-     "イェジュン 7～8秒 4位決定戦"
+     "ハミン 審査コメント",
+     "ハミン 同じグループ"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin say the move’s meaning became clear after 7–8 seconds",
+    "summary": "Hamin enjoyed their dancing at first, until seven or eight seconds in, when it hit him that he’s in the same group as these two",
     "keywords": [
-     "move’s meaning",
-     "7–8 seconds"
+     "judging",
+     "same group"
     ],
     "queries": [
-     "Yejun move’s meaning 7–8 seconds",
-     "Yejun move’s meaning"
+     "Hamin judging",
+     "Hamin same group"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟說過7到8秒才理解動作含意",
+    "summary": "河玟一開始看得很開心，過了七八秒才驚覺「原來我跟他們是同一團的」，有點慌",
     "keywords": [
-     "7 到 8 秒",
-     "動作含意"
+     "評審",
+     "同一團"
     ],
     "queries": [
-     "藝俊 7 到 8 秒 動作含意",
-     "藝俊 7 到 8 秒"
+     "河玟 評審",
+     "河玟 同一團"
     ]
    }
   },
@@ -1028,10 +1566,84 @@
    }
   },
   {
-   "start": 4748,
-   "ko": "밤비가 심사위원으로 참여했다가 평양냉면 1년 이용권을 제안받는다",
+   "start": 4555,
+   "ko": "결승표를 쥔 노아에게 예준은 맛있는 걸, 은호는 손목에 롤렉스를 약속하며 대놓고 뇌물 경쟁을 벌인다",
    "ja": {
-    "summary": "バンビ、審査員として平壌冷麺の一年券を提案される",
+    "summary": "決め手の票を握るノアに、イェジュンはごちそうを、ウノは手首にロレックスを約束し、堂々と賄賂合戦を始める",
+    "keywords": [
+     "賄賂",
+     "ロレックス"
+    ],
+    "queries": [
+     "ウノ 賄賂",
+     "ウノ ロレックス"
+    ]
+   },
+   "en": {
+    "summary": "With Noah’s vote on the line, Yejun offers a nice meal and Eunho promises him a Rolex in an open bribery contest",
+    "keywords": [
+     "bribe",
+     "Rolex"
+    ],
+    "queries": [
+     "Eunho bribe",
+     "Eunho Rolex"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞握有關鍵票，藝俊說請吃好料，銀虎答應送勞力士，兩人公然比賄賂",
+    "keywords": [
+     "賄賂",
+     "勞力士"
+    ],
+    "queries": [
+     "銀虎 賄賂",
+     "銀虎 勞力士"
+    ]
+   }
+  },
+  {
+   "start": 4664,
+   "ko": "자기한테는 할 말 없냐는 밤비에게 은호는 퀵보드가 어울린다고 하고 예준은 현실적으로 애플워치까지는 해 줄 수 있다고 한다",
+   "ja": {
+    "summary": "自分には何かないのかと言うバンビに、ウノは電動キックボードが似合うと言い、イェジュンは現実的にApple Watchまでなら買えると言う",
+    "keywords": [
+     "キックボード",
+     "賄賂"
+    ],
+    "queries": [
+     "ウノ キックボード",
+     "ウノ 賄賂"
+    ]
+   },
+   "en": {
+    "summary": "“Nothing for me?” asks Bamby. Eunho decides a kick scooter suits him, and Yejun realistically offers up to an Apple Watch",
+    "keywords": [
+     "kick scooter",
+     "bribe"
+    ],
+    "queries": [
+     "Eunho kick scooter",
+     "Eunho bribe"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問沒有要給我的嗎，銀虎說滑板車很適合他，藝俊則務實地說最多送到Apple Watch",
+    "keywords": [
+     "滑板車",
+     "賄賂"
+    ],
+    "queries": [
+     "銀虎 滑板車",
+     "銀虎 賄賂"
+    ]
+   }
+  },
+  {
+   "start": 4748,
+   "ko": "뇌물에 흔들리지 말고 소신 있게 평가해 달라는 하민의 말이 끝나자마자 은호가 밤비에게 평양냉면 1년 이용권을 선물하겠다고 한다",
+   "ja": {
+    "summary": "賄賂に惑わされず信念を持って評価してとハミンが言った直後、ウノがバンビに平壌冷麺の1年利用券を贈ると言う",
     "keywords": [
      "平壌冷麺",
      "一年券"
@@ -1042,7 +1654,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby gets offered a year pass for Pyongyang cold noodles as judge",
+    "summary": "Hamin has barely asked the judges to ignore bribes when Eunho offers Bamby a one-year pass for Pyongyang naengmyeon",
     "keywords": [
      "year pass",
      "Pyongyang cold noodles"
@@ -1053,7 +1665,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比擔任評審時獲提議平壤冷麵一年通行券",
+    "summary": "河玟才請評審別被賄賂動搖，銀虎馬上說要送斑比平壤冷麵一年份招待券",
     "keywords": [
      "平壤冷麵",
      "一年通行券"
@@ -1061,6 +1673,43 @@
     "queries": [
      "斑比 平壤冷麵 一年通行券",
      "斑比 平壤冷麵"
+    ]
+   }
+  },
+  {
+   "start": 4767,
+   "ko": "노아가 롤렉스를 약속한 은호에게 표를 주자 예준은 부패했다고 분노하고 하민은 노아에게 옐로카드를 꺼낸다",
+   "ja": {
+    "summary": "ノアがロレックスを約束したウノに票を入れ、イェジュンは腐敗だと憤り、ハミンはノアにイエローカードを出す",
+    "keywords": [
+     "ロレックス",
+     "イエローカード"
+    ],
+    "queries": [
+     "ハミン ロレックス",
+     "ハミン イエローカード"
+    ]
+   },
+   "en": {
+    "summary": "Noah votes for Eunho and his Rolex, Yejun cries corruption, and Hamin shows Noah a yellow card",
+    "keywords": [
+     "Rolex",
+     "yellow card"
+    ],
+    "queries": [
+     "Hamin Rolex",
+     "Hamin yellow card"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把票投給答應送勞力士的銀虎，藝俊怒喊腐敗，河玟對諾亞亮出黃牌",
+    "keywords": [
+     "勞力士",
+     "黃牌"
+    ],
+    "queries": [
+     "河玟 勞力士",
+     "河玟 黃牌"
     ]
    }
   },
@@ -1101,6 +1750,43 @@
     "queries": [
      "藝俊 第一輪勝者 震感舞",
      "藝俊 第一輪勝者"
+    ]
+   }
+  },
+  {
+   "start": 4936,
+   "ko": "1라운드에서 진 은호가 부정부패가 많았다고 했다가 본인이 유발한 거 아니냐는 말에 장난감 롤렉스를 말한 거라고 발뺌한다",
+   "ja": {
+    "summary": "1ラウンドで負けたウノが不正が多かったと言い、自分が招いたのではと返されると、おもちゃのロレックスのことだったととぼける",
+    "keywords": [
+     "ロレックス",
+     "言い逃れ"
+    ],
+    "queries": [
+     "ウノ ロレックス",
+     "ウノ 言い逃れ"
+    ]
+   },
+   "en": {
+    "summary": "Losing round one, Eunho complains of corruption, is told he caused it, and claims he’d only meant a toy Rolex",
+    "keywords": [
+     "Rolex",
+     "backpedaling"
+    ],
+    "queries": [
+     "Eunho Rolex",
+     "Eunho backpedaling"
+    ]
+   },
+   "tw": {
+    "summary": "輸掉第一回合的銀虎抱怨貪腐太多，被說是他自己引起的，便推說講的是玩具勞力士",
+    "keywords": [
+     "勞力士",
+     "推託"
+    ],
+    "queries": [
+     "銀虎 勞力士",
+     "銀虎 推託"
     ]
    }
   },
@@ -1218,6 +1904,43 @@
    }
   },
   {
+   "start": 5610,
+   "ko": "저스트 댄스 대결을 소리로만 들은 밤비가 숨소리밖에 안 들렸다고 하자 은호가 누구 숨소리 박자가 더 좋았냐고 묻는다",
+   "ja": {
+    "summary": "「Just Dance」対決で息づかいしか聞こえなかったというバンビに、ウノが誰の息のリズムがよかったかと聞く",
+    "keywords": [
+     "息づかい",
+     "Just Dance"
+    ],
+    "queries": [
+     "ウノ 息づかい",
+     "ウノ Just Dance"
+    ]
+   },
+   "en": {
+    "summary": "All Bamby could hear of the Just Dance round was panting, so Eunho asks whose breathing had the better rhythm",
+    "keywords": [
+     "panting",
+     "Just Dance"
+    ],
+    "queries": [
+     "Eunho panting",
+     "Eunho Just Dance"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說《Just Dance》對決只聽得到喘氣聲，銀虎問誰的喘氣節奏比較好",
+    "keywords": [
+     "喘氣聲",
+     "Just Dance"
+    ],
+    "queries": [
+     "銀虎 喘氣聲",
+     "銀虎 Just Dance"
+    ]
+   }
+  },
+  {
    "start": 5710,
    "ko": "예준과 은호가 서로 숨이 차자 그냥 공동 4등으로 하자고 한다",
    "ja": {
@@ -1251,6 +1974,43 @@
     "queries": [
      "藝俊 喘不過氣 並列第四",
      "藝俊 喘不過氣"
+    ]
+   }
+  },
+  {
+   "start": 5884,
+   "ko": "결승을 앞두고 예준이 5가 싫어서 1보다 4가 좋다고 하자 은호는 죽을 각오로 추기 때문에 4가 좋다고 한다",
+   "ja": {
+    "summary": "決勝を前に、イェジュンが5が嫌だから1より4が好きだと言うと、ウノは死ぬ覚悟で踊るから4（死）が好きだと言う",
+    "keywords": [
+     "4位",
+     "覚悟"
+    ],
+    "queries": [
+     "イェジュン 4位",
+     "イェジュン 覚悟"
+    ]
+   },
+   "en": {
+    "summary": "Before the final, Yejun prefers 4 to 1 because he hates 5, and Eunho likes 4 because it sounds like death and he’ll dance as if to die",
+    "keywords": [
+     "fourth place",
+     "resolve"
+    ],
+    "queries": [
+     "Yejun fourth place",
+     "Yejun resolve"
+    ]
+   },
+   "tw": {
+    "summary": "決賽前藝俊說因為討厭5，所以比起1更喜歡4，銀虎說因為抱著必死決心跳舞所以喜歡4",
+    "keywords": [
+     "第四名",
+     "決心"
+    ],
+    "queries": [
+     "藝俊 第四名",
+     "藝俊 決心"
     ]
    }
   },
@@ -1293,75 +2053,75 @@
   },
   {
    "start": 6102,
-   "ko": "예준·은호·하민이 음악중심 느낌을 살려 신나는 무대를 꾸몄다고 설명한다",
+   "ko": "음악중심 느낌으로 췄다는 은호의 말에 밤비는 재밌고 웃겼다고만 하고 멋있었던 건 아니냐는 질문에도 웃기던데요라고 답한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、音楽中心風の楽しい舞台を作ったと説明",
+    "summary": "音楽中心の感じで踊ったというウノに、バンビは面白くて笑えたとだけ言い、かっこよくはなかったのかと聞かれても笑えたと答える",
     "keywords": [
      "音楽中心",
-     "楽しい舞台"
+     "審査コメント"
     ],
     "queries": [
-     "イェジュン 音楽中心 楽しい舞台",
-     "イェジュン 音楽中心"
+     "ウノ 音楽中心",
+     "ウノ 審査コメント"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin explain creating an upbeat stage inspired by Music Core",
+    "summary": "Eunho says he danced as if on “Music Core,” but all Bamby will say is that it was fun and funny, not cool, just funny",
     "keywords": [
-     "upbeat stage",
-     "Music Core"
+     "Music Core",
+     "judging"
     ],
     "queries": [
-     "Yejun upbeat stage Music Core",
-     "Yejun upbeat stage"
+     "Eunho Music Core",
+     "Eunho judging"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟解釋設計帶《Show!音樂中心》感覺的熱鬧舞台",
+    "summary": "銀虎說是用音樂中心的感覺跳的，斑比只說有趣又好笑，被問不帥嗎，還是回答「很好笑」",
     "keywords": [
-     "Show! 音樂中心",
-     "熱鬧舞台"
+     "音樂中心",
+     "評審"
     ],
     "queries": [
-     "藝俊 Show! 音樂中心 熱鬧舞台",
-     "藝俊 Show! 音樂中心"
+     "銀虎 音樂中心",
+     "銀虎 評審"
     ]
    }
   },
   {
    "start": 6329,
-   "ko": "은호가 마지막 판 심사에서 샤이니의 Everybody를 언급한다",
+   "ko": "은호가 마지막 춤을 안 보고 화장실에 다녀온 거 아니냐고 의심하자 노아가 왕꿈틀이 춤선까지 다 봤다고 반박한다",
    "ja": {
-    "summary": "ウノ、最終戦審査でSHINeeのEverybodyに触れる",
+    "summary": "ウノが最後のダンスを見ずにトイレに行っていたのではと疑うと、ノアが「うねうね」した踊りまで全部見たと反論する",
     "keywords": [
-     "SHINee",
-     "Everybody"
+     "ノア",
+     "疑い"
     ],
     "queries": [
-     "ウノ SHINee Everybody",
-     "ウノ SHINee"
+     "ウノ ノア",
+     "ウノ 疑い"
     ]
    },
    "en": {
-    "summary": "Eunho mentions SHINee’s Everybody during final judging",
+    "summary": "Eunho suspects Noah missed the final dance for a bathroom break, and Noah insists he saw every wriggle",
     "keywords": [
-     "SHINee",
-     "Everybody"
+     "Noah",
+     "suspicion"
     ],
     "queries": [
-     "Eunho SHINee Everybody",
-     "Eunho SHINee"
+     "Eunho Noah",
+     "Eunho suspicion"
     ]
    },
    "tw": {
-    "summary": "銀虎最後一輪評審時提到SHINee的Everybody",
+    "summary": "銀虎懷疑諾亞沒看最後的舞、跑去上廁所，諾亞反駁說連扭來扭去的舞姿都看到了",
     "keywords": [
-     "SHINee",
-     "Everybody"
+     "諾亞",
+     "懷疑"
     ],
     "queries": [
-     "銀虎 SHINee Everybody",
-     "銀虎 SHINee"
+     "銀虎 諾亞",
+     "銀虎 懷疑"
     ]
    }
   },

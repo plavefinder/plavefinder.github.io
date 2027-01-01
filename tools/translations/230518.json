@@ -86,159 +86,335 @@
    }
   },
   {
-   "start": 568,
-   "ko": "예준·밤비·은호가 방송 시간에 맞추려고 버스에서 내리자마자 뛴 사연을 나눈다",
+   "start": 440,
+   "ko": "예준이 다이어트를 한 데는 이유가 있다고 하자 컴백이냐는 말이 나오고, 확실한 것만 스포한다던 예준이 말을 얼버무린다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、放送に間に合うようバスを降りてすぐ走ったと話す",
+    "summary": "イェジュンがダイエットには理由があると言うとカムバックかと聞かれ、確実なことしかネタバレしないと言いつつ言葉を濁す",
     "keywords": [
-     "バス",
-     "走った",
-     "ドクルー"
+     "ダイエット",
+     "カムバック"
     ],
     "queries": [
-     "イェジュン バス 走った",
-     "イェジュン バス ドクルー"
+     "イェジュン ダイエット",
+     "イェジュン カムバック"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho recall running as soon as they got off the bus to make the stream",
+    "summary": "Yejun says there’s a reason he’s been dieting, they guess a comeback, and the man who only spoils sure things gets evasive",
     "keywords": [
-     "running",
-     "bus",
-     "Do Crew"
+     "diet",
+     "comeback"
     ],
     "queries": [
-     "Yejun running bus",
-     "Yejun running Do Crew"
+     "Yejun diet",
+     "Yejun comeback"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎聊到為準時開播，下公車就立刻奔跑",
+    "summary": "藝俊說減肥是有原因的，被問是不是要回歸，自稱只爆確定的事的他開始含糊其辭",
     "keywords": [
-     "下公車",
-     "奔跑",
-     "Do Crew"
+     "減肥",
+     "回歸"
     ],
     "queries": [
-     "藝俊 下公車 奔跑",
-     "藝俊 下公車 Do Crew"
+     "藝俊 減肥",
+     "藝俊 回歸"
+    ]
+   }
+  },
+  {
+   "start": 568,
+   "ko": "방송 시간에 맞추려고 버스에서 내리자마자 비를 맞고 뛰었다는 팬에게 예준이 우산이 되어 주겠다고 한다",
+   "ja": {
+    "summary": "配信に間に合うよう、バスを降りて雨の中を走ってきたというファンに、イェジュンが自分が傘になると言う",
+    "keywords": [
+     "雨",
+     "傘"
+    ],
+    "queries": [
+     "イェジュン 雨",
+     "イェジュン 傘"
+    ]
+   },
+   "en": {
+    "summary": "A fan ran through the rain from the bus to catch the stream, and Yejun offers to be their umbrella",
+    "keywords": [
+     "rain",
+     "umbrella"
+    ],
+    "queries": [
+     "Yejun rain",
+     "Yejun umbrella"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲說為了趕上直播，下公車就淋雨狂奔，藝俊說要當他的傘",
+    "keywords": [
+     "下雨",
+     "雨傘"
+    ],
+    "queries": [
+     "藝俊 下雨",
+     "藝俊 雨傘"
+    ]
+   }
+  },
+  {
+   "start": 645,
+   "ko": "맨날 티격태격하는 밤비와 은호에게 예준이 차라리 격투로 붙어 지는 사람이 평생 형님으로 모시라고 한다",
+   "ja": {
+    "summary": "いつも言い合うバンビとウノに、イェジュンがいっそ格闘で決着をつけ、負けた方が一生兄貴と呼べと言う",
+    "keywords": [
+     "格闘",
+     "言い合い"
+    ],
+    "queries": [
+     "イェジュン 格闘",
+     "イェジュン 言い合い"
+    ]
+   },
+   "en": {
+    "summary": "Fed up with Bamby and Eunho’s bickering, Yejun says to fight it out, with the loser calling the other “hyungnim” for life",
+    "keywords": [
+     "fight",
+     "bickering"
+    ],
+    "queries": [
+     "Yejun fight",
+     "Yejun bickering"
+    ]
+   },
+   "tw": {
+    "summary": "看斑比和銀虎老是鬥嘴，藝俊說乾脆打一架，輸的人一輩子叫對方大哥",
+    "keywords": [
+     "格鬥",
+     "鬥嘴"
+    ],
+    "queries": [
+     "藝俊 格鬥",
+     "藝俊 鬥嘴"
     ]
    }
   },
   {
    "start": 693,
-   "ko": "은호가 요즘 도크루 상황이 어떠냐는 질문을 받는다",
+   "ko": "은호가 도크루에는 아직 하민뿐이고 도피셜이라고 하자 예준이 하민에게 도스라이팅을 한 거라고 의심한다",
    "ja": {
-    "summary": "ウノ、最近のドクルーの状況を聞かれる",
+    "summary": "ウノがドクルーにはまだハミンだけだと自称公式発表をし、イェジュンがハミンに「ドスライティング」をしたのではと疑う",
     "keywords": [
      "ドクルー",
-     "状況",
-     "近況報告",
-     "ラインの状況"
+     "ドスライティング"
     ],
     "queries": [
-     "ウノ ドクルー 状況",
-     "ウノ ドクルー 近況報告"
+     "ウノ ドクルー",
+     "ウノ ドスライティング"
     ]
    },
    "en": {
-    "summary": "Eunho is asked how Do Crew has been doing lately",
+    "summary": "Eunho admits the Do Crew is still just Hamin by his own “official” word, and Yejun suspects he’s been “Do-lighting” the boy",
     "keywords": [
      "Do Crew",
-     "lately",
-     "crew update",
-     "line status"
+     "Do-lighting"
     ],
     "queries": [
-     "Eunho Do Crew lately",
-     "Eunho Do Crew crew update"
+     "Eunho Do Crew",
+     "Eunho Do-lighting"
     ]
    },
    "tw": {
-    "summary": "銀虎被問到Do Crew近況",
+    "summary": "銀虎說Do Crew目前只有河玟，是他自己的「官方說法」，藝俊懷疑他對河玟用了「都式情勒」",
     "keywords": [
      "Do Crew",
-     "近況",
-     "小隊近況",
-     "小隊狀況"
+     "情緒勒索"
     ],
     "queries": [
-     "銀虎 Do Crew 近況",
-     "銀虎 Do Crew 小隊近況"
+     "銀虎 Do Crew",
+     "銀虎 情緒勒索"
     ]
    }
   },
   {
-   "start": 819,
-   "ko": "예준·밤비·은호가 간장에 비유하더니 국간장인지 양조간장인지 구분한다",
+   "start": 784,
+   "ko": "수장이라는 말 대신 밤비가 은호를 수육으로 강등시키더니 머리가 흰 쌀밥 같다며 숙성 간장이 어울리는 초밥이라고 놀린다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、醤油に例え、スープ用醤油か醸造醤油か区別する",
+    "summary": "「首長（スジャン）」の代わりに、バンビがウノを「スユク（ゆで豚）」に降格させ、髪が白いご飯のようで寿司みたいだとからかう",
     "keywords": [
-     "スープ用醤油",
-     "醸造醤油"
+     "スユク",
+     "寿司"
     ],
     "queries": [
-     "イェジュン スープ用醤油 醸造醤油",
-     "イェジュン スープ用醤油"
+     "バンビ スユク",
+     "バンビ 寿司"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho compare it to soup soy sauce versus brewed soy sauce",
+    "summary": "Bamby demotes Eunho from “sujang” (leader) to “suyuk” (boiled pork), then says his rice-white hair makes him look like sushi",
     "keywords": [
-     "soup soy sauce",
-     "brewed soy sauce"
+     "suyuk",
+     "sushi"
     ],
     "queries": [
-     "Yejun soup soy sauce brewed soy sauce",
-     "Yejun soup soy sauce"
+     "Bamby suyuk",
+     "Bamby sushi"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎用醬油比喻，還區分湯用醬油或釀造醬油",
+    "summary": "斑比把銀虎從「首長」降級成「水煮肉」，還笑他頭髮像白飯、長得像壽司",
     "keywords": [
-     "湯用醬油",
-     "釀造醬油"
+     "水煮肉",
+     "壽司"
     ],
     "queries": [
-     "藝俊 湯用醬油 釀造醬油",
-     "藝俊 湯用醬油"
+     "斑比 水煮肉",
+     "斑比 壽司"
+    ]
+   }
+  },
+  {
+   "start": 868,
+   "ko": "밤비와 은호는 51대 49라는 예준의 말을 은호가 회사 지분 얘기로 착각하고, 하민의 강아지똥 발언 탓에 못 받았냐고 억울해한다",
+   "ja": {
+    "summary": "バンビとウノは51対49だというイェジュンの言葉を、ウノが会社の持ち分の話と勘違いし、ハミンのせいでもらえないのかと嘆く",
+    "keywords": [
+     "51対49",
+     "持ち分"
+    ],
+    "queries": [
+     "ウノ 51対49",
+     "ウノ 持ち分"
+    ]
+   },
+   "en": {
+    "summary": "Yejun rates Bamby and Eunho 51 to 49, Eunho thinks he means company shares, and laments losing his over Hamin’s Doggy Poo remark",
+    "keywords": [
+     "51 to 49",
+     "shares"
+    ],
+    "queries": [
+     "Eunho 51 to 49",
+     "Eunho shares"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說斑比和銀虎是51比49，銀虎以為在講公司股份，還委屈是不是被河玟的狗便便發言連累",
+    "keywords": [
+     "51比49",
+     "股份"
+    ],
+    "queries": [
+     "銀虎 51比49",
+     "銀虎 股份"
     ]
    }
   },
   {
    "start": 934,
-   "ko": "예준·밤비·은호가 식용색소로 염색한 날치알 같다는 평을 읽는다",
+   "ko": "은호의 빨간 눈이 식용색소로 염색한 날치알 같다는 말에 은호가 예준에게 심장이 빨갛게 물들었다고 받아친다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、食用色素で染めたトビコみたいという感想を読む",
+    "summary": "ウノの赤い目が食用色素で染めたとびっこみたいだと言われ、ウノがイェジュンのせいで心臓が赤く染まったと返す",
     "keywords": [
-     "食用色素",
-     "トビコ"
+     "とびっこ",
+     "赤い目"
     ],
     "queries": [
-     "イェジュン 食用色素 トビコ",
-     "イェジュン 食用色素"
+     "ウノ とびっこ",
+     "ウノ 赤い目"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho read a comparison to flying fish roe dyed with food coloring",
+    "summary": "Told his red eyes look like food-dyed flying fish roe, Eunho replies that it’s his heart that’s been dyed red, by Yejun",
     "keywords": [
-     "flying fish roe",
-     "food coloring"
+     "fish roe",
+     "red eyes"
     ],
     "queries": [
-     "Yejun flying fish roe food coloring",
-     "Yejun flying fish roe"
+     "Eunho fish roe",
+     "Eunho red eyes"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎唸出像食用色素染過的飛魚卵的評語",
+    "summary": "銀虎的紅眼睛被說像染色的飛魚卵，他回說是自己的心被藝俊染紅了",
     "keywords": [
-     "食用色素",
-     "飛魚卵"
+     "飛魚卵",
+     "紅眼睛"
     ],
     "queries": [
-     "藝俊 食用色素 飛魚卵",
-     "藝俊 食用色素"
+     "銀虎 飛魚卵",
+     "銀虎 紅眼睛"
+    ]
+   }
+  },
+  {
+   "start": 985,
+   "ko": "은호가 밤비의 리본이 말티즈 옷 같다고 하자 밤비가 치와와가 뭐라는지 모르겠다며 치워라로 말장난한다",
+   "ja": {
+    "summary": "ウノがバンビのリボンをマルチーズの服みたいだと言うと、バンビがチワワが何か言ってると返し、「チワラ（どけろ）」と駄洒落を言う",
+    "keywords": [
+     "マルチーズ",
+     "チワワ"
+    ],
+    "queries": [
+     "バンビ マルチーズ",
+     "バンビ チワワ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Bamby’s ribbon looks like a Maltese outfit, and Bamby brushes off the yapping “chihuahua” with a pun on “chiwora” (beat it)",
+    "keywords": [
+     "Maltese",
+     "chihuahua"
+    ],
+    "queries": [
+     "Bamby Maltese",
+     "Bamby chihuahua"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說斑比的蝴蝶結像馬爾濟斯的衣服，斑比回說聽不懂吉娃娃在叫什麼，還玩諧音叫他閃開",
+    "keywords": [
+     "馬爾濟斯",
+     "吉娃娃"
+    ],
+    "queries": [
+     "斑比 馬爾濟斯",
+     "斑比 吉娃娃"
+    ]
+   }
+  },
+  {
+   "start": 1033,
+   "ko": "안경을 쓴 은호가 반무테를 안단테라고 잘못 불러 예준과 밤비에게 놀림을 받는다",
+   "ja": {
+    "summary": "眼鏡をかけたウノがハーフリムを「アンダンテ」と言い間違え、イェジュンとバンビにからかわれる",
+    "keywords": [
+     "眼鏡",
+     "言い間違い"
+    ],
+    "queries": [
+     "ウノ 眼鏡",
+     "ウノ 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Trying on glasses, Eunho calls half-rim frames “andante,” and Yejun and Bamby won’t let it go",
+    "keywords": [
+     "glasses",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Eunho glasses",
+     "Eunho slip of the tongue"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎戴上眼鏡，把半框眼鏡說成「行板（Andante）」，被藝俊和斑比取笑",
+    "keywords": [
+     "眼鏡",
+     "口誤"
+    ],
+    "queries": [
+     "銀虎 眼鏡",
+     "銀虎 口誤"
     ]
    }
   },
@@ -276,6 +452,43 @@
     "queries": [
      "藝俊 調味 白切豬肉",
      "藝俊 調味"
+    ]
+   }
+  },
+  {
+   "start": 1165,
+   "ko": "이경영의 유행어 진행시켜를 은호가 모른다고 하자 예준과 밤비가 놀라며 가르쳐 준다",
+   "ja": {
+    "summary": "俳優イ・ギョンヨンの流行語「進めろ」をウノが知らないと言い、イェジュンとバンビが驚いて教える",
+    "keywords": [
+     "流行語",
+     "進めろ"
+    ],
+    "queries": [
+     "イェジュン 流行語",
+     "イェジュン 進めろ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho has never heard actor Lee Geung-young’s famous line “Proceed with it,” so Yejun and Bamby teach him in disbelief",
+    "keywords": [
+     "catchphrase",
+     "proceed"
+    ],
+    "queries": [
+     "Yejun catchphrase",
+     "Yejun proceed"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎不知道演員李璟榮的名台詞「進行吧」，藝俊和斑比驚訝地教他",
+    "keywords": [
+     "流行語",
+     "名台詞"
+    ],
+    "queries": [
+     "藝俊 流行語",
+     "藝俊 名台詞"
     ]
    }
   },
@@ -400,6 +613,80 @@
    }
   },
   {
+   "start": 1516,
+   "ko": "은호가 직접 만든 소스는 정성이 들어가 다르다고 하자 예준이 그럼 대기업 제품에는 정성이 없냐고 몰아붙인다",
+   "ja": {
+    "summary": "ウノが手作りソースは真心がこもっていて違うと言うと、イェジュンが大企業の製品には真心がないのかと追い詰める",
+    "keywords": [
+     "パスタソース",
+     "大企業"
+    ],
+    "queries": [
+     "イェジュン パスタソース",
+     "イェジュン 大企業"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says homemade sauce is different because of the care put in, and Yejun corners him: so big companies’ products have none?",
+    "keywords": [
+     "pasta sauce",
+     "big companies"
+    ],
+    "queries": [
+     "Yejun pasta sauce",
+     "Yejun big companies"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自製醬料有用心所以不一樣，藝俊逼問難道大企業的產品就沒用心嗎",
+    "keywords": [
+     "義大利麵醬",
+     "大企業"
+    ],
+    "queries": [
+     "藝俊 義大利麵醬",
+     "藝俊 大企業"
+    ]
+   }
+  },
+  {
+   "start": 1621,
+   "ko": "예준이 까르보나라는 탄광에서 일하던 사람들이 먹던 음식이라 노른자와 통후추로 만든다고 설명해 은호를 놀라게 한다",
+   "ja": {
+    "summary": "イェジュンが、カルボナーラは炭鉱で働く人が食べていた料理で、卵黄と粒胡椒で作ると説明し、ウノを驚かせる",
+    "keywords": [
+     "カルボナーラ",
+     "由来"
+    ],
+    "queries": [
+     "イェジュン カルボナーラ",
+     "イェジュン 由来"
+    ]
+   },
+   "en": {
+    "summary": "Yejun surprises Eunho by explaining that carbonara comes from coal workers and is made with egg yolk and cracked pepper",
+    "keywords": [
+     "carbonara",
+     "origin"
+    ],
+    "queries": [
+     "Yejun carbonara",
+     "Yejun origin"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊解釋培根蛋麵源自煤礦工人，用蛋黃和黑胡椒做成，讓銀虎很驚訝",
+    "keywords": [
+     "培根蛋麵",
+     "由來"
+    ],
+    "queries": [
+     "藝俊 培根蛋麵",
+     "藝俊 由來"
+    ]
+   }
+  },
+  {
    "start": 1670,
    "ko": "밤비와 은호가 까르보나라와 일반 크림 파스타의 차이를 두고 실랑이한다",
    "ja": {
@@ -440,10 +727,84 @@
    }
   },
   {
-   "start": 1852,
-   "ko": "예준·밤비·은호가 오리지널 불닭볶음면에 삶은 달걀을 곁들이고 노른자를 푸는 방법을 추천한다",
+   "start": 1698,
+   "ko": "파스타 자랑을 듣던 밤비가 최고의 알리오 올리오는 편의점 GS25의 3천 원짜리라고 하자 예준까지 나서 광고를 노린다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、ブルダック炒め麺にゆで卵を添え黄身を混ぜる食べ方を勧める",
+    "summary": "パスタ自慢を聞いていたバンビが、最高のアーリオ・オーリオはコンビニGS25の3千ウォンのものだと言い、イェジュンまで広告を狙う",
+    "keywords": [
+     "アーリオ・オーリオ",
+     "GS25"
+    ],
+    "queries": [
+     "バンビ アーリオ・オーリオ",
+     "バンビ GS25"
+    ]
+   },
+   "en": {
+    "summary": "After all that pasta bragging, Bamby declares the best aglio e olio is GS25’s 3,000-won one, and Yejun joins in angling for an ad",
+    "keywords": [
+     "aglio e olio",
+     "GS25"
+    ],
+    "queries": [
+     "Bamby aglio e olio",
+     "Bamby GS25"
+    ]
+   },
+   "tw": {
+    "summary": "聽完銀虎炫耀，斑比說最棒的蒜香義大利麵是GS25賣的三千韓元那款，連藝俊也跟著搶廣告",
+    "keywords": [
+     "蒜香義大利麵",
+     "GS25"
+    ],
+    "queries": [
+     "斑比 蒜香義大利麵",
+     "斑比 GS25"
+    ]
+   }
+  },
+  {
+   "start": 1773,
+   "ko": "은호가 편의점 최애로 전자레인지에 돌린 진짬뽕을 꼽으며 공식 조리법이 나오기 전부터 그렇게 먹었다고 자기 혀를 믿는다",
+   "ja": {
+    "summary": "ウノがコンビニの推しにレンジ調理のチンチャンポンを挙げ、公式の作り方が出る前からそう食べていたと自分の舌を誇る",
+    "keywords": [
+     "コンビニ",
+     "カップ麺"
+    ],
+    "queries": [
+     "ウノ コンビニ",
+     "ウノ カップ麺"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s convenience store favorite is microwaved Jin Jjambbong, and he’s proud his tongue knew it before the official instructions did",
+    "keywords": [
+     "convenience store",
+     "cup noodles"
+    ],
+    "queries": [
+     "Eunho convenience store",
+     "Eunho cup noodles"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎的超商最愛是微波真炒碼麵，還得意說在官方作法出來前就這樣吃，舌頭不會騙人",
+    "keywords": [
+     "超商",
+     "杯麵"
+    ],
+    "queries": [
+     "銀虎 超商",
+     "銀虎 杯麵"
+    ]
+   }
+  },
+  {
+   "start": 1852,
+   "ko": "밤비가 오리지널 불닭볶음면에 삶은 달걀을 곁들이라며 은호처럼 매운 걸 못 먹으면 노른자를 풀라고 추천한다",
+   "ja": {
+    "summary": "バンビがオリジナルのブルダック炒め麺にゆで卵を添え、ウノのように辛いのが苦手なら黄身を溶くといいと勧める",
     "keywords": [
      "ブルダック炒め麺",
      "黄身"
@@ -454,7 +815,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho recommend original Buldak noodles with boiled egg and mixing in the yolk",
+    "summary": "Bamby recommends original Buldak ramen with a boiled egg, mashing in the yolk if you can’t handle spice, like Eunho",
     "keywords": [
      "Buldak noodles",
      "yolk"
@@ -465,7 +826,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎推薦原味火雞麵搭水煮蛋，把蛋黃拌開",
+    "summary": "斑比推薦原味火辣雞肉麵配水煮蛋，像銀虎那樣不能吃辣的人就把蛋黃拌進去",
     "keywords": [
      "火雞麵",
      "蛋黃"
@@ -514,47 +875,113 @@
    }
   },
   {
-   "start": 2236,
-   "ko": "예준·밤비·은호가 인원이 1만 6,036명이라는 소식에 놀란다",
+   "start": 2016,
+   "ko": "은호가 요리를 해 주겠다고 하자 예준은 궁중떡볶이에 샥스핀까지 주문하고 밤비는 먹고 나서 진짜 객관적으로 평가하겠다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、人数が16,036人に達したという知らせに驚く",
+    "summary": "ウノが料理を作ると言うと、イェジュンは宮中トッポッキにフカヒレまで注文し、バンビは本当に客観的に評価すると言う",
     "keywords": [
-     "16,036人",
-     "知らせ",
-     "ファンカフェ",
-     "会員数",
-     "驚き"
+     "ウノの料理",
+     "宮中トッポッキ"
     ],
     "queries": [
-     "イェジュン 16,036人 知らせ",
-     "イェジュン 16,036人 ファンカフェ"
+     "ウノ ウノの料理",
+     "ウノ 宮中トッポッキ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho are surprised at the reported count of 16,036 people",
+    "summary": "Eunho offers to cook, so Yejun orders royal tteokbokki and even shark fin, while Bamby promises a brutally objective review",
     "keywords": [
-     "reported count",
-     "16,036 people",
-     "fan community",
-     "membership count",
-     "surprising count"
+     "Eunho’s cooking",
+     "royal tteokbokki"
     ],
     "queries": [
-     "Yejun reported count 16,036 people",
-     "Yejun reported count fan community"
+     "Eunho Eunho’s cooking",
+     "Eunho royal tteokbokki"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎得知人數達16,036人的消息而驚訝",
+    "summary": "銀虎說要下廚，藝俊點了宮廷辣炒年糕甚至魚翅，斑比說會非常客觀地評價",
     "keywords": [
-     "16,036 人",
-     "粉絲社群",
-     "會員人數",
-     "驚人人數"
+     "銀虎的料理",
+     "宮廷年糕"
     ],
     "queries": [
-     "藝俊 16,036 人 粉絲社群",
-     "藝俊 16,036 人 會員人數"
+     "銀虎 銀虎的料理",
+     "銀虎 宮廷年糕"
+    ]
+   }
+  },
+  {
+   "start": 2101,
+   "ko": "팬카페에 커버곡이 없는 멤버는 밤비뿐이라며 은호가 녹음하자고 하는데 늘 한번 하자고만 한다며 K약속이라고 놀린다",
+   "ja": {
+    "summary": "ファンカフェにカバー曲がないのはバンビだけだとウノが録音に誘い、いつも「今度やろう」ばかりの「K約束」だとからかわれる",
+    "keywords": [
+     "カバー曲",
+     "K約束"
+    ],
+    "queries": [
+     "ウノ カバー曲",
+     "ウノ K約束"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s the only one without a cover on the fan cafe, and his endless “let’s do it sometime” gets teased as a classic “K-promise”",
+    "keywords": [
+     "cover song",
+     "K-promise"
+    ],
+    "queries": [
+     "Eunho cover song",
+     "Eunho K-promise"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲咖啡館裡只有斑比沒有翻唱曲，銀虎邀他錄音，卻笑他老說「改天再錄」是韓式客套",
+    "keywords": [
+     "翻唱曲",
+     "韓式客套"
+    ],
+    "queries": [
+     "銀虎 翻唱曲",
+     "銀虎 韓式客套"
+    ]
+   }
+  },
+  {
+   "start": 2236,
+   "ko": "팬카페 회원이 1만 6,036명이라는 소식에 놀란 세 사람이 체조경기장을 채울 수 있는 인원이라며 콘서트를 꿈꾼다",
+   "ja": {
+    "summary": "ファンカフェ会員が1万6036人と知って驚いた3人が、体操競技場を埋められる人数だとコンサートを夢見る",
+    "keywords": [
+     "ファンカフェ",
+     "コンサートの夢"
+    ],
+    "queries": [
+     "イェジュン ファンカフェ",
+     "イェジュン コンサートの夢"
+    ]
+   },
+   "en": {
+    "summary": "Learning the fan cafe has 16,036 members, the three realize that could fill the Olympic Gymnastics Arena and dream of a concert",
+    "keywords": [
+     "fan cafe",
+     "concert dream"
+    ],
+    "queries": [
+     "Yejun fan cafe",
+     "Yejun concert dream"
+    ]
+   },
+   "tw": {
+    "summary": "得知粉絲咖啡館會員有16,036人，三人驚呼可以坐滿體操競技場，開始夢想演唱會",
+    "keywords": [
+     "粉絲咖啡館",
+     "演唱會夢想"
+    ],
+    "queries": [
+     "藝俊 粉絲咖啡館",
+     "藝俊 演唱會夢想"
     ]
    }
   },
@@ -776,43 +1203,38 @@
   },
   {
    "start": 3116,
-   "ko": "은호가 빅뱅의 꽃길을 부른 뒤 형들에게 잘했다는 칭찬을 받는다",
+   "ko": "게임으로 넘어가려다 트위치 방송이 종료돼 버리자 형들이 은호에게 아주 잘했다고 반어로 놀린다",
    "ja": {
-    "summary": "ウノ、Flower Roadを歌い兄たちに褒められる",
+    "summary": "ゲームに移ろうとした時にTwitchの配信が終了してしまい、兄たちがウノによくやったと皮肉を言う",
     "keywords": [
-     "Flower Road",
-     "褒められる",
-     "カバー曲",
-     "カラオケ"
+     "配信終了",
+     "Twitch"
     ],
     "queries": [
-     "ウノ Flower Road 褒められる",
-     "ウノ Flower Road カバー曲"
+     "ウノ 配信終了",
+     "ウノ Twitch"
     ]
    },
    "en": {
-    "summary": "Eunho is praised by the older members after singing Flower Road",
+    "summary": "The Twitch stream shuts down right as they switch to the game, and the hyungs sarcastically tell Eunho “Well done”",
     "keywords": [
-     "praised",
-     "Flower Road",
-     "cover performance",
-     "karaoke"
+     "stream ended",
+     "Twitch"
     ],
     "queries": [
-     "Eunho praised Flower Road",
-     "Eunho praised cover performance"
+     "Eunho stream ended",
+     "Eunho Twitch"
     ]
    },
    "tw": {
-    "summary": "銀虎唱完Flower Road後獲哥哥們稱讚",
+    "summary": "正要切換到遊戲時Twitch直播竟然結束了，哥哥們反諷銀虎「做得真好」",
     "keywords": [
-     "Flower Road",
-     "翻唱表演",
-     "卡拉OK"
+     "直播中斷",
+     "Twitch"
     ],
     "queries": [
-     "銀虎 Flower Road 翻唱表演",
-     "銀虎 Flower Road 卡拉OK"
+     "銀虎 直播中斷",
+     "銀虎 Twitch"
     ]
    }
   },
@@ -975,9 +1397,9 @@
   },
   {
    "start": 3751,
-   "ko": "예준·밤비·은호가 엉덩이를 살짝 빼야 한다며 자세를 잡는다",
+   "ko": "예준이 마리오 파티 미니 게임도 볼링처럼 엉덩이를 살짝 빼야 잘된다며 시범을 보인다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、お尻を少し引く姿勢を取る",
+    "summary": "イェジュンが、「マリオパーティ」のミニゲームもボウリングのようにお尻を少し突き出すとうまくいくと手本を見せる",
     "keywords": [
      "お尻",
      "姿勢"
@@ -988,7 +1410,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho adjust their stance by sticking their butts back slightly",
+    "summary": "Yejun shows that “Mario Party” minigames, like bowling, go better with your butt stuck out a little",
     "keywords": [
      "stance",
      "butts"
@@ -999,7 +1421,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎將屁股稍微往後翹，擺好姿勢",
+    "summary": "藝俊示範《瑪利歐派對》小遊戲也要像保齡球一樣微翹屁股才打得好",
     "keywords": [
      "屁股",
      "姿勢"
@@ -1045,6 +1467,43 @@
     "queries": [
      "藝俊 被選中 可惜",
      "藝俊 被選中"
+    ]
+   }
+  },
+  {
+   "start": 3985,
+   "ko": "마리오 파티에서 은호가 고른 굼바는 손이 없어 물건을 머리로 받자 은호가 나는 왜 머리로 옮기냐고 억울해한다",
+   "ja": {
+    "summary": "「マリオパーティ」でウノが選んだクリボーは手がなく物を頭で運ぶので、ウノがなぜ自分だけ頭なのかと嘆く",
+    "keywords": [
+     "マリオパーティ",
+     "クリボー"
+    ],
+    "queries": [
+     "ウノ マリオパーティ",
+     "ウノ クリボー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s Goomba has no hands in “Mario Party” and has to carry things on its head, and he can’t understand why it’s only him",
+    "keywords": [
+     "Mario Party",
+     "Goomba"
+    ],
+    "queries": [
+     "Eunho Mario Party",
+     "Eunho Goomba"
+    ]
+   },
+   "tw": {
+    "summary": "《瑪利歐派對》裡銀虎選的栗寶寶沒有手，只能用頭頂東西，他委屈地問為什麼只有自己這樣",
+    "keywords": [
+     "瑪利歐派對",
+     "栗寶寶"
+    ],
+    "queries": [
+     "銀虎 瑪利歐派對",
+     "銀虎 栗寶寶"
     ]
    }
   },
@@ -1124,38 +1583,75 @@
   },
   {
    "start": 4430,
-   "ko": "예준·밤비·은호가 실수 한 번도 안 된다더니 최고의 플레이를 선보였다고 자랑한다",
+   "ko": "은호가 자기는 최고의 플레이를 선보였다며 실패를 뚝스 탓으로 돌리고 예준은 졌지만 잘 싸웠다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、一度もミスできないと言いつつ最高のプレイができたと自慢",
+    "summary": "ウノが自分は最高のプレーをしたと言って失敗をトゥクスのせいにし、イェジュンは負けたけど健闘したと言う",
     "keywords": [
-     "最高のプレイ",
-     "自慢"
+     "マリオパーティ",
+     "トゥクス"
     ],
     "queries": [
-     "イェジュン 最高のプレイ 自慢",
-     "イェジュン 最高のプレイ"
+     "ウノ マリオパーティ",
+     "ウノ トゥクス"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho boast about their best play after insisting on zero mistakes",
+    "summary": "Eunho says he played flawlessly and blames Dduks for the loss, while Yejun says they lost but fought well",
     "keywords": [
-     "best play",
-     "zero mistakes"
+     "Mario Party",
+     "Dduks"
     ],
     "queries": [
-     "Yejun best play zero mistakes",
-     "Yejun best play"
+     "Eunho Mario Party",
+     "Eunho Dduks"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎說不能失誤一次，接著自誇打出最佳操作零失誤",
+    "summary": "銀虎說自己表現完美，把失敗怪到Dduks頭上，藝俊則說雖敗猶榮",
     "keywords": [
-     "最佳操作",
-     "零失誤"
+     "瑪利歐派對",
+     "Dduks"
     ],
     "queries": [
-     "藝俊 最佳操作 零失誤",
-     "藝俊 最佳操作"
+     "銀虎 瑪利歐派對",
+     "銀虎 Dduks"
+    ]
+   }
+  },
+  {
+   "start": 4484,
+   "ko": "마리오 파티의 광장에 도착한 예준이 여기가 체조경기장이라며 우리가 드디어 입성한 거라고 한다",
+   "ja": {
+    "summary": "「マリオパーティ」の広場に着いたイェジュンが、ここが体操競技場だ、ついに進出したと言う",
+    "keywords": [
+     "体操競技場",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 体操競技場",
+     "イェジュン マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Arriving at the “Mario Party” plaza, Yejun declares it the Olympic Gymnastics Arena: they’ve finally made it",
+    "keywords": [
+     "Gymnastics Arena",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun Gymnastics Arena",
+     "Yejun Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "抵達《瑪利歐派對》的廣場，藝俊說這裡就是體操競技場，終於登上大舞台了",
+    "keywords": [
+     "體操競技場",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 體操競技場",
+     "藝俊 瑪利歐派對"
     ]
    }
   },
@@ -1267,6 +1763,43 @@
     "queries": [
      "藝俊 口號 敲擊",
      "藝俊 口號"
+    ]
+   }
+  },
+  {
+   "start": 5053,
+   "ko": "잔잔바리 기술을 써야 이긴다는 예준에게 은호가 아까는 쓰지 말라고 하지 않았냐고 하자 예준이 이 게임은 다르다고 한다",
+   "ja": {
+    "summary": "小技を使わないと勝てないと言うイェジュンに、ウノがさっきは使うなと言ったのにと返すと、このゲームは違うと言う",
+    "keywords": [
+     "小技",
+     "マリオパーティ"
+    ],
+    "queries": [
+     "イェジュン 小技",
+     "イェジュン マリオパーティ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says you need sneaky little tricks to win, Eunho recalls him banning them earlier, and Yejun says this game’s different",
+    "keywords": [
+     "little tricks",
+     "Mario Party"
+    ],
+    "queries": [
+     "Yejun little tricks",
+     "Yejun Mario Party"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說要用小技巧才能贏，銀虎吐槽他剛剛不是說不准用，藝俊說這遊戲不一樣",
+    "keywords": [
+     "小技巧",
+     "瑪利歐派對"
+    ],
+    "queries": [
+     "藝俊 小技巧",
+     "藝俊 瑪利歐派對"
     ]
    }
   },
@@ -1641,10 +2174,47 @@
    }
   },
   {
-   "start": 6938,
-   "ko": "예준·밤비·은호가 원래 게임에 강한 편이라며 실력을 자평한다",
+   "start": 6880,
+   "ko": "마리오 파티 래프팅에 다시 도전한 예준·밤비·은호가 마침내 끝까지 깨고 해냈다며 기뻐한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、もともとゲームに強いと自己評価",
+    "summary": "「マリオパーティ」のラフティングに再挑戦したイェジュン・バンビ・ウノが、ついに完走してやり遂げたと喜ぶ",
+    "keywords": [
+     "マリオパーティ",
+     "成功"
+    ],
+    "queries": [
+     "イェジュン マリオパーティ",
+     "イェジュン 成功"
+    ]
+   },
+   "en": {
+    "summary": "On their second try at “Mario Party” river rafting, Yejun, Bamby, and Eunho finally make it to the end and celebrate",
+    "keywords": [
+     "Mario Party",
+     "success"
+    ],
+    "queries": [
+     "Yejun Mario Party",
+     "Yejun success"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎再度挑戰《瑪利歐派對》泛舟，終於成功抵達終點，開心歡呼",
+    "keywords": [
+     "瑪利歐派對",
+     "成功"
+    ],
+    "queries": [
+     "藝俊 瑪利歐派對",
+     "藝俊 成功"
+    ]
+   }
+  },
+  {
+   "start": 6938,
+   "ko": "은호가 자기는 원래 게임에 강하다며 처음엔 헷갈렸지만 플레이브는 노 젓듯 풀둥이와 함께 나아갈 거라고 한다",
+   "ja": {
+    "summary": "ウノが、自分はもともとゲームに強い、最初は迷ったがPLAVEは船をこぐようにファンと一緒に進んでいくと言う",
     "keywords": [
      "ゲームに強い",
      "自己評価"
@@ -1655,7 +2225,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho rate themselves as naturally good at video games",
+    "summary": "Eunho says he’s naturally good at games, just confused at first, and that PLAVE will keep rowing forward together with the fans",
     "keywords": [
      "naturally good",
      "video games"
@@ -1666,7 +2236,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎自評原本就擅長遊戲",
+    "summary": "銀虎說自己本來就很會玩遊戲，只是一開始搞混，還說PLAVE會像划船一樣和粉絲一起前進",
     "keywords": [
      "擅長遊戲",
      "實力強"

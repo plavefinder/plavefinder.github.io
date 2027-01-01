@@ -78,6 +78,43 @@
    }
   },
   {
+   "start": 483,
+   "ko": "은호가 생일을 맞아 쓴 손 편지를 봤냐고 묻고 청춘은 바로 지금, 청바지를 외치며 고마운 마음은 편지 곱하기 100만이라고 한다",
+   "ja": {
+    "summary": "ウノが誕生日に書いた手紙を見たか聞き、「青春はまさに今」の頭文字の合言葉を叫び、感謝は手紙の100万倍だと言う",
+    "keywords": [
+     "手紙",
+     "合言葉"
+    ],
+    "queries": [
+     "ウノ 手紙",
+     "ウノ 合言葉"
+    ]
+   },
+   "en": {
+    "summary": "Eunho asks if fans read his handwritten birthday letter, shouts his “youth is right now” slogan, and says his thanks are a million times that",
+    "keywords": [
+     "letter",
+     "slogan"
+    ],
+    "queries": [
+     "Eunho letter",
+     "Eunho slogan"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎問大家看了生日手寫信沒，喊出「青春就是現在」的口號，說感謝的心是那封信的一百萬倍",
+    "keywords": [
+     "手寫信",
+     "口號"
+    ],
+    "queries": [
+     "銀虎 手寫信",
+     "銀虎 口號"
+    ]
+   }
+  },
+  {
    "start": 583,
    "ko": "은호가 데뷔 후 첫 생일 방송이라 긴장된다고 털어놓는다",
    "ja": {
@@ -148,6 +185,43 @@
     "queries": [
      "銀虎 軍事推舉 暖身",
      "銀虎 軍事推舉"
+    ]
+   }
+  },
+  {
+   "start": 755,
+   "ko": "직원들이 몰래 준비한 생일 케이크와 피아노 축하곡이 나오자 은호가 진짜 몰랐다며 깜짝 놀라고 감동한다",
+   "ja": {
+    "summary": "会社の人が内緒で用意したケーキとピアノの誕生日ソングに、ウノが本当に知らなかったと驚き感動する",
+    "keywords": [
+     "サプライズ",
+     "ケーキ"
+    ],
+    "queries": [
+     "ウノ サプライズ",
+     "ウノ ケーキ"
+    ]
+   },
+   "en": {
+    "summary": "The staff surprise Eunho with a secret birthday cake and a piano serenade, and he swears he had no idea",
+    "keywords": [
+     "surprise",
+     "birthday cake"
+    ],
+    "queries": [
+     "Eunho surprise",
+     "Eunho birthday cake"
+    ]
+   },
+   "tw": {
+    "summary": "工作人員偷偷準備了蛋糕和鋼琴生日歌，銀虎說完全不知道，又驚又感動",
+    "keywords": [
+     "驚喜",
+     "蛋糕"
+    ],
+    "queries": [
+     "銀虎 驚喜",
+     "銀虎 蛋糕"
     ]
    }
   },
@@ -227,39 +301,113 @@
    }
   },
   {
-   "start": 1282,
-   "ko": "은호가 사건의 지평선 커버를 녹음해 밥값을 했다고 한다",
+   "start": 1116,
+   "ko": "케이크에 그려진 앙증맞은 발바닥을 본 은호가 늑대 발은 더 크다며 이건 밤비 발바닥이라고 우긴다",
    "ja": {
-    "summary": "ウノ、Event Horizonのカバー録音で役目を果たしたと言う",
+    "summary": "ケーキに描かれたかわいい肉球を見たウノが、狼の足はもっと大きい、これはバンビの肉球だと言い張る",
     "keywords": [
-     "Event Horizon",
-     "カバー録音"
+     "肉球",
+     "狼"
     ],
     "queries": [
-     "ウノ Event Horizon カバー録音",
-     "ウノ Event Horizon"
+     "ウノ 肉球",
+     "ウノ 狼"
     ]
    },
    "en": {
-    "summary": "Eunho says recording an Event Horizon cover earned his keep",
+    "summary": "Spotting a dainty paw print on his cake, Eunho says a wolf’s paw is much bigger, so this one must be Bamby’s",
     "keywords": [
-     "Event Horizon",
-     "cover"
+     "paw print",
+     "wolf"
     ],
     "queries": [
-     "Eunho Event Horizon cover",
-     "Eunho Event Horizon"
+     "Eunho paw print",
+     "Eunho wolf"
     ]
    },
    "tw": {
-    "summary": "銀虎說錄製Event Horizon翻唱有好好盡責",
+    "summary": "看到蛋糕上小巧的腳印，銀虎說狼的腳掌大多了，堅稱這是斑比的腳印",
     "keywords": [
-     "Event Horizon",
-     "翻唱"
+     "腳印",
+     "狼"
     ],
     "queries": [
-     "銀虎 Event Horizon 翻唱",
-     "銀虎 Event Horizon"
+     "銀虎 腳印",
+     "銀虎 狼"
+    ]
+   }
+  },
+  {
+   "start": 1228,
+   "ko": "은호가 노래도 하고 대화도 하자는 말을 예준, 하민, 노아, 밤비의 말투로 차례차례 따라 한다",
+   "ja": {
+    "summary": "ウノが、歌も会話もしようという話をイェジュン、ハミン、ノア、バンビの口調で順番にまねる",
+    "keywords": [
+     "物まね",
+     "口調"
+    ],
+    "queries": [
+     "ウノ 物まね",
+     "ウノ 口調"
+    ]
+   },
+   "en": {
+    "summary": "Eunho runs through his plans to sing and chat in Yejun’s, Hamin’s, Noah’s, and Bamby’s ways of speaking, one after another",
+    "keywords": [
+     "impressions",
+     "way of speaking"
+    ],
+    "queries": [
+     "Eunho impressions",
+     "Eunho way of speaking"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎輪流用藝俊、河玟、諾亞、斑比的語氣，說今天要唱歌又要聊天",
+    "keywords": [
+     "模仿",
+     "語氣"
+    ],
+    "queries": [
+     "銀虎 模仿",
+     "銀虎 語氣"
+    ]
+   }
+  },
+  {
+   "start": 1282,
+   "ko": "평소 말티즈 같던 밤비가 진중한 생일 축하 글을 써 줘 감동한 은호가 사건의 지평선 커버를 녹음한 밥값을 했다고 농담한다",
+   "ja": {
+    "summary": "普段はマルチーズのようなバンビが真剣な誕生日メッセージを書いてくれて感動したウノが、「事象の地平線」カバー録音の飯代は払ったなと冗談を言う",
+    "keywords": [
+     "バンビ",
+     "誕生日メッセージ"
+    ],
+    "queries": [
+     "ウノ バンビ",
+     "ウノ 誕生日メッセージ"
+    ]
+   },
+   "en": {
+    "summary": "Touched that his usual Maltese, Bamby, wrote such a heartfelt birthday post, Eunho jokes it pays for recording the “Event Horizon” cover",
+    "keywords": [
+     "Bamby",
+     "birthday post"
+    ],
+    "queries": [
+     "Eunho Bamby",
+     "Eunho birthday post"
+    ]
+   },
+   "tw": {
+    "summary": "平時像馬爾濟斯的斑比寫了真摯的生日文，銀虎很感動，開玩笑說抵掉錄〈事件視界〉翻唱的飯錢了",
+    "keywords": [
+     "斑比",
+     "生日文"
+    ],
+    "queries": [
+     "銀虎 斑比",
+     "銀虎 生日文"
     ]
    }
   },
@@ -390,41 +538,38 @@
   },
   {
    "start": 1837,
-   "ko": "은호가 노래방 반주 전에 원곡부터 들어 보며 연습하겠다고 한다",
+   "ko": "은호가 잊었던 제목이 지코의 No You Can’t였다는 걸 떠올리고 노래방 반주 전에 원곡부터 들어 보며 연습하겠다고 한다",
    "ja": {
-    "summary": "ウノ、カラオケ伴奏の前に原曲を聴いて練習すると言う",
+    "summary": "ウノが忘れていた曲名がZICOの「No You Can’t」だと思い出し、カラオケ音源の前に原曲で練習すると言う",
     "keywords": [
-     "原曲",
-     "誕生日ライブ",
-     "カラオケ"
+     "ZICO",
+     "No You Can’t"
     ],
     "queries": [
-     "ウノ 原曲 誕生日ライブ",
-     "ウノ 原曲 カラオケ"
+     "ウノ ZICO",
+     "ウノ No You Can’t"
     ]
    },
    "en": {
-    "summary": "Eunho plans to practice with the original recording before karaoke",
+    "summary": "Eunho finally remembers the title, ZICO’s “No You Can’t,” and wants to practice with the original before the karaoke track",
     "keywords": [
-     "practice",
-     "original recording",
-     "birthday live",
-     "karaoke"
+     "ZICO",
+     "No You Can’t"
     ],
     "queries": [
-     "Eunho practice original recording",
-     "Eunho practice birthday live"
+     "Eunho ZICO",
+     "Eunho No You Can’t"
     ]
    },
    "tw": {
-    "summary": "銀虎說先聽原曲練習再放卡拉OK伴奏",
+    "summary": "銀虎想起忘記的歌名是ZICO的〈No You Can’t〉，說要先聽原曲練習再用伴唱帶唱",
     "keywords": [
-     "原曲",
-     "卡拉OK"
+     "ZICO",
+     "No You Can’t"
     ],
     "queries": [
-     "銀虎 原曲 卡拉OK",
-     "銀虎 原曲"
+     "銀虎 ZICO",
+     "銀虎 No You Can’t"
     ]
    }
   },
@@ -550,6 +695,43 @@
     "queries": [
      "銀虎 捷運 生日廣告",
      "銀虎 捷運 生日應援"
+    ]
+   }
+  },
+  {
+   "start": 2283,
+   "ko": "은호가 다음 날 나올 신곡 왜요 왜요 왜를 회사와 상의도 없이 조금 불러 버리고는 예준에게 전화가 올 거라며 걱정한다",
+   "ja": {
+    "summary": "ウノが翌日公開の新曲「Why?」を会社に相談もなく少し歌ってしまい、イェジュンから電話が来ると心配する",
+    "keywords": [
+     "新曲ネタバレ",
+     "Why?"
+    ],
+    "queries": [
+     "ウノ 新曲ネタバレ",
+     "ウノ Why?"
+    ]
+   },
+   "en": {
+    "summary": "Eunho sings a bit of the next day’s new song, “Why?”, without clearing it with the company, then frets that Yejun will call",
+    "keywords": [
+     "spoiler",
+     "Why?"
+    ],
+    "queries": [
+     "Eunho spoiler",
+     "Eunho Why?"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎沒跟公司商量就唱了一點隔天要發行的新歌〈Why?〉，擔心藝俊會打電話來",
+    "keywords": [
+     "爆雷",
+     "新歌"
+    ],
+    "queries": [
+     "銀虎 爆雷",
+     "銀虎 新歌"
     ]
    }
   },
@@ -762,6 +944,43 @@
    }
   },
   {
+   "start": 2920,
+   "ko": "밤비가 하민과 왜요 왜요 왜로 준비한 게 있다는 걸 은호가 통화 중에 흘려 버리고 밥이나 먹으라며 끊으려다 맘마 드시라고 고쳐 말한다",
+   "ja": {
+    "summary": "バンビがハミンと「Why?」で何か準備していることをウノが電話で漏らし、飯でも食えと切ろうとして「まんま食べて」と言い直す",
+    "keywords": [
+     "電話",
+     "ネタバレ"
+    ],
+    "queries": [
+     "ウノ 電話",
+     "ウノ ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "On the phone Eunho lets slip that Bamby and Hamin are preparing something for “Why?”, tells Bamby to go eat, then hastily rephrases it cutely",
+    "keywords": [
+     "phone call",
+     "spoiler"
+    ],
+    "queries": [
+     "Eunho phone call",
+     "Eunho spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在電話中說溜嘴斑比和河玟正在準備〈Why?〉的東西，還叫他去吃飯，又連忙改口成「吃飯飯」",
+    "keywords": [
+     "電話",
+     "爆雷"
+    ],
+    "queries": [
+     "銀虎 電話",
+     "銀虎 爆雷"
+    ]
+   }
+  },
+  {
    "start": 2986,
    "ko": "은호가 밤비와의 통화를 끝내자마자 하민에게서도 전화가 왔다며 놀란다",
    "ja": {
@@ -877,38 +1096,75 @@
   },
   {
    "start": 3197,
-   "ko": "은호가 하민에게 사이드 레터럴 레이즈로 선피로를 주라고 한다",
+   "ko": "은호가 하민에게 사이드 레터럴 레이즈로 선피로부터 주라고 하자 하민이 바쁘다며 단호하게 전화를 끊는다",
    "ja": {
-    "summary": "ウノ、ハミンにサイドレイズで予備疲労を与えるよう勧める",
+    "summary": "ウノがハミンにサイドレイズで予備疲労からやれと勧めると、ハミンが忙しいときっぱり電話を切る",
     "keywords": [
-     "サイドレイズ",
-     "予備疲労"
+     "肩トレ",
+     "電話"
     ],
     "queries": [
-     "ウノ サイドレイズ 予備疲労",
-     "ウノ サイドレイズ"
+     "ウノ 肩トレ",
+     "ウノ 電話"
     ]
    },
    "en": {
-    "summary": "Eunho advises Hamin to pre-exhaust with side lateral raises",
+    "summary": "Eunho urges Hamin to pre-exhaust his shoulders with lateral raises, and Hamin flatly says he’s busy and hangs up",
     "keywords": [
-     "pre-exhaust",
-     "side lateral raises"
+     "shoulder workout",
+     "phone call"
     ],
     "queries": [
-     "Eunho pre-exhaust side lateral raises",
-     "Eunho pre-exhaust"
+     "Eunho shoulder workout",
+     "Eunho phone call"
     ]
    },
    "tw": {
-    "summary": "銀虎建議河玟做側平舉先讓肌肉預先疲勞",
+    "summary": "銀虎叫河玟先做側平舉預先疲勞，河玟說很忙，果斷掛電話",
     "keywords": [
-     "側平舉",
-     "預先疲勞"
+     "練肩",
+     "電話"
     ],
     "queries": [
-     "銀虎 側平舉 預先疲勞",
-     "銀虎 側平舉"
+     "銀虎 練肩",
+     "銀虎 電話"
+    ]
+   }
+  },
+  {
+   "start": 3262,
+   "ko": "은호가 방송에서 입은 옷이 무신사에서 품절됐다는 소식을 듣고 원래 인기 있는 제품 아니냐며 믿지 못한다",
+   "ja": {
+    "summary": "ウノが配信で着ている服がムシンサで売り切れたと聞き、もともと人気の商品ではないかと信じられない",
+    "keywords": [
+     "売り切れ",
+     "ムシンサ"
+    ],
+    "queries": [
+     "ウノ 売り切れ",
+     "ウノ ムシンサ"
+    ]
+   },
+   "en": {
+    "summary": "Told the outfit he’s wearing has sold out on Musinsa, Eunho can’t believe it and asks if it wasn’t popular already",
+    "keywords": [
+     "sold out",
+     "Musinsa"
+    ],
+    "queries": [
+     "Eunho sold out",
+     "Eunho Musinsa"
+    ]
+   },
+   "tw": {
+    "summary": "聽說自己直播穿的衣服在Musinsa賣到缺貨，銀虎不敢相信，直問是不是本來就很熱門",
+    "keywords": [
+     "缺貨",
+     "Musinsa"
+    ],
+    "queries": [
+     "銀虎 缺貨",
+     "銀虎 Musinsa"
     ]
    }
   },
@@ -1177,6 +1433,43 @@
    }
   },
   {
+   "start": 4271,
+   "ko": "무릎을 가슴에 닿게 뛰라는 노아의 슬로우 헬스 지시를 따라 하던 은호가 방송 감에 감탄해 노라인에 애정이 커진다고 한다",
+   "ja": {
+    "summary": "膝が胸につくまで跳べというノアの「スローヘルス」指導に従ったウノが、配信センスに感心しノラインへの愛が深まると言う",
+    "keywords": [
+     "ノライン",
+     "電話"
+    ],
+    "queries": [
+     "ウノ ノライン",
+     "ウノ 電話"
+    ]
+   },
+   "en": {
+    "summary": "After following Noah’s “slow health” orders to jump knees to chest, Eunho admires his flair and says his love for the No line is growing",
+    "keywords": [
+     "No line",
+     "phone call"
+    ],
+    "queries": [
+     "Eunho No line",
+     "Eunho phone call"
+    ]
+   },
+   "tw": {
+    "summary": "照著諾亞的「慢速健身」指示跳到膝蓋碰胸口後，銀虎佩服他的直播感，說越來越喜歡諾line了",
+    "keywords": [
+     "諾line",
+     "電話"
+    ],
+    "queries": [
+     "銀虎 諾line",
+     "銀虎 電話"
+    ]
+   }
+  },
+  {
    "start": 4343,
    "ko": "은호가 긴장을 풀고 조금 느린 분위기로 노래를 이어 가겠다고 한다",
    "ja": {
@@ -1210,6 +1503,43 @@
     "queries": [
      "銀虎 放鬆緊張 慢節奏歌曲",
      "銀虎 放鬆緊張"
+    ]
+   }
+  },
+  {
+   "start": 4383,
+   "ko": "멤버 중 예준만 전화가 없자 은호가 예라인은 물 건너갔다며 노라인으로 가야겠다고 한다",
+   "ja": {
+    "summary": "メンバーの中でイェジュンだけ電話がなく、ウノがイェラインはもう終わり、ノラインに行くしかないと言う",
+    "keywords": [
+     "イェライン",
+     "ノライン"
+    ],
+    "queries": [
+     "ウノ イェライン",
+     "ウノ ノライン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun is the only member who hasn’t called, so Eunho declares the Ye line a lost cause and says he’s off to the No line",
+    "keywords": [
+     "Ye line",
+     "No line"
+    ],
+    "queries": [
+     "Eunho Ye line",
+     "Eunho No line"
+    ]
+   },
+   "tw": {
+    "summary": "成員裡只剩藝俊還沒打電話，銀虎說藝line沒希望了，要投奔諾line",
+    "keywords": [
+     "藝line",
+     "諾line"
+    ],
+    "queries": [
+     "銀虎 藝line",
+     "銀虎 諾line"
     ]
    }
   },
@@ -1293,41 +1623,38 @@
   },
   {
    "start": 4916,
-   "ko": "은호가 예준의 전화를 받자 예라인의 도은호라고 인사한다",
+   "ko": "방금까지 노라인으로 가겠다던 은호가 예준의 전화가 오자마자 예라인의 도은호라고 인사한다",
    "ja": {
-    "summary": "ウノ、イェジュンの電話にイェライン所属のウノと挨拶",
+    "summary": "さっきまでノラインに行くと言っていたウノが、イェジュンの電話が来た途端「イェラインのド・ウノです」と挨拶する",
     "keywords": [
      "イェライン",
-     "電話挨拶",
-     "所属ライン"
+     "手のひら返し"
     ],
     "queries": [
-     "ウノ イェライン 電話挨拶",
-     "ウノ イェライン"
+     "ウノ イェライン",
+     "ウノ 手のひら返し"
     ]
    },
    "en": {
-    "summary": "Eunho answers Yejun’s call as Eunho of Ye line",
+    "summary": "Having just sworn off to the No line, Eunho answers Yejun’s call with “This is Do Eunho of the Ye line”",
     "keywords": [
      "Ye line",
-     "phone greeting",
-     "line affiliation"
+     "quick switch"
     ],
     "queries": [
-     "Eunho Ye line phone greeting",
-     "Eunho Ye line"
+     "Eunho Ye line",
+     "Eunho quick switch"
     ]
    },
    "tw": {
-    "summary": "銀虎接藝俊電話時自稱 藝line的銀虎並打招呼",
+    "summary": "剛剛還說要去諾line的銀虎，一接到藝俊電話立刻說「我是藝line的都銀虎」",
     "keywords": [
      "藝line",
-     "電話問候",
-     "所屬小隊"
+     "見風轉舵"
     ],
     "queries": [
-     "銀虎 藝line 電話問候",
-     "銀虎 藝line"
+     "銀虎 藝line",
+     "銀虎 見風轉舵"
     ]
    }
   },
@@ -1368,6 +1695,43 @@
     "queries": [
      "銀虎 鋼琴 什麼都會",
      "銀虎 鋼琴 藝line"
+    ]
+   }
+  },
+  {
+   "start": 5063,
+   "ko": "노라인에 가겠다던 말을 다 들었다는 예준에게 은호가 변론의 기회를 달라며 노아는 기강을 잡아서 무섭다고 둘러댄다",
+   "ja": {
+    "summary": "ノラインに行くと言ったのを全部聞いていたイェジュンに、ウノが弁明の機会をくれと言い、ノアは規律に厳しくて怖いと言い訳する",
+    "keywords": [
+     "弁明",
+     "イェジュンの電話"
+    ],
+    "queries": [
+     "ウノ 弁明",
+     "ウノ イェジュンの電話"
+    ]
+   },
+   "en": {
+    "summary": "Yejun heard everything about the No line, so Eunho begs for a chance to defend himself and blames Noah for being a scary disciplinarian",
+    "keywords": [
+     "defense",
+     "Yejun’s call"
+    ],
+    "queries": [
+     "Eunho defense",
+     "Eunho Yejun’s call"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說投奔諾line的話他全聽到了，銀虎請求答辯機會，推說諾亞紀律嚴格很可怕",
+    "keywords": [
+     "辯解",
+     "藝俊來電"
+    ],
+    "queries": [
+     "銀虎 辯解",
+     "銀虎 藝俊來電"
     ]
    }
   },

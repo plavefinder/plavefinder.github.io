@@ -3,6 +3,43 @@
  "date": "2023-06-02",
  "episodes": [
   {
+   "start": 85,
+   "ko": "700에 이어 800의 뜻을 맞히던 노아가 8 뒤의 0이 영영이라 영원히 아니냐고 하고 밤비는 900도 만들어 보자고 한다",
+   "ja": {
+    "summary": "700に続き800の意味を当てるノアが、0が「ヨンヨン」だから「永遠に」ではと言い、バンビが900も作ろうと言う",
+    "keywords": [
+     "800",
+     "数字の言葉遊び"
+    ],
+    "queries": [
+     "ノア 800",
+     "ノア 数字の言葉遊び"
+    ]
+   },
+   "en": {
+    "summary": "After “700,” Noah guesses “800” must mean “forever” since its zeros sound like the Korean word, and Bamby wants to invent “900” too",
+    "keywords": [
+     "800",
+     "number pun"
+    ],
+    "queries": [
+     "Noah 800",
+     "Noah number pun"
+    ]
+   },
+   "tw": {
+    "summary": "繼700之後，諾亞猜800的兩個零唸起來像「永遠」，斑比說那也來想個900",
+    "keywords": [
+     "800",
+     "數字諧音"
+    ],
+    "queries": [
+     "諾亞 800",
+     "諾亞 數字諧音"
+    ]
+   }
+  },
+  {
    "start": 133,
    "ko": "노아와 밤비가 접전 끝에 글로벌 사전투표 1위를 차지했다며 팬들에게 감사한다",
    "ja": {
@@ -80,6 +117,43 @@
    }
   },
   {
+   "start": 288,
+   "ko": "노아가 갑자기 화면에서 사라졌다 돌아와 하체 운동을 너무 해서 바지가 터졌다고 둘러대고 속옷을 본 팬들에게 그러면 안 된다고 한다",
+   "ja": {
+    "summary": "ノアが機材トラブルで画面から消えて戻り、下半身トレのしすぎでズボンが破裂したとごまかす",
+    "keywords": [
+     "下半身トレ",
+     "ズボン"
+    ],
+    "queries": [
+     "ノア 下半身トレ",
+     "ノア ズボン"
+    ]
+   },
+   "en": {
+    "summary": "A glitch takes Noah off screen, and he returns claiming he trained his legs so hard his pants burst",
+    "keywords": [
+     "leg day",
+     "burst pants"
+    ],
+    "queries": [
+     "Noah leg day",
+     "Noah burst pants"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞因設備問題突然消失，回來後辯稱是練腿練過頭把褲子撐爆了",
+    "keywords": [
+     "練腿",
+     "褲子"
+    ],
+    "queries": [
+     "諾亞 練腿",
+     "諾亞 褲子"
+    ]
+   }
+  },
+  {
    "start": 425,
    "ko": "노아와 밤비가 마스크 때문에 얼굴이 안 보였던 점을 아쉬워한다",
    "ja": {
@@ -113,6 +187,43 @@
     "queries": [
      "諾亞 口罩 看不到臉",
      "諾亞 口罩"
+    ]
+   }
+  },
+  {
+   "start": 546,
+   "ko": "초등학생 때 물로켓을 만들었다는 노아는 옆에 페트병을 붙여 나사 로켓처럼 쐈다고 자랑하고 밤비의 글라이더는 던지자마자 바닥에 떨어졌다고 한다",
+   "ja": {
+    "summary": "小学生の頃に水ロケットを作ったノアはペットボトルを足してNASAのロケットのように飛ばしたと自慢し、バンビのグライダーは投げた瞬間落ちたと言う",
+    "keywords": [
+     "水ロケット",
+     "グライダー"
+    ],
+    "queries": [
+     "ノア 水ロケット",
+     "ノア グライダー"
+    ]
+   },
+   "en": {
+    "summary": "Noah boasts his grade-school water rocket had extra bottles strapped on like NASA’s, while Bamby’s glider hit the floor the instant he threw it",
+    "keywords": [
+     "water rocket",
+     "glider"
+    ],
+    "queries": [
+     "Noah water rocket",
+     "Noah glider"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞炫耀小學時做的水火箭加綁寶特瓶，像NASA火箭一樣，斑比的滑翔機則一丟就掉地上",
+    "keywords": [
+     "水火箭",
+     "滑翔機"
+    ],
+    "queries": [
+     "諾亞 水火箭",
+     "諾亞 滑翔機"
     ]
    }
   },
@@ -154,40 +265,39 @@
    }
   },
   {
-   "start": 801,
-   "ko": "노아와 밤비가 뇌절을 했는데 상대가 단어 뜻부터 모르는 듯했다고 한다",
+   "start": 743,
+   "ko": "뇌절을 노래 1, 2, 3, 4절의 그 절로만 아는 노아와 만화에 나온 말이라는 밤비가 서로 딴소리를 하며 한참 실랑이한다",
    "ja": {
-    "summary": "ノアとバンビ、脳切りというネット用語を使ったが相手は意味も知らなかったようだと話す",
+    "summary": "流行語「ノェジョル」を歌の1番2番の「節」だと思うノアと、漫画の言葉だと言うバンビの話がかみ合わず、延々と言い合う",
     "keywords": [
-     "脳切り",
-     "ネットスラング"
+     "流行語",
+     "言い合い"
     ],
     "queries": [
-     "ノア 脳切り ネットスラング",
-     "ノア 脳切り"
+     "ノア 流行語",
+     "ノア 言い合い"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby say they kept a joke going with noejeol but the other person seemed not to know its meaning",
+    "summary": "Noah thinks the slang “noejeol” comes from song verses, Bamby says it’s from a manga, and they talk past each other endlessly",
     "keywords": [
-     "noejeol",
-     "internet slang"
+     "slang",
+     "bickering"
     ],
     "queries": [
-     "Noah noejeol internet slang",
-     "Noah noejeol"
+     "Noah slang",
+     "Noah bickering"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比說玩了noejeol（玩梗過頭），對方卻不懂詞義",
+    "summary": "諾亞以為流行語「noejeol」是歌詞第幾段的「段」，斑比說是漫畫用語，兩人雞同鴨講吵了半天",
     "keywords": [
-     "noejeol",
-     "玩梗過頭",
-     "網路用語"
+     "流行語",
+     "鬥嘴"
     ],
     "queries": [
-     "諾亞 noejeol 玩梗過頭",
-     "諾亞 noejeol"
+     "諾亞 流行語",
+     "諾亞 鬥嘴"
     ]
    }
   },
@@ -233,6 +343,43 @@
    }
   },
   {
+   "start": 1015,
+   "ko": "응원법에서 자기 이름이 방구가 될 뻔한 걸 본 밤비가 내가 언제부터 방구가 됐냐고 하면서도 하고 싶은 대로 하라고 한다",
+   "ja": {
+    "summary": "応援法で自分の名前が「パング（おなら）」になりかけたのを見たバンビが、いつからパングになったのかと言いつつ好きにしてと言う",
+    "keywords": [
+     "あだ名",
+     "応援法"
+    ],
+    "queries": [
+     "バンビ あだ名",
+     "バンビ 応援法"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks since when he’s “Banggu” (fart) after the fan chant nearly went with it, but tells fans to shout whatever they like",
+    "keywords": [
+     "nickname",
+     "fan chant"
+    ],
+    "queries": [
+     "Bamby nickname",
+     "Bamby fan chant"
+    ]
+   },
+   "tw": {
+    "summary": "看到應援口號差點把自己叫成「放屁」，斑比問自己什麼時候變成那個了，但還是說大家喜歡就好",
+    "keywords": [
+     "綽號",
+     "應援法"
+    ],
+    "queries": [
+     "斑比 綽號",
+     "斑比 應援法"
+    ]
+   }
+  },
+  {
    "start": 1088,
    "ko": "노아와 밤비가 다음 날 음악중심까지 몇 시간이 남았는지 계산한다",
    "ja": {
@@ -271,76 +418,112 @@
   },
   {
    "start": 1280,
-   "ko": "노아와 밤비가 틀렸다고 하는데 어느 부분이 틀렸는지 모르겠다고 한다",
+   "ko": "안무를 누가 틀리겠냐는 말에 노아가 은호는 항상 틀리지만 티를 내지 말라고 했더니 어디가 틀렸는지 모르겠다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、間違いだと言われてもミスした箇所が分からないと話す",
+    "summary": "振付を誰が間違えるかという話に、ノアがウノはいつも間違えるが、顔に出すなと言ったらどこが違うのか分からなくなったと言う",
     "keywords": [
-     "ミス",
-     "箇所"
+     "ウノ",
+     "振付ミス"
     ],
     "queries": [
-     "ノア ミス 箇所",
-     "ノア ミス"
+     "ノア ウノ",
+     "ノア 振付ミス"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby say they cannot identify the part where they went wrong",
+    "summary": "Asked who might slip up, Noah says Eunho always does, but since he told him never to show it, nobody can tell where",
     "keywords": [
-     "went wrong",
-     "Why?",
-     "challenge footage"
+     "Eunho",
+     "dance mistakes"
     ],
     "queries": [
-     "Noah went wrong Why?",
-     "Noah went wrong challenge footage"
+     "Noah Eunho",
+     "Noah dance mistakes"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比被說跳錯卻不知道錯誤段落在哪",
+    "summary": "聊到誰會跳錯，諾亞說銀虎每次都錯，但叫他別表現出來後，就看不出錯在哪了",
     "keywords": [
-     "錯誤",
-     "段落"
+     "銀虎",
+     "跳錯"
     ],
     "queries": [
-     "諾亞 錯誤 段落",
-     "諾亞 錯誤"
+     "諾亞 銀虎",
+     "諾亞 跳錯"
     ]
    }
   },
   {
    "start": 1519,
-   "ko": "노아와 밤비가 챌린지 영상에서 표정만큼은 100점이라고 평가한다",
+   "ko": "노아와 밤비가 은호의 왜요 왜요 왜 챌린지 영상을 보며 어깨는 이상한데 표정만큼은 100점이라고 한다",
    "ja": {
-    "summary": "ノアとバンビ、チャレンジ映像で表情だけは100点と評価",
+    "summary": "ノアとバンビがウノの「Why?」チャレンジ動画を見て、肩の動きは変だが表情は100点だと言う",
     "keywords": [
-     "表情",
-     "100点"
+     "ウノ",
+     "表情100点"
     ],
     "queries": [
-     "ノア 表情 100点",
-     "ノア 表情"
+     "ノア ウノ",
+     "ノア 表情100点"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby rate their facial expressions 100 points in the challenge video",
+    "summary": "Watching Eunho’s “Why?” challenge, Noah and Bamby find his shoulders strange but give his expressions a perfect 100",
     "keywords": [
-     "facial expressions",
-     "100 points"
+     "Eunho",
+     "perfect expression"
     ],
     "queries": [
-     "Noah facial expressions 100 points",
-     "Noah facial expressions"
+     "Noah Eunho",
+     "Noah perfect expression"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比評舞蹈挑戰的表情至少有100分",
+    "summary": "諾亞和斑比看銀虎的〈Why?〉挑戰影片，說肩膀怪怪的，但表情滿分",
     "keywords": [
-     "表情",
-     "100 分"
+     "銀虎",
+     "表情滿分"
     ],
     "queries": [
-     "諾亞 表情 100 分",
-     "諾亞 表情"
+     "諾亞 銀虎",
+     "諾亞 表情滿分"
+    ]
+   }
+  },
+  {
+   "start": 1553,
+   "ko": "은호의 어깨 동작을 탈골 춤이라고 부르던 노아와 밤비가 그 영상이 춤 담당들보다 조회 수가 두 배 가까이 높자 당황한다",
+   "ja": {
+    "summary": "ウノの肩の動きを「脱臼ダンス」と呼んでいた2人が、その動画の再生数がダンス担当の倍近いと知り戸惑う",
+    "keywords": [
+     "ウノ",
+     "脱臼ダンス"
+    ],
+    "queries": [
+     "ノア ウノ",
+     "ノア 脱臼ダンス"
+    ]
+   },
+   "en": {
+    "summary": "They dub Eunho’s shoulder move the “dislocation dance,” then discover his video has nearly double the views of the dance line’s",
+    "keywords": [
+     "Eunho",
+     "dislocation dance"
+    ],
+    "queries": [
+     "Noah Eunho",
+     "Noah dislocation dance"
+    ]
+   },
+   "tw": {
+    "summary": "兩人把銀虎的肩膀動作叫做「脫臼舞」，卻發現他的影片觀看數是舞蹈擔當的將近兩倍",
+    "keywords": [
+     "銀虎",
+     "脫臼舞"
+    ],
+    "queries": [
+     "諾亞 銀虎",
+     "諾亞 脫臼舞"
     ]
    }
   },
@@ -386,9 +569,9 @@
   },
   {
    "start": 1718,
-   "ko": "노아와 밤비가 음악중심에서 너무 열심히 췄다며 차라리 대충 출 걸 그랬다고 농담한다",
+   "ko": "너무 잘 추면 오히려 느낌이 안 산다며 은호가 더 보고 싶다는 말에 노아가 음악중심에서 대충 출 걸 너무 열심히 췄다고 한다",
    "ja": {
-    "summary": "ノアとバンビ、音楽中心で頑張りすぎたので適当に踊ればよかったと冗談",
+    "summary": "上手すぎると逆に味が出ない、ウノの方が見たいという話に、ノアが音楽中心で適当に踊ればよかったと悔やむ",
     "keywords": [
      "音楽中心",
      "適当に踊れば"
@@ -399,7 +582,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Bamby joke they should have danced casually rather than trying so hard on Music Core",
+    "summary": "They agree that dancing too well kills the charm and they’d rather watch Eunho, so Noah regrets trying so hard on “Music Core”",
     "keywords": [
      "danced casually",
      "Music Core"
@@ -410,7 +593,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比開玩笑《Show!音樂中心》跳太認真，早知道隨便跳",
+    "summary": "聊到跳太好反而沒味道、還是想看銀虎，諾亞後悔在音樂中心跳得太認真",
     "keywords": [
      "Show! 音樂中心",
      "隨便跳"
@@ -455,6 +638,43 @@
     "queries": [
      "河玟 電話 再多誇一點",
      "河玟 電話"
+    ]
+   }
+  },
+  {
+   "start": 1805,
+   "ko": "하민이 잘 추니까 따라 하기도 쉽다고 주장하지만 형들은 팬들이 은호를 봐야 안무를 딸 수 있다고 했다며 놀린다",
+   "ja": {
+    "summary": "ハミンは上手いからまねしやすいはずだと主張するが、兄たちはファンはウノを見ないと振付を覚えられないと言っていたとからかう",
+    "keywords": [
+     "ハミン",
+     "ウノ"
+    ],
+    "queries": [
+     "ハミン ハミン",
+     "ハミン ウノ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin argues his skill makes him easy to copy, but the hyungs tease that fans say they can only learn the moves from Eunho",
+    "keywords": [
+     "Hamin",
+     "Eunho"
+    ],
+    "queries": [
+     "Hamin Hamin",
+     "Hamin Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "河玟主張自己跳得好所以容易學，哥哥們卻笑說粉絲都說要看銀虎才學得會",
+    "keywords": [
+     "河玟",
+     "銀虎"
+    ],
+    "queries": [
+     "河玟 河玟",
+     "河玟 銀虎"
     ]
    }
   },
@@ -684,9 +904,9 @@
   },
   {
    "start": 2205,
-   "ko": "노아·밤비·하민이 오늘따라 목에 담이 걸려 아프다고 한다",
+   "ko": "하민이 깜짝 합류하자마자 노아가 목에 담이 걸렸다며 진행을 넘긴다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、今日は首が寝違えたように痛いと話す",
+    "summary": "ハミンがサプライズで加わった途端、ノアが首を寝違えたと言って進行を任せる",
     "keywords": [
      "首",
      "寝違えた",
@@ -698,7 +918,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin complain of a stiff, sore neck",
+    "summary": "No sooner has Hamin crashed the stream than Noah says he’s got a stiff neck and hands over the hosting",
     "keywords": [
      "stiff neck",
      "pain",
@@ -710,7 +930,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟說今天脖子落枕般疼痛",
+    "summary": "河玟驚喜加入後，諾亞馬上說脖子落枕，把主持交給別人",
     "keywords": [
      "脖子",
      "落枕",
@@ -719,6 +939,43 @@
     "queries": [
      "諾亞 脖子 落枕",
      "諾亞 脖子"
+    ]
+   }
+  },
+  {
+   "start": 2248,
+   "ko": "저스트 댄스를 추다 쓰러질 뻔했던 노아가 점수로는 자기가 1등이었으니 너희는 나보다 열심히 안 한 거라고 우긴다",
+   "ja": {
+    "summary": "「Just Dance」で倒れかけたノアが、点数は自分が1位だったのだから、お前たちは自分ほど頑張っていないと言い張る",
+    "keywords": [
+     "Just Dance",
+     "1位"
+    ],
+    "queries": [
+     "ノア Just Dance",
+     "ノア 1位"
+    ]
+   },
+   "en": {
+    "summary": "Noah nearly passed out doing “Just Dance,” but insists his top score proves the others didn’t try as hard",
+    "keywords": [
+     "Just Dance",
+     "first place"
+    ],
+    "queries": [
+     "Noah Just Dance",
+     "Noah first place"
+    ]
+   },
+   "tw": {
+    "summary": "跳《Just Dance》差點昏倒的諾亞堅稱自己分數第一，代表其他人沒有他認真",
+    "keywords": [
+     "Just Dance",
+     "第一名"
+    ],
+    "queries": [
+     "諾亞 Just Dance",
+     "諾亞 第一名"
     ]
    }
   },
@@ -762,6 +1019,43 @@
    }
   },
   {
+   "start": 2426,
+   "ko": "하민이 노아의 챌린지 첫 동작이 올드하다고 하자 노아는 베토벤처럼 지휘한 거라고 하고 하민은 잘나가는 미국 할머니 같다고 한다",
+   "ja": {
+    "summary": "ハミンがノアのチャレンジの最初の動きが古いと言うと、ノアはベートーベンの指揮だと言い、ハミンは羽振りのいいアメリカのおばあさんみたいだと言う",
+    "keywords": [
+     "ベートーベン",
+     "おばあさん"
+    ],
+    "queries": [
+     "ノア ベートーベン",
+     "ノア おばあさん"
+    ]
+   },
+   "en": {
+    "summary": "Hamin calls Noah’s opening gesture dated, Noah says he was conducting like Beethoven, and Hamin sees a well-off American grandma",
+    "keywords": [
+     "Beethoven",
+     "grandma"
+    ],
+    "queries": [
+     "Noah Beethoven",
+     "Noah grandma"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說諾亞挑戰影片的開場動作很老派，諾亞說是在學貝多芬指揮，河玟說像有錢的美國奶奶",
+    "keywords": [
+     "貝多芬",
+     "奶奶"
+    ],
+    "queries": [
+     "諾亞 貝多芬",
+     "諾亞 奶奶"
+    ]
+   }
+  },
+  {
    "start": 2461,
    "ko": "노아·밤비·하민이 영상에 나온 집이 크다며 잘 사는 사모님 같다고 농담한다",
    "ja": {
@@ -795,6 +1089,80 @@
     "queries": [
      "諾亞 大房子 貴婦",
      "諾亞 大房子"
+    ]
+   }
+  },
+  {
+   "start": 2493,
+   "ko": "목걸이와 안경이 지구에 없는 원석이라고 자랑하던 노아가 비브라늄을 브라비늄이라고 잘못 말하고는 덥다며 말을 돌린다",
+   "ja": {
+    "summary": "ネックレスと眼鏡が地球にない原石製だと自慢していたノアが、「ヴィブラニウム」を言い間違え、暑いと言って話をそらす",
+    "keywords": [
+     "ヴィブラニウム",
+     "言い間違い"
+    ],
+    "queries": [
+     "ノア ヴィブラニウム",
+     "ノア 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Bragging that his necklace and glasses are made of an unearthly stone, Noah botches “vibranium” and changes the subject to the heat",
+    "keywords": [
+     "vibranium",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Noah vibranium",
+     "Noah slip of the tongue"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞炫耀項鍊和眼鏡是地球上沒有的原石，卻把「振金（Vibranium）」講錯，趕緊喊熱轉移話題",
+    "keywords": [
+     "振金",
+     "口誤"
+    ],
+    "queries": [
+     "諾亞 振金",
+     "諾亞 口誤"
+    ]
+   }
+  },
+  {
+   "start": 2558,
+   "ko": "예준의 챌린지 영상을 본 노아와 하민이 스웨터에 삐걱거리는 허리까지 책을 많이 읽는 할아버지 같다고 놀린다",
+   "ja": {
+    "summary": "イェジュンのチャレンジ動画を見たノアとハミンが、セーターにぎこちない腰つきで、読書好きのおじいさんみたいだとからかう",
+    "keywords": [
+     "イェジュン",
+     "おじいさん"
+    ],
+    "queries": [
+     "ノア イェジュン",
+     "ノア おじいさん"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Hamin watch Yejun’s challenge and decide the sweater and creaky hips make him a grandpa who reads a lot",
+    "keywords": [
+     "Yejun",
+     "grandpa"
+    ],
+    "queries": [
+     "Noah Yejun",
+     "Noah grandpa"
+    ]
+   },
+   "tw": {
+    "summary": "看了藝俊的挑戰影片，諾亞和河玟笑他穿毛衣又腰部卡卡，像愛看書的爺爺",
+    "keywords": [
+     "藝俊",
+     "爺爺"
+    ],
+    "queries": [
+     "諾亞 藝俊",
+     "諾亞 爺爺"
     ]
    }
   },
@@ -838,39 +1206,76 @@
    }
   },
   {
-   "start": 2863,
-   "ko": "노아·밤비·하민이 엠씨스퀘어가 뭐냐는 질문이 나오자 빨리 넘어가자고 한다",
+   "start": 2721,
+   "ko": "노아가 공부할 때 왜요 왜요 왜에 맞춰 한자나 영어 단어를 외우면 된다며 시범을 보이지만 하민은 못 외운다고 잘라 말한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、MCスクエアは何かと聞かれ話題を変える",
+    "summary": "ノアが、勉強の時に「Why?」に乗せて漢字や英単語を覚えればいいと実演するが、ハミンは覚えられないときっぱり言う",
     "keywords": [
-     "MCスクエア",
-     "話題を変える"
+     "勉強法",
+     "暗記"
     ],
     "queries": [
-     "ノア MCスクエア 話題を変える",
-     "ノア MCスクエア"
+     "ノア 勉強法",
+     "ノア 暗記"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin ask to move on when asked what MC Square is",
+    "summary": "Noah demonstrates memorizing Chinese characters and English words to the tune of “Why?”, and Hamin flatly says it won’t work",
     "keywords": [
-     "move on",
-     "MC Square"
+     "study tip",
+     "memorizing"
     ],
     "queries": [
-     "Noah move on MC Square",
-     "Noah move on"
+     "Noah study tip",
+     "Noah memorizing"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟被問MC Square是什麼時要求跳過",
+    "summary": "諾亞示範用〈Why?〉的旋律背漢字和英文單字，河玟直說根本背不起來",
     "keywords": [
-     "MC Square",
-     "跳過"
+     "讀書方法",
+     "背誦"
     ],
     "queries": [
-     "諾亞 MC Square 跳過",
-     "諾亞 MC Square"
+     "諾亞 讀書方法",
+     "諾亞 背誦"
+    ]
+   }
+  },
+  {
+   "start": 2863,
+   "ko": "밤비가 집중력 학습기 엠씨스퀘어를 꺼냈다가 노아와 하민이 못 알아듣자 댓글은 노아가 모르는 척한다며 노르신이라고 몰아간다",
+   "ja": {
+    "summary": "バンビが昔の集中力学習機「MCスクエア」の話を出すが通じず、コメントはノアが知らないふりをしていると「ノルシン」扱いする",
+    "keywords": [
+     "MCスクエア",
+     "ノルシン"
+    ],
+    "queries": [
+     "バンビ MCスクエア",
+     "バンビ ノルシン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby brings up the old study gadget MC Square, nobody gets it, and the comments accuse “Noreushin” Noah of playing dumb",
+    "keywords": [
+     "MC Square",
+     "Noreushin"
+    ],
+    "queries": [
+     "Bamby MC Square",
+     "Bamby Noreushin"
+    ]
+   },
+   "tw": {
+    "summary": "斑比提到以前的專注力學習機「MC Square」沒人聽懂，留言卻說諾亞是「Noreushin」在裝傻",
+    "keywords": [
+     "MC Square",
+     "Noreushin"
+    ],
+    "queries": [
+     "斑比 MC Square",
+     "斑比 Noreushin"
     ]
    }
   },
@@ -908,6 +1313,43 @@
     "queries": [
      "斑比 誰才是 本尊",
      "斑比 誰才是"
+    ]
+   }
+  },
+  {
+   "start": 3129,
+   "ko": "노아가 현미밥에 단백질을 넣고 기름은 스프레이로만 뿌린 김치볶음밥을 자랑하다 맛은 없지만 먹을 만하다고 실토한다",
+   "ja": {
+    "summary": "ノアが、玄米にタンパク質を加え油はスプレーだけというキムチチャーハンを自慢し、おいしくはないが食べられると白状する",
+    "keywords": [
+     "キムチチャーハン",
+     "玄米"
+    ],
+    "queries": [
+     "ノア キムチチャーハン",
+     "ノア 玄米"
+    ]
+   },
+   "en": {
+    "summary": "Noah boasts of his kimchi fried rice with brown rice, protein and just a spritz of oil, then admits it’s not tasty but edible",
+    "keywords": [
+     "kimchi fried rice",
+     "brown rice"
+    ],
+    "queries": [
+     "Noah kimchi fried rice",
+     "Noah brown rice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞炫耀自己用糙米、加蛋白質、只噴一點油的泡菜炒飯，最後坦承不好吃但還能吃",
+    "keywords": [
+     "泡菜炒飯",
+     "糙米"
+    ],
+    "queries": [
+     "諾亞 泡菜炒飯",
+     "諾亞 糙米"
     ]
    }
   },
@@ -991,6 +1433,43 @@
    }
   },
   {
+   "start": 3343,
+   "ko": "한국어를 배우는 해외 팬에게 꼭 필요한 단어로 닭가슴살과 근손실을 추천하다 포징, 피지크, 프로틴은 한국어가 아니라는 걸 깨닫는다",
+   "ja": {
+    "summary": "韓国語を学ぶ海外ファンに必須の単語として「鶏むね肉」「筋損失」を勧め、ポージングやプロテインは韓国語でないと気づく",
+    "keywords": [
+     "韓国語",
+     "鶏むね肉"
+    ],
+    "queries": [
+     "ノア 韓国語",
+     "ノア 鶏むね肉"
+    ]
+   },
+   "en": {
+    "summary": "For fans learning Korean they recommend “chicken breast” and “muscle loss,” then realize “posing” and “protein” aren’t Korean",
+    "keywords": [
+     "Korean words",
+     "chicken breast"
+    ],
+    "queries": [
+     "Noah Korean words",
+     "Noah chicken breast"
+    ]
+   },
+   "tw": {
+    "summary": "兩人向學韓文的海外粉絲推薦必學單字「雞胸肉」「肌肉流失」，才發現posing和protein根本不是韓文",
+    "keywords": [
+     "韓文",
+     "雞胸肉"
+    ],
+    "queries": [
+     "諾亞 韓文",
+     "諾亞 雞胸肉"
+    ]
+   }
+  },
+  {
    "start": 3471,
    "ko": "노아·밤비·하민이 나루토의 카카시가 쓰는 뇌절과 요즘 쓰는 뜻을 비교한다",
    "ja": {
@@ -1027,6 +1506,43 @@
     "queries": [
      "諾亞 雷切 noejeol",
      "諾亞 雷切"
+    ]
+   }
+  },
+  {
+   "start": 3523,
+   "ko": "아스테룸에 모기가 나타났다며 잡으려다 밤비 엉덩이에 붙은 걸 하민이 죽였으니 세탁하라고 한다",
+   "ja": {
+    "summary": "アステルムに蚊が現れたと大騒ぎし、バンビのお尻に止まった蚊をハミンが仕留めたから洗濯しろと言う",
+    "keywords": [
+     "蚊",
+     "アステルム"
+    ],
+    "queries": [
+     "ノア 蚊",
+     "ノア アステルム"
+    ]
+   },
+   "en": {
+    "summary": "A mosquito invades Asterum, Hamin squashes it on Bamby’s backside, and Noah says those pants need washing",
+    "keywords": [
+     "mosquito",
+     "Asterum"
+    ],
+    "queries": [
+     "Noah mosquito",
+     "Noah Asterum"
+    ]
+   },
+   "tw": {
+    "summary": "Asterum出現蚊子引發騷動，河玟把停在斑比屁股上的蚊子打死，諾亞叫他去洗褲子",
+    "keywords": [
+     "蚊子",
+     "Asterum"
+    ],
+    "queries": [
+     "諾亞 蚊子",
+     "諾亞 Asterum"
     ]
    }
   },
@@ -1296,75 +1812,75 @@
   },
   {
    "start": 4604,
-   "ko": "노아·밤비·하민이 지난 방송 고음 뒤에 장이 다 꼬이는 느낌이었다는 경험을 나눈다",
+   "ko": "지난 방송에서 기다릴게 3단 고음을 지른 하민이 끝나고 장이 다 꼬이는 것처럼 속이 안 좋았다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、前回の高音後は腸がねじれる感じだったと語る",
+    "summary": "以前の配信で「Wait for you」の3段高音を出したハミンが、終わった後に腸がねじれたように具合が悪かったと言う",
     "keywords": [
-     "高音",
-     "腸がねじれる"
+     "3段高音",
+     "お腹が痛い"
     ],
     "queries": [
-     "ノア 高音 腸がねじれる",
-     "ノア 高音"
+     "ハミン 3段高音",
+     "ハミン お腹が痛い"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin recall feeling their intestines twist after last stream’s high notes",
+    "summary": "Hamin once belted the three-step high note of “Wait for you” on stream and says afterward it felt like his guts had twisted",
     "keywords": [
-     "intestines twist",
-     "high notes"
+     "three-step high note",
+     "stomachache"
     ],
     "queries": [
-     "Noah intestines twist high notes",
-     "Noah intestines twist"
+     "Hamin three-step high note",
+     "Hamin stomachache"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟聊到上次飆高音後感覺腸子打結",
+    "summary": "河玟說之前直播飆〈Wait for you〉三段高音後，肚子像腸子打結一樣不舒服",
     "keywords": [
-     "高音",
-     "腸子打結"
+     "三段高音",
+     "肚子痛"
     ],
     "queries": [
-     "諾亞 高音 腸子打結",
-     "諾亞 高音"
+     "河玟 三段高音",
+     "河玟 肚子痛"
     ]
    }
   },
   {
    "start": 4712,
-   "ko": "노아·밤비·하민이 래퍼가 자기 자리를 지키지 않는다며 장난친다",
+   "ko": "래퍼인 하민이 3단 고음을 성공하자 형들이 래퍼가 이걸 하면 어떡하냐며 자기 자리를 지키라고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、ラッパーが定位置を守らないと冗談",
+    "summary": "ラッパーのハミンが3段高音を成功させ、兄たちがラッパーがこれをやってどうする、自分の持ち場を守れと言う",
     "keywords": [
-     "定位置",
-     "守らない"
+     "3段高音",
+     "ラッパー"
     ],
     "queries": [
-     "ノア 定位置 守らない",
-     "ノア 定位置"
+     "ハミン 3段高音",
+     "ハミン ラッパー"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin joke the rapper is leaving his position",
+    "summary": "Rapper Hamin nails the three-step high note, and the hyungs protest that a rapper has no business doing that and should stay in his lane",
     "keywords": [
-     "rapper",
-     "leaving his position"
+     "three-step high note",
+     "rapper"
     ],
     "queries": [
-     "Noah rapper leaving his position",
-     "Noah rapper"
+     "Hamin three-step high note",
+     "Hamin rapper"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟開玩笑饒舌擔當不守位置",
+    "summary": "身為rapper的河玟成功唱出三段高音，哥哥們說rapper唱這個怎麼行，要他守好自己的位置",
     "keywords": [
-     "饒舌擔當",
-     "不守位置"
+     "三段高音",
+     "rapper"
     ],
     "queries": [
-     "諾亞 饒舌擔當 不守位置",
-     "諾亞 饒舌擔當"
+     "河玟 三段高音",
+     "河玟 rapper"
     ]
    }
   },
@@ -1638,6 +2154,43 @@
    }
   },
   {
+   "start": 6016,
+   "ko": "챌린지 안무가 안 외워지자 노아가 예준이 몸에 들어온 것 같다며 예준아 나가라고 외친다",
+   "ja": {
+    "summary": "チャレンジの振付が覚えられないノアが、イェジュンが体に入ってきたみたいだと「イェジュン、出ていけ」と叫ぶ",
+    "keywords": [
+     "イェジュン憑依",
+     "振付"
+    ],
+    "queries": [
+     "ノア イェジュン憑依",
+     "ノア 振付"
+    ]
+   },
+   "en": {
+    "summary": "Unable to memorize the challenge moves, Noah says Yejun must have possessed him and yells, “Yejun, get out!”",
+    "keywords": [
+     "possessed by Yejun",
+     "choreography"
+    ],
+    "queries": [
+     "Noah possessed by Yejun",
+     "Noah choreography"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞一直記不住挑戰舞步，說好像被藝俊附身，大喊「藝俊快出去」",
+    "keywords": [
+     "藝俊附身",
+     "舞步"
+    ],
+    "queries": [
+     "諾亞 藝俊附身",
+     "諾亞 舞步"
+    ]
+   }
+  },
+  {
    "start": 6056,
    "ko": "노아·밤비·하민이 동작의 8분의 1만 집중해서 따라가기로 한다",
    "ja": {
@@ -1713,9 +2266,9 @@
   },
   {
    "start": 6517,
-   "ko": "노아·밤비·하민이 처음부터 이 동작을 했으면 할 수 있었겠다며 아쉬워한다",
+   "ko": "노아가 처음부터 이 안무만 했으면 할 수 있었을 텐데 지금은 머리가 받아들이지 않는다며 아쉬워한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、最初からこの動作ならできたと悔やむ",
+    "summary": "ノアが、最初からこの振付だけやっていればできたのに、今は頭が受けつけないと悔しがる",
     "keywords": [
      "できた",
      "GENTO",
@@ -1727,7 +2280,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin regret not starting with this move they could have done",
+    "summary": "Noah says he could’ve learned it if they’d started with this one, but by now his brain refuses to take it in",
     "keywords": [
      "could have done",
      "GENTO",
@@ -1739,7 +2292,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟懊悔一開始做這個動作就能成功",
+    "summary": "諾亞說如果一開始就只學這支舞就學得會，現在腦袋已經裝不下了",
     "keywords": [
      "能成功",
      "GENTO",
@@ -1790,9 +2343,9 @@
   },
   {
    "start": 6854,
-   "ko": "노아·밤비·하민이 2시간만 더 준비하면 할 수 있다며 자신감을 보인다",
+   "ko": "춤이 안 외워지는데도 신난 노아가 2시간만 연습하면 나도 할 수 있다고 큰소리친다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、あと2時間準備すればできると自信",
+    "summary": "振付が覚えられないのにノリノリのノアが、2時間練習すれば自分もできると豪語する",
     "keywords": [
      "2時間",
      "できる"
@@ -1803,7 +2356,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin claim they could master it with two more hours of preparation",
+    "summary": "He can’t retain a single move, yet a thrilled Noah declares two hours of practice is all he needs",
     "keywords": [
      "two more hours",
      "preparation"
@@ -1814,7 +2367,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟自信說再準備2小時就會了",
+    "summary": "明明記不住舞步卻玩得很開心的諾亞，誇口說只要練兩小時就會了",
     "keywords": [
      "2 小時",
      "GENTO",

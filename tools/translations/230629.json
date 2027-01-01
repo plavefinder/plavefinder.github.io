@@ -4,46 +4,46 @@
  "episodes": [
   {
    "start": 84,
-   "ko": "밤비가 생일 전까지만 친구라는 말에 나이 계산의 기준이 된다",
+   "ko": "만 나이로 통일되면서 은호와 밤비가 밤비 생일 전날인 14일까지 동갑 친구가 되었다고 하자 노아가 이상하다며 신기해한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、バンビは誕生日までは同い年という話で年齢計算の基準になる",
+    "summary": "満年齢に統一され、ウノとバンビがバンビの誕生日前日の14日まで同い年の友達になったと聞き、ノアが不思議がる",
     "keywords": [
-     "同い年",
-     "年齢計算"
+     "満年齢",
+     "同い年"
     ],
     "queries": [
-     "ノア 同い年 年齢計算",
-     "ノア 同い年"
+     "ウノ 満年齢",
+     "ウノ 同い年"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho use Bamby as the reference for age calculation, saying they are same-age friends until his birthday",
+    "summary": "With Korea’s new age-counting law, Eunho and Bamby are the same age until the 14th, the day before Bamby’s birthday, and Noah finds it bizarre",
     "keywords": [
-     "age calculation",
-     "same-age friends"
+     "age law",
+     "same age"
     ],
     "queries": [
-     "Noah age calculation same-age friends",
-     "Noah age calculation"
+     "Eunho age law",
+     "Eunho same age"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎以斑比為年齡計算基準，說生日之前仍是同歲朋友",
+    "summary": "韓國統一用滿歲後，銀虎和斑比到斑比生日前一天14日為止變成同齡朋友，諾亞覺得很神奇",
     "keywords": [
-     "年齡計算",
-     "同歲朋友"
+     "滿歲",
+     "同齡"
     ],
     "queries": [
-     "諾亞 年齡計算 同歲朋友",
-     "諾亞 年齡計算"
+     "銀虎 滿歲",
+     "銀虎 同齡"
     ]
    }
   },
   {
    "start": 337,
-   "ko": "노아·밤비·은호가 티셔츠를 보며 상의가 90 정도 되는지 가늠한다",
+   "ko": "동갑이 된 은호가 우리 봉구는 상의 사이즈가 90쯤 되냐고 묻자 밤비가 알아서 입겠다며 남는 걸 입는다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、Tシャツを見てトップスは90サイズかと推測",
+    "summary": "同い年になったウノがうちのボングは服のサイズは90くらいかと聞くと、バンビが自分で決める、余ったものを着ると答える",
     "keywords": [
      "Tシャツ",
      "90サイズ"
@@ -54,7 +54,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho estimate whether the T-shirt is size 90",
+    "summary": "Newly “same age” Eunho asks if “our Bonggu” wears a size 90 top, and Bamby says that’s his business and he wears whatever’s left over",
     "keywords": [
      "T-shirt",
      "size 90"
@@ -65,7 +65,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎看T恤猜上衣是否為90號",
+    "summary": "變成同齡的銀虎問「我們Bonggu上衣大概穿90吧」，斑比說他自己會決定，剩什麼穿什麼",
     "keywords": [
      "T恤",
      "90 號"
@@ -73,6 +73,43 @@
     "queries": [
      "諾亞 T恤90 號",
      "諾亞 T恤"
+    ]
+   }
+  },
+  {
+   "start": 375,
+   "ko": "은호가 이제 형이 아니라 친구라며 반말로 크롭티를 왜 안 입고 왔냐고 하자 밤비가 그냥 형이라고 하라고 한다",
+   "ja": {
+    "summary": "ウノがもう兄ではなく友達だとタメ口でクロップTシャツをなぜ着てこなかったのかと聞き、バンビがやっぱり兄と呼べと言う",
+    "keywords": [
+     "タメ口",
+     "クロップT"
+    ],
+    "queries": [
+     "ウノ タメ口",
+     "ウノ クロップT"
+    ]
+   },
+   "en": {
+    "summary": "Eunho drops the honorifics, since the law is the law, and asks why Bamby didn’t wear his crop top. Bamby would rather be called hyung again",
+    "keywords": [
+     "casual speech",
+     "crop top"
+    ],
+    "queries": [
+     "Eunho casual speech",
+     "Eunho crop top"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說要守法，改用平語問斑比怎麼沒穿短版上衣，斑比說還是叫我哥吧",
+    "keywords": [
+     "平語",
+     "短版上衣"
+    ],
+    "queries": [
+     "銀虎 平語",
+     "銀虎 短版上衣"
     ]
    }
   },
@@ -115,83 +152,194 @@
   },
   {
    "start": 534,
-   "ko": "노아·밤비·은호가 팔에 붙일 때 침을 쓰는 시늉까지 한다",
+   "ko": "은호가 마스킹 테이프를 어떻게 붙이냐고 묻자 밤비와 노아가 침을 발라 붙였다 떼면 판박이가 된다고 속인다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、腕に貼る際唾液をつけるふりまでする",
+    "summary": "ウノがマスキングテープの貼り方を聞くと、バンビとノアがつばをつけて貼ってはがせばタトゥーシールになるとだます",
     "keywords": [
-     "唾液",
-     "ふり"
+     "マスキングテープ",
+     "だます"
     ],
     "queries": [
-     "ノア 唾液 ふり",
-     "ノア 唾液"
+     "バンビ マスキングテープ",
+     "バンビ だます"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho mime using saliva to stick it on the arm",
+    "summary": "Eunho asks how masking tape works, and Bamby and Noah tell him to lick it and peel it off for a temporary tattoo",
     "keywords": [
-     "saliva",
-     "stick it on the arm"
+     "masking tape",
+     "prank"
     ],
     "queries": [
-     "Noah saliva stick it on the arm",
-     "Noah saliva"
+     "Bamby masking tape",
+     "Bamby prank"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎假裝用口水黏在手臂",
+    "summary": "銀虎問紙膠帶怎麼貼，斑比和諾亞騙他說沾口水貼上再撕掉就會變成紋身貼",
     "keywords": [
-     "口水",
-     "黏在手臂"
+     "紙膠帶",
+     "捉弄"
     ],
     "queries": [
-     "諾亞 口水 黏在手臂",
-     "諾亞 口水"
+     "斑比 紙膠帶",
+     "斑比 捉弄"
     ]
    }
   },
   {
-   "start": 722,
-   "ko": "노아·밤비·은호가 그립톡을 귀와 코에 걸면 각각 귀걸이와 코걸이라고 한다",
+   "start": 588,
+   "ko": "스마트톡의 이름을 못 떠올려 키링이라고 우기던 멤버들이 똑똑하게 떼는 톡은 스마트톡, 손맛 좋은 톡은 그립톡이라고 둘러댄다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、グリップトックを耳と鼻に掛けてイヤリングや鼻飾りと言う",
+    "summary": "スマホグリップの名前が出てこずキーリングだと言い張ったメンバーたちが、賢く開くのがスマートトック、握り心地がいいのがグリップトックだとごまかす",
     "keywords": [
-     "グリップトック",
-     "イヤリング"
+     "スマホグリップ",
+     "ごまかす"
     ],
     "queries": [
-     "ノア グリップトック イヤリング",
-     "ノア グリップトック"
+     "ノア スマホグリップ",
+     "ノア ごまかす"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho call the phone grip an earring or nose ring when attached to ear or nose",
+    "summary": "Unable to name the phone grip, they call it a keyring, then invent a difference between a “smart tok” and a “grip tok”",
     "keywords": [
      "phone grip",
-     "earring"
+     "made-up explanation"
     ],
     "queries": [
-     "Noah phone grip earring",
-     "Noah phone grip"
+     "Noah phone grip",
+     "Noah made-up explanation"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎把手機氣囊支架掛耳朵鼻子，說是耳環或鼻環",
+    "summary": "成員們想不起手機支架的名稱，硬說是鑰匙圈，又瞎掰聰明打開的叫「smart tok」、好握的叫「grip tok」",
     "keywords": [
-     "手機氣囊支架",
+     "手機支架",
+     "瞎掰"
+    ],
+    "queries": [
+     "諾亞 手機支架",
+     "諾亞 瞎掰"
+    ]
+   }
+  },
+  {
+   "start": 696,
+   "ko": "키링을 차 키나 청바지에 달자는 이야기에 밤비가 자기는 귀걸이로 쓴다고 하자 노아가 귀에 걸면 귀걸이 코에 걸면 코걸이라고 정리한다",
+   "ja": {
+    "summary": "キーリングを車の鍵やジーンズに付けようという話に、バンビがイヤリングにすると言い、ノアが耳なら耳飾り、鼻なら鼻飾りだとまとめる",
+    "keywords": [
+     "キーリング",
+     "イヤリング"
+    ],
+    "queries": [
+     "バンビ キーリング",
+     "バンビ イヤリング"
+    ]
+   },
+   "en": {
+    "summary": "Keyrings could go on car keys or jeans, but Bamby wears his as an earring, and Noah agrees it’s whatever you make of it, ears or nose",
+    "keywords": [
+     "keyring",
+     "earring"
+    ],
+    "queries": [
+     "Bamby keyring",
+     "Bamby earring"
+    ]
+   },
+   "tw": {
+    "summary": "聊到鑰匙圈可以掛車鑰匙或牛仔褲，斑比說他當耳環戴，諾亞總結掛耳朵是耳環、掛鼻子是鼻環",
+    "keywords": [
+     "鑰匙圈",
      "耳環"
     ],
     "queries": [
-     "諾亞 手機氣囊支架 耳環",
-     "諾亞 手機氣囊支架"
+     "斑比 鑰匙圈",
+     "斑比 耳環"
+    ]
+   }
+  },
+  {
+   "start": 743,
+   "ko": "밤비가 포토카드 바인더를 빈더라고 잘못 읽자 노아와 은호가 카드가 비어 있을 때는 빈더이고 채우면 바인더라고 감싼다",
+   "ja": {
+    "summary": "バンビがトレカバインダーを「ビンダー」と読み間違え、ノアとウノが空（ピン）のときはビンダーで、埋まるとバインダーになるとかばう",
+    "keywords": [
+     "バインダー",
+     "読み間違い"
+    ],
+    "queries": [
+     "バンビ バインダー",
+     "バンビ 読み間違い"
+    ]
+   },
+   "en": {
+    "summary": "Bamby misreads the photocard binder as “bin-der,” and Noah and Eunho cover for him. It’s a bin-der while empty and a binder once filled",
+    "keywords": [
+     "binder",
+     "misreading"
+    ],
+    "queries": [
+     "Bamby binder",
+     "Bamby misreading"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把小卡收納冊binder唸成「bin-der」，諾亞和銀虎幫他圓說空的時候叫「bin-der」，裝滿才是binder",
+    "keywords": [
+     "收納冊",
+     "唸錯"
+    ],
+    "queries": [
+     "斑比 收納冊",
+     "斑比 唸錯"
+    ]
+   }
+  },
+  {
+   "start": 795,
+   "ko": "바인더 옆면 색이 노아와 같다는 이유로 라인을 나누던 노아가 결론적으로 다 자기 밑에 있다고 선언하고 은호만 혼자 남는다",
+   "ja": {
+    "summary": "バインダーの側面の色で誰がどのラインかを分けていたノアが、結局みんな自分の下にいると宣言し、ウノだけが1人残る",
+    "keywords": [
+     "ノライン",
+     "バインダー"
+    ],
+    "queries": [
+     "ノア ノライン",
+     "ノア バインダー"
+    ]
+   },
+   "en": {
+    "summary": "Noah sorts the members into lines by the color of their binder edges, declares everyone is under him, and Eunho is left on his own",
+    "keywords": [
+     "No line",
+     "binder"
+    ],
+    "queries": [
+     "Noah No line",
+     "Noah binder"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用收納冊側面顏色分line，最後宣布大家都在他底下，只剩銀虎一個人",
+    "keywords": [
+     "諾line",
+     "收納冊"
+    ],
+    "queries": [
+     "諾亞 諾line",
+     "諾亞 收納冊"
     ]
    }
   },
   {
    "start": 912,
-   "ko": "노아·밤비·은호가 포토카드를 40장이나 보내 주면 어떡하냐고 놀란다",
+   "ko": "바인더에 포토카드를 40장이나 꽂을 수 있다는 밤비의 설명에 노아가 꽉 채우면 풀 바인더라고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、トレカ40枚も送ってきたらどうするかと驚く",
+    "summary": "バインダーにトレカが40枚も入るというバンビの説明に、ノアが全部埋まればフルバインダーだと言う",
     "keywords": [
      "トレカ40枚",
      "大量トレカ",
@@ -203,7 +351,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho are shocked at the prospect of 40 photocards being sent",
+    "summary": "Bamby marvels that the binder holds 40 photocards, and Noah says filling it makes it a full binder",
     "keywords": [
      "40 photocards",
      "sent",
@@ -216,7 +364,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎驚問如果寄40張小卡來要怎麼辦",
+    "summary": "斑比說明收納冊能放多達40張小卡，諾亞說裝滿就是「full binder」",
     "keywords": [
      "40 張小卡",
      "大量小卡",
@@ -229,167 +377,306 @@
    }
   },
   {
-   "start": 1025,
-   "ko": "노아·밤비·은호가 자든 말든 공부만 잘하면 된다는 결론을 낸다",
+   "start": 1007,
+   "ko": "학교 책상에서 쿠션을 베고 잘까 봐 걱정하던 밤비에게 노아가 자든 말든 공부만 잘하면 된다며 밤비가 그랬다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、寝ようがどうしようが勉強ができればいいと結論",
+    "summary": "学校の机でクッションを枕に寝てしまわないか心配するバンビに、ノアが寝ても勉強さえできればいい、バンビがそうだったと言う",
     "keywords": [
-     "勉強ができれば",
-     "睡眠と勉強",
-     "成績"
+     "クッション",
+     "居眠り"
     ],
     "queries": [
-     "ノア 勉強ができれば 睡眠と勉強",
-     "ノア 勉強ができれば"
+     "バンビ クッション",
+     "バンビ 居眠り"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho conclude it is fine to sleep as long as study results are good",
+    "summary": "Bamby worries fans will nap on the cushion at school, and Noah says sleep all you like if your grades are good, just like Bamby",
     "keywords": [
-     "study results",
-     "sleep and study",
-     "academic results"
+     "cushion",
+     "napping"
     ],
     "queries": [
-     "Noah study results sleep and study",
-     "Noah study results"
+     "Bamby cushion",
+     "Bamby napping"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎得出結論不管睡不睡，只要功課好就好",
+    "summary": "斑比擔心粉絲在學校拿抱枕趴著睡，諾亞說睡不睡都行，成績好就好，斑比就是這樣",
     "keywords": [
-     "功課好",
-     "成績好",
-     "睡眠與讀書",
-     "學業成績"
+     "抱枕",
+     "打瞌睡"
     ],
     "queries": [
-     "諾亞 功課好 成績好",
-     "諾亞 功課好"
+     "斑比 抱枕",
+     "斑比 打瞌睡"
+    ]
+   }
+  },
+  {
+   "start": 1092,
+   "ko": "은호가 데스크 매트를 쓰고 오버워치 티어가 한 단계 올랐다고 하자 다들 역시 게임은 장비빨이라고 맞장구친다",
+   "ja": {
+    "summary": "ウノがデスクマットを使ったらオーバーウォッチのランクが1つ上がったと言い、やはりゲームは装備次第だとみんなが乗る",
+    "keywords": [
+     "デスクマット",
+     "オーバーウォッチ"
+    ],
+    "queries": [
+     "ウノ デスクマット",
+     "ウノ オーバーウォッチ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho claims the desk mat boosted him a full tier in Overwatch, and everyone agrees gaming is all about the gear",
+    "keywords": [
+     "desk mat",
+     "Overwatch"
+    ],
+    "queries": [
+     "Eunho desk mat",
+     "Eunho Overwatch"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說用了桌墊後《鬥陣特攻》升了一階，大家附和說打遊戲果然靠裝備",
+    "keywords": [
+     "桌墊",
+     "鬥陣特攻"
+    ],
+    "queries": [
+     "銀虎 桌墊",
+     "銀虎 鬥陣特攻"
     ]
    }
   },
   {
    "start": 1182,
-   "ko": "노아·밤비·은호가 팔을 밀어 넣으면 소매가 찢어지는 모습을 상상한다",
+   "ko": "밤비에게 입혀 보고 만들었다는 크롭티를 보며 하민이 입으면 팔을 넣는 순간 찢어지겠다고 상상한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、腕を押し込むと袖が破れる姿を想像",
+    "summary": "バンビに着せて作ったというクロップTシャツを見ながら、ハミンが着たら腕を通した瞬間に破れそうだと想像する",
     "keywords": [
-     "袖",
+     "クロップT",
      "破れる"
     ],
     "queries": [
-     "ノア 袖 破れる",
-     "ノア 袖"
+     "ウノ クロップT",
+     "ウノ 破れる"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho imagine sleeves ripping when pushing their arms in",
+    "summary": "The crop top was fitted on Bamby, and they picture it ripping the moment Hamin gets an arm in",
     "keywords": [
-     "sleeves",
+     "crop top",
      "ripping"
     ],
     "queries": [
-     "Noah sleeves ripping",
-     "Noah sleeves"
+     "Eunho crop top",
+     "Eunho ripping"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎想像手臂塞進去後袖子撕裂",
+    "summary": "看著以斑比為模特兒製作的短版上衣，大家想像河玟一伸手臂就會撐破",
     "keywords": [
-     "袖子",
-     "撕裂"
+     "短版上衣",
+     "撐破"
     ],
     "queries": [
-     "諾亞 袖子 撕裂",
-     "諾亞 袖子"
+     "銀虎 短版上衣",
+     "銀虎 撐破"
     ]
    }
   },
   {
-   "start": 1424,
-   "ko": "노아·밤비·은호가 전화를 받기 부담스러우면 안 받아도 된다고 한다",
+   "start": 1196,
+   "ko": "은호가 크롭티를 두 장 사서 반려견과 커플티로 입으라고 권하자 밤비가 사이즈가 안 맞아도 환불은 안 된다고 못 박는다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、負担なら電話に出なくてもいいと言う",
+    "summary": "ウノがクロップTシャツを2枚買って愛犬とおそろいにと勧めると、バンビがサイズが合わなくても返金はできないと念を押す",
     "keywords": [
-     "電話",
-     "出なくてもいい",
-     "電話の負担",
-     "無理に出ない"
+     "愛犬",
+     "おそろい"
     ],
     "queries": [
-     "ノア 電話 出なくてもいい",
-     "ノア 電話"
+     "ウノ 愛犬",
+     "ウノ おそろい"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho say it is fine not to answer a call if it feels burdensome",
+    "summary": "Eunho suggests buying two crop tops to match with your dog, and Bamby is firm that there are no refunds if it doesn’t fit the pup",
     "keywords": [
-     "not to answer",
-     "phone call pressure",
-     "not obliged to answer"
+     "dog",
+     "matching tees"
     ],
     "queries": [
-     "Noah not to answer phone call pressure",
-     "Noah not to answer"
+     "Eunho dog",
+     "Eunho matching tees"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎說如果有負擔，電話可以不接",
+    "summary": "銀虎推薦買兩件短版上衣跟狗狗穿情侶裝，斑比強調就算尺寸不合也不能退款",
     "keywords": [
-     "電話",
-     "不接",
-     "接電話壓力",
-     "不用勉強接"
+     "狗狗",
+     "情侶裝"
     ],
     "queries": [
-     "諾亞 電話 不接",
-     "諾亞 電話"
+     "銀虎 狗狗",
+     "銀虎 情侶裝"
+    ]
+   }
+  },
+  {
+   "start": 1270,
+   "ko": "은호가 티셔츠를 다섯 장 사서 멤버 색으로 하나씩 칠하고 빨고 나면 재구매하라고 하자 장사치라는 말을 듣는다",
+   "ja": {
+    "summary": "ウノがTシャツを5枚買って1枚ずつメンバーカラーに塗り、洗ったらまた買ってと言い、商売人だと言われる",
+    "keywords": [
+     "Tシャツ",
+     "商売人"
+    ],
+    "queries": [
+     "ウノ Tシャツ",
+     "ウノ 商売人"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s plan is to buy five shirts, color one for each member, wash them, and buy them all again. He’s called a born salesman",
+    "keywords": [
+     "T-shirt",
+     "salesman"
+    ],
+    "queries": [
+     "Eunho T-shirt",
+     "Eunho salesman"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎叫大家買五件T恤分別塗上成員代表色，洗完再重新買，被說真是奸商",
+    "keywords": [
+     "T恤",
+     "奸商"
+    ],
+    "queries": [
+     "銀虎 T恤",
+     "銀虎 奸商"
+    ]
+   }
+  },
+  {
+   "start": 1414,
+   "ko": "체인스티치가 뭐냐는 말에 은호가 가수 체인스모커스를 꺼내자 노아가 어떻게 받아 줄지 한참 고민하고 밤비는 안 받아도 된다고 한다",
+   "ja": {
+    "summary": "チェーンステッチとは何かと聞かれたウノが歌手のThe Chainsmokersを持ち出し、ノアがどう返すか悩み、バンビは乗らなくていいと言う",
+    "keywords": [
+     "チェーンステッチ",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ チェーンステッチ",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Asked what a chain stitch is, Eunho brings up The Chainsmokers, Noah struggles to respond, and Bamby says he can let that one drop",
+    "keywords": [
+     "chain stitch",
+     "pun"
+    ],
+    "queries": [
+     "Eunho chain stitch",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "被問什麼是鎖鏈縫，銀虎搬出歌手The Chainsmokers，諾亞苦思怎麼接話，斑比說不接也可以",
+    "keywords": [
+     "鎖鏈縫",
+     "諧音梗"
+    ],
+    "queries": [
+     "銀虎 鎖鏈縫",
+     "銀虎 諧音梗"
     ]
    }
   },
   {
    "start": 1492,
-   "ko": "노아·밤비·은호가 몸을 키워서 티셔츠를 머슬핏으로 만들자고 한다",
+   "ko": "굿즈에 딱 붙는 옷이 없어 아쉬운 노아가 쫄티는 머리부터 끼는 XS로 입어야 하고 플리도 다 원한다며 만들어 달라고 조른다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、体を鍛えてTシャツをマッスルフィットにしようと言う",
+    "summary": "グッズにぴったりした服がなく残念なノアが、ピチTは頭からきついXSで着るべき、PLLIもみんな欲しがっていると製作をねだる",
     "keywords": [
-     "Tシャツ",
-     "マッスルフィット"
+     "ピチT",
+     "筋肉"
     ],
     "queries": [
-     "ノア Tシャツ マッスルフィット",
-     "ノア Tシャツ"
+     "ノア ピチT",
+     "ノア 筋肉"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho suggest bulking up to make the T-shirt muscle fit",
+    "summary": "Disappointed there’s no skintight tee in the merch, Noah lobbies for one, in an XS so tight even the head struggles, and says every PLLI wants it",
     "keywords": [
-     "T-shirt",
+     "skintight tee",
      "muscle fit"
     ],
     "queries": [
-     "Noah T-shirt muscle fit",
-     "Noah T-shirt"
+     "Noah skintight tee",
+     "Noah muscle fit"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎提議練壯身體把T恤穿成健身緊身版",
+    "summary": "諾亞可惜周邊沒有緊身衣，說緊身T要穿連頭都卡的XS，PLLI也都想要，拜託做一件",
     "keywords": [
-     "T恤",
-     "健身緊身版"
+     "緊身T",
+     "肌肉"
     ],
     "queries": [
-     "諾亞 T恤健身緊身版",
-     "諾亞 T恤"
+     "諾亞 緊身T",
+     "諾亞 肌肉"
+    ]
+   }
+  },
+  {
+   "start": 1554,
+   "ko": "노아가 반팔 옆구리를 가위로 길게 잘라 태양처럼 입는 법을 알려 주며 여러분 보고 싶었어요를 따라 한다",
+   "ja": {
+    "summary": "ノアが半袖の脇をはさみで長く切ってSOLのように着る方法を教え、「皆さん会いたかったです」をまねる",
+    "keywords": [
+     "SOL",
+     "ものまね"
+    ],
+    "queries": [
+     "ノア SOL",
+     "ノア ものまね"
+    ]
+   },
+   "en": {
+    "summary": "Noah demonstrates how to cut a tee down the sides to dress like Taeyang, complete with an “I missed you, everyone!” impression",
+    "keywords": [
+     "Taeyang",
+     "impression"
+    ],
+    "queries": [
+     "Noah Taeyang",
+     "Noah impression"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞教大家把短袖兩側剪開，穿出太陽的風格，還模仿他說「各位，我好想你們」",
+    "keywords": [
+     "太陽",
+     "模仿"
+    ],
+    "queries": [
+     "諾亞 太陽",
+     "諾亞 模仿"
     ]
    }
   },
   {
    "start": 1632,
-   "ko": "노아·밤비·은호가 팔 근육 세 군데를 한꺼번에 보여 줄 수 있다고 한다",
+   "ko": "운동할 때 왜 나시를 입냐는 은호에게 노아가 팔과 가슴, 등 근육이 펌핑되는 걸 바로 확인할 수 있어서라고 설명한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、腕の筋肉3か所を同時に見せると言う",
+    "summary": "運動する時になぜタンクトップを着るのかと聞くウノに、ノアが腕や胸、背中の筋肉のパンプをすぐ確認できるからだと説明する",
     "keywords": [
      "筋肉3か所",
      "同時に見せる",
@@ -402,7 +689,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho say they can show three arm muscles at once",
+    "summary": "Why wear a tank top to lift? Noah tells Eunho it’s so you can check your arm, chest, and back pump on the spot",
     "keywords": [
      "three arm muscles",
      "arm muscles",
@@ -414,7 +701,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎說能一次展示三處手臂肌肉",
+    "summary": "銀虎問為什麼健身要穿無袖，諾亞說明是為了馬上看到手臂、胸、背肌肉充血的樣子",
     "keywords": [
      "一次展示",
      "三處手臂肌肉",
@@ -465,10 +752,10 @@
    }
   },
   {
-   "start": 1930,
-   "ko": "예준이 자기 쿠션을 직접 귀엽다고 했다는 말에 놀림받는다",
+   "start": 1898,
+   "ko": "카엘룸 톡에 예준이 쿠션 귀엽다고 자기 쿠션을 칭찬한 예준이 형이라고 부르라고까지 하자 멤버들이 자기애가 심하다고 놀린다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、イェジュンが自分のクッションをかわいいと言ったことでからかわれる",
+    "summary": "Caelumトークで自分のクッションを「イェジュンのクッションかわいい」と褒めたイェジュンが、兄と呼べとまで言い、メンバーが自己愛が強すぎるとからかう",
     "keywords": [
      "クッション",
      "かわいいと言った"
@@ -479,7 +766,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho tease Yejun for calling his own cushion cute",
+    "summary": "On Caelum Talk, Yejun gushes that the Yejun cushion is cute and demands to be called hyung, and the members tease his self-love",
     "keywords": [
      "cushion",
      "cute"
@@ -490,7 +777,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎笑藝俊親自說自己的抱枕可愛",
+    "summary": "藝俊在Caelum Talk誇自己的抱枕「藝俊抱枕好可愛」，還要求叫他哥，成員們笑他太自戀",
     "keywords": [
      "抱枕",
      "可愛"
@@ -502,39 +789,39 @@
    }
   },
   {
-   "start": 2110,
-   "ko": "노아·밤비·은호가 드라마 명장면을 예능처럼 살려 보기로 한다",
+   "start": 2092,
+   "ko": "지난번엔 갑자기 시켜서 당황했다는 자칭 연기파 은호가 오늘은 진지하게 하겠다고 하자 노아가 감독님들 섭외를 노려 보자고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、ドラマの名場面をバラエティ風に再現することに",
+    "summary": "前回は急に振られて戸惑ったという自称演技派のウノが今日は真剣にやると言い、ノアが監督たちからのオファーを狙おうと言う",
     "keywords": [
-     "バラエティ風",
-     "再現"
+     "演技",
+     "オファー"
     ],
     "queries": [
-     "ノア バラエティ風 再現",
-     "ノア バラエティ風"
+     "ウノ 演技",
+     "ウノ オファー"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho decide to reenact drama scenes in a variety show style",
+    "summary": "Self-proclaimed serious actor Eunho was caught off guard last time and vows to play it straight, and Noah hopes directors will come calling",
     "keywords": [
-     "reenact",
-     "variety show style"
+     "acting",
+     "casting call"
     ],
     "queries": [
-     "Noah reenact variety show style",
-     "Noah reenact"
+     "Eunho acting",
+     "Eunho casting call"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎決定用綜藝方式重現戲劇名場面",
+    "summary": "自稱演技派的銀虎說上次突然被點名才慌張，今天要認真演，諾亞說目標是讓導演來邀約",
     "keywords": [
-     "綜藝方式",
-     "重現"
+     "演技",
+     "邀約"
     ],
     "queries": [
-     "諾亞 綜藝方式 重現",
-     "諾亞 綜藝方式"
+     "銀虎 演技",
+     "銀虎 邀約"
     ]
    }
   },
@@ -577,84 +864,121 @@
    }
   },
   {
-   "start": 2462,
-   "ko": "노아·밤비·은호가 옷으로 닦으려 하자 한 코 한 코 만든 옷이라며 받아친다",
+   "start": 2422,
+   "ko": "현빈 역의 밤비가 입술에 거품을 묻힌 은호를 닦아 주려다 더럽다고 밀치고 은호는 웃음을 터뜨린다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、服で拭こうとすると一目ずつ編んだ服だと言い返す",
+    "summary": "ヒョンビン役のバンビが、唇に泡をつけたウノを拭こうとして汚いと突き放し、ウノが吹き出す",
     "keywords": [
-     "服で拭こう",
-     "一目ずつ編んだ服"
+     "「シークレット・ガーデン」",
+     "泡"
     ],
     "queries": [
-     "ノア 服で拭こう 一目ずつ編んだ服",
-     "ノア 服で拭こう"
+     "バンビ 「シークレット・ガーデン」",
+     "バンビ 泡"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho retort about the hand-knit clothes when someone tries wiping with them",
+    "summary": "Playing Hyun Bin’s role, Bamby leans in to wipe the foam off Eunho’s lips, recoils in disgust, and Eunho cracks up",
     "keywords": [
-     "hand-knit",
-     "clothes"
+     "Secret Garden",
+     "foam kiss"
     ],
     "queries": [
-     "Noah hand-knit clothes",
-     "Noah hand-knit"
+     "Bamby Secret Garden",
+     "Bamby foam kiss"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎有人想用衣服擦，回說這是一針一線織成的衣服",
+    "summary": "斑比飾演玄彬的角色，要幫嘴上沾奶泡的銀虎擦掉，卻嫌髒把他推開，銀虎忍不住笑場",
     "keywords": [
-     "一針一線",
-     "織成的衣服"
+     "《秘密花園》",
+     "奶泡"
     ],
     "queries": [
-     "諾亞 一針一線 織成的衣服",
-     "諾亞 一針一線"
+     "斑比 《秘密花園》",
+     "斑比 奶泡"
     ]
    }
   },
   {
-   "start": 2614,
-   "ko": "노아·밤비·은호가 아이돌과 배우가 카메라를 바라보는 방식이 다르다고 한다",
+   "start": 2512,
+   "ko": "은호가 역할을 바꿔 열연했지만 카메라를 등지는 바람에 뒤통수만 나와 노아에게 프로답지 못하다고 혼난다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、アイドルと俳優ではカメラ目線の違いがあると話す",
+    "summary": "ウノが役を入れ替えて熱演したが、カメラに背を向けて後頭部しか映らず、ノアにプロらしくないと叱られる",
     "keywords": [
-     "カメラ目線",
-     "違い"
+     "後頭部",
+     "カメラ"
     ],
     "queries": [
-     "ノア カメラ目線 違い",
-     "ノア カメラ目線"
+     "ウノ 後頭部",
+     "ウノ カメラ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho discuss camera gaze differences between idols and actors",
+    "summary": "Eunho gives the swapped role his all with his back to the camera, so viewers see only his head, and Noah scolds him for being unprofessional",
     "keywords": [
-     "camera gaze",
-     "idols and actors"
+     "back of head",
+     "camera"
     ],
     "queries": [
-     "Noah camera gaze idols and actors",
-     "Noah camera gaze"
+     "Eunho back of head",
+     "Eunho camera"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎聊偶像與演員看鏡頭方式不同",
+    "summary": "銀虎換角色後賣力演出，卻背對鏡頭只拍到後腦勺，被諾亞唸不夠專業",
     "keywords": [
-     "看鏡頭",
-     "方式不同"
+     "後腦勺",
+     "鏡頭"
     ],
     "queries": [
-     "諾亞 看鏡頭 方式不同",
-     "諾亞 看鏡頭"
+     "銀虎 後腦勺",
+     "銀虎 鏡頭"
+    ]
+   }
+  },
+  {
+   "start": 2604,
+   "ko": "운동 때문에 팔이 가 버렸다는 노아를 밤비가 때려서 되돌리는 사이 은호가 배우는 원래 카메라를 안 본다고 변명한다",
+   "ja": {
+    "summary": "運動で腕が動かなくなったというノアをバンビがたたいて直す間に、ウノが俳優はもともとカメラを見ないと言い訳する",
+    "keywords": [
+     "俳優",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ 俳優",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s arm is “gone” from working out, Bamby fixes it with a smack, and Eunho pleads that real actors never look at the camera",
+    "keywords": [
+     "actors",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho actors",
+     "Eunho excuse"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說健身練到手臂廢了，斑比一打就好了，同時銀虎辯解說演員本來就不看鏡頭",
+    "keywords": [
+     "演員",
+     "辯解"
+    ],
+    "queries": [
+     "銀虎 演員",
+     "銀虎 辯解"
     ]
    }
   },
   {
    "start": 2690,
-   "ko": "노아·밤비·은호가 하도영과 전재준이 시비가 붙는 장면의 배역을 나눈다",
+   "ko": "더 글로리의 싸움 장면에서 은호가 하도영, 노아가 전재준, 밤비가 말리는 변호사를 맡는다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、『ザ・グローリー』のハ・ドヨンとチョン・ジェジュンが揉める場面の役を分ける",
+    "summary": "「ザ・グローリー」のけんかの場面で、ウノがハ・ドヨン、ノアがチョン・ジェジュン、バンビが止める弁護士を演じる",
     "keywords": [
      "ハ・ドヨン",
      "チョン・ジェジュン",
@@ -666,7 +990,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho assign roles in Ha Do-yeong and Jeon Jae-jun’s confrontation in The Glory",
+    "summary": "For the fight scene from “The Glory,” Eunho plays Ha Do-yeong, Noah plays Jeon Jae-jun, and Bamby is the lawyer breaking it up",
     "keywords": [
      "Ha Do-yeong",
      "Jeon Jae-jun",
@@ -678,7 +1002,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎分配《黑暗榮耀》中河度領與全宰寯起衝突場景的角色",
+    "summary": "演《黑暗榮耀》打架場面，銀虎演河道英，諾亞演全宰寯，斑比演勸架的律師",
     "keywords": [
      "河度領",
      "全宰寯",
@@ -687,6 +1011,43 @@
     "queries": [
      "諾亞 河度領 全宰寯",
      "諾亞 河度領"
+    ]
+   }
+  },
+  {
+   "start": 2768,
+   "ko": "도영 역의 은호가 재준 역의 노아와 격하게 싸우다 마지막 대사를 안녕히 계세요 여러분으로 끝내 버린다",
+   "ja": {
+    "summary": "ドヨン役のウノがジェジュン役のノアと激しく争った後、最後の台詞を「さようなら、皆さん」で締めてしまう",
+    "keywords": [
+     "「ザ・グローリー」",
+     "アドリブ"
+    ],
+    "queries": [
+     "ウノ 「ザ・グローリー」",
+     "ウノ アドリブ"
+    ]
+   },
+   "en": {
+    "summary": "As Do-yeong, Eunho brawls fiercely with Noah’s Jae-jun, then ends the intense scene with a cheery “Goodbye, everyone!”",
+    "keywords": [
+     "The Glory",
+     "ad-lib"
+    ],
+    "queries": [
+     "Eunho The Glory",
+     "Eunho ad-lib"
+    ]
+   },
+   "tw": {
+    "summary": "飾演道英的銀虎和飾演宰寯的諾亞激烈打鬥，最後台詞卻用「各位再見」收尾",
+    "keywords": [
+     "《黑暗榮耀》",
+     "即興"
+    ],
+    "queries": [
+     "銀虎 《黑暗榮耀》",
+     "銀虎 即興"
     ]
    }
   },
@@ -729,9 +1090,9 @@
   },
   {
    "start": 2870,
-   "ko": "노아가 감명 깊게 본 드라마로 도깨비가 소개된다",
+   "ko": "도깨비를 잠깐 봤다가 도깨비가 죽고 지은탁이 우는 장면에서 눈물을 흘렸다는 노아가 스포일러라는 말을 듣는다",
    "ja": {
-    "summary": "ノア、感動したドラマとしてトッケビが紹介される",
+    "summary": "「トッケビ」を少し見て、トッケビが死にチ・ウンタクが泣く場面で涙したというノアが、ネタバレだと言われる",
     "keywords": [
      "トッケビ",
      "ドラマ再現",
@@ -743,7 +1104,7 @@
     ]
    },
    "en": {
-    "summary": "Noah has Goblin introduced as a moving drama",
+    "summary": "Noah only watched a bit of “Goblin” but cried when the goblin dies and Ji Eun-tak weeps, and gets accused of spoilers",
     "keywords": [
      "Goblin",
      "moving drama"
@@ -754,7 +1115,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞印象深刻的戲劇是《孤單又燦爛的神－鬼怪》",
+    "summary": "諾亞說只看了一點《孤單又燦爛的神－鬼怪》，就在鬼怪死去、池恩倬大哭時落淚，被說是劇透",
     "keywords": [
      "孤單又燦爛的神－鬼怪",
      "感人劇情"
@@ -767,9 +1128,9 @@
   },
   {
    "start": 3026,
-   "ko": "노아·밤비·은호가 도깨비의 검을 뽑으면 죽는다는 설정부터 짚는다",
+   "ko": "노아가 도깨비 가슴의 검을 뽑으면 사라지는데 지은탁에게는 예뻐지는 거라고 거짓말하는 장면이라고 설명한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、『トッケビ』で剣を抜くと死ぬ設定を確認",
+    "summary": "ノアが、トッケビの胸の剣を抜くと消えてしまうのに、チ・ウンタクにはきれいになると嘘をつく場面だと説明する",
     "keywords": [
      "剣を抜く",
      "死ぬ"
@@ -780,7 +1141,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho clarify the Goblin dies when the sword is removed",
+    "summary": "Noah explains the scene, in which pulling the sword from his chest will make the goblin vanish but he tells Eun-tak it will make him pretty",
     "keywords": [
      "dies",
      "sword is removed"
@@ -791,7 +1152,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎先確認鬼怪拔劍就會死亡的設定",
+    "summary": "諾亞說明這是拔掉胸口的劍就會消失，鬼怪卻騙池恩倬說會變漂亮的場面",
     "keywords": [
      "拔劍",
      "死亡"
@@ -803,10 +1164,47 @@
    }
   },
   {
-   "start": 3216,
-   "ko": "노아·밤비·은호가 도깨비 장면을 연기하고 오히려 몰입이 잘되지 않느냐고 묻는다",
+   "start": 3096,
+   "ko": "도깨비가 된 은호가 지은탁 역의 노아에게 너와 함께한 시간이 모두 눈부셨다는 대사를 진지하게 해내고 박수를 받는다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、『トッケビ』の場面を演じ没入感が良いのではと尋ねる",
+    "summary": "トッケビになったウノが、チ・ウンタク役のノアに「君と過ごした時間はすべてまぶしかった」という台詞を真剣に演じ切り、拍手を受ける",
+    "keywords": [
+     "「トッケビ」",
+     "名台詞"
+    ],
+    "queries": [
+     "ウノ 「トッケビ」",
+     "ウノ 名台詞"
+    ]
+   },
+   "en": {
+    "summary": "As the goblin, Eunho earnestly delivers the famous farewell to Noah’s Ji Eun-tak and earns a round of applause",
+    "keywords": [
+     "Goblin",
+     "famous line"
+    ],
+    "queries": [
+     "Eunho Goblin",
+     "Eunho famous line"
+    ]
+   },
+   "tw": {
+    "summary": "化身鬼怪的銀虎對飾演池恩倬的諾亞認真說出經典告白台詞，獲得掌聲",
+    "keywords": [
+     "《鬼怪》",
+     "經典台詞"
+    ],
+    "queries": [
+     "銀虎 《鬼怪》",
+     "銀虎 經典台詞"
+    ]
+   }
+  },
+  {
+   "start": 3216,
+   "ko": "도깨비 은호도 좋았지만 지은탁을 맡은 노아가 너무 잘해 여자 직원인 줄 알았다는 감탄이 나온다",
+   "ja": {
+    "summary": "トッケビのウノもよかったが、チ・ウンタク役のノアがうますぎて、女性スタッフかと思ったと感心される",
     "keywords": [
      "トッケビ",
      "没入感"
@@ -817,7 +1215,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho ask if their Goblin reenactment actually has good immersion",
+    "summary": "Eunho did well as the goblin, but Noah’s Ji Eun-tak was so good they thought a staff member had stepped in",
     "keywords": [
      "Goblin",
      "immersion"
@@ -828,7 +1226,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎演完《鬼怪》橋段反問是不是反而很有代入感",
+    "summary": "銀虎的鬼怪演得不錯，但諾亞演的池恩倬太厲害，大家還以為是工作人員",
     "keywords": [
      "鬼怪",
      "代入感"
@@ -836,6 +1234,43 @@
     "queries": [
      "諾亞 鬼怪 代入感",
      "諾亞 鬼怪"
+    ]
+   }
+  },
+  {
+   "start": 3250,
+   "ko": "지은탁을 맡은 은호가 어린이 방송처럼 높은 목소리로 대사를 해서 바로 퇴출되고 노아가 다시 노은탁으로 투입된다",
+   "ja": {
+    "summary": "チ・ウンタク役のウノが子ども番組のような高い声で台詞を言って即降板となり、ノアが「ノ・ウンタク」として再登板する",
+    "keywords": [
+     "子ども番組",
+     "降板"
+    ],
+    "queries": [
+     "ウノ 子ども番組",
+     "ウノ 降板"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s Ji Eun-tak is so high-pitched it sounds like a kids’ show, so he’s pulled and Noah returns as “No Eun-tak”",
+    "keywords": [
+     "kids’ show voice",
+     "recast"
+    ],
+    "queries": [
+     "Eunho kids’ show voice",
+     "Eunho recast"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎演池恩倬用了像兒童節目的高音說台詞，立刻被換掉，由諾亞以「諾恩倬」再度上場",
+    "keywords": [
+     "兒童節目",
+     "換角"
+    ],
+    "queries": [
+     "銀虎 兒童節目",
+     "銀虎 換角"
     ]
    }
   },
@@ -877,10 +1312,47 @@
    }
   },
   {
-   "start": 3616,
-   "ko": "노아·밤비·은호가 드라마 궁에서 한국에 왕실이 남아 있다는 설정을 설명한다",
+   "start": 3496,
+   "ko": "노아가 저음으로 도깨비 명대사를 하자 밤비가 사극 같다고 하고 다들 여기가 왕이 있는 궁궐이라며 사극 대사를 쏟아낸다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、『宮』は韓国に王室が残る設定と説明",
+    "summary": "ノアが低音でトッケビの名台詞を言うと、バンビが時代劇のようだと言い、みんなが時代劇風の台詞を連発する",
+    "keywords": [
+     "時代劇",
+     "低音"
+    ],
+    "queries": [
+     "ノア 時代劇",
+     "ノア 低音"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s deep-voiced goblin sounds like a period drama to Bamby, and everyone starts firing off royal court lines",
+    "keywords": [
+     "period drama",
+     "deep voice"
+    ],
+    "queries": [
+     "Noah period drama",
+     "Noah deep voice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用低沉嗓音說鬼怪名台詞，斑比說像古裝劇，大家開始狂講古裝劇台詞",
+    "keywords": [
+     "古裝劇",
+     "低音"
+    ],
+    "queries": [
+     "諾亞 古裝劇",
+     "諾亞 低音"
+    ]
+   }
+  },
+  {
+   "start": 3616,
+   "ko": "방송을 위해 공부해 왔다는 노아가 왕실이 남아 있는 대한민국에서 태자와 평범한 여고생 채경이 결혼하는 드라마 궁의 설정을 설명한다",
+   "ja": {
+    "summary": "配信のために勉強してきたというノアが、王室が残る韓国で皇太子と普通の女子高生チェギョンが結婚するドラマ「宮」の設定を説明する",
     "keywords": [
      "宮",
      "王室"
@@ -891,7 +1363,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho explain Princess Hours imagines Korea retaining its royal family",
+    "summary": "Having done his homework, Noah explains “Princess Hours,” set in a Korea with a royal family, where the crown prince marries ordinary student Chae-gyeong",
     "keywords": [
      "Princess Hours",
      "royal family"
@@ -902,7 +1374,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎解釋《宮－野蠻王妃》設定韓國仍有王室",
+    "summary": "為直播做了功課的諾亞說明《宮》的設定，在仍有王室的韓國，太子和平凡女高中生彩靜結婚",
     "keywords": [
      "宮－野蠻王妃",
      "王室"
@@ -914,39 +1386,113 @@
    }
   },
   {
-   "start": 3856,
-   "ko": "노아·밤비·은호가 궁에 사람을 불러 예절 교육을 받겠다는 대사를 연기한다",
+   "start": 3694,
+   "ko": "배우의 짝짝이 쌍꺼풀이 멋있다는 노아가 자기도 한쪽 눈을 다르게 해 보려다 안 된다며 포기한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、宮に人を呼び礼儀作法の教育を受けさせるセリフを演じる",
+    "summary": "俳優の左右で違う二重まぶたがかっこいいと言うノアが、自分も片目だけ変えてみようとするが、できないと諦める",
     "keywords": [
-     "礼儀作法",
-     "教育"
+     "二重まぶた",
+     "まね"
     ],
     "queries": [
-     "ノア 礼儀作法 教育",
-     "ノア 礼儀作法"
+     "ノア 二重まぶた",
+     "ノア まね"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho act out lines summoning someone to the palace for etiquette training",
+    "summary": "Noah finds the actor’s mismatched eyelids cool, tries to make one of his own eyes different, and gives up",
     "keywords": [
-     "etiquette",
-     "training"
+     "eyelids",
+     "imitation"
     ],
     "queries": [
-     "Noah etiquette training",
-     "Noah etiquette"
+     "Noah eyelids",
+     "Noah imitation"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎演出叫人進宮接受禮儀訓練的台詞",
+    "summary": "諾亞覺得演員一單一雙的眼皮很帥，試著讓自己一隻眼睛不一樣，最後放棄",
     "keywords": [
-     "禮儀",
-     "訓練"
+     "雙眼皮",
+     "模仿"
     ],
     "queries": [
-     "諾亞 禮儀 訓練",
-     "諾亞 禮儀"
+     "諾亞 雙眼皮",
+     "諾亞 模仿"
+    ]
+   }
+  },
+  {
+   "start": 3826,
+   "ko": "궁의 태자 이신을 연기하던 밤비가 대사를 잊고 아는 사람이 세탁소에 있다는 엉뚱한 애드리브로 밀어붙인다",
+   "ja": {
+    "summary": "「宮」の皇太子を演じるバンビが台詞を忘れ、知り合いがクリーニング店にいるという珍アドリブで押し切る",
+    "keywords": [
+     "「宮」",
+     "アドリブ"
+    ],
+    "queries": [
+     "バンビ 「宮」",
+     "バンビ アドリブ"
+    ]
+   },
+   "en": {
+    "summary": "Playing the prince in “Princess Hours,” Bamby forgets his line and plows on with an ad-lib about knowing a guy at the dry cleaner’s",
+    "keywords": [
+     "Princess Hours",
+     "ad-lib"
+    ],
+    "queries": [
+     "Bamby Princess Hours",
+     "Bamby ad-lib"
+    ]
+   },
+   "tw": {
+    "summary": "斑比飾演《宮》的太子時忘詞，硬是即興說「我認識洗衣店的人」撐過去",
+    "keywords": [
+     "《宮》",
+     "即興"
+    ],
+    "queries": [
+     "斑比 《宮》",
+     "斑比 即興"
+    ]
+   }
+  },
+  {
+   "start": 3894,
+   "ko": "노아가 대사를 안 보고 하다가 궁을 감옥이라고 말해 프리즌 브레이크가 아니라는 지적을 받는다",
+   "ja": {
+    "summary": "ノアが台詞を見ずに演じて宮殿を監獄と言ってしまい、「プリズン・ブレイク」ではないと突っ込まれる",
+    "keywords": [
+     "監獄",
+     "言い間違い"
+    ],
+    "queries": [
+     "ノア 監獄",
+     "ノア 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Going off-script, Noah calls the palace a prison and is told this isn’t “Prison Break”",
+    "keywords": [
+     "prison",
+     "slip-up"
+    ],
+    "queries": [
+     "Noah prison",
+     "Noah slip-up"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞不看台詞演，把宮殿說成監獄，被吐槽這不是《越獄風雲》",
+    "keywords": [
+     "監獄",
+     "口誤"
+    ],
+    "queries": [
+     "諾亞 監獄",
+     "諾亞 口誤"
     ]
    }
   },
@@ -988,39 +1534,76 @@
    }
   },
   {
-   "start": 4176,
-   "ko": "노아·밤비·은호가 라면에 계란을 2개는 풀어야 한다고 한다",
+   "start": 4102,
+   "ko": "거품 묻힌 얼굴을 다시 보고 싶다는 요청에 아직 거품을 안 묻힌 노아가 입가에 거품을 잔뜩 묻히고 산타 할아버지 같다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、ラーメンには卵2個は溶き入れるべきと言う",
+    "summary": "泡のついた顔をもう一度見たいという要望に、まだつけていなかったノアが口元を泡だらけにし、サンタのようだと言う",
     "keywords": [
-     "卵2個",
-     "溶き入れる"
+     "泡",
+     "サンタ"
     ],
     "queries": [
-     "ノア 卵2個 溶き入れる",
-     "ノア 卵2個"
+     "ノア 泡",
+     "ノア サンタ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho say ramen needs at least two eggs stirred in",
+    "summary": "Viewers want the foam back, so Noah, the only one who missed out, covers his mouth in it and says he looks like Santa",
     "keywords": [
-     "two eggs",
-     "stirred in"
+     "foam",
+     "Santa"
     ],
     "queries": [
-     "Noah two eggs stirred in",
-     "Noah two eggs"
+     "Noah foam",
+     "Noah Santa"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎說泡麵至少要打散兩顆蛋加入",
+    "summary": "粉絲想再看沾奶泡的樣子，唯一沒沾過的諾亞沾得滿嘴都是，說像聖誕老公公",
     "keywords": [
-     "打散",
-     "兩顆蛋"
+     "奶泡",
+     "聖誕老公公"
     ],
     "queries": [
-     "諾亞 打散 兩顆蛋",
-     "諾亞 打散"
+     "諾亞 奶泡",
+     "諾亞 聖誕老公公"
+    ]
+   }
+  },
+  {
+   "start": 4176,
+   "ko": "노래 전에 목을 풀던 은호가 라면에는 계란 두 개는 풀어야 한다는 말장난을 던진다",
+   "ja": {
+    "summary": "歌う前に喉をほぐす（プルダ）ウノが、ラーメンには卵を2個溶く（プルダ）べきだとダジャレを飛ばす",
+    "keywords": [
+     "喉ならし",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ 喉ならし",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "While they loosen up their throats, Eunho puns on the word and says ramyeon needs two eggs loosened into it",
+    "keywords": [
+     "warm-up",
+     "pun"
+    ],
+    "queries": [
+     "Eunho warm-up",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "唱歌前大家「開（pul）」嗓，銀虎玩諧音說泡麵裡要「打（pul）」兩顆蛋",
+    "keywords": [
+     "開嗓",
+     "諧音梗"
+    ],
+    "queries": [
+     "銀虎 開嗓",
+     "銀虎 諧音梗"
     ]
    }
   },
@@ -1100,75 +1683,75 @@
   },
   {
    "start": 4473,
-   "ko": "노아·밤비·은호가 비스트의 비가 오는 날엔을 다음 곡으로 소개한다",
+   "ko": "비 노래를 다 부르자며 먼저 폴킴의 비를 고르는데 밤비는 좋은 노래지만 모른다고 해서 노아와 은호가 부른다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、BEASTのOn Rainy Daysを次に紹介",
+    "summary": "雨の歌を全部歌おうとまずポール・キムの「雨」を選ぶが、バンビはいい曲だが知らないと言い、ノアとウノが歌う",
     "keywords": [
-     "BEAST",
-     "On Rainy Days"
+     "ポール・キム",
+     "「雨」"
     ],
     "queries": [
-     "ノア BEAST On Rainy Days",
-     "ノア BEAST"
+     "ノア ポール・キム",
+     "ノア 「雨」"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho introduce BEAST’s On Rainy Days next",
+    "summary": "They plan to sing every rain song, starting with Paul Kim’s “Rain,” which Bamby admits he doesn’t know, so Noah and Eunho take it",
     "keywords": [
-     "BEAST",
-     "On Rainy Days"
+     "Paul Kim",
+     "Rain"
     ],
     "queries": [
-     "Noah BEAST On Rainy Days",
-     "Noah BEAST"
+     "Noah Paul Kim",
+     "Noah Rain"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎介紹下一首BEAST的On Rainy Days",
+    "summary": "大家說要把雨的歌全唱完，先選Paul Kim的〈雨〉，斑比說是好歌但不會唱，由諾亞和銀虎演唱",
     "keywords": [
-     "BEAST",
-     "On Rainy Days"
+     "Paul Kim",
+     "〈雨〉"
     ],
     "queries": [
-     "諾亞 BEAST On Rainy Days",
-     "諾亞 BEAST"
+     "諾亞 Paul Kim",
+     "諾亞 〈雨〉"
     ]
    }
   },
   {
    "start": 4744,
-   "ko": "노아·밤비·은호가 벌스 부분을 부를 수 있는 사람을 찾는다",
+   "ko": "비스트의 비가 오는 날엔을 부르기로 하고 벌스를 아는 사람을 찾자 은호가 안다며 춤까지 추겠다고 나선다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、バースの部分を歌える人を探す",
+    "summary": "BEASTの「雨が降る日には」を歌うことになり、バースを歌える人を探すと、ウノが知っていると言って踊りまで踊ると張り切る",
     "keywords": [
-     "バース",
-     "歌える人"
+     "BEAST",
+     "バース"
     ],
     "queries": [
-     "ノア バース 歌える人",
-     "ノア バース"
+     "ウノ BEAST",
+     "ウノ バース"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho look for someone who can sing the verse",
+    "summary": "They need someone for the verse of BEAST’s “On Rainy Days,” and Eunho not only knows it but offers to dance too",
     "keywords": [
-     "can sing",
+     "BEAST",
      "verse"
     ],
     "queries": [
-     "Noah can sing verse",
-     "Noah can sing"
+     "Eunho BEAST",
+     "Eunho verse"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎尋找會唱主歌的人",
+    "summary": "要唱BEAST的〈下雨的日子〉，正在找會唱主歌的人，銀虎說他會，還要加碼跳舞",
     "keywords": [
-     "會唱",
+     "BEAST",
      "主歌"
     ],
     "queries": [
-     "諾亞 會唱 主歌",
-     "諾亞 會唱"
+     "銀虎 BEAST",
+     "銀虎 主歌"
     ]
    }
   },
@@ -1209,6 +1792,43 @@
     "queries": [
      "諾亞 Rain and You 雨天歌曲組曲",
      "諾亞 Rain and You 卡拉OK"
+    ]
+   }
+  },
+  {
+   "start": 5040,
+   "ko": "비와 당신을 부르기 전 밤비가 여러분은 장마를 맞고 활짝 피어날 꽃이라며 힘내라고 응원한다",
+   "ja": {
+    "summary": "「雨とあなた」を歌う前に、バンビが皆さんは梅雨のおかげで満開になる花だと言って応援する",
+    "keywords": [
+     "梅雨",
+     "応援"
+    ],
+    "queries": [
+     "バンビ 梅雨",
+     "バンビ 応援"
+    ]
+   },
+   "en": {
+    "summary": "Before the next rain song, Bamby tells listeners they’re flowers that will bloom because of the monsoon",
+    "keywords": [
+     "monsoon",
+     "encouragement"
+    ],
+    "queries": [
+     "Bamby monsoon",
+     "Bamby encouragement"
+    ]
+   },
+   "tw": {
+    "summary": "唱〈雨和你〉之前，斑比對大家說你們是會因梅雨而盛開的花，要加油",
+    "keywords": [
+     "梅雨",
+     "打氣"
+    ],
+    "queries": [
+     "斑比 梅雨",
+     "斑比 打氣"
     ]
    }
   },
@@ -1325,9 +1945,9 @@
   },
   {
    "start": 5576,
-   "ko": "노아·밤비·은호가 사랑비가 끝나자 음향 사고까지 언급한다",
+   "ko": "음향 사고 속에서도 사랑비를 끝까지 부른 세 사람이 사고가 나도 완벽하게 가는 게 프로라며 뿌듯해한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、Love Rain後に音響トラブルにも触れる",
+    "summary": "音響トラブルの中でも「愛の雨」を最後まで歌い切った3人が、事故があっても完璧に進むのがプロだと誇らしげにする",
     "keywords": [
      "Love Rain",
      "音響トラブル"
@@ -1338,7 +1958,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho mention an audio mishap after Love Rain",
+    "summary": "Having finished “Love Rain” despite the sound glitch, the three proudly declare that carrying on perfectly is what pros do",
     "keywords": [
      "audio mishap",
      "Love Rain"
@@ -1349,7 +1969,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎唱完Love Rain還提到音響事故",
+    "summary": "音響出狀況仍把〈愛情雨〉唱完的三人，得意地說出事也能完美收尾才是專業",
     "keywords": [
      "Love Rain",
      "音響事故"
@@ -1436,9 +2056,9 @@
   },
   {
    "start": 6009,
-   "ko": "노아·밤비·은호가 노래방 사장님이 30분을 추가했다는 말에 놀란다",
+   "ko": "노래방 사장님이 30분을 추가했다는 댓글에 밤비가 뒤에 기다리는 사람이 있으니 추가는 받지 않는다고 예의 바르게 거절한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、カラオケ店主が30分追加したと聞き驚く",
+    "summary": "カラオケの店長が30分サービスしたというコメントに、バンビが後ろで待つ人がいるので延長は受けないと丁寧に断る",
     "keywords": [
      "30分",
      "追加"
@@ -1449,7 +2069,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho are surprised by a 30-minute extension from the karaoke owner",
+    "summary": "A comment says the karaoke owner added 30 minutes, and Bamby politely declines since others are waiting in line",
     "keywords": [
      "30-minute",
      "extension"
@@ -1460,7 +2080,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎得知卡拉OK老闆加送30分鐘而驚訝",
+    "summary": "留言說KTV老闆加送30分鐘，斑比說後面還有人在等，禮貌地婉拒",
     "keywords": [
      "加送",
      "30 分鐘"
@@ -1472,10 +2092,47 @@
    }
   },
   {
-   "start": 6208,
-   "ko": "노아·밤비·은호가 땀이 물인데 어떻게 접착이 됐냐고 되묻는다",
+   "start": 6047,
+   "ko": "방송 끝 무렵 예준이 댓글을 남기자 노아가 텔레파시가 통했다며 남예준 답하라고 교신을 시도한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、汗は水なのにどうして接着できたのかと疑問",
+    "summary": "配信の終盤にイェジュンがコメントを残すと、ノアがテレパシーが通じたと言い、ナム・イェジュン応答せよと交信を試みる",
+    "keywords": [
+     "イェジュン",
+     "テレパシー"
+    ],
+    "queries": [
+     "ノア イェジュン",
+     "ノア テレパシー"
+    ]
+   },
+   "en": {
+    "summary": "Yejun pops up in the comments near the end, and Noah takes it as telepathy, calling “Come in, Nam Yejun”",
+    "keywords": [
+     "Yejun",
+     "telepathy"
+    ],
+    "queries": [
+     "Noah Yejun",
+     "Noah telepathy"
+    ]
+   },
+   "tw": {
+    "summary": "直播尾聲藝俊留言出現，諾亞說是心電感應，還呼叫「南藝俊請回答」",
+    "keywords": [
+     "藝俊",
+     "心電感應"
+    ],
+    "queries": [
+     "諾亞 藝俊",
+     "諾亞 心電感應"
+    ]
+   }
+  },
+  {
+   "start": 6208,
+   "ko": "에어컨을 안 켜고 자다 땀 때문에 등이 이불에 붙어 못 일어났다는 은호에게 밤비가 땀은 물인데 어떻게 접착이 되냐고 따진다",
+   "ja": {
+    "summary": "エアコンをつけずに寝て汗で背中が布団に張り付き起き上がれなかったというウノに、バンビが汗は水なのになぜくっつくのかと突っ込む",
     "keywords": [
      "接着",
      "疑問"
@@ -1486,7 +2143,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho ask how adhesion worked when sweat is water",
+    "summary": "Eunho slept without the AC and says sweat glued him to the bedding, and Bamby asks how water could possibly act as glue",
     "keywords": [
      "adhesion",
      "sweat is water"
@@ -1497,7 +2154,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎反問汗是水怎麼能黏住",
+    "summary": "銀虎說沒開冷氣睡覺，汗多到背黏在被子上起不來，斑比質疑汗是水怎麼會黏住",
     "keywords": [
      "汗是水",
      "黏住"
@@ -1509,10 +2166,47 @@
    }
   },
   {
-   "start": 6392,
-   "ko": "노아·밤비·은호가 라면 국물을 버리고 평양냉면 육수를 붓느냐는 농담을 한다",
+   "start": 6232,
+   "ko": "안무 연습 영상에서 은호만 눈에 띈다는 말에 은호가 연예인은 튀어야 한다고 하자 노아가 다 같이 맞췄는데 혼자 튀면 안 된다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、ラーメンスープを捨てて平壌冷麺のだしを注ぐのかと冗談",
+    "summary": "振付の練習映像でウノだけ目立つと言われ、ウノが芸能人は目立つべきだと返すと、ノアがみんなで合わせたのに1人で目立つなと言う",
+    "keywords": [
+     "振付",
+     "目立つ"
+    ],
+    "queries": [
+     "ウノ 振付",
+     "ウノ 目立つ"
+    ]
+   },
+   "en": {
+    "summary": "Told he’s all anyone notices in the practice video, Eunho says celebrities should stand out, and Noah says not when it’s a group dance",
+    "keywords": [
+     "choreography",
+     "standing out"
+    ],
+    "queries": [
+     "Eunho choreography",
+     "Eunho standing out"
+    ]
+   },
+   "tw": {
+    "summary": "大家說練舞影片裡只看得到銀虎，他回說藝人就是要顯眼，諾亞說大家一起對齊的舞不能自己突出",
+    "keywords": [
+     "編舞",
+     "顯眼"
+    ],
+    "queries": [
+     "銀虎 編舞",
+     "銀虎 顯眼"
+    ]
+   }
+  },
+  {
+   "start": 6392,
+   "ko": "면이라면 오로지 평양냉면이라는 밤비에게 노아가 라면을 끓여도 국물을 버리고 평양냉면 육수를 붓냐고 묻는다",
+   "ja": {
+    "summary": "麺なら平壌冷麺一筋のバンビに、ノアがラーメンもスープを捨てて平壌冷麺のだしを注ぐのかと聞く",
     "keywords": [
      "平壌冷麺",
      "だし"
@@ -1523,7 +2217,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho joke about discarding ramen broth for Pyongyang cold noodles broth",
+    "summary": "Bamby is so devoted to Pyongyang naengmyeon that Noah asks if he dumps out ramyeon broth and pours in naengmyeon stock",
     "keywords": [
      "Pyongyang cold noodles",
      "broth"
@@ -1534,7 +2228,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎開玩笑問是否倒掉泡麵湯改加平壤冷麵高湯",
+    "summary": "斑比吃麵只認平壤冷麵，諾亞問他煮泡麵是不是也倒掉湯換成平壤冷麵高湯",
     "keywords": [
      "平壤冷麵",
      "高湯"
@@ -1546,47 +2240,84 @@
    }
   },
   {
-   "start": 6626,
-   "ko": "노아·밤비·은호가 우유와 꿀, 블루베리를 같이 갈아 마시는 방법을 소개한다",
+   "start": 6426,
+   "ko": "밤비가 좋아하는 음식으로 해삼을 공개하자 해삼이 어떻게 생겼는지도 모른다는 은호가 자기는 외삼밖에 모른다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、牛乳と蜂蜜、ブルーベリーを混ぜて飲む方法を紹介",
+    "summary": "バンビが好物はナマコ（ヘサム）だと明かすと、見た目も知らないというウノが自分はヘサムより「ウェサム」しか知らないと言う",
     "keywords": [
-     "牛乳",
-     "ブルーベリー"
+     "ナマコ",
+     "ダジャレ"
     ],
     "queries": [
-     "ノア 牛乳 ブルーベリー",
-     "ノア 牛乳"
+     "バンビ ナマコ",
+     "バンビ ダジャレ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho introduce blending milk, honey and blueberries into a drink",
+    "summary": "Bamby reveals he loves sea cucumber (haesam), and Eunho, who’s never seen one, says the only “-sam” he knows is oesam, an uncle",
     "keywords": [
-     "milk",
-     "blueberries"
+     "sea cucumber",
+     "pun"
     ],
     "queries": [
-     "Noah milk blueberries",
-     "Noah milk"
+     "Bamby sea cucumber",
+     "Bamby pun"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎介紹將牛奶、蜂蜜和藍莓打成飲品",
+    "summary": "斑比公開喜歡吃海參（haesam），連長相都不知道的銀虎說他只認識舅舅（oesam）",
     "keywords": [
-     "牛奶",
-     "藍莓"
+     "海參",
+     "諧音梗"
     ],
     "queries": [
-     "諾亞 牛奶 藍莓",
-     "諾亞 牛奶"
+     "斑比 海參",
+     "斑比 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 6584,
+   "ko": "카페에서도 닭을 갈아 마시는 노아에게 은호와 밤비가 기겁했다고 하자 노아가 우유와 꿀, 블루베리를 넣으면 진짜 맛있다고 한다",
+   "ja": {
+    "summary": "カフェでも鶏肉をすりつぶして飲むノアにウノとバンビが仰天したと言うと、ノアが牛乳と蜂蜜、ブルーベリーを入れれば本当においしいと言う",
+    "keywords": [
+     "鶏むね肉シェイク",
+     "カフェ"
+    ],
+    "queries": [
+     "ノア 鶏むね肉シェイク",
+     "ノア カフェ"
+    ]
+   },
+   "en": {
+    "summary": "Noah drinks blended chicken even at cafes, to Eunho and Bamby’s horror, and swears milk, honey, and blueberries make it delicious",
+    "keywords": [
+     "chicken shake",
+     "cafe"
+    ],
+    "queries": [
+     "Noah chicken shake",
+     "Noah cafe"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞連在咖啡廳都喝打碎的雞肉，把銀虎和斑比嚇壞，他強調加牛奶、蜂蜜和藍莓真的很好喝",
+    "keywords": [
+     "雞胸奶昔",
+     "咖啡廳"
+    ],
+    "queries": [
+     "諾亞 雞胸奶昔",
+     "諾亞 咖啡廳"
     ]
    }
   },
   {
    "start": 6692,
-   "ko": "노아·밤비·은호가 갈아 먹는 닭은 반드시 삶은 닭이라고 정정한다",
+   "ko": "닭 쉐이크에 경악하는 댓글을 좋아서 난리 난 거라고 우기던 노아가 생닭 말고 꼭 삶은 닭을 갈아야 한다고 정정한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、ミキサーにかける鶏は必ずゆで鶏と訂正",
+    "summary": "鶏肉シェイクに絶句するコメントを喜んでいるのだと言い張ったノアが、生ではなく必ずゆでた鶏を使うようにと訂正する",
     "keywords": [
      "ゆで鶏",
      "訂正"
@@ -1597,7 +2328,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho clarify any chicken used in the blender must be boiled chicken",
+    "summary": "Noah insists the horrified comments about his chicken shake are excitement, then clarifies that it must be boiled chicken, never raw",
     "keywords": [
      "blender",
      "boiled chicken"
@@ -1608,7 +2339,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎更正拿來打成汁的雞肉一定是水煮雞肉",
+    "summary": "諾亞硬說留言對雞肉奶昔的驚嚇是開心，接著更正一定要用煮熟的雞，不能用生雞",
     "keywords": [
      "打成汁",
      "水煮雞肉"

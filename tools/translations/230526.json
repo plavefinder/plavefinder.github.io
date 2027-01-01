@@ -40,6 +40,43 @@
    }
   },
   {
+   "start": 286,
+   "ko": "전날 예준과 노아의 방송을 본 밤비와 하민이 우리 앞에서는 안무가 좋다고 하더니 방송에서 상처되는 말을 했다며 서운해한다",
+   "ja": {
+    "summary": "前日のイェジュンとノアの配信を見たバンビとハミンが、自分たちの前では振付がいいと言ったのに配信で傷つくことを言ったとすねる",
+    "keywords": [
+     "振付",
+     "すねる"
+    ],
+    "queries": [
+     "バンビ 振付",
+     "バンビ すねる"
+    ]
+   },
+   "en": {
+    "summary": "After watching Yejun and Noah’s stream, Bamby and Hamin sulk that the two praised the choreography to their faces but were hurtful on air",
+    "keywords": [
+     "choreography",
+     "hurt feelings"
+    ],
+    "queries": [
+     "Bamby choreography",
+     "Bamby hurt feelings"
+    ]
+   },
+   "tw": {
+    "summary": "看了前一天藝俊和諾亞的直播，斑比和河玟委屈說他們當面稱讚編舞，直播時卻說了傷人的話",
+    "keywords": [
+     "編舞",
+     "委屈"
+    ],
+    "queries": [
+     "斑比 編舞",
+     "斑比 委屈"
+    ]
+   }
+  },
+  {
    "start": 369,
    "ko": "밤비와 하민이 안무를 일주일 만에 짜고 촬영 당일까지 수정했다고 밝힌다",
    "ja": {
@@ -76,6 +113,43 @@
     "queries": [
      "斑比 一週 拍攝當天",
      "斑比 一週"
+    ]
+   }
+  },
+  {
+   "start": 427,
+   "ko": "밤비가 음악중심에 나온다고 덜컥 말해 버리자 하민이 빌드업이라는 게 있지 않냐며 처음부터 다시 하자고 한다",
+   "ja": {
+    "summary": "バンビが音楽番組『ショー！音楽中心』に出るとうっかり言ってしまい、ハミンが前置きってものがあるでしょうとやり直しを求める",
+    "keywords": [
+     "音楽番組",
+     "ネタバレ"
+    ],
+    "queries": [
+     "バンビ 音楽番組",
+     "バンビ ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby blurts out that they’ll be on “Show! Music Core,” and Hamin, robbed of his big buildup, asks to start over",
+    "keywords": [
+     "Music Core",
+     "spoiler"
+    ],
+    "queries": [
+     "Bamby Music Core",
+     "Bamby spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "斑比不小心直接說出要上《Show! 音樂中心》，河玟說總該鋪陳一下吧，要求重來",
+    "keywords": [
+     "音樂中心",
+     "爆雷"
+    ],
+    "queries": [
+     "斑比 音樂中心",
+     "斑比 爆雷"
     ]
    }
   },
@@ -201,121 +275,112 @@
   },
   {
    "start": 721,
-   "ko": "밤비와 하민이 합숙할 때 옆에 없는 것처럼 각자 할 일만 했다며 서운해한다",
+   "ko": "합숙을 마친 하민이 밤비는 맛있는 걸 해 달라고 하면 배달이 짱이라며 핸드폰만 본다며 내가 여자라면 결혼은 안 하겠다고 한다",
    "ja": {
-    "summary": "バンビとハミン、合宿で相手がいないかのように各自の作業をしていて寂しかったと話す",
+    "summary": "合宿を終えたハミンが、バンビはおいしい物を頼んでもデリバリー最高とスマホを見るだけだから、自分が女なら結婚しないと言う",
     "keywords": [
-     "各自の作業",
-     "寂しかった",
-     "合宿"
+     "合宿",
+     "デリバリー"
     ],
     "queries": [
-     "バンビ 各自の作業 寂しかった",
-     "バンビ 各自の作業"
+     "ハミン 合宿",
+     "ハミン デリバリー"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin felt neglected during their stay together as everyone did their own thing",
+    "summary": "After their stay together, Hamin reports that Bamby answers requests for home cooking with delivery apps, so he’d never marry him",
     "keywords": [
-     "neglected",
-     "did their own thing",
-     "group stay"
+     "living together",
+     "delivery food"
     ],
     "queries": [
-     "Bamby neglected did their own thing",
-     "Bamby neglected"
+     "Hamin living together",
+     "Hamin delivery food"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟說集訓時大家各做各的彷彿對方不存在，感到失落",
+    "summary": "合宿後河玟說，叫斑比煮好吃的他只會滑手機說外送最棒，如果自己是女生絕不嫁給他",
     "keywords": [
-     "各做各的",
-     "失落",
-     "合宿"
+     "合宿",
+     "外送"
     ],
     "queries": [
-     "斑比 各做各的 失落",
-     "斑比 各做各的"
+     "河玟 合宿",
+     "河玟 外送"
     ]
    }
   },
   {
    "start": 799,
-   "ko": "밤비와 하민이 스테이크는 기다림과 정성이 필요한 음식이라고 설명한다",
+   "ko": "스테이크에는 기다림과 정성, 교감이 필요하다는 밤비의 철학에 하민이 형은 어린이 세트 함박스테이크가 어울린다고 한다",
    "ja": {
-    "summary": "バンビとハミン、ステーキは時間と手間が必要と解説",
+    "summary": "ステーキには待つことと真心と交流が必要だと語るバンビに、ハミンがお子様ランチのハンバーグが似合うと言う",
     "keywords": [
      "ステーキ",
-     "手間",
-     "合宿"
+     "お子様ランチ"
     ],
     "queries": [
-     "バンビ ステーキ 手間",
-     "バンビ ステーキ"
+     "バンビ ステーキ",
+     "バンビ お子様ランチ"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin explain steak requires patience and care",
+    "summary": "Bamby says steak takes patience, devotion and a certain bond, and Hamin says he seems more like the kids’ meal hamburger steak type",
     "keywords": [
      "steak",
-     "care",
-     "group stay"
+     "kids’ meal"
     ],
     "queries": [
-     "Bamby steak care",
-     "Bamby steak"
+     "Bamby steak",
+     "Bamby kids’ meal"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟解釋牛排需要等待與用心",
+    "summary": "斑比說煎牛排需要等待、用心和交流，河玟卻說他比較適合兒童餐的漢堡排",
     "keywords": [
      "牛排",
-     "用心",
-     "合宿"
+     "兒童餐"
     ],
     "queries": [
-     "斑比 牛排 用心",
-     "斑比 牛排"
+     "斑比 牛排",
+     "斑比 兒童餐"
     ]
    }
   },
   {
    "start": 935,
-   "ko": "밤비와 하민이 온탕에서 첨벙거리는 소리를 따라 보니 냉탕이 수영장이 됐다고 한다",
+   "ko": "온탕에 있던 하민이 첨벙거리는 소리에 돌아보니 밤비가 냉탕에서 개헤엄을 치고 있었고 때밀이 아저씨가 째려봤다고 한다",
    "ja": {
-    "summary": "バンビとハミン、温かい湯から水音をたどると水風呂がプールになっていたと話す",
+    "summary": "温かい湯にいたハミンが水音に振り返ると、バンビが水風呂で犬かきをしていて、垢すりのおじさんににらまれたと言う",
     "keywords": [
-     "水風呂",
-     "プール",
-     "合宿"
+     "銭湯",
+     "犬かき"
     ],
     "queries": [
-     "バンビ 水風呂 プール",
-     "バンビ 水風呂"
+     "ハミン 銭湯",
+     "ハミン 犬かき"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin followed splashing from the hot bath to find the cold bath had become a swimming pool",
+    "summary": "Hamin was soaking in the hot bath when he heard splashing: Bamby was dog-paddling in the cold pool while the scrub attendant glared",
     "keywords": [
-     "cold bath",
-     "swimming pool",
-     "group stay"
+     "bathhouse",
+     "dog paddle"
     ],
     "queries": [
-     "Bamby cold bath swimming pool",
-     "Bamby cold bath"
+     "Hamin bathhouse",
+     "Hamin dog paddle"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟從熱水池循著水聲看，發現冷水池變成了游泳池",
+    "summary": "泡熱池的河玟聽到水聲回頭，發現斑比在冷水池狗爬式游泳，還被搓澡大叔瞪",
     "keywords": [
-     "冷水池",
-     "游泳池",
-     "合宿"
+     "澡堂",
+     "狗爬式"
     ],
     "queries": [
-     "斑比 冷水池 游泳池",
-     "斑比 冷水池"
+     "河玟 澡堂",
+     "河玟 狗爬式"
     ]
    }
   },
@@ -390,6 +455,43 @@
     "queries": [
      "河玟 側移 別的動作",
      "河玟 側移"
+    ]
+   }
+  },
+  {
+   "start": 1158,
+   "ko": "밤비가 왜요 왜요 왜 안무의 옆걸음은 갯벌의 맛조개처럼 움직이면 된다고 설명하자 하민이 게를 말하는 거 아니냐고 한다",
+   "ja": {
+    "summary": "バンビが「Why?」の横歩きは干潟のマテ貝みたいに動けばいいと説明し、ハミンがカニのことではと聞く",
+    "keywords": [
+     "振付解説",
+     "マテ貝"
+    ],
+    "queries": [
+     "バンビ 振付解説",
+     "バンビ マテ貝"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says the sidestep in “Why?” should move like a razor clam on a mudflat, and Hamin asks if he doesn’t mean a crab",
+    "keywords": [
+     "dance lesson",
+     "razor clam"
+    ],
+    "queries": [
+     "Bamby dance lesson",
+     "Bamby razor clam"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說〈Why?〉的橫向移動要像泥灘上的竹蟶，河玟問他是不是想講螃蟹",
+    "keywords": [
+     "舞蹈教學",
+     "竹蟶"
+    ],
+    "queries": [
+     "斑比 舞蹈教學",
+     "斑比 竹蟶"
     ]
    }
   },
@@ -546,6 +648,43 @@
    }
   },
   {
+   "start": 1763,
+   "ko": "둘이 하는 챌린지 동작을 같이 할 친구가 없다는 댓글에 밤비가 혼자 박수를 치면 된다며 오히려 그게 더 멋있다고 한다",
+   "ja": {
+    "summary": "2人でやる振付を一緒にする友達がいないというコメントに、バンビが一人で手をたたけばいい、むしろその方がかっこいいと言う",
+    "keywords": [
+     "チャレンジ",
+     "一人で拍手"
+    ],
+    "queries": [
+     "バンビ チャレンジ",
+     "バンビ 一人で拍手"
+    ]
+   },
+   "en": {
+    "summary": "A fan has no friend to do the partner move with, and Bamby says to just clap alone, since it actually looks cooler",
+    "keywords": [
+     "challenge",
+     "clapping alone"
+    ],
+    "queries": [
+     "Bamby challenge",
+     "Bamby clapping alone"
+    ]
+   },
+   "tw": {
+    "summary": "有人留言說沒有朋友能一起跳雙人動作，斑比說自己拍手就好，反而更帥",
+    "keywords": [
+     "挑戰",
+     "自己拍手"
+    ],
+    "queries": [
+     "斑比 挑戰",
+     "斑比 自己拍手"
+    ]
+   }
+  },
+  {
    "start": 1840,
    "ko": "밤비와 하민이 대형을 제대로 잡고 다시 맞춰 보기로 한다",
    "ja": {
@@ -657,6 +796,43 @@
     "queries": [
      "斑比 兩倍速 舞蹈挑戰",
      "斑比 兩倍速"
+    ]
+   }
+  },
+  {
+   "start": 2257,
+   "ko": "1.5배속 안무에 성공한 밤비와 하민이 은호나 예준이었으면 너 정말에서 가만히 서 있다 끝났을 거라고 놀린다",
+   "ja": {
+    "summary": "1.5倍速の振付に成功したバンビとハミンが、ウノやイェジュンなら最初の一言で立ち尽くして終わるとからかう",
+    "keywords": [
+     "倍速ダンス",
+     "からかい"
+    ],
+    "queries": [
+     "ハミン 倍速ダンス",
+     "ハミン からかい"
+    ]
+   },
+   "en": {
+    "summary": "After nailing the dance at 1.5x speed, Bamby and Hamin joke that Eunho or Yejun would’ve just stood there from the first line",
+    "keywords": [
+     "sped-up dance",
+     "teasing"
+    ],
+    "queries": [
+     "Hamin sped-up dance",
+     "Hamin teasing"
+    ]
+   },
+   "tw": {
+    "summary": "跳完1.5倍速的斑比和河玟笑說，如果是銀虎或藝俊，大概從第一句就站著不動到結束",
+    "keywords": [
+     "倍速舞蹈",
+     "取笑"
+    ],
+    "queries": [
+     "河玟 倍速舞蹈",
+     "河玟 取笑"
     ]
    }
   },
@@ -773,38 +949,38 @@
   },
   {
    "start": 2643,
-   "ko": "밤비와 하민이 너무 어려워서 포기하겠다는 말에 직접 알려 주겠다며 붙잡는다",
+   "ko": "하민이 세븐틴의 손오공 안무를 배워 보자고 하자 밤비가 너무 어렵다며 포기를 선언하고 하민이 알려 주겠다며 붙잡는다",
    "ja": {
-    "summary": "バンビとハミン、難しすぎて諦める人に直接指導すると引き止める",
+    "summary": "ハミンがSEVENTEENの「Super」の振付を覚えようと言うと、バンビが難しすぎると諦め、ハミンが教えるからと引き留める",
     "keywords": [
-     "直接指導",
-     "引き止める"
+     "SEVENTEEN",
+     "Super"
     ],
     "queries": [
-     "バンビ 直接指導 引き止める",
-     "バンビ 直接指導"
+     "バンビ SEVENTEEN",
+     "バンビ Super"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin urge people not to give up and offer to teach directly",
+    "summary": "Hamin wants to learn SEVENTEEN’s “Super,” Bamby declares it too hard and gives up, and Hamin promises to teach him",
     "keywords": [
-     "not to give up",
-     "teach directly"
+     "SEVENTEEN",
+     "Super"
     ],
     "queries": [
-     "Bamby not to give up teach directly",
-     "Bamby not to give up"
+     "Bamby SEVENTEEN",
+     "Bamby Super"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟對覺得太難想放棄的人喊別放棄，說會親自教",
+    "summary": "河玟提議學SEVENTEEN〈Super〉的舞，斑比喊太難要放棄，河玟說會教他把他留住",
     "keywords": [
-     "別放棄",
-     "親自教"
+     "SEVENTEEN",
+     "Super"
     ],
     "queries": [
-     "斑比 別放棄 親自教",
-     "斑比 別放棄"
+     "斑比 SEVENTEEN",
+     "斑比 Super"
     ]
    }
   },
@@ -924,6 +1100,43 @@
    }
   },
   {
+   "start": 3192,
+   "ko": "예준이 팬카페에 차암나라고 올렸다는 소식에 하민이 좋은 뜻이라며 칭찬받은 걸로 친다",
+   "ja": {
+    "summary": "イェジュンがファンカフェに「まったくもう」と書いたと聞き、ハミンがいい意味だと言って褒められたことにする",
+    "keywords": [
+     "イェジュン",
+     "ファンカフェ"
+    ],
+    "queries": [
+     "ハミン イェジュン",
+     "ハミン ファンカフェ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun posts an exasperated “Oh, come on” on the fan cafe, and Hamin decides to take it as a compliment",
+    "keywords": [
+     "Yejun",
+     "fan cafe"
+    ],
+    "queries": [
+     "Hamin Yejun",
+     "Hamin fan cafe"
+    ]
+   },
+   "tw": {
+    "summary": "聽說藝俊在粉絲咖啡館發了「真是的～」，河玟硬說是好話，當作被稱讚",
+    "keywords": [
+     "藝俊",
+     "粉絲咖啡館"
+    ],
+    "queries": [
+     "河玟 藝俊",
+     "河玟 粉絲咖啡館"
+    ]
+   }
+  },
+  {
    "start": 3308,
    "ko": "밤비와 하민이 프리스타일로 트월킹을 해 달라는 요청을 읽는다",
    "ja": {
@@ -957,6 +1170,43 @@
     "queries": [
      "斑比 自由發揮 電臀舞",
      "斑比 自由發揮"
+    ]
+   }
+  },
+  {
+   "start": 3348,
+   "ko": "예준이 챌린지를 잘 춘 비결은 유치원 재롱잔치처럼 하민이 카메라 옆에서 크게 춰 주는 걸 흰자로 보고 따라 한 거라고 폭로한다",
+   "ja": {
+    "summary": "イェジュンがチャレンジを上手に踊れたのは、幼稚園の発表会のようにハミンが横で踊るのを白目で見ていたからだと暴露する",
+    "keywords": [
+     "イェジュン",
+     "チャレンジ裏話"
+    ],
+    "queries": [
+     "ハミン イェジュン",
+     "ハミン チャレンジ裏話"
+    ]
+   },
+   "en": {
+    "summary": "The secret behind Yejun’s challenge video: like a kindergarten recital, Hamin danced beside the camera while Yejun followed out of the corner of his eye",
+    "keywords": [
+     "Yejun",
+     "challenge secret"
+    ],
+    "queries": [
+     "Hamin Yejun",
+     "Hamin challenge secret"
+    ]
+   },
+   "tw": {
+    "summary": "揭開藝俊挑戰影片跳得好的祕密：像幼稚園成果發表會，河玟在鏡頭旁大動作示範，藝俊用眼角餘光跟著跳",
+    "keywords": [
+     "藝俊",
+     "挑戰幕後"
+    ],
+    "queries": [
+     "河玟 藝俊",
+     "河玟 挑戰幕後"
     ]
    }
   },
@@ -1037,6 +1287,43 @@
     "queries": [
      "斑比 太賣力 畫面卡頓",
      "斑比 太賣力"
+    ]
+   }
+  },
+  {
+   "start": 3634,
+   "ko": "밤비와 하민이 공개 안 된 왜요 왜요 왜 안무를 하민 파트까지 조금씩 보여 주다가 예준이 소리 지르고 울고 있다며 즐거워한다",
+   "ja": {
+    "summary": "バンビとハミンが未公開の「Why?」の振付をハミンのパートまで少しずつ見せ、イェジュンが叫んで泣いていると喜ぶ",
+    "keywords": [
+     "ネタバレ",
+     "振付"
+    ],
+    "queries": [
+     "ハミン ネタバレ",
+     "ハミン 振付"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin keep revealing bits of the unreleased “Why?” choreography and gleefully picture Yejun screaming and crying",
+    "keywords": [
+     "spoiler",
+     "choreography"
+    ],
+    "queries": [
+     "Hamin spoiler",
+     "Hamin choreography"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和河玟一點一點跳出還沒公開的〈Why?〉編舞，還開心地說藝俊現在一定在尖叫大哭",
+    "keywords": [
+     "爆雷",
+     "編舞"
+    ],
+    "queries": [
+     "河玟 爆雷",
+     "河玟 編舞"
     ]
    }
   },
@@ -1161,6 +1448,43 @@
    }
   },
   {
+   "start": 4174,
+   "ko": "밤비가 삐처리가 왜 힙한지 해외 공연까지 들며 끝없이 설명하자 하민이 혹시 박찬호에 빗대 밤찬호 씨 아니냐며 투머치 토커로 만든다",
+   "ja": {
+    "summary": "ピー音がなぜヒップなのかバンビが海外公演まで挙げて延々と説明し、ハミンが話の長い元野球選手パク・チャンホになぞらえてからかう",
+    "keywords": [
+     "ピー音",
+     "話が長い"
+    ],
+    "queries": [
+     "バンビ ピー音",
+     "バンビ 話が長い"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains at endless length why bleeps are hip, and Hamin compares him to famously talkative baseball legend Park Chan-ho",
+    "keywords": [
+     "bleep",
+     "too much talk"
+    ],
+    "queries": [
+     "Bamby bleep",
+     "Bamby too much talk"
+    ]
+   },
+   "tw": {
+    "summary": "斑比滔滔不絕解釋消音為什麼很嘻哈，河玟把他比作出名話多的棒球傳奇朴贊浩",
+    "keywords": [
+     "消音",
+     "話太多"
+    ],
+    "queries": [
+     "斑比 消音",
+     "斑比 話太多"
+    ]
+   }
+  },
+  {
    "start": 4277,
    "ko": "밤비와 하민이 각자의 파트를 직접 불러 달라는 요청을 받는다",
    "ja": {
@@ -1202,118 +1526,149 @@
   },
   {
    "start": 4514,
-   "ko": "밤비와 하민이 힘을 빼고 툭툭 뱉는 창법을 소개한다",
+   "ko": "하민이 노아에게 보컬 원 포인트 레슨을 받고 힘을 빼고 툭툭 뱉는 노아의 색깔을 살짝 입혔다고 한다",
    "ja": {
-    "summary": "バンビとハミン、力を抜いて軽く吐き出す歌い方を紹介",
+    "summary": "ハミンが、ノアのボーカル・ワンポイントレッスンで力を抜いて吐き出すように歌うコツを学び、ノアの色を少しまとったと言う",
     "keywords": [
-     "力を抜いて",
-     "軽く吐き出す",
-     "レコーディング"
+     "ノア",
+     "ボーカルレッスン"
     ],
     "queries": [
-     "バンビ 力を抜いて 軽く吐き出す",
-     "バンビ 力を抜いて"
+     "ハミン ノア",
+     "ハミン ボーカルレッスン"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin show a relaxed clipped delivery",
+    "summary": "Hamin says a quick vocal lesson from Noah taught him to relax and toss the words out, lending him a touch of Noah’s color",
     "keywords": [
-     "relaxed",
-     "clipped delivery",
-     "vocal recording"
+     "Noah",
+     "vocal lesson"
     ],
     "queries": [
-     "Bamby relaxed clipped delivery",
-     "Bamby relaxed"
+     "Hamin Noah",
+     "Hamin vocal lesson"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟介紹放鬆且輕輕吐字的唱法",
+    "summary": "河玟說諾亞幫他上了歌唱重點課，學會放鬆隨性地唱，帶上了一點諾亞的色彩",
     "keywords": [
-     "放鬆",
-     "輕輕吐字",
-     "錄音"
+     "諾亞",
+     "歌唱課"
     ],
     "queries": [
-     "斑比 放鬆 輕輕吐字",
-     "斑比 放鬆"
+     "河玟 諾亞",
+     "河玟 歌唱課"
     ]
    }
   },
   {
    "start": 4583,
-   "ko": "밤비와 하민이 트위터 검색어도 1위냐고 묻는다",
+   "ko": "밤비의 첫 커버곡 사건의 지평선이 올라가자마자 트위터 검색어에도 올랐다는 이야기에 밤비가 커버를 더 많이 해야겠다고 한다",
    "ja": {
-    "summary": "バンビとハミン、Twitter検索ワードも1位か尋ねる",
+    "summary": "バンビの初カバー曲「Event Horizon」が公開直後にTwitterのトレンドにも入ったと聞き、もっとカバーしないとと言う",
     "keywords": [
-     "Twitter",
-     "カムバック活動"
+     "Event Horizon",
+     "カバー曲"
     ],
     "queries": [
-     "バンビ Twitter Why?",
-     "バンビ Twitter カムバック配信"
+     "バンビ Event Horizon",
+     "バンビ カバー曲"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin ask whether they also rank No. 1 in Twitter search trends",
+    "summary": "Bamby’s first cover, “Event Horizon,” got so much buzz it trended on Twitter, and he says he’ll have to do many more",
     "keywords": [
-     "No. 1",
-     "Twitter search trends",
-     "comeback activities"
+     "Event Horizon",
+     "cover song"
     ],
     "queries": [
-     "Bamby No. 1 Twitter search trends",
-     "Bamby No. 1"
+     "Bamby Event Horizon",
+     "Bamby cover song"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟詢問Twitter搜尋詞是否也是第一名",
+    "summary": "斑比首支翻唱曲〈事件視界〉一上傳就登上Twitter熱搜，他說以後要多唱翻唱",
     "keywords": [
-     "Twitter",
-     "第一名",
-     "回歸活動"
+     "事件視界",
+     "翻唱曲"
     ],
     "queries": [
-     "斑比 Twitter 第一名",
-     "斑比 Twitter"
+     "斑比 事件視界",
+     "斑比 翻唱曲"
+    ]
+   }
+  },
+  {
+   "start": 4630,
+   "ko": "밤비의 사건의 지평선 녹음 현장에 하민도 있었지만 옆에서 계속 잤다고 털어놓는다",
+   "ja": {
+    "summary": "バンビの「Event Horizon」の録音現場にハミンもいたが、横でずっと寝ていたと打ち明ける",
+    "keywords": [
+     "録音裏話",
+     "居眠り"
+    ],
+    "queries": [
+     "ハミン 録音裏話",
+     "ハミン 居眠り"
+    ]
+   },
+   "en": {
+    "summary": "Hamin was there for Bamby’s “Event Horizon” recording, but confesses he slept through the whole thing right beside them",
+    "keywords": [
+     "recording story",
+     "sleeping"
+    ],
+    "queries": [
+     "Hamin recording story",
+     "Hamin sleeping"
+    ]
+   },
+   "tw": {
+    "summary": "斑比錄〈事件視界〉時河玟也在現場，但坦承自己在旁邊一直睡",
+    "keywords": [
+     "錄音幕後",
+     "睡著"
+    ],
+    "queries": [
+     "河玟 錄音幕後",
+     "河玟 睡著"
     ]
    }
   },
   {
    "start": 4698,
-   "ko": "밤비와 하민이 곡의 분위기에 맞게 밝은 낮에 공개해야 한다고 생각했다고 한다",
+   "ko": "사건의 지평선 커버를 밤비는 밝은 낮에 올리려 했지만 자다 깨서 들은 하민이 무조건 새벽 감성이라고 해 새벽에 바로 올렸다고 한다",
    "ja": {
-    "summary": "バンビとハミン、曲の雰囲気に合う明るい昼に公開すべきと思ったと話す",
+    "summary": "「Event Horizon」のカバーをバンビは明るい昼に公開するつもりだったが、寝起きに聴いたハミンが絶対に夜明けの感性だと言い、そのまま未明に上げたと言う",
     "keywords": [
-     "明るい昼",
-     "カムバック活動"
+     "Event Horizon",
+     "夜明けの感性"
     ],
     "queries": [
-     "バンビ 明るい昼 Why?",
-     "バンビ 明るい昼 カムバック配信"
+     "バンビ Event Horizon",
+     "バンビ 夜明けの感性"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin thought the song should release in bright daylight to fit its mood",
+    "summary": "Bamby meant to post his “Event Horizon” cover in bright daylight, but Hamin, just awake, insisted on predawn mood, so up it went",
     "keywords": [
-     "release",
-     "bright daylight",
-     "comeback activities"
+     "Event Horizon",
+     "predawn mood"
     ],
     "queries": [
-     "Bamby release bright daylight",
-     "Bamby release"
+     "Bamby Event Horizon",
+     "Bamby predawn mood"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟說配合曲風應該在明亮的白天公開",
+    "summary": "斑比原本想在明亮的白天上傳〈事件視界〉翻唱，剛睡醒的河玟堅持要凌晨感性，於是當場上傳",
     "keywords": [
-     "明亮的白天",
-     "回歸活動"
+     "事件視界",
+     "凌晨感性"
     ],
     "queries": [
-     "斑比 明亮的白天 Why?",
-     "斑比 明亮的白天 回歸直播"
+     "斑比 事件視界",
+     "斑比 凌晨感性"
     ]
    }
   },
@@ -1398,6 +1753,43 @@
    }
   },
   {
+   "start": 4930,
+   "ko": "하민이 가만히 있는데도 오르막길은 너무 아쉬웠다며 들어 봐, 오해하지 마를 반복하는 노아를 흉내 낸다",
+   "ja": {
+    "summary": "ハミンが、黙って聞いているのに「上り坂」は惜しかったと「聞いて、誤解しないで」を繰り返すノアをまねる",
+    "keywords": [
+     "ノア",
+     "物まね"
+    ],
+    "queries": [
+     "ハミン ノア",
+     "ハミン 物まね"
+    ]
+   },
+   "en": {
+    "summary": "Hamin imitates Noah critiquing his “Uphill Road” cover, repeating “Listen, don’t get me wrong” though he’s just sitting there quietly",
+    "keywords": [
+     "Noah",
+     "impression"
+    ],
+    "queries": [
+     "Hamin Noah",
+     "Hamin impression"
+    ]
+   },
+   "tw": {
+    "summary": "河玟模仿諾亞講評〈上坡路〉翻唱的樣子，明明自己沒說話，他卻一直重複「你聽我說、別誤會」",
+    "keywords": [
+     "諾亞",
+     "模仿"
+    ],
+    "queries": [
+     "河玟 諾亞",
+     "河玟 模仿"
+    ]
+   }
+  },
+  {
    "start": 5069,
    "ko": "밤비와 하민이 캡처 타임을 하자고 제안한다",
    "ja": {
@@ -1432,6 +1824,43 @@
     "queries": [
      "斑比 截圖時間 合照",
      "斑比 截圖時間"
+    ]
+   }
+  },
+  {
+   "start": 5161,
+   "ko": "캡처 타임 구도가 바퀴벌레 시점이냐는 댓글에 하민이 바퀴벌레를 좋아하냐고 묻자 밤비가 그냥 그렇다고 답한다",
+   "ja": {
+    "summary": "キャプチャータイムの構図がゴキブリ目線かと言われ、ハミンがゴキブリは好きかと聞くと、バンビが別に普通だと答える",
+    "keywords": [
+     "キャプチャータイム",
+     "ゴキブリ"
+    ],
+    "queries": [
+     "バンビ キャプチャータイム",
+     "バンビ ゴキブリ"
+    ]
+   },
+   "en": {
+    "summary": "Told the capture-time angle is a cockroach’s view, Hamin asks if Bamby likes cockroaches, and Bamby says they’re just okay",
+    "keywords": [
+     "capture time",
+     "cockroach"
+    ],
+    "queries": [
+     "Bamby capture time",
+     "Bamby cockroach"
+    ]
+   },
+   "tw": {
+    "summary": "有人說截圖時間的角度像蟑螂視角，河玟問斑比喜歡蟑螂嗎，斑比回答還好",
+    "keywords": [
+     "截圖時間",
+     "蟑螂"
+    ],
+    "queries": [
+     "斑比 截圖時間",
+     "斑比 蟑螂"
     ]
    }
   },
@@ -1552,6 +1981,43 @@
     "queries": [
      "斑比 休息時間 練舞結束",
      "斑比 休息時間"
+    ]
+   }
+  },
+  {
+   "start": 5472,
+   "ko": "오늘 처음 보는 분이 있냐고 물었더니 댓글이 쏟아지자 노아입니다, 윌리엄입니다 하며 인사하다 거짓말쟁이들이라고 한다",
+   "ja": {
+    "summary": "今日初めての人はいるかと聞くとコメントが殺到し、「ノアです」「ウィリアムです」と挨拶してから嘘つきたちだと笑う",
+    "keywords": [
+     "初見さん",
+     "嘘つき"
+    ],
+    "queries": [
+     "バンビ 初見さん",
+     "バンビ 嘘つき"
+    ]
+   },
+   "en": {
+    "summary": "They ask if anyone’s watching for the first time, get flooded with “me,” introduce themselves as Noah and William, then call fans liars",
+    "keywords": [
+     "first-timers",
+     "liars"
+    ],
+    "queries": [
+     "Bamby first-timers",
+     "Bamby liars"
+    ]
+   },
+   "tw": {
+    "summary": "問今天有沒有第一次看的人，留言湧入，兩人便自稱諾亞和William打招呼，最後笑大家是騙子",
+    "keywords": [
+     "新觀眾",
+     "騙子"
+    ],
+    "queries": [
+     "斑比 新觀眾",
+     "斑比 騙子"
     ]
    }
   },

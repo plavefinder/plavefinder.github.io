@@ -126,171 +126,261 @@
    }
   },
   {
-   "start": 648,
-   "ko": "은호가 밤비가 안무 영상에 반응했던 일을 다시 꺼낸다",
+   "start": 606,
+   "ko": "릴레이 댄스에서 원래 하민을 밀던 밤비가 마지막 촬영에서 갑자기 은호를 밀었고 은호는 밀린 줄도 몰랐다고 한다",
    "ja": {
-    "summary": "ウノ、バンビが振付映像に見せたリアクションを蒸し返す",
+    "summary": "リレーダンスで本来ハミンを押していたバンビが、最後の撮影で急にウノを押したが、ウノは押されたことにも気づかなかったと言う",
     "keywords": [
-     "振付映像",
-     "ダンスと歌",
-     "カバー曲"
+     "リレーダンス",
+     "裏話"
     ],
     "queries": [
-     "ウノ 振付映像 ダンスと歌",
-     "ウノ 振付映像 カバー曲"
+     "ウノ リレーダンス",
+     "ウノ 裏話"
     ]
    },
    "en": {
-    "summary": "Eunho brings up Bamby’s response to the choreography video",
+    "summary": "In the relay dance takes Bamby kept pushing Hamin, then switched to Eunho for the final one, and Eunho never even noticed",
     "keywords": [
-     "response",
-     "choreography video",
-     "dance and vocals",
-     "cover performance"
+     "relay dance",
+     "behind the scenes"
     ],
     "queries": [
-     "Eunho response choreography video",
-     "Eunho response dance and vocals"
+     "Eunho relay dance",
+     "Eunho behind the scenes"
     ]
    },
    "tw": {
-    "summary": "銀虎再次提起斑比看編舞影片時的反應",
+    "summary": "接力舞裡斑比原本都推河玟，最後一次拍攝突然改推銀虎，銀虎卻完全沒發現",
     "keywords": [
-     "編舞影片",
-     "舞蹈與歌唱",
-     "翻唱表演"
+     "接力舞",
+     "幕後"
     ],
     "queries": [
-     "銀虎 編舞影片 舞蹈與歌唱",
-     "銀虎 編舞影片 翻唱表演"
+     "銀虎 接力舞",
+     "銀虎 幕後"
+    ]
+   }
+  },
+  {
+   "start": 648,
+   "ko": "밤비가 안무 영상에서 은호의 약속 동작을 놀린 걸 파스타를 먹다 들은 은호가 정정당당하게 스파링을 하자고 한다",
+   "ja": {
+    "summary": "振付動画でウノの「約束」ポーズをバンビがからかうのをパスタ中に聞いたウノが、正々堂々スパーリングをしようと言う",
+    "keywords": [
+     "約束ポーズ",
+     "スパーリング"
+    ],
+    "queries": [
+     "ウノ 約束ポーズ",
+     "ウノ スパーリング"
+    ]
+   },
+   "en": {
+    "summary": "Eunho was eating pasta when he heard Bamby mock his “promise” move in the choreography video, and now he wants a fair sparring match",
+    "keywords": [
+     "promise move",
+     "sparring"
+    ],
+    "queries": [
+     "Eunho promise move",
+     "Eunho sparring"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎吃義大利麵時聽到斑比取笑他編舞影片的「約定」動作，提議光明正大打一場",
+    "keywords": [
+     "約定動作",
+     "對打"
+    ],
+    "queries": [
+     "銀虎 約定動作",
+     "銀虎 對打"
+    ]
+   }
+  },
+  {
+   "start": 761,
+   "ko": "은호가 도은호 인사처럼 하민도 도하민으로 성을 바꾸면 완벽하다며 다음에 계약서를 가져오겠다고 한다",
+   "ja": {
+    "summary": "ウノが、ハミンも苗字を変えて「ド・ハミン」にすれば完璧だと言い、今度契約書を持ってくると言う",
+    "keywords": [
+     "ド・ハミン",
+     "契約書"
+    ],
+    "queries": [
+     "ウノ ド・ハミン",
+     "ウノ 契約書"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Hamin should take his surname and become Do Hamin, and promises to bring the contract next time",
+    "keywords": [
+     "Do Hamin",
+     "contract"
+    ],
+    "queries": [
+     "Eunho Do Hamin",
+     "Eunho contract"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說河玟改姓叫「都河玟」就完美了，下次要帶合約來",
+    "keywords": [
+     "都河玟",
+     "合約"
+    ],
+    "queries": [
+     "銀虎 都河玟",
+     "銀虎 合約"
     ]
    }
   },
   {
    "start": 791,
-   "ko": "은호와 하민이 며칠 동안 밤잠을 설친 일을 털어놓는다",
+   "ko": "풀둥이들 볼 생각에 며칠 밤잠을 설쳤다는 은호가 하민이 코를 골아서 못 잤다고도 했다가 농담이라고 한다",
    "ja": {
-    "summary": "ウノとハミン、数日間夜に眠れなかったことを明かす",
+    "summary": "ファンに会えると思うと何日も眠れなかったと言うウノが、ハミンのいびきのせいでもあると言ってから冗談だと言う",
     "keywords": [
-     "夜",
-     "眠れなかった",
-     "ダンスと歌",
-     "カバー曲"
+     "寝不足",
+     "いびき"
     ],
     "queries": [
-     "ウノ 夜 眠れなかった",
-     "ウノ 夜 ダンスと歌"
+     "ウノ 寝不足",
+     "ウノ いびき"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin reveal they had sleepless nights for several days",
+    "summary": "Eunho says he lost sleep for days thinking about seeing the fans, blames Hamin’s snoring too, then admits he’s joking",
     "keywords": [
-     "sleepless nights",
-     "several days",
-     "dance and vocals",
-     "cover performance"
+     "lost sleep",
+     "snoring"
     ],
     "queries": [
-     "Eunho sleepless nights several days",
-     "Eunho sleepless nights dance and vocals"
+     "Eunho lost sleep",
+     "Eunho snoring"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟透露連續幾天晚上睡不好",
+    "summary": "銀虎說想到要見粉絲就好幾天沒睡好，又說是因為河玟打呼，最後承認是開玩笑",
     "keywords": [
-     "幾天",
-     "晚上睡不好",
-     "舞蹈與歌唱",
-     "翻唱表演"
+     "失眠",
+     "打呼"
     ],
     "queries": [
-     "銀虎 幾天 晚上睡不好",
-     "銀虎 幾天 舞蹈與歌唱"
+     "銀虎 失眠",
+     "銀虎 打呼"
     ]
    }
   },
   {
    "start": 989,
-   "ko": "은호와 하민이 멋지게 시작한 프리스타일이 갑자기 로버가 됐다고 말한다",
+   "ko": "하민이 은호가 프리스타일을 멋지게 시작해 놓고 갑자기 로버를 춰서 짤이 많이 돌아다닌다고 놀린다",
    "ja": {
-    "summary": "ウノとハミン、かっこよく始めたフリースタイルが急にRoverになったと話す",
+    "summary": "ハミンが、ウノがフリースタイルをかっこよく始めたのに急に「Rover」を踊り、ネタ画像が出回っているとからかう",
     "keywords": [
      "フリースタイル",
-     "Rover",
-     "ダンスと歌",
-     "カバー曲"
+     "Rover"
     ],
     "queries": [
-     "ウノ フリースタイル Rover",
-     "ウノ フリースタイル ダンスと歌"
+     "ハミン フリースタイル",
+     "ハミン Rover"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin say their cool freestyle suddenly turned into Rover",
+    "summary": "Hamin teases that Eunho started a freestyle so cool, then suddenly broke into “Rover,” and the memes are everywhere",
     "keywords": [
      "freestyle",
-     "Rover",
-     "dance and vocals",
-     "cover performance"
+     "Rover"
     ],
     "queries": [
-     "Eunho freestyle Rover",
-     "Eunho freestyle dance and vocals"
+     "Hamin freestyle",
+     "Hamin Rover"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟說帥氣的自由舞蹈突然變成Rover",
+    "summary": "河玟笑銀虎即興舞開頭很帥，卻突然跳起〈Rover〉，梗圖到處流傳",
     "keywords": [
-     "自由舞蹈",
-     "Rover",
-     "舞蹈與歌唱",
-     "翻唱表演"
+     "即興舞",
+     "Rover"
     ],
     "queries": [
-     "銀虎 自由舞蹈 Rover",
-     "銀虎 自由舞蹈 舞蹈與歌唱"
+     "河玟 即興舞",
+     "河玟 Rover"
+    ]
+   }
+  },
+  {
+   "start": 1028,
+   "ko": "예준의 로버를 보고 놀랐다는 은호가 자기가 이긴 건데 하민이 예준이 서운할까 봐 말을 못 한 거라고 우긴다",
+   "ja": {
+    "summary": "イェジュンの「Rover」に驚いたと言うウノが、自分が勝ったのにハミンがイェジュンに気を遣って言えなかったのだと言い張る",
+    "keywords": [
+     "Rover",
+     "ダンス対決"
+    ],
+    "queries": [
+     "ウノ Rover",
+     "ウノ ダンス対決"
+    ]
+   },
+   "en": {
+    "summary": "Startled by Yejun’s “Rover,” Eunho insists he was the real winner and Hamin just didn’t want to hurt Yejun’s feelings",
+    "keywords": [
+     "Rover",
+     "dance battle"
+    ],
+    "queries": [
+     "Eunho Rover",
+     "Eunho dance battle"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說被藝俊的〈Rover〉嚇到，還堅稱其實是自己贏，只是河玟怕藝俊難過不敢說",
+    "keywords": [
+     "Rover",
+     "舞蹈對決"
+    ],
+    "queries": [
+     "銀虎 Rover",
+     "銀虎 舞蹈對決"
     ]
    }
   },
   {
    "start": 1164,
-   "ko": "은호가 춤을 객관적으로 평가해 달라고 부탁한다",
+   "ko": "춤램이 됐다는 은호가 연습해 온 엑소의 마마를 추고 하민은 옆에서 노래를 부르며 잘한다고 놀란다",
    "ja": {
-    "summary": "ウノ、ダンスを客観的に評価してほしいと頼む",
+    "summary": "ダンスもできるラッパーになったと言うウノが練習してきたEXOの「MAMA」を踊り、ハミンが横で歌いながら上手だと驚く",
     "keywords": [
-     "客観的",
-     "ダンスと歌",
-     "カバー曲"
+     "EXO",
+     "MAMA"
     ],
     "queries": [
-     "ウノ 客観的 ダンスと歌",
-     "ウノ 客観的 カバー曲"
+     "ウノ EXO",
+     "ウノ MAMA"
     ]
    },
    "en": {
-    "summary": "Eunho asks for an objective dance evaluation",
+    "summary": "Calling himself a dancing rapper now, Eunho performs EXO’s “MAMA” while Hamin sings along, amazed at how good he’s gotten",
     "keywords": [
-     "objective",
-     "dance evaluation",
-     "dance and vocals",
-     "cover performance"
+     "EXO",
+     "MAMA"
     ],
     "queries": [
-     "Eunho objective dance evaluation",
-     "Eunho objective dance and vocals"
+     "Eunho EXO",
+     "Eunho MAMA"
     ]
    },
    "tw": {
-    "summary": "銀虎請大家客觀評價舞技",
+    "summary": "自稱會跳舞的rapper，銀虎表演練過的EXO〈MAMA〉，河玟在旁邊唱歌邊驚訝他跳得好",
     "keywords": [
-     "客觀",
-     "評價舞技",
-     "舞蹈與歌唱",
-     "翻唱表演"
+     "EXO",
+     "MAMA"
     ],
     "queries": [
-     "銀虎 客觀 評價舞技",
-     "銀虎 客觀 舞蹈與歌唱"
+     "銀虎 EXO",
+     "銀虎 MAMA"
     ]
    }
   },
@@ -339,192 +429,260 @@
   },
   {
    "start": 1546,
-   "ko": "은호가 하민에게 자기가 만든 파스타 맛이 어땠는지 묻는다",
+   "ko": "밤비에게 파스타 하나로 요리 잘하는 척한다는 말을 들은 은호가 맛을 묻자 하민이 가게를 차려도 되겠다고 한다",
    "ja": {
-    "summary": "ウノ、ハミンに手作りパスタの味を尋ねる",
+    "summary": "バンビにパスタ一つで料理上手ぶるなと言われたウノが味を聞くと、ハミンが店を出せると答える",
     "keywords": [
      "パスタ",
-     "味",
-     "手料理"
+     "料理"
     ],
     "queries": [
-     "ウノ パスタ 味",
-     "ウノ パスタ 手料理"
+     "ウノ パスタ",
+     "ウノ 料理"
     ]
    },
    "en": {
-    "summary": "Eunho asks Hamin how his homemade pasta tasted",
+    "summary": "After Bamby accused him of posing as a cook over one pasta dish, Eunho asks how it tasted, and Hamin says he could open a restaurant",
     "keywords": [
      "pasta",
-     "tasted",
-     "home cooking"
+     "cooking"
     ],
     "queries": [
-     "Eunho pasta tasted",
-     "Eunho pasta home cooking"
+     "Eunho pasta",
+     "Eunho cooking"
     ]
    },
    "tw": {
-    "summary": "銀虎問河玟自己做的義大利麵味道如何",
+    "summary": "被斑比說只會一道義大利麵就裝會做菜，銀虎問味道如何，河玟說可以開店了",
     "keywords": [
      "義大利麵",
-     "味道",
-     "自己下廚"
+     "料理"
     ],
     "queries": [
-     "銀虎 義大利麵 味道",
-     "銀虎 義大利麵 自己下廚"
+     "銀虎 義大利麵",
+     "銀虎 料理"
     ]
    }
   },
   {
    "start": 1734,
-   "ko": "은호가 자기 파스타는 예의 없는 분이 입에 담기 어려울 만큼 맛있다며 밤비의 놀림을 받아친다",
+   "ko": "은호가 밤비의 말 한마디로 생긴 천 냥 빚이 전화를 끊은 뒤 만 냥으로 올랐다며 밤비는 파스타를 못 먹는다고 한다",
    "ja": {
-    "summary": "ウノ、自分のパスタは礼儀知らずが口にするにはもったいないとバンビに言い返す",
+    "summary": "ウノが、バンビの一言でできた千両の借りが電話の後に一万両に上がったから、バンビはパスタを食べられないと言う",
     "keywords": [
      "パスタ",
-     "礼儀知らず",
-     "手料理"
+     "借り"
     ],
     "queries": [
-     "ウノ パスタ 礼儀知らず",
-     "ウノ パスタ 手料理"
+     "ウノ パスタ",
+     "ウノ 借り"
     ]
    },
    "en": {
-    "summary": "Eunho retorts that his pasta is too delicious for someone so rude",
+    "summary": "Eunho says one remark put Bamby a thousand nyang in debt, it hit ten thousand after the call, and so no pasta for him",
     "keywords": [
      "pasta",
-     "rude",
-     "home cooking"
+     "debt joke"
     ],
     "queries": [
-     "Eunho pasta rude",
-     "Eunho pasta home cooking"
+     "Eunho pasta",
+     "Eunho debt joke"
     ]
    },
    "tw": {
-    "summary": "銀虎回敬斑比，自己的義大利麵美味到沒禮貌的人不配吃",
+    "summary": "銀虎說斑比一句話欠下千兩債，掛電話後漲到萬兩，所以沒有義大利麵可吃",
     "keywords": [
      "義大利麵",
-     "沒禮貌",
-     "自己下廚"
+     "欠債"
     ],
     "queries": [
-     "銀虎 義大利麵 沒禮貌",
-     "銀虎 義大利麵 自己下廚"
+     "銀虎 義大利麵",
+     "銀虎 欠債"
     ]
    }
   },
   {
    "start": 1836,
-   "ko": "은호와 하민이 어떻게 그런 생각을 했냐며 IQ와 EQ를 칭찬한다",
+   "ko": "오르막길 커버 영상에서 손 놓쳐도 가사에 맞춘 연출을 본 은호가 하민에게 IQ와 EQ가 높다고 칭찬한다",
    "ja": {
-    "summary": "ウノとハミン、その発想はすごいとIQとEQを褒める",
+    "summary": "「上り坂」のカバー映像で「手を離しても」の歌詞に合わせた演出を見たウノが、ハミンはIQもEQも高いと褒める",
     "keywords": [
-     "IQ",
-     "EQ"
+     "カバー映像",
+     "IQ"
     ],
     "queries": [
-     "ウノ IQ EQ",
+     "ウノ カバー映像",
      "ウノ IQ"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin praise the clever idea for high IQ and EQ",
+    "summary": "Seeing how Hamin matched the “even if we lose hold of hands” lyric in his “Uphill Road” cover video, Eunho praises his IQ and EQ",
     "keywords": [
-     "IQ",
-     "EQ"
+     "cover video",
+     "IQ"
     ],
     "queries": [
-     "Eunho IQ EQ",
+     "Eunho cover video",
      "Eunho IQ"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟稱讚這個點子展現高IQ與EQ",
+    "summary": "銀虎看到〈上坡路〉翻唱影片配合「就算鬆開手」歌詞的巧思，稱讚河玟IQ和EQ都很高",
     "keywords": [
-     "IQ",
-     "EQ"
+     "翻唱影片",
+     "IQ"
     ],
     "queries": [
-     "銀虎 IQ EQ",
+     "銀虎 翻唱影片",
      "銀虎 IQ"
     ]
    }
   },
   {
-   "start": 2043,
-   "ko": "밤비가 질 것 같아서 영상을 꺼 버렸다는 놀림을 받는다",
+   "start": 1928,
+   "ko": "하민이 오르막길 영상에 공 굴리기 참가자 26명과 천 명 장면을 넣어 1절은 데뷔 전, 2절은 데뷔 후로 꾸몄다고 밝힌다",
    "ja": {
-    "summary": "ウノとハミン、バンビは負けそうで動画を消したとからかう",
+    "summary": "ハミンが、「上り坂」の映像に玉転がしの参加者26人と1000人の場面を入れ、1番はデビュー前、2番はデビュー後にしたと明かす",
     "keywords": [
-     "負けそう",
-     "動画を消した"
+     "カバー映像",
+     "デビュー"
     ],
     "queries": [
-     "ウノ 負けそう 動画を消した",
-     "ウノ 負けそう"
+     "ハミン カバー映像",
+     "ハミン デビュー"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin tease Bamby for turning off the video because he was about to lose",
+    "summary": "Hamin explains his “Uphill Road” video: 26 ball-race players for the pre-debut first verse, then 1,000 after debut for the second",
     "keywords": [
-     "turning off the video",
-     "about to lose"
+     "cover video",
+     "debut"
     ],
     "queries": [
-     "Eunho turning off the video about to lose",
-     "Eunho turning off the video"
+     "Hamin cover video",
+     "Hamin debut"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟笑斑比因為快輸了就關掉影片",
+    "summary": "河玟說明〈上坡路〉影片的安排：滾球遊戲從26人到1000人，第一段是出道前、第二段是出道後",
     "keywords": [
-     "快輸了",
-     "關掉影片"
+     "翻唱影片",
+     "出道"
     ],
     "queries": [
-     "銀虎 快輸了 關掉影片",
-     "銀虎 快輸了"
+     "河玟 翻唱影片",
+     "河玟 出道"
+    ]
+   }
+  },
+  {
+   "start": 2043,
+   "ko": "하민이 예전 오목은 자기가 이긴 거라고 하자 은호가 밤비가 질 것 같으니까 예의 없이 꺼 버렸다고 놀린다",
+   "ja": {
+    "summary": "ハミンが以前の五目並べは自分が勝ったと言うと、ウノがバンビが負けそうで行儀悪く切ったとからかう",
+    "keywords": [
+     "五目並べ",
+     "バンビ"
+    ],
+    "queries": [
+     "ハミン 五目並べ",
+     "ハミン バンビ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he won that old omok game, and Eunho teases that Bamby rudely shut it off because he was about to lose",
+    "keywords": [
+     "omok",
+     "Bamby"
+    ],
+    "queries": [
+     "Hamin omok",
+     "Hamin Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說之前的五子棋是自己贏，銀虎笑斑比眼看要輸就沒禮貌地關掉了",
+    "keywords": [
+     "五子棋",
+     "斑比"
+    ],
+    "queries": [
+     "河玟 五子棋",
+     "河玟 斑比"
     ]
    }
   },
   {
    "start": 2131,
-   "ko": "은호와 하민이 지능과 감성 지수가 모두 높다고 다시 평가한다",
+   "ko": "오르막길 영상이 플레이브가 걸어온 길이라는 설명에 은호가 하민은 IQ와 EQ가 둘 다 높다며 기특해한다",
    "ja": {
-    "summary": "ウノとハミン、知能指数も感情指数も高いと再評価",
+    "summary": "「上り坂」の映像はPLAVEが歩んできた道だという説明に、ウノがハミンはIQもEQも高いと感心する",
     "keywords": [
-     "知能指数",
-     "感情指数"
+     "カバー映像",
+     "感動"
     ],
     "queries": [
-     "ウノ 知能指数 感情指数",
-     "ウノ 知能指数"
+     "ウノ カバー映像",
+     "ウノ 感動"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin reiterate that both intelligence and emotional quotient are high",
+    "summary": "Hearing the “Uphill Road” video traces the path PLAVE has walked, Eunho is proud of Hamin’s high IQ and EQ",
     "keywords": [
-     "intelligence",
-     "emotional quotient"
+     "cover video",
+     "touching"
     ],
     "queries": [
-     "Eunho intelligence emotional quotient",
-     "Eunho intelligence"
+     "Eunho cover video",
+     "Eunho touching"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟再次評價智商與情商都很高",
+    "summary": "聽到〈上坡路〉影片是描繪PLAVE一路走來的歷程，銀虎直誇河玟IQ、EQ雙高",
     "keywords": [
-     "智商",
-     "情商"
+     "翻唱影片",
+     "感動"
     ],
     "queries": [
-     "銀虎 智商 情商",
-     "銀虎 智商"
+     "銀虎 翻唱影片",
+     "銀虎 感動"
+    ]
+   }
+  },
+  {
+   "start": 2154,
+   "ko": "은호가 볼링 스트라이크 장면은 자랑하려고 넣은 거냐고 묻자 하민이 처음엔 못 치다가 성공한 게 오르막길이라고 한다",
+   "ja": {
+    "summary": "ウノがボウリングのストライクは自慢のために入れたのかと聞くと、ハミンが下手だったのに成功したのが「上り坂」だと答える",
+    "keywords": [
+     "ボウリング",
+     "ストライク"
+    ],
+    "queries": [
+     "ウノ ボウリング",
+     "ウノ ストライク"
+    ]
+   },
+   "en": {
+    "summary": "Eunho asks if the bowling strike is in the video just to show off, and Hamin says going from hopeless to a strike was his uphill road",
+    "keywords": [
+     "bowling",
+     "strike"
+    ],
+    "queries": [
+     "Eunho bowling",
+     "Eunho strike"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎問放保齡球全倒畫面是不是為了炫耀，河玟說從打不好到成功就是上坡路",
+    "keywords": [
+     "保齡球",
+     "全倒"
+    ],
+    "queries": [
+     "銀虎 保齡球",
+     "銀虎 全倒"
     ]
    }
   },
@@ -719,38 +877,38 @@
   },
   {
    "start": 2956,
-   "ko": "은호와 하민이 불날 때를 대비해 미리 소화기를 들고 있기로 한다",
+   "ko": "오버쿡드에서 주방에 불이 나자 은호가 자기가 낸 게 아니라고 하고 하민은 또 불날까 봐 소화기를 들고 있겠다고 한다",
    "ja": {
-    "summary": "ウノとハミン、火事に備えて消火器を先に持つことに",
+    "summary": "「Overcooked」で厨房が火事になり、ウノは自分のせいではないと言い、ハミンはまた火が出るかもと消火器を持って待つ",
     "keywords": [
-     "火事",
+     "Overcooked",
      "消火器"
     ],
     "queries": [
-     "ウノ 火事 消火器",
-     "ウノ 火事"
+     "ハミン Overcooked",
+     "ハミン 消火器"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin decide to hold the fire extinguisher in advance in case of fire",
+    "summary": "The kitchen catches fire in “Overcooked,” Eunho says it wasn’t him, and Hamin stands by with the extinguisher just in case",
     "keywords": [
-     "fire extinguisher",
-     "fire"
+     "Overcooked",
+     "fire extinguisher"
     ],
     "queries": [
-     "Eunho fire extinguisher Overcooked",
-     "Eunho Overcooked fire"
+     "Hamin Overcooked",
+     "Hamin fire extinguisher"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟決定先拿著滅火器以防火災",
+    "summary": "玩《Overcooked》時廚房起火，銀虎說不是他弄的，河玟怕又失火乾脆拿著滅火器待命",
     "keywords": [
-     "滅火器",
-     "火災"
+     "Overcooked",
+     "滅火器"
     ],
     "queries": [
-     "銀虎 滅火器 火災",
-     "銀虎 滅火器"
+     "河玟 Overcooked",
+     "河玟 滅火器"
     ]
    }
   },
@@ -792,6 +950,43 @@
    }
   },
   {
+   "start": 3306,
+   "ko": "장사보다 홍보에 바쁜 은호와 하민이 게임 속 지나가는 사람들에게 플레이브 누구라고 인사를 한다",
+   "ja": {
+    "summary": "商売より宣伝に忙しいウノとハミンが、ゲームの通行人にPLAVEの誰々ですと挨拶する",
+    "keywords": [
+     "Overcooked",
+     "宣伝"
+    ],
+    "queries": [
+     "ウノ Overcooked",
+     "ウノ 宣伝"
+    ]
+   },
+   "en": {
+    "summary": "Busier with promotion than cooking, Eunho and Hamin introduce themselves as PLAVE to passersby in the game",
+    "keywords": [
+     "Overcooked",
+     "promotion"
+    ],
+    "queries": [
+     "Eunho Overcooked",
+     "Eunho promotion"
+    ]
+   },
+   "tw": {
+    "summary": "比起做生意更忙著宣傳的銀虎和河玟，向遊戲裡的路人自我介紹是PLAVE",
+    "keywords": [
+     "Overcooked",
+     "宣傳"
+    ],
+    "queries": [
+     "銀虎 Overcooked",
+     "銀虎 宣傳"
+    ]
+   }
+  },
+  {
    "start": 3350,
    "ko": "은호와 하민이 주방이 꼬이자 진짜 장사는 하지 말자고 한다",
    "ja": {
@@ -829,39 +1024,76 @@
    }
   },
   {
-   "start": 3628,
-   "ko": "은호와 하민이 배고픈 눈빛이라 음식을 줬는데 받지 않았다고 해명한다",
+   "start": 3591,
+   "ko": "오버쿡드에서 별이 세 개에서 한 개로 줄자 은호가 도라인은 요리에 재능이 없다며 깔끔하게 장사를 접는다",
    "ja": {
-    "summary": "ウノとハミン、空腹そうな目だったので料理を渡したが受け取らなかったと釈明",
+    "summary": "「Overcooked」の星が3つから1つに減り、ウノがドラインに料理の才能はないと潔く店をたたむ",
     "keywords": [
-     "空腹そうな目",
-     "料理"
+     "Overcooked",
+     "ドライン"
     ],
     "queries": [
-     "ウノ 空腹そうな目 料理",
-     "ウノ 空腹そうな目"
+     "ウノ Overcooked",
+     "ウノ ドライン"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin explain that they offered food to someone looking hungry but it was rejected",
+    "summary": "As their “Overcooked” stars drop from three to one, Eunho admits the Do line has no talent for cooking and closes shop",
     "keywords": [
-     "food",
-     "hungry"
+     "Overcooked",
+     "Do line"
     ],
     "queries": [
-     "Eunho food hungry",
-     "Eunho food"
+     "Eunho Overcooked",
+     "Eunho Do line"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟解釋對方眼神很餓才拿食物給他，卻被拒絕",
+    "summary": "《Overcooked》星星從三顆掉到一顆，銀虎承認都line沒有料理天分，乾脆收攤",
     "keywords": [
-     "眼神很餓",
-     "食物"
+     "Overcooked",
+     "都line"
     ],
     "queries": [
-     "銀虎 眼神很餓 食物",
-     "銀虎 眼神很餓"
+     "銀虎 Overcooked",
+     "銀虎 都line"
+    ]
+   }
+  },
+  {
+   "start": 3628,
+   "ko": "은호가 배고픈 눈빛을 보고 음식을 드렸는데 안 받으신 거라며 게임이 잘못됐고 홍보는 했으니 됐다고 한다",
+   "ja": {
+    "summary": "ウノが、お腹が空いた目をしていたから出したのに受け取らなかったと言い、ゲームが悪い、宣伝できたからいいと弁明する",
+    "keywords": [
+     "Overcooked",
+     "弁明"
+    ],
+    "queries": [
+     "ウノ Overcooked",
+     "ウノ 弁明"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he served customers with hungry eyes who wouldn’t take the food, so the game’s at fault, and at least they got publicity",
+    "keywords": [
+     "Overcooked",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho Overcooked",
+     "Eunho excuse"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎辯稱看客人眼神很餓才上菜，對方卻不收，是遊戲有問題，反正有宣傳到就好",
+    "keywords": [
+     "Overcooked",
+     "辯解"
+    ],
+    "queries": [
+     "銀虎 Overcooked",
+     "銀虎 辯解"
     ]
    }
   },
@@ -905,38 +1137,38 @@
   },
   {
    "start": 3745,
-   "ko": "은호와 하민이 유키도키라는 말장난으로 랩 무대를 시작한다",
+   "ko": "은호와 하민이 노래방처럼 놀아 보자며 송민호와 지코의 오키도키를 함께 부른다",
    "ja": {
-    "summary": "ウノとハミン、ユキドキという言葉遊びでラップを始める",
+    "summary": "ウノとハミンがカラオケ気分で遊ぼうと、ソン・ミンホとZICOの「Okey Dokey」を一緒に歌う",
     "keywords": [
-     "ユキドキ",
-     "言葉遊び"
+     "Okey Dokey",
+     "ラップ"
     ],
     "queries": [
-     "ウノ ユキドキ 言葉遊び",
-     "ウノ ユキドキ"
+     "ウノ Okey Dokey",
+     "ウノ ラップ"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin start rapping with the Yuki Doki wordplay",
+    "summary": "Treating it like a karaoke room, Eunho and Hamin perform MINO and ZICO’s “Okey Dokey” together",
     "keywords": [
-     "Yuki Doki",
-     "wordplay"
+     "Okey Dokey",
+     "rap"
     ],
     "queries": [
-     "Eunho Yuki Doki wordplay",
-     "Eunho Yuki Doki"
+     "Eunho Okey Dokey",
+     "Eunho rap"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟用Yuki Doki的文字梗開始饒舌表演",
+    "summary": "銀虎和河玟說當作在KTV玩，一起唱宋旻浩和ZICO的〈Okey Dokey〉",
     "keywords": [
-     "Yuki Doki",
-     "文字梗"
+     "Okey Dokey",
+     "饒舌"
     ],
     "queries": [
-     "銀虎 Yuki Doki 文字梗",
-     "銀虎 Yuki Doki"
+     "銀虎 Okey Dokey",
+     "銀虎 饒舌"
     ]
    }
   },
@@ -1239,76 +1471,75 @@
   },
   {
    "start": 5286,
-   "ko": "은호와 하민이 투애니원이라고 부르다가 숫자 21로 정정한다",
+   "ko": "딘의 21을 부르려던 은호와 하민이 투애니원이라고 읽다가 그 팀이 아니라 21이라고 정정한다",
    "ja": {
-    "summary": "ウノとハミン、2NE1と呼んだ後、数字の21だと訂正",
+    "summary": "DEANの「21」を歌おうとしたウノとハミンが「2NE1」と読んでしまい、そのチームではなく「21」だと訂正する",
     "keywords": [
-     "2NE1",
-     "数字の21"
+     "DEAN",
+     "21"
     ],
     "queries": [
-     "ウノ 2NE1 数字の21",
-     "ウノ 2NE1"
+     "ウノ DEAN",
+     "ウノ 21"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin correct the name from 2NE1 to the number 21",
+    "summary": "About to sing DEAN’s “21,” Eunho and Hamin keep calling it “2NE1” and have to clarify they don’t mean the group",
     "keywords": [
-     "2NE1",
-     "number 21"
+     "DEAN",
+     "21"
     ],
     "queries": [
-     "Eunho 2NE1 number 21",
-     "Eunho 2NE1"
+     "Eunho DEAN",
+     "Eunho 21"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟原本說成2NE1，隨後更正為數字21",
+    "summary": "銀虎和河玟要唱DEAN的〈21〉，卻一直唸成2NE1，趕緊更正不是那個團體",
     "keywords": [
-     "2NE1",
-     "數字 21"
+     "DEAN",
+     "21"
     ],
     "queries": [
-     "銀虎 2NE1 數字 21",
-     "銀虎 2NE1"
+     "銀虎 DEAN",
+     "銀虎 21"
     ]
    }
   },
   {
    "start": 5516,
-   "ko": "은호가 하민이 노래를 시작한다고 소개한다",
+   "ko": "하민이 엄마 아빠가 좋아하신다며 아직 안 나온 장르인 트로트를 부르겠다고 하자 은호가 괜찮은 거냐며 놀란다",
    "ja": {
-    "summary": "ウノ、ハミンが歌い始めると紹介",
+    "summary": "ハミンが両親が好きだからと、まだ出ていないジャンルのトロットを歌うと言い、ウノが大丈夫なのかと驚く",
     "keywords": [
-     "歌い始める",
-     "カラオケ",
-     "歌唱配信"
+     "トロット",
+     "両親"
     ],
     "queries": [
-     "ウノ 歌い始める カラオケ",
-     "ウノ 歌い始める 歌唱配信"
+     "ハミン トロット",
+     "ハミン 両親"
     ]
    },
    "en": {
-    "summary": "Eunho introduces Hamin as he starts singing his solo",
+    "summary": "Hamin says he’ll sing trot, a genre nobody has tried yet, because his parents love it, and a surprised Eunho asks if he’s sure",
     "keywords": [
-     "starts singing",
-     "solo"
+     "trot",
+     "parents"
     ],
     "queries": [
-     "Eunho starts singing solo",
-     "Eunho starts singing"
+     "Hamin trot",
+     "Hamin parents"
     ]
    },
    "tw": {
-    "summary": "銀虎介紹河玟即將獨唱",
+    "summary": "河玟說爸媽喜歡，要唱還沒人唱過的韓式演歌，銀虎驚訝地問他沒問題嗎",
     "keywords": [
-     "獨唱",
-     "開口唱歌"
+     "韓式演歌",
+     "爸媽"
     ],
     "queries": [
-     "銀虎 獨唱 開口唱歌",
-     "銀虎 獨唱"
+     "河玟 韓式演歌",
+     "河玟 爸媽"
     ]
    }
   },
@@ -1350,39 +1581,39 @@
    }
   },
   {
-   "start": 5732,
-   "ko": "은호가 하민에게 트로트 재능이 확실히 있다고 칭찬한다",
+   "start": 5692,
+   "ko": "하민의 구성진 막걸리 한잔에 은호가 약간 킹받는데 왜 이렇게 잘하냐며 트로트에 확실히 재능이 있다고 한다",
    "ja": {
-    "summary": "ウノ、ハミンには確かなトロットの才能があると褒める",
+    "summary": "ハミンのこぶしの効いた「マッコリ一杯」に、ウノが少し腹が立つほど上手い、トロットの才能があると言う",
     "keywords": [
      "トロット",
      "才能"
     ],
     "queries": [
-     "ウノ トロット 才能",
-     "ウノ トロット"
+     "ウノ トロット",
+     "ウノ 才能"
     ]
    },
    "en": {
-    "summary": "Eunho praises Hamin’s talent for trot",
+    "summary": "Hamin belts out “A Glass of Makgeolli,” and Eunho says it’s almost infuriating how good he is, clearly born for trot",
     "keywords": [
-     "talent",
-     "trot"
+     "trot",
+     "talent"
     ],
     "queries": [
-     "Eunho talent trot",
+     "Eunho trot",
      "Eunho talent"
     ]
    },
    "tw": {
-    "summary": "銀虎稱讚河玟很有韓式演歌天分",
+    "summary": "河玟把〈馬格利一杯〉唱得韻味十足，銀虎說好得有點氣人，果然有韓式演歌天分",
     "keywords": [
      "韓式演歌",
      "天分"
     ],
     "queries": [
-     "銀虎 韓式演歌 天分",
-     "銀虎 韓式演歌"
+     "銀虎 韓式演歌",
+     "銀虎 天分"
     ]
    }
   },
@@ -1499,42 +1730,39 @@
    }
   },
   {
-   "start": 6357,
-   "ko": "예준이 동생들에게 라인을 만들면 안 된다고 경고한다",
+   "start": 6320,
+   "ko": "방송 막바지에 전화한 예준이 너네는 예라인이라며 자기 몰래 노라인이나 도라인을 만들면 삐진다고 한다",
    "ja": {
-    "summary": "イェジュン、弟たちにラインを作ってはいけないと警告",
+    "summary": "配信終盤に電話してきたイェジュンが、2人はイェラインだ、隠れてノラインやドラインを作ったらすねると言う",
     "keywords": [
-     "ライン",
-     "作ってはいけない",
-     "ドクルー"
+     "イェジュンの電話",
+     "イェライン"
     ],
     "queries": [
-     "イェジュン ライン 作ってはいけない",
-     "イェジュン ライン ドクルー"
+     "ウノ イェジュンの電話",
+     "ウノ イェライン"
     ]
    },
    "en": {
-    "summary": "Yejun warns the younger members not to form a line",
+    "summary": "Yejun phones in near the end to remind them they’re Ye line and says he’ll sulk if they start No or Do lines behind his back",
     "keywords": [
-     "not to form",
-     "line",
-     "Do Crew"
+     "Yejun’s call",
+     "Ye line"
     ],
     "queries": [
-     "Yejun not to form line",
-     "Yejun not to form Do Crew"
+     "Eunho Yejun’s call",
+     "Eunho Ye line"
     ]
    },
    "tw": {
-    "summary": "藝俊警告弟弟們不准組Line小分隊",
+    "summary": "直播尾聲藝俊打來，說他們是藝line，敢背著他搞諾line或都line就要鬧彆扭",
     "keywords": [
-     "不准組",
-     "Line 小分隊",
-     "Do Crew"
+     "藝俊來電",
+     "藝line"
     ],
     "queries": [
-     "藝俊 不准組 Line 小分隊",
-     "藝俊 不准組 Do Crew"
+     "銀虎 藝俊來電",
+     "銀虎 藝line"
     ]
    }
   },
@@ -1577,6 +1805,43 @@
     "queries": [
      "銀虎 Do Crew 如何",
      "銀虎 Do Crew 禁止組隊"
+    ]
+   }
+  },
+  {
+   "start": 6590,
+   "ko": "목이 쉬었다는 걱정에 은호가 자기는 늑대라서 하울링하다 목이 삐끗해도 1시간 반이면 돌아온다고 한다",
+   "ja": {
+    "summary": "声が枯れたと心配されたウノが、自分は狼だから遠吠えで喉を痛めても1時間半で戻ると言う",
+    "keywords": [
+     "狼",
+     "遠吠え"
+    ],
+    "queries": [
+     "ウノ 狼",
+     "ウノ 遠吠え"
+    ]
+   },
+   "en": {
+    "summary": "Fans worry his voice is gone, but Eunho says he’s a wolf: even if he strains it howling, it’s back in an hour and a half",
+    "keywords": [
+     "wolf",
+     "howling"
+    ],
+    "queries": [
+     "Eunho wolf",
+     "Eunho howling"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲擔心他聲音啞了，銀虎說自己是狼，嚎叫傷到喉嚨一個半小時就會好",
+    "keywords": [
+     "狼",
+     "嚎叫"
+    ],
+    "queries": [
+     "銀虎 狼",
+     "銀虎 嚎叫"
     ]
    }
   },

@@ -3,6 +3,43 @@
  "date": "2023-06-12",
  "episodes": [
   {
+   "start": 89,
+   "ko": "방송이 시작되자마자 노래를 부르는 노아가 3시간째 이 노래만 부르고 있다고 하자 예준이 정확히 4시간이라고 정정한다",
+   "ja": {
+    "summary": "配信開始から歌っているノアがもう3時間もこの歌ばかりだと言われ、イェジュンが正確には4時間だと訂正する",
+    "keywords": [
+     "歌",
+     "4時間"
+    ],
+    "queries": [
+     "ノア 歌",
+     "ノア 4時間"
+    ]
+   },
+   "en": {
+    "summary": "Noah is singing from the first second, and when someone says he’s been on this song for three hours, Yejun corrects it to four",
+    "keywords": [
+     "singing",
+     "four hours"
+    ],
+    "queries": [
+     "Noah singing",
+     "Noah four hours"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞一開播就在唱歌，有人說他這首已唱了三小時，藝俊糾正說是整整四小時",
+    "keywords": [
+     "唱歌",
+     "四小時"
+    ],
+    "queries": [
+     "諾亞 唱歌",
+     "諾亞 四小時"
+    ]
+   }
+  },
+  {
    "start": 134,
    "ko": "예준·노아·밤비가 나흘이 4년 같았다는 팬에게 자신들도 보고 싶었다고 답한다",
    "ja": {
@@ -118,6 +155,43 @@
    }
   },
   {
+   "start": 418,
+   "ko": "밤비가 춤 서열을 말하며 은호는 6위, 예준은 4위인데 5위는 없다고 하자 은호는 유령보다 아래냐는 말이 나온다",
+   "ja": {
+    "summary": "バンビがダンス序列はウノが6位、イェジュンが4位で5位は空席だと言い、ウノは幽霊より下なのかという話になる",
+    "keywords": [
+     "ダンス序列",
+     "幽霊"
+    ],
+    "queries": [
+     "バンビ ダンス序列",
+     "バンビ 幽霊"
+    ]
+   },
+   "en": {
+    "summary": "Bamby ranks Eunho sixth and Yejun fourth in dancing with fifth left empty, meaning Eunho sits below a ghost",
+    "keywords": [
+     "dance ranking",
+     "ghost"
+    ],
+    "queries": [
+     "Bamby dance ranking",
+     "Bamby ghost"
+    ]
+   },
+   "tw": {
+    "summary": "斑比公布舞蹈排名銀虎第六、藝俊第四，第五名從缺，大家笑說銀虎比幽靈還低",
+    "keywords": [
+     "舞蹈排名",
+     "幽靈"
+    ],
+    "queries": [
+     "斑比 舞蹈排名",
+     "斑比 幽靈"
+    ]
+   }
+  },
+  {
    "start": 468,
    "ko": "예준이 은호와의 춤 실력 차이는 두 단계까지는 아니고 1.3단계쯤이라고 한다",
    "ja": {
@@ -229,10 +303,47 @@
    }
   },
   {
-   "start": 777,
-   "ko": "예준·노아·밤비가 과정과 결과 중 어느 쪽을 더 중요하게 보는지 말한다",
+   "start": 645,
+   "ko": "방송을 보던 은호가 억울해서 전화하자 예준이 보컬 자리도 리더 자리도 줄 수 있지만 춤 서열 4위만은 못 준다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、過程と結果のどちらが大切か話す",
+    "summary": "配信を見ていたウノが納得できず電話してくると、イェジュンがボーカルもリーダーの座も譲れるがダンス序列4位だけは渡せないと言う",
+    "keywords": [
+     "電話",
+     "ダンス序列"
+    ],
+    "queries": [
+     "ウノ 電話",
+     "ウノ ダンス序列"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls in to protest, and Yejun says he’d give up his vocal spot or even the leader role, but never fourth place in dancing",
+    "keywords": [
+     "phone call",
+     "dance ranking"
+    ],
+    "queries": [
+     "Eunho phone call",
+     "Eunho dance ranking"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎看直播覺得委屈打來抗議，藝俊說主唱和隊長都能讓，唯獨舞蹈第四名不行",
+    "keywords": [
+     "電話",
+     "舞蹈排名"
+    ],
+    "queries": [
+     "銀虎 電話",
+     "銀虎 舞蹈排名"
+    ]
+   }
+  },
+  {
+   "start": 777,
+   "ko": "연습 영상에서 네가 너무 잘 보인다는 밤비의 말에 은호가 과정은 보지 말고 결과로 보여 주겠다고 큰소리친다",
+   "ja": {
+    "summary": "練習動画でお前が目立ちすぎるというバンビに、ウノが過程は見ずに結果で見せると言い切る",
     "keywords": [
      "過程",
      "結果"
@@ -243,7 +354,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby discuss whether process or results matter more",
+    "summary": "Bamby says Eunho sticks out far too much in the practice videos, and Eunho tells him to ignore the process and wait for the results",
     "keywords": [
      "process",
      "results"
@@ -254,7 +365,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比討論更重視過程還是結果",
+    "summary": "斑比說練習影片裡你太顯眼，銀虎放話不要看過程，會用結果證明",
     "keywords": [
      "過程",
      "結果"
@@ -299,6 +410,43 @@
     "queries": [
      "藝俊 從出生就跳舞 更會饒舌",
      "藝俊 從出生就跳舞"
+    ]
+   }
+  },
+  {
+   "start": 959,
+   "ko": "은호를 지키겠다고 전화한 하민이 춤을 가르치겠다고 하자 밤비가 은호는 걸을 때 같은 손과 발이 나간다며 걸음마부터 부탁한다",
+   "ja": {
+    "summary": "ウノを守ると電話してきたハミンがダンスを教えると言うと、バンビがウノは同じ側の手足が一緒に出るから歩き方から頼むと言う",
+    "keywords": [
+     "電話",
+     "歩き方"
+    ],
+    "queries": [
+     "ハミン 電話",
+     "ハミン 歩き方"
+    ]
+   },
+   "en": {
+    "summary": "Hamin phones in to defend Eunho and offers dance training, and Bamby says to start with walking, since his same-side arm and leg move together",
+    "keywords": [
+     "phone call",
+     "walking lessons"
+    ],
+    "queries": [
+     "Hamin phone call",
+     "Hamin walking lessons"
+    ]
+   },
+   "tw": {
+    "summary": "河玟打來說要保護銀虎並教他跳舞，斑比說銀虎走路會同手同腳，拜託從走路開始教",
+    "keywords": [
+     "電話",
+     "同手同腳"
+    ],
+    "queries": [
+     "河玟 電話",
+     "河玟 同手同腳"
     ]
    }
   },
@@ -455,6 +603,80 @@
    }
   },
   {
+   "start": 1338,
+   "ko": "웃거나 윙크하면 효과음이 나오는 걸 안 예준·노아·밤비가 동시에 해 보고 이걸로 작곡까지 하려 한다",
+   "ja": {
+    "summary": "笑ったりウインクしたりすると効果音が鳴ると知った3人が一斉に試し、これで作曲までしようとする",
+    "keywords": [
+     "効果音",
+     "ウインク"
+    ],
+    "queries": [
+     "イェジュン 効果音",
+     "イェジュン ウインク"
+    ]
+   },
+   "en": {
+    "summary": "Discovering that smiles and winks now trigger sound effects, the three set them off together and try composing a song with them",
+    "keywords": [
+     "sound effects",
+     "wink"
+    ],
+    "queries": [
+     "Yejun sound effects",
+     "Yejun wink"
+    ]
+   },
+   "tw": {
+    "summary": "發現笑或wink會有音效，三人一起試，還想用這些聲音作曲",
+    "keywords": [
+     "音效",
+     "wink"
+    ],
+    "queries": [
+     "藝俊 音效",
+     "藝俊 wink"
+    ]
+   }
+  },
+  {
+   "start": 1446,
+   "ko": "예준이 스포 판독을 그만두면 너희는 선공개를 할 거라고 걱정하자 노아와 밤비는 우리만 조용히 하면 선공개인지 모른다고 한다",
+   "ja": {
+    "summary": "イェジュンが判定をやめたらお前たちは先行公開してしまうと心配すると、ノアとバンビは黙っていれば先行公開だと気づかれないと言う",
+    "keywords": [
+     "ネタバレ",
+     "先行公開"
+    ],
+    "queries": [
+     "イェジュン ネタバレ",
+     "イェジュン 先行公開"
+    ]
+   },
+   "en": {
+    "summary": "Yejun fears they’ll leak everything if he quits spoiler patrol, but Noah and Bamby argue it’s no leak if nobody realizes it is one",
+    "keywords": [
+     "spoiler",
+     "leak"
+    ],
+    "queries": [
+     "Yejun spoiler",
+     "Yejun leak"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊擔心自己不再抓劇透他們就會搶先公開，諾亞和斑比說只要不講就沒人知道是搶先公開",
+    "keywords": [
+     "劇透",
+     "搶先公開"
+    ],
+    "queries": [
+     "藝俊 劇透",
+     "藝俊 搶先公開"
+    ]
+   }
+  },
+  {
    "start": 1504,
    "ko": "예준이 또 스포했다며 아무것도 하지 말라는 말에 입을 다물고 앉아 있겠다고 한다",
    "ja": {
@@ -493,38 +715,38 @@
   },
   {
    "start": 1564,
-   "ko": "예준·노아·밤비가 뚝딱거리는 동작을 보고 술 먹고 꼬장 부리는 거 아니냐고 장난친다",
+   "ko": "예준이 안무를 대놓고 스포하는데도 너무 뚝딱거려서 노아가 술 먹고 꼬장 부리는 것 같다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、ぎこちない動きを見て酔って 絡んでいるのかと冗談",
+    "summary": "イェジュンが振付を堂々とネタバレしても動きがぎこちなさすぎて、ノアが酔っ払いが絡んでいるみたいだと言う",
     "keywords": [
-     "酔って",
-     "絡んでいる"
+     "ネタバレ",
+     "ぎこちない"
     ],
     "queries": [
-     "イェジュン 酔って 絡んでいる",
-     "イェジュン 酔って"
+     "イェジュン ネタバレ",
+     "イェジュン ぎこちない"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby joke awkward moves look like someone drunk and making a scene",
+    "summary": "Yejun openly spoils the choreography, but he’s so stiff that Noah says it looks like a drunk making a scene",
     "keywords": [
-     "drunk",
-     "making a scene"
+     "spoiler",
+     "stiff dancing"
     ],
     "queries": [
-     "Yejun drunk making a scene",
-     "Yejun drunk"
+     "Yejun spoiler",
+     "Yejun stiff dancing"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比看僵硬動作笑是不是喝醉耍酒瘋",
+    "summary": "藝俊明目張膽劇透舞步，動作卻太僵硬，諾亞說像喝醉在鬧事",
     "keywords": [
-     "喝醉",
-     "耍酒瘋"
+     "劇透",
+     "僵硬"
     ],
     "queries": [
-     "藝俊 喝醉 耍酒瘋",
-     "藝俊 喝醉"
+     "藝俊 劇透",
+     "藝俊 僵硬"
     ]
    }
   },
@@ -562,6 +784,43 @@
     "queries": [
      "藝俊 MV 方法演技",
      "藝俊 MV"
+    ]
+   }
+  },
+  {
+   "start": 1811,
+   "ko": "연기 경험이 있다는 노아에게 프로틴 빵 먹는 걸 그냥 찍은 거 아니냐고 하자 노아는 액션 소리가 나면 사람이 얼어 버린다고 항변한다",
+   "ja": {
+    "summary": "演技経験があるというノアに、プロテインパンを食べているのを撮っただけではと言うと、ノアはアクションの声がかかると人は固まるのだと反論する",
+    "keywords": [
+     "プロテインパン",
+     "演技"
+    ],
+    "queries": [
+     "ノア プロテインパン",
+     "ノア 演技"
+    ]
+   },
+   "en": {
+    "summary": "Noah claims acting experience, they say he was just filmed eating protein bread, and he protests that people freeze up at “Action!”",
+    "keywords": [
+     "protein bread",
+     "acting"
+    ],
+    "queries": [
+     "Noah protein bread",
+     "Noah acting"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己有演技經驗，大家說那只是拍他吃蛋白質麵包，他抗議一喊Action人會僵住",
+    "keywords": [
+     "蛋白質麵包",
+     "演技"
+    ],
+    "queries": [
+     "諾亞 蛋白質麵包",
+     "諾亞 演技"
     ]
    }
   },
@@ -640,6 +899,43 @@
    }
   },
   {
+   "start": 2086,
+   "ko": "상대 말을 따라 하는 연기 훈련에서 밤비가 입에서 거품이 난다고 하자 예준이 난 돌고래라고 받고 끝내 서로 소리를 지른다",
+   "ja": {
+    "summary": "相手の言葉を繰り返す演技練習で、バンビが口から泡が出ていると言うとイェジュンが僕はイルカだと返し、最後は怒鳴り合いになる",
+    "keywords": [
+     "演技練習",
+     "イルカ"
+    ],
+    "queries": [
+     "イェジュン 演技練習",
+     "イェジュン イルカ"
+    ]
+   },
+   "en": {
+    "summary": "In a repetition acting drill, Bamby says foam is coming out of Yejun’s mouth, Yejun replies that he’s a dolphin, and it ends in shouting",
+    "keywords": [
+     "acting drill",
+     "dolphin"
+    ],
+    "queries": [
+     "Yejun acting drill",
+     "Yejun dolphin"
+    ]
+   },
+   "tw": {
+    "summary": "在重複對方台詞的演技練習中，斑比說「你嘴裡冒泡」，藝俊回「我是海豚」，最後變成互吼",
+    "keywords": [
+     "演技練習",
+     "海豚"
+    ],
+    "queries": [
+     "藝俊 演技練習",
+     "藝俊 海豚"
+    ]
+   }
+  },
+  {
    "start": 2176,
    "ko": "예준·노아·밤비가 귀엽다와 안 귀엽다를 주고받다가 예쁘다는 말로 바꾼다",
    "ja": {
@@ -678,6 +974,80 @@
    }
   },
   {
+   "start": 2231,
+   "ko": "연기 훈련 도중 밤비가 너는 다 보여 주고 싶으면서 아닌 척하는 스포쟁이라고 하자 예준이 나 스포하고 싶다고 인정한다",
+   "ja": {
+    "summary": "演技練習の最中にバンビが、本当は全部見せたいのに隠しているネタバレ屋だと言い、イェジュンがネタバレしたいと認める",
+    "keywords": [
+     "ネタバレ屋",
+     "白状"
+    ],
+    "queries": [
+     "バンビ ネタバレ屋",
+     "バンビ 白状"
+    ]
+   },
+   "en": {
+    "summary": "Mid-drill, Bamby calls Yejun a closet spoiler who’s dying to show everything, and Yejun confesses that he does want to spoil",
+    "keywords": [
+     "spoiler",
+     "confession"
+    ],
+    "queries": [
+     "Bamby spoiler",
+     "Bamby confession"
+    ]
+   },
+   "tw": {
+    "summary": "演技練習中斑比說藝俊是明明想全部公開卻裝沒事的劇透鬼，藝俊承認自己很想劇透",
+    "keywords": [
+     "劇透鬼",
+     "承認"
+    ],
+    "queries": [
+     "斑比 劇透鬼",
+     "斑比 承認"
+    ]
+   }
+  },
+  {
+   "start": 2313,
+   "ko": "노아와 진지하게 감정을 잡던 연기 훈련이 갑자기 넌 마구니가 꼈다는 대사가 나오면서 무너진다",
+   "ja": {
+    "summary": "ノアと真剣に感情を作る演技練習が、突然の「お前には魔が取りついている」というセリフで崩壊する",
+    "keywords": [
+     "演技練習",
+     "魔が差す"
+    ],
+    "queries": [
+     "ノア 演技練習",
+     "ノア 魔が差す"
+    ]
+   },
+   "en": {
+    "summary": "A serious emotional drill with Noah falls apart when the line “You’re possessed by a demon” comes out of nowhere",
+    "keywords": [
+     "acting drill",
+     "possessed"
+    ],
+    "queries": [
+     "Noah acting drill",
+     "Noah possessed"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞認真培養情緒的演技練習，被突如其來的「你被魔鬼附身了」台詞毀掉",
+    "keywords": [
+     "演技練習",
+     "附身"
+    ],
+    "queries": [
+     "諾亞 演技練習",
+     "諾亞 附身"
+    ]
+   }
+  },
+  {
    "start": 2369,
    "ko": "예준·노아·밤비가 상대에게 거짓말쟁이라는 말을 들었을 때 부정하면 안 된다고 설명한다",
    "ja": {
@@ -711,6 +1081,43 @@
     "queries": [
      "藝俊 騙子 否認",
      "藝俊 騙子"
+    ]
+   }
+  },
+  {
+   "start": 2433,
+   "ko": "연기 훈련에서 넌 머리만 노란색이 아니라는 말에 심장도 노랗다는 대답이 나오더니 우는 척까지 하다 이건 아닌 것 같다고 한다",
+   "ja": {
+    "summary": "演技練習で「黄色いのは髪だけじゃない」「心臓も黄色い」と言い合い、泣きまねまでして、何か間違っている気がすると我に返る",
+    "keywords": [
+     "演技練習",
+     "黄色い心臓"
+    ],
+    "queries": [
+     "イェジュン 演技練習",
+     "イェジュン 黄色い心臓"
+    ]
+   },
+   "en": {
+    "summary": "“Your hair isn’t the only yellow thing,” “My heart is yellow too,” goes the drill, until the fake crying makes them wonder if this is right",
+    "keywords": [
+     "acting drill",
+     "yellow heart"
+    ],
+    "queries": [
+     "Yejun acting drill",
+     "Yejun yellow heart"
+    ]
+   },
+   "tw": {
+    "summary": "演技練習中從「你不只頭髮是黃的」接到「我的心也是黃的」，最後假哭起來才覺得哪裡不對",
+    "keywords": [
+     "演技練習",
+     "黃色的心"
+    ],
+    "queries": [
+     "藝俊 演技練習",
+     "藝俊 黃色的心"
     ]
    }
   },
@@ -754,38 +1161,75 @@
   },
   {
    "start": 2643,
-   "ko": "예준·노아·밤비가 첫 대사를 듣고 그만하라며 바로 연기를 끊는다",
+   "ko": "밤비가 기쁨을 담아 기다릴게 가사를 읊기 시작하자마자 노아가 그만하라고 끊는다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、最初のセリフで中断しもうやめろと言う",
+    "summary": "バンビが喜びを込めて「Wait for you」の歌詞を演じ始めた途端、ノアがもういいと止める",
     "keywords": [
-     "セリフ",
-     "中断"
+     "Wait for you",
+     "演技"
     ],
     "queries": [
-     "イェジュン セリフ 中断",
-     "イェジュン セリフ"
+     "バンビ Wait for you",
+     "バンビ 演技"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby stop the acting at the first line and ask to quit",
+    "summary": "Bamby barely starts acting out the “Wait for you” lyrics with joy when Noah tells him to stop",
     "keywords": [
-     "stop the acting",
-     "first line"
+     "Wait for you",
+     "acting"
     ],
     "queries": [
-     "Yejun stop the acting first line",
-     "Yejun stop the acting"
+     "Bamby Wait for you",
+     "Bamby acting"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比聽到第一句台詞就中斷表演喊別演了",
+    "summary": "斑比才剛用喜悅的情緒念〈Wait for you〉歌詞，諾亞馬上喊停",
     "keywords": [
-     "第一句台詞",
-     "中斷表演"
+     "Wait for you",
+     "演技"
     ],
     "queries": [
-     "藝俊 第一句台詞 中斷表演",
-     "藝俊 第一句台詞"
+     "斑比 Wait for you",
+     "斑比 演技"
+    ]
+   }
+  },
+  {
+   "start": 2724,
+   "ko": "너희는 못한다며 슬픔 연기를 보여 주겠다던 노아가 난 슬프다고 중얼거리며 감정을 잡더니 스스로 때려치우자고 한다",
+   "ja": {
+    "summary": "お前たちは下手だと悲しみの演技を買って出たノアが、「僕は悲しい」とつぶやいて臨むが、自分からやめようと言い出す",
+    "keywords": [
+     "悲しみの演技",
+     "我に返る"
+    ],
+    "queries": [
+     "ノア 悲しみの演技",
+     "ノア 我に返る"
+    ]
+   },
+   "en": {
+    "summary": "Noah says the others can’t act and takes on sadness, muttering “I’m so sad” to get in the mood, only to call it quits himself",
+    "keywords": [
+     "sad acting",
+     "giving up"
+    ],
+    "queries": [
+     "Noah sad acting",
+     "Noah giving up"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說你們都不行，親自示範悲傷，喃喃念著「我好悲傷」培養情緒，最後自己喊不演了",
+    "keywords": [
+     "悲傷演技",
+     "放棄"
+    ],
+    "queries": [
+     "諾亞 悲傷演技",
+     "諾亞 放棄"
     ]
    }
   },
@@ -977,10 +1421,47 @@
    }
   },
   {
-   "start": 3154,
-   "ko": "예준·노아·밤비가 상대방 대신 앞쪽 카메라를 살짝 보도록 시선을 교정한다",
+   "start": 3096,
+   "ko": "금잔디를 맡은 밤비가 윤지후 대사까지 해 버리자 예준이 갑자기 애드리브를 하면 어떡하냐고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、相手ではなく前のカメラを見るよう視線を修正",
+    "summary": "クム・ジャンディ役のバンビがユン・ジフのセリフまで言ってしまい、イェジュンが急にアドリブはだめだと言う",
+    "keywords": [
+     "アドリブ",
+     "セリフミス"
+    ],
+    "queries": [
+     "バンビ アドリブ",
+     "バンビ セリフミス"
+    ]
+   },
+   "en": {
+    "summary": "Playing Geum Jan-di, Bamby blurts out Yoon Ji-hoo’s line as well, and Yejun asks what’s with the sudden ad-lib",
+    "keywords": [
+     "ad-lib",
+     "line mix-up"
+    ],
+    "queries": [
+     "Bamby ad-lib",
+     "Bamby line mix-up"
+    ]
+   },
+   "tw": {
+    "summary": "飾演金絲草的斑比連尹智厚的台詞都講了，藝俊問怎麼突然即興發揮",
+    "keywords": [
+     "即興",
+     "說錯台詞"
+    ],
+    "queries": [
+     "斑比 即興",
+     "斑比 說錯台詞"
+    ]
+   }
+  },
+  {
+   "start": 3154,
+   "ko": "노아가 금잔디 역의 밤비에게 자기 대신 앞쪽 카메라를 봐야 한다고 알려 준다",
+   "ja": {
+    "summary": "ノアがクム・ジャンディ役のバンビに、自分ではなく前のカメラの方を見るようにと教える",
     "keywords": [
      "カメラ",
      "視線"
@@ -991,7 +1472,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby correct eye direction slightly toward the front camera instead of the partner",
+    "summary": "Noah coaches Bamby, who plays Geum Jan-di, to look toward the camera up front instead of at him",
     "keywords": [
      "eye direction",
      "camera"
@@ -1002,7 +1483,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比調整視線，不要只看對方，稍微看前方鏡頭",
+    "summary": "諾亞教飾演金絲草的斑比，眼神要看前方鏡頭而不是看他",
     "keywords": [
      "視線",
      "鏡頭"
@@ -1084,6 +1565,43 @@
     "queries": [
      "藝俊 心跳加速 緊張",
      "藝俊 心跳加速"
+    ]
+   }
+  },
+  {
+   "start": 3379,
+   "ko": "오토바이가 너무 요란해 사고가 난 줄 알았던 명예소방관 연기에서 노아가 자기 대사 차례를 잊고 왜 말이 없냐는 말에 나였냐고 한다",
+   "ja": {
+    "summary": "バイクの演技が激しすぎて大騒ぎになり、自分の番を忘れたノアが「なぜ黙っているんだ」と言われて「俺か」と気づく",
+    "keywords": [
+     "名誉消防官",
+     "セリフ忘れ"
+    ],
+    "queries": [
+     "ノア 名誉消防官",
+     "ノア セリフ忘れ"
+    ]
+   },
+   "en": {
+    "summary": "After a wild motorcycle entrance, everyone waits for the next line until Noah realizes, “Oh, it’s me”",
+    "keywords": [
+     "honorary firefighter",
+     "forgot his line"
+    ],
+    "queries": [
+     "Noah honorary firefighter",
+     "Noah forgot his line"
+    ]
+   },
+   "tw": {
+    "summary": "誇張的機車登場後現場一片安靜，被問怎麼不說話，諾亞才發現「原來是我」",
+    "keywords": [
+     "名譽消防官",
+     "忘詞"
+    ],
+    "queries": [
+     "諾亞 名譽消防官",
+     "諾亞 忘詞"
     ]
    }
   },
@@ -1202,6 +1720,43 @@
    }
   },
   {
+   "start": 3692,
+   "ko": "예준의 크레이지 아케이드 레벨이 15인 걸 본 노아가 혼자 연습을 그렇게 했는데도 지면 큰일이라며 이기면 재능이라고 한다",
+   "ja": {
+    "summary": "イェジュンの「クレイジーアーケード」のレベルが15だと気づいたノアが、あれだけ一人で練習して負けたら大変だ、自分たちが勝てば才能だと言う",
+    "keywords": [
+     "レベル15",
+     "こっそり練習"
+    ],
+    "queries": [
+     "ノア レベル15",
+     "ノア こっそり練習"
+    ]
+   },
+   "en": {
+    "summary": "Seeing Yejun is already level 15 in Crazy Arcade, Noah says losing after all that solo practice would be a disaster, and beating him is pure talent",
+    "keywords": [
+     "level 15",
+     "secret practice"
+    ],
+    "queries": [
+     "Noah level 15",
+     "Noah secret practice"
+    ]
+   },
+   "tw": {
+    "summary": "看到藝俊《爆爆王》已經15級，諾亞說偷偷練這麼多還輸就慘了，自己贏了就是天分",
+    "keywords": [
+     "15級",
+     "偷練"
+    ],
+    "queries": [
+     "諾亞 15級",
+     "諾亞 偷練"
+    ]
+   }
+  },
+  {
    "start": 3781,
    "ko": "예준·노아·밤비가 비밀번호를 방송에서 공개하면 모두 알게 된다며 밝히지 않는다",
    "ja": {
@@ -1240,39 +1795,76 @@
    }
   },
   {
-   "start": 3934,
-   "ko": "예준·노아·밤비가 게임 중 방귀를 쓸 기회를 놓쳤다며 아쉬워한다",
+   "start": 3805,
+   "ko": "노아의 고개가 이상하게 꺾여 하늘만 보고 있자 밤비가 부엉이 같다고 하고 노아는 스트레칭하는 거라고 우긴다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、おならのアイテムを使う機会を逃したと悔やむ",
+    "summary": "ノアの首が変な方向に曲がって空を見上げたままになり、バンビがフクロウみたいだと言うと、ノアはストレッチだと言い張る",
     "keywords": [
-     "おなら",
-     "機会を逃した"
+     "首",
+     "フクロウ"
     ],
     "queries": [
-     "イェジュン おなら 機会を逃した",
-     "イェジュン おなら"
+     "ノア 首",
+     "ノア フクロウ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby regret missing the chance to use the fart item",
+    "summary": "Noah’s head gets stuck facing the sky, Bamby says he looks like an owl, and Noah insists he’s just stretching",
     "keywords": [
-     "missing the chance",
-     "fart item"
+     "neck",
+     "owl"
     ],
     "queries": [
-     "Yejun missing the chance fart item",
-     "Yejun missing the chance"
+     "Noah neck",
+     "Noah owl"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比懊悔錯過時機使用放屁道具",
+    "summary": "諾亞的頭怪異地歪著朝天，斑比說像貓頭鷹，諾亞堅稱是在伸展",
     "keywords": [
-     "錯過時機",
-     "放屁道具"
+     "脖子",
+     "貓頭鷹"
     ],
     "queries": [
-     "藝俊 錯過時機 放屁道具",
-     "藝俊 錯過時機"
+     "諾亞 脖子",
+     "諾亞 貓頭鷹"
+    ]
+   }
+  },
+  {
+   "start": 3934,
+   "ko": "아이템을 쓰지 않기로 하자 노아가 바늘만 끼고 했으면 오늘 방구를 이겼을 거라며 아쉬워한다",
+   "ja": {
+    "summary": "アイテム禁止になり、ノアが針さえ使えれば今日はバンビに勝てたのにと残念がる",
+    "keywords": [
+     "針",
+     "アイテム禁止"
+    ],
+    "queries": [
+     "ノア 針",
+     "ノア アイテム禁止"
+    ]
+   },
+   "en": {
+    "summary": "Items are banned, and Noah laments that with his needles equipped he’d have crushed Bamby today",
+    "keywords": [
+     "needle",
+     "no items"
+    ],
+    "queries": [
+     "Noah needle",
+     "Noah no items"
+    ]
+   },
+   "tw": {
+    "summary": "說好不用道具後，諾亞惋惜地說要是能帶針，今天一定贏斑比",
+    "keywords": [
+     "針",
+     "禁用道具"
+    ],
+    "queries": [
+     "諾亞 針",
+     "諾亞 禁用道具"
     ]
    }
   },
@@ -1315,9 +1907,9 @@
   },
   {
    "start": 4236,
-   "ko": "예준·노아·밤비가 평범한 맵으로 하면 자신이 제일 잘한다며 맵 탓을 한다",
+   "ko": "연달아 진 노아가 일반적인 맵으로 하면 내가 제일 잘하는데 맵이 이상하다며 탓한다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、普通のマップなら一番得意だとマップのせいにする",
+    "summary": "連敗したノアが、普通のマップなら自分が一番上手いのにマップが変だと言い訳する",
     "keywords": [
      "普通のマップ",
      "マップのせい"
@@ -1328,7 +1920,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby blame the map, claiming they’re the best on normal maps",
+    "summary": "After losing again, Noah blames the weird map and says he’d be the best on a normal one",
     "keywords": [
      "normal maps",
      "map disadvantage"
@@ -1339,7 +1931,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比怪罪地圖不利，說玩普通地圖自己最強",
+    "summary": "連輸的諾亞怪地圖奇怪，說換成一般地圖自己最強",
     "keywords": [
      "地圖不利",
      "普通地圖"
@@ -1351,10 +1943,47 @@
    }
   },
   {
-   "start": 4505,
-   "ko": "예준·노아·밤비가 동맹인 척하다 뒤통수를 쳤다며 항의한다",
+   "start": 4345,
+   "ko": "비밀번호는 절대 공개할 수 없다던 밤비가 방을 다시 만들다가 방송에서 비밀번호를 그대로 말해 버린다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、同盟のふりで裏切ったと抗議",
+    "summary": "パスワードは絶対に公開できないと言っていたバンビが、部屋を作り直すうちに配信で番号をそのまま言ってしまう",
+    "keywords": [
+     "パスワード",
+     "うっかり"
+    ],
+    "queries": [
+     "バンビ パスワード",
+     "バンビ うっかり"
+    ]
+   },
+   "en": {
+    "summary": "After vowing never to reveal the room password, Bamby blurts it out on stream while they remake the room",
+    "keywords": [
+     "password",
+     "blurted out"
+    ],
+    "queries": [
+     "Bamby password",
+     "Bamby blurted out"
+    ]
+   },
+   "tw": {
+    "summary": "原本說密碼絕對不能公開的斑比，重開房間時直接在直播上講了出來",
+    "keywords": [
+     "密碼",
+     "說溜嘴"
+    ],
+    "queries": [
+     "斑比 密碼",
+     "斑比 說溜嘴"
+    ]
+   }
+  },
+  {
+   "start": 4505,
+   "ko": "예준을 먼저 없애자던 밤비에게 뒤통수를 맞은 노아가 동맹인 척하더니 이러냐며 항의하고 밤비는 승부의 세계라고 한다",
+   "ja": {
+    "summary": "まずイェジュンを倒そうと言っていたバンビに裏切られたノアが、同盟のふりをしてこれかと抗議し、バンビは勝負の世界だと答える",
     "keywords": [
      "同盟",
      "裏切った"
@@ -1365,7 +1994,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby protest the fake alliance and betrayal",
+    "summary": "Backstabbed by Bamby after agreeing to take out Yejun first, Noah protests the fake alliance, and Bamby says that’s competition",
     "keywords": [
      "alliance",
      "betrayal"
@@ -1376,7 +2005,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比抗議假裝結盟卻背叛",
+    "summary": "說好先解決藝俊，諾亞卻被斑比背刺，抗議他假裝結盟，斑比說這就是勝負的世界",
     "keywords": [
      "結盟",
      "背叛"
@@ -1384,6 +2013,80 @@
     "queries": [
      "藝俊 結盟 背叛",
      "藝俊 結盟"
+    ]
+   }
+  },
+  {
+   "start": 4557,
+   "ko": "제일 먼저 탈락한 예준이 이제부터는 모니터를 켜고 하겠다고 하자 밤비가 지금까지 끄고 한 거냐고 묻는다",
+   "ja": {
+    "summary": "真っ先に負けたイェジュンが、これからはモニターをつけてやると言い、バンビが今まで消していたのかと聞く",
+    "keywords": [
+     "モニター",
+     "言い訳"
+    ],
+    "queries": [
+     "イェジュン モニター",
+     "イェジュン 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "First one out, Yejun announces he’ll play with the monitor on from now on, and Bamby asks if it had been off all this time",
+    "keywords": [
+     "monitor",
+     "excuse"
+    ],
+    "queries": [
+     "Yejun monitor",
+     "Yejun excuse"
+    ]
+   },
+   "tw": {
+    "summary": "最先出局的藝俊宣布接下來要開螢幕玩，斑比問難道剛剛都是關著的",
+    "keywords": [
+     "螢幕",
+     "藉口"
+    ],
+    "queries": [
+     "藝俊 螢幕",
+     "藝俊 藉口"
+    ]
+   }
+  },
+  {
+   "start": 4642,
+   "ko": "키보드가 불편해서 진 거라던 노아가 예준과 자리를 바꾸고 이제 노아의 날이 왔다고 선언한다",
+   "ja": {
+    "summary": "キーボードのせいで負けたと言うノアが席を替えてもらい、ついにノアの日が来たと宣言する",
+    "keywords": [
+     "キーボード",
+     "席替え"
+    ],
+    "queries": [
+     "ノア キーボード",
+     "ノア 席替え"
+    ]
+   },
+   "en": {
+    "summary": "Noah blames the keyboard, switches seats, and declares that the day of Noah has come",
+    "keywords": [
+     "keyboard",
+     "switching seats"
+    ],
+    "queries": [
+     "Noah keyboard",
+     "Noah switching seats"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說輸是因為鍵盤不順，換了位子後宣布「諾亞的日子來了」",
+    "keywords": [
+     "鍵盤",
+     "換位子"
+    ],
+    "queries": [
+     "諾亞 鍵盤",
+     "諾亞 換位子"
     ]
    }
   },
@@ -1427,9 +2130,9 @@
   },
   {
    "start": 4946,
-   "ko": "예준·노아·밤비가 게임이 너무 빨라 정신이 없다고 한다",
+   "ko": "자리를 바꾼 노아가 이번에는 게임이 너무 빨라서 정신이 없다며 또 키보드가 이상하다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、展開が速すぎるので混乱すると話す",
+    "summary": "席を替えたノアが、今度はゲームが速すぎて訳が分からない、やはりキーボードが変だと言う",
     "keywords": [
      "展開が速すぎる",
      "混乱"
@@ -1440,7 +2143,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby say the fast-paced match leaves them disoriented",
+    "summary": "Even in the new seat, Noah says the game is too fast to follow and this keyboard is weird too",
     "keywords": [
      "fast-paced match",
      "disoriented"
@@ -1451,7 +2154,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比說遊戲節奏太快讓人眼花撩亂",
+    "summary": "換了位子的諾亞又說遊戲太快反應不過來，這個鍵盤也怪怪的",
     "keywords": [
      "遊戲節奏太快",
      "眼花撩亂"
@@ -1538,9 +2241,9 @@
   },
   {
    "start": 5357,
-   "ko": "예준·노아·밤비가 컴퓨터를 바꾸자마자 죽었다며 장비 탓을 한다",
+   "ko": "컴퓨터를 바꾸자마자 또 죽은 노아가 이 컴퓨터가 안 좋다고 하자 예준이 핑계도 많다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・バンビ、PC交換直後に死んだと機材のせいにする",
+    "summary": "パソコンを替えた途端にまた負けたノアがこのパソコンが悪いと言い、イェジュンが言い訳が多いと返す",
     "keywords": [
      "PC交換",
      "機材"
@@ -1551,7 +2254,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Bamby blame equipment for dying immediately after switching PCs",
+    "summary": "Noah dies right after switching computers and blames the new one too, and Yejun says he’s full of excuses",
     "keywords": [
      "equipment",
      "switching PCs"
@@ -1562,7 +2265,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、斑比說換電腦就死了，怪罪設備",
+    "summary": "諾亞一換電腦又馬上出局，怪這台電腦不好，藝俊說他藉口真多",
     "keywords": [
      "換電腦",
      "設備"
@@ -1570,6 +2273,43 @@
     "queries": [
      "藝俊 換電腦 設備",
      "藝俊 換電腦"
+    ]
+   }
+  },
+  {
+   "start": 5483,
+   "ko": "못한다는 말을 들은 예준이 지금까지 눈을 감고 했다고 하자 노아는 자기는 발로 했다며 이제 손으로 하겠다고 한다",
+   "ja": {
+    "summary": "下手だと言われたイェジュンが今まで目を閉じていたと言うと、ノアは自分は足でやっていたから次は手でやると言う",
+    "keywords": [
+     "言い訳",
+     "目を閉じて"
+    ],
+    "queries": [
+     "イェジュン 言い訳",
+     "イェジュン 目を閉じて"
+    ]
+   },
+   "en": {
+    "summary": "Told he’s terrible, Yejun claims he’d been playing with his eyes shut, and Noah says he’s been using his feet and will now try hands",
+    "keywords": [
+     "excuse",
+     "eyes closed"
+    ],
+    "queries": [
+     "Yejun excuse",
+     "Yejun eyes closed"
+    ]
+   },
+   "tw": {
+    "summary": "被說很弱的藝俊說剛剛都是閉著眼玩，諾亞接話說自己是用腳玩的，現在要用手了",
+    "keywords": [
+     "藉口",
+     "閉眼玩"
+    ],
+    "queries": [
+     "藝俊 藉口",
+     "藝俊 閉眼玩"
     ]
    }
   },
@@ -1681,6 +2421,43 @@
     "queries": [
      "藝俊 死亡 危機",
      "藝俊 死亡"
+    ]
+   }
+  },
+  {
+   "start": 5985,
+   "ko": "꼴찌를 정하려던 예준과 노아의 마지막 대결이 무승부로 끝나자 3등은 없는 걸로 하고 아름답게 마무리한다",
+   "ja": {
+    "summary": "最下位を決めるイェジュンとノアの最終対決が引き分けに終わり、3位はいないことにして美しく締めくくる",
+    "keywords": [
+     "引き分け",
+     "最下位決定戦"
+    ],
+    "queries": [
+     "イェジュン 引き分け",
+     "イェジュン 最下位決定戦"
+    ]
+   },
+   "en": {
+    "summary": "The last-place showdown between Yejun and Noah ends in a draw, so they agree that nobody came third",
+    "keywords": [
+     "draw",
+     "last-place match"
+    ],
+    "queries": [
+     "Yejun draw",
+     "Yejun last-place match"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和諾亞爭最後一名的決戰以平手收場，兩人決定當作沒有第三名",
+    "keywords": [
+     "平手",
+     "墊底對決"
+    ],
+    "queries": [
+     "藝俊 平手",
+     "藝俊 墊底對決"
     ]
    }
   },

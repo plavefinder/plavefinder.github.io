@@ -114,6 +114,80 @@
    }
   },
   {
+   "start": 279,
+   "ko": "저메추를 본 밤비가 저녁 메뉴 추가로 읽었다가 추천이라는 예준의 말을 듣고 삼겹살과 불닭볶음면을 추천한다",
+   "ja": {
+    "summary": "「夕食メニューおすすめ」の略語を見たバンビが「メニュー追加」だと思い込み、訂正されてサムギョプサルとプルダック炒め麺を薦める",
+    "keywords": [
+     "夕食メニュー",
+     "略語"
+    ],
+    "queries": [
+     "バンビ 夕食メニュー",
+     "バンビ 略語"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reads the abbreviation for “recommend a dinner menu” as “add to dinner,” then recommends pork belly with Buldak noodles",
+    "keywords": [
+     "dinner menu",
+     "abbreviation"
+    ],
+    "queries": [
+     "Bamby dinner menu",
+     "Bamby abbreviation"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把「推薦晚餐菜單」的縮寫看成「加點晚餐」，被糾正後推薦五花肉配火辣雞肉炒麵",
+    "keywords": [
+     "晚餐菜單",
+     "縮寫"
+    ],
+    "queries": [
+     "斑比 晚餐菜單",
+     "斑比 縮寫"
+    ]
+   }
+  },
+  {
+   "start": 357,
+   "ko": "밤비가 배홍동 비빔면을 추천해 놓고 배흥동인지 배홍동인지 헷갈리고 예준은 바로 광고주에게 잘 부탁드린다고 한다",
+   "ja": {
+    "summary": "バンビが「ペホンドン」ビビン麺を薦めながら名前に自信がなくなり、イェジュンはすかさず広告主によろしくお願いしますと言う",
+    "keywords": [
+     "ビビン麺",
+     "広告主"
+    ],
+    "queries": [
+     "バンビ ビビン麺",
+     "バンビ 広告主"
+    ]
+   },
+   "en": {
+    "summary": "Bamby recommends Baehongdong bibim noodles but isn’t sure of the name, and Yejun promptly courts the advertiser",
+    "keywords": [
+     "bibim noodles",
+     "advertiser"
+    ],
+    "queries": [
+     "Bamby bibim noodles",
+     "Bamby advertiser"
+    ]
+   },
+   "tw": {
+    "summary": "斑比推薦「Baehongdong」拌麵卻不確定名字怎麼唸，藝俊立刻向廣告主說請多指教",
+    "keywords": [
+     "拌麵",
+     "廣告主"
+    ],
+    "queries": [
+     "斑比 拌麵",
+     "斑比 廣告主"
+    ]
+   }
+  },
+  {
    "start": 410,
    "ko": "예준과 밤비가 팔도는 클래식이라며 배홍동의 매운맛을 불닭볶음면에 비유한다",
    "ja": {
@@ -157,6 +231,43 @@
    }
   },
   {
+   "start": 441,
+   "ko": "예준이 은행 이름이 너무 예쁘네요, 귀엽네요, 신나네요로 보이는 밈을 퀴즈로 내고 밤비는 계좌번호를 불러 주는 줄 알았다고 한다",
+   "ja": {
+    "summary": "イェジュンが、銀行名が「きれいですね」「かわいいですね」に見えるミームをクイズに出し、バンビは口座番号を教えてくれるのかと思ったと言う",
+    "keywords": [
+     "銀行",
+     "ミーム"
+    ],
+    "queries": [
+     "イェジュン 銀行",
+     "イェジュン ミーム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun quizzes Bamby on a meme where bank names read like “so pretty” and “so cute,” and Bamby thought someone was giving out an account number",
+    "keywords": [
+     "bank names",
+     "meme"
+    ],
+    "queries": [
+     "Yejun bank names",
+     "Yejun meme"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊拿「銀行名稱看起來像好漂亮、好可愛」的梗出題，斑比還以為是要報銀行帳號",
+    "keywords": [
+     "銀行",
+     "迷因"
+    ],
+    "queries": [
+     "藝俊 銀行",
+     "藝俊 迷因"
+    ]
+   }
+  },
+  {
    "start": 636,
    "ko": "예준과 밤비가 카카오뱅크와 카카오페이를 연결해서 각자 낼 돈을 바로 보내는 법을 말한다",
    "ja": {
@@ -195,112 +306,149 @@
   },
   {
    "start": 812,
-   "ko": "예준이 밤비에게 팬들의 사랑보다 동전이 좋냐고 묻자 종이로 된 돈으로 화제가 옮겨 간다",
+   "ko": "예준이 팬들의 사랑보다 동전이 좋냐고 묻자 밤비가 쇳덩이는 부담스러우니 성의만 받겠다며 종이로 된 돈이 좋다고 한다",
    "ja": {
-    "summary": "イェジュン、ファンの愛より硬貨が好きかバンビに聞き紙幣と小銭の話になる",
+    "summary": "イェジュンがファンの愛より小銭が好きなのかと聞くと、バンビは金属は負担だから気持ちだけ、紙のお金でいいと言う",
     "keywords": [
-     "紙幣",
-     "小銭"
+     "小銭",
+     "お札"
     ],
     "queries": [
-     "イェジュン 紙幣 小銭",
-     "イェジュン 紙幣"
+     "イェジュン 小銭",
+     "イェジュン お札"
     ]
    },
    "en": {
-    "summary": "Yejun asks Bamby about preferring coins over fans’ love, and the talk shifts to paper money",
+    "summary": "Asked if he prefers coins to the fans’ love, Bamby says metal is too much to accept, so a modest token in paper money will do",
     "keywords": [
-     "paper money",
-     "coins"
+     "coins",
+     "paper money"
     ],
     "queries": [
-     "Yejun paper money coins",
+     "Yejun coins",
      "Yejun paper money"
     ]
    },
    "tw": {
-    "summary": "藝俊問斑比比起粉絲的愛更愛硬幣嗎，話題轉到紙鈔",
+    "summary": "藝俊問他是不是比起粉絲的愛更愛硬幣，斑比說鐵塊太有負擔，收點心意，紙做的錢就好",
     "keywords": [
      "硬幣",
      "紙鈔"
     ],
     "queries": [
-     "藝俊 硬幣 紙鈔",
-     "藝俊 硬幣"
+     "藝俊 硬幣",
+     "藝俊 紙鈔"
     ]
    }
   },
   {
    "start": 940,
-   "ko": "예준과 밤비가 무슨 말만 해도 스포로 받아들인다며 웃는다",
+   "ko": "예준이 팬들은 무슨 말만 해도 스포로 안다고 하자 밤비가 스폰으로 알아듣고 PPL에는 관심이 있다고 한다",
    "ja": {
-    "summary": "イェジュンとバンビ、何を言ってもネタバレと解釈されると笑う",
+    "summary": "イェジュンがファンは何を言ってもネタバレだと思うと言うと、バンビは「スポンサー」と聞き間違え、PPLには興味があると言う",
     "keywords": [
      "ネタバレ",
-     "解釈される"
+     "スポンサー"
     ],
     "queries": [
-     "イェジュン ネタバレ 解釈される",
-     "イェジュン ネタバレ"
+     "イェジュン ネタバレ",
+     "イェジュン スポンサー"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby laugh that everything gets interpreted as a spoiler",
+    "summary": "Yejun says fans take everything as a spoiler, Bamby hears “sponsor” instead and admits he’s very interested in product placement",
     "keywords": [
-     "interpreted",
-     "spoiler"
+     "spoiler",
+     "sponsor"
     ],
     "queries": [
-     "Yejun interpreted spoiler",
-     "Yejun interpreted"
+     "Yejun spoiler",
+     "Yejun sponsor"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比笑說不管講什麼都被當作爆雷",
+    "summary": "藝俊說粉絲把什麼話都當成劇透，斑比聽成「贊助」，還說自己對置入性行銷很有興趣",
     "keywords": [
-     "當作",
-     "爆雷"
+     "劇透",
+     "贊助"
     ],
     "queries": [
-     "藝俊 當作 爆雷",
-     "藝俊 當作"
+     "藝俊 劇透",
+     "藝俊 贊助"
     ]
    }
   },
   {
-   "start": 1086,
-   "ko": "예준과 밤비가 그게 백지수표였냐며 뒤늦게 납득한다",
+   "start": 1033,
+   "ko": "밤비가 금액이 안 적힌 종이라면 부담이 덜하다고 하고 그게 백지수표라는 걸 안 둘은 광고주에게 백지수표를 부탁한다",
    "ja": {
-    "summary": "イェジュンとバンビ、あれは白紙小切手だったのかと納得",
+    "summary": "バンビが金額の書かれていない紙なら負担が少ないと言い、それが白紙小切手だと知った2人が広告主に白紙小切手をお願いする",
     "keywords": [
      "白紙小切手",
-     "納得"
+     "広告主"
     ],
     "queries": [
-     "イェジュン 白紙小切手 納得",
-     "イェジュン 白紙小切手"
+     "バンビ 白紙小切手",
+     "バンビ 広告主"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby finally realize it was a blank check",
+    "summary": "Bamby says a paper with no amount on it would be less of a burden, and on learning it’s a blank check, they ask advertisers for one",
     "keywords": [
      "blank check",
-     "understand"
+     "advertiser"
     ],
     "queries": [
-     "Yejun blank check understand",
-     "Yejun blank check"
+     "Bamby blank check",
+     "Bamby advertiser"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比後知後覺恍然大悟原來是空白支票",
+    "summary": "斑比說沒寫金額的紙比較沒負擔，得知那叫空白支票後，兩人便向廣告主要空白支票",
     "keywords": [
-     "恍然大悟",
-     "空白支票"
+     "空白支票",
+     "廣告主"
     ],
     "queries": [
-     "藝俊 恍然大悟 空白支票",
-     "藝俊 恍然大悟"
+     "斑比 空白支票",
+     "斑比 廣告主"
+    ]
+   }
+  },
+  {
+   "start": 1239,
+   "ko": "무대를 만들어 준 직원들에게 자두 캔디를 돌렸다는 밤비에게 예준이 사탕 하나로 때웠냐고 묻자 동전을 드리기 위한 과정이라고 한다",
+   "ja": {
+    "summary": "舞台を作ってくれた社員にスモモ飴を配ったというバンビに、イェジュンが飴1個で済ませたのかと聞くと、小銭を渡すための過程だと答える",
+    "keywords": [
+     "スモモ飴",
+     "社員"
+    ],
+    "queries": [
+     "バンビ スモモ飴",
+     "バンビ 社員"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gave staff plum candies for their stage work, and when Yejun asks if that’s all they get, he calls it a step on the way to giving them coins",
+    "keywords": [
+     "plum candy",
+     "staff"
+    ],
+    "queries": [
+     "Bamby plum candy",
+     "Bamby staff"
+    ]
+   },
+   "tw": {
+    "summary": "斑比發李子糖感謝製作舞台的員工，藝俊問是不是用一顆糖打發人家，他說那是送硬幣前的過程",
+    "keywords": [
+     "李子糖",
+     "員工"
+    ],
+    "queries": [
+     "斑比 李子糖",
+     "斑比 員工"
     ]
    }
   },
@@ -417,39 +565,75 @@
   },
   {
    "start": 1640,
-   "ko": "예준과 밤비가 팬들을 다들 공주라고 부른다",
+   "ko": "예준이 음악중심 무대 영상 속 멤버들을 보고 다들 공주라고 감탄하더니 밤비에게는 얼굴이 왜 이렇게 작냐고 한다",
    "ja": {
-    "summary": "イェジュンとバンビ、ファンはみんなお姫様と呼ぶ",
+    "summary": "イェジュンが音楽中心の映像を見てメンバーたちをみんなお姫様だと絶賛し、バンビには顔がなぜこんなに小さいのかと言う",
     "keywords": [
-     "お姫様",
-     "呼ぶ"
+     "音楽中心",
+     "お姫様"
     ],
     "queries": [
-     "イェジュン お姫様 呼ぶ",
+     "イェジュン 音楽中心",
      "イェジュン お姫様"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby address all fans as princesses",
+    "summary": "Watching their “Music Core” stage, Yejun calls the members princesses, then asks Bamby why his face is so tiny",
     "keywords": [
-     "princesses",
-     "Why?",
-     "Music Core"
+     "Music Core",
+     "princess"
     ],
     "queries": [
-     "Yejun princesses Why?",
-     "Yejun princesses Music Core"
+     "Yejun Music Core",
+     "Yejun princess"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比把粉絲都稱作公主",
+    "summary": "藝俊看著音樂中心的舞台影片，讚嘆成員們個個都是公主，還問斑比臉怎麼這麼小",
     "keywords": [
-     "稱作",
+     "音樂中心",
      "公主"
     ],
     "queries": [
-     "藝俊 稱作 公主",
-     "藝俊 稱作"
+     "藝俊 音樂中心",
+     "藝俊 公主"
+    ]
+   }
+  },
+  {
+   "start": 1712,
+   "ko": "무대 도중 아무도 모르게 손동작을 넣은 노아를 보고 예준과 밤비가 이게 수많은 노아 쪼 중 하나라고 한다",
+   "ja": {
+    "summary": "本番で予告なく手の動きを足したノアを見て、イェジュンとバンビがこれは数あるノアの癖の一つだと言う",
+    "keywords": [
+     "ノア",
+     "癖"
+    ],
+    "queries": [
+     "イェジュン ノア",
+     "イェジュン 癖"
+    ]
+   },
+   "en": {
+    "summary": "Noah slipped in a hand move nobody knew about, and Yejun and Bamby file it among his countless signature flourishes",
+    "keywords": [
+     "Noah",
+     "signature flourish"
+    ],
+    "queries": [
+     "Yejun Noah",
+     "Yejun signature flourish"
+    ]
+   },
+   "tw": {
+    "summary": "看到諾亞在舞台上偷偷加了手勢，藝俊和斑比說這是他無數個招牌小習慣之一",
+    "keywords": [
+     "諾亞",
+     "招牌習慣"
+    ],
+    "queries": [
+     "藝俊 諾亞",
+     "藝俊 招牌習慣"
     ]
    }
   },
@@ -491,38 +675,75 @@
    }
   },
   {
-   "start": 2004,
-   "ko": "예준과 밤비가 땀을 흘리기 시작한 대목을 보며 영상은 확대가 안 돼 아쉬워한다",
+   "start": 1920,
+   "ko": "예준이 이 윙크를 400번쯤 연습하다 각막이 살짝 깎였다며 각막이 깎이는 한이 있어도 팬들을 사랑한다는 뜻이라고 한다",
    "ja": {
-    "summary": "イェジュンとバンビ、汗をかき始めた場面でズームできず残念",
+    "summary": "イェジュンがこのウインクを400回ほど練習して角膜が少し削れたと言い、角膜が削れてもファンを愛しているという意味だと言う",
     "keywords": [
-     "ズーム",
-     "残念"
+     "ウインク",
+     "角膜"
     ],
     "queries": [
-     "イェジュン ズーム 残念",
-     "イェジュン ズーム"
+     "イェジュン ウインク",
+     "イェジュン 角膜"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby regret they cannot zoom in on the sweating scene",
+    "summary": "Yejun claims about 400 practice winks scraped his cornea a little, and that the wink means he loves fans even at that cost",
     "keywords": [
-     "zoom in",
-     "sweating"
+     "wink",
+     "cornea"
     ],
     "queries": [
-     "Yejun zoom in sweating",
-     "Yejun zoom in"
+     "Yejun wink",
+     "Yejun cornea"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比看到開始流汗的片段，可惜影片不能放大",
+    "summary": "藝俊說這個wink練了約400次，眼角膜都磨掉一點，代表就算磨掉角膜也愛粉絲",
     "keywords": [
-     "流汗",
-     "放大"
+     "wink",
+     "眼角膜"
     ],
     "queries": [
-     "藝俊 流汗 放大",
+     "藝俊 wink",
+     "藝俊 眼角膜"
+    ]
+   }
+  },
+  {
+   "start": 2004,
+   "ko": "예준이 은호의 뒷목에 땀이 나 꽁지머리가 뭉쳤다며 매우 당황한 상태라고 해설하지만 영상 확대가 안 돼 아쉬워한다",
+   "ja": {
+    "summary": "イェジュンがウノの首筋の汗で後ろ髪が固まっていると指摘し、かなり動揺していると解説するが、拡大できず残念がる",
+    "keywords": [
+     "ウノ",
+     "汗"
+    ],
+    "queries": [
+     "イェジュン ウノ",
+     "イェジュン 汗"
+    ]
+   },
+   "en": {
+    "summary": "Yejun points out the sweat clumping the hair at Eunho’s nape as proof of panic, and laments that he can’t zoom in",
+    "keywords": [
+     "Eunho",
+     "sweat"
+    ],
+    "queries": [
+     "Yejun Eunho",
+     "Yejun sweat"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊指出銀虎後頸流汗、髮尾都黏在一起，說他非常慌張，可惜影片不能放大",
+    "keywords": [
+     "銀虎",
+     "流汗"
+    ],
+    "queries": [
+     "藝俊 銀虎",
      "藝俊 流汗"
     ]
    }
@@ -565,39 +786,39 @@
    }
   },
   {
-   "start": 2259,
-   "ko": "밤비가 운동을 피하는 예준을 헬스장에 집어 던지는 동작이라고 해설한다",
+   "start": 2223,
+   "ko": "운동을 피하는 예준을 헬스장에 집어 던지는 안무는 노아가 꼭 예준을 던져야겠다고 우기며 은호까지 꼬셔서 만들어졌다고 한다",
    "ja": {
-    "summary": "バンビ、運動を避けるイェジュンをジムに投げ込む動作だと解説",
+    "summary": "運動を避けるイェジュンをジムに投げ込む振付は、ノアが絶対にイェジュンを投げると言い張り、ウノまで誘ってできたという",
     "keywords": [
-     "ジム",
-     "投げ込む"
+     "振付",
+     "ジム"
     ],
     "queries": [
-     "バンビ ジム 投げ込む",
-     "バンビ ジム"
+     "イェジュン 振付",
+     "イェジュン ジム"
     ]
    },
    "en": {
-    "summary": "Bamby explains the move throws workout-avoiding Yejun into the gym",
+    "summary": "The move that hurls gym-dodging Yejun into the gym exists because Noah insisted on throwing him and talked Eunho into helping",
     "keywords": [
-     "throws",
+     "choreography",
      "gym"
     ],
     "queries": [
-     "Bamby throws gym",
-     "Bamby throws"
+     "Yejun choreography",
+     "Yejun gym"
     ]
    },
    "tw": {
-    "summary": "斑比解說動作是在把逃避運動的藝俊丟進健身房",
+    "summary": "把逃避健身的藝俊丟進健身房的舞步，是諾亞堅持一定要丟他，還拉銀虎加入才誕生的",
     "keywords": [
-     "丟進",
+     "舞步",
      "健身房"
     ],
     "queries": [
-     "斑比 丟進 健身房",
-     "斑比 丟進"
+     "藝俊 舞步",
+     "藝俊 健身房"
     ]
    }
   },
@@ -639,39 +860,150 @@
    }
   },
   {
-   "start": 2517,
-   "ko": "밤비가 은호가 직접 손에서 불을 켠다고 했던 말을 전한다",
+   "start": 2425,
+   "ko": "오토바이 꼬리를 맡은 예준이 앉으면서 웨이브라는 고급 기술을 넣었는데 카메라에 안 잡혔다며 직접 다시 보여 준다",
    "ja": {
-    "summary": "バンビ、ウノが手から火を出すと言っていたと伝える",
+    "summary": "バイクの後ろ部分を担当したイェジュンが、座りながらウェーブという高等技術を入れたのに映らなかったと、自ら再現する",
     "keywords": [
-     "火",
-     "出す"
+     "バイク",
+     "ウェーブ"
     ],
     "queries": [
-     "バンビ 火 出す",
-     "バンビ 火"
+     "イェジュン バイク",
+     "イェジュン ウェーブ"
     ]
    },
    "en": {
-    "summary": "Bamby recalls Eunho saying he would ignite fire from his hand",
+    "summary": "As the motorcycle’s tail, Yejun worked in an advanced body wave while crouching, but the camera missed it, so he reenacts it",
     "keywords": [
-     "ignite",
-     "fire from his hand"
+     "motorcycle",
+     "body wave"
     ],
     "queries": [
-     "Bamby ignite fire from his hand",
-     "Bamby ignite"
+     "Yejun motorcycle",
+     "Yejun body wave"
     ]
    },
    "tw": {
-    "summary": "斑比轉述銀虎說要從手中點出火焰",
+    "summary": "負責機車尾巴的藝俊說自己蹲下時加了波浪這種高級技巧，可惜沒被拍到，於是親自重現",
     "keywords": [
-     "點出",
-     "火焰"
+     "機車",
+     "波浪"
     ],
     "queries": [
-     "斑比 點出 火焰",
-     "斑比 點出"
+     "藝俊 機車",
+     "藝俊 波浪"
+    ]
+   }
+  },
+  {
+   "start": 2517,
+   "ko": "은호 손에서 불이 나가는 효과가 안 켜져 민망한 손만 남자 밤비가 내가 말만 안 했으면 아무도 몰랐을 거라고 한다",
+   "ja": {
+    "summary": "ウノの手から火が出るはずの演出が出ず、気まずい手だけが残り、バンビが自分が言わなければ誰も気づかなかったと言う",
+    "keywords": [
+     "ウノ",
+     "火の演出"
+    ],
+    "queries": [
+     "バンビ ウノ",
+     "バンビ 火の演出"
+    ]
+   },
+   "en": {
+    "summary": "The flame meant to shoot from Eunho’s hand never lit, leaving an awkward pose, and Bamby says nobody would’ve noticed if he’d kept quiet",
+    "keywords": [
+     "Eunho",
+     "flame effect"
+    ],
+    "queries": [
+     "Bamby Eunho",
+     "Bamby flame effect"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎手上該噴火的特效沒出來，只剩尷尬的手，斑比說要是自己不講根本沒人發現",
+    "keywords": [
+     "銀虎",
+     "噴火特效"
+    ],
+    "queries": [
+     "斑比 銀虎",
+     "斑比 噴火特效"
+    ]
+   }
+  },
+  {
+   "start": 2590,
+   "ko": "노아의 찰랑이는 머릿결을 본 예준이 공주라고 감탄하고 밤비는 이때 머리를 잘 감았나 보다고 한다",
+   "ja": {
+    "summary": "ノアのさらさらの髪を見たイェジュンがお姫様だと感嘆し、バンビはこの時ちゃんと髪を洗ったんだなと言う",
+    "keywords": [
+     "ノア",
+     "髪"
+    ],
+    "queries": [
+     "イェジュン ノア",
+     "イェジュン 髪"
+    ]
+   },
+   "en": {
+    "summary": "Yejun calls Noah a princess for his silky hair, and Bamby figures he must have washed it well that day",
+    "keywords": [
+     "Noah",
+     "silky hair"
+    ],
+    "queries": [
+     "Yejun Noah",
+     "Yejun silky hair"
+    ]
+   },
+   "tw": {
+    "summary": "看到諾亞飄逸的髮絲，藝俊讚嘆是公主，斑比說看來那天頭有好好洗",
+    "keywords": [
+     "諾亞",
+     "頭髮"
+    ],
+    "queries": [
+     "藝俊 諾亞",
+     "藝俊 頭髮"
+    ]
+   }
+  },
+  {
+   "start": 2640,
+   "ko": "노아가 고백했다가 차이는 장면을 예준이 자세히 해설하자 밤비가 많이 차여 본 것 같다고 놀린다",
+   "ja": {
+    "summary": "ノアが告白して振られる場面をイェジュンが詳しく解説すると、バンビがかなり振られ慣れているようだとからかう",
+    "keywords": [
+     "ノア",
+     "告白"
+    ],
+    "queries": [
+     "バンビ ノア",
+     "バンビ 告白"
+    ]
+   },
+   "en": {
+    "summary": "Yejun narrates Noah’s rejected confession in such detail that Bamby says he must have been turned down a lot",
+    "keywords": [
+     "Noah",
+     "rejected confession"
+    ],
+    "queries": [
+     "Bamby Noah",
+     "Bamby rejected confession"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊詳細解說諾亞告白被拒的段落，斑比笑他好像很常被甩",
+    "keywords": [
+     "諾亞",
+     "告白被拒"
+    ],
+    "queries": [
+     "斑比 諾亞",
+     "斑比 告白被拒"
     ]
    }
   },
@@ -746,6 +1078,117 @@
     "queries": [
      "藝俊 短暫舞步 反覆練習",
      "藝俊 短暫舞步"
+    ]
+   }
+  },
+  {
+   "start": 2870,
+   "ko": "무대에 들리던 팬들의 함성이 사실은 블래스트 직원들이 녹음한 목소리였다는 뒷이야기를 밝힌다",
+   "ja": {
+    "summary": "ステージに流れたファンの歓声が、実はVLASTの社員が録音した声だったという裏話を明かす",
+    "keywords": [
+     "裏話",
+     "歓声"
+    ],
+    "queries": [
+     "イェジュン 裏話",
+     "イェジュン 歓声"
+    ]
+   },
+   "en": {
+    "summary": "They reveal that the cheers heard on their stage were actually recorded by VLAST staff",
+    "keywords": [
+     "behind the scenes",
+     "cheers"
+    ],
+    "queries": [
+     "Yejun behind the scenes",
+     "Yejun cheers"
+    ]
+   },
+   "tw": {
+    "summary": "他們透露舞台上聽到的粉絲歡呼聲，其實是VLAST員工錄的",
+    "keywords": [
+     "幕後",
+     "歡呼聲"
+    ],
+    "queries": [
+     "藝俊 幕後",
+     "藝俊 歡呼聲"
+    ]
+   }
+  },
+  {
+   "start": 2963,
+   "ko": "엔딩 때 다섯 명이 손으로 PLAVE 글자를 만들려고 했는데 엔딩 요정으로 바뀌어 못 보여 줬다며 맡았던 글자를 하나씩 재현한다",
+   "ja": {
+    "summary": "エンディングで5人が手で「PLAVE」の文字を作る予定が、エンディングポーズに変わって見せられなかったと、一文字ずつ再現する",
+    "keywords": [
+     "エンディングポーズ",
+     "PLAVE"
+    ],
+    "queries": [
+     "イェジュン エンディングポーズ",
+     "イェジュン PLAVE"
+    ]
+   },
+   "en": {
+    "summary": "The five had planned to spell PLAVE with their hands at the end, but it was swapped for the ending pose, so the two recreate each letter",
+    "keywords": [
+     "ending pose",
+     "PLAVE letters"
+    ],
+    "queries": [
+     "Yejun ending pose",
+     "Yejun PLAVE letters"
+    ]
+   },
+   "tw": {
+    "summary": "原本結尾五人要用手比出PLAVE，卻改成結尾特寫沒能展示，兩人逐字重現",
+    "keywords": [
+     "結尾姿勢",
+     "PLAVE"
+    ],
+    "queries": [
+     "藝俊 結尾姿勢",
+     "藝俊 PLAVE"
+    ]
+   }
+  },
+  {
+   "start": 3027,
+   "ko": "직원들이 부른 응원법 풀 버전을 틀어 달라고 하자 파일을 휴지통에서 찾아야 한다는 답이 돌아온다",
+   "ja": {
+    "summary": "社員が歌った応援法のフルバージョンを流してほしいと頼むと、ファイルをごみ箱から探さなければならないという返事が来る",
+    "keywords": [
+     "応援法",
+     "ごみ箱"
+    ],
+    "queries": [
+     "バンビ 応援法",
+     "バンビ ごみ箱"
+    ]
+   },
+   "en": {
+    "summary": "They ask to hear the staff’s full fan chant recording, only to learn the file has to be dug out of the trash folder",
+    "keywords": [
+     "fan chant",
+     "trash folder"
+    ],
+    "queries": [
+     "Bamby fan chant",
+     "Bamby trash folder"
+    ]
+   },
+   "tw": {
+    "summary": "兩人想聽員工錄的完整版應援，卻得知檔案要從資源回收桶裡找",
+    "keywords": [
+     "應援法",
+     "資源回收桶"
+    ],
+    "queries": [
+     "斑比 應援法",
+     "斑比 資源回收桶"
     ]
    }
   },
@@ -867,42 +1310,75 @@
   },
   {
    "start": 3399,
-   "ko": "예준과 밤비가 도가니탕을 가끔 먹는다는 말로 음식 취향을 나눈다",
+   "ko": "감동의 도가니라는 말이 도가니탕으로 번지자 밤비가 도가니를 찍어 먹는 소스가 맛있다고 설명한다",
    "ja": {
-    "summary": "イェジュンとバンビ、時々トガニタンを食べると食の好みを話す",
+    "summary": "「感動のるつぼ（トガニ）」がトガニタンというスープの話になり、バンビがトガニをつけて食べるソースがおいしいと語る",
     "keywords": [
      "トガニタン",
-     "スープ料理",
-     "牛の膝"
+     "ソース"
     ],
     "queries": [
-     "イェジュン トガニタン スープ料理",
-     "イェジュン トガニタン"
+     "バンビ トガニタン",
+     "バンビ ソース"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby share food tastes including occasional ox knee soup",
+    "summary": "A pun on being “moved to the melting pot” turns into doganitang, and Bamby raves about the soup’s dipping sauce",
     "keywords": [
-     "ox knee soup",
-     "meal preferences",
-     "soup dish",
-     "ox knee"
+     "doganitang",
+     "dipping sauce"
     ],
     "queries": [
-     "Yejun ox knee soup meal preferences",
-     "Yejun ox knee soup"
+     "Bamby doganitang",
+     "Bamby dipping sauce"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比聊到偶爾吃牛膝骨湯等飲食口味",
+    "summary": "「感動的坩堝（dogani）」變成牛膝湯的雙關，斑比便介紹沾牛膝的醬料有多好吃",
     "keywords": [
-     "牛膝骨湯",
-     "湯品",
-     "牛膝"
+     "牛膝湯",
+     "沾醬"
     ],
     "queries": [
-     "藝俊 牛膝骨湯 湯品",
-     "藝俊 牛膝骨湯"
+     "斑比 牛膝湯",
+     "斑比 沾醬"
+    ]
+   }
+  },
+  {
+   "start": 3447,
+   "ko": "밤비가 자꾸 춤으로 스포하려 하자 예준이 비명을 지르며 막고 자기는 스포 판독기가 아니라 목숨 걸고 말리는 거라고 한다",
+   "ja": {
+    "summary": "バンビが踊りで何度もネタバレしようとし、イェジュンが悲鳴を上げて阻止し、自分はネタバレ判定機ではなく命がけで止めているのだと言う",
+    "keywords": [
+     "ネタバレ",
+     "悲鳴"
+    ],
+    "queries": [
+     "イェジュン ネタバレ",
+     "イェジュン 悲鳴"
+    ]
+   },
+   "en": {
+    "summary": "Bamby keeps dancing out spoilers, and a screaming Yejun says he’s no spoiler detector, he’s risking his life to stop them",
+    "keywords": [
+     "spoiler",
+     "screaming"
+    ],
+    "queries": [
+     "Yejun spoiler",
+     "Yejun screaming"
+    ]
+   },
+   "tw": {
+    "summary": "斑比一直用舞蹈劇透，藝俊尖叫阻止，說自己不是劇透判讀機，而是拼命在攔",
+    "keywords": [
+     "劇透",
+     "尖叫"
+    ],
+    "queries": [
+     "藝俊 劇透",
+     "藝俊 尖叫"
     ]
    }
   },
@@ -940,6 +1416,43 @@
     "queries": [
      "藝俊 Why? 爆雷片段",
      "藝俊 Why? 回歸製作"
+    ]
+   }
+  },
+  {
+   "start": 3634,
+   "ko": "지구에는 전화하면 밥을 가져다준다는 밤비의 말에 누가 배달하냐고 묻던 예준이 부엉이나 독수리가 던져 주고 갈 거라고 한다",
+   "ja": {
+    "summary": "地球では電話すればご飯が届くとバンビが言い、誰が配達するのかという話から、イェジュンがフクロウやワシが落としていくのだろうと言う",
+    "keywords": [
+     "地球",
+     "デリバリー"
+    ],
+    "queries": [
+     "バンビ 地球",
+     "バンビ デリバリー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby marvels that on Earth food comes when you call, and they conclude owls and eagles must be dropping it off",
+    "keywords": [
+     "Earth",
+     "food delivery"
+    ],
+    "queries": [
+     "Bamby Earth",
+     "Bamby food delivery"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說地球上打電話就有人送飯，兩人討論是誰送的，藝俊猜是貓頭鷹或老鷹丟下來的",
+    "keywords": [
+     "地球",
+     "外送"
+    ],
+    "queries": [
+     "斑比 地球",
+     "斑比 外送"
     ]
    }
   },
@@ -985,41 +1498,38 @@
   },
   {
    "start": 3874,
-   "ko": "예준이 자기가 뭔가 공개하고 싶어 몸이 근질근질해 보인다는 팬의 글을 읽는다",
+   "ko": "노아가 뭔가 공개하고 싶어 몸이 근질근질하지 않냐고 쓴 글을 읽은 예준이 1년에 한 번 흑화하는데 오늘은 예외로 할까 고민한다",
    "ja": {
-    "summary": "イェジュン、何かを公開したくてうずうずしているようだとの投稿を読む",
+    "summary": "ノアの「何か公開したくてうずうずしているでしょ」という書き込みを読んだイェジュンが、年に1度の闇落ちを今日してしまおうかと悩む",
     "keywords": [
-     "公開したくて",
-     "うずうず",
-     "カムバック制作"
+     "ネタバレ",
+     "闇落ち"
     ],
     "queries": [
-     "イェジュン 公開したくて うずうず",
-     "イェジュン 公開したくて カムバック制作"
+     "イェジュン ネタバレ",
+     "イェジュン 闇落ち"
     ]
    },
    "en": {
-    "summary": "Yejun reads that he seems itching to reveal something",
+    "summary": "Noah posts that Yejun must be itching to reveal something, and Yejun, who goes rogue once a year, considers making an exception today",
     "keywords": [
-     "itching",
-     "reveal something",
-     "comeback production"
+     "spoiler",
+     "going rogue"
     ],
     "queries": [
-     "Yejun itching reveal something",
-     "Yejun itching comeback production"
+     "Yejun spoiler",
+     "Yejun going rogue"
     ]
    },
    "tw": {
-    "summary": "藝俊唸出他看起來心癢難耐想公開東西的留言",
+    "summary": "諾亞留言說藝俊一定很想公開什麼吧，一年黑化一次的藝俊考慮今天要不要破例",
     "keywords": [
-     "心癢難耐",
-     "公開東西",
-     "回歸製作"
+     "劇透",
+     "黑化"
     ],
     "queries": [
-     "藝俊 心癢難耐 公開東西",
-     "藝俊 心癢難耐 回歸製作"
+     "藝俊 劇透",
+     "藝俊 黑化"
     ]
    }
   },
@@ -1060,6 +1570,43 @@
     "queries": [
      "藝俊 做什麼都 可愛",
      "藝俊 做什麼都 回歸製作"
+    ]
+   }
+  },
+  {
+   "start": 4116,
+   "ko": "예준이 방송 전 밤비가 흥얼거리고 방귀 뀌는 것까지 팬카페에 생중계했다고 하자 전혀 몰랐던 밤비가 무섭다고 한다",
+   "ja": {
+    "summary": "イェジュンが、配信前にバンビが鼻歌を歌う様子やおならの話までファンカフェに実況していたと明かし、知らなかったバンビが怖がる",
+    "keywords": [
+     "ファンカフェ",
+     "実況"
+    ],
+    "queries": [
+     "イェジュン ファンカフェ",
+     "イェジュン 実況"
+    ]
+   },
+   "en": {
+    "summary": "Yejun admits he live-posted Bamby’s every pre-stream move on the fan cafe, humming and farts included, and Bamby is horrified",
+    "keywords": [
+     "fan cafe",
+     "live-posting"
+    ],
+    "queries": [
+     "Yejun fan cafe",
+     "Yejun live-posting"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊坦白直播前把斑比哼歌、放屁等一舉一動都在粉絲咖啡館實況轉播，毫不知情的斑比直呼可怕",
+    "keywords": [
+     "粉絲咖啡館",
+     "實況"
+    ],
+    "queries": [
+     "藝俊 粉絲咖啡館",
+     "藝俊 實況"
     ]
    }
   },
@@ -1178,9 +1725,9 @@
   },
   {
    "start": 4653,
-   "ko": "예준과 밤비가 귀와 고막에 금을 넣었다며 노래를 칭찬한다",
+   "ko": "예준이 You Are So Beautiful을 부르고 나자 밤비가 지금 고막에 금을 넣었다며 칭찬한다",
    "ja": {
-    "summary": "イェジュンとバンビ、耳と鼓膜に金を入れたと歌声を絶賛",
+    "summary": "イェジュンが「You Are So Beautiful」を歌い終えると、バンビが鼓膜に金を入れてもらったと褒める",
     "keywords": [
      "金",
      "歌声"
@@ -1191,7 +1738,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby praise singing as putting gold in their eardrums",
+    "summary": "After Yejun sings “You Are So Beautiful,” Bamby says his eardrums have just been lined with gold",
     "keywords": [
      "gold",
      "eardrums"
@@ -1202,7 +1749,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比稱讚歌聲像在耳膜鍍金",
+    "summary": "藝俊唱完〈You Are So Beautiful〉，斑比稱讚說耳膜像鍍了金",
     "keywords": [
      "耳膜",
      "金"
@@ -1476,6 +2023,43 @@
    }
   },
   {
+   "start": 5891,
+   "ko": "노래방이 끝나고 춤을 추겠다는 예준의 말에 웃음이 나오자 예준이 저는 댄스 가수라며 춤을 동반해서 무대를 한다고 강조한다",
+   "ja": {
+    "summary": "カラオケの後に踊ると言うイェジュンに笑いが起き、イェジュンが自分はダンス歌手で、踊りながらステージに立っていると力説する",
+    "keywords": [
+     "ダンス歌手",
+     "ムキになる"
+    ],
+    "queries": [
+     "イェジュン ダンス歌手",
+     "イェジュン ムキになる"
+    ]
+   },
+   "en": {
+    "summary": "Yejun announces he’ll dance after karaoke, Bamby laughs, and Yejun insists he’s a dance singer who performs with choreography",
+    "keywords": [
+     "dance singer",
+     "indignant"
+    ],
+    "queries": [
+     "Yejun dance singer",
+     "Yejun indignant"
+    ]
+   },
+   "tw": {
+    "summary": "唱完歌藝俊說想跳舞，斑比笑了出來，他認真強調自己是舞蹈歌手、表演都有跳舞",
+    "keywords": [
+     "舞蹈歌手",
+     "不服氣"
+    ],
+    "queries": [
+     "藝俊 舞蹈歌手",
+     "藝俊 不服氣"
+    ]
+   }
+  },
+  {
    "start": 6000,
    "ko": "예준과 밤비가 퀸카 챌린지의 거울 버전을 찾는다",
    "ja": {
@@ -1605,6 +2189,43 @@
    }
   },
   {
+   "start": 6318,
+   "ko": "퀸카를 금방 소화한 예준에게 밤비가 연습해 온 거라고 몰아가자 예준이 플레이브를 걸고 연습 안 했다고 한다",
+   "ja": {
+    "summary": "「Queencard」をすぐに踊りこなしたイェジュンに、バンビが練習してきたと決めつけ、イェジュンはPLAVEを懸けてしていないと言う",
+    "keywords": [
+     "Queencard",
+     "疑い"
+    ],
+    "queries": [
+     "イェジュン Queencard",
+     "イェジュン 疑い"
+    ]
+   },
+   "en": {
+    "summary": "Yejun nails “Queencard” so fast that Bamby accuses him of practicing, and Yejun swears on PLAVE that he didn’t",
+    "keywords": [
+     "Queencard",
+     "accusation"
+    ],
+    "queries": [
+     "Yejun Queencard",
+     "Yejun accusation"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊很快就跳好〈Queencard〉，斑比硬說他偷練過，藝俊拿PLAVE發誓沒有",
+    "keywords": [
+     "Queencard",
+     "偷練"
+    ],
+    "queries": [
+     "藝俊 Queencard",
+     "藝俊 偷練"
+    ]
+   }
+  },
+  {
    "start": 6388,
    "ko": "예준이 퀸카를 춘 뒤 춤 서열 4위로 불리고 형 진짜 잘했다는 칭찬까지 듣는다",
    "ja": {
@@ -1649,87 +2270,75 @@
   },
   {
    "start": 6469,
-   "ko": "예준과 밤비가 에스파의 Spicy를 보여 달라고 한다",
+   "ko": "멋있는 춤을 못 본 걸로 하자던 예준이 에스파의 Spicy 안무를 보고는 너무 맵다며 다른 곡을 찾는다",
    "ja": {
-    "summary": "イェジュンとバンビ、aespaのSpicyを見せてと言う",
+    "summary": "かっこいい振付を見なかったことにしようと言ったイェジュンが、aespaの「Spicy」を見て辛すぎると言い、別の曲を探す",
     "keywords": [
-     "aespa",
      "Spicy",
-     "ダンスチャレンジ",
-     "ダンス練習"
+     "aespa"
     ],
     "queries": [
-     "イェジュン aespa Spicy",
-     "イェジュン aespa ダンスチャレンジ"
+     "イェジュン Spicy",
+     "イェジュン aespa"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby ask to see aespa’s Spicy",
+    "summary": "Yejun asks everyone to pretend they never saw one cool dance, then finds aespa’s “Spicy” too spicy and looks for another song",
     "keywords": [
-     "aespa",
      "Spicy",
-     "dance challenge",
-     "dance practice"
+     "aespa"
     ],
     "queries": [
-     "Yejun aespa Spicy",
-     "Yejun aespa dance challenge"
+     "Yejun Spicy",
+     "Yejun aespa"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比喊要看aespa的Spicy",
+    "summary": "藝俊說帥氣的舞步就當沒看到，看了aespa的〈Spicy〉又說太辣，只好找別首",
     "keywords": [
-     "aespa",
      "Spicy",
-     "舞蹈挑戰",
-     "舞蹈練習"
+     "aespa"
     ],
     "queries": [
-     "藝俊 aespa Spicy",
-     "藝俊 aespa 舞蹈挑戰"
+     "藝俊 Spicy",
+     "藝俊 aespa"
     ]
    }
   },
   {
    "start": 6676,
-   "ko": "예준과 밤비가 안무에서 그루브를 주는 방법을 짚는다",
+   "ko": "뿜뿜까지 금방 익힌 예준이 도은호 보고 있냐며 이게 너와 나의 차이라고 으스대고 지금까지 댄서 남예은이었다고 인사한다",
    "ja": {
-    "summary": "イェジュンとバンビ、振付にグルーヴを出す方法を説明",
+    "summary": "「BBoom BBoom」まですぐ覚えたイェジュンが、ウノ見てるか、これがお前と俺の差だと得意げに言い、ダンサーのナム・イェウンでしたと挨拶する",
     "keywords": [
-     "グルーヴ",
-     "方法",
-     "ダンスチャレンジ",
-     "ダンス練習"
+     "BBoom BBoom",
+     "ウノ"
     ],
     "queries": [
-     "イェジュン グルーヴ 方法",
-     "イェジュン グルーヴ ダンスチャレンジ"
+     "イェジュン BBoom BBoom",
+     "イェジュン ウノ"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby point out how to add groove to the choreography",
+    "summary": "Having picked up “BBoom BBoom” too, Yejun calls out Eunho, “This is the difference between us,” and signs off as dancer Nam Yeeun",
     "keywords": [
-     "add groove",
-     "choreography",
-     "dance challenge",
-     "dance practice"
+     "BBoom BBoom",
+     "Eunho"
     ],
     "queries": [
-     "Yejun add groove choreography",
-     "Yejun add groove dance challenge"
+     "Yejun BBoom BBoom",
+     "Yejun Eunho"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比說明編舞如何加入律動感",
+    "summary": "很快學會〈BBoom BBoom〉的藝俊得意地說銀虎你在看嗎，這就是我和你的差距，還自稱舞者南藝恩",
     "keywords": [
-     "律動感",
-     "舞蹈技巧",
-     "舞蹈挑戰",
-     "舞蹈練習"
+     "BBoom BBoom",
+     "銀虎"
     ],
     "queries": [
-     "藝俊 律動感 舞蹈技巧",
-     "藝俊 律動感 舞蹈挑戰"
+     "藝俊 BBoom BBoom",
+     "藝俊 銀虎"
     ]
    }
   },

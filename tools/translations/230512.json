@@ -114,6 +114,43 @@
    }
   },
   {
+   "start": 617,
+   "ko": "크레이지 아케이드에 모인 직원들을 예준이 모션캡처 담당은 모뚝스, 쌈무로 불리는 직원은 쌈뚝스라고 소개한다",
+   "ja": {
+    "summary": "「クレイジーアーケード」に集まった会社の人を、イェジュンがモーションキャプチャー担当はモットゥクス、サンムと呼ばれる人はサムトゥクスだと紹介する",
+    "keywords": [
+     "トゥクス",
+     "クレイジーアーケード"
+    ],
+    "queries": [
+     "イェジュン トゥクス",
+     "イェジュン クレイジーアーケード"
+    ]
+   },
+   "en": {
+    "summary": "Yejun introduces the staff joining “Crazy Arcade”: the motion capture one is Mottuks, and the one they call “Ssammu” is Ssamttuks",
+    "keywords": [
+     "Dduks",
+     "Crazy Arcade"
+    ],
+    "queries": [
+     "Yejun Dduks",
+     "Yejun Crazy Arcade"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊介紹一起玩《爆爆王》的員工：負責動作捕捉的是Mottuks，被叫做醃蘿蔔的是Ssamttuks",
+    "keywords": [
+     "Dduks",
+     "爆爆王"
+    ],
+    "queries": [
+     "藝俊 Dduks",
+     "藝俊 爆爆王"
+    ]
+   }
+  },
+  {
    "start": 655,
    "ko": "예준이 디자인 뚝쓰라는 닉네임을 읽는다",
    "ja": {
@@ -229,39 +266,76 @@
    }
   },
   {
-   "start": 1172,
-   "ko": "예준이 마음처럼 플레이가 안 된다며 실력을 아쉬워한다",
+   "start": 1098,
+   "ko": "크아 대결 중 쌈뚝스가 갑자기 사라지자 예준과 노아가 현질하러 간 거 아니냐며 현질은 오버라고 한다",
    "ja": {
-    "summary": "イェジュン、思い通りに操作できず腕前を残念がる",
+    "summary": "「クレイジーアーケード」対決中にサムトゥクスが急に消え、イェジュンとノアが課金しに行ったのでは、課金はやりすぎだと言う",
     "keywords": [
-     "操作",
-     "腕前"
+     "課金",
+     "クレイジーアーケード"
     ],
     "queries": [
-     "イェジュン 操作 腕前",
-     "イェジュン 操作"
+     "イェジュン 課金",
+     "イェジュン クレイジーアーケード"
     ]
    },
    "en": {
-    "summary": "Yejun laments his gaming skills when controls do not go as planned",
+    "summary": "Ssamttuks vanishes mid–“Crazy Arcade” match, and Yejun and Noah suspect a trip to the cash shop, calling that going too far",
     "keywords": [
-     "gaming skills",
-     "controls"
+     "cash items",
+     "Crazy Arcade"
     ],
     "queries": [
-     "Yejun gaming skills controls",
-     "Yejun gaming skills"
+     "Yejun cash items",
+     "Yejun Crazy Arcade"
     ]
    },
    "tw": {
-    "summary": "藝俊因操作不如預期而對自己的遊戲技術感到可惜",
+    "summary": "《爆爆王》對戰中Ssamttuks突然消失，藝俊和諾亞懷疑他去課金，直說課金太誇張",
     "keywords": [
-     "操作",
-     "遊戲技術"
+     "課金",
+     "爆爆王"
     ],
     "queries": [
-     "藝俊 操作 遊戲技術",
-     "藝俊 操作"
+     "藝俊 課金",
+     "藝俊 爆爆王"
+    ]
+   }
+  },
+  {
+   "start": 1172,
+   "ko": "예준이 아이템만 먹는 맵 말고 죽이는 맵으로 가자며 상대를 물방울로 암살하겠다고 한다",
+   "ja": {
+    "summary": "イェジュンが、アイテムを取るだけのマップではなく倒すマップにしようと言い、水風船で暗殺すると宣言する",
+    "keywords": [
+     "暗殺",
+     "クレイジーアーケード"
+    ],
+    "queries": [
+     "イェジュン 暗殺",
+     "イェジュン クレイジーアーケード"
+    ]
+   },
+   "en": {
+    "summary": "Yejun wants a map for killing rather than collecting items, and vows to assassinate everyone with water balloons",
+    "keywords": [
+     "assassination",
+     "Crazy Arcade"
+    ],
+    "queries": [
+     "Yejun assassination",
+     "Yejun Crazy Arcade"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說不要只撿道具的地圖，要換能打倒對手的，揚言用水球暗殺大家",
+    "keywords": [
+     "暗殺",
+     "爆爆王"
+    ],
+    "queries": [
+     "藝俊 暗殺",
+     "藝俊 爆爆王"
     ]
    }
   },
@@ -299,6 +373,43 @@
     "queries": [
      "藝俊 房間人數 8 人",
      "藝俊 房間人數"
+    ]
+   }
+  },
+  {
+   "start": 1355,
+   "ko": "노아가 자기 팀 뚝스들이 못해서 자꾸 죽는다고 하자 예준이 노로롱이 좀 더 분발해야 한다고 받아친다",
+   "ja": {
+    "summary": "ノアが自分のチームのトゥクスが下手だからやられると言うと、イェジュンがノロロンこそもっと頑張れと言い返す",
+    "keywords": [
+     "言い訳",
+     "ノロロン"
+    ],
+    "queries": [
+     "ノア 言い訳",
+     "ノア ノロロン"
+    ]
+   },
+   "en": {
+    "summary": "Noah blames his losing streak on the weak Dduks on his team, and Yejun shoots back that Norong is the one who needs to step up",
+    "keywords": [
+     "excuse",
+     "Nororong"
+    ],
+    "queries": [
+     "Noah excuse",
+     "Noah Nororong"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞怪隊上的Dduks太弱害他一直死，藝俊回嗆是Nororong自己該加油",
+    "keywords": [
+     "藉口",
+     "Nororong"
+    ],
+    "queries": [
+     "諾亞 藉口",
+     "諾亞 Nororong"
     ]
    }
   },
@@ -410,6 +521,43 @@
     "queries": [
      "藝俊 漂浮 眼鏡",
      "藝俊 漂浮"
+    ]
+   }
+  },
+  {
+   "start": 1795,
+   "ko": "아이템을 하나도 못 먹었다며 투덜대는 예준에게 노아가 예로롱 씨 변명하지 마라며 팀원들과 잡으러 간다",
+   "ja": {
+    "summary": "アイテムが一つも取れないとぼやくイェジュンに、ノアがイェロロンさん言い訳しないでと言い、仲間と捕まえに行く",
+    "keywords": [
+     "言い訳",
+     "クレイジーアーケード"
+    ],
+    "queries": [
+     "イェジュン 言い訳",
+     "イェジュン クレイジーアーケード"
+    ]
+   },
+   "en": {
+    "summary": "Yejun grumbles that he hasn’t gotten a single item, and Noah tells “Yerorong” to quit making excuses and hunts him down",
+    "keywords": [
+     "excuses",
+     "Crazy Arcade"
+    ],
+    "queries": [
+     "Yejun excuses",
+     "Yejun Crazy Arcade"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊抱怨一個道具都沒撿到，諾亞說「Yerorong別找藉口」，帶隊友去抓他",
+    "keywords": [
+     "藉口",
+     "爆爆王"
+    ],
+    "queries": [
+     "藝俊 藉口",
+     "藝俊 爆爆王"
     ]
    }
   },
@@ -569,39 +717,38 @@
   },
   {
    "start": 2342,
-   "ko": "예준이 제대로 했을 때는 끝까지 살아남았다며 팬들에게 확인받는다",
+   "ko": "작업하러 떠나는 노아가 제대로 했을 때는 끝까지 살아남았다며 일부러 봐준 거라고 하자 예준이 얄밉다고 한다",
    "ja": {
-    "summary": "イェジュン、ちゃんとできた時は最後まで生き残ったと確認を求める",
+    "summary": "作業に向かうノアが、本気を出した時は最後まで生き残った、わざと手加減したのだと言い、イェジュンが憎たらしいと言う",
     "keywords": [
-     "最後まで",
-     "生き残った"
+     "手加減",
+     "強がり"
     ],
     "queries": [
-     "イェジュン 最後まで 生き残った",
-     "イェジュン 最後まで"
+     "ノア 手加減",
+     "ノア 強がり"
     ]
    },
    "en": {
-    "summary": "Yejun asks fans to confirm he survived to the end when he played properly",
+    "summary": "Leaving to go work on music, Noah claims he survived to the end whenever he got serious and was just going easy, and Yejun finds it infuriating",
     "keywords": [
-     "survived",
-     "to the end"
+     "going easy",
+     "bluffing"
     ],
     "queries": [
-     "Yejun survived to the end",
-     "Yejun survived"
+     "Noah going easy",
+     "Noah bluffing"
     ]
    },
    "tw": {
-    "summary": "藝俊請粉絲確認他認真玩時有活到最後",
+    "summary": "要去工作的諾亞說自己認真時都活到最後，其他是故意放水，藝俊說他很欠揍",
     "keywords": [
-     "活到",
-     "Crazy Arcade",
-     "水球遊戲"
+     "放水",
+     "逞強"
     ],
     "queries": [
-     "藝俊 活到 Crazy Arcade",
-     "藝俊 活到 水球遊戲"
+     "諾亞 放水",
+     "諾亞 逞強"
     ]
    }
   },
@@ -835,39 +982,76 @@
    }
   },
   {
-   "start": 3778,
-   "ko": "예준이 전날 소모임까지는 허락했다고 선을 긋는다",
+   "start": 3741,
+   "ko": "예준이 전날 방송에서 라인을 만들려던 은호와 하민을 지켜보고 있다며 소모임까지만 허락했고 은호는 야망이 있다고 한다",
    "ja": {
-    "summary": "イェジュン、前日に許可したのは同好会までだと線を引く",
+    "summary": "イェジュンが、前日の配信でラインを作ろうとしたウノとハミンを見張っていると言い、許すのは同好会まで、ウノには野望があると言う",
     "keywords": [
-     "同好会",
-     "線を引く"
+     "イェライン",
+     "野望"
     ],
     "queries": [
-     "イェジュン 同好会 線を引く",
-     "イェジュン 同好会"
+     "イェジュン イェライン",
+     "イェジュン 野望"
     ]
    },
    "en": {
-    "summary": "Yejun clarifies the previous day’s permission extended only to small clubs",
+    "summary": "Yejun warns Eunho and Hamin he’s watching after their bid to start a line: he only approved a small club, and Eunho has ambitions",
     "keywords": [
-     "permission",
-     "small clubs"
+     "Ye line",
+     "ambition"
     ],
     "queries": [
-     "Yejun permission small clubs",
-     "Yejun permission"
+     "Yejun Ye line",
+     "Yejun ambition"
     ]
    },
    "tw": {
-    "summary": "藝俊澄清前一天只允許成立小社團",
+    "summary": "藝俊說正盯著前一天想另立門派的銀虎和河玟，只准他們辦小社團，還說銀虎很有野心",
     "keywords": [
-     "允許",
-     "小社團"
+     "藝line",
+     "野心"
     ],
     "queries": [
-     "藝俊 允許 小社團",
-     "藝俊 允許"
+     "藝俊 藝line",
+     "藝俊 野心"
+    ]
+   }
+  },
+  {
+   "start": 3827,
+   "ko": "예준이 1년에 한 번 흑화하는 날이 오늘이라며 악마 예준이를 보여 주겠다고 한다",
+   "ja": {
+    "summary": "イェジュンが、1年に一度闇堕ちする日が今日だと言い、悪魔イェジュンを見せると宣言する",
+    "keywords": [
+     "闇堕ちイェジュン",
+     "悪魔"
+    ],
+    "queries": [
+     "イェジュン 闇堕ちイェジュン",
+     "イェジュン 悪魔"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he turns dark once a year, today is that day, and everyone’s about to meet Devil Yejun",
+    "keywords": [
+     "dark Yejun",
+     "devil"
+    ],
+    "queries": [
+     "Yejun dark Yejun",
+     "Yejun devil"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己一年會黑化一次，就是今天，要讓大家見識惡魔藝俊",
+    "keywords": [
+     "黑化藝俊",
+     "惡魔"
+    ],
+    "queries": [
+     "藝俊 黑化藝俊",
+     "藝俊 惡魔"
     ]
    }
   },
@@ -912,38 +1096,38 @@
   },
   {
    "start": 3984,
-   "ko": "예준이 휘혈이는 주로 밤에 나타난다고 설명한다",
+   "ko": "흑화한 예준이 나는 진짜 나쁜 악마라며 휘혈이는 주로 밤에 나타나고 돌고래인 자기는 흑화하면 범고래가 된다고 한다",
    "ja": {
-    "summary": "イェジュン、フィヒョリは主に夜に現れると説明",
+    "summary": "闇堕ちしたイェジュンが、自分は悪い悪魔だと言い、フィヒョリは主に夜に現れ、イルカの自分は闇堕ちするとシャチになると言う",
     "keywords": [
-     "フィヒョリ",
-     "夜"
+     "闇堕ちイェジュン",
+     "シャチ"
     ],
     "queries": [
-     "イェジュン フィヒョリ 夜",
-     "イェジュン フィヒョリ"
+     "イェジュン 闇堕ちイェジュン",
+     "イェジュン シャチ"
     ]
    },
    "en": {
-    "summary": "Yejun explains Huihyeol mostly appears at night",
+    "summary": "Dark Yejun declares himself a truly wicked devil, says Huihyeol comes out mostly at night, and that his dolphin self turns into an orca",
     "keywords": [
-     "Huihyeol",
-     "at night"
+     "dark Yejun",
+     "orca"
     ],
     "queries": [
-     "Yejun Huihyeol at night",
-     "Yejun Huihyeol"
+     "Yejun dark Yejun",
+     "Yejun orca"
     ]
    },
    "tw": {
-    "summary": "藝俊解釋Huihyeol大多在晚上出現",
+    "summary": "黑化的藝俊自稱是壞惡魔，說Huihyeol通常晚上才出現，而海豚的自己黑化後會變成虎鯨",
     "keywords": [
-     "Huihyeol",
-     "晚上"
+     "黑化藝俊",
+     "虎鯨"
     ],
     "queries": [
-     "藝俊 Huihyeol 晚上",
-     "藝俊 Huihyeol"
+     "藝俊 黑化藝俊",
+     "藝俊 虎鯨"
     ]
    }
   },
@@ -1212,38 +1396,38 @@
   },
   {
    "start": 5197,
-   "ko": "예준이 오마카세는 자신이 사 줘야 한다고 말한다",
+   "ko": "팬들의 오마카세는 당연히 자기가 산다던 예준이 매니저가 잘 먹겠다고 하자 번복하더니 청구는 윌리엄 대표님 카드로 하려 한다",
    "ja": {
-    "summary": "イェジュン、おまかせは自分がおごるべきだと言う",
+    "summary": "ファンのおまかせは当然自分が払うと言ったイェジュンが、マネージャーがごちそうさまと書くと撤回し、ウィリアム代表のカードを使おうとする",
     "keywords": [
      "おまかせ",
-     "おごる"
+     "代表のカード"
     ],
     "queries": [
-     "イェジュン おまかせ おごる",
-     "イェジュン おまかせ"
+     "イェジュン おまかせ",
+     "イェジュン 代表のカード"
     ]
    },
    "en": {
-    "summary": "Yejun says he should pay for the omakase",
+    "summary": "Yejun says of course he’ll treat fans to omakase, backtracks when the manager says thanks for the meal, then eyes CEO William’s card",
     "keywords": [
-     "pay",
-     "omakase"
+     "omakase",
+     "CEO’s card"
     ],
     "queries": [
-     "Yejun pay omakase",
-     "Yejun pay"
+     "Yejun omakase",
+     "Yejun CEO’s card"
     ]
    },
    "tw": {
-    "summary": "藝俊說無菜單料理應該由自己請客",
+    "summary": "藝俊說粉絲的無菜單料理當然他請，經紀人一留言「謝謝招待」就反悔，還打算刷William代表的卡",
     "keywords": [
      "無菜單料理",
-     "請客"
+     "代表的卡"
     ],
     "queries": [
-     "藝俊 無菜單料理 請客",
-     "藝俊 無菜單料理"
+     "藝俊 無菜單料理",
+     "藝俊 代表的卡"
     ]
    }
   },
@@ -1318,6 +1502,117 @@
     "queries": [
      "藝俊 演戲 當演員",
      "藝俊 演戲"
+    ]
+   }
+  },
+  {
+   "start": 5428,
+   "ko": "노아의 프로틴빵 영상은 연기가 아니라 프로틴에 미친 친구를 직원이 그냥 찍은 거라고 예준이 폭로한다",
+   "ja": {
+    "summary": "ノアのプロテインパンの動画は演技ではなく、プロテインに夢中な友達を会社の人がただ撮っただけだとイェジュンが暴露する",
+    "keywords": [
+     "プロテインパン",
+     "ノア"
+    ],
+    "queries": [
+     "イェジュン プロテインパン",
+     "イェジュン ノア"
+    ]
+   },
+   "en": {
+    "summary": "Yejun reveals Noah’s protein bread video wasn’t acting at all: a staffer simply filmed a guy obsessed with protein",
+    "keywords": [
+     "protein bread",
+     "Noah"
+    ],
+    "queries": [
+     "Yejun protein bread",
+     "Yejun Noah"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊爆料諾亞的蛋白質麵包影片不是演的，是員工直接拍下沉迷蛋白質的他",
+    "keywords": [
+     "蛋白質麵包",
+     "諾亞"
+    ],
+    "queries": [
+     "藝俊 蛋白質麵包",
+     "藝俊 諾亞"
+    ]
+   }
+  },
+  {
+   "start": 5480,
+   "ko": "후배가 막걸리를 마시자고 하는 상황극에 예준이 신나서 사 주겠다고 하자 술을 좋아하는 복학생 선배 같다는 말을 듣는다",
+   "ja": {
+    "summary": "後輩がマッコリを飲もうと誘う寸劇で、イェジュンがノリノリでおごると言い、酒好きの復学生の先輩みたいだと言われる",
+    "keywords": [
+     "マッコリ",
+     "寸劇"
+    ],
+    "queries": [
+     "イェジュン マッコリ",
+     "イェジュン 寸劇"
+    ]
+   },
+   "en": {
+    "summary": "In a skit where a junior suggests makgeolli, Yejun jumps at treating them and gets called an older classmate who just loves to drink",
+    "keywords": [
+     "makgeolli",
+     "skit"
+    ],
+    "queries": [
+     "Yejun makgeolli",
+     "Yejun skit"
+    ]
+   },
+   "tw": {
+    "summary": "演學弟妹約喝馬格利的情境，藝俊興奮說要請客，被說像愛喝酒的復學學長",
+    "keywords": [
+     "馬格利",
+     "情境劇"
+    ],
+    "queries": [
+     "藝俊 馬格利",
+     "藝俊 情境劇"
+    ]
+   }
+  },
+  {
+   "start": 5551,
+   "ko": "오빠라는 말은 안 좋아하는 분도 많다며 조심스러워하던 예준이 딱 한 번만이라며 오빠가 많이 사랑한다고 말해 준다",
+   "ja": {
+    "summary": "「オッパ」という呼び方は苦手な人もいると慎重なイェジュンが、一度だけと言って「オッパがすごく愛してる」と言ってくれる",
+    "keywords": [
+     "オッパ",
+     "愛の言葉"
+    ],
+    "queries": [
+     "イェジュン オッパ",
+     "イェジュン 愛の言葉"
+    ]
+   },
+   "en": {
+    "summary": "Wary that not everyone likes him calling himself “oppa,” Yejun says it just this once: “Oppa loves you a lot”",
+    "keywords": [
+     "oppa",
+     "sweet words"
+    ],
+    "queries": [
+     "Yejun oppa",
+     "Yejun sweet words"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊擔心有人不喜歡「歐巴」這稱呼，說只講一次，接著說「歐巴很愛妳」",
+    "keywords": [
+     "歐巴",
+     "甜言蜜語"
+    ],
+    "queries": [
+     "藝俊 歐巴",
+     "藝俊 甜言蜜語"
     ]
    }
   },
@@ -1524,6 +1819,43 @@
     "queries": [
      "藝俊 人生 動力",
      "藝俊 人生 唸信"
+    ]
+   }
+  },
+  {
+   "start": 6282,
+   "ko": "예준이 멤버들끼리 모여도 팬 얘기밖에 안 한다며 연습생 때는 삶의 일부였던 팬들이 이제 삶의 전부라고 한다",
+   "ja": {
+    "summary": "イェジュンが、メンバーで集まってもファンの話ばかりだと言い、練習生の頃は人生の一部だったファンが今は人生のすべてだと言う",
+    "keywords": [
+     "ファン愛",
+     "感動"
+    ],
+    "queries": [
+     "イェジュン ファン愛",
+     "イェジュン 感動"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says the members talk of nothing but the fans, who went from part of their lives as trainees to everything now",
+    "keywords": [
+     "love for fans",
+     "touching"
+    ],
+    "queries": [
+     "Yejun love for fans",
+     "Yejun touching"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說成員聚在一起也只聊粉絲，練習生時粉絲是生活的一部分，現在是全部",
+    "keywords": [
+     "粉絲愛",
+     "感動"
+    ],
+    "queries": [
+     "藝俊 粉絲愛",
+     "藝俊 感動"
     ]
    }
   },

@@ -117,10 +117,47 @@
    }
   },
   {
-   "start": 683,
-   "ko": "노아가 원곡과 리메이크를 비교하며 잘가요를 부르겠다고 한다",
+   "start": 551,
+   "ko": "헬스장에서 무게를 치다 방귀를 우렁차게 뀌었다는 사연에 노아가 로켓이 날아가는 것과 같은 원리라며 리스펙한다고 한다",
    "ja": {
-    "summary": "ノア、原曲とリメイクを比べGoodbyeを歌うと言う",
+    "summary": "ジムで重量を上げながら大きなおならをしたという投稿に、ノアがロケットが飛ぶのと同じ原理だと言い、尊敬すると語る",
+    "keywords": [
+     "おなら",
+     "ロケット"
+    ],
+    "queries": [
+     "ノア おなら",
+     "ノア ロケット"
+    ]
+   },
+   "en": {
+    "summary": "A fan confesses to letting one rip mid-lift at the gym, and Noah hails it as the same principle that launches rockets",
+    "keywords": [
+     "fart",
+     "rocket"
+    ],
+    "queries": [
+     "Noah fart",
+     "Noah rocket"
+    ]
+   },
+   "tw": {
+    "summary": "聽眾投稿說在健身房舉重時放了響屁，諾亞說那跟火箭升空是同樣的原理，深表敬佩",
+    "keywords": [
+     "放屁",
+     "火箭"
+    ],
+    "queries": [
+     "諾亞 放屁",
+     "諾亞 火箭"
+    ]
+   }
+  },
+  {
+   "start": 683,
+   "ko": "방귀 사연의 신청곡은 벌써 일년인데 노아가 그때의 방귀를 잘 보내 주자며 정재욱의 잘가요로 바꿔 부른다",
+   "ja": {
+    "summary": "おならの投稿のリクエスト曲は別の曲だったが、ノアがあの時のおならを見送ろうとチョン・ジェウクの「さようなら」に変えて歌う",
     "keywords": [
      "リメイク",
      "チョン・ジェウク"
@@ -131,7 +168,7 @@
     ]
    },
    "en": {
-    "summary": "Noah compares the original and remake before singing Goodbye",
+    "summary": "The fart story came with a different song request, but Noah swaps in Jung Jae-wook’s farewell ballad to bid the fart goodbye",
     "keywords": [
      "remake",
      "Jung Jae-wook"
@@ -142,7 +179,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞比較原唱與翻唱版，預告演唱Goodbye",
+    "summary": "放屁投稿原本點的是別首歌，諾亞說要好好送走那個屁，改唱鄭在旭的〈再見〉",
     "keywords": [
      "翻唱版",
      "Jung Jae-wook"
@@ -232,9 +269,9 @@
   },
   {
    "start": 1085,
-   "ko": "노아가 일곱 살 아이들에게 아이돌 가수를 소개한 선생님의 사연을 읽는다",
+   "ko": "일곱 살 아이가 코미디 프로그램에서 들은 왜요 왜요 왜를 좋아한다고 말했다는 어린이집 선생님의 사연에 노아가 기뻐한다",
    "ja": {
-    "summary": "ノア、7歳の子供にアイドルを紹介した先生の投稿を読む",
+    "summary": "7歳の子がお笑い番組で聴いた「Why?」が大好きだと言ったという保育士の投稿に、ノアが喜ぶ",
     "keywords": [
      "7歳",
      "先生"
@@ -245,7 +282,7 @@
     ]
    },
    "en": {
-    "summary": "Noah reads a teacher’s account of introducing idols to seven-year-olds",
+    "summary": "Noah is delighted by a daycare teacher’s story of a seven-year-old who loves “Why?” after hearing it on a comedy show",
     "keywords": [
      "teacher",
      "seven-year-olds"
@@ -256,7 +293,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞唸出老師向7歲孩子介紹偶像的投稿",
+    "summary": "幼兒園老師投稿說七歲小朋友在搞笑節目聽到〈Why?〉後很喜歡，諾亞聽了非常開心",
     "keywords": [
      "老師",
      "7 歲"
@@ -264,6 +301,43 @@
     "queries": [
      "諾亞 老師 7 歲",
      "諾亞 老師"
+    ]
+   }
+  },
+  {
+   "start": 1250,
+   "ko": "신청곡마다 마음대로 다른 노래로 바꾸는 노아에게 답정노가 빛나는 밤에 아니냐는 댓글이 달리자 열심히 준비한 거라고 항변한다",
+   "ja": {
+    "summary": "リクエスト曲を毎回好きな曲に変えるノアに、答えは最初から決まっているラジオではとコメントが付き、一生懸命準備したのだと反論する",
+    "keywords": [
+     "リクエスト曲",
+     "言い訳"
+    ],
+    "queries": [
+     "ノア リクエスト曲",
+     "ノア 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Noah keeps replacing requests with songs of his choice, a comment says the answer was always up to Noah, and he protests that he worked hard on this",
+    "keywords": [
+     "song request",
+     "excuse"
+    ],
+    "queries": [
+     "Noah song request",
+     "Noah excuse"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞每次都把點歌換成自己想唱的，留言吐槽答案早就由他決定，他辯說自己很認真準備",
+    "keywords": [
+     "點歌",
+     "辯解"
+    ],
+    "queries": [
+     "諾亞 點歌",
+     "諾亞 辯解"
     ]
    }
   },
@@ -421,38 +495,38 @@
   },
   {
    "start": 1859,
-   "ko": "노아가 이승기의 삭제를 부르겠다고 소개한다",
+   "ko": "노아가 원숭이에게 뺨 맞은 기억을 지우라며 이승기의 삭제를 부르고 가사에도 화난 원숭이 얼굴을 넣는다",
    "ja": {
-    "summary": "ノア、イ・スンギのDeleteを歌うと紹介",
+    "summary": "猿に頬をたたかれた記憶を消そうとノアがイ・スンギの「削除」を歌い、歌詞にも怒った猿の顔を入れる",
     "keywords": [
      "イ・スンギ",
-     "Delete"
+     "替え歌"
     ],
     "queries": [
-     "ノア イ・スンギ Delete",
-     "ノア イ・スンギ"
+     "ノア イ・スンギ",
+     "ノア 替え歌"
     ]
    },
    "en": {
-    "summary": "Noah announces Lee Seung-gi’s Delete",
+    "summary": "To erase the memory of a monkey’s slap, Noah sings Lee Seung-gi’s “Delete” and slips the angry monkey’s face into the lyrics",
     "keywords": [
      "Lee Seung-gi",
-     "Delete"
+     "changed lyrics"
     ],
     "queries": [
-     "Noah Lee Seung-gi Delete",
-     "Noah Lee Seung-gi"
+     "Noah Lee Seung-gi",
+     "Noah changed lyrics"
     ]
    },
    "tw": {
-    "summary": "諾亞介紹將唱Lee Seung-gi的Delete",
+    "summary": "諾亞唱李昇基的〈刪除〉幫聽眾刪掉被猴子打巴掌的記憶，還把生氣的猴子臉唱進歌詞",
     "keywords": [
-     "Lee Seung-gi",
-     "Delete"
+     "李昇基",
+     "改歌詞"
     ],
     "queries": [
-     "諾亞 Lee Seung-gi Delete",
-     "諾亞 Lee Seung-gi"
+     "諾亞 李昇基",
+     "諾亞 改歌詞"
     ]
    }
   },
@@ -495,38 +569,38 @@
   },
   {
    "start": 2250,
-   "ko": "노아가 비 오는 날 교통카드 잔액이 없던 팬 대신 앞자리 남성이 요금을 내 준 사연을 전한다",
+   "ko": "버스 요금을 대신 내 준 사람의 부탁대로 2년 뒤 다른 할머니의 요금을 내 드렸다는 팬의 사연에 노아가 플리는 천사라고 감동한다",
    "ja": {
-    "summary": "ノア、雨の日交通カード残高がなく前席の男性が運賃を払ってくれた話を読む",
+    "summary": "バス代を払ってくれた人との約束どおり、2年後に別のおばあさんの運賃を払ったというファンの話に、ノアがPLLIは天使だと感動する",
     "keywords": [
-     "交通カード残高",
-     "運賃"
+     "バス代",
+     "約束"
     ],
     "queries": [
-     "ノア 交通カード残高 運賃",
-     "ノア 交通カード残高"
+     "ノア バス代",
+     "ノア 約束"
     ]
    },
    "en": {
-    "summary": "Noah shares how a man paid the fare for a fan with no transit card balance on a rainy day",
+    "summary": "Two years after a stranger paid a fan’s bus fare, she did the same for an elderly woman, and a touched Noah calls PLLI angels",
     "keywords": [
-     "fare",
-     "transit card balance"
+     "bus fare",
+     "promise"
     ],
     "queries": [
-     "Noah fare transit card balance",
-     "Noah fare"
+     "Noah bus fare",
+     "Noah promise"
     ]
    },
    "tw": {
-    "summary": "諾亞轉述雨天交通卡餘額不足，前座男性幫忙付車資的投稿",
+    "summary": "有位粉絲曾被陌生人代付公車錢，兩年後也替一位奶奶付了車資，諾亞感動地說PLLI都是天使",
     "keywords": [
-     "交通卡餘額",
-     "車資"
+     "公車錢",
+     "約定"
     ],
     "queries": [
-     "諾亞 交通卡餘額 車資",
-     "諾亞 交通卡餘額"
+     "諾亞 公車錢",
+     "諾亞 約定"
     ]
    }
   },
@@ -601,6 +675,43 @@
     "queries": [
      "諾亞 愛寶樂園 大型電扇",
      "諾亞 愛寶樂園"
+    ]
+   }
+  },
+  {
+   "start": 2674,
+   "ko": "에버랜드에서 싸우고 혼자 걸어 나왔는데 남자친구가 차로 데리러 왔다는 사연의 주인공이 이제는 남편이라는 말에 노아가 좋아한다",
+   "ja": {
+    "summary": "エバーランドでけんかして一人で歩いていたら彼氏が車で迎えに来たという投稿で、その彼が今は夫だと知りノアが喜ぶ",
+    "keywords": [
+     "エバーランド",
+     "夫婦"
+    ],
+    "queries": [
+     "ノア エバーランド",
+     "ノア 夫婦"
+    ]
+   },
+   "en": {
+    "summary": "A listener stormed out of Everland after a fight and her boyfriend came to get her by car. He’s now her husband, and Noah loves it",
+    "keywords": [
+     "Everland",
+     "couple"
+    ],
+    "queries": [
+     "Noah Everland",
+     "Noah couple"
+    ]
+   },
+   "tw": {
+    "summary": "聽眾在愛寶樂園和男友吵架後獨自走掉，男友開車來接她，得知他現在已是老公，諾亞很開心",
+    "keywords": [
+     "愛寶樂園",
+     "夫妻"
+    ],
+    "queries": [
+     "諾亞 愛寶樂園",
+     "諾亞 夫妻"
     ]
    }
   },
@@ -754,40 +865,76 @@
    }
   },
   {
-   "start": 3437,
-   "ko": "노아가 그해 여름 예준은 남리다가 아니라 남연습생이었다며 웃는다",
+   "start": 3376,
+   "ko": "사연의 주인공 예준이 전화 연결을 못 하고 헤매자 노아가 우리 할배가 기계치라서 그렇다며 대신 사과한다",
    "ja": {
-    "summary": "ノア、その夏のイェジュンはリーダーでなく練習生だったと笑う",
+    "summary": "投稿の主イェジュンが電話をうまくつなげず、ノアがうちのおじいちゃんは機械音痴なのでと代わりに謝る",
     "keywords": [
-     "練習生",
-     "PLAVE結成",
-     "デビュー前"
+     "イェジュン",
+     "機械音痴"
     ],
     "queries": [
-     "ノア 練習生 PLAVE結成",
-     "ノア 練習生 デビュー前"
+     "ノア イェジュン",
+     "ノア 機械音痴"
     ]
    },
    "en": {
-    "summary": "Noah laughs that Yejun was a trainee, not yet a leader, that summer",
+    "summary": "Yejun, the sender of the story, fumbles the phone connection, and Noah apologizes for “our grandpa,” who’s bad with technology",
     "keywords": [
-     "trainee",
-     "leader"
+     "Yejun",
+     "bad with technology"
     ],
     "queries": [
-     "Noah trainee leader",
+     "Noah Yejun",
+     "Noah bad with technology"
+    ]
+   },
+   "tw": {
+    "summary": "投稿人藝俊電話一直接不通，諾亞替他道歉，說我們家爺爺是機器白痴",
+    "keywords": [
+     "藝俊",
+     "機器白痴"
+    ],
+    "queries": [
+     "諾亞 藝俊",
+     "諾亞 機器白痴"
+    ]
+   }
+  },
+  {
+   "start": 3437,
+   "ko": "전화가 연결된 예준의 목소리가 남리더와 비슷하다고 노아가 시치미를 떼자 예준은 그해 여름에는 남리더가 아니라 남연습생이었다고 한다",
+   "ja": {
+    "summary": "電話がつながったイェジュンに、ノアがナムリーダーの声に似ていると白を切ると、イェジュンはあの夏はリーダーではなく練習生だったと言う",
+    "keywords": [
+     "リーダー",
+     "練習生"
+    ],
+    "queries": [
+     "ノア リーダー",
+     "ノア 練習生"
+    ]
+   },
+   "en": {
+    "summary": "Noah feigns surprise that the caller sounds like Leader Nam, and Yejun says that summer he was still Trainee Nam",
+    "keywords": [
+     "leader",
+     "trainee"
+    ],
+    "queries": [
+     "Noah leader",
      "Noah trainee"
     ]
    },
    "tw": {
-    "summary": "諾亞笑說那年夏天藝俊還不是隊長而是練習生",
+    "summary": "電話接通後諾亞裝傻說聲音很像南隊長，藝俊說那年夏天他還不是隊長，是南練習生",
     "keywords": [
      "隊長",
      "練習生"
     ],
     "queries": [
-     "諾亞 隊長 練習生",
-     "諾亞 隊長"
+     "諾亞 隊長",
+     "諾亞 練習生"
     ]
    }
   },
@@ -905,6 +1052,43 @@
    }
   },
   {
+   "start": 3821,
+   "ko": "방송을 안 끄고 전화한 은호가 잠깐 감이 없었다고 하자 노아가 감 좀 먹으라고 하고 홍시로 먹었다는 대답이 돌아온다",
+   "ja": {
+    "summary": "配信を消さずに電話したウノが勘（カム）が鈍っていたと言うと、ノアが柿（カム）を食べろと返し、熟柿で食べたと答えが来る",
+    "keywords": [
+     "柿",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ノア 柿",
+     "ノア ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho blames a lapse in his “gam” (sense), Noah tells him to eat some gam (persimmon), and he says he already had a ripe one",
+    "keywords": [
+     "persimmon",
+     "pun"
+    ],
+    "queries": [
+     "Noah persimmon",
+     "Noah pun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說剛剛沒有「感覺（gam）」，諾亞叫他多吃「柿子（gam）」，他回說已經吃過熟柿子了",
+    "keywords": [
+     "柿子",
+     "諧音梗"
+    ],
+    "queries": [
+     "諾亞 柿子",
+     "諾亞 諧音梗"
+    ]
+   }
+  },
+  {
    "start": 3887,
    "ko": "은호가 예준이 듬직한 리더라 당연히 해야 한다며 제안을 받아들였다고 말한다",
    "ja": {
@@ -942,10 +1126,84 @@
    }
   },
   {
-   "start": 4060,
-   "ko": "은호가 포맨의 후회한다를 신청한다",
+   "start": 3911,
+   "ko": "은호가 밤비에게 하고 싶으면 하든가 하고 무심하게 제안했더니 밤비가 정말 하고 싶다고 했다고 폭로하고 노아는 지금은 거짓 방송이냐고 한다",
    "ja": {
-    "summary": "ウノ、4MENのI Regret Itをリクエスト",
+    "summary": "ウノがバンビにやりたければやればとそっけなく誘ったら、本当にやりたいと言われたと暴露し、ノアが今のバンビは嘘の姿かと言う",
+    "keywords": [
+     "バンビ",
+     "勧誘秘話"
+    ],
+    "queries": [
+     "ウノ バンビ",
+     "ウノ 勧誘秘話"
+    ]
+   },
+   "en": {
+    "summary": "Eunho reveals he casually told Bamby to join if he felt like it, and Bamby begged to be in. So his tough act is fake, says Noah",
+    "keywords": [
+     "Bamby",
+     "recruiting story"
+    ],
+    "queries": [
+     "Eunho Bamby",
+     "Eunho recruiting story"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎爆料當初隨口對斑比說想加入就來，結果他說真的超想加入，諾亞笑說原來現在都是演的",
+    "keywords": [
+     "斑比",
+     "加入秘辛"
+    ],
+    "queries": [
+     "銀虎 斑比",
+     "銀虎 加入秘辛"
+    ]
+   }
+  },
+  {
+   "start": 4005,
+   "ko": "밤비를 데려온 걸 조금 후회한다는 은호가 밤비가 멋있는 건 자기가 하고 귀여운 컨셉을 은호에게 몰아준다고 하소연한다",
+   "ja": {
+    "summary": "バンビを連れてきたことを少し後悔しているというウノが、バンビがかっこいい役を取り、かわいいキャラを自分に押しつけると嘆く",
+    "keywords": [
+     "かわいい担当",
+     "後悔"
+    ],
+    "queries": [
+     "ウノ かわいい担当",
+     "ウノ 後悔"
+    ]
+   },
+   "en": {
+    "summary": "Eunho half-regrets recruiting Bamby, who keeps the cool image for himself and pushes the cute one onto him",
+    "keywords": [
+     "cute image",
+     "regret"
+    ],
+    "queries": [
+     "Eunho cute image",
+     "Eunho regret"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說有點後悔找斑比加入，因為斑比自己要走帥氣路線，把可愛人設都推給他",
+    "keywords": [
+     "可愛人設",
+     "後悔"
+    ],
+    "queries": [
+     "銀虎 可愛人設",
+     "銀虎 後悔"
+    ]
+   }
+  },
+  {
+   "start": 4060,
+   "ko": "은호가 밤비를 영입한 이야기의 신청곡으로 포맨의 후회한다를 고르고 샤워하면서 라디오를 듣겠다고 한다",
+   "ja": {
+    "summary": "ウノがバンビを誘った話のリクエスト曲に4MENの「後悔する」を選び、シャワーしながらラジオを聴くと言う",
     "keywords": [
      "4MEN",
      "I Regret It"
@@ -956,7 +1214,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho requests 4MEN’s I Regret It",
+    "summary": "For the story of recruiting Bamby, Eunho requests 4MEN’s song about regret and says he’ll listen in the shower",
     "keywords": [
      "4MEN",
      "I Regret It"
@@ -967,7 +1225,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎點播4MEN的I Regret It",
+    "summary": "銀虎為找斑比加入的故事點了4MEN的〈後悔〉，還說要邊洗澡邊聽廣播",
     "keywords": [
      "4MEN",
      "I Regret It"
@@ -975,6 +1233,43 @@
     "queries": [
      "銀虎 4MEN I Regret It",
      "銀虎 4MEN"
+    ]
+   }
+  },
+  {
+   "start": 4096,
+   "ko": "은호가 한노아 삼행시로 노아를 치켜세우고 어제 예라인이라고 한 건 재미를 위해서였고 사실은 노라인이라고 고백한다",
+   "ja": {
+    "summary": "ウノがノアの名前であいうえお作文をして持ち上げ、昨日イェラインだと言ったのは盛り上げるためで、本当はノラインだと告白する",
+    "keywords": [
+     "ノライン",
+     "告白"
+    ],
+    "queries": [
+     "ウノ ノライン",
+     "ウノ 告白"
+    ]
+   },
+   "en": {
+    "summary": "Eunho flatters Noah with another acrostic and confesses that siding with the Ye line the day before was just for laughs, he’s No line at heart",
+    "keywords": [
+     "No line",
+     "confession"
+    ],
+    "queries": [
+     "Eunho No line",
+     "Eunho confession"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎用諾亞的名字作三行詩捧他，坦白昨天說是藝line只是為了節目效果，其實是諾line",
+    "keywords": [
+     "諾line",
+     "告白"
+    ],
+    "queries": [
+     "銀虎 諾line",
+     "銀虎 告白"
     ]
    }
   },
@@ -1017,38 +1312,75 @@
   },
   {
    "start": 4312,
-   "ko": "노아가 하민에게 남리다가 있다며 플레이브를 하자고 설득한 일을 전한다",
+   "ko": "아스테룸에 갇혀 있어 쉽지 않다던 하민이 여기에 남리더가 있다는 노아의 노스라이팅에 바로 하겠다며 벽을 뚫고 나왔다고 한다",
    "ja": {
-    "summary": "ノア、ハミンをリーダーがいると言ってPLAVEに勧誘した経緯を話す",
+    "summary": "アステルムに閉じ込められていて難しいと言っていたハミンが、ここにナムリーダーがいるというノアのノスライティングで即決し、飛び出してきたと話す",
     "keywords": [
-     "リーダーがいる",
-     "PLAVEに勧誘"
+     "勧誘",
+     "ノスライティング"
     ],
     "queries": [
-     "ノア リーダーがいる PLAVEに勧誘",
-     "ノア リーダーがいる"
+     "ノア 勧誘",
+     "ノア ノスライティング"
     ]
    },
    "en": {
-    "summary": "Noah recalls persuading Hamin to join PLAVE by citing its leader",
+    "summary": "Hamin was trapped and hesitant, Noah recalls, until some Noslighting about Leader Nam being there made him burst right out to join",
     "keywords": [
-     "persuading",
-     "leader"
+     "recruiting",
+     "Noslighting"
     ],
     "queries": [
-     "Noah persuading leader",
-     "Noah persuading"
+     "Noah recruiting",
+     "Noah Noslighting"
     ]
    },
    "tw": {
-    "summary": "諾亞轉述以有可靠隊長為由說服河玟加入PLAVE",
+    "summary": "原本被困住、說很難加入的河玟，被諾亞用「南隊長在這裡」的Noslighting說服後，立刻衝了出來",
     "keywords": [
-     "隊長",
-     "說服"
+     "招募",
+     "Noslighting"
     ],
     "queries": [
-     "諾亞 隊長 說服",
-     "諾亞 隊長"
+     "諾亞 招募",
+     "諾亞 Noslighting"
+    ]
+   }
+  },
+  {
+   "start": 4386,
+   "ko": "갑자기 몸이 안 움직이던 노아가 돌아와 하민이 가위 해킹을 했는데 자기 힘으로 풀었다며 한 번 더 들어와 보라고 한다",
+   "ja": {
+    "summary": "急に体が動かなくなったノアが戻ってきて、ハミンに金縛りのハッキングをされたが自力で解いたと言い、もう一度来いと挑発する",
+    "keywords": [
+     "機材トラブル",
+     "金縛り"
+    ],
+    "queries": [
+     "ノア 機材トラブル",
+     "ノア 金縛り"
+    ]
+   },
+   "en": {
+    "summary": "Noah freezes on screen, then returns claiming Hamin hacked him with sleep paralysis, which he broke by sheer strength. “Come at me again!”",
+    "keywords": [
+     "glitch",
+     "sleep paralysis"
+    ],
+    "queries": [
+     "Noah glitch",
+     "Noah sleep paralysis"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞身體突然動不了，回來後說是河玟用鬼壓床駭他，靠自己的力量解開了，還叫他再來一次",
+    "keywords": [
+     "直播事故",
+     "鬼壓床"
+    ],
+    "queries": [
+     "諾亞 直播事故",
+     "諾亞 鬼壓床"
     ]
    }
   },
@@ -1135,6 +1467,43 @@
     "queries": [
      "諾亞 成員點播 Freak",
      "諾亞 成員點播"
+    ]
+   }
+  },
+  {
+   "start": 4772,
+   "ko": "몰래 덕질하던 플리가 거실 TV에 유튜브 계정을 연동한 걸 잊어 추천 영상이 플레이브로 바뀌고 가족이 해킹을 의심했다는 사연이 나온다",
+   "ja": {
+    "summary": "こっそり推し活していたPLLIが、居間のテレビとYouTubeアカウントの連携を忘れ、おすすめがPLAVEだらけになって家族にハッキングを疑われた話を読む",
+    "keywords": [
+     "推し活",
+     "YouTube"
+    ],
+    "queries": [
+     "ノア 推し活",
+     "ノア YouTube"
+    ]
+   },
+   "en": {
+    "summary": "A secret PLLI forgot her YouTube account was linked to the living room TV, and her family took the flood of PLAVE videos for a hack",
+    "keywords": [
+     "secret fan",
+     "YouTube"
+    ],
+    "queries": [
+     "Noah secret fan",
+     "Noah YouTube"
+    ]
+   },
+   "tw": {
+    "summary": "偷偷追星的PLLI忘了客廳電視連著自己的YouTube帳號，推薦影片全變成PLAVE，家人還以為被駭",
+    "keywords": [
+     "追星",
+     "YouTube"
+    ],
+    "queries": [
+     "諾亞 追星",
+     "諾亞 YouTube"
     ]
    }
   },
@@ -1288,39 +1657,39 @@
    }
   },
   {
-   "start": 5378,
-   "ko": "노아가 등 사진을 찍는 방법을 설명하며 광배를 키워야겠다고 한다",
+   "start": 5358,
+   "ko": "돌로 아무리 내리쳐도 휴대폰이 안 꺼졌다는 사연에 노아가 힘이 약하다며 내리치는 힘은 등에서 나오니 광배를 키우라고 한다",
    "ja": {
-    "summary": "ノア、背中の写真の撮り方を説明し広背筋を鍛えようと言う",
+    "summary": "石で何度たたいても携帯の電源が切れなかったという話に、ノアが力が弱い、振り下ろす力は背中だから広背筋を鍛えろと助言する",
     "keywords": [
      "広背筋",
-     "鍛えよう"
+     "携帯電話"
     ],
     "queries": [
-     "ノア 広背筋 鍛えよう",
-     "ノア 広背筋"
+     "ノア 広背筋",
+     "ノア 携帯電話"
     ]
    },
    "en": {
-    "summary": "Noah explains back photos and wants to build his lats",
+    "summary": "The phone survived every blow from a rock, so Noah diagnoses weak strength and prescribes lat training, since smashing power comes from the back",
     "keywords": [
-     "build",
-     "lats"
+     "lats",
+     "phone"
     ],
     "queries": [
-     "Noah build lats",
-     "Noah build"
+     "Noah lats",
+     "Noah phone"
     ]
    },
    "tw": {
-    "summary": "諾亞解說如何拍背部照片，說要練大背闊肌",
+    "summary": "聽眾用石頭怎麼砸手機都不關機，諾亞說是力氣不夠，往下砸的力量來自背部，要練闊背肌",
     "keywords": [
-     "練大",
-     "背闊肌"
+     "闊背肌",
+     "手機"
     ],
     "queries": [
-     "諾亞 練大 背闊肌",
-     "諾亞 練大"
+     "諾亞 闊背肌",
+     "諾亞 手機"
     ]
    }
   },
@@ -1551,6 +1920,43 @@
    }
   },
   {
+   "start": 6272,
+   "ko": "아이스크림 회사에 다니며 매일 수십 개를 먹다 여름이 싫어졌다는 플리에게 노아가 다시 여름을 좋아할 수 있게 응원을 보낸다",
+   "ja": {
+    "summary": "アイスクリームの会社で毎日何十個も食べて夏が嫌いになったというPLLIに、ノアがまた夏を好きになれるよう応援を送る",
+    "keywords": [
+     "アイスクリーム",
+     "会社"
+    ],
+    "queries": [
+     "ノア アイスクリーム",
+     "ノア 会社"
+    ]
+   },
+   "en": {
+    "summary": "A PLLI who tastes dozens of ice creams a day at work has gone off summer, and Noah sends encouragement to help her love it again",
+    "keywords": [
+     "ice cream",
+     "job"
+    ],
+    "queries": [
+     "Noah ice cream",
+     "Noah job"
+    ]
+   },
+   "tw": {
+    "summary": "在冰淇淋公司上班、每天要吃幾十支的PLLI說變得討厭夏天，諾亞為她加油，希望她能再喜歡上夏天",
+    "keywords": [
+     "冰淇淋",
+     "公司"
+    ],
+    "queries": [
+     "諾亞 冰淇淋",
+     "諾亞 公司"
+    ]
+   }
+  },
+  {
    "start": 6358,
    "ko": "노아가 더운 여름을 깨 보자며 다음 신청곡을 준비한다",
    "ja": {
@@ -1627,6 +2033,43 @@
    }
   },
   {
+   "start": 6558,
+   "ko": "빠른 랩을 막 끝낸 노아가 숨이 차서 감성 라디오 마무리 멘트를 못 하고 컷을 외친 뒤 처음부터 다시 한다",
+   "ja": {
+    "summary": "速いラップを終えたばかりのノアが息切れして感性ラジオの締めの言葉が言えず、カットと叫んで最初からやり直す",
+    "keywords": [
+     "息切れ",
+     "やり直し"
+    ],
+    "queries": [
+     "ノア 息切れ",
+     "ノア やり直し"
+    ]
+   },
+   "en": {
+    "summary": "Winded from a fast rap, Noah can’t get through his mellow radio sign-off, so he calls “Cut!” and starts over",
+    "keywords": [
+     "out of breath",
+     "retake"
+    ],
+    "queries": [
+     "Noah out of breath",
+     "Noah retake"
+    ]
+   },
+   "tw": {
+    "summary": "剛唱完快嘴饒舌的諾亞喘到講不出感性廣播的結尾詞，喊了「卡」重新來過",
+    "keywords": [
+     "喘不過氣",
+     "重來"
+    ],
+    "queries": [
+     "諾亞 喘不過氣",
+     "諾亞 重來"
+    ]
+   }
+  },
+  {
    "start": 6693,
    "ko": "노아가 자신과 함께 운동하면서 건강해졌다는 팬들을 언급한다",
    "ja": {
@@ -1660,6 +2103,43 @@
     "queries": [
      "諾亞 運動 更健康",
      "諾亞 運動"
+    ]
+   }
+  },
+  {
+   "start": 6736,
+   "ko": "은호처럼 표현을 잘하는 성격이 아니라는 노아가 플리들 덕분에 조금씩 변해서 마음을 표현하려고 노력하는 게 신기하다고 한다",
+   "ja": {
+    "summary": "ウノのように気持ちを表すのが得意ではないというノアが、PLLIのおかげで少しずつ変わり、伝えようと努力している自分が不思議だと話す",
+    "keywords": [
+     "本音",
+     "変化"
+    ],
+    "queries": [
+     "ノア 本音",
+     "ノア 変化"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he’s never been expressive like Eunho, yet thanks to PLLI he’s changing bit by bit and marvels at himself for trying",
+    "keywords": [
+     "heartfelt",
+     "change"
+    ],
+    "queries": [
+     "Noah heartfelt",
+     "Noah change"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己不像銀虎那麼會表達，但因為PLLI慢慢改變，努力傳達心意的自己很神奇",
+    "keywords": [
+     "真心話",
+     "改變"
+    ],
+    "queries": [
+     "諾亞 真心話",
+     "諾亞 改變"
     ]
    }
   },

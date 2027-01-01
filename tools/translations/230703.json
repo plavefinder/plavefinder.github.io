@@ -4,9 +4,9 @@
  "episodes": [
   {
    "start": 82,
-   "ko": "예준·노아·은호가 세 수장이 한자리에 모였다고 소개한다",
+   "ko": "은호가 자기도 도크루의 수장이라며 수장 세 명이 모였다고 소개하자 예준이 마음대로 하라고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、3人のリーダーが一堂に会したと紹介",
+    "summary": "ウノが自分もドクルーの長だから長3人がそろったと紹介すると、イェジュンが好きにしろと返す",
     "keywords": [
      "3人のリーダー",
      "リーダー組",
@@ -19,7 +19,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho introduce the three crew leaders gathered in one place",
+    "summary": "Eunho announces a gathering of three leaders, counting himself as head of the Do Crew, and Yejun tells him to suit himself",
     "keywords": [
      "three crew leaders",
      "one place",
@@ -32,7 +32,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎介紹三位隊長齊聚一堂",
+    "summary": "銀虎說自己也是Do Crew的首領，介紹三位首領齊聚一堂，藝俊回他隨便你",
     "keywords": [
      "三位隊長",
      "齊聚一堂",
@@ -46,10 +46,47 @@
    }
   },
   {
-   "start": 248,
-   "ko": "밤비가 첫 번째 남편 후보가 된 뒤 두 번째 남편을 구하는 농담에도 등장한다",
+   "start": 112,
+   "ko": "눈동자에 불꽃이 켜진 은호에게 노아가 지구의 가스레인지 불 같다고 하자 라면을 올려 끓여 먹자는 이야기가 나온다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、バンビが第一の夫候補となり、さらに第二の夫探しの冗談にも登場する",
+    "summary": "目に炎がともったウノに、ノアが地球のガスコンロの火みたいだと言い、ラーメンを沸かそうという話になる",
+    "keywords": [
+     "青い炎",
+     "ガスコンロ"
+    ],
+    "queries": [
+     "ウノ 青い炎",
+     "ウノ ガスコンロ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shows up with blue flames, Noah says they look like an Earth gas stove, and they decide to cook ramyeon on them",
+    "keywords": [
+     "blue flames",
+     "gas stove"
+    ],
+    "queries": [
+     "Eunho blue flames",
+     "Eunho gas stove"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎身上燃著藍色火焰，諾亞說像地球的瓦斯爐火，於是大家說要拿來煮泡麵",
+    "keywords": [
+     "藍色火焰",
+     "瓦斯爐"
+    ],
+    "queries": [
+     "銀虎 藍色火焰",
+     "銀虎 瓦斯爐"
+    ]
+   }
+  },
+  {
+   "start": 248,
+   "ko": "팬의 청혼을 받고 열려 있다던 예준이 밤비와 먼저 결혼한 사람의 두 번째 남편이어도 괜찮냐는 노아의 질문에 닫혀 있을 때도 있다고 한다",
+   "ja": {
+    "summary": "ファンのプロポーズにオープンだと言ったイェジュンが、バンビの次の2番目の夫でもいいのかとノアに聞かれ、閉じている時もあると答える",
     "keywords": [
      "第一の夫候補",
      "第二の夫探し",
@@ -61,7 +98,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho joke about Bamby as the first husband candidate while looking for a second husband",
+    "summary": "Yejun says he’s open to a fan’s proposal, until Noah asks if he’d mind being the second husband after Bamby. “Sometimes I’m closed, too”",
     "keywords": [
      "first husband candidate",
      "second husband",
@@ -73,7 +110,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎開玩笑把斑比列為第一位老公候選人，又開始找第二位老公",
+    "summary": "被粉絲求婚的藝俊說自己很開放，諾亞問當斑比之後的第二任老公也行嗎，他改口說也有關門的時候",
     "keywords": [
      "第一位老公候選人",
      "第二位老公",
@@ -127,54 +164,120 @@
   },
   {
    "start": 396,
-   "ko": "예준·노아·은호가 세 명을 지목한 듀엣 신청을 읽는다",
+   "ko": "듀엣을 해 달라는 요청에 노아와 예준이 지금도 토크 듀엣을 하고 있다며 주고받고는 벌써 듀엣을 했다고 넘어간다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、3人を指名したデュエットのリクエストを読む",
+    "summary": "デュエットしてほしいという要望に、ノアとイェジュンが今もトークデュエットをしていると掛け合い、もうやったことにして流す",
     "keywords": [
      "デュエット",
-     "リーダー組",
-     "3人指名",
-     "トリオ歌唱"
+     "ごまかす"
     ],
     "queries": [
-     "イェジュン デュエット リーダー組",
-     "イェジュン デュエット 3人指名"
+     "ノア デュエット",
+     "ノア ごまかす"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho read a duet request naming three people",
+    "summary": "Asked for a duet, Noah and Yejun trade a few words, call it a “talk duet,” and declare the request fulfilled",
     "keywords": [
-     "duet request",
-     "three people",
-     "three crew leaders",
-     "three-person request",
-     "trio vocals"
+     "duet",
+     "dodge"
     ],
     "queries": [
-     "Yejun duet request three people",
-     "Yejun duet request three crew leaders"
+     "Noah duet",
+     "Noah dodge"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎唸出指定三個人的雙人合唱點歌",
+    "summary": "粉絲點合唱，諾亞和藝俊說現在就是聊天合唱，一來一往後宣稱已經唱完了",
     "keywords": [
-     "三個人",
-     "雙人合唱點歌",
-     "三位隊長",
-     "指定三人",
-     "三人合唱"
+     "合唱",
+     "敷衍"
     ],
     "queries": [
-     "藝俊 三個人 雙人合唱點歌",
-     "藝俊 三個人 三位隊長"
+     "諾亞 合唱",
+     "諾亞 敷衍"
+    ]
+   }
+  },
+  {
+   "start": 434,
+   "ko": "왜요 왜요 왜의 후렴이 안 나와 머리를 싸매던 중 예준이 작게 흥얼거린 멜로디를 노아가 듣고 바로 잡아냈다는 비화를 들려준다",
+   "ja": {
+    "summary": "「Why?」のサビが浮かばず頭を抱えていた時、イェジュンが小声で口ずさんだメロディーをノアが聞き逃さず採用した秘話を語る",
+    "keywords": [
+     "作曲",
+     "サビ"
+    ],
+    "queries": [
+     "ノア 作曲",
+     "ノア サビ"
+    ]
+   },
+   "en": {
+    "summary": "They were stuck on the “Why?” chorus until Noah caught a melody Yejun was shyly humming to himself",
+    "keywords": [
+     "songwriting",
+     "chorus"
+    ],
+    "queries": [
+     "Noah songwriting",
+     "Noah chorus"
+    ]
+   },
+   "tw": {
+    "summary": "創作〈Why?〉副歌卡關時，藝俊小聲哼的旋律被諾亞聽到並立刻採用，大家分享這段秘辛",
+    "keywords": [
+     "作曲",
+     "副歌"
+    ],
+    "queries": [
+     "諾亞 作曲",
+     "諾亞 副歌"
+    ]
+   }
+  },
+  {
+   "start": 552,
+   "ko": "예준에게 명이나물을 추가한 프로틴 덮밥을 권한 노아가 음료에 넣는 펄도 프로틴으로 만들면 좋겠다고 한다",
+   "ja": {
+    "summary": "イェジュンに行者ニンニクを加えたプロテイン丼を勧めたノアが、飲み物のタピオカもプロテインで作ってほしいと言う",
+    "keywords": [
+     "プロテイン",
+     "タピオカ"
+    ],
+    "queries": [
+     "ノア プロテイン",
+     "ノア タピオカ"
+    ]
+   },
+   "en": {
+    "summary": "Having sold Yejun on a protein rice bowl with pickled greens, Noah now wishes someone would make tapioca pearls out of protein",
+    "keywords": [
+     "protein",
+     "tapioca pearls"
+    ],
+    "queries": [
+     "Noah protein",
+     "Noah tapioca pearls"
+    ]
+   },
+   "tw": {
+    "summary": "推薦藝俊吃加茖蔥的蛋白質蓋飯後，諾亞還希望飲料裡的珍珠也能用蛋白質做",
+    "keywords": [
+     "蛋白質",
+     "珍珠"
+    ],
+    "queries": [
+     "諾亞 蛋白質",
+     "諾亞 珍珠"
     ]
    }
   },
   {
    "start": 676,
-   "ko": "예준·노아·은호가 결국 프로틴이 더 들어간 것뿐이라고 정리한다",
+   "ko": "노아가 프로틴 과자는 맛이 없어야 진짜 건강식이라며 시중 제품은 그냥 과자에 프로틴을 추가한 것뿐이라고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、結局プロテインが増えただけだとまとめる",
+    "summary": "ノアが、プロテイン菓子はまずくてこそ本物の健康食で、市販品は普通のお菓子にプロテインを足しただけだと言う",
     "keywords": [
      "プロテイン",
      "増えた",
@@ -188,7 +291,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho conclude it simply contains more protein than before",
+    "summary": "Noah argues real health food has to taste bad, and that protein snacks are just regular snacks with protein added",
     "keywords": [
      "more protein",
      "three crew leaders",
@@ -201,7 +304,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎總結只是增加蛋白質而已",
+    "summary": "諾亞說難吃的才是真正的健康食品，市售蛋白質零食只是普通零食加了蛋白質",
     "keywords": [
      "增加",
      "蛋白質",
@@ -216,10 +319,47 @@
    }
   },
   {
-   "start": 908,
-   "ko": "예준·노아·은호가 케첩을 먹다 실수한 거라고 둘러댄다",
+   "start": 838,
+   "ko": "노아가 마법으로 불을 끄겠다고 하고 어두워지자 셋의 옷에 피 같은 얼룩이 묻어 있어 서로 보고 놀란다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、ケチャップを食べていて失敗したとごまかす",
+    "summary": "ノアが魔法で明かりを消すと言って暗くなると、3人の服に血のような染みがついていて互いに驚く",
+    "keywords": [
+     "消灯",
+     "血のり"
+    ],
+    "queries": [
+     "ノア 消灯",
+     "ノア 血のり"
+    ]
+   },
+   "en": {
+    "summary": "Noah “magically” turns out the lights, and the three are startled to find blood-like stains on one another’s clothes",
+    "keywords": [
+     "lights out",
+     "fake blood"
+    ],
+    "queries": [
+     "Noah lights out",
+     "Noah fake blood"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要用魔法關燈，變暗後三人的衣服上出現血跡般的污漬，互相嚇了一跳",
+    "keywords": [
+     "關燈",
+     "血跡"
+    ],
+    "queries": [
+     "諾亞 關燈",
+     "諾亞 血跡"
+    ]
+   }
+  },
+  {
+   "start": 908,
+   "ko": "옷에 묻은 핏자국을 노아와 예준이 직원이 케첩을 먹다가 실수로 묻혔다며 오늘만 이대로 방송하는 거라고 둘러댄다",
+   "ja": {
+    "summary": "服についた血の跡を、ノアとイェジュンがスタッフがケチャップを食べていてうっかり付けたのだとごまかす",
     "keywords": [
      "ケチャップ",
      "失敗した",
@@ -231,7 +371,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho claim they had a mishap while eating ketchup",
+    "summary": "Noah and Yejun insist the bloodstains on their shirts are ketchup that a staff member spilled by accident",
     "keywords": [
      "mishap",
      "ketchup",
@@ -243,7 +383,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎辯稱是吃番茄醬時不小心弄的",
+    "summary": "對衣服上的血跡，諾亞和藝俊辯稱是工作人員吃番茄醬時不小心沾到的",
     "keywords": [
      "番茄醬",
      "不小心弄的",
@@ -256,10 +396,47 @@
    }
   },
   {
-   "start": 1102,
-   "ko": "예준·노아·은호가 겁먹으면 마이너스 카드를 한 장씩 받는 규칙을 소개한다",
+   "start": 1038,
+   "ko": "사연 순서를 정하는 가위바위보에서 늘 보부터 내서 지는 노아가 처음으로 예준을 이기고 좋아한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、怖がるたびマイナスカードを1枚もらうルールを説明",
+    "summary": "順番を決めるじゃんけんでいつもパーから出して負けるノアが、初めて勝って喜ぶ",
+    "keywords": [
+     "じゃんけん",
+     "初勝利"
+    ],
+    "queries": [
+     "ノア じゃんけん",
+     "ノア 初勝利"
+    ]
+   },
+   "en": {
+    "summary": "Noah always opens with paper and loses, so he’s thrilled to win a round of rock-paper-scissors for once",
+    "keywords": [
+     "rock-paper-scissors",
+     "first win"
+    ],
+    "queries": [
+     "Noah rock-paper-scissors",
+     "Noah first win"
+    ]
+   },
+   "tw": {
+    "summary": "決定順序的猜拳，每次都先出布而輸的諾亞第一次贏了，開心不已",
+    "keywords": [
+     "猜拳",
+     "首勝"
+    ],
+    "queries": [
+     "諾亞 猜拳",
+     "諾亞 首勝"
+    ]
+   }
+  },
+  {
+   "start": 1102,
+   "ko": "무서워서 소리를 지를 때마다 마이너스 카드를 받고 많이 모으면 벌칙을 받는 규칙을 노아가 설명한다",
+   "ja": {
+    "summary": "怖くて叫ぶたびにマイナスカードがたまり、多いと罰ゲームになるルールをノアが説明する",
     "keywords": [
      "マイナスカード",
      "ルール"
@@ -270,7 +447,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho explain the penalty card rule of one card each time someone gets scared",
+    "summary": "Noah lays out the rules of the horror special, in which each scream earns a minus card and the most cards means a penalty",
     "keywords": [
      "penalty card",
      "gets scared"
@@ -281,7 +458,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎介紹每次被嚇到就拿一張扣分卡的規則",
+    "summary": "諾亞說明規則，每次嚇到尖叫就得到一張扣分卡，累積最多的人要受罰",
     "keywords": [
      "被嚇到",
      "扣分卡"
@@ -294,83 +471,120 @@
   },
   {
    "start": 1270,
-   "ko": "예준·노아·은호가 기숙사에서 열린 문 너머로 무언가를 봤다는 사연을 읽는다",
+   "ko": "노아가 기숙사에서 귀신 이야기를 하던 중 열린 방문 밖으로 하얀 맨팔이 지나갔는데 사감은 2층에 있었다는 사연을 읽는다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、寮の開いたドアの向こうに何かを見たという投稿を読む",
+    "summary": "ノアが、寮で怪談をしていたら開いたドアの外を白い素腕が通り過ぎ、舎監は2階にいたという投稿を読む",
     "keywords": [
      "寮",
-     "ドア"
+     "白い腕"
     ],
     "queries": [
-     "イェジュン 寮 ドア",
-     "イェジュン 寮"
+     "ノア 寮",
+     "ノア 白い腕"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho read an account of seeing something beyond an open door in a dormitory",
+    "summary": "Noah reads a story about a dorm ghost-story night when a bare white arm passed the open door, though the supervisor was still upstairs",
     "keywords": [
-     "open door",
-     "dormitory"
+     "dorm",
+     "white arm"
     ],
     "queries": [
-     "Yejun open door dormitory",
-     "Yejun open door"
+     "Noah dorm",
+     "Noah white arm"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎唸出在宿舍看到敞開的門後有東西的投稿",
+    "summary": "諾亞朗讀投稿，在宿舍講鬼故事時，一條白色手臂從敞開的門外經過，舍監當時卻在二樓",
     "keywords": [
      "宿舍",
-     "敞開的門"
+     "白色手臂"
     ],
     "queries": [
-     "藝俊 宿舍 敞開的門",
-     "藝俊 宿舍"
+     "諾亞 宿舍",
+     "諾亞 白色手臂"
     ]
    }
   },
   {
    "start": 1512,
-   "ko": "예준·노아·은호가 일렬로 세워 둔 가발 마네킹들의 시선이 바뀌는 대목을 읽는다",
+   "ko": "은호가 가발 마네킹들의 시선이 모두 자신을 향했다는 사연을 읽는데 노아가 눈이 없는데 시선이 어떻게 있냐고 끼어들어 분위기를 깬다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、並んだウィッグマネキンの視線が変わる場面を読む",
+    "summary": "ウノがカツラのマネキンが一斉にこちらを見ていたという投稿を読む途中、ノアが目もないのに視線があるのかと突っ込んで雰囲気を壊す",
     "keywords": [
-     "ウィッグマネキン",
-     "視線が変わる"
+     "マネキン",
+     "ツッコミ"
     ],
     "queries": [
-     "イェジュン ウィッグマネキン 視線が変わる",
-     "イェジュン ウィッグマネキン"
+     "ウノ マネキン",
+     "ウノ ツッコミ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho read how a row of wig mannequins appeared to shift their gaze",
+    "summary": "Eunho reads a chilling tale of wig mannequins all staring at the writer, and Noah kills the mood by asking how they can stare without eyes",
     "keywords": [
-     "wig mannequins",
-     "shift their gaze"
+     "mannequins",
+     "mood killer"
     ],
     "queries": [
-     "Yejun wig mannequins shift their gaze",
-     "Yejun wig mannequins"
+     "Eunho mannequins",
+     "Eunho mood killer"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎唸出一排假髮模特兒頭的視線改變的橋段",
+    "summary": "銀虎朗讀假髮模特兒全都盯著自己看的故事，諾亞插嘴問沒有眼睛哪來的視線，破壞氣氛",
     "keywords": [
-     "假髮模特兒頭",
-     "視線改變"
+     "假人模特兒",
+     "吐槽"
     ],
     "queries": [
-     "藝俊 假髮模特兒頭 視線改變",
-     "藝俊 假髮模特兒頭"
+     "銀虎 假人模特兒",
+     "銀虎 吐槽"
+    ]
+   }
+  },
+  {
+   "start": 1642,
+   "ko": "마네킹 사연을 선생님이 치웠을 거라고 현실적으로 분석한 노아가 T라는 말을 듣고 나는 쫄티라고 받아친다",
+   "ja": {
+    "summary": "マネキンの話を先生が片付けたのだろうと現実的に分析したノアが、MBTIのTだと言われ、ピチTだと返す",
+    "keywords": [
+     "Tタイプ",
+     "ピチT"
+    ],
+    "queries": [
+     "ノア Tタイプ",
+     "ノア ピチT"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains the mannequin story away as a teacher tidying up, gets called such a T, and says he is indeed a T… a skintight tee",
+    "keywords": [
+     "T type",
+     "tight tee"
+    ],
+    "queries": [
+     "Noah T type",
+     "Noah tight tee"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞理性分析是老師收拾的，被說是MBTI的T，他回嘴說自己是緊身T",
+    "keywords": [
+     "T人",
+     "緊身T"
+    ],
+    "queries": [
+     "諾亞 T人",
+     "諾亞 緊身T"
     ]
    }
   },
   {
    "start": 1705,
-   "ko": "예준·노아·은호가 귀신처럼 말해도 무섭기는 하다고 털어놓는다",
+   "ko": "귀신은 주먹으로 때린다고 큰소리치던 노아가 실제로 보면 자기도 무서워서 못 그럴 것 같다고 인정한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、幽霊の声で話しても怖いものは怖いと明かす",
+    "summary": "幽霊は拳で殴ると豪語していたノアが、実際に見たら自分も怖くて無理だろうと認める",
     "keywords": [
      "幽霊の声",
      "怖い"
@@ -381,7 +595,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho admit it is still scary even when using a ghost voice",
+    "summary": "Noah has been boasting that he’d punch any ghost, then concedes he’d probably be too scared if he really saw one",
     "keywords": [
      "scary",
      "ghost voice"
@@ -392,7 +606,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎坦言就算用鬼的聲音講還是害怕",
+    "summary": "一直誇口要揍鬼的諾亞承認，真的遇到的話自己大概也會怕到不敢動手",
     "keywords": [
      "鬼的聲音",
      "害怕"
@@ -404,10 +618,47 @@
    }
   },
   {
-   "start": 1837,
-   "ko": "예준·노아·은호가 화장실 칸을 두드리는 노크와 들리지 않았던 친구 목소리를 짚는다",
+   "start": 1743,
+   "ko": "사연을 읽으려는데 뒤에서 뭔가 계속 떨어지자 노아가 하민이 위에서 일일 알바를 하며 던지는 거 아니냐고 의심한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、トイレの個室をたたくノックと聞こえなかった友人の声に触れる",
+    "summary": "投稿を読もうとすると後ろで何かが落ち続け、ノアがハミンが上で1日バイトをして投げているのではと疑う",
+    "keywords": [
+     "ハミン",
+     "バイト"
+    ],
+    "queries": [
+     "ノア ハミン",
+     "ノア バイト"
+    ]
+   },
+   "en": {
+    "summary": "Things keep dropping behind them, and Noah suspects Hamin is up there working a one-day gig throwing stuff",
+    "keywords": [
+     "Hamin",
+     "part-time job"
+    ],
+    "queries": [
+     "Noah Hamin",
+     "Noah part-time job"
+    ]
+   },
+   "tw": {
+    "summary": "正要讀投稿時背後一直有東西掉下來，諾亞懷疑是河玟在上面打一天工丟東西",
+    "keywords": [
+     "河玟",
+     "打工"
+    ],
+    "queries": [
+     "諾亞 河玟",
+     "諾亞 打工"
+    ]
+   }
+  },
+  {
+   "start": 1837,
+   "ko": "예준이 학교 화장실에서 누군가 칸을 두드리고 걷어찼는데 친구는 아무 소리도 못 들었다는 사연을 읽는다",
+   "ja": {
+    "summary": "イェジュンが、学校のトイレで誰かが個室をノックして蹴ったのに、友達は何も知らなかったという投稿を読む",
     "keywords": [
      "トイレの個室",
      "ノック"
@@ -418,7 +669,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho note knocking at the toilet stall and the unheard voice of a friend",
+    "summary": "Yejun reads a story about a school bathroom stall being knocked on and kicked while the friend outside noticed nothing",
     "keywords": [
      "knocking",
      "toilet stall"
@@ -429,7 +680,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎指出廁所隔間傳來敲門聲卻聽不到朋友聲音",
+    "summary": "藝俊朗讀在學校廁所有人敲門又踹門，朋友卻完全不知情的投稿",
     "keywords": [
      "廁所隔間",
      "敲門聲"
@@ -441,10 +692,84 @@
    }
   },
   {
-   "start": 2077,
-   "ko": "예준·노아·은호가 여름방학 영어 캠프에서 창가에 눈을 감고 선 사연을 읽는다",
+   "start": 1928,
+   "ko": "화장실 괴담을 친구의 장난이라고 추리하는 노아에게 은호가 문을 찼으면 기물 파손이라며 그러면 안 된다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、夏休みの英語キャンプで窓辺に目を閉じて立ったという投稿を読む",
+    "summary": "トイレの怪談を友達のいたずらだと推理するノアに、ウノがドアを蹴ったなら器物損壊だからだめだと言う",
+    "keywords": [
+     "推理",
+     "器物損壊"
+    ],
+    "queries": [
+     "ノア 推理",
+     "ノア 器物損壊"
+    ]
+   },
+   "en": {
+    "summary": "Noah deduces the bathroom ghost was just the friend pranking, and Eunho points out that kicking the door is property damage",
+    "keywords": [
+     "deduction",
+     "property damage"
+    ],
+    "queries": [
+     "Noah deduction",
+     "Noah property damage"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞推理廁所怪談是朋友惡作劇，銀虎說踹門是毀損公物，不可以這樣",
+    "keywords": [
+     "推理",
+     "毀損公物"
+    ],
+    "queries": [
+     "諾亞 推理",
+     "諾亞 毀損公物"
+    ]
+   }
+  },
+  {
+   "start": 1968,
+   "ko": "갑자기 나타난 귀신에 크게 놀란 예준이 지켜 주려던 노아를 두고 혼자 도망가고 벌점을 받는다",
+   "ja": {
+    "summary": "突然現れた幽霊に驚いたイェジュンが、守ろうとしたノアを置いて1人で逃げ、マイナスカードをもらう",
+    "keywords": [
+     "イェジュン",
+     "逃げる"
+    ],
+    "queries": [
+     "イェジュン イェジュン",
+     "イェジュン 逃げる"
+    ]
+   },
+   "en": {
+    "summary": "A ghost pops out, and Yejun bolts on his own, leaving behind Noah, who was about to protect him, and earns a minus card",
+    "keywords": [
+     "Yejun",
+     "runs away"
+    ],
+    "queries": [
+     "Yejun Yejun",
+     "Yejun runs away"
+    ]
+   },
+   "tw": {
+    "summary": "鬼突然出現，藝俊嚇得丟下要保護他的諾亞自己逃跑，還被記了扣分",
+    "keywords": [
+     "藝俊",
+     "逃跑"
+    ],
+    "queries": [
+     "藝俊 藝俊",
+     "藝俊 逃跑"
+    ]
+   }
+  },
+  {
+   "start": 2077,
+   "ko": "은호가 영어 캠프에서 귀신 부르는 놀이를 혼자 해 봤더니 양 손목이 누가 잡은 듯 빨개졌다는 사연을 읽는다",
+   "ja": {
+    "summary": "ウノが、英語キャンプで幽霊を呼ぶ遊びを1人で試したら両手首が誰かにつかまれたように赤くなったという投稿を読む",
     "keywords": [
      "英語キャンプ",
      "窓辺"
@@ -455,7 +780,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho read a story of standing eyes closed by a window at a summer English camp",
+    "summary": "Eunho reads about someone who tried a ghost-summoning game alone at English camp and found both wrists red, as if grabbed",
     "keywords": [
      "window",
      "English camp"
@@ -466,7 +791,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎唸出暑假英文營閉眼站在窗邊的投稿",
+    "summary": "銀虎朗讀投稿，在英文營獨自玩招鬼遊戲後，兩隻手腕紅得像被人抓過",
     "keywords": [
      "英文營",
      "窗邊"
@@ -515,47 +840,84 @@
    }
   },
   {
-   "start": 2398,
-   "ko": "예준·노아·은호가 너무 슬퍼서 운동장을 다섯 바퀴 돌았다는 문장을 읽는다",
+   "start": 2255,
+   "ko": "주문을 외우면 팔이 저절로 올라간다는 귀신 놀이에 노아가 공짜로 프런트 레이즈를 시켜 주는 PT 쌤이라며 바로 해 보자고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、悲しすぎて運動場を5周したという文を読む",
+    "summary": "呪文を唱えると腕が勝手に上がるという遊びに、ノアがただでフロントレイズをさせてくれるトレーナーだと喜んで試そうとする",
     "keywords": [
-     "運動場",
-     "5周"
+     "幽霊遊び",
+     "トレーナー"
     ],
     "queries": [
-     "イェジュン 運動場 5周",
-     "イェジュン 運動場"
+     "ノア 幽霊遊び",
+     "ノア トレーナー"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho read a line about running five laps around the sports field out of sadness",
+    "summary": "A ghost game that makes your arms rise on their own? To Noah that’s a free personal trainer doing front raises, and he wants in",
     "keywords": [
-     "five laps",
-     "sports field"
+     "ghost game",
+     "personal trainer"
     ],
     "queries": [
-     "Yejun five laps sports field",
-     "Yejun five laps"
+     "Noah ghost game",
+     "Noah personal trainer"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎唸出因太難過而繞操場跑5圈的句子",
+    "summary": "聽說唸咒語手臂會自己舉起來，諾亞說這不就是免費幫練前平舉的私人教練，馬上想試",
     "keywords": [
-     "操場",
-     "5 圈"
+     "招鬼遊戲",
+     "私人教練"
     ],
     "queries": [
-     "藝俊 操場 5 圈",
-     "藝俊 操場"
+     "諾亞 招鬼遊戲",
+     "諾亞 私人教練"
+    ]
+   }
+  },
+  {
+   "start": 2366,
+   "ko": "은호가 빨간 손목시계 주문을 외우고 예준의 팔이 올라가길 기다리지만 꿈쩍도 안 하자 넌 내게 모욕감을 줬어라고 한다",
+   "ja": {
+    "summary": "ウノが赤い腕時計の呪文を唱え、イェジュンの腕が上がるのを待つがびくともせず、「君は俺に侮辱感を与えた」という映画の台詞を言う",
+    "keywords": [
+     "呪文",
+     "映画の台詞"
+    ],
+    "queries": [
+     "ウノ 呪文",
+     "ウノ 映画の台詞"
+    ]
+   },
+   "en": {
+    "summary": "Eunho chants the red wristwatch spell over Yejun’s arms, and when nothing happens, he quotes the movie line “You insulted me”",
+    "keywords": [
+     "spell",
+     "movie quote"
+    ],
+    "queries": [
+     "Eunho spell",
+     "Eunho movie quote"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎唸紅色手錶的咒語等藝俊的手舉起來，卻毫無動靜，便說出電影台詞「你侮辱了我」",
+    "keywords": [
+     "咒語",
+     "電影台詞"
+    ],
+    "queries": [
+     "銀虎 咒語",
+     "銀虎 電影台詞"
     ]
    }
   },
   {
    "start": 2580,
-   "ko": "예준이 팔을 들어 올리기 버겁다는 말이 나온다",
+   "ko": "귀신이 아가라서 예준의 무거운 팔을 못 들었을 거라는 결론에 노아가 성공했으면 대박 운동 상품이었다며 아쉬워한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、イェジュンは腕を上げるのがつらいという話になる",
+    "summary": "幽霊が赤ちゃんだからイェジュンの重い腕を上げられなかったのだという結論に、ノアが成功すれば大ヒット運動商品だったのにと残念がる",
     "keywords": [
      "腕",
      "上げるのがつらい"
@@ -566,7 +928,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho remark that Yejun struggles to raise his arms",
+    "summary": "They conclude a baby ghost couldn’t lift Yejun’s heavy arms, and Noah mourns what could have been a hit workout product",
     "keywords": [
      "raise",
      "arms"
@@ -577,7 +939,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎提到藝俊手臂舉不起來",
+    "summary": "大家認為鬼是小寶寶所以舉不動藝俊的手臂，諾亞可惜地說成功的話就是熱賣健身商品了",
     "keywords": [
      "手臂",
      "舉不起來"
@@ -589,47 +951,84 @@
    }
   },
   {
-   "start": 2790,
-   "ko": "예준·노아·은호가 지인이 잠에서 깼을 때 겪은 일로 화제를 바꾼다",
+   "start": 2766,
+   "ko": "무서운 이야기를 시작한 은호에게 누가 겪었냐고 자꾸 캐묻자 은호가 육하원칙은 금지라며 인터뷰인 줄 알았다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、知人が眠りから覚めた時の体験に話題を変える",
+    "summary": "怖い話を始めたウノに誰の体験かとしつこく聞くと、ウノが5W1Hは禁止、取材かと思ったと言う",
     "keywords": [
-     "眠りから覚めた時",
-     "体験"
+     "5W1H",
+     "取材"
     ],
     "queries": [
-     "イェジュン 眠りから覚めた時 体験",
-     "イェジュン 眠りから覚めた時"
+     "ウノ 5W1H",
+     "ウノ 取材"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho switch to an acquaintance’s experience upon waking up",
+    "summary": "Eunho barely starts his scary story before he’s grilled on who it happened to, and he bans the five Ws, saying it feels like an interview",
     "keywords": [
-     "waking up",
-     "sleep"
+     "five Ws",
+     "interview"
     ],
     "queries": [
-     "Yejun waking up sleep",
-     "Yejun waking up"
+     "Eunho five Ws",
+     "Eunho interview"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎轉而聊熟人從睡夢中醒來時的經歷",
+    "summary": "銀虎剛開始講恐怖故事就一直被追問是誰的經歷，他說禁止問六何原則，還以為在採訪",
     "keywords": [
-     "睡夢中",
-     "醒來"
+     "六何原則",
+     "採訪"
     ],
     "queries": [
-     "藝俊 睡夢中 醒來",
-     "藝俊 睡夢中"
+     "銀虎 六何原則",
+     "銀虎 採訪"
+    ]
+   }
+  },
+  {
+   "start": 2790,
+   "ko": "은호가 새벽에 깬 지인이 고층 아파트 창밖의 사람과 눈이 마주쳤고 그 사람이 안으로 들어와 꿈인 것 같냐고 물었다는 이야기를 들려준다",
+   "ja": {
+    "summary": "ウノが、明け方に目覚めた知人が高層マンションの窓の外の人と目が合い、中に入ってきて夢だと思うかと聞かれたという話をする",
+    "keywords": [
+     "窓",
+     "高層マンション"
+    ],
+    "queries": [
+     "ウノ 窓",
+     "ウノ 高層マンション"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tells of an acquaintance who woke at dawn, locked eyes with someone outside a high-rise window, and was asked, “You think this is a dream?”",
+    "keywords": [
+     "window",
+     "high-rise"
+    ],
+    "queries": [
+     "Eunho window",
+     "Eunho high-rise"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說朋友凌晨醒來，和高樓窗外的人對上眼，那人進來問「你覺得這是夢嗎」",
+    "keywords": [
+     "窗戶",
+     "高樓"
+    ],
+    "queries": [
+     "銀虎 窗戶",
+     "銀虎 高樓"
     ]
    }
   },
   {
    "start": 2898,
-   "ko": "예준·노아·은호가 꿈에서 스파이더맨을 만나는 경우까지 나온다",
+   "ko": "고층 창문을 타고 온 귀신 이야기에 노아가 전날 스파이더맨을 보고 잔 거 아니냐며 자기도 보고 나면 날아다니는 꿈을 꾼다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、夢でスパイダーマンに会う場合まで話す",
+    "summary": "高層の窓を伝ってきた幽霊の話に、ノアが前の日に「スパイダーマン」を見て寝たのではと言い、自分も見ると空を飛ぶ夢を見ると話す",
     "keywords": [
      "スパイダーマン",
      "会う"
@@ -640,7 +1039,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho bring up even meeting Spider-Man in a dream",
+    "summary": "About the ghost climbing the high-rise, Noah wonders if the guy had just seen “Spider-Man,” since he himself dreams of flying after watching it",
     "keywords": [
      "Spider-Man",
      "dream"
@@ -651,7 +1050,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎連在夢中遇到蜘蛛人的情況都聊到",
+    "summary": "聽完爬高樓窗戶的鬼故事，諾亞說是不是前一天看了《蜘蛛人》，他自己看完也會夢到飛來飛去",
     "keywords": [
      "夢中",
      "蜘蛛人"
@@ -664,38 +1063,75 @@
   },
   {
    "start": 3028,
-   "ko": "예준·노아·은호가 산장에 걸린 역대 산장지기 액자의 정체를 짚는다",
+   "ko": "은호가 산장 벽에 걸린 역대 산장지기 사진을 보며 웃었는데 아침에 보니 액자가 아니라 전부 창문이었다는 이야기를 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、山小屋に飾られた歴代管理人の肖像画の正体を確認",
+    "summary": "ウノが、山荘の壁に並ぶ歴代管理人の写真を見て笑ったが、朝見ると額縁ではなくすべて窓だったという話をする",
     "keywords": [
-     "山小屋",
-     "肖像画"
+     "山荘",
+     "窓"
     ],
     "queries": [
-     "イェジュン 山小屋 肖像画",
-     "イェジュン 山小屋"
+     "ウノ 山荘",
+     "ウノ 窓"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho identify the portraits of former caretakers in the mountain lodge",
+    "summary": "Eunho tells of hikers laughing at portraits of past lodge keepers, only to find in the morning that the frames were all windows",
     "keywords": [
-     "portraits",
-     "mountain lodge"
+     "mountain lodge",
+     "windows"
     ],
     "queries": [
-     "Yejun portraits mountain lodge",
-     "Yejun portraits"
+     "Eunho mountain lodge",
+     "Eunho windows"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎指出山屋牆上歷任管理員肖像的身分",
+    "summary": "銀虎說登山的人笑著看山莊牆上歷代管理員的照片，早上才發現那不是相框，全是窗戶",
     "keywords": [
-     "山屋",
-     "肖像"
+     "山莊",
+     "窗戶"
     ],
     "queries": [
-     "藝俊 山屋 肖像",
-     "藝俊 山屋"
+     "銀虎 山莊",
+     "銀虎 窗戶"
+    ]
+   }
+  },
+  {
+   "start": 3094,
+   "ko": "노아가 액자가 창문이었다면 일대 산장지기라는 글씨는 귀신이 플래카드를 들고 있었던 거냐고 물어 무서운 이야기를 무너뜨린다",
+   "ja": {
+    "summary": "ノアが、額縁が窓なら「初代管理人」の文字は幽霊がプラカードを持っていたのかと聞き、怖い話を台無しにする",
+    "keywords": [
+     "プラカード",
+     "ツッコミ"
+    ],
+    "queries": [
+     "ノア プラカード",
+     "ノア ツッコミ"
+    ]
+   },
+   "en": {
+    "summary": "If the frames were windows, Noah asks, were the ghosts holding up signs reading “First Lodge Keeper”? So much for the scary story",
+    "keywords": [
+     "sign",
+     "deadpan question"
+    ],
+    "queries": [
+     "Noah sign",
+     "Noah deadpan question"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞問如果相框是窗戶，那「第一代管理員」的字是鬼拿著牌子嗎，讓恐怖故事瞬間破功",
+    "keywords": [
+     "牌子",
+     "吐槽"
+    ],
+    "queries": [
+     "諾亞 牌子",
+     "諾亞 吐槽"
     ]
    }
   },
@@ -738,9 +1174,9 @@
   },
   {
    "start": 3281,
-   "ko": "예준·노아·은호가 공포 게임 소리를 듣고 헬스장 스미스 머신에 비유한다",
+   "ko": "공포 게임에서 끼익 소리가 나자 은호가 스미스 머신에서 나는 소리라고 하고 여기서 그게 왜 나오냐는 말을 듣는다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、ホラーゲームの音をジムのスミスマシンに例える",
+    "summary": "ホラーゲームでギーッと音がすると、ウノがスミスマシンの音だと言い、なぜここでそれが出てくるのかと突っ込まれる",
     "keywords": [
      "スミスマシン",
      "例える"
@@ -751,7 +1187,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho compare a horror game sound to a gym Smith machine noise",
+    "summary": "A creak in the horror game sounds like a Smith machine to Eunho, who is asked why on earth he’d bring that up now",
     "keywords": [
      "Smith machine",
      "noise"
@@ -762,7 +1198,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎把恐怖遊戲的聲音比作健身房史密斯機聲音",
+    "summary": "恐怖遊戲裡傳來嘎吱聲，銀虎說像史密斯機的聲音，被問這時候怎麼會扯到那個",
     "keywords": [
      "史密斯機",
      "聲響"
@@ -774,10 +1210,47 @@
    }
   },
   {
-   "start": 3541,
-   "ko": "예준·노아·은호가 무서운 게임마다 꼭 저렇게 의자를 놓는다고 지적한다",
+   "start": 3366,
+   "ko": "게임에서 뭔가 튀어나올 때보다 예준의 비명에 더 놀란 노아가 자기는 소리 낸 적이 없다며 짜증을 낸다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、どのホラーゲームもあのように椅子を配置すると指摘",
+    "summary": "ゲームで何かが飛び出すよりイェジュンの悲鳴に驚いたノアが、自分は声を出していないと言っていら立つ",
+    "keywords": [
+     "悲鳴",
+     "ホラーゲーム"
+    ],
+    "queries": [
+     "ノア 悲鳴",
+     "ノア ホラーゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Noah is more startled by Yejun’s scream than by anything in the game, and insists he himself never made a sound",
+    "keywords": [
+     "scream",
+     "horror game"
+    ],
+    "queries": [
+     "Noah scream",
+     "Noah horror game"
+    ]
+   },
+   "tw": {
+    "summary": "比起遊戲裡跳出來的東西，諾亞更被藝俊的尖叫嚇到，強調自己沒出聲",
+    "keywords": [
+     "尖叫",
+     "恐怖遊戲"
+    ],
+    "queries": [
+     "諾亞 尖叫",
+     "諾亞 恐怖遊戲"
+    ]
+   }
+  },
+  {
+   "start": 3541,
+   "ko": "노아가 공포 게임은 꼭 의자를 무섭게 두 개 포개 놓는다고 트집을 잡고 은호는 가면을 쓰지 말고 솔직해야 한다고 한다",
+   "ja": {
+    "summary": "ノアがホラーゲームは必ず椅子を怖く2つ重ねて置くと文句を言い、ウノは仮面をかぶらず正直であるべきだと言う",
     "keywords": [
      "椅子",
      "配置する"
@@ -788,7 +1261,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho point out horror games always place chairs like that",
+    "summary": "Noah gripes that horror games always stack chairs in a creepy way, and Eunho adds that people shouldn’t wear masks, they should be honest",
     "keywords": [
      "place chairs",
      "scary rooms"
@@ -799,7 +1272,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎指出恐怖遊戲總是那樣擺椅子",
+    "summary": "諾亞抱怨恐怖遊戲總把椅子疊得很可怕，銀虎則說人不該戴面具，要坦誠",
     "keywords": [
      "擺椅子",
      "恐怖房間"
@@ -812,9 +1285,9 @@
   },
   {
    "start": 3779,
-   "ko": "예준·노아·은호가 열쇠를 얻고도 꽂을 곳부터 찾아 헤맨다",
+   "ko": "열쇠를 얻은 은호가 꽂을 문을 못 찾아 헤매자 노아가 길을 알려 주다 화면이 빨라 멀미가 난다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、鍵を手に入れても鍵穴を探して迷う",
+    "summary": "鍵を手に入れたウノが差す扉を見つけられず迷い、道案内するノアが画面の速さに酔ったと言う",
     "keywords": [
      "鍵",
      "鍵穴"
@@ -825,7 +1298,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho get lost looking for the keyhole despite obtaining the key",
+    "summary": "Eunho has the key but can’t find the door, and Noah, giving directions, gets motion sick from the fast camera",
     "keywords": [
      "keyhole",
      "key"
@@ -836,7 +1309,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎拿到鑰匙卻四處找鑰匙孔",
+    "summary": "拿到鑰匙的銀虎找不到要開的門，指路的諾亞因為畫面太快而頭暈",
     "keywords": [
      "鑰匙",
      "鑰匙孔"
@@ -849,9 +1322,9 @@
   },
   {
    "start": 3962,
-   "ko": "예준·노아·은호가 철문 안쪽 방에 있는 레버가 돌파구라는 걸 알아낸다",
+   "ko": "막힌 은호가 가이드라인을 부탁하자 예준이 댓글을 보고 철문 안쪽 방의 레버를 돌리라고 알려 준다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、鉄の扉の奥の部屋にあるレバーが突破口だと気づく",
+    "summary": "行き詰まったウノがヒントを求めると、イェジュンがコメントを見て鉄の扉の奥の部屋のレバーを回せと教える",
     "keywords": [
      "鉄の扉",
      "レバー"
@@ -862,7 +1335,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho discover the lever behind the iron door is the way through",
+    "summary": "Stuck in the game, Eunho begs for a hint, and Yejun reads out from the comments that he needs to turn the lever behind the iron door",
     "keywords": [
      "lever",
      "iron door"
@@ -873,7 +1346,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎發現鐵門內房間的拉桿是突破口",
+    "summary": "卡關的銀虎拜託給提示，藝俊看留言告訴他要轉鐵門內房間的拉桿",
     "keywords": [
      "鐵門",
      "拉桿"
@@ -885,39 +1358,113 @@
    }
   },
   {
-   "start": 4143,
-   "ko": "예준·노아·은호가 적을 보고 머리부터 쏴야 하는지 묻는다",
+   "start": 4010,
+   "ko": "은호가 게임에서 CQC를 찾자 예준이 뜻을 묻고 근접전이라는 답에 멋있는 말을 썼다며 웃는다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、敵を見て頭を撃つべきか尋ねる",
+    "summary": "ウノがゲームでCQCはないのかと言うと、イェジュンが意味を聞き、接近戦だと聞いてかっこいい言葉を使ったねと笑う",
     "keywords": [
-     "頭",
-     "撃つ"
+     "CQC",
+     "接近戦"
     ],
     "queries": [
-     "イェジュン 頭 撃つ",
-     "イェジュン 頭"
+     "ウノ CQC",
+     "ウノ 接近戦"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho ask if they should shoot the enemy in the head",
+    "summary": "Eunho wants CQC in the game, Yejun asks what that means, and on hearing it’s close combat, laughs at the fancy term",
     "keywords": [
-     "shoot",
-     "head"
+     "CQC",
+     "close combat"
     ],
     "queries": [
-     "Yejun shoot head",
-     "Yejun shoot"
+     "Eunho CQC",
+     "Eunho close combat"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎看到敵人就問是否要射擊頭部",
+    "summary": "銀虎問遊戲怎麼用CQC，藝俊問是什麼意思，得知是近身戰後笑他用了很帥的詞",
     "keywords": [
-     "射擊",
-     "頭部"
+     "CQC",
+     "近身戰"
     ],
     "queries": [
-     "藝俊 射擊 頭部",
-     "藝俊 射擊"
+     "銀虎 CQC",
+     "銀虎 近身戰"
+    ]
+   }
+  },
+  {
+   "start": 4143,
+   "ko": "좀비를 자꾸 놓치는 은호가 자기 장비가 아니라서 그렇다고 하자 노아는 게임을 못한다고 하고 예준은 핑계라고 한다",
+   "ja": {
+    "summary": "ゾンビを仕留められないウノが自分の機材ではないからだと言うと、ノアは下手だと言い、イェジュンは言い訳1回目と数える",
+    "keywords": [
+     "言い訳",
+     "ゾンビ"
+    ],
+    "queries": [
+     "ウノ 言い訳",
+     "ウノ ゾンビ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho keeps missing zombies and blames the gear, Noah says he’s just bad, and Yejun counts it as “excuse number one”",
+    "keywords": [
+     "excuse",
+     "zombies"
+    ],
+    "queries": [
+     "Eunho excuse",
+     "Eunho zombies"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎一直打不中殭屍，說是因為不是自己的裝備，諾亞說他很菜，藝俊則數「藉口一」",
+    "keywords": [
+     "藉口",
+     "殭屍"
+    ],
+    "queries": [
+     "銀虎 藉口",
+     "銀虎 殭屍"
+    ]
+   }
+  },
+  {
+   "start": 4235,
+   "ko": "형이 하는 걸 잘 보라던 노아도 좀비를 못 잡고 물청소한 거 아니냐는 말을 듣자 일부러 감을 본 거라고 둘러댄다",
+   "ja": {
+    "summary": "兄さんの腕前を見ろと言ったノアもゾンビを倒せず、水まきでもしていたのかと言われ、わざと感覚をつかんでいたとごまかす",
+    "keywords": [
+     "ノア",
+     "ゾンビ"
+    ],
+    "queries": [
+     "ノア ノア",
+     "ノア ゾンビ"
+    ]
+   },
+   "en": {
+    "summary": "“Watch how it’s done,” says Noah, who fares no better against the zombies, gets asked if he was hosing the place down, and claims he was warming up",
+    "keywords": [
+     "Noah",
+     "zombies"
+    ],
+    "queries": [
+     "Noah Noah",
+     "Noah zombies"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說看哥示範，結果也打不中殭屍，被虧是在沖水打掃嗎，他辯稱是故意抓手感",
+    "keywords": [
+     "諾亞",
+     "殭屍"
+    ],
+    "queries": [
+     "諾亞 諾亞",
+     "諾亞 殭屍"
     ]
    }
   },
@@ -960,9 +1507,9 @@
   },
   {
    "start": 4541,
-   "ko": "예준·노아·은호가 게임에 소질이 없다며 비켜 보라고 한다",
+   "ko": "예준에게 소질이 없다며 비켜 보라던 노아가 좀비를 모두 잡고 자기가 스나이퍼라고 으스댄다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、ゲームの才能がないから代われと言う",
+    "summary": "イェジュンに才能がないからどけと言ったノアが、ゾンビを全滅させて自分はスナイパーだと得意になる",
     "keywords": [
      "ゲームの才能",
      "代われ"
@@ -973,7 +1520,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho say someone has no gaming talent and should hand over the controls",
+    "summary": "Noah tells Yejun he has no talent and to move over, wipes out the zombies, and brags that he’s a sniper",
     "keywords": [
      "gaming talent",
      "hand over the controls"
@@ -984,7 +1531,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎說沒有遊戲天分，叫對方換人操作",
+    "summary": "諾亞說藝俊沒天分叫他讓開，自己把殭屍全解決後得意地說他是狙擊手",
     "keywords": [
      "遊戲天分",
      "換人操作"
@@ -996,10 +1543,47 @@
    }
   },
   {
-   "start": 4785,
-   "ko": "예준·노아·은호가 장비 탓을 하지 않는다는 격언의 주어를 장비로 바꿔 버린다",
+   "start": 4675,
+   "ko": "공포 게임 마지막에 춤추는 캐릭터가 나오자 예준이 왜 안 죽냐며 의아해하다가 춤추는 게 자기 같다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、道具のせいにしないという格言の主語を道具に変えてしまう",
+    "summary": "ホラーゲームの最後に踊るキャラクターが現れ、イェジュンがなぜ死なないのかと不思議がり、踊る姿が自分みたいだと言う",
+    "keywords": [
+     "エンディング",
+     "踊る"
+    ],
+    "queries": [
+     "イェジュン エンディング",
+     "イェジュン 踊る"
+    ]
+   },
+   "en": {
+    "summary": "The horror game ends with a dancing figure, and Yejun wonders why it won’t die, then decides it looks just like him",
+    "keywords": [
+     "ending",
+     "dancing"
+    ],
+    "queries": [
+     "Yejun ending",
+     "Yejun dancing"
+    ]
+   },
+   "tw": {
+    "summary": "恐怖遊戲最後出現跳舞的角色，藝俊納悶怎麼打不死，接著說那跳舞的樣子很像自己",
+    "keywords": [
+     "結局",
+     "跳舞"
+    ],
+    "queries": [
+     "藝俊 結局",
+     "藝俊 跳舞"
+    ]
+   }
+  },
+  {
+   "start": 4785,
+   "ko": "자기 모니터를 들고 올걸 아쉽다는 은호에게 노아가 장비 탓하지 말라며 장비는 도구 탓을 하지 않는다고 잘못 말한다",
+   "ja": {
+    "summary": "自分のモニターを持ってくればよかったと言うウノに、ノアが機材のせいにするなと言い、「機材は道具のせいにしない」と言い間違える",
     "keywords": [
      "道具のせいにしない",
      "道具"
@@ -1010,7 +1594,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho twist the saying about not blaming equipment by making equipment the subject",
+    "summary": "Eunho wishes he’d brought his own monitor, and Noah scolds him with a mangled proverb. “Equipment never blames its tools”",
     "keywords": [
      "not blaming equipment",
      "equipment"
@@ -1021,7 +1605,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎把不怪裝備這句格言的主詞反過來換成裝備",
+    "summary": "銀虎可惜沒帶自己的螢幕來，諾亞叫他別怪裝備，還把諺語講成「裝備不怪工具」",
     "keywords": [
      "不怪裝備",
      "裝備"
@@ -1029,6 +1613,43 @@
     "queries": [
      "藝俊 不怪裝備 恐怖遊戲",
      "藝俊 恐怖遊戲 裝備"
+    ]
+   }
+  },
+  {
+   "start": 4901,
+   "ko": "귀신이 있으면 같이 살아야 한다는 은호가 1년에 몇 번 나올지 합의서를 쓰고 계약하자고 한다",
+   "ja": {
+    "summary": "幽霊がいるなら一緒に暮らすべきだと言うウノが、年に何回出るか合意書を書いて契約しようと言う",
+    "keywords": [
+     "幽霊",
+     "契約"
+    ],
+    "queries": [
+     "ウノ 幽霊",
+     "ウノ 契約"
+    ]
+   },
+   "en": {
+    "summary": "If ghosts exist, Eunho figures we should coexist, with a signed agreement on how many times a year they can appear",
+    "keywords": [
+     "ghost",
+     "contract"
+    ],
+    "queries": [
+     "Eunho ghost",
+     "Eunho contract"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說如果有鬼就一起生活，還要簽協議書約定一年出現幾次",
+    "keywords": [
+     "鬼",
+     "契約"
+    ],
+    "queries": [
+     "銀虎 鬼",
+     "銀虎 契約"
     ]
    }
   },
@@ -1070,10 +1691,47 @@
    }
   },
   {
-   "start": 5165,
-   "ko": "예준·노아·은호가 인터넷 바이러스와 라디오가 무슨 상관이냐고 되묻는다",
+   "start": 4971,
+   "ko": "은호가 녹음 부스에서 노래하던 사람에게 디렉터가 휴대폰 글로 당장 나오라고 했는데 카메라에 귀신이 잡혀서였다는 이야기를 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、ネットウイルスとラジオに何の関係があるか聞く",
+    "summary": "ウノが、録音ブースで歌う人にディレクターが携帯の文字ですぐ出ろと伝えたのは、カメラに幽霊が映っていたからだったという話をする",
+    "keywords": [
+     "録音室",
+     "幽霊"
+    ],
+    "queries": [
+     "ウノ 録音室",
+     "ウノ 幽霊"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tells of a director who silently typed “get out now” to a singer in the booth, because the camera showed a ghost behind them",
+    "keywords": [
+     "recording studio",
+     "ghost"
+    ],
+    "queries": [
+     "Eunho recording studio",
+     "Eunho ghost"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說錄音時導播用手機打字叫歌手馬上出來，原來是鏡頭拍到後面有鬼",
+    "keywords": [
+     "錄音室",
+     "鬼"
+    ],
+    "queries": [
+     "銀虎 錄音室",
+     "銀虎 鬼"
+    ]
+   }
+  },
+  {
+   "start": 5117,
+   "ko": "예준이 인터넷을 끊어 둔 녹음실 스피커에서 라디오가 나왔다는 이야기를 하자 노아와 은호가 라디오는 인터넷과 상관없지 않냐고 한다",
+   "ja": {
+    "summary": "イェジュンがネットを切った録音室のスピーカーからラジオが流れた話をすると、ノアとウノがラジオはネットと関係ないのではと返す",
     "keywords": [
      "ネットウイルス",
      "ラジオ"
@@ -1084,7 +1742,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho question the connection between an internet virus and a radio",
+    "summary": "Yejun tells how a radio broadcast came from the speakers of an offline studio, and Noah and Eunho point out radio doesn’t need the internet",
     "keywords": [
      "internet virus",
      "radio"
@@ -1095,7 +1753,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎反問網路病毒跟收音機有何關聯",
+    "summary": "藝俊說沒連網路的錄音室喇叭突然播出廣播，諾亞和銀虎說廣播跟網路無關吧",
     "keywords": [
      "網路病毒",
      "收音機"
@@ -1107,10 +1765,47 @@
    }
   },
   {
-   "start": 5279,
-   "ko": "예준·노아·은호가 녹음된 목소리의 파형을 모양으로 설명한다",
+   "start": 5219,
+   "ko": "귀신 이야기 중 은호의 발이 이상하게 꺾이는 오류가 나자 이게 더 무섭다며 다들 비명을 지르고 발을 돌려 달라고 빈다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、録音された声の波形を形で説明",
+    "summary": "怪談の途中でウノの足が変に曲がる不具合が起き、こっちのほうが怖いとみんなが叫んで足を返してと祈る",
+    "keywords": [
+     "足",
+     "機材トラブル"
+    ],
+    "queries": [
+     "ウノ 足",
+     "ウノ 機材トラブル"
+    ]
+   },
+   "en": {
+    "summary": "Mid-ghost story, a glitch bends Eunho’s foot the wrong way, and the others scream that it’s scarier than any ghost and beg for it back",
+    "keywords": [
+     "foot",
+     "glitch"
+    ],
+    "queries": [
+     "Eunho foot",
+     "Eunho glitch"
+    ]
+   },
+   "tw": {
+    "summary": "講鬼故事時銀虎的腳因故障扭成奇怪角度，大家尖叫說這更可怕，祈求把腳還來",
+    "keywords": [
+     "腳",
+     "直播事故"
+    ],
+    "queries": [
+     "銀虎 腳",
+     "銀虎 直播事故"
+    ]
+   }
+  },
+  {
+   "start": 5251,
+   "ko": "은호가 새벽에 녹음한 멜로디 중 제일 좋았던 것만 파형이 일자가 되고 삐 소리만 났다는 실제 경험을 들려준다",
+   "ja": {
+    "summary": "ウノが、明け方に録音したメロディーのうち一番よかったものだけ波形が一直線になり、ピー音しか鳴らなかった実体験を語る",
     "keywords": [
      "波形",
      "形"
@@ -1121,7 +1816,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho describe the recorded voice using the shape of its waveform",
+    "summary": "Eunho recounts the night his best melody take flatlined into a single beep while every other recording was fine",
     "keywords": [
      "audio waveform",
      "pattern"
@@ -1132,7 +1827,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎用形狀解釋錄音聲音的波形",
+    "summary": "銀虎分享親身經歷，凌晨錄的旋律中只有最好的那段波形變成一直線，只剩嗶聲",
     "keywords": [
      "波形",
      "音訊圖"
@@ -1140,6 +1835,117 @@
     "queries": [
      "藝俊 波形 音訊圖",
      "藝俊 波形"
+    ]
+   }
+  },
+  {
+   "start": 5371,
+   "ko": "좋은 멜로디가 지워졌다는 은호에게 귀신이 감이 없다며 대신 골라 준 거라고 하자 은호가 고마운 거였다고 한다",
+   "ja": {
+    "summary": "よいメロディーが消えたウノに、幽霊がセンスがないと代わりに選んでくれたのだと言うと、ウノがありがたいことだったと納得する",
+    "keywords": [
+     "幽霊",
+     "センス"
+    ],
+    "queries": [
+     "ウノ 幽霊",
+     "ウノ センス"
+    ]
+   },
+   "en": {
+    "summary": "Maybe the ghost deleted Eunho’s melody because he had no ear for it, they suggest, and Eunho decides he should be grateful",
+    "keywords": [
+     "ghost",
+     "musical sense"
+    ],
+    "queries": [
+     "Eunho ghost",
+     "Eunho musical sense"
+    ]
+   },
+   "tw": {
+    "summary": "大家說是鬼覺得銀虎沒sense才刪掉旋律替他選，銀虎說那應該要感謝",
+    "keywords": [
+     "鬼",
+     "sense"
+    ],
+    "queries": [
+     "銀虎 鬼",
+     "銀虎 sense"
+    ]
+   }
+  },
+  {
+   "start": 5405,
+   "ko": "노아가 제일 무서울 때는 물건을 가지러 어두운 연습실에 혼자 갔을 때라며 불을 끄고는 소리를 지르며 뛰어나온다고 한다",
+   "ja": {
+    "summary": "ノアが一番怖いのは忘れ物を取りに暗い練習室へ1人で行く時で、明かりを消すと叫びながら走って出てくると言う",
+    "keywords": [
+     "練習室",
+     "叫ぶ"
+    ],
+    "queries": [
+     "ノア 練習室",
+     "ノア 叫ぶ"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s scariest moment is going back alone to the dark practice room for something he forgot, after which he runs out screaming",
+    "keywords": [
+     "practice room",
+     "screaming"
+    ],
+    "queries": [
+     "Noah practice room",
+     "Noah screaming"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說最可怕的是獨自回黑漆漆的練習室拿東西，關燈後都會邊尖叫邊跑出來",
+    "keywords": [
+     "練習室",
+     "尖叫"
+    ],
+    "queries": [
+     "諾亞 練習室",
+     "諾亞 尖叫"
+    ]
+   }
+  },
+  {
+   "start": 5453,
+   "ko": "예준이 지하 연습실 불을 켰을 때 있는 커다란 바퀴벌레가 귀신보다 무섭다고 하자 모두 공감한다",
+   "ja": {
+    "summary": "イェジュンが地下練習室の明かりをつけた時にいる巨大なゴキブリが幽霊より怖いと言い、みんなが共感する",
+    "keywords": [
+     "ゴキブリ",
+     "練習室"
+    ],
+    "queries": [
+     "イェジュン ゴキブリ",
+     "イェジュン 練習室"
+    ]
+   },
+   "en": {
+    "summary": "Forget ghosts, says Yejun. Nothing beats turning on the basement practice room light to find a giant cockroach, and everyone agrees",
+    "keywords": [
+     "cockroach",
+     "practice room"
+    ],
+    "queries": [
+     "Yejun cockroach",
+     "Yejun practice room"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說打開地下練習室的燈看到巨大蟑螂，比鬼還可怕，大家一致認同",
+    "keywords": [
+     "蟑螂",
+     "練習室"
+    ],
+    "queries": [
+     "藝俊 蟑螂",
+     "藝俊 練習室"
     ]
    }
   },
@@ -1182,41 +1988,38 @@
   },
   {
    "start": 5585,
-   "ko": "예준이 마이너스 10장으로 벌칙에 걸린다. 은호는 2장, 노아는 3장이다",
+   "ko": "제일 많이 놀란 예준이 벌칙에 걸려 나는 겁쟁이입니다라는 글씨를 달게 되자 직원들이 찌질하다고 항의한다",
    "ja": {
-    "summary": "イェジュン、マイナス10枚で罰ゲーム決定、ウノは2枚、ノアは3枚",
+    "summary": "一番驚いたイェジュンが罰ゲームで「私は臆病者です」という文字をつけられ、スタッフがみみっちいと抗議する",
     "keywords": [
-     "マイナス10枚",
      "罰ゲーム",
-     "Coward"
+     "臆病者"
     ],
     "queries": [
-     "イェジュン マイナス10枚 罰ゲーム",
-     "イェジュン マイナス10枚 Coward"
+     "イェジュン 罰ゲーム",
+     "イェジュン 臆病者"
     ]
    },
    "en": {
-    "summary": "Yejun gets the penalty with 10 negative cards, compared with Eunho’s two and Noah’s three",
+    "summary": "With the most scares, Yejun is stuck with the words “I am a coward” as his penalty and calls the staff petty",
     "keywords": [
-     "10 negative cards",
-     "penalty challenge",
-     "Coward"
+     "penalty",
+     "coward"
     ],
     "queries": [
-     "Yejun 10 negative cards penalty challenge",
-     "Yejun 10 negative cards Coward"
+     "Yejun penalty",
+     "Yejun coward"
     ]
    },
    "tw": {
-    "summary": "藝俊因拿到10張扣分卡而受罰，銀虎2張、諾亞3張",
+    "summary": "嚇到最多次的藝俊受罰，被掛上「我是膽小鬼」的字，他抗議工作人員很小氣",
     "keywords": [
-     "10 張扣分卡",
-     "2 張",
-     "3 張"
+     "懲罰",
+     "膽小鬼"
     ],
     "queries": [
-     "藝俊 10 張扣分卡 2 張",
-     "藝俊 10 張扣分卡 3 張"
+     "藝俊 懲罰",
+     "藝俊 膽小鬼"
     ]
    }
   },
@@ -1261,38 +2064,38 @@
   },
   {
    "start": 5741,
-   "ko": "예준과 은호가 둘이 듀엣을 해 보자고 했던 과정을 들려준다",
+   "ko": "오랜만에 쉬려던 예준이 은호의 제안으로 갑자기 커버 세 곡을 만들며 4시간이나 녹음했다고 하소연한다",
    "ja": {
-    "summary": "イェジュンとウノ、二人でデュエットしようと話した経緯を語る",
+    "summary": "久しぶりに休むはずだったイェジュンが、ウノの提案で急にカバー3曲を作り、4時間も録音したと嘆く",
     "keywords": [
-     "デュエット",
-     "経緯"
+     "カバー",
+     "休日"
     ],
     "queries": [
-     "イェジュン デュエット 経緯",
-     "イェジュン デュエット"
+     "イェジュン カバー",
+     "イェジュン 休日"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho recall how they decided to sing a duet",
+    "summary": "Yejun finally had a day off, until Eunho talked him into recording covers, and four hours and three songs later, it was gone",
     "keywords": [
-     "sing together",
-     "duet"
+     "cover songs",
+     "day off"
     ],
     "queries": [
-     "Yejun sing together duet",
-     "Yejun sing together"
+     "Yejun cover songs",
+     "Yejun day off"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎聊到兩人如何決定合唱",
+    "summary": "難得休假的藝俊被銀虎提議突然錄起翻唱，一口氣做了三首、錄了四個小時，忍不住訴苦",
     "keywords": [
-     "雙人合唱",
-     "一起唱歌"
+     "翻唱",
+     "休假"
     ],
     "queries": [
-     "藝俊 雙人合唱 一起唱歌",
-     "藝俊 雙人合唱"
+     "藝俊 翻唱",
+     "藝俊 休假"
     ]
    }
   },
@@ -1337,41 +2140,38 @@
   },
   {
    "start": 6025,
-   "ko": "예준·노아·은호가 겁쟁이를 임재범 느낌으로 해 볼지 고민한다",
+   "ko": "버즈의 겁쟁이를 부르기 전 목을 풀던 은호와 예준이 임재범을 따라 하고 노아는 알파카 울음소리를 낸다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、Cowardをイム・ジェボム風で歌うか悩む",
+    "summary": "Buzzの「臆病者」を歌う前に喉をならすウノとイェジュンがイム・ジェボムをまね、ノアはアルパカの鳴き声を出す",
     "keywords": [
-     "Coward",
-     "イム・ジェボム風",
-     "罰ゲーム"
+     "ものまね",
+     "アルパカ"
     ],
     "queries": [
-     "イェジュン Coward イム・ジェボム風",
-     "イェジュン Coward 罰ゲーム"
+     "ノア ものまね",
+     "ノア アルパカ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho consider singing Coward in Yim Jae-beum’s style",
+    "summary": "Warming up for Buzz’s “Coward,” Eunho and Yejun imitate Yim Jae-beom, and Noah does an alpaca cry",
     "keywords": [
-     "Coward",
-     "Yim Jae-beum",
-     "penalty challenge"
+     "impression",
+     "alpaca"
     ],
     "queries": [
-     "Yejun Coward Yim Jae-beum",
-     "Yejun Coward penalty challenge"
+     "Noah impression",
+     "Noah alpaca"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎考慮要不要以Yim Jae-beum的風格唱Coward",
+    "summary": "唱Buzz的〈膽小鬼〉前開嗓時，銀虎和藝俊模仿任宰範，諾亞則發出羊駝叫聲",
     "keywords": [
-     "Yim Jae-beum",
-     "Coward",
-     "懲罰挑戰"
+     "模仿",
+     "羊駝"
     ],
     "queries": [
-     "藝俊 Yim Jae-beum Coward",
-     "藝俊 Yim Jae-beum 懲罰挑戰"
+     "諾亞 模仿",
+     "諾亞 羊駝"
     ]
    }
   },
@@ -1417,9 +2217,9 @@
   },
   {
    "start": 6353,
-   "ko": "예준이 노래가 끝난 뒤 다시 겁쟁이로 지목된다",
+   "ko": "노래가 끝나자 노아가 예준이는 겁쟁이라고 다시 못 박고 은호는 용감한 늑대, 노아는 용감한 알파카라고 뽐낸다",
    "ja": {
-    "summary": "イェジュン、歌い終えた後も臆病者に指名される",
+    "summary": "歌い終わるとノアがイェジュンは臆病者だと念を押し、ウノは勇敢なオオカミ、ノアは勇敢なアルパカだと誇る",
     "keywords": [
      "臆病者",
      "指名"
@@ -1430,7 +2230,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun is called the coward again after finishing the song",
+    "summary": "After the song, Noah reminds everyone that Yejun is the coward, while Eunho is a brave wolf and Noah a brave alpaca",
     "keywords": [
      "coward",
      "finishing the song"
@@ -1441,7 +2241,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊唱完歌後再次被點名為膽小鬼",
+    "summary": "唱完後諾亞再次強調藝俊是膽小鬼，銀虎自稱勇敢的狼，諾亞自稱勇敢的羊駝",
     "keywords": [
      "膽小鬼",
      "懲罰挑戰",
@@ -1561,6 +2361,43 @@
     "queries": [
      "藝俊 You Were Beautiful 調整呼吸",
      "藝俊 You Were Beautiful"
+    ]
+   }
+  },
+  {
+   "start": 6783,
+   "ko": "예뻤어는 다섯 명이 함께 부르려고 아껴 둔 곡이라며 화음과 애드리브를 더한 거대한 것이 온다고 예고한다",
+   "ja": {
+    "summary": "「You Were Beautiful」は5人で歌うために温めていた曲で、ハモリやアドリブを加えた大きなものが来ると予告する",
+    "keywords": [
+     "DAY6",
+     "予告"
+    ],
+    "queries": [
+     "イェジュン DAY6",
+     "イェジュン 予告"
+    ]
+   },
+   "en": {
+    "summary": "They’ve been saving “You Were Beautiful” for all five members, and tease something huge with more harmonies and ad-libs",
+    "keywords": [
+     "DAY6",
+     "teaser"
+    ],
+    "queries": [
+     "Yejun DAY6",
+     "Yejun teaser"
+    ]
+   },
+   "tw": {
+    "summary": "大家說〈You Were Beautiful〉是留給五人一起唱的歌，預告加了和聲與即興的大作要來了",
+    "keywords": [
+     "DAY6",
+     "預告"
+    ],
+    "queries": [
+     "藝俊 DAY6",
+     "藝俊 預告"
     ]
    }
   },

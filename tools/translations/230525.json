@@ -176,6 +176,43 @@
    }
   },
   {
+   "start": 684,
+   "ko": "멜로디가 안 나와 고민하던 때 예준이 혼자 흥얼거리던 걸 노아가 야 그거야 하고 붙잡아 왜요 왜요 왜의 후렴이 탄생했다고 한다",
+   "ja": {
+    "summary": "メロディーが出ずに悩んでいた時、イェジュンが一人で口ずさんでいたのをノアが「それだ！」と拾い、「Why?」のサビが生まれたと言う",
+    "keywords": [
+     "制作裏話",
+     "鼻歌"
+    ],
+    "queries": [
+     "イェジュン 制作裏話",
+     "イェジュン 鼻歌"
+    ]
+   },
+   "en": {
+    "summary": "They were stuck on the melody until Noah caught Yejun humming to himself and yelled “That’s it!”, and the “Why?” hook was born",
+    "keywords": [
+     "songwriting story",
+     "humming"
+    ],
+    "queries": [
+     "Yejun songwriting story",
+     "Yejun humming"
+    ]
+   },
+   "tw": {
+    "summary": "正為旋律苦惱時，諾亞聽到藝俊自己哼的調子大喊「就是這個」，〈Why?〉的副歌就此誕生",
+    "keywords": [
+     "創作幕後",
+     "哼唱"
+    ],
+    "queries": [
+     "藝俊 創作幕後",
+     "藝俊 哼唱"
+    ]
+   }
+  },
+  {
    "start": 785,
    "ko": "예준과 노아가 가이드의 run run away가 입에 붙지 않아 다른 발음을 찾아본다",
    "ja": {
@@ -209,6 +246,43 @@
     "queries": [
      "藝俊 run run away 發音",
      "藝俊 run run away"
+    ]
+   }
+  },
+  {
+   "start": 862,
+   "ko": "은호가 형들 이런 거 어때요 하며 불쑥 내놓은 인트로가 살짝 아저씨 바이브였지만 너무 좋아서 바로 채택됐다고 한다",
+   "ja": {
+    "summary": "ウノが「兄さん、こんなのどうですか」と出したイントロは少しおじさんっぽかったが、良すぎて即採用されたと言う",
+    "keywords": [
+     "ウノ",
+     "イントロ"
+    ],
+    "queries": [
+     "ノア ウノ",
+     "ノア イントロ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho popped up with “Hyungs, how about this?” for the intro, and despite its slight middle-aged vibe they loved it on the spot",
+    "keywords": [
+     "Eunho",
+     "intro"
+    ],
+    "queries": [
+     "Noah Eunho",
+     "Noah intro"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎突然問「哥，這樣如何」提出的前奏雖然有點大叔味，但因為太好聽立刻採用",
+    "keywords": [
+     "銀虎",
+     "前奏"
+    ],
+    "queries": [
+     "諾亞 銀虎",
+     "諾亞 前奏"
     ]
    }
   },
@@ -250,6 +324,43 @@
    }
   },
   {
+   "start": 1039,
+   "ko": "머슬 위한 프로틴이 멋을 위한 프로틴이기도 하다는 노아의 가사를 예준은 너무 간 거 아니냐며 의심했지만 은호가 편들어 통과됐다고 한다",
+   "ja": {
+    "summary": "「マッスル（＝モスル、かっこよさ）のためのプロテイン」という二重の意味の歌詞を、イェジュンはやりすぎではと疑ったが、ウノの後押しで通ったと言う",
+    "keywords": [
+     "歌詞",
+     "プロテイン"
+    ],
+    "queries": [
+     "ノア 歌詞",
+     "ノア プロテイン"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s “protein for the muscle” line doubles as “for looking cool” in Korean. Yejun feared it went too far, but Eunho’s support got it in",
+    "keywords": [
+     "lyrics",
+     "protein"
+    ],
+    "queries": [
+     "Noah lyrics",
+     "Noah protein"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞的「Muscle需要的蛋白質」在韓文裡也有「為了帥氣」的雙關，藝俊懷疑太超過，靠銀虎力挺才過關",
+    "keywords": [
+     "歌詞",
+     "蛋白質"
+    ],
+    "queries": [
+     "諾亞 歌詞",
+     "諾亞 蛋白質"
+    ]
+   }
+  },
+  {
    "start": 1102,
    "ko": "예준과 노아가 로니 콜먼이 무게를 치기 전 외치는 소리를 곡에 넣었다고 한다",
    "ja": {
@@ -287,6 +398,43 @@
    }
   },
   {
+   "start": 1207,
+   "ko": "19금이 될까 봐 가사의 아기 새끼를 Freak으로 바꿨다며 노아가 밥새끼까지 제안했지만 은호가 안 받아 줬다고 한다",
+   "ja": {
+    "summary": "年齢制限になるのを避けて歌詞の「子」を意味する言葉を「Freak」に変えたと言い、ノアの別案はウノに却下されたと明かす",
+    "keywords": [
+     "歌詞",
+     "Freak"
+    ],
+    "queries": [
+     "ノア 歌詞",
+     "ノア Freak"
+    ]
+   },
+   "en": {
+    "summary": "To avoid an adult rating they swapped a cheeky Korean word for “baby animal” with “Freak,” and Eunho vetoed Noah’s other idea",
+    "keywords": [
+     "lyrics",
+     "Freak"
+    ],
+    "queries": [
+     "Noah lyrics",
+     "Noah Freak"
+    ]
+   },
+   "tw": {
+    "summary": "為避免被列為限制級，他們把歌詞裡俏皮的「小崽」改成「Freak」，諾亞的另一個提案則被銀虎打槍",
+    "keywords": [
+     "歌詞",
+     "Freak"
+    ],
+    "queries": [
+     "諾亞 歌詞",
+     "諾亞 Freak"
+    ]
+   }
+  },
+  {
    "start": 1326,
    "ko": "예준과 노아가 멤버들이 실제 쓰는 단어와 말투, 표정을 떠올린다",
    "ja": {
@@ -320,6 +468,43 @@
     "queries": [
      "藝俊 用詞語氣 表情",
      "藝俊 用詞語氣"
+    ]
+   }
+  },
+  {
+   "start": 1395,
+   "ko": "집에 안 갈 거야라는 가사를 가이드에서 은호가 귀엽게 꼬야로 불러서 그대로 살렸다고 한다",
+   "ja": {
+    "summary": "「家に帰らない（コヤ）」という歌詞を、ウノがガイドで甘えた発音の「ッコヤ」と歌ったのがかわいくてそのまま採用したと言う",
+    "keywords": [
+     "ウノ",
+     "歌詞"
+    ],
+    "queries": [
+     "ノア ウノ",
+     "ノア 歌詞"
+    ]
+   },
+   "en": {
+    "summary": "Eunho sang “I’m not going home” in a cutesy baby accent on the guide track, and it was so adorable they kept it",
+    "keywords": [
+     "Eunho",
+     "cutesy lyric"
+    ],
+    "queries": [
+     "Noah Eunho",
+     "Noah cutesy lyric"
+    ]
+   },
+   "tw": {
+    "summary": "歌詞「不要回家」，銀虎在試唱時用撒嬌的發音唱，因為太可愛就直接保留了",
+    "keywords": [
+     "銀虎",
+     "歌詞"
+    ],
+    "queries": [
+     "諾亞 銀虎",
+     "諾亞 歌詞"
     ]
    }
   },
@@ -515,79 +700,75 @@
   },
   {
    "start": 2030,
-   "ko": "예준과 노아가 오른발과 오른손이 동시에 나가는 동작을 분석한다",
+   "ko": "노아가 만든 안무를 은호가 따라 하는데 오른발과 오른손이 같이 나가 상식적으로 말이 안 되지만 오히려 그래서 좋았다고 한다",
    "ja": {
-    "summary": "イェジュンとノア、右足と右手が同時に出る動きを分析",
+    "summary": "ノアの考えた振付をウノがまねると右足と右手が同時に出て、常識ではあり得ないのに逆にそれが良かったと言う",
     "keywords": [
-     "右足",
-     "右手"
+     "ウノ",
+     "振付"
     ],
     "queries": [
-     "イェジュン 右足 右手",
-     "イェジュン 右足"
+     "ノア ウノ",
+     "ノア 振付"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah analyze moving the right foot and right hand simultaneously",
+    "summary": "Copying Noah’s move, Eunho stepped with his right foot and right hand together, which made no sense and was somehow perfect",
     "keywords": [
-     "right foot",
-     "right hand"
+     "Eunho",
+     "choreography"
     ],
     "queries": [
-     "Yejun right foot right hand",
-     "Yejun right foot"
+     "Noah Eunho",
+     "Noah choreography"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞分析右腳右手同時伸出的動作",
+    "summary": "銀虎模仿諾亞想的動作時同手同腳，照理說不通，但反而這樣才好看",
     "keywords": [
-     "右腳",
-     "右手"
+     "銀虎",
+     "編舞"
     ],
     "queries": [
-     "藝俊 右腳 右手",
-     "藝俊 右腳"
+     "諾亞 銀虎",
+     "諾亞 編舞"
     ]
    }
   },
   {
    "start": 2104,
-   "ko": "예준과 노아가 안무를 배우러 갔는데 동작이 바뀌어 있었다고 한다",
+   "ko": "훅 안무는 무조건 이거라고 했는데 배우러 가 보니 밤비와 하민이 바꿔 놨다며 노아가 살짝 마음 아팠다고 한다",
    "ja": {
-    "summary": "イェジュンとノア、振付を習いに行くと動きが変わっていたと話す",
+    "summary": "サビの振付は絶対これだと言ったのに、習いに行ったらバンビとハミンが変えていて、ノアが少し胸が痛かったと言う",
     "keywords": [
-     "動き",
-     "変わっていた"
+     "振付",
+     "バンビ"
     ],
     "queries": [
-     "イェジュン 動き 変わっていた",
-     "イェジュン 動き"
+     "ノア 振付",
+     "ノア バンビ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah say the moves were changed when they went to learn",
+    "summary": "Noah insisted his hook choreography was final, only to show up and find Bamby and Hamin had changed it, which hurt a little",
     "keywords": [
-     "changed",
-     "Why?",
-     "comeback production",
-     "choreography production"
+     "choreography",
+     "Bamby"
     ],
     "queries": [
-     "Yejun changed Why?",
-     "Yejun changed comeback production"
+     "Noah choreography",
+     "Noah Bamby"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞說去學舞時發現動作改了",
+    "summary": "諾亞說副歌舞步絕對要用他的，去學舞時卻發現斑比和河玟改掉了，心裡有點受傷",
     "keywords": [
-     "改了",
-     "Why?",
-     "新歌製作",
-     "編舞製作"
+     "編舞",
+     "斑比"
     ],
     "queries": [
-     "藝俊 改了 Why?",
-     "藝俊 改了 新歌製作"
+     "諾亞 編舞",
+     "諾亞 斑比"
     ]
    }
   },
@@ -627,6 +808,43 @@
     "queries": [
      "銀虎 練習室 編舞",
      "銀虎 練習室"
+    ]
+   }
+  },
+  {
+   "start": 2318,
+   "ko": "안무 얘기를 듣던 하민이 전화해 서운하다고 하다가 은호의 쫄깃한 느낌을 따라 하지 못해 안무를 바꾼 거라고 털어놓는다",
+   "ja": {
+    "summary": "振付の話を聞いていたハミンが電話で寂しいと言いつつ、ウノのもちもちした動きをまねできず変えたと打ち明ける",
+    "keywords": [
+     "電話",
+     "振付"
+    ],
+    "queries": [
+     "ノア 電話",
+     "ノア 振付"
+    ]
+   },
+   "en": {
+    "summary": "Hamin calls in hurt by the choreography talk, then confesses he changed it because he couldn’t copy Eunho’s springy groove",
+    "keywords": [
+     "phone call",
+     "choreography"
+    ],
+    "queries": [
+     "Noah phone call",
+     "Noah choreography"
+    ]
+   },
+   "tw": {
+    "summary": "聽到他們聊編舞，河玟打來說有點難過，又坦承是因為模仿不出銀虎那種Q彈感才改的",
+    "keywords": [
+     "電話",
+     "編舞"
+    ],
+    "queries": [
+     "諾亞 電話",
+     "諾亞 編舞"
     ]
    }
   },
@@ -742,6 +960,43 @@
    }
   },
   {
+   "start": 2598,
+   "ko": "노아가 처음 나온 안무를 보고 식당 앞에서 어서 오세요 하며 흔들리는 풍선 느낌이었다고 한다",
+   "ja": {
+    "summary": "ノアが最初の振付は、店の前で「いらっしゃいませ」と揺れる風船人形みたいだったと言う",
+    "keywords": [
+     "振付",
+     "風船人形"
+    ],
+    "queries": [
+     "ノア 振付",
+     "ノア 風船人形"
+    ]
+   },
+   "en": {
+    "summary": "Noah says the first version of the dance looked like those wobbly inflatable figures welcoming people outside restaurants",
+    "keywords": [
+     "choreography",
+     "inflatable tube man"
+    ],
+    "queries": [
+     "Noah choreography",
+     "Noah inflatable tube man"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說最初的舞步很像餐廳門口搖來搖去喊「歡迎光臨」的充氣人偶",
+    "keywords": [
+     "編舞",
+     "充氣人偶"
+    ],
+    "queries": [
+     "諾亞 編舞",
+     "諾亞 充氣人偶"
+    ]
+   }
+  },
+  {
    "start": 2668,
    "ko": "예준이 하민의 말을 인용해 개인 틱톡에 안무 영상을 올려 달라고 한다",
    "ja": {
@@ -775,6 +1030,43 @@
     "queries": [
      "藝俊 個人 TikTok 編舞影片",
      "藝俊 個人 TikTok"
+    ]
+   }
+  },
+  {
+   "start": 2692,
+   "ko": "곡이 삼삼하니 중독성 있다고 반복하던 예준이 뒤늦게 이지 리스닝이라고 고쳐 말해 노아가 깜짝 놀란다",
+   "ja": {
+    "summary": "曲が「さっぱり味で中毒性がある」と繰り返していたイェジュンが、後からイージーリスニングと言い直し、ノアが驚く",
+    "keywords": [
+     "イージーリスニング",
+     "言い回し"
+    ],
+    "queries": [
+     "イェジュン イージーリスニング",
+     "イェジュン 言い回し"
+    ]
+   },
+   "en": {
+    "summary": "Yejun keeps calling the song “mildly seasoned” and addictive, until Noah realizes he means “easy listening”",
+    "keywords": [
+     "easy listening",
+     "odd phrasing"
+    ],
+    "queries": [
+     "Yejun easy listening",
+     "Yejun odd phrasing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊一直說這首歌「清淡順口」又洗腦，後來才改口說是「Easy Listening」，讓諾亞嚇一跳",
+    "keywords": [
+     "Easy Listening",
+     "用詞"
+    ],
+    "queries": [
+     "藝俊 Easy Listening",
+     "藝俊 用詞"
     ]
    }
   },
@@ -857,88 +1149,150 @@
    }
   },
   {
-   "start": 3043,
-   "ko": "예준과 노아가 잔디과라는 말을 대학 학과로 받아치며 장난친다",
+   "start": 2966,
+   "ko": "아스테룸 대학 무슨 과냐는 말에 노아가 잔디과라고 하지만 꽃보다 남자를 모르는 척하는 예준이 못 알아듣는다",
    "ja": {
-    "summary": "イェジュンとノア、チャンディ科を大学の学科と受け取って芝生の言葉遊び",
+    "summary": "アステルム大学の何学科かと聞かれノアが「ジャンディ学科」と答えるが、『花より男子』を知らないふりのイェジュンに通じない",
     "keywords": [
-     "大学の学科",
-     "芝生",
      "花より男子",
-     "大学先輩"
+     "学科ギャグ"
     ],
     "queries": [
-     "イェジュン 大学の学科 芝生",
-     "イェジュン 大学の学科"
+     "ノア 花より男子",
+     "ノア 学科ギャグ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah pun on Jandi as a college department of grass",
+    "summary": "Asked his major at Asterum University, Noah says “Jan-di Studies,” but the “Boys Over Flowers” joke flies past Yejun",
     "keywords": [
-     "college department",
-     "grass",
      "Boys Over Flowers",
-     "college senior"
+     "major joke"
     ],
     "queries": [
-     "Yejun college department grass",
-     "Yejun college department"
+     "Noah Boys Over Flowers",
+     "Noah major joke"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞把Jan-di聽成大學科系，拿草地玩梗",
+    "summary": "被問是Asterum大學什麼系，諾亞回「金絲草系」，裝作沒看過《花樣男子》的藝俊聽不懂",
     "keywords": [
-     "大學科系",
-     "草地",
-     "韓版流星花園",
-     "大學學長"
+     "花樣男子",
+     "科系梗"
     ],
     "queries": [
-     "藝俊 大學科系 草地",
-     "藝俊 大學科系"
+     "諾亞 花樣男子",
+     "諾亞 科系梗"
+    ]
+   }
+  },
+  {
+   "start": 3043,
+   "ko": "꽃보다 남자를 모른다던 예준이 자기도 모르게 준표라는 이름을 꺼내 들키고 쇼츠로 봤을 뿐이라고 해명한다",
+   "ja": {
+    "summary": "『花より男子』を知らないと言っていたイェジュンが、つい「ジュンピョ」の名を出してバレ、ショート動画で見ただけだと弁明する",
+    "keywords": [
+     "花より男子",
+     "弁明"
+    ],
+    "queries": [
+     "イェジュン 花より男子",
+     "イェジュン 弁明"
+    ]
+   },
+   "en": {
+    "summary": "Yejun claims he’s never seen “Boys Over Flowers,” lets the name “Jun-pyo” slip, and insists he only saw it in Shorts",
+    "keywords": [
+     "Boys Over Flowers",
+     "busted"
+    ],
+    "queries": [
+     "Yejun Boys Over Flowers",
+     "Yejun busted"
+    ]
+   },
+   "tw": {
+    "summary": "說沒看過《花樣男子》的藝俊不小心講出「俊表」而露餡，辯稱只是看過Shorts",
+    "keywords": [
+     "花樣男子",
+     "露餡"
+    ],
+    "queries": [
+     "藝俊 花樣男子",
+     "藝俊 露餡"
+    ]
+   }
+  },
+  {
+   "start": 3149,
+   "ko": "명예소방과라는 댓글을 예준이 자기가 고래라 물을 뿜어서인 줄 알자 노아도 알파카라 잔디를 뜯어 먹어 잔디과라고 우긴다",
+   "ja": {
+    "summary": "「名誉消防学科」というコメントを、イェジュンが自分はクジラで水を吹くからだと思い、ノアもアルパカで草を食べるからジャンディ学科だと言い張る",
+    "keywords": [
+     "クジラ",
+     "アルパカ"
+    ],
+    "queries": [
+     "イェジュン クジラ",
+     "イェジュン アルパカ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun thinks the “honorary firefighter” comments are about him being a water-spouting whale, so Noah claims his major fits a grass-eating alpaca",
+    "keywords": [
+     "whale",
+     "alpaca"
+    ],
+    "queries": [
+     "Yejun whale",
+     "Yejun alpaca"
+    ]
+   },
+   "tw": {
+    "summary": "看到「榮譽消防系」的留言，藝俊以為是因為自己是會噴水的鯨魚，諾亞也硬說自己是吃草的羊駝所以念草皮系",
+    "keywords": [
+     "鯨魚",
+     "羊駝"
+    ],
+    "queries": [
+     "藝俊 鯨魚",
+     "藝俊 羊駝"
     ]
    }
   },
   {
    "start": 3251,
-   "ko": "예준과 노아가 금잔디의 불을 끄는 소방관으로 대사를 바꿔 본다",
+   "ko": "금잔디 명예소방관이라는 꽃보다 남자 명대사를 이해 못 한 노아가 왜요 왜요 왜 가사 같은 느낌이냐고 묻다가 고백이라는 걸 깨닫는다",
    "ja": {
-    "summary": "イェジュンとノア、クム・ジャンディの火を消す消防士のセリフに変更",
+    "summary": "「クム・ジャンディの名誉消防士」という名台詞が分からないノアが「Why?」の歌詞みたいなものかと聞き、告白だと気づく",
     "keywords": [
-     "消防士",
-     "セリフ",
      "花より男子",
-     "大学先輩"
+     "名台詞"
     ],
     "queries": [
-     "イェジュン 消防士 セリフ",
-     "イェジュン 消防士"
+     "ノア 花より男子",
+     "ノア 名台詞"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah rewrite the line as a firefighter putting out Geum Jan-di’s fire",
+    "summary": "Noah can’t make sense of the famous “honorary firefighter” line, compares it to their “Why?” lyrics, then realizes it’s a love confession",
     "keywords": [
-     "firefighter",
-     "putting out",
      "Boys Over Flowers",
-     "college senior"
+     "famous line"
     ],
     "queries": [
-     "Yejun firefighter putting out",
-     "Yejun firefighter"
+     "Noah Boys Over Flowers",
+     "Noah famous line"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞把台詞改成幫金絲草滅火的消防員",
+    "summary": "諾亞聽不懂《花樣男子》名台詞「金絲草的榮譽消防員」，問是不是像〈Why?〉歌詞那種感覺，最後才懂是告白",
     "keywords": [
-     "滅火",
-     "消防員",
-     "韓版流星花園",
-     "大學學長"
+     "花樣男子",
+     "名台詞"
     ],
     "queries": [
-     "藝俊 滅火 消防員",
-     "藝俊 滅火"
+     "諾亞 花樣男子",
+     "諾亞 名台詞"
     ]
    }
   },
@@ -980,41 +1334,76 @@
    }
   },
   {
-   "start": 3489,
-   "ko": "예준과 노아가 상대가 반응해 주는 바람에 팬들이 스포임을 알아차린다고 지적한다",
+   "start": 3395,
+   "ko": "노아가 사실 머슬 위한 프로틴 파트를 정말 하고 싶었는데 보컬이라 브릿지로 밀려났다고 아쉬워한다",
    "ja": {
-    "summary": "イェジュンとノア、相手が反応するせいでファンがネタバレと気づくと指摘",
+    "summary": "ノアが本当は「マッスルのためのプロテイン」のパートをやりたかったが、ボーカルだからブリッジに回されたと惜しむ",
     "keywords": [
-     "ネタバレ",
-     "Why?",
-     "新曲制作",
-     "作詞作曲"
+     "パート分け",
+     "ブリッジ"
     ],
     "queries": [
-     "イェジュン ネタバレ Why?",
-     "イェジュン ネタバレ 新曲制作"
+     "ノア パート分け",
+     "ノア ブリッジ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah point out each other’s responses reveal a spoiler to fans",
+    "summary": "Noah admits he was dying to do the “protein for the muscle” part, but as a vocalist he got bumped to the bridge",
     "keywords": [
-     "responses",
-     "spoiler"
+     "part distribution",
+     "bridge"
     ],
     "queries": [
-     "Yejun responses spoiler",
-     "Yejun responses"
+     "Noah part distribution",
+     "Noah bridge"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞指出對方一接話粉絲就發現是爆雷",
+    "summary": "諾亞說其實超想唱「Muscle需要的蛋白質」那段，但因為是主唱只好被分到Bridge",
     "keywords": [
-     "接話",
-     "爆雷"
+     "分part",
+     "Bridge"
     ],
     "queries": [
-     "藝俊 接話 爆雷",
-     "藝俊 接話"
+     "諾亞 分part",
+     "諾亞 Bridge"
+    ]
+   }
+  },
+  {
+   "start": 3489,
+   "ko": "스포를 흘린 노아가 나는 티 안 나게 했는데 예준이 놀라는 바람에 들켰다며 탓하자 예준이 이게 진정한 노스라이팅이라고 한다",
+   "ja": {
+    "summary": "ネタバレしたノアが、自分はさりげなくやったのにイェジュンが驚いたせいでバレたと責め、イェジュンがこれぞノスライティングだと言う",
+    "keywords": [
+     "ネタバレ",
+     "ノスライティング"
+    ],
+    "queries": [
+     "ノア ネタバレ",
+     "ノア ノスライティング"
+    ]
+   },
+   "en": {
+    "summary": "Noah drops a spoiler, then blames Yejun’s gasp for giving it away, and Yejun calls it Noslighting in its purest form",
+    "keywords": [
+     "spoiler",
+     "Noslighting"
+    ],
+    "queries": [
+     "Noah spoiler",
+     "Noah Noslighting"
+    ]
+   },
+   "tw": {
+    "summary": "爆雷的諾亞怪藝俊反應太大才被發現，藝俊說這就是真正的Noslighting",
+    "keywords": [
+     "爆雷",
+     "Noslighting"
+    ],
+    "queries": [
+     "諾亞 爆雷",
+     "諾亞 Noslighting"
     ]
    }
   },
@@ -1052,6 +1441,80 @@
     "queries": [
      "藝俊 真心 我愛你",
      "藝俊 真心"
+    ]
+   }
+  },
+  {
+   "start": 3754,
+   "ko": "노아가 왜요 왜요 왜의 응원법으로 팬들이 사이드 레터럴 레이즈를 하며 프로틴을 외쳐 줬으면 좋겠다고 한다",
+   "ja": {
+    "summary": "ノアが、「Why?」の応援はファンがサイドレイズをしながら「プロテイン！」と叫んでほしいと言う",
+    "keywords": [
+     "応援",
+     "サイドレイズ"
+    ],
+    "queries": [
+     "ノア 応援",
+     "ノア サイドレイズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s dream fan chant for “Why?”: everyone doing lateral raises while shouting “Protein!”",
+    "keywords": [
+     "fan chant",
+     "lateral raises"
+    ],
+    "queries": [
+     "Noah fan chant",
+     "Noah lateral raises"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞希望〈Why?〉的應援是粉絲一邊做側平舉一邊大喊「蛋白質」",
+    "keywords": [
+     "應援",
+     "側平舉"
+    ],
+    "queries": [
+     "諾亞 應援",
+     "諾亞 側平舉"
+    ]
+   }
+  },
+  {
+   "start": 3887,
+   "ko": "노아가 정장을 벗으면 끈나시가 나오는 무대를 꿈꾸며 방송에서는 한쪽에 패치를 붙여야 한다고 하자 예준이 케이블은 괜찮다고 알려 준다",
+   "ja": {
+    "summary": "ノアがスーツの下からタンクトップが現れる舞台を夢見て、テレビでは片方にパッチが必要だと言うと、イェジュンがケーブルなら平気だと教える",
+    "keywords": [
+     "タンクトップ",
+     "舞台"
+    ],
+    "queries": [
+     "ノア タンクトップ",
+     "ノア 舞台"
+    ]
+   },
+   "en": {
+    "summary": "Noah dreams of ripping off a suit to reveal a tank top, notes TV needs a patch on one side, and Yejun helpfully says cable doesn’t",
+    "keywords": [
+     "tank top",
+     "stage"
+    ],
+    "queries": [
+     "Noah tank top",
+     "Noah stage"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞幻想脫掉西裝露出細肩背心的舞台，說電視要貼一邊，藝俊告訴他有線台沒關係",
+    "keywords": [
+     "細肩背心",
+     "舞台"
+    ],
+    "queries": [
+     "諾亞 細肩背心",
+     "諾亞 舞台"
     ]
    }
   },
@@ -1167,6 +1630,43 @@
    }
   },
   {
+   "start": 4431,
+   "ko": "노아가 장난으로 지어낸 동작에 예준이 깜짝 놀라자 너 때문에 팬들이 진짜 안무 스포인 줄 안다고 억울해한다",
+   "ja": {
+    "summary": "ノアがふざけて作った動きにイェジュンが驚き、お前のせいでファンが本当の振付のネタバレだと思うだろうとノアが嘆く",
+    "keywords": [
+     "偽ネタバレ",
+     "振付"
+    ],
+    "queries": [
+     "ノア 偽ネタバレ",
+     "ノア 振付"
+    ]
+   },
+   "en": {
+    "summary": "Noah makes up a move as a joke, Yejun gasps, and Noah protests that now fans think it’s a real choreography spoiler",
+    "keywords": [
+     "fake spoiler",
+     "choreography"
+    ],
+    "queries": [
+     "Noah fake spoiler",
+     "Noah choreography"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞隨便亂編動作，藝俊卻大驚失色，諾亞喊冤說害粉絲以為是真的編舞爆雷",
+    "keywords": [
+     "假爆雷",
+     "編舞"
+    ],
+    "queries": [
+     "諾亞 假爆雷",
+     "諾亞 編舞"
+    ]
+   }
+  },
+  {
    "start": 4536,
    "ko": "예준이 스포 요정 남예준이라고 적힌 댓글을 지목당한다",
    "ja": {
@@ -1209,48 +1709,46 @@
   },
   {
    "start": 4578,
-   "ko": "예준과 노아가 시각은 비밀이라면서 리릭 비디오가 오늘 올라온다고 말한다",
+   "ko": "예준이 그날 나올 리릭 비디오를 이미 봤다고 하자 있는 줄도 몰랐던 노아가 왜 우리는 안 보여 줬냐며 서운해한다",
    "ja": {
-    "summary": "イェジュンとノア、時刻は秘密だがリリックビデオを今日公開すると話す",
+    "summary": "イェジュンがその日公開のリリックビデオをもう見たと言うと、存在すら知らなかったノアが、なぜ見せてくれないのかとすねる",
     "keywords": [
      "リリックビデオ",
-     "今日公開"
+     "すねる"
     ],
     "queries": [
-     "イェジュン リリックビデオ 今日公開",
-     "イェジュン リリックビデオ"
+     "イェジュン リリックビデオ",
+     "イェジュン すねる"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah say the lyric video drops today, keeping the time secret",
+    "summary": "Yejun has already seen the lyric video coming out that day, while Noah, who didn’t know it existed, sulks that nobody showed him",
     "keywords": [
      "lyric video",
-     "Why?",
-     "comeback production",
-     "songwriting"
+     "sulking"
     ],
     "queries": [
-     "Yejun lyric video Why?",
-     "Yejun lyric video comeback production"
+     "Yejun lyric video",
+     "Yejun sulking"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞說歌詞影片今天上架但時間保密",
+    "summary": "藝俊說已經看過當天要上傳的歌詞影片，完全不知情的諾亞抱怨怎麼沒先給他看",
     "keywords": [
      "歌詞影片",
-     "今天上架"
+     "委屈"
     ],
     "queries": [
-     "藝俊 歌詞影片 今天上架",
-     "藝俊 歌詞影片"
+     "藝俊 歌詞影片",
+     "藝俊 委屈"
     ]
    }
   },
   {
    "start": 4657,
-   "ko": "예준과 노아가 이미 스포맨으로 만들어 버렸다며 억울해한다",
+   "ko": "노아가 상상 속 상황까지 만들어 탓하자 예준이 없는 일로 나를 스포맨으로 만든다며 억울해한다",
    "ja": {
-    "summary": "イェジュンとノア、もうネタバレ担当にされたと不満",
+    "summary": "ノアが想像の場面まで作って責めると、イェジュンが、起きてもいないことでネタバレマンにされたと嘆く",
     "keywords": [
      "ネタバレ担当",
      "不満"
@@ -1261,7 +1759,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Noah feel wronged for already being labeled the spoiler man",
+    "summary": "Noah blames him for a purely hypothetical spoiler, and Yejun can’t believe he’s being made “Spoiler Man” over something that never happened",
     "keywords": [
      "spoiler man",
      "Why?",
@@ -1274,7 +1772,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞覺得委屈，說已被當成爆雷王代罪羔羊",
+    "summary": "諾亞連假設的情況都拿來怪他，藝俊喊冤說沒發生的事也把他變成「爆雷人」",
     "keywords": [
      "爆雷王",
      "代罪羔羊"
@@ -1282,6 +1780,43 @@
     "queries": [
      "藝俊 爆雷王 代罪羔羊",
      "藝俊 爆雷王"
+    ]
+   }
+  },
+  {
+   "start": 4696,
+   "ko": "노아가 자기는 거절하는 노라이팅인데 예준은 예스라고 답하게 만드는 예스라이팅이라 더 무섭다고 말장난한다",
+   "ja": {
+    "summary": "ノアが、自分は「ノー」と言うノーライティングだが、イェジュンは「イエス」と言わせるイエスライティングだからもっと怖いと駄洒落を言う",
+    "keywords": [
+     "イエスライティング",
+     "ノスライティング"
+    ],
+    "queries": [
+     "ノア イエスライティング",
+     "ノア ノスライティング"
+    ]
+   },
+   "en": {
+    "summary": "Noah puns that his “No-lighting” just says no, while Yejun’s “Yes-lighting” makes you say yes and is far scarier",
+    "keywords": [
+     "Yes-lighting",
+     "Noslighting"
+    ],
+    "queries": [
+     "Noah Yes-lighting",
+     "Noah Noslighting"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞玩諧音說自己是會說No的「No-lighting」，藝俊則是逼人說Yes的「Yes-lighting」更可怕",
+    "keywords": [
+     "Yes-lighting",
+     "Noslighting"
+    ],
+    "queries": [
+     "諾亞 Yes-lighting",
+     "諾亞 Noslighting"
     ]
    }
   },
@@ -1324,40 +1859,38 @@
   },
   {
    "start": 5037,
-   "ko": "노아가 몸을 움직일 때마다 목걸이도 따라 움직인다는 반응을 듣는다",
+   "ko": "움직임에 따라 목걸이도 움직인다며 감탄하는 글에 노아가 테이프로 붙인 것도 아닌데 당연한 거 아니냐고 한다",
    "ja": {
-    "summary": "ノア、体を動かすたびネックレスも揺れるという反応を聞く",
+    "summary": "動きに合わせてネックレスも動くと感心する投稿に、ノアがテープで貼ってあるわけでもないし当然だろうと言う",
     "keywords": [
      "ネックレス",
-     "揺れる"
+     "ファンの反応"
     ],
     "queries": [
-     "ノア ネックレス 揺れる",
-     "ノア ネックレス"
+     "ノア ネックレス",
+     "ノア ファンの反応"
     ]
    },
    "en": {
-    "summary": "Noah hears his necklace moves whenever he does",
+    "summary": "Fans marvel that Noah’s necklace moves when he does, and he asks what they expected, it’s not taped on",
     "keywords": [
      "necklace",
-     "Why?",
-     "comeback production",
-     "choreography production"
+     "fan reaction"
     ],
     "queries": [
-     "Noah necklace Why?",
-     "Noah necklace comeback production"
+     "Noah necklace",
+     "Noah fan reaction"
     ]
    },
    "tw": {
-    "summary": "諾亞被說每次動身體項鍊也會跟著晃",
+    "summary": "粉絲驚嘆項鍊會跟著動作晃動，諾亞說又不是用膠帶黏住，本來就會動",
     "keywords": [
      "項鍊",
-     "跟著晃"
+     "粉絲反應"
     ],
     "queries": [
-     "諾亞 項鍊 跟著晃",
-     "諾亞 項鍊"
+     "諾亞 項鍊",
+     "諾亞 粉絲反應"
     ]
    }
   },
@@ -1473,6 +2006,43 @@
    }
   },
   {
+   "start": 5391,
+   "ko": "예준과 노아가 생일 방송의 꼬야 애교도, 5인 방송 때 상품으로 롤렉스를 달라고 한 것도 전부 신곡 스포였다고 밝힌다",
+   "ja": {
+    "summary": "イェジュンとノアが、誕生日配信の「ッコヤ」の愛嬌も、5人配信で賞品にロレックスを求めたのも全部新曲のネタバレだったと明かす",
+    "keywords": [
+     "ネタバレ",
+     "ロレックス"
+    ],
+    "queries": [
+     "イェジュン ネタバレ",
+     "イェジュン ロレックス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Noah reveal that Noah’s cutesy birthday talk and demanding a Rolex as a prize on the five-member stream were all spoilers",
+    "keywords": [
+     "spoilers",
+     "Rolex"
+    ],
+    "queries": [
+     "Yejun spoilers",
+     "Yejun Rolex"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和諾亞揭曉，生日直播的撒嬌語氣、五人直播要求獎品給勞力士，全都是新歌爆雷",
+    "keywords": [
+     "爆雷",
+     "勞力士"
+    ],
+    "queries": [
+     "藝俊 爆雷",
+     "藝俊 勞力士"
+    ]
+   }
+  },
+  {
    "start": 5493,
    "ko": "예준이 후렴을 찹쌀떡처럼 더 쫀득하게 불러 달라는 주문을 받는다",
    "ja": {
@@ -1510,41 +2080,113 @@
    }
   },
   {
-   "start": 5602,
-   "ko": "예준과 노아가 Do you know를 누가 먼저 시작했는지 되짚는다",
+   "start": 5548,
+   "ko": "왜요 왜요 왜의 가이드를 만든 날 밤 노래가 귀에서 계속 맴돌아 노아가 한겨울에 모기가 있는 줄 알았다고 한다",
    "ja": {
-    "summary": "イェジュンとノア、Do you knowを誰が始めたか振り返る",
+    "summary": "「Why?」のガイドを作った夜、曲が耳から離れず、ノアが真冬なのに蚊がいるのかと思ったと言う",
     "keywords": [
-     "Do you know",
-     "始めた"
+     "中毒性",
+     "蚊"
     ],
     "queries": [
-     "イェジュン Do you know 始めた",
-     "イェジュン Do you know"
+     "ノア 中毒性",
+     "ノア 蚊"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah look back on who started Do you know",
+    "summary": "After recording the “Why?” guide, the tune buzzed in Noah’s ears all night, and he thought there was a mosquito, in the middle of winter",
     "keywords": [
-     "started",
-     "Do you know"
+     "earworm",
+     "mosquito"
     ],
     "queries": [
-     "Yejun started Do you know",
-     "Yejun started"
+     "Noah earworm",
+     "Noah mosquito"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞回顧誰開始說Do you know",
+    "summary": "錄完〈Why?〉試唱的那晚，旋律在耳邊揮之不去，諾亞還以為大冬天有蚊子",
     "keywords": [
-     "Do you know",
-     "Why?",
-     "新歌製作",
-     "詞曲創作"
+     "洗腦",
+     "蚊子"
     ],
     "queries": [
-     "藝俊 Do you know Why?",
-     "藝俊 Do you know 新歌製作"
+     "諾亞 洗腦",
+     "諾亞 蚊子"
+    ]
+   }
+  },
+  {
+   "start": 5602,
+   "ko": "데이 앤 나잇 가사가 Do you know로 들린다는 글에 노아가 그 말을 퍼뜨린 밤비가 두유를 마시고 싶었나 보다고 한다",
+   "ja": {
+    "summary": "「Day and Night」の歌詞が「Do you know」に聞こえるという投稿に、ノアが広めたのはバンビで、豆乳（トゥユ）が飲みたかったのだろうと言う",
+    "keywords": [
+     "空耳",
+     "豆乳"
+    ],
+    "queries": [
+     "ノア 空耳",
+     "ノア 豆乳"
+    ]
+   },
+   "en": {
+    "summary": "Fans hear the “day and night” lyric as “Do you know,” and Noah blames Bamby, joking he must have been craving “duyu” (soy milk)",
+    "keywords": [
+     "misheard lyric",
+     "soy milk"
+    ],
+    "queries": [
+     "Noah misheard lyric",
+     "Noah soy milk"
+    ]
+   },
+   "tw": {
+    "summary": "有人把歌詞「Day and Night」聽成「Do you know」，諾亞說是斑比先開始的，大概是想喝豆奶（duyu）",
+    "keywords": [
+     "空耳",
+     "豆奶"
+    ],
+    "queries": [
+     "諾亞 空耳",
+     "諾亞 豆奶"
+    ]
+   }
+  },
+  {
+   "start": 5647,
+   "ko": "팬이 예준이 몰래 남긴 댓글 스포를 찾아냈는데 왜그래 왜요 왜라고 쓰여 있어 노아가 그러면 트로트 아니냐며 인정하지 않는다",
+   "ja": {
+    "summary": "イェジュンがこっそり残したコメントのネタバレをファンが見つけるが、余計な言葉が入っていて、ノアがそれではトロットだと認めない",
+    "keywords": [
+     "コメントのネタバレ",
+     "トロット"
+    ],
+    "queries": [
+     "イェジュン コメントのネタバレ",
+     "イェジュン トロット"
+    ]
+   },
+   "en": {
+    "summary": "A fan digs up Yejun’s secret comment spoiler, but it has an extra word in it, so Noah says it reads like trot and won’t count it",
+    "keywords": [
+     "comment spoiler",
+     "trot"
+    ],
+    "queries": [
+     "Yejun comment spoiler",
+     "Yejun trot"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲找到藝俊偷偷留的爆雷留言，卻多了一個詞，諾亞說這樣變成韓式演歌，不算數",
+    "keywords": [
+     "留言爆雷",
+     "韓式演歌"
+    ],
+    "queries": [
+     "藝俊 留言爆雷",
+     "藝俊 韓式演歌"
     ]
    }
   },
@@ -1582,6 +2224,43 @@
     "queries": [
      "藝俊 醬油蟹 雞胸肉",
      "藝俊 醬油蟹"
+    ]
+   }
+  },
+  {
+   "start": 5834,
+   "ko": "세상 순수한 예준이 걱정된다는 글에 노아가 그럼 나는 나쁘다는 얘기냐며 자기야말로 순수의 결정체라고 주장한다",
+   "ja": {
+    "summary": "純粋すぎるイェジュンが心配だという投稿に、ノアがじゃあ自分は悪い人なのかと反論し、自分こそ純粋の結晶だと主張する",
+    "keywords": [
+     "純粋",
+     "言い合い"
+    ],
+    "queries": [
+     "ノア 純粋",
+     "ノア 言い合い"
+    ]
+   },
+   "en": {
+    "summary": "A fan worries about pure-hearted Yejun, and Noah asks if that makes him the bad guy, insisting he’s the very essence of purity",
+    "keywords": [
+     "pure-hearted",
+     "bickering"
+    ],
+    "queries": [
+     "Noah pure-hearted",
+     "Noah bickering"
+    ]
+   },
+   "tw": {
+    "summary": "有粉絲說擔心太單純的藝俊，諾亞反問那自己是壞人嗎，還主張自己才是純真的結晶",
+    "keywords": [
+     "純真",
+     "鬥嘴"
+    ],
+    "queries": [
+     "諾亞 純真",
+     "諾亞 鬥嘴"
     ]
    }
   },
