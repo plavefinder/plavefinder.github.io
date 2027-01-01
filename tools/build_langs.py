@@ -173,7 +173,7 @@ CARD = """<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>{title}</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="PLAVE Live Finder"><meta property="og:url" content="{home}v/{yt}">
-<meta property="og:title" content="{title}"><meta property="og:description" content="PLAVE Live Finder">
+<meta property="og:title" content="PLAVE Live Finder"><meta property="og:description" content="{title}">
 <meta property="og:image" content="{image}"><meta name="twitter:card" content="summary_large_image">
 <script>
 const m = location.search.match(/^\\?(?:(jp|en|tw)\\.)?(\\d{{1,6}})(?:\\.(\\d{{1,6}}))?(?:[=&]|$)/);
