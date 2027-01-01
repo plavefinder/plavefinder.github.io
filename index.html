@@ -144,7 +144,7 @@ footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{marg
 </ul>
 <h4>장면 둘러보기</h4><ul>
 <li>추천 장면은 멤버와 연도로 골라 볼 수 있습니다.</li>
-<li>숨은 장면은 무작위로 하나씩 나옵니다.</li>
+<li>숨은 장면은 무작위로 10개씩 나옵니다.</li>
 <li>재생 시간을 누르면 유튜브에서 그 장면 2초 전부터 재생됩니다.</li>
 </ul>
 <h4>장면 저장·공유하기</h4><ul>
@@ -548,7 +548,7 @@ const asked = () => [...new Set(new URLSearchParams(location.search).getAll('s')
 let got = asked();
 function sends(v, t, c, s, end) {      // X에 공유, 링크 복사
   const url = v.yt ? `${location.origin}/v/${v.yt}?${lane() && lane() + '.'}${t}${Number.isFinite(c) && c !== t ? '.' + c : ''}` : share([{ id: v.id, t, c }]), watch = v.yt ? `\n\n${SEND.watch} ↓\nhttps://youtu.be/${v.yt}?t=${t}` : '', max = /[^\x00-\u024f\u2000-\u206f]/.test(s) ? 80 : 162, say = s.length > max ? s.slice(0, max - 1) + '…' : s;      // 한글·한자는 X에서 두 글자로 센다
-  const x = out('', SEND.x, `https://x.com/intent/post?text=${encodeURIComponent(`${say}\nPLAVE YouTube Live ${dots(v.date || v.d)}\n\n${SEND.sub} → ${url}${watch}`)}`), b = el('button'); let timer; b.type = 'button';
+  const x = out('', SEND.x, `https://x.com/intent/post?text=${encodeURIComponent(`${say}\nPLAVE YouTube Live · ${dots(v.date || v.d)}\n\n${SEND.sub} → ${url}${watch}`)}`), b = el('button'); let timer; b.type = 'button';
   const show = () => { b.innerHTML = CHAIN; b.append(SEND.copy); }; show(); x.onclick = () => end?.();
   b.onclick = async () => { if (!await copyText(url)) return void prompt(SEND.fail, url); b.textContent = SEND.done; clearTimeout(timer); timer = setTimeout(() => { show(); end?.(); }, 1300); };
   return [x, b];
@@ -669,23 +669,25 @@ function doors() {      // 입덕 추천, 아무 장면이나 보기
   return d;
 }
 const isCat = k => M?.cats?.some(c => c[0] === k) || M?.more?.[k];
-let luck = [], luckAt = -1, bags = [];
-async function showMore() {      // 숨은 장면: 파일 하나를 골라 받아 한 장면씩
-  const k = cat, [name, mark, files] = M.more[k], box = el('section', 'cat'), back = el('button', 'back', CAT.home), list = el('div'), next = el('button', 'again', CAT.next);
-  back.type = next.type = 'button'; back.onclick = () => history.state?.cat ? history.back() : (cat = null, search());
-  box.append(back, el('h2', '', name), list, next); next.hidden = true; $('out').replaceChildren(box);
+let luck = [], luckAt = -1, bags = [], luckGo = false;      // luckGo: 메뉴에서 새로 열면 다음 10개, 뒤로 가기로 오면 보던 10개
+async function showMore() {      // 숨은 장면: 파일 하나를 골라 받아 열 장면씩
+  const k = cat, [name, mark, files] = M.more[k], box = el('section', 'cat'), back = el('button', 'back', CAT.home), list = el('div'), turn = el('div', 'turn'), next = el('button', '', CAT.next), again = el('button', 'again', CAT.next);
+  back.type = next.type = again.type = 'button'; back.onclick = () => history.state?.cat ? history.back() : (cat = null, search());
+  turn.append(next); box.append(back, el('h2', '', name), turn, list, again); next.hidden = again.hidden = true; $('out').replaceChildren(box);
   const pull = f => get((JA ? L + '/' : '') + `cat-${f}.json`, mark);
-  const fail = go => { const b = el('button', 'again', CAT.fail); b.onclick = go; next.hidden = true; list.replaceChildren(b); };
-  const show = () => { list.replaceChildren(cell([luck[luckAt]])); next.hidden = false; };
+  const fail = go => { const b = el('button', 'again', CAT.fail); b.onclick = go; next.hidden = again.hidden = true; list.replaceChildren(b); };
+  const show = () => { list.replaceChildren(...luck.slice(luckAt, luckAt + 10).map(x => cell([x]))); next.hidden = again.hidden = false; };
   const step = async () => {
-    if (++luckAt >= luck.length) {
-      next.disabled = true; if (!list.childNodes.length) list.append(el('p', 'note', CAT.wait));
+    let at = luckAt < 0 ? 0 : luckAt + 10;
+    if (at + 10 > luck.length) {      // 남은 장면이 모자라면 다음 파일을 받아 뒤에 잇는다
+      next.disabled = again.disabled = true; if (!list.childNodes.length) list.append(el('p', 'note', CAT.wait));
       if (!bags.length) bags = mix([...Array(files).keys()]);      // 파일을 한 바퀴 다 돌기 전에는 같은 장면이 나오지 않는다
-      try { luck = mix(await pull('any' + bags[0])); bags.shift(); luckAt = 0; } catch { luckAt = luck.length - 1; fail(() => cat === k && step()); return; } finally { next.disabled = false; }
+      try { luck = [...luck.slice(at), ...mix(await pull('any' + bags[0]))]; bags.shift(); at = 0; } catch { if (cat === k) fail(() => cat === k && step()); return false; } finally { next.disabled = again.disabled = false; }
     }
-    if (cat === k && box.isConnected && luck.length) show();
+    luckAt = at; if (cat === k && box.isConnected && luck.length) show(); return true;
   };
-  next.onclick = step; if (luckAt >= 0) show(); else step();
+  next.onclick = step; again.onclick = async () => { if (await step()) box.scrollIntoView(); };
+  if (luckAt >= 0 && !luckGo) show(); else step(); luckGo = false;
 }
 let soon = null;      // 목록을 받기 전에 누른 모음
 function early() {      // 목록을 받기 전: 메뉴부터 그린다
@@ -693,7 +695,7 @@ function early() {      // 목록을 받기 전: 메뉴부터 그린다
   if (got.length) { document.querySelector('.hero').hidden = true; $('out').replaceChildren(el('p', 'note', CAT.wait)); return; }
   $('home').replaceChildren(el('h3', '', CAT.ask), shelves(), doors()); $('home').hidden = false;
 }
-function openCat(k) { if (!V.length) { soon = k; $('home').hidden = true; $('out').replaceChildren(el('p', 'note', CAT.wait)); return; } if (k === 'any') { luckAt = luck.length ? luckAt : -1; if (luckAt >= 0) luckAt = Math.min(luckAt + 1, luck.length - 1); } cat = k; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; $('year').value = $('who').value = ''; history.pushState({ cat: k }, ''); search(); scrollTo(0, 0); }
+function openCat(k) { if (!V.length) { soon = k; $('home').hidden = true; $('out').replaceChildren(el('p', 'note', CAT.wait)); return; } luckGo = k === 'any'; cat = k; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; $('year').value = $('who').value = ''; history.pushState({ cat: k }, ''); search(); scrollTo(0, 0); }
 addEventListener('popstate', e => { got = asked(); cat = e.state?.cat || null; catWho = 0; catYear = ''; catDeck = []; $('q').value = ''; setMode('word'); scrollTo(0, 0); });
 const mix = l => { for (let i = l.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [l[i], l[j]] = [l[j], l[i]]; } return l; };
 async function showCat() {
