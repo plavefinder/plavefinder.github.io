@@ -115,38 +115,41 @@
   },
   {
    "start": 415,
-   "ko": "은호가 발차기를 여러 번 해 본다",
+   "ko": "은호가 발차기를 알려 달라고 한 건 막내 하민이 귀여워서였다고 큰소리친다",
    "ja": {
-    "summary": "ウノ、蹴りに何度も挑戦",
+    "summary": "ウノが、蹴りを教えてと言ったのは末っ子ハミンが可愛かったからだと強がる",
     "keywords": [
      "蹴り",
-     "何度も"
+     "ハミン",
+     "強がり"
     ],
     "queries": [
      "ウノ 蹴り",
-     "ウノ 何度も"
+     "ウノ ハミン"
     ]
    },
    "en": {
-    "summary": "Eunho tries a kick several times",
+    "summary": "Eunho claims he only asked Hamin for kick lessons because the youngest is cute",
     "keywords": [
      "kick",
-     "several times"
+     "Hamin",
+     "bluff"
     ],
     "queries": [
      "Eunho kick",
-     "Eunho several times"
+     "Eunho Hamin"
     ]
    },
    "tw": {
-    "summary": "銀虎反覆試了好幾次踢腿",
+    "summary": "銀虎嘴硬說請河玟教踢腿，只是因為忙內很可愛",
     "keywords": [
-     "好幾次",
-     "踢腿"
+     "踢腿",
+     "河玟",
+     "嘴硬"
     ],
     "queries": [
-     "銀虎 好幾次",
-     "銀虎 踢腿"
+     "銀虎 踢腿",
+     "銀虎 河玟"
     ]
    }
   },
@@ -189,23 +192,25 @@
   },
   {
    "start": 700,
-   "ko": "은호가 키 크고 잘생겼다는 말이 자신을 겨냥한 건지 묻는다",
+   "ko": "은호가 밤비는 키 크고 잘생긴 남자가 싫다는 말을 읽고 자기를 저격한 거냐고 묻는다",
    "ja": {
-    "summary": "ウノ、高身長でイケメンというのは自分のことかと質問",
+    "summary": "「バンビは背が高くてイケメンな男が嫌い」というコメントに、ウノが自分のことかと聞く",
     "keywords": [
-     "高身長",
-     "イケメン"
+     "背が高い",
+     "イケメン",
+     "バンビ"
     ],
     "queries": [
-     "ウノ 高身長",
+     "ウノ 背が高い",
      "ウノ イケメン"
     ]
    },
    "en": {
-    "summary": "Eunho asks whether “tall and handsome” was aimed at him",
+    "summary": "Reading that Bamby dislikes tall, handsome men, Eunho asks if that was aimed at him",
     "keywords": [
      "tall",
-     "handsome"
+     "handsome",
+     "Bamby"
     ],
     "queries": [
      "Eunho tall",
@@ -213,14 +218,55 @@
     ]
    },
    "tw": {
-    "summary": "銀虎問大家說的高又帥是不是在指他",
+    "summary": "銀虎看到「斑比討厭又高又帥的男生」，問是不是在說自己",
     "keywords": [
-     "高",
-     "帥"
+     "高個子",
+     "帥哥",
+     "斑比"
     ],
     "queries": [
-     "銀虎 高",
-     "銀虎 帥"
+     "銀虎 高個子",
+     "銀虎 帥哥"
+    ]
+   }
+  },
+  {
+   "start": 758,
+   "ko": "은호가 밤비의 재채기 쏘리는 사실 좀 매력 있었다고 인정한다",
+   "ja": {
+    "summary": "ウノが、バンビのくしゃみ後の「Sorry」は実はちょっと魅力的だったと認める",
+    "keywords": [
+     "くしゃみ",
+     "Sorry",
+     "バンビ"
+    ],
+    "queries": [
+     "ウノ くしゃみ",
+     "ウノ Sorry"
+    ]
+   },
+   "en": {
+    "summary": "Eunho admits Bamby’s post-sneeze “Sorry” was actually kind of charming",
+    "keywords": [
+     "sneeze",
+     "sorry",
+     "Bamby"
+    ],
+    "queries": [
+     "Eunho sneeze",
+     "Eunho sorry"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎承認斑比打噴嚏後的「Sorry」其實有點魅力",
+    "keywords": [
+     "打噴嚏",
+     "Sorry",
+     "斑比"
+    ],
+    "queries": [
+     "銀虎 打噴嚏",
+     "銀虎 Sorry"
     ]
    }
   },
@@ -258,6 +304,46 @@
     "queries": [
      "銀虎 飲食控制",
      "銀虎 澱粉"
+    ]
+   }
+  },
+  {
+   "start": 909,
+   "ko": "은호가 떡볶이 맛집을 추천하다가 밀떡과 쌀떡 중 고르지 못하고 반반을 택한다",
+   "ja": {
+    "summary": "トッポッキの名店をすすめるウノが、小麦餅と米餅を選べず半々にする",
+    "keywords": [
+     "トッポッキ",
+     "名店",
+     "餅"
+    ],
+    "queries": [
+     "ウノ トッポッキ",
+     "ウノ 名店"
+    ]
+   },
+   "en": {
+    "summary": "Eunho shares his favorite tteokbokki spots, can’t choose wheat or rice cakes, and goes half and half",
+    "keywords": [
+     "tteokbokki",
+     "restaurants",
+     "rice cakes"
+    ],
+    "queries": [
+     "Eunho tteokbokki",
+     "Eunho restaurants"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎推薦辣炒年糕名店，麵粉年糕和米年糕選不出來，決定各半",
+    "keywords": [
+     "辣炒年糕",
+     "名店",
+     "年糕"
+    ],
+    "queries": [
+     "銀虎 辣炒年糕",
+     "銀虎 名店"
     ]
    }
   },
@@ -374,9 +460,9 @@
   },
   {
    "start": 1298,
-   "ko": "은호가 가스비를 내지 않는다고 말한다",
+   "ko": "은호가 추우면 그냥 자기 때문에 가스비를 내지 않는다고 한다",
    "ja": {
-    "summary": "ウノ、ガス代は自分で払わないと話す",
+    "summary": "ウノが、寒ければそのまま寝るのでガス代は払わないと言う",
     "keywords": [
      "ガス代",
      "払わない"
@@ -387,7 +473,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho says he doesn’t pay the gas bill",
+    "summary": "Eunho says he never pays for heating because when he’s cold, he just goes to sleep",
     "keywords": [
      "doesn’t pay",
      "gas bill"
@@ -398,7 +484,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說自己不用繳瓦斯費",
+    "summary": "銀虎說冷了就直接睡，所以不用繳瓦斯費",
     "keywords": [
      "不用繳",
      "瓦斯費"
@@ -488,9 +574,9 @@
   },
   {
    "start": 1641,
-   "ko": "은호가 월급 대신 은호 포카를 받겠다는 채팅을 읽는다",
+   "ko": "은호가 월급을 포카로 받겠다는 말에 월급은 자기가 책임진다더니 무리수였다고 정정한다",
    "ja": {
-    "summary": "給料の代わりにウノのトレカでいいという声を読む",
+    "summary": "給料をトレカでもらうと言われたウノが、給料は自分が責任を持つと言った後、言いすぎたと訂正する",
     "keywords": [
      "給料",
      "トレカ"
@@ -501,7 +587,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho reads a fan’s offer to take his photocard instead of a paycheck",
+    "summary": "A fan wants Eunho photocards as salary; he vows to cover their pay, then admits that went too far",
     "keywords": [
      "photocard",
      "paycheck"
@@ -512,7 +598,7 @@
     ]
    },
    "tw": {
-    "summary": "唸到粉絲願意拿銀虎小卡代替薪水",
+    "summary": "有人說薪水要領銀虎小卡，他說薪水由他負責，隨即改口說太過頭了",
     "keywords": [
      "小卡",
      "薪水"
@@ -804,6 +890,46 @@
    }
   },
   {
+   "start": 2689,
+   "ko": "은호가 짬뽕과 짜장면 고민은 하찮아서 밤비인 줄 알았다는 팬의 말에 공감한다",
+   "ja": {
+    "summary": "チャンポンかジャージャー麺かの悩みがくだらないからバンビだとわかったというファンに、ウノが共感する",
+    "keywords": [
+     "チャンポン",
+     "ジャージャー麺",
+     "悩み"
+    ],
+    "queries": [
+     "ウノ チャンポン",
+     "ウノ ジャージャー麺"
+    ]
+   },
+   "en": {
+    "summary": "A fan guessed the jjamppong-or-jajangmyeon dilemma was Bamby’s because it was so trivial, and Eunho agrees",
+    "keywords": [
+     "jjamppong",
+     "jajangmyeon",
+     "worry"
+    ],
+    "queries": [
+     "Eunho jjamppong",
+     "Eunho jajangmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲說「炒碼麵還是炸醬麵」的煩惱太微不足道，一看就是斑比，銀虎表示同感",
+    "keywords": [
+     "炒碼麵",
+     "炸醬麵",
+     "煩惱"
+    ],
+    "queries": [
+     "銀虎 炒碼麵",
+     "銀虎 炸醬麵"
+    ]
+   }
+  },
+  {
    "start": 2802,
    "ko": "은호가 두 메뉴를 다 시켜서 자기가 전부 뺏어 먹겠다고 한다",
    "ja": {
@@ -1042,9 +1168,9 @@
   },
   {
    "start": 3569,
-   "ko": "은호가 커피를 마시면 잠이 안 온다는 고민을 읽는다",
+   "ko": "은호가 커피를 마셔도 안 마셔도 잠이 안 온다는 자기 고민을 해결해 달라고 한다",
    "ja": {
-    "summary": "ウノ、コーヒーで眠れないという悩みを読む",
+    "summary": "ウノが、コーヒーを飲んでも飲まなくても眠れないという自分の悩みを解決してと頼む",
     "keywords": [
      "コーヒー",
      "眠れない",
@@ -1056,7 +1182,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho reads about coffee keeping a listener awake",
+    "summary": "Eunho asks fans to solve his own problem: he can’t sleep with coffee or without it",
     "keywords": [
      "coffee",
      "awake",
@@ -1068,7 +1194,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎唸到喝咖啡會睡不著的煩惱",
+    "summary": "銀虎請大家解決他的煩惱：喝不喝咖啡都睡不著",
     "keywords": [
      "咖啡",
      "睡不著",
@@ -2265,6 +2391,46 @@
     "queries": [
      "銀虎 按鍵",
      "銀虎 輸入"
+    ]
+   }
+  },
+  {
+   "start": 7805,
+   "ko": "은호가 리듬 게임을 한 번 만에 깼다고 우기면서 왜 벌써 10시냐고 능청을 부린다",
+   "ja": {
+    "summary": "ウノがリズムゲームを一発でクリアしたと言い張り、なぜもう10時なのかととぼける",
+    "keywords": [
+     "リズムゲーム",
+     "10時",
+     "強がり"
+    ],
+    "queries": [
+     "ウノ リズムゲーム",
+     "ウノ 10時"
+    ]
+   },
+   "en": {
+    "summary": "Eunho insists he cleared the rhythm game in one try, then wonders why it’s already 10 o’clock",
+    "keywords": [
+     "rhythm game",
+     "10 o’clock",
+     "bluff"
+    ],
+    "queries": [
+     "Eunho rhythm game",
+     "Eunho 10 o’clock"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎堅稱節奏遊戲一次就過關，還裝傻問怎麼已經10點了",
+    "keywords": [
+     "節奏遊戲",
+     "10點",
+     "逞強"
+    ],
+    "queries": [
+     "銀虎 節奏遊戲",
+     "銀虎 10點"
     ]
    }
   },

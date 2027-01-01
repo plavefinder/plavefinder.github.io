@@ -274,6 +274,46 @@
    }
   },
   {
+   "start": 796,
+   "ko": "노아가 가수 김장훈이 숲튽훈으로 불리는 이유를 은호에게 한자로 설명한다",
+   "ja": {
+    "summary": "歌手キム・ジャンフンが「スプトゥンフン」と呼ばれる理由を、ノアがウノに漢字で説明する",
+    "keywords": [
+     "キム・ジャンフン",
+     "漢字",
+     "あだ名"
+    ],
+    "queries": [
+     "ノア キム・ジャンフン",
+     "ノア 漢字"
+    ]
+   },
+   "en": {
+    "summary": "Noah uses Chinese characters to explain to Eunho how singer Kim Jang-hoon got a funny nickname",
+    "keywords": [
+     "Kim Jang-hoon",
+     "Chinese characters",
+     "nickname"
+    ],
+    "queries": [
+     "Noah Kim Jang-hoon",
+     "Noah Chinese characters"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞用漢字向銀虎解釋歌手金長勳的搞笑綽號是怎麼來的",
+    "keywords": [
+     "金長勳",
+     "漢字",
+     "綽號"
+    ],
+    "queries": [
+     "諾亞 金長勳",
+     "諾亞 漢字"
+    ]
+   }
+  },
+  {
    "start": 875,
    "ko": "노아와 은호가 이름 도은호에서 은을 영어로 바꿔 실버호라고 부른다",
    "ja": {
@@ -461,6 +501,46 @@
    }
   },
   {
+   "start": 1354,
+   "ko": "모두의마블에서 질 것 같으면 노아는 마법으로 랜드마크를 지우고 은호는 판을 불태운다고 한다",
+   "ja": {
+    "summary": "「みんなのマーブル」で負けそうになると、ノアは魔法でランドマークを消し、ウノは盤を燃やすと言う",
+    "keywords": [
+     "みんなのマーブル",
+     "魔法",
+     "火"
+    ],
+    "queries": [
+     "ノア みんなのマーブル",
+     "ノア 魔法"
+    ]
+   },
+   "en": {
+    "summary": "When losing at Modoo Marble, Noah erases landmarks with magic and Eunho just burns the board",
+    "keywords": [
+     "Modoo Marble",
+     "magic",
+     "fire"
+    ],
+    "queries": [
+     "Noah Modoo Marble",
+     "Noah magic"
+    ]
+   },
+   "tw": {
+    "summary": "玩Modoo Marble快輸時，諾亞用魔法消除地標，銀虎直接燒掉棋盤",
+    "keywords": [
+     "Modoo Marble",
+     "魔法",
+     "火"
+    ],
+    "queries": [
+     "諾亞 Modoo Marble",
+     "諾亞 魔法"
+    ]
+   }
+  },
+  {
    "start": 1410,
    "ko": "노아와 은호가 게임을 켰는데 화면이 보이지 않자 컴맹이라며 팬들에게 화면이 나오는지 묻는다",
    "ja": {
@@ -615,44 +695,41 @@
   },
   {
    "start": 1949,
-   "ko": "노아와 은호가 요즘 유행이라며 꺼낸 말을 아무도 모르자 시청자 연령대까지 추측한다",
+   "ko": "노아가 있었는데요 없었습니다라는 유행어를 아무도 모르자 시청자가 누나들인 것 같다고 한다",
    "ja": {
-    "summary": "ノア＆ウノ、誰も知らない流行語から視聴者の年齢層を推測",
+    "summary": "「あったんですが、ありませんでした」という流行語を誰も知らず、ノアが視聴者はお姉さんたちのようだと言う",
     "keywords": [
      "流行語",
-     "年齢層",
-     "One Hand Clapping",
-     "ワンハンドクラッピング"
+     "お姉さん",
+     "世代差"
     ],
     "queries": [
-     "ノア ウノ 流行語",
-     "ノア ウノ 年齢層"
+     "ノア 流行語",
+     "ノア お姉さん"
     ]
    },
    "en": {
-    "summary": "Nobody knows the trending phrase Noah and Eunho bring up, so they guess the audience’s age range",
+    "summary": "When nobody knows the meme “There was, but now there isn’t,” Noah decides the viewers must be older than him",
     "keywords": [
-     "trending phrase",
-     "age range",
-     "One Hand Clapping",
-     "voice game"
+     "meme",
+     "older fans",
+     "generation gap"
     ],
     "queries": [
-     "Noah Eunho trending phrase",
-     "Noah Eunho age range"
+     "Noah meme",
+     "Noah older fans"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎說了沒人懂的流行語，開始猜觀眾的年齡層",
+    "summary": "沒人知道「本來有，後來沒了」這個流行語，諾亞猜觀眾都是姊姊",
     "keywords": [
      "流行語",
-     "年齡層",
-     "One Hand Clapping",
-     "聲控遊戲"
+     "姊姊",
+     "世代差異"
     ],
     "queries": [
-     "諾亞 銀虎 流行語",
-     "諾亞 銀虎 年齡層"
+     "諾亞 流行語",
+     "諾亞 姊姊"
     ]
    }
   },
@@ -1044,6 +1121,46 @@
    }
   },
   {
+   "start": 3182,
+   "ko": "노아가 홀로로로 호랑나비를 흉내 내도 은호가 모르자 세대 차이를 놀림받는다",
+   "ja": {
+    "summary": "ノアが「ホロロロ」というアゲハ蝶のまねをしてもウノがわからず、世代の差をからかわれる",
+    "keywords": [
+     "アゲハ蝶",
+     "物まね",
+     "世代差"
+    ],
+    "queries": [
+     "ノア アゲハ蝶",
+     "ノア 物まね"
+    ]
+   },
+   "en": {
+    "summary": "Noah does the “holororo” butterfly impression, Eunho has no idea what it is, and fans tease Noah about his age",
+    "keywords": [
+     "butterfly",
+     "impression",
+     "generation gap"
+    ],
+    "queries": [
+     "Noah butterfly",
+     "Noah impression"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞模仿「呼囉囉」鳳蝶，銀虎卻聽不懂，被大家笑有代溝",
+    "keywords": [
+     "鳳蝶",
+     "模仿",
+     "代溝"
+    ],
+    "queries": [
+     "諾亞 鳳蝶",
+     "諾亞 模仿"
+    ]
+   }
+  },
+  {
    "start": 3235,
    "ko": "노아와 은호가 생각보다 빨리 깼다며 목소리 게임을 더 할지 공포 게임으로 갈지 묻는다",
    "ja": {
@@ -1081,6 +1198,46 @@
     "queries": [
      "諾亞 銀虎 聲控遊戲",
      "諾亞 銀虎 恐怖遊戲"
+    ]
+   }
+  },
+  {
+   "start": 3391,
+   "ko": "노아가 불인 은호에게 물 마셔도 되냐고 묻자 은호가 마셔야 더 강해진다고 한다",
+   "ja": {
+    "summary": "火のウノにノアが水を飲んでも大丈夫かと聞くと、ウノは飲むともっと強くなると言う",
+    "keywords": [
+     "水",
+     "火",
+     "設定"
+    ],
+    "queries": [
+     "ノア 水",
+     "ノア 火"
+    ]
+   },
+   "en": {
+    "summary": "Noah asks if Eunho, being fire, can drink water, and Eunho says it makes him stronger",
+    "keywords": [
+     "water",
+     "fire",
+     "lore"
+    ],
+    "queries": [
+     "Noah water",
+     "Noah fire"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞問屬火的銀虎能不能喝水，銀虎說喝了會更強",
+    "keywords": [
+     "水",
+     "火",
+     "設定"
+    ],
+    "queries": [
+     "諾亞 水",
+     "諾亞 火"
     ]
    }
   },
@@ -1247,6 +1404,46 @@
     "queries": [
      "諾亞 銀虎 長按",
      "諾亞 銀虎 開頭動畫"
+    ]
+   }
+  },
+  {
+   "start": 3850,
+   "ko": "노아가 바닥의 노란 잎을 다 세면 비밀번호가 나온다고 추리하다가 팬들에게 속은 걸 안다",
+   "ja": {
+    "summary": "ノアが床の黄色い葉を全部数えれば暗証番号がわかると推理し、ファンにだまされたと気づく",
+    "keywords": [
+     "ポピープレイタイム",
+     "暗証番号",
+     "推理"
+    ],
+    "queries": [
+     "ノア ポピープレイタイム",
+     "ノア 暗証番号"
+    ]
+   },
+   "en": {
+    "summary": "Noah thinks he has to count every yellow leaf on the floor for the passcode, then realizes fans tricked him",
+    "keywords": [
+     "Poppy Playtime",
+     "passcode",
+     "deduction"
+    ],
+    "queries": [
+     "Noah Poppy Playtime",
+     "Noah passcode"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞推理數完地上的黃葉就能得到密碼，才發現被粉絲騙了",
+    "keywords": [
+     "Poppy Playtime",
+     "密碼",
+     "推理"
+    ],
+    "queries": [
+     "諾亞 Poppy Playtime",
+     "諾亞 密碼"
     ]
    }
   },
@@ -1632,6 +1829,46 @@
     "queries": [
      "諾亞 銀虎 老電視",
      "諾亞 銀虎 電池"
+    ]
+   }
+  },
+  {
+   "start": 5335,
+   "ko": "빛나는 배터리를 찾던 은호가 빛나는 건 노아 얼굴이라고 한다",
+   "ja": {
+    "summary": "光るバッテリーを探していたウノが、光っているのはノアの顔だと言う",
+    "keywords": [
+     "顔",
+     "バッテリー",
+     "口説き"
+    ],
+    "queries": [
+     "ウノ 顔",
+     "ウノ バッテリー"
+    ]
+   },
+   "en": {
+    "summary": "While looking for a glowing battery, Eunho says the thing that’s glowing is Noah’s face",
+    "keywords": [
+     "face",
+     "battery",
+     "flirting"
+    ],
+    "queries": [
+     "Eunho face",
+     "Eunho battery"
+    ]
+   },
+   "tw": {
+    "summary": "尋找發光電池時，銀虎說發光的是諾亞的臉",
+    "keywords": [
+     "臉",
+     "電池",
+     "撩人"
+    ],
+    "queries": [
+     "銀虎 臉",
+     "銀虎 電池"
     ]
    }
   },
@@ -2296,6 +2533,46 @@
     "queries": [
      "藝俊 諾亞 銀虎 練習室",
      "藝俊 諾亞 銀虎 破關"
+    ]
+   }
+  },
+  {
+   "start": 7576,
+   "ko": "예준이 목이 쉬어서 연습을 쉬었다고 하자 은호가 라임이라며 랩으로 따라 한다",
+   "ja": {
+    "summary": "声がかれて（シュィオ）練習を休んだ（シュィオッタ）と言うイェジュンの韻を、ウノがラップでまねする",
+    "keywords": [
+     "ラップ",
+     "韻",
+     "練習"
+    ],
+    "queries": [
+     "イェジュン ラップ",
+     "イェジュン 韻"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he lost his voice and skipped practice, and Eunho turns the Korean rhyme into a rap",
+    "keywords": [
+     "rap",
+     "rhyme",
+     "practice"
+    ],
+    "queries": [
+     "Yejun rap",
+     "Yejun rhyme"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說嗓子啞了所以休息沒練習，銀虎說這是押韻，用饒舌跟著唸",
+    "keywords": [
+     "饒舌",
+     "押韻",
+     "練習"
+    ],
+    "queries": [
+     "藝俊 饒舌",
+     "藝俊 押韻"
     ]
    }
   },

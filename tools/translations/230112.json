@@ -883,6 +883,46 @@
    }
   },
   {
+   "start": 2625,
+   "ko": "예준이 나는 솔로에 나가면 영철, 광수일지 고르다가 가장 예쁜 옥순을 하겠다고 한다",
+   "ja": {
+    "summary": "イェジュンが「私はSOLO」に出るならヨンチョルかクァンスか迷い、一番きれいなオクスンにすると言う",
+    "keywords": [
+     "私はSOLO",
+     "オクスン",
+     "名前"
+    ],
+    "queries": [
+     "イェジュン 私はSOLO",
+     "イェジュン オクスン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun debates being Yeongcheol or Gwangsu on I Am Solo, then picks Oksun, the prettiest name",
+    "keywords": [
+     "I Am Solo",
+     "Oksun",
+     "name"
+    ],
+    "queries": [
+     "Yejun I Am Solo",
+     "Yejun Oksun"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊想像參加《我是SOLO》該叫英哲還是光洙，最後選了最漂亮的玉順",
+    "keywords": [
+     "我是SOLO",
+     "玉順",
+     "名字"
+    ],
+    "queries": [
+     "藝俊 我是SOLO",
+     "藝俊 玉順"
+    ]
+   }
+  },
+  {
    "start": 2798,
    "ko": "예준이 2023 수능 국어 지문 풀기는 못 한다며 이상형 월드컵으로 넘어간다",
    "ja": {
@@ -1309,6 +1349,46 @@
     "queries": [
      "藝俊 冰大醬湯",
      "藝俊 大醬湯"
+    ]
+   }
+  },
+  {
+   "start": 4226,
+   "ko": "예준이 토끼 소리를 묻다가 토끼는 성대가 없다는 댓글에 숙연해진다",
+   "ja": {
+    "summary": "うさぎの鳴き声を聞いたイェジュンが、うさぎには声帯がないというコメントにしんみりする",
+    "keywords": [
+     "うさぎ",
+     "声帯",
+     "鳴き声"
+    ],
+    "queries": [
+     "イェジュン うさぎ",
+     "イェジュン 声帯"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks what sound rabbits make and turns solemn when told they have no vocal cords",
+    "keywords": [
+     "rabbit",
+     "vocal cords",
+     "sound"
+    ],
+    "queries": [
+     "Yejun rabbit",
+     "Yejun vocal cords"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊問兔子怎麼叫，聽說兔子沒有聲帶後突然肅然起敬",
+    "keywords": [
+     "兔子",
+     "聲帶",
+     "叫聲"
+    ],
+    "queries": [
+     "藝俊 兔子",
+     "藝俊 聲帶"
     ]
    }
   },

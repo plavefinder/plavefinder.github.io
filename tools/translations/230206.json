@@ -651,6 +651,46 @@
    }
   },
   {
+   "start": 2104,
+   "ko": "공포 게임을 하던 예준이 방에 들어온 굴뚝 아저씨를 보고 깜짝 놀란다",
+   "ja": {
+    "summary": "ホラーゲーム中のイェジュンが、部屋に入ってきた煙突おじさんを見て飛び上がる",
+    "keywords": [
+     "煙突おじさん",
+     "ホラーゲーム",
+     "びっくり"
+    ],
+    "queries": [
+     "イェジュン 煙突おじさん",
+     "イェジュン ホラーゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Mid horror game, Yejun gets spooked by the chimney man walking into the room",
+    "keywords": [
+     "chimney man",
+     "horror game",
+     "spooked"
+    ],
+    "queries": [
+     "Yejun chimney man",
+     "Yejun horror game"
+    ]
+   },
+   "tw": {
+    "summary": "玩恐怖遊戲的藝俊，被走進房間的煙囪大叔嚇了一跳",
+    "keywords": [
+     "煙囪大叔",
+     "恐怖遊戲",
+     "嚇到"
+    ],
+    "queries": [
+     "藝俊 煙囪大叔",
+     "藝俊 恐怖遊戲"
+    ]
+   }
+  },
+  {
    "start": 2195,
    "ko": "예준이 이상한 소리가 계속 들린다며 긴장한다",
    "ja": {
@@ -735,45 +775,41 @@
   },
   {
    "start": 2425,
-   "ko": "예준이 마음의 준비부터 하라는 시청자 반응을 읽는다",
+   "ko": "예준이 매니저에게 마음의 준비를 하라는 말을 듣고 아무것도 안 나온다더니 결국 포기한다",
    "ja": {
-    "summary": "イェジュン、まず心の準備をというコメントを読む",
+    "summary": "マネージャーに心の準備をと言われたイェジュンが、何も出ないと言いつつ結局ギブアップする",
     "keywords": [
      "心の準備",
-     "コメント",
-     "September 7th",
-     "ホラーゲーム"
+     "マネージャー",
+     "ギブアップ"
     ],
     "queries": [
      "イェジュン 心の準備",
-     "イェジュン コメント"
+     "イェジュン マネージャー"
     ]
    },
    "en": {
-    "summary": "Yejun reads a chat warning to brace himself",
+    "summary": "Yejun’s manager tells him to brace himself; he says nothing’s there, then gives up anyway",
     "keywords": [
-     "brace himself",
-     "September 7th",
-     "horror game",
-     "mental preparation",
-     "viewer warning"
+     "brace yourself",
+     "manager",
+     "giving up"
     ],
     "queries": [
-     "Yejun brace himself",
-     "Yejun mental preparation"
+     "Yejun brace yourself",
+     "Yejun manager"
     ]
    },
    "tw": {
-    "summary": "藝俊唸到要先做好心理準備的留言",
+    "summary": "經紀人叫藝俊做好心理準備，他說什麼都沒出現，最後還是放棄",
     "keywords": [
      "心理準備",
-     "留言",
-     "September 7th",
-     "恐怖遊戲"
+     "經紀人",
+     "放棄"
     ],
     "queries": [
      "藝俊 心理準備",
-     "藝俊 留言"
+     "藝俊 經紀人"
     ]
    }
   },
@@ -926,10 +962,50 @@
    }
   },
   {
-   "start": 3165,
-   "ko": "예준이 80장을 받고 공포 게임을 한다는 조건을 따져 본다",
+   "start": 3080,
+   "ko": "밤비가 8장, 하민이 10장을 줬다는 말에 예준이 포카 80장을 주겠다고 했다가 장난이라고 한다",
    "ja": {
-    "summary": "イェジュン、「80枚」もらってホラーゲームをする条件を検討",
+    "summary": "バンビが8枚、ハミンが10枚あげたと知り、イェジュンがトレカ80枚と言った後に冗談だと言う",
+    "keywords": [
+     "トレカ",
+     "80枚",
+     "イベント"
+    ],
+    "queries": [
+     "イェジュン トレカ",
+     "イェジュン 80枚"
+    ]
+   },
+   "en": {
+    "summary": "Bamby gave 8 photocards and Hamin 10, so Yejun promises 80, then says he’s kidding",
+    "keywords": [
+     "photocards",
+     "80",
+     "giveaway"
+    ],
+    "queries": [
+     "Yejun photocards",
+     "Yejun 80"
+    ]
+   },
+   "tw": {
+    "summary": "斑比送8張、河玟送10張，藝俊說要送80張小卡，又說是開玩笑",
+    "keywords": [
+     "小卡",
+     "80張",
+     "活動"
+    ],
+    "queries": [
+     "藝俊 小卡",
+     "藝俊 80張"
+    ]
+   }
+  },
+  {
+   "start": 3165,
+   "ko": "예준이 포카 80장을 뿌리고 공포 게임을 하라는 말에 절대 안 된다며 말을 취소한다",
+   "ja": {
+    "summary": "トレカ80枚を配ってホラーゲームをしてと言われ、イェジュンが絶対ダメだと発言を取り消す",
     "keywords": [
      "80枚",
      "ホラーゲーム",
@@ -942,7 +1018,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun weighs an offer to play a horror game in return for “80 jang,” without saying 80 of what",
+    "summary": "Told to give 80 photocards and play a horror game, Yejun takes it all back: absolutely not",
     "keywords": [
      "horror game",
      "80 jang",
@@ -954,7 +1030,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊考慮拿「80張」就玩恐怖遊戲的條件",
+    "summary": "被要求送80張小卡再玩恐怖遊戲，藝俊說絕對不行，收回前言",
     "keywords": [
      "80張",
      "恐怖遊戲",
@@ -1005,77 +1081,81 @@
   },
   {
    "start": 3304,
-   "ko": "예준이 자기 이름 두 글자로 이행시를 시작한다",
+   "ko": "예준이 자기 이름 이행시로 예쫄 준쫄이 나오자 신박하다며 포카를 준다",
    "ja": {
-    "summary": "イェジュンの2文字で二行詩を開始",
+    "summary": "イェジュンが、自分の名前のあいうえお作文「イェビビリ、ジュンビビリ」が斬新だとトレカをあげる",
     "keywords": [
-     "二行詩",
-     "あいうえお作文"
+     "あいうえお作文",
+     "ビビリ",
+     "トレカ"
     ],
     "queries": [
-     "イェジュン 二行詩",
-     "イェジュン あいうえお作文"
+     "イェジュン あいうえお作文",
+     "イェジュン ビビリ"
     ]
    },
    "en": {
-    "summary": "Yejun starts a two-line acrostic using Yejun",
+    "summary": "Yejun loves the acrostic calling both halves of his name “chicken” and awards a photocard",
     "keywords": [
      "acrostic",
-     "acrostic poem",
-     "acrostic Yejun"
+     "scaredy-cat",
+     "photocard"
     ],
     "queries": [
      "Yejun acrostic",
-     "Yejun acrostic poem"
+     "Yejun scaredy-cat"
     ]
    },
    "tw": {
-    "summary": "用藝俊兩個字開始玩二行詩",
+    "summary": "粉絲用藝俊名字做的藏頭詩笑他是膽小鬼，藝俊說很新奇，送出小卡",
     "keywords": [
-     "二行詩"
+     "藏頭詩",
+     "膽小鬼",
+     "小卡"
     ],
     "queries": [
-     "藝俊 二行詩"
+     "藝俊 藏頭詩",
+     "藝俊 膽小鬼"
     ]
    }
   },
   {
    "start": 3416,
-   "ko": "예준이 두 번째 제시어로 쫄보를 고른다",
+   "ko": "예준이 쫄보로 이행시를 받다가 쫄깃한 예준이의 볼을 당첨작으로 뽑는다",
    "ja": {
-    "summary": "イェジュン、2つ目のお題は怖がりを意味する「チョルボ」",
+    "summary": "「チョルボ（ビビリ）」のあいうえお作文で、イェジュンが「もちもちのイェジュンのほっぺ」を当選作に選ぶ",
     "keywords": [
-     "お題",
-     "怖がり",
-     "あいうえお作文"
+     "ビビリ",
+     "あいうえお作文",
+     "ほっぺ"
     ],
     "queries": [
-     "イェジュン お題",
-     "イェジュン 怖がり"
+     "イェジュン ビビリ",
+     "イェジュン あいうえお作文"
     ]
    },
    "en": {
-    "summary": "Yejun picks “jjolbo,” meaning scaredy-cat, as the second prompt",
+    "summary": "Yejun runs an acrostic contest on “scaredy-cat” and picks “Yejun’s chewy cheeks” as the winner",
     "keywords": [
-     "prompt",
      "scaredy-cat",
-     "acrostic poem"
+     "acrostic",
+     "cheeks"
     ],
     "queries": [
-     "Yejun prompt",
-     "Yejun scaredy-cat"
+     "Yejun scaredy-cat",
+     "Yejun acrostic"
     ]
    },
    "tw": {
-    "summary": "藝俊第二個題目選了膽小鬼的韓文「jjolbo」",
+    "summary": "藝俊用「膽小鬼」徵藏頭詩，選出「Q彈的藝俊臉頰」得獎",
     "keywords": [
-     "題目",
      "膽小鬼",
-     "二行詩"
+     "藏頭詩",
+     "臉頰"
     ],
     "queries": [
-     "藝俊 題目",
-     "藝俊 膽小鬼"
+     "藝俊 膽小鬼",
+     "藝俊 藏頭詩"
     ]
    }
   },
@@ -1228,6 +1308,46 @@
    }
   },
   {
+   "start": 4136,
+   "ko": "예준이 방귀 뀐 놈이 성낸다를 봉구 뀐 놈이 성낸다로 바꾼 오답이 신박하다며 포카를 준다",
+   "ja": {
+    "summary": "ことわざ「おならをした人が怒る」の「おなら」を「ボング」に変えた珍回答を、イェジュンが気に入りトレカをあげる",
+    "keywords": [
+     "ことわざ",
+     "ボング",
+     "ダジャレ"
+    ],
+    "queries": [
+     "イェジュン ことわざ",
+     "イェジュン ボング"
+    ]
+   },
+   "en": {
+    "summary": "Yejun rewards a wrong answer that swapped “fart” for “Bonggu” in a Korean proverb",
+    "keywords": [
+     "proverb",
+     "Bonggu",
+     "pun"
+    ],
+    "queries": [
+     "Yejun proverb",
+     "Yejun Bonggu"
+    ]
+   },
+   "tw": {
+    "summary": "有人把俗語「放屁的人反而生氣」的屁改成Bonggu，藝俊覺得太妙，送出小卡",
+    "keywords": [
+     "俗語",
+     "Bonggu",
+     "諧音"
+    ],
+    "queries": [
+     "藝俊 俗語",
+     "藝俊 Bonggu"
+    ]
+   }
+  },
+  {
    "start": 4312,
    "ko": "예준이 저스틴 비버 느낌이 나는지 확인한다",
    "ja": {
@@ -1298,6 +1418,46 @@
     "queries": [
      "藝俊 主打歌",
      "藝俊 恐怖遊戲"
+    ]
+   }
+  },
+  {
+   "start": 4556,
+   "ko": "예준이 몸으로 인물 문제를 낸 뒤 정답이 한노아라며 너무 쉽지 않냐고 한다",
+   "ja": {
+    "summary": "イェジュンがジェスチャーで人物クイズを出し、答えはハン・ノアで簡単すぎると言う",
+    "keywords": [
+     "ハン・ノア",
+     "ジェスチャーゲーム",
+     "クイズ"
+    ],
+    "queries": [
+     "イェジュン ハン・ノア",
+     "イェジュン ジェスチャーゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun acts out a person, reveals the answer is Han Noah, and says it was way too easy",
+    "keywords": [
+     "Han Noah",
+     "charades",
+     "quiz"
+    ],
+    "queries": [
+     "Yejun Han Noah",
+     "Yejun charades"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊比手畫腳出人物題，答案是韓諾亞，還說太簡單了",
+    "keywords": [
+     "韓諾亞",
+     "比手畫腳",
+     "猜謎"
+    ],
+    "queries": [
+     "藝俊 韓諾亞",
+     "藝俊 比手畫腳"
     ]
    }
   },

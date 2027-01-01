@@ -258,6 +258,46 @@
    }
   },
   {
+   "start": 856,
+   "ko": "예준이 귀여워서 미안해 챌린지를 추자 밤비가 전국노래자랑 보러 온 어르신 같다고 한다",
+   "ja": {
+    "summary": "イェジュンが「可愛くてごめん」を踊ると、バンビがのど自慢を見に来たお年寄りみたいと言う",
+    "keywords": [
+     "可愛くてごめん",
+     "チャレンジ",
+     "お年寄り"
+    ],
+    "queries": [
+     "イェジュン 可愛くてごめん",
+     "イェジュン チャレンジ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tries the “Sorry for Being Cute” dance, and Bamby says he looks like a grandpa at a singing contest",
+    "keywords": [
+     "Sorry for Being Cute",
+     "challenge",
+     "grandpa"
+    ],
+    "queries": [
+     "Yejun Sorry for Being Cute",
+     "Yejun challenge"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊跳〈可愛真是抱歉〉，斑比說像來看歌唱比賽的長輩",
+    "keywords": [
+     "可愛真是抱歉",
+     "挑戰",
+     "長輩"
+    ],
+    "queries": [
+     "藝俊 可愛真是抱歉",
+     "藝俊 挑戰"
+    ]
+   }
+  },
+  {
    "start": 911,
    "ko": "예준이 챌린지에 자기 색을 넣었다고 하자 밤비가 다른 색은 안 보였다고 한다",
    "ja": {
@@ -524,38 +564,41 @@
   },
   {
    "start": 1816,
-   "ko": "예준이 이 정도면 나쁘지 않냐고 했지만 밤비가 아니라고 하자 뒤는 프리스타일로 넘긴다",
+   "ko": "밤비에게 디토를 배운 예준이 완벽하다고 하지만 갓 태어난 기린 같다는 말을 듣는다",
    "ja": {
-    "summary": "イェジュンが悪くないよねと聞きバンビに否定され後半はフリーに",
+    "summary": "バンビに「Ditto」を習ったイェジュンが完璧だと言うが、生まれたてのキリンみたいと言われる",
     "keywords": [
-     "フリースタイル",
-     "チョルボズ"
+     "Ditto",
+     "キリン",
+     "ダンス教室"
     ],
     "queries": [
-     "イェジュン フリースタイル",
-     "イェジュン フリースタイル チョルボズ"
+     "イェジュン Ditto",
+     "イェジュン キリン"
     ]
    },
    "en": {
-    "summary": "Yejun switches to freestyle after Bamby disagrees that he’s doing okay",
+    "summary": "Yejun calls his Ditto dance perfect, but he’s told he looks like a newborn giraffe",
     "keywords": [
-     "freestyle",
-     "scaredy cats"
+     "Ditto",
+     "giraffe",
+     "dance class"
     ],
     "queries": [
-     "Yejun freestyle",
-     "Yejun freestyle scaredy cats"
+     "Yejun Ditto",
+     "Yejun giraffe"
     ]
    },
    "tw": {
-    "summary": "藝俊問這樣不差吧，被斑比否定後乾脆後面自由發揮",
+    "summary": "向斑比學〈Ditto〉的藝俊自認完美，卻被說像剛出生的長頸鹿",
     "keywords": [
-     "自由發揮",
-     "膽小鬼z"
+     "Ditto",
+     "長頸鹿",
+     "舞蹈教室"
     ],
     "queries": [
-     "藝俊 自由發揮",
-     "藝俊 自由發揮 膽小鬼z"
+     "藝俊 Ditto",
+     "藝俊 長頸鹿"
     ]
    }
   },
@@ -596,6 +639,86 @@
     "queries": [
      "斑比 耳朵",
      "斑比 Just Dance"
+    ]
+   }
+  },
+  {
+   "start": 2161,
+   "ko": "예준이 이 정도면 댄서 아니냐고 묻자 밤비가 아직은 기린 정도라고 한다",
+   "ja": {
+    "summary": "イェジュンがこれならダンサーじゃないかと聞くと、バンビがまだキリンくらいだと言う",
+    "keywords": [
+     "ダンサー",
+     "キリン",
+     "スメンパ"
+    ],
+    "queries": [
+     "イェジュン ダンサー",
+     "イェジュン キリン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun asks if he’s basically a dancer now, and Bamby says he’s at giraffe level",
+    "keywords": [
+     "dancer",
+     "giraffe",
+     "Street Man Fighter"
+    ],
+    "queries": [
+     "Yejun dancer",
+     "Yejun giraffe"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊問自己這樣算不算舞者，斑比說目前大概是長頸鹿程度",
+    "keywords": [
+     "舞者",
+     "長頸鹿",
+     "街頭男人鬥士"
+    ],
+    "queries": [
+     "藝俊 舞者",
+     "藝俊 長頸鹿"
+    ]
+   }
+  },
+  {
+   "start": 2224,
+   "ko": "예준이 디토에 자기 색깔을 넣었다고 하자 밤비가 디토에 예준 발버둥을 더했다고 한다",
+   "ja": {
+    "summary": "「Ditto」に自分の色を入れたと言うイェジュンに、バンビがDittoプラス「イェジュンのじたばた」だと言う",
+    "keywords": [
+     "Ditto",
+     "じたばた",
+     "ダンス"
+    ],
+    "queries": [
+     "イェジュン Ditto",
+     "イェジュン じたばた"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he added his own color to Ditto, and Bamby calls it “Ditto plus Yejun flailing”",
+    "keywords": [
+     "Ditto",
+     "flailing",
+     "dance"
+    ],
+    "queries": [
+     "Yejun Ditto",
+     "Yejun flailing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說在〈Ditto〉裡加了自己的特色，斑比說是Ditto加上藝俊的掙扎",
+    "keywords": [
+     "Ditto",
+     "掙扎",
+     "跳舞"
+    ],
+    "queries": [
+     "藝俊 Ditto",
+     "藝俊 掙扎"
     ]
    }
   },
@@ -1312,6 +1435,46 @@
      "藝俊 公司錢",
      "斑比 公司錢",
      "藝俊 公司錢 遊戲"
+    ]
+   }
+  },
+  {
+   "start": 4610,
+   "ko": "무서운 영화를 아주 잘 본다던 예준이 금세 사실은 아예 못 본다고 털어놓는다",
+   "ja": {
+    "summary": "怖い映画が得意だと言っていたイェジュンが、すぐに実は全く見られないと白状する",
+    "keywords": [
+     "ホラー映画",
+     "怖がり",
+     "強がり"
+    ],
+    "queries": [
+     "イェジュン ホラー映画",
+     "イェジュン 怖がり"
+    ]
+   },
+   "en": {
+    "summary": "Yejun claims he’s great with scary movies, then quickly admits he can’t watch them at all",
+    "keywords": [
+     "horror movie",
+     "scaredy-cat",
+     "bluff"
+    ],
+    "queries": [
+     "Yejun horror movie",
+     "Yejun scaredy-cat"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己很會看恐怖片，馬上又坦承其實完全不敢看",
+    "keywords": [
+     "恐怖片",
+     "膽小",
+     "逞強"
+    ],
+    "queries": [
+     "藝俊 恐怖片",
+     "藝俊 膽小"
     ]
    }
   },

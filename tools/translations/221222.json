@@ -159,6 +159,46 @@
    }
   },
   {
+   "start": 549,
+   "ko": "노아가 은호를 실버호에서 따서 시로라고 부른다고 한다",
+   "ja": {
+    "summary": "ノアがウノを「シルバーホ」から取ってシロと呼んでいると話す",
+    "keywords": [
+     "シロ",
+     "あだ名",
+     "シルバー"
+    ],
+    "queries": [
+     "ノア シロ",
+     "ノア あだ名"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he calls Eunho “Shiro,” from “Silver-ho”",
+    "keywords": [
+     "Shiro",
+     "nickname",
+     "silver"
+    ],
+    "queries": [
+     "Noah Shiro",
+     "Noah nickname"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己叫銀虎「Shiro」，來自「Silver虎」",
+    "keywords": [
+     "Shiro",
+     "綽號",
+     "Silver"
+    ],
+    "queries": [
+     "諾亞 Shiro",
+     "諾亞 綽號"
+    ]
+   }
+  },
+  {
    "start": 618,
    "ko": "노아가 은호의 요리 실력에 맞서 기름·설탕·소금 3가지를 알기 때문에 자기가 요리를 제일 잘한다고 한다",
    "ja": {
@@ -398,9 +438,9 @@
   },
   {
    "start": 1322,
-   "ko": "노아가 예준이 남긴 ‘한노아 바보’를 두 번 읽고 좋다고 반응한다",
+   "ko": "노아가 예준의 한노아 바보라는 말에 입 막고 싶냐고 발끈한다",
    "ja": {
-    "summary": "イェジュンの「ハン・ノアのバカ」を2度読み気に入る",
+    "summary": "イェジュンの「ハンノアのバカ」に、ノアが口をふさがれたいのかとムッとする",
     "keywords": [
      "ハンノアのバカ",
      "魔法"
@@ -411,7 +451,7 @@
     ]
    },
    "en": {
-    "summary": "Noah reads Yejun’s “Silly Han Noah” twice and approves",
+    "summary": "Noah bristles at Yejun’s “Han Noah is a fool” and threatens to shut him up",
     "keywords": [
      "Silly Han Noah",
      "magic"
@@ -422,7 +462,7 @@
     ]
    },
    "tw": {
-    "summary": "把藝俊留的「韓諾亞笨蛋」唸兩次，說很喜歡",
+    "summary": "諾亞聽到藝俊的「韓諾亞笨蛋」，氣得問他是不是想被堵嘴",
     "keywords": [
      "韓諾亞笨蛋",
      "魔法"
@@ -474,6 +514,46 @@
     "queries": [
      "諾亞 藥水",
      "諾亞 王蚯蚓"
+    ]
+   }
+  },
+  {
+   "start": 1430,
+   "ko": "노아가 눈을 쌓고 은호가 불로 녹인 물바다에서 밤비가 미끄러지며 춤췄으면 재밌었을 거라고 상상한다",
+   "ja": {
+    "summary": "ノアが、積もった雪をウノの火で溶かし、その水浸しの中でバンビが滑りながら踊れば面白かったと想像する",
+    "keywords": [
+     "ツリー",
+     "雪",
+     "火"
+    ],
+    "queries": [
+     "ノア ツリー",
+     "ノア 雪"
+    ]
+   },
+   "en": {
+    "summary": "Noah imagines piling up snow, Eunho melting it with fire, and Bamby slipping and dancing in the flood",
+    "keywords": [
+     "tree",
+     "snow",
+     "fire"
+    ],
+    "queries": [
+     "Noah tree",
+     "Noah snow"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞想像堆起雪、銀虎用火融化，斑比在水裡邊滑邊跳舞一定很有趣",
+    "keywords": [
+     "聖誕樹",
+     "雪",
+     "火"
+    ],
+    "queries": [
+     "諾亞 聖誕樹",
+     "諾亞 雪"
     ]
    }
   },

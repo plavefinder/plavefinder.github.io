@@ -2314,6 +2314,46 @@
    }
   },
   {
+   "start": 5885,
+   "ko": "하민이 마법을 보여 주겠다며 짠 하고 비상구를 공개하고 멋있냐고 묻는다",
+   "ja": {
+    "summary": "ハミンが魔法を見せると言ってジャーンと「非常口」を披露し、かっこいいか聞く",
+    "keywords": [
+     "魔法",
+     "非常口",
+     "ギャグ"
+    ],
+    "queries": [
+     "ハミン 魔法",
+     "ハミン 非常口"
+    ]
+   },
+   "en": {
+    "summary": "Hamin promises magic, reveals “ta-da, emergency exit,” and asks if it was cool",
+    "keywords": [
+     "magic",
+     "emergency exit",
+     "gag"
+    ],
+    "queries": [
+     "Hamin magic",
+     "Hamin emergency exit"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說要變魔法，登場的是「緊急出口」，還問帥不帥",
+    "keywords": [
+     "魔法",
+     "緊急出口",
+     "搞笑"
+    ],
+    "queries": [
+     "河玟 魔法",
+     "河玟 緊急出口"
+    ]
+   }
+  },
+  {
    "start": 5983,
    "ko": "하민이 지난번에 못 춘 만큼 이번에는 간단히 춤을 추겠다며 신청을 받는다",
    "ja": {

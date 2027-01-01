@@ -225,6 +225,46 @@
    }
   },
   {
+   "start": 795,
+   "ko": "노아가 안무에 조금 참여한 척하려던 걸 밤비가 자기가 창작했다고 먼저 말해 버린다",
+   "ja": {
+    "summary": "新しい振付を少しだけネタバレするつもりだったノアの横で、バンビが自分が創作したと先に言ってしまう",
+    "keywords": [
+     "振付",
+     "ネタバレ",
+     "創作"
+    ],
+    "queries": [
+     "ノア 振付",
+     "ノア ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "Noah only meant to hint at the new choreography, but Bamby blurts out that he created it",
+    "keywords": [
+     "choreography",
+     "spoiler",
+     "created"
+    ],
+    "queries": [
+     "Noah choreography",
+     "Noah spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞本來只想小小劇透新編舞，斑比卻先說出是自己創作的",
+    "keywords": [
+     "編舞",
+     "劇透",
+     "創作"
+    ],
+    "queries": [
+     "諾亞 編舞",
+     "諾亞 劇透"
+    ]
+   }
+  },
+  {
    "start": 835,
    "ko": "노아와 밤비가 하민에게는 발차기가 있다고 한다",
    "ja": {
@@ -334,38 +374,81 @@
   },
   {
    "start": 1094,
-   "ko": "노아와 밤비가 봉구에게 좀 더 바짝 앉으라고 한다",
+   "ko": "밤비가 바짝 좀 앉아 보라는 채팅을 읽고 얼마나 앉아야 하냐며 노아와 당황한다",
    "ja": {
-    "summary": "ノア＆バンビ、ボングにもっとくっついて座るよう声がかかる",
+    "summary": "バンビがもっとくっついて座ってというコメントを読み、どれだけ近づくのとノアと戸惑う",
     "keywords": [
-     "ボング",
-     "くっついて"
+     "密着",
+     "コメント",
+     "席"
     ],
     "queries": [
-     "ノア バンビ ボング",
-     "ノア バンビ くっついて"
+     "バンビ 密着",
+     "バンビ コメント"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby talk about getting Bonggu to sit closer",
+    "summary": "Bamby reads a comment asking them to sit closer, and he and Noah wonder how close they’re supposed to get",
     "keywords": [
-     "Bonggu",
-     "sit closer"
+     "sitting close",
+     "comment",
+     "seats"
     ],
     "queries": [
-     "Noah Bamby Bonggu",
-     "Noah Bamby sit closer"
+     "Bamby sitting close",
+     "Bamby comment"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比要Bonggu再坐近一點",
+    "summary": "斑比唸到要他們坐近一點的留言，和諾亞不知所措地問到底要坐多近",
     "keywords": [
-     "Bonggu",
-     "坐近一點"
+     "貼近",
+     "留言",
+     "座位"
     ],
     "queries": [
-     "諾亞 斑比 Bonggu",
-     "諾亞 斑比 坐近一點"
+     "斑比 貼近",
+     "斑比 留言"
+    ]
+   }
+  },
+  {
+   "start": 1187,
+   "ko": "노아와 밤비가 영상 속 하민의 어깨가 너무 넓어 수탉 같다고 놀린다",
+   "ja": {
+    "summary": "ノアとバンビが、映像のハミンは肩が広すぎてオンドリみたいだとからかう",
+    "keywords": [
+     "ハミン",
+     "肩",
+     "ニワトリ"
+    ],
+    "queries": [
+     "ノア ハミン",
+     "ノア 肩"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Bamby tease that Hamin’s shoulders are so broad he looks like a rooster",
+    "keywords": [
+     "Hamin",
+     "shoulders",
+     "rooster"
+    ],
+    "queries": [
+     "Noah Hamin",
+     "Noah shoulders"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比笑影片裡的河玟肩膀太寬，看起來像公雞",
+    "keywords": [
+     "河玟",
+     "肩膀",
+     "公雞"
+    ],
+    "queries": [
+     "諾亞 河玟",
+     "諾亞 肩膀"
     ]
    }
   },
@@ -980,6 +1063,46 @@
    }
   },
   {
+   "start": 3209,
+   "ko": "밤비가 자기는 최고이고 노아는 노고라고 하자 노아가 삐질 수도 있다고 한다",
+   "ja": {
+    "summary": "バンビが名字をもじって自分は「最高」、ノアは「労苦」と言うと、ノアがすねるかもと言う",
+    "keywords": [
+     "最高",
+     "労苦",
+     "ダジャレ"
+    ],
+    "queries": [
+     "バンビ 最高",
+     "バンビ 労苦"
+    ]
+   },
+   "en": {
+    "summary": "Bamby puns that he’s “choego” (the best) and Noah is “nogo” (hard work), and Noah warns he might sulk",
+    "keywords": [
+     "the best",
+     "hard work",
+     "pun"
+    ],
+    "queries": [
+     "Bamby the best",
+     "Bamby hard work"
+    ]
+   },
+   "tw": {
+    "summary": "斑比玩諧音說自己是「最高」、諾亞是「勞苦」，諾亞說他可能會鬧彆扭",
+    "keywords": [
+     "最高",
+     "勞苦",
+     "諧音"
+    ],
+    "queries": [
+     "斑比 最高",
+     "斑比 勞苦"
+    ]
+   }
+  },
+  {
    "start": 3315,
    "ko": "노아와 밤비가 웃찾사 무대에서 데뷔할까 걱정했다는 반응을 읽는다",
    "ja": {
@@ -1087,6 +1210,46 @@
     "queries": [
      "諾亞 斑比 他們那裡",
      "諾亞 斑比 軍隊"
+    ]
+   }
+  },
+  {
+   "start": 3692,
+   "ko": "밤비가 후레쉬맨과 벡터맨을 아는 바람에 21살이 맞냐는 의심을 받는다",
+   "ja": {
+    "summary": "フラッシュマンやベクターマンを知っているバンビが、本当に21歳なのかと疑われる",
+    "keywords": [
+     "フラッシュマン",
+     "21歳",
+     "世代差"
+    ],
+    "queries": [
+     "バンビ フラッシュマン",
+     "バンビ 21歳"
+    ]
+   },
+   "en": {
+    "summary": "Bamby knows old hero shows like Flashman and Vectorman, so he’s asked if he’s really 21",
+    "keywords": [
+     "Flashman",
+     "21",
+     "generation gap"
+    ],
+    "queries": [
+     "Bamby Flashman",
+     "Bamby 21"
+    ]
+   },
+   "tw": {
+    "summary": "斑比竟然知道閃電人和Vectorman，被懷疑是不是真的21歲",
+    "keywords": [
+     "閃電人",
+     "21歲",
+     "世代差異"
+    ],
+    "queries": [
+     "斑比 閃電人",
+     "斑比 21歲"
     ]
    }
   },

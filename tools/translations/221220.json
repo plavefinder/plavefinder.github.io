@@ -270,6 +270,46 @@
    }
   },
   {
+   "start": 739,
+   "ko": "밤비가 산타를 초등학교 5학년쯤까지 믿다가 부모님이 들켜서 알게 됐다고 한다",
+   "ja": {
+    "summary": "バンビが小学5年生くらいまでサンタを信じていたが、両親がばれて知ったと話す",
+    "keywords": [
+     "サンタ",
+     "小学5年生",
+     "両親"
+    ],
+    "queries": [
+     "バンビ サンタ",
+     "バンビ 小学5年生"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he believed in Santa until about fifth grade, when he caught his parents",
+    "keywords": [
+     "Santa",
+     "fifth grade",
+     "parents"
+    ],
+    "queries": [
+     "Bamby Santa",
+     "Bamby fifth grade"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說相信聖誕老人到小學五年級左右，直到爸媽露餡",
+    "keywords": [
+     "聖誕老人",
+     "小學五年級",
+     "爸媽"
+    ],
+    "queries": [
+     "斑比 聖誕老人",
+     "斑比 小學五年級"
+    ]
+   }
+  },
+  {
    "start": 825,
    "ko": "밤비가 계절이 바뀌는 때를 좋아해서 봄과 가을이 좋다고 한다",
    "ja": {
@@ -386,9 +426,9 @@
   },
   {
    "start": 1256,
-   "ko": "밤비가 손이 여기까지 닿는다는 답장 쿠키는 높이 달아야 한다고 한다",
+   "ko": "밤비가 손이 여기까지 닿는다는 쿠키를 높이 달려다 실패하고 키가 큰 편은 아니라고 인정한다",
    "ja": {
-    "summary": "バンビ、「ここまで届く」お返しクッキーは高く飾りたいと主張",
+    "summary": "バンビが「ここまで手が届く」クッキーを高く飾ろうとして失敗し、背が高い方ではないと認める",
     "keywords": [
      "クリスマスツリー",
      "クッキー",
@@ -399,7 +439,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby wants his “I can reach this high” reply cookie hung up high",
+    "summary": "Bamby tries to hang his “I can reach this high” cookie up high, fails, and admits he’s not that tall",
     "keywords": [
      "can reach",
      "Christmas tree",
@@ -411,7 +451,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比堅持把「我搆得到這裡」的回應餅乾掛高",
+    "summary": "斑比想把「手摸得到這裡」餅乾掛高卻失敗，承認自己不算高",
     "keywords": [
      "搆得到",
      "聖誕樹",
@@ -425,42 +465,41 @@
   },
   {
    "start": 1424,
-   "ko": "밤비가 ‘인간 비타민 채밤비’보다 기막힌 문구를 찾으며 자기 뇌를 응원한다",
+   "ko": "밤비가 기막힌 문구를 고민하다가 은호야 까불지마라는 쿠키를 주문한다",
    "ja": {
-    "summary": "「人間ビタミン チェ・バンビ」を超える名文句を考え自分の脳を応援",
+    "summary": "バンビがすごい文句を考えた末に「ウノ、調子に乗るな」クッキーを注文する",
     "keywords": [
-     "人間ビタミン",
-     "クリスマスツリー",
+     "調子に乗るな",
      "クッキー",
-     "応援"
+     "クリスマスツリー"
     ],
     "queries": [
-     "バンビ 人間ビタミン",
-     "バンビ 人間ビタミン クリスマスツリー"
+     "バンビ 調子に乗るな",
+     "バンビ クッキー"
     ]
    },
    "en": {
-    "summary": "Bamby cheers his brain on to beat “Chae Bamby, the human vitamin”",
+    "summary": "Bamby racks his brain for a great line and orders a “Eunho, don’t act up” cookie",
     "keywords": [
-     "human vitamin",
-     "Christmas tree",
-     "cookie"
+     "don’t act up",
+     "cookie",
+     "Christmas tree"
     ],
     "queries": [
-     "Bamby human vitamin",
-     "Bamby human vitamin Christmas tree"
+     "Bamby don’t act up",
+     "Bamby cookie"
     ]
    },
    "tw": {
-    "summary": "替自己的大腦加油，想超越「人間維他命蔡斑比」的金句",
+    "summary": "斑比苦思絕妙文句，最後訂了「銀虎別太囂張」餅乾",
     "keywords": [
-     "人間維他命",
-     "聖誕樹",
-     "餅乾"
+     "別太囂張",
+     "餅乾",
+     "聖誕樹"
     ],
     "queries": [
-     "斑比 人間維他命",
-     "斑比 人間維他命 聖誕樹"
+     "斑比 別太囂張",
+     "斑比 餅乾"
     ]
    }
   },
@@ -1002,6 +1041,46 @@
     "queries": [
      "斑比 咆哮",
      "斑比 Dynamite"
+    ]
+   }
+  },
+  {
+   "start": 3009,
+   "ko": "밤비가 으르렁을 부른 목소리가 엑소인 줄 알았는데 굴뚝 아저씨였다는 걸 알고 놀란다",
+   "ja": {
+    "summary": "バンビが「Growl」の歌声をEXOだと思っていたら煙突おじさんだったと知って驚く",
+    "keywords": [
+     "煙突おじさん",
+     "Growl",
+     "EXO"
+    ],
+    "queries": [
+     "バンビ 煙突おじさん",
+     "バンビ Growl"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is surprised that the voice singing Growl was the chimney man, not EXO",
+    "keywords": [
+     "chimney man",
+     "Growl",
+     "EXO"
+    ],
+    "queries": [
+     "Bamby chimney man",
+     "Bamby Growl"
+    ]
+   },
+   "tw": {
+    "summary": "斑比以為唱〈咆哮〉的是EXO，得知是煙囪大叔後很驚訝",
+    "keywords": [
+     "煙囪大叔",
+     "咆哮",
+     "EXO"
+    ],
+    "queries": [
+     "斑比 煙囪大叔",
+     "斑比 咆哮"
     ]
    }
   },

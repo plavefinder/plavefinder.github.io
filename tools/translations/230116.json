@@ -42,6 +42,49 @@
    }
   },
   {
+   "start": 106,
+   "ko": "하민이 팀에서 막내지만 정확히 태어난 해를 몰라 사실 자기가 제일 형일 수도 있다고 한다",
+   "ja": {
+    "summary": "ハミンがチームの末っ子だが、正確な生まれ年がわからず実は一番年上かもしれないと言う",
+    "keywords": [
+     "末っ子",
+     "年齢",
+     "アステルム",
+     "カエルム"
+    ],
+    "queries": [
+     "ハミン 末っ子",
+     "ハミン 年齢"
+    ]
+   },
+   "en": {
+    "summary": "Hamin is the youngest, but since he doesn’t know his exact birth year, he might actually be the oldest",
+    "keywords": [
+     "youngest",
+     "age",
+     "Asterum",
+     "Caelum"
+    ],
+    "queries": [
+     "Hamin youngest",
+     "Hamin age"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說自己是隊上忙內，但不知道確切出生年，說不定其實最年長",
+    "keywords": [
+     "忙內",
+     "年齡",
+     "Asterum",
+     "Caelum"
+    ],
+    "queries": [
+     "河玟 忙內",
+     "河玟 年齡"
+    ]
+   }
+  },
+  {
    "start": 164,
    "ko": "두 세계의 관계는 아직 비밀이라며 추측만 해 달라고 한다",
    "ja": {

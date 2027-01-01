@@ -1232,6 +1232,46 @@
    }
   },
   {
+   "start": 3592,
+   "ko": "노아가 쇼미더머니에서 유명해진 랩을 모르자 하민이 유튜브라고 아냐고 놀린다",
+   "ja": {
+    "summary": "「SHOW ME THE MONEY」で有名になったラップを知らないノアを、ハミンがYouTubeって知ってます？とからかう",
+    "keywords": [
+     "SHOW ME THE MONEY",
+     "YouTube",
+     "世代差"
+    ],
+    "queries": [
+     "ノア SHOW ME THE MONEY",
+     "ノア YouTube"
+    ]
+   },
+   "en": {
+    "summary": "When Noah doesn’t know a famous Show Me the Money verse, Hamin teases him: “Have you heard of YouTube?”",
+    "keywords": [
+     "Show Me the Money",
+     "YouTube",
+     "generation gap"
+    ],
+    "queries": [
+     "Noah Show Me the Money",
+     "Noah YouTube"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞不知道《Show Me The Money》爆紅的饒舌，河玟笑問他知不知道YouTube",
+    "keywords": [
+     "Show Me The Money",
+     "YouTube",
+     "世代差異"
+    ],
+    "queries": [
+     "諾亞 Show Me The Money",
+     "諾亞 YouTube"
+    ]
+   }
+  },
+  {
    "start": 3684,
    "ko": "노아와 하민이 첫 번째 영상을 눌렀을 뿐인데 패러디가 나와 다음 방송이 없을까 걱정한다",
    "ja": {
@@ -1569,6 +1609,46 @@
     "queries": [
      "諾亞 1億韓元",
      "諾亞 六千萬"
+    ]
+   }
+  },
+  {
+   "start": 4711,
+   "ko": "노아가 초상화를 그리는 하민에게 상탈한 느낌으로 어깨를 머리만 하게 그려 달라고 한다",
+   "ja": {
+    "summary": "ノアが似顔絵を描くハミンに、上半身裸っぽく肩を頭くらい大きく描いてと頼む",
+    "keywords": [
+     "上半身裸",
+     "似顔絵",
+     "肩"
+    ],
+    "queries": [
+     "ノア 上半身裸",
+     "ノア 似顔絵"
+    ]
+   },
+   "en": {
+    "summary": "Noah asks Hamin to draw him shirtless with shoulders as big as his head",
+    "keywords": [
+     "shirtless",
+     "portrait",
+     "shoulders"
+    ],
+    "queries": [
+     "Noah shirtless",
+     "Noah portrait"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞請畫肖像的河玟把他畫成脫上衣的感覺，肩膀要跟頭一樣大",
+    "keywords": [
+     "脫上衣",
+     "肖像畫",
+     "肩膀"
+    ],
+    "queries": [
+     "諾亞 脫上衣",
+     "諾亞 肖像畫"
     ]
    }
   },
@@ -1999,38 +2079,41 @@
   },
   {
    "start": 6315,
-   "ko": "노아가 예준이 벌레를 무서워한다며 고소공포증도 있었는지 떠올린다",
+   "ko": "노아가 벌레를 무서워하는 예준을 놀리며 자기는 벌레와 얘기도 한다더니 바퀴벌레는 안 된다고 한다",
    "ja": {
-    "summary": "ノアがイェジュンは虫が苦手で高所恐怖症もあったかと考える",
+    "summary": "虫を怖がるイェジュンをからかい、自分は虫と話せると言ったノアが、ゴキブリは無理だと言う",
     "keywords": [
      "虫",
-     "高所恐怖症"
+     "ゴキブリ",
+     "怖がり"
     ],
     "queries": [
      "ノア 虫",
-     "ノア 高所恐怖症"
+     "ノア ゴキブリ"
     ]
    },
    "en": {
-    "summary": "Noah recalls Yejun fears bugs and wonders if he’s also afraid of heights",
+    "summary": "Noah teases Yejun for fearing bugs and says he can chat with them, but draws the line at cockroaches",
     "keywords": [
      "bugs",
-     "heights"
+     "cockroach",
+     "scared"
     ],
     "queries": [
      "Noah bugs",
-     "Noah heights"
+     "Noah cockroach"
     ]
    },
    "tw": {
-    "summary": "諾亞說藝俊怕蟲，回想他是不是也懼高",
+    "summary": "諾亞笑藝俊怕蟲，說自己能跟蟲聊天，卻說蟑螂不行",
     "keywords": [
      "蟲",
-     "懼高"
+     "蟑螂",
+     "害怕"
     ],
     "queries": [
      "諾亞 蟲",
-     "諾亞 懼高"
+     "諾亞 蟑螂"
     ]
    }
   },

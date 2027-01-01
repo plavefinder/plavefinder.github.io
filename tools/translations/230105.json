@@ -197,46 +197,49 @@
   },
   {
    "start": 696,
-   "ko": "은호가 팬들에게 새해를 시작하며 처음 들은 곡을 묻는다",
+   "ko": "은호가 새해 첫 곡으로 Ditto가 나오자 자기는 디토 말고 키토 다이어트를 하겠다고 말장난한다",
    "ja": {
-    "summary": "ウノ、新年最初に聴いた曲をファンに質問",
+    "summary": "新年の最初の曲に「Ditto」が挙がると、ウノがDittoじゃなくケト（キト）ダイエットにするとダジャレを言う",
     "keywords": [
-     "新年最初の曲",
-     "新年"
+     "Ditto",
+     "ケトダイエット",
+     "ダジャレ"
     ],
     "queries": [
-     "ウノ 新年最初の曲",
-     "ウノ 新年"
+     "ウノ Ditto",
+     "ウノ ケトダイエット"
     ]
    },
    "en": {
-    "summary": "Eunho asks fans what they listened to first in the new year",
+    "summary": "When fans name Ditto as their first song of the year, Eunho puns that he’ll stick to keto instead",
     "keywords": [
-     "first song",
-     "new year"
+     "Ditto",
+     "keto",
+     "pun"
     ],
     "queries": [
-     "Eunho first song",
-     "Eunho new year"
+     "Eunho Ditto",
+     "Eunho keto"
     ]
    },
    "tw": {
-    "summary": "銀虎問粉絲新年第一首聽的歌",
+    "summary": "粉絲說新年第一首歌是〈Ditto〉，銀虎玩諧音說他選Keto（生酮）飲食",
     "keywords": [
-     "新年第一首歌",
-     "新年"
+     "Ditto",
+     "生酮飲食",
+     "諧音"
     ],
     "queries": [
-     "銀虎 新年第一首歌",
-     "銀虎 新年"
+     "銀虎 Ditto",
+     "銀虎 生酮飲食"
     ]
    }
   },
   {
    "start": 829,
-   "ko": "은호가 혼날 수 있어서 앨범 수록곡이 몇 곡인지 아직 공개할 수 없다고 한다",
+   "ko": "은호가 혼날까 봐 수록곡 수는 말 못 한다며 새해 첫 곡으로 들은 아이유의 내 손을 잡아를 부른다",
    "ja": {
-    "summary": "ウノ、叱られるからアルバムの曲数はまだ秘密",
+    "summary": "怒られるから収録曲数は言えないと言うウノが、新年最初に聴いたIUの「Hold My Hand」を歌う",
     "keywords": [
      "曲数",
      "アルバム",
@@ -248,7 +251,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho keeps the album track count secret to avoid getting scolded",
+    "summary": "Eunho can’t reveal the track count or he’ll get in trouble, then sings IU’s Hold My Hand, his first song of the year",
     "keywords": [
      "track count",
      "album",
@@ -260,7 +263,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎怕挨罵還不能公開專輯收錄幾首歌",
+    "summary": "銀虎說怕挨罵不能透露收錄曲數，唱起新年第一首聽的IU〈Hold My Hand〉",
     "keywords": [
      "收錄曲",
      "專輯",
@@ -311,40 +314,82 @@
    }
   },
   {
-   "start": 1125,
-   "ko": "은호가 안 자기와 자기 중 고르라는 말에서 ‘자기야’ 애교로 넘어간다",
+   "start": 1047,
+   "ko": "은호가 인생이 맵기 때문에 라면은 무조건 진라면 매운맛이라고 한다",
    "ja": {
-    "summary": "ウノ、寝るか寝ないかの二択から「チャギヤ」と甘える",
+    "summary": "ウノが、人生が辛いからラーメンは絶対にジンラーメンの辛口だと言う",
     "keywords": [
-     "チャギヤ",
-     "愛嬌"
+     "ジンラーメン",
+     "辛口",
+     "人生"
     ],
     "queries": [
-     "ウノ チャギヤ",
-     "ウノ 愛嬌"
+     "ウノ ジンラーメン",
+     "ウノ 辛口"
     ]
    },
    "en": {
-    "summary": "Eunho turns a sleep-or-stay-awake question into a cute “jagiya” pun",
+    "summary": "Eunho always picks spicy Jin Ramen because life is spicy",
     "keywords": [
-     "jagiya",
-     "aegyo",
-     "sleep"
+     "Jin Ramen",
+     "spicy",
+     "life"
     ],
     "queries": [
-     "Eunho jagiya",
-     "Eunho aegyo"
+     "Eunho Jin Ramen",
+     "Eunho spicy"
     ]
    },
    "tw": {
-    "summary": "銀虎從睡不睡的二選一玩起韓文諧音，撒嬌喊「親愛的」",
+    "summary": "銀虎說因為人生很辣，泡麵一定選辣味真拉麵",
+    "keywords": [
+     "真拉麵",
+     "辣味",
+     "人生"
+    ],
+    "queries": [
+     "銀虎 真拉麵",
+     "銀虎 辣味"
+    ]
+   }
+  },
+  {
+   "start": 1125,
+   "ko": "은호가 안 자기와 자기 중 자기야를 고르고 모닝콜과 굿나잇 인사를 녹음하라고 한다",
+   "ja": {
+    "summary": "ウノが「寝ない」か「寝る（チャギ）」で「チャギヤ」を選び、モーニングコールとおやすみの挨拶を録音してと言う",
+    "keywords": [
+     "チャギヤ",
+     "モーニングコール",
+     "おやすみ"
+    ],
+    "queries": [
+     "ウノ チャギヤ",
+     "ウノ モーニングコール"
+    ]
+   },
+   "en": {
+    "summary": "Eunho turns a sleep-or-not question into “jagiya” and tells fans to record his wake-up call and good-night message",
+    "keywords": [
+     "jagiya",
+     "wake-up call",
+     "good night"
+    ],
+    "queries": [
+     "Eunho jagiya",
+     "Eunho wake-up call"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在「不睡」和「睡」中選了「親愛的」，還叫大家錄下起床語音和晚安問候",
     "keywords": [
      "親愛的",
-     "撒嬌"
+     "起床語音",
+     "晚安"
     ],
     "queries": [
      "銀虎 親愛的",
-     "銀虎 撒嬌"
+     "銀虎 起床語音"
     ]
    }
   },
@@ -423,6 +468,46 @@
     "queries": [
      "銀虎 新年目標",
      "銀虎 新年目標 出道"
+    ]
+   }
+  },
+  {
+   "start": 1469,
+   "ko": "은호가 새해 버킷리스트로 팬들의 건강, 플레이브 데뷔, 밤비가 철 드는 것을 꼽는다",
+   "ja": {
+    "summary": "ウノが新年のバケットリストにファンの健康、PLAVEのデビュー、バンビが大人になることを挙げる",
+    "keywords": [
+     "バケットリスト",
+     "新年",
+     "バンビ"
+    ],
+    "queries": [
+     "ウノ バケットリスト",
+     "ウノ 新年"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s New Year’s bucket list: fans’ health, PLAVE’s debut, and Bamby finally growing up",
+    "keywords": [
+     "bucket list",
+     "New Year",
+     "Bamby"
+    ],
+    "queries": [
+     "Eunho bucket list",
+     "Eunho New Year"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎的新年願望清單是粉絲健康、PLAVE出道，還有斑比懂事一點",
+    "keywords": [
+     "願望清單",
+     "新年",
+     "斑比"
+    ],
+    "queries": [
+     "銀虎 願望清單",
+     "銀虎 新年"
     ]
    }
   },
@@ -1110,6 +1195,46 @@
     "queries": [
      "銀虎 小狗",
      "銀虎 摸摸"
+    ]
+   }
+  },
+  {
+   "start": 3586,
+   "ko": "은호가 방송을 마치면서 밤비, 노아, 예준 성대모사로 차례대로 인사한다",
+   "ja": {
+    "summary": "ウノが配信の締めにバンビ、ノア、イェジュンの物まねで順番に挨拶する",
+    "keywords": [
+     "物まね",
+     "挨拶",
+     "メンバー"
+    ],
+    "queries": [
+     "ウノ 物まね",
+     "ウノ 挨拶"
+    ]
+   },
+   "en": {
+    "summary": "Eunho wraps up with impressions of Bamby, Noah, and Yejun in turn",
+    "keywords": [
+     "impressions",
+     "goodbye",
+     "members"
+    ],
+    "queries": [
+     "Eunho impressions",
+     "Eunho goodbye"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在結尾依序模仿斑比、諾亞、藝俊打招呼",
+    "keywords": [
+     "模仿",
+     "道別",
+     "成員"
+    ],
+    "queries": [
+     "銀虎 模仿",
+     "銀虎 道別"
     ]
    }
   },

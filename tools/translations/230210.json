@@ -206,6 +206,46 @@
    }
   },
   {
+   "start": 728,
+   "ko": "노아가 감동적인 후원 메시지에 보라색 하트라는 말이 계속 나와 눈물이 날 뻔하다 깬다",
+   "ja": {
+    "summary": "感動的なメッセージに「紫のハート」と何度も読み上げられ、ノアの涙が引っ込む",
+    "keywords": [
+     "紫のハート",
+     "メッセージ",
+     "誕生日"
+    ],
+    "queries": [
+     "ノア 紫のハート",
+     "ノア メッセージ"
+    ]
+   },
+   "en": {
+    "summary": "Noah nearly tears up at a touching message, but the voice keeps saying “purple heart” and ruins it",
+    "keywords": [
+     "purple heart",
+     "message",
+     "birthday"
+    ],
+    "queries": [
+     "Noah purple heart",
+     "Noah message"
+    ]
+   },
+   "tw": {
+    "summary": "感人留言一直唸出「紫色愛心」，諾亞差點掉的眼淚又收回去",
+    "keywords": [
+     "紫色愛心",
+     "留言",
+     "生日"
+    ],
+    "queries": [
+     "諾亞 紫色愛心",
+     "諾亞 留言"
+    ]
+   }
+  },
+  {
    "start": 875,
    "ko": "노아가 자신이 부른 노래로 만든 영상임을 알아챈다",
    "ja": {
@@ -739,38 +779,41 @@
   },
   {
    "start": 2701,
-   "ko": "노아가 신청곡 제목이 세상엔 없는 사랑인지 확인한다",
+   "ko": "노아가 대표님이 추천한 1세대 사이버 가수 아담의 세상엔 없는 사랑을 처음 찾아본다",
    "ja": {
-    "summary": "ノア、リクエスト曲は『この世にない愛』で合っているか確認",
+    "summary": "ノアが、代表がすすめた初代サイバー歌手アダムの曲「世の中にない愛」を初めて探してみる",
     "keywords": [
-     "リクエスト曲",
-     "この世にない愛"
+     "アダム",
+     "サイバー歌手",
+     "カバー"
     ],
     "queries": [
-     "ノア リクエスト曲",
-     "ノア この世にない愛"
+     "ノア アダム",
+     "ノア サイバー歌手"
     ]
    },
    "en": {
-    "summary": "Noah checks if the song request was “A Love That Doesn’t Exist”",
+    "summary": "Noah looks up, for the first time, a song his CEO recommended by Adam, Korea’s first cyber singer",
     "keywords": [
-     "song request",
-     "A Love That Doesn’t Exist"
+     "Adam",
+     "cyber singer",
+     "cover"
     ],
     "queries": [
-     "Noah song request",
-     "Noah A Love That Doesn’t Exist"
+     "Noah Adam",
+     "Noah cyber singer"
     ]
    },
    "tw": {
-    "summary": "諾亞確認點的歌是不是〈世上沒有的愛〉",
+    "summary": "諾亞第一次搜尋代表推薦的第一代虛擬歌手亞當的歌",
     "keywords": [
-     "點的歌",
-     "世上沒有的愛"
+     "亞當",
+     "虛擬歌手",
+     "翻唱"
     ],
     "queries": [
-     "諾亞 點的歌",
-     "諾亞 世上沒有的愛"
+     "諾亞 亞當",
+     "諾亞 虛擬歌手"
     ]
    }
   },
@@ -1265,6 +1308,46 @@
    }
   },
   {
+   "start": 4637,
+   "ko": "노아가 이행시 이벤트는 재미없다며 하민이 먼저 했다는 말에 걔도 글렀다고 한다",
+   "ja": {
+    "summary": "ノアがあいうえお作文イベントはつまらないと言い、先にやったのがハミンと聞いてあいつもダメだと言う",
+    "keywords": [
+     "あいうえお作文",
+     "トレカ",
+     "ハミン"
+    ],
+    "queries": [
+     "ノア あいうえお作文",
+     "ノア トレカ"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls the acrostic giveaway boring and, hearing Hamin did it first, says he’s hopeless too",
+    "keywords": [
+     "acrostic",
+     "photocard",
+     "Hamin"
+    ],
+    "queries": [
+     "Noah acrostic",
+     "Noah photocard"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說藏頭詩活動很無聊，聽說是河玟先做的，就說他也沒救了",
+    "keywords": [
+     "藏頭詩",
+     "小卡",
+     "河玟"
+    ],
+    "queries": [
+     "諾亞 藏頭詩",
+     "諾亞 小卡"
+    ]
+   }
+  },
+  {
    "start": 4727,
    "ko": "노아가 포카를 몇 명에게 줄지 먼저 정하려 한다",
    "ja": {
@@ -1559,6 +1642,46 @@
     "queries": [
      "諾亞 3 位加碼得主",
      "諾亞 暱稱"
+    ]
+   }
+  },
+  {
+   "start": 5702,
+   "ko": "노아가 올드 포카보다 새삥이 좋은 거 아니냐고 했다가 덕후 마음을 모른다는 말에 사과한다",
+   "ja": {
+    "summary": "古いトレカより新品の方がいいのではと言ったノアが、オタク心がわかっていないと言われ謝る",
+    "keywords": [
+     "新品",
+     "トレカ",
+     "オタク心"
+    ],
+    "queries": [
+     "ノア 新品",
+     "ノア トレカ"
+    ]
+   },
+   "en": {
+    "summary": "Noah says brand-new photocards beat old ones, then apologizes when told he doesn’t get collectors",
+    "keywords": [
+     "brand new",
+     "photocards",
+     "collectors"
+    ],
+    "queries": [
+     "Noah brand new",
+     "Noah photocards"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說新小卡不是比舊的好嗎，被說不懂粉絲的心後道歉",
+    "keywords": [
+     "全新",
+     "小卡",
+     "粉絲的心"
+    ],
+    "queries": [
+     "諾亞 全新",
+     "諾亞 小卡"
     ]
    }
   },

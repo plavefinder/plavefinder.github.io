@@ -213,6 +213,46 @@
    }
   },
   {
+   "start": 859,
+   "ko": "은호가 밤비 방송을 보니 재채기하고 느끼하게 쏘리라고 하는 게 예의 없다고 한다",
+   "ja": {
+    "summary": "ウノが、バンビの配信でくしゃみの後にキザに「Sorry」と言うのは礼儀がないと言う",
+    "keywords": [
+     "くしゃみ",
+     "Sorry",
+     "礼儀"
+    ],
+    "queries": [
+     "ウノ くしゃみ",
+     "ウノ Sorry"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says Bamby was rude on stream for sneezing and then smoothly saying “Sorry”",
+    "keywords": [
+     "sneeze",
+     "sorry",
+     "manners"
+    ],
+    "queries": [
+     "Eunho sneeze",
+     "Eunho sorry"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說看了斑比的直播，打噴嚏後油膩地說「Sorry」很沒禮貌",
+    "keywords": [
+     "打噴嚏",
+     "Sorry",
+     "禮貌"
+    ],
+    "queries": [
+     "銀虎 打噴嚏",
+     "銀虎 Sorry"
+    ]
+   }
+  },
+  {
    "start": 899,
    "ko": "밤비가 손이 안 닿는다는 쿠키를 만든 사람이 은호라는 걸 확인하자 어쩐지 예의가 없더라고 한다",
    "ja": {
@@ -1454,9 +1494,9 @@
   },
   {
    "start": 3444,
-   "ko": "밤비가 당첨자 닉네임이 봉구마마니까 당연히 자기 포카를 원할 거라고 짐작한다",
+   "ko": "밤비가 당첨자 닉네임에 봉구가 들어 있으니 당연히 자기 포카를 원할 거라고 짐작한다",
    "ja": {
-    "summary": "当選者がボングママなら自分のトレカだとバンビが予想",
+    "summary": "当選者の名前に「ボング」が入っているので、バンビが自分のトレカを欲しいはずだと予想する",
     "keywords": [
      "トンセンズ",
      "トレカ",
@@ -1467,7 +1507,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby assumes winner Bonggu Mama wants his photocard",
+    "summary": "Bamby assumes a winner with “Bonggu” in their username must want his photocard",
     "keywords": [
      "dongsaeng line",
      "photocard",
@@ -1478,7 +1518,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比猜得主叫Bonggu媽媽肯定想要自己的小卡",
+    "summary": "得主暱稱裡有「Bonggu」，斑比猜一定想要自己的小卡",
     "keywords": [
      "弟弟line",
      "小卡",
@@ -2121,42 +2161,41 @@
   },
   {
    "start": 5001,
-   "ko": "은호가 자기를 따라 하는 게 똑같다는 댓글에 밤비는 잘 모르겠다고 한다",
+   "ko": "은호가 자기 성대모사를 두고 난 모르겠다고 한 노아의 말투를 밤비 앞에서 따라 한다",
    "ja": {
-    "summary": "ウノの物まねが自分にそっくりという声にバンビは首をかしげる",
+    "summary": "ウノが、自分の物まねを見て「わからない」と言ったノアの口調をバンビの前でまねする",
     "keywords": [
      "物まね",
-     "トンセンズ",
-     "声",
-     "物まね 声"
+     "ノア",
+     "口調"
     ],
     "queries": [
-     "バンビ 物まね 声",
-     "ウノ 物まね 声"
+     "ウノ 物まね",
+     "ウノ ノア"
     ]
    },
    "en": {
-    "summary": "Bamby isn’t sure Eunho’s impression of him is as close as chat says",
+    "summary": "Eunho shows Bamby how Noah reacted to his impression, copying Noah’s “I don’t see it”",
     "keywords": [
      "impression",
-     "dongsaeng line"
+     "Noah impression",
+     "tone"
     ],
     "queries": [
-     "Bamby impression",
      "Eunho impression",
-     "Bamby impression dongsaeng line"
+     "Eunho Noah impression"
     ]
    },
    "tw": {
-    "summary": "觀眾說銀虎模仿斑比超像，斑比本人不太確定",
+    "summary": "銀虎在斑比面前模仿諾亞看到他模仿後說「我不覺得像」的語氣",
     "keywords": [
      "模仿",
-     "弟弟line"
+     "模仿諾亞",
+     "語氣"
     ],
     "queries": [
-     "斑比 模仿",
      "銀虎 模仿",
-     "斑比 模仿 弟弟line"
+     "銀虎 模仿諾亞"
     ]
    }
   }

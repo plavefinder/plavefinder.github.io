@@ -153,9 +153,9 @@
   },
   {
    "start": 532,
-   "ko": "하민이 은호가 예전에 서운해했다고 전한다",
+   "ko": "하민이 예준의 팬이라고 했더니 은호가 서운해했다고 전한다",
    "ja": {
-    "summary": "ハミン、以前ウノが寂しがっていたと明かす",
+    "summary": "ハミンが、イェジュンのファンだと言ったらウノが寂しがっていたと話す",
     "keywords": [
      "寂しがっていた"
     ],
@@ -165,7 +165,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin recalls a time Eunho felt hurt",
+    "summary": "Hamin says Eunho got hurt when he kept calling himself Yejun’s fan",
     "keywords": [
      "hurt"
     ],
@@ -175,7 +175,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟說銀虎之前有點受傷",
+    "summary": "河玟說自己一直說是藝俊的粉絲，讓銀虎覺得有點受傷",
     "keywords": [
      "受傷"
     ],
@@ -377,6 +377,46 @@
    }
   },
   {
+   "start": 1181,
+   "ko": "하민을 달라는 채팅에 아들 못 준다는 답이 올라오자 예준이 정말 하민의 어머니인지 의심한다",
+   "ja": {
+    "summary": "「息子さんをください」というコメントに「息子はあげられない」と返事が来て、イェジュンが本当にハミンの母かと疑う",
+    "keywords": [
+     "お母さん",
+     "息子",
+     "コメント"
+    ],
+    "queries": [
+     "イェジュン お母さん",
+     "イェジュン 息子"
+    ]
+   },
+   "en": {
+    "summary": "A fan asks for Hamin’s hand, the chat replies “You can’t have my son,” and Yejun suspects it’s really his mom",
+    "keywords": [
+     "mom",
+     "son",
+     "chat"
+    ],
+    "queries": [
+     "Yejun mom",
+     "Yejun son"
+    ]
+   },
+   "tw": {
+    "summary": "有人留言求把河玟嫁給他，竟有人回「兒子不給」，藝俊懷疑真的是河玟媽媽",
+    "keywords": [
+     "媽媽",
+     "兒子",
+     "留言"
+    ],
+    "queries": [
+     "藝俊 媽媽",
+     "藝俊 兒子"
+    ]
+   }
+  },
+  {
    "start": 1250,
    "ko": "예준이 첫 번째와 두 번째 모두 발가락이 나왔다고 한다",
    "ja": {
@@ -454,6 +494,46 @@
    }
   },
   {
+   "start": 1390,
+   "ko": "예준이 먹고 싶은 걸 다 사 주겠다고 하자 하민이 녹화해 달라며 오마카세를 고른다",
+   "ja": {
+    "summary": "イェジュンが食べたいものを何でもおごると言うと、ハミンが録画してと言っておまかせを選ぶ",
+    "keywords": [
+     "おまかせ",
+     "おごり",
+     "録画"
+    ],
+    "queries": [
+     "イェジュン おまかせ",
+     "イェジュン おごり"
+    ]
+   },
+   "en": {
+    "summary": "Yejun offers to buy anything, so Hamin says “record this” and picks omakase",
+    "keywords": [
+     "omakase",
+     "treat",
+     "record"
+    ],
+    "queries": [
+     "Yejun omakase",
+     "Yejun treat"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說想吃什麼都請，河玟說請大家錄下來，選了無菜單料理",
+    "keywords": [
+     "無菜單料理",
+     "請客",
+     "錄影"
+    ],
+    "queries": [
+     "藝俊 無菜單料理",
+     "藝俊 請客"
+    ]
+   }
+  },
+  {
    "start": 1440,
    "ko": "하민이 예준이 초콜릿을 받으려고 직접 줄을 선 건지 되묻는다",
    "ja": {
@@ -494,39 +574,82 @@
    }
   },
   {
-   "start": 1677,
-   "ko": "하민이 자신은 오케이라는 걸 확실히 보여 주겠다고 한다",
+   "start": 1516,
+   "ko": "하민이 예준에게 노아를 닮아 간다며 자꾸 그러면 탈덕하겠다고 경고한다",
    "ja": {
-    "summary": "ハミン、自分はOKだとはっきり示すと宣言",
+    "summary": "ハミンがイェジュンに、ノアに似てきたからこのままだとファンをやめると警告する",
     "keywords": [
-     "OK",
-     "示す"
+     "ファン卒業",
+     "ノア",
+     "警告"
     ],
     "queries": [
-     "ハミン OK",
-     "ハミン 示す"
+     "ハミン ファン卒業",
+     "ハミン ノア"
     ]
    },
    "en": {
-    "summary": "Hamin promises to make it clear he’s OK",
+    "summary": "Hamin warns Yejun he’s turning into Noah and threatens to quit being his fan",
     "keywords": [
-     "make it clear",
-     "OK"
+     "quitting fandom",
+     "Noah",
+     "warning"
     ],
     "queries": [
-     "Hamin make it clear",
-     "Hamin OK"
+     "Hamin quitting fandom",
+     "Hamin Noah"
     ]
    },
    "tw": {
-    "summary": "河玟說會明確表示自己OK",
+    "summary": "河玟警告藝俊越來越像諾亞，再這樣就要脫粉",
     "keywords": [
-     "明確表示",
-     "OK"
+     "脫粉",
+     "諾亞",
+     "警告"
     ],
     "queries": [
-     "河玟 明確表示",
-     "河玟 OK"
+     "河玟 脫粉",
+     "河玟 諾亞"
+    ]
+   }
+  },
+  {
+   "start": 1677,
+   "ko": "예준이 자기 성대모사를 연습하는 하민에게 오케이는 멀리 던져야 한다고 가르친다",
+   "ja": {
+    "summary": "イェジュンが、自分の物まねを練習するハミンに「オッケー」は遠くに投げるように言えと教える",
+    "keywords": [
+     "オッケー",
+     "物まね",
+     "レッスン"
+    ],
+    "queries": [
+     "イェジュン オッケー",
+     "イェジュン 物まね"
+    ]
+   },
+   "en": {
+    "summary": "Yejun coaches Hamin on his own impression: you have to throw the “Okay!” far",
+    "keywords": [
+     "okay",
+     "impression",
+     "lesson"
+    ],
+    "queries": [
+     "Yejun okay",
+     "Yejun impression"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊教正在練習模仿他的河玟，「OK」要用力丟遠一點",
+    "keywords": [
+     "OK",
+     "模仿",
+     "教學"
+    ],
+    "queries": [
+     "藝俊 OK",
+     "藝俊 模仿"
     ]
    }
   },
@@ -564,6 +687,46 @@
     "queries": [
      "河玟 寫程式",
      "藝俊 寫程式"
+    ]
+   }
+  },
+  {
+   "start": 1838,
+   "ko": "하민이 공포 게임을 줄인 공겜이 뭔지 몰라 공식 게임이라는 말까지 나온다",
+   "ja": {
+    "summary": "ハミンがホラーゲームの略語「コンゲム」を知らず、公式ゲームという珍解釈まで出る",
+    "keywords": [
+     "略語",
+     "ホラーゲーム",
+     "勘違い"
+    ],
+    "queries": [
+     "ハミン 略語",
+     "ハミン ホラーゲーム"
+    ]
+   },
+   "en": {
+    "summary": "Hamin doesn’t know the slang for “horror game,” and someone guesses it means “official game”",
+    "keywords": [
+     "slang",
+     "horror game",
+     "mix-up"
+    ],
+    "queries": [
+     "Hamin slang",
+     "Hamin horror game"
+    ]
+   },
+   "tw": {
+    "summary": "河玟不知道「恐遊」是恐怖遊戲的縮寫，還冒出「官方遊戲」的解釋",
+    "keywords": [
+     "縮寫",
+     "恐怖遊戲",
+     "誤會"
+    ],
+    "queries": [
+     "河玟 縮寫",
+     "河玟 恐怖遊戲"
     ]
    }
   },
@@ -1431,6 +1594,46 @@
    }
   },
   {
+   "start": 5241,
+   "ko": "하민이 가위눌릴 때 짱구를 생각했더니 짱구가 보였다고 하자 예준이 핑킹가위 아니냐고 한다",
+   "ja": {
+    "summary": "金縛り（カウィ）中にしんちゃんを考えたら見えたと言うハミンに、イェジュンがピンキングばさみ（カウィ）ではと言う",
+    "keywords": [
+     "金縛り",
+     "しんちゃん",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ハミン 金縛り",
+     "ハミン しんちゃん"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he pictured Shin-chan during sleep paralysis and saw him; Yejun puns that it was pinking shears",
+    "keywords": [
+     "sleep paralysis",
+     "Shin-chan",
+     "pun"
+    ],
+    "queries": [
+     "Hamin sleep paralysis",
+     "Hamin Shin-chan"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說鬼壓床時想著小新就看到小新，藝俊用韓文諧音說那是花邊剪刀吧",
+    "keywords": [
+     "鬼壓床",
+     "小新",
+     "諧音"
+    ],
+    "queries": [
+     "河玟 鬼壓床",
+     "河玟 小新"
+    ]
+   }
+  },
+  {
    "start": 5294,
    "ko": "하민이 가위에 눌렸을 때 남녀 목소리가 뒤섞여 들린 경험을 전한다",
    "ja": {
@@ -1546,6 +1749,46 @@
     "queries": [
      "河玟 蠟筆小新",
      "河玟 畫得出來"
+    ]
+   }
+  },
+  {
+   "start": 5557,
+   "ko": "예준이 그림을 그리는 하민에게 귀여워서 마음을 뺏겼다고 하자 하민이 이케맨이라고 답한다",
+   "ja": {
+    "summary": "絵を描くハミンにイェジュンが可愛くて心を奪われたと言うと、ハミンがイケメンと返す",
+    "keywords": [
+     "イケメン",
+     "日本語",
+     "絵"
+    ],
+    "queries": [
+     "イェジュン イケメン",
+     "イェジュン 日本語"
+    ]
+   },
+   "en": {
+    "summary": "Yejun tells Hamin, mid-drawing, that his cuteness stole his heart, and Hamin calls him “ikemen”",
+    "keywords": [
+     "ikemen",
+     "Japanese",
+     "drawing"
+    ],
+    "queries": [
+     "Yejun ikemen",
+     "Yejun Japanese"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊對正在畫畫的河玟說被他可愛到偷走心，河玟回他是型男",
+    "keywords": [
+     "型男",
+     "日文",
+     "畫畫"
+    ],
+    "queries": [
+     "藝俊 型男",
+     "藝俊 日文"
     ]
    }
   },

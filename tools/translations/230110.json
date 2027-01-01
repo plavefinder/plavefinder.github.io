@@ -489,6 +489,46 @@
    }
   },
   {
+   "start": 1292,
+   "ko": "노아가 키 큰 하민은 올려다보고 밤비는 내려다본다며 시선을 흉내 낸다",
+   "ja": {
+    "summary": "ノアが背の高いハミンは見上げ、バンビは見下ろすと目線をまねする",
+    "keywords": [
+     "身長",
+     "ハミン",
+     "バンビ"
+    ],
+    "queries": [
+     "ノア 身長",
+     "ノア ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Noah acts out looking up at tall Hamin and down at Bamby",
+    "keywords": [
+     "height",
+     "Hamin",
+     "Bamby"
+    ],
+    "queries": [
+     "Noah height",
+     "Noah Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞模仿視線，說看高個子河玟要抬頭、看斑比要低頭",
+    "keywords": [
+     "身高",
+     "河玟",
+     "斑比"
+    ],
+    "queries": [
+     "諾亞 身高",
+     "諾亞 河玟"
+    ]
+   }
+  },
+  {
    "start": 1471,
    "ko": "노아가 물 흐르는 대로 떠내려가다가 마음에 안 들면 연어처럼 거슬러 올라간다고 한다",
    "ja": {
@@ -795,6 +835,46 @@
     "queries": [
      "諾亞 ENTJ",
      "諾亞 ENTJ MBTI"
+    ]
+   }
+  },
+  {
+   "start": 2267,
+   "ko": "노아가 ENFJ 별명이 인간 댕댕이라는 설명에 그게 바로 자기라고 한다",
+   "ja": {
+    "summary": "ENFJの別名が人間ワンコという説明に、ノアがまさに自分だと言う",
+    "keywords": [
+     "人間ワンコ",
+     "ENFJ",
+     "MBTI"
+    ],
+    "queries": [
+     "ノア 人間ワンコ",
+     "ノア ENFJ"
+    ]
+   },
+   "en": {
+    "summary": "Reading that ENFJs are called “human puppies,” Noah says that’s exactly him",
+    "keywords": [
+     "human puppy",
+     "ENFJ",
+     "MBTI"
+    ],
+    "queries": [
+     "Noah human puppy",
+     "Noah ENFJ"
+    ]
+   },
+   "tw": {
+    "summary": "看到ENFJ別名是「人間小狗」，諾亞說那就是自己",
+    "keywords": [
+     "人間小狗",
+     "ENFJ",
+     "MBTI"
+    ],
+    "queries": [
+     "諾亞 人間小狗",
+     "諾亞 ENFJ"
     ]
    }
   },

@@ -42,6 +42,46 @@
    }
   },
   {
+   "start": 186,
+   "ko": "밤비가 토끼해를 맞아 자기는 혼자뿐인 사슴띠라고 한다",
+   "ja": {
+    "summary": "うさぎ年を迎え、バンビが自分はたった一人の鹿年だと言う",
+    "keywords": [
+     "鹿年",
+     "うさぎ年",
+     "新年"
+    ],
+    "queries": [
+     "バンビ 鹿年",
+     "バンビ うさぎ年"
+    ]
+   },
+   "en": {
+    "summary": "For the Year of the Rabbit, Bamby claims he’s the only one born in the Year of the Deer",
+    "keywords": [
+     "Year of the Deer",
+     "Year of the Rabbit",
+     "New Year"
+    ],
+    "queries": [
+     "Bamby Year of the Deer",
+     "Bamby Year of the Rabbit"
+    ]
+   },
+   "tw": {
+    "summary": "迎接兔年，斑比說自己是獨一無二的鹿年生",
+    "keywords": [
+     "鹿年",
+     "兔年",
+     "新年"
+    ],
+    "queries": [
+     "斑比 鹿年",
+     "斑比 兔年"
+    ]
+   }
+  },
+  {
    "start": 273,
    "ko": "밤비가 오늘따라 잘생겨 보인다는 말에 세수를 열심히 했다고 한다",
    "ja": {
@@ -79,10 +119,10 @@
    }
   },
   {
-   "start": 356,
-   "ko": "밤비가 일출을 놓쳐도 해는 1월 1일에만 뜨는 게 아니라며 위로한다",
+   "start": 325,
+   "ko": "밤비가 해돋이를 보러 갔다가 오후 2시에 일어나 놓치고도 해는 매일 뜬다고 한다",
    "ja": {
-    "summary": "バンビ、初日の出を逃しても太陽は元日以外も昇ると慰める",
+    "summary": "初日の出を見に行ったバンビが午後2時に起きて見逃し、太陽は毎日昇ると言う",
     "keywords": [
      "初日の出",
      "新年"
@@ -93,7 +133,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby comforts fans who missed sunrise by saying the sun rises after January 1 too",
+    "summary": "Bamby went to see the New Year’s sunrise, woke up at 2 p.m., and says the sun rises every day anyway",
     "keywords": [
      "sunrise",
      "new year"
@@ -104,7 +144,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比安慰錯過元旦日出的人，太陽又不只1月1日才升起",
+    "summary": "斑比去看日出卻睡到下午兩點錯過，還說太陽每天都會升起",
     "keywords": [
      "日出",
      "新年"
@@ -569,9 +609,9 @@
   },
   {
    "start": 1876,
-   "ko": "밤비가 돈을 많이 벌면 스위스에서 여유롭게 기차를 타 보고 싶다고 한다",
+   "ko": "밤비가 스위스 기차 여행을 꿈꾸다가 삼각김밥이 9500원이라는 말에 다음에 가겠다고 한다",
    "ja": {
-    "summary": "バンビ、お金を稼いだらスイスでのんびり鉄道旅行が夢",
+    "summary": "スイスの鉄道旅行を夢見ていたバンビが、おにぎりが9500ウォンと聞いて今度にすると言う",
     "keywords": [
      "スイス",
      "電車",
@@ -584,7 +624,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby wants a leisurely Swiss train ride once he earns enough",
+    "summary": "Bamby dreams of a Swiss train trip until he hears a rice ball costs 9,500 won and says maybe later",
     "keywords": [
      "Switzerland",
      "train"
@@ -595,7 +635,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比想賺大錢後去瑞士悠閒搭火車",
+    "summary": "斑比夢想瑞士火車之旅，一聽三角飯糰要9500韓元就說下次再去",
     "keywords": [
      "瑞士",
      "火車"
@@ -680,6 +720,46 @@
     "queries": [
      "斑比 西裝",
      "斑比 舞台服"
+    ]
+   }
+  },
+  {
+   "start": 2105,
+   "ko": "밤비가 방송하는 놀이공원이 자기 것이라며 돈이 많다고 놀러 오라고 한다",
+   "ja": {
+    "summary": "バンビが配信中の遊園地は自分のものだと言い、お金持ちだから遊びに来てと誘う",
+    "keywords": [
+     "遊園地",
+     "オーナー",
+     "お金持ち"
+    ],
+    "queries": [
+     "バンビ 遊園地",
+     "バンビ オーナー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby claims he owns the amusement park behind him, brags he’s rich, and invites fans over",
+    "keywords": [
+     "amusement park",
+     "owner",
+     "rich"
+    ],
+    "queries": [
+     "Bamby amusement park",
+     "Bamby owner"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說直播裡的遊樂園是他的，炫耀自己很有錢，邀大家來玩",
+    "keywords": [
+     "遊樂園",
+     "主人",
+     "有錢"
+    ],
+    "queries": [
+     "斑比 遊樂園",
+     "斑比 主人"
     ]
    }
   },
@@ -879,9 +959,9 @@
   },
   {
    "start": 2829,
-   "ko": "밤비가 백현의 ‘밤비’와 애국가가 신청곡 후보로 나온다",
+   "ko": "밤비가 부를 노래를 추천받다가 키를 높여 응급실을 부르기로 한다",
    "ja": {
-    "summary": "バンビ、リクエスト候補にベクヒョンのBambiと韓国国歌",
+    "summary": "歌う曲をおすすめしてもらっていたバンビが、キーを上げて「救急室」を歌うことにする",
     "keywords": [
      "ベクヒョン",
      "Bambi",
@@ -894,7 +974,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby requests include Baekhyun’s Bambi and the Korean national anthem",
+    "summary": "Bamby takes song suggestions and decides to sing Emergency Room in a higher key",
     "keywords": [
      "Baekhyun",
      "Bambi",
@@ -907,7 +987,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比收到伯賢〈Bambi〉和韓國國歌等點歌",
+    "summary": "斑比請大家推薦歌曲，決定升Key唱〈急診室〉",
     "keywords": [
      "伯賢",
      "Bambi",
