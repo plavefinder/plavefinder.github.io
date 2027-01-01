@@ -1,6 +1,6 @@
 """PLAVE Live Finder 자동 업데이트 (GitHub Actions에서 매일 실행)
 
-- 교정본(final)이고 방송이 끝난 지 WAIT_DAYS일이 지난 새 방송을 추가한다.
+- 교정본(final)이고 방송이 끝난 지 WAIT_DAYS일이 지난 새 방송을 추가한다. 장면 설명(tools/episodes)을 먼저 올린 방송은 교정본이면 바로 추가한다.
 - 이미 넣은 방송도 LiveCap에서 자막이 바뀌면 다시 받는다.
 - 페이지는 data/manifest.json만 먼저 받고, 자막은 검색할 때 받는다. 바뀌지 않은 파일은 다시 받지 않는다.
 - 중간에 문제가 생기면 파일을 바꾸지 않고 멈춘다.
@@ -8,7 +8,7 @@
 import collections, datetime, hashlib, json, math, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
-WAIT_DAYS = int(os.environ.get('WAIT_DAYS', 7))
+WAIT_DAYS = 3               # 방송이 끝나고 며칠 뒤에 넣을지. 여기서만 바꾼다(update.yml의 WAIT_DAYS는 쓰지 않는다)
 MAX_REFRESH = 30            # 한 번에 다시 받을 기존 방송 수
 FILE_LIMIT = 1_200_000      # 자막 파일 하나의 크기. 작을수록 방문자가 다시 받는 양이 줄어든다
 API = 'https://livecap-relay-prod.development-c6b.workers.dev'
@@ -488,10 +488,11 @@ def main():
     now, live, changed = time.time() * 1000, {i['stream']: i for i in items}, set()
     by_yt = {v['yt']: v['id'] for vs in files.values() for v in vs}
 
+    told = {read(f).get('videoId') for f in (TOOLS / 'episodes').glob('*.json')}      # 장면 설명을 미리 올린 방송은 기다리지 않는다
     fresh, refresh = [], []
     for i in items:
         old = i['stream'] if i['stream'] in where else by_yt.get(i['yt_video_id'])
-        done = i['stage'] == 'final' and i.get('ended_at_ms') and now - i['ended_at_ms'] >= WAIT_DAYS * 864e5
+        done = i['stage'] == 'final' and i.get('ended_at_ms') and (now - i['ended_at_ms'] >= WAIT_DAYS * 864e5 or i['yt_video_id'] in told)
         if old is None:
             if done:
                 fresh.append(i)
