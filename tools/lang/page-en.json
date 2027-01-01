@@ -2,6 +2,10 @@
  "설명": "영어 화면 문구. text는 [index.html의 한국어, 번역], page는 검색에 쓰는 말",
  "text": [
   [
+   "'자막 더 보기'",
+   "'Show more subtitles'"
+  ],
+  [
    "{ say: '플레이브(PLAVE)는 예준, 노아, 밤비, 은호, 하민으로 이루어진 5인조 한국 K-POP 버추얼 아이돌 그룹입니다.', site: 'PLAVE 공식 사이트' }",
    "{ say: 'PLAVE is a five-member virtual K-pop idol group from South Korea, consisting of Yejun, Noah, Bamby, Eunho and Hamin.', site: 'PLAVE Official Website' }"
   ],

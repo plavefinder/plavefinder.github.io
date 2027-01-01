@@ -591,9 +591,14 @@ async function showGot() {
 }
 const dots = d => d.replaceAll('-', '.');
 // 저장한 장면·장면 모음에서 대화를 펼쳤을 때: 자막을 채우고, 다른 언어 페이지면 맨 위에 한국어 원문을 켜는 버튼을 둔다
-function fillLines(box, v, from, to) {
-  const text = body1(v), rows = [];
-  for (let n = 0; n < v.t.length; n++) if (v.t[n] >= from && v.t[n] <= to) { const d = marked(text[n], []); box.append(...line(v, n, d)); rows.push([n, d]); }
+// 재생 버튼의 시간 5초 전부터 핵심 대사 35초 뒤까지. 긴 장면은 1분쯤만 보이고 나머지는 버튼을 누르면 펼쳐진다
+function fillLines(box, v, t, c) {
+  const text = body1(v), rows = [], to = c + 35, cut = to > t + 90 ? t + 60 : to, rest = [];
+  for (let n = 0; n < v.t.length; n++) if (v.t[n] >= t - 5 && v.t[n] <= to) { const d = marked(text[n], []), l = line(v, n, d); box.append(...l); rows.push([n, d]); if (v.t[n] > cut) rest.push(...l); }
+  if (rest.length) {
+    const b = el('button', 'kob', '顯示更多字幕'), d = el('dd', 'kod more1'); b.type = 'button'; rest.forEach(x => x.hidden = true);
+    b.onclick = () => { rest.forEach(x => x.hidden = false); d.remove(); }; d.append(b); box.append(d);
+  }
   if (!JA || !rows.length) return;
   const b = el('button', 'kob', P.inKo), end = el('dd', 'kod'); let on = false, put = false; b.type = 'button';
   b.onclick = async () => {
@@ -616,7 +621,7 @@ function shelf(h) {              // 첫 화면의 저장한 장면: 최근 3개�
         const v = V.find(v => v.id === x.id); if (!v) { tip.textContent = '找不到台詞'; return; }
         if (JA ? !v.B[L] : v.x == null) { tip.textContent = '載入中…'; try { await (JA ? loadB(v, L) : loadWhole(v)); } catch { tip.textContent = '載入失敗，請再點一次'; return; } }
         const c = Number.isFinite(x.c) ? x.c : x.t + 10;
-        if (!lines.childNodes.length) fillLines(lines, v, c - 15, c + 35);
+        if (!lines.childNodes.length) fillLines(lines, v, x.t, c);
         acts.hidden = lines.hidden = !lines.hidden; tip.textContent = lines.hidden ? '展開' : '收起'; see.title = lines.hidden ? '看台詞' : '收起台詞'; see.setAttribute('aria-expanded', String(!lines.hidden));
       };
       day.append(tip); see.append(day, el('b', '', x.s)); p.append(see); d.append(out('play', '▶ ' + hms(x.t), link(x, x.t)), p, k, acts, lines); return d;
@@ -734,7 +739,7 @@ function cell([[vi, t, c, , s]]) {
   const v = V[vi], a = el('article', 'cell'), f = el('div', 'foot'), say = el('button', 'say', CAT.say), lines = el('dl', 'lines'); say.type = 'button'; lines.hidden = true; say.setAttribute('aria-expanded', 'false');
   say.onclick = async () => {      // 누른 장면이 든 자막 파일 하나만 받는다
     if (JA ? !v.B[L] : v.x == null) { say.textContent = CAT.wait; try { await (JA ? loadB(v, L) : loadWhole(v)); } catch { say.textContent = CAT.fail; return; } }
-    if (!lines.childNodes.length) fillLines(lines, v, c - 15, c + 35);
+    if (!lines.childNodes.length) fillLines(lines, v, t, c);
     lines.hidden = !lines.hidden; say.textContent = lines.hidden ? CAT.say : CAT.shut; say.setAttribute('aria-expanded', String(!lines.hidden));
   };
   f.append(el('small', '', dots(v.date)), say, out('play', '▶ ' + hms(t), link(v, t))); a.append(star(v, t, s, c), chain(v, t, c, s), el('p', '', s), f, lines); return a;
