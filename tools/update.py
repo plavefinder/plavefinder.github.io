@@ -339,6 +339,17 @@ def more(out, book, lang):
     return m
 
 
+PARTS = 47    # 공유 링크로 연 장면의 설명을 나눠 담는 파일 수(index.html의 PARTS와 같아야 한다)
+
+
+def shared(V, ep):
+    """공유 링크용 장면 설명 {방송: [[시작, 끝, 설명]]}. 방송 날짜로 나눈다"""
+    out = {n: {} for n in range(PARTS)}
+    for v in V:
+        out[int(v['date'].replace('-', '')) % PARTS][v['id']] = [[e[0], e[1], e[3]] for e in ep.get(v['id'], [])]
+    return {f'cat-s{n}.json': dump(x) for n, x in out.items()}
+
+
 def cats(V, ep):
     """첫 화면의 장면 모음(tools/cats.json). 에피소드 키워드로 자동으로 나눈다. 앞에 picks, 나머지는 방송 순서"""
     p, out = TOOLS / 'cats.json', {}
@@ -437,6 +448,7 @@ def publish(files, state, model=None):
     out['episodes.json'] = dump(ep)
     groups, extra = cats(V, ep)
     out.update(extra)
+    out.update(shared(V, ep))
     mark = lambda n: hashlib.sha1(out[n].encode()).hexdigest()[:10]
     tips = TOOLS / 'tips.txt'            # 첫 화면 추천어. 한 줄에 하나씩
     tips = [w.strip() for w in tips.read_text('utf-8-sig').splitlines() if w.strip()] if tips.exists() else []

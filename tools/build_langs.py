@@ -137,6 +137,7 @@ def build(lang, folder, name, ko, state, files):
         out[n] = u.lines(rows)
     ep, count = episodes(V, lang)
     out['episodes.json'] = u.dump(ep)
+    out.update(u.shared(V, ep))
     groups, order = [], [v['id'] for v in V]
     text = {i: {r[0]: r[3] for r in rows} for i, rows in ep.items()}
     names = {c['key']: c['name'] for c in u.read(u.TOOLS / 'cats.json')['cats']} if (u.TOOLS / 'cats.json').exists() else {}
