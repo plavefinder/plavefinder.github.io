@@ -1416,9 +1416,9 @@
   },
   {
    "start": 3194,
-   "ko": "노아가 29일이라 9 빼기 2 해서 5등한테 주자고 했다가 7인 걸 깨닫고 마법 세계는 계산법이 다르다고 둘러댄다",
+   "ko": "노아가 29일이라 2등에게 주자고 했다가 9에서 2를 빼면 7이라는 걸 깨닫고 마법 세계는 계산법이 다르다고 둘러댄다",
    "ja": {
-    "summary": "29日だからとノアが9引く2で5位にあげようと言うが、7だと気づき魔法界は計算が違うとごまかす",
+    "summary": "29日だから2位にあげようとしたノアが、9引く2は7だと気づき、魔法界は計算が違うとごまかす",
     "keywords": [
      "計算",
      "マッテョンズ",
@@ -1433,7 +1433,7 @@
     ]
    },
    "en": {
-    "summary": "On the 29th, Noah does 9 minus 2 and picks 5th place, then realizes it’s 7 and blames magic-world math",
+    "summary": "It’s the 29th, so Noah gives the prize to 2nd place, then realizes 9 minus 2 is 7 and blames magic-world math",
     "keywords": [
      "math",
      "hyung line",
@@ -1447,7 +1447,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞說29日就用9減2選第5名，發現是7後辯稱魔法世界算法不同",
+    "summary": "諾亞說29日就送給第2名，發現9減2是7後辯稱魔法世界算法不同",
     "keywords": [
      "算術",
      "大哥line",

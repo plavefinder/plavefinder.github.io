@@ -289,7 +289,7 @@
     ]
    },
    "en": {
-    "summary": "Noah uses Chinese characters to explain to Eunho how singer Kim Jang-hoon got a funny nickname",
+    "summary": "Noah uses Chinese characters to explain to Eunho how singer Kim Jang-hoon got the nickname “Suptunhun”",
     "keywords": [
      "Kim Jang-hoon",
      "Chinese characters",
@@ -301,7 +301,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞用漢字向銀虎解釋歌手金長勳的搞笑綽號是怎麼來的",
+    "summary": "諾亞用漢字向銀虎解釋歌手金長勳為什麼有「Suptunhun」這個搞笑綽號",
     "keywords": [
      "金長勳",
      "漢字",
@@ -314,7 +314,7 @@
    }
   },
   {
-   "start": 875,
+   "start": 883,
    "ko": "노아와 은호가 이름 도은호에서 은을 영어로 바꿔 실버호라고 부른다",
    "ja": {
     "summary": "ノアとウノ、ド・ウノの「ウン（銀）」を英語のシルバーに替えて「シルバーホ」と命名",

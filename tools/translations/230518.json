@@ -913,9 +913,9 @@
   },
   {
    "start": 2101,
-   "ko": "팬카페에 커버곡이 없는 멤버는 밤비뿐이라며 은호가 녹음하자고 하는데 늘 한번 하자고만 한다며 K약속이라고 놀린다",
+   "ko": "팬카페에 커버곡이 없는 멤버는 밤비뿐이라며 은호가 녹음을 제안하고, 밤비가 늘 한번 하자고만 한다고 놀리자 예준이 K약속이라고 한다",
    "ja": {
-    "summary": "ファンカフェにカバー曲がないのはバンビだけだとウノが録音に誘い、いつも「今度やろう」ばかりの「K約束」だとからかわれる",
+    "summary": "ファンカフェにカバー曲がないのはバンビだけだとウノが録音に誘い、いつも「今度やろう」ばかりだとからかうと、イェジュンが「K約束」だと言う",
     "keywords": [
      "カバー曲",
      "K約束"
@@ -926,7 +926,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby’s the only one without a cover on the fan cafe, and his endless “let’s do it sometime” gets teased as a classic “K-promise”",
+    "summary": "Bamby’s the only one without a fan cafe cover, so Eunho offers to record with him, teasing that it’s always “let’s do it sometime.” A classic “K-promise,” says Yejun",
     "keywords": [
      "cover song",
      "K-promise"
@@ -937,7 +937,7 @@
     ]
    },
    "tw": {
-    "summary": "粉絲咖啡館裡只有斑比沒有翻唱曲，銀虎邀他錄音，卻笑他老說「改天再錄」是韓式客套",
+    "summary": "粉絲咖啡館裡只有斑比沒有翻唱曲，銀虎邀他錄音，又笑他老說「改天再錄」，藝俊說這是韓式客套的「K約定」",
     "keywords": [
      "翻唱曲",
      "韓式客套"
@@ -2188,7 +2188,7 @@
     ]
    },
    "en": {
-    "summary": "On their second try at “Mario Party” river rafting, Yejun, Bamby, and Eunho finally make it to the end and celebrate",
+    "summary": "Trying the “Mario Party” river rafting challenge again, Yejun, Bamby, and Eunho finally make it to the end and celebrate",
     "keywords": [
      "Mario Party",
      "success"

@@ -80,9 +80,9 @@
   },
   {
    "start": 336,
-   "ko": "예준인 척 노아의 전화번호를 알려 달라는 댓글을 읽은 밤비와 하민이 정말 속을 뻔했다고 한다",
+   "ko": "밤비가 예준인 척 노아의 전화번호를 알려 달라는 댓글을 읽자 하민이 정말 속을 뻔했다고 한다",
    "ja": {
-    "summary": "イェジュンのふりをしてノアの電話番号を聞くコメントを読んだバンビとハミンが、本当にだまされるところだったと言う",
+    "summary": "バンビがイェジュンになりすましてノアの電話番号を聞くコメントを読むと、ハミンが本当にだまされるところだったと言う",
     "keywords": [
      "電話番号",
      "なりすまし",
@@ -94,7 +94,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin read a comment posing as Yejun and asking for Noah’s number, and say they almost fell for it",
+    "summary": "Bamby reads a comment impersonating Yejun and asking for Noah’s number, and Hamin says he almost fell for it",
     "keywords": [
      "phone number",
      "impersonation",
@@ -106,7 +106,7 @@
     ]
    },
    "tw": {
-    "summary": "有留言假裝藝俊來要諾亞的電話號碼，斑比和河玟說差點就上當了",
+    "summary": "斑比念出一則假裝藝俊來要諾亞電話號碼的留言，河玟說自己差點就上當了",
     "keywords": [
      "電話號碼",
      "冒充身分",
@@ -1037,7 +1037,7 @@
     ]
    },
    "en": {
-    "summary": "Seeing Yejun’s fancam, Eunho calls him a textbook handsome man and concedes, “So this is fourth place in dancing”",
+    "summary": "Seeing Yejun’s fancam, Eunho calls him a textbook handsome man and concedes, “So this is fourth place in dancing. No wonder he’s confident”",
     "keywords": [
      "Yejun",
      "fourth in dancing"
@@ -1638,7 +1638,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin plays both roles in a Jang Chen scene from “The Outlaws,” knocking 10 million won off a debt in exchange for a hand",
+    "summary": "Hamin plays both roles in a Jang Chen scene from “The Outlaws,” knocking 10 million won off a debt as the price of a man’s hand",
     "keywords": [
      "The Outlaws",
      "two roles"
@@ -1649,7 +1649,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟一人分飾兩角演出《犯罪都市》張謙的橋段，說一隻手可以抵一千萬韓元的債",
+    "summary": "河玟一人分飾兩角演出《犯罪都市》張謙的橋段，說按手腕的價值從債務中扣掉一千萬韓元",
     "keywords": [
      "犯罪都市",
      "一人分飾兩角"

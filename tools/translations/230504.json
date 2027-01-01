@@ -649,7 +649,7 @@
    "start": 1499,
    "ko": "은호가 해장에는 바지락칼국수라고 하자 예준이 또지락이냐고 말장난해 은호와 하민이 욕인 줄 알고 놀란다",
    "ja": {
-    "summary": "ウノが二日酔いにはアサリカルグクスだと言うと、イェジュンが「またジラク？」と駄洒落を言い、悪口かと2人が驚く",
+    "summary": "ウノが二日酔いにはアサリカルグクスだと言うと、イェジュンが「またジラク？」と駄洒落を言い、ウノとハミンが悪口かと思って驚く",
     "keywords": [
      "アサリカルグクス",
      "ダジャレ"
@@ -660,7 +660,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho touts clam noodles for hangovers, and Yejun’s pun “tto-jirak?” sounds so much like swearing that the others gasp",
+    "summary": "Eunho touts clam noodles for hangovers, and Yejun’s pun “tto-jirak?” sounds so much like swearing that Eunho and Hamin gasp",
     "keywords": [
      "clam noodles",
      "pun"
@@ -671,7 +671,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說解酒就要吃蛤蜊刀切麵，藝俊玩諧音「又jirak」，聽起來像髒話，嚇壞另外兩人",
+    "summary": "銀虎說解酒就要吃蛤蜊刀切麵，藝俊玩諧音「又jirak」，銀虎和河玟還以為他在說髒話，嚇了一跳",
     "keywords": [
      "蛤蜊刀切麵",
      "諧音"
@@ -1520,7 +1520,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊用翹屁股的「基本功」連續打出全倒，銀虎和河玟直呼太奇怪了",
+    "summary": "藝俊用翹屁股的「基本功」連續打出兩次全倒，銀虎和河玟直呼太奇怪了",
     "keywords": [
      "連續全倒",
      "屁股"

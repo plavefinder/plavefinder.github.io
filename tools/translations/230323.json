@@ -630,9 +630,9 @@
   },
   {
    "start": 1655,
-   "ko": "노아와 통화가 끝나자 은호가 이제 방송 안 보겠죠라고 확인하고는 예라인을 좋아한다고 말을 바꾼다",
+   "ko": "노아와 통화가 끝나자 은호가 예라인을 좋아한다고 말을 바꾸고, 노아가 이제 방송을 안 보는지 확인한다",
    "ja": {
-    "summary": "ノアとの電話が終わると、ウノがもう配信は見てないですよねと確かめてから、イェラインが好きだと言い換える",
+    "summary": "ノアとの電話が終わると、ウノがイェラインが好きだと言い換え、ノアはもう配信を見ていないかと確認する",
     "keywords": [
      "イェライン",
      "ノライン"
@@ -643,7 +643,7 @@
     ]
    },
    "en": {
-    "summary": "Once Noah hangs up, Eunho checks that he’s no longer watching, then switches back to loving the Ye line",
+    "summary": "Once Noah hangs up, Eunho switches back to loving the Ye line, then checks that Noah’s no longer watching",
     "keywords": [
      "Ye line",
      "No line"
@@ -654,7 +654,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞一掛電話，銀虎先確認他應該沒在看直播了，就改口說喜歡藝line",
+    "summary": "和諾亞通完電話後，銀虎改口說喜歡藝line，再確認諾亞是不是已經沒在看直播",
     "keywords": [
      "藝line",
      "諾line"

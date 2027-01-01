@@ -887,9 +887,9 @@
   },
   {
    "start": 2155,
-   "ko": "토론에서 여자 친구 입장이 된 하민이 술 한번 마시려고 운동까지 따라갔는데 나는 2순위라며 이런 헬창 남친과는 만나면 안 된다고 한다",
+   "ko": "토론에서 여자 친구 입장이 된 하민이 술 한번 마시려고 운동까지 따라갔는데 남친의 1순위는 헬스라며 이런 남친과는 만나면 안 된다고 한다",
    "ja": {
-    "summary": "討論で彼女側に立ったハミンが、お酒のためにジムまで付き合ったのに自分は2番目だと、そんな彼氏とは別れるべきだと言う",
+    "summary": "討論で彼女側に立ったハミンが、一緒にお酒を飲むためジムまで付き合ったのに彼氏は筋トレが最優先だと、そんな彼氏とは付き合うべきではないと言う",
     "keywords": [
      "討論バトル",
      "ジム通いの彼氏"
@@ -900,7 +900,7 @@
     ]
    },
    "en": {
-    "summary": "Arguing the girlfriend’s side, Hamin says she even joined the workout just to get a drink, still comes second, and should leave him",
+    "summary": "Arguing the girlfriend’s side, Hamin says she even joined the workout just to get a drink, yet the gym is still his No. 1, so don’t date him",
     "keywords": [
      "debate battle",
      "gym boyfriend"
@@ -911,7 +911,7 @@
     ]
    },
    "tw": {
-    "summary": "辯論中站在女友立場的河玟說，為了喝杯酒還陪去健身，自己卻永遠排第二，這種男友不能交",
+    "summary": "辯論中站在女友立場的河玟說，為了喝杯酒還陪去健身，男友的第一順位卻是健身，這種男友不能交",
     "keywords": [
      "辯論對決",
      "健身男友"
@@ -937,7 +937,7 @@
     ]
    },
    "en": {
-    "summary": "Defending the gym boyfriend, Noah plays both halves of a couple’s chat about shoulder day to prove the banter works",
+    "summary": "Defending the gym boyfriend, Noah plays both halves of a couple’s chat, joking that shoulder day felt ripping good and ripped his muscles too, to prove the banter works",
     "keywords": [
      "debate battle",
      "playing both parts"
@@ -948,7 +948,7 @@
     ]
    },
    "tw": {
-    "summary": "替健身男友辯護的諾亞一人分飾兩角，演出「今天練肩如何」的對話，主張這樣也能聊得來",
+    "summary": "替健身男友辯護的諾亞一人分飾兩角，演出練肩後心情爽翻、肌肉也練到撕裂的對話，主張這樣也能聊得來",
     "keywords": [
      "辯論對決",
      "一人分飾兩角"

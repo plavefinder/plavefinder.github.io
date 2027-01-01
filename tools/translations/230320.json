@@ -1762,9 +1762,9 @@
   },
   {
    "start": 3660,
-   "ko": "휴대폰은 안 쓴다며 삐삐를 치라고 하는 밤비에게 멤버들이 봉르신이라는 별명을 붙인다",
+   "ko": "휴대폰은 안 쓰고 다마고치가 있으니 삐삐처럼 치면 된다는 밤비를 노아가 봉르신이라고 부른다",
    "ja": {
-    "summary": "スマホは使わないからポケベルを鳴らしてと言うバンビに、「ボンルシン（ボング＋お年寄り）」というあだ名がつく",
+    "summary": "スマホは使わない、たまごっちがあるからポケベルみたいに鳴らせばいいと言うバンビを、ノアが「ボンルシン（ボング＋お年寄り）」と呼ぶ",
     "keywords": [
      "ボンルシン",
      "ポケベル"
@@ -1775,7 +1775,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby claims he has no phone and to just page him, earning the nickname “Bongreushin” (Bonggu + elder)",
+    "summary": "Bamby says he doesn’t use a phone. He has a Tamagotchi, so just page him. Noah dubs him “Bongreushin” (Bonggu + elder)",
     "keywords": [
      "Bongreushin",
      "pager"
@@ -1786,7 +1786,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比說自己不用手機，要找他就打呼叫器，因此得到「Bongreushin」（Bonggu+長輩）的綽號",
+    "summary": "斑比說自己不用手機，有塔麻可吉，像呼叫器一樣打來就好，諾亞便叫他「Bongreushin」（Bonggu+長輩）",
     "keywords": [
      "Bongreushin",
      "呼叫器"

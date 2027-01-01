@@ -920,7 +920,7 @@
    "start": 2431,
    "ko": "예준과 밤비가 노아의 광배근이 가오리나 날다람쥐 같다고 하자 노아가 하체도 보디빌더급이라고 말해 달라고 연락한다",
    "ja": {
-    "summary": "ノアの広背筋がエイやモモンガみたいだと言うと、ノアから下半身もボディビルダー級だと言ってと連絡が来る",
+    "summary": "イェジュンとバンビがノアの広背筋はエイやモモンガみたいだと言うと、ノアから下半身もボディビルダー級だと言ってと連絡が来る",
     "keywords": [
      "広背筋",
      "エイ"
@@ -1661,38 +1661,38 @@
   },
   {
    "start": 4556,
-   "ko": "노아가 하민은 갑자기 공중분해되는 마법이 있어서 자기도 잡기 힘들다며 막내 온탑을 인정한다",
+   "ko": "전화한 은호가 하민은 갑자기 공중분해되는 마법이 있어서 자기도 잡기 힘들다며 막내 온탑을 인정한다",
    "ja": {
-    "summary": "ノアが、ハミンは急に空中分解して消える魔法があるから自分でも押さえられないと、末っ子が一番強いと認める",
+    "summary": "電話してきたウノが、ハミンには突然消える魔法があるから自分でも捕まえにくいと、末っ子が一番強いことを認める",
     "keywords": [
      "末っ子最強",
      "魔法"
     ],
     "queries": [
-     "ノア 末っ子最強",
-     "ノア 魔法"
+     "ウノ 末っ子最強",
+     "ウノ 魔法"
     ]
    },
    "en": {
-    "summary": "Noah admits the youngest is on top, since Hamin’s vanish-into-thin-air magic makes him hard to rein in",
+    "summary": "Calling in, Eunho admits the youngest is on top, saying Hamin’s vanish-into-thin-air magic makes him hard to rein in even for him",
     "keywords": [
      "youngest on top",
      "magic"
     ],
     "queries": [
-     "Noah youngest on top",
-     "Noah magic"
+     "Eunho youngest on top",
+     "Eunho magic"
     ]
    },
    "tw": {
-    "summary": "諾亞承認老么最強，說河玟有突然在空中分解消失的魔法，連他也管不住",
+    "summary": "打電話來的銀虎承認老么最強，說河玟有突然消失的魔法，連他也很難管得住",
     "keywords": [
      "老么最強",
      "魔法"
     ],
     "queries": [
-     "諾亞 老么最強",
-     "諾亞 魔法"
+     "銀虎 老么最強",
+     "銀虎 魔法"
     ]
    }
   },

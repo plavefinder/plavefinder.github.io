@@ -267,9 +267,9 @@
   },
   {
    "start": 1098,
-   "ko": "크아 대결 중 쌈뚝스가 갑자기 사라지자 예준과 노아가 현질하러 간 거 아니냐며 현질은 오버라고 한다",
+   "ko": "크아 대결 중 현질은 오버라고 이야기하던 예준과 노아가 쌈뚝스가 갑자기 사라지자 현질하러 간 거 아니냐고 의심한다",
    "ja": {
-    "summary": "「クレイジーアーケード」対決中にサムトゥクスが急に消え、イェジュンとノアが課金しに行ったのでは、課金はやりすぎだと言う",
+    "summary": "『クレイジーアーケード』対決中、課金はやりすぎだと話していたイェジュンとノアが、サムトゥクスが急に消えると課金しに行ったのではと疑う",
     "keywords": [
      "課金",
      "クレイジーアーケード"
@@ -280,7 +280,7 @@
     ]
    },
    "en": {
-    "summary": "Ssamttuks vanishes mid–“Crazy Arcade” match, and Yejun and Noah suspect a trip to the cash shop, calling that going too far",
+    "summary": "Yejun and Noah agree that paying for “Crazy Arcade” items goes too far. Then Ssamttuks vanishes, and they suspect a trip to the cash shop",
     "keywords": [
      "cash items",
      "Crazy Arcade"
@@ -291,7 +291,7 @@
     ]
    },
    "tw": {
-    "summary": "《爆爆王》對戰中Ssamttuks突然消失，藝俊和諾亞懷疑他去課金，直說課金太誇張",
+    "summary": "《爆爆王》對戰中，藝俊和諾亞原本在說課金太誇張，Ssamttuks突然消失後，兩人懷疑他是不是跑去課金了",
     "keywords": [
      "課金",
      "爆爆王"

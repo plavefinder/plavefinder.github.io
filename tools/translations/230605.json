@@ -117,7 +117,7 @@
    "start": 279,
    "ko": "저메추를 본 밤비가 저녁 메뉴 추가로 읽었다가 추천이라는 예준의 말을 듣고 삼겹살과 불닭볶음면을 추천한다",
    "ja": {
-    "summary": "「夕食メニューおすすめ」の略語を見たバンビが「メニュー追加」だと思い込み、訂正されてサムギョプサルとプルダック炒め麺を薦める",
+    "summary": "「夕食メニューおすすめ」の略語を見たバンビが「メニュー追加」だと思い込み、イェジュンに訂正されてサムギョプサルとプルダック炒め麺を薦める",
     "keywords": [
      "夕食メニュー",
      "略語"
@@ -128,7 +128,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby reads the abbreviation for “recommend a dinner menu” as “add to dinner,” then recommends pork belly with Buldak noodles",
+    "summary": "Bamby reads the abbreviation for “recommend a dinner menu” as “add to dinner”; Yejun corrects him, and Bamby recommends pork belly with Buldak noodles",
     "keywords": [
      "dinner menu",
      "abbreviation"
@@ -139,7 +139,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比把「推薦晚餐菜單」的縮寫看成「加點晚餐」，被糾正後推薦五花肉配火辣雞肉炒麵",
+    "summary": "斑比把「推薦晚餐菜單」的縮寫看成「加點晚餐」，經藝俊糾正後推薦五花肉配火辣雞肉炒麵",
     "keywords": [
      "晚餐菜單",
      "縮寫"
@@ -319,7 +319,7 @@
     ]
    },
    "en": {
-    "summary": "Asked if he prefers coins to the fans’ love, Bamby says metal is too much to accept, so a modest token in paper money will do",
+    "summary": "When Yejun asks if he prefers coins to the fans’ love, Bamby says metal is too much to accept, so a token of appreciation in paper money will do",
     "keywords": [
      "coins",
      "paper money"
@@ -1434,7 +1434,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby marvels that on Earth food comes when you call, and they conclude owls and eagles must be dropping it off",
+    "summary": "Bamby marvels that on Earth food comes when you call. Who delivers it? Yejun guesses owls or eagles must be dropping it off",
     "keywords": [
      "Earth",
      "food delivery"
