@@ -43,42 +43,113 @@
    }
   },
   {
-   "start": 267,
-   "ko": "예준과 노아가 인기 급상승 동영상에 올랐다는 사실이 실감 나지 않는다고 한다",
+   "start": 190,
+   "ko": "노아 등에는 가오리가 있고 예준 등에는 도다리가 있다는 말에 노아가 바다 생명체인데 왜 가오리를 못 만드냐고 하자 예준이 이번 생엔 안 된다고 한다",
    "ja": {
-    "summary": "イェジュンとノア、急上昇動画に入ったことが実感できないと言う",
+    "summary": "ノアの背中にはエイ、イェジュンの背中にはカレイがいると言われ、海の生き物なのになぜエイを作れないのかと聞かれたイェジュンが今世では無理だと言う",
     "keywords": [
-     "急上昇動画",
-     "実感できない",
-     "配信の反響"
+     "背筋",
+     "エイ"
     ],
     "queries": [
-     "イェジュン 急上昇動画 実感できない",
-     "イェジュン 急上昇動画 配信の反響"
+     "ノア 背筋",
+     "ノア エイ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah say reaching trending videos still feels unreal",
+    "summary": "Noah’s back is a stingray, Yejun’s a mere flounder. A sea creature should manage a stingray, says Noah, but Yejun says not in this lifetime",
     "keywords": [
-     "trending videos",
-     "feels unreal",
-     "stream reception"
+     "back muscles",
+     "stingray"
     ],
     "queries": [
-     "Yejun trending videos feels unreal",
-     "Yejun trending videos stream reception"
+     "Noah back muscles",
+     "Noah stingray"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞說登上發燒影片仍沒有實感",
+    "summary": "大家說諾亞的背是魟魚，藝俊的背是比目魚，諾亞問海洋生物怎麼練不出魟魚，藝俊說這輩子沒辦法",
     "keywords": [
-     "發燒影片",
-     "沒有實感",
-     "直播迴響"
+     "背肌",
+     "魟魚"
     ],
     "queries": [
-     "藝俊 發燒影片 沒有實感",
-     "藝俊 發燒影片 直播迴響"
+     "諾亞 背肌",
+     "諾亞 魟魚"
+    ]
+   }
+  },
+  {
+   "start": 277,
+   "ko": "노아가 부른 베텔기우스 커버가 유튜브 인기 급상승 음악 15위에 올라 둘 다 실감이 안 난다고 한다",
+   "ja": {
+    "summary": "ノアが歌った「ベテルギウス」のカバーがYouTubeの急上昇音楽15位に入り、2人とも実感が湧かないと言う",
+    "keywords": [
+     "「ベテルギウス」",
+     "急上昇15位"
+    ],
+    "queries": [
+     "ノア 「ベテルギウス」",
+     "ノア 急上昇15位"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s cover of “Betelgeuse” has hit No. 15 on YouTube’s trending music chart, and neither of them can quite believe it",
+    "keywords": [
+     "Betelgeuse",
+     "trending No. 15"
+    ],
+    "queries": [
+     "Noah Betelgeuse",
+     "Noah trending No. 15"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞翻唱的〈Betelgeuse〉登上YouTube發燒音樂第15名，兩人都說沒有真實感",
+    "keywords": [
+     "〈Betelgeuse〉",
+     "發燒第15名"
+    ],
+    "queries": [
+     "諾亞 〈Betelgeuse〉",
+     "諾亞 發燒第15名"
+    ]
+   }
+  },
+  {
+   "start": 310,
+   "ko": "노아가 베텔기우스를 녹음할 때 노래가 좋게 나와도 일본어 발음이 마음에 안 들면 다시 불러 아주 오래 걸렸다고 털어놓는다",
+   "ja": {
+    "summary": "ノアが「ベテルギウス」の録音で、歌がよくても日本語の発音が気に入らなければやり直し、とても時間がかかったと明かす",
+    "keywords": [
+     "「ベテルギウス」",
+     "日本語の発音"
+    ],
+    "queries": [
+     "ノア 「ベテルギウス」",
+     "ノア 日本語の発音"
+    ]
+   },
+   "en": {
+    "summary": "Noah reveals the “Betelgeuse” recording took ages, because he’d redo even good takes if his Japanese pronunciation wasn’t right",
+    "keywords": [
+     "Betelgeuse",
+     "Japanese pronunciation"
+    ],
+    "queries": [
+     "Noah Betelgeuse",
+     "Noah Japanese pronunciation"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞透露錄〈Betelgeuse〉時，就算唱得好，只要日文發音不滿意就重錄，花了非常久",
+    "keywords": [
+     "〈Betelgeuse〉",
+     "日文發音"
+    ],
+    "queries": [
+     "諾亞 〈Betelgeuse〉",
+     "諾亞 日文發音"
     ]
    }
   },
@@ -124,165 +195,223 @@
   },
   {
    "start": 469,
-   "ko": "예준과 노아가 윌리엄이 직접 카메라를 들고 앞까지 온 순간을 소개한다",
+   "ko": "노아가 베텔기우스 영상은 윌리엄 대표가 직접 카메라를 들고 앞뒤로 움직이며 찍고 직원들이 밤새 다듬어 준 거라며 고마워한다",
    "ja": {
-    "summary": "イェジュンとノア、ウィリアムが自らカメラを持って前まで来た瞬間を紹介",
+    "summary": "ノアが「ベテルギウス」の映像はウィリアム代表が自らカメラを持って前後に動きながら撮り、スタッフが仕上げてくれたと感謝する",
     "keywords": [
-     "カメラ",
-     "前まで来た",
-     "配信の反響"
+     "ウィリアム代表",
+     "撮影"
     ],
     "queries": [
-     "イェジュン カメラ 前まで来た",
-     "イェジュン カメラ 配信の反響"
+     "ノア ウィリアム代表",
+     "ノア 撮影"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah introduce the moment William carried the camera and approached the front",
+    "summary": "Noah thanks CEO William, who filmed the “Betelgeuse” video himself, swooping in and out with the camera, and the staff who polished it",
     "keywords": [
-     "carried the camera",
-     "approached the front",
-     "stream reception"
+     "CEO William",
+     "filming"
     ],
     "queries": [
-     "Yejun carried the camera approached the front",
-     "Yejun carried the camera stream reception"
+     "Noah CEO William",
+     "Noah filming"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞介紹William親自拿攝影機走到前方的瞬間",
+    "summary": "諾亞感謝William代表親自扛攝影機前後移動拍攝〈Betelgeuse〉影片，還有辛苦後製的工作人員",
     "keywords": [
-     "攝影機",
-     "走到前方",
-     "直播迴響"
+     "William代表",
+     "拍攝"
     ],
     "queries": [
-     "藝俊 攝影機 走到前方",
-     "藝俊 攝影機 直播迴響"
+     "諾亞 William代表",
+     "諾亞 拍攝"
     ]
    }
   },
   {
-   "start": 753,
-   "ko": "예준과 노아가 딱딱한 복숭아를 먹으면 입천장이 까진다는 말로 논쟁한다",
+   "start": 547,
+   "ko": "은호가 뜬금없이 플리를 보고 싶다는 애틋한 글을 줄줄이 올리자 노아가 얘 술 마셨나 싶어 댓글을 쓸까 말까 고민하다 말았다고 한다",
    "ja": {
-    "summary": "イェジュンとノア、硬い桃で口の中が傷つくという話から議論",
+    "summary": "ウノが突然PLLIに会いたいという切ない投稿を連発し、ノアが酔っているのかと思ってコメントするか迷ったあげくやめたと話す",
     "keywords": [
-     "硬い桃",
-     "口の中が傷つく",
-     "桃論争"
+     "ウノ",
+     "ファンカフェの投稿"
     ],
     "queries": [
-     "イェジュン 硬い桃 口の中が傷つく",
-     "イェジュン 硬い桃 桃論争"
+     "ノア ウノ",
+     "ノア ファンカフェの投稿"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah debate whether firm peaches scrape the roof of the mouth",
+    "summary": "Eunho suddenly flooded the cafe with lovelorn posts to PLLI, and Noah wondered if he was drunk, debated replying, and decided against it",
     "keywords": [
-     "firm peaches",
-     "roof of the mouth",
-     "peach debate"
+     "Eunho",
+     "fan cafe posts"
     ],
     "queries": [
-     "Yejun firm peaches roof of the mouth",
-     "Yejun firm peaches peach debate"
+     "Noah Eunho",
+     "Noah fan cafe posts"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞因脆桃會刮傷上顎而爭論",
+    "summary": "銀虎突然連發想念PLLI的深情貼文，諾亞懷疑他是不是喝醉了，猶豫要不要留言，最後作罷",
     "keywords": [
-     "脆桃",
-     "上顎",
-     "桃子爭論"
+     "銀虎",
+     "粉絲咖啡館貼文"
     ],
     "queries": [
-     "藝俊 脆桃 上顎",
-     "藝俊 脆桃 桃子爭論"
+     "諾亞 銀虎",
+     "諾亞 粉絲咖啡館貼文"
+    ]
+   }
+  },
+  {
+   "start": 743,
+   "ko": "딱딱한 복숭아를 먹으면 입천장이 까진다는 예준에게 노아가 바다에 살아서 입이 불어 연약한 거 아니냐고 놀린다",
+   "ja": {
+    "summary": "硬い桃を食べると上あごがむけると言うイェジュンに、ノアが海に住んでいるから口がふやけて弱いのではとからかう",
+    "keywords": [
+     "桃",
+     "上あご"
+    ],
+    "queries": [
+     "イェジュン 桃",
+     "イェジュン 上あご"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says crunchy peaches scrape the roof of his mouth, and Noah suggests it’s gone soft from living in the sea",
+    "keywords": [
+     "peach",
+     "roof of mouth"
+    ],
+    "queries": [
+     "Yejun peach",
+     "Yejun roof of mouth"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說吃硬桃子會刮傷上顎，諾亞調侃他是不是住在海裡嘴巴泡軟了",
+    "keywords": [
+     "桃子",
+     "上顎"
+    ],
+    "queries": [
+     "藝俊 桃子",
+     "藝俊 上顎"
     ]
    }
   },
   {
    "start": 858,
-   "ko": "예준과 노아가 제일 좋은 MBTI를 쓰면 되겠다고 한다",
+   "ko": "회사 지원서에 MBTI를 적는다는 말에 노아가 그냥 일하기 제일 좋은 MBTI를 써 놓고 거기에 자신을 맞추면 된다며 활기찬 신입 사원 연기를 한다",
    "ja": {
-    "summary": "イェジュンとノア、一番いいMBTIを書けばいいと言う",
+    "summary": "会社の応募でMBTIを書くと聞き、ノアが仕事に一番いいMBTIを書いて自分を合わせればいいと言い、元気な新入社員を演じる",
     "keywords": [
      "MBTI",
-     "書けばいい",
-     "性格診断",
-     "性格タイプ",
-     "最良タイプ"
+     "新入社員"
     ],
     "queries": [
-     "イェジュン MBTI 書けばいい",
-     "イェジュン MBTI 性格診断"
+     "ノア MBTI",
+     "ノア 新入社員"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah say they could just write the best MBTI type",
+    "summary": "Some job applications ask for your MBTI, so Noah suggests writing the best one for work and becoming it, then acts out a peppy new hire",
     "keywords": [
-     "best MBTI",
-     "personality test",
-     "personality type",
-     "ideal personality type"
+     "MBTI",
+     "new hire"
     ],
     "queries": [
-     "Yejun best MBTI personality test",
-     "Yejun best MBTI personality type"
+     "Noah MBTI",
+     "Noah new hire"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞說乾脆填最好的MBTI人格類型",
+    "summary": "聽說公司應徵要填MBTI，諾亞說寫最適合上班的再配合演就好，還演起活潑新人",
     "keywords": [
-     "最好的 MBTI",
-     "人格類型",
-     "人格測驗",
-     "理想類型"
+     "MBTI",
+     "新進員工"
     ],
     "queries": [
-     "藝俊 最好的 MBTI 人格類型",
-     "藝俊 最好的 MBTI 人格測驗"
+     "諾亞 MBTI",
+     "諾亞 新進員工"
+    ]
+   }
+  },
+  {
+   "start": 1000,
+   "ko": "모닝콜을 해 달라는 요청에 예준과 노아가 가족까지 다 깰 만큼 일어나라고 고래고래 외친다",
+   "ja": {
+    "summary": "モーニングコールのお願いに、イェジュンとノアが家族まで起きそうな大声で「起きろ」と叫ぶ",
+    "keywords": [
+     "モーニングコール",
+     "「起きろ」"
+    ],
+    "queries": [
+     "イェジュン モーニングコール",
+     "イェジュン 「起きろ」"
+    ]
+   },
+   "en": {
+    "summary": "Asked for a wake-up call, Yejun and Noah bellow “Get up!” loudly enough to wake the whole family",
+    "keywords": [
+     "wake-up call",
+     "get up"
+    ],
+    "queries": [
+     "Yejun wake-up call",
+     "Yejun get up"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲拜託錄起床鈴，藝俊和諾亞大喊「起床」，吼到全家都會醒",
+    "keywords": [
+     "起床鈴",
+     "起床"
+    ],
+    "queries": [
+     "藝俊 起床鈴",
+     "藝俊 起床"
     ]
    }
   },
   {
    "start": 1077,
-   "ko": "예준과 노아가 윌리엄이 힘들어서 빨리 찍고 가자고 했다는 말에 장난친다",
+   "ko": "노아가 베텔기우스를 찍을 때 진짜 유성이 떨어져 맞을 뻔하자 여유롭던 윌리엄 대표마저 빨리 찍고 가자고 했다고 한다",
    "ja": {
-    "summary": "イェジュンとノア、ウィリアムが疲れて早く撮って帰ろうと言ったと冗談",
+    "summary": "ノアが「ベテルギウス」の撮影中に本物の流星が落ちてきて当たりそうになり、余裕のウィリアム代表まで早く撮って帰ろうと言ったと話す",
     "keywords": [
-     "早く撮って",
-     "帰ろう",
-     "撮影舞台裏"
+     "流星",
+     "ウィリアム代表"
     ],
     "queries": [
-     "イェジュン 早く撮って 帰ろう",
-     "イェジュン 早く撮って 撮影舞台裏"
+     "ノア 流星",
+     "ノア ウィリアム代表"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah joke about William being tired and wanting to finish filming and leave quickly",
+    "summary": "Real meteors rained down during the “Betelgeuse” shoot, nearly hitting Noah, until even unflappable CEO William said to hurry and leave",
     "keywords": [
-     "finish filming",
-     "leave quickly",
-     "filming context"
+     "meteors",
+     "CEO William"
     ],
     "queries": [
-     "Yejun finish filming leave quickly",
-     "Yejun finish filming filming context"
+     "Noah meteors",
+     "Noah CEO William"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞開玩笑說William累了想趕快拍完回去",
+    "summary": "諾亞說拍〈Betelgeuse〉時真的有流星掉下來差點砸到，連從容的William代表都說快點拍完走人",
     "keywords": [
-     "趕快拍完",
-     "回去",
-     "拍攝過程"
+     "流星",
+     "William代表"
     ],
     "queries": [
-     "藝俊 趕快拍完 回去",
-     "藝俊 趕快拍完 拍攝過程"
+     "諾亞 流星",
+     "諾亞 William代表"
     ]
    }
   },
@@ -328,41 +457,38 @@
   },
   {
    "start": 1449,
-   "ko": "노아가 카메라 마사지를 많이 받았다는 말을 듣는다",
+   "ko": "노아가 카메라 마사지를 받은 것 같다면서도 윌리엄 대표가 카메라를 들고 눈앞에서 움직이는 게 너무 웃겨 웃음이 터지기 직전이었다고 한다",
    "ja": {
-    "summary": "ノア、カメラマッサージをたくさん受けたと言われる",
+    "summary": "ノアがカメラ慣れしてきたと言いつつ、目の前でカメラを構えて動くウィリアム代表がおかしくて吹き出す寸前だったと明かす",
     "keywords": [
-     "カメラマッサージ",
-     "受けた",
-     "撮影舞台裏"
+     "ウィリアム代表",
+     "笑いをこらえる"
     ],
     "queries": [
-     "ノア カメラマッサージ 受けた",
-     "ノア カメラマッサージ 撮影舞台裏"
+     "ノア ウィリアム代表",
+     "ノア 笑いをこらえる"
     ]
    },
    "en": {
-    "summary": "Noah is told he got plenty of camera massage",
+    "summary": "Noah feels he’s becoming camera-ready, though he nearly burst out laughing at CEO William swaying around with the camera in front of him",
     "keywords": [
-     "camera massage",
-     "filming",
-     "filming context"
+     "CEO William",
+     "holding back laughter"
     ],
     "queries": [
-     "Noah camera massage filming",
-     "Noah camera massage filming context"
+     "Noah CEO William",
+     "Noah holding back laughter"
     ]
    },
    "tw": {
-    "summary": "諾亞被說接受不少鏡頭按摩",
+    "summary": "諾亞說越來越上鏡了，但William代表扛著攝影機在眼前晃來晃去太好笑，差點笑場",
     "keywords": [
-     "鏡頭按摩",
-     "拍攝",
-     "拍攝過程"
+     "William代表",
+     "忍笑"
     ],
     "queries": [
-     "諾亞 鏡頭按摩 拍攝",
-     "諾亞 鏡頭按摩 拍攝過程"
+     "諾亞 William代表",
+     "諾亞 忍笑"
     ]
    }
   },
@@ -408,44 +534,38 @@
   },
   {
    "start": 1717,
-   "ko": "밤비가 평소 술을 그렇게 마시는 편이 아니었다며 회식 때 모습이 언급된다",
+   "ko": "소주 맛을 알았다며 회식에서 끝까지 마신 밤비가 얼굴까지 분홍이 되어서 은호가 말려도 빨리 따르라고 했다며 둘이 흉내 낸다",
    "ja": {
-    "summary": "イェジュンとノア、バンビは普段あまり酒を飲まないタイプだが会食では意外だったと振り返る",
+    "summary": "焼酎の味を覚えたと最後まで飲んだバンビが顔までピンクになり、ウノが心配しても早くつげと言ったと2人がまねる",
     "keywords": [
-     "酒を飲むタイプ",
-     "会食",
-     "普段の飲酒",
-     "酒量"
+     "飲み会",
+     "バンビ"
     ],
     "queries": [
-     "イェジュン 酒を飲むタイプ 会食",
-     "バンビ 会食 酒"
+     "ノア 飲み会",
+     "ノア バンビ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah recall Bamby’s behavior at the group dinner, saying he normally does not drink much",
+    "summary": "Bamby, newly into soju, drank to the end of the party until his face matched his hair, telling a worried Eunho to “just pour.” They act it out",
     "keywords": [
-     "group dinner",
-     "does not drink much",
-     "drinking habits",
-     "alcohol tolerance"
+     "company dinner",
+     "Bamby"
     ],
     "queries": [
-     "Yejun group dinner does not drink much",
-     "Bamby group dinner drinking"
+     "Noah company dinner",
+     "Noah Bamby"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞提到斑比聚餐時的模樣，說平常不太喝酒",
+    "summary": "斑比說懂了燒酒的滋味，聚餐喝到最後連臉都變粉紅，銀虎擔心時還叫他快倒，兩人模仿起來",
     "keywords": [
      "聚餐",
-     "不太喝酒",
-     "平常喝酒習慣",
-     "酒量"
+     "斑比"
     ],
     "queries": [
-     "藝俊 聚餐 不太喝酒",
-     "斑比 聚餐 酒量"
+     "諾亞 聚餐",
+     "諾亞 斑比"
     ]
    }
   },
@@ -490,44 +610,76 @@
    }
   },
   {
-   "start": 2069,
-   "ko": "예준과 노아가 보디 프로필을 찍을 때 수영복과 속옷 중 뭘 입는지 따진다",
+   "start": 1929,
+   "ko": "예준이 멤버가 글을 올리거나 커버를 올릴 때마다 돈을 모으는 팬들의 최애 적금을 설명하며 나는 모르는 게 없다고 으스댄다",
    "ja": {
-    "summary": "イェジュンとノア、ボディプロフィール撮影時は水着か下着かを議論",
+    "summary": "イェジュンが、メンバーが投稿やカバーを上げるたびに貯金するファンの「推し貯金」を説明し、自分は何でも知っていると得意がる",
     "keywords": [
-     "ボディプロフィール",
-     "水着",
-     "マッヒョンズ"
+     "推し貯金",
+     "ファン文化"
     ],
     "queries": [
-     "イェジュン ボディプロフィール 水着",
+     "イェジュン 推し貯金",
+     "イェジュン ファン文化"
+    ]
+   },
+   "en": {
+    "summary": "Yejun explains how fans save money each time their favorite posts or drops a cover, and brags there’s nothing he doesn’t know",
+    "keywords": [
+     "bias savings",
+     "fan culture"
+    ],
+    "queries": [
+     "Yejun bias savings",
+     "Yejun fan culture"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說明粉絲每當本命發文或上傳翻唱就存錢的「本命存款」，得意說自己無所不知",
+    "keywords": [
+     "本命存款",
+     "粉絲文化"
+    ],
+    "queries": [
+     "藝俊 本命存款",
+     "藝俊 粉絲文化"
+    ]
+   }
+  },
+  {
+   "start": 1974,
+   "ko": "팬카페 5만 명 공약으로 복근 공개, 10만 명에는 보디 프로필을 찍겠다던 예준이 수영복과 속옷 중 뭘 입는지 따지다 둘 다 반려당한다",
+   "ja": {
+    "summary": "ファンカフェ5万人で腹筋公開、10万人でボディプロフィールを撮ると宣言したイェジュンが、水着か下着かでもめて却下される",
+    "keywords": [
+     "公約",
+     "ボディプロフィール"
+    ],
+    "queries": [
+     "イェジュン 公約",
      "イェジュン ボディプロフィール"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah debate swimwear versus underwear for a fitness photoshoot",
+    "summary": "Yejun vows to bare his abs at 50,000 fan cafe members and do a body profile shoot at 100,000, and debating swimwear or briefs gets it vetoed",
     "keywords": [
-     "swimwear",
-     "fitness photoshoot",
-     "hyung line",
-     "eldest duo"
+     "pledge",
+     "body profile"
     ],
     "queries": [
-     "Yejun swimwear fitness photoshoot",
-     "Yejun swimwear"
+     "Yejun pledge",
+     "Yejun body profile"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞討論拍健身形象照時要穿泳衣還是內褲",
+    "summary": "藝俊承諾粉絲咖啡館5萬人公開腹肌、10萬人拍健身寫真，結果討論穿泳褲還是內褲時被駁回",
     "keywords": [
-     "健身形象照",
-     "泳衣",
-     "大哥組",
-     "大哥line"
+     "承諾",
+     "健身寫真"
     ],
     "queries": [
-     "藝俊 健身形象照 泳衣",
-     "藝俊 健身形象照"
+     "藝俊 承諾",
+     "藝俊 健身寫真"
     ]
    }
   },
@@ -606,113 +758,150 @@
    }
   },
   {
-   "start": 2442,
-   "ko": "예준과 노아가 옆이 보이게 되면 바로 정면으로 바꾸자고 한다",
+   "start": 2418,
+   "ko": "응원봉은 덤벨로 만들자는 노아가 콘서트 내내 측면 어깨 운동을 하다 힘이 빠지면 전면, 후면으로 바꿔서 하면 된다고 루틴까지 짠다",
    "ja": {
-    "summary": "イェジュンとノア、横が見えたらすぐ正面に切り替えると言う",
+    "summary": "ペンライトはダンベルにしようと言うノアが、コンサート中ずっと横の肩トレをして疲れたら前、後ろに切り替えればいいとメニューまで組む",
     "keywords": [
-     "正面",
-     "切り替える"
+     "ダンベルペンライト",
+     "コンサート"
     ],
     "queries": [
-     "イェジュン 正面 切り替える",
-     "イェジュン 正面"
+     "ノア ダンベルペンライト",
+     "ノア コンサート"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah say to switch to the front view as soon as the side is visible",
+    "summary": "Noah wants the light stick to be a dumbbell, and maps out the concert workout. Side raises till you’re spent, then front, then rear",
     "keywords": [
-     "switch",
-     "front view"
+     "dumbbell light stick",
+     "concert"
     ],
     "queries": [
-     "Yejun switch front view",
-     "Yejun switch"
+     "Noah dumbbell light stick",
+     "Noah concert"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞說一看到側面就立刻切回正面",
+    "summary": "諾亞主張應援棒做成啞鈴，還排好菜單，演唱會中先練側束，沒力就換前束、後束",
     "keywords": [
-     "切回",
-     "正面"
+     "啞鈴應援棒",
+     "演唱會"
     ],
     "queries": [
-     "藝俊 切回 正面",
-     "藝俊 切回"
+     "諾亞 啞鈴應援棒",
+     "諾亞 演唱會"
     ]
    }
   },
   {
    "start": 2512,
-   "ko": "예준과 노아가 플레이브 카페 메뉴로 프로틴 팝콘과 프로틴 칩을 상상한다",
+   "ko": "콘서트장 앞 식당과 카페에서는 프로틴 팝콘과 국수를 팔고 인스타에는 플레이브 콘서트와 오운완 해시태그가 함께 올라올 거라고 상상한다",
    "ja": {
-    "summary": "イェジュンとノア、PLAVEカフェのメニューにプロテインポップコーンとプロテインチップスを想像",
+    "summary": "会場前の店ではプロテインポップコーンや麺を売り、インスタには「PLAVEコンサート」と「今日の運動完了」のタグが並ぶだろうと想像する",
     "keywords": [
-     "プロテインポップコーン",
-     "プロテインチップス"
+     "コンサート",
+     "プロテイン"
     ],
     "queries": [
-     "イェジュン プロテインポップコーン プロテインチップス",
-     "イェジュン プロテインポップコーン"
+     "イェジュン コンサート",
+     "イェジュン プロテイン"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah imagine a PLAVE café menu with protein popcorn and protein chips",
+    "summary": "They imagine protein popcorn and protein noodles sold outside the venue, and concert posts tagged “today’s workout, done”",
     "keywords": [
-     "protein popcorn",
-     "protein chips"
+     "concert",
+     "protein"
     ],
     "queries": [
-     "Yejun protein popcorn protein chips",
-     "Yejun protein popcorn"
+     "Yejun concert",
+     "Yejun protein"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞想像PLAVE咖啡廳賣高蛋白爆米花與高蛋白洋芋片",
+    "summary": "兩人想像會場外賣蛋白質爆米花和麵，IG貼文同時標記「PLAVE演唱會」和「今日運動完成」",
     "keywords": [
-     "高蛋白爆米花",
-     "高蛋白洋芋片"
+     "演唱會",
+     "蛋白質"
     ],
     "queries": [
-     "藝俊 高蛋白爆米花 高蛋白洋芋片",
-     "藝俊 高蛋白爆米花"
+     "藝俊 演唱會",
+     "藝俊 蛋白質"
     ]
    }
   },
   {
    "start": 2667,
-   "ko": "예준과 노아가 직장 동료에게 멤버들이 외국인이냐는 질문을 받고 그냥 한국인이라고 답한 팬의 사연이 나온다",
+   "ko": "직장 동료에게 플레이브를 설명하다 그냥 한국인이라고 해 버렸다는 팬의 사연에 노아가 아스테룸에서 왔지만 한국인의 피가 흐른다고 둘러댄다",
    "ja": {
-    "summary": "イェジュンとノア、同僚に外国人かと聞かれ韓国人と答えたファンの職場投稿を読む",
+    "summary": "職場の同僚に説明しきれずPLAVEは韓国人だと言ってしまったというファンに、ノアがアステルムから来たが韓国の血が流れているとごまかす",
     "keywords": [
-     "韓国人",
-     "職場"
+     "アステルム",
+     "韓国の血"
     ],
     "queries": [
-     "イェジュン 韓国人 職場",
-     "イェジュン 韓国人"
+     "ノア アステルム",
+     "ノア 韓国の血"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah share a fan’s workplace story of saying they are Korean when asked if the members are foreigners",
+    "summary": "A fan gave up explaining PLAVE to a coworker and just said they’re Korean. Noah claims they’re from Asterum but have Korean blood",
     "keywords": [
-     "workplace",
-     "Korean"
+     "Asterum",
+     "Korean blood"
     ],
     "queries": [
-     "Yejun workplace Korean",
-     "Yejun workplace"
+     "Noah Asterum",
+     "Noah Korean blood"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞轉述職場同事問成員是不是外國人，粉絲答是韓國人",
+    "summary": "粉絲跟同事解釋不清，乾脆說PLAVE是韓國人，諾亞圓說他們來自Asterum但流著韓國的血",
     "keywords": [
-     "職場",
-     "韓國人"
+     "Asterum",
+     "韓國血統"
     ],
     "queries": [
-     "藝俊 職場 韓國人",
-     "藝俊 職場"
+     "諾亞 Asterum",
+     "諾亞 韓國血統"
+    ]
+   }
+  },
+  {
+   "start": 2803,
+   "ko": "해외 공연을 묻자 노아가 우리는 비행기나 여권 없이 문만 열면 LA가 나온다며 어디든 바로 가서 공연하고 올 수 있다고 한다",
+   "ja": {
+    "summary": "海外公演を聞かれ、ノアが自分たちは飛行機もパスポートもなしでドアを開ければLAに出るから、どこでもすぐ行って公演できると言う",
+    "keywords": [
+     "海外公演",
+     "ドア"
+    ],
+    "queries": [
+     "ノア 海外公演",
+     "ノア ドア"
+    ]
+   },
+   "en": {
+    "summary": "Asked about overseas shows, Noah explains that they need no planes or passports, they just open a door and it’s LA",
+    "keywords": [
+     "overseas shows",
+     "door"
+    ],
+    "queries": [
+     "Noah overseas shows",
+     "Noah door"
+    ]
+   },
+   "tw": {
+    "summary": "被問海外演出，諾亞說他們不用飛機和護照，打開門就到LA，哪裡都能馬上去表演",
+    "keywords": [
+     "海外演出",
+     "門"
+    ],
+    "queries": [
+     "諾亞 海外演出",
+     "諾亞 門"
     ]
    }
   },
@@ -754,78 +943,149 @@
    }
   },
   {
-   "start": 2993,
-   "ko": "노아가 머리색이 병아리 노랑이 아니라 태어날 때부터 금색이라고 한다",
+   "start": 2952,
+   "ko": "문으로 미국에 불쑥 나타나 춤추고 들어가면 현지 형님들이 잡으러 올 거라는 노아의 걱정에 그러면 문을 닫고 도망가면 된다고 한다",
    "ja": {
-    "summary": "ノア、髪はひよこ色ではなく生まれつき金色だと言う",
+    "summary": "ドアからアメリカに突然現れて踊って帰ったら現地の兄さんたちに捕まるのではと言うノアに、ドアを閉めて逃げればいいと返す",
     "keywords": [
-     "ひよこ色",
-     "金色",
-     "金髪"
+     "ドア",
+     "ゲリラ公演"
     ],
     "queries": [
-     "ノア ひよこ色 金色",
-     "ノア ひよこ色 金髪"
+     "ノア ドア",
+     "ノア ゲリラ公演"
     ]
    },
    "en": {
-    "summary": "Noah says his hair has been golden since birth, not chick yellow",
+    "summary": "If they pop out of a door in America, dance, and leave, won’t some tough guys come after them? Just shut the door and run",
     "keywords": [
-     "golden",
-     "chick yellow",
-     "golden hair"
+     "door",
+     "guerrilla show"
     ],
     "queries": [
-     "Noah golden chick yellow",
-     "Noah golden hair chick yellow"
+     "Noah door",
+     "Noah guerrilla show"
     ]
    },
    "tw": {
-    "summary": "諾亞說髮色不是小雞黃，是出生就是金色",
+    "summary": "諾亞擔心從門跳到美國跳完舞就走，會不會被當地大哥抓，結論是關門逃跑就好",
     "keywords": [
-     "小雞黃",
-     "金色",
-     "金髮"
+     "門",
+     "快閃演出"
     ],
     "queries": [
-     "諾亞 小雞黃 金色",
-     "諾亞 小雞黃 金髮"
+     "諾亞 門",
+     "諾亞 快閃演出"
+    ]
+   }
+  },
+  {
+   "start": 2993,
+   "ko": "머리색이 노란색이냐는 말에 노아가 병아리색이 아니라 금색이며 뿌리부터 금이라 평생 탈색할 필요가 없다고 한다",
+   "ja": {
+    "summary": "髪が黄色なのかと聞かれ、ノアがひよこ色ではなく金色で、根元から金だからブリーチの必要がないと言う",
+    "keywords": [
+     "金髪",
+     "ひよこ色"
+    ],
+    "queries": [
+     "ノア 金髪",
+     "ノア ひよこ色"
+    ]
+   },
+   "en": {
+    "summary": "Is his hair yellow? It’s gold, not chick yellow, Noah corrects, and since it’s gold from the roots he’ll never need bleach",
+    "keywords": [
+     "blond hair",
+     "chick yellow"
+    ],
+    "queries": [
+     "Noah blond hair",
+     "Noah chick yellow"
+    ]
+   },
+   "tw": {
+    "summary": "被問頭髮是不是黃色，諾亞說不是小雞黃而是金色，從髮根就是金的，永遠不用漂",
+    "keywords": [
+     "金髮",
+     "小雞黃"
+    ],
+    "queries": [
+     "諾亞 金髮",
+     "諾亞 小雞黃"
+    ]
+   }
+  },
+  {
+   "start": 3037,
+   "ko": "콧구멍이 작다고 놀리던 예준과 노아가 서로 콧구멍이 없는 거 아니냐고 확인하다 바다에 살아서 퇴화했다는 결론을 낸다",
+   "ja": {
+    "summary": "鼻の穴が小さいとからかい合うイェジュンとノアが、お互い穴がないのではと確かめ、海に住むうちに退化したのだと結論づける",
+    "keywords": [
+     "鼻の穴",
+     "退化"
+    ],
+    "queries": [
+     "イェジュン 鼻の穴",
+     "イェジュン 退化"
+    ]
+   },
+   "en": {
+    "summary": "Teasing each other about tiny nostrils, Yejun and Noah check whether they have any at all, and blame evolution from life in the sea",
+    "keywords": [
+     "nostrils",
+     "evolution"
+    ],
+    "queries": [
+     "Yejun nostrils",
+     "Yejun evolution"
+    ]
+   },
+   "tw": {
+    "summary": "互笑鼻孔小的藝俊和諾亞檢查彼此是不是根本沒有鼻孔，結論是住在海裡退化了",
+    "keywords": [
+     "鼻孔",
+     "退化"
+    ],
+    "queries": [
+     "藝俊 鼻孔",
+     "藝俊 退化"
     ]
    }
   },
   {
    "start": 3165,
-   "ko": "예준과 노아가 엉덩이가 하나인지 두 개인지로 첫 토론을 시작한다",
+   "ko": "토론 배틀에서 예준은 다리가 두 개니까 엉덩이도 두 개라고 하고 노아는 가운데가 이어져 있으니 하나라고 맞선다",
    "ja": {
-    "summary": "イェジュンとノア、お尻は1つか2つかをテーマに討論を開始",
+    "summary": "討論バトルで、イェジュンは脚が2本だからお尻も2つだと言い、ノアは真ん中がつながっているから1つだと対抗する",
     "keywords": [
-     "お尻",
-     "1つか2つか"
+     "討論",
+     "お尻"
     ],
     "queries": [
-     "イェジュン お尻 1つか2つか",
+     "イェジュン 討論",
      "イェジュン お尻"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah begin debating whether there are one or two butt cheeks",
+    "summary": "In a debate battle, Yejun argues two legs mean two butts, and Noah counters that it’s connected in the middle, so it’s one",
     "keywords": [
-     "one or two",
-     "butt cheeks"
+     "debate",
+     "butt"
     ],
     "queries": [
-     "Yejun one or two butt cheeks",
-     "Yejun one or two"
+     "Yejun debate",
+     "Yejun butt"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞以屁股到底有一個還兩個展開辯論",
+    "summary": "辯論對決中，藝俊主張兩條腿所以屁股有兩個，諾亞反駁中間相連所以是一個",
     "keywords": [
-     "屁股",
-     "一個還兩個"
+     "辯論",
+     "屁股"
     ],
     "queries": [
-     "藝俊 屁股 一個還兩個",
+     "藝俊 辯論",
      "藝俊 屁股"
     ]
    }
@@ -870,75 +1130,75 @@
   },
   {
    "start": 3356,
-   "ko": "예준과 노아가 모니터 두 대도 본체 한 대에 연결한다는 비유로 맞선다",
+   "ko": "엉덩이는 듀얼 모니터 같은 거라는 예준에게 노아가 듀얼은 떨어져 있지만 엉덩이는 붙어 있다고 하자 예준은 본체는 하나라고 버틴다",
    "ja": {
-    "summary": "イェジュンとノア、モニター2台もPC本体1台につながると反論",
+    "summary": "お尻はデュアルモニターと同じだと言うイェジュンに、ノアがデュアルは離れているがお尻はくっついていると返し、イェジュンは本体は1つだと粘る",
     "keywords": [
-     "モニター2台",
-     "PC本体1台"
+     "討論",
+     "デュアルモニター"
     ],
     "queries": [
-     "イェジュン モニター2台 PC本体1台",
-     "イェジュン モニター2台"
+     "イェジュン 討論",
+     "イェジュン デュアルモニター"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah counter with two monitors connected to one computer",
+    "summary": "A butt is a dual monitor setup, claims Yejun. But monitors are separate and butts aren’t, says Noah. Ah, but there’s one computer, Yejun insists",
     "keywords": [
-     "two monitors",
-     "one computer"
+     "debate",
+     "dual monitors"
     ],
     "queries": [
-     "Yejun two monitors one computer",
-     "Yejun two monitors"
+     "Yejun debate",
+     "Yejun dual monitors"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞以兩台螢幕接一台主機的比喻反駁",
+    "summary": "藝俊說屁股就像雙螢幕，諾亞反駁雙螢幕是分開的、屁股是相連的，藝俊硬拗說主機只有一台",
     "keywords": [
-     "兩台螢幕",
-     "一台主機"
+     "辯論",
+     "雙螢幕"
     ],
     "queries": [
-     "藝俊 兩台螢幕 一台主機",
-     "藝俊 兩台螢幕"
+     "藝俊 辯論",
+     "藝俊 雙螢幕"
     ]
    }
   },
   {
    "start": 3460,
-   "ko": "예준과 노아가 복숭아의 왼쪽을 나눠 부르는 예로 엉덩이 개수를 따진다",
+   "ko": "노아가 엉덩이는 복숭아 같아서 금이 있어도 한 개라고 하자 예준은 한 줄기에 두 개 달린 체리 같은 거라고 받아친다",
    "ja": {
-    "summary": "イェジュンとノア、桃の左側を別に呼ぶ例でお尻の数を考える",
+    "summary": "ノアがお尻は桃のように割れ目があっても1つだと言うと、イェジュンは1本の茎に2つついたサクランボだと返す",
     "keywords": [
      "桃",
-     "お尻の数"
+     "サクランボ"
     ],
     "queries": [
-     "イェジュン 桃 お尻の数",
-     "イェジュン 桃"
+     "ノア 桃",
+     "ノア サクランボ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah debate butt count using the example of the left side of a peach",
+    "summary": "A butt’s like a peach, says Noah, one fruit with a crease. More like cherries, Yejun retorts, two on a single stem",
     "keywords": [
-     "butt count",
-     "left side of a peach"
+     "peach",
+     "cherries"
     ],
     "queries": [
-     "Yejun butt count left side of a peach",
-     "Yejun butt count"
+     "Noah peach",
+     "Noah cherries"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞用桃子左半邊的稱呼討論屁股數量",
+    "summary": "諾亞說屁股像桃子，有溝也是一顆，藝俊反駁說像一枝兩顆的櫻桃",
     "keywords": [
-     "桃子左半邊",
-     "屁股數量"
+     "桃子",
+     "櫻桃"
     ],
     "queries": [
-     "藝俊 桃子左半邊 屁股數量",
-     "藝俊 桃子左半邊"
+     "諾亞 桃子",
+     "諾亞 櫻桃"
     ]
    }
   },
@@ -981,75 +1241,75 @@
   },
   {
    "start": 3598,
-   "ko": "예준과 노아가 한쪽이 없어지면 엉덩이가 0.5개라고 할 거냐고 묻는다",
+   "ko": "엉덩이 한쪽이 없어지면 0.5개라고 하겠냐는 예준의 질문에 반박하려던 노아가 결정적인 한 방을 까먹어 계속 머리를 쥐어뜯는다",
    "ja": {
-    "summary": "イェジュンとノア、片側がなくなればお尻0.5個と呼ぶのか問う",
+    "summary": "片方なくなったら0.5個と言うのかというイェジュンの問いに、反論しようとしたノアが決定的な一言を忘れて頭を抱える",
     "keywords": [
-     "お尻0.5個",
-     "問う"
+     "討論",
+     "ど忘れ"
     ],
     "queries": [
-     "イェジュン お尻0.5個 問う",
-     "イェジュン お尻0.5個"
+     "イェジュン 討論",
+     "イェジュン ど忘れ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah ask whether losing one side means having half a butt",
+    "summary": "If you lost one side, would you have half a butt? Yejun asks, and Noah, about to deliver the killer comeback, forgets what it was",
     "keywords": [
-     "half a butt",
-     "0.5 buttocks"
+     "debate",
+     "forgetting"
     ],
     "queries": [
-     "Yejun half a butt 0.5 buttocks",
-     "Yejun half a butt"
+     "Yejun debate",
+     "Yejun forgetting"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞問少了一邊是否就叫半個屁股",
+    "summary": "藝俊問少了一邊會說屁股是0.5個嗎，諾亞正要反駁卻忘了致命一擊，懊惱不已",
     "keywords": [
-     "半個屁股",
-     "0.5 個"
+     "辯論",
+     "忘詞"
     ],
     "queries": [
-     "藝俊 半個屁股 0.5 個",
-     "藝俊 半個屁股"
+     "藝俊 辯論",
+     "藝俊 忘詞"
     ]
    }
   },
   {
-   "start": 3710,
-   "ko": "예준과 노아가 방귀 소리가 엉덩이 두 쪽의 마찰로 나는지를 두고 맞붙는다",
+   "start": 3685,
+   "ko": "엉덩이가 두 개면 방귀도 두 번 나오냐는 노아의 질문에 예준이 두 쪽이 마찰해서 소리가 나는 거라며 오히려 두 개라는 증거라고 한다",
    "ja": {
-    "summary": "イェジュンとノア、おならの音はお尻の両側の摩擦で起こるか対立",
+    "summary": "お尻が2つならおならも2回出るのかと聞くノアに、イェジュンが2つがこすれて音が出るのだからむしろ2つある証拠だと言う",
     "keywords": [
-     "おならの音",
-     "摩擦"
+     "討論",
+     "おなら"
     ],
     "queries": [
-     "イェジュン おならの音 摩擦",
-     "イェジュン おならの音"
+     "イェジュン 討論",
+     "イェジュン おなら"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah argue whether fart sounds come from friction between the butt cheeks",
+    "summary": "If there are two butts, do you fart twice? Noah asks, and Yejun says the sound comes from the two rubbing together, which proves his point",
     "keywords": [
-     "fart sounds",
-     "friction"
+     "debate",
+     "fart"
     ],
     "queries": [
-     "Yejun fart sounds friction",
-     "Yejun fart sounds"
+     "Yejun debate",
+     "Yejun fart"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞爭論放屁聲是不是屁股兩側摩擦產生",
+    "summary": "諾亞問屁股有兩個就會放兩個屁嗎，藝俊說聲音是兩瓣摩擦發出來的，反而證明有兩個",
     "keywords": [
-     "放屁聲",
-     "摩擦"
+     "辯論",
+     "放屁"
     ],
     "queries": [
-     "藝俊 放屁聲 摩擦",
-     "藝俊 放屁聲"
+     "藝俊 辯論",
+     "藝俊 放屁"
     ]
    }
   },
@@ -1129,75 +1389,75 @@
   },
   {
    "start": 3845,
-   "ko": "예준과 노아가 두 번째 주제로 빨대 구멍이 몇 개인지 묻는다",
+   "ko": "빨대 구멍이 하나라는 노아에게 예준이 구멍은 두 개이고 통로가 하나라고 하자 노아가 반박을 못 하고 일리가 있다고 인정한다",
    "ja": {
-    "summary": "イェジュンとノア、第二の題はストローの穴の数と提示",
+    "summary": "ストローの穴は1つだと言うノアに、イェジュンが穴は2つで通路が1つだと言い、ノアが反論できず一理あると認める",
     "keywords": [
-     "ストロー",
-     "穴の数"
+     "討論",
+     "ストローの穴"
     ],
     "queries": [
-     "イェジュン ストロー 穴の数",
-     "イェジュン ストロー"
+     "イェジュン 討論",
+     "イェジュン ストローの穴"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah present the second topic, how many holes a straw has",
+    "summary": "Noah says a straw has one hole, Yejun says two holes and one passage, and Noah can’t come up with a rebuttal",
     "keywords": [
-     "holes",
-     "straw"
+     "debate",
+     "straw holes"
     ],
     "queries": [
-     "Yejun holes straw",
-     "Yejun holes"
+     "Yejun debate",
+     "Yejun straw holes"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞第二題詢問吸管有幾個洞",
+    "summary": "諾亞說吸管的洞是一個，藝俊說洞有兩個、通道是一個，諾亞無法反駁承認有道理",
     "keywords": [
-     "吸管",
-     "洞"
+     "辯論",
+     "吸管的洞"
     ],
     "queries": [
-     "藝俊 吸管 洞",
-     "藝俊 吸管"
+     "藝俊 辯論",
+     "藝俊 吸管的洞"
     ]
    }
   },
   {
    "start": 3958,
-   "ko": "예준과 노아가 통로가 한 개면 양쪽 구멍을 몇 개로 쳐야 하는지 따진다",
+   "ko": "회사의 수학과 출신 직원이 위상수학적으로 빨대 구멍은 하나라고 했다고 하자 예준이 위생적으로는 두 개라고 받아친다",
    "ja": {
-    "summary": "イェジュンとノア、通路1つなら両端の穴は何個か考える",
+    "summary": "会社の数学科出身のスタッフが位相数学では穴は1つだと言ったと聞き、イェジュンが「衛生的には2つだ」と返す",
     "keywords": [
-     "通路1つ",
-     "穴"
+     "位相数学",
+     "ダジャレ"
     ],
     "queries": [
-     "イェジュン 通路1つ 穴",
-     "イェジュン 通路1つ"
+     "イェジュン 位相数学",
+     "イェジュン ダジャレ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah debate the number of openings if there is one passage",
+    "summary": "A math-major staffer says a straw topologically has one hole, and Yejun counters with a pun. Hygienically, it’s two",
     "keywords": [
-     "openings",
-     "one passage"
+     "topology",
+     "pun"
     ],
     "queries": [
-     "Yejun openings one passage",
-     "Yejun openings"
+     "Yejun topology",
+     "Yejun pun"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞討論通道一條時兩端洞口該算幾個",
+    "summary": "公司數學系出身的員工說拓撲學上吸管的洞是一個，藝俊用諧音回嗆「衛生上是兩個」",
     "keywords": [
-     "通道一條",
-     "洞口"
+     "拓撲學",
+     "諧音梗"
     ],
     "queries": [
-     "藝俊 通道一條 洞口",
-     "藝俊 通道一條"
+     "藝俊 拓撲學",
+     "藝俊 諧音梗"
     ]
    }
   },
@@ -1314,38 +1574,38 @@
   },
   {
    "start": 4237,
-   "ko": "예준과 노아가 도넛 구멍이 1.5개라면 반올림해 두 개로 치자는 주장까지 나온다",
+   "ko": "도넛은 구멍이 하나인데 길게 늘리면 두 개라는 예준이 그럼 중간 크기는 몇 개냐고 몰리자 1.5개를 반올림해 두 개라고 우긴다",
    "ja": {
-    "summary": "イェジュンとノア、ドーナツの穴が1.5個なら四捨五入で2個という案まで出る",
+    "summary": "ドーナツの穴は1つだが長くすれば2つだと言うイェジュンが、中間の大きさは何個かと追い詰められ、1.5個を四捨五入して2個だと言い張る",
     "keywords": [
-     "1.5個",
+     "ドーナツ",
      "四捨五入"
     ],
     "queries": [
-     "イェジュン 1.5個 四捨五入",
-     "イェジュン 1.5個"
+     "イェジュン ドーナツ",
+     "イェジュン 四捨五入"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah even suggest rounding 1.5 donut holes up to two",
+    "summary": "A doughnut has one hole, but stretch it and it’s two, says Yejun. And in between? Cornered, he declares 1.5, rounded up to two",
     "keywords": [
-     "rounding",
-     "1.5 donut holes"
+     "doughnut",
+     "rounding up"
     ],
     "queries": [
-     "Yejun rounding 1.5 donut holes",
-     "Yejun rounding"
+     "Yejun doughnut",
+     "Yejun rounding up"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞甚至提出甜甜圈若有1.5個洞就四捨五入為兩個",
+    "summary": "藝俊說甜甜圈一個洞、拉長就變兩個，被問中間大小算幾個，硬拗說1.5個四捨五入是兩個",
     "keywords": [
-     "1.5 個洞",
+     "甜甜圈",
      "四捨五入"
     ],
     "queries": [
-     "藝俊 1.5 個洞 四捨五入",
-     "藝俊 1.5 個洞"
+     "藝俊 甜甜圈",
+     "藝俊 四捨五入"
     ]
    }
   },
@@ -1434,43 +1694,38 @@
   },
   {
    "start": 4466,
-   "ko": "노아가 춤에만 집중해서 연습할 경우를 상상하며 밤비와 하민을 언급한다",
+   "ko": "춤 서열 3위 노아가 작정하고 연습하면 밤비와 하민에게도 비빌 수 있지만 그러면 댄스 멤버들 자리가 밀리니 양보하는 거라고 한다",
    "ja": {
-    "summary": "ノア、ダンスに集中して練習する場合を想像しバンビとハミンを例に挙げる",
+    "summary": "ダンス序列3位のノアが、本気で練習すればバンビやハミンにも張り合えるが、ダンス担当の立場がなくなるので譲っているのだと言う",
     "keywords": [
-     "例に挙げる",
      "ダンス序列",
-     "練習方法"
+     "強がり"
     ],
     "queries": [
-     "ノア 例に挙げる ダンス序列",
-     "ノア 例に挙げる 練習方法"
+     "ノア ダンス序列",
+     "ノア 強がり"
     ]
    },
    "en": {
-    "summary": "Noah imagines focused dance practice and mentions Bamby and Hamin as examples",
+    "summary": "Third-ranked dancer Noah says that if he got serious he could rival Bamby and Hamin, but he’s holding back out of courtesy",
     "keywords": [
-     "focused dance practice",
-     "examples",
      "dance ranking",
-     "practice methods"
+     "bravado"
     ],
     "queries": [
-     "Noah focused dance practice examples",
-     "Noah focused dance practice dance ranking"
+     "Noah dance ranking",
+     "Noah bravado"
     ]
    },
    "tw": {
-    "summary": "諾亞想像專注練舞的情況，提到斑比與河玟",
+    "summary": "舞蹈排名第三的諾亞說認真練的話能和斑比、河玟一較高下，只是為了舞蹈擔當的面子才讓位",
     "keywords": [
-     "練舞",
-     "舞蹈組",
      "舞蹈排名",
-     "練習方式"
+     "逞強"
     ],
     "queries": [
-     "諾亞 練舞 舞蹈組",
-     "諾亞 練舞 舞蹈排名"
+     "諾亞 舞蹈排名",
+     "諾亞 逞強"
     ]
    }
   },
@@ -1561,44 +1816,75 @@
   },
   {
    "start": 4794,
-   "ko": "예준과 은호가 4위와 5위를 정한 지 1년 뒤 다시 결정전을 치르는 방안이 나온다",
+   "ko": "은호의 춤이 많이 늘어 긴장된다는 예준이 춤 서열 4, 5위 결정전은 유효 기간이 1년이라 내년에 다시 붙어야 한다고 못 박는다",
    "ja": {
-    "summary": "イェジュンとノア、イェジュンとウノの4位5位決定戦から1年後に再戦する案が出る",
+    "summary": "ウノのダンスが上達して焦るイェジュンが、ダンス序列4位・5位決定戦の有効期間は1年で来年まで再戦なしだと決める",
     "keywords": [
-     "4位5位決定戦",
-     "1年後",
      "ダンス序列",
-     "練習方法"
+     "有効期間"
     ],
     "queries": [
-     "イェジュン 4位5位決定戦 1年後",
-     "イェジュン 4位5位決定戦 ダンス序列"
+     "イェジュン ダンス序列",
+     "イェジュン 有効期間"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah suggest a fourth-versus-fifth rematch one year after Yejun and Eunho’s battle",
+    "summary": "Nervous about how much Eunho has improved, Yejun declares the fourth-place dance title valid for one year, with no rematch until then",
     "keywords": [
-     "fourth-versus-fifth rematch",
-     "one year",
      "dance ranking",
-     "practice methods"
+     "valid for a year"
     ],
     "queries": [
-     "Yejun fourth-versus-fifth rematch one year",
-     "Yejun fourth-versus-fifth rematch dance ranking"
+     "Yejun dance ranking",
+     "Yejun valid for a year"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞提出藝俊與銀虎決定第四第五名後一年再比一次",
+    "summary": "銀虎舞技進步讓藝俊很緊張，他宣布第四、五名決定戰有效期一年，明年才能再比",
     "keywords": [
-     "第四第五名",
-     "一年",
      "舞蹈排名",
-     "練習方式"
+     "有效期"
     ],
     "queries": [
-     "藝俊 第四第五名 一年",
-     "藝俊 第四第五名 舞蹈排名"
+     "藝俊 舞蹈排名",
+     "藝俊 有效期"
+    ]
+   }
+  },
+  {
+   "start": 4909,
+   "ko": "노아가 노래도 거울 보듯 하면 되지 않냐고 하자 하민이 머리로는 이해했는데 말을 안 듣는다고 답했다며 그게 발전이라고 칭찬한다",
+   "ja": {
+    "summary": "ノアが歌も鏡を見るようにやればいいと言うと、ハミンが頭では理解したと答えたと明かし、それが成長だと褒める",
+    "keywords": [
+     "ハミン",
+     "歌の練習"
+    ],
+    "queries": [
+     "ノア ハミン",
+     "ノア 歌の練習"
+    ]
+   },
+   "en": {
+    "summary": "Noah recalls coaching Hamin’s singing and hearing “I understand it in my head,” which he counts as real progress",
+    "keywords": [
+     "Hamin",
+     "vocal practice"
+    ],
+    "queries": [
+     "Noah Hamin",
+     "Noah vocal practice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說教河玟唱歌時，河玟回「腦袋理解了」，他認為這就是進步，大力稱讚",
+    "keywords": [
+     "河玟",
+     "練唱"
+    ],
+    "queries": [
+     "諾亞 河玟",
+     "諾亞 練唱"
     ]
    }
   },
@@ -1689,48 +1975,38 @@
   },
   {
    "start": 5096,
-   "ko": "노아가 보컬 라인 고음 대결에서 1등으로 불린다",
+   "ko": "예준에 이어 은호까지 소환해 고음 대결을 벌인 노아가 보컬 라인 고음 1등은 한노아라고 선언한다",
    "ja": {
-    "summary": "ノア、ボーカルラインの高音対決1位と呼ばれる",
+    "summary": "イェジュンに続きウノまで呼び出して高音対決をしたノアが、ボーカルラインの高音1位はハン・ノアだと宣言する",
     "keywords": [
      "高音対決",
-     "ボーカルライン",
-     "高音1位",
-     "マッヒョンズ"
+     "ボーカルライン"
     ],
     "queries": [
-     "ノア 高音対決 ボーカルライン",
-     "ノア 高音対決 高音1位"
+     "ノア 高音対決",
+     "ノア ボーカルライン"
     ]
    },
    "en": {
-    "summary": "Noah is named first in the vocal line’s high-note contest ranking",
+    "summary": "After out-singing Yejun and even a summoned Eunho in a high-note battle, Noah crowns himself top of the vocal line",
     "keywords": [
-     "high-note contest",
-     "ranking",
-     "vocal line",
-     "high-note winner",
-     "hyung line",
-     "eldest duo"
+     "high note battle",
+     "vocal line"
     ],
     "queries": [
-     "Noah high-note contest ranking",
-     "Noah high-note contest vocal line"
+     "Noah high note battle",
+     "Noah vocal line"
     ]
    },
    "tw": {
-    "summary": "諾亞被稱為主唱組高音對決第一名",
+    "summary": "諾亞先後和藝俊、被召喚來的銀虎比高音，宣布主唱line高音第一名是韓諾亞",
     "keywords": [
      "高音對決",
-     "第一名",
-     "主唱組",
-     "高音冠軍",
-     "大哥組",
-     "大哥line"
+     "主唱line"
     ],
     "queries": [
-     "諾亞 高音對決 第一名",
-     "諾亞 高音對決 主唱組"
+     "諾亞 高音對決",
+     "諾亞 主唱line"
     ]
    }
   },
@@ -1781,38 +2057,38 @@
   },
   {
    "start": 5333,
-   "ko": "예준·노아·은호가 박원의 노력에 넣을 보컬 장식을 고추마요 맛에 비유한다",
+   "ko": "박원의 노력을 부르는 예준과 노아에게 은호가 화음을 어떤 양념으로 칠지 묻자 노아가 고추마요 느낌으로 부탁한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、パク・ウォンのTryのダブリングを唐辛子マヨ味に例える",
+    "summary": "パク・ウォンの「努力」を歌うイェジュンとノアに、ウノがハモリはどんな味付けがいいかと聞き、ノアが唐辛子マヨ風でと頼む",
     "keywords": [
-     "ダブリング",
+     "ハモリ",
      "唐辛子マヨ"
     ],
     "queries": [
-     "イェジュン ダブリング 唐辛子マヨ",
-     "イェジュン ダブリング"
+     "ウノ ハモリ",
+     "ウノ 唐辛子マヨ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho compare the vocal doubling for Park Won’s Try to chili mayo flavor",
+    "summary": "As Yejun and Noah sing Park Won’s “All of My Life,” Eunho asks what seasoning they’d like for his harmonies, and Noah orders chili mayo",
     "keywords": [
-     "vocal doubling",
+     "harmonies",
      "chili mayo"
     ],
     "queries": [
-     "Yejun vocal doubling chili mayo",
-     "Yejun vocal doubling"
+     "Eunho harmonies",
+     "Eunho chili mayo"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎把Park Won Try的疊唱比作辣椒美乃滋口味",
+    "summary": "藝俊和諾亞唱朴元的〈努力〉，銀虎問和聲要加什麼調味，諾亞點了辣椒美乃滋口味",
     "keywords": [
-     "疊唱",
+     "和聲",
      "辣椒美乃滋"
     ],
     "queries": [
-     "藝俊 疊唱 辣椒美乃滋",
-     "藝俊 疊唱"
+     "銀虎 和聲",
+     "銀虎 辣椒美乃滋"
     ]
    }
   },
@@ -1968,38 +2244,38 @@
   },
   {
    "start": 6315,
-   "ko": "예준·노아·은호가 NCT DREAM의 고래를 소개한다",
+   "ko": "NCT DREAM의 고래를 고르자 노아가 또 친구를 소환하냐고 하고 돌고래 예준이 고래 친구들을 소환해 보겠다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、NCT DREAMのDive Into Youを紹介",
+    "summary": "NCT DREAMの「Dive Into You」（クジラの歌）を選ぶと、ノアがまた友達を呼ぶのかと言い、イルカのイェジュンがクジラの友達を召喚すると言う",
     "keywords": [
-     "NCT DREAM",
-     "Dive Into You"
+     "クジラ",
+     "イルカ"
     ],
     "queries": [
-     "イェジュン NCT DREAM Dive Into You",
-     "イェジュン NCT DREAM"
+     "イェジュン クジラ",
+     "イェジュン イルカ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho introduce NCT DREAM’s Dive Into You",
+    "summary": "They pick NCT DREAM’s “Dive Into You,” known in Korean as “Whale,” and dolphin Yejun is teased for summoning his friends again",
     "keywords": [
-     "NCT DREAM",
-     "Dive Into You"
+     "whale",
+     "dolphin"
     ],
     "queries": [
-     "Yejun NCT DREAM Dive Into You",
-     "Yejun NCT DREAM"
+     "Yejun whale",
+     "Yejun dolphin"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎介紹NCT DREAM的Dive Into You",
+    "summary": "選了NCT DREAM的〈Dive Into You〉（韓文名為鯨魚），諾亞說又要召喚朋友啊，海豚藝俊說來召喚鯨魚朋友們",
     "keywords": [
-     "NCT DREAM",
-     "Dive Into You"
+     "鯨魚",
+     "海豚"
     ],
     "queries": [
-     "藝俊 NCT DREAM Dive Into You",
-     "藝俊 NCT DREAM"
+     "藝俊 鯨魚",
+     "藝俊 海豚"
     ]
    }
   },

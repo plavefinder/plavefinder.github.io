@@ -3,82 +3,76 @@
  "date": "2023-12-27",
  "episodes": [
   {
-   "start": 84,
-   "ko": "예준과 은호가 한 사람이 먹는 양을 어디까지 1인분으로 볼지 예고한다",
+   "start": 73,
+   "ko": "은호가 1인분이라는 표현은 개정돼야 한다고 주장하자 예준이 사회적으로 통용되는 기준이 있다고 맞서며 논쟁을 예고한다",
    "ja": {
-    "summary": "イェジュンとウノが1人の食べる量をどこまで1人前と見るか予告する",
+    "summary": "ウノが「1人前」という表現は改定すべきだと主張し、イェジュンが社会的に通用する基準があると対抗して論争を予告する",
     "keywords": [
      "1人前",
-     "論争",
-     "大食い"
+     "論争"
     ],
     "queries": [
-     "イェジュン 1人前 大食い",
-     "イェジュン ウノ 1人前 論争"
+     "ウノ 1人前",
+     "ウノ 論争"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho preview their debate on how much food counts as one serving",
+    "summary": "The term “one serving” needs revising, argues Eunho. There’s a socially accepted standard, counters Yejun, and a debate is on the way",
     "keywords": [
      "one serving",
-     "debate",
-     "big eater"
+     "debate"
     ],
     "queries": [
-     "Yejun one serving debate",
-     "Eunho one serving"
+     "Eunho one serving",
+     "Eunho debate"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎預告將討論一個人吃的份量到哪裡才算「一人份」",
+    "summary": "銀虎主張「一人份」這個說法該修改，藝俊回說社會上有通用標準，預告將展開辯論",
     "keywords": [
      "一人份",
-     "爭論",
-     "大胃王"
+     "辯論"
     ],
     "queries": [
-     "藝俊 一人份 大胃王",
-     "銀虎 一人份 爭論"
+     "銀虎 一人份",
+     "銀虎 辯論"
     ]
    }
   },
   {
    "start": 249,
-   "ko": "예준과 은호가 직접 떠올린 자체 콘텐츠 아이디어를 꺼낸다",
+   "ko": "운동 자컨 반응이 시큰둥했던 은호가 돈까스 김치우동전골을 먹다 플리들과 같이 작사하는 자컨을 떠올려 버블에 곡을 올리고 크레딧도 적었다고 한다",
    "ja": {
-    "summary": "イェジュンとウノが自ら思いついた自主コンテンツのアイデアを披露する",
+    "summary": "筋トレ自主コンテンツの反応が薄かったウノが、とんかつキムチうどん鍋を食べて思いついたPLLIとの共同作詞を実行し、bubbleに曲を上げてクレジットも書いたと話す",
     "keywords": [
-     "自主コンテンツ",
-     "企画",
-     "アイデア"
+     "共同作詞",
+     "bubble"
     ],
     "queries": [
-     "イェジュン 自主コンテンツ 企画",
-     "イェジュン ウノ 自主コンテンツ"
+     "ウノ 共同作詞",
+     "ウノ bubble"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho share self-produced content ideas they came up with themselves",
+    "summary": "PLLI were lukewarm on Eunho’s workout content. Then a hot pot with pork cutlet and kimchi udon sparked an idea: writing lyrics together. He posted the song on bubble, credits and all",
     "keywords": [
-     "self-content",
-     "planning",
-     "idea"
+     "co-writing lyrics",
+     "bubble"
     ],
     "queries": [
-     "Yejun content idea",
-     "Eunho self-content planning"
+     "Eunho co-writing lyrics",
+     "Eunho bubble"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎端出自己想到的自製內容點子",
+    "summary": "銀虎的運動自製內容反應冷淡，吃著豬排泡菜烏龍鍋時想到和PLLI一起寫詞，把歌傳到bubble還附上製作名單",
     "keywords": [
-     "自製內容",
-     "企劃",
-     "點子"
+     "一起寫詞",
+     "bubble"
     ],
     "queries": [
-     "藝俊 自製內容 企劃",
-     "銀虎 自製內容"
+     "銀虎 一起寫詞",
+     "銀虎 bubble"
     ]
    }
   },
@@ -123,6 +117,80 @@
    }
   },
   {
+   "start": 387,
+   "ko": "은호가 예준 대신 하민 버블로 구독을 바꾸자 예준이 단물만 쏙 빼먹고 갈아탔다고 서운해하고 은호는 닭 연기자라며 놀려서 그랬다고 한다",
+   "ja": {
+    "summary": "ウノがbubbleの購読をイェジュンからハミンに変え、イェジュンが甘い汁だけ吸って乗り換えたと拗ね、ウノは「鶏の役者」とからかわれたからだと言う",
+    "keywords": [
+     "bubbleの購読",
+     "乗り換え"
+    ],
+    "queries": [
+     "ウノ bubbleの購読",
+     "ウノ 乗り換え"
+    ]
+   },
+   "en": {
+    "summary": "Eunho switched his bubble subscription from Yejun to Hamin. You drained me dry and moved on, sulks Yejun. You kept teasing me about “chicken actors,” Eunho replies",
+    "keywords": [
+     "bubble subscription",
+     "switched"
+    ],
+    "queries": [
+     "Eunho bubble subscription",
+     "Eunho switched"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把bubble訂閱從藝俊換成河玟，藝俊抱怨他吸完甜頭就跑，銀虎說是因為一直被笑「雞演員」",
+    "keywords": [
+     "bubble訂閱",
+     "換人"
+    ],
+    "queries": [
+     "銀虎 bubble訂閱",
+     "銀虎 換人"
+    ]
+   }
+  },
+  {
+   "start": 456,
+   "ko": "언급해 달라던 하민의 부탁에 예준과 은호가 황새 게임 100m 기록은 일반 포토샵이 아니라 전문가 프로그램으로 만든 것 같다며 놀린다",
+   "ja": {
+    "summary": "名前を出してほしいというハミンの頼みに、イェジュンとウノがコウノトリのゲームの100m記録は普通の画像加工ではなくプロ用ソフトの仕業だとからかう",
+    "keywords": [
+     "コウノトリのゲーム",
+     "画像加工疑惑"
+    ],
+    "queries": [
+     "イェジュン コウノトリのゲーム",
+     "イェジュン 画像加工疑惑"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asked them for a shout-out, so Yejun and Eunho tease him. That 100-meter stork record wasn’t plain Photoshop, it was pro software",
+    "keywords": [
+     "stork game",
+     "Photoshop rumor"
+    ],
+    "queries": [
+     "Yejun stork game",
+     "Yejun Photoshop rumor"
+    ]
+   },
+   "tw": {
+    "summary": "河玟拜託直播時提到他，藝俊和銀虎就調侃鸛鳥遊戲100公尺的紀錄不是一般修圖，是專業軟體做的",
+    "keywords": [
+     "鸛鳥遊戲",
+     "修圖疑雲"
+    ],
+    "queries": [
+     "藝俊 鸛鳥遊戲",
+     "藝俊 修圖疑雲"
+    ]
+   }
+  },
+  {
    "start": 595,
    "ko": "예준과 은호가 꿈에 플리만 나와 주면 된다며 하얀 도화지에 플리를 쓰는 삶을 그린다",
    "ja": {
@@ -163,242 +231,298 @@
    }
   },
   {
-   "start": 719,
-   "ko": "예준과 은호가 음식을 소분하면 기분이 나빠진다는 말에 반응한다",
+   "start": 711,
+   "ko": "밥을 나눠 담아 얼려 둔다는 예준에게 은호가 소분하면 기분이 나빠진다는 명언을 남긴다",
    "ja": {
-    "summary": "イェジュンとウノが食べ物を小分けにすると気分が悪くなるという言葉に反応する",
+    "summary": "ご飯を小分けにして冷凍するというイェジュンに、ウノが「小分けすると気分が悪くなる」という名言を残す",
     "keywords": [
      "小分け",
-     "気分",
-     "大食い"
+     "名言"
     ],
     "queries": [
-     "イェジュン 小分け 大食い",
-     "イェジュン ウノ 小分け 気分"
+     "ウノ 小分け",
+     "ウノ 名言"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho react to the remark that portioning food ruins the mood",
+    "summary": "Yejun divides his rice into portions to freeze. Eunho’s famous words on that? Portioning food puts him in a bad mood",
     "keywords": [
      "portioning",
-     "mood",
-     "big eater"
+     "quote"
     ],
     "queries": [
-     "Yejun portioning food",
-     "Eunho food mood"
+     "Eunho portioning",
+     "Eunho quote"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎對「把食物分裝會讓人心情變差」這句話做出反應",
+    "summary": "藝俊會把飯分裝冷凍，銀虎留下名言說「分裝會讓人心情變差」",
     "keywords": [
      "分裝",
-     "心情",
-     "大胃王"
+     "名言"
     ],
     "queries": [
-     "藝俊 分裝 大胃王",
-     "銀虎 分裝 心情"
+     "銀虎 分裝",
+     "銀虎 名言"
     ]
    }
   },
   {
    "start": 818,
-   "ko": "예준과 은호가 1인분은 본인이 배부른 만큼이라는 기준을 1인 피자에 대입한다",
+   "ko": "은호가 1인분은 본인이 배부른 양이어야 한다며 1인 피자는 다 먹으면 오히려 배가 고파지니 1인분이 아니라고 한다",
    "ja": {
-    "summary": "イェジュンとウノが1人前は自分が満腹になる量だという基準を1人前ピザに当てはめる",
+    "summary": "ウノが1人前は本人が満腹になる量であるべきだとし、1人用ピザは食べ終わるとむしろお腹がすくから1人前ではないと言う",
     "keywords": [
-     "1人前",
-     "満腹感",
-     "ピザ"
+     "1人前の基準",
+     "1人用ピザ"
     ],
     "queries": [
-     "大食い 1人前 基準",
-     "イェジュン 1人前 ピザ"
+     "ウノ 1人前の基準",
+     "ウノ 1人用ピザ"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho apply the standard that one serving is enough to get full to personal pizzas",
+    "summary": "One serving should be whatever fills you up, argues Eunho. A personal pizza leaves him hungrier than before, so it’s not one serving",
     "keywords": [
      "one serving",
-     "fullness",
-     "pizza"
+     "personal pizza"
     ],
     "queries": [
-     "big eater one serving pizza",
-     "Yejun fullness standard"
+     "Eunho one serving",
+     "Eunho personal pizza"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎將「一人份是吃到自己飽的份量」的標準套用到個人披薩上",
+    "summary": "銀虎說一人份應該是吃飽的量，個人披薩吃完反而更餓，所以不算一人份",
     "keywords": [
      "一人份",
-     "飽足感",
-     "披薩"
+     "個人披薩"
     ],
     "queries": [
-     "大胃王 一人份 標準",
-     "藝俊 一人份 披薩"
+     "銀虎 一人份",
+     "銀虎 個人披薩"
     ]
    }
   },
   {
-   "start": 930,
-   "ko": "예준과 은호가 떡볶이 한 통으로 혼자 세 번은 먹을 수 있다고 계산한다",
+   "start": 875,
+   "ko": "예준이 떡볶이 한 통은 세 번에 나눠 먹는 양이라며 먼저 소분해 냉장고에 모셔 둔다고 하자 은호가 킹받는다고 한다",
    "ja": {
-    "summary": "イェジュンとウノがトッポッキ1パックで1人3回は食べられると計算する",
+    "summary": "イェジュンがトッポッキ1つは3回に分ける量だとして先に小分けし冷蔵庫に保管すると言い、ウノがイラッとすると言う",
     "keywords": [
-     "トッポッキ",
-     "1パック",
-     "3食"
+     "トッポッキ1つ",
+     "小分け"
     ],
     "queries": [
-     "イェジュン トッポッキ 3食",
-     "イェジュン ウノ トッポッキ 1パック"
+     "イェジュン トッポッキ1つ",
+     "イェジュン 小分け"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho calculate that one container of tteokbokki can last a single person three meals",
+    "summary": "One tub of tteokbokki is three meals, says Yejun, who portions it out and stores it in the fridge first. Eunho finds that infuriating",
     "keywords": [
-     "tteokbokki",
-     "one container",
-     "three meals"
+     "tub of tteokbokki",
+     "portioning"
     ],
     "queries": [
-     "Yejun tteokbokki three meals",
-     "Eunho tteokbokki"
+     "Yejun tub of tteokbokki",
+     "Yejun portioning"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎計算一盒辣炒年糕一個人可以吃三餐",
+    "summary": "藝俊說一桶辣炒年糕可以吃三次，會先分裝放進冰箱，銀虎聽了超火大",
     "keywords": [
-     "辣炒年糕",
-     "一盒",
-     "三餐"
+     "一桶年糕",
+     "分裝"
     ],
     "queries": [
-     "藝俊 辣炒年糕 三餐",
-     "銀虎 辣炒年糕 一盒"
+     "藝俊 一桶年糕",
+     "藝俊 分裝"
     ]
    }
   },
   {
-   "start": 1143,
-   "ko": "노아가 노라인 직원의 부탁을 들어줄 법하다는 말에 소환된다",
+   "start": 1020,
+   "ko": "놀림받고 삐진 하민이 언급해 달라고도 안 하겠다고 하자 예준과 은호가 기술이 좋다는 칭찬이었다며 달랜다",
    "ja": {
-    "summary": "ノアがノライン社員のお願いなら聞いてくれそうだという言葉で話題にされる",
+    "summary": "からかわれて拗ねたハミンがもう名前を出してとも頼まないと言うと、イェジュンとウノが技術が高いという褒め言葉だったとなだめる",
     "keywords": [
-     "ノライン",
-     "社員",
-     "お願い"
+     "ハミン拗ねる",
+     "なだめる"
     ],
     "queries": [
-     "ノア ノライン お願い",
-     "ノア ノライン 社員"
+     "イェジュン ハミン拗ねる",
+     "イェジュン なだめる"
     ]
    },
    "en": {
-    "summary": "Noah is brought up as someone who would likely grant a No line employee’s request",
+    "summary": "Sulking from the teasing, Hamin says he’ll never ask for a shout-out again. It was a compliment on your skills! coax Yejun and Eunho",
     "keywords": [
-     "No line",
-     "employee",
-     "request"
+     "sulking Hamin",
+     "coaxing"
     ],
     "queries": [
-     "Noah No line request",
-     "Noah employee"
+     "Yejun sulking Hamin",
+     "Yejun coaxing"
     ]
    },
    "tw": {
-    "summary": "諾亞因「感覺會答應諾line員工的請求」而被點名",
+    "summary": "被調侃到鬧彆扭的河玟說再也不拜託提到他，藝俊和銀虎趕緊安撫說是在誇他技術好",
     "keywords": [
-     "諾line",
-     "員工",
-     "請求"
+     "河玟鬧彆扭",
+     "安撫"
     ],
     "queries": [
-     "諾亞 諾line 請求",
-     "諾亞 員工"
+     "藝俊 河玟鬧彆扭",
+     "藝俊 安撫"
+    ]
+   }
+  },
+  {
+   "start": 1122,
+   "ko": "은호가 댓글로 부탁한 동키콩을 노아가 골라 주지 않은 일이 노라인 최대 위기였다며 요즘은 노아를 풀리니형이라고 부른다고 한다",
+   "ja": {
+    "summary": "ウノがコメントで頼んだドンキーコングをノアが選んでくれなかったことがノライン最大の危機だったと話し、PLLIの発音をネタにしたあだ名でノアを呼んでいると言う",
+    "keywords": [
+     "ノラインの危機",
+     "ドンキーコング"
+    ],
+    "queries": [
+     "ウノ ノラインの危機",
+     "ウノ ドンキーコング"
+    ]
+   },
+   "en": {
+    "summary": "Eunho asked Noah in the comments to pick Donkey Kong, and he didn’t. That was No line’s biggest crisis, says Eunho, who now calls Noah by a nickname mocking how he says PLLI",
+    "keywords": [
+     "No line crisis",
+     "Donkey Kong"
+    ],
+    "queries": [
+     "Eunho No line crisis",
+     "Eunho Donkey Kong"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎留言拜託諾亞選咚奇剛卻沒被採納，說這是諾line最大的危機，現在還拿諾亞念錯PLLI的發音幫他取綽號",
+    "keywords": [
+     "諾line危機",
+     "咚奇剛"
+    ],
+    "queries": [
+     "銀虎 諾line危機",
+     "銀虎 咚奇剛"
     ]
    }
   },
   {
    "start": 1220,
-   "ko": "은호가 예준도 동키콩이 귀여워서 매번 고르는 것 아니냐고 묻는다",
+   "ko": "동키콩을 귀여워하는 은호가 예준이 더 좋아한다고 떠넘기자 예준이 노아한테 배운 수법이라며 바로 간파한다",
    "ja": {
-    "summary": "ウノがイェジュンもドンキーコングが可愛いから毎回選んでいるんじゃないかと聞く",
+    "summary": "ドンキーコングが可愛いというウノが、イェジュンの方がもっと好きだと押し付けると、イェジュンがノアに習った手口だとすぐ見抜く",
     "keywords": [
-     "ドンキーコング",
-     "可愛い",
-     "キャラクター"
+     "ノスライティング",
+     "ドンキーコング"
     ],
     "queries": [
-     "イェジュン ドンキーコング キャラ",
-     "イェジュン ドンキーコング 可愛い"
+     "ウノ ノスライティング",
+     "ウノ ドンキーコング"
     ]
    },
    "en": {
-    "summary": "Eunho asks if Yejun also picks Donkey Kong every time because he thinks he’s cute",
+    "summary": "Eunho finds Donkey Kong adorable but claims Yejun loves him even more. You learned that move from Noah, says Yejun, seeing right through it",
     "keywords": [
-     "Donkey Kong",
-     "cute",
-     "character"
+     "Noslighting",
+     "Donkey Kong"
     ],
     "queries": [
-     "Yejun Donkey Kong cute",
+     "Eunho Noslighting",
      "Eunho Donkey Kong"
     ]
    },
    "tw": {
-    "summary": "銀虎問藝俊是不是也覺得咚奇剛很可愛才每次都選牠",
+    "summary": "覺得咚奇剛可愛的銀虎把話推給藝俊，說他更喜歡，藝俊馬上看穿這是跟諾亞學的招數",
     "keywords": [
-     "咚奇剛",
-     "可愛",
-     "角色"
+     "Noslighting",
+     "咚奇剛"
     ],
     "queries": [
-     "藝俊 咚奇剛 角色",
-     "藝俊 咚奇剛 可愛"
+     "銀虎 Noslighting",
+     "銀虎 咚奇剛"
     ]
    }
   },
   {
-   "start": 1441,
-   "ko": "예준과 은호가 귀엽다는 기준을 따지다 현실에서의 다정함을 어필한다",
+   "start": 1380,
+   "ko": "예준과 은호가 둘의 조합 이름을 정하며 인터넷 소설 같다는 인소즈 대신 현실 다정함이라며 현실즈를 밀어 본다",
    "ja": {
-    "summary": "イェジュンとウノが可愛いの基準を論じるうちに、現実での優しさをアピールする",
+    "summary": "イェジュンとウノが2人のコンビ名を決めながら、ネット小説みたいという「インソズ」の代わりに、現実の優しさだからと「現実ズ」を推す",
     "keywords": [
-     "優しさ",
-     "現実",
-     "感覚"
+     "コンビ名",
+     "ネット小説"
     ],
     "queries": [
-     "イェジュン 優しさ 現実",
-     "イェジュン ウノ 優しさ"
+     "イェジュン コンビ名",
+     "イェジュン ネット小説"
     ]
    },
    "en": {
-    "summary": "While debating what counts as cute, Yejun and Eunho highlight their real-life sweetness",
+    "summary": "Choosing a duo name, Yejun and Eunho reject the one that says they’re straight out of a web novel. Their sweetness is real-life, so how about the “Realists”?",
     "keywords": [
-     "sweetness",
-     "real life",
-     "standard"
+     "duo name",
+     "web novel"
     ],
     "queries": [
-     "Yejun real-life sweetness",
-     "Eunho cute standard"
+     "Yejun duo name",
+     "Yejun web novel"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎爭論可愛的標準時，趁機展現自己現實生活中的溫柔",
+    "summary": "藝俊和銀虎討論兩人組合名，不要「網路小說組」，主張是現實中的溫柔，推「現實組」",
     "keywords": [
-     "溫柔",
-     "現實",
-     "標準"
+     "組合名",
+     "網路小說"
     ],
     "queries": [
-     "藝俊 現實溫柔",
-     "銀虎 可愛標準"
+     "藝俊 組合名",
+     "藝俊 網路小說"
+    ]
+   }
+  },
+  {
+   "start": 1461,
+   "ko": "플리밖에 없어서요라는 예준의 버블 대화명을 따라 하고 싶던 은호가 똑같으면 재미없다며 프로틴밖에 없어서요로 바꿨다고 한다",
+   "ja": {
+    "summary": "「PLLIしかいないので」というイェジュンのbubbleの一言をまねしたかったウノが、同じではつまらないと「プロテインしかないので」に変えたと話す",
+    "keywords": [
+     "bubbleの一言",
+     "プロテイン"
+    ],
+    "queries": [
+     "ウノ bubbleの一言",
+     "ウノ プロテイン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s bubble status says he has nothing but PLLI. Eunho wanted to copy it, but the same line is no fun, so his says he has nothing but protein",
+    "keywords": [
+     "bubble status",
+     "protein"
+    ],
+    "queries": [
+     "Eunho bubble status",
+     "Eunho protein"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎想模仿藝俊bubble的「我只有PLLI」，但一模一樣不好玩，就改成「我只有蛋白粉」",
+    "keywords": [
+     "bubble狀態",
+     "蛋白粉"
+    ],
+    "queries": [
+     "銀虎 bubble狀態",
+     "銀虎 蛋白粉"
     ]
    }
   },
@@ -483,122 +607,224 @@
    }
   },
   {
-   "start": 1817,
-   "ko": "예준이 비글부터 도베르만까지 자신과 닮은 큰 강아지 후보에 오른다",
+   "start": 1700,
+   "ko": "강아지라면 도베르만이라는 예준이 뚝스들의 웃음을 사고 은호가 리트리버, 시골잡종, 보더콜리를 차례로 권한다",
    "ja": {
-    "summary": "イェジュンがビーグルからドーベルマンまで、自分に似た大型犬候補に挙がる",
+    "summary": "犬ならドーベルマンだというイェジュンがスタッフに笑われ、ウノがレトリバー、田舎の雑種、ボーダーコリーを次々勧める",
     "keywords": [
      "ドーベルマン",
-     "ビーグル",
-     "大型犬"
+     "ボーダーコリー"
     ],
     "queries": [
-     "イェジュン 犬種 何",
-     "イェジュン ドーベルマン 大型犬"
+     "イェジュン ドーベルマン",
+     "イェジュン ボーダーコリー"
     ]
    },
    "en": {
-    "summary": "Yejun gets put into the lineup of big dogs he resembles, from beagle to Doberman",
+    "summary": "If he were a dog, he’d be a Doberman, says Yejun, and the staff crack up. Eunho suggests a retriever, a country mutt, then a border collie",
     "keywords": [
      "Doberman",
-     "beagle",
-     "big dog"
+     "border collie"
     ],
     "queries": [
-     "Yejun dog breed",
-     "Yejun Doberman"
+     "Yejun Doberman",
+     "Yejun border collie"
     ]
    },
    "tw": {
-    "summary": "藝俊從米格魯到杜賓犬，入列像自己的大型犬候選名單",
+    "summary": "藝俊說自己如果是狗就是杜賓，惹得工作人員大笑，銀虎依序推薦黃金獵犬、鄉下土狗、邊境牧羊犬",
     "keywords": [
-     "杜賓犬",
-     "米格魯",
-     "大型犬"
+     "杜賓",
+     "邊境牧羊犬"
     ],
     "queries": [
-     "藝俊 像什麼狗",
-     "藝俊 杜賓犬"
+     "藝俊 杜賓",
+     "藝俊 邊境牧羊犬"
     ]
    }
   },
   {
-   "start": 1967,
-   "ko": "은호가 샤워할 때 씻지 말고 춤 각을 맞추라는 주문에 황당해한다",
+   "start": 1805,
+   "ko": "예준과 은호의 조합 이름 후보로 엉댕즈, 꾹꾸즈, 아니즈, 치즈가 쏟아지고 예준은 자기가 왜 엉이냐고 따진다",
    "ja": {
-    "summary": "ウノがシャワーの時に洗わずにダンスの角度を合わせろという注文に呆れる",
+    "summary": "イェジュンとウノのコンビ名候補に、おしりを連想させる「オンデンズ」や「チーズ」などが次々出て、イェジュンがなぜ自分が「オン」なのかと抗議する",
     "keywords": [
-     "シャワー",
-     "ダンス",
-     "角度"
+     "コンビ名",
+     "候補"
     ],
     "queries": [
-     "ウノ シャワー ダンス練習",
-     "ウノ シャワー ダンス"
+     "イェジュン コンビ名",
+     "イェジュン 候補"
     ]
    },
    "en": {
-    "summary": "Eunho is dumbfounded by the demand to practice dance angles instead of washing in the shower",
+    "summary": "Duo name ideas for Yejun and Eunho pour in, from a butt-themed pun to “Cheese.” Why am I the butt half? protests Yejun",
     "keywords": [
-     "shower",
-     "dance",
-     "angles"
+     "duo name",
+     "ideas"
     ],
     "queries": [
-     "Eunho shower dance practice",
-     "Eunho dance angles"
+     "Yejun duo name",
+     "Yejun ideas"
     ]
    },
    "tw": {
-    "summary": "銀虎對洗澡時別洗了快對舞蹈角度的要求感到傻眼",
+    "summary": "藝俊和銀虎的組合名候選接連出現，有「屁屁組」也有「起司」，藝俊抗議為什麼自己是屁股那一半",
     "keywords": [
-     "洗澡",
-     "跳舞",
-     "角度"
+     "組合名",
+     "候選"
     ],
     "queries": [
-     "銀虎 洗澡 練舞",
-     "銀虎 洗澡 舞蹈角度"
+     "藝俊 組合名",
+     "藝俊 候選"
     ]
    }
   },
   {
-   "start": 2072,
-   "ko": "은호가 춤을 잘 춘다는 반응에 본업이 댄스 가수라고 강조한다",
+   "start": 1903,
+   "ko": "어디에도 속하지 않는 자유로운 영혼이라는 은호에게 예준이 노아 앞에서는 늘 최선을 다하겠습니다 형님이라고 하지 않냐고 폭로한다",
    "ja": {
-    "summary": "ウノがダンスが上手いという反応に、本業はダンス歌手だと強調する",
+    "summary": "どこにも属さない自由な魂だと言うウノに、イェジュンがノアの前ではいつも「最善を尽くします、兄さん」と言うくせにと暴露する",
+    "keywords": [
+     "自由な魂",
+     "ノライン"
+    ],
+    "queries": [
+     "ウノ 自由な魂",
+     "ウノ ノライン"
+    ]
+   },
+   "en": {
+    "summary": "I’m a free spirit who belongs to no line, claims Eunho. In front of Noah, you’re always “I’ll do my best, hyung!” Yejun reveals",
+    "keywords": [
+     "free spirit",
+     "No line"
+    ],
+    "queries": [
+     "Eunho free spirit",
+     "Eunho No line"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎自稱不屬於任何line的自由靈魂，藝俊爆料他在諾亞面前總是說「我會全力以赴，大哥」",
+    "keywords": [
+     "自由靈魂",
+     "諾line"
+    ],
+    "queries": [
+     "銀虎 自由靈魂",
+     "銀虎 諾line"
+    ]
+   }
+  },
+  {
+   "start": 1946,
+   "ko": "은호가 노아에게 샤워할 때야말로 라인이 보이니 씻으면서 춤 각을 맞추라는 조언을 들었다며 황당해한다",
+   "ja": {
+    "summary": "ウノがノアから、シャワー中こそラインが見えるから洗いながらダンスの角度を合わせろと助言されたと呆れる",
+    "keywords": [
+     "シャワー中にダンス",
+     "ノアの助言"
+    ],
+    "queries": [
+     "ウノ シャワー中にダンス",
+     "ウノ ノアの助言"
+    ]
+   },
+   "en": {
+    "summary": "Practice your dance angles in the shower, when you can really see your lines. That’s Noah’s advice, and Eunho is baffled",
+    "keywords": [
+     "dancing in the shower",
+     "Noah’s advice"
+    ],
+    "queries": [
+     "Eunho dancing in the shower",
+     "Eunho Noah’s advice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說諾亞建議他洗澡時最看得清線條，要邊洗邊練舞蹈角度，讓他傻眼",
+    "keywords": [
+     "洗澡練舞",
+     "諾亞的建議"
+    ],
+    "queries": [
+     "銀虎 洗澡練舞",
+     "銀虎 諾亞的建議"
+    ]
+   }
+  },
+  {
+   "start": 2046,
+   "ko": "은호가 사위 대결을 겨냥해 춤을 선보이자 예준이 저희 댄스 가수라고 하고 둘 다 기본기는 되는데 응용이 안 된다고 털어놓는다",
+   "ja": {
+    "summary": "ウノがダンスを見せると、イェジュンが自分たちはダンス歌手だと言い、2人とも基本はできるのに応用ができないと打ち明ける",
     "keywords": [
      "ダンス歌手",
-     "褒める",
-     "競争"
+     "基本と応用"
     ],
     "queries": [
-     "ウノ ダンス歌手 競争",
-     "ウノ ダンス歌手 褒める"
+     "イェジュン ダンス歌手",
+     "イェジュン 基本と応用"
     ]
    },
    "en": {
-    "summary": "Reacting to praise for his dancing, Eunho emphasizes that he’s a dance singer by profession",
+    "summary": "Eunho shows off some moves. We’re dance singers, after all, says Yejun. They both admit they’ve got the basics, just not the applying part",
     "keywords": [
-     "dance singer",
-     "praise",
-     "rivalry"
+     "dance singers",
+     "basics"
     ],
     "queries": [
-     "Eunho dance singer",
-     "Eunho dance praise"
+     "Yejun dance singers",
+     "Yejun basics"
     ]
    },
    "tw": {
-    "summary": "面對跳舞很強的反應，銀虎強調自己本業就是唱跳歌手",
+    "summary": "銀虎秀舞，藝俊說「我們可是舞蹈歌手」，兩人坦承基本功還行，就是不會應用",
     "keywords": [
-     "唱跳歌手",
-     "誇獎",
-     "競爭"
+     "舞蹈歌手",
+     "基本功"
     ],
     "queries": [
-     "銀虎 唱跳歌手 競爭",
-     "銀虎 唱跳歌手 誇獎"
+     "藝俊 舞蹈歌手",
+     "藝俊 基本功"
+    ]
+   }
+  },
+  {
+   "start": 2157,
+   "ko": "예준과 은호가 기본기 스텝을 밟으며 3분짜리 안무에서 자기들 파트만이라도 이런 동작을 넣어 달라고 댄스 라인에게 부탁한다",
+   "ja": {
+    "summary": "イェジュンとウノが基本ステップを踏みながら、3分の振り付けの中で自分たちのパートだけでもこういう動きを入れてほしいとダンスラインに頼む",
+    "keywords": [
+     "振り付けのお願い",
+     "エアロビクス"
+    ],
+    "queries": [
+     "イェジュン 振り付けのお願い",
+     "イェジュン エアロビクス"
+    ]
+   },
+   "en": {
+    "summary": "Doing basic steps, Yejun and Eunho beg the dance line to work these into the choreography, at least for their own parts. It’s not aerobics, it’s fundamentals!",
+    "keywords": [
+     "choreography request",
+     "aerobics"
+    ],
+    "queries": [
+     "Yejun choreography request",
+     "Yejun aerobics"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和銀虎踩著基本步，拜託舞蹈擔當至少在他們的部分放這種動作，強調這不是有氧是基本功",
+    "keywords": [
+     "編舞請求",
+     "有氧"
+    ],
+    "queries": [
+     "藝俊 編舞請求",
+     "藝俊 有氧"
     ]
    }
   },
@@ -643,171 +869,261 @@
    }
   },
   {
-   "start": 2395,
-   "ko": "예준과 은호가 굴뚝 아저씨 덕에 뚝수라는 별명이 생긴 과정을 풀어낸다",
+   "start": 2321,
+   "ko": "은호가 연습생 때 목소리를 뺏기는 게임에서 아직도 아저씨라 불러보시지라는 굴뚝스의 말뜻을 모르고 바로 아저씨라고 불렀다고 회상한다",
    "ja": {
-    "summary": "イェジュンとウノが「煙突おじさん」の話から、ノアがトゥクスという呼び名をつけた経緯を振り返る",
+    "summary": "ウノが練習生時代の声を奪われるゲームで、「まだおじさんと呼んでみるか」というクルトゥクスの脅しの意味がわからず、すぐおじさんと呼んだと振り返る",
     "keywords": [
-     "煙突おじさん",
+     "クルトゥクス",
+     "おじさん"
+    ],
+    "queries": [
+     "ウノ クルトゥクス",
+     "ウノ おじさん"
+    ]
+   },
+   "en": {
+    "summary": "Back in trainee days, Gulttuks dared Eunho to “call me ahjussi one more time” in the voice-stealing game. Missing the point, he did it right away",
+    "keywords": [
+     "Gulttuks",
+     "ahjussi"
+    ],
+    "queries": [
+     "Eunho Gulttuks",
+     "Eunho ahjussi"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎回憶練習生時期玩被奪走聲音的遊戲，Gulttuks說「你再叫大叔試試看」，他沒聽懂，馬上就叫了大叔",
+    "keywords": [
+     "Gulttuks",
+     "大叔"
+    ],
+    "queries": [
+     "銀虎 Gulttuks",
+     "銀虎 大叔"
+    ]
+   }
+  },
+  {
+   "start": 2373,
+   "ko": "노아가 굴뚝 아저씨에게서 따온 뚝스라는 별명을 지었다며 예준이 수줍음이 많은 굴뚝 아저씨에게 샤뚝스라는 새 별명을 붙인다",
+   "ja": {
+    "summary": "ノアがクルトゥクスおじさんから「トゥクス」というあだ名を作ったと話し、イェジュンが恥ずかしがり屋のおじさんに「シャイ」を足した新しいあだ名を付ける",
+    "keywords": [
      "トゥクス",
-     "あだ名",
-     "Dduks"
+     "あだ名"
     ],
     "queries": [
-     "イェジュン 煙突おじさん あだ名",
-     "イェジュン ウノ トゥクス 由来",
-     "ノア トゥクス 由来"
+     "イェジュン トゥクス",
+     "イェジュン あだ名"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho explain how Noah came up with the nickname Dduks from the story of the chimney uncle",
+    "summary": "Noah coined “Dduks” from Gulttuks. And since he’s so shy, Yejun gives Gulttuks a new name with “shy” built in",
     "keywords": [
-     "chimney uncle",
      "Dduks",
-     "nickname",
-     "Dduksu"
+     "nickname"
     ],
     "queries": [
-     "Yejun chimney uncle Dduks",
-     "Eunho Dduks origin",
-     "Noah Dduks origin"
+     "Yejun Dduks",
+     "Yejun nickname"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎回顧煙囪大叔的故事，以及諾亞怎麼因此取了Dduks這個綽號",
+    "summary": "藝俊說諾亞從Gulttuks取了「Dduks」這綽號，又幫害羞的Gulttuks加上「shy」取新綽號",
     "keywords": [
-     "煙囪大叔",
      "Dduks",
-     "綽號",
-     "Dduksu"
+     "綽號"
     ],
     "queries": [
-     "藝俊 煙囪大叔 綽號",
-     "銀虎 Dduks 由來",
-     "諾亞 Dduks 由來"
+     "藝俊 Dduks",
+     "藝俊 綽號"
     ]
    }
   },
   {
-   "start": 2496,
-   "ko": "은호가 고등어 제철을 예로 들며 예준이 맛있는 것만 골라 먹는다고 감탄한다",
+   "start": 2470,
+   "ko": "다이어트 대신 보양식단을 한다는 예준이 수산물에 제철이 있듯 자기는 1월부터 12월까지 늘 제철이라고 해 은호를 웃긴다",
    "ja": {
-    "summary": "ウノがサバの旬を例に挙げ、イェジュンは美味しいものだけ選んで食べると感心する",
+    "summary": "ダイエットの代わりに「滋養食」を続けるというイェジュンが、魚に旬があるように自分は1月から12月までずっと旬だと言い、ウノを笑わせる",
     "keywords": [
-     "サバ",
-     "旬",
-     "グルメ"
+     "滋養食",
+     "旬"
     ],
     "queries": [
-     "イェジュン サバ グルメ",
-     "イェジュン サバ 旬"
+     "イェジュン 滋養食",
+     "イェジュン 旬"
     ]
    },
    "en": {
-    "summary": "Using mackerel season as an example, Eunho marvels that Yejun only eats the best food",
+    "summary": "Instead of dieting, Yejun’s on a “nourishing meal plan.” Fish have seasons, and he’s in season January through December, he says, cracking Eunho up",
     "keywords": [
-     "mackerel",
-     "in season",
-     "foodie"
+     "nourishing meal plan",
+     "in season"
     ],
     "queries": [
-     "Yejun mackerel foodie",
-     "Eunho Yejun eating"
+     "Yejun nourishing meal plan",
+     "Yejun in season"
     ]
    },
    "tw": {
-    "summary": "銀虎舉鯖魚產季為例，佩服藝俊只挑好吃的吃",
+    "summary": "不減肥而實行「養生菜單」的藝俊說，海鮮有產季，而自己1月到12月都是當季，逗笑銀虎",
     "keywords": [
-     "鯖魚",
-     "當季",
-     "美食家"
+     "養生菜單",
+     "當季"
     ],
     "queries": [
-     "藝俊 鯖魚 美食家",
-     "銀虎 藝俊 挑美食"
+     "藝俊 養生菜單",
+     "藝俊 當季"
     ]
    }
   },
   {
-   "start": 2784,
-   "ko": "예준과 은호가 춘장 프리라는 괴상한 단어가 나왔다며 웃는다",
+   "start": 2528,
+   "ko": "닭가슴살은 요리가 아니라 재료라는 예준의 주장에 은호가 충격을 받고 예준은 2024년이니 재료 말고 요리를 먹으라고 한다",
    "ja": {
-    "summary": "イェジュンとウノが「チュンジャンフリー」という変な言葉が出たと言って笑う",
+    "summary": "鶏むね肉は料理ではなく材料だというイェジュンの主張にウノが衝撃を受け、イェジュンはもう2024年なのだから材料ではなく料理を食べろと言う",
     "keywords": [
-     "チュンジャンフリー",
-     "チャジャン麺",
-     "新造語"
+     "鶏むね肉",
+     "材料"
     ],
     "queries": [
-     "イェジュン チュンジャンフリー 新造語",
-     "ウノ チュンジャンフリー"
+     "イェジュン 鶏むね肉",
+     "イェジュン 材料"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho laugh at the bizarre phrase “chunjang-free” popping up",
+    "summary": "Chicken breast isn’t a dish, it’s an ingredient, declares Yejun, to Eunho’s shock. It’s almost 2024, so eat food, not ingredients",
     "keywords": [
-     "chunjang-free",
-     "jjajangmyeon",
-     "slang"
+     "chicken breast",
+     "ingredient"
     ],
     "queries": [
-     "Yejun chunjang-free",
-     "Eunho jjajangmyeon slang"
+     "Yejun chicken breast",
+     "Yejun ingredient"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎笑說竟然出現了「春醬free」這種奇怪的詞",
+    "summary": "藝俊主張雞胸肉不是料理是食材，銀虎大受衝擊，藝俊說都要2024年了，別吃食材要吃料理",
     "keywords": [
-     "春醬free",
-     "炸醬麵",
-     "新造詞"
+     "雞胸肉",
+     "食材"
     ],
     "queries": [
-     "藝俊 春醬free 新造詞",
-     "銀虎 春醬free"
+     "藝俊 雞胸肉",
+     "藝俊 食材"
     ]
    }
   },
   {
-   "start": 2852,
-   "ko": "예준과 은호가 밥알 모양이면 밥인지 연기하는 곤약인지 논쟁한다",
+   "start": 2605,
+   "ko": "은호가 글루텐 프리 빵과 노슈거 케첩으로 만든 햄버거를 자랑하자 예준이 케첩 연기자, 빵 연기자라며 그냥 빵을 먹으라고 한다",
    "ja": {
-    "summary": "イェジュンとウノが米粒の形ならご飯なのか、演技するこんにゃくなのか論争する",
+    "summary": "ウノがグルテンフリーのパンと砂糖不使用ケチャップで作ったハンバーガーを自慢すると、イェジュンが「ケチャップの役者」「パンの役者」だと言い、普通のパンを食べろと言う",
+    "keywords": [
+     "グルテンフリー",
+     "役者"
+    ],
+    "queries": [
+     "ウノ グルテンフリー",
+     "ウノ 役者"
+    ]
+   },
+   "en": {
+    "summary": "Eunho brags about his burger with gluten-free bread and no-sugar ketchup. Ketchup actor! Bread actor! says Yejun. Just eat real bread",
+    "keywords": [
+     "gluten-free",
+     "actor"
+    ],
+    "queries": [
+     "Eunho gluten-free",
+     "Eunho actor"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎炫耀用無麩質麵包和無糖番茄醬做的漢堡，藝俊說那是「番茄醬演員」「麵包演員」，要他吃普通麵包",
+    "keywords": [
+     "無麩質",
+     "演員"
+    ],
+    "queries": [
+     "銀虎 無麩質",
+     "銀虎 演員"
+    ]
+   }
+  },
+  {
+   "start": 2730,
+   "ko": "짜장면을 너무 사랑하는 은호가 0칼로리 짜장면을 만들어 달라며 춘장 프리라는 말까지 지어내자 예준이 다음 생에 기대하라고 한다",
+   "ja": {
+    "summary": "ジャージャー麺を愛するウノが、0カロリージャージャー麺を作ってほしいと「チュンジャンフリー」という言葉まで生み出し、イェジュンが来世に期待しろと言う",
+    "keywords": [
+     "0カロリージャージャー麺",
+     "造語"
+    ],
+    "queries": [
+     "ウノ 0カロリージャージャー麺",
+     "ウノ 造語"
+    ]
+   },
+   "en": {
+    "summary": "Jjajangmyeon-obsessed Eunho wants a zero-calorie version and even coins the term “chunjang-free.” Try your next life, says Yejun",
+    "keywords": [
+     "zero-calorie jjajangmyeon",
+     "made-up word"
+    ],
+    "queries": [
+     "Eunho zero-calorie jjajangmyeon",
+     "Eunho made-up word"
+    ]
+   },
+   "tw": {
+    "summary": "超愛炸醬麵的銀虎希望有零卡炸醬麵，還發明「無春醬」這個詞，藝俊要他期待下輩子",
+    "keywords": [
+     "零卡炸醬麵",
+     "自創詞"
+    ],
+    "queries": [
+     "銀虎 零卡炸醬麵",
+     "銀虎 自創詞"
+    ]
+   }
+  },
+  {
+   "start": 2815,
+   "ko": "곤약밥은 밥알 모양만 흉내 낸 연기자이니 밥곤약이라고 써야 한다는 예준의 논리에 은호가 완전히 납득한다",
+   "ja": {
+    "summary": "こんにゃくご飯は米粒の形をまねた役者だから「ご飯こんにゃく」と書くべきだというイェジュンの理屈に、ウノが完全に納得する",
     "keywords": [
      "こんにゃくご飯",
-     "米粒",
-     "形",
-     "食事"
+     "役者"
     ],
     "queries": [
-     "ご飯のフリをするこんにゃく",
-     "イェジュン こんにゃくご飯"
+     "イェジュン こんにゃくご飯",
+     "イェジュン 役者"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho debate whether konjac shaped like rice grains is rice or just acting like it",
+    "summary": "Konjac rice just mimics the shape of rice. It’s an actor, so call it “rice konjac,” argues Yejun, and Eunho is fully convinced",
     "keywords": [
      "konjac rice",
-     "rice grain",
-     "shape",
-     "diet"
+     "actor"
     ],
     "queries": [
-     "konjac acting like rice",
-     "Yejun konjac rice"
+     "Yejun konjac rice",
+     "Yejun actor"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎爭論做成米粒形狀的到底算飯還是演戲的蒟蒻",
+    "summary": "藝俊說蒟蒻飯只是模仿飯粒形狀的演員，應該叫「飯蒟蒻」，銀虎完全被說服",
     "keywords": [
      "蒟蒻飯",
-     "米粒",
-     "形狀",
-     "飲食"
+     "演員"
     ],
     "queries": [
-     "裝成飯的蒟蒻",
-     "藝俊 蒟蒻飯"
+     "藝俊 蒟蒻飯",
+     "藝俊 演員"
     ]
    }
   },
@@ -985,87 +1301,112 @@
   },
   {
    "start": 3346,
-   "ko": "은호가 닭가슴살은 음식이 아니라 재료라는 말에 파프리카 같은 채소를 더한다",
+   "ko": "은호가 월요일 점저로 닭가슴살을 넣은 월남쌈을 고르고 자기 전에 배고픈 걸 참아야 살이 빠진다고 하자 예준은 자기는 참지 않는다고 한다",
    "ja": {
-    "summary": "ウノが鶏胸肉は料理じゃなく材料だという言葉にパプリカなどの野菜を足す",
+    "summary": "ウノが月曜の遅い昼食に鶏むね肉入り生春巻きを選び、寝る前の空腹を我慢しないと痩せないと言うと、イェジュンは自分は我慢しないと言う",
     "keywords": [
-     "鶏胸肉",
-     "パプリカ",
-     "昼食",
-     "食事"
+     "生春巻き",
+     "ダイエット"
     ],
     "queries": [
-     "ウノ 鶏胸肉 昼食",
-     "ウノ 鶏胸肉 パプリカ"
+     "ウノ 生春巻き",
+     "ウノ ダイエット"
     ]
    },
    "en": {
-    "summary": "Hearing that chicken breast is an ingredient not a meal, Eunho adds veggies like bell peppers",
+    "summary": "For his Monday late lunch, Eunho picks rice paper rolls with chicken breast. You have to bear the hunger before bed to lose weight. I don’t bear it, says Yejun",
     "keywords": [
-     "chicken breast",
-     "bell pepper",
-     "lunch",
+     "rice paper rolls",
      "diet"
     ],
     "queries": [
-     "Eunho chicken breast ingredient",
-     "Eunho bell pepper"
+     "Eunho rice paper rolls",
+     "Eunho diet"
     ]
    },
    "tw": {
-    "summary": "聽到雞胸肉不算料理只算食材的話，銀虎便加了甜椒等蔬菜",
+    "summary": "銀虎星期一的午晚餐選了包雞胸肉的越南春捲，說要忍住睡前的飢餓才會瘦，藝俊說自己從不忍耐",
     "keywords": [
-     "雞胸肉",
-     "甜椒",
-     "午餐",
-     "飲食"
+     "越南春捲",
+     "減肥菜單"
     ],
     "queries": [
-     "銀虎 雞胸肉 食材",
-     "銀虎 甜椒"
+     "銀虎 越南春捲",
+     "銀虎 減肥菜單"
     ]
    }
   },
   {
    "start": 3410,
-   "ko": "예준이 월요일 점심 돈까스를 러닝머신 50분짜리로 환산한다",
+   "ko": "예준이 월요일 점심으로 돈까스와 쫄면을 고르자 은호가 러닝머신 50분짜리라고 따지지만 예준은 안 타도 된다며 보양식이라고 우긴다",
    "ja": {
-    "summary": "イェジュンが月曜昼のトンカツをランニングマシン50分分に換算する",
+    "summary": "イェジュンが月曜の昼食にとんかつとチョル麺を選ぶと、ウノがランニングマシン50分ぶんだと計算するが、イェジュンは走らなくていい、滋養食だと言い張る",
     "keywords": [
-     "トンカツ",
-     "ランニングマシン",
-     "50分",
-     "食事"
+     "とんかつ",
+     "ランニングマシン50分"
     ],
     "queries": [
-     "イェジュン トンカツ 運動 何分",
-     "イェジュン トンカツ ランニングマシン"
+     "イェジュン とんかつ",
+     "イェジュン ランニングマシン50分"
     ]
    },
    "en": {
-    "summary": "Yejun converts a Monday lunch pork cutlet into 50 minutes on the treadmill",
+    "summary": "Pork cutlet and spicy chewy noodles for Yejun’s Monday lunch. That’s 50 minutes on the treadmill, calculates Eunho. No need, it’s nourishing food, insists Yejun",
     "keywords": [
      "pork cutlet",
-     "treadmill",
-     "50 minutes",
-     "diet"
+     "50-minute treadmill"
     ],
     "queries": [
-     "Yejun pork cutlet treadmill",
-     "Yejun 50 minutes"
+     "Yejun pork cutlet",
+     "Yejun 50-minute treadmill"
     ]
    },
    "tw": {
-    "summary": "藝俊把週一午餐的炸豬排換算成跑步機50分鐘",
+    "summary": "藝俊星期一午餐選豬排和Q彈辣拌麵，銀虎說那等於跑步機50分鐘，藝俊堅稱不用跑，這是養生餐",
     "keywords": [
-     "炸豬排",
-     "跑步機",
-     "50分鐘",
-     "飲食"
+     "豬排",
+     "跑步機50分鐘"
     ],
     "queries": [
-     "藝俊 炸豬排 運動幾分鐘",
-     "藝俊 跑步機"
+     "藝俊 豬排",
+     "藝俊 跑步機50分鐘"
+    ]
+   }
+  },
+  {
+   "start": 3476,
+   "ko": "돈까스와 쫄면이면 1,400칼로리라며 저녁은 우유 한 잔을 권하는 은호에게 예준이 장난하냐며 닭볶음탕을 적는다",
+   "ja": {
+    "summary": "とんかつとチョル麺で1400カロリーだから夕食は牛乳1杯でと勧めるウノに、イェジュンがふざけているのかと言い、鶏の辛煮込みを書く",
+    "keywords": [
+     "1400カロリー",
+     "鶏の辛煮込み"
+    ],
+    "queries": [
+     "イェジュン 1400カロリー",
+     "イェジュン 鶏の辛煮込み"
+    ]
+   },
+   "en": {
+    "summary": "That lunch was already 1,400 calories, so maybe just a glass of milk for dinner? suggests Eunho. Are you kidding? says Yejun, writing down spicy braised chicken",
+    "keywords": [
+     "1,400 calories",
+     "spicy braised chicken"
+    ],
+    "queries": [
+     "Yejun 1,400 calories",
+     "Yejun spicy braised chicken"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎算出豬排加拌麵有1400大卡，建議晚餐喝杯牛奶就好，藝俊說開什麼玩笑，寫下辣燉雞",
+    "keywords": [
+     "1400大卡",
+     "辣燉雞"
+    ],
+    "queries": [
+     "藝俊 1400大卡",
+     "藝俊 辣燉雞"
     ]
    }
   },
@@ -1156,131 +1497,150 @@
    }
   },
   {
-   "start": 3765,
-   "ko": "은호가 화요일 아침 메뉴로 간장계란밥을 꼽는다",
+   "start": 3685,
+   "ko": "바닐라 아이스크림까지 더한 예준이 음식만 잘 먹으면 영양제는 필요 없다고 하고 지방이 너무 많다는 은호에게 지방 방송은 꺼 달라고 받아친다",
    "ja": {
-    "summary": "ウノが火曜の朝食メニューに醤油卵ご飯を挙げる",
+    "summary": "バニラアイスまで加えたイェジュンが、ちゃんと食べればサプリは不要だと言い、脂肪が多すぎるというウノに「地方（脂肪）放送」は消してくださいと切り返す",
     "keywords": [
-     "醤油卵ご飯",
-     "火曜日",
-     "朝食",
-     "食事"
+     "ダジャレ",
+     "バニラアイス"
     ],
     "queries": [
-     "ウノ 醤油卵ご飯 レシピ",
-     "ウノ 醤油卵ご飯 朝食"
+     "イェジュン ダジャレ",
+     "イェジュン バニラアイス"
     ]
    },
    "en": {
-    "summary": "Eunho picks soy sauce egg rice as his Tuesday breakfast menu",
+    "summary": "Adding vanilla ice cream, Yejun says good food means no supplements. Too much fat, says Eunho. Yejun fires back with a pun on “fat” and “local” broadcasts: please turn it off",
     "keywords": [
-     "soy sauce egg rice",
-     "Tuesday",
-     "breakfast",
-     "diet"
+     "wordplay",
+     "vanilla ice cream"
     ],
     "queries": [
-     "Eunho soy sauce egg rice recipe",
-     "Eunho Tuesday breakfast"
+     "Yejun wordplay",
+     "Yejun vanilla ice cream"
     ]
    },
    "tw": {
-    "summary": "銀虎把醬油雞蛋拌飯選為星期二的早餐菜單",
+    "summary": "連香草冰淇淋都加上的藝俊說好好吃飯就不需要營養品，銀虎說脂肪太多，他用韓文「脂肪」和「地方」同音回說「地方電台請關掉」",
     "keywords": [
-     "醬油雞蛋拌飯",
-     "星期二",
-     "早餐",
-     "飲食"
+     "諧音梗",
+     "香草冰淇淋"
     ],
     "queries": [
-     "銀虎 醬油雞蛋拌飯 食譜",
-     "銀虎 星期二早餐"
+     "藝俊 諧音梗",
+     "藝俊 香草冰淇淋"
+    ]
+   }
+  },
+  {
+   "start": 3765,
+   "ko": "은호가 화요일 아침 간장계란밥을 흰자만 넣어 만든다고 하자 예준이 노른자는 누가 훔쳐 갔냐며 장난하냐고 따진다",
+   "ja": {
+    "summary": "ウノが火曜の朝は卵かけしょうゆご飯を白身だけで作ると言うと、イェジュンが黄身は誰が盗んだのか、ふざけているのかと問い詰める",
+    "keywords": [
+     "しょうゆ卵ご飯",
+     "黄身"
+    ],
+    "queries": [
+     "ウノ しょうゆ卵ご飯",
+     "ウノ 黄身"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s Tuesday breakfast is soy sauce egg rice, egg whites only. Who stole the yolk? demands Yejun. Are you kidding me?",
+    "keywords": [
+     "soy sauce egg rice",
+     "yolk"
+    ],
+    "queries": [
+     "Eunho soy sauce egg rice",
+     "Eunho yolk"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎星期二早餐的醬油雞蛋飯只放蛋白，藝俊質問蛋黃被誰偷了、是在開玩笑嗎",
+    "keywords": [
+     "醬油雞蛋飯",
+     "蛋黃"
+    ],
+    "queries": [
+     "銀虎 醬油雞蛋飯",
+     "銀虎 蛋黃"
     ]
    }
   },
   {
    "start": 3865,
-   "ko": "은호가 간장계란밥 재료에 0칼로리 오일까지 적는다",
+   "ko": "은호가 간장계란밥에 0칼로리 스프레이 오일을 쓴다고 하자 예준이 기름 연기자까지 있다며 세상에 연기자가 왜 이렇게 많냐고 한다",
    "ja": {
-    "summary": "ウノが醤油卵ご飯の材料に0キロカロリーオイルまで書く",
+    "summary": "ウノがしょうゆ卵ご飯に0カロリーのスプレーオイルを使うと言うと、イェジュンが油の役者までいるのか、世の中に役者が多すぎると言う",
     "keywords": [
-     "オイル",
-     "0キロカロリー",
-     "醤油卵ご飯",
-     "食事"
+     "0カロリーオイル",
+     "役者"
     ],
     "queries": [
-     "ウノ オイル 醤油卵ご飯",
-     "ウノ オイル 0キロカロリー"
+     "ウノ 0カロリーオイル",
+     "ウノ 役者"
     ]
    },
    "en": {
-    "summary": "Eunho even writes 0-calorie oil into his soy sauce egg rice ingredients",
+    "summary": "Eunho uses zero-calorie spray oil. Even oil has an actor? Why are there so many actors in this world? sighs Yejun",
     "keywords": [
-     "oil",
-     "zero-calorie",
-     "soy sauce egg rice",
-     "diet"
+     "zero-calorie oil",
+     "actor"
     ],
     "queries": [
      "Eunho zero-calorie oil",
-     "Eunho egg rice"
+     "Eunho actor"
     ]
    },
    "tw": {
-    "summary": "銀虎在醬油雞蛋拌飯的材料裡連0大卡油都寫了上去",
+    "summary": "銀虎說醬油雞蛋飯用零卡噴霧油，藝俊感嘆連油都有演員，世上演員怎麼這麼多",
     "keywords": [
-     "油",
-     "0大卡",
-     "醬油雞蛋拌飯",
-     "飲食"
+     "零卡油",
+     "演員"
     ],
     "queries": [
-     "銀虎 0大卡油",
-     "銀虎 醬油雞蛋拌飯"
+     "銀虎 零卡油",
+     "銀虎 演員"
     ]
    }
   },
   {
    "start": 3982,
-   "ko": "은호가 밥 한 그릇과 김치에 제로 사이다나 제로 콜라를 곁들인다",
+   "ko": "소고기볼 한 팩에 밥 한 그릇, 중간중간 수비드 닭가슴살이 전부라는 은호의 식단에 예준이 벌을 주는 거라며 살아갈 이유가 없다고 한다",
    "ja": {
-    "summary": "ウノがご飯1杯とキムチにゼロサイダーやゼロコーラを添える",
+    "summary": "牛肉ボール1パックにご飯1杯、合間に低温調理の鶏むね肉だけというウノの献立に、イェジュンが罰ゲームだ、生きる楽しみがないと言う",
     "keywords": [
-     "昼夕食",
-     "キムチ",
-     "ゼロコーラ",
-     "食事"
+     "ウノの献立",
+     "罰ゲーム"
     ],
     "queries": [
-     "ウノ 昼夕食 ゼロコーラ",
-     "ウノ 昼夕食 キムチ"
+     "ウノ ウノの献立",
+     "ウノ 罰ゲーム"
     ]
    },
    "en": {
-    "summary": "Eunho pairs a bowl of rice and kimchi with zero-calorie cider or zero cola",
+    "summary": "One pack of beef balls, one bowl of rice, and sous-vide chicken breast in between. That’s Eunho’s menu. This is punishment, says Yejun",
     "keywords": [
-     "lunch-dinner",
-     "kimchi",
-     "zero cola",
-     "diet"
+     "Eunho’s diet",
+     "punishment"
     ],
     "queries": [
-     "Eunho kimchi zero cola",
-     "Eunho diet meal"
+     "Eunho Eunho’s diet",
+     "Eunho punishment"
     ]
    },
    "tw": {
-    "summary": "銀虎在一碗飯和泡菜旁搭配零卡汽水或零卡可樂",
+    "summary": "銀虎的菜單只有一包牛肉丸、一碗飯和舒肥雞胸肉，藝俊說這根本是懲罰，人生沒樂趣了",
     "keywords": [
-     "午晚餐",
-     "泡菜",
-     "零卡可樂",
-     "飲食"
+     "銀虎菜單",
+     "懲罰"
     ],
     "queries": [
-     "銀虎 午晚餐 零卡可樂",
-     "銀虎 泡菜"
+     "銀虎 銀虎菜單",
+     "銀虎 懲罰"
     ]
    }
   },
@@ -1371,6 +1731,43 @@
    }
   },
   {
+   "start": 4188,
+   "ko": "삼겹 제육볶음 한 접시면 공깃밥 일곱 그릇은 먹는다는 은호에게 예준이 늑대는 늑대라고 인정한다",
+   "ja": {
+    "summary": "豚バラの辛炒め1皿あればご飯7杯はいけるというウノに、イェジュンがやはりオオカミだと認める",
+    "keywords": [
+     "豚の辛炒め",
+     "ご飯7杯"
+    ],
+    "queries": [
+     "ウノ 豚の辛炒め",
+     "ウノ ご飯7杯"
+    ]
+   },
+   "en": {
+    "summary": "With a plate of spicy pork belly stir-fry, Eunho could put away seven bowls of rice. OK, you are a wolf, Yejun concedes",
+    "keywords": [
+     "spicy pork",
+     "seven bowls of rice"
+    ],
+    "queries": [
+     "Eunho spicy pork",
+     "Eunho seven bowls of rice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說有一盤辣炒五花肉就能吃七碗飯，藝俊承認他果然是狼",
+    "keywords": [
+     "辣炒豬肉",
+     "七碗飯"
+    ],
+    "queries": [
+     "銀虎 辣炒豬肉",
+     "銀虎 七碗飯"
+    ]
+   }
+  },
+  {
    "start": 4335,
    "ko": "예준이 점심 피자를 고르면서 기본에 충실한 치즈 피자를 꼽는다",
    "ja": {
@@ -1410,6 +1807,43 @@
     "queries": [
      "藝俊 起司披薩 午餐",
      "藝俊 星期二披薩"
+    ]
+   }
+  },
+  {
+   "start": 4352,
+   "ko": "치즈 피자가 기본이라는 예준과 은호가 하와이안 피자는 피자 연기자라며 고구마 무스까지 취향이 똑같아 놀란다",
+   "ja": {
+    "summary": "チーズピザが基本だというイェジュンとウノが、ハワイアンピザは「ピザの役者」だと言い、さつまいもムースが苦手なところまで好みが同じで驚く",
+    "keywords": [
+     "ハワイアンピザ",
+     "好みが同じ"
+    ],
+    "queries": [
+     "イェジュン ハワイアンピザ",
+     "イェジュン 好みが同じ"
+    ]
+   },
+   "en": {
+    "summary": "Cheese pizza is the standard, agree Yejun and Eunho. Hawaiian is a “pizza actor.” They even both dislike sweet potato mousse",
+    "keywords": [
+     "Hawaiian pizza",
+     "same taste"
+    ],
+    "queries": [
+     "Yejun Hawaiian pizza",
+     "Yejun same taste"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和銀虎都認為起司披薩才是基本，說夏威夷披薩是「披薩演員」，連不愛地瓜慕斯都一樣",
+    "keywords": [
+     "夏威夷披薩",
+     "口味一樣"
+    ],
+    "queries": [
+     "藝俊 夏威夷披薩",
+     "藝俊 口味一樣"
     ]
    }
   },
@@ -1457,45 +1891,76 @@
    }
   },
   {
-   "start": 4649,
-   "ko": "예준이 7시에서 7시 반 사이에 외식하는 일정을 잡는다",
+   "start": 4618,
+   "ko": "피자 취향이 똑같은 예준과 은호가 단백질 함량만 따지는 노아는 안 맞는다며 프로틴 국수 말고 그냥 국수를 먹으라고 한다",
    "ja": {
-    "summary": "イェジュンが7時から7時半の間に外食する予定を入れる",
+    "summary": "ピザの好みが同じイェジュンとウノが、タンパク質の量ばかり気にするノアとは合わないとし、プロテイン麺ではなく普通の麺を食べろと言う",
     "keywords": [
-     "火曜日",
-     "外食",
-     "夕食",
-     "食事"
+     "プロテイン麺",
+     "ノアいじり"
     ],
     "queries": [
-     "イェジュン 火曜日 夕食",
-     "イェジュン 火曜日 外食"
+     "イェジュン プロテイン麺",
+     "イェジュン ノアいじり"
     ]
    },
    "en": {
-    "summary": "Yejun schedules a dinner out between 7 and 7:30 p.m.",
+    "summary": "Same pizza taste, unlike Noah, who only checks the protein content. Forget protein noodles, just eat noodles, hyung, say Yejun and Eunho",
     "keywords": [
-     "Tuesday",
-     "dining out",
-     "dinner",
-     "diet"
+     "protein noodles",
+     "teasing Noah"
     ],
     "queries": [
-     "Yejun Tuesday dinner out",
-     "Yejun Tuesday schedule"
+     "Yejun protein noodles",
+     "Yejun teasing Noah"
     ]
    },
    "tw": {
-    "summary": "藝俊安排了7點到7點半之間外出用餐的行程",
+    "summary": "口味相同的藝俊和銀虎說跟只看蛋白質含量的諾亞不合，叫他別吃蛋白麵，吃普通麵就好",
     "keywords": [
-     "星期二",
-     "外食",
-     "晚餐",
-     "飲食"
+     "蛋白麵",
+     "調侃諾亞"
     ],
     "queries": [
-     "藝俊 星期二晚餐",
-     "藝俊 星期二外食"
+     "藝俊 蛋白麵",
+     "藝俊 調侃諾亞"
+    ]
+   }
+  },
+  {
+   "start": 4649,
+   "ko": "예준이 화요일 저녁 7시쯤 외식 메뉴로 대창을 더 많이 넣은 소곱창을 고르자 은호가 맛잘알이라고 인정한다",
+   "ja": {
+    "summary": "イェジュンが火曜の夜7時ごろの外食に、大腸を多めにした牛ホルモンを選び、ウノが食通だと認める",
+    "keywords": [
+     "牛ホルモン",
+     "外食"
+    ],
+    "queries": [
+     "イェジュン 牛ホルモン",
+     "イェジュン 外食"
+    ]
+   },
+   "en": {
+    "summary": "Dinner out around 7 on Tuesday: grilled beef intestines, heavy on the large intestine. You know your food, nods Eunho",
+    "keywords": [
+     "grilled beef intestines",
+     "dining out"
+    ],
+    "queries": [
+     "Yejun grilled beef intestines",
+     "Yejun dining out"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊星期二晚上7點外食選了多放大腸的烤牛腸，銀虎認證他是懂吃的人",
+    "keywords": [
+     "烤牛腸",
+     "外食"
+    ],
+    "queries": [
+     "藝俊 烤牛腸",
+     "藝俊 外食"
     ]
    }
   },
@@ -1543,131 +2008,150 @@
    }
   },
   {
-   "start": 4873,
-   "ko": "예준과 은호가 딸기 탕후루와 제철 귤을 놓고 고민한다",
+   "start": 4798,
+   "ko": "곱창 뒤 탕후루가 기름기를 싹 내려 준다는 예준에게 은호가 혈당이 오른다고 하자 예준이 과학 시간이 아니라고 하고 은호는 한 번도 안 먹어 봤다고 한다",
    "ja": {
-    "summary": "イェジュンとウノがイチゴのタンフルと旬のみかんをめぐって悩む",
+    "summary": "ホルモンの後のタンフルは油をすっきりさせるというイェジュンに、ウノが血糖値が上がると言うと、イェジュンが理科の時間じゃないと返し、ウノは一度も食べたことがないと言う",
     "keywords": [
      "タンフル",
-     "イチゴ",
-     "みかん",
-     "食事"
+     "理科の時間"
     ],
     "queries": [
-     "イェジュン タンフル みかん",
-     "ウノ タンフル イチゴ"
+     "イェジュン タンフル",
+     "イェジュン 理科の時間"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho weigh strawberry tanghulu against seasonal tangerine tanghulu",
+    "summary": "Tanghulu after intestines cuts the grease, says Yejun. Your blood sugar spikes, says Eunho. This isn’t science class! Eunho, it turns out, has never even tried it",
     "keywords": [
      "tanghulu",
-     "strawberry",
-     "tangerine",
-     "diet"
+     "science class"
     ],
     "queries": [
-     "Yejun tangerine tanghulu",
-     "Eunho strawberry tanghulu"
+     "Yejun tanghulu",
+     "Yejun science class"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎在草莓糖葫蘆與當季橘子之間猶豫不決",
+    "summary": "藝俊說吃完牛腸來串糖葫蘆很解膩，銀虎說血糖會飆高，藝俊回「現在不是自然課」，而銀虎從沒吃過",
     "keywords": [
      "糖葫蘆",
-     "草莓",
-     "橘子",
-     "飲食"
+     "自然課"
     ],
     "queries": [
-     "藝俊 橘子糖葫蘆",
-     "銀虎 草莓糖葫蘆"
+     "藝俊 糖葫蘆",
+     "藝俊 自然課"
     ]
    }
   },
   {
-   "start": 4961,
-   "ko": "예준과 은호가 짜장면 곱빼기에 탕수육 소짜와 꽃빵을 더한다",
+   "start": 4873,
+   "ko": "예준이 요즘은 딸기보다 제철인 귤로 만든 탕후루에 빠져 실패가 없다고 추천한다",
    "ja": {
-    "summary": "イェジュンとウノがチャジャン麺大盛りにタンスユク小サイズと花巻を足す",
+    "summary": "イェジュンが最近はイチゴより旬のみかんのタンフルにはまり、外れがないと勧める",
     "keywords": [
-     "チャジャン麺",
-     "大盛り",
-     "タンスユク",
-     "食事"
+     "みかんのタンフル",
+     "旬"
     ],
     "queries": [
-     "イェジュン チャジャン麺 タンスユク",
-     "ウノ チャジャン麺 大盛り"
+     "イェジュン みかんのタンフル",
+     "イェジュン 旬"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho add a small sweet and sour pork and steamed buns to an extra-large jjajangmyeon",
+    "summary": "Yejun’s into tangerine tanghulu these days. They’re in season, so unlike strawberry, you can’t go wrong",
     "keywords": [
-     "jjajangmyeon",
-     "extra large",
-     "sweet and sour pork",
-     "diet"
+     "tangerine tanghulu",
+     "in season"
     ],
     "queries": [
-     "Yejun jjajangmyeon flower bun",
-     "Eunho sweet and sour pork"
+     "Yejun tangerine tanghulu",
+     "Yejun in season"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎在大份炸醬麵旁再加小份糖醋肉和銀絲卷",
+    "summary": "藝俊最近迷上當季橘子做的糖葫蘆，說比草莓的更不會踩雷",
     "keywords": [
-     "炸醬麵",
-     "大份",
-     "糖醋肉",
-     "飲食"
+     "橘子糖葫蘆",
+     "當季"
     ],
     "queries": [
-     "藝俊 炸醬麵 糖醋肉",
-     "銀虎 大份炸醬麵"
+     "藝俊 橘子糖葫蘆",
+     "藝俊 當季"
+    ]
+   }
+  },
+  {
+   "start": 4938,
+   "ko": "일반식을 먹는 수요일만 기다린 은호가 일어나자마자 짜장면 곱빼기에 탕수육 소짜와 꽃빵을 시킨다",
+   "ja": {
+    "summary": "普通食の水曜日だけを待っていたウノが、起きてすぐ大盛りジャージャー麺に酢豚の小と花巻を頼む",
+    "keywords": [
+     "ジャージャー麺大盛り",
+     "酢豚"
+    ],
+    "queries": [
+     "ウノ ジャージャー麺大盛り",
+     "ウノ 酢豚"
+    ]
+   },
+   "en": {
+    "summary": "Eunho has been waiting for Wednesday, his regular-food day. First thing on waking: a double jjajangmyeon, a small tangsuyuk, and flower buns",
+    "keywords": [
+     "double jjajangmyeon",
+     "tangsuyuk"
+    ],
+    "queries": [
+     "Eunho double jjajangmyeon",
+     "Eunho tangsuyuk"
+    ]
+   },
+   "tw": {
+    "summary": "只等星期三吃一般餐的銀虎，一起床就點大碗炸醬麵、小份糖醋肉和花捲",
+    "keywords": [
+     "大碗炸醬麵",
+     "糖醋肉"
+    ],
+    "queries": [
+     "銀虎 大碗炸醬麵",
+     "銀虎 糖醋肉"
     ]
    }
   },
   {
    "start": 5004,
-   "ko": "예준과 은호가 깐풍기까지 시켰다가 결국 남겼던 경험을 털어놓는다",
+   "ko": "짜장면과 탕수육에 깐풍기까지 시켰다가 남겼다는 은호가 3시간이면 다 꺼진다며 이제 아침을 먹어야 한다고 해 예준을 놀라게 한다",
    "ja": {
-    "summary": "イェジュンとウノがカンプンギまで頼んで結局残してしまった経験を打ち明ける",
+    "summary": "ジャージャー麺と酢豚にカンプンギまで頼んで残したというウノが、3時間でお腹がすくからこれから朝食だと言い、イェジュンを驚かせる",
     "keywords": [
      "カンプンギ",
-     "中華料理",
-     "限界",
-     "食事"
+     "大食い"
     ],
     "queries": [
-     "イェジュン カンプンギ 限界",
-     "ウノ カンプンギ 中華料理"
+     "ウノ カンプンギ",
+     "ウノ 大食い"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho share the time they even ordered kkanpunggi and ended up leaving some",
+    "summary": "Eunho once added spicy garlic fried chicken to the jjajangmyeon and tangsuyuk and couldn’t finish. But it’s all gone in three hours, so now it’s breakfast time, he says, stunning Yejun",
     "keywords": [
-     "kkanpunggi",
-     "Chinese food",
-     "limit",
-     "diet"
+     "spicy garlic chicken",
+     "big eater"
     ],
     "queries": [
-     "Yejun kkanpunggi leftover",
-     "Eunho Chinese food"
+     "Eunho spicy garlic chicken",
+     "Eunho big eater"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎坦言曾經連乾烹雞都點了，結果吃不完剩下來",
+    "summary": "銀虎說曾在炸醬麵和糖醋肉外加點乾烹雞吃不完，但三小時就消化掉，接著該吃早餐了，讓藝俊傻眼",
     "keywords": [
      "乾烹雞",
-     "中式料理",
-     "極限",
-     "飲食"
+     "大食量"
     ],
     "queries": [
-     "藝俊 乾烹雞 剩下來",
-     "銀虎 乾烹雞"
+     "銀虎 乾烹雞",
+     "銀虎 大食量"
     ]
    }
   },
@@ -1848,45 +2332,113 @@
    }
   },
   {
-   "start": 5442,
-   "ko": "예준과 은호가 엽떡과 짜장면 중 짜장면을 선택한다",
+   "start": 5406,
+   "ko": "은호가 짜장면 곱빼기는 3~4분이면 먹고 너무 맛있어서 손이 떨릴 때도 있다고 털어놓는다",
    "ja": {
-    "summary": "イェジュンとウノがヨプトッとチャジャン麺の中でチャジャン麺を選ぶ",
+    "summary": "ウノが大盛りジャージャー麺は3、4分で食べ、おいしすぎて手が震えることもあると打ち明ける",
     "keywords": [
-     "チャジャン麺",
-     "ヨプトッ",
-     "二択",
-     "食事"
+     "ジャージャー麺",
+     "手が震える"
     ],
     "queries": [
-     "イェジュン チャジャン麺 二択",
-     "ウノ チャジャン麺 ヨプトッ"
+     "ウノ ジャージャー麺",
+     "ウノ 手が震える"
     ]
    },
    "en": {
-    "summary": "Between Yupdduk and jjajangmyeon, Yejun and Eunho both choose jjajangmyeon",
+    "summary": "Eunho can finish a double jjajangmyeon in three or four minutes, and sometimes it’s so good his hands shake, he confesses",
     "keywords": [
      "jjajangmyeon",
-     "Yupdduk",
-     "choice",
-     "diet"
+     "shaking hands"
     ],
     "queries": [
-     "Yejun jjajangmyeon Yupdduk",
-     "Eunho jjajangmyeon choice"
+     "Eunho jjajangmyeon",
+     "Eunho shaking hands"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎在Yupdduk和炸醬麵之間選了炸醬麵",
+    "summary": "銀虎坦白大碗炸醬麵三、四分鐘就吃完，有時好吃到手都會抖",
     "keywords": [
      "炸醬麵",
-     "Yupdduk",
-     "二選一",
-     "飲食"
+     "手抖"
     ],
     "queries": [
-     "藝俊 炸醬麵 Yupdduk",
-     "銀虎 炸醬麵二選一"
+     "銀虎 炸醬麵",
+     "銀虎 手抖"
+    ]
+   }
+  },
+  {
+   "start": 5442,
+   "ko": "짜장면도 박하는 못 이긴다며 박하는 종교라는 은호에게 예준이 하나를 고르라고 하자 은호가 짜장면과 떡볶이의 기억을 지우고 박하를 택하겠다고 한다",
+   "ja": {
+    "summary": "ジャージャー麺でもハッカには勝てない、ハッカは宗教だというウノに、イェジュンが1つ選べと迫ると、ウノがジャージャー麺とトッポッキの記憶を消してハッカを選ぶと言う",
+    "keywords": [
+     "ハッカ",
+     "究極の選択"
+    ],
+    "queries": [
+     "ウノ ハッカ",
+     "ウノ 究極の選択"
+    ]
+   },
+   "en": {
+    "summary": "Even jjajangmyeon can’t beat mint. Mint is a religion, says Eunho. Forced to choose, he’ll erase his memory of jjajangmyeon and tteokbokki and pick mint",
+    "keywords": [
+     "mint",
+     "would you rather"
+    ],
+    "queries": [
+     "Eunho mint",
+     "Eunho would you rather"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說炸醬麵也贏不了薄荷，薄荷是信仰，藝俊逼他二選一，他說要刪除對炸醬麵和辣炒年糕的記憶，選薄荷",
+    "keywords": [
+     "薄荷",
+     "二選一"
+    ],
+    "queries": [
+     "銀虎 薄荷",
+     "銀虎 二選一"
+    ]
+   }
+  },
+  {
+   "start": 5638,
+   "ko": "같이 밥을 먹다 배부른 예준이 숨이 안 쉬어진다며 업어 달라고 했던 날, 은호가 먹지도 않아 놓고 그런다며 어이없어했던 일이 나온다",
+   "ja": {
+    "summary": "一緒に食事して満腹のイェジュンが息ができない、おんぶしてと言った日、ウノがろくに食べてもいないのにと呆れた話が出る",
+    "keywords": [
+     "満腹イェジュン",
+     "おんぶ"
+    ],
+    "queries": [
+     "ウノ 満腹イェジュン",
+     "ウノ おんぶ"
+    ]
+   },
+   "en": {
+    "summary": "Once, Yejun got so full he couldn’t breathe and asked Eunho to carry him. Eunho was dumbfounded. He’d barely eaten!",
+    "keywords": [
+     "too full",
+     "carry me"
+    ],
+    "queries": [
+     "Eunho too full",
+     "Eunho carry me"
+    ]
+   },
+   "tw": {
+    "summary": "聊到有次一起吃飯，藝俊飽到說喘不過氣、要銀虎背他，銀虎傻眼說他根本沒吃多少",
+    "keywords": [
+     "吃太飽",
+     "背我"
+    ],
+    "queries": [
+     "銀虎 吃太飽",
+     "銀虎 背我"
     ]
    }
   },
@@ -2192,174 +2744,261 @@
    }
   },
   {
-   "start": 6351,
-   "ko": "예준이 저녁 삼겹살을 치팅 메뉴와 비교한다",
+   "start": 6281,
+   "ko": "삼겹살 먹을 때 냉면은 친구 것을 뺏어 먹어야 제일 맛있다는 예준에게 은호가 세상에서 제일 싫어하는 사람이라고 한다",
    "ja": {
-    "summary": "イェジュンが夕食のサムギョプサルをチートメニューと比べる",
+    "summary": "サムギョプサルの時の冷麺は友達のを奪って食べるのが一番おいしいというイェジュンに、ウノが世界で一番嫌いなタイプだと言う",
     "keywords": [
-     "サムギョプサル",
-     "チートデイ",
-     "夕食",
-     "食事"
+     "冷麺",
+     "横取り"
     ],
     "queries": [
-     "イェジュン サムギョプサル 夕食",
-     "イェジュン サムギョプサル チート"
+     "イェジュン 冷麺",
+     "イェジュン 横取り"
     ]
    },
    "en": {
-    "summary": "Yejun compares his dinner pork belly against a cheat-day menu",
+    "summary": "With pork belly, cold noodles taste best stolen from a friend, says Yejun. You’re the kind of person I hate most, says Eunho",
     "keywords": [
-     "pork belly",
-     "cheat day",
-     "dinner",
-     "diet"
+     "cold noodles",
+     "stealing bites"
     ],
     "queries": [
-     "Yejun pork belly cheat meal",
-     "Yejun dinner comparison"
+     "Yejun cold noodles",
+     "Yejun stealing bites"
     ]
    },
    "tw": {
-    "summary": "藝俊把晚餐的五花肉和放縱日菜單做比較",
+    "summary": "藝俊說吃五花肉時搶朋友的冷麵最好吃，銀虎說那是他全世界最討厭的人",
     "keywords": [
-     "五花肉",
-     "放縱日",
-     "晚餐",
-     "飲食"
+     "冷麵",
+     "搶食"
     ],
     "queries": [
-     "藝俊 五花肉 晚餐",
-     "藝俊 放縱日"
+     "藝俊 冷麵",
+     "藝俊 搶食"
     ]
    }
   },
   {
-   "start": 6517,
-   "ko": "예준과 은호가 떠먹는 요거트 뚜껑을 그냥 버리는 사람이 있다며 아까워한다",
+   "start": 6351,
+   "ko": "삼겹살 뒤 야식으로 은호가 치킨, 떡볶이, 보쌈을 차례로 대지만 예준은 배달 느낌이 아니라 집 느낌이라며 다 아니라고 한다",
    "ja": {
-    "summary": "イェジュンとウノがすくって食べるヨーグルトの蓋をそのまま捨てる人がいてもったいないと話す",
+    "summary": "サムギョプサルの後の夜食に、ウノがチキン、トッポッキ、ポッサムを次々挙げるが、イェジュンはデリバリーではなく家の感じだと全部却下する",
     "keywords": [
-     "ヨーグルト",
-     "蓋",
-     "好み",
-     "食事"
+     "夜食",
+     "デリバリー"
     ],
     "queries": [
-     "イェジュン ヨーグルト 好み",
-     "ウノ ヨーグルト 蓋"
+     "イェジュン 夜食",
+     "イェジュン デリバリー"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho lament that some people throw away the yogurt lid without licking it",
+    "summary": "What’s for a late snack after pork belly? Fried chicken, tteokbokki, bossam, offers Eunho. No, no, no. Not a delivery vibe, a home vibe, says Yejun",
     "keywords": [
-     "yogurt",
-     "lid",
-     "preference",
-     "diet"
+     "late-night snack",
+     "delivery"
     ],
     "queries": [
-     "Yejun yogurt lid",
-     "Eunho yogurt waste"
+     "Yejun late-night snack",
+     "Yejun delivery"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎覺得有些人把挖著吃的優酪乳蓋子直接丟掉很浪費",
+    "summary": "吃完五花肉的宵夜，銀虎接連提議炸雞、辣炒年糕、菜包肉，藝俊說不要外送感要居家感，全部否決",
     "keywords": [
-     "優酪乳",
-     "蓋子",
-     "喜好",
-     "飲食"
+     "宵夜",
+     "外送"
     ],
     "queries": [
-     "藝俊 優酪乳蓋子",
-     "銀虎 優酪乳浪費"
+     "藝俊 宵夜",
+     "藝俊 外送"
+    ]
+   }
+  },
+  {
+   "start": 6466,
+   "ko": "떠먹는 요거트는 뚜껑이 제일 맛있다는 예준이 이것만은 플리에게도 줄 수 없다고 하고 은호는 뚜껑을 그냥 버리는 사람에게 실망한다고 한다",
+   "ja": {
+    "summary": "ヨーグルトはふたの裏が一番おいしいというイェジュンが、これだけはPLLIにもあげられないと言い、ウノはふたをそのまま捨てる人にがっかりすると言う",
+    "keywords": [
+     "ヨーグルトのふた",
+     "PLLIにもあげない"
+    ],
+    "queries": [
+     "イェジュン ヨーグルトのふた",
+     "イェジュン PLLIにもあげない"
+    ]
+   },
+   "en": {
+    "summary": "The best part of yogurt is the lid, and Yejun won’t share it even with PLLI. Eunho is disappointed in people who just toss it",
+    "keywords": [
+     "yogurt lid",
+     "not even for PLLI"
+    ],
+    "queries": [
+     "Yejun yogurt lid",
+     "Yejun not even for PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說優格蓋子最好吃，這個連PLLI都不能給，銀虎則對直接丟掉蓋子的人很失望",
+    "keywords": [
+     "優格蓋",
+     "連PLLI都不給"
+    ],
+    "queries": [
+     "藝俊 優格蓋",
+     "藝俊 連PLLI都不給"
+    ]
+   }
+  },
+  {
+   "start": 6557,
+   "ko": "야식 떡볶이 한 통에 글레이즈드 도넛을 더하는 은호가 몇 개까지 먹냐는 질문에 세지 않는다며 배부를 때 먹는 거라고 한다",
+   "ja": {
+    "summary": "夜食のトッポッキにグレーズドドーナツを足すウノが、何個食べるのかと聞かれて数えない、満腹の時に食べるものだと言う",
+    "keywords": [
+     "グレーズドドーナツ",
+     "夜食"
+    ],
+    "queries": [
+     "ウノ グレーズドドーナツ",
+     "ウノ 夜食"
+    ]
+   },
+   "en": {
+    "summary": "Eunho adds glazed donuts to his late-night tub of tteokbokki. How many can he eat? He doesn’t count. They’re for when you’re already full",
+    "keywords": [
+     "glazed donuts",
+     "late-night snack"
+    ],
+    "queries": [
+     "Eunho glazed donuts",
+     "Eunho late-night snack"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎宵夜吃一桶年糕還要加糖霜甜甜圈，被問能吃幾個，他說從不數，那是吃飽時吃的",
+    "keywords": [
+     "糖霜甜甜圈",
+     "宵夜"
+    ],
+    "queries": [
+     "銀虎 糖霜甜甜圈",
+     "銀虎 宵夜"
+    ]
+   }
+  },
+  {
+   "start": 6641,
+   "ko": "은호가 짜장면을 시키라는 도은호와 식단을 지키라는 도은호가 마음속에서 싸운다며 1인 2역을 하다 정말로 먹겠다는 말이 튀어나와 놀란다",
+   "ja": {
+    "summary": "ウノが、ジャージャー麺を頼めというウノと食事制限を守れというウノが心の中で戦うと1人2役を演じ、うっかり食べると本音が出て驚く",
+    "keywords": [
+     "心の中のウノ2人",
+     "1人2役"
+    ],
+    "queries": [
+     "ウノ 心の中のウノ2人",
+     "ウノ 1人2役"
+    ]
+   },
+   "en": {
+    "summary": "There are two Eunhos inside him, one yelling order jjajangmyeon, one yelling stick to your diet. Acting both out, he accidentally blurts that he’ll eat",
+    "keywords": [
+     "two Eunhos",
+     "angel and devil"
+    ],
+    "queries": [
+     "Eunho two Eunhos",
+     "Eunho angel and devil"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說心裡有兩個自己在打架，一個叫他點炸醬麵、一個叫他守住菜單，一人分飾兩角時竟脫口說要吃",
+    "keywords": [
+     "兩個銀虎",
+     "一人分飾兩角"
+    ],
+    "queries": [
+     "銀虎 兩個銀虎",
+     "銀虎 一人分飾兩角"
     ]
    }
   },
   {
    "start": 6731,
-   "ko": "예준과 은호가 쉽지 않은 식단을 지키고 자신과의 싸움에서 이겼을 때의 뿌듯함을 나눈다",
+   "ko": "은호가 짜장면을 참고 자신과의 싸움에서 이기면 뿌듯하다고 하며 권하자 예준이 다시는 식단 얘기를 꺼내지 말라고 한다",
    "ja": {
-    "summary": "イェジュンとウノが簡単ではない食事制限を守り、自分との戦いに勝った時の達成感を分かち合う",
+    "summary": "ウノがジャージャー麺を我慢して自分に勝つと誇らしいと勧めると、イェジュンが二度と食事制限の話を出すなと言う",
     "keywords": [
-     "節制",
-     "管理",
-     "達成感",
-     "食事"
+     "自分との戦い",
+     "食事制限"
     ],
     "queries": [
-     "イェジュン 節制 達成感",
-     "ウノ 節制 管理"
+     "ウノ 自分との戦い",
+     "ウノ 食事制限"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho share the pride of sticking to a tough diet and winning the battle against themselves",
+    "summary": "Resisting jjajangmyeon and beating himself feels great, says Eunho. Try it for a week, hyung? Never bring that up again, says Yejun",
     "keywords": [
-     "self-control",
-     "management",
-     "pride",
+     "battle with himself",
      "diet"
     ],
     "queries": [
-     "Eunho diet pride",
-     "Yejun self-control"
+     "Eunho battle with himself",
+     "Eunho diet"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎分享守住不易的飲食控制、戰勝自己時的成就感",
+    "summary": "銀虎說忍住炸醬麵、戰勝自己很有成就感，勸藝俊也試一週，藝俊說不准再提這件事",
     "keywords": [
-     "節制",
-     "管理",
-     "成就感",
-     "飲食"
+     "與自己的戰鬥",
+     "減肥菜單"
     ],
     "queries": [
-     "銀虎 飲食控制 成就感",
-     "藝俊 節制"
+     "銀虎 與自己的戰鬥",
+     "銀虎 減肥菜單"
     ]
    }
   },
   {
    "start": 6862,
-   "ko": "예준과 은호가 빠른 시일 안에 다시 뭉치자고 약속한다",
+   "ko": "다음에 꼭 다시 뭉치자고 약속한 예준과 은호가 꾸꾸즈, 먹장즈, 맛잘알즈 중에서 조합 이름을 고르다 다음으로 미룬다",
    "ja": {
-    "summary": "イェジュンとウノが近いうちにまた集まろうと約束する",
+    "summary": "また必ず集まろうと約束したイェジュンとウノが、食いしん坊系のコンビ名候補を検討するが、決定は次回に持ち越す",
     "keywords": [
-     "再会",
-     "大食い",
-     "次回配信",
-     "食事"
+     "コンビ名",
+     "次回に持ち越し"
     ],
     "queries": [
-     "イェジュン 再会 次回配信",
-     "ウノ 再会 大食い"
+     "イェジュン コンビ名",
+     "イェジュン 次回に持ち越し"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho promise to team up again sometime soon",
+    "summary": "Yejun and Eunho promise to team up again soon and weigh a few foodie duo names, but leave the decision for next time",
     "keywords": [
-     "reunion",
-     "big eater",
-     "next live",
-     "diet"
+     "duo name",
+     "to be decided"
     ],
     "queries": [
-     "Yejun Eunho reunite",
-     "next mukbang live"
+     "Yejun duo name",
+     "Yejun to be decided"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎約定很快會再聚在一起直播",
+    "summary": "藝俊和銀虎約好很快再合體，在幾個愛吃系組合名中挑選，最後留到下次決定",
     "keywords": [
-     "再聚",
-     "大胃王",
-     "下次直播",
-     "飲食"
+     "組合名",
+     "下次決定"
     ],
     "queries": [
-     "藝俊 銀虎 再聚",
-     "下次直播"
+     "藝俊 組合名",
+     "藝俊 下次決定"
     ]
    }
   },
@@ -2399,6 +3038,43 @@
     "queries": [
      "藝俊 食物聊天",
      "銀虎 聊食物很幸福"
+    ]
+   }
+  },
+  {
+   "start": 7092,
+   "ko": "예준이 좋아하는 곡이라고 댓글까지 남겼던 은호의 커버곡 책을 넘기는 듯한 마음으로를 엔딩으로 틀고 둘이 즉석에서 같이 부른다",
+   "ja": {
+    "summary": "イェジュンが好きな曲だとコメントまで残したウノのカバー「本をめくるような気持ちで」をエンディングに流し、2人がその場で一緒に歌う",
+    "keywords": [
+     "ウノのカバー",
+     "一緒に歌う"
+    ],
+    "queries": [
+     "イェジュン ウノのカバー",
+     "イェジュン 一緒に歌う"
+    ]
+   },
+   "en": {
+    "summary": "They close with Eunho’s cover of “With a Heart Like Turning Pages,” a song Yejun loves so much he commented on it, and sing along together",
+    "keywords": [
+     "Eunho’s cover",
+     "singing together"
+    ],
+    "queries": [
+     "Yejun Eunho’s cover",
+     "Yejun singing together"
+    ]
+   },
+   "tw": {
+    "summary": "片尾播放藝俊喜歡到留言的銀虎翻唱曲〈如翻書般的心情〉，兩人現場一起合唱",
+    "keywords": [
+     "銀虎翻唱",
+     "合唱"
+    ],
+    "queries": [
+     "藝俊 銀虎翻唱",
+     "藝俊 合唱"
     ]
    }
   }

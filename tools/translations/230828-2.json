@@ -1204,6 +1204,43 @@
    }
   },
   {
+   "start": 1620,
+   "ko": "춤 수업에서 원 투 대신 쑥국쑥국으로 박자를 세는 밤비에게 외계어를 쓴다는 항의가 쏟아지지만 밤비는 그래야 느낌이 산다고 한다",
+   "ja": {
+    "summary": "ダンスレッスンでワンツーの代わりに「スククスクク」と拍を数えるバンビに宇宙語だと抗議が殺到するが、そのほうが感じが出ると言う",
+    "keywords": [
+     "ダンスレッスン",
+     "謎の掛け声"
+    ],
+    "queries": [
+     "バンビ ダンスレッスン",
+     "バンビ 謎の掛け声"
+    ]
+   },
+   "en": {
+    "summary": "Bamby counts beats not with “one, two” but “ssukguk, ssukguk.” Students protest he’s speaking alien, but he says it captures the feel",
+    "keywords": [
+     "dance lesson",
+     "odd counting"
+    ],
+    "queries": [
+     "Bamby dance lesson",
+     "Bamby odd counting"
+    ]
+   },
+   "tw": {
+    "summary": "斑比教舞不數一二，而是喊「ssukguk ssukguk」，學生抗議他講外星語，他卻說這樣才有感覺",
+    "keywords": [
+     "舞蹈課",
+     "怪口令"
+    ],
+    "queries": [
+     "斑比 舞蹈課",
+     "斑比 怪口令"
+    ]
+   }
+  },
+  {
    "start": 1708,
    "ko": "밤비와 은호가 달려가는 부분에서는 실제로 몸을 움직여 달려야 한다고 한다",
    "ja": {
@@ -1243,6 +1280,43 @@
     "queries": [
      "斑比 跑起來 The 6th Summer",
      "斑比 跑起來 舞蹈教室"
+    ]
+   }
+  },
+  {
+   "start": 1742,
+   "ko": "밤비가 별거 없다며 안무를 계속 나가자 보충 수업을 신청한다, 포기한다, 환불 안 되냐는 댓글이 줄을 잇는다",
+   "ja": {
+    "summary": "バンビが大したことないと言いながら振り付けをどんどん進めると、補習を申し込む、諦める、返金できないのかというコメントが続く",
+    "keywords": [
+     "ダンスレッスン",
+     "返金"
+    ],
+    "queries": [
+     "バンビ ダンスレッスン",
+     "バンビ 返金"
+    ]
+   },
+   "en": {
+    "summary": "As Bamby breezes through the choreography, calling it nothing much, comments pile up asking for remedial class, surrendering, and requesting refunds",
+    "keywords": [
+     "dance lesson",
+     "refund"
+    ],
+    "queries": [
+     "Bamby dance lesson",
+     "Bamby refund"
+    ]
+   },
+   "tw": {
+    "summary": "斑比邊說沒什麼邊一直往下教，留言紛紛說要報名補課、要放棄，還問能不能退費",
+    "keywords": [
+     "舞蹈課",
+     "退費"
+    ],
+    "queries": [
+     "斑比 舞蹈課",
+     "斑比 退費"
     ]
    }
   },
@@ -1499,6 +1573,43 @@
     "queries": [
      "斑比 Love Day 卡拉OK",
      "斑比 Love Day 點歌曲目"
+    ]
+   }
+  },
+  {
+   "start": 2350,
+   "ko": "트러블 메이커를 불러 달라는 신청에 밤비가 그걸 하면 진짜 트러블 메이커가 된다며 단호하게 거절한다",
+   "ja": {
+    "summary": "「Trouble Maker」のリクエストに、バンビがそれをやったら本当のトラブルメーカーになるときっぱり断る",
+    "keywords": [
+     "「Trouble Maker」",
+     "お断り"
+    ],
+    "queries": [
+     "バンビ 「Trouble Maker」",
+     "バンビ お断り"
+    ]
+   },
+   "en": {
+    "summary": "Requests come in for “Trouble Maker,” and Bamby firmly refuses, as singing that would make them actual troublemakers",
+    "keywords": [
+     "Trouble Maker",
+     "refusal"
+    ],
+    "queries": [
+     "Bamby Trouble Maker",
+     "Bamby refusal"
+    ]
+   },
+   "tw": {
+    "summary": "有人點播〈Trouble Maker〉，斑比斷然拒絕，說唱了就真的變成麻煩製造者",
+    "keywords": [
+     "〈Trouble Maker〉",
+     "拒絕"
+    ],
+    "queries": [
+     "斑比 〈Trouble Maker〉",
+     "斑比 拒絕"
     ]
    }
   },
@@ -2009,6 +2120,43 @@
     "queries": [
      "斑比 練習痕跡 編舞複習",
      "斑比 練習痕跡"
+    ]
+   }
+  },
+  {
+   "start": 3286,
+   "ko": "마무리 인사를 하던 은호가 재밌었으셨으면이라고 말이 꼬여 몇 번이나 고치다가 결국 재밌었었으면으로 마친다",
+   "ja": {
+    "summary": "締めのあいさつでウノが「楽しかったでしたら」と言葉がもつれ、何度も言い直した末におかしなまま終える",
+    "keywords": [
+     "言い間違い",
+     "締めのあいさつ"
+    ],
+    "queries": [
+     "ウノ 言い間違い",
+     "ウノ 締めのあいさつ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s closing words get tangled in too many past tenses, and after several tries he settles on one that’s still wrong",
+    "keywords": [
+     "tongue-tied",
+     "closing words"
+    ],
+    "queries": [
+     "Eunho tongue-tied",
+     "Eunho closing words"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎結尾致詞時舌頭打結，過去式疊了一層又一層，改了好幾次還是沒講對",
+    "keywords": [
+     "口誤",
+     "結尾致詞"
+    ],
+    "queries": [
+     "銀虎 口誤",
+     "銀虎 結尾致詞"
     ]
    }
   },

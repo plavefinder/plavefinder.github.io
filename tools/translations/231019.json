@@ -123,6 +123,43 @@
    }
   },
   {
+   "start": 362,
+   "ko": "밤비 엄마의 꽃게탕 자랑에 바다 친구들은 안 먹는다던 예준이 밤비 엄마가 해 주시면 밥 세 그릇도 먹는다며 그건 예외라고 한다",
+   "ja": {
+    "summary": "バンビの母のワタリガニ鍋自慢に、海の友達は食べないと言っていたイェジュンが、バンビの母の手料理ならご飯3杯でも食べる、それは例外だと言う",
+    "keywords": [
+     "カニ鍋",
+     "例外"
+    ],
+    "queries": [
+     "イェジュン カニ鍋",
+     "イェジュン 例外"
+    ]
+   },
+   "en": {
+    "summary": "Yejun doesn’t eat his “sea friends.” But if Bamby’s mom made her crab stew for him? Three bowls of rice. That’s an exception",
+    "keywords": [
+     "crab stew",
+     "exception"
+    ],
+    "queries": [
+     "Yejun crab stew",
+     "Yejun exception"
+    ]
+   },
+   "tw": {
+    "summary": "斑比炫耀媽媽煮的花蟹湯，自稱不吃海洋朋友的藝俊卻說如果是斑比媽媽煮的就能配三碗飯，那是例外",
+    "keywords": [
+     "花蟹湯",
+     "例外"
+    ],
+    "queries": [
+     "藝俊 花蟹湯",
+     "藝俊 例外"
+    ]
+   }
+  },
+  {
    "start": 497,
    "ko": "예준·밤비·하민이 추천 메뉴였던 오므라이스를 맛있게 먹었다고 한다",
    "ja": {
@@ -199,6 +236,43 @@
     "queries": [
      "藝俊 起床 作息",
      "河玟 早上 起床"
+    ]
+   }
+  },
+  {
+   "start": 724,
+   "ko": "건강을 지키려면 안 좋은 걸 멀리해야 한다고 조언하던 예준이 정작 다리를 꼬고 있다가 허리 디스크 걸린다는 지적을 받고 사과한다",
+   "ja": {
+    "summary": "健康のためには体に悪いことを避けるべきだと助言していたイェジュンが、自分は足を組んでいて腰を痛めると指摘され謝る",
+    "keywords": [
+     "健康",
+     "足組み"
+    ],
+    "queries": [
+     "イェジュン 健康",
+     "イェジュン 足組み"
+    ]
+   },
+   "en": {
+    "summary": "Avoid what’s bad for you, advises Yejun, all while sitting with his legs crossed. Told he’ll wreck his back, he apologizes",
+    "keywords": [
+     "health",
+     "crossed legs"
+    ],
+    "queries": [
+     "Yejun health",
+     "Yejun crossed legs"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊建議大家要遠離對身體不好的事，自己卻翹著腳，被提醒會椎間盤突出後連忙道歉",
+    "keywords": [
+     "健康",
+     "翹腳"
+    ],
+    "queries": [
+     "藝俊 健康",
+     "藝俊 翹腳"
     ]
    }
   },
@@ -364,81 +438,112 @@
   },
   {
    "start": 1343,
-   "ko": "예준·밤비·하민이 목표를 세우면 주변에 먼저 알리는 방법을 소개한다",
+   "ko": "예준이 목표가 생기면 주변 사람들에게 먼저 말해 버려서 지킬 수밖에 없게 만든다고 하고 밤비는 반대로 다 해낸 뒤에 말하는 편이라고 한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ハミンが目標を立てたら周りの人に先に話す方法を紹介する",
+    "summary": "イェジュンは目標ができたら先に周りに言って守らざるを得なくすると話し、バンビは逆に成し遂げてから言うほうだと言う",
     "keywords": [
      "目標",
-     "公言",
      "宣言"
     ],
     "queries": [
-     "イェジュン 目標 公言",
-     "ハミン 目標 宣言"
+     "イェジュン 目標",
+     "イェジュン 宣言"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin share the method of announcing goals to people around them first",
+    "summary": "Yejun announces his goals so he’s bound to keep them. Bamby is the opposite, telling people only once it’s done",
     "keywords": [
      "goals",
-     "announce",
-     "method"
+     "announcing"
     ],
     "queries": [
-     "Yejun goal method",
-     "Hamin announcing goals"
+     "Yejun goals",
+     "Yejun announcing"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比和河玟介紹只要訂了目標就先告訴身邊人的方法",
+    "summary": "藝俊說有目標就先告訴身邊的人，逼自己非做到不可；斑比則相反，做到了才說",
     "keywords": [
      "目標",
-     "公開",
-     "宣告"
+     "宣言"
     ],
     "queries": [
-     "藝俊 目標 公開",
-     "河玟 目標 方法"
+     "藝俊 目標",
+     "藝俊 宣言"
     ]
    }
   },
   {
-   "start": 1548,
-   "ko": "예준·밤비·하민이 하루에 단어 몇 개씩이라도 외우려 한다고 밝힌다",
+   "start": 1539,
+   "ko": "영어를 배우고 싶어 회화 학원까지 알아봤지만 낯을 가려 포기한 밤비가 대신 하루에 단어 몇 개씩 외우려 한다고 한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ハミンが1日に単語を数個ずつでも覚えようとしていると明かす",
+    "summary": "英語を習いたくて会話教室まで当たってみたが人見知りで諦めたバンビが、代わりに1日数個ずつ単語を覚えるようにしていると話す",
     "keywords": [
-     "単語",
-     "暗記",
-     "英語"
+     "英語",
+     "人見知り"
     ],
     "queries": [
-     "バンビ 単語 暗記",
-     "ハミン 英語 勉強"
+     "バンビ 英語",
+     "バンビ 人見知り"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin talk about trying to memorize at least a few vocabulary words each day",
+    "summary": "Bamby looked into English conversation classes but was too shy to go through with it, so he’s trying to memorize a few words a day instead",
     "keywords": [
-     "vocabulary",
-     "memorize",
-     "English"
+     "English",
+     "shyness"
     ],
     "queries": [
-     "Bamby English words",
-     "Hamin memorize words"
+     "Bamby English",
+     "Bamby shyness"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比和河玟透露自己努力每天至少背幾個單字",
+    "summary": "想學英文的斑比連會話課都去打聽了，卻因為怕生放棄，改成每天背幾個單字",
     "keywords": [
-     "單字",
-     "背誦",
-     "英文"
+     "英文",
+     "怕生"
     ],
     "queries": [
-     "斑比 英文 單字",
-     "河玟 背單字"
+     "斑比 英文",
+     "斑比 怕生"
+    ]
+   }
+  },
+  {
+   "start": 1603,
+   "ko": "하민이 녹음한 노래를 밤비에게만 들려준 걸 안 예준이 서운해하자 하민이 숙제도 선생님보다 친구에게 먼저 보여 주는 거라고 해명한다",
+   "ja": {
+    "summary": "ハミンが録音した歌をバンビにだけ聞かせたと知ったイェジュンが寂しがり、ハミンが宿題も先生より先に友達に見せるものだと弁解する",
+    "keywords": [
+     "録音",
+     "寂しがる"
+    ],
+    "queries": [
+     "イェジュン 録音",
+     "イェジュン 寂しがる"
+    ]
+   },
+   "en": {
+    "summary": "Hamin played his recording for Bamby but not for Yejun, his vocal teacher. You show homework to a friend before the teacher, he pleads",
+    "keywords": [
+     "recording",
+     "feeling left out"
+    ],
+    "queries": [
+     "Yejun recording",
+     "Yejun feeling left out"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊發現河玟把錄好的歌只放給斑比聽，有點失落，河玟解釋作業本來就會先給朋友看再給老師看",
+    "keywords": [
+     "錄音",
+     "失落"
+    ],
+    "queries": [
+     "藝俊 錄音",
+     "藝俊 失落"
     ]
    }
   },
@@ -486,44 +591,38 @@
   },
   {
    "start": 1754,
-   "ko": "하민이 엄청난 이적료를 일주일에 3만 5천 원씩 내는 할부안이 나온다",
+   "ko": "3,400억 달러라는 하민의 이적료를 듣고 밤비가 일주일에 3만 5천 원씩 356개월 할부를 제안한다",
    "ja": {
-    "summary": "ハミンの莫大な移籍金を、週3万5千ウォンずつの356か月分割払いにする案が出る",
+    "summary": "3400億ドルというハミンの移籍金を聞いたバンビが、週3万5千ウォンずつの356か月払いを提案する",
     "keywords": [
-     "分割払い",
-     "35000ウォン",
      "移籍金",
-     "356か月 週35000ウォン"
+     "分割払い"
     ],
     "queries": [
-     "ハミン 分割払い 35000ウォン",
-     "ハミン 移籍金"
+     "バンビ 移籍金",
+     "バンビ 分割払い"
     ]
    },
    "en": {
-    "summary": "They jokingly suggest paying Hamin’s massive transfer fee in 356 monthly installments of 35,000 won per week",
+    "summary": "Hamin’s transfer fee is $340 billion. Bamby offers 35,000 won a week, in 356 monthly installments",
     "keywords": [
-     "installment",
-     "35000 won",
      "transfer fee",
-     "356 months 35000 won a week"
+     "installments"
     ],
     "queries": [
-     "Hamin 35000 won",
-     "Hamin transfer fee"
+     "Bamby transfer fee",
+     "Bamby installments"
     ]
    },
    "tw": {
-    "summary": "大家開玩笑提議河玟天價的轉會費可以每週付3萬5千韓元，分成356個月付款",
+    "summary": "聽到河玟的轉會費是3,400億美元，斑比提議每週付3萬5千韓元、分356個月還",
     "keywords": [
-     "分期付款",
-     "35000韓元",
      "轉會費",
-     "356個月 每週35000韓元"
+     "分期"
     ],
     "queries": [
-     "河玟 分期 35000韓元",
-     "河玟 轉會費"
+     "斑比 轉會費",
+     "斑比 分期"
     ]
    }
   },
@@ -572,81 +671,75 @@
   },
   {
    "start": 1992,
-   "ko": "예준·밤비·하민이 살면서 이 부위에 담이 걸린 건 처음이라고 말한다",
+   "ko": "안무 영상에서 예준의 관절이 이상하게 꺾인 순간이 발견되자 예준이 저때 담이 왔었다고 둘러대고 하민은 뼈에 담이 걸렸냐고 놀린다",
    "ja": {
-    "summary": "イェジュン、バンビ、ハミンが、生まれて初めてこんな部位に筋違いが起きたと話す",
+    "summary": "ダンス映像でイェジュンの関節が変に曲がった瞬間が見つかり、あの時は筋を違えたと言い訳すると、ハミンが骨を違えたのかとからかう",
     "keywords": [
-     "筋違い",
-     "関節",
-     "筋肉"
+     "ダンス映像",
+     "関節"
     ],
     "queries": [
-     "イェジュン 筋違い 初めて",
-     "ハミン 骨 筋違い"
+     "イェジュン ダンス映像",
+     "イェジュン 関節"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin say they’ve never strained that spot before in their lives",
+    "summary": "The dance video catches Yejun’s joint bending where it shouldn’t. A muscle cramp, he claims. A cramp in the bone? teases Hamin",
     "keywords": [
-     "muscle strain",
-     "joint",
-     "pain"
+     "dance video",
+     "joints"
     ],
     "queries": [
-     "Yejun muscle strain",
-     "Hamin strained bone"
+     "Yejun dance video",
+     "Yejun joints"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比和河玟說活這麼久第一次在那個部位閃到、落枕",
+    "summary": "編舞影片裡發現藝俊關節折得怪怪的，藝俊辯說當時抽筋，河玟笑問是骨頭抽筋嗎",
     "keywords": [
-     "閃到",
-     "痛",
-     "肌肉"
+     "編舞影片",
+     "關節"
     ],
     "queries": [
-     "藝俊 肌肉 閃到",
-     "河玟 骨頭 閃到"
+     "藝俊 編舞影片",
+     "藝俊 關節"
     ]
    }
   },
   {
    "start": 2048,
-   "ko": "은호가 돌수제비를 자주 먹느냐는 농담에 소환된다",
+   "ko": "하민이 물수제비를 돌수제비라고 잘못 말하자 밤비가 돌수제비는 은호가 자주 먹는 것 아니냐며 그 자리에 없는 은호를 끌어들인다",
    "ja": {
-    "summary": "「石すいとん(水切り)」をウノがよく食べるのかというダジャレでウノが話題に上がる",
+    "summary": "ハミンが水切りを「石スジェビ」と言い間違え、バンビがそれはウノがよく食べるものではと、その場にいないウノを巻き込む",
     "keywords": [
-     "石すいとん",
      "水切り",
-     "ダジャレ"
+     "言い間違い"
     ],
     "queries": [
-     "ウノ 石すいとん",
-     "バンビ 水切り ダジャレ"
+     "ハミン 水切り",
+     "ハミン 言い間違い"
     ]
    },
    "en": {
-    "summary": "Eunho gets brought up in a pun asking if he often eats “stone sujebi” (skipping stones)",
+    "summary": "Hamin means skipping stones but says “stone sujebi,” like the dumpling soup. Isn’t that what Eunho eats? asks Bamby, dragging in a man who isn’t there",
     "keywords": [
      "skipping stones",
-     "sujebi",
-     "pun"
+     "slip of the tongue"
     ],
     "queries": [
-     "Eunho stone sujebi",
-     "Bamby pun"
+     "Hamin skipping stones",
+     "Hamin slip of the tongue"
     ]
    },
    "tw": {
-    "summary": "銀虎因為「石頭麵疙瘩」（打水漂的諧音梗）是不是他常吃的玩笑被點名",
+    "summary": "河玟把打水漂說成「石頭麵疙瘩」，斑比接說那不是銀虎常吃的嗎，把不在場的銀虎也拖下水",
     "keywords": [
      "打水漂",
-     "麵疙瘩",
-     "諧音梗"
+     "口誤"
     ],
     "queries": [
-     "銀虎 石頭麵疙瘩",
-     "斑比 諧音梗"
+     "河玟 打水漂",
+     "河玟 口誤"
     ]
    }
   },
@@ -772,41 +865,38 @@
   },
   {
    "start": 2636,
-   "ko": "밤비와 예준이 하민과 노아의 동작을 대결처럼 해설한다",
+   "ko": "안무 영상에서 노아에게 손을 뻗는 하민의 시선이 이상하다며 밤비가 콧구멍을 본 거냐고 추궁하고 하민은 눈을 보려던 거라고 해명한다",
    "ja": {
-    "summary": "ハミンとノアの動作を、バンビとイェジュンが対決のように実況解説する",
+    "summary": "ダンス映像でノアに手を伸ばすハミンの視線がおかしいと、バンビが鼻の穴を見ていたのかと追及し、ハミンは目を見ようとしただけだと弁明する",
     "keywords": [
-     "技",
-     "対決",
-     "動作"
+     "ダンス映像",
+     "視線"
     ],
     "queries": [
-     "ハミン ノア 対決",
-     "バンビ 実況 解説"
+     "ハミン ダンス映像",
+     "ハミン 視線"
     ]
    },
    "en": {
-    "summary": "Bamby and Yejun commentate on Hamin and Noah’s moves as if it were a battle",
+    "summary": "In the dance video, Hamin reaches toward Noah with a curious gaze. Were you looking up his nose? grills Bamby. His eyes! insists Hamin",
     "keywords": [
-     "move",
-     "battle",
-     "commentary"
+     "dance video",
+     "gaze"
     ],
     "queries": [
-     "Hamin Noah battle",
-     "Bamby commentary"
+     "Hamin dance video",
+     "Hamin gaze"
     ]
    },
    "tw": {
-    "summary": "斑比和藝俊像轉播對決一樣解說河玟和諾亞的動作",
+    "summary": "編舞影片中河玟朝諾亞伸手時眼神怪怪的，斑比追問是不是在看鼻孔，河玟辯解是想看眼睛",
     "keywords": [
-     "招式",
-     "對決",
-     "動作"
+     "編舞影片",
+     "視線"
     ],
     "queries": [
-     "河玟 諾亞 對決",
-     "斑比 解說 動作"
+     "河玟 編舞影片",
+     "河玟 視線"
     ]
    }
   },
@@ -851,6 +941,43 @@
    }
   },
   {
+   "start": 2852,
+   "ko": "점프 높이로 연습량을 증명하겠다던 예준이 정말 제일 높이 뛰지만 밤비는 방향이 반차 쓰고 집에 가는 사람 같다고 놀린다",
+   "ja": {
+    "summary": "ジャンプの高さで練習量を証明すると言うイェジュンが本当に一番高く跳んでいるが、バンビは向きが半休を取って帰宅する人みたいだとからかう",
+    "keywords": [
+     "ダンス映像",
+     "半休"
+    ],
+    "queries": [
+     "イェジュン ダンス映像",
+     "イェジュン 半休"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s jump is the highest, proof of his practice. The direction, though, says Bamby, is that of a man taking a half day and going home",
+    "keywords": [
+     "dance video",
+     "half day off"
+    ],
+    "queries": [
+     "Yejun dance video",
+     "Yejun half day off"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊要用跳躍高度證明自己練很多，確實跳得最高，斑比卻笑他方向像請半天假要回家的人",
+    "keywords": [
+     "編舞影片",
+     "請半天假"
+    ],
+    "queries": [
+     "藝俊 編舞影片",
+     "藝俊 請半天假"
+    ]
+   }
+  },
+  {
    "start": 2948,
    "ko": "밤비가 영상 속 모습이 귀엽다는 평을 듣는다",
    "ja": {
@@ -887,6 +1014,43 @@
     "queries": [
      "斑比 影片 可愛",
      "藝俊 稱讚 斑比"
+    ]
+   }
+  },
+  {
+   "start": 3000,
+   "ko": "안무 영상이 끝나자마자 혼자 화면 밖으로 나가 돌아오지 않는 은호를 보고 셋이 칼퇴했다며 같은 손 같은 발 걸음까지 흉내 낸다",
+   "ja": {
+    "summary": "ダンス映像が終わるやいなや1人で画面の外へ出て戻らないウノを見て、3人が定時退勤だと言い、手と足が同時に出る歩き方までまねる",
+    "keywords": [
+     "ダンス映像",
+     "定時退勤"
+    ],
+    "queries": [
+     "ハミン ダンス映像",
+     "ハミン 定時退勤"
+    ]
+   },
+   "en": {
+    "summary": "The music ends, and Eunho strolls off-screen, never to return. Clocked out on the dot, they laugh, mimicking his same-hand, same-foot walk",
+    "keywords": [
+     "dance video",
+     "clocking out"
+    ],
+    "queries": [
+     "Hamin dance video",
+     "Hamin clocking out"
+    ]
+   },
+   "tw": {
+    "summary": "編舞影片一結束，銀虎就自己走出畫面沒再回來，三人笑說準時下班，還模仿他同手同腳的走法",
+    "keywords": [
+     "編舞影片",
+     "準時下班"
+    ],
+    "queries": [
+     "河玟 編舞影片",
+     "河玟 準時下班"
     ]
    }
   },
@@ -972,41 +1136,38 @@
   },
   {
    "start": 3354,
-   "ko": "하민이 이기면 일주일 동안 하라인 수장이 되는 조건을 건다",
+   "ko": "하민이 게임에서 이기면 일주일 동안 하라인 수장이 되고 형들을 밤비야, 예준아라고 부르며 야자타임을 하겠다는 조건을 건다",
    "ja": {
-    "summary": "ハミンが勝ったら1週間「ハライン」のトップになる条件を賭ける",
+    "summary": "ハミンがゲームに勝てば1週間ハラインの長になり、兄たちをバンビ、イェジュンと呼び捨てにするため口タイムにすると条件を出す",
     "keywords": [
      "ハライン",
-     "1週間",
-     "首長"
+     "ため口タイム"
     ],
     "queries": [
-     "ハミン ハライン 首長",
-     "ハミン 1週間 条件"
+     "ハミン ハライン",
+     "ハミン ため口タイム"
     ]
    },
    "en": {
-    "summary": "Hamin bets that if he wins, he will become the head of Ha line for a week",
+    "summary": "If Hamin wins the game, he leads his own Ha line for a week, with honorifics off. He’ll be calling his hyungs plain Bamby and Yejun",
     "keywords": [
      "Ha line",
-     "one week",
-     "leader"
+     "honorifics off"
     ],
     "queries": [
-     "Hamin Ha line leader",
-     "Hamin one week bet"
+     "Hamin Ha line",
+     "Hamin honorifics off"
     ]
    },
    "tw": {
-    "summary": "河玟提出如果自己贏了，就要當一週「河line」首長的條件",
+    "summary": "河玟開條件說如果贏了遊戲，就當一週的哈line首領，還要輩分對調，直呼哥哥們「斑比」「藝俊」",
     "keywords": [
-     "河line",
-     "一週",
-     "首長"
+     "哈line",
+     "輩分對調"
     ],
     "queries": [
-     "河玟 河line 首長",
-     "河玟 一週 條件"
+     "河玟 哈line",
+     "河玟 輩分對調"
     ]
    }
   },
@@ -1454,42 +1615,39 @@
    }
   },
   {
-   "start": 5804,
-   "ko": "예준·밤비·하민이 누가 눌렀느냐며 형을 거듭 지목한다",
+   "start": 5756,
+   "ko": "마리오 파티에서 빼앗을 상대를 랜덤으로 고르겠다던 밤비가 예준을 뽑자 하민이 형이 직접 눌렀다고 거듭 몰아세운다",
    "ja": {
-    "summary": "イェジュン、バンビ、ハミンが誰がボタンを押したのかとイェジュンを何度も名指しする",
+    "summary": "『マリオパーティ』で奪う相手をランダムで選ぶと言ったバンビがイェジュンを引き当て、ハミンが自分で押しただろうと何度も追及する",
     "keywords": [
-     "ボタン",
-     "犯人",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "疑惑"
     ],
     "queries": [
-     "ハミン ボタン 犯人",
-     "イェジュン ボタン 押した"
+     "バンビ 『マリオパーティ』",
+     "バンビ 疑惑"
     ]
    },
    "en": {
-    "summary": "Hamin repeatedly blames Yejun for pressing the button during the game",
+    "summary": "In Mario Party, Bamby says he’ll pick his victim at random. It lands on Yejun. You pressed it yourself! Hamin keeps insisting",
     "keywords": [
-     "button",
-     "blame",
-     "Mario Party"
+     "Mario Party",
+     "suspicion"
     ],
     "queries": [
-     "Hamin Yejun button",
-     "Yejun pressed button"
+     "Bamby Mario Party",
+     "Bamby suspicion"
     ]
    },
    "tw": {
-    "summary": "河玟不斷指認是藝俊按了按鈕",
+    "summary": "《瑪利歐派對》中斑比說要隨機選搶奪對象，結果抽到藝俊，河玟一再逼問明明是他自己按的",
     "keywords": [
-     "按鈕",
-     "兇手",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "懷疑"
     ],
     "queries": [
-     "河玟 藝俊 按鈕",
-     "藝俊 按按鈕"
+     "斑比 瑪利歐派對",
+     "斑比 懷疑"
     ]
    }
   },
@@ -1537,42 +1695,39 @@
    }
   },
   {
-   "start": 6244,
-   "ko": "예준·밤비·하민이 천사라는 별명이 흔들리는 순간을 포착한다",
+   "start": 6232,
+   "ko": "마리오 파티에서 예준이 다리 통행료를 25코인으로 올려 아무도 못 지나가게 하자 하민이 천사라는 타이틀이 무너진다고 한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ハミンが、天使というあだ名が揺らぐ瞬間を捉える",
+    "summary": "『マリオパーティ』でイェジュンが橋の通行料を25コインに上げて誰も通れなくし、ハミンが天使の称号が崩れると言う",
     "keywords": [
-     "天使",
-     "タイトル",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "天使崩壊"
     ],
     "queries": [
-     "ハミン 天使 崩壊",
-     "イェジュン 25コイン"
+     "イェジュン 『マリオパーティ』",
+     "イェジュン 天使崩壊"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin catch the moment the “angel” title starts to crumble",
+    "summary": "Yejun hikes a bridge toll in Mario Party to 25 coins so no one can cross. There goes the “angel” title, remarks Hamin",
     "keywords": [
-     "angel",
-     "title",
-     "Mario Party"
+     "Mario Party",
+     "fallen angel"
     ],
     "queries": [
-     "Hamin angel title",
-     "Yejun 25 coins"
+     "Yejun Mario Party",
+     "Yejun fallen angel"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比和河玟捕捉到「天使」這個稱號開始動搖的瞬間",
+    "summary": "《瑪利歐派對》中藝俊把過橋費提高到25金幣，讓誰也過不去，河玟說他的天使稱號要崩塌了",
     "keywords": [
-     "天使",
-     "稱號",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "天使崩塌"
     ],
     "queries": [
-     "河玟 天使 稱號",
-     "藝俊 25枚金幣"
+     "藝俊 瑪利歐派對",
+     "藝俊 天使崩塌"
     ]
    }
   },
@@ -1864,44 +2019,38 @@
   },
   {
    "start": 7588,
-   "ko": "예준·밤비·하민이 손에 기름이 묻었냐며 조작 실패를 놀린다",
+   "ko": "마리오 파티 미니게임에서 컴퓨터가 조종하는 와루이지가 자꾸 떨어지자 밤비가 손에 기름이라도 묻었냐며 한 번 봐주자고 한다",
    "ja": {
-    "summary": "操作に失敗した際、バンビが手に油がついているのかとからかう",
+    "summary": "『マリオパーティ』のミニゲームでコンピューターのワルイージが何度も落ち、バンビが手に油でもついているのか、見逃してやろうと言う",
     "keywords": [
-     "手",
-     "油",
-     "失敗",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "ワルイージ"
     ],
     "queries": [
-     "バンビ 手 油",
-     "ハミン 操作 失敗"
+     "バンビ 『マリオパーティ』",
+     "バンビ ワルイージ"
     ]
    },
    "en": {
-    "summary": "When someone fails the controls, Bamby jokes if they have oil on their hands",
+    "summary": "The computer’s Waluigi keeps falling in a Mario Party minigame. Is there oil on his hands? wonders Bamby. Let’s go easy on him",
     "keywords": [
-     "hands",
-     "oil",
-     "fail",
-     "Mario Party"
+     "Mario Party",
+     "Waluigi"
     ],
     "queries": [
-     "Bamby oil hands",
-     "Hamin control fail"
+     "Bamby Mario Party",
+     "Bamby Waluigi"
     ]
    },
    "tw": {
-    "summary": "操作失誤時，斑比開玩笑問是不是手上有油",
+    "summary": "《瑪利歐派對》小遊戲裡電腦控制的壞路易吉一直掉下去，斑比說是手上沾到油了嗎，放他一馬吧",
     "keywords": [
-     "手",
-     "油",
-     "失誤",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "壞路易吉"
     ],
     "queries": [
-     "斑比 手上有油",
-     "河玟 操作 失誤"
+     "斑比 瑪利歐派對",
+     "斑比 壞路易吉"
     ]
    }
   },

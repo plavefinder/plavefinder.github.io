@@ -3,43 +3,76 @@
  "date": "2023-11-30",
  "episodes": [
   {
-   "start": 124,
-   "ko": "밤비가 사슴 소리가 대체 뭐냐는 질문을 받는다",
+   "start": 96,
+   "ko": "밤비의 꽃사슴 소리가 고라니 같다는 말이 나오자 밤비는 꾸밈없이 리얼하게 낸 사슴 소리라고 하고 하민은 꽃사슴이면 좀 더 상냥해야 하지 않냐고 한다",
    "ja": {
-    "summary": "バンビ、シカの鳴き声とは一体何なのか尋ねられる",
+    "summary": "バンビの花鹿の声がキバノロみたいだと言われ、バンビは飾らないリアルな鹿の声だと言い、ハミンは花鹿ならもっと優しいはずではと言う",
     "keywords": [
-     "シカの鳴き声",
-     "ロゴソング",
-     "シカの声",
-     "動物の声"
+     "鹿の鳴き声",
+     "ロゴソング"
     ],
     "queries": [
-     "バンビ シカの鳴き声 ロゴソング",
-     "バンビ シカの鳴き声 シカの声"
+     "バンビ 鹿の鳴き声",
+     "バンビ ロゴソング"
     ]
    },
    "en": {
-    "summary": "Bamby is asked what the deer sound actually is",
+    "summary": "Bamby’s “deer” call sounds more like a water deer’s scream. It’s raw realism, he claims. Shouldn’t a spotted deer be gentler? asks Hamin",
     "keywords": [
-     "deer sound",
-     "logo song",
-     "animal sounds"
+     "deer call",
+     "logo song"
     ],
     "queries": [
-     "Bamby deer sound logo song",
-     "Bamby deer sound animal sounds"
+     "Bamby deer call",
+     "Bamby logo song"
     ]
    },
    "tw": {
-    "summary": "斑比被問鹿叫聲到底是什麼",
+    "summary": "有人說斑比的梅花鹿叫聲像獐子，斑比說是毫無修飾的寫實鹿鳴，河玟說梅花鹿應該更溫柔吧",
     "keywords": [
      "鹿叫聲",
-     "Logo歌曲",
-     "動物叫聲"
+     "主題曲"
     ],
     "queries": [
-     "斑比 鹿叫聲 Logo歌曲",
-     "斑比 鹿叫聲 動物叫聲"
+     "斑比 鹿叫聲",
+     "斑比 主題曲"
+    ]
+   }
+  },
+  {
+   "start": 212,
+   "ko": "밤비와의 첫 방송을 떠올린 하민이 오목을 두다 형이 나가 버려서 아직도 트라우마라고 하자 밤비가 통신 오류였다고 발뺌한다",
+   "ja": {
+    "summary": "バンビとの初配信を思い出したハミンが、五目並べの途中で兄さんが出ていってしまい今もトラウマだと言うと、バンビが通信エラーだったとしらを切る",
+    "keywords": [
+     "五目並べ",
+     "通信エラー"
+    ],
+    "queries": [
+     "バンビ 五目並べ",
+     "バンビ 通信エラー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin recalls his first stream with Bamby. You quit our omok game midway, and I’m still traumatized! It was a connection error, insists Bamby",
+    "keywords": [
+     "omok",
+     "connection error"
+    ],
+    "queries": [
+     "Bamby omok",
+     "Bamby connection error"
+    ]
+   },
+   "tw": {
+    "summary": "河玟想起和斑比的首次直播，說下五子棋時哥直接退出，至今還有陰影，斑比推說是連線錯誤",
+    "keywords": [
+     "五子棋",
+     "連線錯誤"
+    ],
+    "queries": [
+     "斑比 五子棋",
+     "斑比 連線錯誤"
     ]
    }
   },
@@ -133,122 +166,149 @@
   },
   {
    "start": 594,
-   "ko": "밤비와 하민이 토스뱅크 PPL이 언제 끝났는데 아직도 그러냐고 한다",
+   "ko": "대화를 자꾸 자기에게 넘기는 밤비에게 하민이 토스뱅크 PPL 끝난 지가 언제인데 아직도 토스를 하냐고 한다",
    "ja": {
-    "summary": "バンビとハミン、Toss BankのPPLはとっくに終わったのにまだやるのかと言う",
+    "summary": "話をすぐ自分に振ってくるバンビに、ハミンがトスバンクのPPLはとっくに終わったのにまだトスするのかと言う",
     "keywords": [
-     "Toss BankのPPL",
-     "Toss Bank",
-     "PPL",
-     "広告終了"
+     "トスバンク",
+     "駄洒落"
     ],
     "queries": [
-     "バンビ PPL Toss Bank",
-     "バンビ Toss BankのPPL 広告終了"
+     "ハミン トスバンク",
+     "ハミン 駄洒落"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin ask why they are still doing it when the Toss Bank product placement ended long ago",
+    "summary": "Bamby keeps tossing the conversation back to him. The Toss Bank sponsorship ended ages ago, so why are you still tossing? asks Hamin",
     "keywords": [
-     "Toss Bank product placement",
      "Toss Bank",
-     "PPL",
-     "end of sponsorship"
+     "pun"
     ],
     "queries": [
-     "Bamby Toss Bank product placement PPL",
-     "Bamby PPL Toss Bank"
+     "Hamin Toss Bank",
+     "Hamin pun"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟說Toss Bank置入廣告早就結束了，怎麼還在演",
+    "summary": "斑比一直把話題丟回來，河玟說Toss Bank的業配早就結束了，怎麼還在「toss」",
     "keywords": [
-     "Toss Bank置入廣告",
      "Toss Bank",
-     "PPL",
-     "廣告結束"
+     "諧音梗"
     ],
     "queries": [
-     "斑比 Toss Bank置入廣告 PPL",
-     "斑比 PPL Toss Bank"
+     "河玟 Toss Bank",
+     "河玟 諧音梗"
     ]
    }
   },
   {
    "start": 773,
-   "ko": "밤비와 하민이 속임수는 절대 쓰지 않는다고 주장한다",
+   "ko": "Snowman 한 호흡 챌린지를 따라 하려는 밤비에게 하민이 또 속임수 쓰는 거 아니냐고 하자 밤비가 보는 눈이 몇인데 절대 안 그런다고 한다",
    "ja": {
-    "summary": "バンビとハミン、チートは絶対使わないと主張する",
+    "summary": "「Snowman」一息チャレンジに挑もうとするバンビに、ハミンがまたズルをするのではと疑うと、バンビがこれだけ見られているのに絶対しないと言う",
     "keywords": [
-     "チート",
-     "攻略法",
-     "チートなし"
+     "「Snowman」",
+     "一息チャレンジ"
     ],
     "queries": [
-     "バンビ チート 攻略法",
-     "バンビ チート"
+     "バンビ 「Snowman」",
+     "バンビ 一息チャレンジ"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin insist they will never use cheats",
+    "summary": "As Bamby gets ready for the one-breath “Snowman” challenge, Hamin suspects he’ll cheat. With this many people watching? Never, says Bamby",
     "keywords": [
-     "cheats",
-     "game strategy",
-     "no cheating"
+     "Snowman",
+     "one-breath challenge"
     ],
     "queries": [
-     "Bamby cheats game strategy",
-     "Bamby cheats"
+     "Bamby Snowman",
+     "Bamby one-breath challenge"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟堅稱絕對不用作弊手段",
+    "summary": "斑比準備挑戰一口氣唱〈Snowman〉，河玟懷疑他又要作弊，斑比說這麼多人在看絕對不會",
     "keywords": [
-     "作弊手段",
-     "遊戲攻略",
-     "不作弊"
+     "〈Snowman〉",
+     "一口氣挑戰"
     ],
     "queries": [
-     "斑比 作弊手段 遊戲攻略",
-     "斑比 作弊手段"
+     "斑比 〈Snowman〉",
+     "斑比 一口氣挑戰"
     ]
    }
   },
   {
-   "start": 949,
-   "ko": "밤비와 하민이 플리들이 추천한 공략을 화제로 꺼낸다",
+   "start": 856,
+   "ko": "수박 게임을 잘하고 싶은 밤비가 검색은 했지만 이긴 사람들의 사례를 찾아봤을 뿐 공략은 아니라고 우기자 하민이 그게 공략이라고 한다",
    "ja": {
-    "summary": "バンビとハミン、PLLIがすすめた攻略法を話題にする",
+    "summary": "『スイカゲーム』がうまくなりたいバンビが、検索はしたが勝った人の事例を調べただけで攻略法ではないと言い張ると、ハミンがそれが攻略法だと言う",
     "keywords": [
-     "攻略法",
-     "ファンの助言"
+     "『スイカゲーム』",
+     "攻略"
     ],
     "queries": [
-     "バンビ 攻略法 ファンの助言",
-     "バンビ 攻略法"
+     "バンビ 『スイカゲーム』",
+     "バンビ 攻略"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin bring up the game strategy PLLI recommended",
+    "summary": "Bamby admits searching online about the Suika Game, but only for examples of people who’d won, not a guide. That is a guide, says Hamin",
     "keywords": [
-     "game strategy",
-     "fan advice"
+     "Suika Game",
+     "guide"
     ],
     "queries": [
-     "Bamby game strategy fan advice",
-     "Bamby game strategy"
+     "Bamby Suika Game",
+     "Bamby guide"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟提起PLLI推薦的攻略",
+    "summary": "想玩好《西瓜遊戲》的斑比說上網查過，但只是看別人成功的案例、不是攻略，河玟說那就叫攻略",
     "keywords": [
-     "攻略",
-     "遊戲攻略",
-     "粉絲指導"
+     "西瓜遊戲",
+     "攻略"
     ],
     "queries": [
-     "斑比 攻略 西瓜遊戲",
-     "斑比 遊戲攻略 西瓜遊戲"
+     "斑比 西瓜遊戲",
+     "斑比 攻略"
+    ]
+   }
+  },
+  {
+   "start": 929,
+   "ko": "오늘 수박을 만들면 어떤 공약을 걸겠냐는 하민의 말을 밤비가 게임 공략으로 알아듣고 안 봤다고 하다가 결국 노아가 수박을 사 주는 걸로 둘이서 정해 버린다",
+   "ja": {
+    "summary": "今日スイカを作れたら何を公約にするかというハミンの言葉を、バンビがゲームの攻略と聞き間違えて見ていないと言い、結局ノアがスイカをおごることに2人で決めてしまう",
+    "keywords": [
+     "『スイカゲーム』",
+     "公約"
+    ],
+    "queries": [
+     "ハミン 『スイカゲーム』",
+     "ハミン 公約"
+    ]
+   },
+   "en": {
+    "summary": "If we make a watermelon today, what’s the pledge? asks Hamin. Bamby mishears it as “game guide” and denies reading one. They end up deciding that Noah will buy them a watermelon",
+    "keywords": [
+     "Suika Game",
+     "pledge"
+    ],
+    "queries": [
+     "Hamin Suika Game",
+     "Hamin pledge"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問今天做出西瓜要兌現什麼公約，斑比聽成遊戲攻略、說沒看，最後兩人擅自決定由諾亞請吃西瓜",
+    "keywords": [
+     "西瓜遊戲",
+     "公約"
+    ],
+    "queries": [
+     "河玟 西瓜遊戲",
+     "河玟 公約"
     ]
    }
   },
@@ -296,48 +356,38 @@
   },
   {
    "start": 1156,
-   "ko": "하민이 밤비의 꽃사슴 소리와 자기 고양이 파트를 비교한다",
+   "ko": "로고송의 고양이 소리를 마리오 파티의 요시를 떠올리며 냈다는 하민이 다음 차례인 밤비의 꽃사슴 소리가 워낙 강렬해 귀에 맴돈다고 한다",
    "ja": {
-    "summary": "ハミン、バンビのシカの声と自分の猫パートを比べる",
+    "summary": "ロゴソングの猫の声を『マリオパーティ』のヨッシーを思い浮かべて出したというハミンが、次のバンビの鹿の声が強烈で耳に残ると話す",
     "keywords": [
-     "シカの声",
-     "猫パート",
      "ロゴソング",
-     "録音エピソード",
-     "猫の声"
+     "ヨッシー"
     ],
     "queries": [
-     "ハミン シカの声 猫パート",
-     "ハミン シカの声 ロゴソング"
+     "ハミン ロゴソング",
+     "ハミン ヨッシー"
     ]
    },
    "en": {
-    "summary": "Hamin compares Bamby’s deer sound with his own cat part",
+    "summary": "Hamin based his cat sound in the logo song on Yoshi from Mario Party. Bamby’s deer call, right after his, is what really sticks in his head, he says",
     "keywords": [
-     "deer sound",
-     "cat part",
      "logo song",
-     "recording session",
-     "cat sound"
+     "Yoshi"
     ],
     "queries": [
-     "Hamin deer sound cat part",
-     "Hamin deer sound logo song"
+     "Hamin logo song",
+     "Hamin Yoshi"
     ]
    },
    "tw": {
-    "summary": "河玟比較斑比的梅花鹿叫聲和自己的貓咪段落",
+    "summary": "河玟說主題曲裡的貓叫是參考《瑪利歐派對》的耀西，而下一個斑比的鹿叫聲太強烈，一直在耳邊迴盪",
     "keywords": [
-     "梅花鹿叫聲",
-     "貓咪段落",
-     "Logo歌曲",
-     "錄音過程",
-     "貓叫聲",
-     "鹿叫聲"
+     "主題曲",
+     "耀西"
     ],
     "queries": [
-     "河玟 梅花鹿叫聲 貓咪段落",
-     "河玟 梅花鹿叫聲 Logo歌曲"
+     "河玟 主題曲",
+     "河玟 耀西"
     ]
    }
   },
@@ -385,207 +435,224 @@
    }
   },
   {
-   "start": 1413,
-   "ko": "예준이 열정이 대단한 형으로 꼽힌다",
+   "start": 1334,
+   "ko": "안무 연습을 찍다 화면이 잘렸다는 하민에게 예준이 유행어처럼 쓰는 할 수 있잖아를 바꿔 볼 수 있잖아라고 해서 다들 웃음이 터졌다고 한다",
    "ja": {
-    "summary": "イェジュン、情熱がすごい兄として挙げられる",
+    "summary": "振り付け練習の映像が見切れたと言うハミンに、イェジュンが口癖の「できるじゃん」をもじって「見られるじゃん」と言い、みんなで大笑いしたと話す",
     "keywords": [
-     "練習の情熱",
-     "努力",
-     "兄の姿"
+     "できるじゃん",
+     "練習裏話"
     ],
     "queries": [
-     "イェジュン 練習の情熱 努力",
-     "イェジュン 練習の情熱 兄の姿"
+     "ハミン できるじゃん",
+     "ハミン 練習裏話"
     ]
    },
    "en": {
-    "summary": "Yejun is singled out as an older member with remarkable passion",
+    "summary": "Their practice video came out cropped. Yejun twisted his catchphrase “You can do it!” into “You can see it!” and everyone cracked up, shares Hamin",
     "keywords": [
-     "passion",
-     "practice passion",
-     "dedication",
-     "older member example"
+     "You can do it",
+     "dance practice"
     ],
     "queries": [
-     "Yejun passion dedication",
-     "Yejun dedication practice passion"
+     "Hamin You can do it",
+     "Hamin dance practice"
     ]
    },
    "tw": {
-    "summary": "藝俊被提到是熱情十足的哥哥",
+    "summary": "河玟說練舞影片被切到，藝俊把口頭禪「你可以的嘛」改成「你看得到的嘛」，大家笑翻",
     "keywords": [
-     "熱情",
-     "練習熱情",
-     "努力",
-     "哥哥的模樣"
+     "你可以的嘛",
+     "練舞"
     ],
     "queries": [
-     "藝俊 熱情 努力",
-     "藝俊 努力 練習熱情"
+     "河玟 你可以的嘛",
+     "河玟 練舞"
+    ]
+   }
+  },
+  {
+   "start": 1413,
+   "ko": "춤이 많이 는 예준은 열정맨이라고 칭찬하지만 은호는 안무 연습이 길어지면 정신이 어디 갔다가 길을 잃은 것 같다고 하민과 밤비가 놀린다",
+   "ja": {
+    "summary": "ダンスが上達したイェジュンは情熱マンだと褒める一方、ウノは練習が長引くと魂がどこかへ行って道に迷ったようだとハミンとバンビがからかう",
+    "keywords": [
+     "練習裏話",
+     "上の空"
+    ],
+    "queries": [
+     "ハミン 練習裏話",
+     "ハミン 上の空"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s dancing has really improved. What passion! say Hamin and Bamby. Eunho, though? In long practices his mind wanders off and can’t find its way back",
+    "keywords": [
+     "dance practice",
+     "spaced out"
+    ],
+    "queries": [
+     "Hamin dance practice",
+     "Hamin spaced out"
+    ]
+   },
+   "tw": {
+    "summary": "河玟和斑比稱讚舞技進步的藝俊是熱血男，卻笑銀虎練久了像靈魂出走還迷了路",
+    "keywords": [
+     "練舞",
+     "恍神"
+    ],
+    "queries": [
+     "河玟 練舞",
+     "河玟 恍神"
     ]
    }
   },
   {
    "start": 1483,
-   "ko": "예준이 안무를 틀리면 피자를 사자는 내기를 먼저 꺼낸다고 한다",
+   "ko": "안무를 틀리면 피자를 사자고 내기를 건 노아가 꼭 자기가 틀리고는 일부러 틀려 준 거라고 우긴다고 하민이 폭로한다",
    "ja": {
-    "summary": "イェジュン、振付を間違えたらピザをおごる賭けを先に持ち出すと言われる",
+    "summary": "振り付けを間違えたらピザをおごろうと賭けを持ちかけるノアが、決まって自分が間違え、わざとだと言い張るとハミンが暴露する",
     "keywords": [
-     "ピザ",
-     "振付ミス",
-     "ピザの賭け"
+     "ピザの賭け",
+     "言い訳"
     ],
     "queries": [
-     "イェジュン ピザ 振付ミス",
-     "イェジュン ピザの賭け 振付ミス"
+     "ハミン ピザの賭け",
+     "ハミン 言い訳"
     ]
    },
    "en": {
-    "summary": "Yejun is said to initiate a pizza bet for anyone who gets the choreography wrong",
+    "summary": "Noah’s the one who bets pizza on who’ll miss a move, then always messes up himself. I did it on purpose, he claims, as Hamin reveals",
     "keywords": [
      "pizza bet",
-     "choreography mistake",
-     "practice"
+     "excuses"
     ],
     "queries": [
-     "Yejun pizza bet choreography mistake",
-     "Yejun pizza bet practice"
+     "Hamin pizza bet",
+     "Hamin excuses"
     ]
    },
    "tw": {
-    "summary": "藝俊被說經常先提出跳錯編舞就請吃披薩的賭局",
+    "summary": "河玟爆料諾亞總提議「跳錯的人請吃披薩」，結果每次都是自己跳錯，還硬說是故意的",
     "keywords": [
-     "披薩",
-     "編舞失誤",
-     "披薩賭局"
+     "披薩賭注",
+     "藉口"
     ],
     "queries": [
-     "藝俊 披薩 編舞失誤",
-     "藝俊 披薩賭局 編舞失誤"
+     "河玟 披薩賭注",
+     "河玟 藉口"
     ]
    }
   },
   {
    "start": 1615,
-   "ko": "밤비와 하민이 초밥에 간장이 안 와서 어떻게 해야 하냐고 물은 순간을 재현한다",
+   "ko": "초밥에 간장이 안 왔는데 어떻게 된 거냐고 따지던 밤비의 말투를 하민이 흉내 내는데 알고 보니 밤비가 본 초밥 한 판은 스태프 것이었다",
    "ja": {
-    "summary": "バンビとハミン、寿司にしょうゆが付いてこずどうしたらいいか尋ねた時を再現する",
+    "summary": "寿司に醤油が付いていないと問い詰めたバンビの口調をハミンがまねるが、実はバンビが見た寿司の1皿はスタッフの分だった",
     "keywords": [
-     "しょうゆ",
      "寿司",
-     "しょうゆなし",
-     "デリバリー"
+     "醤油"
     ],
     "queries": [
-     "バンビ しょうゆ 寿司",
-     "バンビ しょうゆなし 寿司"
+     "ハミン 寿司",
+     "ハミン 醤油"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin reenact asking what to do when sushi arrived without soy sauce",
+    "summary": "Hamin imitates Bamby demanding to know where the soy sauce for his sushi went. It turns out one of the trays he’d been eyeing was the staff’s",
     "keywords": [
-     "soy sauce",
      "sushi",
-     "no soy sauce",
-     "food delivery"
+     "soy sauce"
     ],
     "queries": [
-     "Bamby soy sauce sushi",
-     "Bamby no soy sauce sushi"
+     "Hamin sushi",
+     "Hamin soy sauce"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟重現壽司送來卻沒有醬油時，詢問怎麼辦的片段",
+    "summary": "河玟模仿斑比質問「壽司沒附醬油是怎麼回事」，結果斑比看到的其中一盒其實是工作人員的",
     "keywords": [
-     "醬油",
      "壽司",
-     "沒醬油",
-     "外送"
+     "醬油"
     ],
     "queries": [
-     "斑比 醬油 壽司",
-     "斑比 沒醬油 壽司"
+     "河玟 壽司",
+     "河玟 醬油"
     ]
    }
   },
   {
    "start": 1764,
-   "ko": "밤비와 하민이 비타민에 포함할지 애매한 것들을 따진다",
+   "ko": "끼니와 영양제를 꼬박꼬박 챙기는 하민이 요즘은 은호 챙기기 바쁘다고 하고 밤비는 하민이 플리의 비타민이라는 댓글을 읽어 준다",
    "ja": {
-    "summary": "バンビとハミン、ビタミンに含めるか微妙なものを議論する",
+    "summary": "食事とサプリを欠かさないハミンが、最近はウノの世話で忙しいと言い、バンビはハミンこそビタミンだというコメントを読む",
     "keywords": [
-     "ビタミン",
-     "サプリメント",
-     "分類"
+     "サプリ",
+     "ビタミン"
     ],
     "queries": [
-     "バンビ ビタミン サプリメント",
-     "バンビ ビタミン 分類"
+     "ハミン サプリ",
+     "ハミン ビタミン"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin debate ambiguous things that may or may not count as vitamins",
+    "summary": "Hamin never skips meals or supplements, and lately he’s busy looking after Eunho’s too. Hamin himself is a vitamin, reads Bamby from the comments",
     "keywords": [
-     "vitamins",
      "supplements",
-     "classification"
+     "vitamin"
     ],
     "queries": [
-     "Bamby vitamins supplements",
-     "Bamby vitamins classification"
+     "Hamin supplements",
+     "Hamin vitamin"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟討論是否該歸入維他命的模糊項目",
+    "summary": "按時吃飯吃保健品的河玟說最近忙著照顧銀虎，斑比唸出「河玟就是維他命」的留言",
     "keywords": [
-     "維他命",
-     "保健食品",
-     "分類"
+     "保健品",
+     "維他命"
     ],
     "queries": [
-     "斑比 維他命 保健食品",
-     "斑比 維他命 分類"
+     "河玟 保健品",
+     "河玟 維他命"
     ]
    }
   },
   {
-   "start": 1902,
-   "ko": "하민이 예준과 노아에게 배운 방법을 떠올린다",
+   "start": 1851,
+   "ko": "플리들의 편지에 감동했다는 하민이 예준과 노아에게 배운 창법으로 성시경의 넌 감동이었어를 부르고 아몬드가 목에 걸렸다고 웃는다",
    "ja": {
-    "summary": "ハミン、イェジュンとノアに習った方法を思い出す",
+    "summary": "PLLIの手紙に感動したハミンが、イェジュンとノアに習った歌い方でソン・シギョンの「君は感動だった」を歌い、アーモンドが喉に引っかかったと笑う",
     "keywords": [
-     "ボーカルレッスン",
-     "教わった方法",
-     "歌の練習"
+     "ソン・シギョン",
+     "歌"
     ],
     "queries": [
-     "ハミン ボーカルレッスン 教わった方法",
-     "ハミン ボーカルレッスン 歌の練習"
+     "ハミン ソン・シギョン",
+     "ハミン 歌"
     ]
    },
    "en": {
-    "summary": "Hamin recalls the method learned from Yejun and Noah",
+    "summary": "Touched by PLLI’s letters, Hamin sings Sung Si-kyung’s “You Moved Me” the way Yejun and Noah taught him, then laughs that an almond got stuck in his throat",
     "keywords": [
-     "vocal lesson",
-     "learned technique",
-     "vocal practice"
+     "Sung Si-kyung",
+     "singing"
     ],
     "queries": [
-     "Hamin vocal lesson learned technique",
-     "Hamin vocal lesson vocal practice"
+     "Hamin Sung Si-kyung",
+     "Hamin singing"
     ]
    },
    "tw": {
-    "summary": "河玟想起藝俊與諾亞教過的方法",
+    "summary": "被PLLI的信感動的河玟用藝俊和諾亞教的唱法唱成始璄的〈你曾是我的感動〉，還笑說杏仁卡在喉嚨",
     "keywords": [
-     "歌唱教學",
-     "學過的技巧",
-     "練唱"
+     "成始璄",
+     "唱歌"
     ],
     "queries": [
-     "河玟 歌唱教學 學過的技巧",
-     "河玟 歌唱教學 練唱"
+     "河玟 成始璄",
+     "河玟 唱歌"
     ]
    }
   },
@@ -669,82 +736,76 @@
    }
   },
   {
-   "start": 2478,
-   "ko": "밤비와 하민이 춤을 시작하려고 음악을 요청한다",
+   "start": 2402,
+   "ko": "연습실에서 길티 챌린지를 함께 추려던 밤비와 하민이 원래 누가 어느 쪽에 섰는지 헷갈려 한참 자리를 맞춘다",
    "ja": {
-    "summary": "バンビとハミン、踊り始めるため音楽を流してほしいと頼む",
+    "summary": "練習室で「Guilty」チャレンジを一緒に踊ろうとしたバンビとハミンが、もともと誰がどちら側だったか分からず立ち位置に悩む",
     "keywords": [
-     "ダンスチャレンジ",
-     "振付コピー",
-     "音楽スタート"
+     "「Guilty」",
+     "立ち位置"
     ],
     "queries": [
-     "バンビ ダンスチャレンジ 振付コピー",
-     "バンビ ダンスチャレンジ 音楽スタート"
+     "バンビ 「Guilty」",
+     "バンビ 立ち位置"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin request the music to start dancing",
+    "summary": "Ready to do the “Guilty” challenge together in the practice room, Bamby and Hamin can’t remember who stood on which side",
     "keywords": [
-     "dance challenge",
-     "choreography cover",
-     "music cue"
+     "Guilty",
+     "positions"
     ],
     "queries": [
-     "Bamby dance challenge choreography cover",
-     "Bamby dance challenge music cue"
+     "Bamby Guilty",
+     "Bamby positions"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟為開始跳舞請播放音樂",
+    "summary": "斑比和河玟想在練習室一起跳〈Guilty〉挑戰，卻搞混原本誰站哪邊，喬了好久位置",
     "keywords": [
-     "舞蹈挑戰",
-     "跟跳編舞",
-     "播放音樂"
+     "〈Guilty〉",
+     "站位"
     ],
     "queries": [
-     "斑比 舞蹈挑戰 跟跳編舞",
-     "斑比 舞蹈挑戰 播放音樂"
+     "斑比 〈Guilty〉",
+     "斑比 站位"
     ]
    }
   },
   {
    "start": 2701,
-   "ko": "밤비와 하민이 다시 보고 싶은 춤을 플리들에게 묻는다",
+   "ko": "플리들이 다시 보고 싶은 춤으로 꼽은 샤이니의 누난 너무 예뻐를 하민이 추고 밤비는 이런 파워풀한 장르가 잘 어울린다고 칭찬한다",
    "ja": {
-    "summary": "バンビとハミン、PLLIにもう一度見たいダンスを尋ねる",
+    "summary": "PLLIがもう一度見たいダンスに選んだSHINeeの「Replay」をハミンが踊り、バンビがこういうパワフルなジャンルが似合うと褒める",
     "keywords": [
-     "ダンスチャレンジ",
-     "振付コピー",
-     "ファンのリクエスト"
+     "「Replay」",
+     "ダンス"
     ],
     "queries": [
-     "バンビ ダンスチャレンジ 振付コピー",
-     "バンビ ダンスチャレンジ ファンのリクエスト"
+     "ハミン 「Replay」",
+     "ハミン ダンス"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin ask PLLI which dance they want to see again",
+    "summary": "Hamin dances SHINee’s “Replay,” one PLLI wanted to see again. Powerful styles like this suit you, praises Bamby",
     "keywords": [
-     "dance challenge",
-     "choreography cover",
-     "fan dance requests"
+     "Replay",
+     "dance"
     ],
     "queries": [
-     "Bamby dance challenge choreography cover",
-     "Bamby dance challenge fan dance requests"
+     "Hamin Replay",
+     "Hamin dance"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟問PLLI想再看哪支舞",
+    "summary": "河玟跳了PLLI想再看一次的SHINee〈Replay〉，斑比稱讚他很適合這種有力量的風格",
     "keywords": [
-     "舞蹈挑戰",
-     "跟跳編舞",
-     "粉絲點舞"
+     "〈Replay〉",
+     "舞蹈"
     ],
     "queries": [
-     "斑比 舞蹈挑戰 跟跳編舞",
-     "斑比 舞蹈挑戰 粉絲點舞"
+     "河玟 〈Replay〉",
+     "河玟 舞蹈"
     ]
    }
   },
@@ -861,84 +922,76 @@
    }
   },
   {
-   "start": 3537,
-   "ko": "밤비와 하민이 주문을 걸고 오겠다며 무대를 예고한다",
+   "start": 3469,
+   "ko": "하민이 동방신기의 주문 - MIROTIC을 추다 자꾸 막히자 주문을 걸고 오겠다며 고쳐져라 얍을 외치지만 주문이 안 먹힌다며 창피해한다",
    "ja": {
-    "summary": "バンビとハミン、「呪文をかけてくる」と言い東方神起のMIROTICのステージを予告する",
+    "summary": "ハミンが東方神起の「呪文-MIROTIC-」を踊って何度も詰まり、呪文をかけてくると「直れ、ヤッ」と叫ぶが、効かないと恥ずかしがる",
     "keywords": [
-     "MIROTIC",
-     "東方神起"
+     "「MIROTIC」",
+     "呪文"
     ],
     "queries": [
-     "バンビ MIROTIC ダンスチャレンジ",
-     "バンビ MIROTIC 振付コピー"
+     "ハミン 「MIROTIC」",
+     "ハミン 呪文"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin announce a performance with a pun about casting a spell and TVXQ’s MIROTIC",
+    "summary": "Stumbling through TVXQ’s “Mirotic,” whose title means “spell,” Hamin casts one of his own. “Be fixed, yap!” It doesn’t work, and he’s mortified",
     "keywords": [
-     "MIROTIC",
-     "TVXQ"
+     "Mirotic",
+     "spell"
     ],
     "queries": [
-     "Bamby MIROTIC dance challenge",
-     "Bamby MIROTIC choreography cover"
+     "Hamin Mirotic",
+     "Hamin spell"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟用「施咒」的雙關預告東方神起的MIROTIC表演",
+    "summary": "河玟跳東方神起的〈咒文-MIROTIC-〉一直卡住，說要去施咒，喊「修好吧，呀！」，結果咒語無效，害羞不已",
     "keywords": [
-     "施咒",
-     "MIROTIC",
-     "東方神起"
+     "〈MIROTIC〉",
+     "咒語"
     ],
     "queries": [
-     "斑比 施咒 MIROTIC",
-     "斑比 施咒"
+     "河玟 〈MIROTIC〉",
+     "河玟 咒語"
     ]
    }
   },
   {
-   "start": 3775,
-   "ko": "하민과 밤비가 전화 너머로 예준·노아·은호의 목소리를 듣고 작곡즈가 모였음을 알아챈다",
+   "start": 3731,
+   "ko": "방송 중에 걸려 온 전화에서 예준·노아·은호가 차례로 등장해 우리가 버추얼 아이돌이라고 하는 등 아슬아슬한 말을 쏟아내자 밤비와 하민이 당황해 급히 끊는다",
    "ja": {
-    "summary": "ハミンとバンビが電話越しにイェジュン・ノア・ウノの声を聞き、作曲ズが集まっていると気づく",
+    "summary": "配信中の電話にイェジュン・ノア・ウノが次々登場し、自分たちはバーチャルアイドルだなどと際どいことを言い出したので、バンビとハミンが慌てて切る",
     "keywords": [
      "電話",
-     "作曲ズ",
-     "集合"
+     "際どい発言"
     ],
     "queries": [
-     "イェジュン ダンスチャレンジ 振付コピー",
-     "イェジュン ダンスチャレンジ 電話",
-     "バンビ ハミン 作曲ズ 電話"
+     "バンビ 電話",
+     "バンビ 際どい発言"
     ]
    },
    "en": {
-    "summary": "Hamin and Bamby hear Yejun, Noah and Eunho over the phone and realize the composer line is together",
+    "summary": "Yejun, Noah, and Eunho pop up one by one on a mid-stream call and start saying risky things like “we’re virtual idols.” Flustered, Bamby and Hamin hurry to hang up",
     "keywords": [
-     "over the phone",
      "phone call",
-     "composer line",
-     "gathering"
+     "risky talk"
     ],
     "queries": [
-     "Yejun over the phone dance challenge",
-     "Yejun over the phone choreography cover",
-     "Bamby Hamin composer line phone call"
+     "Bamby phone call",
+     "Bamby risky talk"
     ]
    },
    "tw": {
-    "summary": "河玟和斑比從電話裡聽到藝俊、諾亞、銀虎的聲音，發現作曲組聚在一起",
+    "summary": "直播中接到電話，藝俊、諾亞、銀虎輪流出現，還說出「我們是虛擬偶像嘛」等危險發言，斑比和河玟慌忙掛斷",
     "keywords": [
      "電話",
-     "作曲組",
-     "集合"
+     "危險發言"
     ],
     "queries": [
-     "藝俊 舞蹈挑戰 跟跳編舞",
-     "藝俊 舞蹈挑戰 電話",
-     "斑比 河玟 作曲組 電話"
+     "斑比 電話",
+     "斑比 危險發言"
     ]
    }
   },
@@ -1205,39 +1258,76 @@
    }
   },
   {
-   "start": 5007,
-   "ko": "밤비와 하민이 수박을 못 만들면 밤 12시에도 계속하겠다고 선언한다",
+   "start": 4941,
+   "ko": "모든 직원이 있는 회의 톡방에 밤비가 갑자기 혹시 내일 수박 게임 있을까요라고 올렸다고 하민이 폭로하자 밤비가 생각보다 진심이라고 한다",
    "ja": {
-    "summary": "バンビとハミン、スイカを作れなければ深夜12時になっても続けると宣言する",
+    "summary": "全社員がいる会議のトークに、バンビが突然「もしかして明日スイカゲームありますか」と投稿したとハミンが暴露し、バンビが思った以上に本気だと答える",
     "keywords": [
-     "深夜12時",
-     "クリアまで続ける"
+     "『スイカゲーム』",
+     "本気"
     ],
     "queries": [
-     "バンビ 深夜12時 スイカゲーム",
-     "バンビ 深夜12時 果物パズル"
+     "バンビ 『スイカゲーム』",
+     "バンビ 本気"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin declare they will continue even until midnight if they cannot make a watermelon",
+    "summary": "In the work group chat with the entire staff, Bamby suddenly posted “Will there be Suika Game tomorrow?” reveals Hamin. I’m more serious about it than you’d think, says Bamby",
     "keywords": [
-     "midnight",
-     "play until success"
+     "Suika Game",
+     "dead serious"
     ],
     "queries": [
-     "Bamby midnight Suika Game",
-     "Bamby midnight fruit puzzle"
+     "Bamby Suika Game",
+     "Bamby dead serious"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟宣布沒做出西瓜，玩到午夜12點也要繼續",
+    "summary": "河玟爆料斑比在全公司的會議群組突然發「請問明天有《西瓜遊戲》嗎」，斑比說自己比想像中更認真",
     "keywords": [
-     "午夜12點",
-     "玩到成功"
+     "西瓜遊戲",
+     "認真"
     ],
     "queries": [
-     "斑比 午夜12點 西瓜遊戲",
-     "斑比 午夜12點 水果合成"
+     "斑比 西瓜遊戲",
+     "斑比 認真"
+    ]
+   }
+  },
+  {
+   "start": 5007,
+   "ko": "밤비가 오늘은 수박을 볼 때까지 방송하겠다며 밤 12시가 돼도 계속하겠다고 선언한다",
+   "ja": {
+    "summary": "バンビが今日はスイカを見るまで配信すると言い、夜12時になっても続けると宣言する",
+    "keywords": [
+     "『スイカゲーム』",
+     "宣言"
+    ],
+    "queries": [
+     "バンビ 『スイカゲーム』",
+     "バンビ 宣言"
+    ]
+   },
+   "en": {
+    "summary": "No watermelon, no end. Bamby vows to keep streaming until they see one, even past midnight",
+    "keywords": [
+     "Suika Game",
+     "vow"
+    ],
+    "queries": [
+     "Bamby Suika Game",
+     "Bamby vow"
+    ]
+   },
+   "tw": {
+    "summary": "斑比宣布今天沒看到西瓜就不下播，就算到半夜12點也要繼續",
+    "keywords": [
+     "西瓜遊戲",
+     "宣言"
+    ],
+    "queries": [
+     "斑比 西瓜遊戲",
+     "斑比 宣言"
     ]
    }
   },
@@ -1675,39 +1765,38 @@
   },
   {
    "start": 7153,
-   "ko": "밤비와 하민이 게임 옆에서 노래 연습 방송이 됐다고 농담한다",
+   "ko": "밤비의 수박 게임 옆에서 신나게 노래를 이어 가던 하민이 노래 좀 그만해 달라는 말을 듣고 너무 신났다며 사과한다",
    "ja": {
-    "summary": "バンビとハミン、ゲームのそばで歌の練習配信になったと冗談を言う",
+    "summary": "バンビの『スイカゲーム』の横でノリノリで歌い続けたハミンが、歌はもう控えてと言われ、はしゃぎすぎたと謝る",
     "keywords": [
-     "歌の練習配信",
-     "歌の練習"
+     "『スイカゲーム』",
+     "歌いすぎ"
     ],
     "queries": [
-     "バンビ 歌の練習配信 スイカゲーム",
-     "バンビ 歌の練習配信 果物パズル"
+     "ハミン 『スイカゲーム』",
+     "ハミン 歌いすぎ"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin joke that they have turned the stream into singing practice alongside the game",
+    "summary": "Hamin happily sings song after song beside Bamby’s Suika Game until he’s asked to stop. I got carried away, he apologizes",
     "keywords": [
-     "singing practice",
      "Suika Game",
-     "fruit puzzle"
+     "too much singing"
     ],
     "queries": [
-     "Bamby singing practice Suika Game",
-     "Bamby singing practice fruit puzzle"
+     "Hamin Suika Game",
+     "Hamin too much singing"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟開玩笑說遊戲旁變成練唱直播",
+    "summary": "河玟在玩《西瓜遊戲》的斑比旁邊開心唱個不停，被要求別再唱了，道歉說自己太興奮",
     "keywords": [
-     "練唱直播",
-     "練唱"
+     "西瓜遊戲",
+     "唱太多"
     ],
     "queries": [
-     "斑比 練唱直播 西瓜遊戲",
-     "斑比 練唱直播 水果合成"
+     "河玟 西瓜遊戲",
+     "河玟 唱太多"
     ]
    }
   },
@@ -1827,40 +1916,38 @@
   },
   {
    "start": 7885,
-   "ko": "밤비와 하민이 복숭아 하나만 더 만들면 된다고 계산한다",
+   "ko": "복숭아 하나만 더 만들면 수박까지 갈 수 있다는 순간 야근하면서 방송을 보던 플리가 수박을 봐야 퇴근하겠다고 하자 하민이 전한다",
    "ja": {
-    "summary": "バンビとハミン、あと桃1個を作ればいいと計算する",
+    "summary": "桃をあと1つ作ればスイカに届くという時、残業しながら見ているPLLIがスイカを見たら退勤すると言っているとハミンが伝える",
     "keywords": [
-     "桃1個",
-     "桃",
-     "あと1個"
+     "『スイカゲーム』",
+     "残業"
     ],
     "queries": [
-     "バンビ 桃1個 スイカゲーム",
-     "バンビ 桃1個 果物パズル"
+     "ハミン 『スイカゲーム』",
+     "ハミン 残業"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin calculate they need only one more peach",
+    "summary": "Just one more peach and a watermelon’s in reach. Hamin reads a comment from a PLLI working overtime who’ll go home once they see it",
     "keywords": [
-     "peach",
-     "one more fruit"
+     "Suika Game",
+     "overtime"
     ],
     "queries": [
-     "Bamby peach Suika Game",
-     "Bamby peach fruit puzzle"
+     "Hamin Suika Game",
+     "Hamin overtime"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟算出只要再合出一顆桃子就好",
+    "summary": "只差一顆桃子就能做出西瓜時，河玟轉達一位邊加班邊看的PLLI說，看到西瓜就下班",
     "keywords": [
-     "一顆桃子",
-     "桃子",
-     "再一顆"
+     "西瓜遊戲",
+     "加班"
     ],
     "queries": [
-     "斑比 一顆桃子 西瓜遊戲",
-     "斑比 一顆桃子 水果合成"
+     "河玟 西瓜遊戲",
+     "河玟 加班"
     ]
    }
   },
@@ -1902,77 +1989,76 @@
    }
   },
   {
-   "start": 8144,
-   "ko": "밤비와 하민이 한 판에 벌써 51분 7초가 지났다고 한다",
+   "start": 8105,
+   "ko": "51분째 한 판을 붙잡은 밤비에게 하민이 내리고 오른쪽 내리고라며 수박까지 가는 길을 거듭 설명하지만 밤비는 뭘 내리라는 건지 모르겠다고 한다",
    "ja": {
-    "summary": "バンビとハミン、1回のプレイでもう51分7秒経ったと話す",
+    "summary": "51分間1ゲームを続けるバンビに、ハミンが「落として、右、落として」とスイカへの道を何度も説明するが、バンビは何を落とすのか分からないと言う",
     "keywords": [
-     "51分7秒",
-     "長時間プレイ"
+     "『スイカゲーム』",
+     "51分"
     ],
     "queries": [
-     "バンビ 51分7秒 スイカゲーム",
-     "バンビ 51分7秒 果物パズル"
+     "ハミン 『スイカゲーム』",
+     "ハミン 51分"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin note one round has already lasted 51 minutes 7 seconds",
+    "summary": "51 minutes into one round, Hamin keeps explaining the path to a watermelon. “Drop, right, drop!” Drop what? asks a lost Bamby",
     "keywords": [
-     "51 minutes 7 seconds",
-     "long play session"
+     "Suika Game",
+     "51 minutes"
     ],
     "queries": [
-     "Bamby 51 minutes 7 seconds Suika Game",
-     "Bamby 51 minutes 7 seconds fruit puzzle"
+     "Hamin Suika Game",
+     "Hamin 51 minutes"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟說這一局已經玩了51分7秒",
+    "summary": "斑比一局玩了51分鐘，河玟反覆說明「放下、往右、再放下」就能做出西瓜，斑比卻聽不懂要放什麼",
     "keywords": [
-     "51分7秒",
-     "長時間遊玩"
+     "西瓜遊戲",
+     "51分鐘"
     ],
     "queries": [
-     "斑比 51分7秒 西瓜遊戲",
-     "斑比 51分7秒 水果合成"
+     "河玟 西瓜遊戲",
+     "河玟 51分鐘"
     ]
    }
   },
   {
-   "start": 8289,
-   "ko": "밤비가 긴 도전 끝에 수박을 만드는 데 성공한다",
+   "start": 8224,
+   "ko": "52분 가까운 도전 끝에 밤비가 드디어 수박을 만들고 하민과 함께 소리를 지르며 야근하는 플리에게 이제 퇴근하라고 한다",
    "ja": {
-    "summary": "バンビ、長い挑戦の末スイカ作りに成功する",
+    "summary": "52分近い挑戦の末、バンビがついにスイカを作り、ハミンと絶叫して、残業中のPLLIにもう退勤してと言う",
     "keywords": [
-     "スイカ作りに成功",
+     "『スイカゲーム』",
      "スイカ完成"
     ],
     "queries": [
-     "バンビ スイカ作りに成功 スイカゲーム",
-     "バンビ スイカ作りに成功 果物パズル"
+     "バンビ 『スイカゲーム』",
+     "バンビ スイカ完成"
     ]
    },
    "en": {
-    "summary": "Bamby finally makes a watermelon after a long challenge",
+    "summary": "After nearly 52 minutes, Bamby finally makes a watermelon! He and Hamin scream, then tell the PLLI working overtime to go home",
     "keywords": [
-     "makes a watermelon",
-     "watermelon success"
+     "Suika Game",
+     "watermelon made"
     ],
     "queries": [
-     "Bamby makes a watermelon Suika Game",
-     "Bamby makes a watermelon fruit puzzle"
+     "Bamby Suika Game",
+     "Bamby watermelon made"
     ]
    },
    "tw": {
-    "summary": "斑比經過長時間挑戰終於成功合出西瓜",
+    "summary": "挑戰近52分鐘後，斑比終於做出西瓜，和河玟一起尖叫，還叫加班的PLLI可以下班了",
     "keywords": [
-     "成功合出西瓜",
      "西瓜遊戲",
-     "水果合成"
+     "做出西瓜"
     ],
     "queries": [
-     "斑比 成功合出西瓜 西瓜遊戲",
-     "斑比 成功合出西瓜 水果合成"
+     "斑比 西瓜遊戲",
+     "斑比 做出西瓜"
     ]
    }
   },

@@ -3,88 +3,113 @@
  "date": "2023-12-12",
  "episodes": [
   {
-   "start": 195,
-   "ko": "은호가 일일 MC 은호로 다시 인사한다",
+   "start": 150,
+   "ko": "처음으로 일일 MC를 맡은 은호에게 노아가 자꾸 훈수를 두자 은호가 지방 방송은 꺼 달라며 꿋꿋하게 진행한다",
    "ja": {
-    "summary": "ウノが1日MCウノとして改めて挨拶する",
+    "summary": "初めて1日MCを務めるウノに、ノアが何度も口を出し、ウノが外野は静かにと言ってめげずに進行する",
     "keywords": [
-     "MC",
-     "進行",
-     "カムバ",
-     "Merry PLLIstmas"
+     "ウノMC",
+     "進行"
     ],
     "queries": [
-     "ウノ MC カムバ",
-     "ウノ MC 進行"
+     "ウノ ウノMC",
+     "ウノ 進行"
     ]
    },
    "en": {
-    "summary": "Eunho greets everyone again as today’s special MC",
+    "summary": "It’s Eunho’s first time as MC for the day, and Noah keeps butting in with tips. Side channels off, please! says Eunho, pressing on",
     "keywords": [
-     "MC",
-     "host",
-     "comeback",
-     "Merry PLLIstmas"
+     "MC Eunho",
+     "hosting"
     ],
     "queries": [
-     "Eunho MC comeback",
-     "Eunho MC host"
+     "Eunho MC Eunho",
+     "Eunho hosting"
     ]
    },
    "tw": {
-    "summary": "銀虎以一日MC銀虎的身分再次向大家打招呼",
+    "summary": "第一次當一日MC的銀虎被諾亞一直指點，他說「請關掉地方台」，堅持主持下去",
     "keywords": [
-     "MC",
-     "主持",
-     "回歸",
-     "Merry PLLIstmas"
+     "MC銀虎",
+     "主持"
     ],
     "queries": [
-     "銀虎 MC 回歸",
-     "銀虎 MC 主持"
+     "銀虎 MC銀虎",
+     "銀虎 主持"
+    ]
+   }
+  },
+  {
+   "start": 257,
+   "ko": "꽃사슴 밤비가 곰 모자를 쓰고 나오자 은호가 곰이 사슴을 잡아먹은 거 아니냐고 한다",
+   "ja": {
+    "summary": "花鹿のバンビがクマの帽子をかぶって現れると、ウノがクマが鹿を食べてしまったのではと言う",
+    "keywords": [
+     "クマの帽子",
+     "クリスマス衣装"
+    ],
+    "queries": [
+     "ウノ クマの帽子",
+     "ウノ クリスマス衣装"
+    ]
+   },
+   "en": {
+    "summary": "Bamby, the group’s deer, shows up in a bear hat. Did the bear eat the deer? asks Eunho",
+    "keywords": [
+     "bear hat",
+     "Christmas outfit"
+    ],
+    "queries": [
+     "Eunho bear hat",
+     "Eunho Christmas outfit"
+    ]
+   },
+   "tw": {
+    "summary": "梅花鹿斑比戴著熊帽登場，銀虎問是不是熊把鹿吃掉了",
+    "keywords": [
+     "熊帽",
+     "聖誕服裝"
+    ],
+    "queries": [
+     "銀虎 熊帽",
+     "銀虎 聖誕服裝"
     ]
    }
   },
   {
    "start": 347,
-   "ko": "플레이브 다섯 멤버가 모자까지 쓰면 귀여워진다는 말에 반응한다",
+   "ko": "붕방강쥐라는 별명이 있는 은호가 모자까지 쓰면 더 귀여워 보일까 봐 일부러 안 썼다며 이번 콘셉트는 상남자라고 한다",
    "ja": {
-    "summary": "PLAVEの5人が帽子まで被ったら可愛くなるという言葉に反応する",
+    "summary": "「はしゃぐワンコ」と呼ばれるウノが、帽子までかぶるとさらにかわいく見えそうでわざとかぶらなかった、今回は男らしいコンセプトだと言う",
     "keywords": [
-     "帽子",
-     "可愛い",
-     "衣装",
-     "Merry PLLIstmas"
+     "ニックネーム",
+     "帽子"
     ],
     "queries": [
-     "PLAVE 帽子 衣装",
-     "ウノ 帽子 可愛い"
+     "ウノ ニックネーム",
+     "ウノ 帽子"
     ]
    },
    "en": {
-    "summary": "All five PLAVE members react to comments saying wearing hats makes them look even cuter",
+    "summary": "Nicknamed the bouncy puppy, Eunho skipped the hat on purpose. It’d make him look even cuter, and he’s going for manly this time",
     "keywords": [
-     "hat",
-     "cute",
-     "outfit",
-     "Merry PLLIstmas"
+     "nickname",
+     "hat"
     ],
     "queries": [
-     "PLAVE hat outfit",
-     "Eunho hat cute"
+     "Eunho nickname",
+     "Eunho hat"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員對「連帽子都戴上去會變可愛」的說法做出反應",
+    "summary": "被叫做「蹦蹦狗狗」的銀虎說怕戴帽子更可愛，所以故意不戴，這次走男子漢路線",
     "keywords": [
-     "帽子",
-     "可愛",
-     "穿搭",
-     "Merry PLLIstmas"
+     "綽號",
+     "帽子"
     ],
     "queries": [
-     "PLAVE 帽子 穿搭",
-     "銀虎 帽子 可愛"
+     "銀虎 綽號",
+     "銀虎 帽子"
     ]
    }
   },
@@ -128,6 +153,43 @@
     "queries": [
      "河玟 雪人 0與1",
      "河玟 複製 雪人"
+    ]
+   }
+  },
+  {
+   "start": 531,
+   "ko": "동시 시청자 2만 3천 명에 메리 플리스마스가 멜론 TOP100 47위에 올랐다는 소식까지 들려와 다섯 멤버가 모두 놀라며 감사 인사를 한다",
+   "ja": {
+    "summary": "同時視聴者2万3千人に加え、「Merry PLLIstmas」がMelon TOP100の47位に入ったと聞き、5人が驚いて感謝する",
+    "keywords": [
+     "「Merry PLLIstmas」",
+     "Melon"
+    ],
+    "queries": [
+     "イェジュン 「Merry PLLIstmas」",
+     "イェジュン Melon"
+    ]
+   },
+   "en": {
+    "summary": "With 23,000 live viewers, word comes that “Merry PLLIstmas” has hit No. 47 on Melon’s TOP100. Stunned, all five thank PLLI",
+    "keywords": [
+     "Merry PLLIstmas",
+     "Melon chart"
+    ],
+    "queries": [
+     "Yejun Merry PLLIstmas",
+     "Yejun Melon chart"
+    ]
+   },
+   "tw": {
+    "summary": "同時觀看達2萬3千人，又傳來〈Merry PLLIstmas〉登上Melon TOP100第47名的消息，五人驚喜道謝",
+    "keywords": [
+     "〈Merry PLLIstmas〉",
+     "Melon"
+    ],
+    "queries": [
+     "藝俊 〈Merry PLLIstmas〉",
+     "藝俊 Melon"
     ]
    }
   },
@@ -218,45 +280,76 @@
    }
   },
   {
-   "start": 1031,
-   "ko": "하민이 노래에 욕심을 내 따로 녹음했던 일이 공개된다",
+   "start": 865,
+   "ko": "메리 플리스마스 곡 소개를 맡은 예준이 대본을 너무 또박또박 읽어 음성 비서인 줄 알았다는 말을 듣고 다시 부드럽게 읽는다",
    "ja": {
-    "summary": "ハミンが歌に欲を出して別で録音していたことが明かされる",
+    "summary": "「Merry PLLIstmas」の曲紹介を任されたイェジュンが台本をきっちり読みすぎ、音声アシスタントかと思ったと言われて柔らかく読み直す",
     "keywords": [
-     "欲",
-     "追加録音",
-     "ボーカル",
-     "Merry PLLIstmas"
+     "曲紹介",
+     "棒読み"
     ],
     "queries": [
-     "ハミン 追加録音 ボーカル",
-     "ハミン 欲 録音"
+     "イェジュン 曲紹介",
+     "イェジュン 棒読み"
     ]
    },
    "en": {
-    "summary": "It is revealed that Hamin was ambitious about his singing and recorded separately",
+    "summary": "Yejun reads the “Merry PLLIstmas” song intro so crisply they think he’s a voice assistant. He tries again, more softly",
     "keywords": [
-     "ambition",
-     "extra recording",
-     "vocal",
-     "Merry PLLIstmas"
+     "song intro",
+     "voice assistant"
     ],
     "queries": [
-     "Hamin extra recording",
-     "Hamin vocal ambition"
+     "Yejun song intro",
+     "Yejun voice assistant"
     ]
    },
    "tw": {
-    "summary": "成員透露河玟對唱歌很有野心，還另外單獨錄了音",
+    "summary": "負責介紹〈Merry PLLIstmas〉的藝俊唸稿太工整，被說以為是語音助理，只好溫柔地重唸一次",
     "keywords": [
-     "野心",
-     "補錄",
-     "歌唱",
-     "Merry PLLIstmas"
+     "歌曲介紹",
+     "語音助理"
     ],
     "queries": [
-     "河玟 補錄 歌唱",
-     "河玟 野心 錄音"
+     "藝俊 歌曲介紹",
+     "藝俊 語音助理"
+    ]
+   }
+  },
+  {
+   "start": 1031,
+   "ko": "메리 플리스마스의 4단 고음을 해낸 하민이 이 파트를 꼭 놓치고 싶지 않아 예준 집에서 따로 녹음까지 했다고 예준이 밝힌다",
+   "ja": {
+    "summary": "「Merry PLLIstmas」の4段高音をやり遂げたハミンが、このパートを逃したくなくてイェジュンの家で別に録音までしたとイェジュンが明かす",
+    "keywords": [
+     "「Merry PLLIstmas」",
+     "4段高音"
+    ],
+    "queries": [
+     "ハミン 「Merry PLLIstmas」",
+     "ハミン 4段高音"
+    ]
+   },
+   "en": {
+    "summary": "Hamin nailed the four-step high note in “Merry PLLIstmas.” He wanted the part so badly he recorded extra takes at Yejun’s place, reveals Yejun",
+    "keywords": [
+     "Merry PLLIstmas",
+     "high note"
+    ],
+    "queries": [
+     "Hamin Merry PLLIstmas",
+     "Hamin high note"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊透露唱出〈Merry PLLIstmas〉四段高音的河玟，因為太想要這段，還特地到他家另外錄音",
+    "keywords": [
+     "〈Merry PLLIstmas〉",
+     "四段高音"
+    ],
+    "queries": [
+     "河玟 〈Merry PLLIstmas〉",
+     "河玟 四段高音"
     ]
    }
   },
@@ -561,88 +654,76 @@
    }
   },
   {
-   "start": 2116,
-   "ko": "노아가 아이디어가 너무 많아 과부하가 왔다고 놀림받는다",
+   "start": 2093,
+   "ko": "꼬마 병정을 잘못 발음한 노아에게 아이디어가 너무 많아 과부하가 온 거라며 하민이 이러다 진짜 뉴스에 나오겠다고 놀린다",
    "ja": {
-    "summary": "ノアがアイデアが多すぎて過負荷になったとからかわれる",
+    "summary": "「ちびっこ兵隊」を言い間違えたノアに、アイデアが多すぎて過負荷になったのだとハミンがこのままだと本当にニュースに出るとからかう",
     "keywords": [
-     "アイデア",
-     "過負荷",
-     "兵隊",
-     "Merry PLLIstmas"
+     "言い間違い",
+     "過負荷"
     ],
     "queries": [
-     "ノア アイデア 過負荷",
-     "ノア 兵隊 過負荷"
+     "ノア 言い間違い",
+     "ノア 過負荷"
     ]
    },
    "en": {
-    "summary": "Noah gets teased that he has too many ideas and overloaded",
+    "summary": "Noah mispronounces “little soldiers.” Too many ideas, he’s overloaded! You’ll really end up on the news at this rate, teases Hamin",
     "keywords": [
-     "ideas",
-     "overload",
-     "toy soldier",
-     "Merry PLLIstmas"
+     "slip of the tongue",
+     "overload"
     ],
     "queries": [
-     "Noah ideas overload",
-     "Noah toy soldier"
+     "Noah slip of the tongue",
+     "Noah overload"
     ]
    },
    "tw": {
-    "summary": "諾亞被吐槽說點子太多結果腦袋當機過載",
+    "summary": "諾亞把「小士兵」說錯，大家說他點子太多超載了，河玟笑他再這樣真的會上新聞",
     "keywords": [
-     "點子",
-     "過載",
-     "士兵",
-     "Merry PLLIstmas"
+     "口誤",
+     "超載"
     ],
     "queries": [
-     "諾亞 點子 過載",
-     "諾亞 士兵 過載"
+     "諾亞 口誤",
+     "諾亞 超載"
     ]
    }
   },
   {
-   "start": 2303,
-   "ko": "노아가 녹음 부스 안으로 갑자기 들어와 멤버를 놀라게 한다",
+   "start": 2290,
+   "ko": "하민의 고음이 안 나오자 겉옷을 벗고 녹음 부스로 들어온 노아가 뒤에서 명치를 끌어안고 눌러 줘서 하임리히법인 줄 알고 놀랐지만 덕분에 고음이 나왔다고 한다",
    "ja": {
-    "summary": "ノアが録音ブースの中に突然入ってきてメンバーを驚かせる",
+    "summary": "高音が出ないハミンのもとへ、上着を脱いだノアが録音ブースに入ってきて後ろからみぞおちを抱えて押し、ハイムリック法かと驚いたがおかげで高音が出たと話す",
     "keywords": [
-     "ブース",
-     "録音",
-     "登場",
-     "Merry PLLIstmas"
+     "録音裏話",
+     "ハイムリック法"
     ],
     "queries": [
-     "ノア ブース 登場",
-     "ノア 録音 ブース"
+     "ノア 録音裏話",
+     "ノア ハイムリック法"
     ]
    },
    "en": {
-    "summary": "Noah suddenly walks into the recording booth and surprises the member inside",
+    "summary": "Hamin’s high note wouldn’t come, so Noah took off his jacket, marched into the booth, and squeezed him from behind. It felt like the Heimlich, but it worked!",
     "keywords": [
-     "booth",
-     "recording",
-     "entrance",
-     "Merry PLLIstmas"
+     "recording story",
+     "Heimlich"
     ],
     "queries": [
-     "Noah recording booth",
-     "Noah surprise booth"
+     "Noah recording story",
+     "Noah Heimlich"
     ]
    },
    "tw": {
-    "summary": "諾亞突然走進錄音室隔間裡，嚇了正在錄音的成員一跳",
+    "summary": "河玟唱不上高音，諾亞脫掉外套衝進錄音室從背後抱住他的心窩用力壓，以為是哈姆立克法嚇一跳，但高音真的出來了",
     "keywords": [
-     "錄音室",
-     "錄音",
-     "登場",
-     "Merry PLLIstmas"
+     "錄音花絮",
+     "哈姆立克法"
     ],
     "queries": [
-     "諾亞 錄音室 登場",
-     "諾亞 錄音 嚇一跳"
+     "諾亞 錄音花絮",
+     "諾亞 哈姆立克法"
     ]
    }
   },
@@ -690,6 +771,43 @@
    }
   },
   {
+   "start": 2499,
+   "ko": "후렴 박자를 못 맞추던 밤비가 1 2 3 4로 세며 익히느라 밥 먹을 때도 화장실 갈 때도 중얼거렸다고 하민이 폭로한다",
+   "ja": {
+    "summary": "サビの拍が合わなかったバンビが「1、2、3、4」と数えて覚えようと、食事中もトイレに行く時もつぶやいていたとハミンが暴露する",
+    "keywords": [
+     "「Merry PLLIstmas」",
+     "拍を数える"
+    ],
+    "queries": [
+     "バンビ 「Merry PLLIstmas」",
+     "バンビ 拍を数える"
+    ]
+   },
+   "en": {
+    "summary": "Bamby couldn’t catch the chorus rhythm, so he counted “one, two, three, four” while eating and even on the way to the bathroom, reveals Hamin",
+    "keywords": [
+     "Merry PLLIstmas",
+     "counting beats"
+    ],
+    "queries": [
+     "Bamby Merry PLLIstmas",
+     "Bamby counting beats"
+    ]
+   },
+   "tw": {
+    "summary": "副歌拍子一直抓不準的斑比為了練「1、2、3、4」，吃飯、去廁所都在唸，河玟爆料",
+    "keywords": [
+     "〈Merry PLLIstmas〉",
+     "數拍子"
+    ],
+    "queries": [
+     "斑比 〈Merry PLLIstmas〉",
+     "斑比 數拍子"
+    ]
+   }
+  },
+  {
    "start": 2560,
    "ko": "은호가 첫 녹음에서 느낌을 살리지 못해 톡 부분을 다시 녹음한다",
    "ja": {
@@ -730,45 +848,39 @@
    }
   },
   {
-   "start": 2625,
-   "ko": "예준이 안무를 3분 만에 익혔다는 말이 나온다",
+   "start": 2619,
+   "ko": "예준은 3분, 은호는 5분 만에 안무를 외웠다고 자랑하는데 하민이 외우기는 했지만 여섯 번 넘게 틀렸다고 바로잡는다",
    "ja": {
-    "summary": "イェジュンが振り付けを3分で覚えたという話が出る",
+    "summary": "イェジュンは3分、ウノは5分で振り付けを覚えたと自慢するが、ハミンが覚えはしたものの6回以上間違えたと訂正する",
     "keywords": [
      "振り付け",
-     "3分",
-     "習得",
-     "Merry PLLIstmas"
+     "3分で習得"
     ],
     "queries": [
-     "イェジュン 振り付け 3分",
-     "ハミン イェジュン 振り付け"
+     "イェジュン 振り付け",
+     "イェジュン 3分で習得"
     ]
    },
    "en": {
-    "summary": "Members mention that Yejun learned the choreography in just three minutes",
+    "summary": "Yejun learned the choreography in three minutes, Eunho in five, they boast. Sure, but they messed up more than six times, corrects Hamin",
     "keywords": [
      "choreography",
-     "3 minutes",
-     "learn",
-     "Merry PLLIstmas"
+     "three minutes"
     ],
     "queries": [
-     "Yejun dance 3 minutes",
-     "Hamin Yejun dance"
+     "Yejun choreography",
+     "Yejun three minutes"
     ]
    },
    "tw": {
-    "summary": "成員提到藝俊只花了3分鐘就把編舞學起來了",
+    "summary": "藝俊3分鐘、銀虎5分鐘就記住編舞，兩人很得意，河玟糾正說記是記住了，但錯了六次以上",
     "keywords": [
      "編舞",
-     "3分鐘",
-     "學會",
-     "Merry PLLIstmas"
+     "3分鐘"
     ],
     "queries": [
-     "藝俊 編舞 3分鐘",
-     "河玟 藝俊 編舞"
+     "藝俊 編舞",
+     "藝俊 3分鐘"
     ]
    }
   },
@@ -902,45 +1014,39 @@
    }
   },
   {
-   "start": 3348,
-   "ko": "플레이브 다섯 멤버가 틀려도 틀리지 않은 척하자는 요령을 공유한다",
+   "start": 3326,
+   "ko": "순간 안무를 까먹고도 다른 동작으로 자연스럽게 넘긴 은호가 사실은 틀렸다고 고백하자 예전 같으면 고장 났을 텐데 많이 늘었다는 칭찬을 받는다",
    "ja": {
-    "summary": "PLAVEの5人が間違えても間違えていないふりをしようというコツを共有する",
+    "summary": "一瞬振りを忘れても別の動きで自然に乗り切ったウノが、実は間違えたと告白し、以前なら固まっていたのに上達したと褒められる",
     "keywords": [
-     "ミス",
-     "表情",
-     "演技",
-     "Merry PLLIstmas"
+     "チャレンジ",
+     "ごまかし"
     ],
     "queries": [
-     "PLAVE ミス 演技",
-     "ウノ ミス 表情"
+     "ウノ チャレンジ",
+     "ウノ ごまかし"
     ]
    },
    "en": {
-    "summary": "All five PLAVE members share the tip to pretend you didn’t mess up even if you do",
+    "summary": "Eunho blanked for a moment and covered it with another move. I actually messed up, he confesses. The old Eunho would’ve frozen. You’ve improved! they praise",
     "keywords": [
-     "mistake",
-     "expression",
-     "acting",
-     "Merry PLLIstmas"
+     "challenge",
+     "cover-up"
     ],
     "queries": [
-     "PLAVE mistake acting",
-     "Eunho mistake tip"
+     "Eunho challenge",
+     "Eunho cover-up"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員分享「就算跳錯也要假裝沒跳錯」的小技巧",
+    "summary": "一瞬間忘記舞步卻自然帶過的銀虎坦白其實跳錯了，被稱讚以前的他早就當機，現在進步很多",
     "keywords": [
-     "失誤",
-     "表情",
-     "演技",
-     "Merry PLLIstmas"
+     "挑戰",
+     "裝沒錯"
     ],
     "queries": [
-     "PLAVE 失誤 演技",
-     "銀虎 失誤 表情"
+     "銀虎 挑戰",
+     "銀虎 裝沒錯"
     ]
    }
   },
@@ -1031,6 +1137,43 @@
    }
   },
   {
+   "start": 3915,
+   "ko": "은호가 플레이브 유일의 공식 뉴스라며 논종화물 뉴스 앵커로 변신해 몇 번이나 NG를 낸 끝에 유하민 리포터를 연결한다",
+   "ja": {
+    "summary": "ウノがPLAVE唯一の公式ニュースだと「ノンジュンファムルニュース」のキャスターに変身し、何度もNGを出した末にユ・ハミン記者を呼び出す",
+    "keywords": [
+     "ノンジュンファムルニュース",
+     "キャスター"
+    ],
+    "queries": [
+     "ウノ ノンジュンファムルニュース",
+     "ウノ キャスター"
+    ]
+   },
+   "en": {
+    "summary": "Eunho turns anchor for Nonjunghwamul News, “PLAVE’s only official news.” After several NGs, he finally connects to reporter Yu Hamin",
+    "keywords": [
+     "Nonjunghwamul News",
+     "anchor"
+    ],
+    "queries": [
+     "Eunho Nonjunghwamul News",
+     "Eunho anchor"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎化身「PLAVE唯一官方新聞」Nonjunghwamul新聞主播，NG好幾次後終於連線柳河玟記者",
+    "keywords": [
+     "Nonjunghwamul新聞",
+     "主播"
+    ],
+    "queries": [
+     "銀虎 Nonjunghwamul新聞",
+     "銀虎 主播"
+    ]
+   }
+  },
+  {
    "start": 4067,
    "ko": "플레이브 다섯 멤버가 미니앨범 공개 계획을 뉴스 형식으로 전한다",
    "ja": {
@@ -1113,6 +1256,43 @@
     "queries": [
      "藝俊 你的海 兩天",
      "河玟 你的海 製作期"
+    ]
+   }
+  },
+  {
+   "start": 4217,
+   "ko": "유하민 리포터가 플레이브 1기 공식 팬클럽이 곧 출범하고 버추얼 아이돌 최초로 위버스에 입점한다는 특종을 전하고 공식 팬카페도 유지된다고 안심시킨다",
+   "ja": {
+    "summary": "ユ・ハミン記者が、PLAVEの1期公式ファンクラブがまもなく発足し、バーチャルアイドル初のWeverse入りも決まったと特ダネを伝え、ファンカフェも維持されると安心させる",
+    "keywords": [
+     "公式ファンクラブ",
+     "Weverse"
+    ],
+    "queries": [
+     "ハミン 公式ファンクラブ",
+     "ハミン Weverse"
+    ]
+   },
+   "en": {
+    "summary": "Reporter Hamin has a scoop! PLAVE’s first official fan club launches soon, and they’ll be the first virtual idols on Weverse. The fan cafe is staying too",
+    "keywords": [
+     "official fan club",
+     "Weverse"
+    ],
+    "queries": [
+     "Hamin official fan club",
+     "Hamin Weverse"
+    ]
+   },
+   "tw": {
+    "summary": "河玟記者帶來獨家，PLAVE第1期官方粉絲俱樂部即將成立，還將成為首組進駐Weverse的虛擬偶像，粉絲咖啡館也會保留",
+    "keywords": [
+     "官方粉絲俱樂部",
+     "Weverse"
+    ],
+    "queries": [
+     "河玟 官方粉絲俱樂部",
+     "河玟 Weverse"
     ]
    }
   },
@@ -1203,6 +1383,43 @@
    }
   },
   {
+   "start": 4640,
+   "ko": "플리들을 아스테룸 콘서트에 초대하자는 말에 노아가 할머니에게 콘서트장과 우주선을 만들어 달라고 하겠다고 하자 예준이 할머니가 혹시 도라에몽이냐고 묻는다",
+   "ja": {
+    "summary": "PLLIをアステルムのコンサートに招こうという話に、ノアが祖母に会場と宇宙船を作ってもらうと言い、イェジュンがおばあさんはもしかしてドラえもんなのかと聞く",
+    "keywords": [
+     "ノアの祖母",
+     "宇宙船"
+    ],
+    "queries": [
+     "ノア ノアの祖母",
+     "ノア 宇宙船"
+    ]
+   },
+   "en": {
+    "summary": "Invite PLLI to a concert in Asterum? Noah will ask his grandma to make a venue and a spaceship. Is your grandma Doraemon, by any chance? asks Yejun",
+    "keywords": [
+     "Noah’s grandma",
+     "spaceship"
+    ],
+    "queries": [
+     "Noah Noah’s grandma",
+     "Noah spaceship"
+    ]
+   },
+   "tw": {
+    "summary": "說到邀請PLLI去Asterum看演唱會，諾亞說要請奶奶做出場館和太空船，藝俊問奶奶該不會是哆啦A夢吧",
+    "keywords": [
+     "諾亞奶奶",
+     "太空船"
+    ],
+    "queries": [
+     "諾亞 諾亞奶奶",
+     "諾亞 太空船"
+    ]
+   }
+  },
+  {
    "start": 4747,
    "ko": "플레이브 다섯 멤버가 내년부터 라이브에 더해 자체 콘텐츠도 선보이겠다고 예고한다",
    "ja": {
@@ -1289,6 +1506,43 @@
    }
   },
   {
+   "start": 5057,
+   "ko": "하민이 영화관에서 플레이브 영화를 보는 생생한 꿈을 꿨다고 하자 예지몽 아니냐며 다들 들뜬다",
+   "ja": {
+    "summary": "ハミンが映画館でPLAVEの映画を見るリアルな夢を見たと話すと、予知夢ではないかとみんなが盛り上がる",
+    "keywords": [
+     "夢",
+     "PLAVEの映画"
+    ],
+    "queries": [
+     "ハミン 夢",
+     "ハミン PLAVEの映画"
+    ]
+   },
+   "en": {
+    "summary": "Hamin had a vivid dream of watching a PLAVE movie at the theater. A prophetic dream? Everyone gets excited",
+    "keywords": [
+     "dream",
+     "PLAVE movie"
+    ],
+    "queries": [
+     "Hamin dream",
+     "Hamin PLAVE movie"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說夢到在電影院看PLAVE的電影，真實得不像夢，大家興奮說會不會是預知夢",
+    "keywords": [
+     "夢",
+     "PLAVE電影"
+    ],
+    "queries": [
+     "河玟 夢",
+     "河玟 PLAVE電影"
+    ]
+   }
+  },
+  {
    "start": 5164,
    "ko": "플레이브 다섯 멤버가 꼬리에 꼬리를 무는 이야기를 언급한다",
    "ja": {
@@ -1328,6 +1582,43 @@
     "queries": [
      "PLAVE 尾尾故 推薦",
      "銀虎 綜藝 推薦"
+    ]
+   }
+  },
+  {
+   "start": 5234,
+   "ko": "하민이 고라니를 빠르게 따라 말하게 한 뒤 산타가 타는 건 뭐냐고 물어 헷갈리게 하는 퀴즈를 내고 노아는 산타가 사슴 등에 타는 거 아니냐고 진지하게 묻는다",
+   "ja": {
+    "summary": "ハミンが「コラニ」を早口で言わせた後、サンタが乗るのは何かと聞く引っかけクイズを出し、ノアはサンタは鹿の背中に乗るのではと真剣に聞く",
+    "keywords": [
+     "引っかけクイズ",
+     "サンタ"
+    ],
+    "queries": [
+     "ハミン 引っかけクイズ",
+     "ハミン サンタ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin makes everyone chant “gorani” (water deer), then asks what Santa rides. It’s a trick, the answer’s a sleigh! But doesn’t he ride on the deer’s back? asks Noah in earnest",
+    "keywords": [
+     "trick quiz",
+     "Santa"
+    ],
+    "queries": [
+     "Hamin trick quiz",
+     "Hamin Santa"
+    ]
+   },
+   "tw": {
+    "summary": "河玟先讓大家快速唸「獐子」，再問聖誕老人坐什麼的陷阱題，諾亞認真地問聖誕老人不是騎在鹿背上嗎",
+    "keywords": [
+     "陷阱題",
+     "聖誕老人"
+    ],
+    "queries": [
+     "河玟 陷阱題",
+     "河玟 聖誕老人"
     ]
    }
   },
@@ -1418,6 +1709,43 @@
    }
   },
   {
+   "start": 5599,
+   "ko": "형들의 지금 모습이 영원했으면 좋겠다고 감동적인 말을 하던 하민이 그러니 포토이즘에서 우리랑 사진을 찍어 달라며 홍보로 마무리한다",
+   "ja": {
+    "summary": "兄さんたちの今の姿が永遠であってほしいと感動的に語るハミンが、だからフォトイズムで僕たちと写真を撮ってほしいと宣伝で締める",
+    "keywords": [
+     "フォトイズム",
+     "宣伝"
+    ],
+    "queries": [
+     "ハミン フォトイズム",
+     "ハミン 宣伝"
+    ]
+   },
+   "en": {
+    "summary": "I wish you hyungs could stay just like this forever, says Hamin touchingly. So come take photos with us at Photoism! It was all a setup for a plug",
+    "keywords": [
+     "Photoism",
+     "plug"
+    ],
+    "queries": [
+     "Hamin Photoism",
+     "Hamin plug"
+    ]
+   },
+   "tw": {
+    "summary": "河玟感性地說希望哥哥們永遠是現在的模樣，接著說「所以請到Photoism跟我們拍照」，原來是在宣傳",
+    "keywords": [
+     "Photoism",
+     "宣傳"
+    ],
+    "queries": [
+     "河玟 Photoism",
+     "河玟 宣傳"
+    ]
+   }
+  },
+  {
    "start": 5632,
    "ko": "플레이브 다섯 멤버가 플레이브 프레임이 전국 포토이즘에 들어갔는지 확인한다",
    "ja": {
@@ -1461,45 +1789,150 @@
    }
   },
   {
-   "start": 5889,
-   "ko": "플레이브 다섯 멤버가 멤버 전원에게 한우를 주기로 한 약속을 언급한다",
+   "start": 5682,
+   "ko": "포토이즘 프레임의 볼 뽀뽀 포즈를 해명해 달라는 요청에 하민이 얼굴에 뭐 묻었다고 알려 주는 포즈였다고 둘러대 앙큼 고양이라는 말을 듣는다",
    "ja": {
-    "summary": "PLAVEの5人がメンバー全員に韓牛をあげるという約束に言及する",
+    "summary": "フォトイズムのほっぺにキスのポーズを釈明してと言われたハミンが、顔に何か付いていると教えるポーズだとごまかし、あざとい猫だと言われる",
     "keywords": [
-     "韓牛",
-     "プレゼント",
-     "全員",
-     "Merry PLLIstmas"
+     "フォトイズム",
+     "釈明"
     ],
     "queries": [
-     "PLAVE 韓牛 全員",
-     "ハミン 韓牛 約束"
+     "ハミン フォトイズム",
+     "ハミン 釈明"
     ]
    },
    "en": {
-    "summary": "All five PLAVE members mention the promise to give Korean beef to every member",
+    "summary": "Explain the cheek-kiss pose in the Photoism frame! It’s just me pointing out something on my face, claims Hamin. What a sly cat, they say",
     "keywords": [
-     "Korean beef",
-     "gift",
-     "all members",
-     "Merry PLLIstmas"
+     "Photoism",
+     "explanation"
     ],
     "queries": [
-     "PLAVE Korean beef promise",
-     "Hamin beef gift"
+     "Hamin Photoism",
+     "Hamin explanation"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員提到當初答應要送所有成員韓牛的約定",
+    "summary": "被要求解釋Photoism相框裡的親臉頰姿勢，河玟辯稱只是在說「臉上沾到東西了」，被說是狡猾的貓咪",
     "keywords": [
-     "韓牛",
-     "禮物",
-     "全員",
-     "Merry PLLIstmas"
+     "Photoism",
+     "解釋"
     ],
     "queries": [
-     "PLAVE 韓牛 約定",
-     "河玟 韓牛 禮物"
+     "河玟 Photoism",
+     "河玟 解釋"
+    ]
+   }
+  },
+  {
+   "start": 5719,
+   "ko": "촬영 때 스태프가 상호작용을 더 해 달라고 한 말이 웃겨서 안무 연습에서도 쓰다가 일이 안 풀리면 보안작용이라고까지 하게 됐다고 유행어의 유래를 밝힌다",
+   "ja": {
+    "summary": "撮影でスタッフに「相互作用をもっと」と言われたのが面白くて振り付け練習でも使ううちに、うまくいかない時は「補完作用」とまで言うようになったと流行語の由来を明かす",
+    "keywords": [
+     "流行語",
+     "撮影裏話"
+    ],
+    "queries": [
+     "イェジュン 流行語",
+     "イェジュン 撮影裏話"
+    ]
+   },
+   "en": {
+    "summary": "On set a staff member asked for “more interaction,” and it cracked them up. They brought it to dance practice and even coined spin-offs like “supplementary action.” That’s how the catchphrase was born",
+    "keywords": [
+     "catchphrase",
+     "behind the scenes"
+    ],
+    "queries": [
+     "Yejun catchphrase",
+     "Yejun behind the scenes"
+    ]
+   },
+   "tw": {
+    "summary": "拍攝時工作人員要求「多一點互動作用」太好笑，練舞時也拿來用，不順時還變成「補強作用」，揭開流行語的由來",
+    "keywords": [
+     "流行語",
+     "拍攝花絮"
+    ],
+    "queries": [
+     "藝俊 流行語",
+     "藝俊 拍攝花絮"
+    ]
+   }
+  },
+  {
+   "start": 5812,
+   "ko": "한 시간 일찍 온 은호 앞에 예준이 삼각김밥을 들고 나타나자 은호는 자기를 챙겨 주려는 줄 알았는데 예준이 혼자 맛있게 먹어 버렸다고 서운해한다",
+   "ja": {
+    "summary": "1時間早く来ていたウノの前に、イェジュンが三角おにぎりを持って現れ、自分にくれるのかと思ったら1人でおいしそうに食べてしまったとウノが拗ねる",
+    "keywords": [
+     "三角おにぎり",
+     "拗ねる"
+    ],
+    "queries": [
+     "ウノ 三角おにぎり",
+     "ウノ 拗ねる"
+    ]
+   },
+   "en": {
+    "summary": "Eunho had arrived an hour early when Yejun walked in with a triangle kimbap. For me? No, Yejun ate it all himself. Eunho’s still hurt",
+    "keywords": [
+     "triangle kimbap",
+     "hurt feelings"
+    ],
+    "queries": [
+     "Eunho triangle kimbap",
+     "Eunho hurt feelings"
+    ]
+   },
+   "tw": {
+    "summary": "提早一小時到的銀虎看到藝俊拿著三角飯糰走來，以為是要給自己的，結果藝俊自己吃得津津有味，讓銀虎好失落",
+    "keywords": [
+     "三角飯糰",
+     "失落"
+    ],
+    "queries": [
+     "銀虎 三角飯糰",
+     "銀虎 失落"
+    ]
+   }
+  },
+  {
+   "start": 5880,
+   "ko": "추석 게임 때 윌리엄 대표가 약속한 한우를 잊지 않은 하민이 전 직원이 있는 톡방에 증거 영상을 올려 온 회사가 한우를 받게 됐다고 밝혔다가 서프라이즈를 망친다",
+   "ja": {
+    "summary": "秋夕のゲームでウィリアム代表が約束した韓牛を忘れなかったハミンが、全社員のトークに証拠映像を上げて会社全員が韓牛をもらえることになったと明かし、サプライズを台無しにする",
+    "keywords": [
+     "韓牛",
+     "ウィリアム代表"
+    ],
+    "queries": [
+     "ハミン 韓牛",
+     "ハミン ウィリアム代表"
+    ]
+   },
+   "en": {
+    "summary": "Hamin never forgot the hanwoo beef CEO William promised at the Chuseok game. He posted video proof in the company-wide chat, so now everyone gets beef. Except that was meant to be a surprise",
+    "keywords": [
+     "hanwoo",
+     "CEO William"
+    ],
+    "queries": [
+     "Hamin hanwoo",
+     "Hamin CEO William"
+    ]
+   },
+   "tw": {
+    "summary": "河玟沒忘記中秋遊戲時William代表答應的韓牛，在全公司群組貼出證據影片，結果全員都能拿到韓牛，卻把驚喜說溜嘴",
+    "keywords": [
+     "韓牛",
+     "William代表"
+    ],
+    "queries": [
+     "河玟 韓牛",
+     "河玟 William代表"
     ]
    }
   },
@@ -1586,6 +2019,43 @@
     "queries": [
      "PLAVE TOP100 43名",
      "藝俊 排行榜 名次"
+    ]
+   }
+  },
+  {
+   "start": 6219,
+   "ko": "예준이 요즘 안무 연습에서 깊게 생각하지 말자는 뜻으로 큰 의미를 주지 마, 버무려를 유행어처럼 쓴다며 멤버들이 너무 웃기다고 한다",
+   "ja": {
+    "summary": "イェジュンが最近、振り付け練習で考えすぎるなという意味で「大した意味を持たせるな、和えとけ」を流行語のように使っていて、メンバーが面白すぎると笑う",
+    "keywords": [
+     "流行語",
+     "練習裏話"
+    ],
+    "queries": [
+     "イェジュン 流行語",
+     "イェジュン 練習裏話"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s new catchphrases in practice are “Don’t read too much into it” and “Just mix it in!” The members find him hilarious",
+    "keywords": [
+     "catchphrase",
+     "dance practice"
+    ],
+    "queries": [
+     "Yejun catchphrase",
+     "Yejun dance practice"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊最近練舞時把「別賦予太大意義」「拌一拌就好」當流行語用，成員們說太好笑了",
+    "keywords": [
+     "流行語",
+     "練舞"
+    ],
+    "queries": [
+     "藝俊 流行語",
+     "藝俊 練舞"
     ]
    }
   },

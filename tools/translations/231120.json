@@ -46,6 +46,43 @@
    }
   },
   {
+   "start": 202,
+   "ko": "피자 맛에 모차렐라 치즈까지 든 닭가슴살을 먹는다는 은호에게 밤비가 그럴 바엔 그냥 피자를 시키라고 하자 은호가 닭가슴살을 먹은 거라고 우긴다",
+   "ja": {
+    "summary": "ピザ味でモッツァレラ入りの鶏むね肉を食べるというウノに、バンビがそれならピザを頼めばと言うと、ウノが鶏むね肉を食べたことになると言い張る",
+    "keywords": [
+     "ダイエット",
+     "チーズ鶏むね肉"
+    ],
+    "queries": [
+     "ウノ ダイエット",
+     "ウノ チーズ鶏むね肉"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s diet chicken breast is pizza-flavored and stuffed with mozzarella. Just order a pizza, says Bamby. It counts as chicken breast, insists Eunho",
+    "keywords": [
+     "diet",
+     "cheesy chicken breast"
+    ],
+    "queries": [
+     "Eunho diet",
+     "Eunho cheesy chicken breast"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎吃的減肥雞胸肉是披薩口味還包莫札瑞拉起司，斑比說那不如直接點披薩，銀虎堅稱這算是吃雞胸肉",
+    "keywords": [
+     "減肥",
+     "起司雞胸肉"
+    ],
+    "queries": [
+     "銀虎 減肥",
+     "銀虎 起司雞胸肉"
+    ]
+   }
+  },
+  {
    "start": 318,
    "ko": "은호가 160과 310을 더해 한 끼 470kcal를 계산한다",
    "ja": {
@@ -88,42 +125,76 @@
    }
   },
   {
-   "start": 574,
-   "ko": "밤비와 은호가 엉덩이 위주로 운동해서 앉아 있기도 힘들다고 한다",
+   "start": 457,
+   "ko": "은호가 밤비 말투를 흉내 내다 갑자기 뾰아악 하고 소리를 지르자 밤비가 가만히 있다 소리 지르는 사람으로 만들지 말라고 억울해한다",
    "ja": {
-    "summary": "バンビとウノ、お尻を中心に鍛えたため座っているのもつらいと話す",
+    "summary": "ウノがバンビの口調をまねて突然奇声を上げると、バンビが黙っていたのに急に叫ぶ人にしないでと悔しがる",
     "keywords": [
-     "お尻",
-     "下半身トレーニング",
-     "筋肉痛"
+     "ものまね",
+     "奇声"
     ],
     "queries": [
-     "バンビ お尻 下半身トレーニング",
-     "バンビ お尻 筋肉痛"
+     "ウノ ものまね",
+     "ウノ 奇声"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho say their glute workouts left them too sore to sit comfortably",
+    "summary": "Mimicking Bamby, Eunho suddenly lets out a shriek. Don’t make me sound like someone who screams out of nowhere! protests Bamby",
     "keywords": [
-     "glute workouts",
-     "lower-body workout",
-     "muscle soreness"
+     "impression",
+     "shriek"
     ],
     "queries": [
-     "Bamby glute workouts lower-body workout",
-     "Bamby glute workouts muscle soreness"
+     "Eunho impression",
+     "Eunho shriek"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎說主要練臀部，結果肌肉痠痛到坐著都難受",
+    "summary": "銀虎模仿斑比說話，突然怪叫一聲，斑比委屈說別把我演成無緣無故尖叫的人",
     "keywords": [
-     "臀部",
-     "肌肉痠痛",
-     "下半身重訓"
+     "模仿",
+     "怪叫"
     ],
     "queries": [
-     "斑比 臀部 肌肉痠痛",
-     "斑比 臀部 下半身重訓"
+     "銀虎 模仿",
+     "銀虎 怪叫"
+    ]
+   }
+  },
+  {
+   "start": 574,
+   "ko": "엉덩이 운동을 해서 앉아 있기도 힘들다는 밤비가 자기가 플레이브에서 스쿼트 무게를 가장 많이 칠 거라고 하자 은호가 핑크 덤벨로 할 것 같은데 의외라고 한다",
+   "ja": {
+    "summary": "お尻の筋トレで座るのもつらいと言うバンビが、スクワットの重量はPLAVEで自分が一番だろうと言うと、ウノがピンクのダンベルでやりそうなのに意外だと言う",
+    "keywords": [
+     "筋トレ",
+     "ピンクのダンベル"
+    ],
+    "queries": [
+     "バンビ 筋トレ",
+     "バンビ ピンクのダンベル"
+    ]
+   },
+   "en": {
+    "summary": "Sore from glute day and barely able to sit, Bamby bets he squats the heaviest in PLAVE. Surprising, says Eunho, who’d pictured pink dumbbells",
+    "keywords": [
+     "glute day",
+     "pink dumbbells"
+    ],
+    "queries": [
+     "Bamby glute day",
+     "Bamby pink dumbbells"
+    ]
+   },
+   "tw": {
+    "summary": "練臀練到坐著都痛的斑比說自己深蹲重量應該是PLAVE第一，銀虎說還以為他只會拿粉紅小啞鈴，真意外",
+    "keywords": [
+     "練臀",
+     "粉紅啞鈴"
+    ],
+    "queries": [
+     "斑比 練臀",
+     "斑比 粉紅啞鈴"
     ]
    }
   },
@@ -212,88 +283,113 @@
    }
   },
   {
-   "start": 971,
-   "ko": "밤비와 은호가 낙하산을 잘 내려 총을 주웠다는 칭찬을 한다",
+   "start": 945,
+   "ko": "배틀그라운드에서 누구보다 빨리 총을 주운 밤비가 바로 앞에 있는 맨손인 적을 못 맞히고 오히려 당했다고 은호가 폭로한다",
    "ja": {
-    "summary": "バンビとウノ、パラシュートでうまく降りて銃を拾ったと褒める",
+    "summary": "『PUBG』で誰より早く銃を拾ったバンビが、目の前の丸腰の敵を外して逆にやられたと、ウノが暴露する",
     "keywords": [
-     "銃を拾った",
-     "PUBG",
-     "パラシュート",
-     "着地"
+     "『PUBG』",
+     "大外れ"
     ],
     "queries": [
-     "バンビ 銃を拾った PUBG",
-     "バンビ 銃を拾った パラシュート"
+     "バンビ 『PUBG』",
+     "バンビ 大外れ"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho praise a good parachute landing followed by picking up a gun in PUBG",
+    "summary": "In PUBG, Bamby grabbed a gun faster than anyone, missed the unarmed enemy right in front of him, and died instead, exposes Eunho",
     "keywords": [
-     "parachute landing",
      "PUBG",
-     "parachute",
-     "landing"
+     "missed shot"
     ],
     "queries": [
-     "Bamby parachute landing PUBG",
-     "Bamby parachute PUBG"
+     "Bamby PUBG",
+     "Bamby missed shot"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎稱讚跳傘降落順利，還撿到了槍",
+    "summary": "銀虎爆料斑比玩《PUBG》比誰都快撿到槍，卻打不中眼前空手的敵人，反而被對方打倒",
     "keywords": [
-     "跳傘降落",
      "PUBG",
-     "跳傘",
-     "降落"
+     "打不中"
     ],
     "queries": [
-     "斑比 跳傘降落 PUBG",
-     "斑比 跳傘 PUBG"
+     "斑比 PUBG",
+     "斑比 打不中"
+    ]
+   }
+  },
+  {
+   "start": 1052,
+   "ko": "오버워치에서 밤비에게 솔저를 맡긴 은호가 자기가 죽을 것 같을 때마다 형을 불러 회복 장치 옆에 붙었다고 털어놓는다",
+   "ja": {
+    "summary": "『オーバーウォッチ』でバンビにソルジャーを任せたウノが、自分が死にそうになるたび呼んで回復装置のそばに張り付いていたと打ち明ける",
+    "keywords": [
+     "『オーバーウォッチ』",
+     "回復係"
+    ],
+    "queries": [
+     "ウノ 『オーバーウォッチ』",
+     "ウノ 回復係"
+    ]
+   },
+   "en": {
+    "summary": "In Overwatch, Eunho had Bamby play Soldier and called him whenever he was about to die, just to huddle by the healing field, he confesses",
+    "keywords": [
+     "Overwatch",
+     "healer"
+    ],
+    "queries": [
+     "Eunho Overwatch",
+     "Eunho healer"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎坦白玩《鬥陣特攻》時讓斑比用士兵，每次快死就大喊「哥」，跑去他的治療裝置旁邊",
+    "keywords": [
+     "鬥陣特攻",
+     "補血"
+    ],
+    "queries": [
+     "銀虎 鬥陣特攻",
+     "銀虎 補血"
     ]
    }
   },
   {
    "start": 1199,
-   "ko": "밤비와 은호가 벌벌 떨면서도 고집하는 겨울 옷차림을 얘기한다",
+   "ko": "얼어 죽어도 코트를 입는다는 밤비가 한겨울에 동상에 걸리더라도 구두를 신어야 멋이 난다고 고집한다",
    "ja": {
-    "summary": "バンビとウノ、震えるほど寒くてもこだわる冬の服装について話す",
+    "summary": "凍え死んでもコートを着ると言うバンビが、真冬に凍傷になっても革靴を履いてこそ格好いいと言い張る",
     "keywords": [
-     "冬の服装",
-     "冬服",
-     "寒さ",
-     "震える"
+     "コート派",
+     "冬のおしゃれ"
     ],
     "queries": [
-     "バンビ 冬の服装 冬服",
-     "バンビ 冬の服装 寒さ"
+     "バンビ コート派",
+     "バンビ 冬のおしゃれ"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho discuss their winter outfits that they insist on wearing even while shivering",
+    "summary": "Bamby wears a coat even if he freezes to death. In midwinter it has to be dress shoes too, frostbite or not. Style comes first",
     "keywords": [
-     "winter outfits",
-     "winter clothes",
-     "cold weather",
-     "shivering"
+     "coat over warmth",
+     "winter style"
     ],
     "queries": [
-     "Bamby winter outfits winter clothes",
-     "Bamby winter outfits cold weather"
+     "Bamby coat over warmth",
+     "Bamby winter style"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎聊冷得發抖也堅持的冬天穿搭",
+    "summary": "「凍死也要穿大衣」的斑比堅持寒冬就算凍傷也要穿皮鞋才有型",
     "keywords": [
-     "冬天穿搭",
-     "冬裝",
-     "寒冷",
-     "發抖"
+     "大衣派",
+     "冬天穿搭"
     ],
     "queries": [
-     "斑比 冬天穿搭 冬裝",
-     "斑比 冬天穿搭 寒冷"
+     "斑比 大衣派",
+     "斑比 冬天穿搭"
     ]
    }
   },
@@ -511,6 +607,43 @@
    }
   },
   {
+   "start": 2043,
+   "ko": "기억의 습작을 부른 은호가 저음이 아쉬웠다며 절대 핑계가 아니라 감기 기운이 있다고 하는데 핑계가 아니라는 말을 너무 많이 해서 더 핑계처럼 들린다",
+   "ja": {
+    "summary": "「Etude of Memory」を歌ったウノが低音が惜しかった、絶対に言い訳ではなく風邪気味なのだと言うが、言い訳ではないと言いすぎてかえって言い訳に聞こえる",
+    "keywords": [
+     "「Etude of Memory」",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ 「Etude of Memory」",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "After singing “Etude of Memory,” Eunho laments his low notes. It’s no excuse, he has a slight cold. He says “not an excuse” so often it starts to sound like one",
+    "keywords": [
+     "Etude of Memory",
+     "no excuses"
+    ],
+    "queries": [
+     "Eunho Etude of Memory",
+     "Eunho no excuses"
+    ]
+   },
+   "tw": {
+    "summary": "唱完〈Etude of Memory〉的銀虎說低音有點可惜，絕不是藉口，只是有點感冒，但「不是藉口」說太多次反而更像藉口",
+    "keywords": [
+     "〈Etude of Memory〉",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 〈Etude of Memory〉",
+     "銀虎 藉口"
+    ]
+   }
+  },
+  {
    "start": 2103,
    "ko": "밤비와 은호가 가질 수 없는 너를 반어법으로 소개한다",
    "ja": {
@@ -679,43 +812,38 @@
   },
   {
    "start": 2780,
-   "ko": "밤비와 은호가 콘서트는 자신 있지만 콘솔 게임은 자신 없다고 한다",
+   "ko": "콘솔 게임은 자신 없지만 콘서트는 자신 있다고 멋지게 말하려던 은호가 콘솔트라고 발음이 꼬인다",
    "ja": {
-    "summary": "バンビとウノ、コンサートには自信があるがコンソールゲームにはないと話す",
+    "summary": "コンソールゲームは自信がないがコンサートは自信があると格好よく言おうとしたウノが、「コンソルト」と噛んでしまう",
     "keywords": [
-     "コンソールゲーム",
-     "コンソールとコンサート",
-     "ゲームの自信"
+     "コンサート",
+     "言い間違い"
     ],
     "queries": [
-     "バンビ コンソールゲーム コンソールとコンサート",
-     "バンビ コンソールゲーム ゲームの自信"
+     "ウノ コンサート",
+     "ウノ 言い間違い"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho say they are confident about concerts but not console games",
+    "summary": "“Console games, no. Concerts, yes!” Eunho means it to sound cool but trips over it and says “consolt”",
     "keywords": [
-     "concerts",
-     "console games",
-     "console versus concert",
-     "gaming confidence"
+     "concert",
+     "slip of the tongue"
     ],
     "queries": [
-     "Bamby concerts console games",
-     "Bamby concerts console versus concert"
+     "Eunho concert",
+     "Eunho slip of the tongue"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎說對演唱會有信心，對家用主機遊戲卻沒信心",
+    "summary": "銀虎想帥氣地說「主機遊戲沒自信，但演唱會有自信」，結果舌頭打結把兩個詞混在一起",
     "keywords": [
      "演唱會",
-     "家用主機遊戲",
-     "主機與演唱會",
-     "遊戲自信"
+     "口誤"
     ],
     "queries": [
-     "斑比 演唱會 家用主機遊戲",
-     "斑比 主機與演唱會 家用主機遊戲"
+     "銀虎 演唱會",
+     "銀虎 口誤"
     ]
    }
   },
@@ -806,97 +934,113 @@
    }
   },
   {
-   "start": 3444,
-   "ko": "밤비와 은호가 3등과 6등으로 갈린 레이스 결과를 확인한다",
+   "start": 3296,
+   "ko": "마리오 카트를 하던 밤비와 은호가 자동차는 몸과 하나가 돼야 한다, 운도 준비된 사람에게 온다며 번갈아 인생 강연을 하다 순위는 9등, 10등으로 떨어진다",
    "ja": {
-    "summary": "バンビとウノ、3位と6位に分かれた結果を確認する",
+    "summary": "『マリオカート』をする2人が、車は体と一体になるべき、運も準備した人に来ると交互に人生を語るうちに、順位は9位、10位に落ちる",
     "keywords": [
-     "3位と6位",
-     "マリオカート",
-     "レース対決",
-     "楽屋掃除",
-     "3位",
-     "6位"
+     "『マリオカート』",
+     "人生論"
     ],
     "queries": [
-     "バンビ 3位と6位 マリオカート",
-     "バンビ 3位と6位 レース対決"
+     "バンビ 『マリオカート』",
+     "バンビ 人生論"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho check the race results of third and sixth place",
+    "summary": "Mid–Mario Kart, Bamby and Eunho take turns philosophizing. “Become one with the car.” “Luck finds the prepared.” Meanwhile they slide to 9th and 10th",
     "keywords": [
-     "third and sixth place",
      "Mario Kart",
-     "racing match",
-     "dressing room cleaning",
-     "third place",
-     "sixth place"
+     "philosophizing"
     ],
     "queries": [
-     "Bamby third and sixth place Mario Kart",
-     "Bamby third and sixth place racing match"
+     "Bamby Mario Kart",
+     "Bamby philosophizing"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎確認賽車結果分別為第三名與第六名",
+    "summary": "玩《瑪利歐賽車》時斑比和銀虎輪流發表人生哲理「車要與身體合一」「運氣留給準備好的人」，名次卻掉到第9、第10",
     "keywords": [
-     "第三名與第六名",
      "瑪利歐賽車",
-     "賽車對決",
-     "休息室打掃",
-     "第三名",
-     "第六名"
+     "人生哲理"
     ],
     "queries": [
-     "斑比 第三名與第六名 瑪利歐賽車",
-     "斑比 第三名與第六名 賽車對決"
+     "斑比 瑪利歐賽車",
+     "斑比 人生哲理"
     ]
    }
   },
   {
-   "start": 3669,
-   "ko": "밤비와 은호가 8등이 나오자 대기실 커피 컵까지 치우라고 한다",
+   "start": 3444,
+   "ko": "마리오 카트에서 3등을 한 밤비가 한참 뒤 6등으로 들어온 은호에게 내일 들어오는 줄 알았다고 하자 은호가 휴게소에서 알감자를 먹고 왔다고 한다",
    "ja": {
-    "summary": "バンビとウノ、8位になり楽屋のコーヒーカップまで片づけろと言う",
+    "summary": "『マリオカート』で3位のバンビが、だいぶ遅れて6位で入ってきたウノに明日着くのかと思ったと言うと、ウノがサービスエリアでじゃがいもを食べてきたと返す",
     "keywords": [
-     "8位",
-     "コーヒーカップ",
-     "マリオカート",
-     "レース対決",
-     "楽屋掃除"
+     "『マリオカート』",
+     "サービスエリア"
     ],
     "queries": [
-     "バンビ 8位 コーヒーカップ",
-     "バンビ 8位 マリオカート"
+     "バンビ 『マリオカート』",
+     "バンビ サービスエリア"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho tell the person in eighth place to clear away even the dressing room’s coffee cups",
+    "summary": "Third in Mario Kart, Bamby greets sixth-place Eunho with “I thought you’d get in tomorrow.” He’d stopped at a rest area for potatoes, explains Eunho",
     "keywords": [
-     "eighth place",
-     "coffee cups",
      "Mario Kart",
-     "racing match",
-     "dressing room cleaning"
+     "rest area"
     ],
     "queries": [
-     "Bamby eighth place coffee cups",
-     "Bamby eighth place Mario Kart"
+     "Bamby Mario Kart",
+     "Bamby rest area"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎拿到第八名被叫連休息室的咖啡杯也要收",
+    "summary": "《瑪利歐賽車》拿第3名的斑比對很晚才到的第6名銀虎說「還以為你明天才到」，銀虎回說在休息站吃了小馬鈴薯",
     "keywords": [
-     "第八名",
-     "咖啡杯",
      "瑪利歐賽車",
-     "賽車對決",
-     "休息室打掃"
+     "休息站"
     ],
     "queries": [
-     "斑比 第八名 咖啡杯",
-     "斑比 第八名 瑪利歐賽車"
+     "斑比 瑪利歐賽車",
+     "斑比 休息站"
+    ]
+   }
+  },
+  {
+   "start": 3613,
+   "ko": "이번 판은 1등이라고 예고한 밤비와 형은 6등이라고 예고한 은호가 겨루다 은호가 8등을 하자 밤비가 대기실 청소에 커피 컵까지 닦으라고 한다",
+   "ja": {
+    "summary": "次は1位だと予告したバンビと、兄さんは6位だと予告したウノが競い、8位のウノにバンビが楽屋の掃除とコーヒーカップ洗いまで命じる",
+    "keywords": [
+     "『マリオカート』",
+     "掃除の賭け"
+    ],
+    "queries": [
+     "バンビ 『マリオカート』",
+     "バンビ 掃除の賭け"
+    ]
+   },
+   "en": {
+    "summary": "Bamby calls his own first place. Eunho calls Bamby’s sixth. Eunho finishes eighth, and Bamby orders him to clean the waiting room, coffee cups included",
+    "keywords": [
+     "Mario Kart",
+     "cleaning bet"
+    ],
+    "queries": [
+     "Bamby Mario Kart",
+     "Bamby cleaning bet"
+    ]
+   },
+   "tw": {
+    "summary": "斑比預告這局自己第1，銀虎預告斑比第6，結果銀虎第8名，斑比要他打掃休息室連咖啡杯都要洗",
+    "keywords": [
+     "瑪利歐賽車",
+     "打掃賭注"
+    ],
+    "queries": [
+     "斑比 瑪利歐賽車",
+     "斑比 打掃賭注"
     ]
    }
   },
@@ -948,41 +1092,38 @@
   },
   {
    "start": 4009,
-   "ko": "밤비와 은호가 종목을 수박 게임으로 바꾸며 승리를 자신한다",
+   "ko": "수박 게임 방송을 봤다는 은호가 밤비는 운으로 맞춰 놓고 전부 계산한 척하더라고 꼬집는다",
    "ja": {
-    "summary": "バンビとウノ、競技をスイカゲームに変えて勝つ自信を見せる",
+    "summary": "『スイカゲーム』の配信を見たというウノが、バンビは運で当てておいて全部計算したふりをしていたと指摘する",
     "keywords": [
-     "スイカゲーム",
-     "果物パズル",
-     "勝つ自信"
+     "『スイカゲーム』",
+     "運だけ"
     ],
     "queries": [
-     "バンビ スイカゲーム 果物パズル",
-     "バンビ スイカゲーム 勝つ自信"
+     "ウノ 『スイカゲーム』",
+     "ウノ 運だけ"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho switch to the Suika Game and express confidence in winning",
+    "summary": "Eunho saw Bamby’s Suika Game stream. It was all luck, and he acted as if he’d calculated everything, he points out",
     "keywords": [
      "Suika Game",
-     "fruit puzzle",
-     "winning confidence"
+     "pure luck"
     ],
     "queries": [
-     "Bamby Suika Game fruit puzzle",
-     "Bamby Suika Game winning confidence"
+     "Eunho Suika Game",
+     "Eunho pure luck"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎改玩西瓜遊戲，自信會獲勝",
+    "summary": "看過《西瓜遊戲》直播的銀虎吐槽斑比明明是靠運氣，卻裝作全在計算之中",
     "keywords": [
      "西瓜遊戲",
-     "水果合成",
-     "獲勝自信"
+     "靠運氣"
     ],
     "queries": [
-     "斑比 西瓜遊戲 水果合成",
-     "斑比 西瓜遊戲 獲勝自信"
+     "銀虎 西瓜遊戲",
+     "銀虎 靠運氣"
     ]
    }
   },
@@ -1025,41 +1166,38 @@
   },
   {
    "start": 4427,
-   "ko": "밤비와 은호가 과일을 놓을 때마다 인생의 교훈을 묻는다",
+   "ko": "은호가 수박 게임을 하는 내내 밤비가 과일이 굴러갈 때마다 여기에도 인생의 교훈이 있다며 느낀 점을 묻는다",
    "ja": {
-    "summary": "バンビとウノ、果物を置くたびに人生の教訓を尋ねる",
+    "summary": "ウノが『スイカゲーム』をする間ずっと、バンビが果物が転がるたびに人生の教訓があると言い、感じたことを尋ねる",
     "keywords": [
-     "人生の教訓",
-     "スイカゲーム",
-     "果物パズル"
+     "『スイカゲーム』",
+     "人生の教訓"
     ],
     "queries": [
-     "バンビ 人生の教訓 スイカゲーム",
-     "バンビ 人生の教訓 果物パズル"
+     "バンビ 『スイカゲーム』",
+     "バンビ 人生の教訓"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho ask for a life lesson every time a fruit is placed",
+    "summary": "As Eunho plays the Suika Game, Bamby finds a life lesson in every rolling fruit and keeps asking what he’s learned",
     "keywords": [
-     "life lesson",
      "Suika Game",
-     "fruit puzzle"
+     "life lessons"
     ],
     "queries": [
-     "Bamby life lesson Suika Game",
-     "Bamby life lesson fruit puzzle"
+     "Bamby Suika Game",
+     "Bamby life lessons"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎每放一顆水果就問有什麼人生教訓",
+    "summary": "銀虎玩《西瓜遊戲》時，斑比每當水果滾動就說其中有人生道理，還追問他有什麼感想",
     "keywords": [
-     "人生教訓",
      "西瓜遊戲",
-     "水果合成"
+     "人生道理"
     ],
     "queries": [
-     "斑比 人生教訓 西瓜遊戲",
-     "斑比 人生教訓 水果合成"
+     "斑比 西瓜遊戲",
+     "斑比 人生道理"
     ]
    }
   },
@@ -1107,77 +1245,75 @@
   },
   {
    "start": 4803,
-   "ko": "밤비와 은호가 쌓이는 과일에 갈수록 태산이라는 말을 붙인다",
+   "ko": "은호가 쌓여 가는 과일을 보고 갈수록 태산이라고 하자 밤비가 신용산을 아냐며 엉뚱한 산 이름을 꺼냈다가 이상한 얘기 하지 말라는 말을 듣는다",
    "ja": {
-    "summary": "バンビとウノ、果物が積み上がり「ますます問題が大きくなる」と言う",
+    "summary": "ウノが積み上がる果物を見て「行くほど泰山」ということわざを言うと、バンビが新龍山を知っているかと的外れな「山」を出し、変な話はやめろと言われる",
     "keywords": [
-     "ますます問題が大きくなる",
-     "悪化",
-     "果物が積もる"
+     "『スイカゲーム』",
+     "駄洒落"
     ],
     "queries": [
-     "バンビ ますます問題が大きくなる スイカゲーム",
-     "バンビ ますます問題が大きくなる 果物パズル"
+     "バンビ 『スイカゲーム』",
+     "バンビ 駄洒落"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho say things are going from bad to worse as the fruit piles up",
+    "summary": "Eunho quotes the proverb “the further you go, the taller Mount Tai” at the piling fruit. Know Sinyongsan? asks Bamby, naming a “san” that’s no mountain at all",
     "keywords": [
-     "going from bad to worse",
-     "fruit pileup"
+     "Suika Game",
+     "pun"
     ],
     "queries": [
-     "Bamby going from bad to worse Suika Game",
-     "Bamby going from bad to worse fruit puzzle"
+     "Bamby Suika Game",
+     "Bamby pun"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎水果越堆越多，感嘆問題越來越大",
+    "summary": "銀虎看著越堆越高的水果說「越走越像泰山」，斑比卻問知不知道「新龍山」這座不是山的山，被叫別亂講",
     "keywords": [
-     "問題越來越大",
-     "問題變大",
-     "水果堆積"
+     "西瓜遊戲",
+     "諧音梗"
     ],
     "queries": [
-     "斑比 問題越來越大 西瓜遊戲",
-     "斑比 問題越來越大 水果合成"
+     "斑比 西瓜遊戲",
+     "斑比 諧音梗"
     ]
    }
   },
   {
    "start": 5073,
-   "ko": "밤비와 은호가 과일 한 상자는 기본으로 먹는다고 한다",
+   "ko": "복숭아를 한 박스는 기본으로 먹는다는 밤비에게 은호가 방송에서 거짓말하면 안 된다고 하자 밤비가 모든 걸 걸고 진짜라고 한다",
    "ja": {
-    "summary": "バンビとウノ、果物は一箱くらい普通に食べると話す",
+    "summary": "桃はひと箱が基本だと言うバンビに、ウノが配信で嘘はだめだと言うと、バンビがすべてを賭けて本当だと誓う",
     "keywords": [
-     "一箱",
-     "果物一箱"
+     "桃",
+     "ひと箱"
     ],
     "queries": [
-     "バンビ 一箱 スイカゲーム",
-     "バンビ 一箱 果物パズル"
+     "バンビ 桃",
+     "バンビ ひと箱"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho say they can easily eat a whole box of fruit",
+    "summary": "A box of peaches is his bare minimum, says Bamby. No lying on air, warns Eunho. Bamby stakes everything on it",
     "keywords": [
-     "a whole box of fruit",
-     "box of fruit"
+     "peaches",
+     "a whole box"
     ],
     "queries": [
-     "Bamby a whole box of fruit Suika Game",
-     "Bamby a whole box of fruit fruit puzzle"
+     "Bamby peaches",
+     "Bamby a whole box"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎說水果一次吃一整箱是基本",
+    "summary": "斑比說桃子至少吃一整箱，銀虎說直播不可以說謊，斑比賭上一切保證是真的",
     "keywords": [
-     "一整箱",
-     "一盒水果"
+     "桃子",
+     "一整箱"
     ],
     "queries": [
-     "斑比 一整箱 西瓜遊戲",
-     "斑比 一整箱 水果合成"
+     "斑比 桃子",
+     "斑比 一整箱"
     ]
    }
   },
@@ -1487,6 +1623,43 @@
    }
   },
   {
+   "start": 7108,
+   "ko": "밤비가 수박 게임에 몰두하는 옆에서 은호가 아까 흔들린 기억의 습작 저음을 혼자 연습하다 이렇게 할 수 있으면서 아까 왜 그랬냐고 자책한다",
+   "ja": {
+    "summary": "バンビが『スイカゲーム』に没頭する横で、ウノがさっき揺れた「Etude of Memory」の低音を1人で練習し、できるのになぜさっきはと自分を責める",
+    "keywords": [
+     "「Etude of Memory」",
+     "低音の練習"
+    ],
+    "queries": [
+     "ウノ 「Etude of Memory」",
+     "ウノ 低音の練習"
+    ]
+   },
+   "en": {
+    "summary": "While Bamby is glued to the Suika Game, Eunho practices the low notes he wobbled on earlier. I can do it, so why didn’t I then? he scolds himself",
+    "keywords": [
+     "Etude of Memory",
+     "low notes"
+    ],
+    "queries": [
+     "Eunho Etude of Memory",
+     "Eunho low notes"
+    ]
+   },
+   "tw": {
+    "summary": "斑比專心玩《西瓜遊戲》，銀虎在旁獨自練習剛剛不穩的〈Etude of Memory〉低音，自責明明做得到剛才怎麼會那樣",
+    "keywords": [
+     "〈Etude of Memory〉",
+     "練低音"
+    ],
+    "queries": [
+     "銀虎 〈Etude of Memory〉",
+     "銀虎 練低音"
+    ]
+   }
+  },
+  {
    "start": 7260,
    "ko": "밤비와 은호가 과일 무게가 다 같다는 걸 깨닫는다",
    "ja": {
@@ -1528,41 +1701,38 @@
   },
   {
    "start": 7373,
-   "ko": "밤비와 은호가 한 사람이 플레이하는 동안 다른 사람이 직접 배경음악을 맡는다",
+   "ko": "수박 게임을 끝내지 못하는 밤비 옆에서 은호가 여러분 귀는 제가 책임진다며 신청곡을 메들리로 부르는데 퇴근을 기다리는 스태프의 표정이 점점 어두워진다",
    "ja": {
-    "summary": "バンビとウノ、1人がプレイする間もう1人が生BGMを担当する",
+    "summary": "『スイカゲーム』をやめられないバンビの横で、ウノが皆さんの耳は僕に任せてとリクエスト曲をメドレーで歌い、退勤待ちのスタッフの表情が暗くなっていく",
     "keywords": [
-     "生BGM",
-     "即興歌唱",
-     "ヤタズ"
+     "『スイカゲーム』",
+     "生BGM"
     ],
     "queries": [
-     "バンビ 生BGM スイカゲーム",
-     "バンビ 生BGM 果物パズル"
+     "ウノ 『スイカゲーム』",
+     "ウノ 生BGM"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho take turns playing while the other provides live background music",
+    "summary": "Bamby can’t quit the Suika Game, so Eunho sings a medley of requests to keep PLLI’s ears happy, while the staff waiting to go home look grimmer by the minute",
     "keywords": [
-     "live background music",
-     "impromptu singing",
-     "Yataz"
+     "Suika Game",
+     "live BGM"
     ],
     "queries": [
-     "Bamby live background music Suika Game",
-     "Bamby live background music fruit puzzle"
+     "Eunho Suika Game",
+     "Eunho live BGM"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎一人玩遊戲，另一人親自當真人背景音樂",
+    "summary": "斑比停不下《西瓜遊戲》，銀虎說大家的耳朵由我負責，唱起點歌組曲，等著下班的工作人員臉色越來越難看",
     "keywords": [
-     "真人背景音樂",
-     "即興演唱",
-     "Yataz"
+     "西瓜遊戲",
+     "現場BGM"
     ],
     "queries": [
-     "斑比 真人背景音樂 西瓜遊戲",
-     "斑比 真人背景音樂 水果合成"
+     "銀虎 西瓜遊戲",
+     "銀虎 現場BGM"
     ]
    }
   },
@@ -1649,38 +1819,38 @@
   },
   {
    "start": 8091,
-   "ko": "밤비와 은호가 파인애플이라도 보여 주고 싶었다며 아쉬워한다",
+   "ko": "오늘은 수박 보는 날이라고 장담하던 밤비가 끝내 못 만들고 수박이 철이 아닌가 보다고 하자 은호가 철 좀 들라고 한다",
    "ja": {
-    "summary": "バンビとウノ、せめてパイナップルを見せたかったと残念がる",
+    "summary": "今日はスイカを見る日だと豪語していたバンビがついに作れず、スイカは季節外れのようだと言うと、ウノが大人になれと返す",
     "keywords": [
-     "パイナップル",
-     "スイカ失敗"
+     "『スイカゲーム』",
+     "駄洒落"
     ],
     "queries": [
-     "バンビ パイナップル スイカゲーム",
-     "バンビ パイナップル 果物パズル"
+     "バンビ 『スイカゲーム』",
+     "バンビ 駄洒落"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho lament that they wanted to show at least a pineapple",
+    "summary": "“Today’s the day you see a watermelon,” Bamby had vowed. He never made one. Must be out of season, he says. Grow up, replies Eunho",
     "keywords": [
-     "pineapple",
-     "failed watermelon"
+     "Suika Game",
+     "pun"
     ],
     "queries": [
-     "Bamby pineapple Suika Game",
-     "Bamby pineapple fruit puzzle"
+     "Bamby Suika Game",
+     "Bamby pun"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎遺憾說至少想讓大家看到鳳梨",
+    "summary": "誇口「今天一定讓大家看到西瓜」的斑比最後沒做出來，說大概不是西瓜季，銀虎回他「你也該懂事了」",
     "keywords": [
-     "鳳梨",
-     "沒合出西瓜"
+     "西瓜遊戲",
+     "諧音梗"
     ],
     "queries": [
-     "斑比 鳳梨 西瓜遊戲",
-     "斑比 鳳梨 水果合成"
+     "斑比 西瓜遊戲",
+     "斑比 諧音梗"
     ]
    }
   },

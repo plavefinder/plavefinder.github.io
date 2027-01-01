@@ -83,42 +83,113 @@
    }
   },
   {
-   "start": 413,
-   "ko": "하민이 봉구 형과 옷을 고르다 특이했던 점을 꺼낸다",
+   "start": 270,
+   "ko": "스모크 가사를 넘어지거나 달리거나로 거꾸로 부르는 노아에게 하민이 지적하자 옆에서 넘어지면 못 달리지 않냐고 해 웃음이 터졌다고 한다",
    "ja": {
-    "summary": "ハミンがボングと服を選びに行った時、その場で服を脱いで試着していて驚いたと話す",
+    "summary": "「Smoke」の歌詞を「転ぶか走るか」と逆に歌うノアにハミンが指摘すると、転んだら走れないのではと言われ爆笑したと話す",
     "keywords": [
-     "ボング",
-     "ショッピング",
-     "服屋"
+     "「Smoke」",
+     "歌詞間違い"
     ],
     "queries": [
-     "ハミン ボング 服屋",
-     "ボング ショッピング"
+     "ハミン 「Smoke」",
+     "ハミン 歌詞間違い"
     ]
    },
    "en": {
-    "summary": "Hamin talks about being shocked when Bonggu took off his clothes right in the middle of a store while shopping",
+    "summary": "Noah kept singing the “Smoke” lyric backwards, fall or run. Hamin corrected him, and someone asked how you’d run after falling, which cracked them up",
     "keywords": [
-     "Bonggu",
-     "shopping",
-     "clothing store"
+     "Smoke",
+     "lyric mix-up"
     ],
     "queries": [
-     "Hamin Bonggu shopping",
-     "Bonggu clothing store"
+     "Hamin Smoke",
+     "Hamin lyric mix-up"
     ]
    },
    "tw": {
-    "summary": "河玟提到和Bonggu去挑衣服時，對Bonggu在店裡直接脫衣服試穿感到驚訝",
+    "summary": "諾亞把〈Smoke〉歌詞唱反成「跌倒或奔跑」，河玟糾正時，旁邊有人說跌倒了不就不能跑了嗎，大家笑翻",
     "keywords": [
-     "Bonggu",
-     "逛街",
-     "服飾店"
+     "〈Smoke〉",
+     "唱錯歌詞"
     ],
     "queries": [
-     "河玟 Bonggu 服飾店",
-     "Bonggu 逛街"
+     "河玟 〈Smoke〉",
+     "河玟 唱錯歌詞"
+    ]
+   }
+  },
+  {
+   "start": 423,
+   "ko": "같이 쇼핑을 간 하민이 밤비가 사람들 앞에서 그냥 옷을 벗고 갈아입어 점장님이 아들 피팅룸 저기라고 했다는 문화 충격 일화를 폭로한다",
+   "ja": {
+    "summary": "一緒に買い物に行ったハミンが、バンビが人前でそのまま着替え始め、店長に「息子よ、試着室はあっち」と言われたというカルチャーショックを暴露する",
+    "keywords": [
+     "買い物",
+     "カルチャーショック"
+    ],
+    "queries": [
+     "ハミン 買い物",
+     "ハミン カルチャーショック"
+    ]
+   },
+   "en": {
+    "summary": "On a shopping trip, Hamin was culture-shocked as Bamby stripped and changed right there in the store. “Son, the fitting room’s over there,” said the manager",
+    "keywords": [
+     "shopping",
+     "culture shock"
+    ],
+    "queries": [
+     "Hamin shopping",
+     "Hamin culture shock"
+    ]
+   },
+   "tw": {
+    "summary": "河玟爆料一起逛街時，斑比直接在店裡眾目睽睽下脫衣試穿，店長說「孩子，試衣間在那邊」，讓他大受文化衝擊",
+    "keywords": [
+     "逛街",
+     "文化衝擊"
+    ],
+    "queries": [
+     "河玟 逛街",
+     "河玟 文化衝擊"
+    ]
+   }
+  },
+  {
+   "start": 593,
+   "ko": "빈티지 옷을 한 번에 5개나 산 하민이 신중히 골라 입고 왔는데 노아와 밤비가 낚시꾼 같다고 해 억울해한다",
+   "ja": {
+    "summary": "古着を一度に5着も買ったハミンが、慎重に選んで着てきたのに釣り人みたいだと言われ悔しがる",
+    "keywords": [
+     "ファッション",
+     "釣り人"
+    ],
+    "queries": [
+     "ハミン ファッション",
+     "ハミン 釣り人"
+    ]
+   },
+   "en": {
+    "summary": "Hamin bought five vintage pieces at once and wore a carefully chosen look, only to be called a fisherman by Noah and Bamby",
+    "keywords": [
+     "fashion",
+     "fisherman"
+    ],
+    "queries": [
+     "Hamin fashion",
+     "Hamin fisherman"
+    ]
+   },
+   "tw": {
+    "summary": "河玟一口氣買了五件古著，精心挑選穿來，卻被諾亞和斑比說像釣客，委屈不已",
+    "keywords": [
+     "穿搭",
+     "釣客"
+    ],
+    "queries": [
+     "河玟 穿搭",
+     "河玟 釣客"
     ]
    }
   },
@@ -163,42 +234,76 @@
    }
   },
   {
-   "start": 852,
-   "ko": "노아·밤비·하민이 절인 계란 비빔밥을 추천한다",
+   "start": 716,
+   "ko": "비트박스 대결에서 하민과 달리 밤비와 노아는 김치찌개 된장찌개 계란말이를 외치다가 그게 비트박스냐는 말을 듣는다",
    "ja": {
-    "summary": "ノア、バンビ、ハミンが漬け卵ビビンバをおすすめする",
+    "summary": "ビートボックス対決で、キムチチゲ、テンジャンチゲ、卵焼きと唱え始め、それがビートボックスなのかとつっこまれる",
     "keywords": [
-     "漬け卵",
-     "ビビンバ",
-     "おすすめ"
+     "ビートボックス",
+     "料理名"
     ],
     "queries": [
-     "バンビ 漬け卵 ビビンバ",
-     "ノア おすすめ"
+     "バンビ ビートボックス",
+     "バンビ 料理名"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin recommend marinated egg bibimbap",
+    "summary": "A beatboxing contest devolves into chants of kimchi stew, soybean stew, and rolled omelet. Is that beatboxing? comes the question",
     "keywords": [
-     "marinated egg",
-     "bibimbap",
-     "recommendation"
+     "beatboxing",
+     "dish names"
     ],
     "queries": [
-     "Bamby marinated egg bibimbap",
-     "Noah recommendation"
+     "Bamby beatboxing",
+     "Bamby dish names"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比和河玟推薦醃蛋拌飯",
+    "summary": "比B-box時，唸著唸著變成泡菜鍋、大醬湯、雞蛋捲，被吐槽這算B-box嗎",
     "keywords": [
-     "醃蛋",
-     "拌飯",
-     "推薦"
+     "B-box",
+     "菜名"
     ],
     "queries": [
-     "斑比 醃蛋 拌飯",
-     "諾亞 推薦"
+     "斑比 B-box",
+     "斑比 菜名"
+    ]
+   }
+  },
+  {
+   "start": 794,
+   "ko": "노아가 간장게장 이름이 생각나지 않아 절인 게라고 부르자 밤비가 그럼 간장계란밥은 절인 계란 비빔밥이냐고 놀린다",
+   "ja": {
+    "summary": "ノアがカンジャンケジャンの名前が出てこず「漬けたカニ」と呼ぶと、バンビが「漬け卵ビビンバ」みたいだとからかう",
+    "keywords": [
+     "カンジャンケジャン",
+     "度忘れ"
+    ],
+    "queries": [
+     "ノア カンジャンケジャン",
+     "ノア 度忘れ"
+    ]
+   },
+   "en": {
+    "summary": "Blanking on the name for soy-marinated crab, Noah calls it “pickled crab.” Like pickled egg bibimbap? teases Bamby",
+    "keywords": [
+     "soy-marinated crab",
+     "word slip"
+    ],
+    "queries": [
+     "Noah soy-marinated crab",
+     "Noah word slip"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞想不起醬油蟹的名字，說成「醃螃蟹」，斑比調侃說那不就像「醃雞蛋拌飯」",
+    "keywords": [
+     "醬油蟹",
+     "詞窮"
+    ],
+    "queries": [
+     "諾亞 醬油蟹",
+     "諾亞 詞窮"
     ]
    }
   },
@@ -286,45 +391,76 @@
    }
   },
   {
-   "start": 1256,
-   "ko": "노아·밤비·하민이 연 5% 금리의 6개월 만기 문제를 푼다",
+   "start": 1157,
+   "ko": "금융 모의고사를 푸는 밤비가 일주일에 이자 3만 원을 달라는 친구를 보고 잘못은 손절하지 않은 죄라며 당당히 답을 고른다",
    "ja": {
-    "summary": "ノア、バンビ、ハミンが年利5%で6か月満期の積立問題に取り組む",
+    "summary": "金融模試を解くバンビが、1週間で利子3万ウォンを求める友人を見て、罪は「縁を切らなかった罪」だと堂々と答えを選ぶ",
     "keywords": [
-     "金利",
-     "5パーセント",
-     "6か月",
-     "金融テスト"
+     "金融模試",
+     "縁を切る"
     ],
     "queries": [
-     "バンビ 金利 6か月",
-     "ハミン 金利 5パーセント"
+     "バンビ 金融模試",
+     "バンビ 縁を切る"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin tackle a problem about a 6-month installment savings plan with 5% annual interest",
+    "summary": "On the finance mock exam, a friend demands 30,000 won interest for one week. The crime, Bamby answers confidently, is failing to cut that friend off",
     "keywords": [
-     "interest rate",
-     "5 percent",
-     "6 months",
-     "finance test"
+     "mock exam",
+     "cutting off"
     ],
     "queries": [
-     "Bamby 6 months interest",
-     "Hamin 5 percent"
+     "Bamby mock exam",
+     "Bamby cutting off"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比和河玟解一道年利率5%、6個月到期的定存題目",
+    "summary": "斑比寫金融模擬考，看到朋友一週要收三萬韓元利息，自信地選答案「罪在沒有絕交」",
     "keywords": [
-     "利率",
-     "5%",
-     "6個月",
-     "金融測驗"
+     "金融模擬考",
+     "絕交"
     ],
     "queries": [
-     "斑比 利率 6個月",
-     "河玟 5% 利率"
+     "斑比 金融模擬考",
+     "斑比 絕交"
+    ]
+   }
+  },
+  {
+   "start": 1256,
+   "ko": "적금 이자 계산 문제를 만난 밤비가 숫자가 많으면 정신이 몽롱해진다고 하자 노아가 잠이 안 올 때 숫자를 보면 되겠다고 한다",
+   "ja": {
+    "summary": "積立利息の計算問題に当たったバンビが、数字が多いと頭がもうろうとすると言い、ノアが眠れない時に数字を見ればいいと言う",
+    "keywords": [
+     "金融模試",
+     "数字が苦手"
+    ],
+    "queries": [
+     "バンビ 金融模試",
+     "バンビ 数字が苦手"
+    ]
+   },
+   "en": {
+    "summary": "Faced with a savings interest problem, Bamby says lots of numbers make him woozy. Then look at numbers when you can’t sleep, suggests Noah",
+    "keywords": [
+     "mock exam",
+     "bad with numbers"
+    ],
+    "queries": [
+     "Bamby mock exam",
+     "Bamby bad with numbers"
+    ]
+   },
+   "tw": {
+    "summary": "遇到定存利息計算題，斑比說數字一多就會恍神，諾亞說那失眠時看數字就好了",
+    "keywords": [
+     "金融模擬考",
+     "數字恐懼"
+    ],
+    "queries": [
+     "斑比 金融模擬考",
+     "斑比 數字恐懼"
     ]
    }
   },
@@ -373,98 +509,83 @@
   },
   {
    "start": 1685,
-   "ko": "노아·밤비·하민이 매달 30만 원씩 6개월을 넣는 조건을 다시 확인한다",
+   "ko": "매달 30만 원씩 6개월 적금의 이자를 계산하던 노아가 매달 이자가 2만 6천 원씩 붙는다고 착각해 190만 원이 넘는다는 오답을 자신 있게 고른다",
    "ja": {
-    "summary": "ノアが毎月30万ウォンずつ6か月預ける条件を再び確認する",
+    "summary": "毎月30万ウォン、6か月の積立利息を計算するノアが、毎月2万6千ウォンの利子がつくと勘違いし、190万ウォン超という誤答を自信満々に選ぶ",
     "keywords": [
-     "積立",
-     "30万ウォン",
-     "6か月",
-     "金融テスト"
+     "金融模試",
+     "計算違い"
     ],
     "queries": [
-     "ノア 積立 30万ウォン",
-     "バンビ 積立 6か月"
+     "ノア 金融模試",
+     "ノア 計算違い"
     ]
    },
    "en": {
-    "summary": "Noah rechecks the condition of depositing 300,000 won every month for six months",
+    "summary": "Calculating six months of savings, Noah assumes 26,000 won of interest every month and confidently lands on a wrong answer past 1.9 million",
     "keywords": [
-     "savings",
-     "300000 won",
-     "6 months",
-     "finance test"
+     "mock exam",
+     "miscalculation"
     ],
     "queries": [
-     "Noah 300000 won savings",
-     "Bamby 6 months"
+     "Noah mock exam",
+     "Noah miscalculation"
     ]
    },
    "tw": {
-    "summary": "諾亞重新確認每月存30萬韓元、存6個月的條件",
+    "summary": "諾亞計算每月30萬存六個月的利息，誤以為每月都有2萬6千利息，自信選了超過190萬的錯誤答案",
     "keywords": [
-     "定存",
-     "30萬韓元",
-     "6個月",
-     "金融測驗"
+     "金融模擬考",
+     "算錯"
     ],
     "queries": [
-     "諾亞 定存 30萬韓元",
-     "斑比 6個月"
+     "諾亞 金融模擬考",
+     "諾亞 算錯"
     ]
    }
   },
   {
    "start": 1888,
-   "ko": "노아·밤비·하민이 동현이가 17살에 서울에서 카드를 만들 수 있을지 따진다",
+   "ko": "17살이 되면 후불 교통카드를 만들 수 있다는 문제에 노아가 그럼 16살은 아니라는 거냐며 문장을 붙잡고 헤매다 느낌으로 찍는다",
    "ja": {
-    "summary": "ノアたちが金融クイズで、ドンヒョンという登場人物は17歳になればソウルでカードを作れるのか考える",
+    "summary": "17歳になれば後払い交通カードを作れるという問題で、ノアが16歳ではだめなのかと文にこだわって迷い、勘で答える",
     "keywords": [
-     "17歳",
-     "カード",
-     "ソウル",
-     "金融テスト",
-     "ドンヒョン 17歳 金融クイズ"
+     "金融模試",
+     "勘"
     ],
     "queries": [
-     "ノア 17歳 カード",
-     "ハミン 17歳 ソウル"
+     "ノア 金融模試",
+     "ノア 勘"
     ]
    },
    "en": {
-    "summary": "In a finance quiz, Noah, Bamby and Hamin debate whether a character named Donghyun can get a card in Seoul at age 17",
+    "summary": "At 17 you can get a postpaid transit card, true or false? Noah wrestles with the wording, wondering about age 16, then goes by feel",
     "keywords": [
-     "age 17",
-     "card",
-     "Seoul",
-     "finance test",
-     "Donghyun age 17 finance quiz"
+     "mock exam",
+     "guessing"
     ],
     "queries": [
-     "Noah 17 card",
-     "Hamin Seoul card"
+     "Noah mock exam",
+     "Noah guessing"
     ]
    },
    "tw": {
-    "summary": "在金融測驗中，諾亞、斑比和河玟討論題目中的東賢是否滿17歲就能在首爾辦卡",
+    "summary": "題目說滿17歲可辦後付交通卡，諾亞糾結那16歲就不行嗎，最後憑感覺作答",
     "keywords": [
-     "17歲",
-     "卡片",
-     "首爾",
-     "金融測驗",
-     "東賢 17歲 金融考題"
+     "金融模擬考",
+     "憑感覺"
     ],
     "queries": [
-     "諾亞 17歲 辦卡",
-     "河玟 首爾 卡片"
+     "諾亞 金融模擬考",
+     "諾亞 憑感覺"
     ]
    }
   },
   {
    "start": 1974,
-   "ko": "하민이 건물주라는 별명을 얻는다",
+   "ko": "금융 모의고사 결과에서 건물주가 못 된 노아에 이어 하민이 자기가 건물주가 되겠다며 문제를 다 봤다는 이점을 안고 마지막으로 도전한다",
    "ja": {
-    "summary": "ハミンが「ビルのオーナー」というあだ名をもらう",
+    "summary": "金融模試でビルオーナー判定を逃したノアに続き、ハミンが全問題を見た利点を生かして自分がなると最後に挑む",
     "keywords": [
      "ビルオーナー",
      "不動産",
@@ -477,7 +598,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin earns the nickname “The Landlord”",
+    "summary": "Noah’s exam result falls short of “building owner.” Hamin, having seen all the questions, vows to earn the title himself",
     "keywords": [
      "building owner",
      "landlord",
@@ -490,7 +611,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟得到「包租公」這個綽號",
+    "summary": "諾亞的金融模擬考沒拿到「包租公」稱號，看過所有題目的河玟占了優勢，說要由他來當包租公",
     "keywords": [
      "包租公",
      "房東",
@@ -505,44 +626,38 @@
   },
   {
    "start": 2112,
-   "ko": "노아·밤비·하민이 매달 30만 원씩 넣는 문제에서 추가로 더한 금액을 짚는다",
+   "ko": "하민이 문제에 적힌 이자를 짚어 주자 노아가 자기는 매달 이자가 2만 6천 원인 줄 알았다며 계산 실수를 깨닫고 허탈해한다",
    "ja": {
-    "summary": "ハミンが毎月30万ウォンずつ預ける問題で、余計に足した金額を指摘する",
+    "summary": "ハミンが問題にある利子を指摘すると、ノアは毎月2万6千ウォンの利子だと思っていたと計算ミスに気づき脱力する",
     "keywords": [
-     "積立",
-     "採点",
-     "元金",
-     "金融テスト"
+     "金融模試",
+     "計算ミス"
     ],
     "queries": [
-     "ハミン 積立 採点",
-     "ノア 元金"
+     "ハミン 金融模試",
+     "ハミン 計算ミス"
     ]
    },
    "en": {
-    "summary": "Hamin points out the extra amount Noah added in the 300,000-won-per-month savings problem",
+    "summary": "Hamin points out the interest printed in the question, and Noah realizes, deflated, that he’d taken 26,000 won as a monthly figure",
     "keywords": [
-     "savings",
-     "grading",
-     "principal",
-     "finance test"
+     "mock exam",
+     "math mistake"
     ],
     "queries": [
-     "Hamin savings grading",
-     "Noah extra amount"
+     "Hamin mock exam",
+     "Hamin math mistake"
     ]
    },
    "tw": {
-    "summary": "河玟指出諾亞在每月存30萬韓元的題目裡多加了金額",
+    "summary": "河玟點出題目中的利息，諾亞才發現自己以為每個月都有2萬6千利息，懊惱不已",
     "keywords": [
-     "定存",
-     "批改",
-     "本金",
-     "金融測驗"
+     "金融模擬考",
+     "計算失誤"
     ],
     "queries": [
-     "河玟 定存 批改",
-     "諾亞 本金"
+     "河玟 金融模擬考",
+     "河玟 計算失誤"
     ]
    }
   },
@@ -713,79 +828,76 @@
    }
   },
   {
-   "start": 2850,
-   "ko": "예준이 문제를 풀던 동생들 사이에서 피해를 보지 않는 멤버로 거론된다",
+   "start": 2835,
+   "ko": "예준에게 스모크를 가르쳐 주면 자기도 복습이 된다는 노아가 예준이를 이용하는 거라고 하자 하민은 예준도 배우니 이용은 아니라고 따진다",
    "ja": {
-    "summary": "ノアに教わることになったイェジュンが、損はしていないメンバーとして挙げられる",
+    "summary": "イェジュンに「Smoke」を教えれば自分も復習になると言うノアが、利用しているのだと話すと、ハミンは兄さんも学べるのだから利用ではないとつっこむ",
     "keywords": [
-     "損",
-     "正解"
+     "「Smoke」",
+     "復習"
     ],
     "queries": [
-     "ハミン イェジュン 損",
-     "ノア イェジュン"
+     "ノア 「Smoke」",
+     "ノア 復習"
     ]
    },
    "en": {
-    "summary": "Yejun is mentioned as a member who doesn’t lose out when Noah teaches him",
+    "summary": "Teaching Yejun “Smoke” lets Noah review it too. I’m using him, he says. But Yejun learns something, so that isn’t using him, objects Hamin",
     "keywords": [
-     "loss",
-     "benefit"
+     "Smoke",
+     "review"
     ],
     "queries": [
-     "Hamin Yejun benefit",
-     "Noah Yejun"
+     "Noah Smoke",
+     "Noah review"
     ]
    },
    "tw": {
-    "summary": "藝俊被提起在讓諾亞教導的過程中並沒有吃虧",
+    "summary": "諾亞說教藝俊跳〈Smoke〉自己也能複習，算是利用他，河玟反駁藝俊也有學到，不算利用",
     "keywords": [
-     "吃虧",
-     "好處"
+     "〈Smoke〉",
+     "複習"
     ],
     "queries": [
-     "河玟 藝俊 吃虧",
-     "諾亞 藝俊"
+     "諾亞 〈Smoke〉",
+     "諾亞 複習"
     ]
    }
   },
   {
-   "start": 3075,
-   "ko": "밤비가 자기 팀 노래를 모르냐는 놀림을 받는다",
+   "start": 3029,
+   "ko": "기다릴게가 가사에 몇 번 나오는지 맞히는 문제에서 밤비가 예준의 첫 소절을 빼먹고 틀려 우리 노래를 모르냐며 벌칙을 받는다",
    "ja": {
-    "summary": "バンビが自分たちのグループの歌を知らないのかとからかわれる",
+    "summary": "「Wait for you」の歌詞に曲名が何回出るかという問題で、バンビがイェジュンの歌い出しを数え忘れて間違え、自分たちの曲を知らないのかと罰を受ける",
     "keywords": [
-     "歌詞",
-     "バース",
-     "クイズ"
+     "グループクイズ",
+     "罰ゲーム"
     ],
     "queries": [
-     "バンビ 歌詞 クイズ",
-     "ハミン バンビ 歌"
+     "バンビ グループクイズ",
+     "バンビ 罰ゲーム"
     ]
    },
    "en": {
-    "summary": "Bamby gets teased for not knowing his own group’s song lyrics",
+    "summary": "How many times does “Wait for you” say its title line? Bamby forgets Yejun’s opening and misses, and pays a penalty for not knowing their own song",
     "keywords": [
-     "lyrics",
-     "verse",
-     "quiz"
+     "group quiz",
+     "penalty"
     ],
     "queries": [
-     "Bamby lyrics quiz",
-     "Hamin teases Bamby"
+     "Bamby group quiz",
+     "Bamby penalty"
     ]
    },
    "tw": {
-    "summary": "斑比被調侃是不是不知道自己團體的歌",
+    "summary": "猜〈Wait for you〉歌詞裡歌名唱了幾次，斑比漏算藝俊的開頭而答錯，被念不懂自己的歌並受罰",
     "keywords": [
-     "歌詞",
-     "主歌",
-     "猜題"
+     "團體測驗",
+     "懲罰"
     ],
     "queries": [
-     "斑比 歌詞 猜題",
-     "河玟 調侃 斑比"
+     "斑比 團體測驗",
+     "斑比 懲罰"
     ]
    }
   },
@@ -830,40 +942,76 @@
    }
   },
   {
-   "start": 3304,
-   "ko": "밤비와 은호가 둘의 순서를 바꿔 적은 답 때문에 누가 먼저였는지 따진다",
+   "start": 3219,
+   "ko": "MBTI 문제에서 감정이 풍부한 은호가 T일 리 없다고 하던 밤비가 사실은 T인데 천재성으로 F를 만들어 낸 거라는 가설을 세운다",
    "ja": {
-    "summary": "バンビとウノの順番を逆に書いた答えのせいで、どちらが先だったか問いただされる",
+    "summary": "MBTI問題で、感情豊かなウノがTのはずがないという話から、バンビが実はTなのに天才性でFを作り出しているのだという仮説を立てる",
     "keywords": [
-     "合流",
-     "順番",
-     "クイズ"
+     "MBTI",
+     "ウノ"
     ],
     "queries": [
-     "バンビ ウノ 順番",
-     "バンビ 合流 クイズ"
+     "バンビ MBTI",
+     "バンビ ウノ"
     ]
    },
    "en": {
-    "summary": "Because Bamby and Eunho’s order was swapped in the answer, they double-check who joined first",
+    "summary": "How could emotional Eunho be a T? Bamby’s theory is that he truly is one, and his genius manufactures the F",
     "keywords": [
-     "joining order",
-     "quiz"
+     "MBTI",
+     "Eunho"
     ],
     "queries": [
-     "Bamby Eunho order",
-     "Bamby joining quiz"
+     "Bamby MBTI",
+     "Bamby Eunho"
     ]
    },
    "tw": {
-    "summary": "因為答案裡把斑比和銀虎的順序寫反了，大家爭論誰先加入",
+    "summary": "MBTI題目中，大家說感性的銀虎不可能是T，斑比提出假說：他其實是T，用天才能力造出了F",
     "keywords": [
-     "加入順序",
-     "猜題"
+     "MBTI",
+     "銀虎"
     ],
     "queries": [
-     "斑比 銀虎 順序",
-     "斑比 加入 猜題"
+     "斑比 MBTI",
+     "斑比 銀虎"
+    ]
+   }
+  },
+  {
+   "start": 3304,
+   "ko": "멤버 공개 순서 문제에서 혼자 다른 답을 고른 밤비가 벌칙으로 물구나무 푸시업을 하지만 나중에 밤비의 답이 정답으로 밝혀진다",
+   "ja": {
+    "summary": "メンバー公開順の問題で1人だけ違う答えを選んだバンビが罰として逆立ち腕立てをするが、後でバンビの答えが正解だったと判明する",
+    "keywords": [
+     "グループクイズ",
+     "罰ゲーム"
+    ],
+    "queries": [
+     "バンビ グループクイズ",
+     "バンビ 罰ゲーム"
+    ]
+   },
+   "en": {
+    "summary": "On the member reveal order, Bamby alone picks a different answer and does a handstand push-up penalty. Later it turns out he was right all along",
+    "keywords": [
+     "group quiz",
+     "penalty"
+    ],
+    "queries": [
+     "Bamby group quiz",
+     "Bamby penalty"
+    ]
+   },
+   "tw": {
+    "summary": "在成員公開順序題中，只有斑比選了不同答案而被罰倒立伏地挺身，後來卻發現他的答案才是對的",
+    "keywords": [
+     "團體測驗",
+     "懲罰"
+    ],
+    "queries": [
+     "斑比 團體測驗",
+     "斑比 懲罰"
     ]
    }
   },
@@ -951,42 +1099,39 @@
    }
   },
   {
-   "start": 3851,
-   "ko": "과거 발언의 주인공을 맞히는 문제에서 은호가 한 말이라는 답이 나온다",
+   "start": 3837,
+   "ko": "매운 음식을 좋아한다고 주장하지만 사실은 덜 매운 까르보불닭만 먹는다는 해설에 밤비가 회사에 그것밖에 없어서 그랬다고 반박한다",
    "ja": {
-    "summary": "過去の発言の主を当てる問題で、ウノが言った言葉だという答えが出る",
+    "summary": "辛い物好きを自称するが実は辛さ控えめのカルボプルダックしか食べないという解説に、バンビが会社にそれしかなかったからだと反論する",
     "keywords": [
-     "ワールドカップ",
-     "発言",
-     "クイズ"
+     "カルボプルダック",
+     "辛い物"
     ],
     "queries": [
-     "ウノ ワールドカップ 発言",
-     "ハミン ウノ クイズ"
+     "バンビ カルボプルダック",
+     "バンビ 辛い物"
     ]
    },
    "en": {
-    "summary": "In a quiz guessing who said a past quote, Eunho turns out to be the answer",
+    "summary": "The answer key claims Bamby says he loves spicy food but only ever eats mild Carbo Buldak. That’s all the office had! he protests",
     "keywords": [
-     "World Cup",
-     "quote",
-     "quiz"
+     "Carbo Buldak",
+     "spicy food"
     ],
     "queries": [
-     "Eunho quote quiz",
-     "Hamin Eunho World Cup"
+     "Bamby Carbo Buldak",
+     "Bamby spicy food"
     ]
    },
    "tw": {
-    "summary": "在猜過去發言主角的題目中，答案揭曉是銀虎說的話",
+    "summary": "解說寫斑比自稱愛吃辣，其實只吃不太辣的奶油辣雞麵，他反駁說是因為公司只有那個",
     "keywords": [
-     "世界盃",
-     "發言",
-     "猜題"
+     "奶油辣雞麵",
+     "吃辣"
     ],
     "queries": [
-     "銀虎 世界盃 發言",
-     "河玟 銀虎 猜題"
+     "斑比 奶油辣雞麵",
+     "斑比 吃辣"
     ]
    }
   },
@@ -1071,42 +1216,39 @@
    }
   },
   {
-   "start": 4283,
-   "ko": "노아·밤비·하민이 시험 뒤 바닥 청소 당첨을 알린다",
+   "start": 4239,
+   "ko": "멤버 공개 순서는 사실 밤비의 답이 맞았다고 정정되자 밤비가 틀릴 리가 없다며 으스대고 괜히 손목만 아프게 벌칙을 했다고 억울해한다",
    "ja": {
-    "summary": "ノア、バンビ、ハミンがテスト後に床掃除が当たったことを知らせる",
+    "summary": "メンバー公開順は実はバンビが正解だったと訂正され、バンビが自分が間違えるはずがないと得意がり、罰で手首だけ痛めたと悔しがる",
     "keywords": [
-     "床掃除",
-     "当選",
-     "罰ゲーム"
+     "グループクイズ",
+     "答えの訂正"
     ],
     "queries": [
-     "ハミン 床掃除 罰ゲーム",
-     "ノア 床掃除"
+     "バンビ グループクイズ",
+     "バンビ 答えの訂正"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin announce the floor-cleaning penalty after the test",
+    "summary": "A correction comes in. Bamby’s member reveal order was right after all. I’m never wrong, he crows, rueing that he hurt his wrists for nothing",
     "keywords": [
-     "floor cleaning",
-     "penalty",
-     "result"
+     "group quiz",
+     "correction"
     ],
     "queries": [
-     "Hamin floor cleaning",
-     "Noah cleaning penalty"
+     "Bamby group quiz",
+     "Bamby correction"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比和河玟宣布測驗後拖地板的懲罰人選",
+    "summary": "更正後發現成員公開順序是斑比答對，他得意說自己不可能答錯，只是白白弄痛手腕",
     "keywords": [
-     "擦地板",
-     "中獎",
-     "懲罰"
+     "團體測驗",
+     "更正答案"
     ],
     "queries": [
-     "河玟 擦地板 懲罰",
-     "諾亞 擦地板"
+     "斑比 團體測驗",
+     "斑比 更正答案"
     ]
    }
   },
@@ -1151,42 +1293,76 @@
    }
   },
   {
-   "start": 4577,
-   "ko": "노아·밤비·하민이 불냉면을 먹으러 PC방에 가서 1시간을 끊은 일과 짜파게티를 언급한다",
+   "start": 4553,
+   "ko": "평양냉면을 좋아하는 밤비가 그 PC방에서만 파는 매운 불냉면을 먹으려고 굳이 1시간을 결제하고 먹고만 온다고 한다",
    "ja": {
-    "summary": "バンビが激辛冷麺を食べるためにネットカフェを1時間利用した話をし、ノアはチャパゲティを挙げる",
+    "summary": "平壌冷麺好きのバンビが、あるネットカフェにしかない激辛の冷麺を食べるためだけに、わざわざ1時間分を払って食べて帰ると話す",
     "keywords": [
      "ネットカフェ",
-     "激辛冷麺",
-     "チャパゲティ"
+     "激辛冷麺"
     ],
     "queries": [
-     "ノア ネットカフェ チャパゲティ",
+     "バンビ ネットカフェ",
      "バンビ 激辛冷麺"
     ]
    },
    "en": {
-    "summary": "Bamby recalls paying for an hour at a PC bang just to eat spicy cold noodles, while Noah picks Chapagetti",
+    "summary": "For a fiery naengmyeon sold only at one PC café, Bamby pays for an hour just to eat it and leave",
     "keywords": [
-     "PC bang",
-     "spicy cold noodles",
-     "Chapagetti"
+     "PC café",
+     "spicy naengmyeon"
     ],
     "queries": [
-     "Noah PC bang Chapagetti",
+     "Bamby PC café",
      "Bamby spicy naengmyeon"
     ]
    },
    "tw": {
-    "summary": "斑比說曾為了吃辣冷麵特地去網咖開1小時，諾亞則說會點Chapagetti",
+    "summary": "喜歡冷麵的斑比說，為了吃某家網咖才有的超辣冷麵，會特地付一小時費用，吃完就走",
     "keywords": [
      "網咖",
-     "辣冷麵",
-     "Chapagetti"
+     "辣冷麵"
     ],
     "queries": [
-     "諾亞 網咖 Chapagetti",
+     "斑比 網咖",
      "斑比 辣冷麵"
+    ]
+   }
+  },
+  {
+   "start": 4608,
+   "ko": "노아가 치킨마요가 떠오르지 않아 마요네즈랑 치킨이라고 설명하자 하민이 그게 왜 생각이 안 나냐고 놀라고 마요치킨이라고 한 번 더 헤맨다",
+   "ja": {
+    "summary": "ノアが「チキンマヨ」が出てこず「マヨネーズとチキン」と説明すると、なぜ思い出せないのかと驚かれる",
+    "keywords": [
+     "チキンマヨ",
+     "度忘れ"
+    ],
+    "queries": [
+     "ノア チキンマヨ",
+     "ノア 度忘れ"
+    ]
+   },
+   "en": {
+    "summary": "Noah can’t recall the name “chicken mayo” and describes it as mayonnaise and chicken, baffling the others",
+    "keywords": [
+     "chicken mayo",
+     "word slip"
+    ],
+    "queries": [
+     "Noah chicken mayo",
+     "Noah word slip"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞想不起「雞肉美乃滋飯」，只說得出美乃滋和雞肉，讓大家傻眼怎麼會想不起來",
+    "keywords": [
+     "雞肉美乃滋",
+     "詞窮"
+    ],
+    "queries": [
+     "諾亞 雞肉美乃滋",
+     "諾亞 詞窮"
     ]
    }
   },
@@ -1530,44 +1706,38 @@
   },
   {
    "start": 6050,
-   "ko": "밤비가 원래 랩 출신이라고 받아친다",
+   "ko": "Make It Louder에서 랩을 너무 잘한 밤비에게 하민이 힘을 숨긴 보컬이냐고 묻자 밤비가 원래 랩 출신이라고 시치미를 뗀다",
    "ja": {
-    "summary": "バンビが「もともとラップ出身だ」とノアとハミンに言い返す",
+    "summary": "ラップが上手すぎるバンビにハミンが実力を隠していたのかと聞くと、バンビがもともとラップ出身だととぼける",
     "keywords": [
-     "ラップ",
-     "出身",
-     "ギャップ",
-     "カラオケ"
+     "カラオケ",
+     "ラップ"
     ],
     "queries": [
-     "バンビ ラップ 出身",
-     "ハミン バンビ ラップ"
+     "バンビ カラオケ",
+     "バンビ ラップ"
     ]
    },
    "en": {
-    "summary": "Bamby jokes back that he originally came from a rap background",
+    "summary": "Bamby raps so well that Hamin asks if he’s been hiding his powers. I came from rap originally, Bamby deadpans",
     "keywords": [
-     "rap",
-     "background",
-     "twist",
-     "karaoke"
+     "karaoke",
+     "rap"
     ],
     "queries": [
-     "Bamby rap background",
-     "Hamin surprised Bamby"
+     "Bamby karaoke",
+     "Bamby rap"
     ]
    },
    "tw": {
-    "summary": "斑比回嘴說自己本來就是饒舌出身的",
+    "summary": "斑比饒舌太厲害，河玟問他是不是深藏不露，斑比裝模作樣說自己本來就是饒舌出身",
     "keywords": [
-     "饒舌",
-     "出身",
-     "反轉",
-     "KTV"
+     "KTV",
+     "饒舌"
     ],
     "queries": [
-     "斑比 饒舌 出身",
-     "河玟 斑比 饒舌"
+     "斑比 KTV",
+     "斑比 饒舌"
     ]
    }
   },
@@ -1616,44 +1786,38 @@
   },
   {
    "start": 6290,
-   "ko": "하민이 선곡 목록에서 나얼의 바람기억을 발견한다",
+   "ko": "노래방에 오면 되든 안 되든 꼭 부른다는 나얼의 바람기억에 밤비와 하민이 같이 도전하며 비밀로 해 달라고 부탁한다",
    "ja": {
-    "summary": "ハミンが選曲リストでNaulの「Memory of the Wind」を見つける",
+    "summary": "カラオケに来れば歌えるかどうかは別として必ず歌うというナオルの「風の記憶」に、バンビとハミンが一緒に挑み、内緒にしてほしいと頼む",
     "keywords": [
-     "Memory of the Wind",
-     "ナオル",
-     "高音",
-     "カラオケ"
+     "カラオケ",
+     "高音挑戦"
     ],
     "queries": [
-     "ハミン Memory of the Wind",
-     "バンビ ナオル 高音"
+     "ハミン カラオケ",
+     "ハミン 高音挑戦"
     ]
    },
    "en": {
-    "summary": "Hamin spots Naul’s “Memory of the Wind” in the karaoke song list",
+    "summary": "Karaoke always means attempting Naul’s “Memory of the Wind,” reachable or not. Bamby and Hamin go for it together and ask everyone to keep it secret",
     "keywords": [
-     "Memory of the Wind",
-     "Naul",
-     "high notes",
-     "karaoke"
+     "karaoke",
+     "high notes"
     ],
     "queries": [
-     "Hamin Memory of the Wind",
-     "Bamby Naul high notes"
+     "Hamin karaoke",
+     "Hamin high notes"
     ]
    },
    "tw": {
-    "summary": "河玟在歌單裡發現Naul的《風的記憶》",
+    "summary": "去KTV不管唱不唱得上去都一定要點的Naul〈風的記憶〉，斑比和河玟一起挑戰，還拜託大家保密",
     "keywords": [
-     "風的記憶",
-     "Naul",
-     "高音",
-     "KTV"
+     "KTV",
+     "挑戰高音"
     ],
     "queries": [
-     "河玟 風的記憶",
-     "斑比 Naul 高音"
+     "河玟 KTV",
+     "河玟 挑戰高音"
     ]
    }
   },
@@ -1871,44 +2035,38 @@
   },
   {
    "start": 7272,
-   "ko": "노아·밤비·하민이 응급실도 키를 높여 부르자고 제안한다",
+   "ko": "이러다 응급실 가겠다며 마지막 곡으로 응급실을 고른 셋이 키를 3개나 올려 달라고 자존심을 부리다가 부르자마자 낮춰 달라고 한다",
    "ja": {
-    "summary": "ノア、バンビ、ハミンが「Emergency Room」もキーを上げて歌おうと提案する",
+    "summary": "このままでは救急室行きだと最後に「救急室」を選んだ3人が、意地でキーを3つ上げてほしいと頼むが、歌い出してすぐ下げてもらう",
     "keywords": [
-     "Emergency Room",
-     "キー上げ",
-     "高音",
-     "カラオケ"
+     "カラオケ",
+     "キーを上げる"
     ],
     "queries": [
-     "バンビ Emergency Room キー",
-     "ノア 高音 カラオケ"
+     "バンビ カラオケ",
+     "バンビ キーを上げる"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin suggest raising the key to sing “Emergency Room” as well",
+    "summary": "Joking they’ll end up in one, the three close with “Emergency Room.” Pride has them ask for three keys higher, and right away they beg to go lower",
     "keywords": [
-     "Emergency Room",
-     "raise key",
-     "high notes",
-     "karaoke"
+     "karaoke",
+     "raising the key"
     ],
     "queries": [
-     "Bamby Emergency Room key",
-     "Noah raise key"
+     "Bamby karaoke",
+     "Bamby raising the key"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比和河玟提議《急診室》也升key來唱",
+    "summary": "三人說再唱下去要進急診室了，便選〈急診室〉當最後一首，逞強要求升三個key，一開唱就求降key",
     "keywords": [
-     "急診室",
-     "升key",
-     "高音",
-     "KTV"
+     "KTV",
+     "升key"
     ],
     "queries": [
-     "斑比 急診室 升key",
-     "諾亞 KTV 高音"
+     "斑比 KTV",
+     "斑比 升key"
     ]
    }
   },

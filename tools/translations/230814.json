@@ -3,42 +3,113 @@
  "date": "2023-08-14",
  "episodes": [
   {
-   "start": 82,
-   "ko": "하민이 특유의 포즈가 노라인의 오프닝에 등장한다",
+   "start": 74,
+   "ko": "시골 별장에서 첫 눕방을 시작한 노아가 옆으로 누워 하민의 콘셉트 사진 포즈를 따라 하고 은호는 사회생활이 이렇게 힘들다며 같이 눕는다",
    "ja": {
-    "summary": "ノアとウノ、ハミンの独特なポーズがノラインのオープニングに登場",
+    "summary": "田舎の別荘で寝転び配信を始めたノアが横になってハミンのコンセプト写真のポーズをまね、ウノは社会生活は大変だと言いながら一緒に寝転ぶ",
     "keywords": [
-     "ポーズ",
-     "ノライン",
-     "夏休み配信"
+     "寝転び配信",
+     "ポーズのまね"
     ],
     "queries": [
-     "ノア ポーズ ノライン",
-     "ノア ポーズ 夏休み配信"
+     "ノア 寝転び配信",
+     "ノア ポーズのまね"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho open the No line stream with Hamin’s signature pose",
+    "summary": "Opening their first lie-down stream at the country house, Noah mimics Hamin’s concept photo pose, and Eunho joins in, sighing that office life is hard",
     "keywords": [
-     "No line",
-     "pose",
-     "summer vacation special"
+     "lie-down stream",
+     "pose"
     ],
     "queries": [
-     "Noah No line pose",
-     "Noah No line summer vacation special"
+     "Noah lie-down stream",
+     "Noah pose"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎 諾line開場出現河玟的招牌姿勢",
+    "summary": "在鄉下別墅開始躺播的諾亞側躺模仿河玟概念照的姿勢，銀虎邊說社會生活真辛苦邊跟著躺下",
     "keywords": [
-     "諾line",
-     "姿勢",
-     "暑假特輯"
+     "躺播",
+     "模仿姿勢"
     ],
     "queries": [
-     "諾亞 諾line 姿勢",
-     "諾亞 諾line 暑假特輯"
+     "諾亞 躺播",
+     "諾亞 模仿姿勢"
+    ]
+   }
+  },
+  {
+   "start": 136,
+   "ko": "이곳이 노아의 할머니가 지어 준 별장이라는 노아가 셋을 먼저 보낸 게 서운했다고 하고 은호는 할머님께 감사 인사를 한다",
+   "ja": {
+    "summary": "ここは祖母が建ててくれた別荘だと言うノアが、3人を先に行かせたのが寂しかったと話し、ウノはおばあさまにお礼を言う",
+    "keywords": [
+     "おばあさんの別荘",
+     "田舎特集"
+    ],
+    "queries": [
+     "ノア おばあさんの別荘",
+     "ノア 田舎特集"
+    ]
+   },
+   "en": {
+    "summary": "Noah says his grandmother built them this country house and he’s miffed the other three got here first, while Eunho thanks Grandma",
+    "keywords": [
+     "grandma’s house",
+     "countryside special"
+    ],
+    "queries": [
+     "Noah grandma’s house",
+     "Noah countryside special"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說這是奶奶蓋給他們的別墅，讓另外三人先來有點不是滋味，銀虎則向奶奶道謝",
+    "keywords": [
+     "奶奶的別墅",
+     "鄉下特輯"
+    ],
+    "queries": [
+     "諾亞 奶奶的別墅",
+     "諾亞 鄉下特輯"
+    ]
+   }
+  },
+  {
+   "start": 228,
+   "ko": "밭일은 예준, 밤비, 하민의 몫이고 노라인은 감독만 한다는 노아의 말에 은호가 예준에게는 죄송하지만 밤비에게는 안 죄송하다고 한다",
+   "ja": {
+    "summary": "畑仕事はイェジュン、バンビ、ハミンの担当でノラインは監督だけだと言うノアに、ウノがイェジュンには申し訳ないがバンビには悪いと思わないと言う",
+    "keywords": [
+     "畑仕事",
+     "監督"
+    ],
+    "queries": [
+     "ノア 畑仕事",
+     "ノア 監督"
+    ]
+   },
+   "en": {
+    "summary": "Farm work is for Yejun, Bamby, and Hamin, says Noah, as the No line only supervises. Eunho apologizes to Yejun, and pointedly not to Bamby",
+    "keywords": [
+     "farm work",
+     "supervisors"
+    ],
+    "queries": [
+     "Noah farm work",
+     "Noah supervisors"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說農活是藝俊、斑比、河玟的工作，諾line只當監工，銀虎說對藝俊抱歉，但對斑比不抱歉",
+    "keywords": [
+     "農活",
+     "監工"
+    ],
+    "queries": [
+     "諾亞 農活",
+     "諾亞 監工"
     ]
    }
   },
@@ -83,166 +154,224 @@
    }
   },
   {
-   "start": 489,
-   "ko": "노아와 은호가 땅으로 다니는 동안 쉬는 줄 알았다고 한다",
+   "start": 384,
+   "ko": "졸고 있는 강아지를 본 은호가 저기 밤비 형이 있다며 부르자 노아는 말 걸지 말라고 한다며 강아지 대사를 대신 읊어 준다",
    "ja": {
-    "summary": "ノアとウノ、地上を移動している間は休んでいると思ったと言う",
+    "summary": "うとうとする子犬を見たウノがあそこにバンビ兄さんがいると呼ぶと、ノアは話しかけるなと言っていると子犬のせりふを代弁する",
     "keywords": [
-     "地上を移動",
-     "休んでいる",
-     "夏休み配信"
+     "子犬",
+     "バンビいじり"
     ],
     "queries": [
-     "ノア 地上を移動 休んでいる",
-     "ノア 地上を移動 夏休み配信"
+     "ウノ 子犬",
+     "ウノ バンビいじり"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho say they thought they were resting while traveling on land",
+    "summary": "Eunho spots the dozing puppy and greets it as Bamby. “He says don’t talk to him,” relays Noah",
     "keywords": [
-     "resting",
-     "traveling on land",
-     "summer vacation special"
+     "puppy",
+     "teasing Bamby"
     ],
     "queries": [
-     "Noah resting traveling on land",
-     "Noah resting summer vacation special"
+     "Eunho puppy",
+     "Eunho teasing Bamby"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎說原以為在陸地移動時是在休息",
+    "summary": "銀虎看到打瞌睡的小狗，喊說斑比哥在那裡，諾亞幫小狗配音說「他叫你別跟他說話」",
     "keywords": [
-     "陸地移動",
-     "休息",
-     "暑假特輯"
+     "小狗",
+     "捉弄斑比"
     ],
     "queries": [
-     "諾亞 陸地移動 休息",
-     "諾亞 陸地移動 暑假特輯"
+     "銀虎 小狗",
+     "銀虎 捉弄斑比"
     ]
    }
   },
   {
-   "start": 591,
-   "ko": "노아와 은호가 100만 뷰를 넘은 뒤 갑자기 달라진 숫자를 언급한다",
+   "start": 475,
+   "ko": "노아가 알파카 파카를 타면 마법 기운으로 하늘을 날아 예준의 집에 간다고 하자 은호는 지금까지 땅으로 다니는 줄 알았다며 놀란다",
    "ja": {
-    "summary": "ノアとウノ、100万再生を超えて急に数字が変わったことに触れる",
+    "summary": "ノアが、アルパカのパカに乗れば魔法の力で空を飛んでイェジュンの家に行くのだと言い、ウノは今まで地面を走ると思っていたと驚く",
     "keywords": [
-     "100万再生",
-     "数字が変わった",
-     "夏休み配信"
+     "アルパカ",
+     "空を飛ぶ"
     ],
     "queries": [
-     "ノア 100万再生 数字が変わった",
-     "ノア 100万再生 夏休み配信"
+     "ノア アルパカ",
+     "ノア 空を飛ぶ"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho mention the sudden change in numbers after surpassing one million views",
+    "summary": "Riding his alpaca, Noah flies to Yejun’s house by magic, he explains. Eunho had always assumed they went by land",
     "keywords": [
-     "change in numbers",
-     "one million views",
-     "summer vacation special"
+     "alpaca",
+     "flying"
     ],
     "queries": [
-     "Noah change in numbers one million views",
-     "Noah change in numbers summer vacation special"
+     "Noah alpaca",
+     "Noah flying"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎提起突破百萬觀看後突然改變的數字",
+    "summary": "諾亞說騎上羊駝Paca就能靠魔法飛上天去藝俊家，銀虎驚訝說一直以為是走地面",
     "keywords": [
-     "百萬觀看",
-     "改變的數字",
-     "暑假特輯"
+     "羊駝",
+     "飛上天"
     ],
     "queries": [
-     "諾亞 百萬觀看 改變的數字",
-     "諾亞 百萬觀看 暑假特輯"
+     "諾亞 羊駝",
+     "諾亞 飛上天"
     ]
    }
   },
   {
-   "start": 831,
-   "ko": "노아와 은호가 밤비 앉아와 일어나를 번갈아 외친다",
+   "start": 579,
+   "ko": "베텔기우스가 100만 뷰를 넘기고 댓글이 갑자기 6천 개로 늘자 방송에서 댓글을 본다고 말한 덕분인 걸 깨달은 노아가 전부 읽었다고 한다",
    "ja": {
-    "summary": "ノアとウノ、バンビにおすわりと立ってを交互に叫ぶ",
+    "summary": "「ベテルギウス」が100万回を超えコメントも急に6千件に増え、配信で読んでいると言ったおかげだと気づいたノアが全部読んだと話す",
     "keywords": [
-     "おすわり",
-     "立って",
-     "夏休み配信"
+     "「ベテルギウス」",
+     "100万回"
     ],
     "queries": [
-     "ノア おすわり 立って",
-     "ノア おすわり 夏休み配信"
+     "ノア 「ベテルギウス」",
+     "ノア 100万回"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho alternately shout sit and stand at Bamby",
+    "summary": "“Betelgeuse” passed a million views and comments jumped to 6,000 right after Noah said he reads them. He’s read every one",
     "keywords": [
-     "sit",
-     "stand",
-     "summer vacation special"
+     "Betelgeuse",
+     "one million views"
     ],
     "queries": [
-     "Noah sit stand",
-     "Noah sit summer vacation special"
+     "Noah Betelgeuse",
+     "Noah one million views"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎交替喊斑比坐下起立",
+    "summary": "〈Betelgeuse〉破百萬觀看，留言也暴增到六千則，諾亞發現是因為自己說過會看留言，並說全部都讀完了",
     "keywords": [
-     "坐下",
-     "起立",
-     "暑假特輯"
+     "〈Betelgeuse〉",
+     "破百萬"
     ],
     "queries": [
-     "諾亞 坐下 起立",
-     "諾亞 坐下 暑假特輯"
+     "諾亞 〈Betelgeuse〉",
+     "諾亞 破百萬"
     ]
    }
   },
   {
-   "start": 931,
-   "ko": "노아와 은호가 즉석에서 영어처럼 들리는 이름을 지어 준다",
+   "start": 649,
+   "ko": "은호가 영어를 잘하는 이유는 늑대라 혀가 길어서라는 노아가 예준은 돌고래라 입이 길고 하민은 야옹밖에 못 한다고 분석한다",
    "ja": {
-    "summary": "ノアとウノ、即興で英語風の名前を作る",
+    "summary": "ウノが英語が得意なのは狼で舌が長いからだと言うノアが、イェジュンはイルカで口が長く、ハミンはニャーしか言えないと分析する",
     "keywords": [
-     "英語風",
-     "名前を作る",
-     "夏休み配信",
-     "即興命名",
-     "英語風のあだ名"
+     "英語",
+     "動物分析"
     ],
     "queries": [
-     "ノア 英語風 名前を作る",
-     "ノア 英語風 夏休み配信"
+     "ノア 英語",
+     "ノア 動物分析"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho invent an English-sounding name on the spot",
+    "summary": "Eunho’s English is good because wolves have long tongues, theorizes Noah. Dolphin Yejun’s snout gets in the way, and Hamin can only meow",
     "keywords": [
-     "English-sounding",
-     "summer vacation special",
-     "impromptu naming",
-     "English-style nickname"
+     "English",
+     "animal theory"
     ],
     "queries": [
-     "Noah English-sounding summer vacation special",
-     "Noah English-sounding impromptu naming"
+     "Noah English",
+     "Noah animal theory"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎即興取聽起來像英文的名字",
+    "summary": "諾亞分析銀虎英文好是因為狼舌頭長，藝俊是海豚嘴太長，河玟則只會喵喵叫",
     "keywords": [
      "英文",
-     "暑假特輯",
-     "即興命名",
-     "英文風暱稱"
+     "動物分析"
     ],
     "queries": [
-     "諾亞 英文 暑假特輯",
-     "諾亞 英文 即興命名"
+     "諾亞 英文",
+     "諾亞 動物分析"
+    ]
+   }
+  },
+  {
+   "start": 815,
+   "ko": "강아지를 밤비라고 부르며 앉아를 외치던 둘이 말을 안 듣고 일어나자 일어나라고 한 거였다며 훈련에 성공한 척한다",
+   "ja": {
+    "summary": "子犬をバンビと呼んでお座りを命じる2人が、言うことを聞かず立ち上がると、立てと言ったのだと訓練に成功したふりをする",
+    "keywords": [
+     "子犬",
+     "しつけ"
+    ],
+    "queries": [
+     "ノア 子犬",
+     "ノア しつけ"
+    ]
+   },
+   "en": {
+    "summary": "Calling the puppy Bamby, they order it to sit, and when it gets up instead, Noah insists that’s what he’d told it to do",
+    "keywords": [
+     "puppy",
+     "dog training"
+    ],
+    "queries": [
+     "Noah puppy",
+     "Noah dog training"
+    ]
+   },
+   "tw": {
+    "summary": "兩人叫小狗「斑比」命令坐下，結果牠反而站起來，諾亞硬說自己本來就是叫牠起來",
+    "keywords": [
+     "小狗",
+     "訓練"
+    ],
+    "queries": [
+     "諾亞 小狗",
+     "諾亞 訓練"
+    ]
+   }
+  },
+  {
+   "start": 903,
+   "ko": "별장이 영어로 뭐냐는 질문에 은호가 별은 스타, 장은 길다며 스타 롱이라고 답하고 둘은 이곳 이름을 스타 롱으로 정해 버린다",
+   "ja": {
+    "summary": "別荘（ピョルジャン）を英語で何と言うかと聞かれ、ウノが星は「スター」、長は「ロング」だとスターロングと答え、ここの名前になる",
+    "keywords": [
+     "スターロング",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ スターロング",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "What’s the English for the country house, “byeoljang”? Byeol is star and jang is long, reasons Eunho, so the place is christened Star Long",
+    "keywords": [
+     "Star Long",
+     "wordplay"
+    ],
+    "queries": [
+     "Eunho Star Long",
+     "Eunho wordplay"
+    ]
+   },
+   "tw": {
+    "summary": "被問別墅（byeoljang）英文怎麼說，銀虎說byeol是star、jang是long，這裡就此命名為「Star Long」",
+    "keywords": [
+     "Star Long",
+     "諧音梗"
+    ],
+    "queries": [
+     "銀虎 Star Long",
+     "銀虎 諧音梗"
     ]
    }
   },
@@ -284,39 +413,39 @@
    }
   },
   {
-   "start": 1099,
-   "ko": "은호가 일어난 뒤 시간을 끌지 않고 바로 잠을 깨고 싶다고 한다",
+   "start": 1079,
+   "ko": "눈을 뜨자마자 버피와 팔 벌려 높이뛰기를 한다는 은호에게 채팅창이 거짓 방송이라고 들썩이자 은호가 중간에 휴대폰도 본다고 털어놓는다",
    "ja": {
-    "summary": "ウノ、起床後時間をかけずすぐに目を覚ましたいと言う",
+    "summary": "起きてすぐバーピーをすると言うウノに、チャットが嘘配信だとざわつき、ウノは途中で携帯も見ると白状する",
     "keywords": [
-     "すぐに",
-     "目を覚ましたい"
+     "日課表",
+     "バーピー"
     ],
     "queries": [
-     "ウノ すぐに 目を覚ましたい",
-     "ウノ すぐに"
+     "ウノ 日課表",
+     "ウノ バーピー"
     ]
    },
    "en": {
-    "summary": "Eunho wants to wake up fully right away after getting up",
+    "summary": "Eunho claims he does burpees the second he wakes up. Chat cries foul, and he concedes there’s some phone time in between",
     "keywords": [
-     "wake up fully",
-     "right away"
+     "daily timetable",
+     "burpees"
     ],
     "queries": [
-     "Eunho wake up fully right away",
-     "Eunho wake up fully"
+     "Eunho daily timetable",
+     "Eunho burpees"
     ]
    },
    "tw": {
-    "summary": "銀虎說起床後不想拖延，要立刻清醒",
+    "summary": "銀虎說一睜眼就做波比跳和開合跳，聊天室直呼假直播，他才承認中間會滑手機",
     "keywords": [
-     "立刻",
-     "清醒"
+     "作息表",
+     "波比跳"
     ],
     "queries": [
-     "銀虎 立刻 清醒",
-     "銀虎 立刻"
+     "銀虎 作息表",
+     "銀虎 波比跳"
     ]
    }
   },
@@ -396,75 +525,75 @@
   },
   {
    "start": 1289,
-   "ko": "은호가 밤비는 실비김치를 못 먹는다고 말한다",
+   "ko": "은호가 매운 걸 못 먹는 밤비에게 실비김치를 권한 이야기를 하자 노아가 이름이 비슷해서 좋아하게 됐냐며 은호를 실비호라고 부른다",
    "ja": {
-    "summary": "ウノ、バンビは激辛シルビキムチを食べられないと言う",
+    "summary": "ウノが辛いものの苦手なバンビに激辛キムチをすすめた話をすると、ノアが名前が似ているから好きなのかと「シルビホ」と呼ぶ",
     "keywords": [
-     "激辛シルビキムチ",
-     "食べられない"
+     "激辛キムチ",
+     "ダジャレ"
     ],
     "queries": [
-     "ウノ 激辛シルビキムチ 食べられない",
-     "ウノ 激辛シルビキムチ"
+     "ウノ 激辛キムチ",
+     "ウノ ダジャレ"
     ]
    },
    "en": {
-    "summary": "Eunho says Bamby cannot eat spicy silbi kimchi",
+    "summary": "Eunho got spice-shy Bamby to try fiery silbi kimchi, and Noah, noting how close it is to “Silver Ho,” renames him Silbi Ho",
     "keywords": [
-     "cannot eat",
-     "spicy silbi kimchi"
+     "silbi kimchi",
+     "wordplay"
     ],
     "queries": [
-     "Eunho cannot eat spicy silbi kimchi",
-     "Eunho cannot eat"
+     "Eunho silbi kimchi",
+     "Eunho wordplay"
     ]
    },
    "tw": {
-    "summary": "銀虎說斑比吃不了超辣Silbi泡菜",
+    "summary": "銀虎說推薦怕辣的斑比吃silbi超辣泡菜，諾亞說是因為名字像Silver Ho才喜歡吧，改叫他Silbi Ho",
     "keywords": [
-     "吃不了",
-     "超辣 Silbi 泡菜"
+     "超辣泡菜",
+     "諧音梗"
     ],
     "queries": [
-     "銀虎 吃不了 超辣 Silbi 泡菜",
-     "銀虎 吃不了"
+     "銀虎 超辣泡菜",
+     "銀虎 諧音梗"
     ]
    }
   },
   {
    "start": 1417,
-   "ko": "예준이 멤버들에게 아주 매운 실비김치를 건넨 사람으로 언급된다",
+   "ko": "예준이 준 실비김치를 먹고 너무 매워서 죽을 뻔했다는 노아와 달리 은호는 그냥 매운 김치인 줄 알고 멀쩡하게 먹었다고 한다",
    "ja": {
-    "summary": "ノアとウノ、イェジュンがメンバーに激辛シルビキムチを渡した人として話題に",
+    "summary": "イェジュンにもらった激辛キムチで死にかけたと言うノアに対し、ウノは普通の辛いキムチだと思って平気で食べたと言う",
     "keywords": [
-     "激辛シルビキムチ",
-     "渡した"
+     "激辛キムチ",
+     "辛さ"
     ],
     "queries": [
-     "ノア 激辛シルビキムチ 渡した",
-     "ノア 激辛シルビキムチ"
+     "ウノ 激辛キムチ",
+     "ウノ 辛さ"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho mention Yejun as the person who gave the members extra-spicy silbi kimchi",
+    "summary": "Silbi kimchi from Yejun nearly finished Noah off, while Eunho took it for ordinary spicy kimchi and ate on, unfazed",
     "keywords": [
-     "gave",
-     "extra-spicy silbi kimchi"
+     "silbi kimchi",
+     "spicy"
     ],
     "queries": [
-     "Noah gave extra-spicy silbi kimchi",
-     "Noah gave"
+     "Eunho silbi kimchi",
+     "Eunho spicy"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎提到是藝俊拿給成員超辣Silbi泡菜",
+    "summary": "諾亞說吃了藝俊給的超辣泡菜差點沒命，銀虎卻以為只是普通辣泡菜，若無其事吃下去",
     "keywords": [
-     "拿給",
-     "超辣 Silbi 泡菜"
+     "超辣泡菜",
+     "辣"
     ],
     "queries": [
-     "諾亞 拿給 超辣 Silbi 泡菜",
-     "諾亞 拿給"
+     "銀虎 超辣泡菜",
+     "銀虎 辣"
     ]
    }
   },
@@ -617,6 +746,43 @@
    }
   },
   {
+   "start": 1675,
+   "ko": "칼국수를 끊기 힘든 은호에게 노아가 닭가슴살 가루와 계란을 반죽해 펴면 피자, 접어서 썰면 칼국수라며 단백질 레시피를 전수한다",
+   "ja": {
+    "summary": "カルグクスをやめられないウノに、ノアが鶏むね肉の粉と卵をこねて広げればピザ、畳んで切ればカルグクスだとタンパク質レシピを伝授する",
+    "keywords": [
+     "プロテインレシピ",
+     "鶏むね肉"
+    ],
+    "queries": [
+     "ノア プロテインレシピ",
+     "ノア 鶏むね肉"
+    ]
+   },
+   "en": {
+    "summary": "For kalguksu-loving Eunho, Noah has a recipe. Knead chicken breast powder with egg, leave it flat for pizza, or fold and slice it into noodles",
+    "keywords": [
+     "protein recipe",
+     "chicken breast"
+    ],
+    "queries": [
+     "Noah protein recipe",
+     "Noah chicken breast"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞傳授戒不掉刀削麵的銀虎高蛋白食譜，雞胸肉粉加蛋揉成麵團，攤平是披薩，折起來切就是刀削麵",
+    "keywords": [
+     "高蛋白食譜",
+     "雞胸肉"
+    ],
+    "queries": [
+     "諾亞 高蛋白食譜",
+     "諾亞 雞胸肉"
+    ]
+   }
+  },
+  {
    "start": 1771,
    "ko": "은호가 설탕 대신 넣을 감미료로 스테비아를 예로 든다",
    "ja": {
@@ -654,76 +820,113 @@
    }
   },
   {
-   "start": 1833,
-   "ko": "은호가 피클을 세 개 정도 얹고 제로 콜라를 곁들인다고 한다",
+   "start": 1799,
+   "ko": "노아가 베이글에 닭가슴살 소시지를 넣고 제로 머스터드와 케첩, 피클 세 개를 얹어 제로 콜라와 먹는 식단을 소개한다",
    "ja": {
-    "summary": "ウノ、ピクルス3個ほどを載せゼロコーラを添えると言う",
+    "summary": "ノアが、ベーグルに鶏むねソーセージを挟み、ゼロカロリーのマスタードとケチャップ、ピクルス3枚をのせてゼロコーラと食べる食事法を紹介する",
     "keywords": [
-     "ピクルス3個",
-     "ゼロコーラ"
+     "ベーグル",
+     "ダイエット食"
     ],
     "queries": [
-     "ウノ ピクルス3個 ゼロコーラ",
-     "ウノ ピクルス3個"
+     "ノア ベーグル",
+     "ノア ダイエット食"
     ]
    },
    "en": {
-    "summary": "Eunho says he adds about three pickles and drinks zero cola",
+    "summary": "Noah shares his diet sandwich, a bagel with chicken sausage, zero-calorie mustard and ketchup, and three pickles, with a zero cola",
     "keywords": [
-     "about three pickles",
-     "zero cola"
+     "bagel",
+     "diet meal"
     ],
     "queries": [
-     "Eunho about three pickles zero cola",
-     "Eunho about three pickles"
+     "Noah bagel",
+     "Noah diet meal"
     ]
    },
    "tw": {
-    "summary": "銀虎說放大約三個醃黃瓜並搭零卡可樂",
+    "summary": "諾亞介紹減脂餐，貝果夾雞胸香腸，淋零卡芥末醬和番茄醬，放三片酸黃瓜，配零卡可樂",
     "keywords": [
-     "大約三個醃黃瓜",
-     "零卡可樂"
+     "貝果",
+     "減脂餐"
     ],
     "queries": [
-     "銀虎 大約三個醃黃瓜 零卡可樂",
-     "銀虎 大約三個醃黃瓜"
+     "諾亞 貝果",
+     "諾亞 減脂餐"
+    ]
+   }
+  },
+  {
+   "start": 1937,
+   "ko": "에스프레소를 원샷한다는 은호에게 노아가 진정한 마초는 원두를 입에 털어 넣고 씹어 먹는다고 하지만 정작 자기는 안 그런다고 한다",
+   "ja": {
+    "summary": "エスプレッソを一気飲みすると言うウノに、ノアが真のマッチョは豆をそのまま噛んで食べると言うが、自分はしないと白状する",
+    "keywords": [
+     "コーヒー豆",
+     "マッチョ"
+    ],
+    "queries": [
+     "ノア コーヒー豆",
+     "ノア マッチョ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho knocks back espresso. A true macho man chews the beans, says Noah, before admitting he doesn’t do that himself",
+    "keywords": [
+     "coffee beans",
+     "macho"
+    ],
+    "queries": [
+     "Noah coffee beans",
+     "Noah macho"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說會一口喝乾濃縮咖啡，諾亞說真正的猛男是直接嚼咖啡豆，但坦承自己不會這樣做",
+    "keywords": [
+     "咖啡豆",
+     "猛男"
+    ],
+    "queries": [
+     "諾亞 咖啡豆",
+     "諾亞 猛男"
     ]
    }
   },
   {
    "start": 2029,
-   "ko": "은호가 밤잠 6시간과 낮잠 2시간을 더하면 하루에 8시간 잔다고 정리한다",
+   "ko": "낮잠까지 여덟 시간을 잔다는 은호의 시간표를 본 노아가 결국 뒹굴뒹굴 논 걸 그럴싸하게 적어 놓은 거 아니냐고 꿰뚫어 본다",
    "ja": {
-    "summary": "ウノ、夜6時間と昼寝2時間で一日8時間睡眠とまとめる",
+    "summary": "昼寝も入れて8時間寝るというウノの日課表を見て、ノアが結局ごろごろ遊んだのをもっともらしく書いただけではと見抜く",
     "keywords": [
-     "夜6時間",
-     "8時間睡眠"
+     "日課表",
+     "昼寝"
     ],
     "queries": [
-     "ウノ 夜6時間 8時間睡眠",
-     "ウノ 夜6時間"
+     "ウノ 日課表",
+     "ウノ 昼寝"
     ]
    },
    "en": {
-    "summary": "Eunho calculates eight hours of sleep from six at night plus a two-hour nap",
+    "summary": "Counting naps, Eunho sleeps eight hours, and Noah sees through the timetable. It’s just lounging around, nicely worded",
     "keywords": [
-     "eight hours of sleep",
-     "six at night"
+     "daily timetable",
+     "nap"
     ],
     "queries": [
-     "Eunho eight hours of sleep six at night",
-     "Eunho eight hours of sleep"
+     "Eunho daily timetable",
+     "Eunho nap"
     ]
    },
    "tw": {
-    "summary": "銀虎總結夜晚六小時加午睡兩小時，每天睡八小時",
+    "summary": "銀虎的作息表加上午睡共睡八小時，諾亞一眼看穿，說根本只是把耍廢寫得很像樣",
     "keywords": [
-     "六小時",
-     "八小時"
+     "作息表",
+     "午睡"
     ],
     "queries": [
-     "銀虎 六小時 八小時",
-     "銀虎 六小時"
+     "銀虎 作息表",
+     "銀虎 午睡"
     ]
    }
   },
@@ -765,6 +968,43 @@
    }
   },
   {
+   "start": 2083,
+   "ko": "시간표에 그려 넣은 갈색 하트가 뭐냐는 질문에 은호가 강아지 똥이라고 했다가 곧 멤버들 색깔 하트라고 정정한다",
+   "ja": {
+    "summary": "日課表に描いた茶色のハートは何かと聞かれ、ウノが犬のフンだと答え、すぐにメンバーカラーのハートだと言い直す",
+    "keywords": [
+     "茶色のハート",
+     "日課表"
+    ],
+    "queries": [
+     "ウノ 茶色のハート",
+     "ウノ 日課表"
+    ]
+   },
+   "en": {
+    "summary": "Asked about the brown heart on his timetable, Eunho says it’s puppy poop, then hastily explains they’re hearts in the members’ colors",
+    "keywords": [
+     "brown heart",
+     "timetable"
+    ],
+    "queries": [
+     "Eunho brown heart",
+     "Eunho timetable"
+    ]
+   },
+   "tw": {
+    "summary": "被問作息表上的棕色愛心是什麼，銀虎說是狗大便，馬上改口說是成員代表色的愛心",
+    "keywords": [
+     "棕色愛心",
+     "作息表"
+    ],
+    "queries": [
+     "銀虎 棕色愛心",
+     "銀虎 作息表"
+    ]
+   }
+  },
+  {
    "start": 2197,
    "ko": "은호가 밤 10시부터 새벽 2시까지 쉬면서 가끔 야식으로 엽떡도 먹는다고 한다",
    "ja": {
@@ -798,6 +1038,43 @@
     "queries": [
      "銀虎 十點到凌晨兩點 Yupdduk辣炒年糕",
      "銀虎 十點到凌晨兩點"
+    ]
+   }
+  },
+  {
+   "start": 2230,
+   "ko": "춤 연습은 언제 하냐는 노아의 질문에 은호가 낮잠과 샤워 시간에 포함돼 있고 꿈에서도 연습한다고 우긴다",
+   "ja": {
+    "summary": "ダンスの練習はいつするのかと聞くノアに、ウノが昼寝とシャワーの時間に含まれていて夢の中でも練習していると言い張る",
+    "keywords": [
+     "ダンス練習",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ ダンス練習",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "When does he practice dancing? It’s included in the nap and the shower, Eunho tells Noah, as he rehearses in his dreams",
+    "keywords": [
+     "dance practice",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho dance practice",
+     "Eunho excuse"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞問什麼時候練舞，銀虎硬說包含在午睡和洗澡時間裡，做夢也在練",
+    "keywords": [
+     "練舞",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 練舞",
+     "銀虎 藉口"
     ]
    }
   },
@@ -1062,76 +1339,76 @@
    }
   },
   {
-   "start": 2769,
-   "ko": "노아가 한쪽 다리를 들고 힙업 운동을 하는 방법도 소개한다",
+   "start": 2753,
+   "ko": "노아가 알파카 파카는 다리가 네 개라 하나씩 들게 해서 힙업 운동을 시키고 단백질을 위해 삶은 달걀도 먹인다고 한다",
    "ja": {
-    "summary": "ノア、片脚を上げるヒップアップの運動方法も紹介",
+    "summary": "ノアが、アルパカのパカは脚が4本なので1本ずつ上げさせてヒップアップ運動をさせ、タンパク質のためにゆで卵も食べさせると話す",
     "keywords": [
-     "ヒップアップ",
-     "運動方法"
+     "アルパカ",
+     "ヒップアップ"
     ],
     "queries": [
-     "ノア ヒップアップ 運動方法",
+     "ノア アルパカ",
      "ノア ヒップアップ"
     ]
    },
    "en": {
-    "summary": "Noah also shows a single-leg glute exercise",
+    "summary": "With four legs to work with, Noah has his alpaca doing leg raises for its glutes, plus boiled eggs for protein",
     "keywords": [
-     "single-leg",
-     "glute exercise"
+     "alpaca",
+     "glute workout"
     ],
     "queries": [
-     "Noah single-leg glute exercise",
-     "Noah single-leg"
+     "Noah alpaca",
+     "Noah glute workout"
     ]
    },
    "tw": {
-    "summary": "諾亞也介紹抬單腳臀肌訓練的方法",
+    "summary": "諾亞說羊駝Paca有四條腿，就讓牠輪流抬腿練翹臀，還餵水煮蛋補充蛋白質",
     "keywords": [
-     "抬單腳",
-     "臀肌訓練"
+     "羊駝",
+     "翹臀運動"
     ],
     "queries": [
-     "諾亞 抬單腳 臀肌訓練",
-     "諾亞 抬單腳"
+     "諾亞 羊駝",
+     "諾亞 翹臀運動"
     ]
    }
   },
   {
    "start": 2809,
-   "ko": "노아가 세 시간 동안 테라도 둘러보고 공식 팬카페도 본다고 한다",
+   "ko": "노아가 테라에 놀러 가려고 하면 알파카가 어디로든 문을 숨겨 버려서 마당에 풀어 놓은 틈에 몰래 다녀온다고 한다",
    "ja": {
-    "summary": "ノア、3時間Terraを見て公式ファンカフェものぞくと言う",
+    "summary": "ノアがテラに遊びに行こうとするとアルパカがどこでもドアを隠すので、庭に放した隙にこっそり行ってくると話す",
     "keywords": [
-     "3時間",
-     "公式ファンカフェ"
+     "どこでもドア",
+     "アルパカ"
     ],
     "queries": [
-     "ノア 3時間 公式ファンカフェ",
-     "ノア 3時間"
+     "ノア どこでもドア",
+     "ノア アルパカ"
     ]
    },
    "en": {
-    "summary": "Noah spends three hours looking around Terra and checking the official fan community",
+    "summary": "Whenever Noah wants to visit Terra, his alpaca hides the anywhere door, so he lets it out in the yard and sneaks off",
     "keywords": [
-     "three hours",
-     "official fan community"
+     "anywhere door",
+     "alpaca"
     ],
     "queries": [
-     "Noah three hours official fan community",
-     "Noah three hours"
+     "Noah anywhere door",
+     "Noah alpaca"
     ]
    },
    "tw": {
-    "summary": "諾亞說花三小時逛Terra並看官方粉絲社群",
+    "summary": "諾亞說每次想去Terra玩，羊駝就把任意門藏起來，只好趁放牠在院子跑時偷偷去",
     "keywords": [
-     "三小時",
-     "官方粉絲社群"
+     "任意門",
+     "羊駝"
     ],
     "queries": [
-     "諾亞 三小時 官方粉絲社群",
-     "諾亞 三小時"
+     "諾亞 任意門",
+     "諾亞 羊駝"
     ]
    }
   },
@@ -1174,39 +1451,39 @@
    }
   },
   {
-   "start": 3001,
-   "ko": "노아가 알파카와 산책하는 시간까지 배치한다",
+   "start": 3013,
+   "ko": "시간표 그림은 알파카와 줄다리기하는 장면이라는 노아가 산책 중에 말을 안 들으면 알파카를 그대로 들쳐 메고 걷는다고 한다",
    "ja": {
-    "summary": "ノア、アルパカとの散歩時間も入れる",
+    "summary": "日課表の絵はアルパカと綱引きをしている場面だと言うノアが、散歩中に言うことを聞かないとそのまま担いで歩くと話す",
     "keywords": [
      "アルパカ",
-     "散歩時間"
+     "散歩"
     ],
     "queries": [
-     "ノア アルパカ 散歩時間",
-     "ノア アルパカ"
+     "ノア アルパカ",
+     "ノア 散歩"
     ]
    },
    "en": {
-    "summary": "Noah also schedules walks with his alpaca",
+    "summary": "The drawing on Noah’s timetable is a tug-of-war with his alpaca. If it won’t obey on walks, he just hoists it up and carries it",
     "keywords": [
-     "walks",
-     "alpaca"
+     "alpaca",
+     "walk"
     ],
     "queries": [
-     "Noah walks alpaca",
-     "Noah walks"
+     "Noah alpaca",
+     "Noah walk"
     ]
    },
    "tw": {
-    "summary": "諾亞也排入與羊駝散步的時間",
+    "summary": "諾亞說作息表上的圖是和羊駝拔河，散步時牠不聽話就直接扛起來走",
     "keywords": [
      "羊駝",
      "散步"
     ],
     "queries": [
-     "諾亞 羊駝 散步",
-     "諾亞 羊駝"
+     "諾亞 羊駝",
+     "諾亞 散步"
     ]
    }
   },
@@ -1285,39 +1562,39 @@
    }
   },
   {
-   "start": 3359,
-   "ko": "노아와 은호가 손을 놓으면 지는 규칙을 두고 기술인지 반칙인지 다툰다",
+   "start": 3316,
+   "ko": "닭싸움에서 노아가 밑으로 들어가 종아리를 치는 기술로 이기자 은호는 그건 기술이 아니라 반칙이라고 항의한다",
    "ja": {
-    "summary": "ノアとウノ、手を放せば負けのルールで技術か反則か争う",
+    "summary": "片足相撲でノアが下に入ってふくらはぎを突く技で勝つと、ウノはそれは技ではなく反則だと抗議する",
     "keywords": [
-     "技術",
+     "片足相撲",
      "反則"
     ],
     "queries": [
-     "ノア 技術 反則",
-     "ノア 技術"
+     "ノア 片足相撲",
+     "ノア 反則"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho argue whether a move is skill or foul under the rule that releasing hands loses",
+    "summary": "Noah wins their one-legged joust by ducking in and knocking at the calf. Technique, he says. Foul, protests Eunho",
     "keywords": [
-     "skill",
+     "one-legged joust",
      "foul"
     ],
     "queries": [
-     "Noah skill foul",
-     "Noah skill"
+     "Noah one-legged joust",
+     "Noah foul"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎為鬆手就輸的規則爭論是技巧還是犯規",
+    "summary": "單腳鬥雞時諾亞用鑽下去撞小腿的招式獲勝，銀虎抗議那不是技術是犯規",
     "keywords": [
-     "技巧",
+     "鬥雞遊戲",
      "犯規"
     ],
     "queries": [
-     "諾亞 技巧 犯規",
-     "諾亞 技巧"
+     "諾亞 鬥雞遊戲",
+     "諾亞 犯規"
     ]
    }
   },
@@ -1433,41 +1710,39 @@
    }
   },
   {
-   "start": 3849,
-   "ko": "노아와 은호가 아직 두 번째 시도도 하지 않은 거냐고 되묻는다",
+   "start": 3818,
+   "ko": "멀리뛰기에서 30은 나온다고 큰소리친 노아가 상체가 무겁다며 한참 몸만 풀자 은호가 아직도 안 뛴 거냐고 계속 되묻는다",
    "ja": {
-    "summary": "ノアとウノ、まだ2回目の挑戦もしていないのか聞き返す",
+    "summary": "幅跳びで30は出ると豪語したノアが、上半身が重いと言って準備運動ばかりするので、ウノがまだ跳んでいないのかと何度も聞く",
     "keywords": [
-     "2回目",
-     "運動対決",
-     "夏休みゲーム"
+     "幅跳び",
+     "大口"
     ],
     "queries": [
-     "ノア 2回目 運動対決",
-     "ノア 2回目 夏休みゲーム"
+     "ノア 幅跳び",
+     "ノア 大口"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho ask whether the second attempt has not even started",
+    "summary": "Having boasted he’d jump 30, Noah blames a heavy upper body and warms up endlessly, while Eunho keeps asking if he still hasn’t jumped",
     "keywords": [
-     "second attempt",
-     "started"
+     "long jump",
+     "big talk"
     ],
     "queries": [
-     "Noah second attempt started",
-     "Noah second attempt"
+     "Noah long jump",
+     "Noah big talk"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎反問還沒開始第二次挑戰嗎",
+    "summary": "誇口能跳30的諾亞說上半身太重，一直在熱身，銀虎不斷追問怎麼還沒跳",
     "keywords": [
-     "第二次",
-     "體能競賽",
-     "暑假競賽"
+     "跳遠",
+     "說大話"
     ],
     "queries": [
-     "諾亞 第二次 體能競賽",
-     "諾亞 第二次 暑假競賽"
+     "諾亞 跳遠",
+     "諾亞 說大話"
     ]
    }
   },
@@ -1546,39 +1821,76 @@
    }
   },
   {
-   "start": 4372,
-   "ko": "은호가 다리 찢기에서 밤비의 기록을 넘었다는 말을 듣는다",
+   "start": 4352,
+   "ko": "개구리 멀리뛰기에서 밤비의 기록을 넘은 은호가 밤비와는 다리 길이부터 달라 비교할 생각도 안 했다고 으스댄다",
    "ja": {
-    "summary": "ウノ、開脚でバンビの記録を超えたと言われる",
+    "summary": "カエル跳びでバンビの記録を超えたウノが、バンビとは脚の長さが違うから比べる気もなかったと得意がる",
     "keywords": [
-     "開脚",
-     "記録を超えた"
+     "カエル跳び",
+     "脚の長さ"
     ],
     "queries": [
-     "ウノ 開脚 記録を超えた",
-     "ウノ 開脚"
+     "ウノ カエル跳び",
+     "ウノ 脚の長さ"
     ]
    },
    "en": {
-    "summary": "Eunho is told he beat Bamby’s record in the splits",
+    "summary": "Having beaten Bamby’s frog jump, Eunho preens that their leg lengths are so different he never even considered comparing",
     "keywords": [
-     "beat",
-     "splits"
+     "frog jump",
+     "leg length"
     ],
     "queries": [
-     "Eunho beat splits",
-     "Eunho beat"
+     "Eunho frog jump",
+     "Eunho leg length"
     ]
    },
    "tw": {
-    "summary": "銀虎被告知劈腿超過斑比的紀錄",
+    "summary": "青蛙跳贏過斑比紀錄的銀虎得意說，自己和斑比腿長不同，根本沒想過要比",
     "keywords": [
-     "劈腿",
-     "紀錄"
+     "青蛙跳遠",
+     "腿長"
     ],
     "queries": [
-     "銀虎 劈腿 紀錄",
-     "銀虎 劈腿"
+     "銀虎 青蛙跳遠",
+     "銀虎 腿長"
+    ]
+   }
+  },
+  {
+   "start": 4528,
+   "ko": "두 번 뛰기로 하민의 15를 넘긴 노아가 막내를 이겨서 좋은 게 아니라 팀 기록을 높인 거라고 하면서 기록을 16, 17로 고쳐 달라고 한다",
+   "ja": {
+    "summary": "2回跳びでハミンの15を超えたノアが、末っ子に勝ってうれしいのではなくチームの記録を伸ばしたのだと言いつつ、16、17に直してと頼む",
+    "keywords": [
+     "新記録",
+     "末っ子"
+    ],
+    "queries": [
+     "ノア 新記録",
+     "ノア 末っ子"
+    ]
+   },
+   "en": {
+    "summary": "Noah tops Hamin’s 15 with a double jump. It’s not about beating the youngest, it’s for the team, he says, asking them to write down 16, or 17",
+    "keywords": [
+     "new record",
+     "the youngest"
+    ],
+    "queries": [
+     "Noah new record",
+     "Noah the youngest"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞兩段跳超過河玟的15，說不是贏了老么才高興而是刷新團隊紀錄，又要求把紀錄改成16、17",
+    "keywords": [
+     "新紀錄",
+     "老么"
+    ],
+    "queries": [
+     "諾亞 新紀錄",
+     "諾亞 老么"
     ]
    }
   },
@@ -1620,47 +1932,39 @@
    }
   },
   {
-   "start": 4676,
-   "ko": "노아와 은호가 방송 전 노래를 잔뜩 연습했는데 오늘 노래 안 하냐며 허탈해한다",
+   "start": 4645,
+   "ko": "방송 전에 노래 연습을 너무 열심히 해서 목이 쉬었다며 부를 준비를 하던 은호가 지금은 수박 게임이라는 말에 괜히 연습했다고 허탈해한다",
    "ja": {
-    "summary": "ノアとウノ、配信前に歌をたくさん練習したのに今日は歌わないのかと落胆",
+    "summary": "配信前に歌の練習をしすぎて声がかれたと準備していたウノが、今はスイカゲームだと聞いて無駄に練習したとがっかりする",
     "keywords": [
-     "今日は歌わないのか",
-     "落胆",
      "歌の練習",
-     "事前歌練習",
-     "歌の予定なし"
+     "勘違い"
     ],
     "queries": [
-     "ノア 今日は歌わないのか 落胆",
-     "ノア 今日は歌わないのか 歌の練習"
+     "ウノ 歌の練習",
+     "ウノ 勘違い"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho feel let down about not singing today after extensive vocal practice",
+    "summary": "Hoarse from rehearsing songs before the stream, Eunho gets ready to sing, only to be told it’s time for the watermelon game",
     "keywords": [
-     "not singing today",
-     "vocal practice",
-     "pre-stream singing practice",
-     "no singing planned"
+     "song practice",
+     "mix-up"
     ],
     "queries": [
-     "Noah not singing today vocal practice",
-     "Noah not singing today pre-stream singing practice"
+     "Eunho song practice",
+     "Eunho mix-up"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎開播前練了很多歌，問今天不唱歌嗎而感到失落",
+    "summary": "銀虎說直播前練歌練到喉嚨沙啞，正準備開唱，卻被告知現在是西瓜遊戲，白練了一場",
     "keywords": [
-     "不唱歌",
-     "白練了",
-     "練唱",
-     "開播前練唱",
-     "沒有唱歌安排"
+     "練歌",
+     "搞錯"
     ],
     "queries": [
-     "諾亞 不唱歌 白練了",
-     "諾亞 不唱歌 練唱"
+     "銀虎 練歌",
+     "銀虎 搞錯"
     ]
    }
   },
@@ -1793,6 +2097,43 @@
    }
   },
   {
+   "start": 5152,
+   "ko": "턱에 수박씨가 붙어 수염처럼 보이자 노아가 갑자기 임금이 되어 곤장을 치라고 호령하고 은호가 예 전하 하고 받아 준다",
+   "ja": {
+    "summary": "あごについたスイカの種がひげのように見え、ノアが突然王様になって罰を命じ、ウノが「はい、殿下」と付き合う",
+    "keywords": [
+     "時代劇ごっこ",
+     "スイカの種"
+    ],
+    "queries": [
+     "ノア 時代劇ごっこ",
+     "ノア スイカの種"
+    ]
+   },
+   "en": {
+    "summary": "Seeds stuck to a chin look like a beard, so Noah turns into a king ordering floggings, and Eunho plays along with “Yes, Your Majesty”",
+    "keywords": [
+     "historical drama skit",
+     "watermelon seeds"
+    ],
+    "queries": [
+     "Noah historical drama skit",
+     "Noah watermelon seeds"
+    ]
+   },
+   "tw": {
+    "summary": "下巴黏的西瓜籽像鬍子，諾亞突然變成國王下令打板子，銀虎配合喊「是，殿下」",
+    "keywords": [
+     "古裝情境劇",
+     "西瓜籽"
+    ],
+    "queries": [
+     "諾亞 古裝情境劇",
+     "諾亞 西瓜籽"
+    ]
+   }
+  },
+  {
    "start": 5191,
    "ko": "은호가 수박씨 게임에서 노아를 꺾고 첫 승리를 챙긴다",
    "ja": {
@@ -1879,6 +2220,43 @@
    }
   },
   {
+   "start": 5245,
+   "ko": "탕수육 게임에서 진 은호가 형이 방금 탕후루라고 하지 않았냐고 우겨 재경기를 얻어 냈지만 또 진다",
+   "ja": {
+    "summary": "酢豚ゲームで負けたウノが、今タンフルと言ったのではと言い張って再戦に持ち込むが、また負ける",
+    "keywords": [
+     "言葉遊び",
+     "再戦"
+    ],
+    "queries": [
+     "ウノ 言葉遊び",
+     "ウノ 再戦"
+    ]
+   },
+   "en": {
+    "summary": "Beaten at the tangsuyuk word game, Eunho insists Noah said “tanghulu,” wins a rematch, and loses again",
+    "keywords": [
+     "word game",
+     "rematch"
+    ],
+    "queries": [
+     "Eunho word game",
+     "Eunho rematch"
+    ]
+   },
+   "tw": {
+    "summary": "糖醋肉接字遊戲輸掉的銀虎硬說諾亞剛剛講的是「糖葫蘆」，爭取到重比卻又輸了",
+    "keywords": [
+     "接字遊戲",
+     "重比"
+    ],
+    "queries": [
+     "銀虎 接字遊戲",
+     "銀虎 重比"
+    ]
+   }
+  },
+  {
    "start": 5300,
    "ko": "노아와 은호가 탕수육 게임을 하고도 누가 이겼는지 몰라 방송을 확인해 달라고 한다",
    "ja": {
@@ -1920,81 +2298,75 @@
   },
   {
    "start": 5313,
-   "ko": "노아와 은호가 마지막에 세 글자로 끝말잇기를 하기로 한다",
+   "ko": "세 글자 끝말잇기를 시작한 은호가 첫 단어로 왜요 왜를 냈다가 그건 단어가 아니라 문장이라는 핀잔을 듣는다",
    "ja": {
-    "summary": "ノアとウノ、最後は3文字のしりとりをすることに",
+    "summary": "3文字しりとりを始めたウノが最初に「ウェヨウェ（なんで）」を出し、それは単語ではなく文だと突っ込まれる",
     "keywords": [
-     "3文字",
      "しりとり",
-     "言葉遊び"
+     "むちゃな単語"
     ],
     "queries": [
-     "ノア 3文字 しりとり",
-     "ノア 3文字 言葉遊び"
+     "ウノ しりとり",
+     "ウノ むちゃな単語"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho decide to end with a three-syllable word chain",
+    "summary": "A three-syllable word chain begins with Eunho playing “waeyo wae,” and he’s told that’s a sentence, not a word",
     "keywords": [
-     "three-syllable",
      "word chain",
-     "word games"
+     "bad word"
     ],
     "queries": [
-     "Noah three-syllable word chain",
-     "Noah three-syllable word games"
+     "Eunho word chain",
+     "Eunho bad word"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎決定最後玩三音節文字接龍",
+    "summary": "三字接龍一開始，銀虎第一個就出「waeyo wae（為什麼）」，被吐槽那是句子不是單字",
     "keywords": [
-     "三音節",
-     "文字接龍",
-     "文字遊戲"
+     "接龍",
+     "硬拗"
     ],
     "queries": [
-     "諾亞 三音節 文字接龍",
-     "諾亞 三音節 文字遊戲"
+     "銀虎 接龍",
+     "銀虎 硬拗"
     ]
    }
   },
   {
-   "start": 5448,
-   "ko": "노아와 은호가 강아지에 이어 지렁이를 이미 말했는지 마이크 탓인지 다툰다",
+   "start": 5426,
+   "ko": "끝말잇기에서 노아가 지렁이라고 했는데도 은호가 마이크가 안 들렸다며 계속 못 들은 척 시간을 끈다",
    "ja": {
-    "summary": "ノアとウノ、犬の後にミミズを言ったかマイクのせいかで争う",
+    "summary": "しりとりでノアが「チロンイ（ミミズ）」と言ったのに、ウノがマイクが聞こえなかったと知らないふりで時間を稼ぐ",
     "keywords": [
-     "ミミズ",
-     "マイク",
-     "言葉遊び"
+     "しりとり",
+     "言い訳"
     ],
     "queries": [
-     "ノア ミミズ マイク",
-     "ノア ミミズ 言葉遊び"
+     "ウノ しりとり",
+     "ウノ 言い訳"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho argue over whether “earthworm” was already said after “puppy” or the mic is to blame",
+    "summary": "Noah has already said “earthworm” in the word chain, but Eunho stalls, claiming the mic cut out and he didn’t hear",
     "keywords": [
-     "earthworm",
-     "puppy",
-     "word games"
+     "word chain",
+     "mic excuse"
     ],
     "queries": [
-     "Noah earthworm puppy",
-     "Noah earthworm word games"
+     "Eunho word chain",
+     "Eunho mic excuse"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎爭論小狗後是否已說蚯蚓，還是麥克風問題",
+    "summary": "接龍時諾亞明明說了「蚯蚓」，銀虎卻一直推說麥克風沒聲音，裝沒聽到拖時間",
     "keywords": [
-     "蚯蚓",
-     "麥克風",
-     "文字遊戲"
+     "接龍",
+     "藉口"
     ],
     "queries": [
-     "諾亞 蚯蚓 麥克風",
-     "諾亞 蚯蚓 文字遊戲"
+     "銀虎 接龍",
+     "銀虎 藉口"
     ]
    }
   },
@@ -2035,6 +2407,80 @@
     "queries": [
      "諾亞 三音節 文字接龍",
      "諾亞 三音節 文字遊戲"
+    ]
+   }
+  },
+  {
+   "start": 5560,
+   "ko": "은호가 별을 가리키며 저중 하나가 테라라고 감성을 잡자 노아가 시원하게 한잔하자는 줄 알고 맥주 이야기냐고 묻는다",
+   "ja": {
+    "summary": "ウノが星を指してあの中の1つがテラだと感傷に浸ると、ノアがビールのテラの話かと聞き返す",
+    "keywords": [
+     "テラ",
+     "ビール"
+    ],
+    "queries": [
+     "ノア テラ",
+     "ノア ビール"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gazes up and says one of those stars is Terra. Noah thinks he means Terra the beer",
+    "keywords": [
+     "Terra",
+     "beer"
+    ],
+    "queries": [
+     "Noah Terra",
+     "Noah beer"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎指著星星感性地說其中一顆是Terra，諾亞卻以為他在講Terra啤酒",
+    "keywords": [
+     "Terra",
+     "啤酒"
+    ],
+    "queries": [
+     "諾亞 Terra",
+     "諾亞 啤酒"
+    ]
+   }
+  },
+  {
+   "start": 5654,
+   "ko": "저 별 중 하나가 테라라는 은호의 멘트가 너무 구수하다는 노아가 예준처럼 느끼하게 해야 한다며 시범을 보인다",
+   "ja": {
+    "summary": "あの星の1つがテラだと言うウノの言い方が素朴すぎると、ノアがイェジュンのようにキザに言えと手本を見せる",
+    "keywords": [
+     "キザなせりふ",
+     "イェジュン"
+    ],
+    "queries": [
+     "ノア キザなせりふ",
+     "ノア イェジュン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s line about Terra among the stars comes out too folksy, so Noah demonstrates it properly greasy, the way Yejun would",
+    "keywords": [
+     "cheesy line",
+     "Yejun"
+    ],
+    "queries": [
+     "Noah cheesy line",
+     "Noah Yejun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎講「那些星星之一是Terra」太土味，諾亞說要像藝俊那樣油膩才行，親自示範",
+    "keywords": [
+     "油膩台詞",
+     "藝俊"
+    ],
+    "queries": [
+     "諾亞 油膩台詞",
+     "諾亞 藝俊"
     ]
    }
   },
@@ -2160,39 +2606,38 @@
   },
   {
    "start": 6148,
-   "ko": "노아와 은호가 플리 이름과 하트 세 개를 읽는다",
+   "ko": "불꽃으로 글씨를 써서 맞히게 하던 은호가 밤비 바보라고 쓰고 노아는 아무 의미 없이 막 흔들어 놓고 맞혀 보라고 한다",
    "ja": {
-    "summary": "ノアとウノ、PLLIの名前とハート3個を読み上げる",
+    "summary": "手持ち花火で字を書いて当てさせるウノが「バンビのばか」と書き、ノアは何の意味もなく振り回して当てろと言う",
     "keywords": [
-     "ハート3個",
-     "星空"
+     "花火文字",
+     "バンビのばか"
     ],
     "queries": [
-     "ノア ハート3個 星空",
-     "ノア ハート3個"
+     "ウノ 花火文字",
+     "ウノ バンビのばか"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho read a PLLI’s name and three hearts",
+    "summary": "Writing with sparklers for fans to guess, Eunho spells out “Bamby is a fool,” and Noah just waves his around meaninglessly",
     "keywords": [
-     "three hearts",
-     "starry sky"
+     "sparkler writing",
+     "Bamby fool"
     ],
     "queries": [
-     "Noah three hearts starry sky",
-     "Noah three hearts"
+     "Eunho sparkler writing",
+     "Eunho Bamby fool"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎唸出PLLI的名字與三顆愛心",
+    "summary": "銀虎用仙女棒寫字讓大家猜，寫了「斑比笨蛋」，諾亞則隨便亂揮還要大家猜",
     "keywords": [
-     "三顆愛心",
-     "留言符號",
-     "星空"
+     "仙女棒寫字",
+     "斑比笨蛋"
     ],
     "queries": [
-     "諾亞 三顆愛心 留言符號",
-     "諾亞 三顆愛心"
+     "銀虎 仙女棒寫字",
+     "銀虎 斑比笨蛋"
     ]
    }
   },
@@ -2233,6 +2678,43 @@
     "queries": [
      "諾亞 8 字 無限大",
      "諾亞 8 字"
+    ]
+   }
+  },
+  {
+   "start": 6370,
+   "ko": "기타를 부수는 마초 퍼포먼스를 보여 주겠다며 폼을 잡던 노아가 사실은 플리를 위해 연습한 라이브를 준비했다고 밝힌다",
+   "ja": {
+    "summary": "ギターを壊すマッチョなパフォーマンスを見せると格好をつけていたノアが、実はPLLIのために練習した生演奏を用意したと明かす",
+    "keywords": [
+     "ギター",
+     "マッチョ"
+    ],
+    "queries": [
+     "ノア ギター",
+     "ノア マッチョ"
+    ]
+   },
+   "en": {
+    "summary": "Striking poses for a macho guitar-smashing act, Noah reveals he’s really prepared a live set he practiced for PLLI",
+    "keywords": [
+     "guitar",
+     "macho"
+    ],
+    "queries": [
+     "Noah guitar",
+     "Noah macho"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞擺出要砸吉他的猛男架勢，其實是為PLLI準備了練習許久的現場彈唱",
+    "keywords": [
+     "吉他",
+     "猛男"
+    ],
+    "queries": [
+     "諾亞 吉他",
+     "諾亞 猛男"
     ]
    }
   },

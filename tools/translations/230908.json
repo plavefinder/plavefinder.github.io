@@ -83,6 +83,43 @@
    }
   },
   {
+   "start": 267,
+   "ko": "노아와 예준이 녹음 소통의 줄임말 녹소를 묻자 모르는 은호와 밤비 쪽에서 녹말가루 소분하기라는 답이 나온다",
+   "ja": {
+    "summary": "録音トークの略語「ノクソ」を知っているかと聞かれ、わからないメンバーから「片栗粉の小分け」という答えが出る",
+    "keywords": [
+     "略語クイズ",
+     "珍回答"
+    ],
+    "queries": [
+     "イェジュン 略語クイズ",
+     "イェジュン 珍回答"
+    ]
+   },
+   "en": {
+    "summary": "Do they know “nokso,” short for recording talk? One guess is dividing up starch powder",
+    "keywords": [
+     "abbreviation",
+     "wrong answer"
+    ],
+    "queries": [
+     "Yejun abbreviation",
+     "Yejun wrong answer"
+    ]
+   },
+   "tw": {
+    "summary": "被問知不知道「錄音談話」的縮寫nokso，不懂的成員答說是「分裝太白粉」",
+    "keywords": [
+     "縮寫",
+     "神回答"
+    ],
+    "queries": [
+     "藝俊 縮寫",
+     "藝俊 神回答"
+    ]
+   }
+  },
+  {
    "start": 505,
    "ko": "플레이브 다섯 멤버가 제로 슈가 콜라가 살이 덜 찌는지 토론한다",
    "ja": {
@@ -123,48 +160,76 @@
    }
   },
   {
-   "start": 675,
-   "ko": "밤비가 봉구라는 이름 덕에 밥버거와 봉구비어까지 소환된다",
+   "start": 537,
+   "ko": "버섯이 몸에 좋다던 노아가 버섯도 곰팡이라며 평소에 곰팡이를 먹고 있다고 하자 멤버들이 말이 좀 이상하다고 한다",
    "ja": {
-    "summary": "バンビ、ボングという名前からボングパプバーガーやボングビールまで話題になる",
+    "summary": "キノコは体にいいと言うノアが、キノコもカビなので普段からカビを食べていると言い、言い方がおかしいとつっこまれる",
     "keywords": [
-     "飲食と運動",
-     "健康談義",
-     "ライスバーガー",
-     "ビール店",
-     "名前の語呂合わせ"
+     "キノコ",
+     "カビ"
     ],
     "queries": [
-     "バンビ 飲食と運動 健康談義",
-     "バンビ 飲食と運動 ライスバーガー"
+     "ノア キノコ",
+     "ノア カビ"
     ]
    },
    "en": {
-    "summary": "Bamby has his Bonggu name evoke Bonggu’s Rice Burger and Bonggu Beer",
+    "summary": "Mushrooms are good for you, says Noah, and mushrooms are fungus, so he’s been eating mold all along. That sounds wrong, the others object",
     "keywords": [
-     "food and exercise",
-     "fitness discussion",
-     "rice burger",
-     "beer pub",
-     "name wordplay"
+     "mushrooms",
+     "mold"
     ],
     "queries": [
-     "Bamby food and exercise fitness discussion",
-     "Bamby food and exercise rice burger"
+     "Noah mushrooms",
+     "Noah mold"
     ]
    },
    "tw": {
-    "summary": "斑比因Bonggu這名字連Bonggu飯堡和Bonggu啤酒都被提起",
+    "summary": "諾亞說菇類對身體好，又說菇也是黴菌，所以平常都在吃黴菌，被吐槽這話怪怪的",
     "keywords": [
-     "飲食運動",
-     "健身話題",
-     "飯堡",
-     "啤酒店",
-     "名字諧音"
+     "菇類",
+     "黴菌"
     ],
     "queries": [
-     "斑比 飲食運動 健身話題",
-     "斑比 飲食運動 飯堡"
+     "諾亞 菇類",
+     "諾亞 黴菌"
+    ]
+   }
+  },
+  {
+   "start": 635,
+   "ko": "서울 이름이라고 우기는 봉구에 봉구비어까지 언급되자 테라를 잘 모른다던 은호가 봉구비어에서 테라를 마시냐는 말장난에 엮인다",
+   "ja": {
+    "summary": "ソウルの名前だと言い張るボングに居酒屋「ポングビア」まで登場し、ビールの「テラ」と掛けたダジャレが飛び出す",
+    "keywords": [
+     "ボング",
+     "ダジャレ"
+    ],
+    "queries": [
+     "バンビ ボング",
+     "バンビ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Bonggu is a Seoul name, he insists. Up comes the pub Bonggu Beer, and a pun on Terra, both their word for Earth and a beer",
+    "keywords": [
+     "Bonggu",
+     "pun"
+    ],
+    "queries": [
+     "Bamby Bonggu",
+     "Bamby pun"
+    ]
+   },
+   "tw": {
+    "summary": "斑比堅稱Bonggu是首爾的名字，話題扯到酒館Bonggu Beer，還玩起Terra既是地球又是啤酒的哏",
+    "keywords": [
+     "Bonggu",
+     "諧音梗"
+    ],
+    "queries": [
+     "斑比 Bonggu",
+     "斑比 諧音梗"
     ]
    }
   },
@@ -205,6 +270,43 @@
     "queries": [
      "PLAVE 登階機 飲食運動",
      "PLAVE 登階機 健身話題"
+    ]
+   }
+  },
+  {
+   "start": 923,
+   "ko": "노아가 통통한 게 최고인 할머니는 옷을 찢은 자기를 보고 너무 말랐는데 가슴은 왜 저렇게 튀어나왔냐고 이상해하신다고 한다",
+   "ja": {
+    "summary": "ふっくらが一番だという祖母は、服を破いた自分を見て痩せすぎなのになぜ胸だけ出ているのかと不思議がると、ノアが話す",
+    "keywords": [
+     "ノアのおばあさん",
+     "胸筋"
+    ],
+    "queries": [
+     "ノア ノアのおばあさん",
+     "ノア 胸筋"
+    ]
+   },
+   "en": {
+    "summary": "To Noah’s grandma, plump is best. She sees him rip his shirt and wonders how someone so skinny has a chest that sticks out like that",
+    "keywords": [
+     "Noah’s grandma",
+     "chest muscles"
+    ],
+    "queries": [
+     "Noah Noah’s grandma",
+     "Noah chest muscles"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說奶奶覺得圓潤最好，看到他撕衣服，還納悶這麼瘦怎麼只有胸部凸出來",
+    "keywords": [
+     "諾亞的奶奶",
+     "胸肌"
+    ],
+    "queries": [
+     "諾亞 諾亞的奶奶",
+     "諾亞 胸肌"
     ]
    }
   },
@@ -251,42 +353,76 @@
    }
   },
   {
-   "start": 1193,
-   "ko": "플레이브 다섯 멤버가 바타가 입었던 옷을 누가 입었는지 따진다",
+   "start": 1181,
+   "ko": "은호가 자기 옷이 댄서 바타가 입었던 옷이라며 역시 춤짱이라서라고 으스대고 춤 서열과 관련이 있다고 주장한다",
    "ja": {
-    "summary": "メンバーたち、バタが着ていた服を誰が着たのか議論",
+    "summary": "ウノが自分の服はダンサーのバタが着た服だと自慢し、ダンスのトップだからで、序列と関係があると主張する",
     "keywords": [
-     "バタ",
-     "衣装",
-     "衣装の色"
+     "バタの服",
+     "ダンス序列"
     ],
     "queries": [
-     "PLAVE バタ 衣装",
-     "PLAVE バタ 衣装の色"
+     "ウノ バタの服",
+     "ウノ ダンス序列"
     ]
    },
    "en": {
-    "summary": "The members debate who wore the outfit Vata had worn",
+    "summary": "Eunho boasts that his outfit was worn by dancer Vata. It’s because he’s the dance king, he claims, tied to the dance ranking",
     "keywords": [
-     "Vata",
-     "outfit",
-     "outfit colors"
+     "Vata’s outfit",
+     "dance ranking"
     ],
     "queries": [
-     "PLAVE Vata outfit",
-     "PLAVE Vata outfit colors"
+     "Eunho Vata’s outfit",
+     "Eunho dance ranking"
     ]
    },
    "tw": {
-    "summary": "成員們討論誰穿過Vata的衣服",
+    "summary": "銀虎炫耀自己的衣服是舞者Vata穿過的款式，說因為自己是舞王，和舞蹈排名有關",
     "keywords": [
-     "Vata",
-     "服裝",
-     "服裝配色"
+     "Vata的衣服",
+     "舞蹈排名"
     ],
     "queries": [
-     "PLAVE Vata 服裝",
-     "PLAVE Vata 服裝配色"
+     "銀虎 Vata的衣服",
+     "銀虎 舞蹈排名"
+    ]
+   }
+  },
+  {
+   "start": 1253,
+   "ko": "첫 협찬 의상을 소개하던 하민이 여섯 번째 여름 가사를 바꿔 반복되는 PPL과 PPL에게 달려가를 불러 천재라는 말을 듣는다",
+   "ja": {
+    "summary": "初の提供衣装を紹介中、ハミンが「The 6th Summer」の歌詞を替えて「繰り返されるPPL」と歌い、天才だと言われる",
+    "keywords": [
+     "PPL",
+     "替え歌"
+    ],
+    "queries": [
+     "ハミン PPL",
+     "ハミン 替え歌"
+    ]
+   },
+   "en": {
+    "summary": "Showing off their first sponsored outfits, Hamin rewrites “The 6th Summer” into an ode to recurring PPL, and is declared a genius",
+    "keywords": [
+     "PPL",
+     "altered lyrics"
+    ],
+    "queries": [
+     "Hamin PPL",
+     "Hamin altered lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "介紹首次贊助服裝時，河玟把〈The 6th Summer〉歌詞改成「反覆的PPL」，被稱讚是天才",
+    "keywords": [
+     "業配",
+     "改歌詞"
+    ],
+    "queries": [
+     "河玟 業配",
+     "河玟 改歌詞"
     ]
    }
   },
@@ -372,42 +508,76 @@
    }
   },
   {
-   "start": 1651,
-   "ko": "예준이 키가 예준만 했으면 별을 다 먹었을 거라는 말에 비교 대상으로 등장한다",
+   "start": 1525,
+   "ko": "키가 작은 밤비가 점프 게임에서 별을 조금만 낮춰 달라고 하자 은호는 정정당당하게 하라고 하고 낮춰 줘도 3개밖에 못 먹는다",
    "ja": {
-    "summary": "イェジュン、同じ身長なら星を全部食べられたという発言の比較対象になる",
+    "summary": "ジャンプゲームでバンビが星を少し下げてほしいと頼むと、ウノは正々堂々とやれと言い、下げてもらっても3つしか食べられない",
     "keywords": [
-     "星を食べるゲーム",
-     "身長",
-     "身長比較"
+     "ジャンプゲーム",
+     "身長"
     ],
     "queries": [
-     "イェジュン 星を食べるゲーム 身長",
-     "イェジュン 星を食べるゲーム 身長比較"
+     "バンビ ジャンプゲーム",
+     "バンビ 身長"
     ]
    },
    "en": {
-    "summary": "Yejun becomes a height comparison when someone says being as tall as him would catch all the stars",
+    "summary": "Bamby asks for the stars to be lowered a bit. Play fair, says Eunho. They’re lowered anyway, and he still gets only three",
     "keywords": [
-     "star-catching game",
-     "height",
-     "height comparison"
+     "jump game",
+     "height"
     ],
     "queries": [
-     "Yejun star-catching game height",
-     "Yejun star-catching game height comparison"
+     "Bamby jump game",
+     "Bamby height"
     ]
    },
    "tw": {
-    "summary": "藝俊成為身高比較對象，被說有他那麼高就能吃光星星",
+    "summary": "跳躍遊戲中斑比請求把星星調低一點，銀虎說要堂堂正正，結果調低了還是只吃到三顆",
     "keywords": [
-     "身高比較",
-     "吃星星遊戲",
+     "跳躍遊戲",
      "身高"
     ],
     "queries": [
-     "藝俊 身高比較 吃星星遊戲",
-     "藝俊 身高 吃星星遊戲"
+     "斑比 跳躍遊戲",
+     "斑比 身高"
+    ]
+   }
+  },
+  {
+   "start": 1651,
+   "ko": "입으로 별 먹기 점프에서 예준이 다시 뛰어도 기록이 안 늘자 박자가 안 맞는다, 일부러 그러는 거냐는 놀림을 받고 꼴찌로 몰린다",
+   "ja": {
+    "summary": "口で星を食べるジャンプゲームで、イェジュンは跳び直しても記録が伸びず、タイミングが合わないとからかわれ最下位扱いされる",
+    "keywords": [
+     "ジャンプゲーム",
+     "最下位"
+    ],
+    "queries": [
+     "イェジュン ジャンプゲーム",
+     "イェジュン 最下位"
+    ]
+   },
+   "en": {
+    "summary": "In a game of jumping to eat stars, Yejun can’t improve even on a retry. Your timing’s off, are you doing it on purpose? they tease, ranking him last",
+    "keywords": [
+     "jump game",
+     "last place"
+    ],
+    "queries": [
+     "Yejun jump game",
+     "Yejun last place"
+    ]
+   },
+   "tw": {
+    "summary": "在跳起來用嘴吃星星的遊戲中，藝俊重跳也沒進步，被笑節奏不對、是不是故意的，淪為最後一名",
+    "keywords": [
+     "跳躍遊戲",
+     "最後一名"
+    ],
+    "queries": [
+     "藝俊 跳躍遊戲",
+     "藝俊 最後一名"
     ]
    }
   },
@@ -448,6 +618,43 @@
     "queries": [
      "PLAVE 把頭髮豎起來 吃星星遊戲",
      "PLAVE 把頭髮豎起來 身高"
+    ]
+   }
+  },
+  {
+   "start": 1965,
+   "ko": "플레이브 쿠폰을 알리자마자 협찬 의상 판매 사이트가 다운되고 은호는 기분 좋은 다운, 하민은 전 세계 광고주를 부른다",
+   "ja": {
+    "summary": "クーポンを案内した途端に提供衣装の販売サイトがダウンし、ウノは気持ちのいいダウンだと言い、ハミンは世界中の広告主に呼びかける",
+    "keywords": [
+     "サーバーダウン",
+     "PLLIの力"
+    ],
+    "queries": [
+     "ウノ サーバーダウン",
+     "ウノ PLLIの力"
+    ]
+   },
+   "en": {
+    "summary": "The moment they mention the PLAVE coupon, the clothing site crashes. The best kind of down, says Eunho, while Hamin calls on advertisers worldwide",
+    "keywords": [
+     "server down",
+     "PLLI power"
+    ],
+    "queries": [
+     "Eunho server down",
+     "Eunho PLLI power"
+    ]
+   },
+   "tw": {
+    "summary": "一公布PLAVE折扣券，贊助服裝網站就當機，銀虎說是開心的當機，河玟則呼喚全世界的廣告主",
+    "keywords": [
+     "網站當機",
+     "PLLI的威力"
+    ],
+    "queries": [
+     "銀虎 網站當機",
+     "銀虎 PLLI的威力"
     ]
    }
   },
@@ -528,78 +735,76 @@
    }
   },
   {
-   "start": 2263,
-   "ko": "예준이 만만한 상대로 지목돼 도발을 받는다",
+   "start": 2219,
+   "ko": "몸에 붙인 포스트잇 떨어뜨리기에서 만만하게 보였던 예준이 가장 많이 털어 내 압도적 1등을 하고 은호는 동작을 따라 해도 안 된다",
    "ja": {
-    "summary": "イェジュン、手ごわくない相手として指名され挑発を受ける",
+    "summary": "体につけた付箋を振り落とすゲームで、なめられていたイェジュンが圧倒的1位になり、ウノは動きをまねても落とせない",
     "keywords": [
-     "付箋ゲーム",
-     "挑発"
+     "付箋落とし",
+     "イェジュン1位"
     ],
     "queries": [
-     "イェジュン 付箋ゲーム 挑発",
-     "イェジュン 付箋ゲーム"
+     "イェジュン 付箋落とし",
+     "イェジュン イェジュン1位"
     ]
    },
    "en": {
-    "summary": "Yejun is challenged as an easy opponent",
+    "summary": "Yejun looked beatable at shaking off sticky notes, but wins by a landslide. Eunho copies his moves and still can’t do it",
     "keywords": [
-     "easy opponent",
-     "sticky note game",
-     "taunting opponent"
+     "sticky notes",
+     "Yejun wins"
     ],
     "queries": [
-     "Yejun easy opponent sticky note game",
-     "Yejun easy opponent"
+     "Yejun sticky notes",
+     "Yejun Yejun wins"
     ]
    },
    "tw": {
-    "summary": "藝俊被點名是好對付的對手而遭挑釁",
+    "summary": "甩掉身上便利貼的遊戲中，被小看的藝俊以壓倒性優勢奪冠，銀虎模仿動作也甩不掉",
     "keywords": [
-     "好對付的對手",
-     "便利貼遊戲",
-     "挑釁對手"
+     "甩便利貼",
+     "藝俊第一"
     ],
     "queries": [
-     "藝俊 好對付的對手 便利貼遊戲",
-     "藝俊 好對付的對手"
+     "藝俊 甩便利貼",
+     "藝俊 藝俊第一"
     ]
    }
   },
   {
-   "start": 2471,
-   "ko": "플레이브 다섯 멤버가 포스트잇 접착력이 약한 게 아니냐고 의심한다",
+   "start": 2483,
+   "ko": "포스트잇 떨어뜨리기에서 1등을 지킨 예준에게 노아가 몸으로 하는 걸 처음으로 잘하는 걸 발견했다며 몸 털기 1인자라고 축하한다",
    "ja": {
-    "summary": "メンバーたち、付箋の粘着力が弱いのではないかと疑う",
+    "summary": "付箋落としで1位のイェジュンに、ノアが体を使うことで初めて得意なものを発見したと、体振りの第一人者だと祝う",
     "keywords": [
-     "粘着力",
-     "付箋ゲーム"
+     "付箋落とし",
+     "体振り"
     ],
     "queries": [
-     "PLAVE 粘着力 付箋ゲーム",
-     "PLAVE 粘着力"
+     "イェジュン 付箋落とし",
+     "イェジュン 体振り"
     ]
    },
    "en": {
-    "summary": "The members suspect the sticky notes have weak adhesive",
+    "summary": "Good news, says Noah. They’ve found the first physical thing Yejun is good at, and hail him as the number one body shaker",
     "keywords": [
      "sticky notes",
-     "sticky note game"
+     "body shaking"
     ],
     "queries": [
-     "PLAVE sticky notes sticky note game",
-     "PLAVE sticky notes"
+     "Yejun sticky notes",
+     "Yejun body shaking"
     ]
    },
    "tw": {
-    "summary": "成員們懷疑便利貼的黏性太弱",
+    "summary": "藝俊穩坐甩便利貼第一，諾亞恭喜說終於發現他第一個擅長的肢體項目，封他為抖身第一人",
     "keywords": [
-     "黏性",
-     "便利貼遊戲"
+     "甩便利貼",
+     "抖身"
     ],
     "queries": [
-     "PLAVE 黏性 便利貼遊戲",
-     "PLAVE 黏性"
+     "藝俊 甩便利貼",
+     "藝俊 抖身"
     ]
    }
   },
@@ -965,42 +1170,76 @@
    }
   },
   {
-   "start": 4177,
-   "ko": "예준이 안무를 직접 땄느냐는 질문을 받는다",
+   "start": 4099,
+   "ko": "실기 평가에서 전소미의 Fast Forward를 춘 예준이 여성스러운 라인을 잘 살렸다는 안무가의 칭찬에 골반 쓰는 걸 좀 잘한다고 으쓱한다",
    "ja": {
-    "summary": "イェジュン、振付を自分で覚えたのか尋ねられる",
+    "summary": "実技評価でチョン・ソミの「Fast Forward」を踊ったイェジュンが、女性らしいラインをよく生かしたと褒められ、骨盤使いは得意だと得意げになる",
     "keywords": [
-     "自分で覚えた",
-     "ダンス実技審査",
-     "振付の評価"
+     "実技評価",
+     "「Fast Forward」"
     ],
     "queries": [
-     "イェジュン 自分で覚えた ダンス実技審査",
-     "イェジュン 自分で覚えた 振付の評価"
+     "イェジュン 実技評価",
+     "イェジュン 「Fast Forward」"
     ]
    },
    "en": {
-    "summary": "Yejun is asked if he picked up the choreography independently",
+    "summary": "Yejun performs Somi’s “Fast Forward” for his dance exam. Praised by the choreographer for the feminine lines, he notes that he’s rather good with his hips",
     "keywords": [
-     "choreography independently",
-     "dance evaluation",
-     "choreography feedback"
+     "dance exam",
+     "Fast Forward"
     ],
     "queries": [
-     "Yejun choreography independently dance evaluation",
-     "Yejun choreography independently choreography feedback"
+     "Yejun dance exam",
+     "Yejun Fast Forward"
     ]
    },
    "tw": {
-    "summary": "藝俊被問是否自己抓編舞動作",
+    "summary": "實技評鑑中藝俊跳全昭彌〈Fast Forward〉，被編舞老師稱讚女性線條抓得好，他得意說自己很會用骨盆",
     "keywords": [
-     "自己抓編舞動作",
-     "舞蹈實技評審",
-     "編舞評價"
+     "實技評鑑",
+     "〈Fast Forward〉"
     ],
     "queries": [
-     "藝俊 自己抓編舞動作 舞蹈實技評審",
-     "藝俊 自己抓編舞動作 編舞評價"
+     "藝俊 實技評鑑",
+     "藝俊 〈Fast Forward〉"
+    ]
+   }
+  },
+  {
+   "start": 4297,
+   "ko": "춤 서열 뒤에서 1위라고 소개한 은호가 Do you like that을 추고 안무가에게 몸치가 아니라 귀여운 것뿐이라는 평가를 받는다",
+   "ja": {
+    "summary": "ダンス序列は後ろから1位だと名乗ったウノが踊り、振付師からダンス音痴ではなくかわいいだけだと評価される",
+    "keywords": [
+     "実技評価",
+     "ダンス序列"
+    ],
+    "queries": [
+     "ウノ 実技評価",
+     "ウノ ダンス序列"
+    ]
+   },
+   "en": {
+    "summary": "Introducing himself as first from the bottom in dance, Eunho performs, and the choreographer rules that he’s no bad dancer, just cute",
+    "keywords": [
+     "dance exam",
+     "dance ranking"
+    ],
+    "queries": [
+     "Eunho dance exam",
+     "Eunho dance ranking"
+    ]
+   },
+   "tw": {
+    "summary": "自稱舞蹈排名倒數第一的銀虎跳完後，編舞老師評說他不是舞痴，只是太可愛",
+    "keywords": [
+     "實技評鑑",
+     "舞蹈排名"
+    ],
+    "queries": [
+     "銀虎 實技評鑑",
+     "銀虎 舞蹈排名"
     ]
    }
   },
@@ -1125,41 +1364,38 @@
   },
   {
    "start": 4835,
-   "ko": "노아가 자기 상징색이 보라색이라고 짚는다",
+   "ko": "챌린지를 추고 지친 노아의 입술이 보라색이라고 하자 노아는 상징색이 원래 보라색이라 그렇다고 태연하게 둘러댄다",
    "ja": {
-    "summary": "ノア、自分の担当カラーは紫だと指摘",
+    "summary": "チャレンジを踊って疲れたノアの唇が紫色だと言われ、ノアはシンボルカラーがもともと紫だからだと平然と言い訳する",
     "keywords": [
-     "紫",
-     "ダンス実技審査",
-     "振付の評価"
+     "紫の唇",
+     "シンボルカラー"
     ],
     "queries": [
-     "ノア 紫 ダンス実技審査",
-     "ノア 紫 振付の評価"
+     "ノア 紫の唇",
+     "ノア シンボルカラー"
     ]
    },
    "en": {
-    "summary": "Noah points out his signature color is purple",
+    "summary": "Worn out from the challenge, Noah has purple lips, someone notices. Purple’s always been his color, he replies coolly",
     "keywords": [
-     "purple",
-     "dance evaluation",
-     "choreography feedback"
+     "purple lips",
+     "signature color"
     ],
     "queries": [
-     "Noah purple dance evaluation",
-     "Noah purple choreography feedback"
+     "Noah purple lips",
+     "Noah signature color"
     ]
    },
    "tw": {
-    "summary": "諾亞指出自己的代表色是紫色",
+    "summary": "諾亞跳完挑戰累到嘴唇發紫，他卻泰然說因為自己的代表色本來就是紫色",
     "keywords": [
-     "紫色",
-     "舞蹈實技評審",
-     "編舞評價"
+     "嘴唇發紫",
+     "代表色"
     ],
     "queries": [
-     "諾亞 紫色 舞蹈實技評審",
-     "諾亞 紫色 編舞評價"
+     "諾亞 嘴唇發紫",
+     "諾亞 代表色"
     ]
    }
   },
@@ -1319,75 +1555,112 @@
   },
   {
    "start": 5609,
-   "ko": "하민이 녹음할 때 예준이 좋다고 했던 말을 재현한다",
+   "ko": "녹음할 때 너무 좋다고 칭찬하던 예준이 마이크 버튼을 안 뗀 채 이거 날려 주세요라고 하는 걸 다 들었다고 하민이 폭로하며 미트를 친다",
    "ja": {
-    "summary": "ハミン、録音時にイェジュンがよいと言った言葉を再現",
+    "summary": "録音中にすごくいいと褒めていたイェジュンが、ボタンを離さないまま「これ消してください」と言うのを全部聞いたと、ハミンがミットを打ちながら暴露する",
     "keywords": [
-     "再現",
-     "ショート動画"
+     "録音室",
+     "暴露"
     ],
     "queries": [
-     "ハミン 再現 ショート動画",
-     "ハミン 再現"
+     "ハミン 録音室",
+     "ハミン 暴露"
     ]
    },
    "en": {
-    "summary": "Hamin reenacts Yejun saying it was good during recording",
+    "summary": "During recording Yejun gushed, “So good!” then, with the talkback button still down, said, “Delete that.” Hamin heard everything, and punches the mitts as he tells it",
     "keywords": [
-     "recording",
-     "short video"
+     "recording booth",
+     "exposé"
     ],
     "queries": [
-     "Hamin recording short video",
-     "Hamin recording"
+     "Hamin recording booth",
+     "Hamin exposé"
     ]
    },
    "tw": {
-    "summary": "河玟重現錄音時藝俊說好的錄音對話",
+    "summary": "河玟邊打拳靶邊爆料，錄音時藝俊誇說太好了，卻忘了放開通話鍵，接著說「這個刪掉」被他全聽到",
     "keywords": [
-     "錄音對話",
-     "短影音"
+     "錄音室",
+     "爆料"
     ],
     "queries": [
-     "河玟 錄音對話 短影音",
-     "河玟 錄音對話"
+     "河玟 錄音室",
+     "河玟 爆料"
     ]
    }
   },
   {
-   "start": 5759,
-   "ko": "하민이 한 번만 더 해보고 싶다던 당시 상황을 꺼낸다",
+   "start": 5657,
+   "ko": "하민의 영어 발음 때문에 가사의 스토리를 이야기로 바꿀까 고민한 예준 이야기가 나오자 하민은 메이플 스토리만 했는데 발음이 어때서라고 억울해한다",
    "ja": {
-    "summary": "ハミン、もう一回だけやってみたいと言った時の状況を振り返る",
+    "summary": "ハミンの英語の発音のせいで歌詞の「ストーリー」を変えようか悩んだ話が出て、ハミンは「メイプルストーリー」をやってきたのに発音のどこが悪いのかと悔しがる",
     "keywords": [
-     "一回だけ",
-     "ショート動画"
+     "「ストーリー」の発音",
+     "「メイプルストーリー」"
     ],
     "queries": [
-     "ハミン 一回だけ ショート動画",
-     "ハミン 一回だけ"
+     "ハミン 「ストーリー」の発音",
+     "ハミン 「メイプルストーリー」"
     ]
    },
    "en": {
-    "summary": "Hamin recalls wanting to try one more take",
+    "summary": "Yejun had considered replacing “story” in the lyrics over Hamin’s pronunciation. What’s wrong with it? I grew up on MapleStory! he protests",
     "keywords": [
-     "one more take",
-     "short video"
+     "“story” pronunciation",
+     "MapleStory"
     ],
     "queries": [
-     "Hamin one more take short video",
-     "Hamin one more take"
+     "Hamin “story” pronunciation",
+     "Hamin MapleStory"
     ]
    },
    "tw": {
-    "summary": "河玟提起當時想再錄一次的情況",
+    "summary": "聽說藝俊因為河玟的發音考慮把歌詞的「story」換掉，河玟委屈說自己從小玩《楓之谷》（MapleStory），發音哪裡不好",
     "keywords": [
-     "再錄一次",
-     "短影音"
+     "story發音",
+     "《楓之谷》"
     ],
     "queries": [
-     "河玟 再錄一次 短影音",
-     "河玟 再錄一次"
+     "河玟 story發音",
+     "河玟 《楓之谷》"
+    ]
+   }
+  },
+  {
+   "start": 5735,
+   "ko": "예준이 이미 좋은 트랙이 다섯 개 있는데 그건 6등이었고 좋다고 해야 더 잘 나온다고 해명하지만 변명할수록 불리하다는 말을 듣는다",
+   "ja": {
+    "summary": "イェジュンが、すでに良いテイクが5つあってあれは6位だったし、褒めたほうがうまくいくと釈明するが、言い訳するほど不利だと言われる",
+    "keywords": [
+     "釈明",
+     "ディレクション"
+    ],
+    "queries": [
+     "イェジュン 釈明",
+     "イェジュン ディレクション"
+    ]
+   },
+   "en": {
+    "summary": "Yejun defends himself. There were already five better takes, that one was sixth, and praise gets better results. The more he explains, the worse it looks",
+    "keywords": [
+     "defense",
+     "vocal directing"
+    ],
+    "queries": [
+     "Yejun defense",
+     "Yejun vocal directing"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊辯解說已有五個好音軌，那個是第六名，而且要誇才會唱得更好，卻被說越解釋越不利",
+    "keywords": [
+     "辯解",
+     "錄音指導"
+    ],
+    "queries": [
+     "藝俊 辯解",
+     "藝俊 錄音指導"
     ]
    }
   },
@@ -1513,81 +1786,75 @@
   },
   {
    "start": 6164,
-   "ko": "밤비와 은호가 빌린 옷을 말린 뒤 다시 세탁하는 과정까지 따진다",
+   "ko": "빌린 반바지를 손세탁에 드라이클리닝까지 해서 돌려주느라 늦었다는 은호에게 밤비가 한두 번 밴 냄새가 아니었다고 해 억지라는 항의를 받는다",
    "ja": {
-    "summary": "借りた服を乾かしてからもう一度洗濯した流れまで、バンビとウノの話を細かく確かめる",
+    "summary": "借りた短パンを手洗いにドライクリーニングまでして遅れたと言うウノに、バンビが1、2回ついた匂いではなかったと言い、言いがかりだと抗議される",
     "keywords": [
-     "洗濯",
-     "Nike",
-     "短パン貸し借り"
+     "短パン",
+     "匂い"
     ],
     "queries": [
-     "バンビ 洗濯 Nike",
-     "バンビ 洗濯 短パン貸し借り"
+     "バンビ 短パン",
+     "バンビ 匂い"
     ]
    },
    "en": {
-    "summary": "The story of Bamby lending Eunho clothes is traced all the way through drying them and washing them again",
+    "summary": "Eunho says returning the shorts took so long because of hand washing and dry cleaning. Bamby counters that the smell was no one-time thing. Slander! cries Eunho",
     "keywords": [
-     "washing them again",
-     "Nike",
-     "borrowed shorts"
+     "shorts",
+     "smell"
     ],
     "queries": [
-     "Bamby washing them again Nike",
-     "Bamby washing them again borrowed shorts"
+     "Bamby shorts",
+     "Bamby smell"
     ]
    },
    "tw": {
-    "summary": "連銀虎向斑比借的衣服晾乾後又重新洗過的過程都追問",
+    "summary": "銀虎說短褲又手洗又乾洗才還得慢，斑比卻說那味道不是一兩次沾上的，銀虎抗議是胡說",
     "keywords": [
-     "重新清洗",
-     "Nike",
-     "借短褲"
+     "短褲",
+     "味道"
     ],
     "queries": [
-     "銀虎 重新清洗 Nike",
-     "銀虎 重新清洗 借短褲"
+     "斑比 短褲",
+     "斑比 味道"
     ]
    }
   },
   {
    "start": 6278,
-   "ko": "은호가 시원한 방에서 사라졌다가 소금방에서 자는 모습으로 발견된다",
+   "ko": "사우나 소금방에서 땀범벅으로 잔 밤비가 왜 안 깨웠냐고 따지자 은호는 노폐물이 빠져 건강해진 거라고 하고 밤비는 어쩐지 개운했다며 설득된다",
    "ja": {
-    "summary": "ウノ、涼しい部屋から消え塩サウナで寝ているところを発見される",
+    "summary": "サウナの塩部屋で汗だくで寝たバンビがなぜ起こさなかったのかと詰めると、ウノは老廃物が出て健康になったのだと言い、バンビは納得してしまう",
     "keywords": [
-     "塩サウナ",
-     "睡眠",
-     "昼寝"
+     "サウナ",
+     "言いくるめ"
     ],
     "queries": [
-     "ウノ 塩サウナ 睡眠",
-     "ウノ 塩サウナ 昼寝"
+     "ウノ サウナ",
+     "ウノ 言いくるめ"
     ]
    },
    "en": {
-    "summary": "Eunho is found asleep in the salt sauna after disappearing from a cool room",
+    "summary": "Why didn’t you wake me from that salt room, soaked in sweat? demands Bamby. That was toxins leaving, you got healthier, says Eunho, and Bamby is persuaded",
     "keywords": [
-     "salt sauna",
-     "sleeping",
-     "nap"
+     "sauna",
+     "talked into it"
     ],
     "queries": [
-     "Eunho salt sauna sleeping",
-     "Eunho salt sauna nap"
+     "Eunho sauna",
+     "Eunho talked into it"
     ]
    },
    "tw": {
-    "summary": "銀虎從涼房消失後被發現在鹽房睡覺",
+    "summary": "斑比質問為何沒叫醒在鹽房睡到滿身大汗的他，銀虎說是排出廢物變健康了，斑比竟被說服",
     "keywords": [
-     "鹽房",
-     "睡覺",
-     "午睡"
+     "三溫暖",
+     "被說服"
     ],
     "queries": [
-     "銀虎 鹽房 睡覺",
-     "銀虎 鹽房 午睡"
+     "銀虎 三溫暖",
+     "銀虎 被說服"
     ]
    }
   },
@@ -1710,6 +1977,80 @@
     "queries": [
      "藝俊 bilibili 喊名字",
      "藝俊 bilibili 名字留言"
+    ]
+   }
+  },
+  {
+   "start": 6824,
+   "ko": "찜질방 내기 비용을 반씩 내기로 했는데 은호가 70%만 보냈다고 노아가 폭로하자 멤버들이 횡령에 상습범이라고 몰아간다",
+   "ja": {
+    "summary": "サウナの賭けの費用を半分ずつ払うはずが、ウノが7割しか送らなかったとノアが暴露し、横領の常習犯だと責められる",
+    "keywords": [
+     "割り勘",
+     "横領"
+    ],
+    "queries": [
+     "ノア 割り勘",
+     "ノア 横領"
+    ]
+   },
+   "en": {
+    "summary": "They’d split the sauna bet, yet Eunho sent only 70 percent of his share, reveals Noah. Embezzlement! Repeat offender! comes the verdict",
+    "keywords": [
+     "splitting the bill",
+     "embezzlement"
+    ],
+    "queries": [
+     "Noah splitting the bill",
+     "Noah embezzlement"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞爆料三溫暖打賭說好各付一半，銀虎卻只匯了七成，被大家指為侵占慣犯",
+    "keywords": [
+     "分帳",
+     "侵占"
+    ],
+    "queries": [
+     "諾亞 分帳",
+     "諾亞 侵占"
+    ]
+   }
+  },
+  {
+   "start": 6874,
+   "ko": "동생들이 절대 밥을 못 사게 하는 예준도 내기라고 하면 꼭 응한다는 걸 알아낸 하민이 가위바위보를 걸어 결국 밥을 샀다고 한다",
+   "ja": {
+    "summary": "弟たちに絶対おごらせないイェジュンも勝負と言えば必ず乗ると気づいたハミンが、じゃんけんを仕掛けてついにごちそうしたと話す",
+    "keywords": [
+     "イェジュンの扱い方",
+     "勝負"
+    ],
+    "queries": [
+     "ハミン イェジュンの扱い方",
+     "ハミン 勝負"
+    ]
+   },
+   "en": {
+    "summary": "Yejun never lets the younger ones pay, but Hamin found the trick. He can’t refuse a bet, so one round of rock-paper-scissors later, Hamin got to treat him",
+    "keywords": [
+     "handling Yejun",
+     "bet"
+    ],
+    "queries": [
+     "Hamin handling Yejun",
+     "Hamin bet"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊從不讓弟弟們請客，但河玟發現他一聽到打賭就會接受，於是用猜拳成功請他吃飯",
+    "keywords": [
+     "藝俊使用法",
+     "打賭"
+    ],
+    "queries": [
+     "河玟 藝俊使用法",
+     "河玟 打賭"
     ]
    }
   },

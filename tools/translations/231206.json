@@ -4,43 +4,38 @@
  "episodes": [
   {
    "start": 101,
-   "ko": "노아와 은호가 개인 방송으로 돌아왔다고 장난스럽게 소개한다",
+   "ko": "은호가 도우노의 고민타파라며 혼자 하는 개인 방송인 척 시작하지만 뒤에 숨은 노아의 반짝이는 머리가 먼저 보여 바로 들킨다",
    "ja": {
-    "summary": "ノアとウノが個人配信に戻ってきたと冗談めかして紹介する",
+    "summary": "ウノが「ドウノのお悩み打破」だと1人の個人配信のふりで始めるが、後ろに隠れたノアの輝く髪が先に見えてすぐばれる",
     "keywords": [
-     "個人配信",
-     "オープニング",
-     "冗談",
-     "隠れ配信"
+     "個人配信のふり",
+     "かくれんぼ"
     ],
     "queries": [
-     "ノア 個人配信 オープニング",
-     "ウノ 個人配信 冗談"
+     "ウノ 個人配信のふり",
+     "ウノ かくれんぼ"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho jokingly introduce their live as a solo broadcast before revealing they are together",
+    "summary": "Eunho opens as if it’s his own solo advice show, but Noah, hiding behind him, is given away at once by his sparkly hair",
     "keywords": [
-     "solo broadcast",
-     "opening",
-     "surprise"
+     "fake solo stream",
+     "hiding"
     ],
     "queries": [
-     "Noah solo broadcast opening",
-     "Eunho solo broadcast joke"
+     "Eunho fake solo stream",
+     "Eunho hiding"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎開玩笑說這是個人直播，結果很快就被抓包其實兩人都在",
+    "summary": "銀虎裝成自己的個人直播、幫大家解決煩惱開場，躲在後面的諾亞卻因閃亮的頭髮馬上穿幫",
     "keywords": [
-     "個人直播",
-     "開場",
-     "玩笑",
-     "破功"
+     "假個播",
+     "躲藏"
     ],
     "queries": [
-     "諾亞 個人直播 開場",
-     "銀虎 個人直播 玩笑"
+     "銀虎 假個播",
+     "銀虎 躲藏"
     ]
    }
   },
@@ -131,45 +126,76 @@
    }
   },
   {
-   "start": 476,
-   "ko": "노아와 은호가 전구 아래를 자세히 보라고 한다",
+   "start": 411,
+   "ko": "노아가 소파 위 담요를 할머니가 TV를 보며 손짓 마법으로 떠 주신 거라고 자랑하고 담요에 그려진 포징이와 파카를 소개한다",
    "ja": {
-    "summary": "ノアとウノが電球の下にあるシーグリの箱を詳しく見るよう促す",
+    "summary": "ノアがソファの上のブランケットを、祖母がテレビを見ながら手の魔法で編んでくれたものだと自慢し、描かれたポジンイとパカを紹介する",
     "keywords": [
-     "電球",
-     "シーグリ",
-     "装飾",
-     "数量"
+     "ノアの祖母",
+     "ブランケット"
     ],
     "queries": [
-     "ノア 電球 シーグリ",
-     "ウノ 電球 装飾"
+     "ノア ノアの祖母",
+     "ノア ブランケット"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho tell viewers to look under the light bulbs at the box and reassure fans about Season’s Greetings stock",
+    "summary": "The blanket on the sofa? Noah’s grandma knitted it with a wave of her magic hand while watching TV. He introduces Pojingi and Paka on it",
     "keywords": [
-     "light bulbs",
-     "box",
-     "Season’s Greetings",
-     "stock"
+     "Noah’s grandma",
+     "blanket"
     ],
     "queries": [
-     "Noah light bulbs box",
-     "Eunho Season’s Greetings stock"
+     "Noah Noah’s grandma",
+     "Noah blanket"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎要大家看燈泡下方的盒子，並安撫粉絲不用擔心年曆組備貨",
+    "summary": "諾亞炫耀沙發上的毯子是奶奶邊看電視邊用手勢魔法織的，還介紹上面的Pojingi和Paka",
     "keywords": [
-     "燈泡",
-     "盒子",
-     "年曆組",
-     "備貨"
+     "諾亞奶奶",
+     "毯子"
     ],
     "queries": [
-     "諾亞 燈泡 盒子",
-     "銀虎 年曆組 備貨"
+     "諾亞 諾亞奶奶",
+     "諾亞 毯子"
+    ]
+   }
+  },
+  {
+   "start": 476,
+   "ko": "노아와 은호가 전구 아래 놓인 상자가 시즌그리팅이라고 알리고 모두가 살 수 있게 넉넉히 준비하니 품절 걱정은 하지 말라고 한다",
+   "ja": {
+    "summary": "ノアとウノが、電球の下の箱がシーズングリーティングだと知らせ、みんなが買えるよう十分用意するので品切れの心配はいらないと言う",
+    "keywords": [
+     "シーズングリーティング",
+     "グッズ"
+    ],
+    "queries": [
+     "ノア シーズングリーティング",
+     "ノア グッズ"
+    ]
+   },
+   "en": {
+    "summary": "That box under the lights is the season’s greetings set, reveal Noah and Eunho. There’ll be plenty for everyone, so don’t worry about it selling out",
+    "keywords": [
+     "season’s greetings",
+     "merch"
+    ],
+    "queries": [
+     "Noah season’s greetings",
+     "Noah merch"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎介紹燈泡下的箱子就是年曆周邊，會準備充足讓大家都買得到，不用擔心售完",
+    "keywords": [
+     "年曆周邊",
+     "周邊"
+    ],
+    "queries": [
+     "諾亞 年曆周邊",
+     "諾亞 周邊"
     ]
    }
   },
@@ -212,6 +238,43 @@
     "queries": [
      "諾亞 二次預購 追加生產",
      "銀虎 二次預購 魔法"
+    ]
+   }
+  },
+  {
+   "start": 591,
+   "ko": "노아 할머니에게 마법을 받으러 간 상황극에서 은호가 도이클 잭슨이라고 이름을 대고 춤까지 추자 할머니 역을 맡은 노아가 마법을 하나 내린다",
+   "ja": {
+    "summary": "ノアの祖母に魔法をもらいに行くコントで、ウノが「ドイクル・ジャクソン」と名乗って踊ると、祖母役のノアが魔法を1つ授ける",
+    "keywords": [
+     "コント",
+     "魔法"
+    ],
+    "queries": [
+     "ノア コント",
+     "ノア 魔法"
+    ]
+   },
+   "en": {
+    "summary": "In a skit where he seeks magic from Noah’s grandma, Eunho introduces himself as “Do-ichael Jackson” and dances. Noah, as Grandma, grants him a spell",
+    "keywords": [
+     "skit",
+     "magic"
+    ],
+    "queries": [
+     "Noah skit",
+     "Noah magic"
+    ]
+   },
+   "tw": {
+    "summary": "在向諾亞奶奶求魔法的情境劇裡，銀虎自稱「麥可傑克森」的都氏版還跳起舞，飾演奶奶的諾亞便賜他一個魔法",
+    "keywords": [
+     "情境劇",
+     "魔法"
+    ],
+    "queries": [
+     "諾亞 情境劇",
+     "諾亞 魔法"
     ]
    }
   },
@@ -259,88 +322,150 @@
    }
   },
   {
-   "start": 977,
-   "ko": "노아가 특유의 말투로 멤버들에게 영향을 준 주인공으로 꼽힌다",
+   "start": 868,
+   "ko": "스포를 너무 해서 혼날 줄 알고 예준의 전화를 받았더니 정작 예준이 먼저 신곡 가사를 흥얼거려 은호와 노아가 깜짝 놀란다",
    "ja": {
-    "summary": "ノア特有の話し方がメンバーに広まり、「ノミョドゥルダ」とからかわれる",
+    "summary": "ネタバレしすぎて怒られると思いイェジュンの電話に出ると、当の本人が先に新曲の歌詞を口ずさみ、ウノとノアが驚く",
     "keywords": [
-     "話し方",
-     "スタイル",
-     "影響",
-     "練習"
+     "イェジュンから電話",
+     "ネタバレ"
     ],
     "queries": [
-     "ノア 話し方 スタイル",
-     "ウノ 話し方 影響"
+     "イェジュン イェジュンから電話",
+     "イェジュン ネタバレ"
     ]
    },
    "en": {
-    "summary": "Noah’s casual speech style rubs off on the members, who joke that they are absorbing his vibe",
+    "summary": "Expecting a scolding for too many spoilers, Eunho and Noah take Yejun’s call, only for Yejun to start humming lyrics from the new song himself",
     "keywords": [
-     "speech style",
-     "influence",
-     "practice",
-     "banter"
+     "Yejun calls",
+     "spoiler"
     ],
     "queries": [
-     "Noah speech style",
-     "Eunho speech style influence"
+     "Yejun Yejun calls",
+     "Yejun spoiler"
     ]
    },
    "tw": {
-    "summary": "諾亞特有的說話方式影響了成員，大家笑稱自己被他的風格同化了",
+    "summary": "以為爆太多雷要挨罵，接起藝俊的電話，沒想到他自己先哼起新歌歌詞，銀虎和諾亞嚇了一跳",
     "keywords": [
-     "說話方式",
-     "風格",
-     "影響",
-     "練習"
+     "藝俊來電",
+     "爆雷"
     ],
     "queries": [
-     "諾亞 說話方式 風格",
-     "銀虎 說話方式 影響"
+     "藝俊 藝俊來電",
+     "藝俊 爆雷"
     ]
    }
   },
   {
-   "start": 1155,
-   "ko": "예준이 리더로서 어떤 반응을 보일지 궁금증을 모은다",
+   "start": 977,
+   "ko": "스포도 할 수 있잖아라며 부쩍 느슨해진 예준에게 은호와 노아가 노며들었다고 하자 예준도 이게 편하다며 인정한다",
    "ja": {
-    "summary": "イェジュンがリーダーとしてどんな反応を見せるか気になり、ハミンの電話の話でも盛り上がる",
+    "summary": "「ネタバレだってできるじゃん」とすっかり緩くなったイェジュンに、ウノとノアがノアに染まったと言うと、本人もこの方が楽だと認める",
     "keywords": [
-     "リーダー",
-     "反応",
-     "通話",
-     "順番"
+     "ノア化",
+     "できるじゃん"
     ],
     "queries": [
-     "イェジュン リーダー 反応",
-     "ハミン 通話 リーダー"
+     "イェジュン ノア化",
+     "イェジュン できるじゃん"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho wonder how leader Yejun will react, joking about hanging up on Hamin’s call",
+    "summary": "“You can drop spoilers too!” Yejun’s gone so loose that Eunho and Noah say he’s been Noah-fied. It’s more comfortable this way, he admits",
     "keywords": [
-     "leader",
-     "reaction",
-     "phone call",
-     "banter"
+     "Noah-fied",
+     "You can do it"
     ],
     "queries": [
-     "Yejun leader reaction",
-     "Hamin phone call leader"
+     "Yejun Noah-fied",
+     "Yejun You can do it"
     ]
    },
    "tw": {
-    "summary": "兩人好奇隊長藝俊會有什麼反應，還開玩笑說要掛掉河玟的電話",
+    "summary": "連「爆雷也可以的嘛」都說出口、變得好隨性的藝俊，被銀虎和諾亞說被諾亞同化了，他也承認這樣比較輕鬆",
     "keywords": [
-     "隊長",
-     "反應",
-     "通話",
-     "玩笑"
+     "被諾亞同化",
+     "你可以的嘛"
     ],
     "queries": [
-     "藝俊 隊長 反應",
-     "河玟 通話 隊長"
+     "藝俊 被諾亞同化",
+     "藝俊 你可以的嘛"
+    ]
+   }
+  },
+  {
+   "start": 1087,
+   "ko": "예준을 노라인으로 끌어들이면 하민도 딸려 오고 혼자 남은 밤비도 결국 들어올 거라며 노아와 은호가 큰 그림을 그린다",
+   "ja": {
+    "summary": "イェジュンをノラインに引き込めばハミンも付いてきて、1人残ったバンビも結局入るはずだと、ノアとウノが壮大な計画を描く",
+    "keywords": [
+     "ノライン",
+     "勧誘計画"
+    ],
+    "queries": [
+     "ノア ノライン",
+     "ノア 勧誘計画"
+    ]
+   },
+   "en": {
+    "summary": "Win Yejun over to No line and Hamin comes along. Then lonely Bamby will join too. Noah and Eunho lay out the grand plan",
+    "keywords": [
+     "No line",
+     "recruiting plan"
+    ],
+    "queries": [
+     "Noah No line",
+     "Noah recruiting plan"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎盤算著只要把藝俊拉進諾line，河玟就會跟來，落單的斑比最後也會加入",
+    "keywords": [
+     "諾line",
+     "招攬計畫"
+    ],
+    "queries": [
+     "諾亞 諾line",
+     "諾亞 招攬計畫"
+    ]
+   }
+  },
+  {
+   "start": 1167,
+   "ko": "하민의 마음은 이미 노라인이라는 말에 하민이 바로 전화를 걸어 거짓 방송 하지 말라고 항의하다 노아의 노래 흉내를 내며 같이 웃는다",
+   "ja": {
+    "summary": "ハミンの心はもうノラインだと言うと、本人がすぐ電話をかけてきて嘘の放送をするなと抗議するが、ノアの歌をまねて一緒に笑う",
+    "keywords": [
+     "ハミンから電話",
+     "抗議"
+    ],
+    "queries": [
+     "ハミン ハミンから電話",
+     "ハミン 抗議"
+    ]
+   },
+   "en": {
+    "summary": "Hamin’s heart already belongs to No line, they claim. He calls in at once. Stop broadcasting lies! Then he mimics Noah’s singing and they all laugh",
+    "keywords": [
+     "Hamin calls in",
+     "protest"
+    ],
+    "queries": [
+     "Hamin Hamin calls in",
+     "Hamin protest"
+    ]
+   },
+   "tw": {
+    "summary": "聽到「河玟的心早就是諾line的了」，河玟立刻來電抗議別播假消息，接著又模仿諾亞唱歌，大家笑成一團",
+    "keywords": [
+     "河玟來電",
+     "抗議"
+    ],
+    "queries": [
+     "河玟 河玟來電",
+     "河玟 抗議"
     ]
    }
   },
@@ -388,6 +513,43 @@
    }
   },
   {
+   "start": 1389,
+   "ko": "컴백 스포를 해 달라는 말에 노아와 은호가 다음 주, 2주 뒤, 5개월, 8개월이라며 일부러 헷갈리게 날짜를 쏟아낸다",
+   "ja": {
+    "summary": "カムバックのネタバレを求められ、ノアとウノが来週、2週間後、5か月、8か月とわざと混乱させる日付を並べる",
+    "keywords": [
+     "カムバックのネタバレ",
+     "偽の日付"
+    ],
+    "queries": [
+     "ノア カムバックのネタバレ",
+     "ノア 偽の日付"
+    ]
+   },
+   "en": {
+    "summary": "Asked to spill the comeback date, Noah and Eunho throw out next week, two weeks, five months, eight months, all to confuse everyone",
+    "keywords": [
+     "comeback spoiler",
+     "fake dates"
+    ],
+    "queries": [
+     "Noah comeback spoiler",
+     "Noah fake dates"
+    ]
+   },
+   "tw": {
+    "summary": "被要求爆雷回歸日期，諾亞和銀虎故意亂說下週、2週後、5個月、8個月來混淆大家",
+    "keywords": [
+     "回歸爆雷",
+     "假日期"
+    ],
+    "queries": [
+     "諾亞 回歸爆雷",
+     "諾亞 假日期"
+    ]
+   }
+  },
+  {
    "start": 1477,
    "ko": "은호와 노아가 은호의 웃음소리가 노아와 똑같아졌다는 댓글을 읽는다",
    "ja": {
@@ -431,87 +593,150 @@
    }
   },
   {
-   "start": 1688,
-   "ko": "노아와 은호가 상호작용은 다섯 명이 함께할 때 가장 빛난다고 한다",
+   "start": 1634,
+   "ko": "예라인이 노며들고 있다는 게 무슨 소리냐고 전화한 밤비에게 노아와 은호가 다섯 명이 노라인으로 인수합병되는 거라고 하자 밤비가 밤라인은 끝까지 간다고 버틴다",
    "ja": {
-    "summary": "ノアとウノが5人そろったときの相互作用が一番輝くと話し、ラインの帰属ネタで遊ぶ",
+    "summary": "イェラインがノアに染まっているとはどういうことかと電話してきたバンビに、ノアとウノが5人がノラインに買収合併されるのだと言うと、バンビはバムラインは最後まで続くと粘る",
     "keywords": [
-     "5人",
-     "相互作用",
-     "ライン",
-     "冗談"
+     "バンビから電話",
+     "買収合併"
     ],
     "queries": [
-     "ノア 5人 相互作用",
-     "ウノ ライン 冗談"
+     "バンビ バンビから電話",
+     "バンビ 買収合併"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho say interaction shines brightest with all five members while joking about line affiliations",
+    "summary": "Bamby calls. What’s this about Ye line being Noah-fied? It’s a merger, all five under No line, say Noah and Eunho. Bam line goes on to the end! he holds firm",
     "keywords": [
-     "five members",
-     "interaction",
-     "line"
+     "Bamby calls in",
+     "merger"
     ],
     "queries": [
-     "Noah five members interaction",
-     "Eunho line joke"
+     "Bamby Bamby calls in",
+     "Bamby merger"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎說五個人一起互動最耀眼，還拿小分隊歸屬開玩笑",
+    "summary": "斑比打電話問「藝line被同化」是什麼意思，諾亞和銀虎說五人要併購進諾line，斑比堅持斑line會撐到最後",
     "keywords": [
-     "五人",
-     "互動",
-     "分隊",
-     "玩笑"
+     "斑比來電",
+     "併購"
     ],
     "queries": [
-     "諾亞 五人 互動",
-     "銀虎 分隊 玩笑"
+     "斑比 斑比來電",
+     "斑比 併購"
     ]
    }
   },
   {
-   "start": 1911,
-   "ko": "하민이 오토튠 노래방의 계기가 된 곡을 추천했다고 소개된다",
+   "start": 1793,
+   "ko": "통화하던 밤비가 졸린 나머지 말이 안 되는 소리를 늘어놓자 노아와 은호가 그대로 침대로 직진하라며 재운다",
    "ja": {
-    "summary": "ハミンがオートチューンカラオケのきっかけになった曲を勧めたと紹介される",
+    "summary": "電話中のバンビが眠さのあまり支離滅裂なことを言い出し、ノアとウノがそのままベッドへ直進しろと寝かせる",
     "keywords": [
-     "リクエスト",
-     "カラオケ",
-     "オートチューン",
-     "狼"
+     "バンビから電話",
+     "寝ぼけ"
     ],
     "queries": [
-     "ハミン リクエスト カラオケ",
-     "ノア オートチューン カラオケ"
+     "バンビ バンビから電話",
+     "バンビ 寝ぼけ"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho introduce the Auto-Tune karaoke segment, noting Hamin suggested the song that sparked it",
+    "summary": "Bamby gets so sleepy on the phone that he stops making sense. Go straight ahead, right into bed! order Noah and Eunho",
     "keywords": [
-     "request",
-     "karaoke",
-     "Auto-Tune",
-     "wolf"
+     "Bamby calls in",
+     "half-asleep"
     ],
     "queries": [
-     "Hamin karaoke request",
-     "Noah Auto-Tune karaoke"
+     "Bamby Bamby calls in",
+     "Bamby half-asleep"
     ]
    },
    "tw": {
-    "summary": "兩人介紹Auto-TuneKTV環節，提到是河玟推薦了促成這企劃的歌",
+    "summary": "講電話的斑比睏到語無倫次，諾亞和銀虎叫他直直往前走、直接上床睡覺",
     "keywords": [
-     "點歌",
-     "KTV",
-     "Auto-Tune",
-     "狼"
+     "斑比來電",
+     "睏到語無倫次"
     ],
     "queries": [
-     "河玟 KTV 點歌",
-     "諾亞 Auto-Tune KTV"
+     "斑比 斑比來電",
+     "斑比 睏到語無倫次"
+    ]
+   }
+  },
+  {
+   "start": 1869,
+   "ko": "노라인은 늘 깨어 있다고 큰소리치던 은호가 눈이 충혈됐다는 말에 피곤해서가 아니라 원래 눈 색이 빨간 거라고 둘러댄다",
+   "ja": {
+    "summary": "ノラインはいつも目が冴えていると豪語するウノが、充血していると言われ、疲れではなくもともと赤い瞳なのだとごまかす",
+    "keywords": [
+     "充血",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ 充血",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "No line is always wide awake! boasts Eunho. Your eyes are bloodshot, he’s told. That’s not fatigue, just my eye color, he insists",
+    "keywords": [
+     "bloodshot eyes",
+     "excuses"
+    ],
+    "queries": [
+     "Eunho bloodshot eyes",
+     "Eunho excuses"
+    ]
+   },
+   "tw": {
+    "summary": "誇口諾line永遠清醒的銀虎被說眼睛充血，辯稱不是累，是本來瞳色就是紅的",
+    "keywords": [
+     "眼睛充血",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 眼睛充血",
+     "銀虎 藉口"
+    ]
+   }
+  },
+  {
+   "start": 1927,
+   "ko": "방송 때마다 오토튠을 걸어 달라고 조르던 노아의 소원이 드디어 이뤄져 힙한 노래를 부르는 오토튠 노래방이 열린다",
+   "ja": {
+    "summary": "配信のたびにオートチューンをかけてとせがんでいたノアの願いがついに叶い、ヒップな曲を歌うオートチューンカラオケが始まる",
+    "keywords": [
+     "オートチューン",
+     "カラオケ"
+    ],
+    "queries": [
+     "ノア オートチューン",
+     "ノア カラオケ"
+    ]
+   },
+   "en": {
+    "summary": "Noah has begged for Auto-Tune on every stream, and his wish finally comes true. Welcome to Auto-Tune karaoke!",
+    "keywords": [
+     "Auto-Tune",
+     "karaoke"
+    ],
+    "queries": [
+     "Noah Auto-Tune",
+     "Noah karaoke"
+    ]
+   },
+   "tw": {
+    "summary": "每次直播都拜託開Auto-Tune的諾亞終於如願，開起專唱嘻哈風歌曲的Auto-Tune KTV",
+    "keywords": [
+     "Auto-Tune",
+     "KTV"
+    ],
+    "queries": [
+     "諾亞 Auto-Tune",
+     "諾亞 KTV"
     ]
    }
   },
@@ -817,45 +1042,39 @@
    }
   },
   {
-   "start": 2996,
-   "ko": "예준이 플리들이 예준의 랩을 들어 봤는지 묻는다",
+   "start": 2980,
+   "ko": "예라인은 힙한 느낌을 모른다고 놀리던 은호가 자기라면 너의 바다를 동해 바다로 갈까 서해 바다로 갈까 운전은 내가 할게라고 불렀을 거라며 즉석에서 랩을 한다",
    "ja": {
-    "summary": "イェジュンのラップをPLLIが聴いたことがあるか話題になり、海ネタでからかう",
+    "summary": "イェラインはヒップさが分からないとからかうウノが、自分なら「君の海」を「東海に行こうか、西海に行こうか、運転は僕がする」と歌ったはずだと即興でラップする",
     "keywords": [
-     "ラップ",
-     "イェライン",
-     "モノマネ",
-     "オートチューン"
+     "「君の海」",
+     "ヒップホップ版"
     ],
     "queries": [
-     "イェジュン ラップ モノマネ",
-     "ノア イェライン ラップ"
+     "ウノ 「君の海」",
+     "ウノ ヒップホップ版"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho ask if PLLI have heard Yejun rap and tease his ocean-themed singing style",
+    "summary": "Ye line just doesn’t get hip, teases Eunho. His “Your Sea” would go “East Sea or West Sea? Say the word, I’ll drive,” he raps on the spot",
     "keywords": [
-     "rap",
-     "Ye line",
-     "impression",
-     "Auto-Tune"
+     "Your Sea",
+     "hip-hop version"
     ],
     "queries": [
-     "Yejun rap impression",
-     "Eunho Ye line rap"
+     "Eunho Your Sea",
+     "Eunho hip-hop version"
     ]
    },
    "tw": {
-    "summary": "兩人聊起PLLI聽過藝俊唱饒舌嗎，還拿大海風格模仿他",
+    "summary": "笑藝line不懂嘻哈的銀虎說，換成自己會把〈你的海〉唱成「去東海還是西海？我來開車」，當場饒舌",
     "keywords": [
-     "饒舌",
-     "藝line",
-     "模仿",
-     "Auto-Tune"
+     "〈你的海〉",
+     "嘻哈版"
     ],
     "queries": [
-     "藝俊 饒舌 模仿",
-     "銀虎 藝line 饒舌"
+     "銀虎 〈你的海〉",
+     "銀虎 嘻哈版"
     ]
    }
   },
@@ -1033,87 +1252,75 @@
   },
   {
    "start": 3884,
-   "ko": "은호가 랩을 할 때와 춤출 때 눈빛이 다르다는 댓글을 받는다",
+   "ko": "랩을 완벽하게 해낸 은호에게 춤출 때와 눈빛이 너무 다르다는 말이 나오고 노아가 이렇게 랩을 잘하는데 춤은 왜 머리로만 아냐고 놀린다",
    "ja": {
-    "summary": "ウノがラップするときと踊るときで目つきが違うというコメントを受け取る",
+    "summary": "ラップを完璧にこなしたウノに、踊る時と目つきが違いすぎるという声が出て、ノアがこんなにラップがうまいのにダンスはなぜ頭で分かるだけなのかとからかう",
     "keywords": [
      "ラップ",
-     "ダンス",
-     "目つき",
-     "オートチューン"
+     "ダンス"
     ],
     "queries": [
-     "ウノ ラップ 目つき",
-     "ノア ウノ ダンス"
+     "ウノ ラップ",
+     "ウノ ダンス"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho read comments saying Eunho’s gaze changes sharply between rapping and dancing",
+    "summary": "Eunho nails the rap, and his eyes look nothing like when he’s dancing. So good at rap, yet with dance your head knows and your body won’t move? teases Noah",
     "keywords": [
      "rap",
-     "dance",
-     "gaze",
-     "Auto-Tune"
+     "dance"
     ],
     "queries": [
-     "Eunho rap gaze",
-     "Noah Eunho dance"
+     "Eunho rap",
+     "Eunho dance"
     ]
    },
    "tw": {
-    "summary": "兩人讀到銀虎唱饒舌和跳舞時眼神反差很大的留言",
+    "summary": "完美饒舌的銀虎被說和跳舞時眼神差太多，諾亞笑他饒舌這麼強，跳舞怎麼就只有腦袋會",
     "keywords": [
      "饒舌",
-     "舞蹈",
-     "眼神",
-     "Auto-Tune"
+     "跳舞"
     ],
     "queries": [
-     "銀虎 饒舌 眼神",
-     "諾亞 銀虎 舞蹈"
+     "銀虎 饒舌",
+     "銀虎 跳舞"
     ]
    }
   },
   {
    "start": 3985,
-   "ko": "노아와 은호가 요즘 특훈하면서 디테일을 많이 챙겨 준다고 말한다",
+   "ko": "요즘 은호를 특훈해 준다는 노아가 팔을 일자로 올려야 하는데 은호가 죽어도 45도로 올린다고 폭로하자 은호가 그 얘기는 안 된다고 막는다",
    "ja": {
-    "summary": "ノアとウノが最近の特訓でダンスのディテールを細かく直していると話す",
+    "summary": "最近ウノを特訓しているノアが、腕をまっすぐ上げる振りをウノが絶対45度で上げると暴露し、ウノがその話はだめだと止める",
     "keywords": [
      "特訓",
-     "ディテール",
-     "ダンス",
      "45度"
     ],
     "queries": [
-     "ノア 特訓 ディテール",
-     "ウノ 特訓 ダンス"
+     "ノア 特訓",
+     "ノア 45度"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho talk about intensive training and fixing dance angles from 45 degrees to straight",
+    "summary": "Noah’s been giving Eunho special training. The arm should go straight up, but Eunho always stops at 45 degrees! Not that story! pleads Eunho",
     "keywords": [
-     "training",
-     "detail",
-     "dance",
-     "angles"
+     "special training",
+     "45 degrees"
     ],
     "queries": [
-     "Noah training detail",
-     "Eunho dance angles"
+     "Noah special training",
+     "Noah 45 degrees"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎聊起最近特訓修細節，把45度角度調成直角",
+    "summary": "最近特訓銀虎的諾亞爆料，手臂明明要直直舉高，銀虎卻死都舉45度，銀虎急忙說這個不能講",
     "keywords": [
      "特訓",
-     "細節",
-     "舞蹈",
-     "角度"
+     "45度"
     ],
     "queries": [
-     "諾亞 特訓 細節",
-     "銀虎 舞蹈 角度"
+     "諾亞 特訓",
+     "諾亞 45度"
     ]
    }
   },
@@ -1292,6 +1499,43 @@
    }
   },
   {
+   "start": 4945,
+   "ko": "노아가 플리들에게 규칙을 설명해 주려고 설명서를 보는 사이 은호가 주사위 다섯 개를 맞춰 50점짜리 요트를 만들고 아무것도 안 했다고 시치미를 뗀다",
+   "ja": {
+    "summary": "ノアがPLLIに説明しようとルールを読んでいる間に、ウノがサイコロ5つをそろえて50点のヨットを作り、何もしていないととぼける",
+    "keywords": [
+     "ヨットダイス",
+     "50点"
+    ],
+    "queries": [
+     "ウノ ヨットダイス",
+     "ウノ 50点"
+    ]
+   },
+   "en": {
+    "summary": "While Noah reads the rules to explain them to PLLI, Eunho rolls five of a kind for a 50-point Yacht. I didn’t do anything, he says innocently",
+    "keywords": [
+     "Yacht Dice",
+     "50 points"
+    ],
+    "queries": [
+     "Eunho Yacht Dice",
+     "Eunho 50 points"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞忙著看說明準備講解規則時，銀虎骰出五個同點的50分「遊艇」，還裝無辜說什麼都沒做",
+    "keywords": [
+     "遊艇骰子",
+     "50分"
+    ],
+    "queries": [
+     "銀虎 遊艇骰子",
+     "銀虎 50分"
+    ]
+   }
+  },
+  {
    "start": 4973,
    "ko": "노아와 은호가 같은 숫자 세 개와 두 개 조합을 노린다",
    "ja": {
@@ -1337,89 +1581,75 @@
   },
   {
    "start": 5191,
-   "ko": "노아와 은호가 1이 네 개 나오는 조합을 제안한다",
+   "ko": "노아가 1을 네 개 모으면 되겠다고 은근히 권하자 은호가 이건 노스라이팅이라며 경험으로 안다고 바로 경계한다",
    "ja": {
-    "summary": "ノアとウノが1が4つそろうフォー・オブ・ア・カインドの戦略を話す",
+    "summary": "ノアが1を4つ集めればいいとさりげなく勧めると、ウノがこれはノスライティングだと経験から即座に警戒する",
     "keywords": [
-     "1",
-     "4つ",
-     "戦略",
-     "ヨットダイス"
+     "ヨットダイス",
+     "ノスライティング"
     ],
     "queries": [
-     "ノア 1 4つ 戦略",
-     "ウノ フォー・オブ・ア・カインド 狙い"
+     "ノア ヨットダイス",
+     "ノア ノスライティング"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho debate going for four ones while joking about mind games and caution",
+    "summary": "Just collect four ones, Noah suggests casually. Eunho’s guard goes up at once. He knows noslighting from experience",
     "keywords": [
-     "ones",
-     "four of a kind",
-     "strategy",
-     "Yacht Dice"
+     "Yacht Dice",
+     "Noslighting"
     ],
     "queries": [
-     "Noah four ones strategy",
-     "Eunho mind games"
+     "Noah Yacht Dice",
+     "Noah Noslighting"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎討論湊四個1的策略，順便防備彼此的心理戰",
+    "summary": "諾亞不經意地建議「湊四個1就好」，銀虎憑經驗馬上警戒，說這是Noslighting",
     "keywords": [
-     "1",
-     "四個",
-     "策略",
      "遊艇骰子",
-     "Yacht 骰子遊戲"
+     "Noslighting"
     ],
     "queries": [
-     "諾亞 1 四個 策略",
-     "銀虎 心理戰 防備"
+     "諾亞 遊艇骰子",
+     "諾亞 Noslighting"
     ]
    }
   },
   {
-   "start": 5377,
-   "ko": "노아와 은호가 포기 버튼을 누른 게 아니냐고 의심한다",
+   "start": 5331,
+   "ko": "라지 스트레이트를 노리던 은호의 차례가 갑자기 사라지자 은호가 억울해하는데 노아는 네가 포기 버튼을 누른 거 아니냐고 한다",
    "ja": {
-    "summary": "ノアとウノがギブアップボタンを押したのではないかと疑い合う",
+    "summary": "ラージストレートを狙っていたウノの番が突然消えてしまい、悔しがるウノにノアが自分で放棄ボタンを押したのではと言う",
     "keywords": [
-     "ギブアップ",
-     "ボタン",
-     "ミス",
-     "ヨットダイス"
+     "ヨットダイス",
+     "押し間違い"
     ],
     "queries": [
-     "ノア ギブアップ ボタン",
-     "ウノ ギブアップ ミス"
+     "ウノ ヨットダイス",
+     "ウノ 押し間違い"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho suspect someone hit give up instead of scoring and gamble on big rolls",
+    "summary": "Eunho’s going for a large straight when his turn suddenly vanishes. So unfair! Didn’t you hit the forfeit button yourself? asks Noah",
     "keywords": [
-     "give up",
-     "button",
-     "mistake",
-     "Yacht Dice"
+     "Yacht Dice",
+     "misclick"
     ],
     "queries": [
-     "Noah give up button",
-     "Eunho Yacht Dice gamble"
+     "Eunho Yacht Dice",
+     "Eunho misclick"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎懷疑對方按了放棄鍵，還放話要靠膽量拚大點數",
+    "summary": "想湊大順的銀虎回合突然消失，委屈不已，諾亞說該不會是你自己按到放棄鍵了吧",
     "keywords": [
-     "放棄",
-     "按鈕",
-     "失誤",
      "遊艇骰子",
-     "Yacht 骰子遊戲"
+     "按錯"
     ],
     "queries": [
-     "諾亞 放棄 按鈕",
-     "銀虎 遊艇骰子 豪賭"
+     "銀虎 遊艇骰子",
+     "銀虎 按錯"
     ]
    }
   },
@@ -1643,6 +1873,43 @@
    }
   },
   {
+   "start": 6401,
+   "ko": "크게 지고 있던 은호가 점수가 높은 6 칸을 실수로 포기해 버리자 노아가 이제는 발로 해도 이기겠다고 여유를 부린다",
+   "ja": {
+    "summary": "大差で負けているウノが点の高い6の欄を間違って捨ててしまい、ノアがもう足でやっても勝てると余裕を見せる",
+    "keywords": [
+     "ヨットダイス",
+     "余裕"
+    ],
+    "queries": [
+     "ウノ ヨットダイス",
+     "ウノ 余裕"
+    ]
+   },
+   "en": {
+    "summary": "Already losing badly, Eunho accidentally throws away the high-scoring sixes slot. I could win this with my feet now, gloats Noah",
+    "keywords": [
+     "Yacht Dice",
+     "gloating"
+    ],
+    "queries": [
+     "Eunho Yacht Dice",
+     "Eunho gloating"
+    ]
+   },
+   "tw": {
+    "summary": "已經大幅落後的銀虎又不小心放棄高分的6點欄，諾亞得意地說現在用腳玩都會贏",
+    "keywords": [
+     "遊艇骰子",
+     "得意"
+    ],
+    "queries": [
+     "銀虎 遊艇骰子",
+     "銀虎 得意"
+    ]
+   }
+  },
+  {
    "start": 6473,
    "ko": "노아와 은호가 점수 차가 두 배 가까이 벌어졌다고 중계한다",
    "ja": {
@@ -1683,6 +1950,43 @@
     "queries": [
      "諾亞 兩倍 分差",
      "銀虎 遊艇骰子 逆轉"
+    ]
+   }
+  },
+  {
+   "start": 6621,
+   "ko": "점수 차가 벌어져 여유가 생긴 노아가 스테이크에 소금 뿌리듯 주사위를 던지는 소금 권법으로 6을 줄줄이 뽑아낸다",
+   "ja": {
+    "summary": "点差が開いて余裕のノアが、ステーキに塩を振るようにサイコロを投げる「塩拳法」で6を次々と出す",
+    "keywords": [
+     "ヨットダイス",
+     "塩拳法"
+    ],
+    "queries": [
+     "ノア ヨットダイス",
+     "ノア 塩拳法"
+    ]
+   },
+   "en": {
+    "summary": "Way ahead, Noah tosses the dice as if salting a steak. His “salt technique” brings up six after six",
+    "keywords": [
+     "Yacht Dice",
+     "salt technique"
+    ],
+    "queries": [
+     "Noah Yacht Dice",
+     "Noah salt technique"
+    ]
+   },
+   "tw": {
+    "summary": "領先太多的諾亞像撒鹽在牛排上一樣擲骰子，用「撒鹽拳法」接連骰出6",
+    "keywords": [
+     "遊艇骰子",
+     "撒鹽拳法"
+    ],
+    "queries": [
+     "諾亞 遊艇骰子",
+     "諾亞 撒鹽拳法"
     ]
    }
   },
@@ -1952,44 +2256,38 @@
   },
   {
    "start": 7444,
-   "ko": "노아가 방송이 끝나고 영상을 공유해 달라는 요청을 받는다",
+   "ko": "방송 끝나고 영상 좀 공유해 달라는 하민의 말에 노아가 이미 올렸다고 우기다가 점점 자신이 없어져 안 올렸으면 올리겠다고 사과한다",
    "ja": {
-    "summary": "ノアが配信後に動画を共有してほしいと頼まれ、上げたか迷う",
+    "summary": "配信後に動画を共有してほしいというハミンの頼みに、ノアがもう上げたと言い張るが、だんだん自信がなくなり、上げていなければ上げると謝る",
     "keywords": [
-     "動画",
-     "共有",
-     "要請",
-     "エンディング"
+     "動画共有",
+     "うっかり"
     ],
     "queries": [
-     "ノア 動画 共有",
-     "ウノ エンディング 選曲"
+     "ノア 動画共有",
+     "ノア うっかり"
     ]
    },
    "en": {
-    "summary": "Noah gets asked to share a clip after the live and wonders if he already uploaded it",
+    "summary": "Hamin asks Noah to share a video after the stream. I already did! insists Noah, then grows less and less sure and apologizes. If I didn’t, I will",
     "keywords": [
-     "video",
-     "share",
-     "request",
-     "ending"
+     "sharing a video",
+     "forgetful"
     ],
     "queries": [
-     "Noah video share",
-     "Eunho ending song"
+     "Noah sharing a video",
+     "Noah forgetful"
     ]
    },
    "tw": {
-    "summary": "諾亞被要求下播後分享影片，卻懷疑自己是不是早就發過了",
+    "summary": "河玟請諾亞直播後分享影片，諾亞堅稱早就傳了，越說越沒自信，最後道歉說沒傳的話會補上",
     "keywords": [
-     "影片",
-     "分享",
-     "請求",
-     "結尾"
+     "分享影片",
+     "健忘"
     ],
     "queries": [
-     "諾亞 影片 分享",
-     "銀虎 結尾 選歌"
+     "諾亞 分享影片",
+     "諾亞 健忘"
     ]
    }
   },

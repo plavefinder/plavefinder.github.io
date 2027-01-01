@@ -43,6 +43,43 @@
    }
   },
   {
+   "start": 182,
+   "ko": "하민을 밤라인에 뺏긴 예준이 잠수를 타고 상태 메시지까지 바꿨던 일이 들통나는데 하민은 초밥을 얻어먹고 밤라인 계약을 연장했다고 한다",
+   "ja": {
+    "summary": "ハミンをバムラインに取られたイェジュンが音信不通になりステータスメッセージまで変えていたことがばれるが、ハミンは寿司をごちそうになってバムラインの契約を延長したと言う",
+    "keywords": [
+     "バムライン",
+     "寿司で延長"
+    ],
+    "queries": [
+     "イェジュン バムライン",
+     "イェジュン 寿司で延長"
+    ]
+   },
+   "en": {
+    "summary": "Losing Hamin to the Bam line, Yejun went off the radar and even changed his status message. Hamin, meanwhile, extended his stay over a sushi dinner",
+    "keywords": [
+     "Bam line",
+     "sushi deal"
+    ],
+    "queries": [
+     "Yejun Bam line",
+     "Yejun sushi deal"
+    ]
+   },
+   "tw": {
+    "summary": "河玟被斑line搶走後，藝俊失聯還改了狀態訊息的事曝光，河玟卻說被請吃壽司就續約了",
+    "keywords": [
+     "斑line",
+     "壽司續約"
+    ],
+    "queries": [
+     "藝俊 斑line",
+     "藝俊 壽司續約"
+    ]
+   }
+  },
+  {
    "start": 310,
    "ko": "노아가 바닥에 눕는 멤버로 언급된다",
    "ja": {
@@ -83,45 +120,76 @@
    }
   },
   {
-   "start": 560,
-   "ko": "플레이브 다섯 멤버가 체육대회 의상 소재를 직접 설명한다",
+   "start": 430,
+   "ko": "MC를 맡지 않겠다는 노아가 자기가 하면 너무 매끄러워 방송이 재미없을 거라고 너스레를 떨다 하민에게 옐로카드를 받는다",
    "ja": {
-    "summary": "PLAVEの5人が体育大会の体操服はよく伸びる素材だと説明し、スパンをスタンやスパムと言い間違える",
+    "summary": "MCはやらないと言うノアが、自分がやると滑らかすぎてつまらなくなると大口をたたき、ハミンからイエローカードをもらう",
     "keywords": [
-     "体操服",
-     "伸縮素材",
-     "スパンデックス",
-     "体育大会"
+     "MC",
+     "イエローカード"
     ],
     "queries": [
-     "イェジュン 体操服 伸縮素材",
-     "イェジュン 体操服 スパンデックス"
+     "ノア MC",
+     "ノア イエローカード"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members explain that their sports day uniforms are stretchy, with spandex humorously confused with “stan” and spam",
+    "summary": "Noah declines to MC. He’d be too smooth, and a show needs its mishaps. For that, Hamin shows him a yellow card",
     "keywords": [
-     "Sports uniform",
-     "Stretch fabric",
-     "Spandex",
-     "Sports day"
+     "MC",
+     "yellow card"
     ],
     "queries": [
-     "Yejun Sports uniform Stretch fabric",
-     "Yejun Sports uniform Spandex"
+     "Noah MC",
+     "Noah yellow card"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員親自介紹運動會服裝採用彈性布料，還將Spandex說成Stan與Spam",
+    "summary": "諾亞說不當MC，因為自己主持太流暢節目會不好玩，吹牛後被河玟亮黃牌",
     "keywords": [
-     "運動服",
-     "彈性布料",
-     "Spandex",
-     "運動會"
+     "MC",
+     "黃牌"
     ],
     "queries": [
-     "藝俊 運動服 彈性布料",
-     "藝俊 運動服 Spandex"
+     "諾亞 MC",
+     "諾亞 黃牌"
+    ]
+   }
+  },
+  {
+   "start": 560,
+   "ko": "체육복으로 갈아입은 노아가 잘 늘어나는 옷이라며 스판을 스탠이라고 잘못 말하고 스팬, 스팸까지 나와 한바탕 헷갈린다",
+   "ja": {
+    "summary": "体操服に着替えたノアが、よく伸びる服だと言おうとして「スパン」を「スタン」と間違え、「スパム」まで飛び出して混乱する",
+    "keywords": [
+     "体操服",
+     "言い間違い"
+    ],
+    "queries": [
+     "ノア 体操服",
+     "ノア 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Changed into gym clothes, Noah praises the stretchy “spandex” but calls it “stan.” “Span”? “Spam”? Chaos ensues",
+    "keywords": [
+     "gym clothes",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Noah gym clothes",
+     "Noah slip of the tongue"
+    ]
+   },
+   "tw": {
+    "summary": "換上體育服的諾亞想說衣服有彈性，卻把彈性布料的名稱說錯，越講越亂，連「SPAM」都冒出來",
+    "keywords": [
+     "體育服",
+     "口誤"
+    ],
+    "queries": [
+     "諾亞 體育服",
+     "諾亞 口誤"
     ]
    }
   },
@@ -165,6 +233,43 @@
     "queries": [
      "藝俊 韓牛 冠軍獎品",
      "藝俊 韓牛 運動達人"
+    ]
+   }
+  },
+  {
+   "start": 666,
+   "ko": "선수 대표로 선서하던 노아가 가을 체육대회를 제육대회라고 말해 버리고 배가 고파서 제육이 나왔다고 둘러댄다",
+   "ja": {
+    "summary": "選手代表で宣誓するノアが体育大会を「豚肉炒め大会」と言ってしまい、お腹が空いていたからだとごまかす",
+    "keywords": [
+     "体育大会",
+     "言い間違い"
+    ],
+    "queries": [
+     "ノア 体育大会",
+     "ノア 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Taking the athletes’ oath, Noah turns “athletic meet” into “spicy pork meet.” He was hungry, he claims",
+    "keywords": [
+     "sports day",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Noah sports day",
+     "Noah slip of the tongue"
+    ]
+   },
+   "tw": {
+    "summary": "代表選手宣誓的諾亞把「體育大會」說成「辣炒豬肉大會」，辯說是因為肚子餓",
+    "keywords": [
+     "體育大會",
+     "口誤"
+    ],
+    "queries": [
+     "諾亞 體育大會",
+     "諾亞 口誤"
     ]
    }
   },
@@ -252,45 +357,76 @@
    }
   },
   {
-   "start": 1254,
-   "ko": "플레이브 다섯 멤버가 4분 늦은 건 커피 한 잔의 여유라고 변명한다",
+   "start": 1140,
+   "ko": "스케줄 시간을 착각해 한 시간 넘게 지각한 하민에게 예준이 예라인이었으면 감싸 줬을 거라고 하고 상습 지각생 노아는 한 번에 쌤쌤이 됐다며 좋아한다",
    "ja": {
-    "summary": "PLAVEの5人が遅刻について話し、4分遅れたのは朝のコーヒー一杯を楽しむ余裕だという言い訳が出る",
+    "summary": "予定の時間を勘違いして大遅刻したハミンに、イェジュンがイェラインならかばったのにと言い、遅刻常習犯のノアはこれでおあいこだと喜ぶ",
     "keywords": [
-     "4分遅刻",
-     "モーニングコーヒー",
-     "遅刻の言い訳",
-     "体育大会"
+     "遅刻",
+     "おあいこ"
     ],
     "queries": [
-     "イェジュン 4分遅刻 モーニングコーヒー",
-     "イェジュン 4分遅刻 遅刻の言い訳"
+     "ハミン 遅刻",
+     "ハミン おあいこ"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members discuss being late, with the excuse that four minutes is merely enough time to enjoy a morning coffee",
+    "summary": "Hamin misread the schedule and was very, very late. I’d have covered for you if you were still Ye line, says Yejun. Serial latecomer Noah is delighted that they’re now even",
     "keywords": [
-     "Four minutes late",
-     "Morning coffee",
-     "Lateness excuse",
-     "Sports day"
+     "running late",
+     "even now"
     ],
     "queries": [
-     "Yejun Four minutes late Morning coffee",
-     "Yejun Four minutes late Lateness excuse"
+     "Hamin running late",
+     "Hamin even now"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員談到遲到時，有人辯稱晚到4分鐘只是留給自己享受一杯晨間咖啡的餘裕",
+    "summary": "河玟記錯行程時間大遲到，藝俊說如果還在藝line就會幫他擋，常遲到的諾亞則開心說這下扯平了",
     "keywords": [
-     "遲到4分鐘",
-     "晨間咖啡",
-     "遲到理由",
-     "運動會"
+     "遲到",
+     "扯平"
     ],
     "queries": [
-     "藝俊 遲到4分鐘 晨間咖啡",
-     "藝俊 遲到4分鐘 遲到理由"
+     "河玟 遲到",
+     "河玟 扯平"
+    ]
+   }
+  },
+  {
+   "start": 1254,
+   "ko": "평소 15분은 늦던 은호가 오늘은 안 늦었다고 자랑하더니 4분 지각은 모닝커피 한 잔의 여유라고 우긴다",
+   "ja": {
+    "summary": "いつも15分は遅れるウノが、今日は遅れなかったと自慢し、4分の遅刻はモーニングコーヒー1杯の余裕だと言い張る",
+    "keywords": [
+     "遅刻",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ 遅刻",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Usually 15 minutes late, Eunho boasts he was on time today. Four minutes doesn’t count. That’s just a leisurely morning coffee",
+    "keywords": [
+     "running late",
+     "excuses"
+    ],
+    "queries": [
+     "Eunho running late",
+     "Eunho excuses"
+    ]
+   },
+   "tw": {
+    "summary": "平常會遲到15分鐘的銀虎炫耀今天沒遲到，堅稱晚4分鐘只是一杯晨間咖啡的悠閒",
+    "keywords": [
+     "遲到",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 遲到",
+     "銀虎 藉口"
     ]
    }
   },
@@ -339,130 +475,149 @@
   },
   {
    "start": 1622,
-   "ko": "플레이브 다섯 멤버가 대각선으로 하는 건 인정하지 않겠다고 한다",
+   "ko": "응원전에서 몸을 반으로 가르는 듯한 춤을 춘 은호가 1등을 하고 대각선으로 가르면 안 된다며 멤버들에게 동작을 가르친다",
    "ja": {
-    "summary": "PLAVEの5人が応援対決の動きを確認し、斜めに表現するやり方は認めないというルールを示す",
+    "summary": "応援合戦で体を半分に割るようなダンスを披露したウノが1位になり、斜めに割ってはいけないとメンバーに動きを教える",
     "keywords": [
-     "斜め禁止",
-     "応援対決",
-     "動きのルール",
-     "体育大会"
+     "応援合戦",
+     "珍ダンス"
     ],
     "queries": [
-     "イェジュン 斜め禁止 応援対決",
-     "イェジュン 斜め禁止 動きのルール"
+     "ウノ 応援合戦",
+     "ウノ 珍ダンス"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members discuss how to perform movements in the cheering contest and say that doing them diagonally will not count",
+    "summary": "Eunho’s “slicing in half” dance wins the cheer battle. No diagonals, he warns, as he teaches the members the moves",
     "keywords": [
-     "No diagonal movements",
-     "Cheering contest",
-     "Movement rules",
-     "Sports day"
+     "cheer battle",
+     "funny dance"
     ],
     "queries": [
-     "Yejun No diagonal movements Cheering contest",
-     "Yejun No diagonal movements Movement rules"
+     "Eunho cheer battle",
+     "Eunho funny dance"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員確認加油對決的動作規則，表示用斜角方向來呈現的方式並不能被認可",
+    "summary": "銀虎在加油大賽跳出像把身體劈成兩半的舞奪冠，還教成員動作，強調不能斜著劈",
     "keywords": [
-     "禁止斜角動作",
-     "加油對決",
-     "動作規則",
-     "運動會"
+     "加油大賽",
+     "搞笑舞蹈"
     ],
     "queries": [
-     "藝俊 禁止斜角動作 加油對決",
-     "藝俊 禁止斜角動作 動作規則"
+     "銀虎 加油大賽",
+     "銀虎 搞笑舞蹈"
     ]
    }
   },
   {
    "start": 1770,
-   "ko": "플레이브 다섯 멤버가 몸풀기 게임으로 의자 뺏기를 소개한다",
+   "ko": "MC 하민이 본경기에 앞서 승점 1점이 걸린 의자 뺏기를 소개하고 다치지 않게 페어플레이를 당부한다",
    "ja": {
-    "summary": "PLAVEの5人が体育大会の本格的な勝負に入る前のウォーミングアップとして、椅子取りゲームを紹介する",
+    "summary": "MCのハミンが本競技の前に勝ち点1がかかった椅子取りゲームを紹介し、けがのないようフェアプレーを呼びかける",
     "keywords": [
-     "椅子取りゲーム",
-     "ウォーミングアップ",
-     "ゲーム説明",
-     "体育大会"
+     "体育大会",
+     "椅子取り"
     ],
     "queries": [
-     "イェジュン 椅子取りゲーム ウォーミングアップ",
-     "イェジュン 椅子取りゲーム ゲーム説明"
+     "ハミン 体育大会",
+     "ハミン 椅子取り"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members introduce musical chairs as a simple warm-up game before beginning the main challenges of their sports day",
+    "summary": "Before the main events, MC Hamin introduces musical chairs, worth one point, and asks for fair play so nobody gets hurt",
     "keywords": [
-     "Musical chairs",
-     "Warm-up game",
-     "Game rules",
-     "Sports day"
+     "sports day",
+     "musical chairs"
     ],
     "queries": [
-     "Yejun Musical chairs Warm-up game",
-     "Yejun Musical chairs Game rules"
+     "Hamin sports day",
+     "Hamin musical chairs"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員在運動會正式比賽之前，介紹要先玩搶椅子遊戲，讓大家稍微暖身一下",
+    "summary": "MC河玟在正式比賽前介紹搶椅子遊戲，可得1分，並叮嚀大家公平競爭別受傷",
     "keywords": [
-     "搶椅子遊戲",
-     "暖身遊戲",
-     "遊戲規則",
-     "運動會"
+     "體育大會",
+     "搶椅子"
     ],
     "queries": [
-     "藝俊 搶椅子遊戲 暖身遊戲",
-     "藝俊 搶椅子遊戲 遊戲規則"
+     "河玟 體育大會",
+     "河玟 搶椅子"
+    ]
+   }
+  },
+  {
+   "start": 1874,
+   "ko": "예준의 제안으로 슬립백 챌린지를 하며 의자 뺏기를 시작하자 은호가 가장 먼저 탈락해 옆에서 반 가르기 춤으로 응원하게 된다",
+   "ja": {
+    "summary": "イェジュンの提案でスリックバックをしながら椅子取りを始めると、ウノが真っ先に脱落し、横で珍ダンスを踊って応援することになる",
+    "keywords": [
+     "椅子取り",
+     "スリックバック"
+    ],
+    "queries": [
+     "ウノ 椅子取り",
+     "ウノ スリックバック"
+    ]
+   },
+   "en": {
+    "summary": "At Yejun’s suggestion, they play musical chairs while doing the slickback. Eunho is out first and has to cheer from the side with his slicing dance",
+    "keywords": [
+     "musical chairs",
+     "slickback"
+    ],
+    "queries": [
+     "Eunho musical chairs",
+     "Eunho slickback"
+    ]
+   },
+   "tw": {
+    "summary": "依藝俊提議邊跳滑步舞邊搶椅子，銀虎第一個出局，只好在旁邊跳劈半舞加油",
+    "keywords": [
+     "搶椅子",
+     "滑步舞"
+    ],
+    "queries": [
+     "銀虎 搶椅子",
+     "銀虎 滑步舞"
     ]
    }
   },
   {
    "start": 2016,
-   "ko": "플레이브 다섯 멤버가 버튼을 길게 눌러야 앉는다는 걸 확인한다",
+   "ko": "의자 뺏기 결승에서 하민이 호루라기를 짧게 불면 속임수, 길게 불면 앉는 거라는 조건을 걸고 결국 예준이 탈락한다",
    "ja": {
-    "summary": "PLAVEの5人が椅子取りゲームの決勝で、ボタンを短く押すとフェイント、長く押すと座ることを確認する",
+    "summary": "椅子取りの決勝でハミンが笛が短ければフェイク、長ければ座るという条件をつけ、結局イェジュンが脱落する",
     "keywords": [
-     "椅子取りゲーム",
-     "長押し",
-     "短押し",
-     "フェイント"
+     "椅子取り",
+     "フェイク"
     ],
     "queries": [
-     "イェジュン 椅子取りゲーム 長押し",
-     "イェジュン 椅子取りゲーム 短押し"
+     "ハミン 椅子取り",
+     "ハミン フェイク"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members confirm an extra rule for the musical chairs final: a short press is a feint, while a long press sits down",
+    "summary": "For the musical chairs final, Hamin adds a twist. A short whistle is a fake, a long one means sit. Yejun ends up out",
     "keywords": [
-     "Musical chairs",
-     "Long press",
-     "Short press",
-     "Feint"
+     "musical chairs",
+     "fake whistle"
     ],
     "queries": [
-     "Yejun Musical chairs Long press",
-     "Yejun Musical chairs Short press"
+     "Hamin musical chairs",
+     "Hamin fake whistle"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員確認搶椅子決賽的追加規則，短按按鈕是假動作，長按才會真正坐下",
+    "summary": "搶椅子決賽，河玟加碼規則：哨聲短是假動作，長才能坐，最後藝俊出局",
     "keywords": [
-     "搶椅子遊戲",
-     "長按按鈕",
-     "短按按鈕",
+     "搶椅子",
      "假動作"
     ],
     "queries": [
-     "藝俊 搶椅子遊戲 長按按鈕",
-     "藝俊 搶椅子遊戲 短按按鈕"
+     "河玟 搶椅子",
+     "河玟 假動作"
     ]
    }
   },
@@ -511,44 +666,38 @@
   },
   {
    "start": 2182,
-   "ko": "플레이브 다섯 멤버가 청기백기를 소개하자마자 발음으로 실랑이한다",
+   "ko": "하민이 청기는 오른쪽 윙크, 백기는 왼쪽 윙크로 올리고 내릴 땐 입을 벌리는 얼굴 청기백기를 소개하고 밤비가 시범을 보인다",
    "ja": {
-    "summary": "PLAVEの5人が青旗白旗ゲームをアレンジした青耳白耳という競技を紹介し、早速その呼び方でやり取りする",
+    "summary": "ハミンが、青旗は右ウインク、白旗は左ウインクで上げ、下げる時は口を開ける顔だけの旗揚げゲームを紹介し、バンビが手本を見せる",
     "keywords": [
-     "青旗白旗",
-     "青耳白耳",
-     "ウインク",
-     "体育大会"
+     "旗揚げゲーム",
+     "ウインク"
     ],
     "queries": [
-     "イェジュン 青旗白旗 青耳白耳",
-     "イェジュン 青旗白旗 ウインク"
+     "ハミン 旗揚げゲーム",
+     "ハミン ウインク"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members introduce Blue Ear White Ear, a variation of the flag game, immediately getting into a debate about its name",
+    "summary": "Hamin introduces a flag game played with the face. Blue up is a right wink, white up a left, and down means an open mouth. Bamby demonstrates",
     "keywords": [
-     "Blue Flag White Flag",
-     "Blue Ear White Ear",
-     "Winking",
-     "Sports day"
+     "flag game",
+     "wink"
     ],
     "queries": [
-     "Yejun Blue Flag White Flag Blue Ear White Ear",
-     "Yejun Blue Flag White Flag Winking"
+     "Hamin flag game",
+     "Hamin wink"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員介紹改編自舉藍旗白旗的藍耳白耳遊戲，卻立刻對第一個比賽項目的叫法展開爭論",
+    "summary": "河玟介紹用表情玩的舉旗遊戲：藍旗是眨右眼、白旗是眨左眼，放下則要張嘴，由斑比示範",
     "keywords": [
-     "藍旗白旗",
-     "藍耳白耳",
-     "眨眼",
-     "運動會"
+     "舉旗遊戲",
+     "眨眼"
     ],
     "queries": [
-     "藝俊 藍旗白旗 藍耳白耳",
-     "藝俊 藍旗白旗 眨眼"
+     "河玟 舉旗遊戲",
+     "河玟 眨眼"
     ]
    }
   },
@@ -592,6 +741,43 @@
     "queries": [
      "藝俊 猜拳 對戰組合",
      "藝俊 猜拳 藍旗白旗"
+    ]
+   }
+  },
+  {
+   "start": 2415,
+   "ko": "얼굴 청기백기에서 연달아 틀린 은호가 컴퓨터가 렉을 먹은 것 같다고 둘러대자 컴퓨터가 어딨냐는 추궁이 쏟아진다",
+   "ja": {
+    "summary": "顔の旗揚げゲームで間違え続けたウノが、コンピューターがラグったようだと言い訳し、コンピューターなんてどこにあるのかと追及される",
+    "keywords": [
+     "旗揚げゲーム",
+     "ラグの言い訳"
+    ],
+    "queries": [
+     "ウノ 旗揚げゲーム",
+     "ウノ ラグの言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Getting the face flag game wrong again and again, Eunho blames computer lag. What computer? everyone demands",
+    "keywords": [
+     "flag game",
+     "lag excuse"
+    ],
+    "queries": [
+     "Eunho flag game",
+     "Eunho lag excuse"
+    ]
+   },
+   "tw": {
+    "summary": "表情舉旗遊戲中連連出錯的銀虎辯說好像是電腦延遲，立刻被追問哪來的電腦",
+    "keywords": [
+     "舉旗遊戲",
+     "延遲藉口"
+    ],
+    "queries": [
+     "銀虎 舉旗遊戲",
+     "銀虎 延遲藉口"
     ]
    }
   },
@@ -725,45 +911,76 @@
    }
   },
   {
-   "start": 3215,
-   "ko": "플레이브 다섯 멤버가 청기를 올렸다 백기를 내렸는지 판독에 들어간다",
+   "start": 3013,
+   "ko": "청기백기 결승 진행을 자청한 노아가 청기를 올릴라 캤는데 안 올렸다가 하는 식으로 이야기를 지어내 본인도 정답을 모르게 된다",
    "ja": {
-    "summary": "PLAVEの5人が青旗を上げた後で白旗を下ろしたのかを見極めようとし、動きの順序について判定する",
+    "summary": "旗揚げゲーム決勝の進行を買って出たノアが、青旗を上げようとしたけど上げなかった、と物語のように言い、本人も正解がわからなくなる",
     "keywords": [
-     "青旗白旗",
-     "動作判定",
-     "動きの順序",
-     "体育大会"
+     "旗揚げゲーム",
+     "でたらめな指示"
     ],
     "queries": [
-     "イェジュン 青旗白旗 動作判定",
-     "イェジュン 青旗白旗 動きの順序"
+     "ノア 旗揚げゲーム",
+     "ノア でたらめな指示"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members try to determine whether the white flag was lowered after the blue one was raised, debating the sequence",
+    "summary": "Noah volunteers to call the flag game final and narrates it like a story. “The blue flag was going to rise, but didn’t…” Soon even he’s lost the answer",
     "keywords": [
-     "Blue and white flags",
-     "Movement judging",
-     "Movement sequence",
-     "Sports day"
+     "flag game",
+     "nonsense calls"
     ],
     "queries": [
-     "Yejun Blue and white flags Movement judging",
-     "Yejun Blue and white flags Movement sequence"
+     "Noah flag game",
+     "Noah nonsense calls"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員仔細判斷是否先舉起藍旗再放下白旗，對動作順序展開判定討論",
+    "summary": "諾亞自告奮勇主持舉旗決賽，用「藍旗本來要舉起來但沒有舉」這種說故事的方式下指令，最後連自己都不知道答案",
     "keywords": [
-     "藍旗白旗",
-     "動作判定",
-     "動作順序",
-     "運動會"
+     "舉旗遊戲",
+     "亂下指令"
     ],
     "queries": [
-     "藝俊 藍旗白旗 動作判定",
-     "藝俊 藍旗白旗 動作順序"
+     "諾亞 舉旗遊戲",
+     "諾亞 亂下指令"
+    ]
+   }
+  },
+  {
+   "start": 3215,
+   "ko": "계속 꼬인 지시를 내리던 노아가 갑자기 백기를 내린 거 같아라고 얼버무리자 내린 거 같아는 뭐냐는 항의가 나온다",
+   "ja": {
+    "summary": "ややこしい指示を出し続けるノアが「急に白旗を下げたみたい」とあいまいに言い、「みたい」とは何だと抗議される",
+    "keywords": [
+     "旗揚げゲーム",
+     "あいまいな指示"
+    ],
+    "queries": [
+     "ノア 旗揚げゲーム",
+     "ノア あいまいな指示"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s commands grow ever more tangled, until he mumbles that the white flag “seems to have gone down.” Seems?! the players protest",
+    "keywords": [
+     "flag game",
+     "vague calls"
+    ],
+    "queries": [
+     "Noah flag game",
+     "Noah vague calls"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞的指令越來越繞，最後含糊說「白旗好像放下了」，被抗議「好像」是什麼意思",
+    "keywords": [
+     "舉旗遊戲",
+     "含糊指令"
+    ],
+    "queries": [
+     "諾亞 舉旗遊戲",
+     "諾亞 含糊指令"
     ]
    }
   },
@@ -897,85 +1114,76 @@
    }
   },
   {
-   "start": 3643,
-   "ko": "플레이브 다섯 멤버가 경기를 지켜보며 팝콘을 찾는다",
+   "start": 3571,
+   "ko": "릴레이 첫 종목인 점프해서 별 먹기부터 타이밍을 못 맞춰 허우적대는 예준을 보며 은호가 너무 재밌다고 팝콘을 찾는다",
    "ja": {
-    "summary": "PLAVEの5人が体育大会のリレー競技の様子を見守り、あまりに面白いのでポップコーンを求める",
+    "summary": "リレー最初の種目、ジャンプして星を取るところからタイミングが合わずもがくイェジュンを見て、ウノが面白すぎるとポップコーンを探す",
     "keywords": [
-     "ポップコーン",
-     "リレー観戦",
-     "体育大会"
+     "リレー",
+     "ポップコーン"
     ],
     "queries": [
-     "イェジュン ポップコーン リレー観戦",
-     "イェジュン ポップコーン 体育大会"
+     "イェジュン リレー",
+     "イェジュン ポップコーン"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members watch the relay competition and start asking for popcorn because they find the action so entertaining",
+    "summary": "Yejun flounders at the relay’s first event, jumping to grab stars. This is too good, says Eunho. Where’s the popcorn?",
     "keywords": [
-     "Popcorn",
-     "Watching relay",
-     "Sports day"
+     "relay",
+     "popcorn"
     ],
     "queries": [
-     "Yejun Popcorn Watching relay",
-     "Yejun Popcorn Sports day"
+     "Yejun relay",
+     "Yejun popcorn"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員在一旁觀賞運動會接力比賽，覺得進行過程太有趣，甚至開始找爆米花",
+    "summary": "接力第一項「跳起來吃星星」，藝俊一直抓不準時機，銀虎看得太開心，直喊爆米花在哪",
     "keywords": [
-     "爆米花",
-     "觀看接力賽",
-     "運動會"
+     "接力",
+     "爆米花"
     ],
     "queries": [
-     "藝俊 爆米花 觀看接力賽",
-     "藝俊 爆米花 運動會"
+     "藝俊 接力",
+     "藝俊 爆米花"
     ]
    }
   },
   {
    "start": 3769,
-   "ko": "예준이 다음 주자의 목표 기록으로 언급된다",
+   "ko": "마지막 포스트잇까지 떼느라 3분 31초가 걸린 예준이 기진맥진해 스태프가 우리에게 악감정이 있냐고 하소연한다",
    "ja": {
-    "summary": "イェジュンのリレー完走記録が3分31秒だったことが発表され、次の競技者が目指すタイムとして紹介される",
+    "summary": "最後の付箋をはがすのに苦戦し3分31秒かかったイェジュンが、へとへとになってスタッフは僕らに恨みでもあるのかと嘆く",
     "keywords": [
-     "3分31秒",
      "リレー",
-     "目標タイム",
-     "体育大会"
+     "付箋"
     ],
     "queries": [
-     "イェジュン 3分31秒 リレー",
-     "イェジュン 3分31秒 目標タイム"
+     "イェジュン リレー",
+     "イェジュン 付箋"
     ]
    },
    "en": {
-    "summary": "Yejun’s relay completion time of three minutes and 31 seconds is announced as the benchmark for the next competitor to beat",
+    "summary": "Shaking off the last sticky notes, Yejun finishes in 3 minutes 31 seconds. Do the staff have something against us? pants the exhausted leader",
     "keywords": [
-     "3 minutes 31 seconds",
-     "Relay",
-     "Target time",
-     "Sports day"
+     "relay",
+     "sticky notes"
     ],
     "queries": [
-     "Yejun 3 minutes 31 seconds Relay",
-     "Yejun 3 minutes 31 seconds Target time"
+     "Yejun relay",
+     "Yejun sticky notes"
     ]
    },
    "tw": {
-    "summary": "藝俊的接力賽完賽時間公布為3分31秒，接著作為下一位選手要挑戰超越的目標紀錄",
+    "summary": "藝俊為了甩掉最後的便利貼，花了3分31秒，累癱的他哀嘆工作人員是不是對我們有意見",
     "keywords": [
-     "3分31秒",
-     "接力賽",
-     "目標紀錄",
-     "運動會"
+     "接力",
+     "便利貼"
     ],
     "queries": [
-     "藝俊 3分31秒 接力賽",
-     "藝俊 3分31秒 目標紀錄"
+     "藝俊 接力",
+     "藝俊 便利貼"
     ]
    }
   },
@@ -1024,87 +1232,75 @@
   },
   {
    "start": 4109,
-   "ko": "밤비가 다음 선수가 밤비의 기록을 넘을지 중계가 이어진다",
+   "ko": "은호가 온몸을 흔들어 포스트잇을 떼는 마지막 종목에서 밤비의 기록에 도전하지만 2분 5초로 조금 못 미친다",
    "ja": {
-    "summary": "バンビのリレー記録を次の競技者が超えられるか実況が続くが、次の選手はタイムを超過してしまう",
+    "summary": "ウノが全身を揺らして付箋を落とす最終種目でバンビの記録に挑むが、2分5秒でわずかに届かない",
     "keywords": [
      "リレー",
-     "記録更新",
-     "追い上げ",
-     "体育大会"
+     "記録"
     ],
     "queries": [
-     "バンビ リレー 記録更新",
-     "バンビ リレー 追い上げ"
+     "ウノ リレー",
+     "ウノ 記録"
     ]
    },
    "en": {
-    "summary": "Bamby’s relay record becomes the timing to beat in the commentary, but the next competitor takes longer to finish the course",
+    "summary": "In the last event, Eunho shakes his whole body to shed the sticky notes and chases Bamby’s time, falling just short at 2 minutes 5 seconds",
     "keywords": [
-     "Relay",
-     "Record to beat",
-     "Catching up",
-     "Sports day"
+     "relay",
+     "time"
     ],
     "queries": [
-     "Bamby Relay Record to beat",
-     "Bamby Relay Catching up"
+     "Eunho relay",
+     "Eunho time"
     ]
    },
    "tw": {
-    "summary": "運動會接力賽的轉播焦點是下一位選手能否超越斑比的紀錄，最後該選手花費了更長時間",
+    "summary": "最後一項要甩掉便利貼，銀虎全身狂抖挑戰斑比的紀錄，以2分5秒些微落後",
     "keywords": [
-     "接力賽",
-     "挑戰紀錄",
-     "追趕",
-     "運動會"
+     "接力",
+     "紀錄"
     ],
     "queries": [
-     "斑比 接力賽 挑戰紀錄",
-     "斑比 接力賽 追趕"
+     "銀虎 接力",
+     "銀虎 紀錄"
     ]
    }
   },
   {
-   "start": 4348,
-   "ko": "플레이브 다섯 멤버가 이미 경기가 진행 중인데 왜 재경기냐고 항의한다",
+   "start": 4334,
+   "ko": "릴레이에서 수박씨가 안 붙자 하민이 급한 전화가 왔었다며 처음부터 다시 하겠다고 하고 형들이 재경기가 어딨냐고 항의한다",
    "ja": {
-    "summary": "PLAVEの5人が体育大会のリレー競技がすでに始まっているのに、なぜ再試合にするのかと抗議する",
+    "summary": "リレーでスイカの種がうまくいかないハミンが、急な電話が来たと言って最初からやり直すと言い、兄たちが再試合なんてあるかと抗議する",
     "keywords": [
-     "再試合",
-     "リレー進行中",
-     "抗議",
-     "体育大会"
+     "リレー",
+     "やり直し"
     ],
     "queries": [
-     "イェジュン 再試合 リレー進行中",
-     "イェジュン 再試合 抗議"
+     "ハミン リレー",
+     "ハミン やり直し"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members protest a suggestion to restart the relay, arguing that the sports day event is already in progress",
+    "summary": "When the watermelon seeds won’t cooperate, Hamin claims he had an urgent call and wants to start the relay over. A do-over?! his hyungs protest",
     "keywords": [
-     "Restarting the game",
-     "Ongoing relay",
-     "Objection",
-     "Sports day"
+     "relay",
+     "do-over"
     ],
     "queries": [
-     "Yejun Restarting the game Ongoing relay",
-     "Yejun Restarting the game Objection"
+     "Hamin relay",
+     "Hamin do-over"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員在運動會接力比賽中提出抗議，認為比賽明明已經開始，為什麼還要重賽",
+    "summary": "接力賽中西瓜籽不順利，河玟說剛剛有急電要求重來，哥哥們抗議哪有重賽",
     "keywords": [
-     "重賽",
-     "接力賽進行中",
-     "抗議",
-     "運動會"
+     "接力",
+     "重賽"
     ],
     "queries": [
-     "藝俊 重賽 接力賽進行中",
-     "藝俊 重賽 抗議"
+     "河玟 接力",
+     "河玟 重賽"
     ]
    }
   },
@@ -1325,87 +1521,75 @@
   },
   {
    "start": 4851,
-   "ko": "밤비가 점수가 7점 아니냐는 이의가 나온다",
+   "ko": "시상이 끝난 뒤 밤비가 댓글을 보고 자기 점수가 6점이 아니라 7점이 아니냐고 이의를 제기하지만 은호가 양보하라고 한다",
    "ja": {
-    "summary": "バンビの体育大会の合計点は7点ではないかと視聴者から異議が上がり、得点の再確認が始まる",
+    "summary": "表彰の後、バンビがコメントを見て自分は6点でなく7点ではと異議を申し立てるが、ウノに譲るよう言われる",
     "keywords": [
-     "合計7点",
-     "得点異議",
-     "再集計",
-     "体育大会"
+     "表彰",
+     "点数の異議"
     ],
     "queries": [
-     "バンビ 合計7点 得点異議",
-     "バンビ 合計7点 再集計"
+     "バンビ 表彰",
+     "バンビ 点数の異議"
     ]
    },
    "en": {
-    "summary": "Bamby’s sports day total is questioned when viewers suggest he should have seven points, prompting another look at the score tally",
+    "summary": "After the awards, Bamby spots a comment and objects. Wasn’t he on seven points, not six? Let it go, says Eunho",
     "keywords": [
-     "Seven total points",
-     "Scoring objection",
-     "Recount",
-     "Sports day"
+     "awards",
+     "score dispute"
     ],
     "queries": [
-     "Bamby Seven total points Scoring objection",
-     "Bamby Seven total points Recount"
+     "Bamby awards",
+     "Bamby score dispute"
     ]
    },
    "tw": {
-    "summary": "斑比的運動會累計積分引起觀眾質疑，有人指出應該是7分，讓成員們重新確認成績",
+    "summary": "頒獎結束後斑比看到留言，提出自己應該是7分不是6分的異議，銀虎要他讓一讓",
     "keywords": [
-     "累計7分",
-     "分數異議",
-     "重新計分",
-     "運動會"
+     "頒獎",
+     "分數異議"
     ],
     "queries": [
-     "斑比 累計7分 分數異議",
-     "斑比 累計7分 重新計分"
+     "斑比 頒獎",
+     "斑比 分數異議"
     ]
    }
   },
   {
    "start": 5029,
-   "ko": "플레이브 다섯 멤버가 주문한 박이 도착하면 사용할 예정이라고 한다",
+   "ko": "박 터뜨리기용 박을 주문했는데 아직 안 왔다고 하자 예준이 조롱박 손뼉 짝짝 하는 말장난으로 시간을 벌다 사과한다",
    "ja": {
-    "summary": "PLAVEの5人が体育大会で使うひょうたんを割る競技について、注文したひょうたんが届き次第行うと話す",
+    "summary": "割る「パク（ひょうたん）」がまだ届かないと聞き、イェジュンがひょうたんの駄洒落で時間を稼いでは謝る",
     "keywords": [
-     "ひょうたん割り",
-     "注文",
-     "配送待ち",
-     "体育大会"
+     "体育大会",
+     "駄洒落"
     ],
     "queries": [
-     "イェジュン ひょうたん割り 注文",
-     "イェジュン ひょうたん割り 配送待ち"
+     "イェジュン 体育大会",
+     "イェジュン 駄洒落"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members say that the gourd-breaking activity will take place once the gourd they ordered for sports day arrives",
+    "summary": "The gourds for the big finale haven’t been delivered. Yejun stalls with a gourd pun, then apologizes",
     "keywords": [
-     "Gourd-breaking game",
-     "Order",
-     "Waiting for delivery",
-     "Sports day"
+     "sports day",
+     "pun"
     ],
     "queries": [
-     "Yejun Gourd-breaking game Order",
-     "Yejun Gourd-breaking game Waiting for delivery"
+     "Yejun sports day",
+     "Yejun pun"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員說明運動會的打破葫蘆遊戲，將等到訂購的大葫蘆送達後再進行",
+    "summary": "要用來砸的葫蘆還沒送到，藝俊用葫蘆諧音梗拖時間，隨即道歉",
     "keywords": [
-     "打破葫蘆",
-     "訂購",
-     "等待配送",
-     "運動會"
+     "體育大會",
+     "諧音梗"
     ],
     "queries": [
-     "藝俊 打破葫蘆 訂購",
-     "藝俊 打破葫蘆 等待配送"
+     "藝俊 體育大會",
+     "藝俊 諧音梗"
     ]
    }
   },
@@ -1454,87 +1638,149 @@
   },
   {
    "start": 5361,
-   "ko": "플레이브 다섯 멤버가 눈을 감고 귀를 막았다고 선언한다",
+   "ko": "하민이 연장하자 라스고 하자라고 조르던 밤비의 말투를 흉내 내며 그 애교에 넘어가 밤라인을 연장했다고 밝힌다",
    "ja": {
-    "summary": "PLAVEの5人がバムラインの所属延長をめぐるやり取りを振り返り、目を閉じて耳をふさいだという話が出る",
+    "summary": "ハミンが「延長しよう、Let’s go」とねだるバンビの口調をまね、その愛嬌に負けてバムラインを延長したと明かす",
     "keywords": [
-     "目を閉じる",
-     "耳をふさぐ",
-     "所属延長",
-     "バムライン"
+     "バムライン",
+     "愛嬌のものまね"
     ],
     "queries": [
-     "ハミン 目を閉じる 耳をふさぐ",
-     "ハミン 目を閉じる 所属延長"
+     "ハミン バムライン",
+     "ハミン 愛嬌のものまね"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members recall a discussion about extending Bam line membership, including a remark about shutting one’s eyes and covering one’s ears",
+    "summary": "Hamin imitates Bamby’s wheedling “Extend it, let’s go~” and admits the aegyo won him over, so he’s staying on the Bam line",
     "keywords": [
-     "Closing eyes",
-     "Covering ears",
-     "Membership extension",
-     "Bam line"
+     "Bam line",
+     "aegyo impression"
     ],
     "queries": [
-     "Hamin Closing eyes Covering ears",
-     "Hamin Closing eyes Membership extension"
+     "Hamin Bam line",
+     "Hamin aegyo impression"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員回顧延長斑line所屬期間的互動，其中有人表示自己曾經閉上眼睛、摀住耳朵",
+    "summary": "河玟模仿斑比「續約嘛、let’s go」的撒嬌語氣，坦承敵不過他的撒嬌才續留斑line",
     "keywords": [
-     "閉上眼睛",
-     "摀住耳朵",
-     "所屬延期",
-     "斑line"
+     "斑line",
+     "模仿撒嬌"
     ],
     "queries": [
-     "河玟 閉上眼睛 摀住耳朵",
-     "河玟 閉上眼睛 所屬延期"
+     "河玟 斑line",
+     "河玟 模仿撒嬌"
+    ]
+   }
+  },
+  {
+   "start": 5455,
+   "ko": "하민에게 이제 다른 애를 섭외해야지라고 쿨한 척하던 예준이 막상 밤라인 연장 소식에 서운해하다 그건 질투였다고 인정한다",
+   "ja": {
+    "summary": "ハミンに「もう別の子を探さないと」とクールぶっていたイェジュンが、バムライン延長の知らせに寂しがり、あれは嫉妬だと認める",
+    "keywords": [
+     "嫉妬",
+     "クールぶる"
+    ],
+    "queries": [
+     "イェジュン 嫉妬",
+     "イェジュン クールぶる"
+    ]
+   },
+   "en": {
+    "summary": "“I’ll just recruit someone else,” Yejun had said, playing it cool. Faced with Hamin’s Bam line extension, he admits it. That was jealousy",
+    "keywords": [
+     "jealousy",
+     "playing it cool"
+    ],
+    "queries": [
+     "Yejun jealousy",
+     "Yejun playing it cool"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊原本裝酷說要另外找人，一聽到河玟續留斑line又失落，最後承認那是嫉妒",
+    "keywords": [
+     "嫉妒",
+     "裝酷"
+    ],
+    "queries": [
+     "藝俊 嫉妒",
+     "藝俊 裝酷"
+    ]
+   }
+  },
+  {
+   "start": 5507,
+   "ko": "노라인은 윙크하면 하트가 쏟아진다고 자랑하던 노아가 은호한테는 왜 안 나오냐는 말에 눈에서 불이 나올까 봐 일부러 안 줬다고 둘러댄다",
+   "ja": {
+    "summary": "ノラインはウインクするとハートが飛び出すと自慢するノアが、ウノには出ないと言われ、目から火が出たら危ないからわざと与えていないとごまかす",
+    "keywords": [
+     "ノライン",
+     "ウインク"
+    ],
+    "queries": [
+     "ノア ノライン",
+     "ノア ウインク"
+    ]
+   },
+   "en": {
+    "summary": "On the No line, a wink sends hearts flying, boasts Noah. Then why not for me? asks Eunho. Yours might shoot fire, bluffs Noah. It’s for safety",
+    "keywords": [
+     "No line",
+     "wink effect"
+    ],
+    "queries": [
+     "Noah No line",
+     "Noah wink effect"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞炫耀諾line眨眼會噴愛心，銀虎說自己怎麼沒有，諾亞辯說怕他眼睛噴火才故意不給",
+    "keywords": [
+     "諾line",
+     "眨眼特效"
+    ],
+    "queries": [
+     "諾亞 諾line",
+     "諾亞 眨眼特效"
     ]
    }
   },
   {
    "start": 5595,
-   "ko": "플레이브 다섯 멤버가 무슨 팬티를 입었길래 그러느냐는 질문이 튀어나온다",
+   "ko": "하민이 며칠째 똑같은 속옷을 입는 것 같아 확인했다는 밤비의 해명에 하민은 같은 걸 여러 벌 산 거라고 억울해한다",
    "ja": {
-    "summary": "PLAVEの5人がズボンを脱がせたという誇張した話をする中、どんなパンツをはいていたのかという質問が飛び出す",
+    "summary": "ハミンが何日も同じ下着をはいているようで確かめたと言うバンビの釈明に、ハミンは同じものを何枚も買っただけだと不満げに言う",
     "keywords": [
-     "下着",
-     "ズボン",
-     "誇張した表現",
-     "体育大会"
+     "下着の誤解",
+     "釈明"
     ],
     "queries": [
-     "イェジュン 下着 ズボン",
-     "イェジュン 下着 誇張した表現"
+     "バンビ 下着の誤解",
+     "バンビ 釈明"
     ]
    },
    "en": {
-    "summary": "As the five PLAVE members discuss an exaggerated story about removing someone’s pants, a question unexpectedly comes up about their underwear",
+    "summary": "Bamby explains he only checked because Hamin seemed to wear the same underwear for days. He just bought several of the same, protests Hamin",
     "keywords": [
-     "Underwear",
-     "Pants",
-     "Exaggerated story",
-     "Sports day"
+     "same underwear",
+     "explaining"
     ],
     "queries": [
-     "Yejun Underwear Pants",
-     "Yejun Underwear Exaggerated story"
+     "Bamby same underwear",
+     "Bamby explaining"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員談到把褲子脫掉的誇張說法時，突然有人冒出到底穿了什麼內褲的問題",
+    "summary": "斑比解釋是因為河玟好像連穿好幾天同一件內褲才去確認，河玟喊冤說只是同款買了好幾件",
     "keywords": [
-     "內褲",
-     "褲子",
-     "誇張說法",
-     "運動會"
+     "內褲誤會",
+     "解釋"
     ],
     "queries": [
-     "藝俊 內褲 褲子",
-     "藝俊 內褲 誇張說法"
+     "斑比 內褲誤會",
+     "斑比 解釋"
     ]
    }
   },
@@ -1626,345 +1872,297 @@
   },
   {
    "start": 6055,
-   "ko": "플레이브 다섯 멤버가 찍는 척하다 왼발로 미는 방법을 묘사한다",
+   "ko": "하민이 슬릭백을 뒤꿈치를 찍는 척하며 반대 발로 밀면 된다고 가르치자 예준은 본능으로 해야 하는 거냐며 헤맨다",
    "ja": {
-    "summary": "PLAVEの5人がスリックバックを練習する際、かかとを接地するふりをしながら左足で押す方法を説明する",
+    "summary": "ハミンがスリックバックはかかとをつくふりをして反対の足で押せばいいと教えるが、イェジュンは本能でやるしかないのかと苦戦する",
     "keywords": [
      "スリックバック",
-     "左足",
-     "かかと",
-     "足の押し出し"
+     "ダンスレッスン"
     ],
     "queries": [
-     "イェジュン スリックバック 左足",
-     "イェジュン スリックバック かかと"
+     "ハミン スリックバック",
+     "ハミン ダンスレッスン"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members describe a slickback dance technique involving pretending to plant the heel and then pushing with the left foot",
+    "summary": "Hamin teaches the slickback. Pretend to plant the heel, then push with the other foot. So it’s all instinct? flounders Yejun",
     "keywords": [
-     "Slickback dance",
-     "Left foot",
-     "Heel",
-     "Pushing motion"
+     "slickback",
+     "dance lesson"
     ],
     "queries": [
-     "Yejun Slickback dance Left foot",
-     "Yejun Slickback dance Heel"
+     "Hamin slickback",
+     "Hamin dance lesson"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員練習滑步舞時說明，一邊假裝踩下腳跟，一邊用左腳推出去的動作技巧",
+    "summary": "河玟教大家滑步舞，說假裝踩腳跟再用另一隻腳推，藝俊卻苦戰說這只能靠本能吧",
     "keywords": [
      "滑步舞",
-     "左腳",
-     "腳跟",
-     "推腳動作"
+     "舞蹈教學"
     ],
     "queries": [
-     "藝俊 滑步舞 左腳",
-     "藝俊 滑步舞 腳跟"
+     "河玟 滑步舞",
+     "河玟 舞蹈教學"
     ]
    }
   },
   {
    "start": 6321,
-   "ko": "플레이브 다섯 멤버가 현장에 커피가 있어서 아무도 사지 않았다고 답한다",
+   "ko": "오늘 커피는 누가 샀냐는 질문에 노아가 지각한 하민이 사야 하는데 안 샀다고 하자 하민이 잘못했으니 다음에 사겠다고 한다",
    "ja": {
-    "summary": "PLAVEの5人がその日は現場にコーヒーがあったので誰も買っていないと答え、次回買う約束を話す",
+    "summary": "今日のコーヒーは誰が買ったかと聞かれ、ノアが遅刻したハミンが買うべきなのにと言い、ハミンが自分が悪いから次におごると約束する",
     "keywords": [
      "コーヒー",
-     "支払い",
-     "次回おごり",
-     "黄金コーヒー"
+     "遅刻の罰"
     ],
     "queries": [
-     "イェジュン コーヒー 支払い",
-     "イェジュン コーヒー 次回おごり"
+     "ノア コーヒー",
+     "ノア 遅刻の罰"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members answer that nobody bought coffee because some was available on-site, and discuss treating everyone next time",
+    "summary": "Who bought the coffee today? It should have been Hamin, for being late, says Noah. My fault, next time’s on me, promises Hamin",
     "keywords": [
-     "Coffee",
-     "Paying for coffee",
-     "Next-time treat",
-     "Golden coffee"
+     "coffee",
+     "late penalty"
     ],
     "queries": [
-     "Yejun Coffee Paying for coffee",
-     "Yejun Coffee Next-time treat"
+     "Noah coffee",
+     "Noah late penalty"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員回答當天現場本來就有咖啡，所以沒有人另外購買，接著談到下次再請客",
+    "summary": "被問今天咖啡誰請，諾亞說應該要遲到的河玟請才對，河玟認錯說下次請客",
     "keywords": [
      "咖啡",
-     "買咖啡",
-     "下次請客",
-     "黃金咖啡"
+     "遲到懲罰"
     ],
     "queries": [
-     "藝俊 咖啡 買咖啡",
-     "藝俊 咖啡 下次請客"
+     "諾亞 咖啡",
+     "諾亞 遲到懲罰"
     ]
    }
   },
   {
    "start": 6561,
-   "ko": "플레이브 다섯 멤버가 왜요 왜요 왜가 그렇게 나왔다고 농담한다",
+   "ko": "흐름이 끊긴 것 같다고 걱정하는 하민에게 노아가 너무 부드러워서 카스텔라인 줄 알았다고 칭찬한다",
    "ja": {
-    "summary": "PLAVEの5人がその場で生まれた比喩表現に触れ、曲『Why?』もこんなふうに生まれたのだと冗談を言う",
+    "summary": "流れが切れたようだと心配するハミンに、ノアが滑らかすぎてカステラかと思ったと褒める",
     "keywords": [
-     "Why?",
-     "比喩",
-     "楽曲誕生",
+     "MCハミン",
      "カステラ"
     ],
     "queries": [
-     "イェジュン Why? 比喩",
-     "イェジュン Why? 楽曲誕生"
+     "ノア MCハミン",
+     "ノア カステラ"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members discuss a spontaneous comparison and joke that their song Why? came about through the same kind of creativity",
+    "summary": "Hamin worries he broke the flow. It was so smooth I took you for a castella, praises Noah",
     "keywords": [
-     "Why?",
-     "Comparison",
-     "Song creation",
-     "Castella"
+     "MC Hamin",
+     "castella"
     ],
     "queries": [
-     "Yejun Why? Comparison",
-     "Yejun Why? Song creation"
+     "Noah MC Hamin",
+     "Noah castella"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員談到現場出現的創意比喻時，開玩笑說歌曲《Why?》也是用這樣的方式誕生",
+    "summary": "河玟擔心主持時節奏斷掉，諾亞稱讚他流暢柔順到以為是蜂蜜蛋糕",
     "keywords": [
-     "Why?",
-     "創意比喻",
-     "歌曲誕生",
-     "卡斯提拉蛋糕"
+     "MC河玟",
+     "蜂蜜蛋糕"
     ],
     "queries": [
-     "藝俊 Why? 創意比喻",
-     "藝俊 Why? 歌曲誕生"
+     "諾亞 MC河玟",
+     "諾亞 蜂蜜蛋糕"
     ]
    }
   },
   {
    "start": 6791,
-   "ko": "플레이브 다섯 멤버가 헬스장이 떠나갈 정도로 웃은 순간을 전한다",
+   "ko": "방송을 보다 헬스장이 떠나가라 웃었다는 플리의 글에 노아도 운동이 서른 개를 넘어가면 너무 맛있어서 웃음이 난다고 한다",
    "ja": {
-    "summary": "PLAVEの5人がジムが揺れるほど大笑いしたという視聴者の反応を紹介し、腹筋運動にもなると冗談を言う",
+    "summary": "配信を見てジムに響くほど笑ったというPLLIに、ノアも筋トレが30回を超えると「おいしくて」笑ってしまうと言う",
     "keywords": [
      "ジム",
-     "大笑い",
-     "腹筋運動",
-     "ウェイトトレーニング"
+     "筋トレ"
     ],
     "queries": [
-     "イェジュン ジム 大笑い",
-     "イェジュン ジム 腹筋運動"
+     "ノア ジム",
+     "ノア 筋トレ"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members share a viewer’s claim of laughing loudly enough to shake the gym, joking that laughter counts as an ab workout",
+    "summary": "A PLLI laughed loud enough to shake the gym. Noah laughs there too, he says. Past 30 reps, it’s just so “delicious”",
     "keywords": [
-     "Gym",
-     "Loud laughter",
-     "Ab workout",
-     "Weight training"
+     "gym",
+     "reps"
     ],
     "queries": [
-     "Yejun Gym Loud laughter",
-     "Yejun Gym Ab workout"
+     "Noah gym",
+     "Noah reps"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員讀到觀眾說笑到整間健身房都快震動的留言，還開玩笑說這樣也能練腹肌",
+    "summary": "PLLI說看直播笑到整個健身房都聽得到，諾亞說自己做超過30下也會因為「太美味」而笑出來",
     "keywords": [
      "健身房",
-     "放聲大笑",
-     "腹肌運動",
      "重訓"
     ],
     "queries": [
-     "藝俊 健身房 放聲大笑",
-     "藝俊 健身房 腹肌運動"
+     "諾亞 健身房",
+     "諾亞 重訓"
     ]
    }
   },
   {
    "start": 6855,
-   "ko": "플레이브 다섯 멤버가 1등 당첨금을 10억 원으로 가정하고 사용처를 묻는다",
+   "ko": "하민이 하루 안에 10억 원을 다 써야 한다면 무엇을 하겠느냐고 묻는다",
    "ja": {
-    "summary": "PLAVEの5人が宝くじで1等の10億ウォンが当たったと仮定し、その日のうちに何に使うか問いかける",
+    "summary": "ハミンが、1日で10億ウォンを使い切らなければならないなら何をするかと尋ねる",
     "keywords": [
      "宝くじ",
-     "1等",
-     "10億ウォン",
-     "一日で使う"
+     "10億ウォン"
     ],
     "queries": [
-     "イェジュン 宝くじ 1等",
-     "イェジュン 宝くじ 10億ウォン"
+     "ハミン 宝くじ",
+     "ハミン 10億ウォン"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members imagine winning a one-billion-won lottery jackpot and ask how each would spend it all in one day",
+    "summary": "If you had to spend one billion won in a single day, what would you do? asks Hamin",
     "keywords": [
-     "Lottery",
-     "Jackpot",
-     "One billion won",
-     "One-day spending"
+     "lottery",
+     "one billion won"
     ],
     "queries": [
-     "Yejun Lottery Jackpot",
-     "Yejun Lottery One billion won"
+     "Hamin lottery",
+     "Hamin one billion won"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員假設中了頭獎、獎金有10億韓元，詢問如果只能在一天內花完會如何使用",
+    "summary": "河玟問大家，如果一天內要花光10億韓元會做什麼",
     "keywords": [
-     "樂透彩券",
-     "頭獎",
-     "10億韓元",
-     "一天花完"
+     "彩券",
+     "10億韓元"
     ],
     "queries": [
-     "藝俊 樂透彩券 頭獎",
-     "藝俊 樂透彩券 10億韓元"
+     "河玟 彩券",
+     "河玟 10億韓元"
     ]
    }
   },
   {
    "start": 6911,
-   "ko": "플레이브 다섯 멤버가 10억 원 중 1억 원으로 차를 사고 4억 원은 직원들에게 나눠 주겠다고 한다",
+   "ko": "하루에 10억 원을 써야 한다면 노아는 부모님께 차를 사 드리고 직원들에게 현금을 나눠 준 뒤 5억으로 플리들을 위한 콘서트와 뷔페를 열겠다고 한다",
    "ja": {
-    "summary": "PLAVEの5人の宝くじの仮定話で、10億ウォンのうち1億で車を買い、4億は社員に配るという案が出る",
+    "summary": "1日で10億ウォンを使うなら、ノアは両親に車を贈り、社員に現金を配り、5億でPLLIのためのコンサートとビュッフェを開くと言う",
     "keywords": [
      "10億ウォン",
-     "1億の車",
-     "4億の分配",
-     "社員"
+     "コンサート"
     ],
     "queries": [
-     "ノア 10億ウォン 1億の車",
-     "ノア 10億ウォン 4億の分配"
+     "ノア 10億ウォン",
+     "ノア コンサート"
     ]
    },
    "en": {
-    "summary": "In the five PLAVE members’ lottery hypothetical, one proposal is buying a car for 100 million won and giving employees 400 million won",
+    "summary": "With a billion won to spend in a day, Noah would buy his parents a car, hand cash to the staff, and throw PLLI a 500-million-won concert with a buffet",
     "keywords": [
-     "One billion won",
-     "100-million-won car",
-     "400 million won",
-     "Employee gifts"
+     "one billion won",
+     "concert"
     ],
     "queries": [
-     "Noah One billion won 100-million-won car",
-     "Noah One billion won 400 million won"
+     "Noah one billion won",
+     "Noah concert"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員假設中10億韓元頭獎，有人想用1億買車送父母、4億發給公司員工",
+    "summary": "如果一天要花10億，諾亞會買車送父母、發現金給員工，再用5億為PLLI辦演唱會和自助餐",
     "keywords": [
      "10億韓元",
-     "1億買車",
-     "4億分配",
-     "公司員工"
+     "演唱會"
     ],
     "queries": [
-     "諾亞 10億韓元 1億買車",
-     "諾亞 10億韓元 4億分配"
+     "諾亞 10億韓元",
+     "諾亞 演唱會"
     ]
    }
   },
   {
    "start": 6995,
-   "ko": "플레이브 다섯 멤버가 당첨금 10억 원 전부를 플레이브와 플리 이름으로 기부하고 싶다는 답이 나온다",
+   "ko": "자기 답을 노아에게 먼저 뺏긴 예준이 10억 원이 생기면 플레이브와 플리의 이름으로 전부 기부하고 싶다고 한다",
    "ja": {
-    "summary": "PLAVEの5人が宝くじの使い道を話す中、賞金10億ウォン全額をPLAVEとPLLIの名前で寄付したいという答えが出る",
+    "summary": "自分の答えをノアに先に言われたイェジュンが、10億ウォンがあればPLAVEとPLLIの名前で全額寄付したいと言う",
     "keywords": [
-     "10億ウォン",
-     "全額寄付",
-     "宝くじ",
-     "共同名義"
+     "寄付",
+     "10億ウォン"
     ],
     "queries": [
-     "イェジュン 10億ウォン 全額寄付",
-     "イェジュン 10億ウォン 宝くじ"
+     "イェジュン 寄付",
+     "イェジュン 10億ウォン"
     ]
    },
    "en": {
-    "summary": "As the five PLAVE members discuss lottery winnings, one says they would donate the full billion won in the names of PLAVE and PLLI",
+    "summary": "Noah stole his answer, so Yejun gives another. He’d donate all one billion won in the names of PLAVE and PLLI",
     "keywords": [
-     "One billion won",
-     "Donating entire amount",
-     "Lottery",
-     "Joint names"
+     "donation",
+     "one billion won"
     ],
     "queries": [
-     "Yejun One billion won Donating entire amount",
-     "Yejun One billion won Lottery"
+     "Yejun donation",
+     "Yejun one billion won"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員談到彩券獎金用途，有人表示想以PLAVE和PLLI的名義捐出全部10億韓元",
+    "summary": "答案被諾亞先說走的藝俊說，如果有10億，想以PLAVE和PLLI的名義全部捐出去",
     "keywords": [
-     "10億韓元",
-     "全額捐款",
-     "彩券",
-     "共同名義"
+     "捐款",
+     "10億韓元"
     ],
     "queries": [
-     "藝俊 10億韓元 全額捐款",
-     "藝俊 10億韓元 彩券"
+     "藝俊 捐款",
+     "藝俊 10億韓元"
     ]
    }
   },
   {
    "start": 7015,
-   "ko": "플레이브 다섯 멤버가 플레이브와 플리 이름으로 함께 기부하는 날을 그린다",
+   "ko": "예준이 더 잘돼서 언젠가 정말 플레이브와 플리의 이름으로 기부하는 날이 오면 좋겠다고 한다",
    "ja": {
-    "summary": "PLAVEの5人は今後もっと成功して、いつかPLAVEとPLLIの名前で一緒に寄付できる日が来ることを想像する",
+    "summary": "イェジュンが、もっと成功していつか本当にPLAVEとPLLIの名前で寄付する日が来てほしいと話す",
     "keywords": [
-     "共同名義",
      "寄付",
-     "将来の目標",
-     "スクショタイム"
+     "夢"
     ],
     "queries": [
-     "イェジュン 共同名義 寄付",
-     "イェジュン 共同名義 将来の目標"
+     "イェジュン 寄付",
+     "イェジュン 夢"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members imagine becoming more successful and someday making a charitable donation together in the names of PLAVE and PLLI",
+    "summary": "Yejun hopes they’ll do well enough that one day they really can donate in the names of PLAVE and PLLI",
     "keywords": [
-     "Joint names",
-     "Charitable donation",
-     "Future goal",
-     "Screenshot time"
+     "donation",
+     "dream"
     ],
     "queries": [
-     "Yejun Joint names Charitable donation",
-     "Yejun Joint names Future goal"
+     "Yejun donation",
+     "Yejun dream"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員想像未來能夠取得更多成就，有朝一日以PLAVE和PLLI的共同名義捐款",
+    "summary": "藝俊希望發展得更好，有一天真的能以PLAVE和PLLI的名義捐款",
     "keywords": [
-     "共同名義",
-     "慈善捐款",
-     "未來目標",
-     "截圖時間"
+     "捐款",
+     "夢想"
     ],
     "queries": [
-     "藝俊 共同名義 慈善捐款",
-     "藝俊 共同名義 未來目標"
+     "藝俊 捐款",
+     "藝俊 夢想"
     ]
    }
   },
@@ -2013,41 +2211,38 @@
   },
   {
    "start": 7293,
-   "ko": "플레이브 다섯 멤버가 독특한 개성을 라인 수장으로서 인정한다고 한다",
+   "ko": "노아가 은호는 자기만의 길이 있는 독보적인 친구라며 수장으로서 인정한다고 하자 은호가 흐뭇해한다",
    "ja": {
-    "summary": "PLAVEの5人がそれぞれ独自の道を持つ個性的なメンバーについて話し、ラインのリーダーとして認めると述べる",
+    "summary": "ノアが、ウノは自分だけの道がある唯一無二の子だと長として認め、ウノが満足げにする",
     "keywords": [
-     "ラインリーダー",
-     "独自の道",
-     "個性の尊重"
+     "ノライン",
+     "唯一無二"
     ],
     "queries": [
-     "イェジュン ラインリーダー 独自の道",
-     "イェジュン ラインリーダー 個性の尊重"
+     "ノア ノライン",
+     "ノア 唯一無二"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members discuss a member with a unique personality and their own path, acknowledging them from a line leader’s perspective",
+    "summary": "As line leader, Noah gives Eunho his official recognition. He’s one of a kind, with a path all his own",
     "keywords": [
-     "Line leader",
-     "Individual path",
-     "Respect for individuality"
+     "No line",
+     "one of a kind"
     ],
     "queries": [
-     "Yejun Line leader Individual path",
-     "Yejun Line leader Respect for individuality"
+     "Noah No line",
+     "Noah one of a kind"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員談到有獨特個性與自己道路的成員，表示會以派系領導者的立場認可這份特色",
+    "summary": "諾亞說銀虎是走自己路線的獨特存在，以首領身分正式認可他，銀虎聽了很得意",
     "keywords": [
-     "派系領導者",
-     "獨自道路",
-     "尊重個性"
+     "諾line",
+     "獨一無二"
     ],
     "queries": [
-     "藝俊 派系領導者 獨自道路",
-     "藝俊 派系領導者 尊重個性"
+     "諾亞 諾line",
+     "諾亞 獨一無二"
     ]
    }
   }

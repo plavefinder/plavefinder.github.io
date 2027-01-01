@@ -51,83 +51,149 @@
   },
   {
    "start": 221,
-   "ko": "하민이 노아 파트에서 후렴으로 넘어갈 때 드럼 박자를 입으로 들려준다",
+   "ko": "무대에서 은호가 드럼 박자에 맞춰 한 멋진 동작이 공공칠빵 으악으로 놀림받자 은호는 그거 아니라고 방송을 보면서 분했다고 한다",
    "ja": {
-    "summary": "ハミン、ノアのパートからサビに移る時のドラムの拍を口で再現",
+    "summary": "ステージでドラムに合わせたウノの格好いい動きが「007パン、うわっ」とからかわれ、ウノは違うと言い、配信を見て悔しかったと話す",
     "keywords": [
-     "ドラムの拍",
-     "ドラムビート",
-     "サビ",
-     "口でドラム"
+     "「007パン」",
+     "釈明"
     ],
     "queries": [
-     "ハミン ドラムの拍 ドラムビート",
-     "ハミン ドラムの拍 サビ"
+     "ウノ 「007パン」",
+     "ウノ 釈明"
     ]
    },
    "en": {
-    "summary": "Hamin imitates the drum beat with his mouth at the transition from Noah’s part to the chorus",
+    "summary": "Eunho’s cool stage move, timed to the drums, got mocked as the 007 bang game. That’s not what it was! he says, still indignant from watching the stream",
     "keywords": [
-     "drum beat",
-     "chorus",
-     "vocal drum imitation"
+     "007 bang",
+     "explanation"
     ],
     "queries": [
-     "Hamin drum beat chorus",
-     "Hamin drum beat vocal drum imitation"
+     "Eunho 007 bang",
+     "Eunho explanation"
     ]
    },
    "tw": {
-    "summary": "河玟用嘴巴模擬諾亞段落接副歌的鼓聲節拍",
+    "summary": "銀虎在舞台上配合鼓點的帥氣動作被笑成「007砰，啊」，他解釋不是那樣，說看直播時氣得牙癢癢",
     "keywords": [
-     "鼓聲節拍",
-     "副歌",
-     "嘴巴模仿鼓聲"
+     "007遊戲",
+     "解釋"
     ],
     "queries": [
-     "河玟 鼓聲節拍 副歌",
-     "河玟 鼓聲節拍 嘴巴模仿鼓聲"
+     "銀虎 007遊戲",
+     "銀虎 解釋"
+    ]
+   }
+  },
+  {
+   "start": 345,
+   "ko": "멤버 공개 순서를 묻는 하민의 퀴즈에 은호가 자기가 밤비보다 먼저라고 당당히 틀리고는 방송의 재미를 위해 일부러 그랬다고 우긴다",
+   "ja": {
+    "summary": "メンバー公開順を問うハミンのクイズに、ウノが自分がバンビより先だと堂々と間違え、配信を面白くするためわざとだったと言い張る",
+    "keywords": [
+     "公開順クイズ",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ 公開順クイズ",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Quizzed by Hamin on the member reveal order, Eunho confidently puts himself before Bamby. Wrong, and he claims he did it on purpose for entertainment",
+    "keywords": [
+     "reveal order",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho reveal order",
+     "Eunho excuse"
+    ]
+   },
+   "tw": {
+    "summary": "河玟考成員公開順序，銀虎自信滿滿說自己比斑比早，答錯後硬說是為了節目效果故意的",
+    "keywords": [
+     "公開順序",
+     "狡辯"
+    ],
+    "queries": [
+     "銀虎 公開順序",
+     "銀虎 狡辯"
     ]
    }
   },
   {
    "start": 410,
-   "ko": "예준이 노아와 은호를 먼저 데려왔다며 합류 순서를 정리한다",
+   "ko": "예준이 노아와 은호를 먼저 데려왔으니 자기가 먼저라고 은호가 끝까지 우기자 하민과 예준이 저번 방송을 끝까지 안 본 거 아니냐고 의심한다",
    "ja": {
-    "summary": "イェジュン、ノアとウノを先に連れてきたと加入順を整理",
+    "summary": "イェジュンがノアと自分を先に連れてきたのだから自分が先だとウノが言い張り、2人が前回の配信を最後まで見ていないのではと疑う",
     "keywords": [
-     "加入順",
-     "グループ結成",
-     "最初のメンバー"
+     "公開順",
+     "言い張る"
     ],
     "queries": [
-     "イェジュン 加入順 グループ結成",
-     "イェジュン 加入順 最初のメンバー"
+     "ウノ 公開順",
+     "ウノ 言い張る"
     ]
    },
    "en": {
-    "summary": "Yejun explains the joining order, saying he brought Noah and Eunho in first",
+    "summary": "Yejun recruited Noah and me first, so I came first, Eunho insists. You didn’t watch the last stream to the end, did you? the other two suspect",
     "keywords": [
-     "joining order",
-     "member joining order",
-     "group formation",
-     "first recruited members"
+     "reveal order",
+     "insisting"
     ],
     "queries": [
-     "Yejun joining order group formation",
-     "Yejun group formation member joining order"
+     "Eunho reveal order",
+     "Eunho insisting"
     ]
    },
    "tw": {
-    "summary": "藝俊說先帶來諾亞和銀虎，整理加入順序",
+    "summary": "銀虎堅持藝俊先帶來的是諾亞和自己，所以自己比較早，被兩人懷疑上次直播根本沒看完",
     "keywords": [
-     "加入順序",
-     "團體組成",
-     "最早加入成員"
+     "公開順序",
+     "硬拗"
     ],
     "queries": [
-     "藝俊 加入順序 團體組成",
-     "藝俊 加入順序 最早加入成員"
+     "銀虎 公開順序",
+     "銀虎 硬拗"
+    ]
+   }
+  },
+  {
+   "start": 563,
+   "ko": "뿌리 염색을 하냐는 하민의 질문에 은호가 원래 투톤으로 자라는 머리라고 하자 새치냐고 놀림받고 스무 살이라 흰머리는 안 난다고 발끈한다",
+   "ja": {
+    "summary": "根元を染めているのかというハミンの質問に、ウノがもともとツートーンで生える髪だと答えると、白髪かとからかわれ、二十歳だから生えないとむきになる",
+    "keywords": [
+     "ツートーンヘア",
+     "白髪"
+    ],
+    "queries": [
+     "ウノ ツートーンヘア",
+     "ウノ 白髪"
+    ]
+   },
+   "en": {
+    "summary": "Does Eunho dye his roots? It grows in two-tone naturally, he says. Gray hairs, then? I’m twenty, I don’t get those! he retorts",
+    "keywords": [
+     "two-tone hair",
+     "gray hair"
+    ],
+    "queries": [
+     "Eunho two-tone hair",
+     "Eunho gray hair"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問是不是染髮根，銀虎說頭髮天生就長成雙色，被笑是不是白頭髮，他激動說自己才二十歲",
+    "keywords": [
+     "雙色頭髮",
+     "白頭髮"
+    ],
+    "queries": [
+     "銀虎 雙色頭髮",
+     "銀虎 白頭髮"
     ]
    }
   },
@@ -216,41 +282,38 @@
   },
   {
    "start": 856,
-   "ko": "예준이 감정 표현에 능숙한 멤버로 꼽힌다",
+   "ko": "감정 표현은 예준이 전문이라고 하자 예준이 러브학과를 나왔다며 오늘보다 내일 더 사랑하겠다고 하고 하민은 그럼 어제는 덜 사랑한 거냐고 따진다",
    "ja": {
-    "summary": "イェジュン、感情表現が得意なメンバーに挙がる",
+    "summary": "感情表現はイェジュンが専門だと言われ、イェジュンが「ラブ学科」卒だと明日はもっと愛すると言うと、ハミンが昨日は少なかったのかとつっこむ",
     "keywords": [
-     "感情表現",
-     "愛嬌",
-     "ファンミッション"
+     "ラブ学科",
+     "愛情表現"
     ],
     "queries": [
-     "イェジュン 感情表現 愛嬌",
-     "イェジュン 感情表現 ファンミッション"
+     "イェジュン ラブ学科",
+     "イェジュン 愛情表現"
     ]
    },
    "en": {
-    "summary": "Yejun is singled out for his emotional expression",
+    "summary": "Yejun is the expert on affection, having majored in Love, he says. I’ll love you more tomorrow than today. So you loved me less yesterday? asks Hamin",
     "keywords": [
-     "emotional expression",
-     "aegyo",
-     "fan mission"
+     "Love major",
+     "flirting"
     ],
     "queries": [
-     "Yejun emotional expression aegyo",
-     "Yejun emotional expression fan mission"
+     "Yejun Love major",
+     "Yejun flirting"
     ]
    },
    "tw": {
-    "summary": "藝俊被選為擅長情緒表達的成員",
+    "summary": "大家說藝俊是表達感情的專家，他自稱畢業於「愛情系」，說明天會比今天更愛，河玟追問那昨天比較不愛嗎",
     "keywords": [
-     "情緒表達",
-     "撒嬌",
-     "粉絲任務"
+     "愛情系",
+     "表達愛意"
     ],
     "queries": [
-     "藝俊 情緒表達 撒嬌",
-     "藝俊 情緒表達 粉絲任務"
+     "藝俊 愛情系",
+     "藝俊 表達愛意"
     ]
    }
   },
@@ -295,42 +358,76 @@
    }
   },
   {
-   "start": 1131,
-   "ko": "하민이 알파카에게 가서 애교를 부리라는 미션을 받는다",
+   "start": 1094,
+   "ko": "애교를 부탁받고 어쩔 줄 모르던 하민이 은호가 칠판에 그려 준 캐릭터와 똑같이 냐냐냐 하며 손동작으로 애교를 부린다",
    "ja": {
-    "summary": "ハミン、アルパカのところで愛嬌をするミッションを受ける",
+    "summary": "愛嬌を頼まれて困っていたハミンが、ウノが黒板に描いたキャラそっくりに「ニャニャニャ」と手を動かして愛嬌を見せる",
     "keywords": [
-     "アルパカ",
-     "愛嬌",
-     "ファンミッション"
+     "ハミンの愛嬌",
+     "黒板のキャラ"
     ],
     "queries": [
-     "ハミン アルパカ 愛嬌",
-     "ハミン アルパカ ファンミッション"
+     "ハミン ハミンの愛嬌",
+     "ハミン 黒板のキャラ"
     ]
    },
    "en": {
-    "summary": "Hamin gets a mission to do aegyo in front of the alpaca",
+    "summary": "Asked for aegyo and at a loss, Hamin finally does nya-nya hand motions, a perfect match for the character Eunho drew of him",
     "keywords": [
-     "aegyo",
-     "alpaca",
-     "fan mission"
+     "Hamin’s aegyo",
+     "drawing"
     ],
     "queries": [
-     "Hamin aegyo alpaca",
-     "Hamin aegyo fan mission"
+     "Hamin Hamin’s aegyo",
+     "Hamin drawing"
     ]
    },
    "tw": {
-    "summary": "河玟接到去羊駝面前撒嬌的任務",
+    "summary": "被要求撒嬌不知所措的河玟，最後做出「喵喵喵」手勢，和銀虎在黑板上畫的角色一模一樣",
     "keywords": [
-     "羊駝",
-     "撒嬌",
-     "粉絲任務"
+     "河玟撒嬌",
+     "黑板角色"
     ],
     "queries": [
-     "河玟 羊駝 撒嬌",
-     "河玟 羊駝 粉絲任務"
+     "河玟 河玟撒嬌",
+     "河玟 黑板角色"
+    ]
+   }
+  },
+  {
+   "start": 1256,
+   "ko": "긴장은 잘 보이고 싶은 부담이고 설렘은 보고 싶은 마음이라던 은호에게 예준이 그럼 잘 보이고 싶은 마음은 없냐고 몰아가자 은호가 옐라인이 흑화했다고 한다",
+   "ja": {
+    "summary": "緊張はよく見せたい負担、ときめきは会いたい気持ちだと語るウノを、イェジュンがではよく見せたい気持ちはないのかと追い込み、イェラインが闇落ちしたと言われる",
+    "keywords": [
+     "イェライン",
+     "追い込み"
+    ],
+    "queries": [
+     "ウノ イェライン",
+     "ウノ 追い込み"
+    ]
+   },
+   "en": {
+    "summary": "Nerves are the pressure to look good and excitement is wanting to see you, muses Eunho. So you don’t care about looking good? traps Yejun. The Ye line has darkened, Eunho groans",
+    "keywords": [
+     "Ye line",
+     "verbal trap"
+    ],
+    "queries": [
+     "Eunho Ye line",
+     "Eunho verbal trap"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說緊張是想表現好的壓力、心動是想見面的心情，藝俊趁機問那你不想表現好囉，銀虎感嘆藝line黑化了",
+    "keywords": [
+     "藝line",
+     "挖坑"
+    ],
+    "queries": [
+     "銀虎 藝line",
+     "銀虎 挖坑"
     ]
    }
   },
@@ -418,6 +515,43 @@
    }
   },
   {
+   "start": 1374,
+   "ko": "혼자서도 괜찮다는 은호에게 예준이 노아 곁을 떠나는 거냐고 하자 은호가 잠깐 놓았다가 다시 잡는 거라며 예라인에 발만 담갔다 뺀다",
+   "ja": {
+    "summary": "1人でも大丈夫だと言うウノに、イェジュンがノアのそばを離れるのかと聞くと、少し手を放してまた握るのだと言い、イェラインに足だけ浸しては抜く",
+    "keywords": [
+     "ノライン",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ ノライン",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "I’m fine on my own, says Eunho. Leaving Noah, then? asks Yejun. Just letting go for a moment, he claims, dipping a toe into the Ye line and out again",
+    "keywords": [
+     "No line",
+     "wordplay"
+    ],
+    "queries": [
+     "Eunho No line",
+     "Eunho wordplay"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說一個人也沒問題，藝俊問是要離開諾亞嗎，銀虎說只是暫時放手再牽回來，在藝line若即若離",
+    "keywords": [
+     "諾line",
+     "諧音梗"
+    ],
+    "queries": [
+     "銀虎 諾line",
+     "銀虎 諧音梗"
+    ]
+   }
+  },
+  {
    "start": 1543,
    "ko": "예준이 꿀성대로 한마디 해 달라는 부탁을 받는다",
    "ja": {
@@ -461,167 +595,223 @@
   },
   {
    "start": 1731,
-   "ko": "예준·은호·하민이 최근 본 영화로 잠을 꼽는다",
+   "ko": "하민이 최근 본 영화 잠을 추천하는데 은호가 잠은 하루에 몇 시간 주무시냐고 딴소리를 하며 이야기를 계속 끊는다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、最近見た映画にスリープを挙げる",
+    "summary": "ハミンが最近見た映画『スリープ』を薦めるが、ウノが睡眠は1日何時間かと関係ないことを聞いて話の腰を折り続ける",
     "keywords": [
-     "スリープ",
-     "韓国映画",
-     "Sleep",
-     "ホラー映画"
+     "映画『スリープ』",
+     "かみ合わない会話"
     ],
     "queries": [
-     "イェジュン スリープ 韓国映画",
-     "イェジュン スリープ Sleep"
+     "ハミン 映画『スリープ』",
+     "ハミン かみ合わない会話"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin name the movie Sleep as a recent watch",
+    "summary": "Hamin raves about the film “Sleep,” while Eunho keeps derailing him by asking how many hours he sleeps a night",
     "keywords": [
-     "Sleep",
-     "Korean movie",
-     "horror movie"
+     "“Sleep” movie",
+     "wordplay"
     ],
     "queries": [
-     "Yejun Sleep Korean movie",
-     "Yejun Sleep horror movie"
+     "Hamin “Sleep” movie",
+     "Hamin wordplay"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟提到最近看的韓國電影是Sleep",
+    "summary": "河玟推薦最近看的電影《Sleep》，銀虎卻一直岔題問他每天睡幾小時",
     "keywords": [
-     "Sleep",
-     "韓國電影",
-     "恐怖電影"
+     "電影《Sleep》",
+     "答非所問"
     ],
     "queries": [
-     "藝俊 Sleep 韓國電影",
-     "藝俊 Sleep 恐怖電影"
+     "河玟 電影《Sleep》",
+     "河玟 答非所問"
+    ]
+   }
+  },
+  {
+   "start": 1854,
+   "ko": "공포 영화를 못 보는 예준이 옆에 누가 있으면 괜찮다며 눈 감고 영화를 들으러 가겠다고 하자 하민이 안대를 끼자고 한다",
+   "ja": {
+    "summary": "怖い映画が苦手なイェジュンが、誰かが隣にいれば大丈夫だと言い、目をつぶって映画を聞きに行くと話す",
+    "keywords": [
+     "怖い映画",
+     "目をつぶる"
+    ],
+    "queries": [
+     "イェジュン 怖い映画",
+     "イェジュン 目をつぶる"
+    ]
+   },
+   "en": {
+    "summary": "Yejun can’t handle scary films, but with someone beside him he’ll go and listen to one, eyes shut. Wear an eye mask, suggests Hamin",
+    "keywords": [
+     "scary movie",
+     "eyes shut"
+    ],
+    "queries": [
+     "Yejun scary movie",
+     "Yejun eyes shut"
+    ]
+   },
+   "tw": {
+    "summary": "怕恐怖片的藝俊說旁邊有人就可以，打算閉著眼睛去「聽」電影，河玟建議他戴眼罩",
+    "keywords": [
+     "恐怖片",
+     "閉眼"
+    ],
+    "queries": [
+     "藝俊 恐怖片",
+     "藝俊 閉眼"
     ]
    }
   },
   {
    "start": 1889,
-   "ko": "은호가 밤비와 트루먼 쇼 얘기를 할 때 한 \"어쩌라고\"를 하민이 따라 한 걸 봤다고 한다",
+   "ko": "은호가 밤비의 트루먼 쇼 이야기를 10초 듣다가 무슨 말인지 전혀 몰라서 어쩌라고가 나왔다고 해명하자 하민은 내 속마음을 대신 말해 준 것 같았다고 한다",
    "ja": {
-    "summary": "ウノが、バンビとの『トゥルーマン・ショー』の話で言った「どうしろって」をハミンが真似したのを見たと話す",
+    "summary": "ウノが、バンビのトゥルーマン・ショー話を10秒聞いても全く意味がわからず「だから何」が出たと釈明し、ハミンは自分の本音を代弁された気がしたと言う",
     "keywords": [
-     "トゥルーマン・ショー",
-     "ものまね",
-     "どうしろって",
-     "eojjeorago"
+     "「だから何」",
+     "トゥルーマン・ショー"
     ],
     "queries": [
-     "ウノ ハミン ものまね",
-     "ハミン どうしろって"
+     "ウノ 「だから何」",
+     "ウノ トゥルーマン・ショー"
     ]
    },
    "en": {
-    "summary": "Eunho says he saw Hamin imitate his “what am I supposed to do” line from The Truman Show talk with Bamby",
+    "summary": "Ten seconds into Bamby’s “Truman Show” talk, Eunho was so lost that “So what?” just slipped out. Hamin feels he spoke for everyone",
     "keywords": [
-     "The Truman Show",
-     "impression",
-     "what am I supposed to do"
+     "so what",
+     "Truman Show"
     ],
     "queries": [
-     "Eunho Hamin impression",
-     "Hamin Truman Show impression",
-     "eojjeorago Hamin Eunho"
+     "Eunho so what",
+     "Eunho Truman Show"
     ]
    },
    "tw": {
-    "summary": "銀虎說他看到河玟模仿自己和斑比聊《楚門的世界》時說的「不然要我怎樣」",
+    "summary": "銀虎解釋聽斑比講《楚門的世界》十秒後完全不懂，才脫口而出「所以呢」，河玟說好像替他說出了心聲",
     "keywords": [
-     "楚門的世界",
-     "模仿",
-     "不然要我怎樣",
-     "eojjeorago"
+     "所以呢",
+     "楚門的世界"
     ],
     "queries": [
-     "銀虎 河玟 模仿",
-     "河玟 模仿 楚門的世界"
+     "銀虎 所以呢",
+     "銀虎 楚門的世界"
     ]
    }
   },
   {
-   "start": 2047,
-   "ko": "하민이 옷을 허물 벗듯 두고 간 형에게 사과받은 상황을 전한다",
+   "start": 2007,
+   "ko": "하민의 집에 옷을 벗어 두고 간 은호가 허물 벗듯이 가 버려 미안하다고 전화하자 하민은 그 표현이 좋다며 메모해 뒀다가 방송에서 써먹었다고 한다",
    "ja": {
-    "summary": "ハミン、服を脱皮したように置いていった兄から謝られた経緯を話す",
+    "summary": "ハミンの家に服を脱ぎっぱなしで帰ったウノが「抜け殻みたいに置いていってごめん」と電話すると、ハミンは表現が気に入ってメモし、配信で使ったと話す",
     "keywords": [
-     "服の話",
-     "メンバー同士のいたずら",
-     "脱ぎ捨てた服"
+     "抜け殻",
+     "メモ"
     ],
     "queries": [
-     "ハミン 服の話 メンバー同士のいたずら",
-     "ハミン 服の話 脱ぎ捨てた服"
+     "ウノ 抜け殻",
+     "ウノ メモ"
     ]
    },
    "en": {
-    "summary": "Hamin describes receiving an apology from an older member who left clothes like a shed skin",
+    "summary": "Eunho left his clothes at Hamin’s and called to apologize for “shedding his skin” there. Hamin liked the phrase so much he wrote it down for the stream",
     "keywords": [
      "shed skin",
-     "clothing incident",
-     "member pranks",
-     "discarded clothing"
+     "notes app"
     ],
     "queries": [
-     "Hamin shed skin clothing incident",
-     "Hamin shed skin member pranks"
+     "Eunho shed skin",
+     "Eunho notes app"
     ]
    },
    "tw": {
-    "summary": "河玟說哥哥把衣服像脫皮般留在原地後向他道歉",
+    "summary": "銀虎把衣服脫在河玟家就走，打電話道歉說「像蛻皮一樣就走了」，河玟覺得這比喻太好，記下來拿到直播上用",
     "keywords": [
-     "脫皮",
-     "衣服事件",
-     "成員惡作劇",
-     "脫下的衣服"
+     "蛻皮",
+     "筆記"
     ],
     "queries": [
-     "河玟 脫皮 衣服事件",
-     "河玟 脫皮 成員惡作劇"
+     "銀虎 蛻皮",
+     "銀虎 筆記"
+    ]
+   }
+  },
+  {
+   "start": 2099,
+   "ko": "멤버들이 자기를 늑대로 생각하는 줄 알았던 은호가 강아지, 그것도 골든리트리버 같다는 말에 따뜻함을 주려고 강아지인 척한 거라고 우긴다",
+   "ja": {
+    "summary": "メンバーに狼だと思われていると信じていたウノが、子犬、それもゴールデンレトリバーみたいだと言われ、温かさを届けるため子犬のふりをしているのだと言い張る",
+    "keywords": [
+     "狼",
+     "ゴールデンレトリバー"
+    ],
+    "queries": [
+     "ウノ 狼",
+     "ウノ ゴールデンレトリバー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho was sure the members saw him as a wolf. A golden retriever, more like, they say. I only pretend to be a puppy to give you warmth, he insists",
+    "keywords": [
+     "wolf",
+     "golden retriever"
+    ],
+    "queries": [
+     "Eunho wolf",
+     "Eunho golden retriever"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎一直以為成員覺得他像狼，結果被說像小狗，還是黃金獵犬，他硬說是為了給大家溫暖才假裝小狗",
+    "keywords": [
+     "狼",
+     "黃金獵犬"
+    ],
+    "queries": [
+     "銀虎 狼",
+     "銀虎 黃金獵犬"
     ]
    }
   },
   {
    "start": 2188,
-   "ko": "은호가 형과 동생이 일부러 괴롭혀 봤다고 실토한다",
+   "ko": "은호를 둘이서 계속 놀리던 예준과 하민이 이제 괴롭힘 끝이라고 하자 은호는 8대1은 가능해도 2대1은 힘들다고 한다",
    "ja": {
-    "summary": "ウノ、兄と弟でわざとからかったと認める",
+    "summary": "2人でウノをからかい続けたイェジュンとハミンがもう終わりだと言うと、ウノは8対1なら平気だが2対1はきついと言う",
     "keywords": [
-     "からかった",
-     "服の話",
-     "メンバー同士のいたずら"
+     "からかい",
+     "2対1"
     ],
     "queries": [
-     "ウノ からかった 服の話",
-     "ウノ からかった メンバー同士のいたずら"
+     "ウノ からかい",
+     "ウノ 2対1"
     ]
    },
    "en": {
-    "summary": "Eunho admits the older and younger members deliberately teased him",
+    "summary": "Yejun and Hamin declare their Eunho teasing over. Eight on one I can handle, but two on one is hard, sighs Eunho",
     "keywords": [
-     "teased him",
-     "clothing incident",
-     "member pranks"
+     "teasing",
+     "two on one"
     ],
     "queries": [
-     "Eunho teased him clothing incident",
-     "Eunho teased him member pranks"
+     "Eunho teasing",
+     "Eunho two on one"
     ]
    },
    "tw": {
-    "summary": "銀虎坦承哥哥弟弟曾故意捉弄人",
+    "summary": "藝俊和河玟聯手一直捉弄銀虎，最後宣布到此為止，銀虎說一打八可以，一打二卻很吃力",
     "keywords": [
-     "捉弄人",
-     "衣服事件",
-     "成員惡作劇"
+     "捉弄",
+     "一打二"
     ],
     "queries": [
-     "銀虎 捉弄人 衣服事件",
-     "銀虎 捉弄人 成員惡作劇"
+     "銀虎 捉弄",
+     "銀虎 一打二"
     ]
    }
   },
@@ -785,39 +975,38 @@
   },
   {
    "start": 3016,
-   "ko": "하민이 예준이 다 줘서 1등이 됐다고 한다",
+   "ko": "Gang Beasts에서 예준이 질 자신이 없다고 큰소리치지만 한 판도 못 이기고 하민은 봐줬다면서 계속 1등을 한다",
    "ja": {
-    "summary": "ハミン、イェジュンが全部譲ったので1位になれたと言う",
+    "summary": "『Gang Beasts』でイェジュンが負ける気がしないと豪語するが1勝もできず、ハミンは手加減したと言いながら1位を続ける",
     "keywords": [
-     "Gang Beasts",
-     "ゲーム対決",
-     "譲って1位"
+     "『Gang Beasts』",
+     "ゲーム"
     ],
     "queries": [
-     "ハミン Gang Beasts ゲーム対決",
-     "ハミン Gang Beasts 譲って1位"
+     "イェジュン 『Gang Beasts』",
+     "イェジュン ゲーム"
     ]
    },
    "en": {
-    "summary": "Hamin says he got first place because Yejun gave him everything",
+    "summary": "“I can’t see myself losing,” Yejun brags in Gang Beasts, and then can’t win one round, as Hamin keeps taking first while claiming to go easy",
     "keywords": [
-     "first place",
-     "gifted first place"
+     "Gang Beasts",
+     "game"
     ],
     "queries": [
-     "Hamin first place Gang Beasts",
-     "Hamin first place game match"
+     "Yejun Gang Beasts",
+     "Yejun game"
     ]
    },
    "tw": {
-    "summary": "河玟說藝俊把一切都讓給自己才得第一名",
+    "summary": "玩《Gang Beasts》時，藝俊誇口沒有輸的自信，卻一局都沒贏，河玟邊說有放水邊一直拿第一",
     "keywords": [
-     "第一名",
-     "讓出第一名"
+     "Gang Beasts",
+     "遊戲"
     ],
     "queries": [
-     "河玟 第一名 Gang Beasts",
-     "河玟 第一名 遊戲對決"
+     "藝俊 Gang Beasts",
+     "藝俊 遊戲"
     ]
    }
   },
@@ -981,6 +1170,43 @@
    }
   },
   {
+   "start": 3806,
+   "ko": "한 판도 못 이긴 예준이 솔직히 말하면 게임기 문제라고 소신 발언을 하자 하민과 은호가 놀리고 번외 경기가 계속 이어진다",
+   "ja": {
+    "summary": "1度も勝てないイェジュンが正直ゲーム機の問題だと主張し、ハミンとウノにからかわれながら番外戦が続く",
+    "keywords": [
+     "ゲーム機のせい",
+     "言い訳"
+    ],
+    "queries": [
+     "イェジュン ゲーム機のせい",
+     "イェジュン 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Winless, Yejun makes a bold statement. Honestly, it’s the console’s fault. The other two tease him as the bonus rounds go on",
+    "keywords": [
+     "blaming the console",
+     "excuse"
+    ],
+    "queries": [
+     "Yejun blaming the console",
+     "Yejun excuse"
+    ]
+   },
+   "tw": {
+    "summary": "一局都沒贏的藝俊發表大膽言論，說老實講是遊戲機的問題，被兩人調侃，加賽繼續進行",
+    "keywords": [
+     "怪遊戲機",
+     "藉口"
+    ],
+    "queries": [
+     "藝俊 怪遊戲機",
+     "藝俊 藉口"
+    ]
+   }
+  },
+  {
    "start": 3850,
    "ko": "예준·은호·하민이 가만히 있으면 반이라도 간다는 전략을 꺼낸다",
    "ja": {
@@ -1098,42 +1324,39 @@
    }
   },
   {
-   "start": 4156,
-   "ko": "예준이 글러브 터치로 시작하자던 약속 때문에 항의를 받는다",
+   "start": 4098,
+   "ko": "단판 승부 전에 글러브 터치로 페어플레이를 하자던 은호를 예준이 시작하자마자 붙잡아 던지고는 아무도 믿지 말라고 한다",
    "ja": {
-    "summary": "イェジュン、グローブタッチで始める約束をめぐって抗議される",
+    "summary": "一本勝負の前にグローブタッチでフェアプレーをと言うウノを、イェジュンが始まるなりつかんで投げ、誰も信じるなと言う",
     "keywords": [
-     "グローブタッチ",
-     "Gang Beasts",
-     "ゲーム対決"
+     "フェアプレー",
+     "裏切り"
     ],
     "queries": [
-     "イェジュン グローブタッチ Gang Beasts",
-     "イェジュン グローブタッチ ゲーム対決"
+     "イェジュン フェアプレー",
+     "イェジュン 裏切り"
     ]
    },
    "en": {
-    "summary": "Yejun faces complaints over the promise to start with a glove touch",
+    "summary": "Eunho proposes a glove touch for fair play before the decider. Yejun grabs and hurls him instantly. Trust no one, he says",
     "keywords": [
-     "glove touch",
-     "Gang Beasts",
-     "game match"
+     "fair play",
+     "betrayal"
     ],
     "queries": [
-     "Yejun glove touch Gang Beasts",
-     "Yejun glove touch game match"
+     "Yejun fair play",
+     "Yejun betrayal"
     ]
    },
    "tw": {
-    "summary": "藝俊因約好先碰拳套再開始而被抗議",
+    "summary": "決勝局前銀虎提議碰拳套公平競賽，藝俊一開始就抓住他丟出去，還說「誰都不要相信」",
     "keywords": [
-     "碰拳套",
-     "Gang Beasts",
-     "遊戲對決"
+     "公平競賽",
+     "背叛"
     ],
     "queries": [
-     "藝俊 碰拳套 Gang Beasts",
-     "藝俊 碰拳套 遊戲對決"
+     "藝俊 公平競賽",
+     "藝俊 背叛"
     ]
    }
   },
@@ -1851,6 +2074,43 @@
     "queries": [
      "藝俊 PLAVE隊長 卡拉OK",
      "藝俊 PLAVE隊長 歌唱直播"
+    ]
+   }
+  },
+  {
+   "start": 6611,
+   "ko": "BMK의 물들어를 부른 예준의 노래에 놀란 하민과 은호가 저 형은 플레이브라는 그룹의 리더라고 시청자에게 처음부터 소개한다",
+   "ja": {
+    "summary": "BMKの曲を歌ったイェジュンに驚いたハミンとウノが、あの兄さんはPLAVEというグループのリーダーですと一から紹介し始める",
+    "keywords": [
+     "カラオケ",
+     "リーダー紹介"
+    ],
+    "queries": [
+     "ハミン カラオケ",
+     "ハミン リーダー紹介"
+    ]
+   },
+   "en": {
+    "summary": "Floored by Yejun’s rendition of a BMK classic, Hamin and Eunho start introducing him from scratch. He’s the leader of a group called PLAVE",
+    "keywords": [
+     "karaoke",
+     "leader introduction"
+    ],
+    "queries": [
+     "Hamin karaoke",
+     "Hamin leader introduction"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊唱完BMK的名曲，驚豔的河玟和銀虎開始從頭向觀眾介紹：這位哥是PLAVE這個團體的隊長",
+    "keywords": [
+     "KTV",
+     "介紹隊長"
+    ],
+    "queries": [
+     "河玟 KTV",
+     "河玟 介紹隊長"
     ]
    }
   },

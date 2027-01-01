@@ -47,88 +47,113 @@
    }
   },
   {
-   "start": 641,
-   "ko": "노아가 가장 추억이 많은 의상으로 데뷔 의상을 선택한다",
+   "start": 609,
+   "ko": "모두 기다릴게 뮤직비디오 의상을 고른 까닭을 묻자 하민은 다수결이라 발언권이 없었다고 하고 노아는 추억이 가장 많은 데뷔 의상이라서라고 한다",
    "ja": {
-    "summary": "ノアが一番思い出が多い衣装としてデビュー衣装を選ぶ",
+    "summary": "全員が「Wait for you」のMV衣装を選んだ理由を聞かれ、ハミンは多数決で発言権がなかったと言い、ノアは一番思い出の多いデビュー衣装だからと答える",
     "keywords": [
-     "デビュー衣装",
-     "ベスト",
-     "衣装",
-     "アワード"
+     "PLAVE AWARDS",
+     "デビュー衣装"
     ],
     "queries": [
-     "ノア デビュー衣装 理由",
-     "ノア デビュー衣装 選択"
+     "ノア PLAVE AWARDS",
+     "ノア デビュー衣装"
     ]
    },
    "en": {
-    "summary": "Noah picks his debut outfit as the one with the most memories",
+    "summary": "Why did everyone pick their “Wait for you” MV outfit? Majority vote, I had no say, says Hamin. It’s our debut outfit, with the most memories, says Noah",
     "keywords": [
-     "debut outfit",
-     "best",
-     "costume",
-     "awards"
+     "PLAVE AWARDS",
+     "debut outfit"
     ],
     "queries": [
-     "Noah debut outfit reason",
-     "Noah debut costume"
+     "Noah PLAVE AWARDS",
+     "Noah debut outfit"
     ]
    },
    "tw": {
-    "summary": "諾亞選擇出道服作為最有回憶的服裝",
+    "summary": "被問為何都選〈Wait for you〉MV服裝，河玟說是多數決、自己沒發言權，諾亞說因為是回憶最多的出道服",
     "keywords": [
-     "出道服",
-     "最佳",
-     "服裝",
-     "頒獎典禮"
+     "PLAVE AWARDS",
+     "出道服裝"
     ],
     "queries": [
-     "諾亞 出道服 原因",
-     "諾亞 出道服 選擇"
+     "諾亞 PLAVE AWARDS",
+     "諾亞 出道服裝"
     ]
    }
   },
   {
-   "start": 742,
-   "ko": "플레이브 다섯 멤버가 첫 축하 무대로 왜요왜요왜를 예고한다",
+   "start": 692,
+   "ko": "축하 무대를 꾸밀 가수가 온다며 잔뜩 궁금하게 하던 MC 밤비가 플레이브라고 발표하자 멤버들도 처음 듣는 얘기라며 놀란다",
    "ja": {
-    "summary": "PLAVEの5人が最初の祝賀ステージとして「Why?」を予告する",
+    "summary": "祝賀ステージの歌手が来ると期待させたMCバンビがPLAVEだと発表し、メンバーたちも初耳だと驚く",
     "keywords": [
-     "Why?",
-     "祝賀ステージ",
-     "1曲目",
-     "アワード"
+     "PLAVE AWARDS",
+     "祝賀ステージ"
     ],
     "queries": [
-     "PLAVE Why? 1曲目",
-     "PLAVE Why? 祝賀ステージ"
+     "バンビ PLAVE AWARDS",
+     "バンビ 祝賀ステージ"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members announce “Why?” as their first celebratory performance",
+    "summary": "MC Bamby builds up suspense over the guest singer. It’s PLAVE! This is news to us, say the members",
     "keywords": [
-     "Why?",
-     "celebratory stage",
-     "opening song",
-     "awards"
+     "PLAVE AWARDS",
+     "guest singer"
     ],
     "queries": [
-     "PLAVE Why? first stage",
-     "PLAVE Why? awards"
+     "Bamby PLAVE AWARDS",
+     "Bamby guest singer"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員預告第一場祝賀舞台為《Why?》",
+    "summary": "主持人斑比賣關子說請來了祝賀嘉賓歌手，結果公布是PLAVE，成員們都說第一次聽說",
     "keywords": [
-     "Why?",
-     "祝賀舞台",
-     "第一首",
-     "頒獎典禮"
+     "PLAVE AWARDS",
+     "祝賀舞台"
     ],
     "queries": [
-     "PLAVE Why? 第一首",
-     "PLAVE Why? 祝賀舞台"
+     "斑比 PLAVE AWARDS",
+     "斑比 祝賀舞台"
+    ]
+   }
+  },
+  {
+   "start": 738,
+   "ko": "감기에 걸린 노아를 하민이 돕겠다고 나서고 다섯 명이 첫 축하 무대로 왜요 왜요 왜를 부른다",
+   "ja": {
+    "summary": "風邪をひいたノアをハミンが手伝うと名乗り出て、5人が最初の祝賀ステージで「Why?」を歌う",
+    "keywords": [
+     "「Why?」",
+     "祝賀ステージ"
+    ],
+    "queries": [
+     "イェジュン 「Why?」",
+     "イェジュン 祝賀ステージ"
+    ]
+   },
+   "en": {
+    "summary": "Noah has a cold, so Hamin offers to cover his parts as the five perform “Why?” for the first celebration stage",
+    "keywords": [
+     "Why?",
+     "celebration stage"
+    ],
+    "queries": [
+     "Yejun Why?",
+     "Yejun celebration stage"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞感冒，河玟自告奮勇幫忙唱他的部分，五人以〈Why?〉揭開祝賀舞台",
+    "keywords": [
+     "〈Why?〉",
+     "祝賀舞台"
+    ],
+    "queries": [
+     "藝俊 〈Why?〉",
+     "藝俊 祝賀舞台"
     ]
    }
   },
@@ -176,45 +201,39 @@
    }
   },
   {
-   "start": 1132,
-   "ko": "플레이브 다섯 멤버가 여섯 번째 여름 뮤직비디오의 멋진 장면을 007빵으로 바꾼 순간을 후보로 소개한다",
+   "start": 1094,
+   "ko": "예준이 빵상 후보로 헬스 열풍의 노아, 비번에도 출근하는 하민, 여섯 번째 여름 뮤직비디오를 007빵으로 바꾼 은호를 부르자 은호가 이게 왜 나냐고 항의한다",
    "ja": {
-    "summary": "PLAVEの5人が「6番目の夏」MVの格好いい場面を007パンに変えた瞬間を候補として紹介する",
+    "summary": "イェジュンが「パン賞」候補に、筋トレブームを起こしたノア、休みの日も出勤するハミン、「The 6th Summer」のMVを007パンゲームに変えたウノを挙げ、ウノがなぜ自分なのかと抗議する",
     "keywords": [
-     "6番目の夏",
-     "007パン",
-     "MV",
-     "アワード"
+     "パン賞",
+     "候補"
     ],
     "queries": [
-     "PLAVE 6番目の夏 MV",
-     "PLAVE 6番目の夏 007パン"
+     "イェジュン パン賞",
+     "イェジュン 候補"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members nominate the moment a cool scene from “The 6th Summer” MV was turned into 007 Ppang",
+    "summary": "Ppangsang nominees: Noah, who started a gym craze, Hamin, who shows up on days off, and Eunho, who turned the “The 6th Summer” MV into a 007 bang game. Why me? protests Eunho",
     "keywords": [
-     "The 6th Summer",
-     "007 Ppang",
-     "MV",
-     "awards"
+     "Ppangsang",
+     "nominees"
     ],
     "queries": [
-     "PLAVE 6th Summer MV",
-     "PLAVE 007 Ppang"
+     "Yejun Ppangsang",
+     "Yejun nominees"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員將《第六個夏天》MV帥氣場面變成007麵包遊戲的瞬間介紹為入圍項目",
+    "summary": "藝俊公布「Ppangsang」入圍者：掀起健身風的諾亞、休假也上班的河玟、把〈The 6th Summer〉MV變成007砰遊戲的銀虎，銀虎抗議為什麼是他",
     "keywords": [
-     "第六個夏天",
-     "007麵包",
-     "MV",
-     "頒獎典禮"
+     "Ppangsang",
+     "入圍者"
     ],
     "queries": [
-     "PLAVE 第六個夏天 MV",
-     "PLAVE 007麵包"
+     "藝俊 Ppangsang",
+     "藝俊 入圍者"
     ]
    }
   },
@@ -305,131 +324,150 @@
    }
   },
   {
-   "start": 1534,
-   "ko": "플레이브 다섯 멤버가 올해 가장 많이 놀란 겁쟁이를 뽑는 울상 후보를 소개한다",
+   "start": 1526,
+   "ko": "시상자로 나선 은호가 한 해 동안 가장 많이 놀란 최고 겁쟁이에게 주는 울상을 소개하자 하민이 누군지 알 것 같다고 한다",
    "ja": {
-    "summary": "PLAVEの5人が今年一番驚いた臆病者を選ぶ「ウルサン（泣き顔賞）」候補を紹介する",
+    "summary": "プレゼンターのウノが、1年で一番驚いた最高の臆病者に贈る「ウルサン（泣き顔賞）」を紹介すると、ハミンが誰だかわかりそうだと言う",
     "keywords": [
      "ウルサン",
-     "臆病者",
-     "候補",
-     "アワード"
+     "臆病者"
     ],
     "queries": [
-     "PLAVE ウルサン 候補",
-     "PLAVE ウルサン 臆病者"
+     "ウノ ウルサン",
+     "ウノ 臆病者"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members introduce nominees for “Ulsang,” awarded to the biggest scaredy-cat of the year",
+    "summary": "Presenter Eunho introduces “Ulsang,” for PLAVE’s biggest scaredy-cat of the year. I think I know who, says Hamin",
     "keywords": [
      "Ulsang",
-     "scaredy-cat",
-     "nominee",
-     "awards"
+     "scaredy-cat"
     ],
     "queries": [
-     "PLAVE Ulsang nominee",
-     "PLAVE Ulsang scaredy-cat"
+     "Eunho Ulsang",
+     "Eunho scaredy-cat"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員介紹選出今年最容易受驚膽小鬼的「哭臉獎」入圍者",
+    "summary": "頒獎人銀虎介紹頒給年度最膽小成員的「哭臉獎」，河玟說好像知道是誰了",
     "keywords": [
      "哭臉獎",
-     "膽小鬼",
-     "入圍",
-     "頒獎典禮"
+     "膽小鬼"
     ],
     "queries": [
-     "PLAVE 哭臉獎 入圍",
-     "PLAVE 哭臉獎 膽小鬼"
+     "銀虎 哭臉獎",
+     "銀虎 膽小鬼"
     ]
    }
   },
   {
    "start": 1573,
-   "ko": "밤비가 핑크 쫄보라는 수식어와 함께 울상 후보로 등장한다",
+   "ko": "울상 후보로 핑크 쫄보 밤비, 센 척하던 치즈왕자 노아, 아스테룸을 넘어 우주 최고 겁쟁이 예준이 차례로 소개된다",
    "ja": {
-    "summary": "バンビが「ピンクの臆病者」という肩書きとともに「ウルサン」候補として登場する",
+    "summary": "「ウルサン」候補に、ピンクの臆病者バンビ、強がっていたチーズ王子ノア、アステルムを超えて宇宙一の臆病者イェジュンが順に紹介される",
     "keywords": [
-     "ピンクの臆病者",
-     "ウルサン",
-     "候補",
-     "アワード"
+     "ウルサン候補",
+     "臆病者"
     ],
     "queries": [
-     "バンビ ピンクの臆病者 候補",
-     "バンビ ピンクの臆病者 ウルサン"
+     "ウノ ウルサン候補",
+     "ウノ 臆病者"
     ]
    },
    "en": {
-    "summary": "Bamby is introduced as an “Ulsang” nominee with the title “pink scaredy-cat”",
+    "summary": "Ulsang nominees: Bamby the pink scaredy-cat, Noah the Cheese Prince who acted tough, and Yejun, the biggest scaredy-cat in the universe",
     "keywords": [
-     "pink scaredy-cat",
-     "Ulsang",
-     "nominee",
-     "awards"
+     "Ulsang nominees",
+     "scaredy-cat"
     ],
     "queries": [
-     "Bamby pink scaredy-cat nominee",
-     "Bamby Ulsang"
+     "Eunho Ulsang nominees",
+     "Eunho scaredy-cat"
     ]
    },
    "tw": {
-    "summary": "斑比帶著「粉紅膽小鬼」的稱號登場為「哭臉獎」入圍者",
+    "summary": "「哭臉獎」入圍者依序是粉紅膽小鬼斑比、逞強的起司王子諾亞、超越Asterum的宇宙第一膽小鬼藝俊",
     "keywords": [
-     "粉紅膽小鬼",
-     "哭臉獎",
-     "入圍",
-     "頒獎典禮"
+     "哭臉獎入圍",
+     "膽小鬼"
     ],
     "queries": [
-     "斑比 粉紅膽小鬼 入圍",
-     "斑比 哭臉獎"
+     "銀虎 哭臉獎入圍",
+     "銀虎 膽小鬼"
     ]
    }
   },
   {
    "start": 1715,
-   "ko": "플레이브 다섯 멤버가 함께 공포게임을 하지 않았다면 나올 수 없던 명장면을 떠올린다",
+   "ko": "강력한 울상 후보 예준이 받아야 마땅한 상이라며 함께 공포 게임을 해 준 멤버들에게 미리 수상 소감처럼 감사 인사를 한다",
    "ja": {
-    "summary": "PLAVEの5人が一緒にホラーゲームをしなければ生まれなかった名場面を振り返る",
+    "summary": "有力な「ウルサン」候補イェジュンが、自分がもらって当然の賞だとして、一緒にホラーゲームをしたメンバーにもう受賞したかのように感謝する",
     "keywords": [
-     "ホラーゲーム",
-     "名場面",
      "ウルサン",
-     "アワード"
+     "ホラーゲーム"
     ],
     "queries": [
-     "PLAVE ホラーゲーム ウルサン",
-     "PLAVE ホラーゲーム 名場面"
+     "イェジュン ウルサン",
+     "イェジュン ホラーゲーム"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members recall iconic moments that wouldn’t exist if they hadn’t played horror games together",
+    "summary": "Yejun, the Ulsang favorite, says he deserves it and thanks the members for playing horror games with him, as if he’s already won",
     "keywords": [
-     "horror game",
-     "iconic moment",
      "Ulsang",
-     "awards"
+     "horror game"
     ],
     "queries": [
-     "PLAVE horror game Ulsang",
-     "PLAVE horror game moment"
+     "Yejun Ulsang",
+     "Yejun horror game"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員回顧若沒有一起玩恐怖遊戲就不會誕生的名場面",
+    "summary": "「哭臉獎」熱門人選藝俊說這獎自己當之無愧，還像已經得獎似的感謝一起玩恐怖遊戲的成員",
     "keywords": [
-     "恐怖遊戲",
-     "名場面",
      "哭臉獎",
-     "頒獎典禮"
+     "恐怖遊戲"
     ],
     "queries": [
-     "PLAVE 恐怖遊戲 哭臉獎",
-     "PLAVE 恐怖遊戲 名場面"
+     "藝俊 哭臉獎",
+     "藝俊 恐怖遊戲"
+    ]
+   }
+  },
+  {
+   "start": 1763,
+   "ko": "울상 후보 밤비가 자기는 잘 놀라는 편이 아니라 옆에서 소리 지르는 예준 때문에 놀란 거라고 해명하자 해명 타임이냐는 말을 듣는다",
+   "ja": {
+    "summary": "「ウルサン」候補のバンビが、自分は驚きやすいのではなく横で叫ぶイェジュンに驚いただけだと弁明し、釈明タイムかと突っ込まれる",
+    "keywords": [
+     "ウルサン候補",
+     "釈明"
+    ],
+    "queries": [
+     "バンビ ウルサン候補",
+     "バンビ 釈明"
+    ]
+   },
+   "en": {
+    "summary": "Ulsang nominee Bamby insists he doesn’t scare easily. It was Yejun screaming next to him! Is this explanation time? they ask",
+    "keywords": [
+     "Ulsang nominee",
+     "excuses"
+    ],
+    "queries": [
+     "Bamby Ulsang nominee",
+     "Bamby excuses"
+    ]
+   },
+   "tw": {
+    "summary": "「哭臉獎」入圍的斑比辯解說自己不容易被嚇，是被旁邊尖叫的藝俊嚇到，被吐槽是不是解釋時間",
+    "keywords": [
+     "哭臉獎入圍",
+     "辯解"
+    ],
+    "queries": [
+     "斑比 哭臉獎入圍",
+     "斑比 辯解"
     ]
    }
   },
@@ -478,130 +516,149 @@
   },
   {
    "start": 1886,
-   "ko": "예준이 플레이브 대표 물만두를 맡고 있다고 수상 소감을 시작한다",
+   "ko": "플레이브 대표 물만두라며 울상 소감을 말하던 예준이 공포특집 이야기를 꺼낸 순간 뚝스의 깜짝 공격에 진짜로 놀라 수상자다운 모습을 보인다",
    "ja": {
-    "summary": "イェジュンがPLAVE代表の水餃子を担当していると受賞の感想を始める",
+    "summary": "PLAVE代表の水餃子だと「ウルサン」の感想を述べるイェジュンが、ホラー特集の話をした瞬間スタッフの不意打ちに本気で驚き、受賞者らしい姿を見せる",
     "keywords": [
-     "水餃子",
      "ウルサン",
-     "リアクション",
-     "アワード"
+     "水餃子"
     ],
     "queries": [
-     "イェジュン 水餃子 リアクション",
-     "イェジュン 水餃子 ウルサン"
+     "イェジュン ウルサン",
+     "イェジュン 水餃子"
     ]
    },
    "en": {
-    "summary": "Yejun begins his acceptance speech saying he’s in charge of being PLAVE’s representative water dumpling",
+    "summary": "Calling himself PLAVE’s official water dumpling, Yejun is giving his Ulsang speech when staff ambush him with a jump scare right as he mentions the horror special. A worthy winner",
     "keywords": [
-     "water dumpling",
      "Ulsang",
-     "reaction",
-     "awards"
+     "water dumpling"
     ],
     "queries": [
-     "Yejun water dumpling reaction",
-     "Yejun Ulsang speech"
+     "Yejun Ulsang",
+     "Yejun water dumpling"
     ]
    },
    "tw": {
-    "summary": "藝俊發表得獎感言時先說自己負責擔任PLAVE的代表水餃",
+    "summary": "自稱PLAVE代表水餃的藝俊發表「哭臉獎」感言，一提到恐怖特輯就被工作人員突襲嚇到，果然是得主",
     "keywords": [
-     "水餃",
      "哭臉獎",
-     "反應",
-     "頒獎典禮"
+     "水餃"
     ],
     "queries": [
-     "藝俊 水餃 反應",
-     "藝俊 水餃 哭臉獎"
+     "藝俊 哭臉獎",
+     "藝俊 水餃"
+    ]
+   }
+  },
+  {
+   "start": 1997,
+   "ko": "무관인 은호가 큰 욕심은 없다면서도 받을 거라고 대충 듣고 와서 멘트까지 준비했다고 폭로해 MC 밤비를 당황하게 한다",
+   "ja": {
+    "summary": "まだ無冠のウノが、大した欲はないと言いながら、もらえると聞いてコメントまで準備してきたと暴露し、MCバンビを慌てさせる",
+    "keywords": [
+     "PLAVE AWARDS",
+     "ネタバレ"
+    ],
+    "queries": [
+     "ウノ PLAVE AWARDS",
+     "ウノ ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "Still empty-handed, Eunho claims he’s not greedy, then reveals he heard he’d win something and even prepared a speech. MC Bamby panics",
+    "keywords": [
+     "PLAVE AWARDS",
+     "spoiler"
+    ],
+    "queries": [
+     "Eunho PLAVE AWARDS",
+     "Eunho spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "還沒得獎的銀虎說沒什麼野心，卻爆料聽說自己會得獎、連感言都準備好了，讓主持人斑比慌了",
+    "keywords": [
+     "PLAVE AWARDS",
+     "爆雷"
+    ],
+    "queries": [
+     "銀虎 PLAVE AWARDS",
+     "銀虎 爆雷"
     ]
    }
   },
   {
    "start": 2059,
-   "ko": "플레이브 다섯 멤버가 엉뚱한 말과 행동으로 웃음을 만든 멤버에게 주는 연구대상을 소개한다",
+   "ko": "시상자 노아가 엉뚱한 말과 행동으로 가장 큰 웃음을 준 멤버에게 주는 연구대상을 소개하고 트로피는 재활용이라며 챙긴다",
    "ja": {
-    "summary": "PLAVEの5人が突拍子もない言動で笑いを生んだメンバーに贈る「研究大賞」を紹介する",
+    "summary": "プレゼンターのノアが、突拍子もない言動で一番笑わせたメンバーに贈る「研究大賞」を紹介し、トロフィーは使い回しだと受け取る",
     "keywords": [
      "研究大賞",
-     "突拍子もない",
-     "笑い",
-     "アワード"
+     "トロフィー使い回し"
     ],
     "queries": [
-     "PLAVE 研究大賞 笑い",
-     "PLAVE 研究大賞 突拍子もない"
+     "ノア 研究大賞",
+     "ノア トロフィー使い回し"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members introduce the “Research Grand Prize” for the member who created laughs with quirky words and actions",
+    "summary": "Presenter Noah introduces the “Research Grand Prize” for the member whose quirky words and actions got the biggest laughs, while the trophy gets recycled",
     "keywords": [
      "Research Grand Prize",
-     "quirky",
-     "laughs",
-     "awards"
+     "recycled trophy"
     ],
     "queries": [
-     "PLAVE Research Grand Prize",
-     "PLAVE quirky award"
+     "Noah Research Grand Prize",
+     "Noah recycled trophy"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員介紹頒給以無厘頭言行製造笑料的成員的「研究大賞」",
+    "summary": "頒獎人諾亞介紹頒給言行最無厘頭、最搞笑成員的「研究大賞」，獎盃還是重複使用的",
     "keywords": [
      "研究大賞",
-     "無厘頭",
-     "笑料",
-     "頒獎典禮"
+     "獎盃重複使用"
     ],
     "queries": [
-     "PLAVE 研究大賞 笑料",
-     "PLAVE 研究大賞 無厘頭"
+     "諾亞 研究大賞",
+     "諾亞 獎盃重複使用"
     ]
    }
   },
   {
    "start": 2122,
-   "ko": "하민이 최다 유행어 제조기로 후보에 오른다",
+   "ko": "연구대상 후보로 예준·하민·밤비가 불리고 상을 준다고 들었던 은호가 후보에도 없자 아까 준다고 했는데 왜냐며 억울해한다",
    "ja": {
-    "summary": "ハミンが最多流行語メーカーとして候補に挙がる",
+    "summary": "「研究大賞」候補にイェジュン・ハミン・バンビが呼ばれ、賞をもらえると聞いていたウノが候補にもおらず、さっきくれると言ったのにと悔しがる",
     "keywords": [
-     "流行語",
-     "メーカー",
-     "研究大賞",
-     "アワード"
+     "研究大賞候補",
+     "ウノ落選"
     ],
     "queries": [
-     "ハミン 流行語 研究大賞",
-     "ハミン 流行語 メーカー"
+     "ノア 研究大賞候補",
+     "ノア ウノ落選"
     ]
    },
    "en": {
-    "summary": "Hamin is nominated as the biggest catchphrase maker of the group",
+    "summary": "Yejun, Hamin, and Bamby are up for the Research Grand Prize. Eunho, who’d heard he’d get an award, isn’t even nominated. But you said I would! he wails",
     "keywords": [
-     "catchphrase",
-     "maker",
      "Research Grand Prize",
-     "awards"
+     "Eunho snubbed"
     ],
     "queries": [
-     "Hamin catchphrase Research Grand Prize",
-     "Hamin catchphrase maker"
+     "Noah Research Grand Prize",
+     "Noah Eunho snubbed"
     ]
    },
    "tw": {
-    "summary": "河玟以最多流行語製造機的身分入圍",
+    "summary": "「研究大賞」入圍者是藝俊、河玟、斑比，聽說會得獎的銀虎連入圍都沒有，委屈說剛剛明明說會給我",
     "keywords": [
-     "流行語",
-     "製造機",
-     "研究大賞",
-     "頒獎典禮"
+     "研究大賞入圍",
+     "銀虎落選"
     ],
     "queries": [
-     "河玟 流行語 研究大賞",
-     "河玟 流行語 製造機"
+     "諾亞 研究大賞入圍",
+     "諾亞 銀虎落選"
     ]
    }
   },
@@ -650,88 +707,113 @@
    }
   },
   {
-   "start": 2426,
-   "ko": "플레이브 다섯 멤버가 주식 용어 따상을 한 해 동안 성장한 멤버에게 주는 상으로 바꾼다",
+   "start": 2412,
+   "ko": "따상을 따가운 상이냐고 묻던 노아가 주식 용어 뜻을 읽어 주고 한 해 동안 가장 많이 발전한 멤버에게 주는 상이라고 소개한다",
    "ja": {
-    "summary": "PLAVEの5人が株式用語の「タサン」を1年間で成長したメンバーに贈る賞に変える",
+    "summary": "「タサン」はちくちくする賞かと聞いたノアが、株式用語の意味を読み上げ、1年で最も成長したメンバーに贈る賞だと紹介する",
     "keywords": [
      "タサン",
-     "株式",
-     "成長",
-     "アワード"
+     "株式用語"
     ],
     "queries": [
-     "PLAVE タサン 成長",
-     "PLAVE タサン 株式"
+     "ノア タサン",
+     "ノア 株式用語"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members turn the stock term “ttasang” into an award for the member who grew the most this year",
+    "summary": "“Ttasang”? A prickly award? asks Noah, then reads out the stock-market meaning. It goes to the member who grew the most this year",
     "keywords": [
-     "ttasang",
-     "stock",
-     "growth",
-     "awards"
+     "Ttasang",
+     "stock term"
     ],
     "queries": [
-     "PLAVE ttasang growth",
-     "PLAVE ttasang stock"
+     "Noah Ttasang",
+     "Noah stock term"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員將股票用語「Ttasang」改成頒給一年來成長最多成員的獎項",
+    "summary": "諾亞先問「Ttasang」是刺刺的獎嗎，再唸出股票術語的意思，介紹這是頒給一年來進步最多成員的獎",
     "keywords": [
      "Ttasang",
-     "股票",
-     "成長",
-     "頒獎典禮"
+     "股票術語"
     ],
     "queries": [
-     "PLAVE Ttasang 成長",
-     "PLAVE Ttasang 股票"
+     "諾亞 Ttasang",
+     "諾亞 股票術語"
     ]
    }
   },
   {
    "start": 2451,
-   "ko": "예준이 댄스 4위를 넘어 3위를 노리는 후보로 소개된다",
+   "ko": "따상 후보로 랩에서 보컬까지 넘보는 하민, 댄스 3위를 노리는 예준, 댄스 구멍을 메운 은호가 나오자 은호가 후보 이유가 좋지는 않다고 한다",
    "ja": {
-    "summary": "イェジュンがダンス4位を超えて3位を狙う候補として紹介される",
+    "summary": "「タサン」候補に、ラップからボーカルも狙うハミン、ダンス3位を狙うイェジュン、ダンスの穴を埋めたウノが挙がり、ウノが理由があまり嬉しくないと言う",
     "keywords": [
-     "ダンス4位",
-     "ダンス3位",
-     "タサン",
-     "アワード"
+     "タサン候補",
+     "ダンスの穴"
     ],
     "queries": [
-     "イェジュン ダンス4位 タサン",
-     "イェジュン ダンス4位 3位"
+     "ノア タサン候補",
+     "ノア ダンスの穴"
     ]
    },
    "en": {
-    "summary": "Yejun is introduced as a nominee aiming for 3rd place in dance beyond 4th",
+    "summary": "Ttasang nominees: Hamin, a rapper eyeing vocals, Yejun, gunning for No. 3 in dance, and Eunho, no longer the dance hole. Not the nicest reason, notes Eunho",
     "keywords": [
-     "dance 4th",
-     "dance 3rd",
-     "ttasang",
-     "awards"
+     "Ttasang nominees",
+     "dance hole"
     ],
     "queries": [
-     "Yejun dance 4th ttasang",
-     "Yejun dance 3rd"
+     "Noah Ttasang nominees",
+     "Noah dance hole"
     ]
    },
    "tw": {
-    "summary": "藝俊被介紹為超越舞蹈第4名、瞄準第3名的入圍者",
+    "summary": "「Ttasang」入圍者是從饒舌跨足主唱的河玟、瞄準舞蹈第3名的藝俊、補上舞蹈破洞的銀虎，銀虎說入圍理由不太好聽",
     "keywords": [
-     "舞蹈第4名",
-     "舞蹈第3名",
-     "Ttasang",
-     "頒獎典禮"
+     "Ttasang入圍",
+     "舞蹈破洞"
     ],
     "queries": [
-     "藝俊 舞蹈第4名 Ttasang",
-     "藝俊 舞蹈第3名"
+     "諾亞 Ttasang入圍",
+     "諾亞 舞蹈破洞"
+    ]
+   }
+  },
+  {
+   "start": 2590,
+   "ko": "드디어 후보에 오른 은호가 멋있게 춘 춤도 많은데 영상이 악마의 편집이라며 이 상 말고 다른 상을 주면 안 되냐고 한다",
+   "ja": {
+    "summary": "ようやく候補に入ったウノが、かっこよく踊った映像もあるのに悪魔の編集だと言い、別の賞にしてほしいと頼む",
+    "keywords": [
+     "タサン",
+     "悪魔の編集"
+    ],
+    "queries": [
+     "ウノ タサン",
+     "ウノ 悪魔の編集"
+    ]
+   },
+   "en": {
+    "summary": "Nominated at last, Eunho calls the clip an evil edit, since he’s had plenty of cool dance moments too. Could he have a different award?",
+    "keywords": [
+     "Ttasang",
+     "evil edit"
+    ],
+    "queries": [
+     "Eunho Ttasang",
+     "Eunho evil edit"
+    ]
+   },
+   "tw": {
+    "summary": "終於入圍的銀虎說自己也有跳得很帥的時候，影片是惡魔剪輯，問能不能換別的獎",
+    "keywords": [
+     "Ttasang",
+     "惡魔剪輯"
+    ],
+    "queries": [
+     "銀虎 Ttasang",
+     "銀虎 惡魔剪輯"
     ]
    }
   },
@@ -867,44 +949,38 @@
   },
   {
    "start": 2929,
-   "ko": "플레이브 다섯 멤버가 한 해 동안 초능력을 잘 쓴 멤버를 뽑는 부문을 소개한다",
+   "ko": "시상자 예준이 한 해 동안 초능력을 가장 잘 쓴 멤버에게 주는 윙가르디움 레비오상 후보로 은호, 하민, 노아를 소개하고 하민은 개근상을 줘야 한다고 한다",
    "ja": {
-    "summary": "PLAVEの5人が1年間で超能力をうまく使ったメンバーを選ぶ部門を紹介する",
+    "summary": "プレゼンターのイェジュンが、1年で超能力を最もうまく使ったメンバーへの「ウィンガーディアムレビオ賞」候補にウノ・ハミン・ノアを紹介し、ハミンは皆勤賞をくれと言う",
     "keywords": [
      "ウィンガーディアムレビオ賞",
-     "超能力",
-     "魔法",
-     "アワード"
+     "超能力"
     ],
     "queries": [
-     "PLAVE ウィンガーディアムレビオ賞 魔法",
-     "PLAVE 超能力 賞"
+     "イェジュン ウィンガーディアムレビオ賞",
+     "イェジュン 超能力"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members introduce a category for the member who used superpowers best this year",
+    "summary": "Yejun presents the “Wingardium Leviosang” for best use of superpowers. Nominees are Eunho, Hamin, and Noah. Shouldn’t I get a perfect attendance award? asks Hamin, nominated yet again",
     "keywords": [
      "Wingardium Leviosang",
-     "superpower",
-     "magic",
-     "awards"
+     "superpowers"
     ],
     "queries": [
-     "PLAVE Wingardium Leviosang magic",
-     "PLAVE superpower award"
+     "Yejun Wingardium Leviosang",
+     "Yejun superpowers"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員介紹選出一年來最會運用超能力成員的獎項",
+    "summary": "頒獎人藝俊介紹頒給最會用超能力成員的「溫加癲啦維歐獎」，入圍者是銀虎、河玟、諾亞，一直入圍的河玟說該頒全勤獎給他",
     "keywords": [
      "溫加癲啦維歐獎",
-     "超能力",
-     "魔法",
-     "頒獎典禮"
+     "超能力"
     ],
     "queries": [
-     "PLAVE 溫加癲啦維歐獎 魔法",
-     "PLAVE 超能力 獎"
+     "藝俊 溫加癲啦維歐獎",
+     "藝俊 超能力"
     ]
    }
   },
@@ -948,6 +1024,43 @@
     "queries": [
      "諾亞 任意門 入圍",
      "諾亞 超能力"
+    ]
+   }
+  },
+  {
+   "start": 3136,
+   "ko": "누구의 초능력이 가장 좋았냐는 질문에 하민이 대답하려다 예준이 너무 무섭게 본다며 말을 돌린다",
+   "ja": {
+    "summary": "誰の超能力が一番よかったか聞かれたハミンが、答えようとしてイェジュンの目が怖すぎると話をそらす",
+    "keywords": [
+     "超能力",
+     "イェジュンの視線"
+    ],
+    "queries": [
+     "ハミン 超能力",
+     "ハミン イェジュンの視線"
+    ]
+   },
+   "en": {
+    "summary": "Whose superpower did Hamin like copying most? He’s about to answer, but Yejun’s glaring at him too scarily, so he dodges",
+    "keywords": [
+     "superpowers",
+     "Yejun’s glare"
+    ],
+    "queries": [
+     "Hamin superpowers",
+     "Hamin Yejun’s glare"
+    ]
+   },
+   "tw": {
+    "summary": "被問最喜歡誰的超能力，河玟正要回答卻說藝俊的眼神太可怕，趕緊轉移話題",
+    "keywords": [
+     "超能力",
+     "藝俊的眼神"
+    ],
+    "queries": [
+     "河玟 超能力",
+     "河玟 藝俊的眼神"
     ]
    }
   },
@@ -1038,45 +1151,76 @@
    }
   },
   {
-   "start": 3354,
-   "ko": "플레이브 다섯 멤버가 플리가 직접 투표한 조합을 발표할 차례라고 알린다",
+   "start": 3335,
+   "ko": "MC 밤비가 연말 시상식의 베스트 커플상 같은 케미가 환상을 플리 투표로 뽑았다고 알리고 응원하는 조합이 떨어져도 서운해하지 말라고 당부한다",
    "ja": {
-    "summary": "PLAVEの5人がPLLIが直接投票した組み合わせを発表する番だと知らせる",
+    "summary": "MCバンビが、年末授賞式のベストカップル賞にあたる「ケミが幻想」をPLLIの投票で選んだと伝え、推しコンビが落ちても悲しまないよう呼びかける",
     "keywords": [
      "ケミが幻想",
-     "PLLI投票",
-     "カップル",
-     "アワード"
+     "PLLI投票"
     ],
     "queries": [
-     "PLAVE ケミが幻想 カップル",
-     "PLAVE ケミが幻想 PLLI投票"
+     "バンビ ケミが幻想",
+     "バンビ PLLI投票"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members announce it’s time to reveal the pairing directly voted by PLLI",
+    "summary": "MC Bamby announces “Fantastic Chemistry,” a best couple award voted by PLLI, and asks fans not to be sad if their favorite pair loses",
     "keywords": [
      "Fantastic Chemistry",
-     "PLLI vote",
-     "pairing",
-     "awards"
+     "PLLI vote"
     ],
     "queries": [
-     "PLAVE Fantastic Chemistry vote",
-     "PLAVE pairing award"
+     "Bamby Fantastic Chemistry",
+     "Bamby PLLI vote"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員通知即將公布由PLLI親自投票選出的最佳組合",
+    "summary": "主持人斑比說類似最佳情侶獎的「化學反應幻想獎」由PLLI投票選出，請大家別因支持的組合落選而難過",
     "keywords": [
      "化學反應幻想獎",
-     "PLLI投票",
-     "組合",
-     "頒獎典禮"
+     "PLLI投票"
     ],
     "queries": [
-     "PLAVE 化學反應幻想獎 投票",
-     "PLAVE 組合獎"
+     "斑比 化學反應幻想獎",
+     "斑比 PLLI投票"
+    ]
+   }
+  },
+  {
+   "start": 3402,
+   "ko": "야타즈 후보 소개에서 밤비가 은호를 평생 형님으로 모시고 심부름을 다 하겠다고 맹세한 동생이라고 읽자 은호가 기권하겠다고 한다",
+   "ja": {
+    "summary": "「ヤタズ」の候補紹介で、バンビがウノを一生兄貴と慕いお使いを全部すると誓った弟だと読み上げ、ウノが棄権すると言う",
+    "keywords": [
+     "ヤタズ",
+     "棄権"
+    ],
+    "queries": [
+     "バンビ ヤタズ",
+     "バンビ 棄権"
+    ]
+   },
+   "en": {
+    "summary": "Introducing Yataz, Bamby reads that Eunho has sworn to serve him for life and run his every errand. I withdraw, says Eunho",
+    "keywords": [
+     "Yataz",
+     "withdrawing"
+    ],
+    "queries": [
+     "Bamby Yataz",
+     "Bamby withdrawing"
+    ]
+   },
+   "tw": {
+    "summary": "介紹Yataz組合時，斑比唸說銀虎發誓一輩子奉他為大哥、包辦所有跑腿，銀虎說要棄權",
+    "keywords": [
+     "Yataz",
+     "棄權"
+    ],
+    "queries": [
+     "斑比 Yataz",
+     "斑比 棄權"
     ]
    }
   },
@@ -1170,6 +1314,43 @@
    }
   },
   {
+   "start": 3676,
+   "ko": "가장 오래된 라인을 두고 예라인과 노라인이 맞붙자 은호가 마음은 늘 노아 곁에 있다고 했다가 그럼 몸은 어디 있냐는 추궁을 받는다",
+   "ja": {
+    "summary": "一番古いラインをめぐりイェラインとノラインが争い、ウノが心はいつもノアのそばにあると言って、では体はどこにあるのかと追及される",
+    "keywords": [
+     "ノライン",
+     "イェライン"
+    ],
+    "queries": [
+     "ウノ ノライン",
+     "ウノ イェライン"
+    ]
+   },
+   "en": {
+    "summary": "Ye line and No line argue over which is older. My heart is always with Noah, says Eunho. And where’s your body? they demand",
+    "keywords": [
+     "No line",
+     "Ye line"
+    ],
+    "queries": [
+     "Eunho No line",
+     "Eunho Ye line"
+    ]
+   },
+   "tw": {
+    "summary": "藝line和諾line爭誰最早成立，銀虎說心一直在諾亞身邊，被追問那身體在哪裡",
+    "keywords": [
+     "諾line",
+     "藝line"
+    ],
+    "queries": [
+     "銀虎 諾line",
+     "銀虎 藝line"
+    ]
+   }
+  },
+  {
    "start": 3796,
    "ko": "예준과 노아가 깻잎 한 장 차이로 플리가 뽑은 케미가 환상을 받는다",
    "ja": {
@@ -1219,44 +1400,38 @@
   },
   {
    "start": 3817,
-   "ko": "예준과 노아가 두 수장이 함께 상을 받아 밤라인만 남게 된 상황을 짚는다",
+   "ko": "예라인과 노라인 수장이 함께 상을 받자 예준은 밤라인 수장이 시상해 대통합이 이뤄졌다고 하고 노아는 맏형즈가 있어 동생들이 있다고 한다",
    "ja": {
-    "summary": "イェジュンとノアの2人の首長が一緒に受賞し、バムラインだけが残った状況を指摘する",
+    "summary": "イェラインとノラインの長が一緒に受賞し、イェジュンはバムラインの長が授賞して大統合が実現したと言い、ノアは年上組がいるから弟たちがいると話す",
     "keywords": [
-     "ノライン",
-     "イェライン",
-     "バムライン",
-     "アワード"
+     "年上組",
+     "大統合"
     ],
     "queries": [
-     "イェジュン ノライン バムライン",
-     "イェジュン ノア ノライン イェライン"
+     "イェジュン 年上組",
+     "イェジュン 大統合"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah point out that both leaders won together, leaving only the Bam line",
+    "summary": "The heads of Ye line and No line win together, with Bam line’s head presenting. Grand unification, says Yejun. No little brothers without the big ones, adds Noah",
     "keywords": [
-     "No line",
-     "Ye line",
-     "Bam line",
-     "awards"
+     "hyung duo",
+     "grand unification"
     ],
     "queries": [
-     "Yejun No line Bam line",
-     "Yejun Noah leaders"
+     "Yejun hyung duo",
+     "Yejun grand unification"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞指出兩位首長一起得獎，只剩下斑line的狀況",
+    "summary": "藝line和諾line的首領一起得獎，又由斑line首領頒獎，藝俊說是大一統，諾亞說有大哥們才有弟弟們",
     "keywords": [
-     "諾line",
-     "藝line",
-     "斑line",
-     "頒獎典禮"
+     "大哥組",
+     "大一統"
     ],
     "queries": [
-     "藝俊 諾line 斑line",
-     "藝俊 諾亞 首長"
+     "藝俊 大哥組",
+     "藝俊 大一統"
     ]
    }
   },
@@ -1346,88 +1521,187 @@
    }
   },
   {
-   "start": 4220,
-   "ko": "플레이브 다섯 멤버가 기본 메뉴에 탕수육 몇 개까지 먹은 양을 두고 따진다",
+   "start": 4114,
+   "ko": "하민이 밤비가 구워 준 스테이크가 진심이었다고 하자 은호가 늑대는 피가 있어야 맛있다며 핏기를 왜 빼냐고 따지다 강아지 같다는 말을 듣는다",
    "ja": {
-    "summary": "PLAVEの5人が通常メニューにタンスユクを数個まで食べた量をめぐって言い合う",
+    "summary": "バンビが焼いてくれたステーキは本気だったとハミンが言うと、ウノがオオカミは血があった方がおいしいのになぜ拭き取るのかと抗議し、子犬みたいだと言われる",
     "keywords": [
-     "タンスユク",
-     "チャーハン",
-     "中華料理",
-     "アワード"
+     "ステーキ",
+     "オオカミ"
     ],
     "queries": [
-     "PLAVE タンスユク 中華料理",
-     "PLAVE タンスユク チャーハン"
+     "ウノ ステーキ",
+     "ウノ オオカミ"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members debate over counting a few pieces of sweet and sour pork on top of a regular dish",
+    "summary": "Bamby’s steak was the real deal, says Hamin. Why dab off the blood? Wolves like it bloody, objects Eunho. You look more like a puppy, he’s told",
     "keywords": [
-     "sweet and sour pork",
-     "fried rice",
-     "Chinese food",
-     "awards"
+     "steak",
+     "wolf"
     ],
     "queries": [
-     "PLAVE sweet and sour pork",
-     "PLAVE Chinese food"
+     "Eunho steak",
+     "Eunho wolf"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員爭論基本餐點再配幾塊糖醋肉的食量計算方式",
+    "summary": "河玟誇斑比煎的牛排很用心，銀虎說狼就愛帶血的，質問為何要吸掉血水，結果被說像小狗",
     "keywords": [
-     "糖醋肉",
-     "炒飯",
-     "中式料理",
-     "頒獎典禮"
+     "牛排",
+     "狼"
     ],
     "queries": [
-     "PLAVE 糖醋肉 中式料理",
-     "PLAVE 糖醋肉 炒飯"
+     "銀虎 牛排",
+     "銀虎 狼"
+    ]
+   }
+  },
+  {
+   "start": 4220,
+   "ko": "보통 짜장면에 탕수육과 만두 하나로 배부르다는 예준에게 은호가 그건 소짜라고 하자 예준은 양파까지 싹 비웠다며 잘 먹는다고 강조한다",
+   "ja": {
+    "summary": "普通盛りのジャージャー麺に酢豚と餃子1つで満腹だというイェジュンに、ウノがそれは小サイズだと言い、イェジュンは玉ねぎまで完食したとよく食べることを強調する",
+    "keywords": [
+     "ジャージャー麺",
+     "小サイズ"
+    ],
+    "queries": [
+     "イェジュン ジャージャー麺",
+     "イェジュン 小サイズ"
+    ]
+   },
+   "en": {
+    "summary": "A regular jjajangmyeon, some tangsuyuk, and one dumpling fills Yejun up. That’s a small, says Eunho. I finished every last onion, I eat well! insists Yejun",
+    "keywords": [
+     "jjajangmyeon",
+     "small size"
+    ],
+    "queries": [
+     "Yejun jjajangmyeon",
+     "Yejun small size"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說普通份炸醬麵加點糖醋肉和一顆餃子就飽了，銀虎說那叫小份，藝俊強調連洋蔥都吃光、很會吃",
+    "keywords": [
+     "炸醬麵",
+     "小份"
+    ],
+    "queries": [
+     "藝俊 炸醬麵",
+     "藝俊 小份"
+    ]
+   }
+  },
+  {
+   "start": 4258,
+   "ko": "감기로 위가 줄어 볶음밥을 반도 못 먹은 노아를 걱정하던 하민이 신 젤리를 먹더니 입맛이 돌아온 것 같다고 하고 노아는 다 나으면 벌크업하겠다고 한다",
+   "ja": {
+    "summary": "風邪で胃が小さくなりチャーハンを半分も食べられなかったノアを心配するハミンが、酸っぱいグミで食欲が戻ったようだと言い、ノアは治ったらバルクアップすると話す",
+    "keywords": [
+     "ノアの風邪",
+     "酸っぱいグミ"
+    ],
+    "queries": [
+     "ノア ノアの風邪",
+     "ノア 酸っぱいグミ"
+    ]
+   },
+   "en": {
+    "summary": "A cold shrank Noah’s appetite, and he couldn’t finish half his fried rice. But one sour gummy seemed to bring it back, says Hamin. Noah vows to bulk up once he’s better",
+    "keywords": [
+     "Noah’s cold",
+     "sour gummy"
+    ],
+    "queries": [
+     "Noah Noah’s cold",
+     "Noah sour gummy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞因感冒胃變小，炒飯吃不到一半，河玟說他吃了酸軟糖好像就恢復胃口，諾亞說病好就要增肌",
+    "keywords": [
+     "諾亞感冒",
+     "酸軟糖"
+    ],
+    "queries": [
+     "諾亞 諾亞感冒",
+     "諾亞 酸軟糖"
+    ]
+   }
+  },
+  {
+   "start": 4392,
+   "ko": "요리를 배워 형들에게 오마카세처럼 해 주고 싶다는 하민에게 은호가 많이만 하면 맛있는 요리라며 양으로 승부하자고 한다",
+   "ja": {
+    "summary": "料理を習って兄さんたちにおまかせのように振る舞いたいというハミンに、ウノがたくさん作ればそれがおいしい料理だ、量で勝負しようと言う",
+    "keywords": [
+     "ハミンの料理",
+     "量で勝負"
+    ],
+    "queries": [
+     "ハミン ハミンの料理",
+     "ハミン 量で勝負"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wants to learn to cook and serve the hyungs omakase style. Forget that, go for quantity, says Eunho. Lots of food is good food",
+    "keywords": [
+     "Hamin cooking",
+     "quantity"
+    ],
+    "queries": [
+     "Hamin Hamin cooking",
+     "Hamin quantity"
+    ]
+   },
+   "tw": {
+    "summary": "河玟想學做菜，像無菜單料理那樣招待哥哥們，銀虎說量多就是好料理，要用份量取勝",
+    "keywords": [
+     "河玟下廚",
+     "份量取勝"
+    ],
+    "queries": [
+     "河玟 河玟下廚",
+     "河玟 份量取勝"
     ]
    }
   },
   {
    "start": 4446,
-   "ko": "플레이브 다섯 멤버가 황금 트로피를 두고 덤벨이 아니라며 왜 버리고 왔냐고 묻는다",
+   "ko": "뒤에 덩그러니 놓인 트로피를 본 예준이 왜 이렇게 하찮냐고 하자 노아가 덤벨이 아니라 순금 트로피라고 강조하고 밤비가 후광까지 비춘다",
    "ja": {
-    "summary": "PLAVEの5人が黄金のトロフィーを前にダンベルじゃないのになぜ捨ててきたのかと聞く",
+    "summary": "後ろにぽつんと置かれたトロフィーを見たイェジュンがなぜこんなにしょぼいのかと言うと、ノアがダンベルではなく純金トロフィーだと強調し、バンビが後光まで当てる",
     "keywords": [
-     "トロフィー",
-     "ダンベル",
-     "黄金",
-     "アワード"
+     "純金トロフィー",
+     "ダンベル"
     ],
     "queries": [
-     "PLAVE トロフィー 黄金",
-     "PLAVE トロフィー ダンベル"
+     "イェジュン 純金トロフィー",
+     "イェジュン ダンベル"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members look at the golden trophy and ask why it was left behind when it’s not a dumbbell",
+    "summary": "Yejun spots the trophy left at the back. Why does it look so pathetic? That’s not a dumbbell, it’s pure gold! insists Noah, and Bamby adds a halo of light",
     "keywords": [
-     "trophy",
-     "dumbbell",
-     "gold",
-     "awards"
+     "gold trophy",
+     "dumbbell"
     ],
     "queries": [
-     "PLAVE golden trophy",
-     "PLAVE dumbbell trophy"
+     "Yejun gold trophy",
+     "Yejun dumbbell"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員對著黃金獎盃說又不是啞鈴為什麼要丟掉",
+    "summary": "藝俊看到孤零零擺在後面的獎盃說怎麼這麼寒酸，諾亞強調那不是啞鈴是純金獎盃，斑比還幫它打上光環",
     "keywords": [
-     "獎盃",
-     "啞鈴",
-     "黃金",
-     "頒獎典禮"
+     "純金獎盃",
+     "啞鈴"
     ],
     "queries": [
-     "PLAVE 黃金獎盃",
-     "PLAVE 啞鈴獎盃"
+     "藝俊 純金獎盃",
+     "藝俊 啞鈴"
     ]
    }
   },
@@ -1518,6 +1792,80 @@
    }
   },
   {
+   "start": 4610,
+   "ko": "놀림을 받은 하민이 삐짐 말고 삐이김이라고 하자 댓글이 노라인 개그라고 하고 은호가 발음을 살짝 새게 하는 게 노라인의 상징이라고 한다",
+   "ja": {
+    "summary": "からかわれたハミンが「拗ねる」をもじったダジャレを言うと、コメントがノラインのギャグだと言い、ウノが発音を少し崩すのがノラインの象徴だと言う",
+    "keywords": [
+     "ダジャレ",
+     "ノラインのギャグ"
+    ],
+    "queries": [
+     "ハミン ダジャレ",
+     "ハミン ノラインのギャグ"
+    ]
+   },
+   "en": {
+    "summary": "Teased, Hamin makes a pun on the word for sulking. Comments instantly call it No line humor. Slightly slurred pronunciation is our trademark, adds Eunho",
+    "keywords": [
+     "wordplay",
+     "No line humor"
+    ],
+    "queries": [
+     "Hamin wordplay",
+     "Hamin No line humor"
+    ]
+   },
+   "tw": {
+    "summary": "被調侃的河玟拿「鬧彆扭」玩諧音梗，留言馬上說是諾line式冷笑話，銀虎說發音漏風就是諾line的象徵",
+    "keywords": [
+     "諧音梗",
+     "諾line冷笑話"
+    ],
+    "queries": [
+     "河玟 諧音梗",
+     "河玟 諾line冷笑話"
+    ]
+   }
+  },
+  {
+   "start": 4660,
+   "ko": "새해 첫 곡으로 노아가 기다릴게를 추천했다가 새해는 이미 왔다는 말에 기다렸어로 바꾸자고 하고 예준은 I Just Love Ya를 꼽는다",
+   "ja": {
+    "summary": "新年最初の曲にノアが「Wait for you」を勧めるが、もう年は明けていると言われて「待ってた」に変えようかと言い、イェジュンは「I Just Love Ya」を挙げる",
+    "keywords": [
+     "新年最初の曲",
+     "「I Just Love Ya」"
+    ],
+    "queries": [
+     "ノア 新年最初の曲",
+     "ノア 「I Just Love Ya」"
+    ]
+   },
+   "en": {
+    "summary": "First song of the new year? “Wait for you,” says Noah. But by then it’s already here, so maybe “I Waited”? Yejun’s pick is “I Just Love Ya”",
+    "keywords": [
+     "first song of the year",
+     "I Just Love Ya"
+    ],
+    "queries": [
+     "Noah first song of the year",
+     "Noah I Just Love Ya"
+    ]
+   },
+   "tw": {
+    "summary": "新年第一首歌諾亞推薦〈Wait for you〉，被說新年都到了，就改口說「等到了」，藝俊則選〈I Just Love Ya〉",
+    "keywords": [
+     "新年第一首歌",
+     "〈I Just Love Ya〉"
+    ],
+    "queries": [
+     "諾亞 新年第一首歌",
+     "諾亞 〈I Just Love Ya〉"
+    ]
+   }
+  },
+  {
    "start": 4716,
    "ko": "플레이브 다섯 멤버가 내년에 기막힌 것이 나온다고 예고한다",
    "ja": {
@@ -1557,6 +1905,80 @@
     "queries": [
      "PLAVE 明年 期待",
      "PLAVE 明年 預告"
+    ]
+   }
+  },
+  {
+   "start": 4828,
+   "ko": "은호가 존경하는 포스트 말론을 따라 오토튠을 입힌 굿나잇 잘 자요를 플리들에게 보냈는데 밤비는 옆에서 하루 종일 들어 이상해지는 것 같다고 한다",
+   "ja": {
+    "summary": "ウノが尊敬するポスト・マローンをまねてオートチューンの「グッナイ、おやすみ」をPLLIに送ったが、バンビは横で1日中聞かされておかしくなりそうだと言う",
+    "keywords": [
+     "おやすみ",
+     "オートチューン"
+    ],
+    "queries": [
+     "ウノ おやすみ",
+     "ウノ オートチューン"
+    ]
+   },
+   "en": {
+    "summary": "Inspired by his idol Post Malone, Eunho sent PLLI an auto-tuned “good night, sleep well.” Hearing it all day is messing with my head, says Bamby",
+    "keywords": [
+     "good night",
+     "auto-tune"
+    ],
+    "queries": [
+     "Eunho good night",
+     "Eunho auto-tune"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎模仿尊敬的Post Malone，用自動調音做了「晚安」送給PLLI，斑比說在旁邊聽一整天都快變怪了",
+    "keywords": [
+     "晚安",
+     "自動調音"
+    ],
+    "queries": [
+     "銀虎 晚安",
+     "銀虎 自動調音"
+    ]
+   }
+  },
+  {
+   "start": 4896,
+   "ko": "하민과 밤비가 같이 빠진 휴대폰 게임 이야기에 은호가 밤비는 진짜 야비하게 한다고 약 올라하자 예준과 노아는 그게 잘하는 거라고 한다",
+   "ja": {
+    "summary": "ハミンとバンビがはまった携帯ゲームの話で、ウノがバンビは本当に卑怯なプレイをすると悔しがると、イェジュンとノアはそれが上手いということだと言う",
+    "keywords": [
+     "携帯ゲーム",
+     "卑怯なプレイ"
+    ],
+    "queries": [
+     "ウノ 携帯ゲーム",
+     "ウノ 卑怯なプレイ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin and Bamby are hooked on a mobile game. Bamby plays so dirty, fumes Eunho. That’s called being good, say Yejun and Noah",
+    "keywords": [
+     "mobile game",
+     "dirty play"
+    ],
+    "queries": [
+     "Eunho mobile game",
+     "Eunho dirty play"
+    ]
+   },
+   "tw": {
+    "summary": "聊到河玟和斑比迷上的手機遊戲，銀虎氣說斑比玩得超卑鄙，藝俊和諾亞說那就叫厲害",
+    "keywords": [
+     "手機遊戲",
+     "卑鄙玩法"
+    ],
+    "queries": [
+     "銀虎 手機遊戲",
+     "銀虎 卑鄙玩法"
     ]
    }
   },
@@ -1605,130 +2027,149 @@
   },
   {
    "start": 5072,
-   "ko": "플레이브 다섯 멤버가 플리들이 물어본 12월 31일 계획을 서로에게 묻는다",
+   "ko": "12월 31일에 뭐 하냐는 댓글에 노아가 아스테룸 꼭대기나 할머니네 뒷산에 올라가 다 같이 5, 4, 3, 2, 1 카운트다운을 하자고 한다",
    "ja": {
-    "summary": "PLAVEの5人がPLLIたちに聞かれた12月31日の予定をお互いに尋ねる",
+    "summary": "12月31日は何をするのかというコメントに、ノアがアステルムのてっぺんかおばあさんの家の裏山に登ってみんなでカウントダウンしようと提案する",
     "keywords": [
-     "31日",
-     "年末",
-     "予定",
-     "アワード"
+     "大晦日",
+     "カウントダウン"
     ],
     "queries": [
-     "PLAVE 31日 予定",
-     "PLAVE 31日 年末"
+     "ノア 大晦日",
+     "ノア カウントダウン"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members ask each other about their December 31 plans after PLLI inquire about them",
+    "summary": "What are they doing on December 31? Let’s climb to the top of Asterum, or the hill behind Grandma’s, and count down together, suggests Noah",
     "keywords": [
-     "Dec 31",
-     "year-end",
-     "plans",
-     "awards"
+     "New Year’s Eve",
+     "countdown"
     ],
     "queries": [
-     "PLAVE Dec 31 plans",
-     "PLAVE year-end plans"
+     "Noah New Year’s Eve",
+     "Noah countdown"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員互問被PLLI問到的12月31日行程計畫",
+    "summary": "留言問12月31日要做什麼，諾亞提議爬上Asterum最高處或奶奶家後山，大家一起倒數",
     "keywords": [
-     "31日",
-     "年末",
-     "計畫",
-     "頒獎典禮"
+     "跨年",
+     "倒數"
     ],
     "queries": [
-     "PLAVE 31日 計畫",
-     "PLAVE 年末計畫"
+     "諾亞 跨年",
+     "諾亞 倒數"
     ]
    }
   },
   {
    "start": 5260,
-   "ko": "플레이브 다섯 멤버가 올해 상상 이상으로 큰 활약을 한 멤버에게 주는 상을 소개한다",
+   "ko": "시상자 하민이 가장 큰 활약을 한 멤버에게 주는 상상이상을 소개하며 시상하니 자기는 못 받냐고 묻자 밤비가 시상자가 타는 경우도 있다고 한다",
    "ja": {
-    "summary": "PLAVEの5人が今年想像以上に大きな活躍をしたメンバーに贈る賞を紹介する",
+    "summary": "プレゼンターのハミンが最も活躍したメンバーへの「想像以上」賞を紹介し、渡す側だからもらえないのかと聞くと、バンビがプレゼンターが受賞することもあると答える",
     "keywords": [
      "想像以上",
-     "活躍",
-     "候補",
-     "アワード"
+     "全員候補"
     ],
     "queries": [
-     "PLAVE 想像以上 候補",
-     "PLAVE 想像以上 活躍"
+     "ハミン 想像以上",
+     "ハミン 全員候補"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members introduce the award for the member who performed beyond imagination this year",
+    "summary": "Hamin presents “Beyond Imagination” for the year’s biggest contribution. Does presenting it mean I can’t win? Presenters sometimes do, says Bamby",
     "keywords": [
      "Beyond Imagination",
-     "performance",
-     "nominee",
-     "awards"
+     "all nominated"
     ],
     "queries": [
-     "PLAVE Beyond Imagination award",
-     "PLAVE nominee"
+     "Hamin Beyond Imagination",
+     "Hamin all nominated"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員介紹頒給今年展現超乎想像活躍的成員的獎項",
+    "summary": "頒獎人河玟介紹頒給最活躍成員的「超乎想像獎」，問自己頒獎是不是就不能得獎，斑比說頒獎人也可能得獎",
     "keywords": [
-     "超乎想像",
-     "活躍",
-     "入圍",
-     "頒獎典禮"
+     "超乎想像獎",
+     "全員入圍"
     ],
     "queries": [
-     "PLAVE 超乎想像獎 入圍",
-     "PLAVE 活躍獎"
+     "河玟 超乎想像獎",
+     "河玟 全員入圍"
     ]
    }
   },
   {
-   "start": 5462,
-   "ko": "플레이브 다섯 멤버가 수상자를 부르려는 순간 광고가 끼어들자 타이밍에 감탄한다",
+   "start": 5334,
+   "ko": "상상이상 수상자 예상에서 예준은 하민을, 노아는 자기를 꼽자 은호가 예준은 자기 라인을 챙기는데 노아는 본인이 받고 싶어 한다고 서운해한다",
    "ja": {
-    "summary": "PLAVEの5人が受賞者を呼ぼうとした瞬間にCMが割り込み、そのタイミングに感心する",
+    "summary": "「想像以上」賞の予想で、イェジュンはハミンを、ノアは自分を挙げると、ウノがイェジュンは自分のラインを大事にするのにノアは自分が欲しいのかと拗ねる",
     "keywords": [
-     "CM",
-     "タイミング",
-     "発表",
-     "アワード"
+     "想像以上",
+     "ノライン"
     ],
     "queries": [
-     "賞の発表直前 CM",
-     "PLAVE CM タイミング"
+     "ウノ 想像以上",
+     "ウノ ノライン"
     ]
    },
    "en": {
-    "summary": "Right as the members are about to call the winner, a commercial cut-in interrupts and they admire the timing",
+    "summary": "Who’ll win Beyond Imagination? Yejun picks Hamin, Noah picks himself. Yejun looks after his line, but Noah just wants it for himself, sulks Eunho",
     "keywords": [
-     "commercial",
-     "timing",
-     "announcement",
-     "awards"
+     "Beyond Imagination",
+     "No line"
     ],
     "queries": [
-     "PLAVE commercial timing",
-     "awards ad break"
+     "Eunho Beyond Imagination",
+     "Eunho No line"
     ]
    },
    "tw": {
-    "summary": "就在成員們要唱名得獎者的瞬間突然插進廣告，大家對這時機讚嘆不已",
+    "summary": "預測「超乎想像獎」得主，藝俊選河玟，諾亞選自己，銀虎抱怨藝俊會照顧自己line，諾亞卻只想自己拿",
     "keywords": [
-     "廣告",
-     "時機",
-     "公布",
-     "頒獎典禮"
+     "超乎想像獎",
+     "諾line"
     ],
     "queries": [
-     "PLAVE 廣告時機",
-     "頒獎典禮 廣告"
+     "銀虎 超乎想像獎",
+     "銀虎 諾line"
+    ]
+   }
+  },
+  {
+   "start": 5446,
+   "ko": "상상이상 수상자를 발표하려던 하민이 광고 보고 오겠습니다 하고 끊자 타이밍이 예술이라며 감탄하지만 광고는 나오지 않는다",
+   "ja": {
+    "summary": "「想像以上」の受賞者を発表しかけたハミンが「CMの後で」と区切り、タイミングが芸術だと感心されるが、CMは流れない",
+    "keywords": [
+     "CM",
+     "授賞式パロディ"
+    ],
+    "queries": [
+     "ハミン CM",
+     "ハミン 授賞式パロディ"
+    ]
+   },
+   "en": {
+    "summary": "About to name the Beyond Imagination winner, Hamin cuts in with “We’ll be right back after this ad.” Perfect timing! Except there’s no ad",
+    "keywords": [
+     "ad break",
+     "award show parody"
+    ],
+    "queries": [
+     "Hamin ad break",
+     "Hamin award show parody"
+    ]
+   },
+   "tw": {
+    "summary": "河玟正要公布「超乎想像獎」得主，卻說「廣告後馬上回來」，大家讚嘆時機絕妙，但根本沒有廣告",
+    "keywords": [
+     "廣告",
+     "頒獎典禮惡搞"
+    ],
+    "queries": [
+     "河玟 廣告",
+     "河玟 頒獎典禮惡搞"
     ]
    }
   },
@@ -1820,87 +2261,75 @@
   },
   {
    "start": 5679,
-   "ko": "플레이브 다섯 멤버가 한 해 동안 함께한 뚝스에게 감사를 전한다",
+   "ko": "하민이 상보다 이런 시상식을 만들어 준 뚝스와 재미있게 봐 준 플리에게 고맙다고 전한다",
    "ja": {
-    "summary": "PLAVEの5人が1年間一緒に歩んできたトゥクスに感謝を伝える",
+    "summary": "ハミンが、賞よりもこんな授賞式を作ってくれたスタッフと楽しんで見てくれたPLLIに感謝を伝える",
     "keywords": [
-     "トゥクス",
-     "感謝",
-     "受賞感想",
-     "アワード"
+     "受賞の感想",
+     "感謝"
     ],
     "queries": [
-     "PLAVE トゥクス 受賞感想",
-     "PLAVE トゥクス 感謝"
+     "ハミン 受賞の感想",
+     "ハミン 感謝"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members express their gratitude to Dduks for being with them throughout the year",
+    "summary": "More than the award itself, Hamin is thankful to the staff who made this ceremony and to PLLI for enjoying it",
     "keywords": [
-     "Dduks",
-     "gratitude",
-     "speech",
-     "awards"
+     "acceptance speech",
+     "gratitude"
     ],
     "queries": [
-     "PLAVE Dduks speech",
-     "PLAVE thank Dduks"
+     "Hamin acceptance speech",
+     "Hamin gratitude"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員向一年來一起陪伴的Dduks表達感謝",
+    "summary": "河玟說比起獎項，更感謝打造這場頒獎典禮的工作人員，以及開心收看的PLLI",
     "keywords": [
-     "Dduks",
-     "感謝",
      "得獎感言",
-     "頒獎典禮"
+     "感謝"
     ],
     "queries": [
-     "PLAVE Dduks 感言",
-     "PLAVE 感謝 Dduks"
+     "河玟 得獎感言",
+     "河玟 感謝"
     ]
    }
   },
   {
    "start": 5828,
-   "ko": "플레이브 다섯 멤버가 마지막 상인 대상의 이름이 무척 엄근진해 보인다고 읽는다",
+   "ko": "대상 주인공을 점치며 뚝스, 윌리엄, 플리가 나오고 노아는 자기가 받으면 통합됐으니 결국 모두가 받는 거라고 한다",
    "ja": {
-    "summary": "PLAVEの5人が最後の賞である大賞の名前がとても厳格に見えると読む",
+    "summary": "大賞の主人公を予想してスタッフ、ウィリアム代表、PLLIの名が挙がり、ノアは自分がもらえば統合されたのだから結局みんながもらうことになると言う",
     "keywords": [
      "大賞",
-     "厳格",
-     "最後の賞",
-     "アワード"
+     "予想"
     ],
     "queries": [
-     "PLAVE 大賞 最後の賞",
-     "PLAVE 大賞 厳格"
+     "バンビ 大賞",
+     "バンビ 予想"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members remark that the final prize, the Grand Prize, sounds very serious and solemn",
+    "summary": "Who’ll take the Grand Prize? The staff? William? PLLI? If I get it, we’re unified, so everyone wins, reasons Noah",
     "keywords": [
      "Grand Prize",
-     "solemn",
-     "final award",
-     "awards"
+     "predictions"
     ],
     "queries": [
-     "PLAVE Grand Prize",
-     "PLAVE final award"
+     "Bamby Grand Prize",
+     "Bamby predictions"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員讀著最後一個大獎「大賞」的名字說看起來非常嚴肅莊重",
+    "summary": "猜大獎得主，有人說工作人員、William、PLLI，諾亞說line都統一了，自己拿就等於大家一起拿",
     "keywords": [
-     "大賞",
-     "嚴肅",
-     "最後獎項",
-     "頒獎典禮"
+     "大獎",
+     "預測"
     ],
     "queries": [
-     "PLAVE 大賞 最後獎項",
-     "PLAVE 大賞 嚴肅"
+     "斑比 大獎",
+     "斑比 預測"
     ]
    }
   },
@@ -2034,45 +2463,76 @@
    }
   },
   {
-   "start": 6292,
-   "ko": "플레이브 다섯 멤버가 뚝스와 플레이브와 플리가 한 팀이라고 전한다",
+   "start": 6247,
+   "ko": "예준이 뚝스도 플리도 다 멤버라고 생각한다며 함께 역사를 써 나가자고 하고 은호는 모두가 팀 플레이브라고 한다",
    "ja": {
-    "summary": "PLAVEの5人がトゥクスとPLAVEとPLLIがひとつのチームだと伝える",
+    "summary": "イェジュンがスタッフもPLLIもみんなメンバーだと思っているとして一緒に歴史を作ろうと言い、ウノは全員がチームPLAVEだと言う",
     "keywords": [
      "チームPLAVE",
-     "トゥクス",
-     "PLLI",
-     "アワード"
+     "歴史"
     ],
     "queries": [
-     "トゥクスとPLLIはチーム",
-     "PLAVE チームPLAVE PLLI"
+     "イェジュン チームPLAVE",
+     "イェジュン 歴史"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members say Dduks, PLAVE, and PLLI are all one team together",
+    "summary": "Staff and PLLI are all members to me, says Yejun. Let’s make history together. We’re all Team PLAVE, adds Eunho",
     "keywords": [
      "Team PLAVE",
-     "Dduks",
-     "PLLI",
-     "awards"
+     "making history"
     ],
     "queries": [
-     "Dduks PLAVE PLLI one team",
-     "Team PLAVE"
+     "Yejun Team PLAVE",
+     "Yejun making history"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員表示Dduks、PLAVE和PLLI是一個團隊",
+    "summary": "藝俊說工作人員和PLLI在他心裡都是成員，一起寫下歷史吧，銀虎說大家都是Team PLAVE",
     "keywords": [
      "Team PLAVE",
-     "Dduks",
-     "PLLI",
-     "頒獎典禮"
+     "寫下歷史"
     ],
     "queries": [
-     "Dduks PLLI 團隊",
-     "Team PLAVE"
+     "藝俊 Team PLAVE",
+     "藝俊 寫下歷史"
+    ]
+   }
+  },
+  {
+   "start": 6383,
+   "ko": "하민이 방송을 처음 보는 사람들에게 늦었다고 생각할 때가 정말 늦었다고 했다가 지금이라도 늦지 않았으니 공식 팬클럽 1기에 도전하라고 권한다",
+   "ja": {
+    "summary": "ハミンが配信を初めて見る人に、遅いと思った時は本当に遅いと言いつつ、今からでも遅くないからファンクラブ1期に挑戦してと勧める",
+    "keywords": [
+     "ファンクラブ1期",
+     "入沼のすすめ"
+    ],
+    "queries": [
+     "ハミン ファンクラブ1期",
+     "ハミン 入沼のすすめ"
+    ]
+   },
+   "en": {
+    "summary": "To first-time viewers, Hamin says if you think you’re late, you really are. But it’s not too late, he adds, so join the first official fan club",
+    "keywords": [
+     "first fan club",
+     "joining PLLI"
+    ],
+    "queries": [
+     "Hamin first fan club",
+     "Hamin joining PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "河玟對第一次看直播的人說「覺得晚了的時候就真的晚了」，又說現在還不遲，快來挑戰官方粉絲俱樂部1期",
+    "keywords": [
+     "粉絲俱樂部1期",
+     "入坑"
+    ],
+    "queries": [
+     "河玟 粉絲俱樂部1期",
+     "河玟 入坑"
     ]
    }
   },

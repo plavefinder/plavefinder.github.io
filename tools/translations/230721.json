@@ -44,75 +44,75 @@
   },
   {
    "start": 218,
-   "ko": "하민이 뒤쪽에 있는 점을 찾아 보여 준다",
+   "ko": "하민이 입고 온 티셔츠를 자랑하며 뒤쪽에 점처럼 보이는 게 사실은 자기 얼굴이고 고양이와 큐브도 그려져 있다고 보여 준다",
    "ja": {
-    "summary": "ハミン、後ろ側にあるほくろを探して見せる",
+    "summary": "ハミンが着てきたTシャツを自慢し、後ろの点に見えるものは実は自分の顔で、猫とキューブも描かれていると見せる",
     "keywords": [
-     "ほくろ",
-     "見せる"
+     "Tシャツ",
+     "猫"
     ],
     "queries": [
-     "ハミン ほくろ 見せる",
-     "ハミン ほくろ"
+     "ハミン Tシャツ",
+     "ハミン 猫"
     ]
    },
    "en": {
-    "summary": "Hamin finds and shows a mole located toward the back",
+    "summary": "Hamin shows off his T-shirt, pointing out that what looks like a dot on the back is really his face, along with a cat and a cube",
     "keywords": [
-     "mole",
-     "toward the back"
+     "T-shirt",
+     "cat"
     ],
     "queries": [
-     "Hamin mole toward the back",
-     "Hamin mole"
+     "Hamin T-shirt",
+     "Hamin cat"
     ]
    },
    "tw": {
-    "summary": "河玟找到後方的痣並展示",
+    "summary": "河玟炫耀身上的T恤，說背後看似一個點的其實是自己的臉，還畫了貓和魔術方塊",
     "keywords": [
-     "痣",
-     "展示"
+     "T恤",
+     "貓"
     ],
     "queries": [
-     "河玟 痣 展示",
-     "河玟 痣"
+     "河玟 T恤",
+     "河玟 貓"
     ]
    }
   },
   {
    "start": 408,
-   "ko": "예준이 은호와 하민 중 고르라는 질문에 윌리엄을 골랐다고 소개된다",
+   "ko": "팬카페 밸런스 게임에서 은호와 하민 중 뜬금없이 윌리엄 대표를 고른 예준에게 하민이 지금 예라인이 위태롭다고 공식 경고한다",
    "ja": {
-    "summary": "ハミン、イェジュンがウノとハミンの二択でウィリアムを選んだと紹介される",
+    "summary": "ファンカフェの二択でウノかハミンかと聞かれてなぜかウィリアム代表を選んだイェジュンに、ハミンがイェラインは今危ういと公式に警告する",
     "keywords": [
-     "ウィリアム",
-     "選んだ"
+     "二択",
+     "イェライン"
     ],
     "queries": [
-     "ハミン ウィリアム 選んだ",
-     "ハミン ウィリアム"
+     "ハミン 二択",
+     "ハミン イェライン"
     ]
    },
    "en": {
-    "summary": "Hamin mentions Yejun chose William when asked to pick Eunho or Hamin",
+    "summary": "Asked to choose Eunho or Hamin, Yejun picked CEO William, so Hamin officially warns that the Ye line is in danger",
     "keywords": [
-     "chose",
-     "William"
+     "balance game",
+     "Ye line"
     ],
     "queries": [
-     "Hamin chose William",
-     "Hamin chose"
+     "Hamin balance game",
+     "Hamin Ye line"
     ]
    },
    "tw": {
-    "summary": "河玟提到藝俊在銀虎與河玟二選一時竟選了William",
+    "summary": "粉絲咖啡館二選一，藝俊在銀虎和河玟之間竟選了William代表，河玟正式警告藝line岌岌可危",
     "keywords": [
-     "選了",
-     "William"
+     "二選一",
+     "藝line"
     ],
     "queries": [
-     "河玟 選了 William",
-     "河玟 選了"
+     "河玟 二選一",
+     "河玟 藝line"
     ]
    }
   },
@@ -197,38 +197,38 @@
   },
   {
    "start": 816,
-   "ko": "하민이 은호와 랩 한 곡을 같이 하기로 한 과정을 들려준다",
+   "ko": "은호와 린다맨을 녹음할 때 은호가 자기는 후렴만 하겠다고 하자 하민이 혹시 귀찮아서 벌스를 안 하는 거냐고 추궁했다고 폭로한다",
    "ja": {
-    "summary": "ハミン、ウノとラップ1曲を共演することにした経緯を語る",
+    "summary": "ウノと「LINDAMAN」を録音した時、ウノがサビだけやると言うので、面倒だからバースをやらないのかと問い詰めたとハミンが暴露する",
     "keywords": [
-     "ラップ1曲",
-     "共演する"
+     "「LINDAMAN」",
+     "バース"
     ],
     "queries": [
-     "ハミン ラップ1曲 共演する",
-     "ハミン ラップ1曲"
+     "ハミン 「LINDAMAN」",
+     "ハミン バース"
     ]
    },
    "en": {
-    "summary": "Hamin recalls deciding to perform one rap song as a duet with Eunho",
+    "summary": "Hamin reveals that while recording “Lindaman,” Eunho offered to do only the hook, and he asked if that was out of laziness",
     "keywords": [
-     "one rap song",
-     "duet"
+     "Lindaman",
+     "verse"
     ],
     "queries": [
-     "Hamin one rap song duet",
-     "Hamin one rap song"
+     "Hamin Lindaman",
+     "Hamin verse"
     ]
    },
    "tw": {
-    "summary": "河玟聊到與銀虎決定合唱一首饒舌歌的過程",
+    "summary": "河玟爆料錄〈Lindaman〉時，銀虎說自己只唱副歌，他追問是不是懶得寫主歌",
     "keywords": [
-     "合唱",
-     "一首饒舌歌"
+     "〈Lindaman〉",
+     "主歌"
     ],
     "queries": [
-     "河玟 合唱 一首饒舌歌",
-     "河玟 合唱"
+     "河玟 〈Lindaman〉",
+     "河玟 主歌"
     ]
    }
   },
@@ -271,38 +271,75 @@
   },
   {
    "start": 1206,
-   "ko": "하민이 밤비에게 잠수 대결을 제안했다고 밝힌다",
+   "ko": "하민이 밤비에게 잠수 대결을 하자고 했더니 밤비가 연락을 끊고 진짜 잠수를 타 버려서 은호와만 같이 갔다고 폭로한다",
    "ja": {
-    "summary": "ハミン、バンビに潜水の対決を提案したと明かす",
+    "summary": "ハミンがバンビに潜水対決を誘ったら、本当に「潜水」して連絡が途絶え、ウノとだけ行ったと暴露する",
     "keywords": [
      "潜水",
-     "対決"
+     "ダジャレ"
     ],
     "queries": [
-     "ハミン 潜水 対決",
-     "ハミン 潜水"
+     "ハミン 潜水",
+     "ハミン ダジャレ"
     ]
    },
    "en": {
-    "summary": "Hamin reveals challenging Bamby to an underwater competition",
+    "summary": "Hamin challenged Bamby to a diving contest, and Bamby dove right off the radar, so only Eunho came along",
     "keywords": [
-     "underwater",
-     "competition"
+     "diving",
+     "pun"
     ],
     "queries": [
-     "Hamin underwater competition",
-     "Hamin underwater"
+     "Hamin diving",
+     "Hamin pun"
     ]
    },
    "tw": {
-    "summary": "河玟透露曾向斑比提出潛水對決",
+    "summary": "河玟約斑比比賽潛水，結果斑比真的「潛水」失聯，只好跟銀虎去",
     "keywords": [
      "潛水",
-     "對決"
+     "諧音梗"
     ],
     "queries": [
-     "河玟 潛水 對決",
-     "河玟 潛水"
+     "河玟 潛水",
+     "河玟 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 1243,
+   "ko": "후렴만 하려 했다는 폭로를 듣고 전화한 은호가 귀찮았던 게 아니라 하민의 솔로곡을 만들어 주고 싶었던 거라고 해명한다",
+   "ja": {
+    "summary": "サビだけやろうとしたという暴露を聞いて電話してきたウノが、面倒だったのではなくハミンのソロ曲にしてあげたかったのだと釈明する",
+    "keywords": [
+     "ウノの電話",
+     "釈明"
+    ],
+    "queries": [
+     "ハミン ウノの電話",
+     "ハミン 釈明"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls in after hearing himself exposed, explaining it wasn’t laziness, he wanted to make it Hamin’s solo song",
+    "keywords": [
+     "Eunho calls",
+     "excuse"
+    ],
+    "queries": [
+     "Hamin Eunho calls",
+     "Hamin excuse"
+    ]
+   },
+   "tw": {
+    "summary": "聽到爆料的銀虎打電話來澄清，說不是懶，而是想把它做成河玟的個人曲",
+    "keywords": [
+     "銀虎來電",
+     "澄清"
+    ],
+    "queries": [
+     "河玟 銀虎來電",
+     "河玟 澄清"
     ]
    }
   },
@@ -762,38 +799,38 @@
   },
   {
    "start": 2246,
-   "ko": "하민이 골을 먹히면 비속어가 나올 수도 있다며 미리 걱정한다",
+   "ko": "피파 대결 상대인 윌리엄 대표가 마이크를 켜 달라고 하자 하민이 골을 먹히면 비속어가 나올 수 있어서 꺼 둔 거라고 답한다",
    "ja": {
-    "summary": "ハミン、ゴールを許すと悪口が出るかもと心配",
+    "summary": "FIFA対決の相手ウィリアム代表がマイクを入れてほしいと言うと、ハミンが失点したら汚い言葉が出るかもしれないから切ってあるのだと答える",
     "keywords": [
-     "悪口",
-     "出るかも"
+     "FIFA対決",
+     "ウィリアム代表"
     ],
     "queries": [
-     "ハミン 悪口 出るかも",
-     "ハミン 悪口"
+     "ハミン FIFA対決",
+     "ハミン ウィリアム代表"
     ]
    },
    "en": {
-    "summary": "Hamin worries he might swear if he concedes a goal",
+    "summary": "CEO William, his FIFA opponent, asks for his mic to be turned on, but Hamin says it’s off in case he swears when he concedes",
     "keywords": [
-     "swear",
-     "concedes a goal"
+     "FIFA match",
+     "CEO William"
     ],
     "queries": [
-     "Hamin swear concedes a goal",
-     "Hamin swear"
+     "Hamin FIFA match",
+     "Hamin CEO William"
     ]
    },
    "tw": {
-    "summary": "河玟先擔心被進球時可能飆髒話",
+    "summary": "FIFA對手William代表要求開麥克風，河玟說是怕他失球飆髒話才關掉的",
     "keywords": [
-     "進球",
-     "飆髒話"
+     "FIFA對決",
+     "William代表"
     ],
     "queries": [
-     "河玟 進球 飆髒話",
-     "河玟 進球"
+     "河玟 FIFA對決",
+     "河玟 William代表"
     ]
    }
   },
@@ -1023,38 +1060,38 @@
   },
   {
    "start": 3295,
-   "ko": "하민이 봐주다가 시간을 놓쳤다는 대표에게 최후의 변론이냐고 묻는다",
+   "ko": "역전패한 윌리엄 대표가 봐주다가 시간을 놓쳤다며 한 판만 더 하자고 하자 하민이 그게 최후의 변론이냐고 묻고 재대결을 받아 준다",
    "ja": {
-    "summary": "ハミン、手加減して時間を逃したという代表に最終弁論かと尋ねる",
+    "summary": "逆転負けしたウィリアム代表が、手加減して時間を見誤ったからもう1戦と頼み、ハミンがそれが最終弁論かと聞いて再戦を受ける",
     "keywords": [
-     "最終弁論",
-     "尋ねる"
+     "FIFA対決",
+     "再戦"
     ],
     "queries": [
-     "ハミン 最終弁論 尋ねる",
-     "ハミン 最終弁論"
+     "ハミン FIFA対決",
+     "ハミン 再戦"
     ]
    },
    "en": {
-    "summary": "Hamin asks if the CEO’s claim of going easy and losing time is his closing argument",
+    "summary": "Beaten in a comeback, CEO William says he went easy and lost track of time. Is that your closing argument? Hamin asks, granting a rematch",
     "keywords": [
-     "closing argument",
-     "excuse"
+     "FIFA match",
+     "rematch"
     ],
     "queries": [
-     "Hamin closing argument excuse",
-     "Hamin closing argument"
+     "Hamin FIFA match",
+     "Hamin rematch"
     ]
    },
    "tw": {
-    "summary": "河玟社長說放水錯過時機，反問這是最後辯論嗎",
+    "summary": "被逆轉的William代表說是放水忘了看時間，要求再來一場，河玟問這是最終陳述嗎，接受了再戰",
     "keywords": [
-     "最後辯論",
-     "藉口"
+     "FIFA對決",
+     "再戰"
     ],
     "queries": [
-     "河玟 最後辯論 藉口",
-     "河玟 最後辯論"
+     "河玟 FIFA對決",
+     "河玟 再戰"
     ]
    }
   },
@@ -1135,6 +1172,43 @@
    }
   },
   {
+   "start": 3478,
+   "ko": "대표가 졸면서 했다고 핑계를 대자 하민이 졸음 경기를 음주 경기라고 잘못 말하고는 졸음운전 얘기를 하려던 거라고 황급히 사과한다",
+   "ja": {
+    "summary": "代表が居眠りしながらやったと言い訳し、ハミンが「居眠り試合」を「飲酒試合」と言い間違え、居眠り運転の話をしようとしたと慌てて謝る",
+    "keywords": [
+     "言い間違い",
+     "居眠り"
+    ],
+    "queries": [
+     "ハミン 言い間違い",
+     "ハミン 居眠り"
+    ]
+   },
+   "en": {
+    "summary": "The CEO claims he played half asleep, and Hamin, going for a drowsy-driving joke, says “drunk match” and hurriedly apologizes",
+    "keywords": [
+     "slip of the tongue",
+     "drowsy"
+    ],
+    "queries": [
+     "Hamin slip of the tongue",
+     "Hamin drowsy"
+    ]
+   },
+   "tw": {
+    "summary": "代表說剛剛是打瞌睡踢的，河玟想開疲勞駕駛的玩笑卻說成「酒駕比賽」，慌忙道歉",
+    "keywords": [
+     "口誤",
+     "打瞌睡"
+    ],
+    "queries": [
+     "河玟 口誤",
+     "河玟 打瞌睡"
+    ]
+   }
+  },
+  {
    "start": 3488,
    "ko": "하민이 자기는 남색이고 대표는 딱 봐도 질 것 같은 흰색 팀이라고 소개한다",
    "ja": {
@@ -1173,38 +1247,38 @@
   },
   {
    "start": 3625,
-   "ko": "하민이 재난 문자가 와서 경기를 잠깐 멈춘다",
+   "ko": "재대결 중 재난 문자 알림이 울려 경기가 멈추자 하민이 대표님에게 에티켓은 지켜 달라고 장난친다",
    "ja": {
-    "summary": "ハミン、緊急速報が届き試合を中断",
+    "summary": "再戦中に災害アラートが鳴って試合が止まると、ハミンが代表にマナーは守ってくださいとふざける",
     "keywords": [
-     "緊急速報",
-     "試合を中断"
+     "災害アラート",
+     "マナー"
     ],
     "queries": [
-     "ハミン 緊急速報 試合を中断",
-     "ハミン 緊急速報"
+     "ハミン 災害アラート",
+     "ハミン マナー"
     ]
    },
    "en": {
-    "summary": "Hamin briefly pauses the match after an emergency alert",
+    "summary": "An emergency alert interrupts the rematch, and Hamin jokingly asks the CEO to mind his phone etiquette",
     "keywords": [
-     "pauses the match",
-     "emergency alert"
+     "emergency alert",
+     "etiquette"
     ],
     "queries": [
-     "Hamin pauses the match emergency alert",
-     "Hamin pauses the match"
+     "Hamin emergency alert",
+     "Hamin etiquette"
     ]
    },
    "tw": {
-    "summary": "河玟收到災防警報而暫停比賽",
+    "summary": "再戰時災害警報響起暫停比賽，河玟開玩笑請代表遵守禮儀",
     "keywords": [
-     "災防警報",
-     "暫停比賽"
+     "災害警報",
+     "禮儀"
     ],
     "queries": [
-     "河玟 災防警報 暫停比賽",
-     "河玟 災防警報"
+     "河玟 災害警報",
+     "河玟 禮儀"
     ]
    }
   },
@@ -1360,38 +1434,38 @@
   },
   {
    "start": 4460,
-   "ko": "하민이 경기가 끝난 뒤 눈물을 닦을 휴지가 있느냐고 묻는다",
+   "ko": "플레이스테이션을 지켜 낸 하민이 눈물을 닦을 휴지를 찾고 너무 긴장해서 장기가 아팠다며 이 영광을 멤버들과 플리에게 바친다",
    "ja": {
-    "summary": "ハミン、試合後に涙を拭くティッシュがあるか尋ねる",
+    "summary": "PlayStationを守り抜いたハミンが涙を拭くティッシュを探し、緊張で内臓が痛かったと言いながら栄光をメンバーとPLLIに捧げる",
     "keywords": [
-     "涙を拭く",
-     "ティッシュ"
+     "PlayStation",
+     "勝利"
     ],
     "queries": [
-     "ハミン 涙を拭く ティッシュ",
-     "ハミン 涙を拭く"
+     "ハミン PlayStation",
+     "ハミン 勝利"
     ]
    },
    "en": {
-    "summary": "Hamin asks for tissues to wipe tears after the match",
+    "summary": "PlayStation secured, Hamin asks for tissues, says his organs hurt from the tension, and dedicates the glory to PLAVE and PLLI",
     "keywords": [
-     "tissues",
-     "wipe tears"
+     "PlayStation",
+     "victory"
     ],
     "queries": [
-     "Hamin tissues wipe tears",
-     "Hamin tissues"
+     "Hamin PlayStation",
+     "Hamin victory"
     ]
    },
    "tw": {
-    "summary": "河玟賽後問有沒有衛生紙擦眼淚",
+    "summary": "守住PlayStation的河玟找衛生紙擦眼淚，說緊張到內臟都痛，把榮耀獻給成員和PLLI",
     "keywords": [
-     "衛生紙",
-     "擦眼淚"
+     "PlayStation",
+     "勝利"
     ],
     "queries": [
-     "河玟 衛生紙 擦眼淚",
-     "河玟 衛生紙"
+     "河玟 PlayStation",
+     "河玟 勝利"
     ]
    }
   },
@@ -1440,38 +1514,75 @@
   },
   {
    "start": 4756,
-   "ko": "하민이 피파 23과 새 게임기까지 받게 된 기쁨을 드러낸다",
+   "ko": "하민이 회사 플레이스테이션을 따 가서 직원 복지가 하나 사라졌다는 말에 새것을 사 놓기로 했고 대표가 질 줄 몰라서 말을 안 한 거라고 한다",
    "ja": {
-    "summary": "ハミン、FIFA 23と新しいゲーム機を手に入れて喜ぶ",
+    "summary": "ハミンが会社のPlayStationを勝ち取り社員の福利厚生が1つ消えたと言われ、新品を置く予定で、代表が負けると思わず黙っていたのだと言う",
     "keywords": [
-     "FIFA 23",
-     "新しいゲーム機"
+     "PlayStation",
+     "福利厚生"
     ],
     "queries": [
-     "ハミン FIFA 23 新しいゲーム機",
-     "ハミン FIFA 新しいゲーム機"
+     "ハミン PlayStation",
+     "ハミン 福利厚生"
     ]
    },
    "en": {
-    "summary": "Hamin celebrates receiving FIFA 23 and a new console",
+    "summary": "Told his prize cost the staff a perk, Hamin says a new PlayStation is coming, and the CEO kept quiet only because he never expected to lose",
     "keywords": [
-     "FIFA 23",
-     "new console"
+     "PlayStation",
+     "staff perk"
     ],
     "queries": [
-     "Hamin FIFA 23 new console",
-     "Hamin FIFA new console"
+     "Hamin PlayStation",
+     "Hamin staff perk"
     ]
    },
    "tw": {
-    "summary": "河玟開心拿到FIFA 23和新遊戲機",
+    "summary": "有人說河玟贏走公司PlayStation讓員工少了一項福利，他說會買新的，只是代表沒想到會輸才沒講",
     "keywords": [
-     "FIFA 23",
-     "新遊戲機"
+     "PlayStation",
+     "員工福利"
     ],
     "queries": [
-     "河玟 FIFA 23 新遊戲機",
-     "河玟 FIFA 新遊戲機"
+     "河玟 PlayStation",
+     "河玟 員工福利"
+    ]
+   }
+  },
+  {
+   "start": 4818,
+   "ko": "너무 기쁜 하민이 특 안무를 추면서 플스와 피파 23을 외치고 대표를 이겼다고 자랑한다",
+   "ja": {
+    "summary": "うれしすぎるハミンが「S-Class」を踊りながら「プレステ、プレステ、FIFA 23」と叫び、代表に勝ったと自慢する",
+    "keywords": [
+     "プレステ",
+     "セレモニー"
+    ],
+    "queries": [
+     "ハミン プレステ",
+     "ハミン セレモニー"
+    ]
+   },
+   "en": {
+    "summary": "Overjoyed, Hamin dances to “S-Class” while chanting “PlayStation” and “FIFA 23,” boasting that he beat the CEO",
+    "keywords": [
+     "PlayStation",
+     "victory dance"
+    ],
+    "queries": [
+     "Hamin PlayStation",
+     "Hamin victory dance"
+    ]
+   },
+   "tw": {
+    "summary": "高興過頭的河玟邊跳〈S-Class〉邊喊PlayStation和FIFA 23，炫耀自己贏了代表",
+    "keywords": [
+     "PlayStation",
+     "慶祝舞"
+    ],
+    "queries": [
+     "河玟 PlayStation",
+     "河玟 慶祝舞"
     ]
    }
   },
@@ -1982,41 +2093,38 @@
   },
   {
    "start": 7061,
-   "ko": "하민이 마지막 곡으로 다음 앨범을 부르겠다며 말을 흐린다",
+   "ko": "하민이 마지막 곡으로 다음 앨범 노래를 부르겠다고 했다가 그러기만 해 보라는 말을 듣고 그러기만 해 보겠다고 버틴다",
    "ja": {
-    "summary": "ハミン、最後の曲は次のアルバムを歌うと言い言葉を濁す",
+    "summary": "ハミンが最後の曲に次のアルバムの曲を歌うと言い、やれるものならやってみろと言われて、じゃあやってみますと粘る",
     "keywords": [
-     "次のアルバム",
-     "言葉を濁す",
-     "カバー曲"
+     "ネタバレ",
+     "次のアルバム"
     ],
     "queries": [
-     "ハミン 次のアルバム 言葉を濁す",
-     "ハミン 次のアルバム カバー曲"
+     "ハミン ネタバレ",
+     "ハミン 次のアルバム"
     ]
    },
    "en": {
-    "summary": "Hamin trails off after saying he will sing from the next album as the last song",
+    "summary": "Hamin announces he’ll close with a song from the next album. “Just you try it,” staff say, so he says he’ll just try it",
     "keywords": [
-     "next album",
-     "last song",
-     "cover performance"
+     "spoiler",
+     "next album"
     ],
     "queries": [
-     "Hamin next album last song",
-     "Hamin next album cover performance"
+     "Hamin spoiler",
+     "Hamin next album"
     ]
    },
    "tw": {
-    "summary": "河玟說最後要唱下一張專輯，接著欲言又止",
+    "summary": "河玟說最後一首要唱下張專輯的歌，被警告「你敢試試看」，他回說那就試試看",
     "keywords": [
-     "下一張專輯",
-     "欲言又止",
-     "翻唱表演"
+     "劇透",
+     "下張專輯"
     ],
     "queries": [
-     "河玟 下一張專輯 欲言又止",
-     "河玟 下一張專輯 翻唱表演"
+     "河玟 劇透",
+     "河玟 下張專輯"
     ]
    }
   },
@@ -2096,38 +2204,38 @@
   },
   {
    "start": 7260,
-   "ko": "하민이 노아에게 같은 그룹이라서 좋다는 마음을 전했던 일을 꺼낸다",
+   "ko": "베텔기우스 커버를 노아와 함께 본 하민이 형과 같은 그룹인 게 자랑스럽다고 했더니 노아도 나도라고 했다며 노라인으로 흔들릴 뻔했다고 한다",
    "ja": {
-    "summary": "ハミン、ノアに同じグループでよかったと伝えたことを語る",
+    "summary": "「ベテルギウス」のカバーをノアと一緒に見たハミンが、同じグループで誇らしいと伝えると「俺も」と返され、ノラインに傾きかけたと言う",
     "keywords": [
-     "グループでよかった",
-     "伝えた"
+     "ノア",
+     "ノライン"
     ],
     "queries": [
-     "ハミン グループでよかった 伝えた",
-     "ハミン グループでよかった"
+     "ハミン ノア",
+     "ハミン ノライン"
     ]
    },
    "en": {
-    "summary": "Hamin recalls telling Noah he is glad they are in the same group",
+    "summary": "Watching the “Betelgeuse” cover with Noah, Hamin told him he was proud to be in the same group. “Me too,” Noah said, nearly winning him to the No line",
     "keywords": [
-     "same group",
-     "heartfelt words"
+     "Noah",
+     "No line"
     ],
     "queries": [
-     "Hamin same group heartfelt words",
-     "Hamin same group"
+     "Hamin Noah",
+     "Hamin No line"
     ]
    },
    "tw": {
-    "summary": "河玟聊到曾告訴諾亞很高興同一團體的真心話",
+    "summary": "河玟和諾亞一起看〈Betelgeuse〉翻唱，說以同團為榮，諾亞回「我也是」，讓他差點倒向諾line",
     "keywords": [
-     "同一團體",
-     "真心話"
+     "諾亞",
+     "諾line"
     ],
     "queries": [
-     "河玟 同一團體 真心話",
-     "河玟 同一團體"
+     "河玟 諾亞",
+     "河玟 諾line"
     ]
    }
   }

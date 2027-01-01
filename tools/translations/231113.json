@@ -3,6 +3,43 @@
  "date": "2023-11-13",
  "episodes": [
   {
+   "start": 111,
+   "ko": "노아가 성휘예술고등학교의 짱이라고 소개하며 방송을 열자 은호는 노아를 대신해, 하민은 둘 다 대표해 사과하겠다고 나선다",
+   "ja": {
+    "summary": "ノアが「ソンフィ芸術高校の番長」だと名乗って始めると、ウノはノアの代わりに、ハミンは2人を代表して謝ると申し出る",
+    "keywords": [
+     "オープニング",
+     "寸劇"
+    ],
+    "queries": [
+     "ノア オープニング",
+     "ノア 寸劇"
+    ]
+   },
+   "en": {
+    "summary": "Noah opens as the top dog of Sunghwi Arts High. Eunho apologizes on his behalf, and Hamin apologizes on behalf of them both",
+    "keywords": [
+     "opening",
+     "skit"
+    ],
+    "queries": [
+     "Noah opening",
+     "Noah skit"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞自稱「成輝藝術高中的老大」開場，銀虎說要代替諾亞道歉，河玟則說代表兩人一起道歉",
+    "keywords": [
+     "開場",
+     "情境劇"
+    ],
+    "queries": [
+     "諾亞 開場",
+     "諾亞 情境劇"
+    ]
+   }
+  },
+  {
    "start": 148,
    "ko": "노아·은호·하민이 포징이를 먹지 않고 키운다고 설명한다",
    "ja": {
@@ -371,41 +408,75 @@
   },
   {
    "start": 1170,
-   "ko": "노아·은호·하민이 받은 상을 카페에 전시해 플리들이 볼 수 있게 하자는 아이디어를 낸다",
+   "ko": "받은 상을 카페에 전시해 플리들에게 보여 주자는 하민의 아이디어에 노아가 준비는 네가 하고 나는 개업식 테이프만 자르겠다고 한다",
    "ja": {
-    "summary": "ノア、ウノ、ハミンが今後もらった賞をカフェなどに飾り、PLLIが見に来られるようにしたいと提案する",
+    "summary": "もらった賞をカフェに展示してPLLIに見せようというハミンの案に、ノアが準備は任せて自分はオープニングのテープカットだけやると言う",
     "keywords": [
-     "受賞トロフィー",
-     "カフェ展示",
-     "ファンの見学"
+     "賞",
+     "テープカット"
     ],
     "queries": [
-     "ノア 受賞トロフィー カフェ展示",
-     "ウノ 受賞トロフィー ファンの見学"
+     "ハミン 賞",
+     "ハミン テープカット"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho and Hamin suggest displaying awards they receive at a cafe someday so PLLI can come and see them",
+    "summary": "Hamin suggests displaying their award at a cafe for PLLI to see. Great, you set it up, says Noah. I’ll just cut the ribbon",
     "keywords": [
-     "Awards",
-     "Cafe exhibition",
-     "Fan viewing"
+     "award",
+     "ribbon cutting"
     ],
     "queries": [
-     "Noah Awards Cafe exhibition",
-     "Eunho Awards Fan viewing"
+     "Hamin award",
+     "Hamin ribbon cutting"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎和河玟提議未來可以把收到的獎項放在咖啡廳等場所展示，方便PLLI前來欣賞",
+    "summary": "河玟提議把得到的獎放在咖啡廳展示給PLLI看，諾亞說準備就交給你，我只負責剪綵",
     "keywords": [
-     "獎項展示",
-     "咖啡廳",
-     "粉絲參觀"
+     "獎項",
+     "剪綵"
     ],
     "queries": [
-     "諾亞 獎項展示 咖啡廳",
-     "銀虎 獎項展示 粉絲參觀"
+     "河玟 獎項",
+     "河玟 剪綵"
+    ]
+   }
+  },
+  {
+   "start": 1264,
+   "ko": "멤버 성대모사에 자신 있던 은호가 밤비를 따라 하지만 하나도 안 비슷해 노아에게 은호가 성대모사 못하는 건 처음 본다는 말을 듣는다",
+   "ja": {
+    "summary": "メンバーのものまねに自信のあるウノがバンビをまねるが全然似ておらず、ノアにウノがものまねに失敗するのは初めて見たと言われる",
+    "keywords": [
+     "ものまね",
+     "失敗"
+    ],
+    "queries": [
+     "ウノ ものまね",
+     "ウノ 失敗"
+    ]
+   },
+   "en": {
+    "summary": "Eunho, proud of his member impressions, tries Bamby and misses completely. First time I’ve seen you fail one, remarks Noah",
+    "keywords": [
+     "impression",
+     "fail"
+    ],
+    "queries": [
+     "Eunho impression",
+     "Eunho fail"
+    ]
+   },
+   "tw": {
+    "summary": "對模仿成員很有自信的銀虎學斑比卻一點都不像，諾亞說第一次看到銀虎模仿失敗",
+    "keywords": [
+     "模仿",
+     "失敗"
+    ],
+    "queries": [
+     "銀虎 模仿",
+     "銀虎 失敗"
     ]
    }
   },
@@ -446,6 +517,43 @@
     "queries": [
      "銀虎 聲音模仿 編舞指導",
      "諾亞 聲音模仿 動作糾正"
+    ]
+   }
+  },
+  {
+   "start": 1425,
+   "ko": "은호의 웃음소리가 노아를 닮아 노아가 진지하게 방금 그거 내가 웃은 거냐 네가 웃은 거냐고 물어본 적이 있다고 한다",
+   "ja": {
+    "summary": "ウノの笑い声がノアに似すぎて、ノアが真剣に「今のは俺が笑ったのか、お前が笑ったのか」と聞いたことがあると話す",
+    "keywords": [
+     "笑い声",
+     "似てきた"
+    ],
+    "queries": [
+     "ウノ 笑い声",
+     "ウノ 似てきた"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s laugh has grown so like Noah’s that Noah once asked him, dead serious, “Was that me laughing, or you?”",
+    "keywords": [
+     "laugh",
+     "sounding alike"
+    ],
+    "queries": [
+     "Eunho laugh",
+     "Eunho sounding alike"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎的笑聲太像諾亞，諾亞曾認真地問他「剛剛是我在笑還是你在笑」",
+    "keywords": [
+     "笑聲",
+     "越來越像"
+    ],
+    "queries": [
+     "銀虎 笑聲",
+     "銀虎 越來越像"
     ]
    }
   },
@@ -573,6 +681,43 @@
    }
   },
   {
+   "start": 1695,
+   "ko": "알파카의 노래교실을 시작하려던 노아가 알파카 울음소리를 내 보라는 말에 시범을 보이고 원래 되게 시끄러운 친구라고 설명한다",
+   "ja": {
+    "summary": "「アルパカの歌教室」を始めようとしたノアが、アルパカの鳴き声を求められて実演し、もともとうるさい子なのだと説明する",
+    "keywords": [
+     "アルパカの歌教室",
+     "鳴き声"
+    ],
+    "queries": [
+     "ノア アルパカの歌教室",
+     "ノア 鳴き声"
+    ]
+   },
+   "en": {
+    "summary": "About to open Alpaca Singing Class, Noah is asked what an alpaca sounds like. He demonstrates and explains they’re very noisy creatures",
+    "keywords": [
+     "Alpaca Singing Class",
+     "animal sound"
+    ],
+    "queries": [
+     "Noah Alpaca Singing Class",
+     "Noah animal sound"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞正要開始「羊駝歌唱教室」，被問羊駝怎麼叫，示範後解釋牠們本來就很吵",
+    "keywords": [
+     "羊駝歌唱教室",
+     "叫聲"
+    ],
+    "queries": [
+     "諾亞 羊駝歌唱教室",
+     "諾亞 叫聲"
+    ]
+   }
+  },
+  {
    "start": 1760,
    "ko": "노아가 가사를 책처럼 읽고 전달할 메시지부터 파악한다고 설명한다",
    "ja": {
@@ -695,6 +840,43 @@
    }
   },
   {
+   "start": 2174,
+   "ko": "춤 연습이 부족하다는 은호에게 노아가 양치할 때도 샤워할 때도 머릿속으로 추라고 조언하자 은호가 양치하면서 춤을 어떻게 추냐고 한다",
+   "ja": {
+    "summary": "ダンスの練習が足りないというウノに、ノアが歯磨き中もシャワー中も頭の中で踊れと助言し、ウノが歯を磨きながらどう踊るのかと言う",
+    "keywords": [
+     "ダンス練習",
+     "歯磨き"
+    ],
+    "queries": [
+     "ノア ダンス練習",
+     "ノア 歯磨き"
+    ]
+   },
+   "en": {
+    "summary": "Short on dance practice? Dance in your head while brushing your teeth or showering, Noah advises. How do you dance while brushing? asks Eunho",
+    "keywords": [
+     "dance practice",
+     "brushing teeth"
+    ],
+    "queries": [
+     "Noah dance practice",
+     "Noah brushing teeth"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞建議練舞不夠的銀虎刷牙、洗澡時也在腦中跳舞，銀虎反問刷牙時是要怎麼跳",
+    "keywords": [
+     "練舞",
+     "刷牙"
+    ],
+    "queries": [
+     "諾亞 練舞",
+     "諾亞 刷牙"
+    ]
+   }
+  },
+  {
    "start": 2230,
    "ko": "은호가 하민에게도 녹음하는 것이 중요하다고 했다고 밝힌다",
    "ja": {
@@ -731,6 +913,43 @@
     "queries": [
      "河玟 歌唱錄音 回聽檢查",
      "銀虎 歌唱錄音 練習方法"
+    ]
+   }
+  },
+  {
+   "start": 2247,
+   "ko": "하민의 노래 실력이 늘었다고 자랑하다 기대가 너무 커질까 봐 세 사람이 갑자기 하민이 너무 못해요라고 말을 바꾼다",
+   "ja": {
+    "summary": "ハミンの歌が上達したと自慢していたが、期待が高まりすぎると困ると、3人が急に「ハミンはすごく下手です」と言い換える",
+    "keywords": [
+     "ハミンの歌",
+     "期待値"
+    ],
+    "queries": [
+     "ハミン ハミンの歌",
+     "ハミン 期待値"
+    ]
+   },
+   "en": {
+    "summary": "After bragging about how much Hamin’s singing has improved, the three fear raising expectations too high and switch to “Hamin’s terrible, really”",
+    "keywords": [
+     "Hamin’s singing",
+     "expectations"
+    ],
+    "queries": [
+     "Hamin Hamin’s singing",
+     "Hamin expectations"
+    ]
+   },
+   "tw": {
+    "summary": "三人炫耀河玟歌唱大有進步，又怕大家期待過高，突然改口說「河玟唱得很爛」",
+    "keywords": [
+     "河玟歌唱",
+     "期待值"
+    ],
+    "queries": [
+     "河玟 河玟歌唱",
+     "河玟 期待值"
     ]
    }
   },
@@ -860,41 +1079,38 @@
   },
   {
    "start": 2498,
-   "ko": "노아·은호·하민이 입술이 떨려 코까지 간지럽다며 웃는다",
+   "ko": "입술을 떨며 소리를 내는 목 풀기를 하던 은호가 떨리는 입술이 코를 건드려 간지럽다고 해 웃음이 터진다",
    "ja": {
-    "summary": "ノア、ウノ、ハミンが発声練習で唇が震えると鼻まで刺激され、鼻がむずむずすると笑いながら話す",
+    "summary": "唇を震わせるウォームアップをしていたウノが、震える唇が鼻に当たってくすぐったいと言い、笑いが起こる",
     "keywords": [
-     "唇の振動",
-     "鼻のむずむず",
-     "発声練習"
+     "アルパカの歌教室",
+     "リップロール"
     ],
     "queries": [
-     "ノア 唇の振動 鼻のむずむず",
-     "ウノ 唇の振動 発声練習"
+     "ウノ アルパカの歌教室",
+     "ウノ リップロール"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho and Hamin laugh about how the vibrating lips during vocal practice tickle their noses as well",
+    "summary": "Doing lip trills to warm up, Eunho says his vibrating lips keep tickling his nose, and everyone cracks up",
     "keywords": [
-     "Lip vibration",
-     "Ticklish nose",
-     "Vocal exercise"
+     "Alpaca Singing Class",
+     "lip trills"
     ],
     "queries": [
-     "Noah Lip vibration Ticklish nose",
-     "Eunho Lip vibration Vocal exercise"
+     "Eunho Alpaca Singing Class",
+     "Eunho lip trills"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎和河玟練習發聲時笑說，嘴唇震動會連帶碰到鼻子，害鼻子也跟著發癢",
+    "summary": "做彈唇開嗓的銀虎說抖動的嘴唇碰到鼻子好癢，引起一陣爆笑",
     "keywords": [
-     "嘴唇震動",
-     "鼻子發癢",
-     "發聲練習"
+     "羊駝歌唱教室",
+     "彈唇"
     ],
     "queries": [
-     "諾亞 嘴唇震動 鼻子發癢",
-     "銀虎 嘴唇震動 發聲練習"
+     "銀虎 羊駝歌唱教室",
+     "銀虎 彈唇"
     ]
    }
   },
@@ -1055,6 +1271,43 @@
     "queries": [
      "諾亞 歌唱強弱 情感變化",
      "諾亞 歌唱強弱 起承轉合"
+    ]
+   }
+  },
+  {
+   "start": 3050,
+   "ko": "노아의 보컬 꿀팁에 감탄한 은호가 어디서도 들을 수 없는 명강의, 이러고도 저희 방송을 안 보실 겁니까라며 홈쇼핑 진행자로 변신한다",
+   "ja": {
+    "summary": "ノアのボーカルのコツに感心したウノが、「どこでも聞けない名講義、これでも配信を見ないんですか」と通販番組の司会者に変身する",
+    "keywords": [
+     "アルパカの歌教室",
+     "通販番組"
+    ],
+    "queries": [
+     "ウノ アルパカの歌教室",
+     "ウノ 通販番組"
+    ]
+   },
+   "en": {
+    "summary": "Impressed by Noah’s vocal tips, Eunho turns into a home shopping host. “A lecture you’ll find nowhere else! Will you still not watch our streams?”",
+    "keywords": [
+     "Alpaca Singing Class",
+     "home shopping"
+    ],
+    "queries": [
+     "Eunho Alpaca Singing Class",
+     "Eunho home shopping"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎對諾亞的歌唱秘訣讚嘆不已，化身購物台主持人喊「別處聽不到的名師講座，這樣還不看我們的直播嗎」",
+    "keywords": [
+     "羊駝歌唱教室",
+     "購物台"
+    ],
+    "queries": [
+     "銀虎 羊駝歌唱教室",
+     "銀虎 購物台"
     ]
    }
   },
@@ -1425,41 +1678,38 @@
   },
   {
    "start": 4271,
-   "ko": "노아가 동생에게 평소에도 자주 듣는 팬이라는 고백을 듣는다",
+   "ko": "평소 노아의 베텔기우스를 즐겨 듣는 팬이라는 은호가 연습해 왔다며 먼저 일어나 락 창법에 도전한다",
    "ja": {
-    "summary": "ノアが弟メンバーから『ベテルギウス』を普段からよく聴いていて、もともとファンなのだと打ち明けられる",
+    "summary": "普段からノアの「ベテルギウス」をよく聴くファンだと言うウノが、練習してきたと先に立ち上がりロック唱法に挑む",
     "keywords": [
-     "ベテルギウス",
-     "普段から聴く曲",
-     "ファンの発言"
+     "「ベテルギウス」",
+     "ロック唱法"
     ],
     "queries": [
-     "ノア ベテルギウス 普段から聴く曲",
-     "ノア ベテルギウス ファンの発言"
+     "ウノ 「ベテルギウス」",
+     "ウノ ロック唱法"
     ]
    },
    "en": {
-    "summary": "Noah hears a younger member say he regularly listens to Noah’s “Betelgeuse” cover and has long been a fan of his singing",
+    "summary": "A fan who often plays Noah’s “Betelgeuse” cover, Eunho says he’s been practicing and stands up first to take on the rock vocals",
     "keywords": [
      "Betelgeuse",
-     "Regular listening",
-     "Fan admission"
+     "rock vocals"
     ],
     "queries": [
-     "Noah Betelgeuse Regular listening",
-     "Noah Betelgeuse Fan admission"
+     "Eunho Betelgeuse",
+     "Eunho rock vocals"
     ]
    },
    "tw": {
-    "summary": "諾亞聽到弟弟表示平常就經常聽他翻唱的《Betelgeuse》，還坦言自己就是他的粉絲",
+    "summary": "自稱常聽諾亞〈Betelgeuse〉的粉絲銀虎說有練習過，率先起立挑戰搖滾唱法",
     "keywords": [
-     "Betelgeuse",
-     "平常常聽",
-     "粉絲發言"
+     "〈Betelgeuse〉",
+     "搖滾唱法"
     ],
     "queries": [
-     "諾亞 Betelgeuse 平常常聽",
-     "諾亞 Betelgeuse 粉絲發言"
+     "銀虎 〈Betelgeuse〉",
+     "銀虎 搖滾唱法"
     ]
    }
   },
@@ -1624,42 +1874,39 @@
    }
   },
   {
-   "start": 4888,
-   "ko": "노아가 뚝스와 크레이지 아케이드 대결을 준비한다",
+   "start": 4822,
+   "ko": "퇴근하려던 직원 세 명을 붙잡아 3 대 3 크레이지 아케이드를 하게 된 노아가 직원들이 먼저 영광이라며 하고 싶어 했다고 우긴다",
    "ja": {
-    "summary": "ノアがスタッフのトゥクスとクレイジーアーケードで対決することになり、ゲームを始める準備をする",
+    "summary": "帰ろうとしていたスタッフ3人を捕まえて3対3の『クレイジーアーケード』に付き合わせたノアが、スタッフのほうが光栄だとやりたがったと言い張る",
     "keywords": [
-     "クレイジーアーケード",
-     "スタッフ対決",
-     "ゲーム準備"
+     "『クレイジーアーケード』",
+     "スタッフ"
     ],
     "queries": [
-     "ノア クレイジーアーケード スタッフ対決",
-     "ノア クレイジーアーケード ゲーム準備"
+     "ノア 『クレイジーアーケード』",
+     "ノア スタッフ"
     ]
    },
    "en": {
-    "summary": "Noah prepares for a competitive round of Crazy Arcade against the staff known as Dduks, getting ready to start the game",
+    "summary": "Noah collared three staffers on their way home for a three-on-three Crazy Arcade match. They begged for the honor, he insists",
     "keywords": [
      "Crazy Arcade",
-     "Staff match",
-     "Game setup"
+     "staff"
     ],
     "queries": [
-     "Noah Crazy Arcade Staff match",
-     "Noah Crazy Arcade Game setup"
+     "Noah Crazy Arcade",
+     "Noah staff"
     ]
    },
    "tw": {
-    "summary": "諾亞準備和被稱為Dduks的工作人員進行《爆爆王》對決，開始為遊戲比賽做準備",
+    "summary": "諾亞攔下正要下班的三名工作人員來3對3《爆爆王》，還堅稱是他們覺得很榮幸搶著要玩",
     "keywords": [
      "爆爆王",
-     "工作人員對決",
-     "遊戲準備"
+     "工作人員"
     ],
     "queries": [
-     "諾亞 爆爆王 工作人員對決",
-     "諾亞 爆爆王 遊戲準備"
+     "諾亞 爆爆王",
+     "諾亞 工作人員"
     ]
    }
   },
@@ -1704,42 +1951,76 @@
    }
   },
   {
-   "start": 5270,
-   "ko": "노아·은호·하민이 하늘에서 실드가 날아왔다고 주장한다",
+   "start": 5136,
+   "ko": "크레이지 아케이드에서 초반에 바로 잡힌 노아가 아이템 먹을 때까지는 기다려 주는 게 예의라며 동생들에게 따진다",
    "ja": {
-    "summary": "ノア、ウノ、ハミンがクレイジーアーケードの対戦で、シールドのアイテムが空から飛んできたと主張する",
+    "summary": "『クレイジーアーケード』で開始早々やられたノアが、アイテムを取るまで待つのが礼儀だと弟たちに抗議する",
     "keywords": [
-     "クレイジーアーケード",
-     "シールド",
-     "空から飛ぶアイテム"
+     "『クレイジーアーケード』",
+     "礼儀"
     ],
     "queries": [
-     "ノア クレイジーアーケード シールド",
-     "ウノ クレイジーアーケード 空から飛ぶアイテム"
+     "ノア 『クレイジーアーケード』",
+     "ノア 礼儀"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho and Hamin claim that a shield item came flying down from the sky during their Crazy Arcade match",
+    "summary": "Taken out early in Crazy Arcade, Noah lectures the younger two. It’s basic manners to wait until he’s picked up some items",
     "keywords": [
      "Crazy Arcade",
-     "Shield item",
-     "Falling item"
+     "manners"
     ],
     "queries": [
-     "Noah Crazy Arcade Shield item",
-     "Eunho Crazy Arcade Falling item"
+     "Noah Crazy Arcade",
+     "Noah manners"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎和河玟在《爆爆王》的對戰過程中，聲稱有護盾道具從天空中飛了過來",
+    "summary": "《爆爆王》一開場就被幹掉的諾亞抗議說，等對方吃到道具再打是基本禮貌",
     "keywords": [
      "爆爆王",
-     "護盾道具",
-     "天空掉落道具"
+     "禮貌"
     ],
     "queries": [
-     "諾亞 爆爆王 護盾道具",
-     "銀虎 爆爆王 天空掉落道具"
+     "諾亞 爆爆王",
+     "諾亞 禮貌"
+    ]
+   }
+  },
+  {
+   "start": 5270,
+   "ko": "실드를 너무 많이 쓴다는 하민의 의심에 은호가 산 게 아니라 하늘에서 날아온 걸 먹은 거라고 우기고 노아는 사기 치지 말라고 한다",
+   "ja": {
+    "summary": "シールドを使いすぎだと疑うハミンに、ウノが買ったのではなく空から飛んできたのを取っただけだと言い張り、ノアはいかさまだと言う",
+    "keywords": [
+     "『クレイジーアーケード』",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ 『クレイジーアーケード』",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Hamin suspects Eunho of using too many shields. They fell from the sky and I ate them, he insists. Stop cheating! cries Noah",
+    "keywords": [
+     "Crazy Arcade",
+     "excuses"
+    ],
+    "queries": [
+     "Eunho Crazy Arcade",
+     "Eunho excuses"
+    ]
+   },
+   "tw": {
+    "summary": "河玟懷疑銀虎用太多護盾，銀虎堅稱不是買的而是從天上掉下來的，諾亞要他別耍詐",
+    "keywords": [
+     "爆爆王",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 爆爆王",
+     "銀虎 藉口"
     ]
    }
   },
@@ -1904,6 +2185,43 @@
    }
   },
   {
+   "start": 6109,
+   "ko": "크레이지 아케이드에서 뚝스 3호를 잡지 못하는 노아가 물방울을 밟고 지나간다며 유료 아이템과 렉을 의심한다",
+   "ja": {
+    "summary": "『クレイジーアーケード』でトゥクス3号を捕まえられないノアが、水玉を踏んで通り抜けていると課金アイテムやラグを疑う",
+    "keywords": [
+     "『クレイジーアーケード』",
+     "疑惑"
+    ],
+    "queries": [
+     "ノア 『クレイジーアーケード』",
+     "ノア 疑惑"
+    ]
+   },
+   "en": {
+    "summary": "Unable to catch Dduks No. 3 in Crazy Arcade, Noah swears he’s walking right over the water bombs. Paid items? Lag? He demands answers",
+    "keywords": [
+     "Crazy Arcade",
+     "suspicion"
+    ],
+    "queries": [
+     "Noah Crazy Arcade",
+     "Noah suspicion"
+    ]
+   },
+   "tw": {
+    "summary": "《爆爆王》一直抓不到工作人員3號的諾亞說他踩著水球走過去，懷疑是課金道具或延遲",
+    "keywords": [
+     "爆爆王",
+     "懷疑"
+    ],
+    "queries": [
+     "諾亞 爆爆王",
+     "諾亞 懷疑"
+    ]
+   }
+  },
+  {
    "start": 6185,
    "ko": "노아·은호·하민이 3대 2라는 점수와 다음 판 승리 조건을 확인한다",
    "ja": {
@@ -2024,42 +2342,39 @@
    }
   },
   {
-   "start": 6759,
-   "ko": "노아·은호·하민이 상대는 큰 모니터를 보고 한다며 장비 차이를 지적한다",
+   "start": 6733,
+   "ko": "직원들에게 진 노아가 우리는 학교 책상에 작은 화면이라고 장비 탓을 하고 은호는 저쪽은 화면이 커서 물방울이 에비앙인지 삼다수인지도 보일 거라고 거든다",
    "ja": {
-    "summary": "ノア、ウノ、ハミンがクレイジーアーケードの相手チームは大きなモニターで遊んでいると設備の差を指摘する",
+    "summary": "スタッフに負けたノアが、こちらは学校の机に小さい画面だと機材のせいにし、ウノは向こうは画面が大きくて水玉の水の銘柄まで見えるはずだと加勢する",
     "keywords": [
-     "クレイジーアーケード",
-     "大型モニター",
-     "設備の差"
+     "『クレイジーアーケード』",
+     "機材のせい"
     ],
     "queries": [
-     "ノア クレイジーアーケード 大型モニター",
-     "ウノ クレイジーアーケード 設備の差"
+     "ノア 『クレイジーアーケード』",
+     "ノア 機材のせい"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho and Hamin point out that the opposing Crazy Arcade team uses a bigger monitor, blaming the difference in equipment",
+    "summary": "Beaten by the staff, Noah blames their school desks and tiny screens. On a monitor that big, adds Eunho, you could tell what brand of water is in the water bombs",
     "keywords": [
      "Crazy Arcade",
-     "Large monitor",
-     "Equipment difference"
+     "blaming equipment"
     ],
     "queries": [
-     "Noah Crazy Arcade Large monitor",
-     "Eunho Crazy Arcade Equipment difference"
+     "Noah Crazy Arcade",
+     "Noah blaming equipment"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎和河玟指出《爆爆王》對手使用較大的螢幕，認為雙方設備及視野大小有差異",
+    "summary": "輸給工作人員的諾亞怪自己用學校課桌和小螢幕，銀虎幫腔說對方螢幕大到連水球是哪個牌子的礦泉水都看得出來",
     "keywords": [
      "爆爆王",
-     "大螢幕",
-     "設備差異"
+     "怪設備"
     ],
     "queries": [
-     "諾亞 爆爆王 大螢幕",
-     "銀虎 爆爆王 設備差異"
+     "諾亞 爆爆王",
+     "諾亞 怪設備"
     ]
    }
   },
@@ -2143,6 +2458,43 @@
     "queries": [
      "諾亞 韓國大學入學考試 考生",
      "銀虎 韓國大學入學考試 預防感冒"
+    ]
+   }
+  },
+  {
+   "start": 7125,
+   "ko": "수능을 앞둔 플리들에게 노아가 문제를 풀다 막히면 손을 들라며 텔레파시로 정답을 보내 주겠다고 하고 은호는 고민을 불태워 주겠다고 한다",
+   "ja": {
+    "summary": "大学入試を控えたPLLIに、ノアが問題に詰まったらポーズを取ればテレパシーで答えを送ると言い、ウノは悩みを燃やしてあげると言う",
+    "keywords": [
+     "入試応援",
+     "テレパシー"
+    ],
+    "queries": [
+     "ノア 入試応援",
+     "ノア テレパシー"
+    ]
+   },
+   "en": {
+    "summary": "For PLLI facing the college entrance exam, Noah offers to beam answers by telepathy, while Eunho will burn away their worries",
+    "keywords": [
+     "exam cheer",
+     "telepathy"
+    ],
+    "queries": [
+     "Noah exam cheer",
+     "Noah telepathy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞對即將參加大學入學考的PLLI說，卡題時擺個姿勢就會用心電感應傳答案，銀虎則說會把煩惱都燒掉",
+    "keywords": [
+     "考試加油",
+     "心電感應"
+    ],
+    "queries": [
+     "諾亞 考試加油",
+     "諾亞 心電感應"
     ]
    }
   },

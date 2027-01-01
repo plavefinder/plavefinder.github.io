@@ -46,6 +46,43 @@
    }
   },
   {
+   "start": 169,
+   "ko": "첫인사부터 마이크가 말썽인 시골집에서 은호가 여기는 아스테룸의 러블리라는 리라고 펀치라인을 던지는데 다들 바로 못 알아듣는다",
+   "ja": {
+    "summary": "初めからマイクの調子が悪い田舎の家で、ウノがここはアステルムの「ラブリー」という里だと韻を踏むが、みんなすぐに気づかない",
+    "keywords": [
+     "ラブリー",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ ラブリー",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "At a country house plagued by mic trouble, Eunho declares they’re in Lovely, a “ri,” or village, of Asterum. The punchline goes right past everyone",
+    "keywords": [
+     "Lovely",
+     "pun"
+    ],
+    "queries": [
+     "Eunho Lovely",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "在收音狀況不斷的鄉下房子裡，銀虎說這裡是Asterum一個叫「Lovely」的里，拋出諧音哏卻沒人立刻聽懂",
+    "keywords": [
+     "Lovely",
+     "諧音梗"
+    ],
+    "queries": [
+     "銀虎 Lovely",
+     "銀虎 諧音梗"
+    ]
+   }
+  },
+  {
    "start": 253,
    "ko": "플레이브 다섯 멤버가 소리가 잘 들리면 분홍색 하트를 보내 달라고 한다",
    "ja": {
@@ -175,45 +212,39 @@
    }
   },
   {
-   "start": 780,
-   "ko": "노아가 집이 크니 거기서 공연하자는 제안을 받는다",
+   "start": 796,
+   "ko": "단독 콘서트를 어디서 하고 싶냐는 이야기가 고척돔에서 참돔으로 흐르고 비건 돌고래 예준은 참돔을 안 먹는다면서도 단단하다고 말해 먹어 본 거 아니냐고 의심받는다",
    "ja": {
-    "summary": "ノアは家がとても広いからそこでPLAVEの単独コンサートを開こうとメンバーから提案される",
+    "summary": "単独コンサートをどこでしたいかの話が高尺ドームから真鯛（チャムドム）にそれ、ビーガンのイルカのイェジュンは食べないと言いつつ身が締まっていると語り疑われる",
     "keywords": [
-     "自宅コンサート",
-     "高尺スカイドーム",
-     "広い家",
-     "秋夕"
+     "高尺ドーム",
+     "真鯛"
     ],
     "queries": [
-     "ノア 自宅コンサート 高尺スカイドーム",
-     "ノア 自宅コンサート 広い家"
+     "イェジュン 高尺ドーム",
+     "イェジュン 真鯛"
     ]
    },
    "en": {
-    "summary": "Noah receives a suggestion to hold PLAVE’s solo concert at his house because the members say it is so large",
+    "summary": "Where to hold their own concert? Talk drifts from Gocheok Dome to chamdom, sea bream. Yejun, vegan dolphin, claims he never eats it, yet vouches for its firm flesh",
     "keywords": [
-     "House concert",
-     "Gocheok Sky Dome",
-     "Huge house",
-     "Chuseok"
+     "Gocheok Dome",
+     "sea bream"
     ],
     "queries": [
-     "Noah House concert Gocheok Sky Dome",
-     "Noah House concert Huge house"
+     "Yejun Gocheok Dome",
+     "Yejun sea bream"
     ]
    },
    "tw": {
-    "summary": "諾亞被成員提議把PLAVE單獨演唱會辦在他家，因為大家說他的家非常大",
+    "summary": "聊到單獨演唱會要在哪辦，話題從高尺巨蛋（dome）歪到鯛魚（chamdom），吃素的海豚藝俊說不吃卻形容肉質很緊實，被懷疑吃過",
     "keywords": [
-     "自宅演唱會",
      "高尺巨蛋",
-     "大房子",
-     "中秋"
+     "鯛魚"
     ],
     "queries": [
-     "諾亞 自宅演唱會 高尺巨蛋",
-     "諾亞 自宅演唱會 大房子"
+     "藝俊 高尺巨蛋",
+     "藝俊 鯛魚"
     ]
    }
   },
@@ -303,88 +334,113 @@
    }
   },
   {
-   "start": 1147,
-   "ko": "플레이브 다섯 멤버가 한 해 동안 모은 곡식과 추석을 연결해 설명한다",
+   "start": 964,
+   "ko": "아돌라콘에서 안무를 세 번 틀렸다는 노아가 그중 하나는 은호가 틀린 거라며 슬쩍 떠넘기자 은호는 진짜 몰랐다며 소름 돋아 한다",
    "ja": {
-    "summary": "PLAVEの5人が一年かけて集めた穀物と秋夕の関係を説明し、翌年の豊作を願う意味にも触れる",
+    "summary": "アドラコンで振り付けを3回間違えたというノアが、1つはウノの間違いだったとさりげなく押しつけ、ウノは本当に知らなかったと鳥肌を立てる",
     "keywords": [
-     "穀物",
-     "収穫",
-     "豊作祈願",
-     "秋夕"
+     "アドラコン",
+     "振り付けミス"
     ],
     "queries": [
-     "イェジュン 穀物 収穫",
-     "ノア 穀物 豊作祈願"
+     "ノア アドラコン",
+     "ノア 振り付けミス"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members connect Chuseok with a year’s harvest and explain the tradition of wishing for another good harvest next year",
+    "summary": "Noah admits to three mistakes at AdolaCon, then deftly shifts one onto Eunho, who realizes with a chill he’d had no idea he got it wrong",
     "keywords": [
-     "Grain",
-     "Harvest",
-     "Harvest wishes",
-     "Chuseok"
+     "AdolaCon",
+     "dance mistake"
     ],
     "queries": [
-     "Yejun Grain Harvest",
-     "Noah Grain Harvest wishes"
+     "Noah AdolaCon",
+     "Noah dance mistake"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員將一整年收成的穀物與韓國中秋節連結，談到祈求來年豐收的意義",
+    "summary": "諾亞說在Adola演唱會跳錯三次，順手把其中一次推給銀虎，銀虎驚覺自己跳錯卻渾然不知",
     "keywords": [
-     "穀物",
-     "收成",
-     "祈求豐收",
-     "中秋"
+     "Adola演唱會",
+     "跳錯"
     ],
     "queries": [
-     "藝俊 穀物 收成",
-     "諾亞 穀物 祈求豐收"
+     "諾亞 Adola演唱會",
+     "諾亞 跳錯"
     ]
    }
   },
   {
-   "start": 1373,
-   "ko": "노아가 다음 단독 콘서트 커피차를 사비로 쏠 후보가 된다",
+   "start": 1161,
+   "ko": "밤비가 추석에는 추석 냄새가 있다고 하자 은호는 등갈비 냄새, 노아는 시골이라 똥 냄새라고 해 계절 냄새 토론이 엉뚱해진다",
    "ja": {
-    "summary": "ノアは次の単独コンサートで自腹でコーヒートラックを出す候補となり、4万杯の用意を頼まれる",
+    "summary": "バンビが秋夕には秋夕の匂いがあると言うと、ウノはスペアリブの匂い、さらに田舎の肥やしの匂いだと言われ、季節の匂い談義がおかしな方向へ進む",
     "keywords": [
-     "コーヒートラック",
-     "自腹",
-     "単独コンサート",
-     "4万杯"
+     "秋夕の匂い",
+     "季節の匂い"
     ],
     "queries": [
-     "ノア コーヒートラック 自腹",
-     "ノア コーヒートラック 単独コンサート"
+     "バンビ 秋夕の匂い",
+     "バンビ 季節の匂い"
     ]
    },
    "en": {
-    "summary": "Noah becomes the candidate to pay for a coffee truck at their next solo concert, with 40,000 cups proposed",
+    "summary": "Bamby says Chuseok has its own smell. Ribs, says Eunho. Country manure, comes another view, and the talk of seasonal scents goes astray",
     "keywords": [
-     "Coffee truck",
-     "Personal expense",
-     "Solo concert",
-     "40,000 cups"
+     "Chuseok smell",
+     "seasonal scents"
     ],
     "queries": [
-     "Noah Coffee truck Personal expense",
-     "Noah Coffee truck Solo concert"
+     "Bamby Chuseok smell",
+     "Bamby seasonal scents"
     ]
    },
    "tw": {
-    "summary": "諾亞成為下次單獨演唱會自掏腰包請咖啡餐車的人選，大家還提議準備四萬杯咖啡",
+    "summary": "斑比說中秋有中秋的味道，銀虎說是排骨味，還有人說是鄉下的糞味，季節氣味討論越扯越遠",
     "keywords": [
-     "咖啡餐車",
-     "自掏腰包",
-     "單獨演唱會",
-     "四萬杯"
+     "中秋的味道",
+     "季節氣味"
     ],
     "queries": [
-     "諾亞 咖啡餐車 自掏腰包",
-     "諾亞 咖啡餐車 單獨演唱會"
+     "斑比 中秋的味道",
+     "斑比 季節氣味"
+    ]
+   }
+  },
+  {
+   "start": 1366,
+   "ko": "다음 단독 콘서트 커피차 4만 잔을 사비로 쏘라는 말에 노아가 할머니에게 말하면 된다고 하자 커피차가 아니라 커피 배가 와야 한다는 말이 나온다",
+   "ja": {
+    "summary": "次の単独コンサートで4万杯のコーヒーを自費でと言われたノアが、祖母に頼めばいいと言うと、コーヒーカーではなくコーヒー船が必要だと言われる",
+    "keywords": [
+     "コーヒーカー",
+     "4万杯"
+    ],
+    "queries": [
+     "ノア コーヒーカー",
+     "ノア 4万杯"
+    ]
+   },
+   "en": {
+    "summary": "Noah should buy 40,000 coffees for their own concert, they say. He’ll just ask his grandma. Forty thousand? That’d take a coffee ship",
+    "keywords": [
+     "coffee truck",
+     "40,000 cups"
+    ],
+    "queries": [
+     "Noah coffee truck",
+     "Noah 40,000 cups"
+    ]
+   },
+   "tw": {
+    "summary": "大家要諾亞自費在單獨演唱會請4萬杯咖啡，他說跟奶奶講就好，結果被說咖啡車不夠，得開咖啡船來",
+    "keywords": [
+     "咖啡車",
+     "4萬杯"
+    ],
+    "queries": [
+     "諾亞 咖啡車",
+     "諾亞 4萬杯"
     ]
    }
   },
@@ -476,9 +532,9 @@
   },
   {
    "start": 1557,
-   "ko": "예준과 노아가 지난 둘의 방송에서 캥거루 싸움에만 15분을 썼다고 놀림받는다",
+   "ko": "지난번 예준과 노아 방송에서 캥거루와 싸우는 법을 15분이나 설명했다고 은호가 놀리며 꼬리 태클부터 인상 쓰기까지 그대로 재현한다",
    "ja": {
-    "summary": "イェジュンとノアが前回の2人配信でカンガルーとの戦いの話だけに15分も使ったとからかわれる",
+    "summary": "前回のイェジュンとノアの配信でカンガルーとの戦い方を15分も説明していたとウノがからかい、尾へのタックルから表情まで再現する",
     "keywords": [
      "カンガルーとの戦い",
      "15分",
@@ -492,7 +548,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Noah are teased for spending about 15 minutes of their previous duo livestream talking about fighting a kangaroo",
+    "summary": "Eunho teases Yejun and Noah for spending 15 minutes on how to fight a kangaroo, reenacting it from tail tackle to angry face",
     "keywords": [
      "Kangaroo fight",
      "15 minutes",
@@ -507,7 +563,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞被成員吐槽，上次雙人直播光是討論如何跟袋鼠打架就花了大約十五分鐘",
+    "summary": "銀虎調侃藝俊和諾亞上次直播花了15分鐘講怎麼和袋鼠打架，還從絆尾巴到兇狠表情全部重現",
     "keywords": [
      "袋鼠打架",
      "十五分鐘",
@@ -524,44 +580,38 @@
   },
   {
    "start": 1656,
-   "ko": "예준이 낙곱새를 먹었다는 말로 식생활 질문을 받는다",
+   "ko": "낙곱새를 먹은 걸 들킨 돌고래 예준이 그건 민물새우라고 둘러대다가 결국 한 달에 한 번 해산물 치팅데이가 있다고 고백한다",
    "ja": {
-    "summary": "イェジュンがナッコプセを食べたという発言をめぐり、タコやエビなど海の仲間を食べたのかと質問される",
+    "summary": "ナッコプセを食べたのがばれたイルカのイェジュンが、淡水エビだと言い逃れた末、月に一度の海産物チートデーがあると告白する",
     "keywords": [
-     "ナッコプセ",
-     "タコ",
-     "エビ",
-     "海の仲間"
+     "チートデー",
+     "海鮮"
     ],
     "queries": [
-     "イェジュン ナッコプセ タコ",
-     "イェジュン ナッコプセ エビ"
+     "イェジュン チートデー",
+     "イェジュン 海鮮"
     ]
    },
    "en": {
-    "summary": "Yejun is questioned about his food choices after mentioning nakgopsae, a dish with octopus, tripe, and shrimp, because of his sea friends",
+    "summary": "Caught having eaten nakgopsae, dolphin Yejun claims it was freshwater shrimp, and finally confesses to a monthly seafood cheat day",
     "keywords": [
-     "Nakgopsae",
-     "Octopus",
-     "Shrimp",
-     "Sea friends"
+     "cheat day",
+     "seafood"
     ],
     "queries": [
-     "Yejun Nakgopsae Octopus",
-     "Yejun Nakgopsae Shrimp"
+     "Yejun cheat day",
+     "Yejun seafood"
     ]
    },
    "tw": {
-    "summary": "藝俊因提到吃過章魚牛腸鮮蝦鍋，被成員追問是否吃了海洋裡的朋友，例如章魚或蝦子",
+    "summary": "被抓包吃了章魚牛腸鍋的海豚藝俊，先辯稱那是淡水蝦，最後坦承自己每月有一天海鮮放縱日",
     "keywords": [
-     "章魚牛腸鮮蝦鍋",
-     "章魚",
-     "蝦子",
-     "海洋朋友"
+     "放縱日",
+     "海鮮"
     ],
     "queries": [
-     "藝俊 章魚牛腸鮮蝦鍋 章魚",
-     "藝俊 章魚牛腸鮮蝦鍋 蝦子"
+     "藝俊 放縱日",
+     "藝俊 海鮮"
     ]
    }
   },
@@ -696,44 +746,38 @@
   },
   {
    "start": 2119,
-   "ko": "은호가 손에서 불이 나오는 능력으로 주목받는다",
+   "ko": "송편이 차갑다며 하민이 은호에게 손에서 불이 나오지 않냐고 부탁하자 은호가 불로 송편을 데워 주고 노아는 마법으로 송편을 하나로 합쳐 보겠다고 한다",
    "ja": {
-    "summary": "ウノが手から火を出せるという設定の能力で注目され、メンバーからソンピョンを温めてほしいと言われる",
+    "summary": "ソンピョンを温めてほしいとハミンが手から火が出るウノに頼み、ウノが火で温め、ノアは魔法で1つに合わせると言う",
     "keywords": [
-     "手から火",
      "ソンピョン",
-     "温める",
-     "特殊能力"
+     "火の能力"
     ],
     "queries": [
-     "ウノ 手から火 ソンピョン",
-     "ウノ 手から火 温める"
+     "ウノ ソンピョン",
+     "ウノ 火の能力"
     ]
    },
    "en": {
-    "summary": "Eunho’s fictional ability to produce fire from his hands becomes the focus as members ask him to warm their songpyeon",
+    "summary": "Hamin asks Eunho, whose hands shoot fire, to warm his songpyeon, and he obliges. Noah offers to fuse the rice cakes together by magic",
     "keywords": [
-     "Fire hands",
-     "Songpyeon",
-     "Warming",
-     "Special power"
+     "songpyeon",
+     "fire power"
     ],
     "queries": [
-     "Eunho Fire hands Songpyeon",
-     "Eunho Fire hands Warming"
+     "Eunho songpyeon",
+     "Eunho fire power"
     ]
    },
    "tw": {
-    "summary": "銀虎手中能冒出火焰的設定能力受到成員注目，大家還請他幫忙把手裡的松糕加熱",
+    "summary": "河玟拜託手會冒火的銀虎幫忙加熱松餅，銀虎用火烤熱，諾亞則說要用魔法把松餅合成一個",
     "keywords": [
-     "手中冒火",
-     "松糕",
-     "加熱",
-     "特殊能力"
+     "松餅",
+     "火焰能力"
     ],
     "queries": [
-     "銀虎 手中冒火 松糕",
-     "銀虎 手中冒火 加熱"
+     "銀虎 松餅",
+     "銀虎 火焰能力"
     ]
    }
   },
@@ -1043,87 +1087,75 @@
   },
   {
    "start": 3155,
-   "ko": "플레이브 다섯 멤버가 헬스장에도 비슷한 운동이 있다고 설명한다",
+   "ko": "한우가 걸린 허벅지 씨름에서 노아가 하민을 이겨 보려 하지만 상대가 안 되고 하민은 이제부터 힘을 줄까 하며 여유를 부린다",
    "ja": {
-    "summary": "PLAVEの5人が脚の力を競って苦戦しながら、ジムにも似た動きのトレーニング種目があると説明する",
+    "summary": "韓牛がかかった太もも相撲で、ノアがハミンに挑むがまるで歯が立たず、ハミンは今から力を入れようかと余裕を見せる",
     "keywords": [
-     "ジム",
-     "脚の筋トレ",
-     "下半身",
-     "力比べ"
+     "太もも相撲",
+     "ハミンの怪力"
     ],
     "queries": [
-     "イェジュン ジム 脚の筋トレ",
-     "ノア ジム 下半身"
+     "ノア 太もも相撲",
+     "ノア ハミンの怪力"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members struggle through a leg strength contest and explain that gyms have an exercise with similar movements",
+    "summary": "Hanwoo beef is at stake in thigh wrestling. Noah gives everything against Hamin and gets nowhere. Shall I start using strength now? Hamin offers",
     "keywords": [
-     "Gym",
-     "Leg strength",
-     "Lower body",
-     "Strength contest"
+     "thigh wrestling",
+     "Hamin’s strength"
     ],
     "queries": [
-     "Yejun Gym Leg strength",
-     "Noah Gym Lower body"
+     "Noah thigh wrestling",
+     "Noah Hamin’s strength"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員進行比腿部力量的競賽時，說健身房也有類似動作的訓練項目",
+    "summary": "賭上韓牛的大腿角力，諾亞使盡全力仍不是河玟對手，河玟還從容問要不要現在開始出力",
     "keywords": [
-     "健身房",
-     "腿部訓練",
-     "下半身",
-     "力量競賽"
+     "大腿角力",
+     "河玟怪力"
     ],
     "queries": [
-     "藝俊 健身房 腿部訓練",
-     "諾亞 健身房 下半身"
+     "諾亞 大腿角力",
+     "諾亞 河玟怪力"
     ]
    }
   },
   {
    "start": 3239,
-   "ko": "하민이 유하민을 이겨라의 상대로 도전을 받는다",
+   "ko": "하민의 허벅지 힘이 말이 안 된다며 형들이 줄줄이 유하민을 이겨라에 도전하지만 비참하기만 하다며 모두 나가떨어진다",
    "ja": {
-    "summary": "ハミンの力の強さが話題になり、番外編としてユ・ハミンを倒せという企画で兄たちから挑戦を受ける",
+    "summary": "ハミンの太ももの力があり得ないと、兄たちが次々「ユ・ハミンに勝て」に挑むが、みじめなだけだと全員敗れる",
     "keywords": [
-     "番外対戦",
-     "力比べ",
-     "脚の力",
-     "挑戦"
+     "太もも相撲",
+     "ハミンの怪力"
     ],
     "queries": [
-     "ハミン 番外対戦 力比べ",
-     "ハミン 番外対戦 脚の力"
+     "ハミン 太もも相撲",
+     "ハミン ハミンの怪力"
     ]
    },
    "en": {
-    "summary": "Hamin’s incredible strength inspires the older members to challenge him in an extra contest called Beat Yu Hamin",
+    "summary": "Hamin’s thighs are absurdly strong, so his hyungs line up one by one to beat him. All go down, complaining it’s just humiliating",
     "keywords": [
-     "Bonus match",
-     "Strength contest",
-     "Leg strength",
-     "Challenge"
+     "thigh wrestling",
+     "Hamin’s strength"
     ],
     "queries": [
-     "Hamin Bonus match Strength contest",
-     "Hamin Bonus match Leg strength"
+     "Hamin thigh wrestling",
+     "Hamin Hamin’s strength"
     ]
    },
    "tw": {
-    "summary": "河玟驚人的力量成為話題，哥哥們提議加開名為打敗柳河玟的額外對決，向他發起挑戰",
+    "summary": "河玟的大腿力氣太誇張，哥哥們輪番挑戰「打敗Hamin」，結果全都敗下陣來，直呼好悲慘",
     "keywords": [
-     "額外對決",
-     "力量競賽",
-     "腿部力量",
-     "挑戰"
+     "大腿角力",
+     "河玟怪力"
     ],
     "queries": [
-     "河玟 額外對決 力量競賽",
-     "河玟 額外對決 腿部力量"
+     "河玟 大腿角力",
+     "河玟 河玟怪力"
     ]
    }
   },
@@ -1215,44 +1247,38 @@
   },
   {
    "start": 3677,
-   "ko": "플레이브 다섯 멤버가 이 승부 때문에 고기를 뺏길 수도 있었다며 아쉬워한다",
+   "ko": "손바닥 씨름까지 콩팀이 완승하자 한우를 그냥 뺏길 수 없는 깨팀이 한 게임 더 하자고 매달린다",
    "ja": {
-    "summary": "PLAVEの5人が相撲ゲームを振り返り、この勝負だけで賞品の肉を失っていたら悔しかっただろうと話す",
+    "summary": "手のひら相撲までコンチームが完勝すると、韓牛をただで奪われたくないケチームがもう1ゲームとすがる",
     "keywords": [
-     "相撲ゲーム",
-     "韓牛の賞品",
-     "追加ゲーム",
-     "秋夕"
+     "手のひら相撲",
+     "韓牛"
     ],
     "queries": [
-     "イェジュン 相撲ゲーム 韓牛の賞品",
-     "ノア 相撲ゲーム 追加ゲーム"
+     "イェジュン 手のひら相撲",
+     "イェジュン 韓牛"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members say it would have been disappointing to lose the beef prize over this one wrestling game",
+    "summary": "Team Bean sweeps even the palm-pushing match. Team Sesame, unwilling to lose the hanwoo, begs for one more game",
     "keywords": [
-     "Wrestling game",
-     "Korean beef prize",
-     "Extra game",
-     "Chuseok"
+     "palm pushing",
+     "hanwoo"
     ],
     "queries": [
-     "Yejun Wrestling game Korean beef prize",
-     "Noah Wrestling game Extra game"
+     "Yejun palm pushing",
+     "Yejun hanwoo"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員回顧相撲競賽，感嘆若只因這一場比賽就失去作為獎品的肉，會很可惜",
+    "summary": "豆子隊連推手掌比賽也大獲全勝，不甘心把韓牛拱手讓人的芝麻隊央求再比一場",
     "keywords": [
-     "相撲競賽",
-     "韓牛獎品",
-     "加賽",
-     "中秋"
+     "推手掌",
+     "韓牛"
     ],
     "queries": [
-     "藝俊 相撲競賽 韓牛獎品",
-     "諾亞 相撲競賽 加賽"
+     "藝俊 推手掌",
+     "藝俊 韓牛"
     ]
    }
   },
@@ -1344,44 +1370,38 @@
   },
   {
    "start": 4179,
-   "ko": "은호가 픽셀월드 점수가 0점이라니 말이 안 된다며 항의한다",
+   "ko": "음성 변조 노래방에서 변한 목소리로 Pixel World를 진지하게 완창한 은호가 0점을 받고 앞에 1이 있었던 거 아니냐고 항의한다",
    "ja": {
-    "summary": "ウノがPixel Worldを歌った結果が0点なのはあり得ないと抗議し、機械の不具合まで疑われる",
+    "summary": "声が変わるカラオケで「Pixel World」を真剣に歌いきったウノが0点をもらい、前に1があったのではと抗議する",
     "keywords": [
-     "Pixel World",
-     "0点",
-     "カラオケ採点",
-     "機械の不具合"
+     "変声カラオケ",
+     "0点"
     ],
     "queries": [
-     "ウノ Pixel World 0点",
-     "ウノ Pixel World カラオケ採点"
+     "ウノ 変声カラオケ",
+     "ウノ 0点"
     ]
    },
    "en": {
-    "summary": "Eunho protests that his zero score for Pixel World makes no sense, and the members suspect a scoring machine error",
+    "summary": "Eunho solemnly sings all of “Pixel World” at voice-changer karaoke and scores zero. Wasn’t there a 1 in front of it? he protests",
     "keywords": [
-     "Pixel World",
-     "Zero score",
-     "Karaoke scoring",
-     "Machine error"
+     "voice-changer karaoke",
+     "zero points"
     ],
     "queries": [
-     "Eunho Pixel World Zero score",
-     "Eunho Pixel World Karaoke scoring"
+     "Eunho voice-changer karaoke",
+     "Eunho zero points"
     ]
    },
    "tw": {
-    "summary": "銀虎演唱Pixel World後抗議得到零分實在不合理，成員甚至懷疑是計分機器出錯",
+    "summary": "銀虎在變聲KTV認真唱完〈Pixel World〉卻得0分，抗議說前面是不是漏了個1",
     "keywords": [
-     "Pixel World",
-     "零分",
-     "卡拉OK計分",
-     "機器出錯"
+     "變聲KTV",
+     "0分"
     ],
     "queries": [
-     "銀虎 Pixel World 零分",
-     "銀虎 Pixel World 卡拉OK計分"
+     "銀虎 變聲KTV",
+     "銀虎 0分"
     ]
    }
   },
@@ -1429,45 +1449,39 @@
    }
   },
   {
-   "start": 4456,
-   "ko": "밤비가 노래를 마치고 감사 인사를 전한다",
+   "start": 4450,
+   "ko": "승부를 떠나 윌리엄 대표가 전화로 한우를 모두에게 주겠다고 해 해피엔딩이 되고 노아는 뜬금없는 윌리엄 개그로 분위기를 얼린다",
    "ja": {
-    "summary": "バンビがランダムカラオケで歌い終え、韓牛を全員に贈るという知らせを聞いて感謝の言葉を伝える",
+    "summary": "勝負とは別にウィリアム代表が電話で全員に韓牛をくれることになりハッピーエンドを迎え、ノアが唐突なウィリアムネタで場を凍らせる",
     "keywords": [
-     "ランダムカラオケ",
-     "韓牛の賞品",
-     "歌唱終了",
-     "感謝"
+     "韓牛",
+     "ウィリアム代表"
     ],
     "queries": [
-     "バンビ ランダムカラオケ 韓牛の賞品",
-     "バンビ ランダムカラオケ 歌唱終了"
+     "イェジュン 韓牛",
+     "イェジュン ウィリアム代表"
     ]
    },
    "en": {
-    "summary": "Bamby expresses his thanks after finishing his random karaoke performance and hearing the news that everyone will receive Korean beef",
+    "summary": "Whoever won, CEO William phones in to say everyone gets hanwoo. A happy ending, till Noah chills the room with a William joke",
     "keywords": [
-     "Random karaoke",
-     "Korean beef prize",
-     "Song ending",
-     "Thanks"
+     "hanwoo",
+     "CEO William"
     ],
     "queries": [
-     "Bamby Random karaoke Korean beef prize",
-     "Bamby Random karaoke Song ending"
+     "Yejun hanwoo",
+     "Yejun CEO William"
     ]
    },
    "tw": {
-    "summary": "斑比唱完隨機卡拉OK的歌曲，聽到大家都能獲得韓牛獎品的消息後，向送禮的人道謝",
+    "summary": "William代表來電說不論輸贏都送大家韓牛，迎來圓滿結局，諾亞卻突然講了個William冷笑話讓場面結凍",
     "keywords": [
-     "隨機卡拉OK",
-     "韓牛獎品",
-     "演唱結束",
-     "道謝"
+     "韓牛",
+     "William代表"
     ],
     "queries": [
-     "斑比 隨機卡拉OK 韓牛獎品",
-     "斑比 隨機卡拉OK 演唱結束"
+     "藝俊 韓牛",
+     "藝俊 William代表"
     ]
    }
   },
@@ -1601,45 +1615,39 @@
    }
   },
   {
-   "start": 5186,
-   "ko": "플레이브 다섯 멤버가 소나기를 마치고 키를 덜 낮춘 것 같다고 한다",
+   "start": 5169,
+   "ko": "아이유의 소나기를 즉석에서 다 같이 부른 뒤 키를 낮췄는데도 너무 높아 눈알이 튀어나올 뻔했다고 서로 놀란다",
    "ja": {
-    "summary": "PLAVEの5人が夕立を歌い終え、思ったよりもキーを下げきれていなかったのではないかと話し合う",
+    "summary": "5人で「夕立ち」を即興で歌い終え、キーを下げたのに高すぎて目玉が飛び出しそうだったと互いに驚く",
     "keywords": [
-     "夕立",
-     "キー調整",
-     "音程",
+     "「夕立ち」",
      "高音"
     ],
     "queries": [
-     "イェジュン 夕立 キー調整",
-     "ノア 夕立 音程"
+     "イェジュン 「夕立ち」",
+     "イェジュン 高音"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members finish singing Sudden Shower and wonder if the song’s key was not lowered quite enough",
+    "summary": "They finish an impromptu group version of “Shower.” Even with the key lowered, it was so high their eyeballs nearly popped out",
     "keywords": [
-     "Sudden Shower",
-     "Key adjustment",
-     "Pitch",
-     "High notes"
+     "“Shower”",
+     "high notes"
     ],
     "queries": [
-     "Yejun Sudden Shower Key adjustment",
-     "Noah Sudden Shower Pitch"
+     "Yejun “Shower”",
+     "Yejun high notes"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員唱完《陣雨》後，懷疑剛剛調整歌曲音調時好像降得不夠低",
+    "summary": "五人即興合唱完〈驟雨〉，說key已經降了還是太高，眼珠差點蹦出來",
     "keywords": [
-     "陣雨",
-     "降調",
-     "音準",
+     "〈驟雨〉",
      "高音"
     ],
     "queries": [
-     "藝俊 陣雨 降調",
-     "諾亞 陣雨 音準"
+     "藝俊 〈驟雨〉",
+     "藝俊 高音"
     ]
    }
   },
@@ -1774,130 +1782,112 @@
   },
   {
    "start": 5708,
-   "ko": "플레이브 다섯 멤버가 대기실 핸드워시가 이솝 제품이라고 밝힌다",
+   "ko": "회사 대기실 핸드워시 이야기를 하다가 노아가 집에 핸드로션이 없다는 하민의 말에 사 줬는데 핸드워시보다 세 배나 비싸서 아까웠다고 털어놓는다",
    "ja": {
-    "summary": "PLAVEの5人が控室のハンドウォッシュはイソップの商品だということを知り、自然な香りにも言及する",
+    "summary": "控室のハンドソープの話から、ノアがハンドローションがないと言うハミンに買ってあげたが、ソープの3倍も高くてもったいなかったと打ち明ける",
     "keywords": [
-     "イソップ",
-     "ハンドウォッシュ",
-     "控室",
-     "自然な香り"
+     "ハンドローション",
+     "プレゼント"
     ],
     "queries": [
-     "イェジュン イソップ ハンドウォッシュ",
-     "ノア イソップ 控室"
+     "ノア ハンドローション",
+     "ノア プレゼント"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members discover that the hand wash in their waiting room is from Aesop and mention its natural scent",
+    "summary": "Talk of the waiting room’s fancy hand wash leads Noah to confess. He bought Hamin hand lotion, and at triple the price of the wash, it hurt",
     "keywords": [
-     "Aesop",
-     "Hand wash",
-     "Waiting room",
-     "Natural scent"
+     "hand lotion",
+     "gift"
     ],
     "queries": [
-     "Yejun Aesop Hand wash",
-     "Noah Aesop Waiting room"
+     "Noah hand lotion",
+     "Noah gift"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員得知休息室的洗手乳是Aesop的產品，也談到它帶有自然的香氣",
+    "summary": "聊到休息室的洗手乳，諾亞坦白說河玟一直喊家裡沒護手霜，他買來送，結果比洗手乳貴三倍，好心疼",
     "keywords": [
-     "Aesop",
-     "洗手乳",
-     "休息室",
-     "自然香氣"
+     "護手霜",
+     "禮物"
     ],
     "queries": [
-     "藝俊 Aesop 洗手乳",
-     "諾亞 Aesop 休息室"
+     "諾亞 護手霜",
+     "諾亞 禮物"
     ]
    }
   },
   {
    "start": 5920,
-   "ko": "노아가 작업실 근처 아이스크림 가게에서 있었던 일의 주인공이 된다",
+   "ko": "아이스크림 가게에서 쿠키앤크림 맛 찹쌀 아이스크림을 발견한 노아가 이건 대박이고 없어서 못 먹는 거라고 하민에게 권하기 시작한 일화다",
    "ja": {
-    "summary": "ノアの作業室近くのアイス店で、クッキー＆クリーム味のもちアイスを見つけた時の出来事が話題になる",
+    "summary": "アイス店でクッキー＆クリーム味の大福アイスを見つけたノアが、すごい、なかなか手に入らないとハミンに勧め始めた話",
     "keywords": [
-     "作業室",
-     "アイス店",
-     "もちアイス",
-     "クッキー＆クリーム"
+     "大福アイス",
+     "ノスライティング"
     ],
     "queries": [
-     "ノア 作業室 アイス店",
-     "ノア 作業室 もちアイス"
+     "ノア 大福アイス",
+     "ノア ノスライティング"
     ]
    },
    "en": {
-    "summary": "Noah becomes the subject of a story about finding cookies and cream mochi ice cream at a shop near his studio",
+    "summary": "At an ice cream shop Noah found a cookies-and-cream mochi ice cream, and began pressing it on Hamin as an unmissable rarity",
     "keywords": [
-     "Studio",
-     "Ice cream shop",
-     "Mochi ice cream",
-     "Cookies and cream"
+     "mochi ice cream",
+     "Noslighting"
     ],
     "queries": [
-     "Noah Studio Ice cream shop",
-     "Noah Studio Mochi ice cream"
+     "Noah mochi ice cream",
+     "Noah Noslighting"
     ]
    },
    "tw": {
-    "summary": "諾亞在工作室附近的冰淇淋店發現餅乾奶油口味麻糬冰淇淋時發生的趣事，成了成員們的話題",
+    "summary": "諾亞在冰淇淋店發現餅乾奶油口味的麻糬冰，開始大力向河玟推銷，說這是稀有逸品",
     "keywords": [
-     "工作室",
-     "冰淇淋店",
-     "麻糬冰淇淋",
-     "餅乾奶油"
+     "麻糬冰",
+     "Noslighting"
     ],
     "queries": [
-     "諾亞 工作室 冰淇淋店",
-     "諾亞 工作室 麻糬冰淇淋"
+     "諾亞 麻糬冰",
+     "諾亞 Noslighting"
     ]
    }
   },
   {
    "start": 5980,
-   "ko": "노아가 안 먹겠다는 동생에게 한 입만 먹어 보라고 계속 권한다",
+   "ko": "하민이 끝까지 안 먹겠다고 하자 노아가 작업실 계단을 오르는 내내 이 좋은 걸 왜 안 먹냐며 눈썹까지 올리고 툴툴댔다고 한다",
    "ja": {
-    "summary": "ノアが珍しいアイスの味を弟メンバーにも知ってほしくて、いらないと言われても一口だけと繰り返し勧める",
+    "summary": "ハミンが最後まで食べないと言うと、ノアが作業室の階段を上る間ずっと、なぜこんないいものを食べないのかと眉を上げてぶつぶつ言っていたと話す",
     "keywords": [
-     "一口だけ",
-     "もちアイス",
-     "珍しい味",
-     "食べる勧め"
+     "大福アイス",
+     "ぶつぶつ"
     ],
     "queries": [
-     "ノア 一口だけ もちアイス",
-     "ノア 一口だけ 珍しい味"
+     "ハミン 大福アイス",
+     "ハミン ぶつぶつ"
     ]
    },
    "en": {
-    "summary": "Noah repeatedly urges a younger member to try just one bite of the rare ice cream flavor despite the younger member declining",
+    "summary": "Hamin wouldn’t budge, so all the way up the studio stairs Noah grumbled, eyebrows raised, about how anyone could refuse something this good",
     "keywords": [
-     "Just one bite",
-     "Mochi ice cream",
-     "Rare flavor",
-     "Food offer"
+     "mochi ice cream",
+     "grumbling"
     ],
     "queries": [
-     "Noah Just one bite Mochi ice cream",
-     "Noah Just one bite Rare flavor"
+     "Hamin mochi ice cream",
+     "Hamin grumbling"
     ]
    },
    "tw": {
-    "summary": "諾亞想讓弟弟成員品嚐稀有口味的冰淇淋，即使對方拒絕，仍不斷勸他只吃一口就好",
+    "summary": "河玟堅持不吃，諾亞一路爬工作室樓梯都挑著眉碎念，這麼好吃的東西為什麼不吃",
     "keywords": [
-     "只吃一口",
-     "麻糬冰淇淋",
-     "稀有口味",
-     "勸吃"
+     "麻糬冰",
+     "碎念"
     ],
     "queries": [
-     "諾亞 只吃一口 麻糬冰淇淋",
-     "諾亞 只吃一口 稀有口味"
+     "河玟 麻糬冰",
+     "河玟 碎念"
     ]
    }
   },
@@ -1946,44 +1936,38 @@
   },
   {
    "start": 6284,
-   "ko": "은호가 엄마는 외계인을 고른다",
+   "ko": "좋아하는 아이스크림으로 엄마는 외계인을 고른 은호가 너무 흔하다는 말에 메뉴 이름을 엄마는 늑대로 바꾸겠다고 한다",
    "ja": {
-    "summary": "ウノがサーティワンの推しアイスにママは宇宙人を選び、ママはオオカミという名前に変えようと冗談を言う",
+    "summary": "好きなアイスに「ママは宇宙人」を選んだウノが、ありきたりだと言われ、メニュー名を「ママは狼」に変えると言う",
     "keywords": [
-     "ママは宇宙人",
-     "ママはオオカミ",
-     "サーティワン",
-     "アイス"
+     "アイス",
+     "「ママは狼」"
     ],
     "queries": [
-     "ウノ ママは宇宙人 ママはオオカミ",
-     "ウノ ママは宇宙人 サーティワン"
+     "ウノ アイス",
+     "ウノ 「ママは狼」"
     ]
    },
    "en": {
-    "summary": "Eunho chooses Mom Is an Alien as his favorite Baskin-Robbins flavor, joking that the menu name should become Mom Is a Wolf",
+    "summary": "Eunho’s favorite flavor is “My Mom Is an Alien.” Too common, they say, so he renames it “My Mom Is a Wolf”",
     "keywords": [
-     "Mom Is an Alien",
-     "Mom Is a Wolf",
-     "Baskin-Robbins",
-     "Ice cream"
+     "ice cream",
+     "My Mom Is a Wolf"
     ],
     "queries": [
-     "Eunho Mom Is an Alien Mom Is a Wolf",
-     "Eunho Mom Is an Alien Baskin-Robbins"
+     "Eunho ice cream",
+     "Eunho My Mom Is a Wolf"
     ]
    },
    "tw": {
-    "summary": "銀虎選擇31冰淇淋的媽媽是外星人當作最愛口味，還開玩笑想把名稱改成媽媽是狼",
+    "summary": "銀虎選了「媽媽是外星人」口味，被說太普通，他便說要把名字改成「媽媽是狼」",
     "keywords": [
-     "媽媽是外星人",
-     "媽媽是狼",
-     "31冰淇淋",
-     "冰淇淋"
+     "冰淇淋",
+     "媽媽是狼"
     ],
     "queries": [
-     "銀虎 媽媽是外星人 媽媽是狼",
-     "銀虎 媽媽是外星人 31冰淇淋"
+     "銀虎 冰淇淋",
+     "銀虎 媽媽是狼"
     ]
    }
   },
@@ -2027,6 +2011,43 @@
     "queries": [
      "藝俊 媽媽是外星人 Blast飲品",
      "諾亞 媽媽是外星人 餅乾"
+    ]
+   }
+  },
+  {
+   "start": 6494,
+   "ko": "레드카펫에서 한 거짓 스포를 해명해 달라는 요청에 노아가 스포할 게 없는데 하민이 대형 스포를 하라고 해서 전략적으로 지어냈다고 사과한다",
+   "ja": {
+    "summary": "レッドカーペットでのうそネタバレの釈明を求められ、ノアが、ネタバレすることがないのにハミンに大きなネタバレをと言われ戦略的にでっち上げたと謝る",
+    "keywords": [
+     "うそネタバレ",
+     "レッドカーペット"
+    ],
+    "queries": [
+     "ノア うそネタバレ",
+     "ノア レッドカーペット"
+    ]
+   },
+   "en": {
+    "summary": "Asked to explain his fake spoiler on the red carpet, Noah apologizes. Hamin demanded a big one, he had nothing, so he strategically made it up",
+    "keywords": [
+     "fake spoiler",
+     "red carpet"
+    ],
+    "queries": [
+     "Noah fake spoiler",
+     "Noah red carpet"
+    ]
+   },
+   "tw": {
+    "summary": "被要求解釋紅毯上的假劇透，諾亞道歉說沒東西可以劇透，河玟卻要他爆大料，只好策略性瞎掰",
+    "keywords": [
+     "假劇透",
+     "紅毯"
+    ],
+    "queries": [
+     "諾亞 假劇透",
+     "諾亞 紅毯"
     ]
    }
   },
@@ -2119,88 +2140,113 @@
    }
   },
   {
-   "start": 6884,
-   "ko": "플레이브 다섯 멤버가 버블을 말하려다 첫 글자부터 나오지 않았다고 한다",
+   "start": 6868,
+   "ko": "버블을 말하려던 노아의 입에서 버버버만 나오자 STAYC 노래인 줄 알았다고 놀림받고 다 같이 버블 버블을 외친다",
    "ja": {
-    "summary": "PLAVEの5人がBubbleと言おうとしたのに最初の音でつまずいたと話し、何度も発音を試す",
+    "summary": "bubbleと言おうとしたノアの口から「ババババ」しか出ず、STAYCの曲かと思ったとからかわれ、みんなで「バブルバブル」と叫ぶ",
     "keywords": [
-     "Bubble",
-     "発音",
-     "最初の音",
-     "言い間違い"
+     "bubble",
+     "言葉に詰まる"
     ],
     "queries": [
-     "イェジュン Bubble 発音",
-     "ノア Bubble 最初の音"
+     "ノア bubble",
+     "ノア 言葉に詰まる"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members discuss getting stuck on the first syllable while trying to say Bubble, then repeat its pronunciation",
+    "summary": "Noah tries to say “bubble” and gets stuck on “bu-bu-bu.” We thought it was the STAYC song, they tease, and all chant along",
     "keywords": [
-     "Bubble",
-     "Pronunciation",
-     "First syllable",
-     "Verbal slip"
+     "bubble",
+     "tongue-tied"
     ],
     "queries": [
-     "Yejun Bubble Pronunciation",
-     "Noah Bubble First syllable"
+     "Noah bubble",
+     "Noah tongue-tied"
     ]
    },
    "tw": {
-    "summary": "PLAVE五位成員提到本來想說Bubble，卻連第一個音節都沒能說出來，之後反覆練習發音",
+    "summary": "諾亞想說bubble卻卡在「bu bu bu」，被笑以為在唱STAYC的歌，大家一起喊起bubble bubble",
     "keywords": [
-     "Bubble",
-     "發音",
-     "第一音節",
-     "口誤"
+     "bubble",
+     "舌頭打結"
     ],
     "queries": [
-     "藝俊 Bubble 發音",
-     "諾亞 Bubble 第一音節"
+     "諾亞 bubble",
+     "諾亞 舌頭打結"
+    ]
+   }
+  },
+  {
+   "start": 6989,
+   "ko": "버블 닉네임을 도사님으로 바꾼 은호가 운세를 봐 준다며 밤비에게 오늘은 사소한 일에 휘말리기 쉬운 하루라고 점을 친다",
+   "ja": {
+    "summary": "bubbleの名前を「道士様」に変えたウノが運勢を見ると言い、バンビに今日は些細なことに巻き込まれやすい日だと占う",
+    "keywords": [
+     "bubbleの名前",
+     "占い"
+    ],
+    "queries": [
+     "ウノ bubbleの名前",
+     "ウノ 占い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho, “Master Do” on bubble, now tells fortunes. Today Bamby is prone to getting caught up in trivial matters, he foresees",
+    "keywords": [
+     "bubble nickname",
+     "fortune-telling"
+    ],
+    "queries": [
+     "Eunho bubble nickname",
+     "Eunho fortune-telling"
+    ]
+   },
+   "tw": {
+    "summary": "把bubble暱稱改成「道師」的銀虎自稱會算命，為斑比算出今天容易捲入小事端",
+    "keywords": [
+     "bubble暱稱",
+     "算命"
+    ],
+    "queries": [
+     "銀虎 bubble暱稱",
+     "銀虎 算命"
     ]
    }
   },
   {
    "start": 7079,
-   "ko": "하민이 아시안게임 선발 선수처럼 소개된다",
+   "ko": "아시안게임 축구를 보다 버블 이름을 유하민 선수로 바꾸고 선발 출격을 알린 하민이 경기가 끝나자마자 은퇴했다고 한다",
    "ja": {
-    "summary": "ハミンはアジア大会のサッカーを見て選手気分になり、アジア大会の先発選手のような紹介をされる",
+    "summary": "アジア大会のサッカーを見てbubbleの名前を「ユ・ハミン選手」に変え先発出場を宣言したハミンが、試合終了と同時に引退したと話す",
     "keywords": [
-     "アジア大会",
-     "サッカー",
-     "先発出場",
-     "選手紹介"
+     "bubbleの名前",
+     "サッカー"
     ],
     "queries": [
-     "ハミン アジア大会 サッカー",
-     "ハミン アジア大会 先発出場"
+     "ハミン bubbleの名前",
+     "ハミン サッカー"
     ]
    },
    "en": {
-    "summary": "Hamin gets into a football player’s mindset after watching the Asian Games and is introduced as if he were a starting player",
+    "summary": "Watching Asian Games soccer, Hamin renamed himself “Player Yu Hamin” on bubble and announced he was starting. He retired at the final whistle",
     "keywords": [
-     "Asian Games",
-     "Football",
-     "Starting player",
-     "Player introduction"
+     "bubble nickname",
+     "soccer"
     ],
     "queries": [
-     "Hamin Asian Games Football",
-     "Hamin Asian Games Starting player"
+     "Hamin bubble nickname",
+     "Hamin soccer"
     ]
    },
    "tw": {
-    "summary": "河玟看完亞運足球賽後很想踢足球，被成員以亞運先發選手的方式介紹，假裝準備出賽",
+    "summary": "河玟看亞運足球時，把bubble名字改成「柳河玟選手」並宣布先發出賽，比賽一結束就宣布退役",
     "keywords": [
-     "亞運",
-     "足球",
-     "先發出賽",
-     "選手介紹"
+     "bubble暱稱",
+     "足球"
     ],
     "queries": [
-     "河玟 亞運 足球",
-     "河玟 亞運 先發出賽"
+     "河玟 bubble暱稱",
+     "河玟 足球"
     ]
    }
   },

@@ -77,84 +77,121 @@
    }
   },
   {
-   "start": 365,
-   "ko": "예준·밤비·하민이 지하 주차장에서 춤춘 영상을 언급한다",
+   "start": 346,
+   "ko": "에이티즈의 오랜 팬이라는 예준이 연습생 시절 지하 주차장에서 춤추던 영상까지 알지만 어제 만나서는 긴장해 아무 말도 못 했다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、地下駐車場で踊った動画に触れる",
+    "summary": "ATEEZの長年のファンだというイェジュンが、練習生時代に地下駐車場で踊った動画まで知っているのに、昨日会った時は緊張して何も言えなかったと話す",
     "keywords": [
-     "地下駐車場",
-     "踊った動画"
+     "ATEEZ",
+     "成功したオタク"
     ],
     "queries": [
-     "イェジュン 地下駐車場 踊った動画",
-     "イェジュン 地下駐車場"
+     "イェジュン ATEEZ",
+     "イェジュン 成功したオタク"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin mention the dance video filmed in an underground parking lot",
+    "summary": "A longtime ATEEZ fan who knows their trainee-era parking garage dance video, Yejun finally met them yesterday and was too nervous to say a word",
     "keywords": [
-     "dance video",
-     "underground parking lot"
+     "ATEEZ",
+     "lucky fan"
     ],
     "queries": [
-     "Yejun dance video underground parking lot",
-     "Yejun dance video"
+     "Yejun ATEEZ",
+     "Yejun lucky fan"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟提到在地下停車場跳舞的影片",
+    "summary": "藝俊是ATEEZ的老粉絲，連他們練習生時期在地下停車場跳舞的影片都看過，昨天見到本人卻緊張得什麼都沒說",
     "keywords": [
-     "地下停車場",
-     "跳舞的影片"
+     "ATEEZ",
+     "成功粉絲"
     ],
     "queries": [
-     "藝俊 地下停車場 跳舞的影片",
-     "藝俊 地下停車場"
+     "藝俊 ATEEZ",
+     "藝俊 成功粉絲"
     ]
    }
   },
   {
    "start": 556,
-   "ko": "예준·밤비·하민이 애교를 하면 빼 주겠다는 조건을 확인한다",
+   "ko": "지난 벌칙인 나는 겁쟁이입니다 글씨를 이제 빼 달라고 조르는 예준에게 애교를 하면 빼 주겠다는 조건이 붙는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、愛嬌を見せたら免除する条件を確認",
+    "summary": "前回の罰ゲーム「私は臆病者です」の文字をもう外してほしいと頼むイェジュンに、愛嬌をすれば外すという条件がつく",
     "keywords": [
-     "愛嬌",
-     "免除"
+     "臆病者",
+     "愛嬌"
     ],
     "queries": [
-     "イェジュン 愛嬌 免除",
+     "イェジュン 臆病者",
      "イェジュン 愛嬌"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin confirm the condition of exemption for doing aegyo",
+    "summary": "Yejun begs to have last time’s “I am a coward” caption removed, and is told it will go if he acts cute",
     "keywords": [
-     "exemption",
-     "aegyo"
+     "coward",
+     "acting cute"
     ],
     "queries": [
-     "Yejun exemption aegyo",
-     "Yejun exemption"
+     "Yejun coward",
+     "Yejun acting cute"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟確認做撒嬌動作就能免除的條件",
+    "summary": "藝俊拜託拿掉上次懲罰「我是膽小鬼」的字，對方開出撒嬌就拿掉的條件",
     "keywords": [
-     "撒嬌動作",
-     "免除"
+     "膽小鬼",
+     "撒嬌"
     ],
     "queries": [
-     "藝俊 撒嬌動作 免除",
-     "藝俊 撒嬌動作"
+     "藝俊 膽小鬼",
+     "藝俊 撒嬌"
+    ]
+   }
+  },
+  {
+   "start": 616,
+   "ko": "어제 라디오에서 한 돌고래 성대모사는 사실 방송 1시간 전에 하민에게 급하게 배운 거라고 예준이 비하인드를 밝힌다",
+   "ja": {
+    "summary": "昨日のラジオで披露したものまねは、実は本番1時間前にハミンから急きょ習ったものだとイェジュンが裏話を明かす",
+    "keywords": [
+     "ものまね",
+     "裏話"
+    ],
+    "queries": [
+     "イェジュン ものまね",
+     "イェジュン 裏話"
+    ]
+   },
+   "en": {
+    "summary": "Yejun reveals the impression he did on yesterday’s radio show was hastily learned from Hamin an hour before air",
+    "keywords": [
+     "impression",
+     "behind the scenes"
+    ],
+    "queries": [
+     "Yejun impression",
+     "Yejun behind the scenes"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊透露昨天廣播上的模仿，其實是節目前一小時才向河玟緊急學來的",
+    "keywords": [
+     "模仿",
+     "幕後故事"
+    ],
+    "queries": [
+     "藝俊 模仿",
+     "藝俊 幕後故事"
     ]
    }
   },
   {
    "start": 742,
-   "ko": "예준·밤비·하민이 방송 시간이 플리에게 힐링이 됐으면 한다고 전한다",
+   "ko": "밤비가 일하고 퇴근한 플리에게 방송 보는 한두 시간이 힐링이 됐으면 좋겠다고 하자 하민은 밤비가 밥 먹으면서 모니터하다 재밌다고 한 걸 전한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、ファンにとって配信時間が癒やしになればいいと伝える",
+    "summary": "バンビが、仕事帰りのPLLIに配信を見る1〜2時間が癒やしになってほしいと言い、ハミンはバンビが食事しながらモニターして面白がっていたと明かす",
     "keywords": [
      "癒やし",
      "なればいい"
@@ -165,7 +202,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin hope the stream can be a comforting time of healing for PLLI",
+    "summary": "Bamby hopes the stream is healing for PLLI after work, and Hamin adds that Bamby himself enjoyed watching one over dinner",
     "keywords": [
      "comforting time",
      "healing"
@@ -176,7 +213,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟希望直播時間能成為PLLI的療癒時光",
+    "summary": "斑比希望下班的PLLI看直播的一兩小時能得到療癒，河玟透露斑比自己也邊吃飯邊看得很開心",
     "keywords": [
      "療癒時光",
      "放鬆時刻"
@@ -189,9 +226,9 @@
   },
   {
    "start": 904,
-   "ko": "예준·밤비·하민이 에이티즈의 BOUNCY 안무가 멋있었다고 한다",
+   "ko": "예준이 에이티즈의 바운시 안무를 칭찬하자 밤비가 오늘따라 하민에게 너 정말 잘한다고 하는데 말투가 차가워 칭찬 같지 않다는 말을 듣는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、ATEEZのBOUNCYの振付がかっこよかったと言う",
+    "summary": "イェジュンがATEEZの「BOUNCY」の振付を褒め、バンビはハミンに本当に上手だと言うが、口調が冷たくて褒め言葉に聞こえないと返される",
     "keywords": [
      "ATEEZ",
      "BOUNCY"
@@ -202,7 +239,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin praise the choreography of ATEEZ’s BOUNCY",
+    "summary": "Yejun raves about ATEEZ’s “BOUNCY” choreography, and Bamby praises Hamin in such a cold tone that it doesn’t feel like a compliment",
     "keywords": [
      "ATEEZ",
      "BOUNCY"
@@ -213,7 +250,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟稱讚ATEEZ的BOUNCY編舞很帥",
+    "summary": "藝俊大讚ATEEZ〈BOUNCY〉的編舞，斑比稱讚河玟很厲害，語氣卻冷到不像稱讚",
     "keywords": [
      "ATEEZ",
      "BOUNCY"
@@ -267,127 +304,224 @@
    }
   },
   {
-   "start": 1268,
-   "ko": "예준·밤비·하민이 깻잎에 밥을 싸서 자기 입으로 가져가는 방법을 제시한다",
+   "start": 1138,
+   "ko": "지하철 이야기 중 하민이 티머니 잔액을 쓰려다 겹쳐 둔 후불 교통카드가 찍혀 버려 가슴 아팠다고 하소연한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、エゴマの葉にご飯を包んで自分で食べる方法を提案",
+    "summary": "地下鉄の話から、ハミンが交通カードの残高を使おうとしたら重ねていた後払いカードで決済されて胸が痛かったと訴える",
     "keywords": [
-     "エゴマの葉",
-     "自分で食べる",
-     "エゴマ論争"
+     "交通カード",
+     "地下鉄"
     ],
     "queries": [
-     "イェジュン エゴマの葉 自分で食べる",
-     "イェジュン エゴマの葉 エゴマ論争"
+     "ハミン 交通カード",
+     "ハミン 地下鉄"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin suggest wrapping rice in perilla leaves and feeding oneself",
+    "summary": "Hamin laments trying to use up his prepaid transit card, only for the credit card stacked with it to get charged instead",
     "keywords": [
-     "perilla leaves",
-     "feeding oneself",
-     "perilla leaf debate"
+     "transit card",
+     "subway"
     ],
     "queries": [
-     "Yejun perilla leaves feeding oneself",
-     "Yejun perilla leaves perilla leaf debate"
+     "Hamin transit card",
+     "Hamin subway"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟提出用芝麻葉包飯自己吃的方法",
+    "summary": "聊到地鐵，河玟訴苦說本想用完儲值卡餘額，卻刷到疊在一起的後付交通卡，心很痛",
     "keywords": [
-     "芝麻葉",
-     "自己吃",
-     "芝麻葉爭論"
+     "交通卡",
+     "地鐵"
     ],
     "queries": [
-     "藝俊 芝麻葉 自己吃",
-     "藝俊 芝麻葉爭論 自己吃"
+     "河玟 交通卡",
+     "河玟 地鐵"
     ]
    }
   },
   {
-   "start": 1364,
-   "ko": "예준·밤비·하민이 깻잎을 아예 한 통 다 먹겠다고 한다",
+   "start": 1216,
+   "ko": "다른 팬의 깻잎도 떼어 주겠다는 하민의 답에 예준과 밤비가 그럼 그 깻잎을 뺏어 밥에 싸서 먹어 버리겠다고 발끈한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、エゴマの葉を1パック全部食べると言う",
+    "summary": "ほかのファンのエゴマの葉も取ってあげると言うハミンに、イェジュンとバンビがその葉を奪ってご飯を包んで食べてしまうと反発する",
     "keywords": [
-     "エゴマの葉",
-     "1パック全部",
-     "エゴマ論争"
+     "エゴマの葉論争",
+     "やきもち"
     ],
     "queries": [
-     "イェジュン エゴマの葉 1パック全部",
-     "イェジュン エゴマの葉 エゴマ論争"
+     "ハミン エゴマの葉論争",
+     "ハミン やきもち"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin say they will eat an entire container of perilla leaves",
+    "summary": "In the perilla leaf debate, Hamin would help another fan peel off a leaf, so Yejun and Bamby vow to snatch it, wrap their rice, and eat it",
     "keywords": [
-     "entire container",
-     "perilla leaves",
-     "perilla leaf debate"
+     "perilla leaf debate",
+     "jealousy"
     ],
     "queries": [
-     "Yejun entire container perilla leaves",
-     "Yejun entire container perilla leaf debate"
+     "Hamin perilla leaf debate",
+     "Hamin jealousy"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟說要整盒芝麻葉都吃掉",
+    "summary": "芝麻葉爭論中，河玟說也會幫別的粉絲夾開，藝俊和斑比氣得說要搶走那片葉子包飯吃掉",
     "keywords": [
-     "整盒",
-     "芝麻葉",
-     "芝麻葉爭論"
+     "芝麻葉爭論",
+     "吃醋"
     ],
     "queries": [
-     "藝俊 整盒 芝麻葉",
-     "藝俊 整盒 芝麻葉爭論"
+     "河玟 芝麻葉爭論",
+     "河玟 吃醋"
+    ]
+   }
+  },
+  {
+   "start": 1332,
+   "ko": "플리가 다른 아이돌의 깻잎을 떼어 주는 상황을 묻자 밤비는 애초에 안 만든다고 하고 예준은 자기가 깻잎을 한 통 다 먹겠다고 한다",
+   "ja": {
+    "summary": "PLLIがほかのアイドルのエゴマの葉を取ってあげていたらと聞かれ、バンビはそんな状況を作らないと言い、イェジュンは自分が全部食べると言う",
+    "keywords": [
+     "エゴマの葉論争",
+     "やきもち"
+    ],
+    "queries": [
+     "バンビ エゴマの葉論争",
+     "バンビ やきもち"
+    ]
+   },
+   "en": {
+    "summary": "What if PLLI helped another idol with a perilla leaf? Bamby would never let it happen, and Yejun would eat the whole container himself",
+    "keywords": [
+     "perilla leaf debate",
+     "jealousy"
+    ],
+    "queries": [
+     "Bamby perilla leaf debate",
+     "Bamby jealousy"
+    ]
+   },
+   "tw": {
+    "summary": "被問PLLI幫別的偶像夾芝麻葉怎麼辦，斑比說根本不會讓這種事發生，藝俊說他要把整盒吃光",
+    "keywords": [
+     "芝麻葉爭論",
+     "吃醋"
+    ],
+    "queries": [
+     "斑比 芝麻葉爭論",
+     "斑比 吃醋"
     ]
    }
   },
   {
    "start": 1392,
-   "ko": "은호가 특유의 몸짓 때문에 제스처를 따라 해 볼 멤버로 꼽힌다",
+   "ko": "밤비가 은호의 몸짓을 따라 하자 똑같다는 반응이 나오고 방송을 보던 은호가 발끈한 댓글을 남긴다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、独特な身振りからウノがジェスチャーのまね候補になる",
+    "summary": "バンビがウノの仕草をまねるとそっくりだと言われ、配信を見ていたウノがむっとしたコメントを残す",
     "keywords": [
-     "ジェスチャー",
-     "まね",
-     "身振りのまね",
-     "独特な身振り",
-     "体の動き"
+     "ウノ",
+     "ものまね"
     ],
     "queries": [
-     "イェジュン ジェスチャー まね",
-     "イェジュン ジェスチャー 身振りのまね"
+     "バンビ ウノ",
+     "バンビ ものまね"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin pick Eunho for a gesture imitation because of his distinctive movements",
+    "summary": "Bamby mimics Eunho’s mannerisms to perfection, and Eunho, watching the stream, fires back in the comments",
     "keywords": [
-     "gesture imitation",
-     "distinctive movements",
-     "signature gestures",
-     "body language"
+     "Eunho",
+     "impression"
     ],
     "queries": [
-     "Yejun gesture imitation distinctive movements",
-     "Yejun gesture imitation signature gestures"
+     "Bamby Eunho",
+     "Bamby impression"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟因銀虎有獨特肢體動作，選他為模仿手勢的人選",
+    "summary": "斑比模仿銀虎的肢體動作被說一模一樣，正在看直播的銀虎留言抗議",
     "keywords": [
-     "獨特肢體動作",
-     "模仿手勢",
-     "模仿肢體動作",
-     "獨特手勢",
-     "肢體語言"
+     "銀虎",
+     "模仿"
     ],
     "queries": [
-     "藝俊 獨特肢體動作 模仿手勢",
-     "藝俊 獨特肢體動作 模仿肢體動作"
+     "斑比 銀虎",
+     "斑比 模仿"
+    ]
+   }
+  },
+  {
+   "start": 1502,
+   "ko": "노아의 스포를 두고 7월은 아니라고 해명하던 예준이 결국 준비하는 게 있다는 걸 또 말해 버렸다는 지적을 받는다",
+   "ja": {
+    "summary": "ノアのネタバレについて7月ではないと釈明していたイェジュンが、準備中のものがあるとまた言ってしまったと突っ込まれる",
+    "keywords": [
+     "ネタバレ",
+     "7月"
+    ],
+    "queries": [
+     "イェジュン ネタバレ",
+     "イェジュン 7月"
+    ]
+   },
+   "en": {
+    "summary": "Clearing up Noah’s spoiler, Yejun insists it isn’t happening in July, which only confirms that something is coming",
+    "keywords": [
+     "spoiler",
+     "July"
+    ],
+    "queries": [
+     "Yejun spoiler",
+     "Yejun July"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊解釋諾亞的劇透不是七月，結果等於又承認有東西在準備",
+    "keywords": [
+     "劇透",
+     "七月"
+    ],
+    "queries": [
+     "藝俊 劇透",
+     "藝俊 七月"
+    ]
+   }
+  },
+  {
+   "start": 1598,
+   "ko": "납량특집을 제대로 발음하지 못한 셋이 글자 조합이 잘못됐다며 될 때까지 따라 해 보다 남냥으로 부르기로 한다",
+   "ja": {
+    "summary": "「ナムニャン（納涼）特集」をうまく発音できない3人が、文字の組み合わせがおかしいと言いながら何度も挑戦し、結局あきらめる",
+    "keywords": [
+     "納涼特集",
+     "発音"
+    ],
+    "queries": [
+     "バンビ 納涼特集",
+     "バンビ 発音"
+    ]
+   },
+   "en": {
+    "summary": "None of them can pronounce the Korean word for “summer chiller special,” so they blame the letters, try over and over, and give up",
+    "keywords": [
+     "summer horror special",
+     "pronunciation"
+    ],
+    "queries": [
+     "Bamby summer horror special",
+     "Bamby pronunciation"
+    ]
+   },
+   "tw": {
+    "summary": "三人怎麼都唸不好「納涼特輯」的韓文，怪字母組合有問題，練了半天乾脆放棄",
+    "keywords": [
+     "納涼特輯",
+     "發音"
+    ],
+    "queries": [
+     "斑比 納涼特輯",
+     "斑比 發音"
     ]
    }
   },
@@ -433,113 +567,112 @@
   },
   {
    "start": 1880,
-   "ko": "예준·밤비·하민이 오토바이로 집과 학교를 오갔다는 사연을 읽는다",
+   "ko": "하민이 태국 플리가 보낸, 밤늦게 오토바이로 화장터와 공동묘지를 지나 집에 가던 무서운 사연을 읽는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、バイクで自宅と学校を往復した投稿を読む",
+    "summary": "ハミンが、夜遅くバイクで火葬場や墓地のそばを通って帰ったタイのPLLIの怖い投稿を読む",
     "keywords": [
-     "バイク",
-     "自宅と学校"
+     "タイ",
+     "バイク"
     ],
     "queries": [
-     "イェジュン バイク 自宅と学校",
-     "イェジュン バイク"
+     "ハミン タイ",
+     "ハミン バイク"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin read a story about commuting between home and school by motorcycle",
+    "summary": "Hamin reads a scary story from a PLLI in Thailand who rode a motorbike home late at night past a crematorium and a graveyard",
     "keywords": [
-     "home and school",
-     "motorcycle"
+     "Thailand",
+     "motorbike"
     ],
     "queries": [
-     "Yejun home and school motorcycle",
-     "Yejun home and school"
+     "Hamin Thailand",
+     "Hamin motorbike"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟唸出騎機車往返住家與學校的投稿",
+    "summary": "河玟朗讀泰國PLLI的恐怖投稿，深夜騎機車經過火葬場和墓地回家",
     "keywords": [
-     "機車",
-     "住家與學校"
+     "泰國",
+     "機車"
     ],
     "queries": [
-     "藝俊 機車 住家與學校",
-     "藝俊 機車"
+     "河玟 泰國",
+     "河玟 機車"
     ]
    }
   },
   {
    "start": 1994,
-   "ko": "예준·밤비·하민이 오토바이가 갑자기 무거워지는 순간을 읽는다",
+   "ko": "오토바이가 무거워지고 사이드미러에 긴 머리카락이 날리더니 귓가에 너 봤구나라는 속삭임이 들렸다는 대목을 하민이 실감 나게 읽는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、バイクが突然重くなる瞬間を読む",
+    "summary": "バイクが重くなり、サイドミラーに長い髪がなびき、耳元で「見たな」とささやかれたという場面をハミンが迫力たっぷりに読む",
     "keywords": [
-     "重くなる",
-     "怪談会",
-     "視聴者投稿"
+     "バイク",
+     "「見たな」"
     ],
     "queries": [
-     "イェジュン 重くなる 怪談会",
-     "イェジュン 重くなる 視聴者投稿"
+     "ハミン バイク",
+     "ハミン 「見たな」"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin read the moment the motorcycle suddenly became heavy",
+    "summary": "The bike grew heavy, long hair fluttered in the side mirror, and a voice whispered “So you saw me.” Hamin reads it with chilling realism",
     "keywords": [
-     "motorcycle",
-     "became heavy"
+     "motorbike",
+     "so you saw me"
     ],
     "queries": [
-     "Yejun motorcycle became heavy",
-     "Yejun motorcycle"
+     "Hamin motorbike",
+     "Hamin so you saw me"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟唸出機車突然變重的瞬間",
+    "summary": "機車變重，後照鏡裡飄著長髮，耳邊傳來「你看見我了」的低語，河玟唸得十分逼真",
     "keywords": [
      "機車",
-     "變重"
+     "你看見我了"
     ],
     "queries": [
-     "藝俊 機車 變重",
-     "藝俊 機車"
+     "河玟 機車",
+     "河玟 你看見我了"
     ]
    }
   },
   {
-   "start": 2092,
-   "ko": "예준·밤비·하민이 사고 후 긁힌 상처와 타박상만 남았다는 결말을 전한다",
+   "start": 2132,
+   "ko": "사연이 끝난 뒤 아까 밤비가 소리를 질렀다는 말이 나오자 밤비가 어까지만 해야지 악이면 안 되겠다며 기준을 세운다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、事故の後は擦り傷と打撲だけだったという結末を伝える",
+    "summary": "投稿が終わった後、さっきバンビが叫んだと言われ、バンビが「お」までにしないと「ぎゃっ」はだめだと基準を作る",
     "keywords": [
-     "擦り傷",
-     "打撲"
+     "悲鳴",
+     "カウント"
     ],
     "queries": [
-     "イェジュン 擦り傷 打撲",
-     "イェジュン 擦り傷"
+     "バンビ 悲鳴",
+     "バンビ カウント"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin share the ending where the accident left only scratches and bruises",
+    "summary": "After the story, Bamby is told he screamed earlier, so he sets himself a rule. “Oh” is allowed, “Aah” is not",
     "keywords": [
-     "scratches",
-     "bruises"
+     "scream",
+     "count"
     ],
     "queries": [
-     "Yejun scratches bruises",
-     "Yejun scratches"
+     "Bamby scream",
+     "Bamby count"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟轉述事故後只留下擦傷和瘀傷的結局",
+    "summary": "故事結束後大家說斑比剛剛有尖叫，斑比便訂下標準，喊「喔」可以、喊「啊」不行",
     "keywords": [
-     "擦傷",
-     "瘀傷"
+     "尖叫",
+     "計分"
     ],
     "queries": [
-     "藝俊 擦傷 瘀傷",
-     "藝俊 擦傷"
+     "斑比 尖叫",
+     "斑比 計分"
     ]
    }
   },
@@ -581,187 +714,224 @@
    }
   },
   {
-   "start": 2466,
-   "ko": "예준·밤비·하민이 배 위의 손을 흔들었는데 언니의 진짜 손은 멀리 있었다는 대목을 읽는다",
+   "start": 2338,
+   "ko": "예준이 배 위에 올라온 사촌 언니의 손을 흔들었는데 언니는 등을 돌리고 누워 있었고 그 손은 유독 하얬다는 사연을 읽는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、お腹の上の手を振ったが姉の本物の手は離れた所にあったという怪談",
+    "summary": "イェジュンが、お腹の上にあったいとこの手を揺すったのに、いとこは背を向けて寝ていて、その手は妙に白かったという投稿を読む",
     "keywords": [
-     "手を振った",
+     "いとこの手",
      "怪談"
     ],
     "queries": [
-     "イェジュン 手を振った 怪談",
-     "イェジュン 手を振った"
+     "イェジュン いとこの手",
+     "イェジュン 怪談"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin read about shaking a hand on the stomach while the sister’s real hand was far away",
+    "summary": "Yejun reads about shaking a cousin’s hand resting on one’s stomach, only to see the cousin lying turned away and the hand eerily white",
     "keywords": [
-     "hand on the stomach",
-     "real hand"
+     "cousin’s hand",
+     "ghost story"
     ],
     "queries": [
-     "Yejun hand on the stomach real hand",
-     "Yejun hand on the stomach"
+     "Yejun cousin’s hand",
+     "Yejun ghost story"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟唸出晃動肚子上的手，姊姊的真正手掌卻在遠處的怪談",
+    "summary": "藝俊朗讀投稿，搖了搖放在肚子上的表姊的手，才發現表姊背對著睡，而那隻手異常蒼白",
     "keywords": [
-     "肚子上的手",
-     "真正手掌"
+     "表姊的手",
+     "怪談"
     ],
     "queries": [
-     "藝俊 肚子上的手 真正手掌",
-     "藝俊 肚子上的手"
+     "藝俊 表姊的手",
+     "藝俊 怪談"
     ]
    }
   },
   {
-   "start": 2756,
-   "ko": "예준·밤비·하민이 눈을 뜬 채로 자는 모습을 설명한다",
+   "start": 2610,
+   "ko": "손의 정체를 추리하던 밤비가 등 돌리고 자던 사촌이 발을 올린 거라고 우기다 그럼 엄청 유연하신 분이라는 결론을 낸다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、目を開けたまま寝る姿を説明",
+    "summary": "手の正体を推理するバンビが、背を向けて寝ていたいとこが足を乗せたのだと言い張り、とても体が柔らかい方だという結論になる",
     "keywords": [
-     "目を開けたまま",
-     "寝る"
+     "推理",
+     "柔軟"
     ],
     "queries": [
-     "イェジュン 目を開けたまま 寝る",
-     "イェジュン 目を開けたまま"
+     "バンビ 推理",
+     "バンビ 柔軟"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin describe sleeping with eyes open",
+    "summary": "Bamby’s theory is that the mystery hand was really the cousin’s foot, which would make her extraordinarily flexible",
     "keywords": [
-     "sleeping",
-     "eyes open"
+     "theory",
+     "flexible"
     ],
     "queries": [
-     "Yejun sleeping eyes open",
-     "Yejun sleeping"
+     "Bamby theory",
+     "Bamby flexible"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟形容睜著眼睛睡覺的樣子",
+    "summary": "斑比推理那隻手其實是背對著的表姊抬起的腳，結論變成表姊筋骨超級柔軟",
     "keywords": [
-     "睜著眼睛",
-     "睡覺"
+     "推理",
+     "柔軟"
     ],
     "queries": [
-     "藝俊 睜著眼睛 睡覺",
-     "藝俊 睜著眼睛"
+     "斑比 推理",
+     "斑比 柔軟"
     ]
    }
   },
   {
-   "start": 2958,
-   "ko": "예준·밤비·하민이 내려야 할 때 가위에 눌린 상황을 말한다",
+   "start": 2746,
+   "ko": "눈을 뜬 채 눈동자만 따라오는 친구가 무서워 집을 나갔던 하민이 알고 보니 친구는 가위에 눌려 눈으로 도와 달라고 한 거였다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、降りるべき時に金縛りに遭い動けなかった状況を話す",
+    "summary": "目を開けたまま目だけで追ってくる友人が怖くて家を出たハミンが、実は友人は金縛りで目で助けを求めていたと明かす",
     "keywords": [
      "金縛り",
-     "動けなかった"
+     "友人"
     ],
     "queries": [
-     "イェジュン 金縛り 動けなかった",
-     "イェジュン 金縛り"
+     "ハミン 金縛り",
+     "ハミン 友人"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin discuss being unable to get off due to sleep paralysis",
+    "summary": "Hamin fled the house because his friend’s open eyes were following him, only to learn the friend had sleep paralysis and was pleading for help",
     "keywords": [
-     "get off",
-     "sleep paralysis"
+     "sleep paralysis",
+     "friend"
     ],
     "queries": [
-     "Yejun get off sleep paralysis",
-     "Yejun get off"
+     "Hamin sleep paralysis",
+     "Hamin friend"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟聊到該下去時發生鬼壓床而動彈不得",
+    "summary": "朋友睜著眼只有眼珠跟著動，河玟嚇得跑出家門，後來才知道朋友是鬼壓床，用眼神求救",
     "keywords": [
      "鬼壓床",
-     "動彈不得"
+     "朋友"
     ],
     "queries": [
-     "藝俊 鬼壓床 動彈不得",
-     "藝俊 鬼壓床"
+     "河玟 鬼壓床",
+     "河玟 朋友"
+    ]
+   }
+  },
+  {
+   "start": 2884,
+   "ko": "버스에서 가위에 눌려 내릴 정류장을 지나친 하민에 이어 자주 눌린다는 예준이 귀신이 코앞까지 왔다 가고 칼춤 소리도 들었다고 한다",
+   "ja": {
+    "summary": "バスで金縛りに遭い降りる停留所を過ぎたハミンに続き、よく遭うというイェジュンが幽霊が目の前まで来たことや剣舞の音を聞いたことを話す",
+    "keywords": [
+     "金縛り",
+     "バス"
+    ],
+    "queries": [
+     "イェジュン 金縛り",
+     "イェジュン バス"
+    ]
+   },
+   "en": {
+    "summary": "Hamin once missed his bus stop to sleep paralysis, and Yejun, who gets it often, has had a ghost in his face and heard a shaman’s sword dance",
+    "keywords": [
+     "sleep paralysis",
+     "bus"
+    ],
+    "queries": [
+     "Yejun sleep paralysis",
+     "Yejun bus"
+    ]
+   },
+   "tw": {
+    "summary": "河玟曾在公車上鬼壓床坐過站，常被壓的藝俊說鬼貼到臉前，還聽過巫師跳刀舞的聲音",
+    "keywords": [
+     "鬼壓床",
+     "公車"
+    ],
+    "queries": [
+     "藝俊 鬼壓床",
+     "藝俊 公車"
     ]
    }
   },
   {
    "start": 3202,
-   "ko": "예준·밤비·하민이 부동산을 하는 오빠와 사진을 찍으러 간 사연을 소개한다",
+   "ko": "밤비가 부동산 하는 오빠와 비 오는 날 지하 녹음실 사진을 찍으러 갔다가 오빠가 갑자기 손을 잡고 뛰쳐나온 사연을 읽는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、不動産業の兄と写真撮影に行った投稿を紹介",
+    "summary": "バンビが、不動産業の兄と雨の日に地下の録音室を撮りに行き、兄が突然手をつかんで飛び出したという投稿を読む",
     "keywords": [
      "不動産",
-     "写真撮影"
+     "録音室"
     ],
     "queries": [
-     "イェジュン 不動産 写真撮影",
-     "イェジュン 不動産"
+     "バンビ 不動産",
+     "バンビ 録音室"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin introduce a story of taking photos with an older brother working in real estate",
+    "summary": "Bamby reads about photographing a basement studio with a realtor brother on a rainy day, until he grabs the writer’s hand and bolts",
     "keywords": [
-     "taking photos",
-     "real estate"
+     "realtor",
+     "recording studio"
     ],
     "queries": [
-     "Yejun taking photos real estate",
-     "Yejun taking photos"
+     "Bamby realtor",
+     "Bamby recording studio"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟介紹和從事房地產的哥哥去拍照的投稿",
+    "summary": "斑比朗讀投稿，下雨天和做房仲的哥哥去拍地下錄音室，哥哥突然拉著手衝出來",
     "keywords": [
-     "房地產",
-     "拍照"
+     "房仲",
+     "錄音室"
     ],
     "queries": [
-     "藝俊 房地產 拍照",
-     "藝俊 房地產"
+     "斑比 房仲",
+     "斑比 錄音室"
     ]
    }
   },
   {
    "start": 3430,
-   "ko": "예준·밤비·하민이 오빠가 전화번호 끝자리를 잘못 눌렀다는 반전을 읽는다",
+   "ko": "잘못 누른 번호로 들어간 녹음실이 다음 날 가 보니 구조도 달랐고 오빠는 거기서 웃고 있던 여자가 달려들어 문을 두드리는 걸 봤다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、兄が電話番号の末尾を押し間違えたという意外な展開を読む",
+    "summary": "間違えた番号で入った録音室は翌日行くと造りも違い、兄はそこで笑う女が突進してドアをたたくのを見たという",
     "keywords": [
-     "電話番号の末尾",
-     "押し間違えた"
+     "録音室",
+     "間違い電話"
     ],
     "queries": [
-     "イェジュン 電話番号の末尾 押し間違えた",
-     "イェジュン 電話番号の末尾"
+     "バンビ 録音室",
+     "バンビ 間違い電話"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin read the twist that the brother mistyped the last digit of a phone number",
+    "summary": "The studio reached through a misdialed number had a different layout the next day, and the brother had seen a grinning woman charge the door",
     "keywords": [
-     "mistyped",
-     "last digit of a phone number"
+     "recording studio",
+     "wrong number"
     ],
     "queries": [
-     "Yejun mistyped last digit of a phone number",
-     "Yejun mistyped"
+     "Bamby recording studio",
+     "Bamby wrong number"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟唸出哥哥按錯電話號碼末碼的反轉",
+    "summary": "撥錯號碼進去的錄音室，隔天再去格局完全不同，哥哥說他看到一個獰笑的女人衝過來拍門",
     "keywords": [
-     "按錯",
-     "電話號碼末碼"
+     "錄音室",
+     "打錯電話"
     ],
     "queries": [
-     "藝俊 按錯 電話號碼末碼",
-     "藝俊 按錯"
+     "斑比 錄音室",
+     "斑比 打錯電話"
     ]
    }
   },
@@ -803,10 +973,10 @@
    }
   },
   {
-   "start": 3649,
-   "ko": "예준·밤비·하민이 무서운 사연을 듣고 건물주가 되자는 결론을 낸다",
+   "start": 3627,
+   "ko": "녹음실을 쓴 사람들이 다 잘돼 건물주까지 되었다는 후일담에 예준과 밤비가 무서움은 잊고 우리도 건물주가 되자고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、怖い話を聞き建物オーナーになろうと結論",
+    "summary": "録音室を使った人が皆成功し、主人はビルのオーナーになったという後日談に、イェジュンとバンビが怖さを忘れて自分たちもオーナーになろうと言う",
     "keywords": [
      "建物オーナー",
      "なろう"
@@ -817,7 +987,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin conclude they should become building owners after the scary story",
+    "summary": "The studio’s owner went on to own the whole building, so Yejun and Bamby forget their fear and resolve to become landlords",
     "keywords": [
      "building owners",
      "scary story"
@@ -828,7 +998,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟聽完鬼故事後，得出要當大樓屋主的結論",
+    "summary": "聽說用過那錄音室的人都發達，老闆還成了房東，藝俊和斑比忘了害怕，說我們也要當包租公",
     "keywords": [
      "大樓屋主",
      "鬼故事大會",
@@ -842,9 +1012,9 @@
   },
   {
    "start": 3798,
-   "ko": "예준·밤비·하민이 갑자기 놀라게 하는 게임이라며 심약자에게 미리 주의를 준다",
+   "ko": "예준이 귀신이 나오는 게임은 아니지만 깜짝 놀라게 하니 심약자는 주의하라고 하고 밤비는 두려움은 자기가 만드는 환각이라고 큰소리친다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、びっくり演出があるゲームなので心臓の弱い人に注意喚起",
+    "summary": "イェジュンが幽霊は出ないが驚かせるゲームなので心臓の弱い人は注意と言い、バンビは恐怖は自分が作る幻だと豪語する",
     "keywords": [
      "びっくり演出",
      "心臓の弱い人"
@@ -855,7 +1025,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin warn sensitive viewers of the game’s jump scares",
+    "summary": "Yejun warns that the game is full of jump scares, and Bamby boasts that fear is just an illusion you create yourself",
     "keywords": [
      "sensitive viewers",
      "jump scares"
@@ -866,7 +1036,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟提醒膽小的觀眾遊戲有突發驚嚇",
+    "summary": "藝俊提醒這遊戲會突然嚇人，膽小者要注意，斑比則豪語恐懼只是自己製造的幻覺",
     "keywords": [
      "膽小的觀眾",
      "突發驚嚇"
@@ -879,9 +1049,9 @@
   },
   {
    "start": 3919,
-   "ko": "예준·밤비·하민이 도둑이 하필 살인마의 집에 들어간 설정을 설명한다",
+   "ko": "하민이 도둑이 들어간 집에 하필 살인마가 살고 있었다는 공포 게임의 설정을 설명하며 먼저 시작한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、泥棒がよりによって殺人鬼の家に入った設定と説明",
+    "summary": "ハミンが、泥棒が入った家によりによって殺人鬼が住んでいたというホラーゲームの設定を説明し、先に始める",
     "keywords": [
      "泥棒",
      "殺人鬼の家"
@@ -892,7 +1062,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin explain the setup of a thief entering a killer’s house",
+    "summary": "Hamin explains the horror game, in which a burglar has picked the one house where a killer lives, and goes first",
     "keywords": [
      "thief",
      "killer’s house"
@@ -903,7 +1073,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟解說遊戲設定為小偷偏偏闖進殺人魔的家",
+    "summary": "河玟說明恐怖遊戲的設定是小偷偏偏闖進殺人魔的家，並率先開始玩",
     "keywords": [
      "小偷",
      "殺人魔的家"
@@ -953,77 +1123,75 @@
   },
   {
    "start": 4206,
-   "ko": "예준·밤비·하민이 화면보다 발소리에 집중하라고 훈수를 둔다",
+   "ko": "밤비가 발소리를 들으라고 훈수를 두지만 예준은 조작키도 헷갈려 하고 하민은 숫자 D가 아니라 영어 D라고 외친다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、画面より足音に集中するよう助言",
+    "summary": "バンビが足音を聞けと助言するが、イェジュンは操作キーも混乱し、ハミンが「数字のD、いや英語のD」と叫ぶ",
     "keywords": [
-     "足音",
-     "集中"
+     "ホラーゲーム",
+     "アドバイス"
     ],
     "queries": [
-     "イェジュン 足音 集中",
-     "イェジュン 足音"
+     "バンビ ホラーゲーム",
+     "バンビ アドバイス"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin advise focusing on footsteps rather than the screen",
+    "summary": "Bamby advises listening for footsteps, Yejun can’t keep the keys straight, and Hamin yells “Number D! No, letter D!”",
     "keywords": [
-     "footsteps",
-     "screen"
+     "horror game",
+     "coaching"
     ],
     "queries": [
-     "Yejun footsteps screen",
-     "Yejun footsteps"
+     "Bamby horror game",
+     "Bamby coaching"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟指導與其看畫面不如專注腳步聲",
+    "summary": "斑比指導要聽腳步聲，藝俊連按鍵都搞混，河玟大喊「數字D，啊不是，英文D」",
     "keywords": [
-     "腳步聲",
      "恐怖遊戲",
-     "遊戲攻略"
+     "指導"
     ],
     "queries": [
-     "藝俊 腳步聲 恐怖遊戲",
-     "藝俊 腳步聲 遊戲攻略"
+     "斑比 恐怖遊戲",
+     "斑比 指導"
     ]
    }
   },
   {
-   "start": 4440,
-   "ko": "예준·밤비·하민이 쫓아오는 상대를 보고 왜 저렇게 생겼냐고 놀란다",
+   "start": 4398,
+   "ko": "게임에 도전한 밤비가 살인마를 보고 왜 저렇게 생겼냐고 투덜대다 마우스가 안 된다며 장비 탓을 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、追ってくる相手の姿に驚く",
+    "summary": "ゲームに挑戦したバンビが殺人鬼を見てなぜあんな顔なのかと文句を言い、マウスが利かないと機材のせいにする",
     "keywords": [
-     "姿",
      "ホラーゲーム",
-     "ゲーム攻略"
+     "言い訳"
     ],
     "queries": [
-     "イェジュン 姿 ホラーゲーム",
-     "イェジュン 姿 ゲーム攻略"
+     "バンビ ホラーゲーム",
+     "バンビ 言い訳"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin are startled by the appearance of the pursuer",
+    "summary": "Taking his turn, Bamby gripes about what the killer looks like and blames the mouse for his troubles",
     "keywords": [
-     "appearance",
-     "pursuer"
+     "horror game",
+     "excuse"
     ],
     "queries": [
-     "Yejun appearance pursuer",
-     "Yejun appearance"
+     "Bamby horror game",
+     "Bamby excuse"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟看到追逐者的外貌而嚇一跳",
+    "summary": "換斑比挑戰，他看到殺人魔抱怨怎麼長那樣，又怪滑鼠不靈",
     "keywords": [
-     "追逐者",
-     "外貌"
+     "恐怖遊戲",
+     "藉口"
     ],
     "queries": [
-     "藝俊 追逐者 外貌",
-     "藝俊 追逐者"
+     "斑比 恐怖遊戲",
+     "斑比 藉口"
     ]
    }
   },
@@ -1066,9 +1234,9 @@
   },
   {
    "start": 4784,
-   "ko": "예준·밤비·하민이 이제는 재미없게 하더라도 게임을 깨겠다고 선언한다",
+   "ko": "계속 실패하던 밤비가 여러분 지금까지 재미있었죠라며 이제부터는 재미없게 깨겠다고 큰소리치지만 좀처럼 깨지 못한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、面白くなくても今度はゲームクリアを優先すると宣言",
+    "summary": "失敗続きのバンビが「皆さんここまで楽しかったでしょう」と言い、ここからはつまらなくクリアすると豪語するが、なかなか終わらない",
     "keywords": [
      "ゲームクリア",
      "優先"
@@ -1079,7 +1247,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin declare they will clear the game even if it means giving up entertainment",
+    "summary": "After failing again and again, Bamby announces the fun is over and he’ll now beat the game the boring way, but it keeps dragging on",
     "keywords": [
      "clear the game",
      "entertainment"
@@ -1090,7 +1258,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟宣布就算變得不好笑也要優先破關",
+    "summary": "屢戰屢敗的斑比說「大家到目前為止很好玩吧」，宣稱接下來要無聊地通關，卻遲遲過不了",
     "keywords": [
      "優先通關",
      "遊戲破關"
@@ -1103,9 +1271,9 @@
   },
   {
    "start": 4876,
-   "ko": "예준·밤비·하민이 게임을 깨는 동안 플리에게 밥을 먹고 플라스틱까지 분리해 두라고 한다",
+   "ko": "게임이 길어지자 밤비가 플리들에게 그동안 식사하고 배달 용기 분리수거까지 하고 계시면 깨 놓겠다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、クリアする間に食事とプラスチック分別を済ませてとPLLIに頼む",
+    "summary": "ゲームが長引き、バンビがPLLIにその間に食事をしてデリバリー容器の分別まで済ませてくれればクリアしておくと言う",
     "keywords": [
      "食事",
      "プラスチック分別"
@@ -1116,7 +1284,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin tell PLLI to eat and sort plastic recycling while they clear the game",
+    "summary": "The game drags on, so Bamby tells PLLI to eat dinner and sort the takeout containers, and he’ll have it beaten by then",
     "keywords": [
      "eat",
      "plastic recycling"
@@ -1127,7 +1295,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟請PLLI趁他們破關時去吃飯並做好塑膠垃圾分類",
+    "summary": "遊戲拖太久，斑比叫PLLI先去吃飯、把外送盒分類好，他會在那之前通關",
     "keywords": [
      "吃飯",
      "塑膠垃圾分類"
@@ -1214,46 +1382,46 @@
   },
   {
    "start": 5448,
-   "ko": "예준이 공포 게임 결과 발표에서 이름과 함께 43이라는 숫자가 두 번 불린다",
+   "ko": "비명 집계에서 예준이 43번으로 압도적인 1등을 해 또 겁쟁이가 되고 예견된 미래라며 수상 소감을 말한다",
    "ja": {
-    "summary": "イェジュン、ホラーゲームの結果発表で名前と43が2回読み上げられる",
+    "summary": "悲鳴の集計でイェジュンが43回と圧倒的1位となり、また臆病者に決まって「予見された未来」だと受賞コメントをする",
     "keywords": [
-     "43",
-     "2回"
+     "43回",
+     "臆病者"
     ],
     "queries": [
-     "イェジュン 43 2回",
-     "イェジュン 43"
+     "イェジュン 43回",
+     "イェジュン 臆病者"
     ]
    },
    "en": {
-    "summary": "Yejun has his name and the number 43 called twice in the horror game results",
+    "summary": "With a runaway 43 screams, Yejun is crowned coward once again and gives an acceptance speech calling it a future foretold",
     "keywords": [
-     "43",
-     "twice"
+     "43 screams",
+     "coward"
     ],
     "queries": [
-     "Yejun 43 twice",
-     "Yejun 43"
+     "Yejun 43 screams",
+     "Yejun coward"
     ]
    },
    "tw": {
-    "summary": "藝俊在恐怖遊戲公布結果時，名字與數字43被叫了兩次",
+    "summary": "統計尖叫次數，藝俊以43次壓倒性奪冠，再度成為膽小鬼，還發表感言說這是預料中的未來",
     "keywords": [
-     "43",
-     "兩次"
+     "43次",
+     "膽小鬼"
     ],
     "queries": [
-     "藝俊 43 兩次",
-     "藝俊 43"
+     "藝俊 43次",
+     "藝俊 膽小鬼"
     ]
    }
   },
   {
    "start": 5461,
-   "ko": "예준·밤비·하민이 직접 게임을 깼다고 강조한다",
+   "ko": "43번 놀란 예준을 놀리던 밤비가 자기는 게임을 깬 사람이라고 으스대고 한 번만 소리 지른 하민은 일부러 놀라 준 거라고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、自分たちでゲームをクリアしたと強調",
+    "summary": "43回驚いたイェジュンをからかうバンビが自分はゲームをクリアしたと威張り、1回だけ叫んだハミンはわざと驚いたのだと言う",
     "keywords": [
      "ゲームをクリア",
      "強調"
@@ -1264,7 +1432,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin emphasize they beat the game themselves",
+    "summary": "Bamby teases Yejun and brags that he’s the one who beat the game, and Hamin claims his only scream was on purpose",
     "keywords": [
      "beat the game",
      "themselves"
@@ -1275,7 +1443,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟強調是自己成功破關",
+    "summary": "斑比取笑被嚇43次的藝俊，得意地說自己可是通關的人，只叫一次的河玟說那是故意嚇的",
     "keywords": [
      "自己",
      "成功破關"
@@ -1331,9 +1499,9 @@
   },
   {
    "start": 5675,
-   "ko": "예준이 취기를 빌려를 라이브로 준비한다",
+   "ko": "비명을 너무 질러 목이 쉰 예준이 산들의 취기를 빌려를 부른다",
    "ja": {
-    "summary": "イェジュン、Slightly Tipsyを生歌で準備",
+    "summary": "叫びすぎて声がかれたイェジュンがサンドゥルの「酔いを借りて」を歌う",
     "keywords": [
      "Slightly Tipsy",
      "生歌"
@@ -1344,7 +1512,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun prepares Slightly Tipsy for a live cover",
+    "summary": "Hoarse from all the screaming, Yejun sings Sandeul’s “Slightly Tipsy”",
     "keywords": [
      "Slightly Tipsy",
      "live cover"
@@ -1355,7 +1523,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊準備現唱Slightly Tipsy",
+    "summary": "尖叫過度嗓子沙啞的藝俊，演唱Sandeul的〈借著酒意〉",
     "keywords": [
      "現唱",
      "Slightly Tipsy"
@@ -1405,38 +1573,38 @@
   },
   {
    "start": 6000,
-   "ko": "예준·밤비·하민이 나였으면을 부르기 전 같이 노래하는 게 처음인지 따져 본다",
+   "ko": "셋이 휘성의 나였으면 앞부분을 시작하면서 같이 노래하는 게 처음이냐고 묻자 뱅뱅뱅을 불렀다고 떠올린다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、僕だったらを歌う前に初めての共演か確かめる",
+    "summary": "3人でフィソンの「僕だったら」を歌い始め、一緒に歌うのは初めてかと聞くと「BANG BANG BANG」を歌ったと思い出す",
     "keywords": [
-     "僕だったら",
-     "初めての共演"
+     "「僕だったら」",
+     "ライブ"
     ],
     "queries": [
-     "イェジュン 僕だったら 初めての共演",
-     "イェジュン 僕だったら"
+     "イェジュン 「僕だったら」",
+     "イェジュン ライブ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin check if it is their first time singing together before If It Was Me",
+    "summary": "Starting Wheesung’s ballad together, they wonder if it’s their first song as a trio, then remember they once did “BANG BANG BANG”",
     "keywords": [
-     "first time singing together",
-     "If It Was Me"
+     "Wheesung",
+     "live singing"
     ],
     "queries": [
-     "Yejun first time singing together If It Was Me",
-     "Yejun first time singing together"
+     "Yejun Wheesung",
+     "Yejun live singing"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟唱 如果是我 前確認是不是第一次合唱",
+    "summary": "三人合唱輝星的〈如果是我〉，問這是不是第一次一起唱，才想起以前唱過〈BANG BANG BANG〉",
     "keywords": [
-     "如果是我",
-     "第一次合唱"
+     "〈如果是我〉",
+     "現場演唱"
     ],
     "queries": [
-     "藝俊 如果是我 第一次合唱",
-     "藝俊 如果是我"
+     "藝俊 〈如果是我〉",
+     "藝俊 現場演唱"
     ]
    }
   },
@@ -1517,39 +1685,38 @@
   },
   {
    "start": 6317,
-   "ko": "예준·밤비·하민이 픽셀월드에서 예준 파트를 맡겠다고 나선다",
+   "ko": "픽셀월드를 파트를 바꿔 부르기로 하자 밤비가 예준 파트를 맡겠다고 나서고 하민은 노아 파트를 부른다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、Pixel Worldでイェジュンのパートを引き受けると名乗り出る",
+    "summary": "「Pixel World」をパート交換で歌うことになり、バンビがイェジュンのパートに名乗り出て、ハミンはノアのパートを歌う",
     "keywords": [
-     "Pixel World",
-     "パート"
+     "「Pixel World」",
+     "パート交換"
     ],
     "queries": [
-     "イェジュン Pixel World パート",
-     "イェジュン Pixel World"
+     "バンビ 「Pixel World」",
+     "バンビ パート交換"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin volunteer to take Yejun’s part in Pixel World",
+    "summary": "They swap parts for “Pixel World,” with Bamby claiming Yejun’s lines and Hamin singing Noah’s",
     "keywords": [
      "Pixel World",
-     "karaoke",
-     "vocal performance"
+     "part swap"
     ],
     "queries": [
-     "Yejun Pixel World karaoke",
-     "Yejun Pixel World vocal performance"
+     "Bamby Pixel World",
+     "Bamby part swap"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟自告奮勇唱Pixel World裡藝俊的段落",
+    "summary": "大家決定交換part唱〈Pixel World〉，斑比搶著唱藝俊的部分，河玟唱諾亞的",
     "keywords": [
-     "Pixel World",
-     "段落"
+     "〈Pixel World〉",
+     "交換part"
     ],
     "queries": [
-     "藝俊 Pixel World 段落",
-     "藝俊 Pixel World"
+     "斑比 〈Pixel World〉",
+     "斑比 交換part"
     ]
    }
   },

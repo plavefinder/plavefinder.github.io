@@ -44,41 +44,38 @@
   },
   {
    "start": 220,
-   "ko": "예준·노아·밤비가 소고기까지 포기하고 왔다는 플리의 글을 읽는다",
+   "ko": "방송을 보려고 소고기까지 버리고 왔다는 플리의 글에 노아와 밤비가 굽다가 그냥 던진 거냐, 프로틴을 왜 버리냐며 진지하게 아까워한다",
    "ja": {
-    "summary": "イェジュン、ノア、バンビが、PLAVEを見るために牛肉を諦めてきたというPLLIの投稿を読み上げる",
+    "summary": "配信を見るため牛肉を捨ててきたというPLLIに、ノアとバンビが焼いている途中で投げたのか、なぜプロテインを捨てるのかと真剣に惜しがる",
     "keywords": [
      "牛肉",
-     "タンパク質",
-     "視聴者投稿"
+     "プロテイン"
     ],
     "queries": [
-     "イェジュン 牛肉 タンパク質",
-     "ノア 牛肉 視聴者投稿"
+     "ノア 牛肉",
+     "ノア プロテイン"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah and Bamby read a PLLI’s comment about giving up beef to watch PLAVE, calling the wasted protein a shame",
+    "summary": "A PLLI “threw away beef” to catch the stream. Mid-grill? Why waste the protein? Noah and Bamby mourn it in earnest",
     "keywords": [
-     "Beef",
-     "Wasted protein",
-     "Viewer comment"
+     "beef",
+     "protein"
     ],
     "queries": [
-     "Yejun Beef Wasted protein",
-     "Noah Beef Viewer comment"
+     "Noah beef",
+     "Noah protein"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞和斑比讀到PLLI為了看PLAVE而放棄吃牛肉的留言，還惋惜蛋白質被浪費",
+    "summary": "PLLI說為了看直播丟下牛肉跑來，諾亞和斑比認真惋惜，問是烤到一半丟掉嗎、為什麼要浪費蛋白質",
     "keywords": [
      "牛肉",
-     "蛋白質浪費",
-     "觀眾留言"
+     "蛋白質"
     ],
     "queries": [
-     "藝俊 牛肉 蛋白質浪費",
-     "諾亞 牛肉 觀眾留言"
+     "諾亞 牛肉",
+     "諾亞 蛋白質"
     ]
    }
   },
@@ -163,125 +160,150 @@
    }
   },
   {
-   "start": 1020,
-   "ko": "노아가 아줌마라는 호칭과 함께 소환된다",
+   "start": 1010,
+   "ko": "라디오에서 연기한 예준과 하민이 노아의 아줌마 연기에는 못 미쳤다고 인정하자 노아가 연기 지도를 해야 하나 하며 으쓱한다",
    "ja": {
-    "summary": "ノアのおばさんと呼ばれた演技が伝説的だったという話になり、他の演技と比べながら再び話題に上がる",
+    "summary": "ラジオで演技したイェジュンとハミンがノアのおばさん役には及ばなかったと認め、ノアが演技指導をすべきかと得意になる",
     "keywords": [
-     "おばさん役",
-     "演技指導",
-     "伝説の演技"
+     "ラジオ",
+     "おばさん役"
     ],
     "queries": [
-     "ノア おばさん役 演技指導",
-     "ノア おばさん役 伝説の演技"
+     "ノア ラジオ",
+     "ノア おばさん役"
     ]
    },
    "en": {
-    "summary": "Noah’s legendary ajumma character comes up again as the members compare acting performances and discuss whether acting coaching is necessary",
+    "summary": "Yejun concedes that his and Hamin’s radio acting fell short of Noah’s legendary auntie. Perhaps I should coach them, preens Noah",
     "keywords": [
-     "Ajumma character",
-     "Acting coaching",
-     "Legendary performance"
+     "radio",
+     "auntie role"
     ],
     "queries": [
-     "Noah Ajumma character Acting coaching",
-     "Noah Ajumma character Legendary performance"
+     "Noah radio",
+     "Noah auntie role"
     ]
    },
    "tw": {
-    "summary": "諾亞被稱為大嬸的經典演技再次被提起，成員還比較演技，討論是否需要進行演技指導",
+    "summary": "藝俊承認自己和河玟在廣播的演技比不上諾亞的傳奇大嬸角色，諾亞得意說要不要幫忙上演技課",
     "keywords": [
-     "大嬸角色",
-     "演技指導",
-     "經典演技"
+     "廣播",
+     "大嬸角色"
     ],
     "queries": [
-     "諾亞 大嬸角色 演技指導",
-     "諾亞 大嬸角色 經典演技"
+     "諾亞 廣播",
+     "諾亞 大嬸角色"
+    ]
+   }
+  },
+  {
+   "start": 1085,
+   "ko": "예준과 밤비가 추천한 뉴욕 치즈케이크 아이스크림을 먹어 본 노아가 앞으로 밤비가 맛있다는 건 거르자고 다짐했다고 한다",
+   "ja": {
+    "summary": "イェジュンとバンビが薦めたニューヨークチーズケーキのアイスを食べたノアが、今後バンビの「おいしい」は信じないと誓ったと話す",
+    "keywords": [
+     "アイス",
+     "バンビの味覚"
+    ],
+    "queries": [
+     "ノア アイス",
+     "ノア バンビの味覚"
+    ]
+   },
+   "en": {
+    "summary": "Noah tried the New York cheesecake ice cream Yejun and Bamby recommended, and resolved to disregard anything Bamby calls tasty",
+    "keywords": [
+     "ice cream",
+     "Bamby’s taste"
+    ],
+    "queries": [
+     "Noah ice cream",
+     "Noah Bamby’s taste"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞吃了藝俊和斑比推薦的紐約起司蛋糕冰淇淋後，下定決心以後斑比說好吃的都要跳過",
+    "keywords": [
+     "冰淇淋",
+     "斑比的味覺"
+    ],
+    "queries": [
+     "諾亞 冰淇淋",
+     "諾亞 斑比的味覺"
     ]
    }
   },
   {
    "start": 1174,
-   "ko": "예준·노아·밤비가 설탕 대체재로 스테비아를 소개한다",
+   "ko": "몸에 좋은 탕후루를 만들겠다며 설탕 대신 알룰로스로 두 번이나 도전한 노아가 끝내 굳지 않아 축축한 과일만 먹었다고 한다",
    "ja": {
-    "summary": "イェジュン、ノア、バンビがステビアを砂糖の代替甘味料として紹介し、エリスリトールなどにも触れる",
+    "summary": "ヘルシーなタンフルを作ろうと砂糖の代わりにアルロースで2度挑んだノアが、結局固まらず湿った果物を食べただけだったと話す",
     "keywords": [
-     "ステビア",
-     "砂糖代替品",
-     "エリスリトール",
-     "アルロース"
+     "タンフル",
+     "失敗"
     ],
     "queries": [
-     "イェジュン ステビア 砂糖代替品",
-     "ノア ステビア エリスリトール"
+     "ノア タンフル",
+     "ノア 失敗"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah and Bamby introduce stevia as a sugar substitute and also mention alternative sweeteners such as erythritol and allulose",
+    "summary": "Aiming for healthy tanghulu, Noah tried allulose instead of sugar, twice. It never hardened, and he ended up eating damp fruit",
     "keywords": [
-     "Stevia",
-     "Sugar substitute",
-     "Erythritol",
-     "Allulose"
+     "tanghulu",
+     "cooking fail"
     ],
     "queries": [
-     "Yejun Stevia Sugar substitute",
-     "Noah Stevia Erythritol"
+     "Noah tanghulu",
+     "Noah cooking fail"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞和斑比介紹甜菊糖可取代砂糖，也談到赤藻糖醇、阿洛酮糖等代糖",
+    "summary": "諾亞想做健康糖葫蘆，用阿洛酮糖代替糖挑戰兩次都沒凝固，最後只吃到濕答答的水果",
     "keywords": [
-     "甜菊糖",
-     "代糖",
-     "赤藻糖醇",
-     "阿洛酮糖"
+     "糖葫蘆",
+     "料理失敗"
     ],
     "queries": [
-     "藝俊 甜菊糖 代糖",
-     "諾亞 甜菊糖 赤藻糖醇"
+     "諾亞 糖葫蘆",
+     "諾亞 料理失敗"
     ]
    }
   },
   {
-   "start": 1342,
-   "ko": "예준·노아·밤비가 제로 탕후루가 이미 있다는 말에 놀란다",
+   "start": 1328,
+   "ko": "제로 탕후루로 장사해 볼까 하며 플리만 알고 있으라던 노아와 밤비가 이미 파는 곳이 있다는 댓글에 왜 진작 말 안 했냐고 허탈해한다",
    "ja": {
-    "summary": "イェジュン、ノア、バンビがゼロシュガーのタンフルを思いつくが、すでにレシピがあると聞いて驚く",
+    "summary": "ゼロタンフルで商売をしようか、PLLIだけの秘密だと言っていたノアとバンビが、すでにあるというコメントに、なぜ早く言わないのかと脱力する",
     "keywords": [
-     "ゼロシュガー",
-     "タンフル",
-     "レシピ"
+     "ゼロタンフル",
+     "商売のアイデア"
     ],
     "queries": [
-     "イェジュン ゼロシュガー タンフル",
-     "ノア ゼロシュガー レシピ"
+     "ノア ゼロタンフル",
+     "ノア 商売のアイデア"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah and Bamby are surprised to hear that a recipe for zero-sugar tanghulu already exists after discussing the idea",
+    "summary": "Zero-sugar tanghulu, a business idea only PLLI may know! Then a comment says it already exists. Why didn’t you say so? sigh Noah and Bamby",
     "keywords": [
-     "Zero sugar",
-     "Tanghulu",
-     "Recipe"
+     "zero tanghulu",
+     "business idea"
     ],
     "queries": [
-     "Yejun Zero sugar Tanghulu",
-     "Noah Zero sugar Recipe"
+     "Noah zero tanghulu",
+     "Noah business idea"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞和斑比想到無糖糖葫蘆的點子，得知原來已經有相關食譜後大感驚訝",
+    "summary": "諾亞和斑比討論賣零糖糖葫蘆的創業點子，還要PLLI保密，結果留言說早就有了，兩人洩氣說怎麼不早講",
     "keywords": [
-     "無糖糖葫蘆",
-     "代糖",
-     "食譜"
+     "零糖糖葫蘆",
+     "創業點子"
     ],
     "queries": [
-     "藝俊 無糖糖葫蘆 代糖",
-     "諾亞 無糖糖葫蘆 食譜"
+     "諾亞 零糖糖葫蘆",
+     "諾亞 創業點子"
     ]
    }
   },
@@ -545,88 +567,75 @@
   },
   {
    "start": 2018,
-   "ko": "은호가 아이디어를 내고 편곡 마무리를 맡는다",
+   "ko": "라이브 로고송의 마무리 편곡을 은호가 맡았다는 소식에 챌린지 안무도 만들자고 하자 밤비가 지난 방송을 별로 안 봤다고 말실수한다",
    "ja": {
-    "summary": "ウノが配信のジングルのアイデアを出したため、アレンジの仕上げを担当することになったと紹介される",
+    "summary": "ライブのロゴソングの仕上げをウノが担当しているという話からチャレンジの振り付けも作ろうとなり、バンビが前回の配信をあまり見ていないと口を滑らせる",
     "keywords": [
-     "ジングル",
-     "アレンジ",
-     "仕上げ",
-     "アイデア"
+     "ロゴソング",
+     "口を滑らせる"
     ],
     "queries": [
-     "ノア ジングル アレンジ",
-     "ウノ ジングル 仕上げ"
+     "ノア ロゴソング",
+     "ノア 口を滑らせる"
     ]
    },
    "en": {
-    "summary": "Eunho offers an idea for the broadcast’s theme jingle and is given responsibility for finishing the arrangement based on it",
+    "summary": "Eunho is finishing the stream jingle, and there’s even a challenge dance. Didn’t you see it? asks Noah. “Not really,” slips out of Bamby",
     "keywords": [
-     "Broadcast jingle",
-     "Arrangement",
-     "Finishing touches"
+     "jingle",
+     "slip of the tongue"
     ],
     "queries": [
-     "Noah Broadcast jingle Arrangement",
-     "Eunho Broadcast jingle Finishing touches"
+     "Noah jingle",
+     "Noah slip of the tongue"
     ]
    },
    "tw": {
-    "summary": "銀虎提出直播主題短曲的點子，因此由銀虎負責完成編曲的最後階段，之後再公開完整版",
+    "summary": "直播片頭曲由銀虎收尾，諾亞說上次還編了挑戰舞步，問斑比看了沒，斑比脫口而出「沒什麼看」",
     "keywords": [
-     "直播主題短曲",
-     "編曲",
-     "最後階段"
+     "片頭曲",
+     "說溜嘴"
     ],
     "queries": [
-     "諾亞 直播主題短曲 編曲",
-     "銀虎 直播主題短曲 最後階段"
+     "諾亞 片頭曲",
+     "諾亞 說溜嘴"
     ]
    }
   },
   {
    "start": 2208,
-   "ko": "밤비가 예라인과 노라인에 이어 밤라인 출범을 선언한다",
+   "ko": "현수막까지 걸고 밤라인 출범을 선포한 밤비가 멤버도 없이 사장부터 사원까지 혼자 다 한다고 하자 노아가 1인 회사냐고 한다",
    "ja": {
-    "summary": "バンビがイェラインとノラインに続いて新たなバムラインの発足を宣言し、発足式を始める",
+    "summary": "横断幕まで掲げてバムラインの発足を宣言したバンビが、メンバーもなく社長から社員まで全部1人でやると言い、1人会社かと言われる",
     "keywords": [
      "バムライン",
-     "発足宣言",
-     "発足式",
-     "イェライン",
-     "ノライン"
+     "1人会社"
     ],
     "queries": [
-     "バンビ バムライン 発足宣言",
-     "バンビ バムライン 発足式"
+     "バンビ バムライン",
+     "バンビ 1人会社"
     ]
    },
    "en": {
-    "summary": "Bamby announces the launch of his own Bam line, following the already established Ye line and No line, and holds an inaugural ceremony",
+    "summary": "With a banner and all, Bamby proclaims the founding of the Bam line. It has no members, and he’s everyone from CEO to staff. A one-man company? asks Noah",
     "keywords": [
      "Bam line",
-     "Launch announcement",
-     "Inaugural ceremony",
-     "Ye line",
-     "No line"
+     "one-man company"
     ],
     "queries": [
-     "Bamby Bam line Launch announcement",
-     "Bamby Bam line Inaugural ceremony"
+     "Bamby Bam line",
+     "Bamby one-man company"
     ]
    },
    "tw": {
-    "summary": "斑比繼藝line與諾line之後，宣布斑line正式成立，還特別準備了盛大的成立宣告儀式",
+    "summary": "斑比掛上布條宣布斑line成立，但沒有半個成員，從社長到員工都自己來，被問是不是一人公司",
     "keywords": [
      "斑line",
-     "成立宣告",
-     "成立儀式",
-     "藝line",
-     "諾line"
+     "一人公司"
     ],
     "queries": [
-     "斑比 斑line 成立宣告",
-     "斑比 斑line 成立儀式"
+     "斑比 斑line",
+     "斑比 一人公司"
     ]
    }
   },
@@ -712,87 +721,75 @@
   },
   {
    "start": 2482,
-   "ko": "은호가 밤라인으로 옮기면 어떤 대접을 받을지 형들이 가정한다",
+   "ko": "은호가 밤라인으로 가면 말리지 않겠다는 노아가 밤비는 오라고 해 놓고 왜 왔냐며 바닥에 앉으라고 할 게 뻔해 금방 돌아올 거라고 한다",
    "ja": {
-    "summary": "ウノがバムラインへ移籍したらどう扱われるかを兄たちが想像し、歓迎式もなく床に座らされると冗談を言う",
+    "summary": "ウノがバムラインに行っても止めないと言うノアが、バンビは呼んでおいて「何しに来た」と床に座らせるに決まっているので、すぐ戻ってくると話す",
     "keywords": [
      "バムライン",
-     "移籍",
-     "歓迎式",
-     "床に座る"
+     "ウノの移籍"
     ],
     "queries": [
-     "ノア バムライン 移籍",
-     "ウノ バムライン 歓迎式"
+     "ノア バムライン",
+     "ノア ウノの移籍"
     ]
    },
    "en": {
-    "summary": "The older members imagine Eunho transferring to Bam line and joke that he would get no welcome ceremony and sit on the floor",
+    "summary": "Noah wouldn’t stop Eunho from joining the Bam line. Bamby would just go “Why are you here? Sit on the floor,” and Eunho would be right back",
     "keywords": [
      "Bam line",
-     "Transfer",
-     "Welcome ceremony",
-     "Sitting on floor"
+     "Eunho transfer"
     ],
     "queries": [
-     "Noah Bam line Transfer",
-     "Eunho Bam line Welcome ceremony"
+     "Noah Bam line",
+     "Noah Eunho transfer"
     ]
    },
    "tw": {
-    "summary": "哥哥們想像銀虎若轉到斑line會受到什麼待遇，還開玩笑說沒有歡迎儀式、只能自己坐地板",
+    "summary": "諾亞說銀虎要去斑line他不會攔，反正斑比一定會說「你來幹嘛」叫他坐地上，馬上就會跑回來",
     "keywords": [
      "斑line",
-     "轉會",
-     "歡迎儀式",
-     "坐地板"
+     "銀虎轉會"
     ],
     "queries": [
-     "諾亞 斑line 轉會",
-     "銀虎 斑line 歡迎儀式"
+     "諾亞 斑line",
+     "諾亞 銀虎轉會"
     ]
    }
   },
   {
-   "start": 2704,
-   "ko": "밤비가 직접 초대 손님이 돼 선포식 축하 공연을 준비한다",
+   "start": 2660,
+   "ko": "밤라인 축하 공연의 초대 손님으로 나온 사람이 밤비 본인이고 춤을 추다 까먹자 위약금을 자기가 내고 자기가 받아야 한다는 말을 듣는다",
    "ja": {
-    "summary": "バンビが自らバムライン発足式の招待ゲストになり、チャレンジダンスでお祝いのステージを準備する",
+    "summary": "バムライン祝賀公演のゲストとして現れたのはバンビ本人で、踊りを忘れると、違約金を自分で払って自分で受け取るのかと言われる",
     "keywords": [
-     "発足式",
      "バムライン",
-     "招待ゲスト",
-     "チャレンジダンス"
+     "自分がゲスト"
     ],
     "queries": [
-     "バンビ 発足式 バムライン",
-     "バンビ 発足式 招待ゲスト"
+     "バンビ バムライン",
+     "バンビ 自分がゲスト"
     ]
    },
    "en": {
-    "summary": "Bamby becomes the invited guest at his own Bam line inauguration and prepares a celebratory performance featuring a dance challenge",
+    "summary": "The special guest at the Bam line’s launch show is Bamby himself. He forgets the dance, so he’ll have to pay himself the penalty",
     "keywords": [
-     "Inauguration",
      "Bam line",
-     "Invited guest",
-     "Dance challenge"
+     "own guest"
     ],
     "queries": [
-     "Bamby Inauguration Bam line",
-     "Bamby Inauguration Invited guest"
+     "Bamby Bam line",
+     "Bamby own guest"
     ]
    },
    "tw": {
-    "summary": "斑比自己當斑line成立儀式的特邀嘉賓，準備之前跳過的舞蹈挑戰作為祝賀表演",
+    "summary": "斑line成立慶祝公演的神秘嘉賓竟是斑比本人，跳到忘舞步，被說違約金得自己付給自己",
     "keywords": [
-     "成立儀式",
      "斑line",
-     "特邀嘉賓",
-     "舞蹈挑戰"
+     "自己當嘉賓"
     ],
     "queries": [
-     "斑比 成立儀式 斑line",
-     "斑比 成立儀式 特邀嘉賓"
+     "斑比 斑line",
+     "斑比 自己當嘉賓"
     ]
    }
   },
@@ -841,41 +838,38 @@
   },
   {
    "start": 2980,
-   "ko": "예준이 하민에게 밥을 사 준 일을 예라인 복지로 내세운다",
+   "ko": "밥을 잘 사 주는 예라인, PT를 해 주는 노라인에 맞설 복지로 밤비가 등산을 내걸었다가 부장님이냐는 원성과 함께 지원자가 모두 달아난다",
    "ja": {
-    "summary": "イェジュンがハミンによくおいしい食事をごちそうしていることを、イェラインの福利厚生として挙げる",
+    "summary": "ご飯をおごるイェライン、PTをするノラインに対抗する福利厚生としてバンビが登山を掲げ、部長かと不評で志願者が逃げ出す",
     "keywords": [
-     "イェライン",
-     "福利厚生",
-     "食事のおごり"
+     "バムライン",
+     "登山"
     ],
     "queries": [
-     "ノア イェライン 福利厚生",
-     "イェジュン イェライン 食事のおごり"
+     "バンビ バムライン",
+     "バンビ 登山"
     ]
    },
    "en": {
-    "summary": "Yejun highlights regularly treating Hamin to delicious meals as one of the benefits of being a member of Ye line",
+    "summary": "The Ye line buys meals and the No line offers personal training. Bamby’s perk? Group hiking. What are you, a department head? cry the fleeing applicants",
     "keywords": [
-     "Ye line",
-     "Membership benefits",
-     "Treating to meals"
+     "Bam line",
+     "hiking"
     ],
     "queries": [
-     "Noah Ye line Membership benefits",
-     "Yejun Ye line Treating to meals"
+     "Bamby Bam line",
+     "Bamby hiking"
     ]
    },
    "tw": {
-    "summary": "藝俊把經常請河玟吃好吃的食物，作為加入藝line能獲得的福利待遇來介紹",
+    "summary": "藝line請吃飯，諾line提供健身教練，斑比推出的福利竟是登山，被抱怨「你是部長嗎」，報名者全跑光",
     "keywords": [
-     "藝line",
-     "福利待遇",
-     "請客吃飯"
+     "斑line",
+     "登山"
     ],
     "queries": [
-     "諾亞 藝line 福利待遇",
-     "藝俊 藝line 請客吃飯"
+     "斑比 斑line",
+     "斑比 登山"
     ]
    }
   },
@@ -964,130 +958,112 @@
   },
   {
    "start": 3302,
-   "ko": "하민이 할 일이 너무 많다는 이유로 영입 논의에 제동이 걸린다",
+   "ko": "밤비가 하민을 영입하려면 안무 짤 때가 기회라고 노아가 부추기자 예준은 하민과는 단단하다 못해 다이아몬드라 깨지지 않는다고 막는다",
    "ja": {
-    "summary": "ハミンには今やるべき仕事が多すぎるという理由から、バムラインに迎える話はいったん止められる",
+    "summary": "ハミンを引き抜くなら振り付けを作る時が機会だとノアがあおると、イェジュンはハミンとの絆はダイヤモンドで割れないと阻む",
     "keywords": [
      "バムライン",
-     "勧誘",
-     "多忙な予定",
-     "移籍"
+     "ハミンの引き抜き"
     ],
     "queries": [
-     "イェジュン バムライン 勧誘",
-     "ハミン バムライン 多忙な予定"
+     "イェジュン バムライン",
+     "イェジュン ハミンの引き抜き"
     ]
    },
    "en": {
-    "summary": "The proposal to recruit Hamin to Bam line is put on hold because he already has too many tasks to handle",
+    "summary": "Want to poach Hamin? Do it when you’re choreographing together, Noah goads Bamby. Yejun counters that his bond with Hamin is a diamond, unbreakable",
     "keywords": [
      "Bam line",
-     "Recruitment",
-     "Busy schedule",
-     "Transfer"
+     "poaching Hamin"
     ],
     "queries": [
-     "Yejun Bam line Recruitment",
-     "Hamin Bam line Busy schedule"
+     "Yejun Bam line",
+     "Yejun poaching Hamin"
     ]
    },
    "tw": {
-    "summary": "由於河玟目前要處理的事情實在太多，邀請他加入斑line的挖角討論暫時停止",
+    "summary": "諾亞慫恿斑比趁一起編舞時挖角河玟，藝俊擋下說自己和河玟的關係堅如鑽石，不會破裂",
     "keywords": [
      "斑line",
-     "挖角",
-     "忙碌行程",
-     "轉會"
+     "挖角河玟"
     ],
     "queries": [
-     "藝俊 斑line 挖角",
-     "河玟 斑line 忙碌行程"
+     "藝俊 斑line",
+     "藝俊 挖角河玟"
     ]
    }
   },
   {
-   "start": 3424,
-   "ko": "밤비가 동생 라인이 아닌 형 라인으로 재분류된다",
+   "start": 3402,
+   "ko": "동생들과 방송하면 아기들 장난감을 흔들어 주는 기분이라는 밤비가 라인 수장들과 있으니 수준이 맞는다고 으쓱한다",
    "ja": {
-    "summary": "バンビはバムラインのリーダーになったことで、弟ラインではなく兄ラインの一員だと位置づけ直される",
+    "summary": "弟たちとの配信は赤ちゃんにおもちゃを振る気分だと言うバンビが、ライン長たちといるとレベルが合うと得意になる",
     "keywords": [
-     "兄ライン",
-     "弟ライン",
-     "バムライン",
-     "リーダー"
+     "ライン長",
+     "兄ライン"
     ],
     "queries": [
-     "バンビ 兄ライン 弟ライン",
-     "バンビ 兄ライン バムライン"
+     "バンビ ライン長",
+     "バンビ 兄ライン"
     ]
    },
    "en": {
-    "summary": "Bamby is reclassified as part of the hyung line rather than the dongsaeng line now that he leads his own Bam line",
+    "summary": "Streaming with the younger two feels like jiggling toys for babies, says Bamby. Among the line leaders, he’s finally at his level",
     "keywords": [
-     "Hyung line",
-     "Dongsaeng line",
-     "Bam line",
-     "Leadership"
+     "line leaders",
+     "older line"
     ],
     "queries": [
-     "Bamby Hyung line Dongsaeng line",
-     "Bamby Hyung line Bam line"
+     "Bamby line leaders",
+     "Bamby older line"
     ]
    },
    "tw": {
-    "summary": "斑比成為斑line的領導者之後，被重新歸類為哥哥line的一員，不再只是弟弟line",
+    "summary": "斑比說和弟弟們直播像在幫嬰兒搖玩具，和各line首領在一起才合自己的水準",
     "keywords": [
-     "哥哥line",
-     "弟弟line",
-     "斑line",
-     "領導者"
+     "各line首領",
+     "哥哥line"
     ],
     "queries": [
-     "斑比 哥哥line 弟弟line",
-     "斑比 哥哥line 斑line"
+     "斑比 各line首領",
+     "斑比 哥哥line"
     ]
    }
   },
   {
    "start": 3612,
-   "ko": "예준·노아·밤비가 피치가 눈을 너무 치켜떴다고 평가한다",
+   "ko": "마리오 파티 캐릭터를 고르며 노아는 와리오, 밤비는 와루이지, 예준은 동키콩을 집고 밤비의 와루이지는 통나무 위 삐에로 같다는 말을 듣는다",
    "ja": {
-    "summary": "イェジュン、ノア、バンビがマリオパーティのキャラクターを選ぶ際、ピーチの目がつり上がりすぎだと評する",
+    "summary": "『マリオパーティ』のキャラ選びで、ノアはワリオ、バンビはワルイージ、イェジュンはドンキーコングを選び、ワルイージが丸太に乗ったピエロのようだと言われる",
     "keywords": [
-     "ピーチ姫",
-     "キャラクター選択",
-     "つり目",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "キャラ選び"
     ],
     "queries": [
-     "イェジュン ピーチ姫 キャラクター選択",
-     "ノア ピーチ姫 つり目"
+     "ノア 『マリオパーティ』",
+     "ノア キャラ選び"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah and Bamby comment that Princess Peach’s eyes look too sharply upturned while choosing characters in Mario Party",
+    "summary": "Picking characters in Mario Party, Noah takes Wario, Yejun Donkey Kong, and Bamby Waluigi, who’s said to look like a clown on stilts",
     "keywords": [
-     "Princess Peach",
-     "Character selection",
-     "Upturned eyes",
-     "Mario Party"
+     "Mario Party",
+     "character select"
     ],
     "queries": [
-     "Yejun Princess Peach Character selection",
-     "Noah Princess Peach Upturned eyes"
+     "Noah Mario Party",
+     "Noah character select"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞和斑比選擇《瑪利歐派對》角色時，評論碧姬公主的眼睛挑得太高、看得有點負擔",
+    "summary": "在《瑪利歐派對》選角色，諾亞選壞利歐、藝俊選咚奇剛、斑比選壞路易吉，還被說像踩高蹺的小丑",
     "keywords": [
-     "碧姬公主",
-     "角色選擇",
-     "上挑眼睛",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "選角"
     ],
     "queries": [
-     "藝俊 碧姬公主 角色選擇",
-     "諾亞 碧姬公主 上挑眼睛"
+     "諾亞 瑪利歐派對",
+     "諾亞 選角"
     ]
    }
   },
@@ -1917,41 +1893,38 @@
   },
   {
    "start": 7675,
-   "ko": "밤비가 아직 슈퍼스타 자격이 없다는 말에 놀림받는다",
+   "ko": "마리오 파티 막판에 별을 살 기회가 왔지만 동전이 모자란 밤비가 아직 슈퍼스타 자격이 없다는 말과 함께 놀림받는다",
    "ja": {
-    "summary": "バンビはマリオパーティで好機を逃し、まだスーパースターになる資格がないと言われてからかわれる",
+    "summary": "『マリオパーティ』終盤、スターを買う機会が来たのにコインが足りないバンビが、まだスーパースターの資格がないと言われからかわれる",
     "keywords": [
-     "スーパースター",
-     "好機を逃す",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "コイン不足"
     ],
     "queries": [
-     "バンビ スーパースター 好機を逃す",
-     "バンビ スーパースター マリオパーティ"
+     "バンビ 『マリオパーティ』",
+     "バンビ コイン不足"
     ]
    },
    "en": {
-    "summary": "Bamby misses an opportunity in Mario Party and gets teased that he still does not have what it takes to be a superstar",
+    "summary": "Late in Mario Party, Bamby reaches the star but hasn’t the coins. “Not yet qualified to be a superstar,” the game says, and the teasing begins",
     "keywords": [
-     "Superstar",
-     "Missed opportunity",
-     "Mario Party"
+     "Mario Party",
+     "out of coins"
     ],
     "queries": [
-     "Bamby Superstar Missed opportunity",
-     "Bamby Superstar Mario Party"
+     "Bamby Mario Party",
+     "Bamby out of coins"
     ]
    },
    "tw": {
-    "summary": "斑比在《瑪利歐派對》中錯失大好機會，被其他人調侃還沒有成為超級巨星的資格",
+    "summary": "《瑪利歐派對》尾聲，斑比有機會買星星卻金幣不足，被遊戲說「還沒有成為超級巨星的資格」而遭取笑",
     "keywords": [
-     "超級巨星",
-     "錯失機會",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "金幣不足"
     ],
     "queries": [
-     "斑比 超級巨星 錯失機會",
-     "斑比 超級巨星 瑪利歐派對"
+     "斑比 瑪利歐派對",
+     "斑比 金幣不足"
     ]
    }
   },
@@ -2042,42 +2015,39 @@
    }
   },
   {
-   "start": 8275,
-   "ko": "예준이 최종 1등을 발표한다",
+   "start": 8165,
+   "ko": "마리오 파티 내내 1등이던 노아가 마지막 보너스에서 쿠파 칸을 많이 밟은 예준에게 역전당해 백덤블링 세리머니를 못 했다고 아쉬워한다",
    "ja": {
-    "summary": "イェジュンはマリオパーティで最後に逆転し、自分が最終的に1位になったという結果を発表する",
+    "summary": "『マリオパーティ』でずっと1位だったノアが、最後のボーナスでクッパマスを多く踏んだイェジュンに逆転され、バク転のセレモニーができなかったと残念がる",
     "keywords": [
-     "最終1位",
-     "逆転勝利",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "逆転"
     ],
     "queries": [
-     "イェジュン 最終1位 逆転勝利",
-     "イェジュン 最終1位 マリオパーティ"
+     "イェジュン 『マリオパーティ』",
+     "イェジュン 逆転"
     ]
    },
    "en": {
-    "summary": "Yejun announces that he has finished in first place after a last-minute change in the final standings of Mario Party",
+    "summary": "Noah led Mario Party all game, until a bonus for landing on Bowser spaces handed Yejun the win. And he’d had a backflip planned to celebrate",
     "keywords": [
-     "Final first place",
-     "Comeback victory",
-     "Mario Party"
+     "Mario Party",
+     "comeback win"
     ],
     "queries": [
-     "Yejun Final first place Comeback victory",
-     "Yejun Final first place Mario Party"
+     "Yejun Mario Party",
+     "Yejun comeback win"
     ]
    },
    "tw": {
-    "summary": "藝俊公布自己在《瑪利歐派對》的最終排名為第一名，成功在遊戲尾聲取得逆轉勝利",
+    "summary": "諾亞在《瑪利歐派對》全程領先，最後卻因庫巴格獎勵被藝俊逆轉，遺憾說原本準備好的後空翻慶祝動作沒機會秀了",
     "keywords": [
-     "最終第一名",
-     "逆轉勝利",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "大逆轉"
     ],
     "queries": [
-     "藝俊 最終第一名 逆轉勝利",
-     "藝俊 最終第一名 瑪利歐派對"
+     "藝俊 瑪利歐派對",
+     "藝俊 大逆轉"
     ]
    }
   },

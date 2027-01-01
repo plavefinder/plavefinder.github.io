@@ -44,41 +44,38 @@
   },
   {
    "start": 352,
-   "ko": "예준·노아·하민이 그게 고백을 거절한 거냐고 되묻는다",
+   "ko": "고백 거절 상황극에서 노아는 네 목소리가 싫다고 차갑게 쏘아붙이고 예준은 거기 학생 돌아가라고 해서 경비 아저씨 같다는 말을 듣는다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、それは告白を断ったということかと聞き返す",
+    "summary": "告白を断る寸劇で、ノアは声が嫌いだと冷たく言い放ち、イェジュンは「そこの学生、帰りなさい」と言って警備員のようだと言われる",
     "keywords": [
-     "告白を断った",
-     "告白",
-     "恋愛の返事"
+     "告白を断る",
+     "寸劇"
     ],
     "queries": [
-     "イェジュン 告白を断った 恋愛の返事",
-     "イェジュン 恋愛の返事 告白"
+     "ノア 告白を断る",
+     "ノア 寸劇"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin ask whether that meant rejecting a confession",
+    "summary": "In a skit about rejecting confessions, Noah coldly says he hates your voice, and Yejun’s “You there, student, go back” makes him sound like a security guard",
     "keywords": [
-     "rejecting a confession",
-     "confession",
-     "confession response"
+     "rejection skit",
+     "security guard"
     ],
     "queries": [
-     "Yejun rejecting a confession confession response",
-     "Yejun confession response rejecting a confession"
+     "Noah rejection skit",
+     "Noah security guard"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟反問那是不是拒絕告白",
+    "summary": "拒絕告白情境劇中，諾亞冷冷說討厭你的聲音，藝俊則說「那位同學請回」，被笑像警衛",
     "keywords": [
      "拒絕告白",
-     "告白",
-     "告白回覆"
+     "情境劇"
     ],
     "queries": [
-     "藝俊 拒絕告白 告白回覆",
-     "藝俊 告白回覆 拒絕告白"
+     "諾亞 拒絕告白",
+     "諾亞 情境劇"
     ]
    }
   },
@@ -163,42 +160,76 @@
    }
   },
   {
-   "start": 894,
-   "ko": "예준이 자기 생일도 모르냐는 놀림을 받는다",
+   "start": 790,
+   "ko": "회원 수와 기록을 읽는 사이에 하민이 자기 생일은 11월 1일이라고 자연스럽게 끼워 넣고 노아는 그러면 숫자가 111이라고 받아 준다",
    "ja": {
-    "summary": "イェジュン、自分の誕生日も知らないのかとからかわれる",
+    "summary": "会員数や記録を読んでいる間に、ハミンが自分の誕生日は11月1日だと自然に差し込み、ノアが数字が111だと乗ってあげる",
     "keywords": [
-     "誕生日",
-     "カムバック成績",
-     "ランキング"
+     "ハミンの誕生日",
+     "さりげない宣伝"
     ],
     "queries": [
-     "イェジュン 誕生日 カムバック成績",
-     "イェジュン 誕生日 ランキング"
+     "ハミン ハミンの誕生日",
+     "ハミン さりげない宣伝"
     ]
    },
    "en": {
-    "summary": "Yejun is teased for not knowing his own birthday",
+    "summary": "Between membership figures and records, Hamin smoothly slips in that his birthday is November 1, and Noah helps out with “That makes 111”",
     "keywords": [
-     "birthday",
-     "comeback results",
-     "rankings"
+     "Hamin’s birthday",
+     "sly plug"
     ],
     "queries": [
-     "Yejun birthday comeback results",
-     "Yejun birthday rankings"
+     "Hamin Hamin’s birthday",
+     "Hamin sly plug"
     ]
    },
    "tw": {
-    "summary": "藝俊被虧連自己生日都不知道",
+    "summary": "大家在唸會員數和紀錄時，河玟自然地插入自己生日是11月1日，諾亞附和說那就是111",
     "keywords": [
-     "生日",
-     "回歸成績",
-     "排行榜"
+     "河玟生日",
+     "偷偷宣傳"
     ],
     "queries": [
-     "藝俊 生日 回歸成績",
-     "藝俊 生日 排行榜"
+     "河玟 河玟生日",
+     "河玟 偷偷宣傳"
+    ]
+   }
+  },
+  {
+   "start": 840,
+   "ko": "예준의 생일을 일부러 틀리며 장난치던 노아가 자기 생일까지 엉뚱하게 말하자 하민이 본인 생일도 모르냐고 진지하게 놀라고 노아는 눈치 좀 챙기라고 한다",
+   "ja": {
+    "summary": "イェジュンの誕生日をわざと間違えてふざけたノアが自分の誕生日まででたらめに言うと、ハミンが本気で驚き、ノアは空気を読めと言う",
+    "keywords": [
+     "誕生日",
+     "ボケ"
+    ],
+    "queries": [
+     "ノア 誕生日",
+     "ノア ボケ"
+    ]
+   },
+   "en": {
+    "summary": "Noah, getting birthdays wrong on purpose, botches even his own. Hamin is sincerely shocked he doesn’t know it, and Noah groans that he should read the room",
+    "keywords": [
+     "birthday",
+     "playing along"
+    ],
+    "queries": [
+     "Noah birthday",
+     "Noah playing along"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞故意說錯藝俊的生日，連自己生日都亂講，河玟認真驚訝他連自己生日都不知道，諾亞叫他看看氣氛",
+    "keywords": [
+     "生日",
+     "裝傻"
+    ],
+    "queries": [
+     "諾亞 生日",
+     "諾亞 裝傻"
     ]
    }
   },
@@ -243,6 +274,117 @@
    }
   },
   {
+   "start": 1066,
+   "ko": "예준은 어떻게 우냐는 질문에 노아가 돌고래라서 랄랄라 하고 운다고 우기고 진짜라며 흉내까지 낸다",
+   "ja": {
+    "summary": "イェジュンはどう鳴くのかと聞かれ、ノアがイルカだから「ラララ」と鳴くのだと言い張り、本当だとまねまでする",
+    "keywords": [
+     "イルカ",
+     "鳴き声"
+    ],
+    "queries": [
+     "ノア イルカ",
+     "ノア 鳴き声"
+    ]
+   },
+   "en": {
+    "summary": "How does Yejun cry? Being a dolphin, he goes “la la la,” insists Noah, demonstrating as proof",
+    "keywords": [
+     "dolphin",
+     "cry"
+    ],
+    "queries": [
+     "Noah dolphin",
+     "Noah cry"
+    ]
+   },
+   "tw": {
+    "summary": "被問藝俊怎麼叫，諾亞硬說他是海豚所以叫「啦啦啦」，還模仿說是真的",
+    "keywords": [
+     "海豚",
+     "叫聲"
+    ],
+    "queries": [
+     "諾亞 海豚",
+     "諾亞 叫聲"
+    ]
+   }
+  },
+  {
+   "start": 1150,
+   "ko": "음악중심 배경이 보성이라고 한 밤비의 말을 두고 노아가 밤비는 일단 뱉고 수습이 안 되면 은호에게 떠넘기는 사람이라고 정리한다",
+   "ja": {
+    "summary": "音楽中心の背景を宝城だと言ったバンビの発言について、ノアがバンビはとりあえず口に出し、収拾がつかなければウノに押しつける人だとまとめる",
+    "keywords": [
+     "バンビ",
+     "とりあえず口に出す"
+    ],
+    "queries": [
+     "ノア バンビ",
+     "ノア とりあえず口に出す"
+    ]
+   },
+   "en": {
+    "summary": "Bamby had said the “Music Core” backdrop was Boseong. Noah explains that he blurts first, and if he can’t fix it, passes it to Eunho",
+    "keywords": [
+     "Bamby",
+     "blurting"
+    ],
+    "queries": [
+     "Noah Bamby",
+     "Noah blurting"
+    ]
+   },
+   "tw": {
+    "summary": "針對斑比說《音樂中心》背景是寶城，諾亞總結斑比是先脫口而出，收拾不了就丟給銀虎的人",
+    "keywords": [
+     "斑比",
+     "先說再說"
+    ],
+    "queries": [
+     "諾亞 斑比",
+     "諾亞 先說再說"
+    ]
+   }
+  },
+  {
+   "start": 1188,
+   "ko": "음악중심 영상에서 예준이 자기가 쓴 일기를 읽는 장면이 나오자 하민이 6시에 일어나 개밥 주고 소밥 주는 시골 일기를 즉석에서 지어낸다",
+   "ja": {
+    "summary": "音楽中心の映像でイェジュンが自分の日記を読む場面に、ハミンが6時に起きて犬と牛に餌をやる田舎の日記を即興で作る",
+    "keywords": [
+     "日記",
+     "アドリブ"
+    ],
+    "queries": [
+     "ハミン 日記",
+     "ハミン アドリブ"
+    ]
+   },
+   "en": {
+    "summary": "As Yejun reads his own diary in the “Music Core” clip, Hamin improvises its contents. Up at six, feed the dog, feed the cow, bring in the peppers if it rains",
+    "keywords": [
+     "diary",
+     "improv"
+    ],
+    "queries": [
+     "Hamin diary",
+     "Hamin improv"
+    ]
+   },
+   "tw": {
+    "summary": "《音樂中心》畫面中藝俊在讀自己的日記，河玟即興編出「六點起床餵狗餵牛」的鄉下日記",
+    "keywords": [
+     "日記",
+     "即興"
+    ],
+    "queries": [
+     "河玟 日記",
+     "河玟 即興"
+    ]
+   }
+  },
+  {
    "start": 1238,
    "ko": "하민이 음악중심용 녹음을 들으며 보컬이 나날이 는다고 칭찬받는다",
    "ja": {
@@ -283,6 +425,43 @@
    }
   },
   {
+   "start": 1374,
+   "ko": "무대 영상을 보던 노아가 저 짧은 순간에 알파카가 뛰어왔다 갔다고 우기며 스쿼트를 시켜 이족 보행이 가능하다고 설명한다",
+   "ja": {
+    "summary": "ステージ映像を見ながらノアが、あの一瞬にアルパカが走ってきて戻ったのだと言い張り、スクワットをさせたので二足歩行できると説明する",
+    "keywords": [
+     "アルパカ",
+     "二足歩行"
+    ],
+    "queries": [
+     "ノア アルパカ",
+     "ノア 二足歩行"
+    ]
+   },
+   "en": {
+    "summary": "In that split second on stage, Noah claims, his alpaca ran in and out. It can walk on two legs now, thanks to all the squats",
+    "keywords": [
+     "alpaca",
+     "two legs"
+    ],
+    "queries": [
+     "Noah alpaca",
+     "Noah two legs"
+    ]
+   },
+   "tw": {
+    "summary": "看舞台影片時，諾亞硬說那一瞬間羊駝跑來又跑走，還說因為讓牠做深蹲所以能用兩腳走路",
+    "keywords": [
+     "羊駝",
+     "雙腳走路"
+    ],
+    "queries": [
+     "諾亞 羊駝",
+     "諾亞 雙腳走路"
+    ]
+   }
+  },
+  {
    "start": 1436,
    "ko": "은호가 기다릴게 무대 때 불이 나오지 않아 아쉬워한 일이 언급된다",
    "ja": {
@@ -317,6 +496,43 @@
     "queries": [
      "銀虎 等你 火焰特效",
      "銀虎 等你"
+    ]
+   }
+  },
+  {
+   "start": 1560,
+   "ko": "무대에서는 범고래였다는 예준이 생선은 동기라 먹지 않는 비건이라고 하자 한우는 잘 먹었지 않냐는 추궁에 육지 놈들은 먹는다고 답한다",
+   "ja": {
+    "summary": "ステージではシャチだったと言うイェジュンが、魚は同期だから食べないビーガンだと主張し、韓牛は食べたと追及されると陸のやつらは食べると答える",
+    "keywords": [
+     "シャチ",
+     "ビーガン"
+    ],
+    "queries": [
+     "イェジュン シャチ",
+     "イェジュン ビーガン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun was an orca on stage, he says, and a vegan who won’t eat fish, his old classmates. And that beef? Land creatures are fair game",
+    "keywords": [
+     "orca",
+     "vegan"
+    ],
+    "queries": [
+     "Yejun orca",
+     "Yejun vegan"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說舞台上的自己是虎鯨，魚是同期所以不吃、是素食者，被質疑明明吃了韓牛，他說陸地上的傢伙可以吃",
+    "keywords": [
+     "虎鯨",
+     "素食"
+    ],
+    "queries": [
+     "藝俊 虎鯨",
+     "藝俊 素食"
     ]
    }
   },
@@ -481,42 +697,113 @@
    }
   },
   {
-   "start": 2246,
-   "ko": "예준·노아·하민이 이 동작을 위해 얼마나 머리를 흔들었는지 털어놓는다",
+   "start": 2166,
+   "ko": "공중에 뜨는 무대 동작의 비법을 묻자 노아가 마법을 썼고 그날 포션을 다 써서 지금은 못 보여 준다며 파란 물약을 먹어야 채워진다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、この動きのためにどれほど頭を振ったか明かす",
+    "summary": "宙に浮くステージの動きの秘訣を聞かれ、ノアが魔法を使い、その日にポーションを使い切ったので今は見せられず、青い薬を飲めば回復すると言う",
     "keywords": [
-     "頭を振った",
-     "The 6th Summer",
-     "音楽中心レビュー"
+     "空中浮遊",
+     "魔法"
     ],
     "queries": [
-     "イェジュン 頭を振った The 6th Summer",
-     "イェジュン 頭を振った 音楽中心レビュー"
+     "ノア 空中浮遊",
+     "ノア 魔法"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin reveal how much head shaking they did for this move",
+    "summary": "How did he float like that on stage? Magic, says Noah, and it used up his whole potion supply. No demo until he drinks more of the blue stuff",
     "keywords": [
-     "head shaking",
-     "The 6th Summer",
-     "Music Core review"
+     "floating",
+     "magic"
     ],
     "queries": [
-     "Yejun head shaking The 6th Summer",
-     "Yejun head shaking Music Core review"
+     "Noah floating",
+     "Noah magic"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟透露為這動作甩頭多少次",
+    "summary": "被問舞台上浮空動作的秘訣，諾亞說是用魔法，那天把藥水用光了所以現在不能示範，要喝藍色藥水才能補充",
     "keywords": [
-     "甩頭",
-     "The 6th Summer",
-     "音樂中心回顧"
+     "浮空",
+     "魔法"
     ],
     "queries": [
-     "藝俊 甩頭 The 6th Summer",
-     "藝俊 甩頭 音樂中心回顧"
+     "諾亞 浮空",
+     "諾亞 魔法"
+    ]
+   }
+  },
+  {
+   "start": 2246,
+   "ko": "지하철 장면의 흔들림을 살리려고 노아가 찰랑이는 머리를 얼마나 흔들었는지 모른다며 온갖 표정을 다 지어 봤다고 한다",
+   "ja": {
+    "summary": "地下鉄の場面の揺れを出すため、ノアがさらさらの髪をどれだけ振ったかわからないと言い、あらゆる表情を試したと話す",
+    "keywords": [
+     "地下鉄の振り",
+     "髪を振る"
+    ],
+    "queries": [
+     "ノア 地下鉄の振り",
+     "ノア 髪を振る"
+    ]
+   },
+   "en": {
+    "summary": "To sell the sway in the subway scene, Noah tossed his flowing hair countless times and tried every expression he had",
+    "keywords": [
+     "subway move",
+     "hair toss"
+    ],
+    "queries": [
+     "Noah subway move",
+     "Noah hair toss"
+    ]
+   },
+   "tw": {
+    "summary": "為了表現地鐵場景的晃動感，諾亞說不知道甩了多少次飄逸的頭髮，各種表情都試過",
+    "keywords": [
+     "地鐵舞步",
+     "甩頭髮"
+    ],
+    "queries": [
+     "諾亞 地鐵舞步",
+     "諾亞 甩頭髮"
+    ]
+   }
+  },
+  {
+   "start": 2284,
+   "ko": "무대에서 하민이 찬 시계를 본 셋이 롤렉스가 뭐냐고 시치미를 떼다가 결국 다음엔 롤렉스로 해 달라고 대표님에게 조른다",
+   "ja": {
+    "summary": "ステージでハミンがつけた時計を見た3人が、ロレックスとは何かととぼけつつ、結局次はロレックスにしてほしいと代表にねだる",
+    "keywords": [
+     "時計",
+     "おねだり"
+    ],
+    "queries": [
+     "ハミン 時計",
+     "ハミン おねだり"
+    ]
+   },
+   "en": {
+    "summary": "Spotting Hamin’s watch on stage, they ask innocently what a Rolex is, and then beg the CEO to make it one next time",
+    "keywords": [
+     "watch",
+     "begging"
+    ],
+    "queries": [
+     "Hamin watch",
+     "Hamin begging"
+    ]
+   },
+   "tw": {
+    "summary": "看到河玟在舞台上戴的錶，三人裝傻問勞力士是什麼，最後還是拜託代表下次換成勞力士",
+    "keywords": [
+     "手錶",
+     "撒嬌"
+    ],
+    "queries": [
+     "河玟 手錶",
+     "河玟 撒嬌"
     ]
    }
   },
@@ -642,9 +929,9 @@
   },
   {
    "start": 2822,
-   "ko": "예준·노아·하민이 소나기가 내리는 모습을 안무에 담고 싶었다고 한다",
+   "ko": "무대에서 천장을 올려다본 건 소나기가 내리는 모습을 표현한 거라고 노아가 설명하고 섬세하다는 말을 듣는다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、夕立の様子を振付に入れたかったと話す",
+    "summary": "ステージで天井を見上げたのは夕立が降る様子を表現したのだとノアが説明し、繊細だと言われる",
     "keywords": [
      "夕立",
      "The 6th Summer",
@@ -656,7 +943,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin say they wanted to depict a sudden rain shower through choreography",
+    "summary": "Noah explains that looking up at the ceiling on stage was him portraying a sudden shower, and is complimented on his subtlety",
     "keywords": [
      "sudden rain shower",
      "The 6th Summer",
@@ -668,7 +955,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟說想把午後陣雨的樣子融入編舞",
+    "summary": "諾亞說明在舞台上抬頭看天花板是在表現驟雨，被稱讚心思細膩",
     "keywords": [
      "午後陣雨",
      "The 6th Summer",
@@ -677,6 +964,43 @@
     "queries": [
      "藝俊 午後陣雨 The 6th Summer",
      "藝俊 午後陣雨 音樂中心回顧"
+    ]
+   }
+  },
+  {
+   "start": 2859,
+   "ko": "스페셜 무대에서 방긋방긋 웃으며 노래하는 밤비를 본 셋이 수사슴이 아니라 꽃사슴으로 변신했다며 귀여워 죽겠다고 한다",
+   "ja": {
+    "summary": "スペシャルステージでにこにこ歌うバンビを見た3人が、雄鹿ではなく花鹿に変身したとかわいさにもだえる",
+    "keywords": [
+     "バンビ",
+     "かわいい"
+    ],
+    "queries": [
+     "ノア バンビ",
+     "ノア かわいい"
+    ]
+   },
+   "en": {
+    "summary": "Watching Bamby beam his way through the special stage, the three melt. He’s gone from stag to little spotted deer, they say",
+    "keywords": [
+     "Bamby",
+     "cute"
+    ],
+    "queries": [
+     "Noah Bamby",
+     "Noah cute"
+    ]
+   },
+   "tw": {
+    "summary": "看到斑比在特別舞台上笑咪咪地唱歌，三人直呼可愛到不行，說他從雄鹿變成梅花鹿了",
+    "keywords": [
+     "斑比",
+     "可愛"
+    ],
+    "queries": [
+     "諾亞 斑比",
+     "諾亞 可愛"
     ]
    }
   },
@@ -717,6 +1041,80 @@
     "queries": [
      "藝俊 海豚老大 The 6th Summer",
      "藝俊 海豚老大 音樂中心回顧"
+    ]
+   }
+  },
+  {
+   "start": 3069,
+   "ko": "무대에서 카메라 방향을 착각한 예준이 민망하지 않게 눈을 살짝 감았다 뜨며 자연스럽게 찾아가자 노아가 프로라고 놀린다",
+   "ja": {
+    "summary": "ステージでカメラの方向を間違えたイェジュンが、目をそっと閉じて開け自然に見つけると、ノアがプロだとからかう",
+    "keywords": [
+     "カメラ目線",
+     "プロ"
+    ],
+    "queries": [
+     "イェジュン カメラ目線",
+     "イェジュン プロ"
+    ]
+   },
+   "en": {
+    "summary": "Having mistaken where the camera was, Yejun closed his eyes for a beat and found it gracefully. What a pro, teases Noah",
+    "keywords": [
+     "camera",
+     "pro"
+    ],
+    "queries": [
+     "Yejun camera",
+     "Yejun pro"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在舞台上搞錯鏡頭方向，輕輕閉眼再睜開自然地找回來，諾亞調侃他真是專業",
+    "keywords": [
+     "鏡頭",
+     "專業"
+    ],
+    "queries": [
+     "藝俊 鏡頭",
+     "藝俊 專業"
+    ]
+   }
+  },
+  {
+   "start": 3137,
+   "ko": "무대에서 은호가 마이크로 총을 쏘는 듯한 동작을 하자 셋이 혼자 공공칠빵을 하고 있다며 몇 번이나 돌려 본다",
+   "ja": {
+    "summary": "ステージでウノがマイクで銃を撃つような動きをすると、3人が1人で「007パン」ゲームをしていると何度も巻き戻して見る",
+    "keywords": [
+     "ウノ",
+     "「007パン」"
+    ],
+    "queries": [
+     "ノア ウノ",
+     "ノア 「007パン」"
+    ]
+   },
+   "en": {
+    "summary": "On stage Eunho makes a move like firing a gun, and the three keep rewinding it, saying he’s playing the 007 bang game by himself",
+    "keywords": [
+     "Eunho",
+     "007 bang"
+    ],
+    "queries": [
+     "Noah Eunho",
+     "Noah 007 bang"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在舞台上做出像開槍的動作，三人說他一個人在玩「007砰」，倒帶看了好幾次",
+    "keywords": [
+     "銀虎",
+     "007遊戲"
+    ],
+    "queries": [
+     "諾亞 銀虎",
+     "諾亞 007遊戲"
     ]
    }
   },
@@ -762,41 +1160,38 @@
   },
   {
    "start": 3352,
-   "ko": "노아가 한 화면에 노아가 두 명이나 보인다는 말이 나온다",
+   "ko": "칠판에서 자기를 세 명이나 찾아낸 노아가 초사이언이 된 자기가 무서워 멤버들이 못 따라오자 알파카가 몰이를 하는 그림이라고 설명한다",
    "ja": {
-    "summary": "ノア、1画面に2人映っていると言われる",
+    "summary": "黒板に自分を3人も見つけたノアが、超サイヤ人になった自分が怖くてメンバーがついて来られず、アルパカが追い立てている絵だと説明する",
     "keywords": [
-     "2人",
-     "ステージレビュー",
-     "メンバーの反応"
+     "黒板の落書き",
+     "アルパカ"
     ],
     "queries": [
-     "ノア 2人 ステージレビュー",
-     "ノア 2人 メンバーの反応"
+     "ノア 黒板の落書き",
+     "ノア アルパカ"
     ]
    },
    "en": {
-    "summary": "Noah is said to appear twice on one screen",
+    "summary": "Noah finds three of himself on the blackboard, and explains the drawing. He’s gone Super Saiyan, the others are too scared to follow, and the alpaca is herding them",
     "keywords": [
-     "twice on one screen",
-     "stage review",
-     "member reactions"
+     "blackboard doodle",
+     "alpaca"
     ],
     "queries": [
-     "Noah twice on one screen stage review",
-     "Noah twice on one screen member reactions"
+     "Noah blackboard doodle",
+     "Noah alpaca"
     ]
    },
    "tw": {
-    "summary": "諾亞被說同個畫面出現兩個人",
+    "summary": "諾亞在黑板上找到三個自己，解釋那幅畫是他變成超級賽亞人太可怕，成員不敢跟上，羊駝在後面趕人",
     "keywords": [
-     "兩個人",
-     "舞台回顧",
-     "成員反應"
+     "黑板塗鴉",
+     "羊駝"
     ],
     "queries": [
-     "諾亞 兩個人 舞台回顧",
-     "諾亞 兩個人 成員反應"
+     "諾亞 黑板塗鴉",
+     "諾亞 羊駝"
     ]
    }
   },
@@ -885,6 +1280,43 @@
    }
   },
   {
+   "start": 3829,
+   "ko": "사이드 레터럴 레이즈 응원법을 밀고 싶은 노아가 밤비가 너무 속상해서 울 것 같다며 단독 콘서트에서만 한 번 하자고 한발 물러선다",
+   "ja": {
+    "summary": "サイドレイズ応援を推したいノアが、バンビが悲しくて泣きそうだからと、単独コンサートで一度だけやろうと譲歩する",
+    "keywords": [
+     "応援法",
+     "サイドレイズ"
+    ],
+    "queries": [
+     "ノア 応援法",
+     "ノア サイドレイズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah still wants the lateral raise fan chant, but as Bamby might cry, he settles for doing it just once at their own concert",
+    "keywords": [
+     "fan chant",
+     "lateral raises"
+    ],
+    "queries": [
+     "Noah fan chant",
+     "Noah lateral raises"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞很想推行側平舉應援法，但怕斑比難過到哭，退讓說只在單獨演唱會做一次",
+    "keywords": [
+     "應援法",
+     "側平舉"
+    ],
+    "queries": [
+     "諾亞 應援法",
+     "諾亞 側平舉"
+    ]
+   }
+  },
+  {
    "start": 3972,
    "ko": "예준·노아·하민이 의과대학에 다니면 의사가 되는 거냐고 플리에게 묻는다",
    "ja": {
@@ -921,6 +1353,43 @@
     "queries": [
      "藝俊 醫學系 醫生",
      "藝俊 醫學系出路 醫生"
+    ]
+   }
+  },
+  {
+   "start": 4047,
+   "ko": "자기 전에 본 영상 중 밤비가 세상이 트루먼 쇼 같다고 길게 말하는데 은호가 어쩌라고요 한마디로 끝내는 장면만 계속 돌려 봤다고 하민이 웃는다",
+   "ja": {
+    "summary": "ハミンが寝る前に、バンビが世界はトゥルーマン・ショーみたいだと長々と話すのをウノが「だから何ですか」の一言で終わらせる場面だけ繰り返し見たと笑う",
+    "keywords": [
+     "「だから何」",
+     "トゥルーマン・ショー"
+    ],
+    "queries": [
+     "ハミン 「だから何」",
+     "ハミン トゥルーマン・ショー"
+    ]
+   },
+   "en": {
+    "summary": "Before bed, Hamin kept replaying one moment, in which Bamby’s long “Truman Show” theory of the world meets Eunho’s “So what?”",
+    "keywords": [
+     "so what",
+     "Truman Show"
+    ],
+    "queries": [
+     "Hamin so what",
+     "Hamin Truman Show"
+    ]
+   },
+   "tw": {
+    "summary": "河玟笑說睡前一直重播同一段，斑比長篇大論說世界像《楚門的世界》，銀虎一句「所以呢」就結束",
+    "keywords": [
+     "所以呢",
+     "楚門的世界"
+    ],
+    "queries": [
+     "河玟 所以呢",
+     "河玟 楚門的世界"
     ]
    }
   },
@@ -1003,38 +1472,75 @@
   },
   {
    "start": 4588,
-   "ko": "예준·노아·하민이 춤을 추다 잠깐 화장실에 다녀오겠다고 한다",
+   "ko": "최고 배속으로 여섯 번째 여름을 춘 예준의 동작이 화장실 급한 사람 같다고 하자 셋이 잠깐 다녀오라며 놀린다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、ダンスの途中でトイレ休憩を告げる",
+    "summary": "最高速で「The 6th Summer」を踊ったイェジュンの動きがトイレを我慢しているようで、行っておいでとからかわれる",
     "keywords": [
-     "トイレ休憩",
-     "ランダム倍速ダンス"
+     "倍速ダンス",
+     "トイレ"
     ],
     "queries": [
-     "イェジュン トイレ休憩 ランダム倍速ダンス",
-     "イェジュン トイレ休憩"
+     "イェジュン 倍速ダンス",
+     "イェジュン トイレ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin announce a quick restroom break mid-dance",
+    "summary": "Yejun dances “The 6th Summer” at top speed and looks like he badly needs the restroom. Go ahead, they tease",
     "keywords": [
-     "restroom break",
-     "random-speed dance"
+     "speed dance",
+     "restroom"
     ],
     "queries": [
-     "Yejun restroom break random-speed dance",
-     "Yejun restroom break"
+     "Yejun speed dance",
+     "Yejun restroom"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟跳舞途中說要去趟廁所",
+    "summary": "藝俊用最高倍速跳〈The 6th Summer〉，動作像急著上廁所，被調侃說快去快回",
     "keywords": [
-     "去趟廁所",
-     "隨機倍速舞蹈"
+     "倍速舞蹈",
+     "廁所"
     ],
     "queries": [
-     "藝俊 去趟廁所 隨機倍速舞蹈",
-     "藝俊 去趟廁所"
+     "藝俊 倍速舞蹈",
+     "藝俊 廁所"
+    ]
+   }
+  },
+  {
+   "start": 4627,
+   "ko": "그 정도는 자기도 한다고 큰소리친 노아의 배속 댄스에 하민이 우리한테 이런 동작이 있었냐며 16번째 여름 같다고 한다",
+   "ja": {
+    "summary": "それくらい自分もできると豪語したノアの倍速ダンスに、ハミンがこんな動きあったっけ、16番目の夏みたいだと言う",
+    "keywords": [
+     "倍速ダンス",
+     "別物の動き"
+    ],
+    "queries": [
+     "ノア 倍速ダンス",
+     "ノア 別物の動き"
+    ]
+   },
+   "en": {
+    "summary": "Noah brags that he can manage that speed too. Did we ever have moves like that? asks Hamin. It looks more like the sixteenth summer",
+    "keywords": [
+     "speed dance",
+     "sixteenth summer"
+    ],
+    "queries": [
+     "Noah speed dance",
+     "Noah sixteenth summer"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞誇口這種程度他也會，結果河玟看完問我們有這種動作嗎，說像「第十六個夏天」",
+    "keywords": [
+     "倍速舞蹈",
+     "第十六個夏天"
+    ],
+    "queries": [
+     "諾亞 倍速舞蹈",
+     "諾亞 第十六個夏天"
     ]
    }
   },
@@ -1233,42 +1739,76 @@
    }
   },
   {
-   "start": 5594,
-   "ko": "예준·노아·하민이 곡의 긴박함을 살리려면 소리를 세게 뱉어야 했다고 한다",
+   "start": 5582,
+   "ko": "옥구슬 같은 목소리의 예준이 후렴을 더 세게 씹어 뱉으라는 디렉팅을 백 번쯤 들은 끝에 흑화한 범고래 예준으로 바뀌었다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、曲の切迫感を出すには強く声を出す必要があったと言う",
+    "summary": "玉のような声のイェジュンが、サビをもっと強く噛みつくように歌えという指示を100回ほど聞いた末、闇落ちしたシャチのイェジュンになったと話す",
     "keywords": [
-     "強く声を出す",
-     "The 6th Summer",
-     "レコーディング"
+     "録音秘話",
+     "シャチ"
     ],
     "queries": [
-     "イェジュン 強く声を出す The 6th Summer",
-     "イェジュン 強く声を出す レコーディング"
+     "イェジュン 録音秘話",
+     "イェジュン シャチ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin say they had to deliver forceful vocals to capture the song’s urgency",
+    "summary": "Silken-voiced Yejun was told about a hundred times to bite harder into the chorus, until he darkened into orca Yejun",
     "keywords": [
-     "forceful vocals",
-     "The 6th Summer",
-     "vocal recording"
+     "recording story",
+     "orca"
     ],
     "queries": [
-     "Yejun forceful vocals The 6th Summer",
-     "Yejun forceful vocals vocal recording"
+     "Yejun recording story",
+     "Yejun orca"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟說為表現歌曲緊迫感，必須把聲音用力送出",
+    "summary": "聲音如玉珠的藝俊，被指導副歌要唱得更狠大約一百次，最後黑化成虎鯨藝俊",
     "keywords": [
-     "把聲音用力送出",
-     "The 6th Summer",
-     "錄音"
+     "錄音花絮",
+     "虎鯨"
     ],
     "queries": [
-     "藝俊 把聲音用力送出 The 6th Summer",
-     "藝俊 把聲音用力送出 錄音"
+     "藝俊 錄音花絮",
+     "藝俊 虎鯨"
+    ]
+   }
+  },
+  {
+   "start": 5690,
+   "ko": "하민이 푸른 하늘이 마치 눈물 같아에 버터를 바르라고 가르치자 따라 한 예준이 카페 사장님 같다는 말을 듣고 계속 교정을 받는다",
+   "ja": {
+    "summary": "ハミンが「青い空がまるで涙みたい」をバターを塗るように歌えと教えるが、まねしたイェジュンがカフェの店長みたいだと言われ何度も直される",
+    "keywords": [
+     "ラップ指導",
+     "カフェの店長"
+    ],
+    "queries": [
+     "ハミン ラップ指導",
+     "ハミン カフェの店長"
+    ]
+   },
+   "en": {
+    "summary": "Hamin teaches them to butter up his rap line, but Yejun’s attempt comes out like a café owner, and the corrections keep coming",
+    "keywords": [
+     "rap lesson",
+     "café owner"
+    ],
+    "queries": [
+     "Hamin rap lesson",
+     "Hamin café owner"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教大家把自己的饒舌詞唱得像塗了奶油，藝俊模仿卻被說像咖啡廳老闆，一直被糾正",
+    "keywords": [
+     "饒舌課",
+     "咖啡廳老闆"
+    ],
+    "queries": [
+     "河玟 饒舌課",
+     "河玟 咖啡廳老闆"
     ]
    }
   },
@@ -1393,42 +1933,76 @@
    }
   },
   {
-   "start": 6342,
-   "ko": "예준·노아·하민이 원하는 느낌이 안 나오면 무조건 컷을 했다고 한다",
+   "start": 6318,
+   "ko": "여섯 번째 여름 녹음에서 불러 본 적 없는 창법 때문에 사실 자기가 복병이었다고 예준이 이실직고하자 노아는 그걸 말할까 말까 했다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、求める雰囲気が出なければ必ず録音を中断したと話す",
+    "summary": "「The 6th Summer」の録音で、歌ったことのない歌い方のせいで実は自分が足を引っ張ったとイェジュンが白状し、ノアは言おうか迷っていたと話す",
     "keywords": [
-     "録音を中断",
-     "The 6th Summer",
-     "レコーディング"
+     "録音秘話",
+     "白状"
     ],
     "queries": [
-     "イェジュン 録音を中断 The 6th Summer",
-     "イェジュン 録音を中断 レコーディング"
+     "イェジュン 録音秘話",
+     "イェジュン 白状"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin say they always cut the recording if the desired feeling was missing",
+    "summary": "Yejun confesses that on “The 6th Summer,” with its unfamiliar vocal style, he was the one who held things up. Noah had been wondering whether to mention it",
     "keywords": [
-     "cut the recording",
-     "The 6th Summer",
-     "vocal recording"
+     "recording story",
+     "confession"
     ],
     "queries": [
-     "Yejun cut the recording The 6th Summer",
-     "Yejun cut the recording vocal recording"
+     "Yejun recording story",
+     "Yejun confession"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟說只要感覺不對就立刻喊卡錄音",
+    "summary": "藝俊坦承錄〈The 6th Summer〉時因為是沒唱過的唱腔，自己才是難關，諾亞說本來還在猶豫要不要講",
     "keywords": [
-     "喊卡錄音",
-     "The 6th Summer",
-     "錄音"
+     "錄音花絮",
+     "坦白"
     ],
     "queries": [
-     "藝俊 喊卡錄音 The 6th Summer",
-     "藝俊 錄音 The 6th Summer"
+     "藝俊 錄音花絮",
+     "藝俊 坦白"
+    ]
+   }
+  },
+  {
+   "start": 6342,
+   "ko": "하루에 세 곡을 녹음해도 시간이 충분하다고 라면까지 먹으며 여유를 부리던 노아가 한 곡 만에 시간이 다 가자 자만했다고 반성했다고 한다",
+   "ja": {
+    "summary": "1日で3曲録音しても余裕だとラーメンまで食べていたノアが、1曲で時間切れになり、うぬぼれていたと反省したと話す",
+    "keywords": [
+     "録音秘話",
+     "うぬぼれ"
+    ],
+    "queries": [
+     "ハミン 録音秘話",
+     "ハミン うぬぼれ"
+    ]
+   },
+   "en": {
+    "summary": "Three songs in a day? Plenty of time, said Noah over ramyeon. One song ate it all up, and he admitted he’d been cocky",
+    "keywords": [
+     "recording story",
+     "overconfidence"
+    ],
+    "queries": [
+     "Hamin recording story",
+     "Hamin overconfidence"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞本來說一天錄三首綽綽有餘還悠哉吃泡麵，結果一首就把時間用光，反省自己太自大",
+    "keywords": [
+     "錄音花絮",
+     "自大"
+    ],
+    "queries": [
+     "河玟 錄音花絮",
+     "河玟 自大"
     ]
    }
   },
@@ -1543,6 +2117,43 @@
     "queries": [
      "藝俊 記事本 The 6th Summer",
      "藝俊 記事本 錄音"
+    ]
+   }
+  },
+  {
+   "start": 6656,
+   "ko": "노아가 만든 Dear. PLLI의 첫 가이드는 샤우팅이 넘치는 마초 버전이었다며 직접 들려주다가 취객 아니냐는 댓글을 받는다",
+   "ja": {
+    "summary": "ノアが作った「Dear. PLLI」の最初のガイドはシャウトだらけのマッチョ版だったと自ら再現し、酔っ払いかというコメントをもらう",
+    "keywords": [
+     "「Dear. PLLI」",
+     "ガイド音源"
+    ],
+    "queries": [
+     "ノア 「Dear. PLLI」",
+     "ノア ガイド音源"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s first guide track for “Dear. PLLI” was all macho shouting. He recreates it, and a comment asks if that’s a drunk guy",
+    "keywords": [
+     "Dear. PLLI",
+     "guide track"
+    ],
+    "queries": [
+     "Noah Dear. PLLI",
+     "Noah guide track"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞重現〈Dear. PLLI〉最初的導唱，是滿滿嘶吼的猛男版本，被留言問是不是喝醉的人",
+    "keywords": [
+     "〈Dear. PLLI〉",
+     "導唱"
+    ],
+    "queries": [
+     "諾亞 〈Dear. PLLI〉",
+     "諾亞 導唱"
     ]
    }
   },

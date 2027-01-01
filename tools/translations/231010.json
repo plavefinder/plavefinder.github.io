@@ -89,88 +89,113 @@
    }
   },
   {
-   "start": 534,
-   "ko": "은호가 연휴에 맛있는 걸 먹었냐는 질문에 간헐적 단식 중이라고 답한다",
+   "start": 514,
+   "ko": "은호가 5명이 하는 게임을 멤버들과 용병 한 명으로 하자며 밤비만 쏙 빼자 밤비가 5명인데 왜 나를 빼냐고 억울해한다",
    "ja": {
-    "summary": "ウノは連休中に何かおいしいものを食べたかと尋ねられ、今は間欠的断食をしていると答える",
+    "summary": "5人用のゲームをメンバー4人と傭兵1人でやろうと言うウノに、外されたバンビが5人なのになぜ自分を抜くのかと悔しがる",
     "keywords": [
-     "間欠的断食",
-     "連休中の食事",
-     "秋夕",
-     "食習慣"
+     "ゲーム",
+     "仲間外れ"
     ],
     "queries": [
-     "ウノ 間欠的断食 連休中の食事",
-     "ウノ 間欠的断食 秋夕"
+     "ウノ ゲーム",
+     "ウノ 仲間外れ"
     ]
    },
    "en": {
-    "summary": "When asked whether he enjoyed any delicious food during the holiday, Eunho replies that he is currently doing intermittent fasting",
+    "summary": "For a five-player game, Eunho proposes four members plus a hired hand, leaving out Bamby. There are five of us, why am I out? protests Bamby",
     "keywords": [
-     "Intermittent fasting",
-     "Holiday food",
-     "Chuseok",
-     "Eating habits"
+     "game",
+     "left out"
     ],
     "queries": [
-     "Eunho Intermittent fasting Holiday food",
-     "Eunho Intermittent fasting Chuseok"
+     "Eunho game",
+     "Eunho left out"
     ]
    },
    "tw": {
-    "summary": "銀虎被問到連假有沒有吃好吃的東西，回答自己目前正在進行間歇性斷食",
+    "summary": "銀虎說要找四名成員加一個傭兵玩五人遊戲，獨漏斑比，他委屈問明明有五個人為什麼不算他",
     "keywords": [
-     "間歇性斷食",
-     "連假飲食",
-     "中秋",
-     "飲食習慣"
+     "遊戲",
+     "被排除"
     ],
     "queries": [
-     "銀虎 間歇性斷食 連假飲食",
-     "銀虎 間歇性斷食 中秋"
+     "銀虎 遊戲",
+     "銀虎 被排除"
+    ]
+   }
+  },
+  {
+   "start": 545,
+   "ko": "13시간 간헐적 단식 중이라는 은호에게 하민이 그럼 오래 자면 되는 거 아니냐고 허점을 찌르고 은호는 자기가 13레벨이라고 한다",
+   "ja": {
+    "summary": "13時間の間欠的断食中だと言うウノに、ハミンが長く寝ればいいだけではと突っ込み、ウノは自分はレベル13だと言う",
+    "keywords": [
+     "間欠的断食",
+     "レベル13"
+    ],
+    "queries": [
+     "ウノ 間欠的断食",
+     "ウノ レベル13"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is fasting 13 hours a day. So just sleep a lot? asks Hamin, finding the loophole. Eunho counts himself level 13",
+    "keywords": [
+     "intermittent fasting",
+     "level 13"
+    ],
+    "queries": [
+     "Eunho intermittent fasting",
+     "Eunho level 13"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己在做13小時間歇性斷食，河玟一語道破那睡久一點不就好了，銀虎則自稱13級",
+    "keywords": [
+     "間歇性斷食",
+     "13級"
+    ],
+    "queries": [
+     "銀虎 間歇性斷食",
+     "銀虎 13級"
     ]
    }
   },
   {
    "start": 710,
-   "ko": "밤비가 추석에는 갈비를 많이 먹어서 운동도 했다고 한다",
+   "ko": "편식이 없는 밤비는 주는 만큼 다 먹는데 엄마가 갈비를 비우면 채워 주고 또 채워 줘서 추석 내내 말도 안 되게 먹고 운동까지 했다고 한다",
    "ja": {
-    "summary": "バンビは秋夕に母親がたくさん用意してくれたカルビなどを食べ、休みの間にも運動をしたと話す",
+    "summary": "好き嫌いがなく出された分は全部食べるバンビが、母がカルビを空けるたびに足すので、秋夕はあり得ないほど食べて運動までしたと話す",
     "keywords": [
      "秋夕",
-     "カルビ",
-     "母親の料理",
-     "運動"
+     "カルビ"
     ],
     "queries": [
-     "バンビ 秋夕 カルビ",
-     "バンビ 秋夕 母親の料理"
+     "バンビ 秋夕",
+     "バンビ カルビ"
     ]
    },
    "en": {
-    "summary": "Bamby says he ate plenty of galbi prepared by his mother over Chuseok and also exercised during the holiday",
+    "summary": "Bamby finishes whatever he’s served, and over Chuseok his mom refilled the galbi every time he emptied it. He ate an absurd amount and had to work out",
     "keywords": [
      "Chuseok",
-     "Galbi",
-     "Mother’s cooking",
-     "Exercise"
+     "galbi"
     ],
     "queries": [
-     "Bamby Chuseok Galbi",
-     "Bamby Chuseok Mother’s cooking"
+     "Bamby Chuseok",
+     "Bamby galbi"
     ]
    },
    "tw": {
-    "summary": "斑比說中秋節時吃了媽媽準備的大量排骨等料理，也有趁連假期間做運動",
+    "summary": "不挑食的斑比說給多少吃多少，中秋時媽媽只要他吃完排骨就一直補，結果吃到誇張還得去運動",
     "keywords": [
      "中秋",
-     "排骨",
-     "媽媽做的菜",
-     "運動"
+     "排骨"
     ],
     "queries": [
-     "斑比 中秋 排骨",
-     "斑比 中秋 媽媽做的菜"
+     "斑比 中秋",
+     "斑比 排骨"
     ]
    }
   },
@@ -262,44 +287,38 @@
   },
   {
    "start": 1021,
-   "ko": "밤비·은호·하민이 한글날 577돌을 맞아 500년 전 언어를 상상한다",
+   "ko": "한글날을 맞아 진행자 하민이 방송이 끝날 때까지 외국어 금지를 선언하고 어기면 머리 위에서 한글 블록이 떨어지는 벌칙을 건다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンはハングル制定577周年を迎え、500年前の人々がどんな言語を使っていたのか想像する",
+    "summary": "ハングルの日にちなみ進行役のハミンが配信終了まで外国語禁止を宣言し、破ると頭上からハングルのブロックが落ちる罰をつける",
     "keywords": [
      "ハングルの日",
-     "577周年",
-     "500年前",
-     "言語"
+     "外国語禁止"
     ],
     "queries": [
-     "バンビ ハングルの日 577周年",
-     "ウノ ハングルの日 500年前"
+     "ハミン ハングルの日",
+     "ハミン 外国語禁止"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin mark the 577th Hangul anniversary and imagine what language people might have used five hundred years ago",
+    "summary": "For Hangeul Day, host Hamin bans foreign words until the stream ends. Break the rule, and Hangeul blocks fall on your head",
     "keywords": [
-     "Hangul Day",
-     "577th anniversary",
-     "500 years ago",
-     "Language"
+     "Hangeul Day",
+     "no foreign words"
     ],
     "queries": [
-     "Bamby Hangul Day 577th anniversary",
-     "Eunho Hangul Day 500 years ago"
+     "Hamin Hangeul Day",
+     "Hamin no foreign words"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟迎接韓文日577週年，想像五百年前的人們究竟使用什麼語言溝通",
+    "summary": "迎接韓文日，主持人河玟宣布直播結束前禁用外來語，違規就會有韓文積木從頭頂掉下來",
     "keywords": [
      "韓文日",
-     "577週年",
-     "五百年前",
-     "語言"
+     "禁用外來語"
     ],
     "queries": [
-     "斑比 韓文日 577週年",
-     "銀虎 韓文日 五百年前"
+     "河玟 韓文日",
+     "河玟 禁用外來語"
     ]
    }
   },
@@ -348,44 +367,38 @@
   },
   {
    "start": 1249,
-   "ko": "은호가 래퍼를 음악 안에서 빠르게 말하는 사람으로 풀어 소개받는다",
+   "ko": "외국어 금지 때문에 래퍼를 래퍼라고 못 부르자 은호를 음악 박자에 맞춰 빠르게 말하는 사람이라고 돌려 설명하다 결국 음유 시인이 된다",
    "ja": {
-    "summary": "ウノは外国語禁止の企画でラッパーという言葉の代わりに、音楽に合わせて早く話す人と説明される",
+    "summary": "外国語禁止でラッパーと言えず、ウノを「音楽の拍に合わせて速く話す人」と説明し、ついには吟遊詩人と呼ぶ",
     "keywords": [
-     "ラッパー",
-     "早口",
      "外国語禁止",
-     "言い換え"
+     "吟遊詩人"
     ],
     "queries": [
-     "ウノ ラッパー 早口",
-     "ウノ ラッパー 外国語禁止"
+     "ウノ 外国語禁止",
+     "ウノ 吟遊詩人"
     ]
    },
    "en": {
-    "summary": "During the no-foreign-language challenge, Eunho is introduced as someone who speaks quickly to music instead of being called a rapper",
+    "summary": "With “rapper” off limits, Eunho is described as one who speaks quickly to music, and ends up a wandering bard",
     "keywords": [
-     "Rapper",
-     "Fast speech",
-     "Foreign language ban",
-     "Paraphrasing"
+     "no foreign words",
+     "bard"
     ],
     "queries": [
-     "Eunho Rapper Fast speech",
-     "Eunho Rapper Foreign language ban"
+     "Eunho no foreign words",
+     "Eunho bard"
     ]
    },
    "tw": {
-    "summary": "禁止使用外語的挑戰中，銀虎的饒舌歌手身分被改成用純韓語解釋，在音樂節奏中快速說話的人",
+    "summary": "因為禁用外來語不能說rapper，大家把銀虎形容成「跟著節拍快速說話的人」，最後變成吟遊詩人",
     "keywords": [
-     "饒舌歌手",
-     "快速說話",
-     "禁止外語",
-     "改述"
+     "禁用外來語",
+     "吟遊詩人"
     ],
     "queries": [
-     "銀虎 饒舌歌手 快速說話",
-     "銀虎 饒舌歌手 禁止外語"
+     "銀虎 禁用外來語",
+     "銀虎 吟遊詩人"
     ]
    }
   },
@@ -612,44 +625,38 @@
   },
   {
    "start": 2168,
-   "ko": "밤비·은호·하민이 밤말을 늑대가 듣는다는 엉뚱한 속담을 만든다",
+   "ko": "몸으로 표현한 속담을 맞히던 은호가 낮말은 새가 듣고 밤말은 쥐 대신 늑대가 듣는다고 외친다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが昼の話は鳥が聞き夜の話はネズミが聞くということわざを、夜はオオカミと答えてしまう",
+    "summary": "体で表したことわざを当てるウノが、「昼の言葉は鳥が聞き、夜の言葉は鼠が聞く」の鼠を狼と答えてしまう",
     "keywords": [
-     "昼の話",
-     "夜の話",
-     "オオカミ",
-     "ネズミ"
+     "ことわざ",
+     "狼"
     ],
     "queries": [
-     "バンビ 昼の話 夜の話",
-     "ウノ 昼の話 オオカミ"
+     "ウノ ことわざ",
+     "ウノ 狼"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin invent a mistaken proverb in which wolves hear nighttime words instead of mice, while birds hear daytime words",
+    "summary": "Guessing a proverb about birds hearing daytime words and mice hearing those at night, Eunho declares it’s wolves that listen at night",
     "keywords": [
-     "Daytime words",
-     "Nighttime words",
-     "Wolves",
-     "Mice"
+     "proverb",
+     "wolf"
     ],
     "queries": [
-     "Bamby Daytime words Nighttime words",
-     "Eunho Daytime words Wolves"
+     "Eunho proverb",
+     "Eunho wolf"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟將白天的話鳥會聽見、晚上的話老鼠會聽見的韓國諺語，答成晚上的話狼會聽見",
+    "summary": "猜諺語「白天的話鳥聽，晚上的話老鼠聽」時，銀虎把老鼠喊成了狼",
     "keywords": [
-     "白天的話",
-     "晚上的話",
-     "狼",
-     "老鼠"
+     "諺語",
+     "狼"
     ],
     "queries": [
-     "斑比 白天的話 晚上的話",
-     "銀虎 白天的話 狼"
+     "銀虎 諺語",
+     "銀虎 狼"
     ]
    }
   },
@@ -698,130 +705,149 @@
   },
   {
    "start": 2311,
-   "ko": "밤비·은호·하민이 새우등 대신 새우전이 터지는 오답을 내놓는다",
+   "ko": "하민이 온몸으로 표현한 속담에 고래 싸움에 새우전 터진다는 오답이 나오고 하민의 원숭이 흉내까지 아무도 이해하지 못한다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンがクジラの争いでエビの背が裂けるということわざを、エビのチヂミが裂けると誤答する",
+    "summary": "ハミンが全身で表したことわざに「クジラの喧嘩でエビのチヂミがはじける」という誤答が出て、ハミンの物まねも誰も理解できない",
     "keywords": [
-     "クジラの争い",
-     "エビの背",
-     "エビのチヂミ",
-     "誤答"
+     "ことわざ",
+     "珍回答"
     ],
     "queries": [
-     "バンビ クジラの争い エビの背",
-     "ウノ クジラの争い エビのチヂミ"
+     "ハミン ことわざ",
+     "ハミン 珍回答"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin misquote the proverb about a shrimp’s back bursting during a whale fight, saying shrimp pancakes burst instead",
+    "summary": "Hamin throws his whole body into a proverb and gets the answer “in a whale fight, the shrimp pancake bursts.” Nobody can make sense of his mimicry",
     "keywords": [
-     "Whale fight",
-     "Shrimp’s back",
-     "Shrimp pancake",
-     "Wrong answer"
+     "proverb",
+     "wrong answer"
     ],
     "queries": [
-     "Bamby Whale fight Shrimp’s back",
-     "Eunho Whale fight Shrimp pancake"
+     "Hamin proverb",
+     "Hamin wrong answer"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟把鯨魚打架殃及蝦背裂開的韓國諺語，錯答成蝦子煎餅裂開",
+    "summary": "河玟用全身表演諺語，被猜成「鯨魚打架，蝦餅爆開」，他的模仿也沒人看得懂",
     "keywords": [
-     "鯨魚打架",
-     "蝦背",
-     "蝦子煎餅",
-     "錯答"
+     "諺語",
+     "神回答"
     ],
     "queries": [
-     "斑比 鯨魚打架 蝦背",
-     "銀虎 鯨魚打架 蝦子煎餅"
+     "河玟 諺語",
+     "河玟 神回答"
     ]
    }
   },
   {
    "start": 2501,
-   "ko": "밤비·은호·하민이 굼벵이를 거쳐 번데기 앞에서 주름 잡는다는 속담을 찾아낸다",
+   "ko": "꿈틀거리는 하민을 보고 지렁이, 굼벵이까지 나온 뒤 정답이 번데기 앞에서 주름 잡는다로 밝혀지자 은호와 밤비가 이걸 어떻게 맞히냐고 항의한다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンは幼虫かと迷いながら、さなぎの前でしわを寄せるという韓国のことわざにたどり着く",
+    "summary": "うごめくハミンを見てミミズや地虫まで出た後、正解が「さなぎの前でしわを作る」だとわかり、ウノとバンビがどう当てろというのかと抗議する",
     "keywords": [
-     "さなぎ",
-     "しわ",
-     "幼虫",
-     "ことわざ"
+     "ことわざ",
+     "さなぎ"
     ],
     "queries": [
-     "バンビ さなぎ しわ",
-     "ウノ さなぎ 幼虫"
+     "ハミン ことわざ",
+     "ハミン さなぎ"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin first consider a grub before reaching the Korean proverb about showing off wrinkles in front of a pupa",
+    "summary": "Hamin’s wriggling draws guesses of worms and grubs. The answer is “wrinkling up before a chrysalis,” and Eunho and Bamby protest that no one could get that",
     "keywords": [
-     "Pupa",
-     "Wrinkles",
-     "Grub",
-     "Korean proverb"
+     "proverb",
+     "chrysalis"
     ],
     "queries": [
-     "Bamby Pupa Wrinkles",
-     "Eunho Pupa Grub"
+     "Hamin proverb",
+     "Hamin chrysalis"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟先猜測是幼蟲，最後找到在蛹面前顯擺皺紋、比喻在行家面前賣弄的韓國諺語",
+    "summary": "看河玟扭來扭去，大家猜蚯蚓、猜蟲，結果答案是「在蛹面前擠皺紋」，銀虎和斑比抗議這誰猜得到",
     "keywords": [
-     "蛹",
-     "皺紋",
-     "幼蟲",
-     "班門弄斧"
+     "諺語",
+     "蛹"
     ],
     "queries": [
-     "斑比 蛹 皺紋",
-     "銀虎 蛹 幼蟲"
+     "河玟 諺語",
+     "河玟 蛹"
     ]
    }
   },
   {
    "start": 2618,
-   "ko": "밤비·은호·하민이 얼굴에 수박씨 뱉기에서 웃는 얼굴에 침 못 뱉는다는 답을 떠올린다",
+   "ko": "은호의 동작을 보던 밤비와 하민이 얼굴에 수박씨 뱉기, 수박 깨끗하게 핥아먹기, 얌전한 고양이까지 엉뚱한 답만 늘어놓는다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが顔にスイカの種を吹き付ける動きを見て、笑顔には唾を吐けないということわざを思い付く",
+    "summary": "ウノの動きを見たバンビとハミンが、顔にスイカの種を飛ばす、スイカをきれいになめるなど見当違いの答えばかり並べる",
     "keywords": [
-     "スイカの種",
-     "唾を吐く",
-     "笑顔",
-     "ことわざ"
+     "ことわざ",
+     "珍回答"
     ],
     "queries": [
-     "バンビ スイカの種 唾を吐く",
-     "ウノ スイカの種 笑顔"
+     "ウノ ことわざ",
+     "ウノ 珍回答"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin move from guessing watermelon seeds spat at a face to the proverb about not spitting at a smiling face",
+    "summary": "Eunho acts out proverbs, and Bamby and Hamin offer only oddities, from spitting melon seeds at a face to licking a watermelon clean",
     "keywords": [
-     "Watermelon seeds",
-     "Spitting",
-     "Smiling face",
-     "Proverb"
+     "proverb",
+     "wrong answers"
     ],
     "queries": [
-     "Bamby Watermelon seeds Spitting",
-     "Eunho Watermelon seeds Smiling face"
+     "Eunho proverb",
+     "Eunho wrong answers"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟從往臉上吐西瓜籽的猜測，聯想到無法對笑臉吐口水的韓國諺語",
+    "summary": "看著銀虎的動作，斑比和河玟淨猜些「往臉上吐西瓜籽」「把西瓜舔乾淨」之類離譜答案",
     "keywords": [
-     "西瓜籽",
-     "吐口水",
-     "笑臉",
-     "諺語"
+     "諺語",
+     "神回答"
     ],
     "queries": [
-     "斑比 西瓜籽 吐口水",
-     "銀虎 西瓜籽 笑臉"
+     "銀虎 諺語",
+     "銀虎 神回答"
+    ]
+   }
+  },
+  {
+   "start": 2695,
+   "ko": "몸짓을 본 하민이 봉구잠 창문 두드린다라는 처음 듣는 속담을 외치는데 정답은 자다가 봉창 두드린다였다",
+   "ja": {
+    "summary": "ジェスチャーを見たハミンが「ボング寝、窓をたたく」という聞いたことのないことわざを叫ぶが、正解は「寝ぼけて障子窓をたたく」だった",
+    "keywords": [
+     "ことわざ",
+     "珍回答"
+    ],
+    "queries": [
+     "ハミン ことわざ",
+     "ハミン 珍回答"
+    ]
+   },
+   "en": {
+    "summary": "Hamin shouts a proverb nobody has ever heard, “Bonggu sleeps, knocks on the window.” The answer was “knocking on the paper window in one’s sleep”",
+    "keywords": [
+     "proverb",
+     "wrong answer"
+    ],
+    "queries": [
+     "Hamin proverb",
+     "Hamin wrong answer"
+    ]
+   },
+   "tw": {
+    "summary": "看到動作的河玟喊出從沒聽過的諺語「Bonggu睡覺敲窗戶」，正解其實是「睡到一半敲紙窗」",
+    "keywords": [
+     "諺語",
+     "神回答"
+    ],
+    "queries": [
+     "河玟 諺語",
+     "河玟 神回答"
     ]
    }
   },
@@ -870,87 +896,75 @@
   },
   {
    "start": 2904,
-   "ko": "밤비·은호·하민이 정국의 Seven을 맞히다가 세븐틴이라고 외친다",
+   "ko": "한국어로 번역한 팝송 가사를 듣고 정국의 Seven임을 알아챈 은호가 신나서 정국 선배님의 세븐틴이라고 외친다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが翻訳された歌詞から曲名を当てるゲームで、ジョングクのSevenをSEVENTEENと叫んでしまう",
+    "summary": "韓国語に訳した洋楽の歌詞を聞いてジョングクの「Seven」だと気づいたウノが、興奮して「ジョングク先輩のSEVENTEEN」と叫ぶ",
     "keywords": [
-     "ジョングク",
-     "Seven",
-     "SEVENTEEN",
-     "曲名当て"
+     "歌詞当て",
+     "「Seven」"
     ],
     "queries": [
-     "バンビ ジョングク Seven",
-     "ウノ ジョングク SEVENTEEN"
+     "ウノ 歌詞当て",
+     "ウノ 「Seven」"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin try to identify Jungkook’s Seven from translated lyrics but shout Seventeen instead during the song quiz",
+    "summary": "Hearing translated lyrics, Eunho recognizes Jungkook’s “Seven” and, in his excitement, yells “Jungkook’s SEVENTEEN!”",
     "keywords": [
-     "Jungkook",
-     "Seven",
-     "Seventeen",
-     "Song quiz"
+     "lyric quiz",
+     "Seven"
     ],
     "queries": [
-     "Bamby Jungkook Seven",
-     "Eunho Jungkook Seventeen"
+     "Eunho lyric quiz",
+     "Eunho Seven"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟在看翻譯歌詞猜歌名的遊戲中，猜到柾國的Seven卻喊成Seventeen",
+    "summary": "聽到翻成韓文的歌詞，銀虎認出是柾國的〈Seven〉，興奮之下喊成「柾國前輩的SEVENTEEN」",
     "keywords": [
-     "Jungkook",
-     "Seven",
-     "Seventeen",
-     "猜歌名"
+     "猜歌詞",
+     "〈Seven〉"
     ],
     "queries": [
-     "斑比 Jungkook Seven",
-     "銀虎 Jungkook Seventeen"
+     "銀虎 猜歌詞",
+     "銀虎 〈Seven〉"
     ]
    }
   },
   {
    "start": 3034,
-   "ko": "밤비·은호·하민이 Loving You Girl 제목을 알고도 가수 이름에서 막힌다",
+   "ko": "Loving You Girl이라는 제목은 맞혔지만 가수 이름을 페달, 페더 아들, 페더 윌리엄까지 부르며 헤맨다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンは曲名Loving You Girlを思い出したものの、歌手の名前が出てこず何度も言い直す",
+    "summary": "「Loving You Girl」という曲名は当てたものの、歌手名がペダル、フェザーの息子、フェザー・ウィリアムと迷走する",
     "keywords": [
-     "Loving You Girl",
-     "Peder Elias",
-     "歌手名",
-     "曲名当て"
+     "歌詞当て",
+     "歌手名"
     ],
     "queries": [
-     "バンビ Loving You Girl Peder Elias",
-     "ウノ Loving You Girl 歌手名"
+     "ウノ 歌詞当て",
+     "ウノ 歌手名"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin know the title Loving You Girl but repeatedly stumble over Peder Elias’s name while trying to answer",
+    "summary": "They get the title “Loving You Girl,” then flail at the singer’s name, from Pedal to Peder’s son to Peder William",
     "keywords": [
-     "Loving You Girl",
-     "Peder Elias",
-     "Artist name",
-     "Song quiz"
+     "lyric quiz",
+     "singer’s name"
     ],
     "queries": [
-     "Bamby Loving You Girl Peder Elias",
-     "Eunho Loving You Girl Artist name"
+     "Eunho lyric quiz",
+     "Eunho singer’s name"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟知道歌名是Loving You Girl，卻卡在歌手Peder Elias的名字，反覆嘗試發音",
+    "summary": "猜中歌名〈Loving You Girl〉，歌手名字卻從Pedal、Peder兒子一路猜到Peder William",
     "keywords": [
-     "Loving You Girl",
-     "Peder Elias",
-     "歌手名字",
-     "猜歌名"
+     "猜歌詞",
+     "歌手名"
     ],
     "queries": [
-     "斑比 Loving You Girl Peder Elias",
-     "銀虎 Loving You Girl 歌手名字"
+     "銀虎 猜歌詞",
+     "銀虎 歌手名"
     ]
    }
   },
@@ -1084,131 +1098,187 @@
    }
   },
   {
-   "start": 3656,
-   "ko": "밤비·은호·하민이 플리들도 아는 말로 칭찬 감옥을 꼽는다",
+   "start": 3513,
+   "ko": "좋댓구알을 외국어 없이 설명하려던 셋이 수영할 때 쓰는 동그란 것까지 들먹이고 은호의 발음은 점점 위험해진다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが新しく覚えた言葉の中で、PLLIもみんな知っているものとして褒め監獄を挙げる",
+    "summary": "「いいね・コメント・登録・通知」の略語を外国語なしで説明しようとする3人が、水泳で使う丸いものまで持ち出し、ウノの発音はどんどん危うくなる",
     "keywords": [
-     "褒め監獄",
-     "新語",
-     "流行語",
-     "PLLI"
+     "外国語禁止",
+     "略語"
     ],
     "queries": [
-     "バンビ 褒め監獄 新語",
-     "ウノ 褒め監獄 流行語"
+     "ウノ 外国語禁止",
+     "ウノ 略語"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin discuss newly learned expressions and name praise prison as an expression that all PLLI already know",
+    "summary": "How do you explain the slang for “like, comment, subscribe” without foreign words? They resort to “that round thing for swimming,” while Eunho’s pronunciation grows riskier",
     "keywords": [
-     "Praise prison",
-     "Slang",
-     "Trendy expressions",
-     "PLLI"
+     "no foreign words",
+     "slang"
     ],
     "queries": [
-     "Bamby Praise prison Slang",
-     "Eunho Praise prison Trendy expressions"
+     "Eunho no foreign words",
+     "Eunho slang"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟談到最近學會的詞語，列舉所有PLLI都知道的稱讚監獄",
+    "summary": "三人想不用外來語解釋「按讚留言訂閱」的縮寫，連「游泳時用的圓圓的東西」都搬出來，銀虎的發音也越來越危險",
     "keywords": [
-     "稱讚監獄",
-     "新詞",
-     "流行用語",
-     "PLLI"
+     "禁用外來語",
+     "縮寫"
     ],
     "queries": [
-     "斑比 稱讚監獄 新詞",
-     "銀虎 稱讚監獄 流行用語"
+     "銀虎 禁用外來語",
+     "銀虎 縮寫"
     ]
    }
   },
   {
-   "start": 3749,
-   "ko": "밤비·은호·하민이 사연을 읽다 긴장해서 입이 먼저 나간 순간을 설명한다",
+   "start": 3656,
+   "ko": "요즘 배운 신조어로 칭찬 감옥을 꼽은 하민이 직접 만든 유행어 논중화물도 소개하자 밤비와 은호가 원래 있는 말인 줄 알았다고 놀란다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンがラジオのお便りを読む時に緊張して、三日坊主を意味する決心3日を決心3時間と言った話をする",
+    "summary": "最近覚えた新語に「褒め言葉の監獄」を挙げたハミンが、自作の流行語「ノンジュンファムル」も紹介し、2人がもともとある言葉だと思っていたと驚く",
     "keywords": [
-     "決心3時間",
-     "決心3日",
-     "ラジオのお便り",
-     "言い間違い"
+     "新語",
+     "ハミンの造語"
     ],
     "queries": [
-     "バンビ 決心3時間 決心3日",
-     "ハミン 決心3時間 ラジオのお便り"
+     "ハミン 新語",
+     "ハミン ハミンの造語"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin explain how nerves while reading a radio message caused the expression three-day resolve to come out as three-hour resolve",
+    "summary": "Hamin offers “compliment prison” as a new word, along with his own coinage, “nonjunghwamul.” The other two had thought it was a real expression",
     "keywords": [
-     "Three-hour resolve",
-     "Three-day resolve",
-     "Radio message",
-     "Verbal slip"
+     "slang",
+     "Hamin’s coinage"
     ],
     "queries": [
-     "Bamby Three-hour resolve Three-day resolve",
-     "Hamin Three-hour resolve Radio message"
+     "Hamin slang",
+     "Hamin Hamin’s coinage"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟解釋讀電台投稿時因為太緊張，將決心三天的慣用語說成決心三小時",
+    "summary": "河玟舉出新學的流行語「稱讚監獄」，也介紹自創的「Nonjunghwamul」，另外兩人驚訝說一直以為本來就有這個詞",
     "keywords": [
-     "決心三小時",
-     "決心三天",
-     "電台投稿",
+     "流行語",
+     "河玟自創"
+    ],
+    "queries": [
+     "河玟 流行語",
+     "河玟 河玟自創"
+    ]
+   }
+  },
+  {
+   "start": 3739,
+   "ko": "라디오에서 사연을 읽던 하민이 너무 긴장해 작심삼일을 작심 3시간이라고 읽었다고 털어놓자 은호는 목소리에 심취해 내용을 못 들었다고 한다",
+   "ja": {
+    "summary": "ラジオで投稿を読んでいたハミンが、緊張のあまり「三日坊主」を「3時間坊主」と読んだと打ち明け、ウノは声に聞き惚れて内容を覚えていないと言う",
+    "keywords": [
+     "ラジオ",
+     "言い間違い"
+    ],
+    "queries": [
+     "ハミン ラジオ",
+     "ハミン 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Nerves made Hamin read “resolve lasting three days” as “three hours” on the radio, he confesses. Eunho was too taken with his voice to notice",
+    "keywords": [
+     "radio",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Hamin radio",
+     "Hamin slip of the tongue"
+    ]
+   },
+   "tw": {
+    "summary": "河玟坦白在廣播唸投稿時太緊張，把「三天打魚」唸成「三小時」，銀虎說自己聽聲音聽得太陶醉沒注意內容",
+    "keywords": [
+     "廣播",
      "口誤"
     ],
     "queries": [
-     "斑比 決心三小時 決心三天",
-     "河玟 決心三小時 電台投稿"
+     "河玟 廣播",
+     "河玟 口誤"
     ]
    }
   },
   {
    "start": 3927,
-   "ko": "밤비·은호·하민이 비담을 자연스럽게 쓴 문장을 고른다",
+   "ko": "신조어 시험 첫 문제로 비담이 나오자 뜻을 모르는 밤비가 날씨가 안 좋으니 비가 오려나 하는 느낌이라며 당당하게 찍는다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが容姿担当を略したビダムという新語のクイズで、自然に使われている例文を選ぶ",
+    "summary": "新語テストの最初に「ビダム」が出て、意味を知らないバンビが、天気が悪くて雨が降りそうという感じだと堂々と勘で答える",
     "keywords": [
-     "ビダム",
-     "容姿担当",
-     "略語",
-     "例文"
+     "新語テスト",
+     "勘"
     ],
     "queries": [
-     "バンビ ビダム 容姿担当",
-     "ウノ ビダム 略語"
+     "バンビ 新語テスト",
+     "バンビ 勘"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin look for the natural usage of Bidam, a Korean abbreviation meaning the member responsible for visuals",
+    "summary": "The slang test opens with “bidam.” With no idea what it means, Bamby boldly guesses it’s about the weather looking like rain",
     "keywords": [
-     "Bidam",
-     "Visual position",
-     "Abbreviation",
-     "Example sentence"
+     "slang test",
+     "guessing"
     ],
     "queries": [
-     "Bamby Bidam Visual position",
-     "Eunho Bidam Abbreviation"
+     "Bamby slang test",
+     "Bamby guessing"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟在新詞問答中，選擇縮寫Bidam（顏值擔當）用得最自然的例句",
+    "summary": "流行語測驗第一題考「bidam」，不懂意思的斑比大膽猜是天氣不好快下雨的感覺",
     "keywords": [
-     "Bidam",
-     "顏值擔當",
-     "縮寫",
-     "例句"
+     "流行語測驗",
+     "亂猜"
     ],
     "queries": [
-     "斑比 Bidam 顏值擔當",
-     "銀虎 Bidam 縮寫"
+     "斑比 流行語測驗",
+     "斑比 亂猜"
+    ]
+   }
+  },
+  {
+   "start": 4001,
+   "ko": "쓰라벨이 나오자 밤비가 아리아리랑 쓰라쓰라벨이냐며 공포 영화의 스릴 벨이라고 확신하지만 완전히 빗나간다",
+   "ja": {
+    "summary": "「スラベル」が出ると、バンビがアリランの節で歌いながらホラー映画のスリルのことだと確信するが、大外れする",
+    "keywords": [
+     "新語テスト",
+     "珍回答"
+    ],
+    "queries": [
+     "バンビ 新語テスト",
+     "バンビ 珍回答"
+    ]
+   },
+   "en": {
+    "summary": "Next up, “sseu-ra-bel.” Bamby sings it to the tune of “Arirang,” decides it’s the thrill of a horror film, and is entirely wrong",
+    "keywords": [
+     "slang test",
+     "wrong answer"
+    ],
+    "queries": [
+     "Bamby slang test",
+     "Bamby wrong answer"
+    ]
+   },
+   "tw": {
+    "summary": "看到「sseurabel」，斑比用〈阿里郎〉的調子唱了起來，深信是恐怖片的驚悚感，結果完全猜錯",
+    "keywords": [
+     "流行語測驗",
+     "神回答"
+    ],
+    "queries": [
+     "斑比 流行語測驗",
+     "斑比 神回答"
     ]
    }
   },
@@ -1256,177 +1326,187 @@
    }
   },
   {
-   "start": 4214,
-   "ko": "밤비·은호·하민이 네넴띤을 소스로 쓸지 대답으로 쓸지 헷갈려 한다",
+   "start": 4207,
+   "ko": "비빔면을 뜻하는 네넴띤을 본 밤비가 마음에 드는 남자를 보고 내 냄띤이야라고 하는 애교 말이라고 풀이한다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが、ビビン麺を文字の形で崩したネット表記「ネネムティン」をクイズで考え、返事や恋人を指す言葉だと勘違いする",
+    "summary": "ビビン麺を意味する「ネネムティン」を見たバンビが、気に入った男性に使う甘えた言葉だと解説する",
     "keywords": [
-     "ネネムティン",
-     "ビビン麺",
-     "ソース",
-     "返事",
-     "Nenemttin bibimmyeon"
+     "新語テスト",
+     "珍解釈"
     ],
     "queries": [
-     "バンビ ネネムティン ビビン麺",
-     "ウノ ネネムティン ソース"
+     "バンビ 新語テスト",
+     "バンビ 珍解釈"
     ]
    },
    "en": {
-    "summary": "In a slang quiz, Bamby, Eunho and Hamin puzzle over “Nenemttin,” a lookalike spelling of bibimmyeon, guessing it’s a reply or means “my boyfriend”",
+    "summary": "Nenemttin is slang for bibim noodles. Bamby explains it as a cutesy way to call a guy you fancy “my man”",
     "keywords": [
-     "Nenemttin",
-     "Bibim noodles",
-     "Sauce",
-     "Reply",
-     "Nenemttin bibimmyeon boyfriend"
+     "slang test",
+     "misreading"
     ],
     "queries": [
-     "Bamby Nenemttin Bibim noodles",
-     "Eunho Nenemttin Sauce"
+     "Bamby slang test",
+     "Bamby misreading"
     ]
    },
    "tw": {
-    "summary": "在新詞測驗中，斑比、銀虎和河玟猜Nenemttin的意思，這其實是韓文bibimmyeon（拌麵）的字形梗，卻被猜成答話或男朋友的稱呼",
+    "summary": "看到其實是指拌麵的流行語「nenemttin」，斑比解釋成對喜歡的男生撒嬌時說的「我的男人」",
     "keywords": [
-     "Nenemttin",
-     "韓式拌麵",
-     "醬料",
-     "回答",
-     "Nenemttin bibimmyeon 男朋友"
+     "流行語測驗",
+     "亂解釋"
     ],
     "queries": [
-     "斑比 Nenemttin 韓式拌麵",
-     "銀虎 Nenemttin 醬料"
+     "斑比 流行語測驗",
+     "斑比 亂解釋"
     ]
    }
   },
   {
-   "start": 4407,
-   "ko": "밤비·은호·하민이 애빼시가 애교 빼면 시체라는 뜻을 배운다",
+   "start": 4273,
+   "ko": "아바라의 뜻을 아껴 쓰고 바꿔 쓰고로 추측하던 밤비가 갑자기 아이스 바닐라 라떼임을 깨닫고 이번 시험 첫 정답을 확신한다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが新語クイズの答え合わせを行い、エペシは愛嬌を除けば死体という意味だと学ぶ",
+    "summary": "「アバラ」の意味を節約標語の略だと推測していたバンビが、突然アイスバニララテだと気づき、正解を確信する",
     "keywords": [
-     "エペシ",
-     "愛嬌",
-     "略語",
-     "新語クイズ"
+     "新語テスト",
+     "アイスバニララテ"
     ],
     "queries": [
-     "バンビ エペシ 愛嬌",
-     "ウノ エペシ 略語"
+     "バンビ 新語テスト",
+     "バンビ アイスバニララテ"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin learn that the Korean abbreviation Aeppaesi literally means a corpse without aegyo while reviewing the quiz answers",
+    "summary": "Is “abara” a thrift slogan? Bamby wonders, until it dawns on him. Iced vanilla latte! At last, an answer he’s sure of",
     "keywords": [
-     "Aeppaesi",
-     "Aegyo",
-     "Abbreviation",
-     "Slang quiz"
+     "slang test",
+     "iced vanilla latte"
     ],
     "queries": [
-     "Bamby Aeppaesi Aegyo",
-     "Eunho Aeppaesi Abbreviation"
+     "Bamby slang test",
+     "Bamby iced vanilla latte"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟核對新詞問答的答案，學到Aeppaesi的縮寫意思是少了撒嬌就像屍體",
+    "summary": "斑比本來猜「abara」是節約標語的縮寫，突然領悟是冰香草拿鐵，終於有把握答對一題",
     "keywords": [
-     "Aeppaesi",
-     "撒嬌",
-     "縮寫",
-     "新詞問答"
+     "流行語測驗",
+     "冰香草拿鐵"
     ],
     "queries": [
-     "斑比 Aeppaesi 撒嬌",
-     "銀虎 Aeppaesi 縮寫"
+     "斑比 流行語測驗",
+     "斑比 冰香草拿鐵"
+    ]
+   }
+  },
+  {
+   "start": 4362,
+   "ko": "신조어 시험에서 30점을 받은 밤비가 해설에서 애빼시가 애교 빼면 시체, 네넴띤이 비빔면이라는 걸 배우며 충격받는다",
+   "ja": {
+    "summary": "新語テストで30点のバンビが、解説で「エペシ」は愛嬌を抜いたら死体、「ネネムティン」はビビン麺だと知って衝撃を受ける",
+    "keywords": [
+     "新語テスト",
+     "30点"
+    ],
+    "queries": [
+     "バンビ 新語テスト",
+     "バンビ 30点"
+    ]
+   },
+   "en": {
+    "summary": "With 30 points on the slang test, Bamby learns from the key that “aeppaesi” is “a corpse without aegyo” and “nenemttin” is bibim noodles. He is stunned",
+    "keywords": [
+     "slang test",
+     "30 points"
+    ],
+    "queries": [
+     "Bamby slang test",
+     "Bamby 30 points"
+    ]
+   },
+   "tw": {
+    "summary": "流行語測驗只拿30分的斑比，看解說才知道「aeppaesi」是「不撒嬌就是屍體」、「nenemttin」是拌麵，大受衝擊",
+    "keywords": [
+     "流行語測驗",
+     "30分"
+    ],
+    "queries": [
+     "斑比 流行語測驗",
+     "斑比 30分"
     ]
    }
   },
   {
    "start": 4615,
-   "ko": "밤비·은호·하민이 휴대폰이 간당간당한 상황에 맞는 표현을 추측한다",
+   "ko": "신조어 보배의 뜻을 모르는 은호가 휴대폰이 간당간당하다는 예문에 미니 먼치킨 고양이를 떠올리다가 보조 배터리인 걸 뒤늦게 안다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンがスマートフォンの充電が残りわずかな状況の例文を読み、そこに合う新語を推測する",
+    "summary": "新語「ポベ」がわからないウノが、スマホの電池が切れそうという例文からマンチカンの猫を思い浮かべ、後でモバイルバッテリーだと知る",
     "keywords": [
-     "スマートフォン",
-     "バッテリー残量",
-     "充電器",
-     "新語クイズ"
+     "新語テスト",
+     "モバイルバッテリー"
     ],
     "queries": [
-     "バンビ スマートフォン バッテリー残量",
-     "ウノ スマートフォン 充電器"
+     "ウノ 新語テスト",
+     "ウノ モバイルバッテリー"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin read a situation where a phone’s battery is nearly empty and try to guess the appropriate slang",
+    "summary": "Stumped by “bobae,” and a sentence on a dying phone, Eunho somehow lands on munchkin cats. It means a power bank, he learns too late",
     "keywords": [
-     "Mobile phone",
-     "Low battery",
-     "Charger",
-     "Slang quiz"
+     "slang test",
+     "power bank"
     ],
     "queries": [
-     "Bamby Mobile phone Low battery",
-     "Eunho Mobile phone Charger"
+     "Eunho slang test",
+     "Eunho power bank"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟讀到手機電量快耗盡的情境例句，試著推理最適合填入的新詞",
+    "summary": "不懂流行語「bobae」的銀虎，看到手機快沒電的例句竟聯想到曼赤肯貓，後來才知道是行動電源",
     "keywords": [
-     "手機",
-     "電量不足",
-     "充電器",
-     "新詞問答"
+     "流行語測驗",
+     "行動電源"
     ],
     "queries": [
-     "斑比 手機 電量不足",
-     "銀虎 手機 充電器"
+     "銀虎 流行語測驗",
+     "銀虎 行動電源"
     ]
    }
   },
   {
    "start": 4844,
-   "ko": "밤비·은호·하민이 누가 나를 물로 보느냐는 답을 맞힌다",
+   "ko": "눈물보가 누가 물어본 사람의 줄임말인 걸 짐작한 은호가 누가 나를 물로 보느냐로 풀고는 밤비를 보듯이 보는 거라고 설명한다",
    "ja": {
-    "summary": "バンビ、ウノ、ハミンが自分を水のように見るという韓国語の表現を、誰が自分を見くびるのかという意味で当てる",
+    "summary": "「ヌンムルボ」を「誰が俺をなめてるのか」と解いたウノが、自分がバンビを見るような目のことだと説明する",
     "keywords": [
-     "水に見る",
-     "見くびる",
-     "慣用表現",
-     "正解"
+     "新語テスト",
+     "なめる"
     ],
     "queries": [
-     "バンビ 水に見る 見くびる",
-     "ウノ 水に見る 慣用表現"
+     "ウノ 新語テスト",
+     "ウノ なめる"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin guess the correct phrase asking who is looking down on them, using the Korean idiom comparing someone to water",
+    "summary": "Eunho decodes “nunmulbo” as “who’s looking down on me,” and explains it’s the way he looks at Bamby",
     "keywords": [
-     "Seen as water",
-     "Being underestimated",
-     "Idiom",
-     "Correct answer"
+     "slang test",
+     "looking down"
     ],
     "queries": [
-     "Bamby Seen as water Being underestimated",
-     "Eunho Seen as water Idiom"
+     "Eunho slang test",
+     "Eunho looking down"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎和河玟猜出誰把我看成水這句韓語慣用語，正確意思是誰敢小看我",
+    "summary": "銀虎把「nunmulbo」解成「誰把我看扁」，還說明就是自己看斑比的那種眼神",
     "keywords": [
-     "看成水",
-     "小看",
-     "慣用語",
-     "正確答案"
+     "流行語測驗",
+     "看扁"
     ],
     "queries": [
-     "斑比 看成水 小看",
-     "銀虎 看成水 慣用語"
+     "銀虎 流行語測驗",
+     "銀虎 看扁"
     ]
    }
   },
@@ -1470,6 +1550,43 @@
     "queries": [
      "銀虎 七十分 新詞問答",
      "銀虎 七十分 計分"
+    ]
+   }
+  },
+  {
+   "start": 5010,
+   "ko": "소확행은 소소하지만 확실한 행복이라고 자신하던 은호가 해설에서 행복이 아니라 횡령이라는 걸 보고 이건 나쁜 말 아니냐고 어이없어한다",
+   "ja": {
+    "summary": "「ソファケン」は小さいけれど確かな幸せだと自信満々だったウノが、解説で幸せではなく「横領」だと知り、悪い言葉ではとあきれる",
+    "keywords": [
+     "新語テスト",
+     "横領"
+    ],
+    "queries": [
+     "ウノ 新語テスト",
+     "ウノ 横領"
+    ]
+   },
+   "en": {
+    "summary": "Eunho is sure “sohwakhaeng” ends in “happiness.” The key says “embezzlement,” small but certain. Isn’t that a bad thing? he gapes",
+    "keywords": [
+     "slang test",
+     "embezzlement"
+    ],
+    "queries": [
+     "Eunho slang test",
+     "Eunho embezzlement"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎自信滿滿說「小確幸」就是小而確實的幸福，解說卻寫是「小而確實的侵占」，傻眼說這不是壞話嗎",
+    "keywords": [
+     "流行語測驗",
+     "侵占"
+    ],
+    "queries": [
+     "銀虎 流行語測驗",
+     "銀虎 侵占"
     ]
    }
   },
@@ -1518,44 +1635,38 @@
   },
   {
    "start": 5117,
-   "ko": "하민이 눈물보의 뜻을 맞히는 차례가 된다",
+   "ko": "신조어 시험을 보는 하민이 힌트를 달라고 하자 형들이 눈물보, 누가 물어본 사람을 연발하며 놀리고 하민은 고나리자를 모나리자 친척쯤으로 짐작한다",
    "ja": {
-    "summary": "ハミンが新語クイズに挑戦する番となり、ほかのメンバーからヌンムルボという略語の意味を当てるよう促される",
+    "summary": "新語テストに挑むハミンに、兄たちが「誰が聞いた？」を意味する「ヌンムルボ」を連発してからかい、ハミンは「コナリジャ」をモナリザの親戚くらいに考える",
     "keywords": [
-     "ヌンムルボ",
-     "略語",
-     "新語クイズ",
-     "挑戦"
+     "新語テスト",
+     "モナリザ"
     ],
     "queries": [
-     "ハミン ヌンムルボ 略語",
-     "ハミン ヌンムルボ 新語クイズ"
+     "ハミン 新語テスト",
+     "ハミン モナリザ"
     ]
    },
    "en": {
-    "summary": "It is Hamin’s turn to attempt the slang quiz, and the others encourage him to figure out the Korean abbreviation Nunmulbo",
+    "summary": "As Hamin takes the slang test, his hyungs keep teasing him with “nunmulbo,” or “who asked?” He figures “gonarija” must be related to the Mona Lisa",
     "keywords": [
-     "Nunmulbo",
-     "Abbreviation",
-     "Slang quiz",
-     "Challenge"
+     "slang test",
+     "Mona Lisa"
     ],
     "queries": [
-     "Hamin Nunmulbo Abbreviation",
-     "Hamin Nunmulbo Slang quiz"
+     "Hamin slang test",
+     "Hamin Mona Lisa"
     ]
    },
    "tw": {
-    "summary": "輪到河玟挑戰新詞問答，其他成員在旁加油，要他猜出韓語縮寫Nunmulbo的涵義",
+    "summary": "河玟挑戰流行語測驗時，哥哥們一直用「nunmulbo（誰問你了）」逗他，他則以為「gonarija」是蒙娜麗莎的親戚",
     "keywords": [
-     "Nunmulbo",
-     "縮寫",
-     "新詞問答",
-     "挑戰"
+     "流行語測驗",
+     "蒙娜麗莎"
     ],
     "queries": [
-     "河玟 Nunmulbo 縮寫",
-     "河玟 Nunmulbo 新詞問答"
+     "河玟 流行語測驗",
+     "河玟 蒙娜麗莎"
     ]
    }
   },
@@ -1609,44 +1720,38 @@
   },
   {
    "start": 5532,
-   "ko": "하민이 형에게 무조건 3번을 고르라는 조언을 듣는다",
+   "ko": "마지막 문제에서 은호가 무조건 3번이라고 우겨 하민이 따라 찍었다가 틀리고 은호는 하민에게 미안하다고 한다",
    "ja": {
-    "summary": "ハミンが新語クイズの最後の難しい問題を考えていると、兄からとにかく選択肢の3番を選べと助言される",
+    "summary": "最後の問題でウノが絶対3番だと言い張り、従ったハミンが間違え、ウノが謝る",
     "keywords": [
-     "3番",
-     "選択肢",
-     "当てずっぽう",
-     "新語クイズ"
+     "新語テスト",
+     "誤答"
     ],
     "queries": [
-     "ハミン 3番 選択肢",
-     "ハミン 3番 当てずっぽう"
+     "ハミン 新語テスト",
+     "ハミン 誤答"
     ]
    },
    "en": {
-    "summary": "As Hamin struggles with the last difficult slang question, an older member advises him to choose option three no matter what",
+    "summary": "On the last question, Eunho swears it’s number three. Hamin goes with it, gets it wrong, and Eunho has to say sorry",
     "keywords": [
-     "Option three",
-     "Multiple choice",
-     "Guessing",
-     "Slang quiz"
+     "slang test",
+     "wrong answer"
     ],
     "queries": [
-     "Hamin Option three Multiple choice",
-     "Hamin Option three Guessing"
+     "Hamin slang test",
+     "Hamin wrong answer"
     ]
    },
    "tw": {
-    "summary": "河玟為新詞問答的最後一題傷腦筋時，聽到哥哥給他的建議是無論如何都選第三個選項",
+    "summary": "最後一題銀虎一口咬定是3號，河玟跟著選結果答錯，銀虎只好道歉",
     "keywords": [
-     "第三選項",
-     "選擇題",
-     "猜答案",
-     "新詞問答"
+     "流行語測驗",
+     "答錯"
     ],
     "queries": [
-     "河玟 第三選項 選擇題",
-     "河玟 第三選項 猜答案"
+     "河玟 流行語測驗",
+     "河玟 答錯"
     ]
    }
   },
@@ -1737,45 +1842,39 @@
    }
   },
   {
-   "start": 5961,
-   "ko": "밤비가 신조어에서 점수를 잃어 꼴등 후보로 꼽힌다",
+   "start": 5874,
+   "ko": "최종 결과를 앞두고 밤비가 1등은 자기라고 자신하자 은호가 꼴등은 신조어에서 너무 깎인 밤비라고 해 밤비도 인정한다",
    "ja": {
-    "summary": "バンビは新語クイズで大きく点数を落としたとして総合最下位の候補に挙げられ、本人もその予想を認める",
+    "summary": "最終結果を前に1位は自分だと自信満々のバンビに、ウノが新語で点を落としすぎたバンビが最下位だと言い、バンビも認める",
     "keywords": [
-     "最下位予想",
-     "新語クイズ",
-     "減点",
-     "総合順位"
+     "順位予想",
+     "最下位"
     ],
     "queries": [
-     "バンビ 最下位予想 新語クイズ",
-     "バンビ 最下位予想 減点"
+     "バンビ 順位予想",
+     "バンビ 最下位"
     ]
    },
    "en": {
-    "summary": "Bamby is considered likely to finish last overall after losing many points in the slang quiz, and he accepts the prediction",
+    "summary": "Bamby predicts he’ll place first. Eunho puts him last, given how the slang test went, and even Bamby concedes the point",
     "keywords": [
-     "Last-place prediction",
-     "Slang quiz",
-     "Lost points",
-     "Overall ranking"
+     "predictions",
+     "last place"
     ],
     "queries": [
-     "Bamby Last-place prediction Slang quiz",
-     "Bamby Last-place prediction Lost points"
+     "Bamby predictions",
+     "Bamby last place"
     ]
    },
    "tw": {
-    "summary": "斑比因為在新詞問答中失去太多分數，被猜測可能是總成績最後一名，自己也認同這項預測",
+    "summary": "最終結果公布前，斑比自信說第一是自己，銀虎卻說在流行語扣太多分的斑比會墊底，連斑比也承認",
     "keywords": [
-     "最後一名預測",
-     "新詞問答",
-     "失分",
-     "總排名"
+     "排名預測",
+     "墊底"
     ],
     "queries": [
-     "斑比 最後一名預測 新詞問答",
-     "斑比 最後一名預測 失分"
+     "斑比 排名預測",
+     "斑比 墊底"
     ]
    }
   },
@@ -1862,6 +1961,43 @@
     "queries": [
      "銀虎 得獎感言 固有韓文詞語",
      "銀虎 得獎感言 第一名"
+    ]
+   }
+  },
+  {
+   "start": 6278,
+   "ko": "사자성어 대결을 가볍게 하자더니 무전취식, 논중화물, 오병이요에 이어 밤비가 감원이사까지 지어내자 하민이 채팅 핑계로 끊어 버린다",
+   "ja": {
+    "summary": "四字熟語対決で無銭飲食や造語まで飛び出し、バンビがでたらめな四字熟語を作ると、ハミンがうまく進行を切る",
+    "keywords": [
+     "四字熟語",
+     "でたらめ"
+    ],
+    "queries": [
+     "バンビ 四字熟語",
+     "バンビ でたらめ"
+    ]
+   },
+   "en": {
+    "summary": "A four-character idiom battle slides from “dine and dash” into made-up words. When Bamby invents his own, Hamin cuts it off like a pro",
+    "keywords": [
+     "idioms",
+     "made-up words"
+    ],
+    "queries": [
+     "Bamby idioms",
+     "Bamby made-up words"
+    ]
+   },
+   "tw": {
+    "summary": "四字成語對決從「無錢飲食」開始走樣，連自創詞都出來，斑比亂編一通後被河玟俐落喊停",
+    "keywords": [
+     "四字成語",
+     "亂編"
+    ],
+    "queries": [
+     "斑比 四字成語",
+     "斑比 亂編"
     ]
    }
   },
@@ -1991,6 +2127,43 @@
     "queries": [
      "河玟 主持功力 進步神速",
      "河玟 主持功力 忙內"
+    ]
+   }
+  },
+  {
+   "start": 6852,
+   "ko": "마지막 곡 여섯 번째 여름은 순우리말로만 가사를 썼다고 자랑하는 은호에게 밤비와 하민이 일곱 번의 여름 라스 고라며 영어가 있다고 우긴다",
+   "ja": {
+    "summary": "最後の曲「The 6th Summer」は純粋な韓国語だけで歌詞を書いたと誇るウノに、バンビとハミンが「イルゴプ…Let’s go」だと英語があると言い張る",
+    "keywords": [
+     "韓国語の歌詞",
+     "からかい"
+    ],
+    "queries": [
+     "ウノ 韓国語の歌詞",
+     "ウノ からかい"
+    ]
+   },
+   "en": {
+    "summary": "Eunho proudly notes that “The 6th Summer” is written entirely in Korean. Bamby and Hamin insist it contains “let’s go”",
+    "keywords": [
+     "Korean-only lyrics",
+     "teasing"
+    ],
+    "queries": [
+     "Eunho Korean-only lyrics",
+     "Eunho teasing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎自豪說最後一首〈The 6th Summer〉歌詞全用純韓文寫成，斑比和河玟卻硬說裡面有「let’s go」",
+    "keywords": [
+     "純韓文歌詞",
+     "調侃"
+    ],
+    "queries": [
+     "銀虎 純韓文歌詞",
+     "銀虎 調侃"
     ]
    }
   },

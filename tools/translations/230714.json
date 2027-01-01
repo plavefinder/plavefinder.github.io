@@ -78,38 +78,38 @@
   },
   {
    "start": 500,
-   "ko": "밤비가 혼자서도 직접 방송을 진행해야 한다며 마음을 다잡는다",
+   "ko": "혼자 하는 방송이 어색한 밤비가 데뷔 후 최고의 순간과 지우고 싶은 흑역사를 꼽는 콘텐츠를 준비해 왔다고 한다",
    "ja": {
-    "summary": "バンビ、一人でも自分で進行する必要があると気を引き締める",
+    "summary": "1人配信に落ち着かないバンビが、デビュー後最高の瞬間と消したい黒歴史を選ぶ企画を用意してきたと言う",
     "keywords": [
-     "自分で進行",
-     "気を引き締める"
+     "最高の瞬間",
+     "黒歴史"
     ],
     "queries": [
-     "バンビ 自分で進行 気を引き締める",
-     "バンビ 自分で進行"
+     "バンビ 最高の瞬間",
+     "バンビ 黒歴史"
     ]
    },
    "en": {
-    "summary": "Bamby resolves to host independently even when alone",
+    "summary": "Fidgety about hosting alone, Bamby unveils his plan to pick his best moment since debut and the ones he’d like to erase",
     "keywords": [
-     "host independently",
-     "alone"
+     "best moment",
+     "embarrassing past"
     ],
     "queries": [
-     "Bamby host independently alone",
-     "Bamby host independently"
+     "Bamby best moment",
+     "Bamby embarrassing past"
     ]
    },
    "tw": {
-    "summary": "斑比提醒自己即使一個人也要獨立主持",
+    "summary": "對獨自直播感到彆扭的斑比說，準備了選出道後最棒瞬間和想抹去的黑歷史的企劃",
     "keywords": [
-     "一個人",
-     "獨立主持"
+     "最棒瞬間",
+     "黑歷史"
     ],
     "queries": [
-     "斑比 一個人 獨立主持",
-     "斑比 一個人"
+     "斑比 最棒瞬間",
+     "斑比 黑歷史"
     ]
    }
   },
@@ -225,6 +225,43 @@
    }
   },
   {
+   "start": 938,
+   "ko": "밤비가 두 번째 최고의 순간으로 플리라는 팬덤 이름이 생긴 날을 꼽으며 정확한 이름으로 부를 수 있어서 의미가 컸다고 한다",
+   "ja": {
+    "summary": "バンビが2つ目の最高の瞬間に、PLLIというファンダム名ができた日を挙げ、ちゃんとした名前で呼べるようになって意味深かったと話す",
+    "keywords": [
+     "PLLI",
+     "ファンダム名"
+    ],
+    "queries": [
+     "バンビ PLLI",
+     "バンビ ファンダム名"
+    ]
+   },
+   "en": {
+    "summary": "For his second best moment, Bamby picks the day the fandom was named PLLI, because he could finally call fans by their own name",
+    "keywords": [
+     "PLLI",
+     "fandom name"
+    ],
+    "queries": [
+     "Bamby PLLI",
+     "Bamby fandom name"
+    ]
+   },
+   "tw": {
+    "summary": "斑比選的第二個最棒瞬間，是粉絲名PLLI誕生的那天，說能用正式的名字稱呼大家意義重大",
+    "keywords": [
+     "PLLI",
+     "粉絲名"
+    ],
+    "queries": [
+     "斑比 PLLI",
+     "斑比 粉絲名"
+    ]
+   }
+  },
+  {
    "start": 1082,
    "ko": "밤비가 팬들을 즐겁게 하려고 일부러 무서운 척했다고 주장한다",
    "ja": {
@@ -262,39 +299,76 @@
    }
   },
   {
-   "start": 1227,
-   "ko": "밤비가 해당 장면이 실수였는데 하민에게 아직 사과를 못 받았다고 한다",
+   "start": 1099,
+   "ko": "밤비가 첫 번째 흑역사로 은호의 오토바이 뒤에 매달려 배를 감싸 안았던 야타즈 장면을 꼽으며 다음엔 자기가 태우겠다고 한다",
    "ja": {
-    "summary": "バンビ、あれはミスだったがハミンからまだ謝罪がないと語る",
+    "summary": "バンビが1つ目の黒歴史に、ウノのバイクの後ろで腰に抱きついた場面を挙げ、次は自分が乗せると言う",
     "keywords": [
-     "ミス",
-     "謝罪"
+     "黒歴史",
+     "バイク"
     ],
     "queries": [
-     "バンビ ミス 謝罪",
-     "バンビ ミス"
+     "バンビ 黒歴史",
+     "バンビ バイク"
     ]
    },
    "en": {
-    "summary": "Bamby says the scene was a mistake but Hamin still has not apologized",
+    "summary": "Bamby’s first moment to erase is riding behind Eunho on a motorbike with his arms around him, and he vows to do the driving next time",
     "keywords": [
-     "mistake",
-     "apologized"
+     "embarrassing past",
+     "motorbike"
     ],
     "queries": [
-     "Bamby mistake apologized",
-     "Bamby mistake"
+     "Bamby embarrassing past",
+     "Bamby motorbike"
     ]
    },
    "tw": {
-    "summary": "斑比說那個片段是失誤，但還沒收到河玟道歉",
+    "summary": "斑比選的第一個黑歷史，是坐在銀虎機車後座環抱他的畫面，還說下次要換自己載",
     "keywords": [
-     "失誤",
-     "道歉"
+     "黑歷史",
+     "機車"
     ],
     "queries": [
-     "斑比 失誤 道歉",
-     "斑比 失誤"
+     "斑比 黑歷史",
+     "斑比 機車"
+    ]
+   }
+  },
+  {
+   "start": 1189,
+   "ko": "밤비가 두 번째 흑역사로 하민에게 어깨빵을 당해 밀려난 장면을 꼽고 하민이 저 뻔뻔한 표정으로 아직도 사과를 안 했다고 한다",
+   "ja": {
+    "summary": "バンビが2つ目の黒歴史に、ハミンに肩をぶつけられて飛ばされた場面を挙げ、あの厚かましい顔でまだ謝っていないと言う",
+    "keywords": [
+     "黒歴史",
+     "肩ドン"
+    ],
+    "queries": [
+     "バンビ 黒歴史",
+     "バンビ 肩ドン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s second is being shoulder-checked by Hamin. Just look at that shameless face, he says, still no apology",
+    "keywords": [
+     "embarrassing past",
+     "shoulder check"
+    ],
+    "queries": [
+     "Bamby embarrassing past",
+     "Bamby shoulder check"
+    ]
+   },
+   "tw": {
+    "summary": "斑比選的第二個黑歷史，是被河玟用肩膀撞開的畫面，說他一臉厚臉皮到現在都還沒道歉",
+    "keywords": [
+     "黑歷史",
+     "撞肩"
+    ],
+    "queries": [
+     "斑比 黑歷史",
+     "斑比 撞肩"
     ]
    }
   },
@@ -373,39 +447,76 @@
    }
   },
   {
-   "start": 1654,
-   "ko": "밤비가 편지에 쓴 글씨가 예쁘다고 한다",
+   "start": 1606,
+   "ko": "밤비가 직원이 그려 준 생일 배경 그림을 자랑하며 글씨가 초등학생이 쓴 것처럼 귀엽다고 놀린다",
    "ja": {
-    "summary": "バンビ、手紙に書いた文字がきれいだと言う",
+    "summary": "バンビがスタッフの描いてくれた誕生日の背景画を自慢し、字が小学生が書いたようでかわいいとからかう",
     "keywords": [
-     "文字",
-     "きれい"
+     "誕生日",
+     "背景画"
     ],
     "queries": [
-     "バンビ 文字 きれい",
-     "バンビ 文字"
+     "バンビ 誕生日",
+     "バンビ 背景画"
     ]
    },
    "en": {
-    "summary": "Bamby says the handwriting in the letter is pretty",
+    "summary": "Bamby shows off the birthday backdrop a staff member drew, teasing that the lettering is as cute as an elementary schooler’s",
     "keywords": [
-     "handwriting",
-     "letter"
+     "birthday",
+     "backdrop drawing"
     ],
     "queries": [
-     "Bamby handwriting letter",
-     "Bamby handwriting"
+     "Bamby birthday",
+     "Bamby backdrop drawing"
     ]
    },
    "tw": {
-    "summary": "斑比說信上的字跡很好看",
+    "summary": "斑比炫耀工作人員畫的生日背景圖，調侃上面的字像小學生寫的一樣可愛",
     "keywords": [
-     "字跡",
-     "很好看"
+     "生日",
+     "背景圖"
     ],
     "queries": [
-     "斑比 字跡 很好看",
-     "斑比 字跡"
+     "斑比 生日",
+     "斑比 背景圖"
+    ]
+   }
+  },
+  {
+   "start": 1720,
+   "ko": "1만 2천 명이 보고 있다는 말에 더 긴장된 밤비가 굳이 말하지 말라며 지금은 12명이 보고 있는 걸로 하자고 한다",
+   "ja": {
+    "summary": "1万2千人が見ていると聞いてさらに緊張したバンビが、わざわざ言わないでと頼み、今は12人が見ていることにする",
+    "keywords": [
+     "視聴者",
+     "12人"
+    ],
+    "queries": [
+     "バンビ 視聴者",
+     "バンビ 12人"
+    ]
+   },
+   "en": {
+    "summary": "Told 12,000 people are watching, an even more nervous Bamby decides that no, it’s 12 people",
+    "keywords": [
+     "viewers",
+     "twelve people"
+    ],
+    "queries": [
+     "Bamby viewers",
+     "Bamby twelve people"
+    ]
+   },
+   "tw": {
+    "summary": "得知有一萬兩千人在看，更緊張的斑比拜託別說，決定當作只有12個人在看",
+    "keywords": [
+     "觀眾",
+     "12人"
+    ],
+    "queries": [
+     "斑比 觀眾",
+     "斑比 12人"
     ]
    }
   },
@@ -485,38 +596,38 @@
   },
   {
    "start": 2009,
-   "ko": "밤비가 6학년 2반이라는 말을 듣고 나이를 계산해 본다",
+   "ko": "6학년 2반이라는 댓글에 초등학생인 줄 알던 밤비가 62세라는 걸 깨닫고 우리가 정말 대중적인 그룹이 되었다며 감탄한다",
    "ja": {
-    "summary": "バンビ、6年2組（年齢を表す言い方）と聞いて年齢を計算",
+    "summary": "「6年2組」というコメントに小学生かと思ったバンビが62歳の意味だと気づき、本当に大衆的なグループになったと感心する",
     "keywords": [
-     "6年2組",
-     "年齢"
+     "62歳",
+     "コメント"
     ],
     "queries": [
-     "バンビ 6年2組 年齢",
-     "バンビ 6年2組"
+     "バンビ 62歳",
+     "バンビ コメント"
     ]
    },
    "en": {
-    "summary": "Bamby calculates the age after hearing sixth grade, class two, a playful age expression",
+    "summary": "A comment says “sixth grade, class two.” Bamby works out that it means 62 years old and marvels at how broad their appeal has become",
     "keywords": [
-     "sixth grade, class two",
-     "playful age expression"
+     "62 years old",
+     "comment"
     ],
     "queries": [
-     "Bamby sixth grade, class two playful age expression",
-     "Bamby sixth grade, class two"
+     "Bamby 62 years old",
+     "Bamby comment"
     ]
    },
    "tw": {
-    "summary": "斑比聽到以六年二班形容年齡後開始算歲數",
+    "summary": "看到「六年二班」的留言，斑比發現原來是62歲的意思，感嘆自己的團體真是老少咸宜",
     "keywords": [
-     "六年二班",
-     "算歲數"
+     "62歲",
+     "留言"
     ],
     "queries": [
-     "斑比 六年二班 算歲數",
-     "斑比 六年二班"
+     "斑比 62歲",
+     "斑比 留言"
     ]
    }
   },
@@ -828,9 +939,9 @@
   },
   {
    "start": 3232,
-   "ko": "밤비가 노래할 때보다 말하다 음이탈이 난 게 더 신경 쓰인다고 한다",
+   "ko": "말리꽃을 부른 밤비가 노래도 아니고 말하다가 음이탈이 난 건 태어나서 처음이라며 생일까지 7분 남았다고 한다",
    "ja": {
-    "summary": "バンビ、歌う時より話している時の声の裏返りが気になると話す",
+    "summary": "「マリの花」を歌ったバンビが、歌ではなく話していて声が裏返ったのは生まれて初めてだと言い、誕生日まであと7分だと告げる",
     "keywords": [
      "声の裏返り",
      "気になる",
@@ -842,7 +953,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby is more bothered by a voice crack while speaking than singing",
+    "summary": "Bamby says his voice has never before cracked while just talking, and notes it’s seven minutes to his birthday",
     "keywords": [
      "voice crack",
      "birthday countdown"
@@ -853,7 +964,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比說比起唱歌，更在意說話時破音",
+    "summary": "唱完〈茉莉花〉的斑比說講話講到破音是這輩子頭一次，並說離生日還有七分鐘",
     "keywords": [
      "說話時",
      "破音",
@@ -985,44 +1096,38 @@
   },
   {
    "start": 3677,
-   "ko": "밤비가 플리와 함께 초를 세며 7월 15일 생일을 맞는다",
+   "ko": "밤비가 플리와 함께 초를 세며 생일을 맞고 축하 노래가 나오다 누가 이상하게 끼어들자 방금 누구냐고 한다",
    "ja": {
-    "summary": "バンビ、PLLIと秒を数えて7月15日の誕生日を迎える",
+    "summary": "バンビがPLLIとカウントダウンして誕生日を迎え、お祝いの歌に誰かが変な声で割り込むと、今のは誰だと言う",
     "keywords": [
-     "7月15日",
      "誕生日",
-     "誕生日カウントダウン",
-     "チェ・ボング"
+     "カウントダウン"
     ],
     "queries": [
-     "バンビ 7月15日 誕生日",
-     "バンビ 7月15日 誕生日カウントダウン"
+     "バンビ 誕生日",
+     "バンビ カウントダウン"
     ]
    },
    "en": {
-    "summary": "Bamby counts seconds with PLLI to welcome his July 15 birthday",
+    "summary": "Bamby counts down to his birthday with PLLI, and when someone chimes in oddly during the birthday song, he asks who that was",
     "keywords": [
-     "July 15",
      "birthday",
-     "birthday countdown",
-     "Chae Bonggu"
+     "countdown"
     ],
     "queries": [
-     "Bamby July 15 birthday",
-     "Bamby July 15 birthday countdown"
+     "Bamby birthday",
+     "Bamby countdown"
     ]
    },
    "tw": {
-    "summary": "斑比與PLLI一起倒數迎接7月15日生日",
+    "summary": "斑比和PLLI一起倒數迎接生日，生日歌中有人怪聲插入，他問剛剛那是誰",
     "keywords": [
-     "7 月 15 日",
      "生日",
-     "生日倒數",
-     "Chae Bonggu"
+     "倒數"
     ],
     "queries": [
-     "斑比 7 月 15 日 生日",
-     "斑比 7 月 15 日 生日倒數"
+     "斑比 生日",
+     "斑比 倒數"
     ]
    }
   },
@@ -1068,124 +1173,157 @@
   },
   {
    "start": 3938,
-   "ko": "밤비가 은호 생일 이후 잠시 둘이 동갑이었던 기간을 짚는다",
+   "ko": "은호 생일 뒤 잠깐 동갑이었던 밤비가 오늘부터는 예준과 동갑이라며 다들 쉬쉬하고 넘어가는 거라고 한다",
    "ja": {
-    "summary": "バンビ、ウノの誕生日以降、二人が一時同い年だった期間を振り返る",
+    "summary": "ウノの誕生日の後に一時同い年だったバンビが、今日からはイェジュンと同い年で、みんな見て見ぬふりをしているのだと言う",
     "keywords": [
      "同い年",
-     "期間"
+     "満年齢"
     ],
     "queries": [
-     "バンビ 同い年 期間",
-     "バンビ 同い年"
+     "バンビ 同い年",
+     "バンビ 満年齢"
     ]
    },
    "en": {
-    "summary": "Bamby notes the brief period when he and Eunho were the same age after Eunho’s birthday",
+    "summary": "Bamby was briefly the same age as Eunho, and as of today he’s the same age as Yejun, which everyone is politely ignoring",
     "keywords": [
-     "brief period",
-     "same age"
+     "same age",
+     "age law"
     ],
     "queries": [
-     "Bamby brief period same age",
-     "Bamby brief period"
+     "Bamby same age",
+     "Bamby age law"
     ]
    },
    "tw": {
-    "summary": "斑比指出銀虎生日後兩人短暫同歲的期間",
+    "summary": "斑比說銀虎生日後兩人短暫同齡，從今天起自己和藝俊同齡，只是大家都心照不宣",
     "keywords": [
-     "同歲",
-     "期間"
+     "同齡",
+     "滿歲"
     ],
     "queries": [
-     "斑比 同歲 期間",
-     "斑比 同歲"
+     "斑比 同齡",
+     "斑比 滿歲"
     ]
    }
   },
   {
    "start": 3973,
-   "ko": "밤비가 예준의 목소리를 듣자 친구라는 인사에 반응한다",
+   "ko": "깜짝 전화한 예준이 우리 친구라며 축하하자 밤비도 좋아하지만 은호가 동갑이라고 하자 동갑인 적은 없다고 딱 자른다",
    "ja": {
-    "summary": "バンビ、イェジュンの声を聞き友達という挨拶に反応",
+    "summary": "サプライズ電話のイェジュンが「俺たち友達だ」と祝い、バンビも喜ぶが、ウノが同い年だと言うと同い年だったことはないときっぱり否定する",
     "keywords": [
-     "友達",
-     "同い年の挨拶",
-     "友達呼び"
+     "サプライズ電話",
+     "同い年"
     ],
     "queries": [
-     "バンビ 友達 同い年の挨拶",
-     "バンビ 友達"
+     "バンビ サプライズ電話",
+     "バンビ 同い年"
     ]
    },
    "en": {
-    "summary": "Bamby reacts to Yejun’s greeting calling him a friend on the phone",
+    "summary": "Yejun’s surprise call greets Bamby as “my same-age friend,” which he enjoys, but when Eunho tries the same he’s told that never happened",
     "keywords": [
-     "friend",
-     "same-age greeting",
-     "calling him a friend"
+     "surprise call",
+     "same age"
     ],
     "queries": [
-     "Bamby friend same-age greeting",
-     "Bamby friend"
+     "Bamby surprise call",
+     "Bamby same age"
     ]
    },
    "tw": {
-    "summary": "斑比聽到藝俊聲音，對他以朋友相稱的招呼做出反應",
+    "summary": "藝俊驚喜來電說「我們是同齡朋友」，斑比很開心，但銀虎說同齡時，他立刻否認說從來沒有過",
     "keywords": [
-     "來電",
-     "朋友",
-     "同歲招呼",
-     "稱為朋友"
+     "驚喜來電",
+     "同齡"
     ],
     "queries": [
-     "斑比 來電 朋友",
-     "斑比 來電"
+     "斑比 驚喜來電",
+     "斑比 同齡"
     ]
    }
   },
   {
    "start": 4064,
-   "ko": "밤비가 아까 촛불을 방귀로 껐어야 했느냐고 한다",
+   "ko": "생일에는 시원하게 방귀를 뀌어야 한다는 전화에 밤비가 아직 안 마렵다며 아까 촛불을 방귀로 껐어야 했냐고 받아친다",
    "ja": {
-    "summary": "バンビ、さっきのろうそくはおならで消すべきだったかと言う",
+    "summary": "誕生日は景気よくおならをしろという電話に、バンビがまだ出ないと言い、さっきロウソクをおならで消すべきだったかと返す",
     "keywords": [
      "おなら",
-     "消す"
+     "ロウソク"
     ],
     "queries": [
-     "バンビ おなら 消す",
-     "バンビ おなら"
+     "バンビ おなら",
+     "バンビ ロウソク"
     ]
    },
    "en": {
-    "summary": "Bamby asks if he should have blown out candles with a fart",
+    "summary": "A caller insists a birthday calls for a good fart. Bamby says he’s got nothing yet, and wonders if he should have blown out the candles that way",
     "keywords": [
-     "blown out candles",
-     "fart"
+     "fart",
+     "candles"
     ],
     "queries": [
-     "Bamby blown out candles fart",
-     "Bamby blown out candles"
+     "Bamby fart",
+     "Bamby candles"
     ]
    },
    "tw": {
-    "summary": "斑比問剛才是否該用屁吹熄蠟燭",
+    "summary": "電話裡說生日就該痛快放個屁，斑比說還沒感覺，反問剛剛是不是該用屁吹熄蠟燭",
     "keywords": [
-     "屁",
-     "吹熄蠟燭"
+     "放屁",
+     "蠟燭"
     ],
     "queries": [
-     "斑比 屁 吹熄蠟燭",
-     "斑比 屁"
+     "斑比 放屁",
+     "斑比 蠟燭"
+    ]
+   }
+  },
+  {
+   "start": 4084,
+   "ko": "내가 1등으로 축하했다는 하민에게 밤비가 한 바퀴 돌아서 제일 늦게 한 거라며 새해 인사를 한 사람도 있었다고 한다",
+   "ja": {
+    "summary": "自分が一番に祝ったと言うハミンに、バンビが1周回って一番遅かったのだと言い、新年のあいさつをした人もいたと返す",
+    "keywords": [
+     "ハミン",
+     "一番乗り"
+    ],
+    "queries": [
+     "バンビ ハミン",
+     "バンビ 一番乗り"
+    ]
+   },
+   "en": {
+    "summary": "Hamin claims he was the first to wish Bamby a happy birthday, and Bamby says he’s gone full circle to being last",
+    "keywords": [
+     "Hamin",
+     "first to congratulate"
+    ],
+    "queries": [
+     "Bamby Hamin",
+     "Bamby first to congratulate"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說自己是第一個祝賀的，斑比說他是繞一圈變成最晚的，還有人連新年快樂都說了",
+    "keywords": [
+     "河玟",
+     "第一個祝賀"
+    ],
+    "queries": [
+     "斑比 河玟",
+     "斑比 第一個祝賀"
     ]
    }
   },
   {
    "start": 4138,
-   "ko": "밤비가 본인만 빠진 생일 파티에서 이미 케이크까지 불었다는 말을 듣는다",
+   "ko": "멤버들이 밤비만 빼고 생일 파티를 열어 케이크까지 벌써 불었다고 전화로 자랑하자 밤비가 나 없는 생일 파티냐며 서운해한다",
    "ja": {
-    "summary": "バンビ、自分抜きの誕生日会で既にケーキのろうそくを消したと言われる",
+    "summary": "メンバーがバンビ抜きで誕生日パーティーを開き、もうケーキのロウソクも消したと電話で自慢し、バンビが自分のいない誕生会かとすねる",
     "keywords": [
      "ケーキ",
      "ろうそくを消した"
@@ -1196,7 +1334,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby hears the others already blew out candles on the cake at a party without him",
+    "summary": "The members brag over the phone that they’re throwing Bamby’s birthday party without him, cake already blown out, and he’s a bit hurt",
     "keywords": [
      "blew out candles",
      "cake"
@@ -1207,7 +1345,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比聽說只有自己缺席的生日派對已經吹完蛋糕蠟燭",
+    "summary": "成員們打電話炫耀已經辦了沒有斑比的斑比生日派對，連蠟燭都吹了，讓他有點委屈",
     "keywords": [
      "吹完蠟燭",
      "蛋糕"
@@ -1220,46 +1358,46 @@
   },
   {
    "start": 4181,
-   "ko": "하민이 생일이 11월 1일이라고 소개된 뒤 축하까지 받는다",
+   "ko": "밤비를 축하하러 온 하민이 감사 인사를 하다가 뜬금없이 자기 생일은 11월 1일이라고 홍보하고 밤비에게 우유 많이 먹고 자라라고 한다",
    "ja": {
-    "summary": "ハミン、誕生日が11月1日だと紹介され祝福まで受ける",
+    "summary": "バンビを祝いに来たハミンが、急に自分の誕生日は11月1日だと宣伝し、バンビに牛乳をたくさん飲んで大きくなれと言う",
     "keywords": [
-     "11月1日",
-     "祝福"
+     "ハミンの誕生日",
+     "宣伝"
     ],
     "queries": [
-     "ハミン 11月1日 祝福",
-     "ハミン 11月1日"
+     "ハミン ハミンの誕生日",
+     "ハミン 宣伝"
     ]
    },
    "en": {
-    "summary": "Hamin gets birthday wishes too after his November 1 birthday comes up",
+    "summary": "Calling to congratulate Bamby, Hamin slips in that his own birthday is November 1, then tells Bamby to drink milk and grow",
     "keywords": [
-     "November 1",
-     "birthday wishes"
+     "Hamin’s birthday",
+     "plug"
     ],
     "queries": [
-     "Hamin November 1 birthday wishes",
-     "Hamin November 1"
+     "Hamin Hamin’s birthday",
+     "Hamin plug"
     ]
    },
    "tw": {
-    "summary": "河玟被介紹生日是11月1日後，也收到生日祝福",
+    "summary": "來祝賀斑比的河玟突然宣傳自己生日是11月1日，還叫斑比多喝牛奶快快長大",
     "keywords": [
-     "11 月 1 日",
-     "生日祝福"
+     "河玟生日",
+     "宣傳"
     ],
     "queries": [
-     "河玟 11 月 1 日 生日祝福",
-     "河玟 11 月 1 日"
+     "河玟 河玟生日",
+     "河玟 宣傳"
     ]
    }
   },
   {
    "start": 4241,
-   "ko": "밤비가 키 대신 운동으로 몸을 옆으로 키우라는 덕담을 받는다",
+   "ko": "키 크긴 글렀으니 운동으로 옆으로 넓히자는 덕담을 들은 밤비가 마지막까지 정신없는 멤버들의 전화에 시달린다",
    "ja": {
-    "summary": "バンビ、身長ではなく筋トレで横に大きくなれという祝福を受ける",
+    "summary": "背が伸びるのはもう無理だから筋トレで横に広がろうという祝いの言葉をもらい、バンビが最後まで騒がしいメンバーの電話に振り回される",
     "keywords": [
      "筋トレ",
      "横に大きく"
@@ -1270,7 +1408,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby receives wishes to grow wider through working out instead of taller",
+    "summary": "Bamby’s birthday blessing is that he’s done growing up, so he’d better grow sideways at the gym, from a chaotic phone full of members",
     "keywords": [
      "wider",
      "working out"
@@ -1281,7 +1419,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比收到祝福，不長高也能靠健身橫向發展",
+    "summary": "斑比收到「長高已經沒救了，練壯往橫向發展吧」的祝福，被吵鬧的成員電話搞得暈頭轉向",
     "keywords": [
      "健身",
      "橫向發展"
@@ -1293,43 +1431,39 @@
    }
   },
   {
-   "start": 4377,
-   "ko": "밤비가 노아가 많이 취한 것 같다는 채팅을 읽는다",
+   "start": 4353,
+   "ko": "멤버들 전화가 너무 정신없어 술 마신 거 아니냐는 댓글이 쏟아지자 밤비가 녹음하고 있는 거라며 필사적으로 해명한다",
    "ja": {
-    "summary": "バンビ、ノアはかなり酔っているようだとのコメントを読む",
+    "summary": "メンバーの電話がにぎやかすぎて酔っているのではというコメントが殺到し、バンビが録音中なのだと必死に釈明する",
     "keywords": [
-     "酔っている",
-     "飲酒疑惑",
-     "電話の声"
+     "電話",
+     "酔っ払い疑惑"
     ],
     "queries": [
-     "バンビ 酔っている 飲酒疑惑",
-     "バンビ 酔っている"
+     "バンビ 電話",
+     "バンビ 酔っ払い疑惑"
     ]
    },
    "en": {
-    "summary": "Bamby reads a comment saying Noah seems quite drunk",
+    "summary": "The members’ call was so wild that viewers ask if they’ve been drinking, and Bamby frantically insists they’re recording",
     "keywords": [
-     "quite drunk",
-     "allegedly drunk",
-     "phone voice"
+     "phone call",
+     "drunk suspicion"
     ],
     "queries": [
-     "Bamby quite drunk allegedly drunk",
-     "Bamby quite drunk"
+     "Bamby phone call",
+     "Bamby drunk suspicion"
     ]
    },
    "tw": {
-    "summary": "斑比唸出說諾亞好像喝得很醉的留言",
+    "summary": "成員的電話太嗨，留言狂問是不是喝醉了，斑比拚命解釋他們是在錄音",
     "keywords": [
-     "通話",
-     "喝醉",
-     "疑似喝醉",
-     "來電聲音"
+     "電話",
+     "喝醉疑雲"
     ],
     "queries": [
-     "斑比 通話 喝醉",
-     "斑比 通話"
+     "斑比 電話",
+     "斑比 喝醉疑雲"
     ]
    }
   },
@@ -1413,38 +1547,38 @@
   },
   {
    "start": 4742,
-   "ko": "밤비가 좋은 생각만 하면 좋은 일만 있지 않겠느냐고 한다",
+   "ko": "밤비가 좋은 생각만 하자고 하면서도 항상 행복할 수는 없으니 행복하지 않은 날이 있어도 상관없다고 말한다",
    "ja": {
-    "summary": "バンビ、良いことを考えると良いことが起きるのではと語る",
+    "summary": "バンビが、いいことだけ考えようと言いつつ、いつも幸せではいられないから幸せでない日があってもかまわないと話す",
     "keywords": [
-     "良いことを考える",
-     "良いことが起きる"
+     "幸せ",
+     "慰め"
     ],
     "queries": [
-     "バンビ 良いことを考える 良いことが起きる",
-     "バンビ 良いことを考える"
+     "バンビ 幸せ",
+     "バンビ 慰め"
     ]
    },
    "en": {
-    "summary": "Bamby suggests positive thinking might bring good things",
+    "summary": "Bamby suggests thinking good thoughts, and adds that since no one can be happy all the time, it’s fine to have days when you’re not",
     "keywords": [
-     "positive thinking",
-     "good things"
+     "happiness",
+     "comfort"
     ],
     "queries": [
-     "Bamby positive thinking good things",
-     "Bamby positive thinking"
+     "Bamby happiness",
+     "Bamby comfort"
     ]
    },
    "tw": {
-    "summary": "斑比說只要往好處想，就會發生好事",
+    "summary": "斑比說多想好事，但也不可能永遠幸福，所以就算有不幸福的日子也沒關係",
     "keywords": [
-     "往好處想",
-     "發生好事"
+     "幸福",
+     "安慰"
     ],
     "queries": [
-     "斑比 往好處想 發生好事",
-     "斑比 往好處想"
+     "斑比 幸福",
+     "斑比 安慰"
     ]
    }
   },
@@ -1486,44 +1620,39 @@
    }
   },
   {
-   "start": 4994,
-   "ko": "밤비가 누나에게 잘 찍었느냐고 물어본다",
+   "start": 4960,
+   "ko": "밤비가 누난 너무 예뻐는 어려워서 몇 번이나 다시 찍었다며 자기 춤 커버 중 뭐가 제일 좋으냐고 묻는다",
    "ja": {
-    "summary": "バンビ、年上の女性にうまく撮れたか尋ねる",
+    "summary": "バンビが「Replay」は難しくて何度も撮り直したと明かし、自分のダンスカバーでどれが一番好きかと聞く",
     "keywords": [
-     "うまく撮れた",
-     "尋ねる",
-     "写真撮影",
-     "年上ファン"
+     "「Replay」",
+     "ダンスカバー"
     ],
     "queries": [
-     "バンビ うまく撮れた 尋ねる",
-     "バンビ うまく撮れた"
+     "バンビ 「Replay」",
+     "バンビ ダンスカバー"
     ]
    },
    "en": {
-    "summary": "Bamby asks an older female fan if she got a good shot",
+    "summary": "Bamby says “Replay” was so hard it took several takes, and asks which of his dance covers fans like best",
     "keywords": [
-     "got a good shot",
-     "taking photos",
-     "older female fan"
+     "Replay",
+     "dance cover"
     ],
     "queries": [
-     "Bamby got a good shot taking photos",
-     "Bamby got a good shot"
+     "Bamby Replay",
+     "Bamby dance cover"
     ]
    },
    "tw": {
-    "summary": "斑比問姊姊拍得好不好",
+    "summary": "斑比說〈Replay〉太難重拍了好幾次，還問大家最喜歡他哪支翻跳",
     "keywords": [
-     "拍得好不好",
-     "照片",
-     "拍照",
-     "年上女粉絲"
+     "〈Replay〉",
+     "翻跳"
     ],
     "queries": [
-     "斑比 拍得好不好 照片",
-     "斑比 拍得好不好"
+     "斑比 〈Replay〉",
+     "斑比 翻跳"
     ]
    }
   },
@@ -1603,38 +1732,38 @@
   },
   {
    "start": 5382,
-   "ko": "밤비가 간장게장은 거의 한계 없이 먹었다고 한다",
+   "ko": "간장게장 무한리필 집에서 이건 꿀이라며 20개쯤 먹었다가 배탈이 난 밤비가 뭐든 적당히 하라고 충고한다",
    "ja": {
-    "summary": "バンビ、カンジャンケジャンはほぼ限界なしに食べたと話す",
+    "summary": "カンジャンケジャン食べ放題で、これはお得だと20杯ほど食べてお腹を壊したバンビが、何事もほどほどにと忠告する",
     "keywords": [
      "カンジャンケジャン",
-     "限界なし"
+     "食べ放題"
     ],
     "queries": [
-     "バンビ カンジャンケジャン 限界なし",
-     "バンビ カンジャンケジャン"
+     "バンビ カンジャンケジャン",
+     "バンビ 食べ放題"
     ]
    },
    "en": {
-    "summary": "Bamby says he ate soy-marinated crab with virtually no limit",
+    "summary": "Bamby hit an all-you-can-eat soy-marinated crab place, downed about twenty, got sick, and now advises moderation in all things",
     "keywords": [
      "soy-marinated crab",
-     "no limit"
+     "all-you-can-eat"
     ],
     "queries": [
-     "Bamby soy-marinated crab no limit",
-     "Bamby soy-marinated crab"
+     "Bamby soy-marinated crab",
+     "Bamby all-you-can-eat"
     ]
    },
    "tw": {
-    "summary": "斑比說吃醬油醃蟹幾乎沒有上限",
+    "summary": "斑比去醬蟹吃到飽餐廳，覺得太划算吃了大約20隻，結果拉肚子，勸大家凡事適可而止",
     "keywords": [
-     "醬油醃蟹",
-     "沒有上限"
+     "醬蟹",
+     "吃到飽"
     ],
     "queries": [
-     "斑比 醬油醃蟹 沒有上限",
-     "斑比 醬油醃蟹"
+     "斑比 醬蟹",
+     "斑比 吃到飽"
     ]
    }
   },
@@ -1977,40 +2106,39 @@
    }
   },
   {
-   "start": 6943,
-   "ko": "밤비가 자꾸 예준과 동기화된다고 한다",
+   "start": 6834,
+   "ko": "예준의 커버 영상을 보며 바운스를 추려던 밤비가 계속 예준 특유의 느낌이 나와서 못 하겠다며 포기한다",
    "ja": {
-    "summary": "バンビ、何度もイェジュンとシンクロしてしまうと話す",
+    "summary": "イェジュンのカバー映像を見ながら「Bounce」を踊ろうとしたバンビが、どうしてもイェジュン特有の動きになってしまうと諦める",
     "keywords": [
-     "シンクロ",
-     "誕生日ライブ",
-     "ダンスチャレンジ"
+     "イェジュン",
+     "ダンスカバー"
     ],
     "queries": [
-     "バンビ シンクロ 誕生日ライブ",
-     "バンビ シンクロ ダンスチャレンジ"
+     "バンビ イェジュン",
+     "バンビ ダンスカバー"
     ]
    },
    "en": {
-    "summary": "Bamby says he keeps syncing with Yejun",
+    "summary": "Learning “Bounce” from Yejun’s cover, Bamby can’t stop it coming out in Yejun’s distinctive style and gives up",
     "keywords": [
-     "syncing",
-     "movements"
+     "Yejun",
+     "dance cover"
     ],
     "queries": [
-     "Bamby syncing movements",
-     "Bamby syncing"
+     "Bamby Yejun",
+     "Bamby dance cover"
     ]
    },
    "tw": {
-    "summary": "斑比說自己動作一直與藝俊同步",
+    "summary": "斑比看藝俊的翻跳影片學〈Bounce〉，跳著跳著一直變成藝俊的風格，只好放棄",
     "keywords": [
-     "同步",
-     "動作一致"
+     "藝俊",
+     "翻跳"
     ],
     "queries": [
-     "斑比 同步 動作一致",
-     "斑比 同步"
+     "斑比 藝俊",
+     "斑比 翻跳"
     ]
    }
   },

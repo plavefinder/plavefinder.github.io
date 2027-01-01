@@ -126,164 +126,261 @@
    }
   },
   {
-   "start": 700,
-   "ko": "예준·노아·하민이 왜요가 계속 나올 것 같다고 한다",
+   "start": 460,
+   "ko": "밤비와 은호의 수박 게임 방송을 모니터링하던 노아가 너무 답답해서 심장이 빨리 뛰었다며 다음에 직접 도전하겠다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、Why?がずっと出てきそうだと話す",
+    "summary": "バンビとウノの『スイカゲーム』配信をモニタリングしていたノアが、もどかしくて心臓がドキドキしたので次は自分が挑戦すると言う",
     "keywords": [
-     "Why?",
-     "繰り返し",
-     "曲名"
+     "『スイカゲーム』",
+     "もどかしい"
     ],
     "queries": [
-     "イェジュン Why? 繰り返し",
-     "イェジュン Why? 曲名"
+     "ノア 『スイカゲーム』",
+     "ノア もどかしい"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin say Why? seems likely to keep coming up",
+    "summary": "Watching Bamby and Eunho’s Suika Game stream was so frustrating it made Noah’s heart race. Next time, he’ll try it himself",
     "keywords": [
-     "Why?",
-     "repetition",
-     "song title"
+     "Suika Game",
+     "frustrated"
     ],
     "queries": [
-     "Yejun Why? repetition",
-     "Yejun Why? song title"
+     "Noah Suika Game",
+     "Noah frustrated"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟說Why?好像會一直冒出來",
+    "summary": "諾亞看斑比和銀虎的《西瓜遊戲》直播，急到心跳加速，說下次要親自挑戰",
     "keywords": [
-     "Why?",
-     "反覆出現",
-     "曲名"
+     "西瓜遊戲",
+     "著急"
     ],
     "queries": [
-     "藝俊 Why? 反覆出現",
-     "藝俊 Why? 曲名"
+     "諾亞 西瓜遊戲",
+     "諾亞 著急"
+    ]
+   }
+  },
+  {
+   "start": 684,
+   "ko": "왜요 커버의 한 소절을 부탁받은 노아가 가사가 기억나지 않아 도대체 왜요만 되풀이하며 가사를 보여 달라고 한다",
+   "ja": {
+    "summary": "「Why?」カバーのワンフレーズを頼まれたノアが、歌詞を思い出せず「一体なんで」ばかり繰り返し、歌詞を見せてほしいと頼む",
+    "keywords": [
+     "「Why?」",
+     "歌詞忘れ"
+    ],
+    "queries": [
+     "ノア 「Why?」",
+     "ノア 歌詞忘れ"
+    ]
+   },
+   "en": {
+    "summary": "Asked for a line from his “Why?” cover, Noah can’t recall the lyrics and just keeps repeating “why, why, why” before begging to see them",
+    "keywords": [
+     "Why?",
+     "forgot lyrics"
+    ],
+    "queries": [
+     "Noah Why?",
+     "Noah forgot lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "被請求唱一句〈Why?〉翻唱的諾亞想不起歌詞，只能一直重複「到底為什麼」，拜託給他看歌詞",
+    "keywords": [
+     "〈Why?〉",
+     "忘詞"
+    ],
+    "queries": [
+     "諾亞 〈Why?〉",
+     "諾亞 忘詞"
+    ]
+   }
+  },
+  {
+   "start": 723,
+   "ko": "왜요를 너무 반복하다 가사를 잊은 노아에게 하민이 게슈탈트 붕괴 현상이라고 알려 주고 예준과 노아는 어려운 말에 감탄하며 계속 따라 한다",
+   "ja": {
+    "summary": "「なんで」を繰り返しすぎて歌詞を忘れたノアに、ハミンがゲシュタルト崩壊だと教え、イェジュンとノアは難しい言葉に感心して何度もまねする",
+    "keywords": [
+     "ゲシュタルト崩壊",
+     "物知り"
+    ],
+    "queries": [
+     "ハミン ゲシュタルト崩壊",
+     "ハミン 物知り"
+    ]
+   },
+   "en": {
+    "summary": "Noah has said “why” so many times he’s lost the lyrics. That’s semantic satiation, Hamin explains, and the impressed hyungs keep repeating the fancy term",
+    "keywords": [
+     "semantic satiation",
+     "smart Hamin"
+    ],
+    "queries": [
+     "Hamin semantic satiation",
+     "Hamin smart Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞重複太多次「為什麼」而忘詞，河玟說這叫「完形崩壞」，藝俊和諾亞佩服這個深奧的詞，一直跟著唸",
+    "keywords": [
+     "完形崩壞",
+     "河玟好聰明"
+    ],
+    "queries": [
+     "河玟 完形崩壞",
+     "河玟 河玟好聰明"
+    ]
+   }
+  },
+  {
+   "start": 823,
+   "ko": "노아가 부른 왜요를 들은 하민이 연약하면서도 부들부들한 한지 같은 목소리였다고 감상을 말한다",
+   "ja": {
+    "summary": "ノアの「Why?」を聞いたハミンが、か弱くもふんわりした韓紙のような声だったと感想を語る",
+    "keywords": [
+     "「Why?」",
+     "韓紙のような声"
+    ],
+    "queries": [
+     "ハミン 「Why?」",
+     "ハミン 韓紙のような声"
+    ]
+   },
+   "en": {
+    "summary": "After hearing Noah’s “Why?” Hamin likens his voice to hanji, traditional Korean paper, fragile yet soft",
+    "keywords": [
+     "Why?",
+     "voice like hanji"
+    ],
+    "queries": [
+     "Hamin Why?",
+     "Hamin voice like hanji"
+    ]
+   },
+   "tw": {
+    "summary": "聽完諾亞唱的〈Why?〉，河玟形容他的聲音像韓紙，纖細又柔軟",
+    "keywords": [
+     "〈Why?〉",
+     "韓紙般的嗓音"
+    ],
+    "queries": [
+     "河玟 〈Why?〉",
+     "河玟 韓紙般的嗓音"
     ]
    }
   },
   {
    "start": 872,
-   "ko": "예준·노아·하민이 꾸준히 운동하는 근황을 전한다",
+   "ko": "하민이 꾸준히 운동하고 노래를 배우며 요즘은 춤을 열심히 연습할 시기라고 근황을 전한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、運動を続けている近況を話す",
+    "summary": "ハミンが、運動を続けながら歌を学び、最近はダンスに力を入れる時期だと近況を伝える",
     "keywords": [
-     "運動習慣",
-     "継続",
-     "筋トレ"
+     "近況",
+     "ダンス練習"
     ],
     "queries": [
-     "イェジュン 運動習慣 継続",
-     "イェジュン 運動習慣 筋トレ"
+     "ハミン 近況",
+     "ハミン ダンス練習"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin share that they have been working out consistently",
+    "summary": "Hamin’s been working out steadily and taking singing lessons, and lately it’s the season to work hard on dance, he shares",
     "keywords": [
-     "working out consistently",
-     "workout habit",
-     "consistency",
-     "workouts"
+     "updates",
+     "dance practice"
     ],
     "queries": [
-     "Yejun working out consistently workout habit",
-     "Yejun working out consistently consistency"
+     "Hamin updates",
+     "Hamin dance practice"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟分享持續規律運動的近況",
+    "summary": "河玟分享近況，持續運動、學唱歌，最近則是努力練舞的時期",
     "keywords": [
-     "規律運動",
-     "運動習慣",
-     "持續",
-     "重訓"
+     "近況",
+     "練舞"
     ],
     "queries": [
-     "藝俊 規律運動 運動習慣",
-     "藝俊 規律運動 持續"
+     "河玟 近況",
+     "河玟 練舞"
     ]
    }
   },
   {
    "start": 1017,
-   "ko": "예준·노아·하민이 가고 싶은 곳으로 겨울 바다를 꼽는다",
+   "ko": "겨울 바다에 가고 싶다는 하민의 말에 예준이 우리 바다 갈까 하고 묻자 너의 바다 커버 영상이 깜짝 공개되고 하민과 노아는 전혀 몰랐다며 놀란다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、行きたい場所に冬の海を挙げる",
+    "summary": "冬の海に行きたいと言うハミンに、イェジュンが「僕たち海に行こうか」と聞くと、「君の海」のカバー映像がサプライズ公開され、ハミンとノアが何も知らなかったと驚く",
     "keywords": [
-     "冬の海",
-     "君の海",
-     "カバー曲"
+     "「君の海」",
+     "サプライズ公開"
     ],
     "queries": [
-     "イェジュン 冬の海 君の海",
-     "イェジュン 冬の海 カバー曲"
+     "イェジュン 「君の海」",
+     "イェジュン サプライズ公開"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin name the winter sea as a place they want to visit",
+    "summary": "Hamin wants to see the winter sea. “Shall we go to the sea?” asks Yejun, and their “Your Sea” cover video premieres by surprise. Hamin and Noah had no idea",
     "keywords": [
-     "winter sea",
      "Your Sea",
-     "cover song"
+     "surprise premiere"
     ],
     "queries": [
-     "Yejun winter sea Your Sea",
-     "Yejun winter sea cover song"
+     "Yejun Your Sea",
+     "Yejun surprise premiere"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟選冬天的海為想去的地方",
+    "summary": "河玟說想去冬天的海邊，藝俊問「我們去海邊吧？」，〈你的海〉翻唱影片隨即驚喜公開，河玟和諾亞完全不知情、大吃一驚",
     "keywords": [
-     "冬天的海",
-     "你的海",
-     "翻唱曲"
+     "〈你的海〉",
+     "驚喜公開"
     ],
     "queries": [
-     "藝俊 冬天的海 你的海",
-     "藝俊 冬天的海 翻唱曲"
+     "藝俊 〈你的海〉",
+     "藝俊 驚喜公開"
     ]
    }
   },
   {
-   "start": 1184,
-   "ko": "예준·노아·하민이 가장 좋아하는 곡이라고 소개한다",
+   "start": 1334,
+   "ko": "너의 바다 커버 영상을 처음 본 노아가 소름이 돋았다고 하고 하민은 왜 나한테까지 숨겼냐며 깜짝 놀란다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、一番好きな曲として紹介する",
+    "summary": "「君の海」のカバー映像を初めて見たノアが鳥肌が立ったと言い、ハミンはなぜ自分にまで隠したのかと驚く",
     "keywords": [
-     "君の海",
-     "カバー曲",
-     "一番好きな曲"
+     "「君の海」",
+     "鳥肌"
     ],
     "queries": [
-     "イェジュン 君の海 カバー曲",
-     "イェジュン 君の海 一番好きな曲"
+     "ノア 「君の海」",
+     "ノア 鳥肌"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin introduce it as their favorite song",
+    "summary": "Seeing the “Your Sea” cover video for the first time, Noah gets goosebumps. Why did you hide it even from me? asks a stunned Hamin",
     "keywords": [
-     "favorite song",
      "Your Sea",
-     "cover song"
+     "goosebumps"
     ],
     "queries": [
-     "Yejun favorite song Your Sea",
-     "Yejun favorite song cover song"
+     "Noah Your Sea",
+     "Noah goosebumps"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟介紹為最喜歡的歌曲",
+    "summary": "第一次看到〈你的海〉翻唱影片，諾亞說起雞皮疙瘩，河玟驚訝地問為什麼連他都瞞著",
     "keywords": [
-     "最喜歡的歌曲",
-     "你的海",
-     "翻唱曲"
+     "〈你的海〉",
+     "雞皮疙瘩"
     ],
     "queries": [
-     "藝俊 最喜歡的歌曲 你的海",
-     "藝俊 最喜歡的歌曲 翻唱曲"
+     "諾亞 〈你的海〉",
+     "諾亞 雞皮疙瘩"
     ]
    }
   },
@@ -441,6 +538,43 @@
    }
   },
   {
+   "start": 1686,
+   "ko": "너의 바다가 곧 나올 줄 알고 버블 이름까지 너의 하민으로 바꾼 하민이 한 달 넘게 공개되지 않아 애가 탔다고 한다",
+   "ja": {
+    "summary": "「君の海」がすぐ公開されると思いbubbleの名前まで「君のハミン」に変えたハミンが、1か月以上公開されずやきもきしたと話す",
+    "keywords": [
+     "「君の海」",
+     "bubble"
+    ],
+    "queries": [
+     "ハミン 「君の海」",
+     "ハミン bubble"
+    ]
+   },
+   "en": {
+    "summary": "Sure “Your Sea” was coming soon, Hamin changed his bubble name to “Your Hamin.” Then over a month went by with no release",
+    "keywords": [
+     "Your Sea",
+     "bubble name"
+    ],
+    "queries": [
+     "Hamin Your Sea",
+     "Hamin bubble name"
+    ]
+   },
+   "tw": {
+    "summary": "河玟以為〈你的海〉快公開了，連bubble名稱都改成「你的河玟」，沒想到等了一個多月",
+    "keywords": [
+     "〈你的海〉",
+     "bubble名稱"
+    ],
+    "queries": [
+     "河玟 〈你的海〉",
+     "河玟 bubble名稱"
+    ]
+   }
+  },
+  {
    "start": 1758,
    "ko": "예준과 하민이 방송 종료 30분 뒤 영상이 올라온다고 예고한다",
    "ja": {
@@ -520,77 +654,75 @@
   },
   {
    "start": 1956,
-   "ko": "예준·노아·하민이 눈을 감고 바다로 들어간 것 같다고 해석한다",
+   "ko": "너의 바다 영상을 보던 노아가 눈을 감고 너의 바다로 들어간 거냐며 가사를 해석하고 여기서 잠긴 거 아니냐고 묻는다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、目を閉じて海の中へ入ったように感じたと解釈する",
+    "summary": "「君の海」の映像を見ていたノアが、目を閉じて君の海に入ったのかと歌詞を解釈し、ここで沈んだのではと聞く",
     "keywords": [
-     "海の中へ入った",
-     "目を閉じる",
-     "海に入る"
+     "「君の海」",
+     "歌詞の解釈"
     ],
     "queries": [
-     "イェジュン 海の中へ入った 君の海",
-     "イェジュン 海の中へ入った カバー曲"
+     "ノア 「君の海」",
+     "ノア 歌詞の解釈"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin interpret it as feeling like entering the sea with eyes closed",
+    "summary": "Watching “Your Sea,” Noah reads into the lyrics. So you closed your eyes and went into the sea? And this is where you sank?",
     "keywords": [
-     "eyes closed",
-     "entering the sea"
+     "Your Sea",
+     "lyrics"
     ],
     "queries": [
-     "Yejun Your Sea cover song",
-     "Yejun Your Sea eyes closed"
+     "Noah Your Sea",
+     "Noah lyrics"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟形容閉眼時彷彿走進海裡",
+    "summary": "看著〈你的海〉影片的諾亞解讀歌詞，問是不是閉上眼走進了你的海、在這裡沉下去了",
     "keywords": [
-     "走進海裡",
-     "閉眼"
+     "〈你的海〉",
+     "歌詞解讀"
     ],
     "queries": [
-     "藝俊 走進海裡 你的海",
-     "藝俊 走進海裡 翻唱曲"
+     "諾亞 〈你的海〉",
+     "諾亞 歌詞解讀"
     ]
    }
   },
   {
    "start": 2078,
-   "ko": "노아가 하민의 바다 가자는 말투를 따라 한다",
+   "ko": "노아가 우리 바다 갈까를 하민처럼 따라 하자 하민이 우리까진 아니고 형만 가야 할 것 같다고 한다",
    "ja": {
-    "summary": "ノア、ハミンの「海に行こう」という口調をものまねする",
+    "summary": "ノアが「僕たち海に行こうか」をハミンのようにまねすると、ハミンが僕たちではなく兄さんだけ行くことになりそうだと言う",
     "keywords": [
-     "海に行こう",
-     "声まね"
+     "「君の海」",
+     "ものまね"
     ],
     "queries": [
-     "ノア 君の海 カバー曲",
-     "ノア 君の海 海に行こう"
+     "ノア 「君の海」",
+     "ノア ものまね"
     ]
    },
    "en": {
-    "summary": "Noah imitates Hamin’s tone saying let’s go to the sea",
+    "summary": "Noah tries “Shall we go to the sea?” in Hamin’s style. I think just you should go, not us, replies Hamin",
     "keywords": [
-     "let’s go to the sea",
-     "voice impression"
+     "Your Sea",
+     "impression"
     ],
     "queries": [
-     "Noah let’s go to the sea Your Sea",
-     "Noah let’s go to the sea cover song"
+     "Noah Your Sea",
+     "Noah impression"
     ]
    },
    "tw": {
-    "summary": "諾亞模仿河玟說去海邊吧的語氣",
+    "summary": "諾亞模仿河玟說「我們去海邊吧？」，河玟說「不是我們，哥自己去就好」",
     "keywords": [
-     "去海邊吧",
-     "去海邊",
-     "模仿聲音"
+     "〈你的海〉",
+     "模仿"
     ],
     "queries": [
-     "諾亞 去海邊吧 你的海",
-     "諾亞 去海邊吧 翻唱曲"
+     "諾亞 〈你的海〉",
+     "諾亞 模仿"
     ]
    }
   },
@@ -636,351 +768,371 @@
   },
   {
    "start": 2365,
-   "ko": "예준·노아·하민이 2000년에 나온 음료 광고를 살펴본다",
+   "ko": "2000년에 나온 음료 광고를 본 노아가 분위기가 호러물 같다며 이게 음료 광고냐고 놀란다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、2000年の飲料CMを見る",
+    "summary": "2000年の飲料CMを見たノアが、雰囲気がホラーのようだと、これが飲み物のCMなのかと驚く",
     "keywords": [
-     "2000年",
-     "飲料CM"
+     "CMパロディー",
+     "ホラー"
     ],
     "queries": [
-     "イェジュン 2000年 CM再現",
-     "イェジュン 2000年 広告演技"
+     "ノア CMパロディー",
+     "ノア ホラー"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin review a beverage commercial released in 2000",
+    "summary": "Noah watches a beverage commercial from 2000 and can’t believe it. It feels like a horror movie. This is a drink ad?",
     "keywords": [
-     "beverage commercial",
-     "2000"
+     "ad parody",
+     "horror"
     ],
     "queries": [
-     "Yejun beverage commercial 2000",
-     "Yejun beverage commercial"
+     "Noah ad parody",
+     "Noah horror"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟觀看2000年推出的飲料廣告",
+    "summary": "諾亞看了2000年的飲料廣告，說氣氛像恐怖片，驚訝這竟然是飲料廣告",
     "keywords": [
-     "2000年",
-     "飲料廣告"
+     "廣告模仿",
+     "恐怖片"
     ],
     "queries": [
-     "藝俊 2000年 飲料廣告",
-     "藝俊 2000年"
+     "諾亞 廣告模仿",
+     "諾亞 恐怖片"
     ]
    }
   },
   {
    "start": 2538,
-   "ko": "하민이 광고 재연 첫 주자로 지목된다",
+   "ko": "음료 광고를 재연하던 하민이 드라마 수리남의 목사 말투로 대사를 해 예준과 노아가 무섭다며 웃음을 터뜨린다",
    "ja": {
-    "summary": "ハミン、CM再現のトップバッターに指名される",
+    "summary": "飲料CMを再現するハミンが、ドラマ『ナルコの神』の牧師の口調でセリフを言い、イェジュンとノアが怖いと大笑いする",
     "keywords": [
-     "トップバッター",
-     "最初の演技"
+     "CMパロディー",
+     "『ナルコの神』"
     ],
     "queries": [
-     "ハミン トップバッター CM再現",
-     "ハミン トップバッター 広告演技"
+     "ハミン CMパロディー",
+     "ハミン 『ナルコの神』"
     ]
    },
    "en": {
-    "summary": "Hamin is selected to go first in a commercial reenactment",
+    "summary": "Re-creating a drink ad, Hamin delivers it like the pastor from Narco-Saints. Too scary! Yejun and Noah burst out laughing",
     "keywords": [
-     "commercial reenactment",
-     "commercial acting",
-     "first performance"
+     "ad parody",
+     "Narco-Saints"
     ],
     "queries": [
-     "Hamin commercial reenactment commercial acting",
-     "Hamin commercial reenactment first performance"
+     "Hamin ad parody",
+     "Hamin Narco-Saints"
     ]
    },
    "tw": {
-    "summary": "河玟被選為廣告重演的第一棒",
+    "summary": "重現飲料廣告時，河玟用影集《毒梟聖徒》牧師的語氣唸台詞，藝俊和諾亞笑說太可怕了",
     "keywords": [
-     "廣告重演",
-     "廣告演技",
-     "第一棒"
+     "廣告模仿",
+     "毒梟聖徒"
     ],
     "queries": [
-     "河玟 廣告重演 廣告演技",
-     "河玟 廣告重演 第一棒"
+     "河玟 廣告模仿",
+     "河玟 毒梟聖徒"
     ]
    }
   },
   {
    "start": 2748,
-   "ko": "예준·노아·하민이 숲에 가로등 세 개가 켜진 밤을 상상한다",
+   "ko": "화난 연기를 해야 하는 노아가 너의 바다를 들어 감정이 너무 촉촉해졌다며 화가 안 난다고 하고 하민은 가로등 세 개만 켜진 숲길이라고 상황을 설명해 준다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、森の中で街灯3本がともる夜を想像する",
+    "summary": "怒る演技をすべきノアが、「君の海」を聞いて感情が潤いすぎて怒れないと言い、ハミンは街灯が3つだけの森の道だと状況を説明してあげる",
     "keywords": [
-     "街灯3本",
-     "森の夜",
-     "街灯"
+     "CMパロディー",
+     "怒る演技"
     ],
     "queries": [
-     "イェジュン 街灯3本 CM再現",
-     "イェジュン 街灯3本 広告演技"
+     "ノア CMパロディー",
+     "ノア 怒る演技"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin imagine a night in the woods lit by three streetlights",
+    "summary": "Noah has to act angry, but “Your Sea” left him too emotional. Hamin sets the scene, a dark forest path with just three streetlamps",
     "keywords": [
-     "three streetlights",
-     "night in the forest",
-     "streetlight"
+     "ad parody",
+     "angry acting"
     ],
     "queries": [
-     "Yejun three streetlights commercial reenactment",
-     "Yejun three streetlights commercial acting"
+     "Noah ad parody",
+     "Noah angry acting"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟想像森林裡亮著三盞路燈的夜晚",
+    "summary": "要演生氣的諾亞說聽了〈你的海〉感情太濕潤、氣不起來，河玟幫忙說明情境是只有三盞路燈的林間小路",
     "keywords": [
-     "三盞路燈",
-     "森林夜晚",
-     "路燈"
+     "廣告模仿",
+     "演生氣"
     ],
     "queries": [
-     "藝俊 三盞路燈 廣告重演",
-     "藝俊 三盞路燈 廣告演技"
+     "諾亞 廣告模仿",
+     "諾亞 演生氣"
+    ]
+   }
+  },
+  {
+   "start": 2820,
+   "ko": "어깨가 무겁다는 말을 들은 예준이 재연을 패스하자 이미 연기를 마친 노아와 하민도 그럼 자기도 패스할 걸 그랬다며 억울해한다",
+   "ja": {
+    "summary": "責任重大だと言われたイェジュンが再現をパスすると、もう演技を終えたノアとハミンも、それなら自分もパスしたかったと悔しがる",
+    "keywords": [
+     "CMパロディー",
+     "パス"
+    ],
+    "queries": [
+     "イェジュン CMパロディー",
+     "イェジュン パス"
+    ]
+   },
+   "en": {
+    "summary": "Told the pressure’s on, Yejun simply passes his turn. Noah and Hamin, who’ve already performed, wish they’d known that was an option",
+    "keywords": [
+     "ad parody",
+     "pass"
+    ],
+    "queries": [
+     "Yejun ad parody",
+     "Yejun pass"
+    ]
+   },
+   "tw": {
+    "summary": "被說「責任重大」的藝俊直接跳過，已經演完的諾亞和河玟委屈地說早知道也跳過",
+    "keywords": [
+     "廣告模仿",
+     "跳過"
+    ],
+    "queries": [
+     "藝俊 廣告模仿",
+     "藝俊 跳過"
     ]
    }
   },
   {
    "start": 2911,
-   "ko": "노아가 커피 광고를 소화할 멤버로 지목된다",
+   "ko": "커피 광고를 재연하던 노아가 뜨거운 커피를 마시는 연기를 하다 국수 먹는 소리가 난다는 오해를 받는다",
    "ja": {
-    "summary": "ノア、コーヒーCMを演じる役に選ばれる",
+    "summary": "コーヒーCMを再現するノアが、熱いコーヒーを飲む演技をして、麺をすする音のようだと誤解される",
     "keywords": [
-     "コーヒーCM",
-     "CM再現",
-     "広告演技"
+     "CMパロディー",
+     "コーヒーCM"
     ],
     "queries": [
-     "ノア コーヒーCM CM再現",
-     "ノア コーヒーCM 広告演技"
+     "ノア CMパロディー",
+     "ノア コーヒーCM"
     ]
    },
    "en": {
-    "summary": "Noah is selected to perform a coffee commercial",
+    "summary": "Re-enacting a coffee ad, Noah acts out sipping a hot drink and it comes out sounding like slurping noodles",
     "keywords": [
-     "coffee commercial",
-     "commercial reenactment",
-     "commercial acting"
+     "ad parody",
+     "coffee ad"
     ],
     "queries": [
-     "Noah coffee commercial commercial reenactment",
-     "Noah coffee commercial commercial acting"
+     "Noah ad parody",
+     "Noah coffee ad"
     ]
    },
    "tw": {
-    "summary": "諾亞被選為演出咖啡廣告的人",
+    "summary": "重現咖啡廣告的諾亞演喝熱咖啡，結果聽起來像在吃麵",
     "keywords": [
-     "咖啡廣告",
-     "廣告重演",
-     "廣告演技"
+     "廣告模仿",
+     "咖啡廣告"
     ],
     "queries": [
-     "諾亞 咖啡廣告 廣告重演",
-     "諾亞 咖啡廣告 廣告演技"
+     "諾亞 廣告模仿",
+     "諾亞 咖啡廣告"
     ]
    }
   },
   {
-   "start": 3142,
-   "ko": "예준·노아·하민이 쉽게 상처받는 피부를 주제로 연기한다",
+   "start": 3107,
+   "ko": "샴푸 광고를 재연하는 노아가 예준의 내레이션에 맞춰 엘라스틴 했어요를 외치고 하민은 옆에서 머리카락이 흩날리게 바람을 만들어 준다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、傷つきやすい肌をテーマに演じる",
+    "summary": "シャンプーCMを再現するノアが、イェジュンのナレーションに合わせて決めゼリフを言い、ハミンは横で風を送って髪をなびかせる",
     "keywords": [
-     "傷つきやすい肌",
-     "肌の傷"
+     "CMパロディー",
+     "シャンプーCM"
     ],
     "queries": [
-     "イェジュン 傷つきやすい肌 CM再現",
-     "イェジュン 傷つきやすい肌 広告演技"
+     "ノア CMパロディー",
+     "ノア シャンプーCM"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin act out a scenario about easily injured skin",
+    "summary": "Re-enacting a shampoo ad, Noah delivers the famous line over Yejun’s narration while Hamin fans his hair from the side",
     "keywords": [
-     "easily injured skin",
-     "skin injury"
+     "ad parody",
+     "shampoo ad"
     ],
     "queries": [
-     "Yejun easily injured skin commercial reenactment",
-     "Yejun easily injured skin commercial acting"
+     "Noah ad parody",
+     "Noah shampoo ad"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟以容易受傷的肌膚為主題演出",
+    "summary": "重現洗髮精廣告的諾亞配合藝俊的旁白說出經典台詞，河玟在旁搧風讓頭髮飄起來",
     "keywords": [
-     "容易受傷的肌膚",
-     "肌膚受傷"
+     "廣告模仿",
+     "洗髮精廣告"
     ],
     "queries": [
-     "藝俊 容易受傷的肌膚 廣告重演",
-     "藝俊 容易受傷的肌膚 廣告演技"
+     "諾亞 廣告模仿",
+     "諾亞 洗髮精廣告"
     ]
    }
   },
   {
    "start": 3301,
-   "ko": "예준이 광고 장면에서 자신이 나설 타이밍을 정한다",
+   "ko": "가족 음료 광고를 재연하는데 감독이 된 노아가 화면에 얼굴이 안 나오면 광고주가 싫어한다며 프로 의식을 가지라고 지적한다",
    "ja": {
-    "summary": "イェジュン、CM場面で自分が入るタイミングを決める",
+    "summary": "家族の飲料CMを再現するが、監督になったノアが、画面に顔が映らないと広告主が嫌がるのでプロ意識を持つようにと指摘する",
     "keywords": [
-     "CM再現",
-     "広告演技",
-     "登場のタイミング"
+     "CMパロディー",
+     "ノア監督"
     ],
     "queries": [
-     "イェジュン CM再現 広告演技",
-     "イェジュン CM再現 登場のタイミング"
+     "ノア CMパロディー",
+     "ノア ノア監督"
     ]
    },
    "en": {
-    "summary": "Yejun decides his cue in the commercial scene",
+    "summary": "In a family drink ad skit, self-appointed director Noah scolds the actors. No face on camera, no happy sponsor. Be professional!",
     "keywords": [
-     "cue",
-     "acting cue"
+     "ad parody",
+     "director Noah"
     ],
     "queries": [
-     "Yejun cue commercial reenactment",
-     "Yejun cue commercial acting"
+     "Noah ad parody",
+     "Noah director Noah"
     ]
    },
    "tw": {
-    "summary": "藝俊決定自己在廣告場景中出場時機",
+    "summary": "重現家庭飲料廣告時，當起導演的諾亞指正說臉沒入鏡廣告主會不高興，要有專業意識",
     "keywords": [
-     "出場時機",
-     "廣告重演",
-     "廣告演技"
+     "廣告模仿",
+     "諾亞導演"
     ],
     "queries": [
-     "藝俊 出場時機 廣告重演",
-     "藝俊 出場時機 廣告演技"
+     "諾亞 廣告模仿",
+     "諾亞 諾亞導演"
     ]
    }
   },
   {
-   "start": 3519,
-   "ko": "예준·노아·하민이 과한 연기를 광고주가 좋아할지 걱정한다",
+   "start": 3504,
+   "ko": "아빠 역을 맡은 예준이 그런데 말입니다 하고 시사 프로그램 진행자 말투로 연기하자 하민이 건강검진을 받아 봐야 할 것 같다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、大げさな演技を広告主が気に入るか心配する",
+    "summary": "父親役のイェジュンが「ところでですね」と時事番組の司会者の口調で演じると、ハミンが健康診断を受けたほうがよさそうだと言う",
     "keywords": [
-     "広告主",
-     "大げさな演技"
+     "CMパロディー",
+     "ものまね"
     ],
     "queries": [
-     "イェジュン 広告主 CM再現",
-     "イェジュン 広告主 広告演技"
+     "イェジュン CMパロディー",
+     "イェジュン ものまね"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin worry whether the advertiser will like the exaggerated acting",
+    "summary": "As the dad, Yejun goes full true-crime host with “But here’s the thing.” Dad, you should get a health checkup, says Hamin",
     "keywords": [
-     "advertiser",
-     "exaggerated acting"
+     "ad parody",
+     "impression"
     ],
     "queries": [
-     "Yejun advertiser commercial reenactment",
-     "Yejun advertiser commercial acting"
+     "Yejun ad parody",
+     "Yejun impression"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟擔心廣告業主是否喜歡過度誇張的演技",
+    "summary": "演爸爸的藝俊用時事節目主持人「不過呢」的語氣演出，河玟說爸爸應該去做健康檢查",
     "keywords": [
-     "廣告業主",
-     "誇張演技"
+     "廣告模仿",
+     "模仿"
     ],
     "queries": [
-     "藝俊 廣告業主 廣告重演",
-     "藝俊 廣告業主 廣告演技"
+     "藝俊 廣告模仿",
+     "藝俊 模仿"
     ]
    }
   },
   {
    "start": 3660,
-   "ko": "예준·노아·하민이 모의고사를 망친 자녀와 아빠의 대화를 연기한다",
+   "ko": "광고주가 보고 있으니 진지하게 하라던 노아가 아빠 역을 연기하다 정작 자기가 대사를 빼먹는다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、模試に失敗した子どもと父親の会話を演じる",
+    "summary": "広告主が見ているから真剣にと言っていたノアが、父親役を演じて肝心の自分がセリフを飛ばす",
     "keywords": [
-     "模試",
-     "父親",
-     "模試失敗",
-     "父子の会話"
+     "CMパロディー",
+     "セリフ忘れ"
     ],
     "queries": [
-     "イェジュン 模試 父親",
-     "イェジュン 模試"
+     "ノア CMパロディー",
+     "ノア セリフ忘れ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin act out a child who did badly on a mock exam talking with their father",
+    "summary": "The sponsors are watching, so be serious! says Noah, who plays the dad and skips one of his own lines",
     "keywords": [
-     "mock exam",
-     "failed mock exam",
-     "father-child dialogue"
+     "ad parody",
+     "skipped line"
     ],
     "queries": [
-     "Yejun mock exam commercial reenactment",
-     "Yejun mock exam commercial acting"
+     "Noah ad parody",
+     "Noah skipped line"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟演出模擬考考砸的孩子與爸爸的對話",
+    "summary": "要大家認真點、說廣告主在看的諾亞，演爸爸時卻自己漏了台詞",
     "keywords": [
-     "模擬考",
-     "模擬考失敗",
-     "父子對話"
+     "廣告模仿",
+     "漏台詞"
     ],
     "queries": [
-     "藝俊 模擬考 廣告重演",
-     "藝俊 模擬考 廣告演技"
+     "諾亞 廣告模仿",
+     "諾亞 漏台詞"
     ]
    }
   },
   {
    "start": 3868,
-   "ko": "예준·노아·하민이 샤워할 때 답장이 늦는다는 설정을 더한다",
+   "ko": "스킨 워시 광고를 재연하는 노아가 미끌거려서 못 나간다며 샤워 연기를 하고 하민이 생생정보통 같은 내레이션으로 마무리한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、シャワー中は返事が遅くなるという設定を加える",
+    "summary": "ボディーウォッシュのCMを再現するノアが、ぬるぬるして出られないとシャワーの演技をし、ハミンが情報番組風のナレーションで締める",
     "keywords": [
-     "シャワー中",
-     "シャワー",
-     "返信が遅い"
+     "CMパロディー",
+     "シャワーの演技"
     ],
     "queries": [
-     "イェジュン シャワー中 CM再現",
-     "イェジュン シャワー中 広告演技"
+     "ノア CMパロディー",
+     "ノア シャワーの演技"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin add a premise where replies are delayed while showering",
+    "summary": "In a skin wash ad skit, Noah can’t leave the shower because he’s still slippery, and Hamin wraps it up with a TV-reporter voice-over",
     "keywords": [
-     "showering",
-     "shower",
-     "delayed replies"
+     "ad parody",
+     "shower skit"
     ],
     "queries": [
-     "Yejun showering commercial reenactment",
-     "Yejun showering commercial acting"
+     "Noah ad parody",
+     "Noah shower skit"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟加入洗澡時回覆訊息比較慢的設定",
+    "summary": "重現沐浴露廣告的諾亞演出「還滑滑的出不去」，河玟用資訊節目旁白的語氣收尾",
     "keywords": [
-     "洗澡時",
-     "洗澡",
-     "回訊息慢"
+     "廣告模仿",
+     "洗澡演技"
     ],
     "queries": [
-     "藝俊 洗澡時 廣告重演",
-     "藝俊 洗澡時 廣告演技"
+     "諾亞 廣告模仿",
+     "諾亞 洗澡演技"
     ]
    }
   },
@@ -1023,42 +1175,38 @@
   },
   {
    "start": 4240,
-   "ko": "예준·노아·하민이 일본 멜로 영화로 취향을 좁힌다",
+   "ko": "일본 멜로 영화를 너무 많이 본 예준이 이제는 영화마다 스토리가 섞여서 헷갈린다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、日本の恋愛映画に好みを絞る",
+    "summary": "日本の恋愛映画を見すぎたイェジュンが、もう映画ごとのストーリーが混ざって混乱すると話す",
     "keywords": [
-     "恋愛映画",
      "日本の恋愛映画",
-     "映画の好み",
-     "メロドラマ"
+     "混乱"
     ],
     "queries": [
-     "イェジュン 恋愛映画 映画の好み",
-     "イェジュン 映画の好み 日本の恋愛映画"
+     "イェジュン 日本の恋愛映画",
+     "イェジュン 混乱"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin narrow their movie preference to Japanese romance films",
+    "summary": "Yejun has watched so many Japanese romance films that the plots have started blending together",
     "keywords": [
      "Japanese romance films",
-     "movie preferences",
-     "melodrama"
+     "mixed-up plots"
     ],
     "queries": [
-     "Yejun Japanese romance films movie preferences",
-     "Yejun Japanese romance films melodrama"
+     "Yejun Japanese romance films",
+     "Yejun mixed-up plots"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟將電影喜好縮小到日本愛情片",
+    "summary": "藝俊看太多日本愛情電影，現在每部劇情都混在一起分不清",
     "keywords": [
-     "日本愛情片",
-     "電影喜好",
-     "愛情劇"
+     "日本愛情電影",
+     "劇情混淆"
     ],
     "queries": [
-     "藝俊 日本愛情片 電影喜好",
-     "藝俊 日本愛情片 愛情劇"
+     "藝俊 日本愛情電影",
+     "藝俊 劇情混淆"
     ]
    }
   },
@@ -1105,254 +1253,298 @@
    }
   },
   {
-   "start": 4536,
-   "ko": "예준·노아·하민이 에너지바를 먹으니 에너지가 난다고 홍보한다",
+   "start": 4359,
+   "ko": "가디언즈 오브 갤럭시에 아스테룸이 나오냐는 말에 하민이 촬영 협조 공문까지 왔는데 윌리엄 대표님이 단호하게 거절했다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、エナジーバーを食べたら元気が出ると宣伝する",
+    "summary": "『ガーディアンズ・オブ・ギャラクシー』にアステルムは出るのかという話に、ハミンが撮影協力の公文書まで来たがウィリアム代表がきっぱり断ったと言う",
     "keywords": [
-     "エナジーバー",
-     "試食",
-     "商品CM"
+     "アステルム",
+     "ウィリアム代表"
     ],
     "queries": [
-     "イェジュン エナジーバー 試食",
-     "イェジュン エナジーバー 商品CM"
+     "ハミン アステルム",
+     "ハミン ウィリアム代表"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin promote an energy bar, saying eating it gives them energy",
+    "summary": "Does Asterum appear in Guardians of the Galaxy? They sent an official filming request, claims Hamin, but CEO William flatly refused",
     "keywords": [
-     "energy bar",
-     "tasting",
-     "product commercial"
+     "Asterum",
+     "CEO William"
     ],
     "queries": [
-     "Yejun energy bar tasting",
-     "Yejun energy bar product commercial"
+     "Hamin Asterum",
+     "Hamin CEO William"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟宣傳吃了能量棒就有精神",
+    "summary": "聊到《星際異攻隊》裡有沒有Asterum，河玟說對方連拍攝公文都發來了，但被William代表斷然拒絕",
     "keywords": [
-     "能量棒",
-     "試吃",
-     "商品廣告"
+     "Asterum",
+     "William代表"
     ],
     "queries": [
-     "藝俊 能量棒 試吃",
-     "藝俊 能量棒 商品廣告"
+     "河玟 Asterum",
+     "河玟 William代表"
+    ]
+   }
+  },
+  {
+   "start": 4488,
+   "ko": "에너지바를 먹고 힘이 솟은 하민이 소리를 지르자 교실이 흔들려 노아까지 진동이 온다고 한다",
+   "ja": {
+    "summary": "エナジーバーを食べて力がみなぎったハミンが叫ぶと教室が揺れ、ノアまで振動が来ると言う",
+    "keywords": [
+     "エナジーバー",
+     "教室が揺れる"
+    ],
+    "queries": [
+     "ハミン エナジーバー",
+     "ハミン 教室が揺れる"
+    ]
+   },
+   "en": {
+    "summary": "Powered up by an energy bar, Hamin lets out a roar that shakes the classroom so hard even Noah feels the vibration",
+    "keywords": [
+     "energy bar",
+     "shaking classroom"
+    ],
+    "queries": [
+     "Hamin energy bar",
+     "Hamin shaking classroom"
+    ]
+   },
+   "tw": {
+    "summary": "吃了能量棒充滿力量的河玟大吼，教室都震動起來，諾亞說連自己都感覺到震動",
+    "keywords": [
+     "能量棒",
+     "教室震動"
+    ],
+    "queries": [
+     "河玟 能量棒",
+     "河玟 教室震動"
     ]
    }
   },
   {
    "start": 4752,
-   "ko": "예준·노아·하민이 제로 칼로리 소다를 소개한다",
+   "ko": "예준이 오늘만을 위해 만든 제로 칼로리 캔 음료 플리투게더를 들고 물보라를 일으키며 광고처럼 포즈를 잡는다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、ゼロカロリーソーダを紹介する",
+    "summary": "イェジュンが、今日のためだけに作ったゼロカロリー缶飲料「プリトゥギャザー」を手に、水しぶきを上げながらCMのようにポーズを取る",
     "keywords": [
-     "ゼロカロリーソーダ",
-     "ゼロカロリー",
-     "ソーダ",
-     "飲料CM"
+     "缶飲料",
+     "水しぶき"
     ],
     "queries": [
-     "イェジュン ソーダ ゼロカロリー",
-     "イェジュン ゼロカロリーソーダ 飲料CM"
+     "イェジュン 缶飲料",
+     "イェジュン 水しぶき"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin introduce a zero-calorie soda",
+    "summary": "Yejun shows off PLLI Together, a zero-calorie canned soda made just for today, posing like an ad as water splashes around him",
     "keywords": [
-     "zero-calorie soda",
-     "zero calories",
-     "soda",
-     "drink commercial"
+     "canned soda",
+     "water splash"
     ],
     "queries": [
-     "Yejun zero-calorie soda zero calories",
-     "Yejun soda zero calories"
+     "Yejun canned soda",
+     "Yejun water splash"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟介紹零卡汽水",
+    "summary": "藝俊拿著只為今天製作的零卡罐裝飲料「PLLI Together」，激起水花擺出廣告姿勢",
     "keywords": [
-     "零卡汽水",
-     "零卡",
-     "汽水",
-     "飲料廣告"
+     "罐裝飲料",
+     "水花"
     ],
     "queries": [
-     "藝俊 汽水 零卡",
-     "藝俊 零卡汽水 飲料廣告"
+     "藝俊 罐裝飲料",
+     "藝俊 水花"
     ]
    }
   },
   {
    "start": 4914,
-   "ko": "예준·노아·하민이 광고 소품으로 어디로든 문을 가져온다",
+   "ko": "말로만 듣던 어디로든 문을 노아가 포털로 바꿔서 실제로 열어 보이고 자기만 들어갈 수 있다고 자랑한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、CMの小道具にどこでもドアを持ってくる",
+    "summary": "話だけだった「どこでもドア」を、ノアがポータルに変えて実際に開いて見せ、自分だけが入れると自慢する",
     "keywords": [
-     "どこでもドア",
      "ポータル",
-     "CM小道具"
+     "魔法"
     ],
     "queries": [
-     "イェジュン どこでもドア ポータル",
-     "イェジュン どこでもドア CM小道具"
+     "ノア ポータル",
+     "ノア 魔法"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin bring an Anywhere Door as a commercial prop",
+    "summary": "Noah’s legendary anywhere door finally appears, upgraded into a portal. Only he can go through, he boasts",
     "keywords": [
-     "Anywhere Door",
      "portal",
-     "commercial prop"
+     "magic"
     ],
     "queries": [
-     "Yejun Anywhere Door portal",
-     "Yejun Anywhere Door commercial prop"
+     "Noah portal",
+     "Noah magic"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟拿出任意門當廣告道具",
+    "summary": "只聞其名的「任意門」終於登場，諾亞把它改造成傳送門當場打開，炫耀只有自己進得去",
     "keywords": [
-     "任意門",
      "傳送門",
-     "廣告道具"
+     "魔法"
     ],
     "queries": [
-     "藝俊 任意門 傳送門",
-     "藝俊 任意門 廣告道具"
+     "諾亞 傳送門",
+     "諾亞 魔法"
+    ]
+   }
+  },
+  {
+   "start": 5014,
+   "ko": "포털로 사라진 노아가 홍시를 따 왔는데 하민이 아직 안 익은 감이라고 하자 너무 빨리 갔다 오느라 그랬다고 한다",
+   "ja": {
+    "summary": "ポータルで消えたノアが熟し柿を採ってきたが、ハミンにまだ熟していないと言われ、急いで行ってきたせいだと謝る",
+    "keywords": [
+     "ポータル",
+     "柿"
+    ],
+    "queries": [
+     "ノア ポータル",
+     "ノア 柿"
+    ]
+   },
+   "en": {
+    "summary": "Noah vanishes through the portal and returns with a ripe persimmon. That’s not ripe, says Hamin. I was in too much of a hurry, apologizes Noah",
+    "keywords": [
+     "portal",
+     "persimmon"
+    ],
+    "queries": [
+     "Noah portal",
+     "Noah persimmon"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞從傳送門消失，摘回一顆軟柿子，河玟說根本還沒熟，諾亞說是因為太趕了",
+    "keywords": [
+     "傳送門",
+     "柿子"
+    ],
+    "queries": [
+     "諾亞 傳送門",
+     "諾亞 柿子"
     ]
    }
   },
   {
    "start": 5182,
-   "ko": "예준·노아·하민이 문에서 생선을 가져오면 진짜 꺼내 먹으라고 한다",
+   "ko": "하민이 생선도 되냐며 노래까지 부르자 노아가 포털로 태평양에 가서 살아 있는 생선을 잡아 오고 예준이 해 먹을 거라고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、ドアから魚を持ってきたら実際に出して食べるように言う",
+    "summary": "ハミンが魚もいけるかと歌まで歌うと、ノアがポータルで太平洋へ行って生きた魚を捕まえてきて、イェジュンが料理して食べると言う",
     "keywords": [
-     "どこでもドア",
      "ポータル",
-     "魚",
-     "取り出して食べる"
+     "生きた魚"
     ],
     "queries": [
-     "イェジュン どこでもドア ポータル",
-     "イェジュン どこでもドア 魚"
+     "ノア ポータル",
+     "ノア 生きた魚"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin say that if they bring a fish through the door, they should really take it out and eat it",
+    "summary": "How about a fish? sings Hamin. Noah portals to the Pacific and comes back with a live one for Yejun to cook",
     "keywords": [
-     "fish",
-     "Anywhere Door",
      "portal",
-     "take out and eat"
+     "live fish"
     ],
     "queries": [
-     "Yejun fish Anywhere Door",
-     "Yejun fish portal"
+     "Noah portal",
+     "Noah live fish"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟說如果從任意門帶魚回來，就真的拿出來吃",
+    "summary": "河玟還唱起歌問能不能帶魚回來，諾亞穿過傳送門到太平洋抓回活魚，說要給藝俊料理來吃",
     "keywords": [
-     "魚",
-     "任意門",
      "傳送門",
-     "拿出來吃"
+     "活魚"
     ],
     "queries": [
-     "藝俊 魚 任意門",
-     "藝俊 魚 傳送門"
+     "諾亞 傳送門",
+     "諾亞 活魚"
     ]
    }
   },
   {
-   "start": 5420,
-   "ko": "예준·노아·하민이 캐나다에서 메이플 시럽을 사 왔다는 설정을 연기한다",
+   "start": 5396,
+   "ko": "포털로 캐나다에 다녀온 노아가 드라마 대사처럼 날이 좋아서 메이플 시럽을 사 왔다고 하자 하민이 메이플 스토리라고 끼어든다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、カナダからメープルシロップを買ってきたという設定を演じる",
+    "summary": "ポータルでカナダに行ってきたノアが、ドラマのセリフのように「天気が良くて」メープルシロップを買ってきたと言うと、ハミンが「メイプルストーリー」と割り込む",
     "keywords": [
-     "メープルシロップ",
-     "どこでもドア",
      "ポータル",
-     "カナダ"
+     "メープルシロップ"
     ],
     "queries": [
-     "イェジュン メープルシロップ どこでもドア",
-     "イェジュン メープルシロップ ポータル"
+     "ノア ポータル",
+     "ノア メープルシロップ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin act out having brought maple syrup from Canada",
+    "summary": "Back from Canada via portal, Noah recites a K-drama line. “Because the weather was nice,” he bought maple syrup. MapleStory! Hamin chimes in",
     "keywords": [
-     "maple syrup",
-     "Anywhere Door",
      "portal",
-     "Canada"
+     "maple syrup"
     ],
     "queries": [
-     "Yejun maple syrup Anywhere Door",
-     "Yejun maple syrup portal"
+     "Noah portal",
+     "Noah maple syrup"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟演出從加拿大買回楓糖漿的設定",
+    "summary": "從傳送門去了趟加拿大的諾亞用韓劇台詞說「因為天氣很好」買了楓糖漿，河玟插嘴喊「楓之谷」",
     "keywords": [
-     "加拿大",
-     "楓糖漿",
-     "任意門",
-     "傳送門"
+     "傳送門",
+     "楓糖漿"
     ],
     "queries": [
-     "藝俊 加拿大 楓糖漿",
-     "藝俊 加拿大 任意門"
+     "諾亞 傳送門",
+     "諾亞 楓糖漿"
     ]
    }
   },
   {
-   "start": 5636,
-   "ko": "예준·노아·하민이 이번에는 튀김소보로를 사 왔다고 한다",
+   "start": 5540,
+   "ko": "음식을 가져와 놓고 도로 가져간다고 하민이 아쉬워하는 사이 노아가 포털로 대전에 가서 튀김소보로를 사 온다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、今度は揚げソボロパンを買ってきたと話す",
+    "summary": "食べ物を持ってきてはまた持ち帰るとハミンが残念がるうちに、ノアがポータルで大田へ行き名物の揚げそぼろパンを買ってくる",
     "keywords": [
-     "揚げソボロパン",
-     "どこでもドア",
      "ポータル",
-     "パンの土産"
+     "大田の名物パン"
     ],
     "queries": [
-     "イェジュン 揚げソボロパン どこでもドア",
-     "イェジュン 揚げソボロパン ポータル"
+     "ノア ポータル",
+     "ノア 大田の名物パン"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin say they brought fried soboro bread this time",
+    "summary": "Why bring food only to take it back? sighs Hamin. Meanwhile Noah portals to Daejeon and returns with its famous fried soboro bread",
     "keywords": [
-     "fried soboro bread",
-     "Anywhere Door",
      "portal",
-     "bread souvenir"
+     "Daejeon bread"
     ],
     "queries": [
-     "Yejun fried soboro bread Anywhere Door",
-     "Yejun fried soboro bread portal"
+     "Noah portal",
+     "Noah Daejeon bread"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟說這次買回的是油炸菠蘿麵包",
+    "summary": "河玟遺憾地說食物帶來又帶走，諾亞穿過傳送門去大田買回名產炸菠蘿麵包",
     "keywords": [
-     "油炸菠蘿麵包",
-     "任意門",
      "傳送門",
-     "麵包伴手禮"
+     "大田名產麵包"
     ],
     "queries": [
-     "藝俊 油炸菠蘿麵包 任意門",
-     "藝俊 油炸菠蘿麵包 傳送門"
+     "諾亞 傳送門",
+     "諾亞 大田名產麵包"
     ]
    }
   },
@@ -1401,206 +1593,260 @@
   },
   {
    "start": 6014,
-   "ko": "예준·노아·하민이 치킨 광고를 어떻게 찍을지 제안한다",
+   "ko": "치킨 광고를 찍는다면 노아가 포털로 닭을 잡아 오고 은호가 굽자는 하민의 제안에 노아가 포징이도 볼 텐데 가슴 아프다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、チキンCMの撮影方法を提案する",
+    "summary": "チキンのCMを撮るならノアがポータルで鶏を捕まえ、ウノが焼こうというハミンの提案に、ノアがポジンイも見るのに胸が痛いと言う",
     "keywords": [
      "チキンCM",
-     "撮影案",
-     "広告企画"
+     "ポジンイ"
     ],
     "queries": [
-     "イェジュン チキンCM 撮影案",
-     "イェジュン チキンCM 広告企画"
+     "ハミン チキンCM",
+     "ハミン ポジンイ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin suggest how to film a fried chicken commercial",
+    "summary": "For a chicken ad, Noah could portal in the birds and Eunho could roast them, suggests Hamin. But Pojingi will be watching, says a heartbroken Noah",
     "keywords": [
-     "fried chicken commercial",
-     "filming idea",
-     "advertising concept"
+     "chicken ad",
+     "Pojingi"
     ],
     "queries": [
-     "Yejun fried chicken commercial filming idea",
-     "Yejun fried chicken commercial advertising concept"
+     "Hamin chicken ad",
+     "Hamin Pojingi"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟提議如何拍攝炸雞廣告",
+    "summary": "河玟提議拍炸雞廣告時由諾亞用傳送門抓雞、銀虎來烤，諾亞說Pojingi也會看到，心好痛",
     "keywords": [
      "炸雞廣告",
-     "拍攝構想",
-     "廣告企劃"
+     "Pojingi"
     ],
     "queries": [
-     "藝俊 炸雞廣告 拍攝構想",
-     "藝俊 炸雞廣告 廣告企劃"
+     "河玟 炸雞廣告",
+     "河玟 Pojingi"
     ]
    }
   },
   {
-   "start": 6275,
-   "ko": "예준·노아·하민이 사륜 오토바이를 닮은 모양을 짚는다",
+   "start": 6245,
+   "ko": "자동차 광고를 해 보고 싶다는 예준이 스포츠카 모는 자세를 잡았는데 경찰 같다, 사륜 오토바이 같다는 말만 듣는다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、四輪バイクに似た形を指摘する",
+    "summary": "車のCMをやってみたいというイェジュンがスポーツカーを運転するポーズを取るが、警察みたい、四輪バイクみたいと言われてしまう",
     "keywords": [
-     "四輪バイク",
-     "乗り物",
-     "形の比較"
+     "車のCM",
+     "ポーズ"
     ],
     "queries": [
-     "イェジュン 四輪バイク 乗り物",
-     "イェジュン 四輪バイク 形の比較"
+     "イェジュン 車のCM",
+     "イェジュン ポーズ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin point out a shape resembling a quad bike",
+    "summary": "Yejun wants to do a car ad and strikes a sports car pose, only to hear he looks like a cop, or someone on an ATV",
     "keywords": [
-     "quad bike",
-     "vehicle",
-     "shape comparison"
+     "car ad",
+     "pose"
     ],
     "queries": [
-     "Yejun quad bike vehicle",
-     "Yejun quad bike shape comparison"
+     "Yejun car ad",
+     "Yejun pose"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟指出形狀像四輪機車",
+    "summary": "想拍汽車廣告的藝俊擺出開跑車的姿勢，卻被說像警察、像騎沙灘車",
     "keywords": [
-     "四輪機車",
-     "交通工具",
-     "形狀比較"
+     "汽車廣告",
+     "姿勢"
     ],
     "queries": [
-     "藝俊 四輪機車 交通工具",
-     "藝俊 四輪機車 形狀比較"
+     "藝俊 汽車廣告",
+     "藝俊 姿勢"
+    ]
+   }
+  },
+  {
+   "start": 6353,
+   "ko": "의류 광고를 찍고 싶다는 노아가 웨딩드레스도 좋다며 플리와의 약속을 지키는 날이 올 거라고 하고 하민은 어딜 가도 포징이 빠지지 않는다고 한다",
+   "ja": {
+    "summary": "衣料品のCMを撮りたいノアが、ウェディングドレスもいい、PLLIとの約束を守る日が来ると言い、ハミンはどこへ行ってもポージングは欠かせないんだと突っ込む",
+    "keywords": [
+     "ウェディングドレス",
+     "PLLIとの約束"
+    ],
+    "queries": [
+     "ノア ウェディングドレス",
+     "ノア PLLIとの約束"
+    ]
+   },
+   "en": {
+    "summary": "Noah wants a clothing ad. Even a wedding dress works, since he’d be keeping his promise to PLLI. And posing is always included, notes Hamin",
+    "keywords": [
+     "wedding dress",
+     "promise to PLLI"
+    ],
+    "queries": [
+     "Noah wedding dress",
+     "Noah promise to PLLI"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞想拍服裝廣告，說婚紗也可以，能實現和PLLI的約定，河玟吐槽他走到哪都少不了健美姿勢",
+    "keywords": [
+     "婚紗",
+     "與PLLI的約定"
+    ],
+    "queries": [
+     "諾亞 婚紗",
+     "諾亞 與PLLI的約定"
     ]
    }
   },
   {
    "start": 6551,
-   "ko": "예준·노아·하민이 치즈 큐브 스테이크를 언급한다",
+   "ko": "서브웨이 주문이 어려운 예준은 늘 친구와 똑같은 걸 시킨다고 하고 노아는 무조건 치즈 큐브 스테이크에 어니언 소스라고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、チーズキューブステーキについて話す",
+    "summary": "サブウェイの注文が難しいイェジュンはいつも友達と同じものを頼むと言い、ノアはチーズキューブステーキにオニオンソース一択だと言う",
     "keywords": [
-     "チーズキューブステーキ",
-     "チーズ",
-     "キューブステーキ",
-     "料理"
+     "サブウェイ",
+     "注文"
     ],
     "queries": [
-     "イェジュン キューブステーキ チーズ",
-     "イェジュン チーズキューブステーキ 料理"
+     "イェジュン サブウェイ",
+     "イェジュン 注文"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin mention cheese cube steak",
+    "summary": "Subway orders confuse Yejun, so he just gets whatever his friend gets. Noah always picks the cube steak and cheese with onion sauce",
     "keywords": [
-     "cheese cube steak",
-     "cheese",
-     "cube steak",
-     "dish"
+     "Subway",
+     "ordering"
     ],
     "queries": [
-     "Yejun cube steak cheese",
-     "Yejun cheese cube steak dish"
+     "Yejun Subway",
+     "Yejun ordering"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟提到起司骰子牛排",
+    "summary": "覺得Subway點餐很難的藝俊總是跟朋友點一樣的，諾亞則固定點起司骰子牛配洋蔥醬",
     "keywords": [
-     "起司骰子牛排",
-     "起司",
-     "骰子牛排",
-     "料理"
+     "Subway",
+     "點餐"
     ],
     "queries": [
-     "藝俊 骰子牛排 起司",
-     "藝俊 起司骰子牛排 料理"
+     "藝俊 Subway",
+     "藝俊 點餐"
+    ]
+   }
+  },
+  {
+   "start": 6627,
+   "ko": "아케이드 게임은 진짜 잘한다고 자랑한 노아가 하민이 시작한 아이엠그라운드에서 계속 틀리자 습관적으로 당황했다고 둘러댄다",
+   "ja": {
+    "summary": "アーケードゲームは本当に得意だと自慢したノアが、ハミンの始めたリズムゲームで間違え続け、癖で慌てただけだとごまかす",
+    "keywords": [
+     "リズムゲーム",
+     "言い訳"
+    ],
+    "queries": [
+     "ノア リズムゲーム",
+     "ノア 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Arcade games are my thing! boasts Noah, then keeps messing up the name-rhythm game Hamin starts. He just panics out of habit, he explains",
+    "keywords": [
+     "rhythm game",
+     "excuses"
+    ],
+    "queries": [
+     "Noah rhythm game",
+     "Noah excuses"
+    ]
+   },
+   "tw": {
+    "summary": "自誇街機遊戲很強的諾亞，在河玟發起的節奏點名遊戲中一直出錯，辯稱只是習慣性慌張",
+    "keywords": [
+     "節奏點名遊戲",
+     "藉口"
+    ],
+    "queries": [
+     "諾亞 節奏點名遊戲",
+     "諾亞 藉口"
     ]
    }
   },
   {
    "start": 6775,
-   "ko": "예준·노아·하민이 광고를 따내기가 쉽지 않다고 실감한다",
+   "ko": "광고를 따내는 게 어렵지 하는 건 쉽다고 말하려던 하민이 눈치를 보고 재밌고 감사한 일이라고 말을 바꾼다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、広告契約を獲得するのは簡単ではないと実感する",
+    "summary": "CMを取るのが難しいだけでやるのは簡単だと言いかけたハミンが、空気を読んで楽しくてありがたい仕事だと言い直す",
     "keywords": [
-     "広告契約",
-     "広告獲得",
-     "難しさ"
+     "CM",
+     "言い直し"
     ],
     "queries": [
-     "イェジュン 広告契約 広告獲得",
-     "イェジュン 広告契約 難しさ"
+     "ハミン CM",
+     "ハミン 言い直し"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin realize winning an advertising deal is not easy",
+    "summary": "Landing ads is hard, but doing them is ea— Hamin catches himself. Fun! And something to be grateful for!",
     "keywords": [
-     "advertising deal",
-     "landing a commercial",
-     "difficulty"
+     "ads",
+     "quick save"
     ],
     "queries": [
-     "Yejun advertising deal landing a commercial",
-     "Yejun advertising deal difficulty"
+     "Hamin ads",
+     "Hamin quick save"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟體會要拿下廣告合作並不容易",
+    "summary": "河玟差點說出「難的是接到廣告，拍廣告很簡單」，趕緊改口說是有趣又值得感謝的事",
     "keywords": [
-     "廣告合作",
-     "接到廣告",
-     "困難"
+     "廣告",
+     "改口"
     ],
     "queries": [
-     "藝俊 廣告合作 接到廣告",
-     "藝俊 廣告合作 困難"
+     "河玟 廣告",
+     "河玟 改口"
     ]
    }
   },
   {
    "start": 6901,
-   "ko": "예준·노아·하민이 누가 먹다 남긴 걸 줬냐고 묻는다",
+   "ko": "캡처 타임에 에너지바를 꺼낸 하민이 누가 먹다 남긴 걸 줬냐고 하자 아까 네가 먹다 남긴 거라는 답이 돌아온다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、誰かの食べ残しを渡されたのか尋ねる",
+    "summary": "キャプチャータイムにエナジーバーを出したハミンが、誰の食べ残しだと言うと、さっき自分が残したものだと返される",
     "keywords": [
-     "食べ残し",
-     "食べかけの料理",
-     "疑い"
+     "エナジーバー",
+     "食べ残し"
     ],
     "queries": [
-     "イェジュン 食べ残し 食べかけの料理",
-     "イェジュン 食べ残し 疑い"
+     "ハミン エナジーバー",
+     "ハミン 食べ残し"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin ask if someone gave them leftover food",
+    "summary": "At screenshot time Hamin pulls out an energy bar. Who gave me a half-eaten one? You did, comes the reply. It’s your leftover",
     "keywords": [
-     "leftover food",
-     "leftovers",
-     "partly eaten food",
-     "suspicion"
+     "energy bar",
+     "half-eaten"
     ],
     "queries": [
-     "Yejun leftover food leftovers",
-     "Yejun leftover food partly eaten food"
+     "Hamin energy bar",
+     "Hamin half-eaten"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟問是不是有人給了自己吃剩的食物",
+    "summary": "截圖時間拿出能量棒的河玟問「誰給我吃剩的？」，得到的回答是剛剛你自己吃剩的",
     "keywords": [
-     "吃剩的食物",
-     "剩食",
-     "吃過的食物",
-     "懷疑"
+     "能量棒",
+     "吃剩的"
     ],
     "queries": [
-     "藝俊 吃剩的食物 剩食",
-     "藝俊 吃剩的食物 吃過的食物"
+     "河玟 能量棒",
+     "河玟 吃剩的"
     ]
    }
   },

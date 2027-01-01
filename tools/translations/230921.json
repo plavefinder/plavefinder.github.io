@@ -4,163 +4,149 @@
  "episodes": [
   {
    "start": 104,
-   "ko": "노아가 알파카가 예준을 데리러 갔다며 등장을 예고한다",
+   "ko": "감기로 쉬는 밤비 대신 알파카를 타고 예준이 깜짝 등장하기로 했는데 숨어 있던 예준의 머리가 먼저 보여 들킨다",
    "ja": {
-    "summary": "ノア、アルパカがイェジュンを迎えに行ったと登場を予告",
+    "summary": "風邪で休むバンビの代わりに、アルパカに乗ってイェジュンがサプライズ登場するはずが、隠れていた頭が見えてばれる",
     "keywords": [
-     "登場",
-     "迎えに行く"
+     "サプライズ失敗",
+     "アルパカ"
     ],
     "queries": [
-     "ノア 登場 アルパカ",
-     "ノア 登場 カンガルー"
+     "ノア サプライズ失敗",
+     "ノア アルパカ"
     ]
    },
    "en": {
-    "summary": "Noah announces Yejun’s arrival by saying the alpaca went to fetch him",
+    "summary": "With Bamby out sick, Yejun was to arrive by alpaca as a surprise. Alas, the top of his head was showing the whole time",
     "keywords": [
-     "alpaca",
-     "kangaroo",
-     "picking someone up"
+     "failed surprise",
+     "alpaca"
     ],
     "queries": [
-     "Noah alpaca kangaroo",
-     "Noah alpaca picking someone up"
+     "Noah failed surprise",
+     "Noah alpaca"
     ]
    },
    "tw": {
-    "summary": "諾亞預告登場，說羊駝去接藝俊了",
+    "summary": "斑比感冒休息，原本要讓藝俊騎羊駝驚喜登場代班，結果躲著的藝俊露出頭頂被發現",
     "keywords": [
-     "羊駝",
-     "袋鼠",
-     "去接人"
+     "驚喜失敗",
+     "羊駝"
     ],
     "queries": [
-     "諾亞 羊駝 袋鼠",
-     "諾亞 羊駝 去接人"
+     "諾亞 驚喜失敗",
+     "諾亞 羊駝"
     ]
    }
   },
   {
    "start": 306,
-   "ko": "예준과 노아가 혼자 아메리카노를 타 마시고 왔다고 한다",
+   "ko": "아파서 쉬는 밤비가 밥을 다 먹고 아메리카노까지 타 마신 뒤 웃으면서 갔다며 노아와 예준이 걱정하지 말라고 한다",
    "ja": {
-    "summary": "イェジュンとノア、1人でアメリカーノをいれて飲んできたと話す",
+    "summary": "体調不良で休むバンビが、ご飯を全部食べてアメリカーノまで飲み、笑いながら帰ったので心配ないとノアとイェジュンが話す",
     "keywords": [
-     "アメリカーノ",
-     "コーヒー",
-     "一人でコーヒー"
+     "バンビの風邪",
+     "アメリカーノ"
     ],
     "queries": [
-     "イェジュン アメリカーノ コーヒー",
-     "イェジュン アメリカーノ 一人でコーヒー"
+     "ノア バンビの風邪",
+     "ノア アメリカーノ"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah say they made and drank an Americano alone",
+    "summary": "Don’t worry about sick Bamby, say Noah and Yejun. He finished his meal, made himself an Americano, and left smiling",
     "keywords": [
-     "Americano",
-     "coffee",
-     "coffee alone"
+     "Bamby’s cold",
+     "Americano"
     ],
     "queries": [
-     "Yejun Americano coffee",
-     "Yejun Americano coffee alone"
+     "Noah Bamby’s cold",
+     "Noah Americano"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞說自己一個人泡了美式咖啡喝完才來",
+    "summary": "諾亞和藝俊要大家別擔心請病假的斑比，說他飯吃光光、還泡了美式咖啡喝完才笑著回家",
     "keywords": [
-     "美式咖啡",
-     "咖啡",
-     "獨自喝咖啡"
+     "斑比感冒",
+     "美式咖啡"
     ],
     "queries": [
-     "藝俊 美式咖啡 獨自喝咖啡",
-     "藝俊 獨自喝咖啡 美式咖啡"
+     "諾亞 斑比感冒",
+     "諾亞 美式咖啡"
     ]
    }
   },
   {
    "start": 480,
-   "ko": "예준과 노아가 매운 삼겹 카레 덮밥을 먹었던 일을 꺼낸다",
+   "ko": "돼지 어깨살 덮밥을 맛있게 먹은 노아가 내가 그 어깨를 먹었으면 그 돼지는 이제 어깨가 없겠다며 갑자기 가슴 아파한다",
    "ja": {
-    "summary": "イェジュンとノア、辛い豚バラカレー丼を食べたことを話す",
+    "summary": "豚肩肉の丼をおいしく食べたノアが、自分が食べたらその豚には肩がなくなったのだと急に胸を痛める",
     "keywords": [
-     "豚バラカレー丼",
-     "カレーライス",
-     "辛い豚バラ",
-     "辛いカレー"
+     "豚肩丼",
+     "胸が痛む"
     ],
     "queries": [
-     "イェジュン 豚バラカレー丼 カレーライス",
-     "イェジュン 豚バラカレー丼 辛い豚バラ"
+     "ノア 豚肩丼",
+     "ノア 胸が痛む"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah recall eating a spicy pork belly curry rice bowl",
+    "summary": "After happily finishing a pork shoulder bowl, Noah is struck by sorrow. He ate its shoulder, so that pig has no shoulder now",
     "keywords": [
-     "pork belly curry rice bowl",
-     "curry rice",
-     "spicy pork belly",
-     "spicy curry"
+     "pork shoulder",
+     "heartache"
     ],
     "queries": [
-     "Yejun pork belly curry rice bowl spicy pork belly",
-     "Yejun spicy pork belly curry rice"
+     "Noah pork shoulder",
+     "Noah heartache"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞提起吃過辣五花肉咖哩飯",
+    "summary": "諾亞津津有味吃完豬肩肉蓋飯，突然想到那隻豬沒有肩膀了而心痛不已",
     "keywords": [
-     "辣五花肉咖哩飯",
-     "咖哩飯",
-     "辣五花肉",
-     "辣咖哩"
+     "豬肩肉蓋飯",
+     "心痛"
     ],
     "queries": [
-     "藝俊 辣五花肉咖哩飯 辣咖哩",
-     "藝俊 咖哩飯 辣咖哩"
+     "諾亞 豬肩肉蓋飯",
+     "諾亞 心痛"
     ]
    }
   },
   {
    "start": 702,
-   "ko": "노아가 알파카를 무섭게 그려 놓은 팬아트를 떠올린다",
+   "ko": "예준이 로니 콜먼처럼 우람하게 그려진 알파카 팬아트를 보고 놀랐다고 하자 노아가 실제로 그렇게 생겼고 이제 두 발로 스쿼트도 한다고 한다",
    "ja": {
-    "summary": "ノア、怖く描かれたアルパカのファンアートを思い出す",
+    "summary": "イェジュンがロニー・コールマンのようにムキムキのアルパカのファンアートに驚いたと言うと、ノアが本当にああいう姿で、今は二足でスクワットもすると話す",
     "keywords": [
-     "アルパカのファンアート",
      "アルパカ",
-     "カンガルー"
+     "ファンアート"
     ],
     "queries": [
-     "ノア アルパカのファンアート カンガルー",
-     "ノア カンガルー アルパカ"
+     "イェジュン アルパカ",
+     "イェジュン ファンアート"
     ]
    },
    "en": {
-    "summary": "Noah recalls a scary alpaca fan art",
+    "summary": "Yejun was startled by fan art of an alpaca as massive as Ronnie Coleman. That’s accurate, says Noah, and it squats on two legs these days",
     "keywords": [
-     "alpaca fan art",
      "alpaca",
-     "kangaroo"
+     "fan art"
     ],
     "queries": [
-     "Noah alpaca fan art kangaroo",
-     "Noah kangaroo alpaca"
+     "Yejun alpaca",
+     "Yejun fan art"
     ]
    },
    "tw": {
-    "summary": "諾亞想起把羊駝畫得很可怕的粉絲圖",
+    "summary": "藝俊說看到粉絲把羊駝畫得像健美選手Ronnie Coleman一樣壯，嚇了一跳，諾亞說牠真的長那樣，現在還會兩腳站著深蹲",
     "keywords": [
-     "羊駝畫得很可怕的粉絲圖",
      "羊駝",
-     "袋鼠"
+     "粉絲畫作"
     ],
     "queries": [
-     "諾亞 羊駝畫得很可怕的粉絲圖 袋鼠",
-     "諾亞 袋鼠 羊駝"
+     "藝俊 羊駝",
+     "藝俊 粉絲畫作"
     ]
    }
   },
@@ -206,38 +192,38 @@
   },
   {
    "start": 884,
-   "ko": "예준과 노아가 캥거루를 만났을 때 흙까지 동원하는 엉뚱한 작전을 짠다",
+   "ko": "캥거루를 만나면 꼬리에 태클을 걸거나 눈에 흙을 뿌리고 도망가라는 노아의 진지한 강의에 예준이 맞장구친다",
    "ja": {
-    "summary": "イェジュンとノア、カンガルーに遭遇したら土まで使うという奇妙な作戦を立てる",
+    "summary": "カンガルーに会ったら尾にタックルするか、目に土をまいて逃げろというノアの真剣な講義に、イェジュンが相づちを打つ",
     "keywords": [
-     "土",
-     "カンガルー遭遇"
+     "カンガルー",
+     "護身術"
     ],
     "queries": [
-     "イェジュン アルパカ カンガルー",
-     "イェジュン アルパカ 土"
+     "ノア カンガルー",
+     "ノア 護身術"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah invent a bizarre hypothetical kangaroo encounter strategy involving dirt",
+    "summary": "Met a kangaroo? Tackle its tail, or throw dirt in its eyes and run, lectures Noah in all seriousness, as Yejun nods along",
     "keywords": [
-     "kangaroo encounter",
-     "dirt"
+     "kangaroo",
+     "self-defense"
     ],
     "queries": [
-     "Yejun kangaroo encounter alpaca",
-     "Yejun kangaroo alpaca"
+     "Noah kangaroo",
+     "Noah self-defense"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞構想遇到袋鼠時連泥土都派上用場的奇怪作戰",
+    "summary": "諾亞認真開講：遇到袋鼠就絆牠尾巴，或往眼睛撒土然後逃跑，藝俊在旁邊連連附和",
     "keywords": [
-     "泥土",
-     "遇到袋鼠"
+     "袋鼠",
+     "防身術"
     ],
     "queries": [
-     "藝俊 袋鼠 羊駝",
-     "藝俊 袋鼠 泥土"
+     "諾亞 袋鼠",
+     "諾亞 防身術"
     ]
    }
   },
@@ -278,6 +264,43 @@
     "queries": [
      "斑比 進化 羊駝",
      "斑比 進化 袋鼠"
+    ]
+   }
+  },
+  {
+   "start": 1152,
+   "ko": "키 2미터에 도망가도 잡힌다는 캥거루 앞에서 예준이 먼저 미안합니다 하고 빌자고 하자 노아는 시비 거는 줄 알 거라고 한다",
+   "ja": {
+    "summary": "身長2メートルで逃げても捕まるカンガルーに、イェジュンがまず「すみません」と謝ろうと言うと、ノアはけんかを売っていると思われると言う",
+    "keywords": [
+     "カンガルー",
+     "謝罪"
+    ],
+    "queries": [
+     "イェジュン カンガルー",
+     "イェジュン 謝罪"
+    ]
+   },
+   "en": {
+    "summary": "Two meters tall and too fast to outrun. Apologize first, proposes Yejun, yelling “Sorry, sorry!” The kangaroo will think you’re picking a fight, says Noah",
+    "keywords": [
+     "kangaroo",
+     "apology"
+    ],
+    "queries": [
+     "Yejun kangaroo",
+     "Yejun apology"
+    ]
+   },
+   "tw": {
+    "summary": "面對兩公尺高又逃不掉的袋鼠，藝俊提議先大喊「對不起」求饒，諾亞說牠會以為你在挑釁",
+    "keywords": [
+     "袋鼠",
+     "道歉"
+    ],
+    "queries": [
+     "藝俊 袋鼠",
+     "藝俊 道歉"
     ]
    }
   },
@@ -368,41 +391,75 @@
   },
   {
    "start": 1424,
-   "ko": "예준이 거의 살다시피 한다는 말에 짬을 내서 올 뿐이라고 해명한다",
+   "ko": "버블에 거의 산다는 말을 들은 예준이 작업하다가 10분쯤 쉴 때만 오는 거라고 해명하고 노아는 효율적인 1등 신랑감이라고 한다",
    "ja": {
-    "summary": "イェジュン、ほぼ住んでいると言われるが合間に来るだけと釈明",
+    "summary": "bubbleにほぼ住んでいると言われたイェジュンが、作業の合間に10分ほど来るだけだと釈明し、ノアは効率的な理想の花婿だと言う",
     "keywords": [
-     "合間に来るだけ",
-     "合間の時間",
-     "訪問頻度"
+     "bubble",
+     "釈明"
     ],
     "queries": [
-     "イェジュン 合間に来るだけ 合間の時間",
-     "イェジュン 合間に来るだけ 訪問頻度"
+     "イェジュン bubble",
+     "イェジュン 釈明"
     ]
    },
    "en": {
-    "summary": "Yejun clarifies he only visits in his spare time despite being told he practically lives there",
+    "summary": "Word has it Yejun lives on bubble. Only ten-minute breaks from work, he clarifies. So efficient, prime husband material, says Noah",
     "keywords": [
-     "visits in his spare time",
-     "free time",
-     "visit frequency"
+     "bubble",
+     "clarification"
     ],
     "queries": [
-     "Yejun visits in his spare time free time",
-     "Yejun visits in his spare time visit frequency"
+     "Yejun bubble",
+     "Yejun clarification"
     ]
    },
    "tw": {
-    "summary": "藝俊被說幾乎住在那裡，解釋只是抽空過來",
+    "summary": "被說幾乎住在bubble上的藝俊，澄清只是工作空檔來個十分鐘，諾亞誇他有效率，是頭號新郎人選",
     "keywords": [
-     "抽空過來",
-     "空檔",
-     "前往頻率"
+     "bubble",
+     "澄清"
     ],
     "queries": [
-     "藝俊 抽空過來 空檔",
-     "藝俊 抽空過來 前往頻率"
+     "藝俊 bubble",
+     "藝俊 澄清"
+    ]
+   }
+  },
+  {
+   "start": 1514,
+   "ko": "개미지옥에 빠지면 허우적대지 말고 천천히 나오고 개미가 덤비면 싸워야 하니 결국 웨이트를 해야 한다는 결론에 이른다",
+   "ja": {
+    "summary": "アリジゴクに落ちたら暴れずゆっくり抜け出し、アリが襲ってきたら戦うしかないので、結局ウエイトをすべきという結論になる",
+    "keywords": [
+     "アリジゴク",
+     "筋トレ"
+    ],
+    "queries": [
+     "ノア アリジゴク",
+     "ノア 筋トレ"
+    ]
+   },
+   "en": {
+    "summary": "Caught in an antlion pit? Don’t thrash, ease out slowly, and fight the ant if it attacks. Hence the conclusion, as ever, is to lift weights",
+    "keywords": [
+     "antlion pit",
+     "weights"
+    ],
+    "queries": [
+     "Noah antlion pit",
+     "Noah weights"
+    ]
+   },
+   "tw": {
+    "summary": "掉進蟻獅陷阱時別亂掙扎、慢慢爬出來，螞蟻攻擊就要應戰，最後結論還是要重訓",
+    "keywords": [
+     "蟻獅陷阱",
+     "重訓"
+    ],
+    "queries": [
+     "諾亞 蟻獅陷阱",
+     "諾亞 重訓"
     ]
    }
   },
@@ -569,41 +626,38 @@
   },
   {
    "start": 2013,
-   "ko": "예준과 노아가 콘서트를 열면 할머니가 크게 쏘실 거라고 농담한다",
+   "ko": "아돌라콘 커피차에서 눈에 보이는 걸 다 달라고 하라던 노아가 나중에 단독 콘서트를 하면 할머니가 크게 쏘실 거라고 큰소리친다",
    "ja": {
-    "summary": "イェジュンとノア、コンサートを開いたらおばあちゃんがおごると冗談",
+    "summary": "アドラコンのコーヒーカーでは見えるもの全部もらってと言うノアが、単独コンサートではおばあさんが盛大におごると豪語する",
     "keywords": [
-     "おばあちゃんがおごる",
-     "IDOL RADIO LIVE",
-     "コンサート準備"
+     "コーヒーカー",
+     "ノアのおばあさん"
     ],
     "queries": [
-     "イェジュン おばあちゃんがおごる IDOL RADIO LIVE",
-     "イェジュン おばあちゃんがおごる コンサート準備"
+     "ノア コーヒーカー",
+     "ノア ノアのおばあさん"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah joke that grandma will treat everyone if they hold a concert",
+    "summary": "Ask the coffee truck for everything you see, says Noah. And when they hold their own concert, his grandma will treat everyone big time",
     "keywords": [
-     "grandma will treat everyone",
-     "IDOL RADIO LIVE",
-     "concert preparation"
+     "coffee truck",
+     "Noah’s grandma"
     ],
     "queries": [
-     "Yejun grandma will treat everyone IDOL RADIO LIVE",
-     "Yejun grandma will treat everyone concert preparation"
+     "Noah coffee truck",
+     "Noah Noah’s grandma"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞開玩笑說辦演唱會的話奶奶會大方請客",
+    "summary": "諾亞說在餐車看到什麼就全部點，還誇口以後辦單獨演唱會時，奶奶會大手筆請客",
     "keywords": [
-     "奶奶會大方請客",
-     "IDOL RADIO LIVE",
-     "演唱會準備"
+     "咖啡車",
+     "諾亞的奶奶"
     ],
     "queries": [
-     "藝俊 奶奶會大方請客 IDOL RADIO LIVE",
-     "藝俊 奶奶會大方請客 演唱會準備"
+     "諾亞 咖啡車",
+     "諾亞 諾亞的奶奶"
     ]
    }
   },
@@ -689,42 +743,38 @@
   },
   {
    "start": 2436,
-   "ko": "예준이 상어와는 대화하지 않는다고 선을 긋는다",
+   "ko": "태평양 상어까지는 친해졌지만 대서양 상어는 아직이라는 예준이 물고기는 안 먹는 비건이라면서도 민물고기는 매운탕으로 맛있게 먹는다고 한다",
    "ja": {
-    "summary": "イェジュン、サメとは会話しないと線を引く",
+    "summary": "太平洋のサメとは仲良くなったが大西洋のサメはまだだと言うイェジュンが、魚を食べないビーガンだと言いつつ淡水魚は鍋でおいしく食べると話す",
     "keywords": [
      "サメ",
-     "動物との会話",
-     "イルカ"
+     "ビーガン"
     ],
     "queries": [
-     "イェジュン サメ 動物との会話",
-     "イェジュン サメ イルカ"
+     "イェジュン サメ",
+     "イェジュン ビーガン"
     ]
    },
    "en": {
-    "summary": "Yejun draws the line at talking to sharks",
+    "summary": "Yejun has befriended Pacific sharks, though not Atlantic ones yet. He’s vegan and eats no fish. Freshwater fish, however, make a delicious spicy stew",
     "keywords": [
      "sharks",
-     "shark",
-     "talking to animals",
-     "dolphin"
+     "vegan"
     ],
     "queries": [
-     "Yejun sharks talking to animals",
-     "Yejun talking to animals shark"
+     "Yejun sharks",
+     "Yejun vegan"
     ]
    },
    "tw": {
-    "summary": "藝俊明確表示不會跟鯊魚對話",
+    "summary": "藝俊說和太平洋的鯊魚已經熟了，大西洋的還沒，自稱吃素不吃魚，卻說淡水魚煮辣魚湯很美味",
     "keywords": [
      "鯊魚",
-     "與動物對話",
-     "海豚"
+     "素食"
     ],
     "queries": [
-     "藝俊 鯊魚 與動物對話",
-     "藝俊 鯊魚 海豚"
+     "藝俊 鯊魚",
+     "藝俊 素食"
     ]
    }
   },
@@ -771,43 +821,38 @@
   },
   {
    "start": 2717,
-   "ko": "예준과 노아가 아돌라콘을 앞두고 여섯 번째 여름 응원법을 소개한다",
+   "ko": "아돌라콘 응원법을 가르치려고 튼 여섯 번째 여름이 사실 데모 가이드 버전이었는데 두 사람도 다 부를 때까지 눈치채지 못한다",
    "ja": {
-    "summary": "イェジュンとノア、IDOL RADIO LIVEを前にThe 6th Summerの掛け声を紹介",
+    "summary": "アドラコンの応援法を教えようと流した「The 6th Summer」が実はデモのガイド版で、2人とも最後まで気づかない",
     "keywords": [
-     "The 6th Summer",
-     "掛け声",
-     "ガイド音源"
+     "放送事故",
+     "デモ公開"
     ],
     "queries": [
-     "イェジュン The 6th Summer 掛け声",
-     "イェジュン The 6th Summer ガイド音源"
+     "イェジュン 放送事故",
+     "イェジュン デモ公開"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah introduce The 6th Summer fanchant ahead of IDOL RADIO LIVE",
+    "summary": "To teach the fan chant they play “The 6th Summer,” which turns out to be the demo guide. Neither notices until it’s over",
     "keywords": [
-     "The 6th Summer fanchant",
-     "The 6th Summer",
-     "guide demo",
-     "fanchant"
+     "broadcast blunder",
+     "demo leak"
     ],
     "queries": [
-     "Yejun The 6th Summer fanchant guide demo",
-     "Yejun guide demo The 6th Summer"
+     "Yejun broadcast blunder",
+     "Yejun demo leak"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞在IDOL RADIO LIVE前介紹The 6th Summer應援口號",
+    "summary": "為了教應援法而播放的〈The 6th Summer〉其實是試聽導唱版，兩人唱完都沒發現",
     "keywords": [
-     "The 6th Summer應援口號",
-     "The 6th Summer",
-     "導唱音檔",
-     "應援口號"
+     "直播事故",
+     "試聽帶曝光"
     ],
     "queries": [
-     "藝俊 The 6th Summer應援口號 導唱音檔",
-     "藝俊 導唱音檔 The 6th Summer"
+     "藝俊 直播事故",
+     "藝俊 試聽帶曝光"
     ]
    }
   },
@@ -1056,6 +1101,43 @@
     "queries": [
      "藝俊 Bread & Fred 合作遊戲",
      "藝俊 Bread & Fred 企鵝"
+    ]
+   }
+  },
+  {
+   "start": 3532,
+   "ko": "펭귄 둘이 밧줄로 묶여 산을 오르는 협동 게임이 시작되자 노아가 그냥 이 밧줄 잘라 버리면 안 되냐고 진지하게 묻는다",
+   "ja": {
+    "summary": "ペンギン2羽がロープで結ばれて山を登る協力ゲームが始まると、ノアがこのロープを切ってしまえばいいのではと真剣に聞く",
+    "keywords": [
+     "『Bread & Fred』",
+     "ロープ"
+    ],
+    "queries": [
+     "ノア 『Bread & Fred』",
+     "ノア ロープ"
+    ]
+   },
+   "en": {
+    "summary": "A co-op game begins with two penguins roped together to climb a mountain. Can’t we just cut the rope? Noah asks in earnest",
+    "keywords": [
+     "Bread & Fred",
+     "rope"
+    ],
+    "queries": [
+     "Noah Bread & Fred",
+     "Noah rope"
+    ]
+   },
+   "tw": {
+    "summary": "兩隻企鵝綁著繩子一起爬山的合作遊戲才剛開始，諾亞就認真問不能直接把繩子剪掉嗎",
+    "keywords": [
+     "《Bread & Fred》",
+     "繩子"
+    ],
+    "queries": [
+     "諾亞 《Bread & Fred》",
+     "諾亞 繩子"
     ]
    }
   },
@@ -1546,41 +1628,38 @@
   },
   {
    "start": 5910,
-   "ko": "밤비가 같이 게임했으면 울화통이 터졌을 멤버로 언급된다",
+   "ko": "원래 밤비와 하려던 협동 게임이었다며 밤비가 했으면 울화통이 터져 컨트롤러가 박살 났을 거라고 표정까지 흉내 낸다",
    "ja": {
-    "summary": "バンビ、一緒にプレイしていたら激怒しただろうと話題になる",
+    "summary": "もともとバンビとやる予定だった協力ゲームで、バンビなら癇癪を起こしてコントローラーが壊れていただろうと表情までまねする",
     "keywords": [
-     "激怒",
-     "Bread & Fred",
-     "協力ゲーム"
+     "協力ゲーム",
+     "バンビの怒り"
     ],
     "queries": [
-     "バンビ 激怒 Bread & Fred",
-     "バンビ 激怒 協力ゲーム"
+     "ノア 協力ゲーム",
+     "ノア バンビの怒り"
     ]
    },
    "en": {
-    "summary": "Bamby is mentioned as someone who would have been furious playing with them",
+    "summary": "The co-op game had been meant for Bamby. He’d have blown up and smashed the controller, they agree, mimicking his face",
     "keywords": [
-     "furious",
-     "Bread & Fred",
-     "co-op game"
+     "co-op game",
+     "Bamby’s temper"
     ],
     "queries": [
-     "Bamby furious Bread & Fred",
-     "Bamby furious co-op game"
+     "Noah co-op game",
+     "Noah Bamby’s temper"
     ]
    },
    "tw": {
-    "summary": "斑比被提到若一起玩大概會氣炸",
+    "summary": "這款合作遊戲原本要和斑比玩，兩人說斑比一定會氣到把手把砸爛，還模仿他的表情",
     "keywords": [
-     "氣炸",
-     "Bread & Fred",
-     "合作遊戲"
+     "合作遊戲",
+     "斑比暴怒"
     ],
     "queries": [
-     "斑比 氣炸 Bread & Fred",
-     "斑比 氣炸 合作遊戲"
+     "諾亞 合作遊戲",
+     "諾亞 斑比暴怒"
     ]
    }
   },
@@ -1626,43 +1705,38 @@
   },
   {
    "start": 6034,
-   "ko": "예준이 허리 수술 비용이 2,400만 원이라는 채팅을 읽는다",
+   "ko": "허리 수술비가 2,400만 원이라는 댓글에 다리 꼬기와 양반다리가 다 안 좋다는 말까지 듣자 예준과 노아가 결국 누워 버린다",
    "ja": {
-    "summary": "イェジュン、腰の手術費が2400万ウォンというコメントを読む",
+    "summary": "腰の手術代が2400万ウォンだというコメントに、脚を組むのもあぐらも悪いと聞き、2人が結局寝転がってしまう",
     "keywords": [
-     "2400万ウォン",
-     "腰",
-     "姿勢",
-     "腰の手術費"
+     "腰の健康",
+     "寝転がり配信"
     ],
     "queries": [
-     "イェジュン 2400万ウォン 腰",
-     "イェジュン 2400万ウォン 姿勢"
+     "イェジュン 腰の健康",
+     "イェジュン 寝転がり配信"
     ]
    },
    "en": {
-    "summary": "Yejun reads a comment saying back surgery costs 24 million won",
+    "summary": "A comment warns that back surgery costs 24 million won. No crossed legs, no sitting cross-legged either, so the two give up and lie down",
     "keywords": [
-     "24 million won",
-     "posture",
-     "back surgery cost"
+     "back health",
+     "lying-down stream"
     ],
     "queries": [
-     "Yejun 24 million won posture",
-     "Yejun 24 million won back surgery cost"
+     "Yejun back health",
+     "Yejun lying-down stream"
     ]
    },
    "tw": {
-    "summary": "藝俊唸出腰部手術費2400萬韓元的留言",
+    "summary": "看到留言說腰部手術要2400萬韓元，又說翹腳和盤腿都不好，兩人最後乾脆躺下",
     "keywords": [
-     "2400萬韓元",
-     "腰部",
-     "姿勢",
-     "腰部手術費"
+     "腰部健康",
+     "躺著直播"
     ],
     "queries": [
-     "藝俊 2400萬韓元 腰部",
-     "藝俊 2400萬韓元 姿勢"
+     "藝俊 腰部健康",
+     "藝俊 躺著直播"
     ]
    }
   },
@@ -1709,44 +1783,76 @@
    }
   },
   {
-   "start": 6302,
-   "ko": "예준과 노아가 허리가 틀어질 수 없는 자세를 찾아낸다",
+   "start": 6202,
+   "ko": "오른쪽으로 다리를 꼰 만큼 왼쪽으로도 꼬아 균형을 맞춰 왔다는 노아가 그러면 두 배로 안 좋다는 말에 돌이킬 수 없다며 절망한다",
    "ja": {
-    "summary": "イェジュンとノア、腰がねじれない姿勢を見つける",
+    "summary": "右に脚を組んだ分だけ左にも組んで釣り合いを取ってきたノアが、それなら2倍悪いと言われ、取り返しがつかないと絶望する",
     "keywords": [
-     "姿勢",
-     "腰",
-     "腰のねじれ",
-     "バランス"
+     "脚を組む",
+     "2倍悪い"
     ],
     "queries": [
-     "イェジュン 姿勢 腰",
-     "イェジュン 姿勢 腰のねじれ"
+     "ノア 脚を組む",
+     "ノア 2倍悪い"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah find a posture where their backs cannot twist",
+    "summary": "Noah crosses his legs to the left for exactly as long as to the right, to balance out. That’s twice as bad, he learns, and despairs",
     "keywords": [
-     "posture",
-     "back twisting",
-     "balance"
+     "crossing legs",
+     "twice as bad"
     ],
     "queries": [
-     "Yejun posture back twisting",
-     "Yejun posture balance"
+     "Noah crossing legs",
+     "Noah twice as bad"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞找到腰部不會扭轉的姿勢",
+    "summary": "諾亞說翹右腳多久就翹左腳多久來平衡，得知這樣只是壞處加倍，絕望說已經無法挽回",
     "keywords": [
-     "姿勢",
-     "腰部",
-     "腰部扭轉",
-     "平衡"
+     "翹腳",
+     "加倍不好"
     ],
     "queries": [
-     "藝俊 姿勢 腰部",
-     "藝俊 姿勢 腰部扭轉"
+     "諾亞 翹腳",
+     "諾亞 加倍不好"
+    ]
+   }
+  },
+  {
+   "start": 6302,
+   "ko": "자세가 안 좋아도 운동을 많이 한 자기는 기립근이 잡아 줘서 허리가 틀어질 수가 없다고 노아가 스스로 결론을 내린다",
+   "ja": {
+    "summary": "姿勢が悪くても、鍛えている自分は脊柱起立筋が支えるので腰がゆがむはずがないとノアが自分で結論を出す",
+    "keywords": [
+     "脊柱起立筋",
+     "自己正当化"
+    ],
+    "queries": [
+     "ノア 脊柱起立筋",
+     "ノア 自己正当化"
+    ]
+   },
+   "en": {
+    "summary": "Bad posture can’t harm him, Noah concludes, since his back muscles are strong enough to hold everything in place",
+    "keywords": [
+     "back muscles",
+     "self-justification"
+    ],
+    "queries": [
+     "Noah back muscles",
+     "Noah self-justification"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞自己下結論：就算姿勢不好，勤於健身的他有豎脊肌撐著，腰不可能歪掉",
+    "keywords": [
+     "豎脊肌",
+     "自我合理化"
+    ],
+    "queries": [
+     "諾亞 豎脊肌",
+     "諾亞 自我合理化"
     ]
    }
   },

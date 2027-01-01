@@ -49,45 +49,39 @@
    }
   },
   {
-   "start": 253,
-   "ko": "예준이 교장 선생님이 부른다는 말에 불려 나간다",
+   "start": 224,
+   "ko": "개인 방송인 척 시작한 예준에게 노아가 교장 선생님이 부른다며 쫓아내고 숨어 있던 은호의 웃음소리가 새어 나가 깜짝 등장 작전이 실패한다",
    "ja": {
-    "summary": "イェジュンが校長先生が呼んでいると言われて席を外し、面談に行くような寸劇が繰り広げられる",
+    "summary": "1人配信のふりで始めたイェジュンを、ノアが校長先生が呼んでいると追い出すが、隠れていたウノの笑い声が漏れてサプライズ作戦は失敗する",
     "keywords": [
-     "校長先生",
-     "呼び出し",
-     "退席",
-     "面談"
+     "サプライズ失敗",
+     "校長先生"
     ],
     "queries": [
-     "イェジュン 校長先生 呼び出し",
-     "イェジュン 校長先生 退席"
+     "イェジュン サプライズ失敗",
+     "イェジュン 校長先生"
     ]
    },
    "en": {
-    "summary": "Yejun is called away when told the school principal wants to see him, turning the moment into a playful pretend meeting",
+    "summary": "Yejun starts a pretend solo stream, Noah sends him off to see the principal, and hidden Eunho’s giggles wreck the surprise",
     "keywords": [
-     "School principal",
-     "Summons",
-     "Leaving",
-     "Meeting"
+     "failed surprise",
+     "principal"
     ],
     "queries": [
-     "Yejun School principal Summons",
-     "Yejun School principal Leaving"
+     "Yejun failed surprise",
+     "Yejun principal"
     ]
    },
    "tw": {
-    "summary": "藝俊被告知校長在找他而暫時離開座位，成員順勢演起被叫去與校長面談的情境",
+    "summary": "藝俊假裝開單人直播，諾亞說校長找他把他支開，結果躲著的銀虎笑聲外洩，驚喜計畫泡湯",
     "keywords": [
-     "校長",
-     "被叫走",
-     "離席",
-     "面談"
+     "驚喜失敗",
+     "校長"
     ],
     "queries": [
-     "藝俊 校長 被叫走",
-     "藝俊 校長 離席"
+     "藝俊 驚喜失敗",
+     "藝俊 校長"
     ]
    }
   },
@@ -181,48 +175,76 @@
    }
   },
   {
-   "start": 546,
-   "ko": "예준·노아·은호가 동태전이라고 말하려던 속내를 짚는다",
+   "start": 481,
+   "ko": "추석에 예준이 형 회를 먹었다는 은호의 말에 예준이 나는 늑대고기를 못 찾아봤다고 받아치며 혹시 있나 인터넷까지 검색했다고 한다",
    "ja": {
-    "summary": "イェジュン、ノア、ウノが秋夕に食べた料理を話し、タラのチヂミと言いかけていたのではないかと指摘する",
+    "summary": "秋夕に「イェジュン兄さんの刺身」を食べたというウノに、イェジュンが狼肉はないかとネットで検索までしたと言い返す",
     "keywords": [
-     "タラのチヂミ",
-     "肉のチヂミ",
-     "ドングランテン",
-     "秋夕",
-     "作曲ズ"
+     "刺身",
+     "狼肉"
     ],
     "queries": [
-     "イェジュン タラのチヂミ 肉のチヂミ",
-     "ノア タラのチヂミ ドングランテン"
+     "イェジュン 刺身",
+     "イェジュン 狼肉"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho discuss Chuseok food and suspect someone was about to say pollock jeon instead of meat jeon",
+    "summary": "For Chuseok Eunho ate “Yejun-hyung sashimi.” Yejun counters that he searched the internet for wolf meat, just in case",
     "keywords": [
-     "Pollock jeon",
-     "Meat jeon",
-     "Donggeurangttaeng",
-     "Chuseok",
-     "Jakgokz"
+     "sashimi",
+     "wolf meat"
     ],
     "queries": [
-     "Yejun Pollock jeon Meat jeon",
-     "Noah Pollock jeon Donggeurangttaeng"
+     "Yejun sashimi",
+     "Yejun wolf meat"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞和銀虎聊起中秋料理，指出有人剛才可能本想說炸鱈魚煎餅，卻改口說肉煎餅",
+    "summary": "銀虎說中秋吃了「藝俊哥的生魚片」，藝俊回擊說自己還上網搜尋有沒有狼肉",
     "keywords": [
-     "鱈魚煎餅",
-     "肉煎餅",
-     "韓式肉丸",
-     "中秋",
-     "作曲組"
+     "生魚片",
+     "狼肉"
     ],
     "queries": [
-     "藝俊 鱈魚煎餅 肉煎餅",
-     "諾亞 鱈魚煎餅 韓式肉丸"
+     "藝俊 生魚片",
+     "藝俊 狼肉"
+    ]
+   }
+  },
+  {
+   "start": 546,
+   "ko": "추석에 전을 폭식했다는 돌고래 예준이 동태전이라고 하려다 동그랑땡과 육전으로 말을 돌리지만 치팅데이라며 오징어 튀김은 작살냈다고 실토한다",
+   "ja": {
+    "summary": "秋夕にチヂミを食べまくったイルカのイェジュンが、タラのチヂミと言いかけてごまかすが、チートデーにイカの天ぷらは平らげたと白状する",
+    "keywords": [
+     "チヂミ",
+     "チートデー"
+    ],
+    "queries": [
+     "イェジュン チヂミ",
+     "イェジュン チートデー"
+    ]
+   },
+   "en": {
+    "summary": "Dolphin Yejun binged on holiday pancakes, nearly says “pollack,” and switches to meat ones. He does confess to demolishing fried squid on his cheat day",
+    "keywords": [
+     "holiday pancakes",
+     "cheat day"
+    ],
+    "queries": [
+     "Yejun holiday pancakes",
+     "Yejun cheat day"
+    ]
+   },
+   "tw": {
+    "summary": "海豚藝俊中秋狂吃煎餅，差點說出「明太魚煎餅」趕緊改口，最後坦承放縱日把炸魷魚掃光",
+    "keywords": [
+     "煎餅",
+     "放縱日"
+    ],
+    "queries": [
+     "藝俊 煎餅",
+     "藝俊 放縱日"
     ]
    }
   },
@@ -273,48 +295,76 @@
    }
   },
   {
-   "start": 928,
-   "ko": "예준·노아·은호가 테라에 잘 오지 않아 용돈을 따로 드리지 않았다고 해명한다",
+   "start": 745,
+   "ko": "고급 소금인 말돈 소금을 설명하는 예준에게 은호가 말돈 말고 용돈은 안 되냐고 해 드래곤 머니라는 말이 탄생한다",
    "ja": {
-    "summary": "イェジュン、ノア、ウノがテラにはあまり来ないからテラのお金でお小遣いを渡さなかったという説明を聞く",
+    "summary": "高級塩の「マルドン」を説明するイェジュンに、ウノがマルドンよりお小遣い（ヨンドン）はだめかと言い、「ドラゴンマネー」という言葉が生まれる",
     "keywords": [
-     "テラのお金",
-     "お小遣い",
-     "母親",
-     "秋夕",
-     "作曲ズ"
+     "塩",
+     "ドラゴンマネー"
     ],
     "queries": [
-     "ノア テラのお金 お小遣い",
-     "イェジュン テラのお金 母親"
+     "ウノ 塩",
+     "ウノ ドラゴンマネー"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho discuss the explanation that no separate allowance was given in Terra money because the mother rarely visits Terra",
+    "summary": "Yejun explains fancy Maldon salt. Never mind Maldon, how about yongdon, allowance? asks Eunho, and thus “dragon money” is born",
     "keywords": [
-     "Terra money",
-     "Allowance",
-     "Mother",
-     "Chuseok",
-     "Jakgokz"
+     "Maldon salt",
+     "dragon money"
     ],
     "queries": [
-     "Noah Terra money Allowance",
-     "Yejun Terra money Mother"
+     "Eunho Maldon salt",
+     "Eunho dragon money"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞和銀虎談到沒有另外給零用錢的理由，說媽媽平常不太來Terra，所以沒給Terra的錢",
+    "summary": "藝俊介紹高級的馬爾頓鹽（Maldon），銀虎說不要Maldon、要零用錢（yongdon），於是誕生了「dragon money」一詞",
     "keywords": [
-     "Terra貨幣",
-     "零用錢",
-     "媽媽",
-     "中秋",
-     "作曲組"
+     "馬爾頓鹽",
+     "dragon money"
     ],
     "queries": [
-     "諾亞 Terra貨幣 零用錢",
-     "藝俊 Terra貨幣 媽媽"
+     "銀虎 馬爾頓鹽",
+     "銀虎 dragon money"
+    ]
+   }
+  },
+  {
+   "start": 863,
+   "ko": "부모님 용돈을 안 드린 게 들통난 노아가 아스테룸에는 돈이 없고 필요하면 마법으로 드린다고 해명했다가 비겁한 변명이라는 말을 듣는다",
+   "ja": {
+    "summary": "両親にお小遣いを渡していないのがばれたノアが、アステルムにはお金がなく必要なら魔法で出すと釈明し、卑怯な言い訳だと言われる",
+    "keywords": [
+     "お小遣い",
+     "言い訳"
+    ],
+    "queries": [
+     "ノア お小遣い",
+     "ノア 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Noah alone gave his parents no holiday money. Asterum has no currency, he explains, and he simply conjures whatever they need. A cowardly excuse, they rule",
+    "keywords": [
+     "holiday money",
+     "excuse"
+    ],
+    "queries": [
+     "Noah holiday money",
+     "Noah excuse"
+    ]
+   },
+   "tw": {
+    "summary": "被發現沒給父母零用錢的諾亞，辯稱Asterum沒有貨幣、需要什麼用魔法變就好，被說是卑鄙的藉口",
+    "keywords": [
+     "零用錢",
+     "藉口"
+    ],
+    "queries": [
+     "諾亞 零用錢",
+     "諾亞 藉口"
     ]
    }
   },
@@ -365,45 +415,76 @@
    }
   },
   {
-   "start": 1178,
-   "ko": "하민이 힘이 세서 이기기 어려운 상대로 꼽힌다",
+   "start": 1126,
+   "ko": "허벅지 씨름에서 하민에게 진 노아가 역삼각형 몸매를 위해 일부러 하체를 게을리했을 뿐 상체는 이길 수 있다고 큰소리친다",
    "ja": {
-    "summary": "ハミンは脚の力がとても強く、下半身の筋トレを頑張ってもなかなか勝てない相手として名前が挙がる",
+    "summary": "太もも相撲でハミンに負けたノアが、逆三角形の体のためあえて下半身を怠けただけで、上半身なら勝てると豪語する",
     "keywords": [
-     "脚の力",
-     "下半身の筋トレ",
-     "力比べ",
-     "勝負"
+     "逆三角形",
+     "言い訳"
     ],
     "queries": [
-     "ウノ 脚の力 下半身の筋トレ",
-     "ノア 脚の力 力比べ"
+     "ノア 逆三角形",
+     "ノア 言い訳"
     ]
    },
    "en": {
-    "summary": "Hamin is named as a difficult opponent to beat because of his exceptional strength, especially in a lower body contest",
+    "summary": "Having lost to Hamin at thigh wrestling, Noah explains he’d neglected his legs on purpose for an inverted triangle physique. Upper body, he’d win",
     "keywords": [
-     "Leg strength",
-     "Lower body training",
-     "Strength contest",
-     "Opponent"
+     "inverted triangle",
+     "excuse"
     ],
     "queries": [
-     "Eunho Leg strength Lower body training",
-     "Noah Leg strength Strength contest"
+     "Noah inverted triangle",
+     "Noah excuse"
     ]
    },
    "tw": {
-    "summary": "河玟因為腿部力量非常強，被視為即使認真進行下半身訓練，也很難打敗的對手",
+    "summary": "在大腿角力輸給河玟的諾亞，辯稱是為了倒三角身材故意少練下半身，上半身絕對能贏",
     "keywords": [
-     "腿部力量",
-     "下半身訓練",
-     "力量競賽",
-     "對手"
+     "倒三角",
+     "藉口"
     ],
     "queries": [
-     "銀虎 腿部力量 下半身訓練",
-     "諾亞 腿部力量 力量競賽"
+     "諾亞 倒三角",
+     "諾亞 藉口"
+    ]
+   }
+  },
+  {
+   "start": 1203,
+   "ko": "은호가 헬스장 머신 무게를 무조건 맨 끝에 꽂고 낮추려 하면 왜 안 되냐고 반동을 쓰라고 하는 노아의 운동법을 폭로한다",
+   "ja": {
+    "summary": "ウノが、マシンの重さを必ず一番下に差し、軽くしようとすると反動を使えと言うノアのトレーニング法を暴露する",
+    "keywords": [
+     "ジム",
+     "重さへのこだわり"
+    ],
+    "queries": [
+     "ウノ ジム",
+     "ウノ 重さへのこだわり"
+    ]
+   },
+   "en": {
+    "summary": "Eunho exposes Noah’s gym method. The pin always goes at the very bottom, and if Eunho tries to lower the weight, he’s told to use momentum",
+    "keywords": [
+     "gym",
+     "max weight"
+    ],
+    "queries": [
+     "Eunho gym",
+     "Eunho max weight"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎爆料諾亞的健身法：機器重量一定插到最底，他想調輕，諾亞就叫他用反作用力硬推",
+    "keywords": [
+     "健身房",
+     "最大重量"
+    ],
+    "queries": [
+     "銀虎 健身房",
+     "銀虎 最大重量"
     ]
    }
   },
@@ -451,45 +532,39 @@
    }
   },
   {
-   "start": 1399,
-   "ko": "예준이 하민 1인권부터 시작해 다른 멤버들까지 구독하게 된 과정을 밝힌다",
+   "start": 1369,
+   "ko": "동생들이 버블에서 뭐라고 하는지 궁금했던 예준이 1인권씩 사다가 결국 6인권까지 사서 멤버 전원을 구독 중이라고 고백한다",
    "ja": {
-    "summary": "イェジュンがハミンのBubble1人券から始めて、ほかのメンバーのメッセージも読みたくなり購読を増やした経緯を明かす",
+    "summary": "弟たちがbubbleで何を話すか気になったイェジュンが、1人分から買い足し、ついに6人分を買って全員を購読中だと告白する",
     "keywords": [
-     "Bubble",
-     "1人券",
-     "購読追加",
-     "6人券"
+     "bubble購読",
+     "6人分"
     ],
     "queries": [
-     "イェジュン Bubble 1人券",
-     "イェジュン Bubble 購読追加"
+     "イェジュン bubble購読",
+     "イェジュン 6人分"
     ]
    },
    "en": {
-    "summary": "Yejun explains how he began with a one-member Bubble subscription for Hamin, then expanded his subscription to read the other members’ messages",
+    "summary": "Curious what the others say on bubble, Yejun bought one-person passes until he had a six-person plan, and now subscribes to every member",
     "keywords": [
-     "Bubble",
-     "One-member pass",
-     "Subscription",
-     "Six-member pass"
+     "bubble subscription",
+     "six-person plan"
     ],
     "queries": [
-     "Yejun Bubble One-member pass",
-     "Yejun Bubble Subscription"
+     "Yejun bubble subscription",
+     "Yejun six-person plan"
     ]
    },
    "tw": {
-    "summary": "藝俊說自己最初只買河玟的Bubble一人券，之後也想看到其他成員的訊息，於是陸續增加訂閱人數",
+    "summary": "好奇弟弟們在bubble說什麼的藝俊，從單人訂閱一路買到六人方案，坦承現在訂閱了所有成員",
     "keywords": [
-     "Bubble",
-     "一人券",
-     "增加訂閱",
-     "六人券"
+     "訂閱bubble",
+     "六人方案"
     ],
     "queries": [
-     "藝俊 Bubble 一人券",
-     "藝俊 Bubble 增加訂閱"
+     "藝俊 訂閱bubble",
+     "藝俊 六人方案"
     ]
    }
   },
@@ -533,6 +608,43 @@
     "queries": [
      "藝俊 Bubble 六人券",
      "藝俊 Bubble 剩兩個名額"
+    ]
+   }
+  },
+  {
+   "start": 1484,
+   "ko": "멤버들 버블을 다 본다는 예준이 자기야라고 부르는 사람이 누구냐고 하자 은호가 다들 하는 줄 알았다며 혼자 걸린 걸 깨닫고 당황한다",
+   "ja": {
+    "summary": "メンバー全員のbubbleを見ているイェジュンが「ジャギヤ」と呼ぶのは誰かと言うと、ウノがみんな言っていると思っていたと、自分だけだったことに気づき慌てる",
+    "keywords": [
+     "bubble",
+     "「ジャギヤ」"
+    ],
+    "queries": [
+     "ウノ bubble",
+     "ウノ 「ジャギヤ」"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, who reads everyone’s bubble, asks who’s been saying “honey.” I thought we all did, says Eunho, realizing to his horror it’s only him",
+    "keywords": [
+     "bubble",
+     "“honey”"
+    ],
+    "queries": [
+     "Eunho bubble",
+     "Eunho “honey”"
+    ]
+   },
+   "tw": {
+    "summary": "看遍所有人bubble的藝俊問是誰在叫「親愛的」，銀虎以為大家都這樣叫，發現只有自己而驚慌失措",
+    "keywords": [
+     "bubble",
+     "「親愛的」"
+    ],
+    "queries": [
+     "銀虎 bubble",
+     "銀虎 「親愛的」"
     ]
    }
   },
@@ -666,45 +778,39 @@
    }
   },
   {
-   "start": 1807,
-   "ko": "노아가 있는 말만 한다며 노스라이팅 의혹을 해명한다",
+   "start": 1787,
+   "ko": "은호가 현인상에 미꾸라지라고 적은 걸 본 노아가 있는 말만 하니 가스라이팅이 아니라고 해명하지만 미꾸라이팅이라는 새 별명을 얻는다",
    "ja": {
-    "summary": "ノアが事実を言っているだけだとして、ガスライティングをもじったノスライティングという疑惑を否定する",
+    "summary": "ウノが現在の印象に「ドジョウ」と書いたのを見たノアが、事実しか言わないからガスライティングではないと釈明するが、「ミクライティング」という新しい呼び名がつく",
     "keywords": [
-     "ガスライティング",
-     "事実",
-     "弁明",
-     "ネタバレ"
+     "「ミクライティング」",
+     "ノスライティング"
     ],
     "queries": [
-     "ノア ガスライティング 事実",
-     "ノア ガスライティング 弁明"
+     "ノア 「ミクライティング」",
+     "ノア ノスライティング"
     ]
    },
    "en": {
-    "summary": "Noah argues that he only states facts and rejects the playful accusation of Noslighting, a nickname for his supposed gaslighting",
+    "summary": "Eunho’s current impression of Noah reads “loach,” as in slippery. I only speak facts, Noah protests, and earns the term “loach-lighting”",
     "keywords": [
-     "Gaslighting",
-     "Facts",
-     "Explanation",
-     "Spoiler"
+     "loach-lighting",
+     "Noslighting"
     ],
     "queries": [
-     "Noah Gaslighting Facts",
-     "Noah Gaslighting Explanation"
+     "Noah loach-lighting",
+     "Noah Noslighting"
     ]
    },
    "tw": {
-    "summary": "諾亞解釋自己只是陳述事實，否認以煤氣燈效應為梗衍生出的Noslighting指控",
+    "summary": "看到銀虎在「現在印象」寫自己是泥鰍，諾亞辯稱只說事實不算情緒勒索，反而獲得「泥鰍勒索」的新稱號",
     "keywords": [
-     "煤氣燈效應",
-     "事實",
-     "解釋",
-     "爆雷"
+     "泥鰍勒索",
+     "Noslighting"
     ],
     "queries": [
-     "諾亞 煤氣燈效應 事實",
-     "諾亞 煤氣燈效應 解釋"
+     "諾亞 泥鰍勒索",
+     "諾亞 Noslighting"
     ]
    }
   },
@@ -976,6 +1082,43 @@
    }
   },
   {
+   "start": 2766,
+   "ko": "로고송 화음을 적던 셋이 미도미도를 부르다 사이렌 소리와 똑같다며 미도미도 피자까지 외친다",
+   "ja": {
+    "summary": "ロゴソングのハーモニーを書き留めていた3人が「ミドミド」を歌い、サイレンと同じだと気づいて「ミドミドピザ」まで叫ぶ",
+    "keywords": [
+     "ロゴソング",
+     "サイレン"
+    ],
+    "queries": [
+     "ノア ロゴソング",
+     "ノア サイレン"
+    ]
+   },
+   "en": {
+    "summary": "Writing down harmonies for the jingle, the three sing “mi-do-mi-do,” find it’s just like a siren, and end up calling for mi-do pizza",
+    "keywords": [
+     "jingle",
+     "siren"
+    ],
+    "queries": [
+     "Noah jingle",
+     "Noah siren"
+    ]
+   },
+   "tw": {
+    "summary": "三人記錄片頭曲和聲時唱著「mi do mi do」，發現和警笛聲一樣，還喊起「mi do mi do披薩」",
+    "keywords": [
+     "片頭曲",
+     "警笛聲"
+    ],
+    "queries": [
+     "諾亞 片頭曲",
+     "諾亞 警笛聲"
+    ]
+   }
+  },
+  {
    "start": 2772,
    "ko": "예준·노아·은호가 일상 소리도 음으로 들리는 절대음감에 대해 말한다",
    "ja": {
@@ -1157,91 +1300,76 @@
    }
   },
   {
-   "start": 3397,
-   "ko": "예준·노아·은호가 가사 뒤에 두 글자가 더 필요하다고 한다",
+   "start": 3377,
+   "ko": "라이브 로고송 가사로 안 보면 해로워 너 인마와 안 보면 외로워 나가 탄생하고 셋이 챌린지 안무까지 만들어 본다",
    "ja": {
-    "summary": "イェジュン、ノア、ウノがロゴソングの歌詞とメロディーを合わせ、後ろにあと2文字足すといいと話す",
+    "summary": "ライブのロゴソングの歌詞に「見ないと体に悪いぞ、お前」「見ないと寂しい、俺」が誕生し、3人がチャレンジの振り付けまで作ってみる",
     "keywords": [
-     "2文字追加",
-     "作詞",
-     "歌詞の長さ",
-     "メロディー",
-     "作曲ズ"
+     "ロゴソング",
+     "作詞"
     ],
     "queries": [
-     "イェジュン 2文字追加 作詞",
-     "ノア 2文字追加 歌詞の長さ"
+     "イェジュン ロゴソング",
+     "イェジュン 作詞"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho match lyrics to the livestream jingle’s melody and decide the line needs two more syllables at the end",
+    "summary": "Jingle lyrics are born. “Miss it and it’s bad for you, punk. Miss it and I’m lonely.” The three even work out challenge moves",
     "keywords": [
-     "Two extra syllables",
-     "Lyrics",
-     "Line length",
-     "Melody",
-     "Jakgokz"
+     "jingle",
+     "lyrics"
     ],
     "queries": [
-     "Yejun Two extra syllables Lyrics",
-     "Noah Two extra syllables Line length"
+     "Yejun jingle",
+     "Yejun lyrics"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞和銀虎將直播標誌歌曲的歌詞搭配旋律，覺得句尾最好再加上兩個音節",
+    "summary": "直播片頭曲誕生了「不看有害，你這傢伙」「不看我會寂寞」的歌詞，三人還編起挑戰舞步",
     "keywords": [
-     "增加兩個音節",
-     "填詞",
-     "歌詞長度",
-     "旋律",
-     "作曲組"
+     "片頭曲",
+     "作詞"
     ],
     "queries": [
-     "藝俊 增加兩個音節 填詞",
-     "諾亞 增加兩個音節 歌詞長度"
+     "藝俊 片頭曲",
+     "藝俊 作詞"
     ]
    }
   },
   {
-   "start": 3620,
-   "ko": "밤비가 로고송에서 밤비를 표현할 동물로 꽃사슴이 나온다",
+   "start": 3543,
+   "ko": "로고송 가사에 멤버별 동물을 넣던 셋이 밤비 자리를 두고 꽃사슴, 수사슴을 고민하다 건들면 물어요 수사슴으로 정하고 폭소한다",
    "ja": {
-    "summary": "PLAVEのロゴソングの歌詞にメンバーを表す動物を入れる話になり、バンビを表現する動物に花鹿が挙がる",
+    "summary": "ロゴソングの歌詞にメンバーの動物を入れる3人が、バンビを花鹿か雄鹿かで悩み、「触ると噛みます、雄鹿」に決めて爆笑する",
     "keywords": [
-     "花鹿",
-     "動物モチーフ",
      "ロゴソング",
-     "歌詞"
+     "「触ると噛みます」"
     ],
     "queries": [
-     "ウノ 花鹿 動物モチーフ",
-     "イェジュン 花鹿 ロゴソング"
+     "ウノ ロゴソング",
+     "ウノ 「触ると噛みます」"
     ]
    },
    "en": {
-    "summary": "As PLAVE’s livestream jingle develops, a spotted deer is suggested as the animal that represents Bamby in the lyrics",
+    "summary": "Fitting each member’s animal into the jingle, the three agonize over Bamby. Spotted deer or stag? “Touch him and he bites, the stag” wins, to howls",
     "keywords": [
-     "Spotted deer",
-     "Animal motif",
-     "Livestream jingle",
-     "Lyrics"
+     "jingle",
+     "“he bites”"
     ],
     "queries": [
-     "Eunho Spotted deer Animal motif",
-     "Yejun Spotted deer Livestream jingle"
+     "Eunho jingle",
+     "Eunho “he bites”"
     ]
    },
    "tw": {
-    "summary": "製作PLAVE直播標誌歌曲的歌詞時，成員討論代表各人的動物，提到以花鹿來象徵斑比",
+    "summary": "三人把成員代表動物寫進片頭曲，為斑比煩惱是梅花鹿還是雄鹿，最後決定「碰了會咬人的雄鹿」，笑翻全場",
     "keywords": [
-     "花鹿",
-     "動物象徵",
-     "直播標誌歌曲",
-     "歌詞"
+     "片頭曲",
+     "碰了會咬人"
     ],
     "queries": [
-     "銀虎 花鹿 動物象徵",
-     "藝俊 花鹿 直播標誌歌曲"
+     "銀虎 片頭曲",
+     "銀虎 碰了會咬人"
     ]
    }
   },
@@ -1609,9 +1737,9 @@
   },
   {
    "start": 4917,
-   "ko": "밤비가 플리들의 요청으로 동물 표현이 수사슴에서 꽃사슴으로 바뀐다",
+   "ko": "플리들이 제발 꽃사슴으로 바꿔 달라고 하자 셋이 플리 말을 잘 듣는다며 건들면 물어요 뒤를 수사슴에서 꽃사슴으로 바꾼다",
    "ja": {
-    "summary": "PLLIの要望を受け、ロゴソングの歌詞でバンビを表す動物が雄鹿から花鹿に変更されることになる",
+    "summary": "PLLIが花鹿にしてとお願いすると、3人はPLLIの言うことをよく聞くからと、「触ると噛みます」の後を雄鹿から花鹿に変える",
     "keywords": [
      "花鹿",
      "雄鹿",
@@ -1624,7 +1752,7 @@
     ]
    },
    "en": {
-    "summary": "The animal representing Bamby in the livestream jingle is changed from a stag to a spotted deer at PLLI’s request",
+    "summary": "PLLI plead for the spotted deer, and the three, who listen to PLLI, change the biting stag to a biting spotted deer",
     "keywords": [
      "Spotted deer",
      "Stag",
@@ -1637,7 +1765,7 @@
     ]
    },
    "tw": {
-    "summary": "應PLLI的要求，直播標誌歌曲歌詞中代表斑比的動物，從公鹿改成花鹿",
+    "summary": "PLLI拜託改成梅花鹿，三人說自己很聽PLLI的話，便把「碰了會咬人」後面的雄鹿改成梅花鹿",
     "keywords": [
      "花鹿",
      "公鹿",
@@ -1832,131 +1960,150 @@
    }
   },
   {
-   "start": 5543,
-   "ko": "은호가 녹음실에서 피자를 결국 다 먹은 사람으로 지목된다",
+   "start": 5437,
+   "ko": "I Just Love Ya 녹음 날 공복이면 노래가 안 된다며 노아가 컵라면을 먹는 게 아니라 때린다고 말하는 걸 은호와 예준이 똑같이 흉내 낸다",
    "ja": {
-    "summary": "ウノがレコーディングの日に注文したピザを結局全部食べた人として指名され、ピザの味も話題になる",
+    "summary": "「I Just Love Ya」の録音日、空腹では歌えないと、カップ麺を食べるのではなく「しばく」と言うノアを、ウノとイェジュンがそっくりにまねする",
     "keywords": [
-     "ピザ",
-     "チーズピザ",
-     "録音スタジオ",
-     "完食"
+     "カップ麺",
+     "ノアの口調"
     ],
     "queries": [
-     "ウノ ピザ チーズピザ",
-     "ウノ ピザ 録音スタジオ"
+     "ウノ カップ麺",
+     "ウノ ノアの口調"
     ]
    },
    "en": {
-    "summary": "Eunho is singled out as the person who eventually ate all the pizza ordered during recording, and the flavor becomes a topic",
+    "summary": "Recording “I Just Love Ya,” Noah couldn’t sing hungry, so he didn’t eat cup noodles, he “smashed” them. Eunho and Yejun have his tone down pat",
     "keywords": [
-     "Pizza",
-     "Cheese pizza",
-     "Recording studio",
-     "Finished pizza"
+     "cup noodles",
+     "Noah’s phrasing"
     ],
     "queries": [
-     "Eunho Pizza Cheese pizza",
-     "Eunho Pizza Recording studio"
+     "Eunho cup noodles",
+     "Eunho Noah’s phrasing"
     ]
    },
    "tw": {
-    "summary": "銀虎被點名為錄音當天最後把披薩全部吃完的人，成員也順勢聊起當時點的披薩口味",
+    "summary": "錄〈I Just Love Ya〉那天，諾亞說空腹唱不了歌，杯麵不是「吃」而是「幹掉」，銀虎和藝俊模仿得維妙維肖",
     "keywords": [
-     "披薩",
-     "起司披薩",
-     "錄音室",
-     "全部吃完"
+     "杯麵",
+     "諾亞語氣"
     ],
     "queries": [
-     "銀虎 披薩 起司披薩",
-     "銀虎 披薩 錄音室"
+     "銀虎 杯麵",
+     "銀虎 諾亞語氣"
+    ]
+   }
+  },
+  {
+   "start": 5543,
+   "ko": "카레 향 때문에 싫다던 은호가 노아의 말에 시킨 녹음실 단골 치즈피자를 결국 혼자 다 먹었다고 폭로된다",
+   "ja": {
+    "summary": "カレーの香りが苦手だと言っていたウノが、ノアの勧めで頼んだ録音室定番のチーズピザを結局ほとんど食べたと暴露される",
+    "keywords": [
+     "録音室のピザ",
+     "暴露"
+    ],
+    "queries": [
+     "ウノ 録音室のピザ",
+     "ウノ 暴露"
+    ]
+   },
+   "en": {
+    "summary": "Eunho objected to the pizza for its curry flavor. Noah ordered the cheese one instead, and Eunho, it’s revealed, ate it all",
+    "keywords": [
+     "studio pizza",
+     "exposé"
+    ],
+    "queries": [
+     "Eunho studio pizza",
+     "Eunho exposé"
+    ]
+   },
+   "tw": {
+    "summary": "嫌披薩有咖哩味的銀虎，在諾亞勸說下點了起司披薩，結果被爆料幾乎全被他吃光",
+    "keywords": [
+     "錄音室披薩",
+     "爆料"
+    ],
+    "queries": [
+     "銀虎 錄音室披薩",
+     "銀虎 爆料"
     ]
    }
   },
   {
    "start": 5603,
-   "ko": "하민이 I Just Love Ya 녹음 때 예준이 하민을 불러낸 일이 다시 거론된다",
+   "ko": "하민의 스토리 발음 사건에서 이야기로 바꾸자고 한 게 아니라는 예준에게 노아가 하민을 끌어내려고 한 좋은 일이라고 포장하자 은호가 변화구라고 감탄한다",
    "ja": {
-    "summary": "I Just Love Yaの録音時、イェジュンがハミンの良さを引き出そうとした出来事が再び話題になる",
+    "summary": "ハミンの「ストーリー」発音事件は違うと言うイェジュンに、ノアがハミンの力を引き出すための良いことだったと包み、ウノが変化球だと感心する",
     "keywords": [
-     "I Just Love Ya",
-     "レコーディング",
-     "ディレクション",
+     "録音秘話",
      "変化球"
     ],
     "queries": [
-     "ノア I Just Love Ya レコーディング",
-     "イェジュン I Just Love Ya ディレクション"
+     "ウノ 録音秘話",
+     "ウノ 変化球"
     ]
    },
    "en": {
-    "summary": "The members revisit how Yejun drew out Hamin’s performance during the recording of I Just Love Ya and discuss his approach",
+    "summary": "Yejun denies the Hamin “story” incident. He was drawing out Hamin’s best, Noah spins it, and Eunho marvels at the curveball",
     "keywords": [
-     "I Just Love Ya",
-     "Recording",
-     "Vocal direction",
-     "Unexpected approach"
+     "recording story",
+     "curveball"
     ],
     "queries": [
-     "Noah I Just Love Ya Recording",
-     "Yejun I Just Love Ya Vocal direction"
+     "Eunho recording story",
+     "Eunho curveball"
     ]
    },
    "tw": {
-    "summary": "成員再次談起錄製I Just Love Ya時，藝俊透過錄音引導發揮河玟表現的那段經過",
+    "summary": "藝俊否認「story」發音事件，諾亞包裝成是為了激發河玟實力的好事，銀虎讚嘆真是變化球",
     "keywords": [
-     "I Just Love Ya",
-     "錄音",
-     "演唱指導",
-     "迂迴引導"
+     "錄音花絮",
+     "變化球"
     ],
     "queries": [
-     "諾亞 I Just Love Ya 錄音",
-     "藝俊 I Just Love Ya 演唱指導"
+     "銀虎 錄音花絮",
+     "銀虎 變化球"
     ]
    }
   },
   {
    "start": 5669,
-   "ko": "밤비가 늦은 사람이 커피를 사는 규칙 때문에 커피를 샀다",
+   "ko": "녹음 날 지각한 사람이 커피를 사는 벌칙 이야기에서 늦은 기억이 없는 은호까지 지각했다고 몰리자 노아는 밤비가 제일 많이 늦었다고 화제를 돌린다",
    "ja": {
-    "summary": "遅刻した人がコーヒーを買うというルールで、レコーディングの日にバンビがコーヒーを買った話が出る",
+    "summary": "録音日に遅刻した人がコーヒーをおごる話で、覚えのないウノまで遅刻扱いされると、ノアがバンビが一番遅れたと話をそらす",
     "keywords": [
      "遅刻",
-     "コーヒー",
-     "おごるルール",
-     "レコーディング"
+     "コーヒーおごり"
     ],
     "queries": [
-     "ウノ 遅刻 コーヒー",
-     "イェジュン 遅刻 おごるルール"
+     "ウノ 遅刻",
+     "ウノ コーヒーおごり"
     ]
    },
    "en": {
-    "summary": "Bamby bought coffee on a recording day because the members had agreed that whoever arrived late would pay for coffee",
+    "summary": "Latecomers bought the coffee on recording days. Eunho, with no memory of it, is accused too, and Noah deflects by stressing that Bamby was the latest",
     "keywords": [
-     "Being late",
-     "Coffee",
-     "Paying rule",
-     "Recording day"
+     "late",
+     "buying coffee"
     ],
     "queries": [
-     "Eunho Being late Coffee",
-     "Yejun Being late Paying rule"
+     "Eunho late",
+     "Eunho buying coffee"
     ]
    },
    "tw": {
-    "summary": "成員約好遲到的人要請大家喝咖啡，因此提到斑比在錄音當天因為遲到而負責買咖啡的事",
+    "summary": "聊到錄音日遲到要請咖啡，沒印象的銀虎也被說遲到，諾亞趕緊把話題轉到斑比才是遲到最久的人",
     "keywords": [
      "遲到",
-     "咖啡",
-     "請客規則",
-     "錄音日"
+     "請咖啡"
     ],
     "queries": [
-     "銀虎 遲到 咖啡",
-     "藝俊 遲到 請客規則"
+     "銀虎 遲到",
+     "銀虎 請咖啡"
     ]
    }
   },
@@ -2142,6 +2289,43 @@
    }
   },
   {
+   "start": 6251,
+   "ko": "나에게 음악이란 질문에서 노아가 먼저 music is my life라고 해 버리자 같은 답을 준비했던 예준이 할 말을 잃고 시간을 더 달라고 한다",
+   "ja": {
+    "summary": "「自分にとって音楽とは」でノアが先に「music is my life」と言ってしまい、同じ答えを用意していたイェジュンが言葉を失い時間をくれと言う",
+    "keywords": [
+     "答えを取られる",
+     "言葉に詰まる"
+    ],
+    "queries": [
+     "イェジュン 答えを取られる",
+     "イェジュン 言葉に詰まる"
+    ]
+   },
+   "en": {
+    "summary": "What is music to you? Noah says “Music is my life” first. That was Yejun’s prepared answer, and, speechless, he asks for more time",
+    "keywords": [
+     "stolen answer",
+     "speechless"
+    ],
+    "queries": [
+     "Yejun stolen answer",
+     "Yejun speechless"
+    ]
+   },
+   "tw": {
+    "summary": "被問「音樂是什麼」時，諾亞搶先說了「music is my life」，準備同樣答案的藝俊頓時語塞，要求多給點時間",
+    "keywords": [
+     "答案被搶",
+     "語塞"
+    ],
+    "queries": [
+     "藝俊 答案被搶",
+     "藝俊 語塞"
+    ]
+   }
+  },
+  {
    "start": 6273,
    "ko": "노아가 자신에게 음악은 인생이라고 답한다",
    "ja": {
@@ -2185,88 +2369,39 @@
    }
   },
   {
-   "start": 6311,
-   "ko": "예준이 하려던 답인 라이프를 앞에서 써 버려 할 말을 잃는다",
-   "ja": {
-    "summary": "イェジュンが自分にとって音楽は人生だと答えようとしていたのに、その答えを先に言われて言葉に詰まる",
-    "keywords": [
-     "音楽は人生",
-     "答えの先取り",
-     "言葉に詰まる",
-     "質問"
-    ],
-    "queries": [
-     "イェジュン 音楽は人生 答えの先取り",
-     "イェジュン 音楽は人生 言葉に詰まる"
-    ]
-   },
-   "en": {
-    "summary": "Yejun is left speechless when another member uses the answer life before he can give the same response about music",
-    "keywords": [
-     "Music is life",
-     "Answer taken first",
-     "Lost for words",
-     "Question"
-    ],
-    "queries": [
-     "Yejun Music is life Answer taken first",
-     "Yejun Music is life Lost for words"
-    ]
-   },
-   "tw": {
-    "summary": "藝俊本想回答音樂就是人生，卻因為前面的成員已經先用了這個答案，一時之間不知道該說什麼",
-    "keywords": [
-     "音樂是人生",
-     "答案被搶先",
-     "說不出話",
-     "提問"
-    ],
-    "queries": [
-     "藝俊 音樂是人生 答案被搶先",
-     "藝俊 音樂是人生 說不出話"
-    ]
-   }
-  },
-  {
    "start": 6351,
-   "ko": "예준이 곡 작업을 하러 간다더니 신나게 놀았다는 폭로가 나온다",
+   "ko": "라디오에서 추석에 쉬겠다던 노아는 작업을 하고 곡 작업을 하겠다던 예준은 신나게 놀았다는 사실이 밝혀져 예준이 시도는 했다고 해명한다",
    "ja": {
-    "summary": "イェジュンは秋夕の連休中に楽曲制作をすると言っていたのに、実際は楽しそうに遊んでいたとからかわれる",
+    "summary": "ラジオで秋夕は休むと言ったノアが作業をし、曲作りをすると言ったイェジュンが遊び倒していたことが判明し、イェジュンが試みはしたと釈明する",
     "keywords": [
-     "秋夕の連休",
-     "楽曲制作",
-     "休暇",
-     "遊ぶ"
+     "秋夕",
+     "暴露"
     ],
     "queries": [
-     "イェジュン 秋夕の連休 楽曲制作",
-     "イェジュン 秋夕の連休 休暇"
+     "イェジュン 秋夕",
+     "イェジュン 暴露"
     ]
    },
    "en": {
-    "summary": "Yejun is teased after saying he would work on music over the Chuseok holiday, because he apparently spent the time having fun",
+    "summary": "On the radio Noah said he’d rest for Chuseok and Yejun said he’d write songs. In fact Noah worked and Yejun partied. I did attempt it, he pleads",
     "keywords": [
-     "Chuseok holiday",
-     "Songwriting",
-     "Break",
-     "Having fun"
+     "Chuseok",
+     "exposé"
     ],
     "queries": [
-     "Yejun Chuseok holiday Songwriting",
-     "Yejun Chuseok holiday Break"
+     "Yejun Chuseok",
+     "Yejun exposé"
     ]
    },
    "tw": {
-    "summary": "藝俊被成員吐槽，中秋連假時原本說要去製作歌曲，實際上卻一直開心地玩耍",
+    "summary": "廣播上說中秋要休息的諾亞其實在工作，說要寫歌的藝俊卻玩瘋了，藝俊辯解說「有嘗試過」",
     "keywords": [
-     "中秋連假",
-     "歌曲製作",
-     "休假",
-     "玩耍"
+     "中秋",
+     "爆料"
     ],
     "queries": [
-     "藝俊 中秋連假 歌曲製作",
-     "藝俊 中秋連假 休假"
+     "藝俊 中秋",
+     "藝俊 爆料"
     ]
    }
   },

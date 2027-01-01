@@ -46,169 +46,335 @@
    }
   },
   {
-   "start": 239,
-   "ko": "밤비와 하민이 수박 성공 순간의 반응을 한국이 월드컵에서 골 넣은 것에 비유한다",
+   "start": 112,
+   "ko": "은호의 안무 박자까지 잡아 준 예준이 춤이 늘었다는 밤비의 인정을 받자 내년 상반기쯤 춤 서열 3위에게 결투를 신청하겠다고 한다",
    "ja": {
-    "summary": "バンビとハミン、スイカ完成の瞬間の反応を韓国がワールドカップでゴールを決めた時に例える",
+    "summary": "ウノの振り付けの拍子まで直してあげたイェジュンが、ダンスが上達したとバンビに認められ、来年上半期にはダンス序列3位に決闘を申し込むと言う",
     "keywords": [
-     "スイカ完成",
-     "ワールドカップ",
-     "ゴール反応"
+     "ダンス序列",
+     "決闘"
     ],
     "queries": [
-     "バンビ スイカ完成 ワールドカップ",
-     "バンビ スイカ完成 ゴール反応"
+     "イェジュン ダンス序列",
+     "イェジュン 決闘"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin compare their watermelon success reaction to Korea scoring a World Cup goal",
+    "summary": "Yejun’s been fixing Eunho’s dance counts, and Bamby says he’s really improved. Then he’ll challenge No. 3 in the dance ranking early next year, he declares",
     "keywords": [
-     "scoring a World Cup goal",
-     "watermelon success",
-     "World Cup",
-     "goal celebration"
+     "dance ranking",
+     "challenge"
     ],
     "queries": [
-     "Bamby scoring a World Cup goal watermelon success",
-     "Bamby World Cup watermelon success"
+     "Yejun dance ranking",
+     "Yejun challenge"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟把成功合出西瓜的瞬間反應比喻成韓國在世界盃進球",
+    "summary": "連銀虎的舞蹈拍子都能指導的藝俊，被斑比認可進步後，說明年上半年要向舞蹈排名第3名下戰帖",
     "keywords": [
-     "世界盃進球",
-     "成功合出西瓜",
-     "世界盃",
-     "進球反應"
+     "舞蹈排名",
+     "下戰帖"
     ],
     "queries": [
-     "斑比 世界盃進球 成功合出西瓜",
-     "斑比 世界盃 成功合出西瓜"
+     "藝俊 舞蹈排名",
+     "藝俊 下戰帖"
     ]
    }
   },
   {
-   "start": 462,
-   "ko": "예준·밤비·하민이 멤버들과 1박 2일이나 2박 3일 노는 상상을 한다",
+   "start": 218,
+   "ko": "노아가 약속한 수박을 안 사 줘서 이자가 붙고 있다는 말과 함께 밤비가 수박을 만든 순간은 월드컵에서 골이 들어간 것 같았다고 떠올린다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、メンバーと1泊2日や2泊3日で遊ぶことを想像する",
+    "summary": "ノアが約束のスイカを買ってくれず利子が付いているという話とともに、バンビがスイカを作った瞬間はワールドカップでゴールが入ったようだったと振り返る",
     "keywords": [
-     "1泊2日",
-     "2泊3日",
+     "『スイカゲーム』",
+     "ワールドカップ"
+    ],
+    "queries": [
+     "バンビ 『スイカゲーム』",
+     "バンビ ワールドカップ"
+    ]
+   },
+   "en": {
+    "summary": "Noah still hasn’t bought the watermelon he owes, so interest is piling up. Making one felt like scoring at the World Cup, recalls Bamby",
+    "keywords": [
+     "Suika Game",
+     "World Cup"
+    ],
+    "queries": [
+     "Bamby Suika Game",
+     "Bamby World Cup"
+    ]
+   },
+   "tw": {
+    "summary": "說到諾亞還沒請吃西瓜、利息越滾越多，斑比回想做出西瓜的瞬間就像世界盃進球",
+    "keywords": [
+     "西瓜遊戲",
+     "世界盃"
+    ],
+    "queries": [
+     "斑比 西瓜遊戲",
+     "斑比 世界盃"
+    ]
+   }
+  },
+  {
+   "start": 411,
+   "ko": "방송할 때마다 같이 커버하자고 조르는 하민이 도망치지 못하게 증거를 남겨 둬야 한다고 하고 예준은 자기가 감독을 맡겠다고 나선다",
+   "ja": {
+    "summary": "配信のたびに一緒にカバーしようとせがむハミンが、逃げられないよう証拠を残すと言い、イェジュンが監督を買って出る",
+    "keywords": [
+     "カバー",
+     "証拠"
+    ],
+    "queries": [
+     "ハミン カバー",
+     "ハミン 証拠"
+    ]
+   },
+   "en": {
+    "summary": "Hamin brings up their cover with Bamby on every stream. Gotta leave evidence so he can’t run! Yejun volunteers to direct",
+    "keywords": [
+     "cover",
+     "evidence"
+    ],
+    "queries": [
+     "Hamin cover",
+     "Hamin evidence"
+    ]
+   },
+   "tw": {
+    "summary": "每次直播都吵著要一起翻唱的河玟說要留下證據讓斑比逃不掉，藝俊自告奮勇當監督",
+    "keywords": [
+     "翻唱",
+     "證據"
+    ],
+    "queries": [
+     "河玟 翻唱",
+     "河玟 證據"
+    ]
+   }
+  },
+  {
+   "start": 445,
+   "ko": "예준의 지도로 녹음하려면 예준 집에서 자고 가야 한다며 1박 2일에서 2박 3일짜리 녹음 캠프라고 부른다",
+   "ja": {
+    "summary": "イェジュンの指導で録音するには家に泊まらないといけないと言い、1泊2日か2泊3日の録音キャンプだと呼ぶ",
+    "keywords": [
+     "録音キャンプ",
      "お泊まり"
     ],
     "queries": [
-     "イェジュン 1泊2日 2泊3日",
-     "イェジュン 1泊2日 お泊まり"
+     "イェジュン 録音キャンプ",
+     "イェジュン お泊まり"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin imagine a two-day one-night or three-day two-night outing with the members",
+    "summary": "Recording under Yejun comes with a rule. You have to sleep over! It’s a one- or two-night “recording camp”",
     "keywords": [
-     "two-day one-night",
-     "three-day two-night",
-     "two days one night",
-     "three days two nights",
+     "recording camp",
      "sleepover"
     ],
     "queries": [
-     "Yejun two-day one-night three-day two-night",
-     "Yejun two-day one-night two days one night"
+     "Yejun recording camp",
+     "Yejun sleepover"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟想像和成員一起玩兩天一夜或三天兩夜",
+    "summary": "想讓藝俊指導錄音就得住他家，簡直是兩天一夜或三天兩夜的「錄音營」",
     "keywords": [
-     "兩天一夜",
-     "三天兩夜",
+     "錄音營",
      "過夜"
     ],
     "queries": [
-     "藝俊 兩天一夜 三天兩夜",
-     "藝俊 兩天一夜 過夜"
+     "藝俊 錄音營",
+     "藝俊 過夜"
     ]
    }
   },
   {
-   "start": 516,
-   "ko": "예준·밤비·하민이 집에 오면 최소한 2080 칫솔은 준다고 한다",
+   "start": 480,
+   "ko": "예준 집에는 자기 칫솔까지 있다는 하민이 밤비는 집에 갔을 때 일회용 칫솔을 줬다고 서운해하자 예준이 우리 집은 미세모 칫솔을 준다고 자랑한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、家に来たら少なくとも2080の歯ブラシは渡すと言う",
+    "summary": "イェジュンの家には自分の歯ブラシまであるというハミンが、バンビの家では使い捨てを渡されたと拗ねると、イェジュンがうちは極細毛だと自慢する",
     "keywords": [
-     "2080の歯ブラシ",
-     "2080",
      "歯ブラシ",
-     "家の客"
+     "お泊まり"
     ],
     "queries": [
-     "イェジュン 歯ブラシ 2080",
-     "イェジュン 2080の歯ブラシ 家の客"
+     "ハミン 歯ブラシ",
+     "ハミン お泊まり"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin say visitors to their home would at least get a 2080 toothbrush",
+    "summary": "Hamin has his own toothbrush at Yejun’s place, but Bamby gave him a disposable one. At mine you get ultra-fine bristles, boasts Yejun",
     "keywords": [
-     "2080 toothbrush",
-     "2080",
      "toothbrush",
-     "house guests"
+     "sleepover"
     ],
     "queries": [
-     "Yejun toothbrush 2080",
-     "Yejun 2080 toothbrush house guests"
+     "Hamin toothbrush",
+     "Hamin sleepover"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟說來家裡至少會提供2080牙刷",
+    "summary": "河玟在藝俊家有專屬牙刷，卻抱怨去斑比家時只拿到一次性牙刷，藝俊炫耀自己家給的是細毛牙刷",
     "keywords": [
-     "2080牙刷",
-     "2080",
      "牙刷",
-     "家中客人"
+     "過夜"
     ],
     "queries": [
-     "藝俊 牙刷 2080",
-     "藝俊 2080牙刷 家中客人"
+     "河玟 牙刷",
+     "河玟 過夜"
     ]
    }
   },
   {
-   "start": 795,
-   "ko": "예준·밤비·하민이 형들도 늦으면서 동생들이 늦을 때만 지적한다고 항의한다",
+   "start": 554,
+   "ko": "칫솔을 언제 바꾸냐는 질문에 바닥에 떨어뜨려야 바꾼다는 말이 나오고 예준은 떨어지면 바꿀 운명이라고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、兄たちも遅れるのに弟たちの遅刻だけ指摘すると抗議する",
+    "summary": "歯ブラシをいつ替えるかという質問に、床に落としたら替えるという答えが出て、イェジュンは落ちたらそれが替える運命だと言う",
+    "keywords": [
+     "歯ブラシ",
+     "運命"
+    ],
+    "queries": [
+     "イェジュン 歯ブラシ",
+     "イェジュン 運命"
+    ]
+   },
+   "en": {
+    "summary": "When do you change your toothbrush? When it falls on the floor. That’s destiny telling you it’s time, says Yejun",
+    "keywords": [
+     "toothbrush",
+     "destiny"
+    ],
+    "queries": [
+     "Yejun toothbrush",
+     "Yejun destiny"
+    ]
+   },
+   "tw": {
+    "summary": "聊到多久換一次牙刷，有人說掉到地上才換，藝俊說掉了就是該換的命運",
+    "keywords": [
+     "牙刷",
+     "命運"
+    ],
+    "queries": [
+     "藝俊 牙刷",
+     "藝俊 命運"
+    ]
+   }
+  },
+  {
+   "start": 617,
+   "ko": "쿠팡에서 신발도 사고 칫솔도 50개씩 산다는 예준이 아스테룸에도 쿠팡이 있냐는 질문에 205호점까지 입점했다고 한다",
+   "ja": {
+    "summary": "クーパンで靴も歯ブラシも50本単位で買うというイェジュンが、アステルムにもクーパンがあるのかという質問に205号店まであると答える",
+    "keywords": [
+     "クーパン",
+     "アステルム"
+    ],
+    "queries": [
+     "イェジュン クーパン",
+     "イェジュン アステルム"
+    ]
+   },
+   "en": {
+    "summary": "Yejun buys his shoes on Coupang, and toothbrushes 50 at a time. Is there a Coupang in Asterum? Branch No. 205, he says",
+    "keywords": [
+     "Coupang",
+     "Asterum"
+    ],
+    "queries": [
+     "Yejun Coupang",
+     "Yejun Asterum"
+    ]
+   },
+   "tw": {
+    "summary": "在Coupang買鞋、牙刷一次買50支的藝俊，被問Asterum也有Coupang嗎，回答開到第205號店了",
+    "keywords": [
+     "Coupang",
+     "Asterum"
+    ],
+    "queries": [
+     "藝俊 Coupang",
+     "藝俊 Asterum"
+    ]
+   }
+  },
+  {
+   "start": 760,
+   "ko": "지각 이야기가 나오자 하민이 매번 먼저 와서 기다린 건 자기인데 형들은 맨날 늦으면서 동생이 한 번 늦으면 딱 걸렸다고 한다며 억울해한다",
+   "ja": {
+    "summary": "遅刻の話が出ると、ハミンがいつも先に来て待つのは自分なのに、兄さんたちはいつも遅れるくせに自分が1度遅れると「見つけた」と言うと悔しがる",
     "keywords": [
      "遅刻",
-     "兄と弟",
-     "注意の差"
+     "悔しい"
     ],
     "queries": [
-     "イェジュン 遅刻 兄と弟",
-     "イェジュン 遅刻 注意の差"
+     "ハミン 遅刻",
+     "ハミン 悔しい"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin protest that older members are late too but only younger members get called out for lateness",
+    "summary": "Hamin’s always the first to arrive. The hyungs are late all the time, yet the one time he’s late it’s “Gotcha!” he protests",
     "keywords": [
-     "lateness",
-     "older and younger members",
-     "double standard"
+     "late",
+     "unfair"
     ],
     "queries": [
-     "Yejun lateness older and younger members",
-     "Yejun lateness double standard"
+     "Hamin late",
+     "Hamin unfair"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟抗議哥哥們也會遲到，卻只指責弟弟遲到",
+    "summary": "聊到遲到，河玟委屈地說每次都是自己先到，哥哥們老是遲到，他偶爾遲到一次卻被說「抓到了」",
     "keywords": [
      "遲到",
-     "哥哥與弟弟",
-     "雙重標準"
+     "委屈"
     ],
     "queries": [
-     "藝俊 遲到 哥哥與弟弟",
-     "藝俊 遲到 雙重標準"
+     "河玟 遲到",
+     "河玟 委屈"
+    ]
+   }
+  },
+  {
+   "start": 873,
+   "ko": "이상한 댓글이 올라오자 예준이 외계인은 배변 활동을 하지 않는다고 잡아떼고 다들 화장실이 뭐냐고 모르는 척한다",
+   "ja": {
+    "summary": "変なコメントが流れると、イェジュンが宇宙人は排便をしないとしらを切り、みんなでトイレって何と知らないふりをする",
+    "keywords": [
+     "宇宙人",
+     "トイレ"
+    ],
+    "queries": [
+     "イェジュン 宇宙人",
+     "イェジュン トイレ"
+    ]
+   },
+   "en": {
+    "summary": "An awkward comment pops up. Aliens don’t do that kind of thing, insists Yejun. Bathroom? What’s that? they all play dumb",
+    "keywords": [
+     "aliens",
+     "bathroom"
+    ],
+    "queries": [
+     "Yejun aliens",
+     "Yejun bathroom"
+    ]
+   },
+   "tw": {
+    "summary": "出現奇怪留言後，藝俊堅稱外星人不會排便，大家裝傻問「廁所是什麼」",
+    "keywords": [
+     "外星人",
+     "廁所"
+    ],
+    "queries": [
+     "藝俊 外星人",
+     "藝俊 廁所"
     ]
    }
   },
@@ -249,6 +415,80 @@
     "queries": [
      "藝俊 PLLI 平常生活",
      "藝俊 PLLI 和粉絲的時間"
+    ]
+   }
+  },
+  {
+   "start": 983,
+   "ko": "하민이 버블에 올린 사진으로 플리들과 제목 짓기를 하는데 네모난 강아지가 네모난 말투로 인사하는 제목이 나와 예준이 센스에 감탄한다",
+   "ja": {
+    "summary": "ハミンがbubbleに上げた写真でPLLIとタイトル付けをし、四角い犬が四角い文字で挨拶する題名が出て、イェジュンがセンスに感心する",
+    "keywords": [
+     "bubble",
+     "タイトル付け"
+    ],
+    "queries": [
+     "イェジュン bubble",
+     "イェジュン タイトル付け"
+    ]
+   },
+   "en": {
+    "summary": "Hamin has PLLI title photos on bubble. For a square dog, someone wrote a greeting made of square-looking letters. Such wit! marvels Yejun",
+    "keywords": [
+     "bubble",
+     "caption contest"
+    ],
+    "queries": [
+     "Yejun bubble",
+     "Yejun caption contest"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在bubble放照片讓PLLI取標題，有人替方形小狗寫了方方正正字體的問候，藝俊佩服這創意",
+    "keywords": [
+     "bubble",
+     "取標題"
+    ],
+    "queries": [
+     "藝俊 bubble",
+     "藝俊 取標題"
+    ]
+   }
+  },
+  {
+   "start": 1090,
+   "ko": "아래에서 찍은 예준의 새 프로필 사진을 바퀴벌레 시점이라고 부르다 점점 무서운 말이 나오자 나이키 매장 이야기였다고 급히 말을 돌린다",
+   "ja": {
+    "summary": "下から撮ったイェジュンの新しいプロフィール写真を「ゴキブリ目線」と呼ぶうちに怖い言葉まで出て、慌てて「ナイキの売り場」の話だったとごまかす",
+    "keywords": [
+     "プロフィール写真",
+     "ゴキブリ目線"
+    ],
+    "queries": [
+     "イェジュン プロフィール写真",
+     "イェジュン ゴキブリ目線"
+    ]
+   },
+   "en": {
+    "summary": "Shot from below, Yejun’s new profile pic gets dubbed the “cockroach view.” When the talk turns darker, they hastily claim they meant a Nike store",
+    "keywords": [
+     "profile pic",
+     "cockroach view"
+    ],
+    "queries": [
+     "Yejun profile pic",
+     "Yejun cockroach view"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊從下往上拍的新頭貼被叫做「蟑螂視角」，話題越來越可怕，大家趕緊改口說在聊Nike賣場",
+    "keywords": [
+     "頭貼",
+     "蟑螂視角"
+    ],
+    "queries": [
+     "藝俊 頭貼",
+     "藝俊 蟑螂視角"
     ]
    }
   },
@@ -340,6 +580,43 @@
    }
   },
   {
+   "start": 1516,
+   "ko": "팥을 아예 못 먹는 밤비에게 하민이 평양냉면에 팥이 들어 있으면 먹겠냐고 묻자 밤비가 장난하냐며 진지하게 받아친다",
+   "ja": {
+    "summary": "あんこがまったく食べられないバンビに、ハミンが平壌冷麺にあんこが入っていたら食べるかと聞くと、バンビがふざけてるのかと真剣に返す",
+    "keywords": [
+     "あんこ",
+     "平壌冷麺"
+    ],
+    "queries": [
+     "バンビ あんこ",
+     "バンビ 平壌冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Bamby can’t stand red beans. What if they were in your Pyongyang naengmyeon? asks Hamin. Are you kidding me? he shoots back, dead serious",
+    "keywords": [
+     "red bean",
+     "Pyongyang naengmyeon"
+    ],
+    "queries": [
+     "Bamby red bean",
+     "Bamby Pyongyang naengmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "斑比完全不敢吃紅豆，河玟問如果平壤冷麵裡有紅豆吃不吃，斑比認真回「你在開玩笑嗎」",
+    "keywords": [
+     "紅豆",
+     "平壤冷麵"
+    ],
+    "queries": [
+     "斑比 紅豆",
+     "斑比 平壤冷麵"
+    ]
+   }
+  },
+  {
    "start": 1671,
    "ko": "예준·밤비·하민이 하나 둘 셋에 호떡을 외치며 겨울 간식을 고른다",
    "ja": {
@@ -376,6 +653,43 @@
     "queries": [
      "藝俊 韓式糖餅 冬季點心",
      "藝俊 韓式糖餅 數到三"
+    ]
+   }
+  },
+  {
+   "start": 1700,
+   "ko": "어릴 때 밥솥에 호빵을 쪄 먹었다는 하민이 대체 어느 시대 사람이냐는 말을 듣고 밤비는 자기도 그게 제일 맛있다고 편들어 준다",
+   "ja": {
+    "summary": "幼い頃に炊飯器で中華まんを蒸して食べたというハミンが、いつの時代の人だと言われ、バンビは自分もそれが一番おいしいと味方する",
+    "keywords": [
+     "中華まん",
+     "炊飯器"
+    ],
+    "queries": [
+     "ハミン 中華まん",
+     "ハミン 炊飯器"
+    ]
+   },
+   "en": {
+    "summary": "Hamin’s mom used to steam hoppang in the rice cooker. What era are you from? they tease. That’s the best way, agrees Bamby",
+    "keywords": [
+     "hoppang",
+     "rice cooker"
+    ],
+    "queries": [
+     "Hamin hoppang",
+     "Hamin rice cooker"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說小時候媽媽用電鍋蒸豆沙包，被問是哪個年代的人，斑比幫腔說那樣最好吃",
+    "keywords": [
+     "豆沙包",
+     "電鍋"
+    ],
+    "queries": [
+     "河玟 豆沙包",
+     "河玟 電鍋"
     ]
    }
   },
@@ -422,42 +736,113 @@
    }
   },
   {
-   "start": 1980,
-   "ko": "예준·밤비·하민이 기다리던 사람이 어디 있는지 묻는다",
+   "start": 1815,
+   "ko": "밤비가 팥 얘기는 하지도 말라고 하자 하민이 그럼 핫스팟도 안 켜 주냐고 묻는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、待っていた人がどこにいるか尋ねる",
+    "summary": "バンビがあんこの話はしないでと言うと、ハミンがそれならホットスポットもつけてくれないのかと「パッ」をかけて聞く",
     "keywords": [
-     "待っていた人",
-     "場所",
-     "探す"
+     "あんこ",
+     "駄洒落"
     ],
     "queries": [
-     "イェジュン 待っていた人 場所",
-     "イェジュン 待っていた人 探す"
+     "ハミン あんこ",
+     "ハミン 駄洒落"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin ask where the person they were waiting for is",
+    "summary": "Don’t even mention red beans (pat), says Bamby. So no hot-s“pat” sharing either? asks Hamin",
     "keywords": [
-     "person awaited",
-     "location",
-     "looking for someone"
+     "red bean",
+     "pun"
     ],
     "queries": [
-     "Yejun person awaited location",
-     "Yejun person awaited looking for someone"
+     "Hamin red bean",
+     "Hamin pun"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟詢問等待的人在哪裡",
+    "summary": "斑比說別再提紅豆（pat），河玟就用諧音問那連熱點（hotspot）也不分享嗎",
     "keywords": [
-     "等待的人",
-     "位置",
-     "找人"
+     "紅豆",
+     "諧音梗"
     ],
     "queries": [
-     "藝俊 等待的人 位置",
-     "藝俊 等待的人 找人"
+     "河玟 紅豆",
+     "河玟 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 1921,
+   "ko": "산타가 있다와 없다 중 하나를 동시에 외치기로 했는데 있었다라는 답이 나와 철학적이라고 감탄하고 산타는 은퇴한 거냐는 이야기까지 이어진다",
+   "ja": {
+    "summary": "サンタは「いる」か「いない」かを同時に叫ぶはずが「いた」という答えが出て、哲学的だと感心し、サンタは引退したのかという話にまで広がる",
+    "keywords": [
+     "サンタ",
+     "哲学的"
+    ],
+    "queries": [
+     "イェジュン サンタ",
+     "イェジュン 哲学的"
+    ]
+   },
+   "en": {
+    "summary": "Santa, real or not? They’re supposed to shout at once, but one answer is “He was.” How philosophical! So… did he retire?",
+    "keywords": [
+     "Santa",
+     "philosophical"
+    ],
+    "queries": [
+     "Yejun Santa",
+     "Yejun philosophical"
+    ]
+   },
+   "tw": {
+    "summary": "大家同時喊聖誕老人「有」還是「沒有」，卻冒出「曾經有」的答案，眾人佩服好有哲理，還聊到他是不是退休了",
+    "keywords": [
+     "聖誕老人",
+     "哲學"
+    ],
+    "queries": [
+     "藝俊 聖誕老人",
+     "藝俊 哲學"
+    ]
+   }
+  },
+  {
+   "start": 2152,
+   "ko": "예준의 발목이 이상하게 꺾이자 일부러 오류 난 것처럼 움직이고 하민이 총을 쏘는 시늉을 하자 됐다고 외치며 되살아난 척한다",
+   "ja": {
+    "summary": "イェジュンの足首が妙な方向に曲がり、わざとエラーが起きたように動いて、ハミンが撃つまねをすると「直った」と生き返ったふりをする",
+    "keywords": [
+     "バグ",
+     "コント"
+    ],
+    "queries": [
+     "イェジュン バグ",
+     "イェジュン コント"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s ankle bends oddly, so he plays along like he’s glitching. Hamin pretends to shoot him, and “It works!” he springs back to life",
+    "keywords": [
+     "glitch",
+     "skit"
+    ],
+    "queries": [
+     "Yejun glitch",
+     "Yejun skit"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊的腳踝突然歪掉，他乾脆演起當機，河玟假裝開槍後，他喊「好了！」裝作復活",
+    "keywords": [
+     "當機",
+     "情境劇"
+    ],
+    "queries": [
+     "藝俊 當機",
+     "藝俊 情境劇"
     ]
    }
   },
@@ -652,39 +1037,38 @@
   },
   {
    "start": 2961,
-   "ko": "예준이 발음에 힘을 주는 지점을 절반만 줄여 보라고 한다",
+   "ko": "예준이 사랑은 늘 도망가의 첫 소절은 눈, 길, 사, 생에만 힘을 주고 나머지는 버리라며 눈길 사생으로 외우게 한다",
    "ja": {
-    "summary": "イェジュン、発音に力を入れる箇所を半分だけ弱めてみるよう助言する",
+    "summary": "イェジュンが「愛はいつも逃げていく」の冒頭は4文字だけに力を入れて残りは捨てるよう教え、頭文字を並べて覚えさせる",
     "keywords": [
-     "半分",
-     "発音の強さ"
+     "ボーカルレッスン",
+     "覚え方"
     ],
     "queries": [
-     "イェジュン 半分 ボーカルレッスン",
-     "イェジュン 半分 Love Always Runs Away"
+     "イェジュン ボーカルレッスン",
+     "イェジュン 覚え方"
     ]
    },
    "en": {
-    "summary": "Yejun suggests reducing the emphasis in pronunciation by half",
+    "summary": "For the first verse of “Love Always Runs Away,” Yejun says to stress only four syllables and let go of the rest, and has them memorize the four as a mnemonic",
     "keywords": [
-     "pronunciation",
-     "pronunciation emphasis",
-     "half"
+     "vocal lesson",
+     "mnemonic"
     ],
     "queries": [
-     "Yejun pronunciation vocal lesson",
-     "Yejun pronunciation Love Always Runs Away"
+     "Yejun vocal lesson",
+     "Yejun mnemonic"
     ]
    },
    "tw": {
-    "summary": "藝俊建議把發音用力的位置減到一半",
+    "summary": "藝俊教〈愛情總是逃走〉第一句只在四個字用力、其他都放掉，還把四個字串成口訣讓大家背",
     "keywords": [
-     "一半",
-     "發音力道"
+     "歌唱課",
+     "口訣"
     ],
     "queries": [
-     "藝俊 一半 歌唱教學",
-     "藝俊 一半 Love Always Runs Away"
+     "藝俊 歌唱課",
+     "藝俊 口訣"
     ]
    }
   },
@@ -1185,6 +1569,43 @@
    }
   },
   {
+   "start": 5303,
+   "ko": "보컬 수업을 마치며 시범을 보인 예준이 실컷 가르쳐 놓고 정작 자기는 배운 대로 못 불렀다고 아쉬워한다",
+   "ja": {
+    "summary": "ボーカルレッスンの最後に手本を見せたイェジュンが、さんざん教えておいて自分は教えたとおりに歌えなかったと悔しがる",
+    "keywords": [
+     "ボーカルレッスン",
+     "手本"
+    ],
+    "queries": [
+     "イェジュン ボーカルレッスン",
+     "イェジュン 手本"
+    ]
+   },
+   "en": {
+    "summary": "To end the vocal lesson Yejun gives a demonstration, then laments that after all that teaching he didn’t sing it the way he’d taught",
+    "keywords": [
+     "vocal lesson",
+     "demonstration"
+    ],
+    "queries": [
+     "Yejun vocal lesson",
+     "Yejun demonstration"
+    ]
+   },
+   "tw": {
+    "summary": "歌唱課最後親自示範的藝俊懊惱說，教了那麼多，自己卻沒照教的唱",
+    "keywords": [
+     "歌唱課",
+     "示範"
+    ],
+    "queries": [
+     "藝俊 歌唱課",
+     "藝俊 示範"
+    ]
+   }
+  },
+  {
    "start": 5421,
    "ko": "예준이 보컬 수업을 마치고 공포 게임으로 넘어간다",
    "ja": {
@@ -1221,6 +1642,43 @@
     "queries": [
      "藝俊 恐怖遊戲 DON’T SCREAM",
      "藝俊 恐怖遊戲 歌唱課結束"
+    ]
+   }
+  },
+  {
+   "start": 5479,
+   "ko": "목을 많이 쓴 예준을 위한 선물이라며 소리를 지르면 끝나는 공포 게임 Don’t Scream을 내밀자 제목을 돈 스크림, 머니 스크린으로 잘못 알아듣는 농담이 이어진다",
+   "ja": {
+    "summary": "喉を使ったイェジュンへのプレゼントだと、叫んだら終わるホラーゲーム『Don’t Scream』を出すと、題名を「ドン（お金）」とかけて「マネースクリーン」と呼ぶ冗談が続く",
+    "keywords": [
+     "ホラーゲーム",
+     "駄洒落"
+    ],
+    "queries": [
+     "イェジュン ホラーゲーム",
+     "イェジュン 駄洒落"
+    ]
+   },
+   "en": {
+    "summary": "A “gift” for Yejun’s tired throat, the horror game Don’t Scream, which ends if you make noise. In Korean don means money, so they joke it’s “Money Scream”",
+    "keywords": [
+     "horror game",
+     "pun"
+    ],
+    "queries": [
+     "Yejun horror game",
+     "Yejun pun"
+    ]
+   },
+   "tw": {
+    "summary": "送給用嗓過度的藝俊的「禮物」是一叫就結束的恐怖遊戲《Don’t Scream》，因為don在韓文是「錢」，大家開玩笑叫它「Money Screen」",
+    "keywords": [
+     "恐怖遊戲",
+     "諧音梗"
+    ],
+    "queries": [
+     "藝俊 恐怖遊戲",
+     "藝俊 諧音梗"
     ]
    }
   },
@@ -1371,6 +1829,43 @@
     "queries": [
      "藝俊 鬼 DON’T SCREAM",
      "藝俊 鬼 恐怖遊戲"
+    ]
+   }
+  },
+  {
+   "start": 6200,
+   "ko": "소리를 내면 안 되는 공포 게임에서 폐가에 들어가자마자 예준이 놀라 돼지 소리를 내는 바람에 게임이 끝나 버린다",
+   "ja": {
+    "summary": "声を出してはいけないホラーゲームで、廃屋に入った途端イェジュンが驚いて豚のような声を出し、ゲームが終わってしまう",
+    "keywords": [
+     "ホラーゲーム",
+     "豚の声"
+    ],
+    "queries": [
+     "イェジュン ホラーゲーム",
+     "イェジュン 豚の声"
+    ]
+   },
+   "en": {
+    "summary": "No noise allowed in this horror game, but the moment they enter the abandoned house Yejun lets out a pig-like squeal. Game over",
+    "keywords": [
+     "horror game",
+     "pig squeal"
+    ],
+    "queries": [
+     "Yejun horror game",
+     "Yejun pig squeal"
+    ]
+   },
+   "tw": {
+    "summary": "在不能出聲的恐怖遊戲裡，一進廢屋藝俊就嚇到發出豬叫聲，遊戲直接結束",
+    "keywords": [
+     "恐怖遊戲",
+     "豬叫"
+    ],
+    "queries": [
+     "藝俊 恐怖遊戲",
+     "藝俊 豬叫"
     ]
    }
   },
@@ -1528,39 +2023,38 @@
   },
   {
    "start": 7164,
-   "ko": "예준·밤비·하민이 무서운 장면에 시야를 가리려 한다",
+   "ko": "공포 게임 속 숲을 걷는 예준이 무서움을 잊으려고 달여 먹으면 몸에 좋은 나무, 오동나무라며 다큐멘터리처럼 나무를 해설한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、怖い場面で視界を隠そうとする",
+    "summary": "ホラーゲームの森を歩くイェジュンが、怖さを紛らわそうと、煎じて飲むと体にいい木、桐の木だとドキュメンタリーのように解説する",
     "keywords": [
-     "DON’T SCREAM",
      "ホラーゲーム",
-     "目を隠す"
+     "木の解説"
     ],
     "queries": [
-     "イェジュン DON’T SCREAM ホラーゲーム",
-     "イェジュン DON’T SCREAM 目を隠す"
+     "イェジュン ホラーゲーム",
+     "イェジュン 木の解説"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin try to cover their view during a scary scene",
+    "summary": "To keep his fear at bay in the horror game’s forest, Yejun narrates like a nature documentary. This one’s healthy when brewed, and that’s a paulownia",
     "keywords": [
-     "cover their view",
-     "covering eyes"
+     "horror game",
+     "tree narration"
     ],
     "queries": [
-     "Yejun cover their view DON’T SCREAM",
-     "Yejun cover their view horror game"
+     "Yejun horror game",
+     "Yejun tree narration"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟遇到恐怖畫面想遮住視線",
+    "summary": "走在恐怖遊戲森林裡的藝俊為了壯膽，像紀錄片旁白一樣解說「這棵煎來喝對身體好」「這是梧桐樹」",
     "keywords": [
-     "遮住視線",
-     "遮住眼睛"
+     "恐怖遊戲",
+     "解說樹木"
     ],
     "queries": [
-     "藝俊 遮住視線 DON’T SCREAM",
-     "藝俊 遮住視線 恐怖遊戲"
+     "藝俊 恐怖遊戲",
+     "藝俊 解說樹木"
     ]
    }
   },
@@ -1639,39 +2133,39 @@
    }
   },
   {
-   "start": 7694,
-   "ko": "예준·밤비·하민이 집에서도 플레이한 인증 영상을 보내 달라는 요청을 전한다",
+   "start": 7677,
+   "ko": "비명을 질러 번번이 실패하고도 가벼웠다며 더 센 공포 게임을 가져오라는 예준과 밤비에게 집에서 혼자 해 보고 인증해 달라는 요청이 나온다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、家でもプレイした証拠の動画を送ってほしいというリクエストを読む",
+    "summary": "叫んで何度も失敗したのに余裕だったともっと怖いゲームを要求するイェジュンとバンビに、家で1人でやって証拠を送ってほしいという話が出る",
     "keywords": [
-     "自宅プレイ",
-     "証拠動画"
+     "ホラーゲーム",
+     "強がり"
     ],
     "queries": [
-     "イェジュン DON’T SCREAM ホラーゲーム",
-     "イェジュン DON’T SCREAM 自宅プレイ"
+     "イェジュン ホラーゲーム",
+     "イェジュン 強がり"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin relay a request to send video proof of playing at home too",
+    "summary": "They screamed and failed every time, yet Yejun and Bamby call it easy and demand something scarier. Then play it alone at home and send proof!",
     "keywords": [
-     "video proof",
-     "home gameplay"
+     "horror game",
+     "bravado"
     ],
     "queries": [
-     "Yejun video proof DON’T SCREAM",
-     "Yejun video proof horror game"
+     "Yejun horror game",
+     "Yejun bravado"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟轉達希望在家玩也能傳認證影片的請求",
+    "summary": "明明每次都尖叫失敗，藝俊和斑比還說很輕鬆、要更恐怖的，結果被要求回家自己玩並拍影片證明",
     "keywords": [
-     "認證影片",
-     "在家遊玩"
+     "恐怖遊戲",
+     "逞強"
     ],
     "queries": [
-     "藝俊 認證影片 DON’T SCREAM",
-     "藝俊 認證影片 恐怖遊戲"
+     "藝俊 恐怖遊戲",
+     "藝俊 逞強"
     ]
    }
   },

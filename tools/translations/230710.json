@@ -41,120 +41,120 @@
   },
   {
    "start": 246,
-   "ko": "하민이 매번 검은색이 잘 어울린다는 칭찬을 듣는다",
+   "ko": "검은 옷이 잘 어울린다는 칭찬을 받은 하민이 노아에게는 하나도 안 어울린다고 하자 노아가 옷을 벗을까요라며 팬들에게 이른다",
    "ja": {
-    "summary": "ハミン、いつも黒が似合うと褒められる",
+    "summary": "黒い服が似合うと褒められたハミンが、ノアには全然似合わないと言い、ノアが脱ぎましょうかとファンに言いつける",
     "keywords": [
-     "黒",
-     "似合う"
+     "黒い衣装",
+     "告げ口"
     ],
     "queries": [
-     "ハミン 黒 似合う",
-     "ハミン 黒"
+     "ハミン 黒い衣装",
+     "ハミン 告げ口"
     ]
    },
    "en": {
-    "summary": "Hamin is always praised for looking good in black outfits",
+    "summary": "Praised for how well black suits him, Hamin says it doesn’t suit Noah at all, and Noah tattles to the fans, offering to take it off",
     "keywords": [
-     "black",
-     "outfits"
+     "black outfit",
+     "tattling"
     ],
     "queries": [
-     "Hamin black outfits",
-     "Hamin black"
+     "Hamin black outfit",
+     "Hamin tattling"
     ]
    },
    "tw": {
-    "summary": "河玟每次都被誇穿黑色很適合",
+    "summary": "被誇黑色很適合的河玟說諾亞穿起來一點都不適合，諾亞向粉絲告狀說要不要脫掉",
     "keywords": [
-     "黑色",
-     "很適合"
+     "黑色衣服",
+     "告狀"
     ],
     "queries": [
-     "河玟 黑色 很適合",
-     "河玟 黑色"
+     "河玟 黑色衣服",
+     "河玟 告狀"
     ]
    }
   },
   {
-   "start": 441,
-   "ko": "노아·은호·하민이 회의 끝에 초커를 만들게 됐다고 한다",
+   "start": 425,
+   "ko": "답답해서 초커를 뜯어 버렸다는 노아에게 하민이 직원들이 회의 끝에 만든 거라고 하자 노아가 사실은 고이 접어 서랍에 넣어 뒀다고 한다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、会議を経てチョーカーを作ることになったと話す",
+    "summary": "窮屈でチョーカーを引きちぎったと言うノアに、ハミンがスタッフが会議を重ねて作ったのにと言うと、実は大事にたたんで引き出しにしまったと言い直す",
     "keywords": [
      "チョーカー",
-     "作る"
+     "言い訳"
     ],
     "queries": [
-     "ノア チョーカー 作る",
-     "ノア チョーカー"
+     "ノア チョーカー",
+     "ノア 言い訳"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin say a meeting led to making a choker",
+    "summary": "Noah boasts he ripped off his choker, until Hamin notes how hard the staff worked on it. Then it’s “neatly folded in my drawer”",
     "keywords": [
-     "making",
-     "choker"
+     "choker",
+     "backpedaling"
     ],
     "queries": [
-     "Noah making choker",
-     "Noah making"
+     "Noah choker",
+     "Noah backpedaling"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟說經過會議決定製作頸鍊",
+    "summary": "諾亞說嫌悶把頸鍊扯掉了，河玟說那是工作人員開會做出來的，他立刻改口說其實好好收在抽屜裡",
     "keywords": [
      "頸鍊",
-     "飾品"
+     "改口"
     ],
     "queries": [
-     "諾亞 頸鍊 飾品",
-     "諾亞 頸鍊"
+     "諾亞 頸鍊",
+     "諾亞 改口"
     ]
    }
   },
   {
-   "start": 512,
-   "ko": "노아·은호·하민이 새벽 6시에 출근한 일정을 공개한다",
+   "start": 520,
+   "ko": "라디오 날 6시에 오라는 말을 새벽 6시로 알고 6시 반에 혼자 방송국에 간 노아가 은호에게 하소연하다 앞에 오후가 적혀 있었다는 걸 알게 된다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、朝6時に出勤した日程を明かす",
+    "summary": "ラジオの日、6時集合を朝6時と思い込み6時半に1人で放送局へ行ったノアが、ウノに愚痴るうちに「午後」と書いてあったと気づく",
     "keywords": [
-     "6時",
-     "出勤"
+     "朝6時",
+     "勘違い"
     ],
     "queries": [
-     "ノア 6時 出勤",
-     "ノア 6時"
+     "ノア 朝6時",
+     "ノア 勘違い"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin reveal they went to work at 6 a.m.",
+    "summary": "Told to come at six for the radio show, Noah turned up alone at 6:30 a.m., and was venting to Eunho when he noticed it said p.m.",
     "keywords": [
-     "work",
-     "6 a.m."
+     "6 a.m.",
+     "mix-up"
     ],
     "queries": [
-     "Noah work 6 a.m.",
-     "Noah work"
+     "Noah 6 a.m.",
+     "Noah mix-up"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟公開早上六點上班的行程",
+    "summary": "廣播那天諾亞把六點集合當成早上六點，六點半獨自到電台，向銀虎訴苦時才發現上面寫著「下午」",
     "keywords": [
      "早上六點",
-     "上班"
+     "搞錯"
     ],
     "queries": [
-     "諾亞 早上六點 上班",
-     "諾亞 早上六點"
+     "諾亞 早上六點",
+     "諾亞 搞錯"
     ]
    }
   },
   {
    "start": 706,
-   "ko": "노아·은호·하민이 유튜브 실버 버튼을 받을 때를 언급한다",
+   "ko": "노아가 팔로워 10만 명 돌파 소식을 전하며 이제 유튜브 실버 버튼을 받는다고 하자 은호가 실버호 버튼이라며 기뻐한다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、YouTubeの銀の盾を受け取る時期について話す",
+    "summary": "ノアがフォロワー10万人突破を報告し、YouTubeの銀の盾がもらえると言うと、ウノが「シルバーホ」の盾だと喜ぶ",
     "keywords": [
      "銀の盾",
      "時期"
@@ -165,7 +165,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin mention when they will receive their YouTube Silver Play Button",
+    "summary": "Noah announces they’ve passed 100,000 followers and will get a YouTube Silver Button, and Eunho delightedly claims it as the Silverho Button",
     "keywords": [
      "YouTube Silver Play Button",
      "award"
@@ -176,7 +176,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟提到何時領取YouTube白銀創作者獎",
+    "summary": "諾亞宣布追蹤突破十萬，可以拿到YouTube銀色獎牌，銀虎開心說是「Silverho獎牌」",
     "keywords": [
      "YouTube",
      "白銀創作者獎"
@@ -188,154 +188,150 @@
    }
   },
   {
-   "start": 814,
-   "ko": "노아·은호·하민이 형의 음색에 귀가 녹아 없어졌다는 말을 읽는다",
+   "start": 786,
+   "ko": "노아가 걔 아니야 커버 끝에 사랑한단 말이야를 아주 작게 녹음해 넣었다고 밝히자 은호는 그 전에 귀가 녹아서 못 들었다고 한다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、兄の歌声で耳が溶けたというコメントを読む",
+    "summary": "ノアがカバー曲の最後に「愛してるんだってば」を小さく録音して入れたと明かすと、ウノはその前に耳が溶けて聞けなかったと言う",
     "keywords": [
-     "歌声",
-     "耳が溶けた"
+     "カバー",
+     "隠し歌詞"
     ],
     "queries": [
-     "ノア 歌声 耳が溶けた",
-     "ノア 歌声"
+     "ノア カバー",
+     "ノア 隠し歌詞"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin read that an older member’s vocal tone made someone’s ears melt",
+    "summary": "Noah reveals he hid a faint “I love you, I mean it” in his new cover, and Eunho says his ears had already melted by then",
     "keywords": [
-     "vocal tone",
-     "ears melt"
+     "cover song",
+     "hidden line"
     ],
     "queries": [
-     "Noah vocal tone ears melt",
-     "Noah vocal tone"
+     "Noah cover song",
+     "Noah hidden line"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟唸出哥哥的音色讓人耳朵融化的留言",
+    "summary": "諾亞透露在翻唱最後偷偷小聲錄了「我說我愛你」，銀虎說在那之前耳朵已經融化所以沒聽到",
     "keywords": [
-     "音色",
-     "耳朵融化"
+     "翻唱",
+     "隱藏歌詞"
     ],
     "queries": [
-     "諾亞 音色 耳朵融化",
-     "諾亞 音色"
+     "諾亞 翻唱",
+     "諾亞 隱藏歌詞"
     ]
    }
   },
   {
    "start": 1026,
-   "ko": "노아·은호·하민이 왜 뒤쪽을 저렇게 봤는지 궁금해한다",
+   "ko": "밤비가 올린 누난 너무 예뻐 커버 영상을 셋이 처음 보며 리액션하다 노아가 오리처럼 뒤뚱거린다고 한다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、なぜあんなふうに後ろを見たのか不思議がる",
+    "summary": "バンビが公開した「Replay」のカバー映像を3人で初めて見てリアクションし、ノアがアヒルのようによちよちしていると言う",
     "keywords": [
-     "後ろ",
-     "見た"
+     "バンビのカバー",
+     "アヒル"
     ],
     "queries": [
-     "ノア 後ろ 見た",
-     "ノア 後ろ"
+     "ノア バンビのカバー",
+     "ノア アヒル"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin wonder why someone looked behind like that",
+    "summary": "The three react to Bamby’s “Replay” dance cover for the first time, and Noah says he’s waddling like a duck",
     "keywords": [
-     "looked",
-     "behind"
+     "Bamby’s cover",
+     "duck"
     ],
     "queries": [
-     "Noah looked behind",
-     "Noah looked"
+     "Noah Bamby’s cover",
+     "Noah duck"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟好奇為什麼那樣往後看",
+    "summary": "三人第一次看斑比上傳的〈Replay〉翻跳影片，諾亞說他搖搖擺擺像鴨子",
     "keywords": [
-     "往後看",
-     "回頭"
+     "斑比翻跳",
+     "鴨子"
     ],
     "queries": [
-     "諾亞 往後看 回頭",
-     "諾亞 往後看"
+     "諾亞 斑比翻跳",
+     "諾亞 鴨子"
     ]
    }
   },
   {
-   "start": 1144,
-   "ko": "노아·은호·하민이 용돈을 주고 싶어지는 무대였다고 평한다",
+   "start": 1124,
+   "ko": "은호가 밤비의 커버를 명절에 재롱 보고 용돈 주고 싶은 무대라고 하자 노아는 오리 같다며 밤덕이라는 별명을 붙인다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、お小遣いをあげたくなるステージだったと評する",
+    "summary": "ウノがバンビのカバーを、親戚の集まりで芸を見てお小遣いをあげたくなる舞台だと言い、ノアはアヒルみたいだと「バムドック」と名付ける",
     "keywords": [
      "お小遣い",
-     "お小遣いをあげたい",
-     "舞台の感想"
+     "バムドック"
     ],
     "queries": [
-     "ノア お小遣い 配信冒頭",
-     "ノア お小遣いをあげたい 配信冒頭"
+     "ウノ お小遣い",
+     "ウノ バムドック"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin call it a performance that makes them want to give pocket money",
+    "summary": "Eunho says Bamby’s cover made him want to hand out holiday pocket money, and Noah, still seeing a duck, dubs him “Bam-duck”",
     "keywords": [
      "pocket money",
-     "reward with allowance",
-     "stage impression"
+     "Bam-duck"
     ],
     "queries": [
-     "Noah pocket money reward with allowance",
-     "Noah pocket money"
+     "Eunho pocket money",
+     "Eunho Bam-duck"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟評價表演讓人想給零用錢",
+    "summary": "銀虎說斑比的翻跳像過節看小孩表演想給零用錢，諾亞則說像鴨子，取名「Bam鴨」",
     "keywords": [
      "零用錢",
-     "舞台獎賞",
-     "想給零用錢",
-     "表演感想"
+     "Bam鴨"
     ],
     "queries": [
-     "諾亞 零用錢 舞台獎賞",
-     "諾亞 零用錢"
+     "銀虎 零用錢",
+     "銀虎 Bam鴨"
     ]
    }
   },
   {
    "start": 1286,
-   "ko": "은호가 춤 서열 5위로서도 한마디 해야 하냐고 묻는다",
+   "ko": "춤 서열 5위 은호가 밤비 춤의 스톱 동작이 좋았다고 평가하고 자기도 어반이 제일 자신 있는 장르라고 하자 하민이 멘트를 스톱해 달라고 한다",
    "ja": {
-    "summary": "ウノ、ダンス序列5位として発言すべきか尋ねる",
+    "summary": "ダンス序列5位のウノがバンビのストップの動きを評価し、自分もアーバンが一番得意だと言うと、ハミンがコメントもストップしてと言う",
     "keywords": [
      "ダンス序列",
-     "5位"
+     "ストップ"
     ],
     "queries": [
-     "ウノ ダンス序列 5位",
-     "ウノ ダンス序列"
+     "ウノ ダンス序列",
+     "ウノ ストップ"
     ]
    },
    "en": {
-    "summary": "Eunho asks if he should speak as fifth place in the dance ranking",
+    "summary": "Fifth-ranked dancer Eunho critiques Bamby’s “stops” and claims urban as his best genre, and Hamin asks him to put a stop to the commentary",
     "keywords": [
-     "fifth place",
-     "dance ranking"
+     "dance ranking",
+     "stop"
     ],
     "queries": [
-     "Eunho fifth place dance ranking",
-     "Eunho fifth place"
+     "Eunho dance ranking",
+     "Eunho stop"
     ]
    },
    "tw": {
-    "summary": "銀虎問身為舞蹈排名第五名是否也要說兩句",
+    "summary": "舞蹈排名第五的銀虎點評斑比的停頓動作，自稱最拿手urban，河玟叫他話也停一下",
     "keywords": [
      "舞蹈排名",
-     "第五名"
+     "停頓"
     ],
     "queries": [
-     "銀虎 舞蹈排名 第五名",
-     "銀虎 舞蹈排名"
+     "銀虎 舞蹈排名",
+     "銀虎 停頓"
     ]
    }
   },
@@ -378,113 +374,150 @@
    }
   },
   {
-   "start": 1619,
-   "ko": "하민이 뒷발을 찍으면서 박수를 치는 첫 동작을 가르친다",
+   "start": 1366,
+   "ko": "새 안무를 5분이면 외운다고 자랑하던 은호가 뉴진스의 Super Shy를 한 번 보고 눈으로 다 땄다고 하더니 춤이 아니라 뮤직비디오를 봤다고 한다",
    "ja": {
-    "summary": "ハミン、後ろ足を踏み手拍子する最初の動きを教える",
+    "summary": "振付は5分で覚えると自慢するウノが、NewJeansの「Super Shy」を一度見て目で覚えたと言うが、ダンスではなくMVを見ていたと白状する",
     "keywords": [
-     "後ろ足",
-     "手拍子"
+     "「Super Shy」",
+     "ダンス教室"
     ],
     "queries": [
-     "ハミン 後ろ足 手拍子",
-     "ハミン 後ろ足"
+     "ウノ 「Super Shy」",
+     "ウノ ダンス教室"
     ]
    },
    "en": {
-    "summary": "Hamin teaches the first move with a back-foot tap and clap",
+    "summary": "Eunho claims to have learned NewJeans’ “Super Shy” with his eyes in one viewing, then admits he was watching the music video, not the dance",
     "keywords": [
-     "back-foot tap",
-     "clap"
+     "Super Shy",
+     "dance class"
     ],
     "queries": [
-     "Hamin back-foot tap clap",
-     "Hamin back-foot tap"
+     "Eunho Super Shy",
+     "Eunho dance class"
     ]
    },
    "tw": {
-    "summary": "河玟教第一個動作，後腳點地同時拍手",
+    "summary": "自誇五分鐘就能背舞的銀虎說看一次〈Super Shy〉就用眼睛學會了，結果承認看的是MV不是舞蹈",
     "keywords": [
-     "後腳點地",
-     "拍手"
+     "〈Super Shy〉",
+     "舞蹈教室"
     ],
     "queries": [
-     "河玟 後腳點地 拍手",
-     "河玟 後腳點地"
+     "銀虎 〈Super Shy〉",
+     "銀虎 舞蹈教室"
+    ]
+   }
+  },
+  {
+   "start": 1619,
+   "ko": "댄스 선생님 하민이 Super Shy 첫 동작을 가르치는데 노아와 은호가 박수 치는 부분부터 헤맨다",
+   "ja": {
+    "summary": "ダンス講師ハミンが「Super Shy」の最初の動きを教えるが、ノアとウノは拍手の部分からつまずく",
+    "keywords": [
+     "「Super Shy」",
+     "ダンス教室"
+    ],
+    "queries": [
+     "ハミン 「Super Shy」",
+     "ハミン ダンス教室"
+    ]
+   },
+   "en": {
+    "summary": "Dance teacher Hamin starts them on “Super Shy,” and Noah and Eunho are lost by the clapping part",
+    "keywords": [
+     "Super Shy",
+     "dance class"
+    ],
+    "queries": [
+     "Hamin Super Shy",
+     "Hamin dance class"
+    ]
+   },
+   "tw": {
+    "summary": "舞蹈老師河玟教〈Super Shy〉第一個動作，諾亞和銀虎從拍手的地方就卡住了",
+    "keywords": [
+     "〈Super Shy〉",
+     "舞蹈教室"
+    ],
+    "queries": [
+     "河玟 〈Super Shy〉",
+     "河玟 舞蹈教室"
     ]
    }
   },
   {
    "start": 1811,
-   "ko": "하민이 옆면을 만진 뒤 동작을 한 번 더 반복하도록 알려 준다",
+   "ko": "어깨 만지는 안무를 외우지 못하던 노아가 후면 만지고 측면 만진다며 어깨 운동 용어로 이해하고 바로 따라 한다",
    "ja": {
-    "summary": "ハミン、側面に触れた後もう一度繰り返すよう教える",
+    "summary": "肩を触る振付が覚えられないノアが、「後ろを触って横を触る」と肩トレの用語で理解してすぐまねる",
     "keywords": [
-     "側面",
-     "もう一度繰り返す"
+     "肩トレ",
+     "ダンス教室"
     ],
     "queries": [
-     "ハミン 側面 もう一度繰り返す",
-     "ハミン 側面"
+     "ノア 肩トレ",
+     "ノア ダンス教室"
     ]
    },
    "en": {
-    "summary": "Hamin instructs touching the side and repeating the move",
+    "summary": "Noah can’t remember the shoulder-touch choreography until he translates it into gym terms, rear delt then side delt, and nails it",
     "keywords": [
-     "side",
-     "repeating the move"
+     "shoulder workout",
+     "dance class"
     ],
     "queries": [
-     "Hamin side repeating the move",
-     "Hamin side"
+     "Noah shoulder workout",
+     "Noah dance class"
     ]
    },
    "tw": {
-    "summary": "河玟教碰側面後再重複一次動作",
+    "summary": "記不住摸肩膀舞步的諾亞，用健身術語「摸後束、再摸側束」理解後馬上學會",
     "keywords": [
-     "側面",
-     "再重複一次"
+     "肩膀訓練",
+     "舞蹈教室"
     ],
     "queries": [
-     "河玟 側面 再重複一次",
-     "河玟 側面"
+     "諾亞 肩膀訓練",
+     "諾亞 舞蹈教室"
     ]
    }
   },
   {
    "start": 1995,
-   "ko": "은호가 안무가 머릿속에 정리됐는지 확인받는다",
+   "ko": "진작에 정리됐다던 은호가 자꾸 틀리자 방송을 보던 밤비가 똑바로 하라고 댓글을 남긴다",
    "ja": {
-    "summary": "ウノ、振付が頭の中で整理できたか確認される",
+    "summary": "とっくに覚えたと言うウノが何度も間違え、配信を見ていたバンビがちゃんとやれとコメントする",
     "keywords": [
-     "頭の中で整理",
-     "確認される"
+     "バンビのコメント",
+     "ダンス教室"
     ],
     "queries": [
-     "ウノ 頭の中で整理 確認される",
-     "ウノ 頭の中で整理"
+     "ウノ バンビのコメント",
+     "ウノ ダンス教室"
     ]
    },
    "en": {
-    "summary": "Eunho is asked if he has organized the choreography in his mind",
+    "summary": "Eunho swears he’s had the moves down all along but keeps messing up, and Bamby, watching, comments “Do it right”",
     "keywords": [
-     "organized",
-     "choreography"
+     "Bamby’s comment",
+     "dance class"
     ],
     "queries": [
-     "Eunho organized choreography",
-     "Eunho organized"
+     "Eunho Bamby’s comment",
+     "Eunho dance class"
     ]
    },
    "tw": {
-    "summary": "銀虎被問腦中整理好編舞了沒",
+    "summary": "銀虎說早就記好了卻一直跳錯，看直播的斑比留言叫他認真點",
     "keywords": [
-     "腦中整理",
-     "編舞"
+     "斑比留言",
+     "舞蹈教室"
     ],
     "queries": [
-     "銀虎 腦中整理 編舞",
-     "銀虎 腦中整理"
+     "銀虎 斑比留言",
+     "銀虎 舞蹈教室"
     ]
    }
   },
@@ -527,38 +560,38 @@
   },
   {
    "start": 2245,
-   "ko": "은호가 혼자 배운 춤을 보여 주며 남예준이 형 보고 있냐고 도발하고 하민은 4위 배틀을 다시 해야겠다고 한다",
+   "ko": "은호가 남예준이 형 보고 있나라며 혼자 춤을 뽐내지만 물놀이하다 빠져서 살려 달라는 것 같다는 평을 듣는다",
    "ja": {
-    "summary": "ウノ、一人で覚えたダンスを披露してイェジュンを挑発、ハミンが4位対決の再戦を提案",
+    "summary": "ウノがナム・イェジュン兄さん見てますかと1人で踊りを披露するが、水遊びで溺れて助けを求めているようだと言われる",
     "keywords": [
-     "4位対決",
-     "再戦"
+     "ダンス序列",
+     "溺れる"
     ],
     "queries": [
-     "ウノ 4位対決 再戦",
-     "ウノ 4位対決"
+     "ウノ ダンス序列",
+     "ウノ 溺れる"
     ]
    },
    "en": {
-    "summary": "Eunho shows his solo-learned dance and challenges Yejun; Hamin suggests a fourth-place battle rematch",
+    "summary": "“Are you watching, Nam Yejun?” Eunho shows off his solo, only to be told he looks like someone drowning and calling for help",
     "keywords": [
-     "fourth-place battle",
-     "rematch"
+     "dance ranking",
+     "drowning"
     ],
     "queries": [
-     "Eunho fourth-place battle rematch",
-     "Eunho fourth-place battle"
+     "Eunho dance ranking",
+     "Eunho drowning"
     ]
    },
    "tw": {
-    "summary": "銀虎展示獨自學的舞蹈並挑釁藝俊，河玟提議第四名對決重賽",
+    "summary": "銀虎喊著「南藝俊哥有在看嗎」獨自秀舞，卻被說像戲水溺水在求救",
     "keywords": [
-     "第四名對決",
-     "重賽"
+     "舞蹈排名",
+     "溺水"
     ],
     "queries": [
-     "銀虎 第四名對決 重賽",
-     "銀虎 第四名對決"
+     "銀虎 舞蹈排名",
+     "銀虎 溺水"
     ]
    }
   },
@@ -601,76 +634,75 @@
   },
   {
    "start": 2547,
-   "ko": "노아·은호·하민이 기다릴게 안무를 틀리면 피자를 사기로 한다",
+   "ko": "기다릴게를 틀리면 피자를 사기로 하고 추는데 은호가 화면에서 사라졌다 돌아와 카엘룸에 다녀왔다고 둘러댄다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、「待ってるね」の振付を間違えたらピザをおごることに",
+    "summary": "「待つよ」を間違えたらピザをおごる約束で踊るが、ウノが画面から消え、戻ってくるとCaelumに行っていたとごまかす",
     "keywords": [
-     "待ってるね",
-     "ピザ",
-     "Wait for you"
+     "「Wait for you」",
+     "消える"
     ],
     "queries": [
-     "ノア 待ってるね ピザ",
-     "ノア 待ってるね"
+     "ウノ 「Wait for you」",
+     "ウノ 消える"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin agree to buy pizza for mistakes in the “Wait for you” choreography",
+    "summary": "Whoever messes up “Wait for you” buys pizza, but Eunho vanishes mid-dance and returns claiming he popped over to Caelum",
     "keywords": [
-     "pizza",
-     "Wait for you"
+     "Wait for you",
+     "vanishing"
     ],
     "queries": [
-     "Noah pizza Wait for you",
-     "Noah pizza"
+     "Eunho Wait for you",
+     "Eunho vanishing"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟約定跳錯《等你》編舞就請吃披薩",
+    "summary": "約定跳錯〈Wait for you〉的人請披薩，銀虎跳到一半從畫面消失，回來說去了趟Caelum",
     "keywords": [
-     "等你",
-     "披薩"
+     "〈Wait for you〉",
+     "消失"
     ],
     "queries": [
-     "諾亞 等你 披薩",
-     "諾亞 等你"
+     "銀虎 〈Wait for you〉",
+     "銀虎 消失"
     ]
    }
   },
   {
    "start": 2789,
-   "ko": "노아·은호·하민이 중간에 갑자기 들어온 동선을 놓고 실랑이한다",
+   "ko": "춤을 틀린 노아가 은호가 중간에 들어와 자기 옷자락을 잡아당겨 벗겨지는 줄 알았다며 그것만 아니었으면 안 틀렸다고 한다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、途中で突然入った動線を巡ってもめる",
+    "summary": "振付を間違えたノアが、ウノが途中で入ってきて服の裾を引っ張ったので脱げるかと思った、それがなければ間違えなかったと言う",
     "keywords": [
-     "動線",
-     "もめる"
+     "「Wait for you」",
+     "言い訳"
     ],
     "queries": [
-     "ノア 動線 もめる",
-     "ノア 動線"
+     "ノア 「Wait for you」",
+     "ノア 言い訳"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin argue over the formation change that suddenly appeared midway",
+    "summary": "Noah blames his mistake on Eunho, who barged in and grabbed the hem of his outfit. He thought it was coming off",
     "keywords": [
-     "formation change",
-     "midway"
+     "Wait for you",
+     "excuse"
     ],
     "queries": [
-     "Noah formation change midway",
-     "Noah formation change"
+     "Noah Wait for you",
+     "Noah excuse"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟為中途突然加入的走位爭論",
+    "summary": "跳錯的諾亞辯稱是銀虎中途闖進來扯他衣襬，以為要被扯掉了，不然才不會跳錯",
     "keywords": [
-     "走位",
-     "爭論"
+     "〈Wait for you〉",
+     "藉口"
     ],
     "queries": [
-     "諾亞 走位 爭論",
-     "諾亞 走位"
+     "諾亞 〈Wait for you〉",
+     "諾亞 藉口"
     ]
    }
   },
@@ -714,38 +746,38 @@
   },
   {
    "start": 2957,
-   "ko": "노아가 아스테룸 헬스장 관장으로서 운동에 함께하라는 요청을 받는다",
+   "ko": "타바타는 안 한다며 PT 쌤처럼 옆에서 구령만 붙이겠다는 노아를 은호가 관장님도 유산소를 해야 한다며 끌어들인다",
    "ja": {
-    "summary": "ノア、アステルムのジム館長として運動参加を求められる",
+    "summary": "タバタはやらない、PTの先生のように横で掛け声だけかけると言うノアを、ウノが館長も有酸素が必要だと引き込む",
     "keywords": [
-     "アステルム",
-     "ジム館長"
+     "タバタ",
+     "館長"
     ],
     "queries": [
-     "ノア アステルム ジム館長",
-     "ノア アステルム"
+     "ノア タバタ",
+     "ノア 館長"
     ]
    },
    "en": {
-    "summary": "Noah is asked to join the workout as Asterum’s gym director",
+    "summary": "Noah doesn’t do Tabata and would rather call counts from the side, but Eunho drags him in, saying even the gym boss needs cardio",
     "keywords": [
-     "Asterum",
-     "gym director"
+     "Tabata",
+     "gym boss"
     ],
     "queries": [
-     "Noah Asterum gym director",
-     "Noah Asterum"
+     "Noah Tabata",
+     "Noah gym boss"
     ]
    },
    "tw": {
-    "summary": "諾亞以Asterum健身房館長身分被要求一起運動",
+    "summary": "諾亞說不做Tabata，只想像教練在旁喊口令，銀虎說館長也要做有氧，硬把他拉進來",
     "keywords": [
-     "Asterum",
-     "健身房館長"
+     "Tabata",
+     "館長"
     ],
     "queries": [
-     "諾亞 Asterum 健身房館長",
-     "諾亞 Asterum"
+     "諾亞 Tabata",
+     "諾亞 館長"
     ]
    }
   },
@@ -788,39 +820,76 @@
    }
   },
   {
-   "start": 3211,
-   "ko": "은호가 50칼로리를 쓸 동작에 10칼로리만 썼다고 비교한다",
+   "start": 3195,
+   "ko": "점핑 스쿼트를 병아리처럼 살살 뛴 노아가 50칼로리 쓸 걸 10칼로리만 썼다며 나중을 위해 아꼈다고 한다",
    "ja": {
-    "summary": "ウノ、50カロリー分の動きで10カロリーしか使わなかったと比較",
+    "summary": "ジャンピングスクワットをひよこのように軽く跳んだノアが、50キロカロリー使うところを10しか使わず取っておいたと言う",
     "keywords": [
-     "50カロリー",
-     "10カロリー"
+     "タバタ",
+     "ひよこ"
     ],
     "queries": [
-     "ウノ 50カロリー 10カロリー",
-     "ウノ 50カロリー"
+     "ノア タバタ",
+     "ノア ひよこ"
     ]
    },
    "en": {
-    "summary": "Eunho compares using 10 calories for a 50-calorie movement",
+    "summary": "Noah does his jumping squats like a little chick, proudly burning 10 calories instead of 50 to save some for later",
     "keywords": [
-     "10 calories",
-     "50-calorie"
+     "Tabata",
+     "chick"
     ],
     "queries": [
-     "Eunho 10 calories 50-calorie",
-     "Eunho 10 calories"
+     "Noah Tabata",
+     "Noah chick"
     ]
    },
    "tw": {
-    "summary": "銀虎比較應耗50大卡的動作只消耗10大卡",
+    "summary": "諾亞像小雞一樣輕輕做跳躍深蹲，說原本要消耗50大卡只用了10大卡，是刻意保留的",
     "keywords": [
-     "50 大卡",
-     "10 大卡"
+     "Tabata",
+     "小雞"
     ],
     "queries": [
-     "銀虎 50 大卡 10 大卡",
-     "銀虎 50 大卡"
+     "諾亞 Tabata",
+     "諾亞 小雞"
+    ]
+   }
+  },
+  {
+   "start": 3241,
+   "ko": "운동하다 갑자기 사라진 은호 쌤이 몰래 쉰 거 아니냐는 의심에 다른 회원 전화를 받고 왔다고 둘러댄다",
+   "ja": {
+    "summary": "運動中に急に消えたウノ先生が、こっそり休んでいたのではと疑われ、ほかの会員の電話を受けていたとごまかす",
+    "keywords": [
+     "タバタ",
+     "会員の電話"
+    ],
+    "queries": [
+     "ウノ タバタ",
+     "ウノ 会員の電話"
+    ]
+   },
+   "en": {
+    "summary": "Coach Eunho disappears mid-workout, is accused of sneaking a rest, and insists he was taking a call from another client",
+    "keywords": [
+     "Tabata",
+     "client call"
+    ],
+    "queries": [
+     "Eunho Tabata",
+     "Eunho client call"
+    ]
+   },
+   "tw": {
+    "summary": "運動到一半突然消失的銀虎老師被懷疑偷休息，辯稱去接其他會員的電話",
+    "keywords": [
+     "Tabata",
+     "會員電話"
+    ],
+    "queries": [
+     "銀虎 Tabata",
+     "銀虎 會員電話"
     ]
    }
   },
@@ -863,46 +932,46 @@
   },
   {
    "start": 3471,
-   "ko": "노아·은호·하민이 전속력으로 달린다고 생각하라고 알려 준다",
+   "ko": "은호가 전속력으로 뛰는 자기만의 운동을 소개하며 원래 죽을 때까지 한다고 하자 노아가 그러면 방송이 안 끝난다고 말린다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、全速力で走るつもりでやるよう教える",
+    "summary": "ウノが全力疾走する自分だけの運動を紹介し、本来は死ぬまでやると言うと、ノアがそれでは配信が終わらないと止める",
     "keywords": [
-     "全速力",
-     "走る"
+     "タバタ",
+     "全力疾走"
     ],
     "queries": [
-     "ノア 全速力 走る",
-     "ノア 全速力"
+     "ウノ タバタ",
+     "ウノ 全力疾走"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin instruct imagining running at full speed",
+    "summary": "Eunho presents his own sprint-in-place move, which he does “until death,” and Noah points out the stream would never end",
     "keywords": [
-     "running",
-     "full speed"
+     "Tabata",
+     "sprint"
     ],
     "queries": [
-     "Noah running full speed",
-     "Noah running"
+     "Eunho Tabata",
+     "Eunho sprint"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟指導想像正在全速奔跑",
+    "summary": "銀虎介紹自創的原地衝刺運動，說平常都做到死為止，諾亞勸說那直播就結束不了",
     "keywords": [
-     "全速",
-     "奔跑"
+     "Tabata",
+     "全力衝刺"
     ],
     "queries": [
-     "諾亞 全速 奔跑",
-     "諾亞 全速"
+     "銀虎 Tabata",
+     "銀虎 全力衝刺"
     ]
    }
   },
   {
    "start": 3603,
-   "ko": "노아·은호·하민이 타바타를 하지 말자고 했던 이유를 꺼낸다",
+   "ko": "은호가 맨날 하는 운동을 방송에서까지 하기 싫어 직원들에게 타바타는 하지 말자고 했는데 얄짤없었다고 털어놓는다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、タバタをやめようと言った理由を話す",
+    "summary": "ウノが、毎日している運動を配信でまでしたくなくてスタッフにタバタはやめようと言ったが、容赦なかったと打ち明ける",
     "keywords": [
      "タバタ",
      "やめよう"
@@ -913,7 +982,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin explain why they wanted to avoid Tabata",
+    "summary": "Eunho confesses he begged the staff not to do Tabata on stream, since he works out every day as it is, but they wouldn’t budge",
     "keywords": [
      "avoid",
      "Tabata"
@@ -924,7 +993,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟聊起為何說別做Tabata",
+    "summary": "銀虎坦白說每天都在運動，不想連直播都做，跟工作人員說別做Tabata，卻完全沒得商量",
     "keywords": [
      "Tabata",
      "間歇訓練"
@@ -937,76 +1006,75 @@
   },
   {
    "start": 3772,
-   "ko": "노아·은호·하민이 선생님이 또 회원 상담 전화를 받으러 간다고 놀린다",
+   "ko": "노아가 은호 쌤이 전화를 핑계로 쉬는 거 아니냐고 의심하자 은호는 전화를 받으면서 점핑 스쿼트를 하고 왔다고 한다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、先生がまた会員相談の電話に行くとからかう",
+    "summary": "ノアが、ウノ先生は電話を口実に休んでいるのではと疑うと、ウノは電話しながらジャンピングスクワットをしてきたと言う",
     "keywords": [
-     "会員相談",
-     "電話"
+     "タバタ",
+     "会員の電話"
     ],
     "queries": [
-     "ノア 会員相談 電話",
-     "ノア 会員相談"
+     "ノア タバタ",
+     "ノア 会員の電話"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin tease that the instructor is off to take another member consultation call",
+    "summary": "Noah suspects Coach Eunho is using phone calls to rest, and Eunho swears he did his jumping squats while on the line",
     "keywords": [
-     "member consultation",
-     "Asterum PT",
-     "fitness tutorial"
+     "Tabata",
+     "client call"
     ],
     "queries": [
-     "Noah member consultation Asterum PT",
-     "Noah member consultation fitness tutorial"
+     "Noah Tabata",
+     "Noah client call"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟笑老師又去接會員諮詢電話",
+    "summary": "諾亞懷疑銀虎老師藉接電話偷休息，銀虎說他是邊講電話邊做跳躍深蹲",
     "keywords": [
-     "會員諮詢",
-     "電話"
+     "Tabata",
+     "會員電話"
     ],
     "queries": [
-     "諾亞 會員諮詢 電話",
-     "諾亞 會員諮詢"
+     "諾亞 Tabata",
+     "諾亞 會員電話"
     ]
    }
   },
   {
    "start": 3991,
-   "ko": "노아·은호·하민이 평소에는 보통 3세트씩 한다고 밝힌다",
+   "ko": "원래 3세트는 한다는 은호에게 노아가 살을 빼려면 5세트 하고 무게도 쳐야 한다고 맞받는다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、普段はだいたい3セットずつ運動すると明かす",
+    "summary": "普段は3セットやると言うウノに、ノアが痩せるには5セットやって重量も上げるべきだと返す",
     "keywords": [
-     "3セット",
-     "運動"
+     "タバタ",
+     "5セット"
     ],
     "queries": [
-     "ノア 3セット 運動",
-     "ノア 3セット"
+     "ウノ タバタ",
+     "ウノ 5セット"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin say they normally do three sets of each exercise",
+    "summary": "Eunho says he usually does three sets, and Noah counters that losing weight takes five, plus lifting",
     "keywords": [
-     "three sets",
-     "exercise"
+     "Tabata",
+     "five sets"
     ],
     "queries": [
-     "Noah three sets exercise",
-     "Noah three sets"
+     "Eunho Tabata",
+     "Eunho five sets"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟透露平常通常各做3組訓練",
+    "summary": "銀虎說平常做三組，諾亞回嗆要瘦的話得做五組，還要加重訓",
     "keywords": [
-     "3 組",
-     "訓練"
+     "Tabata",
+     "五組"
     ],
     "queries": [
-     "諾亞 3 組 訓練",
-     "諾亞 3 組"
+     "銀虎 Tabata",
+     "銀虎 五組"
     ]
    }
   },
@@ -1048,6 +1116,43 @@
    }
   },
   {
+   "start": 4093,
+   "ko": "왜 타바타라고 부르냐는 노아의 퀴즈에 하민이 타 보시기 바라서라고 하고 노아는 살이 타서라는 아재 개그를 내놓는다",
+   "ja": {
+    "summary": "なぜタバタと呼ぶのかというノアのクイズに、ダジャレの答えが次々と飛び出す",
+    "keywords": [
+     "タバタ",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ノア タバタ",
+     "ノア ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Why is it called Tabata? Noah’s quiz sets off a round of terrible Korean puns on “burning”",
+    "keywords": [
+     "Tabata",
+     "pun"
+    ],
+    "queries": [
+     "Noah Tabata",
+     "Noah pun"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞出題問為什麼叫Tabata，引出一連串「燃燒」的韓文冷笑話",
+    "keywords": [
+     "Tabata",
+     "冷笑話"
+    ],
+    "queries": [
+     "諾亞 Tabata",
+     "諾亞 冷笑話"
+    ]
+   }
+  },
+  {
    "start": 4117,
    "ko": "노아·은호·하민이 운동을 하고 나니 오히려 노래가 하고 싶다고 한다",
    "ja": {
@@ -1085,39 +1190,76 @@
    }
   },
   {
-   "start": 4226,
-   "ko": "노아·은호·하민이 우유와 바나나에 삶은 계란까지 넣으면 맛이 없다고 경고한다",
+   "start": 4221,
+   "ko": "노아의 닭가슴살 쉐이크를 따라 만든 은호가 꿀을 빼고 계란을 넣었다가 하루 만에 그만뒀다고 하자 노아가 그러니 맛이 없다고 한다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、牛乳とバナナにゆで卵まで入れるとまずいと警告",
+    "summary": "ノアの鶏むね肉シェイクをまねたウノが、蜂蜜を抜いて卵を入れ1日でやめたと言い、ノアがだからまずいのだと言う",
     "keywords": [
-     "ゆで卵",
-     "まずい"
+     "鶏むね肉シェイク",
+     "蜂蜜"
     ],
     "queries": [
-     "ノア ゆで卵 まずい",
-     "ノア ゆで卵"
+     "ウノ 鶏むね肉シェイク",
+     "ウノ 蜂蜜"
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin warn that adding boiled eggs to milk and bananas tastes bad",
+    "summary": "Eunho tried Noah’s chicken shake without honey and with eggs, and quit after a day. No wonder it tasted bad, says Noah",
     "keywords": [
-     "boiled eggs",
-     "tastes bad"
+     "chicken shake",
+     "honey"
     ],
     "queries": [
-     "Noah boiled eggs tastes bad",
-     "Noah boiled eggs"
+     "Eunho chicken shake",
+     "Eunho honey"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟提醒牛奶香蕉若再加水煮蛋會很難喝",
+    "summary": "銀虎模仿諾亞的雞胸肉奶昔，沒放蜂蜜還加了蛋，喝一天就放棄，諾亞說難怪難喝",
     "keywords": [
-     "水煮蛋",
-     "很難喝"
+     "雞胸奶昔",
+     "蜂蜜"
     ],
     "queries": [
-     "諾亞 水煮蛋 很難喝",
-     "諾亞 水煮蛋"
+     "銀虎 雞胸奶昔",
+     "銀虎 蜂蜜"
+    ]
+   }
+  },
+  {
+   "start": 4310,
+   "ko": "은호가 운동할 때 쓰는 폼롤러를 폼필러라고 해서 웃음거리가 된다",
+   "ja": {
+    "summary": "ウノが運動で使うフォームローラーを「フォームフィラー」と言い間違えて笑われる",
+    "keywords": [
+     "フォームローラー",
+     "言い間違い"
+    ],
+    "queries": [
+     "ウノ フォームローラー",
+     "ウノ 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls a foam roller a “foam filler” and gets laughed at",
+    "keywords": [
+     "foam roller",
+     "slip-up"
+    ],
+    "queries": [
+     "Eunho foam roller",
+     "Eunho slip-up"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把按摩滾筒foam roller說成「foam filler」，被大家笑",
+    "keywords": [
+     "滾筒",
+     "口誤"
+    ],
+    "queries": [
+     "銀虎 滾筒",
+     "銀虎 口誤"
     ]
    }
   },
@@ -1160,9 +1302,9 @@
   },
   {
    "start": 4585,
-   "ko": "노아·은호·하민이 생간과 선지를 비슷한 종류의 음식으로 묶는다",
+   "ko": "고등어와 이면수 이야기가 나오는 생선 취향 토크에서 은호가 자기는 생간과 선지 같은 걸 좋아한다고 한다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、生レバーとソンジを似た食品として挙げる",
+    "summary": "サバなど好きな魚の話の中で、ウノが自分は生レバーや血を固めたソンジのようなものが好きだと言う",
     "keywords": [
      "生レバー",
      "ソンジ"
@@ -1173,7 +1315,7 @@
     ]
    },
    "en": {
-    "summary": "Noah, Eunho, and Hamin group raw liver and blood curd as similar foods",
+    "summary": "While the others name their favorite fish, Eunho says he likes raw liver and congealed ox blood",
     "keywords": [
      "raw liver",
      "blood curd"
@@ -1184,7 +1326,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟把生肝和凝固血塊歸為相似食物",
+    "summary": "大家聊喜歡的魚時，銀虎說自己喜歡生肝和牛血凍這類食物",
     "keywords": [
      "生肝",
      "凝固血塊"
@@ -1387,38 +1529,38 @@
   },
   {
    "start": 5357,
-   "ko": "하민이 알고 있는 신나는 노래를 골라 달라는 부탁을 받는다",
+   "ko": "신나는 노래를 고르다 싸이의 댓댓이 나오자 은호가 안무까지 완벽하게 안다며 큰소리친다",
    "ja": {
-    "summary": "ハミン、知っている盛り上がる曲を選んでと頼まれる",
+    "summary": "盛り上がる曲を選ぶ中でPSYの「That That」が出ると、ウノが振付まで完璧に知っていると豪語する",
     "keywords": [
-     "盛り上がる曲",
-     "選んで"
+     "「That That」",
+     "PSY"
     ],
     "queries": [
-     "ハミン 盛り上がる曲 選んで",
-     "ハミン 盛り上がる曲"
+     "ウノ 「That That」",
+     "ウノ PSY"
     ]
    },
    "en": {
-    "summary": "Hamin is asked to pick an upbeat song he knows",
+    "summary": "Hunting for an upbeat song, they land on PSY’s “That That,” and Eunho boasts that he knows even the choreography perfectly",
     "keywords": [
-     "pick",
-     "upbeat song"
+     "That That",
+     "PSY"
     ],
     "queries": [
-     "Hamin pick upbeat song",
-     "Hamin pick"
+     "Eunho That That",
+     "Eunho PSY"
     ]
    },
    "tw": {
-    "summary": "河玟被請求選一首自己會的嗨歌",
+    "summary": "挑選嗨歌時選到PSY的〈That That〉，銀虎誇口說連舞蹈都完美記得",
     "keywords": [
-     "選一首",
-     "嗨歌"
+     "〈That That〉",
+     "PSY"
     ],
     "queries": [
-     "河玟 選一首 嗨歌",
-     "河玟 選一首"
+     "銀虎 〈That That〉",
+     "銀虎 PSY"
     ]
    }
   },
@@ -1536,41 +1678,38 @@
   },
   {
    "start": 5982,
-   "ko": "은호가 가사를 모르겠다며 도와 달라는 요청을 받는다",
+   "ko": "세븐틴의 예쁘다를 고른 하민이 어려운 곡을 실감 나게 부르자 왜 이렇게 잘하냐는 감탄이 나온다",
    "ja": {
-    "summary": "ウノ、歌詞が分からないので助けてと頼まれる",
+    "summary": "SEVENTEENの「Pretty U」を選んだハミンが難しい曲を見事に歌い、なぜそんなに上手なのかと感心される",
     "keywords": [
-     "歌詞が分からない",
-     "助けて"
+     "「Pretty U」",
+     "SEVENTEEN"
     ],
     "queries": [
-     "ウノ 歌詞が分からない 助けて",
-     "ウノ 歌詞が分からない",
-     "ウノ 助けて 歌詞"
+     "ハミン 「Pretty U」",
+     "ハミン SEVENTEEN"
     ]
    },
    "en": {
-    "summary": "Eunho is asked to help by someone who does not know the lyrics",
+    "summary": "Hamin takes on SEVENTEEN’s tricky “Pretty U” and does it so well that the others are amazed",
     "keywords": [
-     "does not know the lyrics",
-     "karaoke",
-     "vocal performance"
+     "Pretty U",
+     "SEVENTEEN"
     ],
     "queries": [
-     "Eunho help with lyrics",
-     "someone asks Eunho for lyrics"
+     "Hamin Pretty U",
+     "Hamin SEVENTEEN"
     ]
    },
    "tw": {
-    "summary": "銀虎被不會歌詞的人請求幫忙",
+    "summary": "河玟挑戰SEVENTEEN難唱的〈Pretty U〉，唱得太好讓大家驚嘆",
     "keywords": [
-     "歌詞",
-     "幫忙"
+     "〈Pretty U〉",
+     "SEVENTEEN"
     ],
     "queries": [
-     "銀虎 歌詞 幫忙",
-     "銀虎 歌詞",
-     "銀虎 救援 歌詞"
+     "河玟 〈Pretty U〉",
+     "河玟 SEVENTEEN"
     ]
    }
   },
@@ -1724,38 +1863,38 @@
   },
   {
    "start": 6481,
-   "ko": "예준이 DNA가 나오자 예준과 저스트 댄스를 했던 기억이 소환된다",
+   "ko": "마지막 곡 방탄소년단의 DNA가 나오자 노아가 예준과 저스트 댄스로 췄던 곡이라고 떠올리고 하민이 센터에서 춤추며 부른다",
    "ja": {
-    "summary": "ノア・ウノ・ハミン、DNAが流れイェジュンとのJust Danceを思い出す",
+    "summary": "ラスト曲のBTS「DNA」が流れると、ノアがイェジュンと「Just Dance」で踊った曲だと思い出し、ハミンがセンターで踊りながら歌う",
+    "keywords": [
+     "「DNA」",
+     "Just Dance"
+    ],
+    "queries": [
+     "ノア 「DNA」",
+     "ノア Just Dance"
+    ]
+   },
+   "en": {
+    "summary": "When BTS’s “DNA” comes on as the finale, Noah recalls dancing it with Yejun on Just Dance, and Hamin takes center stage",
     "keywords": [
      "DNA",
      "Just Dance"
     ],
     "queries": [
-     "ノア DNA Just Dance",
-     "ノア DNA"
-    ]
-   },
-   "en": {
-    "summary": "Noah, Eunho, and Hamin recall playing Just Dance with Yejun when DNA plays",
-    "keywords": [
-     "Just Dance",
-     "DNA"
-    ],
-    "queries": [
-     "Noah Just Dance DNA",
+     "Noah DNA",
      "Noah Just Dance"
     ]
    },
    "tw": {
-    "summary": "諾亞、銀虎、河玟播放DNA時想起和藝俊玩Just Dance",
+    "summary": "壓軸曲BTS的〈DNA〉響起，諾亞想起曾和藝俊在《Just Dance》跳過，河玟站中央邊跳邊唱",
     "keywords": [
-     "DNA",
+     "〈DNA〉",
      "Just Dance"
     ],
     "queries": [
-     "諾亞 DNA Just Dance",
-     "諾亞 DNA"
+     "諾亞 〈DNA〉",
+     "諾亞 Just Dance"
     ]
    }
   },
@@ -1833,6 +1972,43 @@
     "queries": [
      "諾亞 截圖時間 拍照",
      "諾亞 截圖時間"
+    ]
+   }
+  },
+  {
+   "start": 6935,
+   "ko": "캡처 타임에 노아가 생각할 때마다 은호에게서 띠리리 로봇 소리가 난다고 지적해 은호가 처음 알았다며 웃는다",
+   "ja": {
+    "summary": "キャプチャータイム中、考えるたびに変な機械音がすると指摘され、ウノが生きてきて初めて知ったと笑う",
+    "keywords": [
+     "ロボットの音",
+     "癖"
+    ],
+    "queries": [
+     "ノア ロボットの音",
+     "ノア 癖"
+    ]
+   },
+   "en": {
+    "summary": "During photo time, it’s pointed out that a robotic beeping sound plays whenever someone’s thinking, and they crack up over it",
+    "keywords": [
+     "robot sound",
+     "habit"
+    ],
+    "queries": [
+     "Noah robot sound",
+     "Noah habit"
+    ]
+   },
+   "tw": {
+    "summary": "截圖時間大家發現思考時會發出「嗶哩哩」的機器人聲音，第一次知道笑成一團",
+    "keywords": [
+     "機器人聲音",
+     "習慣"
+    ],
+    "queries": [
+     "諾亞 機器人聲音",
+     "諾亞 習慣"
     ]
    }
   },

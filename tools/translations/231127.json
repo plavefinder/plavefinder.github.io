@@ -48,138 +48,224 @@
    }
   },
   {
-   "start": 314,
-   "ko": "예준·노아·은호가 학교에서 식사를 했다고 한다",
+   "start": 133,
+   "ko": "은호가 의자를 짚고 하는 운동에서 어깨 후면에 자극이 온다고 하자 노아가 그건 삼두 운동이라며 잘못하고 있다고 놀린다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、学校で食事をしたと話す",
+    "summary": "ウノが自重トレーニングで肩の後ろに効くと言うと、ノアがそれは三頭筋の運動だ、やり方が間違っているとからかう",
     "keywords": [
-     "学校",
-     "給食",
-     "食事",
-     "学食",
-     "作曲ズ"
+     "三頭筋",
+     "筋トレ"
     ],
     "queries": [
-     "イェジュン 学校 給食",
-     "イェジュン 学校 食事"
+     "ノア 三頭筋",
+     "ノア 筋トレ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho say they ate at school",
+    "summary": "Eunho feels a bodyweight move in his rear delts. That’s a triceps exercise, you’re doing it wrong! teases Noah",
     "keywords": [
-     "school",
-     "school meal",
-     "meal",
-     "school cafeteria",
-     "Jakgokz"
+     "triceps",
+     "workout"
     ],
     "queries": [
-     "Yejun school meal school cafeteria",
-     "Yejun meal school"
+     "Noah triceps",
+     "Noah workout"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎說在學校吃過飯",
+    "summary": "銀虎說做徒手訓練時刺激到後三角，諾亞笑他那是練三頭肌的動作，根本做錯了",
     "keywords": [
-     "學校",
-     "學校餐點",
-     "用餐",
-     "學校餐廳",
-     "作曲組"
+     "三頭肌",
+     "健身"
     ],
     "queries": [
-     "藝俊 學校 用餐",
-     "藝俊 用餐 學校餐點"
+     "諾亞 三頭肌",
+     "諾亞 健身"
+    ]
+   }
+  },
+  {
+   "start": 225,
+   "ko": "플리들에게 손을 들어 힘을 나눠 달라던 노아가 끝내 에너지파가 안 나오자 바로 쓸 수 있는 예준과 은호를 부러워한다",
+   "ja": {
+    "summary": "PLLIに手を挙げて力を分けてほしいと頼んだノアが、結局エネルギー波が出ず、すぐ使えるイェジュンとウノをうらやむ",
+    "keywords": [
+     "エネルギー波",
+     "うらやましい"
+    ],
+    "queries": [
+     "ノア エネルギー波",
+     "ノア うらやましい"
+    ]
+   },
+   "en": {
+    "summary": "Noah asks PLLI to raise their hands and lend him their power. No energy blast appears, and he envies Yejun and Eunho, who can fire one at will",
+    "keywords": [
+     "energy blast",
+     "envy"
+    ],
+    "queries": [
+     "Noah energy blast",
+     "Noah envy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞請PLLI舉手借他力量，結果還是放不出能量波，羨慕隨手就能用的藝俊和銀虎",
+    "keywords": [
+     "能量波",
+     "羨慕"
+    ],
+    "queries": [
+     "諾亞 能量波",
+     "諾亞 羨慕"
+    ]
+   }
+  },
+  {
+   "start": 314,
+   "ko": "다들 맛있는 걸 시키는데 혼자 샐러드를 먹던 은호가 노아에게 할라피뇨 먹으라는 말을 듣고 서러웠다고 이르자 노아는 닭가슴살에 얹어 먹으라는 뜻이었다고 해명한다",
+   "ja": {
+    "summary": "みんながおいしいものを頼む中1人サラダを食べていたウノが、ノアにハラペーニョでも食べろと言われて悲しかったと告げ口し、ノアは鶏むね肉に載せて食べてという意味だったと釈明する",
+    "keywords": [
+     "ハラペーニョ",
+     "釈明"
+    ],
+    "queries": [
+     "ウノ ハラペーニョ",
+     "ウノ 釈明"
+    ]
+   },
+   "en": {
+    "summary": "Stuck with salad while the others ordered feasts, Eunho tattles that Noah told him to eat jalapeños. I meant on top of your chicken breast! explains Noah",
+    "keywords": [
+     "jalapeño",
+     "explanation"
+    ],
+    "queries": [
+     "Eunho jalapeño",
+     "Eunho explanation"
+    ]
+   },
+   "tw": {
+    "summary": "大家點好料時獨自吃沙拉的銀虎告狀說，諾亞叫他吃墨西哥辣椒好委屈，諾亞解釋是要他配雞胸肉吃",
+    "keywords": [
+     "墨西哥辣椒",
+     "解釋"
+    ],
+    "queries": [
+     "銀虎 墨西哥辣椒",
+     "銀虎 解釋"
+    ]
+   }
+  },
+  {
+   "start": 394,
+   "ko": "예준이 보내 준 고래사 어묵 김치우동을 칭찬하던 중 예준이 거기에 고래가 들어 있냐고 진지하게 묻자 노아가 브랜드 이름이라고 알려 준다",
+   "ja": {
+    "summary": "イェジュンが贈ったコレサおでんのキムチうどんを褒めていると、イェジュンがクジラが入っているのかと真剣に聞き、ノアがブランド名だと教える",
+    "keywords": [
+     "キムチうどん",
+     "勘違い"
+    ],
+    "queries": [
+     "イェジュン キムチうどん",
+     "イェジュン 勘違い"
+    ]
+   },
+   "en": {
+    "summary": "Praising the Goraesa fishcake kimchi udon Yejun sent, they’re stopped by Yejun himself. Is there whale in it? It’s the brand name, says Noah",
+    "keywords": [
+     "kimchi udon",
+     "misunderstanding"
+    ],
+    "queries": [
+     "Yejun kimchi udon",
+     "Yejun misunderstanding"
+    ]
+   },
+   "tw": {
+    "summary": "大家稱讚藝俊送的「鯨魚社」魚板泡菜烏龍麵時，藝俊認真地問裡面有鯨魚嗎，諾亞說那是品牌名",
+    "keywords": [
+     "泡菜烏龍麵",
+     "誤會"
+    ],
+    "queries": [
+     "藝俊 泡菜烏龍麵",
+     "藝俊 誤會"
     ]
    }
   },
   {
    "start": 456,
-   "ko": "예준·노아·은호가 엽떡 한 통을 세 끼로 나눠 먹는 방법을 말한다",
+   "ko": "은호가 엽떡 한 통을 다 먹는 건 늑대라서 가능하다는 농담이 나오고 예준은 세 끼에 나눠 먹는다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、ヨプトッポッキ一箱を三食に分ける話をする",
+    "summary": "ウノが激辛トッポッキを1人前丸ごと食べられるのはオオカミだからだという冗談が出て、イェジュンは3食に分けて食べると言う",
     "keywords": [
-     "ヨプトッポッキ",
-     "Yeopgi Tteokbokki",
      "トッポッキ",
-     "三食の話",
-     "作曲ズ"
+     "オオカミ"
     ],
     "queries": [
-     "イェジュン ヨプトッポッキ Yeopgi Tteokbokki",
-     "イェジュン トッポッキ Yeopgi Tteokbokki"
+     "ウノ トッポッキ",
+     "ウノ オオカミ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho mention splitting a container of Yupdduk across three meals",
+    "summary": "Only a wolf like Eunho could finish a whole tub of Yupdduk alone, they joke. Yejun spreads one over three meals",
     "keywords": [
      "Yupdduk",
-     "three meals",
-     "tteokbokki",
-     "Jakgokz"
+     "wolf"
     ],
     "queries": [
-     "Yejun Yupdduk three meals",
-     "Yejun tteokbokki three meals"
+     "Eunho Yupdduk",
+     "Eunho wolf"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎聊到把一盒Yupdduk辣炒年糕分成三餐的吃法",
+    "summary": "大家開玩笑說銀虎能吃完一整桶辣炒年糕是因為他是狼，藝俊則會分成三餐吃",
     "keywords": [
-     "Yupdduk辣炒年糕",
-     "Yupdduk",
      "辣炒年糕",
-     "三餐",
-     "作曲組"
+     "狼"
     ],
     "queries": [
-     "藝俊 Yupdduk辣炒年糕 Yupdduk",
-     "藝俊 辣炒年糕 Yupdduk"
+     "銀虎 辣炒年糕",
+     "銀虎 狼"
     ]
    }
   },
   {
-   "start": 494,
-   "ko": "예준·노아·은호가 배가 부르면 굳이 더 먹지 않는다고 한다",
+   "start": 484,
+   "ko": "노아가 굶은 날에는 피자 한 판도 다 먹지만 평소에는 배부른데 더 먹으면 늘 후회해서 굳이 먹지 않는다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、満腹なら無理に食べ続けないと話す",
+    "summary": "ノアが、空腹の日はピザ1枚も平らげるが、普段は満腹なのに食べると必ず後悔するのであえて食べないと話す",
     "keywords": [
-     "満腹",
-     "食事の好み",
-     "空腹と満腹",
-     "作曲ズ"
+     "食習慣",
+     "ピザ1枚"
     ],
     "queries": [
-     "イェジュン 満腹 食事の好み",
-     "イェジュン 空腹と満腹 食事の好み"
+     "ノア 食習慣",
+     "ノア ピザ1枚"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho say they do not force themselves to keep eating when they feel full",
+    "summary": "Noah can finish a whole pizza on an empty stomach, but normally he stops when full, since he always regrets eating more",
     "keywords": [
-     "full",
-     "fullness",
      "eating habits",
-     "hunger and fullness",
-     "Jakgokz"
+     "whole pizza"
     ],
     "queries": [
-     "Yejun full eating habits",
-     "Yejun eating habits fullness"
+     "Noah eating habits",
+     "Noah whole pizza"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎說吃飽了就不勉強繼續吃",
+    "summary": "諾亞說餓的時候能吃完一整個披薩，但平常飽了再吃一定會後悔，所以不會硬吃",
     "keywords": [
-     "飽",
-     "飽足感",
      "飲食習慣",
-     "飢餓與飽足",
-     "作曲組"
+     "一整個披薩"
     ],
     "queries": [
-     "藝俊 飽 飲食習慣",
-     "藝俊 飲食習慣 飽足感"
+     "諾亞 飲食習慣",
+     "諾亞 一整個披薩"
     ]
    }
   },
@@ -227,45 +313,76 @@
    }
   },
   {
-   "start": 1002,
-   "ko": "예준·노아·은호가 방송을 보면서 기억의 습작도 따라 불렀느냐는 질문이 나온다",
+   "start": 808,
+   "ko": "라디오에서 준비한 노래가 갑자기 안 나와 예준이 식은땀을 흘리자 노아까지 심장이 벌렁거렸다고 당시를 떠올린다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、配信を見ながらEtude of Memoryも一緒に歌ったのかという質問が出る",
+    "summary": "ラジオで準備した歌が急に歌えなくなり冷や汗をかくイェジュンを見て、ノアまで心臓がバクバクしたと当時を振り返る",
     "keywords": [
-     "Etude of Memory",
-     "一緒に歌う",
-     "配信視聴",
-     "作曲ズ"
+     "ラジオ",
+     "冷や汗"
     ],
     "queries": [
-     "イェジュン Etude of Memory 一緒に歌う",
-     "イェジュン Etude of Memory 配信視聴"
+     "イェジュン ラジオ",
+     "イェジュン 冷や汗"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho get asked whether they sang along to Etude of Memory while watching the stream",
+    "summary": "On the radio, Yejun’s prepared song suddenly wouldn’t come out. He broke into a cold sweat, and Noah’s heart was pounding too, they recall",
     "keywords": [
-     "Etude of Memory",
-     "singing along",
-     "watching the livestream",
-     "Jakgokz"
+     "radio",
+     "cold sweat"
     ],
     "queries": [
-     "Yejun Etude of Memory singing along",
-     "Yejun Etude of Memory watching the livestream"
+     "Yejun radio",
+     "Yejun cold sweat"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎被問看直播時是不是也跟著唱Etude of Memory",
+    "summary": "藝俊在廣播上準備的歌突然唱不出來、冒冷汗，諾亞回想當時連自己都心臟狂跳",
     "keywords": [
-     "Etude of Memory",
-     "跟著唱",
-     "看直播",
-     "作曲組"
+     "廣播",
+     "冒冷汗"
     ],
     "queries": [
-     "藝俊 Etude of Memory 跟著唱",
-     "藝俊 Etude of Memory 看直播"
+     "藝俊 廣播",
+     "藝俊 冒冷汗"
+    ]
+   }
+  },
+  {
+   "start": 924,
+   "ko": "방송 중에 전화를 건 하민이 인사도 없이 너의 바다를 열창하고 나도 인정받는 가수라고 하자 다들 바다에 취했다고 놀린다",
+   "ja": {
+    "summary": "配信中に電話をかけてきたハミンが、挨拶もなく「君の海」を熱唱し、僕も認められた歌手だと言うと、みんなが海に酔っているとからかう",
+    "keywords": [
+     "ハミンから電話",
+     "「君の海」"
+    ],
+    "queries": [
+     "ハミン ハミンから電話",
+     "ハミン 「君の海」"
+    ]
+   },
+   "en": {
+    "summary": "Hamin calls mid-stream, belts out “Your Sea” without so much as a hello, and declares himself a recognized singer. He’s drunk on the ocean, they tease",
+    "keywords": [
+     "Hamin calls in",
+     "Your Sea"
+    ],
+    "queries": [
+     "Hamin Hamin calls in",
+     "Hamin Your Sea"
+    ]
+   },
+   "tw": {
+    "summary": "直播中打電話來的河玟沒打招呼就熱唱〈你的海〉，還說自己也是被認可的歌手，大家笑他醉在海裡了",
+    "keywords": [
+     "河玟來電",
+     "〈你的海〉"
+    ],
+    "queries": [
+     "河玟 河玟來電",
+     "河玟 〈你的海〉"
     ]
    }
   },
@@ -360,133 +477,150 @@
    }
   },
   {
-   "start": 1658,
-   "ko": "예준·노아·은호가 5일 뒤 정규 1집부터 매달 노래가 나온다는 가상 일정을 짠다",
+   "start": 1638,
+   "ko": "진짜 스포를 들키지 않으려고 거짓 스포를 섞기로 한 예준·노아·은호가 5일 뒤 정규 1집, 설날에는 떡만둣국 노래까지 가짜 일정을 쏟아낸다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、5日後の1stフルアルバムから毎月曲を出すという架空の計画を立てる",
+    "summary": "本物のネタバレがばれないよう嘘を混ぜることにしたイェジュン・ノア・ウノが、5日後に1stフルアルバム、旧正月には餅入り餃子スープの歌と偽の予定を並べ立てる",
     "keywords": [
-     "フルアルバム",
-     "5日後",
-     "毎月新曲",
-     "作曲ズ"
+     "偽のネタバレ",
+     "架空の予定"
     ],
     "queries": [
-     "イェジュン フルアルバム 5日後",
-     "イェジュン フルアルバム 毎月新曲"
+     "イェジュン 偽のネタバレ",
+     "イェジュン 架空の予定"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho make a fictional release schedule with new songs every month starting with a full album in five days",
+    "summary": "To hide real spoilers among fakes, Yejun, Noah, and Eunho make up a schedule. First full album in five days! A dumpling soup song for Lunar New Year!",
     "keywords": [
-     "release schedule",
-     "full album",
-     "five days later",
-     "monthly release",
-     "Jakgokz"
+     "fake spoilers",
+     "made-up schedule"
     ],
     "queries": [
-     "Yejun release schedule full album",
-     "Yejun release schedule five days later"
+     "Yejun fake spoilers",
+     "Yejun made-up schedule"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎構想五天後推出首張正規專輯、之後每月發歌的假想行程",
+    "summary": "為了不讓真爆雷被發現，藝俊、諾亞、銀虎決定混入假爆雷，說5天後發正規一輯、過年還有年糕餃子湯之歌",
     "keywords": [
-     "假想行程",
-     "正規專輯",
-     "五天後",
-     "每月發歌",
-     "作曲組"
+     "假爆雷",
+     "假行程"
     ],
     "queries": [
-     "藝俊 假想行程 正規專輯",
-     "藝俊 假想行程 五天後"
+     "藝俊 假爆雷",
+     "藝俊 假行程"
     ]
    }
   },
   {
    "start": 1904,
-   "ko": "밤비가 라스고를 만든 멤버로 꼽힌다",
+   "ko": "렛츠고는 원래 자기가 시작한 말인데 밤비가 라스고로 바꿔 자기 것으로 만들었다고 노아가 말한다",
    "ja": {
-    "summary": "バンビ、ラッスゴを生み出したメンバーとして挙げられる",
+    "summary": "「レッツゴー」はもともと自分が始めた言葉なのに、バンビが「ラッスゴ」に変えて自分のものにしてしまったとノアが言う",
     "keywords": [
      "ラッスゴ",
-     "流行語",
-     "発祥"
+     "流行語"
     ],
     "queries": [
-     "バンビ ラッスゴ 流行語",
-     "バンビ ラッスゴ 発祥"
+     "ノア ラッスゴ",
+     "ノア 流行語"
     ]
    },
    "en": {
-    "summary": "Bamby is credited with creating the phrase Lassgo",
+    "summary": "“Let’s go” was originally my thing, claims Noah, but Bamby turned it into “Lassgo” and made it his own",
     "keywords": [
      "Lassgo",
-     "catchphrase",
-     "origin"
+     "catchphrase"
     ],
     "queries": [
-     "Bamby Lassgo catchphrase",
-     "Bamby Lassgo origin"
+     "Noah Lassgo",
+     "Noah catchphrase"
     ]
    },
    "tw": {
-    "summary": "斑比被提到是創造Lassgo這個說法的成員",
+    "summary": "諾亞說「Let’s go」本來是他先開始說的，卻被斑比改成「Lassgo」據為己有",
     "keywords": [
      "Lassgo",
-     "流行語",
-     "起源"
+     "流行語"
     ],
     "queries": [
-     "斑比 Lassgo 流行語",
-     "斑比 Lassgo 起源"
+     "諾亞 Lassgo",
+     "諾亞 流行語"
+    ]
+   }
+  },
+  {
+   "start": 1954,
+   "ko": "안무 연습이 힘들 때마다 예준이 뒤에서 웃으며 할 수 있잖아라고 하는데 그 말을 듣고도 틀리면 킹받는다고 노아와 은호가 폭로한다",
+   "ja": {
+    "summary": "振り付けの練習がつらいたびに、イェジュンが後ろから笑顔で「できるじゃん」と言うが、そのあと間違えると余計に腹が立つとノアとウノが暴露する",
+    "keywords": [
+     "できるじゃん",
+     "練習裏話"
+    ],
+    "queries": [
+     "イェジュン できるじゃん",
+     "イェジュン 練習裏話"
+    ]
+   },
+   "en": {
+    "summary": "Whenever practice gets tough, Yejun appears behind them smiling, “You can do it!” And messing up right after is maddening, expose Noah and Eunho",
+    "keywords": [
+     "You can do it",
+     "dance practice"
+    ],
+    "queries": [
+     "Yejun You can do it",
+     "Yejun dance practice"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎爆料每次練舞很累，藝俊就在後面笑著說「你可以的嘛」，結果又跳錯時超氣人",
+    "keywords": [
+     "你可以的嘛",
+     "練舞"
+    ],
+    "queries": [
+     "藝俊 你可以的嘛",
+     "藝俊 練舞"
     ]
    }
   },
   {
    "start": 2162,
-   "ko": "예준·노아·은호가 의자 뒤에 숨으려던 계획을 털어놓는다",
+   "ko": "의자 뒤에 숨어 마법처럼 나타나려다 들킨 노아가 이건 노라인만 할 수 있는 마법이라고 우긴다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、椅子の後ろに隠れるつもりだったと明かす",
+    "summary": "椅子の後ろに隠れて魔法のように現れようとしてばれたノアが、これはノラインだけができる魔法だと言い張る",
     "keywords": [
-     "椅子の後ろ",
-     "椅子",
-     "隠れる",
-     "登場計画",
-     "作曲ズ"
+     "魔法",
+     "隠れる"
     ],
     "queries": [
-     "イェジュン 椅子の後ろ 隠れる",
-     "イェジュン 隠れる 椅子"
+     "ノア 魔法",
+     "ノア 隠れる"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho reveal their plan to hide behind the chair",
+    "summary": "Noah tries to hide behind a chair and appear like magic. Caught out, he insists it’s magic only No line can do",
     "keywords": [
-     "behind the chair",
-     "chair",
-     "hiding",
-     "entrance plan",
-     "Jakgokz"
+     "magic",
+     "hiding"
     ],
     "queries": [
-     "Yejun behind the chair hiding",
-     "Yejun hiding chair"
+     "Noah magic",
+     "Noah hiding"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎透露原本打算躲在椅子後面",
+    "summary": "想躲在椅子後面像魔法般現身卻被識破的諾亞，硬說這是只有諾line才會的魔法",
     "keywords": [
-     "椅子後面",
-     "椅子",
-     "躲藏",
-     "登場計畫",
-     "作曲組"
+     "魔法",
+     "躲藏"
     ],
     "queries": [
-     "藝俊 椅子後面 躲藏",
-     "藝俊 躲藏 椅子"
+     "諾亞 魔法",
+     "諾亞 躲藏"
     ]
    }
   },
@@ -536,86 +670,113 @@
    }
   },
   {
-   "start": 2540,
-   "ko": "예준·노아·은호가 코트 안에 패딩을 입으면 멋이 없다고 한다",
+   "start": 2392,
+   "ko": "부스터를 마시고 운동하는 노아가 은호는 끝날 때쯤 눈이 풀려 못 하겠다고 하는데 자기는 힘이 남았다며 뒤에서 대신 들어 준다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、コートの中にダウンジャケットを着ると格好悪いと話す",
+    "summary": "ブースターを飲んで筋トレするノアが、ウノは終盤に目がうつろになりもう無理だと言うが、自分は力が余っているので後ろで代わりに持ち上げてあげると話す",
     "keywords": [
-     "ダウンジャケット",
-     "コート",
-     "冬の重ね着",
-     "作曲ズ"
+     "ブースター",
+     "筋トレ"
     ],
     "queries": [
-     "イェジュン ダウンジャケット コート",
-     "イェジュン ダウンジャケット 冬の重ね着"
+     "ノア ブースター",
+     "ノア 筋トレ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho say wearing a padded jacket under a coat looks uncool",
+    "summary": "Fueled by pre-workout, Noah still has energy to burn when Eunho glazes over and says he’s done, so he lifts the weight for him from behind",
     "keywords": [
-     "padded jacket",
-     "coat",
-     "winter layering",
-     "Jakgokz"
+     "pre-workout",
+     "gym"
     ],
     "queries": [
-     "Yejun padded jacket coat",
-     "Yejun padded jacket winter layering"
+     "Noah pre-workout",
+     "Noah gym"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎說大衣裡再穿羽絨外套就不帥了",
+    "summary": "喝了運動前補給的諾亞說，銀虎到最後眼神渙散喊不行了，自己還有力氣，就在後面幫他舉",
     "keywords": [
-     "羽絨外套",
-     "大衣",
-     "冬季多層穿搭",
-     "作曲組"
+     "運動前補給",
+     "健身"
     ],
     "queries": [
-     "藝俊 羽絨外套 大衣",
-     "藝俊 羽絨外套 冬季多層穿搭"
+     "諾亞 運動前補給",
+     "諾亞 健身"
     ]
    }
   },
   {
-   "start": 2716,
-   "ko": "예준이 예준 홀리기라는 표현이 등장한다",
+   "start": 2540,
+   "ko": "코트 밖으로 경량 패딩이 보이면 멋이 없다는 은호에게 노아가 양면테이프로 안 보이게 붙이라고 하자 은호가 그럴 바엔 그냥 춥게 다니겠다고 한다",
    "ja": {
-    "summary": "イェジュン、自分を魅了するという表現が話題になる",
+    "summary": "コートから軽量ダウンが見えると格好悪いというウノに、ノアが両面テープで見えないよう貼ればいいと言うと、ウノがそれなら寒いままでいいと答える",
     "keywords": [
-     "魅了する",
-     "視線",
-     "表情"
+     "コート派",
+     "両面テープ"
     ],
     "queries": [
-     "イェジュン 魅了する 視線",
-     "イェジュン 魅了する 表情"
+     "ウノ コート派",
+     "ウノ 両面テープ"
     ]
    },
    "en": {
-    "summary": "Yejun becomes the subject of a phrase about winning him over",
+    "summary": "A puffer peeking out of a coat ruins the look, says Eunho. Tape it down with double-sided tape! suggests Noah. I’d rather just be cold, replies Eunho",
     "keywords": [
-     "winning him over",
-     "winning someone over",
-     "gaze",
-     "expression"
+     "coat over warmth",
+     "double-sided tape"
     ],
     "queries": [
-     "Yejun winning him over winning someone over",
-     "Yejun winning him over gaze"
+     "Eunho coat over warmth",
+     "Eunho double-sided tape"
     ]
    },
    "tw": {
-    "summary": "藝俊成為「迷倒藝俊」這個說法的主角",
+    "summary": "銀虎說大衣露出輕羽絨就不帥了，諾亞建議用雙面膠黏起來，銀虎說那不如直接受凍",
     "keywords": [
-     "迷倒對方",
-     "眼神",
-     "表情"
+     "大衣派",
+     "雙面膠"
     ],
     "queries": [
-     "藝俊 迷倒對方 眼神",
-     "藝俊 迷倒對方 表情"
+     "銀虎 大衣派",
+     "銀虎 雙面膠"
+    ]
+   }
+  },
+  {
+   "start": 2684,
+   "ko": "라인 쟁탈전 때 심박수가 떨어진 은호가 노아의 눈에 광기가 보여 무서웠다고 하고 지금은 김치우동을 사 준 예준에게 마음이 기울었다고 한다",
+   "ja": {
+    "summary": "ライン争奪戦で心拍数が下がったウノが、ノアの目に狂気が見えて怖かったと言い、今はキムチうどんをおごってくれたイェジュンに心が傾いていると話す",
+    "keywords": [
+     "ライン争奪戦",
+     "キムチうどん"
+    ],
+    "queries": [
+     "ウノ ライン争奪戦",
+     "ウノ キムチうどん"
+    ]
+   },
+   "en": {
+    "summary": "Why did Eunho’s heart rate drop in the line battle? The madness in Noah’s eyes scared him. And now a bowl of kimchi udon has him leaning toward Yejun",
+    "keywords": [
+     "line battle",
+     "kimchi udon"
+    ],
+    "queries": [
+     "Eunho line battle",
+     "Eunho kimchi udon"
+    ]
+   },
+   "tw": {
+    "summary": "line爭奪戰時心跳下降的銀虎說諾亞眼裡的瘋狂很可怕，現在則被請吃泡菜烏龍麵的藝俊收買了",
+    "keywords": [
+     "line爭奪戰",
+     "泡菜烏龍麵"
+    ],
+    "queries": [
+     "銀虎 line爭奪戰",
+     "銀虎 泡菜烏龍麵"
     ]
    }
   },
@@ -704,47 +865,38 @@
   },
   {
    "start": 3096,
-   "ko": "예준·노아·은호가 Snowman이 어떤 챌린지로 유명한지 묻는다",
+   "ko": "Snowman을 한 호흡으로 끝까지 부르는 챌린지를 앞두고 노아가 발음을 뭉개고 숨을 먹으면서 부르면 된다고 비법을 알려 준다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、Snowmanがどのチャレンジで有名なのか尋ねる",
+    "summary": "「Snowman」を一息で最後まで歌うチャレンジを前に、ノアが発音をぼかして息を飲み込むように歌えばいいと秘訣を教える",
     "keywords": [
-     "Snowman",
-     "Sia",
-     "ワンブレスチャレンジ",
-     "チャレンジの由来",
-     "作曲ズ"
+     "「Snowman」",
+     "一息チャレンジ"
     ],
     "queries": [
-     "イェジュン Snowman Sia",
-     "イェジュン Snowman ワンブレスチャレンジ"
+     "ノア 「Snowman」",
+     "ノア 一息チャレンジ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho ask which challenge made Snowman famous",
+    "summary": "Before the one-breath “Snowman” challenge, Noah shares his secret. Mumble the words and swallow your breath as you sing",
     "keywords": [
      "Snowman",
-     "Sia",
-     "one-breath challenge",
-     "challenge origin",
-     "Jakgokz"
+     "one-breath challenge"
     ],
     "queries": [
-     "Yejun Snowman Sia",
-     "Yejun Snowman one-breath challenge"
+     "Noah Snowman",
+     "Noah one-breath challenge"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎問Snowman是因哪個挑戰出名",
+    "summary": "挑戰一口氣唱完〈Snowman〉之前，諾亞傳授祕訣說要含糊發音、把氣吞著唱",
     "keywords": [
-     "Snowman",
-     "Sia",
-     "一口氣挑戰",
-     "挑戰起源",
-     "作曲組"
+     "〈Snowman〉",
+     "一口氣挑戰"
     ],
     "queries": [
-     "藝俊 Snowman Sia",
-     "藝俊 Snowman 一口氣挑戰"
+     "諾亞 〈Snowman〉",
+     "諾亞 一口氣挑戰"
     ]
    }
   },
@@ -790,40 +942,38 @@
   },
   {
    "start": 3452,
-   "ko": "예준이 다음 도전자로 호명돼 응원을 받는다",
+   "ko": "Snowman 한 호흡 챌린지를 끝까지 해낸 예준이 중간 가사를 아예 생략했다는 의심을 받자 돌고래라서 가능하다고 둘러댄다",
    "ja": {
-    "summary": "イェジュン、次の挑戦者として呼ばれ応援される",
+    "summary": "「Snowman」一息チャレンジをやり切ったイェジュンが、途中の歌詞を丸ごと省いたと疑われ、イルカだからできるのだとごまかす",
     "keywords": [
-     "Snowman",
-     "Sia",
-     "ワンブレスチャレンジ",
-     "次の挑戦者"
+     "「Snowman」",
+     "イルカ"
     ],
     "queries": [
-     "イェジュン Snowman Sia",
-     "イェジュン Snowman ワンブレスチャレンジ"
+     "イェジュン 「Snowman」",
+     "イェジュン イルカ"
     ]
    },
    "en": {
-    "summary": "Yejun is called up as the next challenger and cheered on",
+    "summary": "Yejun makes it through the one-breath “Snowman” challenge, but did he just skip half the lyrics? It’s because I’m a dolphin, he says",
     "keywords": [
-     "challenger",
-     "next challenger"
+     "Snowman",
+     "dolphin"
     ],
     "queries": [
-     "Yejun challenger Snowman",
-     "Yejun challenger Sia"
+     "Yejun Snowman",
+     "Yejun dolphin"
     ]
    },
    "tw": {
-    "summary": "藝俊被點名為下一位挑戰者，大家幫他加油",
+    "summary": "藝俊完成一口氣唱〈Snowman〉挑戰，卻被懷疑中間歌詞整段省略，他辯稱因為自己是海豚",
     "keywords": [
-     "挑戰者",
-     "下一位挑戰者"
+     "〈Snowman〉",
+     "海豚"
     ],
     "queries": [
-     "藝俊 挑戰者 Snowman",
-     "藝俊 挑戰者 Sia"
+     "藝俊 〈Snowman〉",
+     "藝俊 海豚"
     ]
    }
   },
@@ -1250,6 +1400,43 @@
    }
   },
   {
+   "start": 4725,
+   "ko": "노아가 레그프레스로 1톤을 드는 보디빌더의 기합 예아 버디를 흉내 내다 아돌라 콘서트에서 플리들이 그걸 응원으로 외쳐 소름이 돋았다고 한다",
+   "ja": {
+    "summary": "ノアがレッグプレスで1トンを上げるボディビルダーの掛け声「Yeah buddy」をまねし、アドラのコンサートでPLLIがそれを叫んでくれて鳥肌が立ったと話す",
+    "keywords": [
+     "Yeah buddy",
+     "応援"
+    ],
+    "queries": [
+     "ノア Yeah buddy",
+     "ノア 応援"
+    ]
+   },
+   "en": {
+    "summary": "Noah imitates the bodybuilder who leg-presses a ton shouting “Yeah buddy!” PLLI yelled it at the Idol Radio concert and it gave them goosebumps",
+    "keywords": [
+     "Yeah buddy",
+     "fan chant"
+    ],
+    "queries": [
+     "Noah Yeah buddy",
+     "Noah fan chant"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞模仿腿推一噸的健美選手喊「Yeah buddy」，說偶像電台演唱會上PLLI用它應援，起雞皮疙瘩",
+    "keywords": [
+     "Yeah buddy",
+     "應援"
+    ],
+    "queries": [
+     "諾亞 Yeah buddy",
+     "諾亞 應援"
+    ]
+   }
+  },
+  {
    "start": 4901,
    "ko": "노아가 플리들이 보고 싶다던 수박 게임에 나선다",
    "ja": {
@@ -1648,6 +1835,43 @@
     "queries": [
      "諾亞 三千分 西瓜遊戲",
      "諾亞 三千分 水果合成"
+    ]
+   }
+  },
+  {
+   "start": 6688,
+   "ko": "첫 방송 때 했던 푸잉푸잉 애교 이야기가 나오자 노아가 그때는 무슨 생각으로 그랬는지 모르겠다며 민망해한다",
+   "ja": {
+    "summary": "初配信でやった「プインプイン」の愛嬌の話が出ると、ノアがあの時は何を考えていたのか分からないと照れる",
+    "keywords": [
+     "愛嬌",
+     "初配信"
+    ],
+    "queries": [
+     "ノア 愛嬌",
+     "ノア 初配信"
+    ]
+   },
+   "en": {
+    "summary": "The “puing puing” aegyo Noah did on their first stream comes up. What was I thinking back then? he cringes",
+    "keywords": [
+     "aegyo",
+     "first stream"
+    ],
+    "queries": [
+     "Noah aegyo",
+     "Noah first stream"
+    ]
+   },
+   "tw": {
+    "summary": "聊到首播時做的可愛撒嬌，諾亞害羞說不知道當時在想什麼",
+    "keywords": [
+     "撒嬌",
+     "首播"
+    ],
+    "queries": [
+     "諾亞 撒嬌",
+     "諾亞 首播"
     ]
    }
   },

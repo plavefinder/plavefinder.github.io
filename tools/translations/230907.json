@@ -83,6 +83,43 @@
    }
   },
   {
+   "start": 373,
+   "ko": "하민이 흔한 칭찬은 1차원적이라며 칭찬법을 가르치자 노아가 곧바로 플리는 눈부신 다이아몬드 같은 아름다운 결정체라고 읊는다",
+   "ja": {
+    "summary": "ハミンがありふれた褒め言葉は1次元的だと褒め方を教えると、ノアがさっそくPLLIはまばゆいダイヤのような美しい結晶だと唱える",
+    "keywords": [
+     "褒め方",
+     "ダイヤモンド"
+    ],
+    "queries": [
+     "ハミン 褒め方",
+     "ハミン ダイヤモンド"
+    ]
+   },
+   "en": {
+    "summary": "Ordinary praise is one-dimensional, teaches Hamin. Noah applies the lesson at once, declaring PLLI a beautiful crystal like a dazzling diamond",
+    "keywords": [
+     "compliments",
+     "diamond"
+    ],
+    "queries": [
+     "Hamin compliments",
+     "Hamin diamond"
+    ]
+   },
+   "tw": {
+    "summary": "河玟教大家別用太普通的稱讚，諾亞立刻現學現賣，說PLLI是如耀眼鑽石般的美麗結晶",
+    "keywords": [
+     "稱讚方法",
+     "鑽石"
+    ],
+    "queries": [
+     "河玟 稱讚方法",
+     "河玟 鑽石"
+    ]
+   }
+  },
+  {
    "start": 497,
    "ko": "노아와 하민이 힘이 닿는 날까지 힘이 되고 싶다고 말한다",
    "ja": {
@@ -163,82 +200,113 @@
    }
   },
   {
-   "start": 795,
-   "ko": "노아와 하민이 공식 팬카페 5만 명을 기념해 오만이라는 말로 랩을 만든다",
+   "start": 716,
+   "ko": "하민이 5만 명이면 몇 명이냐는 개그를 밀어 보지만 잘 안 먹힌다고 인정하고 노아는 정말 5만 가지 생각이 든다고 받아친다",
    "ja": {
-    "summary": "ノアとハミンが公式ファンカフェ5万人を記念して「5万」でラップを作る",
+    "summary": "ハミンが5万人って何人ですかというギャグを推すがあまり受けないと認め、ノアは本当に5万通りの思いがすると返す",
     "keywords": [
-     "ファンカフェ",
      "5万人",
-     "ラップ"
+     "ギャグ"
     ],
     "queries": [
-     "ノア ファンカフェ 5万",
-     "ハミン 5万 ラップ"
+     "ハミン 5万人",
+     "ハミン ギャグ"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin make up a rap using the word “50,000” to celebrate 50,000 fancafe members",
+    "summary": "Hamin keeps pushing his “How many people is 50,000?” gag, admits it isn’t landing, and Noah offers that he’s having 50,000 thoughts",
     "keywords": [
-     "fancafe",
-     "50000",
-     "rap"
+     "50,000 members",
+     "gag"
     ],
     "queries": [
-     "Noah 50000 rap",
-     "Hamin fancafe rap"
+     "Hamin 50,000 members",
+     "Hamin gag"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟為了慶祝官方咖5萬人，用「5萬」編了一段饒舌",
+    "summary": "河玟一直主打「5萬人是幾個人」的哏，自己承認不太好笑，諾亞則接說真的有5萬種感觸",
     "keywords": [
-     "官咖",
      "5萬人",
-     "饒舌"
+     "哏"
     ],
     "queries": [
-     "諾亞 官咖 5萬",
-     "河玟 5萬 饒舌"
+     "河玟 5萬人",
+     "河玟 哏"
     ]
    }
   },
   {
-   "start": 908,
-   "ko": "노아와 하민이 5만 명 모두에게 해 줄 수 있을지 되묻는다",
+   "start": 795,
+   "ko": "팬카페 회원 5만 명을 기념해 노아가 5만 가지 생각으로 오만하게라는 랩을 시도하다가 바로 죄송하다고 사과한다",
    "ja": {
-    "summary": "ハミンが、ノアが5万人全員を抱きしめられるのか聞き返す",
+    "summary": "ファンカフェ会員5万人を記念して、ノアが「5万」と「傲慢」をかけたラップに挑むが、すぐに謝る",
     "keywords": [
-     "ファンカフェ",
      "5万人",
-     "公約"
+     "ダジャレラップ"
     ],
     "queries": [
-     "ハミン 5万人 公約",
-     "ノア ファンカフェ"
+     "ノア 5万人",
+     "ノア ダジャレラップ"
     ]
    },
    "en": {
-    "summary": "Hamin asks Noah if he really plans to hug all 50,000 fans at once",
+    "summary": "To mark 50,000 fan cafe members, Noah tries a rap punning on “oman,” both 50,000 and “arrogant,” then promptly apologizes",
     "keywords": [
-     "fancafe",
-     "50000",
-     "promise"
+     "50,000 members",
+     "pun rap"
     ],
     "queries": [
-     "Hamin 50000 promise",
-     "Noah hug fans"
+     "Noah 50,000 members",
+     "Noah pun rap"
     ]
    },
    "tw": {
-    "summary": "河玟反問諾亞真的能抱完5萬個人嗎",
+    "summary": "為慶祝粉絲咖啡館突破5萬人，諾亞挑戰用「5萬」和「傲慢」的諧音饒舌，隨即道歉",
     "keywords": [
-     "官咖",
      "5萬人",
-     "公約"
+     "諧音饒舌"
     ],
     "queries": [
-     "河玟 5萬人 公約",
-     "諾亞 抱粉絲"
+     "諾亞 5萬人",
+     "諾亞 諧音饒舌"
+    ]
+   }
+  },
+  {
+   "start": 891,
+   "ko": "단독 팬미팅을 하면 플리를 모두 매달리게 안아 들겠다는 노아에게 하민이 5만 명을 다 하려면 5박 6일은 걸리겠다고 한다",
+   "ja": {
+    "summary": "単独ファンミーティングではPLLI全員を抱き上げるというノアに、ハミンが5万人なら5泊6日はかかると言う",
+    "keywords": [
+     "ファンミーティング",
+     "ハグ"
+    ],
+    "queries": [
+     "ノア ファンミーティング",
+     "ノア ハグ"
+    ]
+   },
+   "en": {
+    "summary": "At a fan meeting Noah would lift every single PLLI in his arms. All 50,000? That’d take about six days, calculates Hamin",
+    "keywords": [
+     "fan meeting",
+     "hugs"
+    ],
+    "queries": [
+     "Noah fan meeting",
+     "Noah hugs"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說辦單獨粉絲見面會要把PLLI一個個抱起來，河玟算說5萬人大概要六天五夜",
+    "keywords": [
+     "粉絲見面會",
+     "擁抱"
+    ],
+    "queries": [
+     "諾亞 粉絲見面會",
+     "諾亞 擁抱"
     ]
    }
   },
@@ -279,6 +347,43 @@
     "queries": [
      "諾亞 5萬人 公約",
      "河玟 等待公約"
+    ]
+   }
+  },
+  {
+   "start": 1191,
+   "ko": "노아가 5만 명 공약을 위해 하민과 폭포로 득도하러 간다고 하자 금시초문인 하민이 폭포에서 소리 지르다 신고당하면 어떡하냐고 걱정한다",
+   "ja": {
+    "summary": "ノアが5万人の公約のためハミンと滝へ悟りを開きに行くと言うと、初耳のハミンが滝で叫んで通報されたらどうするのかと心配する",
+    "keywords": [
+     "滝修行",
+     "公約"
+    ],
+    "queries": [
+     "ノア 滝修行",
+     "ノア 公約"
+    ]
+   },
+   "en": {
+    "summary": "For their 50,000 pledge, Noah announces he and Hamin will seek vocal enlightenment at a waterfall. It’s news to Hamin, who worries that the screaming will get them reported",
+    "keywords": [
+     "waterfall training",
+     "pledge"
+    ],
+    "queries": [
+     "Noah waterfall training",
+     "Noah pledge"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說為了5萬人公約要和河玟去瀑布修行得道，第一次聽說的河玟擔心在瀑布大叫會不會被檢舉",
+    "keywords": [
+     "瀑布修行",
+     "公約"
+    ],
+    "queries": [
+     "諾亞 瀑布修行",
+     "諾亞 公約"
     ]
    }
   },
@@ -364,41 +469,75 @@
   },
   {
    "start": 1561,
-   "ko": "노아와 하민이 후라이드에 양념을 뿌려 먹는 경우와 양념치킨을 비교한다",
+   "ko": "양념에 버무린 치킨과 소스를 뿌린 치킨은 다르다는 하민에게 노아가 입에 들어가면 똑같다며 쌈도 안 싸고 재료를 하나씩 입에 넣는다고 한다",
    "ja": {
-    "summary": "ノアとハミンがフライドチキンにタレをかけるのとヤンニョムチキンを比較する",
+    "summary": "味付けチキンとソースをかけたチキンは違うと言うハミンに、ノアは口に入れば同じだとし、サムも包まず具を順に口へ入れると話す",
     "keywords": [
-     "フライドチキン",
      "ヤンニョムチキン",
-     "タレ"
+     "サム"
     ],
     "queries": [
      "ノア ヤンニョムチキン",
-     "ハミン フライド タレ"
+     "ノア サム"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin debate whether fried chicken with sauce poured on is the same as yangnyeom chicken",
+    "summary": "Glazed chicken isn’t the same as chicken with sauce poured on, argues Hamin. It’s all the same in your mouth, says Noah, who eats his ssam ingredient by ingredient",
     "keywords": [
-     "fried chicken",
-     "yangnyeom chicken",
-     "sauce"
+     "seasoned chicken",
+     "ssam"
     ],
     "queries": [
-     "Noah yangnyeom chicken",
-     "Hamin fried chicken sauce"
+     "Noah seasoned chicken",
+     "Noah ssam"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟比較原味炸雞淋醬跟洋釀炸雞是不是一樣",
+    "summary": "河玟主張裹醬炸雞和淋醬炸雞不一樣，諾亞說進了嘴都一樣，連生菜包肉也不包，一樣一樣放進嘴裡",
     "keywords": [
-     "原味炸雞",
-     "洋釀炸雞",
-     "醬汁"
+     "調味炸雞",
+     "生菜包肉"
     ],
     "queries": [
-     "諾亞 洋釀炸雞",
-     "河玟 炸雞 醬汁"
+     "諾亞 調味炸雞",
+     "諾亞 生菜包肉"
+    ]
+   }
+  },
+  {
+   "start": 1687,
+   "ko": "동파육이 뭔지 모르는 노아가 한자를 풀면 동쪽에 있는 파와 고기라고 당당하게 해석하자 하민이 파랑 고기라고 맞장구친다",
+   "ja": {
+    "summary": "東坡肉が何か知らないノアが、漢字を読めば東にあるネギと肉だと堂々と解釈し、ハミンも乗っかる",
+    "keywords": [
+     "東坡肉",
+     "漢字の珍解釈"
+    ],
+    "queries": [
+     "ノア 東坡肉",
+     "ノア 漢字の珍解釈"
+    ]
+   },
+   "en": {
+    "summary": "Unsure what dongpo pork is, Noah confidently decodes the characters. East, green onion, meat. Hamin goes right along with it",
+    "keywords": [
+     "dongpo pork",
+     "wordplay"
+    ],
+    "queries": [
+     "Noah dongpo pork",
+     "Noah wordplay"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞不知道東坡肉是什麼，照韓文發音拆解，自信地說是「東邊的蔥和肉」，河玟也跟著附和",
+    "keywords": [
+     "東坡肉",
+     "亂解字"
+    ],
+    "queries": [
+     "諾亞 東坡肉",
+     "諾亞 亂解字"
     ]
    }
   },
@@ -444,48 +583,75 @@
   },
   {
    "start": 1941,
-   "ko": "노아와 하민이 파닭을 먹다가 파가 목에 걸렸던 경험을 나눈다",
+   "ko": "파닭을 먹다가 파가 목에 걸려 파닭파닭 힘들어했다는 하민의 말장난에 노아가 재밌었다고 해 준다",
    "ja": {
-    "summary": "ノアとハミンが、ネギチキンを食べていてネギが喉に引っかかった経験を話す",
+    "summary": "ネギチキンのネギが喉に引っかかって「パダクパダク」と苦しんだというハミンのダジャレに、ノアが面白かったと言ってあげる",
     "keywords": [
      "ネギチキン",
-     "ネギ",
-     "喉",
-     "給食"
+     "ダジャレ"
     ],
     "queries": [
-     "ノア ハミン ネギチキン",
-     "ハミン ネギ 喉"
+     "ハミン ネギチキン",
+     "ハミン ダジャレ"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin share stories about getting green onion stuck in their throats while eating padak, Korean fried chicken topped with green onion",
+    "summary": "A strand from his padak, green onion chicken, got stuck in Hamin’s throat and left him flopping “padak-padak.” Noah kindly calls the pun funny",
     "keywords": [
-     "green onion chicken",
-     "green onion",
-     "throat",
-     "choke",
-     "school lunch",
      "padak",
-     "scallion"
+     "pun"
     ],
     "queries": [
-     "Noah Hamin green onion chicken",
-     "Hamin green onion throat"
+     "Hamin padak",
+     "Hamin pun"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟聊到吃蔥絲炸雞時，蔥卡在喉嚨的經驗",
+    "summary": "河玟說吃蔥絲炸雞（padak）時蔥卡喉嚨，痛苦得「padak padak」掙扎，諾亞好心說這個諧音哏很好笑",
     "keywords": [
      "蔥絲炸雞",
-     "蔥",
-     "喉嚨",
-     "噎到",
-     "營養午餐"
+     "諧音梗"
     ],
     "queries": [
-     "諾亞 河玟 蔥絲炸雞",
-     "河玟 蔥 喉嚨"
+     "河玟 蔥絲炸雞",
+     "河玟 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 2051,
+   "ko": "매운 떡볶이를 입에 넣자마자 딸꾹질한 노아를 위해 하민이 원인을 찾아보고 횡격막이 앗 매워 하고 놀라 경련한 거라고 설명한다",
+   "ja": {
+    "summary": "辛いトッポッキを口に入れた途端しゃっくりが出たノアのため、ハミンが原因を調べ、横隔膜が「辛い！」と驚いて痙攣したのだと説明する",
+    "keywords": [
+     "トッポッキ",
+     "しゃっくり"
+    ],
+    "queries": [
+     "ノア トッポッキ",
+     "ノア しゃっくり"
+    ]
+   },
+   "en": {
+    "summary": "One bite of spicy tteokbokki gave Noah hiccups. Hamin looked it up and explains that his diaphragm went “Ack, hot!” and spasmed",
+    "keywords": [
+     "tteokbokki",
+     "hiccups"
+    ],
+    "queries": [
+     "Noah tteokbokki",
+     "Noah hiccups"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞一吃辣炒年糕就打嗝，河玟查了原因，說明是橫膈膜被「好辣！」嚇到而痙攣",
+    "keywords": [
+     "辣炒年糕",
+     "打嗝"
+    ],
+    "queries": [
+     "諾亞 辣炒年糕",
+     "諾亞 打嗝"
     ]
    }
   },
@@ -531,81 +697,112 @@
   },
   {
    "start": 2405,
-   "ko": "노아와 하민이 냉두부가 아이스 된장찌개에 들어 있다고 농담한다",
+   "ko": "냉두부는 아이스 된장찌개에 들어 있다고 우긴 노아가 안 먹어 봤으면 말을 말라고 하민에게 핀잔을 주고 플리의 호응에 흐뭇해한다",
    "ja": {
-    "summary": "ノアとハミンが冷奴はアイス味噌チゲに入っていると冗談を言う",
+    "summary": "冷やし豆腐はアイステンジャンチゲに入っていると言い張るノアが、食べたことがないなら黙っていろとハミンに言い、PLLIの反応に満足する",
     "keywords": [
-     "冷奴",
-     "アイス味噌チゲ",
-     "給食ワールドカップ"
+     "アイステンジャンチゲ",
+     "ノスライティング"
     ],
     "queries": [
-     "ノア アイス味噌チゲ",
-     "ハミン 冷奴"
+     "ノア アイステンジャンチゲ",
+     "ノア ノスライティング"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin joke that cold tofu goes into iced soybean paste stew",
+    "summary": "Chilled tofu goes in iced doenjang stew, Noah maintains. If you haven’t tried it, don’t comment, he tells Hamin, and beams as PLLI play along",
     "keywords": [
-     "cold tofu",
-     "iced doenjang jjigae",
-     "school lunch"
+     "iced doenjang stew",
+     "Noslighting"
     ],
     "queries": [
-     "Noah iced stew",
-     "Hamin cold tofu"
+     "Noah iced doenjang stew",
+     "Noah Noslighting"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟開玩笑說冷豆腐是加在冰大醬湯裡的",
+    "summary": "諾亞硬說冷豆腐會放在冰大醬湯裡，還叫河玟沒吃過就別說話，看到PLLI附和很滿意",
     "keywords": [
-     "冷豆腐",
      "冰大醬湯",
-     "營養午餐世界盃"
+     "Noslighting"
     ],
     "queries": [
      "諾亞 冰大醬湯",
-     "河玟 冷豆腐"
+     "諾亞 Noslighting"
     ]
    }
   },
   {
    "start": 2532,
-   "ko": "노아와 하민이 조금만 먹어도 배부른 느낌을 물린다고 해야 하는지 고민한다",
+   "ko": "치즈를 조금만 먹어도 물린다는 하민의 말에 노아가 못 알아들은 듯 멍하니 있자 하민이 오늘 제 말 알아듣고는 있냐고 묻는다",
    "ja": {
-    "summary": "ハミンが少し食べただけでお腹いっぱいになる感覚を「くどい」と言うべきか迷う",
+    "summary": "チーズは少し食べるだけで飽きるというハミンの話にノアがぼんやりしていると、ハミンが今日の自分の話はわかっているのかと聞く",
     "keywords": [
-     "満腹感",
-     "くどい",
-     "給食ワールドカップ"
+     "チーズ",
+     "かみ合わない会話"
     ],
     "queries": [
-     "ハミン 満腹感",
-     "ノア チーズラーメン"
+     "ハミン チーズ",
+     "ハミン かみ合わない会話"
     ]
    },
    "en": {
-    "summary": "Hamin wonders if “getting sick of it” is the right way to describe getting full fast",
+    "summary": "Hamin explains that a little cheese is enough to put him off, and Noah looks so blank that Hamin asks whether he’s following anything he says today",
     "keywords": [
-     "fullness",
-     "greasy",
-     "school lunch world cup"
+     "cheese",
+     "not following"
     ],
     "queries": [
-     "Hamin gets full fast",
-     "Noah cheese ramen"
+     "Hamin cheese",
+     "Hamin not following"
     ]
    },
    "tw": {
-    "summary": "河玟煩惱吃一點就飽的感覺是不是該用「膩」來形容",
+    "summary": "河玟說起司吃一點就膩，諾亞一臉茫然，河玟忍不住問他今天到底有沒有聽懂自己的話",
     "keywords": [
-     "飽足感",
-     "膩",
-     "營養午餐世界盃"
+     "起司",
+     "雞同鴨講"
     ],
     "queries": [
-     "河玟 容易飽",
-     "諾亞 起司拉麵"
+     "河玟 起司",
+     "河玟 雞同鴨講"
+    ]
+   }
+  },
+  {
+   "start": 2679,
+   "ko": "핫도그의 피클을 본 노아가 할머니 성대모사 밈을 선보이는데 하민이 못 알아듣자 이런 짤 좀 챙겨 보라고 하고 하민은 몰라도 된다고 한다",
+   "ja": {
+    "summary": "ホットドッグのピクルスを見たノアがおばあさんのネタをまねるが、ハミンに通じず、こういうネタは見ておけと言い、ハミンは遠慮する",
+    "keywords": [
+     "おばあさんのネタ",
+     "モノマネ"
+    ],
+    "queries": [
+     "ノア おばあさんのネタ",
+     "ノア モノマネ"
+    ]
+   },
+   "en": {
+    "summary": "Noah does a famous internet grandma impression, which Hamin doesn’t get. Keep up with memes, Noah advises. That’s quite all right, says Hamin",
+    "keywords": [
+     "grandma meme",
+     "impression"
+    ],
+    "queries": [
+     "Noah grandma meme",
+     "Noah impression"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞模仿網路老奶奶迷因，河玟卻聽不懂，被勸說這種迷因要多看，河玟說不用教我沒關係",
+    "keywords": [
+     "奶奶迷因",
+     "模仿"
+    ],
+    "queries": [
+     "諾亞 奶奶迷因",
+     "諾亞 模仿"
     ]
    }
   },
@@ -686,6 +883,43 @@
     "queries": [
      "諾亞 烤肉醬",
      "河玟 口味"
+    ]
+   }
+  },
+  {
+   "start": 3008,
+   "ko": "운동인은 스팸을 멀리해야 한다던 노아가 광고가 들어올 수 있다며 태도를 바꿔 스팸을 고르고 슬레이트까지 치며 다시 찍는다",
+   "ja": {
+    "summary": "運動する人はスパムを避けるべきだと言っていたノアが、CMが来るかもしれないと態度を変えてスパムを選び、カチンコまで鳴らして撮り直す",
+    "keywords": [
+     "スパム",
+     "CM狙い"
+    ],
+    "queries": [
+     "ノア スパム",
+     "ノア CM狙い"
+    ]
+   },
+   "en": {
+    "summary": "Those who train must avoid Spam, lectured Noah. Then he remembers a sponsor might be watching, picks Spam, and reshoots the scene with a clapperboard",
+    "keywords": [
+     "Spam",
+     "ad hopes"
+    ],
+    "queries": [
+     "Noah Spam",
+     "Noah ad hopes"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞本來說健身的人要遠離午餐肉，想到可能有廣告找上門，立刻改口選午餐肉，還打場記板重拍",
+    "keywords": [
+     "午餐肉",
+     "想接廣告"
+    ],
+    "queries": [
+     "諾亞 午餐肉",
+     "諾亞 想接廣告"
     ]
    }
   },
@@ -772,6 +1006,43 @@
    }
   },
   {
+   "start": 3348,
+   "ko": "체육 시간에 농구를 했다는 노아가 공중부양으로 날아가 덩크를 하면 난리가 났다고 자랑하자 하민이 퇴학당한 건 아니냐고 묻는다",
+   "ja": {
+    "summary": "体育でバスケをしたノアが、空中浮遊で飛んでダンクを決めると大騒ぎになったと自慢し、ハミンが退学になったのではと聞く",
+    "keywords": [
+     "バスケ",
+     "ダンク"
+    ],
+    "queries": [
+     "ノア バスケ",
+     "ノア ダンク"
+    ]
+   },
+   "en": {
+    "summary": "In PE, Noah would levitate to the hoop and dunk, and the place went wild. You didn’t get expelled, did you? asks Hamin",
+    "keywords": [
+     "basketball",
+     "dunk"
+    ],
+    "queries": [
+     "Noah basketball",
+     "Noah dunk"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞炫耀體育課打籃球時用浮空術飛起來灌籃，全場轟動，河玟問他沒被退學吧",
+    "keywords": [
+     "籃球",
+     "灌籃"
+    ],
+    "queries": [
+     "諾亞 籃球",
+     "諾亞 灌籃"
+    ]
+   }
+  },
+  {
    "start": 3422,
    "ko": "노아와 하민이 친구들 앞에서 부른 노래에 만점과 A+를 준다",
    "ja": {
@@ -854,122 +1125,187 @@
    }
   },
   {
-   "start": 3751,
-   "ko": "예준이 거짓말하면 너무 티가 나는 형으로 꼽힌다",
+   "start": 3660,
+   "ko": "예준이 팬카페에 연어를 먹지 말라고 글을 올리자 노아가 저 말에 속지 말라며 예준이야말로 연어 킬러라고 폭로한다",
    "ja": {
-    "summary": "イェジュンが嘘をつくとすぐに顔に出てバレる兄として挙げられる",
+    "summary": "イェジュンがファンカフェに鮭を食べないでと書き込むと、ノアがだまされるな、イェジュンこそ鮭キラーだと暴露する",
     "keywords": [
-     "嘘",
-     "表情",
-     "バレる"
+     "イェジュン",
+     "サーモン好き"
     ],
     "queries": [
-     "イェジュン 嘘 バレる",
-     "ハミン イェジュン 嘘"
+     "ノア イェジュン",
+     "ノア サーモン好き"
     ]
    },
    "en": {
-    "summary": "Yejun is named as the member who makes it way too obvious when he lies",
+    "summary": "Yejun posts to the fan cafe begging them not to eat salmon. Don’t be fooled, says Noah, since Yejun is the real salmon killer",
     "keywords": [
-     "lie",
-     "expression",
-     "obvious"
+     "Yejun",
+     "salmon killer"
     ],
     "queries": [
-     "Yejun obvious liar",
-     "Hamin Yejun lie"
+     "Noah Yejun",
+     "Noah salmon killer"
     ]
    },
    "tw": {
-    "summary": "藝俊被點名是說謊時太容易被看出來的哥哥",
+    "summary": "藝俊在粉絲咖啡館留言叫大家別吃鮭魚，諾亞爆料別被騙，藝俊才是鮭魚殺手",
     "keywords": [
-     "說謊",
-     "表情",
-     "破綻"
+     "藝俊",
+     "鮭魚殺手"
     ],
     "queries": [
-     "藝俊 說謊 破綻",
-     "河玟 藝俊 說謊"
+     "諾亞 藝俊",
+     "諾亞 鮭魚殺手"
     ]
    }
   },
   {
-   "start": 3984,
-   "ko": "노아와 하민이 옆에 앉은 멤버가 불편할까 봐 앞으로 나왔다고 설명한다",
+   "start": 3728,
+   "ko": "하민이 칠판에 그린 자기 얼굴에 누가 자꾸 점을 찍어 범인을 추적했더니 눈도 못 마주치는 예준이었다며 거짓말하면 너무 티가 난다고 한다",
    "ja": {
-    "summary": "ノアとハミンが、隣に座ったメンバーが窮屈じゃないよう前に出たんだと説明する",
+    "summary": "黒板に描いた自分の顔に誰かが点を描き続けるので犯人を捜すと、目も合わせられないイェジュンだったと、うそがばればれだと話す",
     "keywords": [
-     "チッケム",
-     "席",
-     "配慮"
+     "黒板の絵",
+     "犯人捜し"
     ],
     "queries": [
-     "ノア チッケム 配慮",
-     "ハミン 席"
+     "ハミン 黒板の絵",
+     "ハミン 犯人捜し"
     ]
    },
    "en": {
-    "summary": "Noah and Hamin explain they scooted forward so the member sitting beside them wouldn’t feel cramped",
+    "summary": "Someone kept adding a mole to Hamin’s self-portrait on the blackboard. The culprit was Yejun, who couldn’t meet his eyes and is hopeless at lying",
     "keywords": [
-     "fancam",
-     "seat",
-     "considerate"
+     "blackboard drawing",
+     "culprit"
     ],
     "queries": [
-     "Noah fancam seat",
-     "Hamin scooted forward"
+     "Hamin blackboard drawing",
+     "Hamin culprit"
     ]
    },
    "tw": {
-    "summary": "諾亞和河玟解釋是怕旁邊的成員不舒服才往前坐的",
+    "summary": "河玟畫在黑板上的自畫像一直被人點痣，追查後發現是不敢對視的藝俊，說他一說謊就露餡",
     "keywords": [
-     "直拍",
-     "座位",
-     "體貼"
+     "黑板畫",
+     "抓犯人"
     ],
     "queries": [
-     "諾亞 直拍 體貼",
-     "河玟 座位"
+     "河玟 黑板畫",
+     "河玟 抓犯人"
+    ]
+   }
+  },
+  {
+   "start": 3969,
+   "ko": "직캠에서 원래 뒤에 서 있어야 할 밤비가 힘들어서 노아 옆에 슬쩍 앉는 바람에 노아가 앞으로 나와 자리를 내줬다고 생색낸다",
+   "ja": {
+    "summary": "チッケムで本来は後ろに立つはずのバンビが疲れてそっと隣に座り、ノアが前に出て席を譲ったのだと恩を着せる",
+    "keywords": [
+     "チッケム",
+     "席を譲る"
+    ],
+    "queries": [
+     "ノア チッケム",
+     "ノア 席を譲る"
+    ]
+   },
+   "en": {
+    "summary": "Bamby was supposed to stand at the back, but got tired and sneaked a seat beside Noah, who points out how kindly he scooted forward",
+    "keywords": [
+     "fancam",
+     "giving up the seat"
+    ],
+    "queries": [
+     "Noah fancam",
+     "Noah giving up the seat"
+    ]
+   },
+   "tw": {
+    "summary": "直拍中本該站在後面的斑比累到偷偷坐到諾亞旁邊，諾亞邀功說自己往前挪位讓他坐",
+    "keywords": [
+     "直拍",
+     "讓座"
+    ],
+    "queries": [
+     "諾亞 直拍",
+     "諾亞 讓座"
     ]
    }
   },
   {
    "start": 4142,
-   "ko": "노아와 하민이 혼자만 손이 아래에서 위로 올라가는 순간을 찾아낸다",
+   "ko": "직캠에서 예준 혼자 손이 아래에서 위로 올라가고 4위와 5위는 다리도 안 모았다고 노아가 꼼꼼히 지적하자 하민이 조금씩 고치면 된다고 감싼다",
    "ja": {
-    "summary": "ノアが、イェジュンだけ手が下から上に上がっている瞬間を見つける",
+    "summary": "チッケムでイェジュンだけ手が下から上に動き、4位と5位は脚もそろっていないとノアが細かく指摘し、ハミンが少しずつ直せばいいとかばう",
     "keywords": [
-     "手の動き",
-     "方向",
-     "チッケム"
+     "チッケム",
+     "ダンス序列"
     ],
     "queries": [
-     "ノア 手の動き チッケム",
-     "イェジュン 方向"
+     "ノア チッケム",
+     "ノア ダンス序列"
     ]
    },
    "en": {
-    "summary": "Noah spots the moment where only Yejun’s hand goes up from the bottom instead of down",
+    "summary": "Noah scrutinizes the fancam. Yejun’s hand alone goes upward, and fourth and fifth place didn’t close their legs. Little by little, soothes Hamin",
     "keywords": [
-     "hand move",
-     "direction",
-     "fancam"
+     "fancam",
+     "dance ranking"
     ],
     "queries": [
-     "Noah hand direction",
-     "Yejun fancam mistake"
+     "Noah fancam",
+     "Noah dance ranking"
     ]
    },
    "tw": {
-    "summary": "諾亞抓到只有藝俊的手是從下往上舉的瞬間",
+    "summary": "諾亞仔細檢討直拍，只有藝俊的手由下往上，第四、五名腳也沒併攏，河玟打圓場說慢慢改就好",
     "keywords": [
-     "手勢",
-     "方向",
-     "直拍"
+     "直拍",
+     "舞蹈排名"
     ],
     "queries": [
-     "諾亞 手勢 方向",
-     "藝俊 直拍 失誤"
+     "諾亞 直拍",
+     "諾亞 舞蹈排名"
+    ]
+   }
+  },
+  {
+   "start": 4364,
+   "ko": "춤 지적을 보던 예준이 내 느낌이고 그루브이자 레이백이라며 흉부 욕하지 말라는 댓글을 줄줄이 달아 결국 인정받는다",
+   "ja": {
+    "summary": "ダンスの指摘を見ていたイェジュンが、これは自分の感じでグルーヴでレイバックだ、胸の悪口を言うなとコメントを連投し、ついに認めてもらう",
+    "keywords": [
+     "イェジュン",
+     "グルーヴ"
+    ],
+    "queries": [
+     "ノア イェジュン",
+     "ノア グルーヴ"
+    ]
+   },
+   "en": {
+    "summary": "Watching himself be critiqued, Yejun floods in with comments. It’s my feel, my groove, it’s laid back, and leave my chest alone! They give in",
+    "keywords": [
+     "Yejun",
+     "groove"
+    ],
+    "queries": [
+     "Noah Yejun",
+     "Noah groove"
+    ]
+   },
+   "tw": {
+    "summary": "看到自己跳舞被檢討，藝俊連發留言說這是我的感覺、我的groove、是laid back、別罵我的胸，最後獲得認可",
+    "keywords": [
+     "藝俊",
+     "groove"
+    ],
+    "queries": [
+     "諾亞 藝俊",
+     "諾亞 groove"
     ]
    }
   },
@@ -1100,6 +1436,43 @@
    }
   },
   {
+   "start": 4938,
+   "ko": "사라질까 부분을 아무리 가르쳐도 어색하던 예준에게 하민이 그냥 지나가라고 한 뒤 앞을 막아 자연스러운 동작을 끌어냈다고 한다",
+   "ja": {
+    "summary": "どう教えてもぎこちないイェジュンに、ハミンがただ通り過ぎてと言ってから前をふさぎ、自然な動きを引き出したと話す",
+    "keywords": [
+     "イェジュン",
+     "振り付け秘話"
+    ],
+    "queries": [
+     "ハミン イェジュン",
+     "ハミン 振り付け秘話"
+    ]
+   },
+   "en": {
+    "summary": "However Hamin taught the move, Yejun stayed stiff as a penguin. So he told him to just walk past, then blocked him, and out came the natural motion",
+    "keywords": [
+     "Yejun",
+     "choreography story"
+    ],
+    "queries": [
+     "Hamin Yejun",
+     "Hamin choreography story"
+    ]
+   },
+   "tw": {
+    "summary": "怎麼教藝俊都很僵硬，河玟就叫他直接走過去，再突然擋住，才引出自然的動作",
+    "keywords": [
+     "藝俊",
+     "編舞花絮"
+    ],
+    "queries": [
+     "河玟 藝俊",
+     "河玟 編舞花絮"
+    ]
+   }
+  },
+  {
    "start": 4940,
    "ko": "노아와 하민이 몸만 틀고 손을 미리 내미는 타이밍을 짚는다",
    "ja": {
@@ -1182,6 +1555,43 @@
     "queries": [
      "諾亞 UFO 舞台",
      "河玟 外星 UFO"
+    ]
+   }
+  },
+  {
+   "start": 5165,
+   "ko": "지하철 안무 회의에서 노아가 달리는 열차 창문을 뚫고 나오자는 아이디어를 냈다가 하민에게 지금 달리는 중인데 어떻게 나오냐는 말을 들었다고 한다",
+   "ja": {
+    "summary": "地下鉄の振り付け会議で、ノアが走る電車の窓を突き破って出る案を出し、ハミンに走行中なのにどうやって出るのかと言われたと話す",
+    "keywords": [
+     "地下鉄の振り",
+     "アイデア会議"
+    ],
+    "queries": [
+     "ハミン 地下鉄の振り",
+     "ハミン アイデア会議"
+    ]
+   },
+   "en": {
+    "summary": "For the subway scene, Noah pitched bursting out through the window. The train’s moving, how would you do that? objected Hamin",
+    "keywords": [
+     "subway move",
+     "brainstorm"
+    ],
+    "queries": [
+     "Hamin subway move",
+     "Hamin brainstorm"
+    ]
+   },
+   "tw": {
+    "summary": "討論地鐵編舞時，諾亞提議從行駛中的列車窗戶衝出來，被河玟吐槽車還在開要怎麼出來",
+    "keywords": [
+     "地鐵舞步",
+     "點子會議"
+    ],
+    "queries": [
+     "河玟 地鐵舞步",
+     "河玟 點子會議"
     ]
    }
   },
@@ -1506,6 +1916,43 @@
    }
   },
   {
+   "start": 6647,
+   "ko": "스모크 안무를 외우려고 노아가 갈까 말까 놔라 내가 놨다라는 자기만의 구호를 붙이며 동작을 익힌다",
+   "ja": {
+    "summary": "「Smoke」の振り付けを覚えようと、ノアが「行こうか、やめようか、放せ、自分で放す」という独自の掛け声をつけて動きを身につける",
+    "keywords": [
+     "「Smoke」",
+     "振り覚え"
+    ],
+    "queries": [
+     "ノア 「Smoke」",
+     "ノア 振り覚え"
+    ]
+   },
+   "en": {
+    "summary": "To memorize “Smoke,” Noah narrates the steps to himself. Should I go, should I not, let go, fine, I’ll let go",
+    "keywords": [
+     "Smoke",
+     "memorizing steps"
+    ],
+    "queries": [
+     "Noah Smoke",
+     "Noah memorizing steps"
+    ]
+   },
+   "tw": {
+    "summary": "為了背〈Smoke〉的舞步，諾亞自創口訣「要走、不走、放開、我自己放」來記動作",
+    "keywords": [
+     "〈Smoke〉",
+     "背舞步"
+    ],
+    "queries": [
+     "諾亞 〈Smoke〉",
+     "諾亞 背舞步"
+    ]
+   }
+  },
+  {
    "start": 6699,
    "ko": "노아가 두 번째부터 정신 차리라는 주문을 받는다",
    "ja": {
@@ -1546,42 +1993,39 @@
    }
   },
   {
-   "start": 6972,
-   "ko": "노아가 머리로는 동작을 알겠다고 말한다",
+   "start": 6921,
+   "ko": "스모크 안무를 원래 속도로 추던 노아가 머리로는 아는데 헷갈린다고 외치고 하민은 할아버지라고 놀리다가도 잘했다고 다독인다",
    "ja": {
-    "summary": "ノアが頭では動きがわかったと話す",
+    "summary": "「Smoke」を原曲の速さで踊ったノアが、頭ではわかるのに混乱すると叫び、ハミンはおじいさんとからかいつつもよくやったと励ます",
     "keywords": [
-     "頭",
-     "体",
-     "暗記"
+     "「Smoke」",
+     "おじいさん"
     ],
     "queries": [
-     "ノア 頭 動き",
-     "ノア 暗記"
+     "ノア 「Smoke」",
+     "ノア おじいさん"
     ]
    },
    "en": {
-    "summary": "Noah says he understands the moves in his head now",
+    "summary": "Dancing “Smoke” at full speed, Noah cries that his head knows it but he’s lost. Hamin had called him grandpa, yet tells him he did great",
     "keywords": [
-     "head",
-     "body",
-     "memorize"
+     "Smoke",
+     "grandpa"
     ],
     "queries": [
-     "Noah knows in head",
-     "Noah dance memory"
+     "Noah Smoke",
+     "Noah grandpa"
     ]
    },
    "tw": {
-    "summary": "諾亞說腦袋已經知道動作怎麼跳了",
+    "summary": "諾亞用原速跳〈Smoke〉，大喊腦袋懂但身體搞混，河玟雖然笑他是爺爺，還是鼓勵他跳得很好",
     "keywords": [
-     "腦袋",
-     "身體",
-     "記憶"
+     "〈Smoke〉",
+     "爺爺"
     ],
     "queries": [
-     "諾亞 腦袋 記得",
-     "諾亞 動作 記憶"
+     "諾亞 〈Smoke〉",
+     "諾亞 爺爺"
     ]
    }
   },
@@ -1627,42 +2071,38 @@
   },
   {
    "start": 7222,
-   "ko": "노아가 자기 이름이 곧 장르라는 평과 노르신이라는 별명을 얻는다",
+   "ko": "스모크를 춘 노아가 노르신이라는 별명에 이어 훈제 연어라는 말까지 듣자 빨리 익으라고 받아치며 연습해서 보여 주겠다고 한다",
    "ja": {
-    "summary": "ノアが「自分の名前がそのままジャンル」という評価と「ノルシン」というあだ名を得る",
+    "summary": "「Smoke」を踊ったノアが「ノルシン（ノア＋お年寄り）」に続き燻製サーモンとまで言われ、練習して見せると約束する",
     "keywords": [
-     "ジャンル",
      "ノルシン",
-     "あだ名",
-     "Noreushin"
+     "燻製サーモン"
     ],
     "queries": [
-     "ノア ジャンル ノア",
-     "ノア ノルシン あだ名"
+     "ノア ノルシン",
+     "ノア 燻製サーモン"
     ]
    },
    "en": {
-    "summary": "Noah gets praised as his own genre and earns the nickname “Noreushin” (Noah + elder)",
+    "summary": "After “Smoke,” comments dub Noah “Noreushin,” an elderly Noah, and even smoked salmon. He vows to practice and show them properly",
     "keywords": [
-     "genre",
      "Noreushin",
-     "nickname"
+     "smoked salmon"
     ],
     "queries": [
-     "Noah own genre",
-     "Noah Noreushin nickname"
+     "Noah Noreushin",
+     "Noah smoked salmon"
     ]
    },
    "tw": {
-    "summary": "諾亞獲得「名字本身就是一種風格」的評價和「Noreushin」的綽號",
+    "summary": "跳完〈Smoke〉的諾亞被叫「諾老先生」，還被說成煙燻鮭魚，他承諾會練好再秀一次",
     "keywords": [
-     "風格",
-     "Noreushin",
-     "綽號"
+     "諾老先生",
+     "煙燻鮭魚"
     ],
     "queries": [
-     "諾亞 風格 諾亞",
-     "諾亞 Noreushin 綽號"
+     "諾亞 諾老先生",
+     "諾亞 煙燻鮭魚"
     ]
    }
   },

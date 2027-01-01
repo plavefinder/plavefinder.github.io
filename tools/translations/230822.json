@@ -43,6 +43,43 @@
    }
   },
   {
+   "start": 202,
+   "ko": "은호가 티저를 기다리다 심심해서 그 짧은 틈에 플리에게 노래나 들려주자며 10분 만에 록 버전 커버를 녹음했다고 한다",
+   "ja": {
+    "summary": "ウノが、ティーザーを待つ間ひまだったので、その短い時間にPLLIに歌を聴かせようと10分でロック版カバーを録音したと話す",
+    "keywords": [
+     "カバー",
+     "10分で録音"
+    ],
+    "queries": [
+     "ウノ カバー",
+     "ウノ 10分で録音"
+    ]
+   },
+   "en": {
+    "summary": "Waiting for the teaser and bored, Eunho used the gap to record a rock-style cover for PLLI in about ten minutes",
+    "keywords": [
+     "cover",
+     "ten minutes"
+    ],
+    "queries": [
+     "Eunho cover",
+     "Eunho ten minutes"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說等預告片太無聊，想說趁空檔唱歌給PLLI聽，10分鐘就錄好搖滾版翻唱",
+    "keywords": [
+     "翻唱",
+     "10分鐘"
+    ],
+    "queries": [
+     "銀虎 翻唱",
+     "銀虎 10分鐘"
+    ]
+   }
+  },
+  {
    "start": 232,
    "ko": "하민이 칭찬 감옥에 가두라는 팬의 반응이 나온다",
    "ja": {
@@ -125,45 +162,76 @@
    }
   },
   {
-   "start": 418,
-   "ko": "은호가 회색 머리를 한 늑대로 소개된다",
+   "start": 384,
+   "ko": "배우 정유미가 플레이브 노래를 SNS에 올려 준 소식에 하민과 은호가 존재를 아시는지 모르겠다며 공손하게 자기소개를 한다",
    "ja": {
-    "summary": "ウノ、グレーの髪のオオカミとして紹介される",
+    "summary": "俳優チョン・ユミがSNSにPLAVEの曲を載せてくれたと聞き、ハミンとウノが、自分たちをご存じかわからないがと丁寧に自己紹介する",
     "keywords": [
-     "グレーの髪",
-     "オオカミ",
-     "灰色の髪",
-     "ウルフヘア"
+     "SNS",
+     "自己紹介"
     ],
     "queries": [
-     "ウノ グレーの髪 オオカミ",
-     "ウノ グレーの髪 灰色の髪"
+     "ハミン SNS",
+     "ハミン 自己紹介"
     ]
    },
    "en": {
-    "summary": "Eunho is introduced as a gray-haired wolf",
+    "summary": "Actor Jung Yu-mi posted a PLAVE song on social media, so Hamin and Eunho introduce themselves to her, very politely, in case she’s watching",
     "keywords": [
-     "gray-haired wolf",
-     "gray hair",
-     "wolf",
-     "wolf look"
+     "social media",
+     "self-introduction"
     ],
     "queries": [
-     "Eunho gray-haired wolf gray hair",
-     "Eunho wolf gray hair"
+     "Hamin social media",
+     "Hamin self-introduction"
     ]
    },
    "tw": {
-    "summary": "銀虎被介紹成灰髮狼",
+    "summary": "得知演員鄭有美在SNS分享了PLAVE的歌，河玟和銀虎說不知道您認不認識我們，恭敬地自我介紹",
     "keywords": [
-     "灰髮狼",
-     "灰髮",
-     "狼",
-     "狼造型"
+     "SNS",
+     "自我介紹"
     ],
     "queries": [
-     "銀虎 狼 灰髮",
-     "銀虎 灰髮狼 狼造型"
+     "河玟 SNS",
+     "河玟 自我介紹"
+    ]
+   }
+  },
+  {
+   "start": 535,
+   "ko": "직원들이 야근하는 걸 보고 눈물이 앞을 가렸다던 은호가 진짜 울었냐는 하민의 추궁에 곧바로 거짓방송이라고 인정한다",
+   "ja": {
+    "summary": "スタッフの残業を見て涙で前が見えなかったと言うウノが、本当に泣いたのかとハミンに追及され、すぐ嘘配信だと認める",
+    "keywords": [
+     "嘘配信",
+     "涙"
+    ],
+    "queries": [
+     "ウノ 嘘配信",
+     "ウノ 涙"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says tears blinded him when he saw the staff working late. Did he really cry? asks Hamin, and Eunho folds at once",
+    "keywords": [
+     "fake stream",
+     "tears"
+    ],
+    "queries": [
+     "Eunho fake stream",
+     "Eunho tears"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說看到員工加班，淚水模糊了視線，被河玟追問真的哭了嗎，馬上承認是假直播",
+    "keywords": [
+     "假直播",
+     "眼淚"
+    ],
+    "queries": [
+     "銀虎 假直播",
+     "銀虎 眼淚"
     ]
    }
   },
@@ -286,6 +354,80 @@
     "queries": [
      "諾亞 健身房 保齡球",
      "諾亞 健身房 運動話題"
+    ]
+   }
+  },
+  {
+   "start": 917,
+   "ko": "케이콘에서 인터뷰한 PD의 멘트를 통째로 외운 은호가 표정과 말투까지 살려 성대모사를 하자 하민이 너무 비슷하다며 웃는다",
+   "ja": {
+    "summary": "KCONでインタビューを受けたPDのコメントを丸暗記したウノが、表情と口調まで再現してモノマネし、ハミンが似すぎだと笑う",
+    "keywords": [
+     "モノマネ",
+     "KCON"
+    ],
+    "queries": [
+     "ウノ モノマネ",
+     "ウノ KCON"
+    ]
+   },
+   "en": {
+    "summary": "Eunho has memorized their PD’s KCON interview and recreates it, expression and all. It’s so close that Hamin cracks up",
+    "keywords": [
+     "impression",
+     "KCON"
+    ],
+    "queries": [
+     "Eunho impression",
+     "Eunho KCON"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把PD在KCON受訪的內容整段背下來，連表情語氣都模仿，河玟笑說太像了",
+    "keywords": [
+     "模仿",
+     "KCON"
+    ],
+    "queries": [
+     "銀虎 模仿",
+     "銀虎 KCON"
+    ]
+   }
+  },
+  {
+   "start": 986,
+   "ko": "볼링을 치러 가서 예준은 닌텐도 게임과 똑같은 자세로 공을 굴렸고 노아는 은호가 몸으로 잘하는 걸 드디어 찾았다고 놀렸다고 한다",
+   "ja": {
+    "summary": "ボウリングに行って、イェジュンはゲームとまったく同じフォームで投げ、ノアはウノが体を使って得意なことをついに見つけたとからかったと話す",
+    "keywords": [
+     "ボウリング",
+     "ゲームのフォーム"
+    ],
+    "queries": [
+     "ハミン ボウリング",
+     "ハミン ゲームのフォーム"
+    ]
+   },
+   "en": {
+    "summary": "On their bowling outing Yejun rolled exactly like a video game character, and Noah announced they’d finally found something physical Eunho is good at",
+    "keywords": [
+     "bowling",
+     "video game form"
+    ],
+    "queries": [
+     "Hamin bowling",
+     "Hamin video game form"
+    ]
+   },
+   "tw": {
+    "summary": "大家去打保齡球，藝俊的姿勢和電玩一模一樣，諾亞則笑說終於找到銀虎身體擅長的事",
+    "keywords": [
+     "保齡球",
+     "電玩姿勢"
+    ],
+    "queries": [
+     "河玟 保齡球",
+     "河玟 電玩姿勢"
     ]
    }
   },
@@ -533,117 +675,112 @@
   },
   {
    "start": 1495,
-   "ko": "은호가 뮤직비디오에서 탔던 빨간 오토바이를 언급한다",
+   "ko": "티저에서 빨간 자전거를 타고 가는 은호를 본 하민이 나중에 빨간 오토바이로 업그레이드된 거냐고 묻자 은호는 달릴 때 보인 허리는 코어 운동 덕분이라고 자랑한다",
    "ja": {
-    "summary": "ウノ、MVで乗った赤いバイクについて触れる",
+    "summary": "ティーザーで赤い自転車に乗るウノを見て、ハミンが後に赤いバイクに格上げされたのかと聞き、ウノはちらっと見えた腰は体幹トレのおかげだと自慢する",
     "keywords": [
-     "赤いバイク",
-     "MVの小ネタ"
+     "ティーザー",
+     "自転車"
     ],
     "queries": [
-     "ウノ 赤いバイク MVの小ネタ",
-     "ウノ 赤いバイク"
+     "ウノ ティーザー",
+     "ウノ 自転車"
     ]
    },
    "en": {
-    "summary": "Eunho mentions the red motorcycle he rode in the music video",
+    "summary": "In the teaser Eunho rides a red bicycle. Did he later upgrade to the red motorbike? asks Hamin, while Eunho credits his core workouts for that glimpse of waist",
     "keywords": [
-     "red motorcycle",
-     "music video details"
+     "teaser",
+     "bicycle"
     ],
     "queries": [
-     "Eunho red motorcycle music video details",
-     "Eunho red motorcycle"
+     "Eunho teaser",
+     "Eunho bicycle"
     ]
    },
    "tw": {
-    "summary": "銀虎提到MV裡騎的紅色機車",
+    "summary": "看到預告片裡騎紅色腳踏車的銀虎，河玟問後來是升級成紅色機車嗎，銀虎炫耀露出的腰是核心訓練的成果",
     "keywords": [
-     "紅色機車",
-     "MV細節"
+     "預告片",
+     "腳踏車"
     ],
     "queries": [
-     "銀虎 紅色機車 MV細節",
-     "銀虎 紅色機車"
+     "銀虎 預告片",
+     "銀虎 腳踏車"
     ]
    }
   },
   {
    "start": 1560,
-   "ko": "은호가 오토바이로 바지락칼국수 오픈런을 간다는 팬들의 해석을 소개한다",
+   "ko": "티저에서 자전거를 버리고 급히 뛰어가는 장면을 두고 바지락칼국수 오픈런이라는 팬들의 해석이 쏟아지자 은호가 아니라며 억울해한다",
    "ja": {
-    "summary": "ウノ、バイクでアサリカルグクスの開店待ちに行くというファンの解釈を紹介",
+    "summary": "ティーザーで自転車を捨てて走る場面を、アサリカルグクスの開店ダッシュだと解釈するコメントが殺到し、ウノが違うと悔しがる",
     "keywords": [
-     "アサリカルグクス",
-     "MVの小ネタ",
-     "赤いバイク"
+     "ティーザー",
+     "開店ダッシュ"
     ],
     "queries": [
-     "ウノ アサリカルグクス MVの小ネタ",
-     "ウノ アサリカルグクス"
+     "ウノ ティーザー",
+     "ウノ 開店ダッシュ"
     ]
    },
    "en": {
-    "summary": "Eunho shares fans’ theory that his motorcycle ride was for an opening-time clam kalguksu run",
+    "summary": "Fans decide that Eunho ditching his bike and sprinting in the teaser is an opening-time dash for clam kalguksu, which he protests is not it",
     "keywords": [
-     "opening-time clam kalguksu run",
-     "music video details",
-     "clam kalguksu",
-     "red motorcycle"
+     "teaser",
+     "opening-time dash"
     ],
     "queries": [
-     "Eunho opening-time clam kalguksu run music video details",
-     "Eunho opening-time clam kalguksu run"
+     "Eunho teaser",
+     "Eunho opening-time dash"
     ]
    },
    "tw": {
-    "summary": "銀虎介紹粉絲解讀成騎機車去搶吃蛤蜊刀切麵頭香",
+    "summary": "預告片中銀虎丟下腳踏車狂奔，留言全說是去搶蛤蜊刀削麵開門，銀虎喊冤說才不是",
     "keywords": [
-     "機車",
-     "蛤蜊刀切麵",
-     "MV細節",
-     "紅色機車"
+     "預告片",
+     "開店衝刺"
     ],
     "queries": [
-     "銀虎 機車 蛤蜊刀切麵",
-     "銀虎 機車 MV細節"
+     "銀虎 預告片",
+     "銀虎 開店衝刺"
     ]
    }
   },
   {
-   "start": 1672,
-   "ko": "밤비가 요즘 장난에 별로 반응하지 않아 새 콘텐츠가 필요한 상대로 언급된다",
+   "start": 1643,
+   "ko": "티저에서 우는 밤비를 본 은호가 은호가 때렸다고 엄마한테 이르는 표정이라고 놀리자 하민은 요즘 밤비에게 그런 장난은 타격이 없다고 알려 준다",
    "ja": {
-    "summary": "バンビ、最近いたずらに反応しないため新しいからかいネタが必要だと言われる",
+    "summary": "ティーザーで泣くバンビを見たウノが、ウノに叩かれたと母に言いつける顔だとからかい、ハミンは最近その手のいじりはバンビに効かないと教える",
     "keywords": [
-     "からかいネタ",
-     "MVの小ネタ"
+     "バンビの涙",
+     "からかい"
     ],
     "queries": [
-     "バンビ からかいネタ MVの小ネタ",
-     "バンビ からかいネタ"
+     "ウノ バンビの涙",
+     "ウノ からかい"
     ]
    },
    "en": {
-    "summary": "Bamby is described as needing a new prank idea because he rarely reacts lately",
+    "summary": "Bamby’s tears in the teaser look like he’s telling Mom that Eunho hit him, jokes Eunho. Hamin notes that Bamby no longer even flinches at such teasing",
     "keywords": [
-     "prank idea",
-     "music video details"
+     "Bamby’s tears",
+     "teasing"
     ],
     "queries": [
-     "Bamby prank idea music video details",
-     "Bamby prank idea"
+     "Eunho Bamby’s tears",
+     "Eunho teasing"
     ]
    },
    "tw": {
-    "summary": "斑比被說最近對惡作劇沒反應，需要新的整人點子",
+    "summary": "看到預告片裡哭泣的斑比，銀虎說像在跟媽媽告狀「銀虎打我」，河玟提醒最近這種玩笑對斑比已經沒殺傷力了",
     "keywords": [
-     "整人點子",
-     "MV細節"
+     "斑比的眼淚",
+     "調侃"
     ],
     "queries": [
-     "斑比 整人點子 MV細節",
-     "斑比 整人點子"
+     "銀虎 斑比的眼淚",
+     "銀虎 調侃"
     ]
    }
   },
@@ -765,43 +902,39 @@
    }
   },
   {
-   "start": 2012,
-   "ko": "은호와 하민이 글씨체를 고치려고 교본으로 여러 번 연습했다고 한다",
+   "start": 1970,
+   "ko": "밤비에게 평소에도 글씨를 못 쓴다는 소리를 들은 은호가 그게 동생한테 할 말이냐며 일부러 디테일을 어긋나게 맞춘 필기체라고 해명한다",
    "ja": {
-    "summary": "ウノとハミン、字をきれいにするため手本で何度も練習したと話す",
+    "summary": "普段から字が下手だとバンビに言われたウノが、弟に言うことかと怒り、わざと細部をずらした書体なのだと釈明する",
     "keywords": [
-     "字をきれいにする",
-     "ハイライトメドレー",
-     "手書き練習"
+     "字が下手",
+     "釈明"
     ],
     "queries": [
-     "ウノ 字をきれいにする ハイライトメドレー",
-     "ウノ 字をきれいにする 手書き練習"
+     "ウノ 字が下手",
+     "ウノ 釈明"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin say they repeatedly used handwriting practice books to improve their writing",
+    "summary": "Told by Bamby that his handwriting is always bad, Eunho asks if that’s any way to treat a younger brother, and says the off details are deliberate",
     "keywords": [
-     "handwriting practice books",
-     "highlight medley",
-     "handwriting practice"
+     "handwriting",
+     "excuse"
     ],
     "queries": [
-     "Eunho handwriting practice books highlight medley",
-     "Eunho handwriting practice highlight medley"
+     "Eunho handwriting",
+     "Eunho excuse"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟說為了改善字跡反覆照習字帖練習",
+    "summary": "被斑比說平常字就很醜的銀虎抱怨哪有這樣說弟弟的，還解釋那是故意錯開細節的字體",
     "keywords": [
-     "字跡",
-     "習字帖",
-     "精華組曲",
-     "練字"
+     "字醜",
+     "澄清"
     ],
     "queries": [
-     "銀虎 字跡 習字帖",
-     "銀虎 字跡 精華組曲"
+     "銀虎 字醜",
+     "銀虎 澄清"
     ]
    }
   },
@@ -892,6 +1025,43 @@
    }
   },
   {
+   "start": 2096,
+   "ko": "하민의 일기를 훔쳐보겠다던 은호가 형 이야기가 많다는 말에 갑자기 두렵다며 안 보겠다고 물러선다",
+   "ja": {
+    "summary": "ハミンの日記をのぞき見すると言っていたウノが、兄さんの話が多いと聞いて急に怖くなり、見ないと引き下がる",
+    "keywords": [
+     "日記",
+     "怖がる"
+    ],
+    "queries": [
+     "ウノ 日記",
+     "ウノ 怖がる"
+    ]
+   },
+   "en": {
+    "summary": "Eunho threatens to sneak a look at Hamin’s diary, until he hears he features in it a lot. Suddenly scared, he’ll pass",
+    "keywords": [
+     "diary",
+     "scared"
+    ],
+    "queries": [
+     "Eunho diary",
+     "Eunho scared"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說要偷看河玟的日記，一聽到裡面很多關於他的事，突然害怕說還是不看了",
+    "keywords": [
+     "日記",
+     "害怕"
+    ],
+    "queries": [
+     "銀虎 日記",
+     "銀虎 害怕"
+    ]
+   }
+  },
+  {
    "start": 2200,
    "ko": "하민이 이번 앨범에서 은호를 일대일로 맡아 가르쳤으니 주목해 달라고 한다",
    "ja": {
@@ -928,6 +1098,43 @@
     "queries": [
      "河玟 一對一教學 Fast Forward",
      "河玟 一對一教學 舞蹈教學"
+    ]
+   }
+  },
+  {
+   "start": 2227,
+   "ko": "이번 앨범 안무를 하민에게 일대일로 배운 은호가 잔발이 많다는 지적을 연발로 들었다며 나머지 공부반 같았다고 한다",
+   "ja": {
+    "summary": "今回のアルバムの振り付けをハミンにマンツーマンで習ったウノが、足の動きが多いという指摘を連発され、居残り組のようだったと話す",
+    "keywords": [
+     "マンツーマン指導",
+     "居残り組"
+    ],
+    "queries": [
+     "ウノ マンツーマン指導",
+     "ウノ 居残り組"
+    ]
+   },
+   "en": {
+    "summary": "Coached one-on-one by Hamin for this album, Eunho says it felt like the remedial class, with “too many little steps” fired at him nonstop",
+    "keywords": [
+     "one-on-one lesson",
+     "remedial class"
+    ],
+    "queries": [
+     "Eunho one-on-one lesson",
+     "Eunho remedial class"
+    ]
+   },
+   "tw": {
+    "summary": "這次專輯編舞由河玟一對一指導，銀虎說被連珠砲指出小碎步太多，簡直像課後輔導班",
+    "keywords": [
+     "一對一指導",
+     "課後輔導"
+    ],
+    "queries": [
+     "銀虎 一對一指導",
+     "銀虎 課後輔導"
     ]
    }
   },
@@ -1393,6 +1600,43 @@
     "queries": [
      "銀虎 月球漫步 Fast Forward",
      "銀虎 月球漫步 舞蹈教學"
+    ]
+   }
+  },
+  {
+   "start": 3621,
+   "ko": "하민쌤은 너무 좋다는 은호가 밤비쌤은 어떠냐는 질문에 하면 되잖아만 반복한다며 쌓인 걸 털어놓는다",
+   "ja": {
+    "summary": "ハミン先生は最高だと言うウノが、バンビ先生はと聞かれ、やればできるだろうとしか言わないと不満をぶちまける",
+    "keywords": [
+     "ハミン先生",
+     "バンビ先生"
+    ],
+    "queries": [
+     "ウノ ハミン先生",
+     "ウノ バンビ先生"
+    ]
+   },
+   "en": {
+    "summary": "Teacher Hamin is the best, says Eunho. And Teacher Bamby? All he ever says is “Just do it, it’s easy,” comes the long-held grievance",
+    "keywords": [
+     "Teacher Hamin",
+     "Teacher Bamby"
+    ],
+    "queries": [
+     "Eunho Teacher Hamin",
+     "Eunho Teacher Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說河玟老師最棒，被問到斑比老師，便抱怨他只會一直說「做就會了啊」",
+    "keywords": [
+     "河玟老師",
+     "斑比老師"
+    ],
+    "queries": [
+     "銀虎 河玟老師",
+     "銀虎 斑比老師"
     ]
    }
   },
@@ -1913,39 +2157,38 @@
   },
   {
    "start": 4977,
-   "ko": "은호와 하민이 1대 0으로 앞서면 계속 공만 돌리겠다는 전술을 공개한다",
+   "ko": "은호가 1대 0으로 이기고 있으면 공만 뒤로 돌리면 된다는 작전을 공개하더니 점수도 나기 전부터 공을 돌려 하민에게 더티 플레이라는 소리를 듣는다",
    "ja": {
-    "summary": "ウノとハミン、1対0でリードしたらボール回しを続ける戦術を明かす",
+    "summary": "ウノが1対0で勝っていればボールを後ろで回せばいいという作戦を明かし、点も取らないうちから回してハミンにダーティープレーだと言われる",
     "keywords": [
-     "1対0",
-     "ボール回し"
+     "FIFA対決",
+     "時間稼ぎ"
     ],
     "queries": [
-     "ウノ 1対0 ボール回し",
-     "ウノ 1対0"
+     "ウノ FIFA対決",
+     "ウノ 時間稼ぎ"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin reveal a strategy of keeping possession after a 1–0 lead",
+    "summary": "Eunho’s plan is to go up one-nil and pass it around at the back. He starts doing so before anyone has scored, and Hamin calls it dirty play",
     "keywords": [
-     "1–0 lead",
-     "FIFA",
-     "soccer match"
+     "FIFA match",
+     "stalling"
     ],
     "queries": [
-     "Eunho 1–0 lead FIFA",
-     "Eunho 1–0 lead soccer match"
+     "Eunho FIFA match",
+     "Eunho stalling"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟公開1比0領先後持續控球倒腳的戰術",
+    "summary": "銀虎公開戰術說領先1比0就一直往後傳球，結果還沒進球就開始傳，被河玟說是髒球",
     "keywords": [
-     "1比0",
-     "控球倒腳"
+     "FIFA對決",
+     "拖時間"
     ],
     "queries": [
-     "銀虎 1比0 控球倒腳",
-     "銀虎 1比0"
+     "銀虎 FIFA對決",
+     "銀虎 拖時間"
     ]
    }
   },

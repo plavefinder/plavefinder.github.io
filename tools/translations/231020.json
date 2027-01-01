@@ -46,6 +46,43 @@
    }
   },
   {
+   "start": 185,
+   "ko": "밤라인 이틀 차인 하민이 수장 밤비에게서 연락이 없다고 하소연하다 선물로 받은 이펙트를 자랑하고 은호는 너랑은 안 어울린다고 질색한다",
+   "ja": {
+    "summary": "バムライン2日目のハミンが、長のバンビから連絡がないと嘆きつつ、もらったエフェクトを自慢し、ウノが似合わないと嫌がる",
+    "keywords": [
+     "バムライン",
+     "エフェクト"
+    ],
+    "queries": [
+     "ハミン バムライン",
+     "ハミン エフェクト"
+    ]
+   },
+   "en": {
+    "summary": "Day two on the Bam line, and its leader hasn’t texted once, sighs Hamin. At least he got an effect as a gift. It doesn’t suit you, grimaces Eunho",
+    "keywords": [
+     "Bam line",
+     "effect gift"
+    ],
+    "queries": [
+     "Hamin Bam line",
+     "Hamin effect gift"
+    ]
+   },
+   "tw": {
+    "summary": "加入斑line第二天的河玟抱怨首領斑比都沒聯絡，又炫耀收到的特效禮物，銀虎嫌棄說跟你不搭",
+    "keywords": [
+     "斑line",
+     "特效"
+    ],
+    "queries": [
+     "河玟 斑line",
+     "河玟 特效"
+    ]
+   }
+  },
+  {
    "start": 307,
    "ko": "하민이 게임의 승부는 승부라며 결과를 받아들인다",
    "ja": {
@@ -85,6 +122,43 @@
     "queries": [
      "河玟 遊戲結果 遵守約定",
      "河玟 遊戲結果 一星期"
+    ]
+   }
+  },
+  {
+   "start": 353,
+   "ko": "머리로는 아는데 몸이 한 박자 늦게 움직인다는 은호의 춤 고민에 하민이 입력은 됐는데 하드웨어 업데이트가 필요하다고 진단한다",
+   "ja": {
+    "summary": "頭ではわかるのに体が一拍遅れて動くというウノのダンスの悩みに、ハミンが入力はできているがハードウェアの更新が必要だと診断する",
+    "keywords": [
+     "ダンス",
+     "ハードウェア更新"
+    ],
+    "queries": [
+     "ウノ ダンス",
+     "ウノ ハードウェア更新"
+    ]
+   },
+   "en": {
+    "summary": "Eunho knows the moves, but his body runs a beat behind. Input received, diagnoses Hamin. The hardware needs an update",
+    "keywords": [
+     "dance",
+     "hardware update"
+    ],
+    "queries": [
+     "Eunho dance",
+     "Eunho hardware update"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎苦惱跳舞時腦袋懂了身體卻慢一拍，河玟診斷說輸入沒問題，但硬體需要更新",
+    "keywords": [
+     "舞蹈",
+     "硬體更新"
+    ],
+    "queries": [
+     "銀虎 舞蹈",
+     "銀虎 硬體更新"
     ]
    }
   },
@@ -130,42 +204,75 @@
   },
   {
    "start": 651,
-   "ko": "은호와 하민이 뼈끼리 부딪힌 적이 있다고 한다",
+   "ko": "뼈 맞아 본 적 있냐는 하민의 말에 은호가 너무 깨끗해 안 보이던 유리문에 머리를 박은 적이 있다고 하자 하민이 그 걸음걸이를 흉내 낸다",
    "ja": {
-    "summary": "ウノとハミンが骨をぶつけたことがあるかを話し合い、透明なガラス扉に頭をぶつけた経験を語る",
+    "summary": "骨に当たったことはあるかと聞くハミンに、ウノがきれいすぎて見えないガラス戸に頭をぶつけたと話し、ハミンがその歩き方をまねる",
     "keywords": [
-     "骨",
-     "衝突",
-     "ガラス扉",
-     "頭をぶつける"
+     "ガラス戸",
+     "ぶつかる"
     ],
     "queries": [
-     "ウノ 骨 衝突",
-     "ハミン 骨 ガラス扉"
+     "ウノ ガラス戸",
+     "ウノ ぶつかる"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin discuss times they have bumped a bone, including an experience of accidentally hitting their head against a clear glass door",
+    "summary": "Ever hit a bone? asks Hamin. Eunho once walked headfirst into a glass door too clean to see. Hamin reenacts the walk",
     "keywords": [
-     "Bone impact",
-     "Glass door",
-     "Head bump"
+     "glass door",
+     "bump"
     ],
     "queries": [
-     "Eunho Bone impact Glass door",
-     "Hamin Bone impact Head bump"
+     "Eunho glass door",
+     "Eunho bump"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟談起曾經撞到骨頭的經驗，還提到因為玻璃門太透明，走路時不小心撞到頭",
+    "summary": "河玟問有沒有撞到過骨頭，銀虎說曾因玻璃門太乾淨沒看到而一頭撞上，河玟模仿起他走路的樣子",
     "keywords": [
-     "骨頭碰撞",
      "玻璃門",
-     "撞到頭"
+     "撞頭"
     ],
     "queries": [
-     "銀虎 骨頭碰撞 玻璃門",
-     "河玟 骨頭碰撞 撞到頭"
+     "銀虎 玻璃門",
+     "銀虎 撞頭"
+    ]
+   }
+  },
+  {
+   "start": 709,
+   "ko": "안무 영상에서 칼퇴한 일을 해명하는 은호가 춤은 하나도 안 힘들었고 다리에 힘이 풀려 물을 찾으러 갔을 뿐이라고 한다",
+   "ja": {
+    "summary": "ダンス映像で真っ先に退場した件を釈明するウノが、少しも疲れておらず、足の力が抜けて水を探しに行っただけだと言う",
+    "keywords": [
+     "ダンス映像",
+     "釈明"
+    ],
+    "queries": [
+     "ウノ ダンス映像",
+     "ウノ 釈明"
+    ]
+   },
+   "en": {
+    "summary": "Why did Eunho walk off right after the dance video? He wasn’t tired at all, he explains. His legs had just given out, and he went looking for water",
+    "keywords": [
+     "dance video",
+     "excuses"
+    ],
+    "queries": [
+     "Eunho dance video",
+     "Eunho excuses"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋編舞影片跳完就走掉的原因，說一點都不累，只是腿沒力去找水喝而已",
+    "keywords": [
+     "編舞影片",
+     "解釋"
+    ],
+    "queries": [
+     "銀虎 編舞影片",
+     "銀虎 解釋"
     ]
    }
   },
@@ -257,87 +364,149 @@
   },
   {
    "start": 1273,
-   "ko": "은호와 하민이 자기객관화가 잘된다며 스스로 춤을 평가한다",
+   "ko": "자기 객관화가 잘된다는 은호가 챌린지에서 일부러 힘을 뺐다면서도 발만 움직인 건 감점이라고 스스로 인정한다",
    "ja": {
-    "summary": "ウノとハミンが自分の実力を客観的に見られると話し、チャレンジで意図的に力を抜いた動きを振り返る",
+    "summary": "自己客観視ができると言うウノが、チャレンジでわざと力を抜いたと言いながらも、足しか動いていないのは減点だと自ら認める",
     "keywords": [
-     "自己評価",
-     "客観視",
-     "力を抜く",
-     "チャレンジ"
+     "チャレンジ",
+     "自己評価"
     ],
     "queries": [
-     "ウノ 自己評価 客観視",
-     "ハミン 自己評価 力を抜く"
+     "ウノ チャレンジ",
+     "ウノ 自己評価"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin say they can assess themselves objectively as they review their dancing, including movements deliberately performed with less force",
+    "summary": "Self-aware to a fault, Eunho says he went easy in the challenge on purpose, yet docks himself points for moving only his feet",
     "keywords": [
-     "Self-assessment",
-     "Objectivity",
-     "Relaxed movement",
-     "Dance challenge"
+     "challenge",
+     "self-review"
     ],
     "queries": [
-     "Eunho Self-assessment Objectivity",
-     "Hamin Self-assessment Relaxed movement"
+     "Eunho challenge",
+     "Eunho self-review"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟表示自己能客觀看待舞蹈表現，也回顧拍攝挑戰時刻意放鬆力道的動作",
+    "summary": "自認很客觀的銀虎說挑戰影片是故意放鬆跳的，但也承認只動到腳要扣分",
     "keywords": [
-     "自我評價",
-     "客觀看待",
-     "放鬆力道",
-     "舞蹈挑戰"
+     "挑戰影片",
+     "自我評價"
     ],
     "queries": [
-     "銀虎 自我評價 客觀看待",
-     "河玟 自我評價 放鬆力道"
+     "銀虎 挑戰影片",
+     "銀虎 自我評價"
     ]
    }
   },
   {
    "start": 1328,
-   "ko": "은호와 하민이 포인트에 힘을 주려면 다른 곳에서 힘을 빼야 한다고 설명한다",
+   "ko": "하민이 힘을 빼는 건 힘주는 부분을 살리기 위해서인데 은호는 1부터 10까지 전부 뺐다고 콕 집어 조언한다",
    "ja": {
-    "summary": "ウノとハミンはダンスの見せ場に力を込めるためには、他の動きで力を抜いて強弱をつける必要があると説明する",
+    "summary": "力を抜くのは力を入れる部分を生かすためなのに、ウノは1から10まで全部抜いていたと、ハミンが的確に助言する",
     "keywords": [
-     "強弱",
-     "見せ場",
-     "力を抜く",
-     "チャレンジ"
+     "チャレンジ",
+     "助言"
     ],
     "queries": [
-     "ウノ 強弱 見せ場",
-     "ハミン 強弱 力を抜く"
+     "ハミン チャレンジ",
+     "ハミン 助言"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin explain that dancers need to relax during other movements so the important accents stand out with greater force",
+    "summary": "You relax so the accents can hit, Hamin coaches. But you, Eunho, relaxed from one all the way to ten",
     "keywords": [
-     "Dynamic contrast",
-     "Key accents",
-     "Relaxed movement",
-     "Dance challenge"
+     "challenge",
+     "advice"
     ],
     "queries": [
-     "Eunho Dynamic contrast Key accents",
-     "Hamin Dynamic contrast Relaxed movement"
+     "Hamin challenge",
+     "Hamin advice"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟解釋跳舞時要在其他動作放鬆力道，才能突顯重點動作的力道與強弱變化",
+    "summary": "河玟精準指點說放鬆是為了突顯用力的地方，銀虎卻從1到10全放鬆了",
     "keywords": [
-     "強弱變化",
-     "重點動作",
-     "放鬆力道",
-     "舞蹈挑戰"
+     "挑戰影片",
+     "建議"
     ],
     "queries": [
-     "銀虎 強弱變化 重點動作",
-     "河玟 強弱變化 放鬆力道"
+     "河玟 挑戰影片",
+     "河玟 建議"
+    ]
+   }
+  },
+  {
+   "start": 1369,
+   "ko": "안무 지적을 받은 은호가 세게 잡으면 상대가 아프니까 스윗하게 살짝 잡은 해석이라고 우기고 하민은 다음엔 찍기 전에 확인부터 받으라고 한다",
+   "ja": {
+    "summary": "振り付けを指摘されたウノが、強くつかむと相手が痛いから優しくつかむ解釈だと言い張り、ハミンは次から撮影前に確認を取るよう言う",
+    "keywords": [
+     "チャレンジ",
+     "解釈"
+    ],
+    "queries": [
+     "ウノ チャレンジ",
+     "ウノ 解釈"
+    ]
+   },
+   "en": {
+    "summary": "A hard grab would hurt, so he grabbed sweetly. That’s Eunho’s “interpretation.” Next time, clear it with me before filming, says Hamin",
+    "keywords": [
+     "challenge",
+     "interpretation"
+    ],
+    "queries": [
+     "Eunho challenge",
+     "Eunho interpretation"
+    ]
+   },
+   "tw": {
+    "summary": "被指正動作的銀虎堅稱抓太用力會痛，所以詮釋成溫柔輕抓，河玟說下次拍之前先給他確認",
+    "keywords": [
+     "挑戰影片",
+     "詮釋"
+    ],
+    "queries": [
+     "銀虎 挑戰影片",
+     "銀虎 詮釋"
+    ]
+   }
+  },
+  {
+   "start": 1455,
+   "ko": "잘 가라고 인사하다 붙잡는 동작이었다는 은호의 해명에 하민이 머리를 쓰다듬다 끌고 가는 나쁜 사람인 줄 알았다고 털어놓는다",
+   "ja": {
+    "summary": "見送りかけて引き止める動作だったというウノの説明に、ハミンが頭をなでてそのまま連れて行く悪い人かと思ったと打ち明ける",
+    "keywords": [
+     "チャレンジ",
+     "誤解"
+    ],
+    "queries": [
+     "ウノ チャレンジ",
+     "ウノ 誤解"
+    ]
+   },
+   "en": {
+    "summary": "It was a goodbye turned “don’t go,” explains Eunho. Hamin had seen a bad man patting someone’s head and dragging them off",
+    "keywords": [
+     "challenge",
+     "misreading"
+    ],
+    "queries": [
+     "Eunho challenge",
+     "Eunho misreading"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋那是道別到一半又挽留的動作，河玟坦白自己以為是摸摸頭就把人拖走的壞人",
+    "keywords": [
+     "挑戰影片",
+     "誤會"
+    ],
+    "queries": [
+     "銀虎 挑戰影片",
+     "銀虎 誤會"
     ]
    }
   },
@@ -431,48 +600,39 @@
    }
   },
   {
-   "start": 1923,
-   "ko": "예준과 은호가 예준 70점, 은호 60점, 안무 창작자 50점이라는 점수를 비교한다",
+   "start": 1785,
+   "ko": "밤비의 챌린지를 심사하던 은호가 30점에서 시작해 나무 배경까지 트집 잡더니 안무를 만든 밤비에게 자기보다 낮은 50점을 준다",
    "ja": {
-    "summary": "イェジュンの70点、ウノの60点、振付の考案者の50点を比べ、チャレンジの採点結果を話し合う",
+    "summary": "バンビのチャレンジを審査するウノが30点から始め、木の背景にまで難癖をつけ、振り付けを作ったバンビに自分より低い50点をつける",
     "keywords": [
-     "振付考案者",
-     "70点",
-     "60点",
-     "50点",
-     "採点"
+     "チャレンジ",
+     "辛口採点"
     ],
     "queries": [
-     "ウノ 振付考案者 70点",
-     "イェジュン 振付考案者 60点"
+     "ウノ チャレンジ",
+     "ウノ 辛口採点"
     ]
    },
    "en": {
-    "summary": "The members compare Yejun’s score of 70, Eunho’s 60 and the original choreographer’s 50 during their dance challenge review",
+    "summary": "Judging Bamby’s challenge, Eunho starts from 30 points and even faults the trees behind him. The man who made the dance gets 50, less than Eunho gave himself",
     "keywords": [
-     "Original choreographer",
-     "70 points",
-     "60 points",
-     "50 points",
-     "Scoring"
+     "challenge",
+     "harsh scoring"
     ],
     "queries": [
-     "Eunho Original choreographer 70 points",
-     "Yejun Original choreographer 60 points"
+     "Eunho challenge",
+     "Eunho harsh scoring"
     ]
    },
    "tw": {
-    "summary": "成員比較舞蹈挑戰的評分，藝俊70分、銀虎60分，原本編舞的人反而只有50分",
+    "summary": "銀虎評斑比的挑戰影片，從30分起跳，連背景的樹都挑剔，最後給編舞的斑比50分，比自己還低",
     "keywords": [
-     "編舞創作者",
-     "70分",
-     "60分",
-     "50分",
-     "評分"
+     "挑戰影片",
+     "嚴格評分"
     ],
     "queries": [
-     "銀虎 編舞創作者 70分",
-     "藝俊 編舞創作者 60分"
+     "銀虎 挑戰影片",
+     "銀虎 嚴格評分"
     ]
    }
   },
@@ -775,45 +935,113 @@
    }
   },
   {
-   "start": 2684,
-   "ko": "은호와 하민이 비슷한 동작을 복사와 붙여넣기에 비유한다",
+   "start": 2588,
+   "ko": "러브 리 챌린지에서 가운데에 선 은호가 설레며 기다리는 표정이었다고 하자 하민이 비염이라 입으로 숨 쉬는 줄 알았다고 한다",
    "ja": {
-    "summary": "ウノとハミンがチャレンジ中の左右の似た手の動きを、コピーとペーストのように同期していると例える",
+    "summary": "「Love Lee」チャレンジのセンターに立ったウノが、ときめきながら待つ表情だったと言うと、ハミンが鼻炎で口呼吸しているのかと思ったと言う",
     "keywords": [
-     "コピー",
-     "ペースト",
-     "左右の手",
-     "同期"
+     "「Love Lee」",
+     "表情"
     ],
     "queries": [
-     "ウノ コピー ペースト",
-     "ハミン コピー 左右の手"
+     "ウノ 「Love Lee」",
+     "ウノ 表情"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin compare similar hand movements on opposite sides to copying and pasting, joking that the two sides become synchronized",
+    "summary": "Center for the “Love Lee” challenge, Eunho wore the look of a man waiting for his love. Hamin thought it was rhinitis and mouth breathing",
     "keywords": [
-     "Copy",
-     "Paste",
-     "Opposite hands",
-     "Synchronization"
+     "Love Lee",
+     "expression"
     ],
     "queries": [
-     "Eunho Copy Paste",
-     "Hamin Copy Opposite hands"
+     "Eunho Love Lee",
+     "Eunho expression"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟把舞蹈中左右手相似的動作比喻成複製與貼上，就像兩邊的手自動同步一樣",
+    "summary": "在〈Love Lee〉挑戰站中間的銀虎說那是滿心期待等人的表情，河玟卻以為他鼻炎在用嘴呼吸",
     "keywords": [
-     "複製",
-     "貼上",
-     "左右手",
-     "動作同步"
+     "〈Love Lee〉",
+     "表情"
     ],
     "queries": [
-     "銀虎 複製 貼上",
-     "河玟 複製 左右手"
+     "銀虎 〈Love Lee〉",
+     "銀虎 表情"
+    ]
+   }
+  },
+  {
+   "start": 2684,
+   "ko": "한 손으로 브이를 하면 반대 손도 따라 브이가 되는 버릇을 들킨 은호가 다른 멤버들도 그런지 몇 번이나 확인했는데 자기만 그랬다고 한다",
+   "ja": {
+    "summary": "片手でピースをすると反対の手もつられる癖がばれたウノが、他のメンバーもそうか何度も確かめたが自分だけだったと話す",
+    "keywords": [
+     "癖",
+     "コピー＆ペースト"
+    ],
+    "queries": [
+     "ウノ 癖",
+     "ウノ コピー＆ペースト"
+    ]
+   },
+   "en": {
+    "summary": "When one of Eunho’s hands makes a V, the other copies it. He’s checked the other members several times, and it’s only him",
+    "keywords": [
+     "habit",
+     "copy and paste"
+    ],
+    "queries": [
+     "Eunho habit",
+     "Eunho copy and paste"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎單手比耶時另一手也會跟著比，被發現後說觀察過其他成員好幾次，只有自己會這樣",
+    "keywords": [
+     "習慣動作",
+     "複製貼上"
+    ],
+    "queries": [
+     "銀虎 習慣動作",
+     "銀虎 複製貼上"
+    ]
+   }
+  },
+  {
+   "start": 2830,
+   "ko": "악뮤 이수현이 플레이브의 러브 리 챌린지를 SNS에 공유한 걸 보고 트루먼 쇼인 줄 알았다는 은호와 하민이 수현의 방송에 불러 달라고 어필한다",
+   "ja": {
+    "summary": "AKMUのイ・スヒョンがPLAVEの「Love Lee」チャレンジをSNSで共有したのを見て『トゥルーマン・ショー』かと思ったウノとハミンが、スヒョンの番組に呼んでほしいとアピールする",
+    "keywords": [
+     "AKMU",
+     "「Love Lee」"
+    ],
+    "queries": [
+     "ウノ AKMU",
+     "ウノ 「Love Lee」"
+    ]
+   },
+   "en": {
+    "summary": "AKMU’s Lee Suhyun shared PLAVE’s “Love Lee” challenge, and Eunho wondered if this was The Truman Show. He and Hamin pitch themselves for her program",
+    "keywords": [
+     "AKMU",
+     "Love Lee"
+    ],
+    "queries": [
+     "Eunho AKMU",
+     "Eunho Love Lee"
+    ]
+   },
+   "tw": {
+    "summary": "AKMU的李秀賢在社群分享PLAVE的〈Love Lee〉挑戰，銀虎懷疑自己在演《楚門的世界》，和河玟一起毛遂自薦想上秀賢的節目",
+    "keywords": [
+     "AKMU",
+     "〈Love Lee〉"
+    ],
+    "queries": [
+     "銀虎 AKMU",
+     "銀虎 〈Love Lee〉"
     ]
    }
   },
@@ -1070,42 +1298,113 @@
    }
   },
   {
-   "start": 3791,
-   "ko": "밤비가 동생들이 성대모사할 멤버로 선택된다",
+   "start": 3676,
+   "ko": "어릴 때 과자 겉에 묻은 소스만 핥아 먹고 내버려 두다 엄마에게 혼났다는 은호에게 하민이 그럼 그냥 소금을 드시지 왜라고 한다",
    "ja": {
-    "summary": "弟たちが買い物中にバンビの口調をまねることにし、ピーナッツサンドを紹介するような話し方を再現する",
+    "summary": "子供の頃、お菓子の表面のソースだけなめて放置し母に叱られたというウノに、ハミンがそれなら塩をなめればいいのにと言う",
     "keywords": [
-     "口調のモノマネ",
-     "ピーナッツサンド",
-     "おやつ購入"
+     "お菓子",
+     "塩"
     ],
     "queries": [
-     "ウノ 口調のモノマネ ピーナッツサンド",
-     "バンビ 口調のモノマネ おやつ購入"
+     "ウノ お菓子",
+     "ウノ 塩"
     ]
    },
    "en": {
-    "summary": "The younger members choose Bamby to impersonate during snack shopping and imitate his way of enthusiastically introducing peanut sandwich cookies",
+    "summary": "As a kid, Eunho licked the seasoning off his snacks and left the rest, to his mom’s anger. Why not just eat salt? asks Hamin",
     "keywords": [
-     "Voice impression",
-     "Peanut sandwich cookies",
-     "Snack shopping"
+     "snacks",
+     "salt"
     ],
     "queries": [
-     "Eunho Voice impression Peanut sandwich cookies",
-     "Bamby Voice impression Snack shopping"
+     "Eunho snacks",
+     "Eunho salt"
     ]
    },
    "tw": {
-    "summary": "弟弟們在採買零食時選擇模仿斑比的說話語氣，還用他的口吻熱情介紹花生夾心餅乾",
+    "summary": "銀虎說小時候只舔零食外面的調味，剩下的丟著被媽媽罵，河玟回他那直接吃鹽巴不就好了",
     "keywords": [
-     "模仿語氣",
-     "花生夾心餅乾",
-     "零食採買"
+     "零食",
+     "鹽巴"
     ],
     "queries": [
-     "銀虎 模仿語氣 花生夾心餅乾",
-     "斑比 模仿語氣 零食採買"
+     "銀虎 零食",
+     "銀虎 鹽巴"
+    ]
+   }
+  },
+  {
+   "start": 3791,
+   "ko": "밤라인이 되더니 상남자 기운이 생겼다는 하민에게 은호가 여러분 이거는 못 참죠 하고 밤비 말투를 똑같이 흉내 낸다",
+   "ja": {
+    "summary": "バムラインになって男らしさが出たと言うハミンに、ウノが「皆さん、これは我慢できませんよね」とバンビの口調をそっくりまねる",
+    "keywords": [
+     "ものまね",
+     "バンビの口調"
+    ],
+    "queries": [
+     "ウノ ものまね",
+     "ウノ バンビの口調"
+    ]
+   },
+   "en": {
+    "summary": "Joining the Bam line has made him manlier, says Hamin. Cue Eunho’s spot-on Bamby impression, “Everyone, this is irresistible!”",
+    "keywords": [
+     "impression",
+     "Bamby’s speech"
+    ],
+    "queries": [
+     "Eunho impression",
+     "Eunho Bamby’s speech"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說加入斑line後有了男子漢氣概，銀虎便用「各位，這個忍不住吧」把斑比的語氣學得一模一樣",
+    "keywords": [
+     "模仿",
+     "斑比語氣"
+    ],
+    "queries": [
+     "銀虎 模仿",
+     "銀虎 斑比語氣"
+    ]
+   }
+  },
+  {
+   "start": 3869,
+   "ko": "하민이 집에 나랑드 사이다가 있다고 하자 은호가 너랑드 사이다냐고 받아쳤다가 바로 사과한다",
+   "ja": {
+    "summary": "ハミンが家に「ナランド」サイダーがあると言うと、ウノが「ノランド」サイダーかと韓国語の駄洒落で返し、すぐに謝る",
+    "keywords": [
+     "駄洒落",
+     "サイダー"
+    ],
+    "queries": [
+     "ウノ 駄洒落",
+     "ウノ サイダー"
+    ]
+   },
+   "en": {
+    "summary": "Hamin has some Narangd Cider at home, a name that sounds like “with me.” “With you” cider? puns Eunho, then apologizes at once",
+    "keywords": [
+     "pun",
+     "cider"
+    ],
+    "queries": [
+     "Eunho pun",
+     "Eunho cider"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說家裡有「Narangd」汽水，發音像「跟我」，銀虎接說「跟你」汽水，隨即道歉",
+    "keywords": [
+     "諧音梗",
+     "汽水"
+    ],
+    "queries": [
+     "銀虎 諧音梗",
+     "銀虎 汽水"
     ]
    }
   },
@@ -1196,6 +1495,43 @@
    }
   },
   {
+   "start": 4160,
+   "ko": "시식 코너에서 작은 컵에 준 매운 라면을 한입에 먹고 재채기를 열 번 했다는 하민에게 은호가 그게 말이 되냐고 의심한다",
+   "ja": {
+    "summary": "試食コーナーの小さなカップの辛いラーメンを一口で食べてくしゃみを10回したというハミンに、ウノがあり得るのかと疑う",
+    "keywords": [
+     "試食",
+     "くしゃみ"
+    ],
+    "queries": [
+     "ハミン 試食",
+     "ハミン くしゃみ"
+    ]
+   },
+   "en": {
+    "summary": "A tiny sample cup of spicy noodles made Hamin sneeze ten times, he swears. Does that even make sense? Eunho doubts it",
+    "keywords": [
+     "free sample",
+     "sneezing"
+    ],
+    "queries": [
+     "Hamin free sample",
+     "Hamin sneezing"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說在試吃區一口吃掉小杯辣泡麵後連打十個噴嚏，銀虎懷疑這太誇張了吧",
+    "keywords": [
+     "試吃",
+     "噴嚏"
+    ],
+    "queries": [
+     "河玟 試吃",
+     "河玟 噴嚏"
+    ]
+   }
+  },
+  {
    "start": 4227,
    "ko": "은호와 하민이 대기실용으로 새우 명란 오일 파스타를 살펴본다",
    "ja": {
@@ -1240,44 +1576,75 @@
   },
   {
    "start": 4474,
-   "ko": "은호와 하민이 짬뽕을 담았으니 짜장도 필요하다고 주장한다",
+   "ko": "이미 가득 담긴 장바구니에 은호가 짬뽕을 샀으면 짜장이 있어야 논리가 맞는다며 노아 말투로 짜장까지 더 담으려 한다",
    "ja": {
-    "summary": "ウノとハミンが買い物かごにチャンポンを入れたのだから、相方のジャージャー麺も必要だと主張する",
+    "summary": "すでに満杯のカートに、ウノがチャンポンを買ったならジャージャー麺もないと筋が通らないと、ノアの口調でさらに追加しようとする",
     "keywords": [
-     "ジャージャー麺",
-     "チャンポン",
-     "買い物かご",
-     "組み合わせ"
+     "おやつの買い物",
+     "ノアの口調"
     ],
     "queries": [
-     "ウノ ジャージャー麺 チャンポン",
-     "ハミン ジャージャー麺 買い物かご"
+     "ウノ おやつの買い物",
+     "ウノ ノアの口調"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin argue that since they already added jjamppong to their shopping cart, they also need its natural counterpart, jajangmyeon",
+    "summary": "The cart is full, but Eunho argues, in Noah’s voice, that if you buy jjamppong, logic demands jjajang too",
     "keywords": [
-     "Jajangmyeon",
-     "Jjamppong",
-     "Shopping cart",
-     "Food pairing"
+     "snack shopping",
+     "Noah’s speech"
     ],
     "queries": [
-     "Eunho Jajangmyeon Jjamppong",
-     "Hamin Jajangmyeon Shopping cart"
+     "Eunho snack shopping",
+     "Eunho Noah’s speech"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟主張既然購物車裡已有韓式辣味海鮮麵，就也需要搭配韓式炸醬麵才合理",
+    "summary": "購物車已經滿了，銀虎還用諾亞的語氣說買了炒碼麵就該有炸醬麵才合邏輯，想再加",
     "keywords": [
-     "韓式炸醬麵",
-     "韓式辣味海鮮麵",
-     "購物車",
-     "食物搭配"
+     "買零食",
+     "諾亞語氣"
     ],
     "queries": [
-     "銀虎 韓式炸醬麵 韓式辣味海鮮麵",
-     "河玟 韓式炸醬麵 購物車"
+     "銀虎 買零食",
+     "銀虎 諾亞語氣"
+    ]
+   }
+  },
+  {
+   "start": 4516,
+   "ko": "대표님 카드로 간식을 담던 은호와 하민이 버터쿠키만 108개, 총 179만 원어치를 담은 걸 뒤늦게 발견하고 대표님 감사합니다를 외친다",
+   "ja": {
+    "summary": "代表のカードでおやつを選んでいたウノとハミンが、バタークッキーだけで108個、計179万ウォン分入れていたと気づき、代表ありがとうございますと叫ぶ",
+    "keywords": [
+     "おやつの買い物",
+     "179万ウォン"
+    ],
+    "queries": [
+     "ウノ おやつの買い物",
+     "ウノ 179万ウォン"
+    ]
+   },
+   "en": {
+    "summary": "Shopping for snacks on the CEO’s card, Eunho and Hamin find 108 butter cookies in the cart and a total of 1.79 million won. “Thank you, CEO!”",
+    "keywords": [
+     "snack shopping",
+     "CEO’s card"
+    ],
+    "queries": [
+     "Eunho snack shopping",
+     "Eunho CEO’s card"
+    ]
+   },
+   "tw": {
+    "summary": "用代表的卡買零食的銀虎和河玟，發現光奶油餅乾就有108個，總額179萬韓元，高喊謝謝代表",
+    "keywords": [
+     "買零食",
+     "179萬"
+    ],
+    "queries": [
+     "銀虎 買零食",
+     "銀虎 179萬"
     ]
    }
   },
@@ -1322,45 +1689,39 @@
    }
   },
   {
-   "start": 4821,
-   "ko": "은호가 하민에게 지금까지는 100점이라는 칭찬을 받는다",
+   "start": 4809,
+   "ko": "칠리 챌린지를 가르치는 하민이 거의 다 왔다고 하자 은호가 세븐 챌린지 때도 계속 다 왔다고 했다며 믿지 않는다",
    "ja": {
-    "summary": "ウノがダンスを習う途中、ハミンから今のところ100点だと褒められ、以前の『Seven』のレッスンにも触れる",
+    "summary": "「Chili」のチャレンジを教えるハミンがもうすぐ終わりだと言うと、ウノが「Seven」の時もずっとそう言っていたと信じない",
     "keywords": [
-     "100点",
-     "Seven",
-     "ダンスレッスン",
-     "ダウン"
+     "「Chili」",
+     "ダンスレッスン"
     ],
     "queries": [
-     "ウノ 100点 Seven",
-     "ハミン 100点 ダンスレッスン"
+     "ウノ 「Chili」",
+     "ウノ ダンスレッスン"
     ]
    },
    "en": {
-    "summary": "Eunho receives praise from Hamin that his progress deserves 100 points so far, recalling the earlier Seven dance lesson as well",
+    "summary": "Almost there, says Hamin, teaching the “Chili” challenge. You said that all through “Seven,” too, grumbles Eunho",
     "keywords": [
-     "100 points",
-     "Seven",
-     "Dance lesson",
-     "Down movement"
+     "Chili",
+     "dance lesson"
     ],
     "queries": [
-     "Eunho 100 points Seven",
-     "Hamin 100 points Dance lesson"
+     "Eunho Chili",
+     "Eunho dance lesson"
     ]
    },
    "tw": {
-    "summary": "銀虎練習舞蹈的途中，河玟稱讚他目前有100分，兩人也提到之前學《Seven》舞蹈的過程",
+    "summary": "教〈Chili〉挑戰的河玟說快完成了，銀虎不信，說教〈Seven〉時也一直講快完成了",
     "keywords": [
-     "100分",
-     "Seven",
-     "舞蹈教學",
-     "下沉動作"
+     "〈Chili〉",
+     "舞蹈課"
     ],
     "queries": [
-     "銀虎 100分 Seven",
-     "河玟 100分 舞蹈教學"
+     "銀虎 〈Chili〉",
+     "銀虎 舞蹈課"
     ]
    }
   },

@@ -3,40 +3,39 @@
  "date": "2023-08-24",
  "episodes": [
   {
-   "start": 138,
-   "ko": "플레이브 다섯 멤버가 잠시 라디오로 방송을 진행하겠다고 알린다",
+   "start": 113,
+   "ko": "컴백 차트 1위 소식을 들은 예준, 노아, 밤비가 특별 게스트를 모셨다며 화면을 가리고 뜸을 들이더니 은호와 하민이 등장해 오랜만에 다섯 명이 모인다",
    "ja": {
-    "summary": "メンバーたち、しばらくラジオ形式で配信すると告知",
+    "summary": "カムバックのチャート1位を聞いたイェジュン、ノア、バンビが特別ゲストを呼んだと画面を隠してじらし、ウノとハミンが登場して久しぶりに5人がそろう",
     "keywords": [
-     "ラジオ形式",
-     "音声チェック"
+     "カムバック",
+     "5人配信"
     ],
     "queries": [
-     "PLAVE ラジオ形式 音声チェック",
-     "PLAVE ラジオ形式"
+     "イェジュン カムバック",
+     "イェジュン 5人配信"
     ]
    },
    "en": {
-    "summary": "The members announce a temporary radio-format livestream",
+    "summary": "Hearing their comeback hit No. 1, Yejun, Noah, and Bamby hide the screen for “special guests,” and out come Eunho and Hamin for a rare five-member stream",
     "keywords": [
-     "radio-format livestream",
-     "comeback livestream",
-     "audio check"
+     "comeback",
+     "five-member stream"
     ],
     "queries": [
-     "PLAVE radio-format livestream comeback livestream",
-     "PLAVE radio-format livestream audio check"
+     "Yejun comeback",
+     "Yejun five-member stream"
     ]
    },
    "tw": {
-    "summary": "成員們公告先以電台形式直播",
+    "summary": "得知回歸登上排行榜第一，藝俊、諾亞、斑比說請來特別嘉賓並遮住畫面賣關子，結果銀虎和河玟登場，久違地五人齊聚",
     "keywords": [
-     "電台形式",
-     "音訊確認"
+     "回歸",
+     "五人直播"
     ],
     "queries": [
-     "PLAVE 電台形式 音訊確認",
-     "PLAVE 電台形式"
+     "藝俊 回歸",
+     "藝俊 五人直播"
     ]
    }
   },
@@ -119,10 +118,47 @@
    }
   },
   {
-   "start": 431,
-   "ko": "하민이 5인 방송 때마다 목소리가 잘 안 들리는 이유를 멤버들이 묻는다",
+   "start": 375,
+   "ko": "세 번째 음악중심 무대를 앞둔 노아가 이제 초보가 아니라고 큰소리치다가 자만하냐는 말에 왕초보에서 초보가 됐다고 정정한다",
    "ja": {
-    "summary": "ハミン、5人配信のたびに声が聞こえにくい理由を尋ねられる",
+    "summary": "3回目の音楽中心を控えたノアが、もう初心者ではないと豪語するが、うぬぼれかと言われ、超初心者から初心者になったと訂正する",
+    "keywords": [
+     "音楽中心",
+     "初心者"
+    ],
+    "queries": [
+     "ノア 音楽中心",
+     "ノア 初心者"
+    ]
+   },
+   "en": {
+    "summary": "Before their third “Music Core” stage, Noah declares them beginners no longer. Cocky, are we? So he amends it to absolute beginners promoted to beginners",
+    "keywords": [
+     "Music Core",
+     "beginners"
+    ],
+    "queries": [
+     "Noah Music Core",
+     "Noah beginners"
+    ]
+   },
+   "tw": {
+    "summary": "即將第三度登上《音樂中心》，諾亞豪言已經不是新手，被問是不是自大，改口說是從大菜鳥升級為菜鳥",
+    "keywords": [
+     "音樂中心",
+     "菜鳥"
+    ],
+    "queries": [
+     "諾亞 音樂中心",
+     "諾亞 菜鳥"
+    ]
+   }
+  },
+  {
+   "start": 431,
+   "ko": "5인 방송만 하면 하민의 목소리가 잘 안 들린다는 댓글에 밤비가 왜 항상 하민이만 그러냐며 볼륨을 올려 달라고 한다",
+   "ja": {
+    "summary": "5人配信になるとハミンの声が聞こえにくいというコメントに、バンビがなぜいつもハミンだけなのかと言い、音量を上げてほしいと頼む",
     "keywords": [
      "声が聞こえにくい",
      "音声チェック"
@@ -133,7 +169,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin is asked why his voice is hard to hear in every five-member stream",
+    "summary": "Whenever all five stream together, Hamin is hard to hear. Bamby wonders why it’s always him, and they ask for more volume",
     "keywords": [
      "voice is hard to hear",
      "comeback livestream",
@@ -145,7 +181,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟被問為何每次五人直播都聽不清聲音",
+    "summary": "留言說每次五人直播都聽不清楚河玟的聲音，斑比問為什麼總是河玟，請工作人員調大音量",
     "keywords": [
      "聽不清聲音",
      "音訊確認"
@@ -153,6 +189,43 @@
     "queries": [
      "河玟 聽不清聲音 音訊確認",
      "河玟 聽不清聲音"
+    ]
+   }
+  },
+  {
+   "start": 458,
+   "ko": "컴백이 설레서 자다가 계속 깼다는 은호와 달리 노아는 너무 설레서 푹 기절했다고 하고 은호가 설레면 잠이 안 오는 거 아니냐고 어이없어한다",
+   "ja": {
+    "summary": "カムバックにときめいて何度も目が覚めたウノに対し、ノアはときめきすぎてぐっすり気絶したと言い、ウノが普通は眠れないものだとあきれる",
+    "keywords": [
+     "カムバック前夜",
+     "ときめき"
+    ],
+    "queries": [
+     "ウノ カムバック前夜",
+     "ウノ ときめき"
+    ]
+   },
+   "en": {
+    "summary": "Comeback jitters kept waking Eunho, but Noah was so excited he passed out cold. Isn’t it supposed to keep you up? asks a baffled Eunho",
+    "keywords": [
+     "comeback eve",
+     "excitement"
+    ],
+    "queries": [
+     "Eunho comeback eve",
+     "Eunho excitement"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說回歸太興奮一直醒來，諾亞卻說興奮到直接昏睡，銀虎傻眼說興奮不是應該睡不著嗎",
+    "keywords": [
+     "回歸前夕",
+     "興奮"
+    ],
+    "queries": [
+     "銀虎 回歸前夕",
+     "銀虎 興奮"
     ]
    }
   },
@@ -196,165 +269,149 @@
   },
   {
    "start": 594,
-   "ko": "하민이 멤버들이 볼링을 가장 잘 치는 사람으로 인정한다",
+   "ko": "볼링은 하민이 제일 잘 친다고 모두 인정하자 노아가 이틀 전 레풀다운을 세게 당겨 전완근에 알이 배지 않았다면 하민과 비등했을 거라고 한다",
    "ja": {
-    "summary": "ハミン、ボウリングが一番上手だとメンバーに認められる",
+    "summary": "ボウリングはハミンが一番うまいと全員が認めると、ノアが2日前のラットプルダウンで前腕が筋肉痛でなければ互角だったと言う",
     "keywords": [
      "ボウリング",
-     "筋肉の話",
-     "ボウリング1位"
+     "言い訳"
     ],
     "queries": [
-     "ハミン ボウリング 筋肉の話",
-     "ハミン ボウリング1位 筋肉の話"
+     "ノア ボウリング",
+     "ノア 言い訳"
     ]
    },
    "en": {
-    "summary": "Hamin is acknowledged as the best bowler among the members",
+    "summary": "Everyone agrees Hamin is the best bowler. Noah contends he’d have matched him, had lat pulldowns two days earlier not wrecked his forearms",
     "keywords": [
-     "bowler",
      "bowling",
-     "workout discussion",
-     "best bowler"
+     "excuse"
     ],
     "queries": [
-     "Hamin bowler bowling",
-     "Hamin bowler workout discussion"
+     "Noah bowling",
+     "Noah excuse"
     ]
    },
    "tw": {
-    "summary": "河玟獲成員公認是保齡球最強",
+    "summary": "大家公認河玟保齡球最強，諾亞辯稱要不是兩天前練滑輪下拉練到前臂痠痛，本來可以和他平分秋色",
     "keywords": [
      "保齡球",
-     "肌肉話題",
-     "保齡球第一"
+     "藉口"
     ],
     "queries": [
-     "河玟 保齡球 肌肉話題",
-     "河玟 保齡球第一 肌肉話題"
+     "諾亞 保齡球",
+     "諾亞 藉口"
     ]
    }
   },
   {
    "start": 639,
-   "ko": "노아가 팔이 안 올라간다고 미리 말한 뒤 10분 만에 전완근을 언급했다고 놀림받는다",
+   "ko": "등에 알이 배어 팔이 안 올라간다는 하민에게 밑밥 깐다고 하던 노아가 정확히 10분 뒤 자기도 전완근 탓을 했다고 하민이 폭로한다",
    "ja": {
-    "summary": "ノア、腕が上がらないと先に言い、10分で前腕筋を話題にしたとからかわれる",
+    "summary": "背中の筋肉痛で腕が上がらないと言うハミンに、言い訳の準備かとからかったノアが、ちょうど10分後に自分も前腕のせいにしたとハミンが暴露する",
     "keywords": [
-     "前腕筋",
      "ボウリング",
-     "筋肉の話"
+     "言い訳"
     ],
     "queries": [
-     "ノア 前腕筋 ボウリング",
-     "ノア 前腕筋 筋肉の話"
+     "ハミン ボウリング",
+     "ハミン 言い訳"
     ]
    },
    "en": {
-    "summary": "Noah is teased for saying he could not lift his arm, then mentioning forearm muscles ten minutes later",
+    "summary": "Hamin said his sore back wouldn’t let him lift his arm, and Noah scoffed at the excuse. Ten minutes later, Noah was blaming his own forearms",
     "keywords": [
-     "forearm muscles",
      "bowling",
-     "workout discussion"
+     "excuse"
     ],
     "queries": [
-     "Noah forearm muscles bowling",
-     "Noah forearm muscles workout discussion"
+     "Hamin bowling",
+     "Hamin excuse"
     ]
    },
    "tw": {
-    "summary": "諾亞被虧先說手臂抬不起來，十分鐘後就聊前臂肌肉",
+    "summary": "河玟說背痠手抬不起來，被諾亞笑是先鋪好藉口，結果他爆料諾亞十分鐘後自己也怪起前臂",
     "keywords": [
-     "前臂肌肉",
      "保齡球",
-     "肌肉話題"
+     "藉口"
     ],
     "queries": [
-     "諾亞 前臂肌肉 保齡球",
-     "諾亞 前臂肌肉 肌肉話題"
+     "河玟 保齡球",
+     "河玟 藉口"
     ]
    }
   },
   {
    "start": 679,
-   "ko": "밤비가 요즘 운동한다는 말에 펌핑과 혈액 순환으로 설명이 이어진다",
+   "ko": "매일 얼음물 샤워를 한다는 밤비가 근육 때문이 아니라 찬물을 못 이기면 나는 진짜 밤비가 아니라는 각오로 하는 나와의 싸움이라고 한다",
    "ja": {
-    "summary": "バンビ、最近運動することからパンプアップと血行の話になる",
+    "summary": "毎日氷水シャワーを浴びるというバンビが、筋肉のためではなく、冷水に負けたら本当のバンビではないという自分との闘いだと話す",
     "keywords": [
-     "パンプアップ",
-     "血行",
-     "ボウリング",
-     "筋肉の話"
+     "氷水シャワー",
+     "自分との闘い"
     ],
     "queries": [
-     "バンビ パンプアップ 血行",
-     "バンビ パンプアップ ボウリング"
+     "バンビ 氷水シャワー",
+     "バンビ 自分との闘い"
     ]
    },
    "en": {
-    "summary": "Bamby sparks a discussion of muscle pump and blood circulation after mentioning workouts",
+    "summary": "Bamby takes an ice-water shower every day. It’s not about muscle but a battle with himself, since losing to cold water would mean he’s no true Bamby",
     "keywords": [
-     "muscle pump",
-     "blood circulation",
-     "bowling",
-     "workout discussion"
+     "ice shower",
+     "battle with self"
     ],
     "queries": [
-     "Bamby muscle pump blood circulation",
-     "Bamby muscle pump bowling"
+     "Bamby ice shower",
+     "Bamby battle with self"
     ]
    },
    "tw": {
-    "summary": "斑比提到最近運動，延伸到肌肉充血及血液循環",
+    "summary": "斑比說每天洗冰水澡，不是為了肌肉，而是抱著「輸給冷水就不是斑比」的決心和自己戰鬥",
     "keywords": [
-     "肌肉充血",
-     "血液循環",
-     "保齡球",
-     "肌肉話題"
+     "冰水澡",
+     "和自己戰鬥"
     ],
     "queries": [
-     "斑比 肌肉充血 血液循環",
-     "斑比 肌肉充血 保齡球"
+     "斑比 冰水澡",
+     "斑比 和自己戰鬥"
     ]
    }
   },
   {
    "start": 745,
-   "ko": "은호와 하민이 뜨거운 탕에 제일 먼저 들어가 앉았다고 한다",
+   "ko": "사우나에서 뜨거운 탕을 못 참은 예준이 망설임 없이 냉탕으로 다이빙하고는 물 위로 눈만 내놓고 있어서 진짜 돌고래인 줄 알았다고 한다",
    "ja": {
-    "summary": "ウノとハミン、熱い湯船に最初に入って座ったと言われる",
+    "summary": "サウナで熱い湯に耐えられなかったイェジュンが、ためらいなく水風呂に飛び込み、水面から目だけ出していて本物のイルカかと思ったと話す",
     "keywords": [
-     "熱い湯船",
      "サウナ",
-     "団結会"
+     "水風呂"
     ],
     "queries": [
-     "ウノ 熱い湯船 サウナ",
-     "ウノ 熱い湯船 団結会"
+     "イェジュン サウナ",
+     "イェジュン 水風呂"
     ]
    },
    "en": {
-    "summary": "Eunho and Hamin are said to be first to sit in the hot bath",
+    "summary": "Unable to stand the hot bath at the sauna, Yejun dived straight into the cold pool and floated there so that they took him for a real dolphin",
     "keywords": [
-     "hot bath",
      "sauna",
-     "team bonding"
+     "cold pool"
     ],
     "queries": [
-     "Eunho hot bath sauna",
-     "Eunho hot bath team bonding"
+     "Yejun sauna",
+     "Yejun cold pool"
     ]
    },
    "tw": {
-    "summary": "銀虎和河玟被說最先坐進熱水池",
+    "summary": "在三溫暖受不了熱水的藝俊毫不猶豫跳進冷水池，浮在水面的模樣讓大家以為是真的海豚",
     "keywords": [
-     "熱水池",
      "三溫暖",
-     "團建活動"
+     "冷水池"
     ],
     "queries": [
-     "銀虎 熱水池 三溫暖",
-     "銀虎 熱水池 團建活動"
+     "藝俊 三溫暖",
+     "藝俊 冷水池"
     ]
    }
   },
@@ -439,6 +496,43 @@
    }
   },
   {
+   "start": 865,
+   "ko": "사우나 열쇠로 알까기를 해서 식혜 내기를 했는데 하민이 너무 세게 치다가 자기 키를 떨어뜨려 전부 샀다고 한다",
+   "ja": {
+    "summary": "サウナのロッカーキーをはじく勝負でシッケをかけたが、ハミンが強くはじきすぎて自分の鍵を落とし、全員におごったと話す",
+    "keywords": [
+     "サウナ",
+     "シッケ"
+    ],
+    "queries": [
+     "イェジュン サウナ",
+     "イェジュン シッケ"
+    ]
+   },
+   "en": {
+    "summary": "They flicked sauna locker keys off a table with sikhye at stake. Hamin hit too hard, sent his own flying, and paid for everyone",
+    "keywords": [
+     "sauna",
+     "sikhye bet"
+    ],
+    "queries": [
+     "Yejun sauna",
+     "Yejun sikhye bet"
+    ]
+   },
+   "tw": {
+    "summary": "大家用三溫暖的鑰匙玩彈棋賭甜米露，河玟彈太大力把自己的鑰匙彈飛，只好請全員喝",
+    "keywords": [
+     "三溫暖",
+     "甜米露"
+    ],
+    "queries": [
+     "藝俊 三溫暖",
+     "藝俊 甜米露"
+    ]
+   }
+  },
+  {
    "start": 920,
    "ko": "예준이 사라진 줄 알았는데 복도에서 자고 있는 모습으로 발견된다",
    "ja": {
@@ -480,81 +574,112 @@
   },
   {
    "start": 961,
-   "ko": "밤비가 자다 추워서 자리를 옮기던 중 60도가 넘는 방이 언급된다",
+   "ko": "추워서 사우나의 뜨거운 방으로 옮긴 밤비가 은호 옆에서 자다 땀범벅으로 깼는데 먼저 깬 은호는 깨우지도 않고 나갔다며 배신감을 토로한다",
    "ja": {
-    "summary": "バンビ、寝ていて寒くなり移動した話で60度超えの部屋が出る",
+    "summary": "寒くてサウナの熱い部屋に移ったバンビが、ウノの隣で汗だくで目覚めたが、先に起きたウノは起こしもせず出ていったと恨む",
     "keywords": [
-     "60度超えの部屋",
      "サウナ",
-     "団結会"
+     "汗だく"
     ],
     "queries": [
-     "バンビ 60度超えの部屋 サウナ",
-     "バンビ 60度超えの部屋 団結会"
+     "バンビ サウナ",
+     "バンビ 汗だく"
     ]
    },
    "en": {
-    "summary": "Bamby recalls moving because he was cold while asleep, mentioning a room over 60 degrees",
+    "summary": "Bamby fled the cold for the sauna’s hottest room and slept beside Eunho till he woke drenched. Eunho had gotten up first and left without waking him",
     "keywords": [
-     "room over 60 degrees",
      "sauna",
-     "team bonding"
+     "drenched in sweat"
     ],
     "queries": [
-     "Bamby room over 60 degrees sauna",
-     "Bamby room over 60 degrees team bonding"
+     "Bamby sauna",
+     "Bamby drenched in sweat"
     ]
    },
    "tw": {
-    "summary": "斑比睡到覺得冷而換位置，提及超過60度的房間",
+    "summary": "斑比冷到搬去三溫暖的熱房睡在銀虎旁邊，醒來滿身大汗，先醒的銀虎竟沒叫醒他就走了，讓他很受傷",
     "keywords": [
-     "超過60度的房間",
      "三溫暖",
-     "團建活動"
+     "滿身大汗"
     ],
     "queries": [
-     "斑比 超過60度的房間 三溫暖",
-     "斑比 超過60度的房間 團建活動"
+     "斑比 三溫暖",
+     "斑比 滿身大汗"
+    ]
+   }
+  },
+  {
+   "start": 1013,
+   "ko": "사우나에서 혼자 편한 명당을 찾겠다고 10분을 배회한 노아가 결국 추운 데서 벌벌 떨다 허리가 아파 벌받은 거라는 소리를 듣는다",
+   "ja": {
+    "summary": "サウナで1人だけ快適な寝場所を探して10分さまよったノアが、結局寒い所で震えて腰を痛め、罰が当たったと言われる",
+    "keywords": [
+     "サウナ",
+     "寝場所探し"
+    ],
+    "queries": [
+     "ノア サウナ",
+     "ノア 寝場所探し"
+    ]
+   },
+   "en": {
+    "summary": "Noah roamed the sauna for ten minutes seeking the perfect sleeping spot, ended up shivering with a sore back, and was told it served him right",
+    "keywords": [
+     "sauna",
+     "best spot"
+    ],
+    "queries": [
+     "Noah sauna",
+     "Noah best spot"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞在三溫暖繞了十分鐘想獨占好位置，結果在冷的地方發抖睡到腰痛，被說是遭報應",
+    "keywords": [
+     "三溫暖",
+     "找好位置"
+    ],
+    "queries": [
+     "諾亞 三溫暖",
+     "諾亞 找好位置"
     ]
    }
   },
   {
    "start": 1134,
-   "ko": "플레이브 다섯 멤버가 곡 소개 중 3탄까지 가자는 말과 함께 운동송이라고 장난친다",
+   "ko": "노아가 I Just Love Ya는 사이드 레터럴 레이즈 박자에 딱 맞춘 플리를 위한 운동송이라고 우긴다",
    "ja": {
-    "summary": "メンバーたち、曲紹介中に第3弾まで行こうと筋トレソングだと冗談",
+    "summary": "ノアが「I Just Love Ya」はサイドレイズのリズムにぴったり合わせた、PLLIのための筋トレソングだと言い張る",
     "keywords": [
      "筋トレソング",
-     "サウナ",
-     "団結会"
+     "サイドレイズ"
     ],
     "queries": [
-     "PLAVE 筋トレソング サウナ",
-     "PLAVE 筋トレソング 団結会"
+     "ノア 筋トレソング",
+     "ノア サイドレイズ"
     ]
    },
    "en": {
-    "summary": "The members joke about a third installment and call it a workout song during track introductions",
+    "summary": "Noah insists “I Just Love Ya” is a workout song for PLLI, its tempo set precisely for lateral raises",
     "keywords": [
      "workout song",
-     "sauna",
-     "team bonding"
+     "lateral raises"
     ],
     "queries": [
-     "PLAVE workout song sauna",
-     "PLAVE workout song team bonding"
+     "Noah workout song",
+     "Noah lateral raises"
     ]
    },
    "tw": {
-    "summary": "成員們介紹歌曲時開玩笑要做到第三彈，稱為健身歌",
+    "summary": "諾亞堅稱〈I Just Love Ya〉是為PLLI量身打造的健身歌，節奏剛好配合側平舉",
     "keywords": [
      "健身歌",
-     "三溫暖",
-     "團建活動"
+     "側平舉"
     ],
     "queries": [
-     "PLAVE 健身歌 三溫暖",
-     "PLAVE 健身歌 團建活動"
+     "諾亞 健身歌",
+     "諾亞 側平舉"
     ]
    }
   },
@@ -841,80 +966,75 @@
   },
   {
    "start": 1592,
-   "ko": "플레이브 다섯 멤버가 유튜브 구독자 40만 명 돌파 소식에 놀란다",
+   "ko": "구독자 40만 명을 넘었다는 소식에 40만 명이면 몇 명이냐는 엉뚱한 질문이 나오자 노아가 홍시 좀 먹고 오라고 한다",
    "ja": {
-    "summary": "メンバーたち、YouTube登録者40万人突破の知らせに驚く",
+    "summary": "登録者40万人突破の知らせに、40万人って何人ですかというとぼけた質問が出て、ノアが熟柿でも食べてこいと言う",
     "keywords": [
-     "40万人突破",
-     "全員集合"
+     "登録者40万人",
+     "とぼけた質問"
     ],
     "queries": [
-     "PLAVE 40万人突破 全員集合",
-     "PLAVE 40万人突破"
+     "イェジュン 登録者40万人",
+     "イェジュン とぼけた質問"
     ]
    },
    "en": {
-    "summary": "The members are amazed by reaching 400,000 YouTube subscribers",
+    "summary": "They’ve passed 400,000 subscribers. “How many people is 400,000?” someone asks, and Noah sends him off to eat a ripe persimmon",
     "keywords": [
-     "400,000 YouTube subscribers",
-     "comeback live",
-     "full group"
+     "400,000 subscribers",
+     "silly question"
     ],
     "queries": [
-     "PLAVE 400,000 YouTube subscribers comeback live",
-     "PLAVE 400,000 YouTube subscribers full group"
+     "Yejun 400,000 subscribers",
+     "Yejun silly question"
     ]
    },
    "tw": {
-    "summary": "成員們對YouTube訂閱突破40萬感到驚訝",
+    "summary": "聽到訂閱破40萬，有人問「40萬是幾個人」，諾亞叫他去吃顆軟柿子再回來",
     "keywords": [
-     "訂閱突破40萬",
-     "全員集合"
+     "訂閱40萬",
+     "傻問題"
     ],
     "queries": [
-     "PLAVE 訂閱突破40萬 全員集合",
-     "PLAVE 訂閱突破40萬"
+     "藝俊 訂閱40萬",
+     "藝俊 傻問題"
     ]
    }
   },
   {
-   "start": 1697,
-   "ko": "플레이브 다섯 멤버가 코로 숨 쉬는 방법을 연구해야겠다고 한다",
+   "start": 1691,
+   "ko": "춤출 때 왜 입을 벌리는지 영상을 보며 연구한 예준이 자기가 입으로 호흡하고 있었다며 코로 숨 쉬는 법을 배워야겠다고 한다",
    "ja": {
-    "summary": "メンバーたち、鼻呼吸の方法を研究しようと話す",
+    "summary": "踊る時になぜ口が開くのか映像で研究したイェジュンが、口で呼吸していたと気づき、鼻で息をする方法を学ばなければと言う",
     "keywords": [
-     "鼻呼吸",
-     "呼吸法",
-     "鼻で息を吸う"
+     "口呼吸",
+     "ダンス"
     ],
     "queries": [
-     "PLAVE 鼻呼吸 呼吸法",
-     "PLAVE 鼻呼吸 鼻で息を吸う"
+     "イェジュン 口呼吸",
+     "イェジュン ダンス"
     ]
    },
    "en": {
-    "summary": "The members say they should study how to breathe through the nose",
+    "summary": "Yejun studied the footage to find out why his mouth hangs open when he dances. He’s been breathing through it, so now he must learn to use his nose",
     "keywords": [
-     "breathe through the nose",
-     "nose breathing",
-     "breathing method",
-     "inhaling through the nose"
+     "mouth breathing",
+     "dancing"
     ],
     "queries": [
-     "PLAVE breathe through the nose nose breathing",
-     "PLAVE breathe through the nose breathing method"
+     "Yejun mouth breathing",
+     "Yejun dancing"
     ]
    },
    "tw": {
-    "summary": "成員們說要研究鼻子呼吸的方法",
+    "summary": "藝俊看影片研究自己跳舞為何張嘴，發現原來是用嘴呼吸，說得學學怎麼用鼻子呼吸",
     "keywords": [
-     "鼻子呼吸",
-     "呼吸方式",
-     "鼻子吸氣"
+     "用嘴呼吸",
+     "跳舞"
     ],
     "queries": [
-     "PLAVE 鼻子呼吸 呼吸方式",
-     "PLAVE 鼻子呼吸 鼻子吸氣"
+     "藝俊 用嘴呼吸",
+     "藝俊 跳舞"
     ]
    }
   },
@@ -1039,41 +1159,38 @@
   },
   {
    "start": 2038,
-   "ko": "플레이브 다섯 멤버가 두 번째 꽃말이 반드시 오고야 말 행복이라고 설명한다",
+   "ko": "예준이 메리골드의 두 번째 꽃말은 반드시 오고야 말 행복이라고 하자 하민이 소중한 친구를 보내고 다른 친구를 소개받는다는 뜻이냐고 묻는다",
    "ja": {
-    "summary": "メンバーたち、二つ目の花言葉は必ず訪れる幸せだと説明",
+    "summary": "イェジュンがマリーゴールドの2つ目の花言葉は「必ず訪れる幸せ」だと言うと、ハミンが大切な友を見送って別の友を紹介されるという意味かと聞く",
     "keywords": [
-     "必ず訪れる幸せ",
-     "The 6th Summer",
-     "MV鑑賞"
+     "マリーゴールド",
+     "花言葉"
     ],
     "queries": [
-     "PLAVE 必ず訪れる幸せ The 6th Summer",
-     "PLAVE 必ず訪れる幸せ MV鑑賞"
+     "イェジュン マリーゴールド",
+     "イェジュン 花言葉"
     ]
    },
    "en": {
-    "summary": "The members give the second flower meaning as happiness that will surely come",
+    "summary": "The marigold’s second meaning is “happiness that is sure to come,” says Yejun. So you lose a dear friend and get introduced to a new one? asks Hamin",
     "keywords": [
-     "happiness that will surely come",
-     "The 6th Summer",
-     "music video review"
+     "marigold",
+     "flower meaning"
     ],
     "queries": [
-     "PLAVE happiness that will surely come The 6th Summer",
-     "PLAVE happiness that will surely come music video review"
+     "Yejun marigold",
+     "Yejun flower meaning"
     ]
    },
    "tw": {
-    "summary": "成員們解釋第二個花語是一定會到來的幸福",
+    "summary": "藝俊說萬壽菊的第二個花語是「必將到來的幸福」，河玟問意思是送走好友後再被介紹新朋友嗎",
     "keywords": [
-     "一定會到來的幸福",
-     "The 6th Summer",
-     "MV欣賞"
+     "萬壽菊",
+     "花語"
     ],
     "queries": [
-     "PLAVE 一定會到來的幸福 The 6th Summer",
-     "PLAVE 一定會到來的幸福 MV欣賞"
+     "藝俊 萬壽菊",
+     "藝俊 花語"
     ]
    }
   },
@@ -1114,6 +1231,80 @@
     "queries": [
      "PLAVE 朋友移居國外 The 6th Summer",
      "PLAVE 朋友移居國外 MV欣賞"
+    ]
+   }
+  },
+  {
+   "start": 2121,
+   "ko": "뮤비에 나온 역이 뚝섬역이었다는 말에 예준이 뚝배기 삼겹살 아니냐고 시치미를 떼고 뚝스라서 뚝섬을 고른 것 같다는 추리가 나온다",
+   "ja": {
+    "summary": "MVに出てきた駅がトゥクソム駅だったと聞き、イェジュンがトゥッペギの豚焼肉ではととぼけ、トゥクスだからトゥクソムを選んだのだと推理する",
+    "keywords": [
+     "MVの駅",
+     "ダジャレ"
+    ],
+    "queries": [
+     "イェジュン MVの駅",
+     "イェジュン ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "The station in the video is Ttukseom. Some stew-pot pork belly? Yejun feigns, and they deduce the Dduks staff picked it for the name",
+    "keywords": [
+     "MV station",
+     "pun"
+    ],
+    "queries": [
+     "Yejun MV station",
+     "Yejun pun"
+    ]
+   },
+   "tw": {
+    "summary": "提到MV裡的車站是「纛島站」，藝俊裝傻說是砂鍋五花肉嗎，大家推理是因為工作人員叫Dduks才選了Ttukseom",
+    "keywords": [
+     "MV車站",
+     "諧音梗"
+    ],
+    "queries": [
+     "藝俊 MV車站",
+     "藝俊 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 2185,
+   "ko": "하민이 예쁜 사진을 보면 그림 같다고 하면서 예쁜 그림을 보면 왜 사진 같다고 하냐는 번외 질문을 던져 형들을 당황하게 한다",
+   "ja": {
+    "summary": "ハミンが、きれいな写真は絵みたいと言い、きれいな絵は写真みたいと言うのはなぜかと番外の質問をして兄たちを戸惑わせる",
+    "keywords": [
+     "番外の質問",
+     "写真と絵"
+    ],
+    "queries": [
+     "ハミン 番外の質問",
+     "ハミン 写真と絵"
+    ]
+   },
+   "en": {
+    "summary": "A side question from Hamin throws his hyungs. Why do people call a lovely photo “like a painting” and a lovely painting “like a photo”?",
+    "keywords": [
+     "side question",
+     "photo and painting"
+    ],
+    "queries": [
+     "Hamin side question",
+     "Hamin photo and painting"
+    ]
+   },
+   "tw": {
+    "summary": "河玟拋出番外問題，為什麼看到美照說像畫，看到美畫卻說像照片，讓哥哥們一頭霧水",
+    "keywords": [
+     "番外問題",
+     "照片和畫"
+    ],
+    "queries": [
+     "河玟 番外問題",
+     "河玟 照片和畫"
     ]
    }
   },
@@ -1511,44 +1702,38 @@
   },
   {
    "start": 3167,
-   "ko": "플레이브 다섯 멤버가 가방 속에 얇은 나시와 닭가슴살이 세트로 들어 있다는 말을 한다",
+   "ko": "단합 대회 날 노아의 가방에서 끈만 남은 헬스 나시와 닭가슴살이 세트로 나와 모두 놀랐고 다행히 헬스장 문이 잠겨 있었다고 한다",
    "ja": {
-    "summary": "メンバーたち、かばんに薄いタンクトップと鶏むね肉がセットで入ると話す",
+    "summary": "親睦会の日、ノアのバッグから紐だけのようなトレーニング用タンクトップと鶏むね肉がセットで出てきて驚き、幸いジムは閉まっていたと話す",
     "keywords": [
      "タンクトップ",
-     "鶏むね肉",
-     "学校コンセプト",
-     "アルバム紹介"
+     "鶏むね肉"
     ],
     "queries": [
-     "PLAVE タンクトップ 鶏むね肉",
-     "PLAVE タンクトップ 学校コンセプト"
+     "ノア タンクトップ",
+     "ノア 鶏むね肉"
     ]
    },
    "en": {
-    "summary": "The members say a thin tank top and chicken breast are a set in the bag",
+    "summary": "On their outing, Noah’s bag held a barely-there gym tank and chicken breast as a set. To everyone’s relief, the gym was locked",
     "keywords": [
-     "tank top",
-     "chicken breast",
-     "school concept",
-     "album unboxing"
+     "gym tank",
+     "chicken breast"
     ],
     "queries": [
-     "PLAVE tank top chicken breast",
-     "PLAVE tank top school concept"
+     "Noah gym tank",
+     "Noah chicken breast"
     ]
    },
    "tw": {
-    "summary": "成員們說包包裡一組是薄背心跟雞胸肉",
+    "summary": "團體活動那天，諾亞包包裡拿出細肩帶健身背心配雞胸肉，大家嚇一跳，幸好健身房沒開",
     "keywords": [
-     "背心",
-     "雞胸肉",
-     "校園概念",
-     "專輯開箱"
+     "健身背心",
+     "雞胸肉"
     ],
     "queries": [
-     "PLAVE 背心 雞胸肉",
-     "PLAVE 背心 校園概念"
+     "諾亞 健身背心",
+     "諾亞 雞胸肉"
     ]
    }
   },
@@ -1592,6 +1777,43 @@
     "queries": [
      "藝俊 Let’s go 要去嗎？我可以",
      "藝俊 Let’s go 校園概念"
+    ]
+   }
+  },
+  {
+   "start": 3267,
+   "ko": "형도 헬스를 하냐는 하민의 질문에 예준이 나는 그냥 깔짝충이라고 답했던 일이 공개돼 모두 웃음을 터뜨린다",
+   "ja": {
+    "summary": "兄さんもジムに通うのかと聞いたハミンに、イェジュンが自分はちょこちょこやるだけの「カルチャクチュン」だと答えた話に全員が爆笑する",
+    "keywords": [
+     "ジム",
+     "謙遜"
+    ],
+    "queries": [
+     "ハミン ジム",
+     "ハミン 謙遜"
+    ]
+   },
+   "en": {
+    "summary": "Asked by Hamin whether he works out too, Yejun had called himself a mere gym dabbler, and retelling it has everyone in stitches",
+    "keywords": [
+     "gym dabbler",
+     "workout"
+    ],
+    "queries": [
+     "Hamin gym dabbler",
+     "Hamin workout"
+    ]
+   },
+   "tw": {
+    "summary": "河玟爆料問藝俊也健身嗎，他回說自己只是「隨便弄弄的肉腳」，大家笑成一團",
+    "keywords": [
+     "健身",
+     "肉腳"
+    ],
+    "queries": [
+     "河玟 健身",
+     "河玟 肉腳"
     ]
    }
   },
@@ -1784,42 +2006,76 @@
    }
   },
   {
-   "start": 3546,
-   "ko": "플레이브 다섯 멤버가 한 명이 화장실에 간 사이 낙곱새를 제일 매운 단계로 주문했다고 한다",
+   "start": 3496,
+   "ko": "은호에게 오늘 생강 같다고 한 밤비가 이유를 묻자 생강이 아니라 생간이라고 얼버무리고 은호는 기분이 좋지 않다고 한다",
    "ja": {
-    "summary": "メンバーたち、1人がトイレにいる間にナッコプセを最高の辛さで注文したと話す",
+    "summary": "ウノに今日は生姜みたいだと言ったバンビが、理由を聞かれて生レバーだとごまかし、ウノは気分がよくないと言う",
     "keywords": [
-     "ナッコプセ",
-     "最高の辛さ",
-     "激辛料理"
+     "生姜",
+     "言葉遊び"
     ],
     "queries": [
-     "PLAVE ナッコプセ 最高の辛さ",
-     "PLAVE ナッコプセ 激辛料理"
+     "バンビ 生姜",
+     "バンビ 言葉遊び"
     ]
    },
    "en": {
-    "summary": "The members say they ordered nakgopsae at the hottest spice level while one member was in the restroom",
+    "summary": "Bamby tells Eunho he looks like ginger today. Pressed for a reason, he switches to raw liver, and Eunho is not pleased",
     "keywords": [
-     "nakgopsae",
-     "hottest spice level",
-     "extra spicy food"
+     "ginger",
+     "wordplay"
     ],
     "queries": [
-     "PLAVE nakgopsae hottest spice level",
-     "PLAVE nakgopsae extra spicy food"
+     "Bamby ginger",
+     "Bamby wordplay"
     ]
    },
    "tw": {
-    "summary": "成員們說趁一人去廁所點了章魚牛腸蝦鍋的最辣等級",
+    "summary": "斑比說銀虎今天像生薑，被追問原因後改口說是生肝，銀虎表示心情不太好",
     "keywords": [
-     "章魚牛腸蝦鍋",
-     "最辣等級",
-     "超辣料理"
+     "生薑",
+     "諧音梗"
     ],
     "queries": [
-     "PLAVE 章魚牛腸蝦鍋 最辣等級",
-     "PLAVE 章魚牛腸蝦鍋 超辣料理"
+     "斑比 生薑",
+     "斑比 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 3546,
+   "ko": "낙곱새를 먹자고 한 은호가 화장실에 간 사이 멤버들이 제일 매운 강매운맛을 시켜 놓아 새빨간 냄비를 마주했다고 한다",
+   "ja": {
+    "summary": "ナッコプセを食べようと言ったウノがトイレに行っている間に、メンバーが一番辛い味を注文し、真っ赤な鍋と対面したと話す",
+    "keywords": [
+     "ナッコプセ",
+     "激辛"
+    ],
+    "queries": [
+     "ウノ ナッコプセ",
+     "ウノ 激辛"
+    ]
+   },
+   "en": {
+    "summary": "Eunho suggested nakgopsae, but while he was in the restroom the others ordered the hottest level, and he came back to a blood-red pot",
+    "keywords": [
+     "nakgopsae",
+     "extra spicy"
+    ],
+    "queries": [
+     "Eunho nakgopsae",
+     "Eunho extra spicy"
+    ]
+   },
+   "tw": {
+    "summary": "提議吃章魚牛腸鍋的銀虎去上廁所時，成員們點了最辣等級，回來面對的是一鍋血紅",
+    "keywords": [
+     "章魚牛腸鍋",
+     "超辣"
+    ],
+    "queries": [
+     "銀虎 章魚牛腸鍋",
+     "銀虎 超辣"
     ]
    }
   },
@@ -2027,9 +2283,9 @@
   },
   {
    "start": 3992,
-   "ko": "플레이브 다섯 멤버가 다 같이 녹음실에 들어갔을 때 몰래 녹음한 파일이 있다고 밝힌다",
+   "ko": "노아가 I Just Love Ya 떼창을 다 같이 녹음할 때 몰래 음성 녹음을 해 뒀다고 밝히자 멤버들이 무섭다고 한다",
    "ja": {
-    "summary": "メンバーたち、全員が録音室に入った時のこっそり録音したファイルがあると明かす",
+    "summary": "ノアが「I Just Love Ya」の合唱をみんなで録音した時にこっそり音声を録っておいたと明かし、メンバーが怖いと言う",
     "keywords": [
      "こっそり録音したファイル",
      "I Just Love Ya",
@@ -2041,7 +2297,7 @@
     ]
    },
    "en": {
-    "summary": "The members reveal a secret recording file from when all entered the recording studio",
+    "summary": "Noah reveals he secretly recorded audio of them all tracking the “I Just Love Ya” singalong, and the others find that a little scary",
     "keywords": [
      "secret recording file",
      "I Just Love Ya",
@@ -2053,7 +2309,7 @@
     ]
    },
    "tw": {
-    "summary": "成員們透露大家進錄音室時有偷偷錄下的檔案",
+    "summary": "諾亞透露大家一起錄〈I Just Love Ya〉大合唱時，他偷偷錄了音，成員們直呼好可怕",
     "keywords": [
      "偷偷錄下的檔案",
      "I Just Love Ya",
@@ -2297,6 +2553,43 @@
     "queries": [
      "河玟 貝斯手 男主角",
      "河玟 貝斯手"
+    ]
+   }
+  },
+  {
+   "start": 4483,
+   "ko": "랩을 너무 정직하게 부르는 하민에게 은호가 원어민 느낌으로 흘리라고 가르치자 한글에 원어민이 뭐냐며 밤비와 또 티격태격한다",
+   "ja": {
+    "summary": "ラップをまじめに歌いすぎるハミンに、ウノがネイティブ風に流せと教えると、韓国語にネイティブって何だとまた言い合いになる",
+    "keywords": [
+     "ラップ指導",
+     "ネイティブ風"
+    ],
+    "queries": [
+     "ウノ ラップ指導",
+     "ウノ ネイティブ風"
+    ]
+   },
+   "en": {
+    "summary": "Hamin raps his line too straight, so Eunho coaches him to slur it “like a native.” A native at Korean? comes the retort, and the bickering resumes",
+    "keywords": [
+     "rap coaching",
+     "like a native"
+    ],
+    "queries": [
+     "Eunho rap coaching",
+     "Eunho like a native"
+    ]
+   },
+   "tw": {
+    "summary": "河玟饒舌太一板一眼，銀虎教他要有母語者的感覺帶過去，被吐槽韓文哪來的母語者，又鬥起嘴來",
+    "keywords": [
+     "饒舌指導",
+     "母語者感覺"
+    ],
+    "queries": [
+     "銀虎 饒舌指導",
+     "銀虎 母語者感覺"
     ]
    }
   },
@@ -2684,41 +2977,38 @@
   },
   {
    "start": 5512,
-   "ko": "플레이브 다섯 멤버가 학교도 지난번 별장처럼 할머니가 빌려 주셨다는 설정을 이어 간다",
+   "ko": "늦은 밤까지 학교에 있어도 되냐는 밤비에게 노아가 마법사 할머니가 지어 준 학교라 괜찮다고 하자 하민이 할머니의 머니가 그 머니냐고 묻는다",
    "ja": {
-    "summary": "メンバーたち、学校も前回の別荘同様おばあちゃんが貸したという設定を続ける",
+    "summary": "夜遅くまで学校にいていいのかと聞くバンビに、ノアが魔法使いの祖母が建てた学校だから大丈夫だと言うと、ハミンがハルモニの「モニ」はマネーのことかと聞く",
     "keywords": [
-     "おばあちゃんが貸した",
-     "学校コンセプト",
-     "別荘"
+     "ノアのおばあさん",
+     "ダジャレ"
     ],
     "queries": [
-     "PLAVE おばあちゃんが貸した 学校コンセプト",
-     "PLAVE おばあちゃんが貸した 別荘"
+     "ノア ノアのおばあさん",
+     "ノア ダジャレ"
     ]
    },
    "en": {
-    "summary": "The members continue the running premise that grandma lent them the school as she did the villa",
+    "summary": "Should they be at school this late? asks Bamby. Noah’s sorceress grandma built it, so yes. Is the “money” in “halmoni” that kind of money? wonders Hamin",
     "keywords": [
-     "grandma lent them the school",
-     "school concept",
-     "villa"
+     "Noah’s grandma",
+     "pun"
     ],
     "queries": [
-     "PLAVE grandma lent them the school school concept",
-     "PLAVE grandma lent them the school villa"
+     "Noah Noah’s grandma",
+     "Noah pun"
     ]
    },
    "tw": {
-    "summary": "成員們延續像上次別墅一樣奶奶借出學校的設定",
+    "summary": "斑比問這麼晚待在學校沒關係嗎，諾亞說是魔法師奶奶蓋的所以沒事，河玟問奶奶（halmoni）的moni是money嗎",
     "keywords": [
-     "奶奶借出學校",
-     "校園概念",
-     "別墅"
+     "諾亞的奶奶",
+     "諧音梗"
     ],
     "queries": [
-     "PLAVE 奶奶借出學校 校園概念",
-     "PLAVE 奶奶借出學校 別墅"
+     "諾亞 諾亞的奶奶",
+     "諾亞 諧音梗"
     ]
    }
   },
@@ -2759,6 +3049,43 @@
     "queries": [
      "PLAVE 五人聚在一起 五人直播",
      "PLAVE 五人聚在一起 團員相處"
+    ]
+   }
+  },
+  {
+   "start": 5731,
+   "ko": "콘서트에 할머니도 오시냐는 은호의 질문에 노아가 궁전 꼭대기에 사는 할머니는 텔레파시로 본다고 하고 부르면 계단이 생긴다고 설명한다",
+   "ja": {
+    "summary": "コンサートにおばあさまも来るのかと聞くウノに、ノアが宮殿のてっぺんに住む祖母はテレパシーで見られ、呼べば階段が現れると説明する",
+    "keywords": [
+     "ノアのおばあさん",
+     "宮殿"
+    ],
+    "queries": [
+     "ノア ノアのおばあさん",
+     "ノア 宮殿"
+    ]
+   },
+   "en": {
+    "summary": "Will Grandma come to the concert? asks Eunho. She lives atop the palace and can watch by telepathy, says Noah, and a staircase appears when he calls her",
+    "keywords": [
+     "Noah’s grandma",
+     "palace"
+    ],
+    "queries": [
+     "Noah Noah’s grandma",
+     "Noah palace"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎問演唱會奶奶會來嗎，諾亞說奶奶住在宮殿頂端可以用心電感應看，叫她時還會出現樓梯",
+    "keywords": [
+     "諾亞的奶奶",
+     "宮殿"
+    ],
+    "queries": [
+     "諾亞 諾亞的奶奶",
+     "諾亞 宮殿"
     ]
    }
   },
@@ -2968,6 +3295,43 @@
    }
   },
   {
+   "start": 6235,
+   "ko": "첫 팬송 Dear. PLLI의 길이가 2분 47초인 건 24시간 7일 내내라는 뜻의 247에 맞추려고 일부러 파트를 잘라 낸 거라고 밝힌다",
+   "ja": {
+    "summary": "初のファンソング「Dear. PLLI」が2分47秒なのは、24時間7日ずっとを意味する247に合わせて、わざとパートを削ったからだと明かす",
+    "keywords": [
+     "「Dear. PLLI」",
+     "2分47秒"
+    ],
+    "queries": [
+     "イェジュン 「Dear. PLLI」",
+     "イェジュン 2分47秒"
+    ]
+   },
+   "en": {
+    "summary": "Their first fan song, “Dear. PLLI,” runs 2:47 for a reason. They cut a section to make it match 24/7",
+    "keywords": [
+     "Dear. PLLI",
+     "2:47"
+    ],
+    "queries": [
+     "Yejun Dear. PLLI",
+     "Yejun 2:47"
+    ]
+   },
+   "tw": {
+    "summary": "首支粉絲歌〈Dear. PLLI〉長度2分47秒，是為了對應代表全天候的24/7，特地刪掉一段",
+    "keywords": [
+     "〈Dear. PLLI〉",
+     "2分47秒"
+    ],
+    "queries": [
+     "藝俊 〈Dear. PLLI〉",
+     "藝俊 2分47秒"
+    ]
+   }
+  },
+  {
    "start": 6353,
    "ko": "하민이 앨범 발매일에 다섯 명이 함께 인사해서 영광이라고 한다",
    "ja": {
@@ -3049,41 +3413,38 @@
   },
   {
    "start": 6541,
-   "ko": "은호가 많은 일이 있어 짧기도 길기도 했던 준비 기간을 돌아본다",
+   "ko": "은호가 첫 미니앨범을 두 번째라고 잘못 말해 집에 가라는 소리를 듣고도 소감을 한참 이어 가자 노아가 혹시 수상 소감이냐고 묻는다",
    "ja": {
-    "summary": "ウノ、様々なことがあって短くも長くも感じた準備期間を振り返る",
+    "summary": "ウノが初のミニアルバムを2枚目と言い間違えて家に帰れと言われながらも感想を長く続け、ノアが受賞スピーチなのかと聞く",
     "keywords": [
-     "準備期間",
-     "アルバム発売日",
-     "カムバック"
+     "カムバックの感想",
+     "言い間違い"
     ],
     "queries": [
-     "ウノ 準備期間 アルバム発売日",
-     "ウノ 準備期間 カムバック"
+     "ウノ カムバックの感想",
+     "ウノ 言い間違い"
     ]
    },
    "en": {
-    "summary": "Eunho looks back on the preparation period that felt both short and long",
+    "summary": "Eunho calls their first mini album the second, is told to go home, and talks on at such length that Noah asks if it’s an acceptance speech",
     "keywords": [
-     "preparation period",
-     "album release day",
-     "comeback"
+     "comeback speech",
+     "slip of the tongue"
     ],
     "queries": [
-     "Eunho preparation period album release day",
-     "Eunho preparation period comeback"
+     "Eunho comeback speech",
+     "Eunho slip of the tongue"
     ]
    },
    "tw": {
-    "summary": "銀虎回顧經歷許多事、感覺既短又長的準備期間",
+    "summary": "銀虎把首張迷你專輯說成第二張，被喊回家去，還是滔滔不絕講感言，諾亞問這是得獎感言嗎",
     "keywords": [
-     "準備期間",
-     "專輯發行日",
-     "回歸"
+     "回歸感言",
+     "口誤"
     ],
     "queries": [
-     "銀虎 準備期間 專輯發行日",
-     "銀虎 準備期間 回歸"
+     "銀虎 回歸感言",
+     "銀虎 口誤"
     ]
    }
   },

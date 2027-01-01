@@ -40,6 +40,43 @@
    }
   },
   {
+   "start": 233,
+   "ko": "배경의 낙서 중 자기가 쓴 것을 맞혀 보라는 은호에게 노아가 떠드는 사람 명단을 가리키며 저런 걸 쓸 사람은 너밖에 없다고 단번에 맞힌다",
+   "ja": {
+    "summary": "背景の落書きの中から自分のを当ててみてと言うウノに、ノアが「うるさい人」のリストを指し、あんなのを書くのはお前しかいないと一発で当てる",
+    "keywords": [
+     "落書き",
+     "うるさい人リスト"
+    ],
+    "queries": [
+     "ノア 落書き",
+     "ノア うるさい人リスト"
+    ]
+   },
+   "en": {
+    "summary": "Eunho asks which doodle on the backdrop is his. Noah points straight at the “people who talk in class” list, since who else would write that",
+    "keywords": [
+     "doodle",
+     "class chatterers list"
+    ],
+    "queries": [
+     "Noah doodle",
+     "Noah class chatterers list"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎要諾亞猜背景塗鴉哪個是他寫的，諾亞指著「吵鬧的人」名單說除了你沒人會寫這個，一次猜中",
+    "keywords": [
+     "塗鴉",
+     "吵鬧名單"
+    ],
+    "queries": [
+     "諾亞 塗鴉",
+     "諾亞 吵鬧名單"
+    ]
+   }
+  },
+  {
    "start": 339,
    "ko": "노아가 채팅 중 자기 이름과 베텔기우스만 봤다고 한다",
    "ja": {
@@ -78,117 +115,112 @@
   },
   {
    "start": 458,
-   "ko": "노아와 은호가 노래할 때 목을 긁는 소리를 짚는다",
+   "ko": "은호가 노아의 목 긁는 소리는 일렉 기타처럼 짜릿하다고 극찬하자 노아가 은호도 록을 안 보여 줬을 뿐 잘 긁는다고 돌려준다",
    "ja": {
-    "summary": "ノアとウノ、歌う時の喉をこするような音に触れる",
+    "summary": "ウノがノアのがなり声はエレキギターのようにしびれると絶賛し、ノアもウノはロックを見せていないだけで上手だと返す",
     "keywords": [
-     "喉をこする",
-     "音"
+     "がなり声",
+     "エレキギター"
     ],
     "queries": [
-     "ノア 喉をこする 音",
-     "ノア 喉をこする"
+     "ウノ がなり声",
+     "ウノ エレキギター"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho point out the raspy vocal sound when singing",
+    "summary": "Eunho raves that Noah’s raspy voice gives chills like an electric guitar, and Noah says Eunho has the rasp too and just hasn’t shown his rock side",
     "keywords": [
-     "raspy",
-     "vocal sound"
+     "raspy voice",
+     "electric guitar"
     ],
     "queries": [
-     "Noah raspy vocal sound",
-     "Noah raspy"
+     "Eunho raspy voice",
+     "Eunho electric guitar"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎指出唱歌時像摩擦喉嚨的沙啞聲",
+    "summary": "銀虎大讚諾亞的嘶吼聲像電吉他一樣過癮，諾亞說銀虎只是還沒秀過搖滾，其實也很會",
     "keywords": [
-     "摩擦喉嚨",
-     "沙啞聲"
+     "嘶吼",
+     "電吉他"
     ],
     "queries": [
-     "諾亞 摩擦喉嚨 沙啞聲",
-     "諾亞 摩擦喉嚨"
+     "銀虎 嘶吼",
+     "銀虎 電吉他"
     ]
    }
   },
   {
-   "start": 562,
-   "ko": "노아와 은호가 이름 앞에 MC를 붙여야 하지 않겠느냐며 장난친다",
+   "start": 548,
+   "ko": "붕붕 커버에서 이름을 MC노아로 쓴 노아가 보컬인데 랩을 보여 주는 이벤트라서 붙였다고 하자 은호는 그게 귀여웠다고 놀린다",
    "ja": {
-    "summary": "ノアとウノ、名前の前にMCを付けようと冗談",
+    "summary": "「BOONG BOONG」のカバーで名前をMCノアにしたノアが、ボーカルがラップを見せるイベントだからだと言い、ウノはかわいかったとからかう",
     "keywords": [
-     "MC",
-     "付けよう",
-     "MC名",
-     "名前の前"
+     "MCノア",
+     "ラップ"
     ],
     "queries": [
-     "ノア MC 付けよう",
-     "ノア MC"
+     "ノア MCノア",
+     "ノア ラップ"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho joke that they should add the MC title before their names",
+    "summary": "Noah billed himself “MC Noah” on his “BoongBoong” cover, since a vocalist rapping is an event. Eunho found it adorable",
     "keywords": [
-     "MC",
-     "MC title",
-     "prefix before names"
+     "MC Noah",
+     "rap"
     ],
     "queries": [
-     "Noah MC comeback preparation",
-     "Noah MC title comeback preparation"
+     "Noah MC Noah",
+     "Noah rap"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎開玩笑說名字前面該加MC頭銜",
+    "summary": "諾亞翻唱〈BOONG BOONG〉時署名MC諾亞，說是主唱挑戰饒舌的特別企劃，銀虎笑說很可愛",
     "keywords": [
-     "MC",
-     "頭銜",
-     "MC 頭銜",
-     "名字前加頭銜"
+     "MC諾亞",
+     "饒舌"
     ],
     "queries": [
-     "諾亞 MC 回歸準備",
-     "諾亞 回歸準備 頭銜"
+     "諾亞 MC諾亞",
+     "諾亞 饒舌"
     ]
    }
   },
   {
-   "start": 684,
-   "ko": "노아와 은호가 온몸에 펌핑이 온 느낌을 표현한다",
+   "start": 654,
+   "ko": "몸이 으슬으슬하다는 은호에게 노아가 헬스장에서 한번 당기고 오면 없어진다고 해서 따랐더니 오히려 냉동 인간이 됐다고 폭로한다",
    "ja": {
-    "summary": "ノアとウノ、全身にパンプが来た感覚を表現",
+    "summary": "寒気がすると言うウノに、ノアがジムで鍛えれば治ると言うので従ったら、かえって冷凍人間になったと暴露する",
     "keywords": [
-     "パンプ",
-     "感覚"
+     "筋トレ",
+     "冷凍人間"
     ],
     "queries": [
-     "ノア パンプ 感覚",
-     "ノア パンプ"
+     "ウノ 筋トレ",
+     "ウノ 冷凍人間"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho describe feeling a full-body muscle pump",
+    "summary": "When Eunho had chills, Noah prescribed a back workout. He tried it, and went from shivery to frozen solid",
     "keywords": [
-     "full-body",
-     "muscle pump"
+     "workout",
+     "frozen"
     ],
     "queries": [
-     "Noah full-body muscle pump",
-     "Noah full-body"
+     "Eunho workout",
+     "Eunho frozen"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎形容全身肌肉充血的感覺",
+    "summary": "銀虎說身體發冷時，諾亞叫他去健身房練一下就好，照做後反而變成冷凍人",
     "keywords": [
-     "全身",
-     "肌肉充血"
+     "健身",
+     "冷凍人"
     ],
     "queries": [
-     "諾亞 全身 肌肉充血",
-     "諾亞 全身"
+     "銀虎 健身",
+     "銀虎 冷凍人"
     ]
    }
   },
@@ -231,38 +263,38 @@
   },
   {
    "start": 947,
-   "ko": "하민이 뒤에 있는 그림을 그린 사람으로 지목된다",
+   "ko": "배경 그림에서 하민이 밤비를 아기처럼 작게, 자기는 두 배로 크게 그려 놓은 걸 발견한 노아와 은호가 너무 심했다며 웃는다",
    "ja": {
-    "summary": "ノアとウノ、後ろの絵を描いた人がハミンとされる",
+    "summary": "背景の絵で、ハミンがバンビを赤ちゃんのように小さく、自分を2倍の大きさに描いたのを見つけ、ノアとウノがひどすぎると笑う",
     "keywords": [
-     "絵",
-     "描いた人"
+     "落書き",
+     "身長差"
     ],
     "queries": [
-     "ノア 絵 描いた人",
-     "ノア 絵"
+     "ウノ 落書き",
+     "ウノ 身長差"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho identify Hamin as the artist of the drawing behind them",
+    "summary": "On the backdrop, Hamin has drawn Bamby baby-sized and himself twice as big, and Noah and Eunho laugh that it’s too much",
     "keywords": [
-     "artist",
-     "drawing"
+     "drawing",
+     "height gap"
     ],
     "queries": [
-     "Noah artist drawing",
-     "Noah artist"
+     "Eunho drawing",
+     "Eunho height gap"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎指出後方圖畫是河玟畫的",
+    "summary": "諾亞和銀虎發現河玟在背景畫中把斑比畫得像小嬰兒，自己卻大兩倍，笑說太過分了",
     "keywords": [
-     "圖畫",
-     "畫的"
+     "塗鴉",
+     "身高差"
     ],
     "queries": [
-     "諾亞 圖畫 畫的",
-     "諾亞 圖畫"
+     "銀虎 塗鴉",
+     "銀虎 身高差"
     ]
    }
   },
@@ -307,40 +339,113 @@
    }
   },
   {
-   "start": 1287,
-   "ko": "밤비가 챌린지 영상을 알려 준 멤버로 언급된다",
+   "start": 1147,
+   "ko": "크리스마스 방송에서 노아가 트리 장식을 너도 가라면서 휙 던져 넣던 장면을 은호가 흉내 내자 노아는 어차피 마법으로 가는 거라고 답한다",
    "ja": {
-    "summary": "ノアとウノ、バンビがチャレンジ動画を教えてくれたと話す",
+    "summary": "クリスマス配信でノアがツリーの飾りを「お前も行け」と投げ入れた場面をウノがまね、ノアはどうせ魔法でくっつくのだと答える",
     "keywords": [
-     "チャレンジ動画",
-     "教えてくれた"
+     "ツリーの飾り",
+     "モノマネ"
     ],
     "queries": [
-     "ノア チャレンジ動画 教えてくれた",
-     "ノア チャレンジ動画"
+     "ウノ ツリーの飾り",
+     "ウノ モノマネ"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho mention Bamby as the one who shared the challenge video",
+    "summary": "Eunho mimics Noah tossing ornaments at the tree on the Christmas stream with “Off you go, too.” They stick by magic anyway, shrugs Noah",
     "keywords": [
-     "shared",
-     "challenge video"
+     "tree ornaments",
+     "impression"
     ],
     "queries": [
-     "Noah shared challenge video",
-     "Noah shared"
+     "Eunho tree ornaments",
+     "Eunho impression"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎提到是斑比分享舞蹈挑戰影片",
+    "summary": "銀虎模仿諾亞在聖誕直播時喊「你也去吧」把裝飾丟上聖誕樹，諾亞說反正會靠魔法黏上去",
     "keywords": [
-     "舞蹈挑戰影片",
-     "舞蹈挑戰",
-     "舞蹈影片"
+     "聖誕樹裝飾",
+     "模仿"
     ],
     "queries": [
-     "諾亞 舞蹈挑戰影片 舞蹈影片",
-     "諾亞 舞蹈影片 舞蹈挑戰"
+     "銀虎 聖誕樹裝飾",
+     "銀虎 模仿"
+    ]
+   }
+  },
+  {
+   "start": 1287,
+   "ko": "방학 중 올라온 챌린지 영상에서 은호가 첫날부터 잘 춰서 놀랐다는 노아가 그날 계속 너 왜 잘 춰라고 되물었다고 한다",
+   "ja": {
+    "summary": "休み中に上がったチャレンジ動画で、初日から上手なウノに驚いたノアが、その日ずっと「なんで上手なんだ」と聞き返したと話す",
+    "keywords": [
+     "チャレンジ動画",
+     "ダンス"
+    ],
+    "queries": [
+     "ウノ チャレンジ動画",
+     "ウノ ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Noah was so startled by how well Eunho danced in their challenge video that he spent the day asking, “Why are you good?”",
+    "keywords": [
+     "dance challenge",
+     "surprise"
+    ],
+    "queries": [
+     "Eunho dance challenge",
+     "Eunho surprise"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說拍挑戰影片時銀虎第一天就跳得很好，讓他驚訝到整天一直問「你怎麼會跳得好」",
+    "keywords": [
+     "挑戰影片",
+     "舞蹈"
+    ],
+    "queries": [
+     "銀虎 挑戰影片",
+     "銀虎 舞蹈"
+    ]
+   }
+  },
+  {
+   "start": 1357,
+   "ko": "왜요 왜요 왜 안무를 직접 보여 주던 노아가 은호의 춤은 몸이 구겨지는 느낌이라고 설명하고 은호가 속상해하자 그게 너의 멋이라고 달랜다",
+   "ja": {
+    "summary": "「Why?」の振り付けを見せながら、ノアがウノのダンスは体がくしゃっとなる感じだと説明し、ウノが落ち込むとそれがお前の魅力だとなだめる",
+    "keywords": [
+     "「Why?」",
+     "ウノのダンス"
+    ],
+    "queries": [
+     "ノア 「Why?」",
+     "ノア ウノのダンス"
+    ]
+   },
+   "en": {
+    "summary": "Demonstrating “Why?,” Noah says Eunho dances as if his body is crumpling. When Eunho gets upset, that’s just your charm, Noah assures him",
+    "keywords": [
+     "“Why?”",
+     "Eunho’s dancing"
+    ],
+    "queries": [
+     "Noah “Why?”",
+     "Noah Eunho’s dancing"
+    ]
+   },
+   "tw": {
+    "summary": "示範〈Why?〉舞步的諾亞說銀虎跳舞像身體皺在一起，見他難過又安慰說那就是你的魅力",
+    "keywords": [
+     "〈Why?〉",
+     "銀虎的舞"
+    ],
+    "queries": [
+     "諾亞 〈Why?〉",
+     "諾亞 銀虎的舞"
     ]
    }
   },
@@ -384,46 +489,46 @@
   },
   {
    "start": 1547,
-   "ko": "은호가 특유의 춤 버릇을 은호 쪼라고 부른다는 말을 듣는다",
+   "ko": "은호의 춤에는 은호 쪼가 있다며 노아가 4위 도전을 응원하자 은호가 이번 챌린지는 예준보다 자기가 더 잘 추지 않았냐고 소신 발언을 한다",
    "ja": {
-    "summary": "ウノ、独特の踊り癖をウノの「チョ」と呼ぶと言われる",
+    "summary": "ノアがウノのダンスには独特のクセがあると4位挑戦を応援し、ウノは今回のチャレンジはイェジュンより自分のほうが上手だったと主張する",
     "keywords": [
-     "踊り癖",
-     "言われる"
+     "ダンス序列",
+     "4位挑戦"
     ],
     "queries": [
-     "ウノ 踊り癖 言われる",
-     "ウノ 踊り癖"
+     "ウノ ダンス序列",
+     "ウノ 4位挑戦"
     ]
    },
    "en": {
-    "summary": "Eunho hears his signature dance mannerism called his jjo",
+    "summary": "Noah backs Eunho’s bid for fourth place, and Eunho ventures that in this challenge he danced better than Yejun",
     "keywords": [
-     "dance mannerism",
-     "jjo"
+     "dance ranking",
+     "fourth place bid"
     ],
     "queries": [
-     "Eunho dance mannerism jjo",
-     "Eunho dance mannerism"
+     "Eunho dance ranking",
+     "Eunho fourth place bid"
     ]
    },
    "tw": {
-    "summary": "銀虎聽到自己的獨特舞蹈習慣被稱為jjo",
+    "summary": "諾亞說銀虎的舞有獨特味道，支持他挑戰第四名，銀虎大膽發言說這次挑戰自己跳得比藝俊好",
     "keywords": [
-     "舞蹈習慣",
-     "jjo"
+     "舞蹈排名",
+     "挑戰第四"
     ],
     "queries": [
-     "銀虎 舞蹈習慣 jjo",
-     "銀虎 舞蹈習慣"
+     "銀虎 舞蹈排名",
+     "銀虎 挑戰第四"
     ]
    }
   },
   {
    "start": 1574,
-   "ko": "예준과 하민이 예준과 하민이 함께한 안무를 보며 예준이 하루 만에 익힌 점에 놀란다",
+   "ko": "은호에 이어 안무가 더 어려운 챌린지를 하루 만에 해낸 예준까지 잘해서 노아가 둘 다 왜 잘하냐고 어이없어했다고 한다",
    "ja": {
-    "summary": "ノアとウノ、イェジュンとハミンの振付を見てイェジュンが1日で覚えたと驚く",
+    "summary": "ウノに続き、もっと難しい振り付けを1日で覚えたイェジュンまで上手で、ノアが2人ともなぜできるのかとあきれたと話す",
     "keywords": [
      "1日",
      "覚えた"
@@ -434,7 +539,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Eunho marvel that Yejun learned the choreography with Hamin in one day",
+    "summary": "After Eunho, Yejun also nailed a harder challenge in a single day, leaving Noah baffled as to why both of them were good",
     "keywords": [
      "learned",
      "one day"
@@ -445,7 +550,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎看藝俊與河玟合跳，驚訝藝俊只花一天就學會",
+    "summary": "繼銀虎之後，藝俊也一天就學會更難的挑戰舞步，諾亞說傻眼到問兩個人怎麼都跳得好",
     "keywords": [
      "一天",
      "學會"
@@ -457,40 +562,76 @@
    }
   },
   {
-   "start": 1700,
-   "ko": "예준이 춤의 특징을 그루브라는 말로 정리해 준다",
+   "start": 1619,
+   "ko": "예준의 챌린지 영상을 본 노아가 힘이 하나도 없다고 놀라며 춤추는 내내 입은 왜 벌리고 있냐고 숨넘어가게 웃는다",
    "ja": {
-    "summary": "イェジュン、ダンスの特徴をグルーヴという言葉でまとめる",
+    "summary": "イェジュンのチャレンジ動画を見たノアが、力がまったく入っていないと驚き、踊っている間なぜずっと口を開けているのかと爆笑する",
     "keywords": [
-     "グルーヴ",
-     "ダンスチャレンジ",
-     "ダンス映像"
+     "イェジュン",
+     "口が開いている"
     ],
     "queries": [
-     "イェジュン グルーヴ ダンスチャレンジ",
-     "イェジュン グルーヴ ダンス映像"
+     "ノア イェジュン",
+     "ノア 口が開いている"
     ]
    },
    "en": {
-    "summary": "Yejun describes the dance style as groove",
+    "summary": "Watching Yejun’s challenge, Noah is stunned by the total lack of oomph, and cracks up over why his mouth hangs open throughout",
     "keywords": [
-     "dance style",
-     "groove"
+     "Yejun",
+     "mouth open"
     ],
     "queries": [
-     "Yejun dance style groove",
-     "Yejun dance style"
+     "Noah Yejun",
+     "Noah mouth open"
     ]
    },
    "tw": {
-    "summary": "藝俊用律動一詞總結舞蹈特色",
+    "summary": "諾亞看藝俊的挑戰影片，驚呼完全沒有力道，還笑問他跳舞時為什麼一直張著嘴",
     "keywords": [
-     "律動",
-     "舞蹈特色"
+     "藝俊",
+     "張著嘴"
     ],
     "queries": [
-     "藝俊 律動 舞蹈特色",
-     "藝俊 律動"
+     "諾亞 藝俊",
+     "諾亞 張著嘴"
+    ]
+   }
+  },
+  {
+   "start": 1700,
+   "ko": "춤에 힘이 없다는 지적에 방송을 보던 예준이 댓글로 그건 그루브라고 해명하지만 노아와 은호는 이미 박자가 지나갔다며 폭소한다",
+   "ja": {
+    "summary": "力がないと言われ、配信を見ていたイェジュンがコメントでそれはグルーヴだと釈明するが、ノアとウノはもう拍が過ぎていると爆笑する",
+    "keywords": [
+     "グルーヴ",
+     "釈明"
+    ],
+    "queries": [
+     "ノア グルーヴ",
+     "ノア 釈明"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, watching live, comments that his limp dancing is “groove.” Noah and Eunho howl that the beat is long gone",
+    "keywords": [
+     "groove",
+     "excuse"
+    ],
+    "queries": [
+     "Noah groove",
+     "Noah excuse"
+    ]
+   },
+   "tw": {
+    "summary": "被說跳舞沒力，正在看直播的藝俊留言辯解那是groove，諾亞和銀虎笑說拍子早就過了",
+    "keywords": [
+     "groove",
+     "辯解"
+    ],
+    "queries": [
+     "諾亞 groove",
+     "諾亞 辯解"
     ]
    }
   },
@@ -534,38 +675,38 @@
   },
   {
    "start": 1858,
-   "ko": "예준이 일단 춤 서열 4위로 인정받는다",
+   "ko": "은호가 승부는 인정한다며 춤 서열 4위는 예준이라고 하자 노아가 둘이 합체하면 딱 좋을 것 같다고 한다",
    "ja": {
-    "summary": "ノアとウノ、イェジュンをひとまずダンス序列4位と認定",
+    "summary": "ウノが勝負は認めると言い、ダンス序列4位はイェジュンだと話すと、ノアは2人が合体すればちょうどいいと言う",
     "keywords": [
-     "ダンス序列4位",
-     "認定"
+     "ダンス序列",
+     "合体"
     ],
     "queries": [
-     "ノア ダンス序列4位 認定",
-     "ノア ダンス序列4位"
+     "ウノ ダンス序列",
+     "ウノ 合体"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho provisionally recognize Yejun as fourth place in the dance ranking",
+    "summary": "Eunho concedes that Yejun is fourth in the dance ranking, and Noah says that if the two merged, they’d be just right",
     "keywords": [
-     "fourth place",
-     "dance ranking"
+     "dance ranking",
+     "merge"
     ],
     "queries": [
-     "Noah fourth place dance ranking",
-     "Noah fourth place"
+     "Eunho dance ranking",
+     "Eunho merge"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎暫時認可藝俊是舞蹈排名第四名",
+    "summary": "銀虎說願賭服輸，承認舞蹈排名第四是藝俊，諾亞說兩人合體就剛剛好",
     "keywords": [
      "舞蹈排名",
-     "第四名"
+     "合體"
     ],
     "queries": [
-     "諾亞 舞蹈排名 第四名",
-     "諾亞 舞蹈排名"
+     "銀虎 舞蹈排名",
+     "銀虎 合體"
     ]
    }
   },
@@ -647,39 +788,76 @@
    }
   },
   {
-   "start": 2148,
-   "ko": "노아와 은호가 삐약이 춤만큼은 기가 막혔다고 칭찬한다",
+   "start": 2064,
+   "ko": "왜요 왜요 왜 안무 영상을 다시 보던 노아가 은호 혼자 팔을 구부리고 눈물도 오른쪽만 닦는다며 조목조목 지적한다",
    "ja": {
-    "summary": "ノアとウノ、ひよこダンスだけは最高だったと褒める",
+    "summary": "「Why?」の振り付け動画を見返したノアが、ウノだけ腕が曲がり、涙を拭く動きも右側だけだと一つずつ指摘する",
     "keywords": [
-     "ひよこダンス",
-     "最高"
+     "「Why?」",
+     "ダメ出し"
     ],
     "queries": [
-     "ノア ひよこダンス 最高",
-     "ノア ひよこダンス"
+     "ノア 「Why?」",
+     "ノア ダメ出し"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho praise the chick dance as especially fantastic",
+    "summary": "Reviewing the “Why?” choreography, Noah lists Eunho’s offenses one by one, from the bent arms to wiping only his right eye",
     "keywords": [
-     "chick dance",
-     "fantastic"
+     "Why?",
+     "dance critique"
     ],
     "queries": [
-     "Noah chick dance fantastic",
-     "Noah chick dance"
+     "Noah Why?",
+     "Noah dance critique"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎誇小雞舞跳得特別好",
+    "summary": "諾亞重看〈Why?〉編舞影片，逐一指出只有銀虎手臂彎著、擦眼淚也只擦右邊",
     "keywords": [
-     "小雞舞",
-     "特別好"
+     "〈Why?〉",
+     "挑毛病"
     ],
     "queries": [
-     "諾亞 小雞舞 特別好",
-     "諾亞 小雞舞"
+     "諾亞 〈Why?〉",
+     "諾亞 挑毛病"
+    ]
+   }
+  },
+  {
+   "start": 2148,
+   "ko": "노아가 삐약이 춤만큼은 기가 막혔다고 칭찬하자 은호가 그건 춤이 아니라 율동에 가깝지 않냐며 씁쓸해한다",
+   "ja": {
+    "summary": "ノアがひよこダンスだけは見事だと褒めると、ウノがそれはダンスというよりお遊戯に近いのではと複雑な顔をする",
+    "keywords": [
+     "ひよこダンス",
+     "お遊戯"
+    ],
+    "queries": [
+     "ノア ひよこダンス",
+     "ノア お遊戯"
+    ]
+   },
+   "en": {
+    "summary": "Noah praises Eunho’s chick dance as the one flawless part, and Eunho wryly points out that’s less dancing than kindergarten moves",
+    "keywords": [
+     "chick dance",
+     "kindergarten moves"
+    ],
+    "queries": [
+     "Noah chick dance",
+     "Noah kindergarten moves"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞稱讚唯獨小雞舞跳得絕妙，銀虎苦笑說那不算舞蹈，比較像兒歌律動吧",
+    "keywords": [
+     "小雞舞",
+     "律動"
+    ],
+    "queries": [
+     "諾亞 小雞舞",
+     "諾亞 律動"
     ]
    }
   },
@@ -759,76 +937,113 @@
    }
   },
   {
-   "start": 2370,
-   "ko": "예준이 동작을 틀리고 입을 벌린 표정까지 포착된다",
+   "start": 2304,
+   "ko": "이번 챌린지는 정말 잘 춘 것 같아 밤비에게 자랑했더니 너 진짜 못 췄다는 답만 돌아왔다며 은호가 억울해한다",
    "ja": {
-    "summary": "ノアとウノ、イェジュンが振付を間違えて口を開けた表情も見つける",
+    "summary": "今回のチャレンジは会心の出来だとバンビに自慢したら、本当に下手だったと返されたとウノが悔しがる",
     "keywords": [
-     "間違え",
-     "口を開けた"
+     "チャレンジ動画",
+     "ダメ出し"
     ],
     "queries": [
-     "ノア 間違え 口を開けた",
-     "ノア 間違え"
+     "ウノ チャレンジ動画",
+     "ウノ ダメ出し"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho spot Yejun’s dance mistake and open-mouthed expression",
+    "summary": "Proud of this challenge, Eunho bragged to Bamby and was told he’d danced terribly, which he still can’t accept",
     "keywords": [
-     "dance mistake",
-     "open-mouthed expression"
+     "dance challenge",
+     "harsh truth"
     ],
     "queries": [
-     "Noah dance mistake open-mouthed expression",
-     "Noah dance mistake"
+     "Eunho dance challenge",
+     "Eunho harsh truth"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎捕捉藝俊跳錯動作時張嘴的表情",
+    "summary": "銀虎覺得這次挑戰跳得很好跟斑比炫耀，卻被回「你真的跳得很爛」，委屈不已",
     "keywords": [
-     "跳錯動作",
-     "張嘴"
+     "挑戰影片",
+     "毒舌"
     ],
     "queries": [
-     "諾亞 跳錯動作 張嘴",
-     "諾亞 跳錯動作"
+     "銀虎 挑戰影片",
+     "銀虎 毒舌"
+    ]
+   }
+  },
+  {
+   "start": 2354,
+   "ko": "은호가 문워크를 작게 한 건 너무 크게 가면 예준에게 가려져서라고 해명하지만 예준은 정작 입을 벌리고 헤헤거리고 있던 게 들통난다",
+   "ja": {
+    "summary": "ウノがムーンウォークを小さくしたのは、大きいとイェジュンに隠れるからだと釈明するが、肝心のイェジュンは口を開けて笑っていたとばれる",
+    "keywords": [
+     "ムーンウォーク",
+     "釈明"
+    ],
+    "queries": [
+     "ウノ ムーンウォーク",
+     "ウノ 釈明"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he kept his moonwalk small so Yejun wouldn’t block him, while the video shows Yejun just grinning with his mouth open",
+    "keywords": [
+     "moonwalk",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho moonwalk",
+     "Eunho excuse"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋月球漫步幅度小是怕被藝俊擋住，結果影片裡的藝俊只是張著嘴傻笑",
+    "keywords": [
+     "月球漫步",
+     "辯解"
+    ],
+    "queries": [
+     "銀虎 月球漫步",
+     "銀虎 辯解"
     ]
    }
   },
   {
    "start": 2406,
-   "ko": "예준이 영상을 다시 본 두 사람에게 이번에는 확실히 5위라는 판정을 받는다",
+   "ko": "마지막 안무에서 예준이 문워크 대신 뒷짐 지고 산책하듯 걷는 걸 본 노아가 이번엔 확실히 예준이 5위라고 판정한다",
    "ja": {
-    "summary": "ノアとウノ、映像を見直しイェジュンは今回は確実に5位と判定",
+    "summary": "最後の振りでイェジュンがムーンウォークではなく後ろ手で散歩するように歩くのを見て、ノアが今回は確実にイェジュンが5位だと判定する",
     "keywords": [
-     "確実に5位",
-     "判定"
+     "ダンス序列",
+     "散歩"
     ],
     "queries": [
-     "ノア 確実に5位 判定",
-     "ノア 確実に5位"
+     "ノア ダンス序列",
+     "ノア 散歩"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho rewatch the footage and rule Yejun definitely fifth in the dance ranking",
+    "summary": "Instead of moonwalking, Yejun strolls with his hands behind his back, and Noah rules that this time he’s definitely fifth",
     "keywords": [
-     "definitely fifth",
-     "dance ranking"
+     "dance ranking",
+     "stroll"
     ],
     "queries": [
-     "Noah definitely fifth dance ranking",
-     "Noah definitely fifth"
+     "Noah dance ranking",
+     "Noah stroll"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎重看影片後判藝俊這次肯定是舞蹈排名第五",
+    "summary": "看到藝俊最後沒跳月球漫步，而是背著手像散步，諾亞判定這次藝俊確定是第五名",
     "keywords": [
-     "肯定第五名",
-     "舞蹈排名"
+     "舞蹈排名",
+     "散步"
     ],
     "queries": [
-     "諾亞 肯定第五名 舞蹈排名",
-     "諾亞 肯定第五名"
+     "諾亞 舞蹈排名",
+     "諾亞 散步"
     ]
    }
   },
@@ -871,81 +1086,75 @@
   },
   {
    "start": 2596,
-   "ko": "노아와 은호가 시청자 수 4만 1천 명을 계산한다",
+   "ko": "팬카페 회원이 4만 1천 명에 가까워지자 노아가 5만 명이면 커버를 하기로 했다고 말하지만 협의가 안 됐다는 답이 돌아온다",
    "ja": {
-    "summary": "ノアとウノ、視聴者数4万1000人を計算",
+    "summary": "ファンカフェ会員が4万1千人に近づき、ノアが5万人でカバーをする約束だと言うが、まだ協議していないと返される",
     "keywords": [
-     "4万1000人",
-     "計算",
-     "カムバック活動"
+     "ファンカフェ",
+     "5万人公約"
     ],
     "queries": [
-     "ノア 4万1000人 計算",
-     "ノア 4万1000人 カムバック活動"
+     "ノア ファンカフェ",
+     "ノア 5万人公約"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho calculate 41,000 viewers",
+    "summary": "With the fan cafe nearing 41,000 members, Noah says they promised a cover at 50,000, only to hear that hasn’t been agreed on",
     "keywords": [
-     "41,000",
-     "viewers",
-     "comeback activities"
+     "fan cafe",
+     "50,000 pledge"
     ],
     "queries": [
-     "Noah 41,000 viewers",
-     "Noah 41,000 comeback activities"
+     "Noah fan cafe",
+     "Noah 50,000 pledge"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎計算觀看人數達4.1萬",
+    "summary": "粉絲咖啡館會員快破4萬1千人，諾亞說約好5萬人就出翻唱，卻被告知還沒談妥",
     "keywords": [
-     "觀看人數",
-     "4.1 萬",
-     "回歸活動"
+     "粉絲咖啡館",
+     "5萬人承諾"
     ],
     "queries": [
-     "諾亞 觀看人數 4.1 萬",
-     "諾亞 觀看人數 回歸活動"
+     "諾亞 粉絲咖啡館",
+     "諾亞 5萬人承諾"
     ]
    }
   },
   {
-   "start": 2716,
-   "ko": "노아와 은호가 울지 않으려고 눈도 깜빡이지 않고 눈물을 증발시켰다고 한다",
+   "start": 2692,
+   "ko": "베텔기우스 댓글을 읽다가 다섯 번쯤 울컥한 노아가 마초남은 울지 않는다며 눈을 깜빡이지 않고 눈물을 증발시켰다고 한다",
    "ja": {
-    "summary": "ノアとウノ、泣かないようまばたきせず涙を蒸発させたと語る",
+    "summary": "「ベテルギウス」のコメントを読んで5回ほど泣きそうになったノアが、男は泣かないと瞬きせずに涙を蒸発させたと話す",
     "keywords": [
-     "まばたきせず",
-     "涙を蒸発させた",
-     "カムバック活動"
+     "涙を蒸発",
+     "マッチョ"
     ],
     "queries": [
-     "ノア まばたきせず 涙を蒸発させた",
-     "ノア まばたきせず カムバック活動"
+     "ノア 涙を蒸発",
+     "ノア マッチョ"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho say they didn’t blink to evaporate tears and avoid crying",
+    "summary": "Noah teared up about five times reading “Betelgeuse” comments, but as a macho man he kept his eyes open and evaporated the tears",
     "keywords": [
-     "didn’t blink",
-     "evaporate tears",
-     "comeback activities"
+     "evaporating tears",
+     "macho"
     ],
     "queries": [
-     "Noah didn’t blink evaporate tears",
-     "Noah didn’t blink comeback activities"
+     "Noah evaporating tears",
+     "Noah macho"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎說為不哭而不眨眼讓眼淚蒸發",
+    "summary": "諾亞看〈Betelgeuse〉留言大概哽咽了五次，說猛男不哭，不眨眼讓眼淚蒸發掉",
     "keywords": [
-     "不眨眼",
-     "眼淚蒸發",
-     "回歸活動"
+     "蒸發眼淚",
+     "猛男"
     ],
     "queries": [
-     "諾亞 不眨眼 眼淚蒸發",
-     "諾亞 不眨眼 回歸活動"
+     "諾亞 蒸發眼淚",
+     "諾亞 猛男"
     ]
    }
   },
@@ -990,6 +1199,80 @@
    }
   },
   {
+   "start": 2940,
+   "ko": "콘서트를 하면 정말 울 것 같다는 노아에게 은호가 울면 단백질도 빠져나가니 근손실 때문에 참는 거냐고 묻는다",
+   "ja": {
+    "summary": "コンサートをしたら本当に泣きそうだと言うノアに、ウノが涙と一緒にタンパク質も出るから筋肉が落ちるのを気にしているのかと聞く",
+    "keywords": [
+     "涙",
+     "筋肉"
+    ],
+    "queries": [
+     "ウノ 涙",
+     "ウノ 筋肉"
+    ]
+   },
+   "en": {
+    "summary": "Noah thinks he’d truly cry at a concert. Eunho asks if he’s been holding back because tears leak protein and cost him muscle",
+    "keywords": [
+     "tears",
+     "muscle loss"
+    ],
+    "queries": [
+     "Eunho tears",
+     "Eunho muscle loss"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說開演唱會真的會哭，銀虎問他是不是怕流淚會流失蛋白質、掉肌肉才忍住",
+    "keywords": [
+     "眼淚",
+     "掉肌肉"
+    ],
+    "queries": [
+     "銀虎 眼淚",
+     "銀虎 掉肌肉"
+    ]
+   }
+  },
+  {
+   "start": 2970,
+   "ko": "자기는 늑대라서 아무리 슬퍼도 눈물이 없다는 은호가 슬플 때는 달을 보며 아우 하고 끝낸다고 한다",
+   "ja": {
+    "summary": "自分は狼だからどんなに悲しくても涙が出ないと言うウノが、悲しい時は月を見て「アウー」で終わりだと話す",
+    "keywords": [
+     "狼",
+     "遠吠え"
+    ],
+    "queries": [
+     "ウノ 狼",
+     "ウノ 遠吠え"
+    ]
+   },
+   "en": {
+    "summary": "As a wolf, Eunho has no tears however sad he gets. He just looks at the moon, goes “awoo,” and that’s that",
+    "keywords": [
+     "wolf",
+     "howling"
+    ],
+    "queries": [
+     "Eunho wolf",
+     "Eunho howling"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說自己是狼，再難過也沒有眼淚，傷心時只要看著月亮「嗷嗚」一聲就結束",
+    "keywords": [
+     "狼",
+     "嚎叫"
+    ],
+    "queries": [
+     "銀虎 狼",
+     "銀虎 嚎叫"
+    ]
+   }
+  },
+  {
    "start": 3058,
    "ko": "은호가 다른 사람이 흉내 내기 힘든 고유의 음색이 있다는 말을 듣는다",
    "ja": {
@@ -1030,84 +1313,113 @@
    }
   },
   {
-   "start": 3246,
-   "ko": "예준이 파트를 듣자마자 이름이 연달아 불린다",
+   "start": 3080,
+   "ko": "노아처럼 목 긁는 소리를 내고 싶다는 은호에게 노아가 테라 산속 얼음물 폭포를 맞으며 소리를 질러야 득음한다고 하자 은호가 득음하러 가겠다고 한다",
    "ja": {
-    "summary": "ノアとウノ、イェジュンのパートを聴いた途端名前を連呼する",
+    "summary": "ノアのようなハスキーな声を出したいというウノに、ノアがテラの山奥で氷水の滝に打たれて叫べば極められると言い、ウノが修行に行くと応じる",
     "keywords": [
-     "名前を連呼",
-     "カムバック活動",
-     "歌唱パート",
-     "名前の呼び声"
+     "滝行",
+     "発声"
     ],
     "queries": [
-     "ノア 名前を連呼 カムバック活動",
-     "ノア 名前を連呼 歌唱パート"
+     "ノア 滝行",
+     "ノア 発声"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho repeatedly call his name upon hearing Yejun’s vocal part",
+    "summary": "Eunho wants Noah’s raspy tone. Go deep into the mountains of Terra, stand under an icy waterfall, and scream, advises Noah. Eunho’s in",
     "keywords": [
-     "call his name",
-     "vocal part",
-     "comeback activities",
-     "calling out a name"
+     "waterfall training",
+     "vocals"
     ],
     "queries": [
-     "Noah call his name vocal part",
-     "Noah call his name comeback activities"
+     "Noah waterfall training",
+     "Noah vocals"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎一聽到藝俊的演唱段落就連喊名字",
+    "summary": "銀虎想唱出諾亞的沙啞音色，諾亞說要去Terra深山淋冰水瀑布大喊才能練成，銀虎答應去修行",
     "keywords": [
-     "演唱段落",
-     "連喊名字",
-     "回歸活動"
+     "瀑布修行",
+     "發聲"
     ],
     "queries": [
-     "諾亞 演唱段落 連喊名字",
-     "諾亞 演唱段落 回歸活動"
+     "諾亞 瀑布修行",
+     "諾亞 發聲"
+    ]
+   }
+  },
+  {
+   "start": 3246,
+   "ko": "예뻤어 커버를 너무 빨리 스포했는데 녹음도 못 했다고 사과하던 노아와 은호가 이걸 누가 스포했냐며 예준을 범인으로 지목한다",
+   "ja": {
+    "summary": "「You Were Beautiful」のカバーを早くネタバレしたのに録音もまだだと謝っていたノアとウノが、誰がばらしたのかとイェジュンを犯人に指名する",
+    "keywords": [
+     "ネタバレ",
+     "犯人"
+    ],
+    "queries": [
+     "ノア ネタバレ",
+     "ノア 犯人"
+    ]
+   },
+   "en": {
+    "summary": "Apologizing for teasing a “You Were Beautiful” cover that isn’t even recorded, Noah and Eunho ask who leaked it, and name Yejun as the culprit",
+    "keywords": [
+     "spoiler",
+     "culprit"
+    ],
+    "queries": [
+     "Noah spoiler",
+     "Noah culprit"
+    ]
+   },
+   "tw": {
+    "summary": "為太早劇透〈You Were Beautiful〉翻唱卻還沒錄音道歉的諾亞和銀虎，追究是誰先說的，指名藝俊是犯人",
+    "keywords": [
+     "劇透",
+     "犯人"
+    ],
+    "queries": [
+     "諾亞 劇透",
+     "諾亞 犯人"
     ]
    }
   },
   {
    "start": 3414,
-   "ko": "노아와 은호가 8월 24일 새벽 6시가 아니라 오후 6시라고 강조한다",
+   "ko": "노아가 자기처럼 새벽 6시부터 음원 사이트에서 기다리면 안 된다며 컴백은 8월 24일 오후 6시라고 신신당부한다",
    "ja": {
-    "summary": "ノアとウノ、8月24日は朝6時でなく午後6時と強調",
+    "summary": "ノアが、自分のように朝6時から音源サイトで待ってはいけないと言い、カムバックは8月24日の午後6時だと念を押す",
     "keywords": [
-     "8月24日",
-     "午後6時",
-     "カムバック活動"
+     "カムバック",
+     "午後6時"
     ],
     "queries": [
-     "ノア 8月24日 午後6時",
-     "ノア 8月24日 カムバック活動"
+     "ノア カムバック",
+     "ノア 午後6時"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho emphasize August 24 is at 6 p.m., not 6 a.m.",
+    "summary": "Don’t be like him and wait on the music sites from 6 a.m., begs Noah. The comeback is August 24 at 6 in the evening",
     "keywords": [
-     "August 24",
-     "6 p.m.",
-     "comeback activities"
+     "comeback",
+     "6 p.m."
     ],
     "queries": [
-     "Noah August 24 6 p.m.",
-     "Noah August 24 comeback activities"
+     "Noah comeback",
+     "Noah 6 p.m."
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎強調8月24日是下午六點非清晨六點",
+    "summary": "諾亞叮嚀大家別像他一樣清晨6點就在音源網站苦等，回歸是8月24日晚上6點",
     "keywords": [
-     "8 月 24 日",
-     "下午六點",
-     "回歸活動"
+     "回歸",
+     "晚上6點"
     ],
     "queries": [
-     "諾亞 8 月 24 日 下午六點",
-     "諾亞 8 月 24 日 回歸活動"
+     "諾亞 回歸",
+     "諾亞 晚上6點"
     ]
    }
   },
@@ -1186,6 +1498,43 @@
    }
   },
   {
+   "start": 3697,
+   "ko": "노아의 콘셉트 사진을 보다가 콧대가 너무 높아 빗방울이 미끄러져 튕겼고 턱은 홍시인 줄 알고 단감을 씹다가 부은 거라고 설명한다",
+   "ja": {
+    "summary": "ノアのコンセプト写真を見ながら、鼻が高すぎて雨粒が滑って弾かれ、あごは熟柿だと思って硬い柿をかんで腫れたのだと説明する",
+    "keywords": [
+     "コンセプト写真",
+     "高い鼻"
+    ],
+    "queries": [
+     "ノア コンセプト写真",
+     "ノア 高い鼻"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains his concept photo. Raindrops bounced off his towering nose, and his jaw is swollen from biting a hard persimmon he took for a soft one",
+    "keywords": [
+     "concept photo",
+     "high nose"
+    ],
+    "queries": [
+     "Noah concept photo",
+     "Noah high nose"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解說自己的概念照，鼻樑太高讓雨滴滑下彈開，下巴則是把硬柿子當軟柿咬才腫的",
+    "keywords": [
+     "概念照",
+     "高鼻樑"
+    ],
+    "queries": [
+     "諾亞 概念照",
+     "諾亞 高鼻樑"
+    ]
+   }
+  },
+  {
    "start": 3772,
    "ko": "은호가 자꾸 놀자는 밤비를 피해 나무 아래 숨었다는 설정을 붙인다",
    "ja": {
@@ -1223,39 +1572,76 @@
    }
   },
   {
-   "start": 3941,
-   "ko": "노아와 은호가 콘셉트 사진에서 눈물로 보인 물방울이 빗물과 땀이 섞인 것이라고 설명한다",
+   "start": 3847,
+   "ko": "노아가 교복을 찢고 누워서 가슴을 살짝 보여 주며 찍고 싶었고 머슬핏 교복도 요청했지만 윌리엄 대표에게 거절당했다고 한다",
    "ja": {
-    "summary": "ノアとウノ、コンセプト写真の涙に見える水滴は雨水と汗だと説明",
+    "summary": "ノアが制服を破って寝そべり胸をちらっと見せて撮りたかった、マッスルフィットの制服も頼んだがウィリアム代表に断られたと明かす",
     "keywords": [
-     "雨水",
-     "汗"
+     "制服",
+     "マッスルフィット"
     ],
     "queries": [
-     "ノア 雨水 汗",
-     "ノア 雨水"
+     "ノア 制服",
+     "ノア マッスルフィット"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho explain droplets resembling tears in concept photos are a mixture of rainwater and sweat",
+    "summary": "Noah wanted to rip his uniform open and pose lying down, or at least get a muscle-fit version, but CEO William turned him down",
     "keywords": [
-     "rainwater",
-     "sweat"
+     "school uniform",
+     "muscle fit"
     ],
     "queries": [
-     "Noah rainwater sweat",
-     "Noah rainwater"
+     "Noah school uniform",
+     "Noah muscle fit"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎解釋概念照像眼淚的水滴是雨水與汗水混合",
+    "summary": "諾亞說原本想撕開制服躺著露點胸肌拍，也要求過緊身肌肉版制服，都被William代表拒絕",
     "keywords": [
-     "雨水",
-     "汗水"
+     "制服",
+     "緊身版"
     ],
     "queries": [
-     "諾亞 雨水 汗水",
-     "諾亞 雨水"
+     "諾亞 制服",
+     "諾亞 緊身版"
+    ]
+   }
+  },
+  {
+   "start": 3941,
+   "ko": "은호가 자기 콘셉트 사진은 눈물이 아니라 빗물이라고 해명하더니 비 오는 날 야외 헬스장에서 운동하고 벤치에 누웠다가 찍힌 거라고 한다",
+   "ja": {
+    "summary": "ウノが自分のコンセプト写真は涙ではなく雨だと釈明し、雨の日に屋外ジムで運動してベンチに寝ていたところを撮られたのだと言う",
+    "keywords": [
+     "コンセプト写真",
+     "涙ではなく雨"
+    ],
+    "queries": [
+     "ウノ コンセプト写真",
+     "ウノ 涙ではなく雨"
+    ]
+   },
+   "en": {
+    "summary": "Those aren’t tears in his concept photo but rain, Eunho explains. He’d been lifting at an outdoor gym and was lying on the bench",
+    "keywords": [
+     "concept photo",
+     "rain not tears"
+    ],
+    "queries": [
+     "Eunho concept photo",
+     "Eunho rain not tears"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋概念照上不是眼淚而是雨水，說是下雨天在戶外健身房運動完躺在椅子上被拍的",
+    "keywords": [
+     "概念照",
+     "不是眼淚"
+    ],
+    "queries": [
+     "銀虎 概念照",
+     "銀虎 不是眼淚"
     ]
    }
   },
@@ -1371,6 +1757,43 @@
    }
   },
   {
+   "start": 4353,
+   "ko": "예준의 두 번째 사진에서 넥타이와 단추가 풀린 걸 본 노아와 은호가 아까 노아를 보고 그대로 따라 한 거라고 주장한다",
+   "ja": {
+    "summary": "イェジュンの2枚目の写真でネクタイとボタンが緩んでいるのを見て、ノアとウノがさっきのノアをそのまままねしたのだと主張する",
+    "keywords": [
+     "コンセプト写真",
+     "まね"
+    ],
+    "queries": [
+     "ノア コンセプト写真",
+     "ノア まね"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s second photo has a loosened tie and an open button, and Noah and Eunho insist he simply copied Noah",
+    "keywords": [
+     "concept photo",
+     "copycat"
+    ],
+    "queries": [
+     "Noah concept photo",
+     "Noah copycat"
+    ]
+   },
+   "tw": {
+    "summary": "看到藝俊第二張照片鬆開領帶和鈕扣，諾亞和銀虎主張他是直接抄襲諾亞",
+    "keywords": [
+     "概念照",
+     "模仿"
+    ],
+    "queries": [
+     "諾亞 概念照",
+     "諾亞 模仿"
+    ]
+   }
+  },
+  {
    "start": 4415,
    "ko": "예준이 다른 멤버들과 달리 우산을 쓰고 하늘을 올려다본다는 평을 받는다",
    "ja": {
@@ -1408,39 +1831,76 @@
    }
   },
   {
-   "start": 4557,
-   "ko": "밤비가 얄밉다는 말과 스윗하게 대한다는 말이 연달아 나온다",
+   "start": 4524,
+   "ko": "자정에 공개되는 밤비의 콘셉트 사진을 안 보려고 은호가 11시 50분에 잠들 계획을 세워 놨다며 농담한다",
    "ja": {
-    "summary": "ノアとウノ、バンビは憎らしいと言う一方優しく接するとも語る",
+    "summary": "0時に公開されるバンビのコンセプト写真を見ないように、11時50分に眠る計画を立てたとウノが冗談を言う",
     "keywords": [
-     "憎らしい",
-     "優しく接する"
+     "バンビ",
+     "寝る計画"
     ],
     "queries": [
-     "ノア 憎らしい 優しく接する",
-     "ノア 憎らしい"
+     "ウノ バンビ",
+     "ウノ 寝る計画"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho call Bamby annoying while also saying they treat him sweetly",
+    "summary": "Bamby’s concept photo drops at midnight, so Eunho jokes that he’s scheduled himself to be asleep by 11:50",
     "keywords": [
-     "annoying",
-     "treat him sweetly"
+     "Bamby",
+     "asleep by 11:50"
     ],
     "queries": [
-     "Noah annoying treat him sweetly",
-     "Noah annoying"
+     "Eunho Bamby",
+     "Eunho asleep by 11:50"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎一邊說斑比欠揍，又說會溫柔對待",
+    "summary": "斑比的概念照午夜公開，銀虎開玩笑說計畫11點50分就睡著才不會看到",
     "keywords": [
-     "欠揍",
-     "溫柔對待"
+     "斑比",
+     "提前睡覺"
     ],
     "queries": [
-     "諾亞 欠揍 溫柔對待",
-     "諾亞 欠揍"
+     "銀虎 斑比",
+     "銀虎 提前睡覺"
+    ]
+   }
+  },
+  {
+   "start": 4557,
+   "ko": "은호가 자기 없는 방송에서 춤 영상을 놀리는 밤비가 제일 얄밉다고 하자 노아가 녹음 때 은호가 반대로 해서 그렇다고 하고 은호는 자기는 스윗하다고 우긴다",
+   "ja": {
+    "summary": "自分のいない配信でダンスをからかうバンビが憎らしいと言うウノに、ノアが録音の時に逆のことをしているからだと返し、ウノは自分は優しいと言い張る",
+    "keywords": [
+     "バンビ",
+     "憎らしい"
+    ],
+    "queries": [
+     "ウノ バンビ",
+     "ウノ 憎らしい"
+    ]
+   },
+   "en": {
+    "summary": "Eunho fumes about Bamby mocking his dancing when he’s not around. Noah says it’s payback for the recording booth, and Eunho swears he’s sweet there",
+    "keywords": [
+     "Bamby",
+     "payback"
+    ],
+    "queries": [
+     "Eunho Bamby",
+     "Eunho payback"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說最討厭斑比趁他不在時嘲笑他的舞，諾亞說那是因為錄音時角色互換，銀虎堅稱自己很溫柔",
+    "keywords": [
+     "斑比",
+     "可惡"
+    ],
+    "queries": [
+     "銀虎 斑比",
+     "銀虎 可惡"
     ]
    }
   },
@@ -1483,41 +1943,38 @@
   },
   {
    "start": 4930,
-   "ko": "노아와 은호가 플리에게 ASMR이 듣고 싶었느냐고 묻는다",
+   "ko": "ASMR에 도전한 노아와 은호가 걘 아니야를 처음부터 끝까지 속삭이는 목소리로 부른다",
    "ja": {
-    "summary": "ノアとウノ、PLLIにASMRが聴きたかったか尋ねる",
+    "summary": "ASMRに挑戦したノアとウノが「He’s Not It」を最初から最後までささやき声で歌う",
     "keywords": [
      "ASMR",
-     "聴きたかった",
-     "ノライン"
+     "ささやき"
     ],
     "queries": [
-     "ノア ASMR 聴きたかった",
-     "ノア ASMR ノライン"
+     "ノア ASMR",
+     "ノア ささやき"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho ask PLLI if they wanted to hear some ASMR",
+    "summary": "Trying ASMR, Noah and Eunho whisper their way through the whole of “He’s Not It”",
     "keywords": [
-     "hear",
      "ASMR",
-     "No line"
+     "whispering"
     ],
     "queries": [
-     "Noah hear ASMR",
-     "Noah hear No line"
+     "Noah ASMR",
+     "Noah whispering"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎問PLLI是否想聽ASMR",
+    "summary": "挑戰ASMR的諾亞和銀虎，用氣音從頭到尾唱完〈He’s Not It〉",
     "keywords": [
-     "想聽",
      "ASMR",
-     "諾line"
+     "氣音"
     ],
     "queries": [
-     "諾亞 想聽 ASMR",
-     "諾亞 想聽 諾line"
+     "諾亞 ASMR",
+     "諾亞 氣音"
     ]
    }
   },
@@ -1600,38 +2057,38 @@
   },
   {
    "start": 5398,
-   "ko": "노아와 은호가 속삭이는 목소리로 빨간 휴지를 줄지 묻는다",
+   "ko": "ASMR로 옛날이야기를 들려주다가 호랑이가 떡 하나 줄까 하고 묻자 은호가 빨간 휴지 줄까, 시루떡이 좋다며 자꾸 끼어들어 이야기가 산으로 간다",
    "ja": {
-    "summary": "ノアとウノ、ささやき声で赤いトイレットペーパーをあげようかと尋ねる",
+    "summary": "ASMRで昔話を聞かせるが、虎が餅をやろうかと聞くと、赤い紙はいるか、蒸し餅がいいなどと脱線して話がめちゃくちゃになる",
     "keywords": [
-     "ささやき声",
-     "赤いトイレットペーパー"
+     "ASMR",
+     "昔話"
     ],
     "queries": [
-     "ノア ささやき声 赤いトイレットペーパー",
-     "ノア ささやき声"
+     "ノア ASMR",
+     "ノア 昔話"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho ask in a whisper whether to give red toilet paper",
+    "summary": "Their ASMR folktale begins with a tiger offering rice cake, then veers into haunted-toilet red paper and a debate over favorite rice cakes",
     "keywords": [
-     "whisper",
-     "red toilet paper"
+     "ASMR",
+     "folktale"
     ],
     "queries": [
-     "Noah whisper red toilet paper",
-     "Noah whisper"
+     "Noah ASMR",
+     "Noah folktale"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎用耳語問要不要給紅色衛生紙",
+    "summary": "用ASMR說童話，老虎問要不要給塊年糕，結果又是紅色衛生紙又是喜歡哪種年糕，故事完全走鐘",
     "keywords": [
-     "耳語",
-     "紅色衛生紙"
+     "ASMR",
+     "童話"
     ],
     "queries": [
-     "諾亞 耳語 紅色衛生紙",
-     "諾亞 耳語"
+     "諾亞 ASMR",
+     "諾亞 童話"
     ]
    }
   },
@@ -1673,40 +2130,76 @@
    }
   },
   {
-   "start": 5574,
-   "ko": "노아와 은호가 다음에는 하지 말라는 반응을 보고 바로 수긍한다",
+   "start": 5558,
+   "ko": "ASMR 반응을 두고 노아는 잘못됐다는 댓글만, 은호는 설레고 섹시했다는 댓글만 봤다고 하자 노아가 넌 좋은 것만 보냐고 한다",
    "ja": {
-    "summary": "ノアとウノ、次からやらないでという反応を見てすぐ受け入れる",
+    "summary": "ASMRの反応について、ノアは何か違うというコメントだけ、ウノはときめいたというコメントだけを見ていて、ノアがお前はいいものしか見ないのかと言う",
     "keywords": [
-     "すぐ受け入れる",
      "ASMR",
-     "ノライン"
+     "ポジティブ"
     ],
     "queries": [
-     "ノア すぐ受け入れる ASMR",
-     "ノア すぐ受け入れる ノライン"
+     "ノア ASMR",
+     "ノア ポジティブ"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho immediately accept the request to not do it next time",
+    "summary": "On their ASMR, Noah saw only comments saying it was all wrong, and Eunho saw only “sexy” and “swoon.” You see just the good ones, says Noah",
     "keywords": [
-     "accept",
-     "not do it next time"
+     "ASMR",
+     "selective reading"
     ],
     "queries": [
-     "Noah accept not do it next time",
-     "Noah accept"
+     "Noah ASMR",
+     "Noah selective reading"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎看到叫他們下次不要做的反應便立刻接受",
+    "summary": "對於ASMR的反應，諾亞只看到說不對勁的留言，銀虎只看到心動、性感，諾亞說你怎麼只看好的",
     "keywords": [
-     "下次不要做",
-     "立刻接受"
+     "ASMR",
+     "只看好的"
     ],
     "queries": [
-     "諾亞 下次不要做 立刻接受",
-     "諾亞 下次不要做"
+     "諾亞 ASMR",
+     "諾亞 只看好的"
+    ]
+   }
+  },
+  {
+   "start": 5627,
+   "ko": "ASMR로 목이 마른 노아가 물을 머금고 가글하며 예준에게 배웠다고 하자 은호가 돌고래 소리 같다며 따라 한다",
+   "ja": {
+    "summary": "ASMRで喉が乾いたノアが水を含んでうがいし、イェジュンに習ったと言うと、ウノがイルカの声のようだとまねする",
+    "keywords": [
+     "うがい",
+     "イルカの声"
+    ],
+    "queries": [
+     "ノア うがい",
+     "ノア イルカの声"
+    ]
+   },
+   "en": {
+    "summary": "Parched from ASMR, Noah gargles water, a trick he says he learned from Yejun, and Eunho joins in with the dolphin noises",
+    "keywords": [
+     "gargling",
+     "dolphin sounds"
+    ],
+    "queries": [
+     "Noah gargling",
+     "Noah dolphin sounds"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞做完ASMR口乾，含水漱口說是跟藝俊學的，銀虎說像海豚叫也跟著做",
+    "keywords": [
+     "漱口",
+     "海豚音"
+    ],
+    "queries": [
+     "諾亞 漱口",
+     "諾亞 海豚音"
     ]
    }
   },

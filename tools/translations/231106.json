@@ -165,44 +165,76 @@
    }
   },
   {
-   "start": 689,
-   "ko": "밤비가 핑크 쪼꼬미가 마음에 들어 곧장 버블에 썼다고 놀림받는다",
+   "start": 662,
+   "ko": "안 그래도 작은데 핑크 쪼꼬미라고 불러 이미지가 굳었다고 서운한 척하던 밤비가 정작 별명을 듣자마자 버블에 자랑했다고 들통난다",
    "ja": {
-    "summary": "バンビはピンクチョッコミという愛称が気に入り、できてすぐにBubbleに使ったことをからかわれる",
+    "summary": "ただでさえ小さいのに「ピンクのチビ」と呼ばれてイメージが定着したと拗ねたふりをするバンビが、実は聞いてすぐbubbleで自慢していたとばらされる",
     "keywords": [
-     "ピンクチョッコミ",
-     "Bubble",
-     "愛称"
+     "ピンクのチビ",
+     "あだ名"
     ],
     "queries": [
-     "バンビ ピンクチョッコミ Bubble",
-     "バンビ ピンクチョッコミ 愛称"
+     "バンビ ピンクのチビ",
+     "バンビ あだ名"
     ]
    },
    "en": {
-    "summary": "Bamby is teased for liking the nickname Pink Jjokkomi, the little pink one, so much that he immediately used it on Bubble",
+    "summary": "Already small, and now stuck with “pink shorty,” pouts Bamby. But he ran straight to bubble to show off the nickname, exposes Noah",
     "keywords": [
-     "Pink Jjokkomi",
-     "little pink one",
-     "Bubble",
+     "pink shorty",
      "nickname"
     ],
     "queries": [
-     "Bamby Pink Jjokkomi little pink one",
-     "Bamby Pink Jjokkomi Bubble"
+     "Bamby pink shorty",
+     "Bamby nickname"
     ]
    },
    "tw": {
-    "summary": "斑比被調侃很喜歡粉紅小不點Pink Jjokkomi這個稱呼，剛取好就立刻用在Bubble上",
+    "summary": "斑比裝委屈說本來就矮，還被叫「粉紅小不點」定型，諾亞揭穿他一聽到綽號就跑去bubble炫耀",
     "keywords": [
-     "Pink Jjokkomi",
      "粉紅小不點",
-     "Bubble",
-     "暱稱"
+     "綽號"
     ],
     "queries": [
-     "斑比 Pink Jjokkomi 粉紅小不點",
-     "斑比 Pink Jjokkomi Bubble"
+     "斑比 粉紅小不點",
+     "斑比 綽號"
+    ]
+   }
+  },
+  {
+   "start": 728,
+   "ko": "드디어 밤라인을 세웠는데 자꾸 노라인 밑이라고 한다고 밤비가 하소연하자 노아가 밤은 구워서 맛있게 먹겠다며 흡수를 예고한다",
+   "ja": {
+    "summary": "ついにバムラインを立ち上げたのに何でもノライン傘下にされるとバンビが訴えると、ノアが「栗（バム）」は焼いておいしく食べると吸収を予告する",
+    "keywords": [
+     "バムライン",
+     "吸収"
+    ],
+    "queries": [
+     "バンビ バムライン",
+     "バンビ 吸収"
+    ]
+   },
+   "en": {
+    "summary": "Finally I have a Bam line, and you keep putting it under the No line, complains Bamby. “Bam” also means chestnut, and Noah plans to roast it and eat it up",
+    "keywords": [
+     "Bam line",
+     "takeover"
+    ],
+    "queries": [
+     "Bamby Bam line",
+     "Bamby takeover"
+    ]
+   },
+   "tw": {
+    "summary": "斑比訴苦好不容易成立斑line卻總被說在諾line底下，諾亞拿韓文「栗子」諧音說要烤來吃掉，預告合併",
+    "keywords": [
+     "斑line",
+     "合併"
+    ],
+    "queries": [
+     "斑比 斑line",
+     "斑比 合併"
     ]
    }
   },
@@ -287,6 +319,43 @@
    }
   },
   {
+   "start": 1085,
+   "ko": "노아가 은호와 자기는 포효하는 남자지만 돌고래 예준은 쭝 소리를 내고 고양이 하민은 냐옹 하니 포효를 못 한다며 라인 차이를 설명한다",
+   "ja": {
+    "summary": "ノアが、ウノと自分は咆哮する男だが、イルカのイェジュンは「キュー」、猫のハミンは「ニャオン」で咆哮できないと、ラインの違いを説明する",
+    "keywords": [
+     "ノライン",
+     "咆哮"
+    ],
+    "queries": [
+     "ノア ノライン",
+     "ノア 咆哮"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains the difference between the lines. He and Eunho are men who roar. Yejun the dolphin squeaks, and Hamin the cat just meows",
+    "keywords": [
+     "No line",
+     "roaring"
+    ],
+    "queries": [
+     "Noah No line",
+     "Noah roaring"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞解釋兩條line的差別：他和銀虎是會咆哮的男人，海豚藝俊只會啾啾叫、貓咪河玟只會喵",
+    "keywords": [
+     "諾line",
+     "咆哮"
+    ],
+    "queries": [
+     "諾亞 諾line",
+     "諾亞 咆哮"
+    ]
+   }
+  },
+  {
    "start": 1151,
    "ko": "예준이 치팅데이에 회를 먹는 독특한 식성으로 소환된다",
    "ja": {
@@ -328,81 +397,112 @@
   },
   {
    "start": 1251,
-   "ko": "밤비가 안무 연습을 잘한다는 칭찬을 받는다",
+   "ko": "은호가 밤비에게 안무를 정말 잘 짠다면서도 본인 파트만 신경 쓰지 말고 앞으로도 잘 부탁해라고 꼬집자 밤비가 이기적인 사람이 됐다고 억울해한다",
    "ja": {
-    "summary": "バンビが振付の練習でとても上手に踊り、振付を作るのも上手で格好いいとメンバーから褒められる",
+    "summary": "ウノがバンビに振り付けが本当に上手だと言いつつ、自分のパートばかり気にしないで、今後もよろしくねと皮肉り、バンビが自分勝手な人にされたと嘆く",
     "keywords": [
-     "振付練習",
-     "振付作り",
-     "ダンスの実力"
+     "振り付け",
+     "皮肉"
     ],
     "queries": [
-     "バンビ 振付練習 振付作り",
-     "バンビ 振付練習 ダンスの実力"
+     "ウノ 振り付け",
+     "ウノ 皮肉"
     ]
    },
    "en": {
-    "summary": "Bamby receives praise for his excellent performance during choreography practice, as well as his ability to create impressive dance moves",
+    "summary": "Great choreography, Eunho tells Bamby. But don’t mind only your own part. “I’m counting on you!” So now I’m the selfish one? sighs Bamby",
     "keywords": [
-     "choreography practice",
-     "creating choreography",
-     "dance skills"
+     "choreography",
+     "sarcasm"
     ],
     "queries": [
-     "Bamby choreography practice creating choreography",
-     "Bamby choreography practice dance skills"
+     "Eunho choreography",
+     "Eunho sarcasm"
     ]
    },
    "tw": {
-    "summary": "斑比被成員稱讚排練舞蹈時表現得非常好，不僅很帥氣，也很擅長編舞",
+    "summary": "銀虎稱讚斑比編舞很棒，又酸他別只顧自己的part「以後也請多關照」，斑比委屈說自己成了自私的人",
     "keywords": [
-     "舞蹈排練",
      "編舞",
-     "舞蹈實力"
+     "反諷"
     ],
     "queries": [
-     "斑比 舞蹈排練 編舞",
-     "斑比 舞蹈排練 舞蹈實力"
+     "銀虎 編舞",
+     "銀虎 反諷"
     ]
    }
   },
   {
-   "start": 1380,
-   "ko": "밤비가 안무를 1분도 안 돼 바꿔 배우는 쪽이 힘들다는 말을 듣는다",
+   "start": 1327,
+   "ko": "녹음 날 멜로디를 안 외워 온다는 지적에 밤비가 전날 파일을 받았다고 하자 은호와 노아가 데모는 미리 줬고 안무는 화장실 간 사이에 바꾸지 않냐고 반격한다",
    "ja": {
-    "summary": "バンビは1分もたたないうちに振付を変えるため、振付を覚えるのに時間が必要な側は大変だと言われる",
+    "summary": "録音日にメロディを覚えてこないと言われたバンビが、前日にファイルをもらったと言うと、ウノとノアがデモは前から渡した、振り付けはトイレの間に変えるくせにと反撃する",
     "keywords": [
-     "振付変更",
-     "1分未満",
-     "振付を覚える"
+     "録音",
+     "反撃"
     ],
     "queries": [
-     "バンビ 振付変更 1分未満",
-     "バンビ 振付変更 振付を覚える"
+     "バンビ 録音",
+     "バンビ 反撃"
     ]
    },
    "en": {
-    "summary": "Bamby is told that changing the choreography in under a minute makes things difficult for those who need more time to learn it",
+    "summary": "Accused of not learning melodies before recording, Bamby says he got the file only the day before. The demo came ages ago, counter Eunho and Noah, and you change dances while we’re in the bathroom",
     "keywords": [
-     "choreography changes",
-     "under one minute",
-     "learning moves"
+     "recording",
+     "counterattack"
     ],
     "queries": [
-     "Bamby choreography changes under one minute",
-     "Bamby choreography changes learning moves"
+     "Bamby recording",
+     "Bamby counterattack"
     ]
    },
    "tw": {
-    "summary": "斑比被說不到一分鐘就能改編舞步，讓需要更多時間熟悉動作的成員學得很辛苦",
+    "summary": "被說錄音當天都沒背旋律，斑比辯說前一天才拿到檔案，銀虎和諾亞反擊說試唱帶早就給了，你才是趁我們上廁所就改編舞",
     "keywords": [
-     "修改編舞",
-     "不到一分鐘",
-     "熟悉舞步"
+     "錄音",
+     "反擊"
     ],
     "queries": [
-     "斑比 修改編舞 不到一分鐘",
-     "斑比 修改編舞 熟悉舞步"
+     "斑比 錄音",
+     "斑比 反擊"
+    ]
+   }
+  },
+  {
+   "start": 1501,
+   "ko": "녹음실에서는 밤비가, 연습실에서는 노아와 은호가 쭈그러든다는 말에 은호가 연습실 거울 앞에 서면 키가 20센티미터는 작아지는 것 같다고 한다",
+   "ja": {
+    "summary": "録音室ではバンビが、練習室ではノアとウノが縮こまるという話に、ウノが練習室の鏡の前では身長が20センチ縮む気がすると言う",
+    "keywords": [
+     "練習室",
+     "録音室"
+    ],
+    "queries": [
+     "ウノ 練習室",
+     "ウノ 録音室"
+    ]
+   },
+   "en": {
+    "summary": "In the studio Bamby shrinks. In the dance room, it’s Noah and Eunho. In front of that mirror I feel 20 centimeters shorter, says Eunho",
+    "keywords": [
+     "dance room",
+     "studio"
+    ],
+    "queries": [
+     "Eunho dance room",
+     "Eunho studio"
+    ]
+   },
+   "tw": {
+    "summary": "在錄音室是斑比縮起來，在練習室則是諾亞和銀虎，銀虎說站在練習室鏡子前感覺矮了20公分",
+    "keywords": [
+     "練習室",
+     "錄音室"
+    ],
+    "queries": [
+     "銀虎 練習室",
+     "銀虎 錄音室"
     ]
    }
   },
@@ -622,6 +722,43 @@
    }
   },
   {
+   "start": 1725,
+   "ko": "플리들이 댐핑이라는 말을 모른다고 하자 충격받은 세 사람이 단단한 소리라고 온몸으로 설명하다 업계 용어인 걸 처음 깨닫는다",
+   "ja": {
+    "summary": "PLLIが「ダンピング」という言葉を知らないと聞いて衝撃を受けた3人が、硬く締まった音だと全身で説明し、業界用語だと初めて気づく",
+    "keywords": [
+     "業界用語",
+     "音楽"
+    ],
+    "queries": [
+     "ウノ 業界用語",
+     "ウノ 音楽"
+    ]
+   },
+   "en": {
+    "summary": "PLLI don’t know the word “damping”? Stunned, the three act out a tight, punchy sound with their whole bodies, then realize it’s music industry jargon",
+    "keywords": [
+     "jargon",
+     "music"
+    ],
+    "queries": [
+     "Eunho jargon",
+     "Eunho music"
+    ]
+   },
+   "tw": {
+    "summary": "聽到PLLI不懂「damping」這個詞，三人大受衝擊，用全身比劃說是紮實的聲音，才發現原來是業界用語",
+    "keywords": [
+     "業界用語",
+     "音樂"
+    ],
+    "queries": [
+     "銀虎 業界用語",
+     "銀虎 音樂"
+    ]
+   }
+  },
+  {
    "start": 1898,
    "ko": "노아·밤비·은호가 첫 게임으로 갱비스트를 공개한다",
    "ja": {
@@ -789,44 +926,38 @@
   },
   {
    "start": 2607,
-   "ko": "노아·밤비·은호가 둘이 한꺼번에 덤벼도 된다며 동맹 제안에 맞선다",
+   "ko": "갱 비스트에서 밤비와 은호가 동맹을 맺으려 하자 노아가 둘이 한꺼번에 들어와도 된다고 큰소리친다",
    "ja": {
-    "summary": "ノア・バンビ・ウノの『Gang Beasts』対戦で同盟が提案されるが、2人同時にかかってもいいと応戦する",
+    "summary": "『Gang Beasts』でバンビとウノが同盟を組もうとすると、ノアが2人まとめてかかってこいと大口をたたく",
     "keywords": [
-     "Gang Beasts",
-     "同盟",
-     "2対1",
-     "地下鉄ステージ"
+     "『Gang Beasts』",
+     "同盟"
     ],
     "queries": [
-     "ノア Gang Beasts 同盟",
-     "バンビ Gang Beasts 2対1"
+     "ノア 『Gang Beasts』",
+     "ノア 同盟"
     ]
    },
    "en": {
-    "summary": "During Gang Beasts, Noah, Bamby and Eunho discuss forming an alliance, but the challenge is answered by inviting both opponents at once",
+    "summary": "In Gang Beasts, Bamby and Eunho propose an alliance. Bring it on, both of you, boasts Noah",
     "keywords": [
      "Gang Beasts",
-     "alliance",
-     "two against one",
-     "subway stage"
+     "alliance"
     ],
     "queries": [
-     "Noah Gang Beasts alliance",
-     "Bamby Gang Beasts two against one"
+     "Noah Gang Beasts",
+     "Noah alliance"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比與銀虎玩《Gang Beasts》時有人提議結盟，對手卻表示兩人一起來也沒問題",
+    "summary": "玩《Gang Beasts》時斑比和銀虎想結盟，諾亞誇口說兩個一起上也沒問題",
     "keywords": [
      "Gang Beasts",
-     "結盟",
-     "二對一",
-     "捷運關卡"
+     "結盟"
     ],
     "queries": [
-     "諾亞 Gang Beasts 結盟",
-     "斑比 Gang Beasts 二對一"
+     "諾亞 Gang Beasts",
+     "諾亞 結盟"
     ]
    }
   },
@@ -1170,44 +1301,38 @@
   },
   {
    "start": 3820,
-   "ko": "노아·밤비·은호가 아스테룸에 내리는 비와 테라의 비를 비교한다",
+   "ko": "방송 중 거센 빗소리가 들리자 밤비가 아스테룸 비는 덩어리로 내린다고 하고 은호는 늑대라서 사냥할 때 물 마사지를 받는다고 너스레를 떤다",
    "ja": {
-    "summary": "ノア・バンビ・ウノはアステルムでは雨が大きな水の塊となって降ると言い、テラに降る細い雨と比較する",
+    "summary": "配信中に激しい雨音が聞こえ、バンビがアステルムの雨は塊で降ると言い、ウノは狼なので狩りの時に水マッサージを受けるとおどける",
     "keywords": [
-     "アステルム",
-     "テラ",
-     "雨の塊",
-     "雨粒"
+     "雨音",
+     "アステルム"
     ],
     "queries": [
-     "ノア アステルム テラ",
-     "バンビ アステルム 雨の塊"
+     "バンビ 雨音",
+     "バンビ アステルム"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby and Eunho compare rainfall on Asterum and Terra, describing Asterum’s fictional rain as falling in large blobs of water",
+    "summary": "A downpour can be heard mid-stream. Rain in Asterum falls in lumps, explains Bamby. As a wolf, jokes Eunho, he enjoys it as a water massage while hunting",
     "keywords": [
-     "Asterum",
-     "Terra",
-     "rainfall",
-     "blobs of water"
+     "rain",
+     "Asterum"
     ],
     "queries": [
-     "Noah Asterum Terra",
-     "Bamby Asterum rainfall"
+     "Bamby rain",
+     "Bamby Asterum"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比與銀虎比較Asterum及Terra下雨的差異，說Asterum的雨是大顆水團落下",
+    "summary": "直播中傳來猛烈雨聲，斑比說Asterum的雨是一坨一坨下的，銀虎打趣說自己是狼，打獵時當作水療按摩",
     "keywords": [
-     "Asterum",
-     "Terra",
-     "下雨",
-     "大顆水團"
+     "雨聲",
+     "Asterum"
     ],
     "queries": [
-     "諾亞 Asterum Terra",
-     "斑比 Asterum 下雨"
+     "斑比 雨聲",
+     "斑比 Asterum"
     ]
    }
   },
@@ -1248,6 +1373,43 @@
     "queries": [
      "諾亞 保齡球 投球姿勢",
      "諾亞 保齡球 遊戲表現力"
+    ]
+   }
+  },
+  {
+   "start": 4072,
+   "ko": "볼링 게임을 하던 은호가 예준이 알려 준 비법이라며 골반을 쭉 빼고 입을 벌리자 노아가 예준은 원래 몸을 쓸 때 입을 벌린다고 한다",
+   "ja": {
+    "summary": "ボウリングゲームでウノがイェジュン直伝の秘法だと腰を突き出し口を開けると、ノアがイェジュンはもともと体を使う時に口が開くと言う",
+    "keywords": [
+     "ボウリング",
+     "イェジュンの秘法"
+    ],
+    "queries": [
+     "ウノ ボウリング",
+     "ウノ イェジュンの秘法"
+    ]
+   },
+   "en": {
+    "summary": "Hips out, mouth open! That’s Yejun’s secret to virtual bowling, says Eunho. Yejun’s mouth always hangs open when he exerts himself, explains Noah",
+    "keywords": [
+     "bowling",
+     "Yejun’s secret"
+    ],
+    "queries": [
+     "Eunho bowling",
+     "Eunho Yejun’s secret"
+    ]
+   },
+   "tw": {
+    "summary": "玩保齡球遊戲的銀虎說這是藝俊傳授的秘訣，把骨盆往後推、張開嘴巴，諾亞說藝俊本來用力時就會張嘴",
+    "keywords": [
+     "保齡球",
+     "藝俊秘訣"
+    ],
+    "queries": [
+     "銀虎 保齡球",
+     "銀虎 藝俊秘訣"
     ]
    }
   },
@@ -1293,44 +1455,38 @@
   },
   {
    "start": 4474,
-   "ko": "노아·밤비·은호가 회전을 포기하고 점수를 위해 일자로 던지겠다고 한다",
+   "ko": "화려한 회전을 고집하다 공이 자꾸 빗나가자 노아가 게임이 나를 못 담아낸다고 투덜대며 이제 그냥 일자로 치겠다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノはボウリングで点数を優先するため、回転をかけずにまっすぐ投げる方針に切り替える",
+    "summary": "派手なスピンにこだわって球が外れ続けるノアが、ゲームが自分を受け止めきれないとぼやき、もうまっすぐ投げると言う",
     "keywords": [
      "ボウリング",
-     "直球",
-     "スピンなし",
-     "得点重視"
+     "負け惜しみ"
     ],
     "queries": [
-     "ノア ボウリング 直球",
-     "バンビ ボウリング スピンなし"
+     "ノア ボウリング",
+     "ノア 負け惜しみ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby and Eunho decide to prioritize their bowling scores, giving up spin in favor of throwing the ball straight",
+    "summary": "Noah insists on fancy spins and keeps missing. This game can’t contain me, he grumbles, and resorts to rolling it straight",
     "keywords": [
      "bowling",
-     "straight throw",
-     "no spin",
-     "scoring"
+     "excuses"
     ],
     "queries": [
-     "Noah bowling straight throw",
-     "Bamby bowling no spin"
+     "Noah bowling",
+     "Noah excuses"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比與銀虎決定以保齡球分數為優先，放棄讓球旋轉，改成直線投球",
+    "summary": "諾亞堅持華麗旋轉球卻一直偏掉，抱怨這遊戲裝不下自己，決定乾脆直直丟",
     "keywords": [
      "保齡球",
-     "直線投球",
-     "不旋轉",
-     "得分優先"
+     "嘴硬"
     ],
     "queries": [
-     "諾亞 保齡球 直線投球",
-     "斑比 保齡球 不旋轉"
+     "諾亞 保齡球",
+     "諾亞 嘴硬"
     ]
    }
   },
@@ -1465,44 +1621,38 @@
   },
   {
    "start": 5313,
-   "ko": "노아·밤비·은호가 피자를 사 주려고 일부러 지려고 했다는 변명이 나온다",
+   "ko": "피자 내기 볼링에서 꼴찌를 한 노아가 동생들에게 피자를 사 주려고 일부러 졌다고 우긴다",
    "ja": {
-    "summary": "ノア・バンビ・ウノのボウリング対決が終わると、ピザをおごるためわざと負けようとしたという言い訳が出る",
+    "summary": "ピザを賭けたボウリングで最下位になったノアが、弟たちにおごるためわざと負けたと言い張る",
     "keywords": [
      "ボウリング",
-     "ピザのおごり",
-     "最下位",
-     "賭け"
+     "ピザ"
     ],
     "queries": [
-     "ノア ボウリング ピザのおごり",
-     "バンビ ボウリング 最下位"
+     "ノア ボウリング",
+     "ノア ピザ"
     ]
    },
    "en": {
-    "summary": "After Noah, Bamby and Eunho finish their bowling match, someone excuses their result by claiming they tried to lose to buy pizza",
+    "summary": "Last in a pizza-bet bowling game, Noah insists he lost on purpose to treat the younger two",
     "keywords": [
      "bowling",
-     "pizza treat",
-     "last place",
-     "bet"
+     "pizza bet"
     ],
     "queries": [
-     "Noah bowling pizza treat",
-     "Bamby bowling last place"
+     "Noah bowling",
+     "Noah pizza bet"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比與銀虎的保齡球對決結束後，有人找藉口說自己是為了請吃披薩才故意想輸",
+    "summary": "賭披薩的保齡球比賽墊底，諾亞堅稱是為了請弟弟們才故意輸的",
     "keywords": [
      "保齡球",
-     "請吃披薩",
-     "最後一名",
-     "賭注"
+     "賭披薩"
     ],
     "queries": [
-     "諾亞 保齡球 請吃披薩",
-     "斑比 保齡球 最後一名"
+     "諾亞 保齡球",
+     "諾亞 賭披薩"
     ]
    }
   },
@@ -1546,6 +1696,43 @@
     "queries": [
      "銀虎 加麵 一份麵",
      "銀虎 加麵 分量"
+    ]
+   }
+  },
+  {
+   "start": 5502,
+   "ko": "은호의 식단을 짜 준 하민이 방송에 전화해 면 추가까지 한 줄은 몰랐다고 하자 은호가 치팅은 원래 속이는 거라고 둘러댄다",
+   "ja": {
+    "summary": "ウノの食事メニューを組んだハミンが配信に電話し、麺の追加までは知らなかったと言うと、ウノがチートとはもともと騙すことだとごまかす",
+    "keywords": [
+     "ダイエット",
+     "麺の追加"
+    ],
+    "queries": [
+     "ウノ ダイエット",
+     "ウノ 麺の追加"
+    ]
+   },
+   "en": {
+    "summary": "Hamin, who designed Eunho’s diet, calls in. He hadn’t known about the extra noodles. Cheating means deceiving, after all, wriggles Eunho",
+    "keywords": [
+     "diet",
+     "extra noodles"
+    ],
+    "queries": [
+     "Eunho diet",
+     "Eunho extra noodles"
+    ]
+   },
+   "tw": {
+    "summary": "幫銀虎規劃飲食的河玟打電話進來，說不知道他還加麵，銀虎辯說作弊日本來就是欺騙的意思",
+    "keywords": [
+     "減肥",
+     "加麵"
+    ],
+    "queries": [
+     "銀虎 減肥",
+     "銀虎 加麵"
     ]
    }
   },
@@ -1636,45 +1823,76 @@
    }
   },
   {
-   "start": 5901,
-   "ko": "노아·밤비·은호가 당구는 쳐도 쳐도 재미를 못 느끼겠다고 한다",
+   "start": 5695,
+   "ko": "집에서는 180점이 나온다며 형들 볼링에 훈수 두던 하민의 실제 점수가 106점으로 밝혀지자 형들이 조용히 하라고 몰아세운다",
    "ja": {
-    "summary": "ノア・バンビ・ウノがビリヤードについて話し、何度やっても面白さが分からず特に興味が湧かないと語る",
+    "summary": "家では180点だと言って兄たちのボウリングに口出ししていたハミンの実際の点が106点だとばれ、兄たちに静かにしろと責められる",
     "keywords": [
-     "ビリヤード",
-     "4つ玉",
-     "趣味",
-     "興味が湧かない"
+     "ボウリング",
+     "106点"
     ],
     "queries": [
-     "ウノ ビリヤード 4つ玉",
-     "ノア ビリヤード 趣味"
+     "ハミン ボウリング",
+     "ハミン 106点"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby and Eunho discuss billiards, with an admission that repeated attempts at playing it have never made it feel particularly interesting",
+    "summary": "Hamin had been coaching his hyungs’ bowling, claiming 180s at home. His actual score? 106. Quiet, you! they pounce",
     "keywords": [
-     "billiards",
-     "four-ball billiards",
-     "hobby",
-     "lack of interest"
+     "bowling",
+     "106 points"
     ],
     "queries": [
-     "Eunho billiards four-ball billiards",
-     "Noah billiards hobby"
+     "Hamin bowling",
+     "Hamin 106 points"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比與銀虎聊起撞球，有人坦言不管打過多少次撞球，都無法感受到這項運動的樂趣",
+    "summary": "河玟自稱在家能打180分，對哥哥們的保齡球指指點點，結果真實分數只有106分，被哥哥們圍剿要他安靜",
     "keywords": [
-     "撞球",
-     "四顆球",
-     "興趣",
-     "沒有樂趣"
+     "保齡球",
+     "106分"
     ],
     "queries": [
-     "銀虎 撞球 四顆球",
-     "諾亞 撞球 興趣"
+     "河玟 保齡球",
+     "河玟 106分"
+    ]
+   }
+  },
+  {
+   "start": 5901,
+   "ko": "중학교 때 당구 동아리였다는 은호와 달리 노아는 당구를 쳐도 쳐도 재미를 못 느끼겠다고 한다",
+   "ja": {
+    "summary": "中学でビリヤード部だったというウノと違い、ノアはビリヤードは何度やっても楽しさがわからないと言う",
+    "keywords": [
+     "ビリヤード",
+     "部活"
+    ],
+    "queries": [
+     "ノア ビリヤード",
+     "ノア 部活"
+    ]
+   },
+   "en": {
+    "summary": "Eunho was in a billiards club in middle school. Noah, though, has never found the game fun no matter how much he plays",
+    "keywords": [
+     "billiards",
+     "club"
+    ],
+    "queries": [
+     "Noah billiards",
+     "Noah club"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎國中時是撞球社，諾亞則說撞球不管打多少次都感受不到樂趣",
+    "keywords": [
+     "撞球",
+     "社團"
+    ],
+    "queries": [
+     "諾亞 撞球",
+     "諾亞 社團"
     ]
    }
   },
@@ -1925,44 +2143,38 @@
   },
   {
    "start": 6880,
-   "ko": "노아·밤비·은호가 틀려도 괜찮으니 음악에 맞춰 동작을 짚어 보라고 한다",
+   "ko": "밤비가 태민의 길티 안무를 가르치며 틀려도 안 틀린 척하면 안 된다고 하고 음악에 맞춰 동작을 짚어 보게 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノは『Guilty』の練習で、間違えても気にせず音楽に合わせて動きを軽く確認するよう促す",
+    "summary": "バンビがテミンの「Guilty」の振り付けを教え、音楽に合わせて動きを確認させる",
     "keywords": [
-     "Guilty",
-     "マーキング",
-     "音楽に合わせる",
-     "振付練習"
+     "「Guilty」",
+     "ダンスレッスン"
     ],
     "queries": [
-     "ノア Guilty マーキング",
-     "バンビ Guilty 音楽に合わせる"
+     "バンビ 「Guilty」",
+     "バンビ ダンスレッスン"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby and Eunho mark out the “Guilty” movements along with the music, encouraging each other to continue despite mistakes",
+    "summary": "Bamby teaches the choreography to Taemin’s “Guilty,” walking the two through the moves to the music",
     "keywords": [
      "Guilty",
-     "dance marking",
-     "following music",
-     "choreography practice"
+     "dance lesson"
     ],
     "queries": [
-     "Noah Guilty dance marking",
-     "Bamby Guilty following music"
+     "Bamby Guilty",
+     "Bamby dance lesson"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比與銀虎練習《Guilty》時，鼓勵彼此即使跳錯也不要緊，先跟著音樂確認動作",
+    "summary": "斑比教大家泰民的〈Guilty〉編舞，要他們配合音樂走一遍動作",
     "keywords": [
-     "Guilty",
-     "舞步標記",
-     "配合音樂",
-     "編舞練習"
+     "〈Guilty〉",
+     "舞蹈課"
     ],
     "queries": [
-     "諾亞 Guilty 舞步標記",
-     "斑比 Guilty 配合音樂"
+     "斑比 〈Guilty〉",
+     "斑比 舞蹈課"
     ]
    }
   },
@@ -2011,43 +2223,38 @@
   },
   {
    "start": 7199,
-   "ko": "노아·밤비·은호가 게임 두 개와 챌린지 두 개를 마친 소감을 나눈다",
+   "ko": "밤비가 게임 두 개와 챌린지 두 개를 모두 마쳤다며 열심히 하면 누구나 늘 수 있다고 마무리한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノはゲーム2つとダンスチャレンジ2つを終え、たくさん踊った今回の配信を振り返る",
+    "summary": "バンビがゲーム2つとチャレンジ2つをすべて終えたと言い、頑張れば誰でも上達できると締めくくる",
     "keywords": [
-     "ゲーム2つ",
-     "ダンスチャレンジ2つ",
-     "達成",
-     "振り返り"
+     "チャレンジ",
+     "締め"
     ],
     "queries": [
-     "ノア ゲーム2つ ダンスチャレンジ2つ",
-     "バンビ ゲーム2つ 達成"
+     "バンビ チャレンジ",
+     "バンビ 締め"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby and Eunho reflect on finishing two games and two dance challenges, noting how much they danced during the livestream",
+    "summary": "Two games and two challenges completed! Work hard and anyone can improve, concludes Bamby",
     "keywords": [
-     "two games",
-     "two dance challenges",
-     "completion",
-     "livestream recap"
+     "challenge",
+     "closing"
     ],
     "queries": [
-     "Noah two games two dance challenges",
-     "Bamby two games completion"
+     "Bamby challenge",
+     "Bamby closing"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比與銀虎完成兩款遊戲及兩項舞蹈挑戰後，回顧這次跳了許多舞蹈的直播",
+    "summary": "斑比說完成了兩個遊戲和兩個挑戰，並以只要努力誰都能進步作結",
     "keywords": [
-     "兩款遊戲",
-     "兩項舞蹈挑戰",
-     "完成挑戰"
+     "挑戰",
+     "收尾"
     ],
     "queries": [
-     "諾亞 兩款遊戲 兩項舞蹈挑戰",
-     "斑比 兩款遊戲 完成挑戰"
+     "斑比 挑戰",
+     "斑比 收尾"
     ]
    }
   },

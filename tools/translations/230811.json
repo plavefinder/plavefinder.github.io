@@ -41,75 +41,112 @@
   },
   {
    "start": 297,
-   "ko": "예준·밤비·하민이 검은 옷을 입고 포즈를 잡아 보라고 한다",
+   "ko": "검은 의상이 시골 배경과 안 어울린다는 말에 하민이 점프하면 해킹으로 옷을 갈아입혀 주겠다고 하고 밤비는 그 전에 포즈부터 잡아 본다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、黒い服を着てポーズを決めてみろと言う",
+    "summary": "黒い衣装が田舎の背景に合わないと言われ、ハミンがジャンプしたらハッキングで着替えさせると言い、バンビはその前にポーズを決める",
     "keywords": [
-     "黒い服",
-     "ポーズ"
+     "田舎特集",
+     "着替え"
     ],
     "queries": [
-     "イェジュン 黒い服 ポーズ",
-     "イェジュン 黒い服"
+     "ハミン 田舎特集",
+     "ハミン 着替え"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin suggest striking a pose in black clothing",
+    "summary": "Black outfits clash with the countryside, so Hamin offers to hack them into new clothes mid-jump. Bamby gets his poses in first",
     "keywords": [
-     "pose",
-     "black clothing"
+     "countryside special",
+     "outfit change"
     ],
     "queries": [
-     "Yejun pose black clothing",
-     "Yejun pose"
+     "Hamin countryside special",
+     "Hamin outfit change"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟叫穿黑衣擺個姿勢",
+    "summary": "黑色服裝和鄉下背景不搭，河玟說跳起來就用駭客技術幫大家換裝，斑比先擺了幾個pose",
     "keywords": [
-     "黑衣",
-     "姿勢"
+     "鄉下特輯",
+     "換裝"
     ],
     "queries": [
-     "藝俊 黑衣 姿勢",
-     "藝俊 黑衣"
+     "河玟 鄉下特輯",
+     "河玟 換裝"
     ]
    }
   },
   {
-   "start": 388,
-   "ko": "예준·밤비·하민이 같은 영상을 네 번쯤 찍었다고 돌아본다",
+   "start": 339,
+   "ko": "문워크냐 뒷걸음질이냐는 논란에 예준이 다시 시범을 보이고 네 번쯤 찍은 영상 중에 하필 실수한 게 올라간 거라고 해명한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、同じ映像を4回ほど撮影したと振り返る",
+    "summary": "ムーンウォークか後ずさりかという論争に、イェジュンがもう一度実演し、4回ほど撮った中で失敗したものが上がったのだと釈明する",
     "keywords": [
-     "4回ほど",
-     "撮影した"
+     "ムーンウォーク",
+     "釈明"
     ],
     "queries": [
-     "イェジュン 4回ほど 撮影した",
-     "イェジュン 4回ほど"
+     "イェジュン ムーンウォーク",
+     "イェジュン 釈明"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin recall filming the same video about four times",
+    "summary": "Was it a moonwalk or just walking backward? Yejun demonstrates again and says that of about four takes, they posted the one he botched",
     "keywords": [
-     "filming",
-     "about four times"
+     "moonwalk",
+     "excuse"
     ],
     "queries": [
-     "Yejun filming about four times",
-     "Yejun filming"
+     "Yejun moonwalk",
+     "Yejun excuse"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟回想同個影片拍了約四次",
+    "summary": "針對是月球漫步還是倒退走的爭議，藝俊再度示範，並解釋拍了大約四次偏偏上傳到失誤的那次",
     "keywords": [
-     "約四次",
-     "重複拍攝"
+     "月球漫步",
+     "辯解"
     ],
     "queries": [
-     "藝俊 約四次 重複拍攝",
-     "藝俊 約四次"
+     "藝俊 月球漫步",
+     "藝俊 辯解"
+    ]
+   }
+  },
+  {
+   "start": 448,
+   "ko": "시골집에 뛰어다니는 강아지를 발견한 셋이 풀리엄, 풀구를 거쳐 플리에게서 딴 풀댕이라는 이름을 지어 준다",
+   "ja": {
+    "summary": "田舎の家を走り回る子犬を見つけた3人が、いろいろな案を経て、PLLIにちなんだ「プルデンイ」という名前をつける",
+    "keywords": [
+     "子犬",
+     "名付け"
+    ],
+    "queries": [
+     "バンビ 子犬",
+     "バンビ 名付け"
+    ]
+   },
+   "en": {
+    "summary": "They find a puppy running around the country house, and after several candidates name it Puldaengi, after PLLI",
+    "keywords": [
+     "puppy",
+     "naming"
+    ],
+    "queries": [
+     "Bamby puppy",
+     "Bamby naming"
+    ]
+   },
+   "tw": {
+    "summary": "三人發現在鄉下房子跑來跑去的小狗，想了好幾個名字後，取了源自PLLI的「Puldaengi」",
+    "keywords": [
+     "小狗",
+     "取名"
+    ],
+    "queries": [
+     "斑比 小狗",
+     "斑比 取名"
     ]
    }
   },
@@ -154,39 +191,76 @@
    }
   },
   {
-   "start": 622,
-   "ko": "예준·밤비·하민이 지난번에 배운 것이 실제로 효과가 있었는지 묻는다",
+   "start": 582,
+   "ko": "방학에 책을 읽었다는 밤비가 세이노의 가르침을 말하지만 효과가 있었냐는 질문에 너무 두꺼워서 사기만 하고 못 읽었다고 실토한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、前に習ったことが実際に効果があったか尋ねる",
+    "summary": "休みに本を読んだと言うバンビが自己啓発書の題名を挙げるが、効果はあったかと聞かれ、厚すぎて買っただけで読んでいないと白状する",
     "keywords": [
-     "習ったこと",
-     "効果があったか"
+     "読書",
+     "買っただけ"
     ],
     "queries": [
-     "イェジュン 習ったこと 効果があったか",
-     "イェジュン 習ったこと"
+     "バンビ 読書",
+     "バンビ 買っただけ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin ask whether what they learned last time actually worked",
+    "summary": "Bamby says he’s been reading a self-help book, but asked whether it worked, he confesses it was so thick he only bought it",
     "keywords": [
-     "learned last time",
-     "worked"
+     "reading",
+     "unread book"
     ],
     "queries": [
-     "Yejun learned last time worked",
-     "Yejun learned last time"
+     "Bamby reading",
+     "Bamby unread book"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟問上次學到的東西是否真有效果",
+    "summary": "斑比說放假在看一本自我成長書，被問有沒有效果時，才承認書太厚只買了沒看",
     "keywords": [
-     "學到的東西",
-     "效果"
+     "讀書",
+     "買了沒看"
     ],
     "queries": [
-     "藝俊 學到的東西 效果",
-     "藝俊 學到的東西"
+     "斑比 讀書",
+     "斑比 買了沒看"
+    ]
+   }
+  },
+  {
+   "start": 702,
+   "ko": "밀짚모자를 보고 원피스 루피가 떠오른 하민이 한국판 루피 성대모사를 선보이고 나라별 버전까지 하다가 재미없다며 스스로 끝낸다",
+   "ja": {
+    "summary": "麦わら帽子でルフィを思い出したハミンが韓国版のモノマネを披露し、国別バージョンまで話して、面白くないと自分で切り上げる",
+    "keywords": [
+     "モノマネ",
+     "麦わら帽子"
+    ],
+    "queries": [
+     "ハミン モノマネ",
+     "ハミン 麦わら帽子"
+    ]
+   },
+   "en": {
+    "summary": "A straw hat prompts Hamin’s impression of the Korean-dubbed Luffy, and then versions by country, until he cuts himself off as not funny",
+    "keywords": [
+     "impression",
+     "straw hat"
+    ],
+    "queries": [
+     "Hamin impression",
+     "Hamin straw hat"
+    ]
+   },
+   "tw": {
+    "summary": "看到草帽想到魯夫的河玟表演韓文版魯夫，還聊到各國版本，最後自己說不好笑就結束了",
+    "keywords": [
+     "模仿",
+     "草帽"
+    ],
+    "queries": [
+     "河玟 模仿",
+     "河玟 草帽"
     ]
    }
   },
@@ -229,39 +303,39 @@
    }
   },
   {
-   "start": 946,
-   "ko": "예준·밤비·하민이 충청도 사투리는 어떻게 하는지 고민한다",
+   "start": 898,
+   "ko": "시골에 왔으니 사투리로 말하자는 하민의 제안에 셋이 오빠야, 가가 가가까지 꺼내 보지만 충청도 사투리는 유만 붙이다 끝난다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、忠清道方言はどう話すか考える",
+    "summary": "田舎に来たから方言で話そうというハミンの提案で3人が挑戦するが、知っている表現はすぐ尽き、忠清道の方言は語尾に「ユ」をつけるだけで終わる",
     "keywords": [
-     "忠清道方言",
-     "話す"
+     "方言",
+     "田舎特集"
     ],
     "queries": [
-     "イェジュン 忠清道方言 話す",
-     "イェジュン 忠清道方言"
+     "ハミン 方言",
+     "ハミン 田舎特集"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin wonder how to speak in the Chungcheong dialect",
+    "summary": "Hamin proposes speaking in dialect, being in the country. They run out of phrases fast, and their Chungcheong accent is just “yu” on the end",
     "keywords": [
-     "speak",
-     "Chungcheong dialect"
+     "dialect",
+     "countryside special"
     ],
     "queries": [
-     "Yejun speak Chungcheong dialect",
-     "Yejun speak"
+     "Hamin dialect",
+     "Hamin countryside special"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟思考忠清道方言怎麼講",
+    "summary": "河玟提議到了鄉下就用方言聊天，三人沒幾句就詞窮，忠清道方言只會在語尾加「yu」",
     "keywords": [
-     "忠清道方言",
-     "講"
+     "方言",
+     "鄉下特輯"
     ],
     "queries": [
-     "藝俊 忠清道方言 講",
-     "藝俊 忠清道方言"
+     "河玟 方言",
+     "河玟 鄉下特輯"
     ]
    }
   },
@@ -299,6 +373,43 @@
     "queries": [
      "藝俊 聽得到 鳥叫聲",
      "藝俊 聽得到"
+    ]
+   }
+  },
+  {
+   "start": 1101,
+   "ko": "하민이 방학의 뜻을 아냐고 퀴즈처럼 묻더니 사실은 자기가 몰라서 물어본 거라고 실토하고 셋이 배움을 놓는 시기라는 뜻을 알아낸다",
+   "ja": {
+    "summary": "ハミンが「放学」の意味を知っているかとクイズのように聞き、実は自分が知らないのだと白状して、3人で「学びを放す時期」だと突き止める",
+    "keywords": [
+     "言葉の意味",
+     "クイズ"
+    ],
+    "queries": [
+     "ハミン 言葉の意味",
+     "ハミン クイズ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin quizzes them on what “banghak,” vacation, literally means, then admits he was asking because he didn’t know. Together they work out “letting go of study”",
+    "keywords": [
+     "word meaning",
+     "quiz"
+    ],
+    "queries": [
+     "Hamin word meaning",
+     "Hamin quiz"
+    ]
+   },
+   "tw": {
+    "summary": "河玟像出題一樣問「放學（放假）」是什麼意思，結果承認是自己不知道，三人一起推出是「放下學習」",
+    "keywords": [
+     "詞義",
+     "問答"
+    ],
+    "queries": [
+     "河玟 詞義",
+     "河玟 問答"
     ]
    }
   },
@@ -451,6 +562,43 @@
    }
   },
   {
+   "start": 1541,
+   "ko": "아침부터 라면도 좋다는 예준에게 놀란 밤비가 평양냉면은 건강식이라 괜찮다고 하자 하민이 같은 면인데 왜 차별하냐고 따진다",
+   "ja": {
+    "summary": "朝からラーメンもいけると言うイェジュンに驚いたバンビが、平壌冷麺は健康食だからいいと言い、ハミンが同じ麺なのになぜ差別するのかと抗議する",
+    "keywords": [
+     "朝ラーメン",
+     "平壌冷麺"
+    ],
+    "queries": [
+     "バンビ 朝ラーメン",
+     "バンビ 平壌冷麺"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s morning ramyeon shocks Bamby, who’d happily have Pyongyang naengmyeon, as that’s health food. Noodles are noodles, protests Hamin",
+    "keywords": [
+     "morning ramyeon",
+     "naengmyeon"
+    ],
+    "queries": [
+     "Bamby morning ramyeon",
+     "Bamby naengmyeon"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說早餐吃泡麵也行讓斑比震驚，斑比卻說平壤冷麵是健康食品就沒關係，河玟抗議同樣是麵為何差別待遇",
+    "keywords": [
+     "早餐泡麵",
+     "平壤冷麵"
+    ],
+    "queries": [
+     "斑比 早餐泡麵",
+     "斑比 平壤冷麵"
+    ]
+   }
+  },
+  {
    "start": 1579,
    "ko": "예준이 싱크대에 그릇이 쌓이는 걸 못 본다고 하자 1등 신랑감이라는 반응을 얻는다",
    "ja": {
@@ -558,6 +706,43 @@
     "queries": [
      "藝俊 十點到午夜 看書看電視",
      "藝俊 十點到午夜"
+    ]
+   }
+  },
+  {
+   "start": 1766,
+   "ko": "시간표에 설거지를 따로 넣은 예준에게 하민이 일부러 만들어서라도 하는 취미냐고 묻자 예준이 그 정도 변태는 아니라고 선을 긋는다",
+   "ja": {
+    "summary": "日課表に皿洗いを入れたイェジュンに、ハミンがわざわざ作ってでもする趣味なのかと聞き、イェジュンがそこまで変態ではないと否定する",
+    "keywords": [
+     "皿洗い",
+     "日課表"
+    ],
+    "queries": [
+     "イェジュン 皿洗い",
+     "イェジュン 日課表"
+    ]
+   },
+   "en": {
+    "summary": "Dishwashing has its own slots in Yejun’s timetable, so Hamin wonders if he creates dishes for fun. He’s not that weird, Yejun insists",
+    "keywords": [
+     "dishwashing",
+     "timetable"
+    ],
+    "queries": [
+     "Yejun dishwashing",
+     "Yejun timetable"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把洗碗排進時間表，河玟問這是會特地製造碗盤來洗的興趣嗎，藝俊澄清自己沒那麼變態",
+    "keywords": [
+     "洗碗",
+     "時間表"
+    ],
+    "queries": [
+     "藝俊 洗碗",
+     "藝俊 時間表"
     ]
    }
   },
@@ -678,40 +863,113 @@
    }
   },
   {
-   "start": 2176,
-   "ko": "밤비가 오후 2시부터 5시까지 연습한다고 하자 물구나무를 세 시간이나 서느냐는 장난을 듣는다",
+   "start": 2054,
+   "ko": "독서는 안 지킨다고 솔직하게 말한 밤비가 그 시간엔 유튜브를 보고 점심 뒤에는 젤다의 전설에 푹 빠져 지낸다고 털어놓는다",
    "ja": {
-    "summary": "バンビ、午後2時から5時まで練習と言い逆立ち3時間かとからかわれる",
+    "summary": "読書は守っていないと正直に言うバンビが、その時間はYouTubeを見て、昼食後は「ゼルダの伝説」に夢中だと明かす",
     "keywords": [
-     "逆立ち3時間",
-     "一日の予定",
-     "夏休み計画"
+     "日課表",
+     "ゼルダ"
     ],
     "queries": [
-     "バンビ 逆立ち3時間 一日の予定",
-     "バンビ 逆立ち3時間 夏休み計画"
+     "バンビ 日課表",
+     "バンビ ゼルダ"
     ]
    },
    "en": {
-    "summary": "Bamby says practice is from 2 to 5 p.m. and is teased about a three-hour handstand",
+    "summary": "Bamby cheerfully admits he skips the reading slot for YouTube, and spends his afternoons deep in “The Legend of Zelda”",
     "keywords": [
-     "2 to 5 p.m.",
-     "three-hour handstand"
+     "vacation timetable",
+     "Zelda"
     ],
     "queries": [
-     "Bamby 2 to 5 p.m. three-hour handstand",
-     "Bamby 2 to 5 p.m."
+     "Bamby vacation timetable",
+     "Bamby Zelda"
     ]
    },
    "tw": {
-    "summary": "斑比說下午兩點到五點練習，被笑難道要倒立三小時",
+    "summary": "斑比坦白沒遵守讀書時間，都在看YouTube，午餐後則沉迷《薩爾達傳說》",
     "keywords": [
-     "兩點到五點",
-     "倒立三小時"
+     "放假時間表",
+     "薩爾達"
     ],
     "queries": [
-     "斑比 兩點到五點 倒立三小時",
-     "斑比 兩點到五點"
+     "斑比 放假時間表",
+     "斑比 薩爾達"
+    ]
+   }
+  },
+  {
+   "start": 2176,
+   "ko": "연습을 설명하던 밤비의 손목이 꺾여 버리자 하민이 물구나무를 세 시간씩 서서 그렇다고 놀린다",
+   "ja": {
+    "summary": "練習を説明していたバンビの手首が変に曲がってしまい、ハミンが3時間も逆立ちしているからだとからかう",
+    "keywords": [
+     "手首が曲がる",
+     "放送事故"
+    ],
+    "queries": [
+     "ハミン 手首が曲がる",
+     "ハミン 放送事故"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s wrist bends the wrong way as he’s describing his practice, which Hamin puts down to three hours of handstands a day",
+    "keywords": [
+     "bent wrist",
+     "glitch"
+    ],
+    "queries": [
+     "Hamin bent wrist",
+     "Hamin glitch"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說明練習時手腕突然折成怪角度，河玟調侃是因為每天倒立三小時",
+    "keywords": [
+     "手腕折彎",
+     "直播事故"
+    ],
+    "queries": [
+     "河玟 手腕折彎",
+     "河玟 直播事故"
+    ]
+   }
+  },
+  {
+   "start": 2211,
+   "ko": "커버곡 작업을 직접 배우려고 노아가 권한 장비까지 새로 산 밤비에게 하민이 노스라이팅당한 거 아니냐고 의심한다",
+   "ja": {
+    "summary": "カバー曲の作業を自分で学ぼうと、ノアに勧められた機材まで買ったバンビに、ハミンがノスライティングされたのではと疑う",
+    "keywords": [
+     "機材",
+     "ノスライティング"
+    ],
+    "queries": [
+     "バンビ 機材",
+     "バンビ ノスライティング"
+    ]
+   },
+   "en": {
+    "summary": "Bamby is learning to produce his own covers and even bought gear Noah recommended. Hamin suspects he’s been Noslighted",
+    "keywords": [
+     "gear",
+     "Noslighting"
+    ],
+    "queries": [
+     "Bamby gear",
+     "Bamby Noslighting"
+    ]
+   },
+   "tw": {
+    "summary": "斑比為了自己學做翻唱，還買了諾亞推薦的設備，河玟懷疑他是被Noslighting了",
+    "keywords": [
+     "設備",
+     "Noslighting"
+    ],
+    "queries": [
+     "斑比 設備",
+     "斑比 Noslighting"
     ]
    }
   },
@@ -864,6 +1122,43 @@
    }
   },
   {
+   "start": 2577,
+   "ko": "하민의 시간표에 씻는 시간이 없다는 예준과 밤비의 지적에 하민이 청소 시간에 몸 청소도 들어 있다고 둘러댄다",
+   "ja": {
+    "summary": "ハミンの日課表に体を洗う時間がないと指摘され、ハミンが掃除の時間に「体の掃除」も入っているとごまかす",
+    "keywords": [
+     "日課表",
+     "体の掃除"
+    ],
+    "queries": [
+     "ハミン 日課表",
+     "ハミン 体の掃除"
+    ]
+   },
+   "en": {
+    "summary": "There’s no time to wash on Hamin’s timetable. Called out on it, he claims the cleaning slot includes cleaning his body",
+    "keywords": [
+     "vacation timetable",
+     "body cleaning"
+    ],
+    "queries": [
+     "Hamin vacation timetable",
+     "Hamin body cleaning"
+    ]
+   },
+   "tw": {
+    "summary": "被藝俊和斑比發現時間表上沒有洗澡時間，河玟硬拗說打掃時間包含「打掃身體」",
+    "keywords": [
+     "放假時間表",
+     "打掃身體"
+    ],
+    "queries": [
+     "河玟 放假時間表",
+     "河玟 打掃身體"
+    ]
+   }
+  },
+  {
    "start": 2662,
    "ko": "하민이 낮잠까지 계획해 두자 부자들의 습관을 다 한다는 말을 듣는다",
    "ja": {
@@ -976,38 +1271,38 @@
   },
   {
    "start": 2906,
-   "ko": "하민이 자정부터 새벽 2시까지는 누워서 유튜브를 보며 쉰다",
+   "ko": "하루가 끝날 때까지 씻는 시간이 안 나오자 예준과 밤비가 자면서 씻냐고 묻고 하민은 진짜 잘 씻는다고 억울해한다",
    "ja": {
-    "summary": "ハミン、午前0時〜2時は横になりYouTubeを見て休む",
+    "summary": "1日の最後まで洗う時間が出てこず、イェジュンとバンビが寝ながら洗うのかと聞き、ハミンは本当にちゃんと洗っていると悔しがる",
     "keywords": [
-     "0時〜2時",
-     "YouTube"
+     "日課表",
+     "お風呂"
     ],
     "queries": [
-     "ハミン 0時〜2時 YouTube",
-     "ハミン 0時〜2時"
+     "ハミン 日課表",
+     "ハミン お風呂"
     ]
    },
    "en": {
-    "summary": "Hamin rests lying down with YouTube from midnight to 2 a.m.",
+    "summary": "The day ends with still no time to wash. Does he bathe in his sleep? they ask, as an indignant Hamin swears he’s very clean",
     "keywords": [
-     "YouTube",
-     "midnight to 2 a.m."
+     "vacation timetable",
+     "washing"
     ],
     "queries": [
-     "Hamin YouTube midnight to 2 a.m.",
-     "Hamin YouTube"
+     "Hamin vacation timetable",
+     "Hamin washing"
     ]
    },
    "tw": {
-    "summary": "河玟從午夜到凌晨兩點躺著看YouTube休息",
+    "summary": "一天排到最後都沒有洗澡時間，藝俊和斑比問是睡夢中洗嗎，河玟委屈地說真的有洗",
     "keywords": [
-     "午夜到凌晨兩點",
-     "YouTube"
+     "放假時間表",
+     "洗澡"
     ],
     "queries": [
-     "河玟 午夜到凌晨兩點 YouTube",
-     "河玟 午夜到凌晨兩點"
+     "河玟 放假時間表",
+     "河玟 洗澡"
     ]
    }
   },
@@ -1051,41 +1346,38 @@
   },
   {
    "start": 3283,
-   "ko": "예준·밤비·하민이 앞쪽에 나와 멀리뛰기를 하기로 한다",
+   "ko": "시골이니까 개구리 자세로 멀리뛰기를 하되 개구리 소리도 내지 않으면 인정하지 않는다는 규칙을 정하고 몸을 푼다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、前に出て立ち幅跳びをすることに",
+    "summary": "田舎なのでカエルの姿勢で幅跳びをし、カエルの鳴き声を出さないと記録を認めないというルールを決める",
     "keywords": [
-     "立ち幅跳び",
-     "する",
-     "運動対決"
+     "カエル跳び",
+     "ゲーム"
     ],
     "queries": [
-     "イェジュン 立ち幅跳び する",
-     "イェジュン 立ち幅跳び 運動対決"
+     "イェジュン カエル跳び",
+     "イェジュン ゲーム"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin move forward for a standing long jump contest",
+    "summary": "Country rules for the long jump. You leap like a frog, and without a ribbit it doesn’t count",
     "keywords": [
-     "standing long jump",
-     "contest",
-     "physical competition"
+     "frog jump",
+     "game"
     ],
     "queries": [
-     "Yejun standing long jump contest",
-     "Yejun standing long jump physical competition"
+     "Yejun frog jump",
+     "Yejun game"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟走到前方進行立定跳遠比賽",
+    "summary": "因為在鄉下，決定用青蛙姿勢跳遠，還規定沒發出青蛙叫聲就不算成績",
     "keywords": [
-     "立定跳遠",
-     "比賽",
-     "體能競賽"
+     "青蛙跳遠",
+     "遊戲"
     ],
     "queries": [
-     "藝俊 立定跳遠 比賽",
-     "藝俊 立定跳遠 體能競賽"
+     "藝俊 青蛙跳遠",
+     "藝俊 遊戲"
     ]
    }
   },
@@ -1129,115 +1421,113 @@
    }
   },
   {
-   "start": 3529,
-   "ko": "예준이 멀리뛰기에서 5.9라는 기록을 받는다",
+   "start": 3484,
+   "ko": "은호 흉내를 섞은 도은호구리로 뛴 예준이 5.9센티미터를 5.9미터라고 잘못 불러 세계 기록급이 된다",
    "ja": {
-    "summary": "イェジュン、立ち幅跳びで5.9の記録を取る",
+    "summary": "ウノのまねを混ぜたカエルで跳んだイェジュンの記録が、5.9センチを5.9メートルと言い間違えられてとんでもない大記録になる",
     "keywords": [
-     "立ち幅跳び",
-     "5.9",
-     "運動対決"
+     "カエル跳び",
+     "言い間違い"
     ],
     "queries": [
-     "イェジュン 立ち幅跳び 5.9",
-     "イェジュン 立ち幅跳び 運動対決"
+     "イェジュン カエル跳び",
+     "イェジュン 言い間違い"
     ]
    },
    "en": {
-    "summary": "Yejun records 5.9 in the long jump",
+    "summary": "Yejun jumps as a frog crossed with Eunho, and 5.9 centimeters gets misread as 5.9 meters, making him an instant legend",
     "keywords": [
-     "5.9",
-     "long jump"
+     "frog jump",
+     "mix-up"
     ],
     "queries": [
-     "Yejun 5.9 long jump",
-     "Yejun 5.9"
+     "Yejun frog jump",
+     "Yejun mix-up"
     ]
    },
    "tw": {
-    "summary": "藝俊在立定跳遠取得5.9的紀錄",
+    "summary": "藝俊用混入銀虎模仿的青蛙跳，5.9公分被念成5.9公尺，瞬間變成驚人紀錄",
     "keywords": [
-     "立定跳遠",
-     "5.9",
-     "體能競賽"
+     "青蛙跳遠",
+     "口誤"
     ],
     "queries": [
-     "藝俊 立定跳遠 5.9",
-     "藝俊 立定跳遠 體能競賽"
+     "藝俊 青蛙跳遠",
+     "藝俊 口誤"
     ]
    }
   },
   {
    "start": 3615,
-   "ko": "예준·밤비·하민이 기합을 넣고 뛰자 정말 효과가 있다고 감탄한다",
+   "ko": "하민이 오 개굴이라는 기합과 함께 멀리 뛰자 밤비도 똑같이 외치며 뛰어 12.6을 기록하고 기합 덕에 몸이 가벼워진다고 감탄한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、掛け声を入れて跳ぶと本当に効果があると感嘆",
+    "summary": "ハミンが「オーケロ」というかけ声で遠くまで跳ぶと、バンビも同じように叫んで12.6を記録し、かけ声で体が軽くなると感心する",
     "keywords": [
-     "掛け声",
-     "効果がある"
+     "カエル跳び",
+     "かけ声"
     ],
     "queries": [
-     "イェジュン 掛け声 効果がある",
-     "イェジュン 掛け声"
+     "バンビ カエル跳び",
+     "バンビ かけ声"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin marvel at the effect of jumping with a shout",
+    "summary": "Hamin’s “oh, ribbit” battle cry sends him flying, so Bamby tries it, hits 12.6, and swears the shout makes you lighter",
     "keywords": [
-     "effect",
-     "shout"
+     "frog jump",
+     "battle cry"
     ],
     "queries": [
-     "Yejun effect shout",
-     "Yejun effect"
+     "Bamby frog jump",
+     "Bamby battle cry"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟加上吶喊跳躍後驚嘆真的有效果",
+    "summary": "河玟喊著「喔呱」跳得很遠，斑比也跟著喊跳出12.6，讚嘆喊聲讓身體變輕",
     "keywords": [
-     "吶喊",
-     "有效果"
+     "青蛙跳遠",
+     "喊聲"
     ],
     "queries": [
-     "藝俊 吶喊 有效果",
-     "藝俊 吶喊"
+     "斑比 青蛙跳遠",
+     "斑比 喊聲"
     ]
    }
   },
   {
-   "start": 3796,
-   "ko": "하민이 개구리 점프에서 15라는 기록을 받는다",
+   "start": 3741,
+   "ko": "저 끝에 생선이 있다고 생각하라는 응원에 생선을 꺼내 먹어를 외친 하민이 개구리 점프로 15까지 날아가 1등을 한다",
    "ja": {
-    "summary": "ハミン、カエル跳びで15を記録",
+    "summary": "向こうに魚があると思えと応援されたハミンが「魚を取り出して食べろ」と叫び、カエル跳びで15まで飛んで1位になる",
     "keywords": [
      "カエル跳び",
-     "15"
+     "魚"
     ],
     "queries": [
-     "ハミン カエル跳び 15",
-     "ハミン カエル跳び"
+     "ハミン カエル跳び",
+     "ハミン 魚"
     ]
    },
    "en": {
-    "summary": "Hamin scores 15 in the frog jump",
+    "summary": "Told to picture a fish at the far end, Hamin cries “Take out the fish and eat it” and frog-leaps all the way to 15 for first place",
     "keywords": [
-     "15",
-     "frog jump"
+     "frog jump",
+     "fish"
     ],
     "queries": [
-     "Hamin 15 frog jump",
-     "Hamin 15"
+     "Hamin frog jump",
+     "Hamin fish"
     ]
    },
    "tw": {
-    "summary": "河玟在青蛙跳取得15的紀錄",
+    "summary": "被鼓勵想像終點有魚的河玟喊著「把魚拿出來吃」，青蛙跳到15拿下第一",
     "keywords": [
-     "青蛙跳",
-     "15"
+     "青蛙跳遠",
+     "魚"
     ],
     "queries": [
-     "河玟 青蛙跳 15",
-     "河玟 青蛙跳"
+     "河玟 青蛙跳遠",
+     "河玟 魚"
     ]
    }
   },
@@ -1358,43 +1648,75 @@
   },
   {
    "start": 4196,
-   "ko": "밤비가 수박씨 게임에서 잘할 것 같은 멤버로 지목된다",
+   "ko": "수박씨 아홉 개를 얼굴에 붙인 밤비가 수박을 전화기처럼 들고 엄마 전화를 받는 척하며 방송할 때 전화하지 말라고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、バンビがスイカの種ゲームで得意そうと指名される",
+    "summary": "スイカの種を9粒顔につけたバンビが、スイカを電話のように持って母からの電話に出るふりをし、配信中にかけないでと言う",
     "keywords": [
      "スイカの種",
-     "得意そう",
-     "種貼り対決"
+     "電話ごっこ"
     ],
     "queries": [
-     "イェジュン スイカの種 得意そう",
-     "イェジュン スイカの種 種貼り対決"
+     "バンビ スイカの種",
+     "バンビ 電話ごっこ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin expect Bamby to excel in the watermelon seed contest",
+    "summary": "With nine watermelon seeds on his face, Bamby answers his slice like a phone. It’s Mom, and he tells her not to call during streams",
     "keywords": [
-     "excel",
-     "watermelon seed contest",
      "watermelon seeds",
-     "seed-sticking contest"
+     "phone skit"
     ],
     "queries": [
-     "Yejun excel watermelon seed contest",
-     "Yejun excel watermelon seeds"
+     "Bamby watermelon seeds",
+     "Bamby phone skit"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟看好斑比擅長黏西瓜籽比賽",
+    "summary": "臉上黏了九顆西瓜籽的斑比，把西瓜當電話假裝接媽媽來電，說直播時別打來",
     "keywords": [
-     "黏西瓜籽",
-     "比賽",
      "西瓜籽",
-     "黏瓜籽比賽"
+     "電話情境劇"
     ],
     "queries": [
-     "藝俊 黏西瓜籽 比賽",
-     "藝俊 西瓜籽 比賽"
+     "斑比 西瓜籽",
+     "斑比 電話情境劇"
+    ]
+   }
+  },
+  {
+   "start": 4273,
+   "ko": "수박 광고가 들어올 수도 있다며 예준이 CF처럼 수박 향부터 맡고 신토불이를 외치지만 정작 얼굴에 붙은 씨는 거의 없어 꼴찌를 한다",
+   "ja": {
+    "summary": "スイカのCMが来るかもと、イェジュンがCM風に香りを嗅いで決めぜりふを言うが、肝心の種はほとんどつかず最下位になる",
+    "keywords": [
+     "スイカCM",
+     "最下位"
+    ],
+    "queries": [
+     "イェジュン スイカCM",
+     "イェジュン 最下位"
+    ]
+   },
+   "en": {
+    "summary": "Hoping for a watermelon commercial, Yejun sniffs his slice and delivers a slogan, then lands hardly any seeds and finishes last",
+    "keywords": [
+     "watermelon commercial",
+     "last place"
+    ],
+    "queries": [
+     "Yejun watermelon commercial",
+     "Yejun last place"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說說不定會有西瓜廣告上門，像拍廣告般先聞香氣再喊標語，結果幾乎沒黏到籽，墊底",
+    "keywords": [
+     "西瓜廣告",
+     "墊底"
+    ],
+    "queries": [
+     "藝俊 西瓜廣告",
+     "藝俊 墊底"
     ]
    }
   },
@@ -1442,89 +1764,120 @@
   },
   {
    "start": 4543,
-   "ko": "예준·밤비·하민이 540도 발차기까지 할 수 있느냐는 말이 나온다",
+   "ko": "다음에 풀댕이가 크면 앉아, 돌아는 물론 540도 발차기에 노아 형 물어까지 알아들을 거라고 상상한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、540度の回し蹴りもできるのかという話になる",
+    "summary": "プルデンイが大きくなったら、お座りや回れはもちろん540度キックや「ノアを噛め」まで覚えるだろうと想像する",
     "keywords": [
-     "540度",
-     "回し蹴り",
-     "子供時代"
+     "子犬",
+     "540度キック"
     ],
     "queries": [
-     "イェジュン 540度 回し蹴り",
-     "イェジュン 540度 子供時代"
+     "イェジュン 子犬",
+     "イェジュン 540度キック"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin discuss whether they can do a 540-degree kick",
+    "summary": "By next time, they imagine, Puldaengi will have learned sit, spin, a 540 kick, and “Bite Noah”",
     "keywords": [
-     "540-degree",
-     "kick",
-     "childhood memories"
+     "puppy",
+     "540 kick"
     ],
     "queries": [
-     "Yejun 540-degree kick",
-     "Yejun 540-degree childhood memories"
+     "Yejun puppy",
+     "Yejun 540 kick"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟聊到是否會540度旋踢",
+    "summary": "大家想像Puldaengi長大後，不只會坐下轉圈，還會540度迴旋踢和「咬諾亞哥」",
     "keywords": [
-     "540 度",
-     "旋踢",
-     "童年回憶"
+     "小狗",
+     "540度踢"
     ],
     "queries": [
-     "藝俊 540 度 旋踢",
-     "藝俊 540 度 童年回憶"
+     "藝俊 小狗",
+     "藝俊 540度踢"
+    ]
+   }
+  },
+  {
+   "start": 4664,
+   "ko": "어릴 때 곤충 이야기에 하민은 시골 화장실 앞에서 장수풍뎅이를 잡았다고 하고 밤비는 몸을 만 콩벌레를 비비탄 총알로 착각했다고 한다",
+   "ja": {
+    "summary": "子供の頃の虫の話で、ハミンは田舎のトイレの前でカブトムシを捕まえたと言い、バンビは丸まったダンゴムシをBB弾と勘違いしたと話す",
+    "keywords": [
+     "カブトムシ",
+     "ダンゴムシ"
+    ],
+    "queries": [
+     "ハミン カブトムシ",
+     "ハミン ダンゴムシ"
+    ]
+   },
+   "en": {
+    "summary": "On childhood bugs, Hamin caught a rhinoceros beetle outside a country toilet, and Bamby took a curled-up pill bug for a BB pellet",
+    "keywords": [
+     "beetle",
+     "pill bug"
+    ],
+    "queries": [
+     "Hamin beetle",
+     "Hamin pill bug"
+    ]
+   },
+   "tw": {
+    "summary": "聊到童年昆蟲，河玟說在鄉下廁所前抓過獨角仙，斑比則把縮成球的鼠婦誤認成BB彈",
+    "keywords": [
+     "獨角仙",
+     "鼠婦"
+    ],
+    "queries": [
+     "河玟 獨角仙",
+     "河玟 鼠婦"
     ]
    }
   },
   {
    "start": 4774,
-   "ko": "예준·밤비·하민이 말랑한 지우개가 맛있어 보여 씹어 본 경험을 나눈다",
+   "ko": "하민은 종이가 은근 맛있다고 하고 밤비는 말랑한 지우개가 젤리처럼 맛있어 보여 씹었다가 토할 뻔했다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、柔らかい消しゴムがおいしそうでかんだ経験を語る",
+    "summary": "ハミンは紙が意外とおいしいと言い、バンビは柔らかい消しゴムがゼリーのようにおいしそうで噛んだら吐きそうになったと言う",
     "keywords": [
      "消しゴム",
-     "かんだ",
-     "子供時代"
+     "紙"
     ],
     "queries": [
-     "イェジュン 消しゴム かんだ",
-     "イェジュン 消しゴム 子供時代"
+     "バンビ 消しゴム",
+     "バンビ 紙"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin share experiences of chewing soft erasers because they looked tasty",
+    "summary": "Hamin says paper is oddly tasty. Bamby once chewed an eraser because it looked like jelly, and nearly threw up",
     "keywords": [
-     "chewing",
-     "erasers",
-     "childhood memories"
+     "eraser",
+     "paper"
     ],
     "queries": [
-     "Yejun chewing erasers",
-     "Yejun chewing childhood memories"
+     "Bamby eraser",
+     "Bamby paper"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟聊到小時候覺得柔軟橡皮擦看起來好吃而咬過",
+    "summary": "河玟說紙意外好吃，斑比說軟橡皮擦看起來像果凍很好吃，咬下去差點吐出來",
     "keywords": [
      "橡皮擦",
-     "咬過",
-     "童年回憶"
+     "紙"
     ],
     "queries": [
-     "藝俊 橡皮擦 咬過",
-     "藝俊 橡皮擦 童年回憶"
+     "斑比 橡皮擦",
+     "斑比 紙"
     ]
    }
   },
   {
    "start": 4844,
-   "ko": "예준·밤비·하민이 개미에서 시큼한 냄새가 난다고 말한다",
+   "ko": "개미는 못 먹겠다는 이야기에 예준이 개미를 잡고 나서 손 냄새를 맡으면 시큼하다고 알려 준다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、アリから酸っぱいにおいがすると言う",
+    "summary": "アリは食べられないという話に、イェジュンがアリを捕まえた後の手は酸っぱい匂いがすると教える",
     "keywords": [
      "アリ",
      "酸っぱいにおい",
@@ -1536,7 +1889,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin say ants have a sour smell",
+    "summary": "Nobody will admit to eating ants, but Yejun reports that your hand smells sour after catching one",
     "keywords": [
      "ants",
      "sour smell",
@@ -1548,7 +1901,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟說螞蟻有酸味",
+    "summary": "聊到吃螞蟻，藝俊說抓完螞蟻聞手會有酸酸的味道",
     "keywords": [
      "螞蟻",
      "酸味",
@@ -1562,87 +1915,120 @@
   },
   {
    "start": 4876,
-   "ko": "예준·밤비·하민이 어릴 때 손톱에 봉숭아 물을 들여 봤는지 묻는다",
+   "ko": "봉숭아 물들이기를 이야기하던 밤비가 복숭아뼈를 봉숭아뼈라고 헷갈리고 왜 복숭아뼈라고 부르는지 셋이 진지하게 따진다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、子供の頃爪をホウセンカで染めたことがあるか尋ねる",
+    "summary": "ホウセンカ（ポンスンア）の爪染めの話から、バンビがくるぶしの「桃（ポクスンア）の骨」と混同し、なぜ桃なのかを3人で真剣に考える",
     "keywords": [
      "ホウセンカ",
-     "染めた",
-     "子供時代"
+     "言葉の混同"
     ],
     "queries": [
-     "イェジュン ホウセンカ 染めた",
-     "イェジュン ホウセンカ 子供時代"
+     "バンビ ホウセンカ",
+     "バンビ 言葉の混同"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin ask if they dyed their nails with balsam flowers as children",
+    "summary": "Talk of dyeing nails with balsam flowers, “bongsunga,” has Bamby mixing it up with peach, “boksunga,” and the Korean word for ankle bone",
     "keywords": [
-     "dyed their nails",
-     "balsam flowers",
-     "childhood memories"
+     "balsam flower",
+     "word mix-up"
     ],
     "queries": [
-     "Yejun dyed their nails balsam flowers",
-     "Yejun dyed their nails childhood memories"
+     "Bamby balsam flower",
+     "Bamby word mix-up"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟問小時候是否用鳳仙花染指甲",
+    "summary": "聊到用鳳仙花（bongsunga）染指甲，斑比和桃子（boksunga）以及腳踝骨的說法全搞混，三人認真討論為何叫桃子骨",
     "keywords": [
      "鳳仙花",
-     "染指甲",
-     "童年回憶"
+     "搞混"
     ],
     "queries": [
-     "藝俊 鳳仙花 染指甲",
-     "藝俊 鳳仙花 童年回憶"
+     "斑比 鳳仙花",
+     "斑比 搞混"
     ]
    }
   },
   {
-   "start": 5123,
-   "ko": "예준·밤비·하민이 해가 바뀌는 시간을 자연의 법칙으로 설명한다",
+   "start": 5068,
+   "ko": "구름은 커피포트 수증기 같은 거라고 설명하던 하민이 그럼 집에는 왜 구름이 안 생기냐는 밤비의 질문에 말문이 막혀 이과생을 구한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、日が変わる時間を自然の法則として説明",
+    "summary": "雲はポットの湯気のようなものだと説明したハミンが、ではなぜ家に雲ができないのかとバンビに聞かれて言葉に詰まり、理系を募集する羽目になる",
     "keywords": [
-     "自然の法則",
-     "夏の夜",
-     "田舎背景"
+     "雲",
+     "科学教室"
     ],
     "queries": [
-     "イェジュン 自然の法則 夏の夜",
-     "イェジュン 自然の法則 田舎背景"
+     "ハミン 雲",
+     "ハミン 科学教室"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin explain the change in daylight as a law of nature",
+    "summary": "Clouds are like steam from a kettle, explains Hamin. So why are there none in the house? asks Bamby, and the science class is stumped",
     "keywords": [
-     "change in daylight",
-     "law of nature"
+     "clouds",
+     "science class"
     ],
     "queries": [
-     "Yejun change in daylight law of nature",
-     "Yejun change in daylight"
+     "Hamin clouds",
+     "Hamin science class"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟以自然法則解釋日夜變化的時間",
+    "summary": "河玟解釋雲就像熱水壺的水蒸氣，斑比問那家裡怎麼沒有雲，他答不出來，只好徵求理科生",
     "keywords": [
-     "自然法則",
-     "日夜變化"
+     "雲",
+     "科學教室"
     ],
     "queries": [
-     "藝俊 自然法則 日夜變化",
-     "藝俊 自然法則"
+     "河玟 雲",
+     "河玟 科學教室"
+    ]
+   }
+  },
+  {
+   "start": 5183,
+   "ko": "해가 지고 있다는 말에 하민이 해가 졌으니 우리가 이겼다고 하자 밤비는 그럼 해가 뜨면 우리는 지는 거냐며 걱정한다",
+   "ja": {
+    "summary": "日が沈む（負ける）と聞いて、ハミンが太陽が負けたから僕らの勝ちだと言い、バンビはじゃあ日が昇ったら負けるのかと心配する",
+    "keywords": [
+     "日没",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ハミン 日没",
+     "ハミン ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "In Korean the sun “loses” when it sets, so Hamin declares victory, and Bamby frets about what happens at sunrise",
+    "keywords": [
+     "sunset",
+     "pun"
+    ],
+    "queries": [
+     "Hamin sunset",
+     "Hamin pun"
+    ]
+   },
+   "tw": {
+    "summary": "韓文的「日落」和「輸」同字，河玟說太陽輸了所以我們贏，斑比擔心那日出時就換我們輸嗎",
+    "keywords": [
+     "日落",
+     "諧音梗"
+    ],
+    "queries": [
+     "河玟 日落",
+     "河玟 諧音梗"
     ]
    }
   },
   {
    "start": 5306,
-   "ko": "예준·밤비·하민이 밤에 들을 음악을 위해 블루투스 스피커를 가져왔다고 한다",
+   "ko": "예준이 핵인싸 아이템이라며 블루투스 스피커를 꺼내고 밤비는 시골이라 민원 걱정이 없어서 좋다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、夜の音楽用にBluetoothスピーカーを持参したと話す",
+    "summary": "イェジュンが人気者の必須アイテムだとBluetoothスピーカーを取り出し、バンビは田舎だから苦情の心配がなくていいと言う",
     "keywords": [
      "Bluetoothスピーカー",
      "持参した"
@@ -1653,7 +2039,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin say they brought a Bluetooth speaker for nighttime music",
+    "summary": "Yejun produces a Bluetooth speaker, “the ultimate insider item,” and Bamby is glad there are no neighbors out here to complain",
     "keywords": [
      "Bluetooth speaker",
      "nighttime music"
@@ -1664,7 +2050,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟說為夜晚聽歌帶了藍牙喇叭",
+    "summary": "藝俊拿出人氣王必備的藍牙喇叭，斑比說在鄉下不用怕被鄰居投訴真好",
     "keywords": [
      "藍牙喇叭",
      "夜間音樂"
@@ -1714,39 +2100,113 @@
    }
   },
   {
-   "start": 5523,
-   "ko": "예준·밤비·하민이 누가 가장 맏형 같은지 말투를 비교한다",
+   "start": 5470,
+   "ko": "상남자라는 하민이 플리가 바람 못 피우게 해야겠다고 했더니 밤비가 믿음 없이는 사랑을 할 수 없다고 훈수한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、誰が一番長男らしいか話し方を比べる",
+    "summary": "男らしいハミンがPLLIに浮気させないようにしないとと言うと、バンビが信頼なしに愛はできないと諭す",
     "keywords": [
-     "長男らしい",
-     "話し方"
+     "浮気禁止",
+     "信頼"
     ],
     "queries": [
-     "イェジュン 長男らしい 話し方",
-     "イェジュン 長男らしい"
+     "ハミン 浮気禁止",
+     "ハミン 信頼"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin compare speech styles to see who seems most like the eldest brother",
+    "summary": "Self-styled tough guy Hamin wants to make sure PLLI never stray, and Bamby counsels that there’s no love without trust",
     "keywords": [
-     "speech styles",
-     "eldest brother"
+     "no straying",
+     "trust"
     ],
     "queries": [
-     "Yejun speech styles eldest brother",
-     "Yejun speech styles"
+     "Hamin no straying",
+     "Hamin trust"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟比較說話語氣看誰最有大哥風範",
+    "summary": "自稱猛男的河玟說要讓PLLI不敢變心，斑比勸他沒有信任就沒有愛",
     "keywords": [
-     "說話語氣",
-     "大哥風範"
+     "不准變心",
+     "信任"
     ],
     "queries": [
-     "藝俊 說話語氣 大哥風範",
-     "藝俊 說話語氣"
+     "河玟 不准變心",
+     "河玟 信任"
+    ]
+   }
+  },
+  {
+   "start": 5513,
+   "ko": "가운데 앉은 하민이 자기가 제일 맏형 같은 느낌이 없지 않아 있지 않냐고 하자 셋이 없지 않아 있지 않지 않냐며 말을 꼬다가 야자타임으로 넘어간다",
+   "ja": {
+    "summary": "真ん中に座ったハミンが、自分が一番年上に見えなくもなくないかと言い、3人で否定を重ねて混乱したまま、ため口タイムに突入する",
+    "keywords": [
+     "ため口タイム",
+     "言葉遊び"
+    ],
+    "queries": [
+     "ハミン ため口タイム",
+     "ハミン 言葉遊び"
+    ]
+   },
+   "en": {
+    "summary": "Seated in the middle, Hamin asks if he doesn’t not seem like the eldest. The double negatives pile up until they just swap ages and drop honorifics",
+    "keywords": [
+     "honorifics off",
+     "double negatives"
+    ],
+    "queries": [
+     "Hamin honorifics off",
+     "Hamin double negatives"
+    ]
+   },
+   "tw": {
+    "summary": "坐在中間的河玟問自己是不是不無像大哥的感覺，三人越講越多重否定，最後直接進入輩分對調時間",
+    "keywords": [
+     "輩分對調",
+     "繞口令"
+    ],
+    "queries": [
+     "河玟 輩分對調",
+     "河玟 繞口令"
+    ]
+   }
+  },
+  {
+   "start": 5584,
+   "ko": "야자타임에 형이 된 밤비가 예준에게 날씨 좀 하고 오라고 시키고 바람이 차다며 단도리를 잘했어야지 하고 혼낸다",
+   "ja": {
+    "summary": "ため口タイムで兄になったバンビが、イェジュンに天気を何とかしてこいと命じ、風が冷たい、準備がなっていないと叱る",
+    "keywords": [
+     "ため口タイム",
+     "天気"
+    ],
+    "queries": [
+     "バンビ ため口タイム",
+     "バンビ 天気"
+    ]
+   },
+   "en": {
+    "summary": "Playing the elder, Bamby orders Yejun to go fix the weather, then scolds him because it’s still too chilly",
+    "keywords": [
+     "honorifics off",
+     "weather"
+    ],
+    "queries": [
+     "Bamby honorifics off",
+     "Bamby weather"
+    ]
+   },
+   "tw": {
+    "summary": "輩分對調當上哥哥的斑比，命令藝俊去處理天氣，又嫌風太冷罵他沒準備好",
+    "keywords": [
+     "輩分對調",
+     "天氣"
+    ],
+    "queries": [
+     "斑比 輩分對調",
+     "斑比 天氣"
     ]
    }
   },
@@ -1864,38 +2324,38 @@
   },
   {
    "start": 5772,
-   "ko": "예준·밤비·하민이 지금 받는 사랑과 행복을 더 길게 이어 가고 싶다는 마음을 나눈다",
+   "ko": "이 사랑을 받아도 되는지, 어떻게 오래 이어 갈지 고민하던 밤비가 플리는 있는 그대로의 자신을 좋아해 줄 것 같아 감사하게만 생각하기로 했다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、今の愛と幸せをもっと長く続けたいと語り合う",
+    "summary": "この愛を受けていいのか、どう長く続けるかと悩んでいたバンビが、PLLIはありのままの自分を好きでいてくれそうだから感謝だけしようと決めたと話す",
     "keywords": [
-     "愛と幸せ",
-     "長く続けたい"
+     "本音",
+     "感謝"
     ],
     "queries": [
-     "イェジュン 愛と幸せ 長く続けたい",
-     "イェジュン 愛と幸せ"
+     "バンビ 本音",
+     "バンビ 感謝"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin share wanting their current love and happiness to last longer",
+    "summary": "Bamby used to worry about deserving all this love and making it last. Now he trusts PLLI to like him as he is, and just feels grateful",
     "keywords": [
-     "love and happiness",
-     "last longer"
+     "heartfelt",
+     "gratitude"
     ],
     "queries": [
-     "Yejun love and happiness last longer",
-     "Yejun love and happiness"
+     "Bamby heartfelt",
+     "Bamby gratitude"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟彼此分享希望如今愛與幸福延續更久的心情",
+    "summary": "斑比曾煩惱自己配不配得上這份愛、如何長久，後來覺得PLLI會喜歡原本的他，決定只要心懷感謝",
     "keywords": [
-     "愛與幸福",
-     "延續更久"
+     "真心話",
+     "感謝"
     ],
     "queries": [
-     "藝俊 愛與幸福 延續更久",
-     "藝俊 愛與幸福"
+     "斑比 真心話",
+     "斑比 感謝"
     ]
    }
   },
@@ -2241,6 +2701,43 @@
    }
   },
   {
+   "start": 6794,
+   "ko": "별을 보며 감동적인 소감을 나누던 밤비가 조금 전까지 개구리 자세로 뛰다가 이런 얘기를 하는 게 맞나 싶다고 한다",
+   "ja": {
+    "summary": "星を見ながら感動的な感想を語っていたバンビが、さっきまでカエルの格好で跳んでいたのにこんな話をしていいのかと言う",
+    "keywords": [
+     "感想",
+     "カエル"
+    ],
+    "queries": [
+     "バンビ 感想",
+     "バンビ カエル"
+    ]
+   },
+   "en": {
+    "summary": "Amid heartfelt reflections under the stars, Bamby wonders if it’s right, when they were hopping like frogs not long ago",
+    "keywords": [
+     "closing thoughts",
+     "frog"
+    ],
+    "queries": [
+     "Bamby closing thoughts",
+     "Bamby frog"
+    ]
+   },
+   "tw": {
+    "summary": "在星空下分享感人心得時，斑比說剛剛還用青蛙姿勢跳來跳去，現在講這些合適嗎",
+    "keywords": [
+     "感言",
+     "青蛙"
+    ],
+    "queries": [
+     "斑比 感言",
+     "斑比 青蛙"
+    ]
+   }
+  },
+  {
    "start": 6838,
    "ko": "예준·밤비·하민이 이번 방송은 순간순간이 다 캡처 사진이라고 한다",
    "ja": {
@@ -2316,38 +2813,75 @@
   },
   {
    "start": 7107,
-   "ko": "예준·밤비·하민이 칼국수를 먹다 땀 흘리는 느낌이라고 표현한다",
+   "ko": "밤비가 땀인지 빗물인지 흘러내리는 은호의 콘셉트 사진을 보고 뜨거운 칼국수를 먹다가 땀 흘리는 것 같다고 놀린다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、カルグクスを食べて汗をかくような感覚と表現",
+    "summary": "バンビがしずくの流れるウノのコンセプト写真を見て、熱いカルグクスを食べて汗をかいているようだとからかう",
     "keywords": [
-     "汗をかく",
-     "感覚"
+     "コンセプト写真",
+     "カルグクス"
     ],
     "queries": [
-     "イェジュン 汗をかく 感覚",
-     "イェジュン 汗をかく"
+     "バンビ コンセプト写真",
+     "バンビ カルグクス"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin describe a feeling of sweating while eating kalguksu",
+    "summary": "Of Eunho’s dripping-wet concept photo, Bamby says he looks like he’s sweating over a hot bowl of kalguksu",
     "keywords": [
-     "sweating",
+     "concept photo",
      "kalguksu"
     ],
     "queries": [
-     "Yejun sweating kalguksu",
-     "Yejun sweating"
+     "Bamby concept photo",
+     "Bamby kalguksu"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟形容像吃刀切麵時流汗的感覺",
+    "summary": "斑比調侃銀虎滴著水珠的概念照，像在吃熱騰騰的刀削麵吃到流汗",
     "keywords": [
-     "刀切麵",
-     "流汗"
+     "概念照",
+     "刀削麵"
     ],
     "queries": [
-     "藝俊 刀切麵 流汗",
-     "藝俊 刀切麵"
+     "斑比 概念照",
+     "斑比 刀削麵"
+    ]
+   }
+  },
+  {
+   "start": 7133,
+   "ko": "밤비와 하민이 평양냉면을 먹으러 갔다가 놀이공원보다 줄이 길어서 못 먹고 돌아왔다며 다음에 다 같이 가자고 한다",
+   "ja": {
+    "summary": "バンビとハミンが平壌冷麺を食べに行ったが、遊園地より列が長くて食べられなかったと言い、次はみんなで行こうと話す",
+    "keywords": [
+     "平壌冷麺",
+     "行列"
+    ],
+    "queries": [
+     "ハミン 平壌冷麺",
+     "ハミン 行列"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin went out for Pyongyang naengmyeon, found a line longer than any theme park’s, and gave up. Next time they’ll all go",
+    "keywords": [
+     "Pyongyang naengmyeon",
+     "long line"
+    ],
+    "queries": [
+     "Hamin Pyongyang naengmyeon",
+     "Hamin long line"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和河玟去吃平壤冷麵，排隊比遊樂園還長只好放棄，約好下次大家一起去",
+    "keywords": [
+     "平壤冷麵",
+     "排隊"
+    ],
+    "queries": [
+     "河玟 平壤冷麵",
+     "河玟 排隊"
     ]
    }
   },

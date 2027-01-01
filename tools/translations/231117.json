@@ -123,6 +123,43 @@
    }
   },
   {
+   "start": 457,
+   "ko": "스포 아니냐는 의심이 이어지자 예준과 밤비가 산타는 없다고 몇 번이나 강조하며 친친 라디오에서는 있는 척했을 뿐이라고 한다",
+   "ja": {
+    "summary": "ネタバレではと疑われ続けるイェジュンとバンビが、サンタはいないと何度も強調し、「親しい友達」ラジオではいるふりをしただけだと言う",
+    "keywords": [
+     "サンタ",
+     "ネタバレ"
+    ],
+    "queries": [
+     "イェジュン サンタ",
+     "イェジュン ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "Accused of dropping spoilers, Yejun and Bamby insist again and again that there is no Santa. On “Close Friend” radio, they’d only pretended",
+    "keywords": [
+     "Santa",
+     "spoiler"
+    ],
+    "queries": [
+     "Yejun Santa",
+     "Yejun spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "一直被懷疑在爆雷，藝俊和斑比反覆強調世上沒有聖誕老人，說在廣播時只是假裝有",
+    "keywords": [
+     "聖誕老人",
+     "爆雷"
+    ],
+    "queries": [
+     "藝俊 聖誕老人",
+     "藝俊 爆雷"
+    ]
+   }
+  },
+  {
    "start": 559,
    "ko": "예준이 Do It 챌린지를 빠르게 따서 가르쳐 준 사람이 밤비라고 밝힌다",
    "ja": {
@@ -199,6 +236,43 @@
     "queries": [
      "藝俊 韓國大學入學考試 高三生",
      "斑比 韓國大學入學考試 重考生"
+    ]
+   }
+  },
+  {
+   "start": 782,
+   "ko": "오늘 생일이라는 댓글이 쏟아지자 밤비가 증거가 필요하다고 하고 예준은 신분증이나 학생증이라도 받아야 하는 거 아니냐고 한다",
+   "ja": {
+    "summary": "今日が誕生日だというコメントが殺到し、バンビが証拠が必要だと言い、イェジュンは身分証か学生証でももらうべきかと言う",
+    "keywords": [
+     "誕生日",
+     "証拠"
+    ],
+    "queries": [
+     "バンビ 誕生日",
+     "バンビ 証拠"
+    ]
+   },
+   "en": {
+    "summary": "Suddenly everyone in the comments has a birthday today. We’ll need proof, says Bamby. ID or a student card? suggests Yejun",
+    "keywords": [
+     "birthday",
+     "proof"
+    ],
+    "queries": [
+     "Bamby birthday",
+     "Bamby proof"
+    ]
+   },
+   "tw": {
+    "summary": "留言湧入一堆「今天是我生日」，斑比說需要證據，藝俊說是不是該查身分證或學生證",
+    "keywords": [
+     "生日",
+     "證據"
+    ],
+    "queries": [
+     "斑比 生日",
+     "斑比 證據"
     ]
    }
   },
@@ -404,41 +478,38 @@
   },
   {
    "start": 1330,
-   "ko": "예준이 물을 마실 때마다 입 모양을 가려 줄 효과를 넣어 달라고 한다",
+   "ko": "물 마시는 자기 입 모양이 민물고기 같다는 예준이 모니터링하고 충격받았다며 물을 마실 때마다 화면을 가려 줄 효과를 넣어 달라고 한다",
    "ja": {
-    "summary": "イェジュンが水を飲むたびに口元が見えないよう、スタッフに特殊効果を一つずつ入れてほしいと頼む",
+    "summary": "水を飲む自分の口元が淡水魚みたいだと言うイェジュンが、モニタリングして衝撃を受けたので飲むたびに隠すエフェクトを入れてほしいと頼む",
     "keywords": [
-     "水を飲む",
-     "口元を隠す",
-     "特殊効果"
+     "水を飲む口元",
+     "淡水魚"
     ],
     "queries": [
-     "イェジュン 水を飲む 口元を隠す",
-     "イェジュン 水を飲む 特殊効果"
+     "イェジュン 水を飲む口元",
+     "イェジュン 淡水魚"
     ]
    },
    "en": {
-    "summary": "Yejun asks the production staff to add a visual effect every time he drinks water so his mouth shape is hidden",
+    "summary": "Reviewing the footage, Yejun was horrified to find his mouth looks like a freshwater fish’s when he drinks. Could they add an effect to cover it every time?",
     "keywords": [
-     "Drinking water",
-     "Hidden mouth",
-     "Visual effect"
+     "drinking water",
+     "fish mouth"
     ],
     "queries": [
-     "Yejun Drinking water Hidden mouth",
-     "Yejun Drinking water Visual effect"
+     "Yejun drinking water",
+     "Yejun fish mouth"
     ]
    },
    "tw": {
-    "summary": "藝俊拜託工作人員在自己每次喝水的時候都加上一個特效，讓觀眾看不到喝水時的嘴型",
+    "summary": "藝俊說回看影片發現自己喝水的嘴型像淡水魚，大受打擊，拜託每次喝水時加特效遮住",
     "keywords": [
-     "喝水",
-     "遮住嘴型",
-     "特效"
+     "喝水嘴型",
+     "淡水魚"
     ],
     "queries": [
-     "藝俊 喝水 遮住嘴型",
-     "藝俊 喝水 特效"
+     "藝俊 喝水嘴型",
+     "藝俊 淡水魚"
     ]
    }
   },
@@ -603,42 +674,39 @@
    }
   },
   {
-   "start": 2024,
-   "ko": "예준과 밤비가 하루 24시간 내내 알림이 오던 상황을 돌아본다",
+   "start": 1972,
+   "ko": "멤버들의 버블을 모두 구독하던 예준이 24시간 내내 알림이 울려서 결국 해지했다고 밝힌다",
    "ja": {
-    "summary": "イェジュンとバンビが5人の連絡で一日24時間ずっと通知が届いていたことを振り返り、時間帯ごとの話をする",
+    "summary": "メンバー全員のbubbleを購読していたイェジュンが、24時間ずっと通知が来るのでついに解約したと明かす",
     "keywords": [
-     "24時間の通知",
-     "メッセージ通知",
-     "時間帯"
+     "bubble",
+     "解約"
     ],
     "queries": [
-     "イェジュン 24時間の通知 メッセージ通知",
-     "バンビ 24時間の通知 時間帯"
+     "イェジュン bubble",
+     "イェジュン 解約"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby recall receiving message notifications from the five members throughout the entire 24-hour day, including early mornings",
+    "summary": "Yejun had been subscribed to every member’s bubble. With notifications going off 24 hours a day, he’s finally canceled, he reveals",
     "keywords": [
-     "24-hour notifications",
-     "Message alerts",
-     "Time of day"
+     "bubble",
+     "unsubscribed"
     ],
     "queries": [
-     "Yejun 24-hour notifications Message alerts",
-     "Bamby 24-hour notifications Time of day"
+     "Yejun bubble",
+     "Yejun unsubscribed"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比回顧五位成員傳訊息的情況，笑說通知從早到晚甚至凌晨，整整24小時都沒停過",
+    "summary": "藝俊原本訂閱了所有成員的bubble，因為24小時通知響不停，終於取消訂閱",
     "keywords": [
-     "24小時通知",
-     "訊息通知",
-     "凌晨"
+     "bubble",
+     "取消訂閱"
     ],
     "queries": [
-     "藝俊 24小時通知 訊息通知",
-     "斑比 24小時通知 凌晨"
+     "藝俊 bubble",
+     "藝俊 取消訂閱"
     ]
    }
   },
@@ -807,6 +875,43 @@
    }
   },
   {
+   "start": 2472,
+   "ko": "해산물을 먹으러 수산 시장에 자주 가지 않냐는 밤비에게 예준이 유통 과정을 안 거치고 바로 항구로 간다며 스케일이 다르다고 한다",
+   "ja": {
+    "summary": "海産物を食べに水産市場へよく行くのではと聞くバンビに、イェジュンが流通を通さず直接港へ行くのだとスケールの違いを見せつける",
+    "keywords": [
+     "海産物",
+     "港"
+    ],
+    "queries": [
+     "イェジュン 海産物",
+     "イェジュン 港"
+    ]
+   },
+   "en": {
+    "summary": "You must go to the fish market a lot, says Bamby. Yejun skips the middleman and heads straight to the harbor. It’s a matter of scale",
+    "keywords": [
+     "seafood",
+     "harbor"
+    ],
+    "queries": [
+     "Yejun seafood",
+     "Yejun harbor"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問藝俊是不是常去海鮮市場，藝俊說不經過通路、直接去港口，規模不一樣",
+    "keywords": [
+     "海鮮",
+     "港口"
+    ],
+    "queries": [
+     "藝俊 海鮮",
+     "藝俊 港口"
+    ]
+   }
+  },
+  {
    "start": 2556,
    "ko": "예준과 밤비가 논산이라는 산도 있냐며 플리들의 댓글에 반응한다",
    "ja": {
@@ -847,6 +952,43 @@
    }
   },
   {
+   "start": 2626,
+   "ko": "술 이야기를 하다 교복 입고 무슨 소리냐는 지적을 받은 예준과 밤비가 놀이동산에서도 교복을 입지 않냐며 둘러대고 밤비는 아직 열일곱 살이라고 한다",
+   "ja": {
+    "summary": "お酒の話をしていて制服姿で何を言うのかと突っ込まれたイェジュンとバンビが、遊園地でも制服を着るでしょうとごまかし、バンビはまだ17歳だと言う",
+    "keywords": [
+     "制服",
+     "言い訳"
+    ],
+    "queries": [
+     "バンビ 制服",
+     "バンビ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Chatting about drinking in school uniforms? The comments object. People wear them to theme parks too, they bluff, and Bamby claims he’s still 17",
+    "keywords": [
+     "school uniform",
+     "excuses"
+    ],
+    "queries": [
+     "Bamby school uniform",
+     "Bamby excuses"
+    ]
+   },
+   "tw": {
+    "summary": "聊起喝酒時被吐槽「穿著校服說什麼呢」，藝俊和斑比辯說去遊樂園也會穿校服，斑比還說自己才17歲",
+    "keywords": [
+     "校服",
+     "藉口"
+    ],
+    "queries": [
+     "斑比 校服",
+     "斑比 藉口"
+    ]
+   }
+  },
+  {
    "start": 2744,
    "ko": "예준과 밤비가 빗살무늬토기가 아주 오래된 것이라며 한국사 지식을 꺼낸다",
    "ja": {
@@ -883,6 +1025,43 @@
     "queries": [
      "藝俊 櫛目紋陶器 新石器時代",
      "斑比 櫛目紋陶器 韓國歷史"
+    ]
+   }
+  },
+  {
+   "start": 2833,
+   "ko": "예준의 길티 챌린지에 느낌이 부족하다는 밤비가 헬렐레를 한 스푼 추가하라고 처방하고 예준은 조미료를 쳐서 완성하겠다고 한다",
+   "ja": {
+    "summary": "イェジュンの「Guilty」チャレンジは雰囲気が足りないと言うバンビが、「ヘルレレ」とした脱力感をひとさじ加えるよう処方し、イェジュンは調味料で完成させると答える",
+    "keywords": [
+     "「Guilty」",
+     "味付け"
+    ],
+    "queries": [
+     "バンビ 「Guilty」",
+     "バンビ 味付け"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s “Guilty” challenge lacks feel, says Bamby, prescribing a spoonful of loose, woozy swagger. I’ll season it to perfection, replies Yejun",
+    "keywords": [
+     "Guilty",
+     "seasoning"
+    ],
+    "queries": [
+     "Bamby Guilty",
+     "Bamby seasoning"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說藝俊的〈Guilty〉挑戰少了味道，開出「加一匙迷茫感」的處方，藝俊說會加調味料完成",
+    "keywords": [
+     "〈Guilty〉",
+     "調味"
+    ],
+    "queries": [
+     "斑比 〈Guilty〉",
+     "斑比 調味"
     ]
    }
   },
@@ -1288,124 +1467,149 @@
   },
   {
    "start": 4553,
-   "ko": "예준과 밤비가 과일을 구역별로 나열하는 전략을 제안한다",
+   "ko": "수박 게임에서 과일이 어디로 굴러가든 밤비가 전부 의도한 바라고 우긴다",
    "ja": {
-    "summary": "イェジュンとバンビが『スイカゲーム』で果物を種類や区画ごとに整理し、順番に並べる作戦を提案する",
+    "summary": "『スイカゲーム』で果物がどこへ転がっても、バンビがすべて意図どおりだと言い張る",
     "keywords": [
-     "スイカゲーム",
-     "区画分け",
-     "果物の整理"
+     "『スイカゲーム』",
+     "強がり"
     ],
     "queries": [
-     "イェジュン スイカゲーム 区画分け",
-     "バンビ スイカゲーム 果物の整理"
+     "バンビ 『スイカゲーム』",
+     "バンビ 強がり"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby propose a placement strategy for “Suika Game,” arranging fruits by dividing the board into separate sections",
+    "summary": "No matter where the fruit rolls in the Suika Game, Bamby insists it’s exactly as he intended",
     "keywords": [
      "Suika Game",
-     "Separate sections",
-     "Fruit arrangement"
+     "all planned"
     ],
     "queries": [
-     "Yejun Suika Game Separate sections",
-     "Bamby Suika Game Fruit arrangement"
+     "Bamby Suika Game",
+     "Bamby all planned"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比提出《西瓜遊戲》的新策略，把遊戲區域劃分成不同區塊，再依序排列放下的水果",
+    "summary": "《西瓜遊戲》裡水果不管滾到哪，斑比都堅稱是故意的",
     "keywords": [
      "西瓜遊戲",
-     "分區排列",
-     "水果整理"
+     "逞強"
     ],
     "queries": [
-     "藝俊 西瓜遊戲 分區排列",
-     "斑比 西瓜遊戲 水果整理"
+     "斑比 西瓜遊戲",
+     "斑比 逞強"
     ]
    }
   },
   {
    "start": 4720,
-   "ko": "예준과 밤비가 과일을 좋아해 한 번에 한 상자를 먹는다고 한다",
+   "ko": "과일을 너무 좋아하는 밤비가 복숭아 한 박스를 한 번에 먹어 치워 엄마가 질색한다고 한다",
    "ja": {
-    "summary": "イェジュンとバンビが果物の好みを話す中で、桃などの果物が大好きで一箱を一度に食べることもあると語る",
+    "summary": "果物が大好きなバンビが、ひと箱を一度に食べてしまうので母に嫌がられると話す",
     "keywords": [
-     "果物一箱",
-     "桃",
-     "果物の好み",
-     "スイカゲーム"
+     "果物",
+     "ひと箱"
     ],
     "queries": [
-     "バンビ 果物一箱 桃",
-     "イェジュン 果物一箱 果物の好み"
+     "バンビ 果物",
+     "バンビ ひと箱"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby discuss their love of fruit, mentioning peaches as a favorite and saying an entire box can be eaten at once",
+    "summary": "Bamby loves fruit so much he’ll finish a whole box in one sitting, to his mom’s despair",
     "keywords": [
-     "Box of fruit",
-     "Peaches",
-     "Fruit preferences",
-     "Suika Game"
+     "fruit",
+     "a whole box"
     ],
     "queries": [
-     "Bamby Box of fruit Peaches",
-     "Yejun Box of fruit Fruit preferences"
+     "Bamby fruit",
+     "Bamby a whole box"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比聊到很喜歡水果，提到水蜜桃是最愛，還說有時候一次就能吃掉整整一箱水果",
+    "summary": "超愛水果的斑比說自己一次就能吃掉一整箱，讓媽媽很受不了",
     "keywords": [
-     "整箱水果",
-     "水蜜桃",
-     "水果喜好",
-     "西瓜遊戲"
+     "水果",
+     "一整箱"
     ],
     "queries": [
-     "斑比 整箱水果 水蜜桃",
-     "藝俊 整箱水果 水果喜好"
+     "斑比 水果",
+     "斑比 一整箱"
+    ]
+   }
+  },
+  {
+   "start": 4758,
+   "ko": "평생 과일 전체와 평양냉면 중 하나만 먹으라는 예준의 질문에 밤비가 둘은 세트라며 대답을 피하다 수박 게임까지 망친다",
+   "ja": {
+    "summary": "一生、果物全部か平壌冷麺のどちらかだけと聞くイェジュンに、バンビがその2つはセットだと逃げるうちに『スイカゲーム』まで台無しにする",
+    "keywords": [
+     "平壌冷麺",
+     "究極の選択"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺",
+     "バンビ 究極の選択"
+    ]
+   },
+   "en": {
+    "summary": "All fruit, or Pyongyang naengmyeon, for life? Yejun asks. They’re a set! dodges Bamby, wrecking his Suika Game in the process",
+    "keywords": [
+     "Pyongyang naengmyeon",
+     "tough choice"
+    ],
+    "queries": [
+     "Bamby Pyongyang naengmyeon",
+     "Bamby tough choice"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊問一輩子只能選所有水果或平壤冷麵，斑比閃躲說兩個是套餐，結果連《西瓜遊戲》都搞砸了",
+    "keywords": [
+     "平壤冷麵",
+     "終極選擇"
+    ],
+    "queries": [
+     "斑比 平壤冷麵",
+     "斑比 終極選擇"
     ]
    }
   },
   {
    "start": 4855,
-   "ko": "예준과 밤비가 과일에게 자기에게도 기회를 달라고 말을 건다",
+   "ko": "수박 게임에 몰입한 밤비가 과일에게 너에게도 기회가 있으니 나에게도 기회를 주렴이라고 시처럼 말을 건다",
    "ja": {
-    "summary": "イェジュンとバンビが『スイカゲーム』の果物に向かって、果物にもチャンスがあるのだから自分にもチャンスをくれと話しかける",
+    "summary": "『スイカゲーム』に没頭するバンビが、果物に「お前にも機会があるのだから私にも機会をおくれ」と詩のように語りかける",
     "keywords": [
-     "スイカゲーム",
-     "果物へのお願い",
-     "チャンス"
+     "『スイカゲーム』",
+     "詩人"
     ],
     "queries": [
-     "イェジュン スイカゲーム 果物へのお願い",
-     "バンビ スイカゲーム チャンス"
+     "バンビ 『スイカゲーム』",
+     "バンビ 詩人"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby speak to the fruits in “Suika Game,” pleading for a chance of their own since the fruit has one too",
+    "summary": "Lost in the Suika Game, Bamby addresses the fruit like a poet. “You have your chance, so pray, grant me mine”",
     "keywords": [
      "Suika Game",
-     "Pleading with fruit",
-     "Asking for a chance"
+     "poetic"
     ],
     "queries": [
-     "Yejun Suika Game Pleading with fruit",
-     "Bamby Suika Game Asking for a chance"
+     "Bamby Suika Game",
+     "Bamby poetic"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比對著《西瓜遊戲》的水果說話，拜託水果既然自己有機會，也分給他們一個機會",
+    "summary": "沉迷《西瓜遊戲》的斑比像吟詩般對水果說「你有機會，也請給我機會吧」",
     "keywords": [
      "西瓜遊戲",
-     "對水果說話",
-     "爭取機會"
+     "詩人"
     ],
     "queries": [
-     "藝俊 西瓜遊戲 對水果說話",
-     "斑比 西瓜遊戲 爭取機會"
+     "斑比 西瓜遊戲",
+     "斑比 詩人"
     ]
    }
   },
@@ -1491,41 +1695,38 @@
   },
   {
    "start": 5452,
-   "ko": "예준과 밤비가 두 명 중 1등이라고 자랑하면서 한 번 더 하고 싶다고 한다",
+   "ko": "수박 게임에서 밤비를 이긴 예준이 두 명 중에 1등이라고 자랑하지만 결국 둘 다 재미에 빠져 한 판 더 하자고 한다",
    "ja": {
-    "summary": "イェジュンとバンビが二人で競った『スイカゲーム』で二人中1位だと自慢し、もう一度遊びたいと話す",
+    "summary": "『スイカゲーム』でバンビに勝ったイェジュンが2人中1位だと自慢するが、結局2人ともはまってもう一度やろうと言う",
     "keywords": [
-     "スイカゲーム",
-     "二人中1位",
-     "再挑戦"
+     "『スイカゲーム』",
+     "2人中1位"
     ],
     "queries": [
-     "イェジュン スイカゲーム 二人中1位",
-     "バンビ スイカゲーム 再挑戦"
+     "イェジュン 『スイカゲーム』",
+     "イェジュン 2人中1位"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby jokingly boast about being first out of two players in “Suika Game” and want to play another round",
+    "summary": "Yejun beats Bamby at the Suika Game and brags of finishing first out of two. Both are hooked and want another go",
     "keywords": [
      "Suika Game",
-     "First out of two",
-     "Another attempt"
+     "first of two"
     ],
     "queries": [
-     "Yejun Suika Game First out of two",
-     "Bamby Suika Game Another attempt"
+     "Yejun Suika Game",
+     "Yejun first of two"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比在《西瓜遊戲》兩人競賽後，笑著自稱是兩人中的第一名，還想再挑戰一次",
+    "summary": "《西瓜遊戲》贏了斑比的藝俊炫耀自己是「兩人中的第一名」，結果兩人都玩上癮想再來一局",
     "keywords": [
      "西瓜遊戲",
-     "兩人中第一名",
-     "再挑戰"
+     "兩人中第一"
     ],
     "queries": [
-     "藝俊 西瓜遊戲 兩人中第一名",
-     "斑比 西瓜遊戲 再挑戰"
+     "藝俊 西瓜遊戲",
+     "藝俊 兩人中第一"
     ]
    }
   },
@@ -1817,41 +2018,38 @@
   },
   {
    "start": 6916,
-   "ko": "예준과 밤비가 겨울에 무슨 수박이냐며 게임을 마무리한다",
+   "ko": "끝내 수박을 못 만든 밤비가 겨울에 무슨 수박이냐며 돌아서고 플리들에게는 유튜브로 보라고 권한다",
    "ja": {
-    "summary": "イェジュンとバンビが結局スイカを作れず、冬にスイカなんて食べるのかと冗談を言ってゲームを終える",
+    "summary": "ついにスイカを作れなかったバンビが、冬にスイカなんてと開き直り、PLLIにはYouTubeで見てほしいと勧める",
     "keywords": [
-     "スイカゲーム",
-     "冬のスイカ",
-     "スイカが作れない"
+     "『スイカゲーム』",
+     "負け惜しみ"
     ],
     "queries": [
-     "イェジュン スイカゲーム 冬のスイカ",
-     "バンビ スイカゲーム スイカが作れない"
+     "バンビ 『スイカゲーム』",
+     "バンビ 負け惜しみ"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby end “Suika Game” without making a watermelon, joking that nobody should be eating watermelons during winter anyway",
+    "summary": "Never managing to make a watermelon, Bamby shrugs it off. Who eats watermelon in winter? PLLI can watch one on YouTube",
     "keywords": [
      "Suika Game",
-     "Winter watermelon",
-     "No watermelon"
+     "excuses"
     ],
     "queries": [
-     "Yejun Suika Game Winter watermelon",
-     "Bamby Suika Game No watermelon"
+     "Bamby Suika Game",
+     "Bamby excuses"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比最後沒能合成西瓜，便開玩笑說冬天哪有人吃西瓜，藉此為《西瓜遊戲》畫下句點",
+    "summary": "最終沒能做出西瓜的斑比嘴硬說冬天吃什麼西瓜，還建議PLLI去YouTube看",
     "keywords": [
      "西瓜遊戲",
-     "冬天吃西瓜",
-     "沒合成西瓜"
+     "嘴硬"
     ],
     "queries": [
-     "藝俊 西瓜遊戲 冬天吃西瓜",
-     "斑比 西瓜遊戲 沒合成西瓜"
+     "斑比 西瓜遊戲",
+     "斑比 嘴硬"
     ]
    }
   },

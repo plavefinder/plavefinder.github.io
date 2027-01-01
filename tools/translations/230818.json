@@ -44,43 +44,76 @@
    }
   },
   {
-   "start": 269,
-   "ko": "예준·밤비·하민이 시골 소년에서 서울 소년으로 돌아온 이동 수단을 소개한다",
+   "start": 167,
+   "ko": "비 노래를 부르는데 은호와 노아의 목소리가 자꾸 들리자 셋이 오늘 납량특집이냐며 놀라고 보이지 않는 힘에 공중부양까지 당한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、田舎の少年からソウルの少年に戻るどこでもドアを紹介",
+    "summary": "雨の歌を歌っているとウノとノアの声が聞こえてきて、3人が今日は納涼特集かと驚き、見えない力で空中浮遊までさせられる",
     "keywords": [
-     "どこでもドア",
-     "田舎少年",
-     "ソウル"
+     "納涼特集",
+     "空中浮遊"
     ],
     "queries": [
-     "イェジュン どこでもドア 田舎少年",
-     "イェジュン どこでもドア ソウル"
+     "イェジュン 納涼特集",
+     "イェジュン 空中浮遊"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin show the Anywhere Door used to return from country boys to Seoul boys",
+    "summary": "Mid-rain song they keep hearing Eunho and Noah. Is this a horror special? the three ask, before an unseen force lifts them into the air",
     "keywords": [
-     "Anywhere Door",
-     "Seoul boys",
-     "country boys",
-     "Seoul"
+     "horror special",
+     "levitation"
     ],
     "queries": [
-     "Yejun Anywhere Door Seoul boys",
-     "Yejun Anywhere Door country boys"
+     "Yejun horror special",
+     "Yejun levitation"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟介紹從鄉下少年回到首爾少年的任意門",
+    "summary": "唱雨天歌時一直聽到銀虎和諾亞的聲音，三人驚呼今天是納涼特輯嗎，還被看不見的力量抬到半空中",
     "keywords": [
-     "任意門",
-     "鄉下少年",
-     "首爾"
+     "納涼特輯",
+     "空中漂浮"
     ],
     "queries": [
-     "藝俊 任意門 鄉下少年",
-     "藝俊 任意門 首爾"
+     "藝俊 納涼特輯",
+     "藝俊 空中漂浮"
+    ]
+   }
+  },
+  {
+   "start": 269,
+   "ko": "목소리의 정체는 알파카가 어디로든 문을 뜯어 먹는 바람에 투명인간이 된 노아와 은호였고 착한 플리에게만 보인다고 한다",
+   "ja": {
+    "summary": "声の正体は、アルパカがどこでもドアをかじったせいで透明人間になったノアとウノで、いい子のPLLIにだけ見えると言う",
+    "keywords": [
+     "透明人間",
+     "アルパカ"
+    ],
+    "queries": [
+     "イェジュン 透明人間",
+     "イェジュン アルパカ"
+    ]
+   },
+   "en": {
+    "summary": "The voices are Noah and Eunho, turned invisible because the alpaca chewed on the anywhere door. Only good PLLI can see them",
+    "keywords": [
+     "invisible",
+     "alpaca"
+    ],
+    "queries": [
+     "Yejun invisible",
+     "Yejun alpaca"
+    ]
+   },
+   "tw": {
+    "summary": "聲音的真面目是諾亞和銀虎，因為羊駝啃壞任意門變成了隱形人，說只有善良的PLLI看得到",
+    "keywords": [
+     "隱形人",
+     "羊駝"
+    ],
+    "queries": [
+     "藝俊 隱形人",
+     "藝俊 羊駝"
     ]
    }
   },
@@ -296,6 +329,43 @@
    }
   },
   {
+   "start": 552,
+   "ko": "기대 이하면 밤비가 사는 거냐는 노아의 말에 은호는 먹다 말고 잘 먹었다고 인사하고 밤비는 다들 국물까지 비워서 뿌듯했다고 한다",
+   "ja": {
+    "summary": "期待以下ならバンビのおごりかとノアが言い、ウノは食べている途中でごちそうさまと言い、バンビはみんなが完食して誇らしかったと話す",
+    "keywords": [
+     "平壌冷麺",
+     "おごり"
+    ],
+    "queries": [
+     "ハミン 平壌冷麺",
+     "ハミン おごり"
+    ]
+   },
+   "en": {
+    "summary": "If the naengmyeon fell short, Bamby was paying, Noah ruled, so Eunho thanked him for the meal mid-bite. Everyone finished, and Bamby was proud",
+    "keywords": [
+     "Pyongyang naengmyeon",
+     "who pays"
+    ],
+    "queries": [
+     "Hamin Pyongyang naengmyeon",
+     "Hamin who pays"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說不好吃就斑比請客，銀虎吃到一半就先說謝謝招待，結果大家都喝到見底，斑比很欣慰",
+    "keywords": [
+     "平壤冷麵",
+     "請客"
+    ],
+    "queries": [
+     "河玟 平壤冷麵",
+     "河玟 請客"
+    ]
+   }
+  },
+  {
    "start": 681,
    "ko": "예준·밤비·하민이 하이라이트 메들리가 인기 급상승 동영상 15위에 오른 것을 확인한다",
    "ja": {
@@ -337,42 +407,38 @@
   },
   {
    "start": 694,
-   "ko": "예준·밤비·하민이 하라메가 무슨 뜻인지 처음부터 알았는지 서로 묻는다",
+   "ko": "하라메를 처음 듣고 밤비는 네가 하라메 해라는 말인 줄 알았다고 하고 하민은 하민이 라면 매일 먹어의 줄임말 아니냐고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、ハラメの意味を最初から知っていたか聞き合う",
+    "summary": "「ハラメ（ハイライトメドレー）」を初めて聞いたバンビは「お前がやれ」の意味だと思ったと言い、ハミンは「ハミンはラーメンを毎日食べる」の略ではと言う",
     "keywords": [
      "ハラメ",
-     "ハイライトメドレー",
-     "ティーザー"
+     "略語"
     ],
     "queries": [
-     "イェジュン ハラメ ハイライトメドレー",
-     "イェジュン ハラメ ティーザー"
+     "バンビ ハラメ",
+     "バンビ 略語"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin ask whether they knew Harame meant highlight medley",
+    "summary": "“Harame,” short for highlight medley, stumped them. Bamby took it for an order, and Hamin suggests “Hamin eats ramyeon every day”",
     "keywords": [
-     "Harame",
-     "highlight medley",
-     "teaser"
+     "harame",
+     "abbreviation"
     ],
     "queries": [
-     "Yejun Harame highlight medley",
-     "Yejun Harame teaser"
+     "Bamby harame",
+     "Bamby abbreviation"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟互問是否一開始就懂Harame是精華組曲簡稱",
+    "summary": "第一次聽到「harame（精華組曲）」，斑比以為是叫人「你去做」，河玟說難道不是「河玟每天吃泡麵」的縮寫",
     "keywords": [
-     "Harame",
-     "精華組曲簡稱",
      "精華組曲",
-     "預告影片"
+     "縮寫"
     ],
     "queries": [
-     "藝俊 Harame 精華組曲簡稱",
-     "藝俊 Harame 精華組曲"
+     "斑比 精華組曲",
+     "斑比 縮寫"
     ]
    }
   },
@@ -418,44 +484,38 @@
   },
   {
    "start": 1002,
-   "ko": "예준·밤비·하민이 손으로는 잘 쓰지만 컴퓨터 마우스로 쓰는 건 어렵다고 한다",
+   "ko": "하이라이트 메들리에 나온 삐뚤빼뚤한 글씨의 주인이 은호로 밝혀지자 마우스로 써서 그렇다는 변호에 밤비가 실제로도 못 쓴다며 학원에 가야 한다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、手書きは得意でもマウスで書くのは難しいと話す",
+    "summary": "ハイライトメドレーのガタガタな字の主がウノだとわかり、マウスで書いたからだという弁護に、バンビが実際にも下手だから教室に通うべきだと言う",
     "keywords": [
-     "手書き",
-     "マウス",
-     "手書き文字",
-     "パソコン"
+     "ウノの字",
+     "下手な字"
     ],
     "queries": [
-     "イェジュン 手書き マウス",
-     "イェジュン 手書き文字 マウス"
+     "バンビ ウノの字",
+     "バンビ 下手な字"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin say handwriting with a computer mouse is difficult",
+    "summary": "The wobbly handwriting in the highlight medley is Eunho’s. It was done with a mouse, someone offers, but Bamby says he can’t write by hand either and needs lessons",
     "keywords": [
-     "handwriting",
-     "mouse",
-     "handwritten letters",
-     "computer"
+     "Eunho’s handwriting",
+     "messy"
     ],
     "queries": [
-     "Yejun handwriting mouse",
-     "Yejun handwriting handwritten letters"
+     "Bamby Eunho’s handwriting",
+     "Bamby messy"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟說手寫字沒問題，但用滑鼠寫很難",
+    "summary": "精華組曲裡歪七扭八的字原來是銀虎寫的，有人幫忙說是用滑鼠寫的，斑比卻說他手寫也很醜，該去上課",
     "keywords": [
-     "手寫字",
-     "滑鼠",
-     "手寫字體",
-     "電腦"
+     "銀虎的字",
+     "字醜"
     ],
     "queries": [
-     "藝俊 手寫字 滑鼠",
-     "藝俊 手寫字體 滑鼠"
+     "斑比 銀虎的字",
+     "斑比 字醜"
     ]
    }
   },
@@ -540,6 +600,43 @@
    }
   },
   {
+   "start": 1421,
+   "ko": "티저에서 혼자 악기가 없던 예준이 하모니카라도 달라고 조르자 목소리가 악기라는 위로를 받고 결국 캐스터네츠를 맡기로 한다",
+   "ja": {
+    "summary": "ティーザーで1人だけ楽器がなかったイェジュンが、ハーモニカでもいいからとねだり、声が楽器だと慰められて結局カスタネット担当になる",
+    "keywords": [
+     "楽器がない",
+     "カスタネット"
+    ],
+    "queries": [
+     "イェジュン 楽器がない",
+     "イェジュン カスタネット"
+    ]
+   },
+   "en": {
+    "summary": "The only one without an instrument in the teaser, Yejun begs for so much as a harmonica. His voice is the instrument, they console him, and he settles on castanets",
+    "keywords": [
+     "no instrument",
+     "castanets"
+    ],
+    "queries": [
+     "Yejun no instrument",
+     "Yejun castanets"
+    ]
+   },
+   "tw": {
+    "summary": "預告片中只有藝俊沒有樂器，他央求給個口琴也好，被安慰說聲音就是樂器，最後決定負責響板",
+    "keywords": [
+     "沒有樂器",
+     "響板"
+    ],
+    "queries": [
+     "藝俊 沒有樂器",
+     "藝俊 響板"
+    ]
+   }
+  },
+  {
    "start": 1517,
    "ko": "밤비가 금쪽이라는 단어에서 나온 밤쪽이라는 별명이 잘 어울린다는 말을 듣는다",
    "ja": {
@@ -586,41 +683,38 @@
   },
   {
    "start": 1642,
-   "ko": "예준·밤비·하민이 여섯 번째 여름의 6 다음은 정국의 Seven이라며 연결고리를 찾는다",
+   "ko": "밤비가 여섯 번째 여름의 6 다음은 정국의 Seven이니 그 발자취를 따르고 싶다며 평행 이론을 말하자 하민이 평랭 이론이냐고 받는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、The 6th Summerの6の次はジョングクのSevenとつなげる",
+    "summary": "バンビが「The 6th Summer」の6の次はJung Kookの「Seven」だから後に続きたいと平行理論を語ると、ハミンが「平冷理論」かと返す",
     "keywords": [
-     "The 6th Summer",
-     "Seven",
-     "新曲先行試聴"
+     "平行理論",
+     "ダジャレ"
     ],
     "queries": [
-     "イェジュン The 6th Summer Seven",
-     "イェジュン The 6th Summer 新曲先行試聴"
+     "バンビ 平行理論",
+     "バンビ ダジャレ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin connect the six in The 6th Summer to Jungkook’s Seven",
+    "summary": "After six in “The 6th Summer” comes Jung Kook’s “Seven,” so Bamby hopes to follow in his footsteps. His parallel theory becomes Hamin’s “Pyongyang naengmyeon theory”",
     "keywords": [
-     "The 6th Summer",
-     "Seven",
-     "new song preview"
+     "parallel theory",
+     "pun"
     ],
     "queries": [
-     "Yejun The 6th Summer Seven",
-     "Yejun The 6th Summer new song preview"
+     "Bamby parallel theory",
+     "Bamby pun"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟把The 6th Summer的6接到柾國的Seven",
+    "summary": "斑比說〈The 6th Summer〉的6之後就是柾國的〈Seven〉，希望能追隨腳步，提出平行理論，河玟接說是「平冷理論」吧",
     "keywords": [
-     "The 6th Summer",
-     "Seven",
-     "新歌試聽"
+     "平行理論",
+     "諧音梗"
     ],
     "queries": [
-     "藝俊 The 6th Summer Seven",
-     "藝俊 The 6th Summer 新歌試聽"
+     "斑比 平行理論",
+     "斑比 諧音梗"
     ]
    }
   },
@@ -668,84 +762,75 @@
   },
   {
    "start": 1842,
-   "ko": "예준·밤비·하민이 조금 전 입었던 옷이 마음에 들었다고 말한다",
+   "ko": "초록색 옷을 입고 왔다가 크로마키에 몸이 투명해져 분홍 옷으로 급히 갈아입었다는 밤비가 다시 그 옷을 입고 나와 민트초코 같다는 말을 듣는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、少し前に着ていた衣装が気に入ったと話す",
+    "summary": "緑の服を着てきたらクロマキーで体が透明になり、急いでピンクの服に着替えたバンビが、もう一度その服で登場してチョコミントみたいと言われる",
     "keywords": [
-     "衣装",
-     "衣装レビュー",
-     "服の好み"
+     "クロマキー",
+     "緑の服"
     ],
     "queries": [
-     "イェジュン 衣装 服の好み",
-     "イェジュン 服の好み 衣装レビュー"
+     "バンビ クロマキー",
+     "バンビ 緑の服"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin say they liked the outfits worn a little earlier",
+    "summary": "Bamby’s green outfit made him vanish against the chroma key, so he’d swapped it for pink. He puts it back on to show fans and is told he looks like mint chocolate",
     "keywords": [
-     "outfits",
-     "outfit review",
-     "clothing preferences"
+     "chroma key",
+     "green outfit"
     ],
     "queries": [
-     "Yejun outfits outfit review",
-     "Yejun outfits clothing preferences"
+     "Bamby chroma key",
+     "Bamby green outfit"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟說很喜歡剛才穿的服裝",
+    "summary": "斑比穿綠色衣服來，結果在綠幕前變透明，只好急忙換成粉色，他又換回那件給大家看，被說像薄荷巧克力",
     "keywords": [
-     "服裝",
-     "服裝回顧",
-     "穿搭喜好"
+     "綠幕",
+     "綠衣服"
     ],
     "queries": [
-     "藝俊 服裝 穿搭喜好",
-     "藝俊 穿搭喜好 服裝回顧"
+     "斑比 綠幕",
+     "斑比 綠衣服"
     ]
    }
   },
   {
    "start": 1984,
-   "ko": "노아와 예준이 노아와 연애하고 예준과 결혼한다는 선택지에 등장한다",
+   "ko": "노아와 연애하고 예준과 결혼하겠다는 댓글에 밤비와 하민이 우리는 순위에도 없다고 서운해하자 예준이 밤비와 썸을 타다 하민을 짝사랑하고 은호를 흠모하는 막장 줄거리를 지어낸다",
    "ja": {
-    "summary": "ノアとイェジュン、ノアと恋愛してイェジュンと結婚するという恋愛と結婚の選択肢に登場",
+    "summary": "ノアと恋愛しイェジュンと結婚するというコメントに、バンビとハミンが自分たちは圏外だとすね、イェジュンが全員を巻き込んだドロドロの恋愛ストーリーを作り上げる",
     "keywords": [
-     "恋愛と結婚",
-     "二択",
-     "結婚相手",
-     "恋人"
+     "ドロドロ劇",
+     "恋愛と結婚"
     ],
     "queries": [
-     "ノア 恋愛と結婚 二択",
-     "ノア 恋愛と結婚 結婚相手"
+     "イェジュン ドロドロ劇",
+     "イェジュン 恋愛と結婚"
     ]
    },
    "en": {
-    "summary": "Noah and Yejun come up in the choice of dating Noah and marrying Yejun",
+    "summary": "A fan would date Noah and marry Yejun. Bamby and Hamin sulk at not even placing, so Yejun spins a soap opera with a fling, a crush, and a secret love for everyone",
     "keywords": [
-     "dating versus marriage",
-     "two choices",
-     "marriage partner",
-     "dating partner"
+     "soap opera",
+     "date or marry"
     ],
     "queries": [
-     "Noah dating versus marriage two choices",
-     "Noah dating versus marriage marriage partner"
+     "Yejun soap opera",
+     "Yejun date or marry"
     ]
    },
    "tw": {
-    "summary": "諾亞和藝俊出現在和諾亞交往、和藝俊結婚的戀愛與婚姻選項中",
+    "summary": "留言說要和諾亞談戀愛、和藝俊結婚，斑比和河玟委屈說自己連榜都上不了，藝俊便編出把全員捲進去的狗血劇情",
     "keywords": [
-     "戀愛與婚姻",
-     "二選一",
-     "結婚對象",
-     "交往對象"
+     "狗血劇",
+     "戀愛結婚"
     ],
     "queries": [
-     "諾亞 戀愛與婚姻 二選一",
-     "諾亞 戀愛與婚姻 結婚對象"
+     "藝俊 狗血劇",
+     "藝俊 戀愛結婚"
     ]
    }
   },
@@ -794,124 +879,149 @@
   },
   {
    "start": 2204,
-   "ko": "밤비가 어떻게 이런 사람이 있느냐며 신기해하는 반응을 얻는다",
+   "ko": "예준이 가끔 밤비를 보면 어떻게 이런 사람이 있을까 싶을 만큼 신기하다고 하자 밤비가 바로 이상한 몸짓으로 보답한다",
    "ja": {
-    "summary": "バンビ、こんな人がいるのかと不思議がられる",
+    "summary": "イェジュンが、バンビを見ているとどうしてこんな人がいるのかと不思議になると言い、バンビがすぐに変な動きで応える",
     "keywords": [
-     "不思議がられる",
-     "意外な反応",
-     "愛らしさ",
-     "こんな人がいる"
+     "不思議な人",
+     "変な動き"
     ],
     "queries": [
-     "バンビ 不思議がられる 意外な反応",
-     "バンビ 不思議がられる 愛らしさ"
+     "イェジュン 不思議な人",
+     "イェジュン 変な動き"
     ]
    },
    "en": {
-    "summary": "Bamby gets an amazed reaction of how someone like him exists",
+    "summary": "Sometimes Yejun looks at Bamby and marvels that such a person exists. Bamby obliges with a strange little dance",
     "keywords": [
-     "amazed reaction",
-     "cuteness",
-     "how can someone exist"
+     "one of a kind",
+     "silly moves"
     ],
     "queries": [
-     "Bamby amazed reaction cuteness",
-     "Bamby amazed reaction how can someone exist"
+     "Yejun one of a kind",
+     "Yejun silly moves"
     ]
    },
    "tw": {
-    "summary": "斑比讓人驚嘆怎麼會有這麼神奇的人",
+    "summary": "藝俊說有時看著斑比會覺得怎麼會有這種人，太神奇了，斑比馬上用奇怪動作回應",
     "keywords": [
      "神奇的人",
-     "驚奇反應",
-     "可愛模樣",
-     "怎麼會有這種人"
+     "怪動作"
     ],
     "queries": [
-     "斑比 神奇的人 驚奇反應",
-     "斑比 神奇的人 可愛模樣"
+     "藝俊 神奇的人",
+     "藝俊 怪動作"
+    ]
+   }
+  },
+  {
+   "start": 2307,
+   "ko": "밤비가 은호의 챌린지 영상을 짚으며 다리를 쫙 벌려야 하는 동작에서 은호가 혼자 런지를 하고 있었다는 걸 이제야 알았다고 한다",
+   "ja": {
+    "summary": "バンビがウノのチャレンジ動画を見ながら、脚を大きく開く動きでウノだけランジをしていたことに今気づいたと言う",
+    "keywords": [
+     "チャレンジ動画",
+     "ランジ"
+    ],
+    "queries": [
+     "バンビ チャレンジ動画",
+     "バンビ ランジ"
+    ]
+   },
+   "en": {
+    "summary": "Going over Eunho’s challenge video, Bamby realizes only now that where the legs should split wide, Eunho was doing lunges",
+    "keywords": [
+     "dance challenge",
+     "lunges"
+    ],
+    "queries": [
+     "Bamby dance challenge",
+     "Bamby lunges"
+    ]
+   },
+   "tw": {
+    "summary": "斑比看銀虎的挑戰影片，這才發現該大大張開腿的動作，只有銀虎在做弓箭步",
+    "keywords": [
+     "挑戰影片",
+     "弓箭步"
+    ],
+    "queries": [
+     "斑比 挑戰影片",
+     "斑比 弓箭步"
     ]
    }
   },
   {
    "start": 2473,
-   "ko": "은호가 이 동작은 은호가 못 한다는 도발의 대상이 된다",
+   "ko": "예준이 자기와 하민이 춘 챌린지를 보며 이런 동작은 은호는 못 하고 4위부터 가능하다고 하지만 정작 다시 해 보라니 잘 안 된다",
    "ja": {
-    "summary": "ウノ、このダンス動作はできないはずだと挑発される",
+    "summary": "イェジュンが自分とハミンのチャレンジを見て、この動きはウノにはできない、4位からだと言うが、もう一度やってと言われるとうまくいかない",
     "keywords": [
-     "ダンス動作",
-     "ダンス実力",
-     "グルーヴ"
+     "ダンス序列",
+     "4位"
     ],
     "queries": [
-     "ウノ ダンス動作 ダンス実力",
-     "ウノ ダンス動作 グルーヴ"
+     "イェジュン ダンス序列",
+     "イェジュン 4位"
     ]
    },
    "en": {
-    "summary": "Eunho is challenged that he cannot do this dance move",
+    "summary": "Watching his challenge with Hamin, Yejun says Eunho couldn’t do this, as it takes fourth place or higher. Asked to do it again, he can’t",
     "keywords": [
-     "dance move",
-     "dance skills",
-     "groove"
+     "dance ranking",
+     "fourth place"
     ],
     "queries": [
-     "Eunho dance move dance skills",
-     "Eunho dance move groove"
+     "Yejun dance ranking",
+     "Yejun fourth place"
     ]
    },
    "tw": {
-    "summary": "銀虎被挑釁說做不到這個舞蹈動作",
+    "summary": "藝俊看自己和河玟的挑戰影片，說這動作銀虎做不來、第四名以上才行，結果叫他再做一次卻做不好",
     "keywords": [
-     "舞蹈動作",
-     "舞蹈實力",
-     "律動"
+     "舞蹈排名",
+     "第四名"
     ],
     "queries": [
-     "銀虎 舞蹈動作 舞蹈實力",
-     "銀虎 舞蹈動作 律動"
+     "藝俊 舞蹈排名",
+     "藝俊 第四名"
     ]
    }
   },
   {
    "start": 2534,
-   "ko": "예준이 입만 벌리면 그루브가 나온다며 1등 4위로 불린다",
+   "ko": "입을 벌리면 그루브가 나온다는 1등 4위 예준이 바다에서는 코로 숨을 쉴 수 없어서 입으로 쉬며 춤추는 거라고 한다",
    "ja": {
-    "summary": "イェジュン、口を開くだけでグルーヴが出ると1位の4位と呼ばれる",
+    "summary": "口を開けるとグルーヴが出る「1等の4位」イェジュンが、海では鼻で息ができないから口で息をしながら踊るのだと言う",
     "keywords": [
-     "グルーヴ",
-     "1位の4位",
-     "ダンス実力"
+     "口を開ける",
+     "イルカ"
     ],
     "queries": [
-     "イェジュン グルーヴ 1位の4位",
-     "イェジュン グルーヴ ダンス実力"
+     "イェジュン 口を開ける",
+     "イェジュン イルカ"
     ]
    },
    "en": {
-    "summary": "Yejun is called first-place fourth because opening his mouth gives him groove",
+    "summary": "Yejun, “the best fourth place,” finds his groove with his mouth open. You can’t breathe through your nose in the sea, he explains",
     "keywords": [
-     "first-place fourth",
-     "groove",
-     "dance skills"
+     "open mouth",
+     "dolphin"
     ],
     "queries": [
-     "Yejun first-place fourth groove",
-     "Yejun first-place fourth dance skills"
+     "Yejun open mouth",
+     "Yejun dolphin"
     ]
    },
    "tw": {
-    "summary": "藝俊被稱為第一名第四名，只要張嘴就有律動",
+    "summary": "「一等的第四名」藝俊一張嘴就有groove，他解釋在海裡不能用鼻子呼吸，所以用嘴巴呼吸跳舞",
     "keywords": [
-     "第一名第四名",
      "張嘴",
-     "舞蹈實力",
-     "律動"
+     "海豚"
     ],
     "queries": [
-     "藝俊 第一名第四名 張嘴",
-     "藝俊 第一名第四名 舞蹈實力"
+     "藝俊 張嘴",
+     "藝俊 海豚"
     ]
    }
   },
@@ -956,6 +1066,43 @@
    }
   },
   {
+   "start": 2684,
+   "ko": "황새 게임은 왜 황새냐는 밤비의 질문에 성이 황 씨 아니냐고 하던 셋이 두루미, 학, 왜가리까지 검색하며 목이 굽은 건 왜가리라는 결론을 낸다",
+   "ja": {
+    "summary": "コウノトリゲームの「ファンセ」はなぜファンセなのかとバンビが聞き、姓がファンなのではと言いつつ、鶴やアオサギまで調べて首の曲がったほうがアオサギだと結論づける",
+    "keywords": [
+     "コウノトリゲーム",
+     "アオサギ"
+    ],
+    "queries": [
+     "バンビ コウノトリゲーム",
+     "バンビ アオサギ"
+    ]
+   },
+   "en": {
+    "summary": "Why is it called the stork game? asks Bamby. Maybe its surname is Hwang. They google cranes and herons and conclude the one with the hunched neck is the heron",
+    "keywords": [
+     "stork game",
+     "heron"
+    ],
+    "queries": [
+     "Bamby stork game",
+     "Bamby heron"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問為什麼叫鸛鳥遊戲，大家說難道牠姓黃嗎，還一路查了鶴和蒼鷺，結論是脖子彎的是蒼鷺",
+    "keywords": [
+     "鸛鳥遊戲",
+     "蒼鷺"
+    ],
+    "queries": [
+     "斑比 鸛鳥遊戲",
+     "斑比 蒼鷺"
+    ]
+   }
+  },
+  {
    "start": 2805,
    "ko": "예준·밤비·하민이 목이 일자로 길다는 말에서 황새 게임으로 넘어간다",
    "ja": {
@@ -994,42 +1141,39 @@
    }
   },
   {
-   "start": 2915,
-   "ko": "하민이 첫 판을 연습으로 해 달라고 하다 방향키도 모른다고 놀림받는다",
+   "start": 2897,
+   "ko": "집에서 110m를 갔다는 하민이 막상 앉자 키보드가 느리다, 집이랑 느낌이 다르다며 핑계를 대고 예준은 안 하면 플스를 회사에 반납하라고 놀린다",
    "ja": {
-    "summary": "ハミン、初戦を練習にしてほしいと頼み方向キーも知らないとからかわれる",
+    "summary": "家で110m行ったと言うハミンが、いざ座るとキーボードが遅い、家と感じが違うと言い訳し、イェジュンはできなければプレステを会社に返せとからかう",
     "keywords": [
-     "方向キー",
      "コウノトリゲーム",
-     "距離記録"
+     "言い訳"
     ],
     "queries": [
-     "ハミン 方向キー コウノトリゲーム",
-     "ハミン 方向キー 距離記録"
+     "ハミン コウノトリゲーム",
+     "ハミン 言い訳"
     ]
    },
    "en": {
-    "summary": "Hamin asks for a practice round and is teased for not knowing the arrow keys",
+    "summary": "Hamin swears he hit 110 meters at home, but here the keyboard lags and feels wrong. Yejun suggests staking his PlayStation on it",
     "keywords": [
-     "arrow keys",
      "stork game",
-     "distance record"
+     "excuse"
     ],
     "queries": [
-     "Hamin arrow keys stork game",
-     "Hamin arrow keys distance record"
+     "Hamin stork game",
+     "Hamin excuse"
     ]
    },
    "tw": {
-    "summary": "河玟請求第一輪算練習，卻被虧連方向鍵都不知道",
+    "summary": "自稱在家玩到110公尺的河玟，一坐下就說鍵盤延遲、手感不同，藝俊調侃要他賭上PlayStation",
     "keywords": [
-     "方向鍵",
      "鸛鳥遊戲",
-     "距離紀錄"
+     "藉口"
     ],
     "queries": [
-     "河玟 方向鍵 鸛鳥遊戲",
-     "河玟 方向鍵 距離紀錄"
+     "河玟 鸛鳥遊戲",
+     "河玟 藉口"
     ]
    }
   },
@@ -1074,42 +1218,39 @@
    }
   },
   {
-   "start": 3187,
-   "ko": "밤비가 게임을 하다가 평양냉면만 먹었다는 놀림을 받는다",
+   "start": 3201,
+   "ko": "평양냉면과 플리 중 고르라는 질문에 잠깐 뜸을 들인 밤비가 고민한 게 아니라 질문을 되물은 거라고 해명하지만 1초나 고민했다고 놀림받는다",
    "ja": {
-    "summary": "バンビ、ゲーム中に平壌冷麺ばかり食べたとからかわれる",
+    "summary": "平壌冷麺とPLLIのどちらかと聞かれて一瞬間が空いたバンビが、悩んだのではなく聞き返しただけだと釈明するが、1秒も悩んだとからかわれる",
     "keywords": [
-     "平壌冷麺",
-     "コウノトリゲーム",
-     "距離記録"
+     "平壌冷麺かPLLIか",
+     "釈明"
     ],
     "queries": [
-     "バンビ 平壌冷麺 コウノトリゲーム",
-     "バンビ 平壌冷麺 距離記録"
+     "バンビ 平壌冷麺かPLLIか",
+     "バンビ 釈明"
     ]
    },
    "en": {
-    "summary": "Bamby is teased for just eating Pyongyang cold noodles during the game",
+    "summary": "Pyongyang naengmyeon or PLLI? Bamby pauses, then insists he was only asking them to repeat the question. He’s teased for a full second of hesitation",
     "keywords": [
-     "Pyongyang cold noodles",
-     "stork game",
-     "distance record"
+     "naengmyeon or PLLI",
+     "excuse"
     ],
     "queries": [
-     "Bamby Pyongyang cold noodles stork game",
-     "Bamby Pyongyang cold noodles distance record"
+     "Bamby naengmyeon or PLLI",
+     "Bamby excuse"
     ]
    },
    "tw": {
-    "summary": "斑比玩遊戲時被虧只吃了平壤冷麵",
+    "summary": "被問平壤冷麵和PLLI選哪個，斑比停頓了一下，辯解說是在確認問題不是猶豫，仍被笑竟然想了一秒",
     "keywords": [
-     "平壤冷麵",
-     "鸛鳥遊戲",
-     "距離紀錄"
+     "平冷還是PLLI",
+     "辯解"
     ],
     "queries": [
-     "斑比 平壤冷麵 鸛鳥遊戲",
-     "斑比 平壤冷麵 距離紀錄"
+     "斑比 平冷還是PLLI",
+     "斑比 辯解"
     ]
    }
   },
@@ -1349,40 +1490,38 @@
   },
   {
    "start": 3952,
-   "ko": "하민이 예준이 110m를 못 믿겠다고 하자 형은 6m라고 반박한다",
+   "ko": "하민의 110m는 루머라고 놀리던 예준이 정작 자기는 6m라는 반격을 받자 여섯 번째 여름이라서 6m만 간 거라고 둘러댄다",
    "ja": {
-    "summary": "ハミン、イェジュンが110mを疑うと兄は6mだと反論",
+    "summary": "ハミンの110mはデマだとからかったイェジュンが、自分は6mだと反撃され、「The 6th Summer」だから6mにしたのだとごまかす",
     "keywords": [
-     "6m",
      "コウノトリゲーム",
-     "距離記録"
+     "言い訳"
     ],
     "queries": [
-     "ハミン 6m コウノトリゲーム",
-     "ハミン 6m 距離記録"
+     "ハミン コウノトリゲーム",
+     "ハミン 言い訳"
     ]
    },
    "en": {
-    "summary": "Hamin counters Yejun’s doubts about 110 meters by reminding him of his 6 meters",
+    "summary": "Yejun writes off Hamin’s 110 meters as a rumor. His own record is six, Hamin shoots back. That’s for “The 6th Summer,” Yejun claims",
     "keywords": [
-     "110 meters",
-     "6 meters"
+     "stork game",
+     "excuse"
     ],
     "queries": [
-     "Hamin 110 meters 6 meters",
-     "Hamin 110 meters"
+     "Hamin stork game",
+     "Hamin excuse"
     ]
    },
    "tw": {
-    "summary": "河玟藝俊不信110公尺時反駁哥哥只有6公尺",
+    "summary": "藝俊笑河玟的110公尺是謠言，被反擊自己才6公尺，他圓說因為是〈The 6th Summer〉才只走6公尺",
     "keywords": [
-     "6公尺",
      "鸛鳥遊戲",
-     "距離紀錄"
+     "藉口"
     ],
     "queries": [
-     "河玟 6公尺 鸛鳥遊戲",
-     "河玟 6公尺 距離紀錄"
+     "河玟 鸛鳥遊戲",
+     "河玟 藉口"
     ]
    }
   },
@@ -1892,6 +2031,43 @@
    }
   },
   {
+   "start": 5250,
+   "ko": "예준의 밴딩 설명에 군침이 도는 밤비가 간장게장 같은 느낌이라고 비유하자 하민까지 밥 비벼 먹고 싶다며 레슨이 식탁으로 변한다",
+   "ja": {
+    "summary": "イェジュンの歌い方の説明に、バンビがカンジャンケジャンのような感じだとたとえ、ご飯に混ぜて食べたいとレッスンが食卓になる",
+    "keywords": [
+     "ボーカルレッスン",
+     "カンジャンケジャン"
+    ],
+    "queries": [
+     "バンビ ボーカルレッスン",
+     "バンビ カンジャンケジャン"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says the way Yejun bends a note is like soy-marinated crab, and soon everyone wants rice to mix it with",
+    "keywords": [
+     "vocal lesson",
+     "soy-marinated crab"
+    ],
+    "queries": [
+     "Bamby vocal lesson",
+     "Bamby soy-marinated crab"
+    ]
+   },
+   "tw": {
+    "summary": "聽藝俊講解轉音，斑比形容像醬油蟹，大家都說想拌飯吃，歌唱課變成了餐桌",
+    "keywords": [
+     "歌唱課",
+     "醬油蟹"
+    ],
+    "queries": [
+     "斑比 歌唱課",
+     "斑比 醬油蟹"
+    ]
+   }
+  },
+  {
    "start": 5292,
    "ko": "예준이 밤비가 끝음을 길게 잡지 않도록 해당 부분을 버려 보라고 한다",
    "ja": {
@@ -2048,6 +2224,43 @@
     "queries": [
      "河玟 副歌 歌唱教學",
      "河玟 副歌 金範秀想你"
+    ]
+   }
+  },
+  {
+   "start": 5728,
+   "ko": "예준의 후렴 시범을 들은 밤비가 조미료를 다 넣은 것 같은 창법이라고 감탄하자 예준은 앞에서 너무 잘해 버렸다고 능청을 떤다",
+   "ja": {
+    "summary": "イェジュンのサビの手本を聞いたバンビが、うま味調味料を全部入れたような歌い方だと感心し、イェジュンはうますぎたと冗談を言う",
+    "keywords": [
+     "ボーカルレッスン",
+     "うま味調味料"
+    ],
+    "queries": [
+     "バンビ ボーカルレッスン",
+     "バンビ うま味調味料"
+    ]
+   },
+   "en": {
+    "summary": "Bamby declares Yejun’s demo of the chorus seasoned to perfection, like a voice with all the MSG in it. Oops, sang it too well, Yejun deadpans",
+    "keywords": [
+     "vocal lesson",
+     "MSG"
+    ],
+    "queries": [
+     "Bamby vocal lesson",
+     "Bamby MSG"
+    ]
+   },
+   "tw": {
+    "summary": "聽完藝俊示範副歌，斑比讚嘆唱腔像加滿了味精，藝俊裝蒜說不小心唱太好了",
+    "keywords": [
+     "歌唱課",
+     "味精"
+    ],
+    "queries": [
+     "斑比 歌唱課",
+     "斑比 味精"
     ]
    }
   },

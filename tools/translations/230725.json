@@ -47,254 +47,409 @@
    }
   },
   {
-   "start": 361,
-   "ko": "예준·밤비·은호가 문워크를 크게 밟으면 어떻게 보이는지 설명한다",
+   "start": 147,
+   "ko": "커피에서 샷을 빼 달라는 팬 이름을 읽다가 은호가 자기는 나이스 샷만 마신다고 하자 예준도 갑자기 같은 말장난에 합류한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、大きくムーンウォークするとどう見えるか説明",
+    "summary": "コーヒーの「ショット抜き」というファンの名前を読み、ウノが自分はナイスショットしか飲まないと言うと、イェジュンも急に乗っかる",
     "keywords": [
-     "ムーンウォーク",
-     "見えるか",
-     "ダンス練習"
+     "ナイスショット",
+     "ダジャレ"
     ],
     "queries": [
-     "イェジュン ムーンウォーク 見えるか",
-     "イェジュン ムーンウォーク ダンス練習"
+     "ウノ ナイスショット",
+     "ウノ ダジャレ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho explain how taking large steps in a moonwalk looks",
+    "summary": "A username about coffee with no shots has Eunho declaring he takes only “nice shots,” and Yejun suddenly joins in",
     "keywords": [
-     "large steps",
-     "moonwalk",
-     "dance practice"
+     "nice shot",
+     "pun"
     ],
     "queries": [
-     "Yejun large steps moonwalk",
-     "Yejun large steps dance practice"
+     "Eunho nice shot",
+     "Eunho pun"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎說明大步跳月球漫步的視覺效果",
+    "summary": "讀到「咖啡不加濃縮shot」的暱稱，銀虎說自己只喝nice shot，藝俊也突然加入諧音梗",
     "keywords": [
-     "月球漫步",
-     "視覺效果",
-     "舞蹈練習"
+     "nice shot",
+     "諧音梗"
     ],
     "queries": [
-     "藝俊 月球漫步 視覺效果",
-     "藝俊 月球漫步 舞蹈練習"
+     "銀虎 nice shot",
+     "銀虎 諧音梗"
+    ]
+   }
+  },
+  {
+   "start": 274,
+   "ko": "안무 영상에서 혼자 튄다는 말에 은호가 하루 연습한 게 올라간 거라고 변명하지만 밤비에게 예준은 하루 더 한 것도 아니라고 지적받는다",
+   "ja": {
+    "summary": "振り付け動画で目立っていると言われ、ウノが1日練習したものが上がったのだと言い訳し、バンビに言い訳その1だとからかわれる",
+    "keywords": [
+     "振り付け動画",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ 振り付け動画",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Eunho blames the dance practice video on having had just one day to learn it, which gets filed as excuse number one",
+    "keywords": [
+     "dance practice",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho dance practice",
+     "Eunho excuse"
+    ]
+   },
+   "tw": {
+    "summary": "被說編舞影片裡特別顯眼，銀虎辯稱那是只練一天就拍的，被斑比吐槽是藉口之一",
+    "keywords": [
+     "編舞影片",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 編舞影片",
+     "銀虎 藉口"
+    ]
+   }
+  },
+  {
+   "start": 361,
+   "ko": "은호가 문워크를 크게 하면 뒤에 있는 자기가 예준에게 가려지기 때문이라며 작게 한 이유를 해명하지만 두 번째 핑계로 기록된다",
+   "ja": {
+    "summary": "ウノが、ムーンウォークを大きくすると前のイェジュンに隠れてしまうからだと小さくした理由を釈明するが、言い訳その2にされる",
+    "keywords": [
+     "ムーンウォーク",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ ムーンウォーク",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says his moonwalk was small because a bigger one would hide him behind Yejun, and that’s logged as excuse number two",
+    "keywords": [
+     "moonwalk",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho moonwalk",
+     "Eunho excuse"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎解釋月球漫步幅度小，是因為太大會被前面的藝俊擋住，結果被記為第二個藉口",
+    "keywords": [
+     "月球漫步",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 月球漫步",
+     "銀虎 藉口"
     ]
    }
   },
   {
    "start": 503,
-   "ko": "예준·밤비·은호가 저번에 춤 담당 멤버들이 바빴던 근황을 전한다",
+   "ko": "지난번엔 춤 멤버들이 바빴으니 이번엔 작곡하는 예준과 은호, 노아가 바쁠 차례라며 새 노래를 기대하라고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、前回ダンス担当が忙しかった近況を伝える",
+    "summary": "前回はダンス担当が忙しかったから、今度は作曲するイェジュン、ウノ、ノアが忙しい番だと言い、新曲に期待してほしいと話す",
     "keywords": [
-     "ダンス担当",
-     "忙しかった",
-     "ダンス練習"
+     "作曲",
+     "新曲"
     ],
     "queries": [
-     "イェジュン ダンス担当 忙しかった",
-     "イェジュン ダンス担当 ダンス練習"
+     "イェジュン 作曲",
+     "イェジュン 新曲"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho share that the dance members were busy last time",
+    "summary": "Last time the dancers were busy, so now it’s the turn of songwriters Yejun, Eunho, and Noah, who tell fans to look forward to what’s coming",
     "keywords": [
-     "dance members",
-     "busy",
-     "dance practice"
+     "songwriting",
+     "new music"
     ],
     "queries": [
-     "Yejun dance members busy",
-     "Yejun dance members dance practice"
+     "Yejun songwriting",
+     "Yejun new music"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎轉述之前舞蹈組很忙的近況",
+    "summary": "上次是舞蹈成員忙，這次輪到作曲的藝俊、銀虎、諾亞忙，要大家期待新歌",
     "keywords": [
-     "舞蹈組",
-     "很忙",
-     "舞蹈練習"
+     "作曲",
+     "新歌"
     ],
     "queries": [
-     "藝俊 舞蹈組 很忙",
-     "藝俊 舞蹈組 舞蹈練習"
+     "藝俊 作曲",
+     "藝俊 新歌"
+    ]
+   }
+  },
+  {
+   "start": 561,
+   "ko": "소주를 잘 먹는다고 누가 그랬냐고 추궁하던 밤비가 토 나오게 잘생겼다는 칭찬을 잘못 읽어 당황한다",
+   "ja": {
+    "summary": "焼酎をよく飲むと誰が言ったのかと問い詰めたバンビが、「吐きそうなほどイケメン」という褒め言葉を読み間違えて戸惑う",
+    "keywords": [
+     "焼酎",
+     "読み間違い"
+    ],
+    "queries": [
+     "バンビ 焼酎",
+     "バンビ 読み間違い"
+    ]
+   },
+   "en": {
+    "summary": "Demanding to know who said he can hold his soju, Bamby then misreads a comment calling him “sickeningly handsome”",
+    "keywords": [
+     "soju",
+     "misreading"
+    ],
+    "queries": [
+     "Bamby soju",
+     "Bamby misreading"
+    ]
+   },
+   "tw": {
+    "summary": "追問是誰說自己很會喝燒酒的斑比，又把「帥到想吐」的稱讚看錯，一臉錯愕",
+    "keywords": [
+     "燒酒",
+     "看錯"
+    ],
+    "queries": [
+     "斑比 燒酒",
+     "斑比 看錯"
     ]
    }
   },
   {
    "start": 659,
-   "ko": "예준과 은호가 춤 실력이 늘지 않았으면 좋겠다는 채팅을 받는다",
+   "ko": "춤 실력이 늘지 말아 달라는 댓글에 예준은 자기 실력은 우상향이라고 하고 은호는 이미 늘었는데 어떡하냐고 받아친다",
    "ja": {
-    "summary": "イェジュンとウノ、ダンスが上達しないでというコメントを受ける",
+    "summary": "ダンスが上達しないでというコメントに、イェジュンは自分の実力は右肩上がりだと言い、ウノはもう上達してしまったのにどうすればと返す",
     "keywords": [
-     "上達しないで",
-     "ダンス練習",
-     "ダンスの上達",
-     "上達しない希望"
+     "ダンスの実力",
+     "右肩上がり"
     ],
     "queries": [
-     "イェジュン 上達しないで ダンス練習",
-     "イェジュン 上達しないで ダンスの上達"
+     "イェジュン ダンスの実力",
+     "イェジュン 右肩上がり"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho get a comment hoping their dance skills do not improve",
+    "summary": "Begged not to improve at dancing, Yejun says his skills are trending up, and Eunho asks what to do, since his already have",
     "keywords": [
      "dance skills",
-     "do not improve",
-     "dance practice",
-     "dance improvement",
-     "wish for no improvement"
+     "trending up"
     ],
     "queries": [
-     "Yejun dance skills do not improve",
-     "Yejun dance skills dance practice"
+     "Yejun dance skills",
+     "Yejun trending up"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎收到希望他們舞技不要進步的留言",
+    "summary": "留言拜託別讓舞技進步，藝俊說自己是一路上揚，銀虎說已經進步了怎麼辦",
     "keywords": [
      "舞技",
-     "不要進步",
-     "舞蹈練習",
-     "舞技進步",
-     "希望別進步"
+     "一路上揚"
     ],
     "queries": [
-     "藝俊 舞技 不要進步",
-     "藝俊 舞技 舞蹈練習"
+     "藝俊 舞技",
+     "藝俊 一路上揚"
     ]
    }
   },
   {
-   "start": 887,
-   "ko": "예준·밤비·은호가 카메라가 바뀌는 타이밍을 짚는다",
+   "start": 726,
+   "ko": "작곡으로 정신없던 은호가 밤비는 탱자탱자 놀았다고 하자 밤비가 누가 놀았다고 하냐며 티격태격한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、カメラ切り替えのタイミングを指摘",
+    "summary": "作曲で忙しかったウノが、バンビはのんびり遊んでいたと言い、バンビが誰が遊んでいたって言うんだと言い合いになる",
     "keywords": [
-     "カメラ切り替え",
-     "ダンス練習",
-     "カメラの動き",
-     "画面切替"
+     "言い合い",
+     "のんびり"
     ],
     "queries": [
-     "イェジュン カメラ切り替え ダンス練習",
-     "イェジュン カメラ切り替え カメラの動き"
+     "ウノ 言い合い",
+     "ウノ のんびり"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho point out timing of the camera switch",
+    "summary": "Swamped with songwriting, Eunho says Bamby was lounging around, and Bamby wants to know who says he was slacking",
     "keywords": [
-     "timing",
-     "camera switch",
-     "dance practice",
-     "camera movement",
-     "view switch"
+     "bickering",
+     "lounging around"
     ],
     "queries": [
-     "Yejun timing camera switch",
-     "Yejun timing dance practice"
+     "Eunho bickering",
+     "Eunho lounging around"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎指出切換鏡頭的時機",
+    "summary": "忙著作曲的銀虎說斑比悠哉在玩，斑比反問誰說他在玩，兩人鬥起嘴來",
     "keywords": [
-     "切換鏡頭",
-     "時機",
-     "舞蹈練習",
-     "鏡頭移動",
-     "畫面切換"
+     "鬥嘴",
+     "悠哉"
     ],
     "queries": [
-     "藝俊 切換鏡頭 時機",
-     "藝俊 切換鏡頭 舞蹈練習"
+     "銀虎 鬥嘴",
+     "銀虎 悠哉"
     ]
    }
   },
   {
-   "start": 1111,
-   "ko": "예준·밤비·은호가 국밥을 사흘 정도 먹은 경험을 나눈다",
+   "start": 839,
+   "ko": "은호가 왜요 왜요 왜 안무를 이상하게 추면서 일부러 다르게 한 거라고 우기자 예준은 다시 배우라고 하고 은호는 이런 춤 4위에게 진 걸 억울해한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、クッパを3日間ほど食べた経験を話す",
+    "summary": "ウノが「Why?」の振り付けを変な動きで踊ってわざとだと言い張り、イェジュンに習い直せと言われ、こんなダンス4位に負けたことを悔しがる",
     "keywords": [
-     "3日間",
-     "おすすめ料理"
+     "「Why?」",
+     "ダンス序列"
     ],
     "queries": [
-     "イェジュン クッパ 3日間",
-     "イェジュン クッパ おすすめ料理"
+     "ウノ 「Why?」",
+     "ウノ ダンス序列"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho share eating gukbap for about three days",
+    "summary": "Eunho butchers the “Why?” choreography and swears it’s on purpose. Relearn it, says Yejun, the man who beat him to fourth place",
     "keywords": [
-     "three days",
-     "food recommendations"
+     "Why?",
+     "dance ranking"
     ],
     "queries": [
-     "Yejun gukbap three days",
-     "Yejun gukbap food recommendations"
+     "Eunho Why?",
+     "Eunho dance ranking"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎聊到吃了約三天湯飯的經歷",
+    "summary": "銀虎把〈Why?〉跳得很怪還說是故意的，被藝俊說要重學，他為輸給這個舞蹈第四名感到委屈",
     "keywords": [
-     "三天",
-     "美食推薦"
+     "〈Why?〉",
+     "舞蹈排名"
     ],
     "queries": [
-     "藝俊 三天 美食推薦",
-     "藝俊 三天"
+     "銀虎 〈Why?〉",
+     "銀虎 舞蹈排名"
+    ]
+   }
+  },
+  {
+   "start": 1055,
+   "ko": "은호를 따라 바지락칼국숫집에 간 노아가 너무 맛있어서 무리하게 먹다가 체했다고 폭로한다",
+   "ja": {
+    "summary": "ウノについてアサリカルグクスの店に行ったノアが、おいしすぎて無理に食べて胃もたれしたと暴露する",
+    "keywords": [
+     "アサリカルグクス",
+     "胃もたれ"
+    ],
+    "queries": [
+     "ウノ アサリカルグクス",
+     "ウノ 胃もたれ"
+    ]
+   },
+   "en": {
+    "summary": "Word is that Noah went with Eunho for clam kalguksu, liked it so much he overdid it, and got indigestion",
+    "keywords": [
+     "clam kalguksu",
+     "indigestion"
+    ],
+    "queries": [
+     "Eunho clam kalguksu",
+     "Eunho indigestion"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎爆料諾亞跟他去吃蛤蜊刀削麵，太好吃硬撐結果消化不良",
+    "keywords": [
+     "蛤蜊刀削麵",
+     "消化不良"
+    ],
+    "queries": [
+     "銀虎 蛤蜊刀削麵",
+     "銀虎 消化不良"
+    ]
+   }
+  },
+  {
+   "start": 1091,
+   "ko": "바지락칼국수만 삼시세끼 2주도 먹을 수 있다는 은호에게 예준이 자기는 실제로 국밥만 사흘을 먹어 봤고 일주일도 가능하다고 한다",
+   "ja": {
+    "summary": "アサリカルグクスだけで三食2週間いけると言うウノに、イェジュンは実際にクッパだけを3日食べたことがあり1週間も可能だと言う",
+    "keywords": [
+     "アサリカルグクス",
+     "クッパ"
+    ],
+    "queries": [
+     "ウノ アサリカルグクス",
+     "ウノ クッパ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho could live on clam kalguksu for two weeks. Yejun once ate only gukbap for three days and says a week is doable",
+    "keywords": [
+     "clam kalguksu",
+     "gukbap"
+    ],
+    "queries": [
+     "Eunho clam kalguksu",
+     "Eunho gukbap"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說三餐只吃蛤蜊刀削麵兩週都行，藝俊說自己真的連吃過三天湯飯，一週也沒問題",
+    "keywords": [
+     "蛤蜊刀削麵",
+     "湯飯"
+    ],
+    "queries": [
+     "銀虎 蛤蜊刀削麵",
+     "銀虎 湯飯"
     ]
    }
   },
   {
    "start": 1244,
-   "ko": "노아가 말투를 흉내 낼 때 왜 더 말을 더듬느냐는 질문의 주인공이 된다",
+   "ko": "은호가 노아의 말투를 갈수록 심하게 더듬으며 흉내 내자 밤비가 노아 형이 바보도 아니고 그건 아니라며 말린다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、ノアの話し方をまねるとなぜどもるのかと質問",
+    "summary": "ウノがノアの話し方をどんどん大げさにどもりながらまねし、バンビがそれはやりすぎだと止める",
     "keywords": [
-     "どもる",
-     "おすすめ料理",
-     "話し方のまね",
-     "言葉が詰まる"
+     "モノマネ",
+     "ノア"
     ],
     "queries": [
-     "イェジュン どもる おすすめ料理",
-     "イェジュン どもる 話し方のまね"
+     "ウノ モノマネ",
+     "ウノ ノア"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho question why an imitation of Noah’s speech involves more stuttering",
+    "summary": "Eunho’s impression of Noah gets more stammery every time, until Bamby says he’s gone too far",
     "keywords": [
-     "imitation",
-     "stuttering",
-     "food recommendations",
-     "speech imitation",
-     "stuttering imitation"
+     "impression",
+     "Noah"
     ],
     "queries": [
-     "Yejun imitation stuttering",
-     "Yejun imitation food recommendations"
+     "Eunho impression",
+     "Eunho Noah"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎問為什麼模仿諾亞語氣時反而更結巴",
+    "summary": "銀虎模仿諾亞說話越來越結巴誇張，斑比說這樣太過分了出面制止",
     "keywords": [
      "模仿",
-     "結巴",
-     "美食推薦",
-     "模仿語氣",
-     "模仿結巴"
+     "諾亞"
     ],
     "queries": [
-     "藝俊 模仿 美食推薦",
-     "藝俊 美食推薦 結巴"
+     "銀虎 模仿",
+     "銀虎 諾亞"
     ]
    }
   },
@@ -421,41 +576,38 @@
   },
   {
    "start": 1446,
-   "ko": "예준·밤비·은호가 지도로 홍대 거리를 둘러보다 돈 주는 남자를 발견한다",
+   "ko": "지도에서 홍대의 돈 주는 남자라는 가게를 발견한 예준이 퇴사하고 저기로 가면 월급을 준다고 너스레를 떨고 은호는 전화해서 얼마 줄 수 있는지 묻자고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、地図で弘大の通りを見てお金を渡す男性を発見",
+    "summary": "地図で弘大の「お金をくれる男」という店を見つけたイェジュンが、会社を辞めて行けば給料をくれると冗談を言い、ウノはいくらくれるか電話で聞こうと言う",
     "keywords": [
      "弘大",
-     "お金を渡す男性",
-     "おすすめ料理"
+     "変わった店名"
     ],
     "queries": [
-     "イェジュン 弘大 お金を渡す男性",
-     "イェジュン 弘大 おすすめ料理"
+     "イェジュン 弘大",
+     "イェジュン 変わった店名"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho spot a man giving money while exploring Hongdae streets on a map",
+    "summary": "On the map of Hongdae, Yejun finds a shop called “The Man Who Gives Money” and advises quitting your job for it. Eunho wants to call and ask how much",
     "keywords": [
-     "man giving money",
      "Hongdae",
-     "food recommendations"
+     "shop name"
     ],
     "queries": [
-     "Yejun man giving money Hongdae",
-     "Yejun man giving money food recommendations"
+     "Yejun Hongdae",
+     "Yejun shop name"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎看地圖逛弘大街道時發現給錢的男子",
+    "summary": "藝俊在地圖上發現弘大有家店叫「給錢的男人」，開玩笑說辭職去那領薪水，銀虎想打電話問能給多少",
     "keywords": [
      "弘大",
-     "給錢的男子",
-     "美食推薦"
+     "怪店名"
     ],
     "queries": [
-     "藝俊 弘大 給錢的男子",
-     "藝俊 弘大 美食推薦"
+     "藝俊 弘大",
+     "藝俊 怪店名"
     ]
    }
   },
@@ -498,6 +650,80 @@
    }
   },
   {
+   "start": 1726,
+   "ko": "은호가 면에서 은행 맛이 난다고 하자 밤비가 농협은행이냐고 묻고 국민은행, 기업은행까지 이어진다",
+   "ja": {
+    "summary": "ウノが麺から銀杏（ウネン）の味がすると言うと、バンビが農協銀行かと聞き、国民銀行や企業銀行まで続くダジャレになる",
+    "keywords": [
+     "銀杏と銀行",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ 銀杏と銀行",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tastes ginkgo in the noodles. Since that’s also the word for “bank,” Bamby asks which branch, and the bank names start flying",
+    "keywords": [
+     "ginkgo or bank",
+     "pun"
+    ],
+    "queries": [
+     "Eunho ginkgo or bank",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說麵裡吃得出銀杏味，因為和「銀行」同音，斑比問是農協銀行嗎，接著國民、企業銀行全出來了",
+    "keywords": [
+     "銀杏",
+     "銀行諧音"
+    ],
+    "queries": [
+     "銀虎 銀杏",
+     "銀虎 銀行諧音"
+    ]
+   }
+  },
+  {
+   "start": 1783,
+   "ko": "단골 칼국숫집 사장님이 아들 왔냐고 부르며 국물이 넘칠 만큼 바지락을 준다는 은호에게 예준과 밤비가 이제 못 가겠다고 웃는다",
+   "ja": {
+    "summary": "行きつけの店の社長が「息子よ来たか」と言って汁があふれるほどアサリをくれると話すウノに、もう行けないねとみんなが笑う",
+    "keywords": [
+     "常連",
+     "社長"
+    ],
+    "queries": [
+     "ウノ 常連",
+     "ウノ 社長"
+    ]
+   },
+   "en": {
+    "summary": "The owner of his kalguksu place calls him “son” and piles on clams till the bowl overflows, Eunho claims, and the others say he can’t go back now",
+    "keywords": [
+     "regular",
+     "restaurant owner"
+    ],
+    "queries": [
+     "Eunho regular",
+     "Eunho restaurant owner"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說常去的刀削麵店老闆會叫他「兒子來啦」，蛤蜊多到湯都滿出來，大家笑說這下不能再去了",
+    "keywords": [
+     "熟客",
+     "老闆"
+    ],
+    "queries": [
+     "銀虎 熟客",
+     "銀虎 老闆"
+    ]
+   }
+  },
+  {
    "start": 1833,
    "ko": "은호가 기본에 충실한 칼국수 설명에 바지락칼국수 박사라는 말을 듣는다",
    "ja": {
@@ -536,38 +762,38 @@
   },
   {
    "start": 1912,
-   "ko": "은호가 칼국수에 곁들이는 보리밥과 소화에 관해 말한다",
+   "ko": "칼국숫집 보리밥이 무한 리필이라는 은호에게 밤비가 그래서 냄새가 났구나 하고 놀리며 방귀 참는 자세까지 흉내 낸다",
    "ja": {
-    "summary": "ウノ、カルグクスに添える麦ご飯と消化について語る",
+    "summary": "カルグクス店の麦ご飯が食べ放題だと言うウノを、バンビがだから臭ったのかとからかい、おならを我慢する姿勢までまねする",
     "keywords": [
      "麦ご飯",
-     "消化"
+     "おなら"
     ],
     "queries": [
-     "ウノ 麦ご飯 消化",
-     "ウノ 麦ご飯"
+     "ウノ 麦ご飯",
+     "ウノ おなら"
     ]
    },
    "en": {
-    "summary": "Eunho discusses barley rice served with kalguksu and digestion",
+    "summary": "The kalguksu place has unlimited barley rice, says Eunho. So that’s what the smell was, Bamby teases, miming someone holding in a fart",
     "keywords": [
      "barley rice",
-     "digestion"
+     "fart"
     ],
     "queries": [
-     "Eunho barley rice digestion",
-     "Eunho barley rice"
+     "Eunho barley rice",
+     "Eunho fart"
     ]
    },
    "tw": {
-    "summary": "銀虎聊到刀切麵搭配大麥飯及消化",
+    "summary": "銀虎說刀削麵店的大麥飯吃到飽，斑比調侃難怪有味道，還模仿忍屁的姿勢",
     "keywords": [
      "大麥飯",
-     "消化"
+     "放屁"
     ],
     "queries": [
-     "銀虎 大麥飯 消化",
-     "銀虎 大麥飯"
+     "銀虎 大麥飯",
+     "銀虎 放屁"
     ]
    }
   },
@@ -684,38 +910,38 @@
   },
   {
    "start": 2219,
-   "ko": "은호가 두 사람이 곱빼기 하나를 시키면 양이 맞을 것 같다고 한다",
+   "ko": "은호가 자기는 곱빼기를 8분 만에 삼켜 버리지만 플리는 둘이서 곱빼기 하나가 딱 맞으니 두 개는 절대 시키지 말라고 당부한다",
    "ja": {
-    "summary": "ウノ、二人で大盛り1つなら量がちょうどいいと言う",
+    "summary": "ウノが自分は大盛りを8分で飲み込むように食べるが、PLLIは2人で大盛り1つがちょうどいいから2つは絶対頼むなと念を押す",
     "keywords": [
-     "大盛り1つ",
-     "ちょうどいい"
+     "大盛り",
+     "8分"
     ],
     "queries": [
-     "ウノ 大盛り1つ ちょうどいい",
-     "ウノ 大盛り1つ"
+     "ウノ 大盛り",
+     "ウノ 8分"
     ]
    },
    "en": {
-    "summary": "Eunho suggests one large serving is enough for two",
+    "summary": "Eunho inhales a double portion in eight minutes, but he warns PLLI that one double feeds two and never to order two",
     "keywords": [
-     "large serving",
-     "enough for two"
+     "double portion",
+     "eight minutes"
     ],
     "queries": [
-     "Eunho large serving enough for two",
-     "Eunho large serving"
+     "Eunho double portion",
+     "Eunho eight minutes"
     ]
    },
    "tw": {
-    "summary": "銀虎說兩人點一份加大份量應該剛剛好",
+    "summary": "銀虎說自己8分鐘就吞掉加大份，但提醒PLLI兩人點一份加大就好，千萬別點兩份",
     "keywords": [
-     "一份加大",
-     "剛剛好"
+     "加大份",
+     "8分鐘"
     ],
     "queries": [
-     "銀虎 一份加大 剛剛好",
-     "銀虎 一份加大"
+     "銀虎 加大份",
+     "銀虎 8分鐘"
     ]
    }
   },
@@ -869,42 +1095,38 @@
   },
   {
    "start": 2739,
-   "ko": "예준·밤비·은호가 평양냉면집에 식초와 겨자가 왜 있는지를 두고 공방을 벌인다",
+   "ko": "평양냉면집에 식초와 겨자가 왜 있는지 이해가 안 된다는 밤비에게 은호가 그럼 없애야 된다는 거냐고 몰아가고 밤비는 그건 도은호 씨 의견이라며 빠져나간다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、平壌冷麺店に酢とからしがある理由を議論",
+    "summary": "平壌冷麺の店に酢とからしがある理由がわからないと言うバンビを、ウノがつまりなくすべきだということかと追い込み、バンビはそれはド・ウノさんの意見だと逃げる",
     "keywords": [
-     "酢",
-     "からし"
+     "平壌冷麺",
+     "酢とからし"
     ],
     "queries": [
-     "イェジュン 酢 からし",
-     "イェジュン 酢",
-     "バンビ 平壌冷麺 酢"
+     "バンビ 平壌冷麺",
+     "バンビ 酢とからし"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho debate why Pyongyang cold noodle restaurants serve vinegar and mustard",
+    "summary": "Bamby doesn’t get why Pyongyang naengmyeon places have vinegar and mustard. So ban them? Eunho prods, and Bamby says that’s Mr. Do Eunho’s opinion",
     "keywords": [
-     "vinegar",
-     "mustard",
-     "Pyongyang cold noodles"
+     "Pyongyang naengmyeon",
+     "vinegar and mustard"
     ],
     "queries": [
-     "Yejun vinegar mustard",
-     "Yejun vinegar",
-     "Bamby cold noodles vinegar"
+     "Bamby Pyongyang naengmyeon",
+     "Bamby vinegar and mustard"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎爭論平壤冷麵店為何有醋芥末",
+    "summary": "斑比說不懂平壤冷麵店為何放醋和芥末，銀虎帶風向問是要廢除嗎，斑比說那是都銀虎先生的意見",
     "keywords": [
-     "醋",
-     "芥末"
+     "平壤冷麵",
+     "醋和芥末"
     ],
     "queries": [
-     "藝俊 醋 芥末",
-     "藝俊 醋",
-     "斑比 平壤冷麵 醋"
+     "斑比 平壤冷麵",
+     "斑比 醋和芥末"
     ]
    }
   },
@@ -1017,6 +1239,43 @@
     "queries": [
      "斑比 Sung Si-kyung 白切肉",
      "斑比 Sung Si-kyung"
+    ]
+   }
+  },
+  {
+   "start": 2935,
+   "ko": "수육 부위가 아롱사태냐고 헷갈리던 셋이 무슨 사태냐고 하다가 비상사태라는 말장난으로 빠진다",
+   "ja": {
+    "summary": "茹で肉の部位「アロンサテ」がわからない3人が、何のサテだと言ううちに「非常事態（ピサンサテ）」というダジャレになる",
+    "keywords": [
+     "ダジャレ",
+     "肉の部位"
+    ],
+    "queries": [
+     "バンビ ダジャレ",
+     "バンビ 肉の部位"
+    ]
+   },
+   "en": {
+    "summary": "Puzzling over a beef cut called arong-satae, they wonder what satae it is and land on bisang-satae, a state of emergency",
+    "keywords": [
+     "pun",
+     "beef cut"
+    ],
+    "queries": [
+     "Bamby pun",
+     "Bamby beef cut"
+    ]
+   },
+   "tw": {
+    "summary": "三人搞不清肉的部位「Arong-satae」，問到底是什麼satae，最後變成「緊急事態」的諧音梗",
+    "keywords": [
+     "諧音梗",
+     "肉的部位"
+    ],
+    "queries": [
+     "斑比 諧音梗",
+     "斑比 肉的部位"
     ]
    }
   },
@@ -1257,38 +1516,38 @@
   },
   {
    "start": 3515,
-   "ko": "예준이 지도에서 별도 대기실과 주차장 위치를 짚는다",
+   "ko": "예준이 제주 해장국집은 대기실이 따로 있을 만큼 붐빈다며 차 안에서 번호 부르는 소리를 들을 수 있는 황금 주차 자리까지 콕 집어 준다",
    "ja": {
-    "summary": "イェジュン、地図で専用の待合室と駐車場を示す",
+    "summary": "イェジュンが済州のヘジャングク店は待合室があるほど混むと言い、車の中で番号を呼ぶ声が聞こえる黄金の駐車位置まで教える",
     "keywords": [
-     "待合室",
-     "駐車場"
+     "済州",
+     "駐車のコツ"
     ],
     "queries": [
-     "イェジュン 待合室 駐車場",
-     "イェジュン 待合室"
+     "イェジュン 済州",
+     "イェジュン 駐車のコツ"
     ]
    },
    "en": {
-    "summary": "Yejun points out the separate waiting room and parking lot on the map",
+    "summary": "The Jeju hangover soup place is so busy it has a waiting room, so Yejun marks the golden parking spot where you can hear your number called",
     "keywords": [
-     "waiting room",
-     "parking lot"
+     "Jeju",
+     "parking tip"
     ],
     "queries": [
-     "Yejun waiting room parking lot",
-     "Yejun waiting room"
+     "Yejun Jeju",
+     "Yejun parking tip"
     ]
    },
    "tw": {
-    "summary": "藝俊在地圖指出獨立候位室與停車場",
+    "summary": "藝俊說濟州醒酒湯店熱門到有等候室，還指出坐在車裡就能聽到叫號的黃金停車位",
     "keywords": [
-     "候位室",
-     "停車場"
+     "濟州",
+     "停車秘訣"
     ],
     "queries": [
-     "藝俊 候位室 停車場",
-     "藝俊 候位室"
+     "藝俊 濟州",
+     "藝俊 停車秘訣"
     ]
    }
   },
@@ -1516,40 +1775,38 @@
   },
   {
    "start": 4350,
-   "ko": "예준이 국밥 한 그릇과 함께 기억에 남은 가게 인심을 전한다",
+   "ko": "부산 국밥집에서 돈을 안 가져온 할아버지에게 사장님이 드셨으면 됐다며 다음에 또 오시라고 하는 걸 본 예준이 감동받았던 이야기를 들려준다",
    "ja": {
-    "summary": "イェジュン、クッパ一杯と共に記憶に残る店の人情を話す",
+    "summary": "釜山のクッパ店でお金を忘れたおじいさんに、店主が食べたならそれでいい、また来てと言うのを見て感動したとイェジュンが話す",
     "keywords": [
-     "店の人情",
-     "話す"
+     "釜山",
+     "おじいさん"
     ],
     "queries": [
-     "イェジュン 店の人情 話す",
-     "イェジュン 店の人情"
+     "イェジュン 釜山",
+     "イェジュン おじいさん"
     ]
    },
    "en": {
-    "summary": "Yejun recalls the restaurant’s hospitality with a bowl of gukbap",
+    "summary": "At a Busan gukbap place, Yejun saw an elderly man who’d forgotten his money be told “As long as you ate well, come again,” and was moved",
     "keywords": [
-     "hospitality",
-     "gukbap",
-     "Korean restaurants"
+     "Busan",
+     "kindness"
     ],
     "queries": [
-     "Yejun hospitality gukbap",
-     "Yejun hospitality Korean restaurants"
+     "Yejun Busan",
+     "Yejun kindness"
     ]
    },
    "tw": {
-    "summary": "藝俊分享一碗湯飯與難忘的店家人情味",
+    "summary": "藝俊說在釜山湯飯店看到老爺爺忘了帶錢，老闆說吃飽就好、下次再來，讓他很感動",
     "keywords": [
-     "湯飯",
-     "店家人情味",
-     "韓國美食"
+     "釜山",
+     "老爺爺"
     ],
     "queries": [
-     "藝俊 湯飯 店家人情味",
-     "藝俊 湯飯 韓國美食"
+     "藝俊 釜山",
+     "藝俊 老爺爺"
     ]
    }
   },
@@ -1592,9 +1849,9 @@
   },
   {
    "start": 4586,
-   "ko": "은호가 그날 국밥은 예준이 계산했다고 전한다",
+   "ko": "셋이 홍대에서 국밥을 들이켰던 날 이야기를 하다가 밤비가 그날 예준이 계산했다고 알려 준다",
    "ja": {
-    "summary": "ウノ、その日のクッパ代はイェジュンが支払ったと語る",
+    "summary": "3人で弘大でクッパをかき込んだ日の話をし、バンビがその日はイェジュンが払ったと明かす",
     "keywords": [
      "クッパ代",
      "支払った"
@@ -1605,7 +1862,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho says Yejun paid for their gukbap that day",
+    "summary": "Recalling the night the three of them gulped down gukbap in Hongdae, Bamby mentions that Yejun paid",
     "keywords": [
      "paid",
      "gukbap",
@@ -1617,7 +1874,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說那天湯飯是藝俊買單",
+    "summary": "聊到三人在弘大大口喝湯飯那天，斑比說那天是藝俊請客",
     "keywords": [
      "湯飯",
      "買單",
@@ -1741,82 +1998,113 @@
    }
   },
   {
-   "start": 4944,
-   "ko": "예준·밤비·은호가 콩국수에 설탕과 소금 중 뭘 넣는지 묻자 소금과 설탕 양쪽 답이 나온다",
+   "start": 4911,
+   "ko": "서울 맛집을 너무 잘 안다는 의심을 받자 셋이 테라를 모르는 척하며 여의도는 부산 쪽에 있다고 우긴다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、コングクスに砂糖か塩か尋ねて両方の答えが出る",
+    "summary": "ソウルの名店に詳しすぎると疑われ、3人がテラを知らないふりをして汝矣島は釜山のほうにあると言い張る",
     "keywords": [
-     "砂糖",
-     "塩",
-     "食べ物の話"
+     "汝矣島",
+     "知らないふり"
     ],
     "queries": [
-     "イェジュン 砂糖 塩",
-     "イェジュン 砂糖 食べ物の話"
+     "バンビ 汝矣島",
+     "バンビ 知らないふり"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho ask whether to add sugar or salt to kongguksu and get both answers",
+    "summary": "Suspiciously well versed in Seoul restaurants, they feign ignorance of Terra and insist Yeouido is somewhere near Busan",
     "keywords": [
-     "sugar",
-     "salt"
+     "Yeouido",
+     "playing dumb"
     ],
     "queries": [
-     "Yejun sugar salt",
-     "Yejun sugar"
+     "Bamby Yeouido",
+     "Bamby playing dumb"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎問豆漿麵加糖或鹽，兩種答案都有",
+    "summary": "被懷疑對首爾美食太熟，三人假裝不懂Terra，硬說汝矣島在釜山那邊",
     "keywords": [
-     "糖",
-     "鹽"
+     "汝矣島",
+     "裝傻"
     ],
     "queries": [
-     "藝俊 糖 鹽",
-     "藝俊 糖"
+     "斑比 汝矣島",
+     "斑比 裝傻"
+    ]
+   }
+  },
+  {
+   "start": 4944,
+   "ko": "콩국수에 설탕이냐 소금이냐는 질문에 은호가 설탕은 오답이라고 못 박고 셋 다 소금이라고 입을 모은다",
+   "ja": {
+    "summary": "豆乳麺に砂糖か塩かと聞かれ、ウノが砂糖は不正解だと断言し、3人とも塩で一致する",
+    "keywords": [
+     "豆乳麺",
+     "塩派"
+    ],
+    "queries": [
+     "ウノ 豆乳麺",
+     "ウノ 塩派"
+    ]
+   },
+   "en": {
+    "summary": "Sugar or salt in soy milk noodles? Sugar is flat-out the wrong answer, rules Eunho, and all three side with salt",
+    "keywords": [
+     "soy milk noodles",
+     "salt"
+    ],
+    "queries": [
+     "Eunho soy milk noodles",
+     "Eunho salt"
+    ]
+   },
+   "tw": {
+    "summary": "被問豆漿冷麵加糖還是加鹽，銀虎斷言加糖是錯誤答案，三人一致選鹽",
+    "keywords": [
+     "豆漿冷麵",
+     "加鹽"
+    ],
+    "queries": [
+     "銀虎 豆漿冷麵",
+     "銀虎 加鹽"
     ]
    }
   },
   {
    "start": 5031,
-   "ko": "예준·밤비·은호가 봉골레 파스타에 보조개를 넣으면 안 되냐는 말장난을 한다",
+   "ko": "은호가 봉골레 파스타에 홍합 대신 보조개를 넣으면 안 되냐는 말장난을 하고 최악이라는 말에도 오늘 감이 좋다며 혼자 뿌듯해한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、ボンゴレパスタにえくぼ（韓国語の発音が似ている）を入れようとダジャレ",
+    "summary": "ウノがボンゴレパスタにえくぼ（ポジョゲ）を入れてはだめかとダジャレを言い、最悪だと言われても今日は冴えていると1人で満足する",
     "keywords": [
-     "ボンゴレパスタ",
      "えくぼ",
-     "食べ物の話",
-     "ボンゴレ えくぼ",
-     "bonggolle bojogae"
+     "ダジャレ"
     ],
     "queries": [
-     "イェジュン ボンゴレパスタ えくぼ",
-     "イェジュン ボンゴレパスタ 食べ物の話"
+     "ウノ えくぼ",
+     "ウノ ダジャレ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho pun on the similar sounds of vongole pasta and dimples in Korean",
+    "summary": "Mussels in vongole? How about dimples, asks Eunho, as “bojogae” sounds like a clam. Told it’s the worst, he only feels he’s on a roll",
     "keywords": [
-     "vongole pasta",
-     "dimples",
-     "bonggolle bojogae"
+     "dimple",
+     "pun"
     ],
     "queries": [
-     "Yejun vongole pasta dimples",
-     "Yejun vongole pasta"
+     "Eunho dimple",
+     "Eunho pun"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎用韓語蛤蜊義大利麵與酒窩發音相近的梗開玩笑",
+    "summary": "銀虎問蛤蜊義大利麵能不能放酒窩（韓文與貝類諧音），被說爛透了還自誇今天手感很好",
     "keywords": [
-     "蛤蜊義大利麵",
      "酒窩",
-     "bonggolle bojogae"
+     "諧音梗"
     ],
     "queries": [
-     "藝俊 蛤蜊義大利麵 酒窩",
-     "藝俊 蛤蜊義大利麵"
+     "銀虎 酒窩",
+     "銀虎 諧音梗"
     ]
    }
   },
@@ -1860,115 +2148,149 @@
   },
   {
    "start": 5305,
-   "ko": "예준·밤비·은호가 한남동의 24시간 감자탕집 이름을 읽는다",
+   "ko": "맛집을 줄줄이 추천하면서도 광고는 한 번도 받은 적이 없다는 셋이 광고는 자신 있으니 기다리고 있다고 어필한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、漢南洞の24時間カムジャタン店名を読む",
+    "summary": "名店を次々に勧めながらも広告は一度も受けたことがないと言う3人が、広告には自信があるので待っているとアピールする",
     "keywords": [
-     "漢南洞",
-     "24時間カムジャタン",
-     "食べ物の話"
+     "PR案件",
+     "アピール"
     ],
     "queries": [
-     "イェジュン 漢南洞 24時間カムジャタン",
-     "イェジュン 漢南洞 食べ物の話"
+     "イェジュン PR案件",
+     "イェジュン アピール"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho read the name of a 24-hour gamjatang restaurant in Hannam-dong",
+    "summary": "After plugging restaurant after restaurant, they swear none of it was sponsored, adding that they’re great at ads and waiting for one",
     "keywords": [
-     "24-hour gamjatang",
-     "Hannam-dong"
+     "sponsorship",
+     "pitch"
     ],
     "queries": [
-     "Yejun 24-hour gamjatang Hannam-dong",
-     "Yejun 24-hour gamjatang"
+     "Yejun sponsorship",
+     "Yejun pitch"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎唸出漢南洞24小時馬鈴薯排骨湯店名",
+    "summary": "狂推美食店的三人強調從沒接過業配，還說很有自信，正在等廣告上門",
     "keywords": [
-     "漢南洞",
-     "24 小時馬鈴薯排骨湯"
+     "業配",
+     "自薦"
     ],
     "queries": [
-     "藝俊 漢南洞 24 小時馬鈴薯排骨湯",
-     "藝俊 漢南洞"
+     "藝俊 業配",
+     "藝俊 自薦"
     ]
    }
   },
   {
    "start": 5415,
-   "ko": "예준·밤비·은호가 분짜는 무엇을 줄인 말이냐고 묻는다",
+   "ko": "은호가 분짜를 좋아한다고 하자 밤비가 무엇의 줄임말이냐고 묻고는 갑자기 분위기 짜증이라고 풀어 버린다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、ブンチャーは何の略語か尋ねる",
+    "summary": "ウノがブンチャー好きだと言うと、バンビが何の略かと聞き、「突然ムード（プニギ）がイラつく（チャジュン）」と勝手に解釈する",
     "keywords": [
      "ブンチャー",
-     "略語",
-     "食べ物の話"
+     "ダジャレ"
     ],
     "queries": [
-     "イェジュン ブンチャー 略語",
-     "イェジュン ブンチャー 食べ物の話"
+     "バンビ ブンチャー",
+     "バンビ ダジャレ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho ask what bun cha is supposedly short for",
+    "summary": "Eunho likes bún chả, and Bamby turns the Korean spelling, “bunjja,” into an abbreviation for a mood suddenly gone sour",
     "keywords": [
-     "bun cha",
-     "abbreviation"
+     "bún chả",
+     "wordplay"
     ],
     "queries": [
-     "Yejun bun cha abbreviation",
-     "Yejun bun cha"
+     "Bamby bún chả",
+     "Bamby wordplay"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎問越式烤肉米線（bun cha）是什麼縮寫",
+    "summary": "銀虎說喜歡越南烤肉米線，斑比問那是什麼的縮寫，自己解成「氣氛突然很煩」",
     "keywords": [
-     "越式烤肉米線",
-     "縮寫"
+     "越南米線",
+     "諧音梗"
     ],
     "queries": [
-     "藝俊 越式烤肉米線 縮寫",
-     "藝俊 越式烤肉米線"
+     "斑比 越南米線",
+     "斑比 諧音梗"
     ]
    }
   },
   {
    "start": 5566,
-   "ko": "예준·밤비·은호가 엽기떡볶이의 마라맛을 언급한다",
+   "ko": "마라라면 다 좋다는 예준은 마라샹궈에 즉석밥 두 개를 먹는다고 하고 은호는 신성한 떡볶이에 마라를 넣는 건 이해할 수 없다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、ヨプトッポッキの麻辣味に触れる",
+    "summary": "麻辣なら何でも好きなイェジュンは麻辣香鍋でご飯を2パック食べると言い、ウノは神聖なトッポッキに麻辣を入れるのは理解できないと言う",
     "keywords": [
-     "ヨプトッポッキ",
-     "麻辣味",
-     "食べ物の話"
+     "麻辣",
+     "トッポッキ"
     ],
     "queries": [
-     "イェジュン ヨプトッポッキ 麻辣味",
-     "イェジュン ヨプトッポッキ 食べ物の話"
+     "イェジュン 麻辣",
+     "イェジュン トッポッキ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho mention mala flavor of Yupdduk",
+    "summary": "Yejun loves all things mala and has two rice packs with his mala xiang guo. Eunho can’t accept mala in something as sacred as tteokbokki",
     "keywords": [
-     "mala flavor",
-     "Yupdduk"
+     "mala",
+     "tteokbokki"
     ],
     "queries": [
-     "Yejun mala flavor Yupdduk",
-     "Yejun mala flavor"
+     "Yejun mala",
+     "Yejun tteokbokki"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎提到Yupdduk辣炒年糕的麻辣口味",
+    "summary": "熱愛麻辣的藝俊說吃麻辣香鍋要配兩盒飯，銀虎則無法理解神聖的辣炒年糕竟然加麻辣",
     "keywords": [
-     "Yupdduk辣炒年糕",
-     "麻辣口味"
+     "麻辣",
+     "辣炒年糕"
     ],
     "queries": [
-     "藝俊 Yupdduk辣炒年糕 麻辣口味",
-     "藝俊 Yupdduk辣炒年糕"
+     "藝俊 麻辣",
+     "藝俊 辣炒年糕"
+    ]
+   }
+  },
+  {
+   "start": 5657,
+   "ko": "맛집을 너무 잘 안다는 의심에 은호가 아스테룸에는 사진만 보고 맛을 느끼는 기능이 있어서 실제로 가 본 건 아니라고 둘러댄다",
+   "ja": {
+    "summary": "名店に詳しすぎると疑われ、ウノがアステルムには写真を見るだけで味がわかる機能があり、実際に行ったわけではないとごまかす",
+    "keywords": [
+     "アステルム",
+     "ごまかし"
+    ],
+    "queries": [
+     "ウノ アステルム",
+     "ウノ ごまかし"
+    ]
+   },
+   "en": {
+    "summary": "How do they know so many restaurants? Asterum lets you taste food from photos, Eunho explains, so no, they haven’t really been there",
+    "keywords": [
+     "Asterum",
+     "cover story"
+    ],
+    "queries": [
+     "Eunho Asterum",
+     "Eunho cover story"
+    ]
+   },
+   "tw": {
+    "summary": "被懷疑太懂美食，銀虎圓說Asterum有看照片就能嚐到味道的功能，並沒有真的去過",
+    "keywords": [
+     "Asterum",
+     "圓謊"
+    ],
+    "queries": [
+     "銀虎 Asterum",
+     "銀虎 圓謊"
     ]
    }
   },
@@ -2383,75 +2705,112 @@
   },
   {
    "start": 7261,
-   "ko": "예준·밤비·은호가 가정통신문을 다시 읽어 보라고 안내한다",
+   "ko": "가정통신문 5행시에 도전한 셋이 가족같은 정든 통통통까지는 갔지만 점점 문법을 거부하며 이상해진다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、家庭通信を読み返してと案内",
+    "summary": "「家庭通信文」の5文字であいうえお作文に挑戦した3人が、途中からどんどん文法を無視しておかしくなる",
     "keywords": [
-     "家庭通信",
-     "読み返して"
+     "あいうえお作文",
+     "家庭通信文"
     ],
     "queries": [
-     "イェジュン 家庭通信 読み返して",
-     "イェジュン 家庭通信"
+     "イェジュン あいうえお作文",
+     "イェジュン 家庭通信文"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho direct fans to reread the family newsletter",
+    "summary": "The three try an acrostic on the Korean for “school newsletter,” which abandons grammar halfway through",
     "keywords": [
-     "reread",
-     "family newsletter"
+     "acrostic",
+     "school newsletter"
     ],
     "queries": [
-     "Yejun reread family newsletter",
-     "Yejun reread"
+     "Yejun acrostic",
+     "Yejun school newsletter"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎提醒大家重讀家庭聯絡單",
+    "summary": "三人挑戰用「家庭通信文」五個字作藏頭詩，途中越來越不顧文法變得很奇怪",
     "keywords": [
-     "重讀",
-     "家庭聯絡單"
+     "藏頭詩",
+     "家庭通信文"
     ],
     "queries": [
-     "藝俊 重讀 家庭聯絡單",
-     "藝俊 重讀"
+     "藝俊 藏頭詩",
+     "藝俊 家庭通信文"
     ]
    }
   },
   {
-   "start": 7471,
-   "ko": "예준·밤비·은호가 더 이상 스포일러를 하면 안 된다고 선을 긋는다",
+   "start": 7315,
+   "ko": "이사팀센터 5행시에 도전한 밤비가 삿으로 시작하는 말을 만들다가 그런 말이 어디 있냐는 타박을 받는다",
    "ja": {
-    "summary": "イェジュン・バンビ・ウノ、これ以上はネタバレ禁止と線を引く",
+    "summary": "別のあいうえお作文に挑んだバンビが、存在しない言葉で始めてそんな言葉がどこにあるんだと突っ込まれる",
     "keywords": [
-     "ネタバレ禁止",
-     "線を引く"
+     "あいうえお作文",
+     "バンビ"
     ],
     "queries": [
-     "イェジュン ネタバレ禁止 線を引く",
-     "イェジュン ネタバレ禁止"
+     "バンビ あいうえお作文",
+     "バンビ バンビ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho draw the line at any more spoilers",
+    "summary": "On the next acrostic, Bamby starts a line with a word that doesn’t exist and gets called out for it",
     "keywords": [
-     "no more spoilers",
-     "spoiler limits"
+     "acrostic",
+     "Bamby"
     ],
     "queries": [
-     "Yejun no more spoilers spoiler limits",
-     "Yejun no more spoilers"
+     "Bamby acrostic",
+     "Bamby Bamby"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎劃清界線表示不能再爆雷",
+    "summary": "斑比挑戰下一個藏頭詩，用不存在的詞開頭，被吐槽哪有這種字",
     "keywords": [
-     "不准再爆雷",
-     "保密底線"
+     "藏頭詩",
+     "斑比"
     ],
     "queries": [
-     "藝俊 不准再爆雷 保密底線",
-     "藝俊 不准再爆雷"
+     "斑比 藏頭詩",
+     "斑比 斑比"
+    ]
+   }
+  },
+  {
+   "start": 7421,
+   "ko": "예준과 은호가 새 노래를 몰래 스포해도 밤비가 전혀 모르자 네 파트잖아 하고 놀리고 밤비는 그제야 알아챈다",
+   "ja": {
+    "summary": "イェジュンとウノが新曲をこっそり匂わせてもバンビが全然気づかず、お前のパートじゃないかとからかわれてようやく気づく",
+    "keywords": [
+     "ネタバレ",
+     "自分のパート"
+    ],
+    "queries": [
+     "イェジュン ネタバレ",
+     "イェジュン 自分のパート"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Eunho sneak in a hint of a new song, and Bamby is stumped until told it’s his own part",
+    "keywords": [
+     "spoiler",
+     "own part"
+    ],
+    "queries": [
+     "Yejun spoiler",
+     "Yejun own part"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和銀虎偷偷劇透新歌，斑比完全沒認出來，被吐槽「這是你的part」才恍然大悟",
+    "keywords": [
+     "劇透",
+     "自己的part"
+    ],
+    "queries": [
+     "藝俊 劇透",
+     "藝俊 自己的part"
     ]
    }
   },

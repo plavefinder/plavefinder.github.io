@@ -132,6 +132,43 @@
    }
   },
   {
+   "start": 372,
+   "ko": "유하민 칭찬 감옥 교도관 일동이라는 이름으로 온 생일 축하 후원에 하민이 교도관도 후원할 수 있냐고 놀란다",
+   "ja": {
+    "summary": "「ユ・ハミン褒め言葉監獄 看守一同」の名前で届いた誕生日のドネーションに、ハミンが看守も投げ銭できるのかと驚く",
+    "keywords": [
+     "褒め言葉の監獄",
+     "誕生日"
+    ],
+    "queries": [
+     "ハミン 褒め言葉の監獄",
+     "ハミン 誕生日"
+    ]
+   },
+   "en": {
+    "summary": "A birthday donation arrives from “all the guards at Yoo Hamin’s compliment prison.” Guards can donate too? marvels Hamin",
+    "keywords": [
+     "compliment prison",
+     "birthday"
+    ],
+    "queries": [
+     "Hamin compliment prison",
+     "Hamin birthday"
+    ]
+   },
+   "tw": {
+    "summary": "以「柳河玟稱讚監獄獄警全體」名義送來的生日斗內，讓河玟驚訝獄警也可以斗內嗎",
+    "keywords": [
+     "稱讚監獄",
+     "生日"
+    ],
+    "queries": [
+     "河玟 稱讚監獄",
+     "河玟 生日"
+    ]
+   }
+  },
+  {
    "start": 558,
    "ko": "하민이 미리 기다렸다는 플리에게 자신도 기다렸다고 한다",
    "ja": {
@@ -218,6 +255,43 @@
    }
   },
   {
+   "start": 788,
+   "ko": "하민이 아이돌 라디오 뒷이야기로 리허설에서 노아가 손을 잡아 줘 다음 가사를 봐 줘로 틀려 손금 보는 노래가 됐다고 폭로한다",
+   "ja": {
+    "summary": "ハミンがアイドルラジオの裏話として、リハーサルでノアが「手を取って、今すぐ」の歌詞を「見て」と間違え、手相を見る歌になったと暴露する",
+    "keywords": [
+     "アドラ",
+     "歌詞ミス"
+    ],
+    "queries": [
+     "ハミン アドラ",
+     "ハミン 歌詞ミス"
+    ]
+   },
+   "en": {
+    "summary": "Behind the scenes at Idol Radio, Hamin reveals, Noah botched “hold my hand right now” into “look at it right now,” turning the song into a palm reading",
+    "keywords": [
+     "Idol Radio",
+     "wrong lyrics"
+    ],
+    "queries": [
+     "Hamin Idol Radio",
+     "Hamin wrong lyrics"
+    ]
+   },
+   "tw": {
+    "summary": "河玟爆料偶像電台的幕後：諾亞彩排時把「牽住我的手」後面唱成「看看它」，變成看手相的歌",
+    "keywords": [
+     "偶像電台",
+     "唱錯歌詞"
+    ],
+    "queries": [
+     "河玟 偶像電台",
+     "河玟 唱錯歌詞"
+    ]
+   }
+  },
+  {
    "start": 902,
    "ko": "하민이 밤비가 왜요 왜요 왜 안무를 또 틀린 순간을 짚는다",
    "ja": {
@@ -261,6 +335,43 @@
    }
   },
   {
+   "start": 940,
+   "ko": "노아와 처음 간 큰 헬스장에서 길을 잃은 하민이 길을 묻자 그것도 모르냐며 앞장선 노아도 길을 몰라 둘이 힘을 합쳐 찾았다고 한다",
+   "ja": {
+    "summary": "ノアと初めて行った大きなジムで道に迷ったハミンが尋ねると、そんなことも知らないのかと先頭に立ったノアも道を知らず、2人で力を合わせて探したと話す",
+    "keywords": [
+     "ノア",
+     "ジムで迷子"
+    ],
+    "queries": [
+     "ハミン ノア",
+     "ハミン ジムで迷子"
+    ]
+   },
+   "en": {
+    "summary": "Lost in a huge new gym, Hamin asked Noah the way. “You don’t know that? Follow me.” Noah didn’t know either, and they had to find it together",
+    "keywords": [
+     "Noah",
+     "lost at the gym"
+    ],
+    "queries": [
+     "Hamin Noah",
+     "Hamin lost at the gym"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在第一次去的大健身房迷路，問諾亞時他說「這也不知道？跟我來」，結果諾亞也不知道，兩人合力才找到",
+    "keywords": [
+     "諾亞",
+     "健身房迷路"
+    ],
+    "queries": [
+     "河玟 諾亞",
+     "河玟 健身房迷路"
+    ]
+   }
+  },
+  {
    "start": 1006,
    "ko": "하민이 노아와 함께 운동해 보니 무게와 자세는 좋지만 체력이 아쉬웠다고 평한다",
    "ja": {
@@ -300,6 +411,43 @@
     "queries": [
      "河玟 諾亞 健身房",
      "河玟 體力 評價"
+    ]
+   }
+  },
+  {
+   "start": 1044,
+   "ko": "운동 뒤 냉탕에 바로 들어간 하민이 발만 담갔다 찬물로 하겠다며 물러선 노아를 보고 아직 냉탕을 무서워하는구나 싶었다고 한다",
+   "ja": {
+    "summary": "運動後すぐ水風呂に入ったハミンが、足だけつけて諦めたノアを見て、まだ水風呂が怖いんだなと思ったと話す",
+    "keywords": [
+     "ノア",
+     "水風呂"
+    ],
+    "queries": [
+     "ハミン ノア",
+     "ハミン 水風呂"
+    ]
+   },
+   "en": {
+    "summary": "Hamin went straight into the cold plunge after working out. Noah dipped a toe and retreated. Ah, he’s still scared of it, thought Hamin",
+    "keywords": [
+     "Noah",
+     "cold plunge"
+    ],
+    "queries": [
+     "Hamin Noah",
+     "Hamin cold plunge"
+    ]
+   },
+   "tw": {
+    "summary": "運動後直接泡冷水池的河玟，看到諾亞只伸腳就放棄，心想原來他還怕冷水池",
+    "keywords": [
+     "諾亞",
+     "冷水池"
+    ],
+    "queries": [
+     "河玟 諾亞",
+     "河玟 冷水池"
     ]
    }
   },
@@ -394,44 +542,38 @@
   },
   {
    "start": 1196,
-   "ko": "하민이 노아 집에서 잠깐 잤다고 한다",
+   "ko": "노아 집에서 잔 하민이 너 아까 뭐라고 했냐는 노아와 말한 적 없다며 비몽사몽으로 5분 동안 실랑이했다고 한다",
    "ja": {
-    "summary": "ハミンがノアの家で仮眠をとり、寝言で言い争ったと話す",
+    "summary": "ノアの家に泊まったハミンが、さっき何か言ったかと聞くノアと、言っていないと寝ぼけたまま5分間押し問答したと話す",
     "keywords": [
      "ノアの家",
-     "仮眠",
-     "寝言",
-     "誕生日"
+     "寝ぼける"
     ],
     "queries": [
-     "ハミン ノアの家 仮眠",
-     "ハミン 寝言 休憩"
+     "ハミン ノアの家",
+     "ハミン 寝ぼける"
     ]
    },
    "en": {
-    "summary": "Hamin says he napped at Noah’s place after recording and argued over sleep-talking",
+    "summary": "Hamin slept over at Noah’s. “What did you say just now?” “Nothing.” “You did.” Half asleep, they went around like that for five minutes",
     "keywords": [
      "Noah’s place",
-     "nap",
-     "sleep-talking",
-     "birthday"
+     "half asleep"
     ],
     "queries": [
-     "Hamin Noah nap",
-     "Hamin sleep-talking"
+     "Hamin Noah’s place",
+     "Hamin half asleep"
     ]
    },
    "tw": {
-    "summary": "河玟說錄完音在諾亞家補眠，還為了說夢話拌嘴",
+    "summary": "河玟在諾亞家過夜，諾亞問你剛剛說了什麼，他說沒有，兩人半夢半醒爭了5分鐘",
     "keywords": [
      "諾亞家",
-     "補眠",
-     "說夢話",
-     "生日"
+     "半夢半醒"
     ],
     "queries": [
-     "河玟 諾亞家 補眠",
-     "河玟 說夢話 拌嘴"
+     "河玟 諾亞家",
+     "河玟 半夢半醒"
     ]
    }
   },
@@ -479,45 +621,39 @@
    }
   },
   {
-   "start": 1644,
-   "ko": "하민이 생일 축하 연락을 제일 먼저 한 형으로 예준을 꼽는다",
+   "start": 1610,
+   "ko": "형들에게 동시에 저 지금 힘들어요라고 보내 본 하민이 가장 먼저 전화하고 내가 지금 갈까 하고 장문을 보낸 예준에게 감동한다",
    "ja": {
-    "summary": "ハミンが誕生日メッセージを最初に返した兄としてイェジュンを挙げる",
+    "summary": "兄たちに同時に「今つらいです」と送ってみたハミンが、真っ先に電話をくれ、今そっちへ行こうかと長文を送ったイェジュンに感動する",
     "keywords": [
-     "誕生日祝い",
-     "1番",
-     "連絡",
-     "誕生日"
+     "メッセージ実験",
+     "感動"
     ],
     "queries": [
-     "ハミン イェジュン 1番",
-     "ハミン 連絡 長文"
+     "ハミン メッセージ実験",
+     "ハミン 感動"
     ]
    },
    "en": {
-    "summary": "Hamin names Yejun first to reply at 10 p.m. and reads his worried long message",
+    "summary": "Hamin texted every hyung at once, “I’m having a hard time.” Yejun called first, then sent a long message, “Shall I come to you now?” Hamin is moved",
     "keywords": [
-     "birthday wish",
-     "first",
-     "text",
-     "birthday"
+     "text experiment",
+     "touching"
     ],
     "queries": [
-     "Hamin Yejun text",
-     "Hamin first reply"
+     "Hamin text experiment",
+     "Hamin touching"
     ]
    },
    "tw": {
-    "summary": "河玟說10點傳訊後最快回的是藝俊，還念出對方擔心的長文",
+    "summary": "河玟同時傳「我現在很累」給哥哥們測試反應，最先打電話、還傳長訊息問「要不要我現在過去」的藝俊讓他很感動",
     "keywords": [
-     "生日祝福",
-     "第一名",
-     "訊息",
-     "生日"
+     "訊息測試",
+     "感動"
     ],
     "queries": [
-     "河玟 藝俊 訊息",
-     "河玟 第一名 回覆"
+     "河玟 訊息測試",
+     "河玟 感動"
     ]
    }
   },
@@ -827,173 +963,149 @@
   },
   {
    "start": 2393,
-   "ko": "하민이 은호의 연락에 5점 만점에 2점을 매긴다",
+   "ko": "힘들다는 말에 어디야 바로 전화해라고만 보낸 은호에게 깜짝 손님 예준이 1.4점을 줬다가 2등이니까 2점으로 올려 준다",
    "ja": {
-    "summary": "ハミンがウノの連絡に5点満点中2点をつけ、バンビの連絡も紹介する",
+    "summary": "「つらい」に「どこ？すぐ電話して」とだけ返したウノに、サプライズゲストのイェジュンが1.4点をつけ、2番目だからと2点に上げる",
     "keywords": [
-     "5点満点",
-     "2点",
-     "連絡",
-     "誕生日"
+     "メッセージ実験",
+     "採点"
     ],
     "queries": [
-     "ハミン ウノ 2点",
-     "ハミン バンビ 連絡"
+     "ハミン メッセージ実験",
+     "ハミン 採点"
     ]
    },
    "en": {
-    "summary": "Hamin rates Eunho’s text two out of five before reading Bamby’s third-place reply",
+    "summary": "“Where are you? Call me right away.” For that reply, surprise guest Yejun scores Eunho 1.4 out of 5, then rounds it up to 2 for coming second",
     "keywords": [
-     "rating",
-     "two points",
-     "text",
-     "birthday"
+     "text experiment",
+     "scoring"
     ],
     "queries": [
-     "Hamin Eunho rating",
-     "Hamin Bamby text"
+     "Hamin text experiment",
+     "Hamin scoring"
     ]
    },
    "tw": {
-    "summary": "河玟給銀虎的訊息打2分，接著公布第3名聯絡的斑比",
+    "summary": "對於只回「你在哪？馬上打給我」的銀虎，驚喜嘉賓藝俊給了1.4分，又因為是第二名加到2分",
     "keywords": [
-     "評分",
-     "2分",
-     "訊息",
-     "生日"
+     "訊息測試",
+     "評分"
     ],
     "queries": [
-     "河玟 銀虎 評分",
-     "河玟 斑比 訊息"
+     "河玟 訊息測試",
+     "河玟 評分"
     ]
    }
   },
   {
-   "start": 2462,
-   "ko": "밤비가 전화 대신 대왕 모둠 초밥을 같이 먹자고 제안한다",
+   "start": 2421,
+   "ko": "힘들다는 하민의 메시지에 밤비가 오늘 하체 운동 했냐고 묻더니 답이 없자 대왕 모둠 초밥을 같이 먹자고 보낸다",
    "ja": {
-    "summary": "バンビが電話の代わりに特大盛り合わせ寿司を一緒に食べようと誘う",
+    "summary": "「つらい」というハミンのメッセージに、バンビが今日は脚トレしたのかと聞き、返事がないと特大の寿司盛り合わせを一緒に食べようと送る",
     "keywords": [
-     "特大盛り合わせ",
-     "寿司",
-     "招待",
-     "誕生日"
+     "メッセージ実験",
+     "脚トレ"
     ],
     "queries": [
-     "バンビ 寿司 招待",
-     "ハミン 寿司 特大盛り合わせ"
+     "ハミン メッセージ実験",
+     "ハミン 脚トレ"
     ]
    },
    "en": {
-    "summary": "Bamby texts at 10:28 p.m. inviting Hamin to share a giant sushi platter instead of calling",
+    "summary": "“I’m having a hard time,” wrote Hamin. “Leg day?” answered Bamby. Getting no reply, he offered to share a giant sushi platter",
     "keywords": [
-     "platter",
-     "sushi",
-     "invite",
-     "birthday"
+     "text experiment",
+     "leg day"
     ],
     "queries": [
-     "Bamby sushi invite",
-     "Hamin platter"
+     "Hamin text experiment",
+     "Hamin leg day"
     ]
    },
    "tw": {
-    "summary": "斑比在10點28分傳訊，改約一起吃超豪華綜合壽司拼盤",
+    "summary": "河玟傳「我好累」，斑比回「今天練腿了？」，沒收到回覆又說一起吃超大份綜合壽司吧",
     "keywords": [
-     "拼盤",
-     "壽司",
-     "邀約",
-     "生日"
+     "訊息測試",
+     "練腿"
     ],
     "queries": [
-     "斑比 壽司 邀約",
-     "河玟 拼盤 壽司"
+     "河玟 訊息測試",
+     "河玟 練腿"
     ]
    }
   },
   {
    "start": 2475,
-   "ko": "밤비와 하민이 초밥을 먹인 뒤 밤라인 영입을 꺼낼 거냐는 의심을 받는다",
+   "ko": "밤비의 초밥 문자를 본 예준이 또 초밥을 먹이고 밤라인 얘기를 하려던 거 아니냐며 그 초밥이 그렇게 맛있었냐고 하민을 추궁한다",
    "ja": {
-    "summary": "バンビが寿司を食べさせたあとにバムライン勧誘を持ち出すのではと疑われる",
+    "summary": "バンビの寿司メッセージを見たイェジュンが、また寿司で釣ってバムラインの話をする気だと疑い、あの寿司はそんなにおいしかったのかとハミンを問い詰める",
     "keywords": [
-     "バムライン",
      "寿司",
-     "勧誘",
-     "誕生日"
+     "嫉妬"
     ],
     "queries": [
-     "バンビ バムライン 寿司",
-     "ハミン 寿司 勧誘"
+     "ハミン 寿司",
+     "ハミン 嫉妬"
     ]
    },
    "en": {
-    "summary": "Hamin jokes that Bamby lures him with sushi only to recruit him for Bam line",
+    "summary": "Seeing Bamby’s sushi text, Yejun suspects another Bam line bribe. Was it that delicious? he interrogates Hamin",
     "keywords": [
-     "Bam line",
      "sushi",
-     "recruit",
-     "birthday"
+     "jealousy"
     ],
     "queries": [
-     "Bamby Bam line",
-     "Hamin sushi recruit"
+     "Hamin sushi",
+     "Hamin jealousy"
     ]
    },
    "tw": {
-    "summary": "河玟懷疑斑比先請吃壽司，再趁機拉他進斑line",
+    "summary": "看到斑比的壽司訊息，藝俊懷疑又要用壽司拉攏河玟進斑line，質問河玟那壽司有那麼好吃嗎",
     "keywords": [
-     "斑line",
      "壽司",
-     "拉攏",
-     "生日"
+     "嫉妒"
     ],
     "queries": [
-     "斑比 斑line",
-     "河玟 壽司 拉攏"
+     "河玟 壽司",
+     "河玟 嫉妒"
     ]
    }
   },
   {
    "start": 2629,
-   "ko": "하민이 노아가 마지막으로 연락했다고 밝힌다",
+   "ko": "밤 10시에 보낸 메시지에 노아가 새벽 2시에야 뭐가?라고 답한 걸 보고 하민이 날짜가 바뀐 선이 노아와 자기 사이의 선이라고 한다",
    "ja": {
-    "summary": "ハミンがノアが一番最後に連絡してきたと明かす",
+    "summary": "夜10時のメッセージにノアが深夜2時になって「何が？」と返したのを見て、ハミンが日付の線は自分とノアの間の線だと言う",
     "keywords": [
-     "最後",
-     "連絡順",
-     "カカオトーク",
-     "誕生日"
+     "メッセージ実験",
+     "返信が遅い"
     ],
     "queries": [
-     "ハミン ノア 最後",
-     "ハミン 連絡順 カカオトーク"
+     "ハミン メッセージ実験",
+     "ハミン 返信が遅い"
     ]
    },
    "en": {
-    "summary": "Hamin reveals Noah was last to reply at 2 a.m. and jokes about a wall between them",
+    "summary": "Hamin texted at 10 p.m. Noah answered at 2 a.m. with “What is?” That date line between the messages, says Hamin, is the line between us",
     "keywords": [
-     "last",
-     "order",
-     "texts",
-     "birthday"
+     "text experiment",
+     "late reply"
     ],
     "queries": [
-     "Hamin Noah last",
-     "Hamin text order"
+     "Hamin text experiment",
+     "Hamin late reply"
     ]
    },
    "tw": {
-    "summary": "河玟說凌晨2點最後才收到諾亞的訊息，笑稱兩人有道牆",
+    "summary": "晚上10點傳的訊息，諾亞凌晨2點才回「什麼？」，河玟說訊息間的日期線就是他和諾亞之間的界線",
     "keywords": [
-     "最後",
-     "順序",
-     "訊息",
-     "生日"
+     "訊息測試",
+     "晚回"
     ],
     "queries": [
-     "河玟 諾亞 最後",
-     "河玟 順序 訊息"
+     "河玟 訊息測試",
+     "河玟 晚回"
     ]
    }
   },
@@ -1428,6 +1540,43 @@
    }
   },
   {
+   "start": 3936,
+   "ko": "하민 생일 방송에 전화한 은호가 유하민 삼행시의 민에서 막혀 민아 미안해라고 하다 민다맨까지 꺼내고 하민은 1.5점을 준다",
+   "ja": {
+    "summary": "ハミンの誕生日配信に電話したウノが、「ユハミン」のあいうえお作文の「ミン」で詰まり「ミンダマン」まで持ち出し、ハミンが1.5点をつける",
+    "keywords": [
+     "あいうえお作文",
+     "電話"
+    ],
+    "queries": [
+     "ハミン あいうえお作文",
+     "ハミン 電話"
+    ]
+   },
+   "en": {
+    "summary": "Calling in to Hamin’s birthday stream, Eunho tries an acrostic on his name, gets stuck on “min,” and lands on “Minda Man.” 1.5 points, rules Hamin",
+    "keywords": [
+     "acrostic",
+     "phone call"
+    ],
+    "queries": [
+     "Hamin acrostic",
+     "Hamin phone call"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎打電話到河玟生日直播，用「柳河玟」玩藏頭詩卡在「玟」字，最後連「Minda Man」都搬出來，河玟給1.5分",
+    "keywords": [
+     "藏頭詩",
+     "電話連線"
+    ],
+    "queries": [
+     "河玟 藏頭詩",
+     "河玟 電話連線"
+    ]
+   }
+  },
+  {
    "start": 4020,
    "ko": "은호가 메시지는 두 번째였지만 방송 중 전화는 1등을 차지한다",
    "ja": {
@@ -1557,6 +1706,43 @@
    }
   },
   {
+   "start": 4313,
+   "ko": "밤비가 오르막길만 있길 바란다고 덕담하자 하민이 오르막길은 보통 힘든 길 아니냐고 따지고 밤비는 올라가니까 좋은 거라고 우긴다",
+   "ja": {
+    "summary": "バンビが上り坂だけがありますようにと祝うと、ハミンが上り坂は普通つらい道ではと突っ込み、バンビは上がるからいいのだと言い張る",
+    "keywords": [
+     "上り坂",
+     "祝いの言葉"
+    ],
+    "queries": [
+     "ハミン 上り坂",
+     "ハミン 祝いの言葉"
+    ]
+   },
+   "en": {
+    "summary": "“May you have only uphill roads,” wishes Bamby. Aren’t those the hard ones? asks Hamin. You’re going up, so it’s good, insists Bamby",
+    "keywords": [
+     "uphill road",
+     "birthday wish"
+    ],
+    "queries": [
+     "Hamin uphill road",
+     "Hamin birthday wish"
+    ]
+   },
+   "tw": {
+    "summary": "斑比祝福河玟「以後只有上坡路」，河玟吐槽上坡路不是比較辛苦嗎，斑比堅持往上走就是好事",
+    "keywords": [
+     "上坡路",
+     "祝福"
+    ],
+    "queries": [
+     "河玟 上坡路",
+     "河玟 祝福"
+    ]
+   }
+  },
+  {
    "start": 4436,
    "ko": "밤비가 유하민 삼행시의 민을 민트초코로 마무리한다",
    "ja": {
@@ -1602,44 +1788,38 @@
   },
   {
    "start": 4449,
-   "ko": "하민이 민트초코는 싫어하지도 좋아하지도 않는다고 답한다",
+   "ko": "민트초코는 싫어하지도 좋아하지도 않는다는 하민에게 전화로 삼행시를 해 준 밤비가 사랑을 많이 받으며 활짝 피는 꽃이 되라고 축하 인사를 남긴다",
    "ja": {
-    "summary": "ハミンがチョコミントは嫌いでも好きでもないと答える",
+    "summary": "ミントチョコは嫌いでも好きでもないというハミンに、電話であいうえお作文をしたバンビが、たくさん愛されて咲き誇る花になってとお祝いを残す",
     "keywords": [
-     "チョコミント",
-     "好み",
-     "好悪",
-     "誕生日"
+     "ミントチョコ",
+     "お祝い"
     ],
     "queries": [
-     "ハミン チョコミント 好み",
-     "ハミン 好悪 チョコミント"
+     "ハミン ミントチョコ",
+     "ハミン お祝い"
     ]
    },
    "en": {
-    "summary": "Hamin says he neither hates nor loves mint choco before Bamby shares a farewell note",
+    "summary": "Hamin neither hates nor loves mint choco. After his phone-in acrostic, Bamby leaves him a birthday wish: soak up all the love and bloom",
     "keywords": [
      "mint choco",
-     "taste",
-     "preference",
-     "birthday"
+     "birthday wish"
     ],
     "queries": [
      "Hamin mint choco",
-     "Bamby farewell"
+     "Hamin birthday wish"
     ]
    },
    "tw": {
-    "summary": "河玟說對薄荷巧克力不討厭也不算喜歡，斑比隨後送上祝福",
+    "summary": "河玟說對薄荷巧克力不討厭也不算喜歡，電話中作完藏頭詩的斑比祝福他被滿滿的愛包圍、盛開如花",
     "keywords": [
      "薄荷巧克力",
-     "喜好",
-     "評價",
-     "生日"
+     "祝福"
     ],
     "queries": [
      "河玟 薄荷巧克力",
-     "斑比 祝福 結尾"
+     "河玟 祝福"
     ]
    }
   },
@@ -2074,6 +2254,43 @@
    }
   },
   {
+   "start": 5752,
+   "ko": "하민의 생일 방송에 먼저 전화를 걸어 놓고 니 누군데라고 묻는 노아에게 하민이 플레이브 하민이라고 소개하자 너 잘해라라는 답이 돌아온다",
+   "ja": {
+    "summary": "ハミンの誕生日配信に自分から電話しておいて「お前誰だ」と聞くノアに、ハミンがPLAVEのハミンだと名乗ると「頑張れよ」と返ってくる",
+    "keywords": [
+     "電話",
+     "寸劇"
+    ],
+    "queries": [
+     "ハミン 電話",
+     "ハミン 寸劇"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls Hamin’s birthday stream, then asks, “And who are you?” PLAVE’s Hamin, he’s told. “Do your best, then”",
+    "keywords": [
+     "phone call",
+     "skit"
+    ],
+    "queries": [
+     "Hamin phone call",
+     "Hamin skit"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞自己打電話到河玟的生日直播，卻問「你誰啊」，河玟說是PLAVE的河玟，他回「那你好好加油」",
+    "keywords": [
+     "電話連線",
+     "情境劇"
+    ],
+    "queries": [
+     "河玟 電話連線",
+     "河玟 情境劇"
+    ]
+   }
+  },
+  {
    "start": 5804,
    "ko": "노아가 방송 시간에 맞춰 알람까지 맞췄다고 해명한다",
    "ja": {
@@ -2203,45 +2420,39 @@
    }
   },
   {
-   "start": 6223,
-   "ko": "하민이 노아의 삼행시는 0점에 가깝다고 평가한다",
+   "start": 6186,
+   "ko": "삼행시를 깜빡해 다시 전화받은 노아가 민달팽이처럼 참 귀엽게 생겼구나로 끝내자 하민이 0점에 가깝다고 평가한다",
    "ja": {
-    "summary": "ハミンがノアのあいうえお作文は0点に近いと評価する",
+    "summary": "あいうえお作文を忘れて再び電話したノアが「ナメクジみたいに可愛い」と締め、ハミンが0点に近いと評価する",
     "keywords": [
      "あいうえお作文",
-     "0点",
-     "採点",
-     "誕生日"
+     "ナメクジ"
     ],
     "queries": [
-     "ハミン ノア 0点",
-     "ノア あいうえお作文 採点"
+     "ハミン あいうえお作文",
+     "ハミン ナメクジ"
     ]
    },
    "en": {
-    "summary": "Hamin rates Noah’s acrostic poem close to zero and laughs off the pun",
+    "summary": "Called back for the forgotten acrostic, Noah ends it with “cute as a slug.” Close to zero points, judges Hamin",
     "keywords": [
-     "acrostic poem",
-     "zero",
-     "score",
-     "birthday"
+     "acrostic",
+     "slug"
     ],
     "queries": [
-     "Hamin Noah zero",
-     "Noah poem score"
+     "Hamin acrostic",
+     "Hamin slug"
     ]
    },
    "tw": {
-    "summary": "河玟評諾亞的三行詩接近零分，順便吐槽諧音梗",
+    "summary": "忘了藏頭詩又重新連線的諾亞，用「長得像蛞蝓一樣可愛」收尾，河玟評價說接近0分",
     "keywords": [
-     "三行詩",
-     "零分",
-     "評分",
-     "生日"
+     "藏頭詩",
+     "蛞蝓"
     ],
     "queries": [
-     "河玟 諾亞 零分",
-     "諾亞 三行詩 評分"
+     "河玟 藏頭詩",
+     "河玟 蛞蝓"
     ]
    }
   },
@@ -2762,45 +2973,39 @@
    }
   },
   {
-   "start": 7982,
-   "ko": "하민이 마지막 선물을 들려준 뒤 감사 인사를 전한다",
+   "start": 7872,
+   "ko": "하민이 생일 선물로 준비한 폴킴의 너를 만나 커버를 마지막으로 들려주고 감사 인사를 전한다",
    "ja": {
-    "summary": "ハミンが最後のプレゼントを聴かせたあと感謝を伝える",
+    "summary": "ハミンが誕生日のお返しに用意したポール・キムの「Me After You」のカバーを最後に聞かせ、感謝を伝える",
     "keywords": [
-     "誕生日",
-     "締め",
-     "感謝",
-     "エンディング"
+     "「Me After You」",
+     "カバー"
     ],
     "queries": [
-     "ハミン 誕生日 締め",
-     "ハミン 感謝 エンディング"
+     "ハミン 「Me After You」",
+     "ハミン カバー"
     ]
    },
    "en": {
-    "summary": "Hamin closes his birthday broadcast with warm thanks after sharing the final track",
+    "summary": "As his birthday gift to fans, Hamin closes with his cover of Paul Kim’s “Me After You” and thanks everyone",
     "keywords": [
-     "birthday",
-     "closing",
-     "thanks",
-     "ending"
+     "Me After You",
+     "cover"
     ],
     "queries": [
-     "Hamin birthday closing",
-     "Hamin thanks"
+     "Hamin Me After You",
+     "Hamin cover"
     ]
    },
    "tw": {
-    "summary": "河玟播完最後的禮物音檔後，溫柔道謝並結束生日直播",
+    "summary": "河玟最後送上為生日準備的翻唱，Paul Kim的〈Me After You〉，並向大家道謝",
     "keywords": [
-     "生日",
-     "收尾",
-     "感謝",
-     "結尾"
+     "〈Me After You〉",
+     "翻唱"
     ],
     "queries": [
-     "河玟 生日 收尾",
-     "河玟 感謝 結尾"
+     "河玟 〈Me After You〉",
+     "河玟 翻唱"
     ]
    }
   }

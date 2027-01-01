@@ -166,6 +166,43 @@
    }
   },
   {
+   "start": 407,
+   "ko": "노라인에 불만이 생겼다는 은호가 복지가 뭐냐고 물으니 노아가 내 미소가 복지라고 해서 할 말이 없었다고 어이없어한다",
+   "ja": {
+    "summary": "ノラインに不満ができたというウノが、福利厚生は何かと聞いたらノアに「俺の笑顔が福利厚生」と言われ、言葉を失ったとあきれる",
+    "keywords": [
+     "ノライン",
+     "福利厚生"
+    ],
+    "queries": [
+     "ウノ ノライン",
+     "ウノ 福利厚生"
+    ]
+   },
+   "en": {
+    "summary": "Eunho has grievances with the No line. He asked about benefits, and Noah’s answer was “My smile is the benefit.” He was speechless",
+    "keywords": [
+     "No line",
+     "benefits"
+    ],
+    "queries": [
+     "Eunho No line",
+     "Eunho benefits"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎對諾line有怨言，說問有什麼福利，諾亞竟回「我的笑容就是福利」，讓他無言以對",
+    "keywords": [
+     "諾line",
+     "福利"
+    ],
+    "queries": [
+     "銀虎 諾line",
+     "銀虎 福利"
+    ]
+   }
+  },
+  {
    "start": 445,
    "ko": "은호가 다음 생일 방송에 직접 가겠다는 약속을 받는다",
    "ja": {
@@ -289,254 +326,261 @@
    }
   },
   {
-   "start": 764,
-   "ko": "플레이브 다섯 멤버가 덤벨을 인터넷으로 따로 구매하자고 제안한다",
+   "start": 752,
+   "ko": "응원봉 시안이 덤벨처럼 생긴 걸 본 노아가 마법을 부릴 때마다 무거워져 35킬로까지 되면 좋겠다고 해 차라리 덤벨을 사라는 말을 듣는다",
    "ja": {
-    "summary": "PLAVEの5人はペンライトの重量について話しながら、ダンベルは別にネットで買えばいいと提案する",
+    "summary": "応援棒の案がダンベルに見えるノアが、魔法を使うたび重くなって35キロになればいいと言い、ダンベルを買えと言われる",
     "keywords": [
-     "ダンベル",
-     "ネット通販",
-     "ペンライト",
-     "重さ"
+     "応援棒",
+     "ダンベル"
     ],
     "queries": [
-     "イェジュン ダンベル ネット通販",
-     "イェジュン ダンベル ペンライト"
+     "ノア 応援棒",
+     "ノア ダンベル"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members discuss the light stick’s weight and suggest buying separate dumbbells on the internet instead",
+    "summary": "One lightstick design looks like a dumbbell to Noah. He’d like it to get heavier with each spell, up to 35 kilos. Just buy a dumbbell, he’s told",
     "keywords": [
-     "dumbbells",
-     "online shopping",
-     "light stick",
-     "weight"
+     "lightstick",
+     "dumbbell"
     ],
     "queries": [
-     "Yejun dumbbells online shopping",
-     "Yejun dumbbells light stick"
+     "Noah lightstick",
+     "Noah dumbbell"
     ]
    },
    "tw": {
-    "summary": "PLAVE五人討論應援棒重量時，提議另外上網購買啞鈴就可以了",
+    "summary": "諾亞看到應援手燈設計圖像啞鈴，希望每施一次魔法就變重，最好到35公斤，被說乾脆去買啞鈴",
     "keywords": [
-     "啞鈴",
-     "網路購物",
-     "應援棒",
-     "重量"
+     "應援手燈",
+     "啞鈴"
     ],
     "queries": [
-     "藝俊 啞鈴 網路購物",
-     "藝俊 啞鈴 應援棒"
+     "諾亞 應援手燈",
+     "諾亞 啞鈴"
+    ]
+   }
+  },
+  {
+   "start": 850,
+   "ko": "시즌 그리팅 스포가 아니라 대본대로 읽었을 뿐이라는 MC 예준을 보고 은호도 대본을 읽다 순서가 꼬여 한바탕 소동이 난다",
+   "ja": {
+    "summary": "シーズングリーティングのネタバレではなく台本どおり読んだだけだと言うMCイェジュンに続き、ウノも台本を読んで順番がこんがらがる",
+    "keywords": [
+     "台本",
+     "ネタバレ"
+    ],
+    "queries": [
+     "イェジュン 台本",
+     "イェジュン ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "It wasn’t a season’s greetings spoiler, insists MC Yejun. He was only reading the script. Eunho reads his lines too, out of order, and chaos follows",
+    "keywords": [
+     "script",
+     "spoiler"
+    ],
+    "queries": [
+     "Yejun script",
+     "Yejun spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "MC藝俊辯說不是洩漏年曆套組消息，只是照稿唸，銀虎也跟著唸稿，結果順序大亂",
+    "keywords": [
+     "照稿唸",
+     "爆雷"
+    ],
+    "queries": [
+     "藝俊 照稿唸",
+     "藝俊 爆雷"
     ]
    }
   },
   {
    "start": 950,
-   "ko": "은호가 교복을 어디 두고 왔냐는 질문을 받는다",
+   "ko": "예준이 쌓인 감정을 푸는 주먹이 운다 링을 준비했다고 하는데 은호는 더워서 교복을 벗었다며 벌써 반팔 차림이다",
    "ja": {
-    "summary": "リングでの企画が始まる前、制服をどこに置いてきたのかと聞かれたウノが暑くて脱いだと答える",
+    "summary": "イェジュンが積もった感情をぶつけ合う「拳が泣く」のリングを紹介するが、ウノは暑くて制服を脱いだとすでに半袖姿だ",
     "keywords": [
-     "制服",
-     "半袖",
-     "リング",
-     "暑さ"
+     "「拳が泣く」",
+     "不満をぶつける"
     ],
     "queries": [
-     "ウノ 制服 半袖",
-     "ウノ 制服 リング"
+     "イェジュン 「拳が泣く」",
+     "イェジュン 不満をぶつける"
     ]
    },
    "en": {
-    "summary": "Before the ring segment, Eunho is asked where he left his school uniform and explains he took it off because it was hot",
+    "summary": "Yejun unveils “Crying Fist,” a boxing ring for airing pent-up grievances. Eunho is in short sleeves already. He got hot and took off his uniform",
     "keywords": [
-     "school uniform",
-     "short sleeves",
-     "ring",
-     "warm"
+     "Crying Fist",
+     "grievances"
     ],
     "queries": [
-     "Eunho school uniform short sleeves",
-     "Eunho school uniform ring"
+     "Yejun Crying Fist",
+     "Yejun grievances"
     ]
    },
    "tw": {
-    "summary": "擂台單元開始前，銀虎被問制服放在哪裡，他回答因為太熱所以先脫掉了",
+    "summary": "藝俊介紹用來宣洩累積情緒的擂台，銀虎說太熱把校服脫了，早已換上短袖",
     "keywords": [
-     "制服",
-     "短袖",
      "擂台",
-     "太熱"
+     "吐露不滿"
     ],
     "queries": [
-     "銀虎 制服 短袖",
-     "銀虎 制服 擂台"
+     "藝俊 擂台",
+     "藝俊 吐露不滿"
     ]
    }
   },
   {
    "start": 1038,
-   "ko": "플레이브 다섯 멤버가 링 위에서는 반말로 진행한다고 규칙을 정한다",
+   "ko": "예준이 링 위에서는 무조건 반말이고 말로 안 풀리면 미트를 쳐도 되지만 마지막은 훈훈하게 끝내야 한다고 규칙을 설명한다",
    "ja": {
-    "summary": "PLAVEの5人はリングに上がったら敬語を使わず、タメ口で対決を進めるというルールを決める",
+    "summary": "イェジュンが、リングの上では必ずため口、言葉で解けなければミットを打ってもいいが、最後は温かく終わることとルールを説明する",
     "keywords": [
-     "リング",
-     "タメ口",
-     "対決ルール"
+     "「拳が泣く」",
+     "ため口"
     ],
     "queries": [
-     "イェジュン リング タメ口",
-     "イェジュン リング 対決ルール"
+     "イェジュン 「拳が泣く」",
+     "イェジュン ため口"
     ]
    },
    "en": {
-    "summary": "All five PLAVE members agree on a rule that they will speak informally to each other while inside the ring",
+    "summary": "Yejun lays out the ring rules. No honorifics, punch the mitt if words fail, and always end on a warm note",
     "keywords": [
-     "ring",
-     "informal speech",
-     "match rules"
+     "Crying Fist",
+     "no honorifics"
     ],
     "queries": [
-     "Yejun ring informal speech",
-     "Yejun ring match rules"
+     "Yejun Crying Fist",
+     "Yejun no honorifics"
     ]
    },
    "tw": {
-    "summary": "PLAVE五人訂下擂台對決規則，在擂台上可以不用敬語，直接用平語對話",
+    "summary": "藝俊說明擂台規則：一律講半語，說不通可以打拳靶，但最後一定要溫馨收場",
     "keywords": [
      "擂台",
-     "平語",
-     "對決規則"
+     "半語"
     ],
     "queries": [
-     "藝俊 擂台 平語",
-     "藝俊 擂台 對決規則"
+     "藝俊 擂台",
+     "藝俊 半語"
     ]
    }
   },
   {
-   "start": 1266,
-   "ko": "예준과 노아가 미소가 가식적이라는 속보를 두고 거짓 정보라고 반박한다",
+   "start": 1214,
+   "ko": "노아가 예준은 해산물을 몰래 먹으면서 친구들을 안 먹는 척하는 거짓 가면이라고 폭로하자 예준이 먹었는데 어쩔 거냐며 막 나간다",
    "ja": {
-    "summary": "イェジュンとノアの対決で、イェジュンの笑顔が作り物だという速報が出るが、虚偽の情報だと反論が出る",
+    "summary": "ノアが、イェジュンは海産物をこっそり食べながら友達は食べないふりをする偽りの仮面だと暴露し、イェジュンが食べたけど何かと開き直る",
     "keywords": [
-     "作り笑顔",
-     "速報",
-     "虚偽情報",
-     "リング"
+     "「拳が泣く」",
+     "海産物"
     ],
     "queries": [
-     "イェジュン 作り笑顔 速報",
-     "ノア 作り笑顔 虚偽情報"
+     "ノア 「拳が泣く」",
+     "ノア 海産物"
     ]
    },
    "en": {
-    "summary": "In Yejun and Noah’s ring confrontation, a newsflash calls Yejun’s smile fake, prompting a rebuttal that it is false information",
+    "summary": "Yejun sneaks seafood while pretending not to eat his “friends,” exposes Noah. What a false mask! Yeah, I ate it. So what? shrugs Yejun",
     "keywords": [
-     "fake smile",
-     "newsflash",
-     "false information",
-     "ring"
+     "Crying Fist",
+     "seafood"
     ],
     "queries": [
-     "Yejun fake smile newsflash",
-     "Noah fake smile false information"
+     "Noah Crying Fist",
+     "Noah seafood"
     ]
    },
    "tw": {
-    "summary": "藝俊與諾亞在擂台交鋒時，有快報指出藝俊的笑容很虛假，遭反駁是假消息",
+    "summary": "諾亞揭發藝俊偷吃海鮮卻裝作不吃朋友，是戴著假面具，藝俊索性擺爛說「吃了又怎樣」",
     "keywords": [
-     "虛假笑容",
-     "快報",
-     "假消息",
-     "擂台"
+     "擂台",
+     "海鮮"
     ],
     "queries": [
-     "藝俊 虛假笑容 快報",
-     "諾亞 虛假笑容 假消息"
+     "諾亞 擂台",
+     "諾亞 海鮮"
     ]
    }
   },
   {
    "start": 1360,
-   "ko": "예준이 자신이 1등 신랑감의 표본이라고 주장한다",
+   "ko": "1등 신랑감의 표본은 사실 자기라고 주장하는 노아에게 예준이 착하긴 하지만 1등 신랑감은 아니라고 선을 긋고 이유를 묻자 입을 닫는다",
    "ja": {
-    "summary": "一番の結婚相手という称号について、イェジュンは自分こそが理想の花婿の見本であると主張する",
+    "summary": "理想の花婿の見本は自分だと主張するノアに、イェジュンがいい人だが花婿には向かないと線を引き、理由を聞かれると口を閉ざす",
     "keywords": [
-     "花婿候補",
-     "1位",
-     "理想の結婚相手"
+     "理想の花婿",
+     "リング"
     ],
     "queries": [
-     "イェジュン 花婿候補 1位",
-     "イェジュン 花婿候補 理想の結婚相手"
+     "ノア 理想の花婿",
+     "ノア リング"
     ]
    },
    "en": {
-    "summary": "Yejun claims that he himself is the ideal example of a number-one groom and the best marriage candidate",
+    "summary": "The model husband is actually me, claims Noah. He’s nice, but husband material? No, says Yejun, who clams up when asked why",
     "keywords": [
-     "groom candidate",
-     "first place",
-     "ideal husband"
+     "husband material",
+     "boxing ring"
     ],
     "queries": [
-     "Yejun groom candidate first place",
-     "Yejun groom candidate ideal husband"
+     "Noah husband material",
+     "Noah boxing ring"
     ]
    },
    "tw": {
-    "summary": "談到最佳結婚對象的頭銜，藝俊主張自己才是第一名新郎人選的典範",
+    "summary": "諾亞主張自己才是最佳新郎人選的典範，藝俊說他人很好但當新郎不行，被問理由又閉口不談",
     "keywords": [
-     "新郎人選",
-     "第一名",
-     "理想結婚對象"
+     "最佳新郎",
+     "擂台"
     ],
     "queries": [
-     "藝俊 新郎人選 第一名",
-     "藝俊 新郎人選 理想結婚對象"
+     "諾亞 最佳新郎",
+     "諾亞 擂台"
     ]
    }
   },
   {
    "start": 1446,
-   "ko": "노아가 1등 신부감이라는 말까지 듣는다",
+   "ko": "노아가 1등 신붓감으로 정해지자 하민이 주례를 맡아 예준과 노아의 결혼식을 열고 축가까지 불러 싸움을 훈훈하게 끝낸다",
    "ja": {
-    "summary": "ノアは1位の花嫁候補だという話まで出ると、自分はお姫様だからそうだと受け入れる",
+    "summary": "ノアが理想の花嫁に決まると、ハミンが司式者となってイェジュンとノアの結婚式を開き、祝いの歌まで歌って喧嘩を丸く収める",
     "keywords": [
-     "花嫁候補",
-     "1位",
-     "お姫様",
-     "結婚式"
+     "結婚式",
+     "寸劇"
     ],
     "queries": [
-     "ノア 花嫁候補 1位",
-     "ノア 花嫁候補 お姫様"
+     "ノア 結婚式",
+     "ノア 寸劇"
     ]
    },
    "en": {
-    "summary": "Noah is even called the number-one bride candidate and goes along with the joke, saying he is a princess",
+    "summary": "Noah is declared ideal bride material. So Hamin officiates a wedding for Yejun and Noah, sings for them, and the feud ends happily",
     "keywords": [
-     "bride candidate",
-     "first place",
-     "princess",
-     "wedding"
+     "wedding",
+     "skit"
     ],
     "queries": [
-     "Noah bride candidate first place",
-     "Noah bride candidate princess"
+     "Noah wedding",
+     "Noah skit"
     ]
    },
    "tw": {
-    "summary": "諾亞甚至被稱為第一名新娘人選，他也順著這個玩笑表示自己是公主",
+    "summary": "諾亞被認定為最佳新娘人選，河玟當起證婚人替藝俊和諾亞辦婚禮，還獻唱祝福，讓爭吵溫馨落幕",
     "keywords": [
-     "新娘人選",
-     "第一名",
-     "公主",
-     "婚禮"
+     "婚禮",
+     "情境劇"
     ],
     "queries": [
-     "諾亞 新娘人選 第一名",
-     "諾亞 新娘人選 公主"
+     "諾亞 婚禮",
+     "諾亞 情境劇"
     ]
    }
   },
@@ -581,42 +625,39 @@
    }
   },
   {
-   "start": 1846,
-   "ko": "은호가 다이어트 중 짜장면은 엄마 늑대가 먹고 싶어 했다고 해명한다",
+   "start": 1776,
+   "ko": "다이어트한다던 은호 집에서 짜장면 그릇을 봤다고 하민이 추궁하자 은호는 엄마 늑대가 드신 거라며 난 한 입도 안 먹었다고 우긴다",
    "ja": {
-    "summary": "食事管理中のウノはジャージャー麺について、食べたがっていたのは自分ではなく母オオカミだと釈明する",
+    "summary": "ダイエット中のはずのウノの家でジャージャー麺の器を見たとハミンが追及し、ウノは母オオカミが食べたもので自分は一口も食べていないと言い張る",
     "keywords": [
-     "母オオカミ",
-     "ジャージャー麺",
-     "食事管理"
+     "ダイエット",
+     "ジャージャー麺"
     ],
     "queries": [
-     "ウノ 母オオカミ ジャージャー麺",
-     "ウノ 母オオカミ 食事管理"
+     "ウノ ダイエット",
+     "ウノ ジャージャー麺"
     ]
    },
    "en": {
-    "summary": "Eunho explains that the jjajangmyeon was for his mother wolf, who wanted it, rather than for himself while managing his diet",
+    "summary": "A jjajangmyeon bowl was spotted at dieting Eunho’s place, charges Hamin. That was Mother Wolf’s, he insists. Not one bite passed his lips",
     "keywords": [
-     "mother wolf",
-     "jjajangmyeon",
-     "meal management"
+     "diet",
+     "jjajangmyeon"
     ],
     "queries": [
-     "Eunho mother wolf jjajangmyeon",
-     "Eunho mother wolf meal management"
+     "Eunho diet",
+     "Eunho jjajangmyeon"
     ]
    },
    "tw": {
-    "summary": "銀虎解釋飲食管理期間點的韓式炸醬麵，是狼媽媽想吃才點的，不是給自己吃的",
+    "summary": "河玟質問在說要減肥的銀虎家看到炸醬麵碗，銀虎堅稱是狼媽媽吃的，自己一口都沒碰",
     "keywords": [
-     "狼媽媽",
-     "韓式炸醬麵",
-     "飲食管理"
+     "減肥",
+     "炸醬麵"
     ],
     "queries": [
-     "銀虎 狼媽媽 韓式炸醬麵",
-     "銀虎 狼媽媽 飲食管理"
+     "銀虎 減肥",
+     "銀虎 炸醬麵"
     ]
    }
   },
@@ -662,41 +703,38 @@
   },
   {
    "start": 2142,
-   "ko": "밤비와 하민이 두 사람의 공방이 드라마 대사 같다는 반응이 나온다",
+   "ko": "갈대 같은 너의 마음은 어느 쪽을 향해 있느냐는 밤비에게 하민이 널 테스트한 거야라고 맞받아 드라마 대사 같다는 말이 나온다",
    "ja": {
-    "summary": "バンビとハミンのリングでのやり取りがあまりにも劇的で、まるでドラマのセリフみたいだと評される",
+    "summary": "葦のようなお前の心はどこへ向いているのかと問うバンビに、ハミンが「お前を試したんだ」と返し、ドラマの台詞のようだと言われる",
     "keywords": [
-     "ドラマのセリフ",
-     "リング",
-     "心の揺れ"
+     "ドラマの台詞",
+     "寸劇"
     ],
     "queries": [
-     "バンビ ドラマのセリフ リング",
-     "ハミン ドラマのセリフ 心の揺れ"
+     "バンビ ドラマの台詞",
+     "バンビ 寸劇"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin exchange such dramatic lines in the ring that the other members say they sound like dialogue from a drama",
+    "summary": "“Where does your wavering heart lie?” demands Bamby. “I was only testing you,” replies Hamin. Is this a TV drama? the others ask",
     "keywords": [
-     "drama dialogue",
-     "ring",
-     "emotional exchanges"
+     "drama lines",
+     "skit"
     ],
     "queries": [
-     "Bamby drama dialogue ring",
-     "Hamin drama dialogue emotional exchanges"
+     "Bamby drama lines",
+     "Bamby skit"
     ]
    },
    "tw": {
-    "summary": "斑比與河玟在擂台上的交鋒太有戲劇性，讓其他成員覺得像在說電視劇台詞",
+    "summary": "斑比問「你蘆葦般搖擺的心到底向著誰」，河玟回「我只是在測試你」，被說像電視劇台詞",
     "keywords": [
      "電視劇台詞",
-     "擂台",
-     "情緒交鋒"
+     "情境劇"
     ],
     "queries": [
-     "斑比 電視劇台詞 擂台",
-     "河玟 電視劇台詞 情緒交鋒"
+     "斑比 電視劇台詞",
+     "斑比 情境劇"
     ]
    }
   },
@@ -907,128 +945,224 @@
    }
   },
   {
-   "start": 2693,
-   "ko": "노아가 마지막 라운드에서 4대1로 붙자며 팔과 몸통을 잡을 역할을 나눈다",
+   "start": 2565,
+   "ko": "헬스장에서 깔릴 것 같은데 왜 더 들라고 하냐고 노아에게 따지던 은호가 그래야 근육이 는다는 반박에 결국 미안하고 고맙습니다로 끝낸다",
    "ja": {
-    "summary": "ノアが最後のラウンドで4対1で対戦しようと冗談を言い、腕と胴を押さえる役などを分ける",
+    "summary": "ジムでつぶれそうなのになぜもっと上げろと言うのかとノアに抗議したウノが、それで筋肉がつくと言い返され、最後は「すみません、ありがとうございます」で終わる",
     "keywords": [
-     "4対1",
-     "リング",
-     "腕と胴",
-     "役割分担"
+     "ジム",
+     "返り討ち"
     ],
     "queries": [
-     "ノア 4対1 リング",
-     "ノア 4対1 腕と胴"
+     "ウノ ジム",
+     "ウノ 返り討ち"
     ]
    },
    "en": {
-    "summary": "Noah jokingly suggests a four-against-one final round and assigns roles for holding the arms and torso",
+    "summary": "Why push me to lift more when I’m about to be crushed? Eunho confronts Noah. Because that’s how you grow, he’s told. He ends with “Sorry, and thank you”",
     "keywords": [
-     "four against one",
-     "ring",
-     "arms and torso",
-     "assigned roles"
+     "gym",
+     "backfired"
     ],
     "queries": [
-     "Noah four against one ring",
-     "Noah four against one arms and torso"
+     "Eunho gym",
+     "Eunho backfired"
     ]
    },
    "tw": {
-    "summary": "諾亞開玩笑提議最後一輪四對一，分配抓手臂和身體的角色",
+    "summary": "銀虎質問諾亞在健身房明明快被壓垮了為什麼還叫他多舉，被反駁說這樣肌肉才會長，最後以「對不起，謝謝你」收場",
     "keywords": [
-     "四對一",
-     "擂台",
-     "手臂與身體",
-     "分工"
+     "健身房",
+     "反被說服"
     ],
     "queries": [
-     "諾亞 四對一 擂台",
-     "諾亞 四對一 手臂與身體"
+     "銀虎 健身房",
+     "銀虎 反被說服"
     ]
    }
   },
   {
-   "start": 2782,
-   "ko": "플레이브 다섯 멤버가 멤버들이 의견을 많이 공유하는 단체 대화방을 소개한다",
+   "start": 2693,
+   "ko": "마지막 도전자 예준이 플레이브 너네 다 나와라고 부르자 노아가 4 대 1이라며 누구는 팔을 잡고 누구는 배를 치라고 작전을 짠다",
    "ja": {
-    "summary": "PLAVEの5人が、意見や考えをたくさん共有し合うメンバー専用のグループチャットを紹介する",
+    "summary": "最後の挑戦者イェジュンが「PLAVE、全員出てこい」と呼ぶと、ノアが4対1だと、誰が腕を押さえ誰が腹を打つか作戦を立てる",
     "keywords": [
-     "グループチャット",
-     "カカオトーク",
-     "意見共有"
+     "「拳が泣く」",
+     "4対1"
     ],
     "queries": [
-     "イェジュン グループチャット カカオトーク",
-     "イェジュン グループチャット 意見共有"
+     "イェジュン 「拳が泣く」",
+     "イェジュン 4対1"
     ]
    },
    "en": {
-    "summary": "The five PLAVE members describe their group chat on KakaoTalk, where they often share their opinions with one another",
+    "summary": "Last up, Yejun calls out all of PLAVE. Four against one, then! Noah draws up a plan for who grabs his arms and who goes for the stomach",
     "keywords": [
-     "group chat",
-     "KakaoTalk",
-     "sharing opinions"
+     "Crying Fist",
+     "four against one"
     ],
     "queries": [
-     "Yejun group chat KakaoTalk",
-     "Yejun group chat sharing opinions"
+     "Yejun Crying Fist",
+     "Yejun four against one"
     ]
    },
    "tw": {
-    "summary": "PLAVE五人介紹成員的KakaoTalk群組，平常會在裡面互相分享許多意見",
+    "summary": "最後的挑戰者藝俊點名「PLAVE你們全部出來」，諾亞立刻說是4對1，安排誰抓手、誰打肚子",
     "keywords": [
-     "群組",
-     "KakaoTalk",
-     "分享意見"
+     "擂台",
+     "4對1"
     ],
     "queries": [
-     "藝俊 群組 KakaoTalk",
-     "藝俊 群組 分享意見"
+     "藝俊 擂台",
+     "藝俊 4對1"
+    ]
+   }
+  },
+  {
+   "start": 2735,
+   "ko": "직원들도 있는 단체 대화방에서 의견을 물어도 읽고 답이 없는 멤버들에게 예준이 왜 다들 읽씹을 하냐고 쓴소리를 한다",
+   "ja": {
+    "summary": "スタッフもいるグループトークで意見を聞いても既読無視するメンバーに、イェジュンがなぜみんな返事をしないのかと苦言を呈する",
+    "keywords": [
+     "グループトーク",
+     "既読無視"
+    ],
+    "queries": [
+     "イェジュン グループトーク",
+     "イェジュン 既読無視"
+    ]
+   },
+   "en": {
+    "summary": "In the group chat with staff, the members read Yejun’s questions and never answer. Why leave it on read? he scolds them",
+    "keywords": [
+     "group chat",
+     "left on read"
+    ],
+    "queries": [
+     "Yejun group chat",
+     "Yejun left on read"
+    ]
+   },
+   "tw": {
+    "summary": "在有工作人員的群組裡問意見，成員們卻已讀不回，藝俊忍不住唸大家為什麼都不回",
+    "keywords": [
+     "群組",
+     "已讀不回"
+    ],
+    "queries": [
+     "藝俊 群組",
+     "藝俊 已讀不回"
+    ]
+   }
+  },
+  {
+   "start": 2863,
+   "ko": "단체 대화방 읽씹을 추궁받자 하민은 바로 사과하고 은호는 핸드폰이 꺼졌다고 핑계를 대다 예준에게 거짓말이라고 딱 걸린다",
+   "ja": {
+    "summary": "グループトークの既読無視を追及され、ハミンはすぐ謝り、ウノは携帯の電源が切れていたと言い訳してイェジュンに嘘だと見抜かれる",
+    "keywords": [
+     "グループトーク",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ グループトーク",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Called out for ignoring the group chat, Hamin apologizes at once. Eunho claims his phone had died, and Yejun catches the lie",
+    "keywords": [
+     "group chat",
+     "excuses"
+    ],
+    "queries": [
+     "Eunho group chat",
+     "Eunho excuses"
+    ]
+   },
+   "tw": {
+    "summary": "被追究群組已讀不回，河玟馬上道歉，銀虎藉口說手機沒電，當場被藝俊拆穿",
+    "keywords": [
+     "群組",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 群組",
+     "銀虎 藉口"
     ]
    }
   },
   {
    "start": 2971,
-   "ko": "예준이 리더로서 의견을 내는 방식이 화제가 된다",
+   "ko": "은호가 리더 예준이 힘들까 봐 마음이 아팠지만 틀린 말일까 봐 답장을 못 했다고 하자 예준이 핑계 대지 말라고 한다",
    "ja": {
-    "summary": "グループチャットでのやり取りを振り返る中で、リーダーとして意見を伝えるイェジュンの姿勢が話題になる",
+    "summary": "ウノが、リーダーのイェジュンが大変だろうと胸が痛んだが、間違ったことを言うのが怖くて返信できなかったと言うと、イェジュンが言い訳するなと言う",
     "keywords": [
-     "リーダー",
-     "グループチャット",
-     "意見の伝え方",
-     "返信"
+     "グループトーク",
+     "言い訳"
     ],
     "queries": [
-     "イェジュン リーダー グループチャット",
-     "イェジュン リーダー 意見の伝え方"
+     "ウノ グループトーク",
+     "ウノ 言い訳"
     ]
    },
    "en": {
-    "summary": "As the members revisit their group chat exchanges, Yejun’s way of expressing his opinions as the leader becomes a topic",
+    "summary": "Eunho’s heart ached for his hardworking leader, he says, but he didn’t reply in case he was wrong. No excuses, says Yejun",
     "keywords": [
-     "leader",
      "group chat",
-     "expressing opinions",
-     "replies"
+     "excuses"
     ],
     "queries": [
-     "Yejun leader group chat",
-     "Yejun leader expressing opinions"
+     "Eunho group chat",
+     "Eunho excuses"
     ]
    },
    "tw": {
-    "summary": "成員們回顧群組對話時，討論到藝俊身為隊長提出意見的方式，以及成員如何回覆",
+    "summary": "銀虎說很心疼隊長辛苦，但怕講錯才沒回訊息，藝俊要他別找藉口",
     "keywords": [
-     "隊長",
      "群組",
-     "提出意見",
-     "回覆"
+     "藉口"
     ],
     "queries": [
-     "藝俊 隊長 群組",
-     "藝俊 隊長 提出意見"
+     "銀虎 群組",
+     "銀虎 藉口"
+    ]
+   }
+  },
+  {
+   "start": 3011,
+   "ko": "단체 대화방엔 답이 없으면서 왜 플리에게 버블은 보내냐는 예준의 지적에 노아가 나는 해당 없다며 슬쩍 빠지려다 시차가 다른 사람 취급을 받는다",
+   "ja": {
+    "summary": "グループトークは返事しないのになぜPLLIへのbubbleは送るのかというイェジュンの指摘に、ノアが自分は関係ないと抜けようとして「時差のある人」扱いされる",
+    "keywords": [
+     "グループトーク",
+     "bubble"
+    ],
+    "queries": [
+     "イェジュン グループトーク",
+     "イェジュン bubble"
+    ]
+   },
+   "en": {
+    "summary": "No replies in the group chat, yet bubbles go out to PLLI? asks Yejun. Noah tries to slip away as innocent, only to be told he lives in another time zone",
+    "keywords": [
+     "group chat",
+     "bubble"
+    ],
+    "queries": [
+     "Yejun group chat",
+     "Yejun bubble"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊質問群組都不回，為什麼還有空傳bubble給PLLI，諾亞想撇清，卻被說是活在不同時區的人",
+    "keywords": [
+     "群組",
+     "bubble"
+    ],
+    "queries": [
+     "藝俊 群組",
+     "藝俊 bubble"
     ]
    }
   },
@@ -1244,6 +1378,43 @@
     "queries": [
      "藝俊 You Were Beautiful 車內",
      "藝俊 You Were Beautiful 即興轉音"
+    ]
+   }
+  },
+  {
+   "start": 3839,
+   "ko": "예뻤어 커버를 돌려 보던 노아가 첫 소절을 잘 들어봐 내가 지금 매달리는 게 아니야라고 화난 남자 말투로 풀이한다",
+   "ja": {
+    "summary": "「You Were Beautiful」のカバーを見返すノアが、歌い出しを「よく聞け、今すがってるわけじゃない」と怒った男の口調で解説する",
+    "keywords": [
+     "「You Were Beautiful」",
+     "歌詞の解釈"
+    ],
+    "queries": [
+     "ノア 「You Were Beautiful」",
+     "ノア 歌詞の解釈"
+    ]
+   },
+   "en": {
+    "summary": "Rewatching the “You Were Beautiful” cover, Noah translates the opening line into an angry man’s speech. “Listen carefully. I’m not begging you here”",
+    "keywords": [
+     "You Were Beautiful",
+     "lyric reading"
+    ],
+    "queries": [
+     "Noah You Were Beautiful",
+     "Noah lyric reading"
+    ]
+   },
+   "tw": {
+    "summary": "重看〈You Were Beautiful〉翻唱的諾亞，用生氣男人的口吻解說第一句：「聽好，我現在不是在求你」",
+    "keywords": [
+     "〈You Were Beautiful〉",
+     "歌詞解讀"
+    ],
+    "queries": [
+     "諾亞 〈You Were Beautiful〉",
+     "諾亞 歌詞解讀"
     ]
    }
   },
@@ -1501,41 +1672,38 @@
   },
   {
    "start": 4709,
-   "ko": "예준이 벽이 느껴진다는 당시 댓글을 다시 읽는다",
+   "ko": "첫 방송에서 하하하를 글자 그대로 또박또박 읽으며 웃던 예준을 보고 멤버들이 소름 돋는다고 놀린다",
    "ja": {
-    "summary": "イェジュンは初配信を振り返り、イェジュンとの間に壁を感じると書かれた当時のコメントを読み返す",
+    "summary": "初配信で「ハハハ」を文字どおりはっきり読んで笑っていたイェジュンを見て、メンバーが鳥肌が立つとからかう",
     "keywords": [
-     "心の壁",
      "初配信",
-     "当時のコメント"
+     "黒歴史"
     ],
     "queries": [
-     "イェジュン 心の壁 初配信",
-     "イェジュン 心の壁 当時のコメント"
+     "イェジュン 初配信",
+     "イェジュン 黒歴史"
     ]
    },
    "en": {
-    "summary": "Yejun looks back at his first livestream and rereads an old viewer comment saying they feel a wall between them and him",
+    "summary": "On his first stream, Yejun laughed by enunciating “ha ha ha” word for word. Goosebumps, tease the members",
     "keywords": [
-     "emotional wall",
-     "first livestream",
-     "old comment"
+     "first stream",
+     "cringe"
     ],
     "queries": [
-     "Yejun emotional wall first livestream",
-     "Yejun emotional wall old comment"
+     "Yejun first stream",
+     "Yejun cringe"
     ]
    },
    "tw": {
-    "summary": "藝俊回顧第一次直播，重新念出當時有觀眾說感覺與藝俊之間有一道牆的留言",
+    "summary": "看到藝俊首播時一字一字唸出「哈哈哈」的笑法，成員們笑說起雞皮疙瘩",
     "keywords": [
-     "距離感",
-     "首次直播",
-     "當時留言"
+     "首播",
+     "黑歷史"
     ],
     "queries": [
-     "藝俊 距離感 首次直播",
-     "藝俊 距離感 當時留言"
+     "藝俊 首播",
+     "藝俊 黑歷史"
     ]
    }
   },
@@ -1576,6 +1744,43 @@
     "queries": [
      "藝俊 靠近鏡頭 首次直播",
      "藝俊 靠近鏡頭 詢問許可"
+    ]
+   }
+  },
+  {
+   "start": 4925,
+   "ko": "첫 방송 속 까무잡잡한 피부를 지적받은 노아가 하와이에서 태닝하고 온 거라며 플리의 사랑을 받기 전이라 머리도 아이보리색이었다고 둘러댄다",
+   "ja": {
+    "summary": "初配信の小麦色の肌を指摘されたノアが、ハワイで日焼けしてきた、PLLIの愛を受ける前なので髪もアイボリーだったとごまかす",
+    "keywords": [
+     "初配信",
+     "日焼け"
+    ],
+    "queries": [
+     "ノア 初配信",
+     "ノア 日焼け"
+    ]
+   },
+   "en": {
+    "summary": "Why so tan on the first stream? Noah had been tanning in Hawaii, he claims, and his hair was ivory because PLLI’s love hadn’t colored it yet",
+    "keywords": [
+     "first stream",
+     "tan"
+    ],
+    "queries": [
+     "Noah first stream",
+     "Noah tan"
+    ]
+   },
+   "tw": {
+    "summary": "被指首播時皮膚黝黑，諾亞辯說是去夏威夷曬的，頭髮是象牙白則是因為還沒得到PLLI的愛",
+    "keywords": [
+     "首播",
+     "曬黑"
+    ],
+    "queries": [
+     "諾亞 首播",
+     "諾亞 曬黑"
     ]
    }
   },
@@ -1624,44 +1829,38 @@
   },
   {
    "start": 5217,
-   "ko": "노아가 첫 방송 49분의 애교가 예고된다",
+   "ko": "첫 방송에서 애교는 잘 못한다더니 영혼 없이 부잉부잉을 하는 자기 모습을 본 노아가 이상하다며 괴로워한다",
    "ja": {
-    "summary": "ノアの初配信を見返していると、動画の49分で愛嬌を披露していたという情報が寄せられる",
+    "summary": "初配信で愛嬌は苦手と言いながら魂の抜けた「ブイブイ」をする自分を見たノアが、おかしいと苦しむ",
     "keywords": [
-     "49分",
-     "愛嬌",
      "初配信",
-     "タイムスタンプ"
+     "愛嬌"
     ],
     "queries": [
-     "ノア 49分 愛嬌",
-     "ノア 49分 初配信"
+     "ノア 初配信",
+     "ノア 愛嬌"
     ]
    },
    "en": {
-    "summary": "While they review Noah’s first livestream, they are told that his aegyo performance appears at the 49-minute mark",
+    "summary": "“I’m no good at aegyo,” said Noah on his first stream, before delivering a soulless “buing buing.” Rewatching it is agony",
     "keywords": [
-     "49 minutes",
-     "aegyo",
-     "first livestream",
-     "timestamp"
+     "first stream",
+     "aegyo"
     ],
     "queries": [
-     "Noah 49 minutes aegyo",
-     "Noah 49 minutes first livestream"
+     "Noah first stream",
+     "Noah aegyo"
     ]
    },
    "tw": {
-    "summary": "成員回顧諾亞首次直播時，有人預告他在影片第49分鐘會展現撒嬌的一面",
+    "summary": "諾亞看到首播中說不擅長撒嬌、卻毫無靈魂地做「buing buing」的自己，直喊好怪",
     "keywords": [
-     "49分鐘",
-     "撒嬌",
-     "首次直播",
-     "時間點"
+     "首播",
+     "撒嬌"
     ],
     "queries": [
-     "諾亞 49分鐘 撒嬌",
-     "諾亞 49分鐘 首次直播"
+     "諾亞 首播",
+     "諾亞 撒嬌"
     ]
    }
   },
@@ -1705,6 +1904,43 @@
     "queries": [
      "諾亞 起立鼓掌 首次直播",
      "諾亞 起立鼓掌 自豪"
+    ]
+   }
+  },
+  {
+   "start": 5429,
+   "ko": "전설의 노아 매운 포즈를 다시 본 멤버들이 포즈라면서 계속 움직인다며 뒤집어지고 노아는 그날 직원들이 다 울었다고 전한다",
+   "ja": {
+    "summary": "伝説のノアの「辛いポーズ」を見直したメンバーが、ポーズなのに動き続けていると笑い転げ、ノアはあの日スタッフ全員が泣いたと話す",
+    "keywords": [
+     "辛いポーズ",
+     "伝説"
+    ],
+    "queries": [
+     "ノア 辛いポーズ",
+     "ノア 伝説"
+    ]
+   },
+   "en": {
+    "summary": "Rewatching Noah’s legendary spicy pose, the members lose it. It’s a pose, yet he never stops moving! That day, says Noah, every staffer laughed until they cried",
+    "keywords": [
+     "spicy pose",
+     "legendary"
+    ],
+    "queries": [
+     "Noah spicy pose",
+     "Noah legendary"
+    ]
+   },
+   "tw": {
+    "summary": "重看傳說中的諾亞辣姿勢，成員笑翻說明明是pose卻一直在動，諾亞說那天所有工作人員都笑哭了",
+    "keywords": [
+     "辣姿勢",
+     "傳說"
+    ],
+    "queries": [
+     "諾亞 辣姿勢",
+     "諾亞 傳說"
     ]
    }
   },
@@ -1792,6 +2028,43 @@
    }
   },
   {
+   "start": 5775,
+   "ko": "노아처럼은 안 했다던 밤비의 매운 포즈는 싱겁다는 평을 받지만 곧이어 첫 방송부터 핫한 춤을 춘 모습이 나와 하민이 대단하다고 감탄한다",
+   "ja": {
+    "summary": "ノアほどではないと言うバンビの「辛いポーズ」は薄味だと言われるが、続いて初配信からホットなダンスを踊る姿が流れ、ハミンがすごいと感心する",
+    "keywords": [
+     "辛いポーズ",
+     "初配信"
+    ],
+    "queries": [
+     "バンビ 辛いポーズ",
+     "バンビ 初配信"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s spicy pose is judged bland next to Noah’s. Then comes the hot dance he did on his very first stream. Impressive, marvels Hamin",
+    "keywords": [
+     "spicy pose",
+     "first stream"
+    ],
+    "queries": [
+     "Bamby spicy pose",
+     "Bamby first stream"
+    ]
+   },
+   "tw": {
+    "summary": "斑比的辣姿勢被說太清淡，接著卻播出他首播就跳火辣舞蹈的畫面，讓河玟直呼厲害",
+    "keywords": [
+     "辣姿勢",
+     "首播"
+    ],
+    "queries": [
+     "斑比 辣姿勢",
+     "斑比 首播"
+    ]
+   }
+  },
+  {
    "start": 5867,
    "ko": "밤비가 첫 방송이 쉽지 않았다고 돌아본다",
    "ja": {
@@ -1828,6 +2101,43 @@
     "queries": [
      "斑比 首次直播 難度",
      "斑比 首次直播 舊影片"
+    ]
+   }
+  },
+  {
+   "start": 5935,
+   "ko": "은호가 첫 방송 때 너무 떨려 이름까지 프롬프터에 적힌 대로 토씨 하나 안 틀리고 읽었다고 고백하자 노아가 네 이름이 도은호인 건 알 거 아니냐고 한다",
+   "ja": {
+    "summary": "ウノが初配信で緊張のあまり、名前までプロンプターどおり一字一句読んだと告白し、ノアが自分の名前くらい知っているだろうと突っ込む",
+    "keywords": [
+     "初配信",
+     "プロンプター"
+    ],
+    "queries": [
+     "ウノ 初配信",
+     "ウノ プロンプター"
+    ]
+   },
+   "en": {
+    "summary": "Eunho was so nervous on his first stream that he read the prompter word for word, name included, he confesses. Surely you knew your own name? asks Noah",
+    "keywords": [
+     "first stream",
+     "prompter"
+    ],
+    "queries": [
+     "Eunho first stream",
+     "Eunho prompter"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎坦白首播太緊張，連名字都照提詞機一字不差唸，諾亞吐槽你總該知道自己叫都銀虎吧",
+    "keywords": [
+     "首播",
+     "提詞機"
+    ],
+    "queries": [
+     "銀虎 首播",
+     "銀虎 提詞機"
     ]
    }
   },
@@ -1915,6 +2225,43 @@
    }
   },
   {
+   "start": 6077,
+   "ko": "첫 방송에서 나 빼고 다 가졌네라는 댓글에 너도 가질 거야라고 답한 은호가 방송 뒤 회사에서 플러팅 적당히 하라는 말을 들었다고 한다",
+   "ja": {
+    "summary": "初配信で「私以外は全部持ってるね」というコメントに「君も手に入れるよ」と返したウノが、後で会社に口説くのはほどほどにと言われたと話す",
+    "keywords": [
+     "初配信",
+     "口説き文句"
+    ],
+    "queries": [
+     "ウノ 初配信",
+     "ウノ 口説き文句"
+    ]
+   },
+   "en": {
+    "summary": "“You have everything but me,” wrote a viewer on his first stream. “I’ll have you too,” replied Eunho. The company later told him to ease up on the flirting",
+    "keywords": [
+     "first stream",
+     "flirting"
+    ],
+    "queries": [
+     "Eunho first stream",
+     "Eunho flirting"
+    ]
+   },
+   "tw": {
+    "summary": "首播時看到「除了我你什麼都有」的留言，銀虎回「你也會是我的」，事後被公司說撩人要適可而止",
+    "keywords": [
+     "首播",
+     "撩人"
+    ],
+    "queries": [
+     "銀虎 首播",
+     "銀虎 撩人"
+    ]
+   }
+  },
+  {
    "start": 6211,
    "ko": "은호가 V에 3과 4까지 더하는 손동작으로 놀림받는다",
    "ja": {
@@ -1997,6 +2344,43 @@
     "queries": [
      "河玟 年紀最大 年齡",
      "河玟 年紀最大 首次直播"
+    ]
+   }
+  },
+  {
+   "start": 6411,
+   "ko": "첫 방송에서 고향 카엘룸을 키엘룸이라고 잘못 읽고 앞으로 웃는 모습을 못 볼 수도 있다던 하민이 지금 보니 한마디도 안 맞는다고 놀림받는다",
+   "ja": {
+    "summary": "初配信で故郷カエルムを「キエルム」と読み間違え、今後は笑顔を見られないかもと言っていたハミンが、今見ると全然違うとからかわれる",
+    "keywords": [
+     "初配信",
+     "読み間違い"
+    ],
+    "queries": [
+     "ハミン 初配信",
+     "ハミン 読み間違い"
+    ]
+   },
+   "en": {
+    "summary": "On his first stream, Hamin misread his own home, Caelum, as “Kiellum” and warned fans they might not see him smile again. The members won’t let it go",
+    "keywords": [
+     "first stream",
+     "misreading"
+    ],
+    "queries": [
+     "Hamin first stream",
+     "Hamin misreading"
+    ]
+   },
+   "tw": {
+    "summary": "河玟首播把故鄉Caelum唸錯成「Kiellum」，還說以後可能看不到他的笑容，現在回看被大家笑說完全不準",
+    "keywords": [
+     "首播",
+     "唸錯"
+    ],
+    "queries": [
+     "河玟 首播",
+     "河玟 唸錯"
     ]
    }
   },
@@ -2131,41 +2515,38 @@
   },
   {
    "start": 6999,
-   "ko": "은호가 다른 멤버가 은호보다 더 하얘지겠다고 할 만큼 피부가 흰 기준으로 꼽힌다",
+   "ko": "태닝했던 피부를 다시 화이트 태닝으로 하얗게 만들었다는 노아가 가장 하얀 은호보다 더 하얘지는 게 목표라고 한다",
    "ja": {
-    "summary": "メンバーがホワイトタンニングに触れ、ウノよりも肌が白くなるのが目標だと言うほどウノの色白さが話題になる",
+    "summary": "日焼けした肌をホワイトタンニングで白くしたと言うノアが、一番白いウノより白くなるのが目標だと話す",
     "keywords": [
-     "ホワイトタンニング",
-     "色白の肌",
-     "目標"
+     "美白",
+     "ウノの肌"
     ],
     "queries": [
-     "ウノ ホワイトタンニング 色白の肌",
-     "ウノ ホワイトタンニング 目標"
+     "ノア 美白",
+     "ノア ウノの肌"
     ]
    },
    "en": {
-    "summary": "White tanning is discussed, and one member says their goal is to become even fairer-skinned than Eunho, known for his pale complexion",
+    "summary": "Noah says he reversed his tan with “white tanning.” His goal is to be fairer than Eunho, the palest of them all",
     "keywords": [
-     "white tanning",
-     "fair complexion",
-     "goal"
+     "fair skin",
+     "Eunho"
     ],
     "queries": [
-     "Eunho white tanning fair complexion",
-     "Eunho white tanning goal"
+     "Noah fair skin",
+     "Noah Eunho"
     ]
    },
    "tw": {
-    "summary": "成員談到美白曬膚時，提到銀虎膚色最白，甚至有人說自己的目標是比銀虎還白",
+    "summary": "諾亞說把曬黑的皮膚用「美白日曬」變回白皙，目標是比最白的銀虎還白",
     "keywords": [
-     "美白曬膚",
-     "白皙膚色",
-     "目標"
+     "美白",
+     "銀虎膚色"
     ],
     "queries": [
-     "銀虎 美白曬膚 白皙膚色",
-     "銀虎 美白曬膚 目標"
+     "諾亞 美白",
+     "諾亞 銀虎膚色"
     ]
    }
   },

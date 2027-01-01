@@ -47,48 +47,76 @@
    }
   },
   {
-   "start": 176,
-   "ko": "밤비와 하민이 음악중심 무대 뒤 노아가 안무를 극찬한 두 멤버로 언급된다",
+   "start": 137,
+   "ko": "커버곡이 수사슴 같다는 칭찬에 밤비가 수사자라고 으쓱하자 은호는 그냥 말티즈 하울링이라고 깎아내린다",
    "ja": {
-    "summary": "バンビとハミン、音楽中心の後ノアが振付を絶賛した2人として挙がる",
+    "summary": "カバー曲が雄鹿のようだと褒められたバンビが雄ライオンだと得意になると、ウノはただのマルチーズの遠吠えだとけなす",
     "keywords": [
-     "振付",
-     "音楽中心",
-     "ステージレビュー",
-     "ヤタズ",
-     "ダンラズ"
+     "カバー曲",
+     "マルチーズ"
     ],
     "queries": [
-     "バンビ 振付 音楽中心",
-     "バンビ 振付 ステージレビュー"
+     "バンビ カバー曲",
+     "バンビ マルチーズ"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin are named as the two Noah praised for their choreography after Music Core",
+    "summary": "Praised for a cover with stag-like vocals, Bamby ups it to lion. Eunho downgrades it to a Maltese howling",
     "keywords": [
-     "choreography",
-     "Music Core",
-     "stage review",
-     "Yataz",
-     "Danlaz"
+     "cover",
+     "Maltese"
     ],
     "queries": [
-     "Bamby choreography Music Core",
-     "Bamby choreography stage review"
+     "Bamby cover",
+     "Bamby Maltese"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟被提到音樂中心舞台後獲諾亞大力稱讚編舞的兩人",
+    "summary": "翻唱被稱讚像雄鹿，斑比得意說是雄獅，銀虎卻說只是馬爾濟斯在嚎叫",
     "keywords": [
-     "編舞",
-     "音樂中心",
-     "舞台回顧",
-     "Yataz",
-     "Danlaz"
+     "翻唱",
+     "馬爾濟斯"
     ],
     "queries": [
-     "斑比 編舞 音樂中心",
-     "斑比 編舞 舞台回顧"
+     "斑比 翻唱",
+     "斑比 馬爾濟斯"
+    ]
+   }
+  },
+  {
+   "start": 176,
+   "ko": "음악중심 무대가 끝나고 노아가 팬카페에 하민과 밤비 안무 미쳤다고 쓴 글은 목소리가 그대로 들리는 것 같다며 은호와 밤비가 따라 한다",
+   "ja": {
+    "summary": "音楽中心の後、ノアがファンカフェに書いた「ハミンとバンビの振り付けやばい」という文は声がそのまま聞こえてくるようだと、2人がまねする",
+    "keywords": [
+     "ノアの口調",
+     "モノマネ"
+    ],
+    "queries": [
+     "ウノ ノアの口調",
+     "ウノ モノマネ"
+    ]
+   },
+   "en": {
+    "summary": "After “Music Core,” Noah posted that Hamin and Bamby’s choreography was insane, and Eunho and Bamby act it out, since they can hear his voice in the text",
+    "keywords": [
+     "Noah’s style",
+     "impression"
+    ],
+    "queries": [
+     "Eunho Noah’s style",
+     "Eunho impression"
+    ]
+   },
+   "tw": {
+    "summary": "《音樂中心》結束後，諾亞在粉絲咖啡館寫「河玟、斑比編舞太瘋了」，兩人說看文字就像聽到他的聲音，還模仿起來",
+    "keywords": [
+     "諾亞語氣",
+     "模仿"
+    ],
+    "queries": [
+     "銀虎 諾亞語氣",
+     "銀虎 模仿"
     ]
    }
   },
@@ -271,44 +299,38 @@
   },
   {
    "start": 556,
-   "ko": "밤비와 은호가 진짜 자신이 다른 곳에서 지금의 자신을 조종할 수도 있다고 상상한다",
+   "ko": "빌보드에 오르는 상상을 하던 밤비가 우리는 가상 현실에 살고 진짜 내가 나를 조종하는 걸지도 모른다고 하자 은호가 어쩌라고로 받아친다",
    "ja": {
-    "summary": "バンビとウノ、本当の自分が別の場所で今の自分を操作しているかもしれないと想像",
+    "summary": "ビルボードに載る想像をしていたバンビが、僕らは仮想現実にいて本当の自分が操作しているのかもと言うと、ウノが「だから何」と返す",
     "keywords": [
-     "操作",
-     "トゥルーマン・ショー",
-     "想像力",
-     "ヤタズ"
+     "仮想現実",
+     "「だから何」"
     ],
     "queries": [
-     "バンビ 操作 トゥルーマン・ショー",
-     "バンビ 操作 想像力"
+     "バンビ 仮想現実",
+     "バンビ 「だから何」"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho imagine their real selves elsewhere controlling their current selves",
+    "summary": "Imagining Billboard leads Bamby to propose that we live in a simulation controlled by our real selves. “So what?” says Eunho",
     "keywords": [
-     "controlling",
-     "Truman Show",
-     "imagination",
-     "Yataz"
+     "simulation",
+     "so what"
     ],
     "queries": [
-     "Bamby controlling Truman Show",
-     "Bamby controlling imagination"
+     "Bamby simulation",
+     "Bamby so what"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎想像真正的自己可能在別處操控現在的自己",
+    "summary": "想像登上告示牌的斑比說我們可能活在虛擬實境，被真正的自己操控，銀虎回「所以呢」",
     "keywords": [
-     "操控",
-     "楚門的世界",
-     "想像力",
-     "Yataz"
+     "虛擬實境",
+     "所以呢"
     ],
     "queries": [
-     "斑比 操控 楚門的世界",
-     "斑比 操控 想像力"
+     "斑比 虛擬實境",
+     "斑比 所以呢"
     ]
    }
   },
@@ -618,44 +640,38 @@
   },
   {
    "start": 904,
-   "ko": "은호가 이미 높은 음을 냈는데 더 높은 걸 하라는 요구를 받는다",
+   "ko": "화음 커버에서 원래 낮은 파트였던 은호가 노아에게 깡패처럼 그냥 높은 거 하라는 말을 듣고 3옥타브까지 올렸다고 한다",
    "ja": {
-    "summary": "ウノ、すでに高い声を出したのにさらに高音を求められる",
+    "summary": "ハモリのカバーで本来低いパートだったウノが、ノアにヤクザのように高いのをやれと言われ、3オクターブまで上げたと話す",
     "keywords": [
-     "さらに高音",
-     "レベッカ",
-     "ミュージカル",
-     "ヤタズ"
+     "高音",
+     "ノアの口調"
     ],
     "queries": [
-     "ウノ さらに高音 レベッカ",
-     "ウノ さらに高音 ミュージカル"
+     "ウノ 高音",
+     "ウノ ノアの口調"
     ]
    },
    "en": {
-    "summary": "Eunho is asked to go even higher after singing a high note",
+    "summary": "Eunho had the low part in the harmony cover until Noah, like a thug, told him to just sing the high one, so up he went to the third octave",
     "keywords": [
-     "even higher",
-     "Rebecca",
-     "musical theater",
-     "Yataz"
+     "high notes",
+     "Noah’s style"
     ],
     "queries": [
-     "Eunho even higher Rebecca",
-     "Eunho even higher musical theater"
+     "Eunho high notes",
+     "Eunho Noah’s style"
     ]
    },
    "tw": {
-    "summary": "銀虎已唱高音還被要求再更高",
+    "summary": "翻唱和聲時原本唱低音的銀虎，被諾亞像流氓一樣叫他直接唱高的，結果飆到三個八度",
     "keywords": [
-     "再更高",
-     "Rebecca",
-     "音樂劇",
-     "Yataz"
+     "高音",
+     "諾亞語氣"
     ],
     "queries": [
-     "銀虎 再更高 Rebecca",
-     "銀虎 再更高 音樂劇"
+     "銀虎 高音",
+     "銀虎 諾亞語氣"
     ]
    }
   },
@@ -782,6 +798,43 @@
     "queries": [
      "河玟 可怕的編舞老師 The 6th Summer",
      "河玟 可怕的編舞老師 編舞解析"
+    ]
+   }
+  },
+  {
+   "start": 1097,
+   "ko": "안무를 계속 바꾸고 싶어지는 밤비가 연습 중에도 혼자 빠져 수정하자 노아까지 나서서 밤비야 바꾸지 말자고 말린 적이 있다고 한다",
+   "ja": {
+    "summary": "振り付けを変えたくなってしまうバンビが練習中も1人で直し続け、ノアまで「バンビ、変えるのはやめよう」と止めたことがあると話す",
+    "keywords": [
+     "振り付け変更",
+     "ノアの制止"
+    ],
+    "queries": [
+     "バンビ 振り付け変更",
+     "バンビ ノアの制止"
+    ]
+   },
+   "en": {
+    "summary": "Bamby can’t stop tweaking choreography, even slipping off mid-practice to change it, till Noah himself pleaded, “Bamby, no more changes”",
+    "keywords": [
+     "choreography changes",
+     "Noah’s plea"
+    ],
+    "queries": [
+     "Bamby choreography changes",
+     "Bamby Noah’s plea"
+    ]
+   },
+   "tw": {
+    "summary": "斑比忍不住一直改編舞，練習時還自己跑去修，連諾亞都出面說「斑比，別再改了」",
+    "keywords": [
+     "改編舞",
+     "諾亞阻止"
+    ],
+    "queries": [
+     "斑比 改編舞",
+     "斑比 諾亞阻止"
     ]
    }
   },
@@ -1084,6 +1137,43 @@
    }
   },
   {
+   "start": 1684,
+   "ko": "여섯 번째 여름 안무가 너무 힘들어서 노아가 추고 나면 꼭 이상한 소리를 낸다고 폭로한다",
+   "ja": {
+    "summary": "「The 6th Summer」の振り付けがきつくて、ノアが踊り終わると必ず変な声を出すと暴露する",
+    "keywords": [
+     "振り付け",
+     "変な声"
+    ],
+    "queries": [
+     "バンビ 振り付け",
+     "バンビ 変な声"
+    ]
+   },
+   "en": {
+    "summary": "“The 6th Summer” is so tough to dance that Noah invariably makes strange noises when it’s over, they report",
+    "keywords": [
+     "choreography",
+     "strange noises"
+    ],
+    "queries": [
+     "Bamby choreography",
+     "Bamby strange noises"
+    ]
+   },
+   "tw": {
+    "summary": "兩人爆料〈The 6th Summer〉編舞太累，諾亞每次跳完都會發出怪聲",
+    "keywords": [
+     "編舞",
+     "怪聲"
+    ],
+    "queries": [
+     "斑比 編舞",
+     "斑比 怪聲"
+    ]
+   }
+  },
+  {
    "start": 1696,
    "ko": "밤비와 은호가 멤버별 클로즈업 연출이 좋았다는 플리 반응을 읽는다",
    "ja": {
@@ -1213,42 +1303,39 @@
    }
   },
   {
-   "start": 1966,
-   "ko": "밤비와 은호가 신발과 넥타이만 보고 알아본 플리의 눈썰미에 감탄한다",
+   "start": 1908,
+   "ko": "뮤직비디오에서 밤비가 안긴 사람이 누구냐는 퀴즈를 플리가 신발과 넥타이만 보고 노아라고 맞혀 밤비와 은호가 감탄한다",
    "ja": {
-    "summary": "バンビとウノ、靴とネクタイだけで判別したPLLIの観察力に感心",
+    "summary": "MVでバンビが抱きついた相手は誰かというクイズを、PLLIが靴とネクタイだけでノアだと当て、2人が感心する",
     "keywords": [
-     "靴",
-     "ネクタイ",
-     "ヤタズ"
+     "MV",
+     "クイズ"
     ],
     "queries": [
-     "バンビ 靴 ネクタイ",
-     "バンビ 靴"
+     "バンビ MV",
+     "バンビ クイズ"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho admire PLLI identifying members from just shoes and ties",
+    "summary": "Who does Bamby hug in the music video? PLLI identify Noah from the shoes and tie alone, to their amazement",
     "keywords": [
-     "shoes",
-     "ties",
-     "Yataz"
+     "music video",
+     "quiz"
     ],
     "queries": [
-     "Bamby shoes ties",
-     "Bamby shoes"
+     "Bamby music video",
+     "Bamby quiz"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎讚嘆PLLI光看鞋子和領帶就能認出來",
+    "summary": "斑比出題問MV裡他抱的是誰，PLLI光看鞋子和領帶就猜中是諾亞，讓兩人讚嘆不已",
     "keywords": [
-     "鞋子",
-     "領帶",
-     "Yataz"
+     "MV",
+     "猜謎"
     ],
     "queries": [
-     "斑比 鞋子 領帶",
-     "斑比 鞋子"
+     "斑比 MV",
+     "斑比 猜謎"
     ]
    }
   },
@@ -1470,45 +1557,113 @@
    }
   },
   {
-   "start": 2608,
-   "ko": "밤비와 은호가 박자에 맞춰 벌레를 잡는 느낌이라는 비유로 안무를 설명한다",
+   "start": 2486,
+   "ko": "실버 버튼을 본 밤비가 귀엽게 생긴 게 은호를 닮았다고 하자 은호는 눈이 처진 게 밤비라고 맞서며 서로 닮았다고 우긴다",
    "ja": {
-    "summary": "バンビとウノ、拍に合わせて虫を捕まえる感覚と振付を説明",
+    "summary": "シルバーボタンを見たバンビがかわいくてウノに似ていると言うと、ウノは垂れ目がバンビだと返し、互いに似ていると言い合う",
     "keywords": [
-     "虫を捕まえる",
-     "Seven",
-     "ダンス指導",
-     "ヤタズ"
+     "シルバーボタン",
+     "そっくり"
     ],
     "queries": [
-     "バンビ 虫を捕まえる Seven",
-     "バンビ 虫を捕まえる ダンス指導"
+     "バンビ シルバーボタン",
+     "バンビ そっくり"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho describe choreography as catching bugs on the beat",
+    "summary": "Bamby says their Silver Button is cute and looks like Eunho. No, those droopy eyes are all Bamby, Eunho insists",
     "keywords": [
-     "catching bugs",
-     "Seven",
-     "dance coaching",
-     "Yataz"
+     "Silver Button",
+     "lookalike"
     ],
     "queries": [
-     "Bamby catching bugs Seven",
-     "Bamby catching bugs dance coaching"
+     "Bamby Silver Button",
+     "Bamby lookalike"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎把編舞比喻成跟著節拍抓蟲",
+    "summary": "斑比看著銀色按鈕說可愛得像銀虎，銀虎反駁說下垂的眼睛像斑比，兩人互相推來推去",
     "keywords": [
-     "抓蟲",
-     "Seven",
-     "舞蹈指導",
-     "Yataz"
+     "銀色按鈕",
+     "撞臉"
     ],
     "queries": [
-     "斑比 抓蟲 Seven",
-     "斑比 抓蟲 舞蹈指導"
+     "斑比 銀色按鈕",
+     "斑比 撞臉"
+    ]
+   }
+  },
+  {
+   "start": 2570,
+   "ko": "은호가 하민에게 배운 챌린지를 보여 주자 밤비가 박자에 맞춰 벌레를 잡는 것 같다고 하고 은호는 정확한 동작이라며 억울해한다",
+   "ja": {
+    "summary": "ウノがハミンに習ったチャレンジを披露すると、バンビがリズムに合わせて虫を捕まえているようだと言い、ウノは正確な動きだと悔しがる",
+    "keywords": [
+     "チャレンジ",
+     "虫取り"
+    ],
+    "queries": [
+     "バンビ チャレンジ",
+     "バンビ 虫取り"
+    ]
+   },
+   "en": {
+    "summary": "Eunho performs the challenge Hamin taught him, and Bamby sees someone catching bugs on the beat. It’s the correct move, Eunho protests",
+    "keywords": [
+     "dance challenge",
+     "catching bugs"
+    ],
+    "queries": [
+     "Bamby dance challenge",
+     "Bamby catching bugs"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎秀出河玟教的挑戰舞，斑比說像跟著節拍抓蟲，銀虎委屈說動作明明很標準",
+    "keywords": [
+     "挑戰舞",
+     "抓蟲"
+    ],
+    "queries": [
+     "斑比 挑戰舞",
+     "斑比 抓蟲"
+    ]
+   }
+  },
+  {
+   "start": 2650,
+   "ko": "은호가 시작도 안 했는데 거의 다 왔다고 하고 그냥 하면 된다고 하는 하민의 춤 레슨을 흉내 내며 그 그냥이 뭐냐고 하소연한다",
+   "ja": {
+    "summary": "ウノが、始めてもいないのにもうすぐ終わりと言い、「ただやればいい」と教えるハミンのレッスンをまねし、その「ただ」が何なのかと訴える",
+    "keywords": [
+     "ハミン先生",
+     "モノマネ"
+    ],
+    "queries": [
+     "ウノ ハミン先生",
+     "ウノ モノマネ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho mimics Hamin’s lessons, where step one is “You’re almost there” and everything is “just do it.” Just what is “just”? he laments",
+    "keywords": [
+     "Teacher Hamin",
+     "impression"
+    ],
+    "queries": [
+     "Eunho Teacher Hamin",
+     "Eunho impression"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎模仿河玟教舞，才剛開始就說「快完成了」，又說「就這樣做就好」，哭訴那個「就」到底是什麼",
+    "keywords": [
+     "河玟老師",
+     "模仿"
+    ],
+    "queries": [
+     "銀虎 河玟老師",
+     "銀虎 模仿"
     ]
    }
   },
@@ -1642,6 +1797,43 @@
    }
   },
   {
+   "start": 2950,
+   "ko": "은호의 Seven 손동작을 본 밤비가 알리오올리오를 만들고 마지막에 바질을 뿌리는 것 같다고 하더니 후추 한 스푼 느낌이라고 덧붙인다",
+   "ja": {
+    "summary": "ウノの「Seven」の手の動きを見たバンビが、アーリオ・オーリオを作って最後にバジルを振っているようだと言い、胡椒ひとさじの感じだと付け加える",
+    "keywords": [
+     "「Seven」",
+     "料理のたとえ"
+    ],
+    "queries": [
+     "バンビ 「Seven」",
+     "バンビ 料理のたとえ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho’s hands in “Seven” look to Bamby like someone finishing aglio e olio with basil. Or a spoonful of pepper, he adds",
+    "keywords": [
+     "Seven",
+     "cooking comparison"
+    ],
+    "queries": [
+     "Bamby Seven",
+     "Bamby cooking comparison"
+    ]
+   },
+   "tw": {
+    "summary": "斑比看銀虎跳〈Seven〉的手勢，說像煮完香蒜橄欖油義大利麵在撒羅勒，又補一句像撒胡椒",
+    "keywords": [
+     "〈Seven〉",
+     "料理比喻"
+    ],
+    "queries": [
+     "斑比 〈Seven〉",
+     "斑比 料理比喻"
+    ]
+   }
+  },
+  {
    "start": 3017,
    "ko": "은호와 밤비가 Seven에서 정국이 기타를 어느 손으로 치는지 영상을 따라 해 본다",
    "ja": {
@@ -1763,6 +1955,43 @@
     "queries": [
      "斑比 雙手慣用 Seven",
      "斑比 雙手慣用 舞蹈指導"
+    ]
+   }
+  },
+  {
+   "start": 3175,
+   "ko": "Seven 챌린지에 한창 집중하는데 밤비 키가 몇이냐는 댓글이 계속 올라와 밤비가 그게 왜 지금 궁금하냐고 울컥한다",
+   "ja": {
+    "summary": "「Seven」チャレンジに集中しているのに、バンビの身長はというコメントが続き、バンビがなぜ今それを聞くのかとむっとする",
+    "keywords": [
+     "身長",
+     "コメント"
+    ],
+    "queries": [
+     "バンビ 身長",
+     "バンビ コメント"
+    ]
+   },
+   "en": {
+    "summary": "Deep in the “Seven” challenge, Bamby keeps getting comments asking his height. Why now, of all times? he bristles",
+    "keywords": [
+     "height",
+     "comments"
+    ],
+    "queries": [
+     "Bamby height",
+     "Bamby comments"
+    ]
+   },
+   "tw": {
+    "summary": "正專心跳〈Seven〉挑戰，留言卻一直問斑比身高多少，斑比激動說為什麼現在問這個",
+    "keywords": [
+     "身高",
+     "留言"
+    ],
+    "queries": [
+     "斑比 身高",
+     "斑比 留言"
     ]
    }
   },

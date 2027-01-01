@@ -304,6 +304,43 @@
    }
   },
   {
+   "start": 995,
+   "ko": "MBTI 궁합표에서 예준과 노아 모두와 파국인 하민이 지금까지 가면을 쓰고 잘 지낸 연기자라는 결론이 나온다",
+   "ja": {
+    "summary": "MBTIの相性表でイェジュンともノアとも最悪のハミンが、これまで仮面をかぶって仲良くしていた役者だという結論になる",
+    "keywords": [
+     "MBTI相性",
+     "役者"
+    ],
+    "queries": [
+     "バンビ MBTI相性",
+     "バンビ 役者"
+    ]
+   },
+   "en": {
+    "summary": "On the MBTI chart, Hamin is a disaster match with both Yejun and Noah. So he’s been wearing a mask all along. What an actor, they conclude",
+    "keywords": [
+     "MBTI match",
+     "actor"
+    ],
+    "queries": [
+     "Bamby MBTI match",
+     "Bamby actor"
+    ]
+   },
+   "tw": {
+    "summary": "MBTI契合表上河玟和藝俊、諾亞都是「破局」，大家得出結論說他一直戴著面具相處，是個演員",
+    "keywords": [
+     "MBTI契合度",
+     "演員"
+    ],
+    "queries": [
+     "斑比 MBTI契合度",
+     "斑比 演員"
+    ]
+   }
+  },
+  {
    "start": 1051,
    "ko": "밤비가 바뀐 INTJ를 증명하겠다며 멤버들과 검사에 나선다",
    "ja": {
@@ -429,6 +466,43 @@
     "queries": [
      "斑比 家事 順序",
      "斑比 家事 休息"
+    ]
+   }
+  },
+  {
+   "start": 1520,
+   "ko": "나와 다른 사람에게 쉽게 공감한다는 문항 앞에서 밤비가 은호를 춤 가르칠 때마다 이게 왜 안 되냐고 답답해한 일이 들통난다",
+   "ja": {
+    "summary": "「自分と違う人に簡単に共感できる」という設問で、バンビがウノにダンスを教える時いつも「なんでこれができないんだ」ともどかしがっていたことがばれる",
+    "keywords": [
+     "MBTI",
+     "ダンス指導"
+    ],
+    "queries": [
+     "バンビ MBTI",
+     "バンビ ダンス指導"
+    ]
+   },
+   "en": {
+    "summary": "“You easily empathize with people unlike you.” At this question, it comes out that Bamby always asks “Why can’t you do this?” when teaching Eunho to dance",
+    "keywords": [
+     "MBTI",
+     "dance lessons"
+    ],
+    "queries": [
+     "Bamby MBTI",
+     "Bamby dance lessons"
+    ]
+   },
+   "tw": {
+    "summary": "碰到「能輕易同理與自己不同的人」這題，斑比教銀虎跳舞時總是說「這為什麼不會」的事就露餡了",
+    "keywords": [
+     "MBTI",
+     "教跳舞"
+    ],
+    "queries": [
+     "斑比 MBTI",
+     "斑比 教跳舞"
     ]
    }
   },
@@ -563,204 +637,223 @@
   },
   {
    "start": 2134,
-   "ko": "예준이 속상해서 빵을 샀다는 가정으로 멤버들의 반응을 시험한다",
+   "ko": "속상해서 빵을 샀다는 T·F 테스트에 예준·밤비·은호 모두 무슨 빵을 샀냐고만 묻고 플레이브에는 왜 속상하냐고 물을 사람이 없다고 인정한다",
    "ja": {
-    "summary": "イェジュンが落ち込んでパンを買ったという仮定でメンバーの反応を試す",
+    "summary": "「落ち込んでパンを買った」というT・Fテストに、イェジュン・バンビ・ウノ全員が何のパンかと聞くだけで、PLAVEにはなぜ落ち込んだのか聞く人はいないと認める",
     "keywords": [
-     "パン",
-     "落ち込む",
-     "反応",
-     "MBTI"
+     "MBTI",
+     "パンのテスト"
     ],
     "queries": [
-     "イェジュン 落ち込んで パン",
-     "イェジュン パン 反応"
+     "イェジュン MBTI",
+     "イェジュン パンのテスト"
     ]
    },
    "en": {
-    "summary": "Yejun tests the members’ reactions with a hypothetical: “I was upset, so I bought bread”",
+    "summary": "“I was upset, so I bought bread.” In this T-or-F test, Yejun, Bamby, and Eunho all just ask what kind of bread. No one in PLAVE would ask why you were upset, they admit",
     "keywords": [
-     "bread",
-     "upset",
-     "reaction",
-     "MBTI"
+     "MBTI",
+     "bread test"
     ],
     "queries": [
-     "Yejun upset bought bread",
-     "Yejun bread reaction"
+     "Yejun MBTI",
+     "Yejun bread test"
     ]
    },
    "tw": {
-    "summary": "藝俊假設「我因為心情不好買了麵包」來測試成員們的反應",
+    "summary": "「心情不好所以買了麵包」的T/F測驗，藝俊、斑比、銀虎都只問買什麼麵包，承認PLAVE沒人會問為什麼心情不好",
     "keywords": [
-     "麵包",
-     "難過",
-     "反應",
-     "MBTI"
+     "MBTI",
+     "麵包測驗"
     ],
     "queries": [
-     "藝俊 難過 買麵包",
-     "藝俊 麵包 反應"
+     "藝俊 MBTI",
+     "藝俊 麵包測驗"
     ]
    }
   },
   {
-   "start": 2375,
-   "ko": "예준·밤비·은호가 닭은 부위와 요리법마다 맛이 다르다며 노벨상까지 추천한다",
+   "start": 2317,
+   "ko": "다이어트 중인 은호가 먹는 닭가슴살은 닭이 아니라 닭 연기자라고 했던 예준이 부위마다 맛이 다른 닭은 노벨상을 받아야 한다고 한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ウノが鶏は部位や調理法ごとに味が違うとノーベル賞を勧める",
+    "summary": "ダイエット中のウノが食べる鶏むね肉は鶏ではなく「鶏の役者」だと言っていたイェジュンが、部位ごとに味が違う鶏はノーベル賞ものだと言う",
     "keywords": [
-     "鶏",
-     "ノーベル賞",
-     "部位"
+     "鶏の役者",
+     "ノーベル賞"
     ],
     "queries": [
-     "イェジュン 鶏 ノーベル賞",
-     "ウノ 鶏 部位"
+     "イェジュン 鶏の役者",
+     "イェジュン ノーベル賞"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho say chicken tastes different by cut and cooking method and deserves a Nobel Prize",
+    "summary": "The chicken breast Eunho eats on his diet isn’t chicken, it’s an actor playing chicken, Yejun once told him. And chicken, with a different taste in every cut, deserves a Nobel Prize",
     "keywords": [
-     "chicken",
-     "Nobel Prize",
-     "cuts"
+     "chicken actor",
+     "Nobel Prize"
     ],
     "queries": [
-     "Yejun chicken Nobel Prize",
-     "Eunho chicken cuts"
+     "Yejun chicken actor",
+     "Yejun Nobel Prize"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎說雞肉每個部位和料理方式味道都不同，應該頒諾貝爾獎給雞",
+    "summary": "藝俊曾說減肥中的銀虎吃的雞胸肉不是雞，是「雞演員」，又說每個部位味道都不同的雞該得諾貝爾獎",
     "keywords": [
-     "雞肉",
-     "諾貝爾獎",
-     "部位"
+     "雞演員",
+     "諾貝爾獎"
     ],
     "queries": [
-     "藝俊 雞肉 諾貝爾獎",
-     "銀虎 雞肉 部位"
+     "藝俊 雞演員",
+     "藝俊 諾貝爾獎"
+    ]
+   }
+  },
+  {
+   "start": 2393,
+   "ko": "영하의 날씨에 풋살을 하고 온 은호가 두세 골 넣은 것 같다고 하자 밤비가 두 골을 두세 골이라고 한다며 자기는 다섯 골 넘게 넣었다고 한다",
+   "ja": {
+    "summary": "氷点下の中フットサルをしてきたウノが2、3点入れたと言うと、バンビが2点を2、3点と言っているのだと突っ込み、自分は5点以上決めたと言う",
+    "keywords": [
+     "フットサル",
+     "得点"
+    ],
+    "queries": [
+     "ウノ フットサル",
+     "ウノ 得点"
+    ]
+   },
+   "en": {
+    "summary": "After futsal in freezing weather, Eunho says he scored “two or three.” So two, then, says Bamby, who claims five-plus himself",
+    "keywords": [
+     "futsal",
+     "goals"
+    ],
+    "queries": [
+     "Eunho futsal",
+     "Eunho goals"
+    ]
+   },
+   "tw": {
+    "summary": "在零下天氣踢完五人制足球，銀虎說進了兩三球，斑比吐槽兩球也能說成兩三球，還說自己進了五球以上",
+    "keywords": [
+     "五人制足球",
+     "進球"
+    ],
+    "queries": [
+     "銀虎 五人制足球",
+     "銀虎 進球"
     ]
    }
   },
   {
    "start": 2529,
-   "ko": "예준·밤비·은호가 풋살에서 공격수와 골키퍼를 번갈아 맡은 뒤 포지션을 짚는다",
+   "ko": "축구를 해 본 적도 없는 예준이 자기는 공격형 미드필더나 최전방 스트라이커가 딱 어울릴 것 같다고 한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ウノがフットサルでFWとGKを交代した後ポジションを話す",
+    "summary": "サッカーをしたこともないイェジュンが、自分には攻撃的ミッドフィルダーか最前線のストライカーがぴったりだと思うと言う",
     "keywords": [
      "サッカー",
-     "フットサル",
-     "攻撃的MF"
+     "ポジション"
     ],
     "queries": [
-     "イェジュン フットサル 攻撃的MF",
-     "バンビ サッカー ポジション"
+     "イェジュン サッカー",
+     "イェジュン ポジション"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho discuss positions after rotating as forwards and goalkeepers in futsal",
+    "summary": "Yejun has never played soccer, but he’s sure he’d be an attacking midfielder, or maybe a striker",
     "keywords": [
      "soccer",
-     "futsal",
-     "attacking midfielder"
+     "position"
     ],
     "queries": [
-     "Yejun futsal midfielder",
-     "Bamby soccer position"
+     "Yejun soccer",
+     "Yejun position"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎在五人制足球輪流當完前鋒和守門員後討論各自位置",
+    "summary": "從沒踢過足球的藝俊說，自己一定很適合攻擊中場或最前線前鋒",
     "keywords": [
      "足球",
-     "五人制足球",
-     "進攻中場"
+     "位置"
     ],
     "queries": [
-     "藝俊 足球 進攻中場",
-     "斑比 足球 位置"
+     "藝俊 足球",
+     "藝俊 位置"
     ]
    }
   },
   {
    "start": 2679,
-   "ko": "예준·밤비·은호가 손하트를 짚고 챌린지에서 대사까지 소리 낸 부분을 되돌려 본다",
+   "ko": "자기 챌린지 영상을 다시 보던 은호가 춤을 틀리면 안 된다는 생각뿐이라 깨우는 소리에 놀랄 겨를도 없었고 놀란 표정은 연기였다고 고백한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ウノが手ハートを指してチャレンジでセリフまで声に出した部分を見返す",
+    "summary": "自分のチャレンジ映像を見返すウノが、振りを間違えてはいけないという思いで頭がいっぱいで、起こされて驚く余裕もなく、驚いた顔は演技だったと告白する",
     "keywords": [
      "チャレンジ",
-     "手ハート",
-     "セリフ"
+     "演技"
     ],
     "queries": [
-     "ウノ チャレンジ セリフ",
-     "イェジュン チャレンジ 手ハート"
+     "ウノ チャレンジ",
+     "ウノ 演技"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho point out the finger heart and replay the part where Eunho spoke lines aloud in the challenge",
+    "summary": "Rewatching his challenge clip, Eunho confesses he was too focused on not messing up to be startled by the wake-up. That surprised face? Pure acting",
     "keywords": [
      "challenge",
-     "finger heart",
-     "lines"
+     "acting"
     ],
     "queries": [
-     "Eunho challenge lines",
-     "Yejun challenge finger heart"
+     "Eunho challenge",
+     "Eunho acting"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎指出手指愛心，重看挑戰影片中銀虎連台詞都唸出來的片段",
+    "summary": "銀虎回看自己的挑戰影片，坦白當時滿腦子只想著不能跳錯，根本沒空被嚇到，驚訝表情都是演的",
     "keywords": [
      "挑戰",
-     "手指愛心",
-     "台詞"
+     "演技"
     ],
     "queries": [
-     "銀虎 挑戰 台詞",
-     "藝俊 挑戰 手指愛心"
+     "銀虎 挑戰",
+     "銀虎 演技"
     ]
    }
   },
   {
    "start": 2886,
-   "ko": "예준·밤비·은호가 챌린지 영상을 보다가 만두 같다는 감상을 남긴다",
+   "ko": "예준의 챌린지 영상에서 고개까지 흔들며 음악에 빠진 표정을 본 밤비와 은호가 못 이긴다고 감탄하자 예준이 저건 잘한 거라며 깔끔하게 인정한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ウノがチャレンジ映像を見ていて餃子みたいだと感想を残す",
+    "summary": "イェジュンのチャレンジ映像で、首まで振って音楽に浸る表情を見たバンビとウノが敵わないと感心すると、イェジュンがあれはうまくできたと素直に認める",
     "keywords": [
-     "餃子",
-     "顔",
-     "チャレンジ"
+     "チャレンジ",
+     "表情演技"
     ],
     "queries": [
-     "イェジュン 餃子 チャレンジ",
-     "バンビ 餃子 顔"
+     "イェジュン チャレンジ",
+     "イェジュン 表情演技"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho watch the challenge video and comment that someone looks like a dumpling",
+    "summary": "In his challenge clip Yejun sways his head, lost in the music. We can’t beat that, marvel Bamby and Eunho. Yes, that one was good, Yejun admits flatly",
     "keywords": [
-     "dumpling",
-     "face",
-     "challenge"
+     "challenge",
+     "expressions"
     ],
     "queries": [
-     "Yejun dumpling challenge",
-     "Bamby dumpling face"
+     "Yejun challenge",
+     "Yejun expressions"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎看挑戰影片時，留下「長得像餃子」的感想",
+    "summary": "藝俊的挑戰影片中連頭都跟著搖、沉浸在音樂裡，斑比和銀虎直說贏不了，藝俊也乾脆承認「那個做得很好」",
     "keywords": [
-     "餃子",
-     "臉",
-     "挑戰"
+     "挑戰",
+     "表情演技"
     ],
     "queries": [
-     "藝俊 餃子 挑戰",
-     "斑比 餃子 臉"
+     "藝俊 挑戰",
+     "藝俊 表情演技"
     ]
    }
   },
@@ -845,42 +938,113 @@
    }
   },
   {
-   "start": 3410,
-   "ko": "예준·밤비·은호가 알림이 뜨자마자 봤다며 위버스에 처음 공개된 정보를 돌아본다",
+   "start": 3253,
+   "ko": "4배속 챌린지를 혼자 하다 막힌 예준이 이래서 멤버가 있어야 한다며 아직 솔로는 안 되겠다고 하자 다 같이 도전하지만 결국 모두 헤맨다",
    "ja": {
-    "summary": "イェジュン、バンビ、ウノが通知が来てすぐ見たと話し、Weverseに初公開された情報を振り返る",
+    "summary": "4倍速チャレンジを1人でやって詰まったイェジュンが、だからメンバーが必要だ、ソロはまだ無理だと言い、全員で挑むが結局みんなあたふたする",
     "keywords": [
-     "Weverse",
-     "通知",
-     "公開"
+     "4倍速チャレンジ",
+     "ソロは無理"
     ],
     "queries": [
-     "イェジュン Weverse 公開",
-     "バンビ Weverse 通知"
+     "イェジュン 4倍速チャレンジ",
+     "イェジュン ソロは無理"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho mention seeing it right when the notification popped up and recap info first revealed on Weverse",
+    "summary": "Yejun tries the 4x-speed challenge alone and stalls. This is why I have members! Not ready to go solo! They all join in and get just as lost",
     "keywords": [
-     "Weverse",
-     "notification",
-     "reveal"
+     "4x-speed challenge",
+     "not solo-ready"
     ],
     "queries": [
-     "Yejun Weverse reveal",
-     "Bamby Weverse notification"
+     "Yejun 4x-speed challenge",
+     "Yejun not solo-ready"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎說通知一跳出來就馬上看，並回顧Weverse上首度公開的資訊",
+    "summary": "藝俊獨自挑戰4倍速卻卡住，說這就是需要成員的原因、還不能單飛，結果大家一起挑戰也全都手忙腳亂",
     "keywords": [
-     "Weverse",
-     "通知",
-     "公開"
+     "4倍速挑戰",
+     "還不能單飛"
     ],
     "queries": [
-     "藝俊 Weverse 公開",
-     "斑比 Weverse 通知"
+     "藝俊 4倍速挑戰",
+     "藝俊 還不能單飛"
+    ]
+   }
+  },
+  {
+   "start": 3373,
+   "ko": "버추얼 아이돌 최초로 위버스에 입점한 날을 맞아 예준·밤비·은호가 역사적인 날이라며 기뻐하고 처음 공개된 MBTI를 이야기한다",
+   "ja": {
+    "summary": "バーチャルアイドル初のWeverse開設の日を迎え、イェジュン・バンビ・ウノが歴史的な日だと喜び、初公開されたMBTIについて話す",
+    "keywords": [
+     "Weverse",
+     "公式開設"
+    ],
+    "queries": [
+     "イェジュン Weverse",
+     "イェジュン 公式開設"
+    ]
+   },
+   "en": {
+    "summary": "It’s the day PLAVE became the first virtual idols on Weverse. A historic day! cheer Yejun, Bamby, and Eunho, chatting about their newly posted MBTIs",
+    "keywords": [
+     "Weverse",
+     "official launch"
+    ],
+    "queries": [
+     "Yejun Weverse",
+     "Yejun official launch"
+    ]
+   },
+   "tw": {
+    "summary": "PLAVE成為首組進駐Weverse的虛擬偶像，藝俊、斑比、銀虎開心說是歷史性的一天，並聊起首次公開的MBTI",
+    "keywords": [
+     "Weverse",
+     "進駐"
+    ],
+    "queries": [
+     "藝俊 Weverse",
+     "藝俊 進駐"
+    ]
+   }
+  },
+  {
+   "start": 3456,
+   "ko": "플리들의 챌린지 영상을 다 찾아본 예준·밤비·은호가 즐거워하고 은호는 자기 춤선을 따라 하는 플리를 보고 뿌듯해하는데 예준은 그게 더 어려운 거라고 한다",
+   "ja": {
+    "summary": "PLLIのチャレンジ動画を全部見たイェジュン・バンビ・ウノが喜び、ウノは自分のダンスをまねるPLLIを見て誇らしく思うが、イェジュンはその方が難しいと言う",
+    "keywords": [
+     "チャレンジ",
+     "PLLIの動画"
+    ],
+    "queries": [
+     "ウノ チャレンジ",
+     "ウノ PLLIの動画"
+    ]
+   },
+   "en": {
+    "summary": "Yejun, Bamby, and Eunho have watched every PLLI challenge clip. Eunho’s proud that some copy his way of dancing. That’s actually the harder one, says Yejun",
+    "keywords": [
+     "challenge",
+     "PLLI clips"
+    ],
+    "queries": [
+     "Eunho challenge",
+     "Eunho PLLI clips"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊、斑比、銀虎看遍PLLI的挑戰影片，銀虎看到有人模仿他的舞姿很自豪，藝俊說那個反而更難",
+    "keywords": [
+     "挑戰",
+     "PLLI影片"
+    ],
+    "queries": [
+     "銀虎 挑戰",
+     "銀虎 PLLI影片"
     ]
    }
   },
@@ -965,6 +1129,43 @@
    }
   },
   {
+   "start": 3855,
+   "ko": "황새 걷기 게임에서 첫 번째로 도전한 예준이 2m, 3m, 4m에서 연달아 쓰러져 스스로 하찮다고 인정한다",
+   "ja": {
+    "summary": "『コウノトリ』の長距離歩行ゲームに最初に挑んだイェジュンが、2m、3m、4mで次々と倒れ、自分でもしょぼいと認める",
+    "keywords": [
+     "コウノトリのゲーム",
+     "4m"
+    ],
+    "queries": [
+     "イェジュン コウノトリのゲーム",
+     "イェジュン 4m"
+    ]
+   },
+   "en": {
+    "summary": "First up in the stork walking game, Yejun topples at 2, 3, then 4 meters and admits he’s hopeless",
+    "keywords": [
+     "stork game",
+     "4 meters"
+    ],
+    "queries": [
+     "Yejun stork game",
+     "Yejun 4 meters"
+    ]
+   },
+   "tw": {
+    "summary": "鸛鳥走路遊戲第一個挑戰的藝俊接連在2、3、4公尺倒下，自己都承認太遜了",
+    "keywords": [
+     "鸛鳥遊戲",
+     "4公尺"
+    ],
+    "queries": [
+     "藝俊 鸛鳥遊戲",
+     "藝俊 4公尺"
+    ]
+   }
+  },
+  {
    "start": 3980,
    "ko": "예준·밤비·은호가 110m와 한참 먼 10m 선부터 도전한다",
    "ja": {
@@ -1005,6 +1206,43 @@
    }
   },
   {
+   "start": 4110,
+   "ko": "황새 게임에서 잘한다고 칭찬받으면 불안해져 망친다는 밤비를 위해 예준과 은호가 최악이라고 놀려 주자 오히려 순조롭게 나아간다",
+   "ja": {
+    "summary": "コウノトリのゲームで褒められると不安になって失敗するというバンビのために、イェジュンとウノが最悪だとけなすと、かえって順調に進む",
+    "keywords": [
+     "コウノトリのゲーム",
+     "褒めると失敗"
+    ],
+    "queries": [
+     "バンビ コウノトリのゲーム",
+     "バンビ 褒めると失敗"
+    ]
+   },
+   "en": {
+    "summary": "Praise makes Bamby nervous, and he falls in the stork game. So Yejun and Eunho tell him he’s terrible, and sure enough, he walks on smoothly",
+    "keywords": [
+     "stork game",
+     "no praise"
+    ],
+    "queries": [
+     "Bamby stork game",
+     "Bamby no praise"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說玩鸛鳥遊戲被稱讚就會緊張失誤，於是藝俊和銀虎改口說「太爛了」，他反而走得很順",
+    "keywords": [
+     "鸛鳥遊戲",
+     "不能稱讚"
+    ],
+    "queries": [
+     "斑比 鸛鳥遊戲",
+     "斑比 不能稱讚"
+    ]
+   }
+  },
+  {
    "start": 4230,
    "ko": "예준·밤비·은호가 15m를 걸었는지 따지며 세 사람의 순위를 가른다",
    "ja": {
@@ -1041,6 +1279,43 @@
     "queries": [
      "藝俊 鸛鳥 排名",
      "斑比 鸛鳥 15公尺"
+    ]
+   }
+  },
+  {
+   "start": 4274,
+   "ko": "황새 게임 기록이 안 나오자 예준·밤비·은호가 착한 사람에게만 보이는 블루투스 키보드라서 반응이 느린 거라고 둘러댄다",
+   "ja": {
+    "summary": "コウノトリのゲームで記録が伸びず、イェジュン・バンビ・ウノが、いい人にだけ見えるBluetoothキーボードだから反応が遅いのだと言い訳する",
+    "keywords": [
+     "コウノトリのゲーム",
+     "言い訳"
+    ],
+    "queries": [
+     "ウノ コウノトリのゲーム",
+     "ウノ 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Poor scores in the stork game? It’s a Bluetooth keyboard only good people can see, and it lags, claim Yejun, Bamby, and Eunho",
+    "keywords": [
+     "stork game",
+     "excuses"
+    ],
+    "queries": [
+     "Eunho stork game",
+     "Eunho excuses"
+    ]
+   },
+   "tw": {
+    "summary": "鸛鳥遊戲成績不佳，藝俊、斑比、銀虎推說用的是「善良的人才看得見」的藍牙鍵盤，所以反應慢",
+    "keywords": [
+     "鸛鳥遊戲",
+     "藉口"
+    ],
+    "queries": [
+     "銀虎 鸛鳥遊戲",
+     "銀虎 藉口"
     ]
    }
   },
@@ -1301,44 +1576,38 @@
   },
   {
    "start": 5467,
-   "ko": "예준·밤비·은호가 마지막 빌리지 10 승자를 1등으로 치자는 승부를 건다",
+   "ko": "크레이지 아케이드에서 동점이 되자 마지막 한 판 승자를 1등으로 하자고 한 예준이 말 그대로 이겨 챔피언 자리를 지킨다",
    "ja": {
-    "summary": "イェジュン、バンビ、ウノが最後のビレッジ10の勝者を1位にする真剣勝負を挑む",
+    "summary": "『クレイジーアーケード』で同点になり、最後の1戦の勝者を1位にしようと言ったイェジュンが、そのとおり勝って王者の座を守る",
     "keywords": [
-     "一発勝負",
-     "ビレッジ10",
-     "逆転",
-     "クレイジーアーケード"
+     "『クレイジーアーケード』",
+     "王者"
     ],
     "queries": [
-     "クレイジーアーケード ビレッジ10",
-     "イェジュン 一発勝負 逆転"
+     "イェジュン 『クレイジーアーケード』",
+     "イェジュン 王者"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho bet that the winner of the final Village 10 match takes first place",
+    "summary": "Tied in Crazy Arcade, Yejun proposes that the last round decides it all, then wins it and keeps his champion title",
     "keywords": [
-     "sudden death",
-     "Village 10",
-     "comeback",
-     "Crazy Arcade"
+     "Crazy Arcade",
+     "champion"
     ],
     "queries": [
-     "Crazy Arcade Village 10",
-     "Yejun comeback bet"
+     "Yejun Crazy Arcade",
+     "Yejun champion"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎賭上最後一場Village 10的贏家直接算第一名",
+    "summary": "《爆爆王》打成平手，藝俊提議最後一局贏的人就是第一，結果真的獲勝，守住冠軍寶座",
     "keywords": [
-     "單場決勝",
-     "Village 10",
-     "逆轉",
-     "爆爆王"
+     "爆爆王",
+     "冠軍"
     ],
     "queries": [
-     "爆爆王 Village 10",
-     "藝俊 逆轉 賭注"
+     "藝俊 爆爆王",
+     "藝俊 冠軍"
     ]
    }
   },
@@ -1470,41 +1739,38 @@
   },
   {
    "start": 6326,
-   "ko": "예준·밤비·은호가 몸집이 작아서 이렇게 밀리느냐며 상대에게 이리 오라고 외친다",
+   "ko": "미니게임에서 계속 밀려나던 밤비가 몸집이 작아서 이렇게 밀리는 거냐며 상대에게 이리 오라고 외친다",
    "ja": {
-    "summary": "バンビが体が小さいからこんなに押されるのかと言い、相手に「こっち来い」と叫ぶ",
+    "summary": "ミニゲームで押され続けるバンビが、体が小さいからこんなに押されるのかと言い、相手にこっちへ来いと叫ぶ",
     "keywords": [
-     "押し合い",
-     "小柄",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "押される"
     ],
     "queries": [
-     "バンビ 押し合い 小柄",
-     "イェジュン マリオパーティ 押し合い"
+     "バンビ 『マリオパーティ』",
+     "バンビ 押される"
     ]
    },
    "en": {
-    "summary": "Bamby asks if he gets pushed around because he is small and yells at the opponent to come here",
+    "summary": "Getting shoved around in the minigame, Bamby wonders if it’s because he’s small, then yells at his opponent to come here",
     "keywords": [
-     "pushing",
-     "small size",
-     "Mario Party"
+     "Mario Party",
+     "getting shoved"
     ],
     "queries": [
-     "Bamby small pushing",
-     "Yejun Mario Party push"
+     "Bamby Mario Party",
+     "Bamby getting shoved"
     ]
    },
    "tw": {
-    "summary": "斑比問是不是因為自己體型小才一直被推開，並對著對手大喊「你過來」",
+    "summary": "在小遊戲中一直被推開的斑比說是不是因為自己體型小，還對著對手大喊過來",
     "keywords": [
-     "推擠",
-     "體型",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "被推開"
     ],
     "queries": [
-     "斑比 體型 推擠",
-     "藝俊 瑪利歐派對 推擠"
+     "斑比 瑪利歐派對",
+     "斑比 被推開"
     ]
    }
   },
@@ -1638,88 +1904,76 @@
    }
   },
   {
-   "start": 7155,
-   "ko": "밤비가 게임 안에서도 키가 안 닿는다는 놀림을 받는다",
+   "start": 7143,
+   "ko": "마리오 파티 미니게임에서 밤비의 캐릭터만 높은 곳에 손이 안 닿자 현실 반영 게임이냐는 놀림을 받고 밤비가 게임을 잘못 만들었다고 따진다",
    "ja": {
-    "summary": "バンビがゲームの中でも背が届かないとからかわれる",
+    "summary": "『マリオパーティ』のミニゲームで、バンビのキャラだけ高い所に届かず、現実を反映したゲームかとからかわれ、バンビがゲームの作りが悪いと抗議する",
     "keywords": [
-     "身長",
-     "手",
-     "距離",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "身長いじり"
     ],
     "queries": [
-     "バンビ 身長 届かない",
-     "ウノ バンビ 身長"
+     "バンビ 『マリオパーティ』",
+     "バンビ 身長いじり"
     ]
    },
    "en": {
-    "summary": "Bamby gets teased that he cannot reach even inside the game",
+    "summary": "In a Mario Party minigame, only Bamby’s character can’t reach. Is this game based on reality? they tease. It’s badly made, he protests",
     "keywords": [
-     "height",
-     "hand",
-     "distance",
-     "Mario Party"
+     "Mario Party",
+     "height joke"
     ],
     "queries": [
-     "Bamby height reach",
-     "Eunho Bamby height"
+     "Bamby Mario Party",
+     "Bamby height joke"
     ]
    },
    "tw": {
-    "summary": "斑比在遊戲裡也被吐槽身高不夠、手構不到",
+    "summary": "《瑪利歐派對》小遊戲中只有斑比的角色搆不到高處，被笑是不是反映現實的遊戲，斑比抗議遊戲做壞了",
     "keywords": [
-     "身高",
-     "手",
-     "距離",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "身高梗"
     ],
     "queries": [
-     "斑比 身高 構不到",
-     "銀虎 斑比 身高"
+     "斑比 瑪利歐派對",
+     "斑比 身高梗"
     ]
    }
   },
   {
-   "start": 7337,
-   "ko": "예준·밤비·은호가 승부 도중 갑자기 형의 요즘 노래가 완벽하다고 칭찬한다",
+   "start": 7327,
+   "ko": "마리오 파티에서 코인을 뺏길 위기에 놓인 은호가 갑자기 밤비에게 요즘 노래가 완벽하다고 아부하자 밤비가 대상을 와루이지로 바꿔 준다",
    "ja": {
-    "summary": "勝負の途中で突然、ウノがイェジュン兄さんの最近の歌は完璧だと褒める",
+    "summary": "『マリオパーティ』でコインを奪われそうになったウノが、急にバンビへ最近歌が完璧だとおべっかを使い、バンビが標的をワルイージに変えてあげる",
     "keywords": [
-     "歌",
-     "褒める",
-     "完璧",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "おべっか"
     ],
     "queries": [
-     "ウノ 歌 完璧",
-     "イェジュン 歌 褒める"
+     "ウノ 『マリオパーティ』",
+     "ウノ おべっか"
     ]
    },
    "en": {
-    "summary": "In the middle of the match, Eunho suddenly praises Yejun’s singing lately as perfect",
+    "summary": "About to lose his coins in Mario Party, Eunho suddenly tells Bamby his singing’s been flawless lately. It works, and Bamby targets Waluigi instead",
     "keywords": [
-     "singing",
-     "praise",
-     "perfect",
-     "Mario Party"
+     "Mario Party",
+     "flattery"
     ],
     "queries": [
-     "Eunho singing perfect",
-     "Yejun singing praise"
+     "Eunho Mario Party",
+     "Eunho flattery"
     ]
    },
    "tw": {
-    "summary": "比賽途中，銀虎突然稱讚藝俊哥最近的歌聲簡直完美",
+    "summary": "《瑪利歐派對》中快被搶金幣的銀虎突然奉承斑比最近唱歌很完美，斑比便改搶瓦路易吉",
     "keywords": [
-     "唱歌",
-     "稱讚",
-     "完美",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "拍馬屁"
     ],
     "queries": [
-     "銀虎 唱歌 完美",
-     "藝俊 唱歌 稱讚"
+     "銀虎 瑪利歐派對",
+     "銀虎 拍馬屁"
     ]
    }
   },
@@ -1811,44 +2065,38 @@
   },
   {
    "start": 7959,
-   "ko": "예준·밤비·은호가 균형을 잡는 사이 따로 효과음 담당까지 둔다",
+   "ko": "연습실에 찾아온 하민이 유하민 리포터라며 예준·밤비·은호의 마리오 파티 옆에서 효과음을 담당한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ウノがバランスを取る間に別の効果音担当まで置く",
+    "summary": "練習室にやってきたハミンが、ユ・ハミン記者だと名乗り、イェジュン・バンビ・ウノの『マリオパーティ』の横で効果音を担当する",
     "keywords": [
-     "効果音",
-     "担当",
-     "バランス",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "効果音係"
     ],
     "queries": [
-     "ウノ 効果音 担当",
-     "イェジュン マリオパーティ 効果音"
+     "ハミン 『マリオパーティ』",
+     "ハミン 効果音係"
     ]
    },
    "en": {
-    "summary": "While balancing in the game, Yejun, Bamby, and Eunho even assign a separate sound effects person",
+    "summary": "Hamin drops by the studio as “reporter Yu Hamin” and does sound effects beside Yejun, Bamby, and Eunho’s Mario Party",
     "keywords": [
-     "sound effects",
-     "role",
-     "balance",
-     "Mario Party"
+     "Mario Party",
+     "sound effects"
     ],
     "queries": [
-     "Eunho sound effects role",
-     "Yejun Mario Party SFX"
+     "Hamin Mario Party",
+     "Hamin sound effects"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎在保持平衡的同時，甚至另外安排了音效擔當",
+    "summary": "跑來現場的河玟自稱柳河玟記者，在藝俊、斑比、銀虎玩《瑪利歐派對》時負責配音效",
     "keywords": [
-     "音效",
-     "擔當",
-     "平衡",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "音效"
     ],
     "queries": [
-     "銀虎 音效 擔當",
-     "藝俊 瑪利歐派對 音效"
+     "河玟 瑪利歐派對",
+     "河玟 音效"
     ]
    }
   },
@@ -1896,45 +2144,39 @@
    }
   },
   {
-   "start": 8427,
-   "ko": "예준·밤비·은호가 코인이 85개나 쌓였으니 별을 제발 자기 앞에 한 번만 놓아 달라고 한다",
+   "start": 8395,
+   "ko": "마리오 파티에서 코인은 85개나 모았는데 별은 하나도 못 산 예준이 제발 내 앞에 한 번만 나와 달라고 애원한다",
    "ja": {
-    "summary": "イェジュンがコインが85枚も溜まったから、スターを一度だけ目の前に置いてほしいと頼む",
+    "summary": "『マリオパーティ』でコインは85枚も集めたのにスターを1つも買えないイェジュンが、お願いだから一度だけ自分の前に出てきてと懇願する",
     "keywords": [
-     "スター",
-     "85コイン",
-     "金持ち",
-     "マリオパーティ"
+     "『マリオパーティ』",
+     "スター0個"
     ],
     "queries": [
-     "イェジュン 85コイン スター",
-     "バンビ コイン 金持ち"
+     "イェジュン 『マリオパーティ』",
+     "イェジュン スター0個"
     ]
    },
    "en": {
-    "summary": "Yejun says he has 85 coins stacked up and begs for the star to appear right in front of him",
+    "summary": "Yejun has 85 coins in Mario Party but not a single star. Please, just once, appear in front of me! he begs",
     "keywords": [
-     "star",
-     "85 coins",
-     "rich",
-     "Mario Party"
+     "Mario Party",
+     "no stars"
     ],
     "queries": [
-     "Yejun 85 coins star",
-     "Bamby rich coins"
+     "Yejun Mario Party",
+     "Yejun no stars"
     ]
    },
    "tw": {
-    "summary": "藝俊說自己已經存了85枚金幣，拜託星星快點出現在自己面前",
+    "summary": "《瑪利歐派對》中藝俊存了85枚金幣卻一顆星星都沒買到，苦苦哀求「拜託出現在我前面一次」",
     "keywords": [
-     "星星",
-     "85金幣",
-     "有錢",
-     "瑪利歐派對"
+     "瑪利歐派對",
+     "零顆星"
     ],
     "queries": [
-     "藝俊 85金幣 星星",
-     "斑比 金幣 有錢"
+     "藝俊 瑪利歐派對",
+     "藝俊 零顆星"
     ]
    }
   },
@@ -2025,6 +2267,43 @@
    }
   },
   {
+   "start": 8835,
+   "ko": "황새 게임 110m 기록을 의심받은 하민이 직접 찾아와 형들 눈앞에서 증명하겠다고 나서지만 첫판부터 금방 쓰러진다",
+   "ja": {
+    "summary": "コウノトリのゲームの110m記録を疑われたハミンが、直接やってきて兄さんたちの目の前で証明すると挑むが、初戦からすぐ倒れる",
+    "keywords": [
+     "コウノトリのゲーム",
+     "110mの証明"
+    ],
+    "queries": [
+     "ハミン コウノトリのゲーム",
+     "ハミン 110mの証明"
+    ]
+   },
+   "en": {
+    "summary": "Doubted over his 110-meter stork game record, Hamin shows up in person to prove it before the hyungs’ eyes, and falls almost right away",
+    "keywords": [
+     "stork game",
+     "110-meter proof"
+    ],
+    "queries": [
+     "Hamin stork game",
+     "Hamin 110-meter proof"
+    ]
+   },
+   "tw": {
+    "summary": "鸛鳥遊戲110公尺紀錄被懷疑的河玟親自跑來，要在哥哥們面前證明，結果第一局就馬上倒下",
+    "keywords": [
+     "鸛鳥遊戲",
+     "證明110公尺"
+    ],
+    "queries": [
+     "河玟 鸛鳥遊戲",
+     "河玟 證明110公尺"
+    ]
+   }
+  },
+  {
    "start": 8976,
    "ko": "하민이 110m 기록을 두고 그림판으로 간 것 아니냐는 농담을 듣는다",
    "ja": {
@@ -2065,42 +2344,39 @@
    }
   },
   {
-   "start": 9190,
-   "ko": "예준·밤비·은호가 황새로 걸은 거리 34m를 플리에게 알린다",
+   "start": 9196,
+   "ko": "캡처 타임 내내 혼자 황새 게임을 하던 하민의 최고 기록이 34m에 그치자 지금까지 한 걸 다 합치면 110m가 될 거라고 위로한다",
    "ja": {
-    "summary": "イェジュン、バンビ、ウノがコウノトリで歩いた距離34mをPLLIに知らせる",
+    "summary": "キャプチャータイムの間ずっと1人でコウノトリのゲームを続けたハミンの最高記録が34mに終わり、今までの分を全部足せば110mになると慰められる",
     "keywords": [
-     "コウノトリ",
-     "34メートル",
-     "最高記録"
+     "コウノトリのゲーム",
+     "34m"
     ],
     "queries": [
-     "イェジュン コウノトリ 34m",
-     "ウノ コウノトリ 最高記録"
+     "ハミン コウノトリのゲーム",
+     "ハミン 34m"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Eunho tell PLLI their stork game walking distance was 34m",
+    "summary": "Hamin plays the stork game all through screenshot time, but his best is 34 meters. Add up every try and it’s 110! they console him",
     "keywords": [
      "stork game",
-     "34m",
-     "best record"
+     "34 meters"
     ],
     "queries": [
-     "Yejun stork 34m",
-     "Eunho stork best record"
+     "Hamin stork game",
+     "Hamin 34 meters"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、銀虎向PLLI公布他們玩鸛鳥遊戲走出的34公尺距離",
+    "summary": "截圖時間還一直獨自玩鸛鳥遊戲的河玟，最高紀錄只有34公尺，大家安慰他說全部加起來就有110公尺了",
     "keywords": [
      "鸛鳥遊戲",
-     "34公尺",
-     "最高紀錄"
+     "34公尺"
     ],
     "queries": [
-     "藝俊 鸛鳥 34公尺",
-     "銀虎 鸛鳥 最高紀錄"
+     "河玟 鸛鳥遊戲",
+     "河玟 34公尺"
     ]
    }
   },

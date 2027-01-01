@@ -4,41 +4,38 @@
  "episodes": [
   {
    "start": 142,
-   "ko": "노아와 밤비가 새를 데려왔다고 소개한다",
+   "ko": "노아가 갈매기 소리를 내는 새를 데려왔다며 방송을 열고 오늘은 누워서 소통하는 눕소방이라고 소개한다",
    "ja": {
-    "summary": "ノアとバンビが鳥を連れてきたと紹介する",
+    "summary": "ノアがカモメの声の鳥を連れてきたと配信を始め、今日は寝転んでおしゃべりする配信だと紹介する",
     "keywords": [
-     "鳥",
-     "登場",
-     "同伴"
+     "寝転び配信",
+     "カモメ"
     ],
     "queries": [
-     "ノア 鳥 同伴",
-     "ノア バンビ 鳥 登場"
+     "ノア 寝転び配信",
+     "ノア カモメ"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby introduce the bird they brought along today",
+    "summary": "Noah opens with a seagull-sounding bird he’s brought along and announces today’s format, chatting with PLLI while lying down",
     "keywords": [
-     "bird",
-     "appearance",
-     "companion"
+     "lying-down stream",
+     "seagull"
     ],
     "queries": [
-     "Noah bird companion",
-     "Bamby bird appearance"
+     "Noah lying-down stream",
+     "Noah seagull"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比介紹說今天帶了鳥來",
+    "summary": "諾亞說帶了一隻海鷗叫聲的鳥來開場，介紹今天是躺著聊天的直播",
     "keywords": [
-     "鳥",
-     "登場",
-     "同行"
+     "躺播",
+     "海鷗"
     ],
     "queries": [
-     "諾亞 鳥 同行",
-     "斑比 鳥 登場"
+     "諾亞 躺播",
+     "諾亞 海鷗"
     ]
    }
   },
@@ -119,6 +116,43 @@
     "queries": [
      "諾亞 人氣急升 第一名",
      "斑比 生涯新高"
+    ]
+   }
+  },
+  {
+   "start": 497,
+   "ko": "메리 플리스마스 안무는 왜요 왜요 왜보다 쉽다며 노아와 밤비가 은호도 금방 외웠으니 유아 수준이라고 놀린다",
+   "ja": {
+    "summary": "「Merry PLLIstmas」の振り付けは「Why?」より簡単だと、ノアとバンビがウノもすぐ覚えたから幼児レベルだとからかう",
+    "keywords": [
+     "「Merry PLLIstmas」",
+     "幼児レベル"
+    ],
+    "queries": [
+     "ノア 「Merry PLLIstmas」",
+     "ノア 幼児レベル"
+    ]
+   },
+   "en": {
+    "summary": "The “Merry PLLIstmas” moves are easier than “Why?,” say Noah and Bamby. Even Eunho learned them fast, so it’s toddler level",
+    "keywords": [
+     "Merry PLLIstmas",
+     "toddler level"
+    ],
+    "queries": [
+     "Noah Merry PLLIstmas",
+     "Noah toddler level"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比說〈Merry PLLIstmas〉的舞比〈Why?〉簡單，連銀虎都馬上記住，是幼兒等級",
+    "keywords": [
+     "〈Merry PLLIstmas〉",
+     "幼兒等級"
+    ],
+    "queries": [
+     "諾亞 〈Merry PLLIstmas〉",
+     "諾亞 幼兒等級"
     ]
    }
   },
@@ -240,6 +274,43 @@
    }
   },
   {
+   "start": 826,
+   "ko": "은호가 전화해 어제 버블에서 플리들이 원해서 같이 운동했다고 자랑하는데 댓글은 물음표로 가득하고 노아가 일방적으로 시켰다는 증언을 전한다",
+   "ja": {
+    "summary": "ウノが電話で、昨日bubbleでPLLIの希望により一緒に筋トレしたと自慢するが、コメントは疑問符だらけで、ノアが一方的にやらせたという証言を伝える",
+    "keywords": [
+     "ウノから電話",
+     "筋トレ"
+    ],
+    "queries": [
+     "ウノ ウノから電話",
+     "ウノ 筋トレ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls in, boasting that PLLI begged to work out with him on bubble yesterday. The comments fill with question marks. They say you forced them, reports Noah",
+    "keywords": [
+     "Eunho calls in",
+     "workout"
+    ],
+    "queries": [
+     "Eunho Eunho calls in",
+     "Eunho workout"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎打來炫耀昨天在bubble應PLLI要求一起運動，留言卻滿是問號，諾亞轉達大家說是他單方面強迫的",
+    "keywords": [
+     "銀虎來電",
+     "運動"
+    ],
+    "queries": [
+     "銀虎 銀虎來電",
+     "銀虎 運動"
+    ]
+   }
+  },
+  {
    "start": 978,
    "ko": "은호가 샤워할 때 거울을 보며 그날 춘 춤을 복습하라는 말을 노아에게 늘 듣는다고 한다",
    "ja": {
@@ -280,6 +351,43 @@
      "銀虎 洗澡 鏡子",
      "諾亞 洗澡 跳舞",
      "銀虎 洗澡 跳舞 鏡子"
+    ]
+   }
+  },
+  {
+   "start": 1093,
+   "ko": "은호와 운동할 때 은호가 보조를 하며 팔을 덜덜 떨어 불안한 나머지 세 번 더 하려던 걸 한 번만 하고 내려놨다고 노아가 털어놓는다",
+   "ja": {
+    "summary": "ウノと筋トレした時、補助するウノの腕がぶるぶる震えて不安になり、あと3回やるつもりが1回で下ろしたとノアが打ち明ける",
+    "keywords": [
+     "筋トレ",
+     "補助"
+    ],
+    "queries": [
+     "ノア 筋トレ",
+     "ノア 補助"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho spotted him at the gym, his arms shook so badly that Noah planned three more reps and stopped at one, he confesses",
+    "keywords": [
+     "gym",
+     "spotting"
+    ],
+    "queries": [
+     "Noah gym",
+     "Noah spotting"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞坦白和銀虎健身時，幫忙輔助的銀虎手臂抖個不停，讓他不安到本來要再做三下，只做一下就放下了",
+    "keywords": [
+     "健身",
+     "輔助"
+    ],
+    "queries": [
+     "諾亞 健身",
+     "諾亞 輔助"
     ]
    }
   },
@@ -368,6 +476,43 @@
    }
   },
   {
+   "start": 1566,
+   "ko": "화장품 호수를 이야기하던 노아와 밤비가 21호인지 32호인지 헷갈려 하다 밤비가 자기 옷 색이 32호라고 한다",
+   "ja": {
+    "summary": "ファンデーションの色番号の話をするノアとバンビが、21号か32号か混乱し、バンビが自分の服の色が32号だと言う",
+    "keywords": [
+     "ファンデーション",
+     "色番号"
+    ],
+    "queries": [
+     "バンビ ファンデーション",
+     "バンビ 色番号"
+    ]
+   },
+   "en": {
+    "summary": "Talking foundation shades, Noah and Bamby can’t tell No. 21 from No. 32. My outfit is No. 32, offers Bamby",
+    "keywords": [
+     "foundation",
+     "shades"
+    ],
+    "queries": [
+     "Bamby foundation",
+     "Bamby shades"
+    ]
+   },
+   "tw": {
+    "summary": "聊粉底色號的諾亞和斑比搞不清21號還是32號，斑比說自己衣服的顏色就是32號",
+    "keywords": [
+     "粉底",
+     "色號"
+    ],
+    "queries": [
+     "斑比 粉底",
+     "斑比 色號"
+    ]
+   }
+  },
+  {
    "start": 1613,
    "ko": "은호가 뱀파이어처럼 피부가 하얗다는 평가를 받는다",
    "ja": {
@@ -448,6 +593,43 @@
    }
   },
   {
+   "start": 1755,
+   "ko": "슈크림 붕어빵만 좋아하는 노아가 슈크림이 떨어지면 아무것도 넣지 말고 달라고 했다며 지금 생각하니 밀가루만 먹은 거였다고 한다",
+   "ja": {
+    "summary": "カスタードのたい焼きが好きなノアが、カスタードが切れたら何も入れずにもらっていたと言い、今思えば小麦粉だけ食べていたと話す",
+    "keywords": [
+     "たい焼き",
+     "カスタード"
+    ],
+    "queries": [
+     "ノア たい焼き",
+     "ノア カスタード"
+    ]
+   },
+   "en": {
+    "summary": "Noah only likes custard fish-shaped pastries. When they ran out, he’d ask for one with nothing inside. Looking back, he was just eating flour",
+    "keywords": [
+     "fish-shaped pastry",
+     "custard"
+    ],
+    "queries": [
+     "Noah fish-shaped pastry",
+     "Noah custard"
+    ]
+   },
+   "tw": {
+    "summary": "只愛奶油鯛魚燒的諾亞說，奶油賣完時就請老闆什麼都別包，現在想想根本只是在吃麵粉",
+    "keywords": [
+     "鯛魚燒",
+     "奶油"
+    ],
+    "queries": [
+     "諾亞 鯛魚燒",
+     "諾亞 奶油"
+    ]
+   }
+  },
+  {
    "start": 1815,
    "ko": "노아와 밤비가 부산에 눈이 잘 내리지 않는지 묻는다",
    "ja": {
@@ -484,6 +666,43 @@
     "queries": [
      "諾亞 釜山 下雪",
      "斑比 釜山 冬天"
+    ]
+   }
+  },
+  {
+   "start": 1829,
+   "ko": "올해 첫눈이 온 줄도 몰랐던 노아가 파리에서 막 귀국해 시차 때문에 못 봤다고 둘러댄다",
+   "ja": {
+    "summary": "今年の初雪が降ったことも知らなかったノアが、パリから帰国したばかりで時差のせいで見られなかったとごまかす",
+    "keywords": [
+     "初雪",
+     "時差"
+    ],
+    "queries": [
+     "ノア 初雪",
+     "ノア 時差"
+    ]
+   },
+   "en": {
+    "summary": "Noah didn’t even know it had snowed this year. He just got back from Paris, he claims, and blames the time difference",
+    "keywords": [
+     "first snow",
+     "jet lag"
+    ],
+    "queries": [
+     "Noah first snow",
+     "Noah jet lag"
+    ]
+   },
+   "tw": {
+    "summary": "不知道今年已經下過初雪的諾亞，謊稱剛從巴黎回國，因為時差才沒看到",
+    "keywords": [
+     "初雪",
+     "時差"
+    ],
+    "queries": [
+     "諾亞 初雪",
+     "諾亞 時差"
     ]
    }
   },
@@ -529,81 +748,112 @@
   },
   {
    "start": 2233,
-   "ko": "밤비가 손을 잡는 동작도 노아가 하자고 한 게 아니냐고 확인한다",
+   "ko": "손잡는 안무도 노아의 아이디어였다며 밤비가 노아는 안무에 필터 없이 생각을 던지는데 실제로 쓴 건 별로 없지만 신선해서 좋다고 한다",
    "ja": {
-    "summary": "バンビが手を繋ぐ振り付けもノアの提案ではなかったかと確認する",
+    "summary": "手をつなぐ振り付けもノアのアイデアだったとして、バンビがノアはフィルターなしで案を投げてくるので、実際に採用したものは少ないが新鮮でいいと話す",
     "keywords": [
-     "手を繋ぐ",
-     "アイデア",
-     "振り付け"
+     "振り付け裏話",
+     "ノアのアイデア"
     ],
     "queries": [
-     "ノア 手を繋ぐ 振り付け",
-     "バンビ 手を繋ぐ アイデア"
+     "バンビ 振り付け裏話",
+     "バンビ ノアのアイデア"
     ]
    },
    "en": {
-    "summary": "Bamby checks whether the hand-holding move was also Noah’s idea",
+    "summary": "The hand-holding move was Noah’s idea too. He throws out unfiltered suggestions, says Bamby. Few get used, but they’re refreshing",
     "keywords": [
-     "holding hands",
-     "idea",
-     "choreography"
+     "choreography story",
+     "Noah’s ideas"
     ],
     "queries": [
-     "Noah holding hands dance",
-     "Bamby hand holding idea"
+     "Bamby choreography story",
+     "Bamby Noah’s ideas"
     ]
    },
    "tw": {
-    "summary": "斑比確認牽手的動作是不是也是諾亞提議的",
+    "summary": "牽手的舞步也是諾亞的點子，斑比說諾亞總是毫無過濾地丟想法，雖然真正採用的不多，但很新鮮",
     "keywords": [
-     "牽手",
-     "點子",
-     "編舞"
+     "編舞花絮",
+     "諾亞的點子"
     ],
     "queries": [
-     "諾亞 牽手 編舞",
-     "斑比 牽手 點子"
+     "斑比 編舞花絮",
+     "斑比 諾亞的點子"
     ]
    }
   },
   {
-   "start": 2445,
-   "ko": "노아와 밤비가 3절까지 하고 나니 어깨가 펌핑됐다고 한다",
+   "start": 2327,
+   "ko": "스키와 스케이트 중 스키를 고른 노아가 스케이트는 바닥이 얼면 언제든 타는 거라며 남들은 조심하는 빙판길을 자기는 늘 미끄러지며 다닌다고 한다",
    "ja": {
-    "summary": "ノアとバンビが3番まで終えると肩がパンプアップしたと言う",
+    "summary": "スキーとスケートならスキーを選んだノアが、スケートは地面が凍ればいつでもできると言い、みんなが気をつける凍った道をいつも滑って歩いていると話す",
     "keywords": [
-     "肩",
-     "パンプアップ",
-     "3番"
+     "スキー",
+     "スケート"
     ],
     "queries": [
-     "ノア 肩 パンプアップ",
-     "バンビ 肩 3番"
+     "ノア スキー",
+     "ノア スケート"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby joke that finishing up to the third verse gets your shoulders pumped up",
+    "summary": "Skiing or skating? Skiing, says Noah. Skating you can do anytime the ground freezes. Where others tread carefully, he just glides along",
     "keywords": [
-     "shoulders",
-     "pumped",
-     "verse 3"
+     "skiing",
+     "skating"
     ],
     "queries": [
-     "Noah shoulders pumped",
-     "Bamby verse 3"
+     "Noah skiing",
+     "Noah skating"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比開玩笑說撐到第三段結束，肩膀都充血變壯了",
+    "summary": "滑雪和溜冰二選一選了滑雪的諾亞說，地面結冰隨時都能溜冰，別人小心走的冰面他都是滑著走",
     "keywords": [
-     "肩膀",
-     "充血",
-     "第三段"
+     "滑雪",
+     "溜冰"
     ],
     "queries": [
-     "諾亞 肩膀 充血",
-     "斑比 肩膀 第三段"
+     "諾亞 滑雪",
+     "諾亞 溜冰"
+    ]
+   }
+  },
+  {
+   "start": 2395,
+   "ko": "콘서트에서 덤벨 응원봉으로 사레레를 하자는 노아가 3절이 끝날 때쯤 플리들의 어깨가 펌핑돼 포즈를 잡으며 나가면 좋겠다고 하지만 결국 다칠 수 있다며 포기한다",
+   "ja": {
+    "summary": "コンサートでダンベル型ペンライトを使ってサイドレイズをしようというノアが、終盤にはPLLIの肩がパンプアップしてポーズを取りながら帰ってほしいと言うが、けがをするといけないと諦める",
+    "keywords": [
+     "サイドレイズ",
+     "ペンライト"
+    ],
+    "queries": [
+     "ノア サイドレイズ",
+     "ノア ペンライト"
+    ]
+   },
+   "en": {
+    "summary": "Noah wants PLLI doing lateral raises with the dumbbell light sticks at the concert and leaving with pumped shoulders, flexing. In the end he gives up, since someone might get hurt",
+    "keywords": [
+     "lateral raise",
+     "light stick"
+    ],
+    "queries": [
+     "Noah lateral raise",
+     "Noah light stick"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞提議演唱會用啞鈴應援棒做側平舉，希望PLLI到最後肩膀充血、擺著姿勢離場，最後怕有人受傷而放棄",
+    "keywords": [
+     "側平舉",
+     "應援棒"
+    ],
+    "queries": [
+     "諾亞 側平舉",
+     "諾亞 應援棒"
     ]
    }
   },
@@ -684,6 +934,43 @@
     "queries": [
      "諾亞 留言 你說的對",
      "諾亞 留言 玩笑"
+    ]
+   }
+  },
+  {
+   "start": 2861,
+   "ko": "누워서 TV로 방송을 보다 전화한 예준의 말투가 점점 구수해지자 밤비가 뻥튀기 같은 느낌이라고 한다",
+   "ja": {
+    "summary": "寝転んでテレビで配信を見ながら電話してきたイェジュンの口調がどんどん素朴になり、バンビがポン菓子みたいだと言う",
+    "keywords": [
+     "イェジュンから電話",
+     "素朴な口調"
+    ],
+    "queries": [
+     "イェジュン イェジュンから電話",
+     "イェジュン 素朴な口調"
+    ]
+   },
+   "en": {
+    "summary": "Yejun calls while watching the stream on TV, lying down, and sounds more and more like a cozy old man. You sound like puffed rice, says Bamby",
+    "keywords": [
+     "Yejun calls in",
+     "cozy tone"
+    ],
+    "queries": [
+     "Yejun Yejun calls in",
+     "Yejun cozy tone"
+    ]
+   },
+   "tw": {
+    "summary": "躺著用電視看直播的藝俊打電話來，語氣越來越像鄉下長輩，斑比說好像爆米香的感覺",
+    "keywords": [
+     "藝俊來電",
+     "語氣樸實"
+    ],
+    "queries": [
+     "藝俊 藝俊來電",
+     "藝俊 語氣樸實"
     ]
    }
   },
@@ -1088,6 +1375,43 @@
    }
   },
   {
+   "start": 4463,
+   "ko": "포토이즘 포즈를 한 명씩 찍을 때 옆에 앉은 예준이 할 수 있잖아를 50번쯤 외쳤고 멤버들의 응원 덕분에 부끄럽지 않게 찍었다고 노아와 밤비가 털어놓는다",
+   "ja": {
+    "summary": "フォトイズムのポーズを1人ずつ撮る時、横に座ったイェジュンが「できるじゃん」を50回ほど叫び、みんなの応援のおかげで恥ずかしがらずに撮れたとノアとバンビが話す",
+    "keywords": [
+     "フォトイズム",
+     "撮影裏話"
+    ],
+    "queries": [
+     "ノア フォトイズム",
+     "ノア 撮影裏話"
+    ]
+   },
+   "en": {
+    "summary": "While each member posed for Photoism, Yejun sat right there yelling “You can do it!” about 50 times. The cheering took away the embarrassment, share Noah and Bamby",
+    "keywords": [
+     "Photoism",
+     "behind the scenes"
+    ],
+    "queries": [
+     "Noah Photoism",
+     "Noah behind the scenes"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比說拍Photoism姿勢時是一個個輪流拍，坐在旁邊的藝俊喊了約50次「你可以的嘛」，有大家加油就不害羞了",
+    "keywords": [
+     "Photoism",
+     "拍攝花絮"
+    ],
+    "queries": [
+     "諾亞 Photoism",
+     "諾亞 拍攝花絮"
+    ]
+   }
+  },
+  {
    "start": 4545,
    "ko": "하민이 볼 뽀뽀 차례가 다섯 번째라 살짝 삐진 것 같다는 말이 나온다",
    "ja": {
@@ -1128,42 +1452,113 @@
    }
   },
   {
-   "start": 4718,
-   "ko": "노아와 밤비가 미리 계획의 큰 틀은 짜 둔다고 한다",
+   "start": 4588,
+   "ko": "크리스마스보다 이브가 더 설렌다는 노아가 막상 25일이 되면 나는 왜 집에 이렇게 앉아 있나 하는 생각이 든다고 한다",
    "ja": {
-    "summary": "ノアとバンビが事前に計画の大枠は立てておくと話す",
+    "summary": "クリスマスよりイブの方がわくわくするというノアが、いざ25日になると自分はなぜ家でこうして座っているのかと思うと話す",
     "keywords": [
-     "計画",
-     "大枠",
-     "即興"
+     "クリスマスイブ",
+     "わくわく"
     ],
     "queries": [
-     "ノア 計画 大枠",
-     "バンビ 計画 即興"
+     "ノア クリスマスイブ",
+     "ノア わくわく"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby say they usually outline the big framework of their plans in advance",
+    "summary": "Christmas Eve beats Christmas for Noah. Once the 25th comes, he just wonders why he’s sitting at home like this",
     "keywords": [
-     "plan",
-     "framework",
-     "spontaneous"
+     "Christmas Eve",
+     "excitement"
     ],
     "queries": [
-     "Noah plan framework",
-     "Bamby plan spontaneous"
+     "Noah Christmas Eve",
+     "Noah excitement"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比說平常會先擬好計畫的大方向",
+    "summary": "諾亞說平安夜比聖誕節更讓人期待，真的到了25日只會想「我為什麼坐在家裡」",
     "keywords": [
-     "計畫",
-     "架構",
-     "即興"
+     "平安夜",
+     "期待"
     ],
     "queries": [
-     "諾亞 計畫 架構",
-     "斑比 計畫 即興"
+     "諾亞 平安夜",
+     "諾亞 期待"
+    ]
+   }
+  },
+  {
+   "start": 4697,
+   "ko": "J가 되고 싶은 P, 선택적 J라는 놀림을 받는 노아가 계획은 늘 세우지만 지키지 않을 뿐이라며 자기는 J가 맞다고 한다",
+   "ja": {
+    "summary": "JになりたいP、都合のいい時だけJだとからかわれるノアが、計画はいつも立てるが実行しないだけだから自分はJだと言い張る",
+    "keywords": [
+     "MBTI",
+     "自称J"
+    ],
+    "queries": [
+     "ノア MBTI",
+     "ノア 自称J"
+    ]
+   },
+   "en": {
+    "summary": "People call Noah a “selective J,” a P who wants to be a J. He always makes plans, he just doesn’t follow them, so he’s a J, he insists",
+    "keywords": [
+     "MBTI",
+     "selective J"
+    ],
+    "queries": [
+     "Noah MBTI",
+     "Noah selective J"
+    ]
+   },
+   "tw": {
+    "summary": "被笑是「選擇性J」「想當J的P」的諾亞堅稱自己總會訂計畫、只是沒執行，所以是J沒錯",
+    "keywords": [
+     "MBTI",
+     "選擇性J"
+    ],
+    "queries": [
+     "諾亞 MBTI",
+     "諾亞 選擇性J"
+    ]
+   }
+  },
+  {
+   "start": 4795,
+   "ko": "다섯 살 은호와 은호 다섯 명 중 다섯 살 은호를 고른 노아가 그때부터 춤 기본기를 가르쳐 춤 서열 2위를 노리게 했을 거라고 한다",
+   "ja": {
+    "summary": "5歳のウノとウノ5人なら5歳のウノを選んだノアが、その頃からダンスの基本を教えてダンス序列2位を狙わせたはずだと言う",
+    "keywords": [
+     "究極の選択",
+     "早期教育"
+    ],
+    "queries": [
+     "ノア 究極の選択",
+     "ノア 早期教育"
+    ]
+   },
+   "en": {
+    "summary": "One five-year-old Eunho or five Eunhos? The five-year-old, says Noah. He’d drill him in dance basics early and aim for No. 2 in the dance ranking",
+    "keywords": [
+     "would you rather",
+     "early training"
+    ],
+    "queries": [
+     "Noah would you rather",
+     "Noah early training"
+    ]
+   },
+   "tw": {
+    "summary": "「5歲的銀虎」和「5個銀虎」，諾亞選5歲的，說會從小教他舞蹈基本功，讓他挑戰舞蹈排名第2",
+    "keywords": [
+     "二選一",
+     "早期教育"
+    ],
+    "queries": [
+     "諾亞 二選一",
+     "諾亞 早期教育"
     ]
    }
   },
@@ -1284,6 +1679,43 @@
     "queries": [
      "斑比 體型 變大",
      "斑比 遊戲 成長"
+    ]
+   }
+  },
+  {
+   "start": 5256,
+   "ko": "커비 게임에서 컴퓨터에게 진 노아가 밤비가 서운해할까 봐 일부러 떨어져 줬는데 밤비까지 컴퓨터에게 져서 양보한 의미가 없다고 둘러댄다",
+   "ja": {
+    "summary": "『カービィ』のゲームでコンピューターに負けたノアが、バンビが寂しがると思ってわざと落ちたのに、バンビまでコンピューターに負けて譲った意味がないとごまかす",
+    "keywords": [
+     "『カービィ』",
+     "言い訳"
+    ],
+    "queries": [
+     "ノア 『カービィ』",
+     "ノア 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Beaten by the computer in a Kirby game, Noah claims he kept falling on purpose for Bamby’s sake. But Bamby lost to the computer too, so what was the point?",
+    "keywords": [
+     "Kirby",
+     "excuses"
+    ],
+    "queries": [
+     "Noah Kirby",
+     "Noah excuses"
+    ]
+   },
+   "tw": {
+    "summary": "在《卡比》遊戲輸給電腦的諾亞謊稱是怕斑比失落才故意掉下去，結果斑比也輸給電腦，害他白白禮讓",
+    "keywords": [
+     "卡比",
+     "藉口"
+    ],
+    "queries": [
+     "諾亞 卡比",
+     "諾亞 藉口"
     ]
    }
   },
@@ -1716,46 +2148,39 @@
    }
   },
   {
-   "start": 7006,
-   "ko": "노아와 밤비가 형이 사선으로 치라고 한 조언을 되돌려 준다",
+   "start": 6966,
+   "ko": "요트 다이스는 버튼만 누르면 되는데 지금까지 둘이 열심히 컨트롤러를 흔들었다는 걸 알게 된 노아와 밤비가 왜 아무도 말해 주지 않았냐며 트루먼 쇼라고 배신감을 느낀다",
    "ja": {
-    "summary": "ノアとバンビが兄の「斜めに振れ」というアドバイスを言い返す",
+    "summary": "『ヨットダイス』はボタンを押すだけでよかったのに、今まで2人で必死にコントローラーを振っていたと気づいたノアとバンビが、なぜ誰も教えてくれなかったのか、トゥルーマン・ショーだと裏切られた気分になる",
     "keywords": [
-     "斜め",
-     "サイコロ",
-     "コツ",
-     "ヨットダイス"
+     "『ヨットダイス』",
+     "トゥルーマン・ショー"
     ],
     "queries": [
-     "ノア 斜め コツ",
-     "バンビ 斜め サイコロ"
+     "ノア 『ヨットダイス』",
+     "ノア トゥルーマン・ショー"
     ]
    },
    "en": {
-    "summary": "Noah and Bamby tease back about the advice to flick the dice diagonally",
+    "summary": "It turns out Yacht Dice only needs a button press. Noah and Bamby have been earnestly shaking the controller all this time. Why didn’t anyone tell us? Is this The Truman Show?",
     "keywords": [
-     "diagonal",
-     "dice",
-     "tip",
-     "Yacht Dice"
+     "Yacht Dice",
+     "Truman Show"
     ],
     "queries": [
-     "Noah diagonal tip",
-     "Bamby diagonal dice"
+     "Noah Yacht Dice",
+     "Noah Truman Show"
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比把哥哥說「要斜著甩」的建議反將一軍",
+    "summary": "諾亞和斑比發現《遊艇骰子》其實按鈕就好，之前兩人卻一直拚命搖手把，覺得被背叛，問怎麼沒人提醒，簡直是楚門的世界",
     "keywords": [
-     "斜線",
-     "骰子",
-     "訣竅",
      "遊艇骰子",
-     "Yacht 骰子遊戲"
+     "楚門的世界"
     ],
     "queries": [
-     "諾亞 斜線 訣竅",
-     "斑比 斜線 骰子"
+     "諾亞 遊艇骰子",
+     "諾亞 楚門的世界"
     ]
    }
   },

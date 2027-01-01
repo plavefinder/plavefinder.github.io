@@ -3,88 +3,150 @@
  "date": "2023-11-09",
  "episodes": [
   {
-   "start": 77,
-   "ko": "예준과 하민이 별다른 수식어 없이 예라인으로 소개한다",
+   "start": 49,
+   "ko": "예준과 하민이 오늘은 우아하고 차갑지만 다정한 예라인의 분위기로 방송하겠다며 다리를 꼬고 목소리를 한껏 깔고 시작한다",
    "ja": {
-    "summary": "イェジュンとハミンが余計な修飾語なしでイェラインとして配信を始める",
+    "summary": "イェジュンとハミンが、今日は優雅でクールだけど優しいイェラインの雰囲気で行くと、足を組み声をぐっと低くして始める",
     "keywords": [
      "イェライン",
-     "ヒーリング",
-     "組み合わせ",
-     "挨拶"
+     "クールなコンセプト"
     ],
     "queries": [
-     "イェジュン イェライン 挨拶",
-     "ハミン イェライン ヒーリング"
+     "イェジュン イェライン",
+     "イェジュン クールなコンセプト"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin introduce their broadcast simply as Ye line and aim for a calm healing vibe",
+    "summary": "Elegant, cool, yet tender. Yejun and Hamin open the stream in full Ye line mode, legs crossed and voices lowered",
     "keywords": [
      "Ye line",
-     "healing",
-     "duo",
-     "opening"
+     "calm concept"
     ],
     "queries": [
-     "Yejun Ye line opening",
-     "Hamin healing live"
+     "Yejun Ye line",
+     "Yejun calm concept"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟不用多餘修飾，直接以藝line開場並定調療癒直播",
+    "summary": "藝俊和河玟宣布今天要走優雅冷酷又溫柔的藝line風格，翹起腳、壓低嗓音開場",
     "keywords": [
      "藝line",
-     "療癒",
-     "組合",
-     "開場"
+     "冷靜風格"
     ],
     "queries": [
-     "藝俊 藝line 開場",
-     "河玟 療癒 直播"
+     "藝俊 藝line",
+     "藝俊 冷靜風格"
+    ]
+   }
+  },
+  {
+   "start": 131,
+   "ko": "밤라인에 다녀온 하민이 돌아온 게 아니라 잠깐 산책하고 왔을 뿐이라고 하자 예준도 밤비를 위해 맞춰 준 거라며 태연한 척한다",
+   "ja": {
+    "summary": "バムラインに行っていたハミンが、戻ったのではなく少し散歩してきただけだと言い、イェジュンもバンビに合わせてあげただけだと平気なふりをする",
+    "keywords": [
+     "イェライン",
+     "散歩"
+    ],
+    "queries": [
+     "ハミン イェライン",
+     "ハミン 散歩"
+    ]
+   },
+   "en": {
+    "summary": "Back from his stint on the Bam line, Hamin calls it a little stroll. Yejun, feigning calm, says he was only playing along for Bamby’s sake",
+    "keywords": [
+     "Ye line",
+     "a little stroll"
+    ],
+    "queries": [
+     "Hamin Ye line",
+     "Hamin a little stroll"
+    ]
+   },
+   "tw": {
+    "summary": "從斑line回來的河玟說不算回歸，只是去散了個步，藝俊也裝作若無其事說只是配合斑比而已",
+    "keywords": [
+     "藝line",
+     "散步"
+    ],
+    "queries": [
+     "河玟 藝line",
+     "河玟 散步"
     ]
    }
   },
   {
    "start": 307,
-   "ko": "예준이 하민의 밈을 힌트로 알려준다",
+   "ko": "예준이 5개월 전 왜요 왜요 왜 응원법을 만들던 하민은 거의 어린이였다고 하자 하민이 이제 고등학생이 됐으니 레벨업했다고 한다",
    "ja": {
-    "summary": "イェジュンが、当時生まれたハミンのミームをヒントとして教える",
+    "summary": "イェジュンが、5か月前に「Why?」の応援法を作っていたハミンはほぼ子供だったと言うと、ハミンが今は高校生になったのでレベルアップしたと言う",
     "keywords": [
-     "レジェンド",
-     "ヒント",
-     "制服",
-     "応援法"
+     "「Why?」",
+     "レベルアップ"
     ],
     "queries": [
-     "イェジュン ヒント ハミン",
-     "ハミン レジェンド 制服"
+     "イェジュン 「Why?」",
+     "イェジュン レベルアップ"
     ]
    },
    "en": {
-    "summary": "Yejun drops a hint about a legendary Hamin meme from back when they were making the “Why?” fanchant",
+    "summary": "Five months ago, making the “Why?” fan chant, Hamin was basically a little kid, says Yejun. He’s a high schooler now, so that’s a level up, replies Hamin",
     "keywords": [
-     "legend",
-     "hint",
-     "uniform",
-     "cheer"
+     "Why?",
+     "level up"
     ],
     "queries": [
-     "Yejun hint Hamin meme",
-     "Hamin legend meme"
+     "Yejun Why?",
+     "Yejun level up"
     ]
    },
    "tw": {
-    "summary": "藝俊提示當時誕生的河玟傳奇迷因",
+    "summary": "藝俊說5個月前編〈Why?〉應援法的河玟根本是小朋友，河玟回說現在是高中生，已經升級了",
     "keywords": [
-     "傳奇",
-     "提示",
-     "制服",
-     "應援"
+     "〈Why?〉",
+     "升級"
     ],
     "queries": [
-     "藝俊 提示 河玟",
-     "河玟 傳奇 迷因"
+     "藝俊 〈Why?〉",
+     "藝俊 升級"
+    ]
+   }
+  },
+  {
+   "start": 409,
+   "ko": "차분한 버전의 인사를 부탁받은 하민이 목소리를 깔고 우아하게 안녕하제이를 하다 결국 죄송합니다로 무너지고 콘셉트는 7분 만에 끝난다",
+   "ja": {
+    "summary": "落ち着いたバージョンの挨拶を頼まれたハミンが、低い声で優雅に挑むも「すみません」と崩れ、コンセプトは7分で終わる",
+    "keywords": [
+     "挨拶",
+     "コンセプト崩壊"
+    ],
+    "queries": [
+     "ハミン 挨拶",
+     "ハミン コンセプト崩壊"
+    ]
+   },
+   "en": {
+    "summary": "Asked for a mature version of his hello, Hamin tries it low and elegant, breaks with a “sorry,” and the calm concept dies after seven minutes",
+    "keywords": [
+     "greeting",
+     "breaking character"
+    ],
+    "queries": [
+     "Hamin greeting",
+     "Hamin breaking character"
+    ]
+   },
+   "tw": {
+    "summary": "被要求用沉穩版打招呼的河玟壓低聲音優雅嘗試，最後破功道歉，冷靜風格只撐了7分鐘",
+    "keywords": [
+     "打招呼",
+     "破功"
+    ],
+    "queries": [
+     "河玟 打招呼",
+     "河玟 破功"
     ]
    }
   },
@@ -219,44 +281,75 @@
   },
   {
    "start": 1009,
-   "ko": "예준과 하민이 본보기 선배로 지민과 태민을 나란히 언급한다",
+   "ko": "지민, 태민처럼 이름에 민이 들어간 사람은 춤을 잘 춘다는 하민이 자기도 민이라서 자부심이 있다고 한다",
    "ja": {
-    "summary": "イェジュンとハミンがお手本の先輩としてジミンとテミンを並べて挙げる",
+    "summary": "ジミン、テミンのように名前に「ミン」が入る人はダンスがうまいと言うハミンが、自分もミンなので誇りがあると話す",
     "keywords": [
-     "ジミン",
      "テミン",
-     "先輩",
-     "脊髄手術"
+     "ジミン"
     ],
     "queries": [
-     "イェジュン ジミン テミン",
-     "ハミン 先輩 脊髄手術"
+     "ハミン テミン",
+     "ハミン ジミン"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin name Jimin and Taemin as role-model seniors before chatting about spinal surgery costs",
+    "summary": "Jimin, Taemin… people with “min” in their names dance well, observes Hamin, who takes pride in being a “min” himself",
     "keywords": [
-     "Jimin",
      "Taemin",
-     "seniors",
-     "surgery"
+     "Jimin"
     ],
     "queries": [
-     "Yejun Jimin Taemin",
-     "Hamin seniors surgery"
+     "Hamin Taemin",
+     "Hamin Jimin"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟舉出智旻與泰民當榜樣前輩，隨後聊到脊椎手術費用",
+    "summary": "河玟說像智旻、泰民這樣名字有「Min」的人都很會跳舞，自己也是「Min」所以很自豪",
     "keywords": [
-     "智旻",
      "泰民",
-     "前輩",
-     "手術"
+     "智旻"
     ],
     "queries": [
-     "藝俊 智旻 泰民",
-     "河玟 前輩 手術"
+     "河玟 泰民",
+     "河玟 智旻"
+    ]
+   }
+  },
+  {
+   "start": 1031,
+   "ko": "다리를 꼬면 척추 수술에 2,400만 원이 든다는 이야기를 하던 예준과 하민이 댓글을 볼 때마다 3,700만 원, 4,000만 원으로 오르는 수술비에 놀란다",
+   "ja": {
+    "summary": "足を組むと脊椎手術に2400万ウォンかかるという話をしていたイェジュンとハミンが、コメントを見るたび3700万、4000万と上がる費用に驚く",
+    "keywords": [
+     "足組み",
+     "手術費"
+    ],
+    "queries": [
+     "イェジュン 足組み",
+     "イェジュン 手術費"
+    ]
+   },
+   "en": {
+    "summary": "Crossing your legs could mean spinal surgery at 24 million won. No, 37 million, say the comments. Now 40? Yejun and Hamin watch in horror as the price climbs",
+    "keywords": [
+     "crossed legs",
+     "surgery cost"
+    ],
+    "queries": [
+     "Yejun crossed legs",
+     "Yejun surgery cost"
+    ]
+   },
+   "tw": {
+    "summary": "聊到翹腳會導致脊椎手術要花2400萬韓元，結果留言一路喊到3700萬、4000萬，藝俊和河玟越看越驚",
+    "keywords": [
+     "翹腳",
+     "手術費"
+    ],
+    "queries": [
+     "藝俊 翹腳",
+     "藝俊 手術費"
     ]
    }
   },
@@ -305,90 +398,75 @@
   },
   {
    "start": 1225,
-   "ko": "예준과 하민이 주삿바늘에서 술버릇으로 질문을 바꾼다",
+   "ko": "주사를 잘 맞느냐는 얘기가 술버릇 주사로 넘어가 술을 안 마신 지 두 달 됐다던 하민이 고등학생 설정을 떠올리고 금주 캠페인이었다고 수습한다",
    "ja": {
-    "summary": "イェジュンとハミンが注射の話から酒癖の質問へ言葉をすり替える",
+    "summary": "注射の話から同音の「酒癖」に移り、2か月飲んでいないと言ったハミンが、高校生の設定を思い出して禁酒キャンペーンだったと取り繕う",
     "keywords": [
-     "注射",
-     "酒癖",
-     "言葉遊び",
-     "歯磨き",
-     "jusa 酒癖 注射"
+     "同音ギャグ",
+     "高校生設定"
     ],
     "queries": [
-     "イェジュン 注射 酒癖",
-     "ハミン 言葉遊び 酒癖"
+     "ハミン 同音ギャグ",
+     "ハミン 高校生設定"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin turn a pun on “jusa” from shots into drinking habits",
+    "summary": "Talk of “jusa,” an injection, slides into “jusa,” drunken habits. No drinks in two months, says Hamin, then recalls he’s meant to be in high school. This was a PSA!",
     "keywords": [
-     "injection",
-     "drinking habit",
-     "pun",
-     "brushing",
-     "jusa drinking habit injection"
+     "wordplay",
+     "high school setting"
     ],
     "queries": [
-     "Yejun drinking habit",
-     "Hamin pun joke"
+     "Hamin wordplay",
+     "Hamin high school setting"
     ]
    },
    "tw": {
-    "summary": "兩人把「打針／酒癖」同音梗從打針話題轉向酒癖",
+    "summary": "從「打針」聊到同音的「酒癖」，河玟說已經兩個月沒喝酒，突然想起自己的高中生設定，趕緊說這是禁酒宣導",
     "keywords": [
-     "打針",
-     "酒癖",
-     "雙關",
-     "刷牙",
-     "jusa 打針 酒癖"
+     "諧音梗",
+     "高中生設定"
     ],
     "queries": [
-     "藝俊 酒癖 雙關",
-     "河玟 打針 酒癖"
+     "河玟 諧音梗",
+     "河玟 高中生設定"
     ]
    }
   },
   {
-   "start": 1467,
-   "ko": "예준과 하민이 보드가 일자가 되자 갑자기 빨라져 넘어지지 않으려 했다고 한다",
+   "start": 1403,
+   "ko": "스노보드를 처음 타며 낙엽 기술에 쩔쩔매던 하민이 갑자기 보드가 일자가 돼 쏜살같이 내려가다 넘어지지 않으려 버티는 사이 감을 잡았다고 한다",
    "ja": {
-    "summary": "イェジュンとハミンがスノーボードが一直線になり急に速くなったと語る",
+    "summary": "スノーボード初挑戦で「木の葉」に苦戦していたハミンが、突然板がまっすぐになって猛スピードで滑り、転ぶまいとするうちにコツをつかんだと話す",
     "keywords": [
      "スノーボード",
-     "ゲレンデ",
-     "速度",
-     "そり"
+     "初挑戦"
     ],
     "queries": [
-     "ハミン スノーボード 速度",
-     "イェジュン そり ゲレンデ"
+     "ハミン スノーボード",
+     "ハミン 初挑戦"
     ]
    },
    "en": {
-    "summary": "Hamin recounts speeding up when his snowboard lined straight, while Yejun prefers sledding",
+    "summary": "On his first time snowboarding, Hamin struggled until the board suddenly pointed straight down and he shot off. Trying not to fall, he got the hang of it",
     "keywords": [
-     "snowboard",
-     "slope",
-     "speed",
-     "sledding"
+     "snowboarding",
+     "first try"
     ],
     "queries": [
-     "Hamin snowboard speed",
-     "Yejun sledding slope"
+     "Hamin snowboarding",
+     "Hamin first try"
     ]
    },
    "tw": {
-    "summary": "河玟說滑雪板變直線時突然衝很快，藝俊則覺得玩雪橇更讚",
+    "summary": "第一次滑雪板的河玟本來練落葉飄很吃力，突然板子打直衝下去，為了不跌倒硬撐竟抓到訣竅",
     "keywords": [
      "滑雪板",
-     "雪場",
-     "速度",
-     "雪橇"
+     "初次挑戰"
     ],
     "queries": [
-     "河玟 滑雪板 速度",
-     "藝俊 雪橇 雪場"
+     "河玟 滑雪板",
+     "河玟 初次挑戰"
     ]
    }
   },
@@ -436,6 +514,43 @@
    }
   },
   {
+   "start": 1693,
+   "ko": "닌텐도와 스위치가 피파와 위닝처럼 다른 게임인 줄 알았다는 예준에게 하민이 할 말을 잃는다",
+   "ja": {
+    "summary": "任天堂とスイッチは『FIFA』と『ウイニングイレブン』のように別のゲームだと思っていたイェジュンに、ハミンが言葉を失う",
+    "keywords": [
+     "任天堂",
+     "ゲーム音痴"
+    ],
+    "queries": [
+     "イェジュン 任天堂",
+     "イェジュン ゲーム音痴"
+    ]
+   },
+   "en": {
+    "summary": "Yejun thought Nintendo and Switch were two different games, like FIFA and Winning Eleven. Hamin is at a loss for words",
+    "keywords": [
+     "Nintendo",
+     "clueless"
+    ],
+    "queries": [
+     "Yejun Nintendo",
+     "Yejun clueless"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊一直以為任天堂和Switch像FIFA和實況足球一樣是兩種不同的遊戲，讓河玟無言以對",
+    "keywords": [
+     "任天堂",
+     "遊戲白痴"
+    ],
+    "queries": [
+     "藝俊 任天堂",
+     "藝俊 遊戲白痴"
+    ]
+   }
+  },
+  {
    "start": 1737,
    "ko": "예준과 하민이 회사에 있는 닌텐도 스위치로 동물의 숲을 준비한다",
    "ja": {
@@ -475,6 +590,43 @@
     "queries": [
      "藝俊 Switch 動森",
      "河玟 公司 動森"
+    ]
+   }
+  },
+  {
+   "start": 1803,
+   "ko": "동물의 숲에서 저장을 안 하고 끄면 나와서 혼내는 두더지 아저씨를 하민이 도루묵이라고 부르자 예준이 도루묵은 생선 아니냐고 한다",
+   "ja": {
+    "summary": "『どうぶつの森』でセーブせずに切ると叱りに来るモグラのおじさんを、ハミンが「トルムク」と呼ぶと、イェジュンがそれは魚（ハタハタ）ではと突っ込む",
+    "keywords": [
+     "『どうぶつの森』",
+     "言い間違い"
+    ],
+    "queries": [
+     "ハミン 『どうぶつの森』",
+     "ハミン 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "In Animal Crossing, a mole scolds you for quitting without saving. Hamin calls him “Dorumuk.” Isn’t that a fish? asks Yejun",
+    "keywords": [
+     "Animal Crossing",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Hamin Animal Crossing",
+     "Hamin slip of the tongue"
+    ]
+   },
+   "tw": {
+    "summary": "《動物森友會》裡沒存檔就關機會跑出來罵人的鼴鼠大叔，河玟叫他「Dorumuk」，藝俊吐槽那不是魚嗎",
+    "keywords": [
+     "動物森友會",
+     "口誤"
+    ],
+    "queries": [
+     "河玟 動物森友會",
+     "河玟 口誤"
     ]
    }
   },
@@ -694,6 +846,43 @@
    }
   },
   {
+   "start": 2392,
+   "ko": "돌고래섬에 놀러 간 하민에게 도끼를 꺼내 든 예준이 애완 상어도 도끼를 드니 말을 잘 듣더라고 소개하자 하민도 말을 잘 듣겠다고 한다",
+   "ja": {
+    "summary": "イルカ島に遊びに来たハミンの前で斧を取り出したイェジュンが、ペットのサメも斧を持つと言うことを聞いたと紹介し、ハミンも言うことを聞くと誓う",
+    "keywords": [
+     "『どうぶつの森』",
+     "斧"
+    ],
+    "queries": [
+     "イェジュン 『どうぶつの森』",
+     "イェジュン 斧"
+    ]
+   },
+   "en": {
+    "summary": "Visiting Dolphin Island, Hamin is greeted by Yejun with an axe. My pet shark behaved once I raised it, he explains. I’ll behave too, promises Hamin",
+    "keywords": [
+     "Animal Crossing",
+     "axe"
+    ],
+    "queries": [
+     "Yejun Animal Crossing",
+     "Yejun axe"
+    ]
+   },
+   "tw": {
+    "summary": "河玟到海豚島作客，藝俊拿出斧頭介紹說寵物鯊魚看到斧頭就很聽話，河玟連忙說自己也會乖乖聽話",
+    "keywords": [
+     "動物森友會",
+     "斧頭"
+    ],
+    "queries": [
+     "藝俊 動物森友會",
+     "藝俊 斧頭"
+    ]
+   }
+  },
+  {
    "start": 2524,
    "ko": "예준과 하민이 자기 집이 어디인지 묻는다",
    "ja": {
@@ -781,44 +970,38 @@
   },
   {
    "start": 2762,
-   "ko": "예준과 하민이 낚시 대결 전에 떡밥이 없는 걸 확인한다",
+   "ko": "떡밥이 없다는 예준에게 하민이 떡밥을 선물하는데 사실 예준 집 앞에 깔려 있던 걸 주워 온 것이라 훔친 게 아니라 빌린 거라고 한다",
    "ja": {
-    "summary": "イェジュンとハミンが釣り対決の前に撒き餌がないか確認する",
+    "summary": "まき餌がないというイェジュンにハミンが贈り物をするが、実はイェジュンの家の前に落ちていたものを拾ったもので、盗んだのではなく借りたのだと言う",
     "keywords": [
-     "釣り",
-     "撒き餌",
-     "準備",
-     "あつ森"
+     "『どうぶつの森』",
+     "まき餌"
     ],
     "queries": [
-     "イェジュン 釣り 撒き餌",
-     "ハミン 釣り 準備"
+     "ハミン 『どうぶつの森』",
+     "ハミン まき餌"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin check bait counts before their fishing showdown and banter over small fish",
+    "summary": "Yejun has no fish bait, so Hamin gifts him some. It had been lying outside Yejun’s own house. Not stolen, clarifies Hamin. Borrowed",
     "keywords": [
-     "fishing",
-     "bait",
-     "preparation",
-     "Animal Crossing"
+     "Animal Crossing",
+     "fish bait"
     ],
     "queries": [
-     "Yejun fishing bait",
-     "Hamin prep"
+     "Hamin Animal Crossing",
+     "Hamin fish bait"
     ]
    },
    "tw": {
-    "summary": "兩人釣魚對決前確認魚飼料數量，還誇口不抓小魚",
+    "summary": "藝俊說沒有魚餌，河玟送了他一些，其實是從藝俊家門口撿來的，還辯說不是偷是借",
     "keywords": [
-     "釣魚",
-     "魚飼料",
-     "準備",
-     "動森"
+     "動物森友會",
+     "魚餌"
     ],
     "queries": [
-     "藝俊 釣魚 魚飼料",
-     "河玟 準備 釣魚"
+     "河玟 動物森友會",
+     "河玟 魚餌"
     ]
    }
   },
@@ -909,45 +1092,76 @@
    }
   },
   {
-   "start": 3436,
-   "ko": "예준과 하민이 매운탕거리도 안 되는 크기는 잡지 않는다며 큰소리친다",
+   "start": 3338,
+   "ko": "낚시 대결에서 계속 지는 하민이 렉이 걸렸다고 하자 예준이 플레이브는 렉도 실력이라고 한다",
    "ja": {
-    "summary": "イェジュンとハミンがメウンタンの材料にもならない大きさは釣らないと強がる",
+    "summary": "釣り対決で負け続けるハミンがラグだと言うと、イェジュンがPLAVEはラグも実力のうちだと返す",
     "keywords": [
-     "メウンタン",
-     "小魚",
-     "強がり",
-     "あつ森"
+     "『どうぶつの森』",
+     "ラグも実力"
     ],
     "queries": [
-     "イェジュン メウンタン 強がり",
-     "ハミン 釣り 2分"
+     "イェジュン 『どうぶつの森』",
+     "イェジュン ラグも実力"
     ]
    },
    "en": {
-    "summary": "Yejun boasts he skips anything too small for spicy fish stew as two minutes remain",
+    "summary": "Losing the fishing contest, Hamin blames lag. For PLAVE, lag is a skill too, replies Yejun",
     "keywords": [
-     "fish stew",
-     "small fish",
-     "bravado",
-     "Animal Crossing"
+     "Animal Crossing",
+     "lag is skill"
     ],
     "queries": [
-     "Yejun fish stew",
-     "Hamin two minutes"
+     "Yejun Animal Crossing",
+     "Yejun lag is skill"
     ]
    },
    "tw": {
-    "summary": "藝俊放話連煮辣魚湯都嫌小的魚不抓，兩人拚最後兩分鐘",
+    "summary": "釣魚比賽一直輸的河玟說是延遲，藝俊回說在PLAVE連延遲也是實力",
     "keywords": [
-     "辣魚湯",
-     "小魚",
-     "逞強",
-     "動森"
+     "動物森友會",
+     "延遲也是實力"
     ],
     "queries": [
-     "藝俊 辣魚湯 逞強",
-     "河玟 釣魚 兩分鐘"
+     "藝俊 動物森友會",
+     "藝俊 延遲也是實力"
+    ]
+   }
+  },
+  {
+   "start": 3436,
+   "ko": "낚시 대결에서 앞서는 예준이 매운탕거리도 안 되는 잔챙이는 안 잡는다고 큰소리치지만 낚이는 건 계속 전갱이다",
+   "ja": {
+    "summary": "釣り対決でリードするイェジュンが、鍋にもならない小魚は釣らないと大口をたたくが、かかるのはアジばかりだ",
+    "keywords": [
+     "『どうぶつの森』",
+     "アジ"
+    ],
+    "queries": [
+     "イェジュン 『どうぶつの森』",
+     "イェジュン アジ"
+    ]
+   },
+   "en": {
+    "summary": "Leading the contest, Yejun declares he won’t bother with fish too small for a stew. All he keeps reeling in is horse mackerel",
+    "keywords": [
+     "Animal Crossing",
+     "horse mackerel"
+    ],
+    "queries": [
+     "Yejun Animal Crossing",
+     "Yejun horse mackerel"
+    ]
+   },
+   "tw": {
+    "summary": "釣魚比賽領先的藝俊誇口不釣連煮辣魚湯都不夠的小魚，結果上鉤的一直都是竹筴魚",
+    "keywords": [
+     "動物森友會",
+     "竹筴魚"
+    ],
+    "queries": [
+     "藝俊 動物森友會",
+     "藝俊 竹筴魚"
     ]
    }
   },
@@ -1085,44 +1299,38 @@
   },
   {
    "start": 4236,
-   "ko": "예준과 하민이 가리비가 나오자 수달이 오기 전에 승리부터 선언한다",
+   "ko": "가리비를 먼저 잡으면 이기는 잠수 대결에서 하민이 가리비를 건지며 승리를 외치자 예준이 가리비를 꺼내 먹어라는 농담으로 미련을 보인다",
    "ja": {
-    "summary": "イェジュンとハミンがホタテが出るとラッコを待たずに勝利宣言する",
+    "summary": "ホタテを先に取れば勝ちの素潜り対決で、ハミンがホタテを見つけて勝利を叫び、イェジュンが未練を見せる",
     "keywords": [
-     "ホタテ",
-     "勝利",
-     "ラッコ",
-     "あつ森"
+     "『どうぶつの森』",
+     "ホタテ"
     ],
     "queries": [
-     "ハミン ホタテ 勝利",
-     "イェジュン 潜水 ホタテ"
+     "ハミン 『どうぶつの森』",
+     "ハミン ホタテ"
     ]
    },
    "en": {
-    "summary": "Hamin claims victory right after spotting scallops before Pascal even shows up",
+    "summary": "First to find a scallop wins the diving contest. Hamin pulls one up and claims victory, while Yejun begs for one more chance",
     "keywords": [
-     "scallop",
-     "victory",
-     "otter",
-     "Animal Crossing"
+     "Animal Crossing",
+     "scallop"
     ],
     "queries": [
-     "Hamin scallop victory",
-     "Yejun diving"
+     "Hamin Animal Crossing",
+     "Hamin scallop"
     ]
    },
    "tw": {
-    "summary": "看到扇貝還沒等海獺出現，河玟就先宣布勝利",
+    "summary": "潛水比賽先抓到扇貝的人獲勝，河玟撈起扇貝高喊勝利，藝俊則依依不捨想再比一次",
     "keywords": [
-     "扇貝",
-     "勝利",
-     "海獺",
-     "動森"
+     "動物森友會",
+     "扇貝"
     ],
     "queries": [
-     "河玟 扇貝 勝利",
-     "藝俊 潛水 扇貝"
+     "河玟 動物森友會",
+     "河玟 扇貝"
     ]
    }
   },
@@ -1381,6 +1589,43 @@
     "queries": [
      "藝俊 博物館 訪客",
      "河玟 捐贈 鯊魚"
+    ]
+   }
+  },
+  {
+   "start": 5278,
+   "ko": "박물관 수족관을 안내하는 예준이 백상아리, 청새치, 개복치는 모두 자기와 싸워서 진 친구들이고 개복치는 스트레스만 줘도 깨갱한다고 설명한다",
+   "ja": {
+    "summary": "博物館の水槽を案内するイェジュンが、ホホジロザメもカジキもマンボウも自分と戦って負けた友達で、マンボウはストレスだけで降参したと説明する",
+    "keywords": [
+     "『どうぶつの森』",
+     "マンボウ"
+    ],
+    "queries": [
+     "イェジュン 『どうぶつの森』",
+     "イェジュン マンボウ"
+    ]
+   },
+   "en": {
+    "summary": "Touring the museum tanks, Yejun explains that the great white, the marlin and the sunfish all lost fights to him. The sunfish gave up after a little stress",
+    "keywords": [
+     "Animal Crossing",
+     "sunfish"
+    ],
+    "queries": [
+     "Yejun Animal Crossing",
+     "Yejun sunfish"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊導覽博物館水族箱，說大白鯊、旗魚、翻車魚都是打架輸給他的朋友，翻車魚只要給點壓力就投降了",
+    "keywords": [
+     "動物森友會",
+     "翻車魚"
+    ],
+    "queries": [
+     "藝俊 動物森友會",
+     "藝俊 翻車魚"
     ]
    }
   },
@@ -1773,44 +2018,38 @@
   },
   {
    "start": 6866,
-   "ko": "예준이 하민에게 잘한다는 칭찬을 듣는다",
+   "ko": "예준의 춤을 본 하민이 은호를 들먹이며 4위는 노려볼 만하겠다고 하면서도 Get A Guitar까지 춰야 인정한다고 한다",
    "ja": {
-    "summary": "イェジュンがハミンに褒められ、ハミンはウノの「4位も狙えそう、でもGet A Guitarができないと」という自慢まじりの冷やかしも伝える",
+    "summary": "イェジュンのダンスを見たハミンが、ウノを引き合いに4位は狙えそうだと言いつつ、「Get A Guitar」まで踊れないと認めないと言う",
     "keywords": [
-     "Get A Guitar",
-     "褒め言葉",
-     "ダンス4位",
-     "Guilty"
+     "ダンス序列",
+     "4位"
     ],
     "queries": [
-     "イェジュン 褒め言葉 Guilty",
-     "ハミン ウノ 自慢"
+     "イェジュン ダンス序列",
+     "イェジュン 4位"
     ]
    },
    "en": {
-    "summary": "Yejun gets praised by Hamin, who also passes on Eunho’s teasing that he could aim for 4th place but there is still “Get A Guitar”",
+    "summary": "Watching Yejun dance, Hamin brings up Eunho. No. 4 looks within reach, but not until you nail “Get A Guitar,” he says",
     "keywords": [
-     "Get A Guitar",
-     "praise",
-     "dance 4th",
-     "Guilty"
+     "dance ranking",
+     "No. 4"
     ],
     "queries": [
-     "Yejun choreo praise",
-     "Hamin Eunho brag"
+     "Yejun dance ranking",
+     "Yejun No. 4"
     ]
    },
    "tw": {
-    "summary": "藝俊獲得河玟稱讚，河玟也轉述銀虎的調侃，說他可以挑戰第4名，但還有《Get A Guitar》這關",
+    "summary": "河玟看了藝俊的舞，搬出銀虎說有機會挑戰第4名，但要跳完〈Get A Guitar〉才承認",
     "keywords": [
-     "Get A Guitar",
-     "稱讚",
-     "舞蹈第4名",
-     "Guilty"
+     "舞蹈排名",
+     "第4名"
     ],
     "queries": [
-     "藝俊 舞蹈 稱讚",
-     "河玟 銀虎 炫耀"
+     "藝俊 舞蹈排名",
+     "藝俊 第4名"
     ]
    }
   },
