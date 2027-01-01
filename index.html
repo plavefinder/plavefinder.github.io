@@ -383,7 +383,7 @@ function shown1(v, [from, to, cue, sum, keys], words) {
   return [cue, false, keys.split(/[|,]/).map(k => k.trim()).find(k => all.some(x => has1(k, x)))];
 }
 // 뜻이 비슷한 말: 여러 낱말로 찾을 때 요약·키워드에서만, 똑같은 말보다 조금 낮게 본다
-const LIKE = [['댄스', '춤', '안무'], ['눈물', '울음', '울컥', '오열'], ['리액션', '반응'], ['답장', '답신'], ['아령', '덤벨'], ['클리어', '성공'], ['비법', '비결', '꼭넣는'], ['삐졌', '삐짐', '토라', '서운'], ['폭로', '고자질', '일러바'], ['감동', '뭉클', '벅차'], ['머리색', '염색'], ['첫만남', '첫인상'], ['운다', '우는', '울었', '눈물', '오열']];
+const LIKE = [['댄스', '춤', '안무'], ['눈물', '울음', '울컥', '오열'], ['리액션', '반응'], ['답장', '답신'], ['아령', '덤벨'], ['클리어', '성공'], ['비법', '비결', '꼭넣는'], ['삐졌', '삐짐', '토라', '서운'], ['폭로', '고자질', '일러바'], ['감동', '뭉클', '벅차'], ['머리색', '염색'], ['첫만남', '첫인상'], ['단백질', '프로틴'], ['엄마', '어머니'], ['아빠', '아버지'], ['목도리', '머플러'], ['운다', '우는', '울었', '눈물', '오열']];
 const HINT = [      // 요약에 이런 내용이 있으면 팬들이 이렇게도 찾는다
   [/중간점심|점심과저녁사이/, '점심두번먹기점심두끼하루몇끼'], [/답장대신하트|하트만찍/, '읽고하트만답장안하고카톡하트'], [/수박을?만드.{0,6}성공|수박성공켠왕/, '수박드디어깬날수박게임클리어수박겜'], [/수박.{0,6}사주|수박내기/, '수박누가사기로수박벌칙'],
   [/샤워.{0,10}춤/, '씻으면서안무연습샤워중댄스'], [/사슴소리/, '꽃사슴울음소리'], [/응원봉.*덤벨|덤벨.*응원봉/, '응원봉아령모양'], [/룸메이트/, '같은방쓰고싶은멤버'], [/잠버릇/, '잘때버릇']];
@@ -421,9 +421,10 @@ function firstLine(t, sec) {
   while (lo<hi) { const mid=(lo+hi)>>>1; if (t[mid]<sec) lo=mid+1; else hi=mid; }
   return lo;
 }
+let slack = 0;      // 1이면 낱말이 하나 더 안 맞아도 된다
 function fits(v, e, words, plan) {
   const text = e.text ??= norm(e[3] + '|' + e[4]), low = e.raw ??= e[3] + '|' + e[4], tags = e.tags ??= [...new Set((e[3] + '|' + e[4]).toLowerCase().split(/[|\s,.·'"?!]+/).filter(Boolean))];
-  let sum = 0, all = 0, solid = false, miss = Math.floor((words.length - 1) / 3);      // 네 낱말부터는 하나쯤 안 맞아도 된다
+  let sum = 0, all = 0, solid = false, miss = Math.floor((words.length - 1) / 3) + slack;      // 네 낱말부터는 하나쯤 안 맞아도 된다
   for (const [k,w] of words.entries()) {
     const {person,g,same,nearby}=plan[k]; all+=g;
     if (person) { const n = KEY[person]; if (e[5].includes(n)) sum += g; else if (e[6].includes(n)) sum += .6 * g; else if (e[5].includes('PLAVE')) sum += .3 * g; else return 0; continue; }
@@ -431,13 +432,14 @@ function fits(v, e, words, plan) {
 
     if (J() ? same.some(x => has1(low, x, text)) : same.some(x => x.length > 2 && text.includes(x) || tags.some(k => k.startsWith(x) && JOSA.test(k.slice(x.length)))) || /^(두|세|네|\d+)번$/.test(w) && same.some(x => grade(e[3], x, true) >= 3.5)) { sum += g; solid = true; continue; }
     if (words.length < 2) return 0;
+    if (slack && !J() && w.length > 2 && tags.some(k => k.startsWith(w.slice(0, 2)) || /^.(는|은|을|던|었|았|다|고|어|아)/.test(w) && k[0] === w[0] && /^.(는|은|을|던|었|았|다|고|어|아)/.test(k))) { sum += .7 * g; solid = true; continue; }      // 말끝이 다른 말
     e.hint ??= J() ? '' : HINT.filter(h => h[0].test(text)).map(h => h[1]).join('|');
     if (w.length > 1 && (e.hint && same.some(x => x.length > 1 && e.hint.includes(x)) || nearby.some(l => l.some(x => J() ? has1(low, x, text) : tags.some(k => k.startsWith(x) && (x.length > 1 || JOSA.test(k.slice(x.length)))))))) { sum += .85 * g; solid = true; continue; }
     e.said ??= v.lines.slice(firstLine(v.t,e[0]),firstLine(v.t,e[1])).map(l => l.toLowerCase());
     if (same.some(x => (x.length > 1 || J() && !EN) && (e.said.some(l => grade(l, x, true) >= 3.5) || J() && jhit(v, x).some(i => v.t[i] >= e[0] && v.t[i] < e[1])))) { sum += .5 * g; continue; }
     if (miss-- <= 0) return 0;
   }
-  return solid ? sum / all : 0;
+  return solid && !(slack && sum / all < .55) ? sum / all : 0;
 }
 function line(v, i, d) {
   const w = WHO[v.s[i]], dt = el('dt');
@@ -496,7 +498,7 @@ function go(w) { setMode('word'); $('q').value = w; plain = true; open = null; s
 // "연습생 때 얘기"처럼 이야기를 찾는 말이면 주제로, 낱말만 있으면 자막 검색으로 보낸다
 const STORY = /(얘기|이야기|썰|에피소드|시절|때|비하인드|후기)$/;
 const same = (t, raw, words) => { const n = norm(raw), parts = t.name.replace(/ (얘기|비하인드|난 얘기|꾼 얘기)$/, '').split(/[·,]/).map(norm); return n === norm(t.name) || parts.some(p => p === n || words.length === 1 && p === words[0]) || new RegExp(t.rx).test(n); };
-function pick(raw, words) { const say = SAY[norm(raw).replace(/(썰|얘기|이야기)$/, '')]; if (say) return TOPICS.find(t => t.name === say) || null; return TOPICS.find(t => t.hand && new RegExp(t.rx).test(norm(raw))) || (STORY.test(raw.trim()) && TOPICS.find(t => same(t, raw, words) && words.every(w => FILLER.test(w) || new RegExp(t.rx).test(norm(raw)) && norm(raw).replace(new RegExp(t.rx, 'g'), '').indexOf(w) < 0 || norm(t.name).includes(w)))) || null; }
+function pick(raw, words) { const say = SAY[norm(raw).replace(/(썰|얘기|이야기)$/, '')]; if (say) return TOPICS.find(t => t.name === say) || null; return words.length < 5 && TOPICS.find(t => t.hand && new RegExp(t.rx).test(norm(raw))) || (STORY.test(raw.trim()) && TOPICS.find(t => same(t, raw, words) && words.every(w => FILLER.test(w) || new RegExp(t.rx).test(norm(raw)) && norm(raw).replace(new RegExp(t.rx, 'g'), '').indexOf(w) < 0 || norm(t.name).includes(w)))) || null; }
 // 하나도 없을 때: 한 글자의 소리 하나만 다른 말을 자막에서 찾아 권한다 (말실수·받아쓰기 차이)
 function similar(raw, y) {
   const w = norm(raw); if (!/^[가-힣]{2,8}$/.test(w)) return [];
@@ -817,11 +819,41 @@ function preferPhrase(groups, raw, words, core) {
     }
   }
 }
-// 다른 언어판에서 '하민 floppy disk'처럼 한글 이름과 그 나라 말을 섞어 쓰면 이름을 그 언어로 바꿔 찾는다. 이름이 아닌 한글이 있으면 그대로 둔다
+// 이름과 나머지 말의 언어가 다르면 이름을 나머지 말에 맞춘다: '하민 floppy disk'는 그 나라 말로, 'Hamin 플로피 디스크'는 한국어로 찾는다
+const ROMAN = { yejun: '예준', noah: '노아', bamby: '밤비', bambi: '밤비', bonggu: '봉구', eunho: '은호', hamin: '하민', plli: '플리' };
 function unmix(raw) {
-  if (!JA || !/[가-힣]/.test(raw) || (raw.replace(/[가-힣]+/g, '').match(/\p{L}/gu) || []).length < 2) return '';
-  let all = true; const t = raw.replace(/[가-힣]+/g, w => { const n = NAME.find(([, r]) => r.test(w)), x = n ? P.who[n[0]] : { 플레이브: 'PLAVE', 플리: 'PLLI' }[w]; if (!x) all = false; return ` ${x} `; });
-  return all ? t.replace(/\s+/g, ' ').trim() : '';
+  if (!/[가-힣]/.test(raw)) return raw; const rest = raw.replace(/[가-힣]+/g, ' '); if (!/\p{L}/u.test(rest)) return raw;
+  let all = true; const t = raw.replace(/[가-힣]+/g, w => { const n = NAME.find(([, r]) => r.test(w)), x = JA && (n ? P.who[n[0]] : { 플레이브: 'PLAVE', 플리: 'PLLI' }[w]); if (!x) all = false; return ` ${x} `; });
+  if (all) return (rest.match(/\p{L}/gu) || []).length < 2 ? raw : t.replace(/\s+/g, ' ').trim();
+  return raw.split(/\s+/).map(w => { const k = w.toLowerCase(), n = JA && !/[가-힣]/.test(w) && jmember(jnorm(w)); return ROMAN[k] || (n ? CALLED[n][0] : w); }).join(' ');
+}
+// '찾아줘' 같은 부탁하는 말은 빼고 찾는다. 그 말만 있으면 그대로 둔다
+const ASKS = [
+  /(?:\s*(?:영상|방송|장면|클립|부분|편|거)(?:을|를)?)?(?:\s*좀)?\s*(?:찾아|알려|보여)\s*(?:줘요?|주세요|줄래요?|주라|줄\s*수\s*있어요?)[\s.!?~]*$/,
+  /(?:の|を)?(?:動画|シーン|場面|配信|回)?(?:を|が)?\s*(?:探して|さがして|教えて|見せて|見つけて)(?:ください|下さい|ほしい|欲しい|くれ)?[\s。！!？?]*$/,
+  /^(?:(?:can|could|would) you\s+)?(?:please\s+)?(?:help me\s+)?(?:find|show|search for|look for)(?:\s+me)?\s+(?:(?:the|a)\s+)?(?:(?:clip|scene|video|part|moment|episode|live)s?\s+)?(?:(?:of|where|when|that)\s+)?/i,
+  /^(?:請|可以|能不能|拜託)?(?:幫我|幫忙)(?:找|搜尋|搜索)(?:一下|出)?\s*/ ];
+function plain1(raw) {
+  raw = raw.replace(/[！-～]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xfee0));
+  for (const [i, x] of ASKS.entries()) { const m = raw.match(x); if (!m || i === 2 && !/please|you|\b(the|a|me)\b/i.test(raw)) continue;
+    let t = raw.replace(x, ' '); if (i === 2) t = t.replace(/(?:\s+(?:clip|scene|video|please))+[\s.!?]*$/i, ''); if (i === 3) t = t.replace(/的?(?:影片|片段|直播)?[\s。！？]*$/, '');
+    if (norm(t).length > 1) return t.trim(); }
+  return raw;
+}
+// 결과가 하나도 없을 때만: 붙여 쓴 이름을 떼고, 한 글자 틀린 멤버 이름을 바로잡는다
+const off1 = (a, b) => { if (a === b || Math.abs(a.length - b.length) > 1) return false; let i = 0; while (i < a.length && a[i] === b[i]) i++; let x = a.length, y = b.length; while (x > i && y > i && a[x - 1] === b[y - 1]) x--, y--; return x - i < 2 && y - i < 2 || x - i === 2 && y - i === 2 && a[i] === b[i + 1] && a[i + 1] === b[i]; };
+const JAMO = c => { const n = c.charCodeAt(0) - 0xac00; return [n / 588 | 0, (n % 588) / 28 | 0, n % 28]; };
+function mend(raw) {
+  const t = raw.split(/\s+/).flatMap(w => {
+    if (!J()) {
+      const m = w.match(/^((?:예준|노아|밤비|봉구|은호|하민)+)(.*)$/); if (m && (m[1].length > 2 || m[2].length > 1)) return [...m[1].match(/../g), ...(m[2] && !/^(이|가|은|는|의|을|를|도|랑|이랑|이가|와|과)$/.test(m[2]) ? [m[2]] : [])];
+      const h = w.slice(0, 2), n = /^[가-힣]{2}/.test(h) && ['예준', '노아', '밤비', '은호', '하민'].find(x => [...x].filter((c, i) => c !== h[i]).length === 1 && [...x].flatMap(JAMO).filter((c, i) => c !== [...h].flatMap(JAMO)[i]).length === 1);
+      return [n && /^(이|가|은|는|의|도|랑|이랑|이가)?$/.test(w.slice(2)) ? n : w];
+    }
+    const k = jnorm(w); if (jmember(k)) return [w];
+    const n = k.length > 2 && Object.values(P.who).find(x => { const y = jnorm(x); return y.length > 2 && y.length + k.length > 6 - !EN && off1(k, y); }) || /^[a-z]{4,}$/.test(k) && ['yejun', 'noah', 'bamby', 'bambi', 'eunho', 'hamin'].find(x => off1(k, x)); return [n || w];
+  }).join(' ');
+  return t === raw ? '' : t;
 }
 // '눈 오리'처럼 한 글자가 떨어져 나간 말은, 붙인 말이 장면 키워드에 있을 때만 붙여서도 찾는다
 let tagsOf, TAGS;
@@ -833,14 +865,14 @@ function glue(words) {
 function search() {
   if (mode === 'story') { $('rel').hidden = true; home(false); return showStory(); }
   $('note').hidden = $('past').hidden = true;
-  const typed = $('q').value.trim(), raw = unmix(typed) || typed; if (JA) turn(/[가-힣]/.test(raw) ? 'ko' : L); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
+  const typed = $('q').value.trim(), raw = unmix(plain1(typed)); if (JA) turn(/[가-힣]/.test(raw) ? 'ko' : L); needle = norm(raw); $('clear').hidden = $('find').hidden = !raw;
   $('out').replaceChildren(); groups = []; shown = 0; $('more').hidden = true; $('bar').hidden = $('main').hidden = !needle;
   $('rel').hidden = true; if (needle || !isCat(cat)) cat = V.length ? null : cat; const sent = !needle && got.length > 0; document.querySelector('.hero').hidden = sent; home(!needle && V.length && !cat && !sent);
   if (!needle) { if (sent && V.length) showGot(); else if (cat && V.length) showCat(); else early(); return; }
   if (!V.length) { $('count').textContent = '잠시만 기다려 주세요'; return; }
   const y = $('year').value, o = $('sort').value; let total = 0;
   const who = $('who').value, words = terms(raw), about = who.startsWith('이야기-') && who.slice(4), by = about ? (v, i) => (EP[v.id] || []).some(e => e[5].includes(about) && v.t[i] >= e[0] && v.t[i] < e[1]) : who ? (v, i, j) => { for (let k = i; k <= j; k++) if (v.s[k] === who) return true; } : () => true;
-  topic = open && (open.name === raw || back?.raw === raw && back.topic === open) ? open : plain ? null : pick(raw, words);
+  let alike = false; topic = open && (open.name === raw || back?.raw === raw && back.topic === open) ? open : plain ? null : pick(raw, words);
   const again = () => { if ($('q').value.trim() === typed && mode === 'word') search(); };
   if (topic && !topic.items) { $('count').textContent = '장면을 여는 중…'; loadScenes().then(again, failed); return; }
   if (!topic && missing(y).length) { loadYear(y).then(again, failed); return; }
@@ -871,6 +903,9 @@ function search() {
     if (!total && words.length > 1 && words.some(w => DUO[w])) more([...new Set(words.flatMap(w => DUO[w] || [w]))], 0);
     const stuck = glue(words); if (stuck && !groups.some(g => g.best >= 4.95)) more(stuck, 0);
     total+=addListed(raw,words,y,by);
+    // 하나도 없으면 이름을 바로잡아 찾고, 그래도 없으면 낱말이 하나 안 맞는 장면까지 본다
+    if (!total) { const w = mend(raw); if (w) { needle = norm(w); more(terms(w), 0); needle = norm(raw); }
+      if (!total) { const k = w ? terms(w) : core, body = k.filter(x => !member(x) && !/^(플레이브|플리|멤버들?|plave|plli|members?|プレイブ|メンバー|成員)$/.test(x)); if (body.length > 2) { slack = 1; try { more(k, 0); } finally { slack = 0; } if (total) alike = true; } } }
     if (o==='auto') preferPhrase(groups,raw,words,core);
   }
   groups.sort((a, b) => b.v.date.localeCompare(a.v.date));
@@ -879,6 +914,7 @@ function search() {
   if (!topic && o==='auto') captionFirst(raw,words);
   switcher(raw, topic);
   if (!total && !topic) { const near = similar(raw, y); if (near.length) { $('rel').hidden = false; $('rel').replaceChildren('혹시 이 말인가요?', ...near.map(w => { const b = el('button', '', w); b.onclick = () => ask(w); return b; })); } }
+  if (alike) { $('rel').hidden = false; $('rel').replaceChildren('꼭 맞는 장면이 없어서 비슷한 장면을 보여 드려요'); }
   if (total) found1(typed); else sure = false;
   $('count').textContent = total ? `영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${typed}”을(를) 찾지 못했어요`;
   render();

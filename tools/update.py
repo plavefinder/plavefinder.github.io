@@ -5,6 +5,7 @@
 - 페이지는 data/manifest.json만 먼저 받고, 자막은 검색할 때 받는다. 바뀌지 않은 파일은 다시 받지 않는다.
 - 중간에 문제가 생기면 파일을 바꾸지 않고 멈춘다.
 """
+import difflib
 import collections, datetime, hashlib, json, math, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -314,6 +315,11 @@ def episodes(V):
             for e in d['episodes']:
                 q = plain(e['quote'])
                 near = [i for i in range(len(tt)) if abs(tt[i] - e['cue']) <= 20 and ll[i] and q in ''.join(ll[i:i + 3])]
+                if q and not near:      # LiveCap이 대사를 나중에 다듬은 경우: 같은 시각의 가장 비슷한 대사를 쓴다
+                    close = [i for i in range(len(tt)) if abs(tt[i] - e['cue']) <= 3 and ll[i]]
+                    if close:
+                        near = [max(close, key=lambda i: (difflib.SequenceMatcher(None, q, ll[i]).ratio(), -abs(tt[i] - e['cue'])))]
+                        print(f"대사가 바뀐 장면 {f.name} {e['start']}: 같은 시각의 대사로 이음")
                 if not q or not near:
                     print(f"에피소드 건너뜀 {f.name} {e['start']}: 대사가 자막에 없음")
                     continue

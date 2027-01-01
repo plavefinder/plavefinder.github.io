@@ -368,6 +368,10 @@
   [
    "'저장한 장면 복사'",
    "'Copy saved scenes'"
+  ],
+  [
+   "'꼭 맞는 장면이 없어서 비슷한 장면을 보여 드려요'",
+   "'No exact match, so here are similar scenes'"
   ]
  ],
  "page": {
@@ -868,6 +872,23 @@
    [
     "dad",
     "father"
+   ],
+   [
+    "perfume",
+    "fragrance",
+    "cologne"
+   ],
+   [
+    "sweat",
+    "perspiration"
+   ],
+   [
+    "scarf",
+    "muffler"
+   ],
+   [
+    "comfort",
+    "console"
    ]
   ],
   "inKo": "Show Korean",
