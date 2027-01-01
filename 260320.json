@@ -1,0 +1,1333 @@
+{
+ "videoId": "vddblA-wJjk",
+ "date": "2026-03-20",
+ "episodes": [
+  {
+   "start": 191,
+   "ko": "밤비가 플리의 베스트 프렌드가 되어 오늘은 서로 반말하는 날이라고 한다",
+   "ja": {
+    "summary": "バンビがPLLIの親友になり、今日はお互いにタメ口で話す日だと宣言する",
+    "keywords": [
+     "親友",
+     "タメ口",
+     "PLLIの部屋"
+    ],
+    "queries": [
+     "バンビ タメ口モード",
+     "バンビ 親友"
+    ]
+   },
+   "en": {
+    "summary": "Acting as PLLI’s best friend, Bamby declares today an informal-speech day where everyone speaks casually",
+    "keywords": [
+     "best friend",
+     "casual speech",
+     "room"
+    ],
+    "queries": [
+     "Bamby casual speech",
+     "Bamby best friend"
+    ]
+   },
+   "tw": {
+    "summary": "斑比化身為PLLI的好閨蜜，宣布今天是彼此說半語的日子",
+    "keywords": [
+     "好閨蜜",
+     "半語",
+     "PLLI房間"
+    ],
+    "queries": [
+     "斑比 半語模式",
+     "斑比 好閨蜜"
+    ]
+   }
+  },
+  {
+   "start": 350,
+   "ko": "밤비가 살이 빠진 게 아니라 벌크업 중이라고 하자 은호는 힘들어 보인다고, 예준은 쫄밤이라고 놀린다",
+   "ja": {
+    "summary": "バンビが痩せたのではなくバルクアップ中だと言うと、ウノは疲れて見える、イェジュンは「チョルバム（ビビりバンビ）」とからかう",
+    "keywords": [
+     "バルクアップ",
+     "筋肉",
+     "臆病バンビ"
+    ],
+    "queries": [
+     "バンビ バルクアップ",
+     "バンビ 疲れ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he’s bulking up, not losing weight, but Eunho says he looks tired and Yejun calls him a scaredy Bamby",
+    "keywords": [
+     "bulking up",
+     "muscle",
+     "teasing"
+    ],
+    "queries": [
+     "Bamby bulking up",
+     "Yejun Eunho tease"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說不是變瘦而是在增肌，銀虎笑他看起來很累，藝俊叫他膽小斑比",
+    "keywords": [
+     "增肌",
+     "肌肉",
+     "膽小斑比"
+    ],
+    "queries": [
+     "斑比 增肌",
+     "藝俊 銀虎 吐槽"
+    ]
+   }
+  },
+  {
+   "start": 400,
+   "ko": "밤비가 힘들면 볼콕을 해 달라는 말에 볼을 찌르며 덜 힘들어지냐고 묻는다",
+   "ja": {
+    "summary": "バンビが大変なら頬を突いてほしいと言われ、頬を突きながら楽になるか聞く",
+    "keywords": [
+     "頬ツン",
+     "愛嬌"
+    ],
+    "queries": [
+     "バンビ 頬ツン",
+     "バンビ 愛嬌"
+    ]
+   },
+   "en": {
+    "summary": "When told to poke his cheek if things are tough, Bamby obliges and wonders if it really helps",
+    "keywords": [
+     "cheek poke",
+     "aegyo"
+    ],
+    "queries": [
+     "Bamby cheek poke",
+     "Bamby cute"
+    ]
+   },
+   "tw": {
+    "summary": "斑比看到留言要他覺得累就戳臉頰，真的戳了之後問這樣有比較不累嗎",
+    "keywords": [
+     "戳臉頰",
+     "撒嬌"
+    ],
+    "queries": [
+     "斑比 戳臉頰",
+     "斑比 可愛"
+    ]
+   }
+  },
+  {
+   "start": 545,
+   "ko": "밤비가 강약 조절을 못 해서 스포를 못 하겠다고 하다가 춤으로 살짝 스포한다",
+   "ja": {
+    "summary": "バンビが強弱の調節ができずスポができないと言いつつ、ダンスで少しだけスポする",
+    "keywords": [
+     "スポ",
+     "ダンス",
+     "振付"
+    ],
+    "queries": [
+     "バンビ ダンス スポ",
+     "バンビ スポ調節"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he cannot balance spoiler intensity before teasing a quick snippet of the new choreography",
+    "keywords": [
+     "spoiler",
+     "dance",
+     "choreography"
+    ],
+    "queries": [
+     "Bamby dance spoiler",
+     "Bamby spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己不會拿捏爆雷的輕重，結果還是用舞蹈偷偷爆了一點雷",
+    "keywords": [
+     "爆雷",
+     "跳舞",
+     "編舞"
+    ],
+    "queries": [
+     "斑比 舞蹈爆雷",
+     "斑比 拿捏輕重"
+    ]
+   }
+  },
+  {
+   "start": 780,
+   "ko": "밤비가 새 안무에 대한 스무고개를 하면서 대시보다 더 힘들다고 한다",
+   "ja": {
+    "summary": "バンビが新曲の振付について20の質問をし、「Dash」より大変だと明かす",
+    "keywords": [
+     "20の質問",
+     "振付",
+     "難易度"
+    ],
+    "queries": [
+     "バンビ 20の質問",
+     "バンビ 振付 難易度"
+    ]
+   },
+   "en": {
+    "summary": "Playing a quick quiz on the new choreography, Bamby reveals it is even harder and more tiring than “Dash”",
+    "keywords": [
+     "quiz",
+     "choreography",
+     "difficulty",
+     "Dash"
+    ],
+    "queries": [
+     "Bamby choreo harder than Dash",
+     "Bamby quiz"
+    ]
+   },
+   "tw": {
+    "summary": "斑比進行新編舞的二十問，透露難度比「Dash」還要更高更累",
+    "keywords": [
+     "二十問",
+     "編舞",
+     "難度"
+    ],
+    "queries": [
+     "斑比 二十問",
+     "斑比 編舞難度"
+    ]
+   }
+  },
+  {
+   "start": 970,
+   "ko": "은호가 밤비의 말끝을 올리는 말투가 킹받는다고 하자 밤비가 자기를 보고 싶은 거라고 한다",
+   "ja": {
+    "summary": "ウノがバンビの語尾を上げる話し方にイラっとすると送り、バンビは自分に会いたいんだろうと返す",
+    "keywords": [
+     "話し方",
+     "イラつく"
+    ],
+    "queries": [
+     "ウノ バンビ 話し方",
+     "バンビ 語尾"
+    ]
+   },
+   "en": {
+    "summary": "When Eunho teases that Bamby’s rising intonation is annoying, Bamby replies Eunho must just miss him",
+    "keywords": [
+     "speech habit",
+     "teasing"
+    ],
+    "queries": [
+     "Eunho teases Bamby voice",
+     "Bamby reply"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說斑比講話句尾上揚很欠揍，斑比回說那一定是銀虎太想他了",
+    "keywords": [
+     "語氣",
+     "欠揍"
+    ],
+    "queries": [
+     "銀虎 斑比 語氣",
+     "斑比 句尾上揚"
+    ]
+   }
+  },
+  {
+   "start": 1050,
+   "ko": "밤비가 복숭아 음료를 마시며 소리를 들려주다가 반말하기로 한 것을 까먹는다",
+   "ja": {
+    "summary": "バンビが桃ジュースを飲みながらASMRをするが、タメ口で話す約束を忘れてしまう",
+    "keywords": [
+     "ASMR",
+     "桃ジュース",
+     "忘れっぽい"
+    ],
+    "queries": [
+     "バンビ 桃ジュース ASMR",
+     "バンビ タメ口忘れる"
+    ]
+   },
+   "en": {
+    "summary": "Bamby does an ASMR sip of his peach drink, then realizes he completely forgot to keep using casual speech",
+    "keywords": [
+     "ASMR",
+     "peach drink",
+     "forgot"
+    ],
+    "queries": [
+     "Bamby peach drink ASMR",
+     "forgot casual speech"
+    ]
+   },
+   "tw": {
+    "summary": "斑比喝著水蜜桃飲料做ASMR，結果完全忘記今天要說半語的約定",
+    "keywords": [
+     "ASMR",
+     "水蜜桃飲料",
+     "忘記"
+    ],
+    "queries": [
+     "斑比 水蜜桃ASMR",
+     "斑比 忘記說半語"
+    ]
+   }
+  },
+  {
+   "start": 1200,
+   "ko": "밤비가 책에 밑줄을 긋고 공책에 쓰며 읽지만 끝까지 안 읽어서 집에 있는 책은 장식이라고 한다",
+   "ja": {
+    "summary": "バンビが本に線を引いてノートに書くが最後まで読まないため、家の本は飾りだと話す",
+    "keywords": [
+     "読書",
+     "ブックタワー",
+     "オブジェ",
+     "線引き"
+    ],
+    "queries": [
+     "バンビ 読書",
+     "バンビ ブックタワー"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he underlines books and takes notes but rarely finishes them, so the stack of books at home is just decor",
+    "keywords": [
+     "reading",
+     "book tower",
+     "decor",
+     "notes"
+    ],
+    "queries": [
+     "Bamby book tower",
+     "Bamby reading habit"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己看書會畫線寫筆記但不會讀完，家裡的書其實都是擺飾",
+    "keywords": [
+     "閱讀",
+     "書塔",
+     "擺飾",
+     "畫線"
+    ],
+    "queries": [
+     "斑比 閱讀",
+     "斑比 書塔擺飾"
+    ]
+   }
+  },
+  {
+   "start": 1590,
+   "ko": "밤비가 게자리 운세를 보고 손수건으로 손을 닦으면 행운이 온다고 알려 준다",
+   "ja": {
+    "summary": "バンビが蟹座の運勢を見て、ハンカチで手を拭くと幸運が来ると教える",
+    "keywords": [
+     "運勢",
+     "蟹座",
+     "ハンカチ"
+    ],
+    "queries": [
+     "バンビ 蟹座 運勢",
+     "バンビ ハンカチ"
+    ]
+   },
+   "en": {
+    "summary": "Checking his Cancer horoscope ranking, Bamby shares that wiping hands with a handkerchief brings good luck",
+    "keywords": [
+     "horoscope",
+     "Cancer",
+     "handkerchief",
+     "luck"
+    ],
+    "queries": [
+     "Bamby Cancer horoscope",
+     "Bamby lucky action"
+    ]
+   },
+   "tw": {
+    "summary": "斑比看了巨蟹座運勢排名第三，告訴大家用手帕擦手會帶來好運",
+    "keywords": [
+     "運勢",
+     "巨蟹座",
+     "手帕"
+    ],
+    "queries": [
+     "斑比 巨蟹座運勢",
+     "斑比 手帕好運"
+    ]
+   }
+  },
+  {
+   "start": 1660,
+   "ko": "밤비가 세계 부자 중에 F가 없다는 말에 INTP로 바꾸려다가 지드래곤이 F라는 말에 INFP로 돌아온다",
+   "ja": {
+    "summary": "世界の富豪にFがいないと聞いてINTPにしようとしたバンビが、G-DRAGONはFと聞いてINFPに戻る",
+    "keywords": [
+     "MBTI",
+     "INFP",
+     "INTP",
+     "富裕層"
+    ],
+    "queries": [
+     "バンビ MBTI",
+     "バンビ INFP"
+    ]
+   },
+   "en": {
+    "summary": "Hearing no top billionaires are F types, Bamby tries INTP, then returns to INFP when told G-Dragon is an F",
+    "keywords": [
+     "MBTI",
+     "INFP",
+     "INTP",
+     "rich"
+    ],
+    "queries": [
+     "Bamby MBTI switch",
+     "Bamby INFP"
+    ]
+   },
+   "tw": {
+    "summary": "斑比聽說世界富豪沒有F型想改當INTP，一聽到G-Dragon是F又變回INFP",
+    "keywords": [
+     "MBTI",
+     "INFP",
+     "INTP",
+     "富豪"
+    ],
+    "queries": [
+     "斑比 MBTI",
+     "斑比 INFP"
+    ]
+   }
+  },
+  {
+   "start": 1800,
+   "ko": "밤비가 자기 혈액형은 플리의 이상형이라고 은호 같은 말을 한다",
+   "ja": {
+    "summary": "バンビが自分の血液型はPLLIの理想のタイプだと、ウノのようなセリフを言う",
+    "keywords": [
+     "血液型",
+     "理想のタイプ",
+     "胸キュン"
+    ],
+    "queries": [
+     "バンビ 血液型 理想",
+     "バンビ B型"
+    ]
+   },
+   "en": {
+    "summary": "Doing his best Eunho impression, Bamby smoothly declares his blood type is “PLLI’s ideal type”",
+    "keywords": [
+     "blood type",
+     "ideal type",
+     "flirting"
+    ],
+    "queries": [
+     "Bamby blood type line",
+     "Bamby flirts"
+    ]
+   },
+   "tw": {
+    "summary": "斑比學銀虎的語氣，說自己的血型是PLLI的理想型",
+    "keywords": [
+     "血型",
+     "理想型",
+     "撩粉"
+    ],
+    "queries": [
+     "斑比 血型理想型",
+     "斑比 B型"
+    ]
+   }
+  },
+  {
+   "start": 2045,
+   "ko": "밤비가 들 수 없는 무게도 끝까지 들려고 하는 집요한 성격이 자기만의 특기라고 한다",
+   "ja": {
+    "summary": "バンビが持ち上げられない重さでも最後まで挑む執着心が自分の特技だと話す",
+    "keywords": [
+     "執着心",
+     "特技",
+     "運動"
+    ],
+    "queries": [
+     "バンビ 執着心",
+     "バンビ 特技"
+    ]
+   },
+   "en": {
+    "summary": "Bamby names his relentless stubbornness—pushing through weights he cannot even lift—as his special skill",
+    "keywords": [
+     "stubbornness",
+     "skill",
+     "workout"
+    ],
+    "queries": [
+     "Bamby special skill",
+     "Bamby persistence"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己即使舉不起來也要撐到最後的執著個性，就是他獨有的專長",
+    "keywords": [
+     "執著",
+     "專長",
+     "運動"
+    ],
+    "queries": [
+     "斑比 執著",
+     "斑比 專長"
+    ]
+   }
+  },
+  {
+   "start": 2130,
+   "ko": "밤비가 좌우명으로 쓰려고 멋진 말을 열세 번 정도 생각했는데 다 까먹었다고 한다",
+   "ja": {
+    "summary": "バンビが座右の銘にしようと格好いい言葉を13回ほど考えたが、全部忘れたと話す",
+    "keywords": [
+     "座右の銘",
+     "忘れっぽい"
+    ],
+    "queries": [
+     "バンビ 座右の銘 忘れる",
+     "バンビ 座右の銘"
+    ]
+   },
+   "en": {
+    "summary": "Bamby confesses he thought of about 13 cool phrases to use as his life motto and forgot every single one",
+    "keywords": [
+     "life motto",
+     "forgot"
+    ],
+    "queries": [
+     "Bamby forgot life motto",
+     "Bamby motto"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己曾想過十三句很帥的座右銘，結果全部都忘光了",
+    "keywords": [
+     "座右銘",
+     "忘記"
+    ],
+    "queries": [
+     "斑比 忘記座右銘",
+     "斑比 座右銘"
+    ]
+   }
+  },
+  {
+   "start": 2200,
+   "ko": "밤비가 지브리 영화와 트루먼 쇼를 인생 영화로 꼽고 드라마는 끝까지 못 본다고 한다",
+   "ja": {
+    "summary": "バンビがジブリ映画や「トゥルーマン・ショー」を人生の映画に挙げ、ドラマは最後まで見られないと話す",
+    "keywords": [
+     "映画",
+     "ジブリ",
+     "トゥルーマン・ショー",
+     "ドラマ"
+    ],
+    "queries": [
+     "バンビ 人生の映画",
+     "バンビ ドラマ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby picks Ghibli films and “The Truman Show” as favorites and admits he struggles to finish TV dramas",
+    "keywords": [
+     "movies",
+     "Ghibli",
+     "Truman Show",
+     "drama"
+    ],
+    "queries": [
+     "Bamby favorite movies",
+     "Bamby Ghibli"
+    ]
+   },
+   "tw": {
+    "summary": "斑比把吉卜力電影和「楚門的世界」列為人生電影，並說自己看韓劇常常看不完",
+    "keywords": [
+     "電影",
+     "吉卜力",
+     "楚門的世界",
+     "韓劇"
+    ],
+    "queries": [
+     "斑比 人生電影",
+     "斑比 韓劇"
+    ]
+   }
+  },
+  {
+   "start": 2840,
+   "ko": "밤비가 심심할 때 청소를 하거나 옷의 물을 빼면서 세탁한다고 한다",
+   "ja": {
+    "summary": "バンビが暇な時は掃除をしたり、服の色落ちを楽しみながら洗濯していると話す",
+    "keywords": [
+     "掃除",
+     "洗濯",
+     "趣味"
+    ],
+    "queries": [
+     "バンビ 暇な時 掃除",
+     "バンビ 洗濯"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he enjoys cleaning and aging jackets through washing and drying when bored at home",
+    "keywords": [
+     "cleaning",
+     "laundry",
+     "hobby"
+    ],
+    "queries": [
+     "Bamby cleaning hobby",
+     "Bamby laundry"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說無聊時喜歡打掃，或是洗衣服讓外套自然褪色享受養衣的樂趣",
+    "keywords": [
+     "打掃",
+     "洗衣服",
+     "興趣"
+    ],
+    "queries": [
+     "斑比 無聊打掃",
+     "斑比 洗衣服"
+    ]
+   }
+  },
+  {
+   "start": 2920,
+   "ko": "밤비가 정말 입고 싶은 재킷이 있는데 멤버들이 비웃은 소리가 귀에 들려서 못 입는다고 한다",
+   "ja": {
+    "summary": "バンビが本当に着たいジャケットがあるのに、メンバーの笑い声が耳に残って着られないと話す",
+    "keywords": [
+     "バブアージャケット",
+     "笑い声",
+     "服"
+    ],
+    "queries": [
+     "バンビ バブアー",
+     "バンビ ノア 笑い声"
+    ]
+   },
+   "en": {
+    "summary": "Bamby loves his Barbour jacket but cannot wear it because he still hears Noah and the members laughing at it",
+    "keywords": [
+     "Barbour jacket",
+     "laughed at"
+    ],
+    "queries": [
+     "Bamby Barbour jacket",
+     "Noah laughs"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己有一件超想穿的Barbour外套，但耳邊一直響起諾亞他們的笑聲害他不敢穿",
+    "keywords": [
+     "Barbour外套",
+     "嘲笑",
+     "衣服"
+    ],
+    "queries": [
+     "斑比 Barbour外套",
+     "諾亞 笑聲"
+    ]
+   }
+  },
+  {
+   "start": 3015,
+   "ko": "밤비가 잠이 안 온다고 느끼면 그날은 포기한다며 멜라토닌 영양제를 반 개 먹어 봤다고 한다",
+   "ja": {
+    "summary": "バンビが眠れないと感じたら諦めると話し、メラトニンを半分だけ飲んでみたと明かす",
+    "keywords": [
+     "睡眠",
+     "メラトニン",
+     "不眠"
+    ],
+    "queries": [
+     "バンビ メラトニン",
+     "バンビ 睡眠 諦める"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says once he senses sleeplessness he gives up trying, adding he recently tried half a melatonin tablet",
+    "keywords": [
+     "sleep",
+     "melatonin",
+     "insomnia"
+    ],
+    "queries": [
+     "Bamby melatonin",
+     "Bamby sleep"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說只要覺得今天睡不著就會直接放棄，最近還試著吃了半顆褪黑激素",
+    "keywords": [
+     "睡覺",
+     "褪黑激素",
+     "失眠"
+    ],
+    "queries": [
+     "斑比 褪黑激素",
+     "斑比 放棄睡覺"
+    ]
+   }
+  },
+  {
+   "start": 3125,
+   "ko": "밤비가 낯을 가려서 처음 보는 사람들이 차갑다고 오해한다고 한다",
+   "ja": {
+    "summary": "バンビが人見知りのせいで、初対面の人に冷たいと誤解されると話す",
+    "keywords": [
+     "第一印象",
+     "人見知り",
+     "冷たい"
+    ],
+    "queries": [
+     "バンビ 第一印象 冷たい",
+     "バンビ 人見知り"
+    ]
+   },
+   "en": {
+    "summary": "Because he is shy around strangers, Bamby says people often misread him as cold at first",
+    "keywords": [
+     "first impression",
+     "shy",
+     "cold"
+    ],
+    "queries": [
+     "Bamby cold first impression",
+     "Bamby shy"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說因為自己怕生不太主動說話，初次見面的人常誤會他很高冷",
+    "keywords": [
+     "第一印象",
+     "怕生",
+     "高冷"
+    ],
+    "queries": [
+     "斑比 第一印象高冷",
+     "斑比 怕生"
+    ]
+   }
+  },
+  {
+   "start": 3310,
+   "ko": "밤비가 달걀프라이를 잘 만들고 고기가 뒤집히고 싶어 하는 순간을 안다고 한다",
+   "ja": {
+    "summary": "バンビが目玉焼きを上手に作れ、肉がひっくり返されたい瞬間が分かると話す",
+    "keywords": [
+     "料理",
+     "目玉焼き",
+     "ステーキ"
+    ],
+    "queries": [
+     "バンビ 目玉焼き",
+     "バンビ 肉 ひっくり返す"
+    ]
+   },
+   "en": {
+    "summary": "Bamby proudly says he makes great fried eggs and senses the exact moment meat wants to be flipped",
+    "keywords": [
+     "cooking",
+     "fried egg",
+     "steak"
+    ],
+    "queries": [
+     "Bamby cooking steak",
+     "Bamby fried egg"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己很會煎荷包蛋，而且能感應到肉什麼時候想翻面了",
+    "keywords": [
+     "做菜",
+     "荷包蛋",
+     "牛排"
+    ],
+    "queries": [
+     "斑比 荷包蛋",
+     "斑比 煎肉"
+    ]
+   }
+  },
+  {
+   "start": 3375,
+   "ko": "밤비가 웃긴 표정을 짓고 사진을 기다리는 사람의 영상 이야기를 혼자 웃으며 설명한다",
+   "ja": {
+    "summary": "バンビが変な顔をしてシャッターを待つ人の動画の話を、1人で笑いながら説明する",
+    "keywords": [
+     "面白い動画",
+     "説明"
+    ],
+    "queries": [
+     "バンビ 面白い動画",
+     "いつ撮るか言って"
+    ]
+   },
+   "en": {
+    "summary": "Bamby laughs alone trying to retell a funny video of a man holding a silly face waiting for the photo",
+    "keywords": [
+     "funny video",
+     "meme",
+     "retell"
+    ],
+    "queries": [
+     "Bamby funny video",
+     "Bamby laughs alone"
+    ]
+   },
+   "tw": {
+    "summary": "斑比邊自己大笑邊形容一段男生擺鬼臉等拍照、問何時拍的搞笑影片",
+    "keywords": [
+     "搞笑影片",
+     "迷因",
+     "形容"
+    ],
+    "queries": [
+     "斑比 搞笑影片",
+     "斑比 自己笑"
+    ]
+   }
+  },
+  {
+   "start": 3770,
+   "ko": "밤비가 일본어 시험에 한 번 떨어졌다가 붙었는데 플리가 좋아할 모습을 상상하며 공부한 시간이 행복했다고 한다",
+   "ja": {
+    "summary": "バンビが日本語試験に一度落ちてから合格し、PLLIが喜ぶ顔を想像した勉強期間が幸せだったと話す",
+    "keywords": [
+     "日本語試験",
+     "N2",
+     "勉強",
+     "合格"
+    ],
+    "queries": [
+     "バンビ N2 不合格",
+     "バンビ 日本語 勉強"
+    ]
+   },
+   "en": {
+    "summary": "Bamby reveals he failed JLPT N2 once before passing and cherishes how happy he felt imagining PLLI’s reaction",
+    "keywords": [
+     "Japanese test",
+     "JLPT N2",
+     "studying",
+     "passed"
+    ],
+    "queries": [
+     "Bamby JLPT N2",
+     "Bamby Japanese study"
+    ]
+   },
+   "tw": {
+    "summary": "斑比坦言日檢N2曾考落榜一次才考過，並說想像PLLI開心模樣的讀書時光很幸福",
+    "keywords": [
+     "日檢",
+     "N2",
+     "讀書",
+     "合格"
+    ],
+    "queries": [
+     "斑比 N2落榜",
+     "斑比 學日文"
+    ]
+   }
+  },
+  {
+   "start": 3970,
+   "ko": "밤비가 약속에 늦는 친구를 얼마나 기다릴지 이야기하며 그날 연락이 없으면 안 간다고 한다",
+   "ja": {
+    "summary": "バンビが約束に遅れる友達を何分待てるか話し、その日連絡がなければ行かないと答える",
+    "keywords": [
+     "約束",
+     "遅刻",
+     "連絡"
+    ],
+    "queries": [
+     "バンビ 約束 1時間遅刻",
+     "バンビ 10分待つ"
+    ]
+   },
+   "en": {
+    "summary": "Talking about late friends, Bamby says he waits at most 10 minutes with no update and skips meeting if they never reply",
+    "keywords": [
+     "appointment",
+     "late",
+     "texting"
+    ],
+    "queries": [
+     "Bamby waiting for late friend",
+     "10 minutes"
+    ]
+   },
+   "tw": {
+    "summary": "斑比聊到朋友約會遲到會等多久，說當天完全聯絡不上就不會出門",
+    "keywords": [
+     "約會",
+     "遲到",
+     "聯絡"
+    ],
+    "queries": [
+     "斑比 朋友遲到",
+     "斑比 等十分鐘"
+    ]
+   }
+  },
+  {
+   "start": 4120,
+   "ko": "밤비가 연습생 때 벽에 붙인 다섯 남자 사진 중 베레모를 쓴 사람이 자기 같았는데 실제로 이뤄졌다고 한다",
+   "ja": {
+    "summary": "練習生の頃に壁に貼った5人の男性の写真で、ベレー帽の人が自分のようだったが現実になったとバンビが話す",
+    "keywords": [
+     "視覚化",
+     "ベレー帽",
+     "写真",
+     "不思議な記憶"
+    ],
+    "queries": [
+     "バンビ 視覚化",
+     "バンビ ベレー帽"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says that in a photo of five men he pinned up as a trainee, the one in a beret felt like him, and it came true",
+    "keywords": [
+     "visualization",
+     "beret",
+     "photo",
+     "fate"
+    ],
+    "queries": [
+     "Bamby visualization",
+     "Bamby beret"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說練習生時期貼在牆上的五人照片中，戴貝雷帽的人像自己，後來成真了",
+    "keywords": [
+     "視覺化",
+     "貝雷帽",
+     "照片",
+     "神奇回憶"
+    ],
+    "queries": [
+     "斑比 視覺化",
+     "斑比 貝雷帽"
+    ]
+   }
+  },
+  {
+   "start": 4270,
+   "ko": "밤비가 자주 하는 말을 묻자 플리가 쩝, 쓰읍 같은 소리만 알려 줘서 신경 쓰인다고 한다",
+   "ja": {
+    "summary": "バンビがよく使う言葉を聞かれ、PLLIから「チッ」や「スゥー」などの音ばかり挙げられて気にする",
+    "keywords": [
+     "口癖",
+     "擬音"
+    ],
+    "queries": [
+     "バンビ 口癖",
+     "バンビ 音"
+    ]
+   },
+   "en": {
+    "summary": "Asked about his catchphrases, PLLI only point out lip-smacking and inhaling sounds, making Bamby self-conscious",
+    "keywords": [
+     "catchphrase",
+     "habits",
+     "sounds"
+    ],
+    "queries": [
+     "Bamby speech habits",
+     "PLLI teases Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問自己有什麼口頭禪，PLLI卻一直列舉吸氣和嘖聲，讓他開始很在意",
+    "keywords": [
+     "口頭禪",
+     "習慣",
+     "聲音"
+    ],
+    "queries": [
+     "斑比 口頭禪",
+     "斑比 嘖聲"
+    ]
+   }
+  },
+  {
+   "start": 4530,
+   "ko": "밤비가 무인도에 은호와 플리와 샴푸를 가져가겠다고 하고 핸드폰은 뺀다",
+   "ja": {
+    "summary": "バンビが無人島にウノとPLLIとシャンプーを持っていくと言い、スマホは外す",
+    "keywords": [
+     "無人島",
+     "シャンプー"
+    ],
+    "queries": [
+     "バンビ 無人島",
+     "バンビ 無人島 ウノ"
+    ]
+   },
+   "en": {
+    "summary": "Picking three things for a deserted island, Bamby chooses Eunho, PLLI, and shampoo, leaving his phone behind",
+    "keywords": [
+     "deserted island",
+     "shampoo"
+    ],
+    "queries": [
+     "Bamby deserted island",
+     "Bamby picks Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "斑比選了要去無人島的三樣東西：銀虎、PLLI和洗髮精，把手機刪掉了",
+    "keywords": [
+     "無人島",
+     "洗髮精"
+    ],
+    "queries": [
+     "斑比 無人島",
+     "斑比 帶銀虎"
+    ]
+   }
+  },
+  {
+   "start": 5060,
+   "ko": "은호가 밤비가 싫어하는 것을 적은 편지를 보내서 칭찬하면 오히려 못한다고 알린다",
+   "ja": {
+    "summary": "ウノがバンビの嫌いなものを書いた手紙を送り、褒めすぎると逆にできなくなると明かす",
+    "keywords": [
+     "ウノの手紙",
+     "他己紹介",
+     "スジェビ",
+     "褒め"
+    ],
+    "queries": [
+     "ウノ 他己紹介",
+     "バンビ 嫌いなもの"
+    ]
+   },
+   "en": {
+    "summary": "Eunho sends a letter listing Bamby’s dislikes, revealing excessive praise actually makes Bamby perform worse",
+    "keywords": [
+     "Eunho letter",
+     "dislikes",
+     "praise"
+    ],
+    "queries": [
+     "Eunho writes about Bamby",
+     "Bamby dislikes"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎寄來寫著斑比討厭事項的信，爆料只要一直稱讚斑比他反而會做不好",
+    "keywords": [
+     "銀虎來信",
+     "介紹書",
+     "麵疙瘩",
+     "稱讚"
+    ],
+    "queries": [
+     "銀虎 來信",
+     "斑比 討厭的事"
+    ]
+   }
+  },
+  {
+   "start": 5340,
+   "ko": "밤비가 은호에게 복수하려고 자기를 찬양하는 랩을 진심으로 시키기로 한다",
+   "ja": {
+    "summary": "バンビがウノへの復讐として、自分を本気で称えるラップをさせると決める",
+    "keywords": [
+     "復讐",
+     "称賛ラップ"
+    ],
+    "queries": [
+     "バンビ ウノ 復讐",
+     "5代目MC 称賛ラップ"
+    ]
+   },
+   "en": {
+    "summary": "To get revenge on Eunho, Bamby decides to make Eunho perform a completely sincere rap praising him",
+    "keywords": [
+     "revenge",
+     "praise rap"
+    ],
+    "queries": [
+     "Bamby revenge Eunho",
+     "Bamby praise rap"
+    ]
+   },
+   "tw": {
+    "summary": "斑比決定要報復銀虎，要求他用真心表演一首讚美斑比的饒舌",
+    "keywords": [
+     "報復",
+     "讚美饒舌"
+    ],
+    "queries": [
+     "斑比 報復銀虎",
+     "斑比 讚美饒舌"
+    ]
+   }
+  },
+  {
+   "start": 5560,
+   "ko": "밤비가 오늘 일기를 부르자 제작진이 몰려나와 박수를 쳐서 얼굴이 빨개진다",
+   "ja": {
+    "summary": "バンビが「今日の日記」を歌うと制作陣が押し寄せて拍手し、顔が真っ赤になる",
+    "keywords": [
+     "今日の日記",
+     "拍手",
+     "赤面",
+     "カバー"
+    ],
+    "queries": [
+     "バンビ 今日の日記",
+     "バンビ 拍手 赤面"
+    ]
+   },
+   "en": {
+    "summary": "As soon as Bamby sings “Today’s Diary,” staff rush in clapping enthusiastically, making him blush bright red",
+    "keywords": [
+     "Today’s Diary",
+     "applause",
+     "blushing",
+     "cover"
+    ],
+    "queries": [
+     "Bamby Today’s Diary",
+     "staff claps Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "斑比一唱完「今天的日記」，製作組就湧出來鼓掌讓斑比滿臉通紅",
+    "keywords": [
+     "今天的日記",
+     "鼓掌",
+     "臉紅",
+     "翻唱"
+    ],
+    "queries": [
+     "斑比 今天的日記",
+     "斑比 臉紅"
+    ]
+   }
+  },
+  {
+   "start": 5760,
+   "ko": "밤비가 한로로의 0+0을 부르고 또 박수를 받아 얼굴이 진짜 빨개졌다고 한다",
+   "ja": {
+    "summary": "バンビがハンロロの「0+0」を歌って再び拍手を浴び、顔が本当に真っ赤になったと言う",
+    "keywords": [
+     "ハンロロ",
+     "カバー",
+     "拍手"
+    ],
+    "queries": [
+     "バンビ ハンロロ",
+     "バンビ 0+0"
+    ]
+   },
+   "en": {
+    "summary": "Bamby covers Hanroro’s “0+0” and gets another round of applause, saying his face turned really red",
+    "keywords": [
+     "Hanroro",
+     "0+0",
+     "cover",
+     "applause"
+    ],
+    "queries": [
+     "Bamby 0+0 cover",
+     "Bamby blushes"
+    ]
+   },
+   "tw": {
+    "summary": "斑比唱完Hanroro的〈0+0〉又被鼓掌，說臉真的變超紅",
+    "keywords": [
+     "Hanroro",
+     "0+0",
+     "翻唱",
+     "鼓掌"
+    ],
+    "queries": [
+     "斑比 Hanroro",
+     "斑比 0+0"
+    ]
+   }
+  },
+  {
+   "start": 6030,
+   "ko": "밤비가 챌린지를 출 때마다 제작진이 응원 도구까지 들고 나와서 박수를 치고 들어간다",
+   "ja": {
+    "summary": "バンビがチャレンジを踊るたびに制作陣が応援グッズまで持って出て拍手する",
+    "keywords": [
+     "チャレンジ",
+     "うちわ",
+     "拍手",
+     "制作陣"
+    ],
+    "queries": [
+     "バンビ チャレンジ 拍手",
+     "バンビ 制作陣"
+    ]
+   },
+   "en": {
+    "summary": "Every time Bamby dances a challenge, staff pop out with cheering signs to applaud and rush back out",
+    "keywords": [
+     "challenge",
+     "cheering signs",
+     "staff",
+     "applause"
+    ],
+    "queries": [
+     "Bamby staff cheering",
+     "Bamby challenge"
+    ]
+   },
+   "tw": {
+    "summary": "斑比每跳一次挑戰，製作組就拿著應援板衝出來拍手再躲回去",
+    "keywords": [
+     "挑戰",
+     "應援板",
+     "鼓掌",
+     "製作組"
+    ],
+    "queries": [
+     "斑比 應援板",
+     "斑比 挑戰鼓掌"
+    ]
+   }
+  },
+  {
+   "start": 6545,
+   "ko": "밤비가 얼굴이 빨개지는 것은 혈액순환이 잘 되는 좋은 일이라고 우긴다",
+   "ja": {
+    "summary": "バンビが顔が赤くなるのは血行が良い証拠で、いいことだと言い張る",
+    "keywords": [
+     "血行促進",
+     "赤面"
+    ],
+    "queries": [
+     "バンビ 血行",
+     "バンビ 赤面 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Bamby insists turning red in the face is actually a healthy sign of great blood circulation",
+    "keywords": [
+     "blood circulation",
+     "blushing",
+     "excuse"
+    ],
+    "queries": [
+     "Bamby blood circulation",
+     "Bamby blushing"
+    ]
+   },
+   "tw": {
+    "summary": "斑比硬拗說臉紅代表血液循環很好，是一件好事",
+    "keywords": [
+     "血液循環",
+     "臉紅"
+    ],
+    "queries": [
+     "斑比 血液循環",
+     "斑比 臉紅好事"
+    ]
+   }
+  },
+  {
+   "start": 6800,
+   "ko": "밤비가 포켓몬 게임을 하면서 포켓몬들에게 집을 만들어 주고 불 포켓몬은 은호 같다고 한다",
+   "ja": {
+    "summary": "バンビがポケモンゲームで家を作ってあげ、炎ポケモンをウノみたいだと言う",
+    "keywords": [
+     "ポケモン",
+     "ゲーム",
+     "家づくり"
+    ],
+    "queries": [
+     "バンビ ポケモン ゲーム",
+     "バンビ ウノ 炎"
+    ]
+   },
+   "en": {
+    "summary": "Playing a Pokémon game to build habitats, Bamby compares a fiery Pokémon to Eunho",
+    "keywords": [
+     "Pokemon",
+     "game",
+     "building"
+    ],
+    "queries": [
+     "Bamby Pokemon game",
+     "Pokemon like Eunho"
+    ]
+   },
+   "tw": {
+    "summary": "斑比玩寶可夢遊戲幫寶可夢蓋家，還說火系寶可夢很像銀虎",
+    "keywords": [
+     "寶可夢",
+     "遊戲",
+     "蓋家"
+    ],
+    "queries": [
+     "斑比 寶可夢遊戲",
+     "斑比 銀虎"
+    ]
+   }
+  },
+  {
+   "start": 8150,
+   "ko": "사진 찍는 시간에 제작진이 밤비의 얼굴이 하얗게 질려 간다고 한다",
+   "ja": {
+    "summary": "スクショタイムに制作陣から、バンビの顔が真っ白になっていくと言われる",
+    "keywords": [
+     "スクショタイム",
+     "顔",
+     "制作陣"
+    ],
+    "queries": [
+     "バンビ 顔が真っ白",
+     "バンビ スクショタイム"
+    ]
+   },
+   "en": {
+    "summary": "During screenshot time, the staff joke that Bamby’s face is turning pale from embarrassment",
+    "keywords": [
+     "screenshot time",
+     "face",
+     "staff"
+    ],
+    "queries": [
+     "Bamby turns pale",
+     "Bamby screenshot time"
+    ]
+   },
+   "tw": {
+    "summary": "到了截圖時間，製作組說斑比的臉正在慢慢變白",
+    "keywords": [
+     "截圖時間",
+     "臉色",
+     "製作組"
+    ],
+    "queries": [
+     "斑比 臉變白",
+     "斑比 截圖時間"
+    ]
+   }
+  }
+ ]
+}
