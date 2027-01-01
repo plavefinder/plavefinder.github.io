@@ -127,7 +127,7 @@
    "start": 410,
    "ko": "예준이 노아와 은호를 먼저 데려왔으니 자기가 먼저라고 은호가 끝까지 우기자 하민과 예준이 저번 방송을 끝까지 안 본 거 아니냐고 의심한다",
    "ja": {
-    "summary": "イェジュンがノアと自分を先に連れてきたのだから自分が先だとウノが言い張り、2人が前回の配信を最後まで見ていないのではと疑う",
+    "summary": "イェジュンがノアと自分を先に連れてきたのだから自分が先だとウノが言い張り、ハミンとイェジュンが前回の配信を最後まで見ていないのではと疑う",
     "keywords": [
      "公開順",
      "言い張る"
@@ -138,7 +138,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun recruited Noah and me first, so I came first, Eunho insists. You didn’t watch the last stream to the end, did you? the other two suspect",
+    "summary": "Yejun recruited Noah and me first, so I came first, Eunho insists. You didn’t watch the last stream to the end, did you? ask Hamin and Yejun",
     "keywords": [
      "reveal order",
      "insisting"
@@ -149,7 +149,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎堅持藝俊先帶來的是諾亞和自己，所以自己比較早，被兩人懷疑上次直播根本沒看完",
+    "summary": "銀虎堅持藝俊先帶來的是諾亞和自己，所以自己比較早，被河玟和藝俊懷疑上次直播根本沒看完",
     "keywords": [
      "公開順序",
      "硬拗"
@@ -175,7 +175,7 @@
     ]
    },
    "en": {
-    "summary": "Does Eunho dye his roots? It grows in two-tone naturally, he says. Gray hairs, then? I’m twenty, I don’t get those! he retorts",
+    "summary": "Does Eunho dye his roots? asks Hamin. It grows in two-tone naturally, he says. Gray hairs, then? I’m twenty, I don’t get those! he retorts",
     "keywords": [
      "two-tone hair",
      "gray hair"
@@ -634,7 +634,7 @@
    "start": 1854,
    "ko": "공포 영화를 못 보는 예준이 옆에 누가 있으면 괜찮다며 눈 감고 영화를 들으러 가겠다고 하자 하민이 안대를 끼자고 한다",
    "ja": {
-    "summary": "怖い映画が苦手なイェジュンが、誰かが隣にいれば大丈夫だと言い、目をつぶって映画を聞きに行くと話す",
+    "summary": "怖い映画が苦手なイェジュンが、誰かが隣にいれば大丈夫だと言い、目をつぶって映画を聞きに行くと話すと、ハミンがアイマスクを着けようと言う",
     "keywords": [
      "怖い映画",
      "目をつぶる"
@@ -1184,7 +1184,7 @@
     ]
    },
    "en": {
-    "summary": "Winless, Yejun makes a bold statement. Honestly, it’s the console’s fault. The other two tease him as the bonus rounds go on",
+    "summary": "Winless, Yejun makes a bold statement. Honestly, it’s the console’s fault. Hamin and Eunho tease him as the bonus rounds go on",
     "keywords": [
      "blaming the console",
      "excuse"
@@ -1195,7 +1195,7 @@
     ]
    },
    "tw": {
-    "summary": "一局都沒贏的藝俊發表大膽言論，說老實講是遊戲機的問題，被兩人調侃，加賽繼續進行",
+    "summary": "一局都沒贏的藝俊發表大膽言論，說老實講是遊戲機的問題，被河玟和銀虎調侃，加賽繼續進行",
     "keywords": [
      "怪遊戲機",
      "藉口"

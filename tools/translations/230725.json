@@ -87,7 +87,7 @@
    "start": 274,
    "ko": "안무 영상에서 혼자 튄다는 말에 은호가 하루 연습한 게 올라간 거라고 변명하지만 밤비에게 예준은 하루 더 한 것도 아니라고 지적받는다",
    "ja": {
-    "summary": "振り付け動画で目立っていると言われ、ウノが1日練習したものが上がったのだと言い訳し、バンビに言い訳その1だとからかわれる",
+    "summary": "振り付け動画で目立っていると言われたウノが、1日練習しただけの映像だと言い訳するが、バンビにイェジュンもそれ以上練習していないと指摘される",
     "keywords": [
      "振り付け動画",
      "言い訳"
@@ -98,7 +98,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho blames the dance practice video on having had just one day to learn it, which gets filed as excuse number one",
+    "summary": "Told he sticks out in the dance practice video, Eunho blames having had just one day to learn it. Yejun didn’t get any longer, Bamby points out",
     "keywords": [
      "dance practice",
      "excuse"
@@ -109,7 +109,7 @@
     ]
    },
    "tw": {
-    "summary": "被說編舞影片裡特別顯眼，銀虎辯稱那是只練一天就拍的，被斑比吐槽是藉口之一",
+    "summary": "被說編舞影片裡特別顯眼，銀虎辯稱只練了一天，斑比指出藝俊也沒有多練一天",
     "keywords": [
      "編舞影片",
      "藉口"
@@ -690,7 +690,7 @@
    "start": 1783,
    "ko": "단골 칼국숫집 사장님이 아들 왔냐고 부르며 국물이 넘칠 만큼 바지락을 준다는 은호에게 예준과 밤비가 이제 못 가겠다고 웃는다",
    "ja": {
-    "summary": "行きつけの店の社長が「息子よ来たか」と言って汁があふれるほどアサリをくれると話すウノに、もう行けないねとみんなが笑う",
+    "summary": "行きつけの店の社長が「息子よ来たか」と言って汁があふれるほどアサリをくれると話すウノに、イェジュンとバンビがもう行けないねと笑う",
     "keywords": [
      "常連",
      "社長"
@@ -701,7 +701,7 @@
     ]
    },
    "en": {
-    "summary": "The owner of his kalguksu place calls him “son” and piles on clams till the bowl overflows, Eunho claims, and the others say he can’t go back now",
+    "summary": "The owner of his kalguksu place calls him “son” and piles on clams till the bowl overflows, Eunho claims. Yejun and Bamby say he can’t go back now",
     "keywords": [
      "regular",
      "restaurant owner"
@@ -712,7 +712,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說常去的刀削麵店老闆會叫他「兒子來啦」，蛤蜊多到湯都滿出來，大家笑說這下不能再去了",
+    "summary": "銀虎說常去的刀削麵店老闆會叫他「兒子來啦」，蛤蜊多到湯都滿出來，藝俊和斑比笑說這下不能再去了",
     "keywords": [
      "熟客",
      "老闆"

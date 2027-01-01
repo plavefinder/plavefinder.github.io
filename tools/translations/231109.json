@@ -210,7 +210,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun explains that recorded audio is closer to how others hear you than your own ears",
+    "summary": "Yejun explains to Hamin that recorded audio is closer to how others hear you than what you hear yourself",
     "keywords": [
      "recording",
      "voice",
@@ -500,7 +500,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人驚訝光聊天就過了26分鐘，接著轉向釣魚話題",
+    "summary": "藝俊和河玟驚訝光聊天就過了26分鐘",
     "keywords": [
      "26分鐘",
      "聊天",
@@ -580,7 +580,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人用公司的Nintendo Switch準備《集合啦！動物森友會》",
+    "summary": "藝俊和河玟用公司的Nintendo Switch準備《集合啦！動物森友會》",
     "keywords": [
      "Nintendo Switch",
      "公司",
@@ -703,7 +703,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人打算逛逛Yangyang島，先從河玟的房間介紹起",
+    "summary": "藝俊和河玟打算逛逛Yangyang島，先從河玟的房間介紹起",
     "keywords": [
      "Yangyang島",
      "逛島",
@@ -718,9 +718,9 @@
   },
   {
    "start": 1928,
-   "ko": "예준과 하민이 게임 속 스파이더맨 옷을 직접 디자인했다고 설명한다",
+   "ko": "하민이 게임 속 스파이더맨 옷을 직접 디자인했다고 자랑하자 예준이 자기 것도 만들어 달라고 한다",
    "ja": {
-    "summary": "イェジュンとハミンがゲーム内のスパイダーマン服を自作したと説明する",
+    "summary": "ハミンがゲームの中のスパイダーマンの服を自分でデザインしたと自慢し、イェジュンが自分の分も作ってほしいと頼む",
     "keywords": [
      "スパイダーマン",
      "服",
@@ -728,12 +728,12 @@
      "あつ森"
     ],
     "queries": [
-     "ハミン スパイダーマン デザイン",
-     "イェジュン スパイダーマン 服"
+     "ハミン スパイダーマン",
+     "ハミン 服"
     ]
    },
    "en": {
-    "summary": "Hamin shows off his custom Spider-Man outfit design as they visit Nook’s shop",
+    "summary": "Hamin shows off the Spider-Man outfit he designed in the game, and Yejun asks for one too",
     "keywords": [
      "Spider-Man",
      "outfit",
@@ -741,12 +741,12 @@
      "Animal Crossing"
     ],
     "queries": [
-     "Hamin Spider-Man design",
-     "Yejun outfit"
+     "Hamin Spider-Man",
+     "Hamin outfit"
     ]
    },
    "tw": {
-    "summary": "兩人說明遊戲裡的蜘蛛人服裝是自己設計的，順便逛商店",
+    "summary": "河玟炫耀自己在遊戲裡設計的蜘蛛人服裝，藝俊也拜託他幫忙做一件",
     "keywords": [
      "蜘蛛人",
      "服裝",
@@ -754,8 +754,8 @@
      "動森"
     ],
     "queries": [
-     "河玟 蜘蛛人 設計",
-     "藝俊 蜘蛛人 服裝"
+     "河玟 蜘蛛人",
+     "河玟 服裝"
     ]
    }
   },
@@ -912,7 +912,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人搞不清楚家門位置與動線，進屋後還聊起擺設",
+    "summary": "藝俊和河玟搞不清楚家在哪裡，進屋後還聊起擺設",
     "keywords": [
      "家",
      "路線",
@@ -955,7 +955,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人開玩笑說下雨天在外面解決剛好自然淨化",
+    "summary": "藝俊和河玟開玩笑說下雨天就在外面上廁所",
     "keywords": [
      "下雨",
      "廁所",
@@ -1078,7 +1078,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人確認釣上來的魚名與體型，互相搶大魚",
+    "summary": "藝俊和河玟確認釣上來的魚名與體型",
     "keywords": [
      "釣魚",
      "魚",
@@ -1284,7 +1284,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人約定潛水對決，遇到海獺就算贏",
+    "summary": "藝俊和河玟約定潛水對決，遇到海獺就算贏",
     "keywords": [
      "海獺",
      "扇貝",
@@ -1364,7 +1364,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人追著氣泡抓到鮑魚，立刻想到鮑魚粥",
+    "summary": "藝俊和河玟追著氣泡抓到鮑魚，立刻想到鮑魚粥",
     "keywords": [
      "鮑魚",
      "氣泡",
@@ -1379,9 +1379,9 @@
   },
   {
    "start": 4588,
-   "ko": "예준과 하민이 굴을 넣은 매생이국밥 맛을 극찬한다",
+   "ko": "예준이 굴을 넣은 매생이국밥은 정말 맛있다고 극찬한다",
    "ja": {
-    "summary": "イェジュンとハミンがカキ入りメセンイクッパの味を絶賛する",
+    "summary": "イェジュンが、カキ入りのメセンイ（青のり）クッパは本当においしいと絶賛する",
     "keywords": [
      "カキ",
      "メセンイクッパ",
@@ -1389,12 +1389,12 @@
      "あつ森"
     ],
     "queries": [
-     "イェジュン カキ クッパ",
-     "ハミン 海 潜水"
+     "イェジュン カキ",
+     "イェジュン メセンイクッパ"
     ]
    },
    "en": {
-    "summary": "Yejun raves about maesaeng-i rice soup with oysters while chasing fast sea creatures",
+    "summary": "Yejun raves about maesaengi seaweed rice soup with oysters",
     "keywords": [
      "oyster",
      "rice soup",
@@ -1402,12 +1402,12 @@
      "Animal Crossing"
     ],
     "queries": [
-     "Yejun oyster soup",
-     "Hamin sea diving"
+     "Yejun oyster",
+     "Yejun rice soup"
     ]
    },
    "tw": {
-    "summary": "兩人邊追海產邊大讚加了牡蠣的海苔湯飯",
+    "summary": "藝俊大讚加了牡蠣的梅生苔湯飯真的超好吃",
     "keywords": [
      "牡蠣",
      "湯飯",
@@ -1415,8 +1415,8 @@
      "動森"
     ],
     "queries": [
-     "藝俊 牡蠣 湯飯",
-     "河玟 海 潛水"
+     "藝俊 牡蠣",
+     "藝俊 湯飯"
     ]
    }
   },
@@ -1450,7 +1450,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人抓到原本以為是章魚、快到不行的甜蝦",
+    "summary": "藝俊和河玟抓到原本以為是章魚、快到不行的甜蝦",
     "keywords": [
      "甜蝦",
      "章魚",
@@ -1493,7 +1493,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人發現來別島作客不能捐贈博物館，順勢演起短劇",
+    "summary": "藝俊和河玟問來別的島作客是不是不能捐贈博物館",
     "keywords": [
      "博物館",
      "捐贈",
@@ -1508,9 +1508,9 @@
   },
   {
    "start": 5002,
-   "ko": "예준과 하민이 멀리서 40분이나 걸려 왔다며 기름값이라도 빼 달라고 흥정한다",
+   "ko": "예준이 멀리서 40분이나 걸려 왔다며 기름값이라도 빼 달라고 하민에게 흥정한다",
    "ja": {
-    "summary": "イェジュンとハミンが40分かかったと言ってガソリン代だけでも値引き交渉する",
+    "summary": "イェジュンが、遠くから40分もかけて来たのだからガソリン代くらいまけてほしいとハミンに値切る",
     "keywords": [
      "ガソリン代",
      "40分",
@@ -1518,12 +1518,12 @@
      "あつ森"
     ],
     "queries": [
-     "イェジュン ガソリン代 値引き",
-     "ハミン 40分 取引"
+     "イェジュン ガソリン代",
+     "イェジュン 40分"
     ]
    },
    "en": {
-    "summary": "Yejun haggles to knock off gas money claiming the flight took 40 minutes",
+    "summary": "Yejun says the trip took 40 minutes and haggles with Hamin to at least knock off the gas money",
     "keywords": [
      "gas money",
      "40 minutes",
@@ -1531,12 +1531,12 @@
      "Animal Crossing"
     ],
     "queries": [
-     "Yejun gas haggle",
-     "Hamin 40-minute trade"
+     "Yejun gas money",
+     "Yejun 40 minutes"
     ]
    },
    "tw": {
-    "summary": "兩人演交易短劇，說飛了40分鐘想殺價扣油錢",
+    "summary": "藝俊說自己大老遠花了40分鐘過來，跟河玟殺價要求至少扣掉油錢",
     "keywords": [
      "油錢",
      "40分鐘",
@@ -1544,8 +1544,8 @@
      "動森"
     ],
     "queries": [
-     "藝俊 油錢 殺價",
-     "河玟 40分鐘 交易"
+     "藝俊 油錢",
+     "藝俊 40分鐘"
     ]
    }
   },
@@ -1579,7 +1579,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人確認有訪客時博物館暫停捐贈，改去逛水族區",
+    "summary": "藝俊和河玟得知有訪客時不能捐贈博物館",
     "keywords": [
      "博物館",
      "捐贈",
@@ -1659,7 +1659,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人往機場走時搞混哪位島民住誰家，邊聊抓氣球禮物",
+    "summary": "藝俊和河玟認出島民，說那是住在自己家的朋友",
     "keywords": [
      "島民",
      "家",
@@ -1674,9 +1674,9 @@
   },
   {
    "start": 5568,
-   "ko": "예준과 하민이 잠수복을 챙겨 간 게 아니라 입고 비행기를 탔다고 한다",
+   "ko": "하민이 잠수복을 들고 간 게 아니라 입고 비행기를 탔다고 하자 예준이 당황한다",
    "ja": {
-    "summary": "イェジュンとハミンが潜水スーツは持参ではなく着たまま飛行機に乗ったと話す",
+    "summary": "ハミンが、ウェットスーツは持っていったのではなく着て飛行機に乗ったと言い、イェジュンを戸惑わせる",
     "keywords": [
      "潜水スーツ",
      "飛行機",
@@ -1684,12 +1684,12 @@
      "あつ森"
     ],
     "queries": [
-     "ハミン 潜水スーツ 飛行機",
-     "イェジュン 着用 帰島"
+     "ハミン 潜水スーツ",
+     "ハミン 飛行機"
     ]
    },
    "en": {
-    "summary": "Hamin says he wore his wetsuit onto the plane rather than packing it before returning home",
+    "summary": "Hamin says he didn’t carry the wetsuit, he wore it onto the plane, baffling Yejun",
     "keywords": [
      "wetsuit",
      "plane",
@@ -1697,12 +1697,12 @@
      "Animal Crossing"
     ],
     "queries": [
-     "Hamin wetsuit plane",
-     "Yejun return"
+     "Hamin wetsuit",
+     "Hamin plane"
     ]
    },
    "tw": {
-    "summary": "河玟說潛水衣不是用提的而是直接穿去搭飛機，隨後回島",
+    "summary": "河玟說潛水衣不是用提的，而是直接穿著上飛機，讓藝俊傻眼",
     "keywords": [
      "潛水衣",
      "飛機",
@@ -1710,8 +1710,8 @@
      "動森"
     ],
     "queries": [
-     "河玟 潛水衣 飛機",
-     "藝俊 回島 動森"
+     "河玟 潛水衣",
+     "河玟 飛機"
     ]
    }
   },

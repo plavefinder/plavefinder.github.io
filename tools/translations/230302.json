@@ -392,9 +392,9 @@
   },
   {
    "start": 1103,
-   "ko": "노아와 은호가 예준에 이어 은호 특유의 춤 동작을 비교한다",
+   "ko": "노아와 은호가 예준의 춤은 삐걱삐걱, 은호의 춤은 덩실덩실한 느낌이라고 비교한다",
    "ja": {
-    "summary": "ノアとウノ、イェジュンとウノの独特な動きを踊り比べ",
+    "summary": "ノアとウノが、イェジュンのダンスはギシギシ、ウノのダンスはゆらゆら浮かれた感じだと比べる",
     "keywords": [
      "独特な動き",
      "踊り比べ",
@@ -406,7 +406,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Eunho compare Eunho’s signature moves with Yejun’s dance style",
+    "summary": "Noah and Eunho compare dance styles: Yejun’s is creaky, while Eunho’s has a merry bounce",
     "keywords": [
      "signature moves",
      "dance style",
@@ -418,7 +418,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎接著比較銀虎獨特的舞蹈動作",
+    "summary": "諾亞和銀虎比較舞風，說藝俊跳起來嘎吱嘎吱，銀虎則是手舞足蹈的感覺",
     "keywords": [
      "比較",
      "舞蹈動作",

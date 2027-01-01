@@ -86,7 +86,7 @@
    "start": 267,
    "ko": "노아와 예준이 녹음 소통의 줄임말 녹소를 묻자 모르는 은호와 밤비 쪽에서 녹말가루 소분하기라는 답이 나온다",
    "ja": {
-    "summary": "録音トークの略語「ノクソ」を知っているかと聞かれ、わからないメンバーから「片栗粉の小分け」という答えが出る",
+    "summary": "イェジュンとノアが録音トークの略語「ノクソ」を知っているかと聞くと、わからないウノとバンビの側から「片栗粉の小分け」という答えが出る",
     "keywords": [
      "略語クイズ",
      "珍回答"
@@ -97,7 +97,7 @@
     ]
    },
    "en": {
-    "summary": "Do they know “nokso,” short for recording talk? One guess is dividing up starch powder",
+    "summary": "Do Eunho and Bamby know “nokso,” short for recording talk? ask Yejun and Noah. One guess is dividing up starch powder",
     "keywords": [
      "abbreviation",
      "wrong answer"
@@ -108,7 +108,7 @@
     ]
    },
    "tw": {
-    "summary": "被問知不知道「錄音談話」的縮寫nokso，不懂的成員答說是「分裝太白粉」",
+    "summary": "藝俊和諾亞問知不知道「錄音談話」的縮寫nokso，不懂的銀虎和斑比那邊冒出「分裝太白粉」的答案",
     "keywords": [
      "縮寫",
      "神回答"
@@ -200,7 +200,7 @@
    "start": 635,
    "ko": "서울 이름이라고 우기는 봉구에 봉구비어까지 언급되자 테라를 잘 모른다던 은호가 봉구비어에서 테라를 마시냐는 말장난에 엮인다",
    "ja": {
-    "summary": "ソウルの名前だと言い張るボングに居酒屋「ポングビア」まで登場し、ビールの「テラ」と掛けたダジャレが飛び出す",
+    "summary": "ソウルの名前だと言い張るボングに居酒屋「ポングビア」まで登場し、テラをよく知らないと言っていたウノがビールの「テラ」を飲むのかというダジャレに巻き込まれる",
     "keywords": [
      "ボング",
      "ダジャレ"
@@ -211,7 +211,7 @@
     ]
    },
    "en": {
-    "summary": "Bonggu is a Seoul name, he insists. Up comes the pub Bonggu Beer, and a pun on Terra, both their word for Earth and a beer",
+    "summary": "Bonggu is a Seoul name, he insists. Up comes the pub Bonggu Beer, and Eunho, who claimed not to know Terra well, gets roped into a pun on Terra, the beer",
     "keywords": [
      "Bonggu",
      "pun"
@@ -222,7 +222,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比堅稱Bonggu是首爾的名字，話題扯到酒館Bonggu Beer，還玩起Terra既是地球又是啤酒的哏",
+    "summary": "斑比堅稱Bonggu是首爾的名字，話題扯到酒館Bonggu Beer，說不太了解Terra的銀虎也被捲進啤酒「Terra」的諧音哏",
     "keywords": [
      "Bonggu",
      "諧音梗"
@@ -1594,7 +1594,7 @@
    "start": 5657,
    "ko": "하민의 영어 발음 때문에 가사의 스토리를 이야기로 바꿀까 고민한 예준 이야기가 나오자 하민은 메이플 스토리만 했는데 발음이 어때서라고 억울해한다",
    "ja": {
-    "summary": "ハミンの英語の発音のせいで歌詞の「ストーリー」を変えようか悩んだ話が出て、ハミンは「メイプルストーリー」をやってきたのに発音のどこが悪いのかと悔しがる",
+    "summary": "ハミンの英語の発音のせいでイェジュンが歌詞の「ストーリー」を変えようか悩んだ話が出て、ハミンは「メイプルストーリー」をやってきたのに発音のどこが悪いのかと悔しがる",
     "keywords": [
      "「ストーリー」の発音",
      "「メイプルストーリー」"
@@ -1708,7 +1708,7 @@
    "start": 6029,
    "ko": "밤비가 은호에게 빌려준 옷이 주문한 나이키 반바지였다고 밝힌다",
    "ja": {
-    "summary": "バンビ、貸した服が注文したNikeの短パンだったと明かす",
+    "summary": "バンビが、ウノに貸した服は注文したNikeの短パンだったと明かす",
     "keywords": [
      "Nikeの短パン",
      "Nike",
@@ -1720,7 +1720,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby reveals the borrowed clothing was Nike shorts he had ordered",
+    "summary": "Bamby reveals the clothes he lent Eunho were Nike shorts he had ordered",
     "keywords": [
      "Nike shorts",
      "Nike",
@@ -1732,7 +1732,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比透露借出去的是訂購的Nike短褲",
+    "summary": "斑比透露借給銀虎的是自己訂購的Nike短褲",
     "keywords": [
      "Nike短褲",
      "Nike",
