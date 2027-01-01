@@ -474,9 +474,9 @@
   },
   {
    "start": 962,
-   "ko": "지난번에 1절만 부른 게 아쉬워 다시 준비한 곡을 소개한다",
+   "ko": "예준이 지난번에 1절만 불러 아쉬웠던 10cm의 스토커를 다시 준비해 부른다",
    "ja": {
-    "summary": "イェジュンが前回は1番だけで心残りだった10CMの「Stalker」を再び用意",
+    "summary": "イェジュンが前回1番だけで心残りだった10CMの「Stalker」をもう一度用意して歌う",
     "keywords": [
      "ストーカー",
      "10CM",
@@ -488,7 +488,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun brings back 10CM’s Stalker after only getting to sing the first verse last time",
+    "summary": "Yejun sings 10CM’s Stalker again after only getting through one verse last time",
     "keywords": [
      "Stalker",
      "10CM",
@@ -500,7 +500,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊上次只唱了第一段覺得可惜，這次又準備了10CM的〈Stalker〉",
+    "summary": "藝俊上次只唱一段覺得可惜，這次重新準備並演唱10CM的〈Stalker〉",
     "keywords": [
      "跟蹤狂",
      "10CM",
@@ -514,9 +514,9 @@
   },
   {
    "start": 1242,
-   "ko": "멋있게 들려주고 싶어 많이 연습했다며 노래를 들려준 기쁨을 전한다",
+   "ko": "예준이 10cm의 스토커를 멋있게 들려주려고 연습을 많이 했다며 부르게 되어 행복하다고 한다",
    "ja": {
-    "summary": "イェジュン、かっこよく歌いたくて猛練習し、披露できた喜びを語る",
+    "summary": "イェジュンが10CMの「Stalker」をかっこよく歌いたくて猛練習し、披露できて幸せだと話す",
     "keywords": [
      "カバー",
      "10CM",
@@ -528,7 +528,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun is glad he finally got to sing the song he practiced so hard to nail",
+    "summary": "Yejun says he practiced 10CM’s Stalker a lot to sing it well and is happy he finally could",
     "keywords": [
      "cover",
      "10CM",
@@ -540,7 +540,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊為了帥氣獻唱下苦功練習，很開心終於能唱給大家聽",
+    "summary": "藝俊說為了帥氣演唱10CM的〈Stalker〉苦練許久，能唱給大家聽很幸福",
     "keywords": [
      "翻唱",
      "10CM",
@@ -554,10 +554,50 @@
    }
   },
   {
-   "start": 1435,
-   "ko": "첫 방송에서 짧게 불렀던 곡이라며 다음 노래 제목을 맞혀 보라고 한다",
+   "start": 1283,
+   "ko": "예준이 귀에서 꿀이 흐르고 심장이 안 뛴다는 댓글에 약을 처방하다가 오늘 약국은 문을 닫았다고 한다",
    "ja": {
-    "summary": "イェジュン、初配信で少し歌った曲だとヒントを出し曲名クイズ",
+    "summary": "耳から蜜が流れる、心臓が止まったというコメントに薬を処方していたイェジュンが、今日の薬局は閉店と言う",
+    "keywords": [
+     "薬局",
+     "処方",
+     "心臓"
+    ],
+    "queries": [
+     "イェジュン 薬局",
+     "イェジュン 処方"
+    ]
+   },
+   "en": {
+    "summary": "Yejun prescribes medicine for fans with honey in their ears and stopped hearts, then says the pharmacy is closed",
+    "keywords": [
+     "pharmacy",
+     "prescription",
+     "heart"
+    ],
+    "queries": [
+     "Yejun pharmacy",
+     "Yejun prescription"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲說耳朵流蜜、心臟停了，藝俊忙著開藥，最後說今天藥局打烊",
+    "keywords": [
+     "藥局",
+     "開藥",
+     "心臟"
+    ],
+    "queries": [
+     "藝俊 藥局",
+     "藝俊 開藥"
+    ]
+   }
+  },
+  {
+   "start": 1435,
+   "ko": "예준이 첫 방송에서 짧게 불렀던 곡이라고 힌트를 주고 폴킴의 너를 만나를 끝까지 부르기로 한다",
+   "ja": {
+    "summary": "イェジュンが初配信で少し歌った曲とヒントを出し、ポール・キムの「Me After You」をフルで歌うことに",
     "keywords": [
      "曲名クイズ",
      "Paul Kim",
@@ -569,7 +609,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun invites fans to guess the next song, one he sang briefly on his first stream",
+    "summary": "Yejun hints it’s a song he sang briefly on his first stream, then goes for all of Paul Kim’s Me After You",
     "keywords": [
      "song quiz",
      "Paul Kim",
@@ -581,7 +621,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊提示首播時唱過一小段，請大家猜下一首歌名",
+    "summary": "藝俊提示是首播唱過一小段的歌，決定完整演唱Paul Kim的〈Me After You〉",
     "keywords": [
      "猜歌",
      "Paul Kim",
@@ -596,7 +636,7 @@
   },
   {
    "start": 1701,
-   "ko": "커버를 마치고 다음에 듣고 싶은 곡을 댓글로 받는다",
+   "ko": "예준이 폴킴의 너를 만나를 부른 뒤 다음에 듣고 싶은 곡을 댓글로 받는다",
    "ja": {
     "summary": "イェジュンがポール・キムの「Me After You」を歌い終え、次に聴きたい曲をコメントで募集",
     "keywords": [
@@ -611,7 +651,7 @@
     ]
    },
    "en": {
-    "summary": "After covering Paul Kim’s Me After You, Yejun takes requests for his next song",
+    "summary": "After singing Paul Kim’s Me After You, Yejun takes requests for his next song",
     "keywords": [
      "Paul Kim",
      "Me After You",
@@ -623,7 +663,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊翻唱完Paul Kim的〈Me After You〉，請大家留言點下次想聽的歌",
+    "summary": "藝俊唱完Paul Kim的〈Me After You〉，請大家留言點下次想聽的歌",
     "keywords": [
      "Paul Kim",
      "Me After You",
@@ -677,9 +717,9 @@
   },
   {
    "start": 1943,
-   "ko": "다음 방송 아이디어로 먹방과 공포 게임이 올라온다",
+   "ko": "예준이 무서운 영상은 잘 못 보지만 팬들이 원하면 공포 게임도 연습해서 해 보겠다고 한다",
    "ja": {
-    "summary": "イェジュン、次回の候補にモッパンとホラーゲームが挙がる",
+    "summary": "怖い映像は苦手なイェジュンが、ファンが望むなら練習してホラーゲームもやってみると言う",
     "keywords": [
      "モッパン",
      "ホラーゲーム"
@@ -690,7 +730,7 @@
     ]
    },
    "en": {
-    "summary": "Viewers suggest a mukbang or a horror game for Yejun’s next stream",
+    "summary": "Yejun isn’t good with scary videos but says he’ll practice and try a horror game if fans want it",
     "keywords": [
      "mukbang",
      "horror game"
@@ -701,7 +741,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊的觀眾提議下次開吃播或玩恐怖遊戲",
+    "summary": "藝俊說不太敢看恐怖影片，但粉絲想看的話會練習玩恐怖遊戲",
     "keywords": [
      "吃播",
      "恐怖遊戲"
@@ -1097,7 +1137,7 @@
   },
   {
    "start": 2553,
-   "ko": "센치할 때 들을 곡으로 본인이 부른 버전을 추천한다",
+   "ko": "예준이 센치할 때 들을 노래로 자기가 부른 10cm의 스토커를 추천한다",
    "ja": {
     "summary": "イェジュンがセンチな気分の時には自分が歌った10CMの「Stalker」をおすすめ",
     "keywords": [

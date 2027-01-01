@@ -252,9 +252,9 @@
   },
   {
    "start": 788,
-   "ko": "하루 차이면 95퍼센트 맞혔다는 주장에 아예 모르는 것보다 더 얄밉다고 한다",
+   "ko": "예준이 생일을 하루 틀린 건 95퍼센트 맞힌 거라고 하자 노아가 차라리 아예 모르는 게 낫다고 한다",
    "ja": {
-    "summary": "ノア、誕生日を1日外して95％正解と言い張る方が、知らないより腹が立つと反論",
+    "summary": "誕生日を1日外したのは95％正解だと言うイェジュンに、ノアがいっそ知らない方がましと返す",
     "keywords": [
      "95％",
      "プロフィール"
@@ -265,7 +265,7 @@
     ]
    },
    "en": {
-    "summary": "Noah says claiming 95% credit for missing his birthday by a day is worse than not knowing it",
+    "summary": "Yejun claims missing the birthday by a day is 95% right, and Noah says not knowing at all would be better",
     "keywords": [
      "95%",
      "profile"
@@ -276,7 +276,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞說生日差一天還硬說答對95%，比完全不知道更氣人",
+    "summary": "藝俊說生日差一天算答對95%，諾亞說乾脆完全不知道還比較好",
     "keywords": [
      "95%",
      "個人檔案",
@@ -643,6 +643,46 @@
    }
   },
   {
+   "start": 1674,
+   "ko": "노아가 올림피아와 빌보드 중 고르라는 건 엄마가 좋아 아빠가 좋아와 같은 질문이라고 한다",
+   "ja": {
+    "summary": "オリンピアかビルボードかを聞かれたノアが、ママとパパどっちが好きと同じ質問だと言う",
+    "keywords": [
+     "オリンピア",
+     "ビルボード",
+     "運動"
+    ],
+    "queries": [
+     "ノア オリンピア",
+     "ノア ビルボード"
+    ]
+   },
+   "en": {
+    "summary": "Asked to choose Olympia or Billboard, Noah says it’s like asking whether he prefers mom or dad",
+    "keywords": [
+     "Olympia",
+     "Billboard",
+     "workout"
+    ],
+    "queries": [
+     "Noah Olympia",
+     "Noah Billboard"
+    ]
+   },
+   "tw": {
+    "summary": "被問奧林匹亞賽還是Billboard，諾亞說這就像問喜歡媽媽還是爸爸",
+    "keywords": [
+     "奧林匹亞賽",
+     "Billboard",
+     "運動"
+    ],
+    "queries": [
+     "諾亞 奧林匹亞賽",
+     "諾亞 Billboard"
+    ]
+   }
+  },
+  {
    "start": 1811,
    "ko": "노아는 관리 때문만이 아니라 맛도 튀긴 것보다 구운 치킨이 좋다고 한다",
    "ja": {
@@ -764,9 +804,9 @@
   },
   {
    "start": 2201,
-   "ko": "생일에 이어 혈액형도 비염으로 외우면서 묘한 암기 문장이 완성된다",
+   "ko": "노아가 예준의 B형을 비염으로 외우면서 9월 12일 생일과 합쳐 비염 걸린 십이지장이 된다",
    "ja": {
-    "summary": "ノア、イェジュンの誕生日の覚え方にB型と鼻炎（韓国語の語呂合わせ）も加える",
+    "summary": "ノアがイェジュンのB型を鼻炎（韓国語の語呂合わせ）で覚え、9月12日と合わせて鼻炎の十二指腸になる",
     "keywords": [
      "鼻炎",
      "プロフィール",
@@ -781,7 +821,7 @@
     ]
    },
    "en": {
-    "summary": "Noah adds a Korean pun on rhinitis to remember Yejun’s type B blood, completing the birthday mnemonic",
+    "summary": "Noah remembers Yejun’s type B as “rhinitis,” a Korean pun, making his September 12 mnemonic a duodenum with rhinitis",
     "keywords": [
      "rhinitis",
      "profile",
@@ -797,7 +837,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞又用鼻炎的韓文諧音記藝俊的B型血，湊成奇妙的生日口訣",
+    "summary": "諾亞用鼻炎的韓文諧音記藝俊的B型，和9月12日合成「得鼻炎的十二指腸」",
     "keywords": [
      "鼻炎",
      "個人檔案",
@@ -895,39 +935,42 @@
    }
   },
   {
-   "start": 2444,
-   "ko": "피아노는 특기보다 취미에 가깝다고 구분한다",
+   "start": 2372,
+   "ko": "노아가 예준이 피아노를 잘 치는 줄 알았는데 예준은 자동 연주에 맞춰 치는 척한 거라고 밝힌다",
    "ja": {
-    "summary": "イェジュン、ピアノは特技より趣味と区別",
+    "summary": "ノアはイェジュンがピアノ上手だと思っていたが、イェジュンは自動演奏に合わせて弾くふりをしただけと明かす",
     "keywords": [
      "ピアノ",
-     "プロフィール"
+     "弾くふり",
+     "ベートーベン"
     ],
     "queries": [
      "イェジュン ピアノ",
-     "イェジュン ピアノ プロフィール"
+     "イェジュン 弾くふり"
     ]
    },
    "en": {
-    "summary": "Yejun calls piano more of a hobby than a specialty",
+    "summary": "Noah thought Yejun was great at piano, but Yejun admits he was only pretending along to auto-play",
     "keywords": [
      "piano",
-     "profile"
+     "pretending",
+     "Beethoven"
     ],
     "queries": [
      "Yejun piano",
-     "Yejun piano profile"
+     "Yejun pretending"
     ]
    },
    "tw": {
-    "summary": "藝俊說鋼琴算興趣多過專長",
+    "summary": "諾亞以為藝俊很會彈鋼琴，藝俊坦承只是跟著自動演奏假裝在彈",
     "keywords": [
      "鋼琴",
-     "個人檔案"
+     "假裝彈琴",
+     "貝多芬"
     ],
     "queries": [
      "藝俊 鋼琴",
-     "藝俊 鋼琴 個人檔案"
+     "藝俊 假裝彈琴"
     ]
    }
   },
@@ -1690,10 +1733,50 @@
    }
   },
   {
-   "start": 4385,
-   "ko": "양손으로 피스를 따라 하다가 황소 같다는 반응이 나온다",
+   "start": 4305,
+   "ko": "예준과 노아가 체리피스가 뭔지 몰라서 체리를 먹고 피스를 하는 거냐며 이것저것 해 본다",
    "ja": {
-    "summary": "イェジュン＆ノア、両手ピースをまねすると雄牛みたいと言われる",
+    "summary": "チェリーピースを知らないイェジュンとノアが、チェリーを食べてピースするのかとあれこれ試す",
+    "keywords": [
+     "チェリーピース",
+     "ポーズ",
+     "ギャルピース"
+    ],
+    "queries": [
+     "イェジュン チェリーピース",
+     "イェジュン ポーズ"
+    ]
+   },
+   "en": {
+    "summary": "Not knowing what a “cherry peace” is, Yejun and Noah try everything, even eating a cherry and then posing",
+    "keywords": [
+     "cherry peace",
+     "pose",
+     "gyaru peace"
+    ],
+    "queries": [
+     "Yejun cherry peace",
+     "Yejun pose"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和諾亞不知道什麼是櫻桃比YA，猜是吃完櫻桃再比YA，試了各種姿勢",
+    "keywords": [
+     "櫻桃比YA",
+     "姿勢",
+     "辣妹比YA"
+    ],
+    "queries": [
+     "藝俊 櫻桃比YA",
+     "藝俊 姿勢"
+    ]
+   }
+  },
+  {
+   "start": 4385,
+   "ko": "예준과 노아가 갸루피스를 양손으로 따라 하다가 황소 같다고 한다",
+   "ja": {
+    "summary": "イェジュンとノアがギャルピースを両手でまねして、雄牛みたいだと言う",
     "keywords": [
      "両手ピース",
      "雄牛",
@@ -1706,7 +1789,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Noah try the double peace sign and get compared to a bull",
+    "summary": "Yejun and Noah try the gyaru peace sign with both hands and say it looks like a bull",
     "keywords": [
      "double peace sign",
      "bull",
@@ -1719,7 +1802,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞模仿雙手比YA被說像公牛",
+    "summary": "藝俊和諾亞用雙手學辣妹比YA，說看起來像公牛",
     "keywords": [
      "雙手比YA",
      "公牛",

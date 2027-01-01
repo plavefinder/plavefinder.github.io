@@ -81,9 +81,9 @@
   },
   {
    "start": 378,
-   "ko": "라면 먹는다는 채팅에 가장 좋아하는 라면과 맛을 고른다",
+   "ko": "예준이 가장 좋아하는 라면으로 진라면 매운맛을 꼽는다",
    "ja": {
-    "summary": "イェジュンがラーメンの話題で一番好きなのはジンラーメンの辛口と回答",
+    "summary": "イェジュンが一番好きなラーメンにジンラーメンの辛口を挙げる",
     "keywords": [
      "ジンラーメン",
      "辛口"
@@ -94,7 +94,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun picks spicy Jin Ramen as his favorite after a viewer mentions eating instant noodles",
+    "summary": "Yejun names spicy Jin Ramen as his favorite instant noodles",
     "keywords": [
      "Jin Ramen",
      "spicy",
@@ -106,7 +106,7 @@
     ]
    },
    "tw": {
-    "summary": "看到觀眾在吃泡麵，藝俊說自己最愛辣味真拉麵",
+    "summary": "藝俊說自己最愛的泡麵是辣味真拉麵",
     "keywords": [
      "真拉麵",
      "辣味",
@@ -494,6 +494,46 @@
    }
   },
   {
+   "start": 1134,
+   "ko": "예준이 시험은 벼락치기 한다고 하자 어쩐지 나랑 결혼을 미루더라는 댓글이 달리고 조금 더 미뤄도 되냐고 묻는다",
+   "ja": {
+    "summary": "試験は一夜漬けだと言うイェジュンに「だから私との結婚を先延ばしに」とコメントが来て、もう少し延ばしていいかと聞く",
+    "keywords": [
+     "一夜漬け",
+     "結婚",
+     "先延ばし"
+    ],
+    "queries": [
+     "イェジュン 一夜漬け",
+     "イェジュン 結婚"
+    ]
+   },
+   "en": {
+    "summary": "Yejun admits he crams for exams, a fan says that’s why he keeps delaying their wedding, and he asks to delay a bit more",
+    "keywords": [
+     "cramming",
+     "marriage",
+     "procrastination"
+    ],
+    "queries": [
+     "Yejun cramming",
+     "Yejun marriage"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說考試都臨時抱佛腳，粉絲說難怪一直拖延跟我結婚，他問能不能再拖一下",
+    "keywords": [
+     "臨時抱佛腳",
+     "結婚",
+     "拖延"
+    ],
+    "queries": [
+     "藝俊 臨時抱佛腳",
+     "藝俊 結婚"
+    ]
+   }
+  },
+  {
    "start": 1194,
    "ko": "결정 자체를 미루기보다 일단 정하고 자주 수정하는 편이라고 설명한다",
    "ja": {
@@ -644,6 +684,46 @@
    }
   },
   {
+   "start": 1588,
+   "ko": "예준이 계획을 세우고 절차대로 미룬 다음 호다닥 해 버린다고 한다",
+   "ja": {
+    "summary": "イェジュンが計画を立て、手順どおり先延ばししてから一気に片づけると言う",
+    "keywords": [
+     "計画",
+     "先延ばし",
+     "一夜漬け"
+    ],
+    "queries": [
+     "イェジュン 計画",
+     "イェジュン 先延ばし"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he makes a plan, procrastinates by the book, then rushes through it all",
+    "keywords": [
+     "planning",
+     "procrastination",
+     "cramming"
+    ],
+    "queries": [
+     "Yejun planning",
+     "Yejun procrastination"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己會先訂計畫、按部就班拖延，最後再一口氣做完",
+    "keywords": [
+     "計畫",
+     "拖延",
+     "臨時抱佛腳"
+    ],
+    "queries": [
+     "藝俊 計畫",
+     "藝俊 拖延"
+    ]
+   }
+  },
+  {
    "start": 1627,
    "ko": "마지막에 몰아서 할 뿐 마감은 지킨다며 미루지 않기 챌린지를 고민한다",
    "ja": {
@@ -770,9 +850,9 @@
   },
   {
    "start": 1769,
-   "ko": "수호자 설명을 읽다가 이 정도면 됐다는 말과 완벽주의의 관계를 살핀다",
+   "ko": "예준이 수호자는 완벽주의라서 이 정도면 됐다는 말이 안 통한다는 설명을 읽고 정확하다고 한다",
    "ja": {
-    "summary": "イェジュン、擁護者の説明を読み「これで十分」と完璧主義の関係を考える",
+    "summary": "イェジュンが擁護者は完璧主義で「これで十分」が通じないという説明を読み、正確だと言う",
     "keywords": [
      "完璧主義",
      "MBTI",
@@ -784,7 +864,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun considers how “good enough” fits with perfectionism in the Defender profile",
+    "summary": "Yejun reads that perfectionist Defenders never settle for “good enough” and says it’s spot on",
     "keywords": [
      "perfectionism",
      "MBTI",
@@ -797,7 +877,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊讀守衛者介紹，思考「這樣就好」和完美主義的關係",
+    "summary": "藝俊讀到守衛者是完美主義、不接受「這樣就好」，直說很準",
     "keywords": [
      "完美主義",
      "MBTI",
@@ -810,10 +890,50 @@
    }
   },
   {
-   "start": 1896,
-   "ko": "같은 유형 명단에서 캡틴 아메리카를 보고 언제 검사를 했냐고 묻는다",
+   "start": 1821,
+   "ko": "예준이 긴 검사 결과를 다 이해한 척 넘기려다 머쓱해한다",
    "ja": {
-    "summary": "イェジュン、同じタイプにキャプテン・アメリカを見つけ、いつ診断したのか聞く",
+    "summary": "イェジュンが長い診断結果を全部理解したふりで飛ばそうとして気まずくなる",
+    "keywords": [
+     "診断結果",
+     "気まずい",
+     "MBTI"
+    ],
+    "queries": [
+     "イェジュン 診断結果",
+     "イェジュン 気まずい"
+    ]
+   },
+   "en": {
+    "summary": "Yejun pretends he understood all of the long test results, then gets embarrassed",
+    "keywords": [
+     "test results",
+     "embarrassed",
+     "MBTI"
+    ],
+    "queries": [
+     "Yejun test results",
+     "Yejun embarrassed"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊想假裝看懂冗長的測驗結果直接跳過，自己卻尷尬起來",
+    "keywords": [
+     "測驗結果",
+     "尷尬",
+     "MBTI"
+    ],
+    "queries": [
+     "藝俊 測驗結果",
+     "藝俊 尷尬"
+    ]
+   }
+  },
+  {
+   "start": 1896,
+   "ko": "예준이 바쁜 캡틴 아메리카가 이동 시간에 짬을 내서 MBTI 검사를 했나 보다고 한다",
+   "ja": {
+    "summary": "イェジュンが忙しいキャプテン・アメリカは移動時間の合間にMBTI診断をしたようだと言う",
     "keywords": [
      "キャプテンアメリカ",
      "MBTI",
@@ -825,7 +945,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun spots Captain America among fellow ISFJs and asks when he took the test",
+    "summary": "Yejun figures busy Captain America squeezed in his MBTI test while traveling",
     "keywords": [
      "Captain America",
      "MBTI",
@@ -837,7 +957,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊看到美國隊長跟自己同型，好奇他什麼時候做的測驗",
+    "summary": "藝俊說忙碌的美國隊長大概是趁移動時間做了MBTI測驗",
     "keywords": [
      "美國隊長",
      "MBTI",
@@ -1044,9 +1164,9 @@
   },
   {
    "start": 2628,
-   "ko": "자신의 소식은 버스킹 예고였다. 같이 사진을 찍어도 되냐는 질문에도 답한다",
+   "ko": "예준이 자기 스포는 버스킹 예고라며 이번에는 꼭 본방사수해 달라고 한다",
    "ja": {
-    "summary": "イェジュン、自身のお知らせは路上ライブ。一緒に写真を撮れるかにも回答",
+    "summary": "イェジュンが自分のネタバレは路上ライブの予告だと明かし、今度こそ必ず見てほしいと言う",
     "keywords": [
      "路上ライブ",
      "写真"
@@ -1057,7 +1177,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun announces a busking show and answers a question about taking photos together",
+    "summary": "Yejun’s spoiler is a busking show, and he asks fans to be sure to watch it live this time",
     "keywords": [
      "busking",
      "photo",
@@ -1069,7 +1189,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊預告街頭演出，也回答能不能一起合照",
+    "summary": "藝俊說自己的爆料是街頭演出預告，請大家這次一定要看直播",
     "keywords": [
      "街頭演出",
      "合照"

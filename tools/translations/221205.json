@@ -665,9 +665,9 @@
   },
   {
    "start": 1897,
-   "ko": "롤 티어를 물었더니 게임을 할 때마다 듣는 소리부터 털어놓는다",
+   "ko": "노아가 롤을 하면 항상 욕을 먹고 그만두라는 말을 듣지만 자기는 못한다고 생각하지 않는다고 한다",
    "ja": {
-    "summary": "ノア、LoLのランクを聞かれ毎回言われることを明かす",
+    "summary": "ノアがLoLをするといつも文句を言われやめろと言われるが、自分は下手だと思わないと話す",
     "keywords": [
      "LoL"
     ],
@@ -676,7 +676,7 @@
     ]
    },
    "en": {
-    "summary": "Asked his League rank, Noah shares what he hears every game",
+    "summary": "Noah says he always gets yelled at and told to quit League, but he doesn’t think he’s bad at it",
     "keywords": [
      "League of Legends",
      "LoL",
@@ -688,7 +688,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞被問英雄聯盟牌位，先透露每次玩都會聽到的話",
+    "summary": "諾亞說玩英雄聯盟總是被罵、被叫別玩了，但他不覺得自己玩得差",
     "keywords": [
      "英雄聯盟",
      "LoL"
@@ -844,6 +844,49 @@
     ],
     "queries": [
      "諾亞 蚯蚓 魔法"
+    ]
+   }
+  },
+  {
+   "start": 2443,
+   "ko": "노아가 자기 궁전에 새가 들어오면 지렁이 마법으로 잡아서 꿩고기를 먹는 날이라고 한다",
+   "ja": {
+    "summary": "ノアが宮殿に鳥が入ってきたらミミズの魔法で捕まえ、キジ肉を食べる日になると言う",
+    "keywords": [
+     "ミミズ",
+     "鳥",
+     "魔法",
+     "宮殿"
+    ],
+    "queries": [
+     "ノア ミミズ",
+     "ノア 鳥"
+    ]
+   },
+   "en": {
+    "summary": "Noah says if a bird gets into his palace, he’ll catch it with worm magic and it’s pheasant for dinner",
+    "keywords": [
+     "worm",
+     "bird",
+     "magic",
+     "palace"
+    ],
+    "queries": [
+     "Noah worm",
+     "Noah bird"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要是有鳥闖進他的宮殿，就用蚯蚓魔法抓住，當天就吃雉雞肉",
+    "keywords": [
+     "蚯蚓",
+     "鳥",
+     "魔法",
+     "宮殿"
+    ],
+    "queries": [
+     "諾亞 蚯蚓",
+     "諾亞 鳥"
     ]
    }
   },

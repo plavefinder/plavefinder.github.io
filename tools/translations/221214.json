@@ -162,6 +162,46 @@
    }
   },
   {
+   "start": 563,
+   "ko": "은호가 식단 중인 자기 몰래 예준이 피자를 먹었다는 걸 알고 다 일러야겠다고 한다",
+   "ja": {
+    "summary": "食事制限中のウノが、イェジュンがこっそりピザを食べたと知って全部言いつけると言う",
+    "keywords": [
+     "ピザ",
+     "ダイエット",
+     "告げ口"
+    ],
+    "queries": [
+     "ウノ ピザ",
+     "ウノ ダイエット"
+    ]
+   },
+   "en": {
+    "summary": "On a diet himself, Eunho learns Yejun secretly had pizza and vows to tell on him",
+    "keywords": [
+     "pizza",
+     "diet",
+     "tattling"
+    ],
+    "queries": [
+     "Eunho pizza",
+     "Eunho diet"
+    ]
+   },
+   "tw": {
+    "summary": "正在控制飲食的銀虎得知藝俊偷吃披薩，說要全部告狀",
+    "keywords": [
+     "披薩",
+     "減肥",
+     "告狀"
+    ],
+    "queries": [
+     "銀虎 披薩",
+     "銀虎 減肥"
+    ]
+   }
+  },
+  {
    "start": 623,
    "ko": "은호가 치팅데이 메뉴로 치킨·닭발·마파두부·마라탕·대방어를 추천받는다",
    "ja": {

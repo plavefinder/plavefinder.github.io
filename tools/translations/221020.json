@@ -122,9 +122,9 @@
   },
   {
    "start": 370,
-   "ko": "긴장했냐는 반응에 전생에도 아이돌이었을지 농담한다",
+   "ko": "밤비가 전생부터 아이돌이었냐는 댓글에 전생에 아이돌이 있었겠냐고 농담한다",
    "ja": {
-    "summary": "バンビ、緊張を聞かれ前世もアイドルだったかもと冗談",
+    "summary": "前世からアイドルだったのかというコメントに、バンビが前世にアイドルなんていたのかなと冗談を言う",
     "keywords": [
      "前世",
      "初配信"
@@ -135,7 +135,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby jokes he might have been an idol in a past life when asked about nerves",
+    "summary": "Asked if he was an idol even in a past life, Bamby jokes whether idols existed back then",
     "keywords": [
      "past life",
      "first stream"
@@ -146,7 +146,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比被問緊不緊張，笑說上輩子可能也是偶像",
+    "summary": "粉絲問是不是上輩子就是偶像，斑比開玩笑說上輩子有偶像嗎",
     "keywords": [
      "上輩子",
      "首播"
@@ -772,6 +772,46 @@
    }
   },
   {
+   "start": 1725,
+   "ko": "밤비가 MBTI 검사가 자기를 시험하는 걸 간파했다며 이 MBTI는 자기 손아귀에 있다고 한다",
+   "ja": {
+    "summary": "バンビがMBTI診断に試されていると見抜き、このMBTIは自分の手の中だと言う",
+    "keywords": [
+     "MBTI",
+     "見抜く",
+     "性格診断"
+    ],
+    "queries": [
+     "バンビ MBTI",
+     "バンビ 見抜く"
+    ]
+   },
+   "en": {
+    "summary": "Bamby claims he’s seen through the MBTI test and has it in the palm of his hand",
+    "keywords": [
+     "MBTI",
+     "seen through",
+     "personality test"
+    ],
+    "queries": [
+     "Bamby MBTI",
+     "Bamby seen through"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說看穿了MBTI測驗在試探自己，這個MBTI已在他掌握之中",
+    "keywords": [
+     "MBTI",
+     "看穿",
+     "性格測驗"
+    ],
+    "queries": [
+     "斑比 MBTI",
+     "斑比 看穿"
+    ]
+   }
+  },
+  {
    "start": 1777,
    "ko": "처음부터 잘 보이려 애쓰기보다 편하게 본모습을 보여줄 때 관계가 깊어진다고 말한다",
    "ja": {
@@ -1236,6 +1276,46 @@
     "queries": [
      "斑比 許願",
      "斑比 點播"
+    ]
+   }
+  },
+  {
+   "start": 2956,
+   "ko": "밤비가 제로투를 진짜 잘한다며 춰 보이지만 꿈틀거린다는 말을 듣고 억울해한다",
+   "ja": {
+    "summary": "バンビがゼロツーは得意だと踊ってみせるが、うごめいているだけと言われて悔しがる",
+    "keywords": [
+     "ゼロツー",
+     "ダンス",
+     "悔しい"
+    ],
+    "queries": [
+     "バンビ ゼロツー",
+     "バンビ ダンス"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says he’s great at the Zero Two dance, but viewers say he’s just wriggling",
+    "keywords": [
+     "Zero Two",
+     "dance",
+     "wriggling"
+    ],
+    "queries": [
+     "Bamby Zero Two",
+     "Bamby dance"
+    ]
+   },
+   "tw": {
+    "summary": "斑比自信說很會跳Zero Two，跳完卻被說像在蠕動而覺得委屈",
+    "keywords": [
+     "Zero Two",
+     "跳舞",
+     "委屈"
+    ],
+    "queries": [
+     "斑比 Zero Two",
+     "斑比 跳舞"
     ]
    }
   },
