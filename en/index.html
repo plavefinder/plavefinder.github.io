@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><base href="../"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PLAVE Live Finder (English) | Search PLAVE live subtitles</title>
+<title>PLAVE Live English Subtitle Search | PLAVE Live Finder</title>
 <script>window.first = fetch('data/en/manifest.json', { cache: 'no-cache' }); first.catch(() => {});</script>
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#e2d9ff">
@@ -11,7 +11,8 @@
 <meta property="og:title" content="When was that again? | PLAVE Live Finder"><meta property="og:description" content="Search a word and find which PLAVE live it came up in, down to the minute. Unofficial fan page."><meta property="og:url" content="https://plavefinder.github.io/en/">
 <meta property="og:image" content="https://plavefinder.github.io/tools/lang/og-en.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="When was that again? Search PLAVE livestreams">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="An unofficial fan page for finding moments in PLAVE lives by searching the subtitles">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PLAVE Live Finder","alternateName":["PLAVE Finder","plavefinder.github.io"],"url":"https://plavefinder.github.io/"}</script>
+<meta name="description" content="Search English subtitles of PLAVE’s YouTube livestreams and jump to the exact moment. Explore funny scenes, songs and behind-the-scenes talk from Yejun, Noah, Bamby, Eunho and Hamin. An unofficial fan site.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f5f6fd,#14142a);--card:light-dark(#fff,#1f1f3b);--ink:light-dark(#1f2145,#eeeeff);--sub:light-dark(#5d6180,#a9acd0);--line:light-dark(#e9e9f4,#33345a);--ac:light-dark(#5748c0,#6a5ad6);--link:light-dark(#4b3bb0,#c3b9ff);--chip:light-dark(#f0edff,#2d2b58);--hl:light-dark(#ffe08a,#7a5c10)}
@@ -674,6 +675,16 @@ const MENU = { cats: [['fun', 'Funny'], ['song', 'Music & dance'], ['food', 'Foo
 const label = (k, name) => CAT.short[k] ? [el('i', 'full', name), el('i', 'tiny', CAT.short[k])] : [name];
 const ICON = { start: '<path d="M13 5l2.500 6.500L22 14l-6.500 2.500L13 23l-2.500-6.500L4 14l6.500-2.500zM23 4v6M20 7h6M23 20v5M20.500 22.500h5"/>', any: '<path d="M4 9h4c7 0 7 12 14 12h4M4 21h4c2.500 0 4-1.500 5.200-3.500M17 12.500C18.200 10.500 19.700 9 22 9h4M23 5.500L26.500 9 23 12.500M23 17.500l3.500 3.500-3.500 3.500"/>', fun: '<circle cx="15" cy="15" r="12"/><path d="M9 17c2 5 10 5 12 0zM10.5 11v.5M19.5 11v.5"/>', song: '<path d="M11 22V7l13-3v15"/><circle cx="8" cy="22" r="3"/><circle cx="21" cy="19" r="3"/>', food: '<path d="M4 15h22a11 11 0 0 1-22 0zM11 10c-2-3 2-3 0-6M18 10c-2-3 2-3 0-6"/>', game: '<rect x="3" y="8" width="24" height="15" rx="7"/><path d="M8 15.500h5M10.500 13v5M20 14v.2M22.500 17v.2"/>', touch: '<path d="M15 25C-4 13 9 1 15 10c6-9 19 3 0 15z"/>', behind: '<rect x="3" y="8" width="17" height="14" rx="3"/><path d="M20 13l7-4v12l-7-4"/>', daily: '<circle cx="15" cy="15" r="5.500"/><path d="M15 3v3M15 24v3M3 15h3M24 15h3M6.500 6.500l2 2M21.500 21.500l2 2M6.500 23.500l2-2M21.500 8.500l2-2"/>', plli: '<path d="M7 5h16a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5H7a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4z"/><path d="M15 17.500c-7-4.500-2-9 0-5.500 2-3.500 7 1 0 5.500z"/>' };
 let cat = null, catWho = 0, catYear = '', catDeck = [], catAt = 0; const catRows = {};
+// 언어를 바꿀 때 보던 화면을 넘겨준다: 장면 모음은 모음·멤버·연도와 보이던 장면, 검색 결과는 한국어 검색어와 필터. 바로 옮겨 온 화면에서 한 번만 쓴다
+let moved = null; try { const k = JSON.parse(sessionStorage.getItem('move')); sessionStorage.removeItem('move'); if (k && k.to === page() && Date.now() - k.at < 15000 && !got.length) moved = k; } catch {}
+if (moved?.cat) { history.pushState({ cat: moved.cat }, ''); catWho = moved.who; catYear = moved.year; } else if (moved?.q) $('q').value = moved.q;
+function handOver(to) {
+  const q = $('q').value.trim(), o = { to, at: Date.now() };
+  if (!got.length && mode === 'word' && !$('bar').hidden && /[가-힣]/.test(q)) Object.assign(o, { q, y: $('year').value, w: $('who').value, sort: $('sort').value, plain });
+  else if (!got.length && $('bar').hidden && isCat(cat)) { const now = cat === 'any' ? luck.slice(Math.max(0, luckAt), luckAt + 10) : catDeck.slice(Math.max(0, catAt - 10), catAt).map(x => x[0]); Object.assign(o, { cat, who: catWho, year: catYear, list: now.map(x => [V[x[0]].id, x[1]]), files: [...new Set(now.map(x => x.f))] }); }
+  try { if (o.q || o.cat) sessionStorage.setItem('move', JSON.stringify(o)); else sessionStorage.removeItem('move'); } catch {}
+}
+const sameOnes = (rows, list, row = x => x) => list.map(([id, t]) => rows.find(x => V[row(x)[0]].id === id && row(x)[1] === t)).filter(Boolean);
 function shelves() {
   const d = el('div', 'cats');
   for (const [k, name] of (M || MENU).cats) { const b = el('button'); b.type = 'button'; b.innerHTML = `<svg viewBox="0 0 30 30" aria-hidden="true">${ICON[k] || ''}</svg>`; b.append(...label(k, name)); b.onclick = () => openCat(k); d.append(b); }
@@ -690,7 +701,7 @@ async function showMore() {      // 숨은 장면: 파일 하나를 골라 받�
   const k = cat, [name, mark, files] = M.more[k], box = el('section', 'cat'), back = el('button', 'back', CAT.home), list = el('div'), turn = el('div', 'turn'), next = el('button', '', CAT.next), again = el('button', 'again', CAT.next);
   back.type = next.type = again.type = 'button'; back.onclick = () => history.state?.cat ? history.back() : (cat = null, search());
   turn.append(next); box.append(back, el('h2', '', name), turn, list, again); next.hidden = again.hidden = true; $('out').replaceChildren(box);
-  const pull = f => get((JA ? L + '/' : '') + `cat-${f}.json`, mark);
+  const pull = async n => (await get((JA ? L + '/' : '') + `cat-any${n}.json`, mark)).map(x => Object.assign(x, { f: n }));
   const fail = go => { const b = el('button', 'again', CAT.fail); b.onclick = go; next.hidden = again.hidden = true; list.replaceChildren(b); };
   const show = () => { list.replaceChildren(...luck.slice(luckAt, luckAt + 10).map(x => cell([x]))); next.hidden = again.hidden = false; };
   const step = async () => {
@@ -698,11 +709,13 @@ async function showMore() {      // 숨은 장면: 파일 하나를 골라 받�
     if (at + 10 > luck.length) {      // 남은 장면이 모자라면 다음 파일을 받아 뒤에 잇는다
       next.disabled = again.disabled = true; if (!list.childNodes.length) list.append(el('p', 'note', CAT.wait));
       if (!bags.length) bags = mix([...Array(files).keys()]);      // 파일을 한 바퀴 다 돌기 전에는 같은 장면이 나오지 않는다
-      try { luck = [...luck.slice(at), ...mix(await pull('any' + bags[0]))]; bags.shift(); at = 0; } catch { if (cat === k) fail(() => cat === k && step()); return false; } finally { next.disabled = again.disabled = false; }
+      try { luck = [...luck.slice(at), ...mix(await pull(bags[0]))]; bags.shift(); at = 0; } catch { if (cat === k) fail(() => cat === k && step()); return false; } finally { next.disabled = again.disabled = false; }
     }
     luckAt = at; if (cat === k && box.isConnected && luck.length) show(); return true;
   };
   next.onclick = step; again.onclick = async () => { if (await step()) box.scrollIntoView(); };
+  const old = moved?.cat === k && moved; moved = null;
+  if (old) { list.append(el('p', 'note', CAT.wait)); try { const l = sameOnes((await Promise.all(old.files.map(pull))).flat(), old.list); if (l.length) { luck = l; luckAt = 0; bags = mix([...Array(files).keys()].filter(n => !old.files.includes(n))); } } catch {} if (cat !== k || !box.isConnected) return; }
   if (luckAt >= 0 && !luckGo) show(); else step(); luckGo = false;
 }
 let soon = null;      // 목록을 받기 전에 누른 모음
@@ -727,7 +740,8 @@ async function showCat() {
   };
   const deal1 = () => {      // 골라 둔 장면을 먼저, 나머지는 섞어서
     const all = catRows[k].filter(([r]) => (!catWho || r[3] >> catWho - 1 & 1) && V[r[0]].date.startsWith(catYear));
-    catDeck = [...mix(all.filter(([, i]) => i < first)), ...mix(all.filter(([, i]) => i >= first))]; catAt = 0; num.textContent = catDeck.length.toLocaleString() + CAT.n; page();
+    catDeck = [...mix(all.filter(([, i]) => i < first)), ...mix(all.filter(([, i]) => i >= first))]; catAt = 0;
+    if (moved?.cat === k) { const l = sameOnes(catDeck, moved.list, x => x[0]); catDeck = [...l, ...catDeck.filter(x => !l.includes(x))]; } moved = null; num.textContent = catDeck.length.toLocaleString() + CAT.n; page();
   };
   next.onclick = page; again.onclick = () => { page(); box.scrollIntoView(); }; year.onchange = () => { catYear = year.value; deal1(); };
   num.textContent = n.toLocaleString() + CAT.n;
@@ -994,7 +1008,7 @@ async function loadEp() { if (JA) return loadEpB(book); if (!M.episodes || Objec
 const failed = () => { const b = el('button', '', 'Try again'); b.onclick = search; $('count').textContent = 'Couldn’t load the subtitles'; note('Check your connection and try again.', b); };
 {     // 언어 고르기
   const m = document.querySelector('.langs'); m.querySelector(`a[lang="${document.documentElement.lang}"]`)?.setAttribute('aria-current', 'page');
-  for (const a of m.querySelectorAll('a')) { const h = a.getAttribute('href'); a.onclick = () => { a.href = h + (got.length ? location.search : ''); }; }      // 공유받은 장면은 언어를 바꿔도 그대로
+  for (const a of m.querySelectorAll('a')) { const h = a.getAttribute('href'); a.onclick = () => { a.href = h + (got.length ? location.search : ''); handOver(new URL(a.href).pathname); }; }      // 공유받은 장면은 언어를 바꿔도 그대로
   document.addEventListener('click', e => { if (!m.contains(e.target)) m.open = false; }); document.addEventListener('keydown', e => { if (e.key === 'Escape') m.open = false; });
 }
 async function load() {
@@ -1004,7 +1018,7 @@ async function load() {
   if (JA) { FS[L] = FILES; FS.ko = pile(M.ko.files); ready = RS[L]; setTerms(M.terms); }
   $('info').textContent = `${V.length} videos`;
   for (const k of new Set(V.map(v => v.date.slice(0, 4)))) $('year').append(new Option(k, k));
-  cat = history.state?.cat || null; search(); if (soon && !$('q').value) openCat(soon); soon = null; tidy();
+  cat = history.state?.cat || null; if (moved?.q && $('q').value === moved.q) { $('year').value = moved.y; $('who').value = moved.w; $('sort').value = moved.sort; plain = moved.plain; } if (moved?.q) moved = null; search(); if (soon && !$('q').value) openCat(soon); soon = null; tidy();
 }
 // ---- 이야기로 찾기: Claude가 찾을 말을 정하고 → 자막에서 후보를 고르고 → Claude가 읽고 판단 ----
 const BATCH = 45, SPAN = 60;

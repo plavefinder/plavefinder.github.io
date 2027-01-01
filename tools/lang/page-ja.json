@@ -38,8 +38,8 @@
    "<html lang=\"ja\"><head><base href=\"../\">"
   ],
   [
-   "<title>PLAVE Live Finder</title>",
-   "<title>PLAVE Live Finder（日本語）｜PLAVEの配信字幕検索</title>"
+   "<title>플레이브(PLAVE) 라이브 자막 검색 | PLAVE Live Finder</title>",
+   "<title>PLAVE（プレイブ）ライブ配信の日本語字幕検索｜PLAVE Live Finder</title>"
   ],
   [
    "<link rel=\"canonical\" href=\"https://plavefinder.github.io/\">",
@@ -70,8 +70,8 @@
    "content=\"あの話、いつだっけ？ PLAVEの配信をキーワードで検索\""
   ],
   [
-   "content=\"플레이브 라이브 자막에서 그 얘기를 언제 했는지 찾아보는 비공식 팬 검색 페이지\"",
-   "content=\"PLAVEのライブ配信の字幕から、もう一度見たいシーンを探せる非公式ファン検索ページ\""
+   "content=\"플레이브(PLAVE) 유튜브 라이브 방송을 자막으로 검색해 그 얘기가 언제 나왔는지 찾아보세요. 예준, 노아, 밤비, 은호, 하민의 웃긴 장면과 노래, 비하인드, 입덕 추천 장면도 볼 수 있는 비공식 팬사이트입니다.\"",
+   "content=\"PLAVE（プレイブ）のYouTubeライブ配信を日本語字幕で検索して、あの話がどの回の何分に出たかを探せます。イェジュン、ノア、バンビ、ウノ、ハミンの笑えるシーンや歌、新規PLLI向けのおすすめも見られる非公式ファンサイトです。\""
   ],
   [
    "https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css",

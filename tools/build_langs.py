@@ -2,6 +2,7 @@
 
 - data/ja|en|tw/ : 그 언어의 자막(한국어 자막과 줄·시간·화자가 같다), 용어 위치, 번역한 장면
 - jp|en|tw/index.html : index.html에 tools/lang/page-언어.json의 문구를 넣은 것. 직접 고치지 않는다
+- sitemap.xml, robots.txt : 검색엔진에 네 언어 주소를 알려 주는 파일
 - v/영상.html : 공유한 링크에 방송 썸네일이 보이게 하는 페이지
 - 한 언어에 문제가 생겨도 한국어판과 나머지 언어는 그대로 만든다.
 
@@ -209,6 +210,17 @@ def cards(videos):
     print(f"공유 페이지 {len(list(home.glob('*.html')))}개")
 
 
+def guide():
+    """검색엔진에 네 언어 첫 화면의 주소를 알려 주는 파일. 공유 페이지(v/)는 noindex를 읽어야 하므로 robots.txt에서 막지 않는다"""
+    home = 'https://plavefinder.github.io/'
+    urls = ''.join(f'  <url><loc>{home}{p}</loc></url>\n' for p in ('', *(f + '/' for f, _ in LANGS.values())))
+    for name, text in (('sitemap.xml', f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n'),
+                       ('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {home}sitemap.xml\n')):
+        path = u.ROOT / name
+        if not path.exists() or path.read_text('utf-8') != text:
+            path.write_text(text, 'utf-8')
+
+
 def run():
     ko, state = u.read(u.DATA / 'manifest.json'), u.read(u.DATA / 'state.json')
     files = [(n, u.read(u.DATA / n)) for n, *_ in ko['files']]
@@ -221,8 +233,9 @@ def run():
         cards(ko['videos'])
     except Exception as e:
         print(f'공유 페이지를 만들지 못함: {e!r}')
+    guide()
     for old in (u.TOOLS / 'ja', u.TOOLS / 'build_ja.py'):       # 일본어만 있던 때의 파일
         if old.exists():
             shutil.rmtree(old) if old.is_dir() else old.unlink()
     if os.environ.get('GITHUB_ACTIONS'):        # update.yml은 data만 저장하므로 페이지도 같이 저장되게 한다
-        subprocess.run(['git', 'add', '-A', '--', 'tools', ':!tools/__pycache__', *(f for f in ('v', *(f for f, _ in LANGS.values())) if (u.ROOT / f).exists())], cwd=u.ROOT, check=True)
+        subprocess.run(['git', 'add', '-A', '--', 'tools', ':!tools/__pycache__', *(f for f in ('v', 'sitemap.xml', 'robots.txt', *(f for f, _ in LANGS.values())) if (u.ROOT / f).exists())], cwd=u.ROOT, check=True)
