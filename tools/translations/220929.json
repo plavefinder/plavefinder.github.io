@@ -429,9 +429,9 @@
   },
   {
    "start": 1189,
-   "ko": "남에게 자신이 어떻게 보이는지 걱정하는 편인지 생각해 본다",
+   "ko": "노아가 남에게 어떻게 보일지 그때는 걱정하지 않는데 지나고 나면 걱정된다고 한다",
    "ja": {
-    "summary": "ノア、人目が気になるタイプか考える",
+    "summary": "ノアが人からどう見えるかはその場では気にしないのに、後から気になってくると話す",
     "keywords": [
      "人目",
      "MBTI"
@@ -442,7 +442,7 @@
     ]
    },
    "en": {
-    "summary": "Noah wonders how much he worries about others’ opinions",
+    "summary": "Noah says he doesn’t worry about how he looks to others in the moment but does afterward",
     "keywords": [
      "opinions",
      "MBTI"
@@ -453,7 +453,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞思考自己在不在意別人的眼光",
+    "summary": "諾亞說當下不在意別人怎麼看自己，事後卻會開始擔心",
     "keywords": [
      "眼光",
      "MBTI"
@@ -661,10 +661,10 @@
    }
   },
   {
-   "start": 2403,
-   "ko": "영어로 된 설명까지 읽기 어렵다며 검사를 마친다",
+   "start": 2360,
+   "ko": "노아가 한글도 귀찮아서 안 읽었는데 영어를 읽겠냐며 MBTI 검사를 마친다",
    "ja": {
-    "summary": "ノア、英語の解説までは読めないと診断終了",
+    "summary": "ノアが韓国語も面倒で読んでいないのに英語を読むわけがないと言い、MBTI診断を終える",
     "keywords": [
      "英語",
      "MBTI"
@@ -675,7 +675,7 @@
     ]
    },
    "en": {
-    "summary": "Noah wraps up the test at the tricky English explanation",
+    "summary": "Noah ends the MBTI test, asking why he’d read English when he couldn’t be bothered to read the Korean",
     "keywords": [
      "English",
      "MBTI"
@@ -686,7 +686,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞覺得英文說明太難讀，結束測驗",
+    "summary": "諾亞說連韓文都懶得看了怎麼會讀英文，結束MBTI測驗",
     "keywords": [
      "英文",
      "MBTI"

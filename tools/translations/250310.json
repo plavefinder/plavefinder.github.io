@@ -729,9 +729,9 @@
   },
   {
    "start": 2750,
-   "ko": "멤버 키워드 소개에서 은호가 예준은 근면성실과 미친 능력치의 광, 노아는 우억과 이런, 아 진짜로 표현한다",
+   "ko": "은호가 예준은 근면성실하고 능력치가 미쳤다고 칭찬하고 노아는 우기기와 억지를 합쳐 우억이라고 한다",
    "ja": {
-    "summary": "メンバー紹介でウノはイェジュンを勤勉誠実と狂気の能力値、ノアを「ウオク」と「こんな」で表現する",
+    "summary": "ウノがイェジュンを勤勉誠実で能力がすごいと褒め、ノアは言い張りと無理やりを合わせて「ウオク」と言う",
     "keywords": [
      "キーワード",
      "言い張り"
@@ -742,7 +742,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho sums up Yejun as diligent with insane skill and Noah as stubborn yet uniquely amazing",
+    "summary": "Eunho praises Yejun as diligent and insanely skilled, and dubs Noah a mix of stubborn and unreasonable",
     "keywords": [
      "keyword",
      "stubborn"
@@ -753,7 +753,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎用勤勉誠實與瘋狂實力形容藝俊，用「硬凹」與「這種」來形容諾亞",
+    "summary": "銀虎稱讚藝俊勤勉又實力瘋狂，說諾亞是硬凹加強詞奪理",
     "keywords": [
      "關鍵字",
      "硬凹"
@@ -926,9 +926,9 @@
   },
   {
    "start": 3514,
-   "ko": "마법의 칭찬으로 은호는 퇴근하라는 말을, 예준은 몸 좋아졌다는 말을 꼽고 연습실 상탈 포징 일화를 폭로한다",
+   "ko": "기분 좋아지는 칭찬으로 예준은 퇴근하라는 말을, 은호는 몸 좋아졌다는 말을 꼽고 은호가 예준의 상탈 포징을 폭로한다",
    "ja": {
-    "summary": "魔法の褒め言葉にウノは退勤、イェジュンは体格を挙げ、練習室で上着を脱いでポーズした話を暴露する",
+    "summary": "嬉しい褒め言葉にイェジュンは退勤、ウノは体つきが良くなったを挙げ、ウノがイェジュンの上半身裸ポーズを暴露する",
     "keywords": [
      "褒め言葉",
      "退勤",
@@ -941,7 +941,7 @@
     ]
    },
    "en": {
-    "summary": "For magic compliments, Eunho picks clocking out and Yejun picks physique, exposing Yejun’s shirtless posing",
+    "summary": "For feel-good compliments, Yejun picks “go home early” and Eunho “you got bigger,” then Eunho exposes Yejun’s shirtless posing",
     "keywords": [
      "compliment",
      "clock out",
@@ -954,7 +954,7 @@
     ]
    },
    "tw": {
-    "summary": "被問到魔法般的稱讚時，銀虎選「下班」、藝俊選「身材變好」，銀虎順勢爆出藝俊在練習室脫衣擺姿勢",
+    "summary": "最開心的稱讚，藝俊選可以下班、銀虎選身材變好，銀虎還爆料藝俊脫上衣擺姿勢",
     "keywords": [
      "稱讚",
      "下班",
@@ -1393,9 +1393,9 @@
   },
   {
    "start": 5373,
-   "ko": "박치 보컬 vs 음치 보컬과 성실한 부원 vs 천재 부원 밸런스에서 둘 다 드럼으로 맞추겠다며 성실한 부원을 고른다",
+   "ko": "밴드부원을 고르는 밸런스게임에서 드럼인 은호가 박치 보컬은 자기가 박자를 맞추겠다고 하고 둘 다 성실한 부원을 고른다",
    "ja": {
-    "summary": "リズム音痴か音痴、誠実か天才の2択で、2人ともドラムで合わせると言い誠実な部員を選ぶ",
+    "summary": "バンド部員選びの2択で、ドラムのウノがリズム音痴には自分が合わせると言い、2人とも誠実な部員を選ぶ",
     "keywords": [
      "バランスゲーム",
      "ドラム",
@@ -1408,7 +1408,7 @@
     ]
    },
    "en": {
-    "summary": "Choosing new band members, they say Eunho’s drums can adjust to bad rhythm and debate steady vs. talented",
+    "summary": "Picking band members, drummer Eunho says he’ll match a singer with bad rhythm, and both choose the hardworking member",
     "keywords": [
      "balance game",
      "drums",
@@ -1421,7 +1421,7 @@
     ]
    },
    "tw": {
-    "summary": "在挑選樂團新社員時，銀虎說能用鼓聲配合節拍不穩的人，兩人也討論了誠懇與天賦的選擇",
+    "summary": "選樂團社員的二選一中，鼓手銀虎說會配合節拍不穩的主唱，兩人都選認真的社員",
     "keywords": [
      "二選一",
      "打鼓",
@@ -1475,7 +1475,7 @@
    }
   },
   {
-   "start": 5749,
+   "start": 5694,
    "ko": "밴드부 축제 곡 밸런스에서 은호의 숨은 고수 같은 신선한 밴드곡 의견에 예준이 설득되어 함께 후자를 고른다",
    "ja": {
     "summary": "バンド部の学園祭曲の2択で、ウノの「通っぽい新鮮な曲」という意見にイェジュンも納得して後者を選ぶ",
@@ -1561,7 +1561,7 @@
    }
   },
   {
-   "start": 6104,
+   "start": 5994,
    "ko": "모음 이 없이 가사쓰기 vs 솔 없이 작곡하기 밸런스에서 기다릴게, 픽셀월드 등을 바꿔 부르다가 디얼 플리에서 포기한다",
    "ja": {
     "summary": "母音「イ」なし作詞か「ソ」なし作曲の2択で、楽曲を言い換えて歌うもDear PLLIでギブアップする",
@@ -1687,7 +1687,47 @@
    }
   },
   {
-   "start": 6318,
+   "start": 6330,
+   "ko": "밤에 비 토도독 맞기 vs 밤비한테 토도독 맞기에서 은호가 15살 때 비 맞으며 뮤비 찍듯 달리다 엄마한테 혼난 썰을 푼다",
+   "ja": {
+    "summary": "夜の雨かバンビに叩かれて散歩かの2択で、ウノが15歳で雨の中MV気分で走って母に怒られた話を語る",
+    "keywords": [
+     "雨",
+     "散歩",
+     "黒歴史"
+    ],
+    "queries": [
+     "ウノ 15歳 雨 走る",
+     "イェジュン バンビ 散歩"
+    ]
+   },
+   "en": {
+    "summary": "Picking a walk in night rain over being tapped by Bamby, Eunho recalls running in rain at 15 and getting scolded",
+    "keywords": [
+     "rain",
+     "walk",
+     "throwback"
+    ],
+    "queries": [
+     "Eunho rain run 15",
+     "Yejun Bamby walk"
+    ]
+   },
+   "tw": {
+    "summary": "在淋夜雨散步或被斑比輕打散步之間，銀虎分享15歲淋雨裝拍MV奔跑被媽媽罵的往事",
+    "keywords": [
+     "下雨",
+     "散步",
+     "黑歷史"
+    ],
+    "queries": [
+     "銀虎 15歲淋雨",
+     "藝俊 斑比散步"
+    ]
+   }
+  },
+  {
+   "start": 6398,
    "ko": "므메미무만큼 작아지기 vs 예준 은호만큼 커지기 밸런스에서 둘 다 왕크왕귀라며 므모에게 곱빼기로 먹이고 있다고 한다",
    "ja": {
     "summary": "ムメミムくらい小さくなるか大きくなるかの2択で、2人とも大きい方が可愛いとムモに大盛りを食べさせる",
@@ -1726,46 +1766,6 @@
     "queries": [
      "銀虎 Mmo雙倍",
      "藝俊 變大隻"
-    ]
-   }
-  },
-  {
-   "start": 6330,
-   "ko": "밤에 비 토도독 맞기 vs 밤비한테 토도독 맞기에서 은호가 15살 때 비 맞으며 뮤비 찍듯 달리다 엄마한테 혼난 썰을 푼다",
-   "ja": {
-    "summary": "夜の雨かバンビに叩かれて散歩かの2択で、ウノが15歳で雨の中MV気分で走って母に怒られた話を語る",
-    "keywords": [
-     "雨",
-     "散歩",
-     "黒歴史"
-    ],
-    "queries": [
-     "ウノ 15歳 雨 走る",
-     "イェジュン バンビ 散歩"
-    ]
-   },
-   "en": {
-    "summary": "Picking a walk in night rain over being tapped by Bamby, Eunho recalls running in rain at 15 and getting scolded",
-    "keywords": [
-     "rain",
-     "walk",
-     "throwback"
-    ],
-    "queries": [
-     "Eunho rain run 15",
-     "Yejun Bamby walk"
-    ]
-   },
-   "tw": {
-    "summary": "在淋夜雨散步或被斑比輕打散步之間，銀虎分享15歲淋雨裝拍MV奔跑被媽媽罵的往事",
-    "keywords": [
-     "下雨",
-     "散步",
-     "黑歷史"
-    ],
-    "queries": [
-     "銀虎 15歲淋雨",
-     "藝俊 斑比散步"
     ]
    }
   },

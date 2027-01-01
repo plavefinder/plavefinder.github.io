@@ -376,9 +376,9 @@
   },
   {
    "start": 1289,
-   "ko": "은호가 전화로 연락 답장이 없다고 투덜대고 밤비가 어제 삼계탕을 먹었다며 말다툼을 한다",
+   "ko": "은호가 전화로 노아가 14시간째 답장이 없다고 투덜대고 밤비에게 삼계탕을 언제 같이 먹었냐고 따진다",
    "ja": {
-    "summary": "ウノが電話で返信がないと拗ね、バンビが昨日参鶏湯を食べたと口論になる",
+    "summary": "ウノが電話でノアから14時間返信がないと拗ね、バンビに参鶏湯をいつ一緒に食べたのかと問い詰める",
     "keywords": [
      "電話",
      "参鶏湯",
@@ -390,7 +390,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho calls to complain about no replies, and he and Bamby bicker over the fake samgyetang story",
+    "summary": "Eunho calls to complain Noah hasn’t replied in 14 hours and grills Bamby on when they ever had samgyetang together",
     "keywords": [
      "phone call",
      "samgyetang",
@@ -402,7 +402,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎打電話抱怨都沒回訊息，兩人為了昨天到底有沒有一起吃參雞湯而鬥嘴",
+    "summary": "銀虎來電抱怨諾亞14小時沒回訊息，還質問斑比什麼時候一起吃過參雞湯",
     "keywords": [
      "電話",
      "參雞湯",
@@ -909,9 +909,9 @@
   },
   {
    "start": 3203,
-   "ko": "밤비가 선물로 롤이 들어간 걸 원하자 은호가 롤케이크와 롤러스케이트, 롤 스킨을 제안한다",
+   "ko": "밤비가 이름에 롤이 들어간 비싼 선물을 바라자 은호가 롤케이크와 롤러스케이트, 롤 스킨으로 피해 간다",
    "ja": {
-    "summary": "バンビが「ロール」が入るプレゼントを欲しがると、ウノがロールケーキ、ローラースケート、LoLスキンを提案する",
+    "summary": "名前に「ロール」が入る高いプレゼントを望むバンビに、ウノはロールケーキ、ローラースケート、LoLスキンでかわす",
     "keywords": [
      "誕生日プレゼント",
      "ロール",
@@ -923,7 +923,7 @@
     ]
    },
    "en": {
-    "summary": "When Bamby asks for a gift with “roll” in the name, Eunho suggests a roll cake, roller skates, and a LoL skin",
+    "summary": "Bamby hints at a pricey gift with “roll” in its name, but Eunho dodges with roll cake, roller skates, and a LoL skin",
     "keywords": [
      "birthday gift",
      "roll",
@@ -935,7 +935,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比想要名字有「Roll」的禮物，銀虎提議瑞士捲、直排輪和LOL造型",
+    "summary": "斑比想要名字有「Roll」的昂貴禮物，銀虎用瑞士捲、直排輪和LOL造型閃避",
     "keywords": [
      "生日禮物",
      "Roll",

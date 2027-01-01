@@ -433,41 +433,41 @@
   },
   {
    "start": 1077,
-   "ko": "노아가 일본어로 노래할 때 신경 쓰는 발음을 짚는다",
+   "ko": "노아가 베텔기우스를 연습하면서 일본어 발음이 어렵다고 말한다",
    "ja": {
-    "summary": "ノア、日本語の歌で意識する発音を解説",
+    "summary": "ノアがベテルギウスを練習中で日本語の発音が難しいと話す",
     "keywords": [
-     "日本語の歌",
-     "発音",
+     "ベテルギウス",
+     "日本語の発音",
      "カバー練習"
     ],
     "queries": [
-     "ノア 日本語の歌 発音",
-     "ノア 日本語の歌 カバー練習"
+     "ノア ベテルギウス",
+     "ノア 日本語の発音"
     ]
    },
    "en": {
-    "summary": "Noah explains pronunciation details in Japanese songs",
+    "summary": "Noah says Japanese pronunciation is hard while practicing Betelgeuse",
     "keywords": [
-     "pronunciation",
-     "Japanese songs",
-     "Cover practice"
+     "Betelgeuse",
+     "Japanese pronunciation",
+     "cover practice"
     ],
     "queries": [
-     "Noah pronunciation Japanese songs",
-     "Noah pronunciation Cover practice"
+     "Noah Betelgeuse",
+     "Noah Japanese pronunciation"
     ]
    },
    "tw": {
-    "summary": "諾亞分享唱日文歌時注意的發音",
+    "summary": "諾亞說練習Betelgeuse時覺得日文發音很難",
     "keywords": [
-     "日文歌",
-     "發音",
+     "Betelgeuse",
+     "日文發音",
      "翻唱練習"
     ],
     "queries": [
-     "諾亞 日文歌 發音",
-     "諾亞 日文歌 翻唱練習"
+     "諾亞 Betelgeuse",
+     "諾亞 日文發音"
     ]
    }
   },
@@ -635,81 +635,83 @@
   },
   {
    "start": 1430,
-   "ko": "예준과 노아가 인어공주와 바닷속 존재를 떠올리며 이름을 찾는다",
+   "ko": "노아가 입에서 거품을 뿜는 예준에게 용궁에 사는 용왕의 아들 같다고 한다",
    "ja": {
-    "summary": "イェジュンとノア、人魚姫と海の生き物から名前を探る",
+    "summary": "ノアが口から泡を出すイェジュンに竜宮の竜王の息子みたいと言う",
     "keywords": [
-     "人魚姫",
-     "海の生き物",
-     "海の世界"
+     "竜王",
+     "竜宮",
+     "泡",
+     "人魚姫"
     ],
     "queries": [
-     "イェジュン 人魚姫 海の生き物",
-     "イェジュン 人魚姫 海の世界"
+     "ノア 竜王",
+     "ノア 竜宮"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah try to recall a name through The Little Mermaid and sea creatures",
+    "summary": "Noah says Yejun blowing bubbles looks like the son of the Dragon King of the sea",
     "keywords": [
-     "The Little Mermaid",
-     "sea creatures",
-     "Under the sea"
+     "Dragon King",
+     "bubbles",
+     "The Little Mermaid"
     ],
     "queries": [
-     "Yejun The Little Mermaid sea creatures",
-     "Yejun The Little Mermaid Under the sea"
+     "Noah Dragon King",
+     "Noah bubbles"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞從小美人魚和海底生物回想名字",
+    "summary": "諾亞說嘴裡吐泡泡的藝俊像龍宮龍王的兒子",
     "keywords": [
-     "小美人魚",
-     "海底生物",
-     "海底世界"
+     "龍王",
+     "龍宮",
+     "泡泡",
+     "小美人魚"
     ],
     "queries": [
-     "藝俊 小美人魚 海底生物",
-     "藝俊 小美人魚 海底世界"
+     "諾亞 龍王",
+     "諾亞 龍宮"
     ]
    }
   },
   {
    "start": 1623,
-   "ko": "예준과 노아가 은호만의 음악적 색깔이 있다고 짚는다",
+   "ko": "예준이 은호가 Rover를 두꺼비처럼 부르는 게 머릿속에서 안 잊힌다며 따라 한다",
    "ja": {
-    "summary": "イェジュンとノア、ウノには独自の音楽性と個性があると指摘",
+    "summary": "イェジュンがウノのRoverの歌い方がヒキガエルみたいで頭から離れないとまねする",
     "keywords": [
-     "音楽性",
-     "個性",
-     "ボーカル分析"
+     "Rover",
+     "ヒキガエル",
+     "物まね"
     ],
     "queries": [
-     "イェジュン 音楽性 個性",
-     "イェジュン 音楽性 ボーカル分析"
+     "イェジュン Rover",
+     "イェジュン ヒキガエル"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah highlight Eunho’s distinctive musical style",
+    "summary": "Yejun mimics Eunho’s toad-like “Rover,” saying he can’t get it out of his head",
     "keywords": [
-     "distinctive",
-     "musical style",
-     "Vocal style"
+     "Rover",
+     "toad",
+     "impression"
     ],
     "queries": [
-     "Yejun distinctive musical style",
-     "Yejun distinctive Vocal style"
+     "Yejun Rover",
+     "Yejun toad"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞指出銀虎有獨特的音樂風格",
+    "summary": "藝俊說銀虎唱Rover像蟾蜍，在腦中揮之不去還學起來",
     "keywords": [
-     "獨特",
-     "音樂風格",
-     "歌聲特色"
+     "Rover",
+     "蟾蜍",
+     "模仿"
     ],
     "queries": [
-     "藝俊 獨特 音樂風格",
-     "藝俊 獨特 歌聲特色"
+     "藝俊 Rover",
+     "藝俊 蟾蜍"
     ]
    }
   },
@@ -795,81 +797,87 @@
   },
   {
    "start": 1755,
-   "ko": "예준과 노아가 은호가 형을 존경하고 보고 싶다며 자주 연락한다고 전한다",
+   "ko": "예준이 은호가 존경한다며 자주 연락한다고 자랑하자 노아가 은호는 노라인이라고 맞선다",
    "ja": {
-    "summary": "イェジュンとノア、ウノが尊敬や会いたい気持ちをよく兄に伝えると話す",
+    "summary": "イェジュンがウノから尊敬してるとよく連絡が来ると自慢すると、ノアがウノはノラインだと対抗する",
     "keywords": [
+     "連絡",
      "尊敬",
-     "会いたい",
-     "兄への連絡"
+     "ノライン",
+     "イェライン"
     ],
     "queries": [
-     "イェジュン 尊敬 会いたい",
-     "イェジュン 尊敬 兄への連絡"
+     "イェジュン 連絡",
+     "イェジュン 尊敬"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah say Eunho often texts an older member about respect and missing him",
+    "summary": "Yejun brags that Eunho often texts him his respect, and Noah insists Eunho is No line",
     "keywords": [
+     "texts",
      "respect",
-     "missing him",
-     "Texting a bandmate"
+     "No line",
+     "Ye line"
     ],
     "queries": [
-     "Yejun respect missing him",
-     "Yejun respect Texting a bandmate"
+     "Yejun texts",
+     "Yejun respect"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞說銀虎常聯絡哥哥，表達尊敬和想念",
+    "summary": "藝俊炫耀銀虎常傳訊說尊敬他，諾亞反駁銀虎是諾line",
     "keywords": [
+     "聯絡",
      "尊敬",
-     "想念",
-     "聯絡哥哥"
+     "諾line",
+     "藝line"
     ],
     "queries": [
-     "藝俊 尊敬 想念",
-     "藝俊 尊敬 聯絡哥哥"
+     "藝俊 聯絡",
+     "藝俊 尊敬"
     ]
    }
   },
   {
    "start": 1848,
-   "ko": "노아가 자기 밑에서 3개월간 등 운동을 하는 조건을 제시한다",
+   "ko": "노아가 예준에게 자기 밑에서 3개월 동안 등 운동을 하면 은호를 예라인에 넘겨주겠다고 한다",
    "ja": {
-    "summary": "ノア、自分の指導で3か月の背中トレを条件に提示",
+    "summary": "ノアがイェジュンに、自分の下で3か月背中トレをすればウノをイェラインに譲ると言う",
     "keywords": [
-     "3か月",
      "背中トレ",
-     "筋トレ指導"
+     "3か月",
+     "ノライン",
+     "イェライン"
     ],
     "queries": [
-     "ノア 3か月 背中トレ",
-     "ノア 3か月 筋トレ指導"
+     "ノア 背中トレ",
+     "ノア 3か月"
     ]
    },
    "en": {
-    "summary": "Noah sets a condition of three months of back workouts under him",
+    "summary": "Noah tells Yejun he’ll hand Eunho over to Ye line after three months of back workouts under him",
     "keywords": [
-     "three months",
      "back workouts",
-     "Gym coaching"
+     "three months",
+     "No line",
+     "Ye line"
     ],
     "queries": [
-     "Noah three months back workouts",
-     "Noah three months Gym coaching"
+     "Noah back workouts",
+     "Noah three months"
     ]
    },
    "tw": {
-    "summary": "諾亞開出跟他做3個月背部訓練的條件",
+    "summary": "諾亞對藝俊說跟著他練背3個月，就把銀虎讓給藝line",
     "keywords": [
-     "3 個月",
      "背部訓練",
-     "健身指導"
+     "3個月",
+     "諾line",
+     "藝line"
     ],
     "queries": [
-     "諾亞 3 個月 背部訓練",
-     "諾亞 3 個月 健身指導"
+     "諾亞 背部訓練",
+     "諾亞 3個月"
     ]
    }
   },
@@ -917,49 +925,49 @@
   },
   {
    "start": 2122,
-   "ko": "노아가 머리를 묶은 상태에서 안경을 써 볼지 고민한다",
+   "ko": "노아가 팬아트에서 안경이나 묶은 머리 같은 스타일 아이디어를 얻는다고 한다",
    "ja": {
-    "summary": "ノア、結び髪にメガネを合わせるか検討",
+    "summary": "ノアがファンアートからメガネや結び髪などスタイルのアイデアをもらうと話す",
     "keywords": [
-     "結び髪",
+     "ファンアート",
      "メガネ",
-     "ヘアスタイル"
+     "結び髪"
     ],
     "queries": [
-     "ノア 結び髪 メガネ",
-     "ノア 結び髪 ヘアスタイル"
+     "ノア ファンアート",
+     "ノア メガネ"
     ]
    },
    "en": {
-    "summary": "Noah considers wearing glasses with his hair tied back",
+    "summary": "Noah says fan art gives him style ideas like glasses or tied-back hair",
     "keywords": [
+     "fan art",
      "glasses",
-     "hair tied back",
-     "Hairstyle"
+     "tied-back hair"
     ],
     "queries": [
-     "Noah glasses hair tied back",
-     "Noah glasses Hairstyle"
+     "Noah fan art",
+     "Noah glasses"
     ]
    },
    "tw": {
-    "summary": "諾亞考慮綁頭髮時要不要戴眼鏡",
+    "summary": "諾亞說從粉絲畫作得到眼鏡、綁頭髮等造型靈感",
     "keywords": [
-     "綁頭髮",
+     "粉絲畫作",
      "眼鏡",
-     "髮型"
+     "綁頭髮"
     ],
     "queries": [
-     "諾亞 綁頭髮 眼鏡",
-     "諾亞 綁頭髮 髮型"
+     "諾亞 粉絲畫作",
+     "諾亞 眼鏡"
     ]
    }
   },
   {
    "start": 2229,
-   "ko": "예준과 노아가 양옆을 전부 미는 모히칸 스타일을 제안한다",
+   "ko": "예준과 노아가 은호의 다음 머리로 양옆을 전부 미는 모히칸을 추천한다",
    "ja": {
-    "summary": "イェジュンとノア、両サイドを刈るモヒカンを提案",
+    "summary": "イェジュンとノアがウノの次の髪型に両サイドを刈るモヒカンをすすめる",
     "keywords": [
      "両サイドを刈る",
      "モヒカン",
@@ -971,7 +979,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Noah suggest a mohawk with shaved sides",
+    "summary": "Yejun and Noah suggest a mohawk with shaved sides as Eunho’s next hairstyle",
     "keywords": [
      "mohawk",
      "shaved sides",
@@ -983,7 +991,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞提議兩側剃光的龐克頭",
+    "summary": "藝俊和諾亞推薦銀虎下次剪兩側剃光的龐克頭",
     "keywords": [
      "兩側剃光",
      "龐克頭",
@@ -1200,9 +1208,9 @@
   },
   {
    "start": 2565,
-   "ko": "예준과 노아가 팬아트라면 강렬한 모히칸으로 그려 달라고 한다",
+   "ko": "예준과 노아가 은호에게 어울리는지 보게 강렬한 모히칸 팬아트를 그려 달라고 한다",
    "ja": {
-    "summary": "イェジュンとノア、ファンアートなら強烈なモヒカンを希望",
+    "summary": "イェジュンとノアがウノに似合うか見たいと強烈なモヒカンのファンアートをお願いする",
     "keywords": [
      "ファンアート",
      "モヒカン",
@@ -1214,7 +1222,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Noah ask for a bold mohawk in fan art",
+    "summary": "Yejun and Noah ask for bold mohawk fan art to see if it suits Eunho",
     "keywords": [
      "mohawk",
      "fan art",
@@ -1226,7 +1234,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞希望粉絲在同人圖裡畫出超搶眼的龐克頭",
+    "summary": "藝俊和諾亞請粉絲畫超搶眼的龐克頭，看看適不適合銀虎",
     "keywords": [
      "同人圖",
      "龐克頭",
@@ -1590,38 +1598,41 @@
   },
   {
    "start": 3979,
-   "ko": "예준과 노아가 걸어올 때부터 광배가 벌어져 있다고 흉내 낸다",
+   "ko": "노아가 보디빌더는 무대에 걸어 나올 때부터 광배가 벌어져 있다며 흉내 낸다",
    "ja": {
-    "summary": "イェジュンとノア、歩いてくる時から広背筋が広がった歩き方をまねる",
+    "summary": "ノアがボディビルダーは舞台に歩いて出る時から広背筋が広がっているとまねする",
     "keywords": [
      "広背筋",
+     "ボディビルダー",
      "歩き方"
     ],
     "queries": [
-     "イェジュン 広背筋 歩き方",
-     "イェジュン 広背筋"
+     "ノア 広背筋",
+     "ノア ボディビルダー"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah mimic a walk with lats flared from the first step",
+    "summary": "Noah mimics how bodybuilders walk on stage with their lats already flared",
     "keywords": [
-     "walk",
-     "lats flared"
+     "lats",
+     "bodybuilder",
+     "walk"
     ],
     "queries": [
-     "Yejun walk lats flared",
-     "Yejun walk"
+     "Noah lats",
+     "Noah bodybuilder"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞模仿一走過來就背闊肌張開的走路姿勢",
+    "summary": "諾亞模仿健美選手一走上台背闊肌就張開的樣子",
     "keywords": [
      "背闊肌",
+     "健美選手",
      "走路姿勢"
     ],
     "queries": [
-     "藝俊 背闊肌 走路姿勢",
-     "藝俊 背闊肌"
+     "諾亞 背闊肌",
+     "諾亞 健美選手"
     ]
    }
   },

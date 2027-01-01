@@ -572,9 +572,9 @@
   },
   {
    "start": 1124,
-   "ko": "노아가 옆으로 흔들리는 모습을 팬이 자동차에 놓는 태양열 인형에 비유한다",
+   "ko": "팬이 옆으로 흔들리는 노아를 보고 자동차에 놓는 태양열 인형 같다고 한다",
    "ja": {
-    "summary": "揺れるノアが車用ソーラー人形みたいとファンの声",
+    "summary": "揺れるノアを見たファンが車に置くソーラー人形みたいと言う",
     "keywords": [
      "ソーラー人形",
      "マッテョンズ",
@@ -586,7 +586,7 @@
     ]
    },
    "en": {
-    "summary": "A fan compares swaying Noah to a solar dashboard toy",
+    "summary": "A fan says swaying Noah looks like a solar dashboard toy",
     "keywords": [
      "solar toy",
      "hyung line"
@@ -597,7 +597,7 @@
     ]
    },
    "tw": {
-    "summary": "粉絲說左右搖的諾亞像車上的太陽能搖頭娃娃",
+    "summary": "粉絲看諾亞左右搖，說他像車上的太陽能娃娃",
     "keywords": [
      "太陽能娃娃",
      "大哥line"
@@ -1102,41 +1102,44 @@
   },
   {
    "start": 2337,
-   "ko": "노아가 추첨 명단이 사라진 게 마법 때문이라는 말을 듣고 포션을 다 써서 마법을 못 쓴다고 해명한다",
+   "ko": "예준이 추첨 명단이 사라진 걸 노아의 마법 탓으로 돌렸다가 자기가 엔터를 눌러서 그런 걸 알고 사과한다",
    "ja": {
-    "summary": "抽選名簿消失にノアがポーション切れで魔法は使えないと弁明",
+    "summary": "イェジュンが抽選名簿が消えたのをノアの魔法のせいにするが、自分がEnterを押したせいだと気づいて謝る",
     "keywords": [
-     "ポーション",
-     "マッテョンズ",
-     "魔法"
+     "魔法",
+     "Enter",
+     "名簿",
+     "ポーション"
     ],
     "queries": [
-     "ノア ポーション",
-     "ノア ポーション 魔法"
+     "イェジュン 魔法",
+     "イェジュン Enter"
     ]
    },
    "en": {
-    "summary": "Blamed for the missing raffle list, Noah says he’s out of magic potion",
+    "summary": "Yejun blames Noah’s magic for the missing raffle list, then apologizes after realizing he hit Enter himself",
     "keywords": [
-     "potion",
-     "hyung line",
-     "magic"
+     "magic",
+     "Enter key",
+     "raffle list",
+     "potion"
     ],
     "queries": [
-     "Noah potion",
-     "Noah potion magic"
+     "Yejun magic",
+     "Yejun Enter key"
     ]
    },
    "tw": {
-    "summary": "抽獎名單消失被怪到魔法，諾亞澄清藥水用光了",
+    "summary": "藝俊把抽獎名單消失怪到諾亞的魔法，後來發現是自己按了Enter而道歉",
     "keywords": [
-     "藥水",
-     "大哥line",
-     "魔法"
+     "魔法",
+     "Enter鍵",
+     "名單",
+     "藥水"
     ],
     "queries": [
-     "諾亞 藥水",
-     "諾亞 藥水 魔法"
+     "藝俊 魔法",
+     "藝俊 Enter鍵"
     ]
    }
   },
@@ -1413,9 +1416,9 @@
   },
   {
    "start": 3194,
-   "ko": "노아가 9 빼기 2를 2등이라고 했다가 마법 세계는 계산법이 다르다고 둘러댄다",
+   "ko": "노아가 29일이라 9 빼기 2 해서 5등한테 주자고 했다가 7인 걸 깨닫고 마법 세계는 계산법이 다르다고 둘러댄다",
    "ja": {
-    "summary": "9引く2を2位と言ったノアが魔法界は計算が違うと弁明",
+    "summary": "29日だからとノアが9引く2で5位にあげようと言うが、7だと気づき魔法界は計算が違うとごまかす",
     "keywords": [
      "計算",
      "マッテョンズ",
@@ -1430,7 +1433,7 @@
     ]
    },
    "en": {
-    "summary": "Noah says 9 minus 2 is second place and blames magical arithmetic",
+    "summary": "On the 29th, Noah does 9 minus 2 and picks 5th place, then realizes it’s 7 and blames magic-world math",
     "keywords": [
      "math",
      "hyung line",
@@ -1444,7 +1447,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞把9減2說成第2名，辯稱魔法世界算法不同",
+    "summary": "諾亞說29日就用9減2選第5名，發現是7後辯稱魔法世界算法不同",
     "keywords": [
      "算術",
      "大哥line",

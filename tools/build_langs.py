@@ -2,6 +2,7 @@
 
 - data/ja|en|tw/ : 그 언어의 자막(한국어 자막과 줄·시간·화자가 같다), 용어 위치, 번역한 장면
 - jp|en|tw/index.html : index.html에 tools/lang/page-언어.json의 문구를 넣은 것. 직접 고치지 않는다
+- v/영상.html : 공유한 링크에 방송 썸네일이 보이게 하는 페이지
 - 한 언어에 문제가 생겨도 한국어판과 나머지 언어는 그대로 만든다.
 
 사람이 고치는 파일
@@ -9,7 +10,7 @@
 - tools/lang/tips.txt : 첫 화면 추천 키워드. 세 언어를 한곳에
 - tools/translations/날짜.json : 장면 번역. 장면 하나에 ja·en·tw를 같이. 없는 장면은 자막으로만 찾는다
 """
-import concurrent.futures, hashlib, json, os, re, shutil, subprocess, time
+import concurrent.futures, hashlib, json, os, re, shutil, subprocess, time, urllib.request
 import update as u
 
 LANGS = {'ja': ('jp', 'ja'), 'en': ('en', 'en'), 'tw': ('tw', 'zh-Hant')}      # 우리 이름: (주소, LiveCap 이름)
@@ -168,6 +169,46 @@ def build(lang, folder, name, ko, state, files):
     print(f"{lang} 완료: 방송 {len(V) - miss}개, 새로 받은 자막 {len(need) - len(failed)}개, 번역한 장면 {count}개")
 
 
+CARD = """<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>{title}</title>
+<meta property="og:type" content="website"><meta property="og:site_name" content="PLAVE Live Finder"><meta property="og:url" content="{home}v/{yt}">
+<meta property="og:title" content="{title}"><meta property="og:description" content="PLAVE Live Finder">
+<meta property="og:image" content="{image}"><meta name="twitter:card" content="summary_large_image">
+<script>
+const m = location.search.match(/^\\?(?:(jp|en|tw)\\.)?(\\d{{1,6}})(?:\\.(\\d{{1,6}}))?(?:[=&]|$)/);
+location.replace(m ? '/' + (m[1] ? m[1] + '/' : '') + '?s={yt}.' + m[2] + (m[3] ? '.' + m[3] : '') : '/');
+</script></head><body><a href="/">PLAVE Live Finder</a></body></html>
+"""
+
+
+def cards(videos):
+    """v/영상.html : 공유한 링크에 그 방송의 유튜브 썸네일이 보이게 하는 페이지. 사람이 누르면 사이트의 그 장면으로 간다"""
+    home = u.ROOT / 'v'
+    home.mkdir(exist_ok=True)
+
+    def job(v):
+        yt, date = v[3], re.sub(r'\D', '', str(v[2]))
+        if not yt:
+            return
+        path, big = home / f'{yt}.html', f'https://i.ytimg.com/vi/{yt}/maxresdefault.jpg'
+        old = path.read_text('utf-8') if path.exists() else ''
+        image = big
+        if big not in old:              # 큰 썸네일이 없는 영상은 작은 것을 쓴다
+            try:
+                with urllib.request.urlopen(urllib.request.Request(big, method='HEAD'), timeout=10):
+                    pass
+            except OSError:                 # 잠깐 안 된 것이면 다음 업데이트 때 다시 확인한다
+                image = big.replace('maxres', 'hq')
+        day = f'{date[:4]}.{date[4:6]}.{date[6:8]}'
+        new = CARD.format(title=f'PLAVE YouTube Live · {day}', home='https://plavefinder.github.io/', yt=yt, image=image)
+        if new != old:
+            path.write_text(new, 'utf-8')
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        list(pool.map(job, videos))
+    print(f"공유 페이지 {len(list(home.glob('*.html')))}개")
+
+
 def run():
     ko, state = u.read(u.DATA / 'manifest.json'), u.read(u.DATA / 'state.json')
     files = [(n, u.read(u.DATA / n)) for n, *_ in ko['files']]
@@ -176,8 +217,12 @@ def run():
             build(lang, folder, name, ko, state, files)
         except Exception as e:
             print(f'{lang} 페이지를 만들지 못함: {e!r}')
+    try:
+        cards(ko['videos'])
+    except Exception as e:
+        print(f'공유 페이지를 만들지 못함: {e!r}')
     for old in (u.TOOLS / 'ja', u.TOOLS / 'build_ja.py'):       # 일본어만 있던 때의 파일
         if old.exists():
             shutil.rmtree(old) if old.is_dir() else old.unlink()
     if os.environ.get('GITHUB_ACTIONS'):        # update.yml은 data만 저장하므로 페이지도 같이 저장되게 한다
-        subprocess.run(['git', 'add', '-A', '--', 'tools', ':!tools/__pycache__', *(f for f, _ in LANGS.values() if (u.ROOT / f).exists())], cwd=u.ROOT, check=True)
+        subprocess.run(['git', 'add', '-A', '--', 'tools', ':!tools/__pycache__', *(f for f in ('v', *(f for f, _ in LANGS.values())) if (u.ROOT / f).exists())], cwd=u.ROOT, check=True)

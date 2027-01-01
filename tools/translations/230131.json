@@ -1061,41 +1061,41 @@
   },
   {
    "start": 2389,
-   "ko": "밤비가 아테네 풍경을 보며 그곳에 앉아 햄버거와 콜라를 먹고 싶다고 한다",
+   "ko": "밤비가 아테네에서 햄버거를 먹고 싶다더니 이비자를 누르고 잘못 눌렀을 뿐 사심이 아니라고 한다",
    "ja": {
-    "summary": "バンビ、アテネの景色を眺め現地でハンバーガーとコーラを楽しみたいと話す",
+    "summary": "アテネでハンバーガーを食べたいと言っていたバンビが、イビサを押してしまい、押し間違いで下心ではないと言う",
     "keywords": [
      "アテネ",
-     "ハンバーガー",
-     "旅行先対決"
+     "イビサ",
+     "言い訳"
     ],
     "queries": [
      "バンビ アテネ",
-     "バンビ ハンバーガー"
+     "バンビ イビサ"
     ]
    },
    "en": {
-    "summary": "The view of Athens makes Bamby want to sit there with a burger and cola",
+    "summary": "Bamby says he wants a burger in Athens, then clicks Ibiza and swears it was a mistake",
     "keywords": [
      "Athens",
-     "burger",
-     "destination tournament"
+     "Ibiza",
+     "excuse"
     ],
     "queries": [
      "Bamby Athens",
-     "Bamby burger"
+     "Bamby Ibiza"
     ]
    },
    "tw": {
-    "summary": "斑比看到雅典風景，想坐在那裡吃漢堡配可樂",
+    "summary": "斑比說想在雅典吃漢堡，卻按到伊比薩，辯稱是按錯、不是有私心",
     "keywords": [
      "雅典",
-     "漢堡",
-     "旅遊世界盃"
+     "伊比薩",
+     "解釋"
     ],
     "queries": [
      "斑比 雅典",
-     "斑比 漢堡"
+     "斑比 伊比薩"
     ]
    }
   },
@@ -1575,9 +1575,9 @@
   },
   {
    "start": 3640,
-   "ko": "밤비가 팬들이 밤비 두 글자로 만든 이행시를 읽으며 다음 작품을 받는다",
+   "ko": "밤비가 밤비 이행시로 밤 묵나, 비싸서 못 묵나를 당첨작으로 뽑는다",
    "ja": {
-    "summary": "バンビの2文字で作るあいうえお作文を読み次の作品を募集",
+    "summary": "バンビが「バンビ」のあいうえお作文で「栗食べた？高くて食べられない」を当選作に選ぶ",
     "keywords": [
      "あいうえお作文",
      "二行詩"
@@ -1588,7 +1588,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby reads fans’ two-line acrostics using Bamby and invites more",
+    "summary": "Bamby’s winning acrostic for his name: “Had chestnuts? Nope, too expensive”",
     "keywords": [
      "acrostics",
      "two-line poem",
@@ -1600,7 +1600,7 @@
     ]
    },
    "tw": {
-    "summary": "唸粉絲用斑比兩個韓文字寫的二行詩，繼續收作品",
+    "summary": "斑比選出用「Bamby」做的藏頭詩得獎作「吃栗子了嗎？太貴吃不起」",
     "keywords": [
      "二行詩"
     ],
@@ -1808,38 +1808,41 @@
   },
   {
    "start": 4393,
-   "ko": "밤비가 몸으로 동물을 표현하려는데 벌써 정답이 나오자 책상을 치워 달라고 한다",
+   "ko": "밤비가 몸으로 코뿔소를 표현하자 팬이 바로 맞혀 깜짝 놀란다",
    "ja": {
-    "summary": "バンビ、動物のジェスチャー前に正解が出て机をどけてと頼む",
+    "summary": "バンビが体でサイを表現すると、ファンがすぐに当ててびっくりする",
     "keywords": [
-     "動物",
-     "机"
+     "サイ",
+     "ジェスチャーゲーム",
+     "正解"
     ],
     "queries": [
-     "バンビ 動物",
-     "バンビ 机"
+     "バンビ サイ",
+     "バンビ ジェスチャーゲーム"
     ]
    },
    "en": {
-    "summary": "Someone guesses the animal before Bamby can even mime it, so he asks to have the desk moved",
+    "summary": "Bamby acts out a rhino and is stunned when a fan guesses it right away",
     "keywords": [
-     "animal",
-     "desk"
+     "rhino",
+     "charades",
+     "answer"
     ],
     "queries": [
-     "Bamby animal",
-     "Bamby desk"
+     "Bamby rhino",
+     "Bamby charades"
     ]
    },
    "tw": {
-    "summary": "斑比還沒比完動物就被猜中，請人移開桌子",
+    "summary": "斑比用身體比出犀牛，粉絲馬上猜中，讓他嚇一跳",
     "keywords": [
-     "動物",
-     "桌子"
+     "犀牛",
+     "比手畫腳",
+     "答案"
     ],
     "queries": [
-     "斑比 動物",
-     "斑比 桌子"
+     "斑比 犀牛",
+     "斑比 比手畫腳"
     ]
    }
   },

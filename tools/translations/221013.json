@@ -463,49 +463,42 @@
    }
   },
   {
-   "start": 1890,
-   "ko": "초코 만들기 게임에서 대머리 공주가 나오고 마지막 판에 춤 벌칙이 걸린다",
+   "start": 1853,
+   "ko": "노아가 예준의 초코 만들기를 중계하면서 방송 중이니 말을 하면서 하라고 재촉한다",
    "ja": {
-    "summary": "ノア＆イェジュン、チョコ作りに髪のないお姫様が登場し最終戦は罰ダンス",
+    "summary": "ノアがイェジュンのチョコ作りを実況しながら、配信中だから話しながらやってと急かす",
     "keywords": [
-     "お姫様",
      "チョコ作り",
-     "髪",
-     "ダンス",
-     "お姫様 チョコ作り"
+     "実況",
+     "お姫様"
     ],
     "queries": [
-     "ノア お姫様",
-     "イェジュン お姫様",
-     "ノア チョコ作り"
+     "ノア チョコ作り",
+     "ノア 実況"
     ]
    },
    "en": {
-    "summary": "A bald princess appears as Noah and Yejun play the chocolate game with a dance penalty on the line",
+    "summary": "Noah does commentary on Yejun’s chocolate game and nags him to keep talking since they’re live",
     "keywords": [
-     "bald princess",
      "chocolate game",
-     "dance",
-     "bald princess chocolate game"
+     "commentary",
+     "bald princess"
     ],
     "queries": [
-     "Noah bald princess",
-     "Yejun bald princess",
-     "Noah chocolate game"
+     "Noah chocolate game",
+     "Noah commentary"
     ]
    },
    "tw": {
-    "summary": "諾亞和藝俊巧克力遊戲出現光頭公主，最後一局賭跳舞",
+    "summary": "諾亞轉播藝俊做巧克力，催他正在直播要邊玩邊說話",
     "keywords": [
-     "光頭公主",
      "巧克力遊戲",
-     "跳舞",
-     "光頭公主 巧克力遊戲"
+     "轉播",
+     "光頭公主"
     ],
     "queries": [
-     "諾亞 光頭公主",
-     "藝俊 光頭公主",
-     "諾亞 巧克力遊戲"
+     "諾亞 巧克力遊戲",
+     "諾亞 轉播"
     ]
    }
   },
@@ -698,10 +691,10 @@
    }
   },
   {
-   "start": 2680,
-   "ko": "물만두도 거절당하자 심사위원이 비건 만두를 좋아하는지 의심한다",
+   "start": 2607,
+   "ko": "예준이 게임 속 아저씨가 채식을 시작했다며 비건 만두를 만들지만 또 퇴짜를 맞는다",
    "ja": {
-    "summary": "イェジュン＆ノア、水餃子も却下され審査員はヴィーガン餃子派かと疑う",
+    "summary": "イェジュンがゲームのおじさんは菜食を始めたらしいとヴィーガン餃子を作るが、また却下される",
     "keywords": [
      "ヴィーガン",
      "故郷餃子",
@@ -716,7 +709,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Noah wonder if the judge prefers vegan dumplings after rejecting boiled ones too",
+    "summary": "Yejun claims the man in the game went vegetarian and makes vegan dumplings, only to be rejected again",
     "keywords": [
      "vegan",
      "Hometown Dumplings",
@@ -731,7 +724,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞水煮餃也被打槍，懷疑評審偏愛全素餃",
+    "summary": "藝俊說遊戲裡的大叔開始吃素而做了全素餃，結果又被打槍",
     "keywords": [
      "全素",
      "故鄉水餃",

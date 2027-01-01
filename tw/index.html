@@ -540,7 +540,7 @@ async function copyText(x) {
   const a = el('textarea'); a.value = x; a.readOnly = true; a.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} a.remove(); return ok;
 }
 // 장면 링크: ?s=영상.재생할 초.대사의 초. 열면 메뉴 대신 그 장면만 보여 준다. 여러 장면은 &s=로 잇는다
-const SEND = { one: '공유받은 장면', many: '공유받은 장면', n: '개', go: '다른 장면도 보러 가기', open: '공유하기', x: 'X에 공유', sub: '자막 확인하기', watch: '영상 보기', copy: '링크 복사', done: '✓ 복사됨', fail: '아래 주소를 복사해 주세요', none: '장면을 찾지 못했어요' };
+const SEND = { one: '分享的片段', many: '分享的片段', n: '個', go: '看看其他片段', open: '分享', x: '分享到 X', sub: '查看字幕', watch: '觀看影片', copy: '複製連結', done: '✓ 已複製', fail: '請複製下方連結', none: '找不到這個片段' };
 const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M7.500 7.500L12 3l4.500 4.500M5 12v8h14v-8"/></svg>', CHAIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3.200-3.200a4.500 4.500 0 0 0-6.400-6.400L11.500 6M14 10a4.500 4.500 0 0 0-6.400 0l-3.200 3.200a4.500 4.500 0 0 0 6.400 6.400l1.700-1.600"/></svg>';
 // 공유 주소: /v/영상?재생할 초.대사의 초. 방송 썸네일이 보이는 작은 페이지(tools/build_langs.py가 만든다)를 거쳐 그 장면으로 간다
 const lane = () => page().replace(/\//g, '');

@@ -44,9 +44,9 @@
   },
   {
    "start": 350,
-   "ko": "밤비가 살이 빠진 게 아니라 벌크업 중이라고 하는데 예준과 은호는 힘들어 보인다고 놀린다",
+   "ko": "밤비가 살이 빠진 게 아니라 벌크업 중이라고 하자 은호는 힘들어 보인다고, 예준은 쫄밤이라고 놀린다",
    "ja": {
-    "summary": "バンビが痩せたのではなくバルクアップ中だと言うが、イェジュンとウノに疲れて見えるとからかわれる",
+    "summary": "バンビが痩せたのではなくバルクアップ中だと言うと、ウノは疲れて見える、イェジュンは「チョルバム（ビビりバンビ）」とからかう",
     "keywords": [
      "バルクアップ",
      "筋肉",
@@ -58,7 +58,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby claims he is bulking up rather than losing weight, while Yejun and Eunho tease him for looking tired",
+    "summary": "Bamby says he’s bulking up, not losing weight, but Eunho says he looks tired and Yejun calls him a scaredy Bamby",
     "keywords": [
      "bulking up",
      "muscle",
@@ -70,7 +70,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比說自己不是變瘦而是在增肌，但被藝俊和銀虎笑說看起來很累",
+    "summary": "斑比說不是變瘦而是在增肌，銀虎笑他看起來很累，藝俊叫他膽小斑比",
     "keywords": [
      "增肌",
      "肌肉",
@@ -363,9 +363,9 @@
   },
   {
    "start": 1660,
-   "ko": "밤비가 부자가 많다는 말에 성격 유형을 바꾸려다가 다시 원래 유형이 맞다고 한다",
+   "ko": "밤비가 세계 부자 중에 F가 없다는 말에 INTP로 바꾸려다가 지드래곤이 F라는 말에 INFP로 돌아온다",
    "ja": {
-    "summary": "バンビが富裕層に多いと聞いてMBTIを変えそうになるが、やはり元のタイプが合っていると言う",
+    "summary": "世界の富豪にFがいないと聞いてINTPにしようとしたバンビが、G-DRAGONはFと聞いてINFPに戻る",
     "keywords": [
      "MBTI",
      "INFP",
@@ -378,7 +378,7 @@
     ]
    },
    "en": {
-    "summary": "Hearing few billionaires are F types, Bamby considers switching to INTP before quickly embracing INFP again",
+    "summary": "Hearing no top billionaires are F types, Bamby tries INTP, then returns to INFP when told G-Dragon is an F",
     "keywords": [
      "MBTI",
      "INFP",
@@ -391,7 +391,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比聽說世界富豪大多不是F型一度想改MBTI，後來還是覺得INFP最適合自己",
+    "summary": "斑比聽說世界富豪沒有F型想改當INTP，一聽到G-Dragon是F又變回INFP",
     "keywords": [
      "MBTI",
      "INFP",
@@ -887,44 +887,44 @@
   },
   {
    "start": 4120,
-   "ko": "밤비가 벽에 다섯 명의 잘생긴 남자 사진을 붙여 놨는데 키가 가장 작은 사람이 자기 같았고 현실이 됐다고 한다",
+   "ko": "밤비가 연습생 때 벽에 붙인 다섯 남자 사진 중 베레모를 쓴 사람이 자기 같았는데 실제로 이뤄졌다고 한다",
    "ja": {
-    "summary": "バンビが壁に5人のイケメンの写真を貼っていたら、一番背の低い人が自分に似ていて現実になったと話す",
+    "summary": "練習生の頃に壁に貼った5人の男性の写真で、ベレー帽の人が自分のようだったが現実になったとバンビが話す",
     "keywords": [
      "視覚化",
+     "ベレー帽",
      "写真",
-     "5人",
      "不思議な記憶"
     ],
     "queries": [
-     "バンビ 壁の写真",
-     "バンビ 5人 写真"
+     "バンビ 視覚化",
+     "バンビ ベレー帽"
     ]
    },
    "en": {
-    "summary": "Bamby recalls pinning a magazine photo of five handsome men on his wall, noting the shortest one mirrored him now",
+    "summary": "Bamby says that in a photo of five men he pinned up as a trainee, the one in a beret felt like him, and it came true",
     "keywords": [
      "visualization",
+     "beret",
      "photo",
-     "five men",
      "fate"
     ],
     "queries": [
-     "Bamby wall photo",
-     "five handsome guys"
+     "Bamby visualization",
+     "Bamby beret"
     ]
    },
    "tw": {
-    "summary": "斑比說以前曾在牆上貼五位帥哥的照片，裡面最矮那位感覺像自己，後來真的成真了",
+    "summary": "斑比說練習生時期貼在牆上的五人照片中，戴貝雷帽的人像自己，後來成真了",
     "keywords": [
      "視覺化",
+     "貝雷帽",
      "照片",
-     "五個人",
      "神奇回憶"
     ],
     "queries": [
-     "斑比 牆上照片",
-     "斑比 五人照片"
+     "斑比 視覺化",
+     "斑比 貝雷帽"
     ]
    }
   },
@@ -1128,9 +1128,9 @@
   },
   {
    "start": 5760,
-   "ko": "밤비가 한로로의 노래를 부르고 또 박수를 받아서 얼굴이 진짜 빨개졌다고 한다",
+   "ko": "밤비가 한로로의 0+0을 부르고 또 박수를 받아 얼굴이 진짜 빨개졌다고 한다",
    "ja": {
-    "summary": "バンビがハンロロの曲を歌って再び拍手を浴び、顔が本当に真っ赤になったと言う",
+    "summary": "バンビがハンロロの「0+0」を歌って再び拍手を浴び、顔が本当に真っ赤になったと言う",
     "keywords": [
      "ハンロロ",
      "カバー",
@@ -1142,7 +1142,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby covers Hanroro’s “0+0” and gets swarmed with applause again, saying his face is genuinely burning red",
+    "summary": "Bamby covers Hanroro’s “0+0” and gets another round of applause, saying his face turned really red",
     "keywords": [
      "Hanroro",
      "0+0",
@@ -1155,7 +1155,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比唱完Hanroro的「0+0」又被大家鼓掌包圍，說臉真的變超紅了",
+    "summary": "斑比唱完Hanroro的〈0+0〉又被鼓掌，說臉真的變超紅",
     "keywords": [
      "Hanroro",
      "0+0",
