@@ -561,8 +561,30 @@ def main():
     publish([(n, files[n]) for n in names], state, kw.save())
 
 
+def unpack():
+    """plavefinder.pack(압축 파일)을 맨 바깥이나 tools에 올리면 풀어서 제자리에 넣고 지운다. 풀어서 올릴 필요가 없다"""
+    import zipfile
+    root = Path(__file__).resolve().parent.parent
+    for pack in sorted([*root.glob('*.pack'), *(root / 'tools').glob('*.pack')]):
+        put = []
+        with zipfile.ZipFile(pack) as z:
+            if z.testzip():
+                raise ValueError(f'{pack.name}이 깨져 있음')
+            for n in z.namelist():
+                if not re.fullmatch(r'(index|404)\.html|tools/((episodes|translations|lang)/)?[\w.-]+\.(json|txt|py|md|png)', n) or '..' in n:
+                    continue
+                to = root / n
+                to.parent.mkdir(parents=True, exist_ok=True)
+                to.write_bytes(z.read(n))
+                put.append(n)
+        left = [n for n in ('update.py', 'build_langs.py', 'check.py', 'GUIDE.md') if (root / n).exists()]      # 낱개로 올려 맨 바깥에 남은 것
+        subprocess.run(['git', 'add', '--', *put], cwd=root, check=True)
+        subprocess.run(['git', 'rm', '-q', '-f', '--', str(pack.relative_to(root)), *left], cwd=root, check=True)
+        print(f'{pack.name}: 파일 {len(put)}개를 제자리에 넣음')
+
+
 def tuck():
-    """폴더가 아니라 낱개로 올려 맨 바깥에 놓인 번역 파일을 제자리로 옮기고, 남은 복사본은 지운다."""
+    """폴더가 아니라 낱개로 올려 맨 바깥에 놓인 설명·번역 파일을 제자리로 옮기고, 남은 복사본은 지운다."""
     root = Path(__file__).resolve().parent.parent
     gone, put = [], []
     for f in sorted(root.iterdir()):
@@ -570,13 +592,18 @@ def tuck():
         if m:
             try:
                 new = json.loads(f.read_text(encoding='utf-8'))['episodes']
-                to = root / 'tools' / 'translations' / f'{m[1]}.json'
+                to = root / 'tools' / ('translations' if new and 'ja' in new[0] else 'episodes') / f'{m[1]}.json'
                 old = json.loads(to.read_text(encoding='utf-8'))['episodes'] if to.exists() else []
-                if new and 'ja' in new[0] and len(new) > len(old):      # 더 많이 번역된 쪽만 쓴다
+                if new and ('ja' in new[0] or 'summary' in new[0]) and len(new) >= len(old):      # 장면이 줄어든 옛 파일은 쓰지 않는다
                     to.write_text(f.read_text(encoding='utf-8'), encoding='utf-8')
                     put.append(str(to.relative_to(root)))
             except (ValueError, KeyError, OSError):
                 continue
+        elif f.name in ('check.py', 'GUIDE.md'):
+            to = root / 'tools' / f.name
+            if not to.exists():
+                to.write_text(f.read_text(encoding='utf-8'), encoding='utf-8')
+                put.append(str(to.relative_to(root)))
         elif not (re.fullmatch(r'page-\w+\.json|og-\w+\.png|(words|tips|guide)\.txt', f.name) and (root / 'tools' / 'lang' / f.name).exists()):
             continue
         gone.append(f.name)
@@ -584,13 +611,14 @@ def tuck():
         if put:
             subprocess.run(['git', 'add', '--', *put], cwd=root, check=True)
         subprocess.run(['git', 'rm', '-q', '-f', '--', *gone], cwd=root, check=True)
-        print(f'맨 바깥에 있던 파일 {len(gone)}개 정리, 번역 {len(put)}개 옮김')
+        print(f'맨 바깥에 있던 파일 {len(gone)}개 정리, {len(put)}개 옮김')
 
 
 if __name__ == '__main__':
     code = 0
     try:
         if os.environ.get('GITHUB_ACTIONS'):
+            unpack()
             tuck()
     except Exception as e:
         print(f'파일 정리를 못 함: {e!r}')
