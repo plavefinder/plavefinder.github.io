@@ -894,10 +894,10 @@
    }
   },
   {
-   "start": 3138,
-   "ko": "뽀뽀를 날려 달라는 요청을 어떻게 해야 할지 묻다가 갈매기가 등장한다",
+   "start": 3118,
+   "ko": "뽀뽀를 날려 달라는 요청을 받아 손으로 날렸는데 갈매기 같다고 해서 그러면 어떻게 하면 되냐고 묻는다",
    "ja": {
-    "summary": "ノア、投げキスのやり方を聞くとカモメが登場",
+    "summary": "投げキスをお願いされたノアが手で飛ばしたのに、カモメみたいと言われ、じゃあどうすればいいのかと聞く",
     "keywords": [
      "投げキス",
      "カモメ"
@@ -908,7 +908,7 @@
     ]
    },
    "en": {
-    "summary": "A seagull appears as Noah asks how to blow a kiss",
+    "summary": "Asked to blow a kiss, Noah does it with his hands, but fans say it looks like a seagull, so he asks how he’s supposed to do it",
     "keywords": [
      "blow a kiss",
      "seagull"
@@ -919,7 +919,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞正問怎麼送飛吻，海鷗就出現了",
+    "summary": "諾亞應要求用手送出飛吻，卻被說像海鷗，便反問那到底該怎麼做",
     "keywords": [
      "飛吻",
      "海鷗"
