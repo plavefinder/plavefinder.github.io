@@ -858,39 +858,76 @@
    }
   },
   {
-   "start": 2975,
-   "ko": "하민이 별로 재미없어 보인다며 다른 게임을 고민한다",
+   "start": 2930,
+   "ko": "하민이 황새 게임을 못 깨자 방송을 막 켠 척 인사를 다시 하고 황새가 뭐냐며 시치미를 뗀다",
    "ja": {
-    "summary": "ハミン、面白くなさそうと別ゲームを検討",
+    "summary": "コウノトリゲームをクリアできないハミンが、今配信を始めたふりであいさつし直し、コウノトリって何とととぼける",
     "keywords": [
-     "面白くなさそう",
-     "別ゲーム"
+     "コウノトリゲーム",
+     "とぼける"
     ],
     "queries": [
-     "ハミン 面白くなさそう 別ゲーム",
-     "ハミン 面白くなさそう"
+     "ハミン コウノトリゲーム",
+     "ハミン とぼける"
     ]
    },
    "en": {
-    "summary": "Hamin considers switching games because it looks boring",
+    "summary": "Unable to beat the stork game, Hamin pretends the stream just started, greets everyone again, and asks, “What stork?”",
     "keywords": [
-     "switching games",
-     "boring"
+     "stork game",
+     "playing dumb"
     ],
     "queries": [
-     "Hamin switching games boring",
-     "Hamin switching games"
+     "Hamin stork game",
+     "Hamin playing dumb"
     ]
    },
    "tw": {
-    "summary": "河玟覺得看起來不好玩，考慮換遊戲",
+    "summary": "河玟破不了鸛鳥遊戲，假裝直播剛開始重新打招呼，還裝傻問鸛鳥是什麼",
     "keywords": [
-     "不好玩",
-     "換遊戲"
+     "鸛鳥遊戲",
+     "裝傻"
     ],
     "queries": [
-     "河玟 不好玩 換遊戲",
-     "河玟 不好玩"
+     "河玟 鸛鳥遊戲",
+     "河玟 裝傻"
+    ]
+   }
+  },
+  {
+   "start": 3098,
+   "ko": "늙었다는 말에 하민이 늙는 게 아니라 조금씩 익어 가는 거라며 노사연의 바램 가사를 꺼낸다",
+   "ja": {
+    "summary": "年を取ったという言葉に、ハミンが老いるのではなく少しずつ熟していくのだと、ノ・サヨンの曲の歌詞を引用する",
+    "keywords": [
+     "バラム",
+     "ノ・サヨン"
+    ],
+    "queries": [
+     "ハミン バラム",
+     "ハミン ノ・サヨン"
+    ]
+   },
+   "en": {
+    "summary": "When someone mentions getting old, Hamin quotes a Noh Sa-yeon song about ripening rather than aging",
+    "keywords": [
+     "Noh Sa-yeon",
+     "aging"
+    ],
+    "queries": [
+     "Hamin Noh Sa-yeon",
+     "Hamin aging"
+    ]
+   },
+   "tw": {
+    "summary": "聽到有人說變老，河玟引用盧士燕的歌詞說不是變老，是慢慢成熟",
+    "keywords": [
+     "盧士燕",
+     "變老"
+    ],
+    "queries": [
+     "河玟 盧士燕",
+     "河玟 變老"
     ]
    }
   },
@@ -928,6 +965,43 @@
     "queries": [
      "河玟 年齡層 實際年齡",
      "河玟 年齡層"
+    ]
+   }
+  },
+  {
+   "start": 3255,
+   "ko": "반말 모드에서 야 유하민이라는 말을 들은 하민이 야도 빼고 유도 빼고 불러 달라고 한다",
+   "ja": {
+    "summary": "タメ口モードで「おい、ユ・ハミン」と呼ばれたハミンが、「おい」も「ユ」も抜いてと頼む",
+    "keywords": [
+     "タメ口",
+     "呼び方"
+    ],
+    "queries": [
+     "ハミン タメ口",
+     "ハミン 呼び方"
+    ]
+   },
+   "en": {
+    "summary": "In casual-speech mode, fans call him “Hey, Yoo Hamin,” and Hamin asks them to drop the “hey” and the “Yoo”",
+    "keywords": [
+     "casual speech",
+     "nickname"
+    ],
+    "queries": [
+     "Hamin casual speech",
+     "Hamin nickname"
+    ]
+   },
+   "tw": {
+    "summary": "半語模式下被喊「喂，柳河玟」，河玟要大家把「喂」和「柳」都拿掉",
+    "keywords": [
+     "半語",
+     "稱呼"
+    ],
+    "queries": [
+     "河玟 半語",
+     "河玟 稱呼"
     ]
    }
   },
@@ -1008,38 +1082,38 @@
   },
   {
    "start": 3600,
-   "ko": "하민이 너무 웃어서 갈비뼈에 쥐가 나는 느낌을 설명한다",
+   "ko": "하민이 예준과 밤비의 학교종 보컬 교실을 보고 갈비뼈에 쥐가 날 만큼 웃었다고 한다",
    "ja": {
-    "summary": "ハミン、笑いすぎで肋骨がつる感覚を説明",
+    "summary": "ハミンが、イェジュンとバンビの「学校の鐘」ボーカル教室を見て、あばらがつるほど笑ったと言う",
     "keywords": [
-     "笑いすぎ",
-     "肋骨がつる"
+     "学校の鐘",
+     "あばら"
     ],
     "queries": [
-     "ハミン 笑いすぎ 肋骨がつる",
-     "ハミン 笑いすぎ"
+     "ハミン 学校の鐘",
+     "ハミン あばら"
     ]
    },
    "en": {
-    "summary": "Hamin describes rib cramps from laughing too hard",
+    "summary": "Hamin says Yejun and Bamby’s “School Bell” vocal class made him laugh until his ribs cramped",
     "keywords": [
-     "rib cramps",
-     "laughing too hard"
+     "School Bell",
+     "ribs"
     ],
     "queries": [
-     "Hamin rib cramps laughing too hard",
-     "Hamin rib cramps"
+     "Hamin School Bell",
+     "Hamin ribs"
     ]
    },
    "tw": {
-    "summary": "河玟形容笑過頭像肋骨抽筋",
+    "summary": "河玟說看了藝俊和斑比的〈學校鐘聲〉歌唱教室，笑到肋骨抽筋",
     "keywords": [
-     "笑過頭",
-     "肋骨抽筋"
+     "學校鐘聲",
+     "肋骨"
     ],
     "queries": [
-     "河玟 笑過頭 肋骨抽筋",
-     "河玟 笑過頭"
+     "河玟 學校鐘聲",
+     "河玟 肋骨"
     ]
    }
   },
@@ -1844,6 +1918,43 @@
    }
   },
   {
+   "start": 6589,
+   "ko": "하민이 방금 좋니를 부른 모습을 삭제하고 싶다며 이승기의 삭제를 부른다",
+   "ja": {
+    "summary": "ハミンが、さっき『Like It』を歌った姿を削除したいと、イ・スンギの「削除」を歌う",
+    "keywords": [
+     "削除",
+     "イ・スンギ"
+    ],
+    "queries": [
+     "ハミン 削除",
+     "ハミン イ・スンギ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wants to delete his last performance, so he sings Lee Seung-gi’s “Delete”",
+    "keywords": [
+     "Delete",
+     "Lee Seung-gi"
+    ],
+    "queries": [
+     "Hamin Delete",
+     "Hamin Lee Seung-gi"
+    ]
+   },
+   "tw": {
+    "summary": "河玟想把剛才唱歌的樣子刪除，於是唱起李昇基的〈刪除〉",
+    "keywords": [
+     "刪除",
+     "李昇基"
+    ],
+    "queries": [
+     "河玟 刪除",
+     "河玟 李昇基"
+    ]
+   }
+  },
+  {
    "start": 6770,
    "ko": "하민이 팬들 앞에서 잘 부르고 싶어 보컬 레슨까지 받았다고 한다",
    "ja": {
@@ -1957,6 +2068,43 @@
     "queries": [
      "河玟 怕生 直播開口",
      "河玟 怕生"
+    ]
+   }
+  },
+  {
+   "start": 7160,
+   "ko": "하민이 처음 형들의 방송을 보고 개그맨 연습생인 줄 알았다고 한다",
+   "ja": {
+    "summary": "ハミンが、初めて兄さんたちの配信を見た時、お笑い芸人の練習生だと思ったと言う",
+    "keywords": [
+     "お笑い芸人",
+     "第一印象"
+    ],
+    "queries": [
+     "ハミン お笑い芸人",
+     "ハミン 第一印象"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says when he first watched the others’ streams, he thought they were comedian trainees",
+    "keywords": [
+     "comedian",
+     "first impression"
+    ],
+    "queries": [
+     "Hamin comedian",
+     "Hamin first impression"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說第一次看哥哥們直播時，還以為他們是搞笑藝人練習生",
+    "keywords": [
+     "搞笑藝人",
+     "第一印象"
+    ],
+    "queries": [
+     "河玟 搞笑藝人",
+     "河玟 第一印象"
     ]
    }
   },

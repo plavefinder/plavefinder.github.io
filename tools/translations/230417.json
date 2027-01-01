@@ -46,85 +46,112 @@
   },
   {
    "start": 269,
-   "ko": "밤비와 은호가 가장 인상 깊었던 팬 댓글을 떠올린다",
+   "ko": "은호가 자는 동안 댓글이 9,999개 달린 걸 아침에 다 읽고 눈물이 찔끔 났다고 한다",
    "ja": {
-    "summary": "バンビとウノ、一番印象的だったファンコメントを回想",
+    "summary": "ウノが、寝ている間にコメントが9,999件ついていて、朝全部読んで少し涙が出たと言う",
     "keywords": [
-     "一番印象的",
-     "2人配信",
-     "記憶に残る言葉",
-     "ファンの言葉"
+     "コメント",
+     "9,999件"
     ],
     "queries": [
-     "バンビ 一番印象的 2人配信",
-     "バンビ 一番印象的 記憶に残る言葉"
+     "ウノ コメント",
+     "ウノ 9,999件"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho recall the most memorable fan comment",
+    "summary": "Eunho says he got 9,999 comments while he slept, read every one in the morning and teared up a little",
     "keywords": [
-     "most memorable",
-     "Unforgettable message",
-     "Viewer feedback"
+     "comments",
+     "9,999"
     ],
     "queries": [
-     "Bamby most memorable Unforgettable message",
-     "Bamby most memorable Viewer feedback"
+     "Eunho comments",
+     "Eunho 9,999"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎回想印象最深的粉絲留言",
+    "summary": "銀虎說睡覺時留言衝到9,999則，早上全部看完還流了點眼淚",
     "keywords": [
-     "印象最深",
-     "雙人直播",
-     "印象深刻的留言",
-     "粉絲回饋"
+     "留言",
+     "9,999則"
     ],
     "queries": [
-     "斑比 印象最深 雙人直播",
-     "斑比 印象最深 印象深刻的留言"
+     "銀虎 留言",
+     "銀虎 9,999則"
+    ]
+   }
+  },
+  {
+   "start": 316,
+   "ko": "은호가 팬들의 사랑스러운 댓글에 주접이라는 말을 쓰고 싶지 않다며 이쁜이들 댓글이라고 부른다",
+   "ja": {
+    "summary": "ウノが、ファンのかわいいコメントを「チュジョプ（大げさな愛情表現）」とは呼びたくないと言い、「かわいこちゃんたちのコメント」と呼ぶ",
+    "keywords": [
+     "コメント",
+     "ファン愛"
+    ],
+    "queries": [
+     "ウノ コメント",
+     "ウノ ファン愛"
+    ]
+   },
+   "en": {
+    "summary": "Eunho refuses to call fans’ sweet comments “jujeop” (over-the-top fawning) and dubs them “the pretties’ comments”",
+    "keywords": [
+     "comments",
+     "love for fans"
+    ],
+    "queries": [
+     "Eunho comments",
+     "Eunho love for fans"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說不想用「主接（誇張告白）」形容粉絲可愛的留言，改叫「漂亮寶貝們的留言」",
+    "keywords": [
+     "留言",
+     "愛粉絲"
+    ],
+    "queries": [
+     "銀虎 留言",
+     "銀虎 愛粉絲"
     ]
    }
   },
   {
    "start": 410,
-   "ko": "밤비와 은호가 팬카페 회원이 1만 명을 넘기면 뭘 할지 묻는다",
+   "ko": "밤비가 팬카페 회원 1만 명 공약을 묻자 은호가 곤약이냐고 못 알아듣는 척하며 놀린다",
    "ja": {
-    "summary": "バンビとウノ、ファンカフェが1万人突破したら何をするか質問",
+    "summary": "バンビがファンカフェ会員1万人の「公約（コンヤク）」を聞くと、ウノが「こんにゃく（コニャク）？」と聞き間違えたふりでからかう",
     "keywords": [
-     "ファンカフェ",
-     "1万人突破",
-     "2人配信",
-     "会員数"
+     "公約",
+     "こんにゃく"
     ],
     "queries": [
-     "バンビ ファンカフェ 1万人突破",
-     "バンビ ファンカフェ 2人配信"
+     "バンビ 公約",
+     "バンビ こんにゃく"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho ask what to do when the fan café passes 10,000 members",
+    "summary": "Bamby asks about a pledge (“gongyak”) for 10,000 fan cafe members, and Eunho teases him by hearing “konjac” (“gonyak”)",
     "keywords": [
-     "fan café",
-     "10,000 members",
-     "Membership milestone"
+     "pledge",
+     "konjac"
     ],
     "queries": [
-     "Bamby fan café 10,000 members",
-     "Bamby fan café Membership milestone"
+     "Bamby pledge",
+     "Bamby konjac"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎問粉絲社群破1萬人要做什麼",
+    "summary": "斑比問粉絲咖啡館破萬人的「公約」，銀虎故意聽成「蒟蒻」（韓文發音相近）來逗他",
     "keywords": [
-     "粉絲社群",
-     "1 萬人",
-     "雙人直播",
-     "會員人數"
+     "公約",
+     "蒟蒻"
     ],
     "queries": [
-     "斑比 粉絲社群 1 萬人",
-     "斑比 粉絲社群 雙人直播"
+     "斑比 公約",
+     "斑比 蒟蒻"
     ]
    }
   },
@@ -171,6 +198,80 @@
    }
   },
   {
+   "start": 640,
+   "ko": "트러블 메이커를 불러 달라는 신청에 밤비가 이미 트러블이 많다며 은호의 눈 밑 점을 트러블이라고 놀린다",
+   "ja": {
+    "summary": "「Trouble Maker」のリクエストに、バンビがトラブルならもう十分だと言い、ウノの目の下のほくろを肌トラブルだとからかう",
+    "keywords": [
+     "Trouble Maker",
+     "ほくろ"
+    ],
+    "queries": [
+     "バンビ Trouble Maker",
+     "バンビ ほくろ"
+    ]
+   },
+   "en": {
+    "summary": "Fans request “Trouble Maker,” and Bamby says they have trouble enough, calling the mole under Eunho’s eye a breakout",
+    "keywords": [
+     "Trouble Maker",
+     "mole"
+    ],
+    "queries": [
+     "Bamby Trouble Maker",
+     "Bamby mole"
+    ]
+   },
+   "tw": {
+    "summary": "有人點播〈Trouble Maker〉，斑比說麻煩已經夠多了，還把銀虎眼下的痣說成長痘痘",
+    "keywords": [
+     "Trouble Maker",
+     "痣"
+    ],
+    "queries": [
+     "斑比 Trouble Maker",
+     "斑比 痣"
+    ]
+   }
+  },
+  {
+   "start": 675,
+   "ko": "동물 잠옷 이야기에 은호가 밤비는 말티즈나 토끼가 어울린다고 하고 밤비는 자기는 사자라고 우긴다",
+   "ja": {
+    "summary": "動物パジャマの話で、ウノがバンビにはマルチーズやウサギが似合うと言うが、バンビはライオンだと言い張る",
+    "keywords": [
+     "動物パジャマ",
+     "マルチーズ"
+    ],
+    "queries": [
+     "ウノ 動物パジャマ",
+     "ウノ マルチーズ"
+    ]
+   },
+   "en": {
+    "summary": "On animal pajamas, Eunho says Bamby suits a Maltese or a bunny, while Bamby insists he’s a lion",
+    "keywords": [
+     "animal pajamas",
+     "Maltese"
+    ],
+    "queries": [
+     "Eunho animal pajamas",
+     "Eunho Maltese"
+    ]
+   },
+   "tw": {
+    "summary": "聊到動物睡衣，銀虎說斑比適合馬爾濟斯或兔子，斑比堅持自己是獅子",
+    "keywords": [
+     "動物睡衣",
+     "馬爾濟斯"
+    ],
+    "queries": [
+     "銀虎 動物睡衣",
+     "銀虎 馬爾濟斯"
+    ]
+   }
+  },
+  {
    "start": 747,
    "ko": "밤비와 은호가 서로의 프로필을 대신 써 주기로 한다",
    "ja": {
@@ -206,6 +307,43 @@
     "queries": [
      "斑比 互相代寫 個人檔案",
      "斑比 互相代寫"
+    ]
+   }
+  },
+  {
+   "start": 874,
+   "ko": "은호가 밤비의 프로필을 읽는다며 이름을 최봉비, 나이를 3살이라고 소개하고 아직 키가 성장 중이라고 한다",
+   "ja": {
+    "summary": "ウノがバンビのプロフィールとして、名前はチェ・ボンビ、3歳、まだ身長が成長中と紹介する",
+    "keywords": [
+     "プロフィール",
+     "3歳"
+    ],
+    "queries": [
+     "ウノ プロフィール",
+     "ウノ 3歳"
+    ]
+   },
+   "en": {
+    "summary": "Reading out Bamby’s profile, Eunho introduces him as “Choi Bongbi,” age three and still growing",
+    "keywords": [
+     "profile",
+     "three years old"
+    ],
+    "queries": [
+     "Eunho profile",
+     "Eunho three years old"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎唸斑比的檔案，介紹他叫「崔Bongbi」，3歲，身高還在發育中",
+    "keywords": [
+     "檔案",
+     "3歲"
+    ],
+    "queries": [
+     "銀虎 檔案",
+     "銀虎 3歲"
     ]
    }
   },
@@ -247,39 +385,113 @@
    }
   },
   {
-   "start": 1098,
-   "ko": "밤비가 은호의 단점으로 춤을 꼽는다",
+   "start": 941,
+   "ko": "은호가 밤비의 MBTI를 BABO라고 적고 읽으면 바보라고 알려 준다",
    "ja": {
-    "summary": "バンビ、ウノの弱点にダンスを挙げる",
+    "summary": "ウノがバンビのMBTIを「BABO」と書き、読むと「パボ（おバカ）」になると教える",
     "keywords": [
-     "弱点",
-     "弱点診断"
+     "MBTI",
+     "おバカ"
     ],
     "queries": [
-     "バンビ 弱点 プロフィール",
-     "バンビ 弱点診断 プロフィール"
+     "ウノ MBTI",
+     "ウノ おバカ"
     ]
    },
    "en": {
-    "summary": "Bamby names dancing as Eunho’s weakness",
+    "summary": "Eunho writes Bamby’s MBTI as “BABO” and explains that it reads as “babo,” Korean for dummy",
     "keywords": [
-     "weakness",
-     "Dance weakness"
+     "MBTI",
+     "dummy"
     ],
     "queries": [
-     "Bamby weakness Profile swap",
-     "Bamby Dance weakness Profile swap"
+     "Eunho MBTI",
+     "Eunho dummy"
     ]
    },
    "tw": {
-    "summary": "斑比把跳舞列為銀虎的缺點",
+    "summary": "銀虎把斑比的MBTI寫成「BABO」，說唸起來就是韓文的「笨蛋」",
     "keywords": [
-     "缺點",
-     "舞蹈弱點"
+     "MBTI",
+     "笨蛋"
     ],
     "queries": [
-     "斑比 缺點 舞蹈弱點",
-     "斑比 缺點"
+     "銀虎 MBTI",
+     "銀虎 笨蛋"
+    ]
+   }
+  },
+  {
+   "start": 1003,
+   "ko": "은호가 밤비의 매력 포인트를 단신이라고 적고 항상 미니어처 같아서 귀엽다고 놀린다",
+   "ja": {
+    "summary": "ウノがバンビの魅力ポイントを「低身長」と書き、いつもミニチュアみたいでかわいいとからかう",
+    "keywords": [
+     "低身長",
+     "ミニチュア"
+    ],
+    "queries": [
+     "ウノ 低身長",
+     "ウノ ミニチュア"
+    ]
+   },
+   "en": {
+    "summary": "Eunho lists being short as Bamby’s charm point and teases that he’s cute like a miniature",
+    "keywords": [
+     "short",
+     "miniature"
+    ],
+    "queries": [
+     "Eunho short",
+     "Eunho miniature"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎把斑比的魅力點寫成「矮」，笑說他總像迷你模型一樣可愛",
+    "keywords": [
+     "矮",
+     "迷你模型"
+    ],
+    "queries": [
+     "銀虎 矮",
+     "銀虎 迷你模型"
+    ]
+   }
+  },
+  {
+   "start": 1098,
+   "ko": "은호가 밤비의 프로필에 단점은 춤의 디테일이라고 적고 기다릴게 웨이브가 아쉬웠다며 시범을 보인다",
+   "ja": {
+    "summary": "ウノがバンビのプロフィールに短所はダンスのディテールと書き、「Wait for you」のウェーブが惜しかったと手本を見せる",
+    "keywords": [
+     "短所",
+     "ダンス"
+    ],
+    "queries": [
+     "ウノ 短所",
+     "ウノ ダンス"
+    ]
+   },
+   "en": {
+    "summary": "In Bamby’s profile, Eunho lists dance detail as his weakness and demonstrates how the “Wait for you” wave should look",
+    "keywords": [
+     "weakness",
+     "dancing"
+    ],
+    "queries": [
+     "Eunho weakness",
+     "Eunho dancing"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在斑比的檔案寫缺點是舞蹈細節，還示範〈Wait for you〉的波浪動作該怎麼跳",
+    "keywords": [
+     "缺點",
+     "跳舞"
+    ],
+    "queries": [
+     "銀虎 缺點",
+     "銀虎 跳舞"
     ]
    }
   },
@@ -395,6 +607,43 @@
    }
   },
   {
+   "start": 1343,
+   "ko": "은호의 취미가 오토바이라고 적은 밤비가 사실은 면허도 없이 전동 킥보드나 타는 스타일이라고 폭로한다",
+   "ja": {
+    "summary": "ウノの趣味をバイクと書いたバンビが、実は免許もなく電動キックボードに乗るタイプだと暴露する",
+    "keywords": [
+     "バイク",
+     "電動キックボード"
+    ],
+    "queries": [
+     "バンビ バイク",
+     "バンビ 電動キックボード"
+    ]
+   },
+   "en": {
+    "summary": "Bamby lists motorcycles as Eunho’s hobby, then claims he really has no license and rides an electric scooter",
+    "keywords": [
+     "motorcycle",
+     "electric scooter"
+    ],
+    "queries": [
+     "Bamby motorcycle",
+     "Bamby electric scooter"
+    ]
+   },
+   "tw": {
+    "summary": "斑比寫銀虎的興趣是機車，接著爆料他其實沒駕照，只會騎電動滑板車",
+    "keywords": [
+     "機車",
+     "電動滑板車"
+    ],
+    "queries": [
+     "斑比 機車",
+     "斑比 電動滑板車"
+    ]
+   }
+  },
+  {
    "start": 1398,
    "ko": "밤비가 은호를 귀여워서 아끼는 동생이라고 소개한다",
    "ja": {
@@ -432,76 +681,187 @@
    }
   },
   {
-   "start": 1640,
-   "ko": "은호가 ‘별 의미가 없잖아’ 파트에서 별이 보였다는 말을 듣는다",
+   "start": 1433,
+   "ko": "밤비가 은호의 매력 포인트인 눈 밑 점을 양쪽에 대칭으로 묻은 눈곱이라며 귀엽다고 한다",
    "ja": {
-    "summary": "ウノ、意味がないと歌う箇所で星が見えたという韓国語の言葉遊びを聞く",
+    "summary": "バンビがウノの目の下のほくろを、左右対称についた目やにだと言ってかわいがる",
     "keywords": [
-     "星が見えた",
-     "言葉遊び"
+     "目やに",
+     "ほくろ"
     ],
     "queries": [
-     "ウノ 星が見えた 言葉遊び",
+     "バンビ 目やに",
+     "バンビ ほくろ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby calls the moles under Eunho’s eyes symmetrical eye boogers and says he finds them adorable",
+    "keywords": [
+     "eye boogers",
+     "moles"
+    ],
+    "queries": [
+     "Bamby eye boogers",
+     "Bamby moles"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說銀虎眼下的痣是左右對稱的眼屎，還說很可愛",
+    "keywords": [
+     "眼屎",
+     "痣"
+    ],
+    "queries": [
+     "斑比 眼屎",
+     "斑比 痣"
+    ]
+   }
+  },
+  {
+   "start": 1552,
+   "ko": "밤비가 은호가 공카에 올린 잘 자요 음성이 멋있는 척이라며 그런 건 자기가 하겠다고 한다",
+   "ja": {
+    "summary": "バンビが、ウノがファンカフェに上げた「おやすみ」の音声はかっこつけだと言い、そういうのは自分がやると言う",
+    "keywords": [
+     "おやすみ",
+     "かっこつけ"
+    ],
+    "queries": [
+     "バンビ おやすみ",
+     "バンビ かっこつけ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says Eunho’s “good night” audio on the fan cafe is him acting cool, and that Bamby should be the one doing that",
+    "keywords": [
+     "good night",
+     "acting cool"
+    ],
+    "queries": [
+     "Bamby good night",
+     "Bamby acting cool"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說銀虎在粉絲咖啡館上傳的「晚安」語音在耍帥，這種事該由自己來",
+    "keywords": [
+     "晚安",
+     "耍帥"
+    ],
+    "queries": [
+     "斑比 晚安",
+     "斑比 耍帥"
+    ]
+   }
+  },
+  {
+   "start": 1640,
+   "ko": "은호가 기다릴게를 녹음할 때 밤비의 음정이 안 맞아 어지러워서 별이 보였다며 별 의미가 없잖아 파트를 놀린다",
+   "ja": {
+    "summary": "ウノが「Wait for you」の録音でバンビの音程がずれ、めまいで星が見えたと、歌詞の「ピョル（特別な／星）」にかけてからかう",
+    "keywords": [
+     "録音",
+     "星が見えた"
+    ],
+    "queries": [
+     "ウノ 録音",
      "ウノ 星が見えた"
     ]
    },
    "en": {
-    "summary": "Eunho hears a Korean pun about seeing stars in the line about meaning little",
+    "summary": "Eunho teases that Bamby was so off-pitch recording “Wait for you” he got dizzy and saw stars, punning on “byeol” in the lyric",
     "keywords": [
-     "Korean pun",
+     "recording",
      "seeing stars"
     ],
     "queries": [
-     "Eunho Korean pun seeing stars",
-     "Eunho Korean pun"
+     "Eunho recording",
+     "Eunho seeing stars"
     ]
    },
    "tw": {
-    "summary": "銀虎聽到有人用韓文諧音說唱到沒什麼意義那段時看見星星",
+    "summary": "銀虎笑說錄〈Wait for you〉時斑比音不準，害他頭暈看到星星，拿歌詞裡的「byeol（星星）」玩諧音",
     "keywords": [
-     "諧音",
-     "看見星星"
+     "錄音",
+     "看到星星"
     ],
     "queries": [
-     "銀虎 諧音 看見星星",
-     "銀虎 諧音"
+     "銀虎 錄音",
+     "銀虎 看到星星"
+    ]
+   }
+  },
+  {
+   "start": 1764,
+   "ko": "밤비가 은호와 나란히 서면 동생 얼굴을 올려다봐야 하는 것 자체가 예의 없는 거라며 무릎을 굽히라고 한다",
+   "ja": {
+    "summary": "バンビが、並んで立つと弟の顔を見上げることになるのは礼儀知らずだと言い、ウノに膝を曲げろと言う",
+    "keywords": [
+     "身長差",
+     "礼儀"
+    ],
+    "queries": [
+     "バンビ 身長差",
+     "バンビ 礼儀"
+    ]
+   },
+   "en": {
+    "summary": "Bamby says having to look up at his younger member is plain rude and tells Eunho to bend his knees",
+    "keywords": [
+     "height gap",
+     "manners"
+    ],
+    "queries": [
+     "Bamby height gap",
+     "Bamby manners"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說站在一起要抬頭看弟弟就是沒禮貌，叫銀虎屈膝",
+    "keywords": [
+     "身高差",
+     "禮貌"
+    ],
+    "queries": [
+     "斑比 身高差",
+     "斑比 禮貌"
     ]
    }
   },
   {
    "start": 1845,
-   "ko": "밤비가 은호가 로버와 블루체크를 추는 모습을 떠올린다",
+   "ko": "밤비가 은호의 로버와 블루체크를 보고 기겁했다며 춤 연습을 안 한 걸 사과하라고 한다",
    "ja": {
-    "summary": "バンビ、ウノのRoverとBlue Checkのダンスを回想",
+    "summary": "バンビがウノの「Rover」と「Blue Check」を見て仰天したと言い、練習不足を謝れと迫る",
     "keywords": [
      "Rover",
-     "Blue Check"
+     "謝罪"
     ],
     "queries": [
-     "バンビ Rover Blue Check",
-     "バンビ Rover"
+     "バンビ Rover",
+     "バンビ 謝罪"
     ]
    },
    "en": {
-    "summary": "Bamby recalls Eunho dancing to Rover and Blue Check",
+    "summary": "Bamby says Eunho’s “Rover” and “Blue Check” horrified him and demands an apology for not practicing",
     "keywords": [
      "Rover",
-     "Blue Check"
+     "apology"
     ],
     "queries": [
-     "Bamby Rover Blue Check",
-     "Bamby Rover"
+     "Bamby Rover",
+     "Bamby apology"
     ]
    },
    "tw": {
-    "summary": "斑比想起銀虎跳Rover和Blue Check的樣子",
+    "summary": "斑比說看到銀虎跳〈Rover〉和〈Blue Check〉嚇壞了，要他為沒練舞道歉",
     "keywords": [
      "Rover",
-     "Blue Check"
+     "道歉"
     ],
     "queries": [
-     "斑比 Rover Blue Check",
-     "斑比 Rover"
+     "斑比 Rover",
+     "斑比 道歉"
     ]
    }
   },
@@ -539,6 +899,43 @@
     "queries": [
      "銀虎 500 次 運動企劃",
      "銀虎 500 次"
+    ]
+   }
+  },
+  {
+   "start": 2110,
+   "ko": "화면 문제로 잠시 라디오 방송을 하게 되자 은호가 밤비는 목소리가 소음이라 라디오가 안 어울린다고 한다",
+   "ja": {
+    "summary": "画面トラブルで急きょラジオ配信になり、ウノがバンビの声は騒音だからラジオに向かないと言う",
+    "keywords": [
+     "ラジオ",
+     "騒音"
+    ],
+    "queries": [
+     "ウノ ラジオ",
+     "ウノ 騒音"
+    ]
+   },
+   "en": {
+    "summary": "Screen trouble turns the stream into a radio show, and Eunho says Bamby’s voice is noise, so radio doesn’t suit him",
+    "keywords": [
+     "radio",
+     "noise"
+    ],
+    "queries": [
+     "Eunho radio",
+     "Eunho noise"
+    ]
+   },
+   "tw": {
+    "summary": "畫面出問題臨時變成電台，銀虎說斑比的聲音是噪音，不適合做廣播",
+    "keywords": [
+     "廣播",
+     "噪音"
+    ],
+    "queries": [
+     "銀虎 廣播",
+     "銀虎 噪音"
     ]
    }
   },
@@ -704,6 +1101,43 @@
    }
   },
   {
+   "start": 2957,
+   "ko": "아이돌 육각형 테스트 첫 대결인 손씨름에서 밤비와 은호가 서로 반칙이라고 우겨 승부가 안 난다",
+   "ja": {
+    "summary": "アイドル六角形テストの最初の手押し相撲で、バンビとウノが互いに反則だと言い張り勝負がつかない",
+    "keywords": [
+     "手押し相撲",
+     "反則"
+    ],
+    "queries": [
+     "バンビ 手押し相撲",
+     "バンビ 反則"
+    ]
+   },
+   "en": {
+    "summary": "In the first round of their idol hexagon test, hand wrestling, Bamby and Eunho keep accusing each other of cheating",
+    "keywords": [
+     "hand wrestling",
+     "foul"
+    ],
+    "queries": [
+     "Bamby hand wrestling",
+     "Bamby foul"
+    ]
+   },
+   "tw": {
+    "summary": "偶像六邊形測驗第一關比手力，斑比和銀虎互控對方犯規，勝負難分",
+    "keywords": [
+     "手力對決",
+     "犯規"
+    ],
+    "queries": [
+     "斑比 手力對決",
+     "斑比 犯規"
+    ]
+   }
+  },
+  {
    "start": 3069,
    "ko": "밤비와 은호가 체력 부문에서 나란히 8점을 받는다",
    "ja": {
@@ -737,6 +1171,43 @@
     "queries": [
      "斑比 體力 8 分",
      "斑比 體力"
+    ]
+   }
+  },
+  {
+   "start": 3153,
+   "ko": "한노아 진짜 농협은행이라는 신조어를 은호가 농사지어 나온 허브네, 즉 향기롭다는 뜻이라고 풀이한다",
+   "ja": {
+    "summary": "新語「ハン・ノア本当に農協銀行」を、ウノが「農業で採れたハーブ」、つまりいい香りという意味だと解釈する",
+    "keywords": [
+     "新語",
+     "ハーブ"
+    ],
+    "queries": [
+     "ウノ 新語",
+     "ウノ ハーブ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho decodes the slang “Han Noah is so Nonghyup Bank” as “farm-grown herb,” meaning he smells nice",
+    "keywords": [
+     "slang",
+     "herb"
+    ],
+    "queries": [
+     "Eunho slang",
+     "Eunho herb"
+    ]
+   },
+   "tw": {
+    "summary": "對於新語「韓諾亞真的農協銀行」，銀虎解讀成「種田種出來的香草」，也就是很香",
+    "keywords": [
+     "新語",
+     "香草"
+    ],
+    "queries": [
+     "銀虎 新語",
+     "銀虎 香草"
     ]
    }
   },
@@ -778,6 +1249,80 @@
    }
   },
   {
+   "start": 3308,
+   "ko": "HORV의 뜻을 춥다거나 거꾸로 읽어 보던 은호가 눕혀서 보면 귀여워로 읽힌다는 걸 알아낸다",
+   "ja": {
+    "summary": "「HORV」の意味を「寒い？」と考えたり逆から読んだりしたウノが、横に倒すとハングルの「かわいい」になると気づく",
+    "keywords": [
+     "新語",
+     "かわいい"
+    ],
+    "queries": [
+     "ウノ 新語",
+     "ウノ かわいい"
+    ]
+   },
+   "en": {
+    "summary": "After guessing “cold” and reading it backwards, Eunho realizes “HORV” turned sideways spells “cute” in Hangul",
+    "keywords": [
+     "slang",
+     "cute"
+    ],
+    "queries": [
+     "Eunho slang",
+     "Eunho cute"
+    ]
+   },
+   "tw": {
+    "summary": "猜「HORV」的意思時，銀虎先說是冷、又倒著唸，最後發現轉90度就是韓文的「可愛」",
+    "keywords": [
+     "新語",
+     "可愛"
+    ],
+    "queries": [
+     "銀虎 新語",
+     "銀虎 可愛"
+    ]
+   }
+  },
+  {
+   "start": 3371,
+   "ko": "당모치의 뜻을 맞히다 밤비는 당 떨어지는 모참치, 은호는 당면 모짜렐라 치즈 같은 엉뚱한 답을 낸다",
+   "ja": {
+    "summary": "新語「タンモチ」の意味を、バンビは「糖分切れのモマグロ」、ウノは「春雨モッツァレラチーズ」と珍解答する",
+    "keywords": [
+     "新語",
+     "珍解答"
+    ],
+    "queries": [
+     "バンビ 新語",
+     "バンビ 珍解答"
+    ]
+   },
+   "en": {
+    "summary": "Guessing the slang “dangmochi,” Bamby offers “low-sugar tuna” and Eunho “glass noodles and mozzarella cheese”",
+    "keywords": [
+     "slang",
+     "silly answers"
+    ],
+    "queries": [
+     "Bamby slang",
+     "Bamby silly answers"
+    ]
+   },
+   "tw": {
+    "summary": "猜新語「當模治」時，斑比答「低血糖鮪魚」，銀虎答「冬粉莫札瑞拉起司」，全都亂猜",
+    "keywords": [
+     "新語",
+     "亂猜"
+    ],
+    "queries": [
+     "斑比 新語",
+     "斑比 亂猜"
+    ]
+   }
+  },
+  {
    "start": 3471,
    "ko": "은호가 당모치를 ‘당연 모든 치킨은 옳다’로 풀어낸다",
    "ja": {
@@ -811,6 +1356,80 @@
     "queries": [
      "銀虎 Dangmochi 所有炸雞都對",
      "銀虎 Dangmochi"
+    ]
+   }
+  },
+  {
+   "start": 3504,
+   "ko": "오뱅알의 뜻을 은호가 오늘 방송 알찼다라고 한 번에 맞힌다",
+   "ja": {
+    "summary": "新語「オベンアル」の意味を、ウノが「今日の放送は充実してた」と一発で当てる",
+    "keywords": [
+     "新語",
+     "一発正解"
+    ],
+    "queries": [
+     "ウノ 新語",
+     "ウノ 一発正解"
+    ]
+   },
+   "en": {
+    "summary": "Eunho nails the slang “obaengal” on the first try: “today’s stream was packed full”",
+    "keywords": [
+     "slang",
+     "first try"
+    ],
+    "queries": [
+     "Eunho slang",
+     "Eunho first try"
+    ]
+   },
+   "tw": {
+    "summary": "新語「Obaengal」的意思，銀虎一次就猜中是「今天直播超充實」",
+    "keywords": [
+     "新語",
+     "一次猜中"
+    ],
+    "queries": [
+     "銀虎 新語",
+     "銀虎 一次猜中"
+    ]
+   }
+  },
+  {
+   "start": 3549,
+   "ko": "하지만 꽃이 무슨 꽃인지 묻는 문제에 은호가 벗꽃(But꽃)이라고 바로 맞힌다",
+   "ja": {
+    "summary": "「しかし花」は何の花かという問題に、ウノが「ボッコッ（But花＝桜）」とすぐ当てる",
+    "keywords": [
+     "桜",
+     "なぞなぞ"
+    ],
+    "queries": [
+     "ウノ 桜",
+     "ウノ なぞなぞ"
+    ]
+   },
+   "en": {
+    "summary": "For the riddle “however-flower,” Eunho instantly answers “beot-kkot”: “but” + flower, or cherry blossom",
+    "keywords": [
+     "cherry blossom",
+     "riddle"
+    ],
+    "queries": [
+     "Eunho cherry blossom",
+     "Eunho riddle"
+    ]
+   },
+   "tw": {
+    "summary": "謎題「但是花」是什麼花，銀虎立刻答出「But花」，也就是韓文的櫻花",
+    "keywords": [
+     "櫻花",
+     "謎語"
+    ],
+    "queries": [
+     "銀虎 櫻花",
+     "銀虎 謎語"
     ]
    }
   },
@@ -927,38 +1546,38 @@
   },
   {
    "start": 4198,
-   "ko": "밤비와 은호가 정신력 평가에서 10점 만점에 10점을 외친다",
+   "ko": "정신력 대결에서 은호는 10점 만점에 10점, 밤비는 3점을 받는다",
    "ja": {
-    "summary": "バンビとウノ、精神力は10点満点の10点と叫ぶ",
+    "summary": "メンタル対決で、ウノは10点満点の10点、バンビは3点をもらう",
     "keywords": [
-     "精神力",
-     "10点満点"
+     "メンタル",
+     "3点"
     ],
     "queries": [
-     "バンビ 精神力 10点満点",
-     "バンビ 精神力"
+     "ウノ メンタル",
+     "ウノ 3点"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho shout 10 out of 10 for mental strength",
+    "summary": "In the mental strength round, Eunho gets a perfect 10 while Bamby gets a 3",
     "keywords": [
-     "10 out of 10",
-     "mental strength"
+     "mental strength",
+     "3 points"
     ],
     "queries": [
-     "Bamby 10 out of 10 mental strength",
-     "Bamby 10 out of 10"
+     "Eunho mental strength",
+     "Eunho 3 points"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎大喊精神力滿分10分拿10分",
+    "summary": "精神力對決中，銀虎拿到滿分10分，斑比只有3分",
     "keywords": [
      "精神力",
-     "10 分"
+     "3分"
     ],
     "queries": [
-     "斑比 精神力 10 分",
-     "斑比 精神力"
+     "銀虎 精神力",
+     "銀虎 3分"
     ]
    }
   },
@@ -1004,41 +1623,38 @@
   },
   {
    "start": 4591,
-   "ko": "밤비와 은호가 블랙핑크 안에 에스파가 있냐며 오답을 놀린다",
+   "ko": "에스파가 있다는 힌트에도 은호가 블랙핑크 노래라고 외쳐 블랙핑크에 에스파가 있냐는 말을 듣는다",
    "ja": {
-    "summary": "バンビとウノ、誤答にBLACKPINKの中にaespaがいるのかとツッコミ",
+    "summary": "aespaがいるというヒントなのに、ウノがBLACKPINKの曲だと叫び、BLACKPINKにaespaがいるのかとつっこまれる",
     "keywords": [
      "BLACKPINK",
-     "aespa",
-     "曲当て"
+     "aespa"
     ],
     "queries": [
-     "バンビ BLACKPINK aespa",
-     "バンビ BLACKPINK"
+     "ウノ BLACKPINK",
+     "ウノ aespa"
     ]
    },
    "en": {
-    "summary": "Bamby and Eunho mock a wrong answer by asking if aespa is in BLACKPINK",
+    "summary": "Even with the hint that aespa’s in it, Eunho shouts a BLACKPINK song and gets asked if aespa is in BLACKPINK",
     "keywords": [
-     "aespa",
      "BLACKPINK",
-     "Song quiz"
+     "aespa"
     ],
     "queries": [
-     "Bamby aespa BLACKPINK",
-     "Bamby aespa"
+     "Eunho BLACKPINK",
+     "Eunho aespa"
     ]
    },
    "tw": {
-    "summary": "斑比和銀虎吐槽答錯的人，BLACKPINK裡有aespa嗎",
+    "summary": "提示說裡面有aespa，銀虎還是喊BLACKPINK的歌，被問BLACKPINK裡有aespa嗎",
     "keywords": [
      "BLACKPINK",
-     "aespa",
-     "猜歌"
+     "aespa"
     ],
     "queries": [
-     "斑比 BLACKPINK aespa",
-     "斑比 BLACKPINK"
+     "銀虎 BLACKPINK",
+     "銀虎 aespa"
     ]
    }
   },
@@ -1160,6 +1776,43 @@
    }
   },
   {
+   "start": 5194,
+   "ko": "트와이스 노래를 은호는 임영웅의 사랑은 장난이 아니야, 밤비는 남진의 노래라고 외쳤다가 틀린다",
+   "ja": {
+    "summary": "TWICEの曲を、ウノはイム・ヨンウン、バンビはナム・ジンの曲だと叫んで外す",
+    "keywords": [
+     "TWICE",
+     "曲当て"
+    ],
+    "queries": [
+     "ウノ TWICE",
+     "ウノ 曲当て"
+    ]
+   },
+   "en": {
+    "summary": "It’s a TWICE song, but Eunho shouts Lim Young-woong and Bamby shouts Nam Jin, and both are wrong",
+    "keywords": [
+     "TWICE",
+     "song quiz"
+    ],
+    "queries": [
+     "Eunho TWICE",
+     "Eunho song quiz"
+    ]
+   },
+   "tw": {
+    "summary": "明明是TWICE的歌，銀虎喊林英雄、斑比喊南珍，兩人都答錯",
+    "keywords": [
+     "TWICE",
+     "猜歌"
+    ],
+    "queries": [
+     "銀虎 TWICE",
+     "銀虎 猜歌"
+    ]
+   }
+  },
+  {
    "start": 5404,
    "ko": "밤비와 은호가 NCT의 스티커를 외친다",
    "ja": {
@@ -1233,6 +1886,43 @@
     "queries": [
      "斑比 西瓜 不得不愛",
      "斑比 西瓜"
+    ]
+   }
+  },
+  {
+   "start": 5802,
+   "ko": "살구 애교를 따라 하던 은호가 몸에 힙합이 있어서 잘 안 된다고 핑계를 댄다",
+   "ja": {
+    "summary": "「アンズだよ」の愛嬌をまねるウノが、体にヒップホップがあるからうまくできないと言い訳する",
+    "keywords": [
+     "愛嬌",
+     "ヒップホップ"
+    ],
+    "queries": [
+     "ウノ 愛嬌",
+     "ウノ ヒップホップ"
+    ]
+   },
+   "en": {
+    "summary": "Trying the “I’m an apricot” aegyo, Eunho claims it won’t work because there’s hip-hop in his body",
+    "keywords": [
+     "aegyo",
+     "hip-hop"
+    ],
+    "queries": [
+     "Eunho aegyo",
+     "Eunho hip-hop"
+    ]
+   },
+   "tw": {
+    "summary": "模仿「我是杏桃」撒嬌時，銀虎推說自己身體裡有嘻哈，所以做不來",
+    "keywords": [
+     "撒嬌",
+     "嘻哈"
+    ],
+    "queries": [
+     "銀虎 撒嬌",
+     "銀虎 嘻哈"
     ]
    }
   },
@@ -1311,39 +2001,113 @@
    }
   },
   {
-   "start": 6035,
-   "ko": "밤비가 은호에게 태어날 때부터 머리가 투톤이었냐고 묻는다",
+   "start": 6008,
+   "ko": "손병호 게임에서 은호가 키가 180이 안 넘는 사람 접으라고 해 밤비를 공격한다",
    "ja": {
-    "summary": "バンビ、ウノに生まれつきツートンヘアだったのか質問",
+    "summary": "指折りゲームで、ウノが「身長180cmない人は折って」と言ってバンビを狙い撃ちする",
     "keywords": [
-     "生まれつき",
-     "ツートンヘア"
+     "指折りゲーム",
+     "身長"
     ],
     "queries": [
-     "バンビ 生まれつき ツートンヘア",
-     "バンビ 生まれつき"
+     "ウノ 指折りゲーム",
+     "ウノ 身長"
     ]
    },
    "en": {
-    "summary": "Bamby asks if Eunho was born with two-tone hair",
+    "summary": "In the finger-folding game, Eunho targets Bamby with “fold if you’re under 180 cm”",
     "keywords": [
-     "born with",
-     "two-tone hair"
+     "finger-folding game",
+     "height"
     ],
     "queries": [
-     "Bamby born with two-tone hair",
-     "Bamby born with"
+     "Eunho finger-folding game",
+     "Eunho height"
     ]
    },
    "tw": {
-    "summary": "斑比問銀虎是不是天生就有雙色頭髮",
+    "summary": "玩折手指遊戲時，銀虎說「身高沒有180的人折」，直接攻擊斑比",
     "keywords": [
-     "天生",
-     "雙色頭髮"
+     "折手指遊戲",
+     "身高"
     ],
     "queries": [
-     "斑比 天生 雙色頭髮",
-     "斑比 天生"
+     "銀虎 折手指遊戲",
+     "銀虎 身高"
+    ]
+   }
+  },
+  {
+   "start": 6035,
+   "ko": "염색한 사람 접으라는 말에 은호가 자기는 염색이 아니라고 우기다 태어날 때부터 투톤이었냐는 말에 인정한다",
+   "ja": {
+    "summary": "「髪を染めた人は指を折って」に、ウノが染めていないと言い張るが、生まれつきツートンなのかと聞かれて認める",
+    "keywords": [
+     "ツートン",
+     "髪染め"
+    ],
+    "queries": [
+     "ウノ ツートン",
+     "ウノ 髪染め"
+    ]
+   },
+   "en": {
+    "summary": "Told to fold a finger if his hair is dyed, Eunho denies it until he’s asked if he was born two-toned",
+    "keywords": [
+     "two-tone",
+     "hair dye"
+    ],
+    "queries": [
+     "Eunho two-tone",
+     "Eunho hair dye"
+    ]
+   },
+   "tw": {
+    "summary": "聽到「染過頭髮的人折手指」，銀虎硬說沒染，被問是不是天生雙色才承認",
+    "keywords": [
+     "雙色頭髮",
+     "染髮"
+    ],
+    "queries": [
+     "銀虎 雙色頭髮",
+     "銀虎 染髮"
+    ]
+   }
+  },
+  {
+   "start": 6117,
+   "ko": "은호가 불을 못 쓰는 사람은 다 접으라며 자기만 살아남을 수 있는 조건을 낸다",
+   "ja": {
+    "summary": "ウノが「火を使えない人は全員折って」と、自分だけが生き残れる条件を出す",
+    "keywords": [
+     "指折りゲーム",
+     "火"
+    ],
+    "queries": [
+     "ウノ 指折りゲーム",
+     "ウノ 火"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tells everyone who can’t breathe fire to fold, a condition only he can survive",
+    "keywords": [
+     "finger-folding game",
+     "fire"
+    ],
+    "queries": [
+     "Eunho finger-folding game",
+     "Eunho fire"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說「不會用火的人全部折」，開出只有自己能過關的條件",
+    "keywords": [
+     "折手指遊戲",
+     "火"
+    ],
+    "queries": [
+     "銀虎 折手指遊戲",
+     "銀虎 火"
     ]
    }
   },
@@ -1385,6 +2149,43 @@
    }
   },
   {
+   "start": 6168,
+   "ko": "손가락이 하나 남은 은호가 밤비에게 키보다 마음의 키가 크고 노래도 잘한다며 갑자기 아부한다",
+   "ja": {
+    "summary": "指が残り1本になったウノが、バンビに背より心の身長が高い、歌も上手いと突然お世辞を言う",
+    "keywords": [
+     "お世辞",
+     "心の身長"
+    ],
+    "queries": [
+     "ウノ お世辞",
+     "ウノ 心の身長"
+    ]
+   },
+   "en": {
+    "summary": "Down to one finger, Eunho suddenly flatters Bamby, praising his singing and how tall his heart is",
+    "keywords": [
+     "flattery",
+     "tall heart"
+    ],
+    "queries": [
+     "Eunho flattery",
+     "Eunho tall heart"
+    ]
+   },
+   "tw": {
+    "summary": "只剩一根手指的銀虎突然巴結斑比，誇他心的身高很高、歌也唱得好",
+    "keywords": [
+     "拍馬屁",
+     "心的身高"
+    ],
+    "queries": [
+     "銀虎 拍馬屁",
+     "銀虎 心的身高"
+    ]
+   }
+  },
+  {
    "start": 6308,
    "ko": "밤비가 은호가 엠지력과 정신력에서 앞선다고 정리한다",
    "ja": {
@@ -1418,6 +2219,43 @@
     "queries": [
      "斑比 MZ 世代感 精神力",
      "斑比 MZ 世代感"
+    ]
+   }
+  },
+  {
+   "start": 6326,
+   "ko": "육각형 테스트에서 자기가 더 높게 나온 은호가 그럼 제가 형이라며 키도 높다고 한다",
+   "ja": {
+    "summary": "六角形テストで自分の方が高かったウノが、じゃあ僕がお兄さんですねと言い、背も高いと付け加える",
+    "keywords": [
+     "六角形テスト",
+     "お兄さん"
+    ],
+    "queries": [
+     "ウノ 六角形テスト",
+     "ウノ お兄さん"
+    ]
+   },
+   "en": {
+    "summary": "After scoring higher on the hexagon test, Eunho declares he must be the hyung now, and adds that he’s taller too",
+    "keywords": [
+     "hexagon test",
+     "hyung"
+    ],
+    "queries": [
+     "Eunho hexagon test",
+     "Eunho hyung"
+    ]
+   },
+   "tw": {
+    "summary": "六邊形測驗分數較高的銀虎說那自己就是哥哥了，還補一句身高也比較高",
+    "keywords": [
+     "六邊形測驗",
+     "哥哥"
+    ],
+    "queries": [
+     "銀虎 六邊形測驗",
+     "銀虎 哥哥"
     ]
    }
   },

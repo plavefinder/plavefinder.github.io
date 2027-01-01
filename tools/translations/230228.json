@@ -288,6 +288,43 @@
    }
   },
   {
+   "start": 1102,
+   "ko": "예준이 작년에도 22살이었다고 하자 밤비가 그럼 사랑니도 다시 나는 거냐고 묻는다",
+   "ja": {
+    "summary": "イェジュンが去年も22歳だったと言い、バンビがじゃあ親知らずもまた生えるのと聞く",
+    "keywords": [
+     "22歳",
+     "親知らず"
+    ],
+    "queries": [
+     "イェジュン 22歳",
+     "イェジュン 親知らず"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he was 22 last year too, and Bamby asks if that means his wisdom teeth grow back",
+    "keywords": [
+     "22",
+     "wisdom teeth"
+    ],
+    "queries": [
+     "Yejun 22",
+     "Yejun wisdom teeth"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說去年也是22歲，斑比問那智齒也會再長出來嗎",
+    "keywords": [
+     "22歲",
+     "智齒"
+    ],
+    "queries": [
+     "藝俊 22歲",
+     "藝俊 智齒"
+    ]
+   }
+  },
+  {
    "start": 1125,
    "ko": "예준과 밤비가 3만 명을 넘고도 숫자가 계속 오르고 있다고 한다",
    "ja": {
@@ -409,41 +446,38 @@
   },
   {
    "start": 1493,
-   "ko": "예준과 밤비가 별자리인 게자리로 나이를 따지다가 꽃게띠는 없다고 정정한다",
+   "ko": "밤비가 게자리면 나이가 어떻게 되냐고 물었다가 별자리는 나이가 아니라 생일이라는 걸 깨닫는다",
    "ja": {
-    "summary": "イェジュンとバンビ、かに座で年齢を考えカニ年はないと訂正",
+    "summary": "バンビがかに座なら何歳になるのと聞いて、星座は年齢ではなく誕生日だと気づく",
     "keywords": [
      "かに座",
-     "カニ年",
-     "十二支"
+     "星座"
     ],
     "queries": [
-     "イェジュン かに座 カニ年",
-     "イェジュン かに座 十二支"
+     "バンビ かに座",
+     "バンビ 星座"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby try calculating age from Cancer before remembering there’s no Year of the Crab",
+    "summary": "Bamby asks how old a Cancer would be, then realizes zodiac signs are about birthdays, not age",
     "keywords": [
      "Cancer",
-     "Year of the Crab",
-     "Chinese zodiac"
+     "zodiac"
     ],
     "queries": [
-     "Yejun Cancer Year of the Crab",
-     "Yejun Cancer Chinese zodiac"
+     "Bamby Cancer",
+     "Bamby zodiac"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比用巨蟹座算年齡才想起生肖沒有螃蟹年",
+    "summary": "斑比問巨蟹座是幾歲，後來才發現星座看的是生日不是年齡",
     "keywords": [
      "巨蟹座",
-     "螃蟹年",
-     "生肖"
+     "星座"
     ],
     "queries": [
-     "藝俊 巨蟹座 螃蟹年",
-     "藝俊 巨蟹座 生肖"
+     "斑比 巨蟹座",
+     "斑比 星座"
     ]
    }
   },
@@ -531,41 +565,38 @@
   },
   {
    "start": 1646,
-   "ko": "예준과 밤비가 번데기와 국물의 차이를 따진다",
+   "ko": "예준이 뻔데기는 뻔데기라고 해야 맛이 산다며 빵댕이와 짬뽕까지 예로 들자 밤비가 설득된다",
    "ja": {
-    "summary": "イェジュンとバンビ、ポンデギとその煮汁を区別",
+    "summary": "イェジュンが、ポンテギは強く発音してこそだとパンデンイやチャンポンまで例に出し、バンビが納得する",
     "keywords": [
-     "ポンデギ",
-     "煮汁",
-     "苦手な食べ物"
+     "ポンテギ",
+     "発音"
     ],
     "queries": [
-     "イェジュン ポンデギ 煮汁",
-     "イェジュン ポンデギ 苦手な食べ物"
+     "イェジュン ポンテギ",
+     "イェジュン 発音"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby distinguish silkworm pupae from their broth",
+    "summary": "Yejun argues “ppeondegi” must be said with a hard sound, citing “ppangdaengi” and “jjamppong,” and Bamby is convinced",
     "keywords": [
-     "silkworm pupae",
-     "broth",
-     "Food dislikes"
+     "ppeondegi",
+     "pronunciation"
     ],
     "queries": [
-     "Yejun silkworm pupae broth",
-     "Yejun silkworm pupae Food dislikes"
+     "Yejun ppeondegi",
+     "Yejun pronunciation"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比討論蠶蛹和蠶蛹湯汁的差別",
+    "summary": "藝俊主張「蠶蛹」一定要發重音，還舉屁股和炒碼麵的韓文發音為例，斑比被說服",
     "keywords": [
      "蠶蛹",
-     "蠶蛹湯汁",
-     "不敢吃的食物"
+     "發音"
     ],
     "queries": [
-     "藝俊 蠶蛹 不敢吃的食物",
-     "藝俊 不敢吃的食物 蠶蛹湯汁"
+     "藝俊 蠶蛹",
+     "藝俊 發音"
     ]
    }
   },
@@ -611,41 +642,38 @@
   },
   {
    "start": 2025,
-   "ko": "예준과 밤비가 앨범 준비 중 춤추는 은호를 보고 귀신을 봤다고 치자며 웃는다",
+   "ko": "밤비가 데뷔 앨범을 준비하며 본 은호의 춤이 귀신 같아서 귀신을 본 셈 치자고 한다",
    "ja": {
-    "summary": "イェジュンとバンビ、アルバム準備中のウノのダンスを幽霊目撃扱いして笑う",
+    "summary": "バンビが、デビューアルバムの準備中に見たウノのダンスがお化けみたいだったから、お化けを見たことにしようと言う",
     "keywords": [
-     "幽霊目撃",
-     "ホラーゲーム",
-     "アルバム準備"
+     "お化け",
+     "ダンス"
     ],
     "queries": [
-     "イェジュン 幽霊目撃 ホラーゲーム",
-     "イェジュン 幽霊目撃 アルバム準備"
+     "バンビ お化け",
+     "バンビ ダンス"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby laugh about counting Eunho’s dancing during album prep as a ghost sighting",
+    "summary": "Bamby says Eunho’s dancing looked so ghostly during album prep that it counts as seeing a ghost for good luck",
     "keywords": [
-     "ghost sighting",
-     "Horror game",
-     "Album prep"
+     "ghost",
+     "dancing"
     ],
     "queries": [
-     "Yejun ghost sighting Horror game",
-     "Yejun ghost sighting Album prep"
+     "Bamby ghost",
+     "Bamby dancing"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比笑說籌備專輯時看到銀虎跳舞就當作見鬼",
+    "summary": "斑比說準備出道專輯時看到銀虎跳舞像鬼一樣，就當作看到鬼會大紅",
     "keywords": [
-     "見鬼",
-     "恐怖遊戲",
-     "專輯準備"
+     "鬼",
+     "跳舞"
     ],
     "queries": [
-     "藝俊 見鬼 恐怖遊戲",
-     "藝俊 見鬼 專輯準備"
+     "斑比 鬼",
+     "斑比 跳舞"
     ]
    }
   },
@@ -809,6 +837,43 @@
     "queries": [
      "藝俊 恐怖遊戲 Huggy Wuggy",
      "藝俊 恐怖遊戲 Poppy Playtime"
+    ]
+   }
+  },
+  {
+   "start": 2654,
+   "ko": "방송 중에 하민이 전화해 된장찌개와 김치찌개 중 뭘 먹을지 물어본다",
+   "ja": {
+    "summary": "配信中にハミンから電話が来て、テンジャンチゲとキムチチゲのどちらを食べるか聞かれる",
+    "keywords": [
+     "電話",
+     "チゲ"
+    ],
+    "queries": [
+     "バンビ 電話",
+     "バンビ チゲ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin calls mid-stream to ask whether he should eat doenjang jjigae or kimchi jjigae",
+    "keywords": [
+     "phone call",
+     "jjigae"
+    ],
+    "queries": [
+     "Bamby phone call",
+     "Bamby jjigae"
+    ]
+   },
+   "tw": {
+    "summary": "直播中河玟打電話來，問該吃大醬湯還是泡菜鍋",
+    "keywords": [
+     "電話",
+     "鍋"
+    ],
+    "queries": [
+     "斑比 電話",
+     "斑比 鍋"
     ]
    }
   },
@@ -1128,38 +1193,38 @@
   },
   {
    "start": 3499,
-   "ko": "예준과 밤비가 예준이 200점을 받자 자꾸 타이틀 안무를 한다고 지적한다",
+   "ko": "밤비가 챌린지를 추던 예준이 자꾸 데뷔 타이틀곡 안무를 섞어 스포한다고 지적한다",
    "ja": {
-    "summary": "イェジュンとバンビ、イェジュンが200点を取り何度もタイトル曲の振りをしていると指摘",
+    "summary": "チャレンジを踊るイェジュンが何度もデビュー曲の振付を混ぜてしまい、バンビにネタバレだと言われる",
     "keywords": [
-     "200点",
-     "タイトル曲の振り"
+     "タイトル曲",
+     "ネタバレ"
     ],
     "queries": [
-     "イェジュン 200点 タイトル曲の振り",
-     "イェジュン 200点"
+     "イェジュン タイトル曲",
+     "イェジュン ネタバレ"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby point out Yejun keeps doing the title track choreography after scoring 200 points",
+    "summary": "Bamby calls Yejun out for slipping their debut title track’s choreography into the challenge",
     "keywords": [
-     "title track choreography",
-     "200 points"
+     "title track",
+     "spoiler"
     ],
     "queries": [
-     "Yejun title track choreography 200 points",
-     "Yejun title track choreography"
+     "Yejun title track",
+     "Yejun spoiler"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比發現藝俊拿到200分後一直在跳主打歌的舞步",
+    "summary": "藝俊跳挑戰時一直混進出道主打歌的編舞，斑比說他在劇透",
     "keywords": [
-     "200 分",
-     "主打歌舞步"
+     "主打歌",
+     "劇透"
     ],
     "queries": [
-     "藝俊 200 分 主打歌舞步",
-     "藝俊 200 分"
+     "藝俊 主打歌",
+     "藝俊 劇透"
     ]
    }
   },
@@ -1276,9 +1341,9 @@
   },
   {
    "start": 3922,
-   "ko": "예준과 밤비가 발음부터 배우는 자세까지 짚으며 수업을 시작한다",
+   "ko": "밤비가 보컬을 배우고 싶다고 하자 예준이 발음과 배우는 자세부터 지적한다",
    "ja": {
-    "summary": "イェジュンとバンビ、発音から学ぶ姿勢まで確認して授業開始",
+    "summary": "歌を習いたいと言うバンビに、イェジュンが発音と習う姿勢からダメ出しする",
     "keywords": [
      "発音",
      "学ぶ姿勢",
@@ -1290,7 +1355,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby start class with pronunciation and learning attitude",
+    "summary": "Bamby wants a vocal lesson, and Yejun starts by correcting his pronunciation and attitude",
     "keywords": [
      "pronunciation",
      "learning attitude",
@@ -1302,7 +1367,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比從發音和學習態度開始上課",
+    "summary": "斑比說想學唱歌，藝俊先糾正他的發音和學習態度",
     "keywords": [
      "發音",
      "學習態度",
@@ -1311,6 +1376,43 @@
     "queries": [
      "藝俊 發音 學習態度",
      "藝俊 發音 歌唱教學"
+    ]
+   }
+  },
+  {
+   "start": 4005,
+   "ko": "예준이 밤비의 학교종을 듣고 쿠세가 심하다며 회초리나 글루건을 가져다 달라고 한다",
+   "ja": {
+    "summary": "バンビの「学校の鐘」を聞いたイェジュンが、クセがひどいとムチかグルーガンを持ってきてと言う",
+    "keywords": [
+     "クセ",
+     "グルーガン"
+    ],
+    "queries": [
+     "イェジュン クセ",
+     "イェジュン グルーガン"
+    ]
+   },
+   "en": {
+    "summary": "Hearing Bamby’s “School Bell,” Yejun says he has too many quirks and asks for a switch or a glue gun",
+    "keywords": [
+     "quirks",
+     "glue gun"
+    ],
+    "queries": [
+     "Yejun quirks",
+     "Yejun glue gun"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊聽了斑比唱的〈學校鐘聲〉，說怪習慣太重，要人拿教鞭或熱熔膠槍來",
+    "keywords": [
+     "怪習慣",
+     "熱熔膠槍"
+    ],
+    "queries": [
+     "藝俊 怪習慣",
+     "藝俊 熱熔膠槍"
     ]
    }
   },
@@ -1357,86 +1459,113 @@
    }
   },
   {
-   "start": 4178,
-   "ko": "예준과 밤비가 동요에 기분 좋은 감정을 넣어 보자고 한다",
+   "start": 4130,
+   "ko": "학교가 끝나면 행복하다는 밤비에게 예준이 친구들과 헤어지는데 왜 행복하냐고 묻는다",
    "ja": {
-    "summary": "イェジュンとバンビ、童謡に楽しい気持ちを込めてみる",
+    "summary": "学校が終わるとうれしいと言うバンビに、友達と別れるのになぜうれしいのとイェジュンが聞く",
     "keywords": [
-     "童謡",
-     "楽しい気持ち",
-     "歌のレッスン"
+     "学校",
+     "下校"
     ],
     "queries": [
-     "イェジュン 童謡 楽しい気持ち",
-     "イェジュン 童謡 歌のレッスン"
+     "イェジュン 学校",
+     "イェジュン 下校"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby try putting joy into the children’s song",
+    "summary": "Bamby says the end of school feels happy, and Yejun asks why, since you have to leave your friends",
     "keywords": [
-     "joy",
-     "children’s song",
-     "Singing lesson",
-     "Nursery rhyme"
+     "school",
+     "after school"
     ],
     "queries": [
-     "Yejun joy children’s song",
-     "Yejun joy Singing lesson"
+     "Yejun school",
+     "Yejun after school"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比試著把愉快情緒唱進兒歌",
+    "summary": "斑比說放學很幸福，藝俊問要和朋友分開為什麼會幸福",
     "keywords": [
-     "愉快情緒",
-     "兒歌",
-     "歌唱教學"
+     "學校",
+     "放學"
     ],
     "queries": [
-     "藝俊 愉快情緒 兒歌",
-     "藝俊 愉快情緒 歌唱教學"
+     "藝俊 學校",
+     "藝俊 放學"
     ]
    }
   },
   {
-   "start": 4338,
-   "ko": "예준과 밤비가 감정을 맞히는 문제에 동네 바보라는 답이 나온다",
+   "start": 4178,
+   "ko": "예준이 학교가 끝나 도파민이 확 오른 느낌으로 학교종을 부르라고 밤비에게 가르친다",
    "ja": {
-    "summary": "イェジュンとバンビ、感情当てで近所のおバカさんという答えが出る",
+    "summary": "イェジュンが、学校が終わってドーパミンが一気に上がる感じで「学校の鐘」を歌うようバンビに教える",
     "keywords": [
-     "感情当て",
-     "近所のおバカさん",
-     "歌のレッスン",
-     "童謡"
+     "学校の鐘",
+     "ドーパミン"
     ],
     "queries": [
-     "イェジュン 感情当て 近所のおバカさん",
-     "イェジュン 感情当て 歌のレッスン"
+     "イェジュン 学校の鐘",
+     "イェジュン ドーパミン"
     ]
    },
    "en": {
-    "summary": "Yejun and Bamby get “village idiot” as an emotion quiz answer",
+    "summary": "Yejun teaches Bamby to sing “School Bell” as if his dopamine just spiked because school’s out",
     "keywords": [
-     "village idiot",
-     "emotion quiz",
-     "Singing lesson",
-     "Nursery rhyme"
+     "School Bell",
+     "dopamine"
     ],
     "queries": [
-     "Yejun village idiot emotion quiz",
-     "Yejun village idiot Singing lesson"
+     "Yejun School Bell",
+     "Yejun dopamine"
     ]
    },
    "tw": {
-    "summary": "藝俊和斑比玩猜情緒竟有人答鄰居傻瓜",
+    "summary": "藝俊教斑比唱〈學校鐘聲〉時，要唱出放學後多巴胺飆升的感覺",
     "keywords": [
-     "猜情緒",
-     "鄰居傻瓜",
-     "歌唱教學",
-     "兒歌"
+     "學校鐘聲",
+     "多巴胺"
     ],
     "queries": [
-     "藝俊 猜情緒 鄰居傻瓜",
-     "藝俊 猜情緒 歌唱教學"
+     "藝俊 學校鐘聲",
+     "藝俊 多巴胺"
+    ]
+   }
+  },
+  {
+   "start": 4328,
+   "ko": "예준과 밤비가 보컬과 댄서를 서로 바꿔도 되겠다고 으쓱하자 동네 바보라는 댓글이 달린다",
+   "ja": {
+    "summary": "イェジュンとバンビがボーカルとダンサーを交代してもいいと得意げになると、「町のおバカ」とコメントが来る",
+    "keywords": [
+     "町のおバカ",
+     "ポジション交代"
+    ],
+    "queries": [
+     "イェジュン 町のおバカ",
+     "イェジュン ポジション交代"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Bamby brag they could swap vocal and dance roles, and a comment calls them village fools",
+    "keywords": [
+     "village fool",
+     "swapping roles"
+    ],
+    "queries": [
+     "Yejun village fool",
+     "Yejun swapping roles"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和斑比得意地說主唱和舞者可以互換，留言卻說他們是村裡的傻瓜",
+    "keywords": [
+     "村裡的傻瓜",
+     "互換位置"
+    ],
+    "queries": [
+     "藝俊 村裡的傻瓜",
+     "藝俊 互換位置"
     ]
    }
   },

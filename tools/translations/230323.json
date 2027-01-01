@@ -552,6 +552,43 @@
    }
   },
   {
+   "start": 1451,
+   "ko": "예라인으로 갈까 고민하던 은호가 노아의 전화가 오자마자 노라인 은호입니다라고 인사한다",
+   "ja": {
+    "summary": "イェライン入りを悩んでいたウノが、ノアから電話が来た途端「ノラインのウノです」と挨拶する",
+    "keywords": [
+     "電話",
+     "ノライン"
+    ],
+    "queries": [
+     "ウノ 電話",
+     "ウノ ノライン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho was pondering joining the Ye line, but the moment Noah calls he greets him as “Eunho of the No line”",
+    "keywords": [
+     "phone call",
+     "No line"
+    ],
+    "queries": [
+     "Eunho phone call",
+     "Eunho No line"
+    ]
+   },
+   "tw": {
+    "summary": "原本在考慮投靠藝line的銀虎，一接到諾亞的電話立刻說「我是諾line的銀虎」",
+    "keywords": [
+     "電話",
+     "諾line"
+    ],
+    "queries": [
+     "銀虎 電話",
+     "銀虎 諾line"
+    ]
+   }
+  },
+  {
    "start": 1596,
    "ko": "전화로 연결된 노아가 운전 중이라고 농담하다가 다음 곡을 1절 정도 만들어 뒀다고 한다",
    "ja": {
@@ -588,6 +625,43 @@
     "queries": [
      "諾亞 開車 一段主歌",
      "諾亞 開車 電話連線"
+    ]
+   }
+  },
+  {
+   "start": 1655,
+   "ko": "노아와 통화가 끝나자 은호가 이제 방송 안 보겠죠라고 확인하고는 예라인을 좋아한다고 말을 바꾼다",
+   "ja": {
+    "summary": "ノアとの電話が終わると、ウノがもう配信は見てないですよねと確かめてから、イェラインが好きだと言い換える",
+    "keywords": [
+     "イェライン",
+     "ノライン"
+    ],
+    "queries": [
+     "ウノ イェライン",
+     "ウノ ノライン"
+    ]
+   },
+   "en": {
+    "summary": "Once Noah hangs up, Eunho checks that he’s no longer watching, then switches back to loving the Ye line",
+    "keywords": [
+     "Ye line",
+     "No line"
+    ],
+    "queries": [
+     "Eunho Ye line",
+     "Eunho No line"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞一掛電話，銀虎先確認他應該沒在看直播了，就改口說喜歡藝line",
+    "keywords": [
+     "藝line",
+     "諾line"
+    ],
+    "queries": [
+     "銀虎 藝line",
+     "銀虎 諾line"
     ]
    }
   },
@@ -670,40 +744,38 @@
   },
   {
    "start": 2152,
-   "ko": "예준이 랩뿐 아니라 노래까지 잘한다며 은호를 칭찬하고, 은호는 밤비의 음색을 칭찬한다",
+   "ko": "예준이 노래도 랩도 다 잘하는 넌 정체가 뭐냐고 칭찬하자 은호가 저는 늑대라고 답해 예준의 말문이 막힌다",
    "ja": {
-    "summary": "イェジュンが、ラップだけでなく歌も上手いとウノを褒め、ウノはバンビの声の魅力を褒める",
+    "summary": "歌もラップもうまい君の正体は何とイェジュンが褒めると、ウノが「僕はオオカミです」と答え、イェジュンが言葉に詰まる",
     "keywords": [
-     "ラップ",
-     "パート分け"
+     "オオカミ",
+     "正体"
     ],
     "queries": [
-     "イェジュン ラップ パート分け",
-     "イェジュン ラップ"
+     "イェジュン オオカミ",
+     "イェジュン 正体"
     ]
    },
    "en": {
-    "summary": "Yejun praises Eunho for being great at singing as well as rapping, and Eunho praises Bamby’s vocal tone",
+    "summary": "Yejun praises Eunho for singing and rapping so well and asks what he really is, and Eunho’s “I’m a wolf” leaves him speechless",
     "keywords": [
-     "vocals",
-     "rap",
-     "line distribution"
+     "wolf",
+     "praise"
     ],
     "queries": [
-     "Yejun parts based on strengths",
-     "Yejun vocal and rap arrangement"
+     "Yejun wolf",
+     "Yejun praise"
     ]
    },
    "tw": {
-    "summary": "藝俊稱讚銀虎不只饒舌，連唱歌也很厲害，銀虎則稱讚斑比的音色",
+    "summary": "藝俊稱讚銀虎唱歌rap都強，問他到底是什麼來頭，銀虎回「我是狼」讓藝俊語塞",
     "keywords": [
-     "歌唱",
-     "饒舌",
-     "分配唱段"
+     "狼",
+     "稱讚"
     ],
     "queries": [
-     "藝俊 歌唱 饒舌",
-     "藝俊 歌唱"
+     "藝俊 狼",
+     "藝俊 稱讚"
     ]
    }
   },
@@ -746,38 +818,38 @@
   },
   {
    "start": 2362,
-   "ko": "예준과 은호가 밤비를 칭찬하던 중 갑자기 밤비를 부른다",
+   "ko": "예준과 은호가 밤비의 파트를 듣고 있는데 밤비가 전화를 걸자 은호가 안 받아도 된다며 장난친다",
    "ja": {
-    "summary": "イェジュンとウノ、バンビを褒めている途中で突然本人を呼ぶ",
+    "summary": "イェジュンとウノがバンビのパートを聴いているとバンビから電話が来て、ウノが出なくていいとふざける",
     "keywords": [
-     "褒めている途中",
-     "本人を呼ぶ"
+     "電話",
+     "バンビのパート"
     ],
     "queries": [
-     "イェジュン 褒めている途中 本人を呼ぶ",
-     "イェジュン 褒めている途中"
+     "イェジュン 電話",
+     "イェジュン バンビのパート"
     ]
    },
    "en": {
-    "summary": "Yejun and Eunho suddenly call out to Bamby while praising him",
+    "summary": "While Yejun and Eunho listen to Bamby’s part, Bamby himself calls, and Eunho jokes they don’t have to pick up",
     "keywords": [
-     "call out",
-     "praising him"
+     "phone call",
+     "Bamby’s part"
     ],
     "queries": [
-     "Yejun call out praising him",
-     "Yejun call out"
+     "Yejun phone call",
+     "Yejun Bamby’s part"
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎正稱讚斑比時突然叫本人",
+    "summary": "藝俊和銀虎正在聽斑比的part，斑比就打電話來，銀虎開玩笑說不用接",
     "keywords": [
-     "稱讚",
-     "叫本人"
+     "電話",
+     "斑比的part"
     ],
     "queries": [
-     "藝俊 稱讚 叫本人",
-     "藝俊 稱讚"
+     "藝俊 電話",
+     "藝俊 斑比的part"
     ]
    }
   },
@@ -889,6 +961,43 @@
     "queries": [
      "藝俊 粉絲社群 社群平台",
      "藝俊 粉絲社群"
+    ]
+   }
+  },
+  {
+   "start": 2771,
+   "ko": "노아는 치즈 창법, 밤비는 키즈 창법이라는 댓글에 은호가 라임이 좋다며 맞장구친다",
+   "ja": {
+    "summary": "ノアはチーズ唱法、バンビはキッズ唱法というコメントに、ウノが韻がいいと盛り上がる",
+    "keywords": [
+     "チーズ唱法",
+     "キッズ唱法"
+    ],
+    "queries": [
+     "ウノ チーズ唱法",
+     "ウノ キッズ唱法"
+    ]
+   },
+   "en": {
+    "summary": "A comment says Noah sings “cheese style” and Bamby “kids style,” and Eunho loves the rhyme",
+    "keywords": [
+     "cheese style",
+     "kids style"
+    ],
+    "queries": [
+     "Eunho cheese style",
+     "Eunho kids style"
+    ]
+   },
+   "tw": {
+    "summary": "留言說諾亞是「起司唱法」、斑比是「Kids唱法」，銀虎大讚押韻押得好",
+    "keywords": [
+     "起司唱法",
+     "Kids唱法"
+    ],
+    "queries": [
+     "銀虎 起司唱法",
+     "銀虎 Kids唱法"
     ]
    }
   },
@@ -1207,6 +1316,43 @@
    }
   },
   {
+   "start": 3652,
+   "ko": "은호가 밤비 안경을 훔쳐 와 쓰지만 반응이 별로라 밤비에게 돌려주자는 말이 나온다",
+   "ja": {
+    "summary": "ウノがバンビの眼鏡を盗んできてかけるが反応がいまいちで、バンビに返そうという話になる",
+    "keywords": [
+     "眼鏡",
+     "バンビ"
+    ],
+    "queries": [
+     "ウノ 眼鏡",
+     "ウノ バンビ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tries on glasses he “stole” from Bamby, but fans aren’t impressed and say to give them back",
+    "keywords": [
+     "glasses",
+     "Bamby"
+    ],
+    "queries": [
+     "Eunho glasses",
+     "Eunho Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎戴上從斑比那裡「偷來」的眼鏡，反應卻不好，大家說還給斑比吧",
+    "keywords": [
+     "眼鏡",
+     "斑比"
+    ],
+    "queries": [
+     "銀虎 眼鏡",
+     "銀虎 斑比"
+    ]
+   }
+  },
+  {
    "start": 3754,
    "ko": "예준과 은호가 영상 통화 팬 사인회를 강하게 어필해 보겠다고 한다",
    "ja": {
@@ -1368,6 +1514,43 @@
    }
   },
   {
+   "start": 4304,
+   "ko": "하민이 전화로 어제 로버 춤을 알려 줬는데 은호가 발전이 없다고 하자 은호가 너랑 비슷하다고 우긴다",
+   "ja": {
+    "summary": "ハミンが電話で、昨日「Rover」を教えたのにウノに成長がないと言い、ウノは君に似てると言い張る",
+    "keywords": [
+     "Rover",
+     "電話"
+    ],
+    "queries": [
+     "ウノ Rover",
+     "ウノ 電話"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says over the phone that Eunho hasn’t improved since yesterday’s “Rover” lesson, and Eunho insists he looks just like him",
+    "keywords": [
+     "Rover",
+     "phone call"
+    ],
+    "queries": [
+     "Eunho Rover",
+     "Eunho phone call"
+    ]
+   },
+   "tw": {
+    "summary": "河玟在電話裡說昨天教了〈Rover〉銀虎卻沒進步，銀虎硬說自己跳得跟他很像",
+    "keywords": [
+     "Rover",
+     "電話"
+    ],
+    "queries": [
+     "銀虎 Rover",
+     "銀虎 電話"
+    ]
+   }
+  },
+  {
    "start": 4342,
    "ko": "전화로 연결된 하민이 라면은 이미 먹어서 저녁은 닭가슴살을 먹겠다고 하고 새 임시 치아가 생겼다고 한다",
    "ja": {
@@ -1447,6 +1630,80 @@
     "queries": [
      "藝俊 上課 個人練習不足",
      "藝俊 上課 課堂複習"
+    ]
+   }
+  },
+  {
+   "start": 4514,
+   "ko": "은호가 하민과 춤선이 비슷하다고 우기다 예라인 탈락 통보를 받자 슬퍼서 불도 안 나온다고 한다",
+   "ja": {
+    "summary": "ウノがハミンと踊りの線が似ていると言い張り、イェライン脱落を告げられ、悲しくて火も出ないと言う",
+    "keywords": [
+     "イェライン",
+     "脱落"
+    ],
+    "queries": [
+     "ウノ イェライン",
+     "ウノ 脱落"
+    ]
+   },
+   "en": {
+    "summary": "Eunho gets cut from the Ye line for insisting he dances like Hamin and says he’s too sad to even make fire",
+    "keywords": [
+     "Ye line",
+     "eliminated"
+    ],
+    "queries": [
+     "Eunho Ye line",
+     "Eunho eliminated"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎硬說舞姿像河玟，被宣告淘汰出藝line，難過到連火都噴不出來",
+    "keywords": [
+     "藝line",
+     "淘汰"
+    ],
+    "queries": [
+     "銀虎 藝line",
+     "銀虎 淘汰"
+    ]
+   }
+  },
+  {
+   "start": 4599,
+   "ko": "예라인도 노라인도 아닌 밤비가 사실 대표님 라인인 윌라인으로 예능 출연을 노린다고 추측한다",
+   "ja": {
+    "summary": "イェラインでもノラインでもないバンビは、実は代表の「ウィルライン」でバラエティ出演を狙っていると推測する",
+    "keywords": [
+     "ウィルライン",
+     "代表"
+    ],
+    "queries": [
+     "イェジュン ウィルライン",
+     "イェジュン 代表"
+    ]
+   },
+   "en": {
+    "summary": "Since Bamby’s in neither the Ye nor No line, they guess he’s on the CEO’s “Will-Line,” angling for variety shows",
+    "keywords": [
+     "Will-Line",
+     "CEO"
+    ],
+    "queries": [
+     "Yejun Will-Line",
+     "Yejun CEO"
+    ]
+   },
+   "tw": {
+    "summary": "斑比既不是藝line也不是諾line，兩人猜他其實是代表的「Will-Line」，想上綜藝節目",
+    "keywords": [
+     "Will-Line",
+     "代表"
+    ],
+    "queries": [
+     "藝俊 Will-Line",
+     "藝俊 代表"
     ]
    }
   },

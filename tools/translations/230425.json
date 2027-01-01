@@ -300,77 +300,187 @@
    }
   },
   {
-   "start": 1019,
-   "ko": "하민이 목소리가 나오지 않아 진행에 차질을 빚는다",
+   "start": 871,
+   "ko": "감기에 걸린 노아가 싸워서 이겨야 한다며 혼자 빡세게 운동했다가 목소리를 잃고 아플 땐 쉬어야 한다는 교훈을 얻는다",
    "ja": {
-    "summary": "ハミン、声が出ないため進行中断",
+    "summary": "風邪をひいたノアが、戦って治すと一人で激しく筋トレした結果声を失い、病気の時は休むべきという教訓を得る",
     "keywords": [
-     "声が出ない",
-     "進行中断"
+     "風邪",
+     "筋トレ"
     ],
     "queries": [
-     "ハミン 声が出ない 進行中断",
-     "ハミン 声が出ない"
+     "ノア 風邪",
+     "ノア 筋トレ"
     ]
    },
    "en": {
-    "summary": "Hamin runs into audio trouble when his voice won’t come through",
+    "summary": "Noah tried to beat his cold with a hard workout, lost his voice, and learned the lesson that you should rest when you’re sick",
     "keywords": [
-     "missing voice",
-     "audio glitch",
-     "interrupted show"
+     "cold",
+     "workout"
     ],
     "queries": [
-     "Hamin voice not coming through",
-     "Hamin technical trouble first full lineup"
+     "Noah cold",
+     "Noah workout"
     ]
    },
    "tw": {
-    "summary": "河玟因為沒有聲音影響節目進行",
+    "summary": "感冒的諾亞想靠狂練重訓打敗病毒，結果失聲，學到生病就該休息的教訓",
     "keywords": [
-     "沒有聲音",
-     "節目進行"
+     "感冒",
+     "重訓"
     ],
     "queries": [
-     "河玟 沒有聲音 節目進行",
-     "河玟 沒有聲音"
+     "諾亞 感冒",
+     "諾亞 重訓"
+    ]
+   }
+  },
+  {
+   "start": 1019,
+   "ko": "하민의 마이크가 계속 들리지 않아 진행을 못 하자 멤버들이 하민이만 빼고 갈지 고민한다",
+   "ja": {
+    "summary": "ハミンのマイクが聞こえず進行が止まり、メンバーがハミン抜きで進めるか悩む",
+    "keywords": [
+     "マイク",
+     "ハミン"
+    ],
+    "queries": [
+     "ハミン マイク",
+     "ハミン ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin’s mic keeps failing and stalls the show, so the members wonder whether to go on without him",
+    "keywords": [
+     "microphone",
+     "Hamin"
+    ],
+    "queries": [
+     "Hamin microphone",
+     "Hamin Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "河玟的麥克風一直沒聲音，流程卡住，成員煩惱要不要先不算他繼續",
+    "keywords": [
+     "麥克風",
+     "河玟"
+    ],
+    "queries": [
+     "河玟 麥克風",
+     "河玟 河玟"
+    ]
+   }
+  },
+  {
+   "start": 1060,
+   "ko": "은호가 밤비의 첫 방송은 안 봤다며 그냥 손이 안 갔다고 해 밤비를 서운하게 한다",
+   "ja": {
+    "summary": "ウノがバンビの初配信は見ていない、なんとなく手が伸びなかったと言い、バンビをがっかりさせる",
+    "keywords": [
+     "初配信",
+     "バンビ"
+    ],
+    "queries": [
+     "ウノ 初配信",
+     "ウノ バンビ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he never watched Bamby’s first stream because he “just didn’t feel like clicking it”",
+    "keywords": [
+     "first stream",
+     "Bamby"
+    ],
+    "queries": [
+     "Eunho first stream",
+     "Eunho Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說沒看過斑比的第一次直播，就是沒有想點開的意願",
+    "keywords": [
+     "第一次直播",
+     "斑比"
+    ],
+    "queries": [
+     "銀虎 第一次直播",
+     "銀虎 斑比"
     ]
    }
   },
   {
    "start": 1198,
-   "ko": "플레이브 다섯 멤버가 실버 버튼의 각도를 바꿔 보라색이 보이게 한다",
+   "ko": "노아가 묵직한 실버 버튼을 들고 프론트레이즈를 하려다가 각도에 따라 보라색이 비친다고 보여 준다",
    "ja": {
-    "summary": "PLAVEの5人、銀の盾の角度を変えて紫色を見せる",
+    "summary": "ノアがずっしりした銀の盾でフロントレイズをしようとし、角度によって紫色に見えると見せる",
     "keywords": [
      "銀の盾",
-     "紫色"
+     "フロントレイズ"
     ],
     "queries": [
-     "PLAVE 銀の盾 紫色",
-     "PLAVE 銀の盾"
+     "ノア 銀の盾",
+     "ノア フロントレイズ"
     ]
    },
    "en": {
-    "summary": "All five members of PLAVE tilt the Silver Play Button to show purple",
+    "summary": "Noah treats the hefty Silver Play Button as a front-raise weight, then shows how it turns purple at an angle",
     "keywords": [
      "Silver Play Button",
-     "purple"
+     "front raise"
     ],
     "queries": [
-     "PLAVE Silver Play Button purple",
-     "PLAVE Silver Play Button"
+     "Noah Silver Play Button",
+     "Noah front raise"
     ]
    },
    "tw": {
-    "summary": "PLAVE五人調整白銀獎牌角度讓紫色顯現",
+    "summary": "諾亞拿著沉甸甸的銀盾想做前平舉，又示範換個角度會變紫色",
     "keywords": [
-     "白銀獎牌",
-     "紫色"
+     "銀盾",
+     "前平舉"
     ],
     "queries": [
-     "PLAVE 白銀獎牌 紫色",
-     "PLAVE 白銀獎牌"
+     "諾亞 銀盾",
+     "諾亞 前平舉"
+    ]
+   }
+  },
+  {
+   "start": 1370,
+   "ko": "방송 문제로 기다리는 동안 눈치 게임을 하는데 아무도 2를 안 해 서로 네가 걸렸다고 우긴다",
+   "ja": {
+    "summary": "配信トラブルの待ち時間に「空気読みゲーム」をするが、誰も2を言っておらず、互いに負けはそっちだと言い張る",
+    "keywords": [
+     "空気読みゲーム",
+     "待ち時間"
+    ],
+    "queries": [
+     "バンビ 空気読みゲーム",
+     "バンビ 待ち時間"
+    ]
+   },
+   "en": {
+    "summary": "Killing time during tech trouble, they play the Nunchi Game, but nobody ever said “two,” so everyone blames everyone else",
+    "keywords": [
+     "Nunchi Game",
+     "tech trouble"
+    ],
+    "queries": [
+     "Bamby Nunchi Game",
+     "Bamby tech trouble"
+    ]
+   },
+   "tw": {
+    "summary": "等待設備修復時玩「看臉色報數」，結果沒人喊2，大家互推是對方輸",
+    "keywords": [
+     "看臉色報數",
+     "設備故障"
+    ],
+    "queries": [
+     "斑比 看臉色報數",
+     "斑比 設備故障"
     ]
    }
   },
@@ -567,42 +677,113 @@
    }
   },
   {
-   "start": 2376,
-   "ko": "예준이 자세 때문에 인류 진화 과정 같다는 놀림을 받는다",
+   "start": 2320,
+   "ko": "귀여운 꽃이 피었습니다를 외치는 술래 하민에게 형들이 너부터 귀엽게 하라고 하자 내가 지금 왕이라고 버틴다",
    "ja": {
-    "summary": "イェジュン、姿勢が人類の進化みたいといじられる",
+    "summary": "「かわいい花が咲きました」と言う鬼のハミンに、兄たちがまず自分がかわいくやれと言うと、今は僕が王様だと拒む",
     "keywords": [
-     "姿勢",
-     "人類の進化",
-     "だるまさんがころんだ"
+     "だるまさんがころんだ",
+     "かわいい花"
     ],
     "queries": [
-     "イェジュン 姿勢 人類の進化",
-     "イェジュン 姿勢"
+     "ハミン だるまさんがころんだ",
+     "ハミン かわいい花"
     ]
    },
    "en": {
-    "summary": "Yejun gets teased that his posture resembles human evolution",
+    "summary": "Hamin calls “the cute flower has bloomed,” the hyungs tell him to be cute first, and he protests that he’s the king right now",
     "keywords": [
-     "posture",
-     "human evolution",
-     "Red Light Green Light"
+     "Red Light, Green Light",
+     "cute flower"
     ],
     "queries": [
-     "Yejun posture human evolution",
-     "Yejun posture"
+     "Hamin Red Light, Green Light",
+     "Hamin cute flower"
     ]
    },
    "tw": {
-    "summary": "藝俊被虧姿勢像人類演化史",
+    "summary": "河玟當鬼喊「可愛的花開了」，哥哥們要他先裝可愛，他說「我現在是國王耶」",
     "keywords": [
-     "姿勢",
-     "人類演化史",
+     "一二三木頭人",
+     "可愛的花"
+    ],
+    "queries": [
+     "河玟 一二三木頭人",
+     "河玟 可愛的花"
+    ]
+   }
+  },
+  {
+   "start": 2376,
+   "ko": "술래 하민이 예준의 자세를 보고 오스트랄로피테쿠스부터 시작하는 인류 진화 과정 같다고 놀린다",
+   "ja": {
+    "summary": "鬼のハミンがイェジュンのポーズを見て、アウストラロピテクスから始まる人類の進化の過程みたいだとからかう",
+    "keywords": [
+     "進化の過程",
+     "だるまさんがころんだ"
+    ],
+    "queries": [
+     "ハミン 進化の過程",
+     "ハミン だるまさんがころんだ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin, who’s “it,” teases that Yejun’s pose looks like the evolution of man, starting from Australopithecus",
+    "keywords": [
+     "evolution of man",
+     "Red Light, Green Light"
+    ],
+    "queries": [
+     "Hamin evolution of man",
+     "Hamin Red Light, Green Light"
+    ]
+   },
+   "tw": {
+    "summary": "當鬼的河玟笑藝俊的姿勢像從南方古猿開始的人類演化圖",
+    "keywords": [
+     "人類演化",
      "一二三木頭人"
     ],
     "queries": [
-     "藝俊 姿勢 人類演化史",
-     "藝俊 姿勢"
+     "河玟 人類演化",
+     "河玟 一二三木頭人"
+    ]
+   }
+  },
+  {
+   "start": 2525,
+   "ko": "윌리엄 꽃이 피었습니다에 이상한 포즈로 멈춘 은호가 대표님이 귀여워서 이렇게 했다고 둘러댄다",
+   "ja": {
+    "summary": "「ウィリアムの花が咲きました」で変なポーズで止まったウノが、代表がかわいいからだと言い逃れる",
+    "keywords": [
+     "だるまさんがころんだ",
+     "代表"
+    ],
+    "queries": [
+     "ウノ だるまさんがころんだ",
+     "ウノ 代表"
+    ]
+   },
+   "en": {
+    "summary": "When “the William flower blooms,” Eunho freezes in a weird pose and claims it’s because the CEO is cute",
+    "keywords": [
+     "Red Light, Green Light",
+     "CEO"
+    ],
+    "queries": [
+     "Eunho Red Light, Green Light",
+     "Eunho CEO"
+    ]
+   },
+   "tw": {
+    "summary": "喊到「William的花開了」，擺出怪姿勢的銀虎硬說是因為代表很可愛",
+    "keywords": [
+     "一二三木頭人",
+     "代表"
+    ],
+    "queries": [
+     "銀虎 一二三木頭人",
+     "銀虎 代表"
     ]
    }
   },
@@ -647,6 +828,43 @@
    }
   },
   {
+   "start": 2643,
+   "ko": "도은호 꽃이 피었습니다가 나오자 멤버들이 은호처럼 로버 춤을 추다 멈춘다",
+   "ja": {
+    "summary": "「ド・ウノの花が咲きました」に、メンバーがウノのように「Rover」を踊って止まる",
+    "keywords": [
+     "だるまさんがころんだ",
+     "Rover"
+    ],
+    "queries": [
+     "イェジュン だるまさんがころんだ",
+     "イェジュン Rover"
+    ]
+   },
+   "en": {
+    "summary": "When “the Do Eunho flower blooms,” the members freeze mid-“Rover,” just like Eunho",
+    "keywords": [
+     "Red Light, Green Light",
+     "Rover"
+    ],
+    "queries": [
+     "Yejun Red Light, Green Light",
+     "Yejun Rover"
+    ]
+   },
+   "tw": {
+    "summary": "喊到「都銀虎的花開了」，成員模仿銀虎跳〈Rover〉然後定格",
+    "keywords": [
+     "一二三木頭人",
+     "Rover"
+    ],
+    "queries": [
+     "藝俊 一二三木頭人",
+     "藝俊 Rover"
+    ]
+   }
+  },
+  {
    "start": 2819,
    "ko": "플레이브 다섯 멤버가 마지막 판이라더니 진짜 마지막이 맞냐고 묻는다",
    "ja": {
@@ -682,6 +900,43 @@
     "queries": [
      "PLAVE 最後一局 真的最後一次",
      "PLAVE 最後一局"
+    ]
+   }
+  },
+  {
+   "start": 2839,
+   "ko": "블레스트 꽃이 피었습니다에 은호가 포즈를 하나씩 심사하고 하민은 회사 들어갈 때 사원증 찍는 포즈로 통과한다",
+   "ja": {
+    "summary": "「VLASTの花が咲きました」で、ウノがポーズを一つずつ審査し、ハミンは出社時に社員証をかざすポーズで合格する",
+    "keywords": [
+     "だるまさんがころんだ",
+     "社員証"
+    ],
+    "queries": [
+     "ウノ だるまさんがころんだ",
+     "ウノ 社員証"
+    ]
+   },
+   "en": {
+    "summary": "Eunho inspects every pose for “the VLAST flower,” and Hamin passes by acting out tapping an employee badge",
+    "keywords": [
+     "Red Light, Green Light",
+     "employee badge"
+    ],
+    "queries": [
+     "Eunho Red Light, Green Light",
+     "Eunho employee badge"
+    ]
+   },
+   "tw": {
+    "summary": "喊到「VLAST的花開了」，銀虎逐一審查姿勢，河玟用進公司刷員工證的動作過關",
+    "keywords": [
+     "一二三木頭人",
+     "員工證"
+    ],
+    "queries": [
+     "銀虎 一二三木頭人",
+     "銀虎 員工證"
     ]
    }
   },
@@ -1075,78 +1330,150 @@
    }
   },
   {
-   "start": 4766,
-   "ko": "플레이브 다섯 멤버가 승부를 굳히겠다며 작전을 선언한다",
+   "start": 4592,
+   "ko": "은호가 영어 퀴즈 파트너로 노아를 고르자 예준이 배신이라며 예라인 탈락을 선언한다",
    "ja": {
-    "summary": "PLAVEの5人、勝負を決める作戦を宣言",
+    "summary": "ウノが英語クイズのパートナーにノアを選び、イェジュンが裏切りだ、イェライン脱落だと宣言する",
     "keywords": [
-     "勝負を決める",
-     "勝負の作戦"
+     "スピードクイズ",
+     "裏切り"
     ],
     "queries": [
-     "PLAVE 勝負を決める 勝負の作戦",
-     "PLAVE 勝負を決める"
+     "ウノ スピードクイズ",
+     "ウノ 裏切り"
     ]
    },
    "en": {
-    "summary": "All five members of PLAVE announce a strategy to secure victory",
+    "summary": "Eunho picks Noah as his quiz partner, and Yejun cries betrayal and kicks him off the Ye line",
     "keywords": [
-     "strategy",
-     "secure victory",
-     "Winning strategy"
+     "speed quiz",
+     "betrayal"
     ],
     "queries": [
-     "PLAVE strategy secure victory",
-     "PLAVE strategy"
+     "Eunho speed quiz",
+     "Eunho betrayal"
     ]
    },
    "tw": {
-    "summary": "PLAVE五人宣布要用戰術鎖定勝局",
+    "summary": "銀虎選諾亞當英文快問快答的搭檔，藝俊喊背叛，宣布他被踢出藝line",
     "keywords": [
-     "戰術",
-     "鎖定勝局",
-     "致勝策略"
+     "快問快答",
+     "背叛"
     ],
     "queries": [
-     "PLAVE 戰術 鎖定勝局",
-     "PLAVE 戰術"
+     "銀虎 快問快答",
+     "銀虎 背叛"
+    ]
+   }
+  },
+  {
+   "start": 4766,
+   "ko": "노아가 영어 스피드 퀴즈 파트너로 1등인 은호를 골라 굳히기 작전에 들어간다",
+   "ja": {
+    "summary": "ノアが英語スピードクイズのパートナーに1位のウノを選び、逃げ切り作戦に出る",
+    "keywords": [
+     "スピードクイズ",
+     "逃げ切り作戦"
+    ],
+    "queries": [
+     "ノア スピードクイズ",
+     "ノア 逃げ切り作戦"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks current leader Eunho as his partner for the English speed quiz, going for a lock-it-in strategy",
+    "keywords": [
+     "speed quiz",
+     "strategy"
+    ],
+    "queries": [
+     "Noah speed quiz",
+     "Noah strategy"
+    ]
+   },
+   "tw": {
+    "summary": "英文快問快答中，諾亞選目前第一的銀虎當搭檔，打算穩住勝局",
+    "keywords": [
+     "快問快答",
+     "穩贏作戰"
+    ],
+    "queries": [
+     "諾亞 快問快答",
+     "諾亞 穩贏作戰"
     ]
    }
   },
   {
    "start": 4880,
-   "ko": "플레이브 다섯 멤버가 요가를 슬로우 헬스라고 설명한다",
+   "ko": "노아가 영어로 요가를 슬로우 헬스, 삼겹살을 3블럭이라고 설명해 은호가 하나도 못 알아듣는다",
    "ja": {
-    "summary": "PLAVEの5人、ヨガをスロー筋トレと説明",
+    "summary": "ノアが英語でヨガを「スローヘルス」、サムギョプサルを「3ブロック」と説明し、ウノがまったく分からない",
     "keywords": [
-     "ヨガ",
-     "スロー筋トレ"
+     "スローヘルス",
+     "サムギョプサル"
     ],
     "queries": [
-     "PLAVE ヨガ スロー筋トレ",
-     "PLAVE ヨガ"
+     "ノア スローヘルス",
+     "ノア サムギョプサル"
     ]
    },
    "en": {
-    "summary": "All five members of PLAVE describe yoga as a slow workout",
+    "summary": "Noah’s English clues call yoga “slow health” and pork belly “three block,” and Eunho can’t make sense of any of it",
     "keywords": [
-     "yoga",
-     "slow workout"
+     "slow health",
+     "pork belly"
     ],
     "queries": [
-     "PLAVE yoga slow workout",
-     "PLAVE yoga"
+     "Noah slow health",
+     "Noah pork belly"
     ]
    },
    "tw": {
-    "summary": "PLAVE五人把瑜伽形容成慢速健身",
+    "summary": "諾亞用英文把瑜珈說成「slow health」、五花肉說成「3 block」，銀虎完全聽不懂",
     "keywords": [
-     "瑜伽",
-     "慢速健身"
+     "slow health",
+     "五花肉"
     ],
     "queries": [
-     "PLAVE 瑜伽 慢速健身",
-     "PLAVE 瑜伽"
+     "諾亞 slow health",
+     "諾亞 五花肉"
+    ]
+   }
+  },
+  {
+   "start": 5013,
+   "ko": "예준이 노아라는 힌트를 주자 은호가 포징, 헬스, 치즈라면, 가오리를 줄줄이 외치지만 정답은 안 나온다",
+   "ja": {
+    "summary": "イェジュンが「ノア」とヒントを出すと、ウノがポージング、ヘルス、チーズラーメン、エイと次々叫ぶが正解が出ない",
+    "keywords": [
+     "スピードクイズ",
+     "エイ"
+    ],
+    "queries": [
+     "ウノ スピードクイズ",
+     "ウノ エイ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s clue is “Noah,” so Eunho rattles off posing, gym, cheese ramyeon and stingray, all wrong",
+    "keywords": [
+     "speed quiz",
+     "stingray"
+    ],
+    "queries": [
+     "Eunho speed quiz",
+     "Eunho stingray"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊給的提示是「諾亞」，銀虎連喊擺姿勢、健身、起司拉麵、魟魚，全都不對",
+    "keywords": [
+     "快問快答",
+     "魟魚"
+    ],
+    "queries": [
+     "銀虎 快問快答",
+     "銀虎 魟魚"
     ]
    }
   },
@@ -1226,38 +1553,38 @@
   },
   {
    "start": 5459,
-   "ko": "플레이브 다섯 멤버가 리허설 때 자꾸 틀렸다고 지적받은 일을 꺼낸다",
+   "ko": "하민이 Pink Venom을 마친 뒤 리허설 때 노아가 자꾸 틀렸다고 해서 부담돼 실수했다고 노아 탓을 한다",
    "ja": {
-    "summary": "PLAVEの5人、リハーサルでミス連発を指摘された話",
+    "summary": "ハミンが「Pink Venom」の後、リハーサルでノアに何度も間違いを指摘されて緊張し失敗したと、ノアのせいにする",
     "keywords": [
-     "リハーサル",
-     "ミス連発"
+     "Pink Venom",
+     "リハーサル"
     ],
     "queries": [
-     "PLAVE リハーサル ミス連発",
-     "PLAVE リハーサル"
+     "ハミン Pink Venom",
+     "ハミン リハーサル"
     ]
    },
    "en": {
-    "summary": "All five members of PLAVE recall getting called out for repeated mistakes at rehearsal",
+    "summary": "After “Pink Venom,” Hamin blames his slip on Noah for pointing out his mistakes all through rehearsal",
     "keywords": [
-     "repeated mistakes",
+     "Pink Venom",
      "rehearsal"
     ],
     "queries": [
-     "PLAVE repeated mistakes rehearsal",
-     "PLAVE repeated mistakes"
+     "Hamin Pink Venom",
+     "Hamin rehearsal"
     ]
    },
    "tw": {
-    "summary": "PLAVE五人回想彩排時被指出一直出錯",
+    "summary": "唱完〈Pink Venom〉，河玟怪諾亞彩排時一直說他唱錯，害他有壓力才失誤",
     "keywords": [
-     "彩排",
-     "一直出錯"
+     "Pink Venom",
+     "彩排"
     ],
     "queries": [
-     "PLAVE 彩排 一直出錯",
-     "PLAVE 彩排"
+     "河玟 Pink Venom",
+     "河玟 彩排"
     ]
    }
   },
@@ -1341,41 +1668,112 @@
   },
   {
    "start": 5927,
-   "ko": "노아가 야자 타임에 가오리를 너무 빨리 펼치지 말라는 말을 듣는다",
+   "ko": "야자 타임에 은호가 노아에게 반말로 가오리 좀 금방 펼치지 말고 줄여 보자고 한다",
    "ja": {
-    "summary": "ノア、上下逆転中にエイを広げるのが早いと注意される",
+    "summary": "タメ口タイムで、ウノがノアに「エイ（広背筋）をすぐ広げるな、減らしていこう」とタメ口で言う",
     "keywords": [
-     "エイ",
-     "広げるのが早い",
-     "上下逆転"
+     "タメ口タイム",
+     "エイ"
     ],
     "queries": [
-     "ノア エイ 広げるのが早い",
-     "ノア エイ"
+     "ウノ タメ口タイム",
+     "ウノ エイ"
     ]
    },
    "en": {
-    "summary": "Noah gets told not to spread the stingray too soon during role reversal",
+    "summary": "During casual-speech time, Eunho tells Noah to stop spreading that “stingray” of a back so fast",
     "keywords": [
-     "spread",
-     "stingray",
-     "Role reversal"
+     "casual-speech time",
+     "stingray"
     ],
     "queries": [
-     "Noah spread stingray",
-     "Noah spread"
+     "Eunho casual-speech time",
+     "Eunho stingray"
     ]
    },
    "tw": {
-    "summary": "諾亞玩輩分顛倒時被提醒別太早展開魟魚",
+    "summary": "平輩對話時間，銀虎用半語叫諾亞別動不動就張開「魟魚」背肌",
     "keywords": [
-     "展開",
-     "魟魚",
-     "輩分顛倒"
+     "半語時間",
+     "魟魚"
     ],
     "queries": [
-     "諾亞 展開 魟魚",
-     "諾亞 展開"
+     "銀虎 半語時間",
+     "銀虎 魟魚"
+    ]
+   }
+  },
+  {
+   "start": 5952,
+   "ko": "야자 타임에 하민이 노아에게 가스라이팅 좀 그만하고 밥 먹을 때 네가 먹고 싶은 걸로 몰아가지 말라고 쏟아 낸다",
+   "ja": {
+    "summary": "タメ口タイムでハミンがノアに、ガスライティングはやめろ、食事のたびに自分の食べたい物に誘導するなとぶちまける",
+    "keywords": [
+     "タメ口タイム",
+     "ガスライティング"
+    ],
+    "queries": [
+     "ハミン タメ口タイム",
+     "ハミン ガスライティング"
+    ]
+   },
+   "en": {
+    "summary": "In casual-speech time, Hamin lets loose on Noah: stop gaslighting me and steering every meal to what you want",
+    "keywords": [
+     "casual-speech time",
+     "gaslighting"
+    ],
+    "queries": [
+     "Hamin casual-speech time",
+     "Hamin gaslighting"
+    ]
+   },
+   "tw": {
+    "summary": "半語時間河玟對諾亞一吐為快：別再情緒勒索，別每次吃飯都拗大家吃你想吃的",
+    "keywords": [
+     "半語時間",
+     "情緒勒索"
+    ],
+    "queries": [
+     "河玟 半語時間",
+     "河玟 情緒勒索"
+    ]
+   }
+  },
+  {
+   "start": 6004,
+   "ko": "야자 타임에 불려 나온 은호가 혼나면서 그랬구나라고 했다가 요를 붙이라는 말에 그랬구나요라고 한다",
+   "ja": {
+    "summary": "タメ口タイムで呼び出されたウノが、叱られて「そうだったんだ」と言い、敬語をつけろと言われて「そうだったんだです」と言う",
+    "keywords": [
+     "タメ口タイム",
+     "敬語"
+    ],
+    "queries": [
+     "ウノ タメ口タイム",
+     "ウノ 敬語"
+    ]
+   },
+   "en": {
+    "summary": "Hauled up during casual-speech time, Eunho says “Oh, I see,” is told to be polite, and tacks a clumsy “sir” onto it",
+    "keywords": [
+     "casual-speech time",
+     "polite speech"
+    ],
+    "queries": [
+     "Eunho casual-speech time",
+     "Eunho polite speech"
+    ]
+   },
+   "tw": {
+    "summary": "半語時間銀虎被叫出來訓話，回「原來如此」，被要求加敬語後說「原來如此是也」",
+    "keywords": [
+     "半語時間",
+     "敬語"
+    ],
+    "queries": [
+     "銀虎 半語時間",
+     "銀虎 敬語"
     ]
    }
   },
@@ -1421,38 +1819,38 @@
   },
   {
    "start": 6288,
-   "ko": "플레이브 다섯 멤버가 귀여운 포즈를 보고 어떻게 저렇게 뻔뻔하냐며 감탄한다",
+   "ko": "밤비의 귀여운 원샷 포즈를 본 노아가 어떻게 저렇게 뻔뻔하게 하냐며 자기도 뻔뻔해지고 싶다고 한다",
    "ja": {
-    "summary": "PLAVEの5人、かわいいポーズを見て堂々とできることに感嘆",
+    "summary": "バンビのかわいいポーズを見たノアが、よくあんなに堂々とできるな、自分も図太くなりたいと言う",
     "keywords": [
      "かわいいポーズ",
-     "堂々"
+     "図太い"
     ],
     "queries": [
-     "PLAVE かわいいポーズ 堂々",
-     "PLAVE かわいいポーズ"
+     "バンビ かわいいポーズ",
+     "バンビ 図太い"
     ]
    },
    "en": {
-    "summary": "All five members of PLAVE marvel at the nerve behind a cute pose done so brazenly",
+    "summary": "Seeing Bamby’s cute solo pose, Noah asks how he can be so shameless and wishes he could be too",
     "keywords": [
      "cute pose",
-     "brazenly"
+     "shameless"
     ],
     "queries": [
-     "PLAVE cute pose brazenly",
-     "PLAVE cute pose"
+     "Bamby cute pose",
+     "Bamby shameless"
     ]
    },
    "tw": {
-    "summary": "PLAVE五人看到可愛姿勢驚嘆怎麼能這麼厚臉皮",
+    "summary": "看到斑比的可愛單人姿勢，諾亞說怎麼能這麼厚臉皮，自己也想學",
     "keywords": [
      "可愛姿勢",
      "厚臉皮"
     ],
     "queries": [
-     "PLAVE 可愛姿勢 厚臉皮",
-     "PLAVE 可愛姿勢"
+     "斑比 可愛姿勢",
+     "斑比 厚臉皮"
     ]
    }
   },

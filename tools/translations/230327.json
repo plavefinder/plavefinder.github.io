@@ -292,41 +292,75 @@
   },
   {
    "start": 768,
-   "ko": "멤버들이 밤비가 골랐던 옷을 회사에서 어떻게 했는지 궁금해한다",
+   "ko": "은호가 밤비가 고른 시스루 옷은 안 받아도 될 것 같다고 하자 밤비가 원래 섹시하니까 좋아한다고 받아친다",
    "ja": {
-    "summary": "バンビ・ウノ・ハミン、バンビが選んだ服を事務所がどうしたか気になる",
+    "summary": "ウノがバンビの選んだシースルーの服は受け取らなくていいと言うと、バンビが「もともとセクシーだから好き」と返す",
     "keywords": [
-     "選んだ服",
-     "事務所",
-     "MUSINSA"
+     "シースルー",
+     "服"
     ],
     "queries": [
-     "バンビ 選んだ服 事務所",
-     "バンビ 選んだ服 MUSINSA"
+     "バンビ シースルー",
+     "バンビ 服"
     ]
    },
    "en": {
-    "summary": "Bamby, Eunho, and Hamin wonder what the agency did with the clothes Bamby picked",
+    "summary": "Eunho says Bamby can do without the see-through outfit he picked, and Bamby replies he likes it because he’s naturally sexy",
     "keywords": [
-     "agency",
-     "clothes",
-     "MUSINSA"
+     "see-through",
+     "outfit"
     ],
     "queries": [
-     "Bamby agency clothes",
-     "Bamby agency MUSINSA"
+     "Bamby see-through",
+     "Bamby outfit"
     ]
    },
    "tw": {
-    "summary": "斑比、銀虎、河玟好奇公司怎麼處理斑比挑的衣服",
+    "summary": "銀虎說斑比挑的透視裝不收也沒關係，斑比回嘴說因為自己本來就性感",
     "keywords": [
-     "公司",
-     "挑的衣服",
-     "MUSINSA"
+     "透視裝",
+     "衣服"
     ],
     "queries": [
-     "斑比 公司 挑的衣服",
-     "斑比 公司 MUSINSA"
+     "斑比 透視裝",
+     "斑比 衣服"
+    ]
+   }
+  },
+  {
+   "start": 845,
+   "ko": "은호가 대표님 라인인 윌라인에 들겠다고 하자 굴뚝스 라인인 굴라까지 나오고 아무도 안 들어갈 거라고 한다",
+   "ja": {
+    "summary": "ウノが代表の「ウィルライン」に入ると言い出し、クルトゥクスの「クルライン」まで出るが、誰も入らないだろうと言う",
+    "keywords": [
+     "ウィルライン",
+     "クルライン"
+    ],
+    "queries": [
+     "ウノ ウィルライン",
+     "ウノ クルライン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho joins the CEO’s “Will-Line,” someone suggests a “Gul line” for Gulttuks too, and they agree no one would join that",
+    "keywords": [
+     "Will-Line",
+     "Gul line"
+    ],
+    "queries": [
+     "Eunho Will-Line",
+     "Eunho Gul line"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說要加入代表的「Will-Line」，還冒出Gulttuks的「Gul line」，卻說應該沒人要加入",
+    "keywords": [
+     "Will-Line",
+     "Gul line"
+    ],
+    "queries": [
+     "銀虎 Will-Line",
+     "銀虎 Gul line"
     ]
    }
   },
@@ -452,43 +486,38 @@
   },
   {
    "start": 1286,
-   "ko": "밤비가 은호의 말이 가끔 느끼하게 들린다고 한다",
+   "ko": "데뷔하면 팬들과 결혼한 거라서 이미 결혼했다는 은호에게 밤비가 가끔 느끼하다고 한다",
    "ja": {
-    "summary": "バンビ、ウノの話し方が時々くどく聞こえると話す",
+    "summary": "デビューしたらファンと結婚したことになるから自分はもう既婚だと言うウノに、バンビが時々キザだと言う",
     "keywords": [
-     "話し方",
-     "くどく",
-     "甘い口調",
-     "話し方の癖"
+     "結婚",
+     "キザ"
     ],
     "queries": [
-     "バンビ 話し方 くどく",
-     "バンビ 話し方 甘い口調"
+     "ウノ 結婚",
+     "ウノ キザ"
     ]
    },
    "en": {
-    "summary": "Bamby finds Eunho’s delivery a little cheesy sometimes",
+    "summary": "Eunho says he’s already married, since debuting means marrying the fans, and Bamby tells him he can be so cheesy",
     "keywords": [
-     "delivery",
-     "cheesy",
-     "Cheesy lines",
-     "Speaking style"
+     "married",
+     "cheesy"
     ],
     "queries": [
-     "Bamby delivery cheesy",
-     "Bamby delivery Cheesy lines"
+     "Eunho married",
+     "Eunho cheesy"
     ]
    },
    "tw": {
-    "summary": "斑比覺得銀虎說話偶爾有點油膩",
+    "summary": "銀虎說出道就等於跟粉絲結婚，所以自己已婚，斑比說他有時候很油",
     "keywords": [
-     "油膩",
-     "油膩語氣",
-     "說話習慣"
+     "結婚",
+     "油膩"
     ],
     "queries": [
-     "斑比 油膩 說話習慣",
-     "斑比 說話習慣 油膩語氣"
+     "銀虎 結婚",
+     "銀虎 油膩"
     ]
    }
   },
@@ -1164,6 +1193,43 @@
    }
   },
   {
+   "start": 3255,
+   "ko": "은호가 오토바이 뒤에 태워 주겠다고 하자 다시는 안 탄다고 했다는 말이 나오고 하민은 소통하겠다며 피한다",
+   "ja": {
+    "summary": "ウノがバイクの後ろに乗せると言うと、もう二度と乗らないと言ったはずと返され、ハミンは「コミュニケーションします」と逃げる",
+    "keywords": [
+     "バイク",
+     "ドライブ"
+    ],
+    "queries": [
+     "ウノ バイク",
+     "ウノ ドライブ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho offers a ride on his motorcycle, gets told “I said never again,” and Hamin dodges by going back to the chat",
+    "keywords": [
+     "motorcycle",
+     "ride"
+    ],
+    "queries": [
+     "Eunho motorcycle",
+     "Eunho ride"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說要騎機車載人，卻被回「不是說過再也不坐了」，河玟則說要跟粉絲聊天趁機躲開",
+    "keywords": [
+     "機車",
+     "兜風"
+    ],
+    "queries": [
+     "銀虎 機車",
+     "銀虎 兜風"
+    ]
+   }
+  },
+  {
    "start": 3343,
    "ko": "멤버들이 밤비가 팅팅땅땅 챌린지를 모른다는 데 놀란다",
    "ja": {
@@ -1443,6 +1509,43 @@
     "queries": [
      "斑比 標題打錯 官方粉絲社群",
      "斑比 標題打錯 發文失誤"
+    ]
+   }
+  },
+  {
+   "start": 4193,
+   "ko": "은호가 요즘 MBTI가 I로 바뀐 것 같다고 하자 하민이 어린아이로 바뀐 거냐고 놀린다",
+   "ja": {
+    "summary": "ウノが最近MBTIがI（アイ）に変わったと言うと、ハミンが「子ども（アイ）になったの？」とからかう",
+    "keywords": [
+     "MBTI",
+     "子ども"
+    ],
+    "queries": [
+     "ウノ MBTI",
+     "ウノ 子ども"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says his MBTI is turning into an “I,” and Hamin teases that he means “ai,” Korean for child",
+    "keywords": [
+     "MBTI",
+     "pun"
+    ],
+    "queries": [
+     "Eunho MBTI",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說最近MBTI好像變成I，河玟笑他是變成「小孩」（韓文發音同I）",
+    "keywords": [
+     "MBTI",
+     "小孩"
+    ],
+    "queries": [
+     "銀虎 MBTI",
+     "銀虎 小孩"
     ]
    }
   },
@@ -1733,6 +1836,43 @@
    }
   },
   {
+   "start": 4694,
+   "ko": "은호가 노래하는 동안 하민이 립싱크로 자기가 부르는 척한다",
+   "ja": {
+    "summary": "ウノが歌っている間、ハミンが口パクで自分が歌っているふりをする",
+    "keywords": [
+     "口パク",
+     "いたずら"
+    ],
+    "queries": [
+     "ハミン 口パク",
+     "ハミン いたずら"
+    ]
+   },
+   "en": {
+    "summary": "While Eunho sings, Hamin lip-syncs and pretends he’s the one singing",
+    "keywords": [
+     "lip sync",
+     "prank"
+    ],
+    "queries": [
+     "Hamin lip sync",
+     "Hamin prank"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎唱歌時，河玟對嘴假裝是自己在唱",
+    "keywords": [
+     "對嘴",
+     "惡作劇"
+    ],
+    "queries": [
+     "河玟 對嘴",
+     "河玟 惡作劇"
+    ]
+   }
+  },
+  {
    "start": 4810,
    "ko": "멤버들이 은호에게 77까지 가자고 응원한다",
    "ja": {
@@ -1771,6 +1911,43 @@
     "queries": [
      "斑比 77 鸛鳥遊戲",
      "斑比 77 紀錄競賽"
+    ]
+   }
+  },
+  {
+   "start": 4882,
+   "ko": "황새 게임에서 키를 계속 누르고 있던 하민이 한 번씩 누르는 거였냐며 왜 안 알려 줬냐고 한다",
+   "ja": {
+    "summary": "コウノトリゲームでキーを押しっぱなしにしていたハミンが、1回ずつ押すと知って、なぜ教えてくれなかったのと言う",
+    "keywords": [
+     "コウノトリゲーム",
+     "操作方法"
+    ],
+    "queries": [
+     "ハミン コウノトリゲーム",
+     "ハミン 操作方法"
+    ]
+   },
+   "en": {
+    "summary": "Hamin has been holding the key down in the stork game and asks why no one told him to tap it instead",
+    "keywords": [
+     "stork game",
+     "controls"
+    ],
+    "queries": [
+     "Hamin stork game",
+     "Hamin controls"
+    ]
+   },
+   "tw": {
+    "summary": "河玟玩鸛鳥遊戲一直按著鍵不放，得知要一下一下按後，抱怨怎麼沒人告訴他",
+    "keywords": [
+     "鸛鳥遊戲",
+     "操作方法"
+    ],
+    "queries": [
+     "河玟 鸛鳥遊戲",
+     "河玟 操作方法"
     ]
    }
   },
@@ -1933,6 +2110,43 @@
     "queries": [
      "銀虎 Pixel World 兒童唱法",
      "銀虎 Pixel World 唱法"
+    ]
+   }
+  },
+  {
+   "start": 5572,
+   "ko": "은호가 로버 춤선이 하민이랑 비슷하다고 우기자 밤비가 양심 좀 챙기라고 한다",
+   "ja": {
+    "summary": "ウノが「Rover」の踊りの線がハミンに似ていると言い張り、バンビが「良心を持って」とつっこむ",
+    "keywords": [
+     "Rover",
+     "良心"
+    ],
+    "queries": [
+     "ウノ Rover",
+     "ウノ 良心"
+    ]
+   },
+   "en": {
+    "summary": "Eunho insists his “Rover” moves look like Hamin’s, and Bamby tells him to have some conscience",
+    "keywords": [
+     "Rover",
+     "conscience"
+    ],
+    "queries": [
+     "Eunho Rover",
+     "Eunho conscience"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎硬說自己跳〈Rover〉的舞姿像河玟，斑比叫他有點良心",
+    "keywords": [
+     "Rover",
+     "良心"
+    ],
+    "queries": [
+     "銀虎 Rover",
+     "銀虎 良心"
     ]
    }
   },

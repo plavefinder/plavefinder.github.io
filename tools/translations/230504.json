@@ -80,162 +80,372 @@
    }
   },
   {
-   "start": 467,
-   "ko": "예준·은호·하민이 의견이 안 맞으면 대화로 풀어야 한다고 말한다",
+   "start": 384,
+   "ko": "회식에서 고기를 굽던 예준이 술이 들어갈수록 몇 초만 굽고 그게 맛이라며 먹으라고 했다고 폭로당한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、意見の食い違いは話し合いで解決するべき",
+    "summary": "打ち上げで肉を焼いていたイェジュンが、お酒が進むほど数秒しか焼かず、それがうまいんだと勧めてきたと暴露される",
     "keywords": [
-     "意見の食い違い",
-     "話し合い",
-     "プライベート"
+     "韓牛",
+     "打ち上げ"
     ],
     "queries": [
-     "イェジュン 意見の食い違い 話し合い",
-     "イェジュン 意見の食い違い"
+     "ウノ 韓牛",
+     "ウノ 打ち上げ"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin say disagreements should be resolved through discussion",
+    "summary": "They expose Yejun: the more he drank at dinner, the less he cooked the beef, insisting “that’s the good stuff” after a few seconds",
     "keywords": [
-     "disagreements",
-     "discussion",
-     "private anecdotes"
+     "Korean beef",
+     "party"
     ],
     "queries": [
-     "Yejun disagreements discussion",
-     "Yejun disagreements"
+     "Eunho Korean beef",
+     "Eunho party"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟認為意見不合就要靠溝通解決",
+    "summary": "成員爆料聚餐烤肉時藝俊越喝越不烤，烤幾秒就說「這樣才好吃」",
     "keywords": [
-     "意見不合",
-     "溝通",
-     "私下相處"
+     "韓牛",
+     "聚餐"
     ],
     "queries": [
-     "藝俊 意見不合 溝通",
-     "藝俊 意見不合"
+     "銀虎 韓牛",
+     "銀虎 聚餐"
+    ]
+   }
+  },
+  {
+   "start": 423,
+   "ko": "살면서 취해 본 적이 없다는 은호가 형의 향기에 취한 적밖에 없다고 해 예준이 역시 예라인이라고 한다",
+   "ja": {
+    "summary": "人生で酔ったことがないと言うウノが、酔ったのはイェジュンの香りだけだと言い、イェジュンがさすがイェラインだと喜ぶ",
+    "keywords": [
+     "イェライン",
+     "香り"
+    ],
+    "queries": [
+     "ウノ イェライン",
+     "ウノ 香り"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says he’s never been drunk in his life, only on Yejun’s scent, and Yejun declares him true Ye line",
+    "keywords": [
+     "Ye line",
+     "scent"
+    ],
+    "queries": [
+     "Eunho Ye line",
+     "Eunho scent"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說這輩子沒醉過，只醉在哥哥的香氣裡，藝俊說不愧是藝line",
+    "keywords": [
+     "藝line",
+     "香氣"
+    ],
+    "queries": [
+     "銀虎 藝line",
+     "銀虎 香氣"
+    ]
+   }
+  },
+  {
+   "start": 467,
+   "ko": "회식에서도 밤비와 티격태격했다는 예준의 말에 은호가 싸운 게 아니라 몸으로 대화한 거라고 해명한다",
+   "ja": {
+    "summary": "打ち上げでもバンビともめていたと言うイェジュンに、ウノがけんかではなく体で会話しただけだと弁明する",
+    "keywords": [
+     "バンビ",
+     "弁明"
+    ],
+    "queries": [
+     "ウノ バンビ",
+     "ウノ 弁明"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says Eunho and Bamby bickered even at dinner, and Eunho insists it wasn’t a fight, just a conversation with their bodies",
+    "keywords": [
+     "Bamby",
+     "excuse"
+    ],
+    "queries": [
+     "Eunho Bamby",
+     "Eunho excuse"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說聚餐時銀虎也跟斑比鬥嘴，銀虎辯稱那不是吵架，是用身體對話",
+    "keywords": [
+     "斑比",
+     "辯解"
+    ],
+    "queries": [
+     "銀虎 斑比",
+     "銀虎 辯解"
+    ]
+   }
+  },
+  {
+   "start": 494,
+   "ko": "회식에서 술이 들어가자 하민이 자꾸 양치를 하겠다며 칫솔을 찾으러 다녔다고 은호와 예준이 놀린다",
+   "ja": {
+    "summary": "打ち上げでお酒が入ると、ハミンが何度も歯を磨くと言って歯ブラシを探し回っていたと、ウノとイェジュンがからかう",
+    "keywords": [
+     "歯ブラシ",
+     "打ち上げ"
+    ],
+    "queries": [
+     "ウノ 歯ブラシ",
+     "ウノ 打ち上げ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho and Yejun tease that after a few drinks Hamin kept wandering around hunting for his toothbrush",
+    "keywords": [
+     "toothbrush",
+     "party"
+    ],
+    "queries": [
+     "Eunho toothbrush",
+     "Eunho party"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎和藝俊笑說聚餐喝了酒後，河玟一直說要刷牙、到處找牙刷",
+    "keywords": [
+     "牙刷",
+     "聚餐"
+    ],
+    "queries": [
+     "銀虎 牙刷",
+     "銀虎 聚餐"
+    ]
+   }
+  },
+  {
+   "start": 549,
+   "ko": "하민이 예준의 입에서 나오는 물방울 마법을 부러워하자 예준이 예라인 복지로 공짜로 선물했다고 자랑한다",
+   "ja": {
+    "summary": "ハミンが口から泡が出る魔法を欲しがり、イェジュンがイェラインの福利厚生としてただでプレゼントしたと自慢する",
+    "keywords": [
+     "泡の魔法",
+     "プレゼント"
+    ],
+    "queries": [
+     "イェジュン 泡の魔法",
+     "イェジュン プレゼント"
+    ]
+   },
+   "en": {
+    "summary": "Hamin wanted Yejun’s bubble-blowing magic so badly that Yejun gave it to him free as a Ye line perk",
+    "keywords": [
+     "bubble magic",
+     "gift"
+    ],
+    "queries": [
+     "Yejun bubble magic",
+     "Yejun gift"
+    ]
+   },
+   "tw": {
+    "summary": "河玟很想要藝俊嘴巴冒泡泡的魔法，藝俊說當作藝line福利免費送他",
+    "keywords": [
+     "泡泡魔法",
+     "禮物"
+    ],
+    "queries": [
+     "藝俊 泡泡魔法",
+     "藝俊 禮物"
+    ]
+   }
+  },
+  {
+   "start": 622,
+   "ko": "은호가 대표님에게 인상 쓸 때 카리스마 있다는 말을 듣고 눈빛 효과를 선물받았다며 보여 준다",
+   "ja": {
+    "summary": "ウノが、代表に眉をひそめるとカリスマがあると言われ、目が光る効果をもらったと披露する",
+    "keywords": [
+     "目の効果",
+     "カリスマ"
+    ],
+    "queries": [
+     "ウノ 目の効果",
+     "ウノ カリスマ"
+    ]
+   },
+   "en": {
+    "summary": "The CEO told Eunho he’s charismatic when he scowls and gave him a new glare effect, which he shows off",
+    "keywords": [
+     "glare effect",
+     "charisma"
+    ],
+    "queries": [
+     "Eunho glare effect",
+     "Eunho charisma"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說代表誇他皺眉時很有魅力，送了他眼神特效，當場展示",
+    "keywords": [
+     "眼神特效",
+     "魅力"
+    ],
+    "queries": [
+     "銀虎 眼神特效",
+     "銀虎 魅力"
     ]
    }
   },
   {
    "start": 674,
-   "ko": "하민이 대표님에게 강아지똥을 닮았다고 했던 일이 다시 소환된다",
+   "ko": "예준이 하민이 대표님을 강아지똥 닮았다고 한 탓에 예라인 지원이 깎였다고 놀린다",
    "ja": {
-    "summary": "ハミン、代表を犬のフンに例えた件を蒸し返される",
+    "summary": "ハミンが代表を『こいぬのうんち』に似ていると言ったせいでイェラインへの支援が減ったと、イェジュンがからかう",
     "keywords": [
-     "犬のフン",
-     "例えた",
-     "プライベート"
+     "代表",
+     "こいぬのうんち"
     ],
     "queries": [
-     "ハミン 犬のフン 例えた",
-     "ハミン 犬のフン"
+     "イェジュン 代表",
+     "イェジュン こいぬのうんち"
     ]
    },
    "en": {
-    "summary": "Hamin gets reminded of comparing the CEO to dog poop",
+    "summary": "Yejun teases that the Ye line’s funding got cut because Hamin said the CEO looks like Doggy Poo",
     "keywords": [
-     "comparing",
-     "dog poop",
-     "private anecdotes"
+     "CEO",
+     "Doggy Poo"
     ],
     "queries": [
-     "Hamin comparing dog poop",
-     "Hamin comparing"
+     "Yejun CEO",
+     "Yejun Doggy Poo"
     ]
    },
    "tw": {
-    "summary": "河玟又被提起曾把社長比作狗大便",
+    "summary": "藝俊笑說因為河玟說代表像《小狗便便》，藝line的資助被砍了",
     "keywords": [
-     "比作",
-     "狗大便",
-     "私下相處"
+     "代表",
+     "小狗便便"
     ],
     "queries": [
-     "河玟 比作 狗大便",
-     "河玟 比作"
+     "藝俊 代表",
+     "藝俊 小狗便便"
+    ]
+   }
+  },
+  {
+   "start": 760,
+   "ko": "강아지똥 발언 이후 대표님의 공식 색이 갈색 하트가 됐다고 하민이 대표님에게 직접 알려 줬다고 한다",
+   "ja": {
+    "summary": "こいぬのうんち発言以来、代表の公式カラーが茶色のハートになったと、ハミンが本人に直接伝えたと言う",
+    "keywords": [
+     "代表",
+     "茶色のハート"
+    ],
+    "queries": [
+     "ハミン 代表",
+     "ハミン 茶色のハート"
+    ]
+   },
+   "en": {
+    "summary": "Since the Doggy Poo remark the CEO’s official color has become the brown heart, and Hamin says he told him so himself",
+    "keywords": [
+     "CEO",
+     "brown heart"
+    ],
+    "queries": [
+     "Hamin CEO",
+     "Hamin brown heart"
+    ]
+   },
+   "tw": {
+    "summary": "小狗便便發言之後，代表的官方代表色成了棕色愛心，河玟說還親口告訴了代表",
+    "keywords": [
+     "代表",
+     "棕色愛心"
+    ],
+    "queries": [
+     "河玟 代表",
+     "河玟 棕色愛心"
     ]
    }
   },
   {
    "start": 787,
-   "ko": "예준·은호·하민이 이번에는 윌리엄이 강동원을 닮았다는 의견을 낸다",
+   "ko": "은호는 대표님이 강동원을 닮았다고 하고 예준은 차은우과라고 아부하는데 하민만 강아지똥이 맞는 것 같다고 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、ウィリアムはカン・ドンウォンに似ていると意見",
+    "summary": "ウノは代表がカン・ドンウォン似、イェジュンはチャウヌ系だとお世辞を言うのに、ハミンだけはやはりこいぬのうんちだと言う",
     "keywords": [
-     "カン・ドンウォン",
-     "似ている",
-     "プライベート"
+     "代表",
+     "お世辞"
     ],
     "queries": [
-     "イェジュン カン・ドンウォン 似ている",
-     "イェジュン カン・ドンウォン"
+     "ウノ 代表",
+     "ウノ お世辞"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin think William resembles Kang Dong-won",
+    "summary": "Eunho says the CEO looks like Gang Dong-won and Yejun says Cha Eun-woo, but honest Hamin sticks with Doggy Poo",
     "keywords": [
-     "resembles",
-     "Kang Dong-won",
-     "private anecdotes"
+     "CEO",
+     "flattery"
     ],
     "queries": [
-     "Yejun resembles Kang Dong-won",
-     "Yejun resembles"
+     "Eunho CEO",
+     "Eunho flattery"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟覺得William長得像姜棟元",
+    "summary": "銀虎說代表像姜棟元，藝俊拍馬屁說是車銀優那一型，只有河玟堅持像小狗便便",
     "keywords": [
-     "長得像",
-     "姜棟元",
-     "私下相處"
+     "代表",
+     "拍馬屁"
     ],
     "queries": [
-     "藝俊 長得像 姜棟元",
-     "藝俊 長得像"
+     "銀虎 代表",
+     "銀虎 拍馬屁"
     ]
    }
   },
   {
    "start": 911,
-   "ko": "예준·은호·하민이 다음 날에야 구두 자국을 발견했다는 사연을 나눈다",
+   "ko": "기다릴게 안무를 연습할 때 밤비가 구두를 신고 올라탄 채 계속 얘기해 하민의 몸에 구두 모양 멍이 들었다고 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、翌日になって靴跡に気づいたという話",
+    "summary": "「Wait for you」の練習でバンビが靴のまま乗って話し続けたせいで、ハミンの体に靴の形のあざができたと言う",
     "keywords": [
-     "靴跡",
-     "気づいた",
-     "プライベート"
+     "靴の跡",
+     "あざ"
     ],
     "queries": [
-     "イェジュン 靴跡 気づいた",
-     "イェジュン 靴跡"
+     "ハミン 靴の跡",
+     "ハミン あざ"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin recall only discovering the shoe marks the next day",
+    "summary": "Rehearsing “Wait for you,” Bamby stayed perched on Hamin in dress shoes while giving notes, leaving a shoe-shaped bruise",
     "keywords": [
-     "discovering",
-     "shoe marks",
-     "private anecdotes"
+     "shoe print",
+     "bruise"
     ],
     "queries": [
-     "Yejun discovering shoe marks",
-     "Yejun discovering"
+     "Hamin shoe print",
+     "Hamin bruise"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟聊到隔天才發現鞋印的事",
+    "summary": "練〈Wait for you〉時斑比穿皮鞋踩在河玟身上還一直講話，害他身上出現鞋印瘀青",
     "keywords": [
-     "發現",
      "鞋印",
-     "私下相處"
+     "瘀青"
     ],
     "queries": [
-     "藝俊 發現 鞋印",
-     "藝俊 發現"
+     "河玟 鞋印",
+     "河玟 瘀青"
     ]
    }
   },
@@ -283,45 +493,76 @@
    }
   },
   {
-   "start": 1234,
-   "ko": "예준·은호·하민이 플레이브 팬아트에서 영감을 받았다고 밝힌다",
+   "start": 1149,
+   "ko": "어린이날을 앞두고 하민이 직접 그린 일곱 살 플레이브 그림을 공개하자 예준과 은호가 금손이라며 감탄한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、PLAVEのファンアートからインスピレーションを得たと明かす",
+    "summary": "こどもの日を前に、ハミンが自分で描いた7歳のPLAVEの絵を公開し、イェジュンとウノが絵がうますぎると感嘆する",
     "keywords": [
-     "ファンアート",
-     "インスピレーション",
-     "ファンカフェ",
-     "公式コミュニティ"
+     "こどもの日",
+     "ハミンの絵"
     ],
     "queries": [
-     "イェジュン ファンアート インスピレーション",
-     "イェジュン ファンアート ファンカフェ"
+     "ハミン こどもの日",
+     "ハミン ハミンの絵"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin found inspiration in PLAVE fan art",
+    "summary": "Ahead of Children’s Day, Hamin unveils his own drawing of PLAVE at age seven, and Yejun and Eunho marvel at his golden hands",
     "keywords": [
-     "inspiration",
-     "fan art",
-     "fan community",
-     "official community"
+     "Children’s Day",
+     "Hamin’s drawing"
     ],
     "queries": [
-     "Yejun inspiration fan art",
-     "Yejun inspiration fan community"
+     "Hamin Children’s Day",
+     "Hamin Hamin’s drawing"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟透露從PLAVE粉絲繪圖獲得靈感",
+    "summary": "兒童節前夕，河玟公開親手畫的七歲PLAVE，藝俊和銀虎驚呼他有雙金手",
     "keywords": [
-     "粉絲繪圖",
-     "靈感",
-     "粉絲社群",
-     "官方社群"
+     "兒童節",
+     "河玟的畫"
     ],
     "queries": [
-     "藝俊 粉絲繪圖 靈感",
-     "藝俊 粉絲繪圖 粉絲社群"
+     "河玟 兒童節",
+     "河玟 河玟的畫"
+    ]
+   }
+  },
+  {
+   "start": 1234,
+   "ko": "하민이 직접 그린 일곱 살 플레이브 그림은 팬아트에서 영감을 받은 오마주라고 밝힌다",
+   "ja": {
+    "summary": "ハミンが、自分で描いた7歳のPLAVEの絵はファンアートに着想を得たオマージュだと明かす",
+    "keywords": [
+     "ファンアート",
+     "ハミンの絵"
+    ],
+    "queries": [
+     "ハミン ファンアート",
+     "ハミン ハミンの絵"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says his drawing of the members at age seven was inspired by fan art, as an homage",
+    "keywords": [
+     "fan art",
+     "Hamin’s drawing"
+    ],
+    "queries": [
+     "Hamin fan art",
+     "Hamin Hamin’s drawing"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說自己畫的七歲PLAVE，靈感來自粉絲圖，是在致敬",
+    "keywords": [
+     "粉絲圖",
+     "河玟的畫"
+    ],
+    "queries": [
+     "河玟 粉絲圖",
+     "河玟 河玟的畫"
     ]
    }
   },
@@ -368,82 +609,187 @@
    }
   },
   {
-   "start": 1499,
-   "ko": "예준·은호·하민이 아침 메뉴로 바지락칼국수를 추천한다",
+   "start": 1351,
+   "ko": "눈을 빛내면 멤버 댓글만 보인다는 은호에게 하민이 형은 색안경을 끼고 본다고 받아쳐 펀치라인 칭찬을 받는다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、朝食にはアサリカルグクスを推薦",
+    "summary": "目を光らせるとメンバーのコメントだけ見えると言うウノに、ハミンが「色眼鏡で見てるんですね」と返し、パンチラインだと褒められる",
     "keywords": [
-     "アサリカルグクス",
-     "推薦",
-     "食事",
-     "外食"
+     "色眼鏡",
+     "パンチライン"
     ],
     "queries": [
-     "イェジュン アサリカルグクス 推薦",
-     "イェジュン アサリカルグクス 食事"
+     "ハミン 色眼鏡",
+     "ハミン パンチライン"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin recommend clam kalguksu for breakfast",
+    "summary": "Eunho says his glowing eyes show only members’ comments, and Hamin quips that he sees through tinted glasses, a punchline worthy of a rapper",
     "keywords": [
-     "clam kalguksu",
-     "breakfast",
-     "meal preferences",
-     "eating out"
+     "tinted glasses",
+     "punchline"
     ],
     "queries": [
-     "Yejun clam kalguksu breakfast",
-     "Yejun clam kalguksu meal preferences"
+     "Hamin tinted glasses",
+     "Hamin punchline"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟推薦蛤蜊刀切麵當早餐",
+    "summary": "銀虎說眼睛發光就只看得到成員留言，河玟回他「戴有色眼鏡看人」，被誇是好punchline",
     "keywords": [
-     "蛤蜊刀切麵",
-     "早餐",
-     "餐點喜好",
-     "外食"
+     "有色眼鏡",
+     "punchline"
     ],
     "queries": [
-     "藝俊 蛤蜊刀切麵 早餐",
-     "藝俊 蛤蜊刀切麵 餐點喜好"
+     "河玟 有色眼鏡",
+     "河玟 punchline"
+    ]
+   }
+  },
+  {
+   "start": 1499,
+   "ko": "은호가 해장에는 바지락칼국수라고 하자 예준이 또지락이냐고 말장난해 은호와 하민이 욕인 줄 알고 놀란다",
+   "ja": {
+    "summary": "ウノが二日酔いにはアサリカルグクスだと言うと、イェジュンが「またジラク？」と駄洒落を言い、悪口かと2人が驚く",
+    "keywords": [
+     "アサリカルグクス",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ アサリカルグクス",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho touts clam noodles for hangovers, and Yejun’s pun “tto-jirak?” sounds so much like swearing that the others gasp",
+    "keywords": [
+     "clam noodles",
+     "pun"
+    ],
+    "queries": [
+     "Eunho clam noodles",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說解酒就要吃蛤蜊刀切麵，藝俊玩諧音「又jirak」，聽起來像髒話，嚇壞另外兩人",
+    "keywords": [
+     "蛤蜊刀切麵",
+     "諧音"
+    ],
+    "queries": [
+     "銀虎 蛤蜊刀切麵",
+     "銀虎 諧音"
+    ]
+   }
+  },
+  {
+   "start": 1575,
+   "ko": "냉면 육수에 바지락칼국수 면을 말아 먹자는 하민의 말에 은호가 노아 말투로 그게 말이 되냐며 따져 노스라이팅을 의심받는다",
+   "ja": {
+    "summary": "冷麺スープにアサリ麺を入れようと言うハミンに、ウノがノアの口調で詰め寄り、ノスライティングされたと疑われる",
+    "keywords": [
+     "冷麺",
+     "ノアの口調"
+    ],
+    "queries": [
+     "ハミン 冷麺",
+     "ハミン ノアの口調"
+    ]
+   },
+   "en": {
+    "summary": "Hamin suggests clam noodles in cold naengmyeon broth, and Eunho objects in such a Noah-like tone that they say he’s been “Noslighted”",
+    "keywords": [
+     "naengmyeon",
+     "Noah impression"
+    ],
+    "queries": [
+     "Hamin naengmyeon",
+     "Hamin Noah impression"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提議把蛤蜊麵泡進冷麵湯，銀虎用諾亞的語氣質問，被懷疑中了「Noslighting」",
+    "keywords": [
+     "冷麵",
+     "諾亞語氣"
+    ],
+    "queries": [
+     "河玟 冷麵",
+     "河玟 諾亞語氣"
     ]
    }
   },
   {
    "start": 1652,
-   "ko": "은호가 노아에게 음악 가스라이팅을 그만하라는 말을 듣는다",
+   "ko": "회식에서 은호는 노아에게 음악 가스라이팅 좀 하지 말라고 하고 노아는 은호에게 플러팅 좀 하지 말라고 했다고 예준이 전한다",
    "ja": {
-    "summary": "ウノ、ノアに音楽のガスライティングをやめろと言われる",
+    "summary": "打ち上げで、ウノはノアに音楽ガスライティングをやめて、ノアはウノにフラーティングをやめてと言っていたと、イェジュンが明かす",
     "keywords": [
-     "音楽",
-     "ガスライティング"
+     "ガスライティング",
+     "フラーティング"
     ],
     "queries": [
-     "ウノ 音楽 ガスライティング",
-     "ウノ 音楽"
+     "イェジュン ガスライティング",
+     "イェジュン フラーティング"
     ]
    },
    "en": {
-    "summary": "Eunho gets told by Noah to stop musical gaslighting",
+    "summary": "Yejun reports that at dinner Eunho told Noah to quit the music gaslighting and Noah told Eunho to quit the flirting",
     "keywords": [
-     "musical",
-     "gaslighting"
+     "gaslighting",
+     "flirting"
     ],
     "queries": [
-     "Eunho musical gaslighting",
-     "Eunho musical"
+     "Yejun gaslighting",
+     "Yejun flirting"
     ]
    },
    "tw": {
-    "summary": "銀虎被諾亞要求別再音樂情緒操控",
+    "summary": "藝俊爆料聚餐時銀虎叫諾亞別再用音樂情緒勒索，諾亞則叫銀虎別再撩他",
     "keywords": [
-     "音樂",
-     "情緒操控"
+     "情緒勒索",
+     "撩人"
     ],
     "queries": [
-     "銀虎 音樂 情緒操控",
-     "銀虎 音樂"
+     "藝俊 情緒勒索",
+     "藝俊 撩人"
+    ]
+   }
+  },
+  {
+   "start": 1706,
+   "ko": "방송을 다시 본 노아가 자기 웃음소리와 헷갈려 네가 웃은 거야 내가 웃은 거야라고 물었다고 은호가 전한다",
+   "ja": {
+    "summary": "配信を見返したノアが、自分の笑い声と区別がつかず「お前が笑ったのか、俺が笑ったのか」と聞いてきたと、ウノが話す",
+    "keywords": [
+     "笑い声",
+     "ノア"
+    ],
+    "queries": [
+     "ウノ 笑い声",
+     "ウノ ノア"
+    ]
+   },
+   "en": {
+    "summary": "Rewatching a stream, Noah couldn’t tell their laughs apart and asked Eunho, “Was that you laughing or me?”",
+    "keywords": [
+     "laugh",
+     "Noah"
+    ],
+    "queries": [
+     "Eunho laugh",
+     "Eunho Noah"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說諾亞重看直播時分不清笑聲，跑來問「是你在笑還是我在笑」",
+    "keywords": [
+     "笑聲",
+     "諾亞"
+    ],
+    "queries": [
+     "銀虎 笑聲",
+     "銀虎 諾亞"
     ]
    }
   },
@@ -483,6 +829,43 @@
     "queries": [
      "諾亞 搞混 藝line",
      "諾亞 搞混 成員互動"
+    ]
+   }
+  },
+  {
+   "start": 1765,
+   "ko": "예준이 은호의 목소리는 닥터페퍼, 하민은 뚱바라고 비유하다 뚱딴지 바나나 우유라고 잘못 말한다",
+   "ja": {
+    "summary": "イェジュンが声を飲み物にたとえ、ウノはドクターペッパー、ハミンは「トゥンバ（太っちょバナナ牛乳）」と言おうとして言い間違える",
+    "keywords": [
+     "ドクターペッパー",
+     "バナナ牛乳"
+    ],
+    "queries": [
+     "イェジュン ドクターペッパー",
+     "イェジュン バナナ牛乳"
+    ]
+   },
+   "en": {
+    "summary": "Comparing voices to drinks, Yejun calls Eunho Dr Pepper and Hamin “ttungba” banana milk, but fumbles the name",
+    "keywords": [
+     "Dr Pepper",
+     "banana milk"
+    ],
+    "queries": [
+     "Yejun Dr Pepper",
+     "Yejun banana milk"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊把聲音比作飲料，說銀虎是Dr Pepper、河玟是胖胖瓶香蕉牛奶，卻把名字講錯",
+    "keywords": [
+     "Dr Pepper",
+     "香蕉牛奶"
+    ],
+    "queries": [
+     "藝俊 Dr Pepper",
+     "藝俊 香蕉牛奶"
     ]
    }
   },
@@ -571,87 +954,112 @@
   },
   {
    "start": 2157,
-   "ko": "예준·은호·하민이 고기를 먹고 라면을 끓여 실비김치를 한 조각씩 맛본 일을 꺼낸다",
+   "ko": "회식 때 예준 집의 매운 실비김치를 라면과 먹은 멤버들이 다음 날 단톡방에서 줄줄이 화장실 소식을 전했다고 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、肉とラーメンの後に激辛シルビキムチを一切れずつ試した話",
+    "summary": "打ち上げでイェジュン宅の激辛シルビキムチをラーメンと食べ、翌日のグループチャットがトイレ報告だらけになったと言う",
     "keywords": [
-     "ラーメン",
-     "激辛シルビキムチ",
-     "食事",
-     "外食"
+     "激辛キムチ",
+     "トイレ"
     ],
     "queries": [
-     "イェジュン ラーメン 激辛シルビキムチ",
-     "イェジュン ラーメン 食事"
+     "イェジュン 激辛キムチ",
+     "イェジュン トイレ"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin recall eating meat, ramen and one piece each of extra-spicy silbi kimchi",
+    "summary": "After eating Yejun’s fiery silbi kimchi with ramyeon at the party, the members filled the group chat with bathroom reports the next day",
     "keywords": [
-     "ramen",
-     "extra-spicy silbi kimchi",
-     "meal preferences",
-     "eating out"
+     "spicy kimchi",
+     "bathroom"
     ],
     "queries": [
-     "Yejun ramen extra-spicy silbi kimchi",
-     "Yejun ramen meal preferences"
+     "Yejun spicy kimchi",
+     "Yejun bathroom"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟聊吃完肉煮泡麵，各試一口超辣Silbi泡菜",
+    "summary": "聚餐時配拉麵吃了藝俊家超辣的實費泡菜，隔天群組裡大家接連回報跑廁所",
     "keywords": [
-     "泡麵",
-     "超辣 Silbi 泡菜",
-     "餐點喜好",
-     "外食"
+     "超辣泡菜",
+     "廁所"
     ],
     "queries": [
-     "藝俊 泡麵 超辣 Silbi 泡菜",
-     "藝俊 泡麵 餐點喜好"
+     "藝俊 超辣泡菜",
+     "藝俊 廁所"
+    ]
+   }
+  },
+  {
+   "start": 2238,
+   "ko": "하민이 술을 제일 잘 마시는 예준이 못 마신다며 취한 척하다가 갑자기 40도짜리 술을 들고 온다고 폭로한다",
+   "ja": {
+    "summary": "ハミンが、一番お酒が強いイェジュンはもう飲めないと酔ったふりをして、急に40度のお酒を持ってくると暴露する",
+    "keywords": [
+     "お酒",
+     "酔ったふり"
+    ],
+    "queries": [
+     "ハミン お酒",
+     "ハミン 酔ったふり"
+    ]
+   },
+   "en": {
+    "summary": "Hamin reveals that Yejun, the group’s best drinker, pretends to be drunk and done, then shows up with an 80-proof bottle",
+    "keywords": [
+     "drinking",
+     "pretending to be drunk"
+    ],
+    "queries": [
+     "Hamin drinking",
+     "Hamin pretending to be drunk"
+    ]
+   },
+   "tw": {
+    "summary": "河玟爆料酒量最好的藝俊總裝醉說不行了，結果突然拿出40度的酒",
+    "keywords": [
+     "喝酒",
+     "裝醉"
+    ],
+    "queries": [
+     "河玟 喝酒",
+     "河玟 裝醉"
     ]
    }
   },
   {
    "start": 2329,
-   "ko": "예준·은호·하민이 오토바이를 타고 오면 된다며 이동 방법을 설명한다",
+   "ko": "1등에게 회식 초대권을 준다며 아스테룸 134-1 편의점 골목을 지나 사다리를 타고 은호의 오토바이를 타라고 길을 알려 준다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、バイクで来ればいいと移動手段を説明",
+    "summary": "1位に打ち上げの招待券をあげると言い、アステルム134-1のコンビニの路地を抜け、はしごを登ってウノのバイクに乗れと道案内する",
     "keywords": [
-     "バイク",
-     "移動手段",
-     "食事",
-     "外食"
+     "アステルム",
+     "道案内"
     ],
     "queries": [
-     "イェジュン バイク 移動手段",
-     "イェジュン バイク 食事"
+     "イェジュン アステルム",
+     "イェジュン 道案内"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin suggest using a motorcycle for transport",
+    "summary": "Offering the winner an invite to their dinner, they give directions: 134-1 Asterum, past the corner store, up a ladder, then Eunho’s motorcycle",
     "keywords": [
-     "motorcycle",
-     "transport",
-     "meal preferences",
-     "eating out"
+     "Asterum",
+     "directions"
     ],
     "queries": [
-     "Yejun motorcycle transport",
-     "Yejun motorcycle meal preferences"
+     "Yejun Asterum",
+     "Yejun directions"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟說可以騎機車過來",
+    "summary": "說要送第一名聚餐邀請券，還報路：Asterum 134-1，過便利商店巷子、爬梯子，再搭銀虎的機車",
     "keywords": [
-     "機車",
-     "過來",
-     "餐點喜好",
-     "外食"
+     "Asterum",
+     "報路"
     ],
     "queries": [
-     "藝俊 機車 過來",
-     "藝俊 機車 餐點喜好"
+     "藝俊 Asterum",
+     "藝俊 報路"
     ]
    }
   },
@@ -743,42 +1151,38 @@
   },
   {
    "start": 2884,
-   "ko": "예준·은호·하민이 쉽게 따라 하기 어려운 동작이라며 감탄한다",
+   "ko": "예준과 은호가 자기만의 로버를 추자 하민이 저도 쉽게 카피하지 못할 모션이라고 한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、簡単にまねできない振りと感嘆",
+    "summary": "イェジュンとウノが独自の「Rover」を踊り、ハミンが僕でも簡単にはコピーできない動きだと言う",
     "keywords": [
-     "まねできない",
-     "ダンス練習",
-     "振付"
+     "Rover",
+     "ダンス"
     ],
     "queries": [
-     "イェジュン まねできない ダンス練習",
-     "イェジュン まねできない 振付"
+     "ハミン Rover",
+     "ハミン ダンス"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin admire moves that are hard to copy",
+    "summary": "Yejun and Eunho dance their own takes on “Rover,” and Hamin says even he couldn’t easily copy those moves",
     "keywords": [
-     "hard to copy",
-     "dance practice",
-     "choreography"
+     "Rover",
+     "dance"
     ],
     "queries": [
-     "Yejun hard to copy dance practice",
-     "Yejun hard to copy choreography"
+     "Hamin Rover",
+     "Hamin dance"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟感嘆這個舞步很難模仿",
+    "summary": "藝俊和銀虎跳出自創版〈Rover〉，河玟說這動作連他都很難模仿",
     "keywords": [
-     "舞步",
-     "很難模仿",
-     "舞蹈練習",
-     "編舞"
+     "Rover",
+     "舞蹈"
     ],
     "queries": [
-     "藝俊 舞步 很難模仿",
-     "藝俊 舞步 舞蹈練習"
+     "河玟 Rover",
+     "河玟 舞蹈"
     ]
    }
   },
@@ -820,6 +1224,43 @@
     "queries": [
      "藝俊 粉絲社群 舞蹈練習",
      "藝俊 粉絲社群 編舞"
+    ]
+   }
+  },
+  {
+   "start": 3010,
+   "ko": "예준과 은호가 호랑이 춤을 진지하게 추자 하민이 이거 고라니 아니냐고 해서 미안해 고라니가 유행어가 된다",
+   "ja": {
+    "summary": "イェジュンとウノがトラのダンスを真剣に踊ると、ハミンが「これキバノロじゃないですか」と言い、「ごめんねキバノロ」が流行語になる",
+    "keywords": [
+     "キバノロ",
+     "トラのダンス"
+    ],
+    "queries": [
+     "イェジュン キバノロ",
+     "イェジュン トラのダンス"
+    ]
+   },
+   "en": {
+    "summary": "Yejun and Eunho earnestly dance to “Tiger Inside,” Hamin asks if that isn’t a water deer, and “sorry, water deer” becomes the running joke",
+    "keywords": [
+     "water deer",
+     "tiger dance"
+    ],
+    "queries": [
+     "Yejun water deer",
+     "Yejun tiger dance"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊和銀虎認真跳老虎舞，河玟問這不是獐子嗎，「對不起獐子」從此成了流行語",
+    "keywords": [
+     "獐子",
+     "老虎舞"
+    ],
+    "queries": [
+     "藝俊 獐子",
+     "藝俊 老虎舞"
     ]
    }
   },
@@ -981,38 +1422,38 @@
   },
   {
    "start": 3856,
-   "ko": "예준·은호·하민이 지금까지 봐줬다며 정자세를 선언한다",
+   "ko": "볼링에서 헤매던 예준이 지금까지 봐준 거라며 정자세로 하면 바로 스트라이크라고 큰소리친다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、今までは手加減と正しいフォームで本気を出す宣言",
+    "summary": "ボウリングで苦戦していたイェジュンが、今まで手加減していた、正しいフォームならすぐストライクだと豪語する",
     "keywords": [
-     "正しいフォーム",
-     "本気"
+     "ストライク",
+     "ボウリング"
     ],
     "queries": [
-     "イェジュン 正しいフォーム 本気",
-     "イェジュン 正しいフォーム"
+     "イェジュン ストライク",
+     "イェジュン ボウリング"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin claim they held back and now will use proper form",
+    "summary": "After struggling at bowling, Yejun claims he’s been going easy and that with proper form it’ll be an instant strike",
     "keywords": [
-     "proper form",
-     "full strength"
+     "strike",
+     "bowling"
     ],
     "queries": [
-     "Yejun proper form full strength",
-     "Yejun proper form"
+     "Yejun strike",
+     "Yejun bowling"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟說之前都在放水，現在要用標準姿勢認真打",
+    "summary": "打保齡球一直失誤的藝俊誇口說剛才都在放水，認真擺姿勢馬上就全倒",
     "keywords": [
-     "標準姿勢",
-     "認真打"
+     "全倒",
+     "保齡球"
     ],
     "queries": [
-     "藝俊 標準姿勢 認真打",
-     "藝俊 標準姿勢"
+     "藝俊 全倒",
+     "藝俊 保齡球"
     ]
    }
   },
@@ -1055,75 +1496,75 @@
   },
   {
    "start": 4061,
-   "ko": "예준·은호·하민이 두 번째 연속 스트라이크에 반응한다",
+   "ko": "예준이 엉덩이를 쭉 빼는 기본기로 2연속 스트라이크를 치자 은호와 하민이 이상하다며 어이없어한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、2連続ストライクに反応",
+    "summary": "イェジュンがお尻をぐっと突き出す「基本」で2連続ストライクを出し、ウノとハミンがおかしいとあきれる",
     "keywords": [
-     "2連続",
-     "ストライク"
+     "2連続ストライク",
+     "お尻"
     ],
     "queries": [
-     "イェジュン 2連続 ストライク",
-     "イェジュン 2連続"
+     "イェジュン 2連続ストライク",
+     "イェジュン お尻"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin react to two consecutive strikes",
+    "summary": "Yejun sticks his butt way out, calls it “fundamentals,” and rolls back-to-back strikes while Eunho and Hamin stare in disbelief",
     "keywords": [
-     "two consecutive",
-     "strikes"
+     "back-to-back strikes",
+     "butt"
     ],
     "queries": [
-     "Yejun two consecutive strikes",
-     "Yejun two consecutive"
+     "Yejun back-to-back strikes",
+     "Yejun butt"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟看到連續兩次全倒而反應",
+    "summary": "藝俊用翹屁股的「基本功」連續打出全倒，銀虎和河玟直呼太奇怪了",
     "keywords": [
-     "連續兩次",
-     "全倒"
+     "連續全倒",
+     "屁股"
     ],
     "queries": [
-     "藝俊 連續兩次 全倒",
-     "藝俊 連續兩次"
+     "藝俊 連續全倒",
+     "藝俊 屁股"
     ]
    }
   },
   {
    "start": 4189,
-   "ko": "예준·은호·하민이 볼링의 모든 것은 엉덩이에서 시작한다며 몸을 돌리는 법을 알려 준다",
+   "ko": "예준이 볼링의 모든 것은 엉덩이에서 시작된다며 엉덩이를 뺀 채 그대로 돌라고 은호와 하민을 가르친다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、ボウリングはお尻からと体の回転を指導",
+    "summary": "イェジュンが、ボウリングのすべてはお尻から始まると言い、お尻を突き出したまま回れとウノとハミンに教える",
     "keywords": [
      "お尻",
-     "体の回転"
+     "ボウリング"
     ],
     "queries": [
-     "イェジュン お尻 体の回転",
-     "イェジュン お尻"
+     "イェジュン お尻",
+     "イェジュン ボウリング"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin teach that bowling starts with the butt and body rotation",
+    "summary": "Yejun teaches Eunho and Hamin that everything in bowling starts from the butt: stick it out and just turn",
     "keywords": [
      "butt",
-     "body rotation"
+     "bowling"
     ],
     "queries": [
-     "Yejun butt body rotation",
-     "Yejun butt"
+     "Yejun butt",
+     "Yejun bowling"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟教大家保齡球一切從屁股開始，要旋轉身體",
+    "summary": "藝俊教銀虎和河玟，保齡球的一切都從屁股開始，翹著屁股直接轉就對了",
     "keywords": [
      "屁股",
-     "旋轉身體"
+     "保齡球"
     ],
     "queries": [
-     "藝俊 屁股 旋轉身體",
-     "藝俊 屁股"
+     "藝俊 屁股",
+     "藝俊 保齡球"
     ]
    }
   },
@@ -1241,38 +1682,38 @@
   },
   {
    "start": 4872,
-   "ko": "예준·은호·하민이 멋있는 동작으로 자신을 이길 수 있겠냐며 도발한다",
+   "ko": "멋있는 자세로 하겠다는 은호와 하민에게 예준이 백날 멋있는 거 해 봐라, 나를 이기나라고 도발한다",
    "ja": {
-    "summary": "イェジュン・ウノ・ハミン、かっこいいフォームで勝てるかと挑発",
+    "summary": "かっこよく投げると言うウノとハミンに、イェジュンがいくらかっこつけても自分には勝てないと挑発する",
     "keywords": [
-     "かっこいいフォーム",
-     "勝てるか"
+     "挑発",
+     "ボウリング"
     ],
     "queries": [
-     "イェジュン かっこいいフォーム 勝てるか",
-     "イェジュン かっこいいフォーム"
+     "イェジュン 挑発",
+     "イェジュン ボウリング"
     ]
    },
    "en": {
-    "summary": "Yejun, Eunho, and Hamin challenge others to beat their stylish form",
+    "summary": "Eunho and Hamin insist on bowling with style, and Yejun taunts that they can look cool all day and still won’t beat him",
     "keywords": [
-     "beat",
-     "stylish form"
+     "taunting",
+     "bowling"
     ],
     "queries": [
-     "Yejun beat stylish form",
-     "Yejun beat"
+     "Yejun taunting",
+     "Yejun bowling"
     ]
    },
    "tw": {
-    "summary": "藝俊、銀虎、河玟用帥氣姿勢挑釁對方贏得了嗎",
+    "summary": "銀虎和河玟說要打得帥氣，藝俊嗆他們再怎麼耍帥也贏不了他",
     "keywords": [
-     "帥氣姿勢",
-     "贏得了嗎"
+     "嗆聲",
+     "保齡球"
     ],
     "queries": [
-     "藝俊 帥氣姿勢 贏得了嗎",
-     "藝俊 帥氣姿勢"
+     "藝俊 嗆聲",
+     "藝俊 保齡球"
     ]
    }
   },

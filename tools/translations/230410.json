@@ -83,6 +83,43 @@
    }
   },
   {
+   "start": 94,
+   "ko": "하민이 한터가 무슨 뜻이냐고 묻자 예준이 되묻기만 하다가 결국 둘 다 모른다고 넘어간다",
+   "ja": {
+    "summary": "ハミンが「ハント」ってどういう意味と聞くと、イェジュンは聞き返すばかりで、結局2人とも分からず次へ進む",
+    "keywords": [
+     "ハントチャート",
+     "意味"
+    ],
+    "queries": [
+     "ハミン ハントチャート",
+     "ハミン 意味"
+    ]
+   },
+   "en": {
+    "summary": "Hamin asks what “Hanteo” means, Yejun just echoes the question, and they admit neither knows and move on",
+    "keywords": [
+     "Hanteo Chart",
+     "meaning"
+    ],
+    "queries": [
+     "Hamin Hanteo Chart",
+     "Hamin meaning"
+    ]
+   },
+   "tw": {
+    "summary": "河玟問Hanteo是什麼意思，藝俊一直反問，結果兩人都不知道就跳過了",
+    "keywords": [
+     "Hanteo榜",
+     "意思"
+    ],
+    "queries": [
+     "河玟 Hanteo榜",
+     "河玟 意思"
+    ]
+   }
+  },
+  {
    "start": 112,
    "ko": "예준이 저녁으로 쌀국수를 먹었다고 한다",
    "ja": {
@@ -164,81 +201,112 @@
   },
   {
    "start": 253,
-   "ko": "하민이 요리를 잘하는 걸 듣고 자신은 먹기만 하면 되겠다고 한다",
+   "ko": "하민이 은호의 파스타 레시피를 끝까지 안 들었다며 자기는 먹기만 하면 될 것 같다고 한다",
    "ja": {
-    "summary": "ハミン、料理上手と聞いて自分は食べるだけでいいと喜ぶ",
+    "summary": "ハミンが、ウノのパスタレシピは最後まで聞いていない、自分は食べるだけでいいからと言う",
     "keywords": [
-     "料理上手",
-     "食べるだけ",
-     "夕食"
+     "パスタ",
+     "レシピ"
     ],
     "queries": [
-     "ハミン 料理上手 食べるだけ",
-     "ハミン 料理上手 夕食"
+     "ハミン パスタ",
+     "ハミン レシピ"
     ]
    },
    "en": {
-    "summary": "Hamin hears about the cooking skills and offers to just eat",
+    "summary": "Hamin didn’t listen to Eunho’s pasta recipe to the end, figuring his job is just to eat",
     "keywords": [
-     "cooking skills",
-     "just eat",
-     "Dinner"
+     "pasta",
+     "recipe"
     ],
     "queries": [
-     "Hamin cooking skills just eat",
-     "Hamin cooking skills Dinner"
+     "Hamin pasta",
+     "Hamin recipe"
     ]
    },
    "tw": {
-    "summary": "河玟聽到有人擅長料理，覺得自己負責吃就好",
+    "summary": "河玟說銀虎的義大利麵食譜沒聽完，因為自己只要負責吃就好",
     "keywords": [
-     "擅長料理",
-     "負責吃",
-     "晚餐"
+     "義大利麵",
+     "食譜"
     ],
     "queries": [
-     "河玟 擅長料理 負責吃",
-     "河玟 擅長料理 晚餐"
+     "河玟 義大利麵",
+     "河玟 食譜"
+    ]
+   }
+  },
+  {
+   "start": 282,
+   "ko": "은호의 파스타를 해 먹어 봤냐고 묻다가 하민과 예준이 거짓 댓글을 찾아낸다",
+   "ja": {
+    "summary": "ウノのパスタを作って食べたかと聞き、ハミンとイェジュンが「嘘コメント」を見抜く",
+    "keywords": [
+     "パスタ",
+     "嘘コメント"
+    ],
+    "queries": [
+     "ハミン パスタ",
+     "ハミン 嘘コメント"
+    ]
+   },
+   "en": {
+    "summary": "Asking who actually cooked Eunho’s pasta recipe, Hamin and Yejun call out the “fake comments”",
+    "keywords": [
+     "pasta",
+     "fake comments"
+    ],
+    "queries": [
+     "Hamin pasta",
+     "Hamin fake comments"
+    ]
+   },
+   "tw": {
+    "summary": "問大家有沒有照銀虎食譜煮義大利麵，河玟和藝俊揪出「假留言」",
+    "keywords": [
+     "義大利麵",
+     "假留言"
+    ],
+    "queries": [
+     "河玟 義大利麵",
+     "河玟 假留言"
     ]
    }
   },
   {
    "start": 402,
-   "ko": "예준과 하민이 예라인과 윌라인의 관계를 직속 자회사에 비유한다",
+   "ko": "하민이 예라인은 윌라인의 자회사라며 슬슬 윌라인으로 갈 때라고 하자 예준이 지켜보겠다고 한다",
    "ja": {
-    "summary": "イェジュンとハミン、イェラインはウィルラインの直系子会社と説明",
+    "summary": "ハミンがイェラインはウィルラインの子会社だから、そろそろウィルラインに移る頃だと言い、イェジュンが見張っておくと言う",
     "keywords": [
-     "イェライン",
-     "直系子会社",
-     "ライン勧誘"
+     "ウィルライン",
+     "イェライン"
     ],
     "queries": [
-     "イェジュン イェライン 直系子会社",
-     "イェジュン イェライン ライン勧誘"
+     "ハミン ウィルライン",
+     "ハミン イェライン"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin liken Ye line to a direct subsidiary of Will-Line",
+    "summary": "Hamin says Ye line is just a subsidiary of Will-Line and it may be time to move up, and Yejun says he’ll be watching",
     "keywords": [
-     "Ye line",
-     "direct subsidiary",
-     "Team recruitment"
+     "Will-Line",
+     "Ye line"
     ],
     "queries": [
-     "Yejun Ye line direct subsidiary",
-     "Yejun Ye line Team recruitment"
+     "Hamin Will-Line",
+     "Hamin Ye line"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟把 藝line比作Will-Line的直屬子公司",
+    "summary": "河玟說藝line是Will-Line的子公司，差不多該跳槽了，藝俊說會盯著他",
     "keywords": [
-     "藝line",
-     "直屬子公司",
-     "派系招募"
+     "Will-Line",
+     "藝line"
     ],
     "queries": [
-     "藝俊 藝line 直屬子公司",
-     "藝俊 藝line 派系招募"
+     "河玟 Will-Line",
+     "河玟 藝line"
     ]
    }
   },
@@ -319,6 +387,43 @@
     "queries": [
      "藝俊 音樂中心 200 萬觀看",
      "藝俊 音樂中心 舞台影片"
+    ]
+   }
+  },
+  {
+   "start": 649,
+   "ko": "노예라인 방송을 본 하민이 남자는 줏대가 있어야 한다며 왔다 갔다 하는 은호를 저격한다",
+   "ja": {
+    "summary": "ノイェラインの配信を見たハミンが、男は芯がないとと言い、行ったり来たりするウノをチクリと刺す",
+    "keywords": [
+     "ノイェライン",
+     "優柔不断"
+    ],
+    "queries": [
+     "ハミン ノイェライン",
+     "ハミン 優柔不断"
+    ]
+   },
+   "en": {
+    "summary": "After watching the No-Ye line stream, Hamin says a man should have a backbone, a dig at wavering Eunho",
+    "keywords": [
+     "No-Ye line",
+     "indecisive"
+    ],
+    "queries": [
+     "Hamin No-Ye line",
+     "Hamin indecisive"
+    ]
+   },
+   "tw": {
+    "summary": "看完諾藝line直播的河玟說男人要有主見，暗指搖擺不定的銀虎",
+    "keywords": [
+     "諾藝line",
+     "搖擺不定"
+    ],
+    "queries": [
+     "河玟 諾藝line",
+     "河玟 搖擺不定"
     ]
    }
   },
@@ -519,39 +624,76 @@
    }
   },
   {
-   "start": 1188,
-   "ko": "예준과 하민이 춤출 공간을 만들려고 책상을 치운다",
+   "start": 1055,
+   "ko": "힙합은 몸 안 푼다며 바로 춤추던 예준이 다음 날 몸이 안 움직인다고 했던 일을 하민이 폭로한다",
    "ja": {
-    "summary": "イェジュンとハミン、ダンススペース確保のため机を移動",
+    "summary": "「ヒップホップは準備運動しない」とすぐ踊ったイェジュンが、翌日体が動かないと言ってきた話をハミンが暴露する",
     "keywords": [
-     "ダンススペース",
-     "机を移動"
+     "ヒップホップ",
+     "準備運動"
     ],
     "queries": [
-     "イェジュン ダンススペース 机を移動",
-     "イェジュン ダンススペース"
+     "ハミン ヒップホップ",
+     "ハミン 準備運動"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin move the desk to make dance space",
+    "summary": "Hamin reveals that Yejun once skipped warming up because “hip-hop doesn’t stretch,” then couldn’t move the next day",
     "keywords": [
-     "move the desk",
-     "dance space"
+     "hip-hop",
+     "warm-up"
     ],
     "queries": [
-     "Yejun move the desk dance space",
-     "Yejun move the desk"
+     "Hamin hip-hop",
+     "Hamin warm-up"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟搬開桌子騰出跳舞空間",
+    "summary": "河玟爆料藝俊說「嘻哈不用暖身」就直接跳舞，結果隔天身體動不了",
     "keywords": [
-     "搬開桌子",
-     "跳舞空間"
+     "嘻哈",
+     "暖身"
     ],
     "queries": [
-     "藝俊 搬開桌子 跳舞空間",
-     "藝俊 搬開桌子"
+     "河玟 嘻哈",
+     "河玟 暖身"
+    ]
+   }
+  },
+  {
+   "start": 1188,
+   "ko": "화면을 돌려 책상을 치우는 동안 하민이 예준에게 안 보일 때 빨리 스트레칭하라고 한다",
+   "ja": {
+    "summary": "画面を切り替えて机を片付ける間に、ハミンがイェジュンに見えないうちに早くストレッチしてと言う",
+    "keywords": [
+     "ストレッチ",
+     "机"
+    ],
+    "queries": [
+     "ハミン ストレッチ",
+     "ハミン 机"
+    ]
+   },
+   "en": {
+    "summary": "While the camera is turned to clear the desk, Hamin tells Yejun to stretch quickly before anyone sees",
+    "keywords": [
+     "stretching",
+     "desk"
+    ],
+    "queries": [
+     "Hamin stretching",
+     "Hamin desk"
+    ]
+   },
+   "tw": {
+    "summary": "轉鏡頭收桌子時，河玟叫藝俊趁觀眾看不到趕快拉筋",
+    "keywords": [
+     "拉筋",
+     "桌子"
+    ],
+    "queries": [
+     "河玟 拉筋",
+     "河玟 桌子"
     ]
    }
   },
@@ -741,6 +883,43 @@
    }
   },
   {
+   "start": 1839,
+   "ko": "음악에 맞춰 골반 춤을 추던 예준이 멈추지 못하자 하민이 멈추는 방법을 안 알려 줬다고 사과한다",
+   "ja": {
+    "summary": "腰の振付が止まらなくなったイェジュンに、ハミンが止め方を教えていなかったと謝る",
+    "keywords": [
+     "ANTIFRAGILE",
+     "止め方"
+    ],
+    "queries": [
+     "イェジュン ANTIFRAGILE",
+     "イェジュン 止め方"
+    ]
+   },
+   "en": {
+    "summary": "Yejun can’t stop the hip move, and Hamin apologizes for never teaching him how to stop",
+    "keywords": [
+     "ANTIFRAGILE",
+     "can’t stop"
+    ],
+    "queries": [
+     "Yejun ANTIFRAGILE",
+     "Yejun can’t stop"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊扭胯停不下來，河玟道歉說忘了教怎麼停",
+    "keywords": [
+     "ANTIFRAGILE",
+     "停不下來"
+    ],
+    "queries": [
+     "藝俊 ANTIFRAGILE",
+     "藝俊 停不下來"
+    ]
+   }
+  },
+  {
    "start": 1891,
    "ko": "하민이 예준이 예상보다 너무 빨리 배웠다고 한다",
    "ja": {
@@ -774,6 +953,43 @@
     "queries": [
      "河玟 記舞步 預期快",
      "河玟 記舞步"
+    ]
+   }
+  },
+  {
+   "start": 1944,
+   "ko": "음악만 나오면 저절로 움직이는 자기 엉덩이를 두고 예준이 엉덩이에 자아가 있다고 한다",
+   "ja": {
+    "summary": "音楽が鳴ると勝手に動くお尻について、イェジュンが「お尻に自我がある」と言う",
+    "keywords": [
+     "お尻",
+     "自我"
+    ],
+    "queries": [
+     "イェジュン お尻",
+     "イェジュン 自我"
+    ]
+   },
+   "en": {
+    "summary": "Yejun’s hips move on their own whenever the music plays, so he says his butt has a mind of its own",
+    "keywords": [
+     "hips",
+     "mind of its own"
+    ],
+    "queries": [
+     "Yejun hips",
+     "Yejun mind of its own"
+    ]
+   },
+   "tw": {
+    "summary": "音樂一響屁股就自己動，藝俊說屁股有自我意識",
+    "keywords": [
+     "屁股",
+     "自我意識"
+    ],
+    "queries": [
+     "藝俊 屁股",
+     "藝俊 自我意識"
     ]
    }
   },
@@ -1180,39 +1396,38 @@
   },
   {
    "start": 3211,
-   "ko": "예준과 하민이 게임이 갑자기 내려온 줄 알고 시작 전부터 놀란다",
+   "ko": "직원이 내려오는 걸 윌리엄 대표님인 줄 알고 예준과 하민이 공포 게임을 시작하기도 전에 깜짝 놀란다",
    "ja": {
-    "summary": "イェジュンとハミン、ゲーム画面が急に下がったと思い開始前から驚く",
+    "summary": "降りてきたスタッフをウィリアム代表と勘違いし、イェジュンとハミンがホラーゲームを始める前からびっくりする",
     "keywords": [
-     "ゲーム画面",
-     "開始前から驚く"
+     "代表",
+     "勘違い"
     ],
     "queries": [
-     "イェジュン ゲーム画面 開始前から驚く",
-     "イェジュン ゲーム画面"
+     "イェジュン 代表",
+     "イェジュン 勘違い"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin get a pre-game scare thinking the game window suddenly dropped",
+    "summary": "Yejun and Hamin mistake a staff member coming downstairs for CEO William and get a scare before the horror game even starts",
     "keywords": [
-     "pre-game scare",
-     "game window",
-     "Heart rate"
+     "CEO",
+     "mix-up"
     ],
     "queries": [
-     "Yejun pre-game scare game window",
-     "Yejun pre-game scare"
+     "Yejun CEO",
+     "Yejun mix-up"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟以為遊戲視窗突然掉下來，還沒開始就嚇到",
+    "summary": "工作人員下樓被誤認成William代表，藝俊和河玟在恐怖遊戲開始前就先嚇一跳",
     "keywords": [
-     "遊戲視窗",
-     "還沒開始就嚇到"
+     "代表",
+     "誤會"
     ],
     "queries": [
-     "藝俊 遊戲視窗 還沒開始就嚇到",
-     "藝俊 遊戲視窗"
+     "藝俊 代表",
+     "藝俊 誤會"
     ]
    }
   },
@@ -1368,6 +1583,43 @@
    }
   },
   {
+   "start": 3714,
+   "ko": "프란체스카에서 이미 본 장면인데도 예준이 또 비명을 지르고 자기는 왜 이렇게 쫄보냐고 한다",
+   "ja": {
+    "summary": "『フランチェスカ』で一度見た場面なのにイェジュンがまた悲鳴を上げ、なんでこんなにビビリなんだと言う",
+    "keywords": [
+     "ホラーゲーム",
+     "ビビリ"
+    ],
+    "queries": [
+     "イェジュン ホラーゲーム",
+     "イェジュン ビビリ"
+    ]
+   },
+   "en": {
+    "summary": "Yejun screams at a Francesca scene he’s already seen and asks why he’s such a scaredy-cat",
+    "keywords": [
+     "horror game",
+     "scaredy-cat"
+    ],
+    "queries": [
+     "Yejun horror game",
+     "Yejun scaredy-cat"
+    ]
+   },
+   "tw": {
+    "summary": "《Francesca》裡明明看過的畫面，藝俊還是尖叫，問自己怎麼這麼膽小",
+    "keywords": [
+     "恐怖遊戲",
+     "膽小鬼"
+    ],
+    "queries": [
+     "藝俊 恐怖遊戲",
+     "藝俊 膽小鬼"
+    ]
+   }
+  },
+  {
    "start": 3862,
    "ko": "예준과 하민이 사진 안에 단서가 있을까 싶어 가족을 하나씩 눌러 본다",
    "ja": {
@@ -1443,77 +1695,75 @@
   },
   {
    "start": 4159,
-   "ko": "예준과 하민이 심장 박동수가 사라져서 죽을 것 같다고 농담한다",
+   "ko": "심박수 표시가 사라지자 하민이 심장 박동이 없어져서 죽을 것 같다고 농담한다",
    "ja": {
-    "summary": "イェジュンとハミン、心拍表示が消えて死にそうと冗談",
+    "summary": "心拍数の表示が消えると、ハミンが心臓の鼓動がなくなって死にそうだと冗談を言う",
     "keywords": [
-     "心拍表示",
-     "死にそう"
+     "心拍数",
+     "ホラーゲーム"
     ],
     "queries": [
-     "イェジュン 心拍表示 死にそう",
-     "イェジュン 心拍表示"
+     "ハミン 心拍数",
+     "ハミン ホラーゲーム"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin quip they’re dying when the pulse reading vanishes",
+    "summary": "When his heart rate display vanishes, Hamin jokes that he’s dying because his heartbeat is gone",
     "keywords": [
-     "dying",
-     "pulse reading",
-     "Heart rate"
+     "heart rate",
+     "horror game"
     ],
     "queries": [
-     "Yejun dying pulse reading",
-     "Yejun dying"
+     "Hamin heart rate",
+     "Hamin horror game"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟笑說心跳數字消失，快沒命了",
+    "summary": "心跳顯示消失後，河玟開玩笑說自己沒心跳快死了",
     "keywords": [
-     "心跳數字",
-     "沒命了"
+     "心跳",
+     "恐怖遊戲"
     ],
     "queries": [
-     "藝俊 心跳數字 沒命了",
-     "藝俊 心跳數字 恐怖遊戲"
+     "河玟 心跳",
+     "河玟 恐怖遊戲"
     ]
    }
   },
   {
    "start": 4312,
-   "ko": "예준과 하민이 무서운 상황에서 심박계에 65가 뜬다고 한다",
+   "ko": "하민은 심박수가 65라며 여유로운데 예준은 벌써 토하고 싶다고 한다",
    "ja": {
-    "summary": "イェジュンとハミン、怖いのに心拍計は65と報告",
+    "summary": "ハミンは心拍数65と余裕なのに、イェジュンはもう吐きそうだと言う",
     "keywords": [
-     "心拍計",
-     "65"
+     "心拍数",
+     "ホラーゲーム"
     ],
     "queries": [
-     "イェジュン 心拍計 65",
-     "イェジュン 心拍計"
+     "ハミン 心拍数",
+     "ハミン ホラーゲーム"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin get 65 on the heart monitor despite the scare",
+    "summary": "Hamin is cruising at a heart rate of 65 while Yejun already feels like throwing up",
     "keywords": [
-     "65",
-     "heart monitor",
-     "Heart rate"
+     "heart rate",
+     "horror game"
     ],
     "queries": [
-     "Yejun 65 heart monitor",
-     "Yejun 65"
+     "Hamin heart rate",
+     "Hamin horror game"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟明明很怕，心跳計卻顯示65",
+    "summary": "河玟心跳才65很從容，藝俊卻已經想吐了",
     "keywords": [
-     "心跳計",
-     "65"
+     "心跳",
+     "恐怖遊戲"
     ],
     "queries": [
-     "藝俊 心跳計 65",
-     "藝俊 心跳計 恐怖遊戲"
+     "河玟 心跳",
+     "河玟 恐怖遊戲"
     ]
    }
   },
@@ -1558,38 +1808,38 @@
   },
   {
    "start": 4646,
-   "ko": "예준과 하민이 둘이 경쟁할 게임을 찾다가 진실 혹은 거짓을 제안한다",
+   "ko": "예준이 이 게임보다 TV 프로그램 서프라이즈가 더 무섭다고 하자 하민이 그거 다큐 아니냐고 한다",
    "ja": {
-    "summary": "イェジュンとハミン、対戦ゲームに真実か嘘かを提案",
+    "summary": "イェジュンがこのゲームよりテレビ番組『サプライズ』の方が怖いと言うと、ハミンがあれはドキュメンタリーではと聞く",
     "keywords": [
-     "対戦ゲーム",
-     "真実か嘘か"
+     "サプライズ",
+     "ドキュメンタリー"
     ],
     "queries": [
-     "イェジュン 対戦ゲーム 真実か嘘か",
-     "イェジュン 対戦ゲーム"
+     "イェジュン サプライズ",
+     "イェジュン ドキュメンタリー"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin suggest Truth or Lie for a head-to-head game",
+    "summary": "Yejun says the TV show Surprise is scarier than this game, and Hamin asks if that isn’t a documentary",
     "keywords": [
-     "Truth or Lie",
-     "head-to-head game"
+     "Surprise",
+     "documentary"
     ],
     "queries": [
-     "Yejun Truth or Lie head-to-head game",
-     "Yejun Truth or Lie"
+     "Yejun Surprise",
+     "Yejun documentary"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟提議用真心話或謊言來雙人對決",
+    "summary": "藝俊說電視節目《Surprise》比這遊戲還恐怖，河玟問那不是紀錄片嗎",
     "keywords": [
-     "真心話或謊言",
-     "雙人對決"
+     "Surprise",
+     "紀錄片"
     ],
     "queries": [
-     "藝俊 真心話或謊言 雙人對決",
-     "藝俊 真心話或謊言"
+     "藝俊 Surprise",
+     "藝俊 紀錄片"
     ]
    }
   },
@@ -1670,121 +1920,112 @@
   },
   {
    "start": 5087,
-   "ko": "예준과 하민이 초대할 친구가 없다고 하며 스토리 모드를 찾는다",
+   "ko": "예준과 하민이 슈퍼 버니맨에서 초대할 친구가 없다며 둘이 할 모드를 찾아 헤맨다",
    "ja": {
-    "summary": "イェジュンとハミン、招待する友達がいないとストーリーモードを探す",
+    "summary": "イェジュンとハミンが『Super Bunny Man』で招待する友達がいないと言いながら、2人用モードを探す",
     "keywords": [
-     "招待する友達",
-     "ストーリーモード",
-     "協力プレイ"
+     "Super Bunny Man",
+     "友達招待"
     ],
     "queries": [
-     "イェジュン 招待する友達 ストーリーモード",
-     "イェジュン 招待する友達 協力プレイ"
+     "イェジュン Super Bunny Man",
+     "イェジュン 友達招待"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin look for story mode with no friends to invite",
+    "summary": "In Super Bunny Man, Yejun and Hamin say they have no friends to invite and hunt for a two-player mode",
     "keywords": [
-     "story mode",
-     "no friends to invite",
-     "Co-op game"
+     "Super Bunny Man",
+     "inviting friends"
     ],
     "queries": [
-     "Yejun story mode no friends to invite",
-     "Yejun story mode Co-op game"
+     "Yejun Super Bunny Man",
+     "Yejun inviting friends"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟說沒朋友可邀，改找故事模式",
+    "summary": "藝俊和河玟玩《Super Bunny Man》，說沒朋友可邀請，到處找雙人模式",
     "keywords": [
-     "沒朋友可邀",
-     "故事模式",
-     "合作遊戲"
+     "Super Bunny Man",
+     "邀請朋友"
     ],
     "queries": [
-     "藝俊 沒朋友可邀 故事模式",
-     "藝俊 沒朋友可邀 合作遊戲"
+     "藝俊 Super Bunny Man",
+     "藝俊 邀請朋友"
     ]
    }
   },
   {
    "start": 5224,
-   "ko": "예준과 하민이 점프할 때 다리를 펴야 한다고 서로 알려 준다",
+   "ko": "슈퍼 버니맨을 하며 예준과 하민이 토끼는 점프할 때 다리를 펴야 한다고 서로 알려 준다",
    "ja": {
-    "summary": "イェジュンとハミン、ジャンプの時は脚を伸ばすと教え合う",
+    "summary": "『Super Bunny Man』でイェジュンとハミンが、ウサギはジャンプの時に足を伸ばすんだと教え合う",
     "keywords": [
-     "ジャンプ",
-     "脚を伸ばす",
-     "協力プレイ"
+     "Super Bunny Man",
+     "ウサギ"
     ],
     "queries": [
-     "イェジュン ジャンプ 脚を伸ばす",
-     "イェジュン ジャンプ 協力プレイ"
+     "イェジュン Super Bunny Man",
+     "イェジュン ウサギ"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin remind each other to straighten legs when jumping",
+    "summary": "Playing Super Bunny Man, Yejun and Hamin coach each other to straighten the bunny’s legs when jumping",
     "keywords": [
-     "straighten legs",
-     "jumping",
-     "Co-op game"
+     "Super Bunny Man",
+     "bunny"
     ],
     "queries": [
-     "Yejun straighten legs jumping",
-     "Yejun straighten legs Co-op game"
+     "Yejun Super Bunny Man",
+     "Yejun bunny"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟互相提醒跳躍時要伸直雙腿",
+    "summary": "玩《Super Bunny Man》時，藝俊和河玟互相提醒兔子跳的時候要伸直腿",
     "keywords": [
-     "跳躍",
-     "伸直雙腿",
-     "合作遊戲"
+     "Super Bunny Man",
+     "兔子"
     ],
     "queries": [
-     "藝俊 跳躍 伸直雙腿",
-     "藝俊 跳躍 合作遊戲"
+     "藝俊 Super Bunny Man",
+     "藝俊 兔子"
     ]
    }
   },
   {
    "start": 5489,
-   "ko": "예준과 하민이 당근을 두고 온 걸 깨닫고 누가 먼저 잡을지 정한다",
+   "ko": "슈퍼 버니맨에서 당근을 두고 온 걸 깨달은 예준과 하민이 서로 당근은 자기 거라며 우왕좌왕한다",
    "ja": {
-    "summary": "イェジュンとハミン、ニンジンを忘れ誰が先につかむか決める",
+    "summary": "『Super Bunny Man』でニンジンを置いてきたと気づいたイェジュンとハミンが、ニンジンは自分のだと言ってあたふたする",
     "keywords": [
-     "ニンジン",
-     "先につかむ",
-     "協力プレイ"
+     "Super Bunny Man",
+     "ニンジン"
     ],
     "queries": [
-     "イェジュン ニンジン 先につかむ",
-     "イェジュン ニンジン 協力プレイ"
+     "イェジュン Super Bunny Man",
+     "イェジュン ニンジン"
     ]
    },
    "en": {
-    "summary": "Yejun and Hamin realize they left the carrot and decide who grabs first",
+    "summary": "In Super Bunny Man, Yejun and Hamin realize they left the carrot behind and scramble over whose carrot it is",
     "keywords": [
-     "carrot",
-     "grabs first",
-     "Co-op game"
+     "Super Bunny Man",
+     "carrot"
     ],
     "queries": [
-     "Yejun carrot grabs first",
-     "Yejun carrot Co-op game"
+     "Yejun Super Bunny Man",
+     "Yejun carrot"
     ]
    },
    "tw": {
-    "summary": "藝俊和河玟發現漏了紅蘿蔔，決定誰先抓",
+    "summary": "《Super Bunny Man》裡藝俊和河玟發現忘了帶蘿蔔，手忙腳亂地搶著說蘿蔔是自己的",
     "keywords": [
-     "紅蘿蔔",
-     "先抓",
-     "合作遊戲"
+     "Super Bunny Man",
+     "蘿蔔"
     ],
     "queries": [
-     "藝俊 紅蘿蔔 先抓",
-     "藝俊 紅蘿蔔 合作遊戲"
+     "藝俊 Super Bunny Man",
+     "藝俊 蘿蔔"
     ]
    }
   },
@@ -1825,6 +2066,43 @@
     "queries": [
      "河玟 回看 歌曲禮物",
      "河玟 舞蹈回看 歌曲禮物"
+    ]
+   }
+  },
+  {
+   "start": 5813,
+   "ko": "음악중심에서 유독 엉덩이가 돋보였다는 예준의 말에 하민이 다음 안무에 엉덩이 포인트를 넣겠다고 한다",
+   "ja": {
+    "summary": "「ショー！K-POPの中心」で特にお尻が目立ったと言うイェジュンに、ハミンが次の振付にお尻のポイントを入れると言う",
+    "keywords": [
+     "音楽番組",
+     "お尻"
+    ],
+    "queries": [
+     "イェジュン 音楽番組",
+     "イェジュン お尻"
+    ]
+   },
+   "en": {
+    "summary": "Yejun admits his butt stood out on Music Core, so Hamin promises a butt highlight in the next choreography",
+    "keywords": [
+     "Music Core",
+     "butt"
+    ],
+    "queries": [
+     "Yejun Music Core",
+     "Yejun butt"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說《音樂中心》舞台上屁股特別搶眼，河玟說下支舞要加進屁股亮點",
+    "keywords": [
+     "音樂中心",
+     "屁股"
+    ],
+    "queries": [
+     "藝俊 音樂中心",
+     "藝俊 屁股"
     ]
    }
   },

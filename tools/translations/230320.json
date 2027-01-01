@@ -89,6 +89,43 @@
    }
   },
   {
+   "start": 482,
+   "ko": "노아가 굴뚝 아저씨라고 부르기 귀찮아 줄이다 보니 굴뚝스가 됐다며 별명의 유래를 설명한다",
+   "ja": {
+    "summary": "ノアが、「煙突おじさん」と呼ぶのが面倒で縮めたら「クルトゥクス」になったと、あだ名の由来を説明する",
+    "keywords": [
+     "煙突おじさん",
+     "あだ名"
+    ],
+    "queries": [
+     "ノア 煙突おじさん",
+     "ノア あだ名"
+    ]
+   },
+   "en": {
+    "summary": "Noah explains that “Gulttuks” came about because saying “chimney man” in full was too much trouble",
+    "keywords": [
+     "chimney man",
+     "nickname"
+    ],
+    "queries": [
+     "Noah chimney man",
+     "Noah nickname"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說明綽號由來：嫌叫「煙囪大叔」太麻煩，縮短後就變成「Gulttuks」",
+    "keywords": [
+     "煙囪大叔",
+     "綽號"
+    ],
+    "queries": [
+     "諾亞 煙囪大叔",
+     "諾亞 綽號"
+    ]
+   }
+  },
+  {
    "start": 527,
    "ko": "노아·밤비·하민이 음악중심 입덕 기념일에 맞춰 23만 318원을 보내고 싶었다는 글을 읽는다",
    "ja": {
@@ -296,41 +333,38 @@
   },
   {
    "start": 1012,
-   "ko": "노아·밤비·하민이 비키니 포즈로 답변하겠다고 한다",
+   "ko": "노아가 비키니 포즈로 걸어 나오는 걸 보여 주자 하민이 화장실에서 손 씻고 나올 때랑 똑같다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、ビキニのポージングで答えると宣言",
+    "summary": "ノアがビキニ競技のポーズで歩いてみせると、ハミンがトイレで手を洗って出てくる時とそっくりだと言う",
     "keywords": [
-     "ビキニ",
-     "ポージング",
-     "フィジーク"
+     "ビキニポーズ",
+     "トイレ"
     ],
     "queries": [
-     "ノア ビキニ ポージング",
-     "ノア ビキニ フィジーク"
+     "ノア ビキニポーズ",
+     "ノア トイレ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin promise to answer in a bikini competition pose",
+    "summary": "Noah struts out in a bikini-competition pose, and Hamin says it’s exactly how he leaves the restroom after washing his hands",
     "keywords": [
-     "bikini",
-     "pose",
-     "Physique posing"
+     "bikini pose",
+     "restroom"
     ],
     "queries": [
      "Noah bikini pose",
-     "Noah bikini Physique posing"
+     "Noah restroom"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟要用比基尼健美定點姿勢回答",
+    "summary": "諾亞示範比基尼健美姿勢走路，河玟說跟他上完廁所洗手出來時一模一樣",
     "keywords": [
-     "比基尼",
-     "定點姿勢",
-     "健體"
+     "比基尼姿勢",
+     "廁所"
     ],
     "queries": [
-     "諾亞 比基尼 定點姿勢",
-     "諾亞 比基尼 健體"
+     "諾亞 比基尼姿勢",
+     "諾亞 廁所"
     ]
    }
   },
@@ -456,6 +490,43 @@
    }
   },
   {
+   "start": 1390,
+   "ko": "하민의 사이버 고글을 본 노아가 사이버거 같다고 하자 하민이 그건 맘스터치 메뉴 아니냐고 한다",
+   "ja": {
+    "summary": "ハミンのサイバーゴーグルを見たノアが「サイボーグ」のつもりで「サイバーガー」と言い、ハミンがそれはハンバーガーではとつっこむ",
+    "keywords": [
+     "ゴーグル",
+     "ハンバーガー"
+    ],
+    "queries": [
+     "ハミン ゴーグル",
+     "ハミン ハンバーガー"
+    ]
+   },
+   "en": {
+    "summary": "Noah means to call Hamin’s goggles “cyborg” but says “Thigh Burger,” and Hamin points out that’s a Mom’s Touch menu item",
+    "keywords": [
+     "goggles",
+     "burger"
+    ],
+    "queries": [
+     "Hamin goggles",
+     "Hamin burger"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞看到河玟的賽博護目鏡想說「賽博格」，卻講成「雞腿堡」，河玟吐槽那是漢堡店的餐點",
+    "keywords": [
+     "護目鏡",
+     "漢堡"
+    ],
+    "queries": [
+     "河玟 護目鏡",
+     "河玟 漢堡"
+    ]
+   }
+  },
+  {
    "start": 1471,
    "ko": "노아·밤비·하민이 코와 혀까지 뚫자는 농담을 한다",
    "ja": {
@@ -575,6 +646,43 @@
     "queries": [
      "諾亞 華麗舞步 圈粉",
      "諾亞 華麗舞步 音樂節目"
+    ]
+   }
+  },
+  {
+   "start": 1695,
+   "ko": "하민이 음악중심 윙크는 눈에 뭐가 들어가 감긴 거라고 하자 밤비가 한쪽만 정확히 감았다며 노린 거라고 한다",
+   "ja": {
+    "summary": "ハミンが「ショー！K-POPの中心」のウインクは目にゴミが入っただけと言うが、バンビは片目だけ正確に閉じたと疑う",
+    "keywords": [
+     "ウインク",
+     "言い訳"
+    ],
+    "queries": [
+     "ハミン ウインク",
+     "ハミン 言い訳"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says his Music Core wink was just something in his eye, but Bamby insists closing exactly one eye was planned",
+    "keywords": [
+     "wink",
+     "excuse"
+    ],
+    "queries": [
+     "Hamin wink",
+     "Hamin excuse"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說《音樂中心》的眨眼是眼睛進東西，斑比卻說只閉一隻眼根本是故意的",
+    "keywords": [
+     "眨眼",
+     "辯解"
+    ],
+    "queries": [
+     "河玟 眨眼",
+     "河玟 辯解"
     ]
    }
   },
@@ -837,41 +945,38 @@
   },
   {
    "start": 2277,
-   "ko": "노아·밤비·하민이 수봉이 바지를 가리키는 말인지 묻는다",
+   "ko": "노아가 할머니가 쓰던 쓰봉과 쓰메끼리, 요지라는 말을 줄줄이 꺼내자 멤버들이 노르신이라고 놀린다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、スボンはズボンのことか質問",
+    "summary": "ノアがおばあちゃんの使っていた「ズボン」「爪切り」「ようじ」という言葉を次々出し、ノルシンとからかわれる",
     "keywords": [
-     "スボン",
-     "ズボン",
-     "肌着"
+     "爪切り",
+     "ノルシン"
     ],
     "queries": [
-     "ノア スボン ズボン",
-     "ノア スボン 肌着"
+     "ノア 爪切り",
+     "ノア ノルシン"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin ask if subong means pants",
+    "summary": "Noah rattles off his grandma’s old loanwords for pants, nail clippers and toothpicks, and gets teased as “Noreushin”",
     "keywords": [
-     "subong",
-     "pants",
-     "Undershirt"
+     "nail clippers",
+     "Noreushin"
     ],
     "queries": [
-     "Noah subong pants",
-     "Noah subong Undershirt"
+     "Noah nail clippers",
+     "Noah Noreushin"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟問Subong是不是指褲子",
+    "summary": "諾亞接連說出奶奶常用的日式外來語，像褲子、指甲刀、牙籤，被笑是「Noreushin」",
     "keywords": [
-     "Subong",
-     "褲子",
-     "汗衫"
+     "指甲刀",
+     "Noreushin"
     ],
     "queries": [
-     "諾亞 Subong 褲子",
-     "諾亞 Subong 汗衫"
+     "諾亞 指甲刀",
+     "諾亞 Noreushin"
     ]
    }
   },
@@ -1494,6 +1599,43 @@
    }
   },
   {
+   "start": 3425,
+   "ko": "하민이 서브웨이를 잘 안 먹는다고 하자 노아가 티머니를 들고 서브웨이에 가는 거냐며 지하철로 농담한다",
+   "ja": {
+    "summary": "ハミンがサブウェイはあまり食べないと言うと、ノアが交通カードを持ってサブウェイに行くのかと地下鉄にかけて冗談を言う",
+    "keywords": [
+     "サブウェイ",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ノア サブウェイ",
+     "ノア ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Hamin rarely eats Subway, so Noah jokes he must just take his T-money card there, as in the train",
+    "keywords": [
+     "Subway",
+     "pun"
+    ],
+    "queries": [
+     "Noah Subway",
+     "Noah pun"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說不太吃Subway，諾亞拿地鐵開玩笑，問他是不是帶交通卡去Subway",
+    "keywords": [
+     "Subway",
+     "諧音"
+    ],
+    "queries": [
+     "諾亞 Subway",
+     "諾亞 諧音"
+    ]
+   }
+  },
+  {
    "start": 3451,
    "ko": "하민이 서브웨이 대신 맥도날드 메뉴로 슈비버거를 추천한다",
    "ja": {
@@ -1620,41 +1762,38 @@
   },
   {
    "start": 3660,
-   "ko": "멤버들이 밤비에게 봉르신이라는 별명을 붙인다",
+   "ko": "휴대폰은 안 쓴다며 삐삐를 치라고 하는 밤비에게 멤버들이 봉르신이라는 별명을 붙인다",
    "ja": {
-    "summary": "ノア・バンビ・ハミン、バンビにボンルシンという長老風のあだ名をつける",
+    "summary": "スマホは使わないからポケベルを鳴らしてと言うバンビに、「ボンルシン（ボング＋お年寄り）」というあだ名がつく",
     "keywords": [
      "ボンルシン",
-     "長老",
-     "長老あだ名"
+     "ポケベル"
     ],
     "queries": [
-     "ノア ボンルシン 長老",
-     "ノア ボンルシン 長老あだ名"
+     "バンビ ボンルシン",
+     "バンビ ポケベル"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Hamin nickname Bamby Bongreushin, or Elder Bong",
+    "summary": "Bamby claims he has no phone and to just page him, earning the nickname “Bongreushin” (Bonggu + elder)",
     "keywords": [
      "Bongreushin",
-     "Elder Bong",
-     "Elder nickname"
+     "pager"
     ],
     "queries": [
-     "Noah Bongreushin Elder Bong",
-     "Noah Bongreushin Elder nickname"
+     "Bamby Bongreushin",
+     "Bamby pager"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、河玟替斑比取綽號Bongreushin，叫他奉長老",
+    "summary": "斑比說自己不用手機，要找他就打呼叫器，因此得到「Bongreushin」（Bonggu+長輩）的綽號",
     "keywords": [
      "Bongreushin",
-     "奉長老",
-     "長老綽號"
+     "呼叫器"
     ],
     "queries": [
-     "諾亞 Bongreushin 奉長老",
-     "諾亞 Bongreushin 長老綽號"
+     "斑比 Bongreushin",
+     "斑比 呼叫器"
     ]
    }
   },
@@ -1996,6 +2135,43 @@
    }
   },
   {
+   "start": 4839,
+   "ko": "노아가 하민에게 배우던 로버 안무가 강남스타일 말춤 같다며 오빤 강남스타일을 외친다",
+   "ja": {
+    "summary": "ノアが、ハミンに習っていた「Rover」の振付が江南スタイルみたいだと言い、「オッパン江南スタイル」と歌い出す",
+    "keywords": [
+     "Rover",
+     "江南スタイル"
+    ],
+    "queries": [
+     "ノア Rover",
+     "ノア 江南スタイル"
+    ]
+   },
+   "en": {
+    "summary": "Learning “Rover” from Hamin, Noah says it’s basically “Gangnam Style” and breaks into the chorus",
+    "keywords": [
+     "Rover",
+     "Gangnam Style"
+    ],
+    "queries": [
+     "Noah Rover",
+     "Noah Gangnam Style"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞跟河玟學〈Rover〉時說根本是〈江南Style〉，還直接唱起來",
+    "keywords": [
+     "Rover",
+     "江南Style"
+    ],
+    "queries": [
+     "諾亞 Rover",
+     "諾亞 江南Style"
+    ]
+   }
+  },
+  {
    "start": 5016,
    "ko": "노아·밤비·하민이 커버 영상 조회수 목표를 놓고 서로 응원한다",
    "ja": {
@@ -2198,6 +2374,43 @@
    }
   },
   {
+   "start": 5597,
+   "ko": "3초만 사귀자는 댓글에 바로 3초 시작을 외치고 자기야 밥 먹었어라고 하더니 3초 지났다며 끝낸다",
+   "ja": {
+    "summary": "「3秒だけ付き合って」というコメントに「3秒スタート」と応じ、「ダーリン、ごはん食べた？」と言って3秒で終了する",
+    "keywords": [
+     "3秒",
+     "恋人ごっこ"
+    ],
+    "queries": [
+     "ノア 3秒",
+     "ノア 恋人ごっこ"
+    ]
+   },
+   "en": {
+    "summary": "A comment asks to date for three seconds, so they start the clock, say “Honey, did you eat?” and call time",
+    "keywords": [
+     "three seconds",
+     "dating bit"
+    ],
+    "queries": [
+     "Noah three seconds",
+     "Noah dating bit"
+    ]
+   },
+   "tw": {
+    "summary": "留言說「交往3秒就好」，他們立刻開始計時，說完「寶貝吃飯了嗎」就宣布3秒結束",
+    "keywords": [
+     "3秒",
+     "情侶情境"
+    ],
+    "queries": [
+     "諾亞 3秒",
+     "諾亞 情侶情境"
+    ]
+   }
+  },
+  {
    "start": 5635,
    "ko": "노아·밤비·하민이 세 사람이 사진 찍을 준비를 한다",
    "ja": {
@@ -2274,6 +2487,43 @@
     "queries": [
      "諾亞 最後單元 回顧直播",
      "諾亞 最後單元 三人合作"
+    ]
+   }
+  },
+  {
+   "start": 5954,
+   "ko": "하민이 그냥 포즈를 잡았는데 예준이 손을 붙여 하트가 된 사진이라며 오타쿠 하트가 뭔지 묻는다",
+   "ja": {
+    "summary": "ハミンが、自分は普通にポーズしただけで、イェジュンが手を合わせてハートになった写真だと説明し、オタクハートって何と聞く",
+    "keywords": [
+     "オタクハート",
+     "写真"
+    ],
+    "queries": [
+     "ハミン オタクハート",
+     "ハミン 写真"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says he was just posing and Yejun added his hand to make it a heart, then asks what an “otaku heart” is",
+    "keywords": [
+     "otaku heart",
+     "photo"
+    ],
+    "queries": [
+     "Hamin otaku heart",
+     "Hamin photo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說自己只是普通擺姿勢，是藝俊把手靠上來才變成愛心，還問「御宅族愛心」是什麼",
+    "keywords": [
+     "御宅族愛心",
+     "照片"
+    ],
+    "queries": [
+     "河玟 御宅族愛心",
+     "河玟 照片"
     ]
    }
   },

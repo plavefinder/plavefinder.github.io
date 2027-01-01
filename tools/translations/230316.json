@@ -40,39 +40,39 @@
    }
   },
   {
-   "start": 518,
-   "ko": "노아와 은호가 천장이 있는지 서로 묻는다",
+   "start": 506,
+   "ko": "노아가 은호에게 아직도 같은 옷이냐며 그 옷을 천 장이나 갖고 있냐고 놀린다",
    "ja": {
-    "summary": "ノアとウノ、天井があるのか互いに質問",
+    "summary": "ノアがウノにまだ同じ服なのと言い、その服を千枚も持っているのかとからかう",
     "keywords": [
-     "天井",
-     "あるのか"
+     "同じ服",
+     "一張羅"
     ],
     "queries": [
-     "ノア 天井 あるのか",
-     "ノア 天井"
+     "ノア 同じ服",
+     "ノア 一張羅"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho ask each other about the ceiling overhead",
+    "summary": "Noah teases Eunho for still wearing the same outfit, asking if he owns a thousand of them",
     "keywords": [
-     "ceiling",
-     "overhead"
+     "same outfit",
+     "a thousand"
     ],
     "queries": [
-     "Noah ceiling overhead",
-     "Noah ceiling"
+     "Noah same outfit",
+     "Noah a thousand"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎互問頭頂有沒有天花板",
+    "summary": "諾亞笑銀虎怎麼還穿同一套，問他是不是有一千件一樣的衣服",
     "keywords": [
-     "頭頂",
-     "天花板"
+     "同一套衣服",
+     "一千件"
     ],
     "queries": [
-     "諾亞 頭頂 天花板",
-     "諾亞 頭頂"
+     "諾亞 同一套衣服",
+     "諾亞 一千件"
     ]
    }
   },
@@ -266,10 +266,47 @@
    }
   },
   {
-   "start": 1340,
-   "ko": "노아가 은호의 하얀 팔뚝을 맥스봉에 비유한다",
+   "start": 1228,
+   "ko": "노아가 기다릴게의 운전하는 안무는 옆자리 사람과 눈을 맞추듯 해야 한다며 은호를 가르친다",
    "ja": {
-    "summary": "ノア、ウノの白い腕をマックスボンに例える",
+    "summary": "ノアが「Wait for you」の運転する振付は、助手席の人と目を合わせるようにやるのだとウノに教える",
+    "keywords": [
+     "振付",
+     "運転"
+    ],
+    "queries": [
+     "ノア 振付",
+     "ノア 運転"
+    ]
+   },
+   "en": {
+    "summary": "Noah coaches Eunho on the driving move in “Wait for You,” telling him to make eye contact with the passenger seat",
+    "keywords": [
+     "choreography",
+     "driving"
+    ],
+    "queries": [
+     "Noah choreography",
+     "Noah driving"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞教銀虎〈Wait for you〉的開車舞步，要像和副駕駛座的人對視一樣",
+    "keywords": [
+     "編舞",
+     "開車"
+    ],
+    "queries": [
+     "諾亞 編舞",
+     "諾亞 開車"
+    ]
+   }
+  },
+  {
+   "start": 1340,
+   "ko": "은호의 팔뚝이 맥스봉처럼 뽀얗다는 댓글에 노아가 어깨도 펌핑이 잘됐다고 칭찬한다",
+   "ja": {
+    "summary": "ウノの腕がマックスボン（ソーセージ）みたいに白いというコメントに、ノアが肩もよくパンプアップしていると褒める",
     "keywords": [
      "白い腕",
      "マックスボン"
@@ -280,7 +317,7 @@
     ]
    },
    "en": {
-    "summary": "Noah compares Eunho’s pale arms to Maxbon sausage",
+    "summary": "A comment says Eunho’s arms are as fair as Maxbong sausages, and Noah adds that his shoulders look pumped too",
     "keywords": [
      "pale arms",
      "Maxbon sausage"
@@ -291,7 +328,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞把銀虎白皙的手臂比作Maxbon香腸",
+    "summary": "留言說銀虎的手臂白得像Maxbong香腸，諾亞稱讚他肩膀也練得很飽滿",
     "keywords": [
      "白皙的手臂",
      "Maxbon 香腸"
@@ -299,6 +336,43 @@
     "queries": [
      "諾亞 白皙的手臂 Maxbon 香腸",
      "諾亞 白皙的手臂"
+    ]
+   }
+  },
+  {
+   "start": 1385,
+   "ko": "노아가 쫄티를 입고 오겠다고 하자 은호가 난닝구냐고 해 머슬핏으로 부르자고 티격태격한다",
+   "ja": {
+    "summary": "ノアがぴったりTシャツで来ると言うとウノがランニングシャツかと聞き、マッスルフィットと呼ぼうと言い合う",
+    "keywords": [
+     "ぴったりTシャツ",
+     "マッスルフィット"
+    ],
+    "queries": [
+     "ノア ぴったりTシャツ",
+     "ノア マッスルフィット"
+    ]
+   },
+   "en": {
+    "summary": "Noah plans to wear a skin-tight tee, Eunho asks if he means an undershirt, and they bicker into calling it “muscle fit”",
+    "keywords": [
+     "tight tee",
+     "muscle fit"
+    ],
+    "queries": [
+     "Noah tight tee",
+     "Noah muscle fit"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說下次要穿緊身衣，銀虎問是汗衫嗎，兩人鬥嘴後決定叫「muscle fit」",
+    "keywords": [
+     "緊身衣",
+     "muscle fit"
+    ],
+    "queries": [
+     "諾亞 緊身衣",
+     "諾亞 muscle fit"
     ]
    }
   },
@@ -341,38 +415,75 @@
   },
   {
    "start": 1566,
-   "ko": "은호가 밤비를 뒤에 태우고 헬멧을 씌우는 장면을 설명한다",
+   "ko": "은호가 뮤비에서 뒤에 태운 밤비에게 헬멧을 씌우는 장면이 햄스터 같아 귀여웠다고 한다",
    "ja": {
-    "summary": "ウノ、バンビを後ろに乗せてヘルメットをかぶせる場面を解説",
+    "summary": "ウノが、MVで後ろに乗せたバンビにヘルメットをかぶせる場面がハムスターみたいでかわいかったと言う",
     "keywords": [
-     "後ろに乗せ",
-     "ヘルメット"
+     "ヘルメット",
+     "ハムスター"
     ],
     "queries": [
-     "ウノ 後ろに乗せ ヘルメット",
-     "ウノ 後ろに乗せ"
+     "ウノ ヘルメット",
+     "ウノ ハムスター"
     ]
    },
    "en": {
-    "summary": "Eunho explains putting a helmet on Bamby as his backseat passenger",
+    "summary": "Eunho says putting the helmet on Bamby in the MV was cute because he looked like a hamster",
     "keywords": [
      "helmet",
-     "backseat passenger"
+     "hamster"
     ],
     "queries": [
-     "Eunho helmet backseat passenger",
-     "Eunho helmet"
+     "Eunho helmet",
+     "Eunho hamster"
     ]
    },
    "tw": {
-    "summary": "銀虎解說讓斑比坐後座並幫他戴安全帽的畫面",
+    "summary": "銀虎說MV裡幫後座的斑比戴安全帽時，他像倉鼠一樣可愛",
     "keywords": [
-     "後座",
-     "安全帽"
+     "安全帽",
+     "倉鼠"
     ],
     "queries": [
-     "銀虎 後座 安全帽",
-     "銀虎 後座"
+     "銀虎 安全帽",
+     "銀虎 倉鼠"
+    ]
+   }
+  },
+  {
+   "start": 1604,
+   "ko": "노아가 은호 오토바이 뒤에 자기가 탔으면 포징하듯 타고 달렸을 거라고 흉내 낸다",
+   "ja": {
+    "summary": "ノアが、ウノのバイクの後ろに自分が乗っていたらポージングしながら走ったはずだとまねする",
+    "keywords": [
+     "バイク",
+     "ポージング"
+    ],
+    "queries": [
+     "ノア バイク",
+     "ノア ポージング"
+    ]
+   },
+   "en": {
+    "summary": "Noah acts out how he’d have ridden on Eunho’s motorcycle, posing the whole way",
+    "keywords": [
+     "motorcycle",
+     "posing"
+    ],
+    "queries": [
+     "Noah motorcycle",
+     "Noah posing"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞模仿如果是他坐銀虎機車後座，一定會一路擺姿勢",
+    "keywords": [
+     "機車",
+     "擺姿勢"
+    ],
+    "queries": [
+     "諾亞 機車",
+     "諾亞 擺姿勢"
     ]
    }
   },
@@ -415,6 +526,43 @@
     "queries": [
      "諾亞 禁止 舞蹈組",
      "諾亞 舞蹈組 擺姿勢"
+    ]
+   }
+  },
+  {
+   "start": 1738,
+   "ko": "은호가 월요일 예준·밤비·하민의 뮤비 리액션이 노잼 조합이었다며 자기가 나갔어야 했다고 한다",
+   "ja": {
+    "summary": "ウノが、月曜のイェジュン・バンビ・ハミンのMVリアクションはつまらない組み合わせで、自分が出るべきだったと言う",
+    "keywords": [
+     "つまらない",
+     "リアクション"
+    ],
+    "queries": [
+     "ウノ つまらない",
+     "ウノ リアクション"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls Monday’s Yejun, Bamby and Hamin MV reaction the “no-fun trio” and says he should’ve been there",
+    "keywords": [
+     "no fun",
+     "reaction"
+    ],
+    "queries": [
+     "Eunho no fun",
+     "Eunho reaction"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說週一藝俊、斑比、河玟的MV reaction是無聊組合，應該由他上場才對",
+    "keywords": [
+     "無聊組合",
+     "reaction"
+    ],
+    "queries": [
+     "銀虎 無聊組合",
+     "銀虎 reaction"
     ]
    }
   },
@@ -615,39 +763,76 @@
    }
   },
   {
-   "start": 2146,
-   "ko": "노아와 은호가 움직이는 모습을 강물을 거슬러 가는 연어에 비유한다",
+   "start": 2085,
+   "ko": "뮤비 속 노아의 집이 아스테룸의 반포자이 같다는 말에 은호가 자기는 원룸에서 월세 내고 산다고 한다",
    "ja": {
-    "summary": "ノアとウノ、動きを川を遡るサケに例える",
+    "summary": "MVのノアの家がアステルムの高級マンションみたいと言われ、ウノは自分はワンルームで家賃を払っていると言う",
     "keywords": [
-     "川を遡る",
-     "サケ"
+     "高級マンション",
+     "ワンルーム"
     ],
     "queries": [
-     "ノア 川を遡る サケ",
-     "ノア 川を遡る"
+     "ノア 高級マンション",
+     "ノア ワンルーム"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho compare the movement to salmon swimming upstream",
+    "summary": "Noah’s MV home gets called the “Banpo Xi of Asterum,” while Eunho says he rents a studio",
     "keywords": [
-     "salmon",
-     "upstream"
+     "luxury apartment",
+     "studio"
     ],
     "queries": [
-     "Noah salmon upstream",
-     "Noah salmon"
+     "Noah luxury apartment",
+     "Noah studio"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎把動作比作逆流而上的鮭魚",
+    "summary": "大家說MV裡諾亞的家像Asterum的盤浦Xi豪宅，銀虎說自己住套房還要付月租",
     "keywords": [
-     "逆流而上",
-     "鮭魚"
+     "豪宅",
+     "套房"
     ],
     "queries": [
-     "諾亞 逆流而上 鮭魚",
-     "諾亞 逆流而上"
+     "諾亞 豪宅",
+     "諾亞 套房"
+    ]
+   }
+  },
+  {
+   "start": 2146,
+   "ko": "노아가 아침마다 집 앞 강에서 수영하는데 갈 때는 연어처럼 거슬러 가고 올 때는 둥둥 떠내려온다고 한다",
+   "ja": {
+    "summary": "ノアが毎朝家の前の川で泳ぎ、行きは鮭のように逆らって、帰りはぷかぷか流されてくると言う",
+    "keywords": [
+     "鮭",
+     "水泳"
+    ],
+    "queries": [
+     "ノア 鮭",
+     "ノア 水泳"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he swims the river by his home every morning, going upstream like a salmon and floating back down",
+    "keywords": [
+     "salmon",
+     "swimming"
+    ],
+    "queries": [
+     "Noah salmon",
+     "Noah swimming"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說每天早上在家門前的河游泳，去程像鮭魚逆流而上，回程就漂回來",
+    "keywords": [
+     "鮭魚",
+     "游泳"
+    ],
+    "queries": [
+     "諾亞 鮭魚",
+     "諾亞 游泳"
     ]
    }
   },
@@ -800,39 +985,76 @@
    }
   },
   {
-   "start": 2746,
-   "ko": "노아와 은호가 문을 열고 밤하늘의 별빛과 달빛을 바라보는 장면을 짚는다",
+   "start": 2637,
+   "ko": "노아를 드는 안무에서 예준이 가볍다고 한 건 은호가 다 들어서라며 은호가 생색낸다",
    "ja": {
-    "summary": "ノアとウノ、扉を開け夜空の星明かりと月明かりを見る場面に注目",
+    "summary": "ノアを持ち上げる振付でイェジュンが軽いと言ったのは自分が全部持ち上げたからだと、ウノが自慢する",
     "keywords": [
-     "星明かり",
-     "月明かり"
+     "リフト",
+     "振付"
     ],
     "queries": [
-     "ノア 星明かり 月明かり",
-     "ノア 星明かり"
+     "ウノ リフト",
+     "ウノ 振付"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho highlight the door opening onto starlight and moonlight",
+    "summary": "Eunho takes credit for lifting Noah, saying Yejun only found him light because Eunho did all the work",
     "keywords": [
-     "starlight",
-     "moonlight"
+     "lift",
+     "choreography"
     ],
     "queries": [
-     "Noah starlight moonlight",
-     "Noah starlight"
+     "Eunho lift",
+     "Eunho choreography"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎指出開門仰望夜空中星光和月光的畫面",
+    "summary": "銀虎邀功說，藝俊覺得托舉諾亞很輕，是因為重量都是他在扛",
     "keywords": [
-     "星光",
-     "月光"
+     "托舉",
+     "編舞"
     ],
     "queries": [
-     "諾亞 星光 月光",
-     "諾亞 星光"
+     "銀虎 托舉",
+     "銀虎 編舞"
+    ]
+   }
+  },
+  {
+   "start": 2746,
+   "ko": "노아와 은호가 기다릴게 가이드가 처음 나온 날 차에서 문을 열고 별빛과 달빛을 보며 들었던 순간을 떠올린다",
+   "ja": {
+    "summary": "ノアとウノが「Wait for you」のガイドが初めてできた日、車の窓を開けて星と月を見ながら聴いた瞬間を思い出す",
+    "keywords": [
+     "Wait for you",
+     "ガイド"
+    ],
+    "queries": [
+     "ノア Wait for you",
+     "ノア ガイド"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Eunho recall the night the “Wait for you” guide was done, listening in the car with the doors open under the stars",
+    "keywords": [
+     "Wait for you",
+     "guide track"
+    ],
+    "queries": [
+     "Noah Wait for you",
+     "Noah guide track"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎回想〈Wait for you〉導唱版完成那天，在車上開著門看星光月光聽歌的瞬間",
+    "keywords": [
+     "Wait for you",
+     "導唱"
+    ],
+    "queries": [
+     "諾亞 Wait for you",
+     "諾亞 導唱"
     ]
    }
   },
@@ -875,40 +1097,38 @@
   },
   {
    "start": 3074,
-   "ko": "노아와 은호가 떠오른 동작을 직접 춰 보겠다고 한다",
+   "ko": "노아가 즉석에서 만든 Pixel world 안무를 추자 약수터 할아버지 같다는 댓글이 달린다",
    "ja": {
-    "summary": "ノアとウノ、思いついた振りを実演すると予告",
+    "summary": "ノアが即興で作ったPixel worldの振付を踊ると、薬水場のおじいさんみたいとコメントが来る",
     "keywords": [
-     "実演",
-     "Pixel World"
+     "Pixel world",
+     "おじいさん"
     ],
     "queries": [
-     "ノア 実演 Pixel World",
-     "ノア 実演"
+     "ノア Pixel world",
+     "ノア おじいさん"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho offer to demonstrate the moves they just imagined",
+    "summary": "Noah makes up Pixel world choreography on the spot, and a comment says he looks like a grandpa exercising in the park",
     "keywords": [
-     "demonstrate",
-     "moves",
-     "Pixel World"
+     "Pixel world",
+     "grandpa"
     ],
     "queries": [
-     "Noah demonstrate moves",
-     "Noah demonstrate"
+     "Noah Pixel world",
+     "Noah grandpa"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎打算示範剛想到的舞步",
+    "summary": "諾亞即興編〈Pixel world〉舞蹈，留言說好像在公園晨運的老爺爺",
     "keywords": [
-     "示範",
-     "舞步",
-     "Pixel World"
+     "Pixel world",
+     "老爺爺"
     ],
     "queries": [
-     "諾亞 示範 舞步",
-     "諾亞 示範"
+     "諾亞 Pixel world",
+     "諾亞 老爺爺"
     ]
    }
   },
@@ -1607,6 +1827,43 @@
    }
   },
   {
+   "start": 5067,
+   "ko": "팬덤명을 고민하던 노아와 은호가 프로틴브가 괜찮다고 했다가 채팅을 읽은 것뿐이라며 발뺌한다",
+   "ja": {
+    "summary": "ファンダム名を考えるノアとウノが「プロテインブ」もいいと言い、コメントを読んだだけだととぼける",
+    "keywords": [
+     "プロテイン",
+     "ファンダム名"
+    ],
+    "queries": [
+     "ノア プロテイン",
+     "ノア ファンダム名"
+    ]
+   },
+   "en": {
+    "summary": "Brainstorming fandom names, Noah and Eunho like “Protein-ve,” then insist they were just reading the chat",
+    "keywords": [
+     "protein",
+     "fandom name"
+    ],
+    "queries": [
+     "Noah protein",
+     "Noah fandom name"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和銀虎想粉絲名時覺得「Protein-ve」不錯，隨後推說只是在唸留言",
+    "keywords": [
+     "蛋白粉",
+     "粉絲名"
+    ],
+    "queries": [
+     "諾亞 蛋白粉",
+     "諾亞 粉絲名"
+    ]
+   }
+  },
+  {
    "start": 5219,
    "ko": "노아가 은호가 조금 안 맞았던 건 감싸기 어렵다고 한다",
    "ja": {
@@ -1849,79 +2106,113 @@
    }
   },
   {
-   "start": 5804,
-   "ko": "노아와 은호가 팬이 제안한 프릴이라는 이름을 읽는다",
+   "start": 5683,
+   "ko": "노아가 은호는 절대음감이라 건반 음을 물어보면 바로 맞힌다며 즉석에서 시험해 본다",
    "ja": {
-    "summary": "ノアとウノ、ファン考案のフリルという名前候補を読む",
+    "summary": "ノアが、ウノは絶対音感で音を聞けばすぐ当てると言い、その場で試す",
     "keywords": [
-     "フリル",
-     "名前候補"
+     "絶対音感",
+     "音当て"
     ],
     "queries": [
-     "ノア フリル 名前候補",
-     "ノア フリル"
+     "ウノ 絶対音感",
+     "ウノ 音当て"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho read a fan’s name suggestion of Frill",
+    "summary": "Noah says Eunho has perfect pitch and can name any note instantly, then tests him on the spot",
     "keywords": [
-     "name suggestion",
-     "Frill"
+     "perfect pitch",
+     "note test"
     ],
     "queries": [
-     "Noah name suggestion Frill",
-     "Noah name suggestion"
+     "Eunho perfect pitch",
+     "Eunho note test"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎唸出粉絲提議的候選名稱Frill",
+    "summary": "諾亞說銀虎有絕對音感，一聽就能說出音名，還當場測試他",
     "keywords": [
-     "候選名稱",
-     "Frill"
+     "絕對音感",
+     "猜音"
     ],
     "queries": [
-     "諾亞 候選名稱 Frill",
-     "諾亞 候選名稱"
+     "銀虎 絕對音感",
+     "銀虎 猜音"
+    ]
+   }
+  },
+  {
+   "start": 5804,
+   "ko": "팬이 팬덤명으로 프릴을 제안하자 은호가 우리가 4월에 컴백하면 에이프릴이라고 말장난한다",
+   "ja": {
+    "summary": "ファンがファンダム名に「プリル」を提案し、ウノが4月にカムバックしたらエイプリルだとダジャレを言う",
+    "keywords": [
+     "エイプリル",
+     "ファンダム名"
+    ],
+    "queries": [
+     "ウノ エイプリル",
+     "ウノ ファンダム名"
+    ]
+   },
+   "en": {
+    "summary": "A fan suggests “Pril” as the fandom name, and Eunho jokes that an April comeback would make it “A-Pril”",
+    "keywords": [
+     "April",
+     "fandom name"
+    ],
+    "queries": [
+     "Eunho April",
+     "Eunho fandom name"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲提議粉絲名叫「Pril」，銀虎玩諧音說4月回歸的話就是「April」",
+    "keywords": [
+     "April",
+     "粉絲名"
+    ],
+    "queries": [
+     "銀虎 April",
+     "銀虎 粉絲名"
     ]
    }
   },
   {
    "start": 5937,
-   "ko": "노아와 은호가 브이 손동작을 맞추며 사진을 남긴다",
+   "ko": "요즘 인싸들이 하는 브이를 며칠 전에야 알았다는 은호를 노아가 도르신이라고 놀린다",
    "ja": {
-    "summary": "ノアとウノ、ピースサインを揃えて記念撮影",
+    "summary": "今どきのピースを数日前に知ったというウノを、ノアが「ドルシン（ド・ウノ＋お年寄り）」とからかう",
     "keywords": [
-     "ピースサイン",
-     "記念撮影",
-     "スクショタイム"
+     "ピース",
+     "ドルシン"
     ],
     "queries": [
-     "ノア ピースサイン 記念撮影",
-     "ノア ピースサイン スクショタイム"
+     "ノア ピース",
+     "ノア ドルシン"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho match peace signs for a photo",
+    "summary": "Eunho only learned the trendy V pose days ago, so Noah calls him “Doreushin” (Do + elder)",
     "keywords": [
-     "peace signs",
-     "Screenshot session",
-     "Photo session"
+     "V pose",
+     "Doreushin"
     ],
     "queries": [
-     "Noah peace signs Screenshot session",
-     "Noah peace signs Photo session"
+     "Noah V pose",
+     "Noah Doreushin"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎同步比V手勢合照",
+    "summary": "銀虎幾天前才學會最近流行的比V手勢，諾亞笑他是「Doreushin」（都銀虎+長輩）",
     "keywords": [
-     "V 手勢",
-     "合照",
-     "截圖時間"
+     "比V",
+     "Doreushin"
     ],
     "queries": [
-     "諾亞 V 手勢 合照",
-     "諾亞 V 手勢 截圖時間"
+     "諾亞 比V",
+     "諾亞 Doreushin"
     ]
    }
   },

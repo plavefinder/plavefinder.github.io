@@ -44,41 +44,38 @@
   },
   {
    "start": 131,
-   "ko": "노아·밤비·은호가 귀 밑에 페브리즈를 뿌리면 오래간다는 농담을 주고받는다",
+   "ko": "무슨 향수를 쓰냐는 질문에 밤비가 페브리즈라고 하자 노아가 귀 밑에 뿌리는 거냐고 묻는다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、耳の下にファブリーズで香り長持ちと冗談",
+    "summary": "どんな香水を使うかと聞かれたバンビがファブリーズと答え、ノアが耳の下につけるのかと聞く",
     "keywords": [
-     "耳の下",
      "ファブリーズ",
-     "香り"
+     "香水"
     ],
     "queries": [
-     "ノア 耳の下 ファブリーズ",
-     "ノア 耳の下 香り"
+     "バンビ ファブリーズ",
+     "バンビ 香水"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho kid about spraying Febreze under the ears for lasting scent",
+    "summary": "Asked what cologne he wears, Bamby says Febreze, and Noah asks if he dabs it behind his ears",
     "keywords": [
      "Febreze",
-     "under the ears",
-     "Fragrance"
+     "cologne"
     ],
     "queries": [
-     "Noah Febreze under the ears",
-     "Noah Febreze Fragrance"
+     "Bamby Febreze",
+     "Bamby cologne"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎笑說把Febreze噴在耳朵下方更持香",
+    "summary": "被問用什麼香水，斑比回答風倍清，諾亞問是不是噴在耳後",
     "keywords": [
-     "Febreze",
-     "耳朵下方",
-     "香味"
+     "風倍清",
+     "香水"
     ],
     "queries": [
-     "諾亞 Febreze 耳朵下方",
-     "諾亞 Febreze 香味"
+     "斑比 風倍清",
+     "斑比 香水"
     ]
    }
   },
@@ -124,121 +121,223 @@
   },
   {
    "start": 195,
-   "ko": "노아·밤비·은호가 땀 자체에서 이미 향이 난다고 자랑한다",
+   "ko": "노아가 자기는 땀방울 자체가 향수라며 흐르는 땀을 귀 밑에 바른다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、汗自体がいい香りと自慢",
+    "summary": "ノアが、自分は汗のしずくそのものが香水だから、流れた汗を耳の下につけると言う",
     "keywords": [
      "汗",
-     "いい香り",
-     "香り"
+     "香水"
     ],
     "queries": [
-     "ノア 汗 いい香り",
-     "ノア 汗 香り"
+     "ノア 汗",
+     "ノア 香水"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho boast even their sweat smells good",
+    "summary": "Noah claims his sweat itself is cologne, so he just dabs it behind his ears",
     "keywords": [
      "sweat",
-     "smells good",
-     "Fragrance"
+     "cologne"
     ],
     "queries": [
-     "Noah sweat smells good",
-     "Noah sweat Fragrance"
+     "Noah sweat",
+     "Noah cologne"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎自誇連汗水都自帶香氣",
+    "summary": "諾亞說自己的汗水就是香水，流下來直接抹在耳後",
     "keywords": [
      "汗水",
-     "香氣",
-     "香味"
+     "香水"
     ],
     "queries": [
-     "諾亞 汗水 香氣",
-     "諾亞 汗水 香味"
+     "諾亞 汗水",
+     "諾亞 香水"
+    ]
+   }
+  },
+  {
+   "start": 242,
+   "ko": "은호가 춤은 예준이 아니라 하민과 비교해야 한다며 노래와 랩은 보통이고 춤이 최상이라고 한다",
+   "ja": {
+    "summary": "ウノが、踊りはイェジュンではなくハミンと比べるべきだと言い、歌とラップは普通で踊りが最高だと言う",
+    "keywords": [
+     "ダンス",
+     "ハミン"
+    ],
+    "queries": [
+     "ウノ ダンス",
+     "ウノ ハミン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho says his dancing should be compared to Hamin’s, not Yejun’s, rating his singing and rap average and dance top-tier",
+    "keywords": [
+     "dancing",
+     "Hamin"
+    ],
+    "queries": [
+     "Eunho dancing",
+     "Eunho Hamin"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎說跳舞該跟河玟比而不是藝俊，還說自己唱歌rap普通，跳舞最強",
+    "keywords": [
+     "跳舞",
+     "河玟"
+    ],
+    "queries": [
+     "銀虎 跳舞",
+     "銀虎 河玟"
     ]
    }
   },
   {
    "start": 351,
-   "ko": "노아·밤비·은호가 형에게 화가 났을 때 열불이 났다고 말한다",
+   "ko": "은호가 불이 나오는 건 형한테 화가 나서 열불이 난 거라고 설명한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、兄に怒った時は怒りで燃えたと表現",
+    "summary": "ウノが、火が出るのは兄に腹が立って本当に火がついたからだと説明する",
     "keywords": [
-     "怒り",
-     "燃えた",
-     "兄弟喧嘩"
+     "火",
+     "怒り"
     ],
     "queries": [
-     "ノア 怒り 燃えた",
-     "ノア 怒り 兄弟喧嘩"
+     "ウノ 火",
+     "ウノ 怒り"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho describe their anger at an older member as burning up",
+    "summary": "Eunho explains that the flames come out because he was literally fuming at an older member",
     "keywords": [
-     "anger",
-     "burning up",
-     "Anger at an older member"
+     "flames",
+     "fuming"
     ],
     "queries": [
-     "Noah anger burning up",
-     "Noah Anger at an older member burning up"
+     "Eunho flames",
+     "Eunho fuming"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎形容對哥哥生氣時簡直火冒三丈",
+    "summary": "銀虎解釋自己會冒火，是因為被哥哥氣到真的火冒三丈",
     "keywords": [
-     "生氣",
-     "火冒三丈",
-     "對哥哥生氣"
+     "火",
+     "生氣"
     ],
     "queries": [
-     "諾亞 生氣 火冒三丈",
-     "諾亞 對哥哥生氣 火冒三丈"
+     "銀虎 火",
+     "銀虎 生氣"
     ]
    }
   },
   {
    "start": 484,
-   "ko": "노아·밤비·은호가 티익스프레스보다 다리가 안 움직이는 회전목마가 더 무섭다고 한다",
+   "ko": "밤비가 놀이기구 중 다리는 가만히 있는데 위아래로만 움직이는 회전목마가 제일 무섭다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、ティーエクスプレスより脚の動かないメリーゴーラウンドが怖いと話す",
+    "summary": "バンビが、乗り物の中で足は動かないのに上下するメリーゴーランドが一番怖いと言う",
     "keywords": [
-     "ティーエクスプレス",
-     "メリーゴーラウンド",
+     "メリーゴーランド",
      "遊園地"
     ],
     "queries": [
-     "ノア ティーエクスプレス メリーゴーラウンド",
-     "ノア ティーエクスプレス 遊園地"
+     "バンビ メリーゴーランド",
+     "バンビ 遊園地"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho find a carousel with motionless legs scarier than T Express",
+    "summary": "Bamby says the scariest ride is the merry-go-round, because the horses bob up and down without moving their legs",
     "keywords": [
-     "carousel",
-     "T Express",
-     "Amusement park"
+     "merry-go-round",
+     "amusement park"
     ],
     "queries": [
-     "Noah carousel T Express",
-     "Noah carousel Amusement park"
+     "Bamby merry-go-round",
+     "Bamby amusement park"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎覺得腿不會動的旋轉木馬比T Express更可怕",
+    "summary": "斑比說最可怕的遊樂設施是旋轉木馬，因為馬腳不動卻一直上下移動",
     "keywords": [
      "旋轉木馬",
-     "T Express",
      "遊樂園"
     ],
     "queries": [
-     "諾亞 旋轉木馬 T Express",
-     "諾亞 旋轉木馬 遊樂園"
+     "斑比 旋轉木馬",
+     "斑比 遊樂園"
+    ]
+   }
+  },
+  {
+   "start": 541,
+   "ko": "밤비가 번지점프를 해 봤다며 끈 없이 그냥 떨어졌다고 허풍을 떤다",
+   "ja": {
+    "summary": "バンビがバンジージャンプの経験を語り、ひもなしで落ちたと大げさに言う",
+    "keywords": [
+     "バンジージャンプ",
+     "ほら話"
+    ],
+    "queries": [
+     "バンビ バンジージャンプ",
+     "バンビ ほら話"
+    ]
+   },
+   "en": {
+    "summary": "Bamby boasts that he’s done bungee jumping, only without a cord",
+    "keywords": [
+     "bungee jump",
+     "tall tale"
+    ],
+    "queries": [
+     "Bamby bungee jump",
+     "Bamby tall tale"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說自己玩過高空彈跳，還誇口說是沒有繩子直接跳下去",
+    "keywords": [
+     "高空彈跳",
+     "吹牛"
+    ],
+    "queries": [
+     "斑比 高空彈跳",
+     "斑比 吹牛"
+    ]
+   }
+  },
+  {
+   "start": 631,
+   "ko": "은호가 남자가 무라도 잘라야지 무신사라고 농담하자 노아가 도르신이라며 홍시 먹고 감을 찾아오라고 한다",
+   "ja": {
+    "summary": "ウノが通販サイト「ムシンサ」の駄洒落を言うと、ノアが「ドルシン」と呼び、熟柿を食べて勘を取り戻してこいと言う",
+    "keywords": [
+     "ダジャレ",
+     "ドルシン"
+    ],
+    "queries": [
+     "ウノ ダジャレ",
+     "ウノ ドルシン"
+    ]
+   },
+   "en": {
+    "summary": "Eunho makes a dad pun on the shopping site Musinsa, and Noah calls him “Doreushin” and tells him to get his touch back",
+    "keywords": [
+     "dad joke",
+     "Doreushin"
+    ],
+    "queries": [
+     "Eunho dad joke",
+     "Eunho Doreushin"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎用購物網站Musinsa講冷笑話，諾亞叫他「Doreushin」，要他吃顆柿子找回手感",
+    "keywords": [
+     "冷笑話",
+     "Doreushin"
+    ],
+    "queries": [
+     "銀虎 冷笑話",
+     "銀虎 Doreushin"
     ]
    }
   },
@@ -329,42 +428,113 @@
    }
   },
   {
-   "start": 833,
-   "ko": "노아·밤비·은호가 저녁 메뉴에서 탄수화물과 단백질, 지방을 따져 본다",
+   "start": 754,
+   "ko": "밤비가 은호의 파스타 레시피 음성이 멋있는 척해서 기분 나빴다고 하자 노아도 소름 돋았다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、夕食の炭水化物、タンパク質、脂質を確認",
+    "summary": "バンビが、ウノのパスタレシピの声がかっこつけていて気分が悪かったと言い、ノアも鳥肌が立ったと言う",
     "keywords": [
-     "炭水化物",
-     "タンパク質",
-     "食事メニュー"
+     "パスタ",
+     "かっこつけ"
     ],
     "queries": [
-     "ノア 炭水化物 タンパク質",
-     "ノア 炭水化物 食事メニュー"
+     "バンビ パスタ",
+     "バンビ かっこつけ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho assess dinner for carbs, protein and fat",
+    "summary": "Bamby says Eunho’s pasta recipe audio annoyed him because he was acting cool, and Noah adds it gave him chills",
     "keywords": [
-     "carbs",
-     "protein",
-     "Meal choices"
+     "pasta",
+     "acting cool"
     ],
     "queries": [
-     "Noah carbs protein",
-     "Noah carbs Meal choices"
+     "Bamby pasta",
+     "Bamby acting cool"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎分析晚餐的碳水化合物、蛋白質和脂肪",
+    "summary": "斑比說銀虎念義大利麵食譜的聲音在耍帥，聽了很不爽，諾亞也說起雞皮疙瘩",
     "keywords": [
-     "碳水化合物",
-     "蛋白質",
-     "餐點"
+     "義大利麵",
+     "耍帥"
     ],
     "queries": [
-     "諾亞 碳水化合物 蛋白質",
-     "諾亞 碳水化合物 餐點"
+     "斑比 義大利麵",
+     "斑比 耍帥"
+    ]
+   }
+  },
+  {
+   "start": 833,
+   "ko": "노은밤 셋을 탄수화물, 단백질, 지방에 비유하다가 은호가 형은 콜레스테롤이라고 놀린다",
+   "ja": {
+    "summary": "ノウンバムの3人を炭水化物・タンパク質・脂質にたとえていると、ウノが「ヒョンはコレステロール」とからかう",
+    "keywords": [
+     "炭水化物",
+     "コレステロール"
+    ],
+    "queries": [
+     "ウノ 炭水化物",
+     "ウノ コレステロール"
+    ]
+   },
+   "en": {
+    "summary": "They compare the No-Eun-Bam trio to carbs, protein and fat, and Eunho teases that his hyung is the cholesterol",
+    "keywords": [
+     "carbs and protein",
+     "cholesterol"
+    ],
+    "queries": [
+     "Eunho carbs and protein",
+     "Eunho cholesterol"
+    ]
+   },
+   "tw": {
+    "summary": "把No-Eun-Bam三人比作碳水、蛋白質、脂肪時，銀虎笑說哥哥是膽固醇",
+    "keywords": [
+     "碳水蛋白質",
+     "膽固醇"
+    ],
+    "queries": [
+     "銀虎 碳水蛋白質",
+     "銀虎 膽固醇"
+    ]
+   }
+  },
+  {
+   "start": 884,
+   "ko": "노아가 요즘 팬카페를 열심히 하는 건 지난 방송에서 예준의 글 수 공격에 상처받았기 때문이라고 한다",
+   "ja": {
+    "summary": "ノアが、最近ファンカフェを頑張っているのは、前の配信でイェジュンに投稿数を突かれて傷ついたからだと言う",
+    "keywords": [
+     "ファンカフェ",
+     "投稿数"
+    ],
+    "queries": [
+     "ノア ファンカフェ",
+     "ノア 投稿数"
+    ]
+   },
+   "en": {
+    "summary": "Noah says he’s been active on the fan cafe lately because Yejun’s jab at his post count hurt him last stream",
+    "keywords": [
+     "fan cafe",
+     "post count"
+    ],
+    "queries": [
+     "Noah fan cafe",
+     "Noah post count"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說最近勤跑粉絲咖啡館，是因為上次直播被藝俊拿發文數攻擊而受傷",
+    "keywords": [
+     "粉絲咖啡館",
+     "發文數"
+    ],
+    "queries": [
+     "諾亞 粉絲咖啡館",
+     "諾亞 發文數"
     ]
    }
   },
@@ -410,81 +580,75 @@
   },
   {
    "start": 1163,
-   "ko": "예준이 멤버 중 가장 잘 먹는 사람으로 꼽힌다",
+   "ko": "노아의 주량이 4병 아니냐는 말에 노아가 멤버 중 술은 예준이 제일 잘 마신다고 한다",
    "ja": {
-    "summary": "イェジュン、メンバーで一番の食べっぷりと選ばれる",
+    "summary": "ノアの酒量は4本ではと言われ、ノアがメンバーで一番お酒が強いのはイェジュンだと言う",
     "keywords": [
-     "一番",
-     "食べっぷり",
-     "メンバー投票"
+     "お酒",
+     "酒量"
     ],
     "queries": [
-     "イェジュン 一番 食べっぷり",
-     "イェジュン 一番 メンバー投票"
+     "ノア お酒",
+     "ノア 酒量"
     ]
    },
    "en": {
-    "summary": "Yejun is picked as the group’s biggest eater",
+    "summary": "Told he must drink four bottles, Noah says Yejun is actually the heaviest drinker in the group",
     "keywords": [
-     "biggest",
-     "eater",
-     "Member picks"
+     "drinking",
+     "heaviest drinker"
     ],
     "queries": [
-     "Yejun biggest eater",
-     "Yejun biggest Member picks"
+     "Noah drinking",
+     "Noah heaviest drinker"
     ]
    },
    "tw": {
-    "summary": "藝俊被選為團裡最會吃的大胃王",
+    "summary": "被說酒量有四瓶，諾亞回說成員裡最會喝的是藝俊",
     "keywords": [
-     "最會吃",
-     "大胃王",
-     "成員票選"
+     "喝酒",
+     "酒量"
     ],
     "queries": [
-     "藝俊 最會吃 大胃王",
-     "藝俊 最會吃 成員票選"
+     "諾亞 喝酒",
+     "諾亞 酒量"
     ]
    }
   },
   {
    "start": 1203,
-   "ko": "예준이 결혼 상대로 꼽히자 모범생이라 재미없겠다는 반론이 나온다",
+   "ko": "결혼 상대로 예준이 꼽히자 노아가 모범생이랑 결혼하면 재미없다며 심심한 하루를 흉내 낸다",
    "ja": {
-    "summary": "イェジュン、結婚相手に選ばれるも優等生で退屈そうとの反論",
+    "summary": "結婚相手にイェジュンが選ばれると、ノアが優等生と結婚してもつまらないと言い、退屈な一日をまねる",
     "keywords": [
-     "結婚相手",
-     "優等生",
-     "メンバー投票"
+     "結婚",
+     "優等生"
     ],
     "queries": [
-     "イェジュン 結婚相手 優等生",
-     "イェジュン 結婚相手 メンバー投票"
+     "ノア 結婚",
+     "ノア 優等生"
     ]
    },
    "en": {
-    "summary": "Yejun gets picked for marriage but some find a model student boring",
+    "summary": "When Yejun is picked as husband material, Noah says marrying a model student is boring and acts out a dull day",
     "keywords": [
      "marriage",
-     "model student",
-     "Member picks"
+     "model student"
     ],
     "queries": [
-     "Yejun marriage model student",
-     "Yejun marriage Member picks"
+     "Noah marriage",
+     "Noah model student"
     ]
    },
    "tw": {
-    "summary": "藝俊被選為結婚對象，卻有人反駁模範生太無趣",
+    "summary": "藝俊被選為結婚對象，諾亞說跟模範生結婚很無聊，還模仿平淡的一天",
     "keywords": [
-     "結婚對象",
-     "模範生",
-     "成員票選"
+     "結婚",
+     "模範生"
     ],
     "queries": [
-     "藝俊 結婚對象 模範生",
-     "藝俊 結婚對象 成員票選"
+     "諾亞 結婚",
+     "諾亞 模範生"
     ]
    }
   },
@@ -650,42 +814,113 @@
    }
   },
   {
-   "start": 1714,
-   "ko": "노아·밤비·은호가 근육과 단백질을 엮은 말장난을 읽는다",
+   "start": 1693,
+   "ko": "카페 구경을 하자고 하자 밤비가 저는 아이스 아메리카노요라며 음료를 주문한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、筋肉とタンパク質を絡めたダジャレを読む",
+    "summary": "「カフェを見に行こう」と言うと、バンビが「僕はアイスアメリカーノで」と注文する",
     "keywords": [
-     "筋肉",
-     "タンパク質",
-     "プロテイン"
+     "ファンカフェ",
+     "アイスアメリカーノ"
     ],
     "queries": [
-     "ノア 筋肉 タンパク質",
-     "ノア 筋肉 プロテイン"
+     "バンビ ファンカフェ",
+     "バンビ アイスアメリカーノ"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho read a pun on muscles and protein",
+    "summary": "Noah suggests browsing the fan cafe, and Bamby promptly orders an iced Americano",
     "keywords": [
-     "muscles",
-     "protein",
-     "Protein pun"
+     "fan cafe",
+     "iced Americano"
     ],
     "queries": [
-     "Noah muscles protein",
-     "Noah muscles Protein pun"
+     "Bamby fan cafe",
+     "Bamby iced Americano"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎唸出結合肌肉和蛋白質的諧音梗",
+    "summary": "說要逛粉絲咖啡館，斑比馬上說「我要冰美式」",
     "keywords": [
-     "肌肉",
-     "蛋白質",
-     "蛋白質諧音"
+     "粉絲咖啡館",
+     "冰美式"
     ],
     "queries": [
-     "諾亞 肌肉 蛋白質",
-     "諾亞 肌肉 蛋白質諧音"
+     "斑比 粉絲咖啡館",
+     "斑比 冰美式"
+    ]
+   }
+  },
+  {
+   "start": 1714,
+   "ko": "은호가 카페 주문처럼 머슬 위한 프로틴이라고 외치다 노래 스포가 될까 봐 멤버들이 급히 말린다",
+   "ja": {
+    "summary": "ウノがカフェの注文のように「マッスルのためのプロテイン」と叫び、曲のネタバレになるとメンバーが慌てて止める",
+    "keywords": [
+     "プロテイン",
+     "ネタバレ"
+    ],
+    "queries": [
+     "ウノ プロテイン",
+     "ウノ ネタバレ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho “orders” protein for his muscles, and the members rush to stop him before it spoils a new song",
+    "keywords": [
+     "protein",
+     "spoiler"
+    ],
+    "queries": [
+     "Eunho protein",
+     "Eunho spoiler"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎像點飲料一樣喊「給肌肉的蛋白質」，成員怕爆雷新歌急忙阻止",
+    "keywords": [
+     "蛋白質",
+     "爆雷"
+    ],
+    "queries": [
+     "銀虎 蛋白質",
+     "銀虎 爆雷"
+    ]
+   }
+  },
+  {
+   "start": 1855,
+   "ko": "안경 한쪽이 사라진 노아에게 은호가 데드리프트를 하다 실수로 안경 위에 내려놓은 것 같다고 한다",
+   "ja": {
+    "summary": "メガネの片方がなくなったノアに、ウノがデッドリフト中にうっかりメガネの上に下ろしたみたいだと言う",
+    "keywords": [
+     "メガネ",
+     "デッドリフト"
+    ],
+    "queries": [
+     "ウノ メガネ",
+     "ウノ デッドリフト"
+    ]
+   },
+   "en": {
+    "summary": "Noah’s glasses are missing a lens, and Eunho confesses he may have set a deadlift bar down on them",
+    "keywords": [
+     "glasses",
+     "deadlift"
+    ],
+    "queries": [
+     "Eunho glasses",
+     "Eunho deadlift"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞的眼鏡少了一邊，銀虎說可能是硬舉時不小心壓到了",
+    "keywords": [
+     "眼鏡",
+     "硬舉"
+    ],
+    "queries": [
+     "銀虎 眼鏡",
+     "銀虎 硬舉"
     ]
    }
   },
@@ -766,6 +1001,43 @@
     "queries": [
      "諾亞 猜人物 模仿",
      "諾亞 猜人物 模仿猜謎"
+    ]
+   }
+  },
+  {
+   "start": 2077,
+   "ko": "하민 팬아트를 보던 노아가 하민이 아침마다 머리를 가운데로 모으더라며 그렇게 왁스 바르는 사람은 처음 본다고 한다",
+   "ja": {
+    "summary": "ハミンのファンアートを見ながら、ノアがハミンは毎朝髪を真ん中に寄せている、あんなワックスの付け方は初めて見たと言う",
+    "keywords": [
+     "ハミンの髪",
+     "ワックス"
+    ],
+    "queries": [
+     "ノア ハミンの髪",
+     "ノア ワックス"
+    ]
+   },
+   "en": {
+    "summary": "Looking at Hamin fan art, Noah says Hamin gathers his hair to the middle every morning and he’s never seen wax used that way",
+    "keywords": [
+     "Hamin’s hair",
+     "hair wax"
+    ],
+    "queries": [
+     "Noah Hamin’s hair",
+     "Noah hair wax"
+    ]
+   },
+   "tw": {
+    "summary": "看河玟的粉絲圖時，諾亞說河玟每天早上都把頭髮往中間抓，第一次看到有人這樣抹髮蠟",
+    "keywords": [
+     "河玟的頭髮",
+     "髮蠟"
+    ],
+    "queries": [
+     "諾亞 河玟的頭髮",
+     "諾亞 髮蠟"
     ]
    }
   },
@@ -891,43 +1163,75 @@
   },
   {
    "start": 2473,
-   "ko": "노아·밤비·은호가 99점을 주고 남은 1점은 겸손 때문이라고 한다",
+   "ko": "은호가 팬이 만든 파스타에 99점을 주고 1점은 겸손하라고 뺐다고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、99点をつけ残り1点は謙虚さと説明",
+    "summary": "ウノがファンの作ったパスタに99点をつけ、1点は謙虚でいるために引いたと言う",
     "keywords": [
-     "99点",
-     "手料理",
-     "1点減点"
+     "パスタ",
+     "99点"
     ],
     "queries": [
-     "ノア 99点 手料理",
-     "ノア 99点 1点減点"
+     "ウノ パスタ",
+     "ウノ 99点"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho award 99 points and save one for humility",
+    "summary": "Eunho gives a fan’s pasta 99 points, docking one for the sake of humility",
     "keywords": [
-     "99 points",
-     "humility",
-     "Home cooking",
-     "One point off"
+     "pasta",
+     "99 points"
     ],
     "queries": [
-     "Noah 99 points humility",
-     "Noah 99 points Home cooking"
+     "Eunho pasta",
+     "Eunho 99 points"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎給99分，剩下1分留給謙虛",
+    "summary": "銀虎給粉絲做的義大利麵99分，扣1分是要謙虛",
     "keywords": [
-     "99 分",
-     "謙虛",
-     "親手料理",
-     "扣一分"
+     "義大利麵",
+     "99分"
     ],
     "queries": [
-     "諾亞 99 分 謙虛",
-     "諾亞 99 分 親手料理"
+     "銀虎 義大利麵",
+     "銀虎 99分"
+    ]
+   }
+  },
+  {
+   "start": 2554,
+   "ko": "예준이 공카에 예로롱만 계속 올리자 노아가 다음 대결에서 이기려고 글 수를 늘리는 반칙이라고 한다",
+   "ja": {
+    "summary": "イェジュンがファンカフェに「イェロロン」ばかり投稿するのを見て、ノアが次の対決に勝つための投稿数稼ぎ、反則だと言う",
+    "keywords": [
+     "ファンカフェ",
+     "反則"
+    ],
+    "queries": [
+     "ノア ファンカフェ",
+     "ノア 反則"
+    ]
+   },
+   "en": {
+    "summary": "Yejun keeps posting just “Yerorong” on the fan cafe, and Noah calls it a foul to pad his post count for the next battle",
+    "keywords": [
+     "fan cafe",
+     "foul"
+    ],
+    "queries": [
+     "Noah fan cafe",
+     "Noah foul"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在粉絲咖啡館一直只發「Yerorong」，諾亞說他是為了下次對決灌發文數，犯規",
+    "keywords": [
+     "粉絲咖啡館",
+     "犯規"
+    ],
+    "queries": [
+     "諾亞 粉絲咖啡館",
+     "諾亞 犯規"
     ]
    }
   },
@@ -1012,6 +1316,80 @@
    }
   },
   {
+   "start": 2731,
+   "ko": "무한상사 같은 콘텐츠를 하자는 말에 노아는 지드래곤, 밤비는 박명수, 은호는 하하 역할을 맡겠다고 한다",
+   "ja": {
+    "summary": "『無限商社』みたいな企画をしようという話で、ノアはG-DRAGON、バンビはパク・ミョンス、ウノはハハの役をやると言う",
+    "keywords": [
+     "無限商社",
+     "役決め"
+    ],
+    "queries": [
+     "ノア 無限商社",
+     "ノア 役決め"
+    ]
+   },
+   "en": {
+    "summary": "For an Infinite Company-style skit, Noah claims G-Dragon’s role, Bamby Park Myung-soo’s and Eunho Haha’s",
+    "keywords": [
+     "Infinite Company",
+     "skit"
+    ],
+    "queries": [
+     "Noah Infinite Company",
+     "Noah skit"
+    ]
+   },
+   "tw": {
+    "summary": "說想拍《無限商社》那種企劃，諾亞要演GD，斑比要演朴明洙，銀虎要演HaHa",
+    "keywords": [
+     "無限商社",
+     "角色分配"
+    ],
+    "queries": [
+     "諾亞 無限商社",
+     "諾亞 角色分配"
+    ]
+   }
+  },
+  {
+   "start": 2785,
+   "ko": "ASMR이 무엇의 줄임말이냐는 질문에 은호가 오디오, 사일런스, 뮤트, 레코딩이라고 자신 있게 답한다",
+   "ja": {
+    "summary": "ASMRは何の略かという問いに、ウノが「オーディオ、サイレンス、ミュート、レコーディング」と自信満々に答える",
+    "keywords": [
+     "ASMR",
+     "略語"
+    ],
+    "queries": [
+     "ウノ ASMR",
+     "ウノ 略語"
+    ]
+   },
+   "en": {
+    "summary": "Asked what ASMR stands for, Eunho confidently says “Audio, Silence, Mute, Recording”",
+    "keywords": [
+     "ASMR",
+     "abbreviation"
+    ],
+    "queries": [
+     "Eunho ASMR",
+     "Eunho abbreviation"
+    ]
+   },
+   "tw": {
+    "summary": "被問ASMR是什麼的縮寫，銀虎自信地回答「Audio, Silence, Mute, Recording」",
+    "keywords": [
+     "ASMR",
+     "縮寫"
+    ],
+    "queries": [
+     "銀虎 ASMR",
+     "銀虎 縮寫"
+    ]
+   }
+  },
+  {
    "start": 2890,
    "ko": "노아·밤비·은호가 정신줄을 놓아 버리는 노은밤 노래방을 시작한다",
    "ja": {
@@ -1046,6 +1424,43 @@
     "queries": [
      "諾亞 No-Eun-Bam 三人歡唱",
      "諾亞 No-Eun-Bam"
+    ]
+   }
+  },
+  {
+   "start": 3034,
+   "ko": "노래방 1등 상품으로 노아가 검소하게 롤렉스를 고르고 밤비는 벤틀리, 은호는 스미스머신을 원한다",
+   "ja": {
+    "summary": "カラオケ1位の賞品に、ノアは「控えめに」ロレックス、バンビはベントレー、ウノはスミスマシンを希望する",
+    "keywords": [
+     "ロレックス",
+     "ベントレー"
+    ],
+    "queries": [
+     "ノア ロレックス",
+     "ノア ベントレー"
+    ]
+   },
+   "en": {
+    "summary": "For the karaoke prize, Noah “modestly” wants a Rolex, Bamby a Bentley and Eunho a Smith machine",
+    "keywords": [
+     "Rolex",
+     "Bentley"
+    ],
+    "queries": [
+     "Noah Rolex",
+     "Noah Bentley"
+    ]
+   },
+   "tw": {
+    "summary": "卡拉OK冠軍獎品，諾亞「樸素地」要勞力士，斑比要賓利，銀虎要史密斯機",
+    "keywords": [
+     "勞力士",
+     "賓利"
+    ],
+    "queries": [
+     "諾亞 勞力士",
+     "諾亞 賓利"
     ]
    }
   },
@@ -1725,6 +2140,43 @@
    }
   },
   {
+   "start": 5230,
+   "ko": "노래방 점수 합산이 늦어지자 이뚝스가 암산이 안 돼서 계산기를 두드린다고 놀린다",
+   "ja": {
+    "summary": "カラオケの合計点がなかなか出ず、イットゥクスが暗算できなくて電卓を叩いているとからかう",
+    "keywords": [
+     "カラオケ",
+     "暗算"
+    ],
+    "queries": [
+     "ノア カラオケ",
+     "ノア 暗算"
+    ]
+   },
+   "en": {
+    "summary": "The karaoke totals take a while, and they tease that Ittuksu can’t do mental math and is using a calculator",
+    "keywords": [
+     "karaoke",
+     "mental math"
+    ],
+    "queries": [
+     "Noah karaoke",
+     "Noah mental math"
+    ]
+   },
+   "tw": {
+    "summary": "卡拉OK總分遲遲沒出來，大家笑Ittuksu不會心算，正在按計算機",
+    "keywords": [
+     "卡拉OK",
+     "心算"
+    ],
+    "queries": [
+     "諾亞 卡拉OK",
+     "諾亞 心算"
+    ]
+   }
+  },
+  {
    "start": 5271,
    "ko": "노아가 238점으로 은호 236점, 밤비 206점을 제치고 2점 차로 우승한다",
    "ja": {
@@ -1844,41 +2296,75 @@
   },
   {
    "start": 5648,
-   "ko": "노아·밤비·은호가 노예 라인으로 합쳤으니 신경전은 그만하자고 한다",
+   "ko": "예준이 전화로 은호가 갈대 같다고 서운해하자 노아가 노예라인으로 합쳤으니 신경전은 그만하자고 한다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、ノイェラインに合併したから心理戦はやめようと提案",
+    "summary": "電話してきたイェジュンが、ウノは葦みたいに揺れると拗ねると、ノアがノイェラインに合併したんだから争いはやめようと言う",
     "keywords": [
-     "ノイェライン",
-     "心理戦",
-     "ライン争い"
+     "電話",
+     "ノイェライン"
     ],
     "queries": [
-     "ノア ノイェライン 心理戦",
-     "ノア ノイェライン ライン争い"
+     "イェジュン 電話",
+     "イェジュン ノイェライン"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho call for an end to rivalry after the No-Ye line merger",
+    "summary": "Yejun calls to grumble that Eunho sways like a reed, and Noah says to stop squabbling now that they’ve merged into the No-Ye line",
     "keywords": [
-     "rivalry",
-     "No-Ye line",
-     "Team rivalry"
+     "phone call",
+     "No-Ye line"
     ],
     "queries": [
-     "Noah rivalry No-Ye line",
-     "Noah Team rivalry No-Ye line"
+     "Yejun phone call",
+     "Yejun No-Ye line"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎提議既然合併成 諾藝line就別再暗中較勁",
+    "summary": "藝俊打電話來抱怨銀虎像蘆葦搖擺不定，諾亞說已經合併成諾藝line，別再較勁了",
     "keywords": [
-     "諾藝line",
-     "暗中較勁",
-     "派系競爭"
+     "電話",
+     "諾藝line"
     ],
     "queries": [
-     "諾亞 諾藝line 暗中較勁",
-     "諾亞 諾藝line 派系競爭"
+     "藝俊 電話",
+     "藝俊 諾藝line"
+    ]
+   }
+  },
+  {
+   "start": 5738,
+   "ko": "예준이 전화로 은호 대신 밤비를 영입하려 하자 밤비가 자기는 밤라인이라 안 흔들린다고 거절한다",
+   "ja": {
+    "summary": "電話のイェジュンがウノの代わりにバンビを勧誘するが、バンビは自分はバムラインだから揺れないと断る",
+    "keywords": [
+     "電話",
+     "バムライン"
+    ],
+    "queries": [
+     "バンビ 電話",
+     "バンビ バムライン"
+    ]
+   },
+   "en": {
+    "summary": "On the phone, Yejun tries recruiting Bamby instead of Eunho, but Bamby says he’s Bam line and won’t budge",
+    "keywords": [
+     "phone call",
+     "Bam line"
+    ],
+    "queries": [
+     "Bamby phone call",
+     "Bamby Bam line"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊在電話裡改挖角斑比，斑比說自己是斑line，不會動搖",
+    "keywords": [
+     "電話",
+     "斑line"
+    ],
+    "queries": [
+     "斑比 電話",
+     "斑比 斑line"
     ]
    }
   },
@@ -1954,6 +2440,43 @@
     "queries": [
      "諾亞 第二個字母 第一和第二名",
      "諾亞 第二個字母"
+    ]
+   }
+  },
+  {
+   "start": 6230,
+   "ko": "은호가 홈쇼핑처럼 한정 포카 증정을 외치며 시청자 수를 실시간으로 알려 노아가 해설위원 같다고 한다",
+   "ja": {
+    "summary": "ウノがテレビ通販のように限定トレカを宣伝し視聴者数を実況、ノアが解説者みたいだと言う",
+    "keywords": [
+     "トレカ",
+     "テレビ通販"
+    ],
+    "queries": [
+     "ウノ トレカ",
+     "ウノ テレビ通販"
+    ]
+   },
+   "en": {
+    "summary": "Eunho hawks the limited photocards like a home-shopping host and calls out viewer counts live, and Noah says he’s like a sportscaster",
+    "keywords": [
+     "photocard",
+     "home shopping"
+    ],
+    "queries": [
+     "Eunho photocard",
+     "Eunho home shopping"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎像購物台一樣喊限量小卡贈送，還即時報觀看人數，諾亞說他像球評",
+    "keywords": [
+     "小卡",
+     "購物台"
+    ],
+    "queries": [
+     "銀虎 小卡",
+     "銀虎 購物台"
     ]
    }
   },
@@ -2065,6 +2588,43 @@
     "queries": [
      "諾亞 從五倒數 截止報名",
      "諾亞 從五倒數"
+    ]
+   }
+  },
+  {
+   "start": 6761,
+   "ko": "노아가 이름 글자 순서로 당첨 등수를 정한다며 58등이라는 이상한 계산을 내놓는다",
+   "ja": {
+    "summary": "ノアが名前の文字の順番で当選順位を決めると言い、58位という謎の計算をする",
+    "keywords": [
+     "トレカ",
+     "58位"
+    ],
+    "queries": [
+     "ノア トレカ",
+     "ノア 58位"
+    ]
+   },
+   "en": {
+    "summary": "Noah works out the winning rank from the letters of his name and lands on 58th by baffling math",
+    "keywords": [
+     "photocard",
+     "58th place"
+    ],
+    "queries": [
+     "Noah photocard",
+     "Noah 58th place"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說要用名字的字母順序決定中獎名次，算出莫名其妙的第58名",
+    "keywords": [
+     "小卡",
+     "第58名"
+    ],
+    "queries": [
+     "諾亞 小卡",
+     "諾亞 第58名"
     ]
    }
   },
@@ -2186,38 +2746,38 @@
   },
   {
    "start": 7163,
-   "ko": "노아·밤비·은호가 최종 순위로 5등과 7등을 외친다",
+   "ko": "참가자가 거의 다 떨어져 997등이 없자 은호의 포카는 5등과 7등에게 주기로 바꾼다",
    "ja": {
-    "summary": "ノア・バンビ・ウノ、最終的に5位と7位と叫ぶ",
+    "summary": "参加者がほぼ全員落下して997位がいなくなり、ウノのトレカは5位と7位に変更する",
     "keywords": [
-     "5位",
-     "7位"
+     "トレカ",
+     "5位"
     ],
     "queries": [
-     "ノア 5位 7位",
-     "ノア 5位"
+     "ウノ トレカ",
+     "ウノ 5位"
     ]
    },
    "en": {
-    "summary": "Noah, Bamby, and Eunho call out 5th and 7th as final picks",
+    "summary": "Nearly everyone falls out so there’s no 997th place, and Eunho’s photocards go to 5th and 7th instead",
     "keywords": [
-     "5th",
-     "7th"
+     "photocard",
+     "5th place"
     ],
     "queries": [
-     "Noah 5th 7th",
-     "Noah 5th"
+     "Eunho photocard",
+     "Eunho 5th place"
     ]
    },
    "tw": {
-    "summary": "諾亞、斑比、銀虎最後喊出第5名和第7名",
+    "summary": "參加者幾乎都掉光，根本沒有第997名，銀虎的小卡改給第5和第7名",
     "keywords": [
-     "第 5 名",
-     "第 7 名"
+     "小卡",
+     "第5名"
     ],
     "queries": [
-     "諾亞 第 5 名 第 7 名",
-     "諾亞 第 5 名"
+     "銀虎 小卡",
+     "銀虎 第5名"
     ]
    }
   },

@@ -3,6 +3,43 @@
  "date": "2023-04-27",
  "episodes": [
   {
+   "start": 49,
+   "ko": "아픈 척하며 퇴근한다고 장난치던 중 방송이 끊겨 팬들이 진짜로 걱정하자 예준과 노아가 급히 돌아와 해명한다",
+   "ja": {
+    "summary": "体調が悪くて帰るふりのドッキリ中に配信が切れ、ファンが本気で心配したため、イェジュンとノアが慌てて戻り弁明する",
+    "keywords": [
+     "ドッキリ",
+     "弁明"
+    ],
+    "queries": [
+     "イェジュン ドッキリ",
+     "イェジュン 弁明"
+    ]
+   },
+   "en": {
+    "summary": "They were pranking fans by pretending to leave sick when the stream cut out, so Yejun and Noah rush back to explain",
+    "keywords": [
+     "prank",
+     "explanation"
+    ],
+    "queries": [
+     "Yejun prank",
+     "Yejun explanation"
+    ]
+   },
+   "tw": {
+    "summary": "假裝生病要下班的惡作劇途中直播斷線，粉絲真的擔心起來，藝俊和諾亞趕緊回來解釋",
+    "keywords": [
+     "惡作劇",
+     "解釋"
+    ],
+    "queries": [
+     "藝俊 惡作劇",
+     "藝俊 解釋"
+    ]
+   }
+  },
+  {
    "start": 177,
    "ko": "노아가 하민이 준 스프레이와 프로폴리스 캔디, 꿀물로 목을 관리했다고 한다",
    "ja": {
@@ -84,121 +121,149 @@
   },
   {
    "start": 415,
-   "ko": "예준·노아·하민이 몸무게에 따라 60kg급과 70kg급으로 나뉜다고 설명한다",
+   "ko": "노아가 보디빌딩은 60kg급, 70kg급이 있지만 피지크는 역삼각형 몸을 뽑는다고 하자 예준이 결국 가오리 얘기라고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、体重で60kg級と70kg級に分かれると説明",
+    "summary": "ノアが、ボディビルには60kg級や70kg級があるがフィジークは逆三角形の体で選ぶと言うと、イェジュンが結局エイの話だと言う",
     "keywords": [
-     "60kg級",
-     "70kg級",
-     "体重別"
+     "フィジーク",
+     "逆三角形"
     ],
     "queries": [
-     "イェジュン 60kg級 70kg級",
-     "イェジュン 60kg級 体重別"
+     "ノア フィジーク",
+     "ノア 逆三角形"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin explain the 60 kg and 70 kg weight classes",
+    "summary": "Noah says bodybuilding has weight classes like 60 and 70 kg but physique is judged on the V-shape, and Yejun says it always comes back to the “stingray”",
     "keywords": [
-     "60 kg",
-     "70 kg",
-     "Weight division"
+     "physique",
+     "V-shape"
     ],
     "queries": [
-     "Yejun 60 kg 70 kg",
-     "Yejun 60 kg Weight division"
+     "Noah physique",
+     "Noah V-shape"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟解釋按體重分成60公斤級和70公斤級",
+    "summary": "諾亞說健美有60、70公斤級，但Physique看的是倒三角，藝俊說講到最後還是魟魚（背肌）",
     "keywords": [
-     "60 公斤級",
-     "70 公斤級",
-     "體重分級"
+     "Physique",
+     "倒三角"
     ],
     "queries": [
-     "藝俊 60 公斤級 70 公斤級",
-     "藝俊 60 公斤級 體重分級"
+     "諾亞 Physique",
+     "諾亞 倒三角"
     ]
    }
   },
   {
    "start": 511,
-   "ko": "예준·노아·하민이 전날 먹은 돈가스와 냉메밀 세트를 최고의 조합이라고 부른다",
+   "ko": "전날 단백질 셰이크도 안 먹었다는 노아가 돈가스와 냉메밀을 먹었다고 하자 예준이 최강의 조합이라고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、昨日のとんかつと冷たいそばセットは最高と絶賛",
+    "summary": "前日はプロテインも飲まなかったノアが、とんかつと冷やしそばを食べたと言い、イェジュンが最強の組み合わせだと言う",
     "keywords": [
      "とんかつ",
-     "冷たいそば",
-     "食事メニュー"
+     "冷やしそば"
     ],
     "queries": [
-     "イェジュン とんかつ 冷たいそば",
-     "イェジュン とんかつ 食事メニュー"
+     "ノア とんかつ",
+     "ノア 冷やしそば"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin love yesterday’s pork cutlet and cold soba combo",
+    "summary": "Noah skipped even his protein shake and had pork cutlet with cold soba, which Yejun calls the ultimate combo",
     "keywords": [
      "pork cutlet",
-     "cold soba",
-     "Meal choices"
+     "cold soba"
     ],
     "queries": [
-     "Yejun pork cutlet cold soba",
-     "Yejun pork cutlet Meal choices"
+     "Noah pork cutlet",
+     "Noah cold soba"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟大讚昨天的炸豬排和冷蕎麥麵套餐是絕配",
+    "summary": "諾亞說前一天連高蛋白都沒喝，吃了炸豬排配蕎麥冷麵，藝俊說是最強組合",
     "keywords": [
      "炸豬排",
-     "冷蕎麥麵",
-     "餐點"
+     "蕎麥冷麵"
     ],
     "queries": [
-     "藝俊 炸豬排 冷蕎麥麵",
-     "藝俊 炸豬排 餐點"
+     "諾亞 炸豬排",
+     "諾亞 蕎麥冷麵"
     ]
    }
   },
   {
    "start": 533,
-   "ko": "예준·노아·하민이 어제 닭발로 한 끼만 먹었다는 말에 이유를 묻는다",
+   "ko": "예준이 5인 방송의 여운 때문에 배가 안 고파서 전날 닭발로 한 끼만 먹었다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、昨日は鶏足の1食だけと聞いて理由を質問",
+    "summary": "イェジュンが、5人配信の余韻でお腹が空かず、前日は鶏の足だけの1食だったと言う",
     "keywords": [
-     "鶏足",
-     "1食だけ",
-     "食事メニュー"
+     "鶏の足",
+     "余韻"
     ],
     "queries": [
-     "イェジュン 鶏足 1食だけ",
-     "イェジュン 鶏足 食事メニュー"
+     "イェジュン 鶏の足",
+     "イェジュン 余韻"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin ask why chicken feet were yesterday’s only meal",
+    "summary": "Yejun was still so moved by the five-member stream that he wasn’t hungry and ate just one meal of chicken feet the day before",
     "keywords": [
      "chicken feet",
-     "only meal",
-     "Meal choices"
+     "one meal"
     ],
     "queries": [
-     "Yejun chicken feet only meal",
-     "Yejun chicken feet Meal choices"
+     "Yejun chicken feet",
+     "Yejun one meal"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟聽到昨天只吃一餐雞爪就追問原因",
+    "summary": "藝俊說五人直播的餘韻太強，肚子不餓，前一天只吃了一餐雞腳",
     "keywords": [
-     "只吃一餐",
-     "雞爪",
-     "餐點"
+     "雞腳",
+     "餘韻"
     ],
     "queries": [
-     "藝俊 只吃一餐 雞爪",
-     "藝俊 只吃一餐 餐點"
+     "藝俊 雞腳",
+     "藝俊 餘韻"
+    ]
+   }
+  },
+  {
+   "start": 580,
+   "ko": "매운맛이 입에 계속 있는 게 좋다는 예준에게 노아가 하루 종일 고추를 씹어 먹냐며 혀에 신경이 없는 것 같다고 한다",
+   "ja": {
+    "summary": "辛さが口に残るのが好きだと言うイェジュンに、ノアが一日中唐辛子をかじってるのか、舌に神経がないみたいだと言う",
+    "keywords": [
+     "辛い物",
+     "唐辛子"
+    ],
+    "queries": [
+     "イェジュン 辛い物",
+     "イェジュン 唐辛子"
+    ]
+   },
+   "en": {
+    "summary": "Yejun loves the lingering burn of spicy food, and Noah asks if he chews chilies all day and has no nerves in his tongue",
+    "keywords": [
+     "spicy food",
+     "chilies"
+    ],
+    "queries": [
+     "Yejun spicy food",
+     "Yejun chilies"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說喜歡嘴裡一直辣辣的，諾亞問他是不是整天嚼辣椒、舌頭沒有神經",
+    "keywords": [
+     "辣味",
+     "辣椒"
+    ],
+    "queries": [
+     "藝俊 辣味",
+     "藝俊 辣椒"
     ]
    }
   },
@@ -283,42 +348,113 @@
    }
   },
   {
-   "start": 926,
-   "ko": "예준·노아·하민이 수액을 맞고 방송에서 말을 많이 하는 상황을 걱정한다",
+   "start": 815,
+   "ko": "하민이 노아의 가스라이팅에는 감동이 있다며 노라인에 흔들릴 뻔했다고 하자 예준이 집을 비워 주겠다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、点滴後の配信でのしゃべりすぎを心配",
+    "summary": "ハミンがノアのガスライティングには感動があると言い、ノラインに揺らぎかけたと言うと、イェジュンが家を空けてあげると言う",
     "keywords": [
-     "点滴後",
-     "しゃべりすぎ",
-     "喉のケア"
+     "ガスライティング",
+     "ノライン"
     ],
     "queries": [
-     "イェジュン 点滴後 しゃべりすぎ",
-     "イェジュン 点滴後 喉のケア"
+     "ハミン ガスライティング",
+     "ハミン ノライン"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin worry about talking too much on air after an IV",
+    "summary": "Hamin says Noah’s gaslighting is actually moving and nearly swayed him to the No line, so Yejun offers to clear out of the house",
     "keywords": [
-     "talking too much",
-     "after an IV",
-     "Throat care"
+     "gaslighting",
+     "No line"
     ],
     "queries": [
-     "Yejun talking too much after an IV",
-     "Yejun talking too much Throat care"
+     "Hamin gaslighting",
+     "Hamin No line"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟擔心打完點滴直播會說太多話",
+    "summary": "河玟說諾亞的情緒勒索裡有感動，差點倒向諾line，藝俊說那他把家讓出來",
     "keywords": [
-     "打完點滴",
-     "說太多話",
-     "保養喉嚨"
+     "情緒勒索",
+     "諾line"
     ],
     "queries": [
-     "藝俊 打完點滴 說太多話",
-     "藝俊 打完點滴 保養喉嚨"
+     "河玟 情緒勒索",
+     "河玟 諾line"
+    ]
+   }
+  },
+  {
+   "start": 926,
+   "ko": "일주일 동안 목소리가 안 나온 노아가 성대가 다쳤을까 봐 겁났는데 병원에서 성대가 깨끗하다고 했다고 한다",
+   "ja": {
+    "summary": "1週間声が出なかったノアが、声帯を痛めたか怖かったが、病院で声帯はきれいだと言われたと話す",
+    "keywords": [
+     "声帯",
+     "病院"
+    ],
+    "queries": [
+     "ノア 声帯",
+     "ノア 病院"
+    ]
+   },
+   "en": {
+    "summary": "After a week without his voice, Noah feared vocal cord damage, but the doctor said they’re perfectly clean",
+    "keywords": [
+     "vocal cords",
+     "hospital"
+    ],
+    "queries": [
+     "Noah vocal cords",
+     "Noah hospital"
+    ]
+   },
+   "tw": {
+    "summary": "一個星期發不出聲音的諾亞很怕聲帶受傷，醫生檢查後說聲帶很乾淨",
+    "keywords": [
+     "聲帶",
+     "醫院"
+    ],
+    "queries": [
+     "諾亞 聲帶",
+     "諾亞 醫院"
+    ]
+   }
+  },
+  {
+   "start": 1025,
+   "ko": "은호의 한우는 자기가 잘 맞혀서 받은 거라는 노아가, 자기 차례에는 은호가 한우를 노리고 일부러 안 맞혔다고 의심한다",
+   "ja": {
+    "summary": "ウノの韓牛は自分がうまく当てたおかげだと言うノアが、自分の番ではウノが韓牛狙いでわざと外したと疑う",
+    "keywords": [
+     "韓牛",
+     "疑い"
+    ],
+    "queries": [
+     "ノア 韓牛",
+     "ノア 疑い"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Eunho won the beef thanks to him and suspects Eunho missed on purpose during Noah’s turn to keep it",
+    "keywords": [
+     "Korean beef",
+     "suspicion"
+    ],
+    "queries": [
+     "Noah Korean beef",
+     "Noah suspicion"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說銀虎贏到韓牛是靠自己會猜，還懷疑輪到自己時銀虎為了韓牛故意答錯",
+    "keywords": [
+     "韓牛",
+     "懷疑"
+    ],
+    "queries": [
+     "諾亞 韓牛",
+     "諾亞 懷疑"
     ]
    }
   },
@@ -363,42 +499,113 @@
    }
   },
   {
-   "start": 1222,
-   "ko": "예준·노아·하민이 팬카페 순위가 30위대인지 40위대인지 확인한다",
+   "start": 1118,
+   "ko": "노아가 예준은 술을 마시면 마초로 변한다며 한 병 더 하라고 하고 맥주 마시는 사람은 탈락시킨다고 폭로한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、ファンカフェの順位は30位台か40位台か確認",
+    "summary": "ノアが、イェジュンはお酒を飲むとマッチョな男に変わり、もう1本いけと言い、ビールを飲む人は脱落させると暴露する",
     "keywords": [
-     "30位台",
-     "40位台",
-     "ランク"
+     "お酒",
+     "マッチョ"
     ],
     "queries": [
-     "イェジュン 30位台 40位台",
-     "イェジュン 30位台 ランク"
+     "ノア お酒",
+     "ノア マッチョ"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin check if the fan café ranks in the 30s or 40s",
+    "summary": "Noah reveals Yejun turns macho when he drinks, pushing one more bottle and eliminating anyone who opts for beer",
     "keywords": [
-     "30s",
-     "40s",
-     "Rank"
+     "drinking",
+     "macho"
     ],
     "queries": [
-     "Yejun 30s 40s",
-     "Yejun 30s Rank"
+     "Noah drinking",
+     "Noah macho"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟確認粉絲社群排名在30多名還是40多名",
+    "summary": "諾亞爆料藝俊一喝酒就變硬漢，叫大家再來一瓶，喝啤酒的人直接淘汰",
     "keywords": [
-     "30 多名",
-     "40 多名",
-     "排名"
+     "喝酒",
+     "硬漢"
     ],
     "queries": [
-     "藝俊 30 多名 40 多名",
-     "藝俊 30 多名 排名"
+     "諾亞 喝酒",
+     "諾亞 硬漢"
+    ]
+   }
+  },
+  {
+   "start": 1222,
+   "ko": "팬카페 순위가 30위대쯤인 줄 알았던 멤버들이 11위라는 걸 알고 이러다 1위 하는 거 아니냐며 놀란다",
+   "ja": {
+    "summary": "ファンカフェの順位を30位台くらいだと思っていたメンバーが、11位だと知り、このまま1位になるのではと驚く",
+    "keywords": [
+     "ファンカフェ",
+     "11位"
+    ],
+    "queries": [
+     "イェジュン ファンカフェ",
+     "イェジュン 11位"
+    ]
+   },
+   "en": {
+    "summary": "The members guess their fan cafe ranks in the 30s, learn it’s 11th, and wonder if they’ll hit number one at this rate",
+    "keywords": [
+     "fan cafe",
+     "11th place"
+    ],
+    "queries": [
+     "Yejun fan cafe",
+     "Yejun 11th place"
+    ]
+   },
+   "tw": {
+    "summary": "成員以為粉絲咖啡館大概排三十幾名，得知是第11名後驚呼會不會衝上第一",
+    "keywords": [
+     "粉絲咖啡館",
+     "第11名"
+    ],
+    "queries": [
+     "藝俊 粉絲咖啡館",
+     "藝俊 第11名"
+    ]
+   }
+  },
+  {
+   "start": 1352,
+   "ko": "은호가 팬덤 이름으로 와이프를 공모했다는 이야기에 노아가 와이프가 뭐냐며 웃는다",
+   "ja": {
+    "summary": "ウノがファンダム名に「ワイフ」を応募したという話に、ノアが「ワイフって何だ」と笑う",
+    "keywords": [
+     "ファンダム名",
+     "ワイフ"
+    ],
+    "queries": [
+     "イェジュン ファンダム名",
+     "イェジュン ワイフ"
+    ]
+   },
+   "en": {
+    "summary": "Turns out Eunho submitted “Wife” as the fandom name, and Noah laughs, “What do you mean, Wife?”",
+    "keywords": [
+     "fandom name",
+     "Wife"
+    ],
+    "queries": [
+     "Yejun fandom name",
+     "Yejun Wife"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎投稿的粉絲名竟然是「Wife」，諾亞笑說這是什麼",
+    "keywords": [
+     "粉絲名",
+     "Wife"
+    ],
+    "queries": [
+     "藝俊 粉絲名",
+     "藝俊 Wife"
     ]
    }
   },
@@ -446,6 +653,80 @@
    }
   },
   {
+   "start": 1466,
+   "ko": "하민이 정식 팬덤 이름이 정해지면 부르려고 지금까지 풀둥이라는 말을 한 번도 안 했다고 털어놓자 형들이 시킨다",
+   "ja": {
+    "summary": "ハミンが、正式なファンダム名が決まったら呼ぼうと今まで「プルドゥンイ」と一度も言わなかったと明かし、兄たちに言わされる",
+    "keywords": [
+     "プルドゥンイ",
+     "ファンダム名"
+    ],
+    "queries": [
+     "ハミン プルドゥンイ",
+     "ハミン ファンダム名"
+    ]
+   },
+   "en": {
+    "summary": "Hamin admits he’s never once said “Pulldungi,” saving it for the official fandom name, and the hyungs make him say it",
+    "keywords": [
+     "Pulldungi",
+     "fandom name"
+    ],
+    "queries": [
+     "Hamin Pulldungi",
+     "Hamin fandom name"
+    ]
+   },
+   "tw": {
+    "summary": "河玟坦承一直在等正式粉絲名，從沒叫過「Pulldungi」，結果被哥哥們逼著叫",
+    "keywords": [
+     "Pulldungi",
+     "粉絲名"
+    ],
+    "queries": [
+     "河玟 Pulldungi",
+     "河玟 粉絲名"
+    ]
+   }
+  },
+  {
+   "start": 1527,
+   "ko": "팬덤 이름 후보로 벤치프레스를 본 노아가 벤치플레이브라고 바꾸고 싸레이브까지 나와 좋다고 한다",
+   "ja": {
+    "summary": "ファンダム名候補の「ベンチプレス」を見たノアが「ベンチプレイブ」に変え、「サレイブ」まで飛び出して盛り上がる",
+    "keywords": [
+     "ファンダム名",
+     "ベンチプレス"
+    ],
+    "queries": [
+     "ノア ファンダム名",
+     "ノア ベンチプレス"
+    ]
+   },
+   "en": {
+    "summary": "Seeing “Bench Press” among the fandom name ideas, Noah turns it into “Bench PLAVE,” and side lateral raise gets “Sa-Le-Ive”",
+    "keywords": [
+     "fandom name",
+     "bench press"
+    ],
+    "queries": [
+     "Noah fandom name",
+     "Noah bench press"
+    ]
+   },
+   "tw": {
+    "summary": "看到粉絲名候選有「臥推」，諾亞改成「Bench PLAVE」，連側平舉都被改成粉絲名",
+    "keywords": [
+     "粉絲名",
+     "臥推"
+    ],
+    "queries": [
+     "諾亞 粉絲名",
+     "諾亞 臥推"
+    ]
+   }
+  },
+  {
    "start": 1588,
    "ko": "예준·노아·하민이 날짜만 알려 주면 소고기와 소주를 먹겠다는 반응을 전한다",
    "ja": {
@@ -486,82 +767,187 @@
    }
   },
   {
-   "start": 1797,
-   "ko": "예준·노아·하민이 리본 마법이 솔직히 멋없다고 평한다",
+   "start": 1629,
+   "ko": "팬사인회 상황극에서 팬 역할을 맡은 하민이 노아의 목을 걱정하더니 자기 최애는 예준이라고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、リボンの魔法は正直かっこよくないと評価",
+    "summary": "サイン会の寸劇でファン役のハミンが、ノアの喉を心配した後、推しはイェジュンだと言う",
     "keywords": [
-     "リボンの魔法",
-     "かっこよくない",
-     "魔法演出"
+     "サイン会",
+     "推し"
     ],
     "queries": [
-     "イェジュン リボンの魔法 かっこよくない",
-     "イェジュン リボンの魔法 魔法演出"
+     "ハミン サイン会",
+     "ハミン 推し"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin find ribbon magic honestly uncool",
+    "summary": "Playing a fan in a fansign skit, Hamin worries about Noah’s throat, then announces his bias is Yejun",
     "keywords": [
-     "ribbon magic",
-     "uncool",
-     "Magic effect"
+     "fansign",
+     "bias"
     ],
     "queries": [
-     "Yejun ribbon magic uncool",
-     "Yejun ribbon magic Magic effect"
+     "Hamin fansign",
+     "Hamin bias"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟坦言緞帶魔法不太帥",
+    "summary": "在簽名會情境劇裡扮粉絲的河玟先關心諾亞的喉嚨，接著說自己的本命是藝俊",
     "keywords": [
-     "緞帶魔法",
-     "不太帥",
-     "魔法特效"
+     "簽名會",
+     "本命"
     ],
     "queries": [
-     "藝俊 緞帶魔法 不太帥",
-     "藝俊 緞帶魔法 魔法特效"
+     "河玟 簽名會",
+     "河玟 本命"
+    ]
+   }
+  },
+  {
+   "start": 1797,
+   "ko": "노아가 자기 리본 마법은 지렁이 같고 멋이 없다며 노란 화살을 던지면 터지는 마법으로 바꿔 달라고 한다",
+   "ja": {
+    "summary": "ノアが、自分のリボン魔法はミミズみたいでかっこよくないから、黄色い矢を投げたら爆発する魔法に変えてほしいと言う",
+    "keywords": [
+     "リボン魔法",
+     "ミミズ"
+    ],
+    "queries": [
+     "ノア リボン魔法",
+     "ノア ミミズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah says his ribbon magic looks like a worm and isn’t cool, and asks for exploding yellow arrows instead",
+    "keywords": [
+     "ribbon magic",
+     "worm"
+    ],
+    "queries": [
+     "Noah ribbon magic",
+     "Noah worm"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說自己的緞帶魔法像蚯蚓一點都不帥，想換成丟出去會爆炸的黃色箭",
+    "keywords": [
+     "緞帶魔法",
+     "蚯蚓"
+    ],
+    "queries": [
+     "諾亞 緞帶魔法",
+     "諾亞 蚯蚓"
+    ]
+   }
+  },
+  {
+   "start": 1913,
+   "ko": "마법으로 예준은 고래를 타고 세계 여행을, 노아는 휘파람으로 부른 근육질 알파카를 타고 다니고 싶다고 한다",
+   "ja": {
+    "summary": "魔法で、イェジュンはクジラに乗って世界旅行、ノアは口笛で呼んだムキムキのアルパカに乗りたいと言う",
+    "keywords": [
+     "クジラ",
+     "アルパカ"
+    ],
+    "queries": [
+     "ノア クジラ",
+     "ノア アルパカ"
+    ]
+   },
+   "en": {
+    "summary": "With magic, Yejun wants to travel the world on a whale, and Noah wants to whistle for a buff alpaca to ride",
+    "keywords": [
+     "whale",
+     "alpaca"
+    ],
+    "queries": [
+     "Noah whale",
+     "Noah alpaca"
+    ]
+   },
+   "tw": {
+    "summary": "說到想要的魔法，藝俊想騎鯨魚環遊世界，諾亞想吹口哨召喚壯碩羊駝來騎",
+    "keywords": [
+     "鯨魚",
+     "羊駝"
+    ],
+    "queries": [
+     "諾亞 鯨魚",
+     "諾亞 羊駝"
     ]
    }
   },
   {
    "start": 2017,
-   "ko": "예준·노아·하민이 공을 던져 화면 안에서 갖고 노는 장면을 상상한다",
+   "ko": "노아가 예준의 입에서 나온 방울을 축구공처럼 차고 던지며 같이 갖고 놀면 좋겠다고 상상한다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、ボールを投げて画面の中で遊ぶ姿を想像",
+    "summary": "ノアが、イェジュンの口から出た泡をサッカーボールのように蹴ったり投げたりして遊びたいと想像する",
     "keywords": [
-     "ボール",
-     "画面の中",
-     "魔法演出"
+     "泡",
+     "サッカーボール"
     ],
     "queries": [
-     "イェジュン ボール 画面の中",
-     "イェジュン ボール 魔法演出"
+     "ノア 泡",
+     "ノア サッカーボール"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin imagine tossing a ball around inside the screen",
+    "summary": "Noah imagines kicking and tossing the bubbles from Yejun’s mouth around like a soccer ball",
     "keywords": [
-     "ball",
-     "inside the screen",
-     "Magic effect"
+     "bubbles",
+     "soccer ball"
     ],
     "queries": [
-     "Yejun ball inside the screen",
-     "Yejun ball Magic effect"
+     "Noah bubbles",
+     "Noah soccer ball"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟想像把球丟進畫面裡玩",
+    "summary": "諾亞想像把藝俊嘴裡冒出的泡泡當足球踢來踢去",
     "keywords": [
-     "球",
-     "畫面裡",
-     "魔法特效"
+     "泡泡",
+     "足球"
     ],
     "queries": [
-     "藝俊 球 畫面裡",
-     "藝俊 球 魔法特效"
+     "諾亞 泡泡",
+     "諾亞 足球"
+    ]
+   }
+  },
+  {
+   "start": 2076,
+   "ko": "예준이 올해 앨범을 4, 5장 낸다고 멋대로 말하자 협의 안 된 얘기라며 곧 마이크가 꺼질 것 같다고 말린다",
+   "ja": {
+    "summary": "イェジュンが今年アルバムを4、5枚出すと勝手に言い、協議していない話だ、そろそろマイクを切られそうだと止められる",
+    "keywords": [
+     "アルバム",
+     "ミュート"
+    ],
+    "queries": [
+     "イェジュン アルバム",
+     "イェジュン ミュート"
+    ]
+   },
+   "en": {
+    "summary": "Yejun announces four or five albums this year on his own, and they warn him that isn’t agreed on and his mic may get muted",
+    "keywords": [
+     "album",
+     "muted"
+    ],
+    "queries": [
+     "Yejun album",
+     "Yejun muted"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊擅自說今年要出四、五張專輯，被提醒還沒談好、麥克風快被關掉了",
+    "keywords": [
+     "專輯",
+     "靜音"
+    ],
+    "queries": [
+     "藝俊 專輯",
+     "藝俊 靜音"
     ]
    }
   },
@@ -606,6 +992,43 @@
    }
   },
   {
+   "start": 2198,
+   "ko": "하민이 윌리엄 대표님이 애니메이션 강아지똥을 닮았다고 하자 진짜 똥 얘기인 줄 안 형들이 웃다가 쓰러진다",
+   "ja": {
+    "summary": "ハミンがウィリアム代表はアニメ『こいぬのうんち』に似ていると言い、本物のうんちの話だと思った兄たちが笑い転げる",
+    "keywords": [
+     "代表",
+     "こいぬのうんち"
+    ],
+    "queries": [
+     "ハミン 代表",
+     "ハミン こいぬのうんち"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says CEO William looks like the animated character Doggy Poo, and the hyungs, taking it literally, collapse laughing",
+    "keywords": [
+     "CEO",
+     "Doggy Poo"
+    ],
+    "queries": [
+     "Hamin CEO",
+     "Hamin Doggy Poo"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說William代表長得像動畫《小狗便便》，哥哥們以為他真的在講大便，笑到不行",
+    "keywords": [
+     "代表",
+     "小狗便便"
+    ],
+    "queries": [
+     "河玟 代表",
+     "河玟 小狗便便"
+    ]
+   }
+  },
+  {
    "start": 2350,
    "ko": "예준·노아·하민이 교복과 세라복, 정장을 모두 입을 거라고 약속한다",
    "ja": {
@@ -642,6 +1065,43 @@
     "queries": [
      "藝俊 制服 水手服",
      "藝俊 制服 西裝"
+    ]
+   }
+  },
+  {
+   "start": 2535,
+   "ko": "비리비리를 어떻게 읽을지 이야기하다 노아가 뭔가 비리가 있는 것 같아서 어감이 별로라고 한다",
+   "ja": {
+    "summary": "「ビリビリ」の読み方について話し、ノアが「ピリ（不正）」がありそうで語感が良くないと言う",
+    "keywords": [
+     "ビリビリ",
+     "発音"
+    ],
+    "queries": [
+     "ノア ビリビリ",
+     "ノア 発音"
+    ]
+   },
+   "en": {
+    "summary": "Debating how to say “Bilibili,” Noah dislikes one version because it sounds like “biri,” Korean for corruption",
+    "keywords": [
+     "Bilibili",
+     "pronunciation"
+    ],
+    "queries": [
+     "Noah Bilibili",
+     "Noah pronunciation"
+    ]
+   },
+   "tw": {
+    "summary": "討論「Bilibili」怎麼唸時，諾亞說聽起來像韓文的「弊案」，語感不好",
+    "keywords": [
+     "Bilibili",
+     "發音"
+    ],
+    "queries": [
+     "諾亞 Bilibili",
+     "諾亞 發音"
     ]
    }
   },
@@ -727,41 +1187,75 @@
   },
   {
    "start": 2869,
-   "ko": "하민이 무릎이 닿았는지를 두고 판정 시비에 휘말린다",
+   "ko": "하민의 팔굽혀펴기에서 무릎이 닿은 것처럼 보이자 노아가 안 닿았다고 해명하고는 우리가 잘 숨겨 준 거라고 한다",
    "ja": {
-    "summary": "ハミン、膝がついたかで判定論争に",
+    "summary": "ハミンの腕立て伏せで膝がついて見え、ノアがついていないと弁明した後、自分たちがうまく隠してあげたんだと言う",
     "keywords": [
-     "膝がついた",
-     "判定論争",
-     "体力測定"
+     "腕立て伏せ",
+     "膝"
     ],
     "queries": [
-     "ハミン 膝がついた 判定論争",
-     "ハミン 膝がついた 体力測定"
+     "ハミン 腕立て伏せ",
+     "ハミン 膝"
     ]
    },
    "en": {
-    "summary": "Hamin faces a disputed call over knee contact",
+    "summary": "Hamin’s knees seem to touch during push-ups, so Noah denies it for him, then tells him they covered for him well",
     "keywords": [
-     "disputed call",
-     "knee contact",
-     "Fitness test"
+     "push-ups",
+     "knees"
     ],
     "queries": [
-     "Hamin disputed call knee contact",
-     "Hamin disputed call Fitness test"
+     "Hamin push-ups",
+     "Hamin knees"
     ]
    },
    "tw": {
-    "summary": "河玟因為膝蓋有沒有碰地引發判定爭議",
+    "summary": "河玟做伏地挺身時膝蓋看似碰地，諾亞幫忙澄清後又說是他們幫他瞞過去的",
     "keywords": [
-     "膝蓋有沒有碰地",
-     "判定爭議",
-     "體能測驗"
+     "伏地挺身",
+     "膝蓋"
     ],
     "queries": [
-     "河玟 膝蓋有沒有碰地 判定爭議",
-     "河玟 膝蓋有沒有碰地 體能測驗"
+     "河玟 伏地挺身",
+     "河玟 膝蓋"
+    ]
+   }
+  },
+  {
+   "start": 2911,
+   "ko": "하민이 노아의 팔굽혀펴기를 로버 가사로 세는 바람에 몇 개인지 모른 채 67개로 10점을 받는다",
+   "ja": {
+    "summary": "ハミンがノアの腕立て伏せを「Rover」の歌詞で数え、何回か分からないまま67回で10点をもらう",
+    "keywords": [
+     "腕立て伏せ",
+     "Rover"
+    ],
+    "queries": [
+     "ノア 腕立て伏せ",
+     "ノア Rover"
+    ]
+   },
+   "en": {
+    "summary": "Hamin counts Noah’s push-ups with “Rover” lyrics, so nobody knows the number until it’s called 67 for a perfect 10",
+    "keywords": [
+     "push-ups",
+     "Rover"
+    ],
+    "queries": [
+     "Noah push-ups",
+     "Noah Rover"
+    ]
+   },
+   "tw": {
+    "summary": "河玟用〈Rover〉歌詞幫諾亞數伏地挺身，數到搞不清楚，最後以67下拿到10分",
+    "keywords": [
+     "伏地挺身",
+     "Rover"
+    ],
+    "queries": [
+     "諾亞 伏地挺身",
+     "諾亞 Rover"
     ]
    }
   },
@@ -928,6 +1422,43 @@
    }
   },
   {
+   "start": 3560,
+   "ko": "당연하지 게임에서 노아가 노예라인은 자기가 대표이사이고 예준은 그냥 이사라고 하자 예준이 당연하지를 못 해 진다",
+   "ja": {
+    "summary": "「当然だよ」ゲームで、ノアがノイェラインでは自分が代表取締役でイェジュンはただの取締役だと言い、イェジュンが「当然」と言えず負ける",
+    "keywords": [
+     "当然だよゲーム",
+     "ノイェライン"
+    ],
+    "queries": [
+     "ノア 当然だよゲーム",
+     "ノア ノイェライン"
+    ]
+   },
+   "en": {
+    "summary": "In the “Of Course” game, Noah says he’s CEO of the No-Ye line and Yejun’s a mere director, and Yejun can’t say “Of course”",
+    "keywords": [
+     "“Of Course” game",
+     "No-Ye line"
+    ],
+    "queries": [
+     "Noah “Of Course” game",
+     "Noah No-Ye line"
+    ]
+   },
+   "tw": {
+    "summary": "玩「當然囉」遊戲時，諾亞說諾藝line他是代表理事、藝俊只是理事，藝俊說不出「當然」而輸掉",
+    "keywords": [
+     "當然囉遊戲",
+     "諾藝line"
+    ],
+    "queries": [
+     "諾亞 當然囉遊戲",
+     "諾亞 諾藝line"
+    ]
+   }
+  },
+  {
    "start": 3642,
    "ko": "노아가 당연하지 게임에서 플레이브를 탈퇴하고 싶냐는 질문에 바로 답하지 못한다",
    "ja": {
@@ -1009,41 +1540,38 @@
   },
   {
    "start": 3734,
-   "ko": "하민이 영원히 함께할 거냐는 질문에 당연하다고 한 뒤 탈퇴하고 싶냐고 되묻는다",
+   "ko": "예준이 영원히 함께할 거냐고 묻자 하민이 당연하지라고 답한 뒤 플레이브 탈퇴하고 싶죠라고 되물어 이긴다",
    "ja": {
-    "summary": "ハミン、永遠に一緒かに当然と答え逆に脱退したいか質問",
+    "summary": "イェジュンが永遠に一緒だよねと聞くと、ハミンが「当然」と答え、PLAVEを脱退したいですよねと聞き返して勝つ",
     "keywords": [
-     "永遠に一緒",
-     "脱退したい",
-     "当然ゲーム"
+     "当然だよゲーム",
+     "逆襲"
     ],
     "queries": [
-     "ハミン 永遠に一緒 脱退したい",
-     "ハミン 永遠に一緒 当然ゲーム"
+     "ハミン 当然だよゲーム",
+     "ハミン 逆襲"
     ]
    },
    "en": {
-    "summary": "Hamin answers “of course” to staying together forever then asks about leaving the group",
+    "summary": "Yejun asks if they’ll be together forever, Hamin says “Of course,” then wins by asking back, “You want to leave PLAVE, right?”",
     "keywords": [
-     "staying together forever",
-     "leaving the group",
-     "Of Course game"
+     "“Of Course” game",
+     "comeback"
     ],
     "queries": [
-     "Hamin staying together forever leaving the group",
-     "Hamin staying together forever Of Course game"
+     "Hamin “Of Course” game",
+     "Hamin comeback"
     ]
    },
    "tw": {
-    "summary": "河玟被問會不會永遠在一起，回答當然後反問想不想退團",
+    "summary": "藝俊問「我們會永遠在一起吧」，河玟答「當然」，接著反問「你想退出PLAVE吧」而獲勝",
     "keywords": [
-     "永遠在一起",
-     "退團",
-     "當然囉"
+     "當然囉遊戲",
+     "反擊"
     ],
     "queries": [
-     "河玟 永遠在一起 退團",
-     "河玟 永遠在一起 當然囉"
+     "河玟 當然囉遊戲",
+     "河玟 反擊"
     ]
    }
   },
@@ -1167,6 +1695,43 @@
    }
   },
   {
+   "start": 4229,
+   "ko": "노래 퀴즈에서 정답을 외쳤지만 유아 선배님이라고만 하자 노아가 제목이 유아 선배님이냐고 한다",
+   "ja": {
+    "summary": "曲当てクイズで「正解！YooA先輩」とだけ言うと、ノアがタイトルがYooA先輩なのかとつっこむ",
+    "keywords": [
+     "曲当て",
+     "タイトル"
+    ],
+    "queries": [
+     "ノア 曲当て",
+     "ノア タイトル"
+    ]
+   },
+   "en": {
+    "summary": "Someone buzzes in with just “YooA sunbaenim,” and Noah asks if that’s the song title",
+    "keywords": [
+     "song quiz",
+     "song title"
+    ],
+    "queries": [
+     "Noah song quiz",
+     "Noah song title"
+    ]
+   },
+   "tw": {
+    "summary": "猜歌時有人搶答卻只說「YooA前輩」，諾亞問歌名就叫YooA前輩嗎",
+    "keywords": [
+     "猜歌",
+     "歌名"
+    ],
+    "queries": [
+     "諾亞 猜歌",
+     "諾亞 歌名"
+    ]
+   }
+  },
+  {
    "start": 4390,
    "ko": "예준·노아·하민이 Lovesick Girls의 끝 발음을 놓고 되묻는다",
    "ja": {
@@ -1242,38 +1807,38 @@
   },
   {
    "start": 4852,
-   "ko": "예준·노아·하민이 정답 지분을 50% 나눠야 한다고 주장한다",
+   "ko": "노래 퀴즈에서 노아가 케플러의 신곡이라고만 답하고는 반은 맞혔으니 지분 50%를 달라고 우긴다",
    "ja": {
-    "summary": "イェジュン・ノア・ハミン、正解の手柄は50%ずつと主張",
+    "summary": "曲当てクイズでノアが「Kep1erの新曲」とだけ答え、半分は当たったから50%の取り分をくれと言い張る",
     "keywords": [
-     "正解の手柄",
+     "曲当て",
      "50%"
     ],
     "queries": [
-     "イェジュン 正解の手柄 50%",
-     "イェジュン 正解の手柄"
+     "ノア 曲当て",
+     "ノア 50%"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Hamin demand a 50% share of the answer credit",
+    "summary": "In the song quiz, Noah answers only “a new Kep1er song” and insists he’s half right and deserves a 50% share",
     "keywords": [
-     "50%",
-     "answer credit"
+     "song quiz",
+     "50 percent"
     ],
     "queries": [
-     "Yejun 50% answer credit",
-     "Yejun 50%"
+     "Noah song quiz",
+     "Noah 50 percent"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、河玟主張答對的功勞要分50%",
+    "summary": "猜歌時諾亞只答「Kep1er的新歌」，硬說答對一半，要求分50%",
     "keywords": [
-     "答對的功勞",
+     "猜歌",
      "50%"
     ],
     "queries": [
-     "藝俊 答對的功勞 50%",
-     "藝俊 答對的功勞"
+     "諾亞 猜歌",
+     "諾亞 50%"
     ]
    }
   },
@@ -1348,6 +1913,43 @@
     "queries": [
      "藝俊 數到三 同時作答",
      "藝俊 數到三"
+    ]
+   }
+  },
+  {
+   "start": 5218,
+   "ko": "셋을 세고 동시에 정답을 말하기로 해 놓고 혼자 늦게 말한 노아가 기침이 나오려고 했다고 해명한다",
+   "ja": {
+    "summary": "3つ数えて同時に答えるはずが一人だけ遅れたノアが、咳が出そうだったと弁明する",
+    "keywords": [
+     "曲当て",
+     "咳"
+    ],
+    "queries": [
+     "ノア 曲当て",
+     "ノア 咳"
+    ]
+   },
+   "en": {
+    "summary": "They agree to answer together on three, but Noah comes in late and claims he was about to cough",
+    "keywords": [
+     "song quiz",
+     "cough"
+    ],
+    "queries": [
+     "Noah song quiz",
+     "Noah cough"
+    ]
+   },
+   "tw": {
+    "summary": "說好數到三一起回答，諾亞卻慢了一拍，辯稱是因為快咳嗽了",
+    "keywords": [
+     "猜歌",
+     "咳嗽"
+    ],
+    "queries": [
+     "諾亞 猜歌",
+     "諾亞 咳嗽"
     ]
    }
   },
@@ -1432,6 +2034,80 @@
    }
   },
   {
+   "start": 5506,
+   "ko": "나는 살구야 애교를 온몸으로 보여 주는 예준을 보고 노아가 술 취한 부장님 같다고 한다",
+   "ja": {
+    "summary": "「僕はアンズだよ」の愛嬌を全身で見せるイェジュンに、ノアが酔っぱらった部長みたいだと言う",
+    "keywords": [
+     "愛嬌",
+     "酔った部長"
+    ],
+    "queries": [
+     "イェジュン 愛嬌",
+     "イェジュン 酔った部長"
+    ]
+   },
+   "en": {
+    "summary": "Yejun gives the “I’m an apricot” aegyo his whole body, and Noah says he looks like a drunk department head",
+    "keywords": [
+     "aegyo",
+     "drunk boss"
+    ],
+    "queries": [
+     "Yejun aegyo",
+     "Yejun drunk boss"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊用全身表演「我是杏桃」撒嬌，諾亞說像喝醉的部長",
+    "keywords": [
+     "撒嬌",
+     "喝醉的部長"
+    ],
+    "queries": [
+     "藝俊 撒嬌",
+     "藝俊 喝醉的部長"
+    ]
+   }
+  },
+  {
+   "start": 5562,
+   "ko": "애교는 담백하게 해야 한다는 노아에게 예준이 치즈노아가 담백을 논하냐며 말이 되는 소리를 하라고 한다",
+   "ja": {
+    "summary": "愛嬌はあっさりやるものだと言うノアに、イェジュンが「チーズノア」があっさりを語るのかとつっこむ",
+    "keywords": [
+     "愛嬌",
+     "チーズ"
+    ],
+    "queries": [
+     "ノア 愛嬌",
+     "ノア チーズ"
+    ]
+   },
+   "en": {
+    "summary": "Noah preaches that aegyo should be plain and simple, and Yejun can’t believe “Cheese Noah” is lecturing on plain",
+    "keywords": [
+     "aegyo",
+     "cheesy"
+    ],
+    "queries": [
+     "Noah aegyo",
+     "Noah cheesy"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說撒嬌要清淡自然，藝俊吐槽「起司諾亞」居然在談清淡",
+    "keywords": [
+     "撒嬌",
+     "起司"
+    ],
+    "queries": [
+     "諾亞 撒嬌",
+     "諾亞 起司"
+    ]
+   }
+  },
+  {
    "start": 5639,
    "ko": "예준·노아·하민이 원래 가창력은 10점 만점이라며 모르는 노래 부르기에 도전한다",
    "ja": {
@@ -1508,6 +2184,43 @@
     "queries": [
      "藝俊 第一次挑戰 74 分",
      "藝俊 第一次挑戰 KTV 評分"
+    ]
+   }
+  },
+  {
+   "start": 5932,
+   "ko": "모르는 노래를 부르게 된 예준이 제목 헤어짐이 이별은 아닌 듯을 읽자 형제들이 그건 아닌 듯이라며 웃는다",
+   "ja": {
+    "summary": "知らない曲を歌うことになったイェジュンが「離れることが別れではないように」という題名を読み、「それは違うっぽい」と笑いになる",
+    "keywords": [
+     "カラオケ",
+     "曲名"
+    ],
+    "queries": [
+     "イェジュン カラオケ",
+     "イェジュン 曲名"
+    ]
+   },
+   "en": {
+    "summary": "Stuck with a song he’s never heard, Yejun reads the title “Parting Doesn’t Seem Like Goodbye,” and they crack up: “Doesn’t seem so”",
+    "keywords": [
+     "karaoke",
+     "song title"
+    ],
+    "queries": [
+     "Yejun karaoke",
+     "Yejun song title"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊要唱沒聽過的歌，唸出歌名「分開好像不是離別」，大家笑說「好像不是那樣」",
+    "keywords": [
+     "卡拉OK",
+     "歌名"
+    ],
+    "queries": [
+     "藝俊 卡拉OK",
+     "藝俊 歌名"
     ]
    }
   },
@@ -1712,6 +2425,43 @@
    }
   },
   {
+   "start": 6797,
+   "ko": "은호와 밤비의 육각형이 부족하다며 우리가 품어 주자는 노아의 말에 하민이 노스라이팅이라고 이름을 붙인다",
+   "ja": {
+    "summary": "ウノとバンビの六角形が足りないから包んであげようと言うノアに、ハミンが「ノスライティング」と名付ける",
+    "keywords": [
+     "ノスライティング",
+     "六角形"
+    ],
+    "queries": [
+     "ハミン ノスライティング",
+     "ハミン 六角形"
+    ]
+   },
+   "en": {
+    "summary": "Noah says Eunho and Bamby’s hexagons fall short so they should embrace them, and Hamin coins it “Noslighting”",
+    "keywords": [
+     "Noslighting",
+     "hexagon"
+    ],
+    "queries": [
+     "Hamin Noslighting",
+     "Hamin hexagon"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說銀虎和斑比的六邊形不夠好，要包容他們，河玟取名叫「Noslighting」",
+    "keywords": [
+     "Noslighting",
+     "六邊形"
+    ],
+    "queries": [
+     "河玟 Noslighting",
+     "河玟 六邊形"
+    ]
+   }
+  },
+  {
    "start": 6947,
    "ko": "예준·노아·하민이 투모로우바이투게더와 이안 디올의 협업곡 제목을 떠올리려 한다",
    "ja": {
@@ -1748,6 +2498,43 @@
     "queries": [
      "藝俊 TXT iann dior",
      "藝俊 TXT 合作曲"
+    ]
+   }
+  },
+  {
+   "start": 6969,
+   "ko": "노래 제목을 못 찾고 다른 곡을 튼 굴뚝스에게 노아가 신곡 공부 좀 하라고 한다",
+   "ja": {
+    "summary": "曲名が分からず別の曲をかけたクルトゥクスに、ノアが新曲の勉強をしてほしいと言う",
+    "keywords": [
+     "クルトゥクス",
+     "新曲"
+    ],
+    "queries": [
+     "ノア クルトゥクス",
+     "ノア 新曲"
+    ]
+   },
+   "en": {
+    "summary": "Gulttuks can’t find the song and plays the wrong one, so Noah tells him to study up on new releases",
+    "keywords": [
+     "Gulttuks",
+     "new songs"
+    ],
+    "queries": [
+     "Noah Gulttuks",
+     "Noah new songs"
+    ]
+   },
+   "tw": {
+    "summary": "Gulttuks找不到歌還放錯，諾亞叫他多研究新歌",
+    "keywords": [
+     "Gulttuks",
+     "新歌"
+    ],
+    "queries": [
+     "諾亞 Gulttuks",
+     "諾亞 新歌"
     ]
    }
   }

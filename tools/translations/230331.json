@@ -595,41 +595,38 @@
   },
   {
    "start": 1303,
-   "ko": "예준과 노아가 주먹을 치는 모양이 냥냥 펀치 같다고 한다",
+   "ko": "노아가 예준의 펀치를 덩실덩실 할아버지 춤 같다고 하자 예준이 노아야말로 냥냥 펀치라고 놀린다",
    "ja": {
-    "summary": "イェジュンとノア、拳を合わせる動きが猫パンチみたいと話す",
+    "summary": "ノアがイェジュンのパンチをおじいちゃんの踊りみたいと言うと、イェジュンはノアこそ猫パンチだとからかう",
     "keywords": [
-     "拳を合わせる",
      "猫パンチ",
-     "猫の手"
+     "ボクシング"
     ],
     "queries": [
-     "イェジュン 拳を合わせる 猫パンチ",
-     "イェジュン 拳を合わせる 猫の手"
+     "イェジュン 猫パンチ",
+     "イェジュン ボクシング"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah compare their fist bump to a kitty punch",
+    "summary": "Noah says Yejun’s punches look like a grandpa dancing, and Yejun says Noah’s are kitty punches",
     "keywords": [
-     "fist bump",
      "kitty punch",
-     "Cat paws"
+     "boxing"
     ],
     "queries": [
-     "Yejun fist bump kitty punch",
-     "Yejun fist bump Cat paws"
+     "Yejun kitty punch",
+     "Yejun boxing"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞覺得碰拳像貓貓拳",
+    "summary": "諾亞說藝俊出拳像爺爺跳舞，藝俊回說諾亞才是貓貓拳",
     "keywords": [
-     "碰拳",
      "貓貓拳",
-     "貓掌"
+     "拳擊"
     ],
     "queries": [
-     "藝俊 碰拳 貓貓拳",
-     "藝俊 碰拳 貓掌"
+     "藝俊 貓貓拳",
+     "藝俊 拳擊"
     ]
    }
   },
@@ -1125,6 +1122,43 @@
    }
   },
   {
+   "start": 2427,
+   "ko": "은호가 전화로 덮은 머리를 하고 싶다고 하자 예준과 노아가 더 큰 머리로 잘못 알아듣는다",
+   "ja": {
+    "summary": "ウノが電話で「下ろした前髪（トプン・モリ）」にしたいと言うが、イェジュンとノアは「もっと大きい頭」と聞き間違える",
+    "keywords": [
+     "電話",
+     "聞き間違い"
+    ],
+    "queries": [
+     "ウノ 電話",
+     "ウノ 聞き間違い"
+    ]
+   },
+   "en": {
+    "summary": "Over the phone, Eunho asks for bangs-down hair (“deopeun meori”), but Yejun and Noah hear “a bigger head”",
+    "keywords": [
+     "phone call",
+     "misheard"
+    ],
+    "queries": [
+     "Eunho phone call",
+     "Eunho misheard"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在電話裡說想把瀏海放下來，藝俊和諾亞卻聽成「更大的頭」",
+    "keywords": [
+     "電話",
+     "聽錯"
+    ],
+    "queries": [
+     "銀虎 電話",
+     "銀虎 聽錯"
+    ]
+   }
+  },
+  {
    "start": 2492,
    "ko": "예준과 노아가 은호가 100% 노라인은 아니라는 주장을 되풀이한다",
    "ja": {
@@ -1289,6 +1323,43 @@
    }
   },
   {
+   "start": 2743,
+   "ko": "윌리엄 대머리 포카라는 댓글에 예준과 노아가 대표님은 머리숱이 많다고 다급하게 해명한다",
+   "ja": {
+    "summary": "「ウィリアムのハゲトレカ」というコメントに、イェジュンとノアが代表は髪がふさふさだと慌てて弁明する",
+    "keywords": [
+     "代表",
+     "弁明"
+    ],
+    "queries": [
+     "イェジュン 代表",
+     "イェジュン 弁明"
+    ]
+   },
+   "en": {
+    "summary": "A comment about a “bald William photocard” has Yejun and Noah hurriedly insisting the CEO has plenty of hair",
+    "keywords": [
+     "CEO",
+     "photocard"
+    ],
+    "queries": [
+     "Yejun CEO",
+     "Yejun photocard"
+    ]
+   },
+   "tw": {
+    "summary": "留言提到「William禿頭小卡」，藝俊和諾亞急忙澄清代表頭髮很茂密",
+    "keywords": [
+     "代表",
+     "澄清"
+    ],
+    "queries": [
+     "藝俊 代表",
+     "藝俊 澄清"
+    ]
+   }
+  },
+  {
    "start": 2825,
    "ko": "예준과 노아가 극락 파트 요청에 아예 전곡을 불러 주겠다고 한다",
    "ja": {
@@ -1327,6 +1398,43 @@
     "queries": [
      "藝俊 神仙段落 整首",
      "藝俊 神仙段落"
+    ]
+   }
+  },
+  {
+   "start": 2855,
+   "ko": "굴뚝스와 이뚝스에 이어 디자인 담당 디뚝스까지 나오자 노아가 이러다 대표님도 윌뚝스가 되겠다고 한다",
+   "ja": {
+    "summary": "クルトゥクス、イットゥクスに続き、デザイン担当の「ディットゥクス」まで登場し、ノアがこのままだと代表も「ウィルトゥクス」になると言う",
+    "keywords": [
+     "ディットゥクス",
+     "あだ名"
+    ],
+    "queries": [
+     "ノア ディットゥクス",
+     "ノア あだ名"
+    ]
+   },
+   "en": {
+    "summary": "After Gulttuks and Ittuksu comes “Dittuks” for design, and Noah says at this rate the CEO will be “Willttuks”",
+    "keywords": [
+     "Dittuks",
+     "nickname"
+    ],
+    "queries": [
+     "Noah Dittuks",
+     "Noah nickname"
+    ]
+   },
+   "tw": {
+    "summary": "繼Gulttuks、Ittuksu之後又多了設計負責人「Dittuks」，諾亞說再這樣下去代表會變成「Willttuks」",
+    "keywords": [
+     "Dittuks",
+     "綽號"
+    ],
+    "queries": [
+     "諾亞 Dittuks",
+     "諾亞 綽號"
     ]
    }
   },
@@ -1438,6 +1546,43 @@
     "queries": [
      "藝俊 訂閱破 10 萬 現場演唱",
      "藝俊 訂閱破 10 萬"
+    ]
+   }
+  },
+  {
+   "start": 3200,
+   "ko": "노아가 반주를 찾는 동안 예준이 은호에게 배웠다며 로버와 블루체크 춤을 춘다",
+   "ja": {
+    "summary": "ノアが伴奏を探す間、イェジュンがウノに習ったと言って「Rover」と「Blue Check」を踊る",
+    "keywords": [
+     "Rover",
+     "Blue Check"
+    ],
+    "queries": [
+     "イェジュン Rover",
+     "イェジュン Blue Check"
+    ]
+   },
+   "en": {
+    "summary": "While Noah hunts for the backing track, Yejun dances “Rover” and “Blue Check,” saying he learned them from Eunho",
+    "keywords": [
+     "Rover",
+     "Blue Check"
+    ],
+    "queries": [
+     "Yejun Rover",
+     "Yejun Blue Check"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞找伴奏時，藝俊說是跟銀虎學的，跳起〈Rover〉和〈Blue Check〉",
+    "keywords": [
+     "Rover",
+     "Blue Check"
+    ],
+    "queries": [
+     "藝俊 Rover",
+     "藝俊 Blue Check"
     ]
    }
   },
@@ -1841,6 +1986,43 @@
    }
   },
   {
+   "start": 4770,
+   "ko": "노아가 라스푸틴을 라틴푸스라고 잘못 부르자 예준이 좋다며 따라 부른다",
+   "ja": {
+    "summary": "ノアが「Rasputin」を「ラテンプス」と言い間違え、イェジュンが気に入って繰り返す",
+    "keywords": [
+     "Rasputin",
+     "言い間違い"
+    ],
+    "queries": [
+     "ノア Rasputin",
+     "ノア 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Noah botches “Rasputin” as “Latinpus,” and Yejun loves it and repeats it",
+    "keywords": [
+     "Rasputin",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Noah Rasputin",
+     "Noah slip of the tongue"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞把〈Rasputin〉說成「Latinpus」，藝俊覺得好玩跟著唸",
+    "keywords": [
+     "Rasputin",
+     "口誤"
+    ],
+    "queries": [
+     "諾亞 Rasputin",
+     "諾亞 口誤"
+    ]
+   }
+  },
+  {
    "start": 4826,
    "ko": "예준과 노아가 구르고 앉고 일어나는 동작을 보다가 싸이 곡을 찾는다",
    "ja": {
@@ -1916,155 +2098,149 @@
   },
   {
    "start": 5050,
-   "ko": "예준과 노아가 방탄소년단의 Dynamite에 도전하기로 한다",
+   "ko": "예준과 노아가 방탄소년단의 다이너마이트를 찾다가 난이도 4단계인 작은 것들을 위한 시에 도전한다",
    "ja": {
-    "summary": "イェジュンとノア、BTSのDynamiteに挑戦することに",
+    "summary": "イェジュンとノアがBTSの「Dynamite」を探し、難易度4の「Boy With Luv」に挑戦する",
     "keywords": [
      "BTS",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "イェジュン BTS Dynamite",
-     "イェジュン BTS"
+     "イェジュン BTS",
+     "イェジュン Boy With Luv"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah decide to try BTS’s Dynamite",
+    "summary": "Looking for BTS’s “Dynamite,” Yejun and Noah end up taking on level-4 “Boy With Luv”",
     "keywords": [
      "BTS",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "Yejun BTS Dynamite",
-     "Yejun BTS"
+     "Yejun BTS",
+     "Yejun Boy With Luv"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞決定挑戰BTS的Dynamite",
+    "summary": "藝俊和諾亞找BTS的〈Dynamite〉時，決定挑戰難度4的〈Boy With Luv〉",
     "keywords": [
      "BTS",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "藝俊 BTS Dynamite",
-     "藝俊 BTS"
+     "藝俊 BTS",
+     "藝俊 Boy With Luv"
     ]
    }
   },
   {
    "start": 5192,
-   "ko": "예준과 노아가 스모 같은 동작이 계속 나온다며 당황한다",
+   "ko": "예준과 노아가 작은 것들을 위한 시 안무에 스모 같은 동작이 계속 나온다며 당황한다",
    "ja": {
-    "summary": "イェジュンとノア、相撲みたいな振りの連続に困惑",
+    "summary": "イェジュンとノアが「Boy With Luv」の振付に相撲みたいな動きが続いて戸惑う",
     "keywords": [
      "相撲",
-     "振りの連続",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "イェジュン 相撲 振りの連続",
-     "イェジュン 相撲"
+     "イェジュン 相撲",
+     "イェジュン Boy With Luv"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah are baffled by repeated moves like sumo",
+    "summary": "Yejun and Noah are thrown by the nonstop sumo-like moves in “Boy With Luv”",
     "keywords": [
-     "repeated moves",
      "sumo",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "Yejun repeated moves sumo",
-     "Yejun repeated moves"
+     "Yejun sumo",
+     "Yejun Boy With Luv"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞被接連出現的相撲舞步搞糊塗",
+    "summary": "藝俊和諾亞跳〈Boy With Luv〉時，被接連出現的相撲般動作搞糊塗",
     "keywords": [
      "相撲",
-     "舞步",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "藝俊 相撲 舞步",
-     "藝俊 相撲"
+     "藝俊 相撲",
+     "藝俊 Boy With Luv"
     ]
    }
   },
   {
    "start": 5338,
-   "ko": "예준과 노아가 이 정도면 하민과 밤비도 못 한다고 장담한다",
+   "ko": "예준과 노아가 작은 것들을 위한 시를 추다가 이건 하민과 밤비도 못 한다고 장담한다",
    "ja": {
-    "summary": "イェジュンとノア、この難易度ならハミンもバンビも無理と断言",
+    "summary": "「Boy With Luv」を踊るイェジュンとノアが、これはハミンとバンビでも無理だと断言する",
     "keywords": [
      "難易度",
-     "無理",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "イェジュン 難易度 無理",
-     "イェジュン 難易度"
+     "イェジュン 難易度",
+     "イェジュン Boy With Luv"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah insist even Hamin and Bamby couldn’t handle this difficulty",
+    "summary": "Dancing to “Boy With Luv,” Yejun and Noah swear even Hamin and Bamby couldn’t do this",
     "keywords": [
      "difficulty",
-     "dance moves",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "Yejun difficulty dance moves",
-     "Yejun difficulty"
+     "Yejun difficulty",
+     "Yejun Boy With Luv"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞斷言這種難度連河玟和斑比也跳不來",
+    "summary": "藝俊和諾亞跳〈Boy With Luv〉時斷言，這連河玟和斑比也跳不來",
     "keywords": [
      "難度",
-     "跳不來",
-     "Dynamite"
+     "Boy With Luv"
     ],
     "queries": [
-     "藝俊 難度 跳不來",
-     "藝俊 難度"
+     "藝俊 難度",
+     "藝俊 Boy With Luv"
     ]
    }
   },
   {
    "start": 5554,
-   "ko": "노아가 저스트댄스 다이너마이트는 1절만 하고 포기하고 싶었다고 털어놓는다",
+   "ko": "노아가 저스트댄스에서 작은 것들을 위한 시를 출 때 1절만 하고 포기하고 싶었다고 털어놓는다",
    "ja": {
-    "summary": "ノア、Just DanceのDynamiteは1番でギブアップしたかったと明かす",
+    "summary": "ノアが、ジャストダンスで「Boy With Luv」を踊った時、1番だけでやめたかったと打ち明ける",
     "keywords": [
-     "Dynamite",
-     "1番でギブアップ"
+     "Boy With Luv",
+     "ギブアップ"
     ],
     "queries": [
-     "ノア Dynamite 1番でギブアップ",
-     "ノア Dynamite"
+     "ノア Boy With Luv",
+     "ノア ギブアップ"
     ]
    },
    "en": {
-    "summary": "Noah wanted to quit after one verse of Dynamite in Just Dance",
+    "summary": "Noah admits he wanted to quit after one verse of “Boy With Luv” in Just Dance",
     "keywords": [
-     "quit after one verse",
-     "Dynamite"
+     "Boy With Luv",
+     "giving up"
     ],
     "queries": [
-     "Noah quit after one verse Dynamite",
-     "Noah quit after one verse"
+     "Noah Boy With Luv",
+     "Noah giving up"
     ]
    },
    "tw": {
-    "summary": "諾亞坦言玩Just Dance的Dynamite時第一段就想放棄",
+    "summary": "諾亞坦言在《Just Dance》跳〈Boy With Luv〉時，第一段就想放棄",
     "keywords": [
-     "Dynamite",
-     "第一段就想放棄"
+     "Boy With Luv",
+     "想放棄"
     ],
     "queries": [
-     "諾亞 Dynamite 第一段就想放棄",
-     "諾亞 Dynamite"
+     "諾亞 Boy With Luv",
+     "諾亞 想放棄"
     ]
    }
   },
@@ -2116,41 +2292,38 @@
   },
   {
    "start": 5870,
-   "ko": "예준과 노아가 블래스트 4년 연습생의 특별한 능력을 묻는 채팅을 읽는다",
+   "ko": "4년 만기 연습생의 특별한 능력이 뭐냐는 글에 노아가 예준은 입에서 거품이 나오는 능력을 받았다고 한다",
    "ja": {
-    "summary": "イェジュンとノア、VLASTの練習生4年で得た特殊能力を問う声を読む",
+    "summary": "4年満期の練習生の特殊能力は何かという書き込みに、ノアがイェジュンは口から泡が出る能力をもらったと答える",
     "keywords": [
-     "VLAST",
      "練習生4年",
-     "特殊能力"
+     "泡"
     ],
     "queries": [
-     "イェジュン VLAST 練習生4年",
-     "イェジュン VLAST 特殊能力"
+     "ノア 練習生4年",
+     "ノア 泡"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah read a question about special abilities after 4 years as a trainee at VLAST",
+    "summary": "Asked what special power four-year trainees get, Noah says Yejun received the power to blow bubbles from his mouth",
     "keywords": [
      "4 years as a trainee",
-     "VLAST",
-     "Special powers"
+     "bubbles"
     ],
     "queries": [
-     "Yejun 4 years as a trainee VLAST",
-     "Yejun 4 years as a trainee Special powers"
+     "Noah 4 years as a trainee",
+     "Noah bubbles"
     ]
    },
    "tw": {
-    "summary": "藝俊和諾亞唸到有人問當VLAST練習生4年有什麼特殊能力",
+    "summary": "有人問4年期滿的練習生有什麼特殊能力，諾亞說藝俊得到的是嘴巴會冒泡泡的能力",
     "keywords": [
-     "VLAST",
-     "練習生 4 年",
-     "特殊能力"
+     "練習生4年",
+     "泡泡"
     ],
     "queries": [
-     "藝俊 VLAST 練習生 4 年",
-     "藝俊 VLAST 特殊能力"
+     "諾亞 練習生4年",
+     "諾亞 泡泡"
     ]
    }
   },

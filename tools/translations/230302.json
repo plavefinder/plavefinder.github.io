@@ -274,6 +274,43 @@
    }
   },
   {
+   "start": 912,
+   "ko": "노아가 데뷔 앨범 수록곡 가사에 은호의 머리 색깔이 나온다며 회색 하얀색 빛을 스포한다",
+   "ja": {
+    "summary": "ノアが、デビューアルバムの収録曲の歌詞にウノの髪の色が出てくるとネタバレする",
+    "keywords": [
+     "ネタバレ",
+     "髪の色"
+    ],
+    "queries": [
+     "ノア ネタバレ",
+     "ノア 髪の色"
+    ]
+   },
+   "en": {
+    "summary": "Noah spoils that Eunho’s hair color shows up in the lyrics of a track on their debut album",
+    "keywords": [
+     "spoiler",
+     "hair color"
+    ],
+    "queries": [
+     "Noah spoiler",
+     "Noah hair color"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞劇透出道專輯收錄曲的歌詞裡會出現銀虎的髮色",
+    "keywords": [
+     "劇透",
+     "髮色"
+    ],
+    "queries": [
+     "諾亞 劇透",
+     "諾亞 髮色"
+    ]
+   }
+  },
+  {
    "start": 1035,
    "ko": "노아가 초등학생 때부터 춤을 좋아해 팝핀과 비보이를 했던 게 몸에 남아 있다고 한다",
    "ja": {
@@ -394,6 +431,43 @@
    }
   },
   {
+   "start": 1205,
+   "ko": "노아가 그렇게 잘 이끌어 줬는데도 하민이 예라인에 섰다며 섭섭해한다",
+   "ja": {
+    "summary": "あんなに面倒を見たのにハミンがイェラインについたと、ノアが寂しがる",
+    "keywords": [
+     "ノライン",
+     "イェライン"
+    ],
+    "queries": [
+     "ノア ノライン",
+     "ノア イェライン"
+    ]
+   },
+   "en": {
+    "summary": "Noah is hurt that after all his guidance, Hamin sided with the Ye line",
+    "keywords": [
+     "No line",
+     "Ye line"
+    ],
+    "queries": [
+     "Noah No line",
+     "Noah Ye line"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說明明那麼照顧河玟，他卻選了藝line，覺得好受傷",
+    "keywords": [
+     "諾line",
+     "藝line"
+    ],
+    "queries": [
+     "諾亞 諾line",
+     "諾亞 藝line"
+    ]
+   }
+  },
+  {
    "start": 1310,
    "ko": "은호가 어릴 때 크레이지 아케이드 아이디가 지존작살이었다고 한다",
    "ja": {
@@ -430,6 +504,43 @@
     "queries": [
      "銀虎 爆爆王 JijonJaksal",
      "銀虎 爆爆王 遊戲帳號"
+    ]
+   }
+  },
+  {
+   "start": 1363,
+   "ko": "은호가 도라인을 만들려다 발음이 도라이 같다는 말에 노아와 백호라인으로 이름을 바꾼다",
+   "ja": {
+    "summary": "ウノが「ドライン」を作ろうとするが、変人という言葉に聞こえてしまい、ノアと「ペッコライン」に変える",
+    "keywords": [
+     "ペッコライン",
+     "ダジャレ"
+    ],
+    "queries": [
+     "ウノ ペッコライン",
+     "ウノ ダジャレ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho wants a “Do line,” but it sounds like “dorai” (weirdo), so he and Noah settle on “Baekho line”",
+    "keywords": [
+     "Baekho line",
+     "pun"
+    ],
+    "queries": [
+     "Eunho Baekho line",
+     "Eunho pun"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎想組「Do line」，唸起來卻像韓文的「瘋子」，便和諾亞改名叫「白虎line」",
+    "keywords": [
+     "白虎line",
+     "諧音"
+    ],
+    "queries": [
+     "銀虎 白虎line",
+     "銀虎 諧音"
     ]
    }
   },
@@ -515,76 +626,75 @@
   },
   {
    "start": 1813,
-   "ko": "노아와 은호가 노르신 콘셉트에 맞춰 옛 노래 월드컵을 준비한다",
+   "ko": "은호가 노르신 콘셉트에 맞춰 7080 노래 월드컵을 준비하자 노아가 자기는 MZ라 옛날 노래를 잘 모른다고 한다",
    "ja": {
-    "summary": "ノアとウノ、ノルシンに合わせ懐メロ対決を準備",
+    "summary": "ウノがノルシンに合わせて7080ソングのワールドカップを用意するが、ノアは自分はMZ世代だから昔の曲はよく知らないと言う",
     "keywords": [
-     "ノルシン",
-     "名曲トーナメント"
+     "懐メロ",
+     "ノルシン"
     ],
     "queries": [
-     "ノア ノルシン 名曲トーナメント",
+     "ノア 懐メロ",
      "ノア ノルシン"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho set up an oldies tournament to suit Noreushin",
+    "summary": "Eunho preps an oldies World Cup for “Noreushin,” but Noah insists he’s Gen MZ and barely knows old songs",
     "keywords": [
-     "oldies tournament",
-     "Noreushin",
-     "Classic songs"
+     "oldies",
+     "Noreushin"
     ],
     "queries": [
-     "Noah oldies tournament Noreushin",
-     "Noah oldies tournament Classic songs"
+     "Noah oldies",
+     "Noah Noreushin"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎配合Noreushin人設準備老歌世界盃",
+    "summary": "銀虎配合Noreushin設定準備了7080老歌世界盃，諾亞卻說自己是MZ世代，不太懂老歌",
     "keywords": [
-     "Noreushin",
-     "經典歌曲"
+     "老歌",
+     "Noreushin"
     ],
     "queries": [
-     "諾亞 Noreushin 經典歌曲",
+     "諾亞 老歌",
      "諾亞 Noreushin"
     ]
    }
   },
   {
    "start": 1967,
-   "ko": "노아와 은호가 의상 색이 이상해졌다는 제보를 확인한다",
+   "ko": "노아의 옷이 크로마키 색과 비슷해 투명해지자 노아가 오늘은 시스루로 가겠다고 한다",
    "ja": {
-    "summary": "ノアとウノ、衣装の色が変だという表示異常を確認",
+    "summary": "ノアの服がクロマキーの色に近くて透けてしまい、今日はシースルーで行くと言う",
     "keywords": [
-     "衣装の色",
-     "表示異常"
+     "クロマキー",
+     "シースルー"
     ],
     "queries": [
-     "ノア 衣装の色 表示異常",
-     "ノア 衣装の色"
+     "ノア クロマキー",
+     "ノア シースルー"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho check reports of odd colors on their outfits",
+    "summary": "Noah’s outfit matches the green screen and turns see-through, so he declares today’s look sheer",
     "keywords": [
-     "odd colors",
-     "outfits"
+     "green screen",
+     "see-through"
     ],
     "queries": [
-     "Noah odd colors outfits",
-     "Noah odd colors"
+     "Noah green screen",
+     "Noah see-through"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎查看觀眾反映的服裝變色問題",
+    "summary": "諾亞的衣服和去背色太接近而變透明，他說今天就走透視風",
     "keywords": [
-     "服裝",
-     "變色"
+     "去背",
+     "透視"
     ],
     "queries": [
-     "諾亞 服裝 變色",
-     "諾亞 服裝"
+     "諾亞 去背",
+     "諾亞 透視"
     ]
    }
   },
@@ -778,38 +888,38 @@
   },
   {
    "start": 2656,
-   "ko": "노아와 은호가 빠르게 말하는 부분을 듣고 챔피언인지 확인한다",
+   "ko": "노아와 은호가 김건모의 잘못된 만남을 떠올리려다 자꾸 싸이의 챔피언을 부른다",
    "ja": {
-    "summary": "ノアとウノ、早口の部分で『Champion』か確認",
+    "summary": "ノアとウノがキム・ゴンモの「間違った出会い」を思い出そうとして、PSYの「チャンピオン」を歌ってしまう",
     "keywords": [
-     "早口",
-     "Champion"
+     "間違った出会い",
+     "チャンピオン"
     ],
     "queries": [
-     "ノア 早口 Champion",
-     "ノア 早口"
+     "ノア 間違った出会い",
+     "ノア チャンピオン"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho recognize the fast part and check if it’s Champion",
+    "summary": "Noah and Eunho try to recall Kim Gun-mo’s “Wrongful Encounter” but keep singing PSY’s “Champion”",
     "keywords": [
-     "fast part",
+     "Wrongful Encounter",
      "Champion"
     ],
     "queries": [
-     "Noah fast part Champion",
-     "Noah fast part"
+     "Noah Wrongful Encounter",
+     "Noah Champion"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎聽到快嘴橋段，確認是不是Champion",
+    "summary": "諾亞和銀虎想回想金建模的〈錯誤的相遇〉，卻一直唱成PSY的〈Champion〉",
     "keywords": [
-     "快嘴",
+     "錯誤的相遇",
      "Champion"
     ],
     "queries": [
-     "諾亞 快嘴 Champion",
-     "諾亞 快嘴"
+     "諾亞 錯誤的相遇",
+     "諾亞 Champion"
     ]
    }
   },
@@ -1793,9 +1903,9 @@
   },
   {
    "start": 5508,
-   "ko": "노아와 은호가 하기 싫어도 꼭 해야 하는 일이라면 어떻게 버틸지 답한다",
+   "ko": "노아가 얻고 싶은 게 있으면 하기 싫은 일도 해야 하고, 얻을 게 없으면 안 해도 된다고 답한다",
    "ja": {
-    "summary": "ノアとウノ、やりたくない仕事が必須ならどう乗り切るか回答",
+    "summary": "ノアが、手に入れたいものがあるなら嫌なことでもやるべきで、何もないならやらなくていいと答える",
     "keywords": [
      "やりたくない仕事",
      "乗り切る",
@@ -1807,7 +1917,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Eunho discuss getting through unwanted tasks that can’t be avoided",
+    "summary": "Noah says if it gets you something you want, do the thing you hate, and if it gets you nothing, skip it",
     "keywords": [
      "getting through",
      "unwanted tasks",
@@ -1819,7 +1929,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎回答如何撐過非做不可又不想做的事",
+    "summary": "諾亞說，有想得到的東西，討厭的事也得做；什麼都得不到的話就不用做",
     "keywords": [
      "撐過",
      "不想做的事",
@@ -1833,41 +1943,38 @@
   },
   {
    "start": 5619,
-   "ko": "노아와 은호가 세상이 너무 빨리 변해 따라가기 힘들다는 고민을 읽는다",
+   "ko": "세상이 너무 빨리 변해 힘들다는 고민에 은호가 억지로 따라가지 말고 자기 페이스를 찾으라고 한다",
    "ja": {
-    "summary": "ノアとウノ、変化が速い世の中についていけないという悩みを読む",
+    "summary": "世の中の変化が速すぎてつらいという悩みに、ウノが無理についていかず自分のペースを見つけてと言う",
     "keywords": [
-     "変化が速い",
-     "ついていけない",
-     "お悩み相談"
+     "変化",
+     "マイペース"
     ],
     "queries": [
-     "ノア 変化が速い ついていけない",
-     "ノア 変化が速い お悩み相談"
+     "ウノ 変化",
+     "ウノ マイペース"
     ]
    },
    "en": {
-    "summary": "Noah and Eunho read about struggling to keep up with a fast-changing world",
+    "summary": "To a fan worn out by how fast the world changes, Eunho says not to chase it and to find your own pace",
     "keywords": [
-     "keep up",
-     "fast-changing world",
-     "Advice corner"
+     "change",
+     "own pace"
     ],
     "queries": [
-     "Noah keep up fast-changing world",
-     "Noah keep up Advice corner"
+     "Eunho change",
+     "Eunho own pace"
     ]
    },
    "tw": {
-    "summary": "諾亞和銀虎唸出世界變化太快讓人跟不上的困擾",
+    "summary": "粉絲煩惱世界變化太快，銀虎說不必勉強跟上，找到自己的步調就好",
     "keywords": [
-     "變化太快",
-     "跟不上",
-     "解憂單元"
+     "變化",
+     "自己的步調"
     ],
     "queries": [
-     "諾亞 變化太快 跟不上",
-     "諾亞 變化太快 解憂單元"
+     "銀虎 變化",
+     "銀虎 自己的步調"
     ]
    }
   },
@@ -1948,6 +2055,43 @@
     "queries": [
      "諾亞 職場人際關係 離職",
      "諾亞 職場人際關係 解憂單元"
+    ]
+   }
+  },
+  {
+   "start": 5923,
+   "ko": "운동이 싫다는 팬에게 노아가 샌드백을 상사라고 생각하고 치라고 하자 은호가 그것도 운동 아니냐고 한다",
+   "ja": {
+    "summary": "運動が嫌いなファンにノアがサンドバッグを上司だと思って殴ってと勧め、ウノがそれも運動ではとつっこむ",
+    "keywords": [
+     "サンドバッグ",
+     "上司"
+    ],
+    "queries": [
+     "ノア サンドバッグ",
+     "ノア 上司"
+    ]
+   },
+   "en": {
+    "summary": "Noah tells a fan who hates exercise to punch a sandbag as if it’s their boss, and Eunho asks if that isn’t exercise",
+    "keywords": [
+     "sandbag",
+     "boss"
+    ],
+    "queries": [
+     "Noah sandbag",
+     "Noah boss"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲說討厭運動，諾亞建議把沙包當主管來打，銀虎問這不也是運動嗎",
+    "keywords": [
+     "沙包",
+     "主管"
+    ],
+    "queries": [
+     "諾亞 沙包",
+     "諾亞 主管"
     ]
    }
   },

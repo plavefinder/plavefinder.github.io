@@ -366,41 +366,38 @@
   },
   {
    "start": 785,
-   "ko": "밤비와 하민이 일교차를 낮과 밤이 크게 다른 거라고 설명한다",
+   "ko": "일교차를 이야기하던 밤비가 자기도 낮과 밤의 온도가 다르다며 밤비는 일교차가 심하다는 속담을 만든다",
    "ja": {
-    "summary": "バンビとハミン、寒暖差は昼と夜の気温が大きく違うことと解説",
+    "summary": "寒暖差の話から、バンビが自分も昼と夜の温度が違うと言い、「バンビは寒暖差が激しい」ということわざを作る",
     "keywords": [
      "寒暖差",
-     "昼と夜",
-     "春の天気"
+     "ことわざ"
     ],
     "queries": [
-     "バンビ 寒暖差 昼と夜",
-     "バンビ 寒暖差 春の天気"
+     "バンビ 寒暖差",
+     "バンビ ことわざ"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin explain a temperature swing between day and night",
+    "summary": "Talking about day-night temperature swings, Bamby says he has them too and coins the proverb “Bamby runs hot and cold”",
     "keywords": [
-     "temperature swing",
-     "day and night",
-     "Spring weather"
+     "temperature swings",
+     "proverb"
     ],
     "queries": [
-     "Bamby temperature swing day and night",
-     "Bamby temperature swing Spring weather"
+     "Bamby temperature swings",
+     "Bamby proverb"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟解釋日夜溫差就是白天和晚上氣溫差很多",
+    "summary": "聊到日夜溫差，斑比說自己白天和晚上溫度也不同，還自創「斑比溫差很大」這句俗語",
     "keywords": [
      "日夜溫差",
-     "白天和晚上",
-     "春天天氣"
+     "俗語"
     ],
     "queries": [
-     "斑比 日夜溫差 白天和晚上",
-     "斑比 日夜溫差 春天天氣"
+     "斑比 日夜溫差",
+     "斑比 俗語"
     ]
    }
   },
@@ -486,121 +483,149 @@
   },
   {
    "start": 1084,
-   "ko": "밤비와 하민이 운동 동작을 보고 잘못 배운 것 같다고 지적한다",
+   "ko": "댓글을 빨리 읽으려고 속독을 배웠다는 밤비가 하민의 단어만 읽는 방법은 늦독이라고 한다",
    "ja": {
-    "summary": "バンビとハミン、運動フォームを見て覚え間違いを疑う",
+    "summary": "コメントを速く読むため速読を習ったというバンビが、単語だけ拾うハミンの読み方は「遅読」だと言う",
     "keywords": [
-     "運動フォーム",
-     "覚え間違い",
-     "運動"
+     "速読",
+     "コメント"
     ],
     "queries": [
-     "バンビ 運動フォーム 覚え間違い",
-     "バンビ 運動 覚え間違い"
+     "バンビ 速読",
+     "バンビ コメント"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin suspect the exercise technique was learned incorrectly",
+    "summary": "Bamby says he learned speed-reading for the comments and calls Hamin’s word-by-word method “slow-reading”",
     "keywords": [
-     "exercise technique",
-     "learned incorrectly",
-     "Workout"
+     "speed-reading",
+     "comments"
     ],
     "queries": [
-     "Bamby exercise technique learned incorrectly",
-     "Bamby exercise technique Workout"
+     "Bamby speed-reading",
+     "Bamby comments"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟看了運動姿勢覺得好像學錯了",
+    "summary": "斑比說為了看留言學了速讀，還說河玟只抓單字的方法是「慢讀」",
     "keywords": [
-     "運動姿勢",
-     "學錯了",
-     "運動"
+     "速讀",
+     "留言"
     ],
     "queries": [
-     "斑比 運動姿勢 學錯了",
-     "斑比 運動 學錯了"
+     "斑比 速讀",
+     "斑比 留言"
+    ]
+   }
+  },
+  {
+   "start": 1201,
+   "ko": "영통팬싸 연습에서 팬 역할을 맡은 하민에게 밤비가 밥 뭐 먹었냐고 먼저 물어 하민이 질문을 못 한다",
+   "ja": {
+    "summary": "ビデオ通話サイン会の練習でファン役のハミンに、バンビが先に「ごはん何食べた？」と聞き、ハミンが質問できない",
+    "keywords": [
+     "ビデオ通話サイン会",
+     "ファン役"
+    ],
+    "queries": [
+     "バンビ ビデオ通話サイン会",
+     "バンビ ファン役"
+    ]
+   },
+   "en": {
+    "summary": "In video-call practice, Bamby asks “fan” Hamin what he ate before Hamin can ask anything himself",
+    "keywords": [
+     "video-call fansign",
+     "role-play"
+    ],
+    "queries": [
+     "Bamby video-call fansign",
+     "Bamby role-play"
+    ]
+   },
+   "tw": {
+    "summary": "視訊簽售練習中，斑比搶先問扮粉絲的河玟吃了什麼，害河玟沒機會發問",
+    "keywords": [
+     "視訊簽售",
+     "扮粉絲"
+    ],
+    "queries": [
+     "斑比 視訊簽售",
+     "斑比 扮粉絲"
     ]
    }
   },
   {
    "start": 1245,
-   "ko": "밤비와 하민이 팬 역할도 연습해야 한다며 영상통화 상황극을 준비한다",
+   "ko": "영통팬싸를 연습하다 말문이 막힌 하민 대신 밤비가 팬 역할 시범을 보이지만 하민에게 말할 틈을 안 준다",
    "ja": {
-    "summary": "バンビとハミン、ファン役も練習しようとヨントンの寸劇を準備",
+    "summary": "ビデオ通話サイン会の練習で言葉に詰まったハミンに代わり、バンビがファン役の手本を見せるが、ハミンに話す隙を与えない",
     "keywords": [
-     "ファン役",
-     "ヨントン",
-     "ヨントン練習"
+     "ビデオ通話サイン会",
+     "ファン役"
     ],
     "queries": [
-     "バンビ ファン役 ヨントン",
-     "バンビ ファン役 ヨントン練習"
+     "バンビ ビデオ通話サイン会",
+     "バンビ ファン役"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin plan a video call skit to practice the fan role too",
+    "summary": "Hamin blanks while rehearsing for the video-call fansign, so Bamby plays the fan and barely lets him get a word in",
     "keywords": [
-     "video call skit",
-     "fan role",
-     "Video fansign practice"
+     "video-call fansign",
+     "role-play"
     ],
     "queries": [
-     "Bamby video call skit fan role",
-     "Bamby video call skit Video fansign practice"
+     "Bamby video-call fansign",
+     "Bamby role-play"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟準備視訊小劇場，連粉絲角色也要練",
+    "summary": "練習視訊簽售時河玟一時語塞，斑比改示範當粉絲，卻讓河玟完全插不上話",
     "keywords": [
-     "視訊小劇場",
-     "粉絲角色",
-     "視訊簽售練習"
+     "視訊簽售",
+     "扮粉絲"
     ],
     "queries": [
-     "斑比 視訊小劇場 粉絲角色",
-     "斑比 視訊小劇場 視訊簽售練習"
+     "斑比 視訊簽售",
+     "斑比 扮粉絲"
     ]
    }
   },
   {
    "start": 1381,
-   "ko": "밤비와 하민이 영상통화에 응모해 줘서 감사하다며 팬 사인회를 연습한다",
+   "ko": "은호가 도민준이라는 팬인 척 전화하자 밤비가 바쁜 일 없냐고 묻고 하민은 안 바빠 보인다며 끊으려 한다",
    "ja": {
-    "summary": "バンビとハミン、ビデオ通話サイン会の練習で応募へのお礼",
+    "summary": "ウノが「ト・ミンジュン」というファンのふりで電話してきて、バンビは忙しくないのかと聞き、ハミンは電話を切ろうとする",
     "keywords": [
-     "ビデオ通話サイン会",
-     "応募へのお礼",
-     "ヨントン練習"
+     "電話",
+     "ファンのふり"
     ],
     "queries": [
-     "バンビ ビデオ通話サイン会 応募へのお礼",
-     "バンビ ビデオ通話サイン会 ヨントン練習"
+     "ウノ 電話",
+     "ウノ ファンのふり"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin practice video fansigns by thanking applicants",
+    "summary": "Eunho calls pretending to be a fan named Do Minjun. Bamby asks if he’s got nothing to do, and Hamin tries to hang up",
     "keywords": [
-     "video fansigns",
-     "thanking applicants",
-     "Video fansign practice"
+     "phone call",
+     "fake fan"
     ],
     "queries": [
-     "Bamby video fansigns thanking applicants",
-     "Bamby video fansigns Video fansign practice"
+     "Eunho phone call",
+     "Eunho fake fan"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟練習視訊簽售時先感謝報名",
+    "summary": "銀虎假裝是粉絲「都敏俊」打電話來，斑比問他是不是很閒，河玟想趕快掛電話",
     "keywords": [
-     "視訊簽售",
-     "感謝報名",
-     "視訊簽售練習"
+     "電話",
+     "假裝粉絲"
     ],
     "queries": [
-     "斑比 視訊簽售 感謝報名",
-     "斑比 視訊簽售練習 感謝報名"
+     "銀虎 電話",
+     "銀虎 假裝粉絲"
     ]
    }
   },
@@ -688,43 +713,113 @@
    }
   },
   {
-   "start": 1783,
-   "ko": "밤비와 하민이 달에서 바퀴벌레가 더 강해진다는 상상을 한다",
+   "start": 1705,
+   "ko": "밤비가 갑자기 바퀴벌레다라고 외쳐 하민이 바닥을 살피는데 알고 보니 먼지였다",
    "ja": {
-    "summary": "バンビとハミン、月面で強くなるゴキブリを想像",
+    "summary": "バンビが突然「ゴキブリだ」と叫び、ハミンが床を気にするが、実はほこりだった",
     "keywords": [
-     "月面",
      "ゴキブリ",
-     "虫の話"
+     "ほこり"
     ],
     "queries": [
-     "バンビ 月面 ゴキブリ",
-     "バンビ 月面 虫の話"
+     "バンビ ゴキブリ",
+     "バンビ ほこり"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin imagine stronger cockroaches on the moon",
+    "summary": "Bamby suddenly yells “Cockroach!” and Hamin keeps checking the floor, but it was just dust",
     "keywords": [
-     "cockroaches",
-     "moon",
-     "Cockroach",
-     "Bug encounter"
+     "cockroach",
+     "dust"
     ],
     "queries": [
-     "Bamby cockroaches moon",
-     "Bamby Cockroach moon"
+     "Bamby cockroach",
+     "Bamby dust"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟想像蟑螂到月球會變更強",
+    "summary": "斑比突然大喊「有蟑螂」，河玟一直盯著地板看，結果只是灰塵",
     "keywords": [
      "蟑螂",
-     "月球",
-     "昆蟲"
+     "灰塵"
     ],
     "queries": [
-     "斑比 蟑螂 月球",
-     "斑比 蟑螂 昆蟲"
+     "斑比 蟑螂",
+     "斑比 灰塵"
+    ]
+   }
+  },
+  {
+   "start": 1783,
+   "ko": "밤비가 바퀴벌레가 달에서 세진다는 애니메이션 테라포마스를 설명하자 하민이 넘어가자고 한다",
+   "ja": {
+    "summary": "バンビがゴキブリが月で強くなるアニメ『テラフォーマーズ』を説明すると、ハミンが次に行こうと言う",
+    "keywords": [
+     "テラフォーマーズ",
+     "ゴキブリ"
+    ],
+    "queries": [
+     "バンビ テラフォーマーズ",
+     "バンビ ゴキブリ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby explains Terra Formars, an anime where cockroaches power up on the moon, and Hamin asks to move on",
+    "keywords": [
+     "Terra Formars",
+     "cockroach"
+    ],
+    "queries": [
+     "Bamby Terra Formars",
+     "Bamby cockroach"
+    ]
+   },
+   "tw": {
+    "summary": "斑比介紹蟑螂在月球變強的動畫《火星異種》，河玟馬上說跳過這話題",
+    "keywords": [
+     "火星異種",
+     "蟑螂"
+    ],
+    "queries": [
+     "斑比 火星異種",
+     "斑比 蟑螂"
+    ]
+   }
+  },
+  {
+   "start": 1810,
+   "ko": "오늘 고장 난 것 같다는 하민의 말에 밤비가 이건 고장이 아니라 밤비의 일교차라고 우긴다",
+   "ja": {
+    "summary": "今日は壊れているみたいと言うハミンに、バンビがこれは故障ではなく「バンビの寒暖差」だと言い張る",
+    "keywords": [
+     "寒暖差",
+     "故障"
+    ],
+    "queries": [
+     "バンビ 寒暖差",
+     "バンビ 故障"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says Bamby seems broken today, but Bamby insists it’s not a glitch, it’s his “temperature swing”",
+    "keywords": [
+     "temperature swings",
+     "glitch"
+    ],
+    "queries": [
+     "Bamby temperature swings",
+     "Bamby glitch"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說斑比今天好像故障了，斑比堅稱不是故障，是「斑比的溫差」",
+    "keywords": [
+     "溫差",
+     "故障"
+    ],
+    "queries": [
+     "斑比 溫差",
+     "斑比 故障"
     ]
    }
   },
@@ -852,78 +947,75 @@
   },
   {
    "start": 2036,
-   "ko": "하민이 최근 은호와 볼링을 쳤다고 한다",
+   "ko": "하민이 은호와 볼링을 쳤는데 잘하지는 않더라고 하자 밤비가 은호는 몸으로 하는 건 다 못한다고 한다",
    "ja": {
-    "summary": "ハミン、最近ウノとボウリングに出かけたと話す",
+    "summary": "ハミンがウノとボウリングをしたが上手くはなかったと言うと、バンビがウノは体を使うことは全部ダメだと言う",
     "keywords": [
      "ボウリング",
-     "出かけた",
-     "運動神経"
+     "運動オンチ"
     ],
     "queries": [
-     "ハミン ボウリング 出かけた",
-     "ハミン ボウリング 運動神経"
+     "ハミン ボウリング",
+     "ハミン 運動オンチ"
     ]
    },
    "en": {
-    "summary": "Hamin recently went bowling with Eunho",
+    "summary": "Hamin went bowling with Eunho and says he wasn’t great, and Bamby adds Eunho’s bad at anything physical",
     "keywords": [
      "bowling",
-     "outing",
-     "Athletic skills"
+     "uncoordinated"
     ],
     "queries": [
-     "Hamin bowling outing",
-     "Hamin bowling Athletic skills"
+     "Hamin bowling",
+     "Hamin uncoordinated"
     ]
    },
    "tw": {
-    "summary": "河玟最近跟銀虎出門打保齡球",
+    "summary": "河玟說跟銀虎去打保齡球，他打得不怎麼樣，斑比說銀虎只要用到身體的都不行",
     "keywords": [
-     "出門",
      "保齡球",
-     "運動細胞"
+     "運動白痴"
     ],
     "queries": [
-     "河玟 出門 保齡球",
-     "河玟 出門 運動細胞"
+     "河玟 保齡球",
+     "河玟 運動白痴"
     ]
    }
   },
   {
    "start": 2051,
-   "ko": "밤비와 하민이 왼발에 중심을 잡고 넘어지지 않는 자세를 보여 준다",
+   "ko": "하민이 볼링공을 굴린 뒤 왼발로 중심을 잡고 넘어지지 않는 자세를 보여 준다",
    "ja": {
-    "summary": "バンビとハミン、左足重心で転ばない姿勢を実演",
+    "summary": "ハミンがボウリングで投げた後、左足で重心を取って倒れないフォームを見せる",
     "keywords": [
-     "左足重心",
-     "転ばない"
+     "ボウリング",
+     "フォーム"
     ],
     "queries": [
-     "バンビ 左足重心 転ばない",
-     "バンビ 左足重心"
+     "ハミン ボウリング",
+     "ハミン フォーム"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin demonstrate balancing on the left foot without falling",
+    "summary": "Hamin shows his bowling form, balancing on his left foot without falling",
     "keywords": [
-     "balancing",
-     "left foot"
+     "bowling",
+     "form"
     ],
     "queries": [
-     "Bamby balancing left foot",
-     "Bamby balancing"
+     "Hamin bowling",
+     "Hamin form"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟示範重心放左腳才不會跌倒",
+    "summary": "河玟示範打保齡球時左腳站穩、不會跌倒的姿勢",
     "keywords": [
-     "重心放左腳",
-     "不會跌倒"
+     "保齡球",
+     "姿勢"
     ],
     "queries": [
-     "斑比 重心放左腳 不會跌倒",
-     "斑比 重心放左腳"
+     "河玟 保齡球",
+     "河玟 姿勢"
     ]
    }
   },
@@ -1074,6 +1166,43 @@
     "queries": [
      "斑比 60 分 獲勝",
      "斑比 60 分"
+    ]
+   }
+  },
+  {
+   "start": 2864,
+   "ko": "저스트댄스를 마친 밤비가 숨이 안 차다고 우기며 거짓말하는 사람이 제일 싫다고 한다",
+   "ja": {
+    "summary": "ジャストダンスを終えたバンビが息は切れていないと言い張り、嘘をつく人が大嫌いだと言う",
+    "keywords": [
+     "ジャストダンス",
+     "嘘"
+    ],
+    "queries": [
+     "バンビ ジャストダンス",
+     "バンビ 嘘"
+    ]
+   },
+   "en": {
+    "summary": "After Just Dance, Bamby claims he isn’t out of breath and says he really hates liars",
+    "keywords": [
+     "Just Dance",
+     "lying"
+    ],
+    "queries": [
+     "Bamby Just Dance",
+     "Bamby lying"
+    ]
+   },
+   "tw": {
+    "summary": "跳完《Just Dance》後，斑比硬說自己不喘，還說最討厭說謊的人",
+    "keywords": [
+     "Just Dance",
+     "說謊"
+    ],
+    "queries": [
+     "斑比 Just Dance",
+     "斑比 說謊"
     ]
    }
   },
@@ -1459,6 +1588,43 @@
    }
   },
   {
+   "start": 4208,
+   "ko": "당연하지 게임을 하자는 댓글에 밤비가 그 게임은 확실히 옛날 사람이라고 놀린다",
+   "ja": {
+    "summary": "「タンヨナジ（当然だよ）ゲーム」をしようというコメントに、バンビが絶対昔の人だとからかう",
+    "keywords": [
+     "昔のゲーム",
+     "コメント"
+    ],
+    "queries": [
+     "バンビ 昔のゲーム",
+     "バンビ コメント"
+    ]
+   },
+   "en": {
+    "summary": "A comment suggests the “Of Course” game, and Bamby teases that only an old-timer would bring that up",
+    "keywords": [
+     "old-school game",
+     "comment"
+    ],
+    "queries": [
+     "Bamby old-school game",
+     "Bamby comment"
+    ]
+   },
+   "tw": {
+    "summary": "有留言提議玩「當然囉」遊戲，斑比笑說這人肯定有點年紀",
+    "keywords": [
+     "懷舊遊戲",
+     "留言"
+    ],
+    "queries": [
+     "斑比 懷舊遊戲",
+     "斑比 留言"
+    ]
+   }
+  },
+  {
    "start": 4272,
    "ko": "밤비가 클레오파트라 게임을 하자고 한다",
    "ja": {
@@ -1698,41 +1864,75 @@
   },
   {
    "start": 4622,
-   "ko": "밤비와 하민이 예준은 테슬라가 잘 어울릴 것 같다고 한다",
+   "ko": "밤비와 하민이 예준에게는 테슬라가 어울린다고 하고 은호는 그냥 오토바이라며 자동차도 정해 주지 않는다",
    "ja": {
-    "summary": "バンビとハミン、イェジュンはテスラが似合うと車選び",
+    "summary": "バンビとハミンが、イェジュンにはテスラが似合うと言い、ウノはただのバイクだと車も決めてあげない",
     "keywords": [
      "テスラ",
-     "車選び",
-     "車のCM"
+     "バイク"
     ],
     "queries": [
-     "バンビ テスラ 車選び",
-     "バンビ テスラ 車のCM"
+     "バンビ テスラ",
+     "バンビ バイク"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin pick a Tesla as Yejun’s ideal car",
+    "summary": "Bamby and Hamin pick a Tesla for Yejun but give Eunho just a motorcycle, not even a car",
     "keywords": [
      "Tesla",
-     "car match",
-     "Car commercial"
+     "motorcycle"
     ],
     "queries": [
-     "Bamby Tesla car match",
-     "Bamby Tesla Car commercial"
+     "Bamby Tesla",
+     "Bamby motorcycle"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟幫藝俊選車，覺得他適合特斯拉",
+    "summary": "斑比和河玟說藝俊適合特斯拉，銀虎就騎機車，連車都不給",
     "keywords": [
-     "選車",
      "特斯拉",
-     "汽車廣告"
+     "機車"
     ],
     "queries": [
-     "斑比 選車 特斯拉",
-     "斑比 選車 汽車廣告"
+     "斑比 特斯拉",
+     "斑比 機車"
+    ]
+   }
+  },
+  {
+   "start": 4726,
+   "ko": "밤비가 롤스로이스 뒷자리에 타고 은호에게 운전을 맡기면 나쁜 사람도 불로 막아 줄 거라고 한다",
+   "ja": {
+    "summary": "バンビがロールスロイスの後部座席に乗り、ウノに運転させれば、悪い人も火で撃退してくれると言う",
+    "keywords": [
+     "ロールスロイス",
+     "火"
+    ],
+    "queries": [
+     "バンビ ロールスロイス",
+     "バンビ 火"
+    ]
+   },
+   "en": {
+    "summary": "Bamby wants the back seat of a Rolls-Royce with Eunho driving, since he could fend off bad guys with fire",
+    "keywords": [
+     "Rolls-Royce",
+     "fire"
+    ],
+    "queries": [
+     "Bamby Rolls-Royce",
+     "Bamby fire"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說想坐勞斯萊斯後座讓銀虎開車，遇到壞人還能用火擊退",
+    "keywords": [
+     "勞斯萊斯",
+     "火"
+    ],
+    "queries": [
+     "斑比 勞斯萊斯",
+     "斑比 火"
     ]
    }
   },
@@ -1929,44 +2129,38 @@
   },
   {
    "start": 5305,
-   "ko": "밤비가 하민의 TT 댄스를 요청한다",
+   "ko": "황새 게임에서 진 하민에게 밤비가 벌칙으로 애교 섞인 TT 댄스를 시킨다",
    "ja": {
-    "summary": "バンビ、ハミンにTTのダンスをリクエスト",
+    "summary": "コウノトリゲームに負けたハミンに、バンビが罰ゲームで愛嬌たっぷりのTTダンスをさせる",
     "keywords": [
      "TT",
-     "愛嬌",
-     "TTダンス",
-     "TWICE"
+     "罰ゲーム"
     ],
     "queries": [
-     "バンビ TT 愛嬌",
-     "バンビ TTダンス 愛嬌"
+     "ハミン TT",
+     "ハミン 罰ゲーム"
     ]
    },
    "en": {
-    "summary": "Bamby asks Hamin to dance to TT",
+    "summary": "Hamin loses the stork game, so Bamby makes him do a cute “TT” dance as his penalty",
     "keywords": [
      "TT",
-     "Aegyo",
-     "TT dance",
-     "TWICE"
+     "penalty"
     ],
     "queries": [
-     "Bamby TT Aegyo",
-     "Bamby TT dance Aegyo"
+     "Hamin TT",
+     "Hamin penalty"
     ]
    },
    "tw": {
-    "summary": "斑比請河玟跳舞，指定TT",
+    "summary": "河玟輸了鸛鳥遊戲，斑比罰他跳撒嬌版〈TT〉舞",
     "keywords": [
      "TT",
-     "撒嬌",
-     "TT 舞",
-     "TWICE"
+     "懲罰"
     ],
     "queries": [
-     "斑比 TT 撒嬌",
-     "斑比 TT 舞 撒嬌"
+     "河玟 TT",
+     "河玟 懲罰"
     ]
    }
   },
@@ -2013,39 +2207,75 @@
   },
   {
    "start": 5594,
-   "ko": "밤비와 하민이 황새도 춤도 잘하는 봉구는 못하는 게 뭐냐는 글을 읽는다",
+   "ko": "황새 게임도 춤도 잘하는 봉구가 못하는 게 뭐냐는 글에 키 크는 거라는 대답이 나온다",
    "ja": {
-    "summary": "バンビとハミン、コウノトリもダンスも得意なボングに苦手はあるのかという声を読む",
+    "summary": "コウノトリゲームもダンスも得意なボングの苦手なことは？という書き込みに、「背が伸びること」という答えが出る",
     "keywords": [
-     "こうのとり",
-     "二刀流"
+     "コウノトリゲーム",
+     "身長"
     ],
     "queries": [
-     "バンビ こうのとり 二刀流",
-     "バンビ こうのとり"
+     "バンビ コウノトリゲーム",
+     "バンビ 身長"
     ]
    },
    "en": {
-    "summary": "Bamby and Hamin read fans asking what Bonggu can’t do given his stork game and dance skills",
+    "summary": "A comment asks what Bonggu can’t do, being good at the stork game and dancing, and the answer is “being tall”",
     "keywords": [
      "stork game",
-     "dance skills",
-     "Double talent"
+     "height"
     ],
     "queries": [
-     "Bamby stork game dance skills",
-     "Bamby stork game Double talent"
+     "Bamby stork game",
+     "Bamby height"
     ]
    },
    "tw": {
-    "summary": "斑比和河玟唸到有人問Bonggu會玩鸛鳥又會跳舞，到底有什麼不會",
+    "summary": "留言問鸛鳥遊戲和跳舞都強的Bonggu有什麼不會，答案是「長高」",
     "keywords": [
-     "鸛鳥",
-     "雙重才華"
+     "鸛鳥遊戲",
+     "身高"
     ],
     "queries": [
-     "斑比 鸛鳥 雙重才華",
-     "斑比 鸛鳥"
+     "斑比 鸛鳥遊戲",
+     "斑比 身高"
+    ]
+   }
+  },
+  {
+   "start": 5619,
+   "ko": "하민이 팅팅땅땅 챌린지를 본 배구 선수 이름을 김현경이라고 잘못 말했다가 사과한다",
+   "ja": {
+    "summary": "ハミンが、ティンティンタンタンチャレンジをしていたバレー選手の名前をキム・ヒョンギョンと間違えて謝る",
+    "keywords": [
+     "チャレンジ",
+     "言い間違い"
+    ],
+    "queries": [
+     "ハミン チャレンジ",
+     "ハミン 言い間違い"
+    ]
+   },
+   "en": {
+    "summary": "Hamin gets volleyball star Kim Yeon-koung’s name wrong while talking about the Ting Ting Tang Tang challenge and apologizes",
+    "keywords": [
+     "challenge",
+     "slip of the tongue"
+    ],
+    "queries": [
+     "Hamin challenge",
+     "Hamin slip of the tongue"
+    ]
+   },
+   "tw": {
+    "summary": "河玟提到跳Ting Ting Tang Tang挑戰的排球選手時，把金軟景的名字說錯，連忙道歉",
+    "keywords": [
+     "挑戰",
+     "口誤"
+    ],
+    "queries": [
+     "河玟 挑戰",
+     "河玟 口誤"
     ]
    }
   },

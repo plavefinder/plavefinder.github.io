@@ -114,41 +114,76 @@
    }
   },
   {
-   "start": 379,
-   "ko": "밤비가 평양냉면보다 멋지다는 칭찬을 받고 슴슴하다는 표현을 따져 본다",
+   "start": 255,
+   "ko": "밤비가 사랑니 실밥까지 잘라 이제 사랑 같은 건 없는 상남자가 됐다고 한다",
    "ja": {
-    "summary": "バンビ、平壌冷麺よりかっこいいと言われ淡白の意味を考える",
+    "summary": "親知らずの抜糸も済ませたバンビが、もう愛なんてない男の中の男になったと言う",
     "keywords": [
-     "平壌冷麺",
-     "淡白",
-     "ピョンヤン冷麺"
+     "親知らず",
+     "抜糸"
     ],
     "queries": [
-     "バンビ 平壌冷麺 淡白",
-     "バンビ 平壌冷麺"
+     "バンビ 親知らず",
+     "バンビ 抜糸"
     ]
    },
    "en": {
-    "summary": "Bamby ponders what “mild” means after a fan calls him cooler than Pyongyang cold noodles",
+    "summary": "With his wisdom-tooth stitches out, Bamby says he’s done with love teeth and is now a real man",
     "keywords": [
-     "mild",
-     "Pyongyang cold noodles",
-     "Naengmyeon"
+     "wisdom teeth",
+     "stitches"
     ],
     "queries": [
-     "Bamby mild Pyongyang cold noodles",
-     "Bamby mild"
+     "Bamby wisdom teeth",
+     "Bamby stitches"
     ]
    },
    "tw": {
-    "summary": "斑比被誇比平壤冷麵帥，琢磨清淡的意思",
+    "summary": "斑比說智齒的縫線也拆了，從此沒有「愛的牙齒」，成了真男人",
     "keywords": [
-     "平壤冷麵",
-     "清淡"
+     "智齒",
+     "拆線"
     ],
     "queries": [
-     "斑比 平壤冷麵 清淡",
-     "斑比 平壤冷麵"
+     "斑比 智齒",
+     "斑比 拆線"
+    ]
+   }
+  },
+  {
+   "start": 373,
+   "ko": "밤비가 평양냉면 같은 사람이 되자가 좌우명이라며 슴슴하다는 사람은 진짜 맛을 모르는 거라고 한다",
+   "ja": {
+    "summary": "バンビが「平壌冷麺のような人になろう」が座右の銘で、薄味だと言う人は本当の味を知らないと言う",
+    "keywords": [
+     "平壌冷麺",
+     "座右の銘"
+    ],
+    "queries": [
+     "バンビ 平壌冷麺",
+     "バンビ 座右の銘"
+    ]
+   },
+   "en": {
+    "summary": "Bamby’s motto is “be like Pyongyang naengmyeon,” and he says anyone who calls it bland doesn’t know its true taste",
+    "keywords": [
+     "Pyongyang naengmyeon",
+     "motto"
+    ],
+    "queries": [
+     "Bamby Pyongyang naengmyeon",
+     "Bamby motto"
+    ]
+   },
+   "tw": {
+    "summary": "斑比說座右銘是「成為平壤冷麵般的人」，覺得清淡的人是還不懂真正的味道",
+    "keywords": [
+     "平壤冷麵",
+     "座右銘"
+    ],
+    "queries": [
+     "斑比 平壤冷麵",
+     "斑比 座右銘"
     ]
    }
   },
@@ -229,39 +264,39 @@
    }
   },
   {
-   "start": 782,
-   "ko": "밤비가 냉장고에 먹을 게 없나 서성이는 모습 같다는 말을 읽는다",
+   "start": 776,
+   "ko": "밤비가 직접 만든 도입부 안무를 보여 주자 냉장고 앞을 서성이는 것 같다는 말이 나와 회전목마라고 해명한다",
    "ja": {
-    "summary": "バンビ、冷蔵庫の前で食べ物探しをしているみたいという声を読む",
+    "summary": "バンビが自分で作ったイントロの振付を見せると、冷蔵庫の前をうろつくみたいと言われ、メリーゴーランドだと説明する",
     "keywords": [
-     "冷蔵庫",
-     "食べ物探し"
+     "振付",
+     "メリーゴーランド"
     ],
     "queries": [
-     "バンビ 冷蔵庫 食べ物探し",
-     "バンビ 冷蔵庫"
+     "バンビ 振付",
+     "バンビ メリーゴーランド"
     ]
    },
    "en": {
-    "summary": "Bamby reads that he looks like he’s hunting for food by the fridge",
+    "summary": "Bamby shows the intro choreo he made, but fans say it looks like pacing by the fridge, and he insists it’s a merry-go-round",
     "keywords": [
-     "hunting for food",
-     "fridge"
+     "choreography",
+     "merry-go-round"
     ],
     "queries": [
-     "Bamby hunting for food fridge",
-     "Bamby hunting for food"
+     "Bamby choreography",
+     "Bamby merry-go-round"
     ]
    },
    "tw": {
-    "summary": "斑比唸到有人說他像在冰箱前徘徊找吃的",
+    "summary": "斑比秀出自己編的前奏舞步，卻被說像在冰箱前徘徊，他解釋那是旋轉木馬",
     "keywords": [
-     "冰箱",
-     "找吃的"
+     "編舞",
+     "旋轉木馬"
     ],
     "queries": [
-     "斑比 冰箱 找吃的",
-     "斑比 冰箱"
+     "斑比 編舞",
+     "斑比 旋轉木馬"
     ]
    }
   },
@@ -340,6 +375,43 @@
    }
   },
   {
+   "start": 993,
+   "ko": "밤비가 손민수가 사람 이름이냐고 물었다가 따라 사는 걸 뜻한다는 말을 듣고 팬들에게 손민수하라고 한다",
+   "ja": {
+    "summary": "バンビがソン・ミンスは人の名前かと聞き、まね買いの意味だと知ると、ファンにどうぞまねしてと言う",
+    "keywords": [
+     "まね買い",
+     "新語"
+    ],
+    "queries": [
+     "バンビ まね買い",
+     "バンビ 新語"
+    ]
+   },
+   "en": {
+    "summary": "Bamby asks if Son Min-su is someone’s name, then learns it means copying purchases and tells fans to go ahead",
+    "keywords": [
+     "copying purchases",
+     "slang"
+    ],
+    "queries": [
+     "Bamby copying purchases",
+     "Bamby slang"
+    ]
+   },
+   "tw": {
+    "summary": "斑比問Son Min-su是人名嗎，知道是跟風買同款後，叫粉絲儘管跟",
+    "keywords": [
+     "跟風買同款",
+     "流行語"
+    ],
+    "queries": [
+     "斑比 跟風買同款",
+     "斑比 流行語"
+    ]
+   }
+  },
+  {
    "start": 1104,
    "ko": "밤비가 청청은 미안하다는 반응을 확인한다",
    "ja": {
@@ -373,6 +445,43 @@
     "queries": [
      "斑比 婉拒 全身牛仔",
      "斑比 婉拒"
+    ]
+   }
+  },
+  {
+   "start": 1125,
+   "ko": "쇼핑 중에 은호가 전화해 옷을 골라 주겠다고 하자 밤비가 네 스타일은 내 스타일이 아니라며 사양한다",
+   "ja": {
+    "summary": "買い物中にウノが電話で服を選んであげると言うが、バンビは君のスタイルは好みじゃないと断る",
+    "keywords": [
+     "電話",
+     "ショッピング"
+    ],
+    "queries": [
+     "バンビ 電話",
+     "バンビ ショッピング"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls mid-shopping to help pick clothes, but Bamby declines, saying Eunho’s style isn’t his",
+    "keywords": [
+     "phone call",
+     "shopping"
+    ],
+    "queries": [
+     "Bamby phone call",
+     "Bamby shopping"
+    ]
+   },
+   "tw": {
+    "summary": "購物途中銀虎打來說要幫忙挑衣服，斑比卻說你的風格不是我的菜而婉拒",
+    "keywords": [
+     "電話",
+     "購物"
+    ],
+    "queries": [
+     "斑比 電話",
+     "斑比 購物"
     ]
    }
   },
@@ -423,42 +532,39 @@
    }
   },
   {
-   "start": 1380,
-   "ko": "밤비가 예산 20만 원으로는 재킷 하나도 못 산다고 한다",
+   "start": 1360,
+   "ko": "이번에는 하민이 전화해 20만 원이면 많다고 하자 밤비가 그걸로는 재킷 하나도 못 산다고 한다",
    "ja": {
-    "summary": "バンビ、予算20万ウォンではジャケットすら買えないと話す",
+    "summary": "今度はハミンが電話してきて20万ウォンは多いと言い、バンビがジャケット一枚も買えないと返す",
     "keywords": [
-     "予算20万ウォン",
-     "ジャケット",
-     "買い物予算"
+     "電話",
+     "20万ウォン"
     ],
     "queries": [
-     "バンビ 予算20万ウォン ジャケット",
-     "バンビ 予算20万ウォン"
+     "バンビ 電話",
+     "バンビ 20万ウォン"
     ]
    },
    "en": {
-    "summary": "Bamby can’t even afford a jacket on a ₩200,000 budget",
+    "summary": "Now Hamin calls and says 200,000 won is a lot, and Bamby says it won’t even buy one jacket",
     "keywords": [
-     "jacket",
-     "₩200,000 budget",
-     "Shopping budget"
+     "phone call",
+     "200,000 won"
     ],
     "queries": [
-     "Bamby jacket ₩200,000 budget",
-     "Bamby jacket"
+     "Bamby phone call",
+     "Bamby 200,000 won"
     ]
    },
    "tw": {
-    "summary": "斑比預算20萬韓元連一件外套都買不起",
+    "summary": "這次換河玟打來說20萬韓元很多，斑比回說連一件外套都買不起",
     "keywords": [
-     "預算 20 萬韓元",
-     "外套",
-     "購物預算"
+     "電話",
+     "20萬韓元"
     ],
     "queries": [
-     "斑比 預算 20 萬韓元 外套",
-     "斑比 預算 20 萬韓元"
+     "斑比 電話",
+     "斑比 20萬韓元"
     ]
    }
   },
@@ -499,6 +605,43 @@
     "queries": [
      "斑比 15,000 韓元 2 萬韓元",
      "斑比 15,000 韓元"
+    ]
+   }
+  },
+  {
+   "start": 1461,
+   "ko": "하민이 쇼핑비 2만 원을 보태는 대신 방송이 끝나면 놀아 달라고 하자 밤비가 바쁘다며 피한다",
+   "ja": {
+    "summary": "ハミンが買い物代2万ウォンを出す代わりに配信後に遊んでと言うが、バンビは忙しいとかわす",
+    "keywords": [
+     "遊んで",
+     "2万ウォン"
+    ],
+    "queries": [
+     "ハミン 遊んで",
+     "ハミン 2万ウォン"
+    ]
+   },
+   "en": {
+    "summary": "Hamin offers 20,000 won if Bamby hangs out after the stream, and Bamby dodges, saying he’s busy",
+    "keywords": [
+     "hang out",
+     "20,000 won"
+    ],
+    "queries": [
+     "Hamin hang out",
+     "Hamin 20,000 won"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說贊助2萬韓元，換直播結束後陪他玩，斑比推說很忙",
+    "keywords": [
+     "陪我玩",
+     "2萬韓元"
+    ],
+    "queries": [
+     "河玟 陪我玩",
+     "河玟 2萬韓元"
     ]
    }
   },
@@ -1151,38 +1294,38 @@
   },
   {
    "start": 3407,
-   "ko": "밤비가 이 차림으로 데이트에 나오면 어떨지 묻는다",
+   "ko": "밤비가 고른 옷을 입고 데이트에 나오면 어떠냐고 묻자 팬들이 아는 척 금지, 손절이라고 답한다",
    "ja": {
-    "summary": "バンビ、このコーデでデートに来たらどうか質問",
+    "summary": "選んだ服でデートに来たらどうかとバンビが聞くと、ファンが「知らないふりして」「縁を切る」と答える",
     "keywords": [
-     "コーデ",
-     "デート"
+     "デート服",
+     "縁を切る"
     ],
     "queries": [
-     "バンビ コーデ デート",
-     "バンビ コーデ"
+     "バンビ デート服",
+     "バンビ 縁を切る"
     ]
    },
    "en": {
-    "summary": "Bamby asks how fans would feel about this outfit on a date",
+    "summary": "Bamby asks how fans would like his outfit on a date, and they reply “don’t act like you know me”",
     "keywords": [
-     "outfit",
-     "date"
+     "date outfit",
+     "don’t know you"
     ],
     "queries": [
-     "Bamby outfit date",
-     "Bamby outfit"
+     "Bamby date outfit",
+     "Bamby don’t know you"
     ]
    },
    "tw": {
-    "summary": "斑比問穿這套穿搭去約會如何",
+    "summary": "斑比問穿這身去約會如何，粉絲回「請裝不認識」「直接絕交」",
     "keywords": [
-     "穿搭",
-     "約會"
+     "約會穿搭",
+     "絕交"
     ],
     "queries": [
-     "斑比 穿搭 約會",
-     "斑比 穿搭"
+     "斑比 約會穿搭",
+     "斑比 絕交"
     ]
    }
   },
@@ -1557,6 +1700,43 @@
     "queries": [
      "斑比 玩鸛鳥 配伴舞",
      "斑比 後面跳舞 鸛鳥"
+    ]
+   }
+  },
+  {
+   "start": 4593,
+   "ko": "밤비가 황새 게임에서 목표 50을 넘어 63봉구까지 가고 숨도 안 쉬었다며 기뻐한다",
+   "ja": {
+    "summary": "バンビがコウノトリゲームで目標の50を超えて63ボングまで行き、息もしていなかったと喜ぶ",
+    "keywords": [
+     "コウノトリゲーム",
+     "63ボング"
+    ],
+    "queries": [
+     "バンビ コウノトリゲーム",
+     "バンビ 63ボング"
+    ]
+   },
+   "en": {
+    "summary": "Bamby blows past his goal of 50 in the stork game to hit “63 Bonggu,” saying he didn’t even breathe",
+    "keywords": [
+     "stork game",
+     "63 Bonggu"
+    ],
+    "queries": [
+     "Bamby stork game",
+     "Bamby 63 Bonggu"
+    ]
+   },
+   "tw": {
+    "summary": "斑比在鸛鳥遊戲突破目標50，走到63Bonggu，開心地說連呼吸都忘了",
+    "keywords": [
+     "鸛鳥遊戲",
+     "63Bonggu"
+    ],
+    "queries": [
+     "斑比 鸛鳥遊戲",
+     "斑比 63Bonggu"
     ]
    }
   },
@@ -1983,6 +2163,43 @@
     "queries": [
      "斑比 熊耳朵 姿勢",
      "斑比 熊耳朵 單人直播結尾"
+    ]
+   }
+  },
+  {
+   "start": 5945,
+   "ko": "밤비가 팬들의 부탁으로 태국어로 사랑한다는 말을 찾아 따라 하고 은호와 하민에게도 시켜 보라고 한다",
+   "ja": {
+    "summary": "ファンの頼みでバンビがタイ語の「愛してる」を調べてまねし、ウノとハミンにもやらせてと言う",
+    "keywords": [
+     "タイ語",
+     "愛してる"
+    ],
+    "queries": [
+     "バンビ タイ語",
+     "バンビ 愛してる"
+    ]
+   },
+   "en": {
+    "summary": "At fans’ request Bamby looks up “I love you” in Thai and tries it, then tells them to make Eunho and Hamin do it too",
+    "keywords": [
+     "Thai",
+     "I love you"
+    ],
+    "queries": [
+     "Bamby Thai",
+     "Bamby I love you"
+    ]
+   },
+   "tw": {
+    "summary": "斑比應粉絲要求查泰文「我愛你」跟著唸，還說也要讓銀虎和河玟試試",
+    "keywords": [
+     "泰文",
+     "我愛你"
+    ],
+    "queries": [
+     "斑比 泰文",
+     "斑比 我愛你"
     ]
    }
   },

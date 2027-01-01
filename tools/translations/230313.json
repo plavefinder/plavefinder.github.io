@@ -233,6 +233,43 @@
    }
   },
   {
+   "start": 935,
+   "ko": "예준이 데뷔 소감을 한마디로 표현하겠다며 Pixel world 가사인 현실이 됐어를 외친다",
+   "ja": {
+    "summary": "イェジュンがデビューの感想を一言で表すと言い、Pixel worldの歌詞「現実になった」と叫ぶ",
+    "keywords": [
+     "デビューの感想",
+     "Pixel world"
+    ],
+    "queries": [
+     "イェジュン デビューの感想",
+     "イェジュン Pixel world"
+    ]
+   },
+   "en": {
+    "summary": "Yejun sums up his debut in one line, shouting the Pixel world lyric “It became reality”",
+    "keywords": [
+     "debut",
+     "Pixel world"
+    ],
+    "queries": [
+     "Yejun debut",
+     "Yejun Pixel world"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說要用一句話表達出道感想，喊出〈Pixel world〉的歌詞「成為現實了」",
+    "keywords": [
+     "出道感想",
+     "Pixel world"
+    ],
+    "queries": [
+     "藝俊 出道感想",
+     "藝俊 Pixel world"
+    ]
+   }
+  },
+  {
    "start": 1110,
    "ko": "예준·밤비·하민이 곡과 앨범을 많이 내서 좋은 모습을 보여 주겠다고 다짐한다",
    "ja": {
@@ -355,6 +392,43 @@
    }
   },
   {
+   "start": 1306,
+   "ko": "멤버들이 뮤비 속 돌고래를 예준의 친구라며 특별 출연이라고 하고 밤비는 우영우 같다는 말을 들었다고 한다",
+   "ja": {
+    "summary": "MVのイルカはイェジュンの友達で特別出演だと言い、バンビは友人にウ・ヨンウみたいと言われたと話す",
+    "keywords": [
+     "イルカ",
+     "特別出演"
+    ],
+    "queries": [
+     "イェジュン イルカ",
+     "イェジュン 特別出演"
+    ]
+   },
+   "en": {
+    "summary": "They call the MV’s dolphin Yejun’s friend making a cameo, and Bamby says someone likened it to “Extraordinary Attorney Woo”",
+    "keywords": [
+     "dolphin",
+     "cameo"
+    ],
+    "queries": [
+     "Yejun dolphin",
+     "Yejun cameo"
+    ]
+   },
+   "tw": {
+    "summary": "大家說MV裡的海豚是藝俊的朋友特別客串，斑比說有人看了覺得像《非常律師禹英禑》",
+    "keywords": [
+     "海豚",
+     "客串"
+    ],
+    "queries": [
+     "藝俊 海豚",
+     "藝俊 客串"
+    ]
+   }
+  },
+  {
    "start": 1422,
    "ko": "예준·밤비·하민이 은호의 팔이 원래 이렇게 두꺼웠냐고 놀란다",
    "ja": {
@@ -388,6 +462,43 @@
     "queries": [
      "藝俊 手臂 粗壯",
      "藝俊 手臂"
+    ]
+   }
+  },
+  {
+   "start": 1518,
+   "ko": "뮤비에서 책 읽는 노아를 본 멤버들이 평소 책과 안 친하다며 헬스나 영양학 책일 거라고 놀린다",
+   "ja": {
+    "summary": "MVで本を読むノアを見て、普段は本と仲良くないからジムか栄養学の本だろうとからかう",
+    "keywords": [
+     "読書",
+     "栄養学"
+    ],
+    "queries": [
+     "イェジュン 読書",
+     "イェジュン 栄養学"
+    ]
+   },
+   "en": {
+    "summary": "Seeing Noah read in the MV, they tease that he’s no bookworm and it must be about fitness or nutrition",
+    "keywords": [
+     "reading",
+     "nutrition"
+    ],
+    "queries": [
+     "Yejun reading",
+     "Yejun nutrition"
+    ]
+   },
+   "tw": {
+    "summary": "看到MV裡諾亞在看書，成員笑說他平常和書不熟，那一定是健身或營養學的書",
+    "keywords": [
+     "看書",
+     "營養學"
+    ],
+    "queries": [
+     "藝俊 看書",
+     "藝俊 營養學"
     ]
    }
   },
@@ -467,9 +578,9 @@
   },
   {
    "start": 1745,
-   "ko": "예준·밤비·하민이 다리와 은호의 팔뚝 굵기를 비교한다",
+   "ko": "예준이 뮤비 속 밤비의 다리가 예쁘다고 하자 밤비가 은호 팔뚝보다 얇다며 하체 운동을 해도 안 커진다고 한다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、脚とウノの腕の太さを比較",
+    "summary": "イェジュンがMVのバンビの脚がきれいだと言うと、バンビはウノの腕より細いし、鍛えても太くならないと言う",
     "keywords": [
      "脚",
      "腕の太さ"
@@ -480,7 +591,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin compare leg size to Eunho’s arm thickness",
+    "summary": "Yejun admires Bamby’s legs in the MV, and Bamby says they’re thinner than Eunho’s arms and won’t grow however he trains",
     "keywords": [
      "leg size",
      "arm thickness"
@@ -491,7 +602,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟比較腿和銀虎的手臂粗細",
+    "summary": "藝俊誇MV裡斑比的腿很美，斑比說比銀虎的手臂還細，怎麼練都不會變粗",
     "keywords": [
      "腿",
      "手臂粗細"
@@ -659,38 +770,38 @@
   },
   {
    "start": 2250,
-   "ko": "예준·밤비·하민이 노아를 들어 올릴 때 근육 무게도 있지 않냐고 묻는다",
+   "ko": "예준이 노아가 생각보다 가볍다고 하자 가짜 근육이냐는 말이 나오고 노아가 압축 근육이라고 전해 온다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、ノアを持ち上げるときは筋肉の重さもあるのではと質問",
+    "summary": "イェジュンがノアは思ったより軽いと言うと偽の筋肉かという話になり、ノアから圧縮された筋肉だと連絡が来る",
     "keywords": [
-     "持ち上げる",
-     "筋肉の重さ"
+     "リフト",
+     "筋肉"
     ],
     "queries": [
-     "イェジュン 持ち上げる 筋肉の重さ",
-     "イェジュン 持ち上げる"
+     "イェジュン リフト",
+     "イェジュン 筋肉"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin ask about the weight of muscle when lifting Noah",
+    "summary": "Yejun says Noah is lighter than expected, jokes fly about fake muscles, and Noah messages that they’re just compressed",
     "keywords": [
-     "weight of muscle",
-     "lifting"
+     "lift",
+     "muscle"
     ],
     "queries": [
-     "Yejun weight of muscle lifting",
-     "Yejun weight of muscle"
+     "Yejun lift",
+     "Yejun muscle"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟問抬起諾亞時是不是還得算肌肉重量",
+    "summary": "藝俊說諾亞比想像中輕，大家笑說是假肌肉，諾亞傳訊說那是壓縮過的肌肉",
     "keywords": [
-     "抬起",
-     "肌肉重量"
+     "托舉",
+     "肌肉"
     ],
     "queries": [
-     "藝俊 抬起 肌肉重量",
-     "藝俊 抬起"
+     "藝俊 托舉",
+     "藝俊 肌肉"
     ]
    }
   },
@@ -733,38 +844,38 @@
   },
   {
    "start": 2324,
-   "ko": "하민이 안무 촬영을 마친 노아가 달려와 건넨 말을 재현한다",
+   "ko": "하민이 안무 촬영 때 힘을 딱 줬다고 자랑하는 노아의 다리가 후들거려 웃느라 못 할 뻔했다고 한다",
    "ja": {
-    "summary": "ハミン、撮影後にノアが駆け寄ってきた時の言葉を再現",
+    "summary": "振付撮影で「力をぐっと入れた」と自慢するノアの脚が震えていて、笑ってできなくなりそうだったとハミンが話す",
     "keywords": [
-     "撮影後",
-     "再現"
+     "振付撮影",
+     "脚の震え"
     ],
     "queries": [
-     "ハミン 撮影後 再現",
-     "ハミン 撮影後"
+     "ハミン 振付撮影",
+     "ハミン 脚の震え"
     ]
    },
    "en": {
-    "summary": "Hamin reenacts what Noah ran over to say after filming",
+    "summary": "Hamin recalls Noah bragging he’d locked in his strength while his legs shook, nearly making Hamin laugh through the shoot",
     "keywords": [
-     "reenacts",
-     "after filming"
+     "choreo shoot",
+     "shaky legs"
     ],
     "queries": [
-     "Hamin reenacts after filming",
-     "Hamin reenacts"
+     "Hamin choreo shoot",
+     "Hamin shaky legs"
     ]
    },
    "tw": {
-    "summary": "河玟重現諾亞拍完舞蹈跑來說的話",
+    "summary": "河玟說拍編舞時諾亞炫耀自己有出力，腿卻一直抖，害他笑到差點拍不下去",
     "keywords": [
-     "重現",
-     "拍完舞蹈"
+     "編舞拍攝",
+     "腿抖"
     ],
     "queries": [
-     "河玟 重現 拍完舞蹈",
-     "河玟 重現"
+     "河玟 編舞拍攝",
+     "河玟 腿抖"
     ]
    }
   },
@@ -806,39 +917,76 @@
    }
   },
   {
-   "start": 2555,
-   "ko": "예준이 원래 춤을 못 췄지만 이번 연습을 통해 달라졌다고 한다",
+   "start": 2431,
+   "ko": "예준과 밤비가 노아의 광배근이 가오리나 날다람쥐 같다고 하자 노아가 하체도 보디빌더급이라고 말해 달라고 연락한다",
    "ja": {
-    "summary": "イェジュン、ダンスが苦手だった自分が今回の練習で変化したと話す",
+    "summary": "ノアの広背筋がエイやモモンガみたいだと言うと、ノアから下半身もボディビルダー級だと言ってと連絡が来る",
     "keywords": [
-     "ダンスが苦手",
-     "練習で変化"
+     "広背筋",
+     "エイ"
     ],
     "queries": [
-     "イェジュン ダンスが苦手 練習で変化",
-     "イェジュン ダンスが苦手"
+     "イェジュン 広背筋",
+     "イェジュン エイ"
     ]
    },
    "en": {
-    "summary": "Yejun used to struggle with dance but sees progress from practice",
+    "summary": "Yejun and Bamby say Noah’s lats look like a stingray or flying squirrel, and Noah texts to add that his legs are bodybuilder level",
     "keywords": [
-     "struggle with dance",
-     "progress from practice"
+     "lats",
+     "stingray"
     ],
     "queries": [
-     "Yejun struggle with dance progress from practice",
-     "Yejun struggle with dance"
+     "Yejun lats",
+     "Yejun stingray"
     ]
    },
    "tw": {
-    "summary": "藝俊以前不擅長跳舞，經過這次練習有進步",
+    "summary": "藝俊和斑比說諾亞的背闊肌像魟魚或飛鼠，諾亞傳訊要他們補充說下半身也是健美選手等級",
     "keywords": [
-     "不擅長跳舞",
-     "練習有進步"
+     "背闊肌",
+     "魟魚"
     ],
     "queries": [
-     "藝俊 不擅長跳舞 練習有進步",
-     "藝俊 不擅長跳舞"
+     "藝俊 背闊肌",
+     "藝俊 魟魚"
+    ]
+   }
+  },
+  {
+   "start": 2555,
+   "ko": "예준이 연습 끝에 춤 멤버가 됐다며 오늘은 춤 1등부터 3등까지만 나온 거라고 우긴다",
+   "ja": {
+    "summary": "イェジュンが、練習の末にダンスメンバーになったから今日はダンスの1〜3位だけが出ているのだと言い張る",
+    "keywords": [
+     "ダンスライン",
+     "順位"
+    ],
+    "queries": [
+     "イェジュン ダンスライン",
+     "イェジュン 順位"
+    ]
+   },
+   "en": {
+    "summary": "Yejun claims practice made him a dance member and that today’s stream features only the top three dancers",
+    "keywords": [
+     "dance line",
+     "ranking"
+    ],
+    "queries": [
+     "Yejun dance line",
+     "Yejun ranking"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊堅稱自己練到變成舞蹈成員，今天直播只有舞技前三名出場",
+    "keywords": [
+     "舞蹈line",
+     "排名"
+    ],
+    "queries": [
+     "藝俊 舞蹈line",
+     "藝俊 排名"
     ]
    }
   },
@@ -880,6 +1028,43 @@
    }
   },
   {
+   "start": 2686,
+   "ko": "밤비가 안무 연습 중 점프하다 천장에 머리를 콩 부딪혀 혹이 났는데 하민은 그게 귀여웠다고 한다",
+   "ja": {
+    "summary": "バンビが振付練習でジャンプして天井に頭をぶつけ、たんこぶができたが、ハミンはそれがかわいかったと言う",
+    "keywords": [
+     "天井",
+     "たんこぶ"
+    ],
+    "queries": [
+     "バンビ 天井",
+     "バンビ たんこぶ"
+    ]
+   },
+   "en": {
+    "summary": "Bamby jumped so high in practice that he bonked his head on the ceiling, and Hamin admits it was cute",
+    "keywords": [
+     "ceiling",
+     "bump"
+    ],
+    "queries": [
+     "Bamby ceiling",
+     "Bamby bump"
+    ]
+   },
+   "tw": {
+    "summary": "斑比練舞跳起來撞到天花板腫了個包，河玟卻說那樣很可愛",
+    "keywords": [
+     "天花板",
+     "腫包"
+    ],
+    "queries": [
+     "斑比 天花板",
+     "斑比 腫包"
+    ]
+   }
+  },
+  {
    "start": 2816,
    "ko": "예준·밤비·하민이 막내의 어깨를 좀 접으라는 연락을 받는다",
    "ja": {
@@ -913,6 +1098,43 @@
     "queries": [
      "藝俊 忙內 肩膀",
      "藝俊 忙內"
+    ]
+   }
+  },
+  {
+   "start": 2951,
+   "ko": "노아가 전화로 데뷔 소감을 말하다가 은호와 자기가 빠지니 방송이 재미없다고 놀린다",
+   "ja": {
+    "summary": "ノアが電話でデビューの感想を語りつつ、ウノと自分がいないから配信が面白くないとからかう",
+    "keywords": [
+     "電話",
+     "デビューの感想"
+    ],
+    "queries": [
+     "ノア 電話",
+     "ノア デビューの感想"
+    ]
+   },
+   "en": {
+    "summary": "Noah calls in with his debut thoughts, then teases that the stream is no fun without him and Eunho",
+    "keywords": [
+     "phone call",
+     "debut"
+    ],
+    "queries": [
+     "Noah phone call",
+     "Noah debut"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞打電話說出道感想，還笑說少了他和銀虎直播就不好看",
+    "keywords": [
+     "電話",
+     "出道感想"
+    ],
+    "queries": [
+     "諾亞 電話",
+     "諾亞 出道感想"
     ]
    }
   },
@@ -953,6 +1175,43 @@
     "queries": [
      "諾亞 出道感想 泛淚的雙眼",
      "諾亞 出道感想"
+    ]
+   }
+  },
+  {
+   "start": 3187,
+   "ko": "하민이 예준의 엉덩이를 만진다는 댓글에 귀여워서라고 하자 예준이 귀여운 게 아니라 화가 나 있는 거라고 한다",
+   "ja": {
+    "summary": "ハミンがイェジュンのお尻を触っているというコメントに「かわいいから」と答え、イェジュンはかわいいのではなく仕上がっているのだと言う",
+    "keywords": [
+     "お尻",
+     "コメント"
+    ],
+    "queries": [
+     "イェジュン お尻",
+     "イェジュン コメント"
+    ]
+   },
+   "en": {
+    "summary": "A comment says Hamin is touching Yejun’s butt, and when Hamin says it’s cute, Yejun insists it’s not cute, it’s “pumped”",
+    "keywords": [
+     "butt",
+     "comment"
+    ],
+    "queries": [
+     "Yejun butt",
+     "Yejun comment"
+    ]
+   },
+   "tw": {
+    "summary": "留言說河玟在摸藝俊屁股，河玟說因為很可愛，藝俊堅持那不是可愛，是練得很結實",
+    "keywords": [
+     "屁股",
+     "留言"
+    ],
+    "queries": [
+     "藝俊 屁股",
+     "藝俊 留言"
     ]
    }
   },
@@ -1216,6 +1475,43 @@
    }
   },
   {
+   "start": 3993,
+   "ko": "파트 바꿔 부르기에서 하민이 노아 파트를 공기 70에 치즈 30으로 불러 본다",
+   "ja": {
+    "summary": "パートを入れ替えて歌い、ハミンがノアのパートを空気70にチーズ30で歌ってみる",
+    "keywords": [
+     "パート交換",
+     "物まね"
+    ],
+    "queries": [
+     "ハミン パート交換",
+     "ハミン 物まね"
+    ]
+   },
+   "en": {
+    "summary": "Swapping parts, Hamin takes on Noah’s lines with “70% air, 30% cheese”",
+    "keywords": [
+     "part swap",
+     "impression"
+    ],
+    "queries": [
+     "Hamin part swap",
+     "Hamin impression"
+    ]
+   },
+   "tw": {
+    "summary": "交換part唱歌時，河玟用「空氣70、起司30」的方式唱諾亞的part",
+    "keywords": [
+     "交換part",
+     "模仿"
+    ],
+    "queries": [
+     "河玟 交換part",
+     "河玟 模仿"
+    ]
+   }
+  },
+  {
    "start": 4135,
    "ko": "예준이 연습 과정에서 충돌이 없었다며 곡 작업과 안무의 역할 분담을 설명한다",
    "ja": {
@@ -1249,6 +1545,43 @@
     "queries": [
      "藝俊 歌曲創作 編舞分工",
      "藝俊 歌曲創作"
+    ]
+   }
+  },
+  {
+   "start": 4163,
+   "ko": "은호가 전화해 예준에게 왜 자기 랩을 그렇게 부르냐고 따지고 뮤비에서 밤비를 태우기 싫었다고 한다",
+   "ja": {
+    "summary": "ウノが電話でイェジュンになぜ自分のラップをあんなふうに歌うのと聞き、MVでバンビを乗せたくなかったと言う",
+    "keywords": [
+     "電話",
+     "ラップ"
+    ],
+    "queries": [
+     "ウノ 電話",
+     "ウノ ラップ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho calls to ask Yejun why he raps his part like that, then says he never wanted Bamby on his motorcycle in the MV",
+    "keywords": [
+     "phone call",
+     "rap"
+    ],
+    "queries": [
+     "Eunho phone call",
+     "Eunho rap"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎打來質問藝俊怎麼那樣唱他的rap，還說MV裡根本不想載斑比",
+    "keywords": [
+     "電話",
+     "rap"
+    ],
+    "queries": [
+     "銀虎 電話",
+     "銀虎 rap"
     ]
    }
   },
@@ -1290,44 +1623,76 @@
    }
   },
   {
-   "start": 4556,
-   "ko": "예준·밤비·하민이 막내 온 탑이라는 팬들의 반응을 읽는다",
+   "start": 4499,
+   "ko": "은호가 전화로 밤비를 봉구야라고 부르자 옆에 있던 노아가 형에게 그러면 안 된다며 팔 굽혀 펴기를 시킨다",
    "ja": {
-    "summary": "イェジュン・バンビ・ハミン、末っ子が頂点という反応を読む",
+    "summary": "ウノが電話でバンビを「ボング」と呼び捨てにし、隣のノアが兄さんにそれはだめだと腕立て伏せをさせる",
     "keywords": [
-     "末っ子",
-     "頂点",
-     "Maknae on top",
-     "末っ子最強"
+     "呼び捨て",
+     "腕立て伏せ"
     ],
     "queries": [
-     "イェジュン 末っ子 頂点",
-     "イェジュン 末っ子 Maknae on top"
+     "ウノ 呼び捨て",
+     "ウノ 腕立て伏せ"
     ]
    },
    "en": {
-    "summary": "Yejun, Bamby, and Hamin read fans’ “maknae on top” comments",
+    "summary": "Eunho calls Bamby just “Bonggu” over the phone, so Noah makes him do push-ups for disrespecting an older member",
     "keywords": [
-     "maknae on top",
-     "youngest in charge",
-     "youngest power"
+     "Bonggu",
+     "push-ups"
     ],
     "queries": [
-     "Yejun maknae on top reactions",
-     "Yejun youngest takes charge"
+     "Eunho Bonggu",
+     "Eunho push-ups"
     ]
    },
    "tw": {
-    "summary": "藝俊、斑比、河玟唸出粉絲說忙內站上頂點的留言",
+    "summary": "銀虎在電話裡直呼斑比「Bonggu啊」，旁邊的諾亞說不能這樣對哥哥，罰他做伏地挺身",
     "keywords": [
-     "忙內",
-     "站上頂點",
-     "Maknae on top",
-     "最強忙內"
+     "直呼名字",
+     "伏地挺身"
     ],
     "queries": [
-     "藝俊 忙內 站上頂點",
-     "藝俊 忙內 Maknae on top"
+     "銀虎 直呼名字",
+     "銀虎 伏地挺身"
+    ]
+   }
+  },
+  {
+   "start": 4556,
+   "ko": "노아가 하민은 갑자기 공중분해되는 마법이 있어서 자기도 잡기 힘들다며 막내 온탑을 인정한다",
+   "ja": {
+    "summary": "ノアが、ハミンは急に空中分解して消える魔法があるから自分でも押さえられないと、末っ子が一番強いと認める",
+    "keywords": [
+     "末っ子最強",
+     "魔法"
+    ],
+    "queries": [
+     "ノア 末っ子最強",
+     "ノア 魔法"
+    ]
+   },
+   "en": {
+    "summary": "Noah admits the youngest is on top, since Hamin’s vanish-into-thin-air magic makes him hard to rein in",
+    "keywords": [
+     "youngest on top",
+     "magic"
+    ],
+    "queries": [
+     "Noah youngest on top",
+     "Noah magic"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞承認老么最強，說河玟有突然在空中分解消失的魔法，連他也管不住",
+    "keywords": [
+     "老么最強",
+     "魔法"
+    ],
+    "queries": [
+     "諾亞 老么最強",
+     "諾亞 魔法"
     ]
    }
   },

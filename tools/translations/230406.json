@@ -123,42 +123,76 @@
    }
   },
   {
-   "start": 725,
-   "ko": "예준·노아·은호가 고개를 숙였다가 들며 웃는 동작과 허벅지에 힘을 주는 요령을 설명한다",
+   "start": 558,
+   "ko": "은호가 어장 관리를 해서 물고기가 된 기분이라던 노아가 입에서 거품이 나온 예준에게 물고기 맞다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、うつむいて顔を上げ笑顔になる動きと太ももに力を入れるコツを解説",
+    "summary": "ウノに「漁場管理」されて魚になった気分だと言うノアが、口から泡を出すイェジュンに「本当に魚だ」と言う",
     "keywords": [
-     "笑顔",
-     "太もも",
-     "ラジオ"
+     "魚",
+     "泡"
     ],
     "queries": [
-     "イェジュン 笑顔 太もも",
-     "イェジュン 笑顔 ラジオ"
+     "ノア 魚",
+     "ノア 泡"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho explain lifting a bowed head into a smile and tightening the thighs",
+    "summary": "Noah says Eunho is stringing them along like fish, then sees bubbles come out of Yejun’s mouth: “He really is a fish”",
     "keywords": [
-     "smile",
-     "thighs",
-     "Radio show"
+     "fish",
+     "bubbles"
     ],
     "queries": [
-     "Yejun smile thighs",
-     "Yejun smile Radio show"
+     "Noah fish",
+     "Noah bubbles"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎教大家低頭再抬頭微笑，還有大腿出力的訣竅",
+    "summary": "諾亞說被銀虎當魚養，看到藝俊嘴巴冒泡泡，就說他真的是魚",
     "keywords": [
-     "微笑",
-     "大腿出力",
-     "廣播"
+     "魚",
+     "泡泡"
     ],
     "queries": [
-     "藝俊 微笑 大腿出力",
-     "藝俊 微笑 廣播"
+     "諾亞 魚",
+     "諾亞 泡泡"
+    ]
+   }
+  },
+  {
+   "start": 725,
+   "ko": "노아가 포징은 무표정으로 땅을 보다가 고개를 들며 웃고 허벅지에 힘을 줘야 한다고 알려 준다",
+   "ja": {
+    "summary": "ノアが、ポージングは無表情で下を見てから顔を上げて笑い、太ももに力を入れると教える",
+    "keywords": [
+     "ポージング",
+     "笑顔"
+    ],
+    "queries": [
+     "ノア ポージング",
+     "ノア 笑顔"
+    ]
+   },
+   "en": {
+    "summary": "Noah teaches posing: look down with a blank face, then lift your head with a smile and flex your thighs",
+    "keywords": [
+     "posing",
+     "smile"
+    ],
+    "queries": [
+     "Noah posing",
+     "Noah smile"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞教大家擺姿勢的訣竅：先面無表情看地上，再抬頭微笑，大腿出力",
+    "keywords": [
+     "擺姿勢",
+     "微笑"
+    ],
+    "queries": [
+     "諾亞 擺姿勢",
+     "諾亞 微笑"
     ]
    }
   },
@@ -328,6 +362,43 @@
    }
   },
   {
+   "start": 1421,
+   "ko": "은호가 헬스 대신 노래 연습을 더 하면 안 되냐고 하자 노아가 아이돌은 피지컬이 더 중요하다고 한다",
+   "ja": {
+    "summary": "ウノが筋トレの代わりに歌の練習をしたいと言うと、ノアがアイドルはフィジカルの方が大事だと言う",
+    "keywords": [
+     "筋トレ",
+     "歌の練習"
+    ],
+    "queries": [
+     "ウノ 筋トレ",
+     "ウノ 歌の練習"
+    ]
+   },
+   "en": {
+    "summary": "Eunho asks to practice singing instead of lifting, but Noah insists an idol’s physique matters more",
+    "keywords": [
+     "workout",
+     "vocal practice"
+    ],
+    "queries": [
+     "Eunho workout",
+     "Eunho vocal practice"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎問能不能別健身改練歌，諾亞說偶像身材更重要",
+    "keywords": [
+     "健身",
+     "練歌"
+    ],
+    "queries": [
+     "銀虎 健身",
+     "銀虎 練歌"
+    ]
+   }
+  },
+  {
    "start": 1465,
    "ko": "노아가 다이얼을 돌리면 5kg에서 10kg, 15kg으로 바뀌는 응원봉을 제안한다",
    "ja": {
@@ -372,9 +443,9 @@
   },
   {
    "start": 1479,
-   "ko": "예준·노아·은호가 만우절 버전의 최대 무게가 12kg이란 말에 30kg은 돼야 한다고 한다",
+   "ko": "예준이 만우절 응원봉은 최대 12kg이었다고 하자 노아가 너무 적다며 30kg까지는 가야 한다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、エイプリルフール版の上限12kgに30kgは必要と主張",
+    "summary": "イェジュンがエイプリルフールのペンライトは最大12kgだったと言うと、ノアが軽すぎる、30kgは必要だと言う",
     "keywords": [
      "12kg",
      "30kg",
@@ -387,7 +458,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho want 30 kg instead of the April Fools’ maximum of 12 kg",
+    "summary": "Yejun says the April Fools’ light stick maxed out at 12 kg, and Noah says that’s too light and it should go up to 30",
     "keywords": [
      "30 kg",
      "12 kg",
@@ -400,7 +471,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎聽到愚人節版最重12公斤，覺得至少得30公斤",
+    "summary": "藝俊說愚人節手燈最重12公斤，諾亞嫌太輕，說至少要到30公斤",
     "keywords": [
      "12 公斤",
      "30 公斤",
@@ -674,6 +745,43 @@
     "queries": [
      "諾亞 舉不起來 下一項",
      "諾亞 舉不起來"
+    ]
+   }
+  },
+  {
+   "start": 2229,
+   "ko": "노아가 운동을 약하게 하면 하민 옆에서 밤비처럼 된다고 하자 은호가 밤비의 1패라고 한다",
+   "ja": {
+    "summary": "ノアが、筋トレをサボるとハミンの隣でバンビみたいになると言い、ウノが「バンビの1敗」と言う",
+    "keywords": [
+     "筋トレ",
+     "バンビ"
+    ],
+    "queries": [
+     "ノア 筋トレ",
+     "ノア バンビ"
+    ]
+   },
+   "en": {
+    "summary": "Noah warns that slacking at the gym would leave him looking like Bamby next to Hamin, and Eunho scores it as a loss for Bamby",
+    "keywords": [
+     "workout",
+     "Bamby"
+    ],
+    "queries": [
+     "Noah workout",
+     "Noah Bamby"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞說健身偷懶的話，站在河玟旁邊就會變成斑比那樣，銀虎說斑比輸一場",
+    "keywords": [
+     "健身",
+     "斑比"
+    ],
+    "queries": [
+     "諾亞 健身",
+     "諾亞 斑比"
     ]
    }
   },
@@ -1217,41 +1325,38 @@
   },
   {
    "start": 3228,
-   "ko": "노아가 쌍둥이자리와 물병자리가 최고의 궁합이라는 표를 보여 준다",
+   "ko": "노아가 쌍둥이자리와 물병자리는 최고의 궁합이라는 글을 길게 읽자 은호가 지식인 글을 복사해 온 거냐고 묻는다",
    "ja": {
-    "summary": "ノア、双子座と水瓶座が最高の相性という表を披露",
+    "summary": "ノアが双子座と水瓶座は最高の相性という文章を延々と読み、ウノがネットの知恵袋からコピペしたのかと聞く",
     "keywords": [
      "双子座",
-     "水瓶座",
-     "星座占い"
+     "コピペ"
     ],
     "queries": [
-     "ノア 双子座 水瓶座",
-     "ノア 双子座"
+     "ノア 双子座",
+     "ノア コピペ"
     ]
    },
    "en": {
-    "summary": "Noah shows a chart matching Gemini best with Aquarius",
+    "summary": "Noah reads a long passage on Gemini and Aquarius being a perfect match, and Eunho asks if he copied it off a Q&A site",
     "keywords": [
      "Gemini",
-     "Aquarius",
-     "Zodiac compatibility"
+     "copy and paste"
     ],
     "queries": [
-     "Noah Gemini Aquarius",
-     "Noah Gemini"
+     "Noah Gemini",
+     "Noah copy and paste"
     ]
    },
    "tw": {
-    "summary": "諾亞展示雙子座和水瓶座最配的表格",
+    "summary": "諾亞唸了一大段雙子座和水瓶座是最佳配對的文章，銀虎問他是不是從網路問答複製貼上的",
     "keywords": [
      "雙子座",
-     "水瓶座",
-     "星座配對"
+     "複製貼上"
     ],
     "queries": [
-     "諾亞 雙子座 水瓶座",
-     "諾亞 雙子座"
+     "諾亞 雙子座",
+     "諾亞 複製貼上"
     ]
    }
   },
@@ -1567,6 +1672,43 @@
    }
   },
   {
+   "start": 3840,
+   "ko": "예준이 예라인은 잘생긴 멤버로 구성된다고 하자 노아가 그럼 자기와 은호, 밤비는 못생긴 거냐고 따진다",
+   "ja": {
+    "summary": "イェジュンがイェラインはイケメンで構成されていると言うと、ノアが自分とウノとバンビはブサイクなのかと抗議する",
+    "keywords": [
+     "イェライン",
+     "イケメン"
+    ],
+    "queries": [
+     "ノア イェライン",
+     "ノア イケメン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun claims the Ye line is made up of handsome members, and Noah demands to know if he, Eunho and Bamby are ugly then",
+    "keywords": [
+     "Ye line",
+     "handsome"
+    ],
+    "queries": [
+     "Noah Ye line",
+     "Noah handsome"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說藝line由帥哥組成，諾亞反問那他、銀虎和斑比就是醜嗎",
+    "keywords": [
+     "藝line",
+     "帥哥"
+    ],
+    "queries": [
+     "諾亞 藝line",
+     "諾亞 帥哥"
+    ]
+   }
+  },
+  {
    "start": 3903,
    "ko": "예준이 은호만을 위한 애교를 한 달에 두 번 제공하겠다고 약속한다",
    "ja": {
@@ -1605,38 +1747,38 @@
   },
   {
    "start": 3976,
-   "ko": "예준·노아·은호가 남 리더가 엉덩이를 흔드는 애교를 보고 싶으냐고 묻는다",
+   "ko": "예준의 엉덩이 애교를 보고 싶냐는 노아의 질문에 은호가 주먹을 꽉 쥔 채 보고 싶다고 대답한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、ナムリーダーのお尻ふり愛嬌を見たいか質問",
+    "summary": "イェジュンのお尻ふり愛嬌が見たいかとノアに聞かれ、ウノが拳を握りしめて「見たいです」と答える",
     "keywords": [
      "お尻ふり",
      "愛嬌"
     ],
     "queries": [
-     "イェジュン お尻ふり 愛嬌",
-     "イェジュン お尻ふり"
+     "ウノ お尻ふり",
+     "ウノ 愛嬌"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho ask who wants Leader Nam’s butt-shaking aegyo",
+    "summary": "Noah asks if he wants to see Yejun’s butt-shaking aegyo, and Eunho says yes with his fists clenched",
     "keywords": [
      "butt-shaking",
      "aegyo"
     ],
     "queries": [
-     "Yejun butt-shaking aegyo",
-     "Yejun butt-shaking"
+     "Eunho butt-shaking",
+     "Eunho aegyo"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎問大家想不想看南隊長扭屁股撒嬌",
+    "summary": "諾亞問想不想看藝俊扭屁股撒嬌，銀虎緊握拳頭回答「想看」",
     "keywords": [
      "扭屁股",
      "撒嬌"
     ],
     "queries": [
-     "藝俊 扭屁股 撒嬌",
-     "藝俊 扭屁股"
+     "銀虎 扭屁股",
+     "銀虎 撒嬌"
     ]
    }
   },
@@ -1859,6 +2001,80 @@
     "queries": [
      "銀虎 問答題 了解程度",
      "銀虎 問答題"
+    ]
+   }
+  },
+  {
+   "start": 4436,
+   "ko": "너를 공부하고 갖고 싶다는 예준의 말에 무서워진 은호가 집에 가고 싶다고 한다",
+   "ja": {
+    "summary": "「君を勉強してる、手に入れたい」と言うイェジュンに怖くなったウノが、家に帰りたいと言う",
+    "keywords": [
+     "執着",
+     "家に帰りたい"
+    ],
+    "queries": [
+     "ウノ 執着",
+     "ウノ 家に帰りたい"
+    ]
+   },
+   "en": {
+    "summary": "Yejun says he studies Eunho because he wants him that badly, and a spooked Eunho says he wants to go home",
+    "keywords": [
+     "obsessed",
+     "going home"
+    ],
+    "queries": [
+     "Eunho obsessed",
+     "Eunho going home"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說自己在研究銀虎、很想得到他，銀虎嚇到說想回家",
+    "keywords": [
+     "執著",
+     "想回家"
+    ],
+    "queries": [
+     "銀虎 執著",
+     "銀虎 想回家"
+    ]
+   }
+  },
+  {
+   "start": 4506,
+   "ko": "은호의 어이없던 일 맞히기에서 노아는 벚꽃이 빨리 핀 것, 예준은 춤이 늘어 버린 것이라고 엉뚱하게 답한다",
+   "ja": {
+    "summary": "ウノがあきれた出来事を当てるクイズで、ノアは桜が早く咲いたこと、イェジュンは踊りが上達したことと見当違いな答えを言う",
+    "keywords": [
+     "クイズ",
+     "不正解"
+    ],
+    "queries": [
+     "ノア クイズ",
+     "ノア 不正解"
+    ]
+   },
+   "en": {
+    "summary": "Guessing what baffled Eunho lately, Noah says cherry blossoms blooming early and Yejun says his own dancing improving",
+    "keywords": [
+     "quiz",
+     "wrong answer"
+    ],
+    "queries": [
+     "Noah quiz",
+     "Noah wrong answer"
+    ]
+   },
+   "tw": {
+    "summary": "猜銀虎最近傻眼的事，諾亞答櫻花太早開，藝俊答舞技居然進步，全都答錯",
+    "keywords": [
+     "猜謎",
+     "答錯"
+    ],
+    "queries": [
+     "諾亞 猜謎",
+     "諾亞 答錯"
     ]
    }
   },
@@ -2093,6 +2309,117 @@
     "queries": [
      "諾亞 餓到沒力 打火機",
      "諾亞 餓到沒力"
+    ]
+   }
+  },
+  {
+   "start": 4957,
+   "ko": "노아가 은호의 무인도 준비물로 농사지을 벼 씨앗을 고르자 은호가 수확하기 전에 굶겠다고 한다",
+   "ja": {
+    "summary": "ノアがウノの無人島の持ち物に米作り用の種もみを選ぶと、ウノが収穫前に飢えてしまうと言う",
+    "keywords": [
+     "無人島",
+     "種もみ"
+    ],
+    "queries": [
+     "ノア 無人島",
+     "ノア 種もみ"
+    ]
+   },
+   "en": {
+    "summary": "Noah picks rice seeds for Eunho to farm on the deserted island, and Eunho says he’d starve before the harvest",
+    "keywords": [
+     "deserted island",
+     "rice seeds"
+    ],
+    "queries": [
+     "Noah deserted island",
+     "Noah rice seeds"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞替銀虎選了種田用的稻種帶去無人島，銀虎說還沒收成就餓死了",
+    "keywords": [
+     "無人島",
+     "稻種"
+    ],
+    "queries": [
+     "諾亞 無人島",
+     "諾亞 稻種"
+    ]
+   }
+  },
+  {
+   "start": 5011,
+   "ko": "밤비와 하민이 써 준 무인도 퀴즈 힌트가 엉뚱하자 은호가 밤비는 웃기려고 한 것 같다고 한다",
+   "ja": {
+    "summary": "バンビとハミンが書いた無人島クイズのヒントがでたらめで、ウノがバンビは笑わせようとしたみたいだと言う",
+    "keywords": [
+     "無人島",
+     "ヒント"
+    ],
+    "queries": [
+     "ウノ 無人島",
+     "ウノ ヒント"
+    ]
+   },
+   "en": {
+    "summary": "Bamby and Hamin’s hints for the island quiz make no sense, and Eunho thinks Bamby was just going for laughs",
+    "keywords": [
+     "deserted island",
+     "hints"
+    ],
+    "queries": [
+     "Eunho deserted island",
+     "Eunho hints"
+    ]
+   },
+   "tw": {
+    "summary": "斑比和河玟寫的無人島猜謎提示亂七八糟，銀虎覺得斑比只是想搞笑",
+    "keywords": [
+     "無人島",
+     "提示"
+    ],
+    "queries": [
+     "銀虎 無人島",
+     "銀虎 提示"
+    ]
+   }
+  },
+  {
+   "start": 5117,
+   "ko": "예준이 무인도에 칼을 가져가라고 하자 은호가 자기 턱이 칼이라고 하고 노아도 턱으로 썰면 되겠다고 맞장구친다",
+   "ja": {
+    "summary": "イェジュンが無人島に包丁をと言うと、ウノが自分のあごが包丁だと言い、ノアもあごで切ればいいと乗る",
+    "keywords": [
+     "無人島",
+     "あごのライン"
+    ],
+    "queries": [
+     "ウノ 無人島",
+     "ウノ あごのライン"
+    ]
+   },
+   "en": {
+    "summary": "Yejun suggests a knife for the island, Eunho points to his own sharp jaw, and Noah agrees he can slice with that",
+    "keywords": [
+     "deserted island",
+     "jawline"
+    ],
+    "queries": [
+     "Eunho deserted island",
+     "Eunho jawline"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊說無人島要帶刀，銀虎指著自己的下巴說就是刀，諾亞附和用下巴切就好",
+    "keywords": [
+     "無人島",
+     "下巴"
+    ],
+    "queries": [
+     "銀虎 無人島",
+     "銀虎 下巴"
     ]
    }
   },
@@ -2345,6 +2672,43 @@
    }
   },
   {
+   "start": 5412,
+   "ko": "은호의 잠버릇을 맞히는 문제에 노아가 자면서도 잘생긴 것이라고 답해 은호의 마음이 흔들린다",
+   "ja": {
+    "summary": "ウノの寝ぐせを当てる問題に、ノアが「寝ていてもイケメン」と答え、ウノの心が揺れる",
+    "keywords": [
+     "寝ぐせ",
+     "クイズ"
+    ],
+    "queries": [
+     "ノア 寝ぐせ",
+     "ノア クイズ"
+    ]
+   },
+   "en": {
+    "summary": "Asked about Eunho’s sleeping habit, Noah answers “being handsome in his sleep,” and Eunho starts to waver",
+    "keywords": [
+     "sleeping habit",
+     "quiz"
+    ],
+    "queries": [
+     "Noah sleeping habit",
+     "Noah quiz"
+    ]
+   },
+   "tw": {
+    "summary": "猜銀虎睡覺的習慣，諾亞答「睡著也很帥」，讓銀虎心動了",
+    "keywords": [
+     "睡覺習慣",
+     "猜謎"
+    ],
+    "queries": [
+     "諾亞 睡覺習慣",
+     "諾亞 猜謎"
+    ]
+   }
+  },
+  {
    "start": 5496,
    "ko": "노아가 지구 멸망 전날 팬들과 우주로 도망가는 것도 함께하는 거라며 정답이라고 주장한다",
    "ja": {
@@ -2452,6 +2816,43 @@
     "queries": [
      "銀虎 換職業 舞者",
      "銀虎 換職業"
+    ]
+   }
+  },
+  {
+   "start": 5599,
+   "ko": "은호가 팬카페에 처음 올린 글 제목이 안농 이쁜이들이라는 걸 노아가 맞힌다",
+   "ja": {
+    "summary": "ウノがファンカフェに初めて投稿した手紙のタイトル「アンノン、かわいこちゃんたち」をノアが当てる",
+    "keywords": [
+     "ファンカフェ",
+     "初投稿"
+    ],
+    "queries": [
+     "ノア ファンカフェ",
+     "ノア 初投稿"
+    ]
+   },
+   "en": {
+    "summary": "Noah correctly guesses that Eunho’s first fan cafe post was titled “Hiya, pretties”",
+    "keywords": [
+     "fan cafe",
+     "first post"
+    ],
+    "queries": [
+     "Noah fan cafe",
+     "Noah first post"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞猜中銀虎在粉絲咖啡館的第一篇文標題是「哈囉漂亮寶貝們」",
+    "keywords": [
+     "粉絲咖啡館",
+     "第一篇文"
+    ],
+    "queries": [
+     "諾亞 粉絲咖啡館",
+     "諾亞 第一篇文"
     ]
    }
   },
@@ -2608,6 +3009,43 @@
    }
   },
   {
+   "start": 5978,
+   "ko": "은호를 위해 노래한 예준의 세레나데에 오히려 은호의 심박수가 계속 떨어져 졸린 거냐는 말이 나온다",
+   "ja": {
+    "summary": "ウノのためのイェジュンのセレナーデで、逆にウノの心拍数が下がり続け、眠いのかとつっこまれる",
+    "keywords": [
+     "セレナーデ",
+     "心拍数"
+    ],
+    "queries": [
+     "イェジュン セレナーデ",
+     "イェジュン 心拍数"
+    ]
+   },
+   "en": {
+    "summary": "Yejun serenades Eunho, but Eunho’s heart rate just keeps dropping, so they ask if he’s sleepy",
+    "keywords": [
+     "serenade",
+     "heart rate"
+    ],
+    "queries": [
+     "Yejun serenade",
+     "Yejun heart rate"
+    ]
+   },
+   "tw": {
+    "summary": "藝俊為銀虎唱情歌，銀虎的心跳卻一直往下掉，被問是不是想睡了",
+    "keywords": [
+     "情歌",
+     "心跳"
+    ],
+    "queries": [
+     "藝俊 情歌",
+     "藝俊 心跳"
+    ]
+   }
+  },
+  {
    "start": 6115,
    "ko": "노아가 은호를 위한 두 번째 세레나데로 G-DRAGON의 그 XX를 준비한다",
    "ja": {
@@ -2688,78 +3126,75 @@
   },
   {
    "start": 6256,
-   "ko": "예준·노아·은호가 밤비에게 밤라인 대신 인라인스케이트나 타라고 농담한다",
+   "ko": "은호가 자기를 밤라인이라고 쓴 밤비에게 그냥 인라인스케이트나 타라고 전해 달라고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、バンビにバムラインよりインラインスケートと冗談",
+    "summary": "ウノが、自分をバムラインだと書いたバンビに「インラインスケートでも乗ってて」と伝えてほしいと言う",
     "keywords": [
      "バムライン",
      "インラインスケート"
     ],
     "queries": [
-     "イェジュン バムライン インラインスケート",
-     "イェジュン バムライン"
+     "ウノ バムライン",
+     "ウノ インラインスケート"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho tease Bamby to try inline skating instead of Bam line",
+    "summary": "Bamby listed Eunho as Bam line, so Eunho asks them to tell him to just go inline skating",
     "keywords": [
-     "inline skating",
-     "Bam line"
+     "Bam line",
+     "inline skating"
     ],
     "queries": [
-     "Yejun inline skating Bam line",
-     "Yejun inline skating"
+     "Eunho Bam line",
+     "Eunho inline skating"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎笑說斑比別搞 斑line，去溜直排輪",
+    "summary": "斑比把銀虎寫成斑line，銀虎請人轉告他乾脆去溜直排輪",
     "keywords": [
      "斑line",
      "直排輪"
     ],
     "queries": [
-     "藝俊 斑line 直排輪",
-     "藝俊 斑line"
+     "銀虎 斑line",
+     "銀虎 直排輪"
     ]
    }
   },
   {
    "start": 6320,
-   "ko": "예준·노아·은호가 하민과 통화하며 최근 파스타를 만들어 줬다는 말을 꺼낸다",
+   "ko": "전화로 연결된 하민에게 은호가 파스타를 해 주겠다고 하고 최근에도 한 번 해 줬다고 한다",
    "ja": {
-    "summary": "イェジュン・ノア・ウノ、ハミンとの電話で最近作ってあげたパスタの話に",
+    "summary": "電話に出たハミンに、ウノがパスタを作ってあげると言い、最近も一度作ってあげたと話す",
     "keywords": [
-     "電話",
      "パスタ",
-     "電話出演"
+     "電話"
     ],
     "queries": [
-     "イェジュン 電話 パスタ",
-     "イェジュン 電話"
+     "ウノ パスタ",
+     "ウノ 電話"
     ]
    },
    "en": {
-    "summary": "Yejun, Noah, and Eunho bring up recently making pasta on a call with Hamin",
+    "summary": "On the phone with Hamin, Eunho offers to make him pasta and says he made it for him recently",
     "keywords": [
      "pasta",
-     "call",
-     "Phone guest"
+     "phone call"
     ],
     "queries": [
-     "Yejun pasta call",
-     "Yejun pasta"
+     "Eunho pasta",
+     "Eunho phone call"
     ]
    },
    "tw": {
-    "summary": "藝俊、諾亞、銀虎跟河玟通電話時提到最近幫忙煮的義大利麵",
+    "summary": "銀虎在電話裡說要煮義大利麵給河玟吃，還說最近才煮過一次",
     "keywords": [
-     "通電話",
      "義大利麵",
-     "電話連線"
+     "電話"
     ],
     "queries": [
-     "藝俊 通電話 義大利麵",
-     "藝俊 通電話"
+     "銀虎 義大利麵",
+     "銀虎 電話"
     ]
    }
   },
@@ -2879,43 +3314,38 @@
   },
   {
    "start": 6583,
-   "ko": "은호가 고생한 두 형을 위해 마지막 노래를 준비했다고 한다",
+   "ko": "은호가 마무리송으로 다비치의 두사랑을 불러 두 형을 다 사랑한다고 하자 노아가 한강에 던질까라고 한다",
    "ja": {
-    "summary": "ウノ、頑張った兄二人のため最後の曲を用意したと話す",
+    "summary": "ウノが締めの曲にDAVICHIの「Two Lovers」を歌い、兄二人とも愛していると言うと、ノアが漢江に投げ込もうかと言う",
     "keywords": [
-     "最後の曲",
-     "兄への歌",
-     "セレナーデ対決"
+     "Two Lovers",
+     "DAVICHI"
     ],
     "queries": [
-     "ウノ 最後の曲 兄への歌",
-     "ウノ 最後の曲 セレナーデ対決"
+     "ウノ Two Lovers",
+     "ウノ DAVICHI"
     ]
    },
    "en": {
-    "summary": "Eunho prepared a closing song for the two older members’ hard work",
+    "summary": "Eunho closes with Davichi’s “Two Lovers” to say he loves both of them, and Noah suggests tossing him in the Han River",
     "keywords": [
-     "closing song",
-     "hard work",
-     "Song dedication",
-     "Serenade battle"
+     "Two Lovers",
+     "Davichi"
     ],
     "queries": [
-     "Eunho closing song hard work",
-     "Eunho closing song Song dedication"
+     "Eunho Two Lovers",
+     "Eunho Davichi"
     ]
    },
    "tw": {
-    "summary": "銀虎為辛苦的哥哥準備了最後一首歌",
+    "summary": "銀虎以Davichi的〈Two Lovers〉收尾，說兩位哥哥都愛，諾亞說要不要把他丟進漢江",
     "keywords": [
-     "辛苦的哥哥",
-     "最後一首歌",
-     "獻給哥哥的歌",
-     "小夜曲對決"
+     "Two Lovers",
+     "Davichi"
     ],
     "queries": [
-     "銀虎 辛苦的哥哥 最後一首歌",
-     "銀虎 辛苦的哥哥 獻給哥哥的歌"
+     "銀虎 Two Lovers",
+     "銀虎 Davichi"
     ]
    }
   },

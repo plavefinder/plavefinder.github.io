@@ -449,6 +449,43 @@
    }
   },
   {
+   "start": 1264,
+   "ko": "은호가 황새 게임에서 밤비의 63을 이기면 그 시스루 옷을 사 달라고 내기를 건다",
+   "ja": {
+    "summary": "ウノが、コウノトリゲームでバンビの63に勝ったらあのシースルーの服を買ってと賭けを持ちかける",
+    "keywords": [
+     "賭け",
+     "シースルー"
+    ],
+    "queries": [
+     "ウノ 賭け",
+     "ウノ シースルー"
+    ]
+   },
+   "en": {
+    "summary": "Eunho bets that if he beats Bamby’s 63 in the stork game, Bamby has to buy him that see-through top",
+    "keywords": [
+     "bet",
+     "see-through"
+    ],
+    "queries": [
+     "Eunho bet",
+     "Eunho see-through"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎打賭說如果在鸛鳥遊戲贏過斑比的63，斑比就要買那件透視裝給他",
+    "keywords": [
+     "打賭",
+     "透視裝"
+    ],
+    "queries": [
+     "銀虎 打賭",
+     "銀虎 透視裝"
+    ]
+   }
+  },
+  {
    "start": 1304,
    "ko": "은호가 밤비가 굳이 10분 만에 했다고 강조한 걸 따진다",
    "ja": {
@@ -855,6 +892,43 @@
     "queries": [
      "銀虎 親自玩過 63 公尺",
      "銀虎 親自玩過"
+    ]
+   }
+  },
+  {
+   "start": 2671,
+   "ko": "은호가 황새 게임에서 진 뒤 밤비는 안 보고 있을 테니 67 정도로 정리해 달라고 팬들에게 부탁한다",
+   "ja": {
+    "summary": "コウノトリゲームに負けたウノが、バンビは見ていないだろうから67くらいにしておいてとファンに頼む",
+    "keywords": [
+     "コウノトリゲーム",
+     "67"
+    ],
+    "queries": [
+     "ウノ コウノトリゲーム",
+     "ウノ 67"
+    ]
+   },
+   "en": {
+    "summary": "After losing at the stork game, Eunho asks fans to just call it 67 since Bamby probably isn’t watching",
+    "keywords": [
+     "stork game",
+     "67"
+    ],
+    "queries": [
+     "Eunho stork game",
+     "Eunho 67"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎輸掉鸛鳥遊戲後，拜託粉絲就當作是67，反正斑比應該沒在看",
+    "keywords": [
+     "鸛鳥遊戲",
+     "67"
+    ],
+    "queries": [
+     "銀虎 鸛鳥遊戲",
+     "銀虎 67"
     ]
    }
   },
@@ -1499,6 +1573,43 @@
    }
   },
   {
+   "start": 4322,
+   "ko": "입맛 없을 때 먹을 음식을 묻자 은호가 바지락 칼국수 국물이면 술이 깬다고 했다가 농담이라고 한다",
+   "ja": {
+    "summary": "食欲がない時の食べ物を聞かれ、ウノがあさりカルグクスのスープで酔いが覚めると言って冗談だとごまかす",
+    "keywords": [
+     "カルグクス",
+     "食欲"
+    ],
+    "queries": [
+     "ウノ カルグクス",
+     "ウノ 食欲"
+    ]
+   },
+   "en": {
+    "summary": "Asked what to eat with no appetite, Eunho says clam kalguksu broth “sobers you up,” then calls it a joke",
+    "keywords": [
+     "kalguksu",
+     "appetite"
+    ],
+    "queries": [
+     "Eunho kalguksu",
+     "Eunho appetite"
+    ]
+   },
+   "tw": {
+    "summary": "被問沒胃口時吃什麼，銀虎說喝蛤蜊刀削麵的湯會「酒醒」，又趕緊說是開玩笑",
+    "keywords": [
+     "刀削麵",
+     "胃口"
+    ],
+    "queries": [
+     "銀虎 刀削麵",
+     "銀虎 胃口"
+    ]
+   }
+  },
+  {
    "start": 4401,
    "ko": "은호가 배가 고픈데 입맛이 없다는 말에 일단 안 먹으면 더 배고파질 거라고 답한다",
    "ja": {
@@ -1608,6 +1719,43 @@
     "queries": [
      "銀虎 沒有煩惱 沒煩惱的投稿",
      "銀虎 沒有煩惱"
+    ]
+   }
+  },
+  {
+   "start": 4710,
+   "ko": "은호가 추천한 칼국수집이 별로였다는 팬에게 미안하다며 자기 마음을 봐서 맛있었다고 해 달라고 한다",
+   "ja": {
+    "summary": "おすすめしたカルグクス屋がいまいちだったというファンに、ウノが謝りつつ、気持ちをくんでおいしかったと言ってと頼む",
+    "keywords": [
+     "カルグクス",
+     "おすすめ"
+    ],
+    "queries": [
+     "ウノ カルグクス",
+     "ウノ おすすめ"
+    ]
+   },
+   "en": {
+    "summary": "A fan wasn’t impressed by the kalguksu place Eunho recommended, and he apologizes but begs them to say it was good",
+    "keywords": [
+     "kalguksu",
+     "recommendation"
+    ],
+    "queries": [
+     "Eunho kalguksu",
+     "Eunho recommendation"
+    ]
+   },
+   "tw": {
+    "summary": "粉絲說銀虎推薦的刀削麵店不怎麼樣，他道歉之餘還拜託看在心意上說好吃",
+    "keywords": [
+     "刀削麵",
+     "推薦"
+    ],
+    "queries": [
+     "銀虎 刀削麵",
+     "銀虎 推薦"
     ]
    }
   },
