@@ -330,8 +330,8 @@
    "'読み込み中…'"
   ],
   [
-   "`영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${raw}”을(를) 찾지 못했어요`",
-   "`動画${groups.length.toLocaleString()}本・${total.toLocaleString()}シーン` : `「${raw}」は見つかりませんでした`"
+   "`영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${typed}”을(를) 찾지 못했어요`",
+   "`動画${groups.length.toLocaleString()}本・${total.toLocaleString()}シーン` : `「${typed}」は見つかりませんでした`"
   ],
   [
    "`자막 받는 중 ${Math.round(done / all * 100)}%`",

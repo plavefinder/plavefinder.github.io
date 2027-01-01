@@ -278,8 +278,8 @@
    "'Loading…'"
   ],
   [
-   "`영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${raw}”을(를) 찾지 못했어요`",
-   "`${groups.length.toLocaleString()} ${groups.length > 1 ? 'videos' : 'video'} · ${total.toLocaleString()} ${total > 1 ? 'scenes' : 'scene'}` : `No results for “${raw}”`"
+   "`영상 ${groups.length.toLocaleString()}개 · ${total.toLocaleString()}개 장면` : `“${typed}”을(를) 찾지 못했어요`",
+   "`${groups.length.toLocaleString()} ${groups.length > 1 ? 'videos' : 'video'} · ${total.toLocaleString()} ${total > 1 ? 'scenes' : 'scene'}` : `No results for “${typed}”`"
   ],
   [
    "`자막 받는 중 ${Math.round(done / all * 100)}%`",
