@@ -587,7 +587,7 @@
    }
   },
   {
-   "start": 2805,
+   "start": 2787,
    "ko": "앙케이트에서 예준이 도베르만 대신 압도적 물만두로 뽑히자 밤비가 예준 혼자 민다고 놀린다",
    "ja": {
     "summary": "アンケートでイェジュンがドーベルマンではなく圧倒的水餃子に選ばれ、バンビが一人で推しているとからかう",
@@ -1247,7 +1247,7 @@
    }
   },
   {
-   "start": 5415,
+   "start": 5276,
    "ko": "새 학기 같은 반 친구 질문에서 예준이 하민이 태권도해서 맞을까 봐 말을 못 걸 것 같다고 한다",
    "ja": {
     "summary": "新学期のクラスメイト質問で、イェジュンがハミンはテコンドーをしていて殴られそうで話しかけにくいと言う",
@@ -1410,10 +1410,10 @@
    }
   },
   {
-   "start": 6035,
-   "ko": "혼자 깔끔하게 지내는 노아와 잘 때 예민할 것 같은 예준 대신 하민이 야생 같은 은호를 룸메이트로 선택한다",
+   "start": 5966,
+   "ko": "결벽증이 있다는 노아와 잘 때 예민할 것 같은 예준 대신 하민이 야생 같은 은호를 룸메이트로 선택한다",
    "ja": {
-    "summary": "きれい好きなノアや寝る時に敏感そうなイェジュンではなく、ハミンは野生的なウノをルームメイトに選ぶ",
+    "summary": "潔癖症だと言うノアや寝る時に敏感そうなイェジュンではなく、ハミンは野生的なウノをルームメイトに選ぶ",
     "keywords": [
      "ルームメイト",
      "潔癖症",
@@ -1425,7 +1425,7 @@
     ]
    },
    "en": {
-    "summary": "Instead of tidy Noah or Yejun, who might be sensitive when sleeping, Hamin chooses wild-spirited Eunho as his roommate",
+    "summary": "Instead of Noah, who says he’s a neat freak, or Yejun, who might be sensitive when sleeping, Hamin chooses wild-spirited Eunho as his roommate",
     "keywords": [
      "roommate",
      "neat freak",
@@ -1437,7 +1437,7 @@
     ]
    },
    "tw": {
-    "summary": "比起愛乾淨的諾亞和睡覺時可能比較敏感的藝俊，河玟選擇像野生動物一樣有趣的銀虎當室友",
+    "summary": "比起自稱有潔癖的諾亞和睡覺時可能比較敏感的藝俊，河玟選擇像野生動物一樣有趣的銀虎當室友",
     "keywords": [
      "室友",
      "潔癖",

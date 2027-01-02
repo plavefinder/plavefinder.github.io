@@ -710,10 +710,10 @@
    }
   },
   {
-   "start": 4539,
-   "ko": "두 팀으로 나눠 컬링을 하는데 하민의 손이 선을 넘었지만 막내라서 한 번 봐준다",
+   "start": 4200,
+   "ko": "두 팀으로 나눠 알까기 컬링을 하다가 하민이 선을 넘었다는 지적을 받지만 막내라서 한 번 봐준다",
    "ja": {
-    "summary": "2チームに分かれてカーリングをするが、ハミンの手が線を越えても末っ子だからと一度だけ見逃す",
+    "summary": "2チームに分かれて石を弾くカーリングをする中、ハミンが線を越えたと指摘されるが、末っ子だからと一度だけ見逃してもらう",
     "keywords": [
      "カーリング",
      "アルカギ",
@@ -726,7 +726,7 @@
     ]
    },
    "en": {
-    "summary": "In a team curling game, Hamin’s hand crosses the line, but they let it slide once because he is the youngest",
+    "summary": "In a team curling game, Hamin is called out for crossing the line, but they let it slide once because he is the youngest",
     "keywords": [
      "curling",
      "flicking game",
@@ -739,7 +739,7 @@
     ]
    },
    "tw": {
-    "summary": "分兩隊進行彈棋冰壺比賽，河玟的手雖然越線，但因為是忙內所以放他一馬",
+    "summary": "分兩隊進行彈棋冰壺比賽，河玟被指越線，但因為是忙內，大家決定放他一馬",
     "keywords": [
      "冰壺",
      "彈棋",

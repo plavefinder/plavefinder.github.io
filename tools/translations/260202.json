@@ -1873,9 +1873,9 @@
   },
   {
    "start": 5804,
-   "ko": "밤비가 폭탄과 바나나를 쏘며 놀리고 예준이 처음으로 이기지만 최종 결과는 노라인이 승리한다",
+   "ko": "예준과 하민의 예라인이 처음으로 이기고 밤비가 바나나와 폭탄을 쏘며 놀리지만 최종 결과는 노라인이 승리한다",
    "ja": {
-    "summary": "バンビが爆弾とバナナを撃ってからかい、イェジュンが初勝利を収めるが、最終結果はノラインが勝利する",
+    "summary": "イェジュンとハミンのイェラインが初勝利を挙げ、バンビがバナナや爆弾を撃ってからかうが、最終的にはノラインが勝利する",
     "keywords": [
      "パーティアニマルズ",
      "爆弾",
@@ -1888,7 +1888,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby taunts everyone by shooting bombs and bananas, and Yejun scores his first win, though No line takes the final victory",
+    "summary": "Yejun and Hamin’s Ye line earns its first win, then Bamby taunts everyone by shooting bananas and bombs, but No line takes the final victory",
     "keywords": [
      "Party Animals",
      "bomb",
@@ -1901,7 +1901,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比一邊射炸彈和香蕉一邊挑釁，藝俊拿下了首勝，但最終結果是由諾line獲勝",
+    "summary": "藝俊與河玟的藝line拿下首勝，斑比接著射香蕉和炸彈鬧大家，但最終由諾line獲勝",
     "keywords": [
      "猛獸派對",
      "炸彈",
