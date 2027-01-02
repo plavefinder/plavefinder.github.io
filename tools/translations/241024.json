@@ -436,7 +436,7 @@
    "start": 965,
    "ko": "하민이 아파트 노래에 중독됐다고 하자 노아가 유치원생들이 요구르트 마시기 전에 하는 게임이라고 설명한다",
    "ja": {
-    "summary": "ハミンが「APT.」にハマったと言うと、ノアが「幼稚園児がヨーグルトを飲む前にやるゲーム」だと由来を説明する",
+    "summary": "ハミンが「APT.」にハマったと言うと、ノアが飲み会ゲームだとは言わず「幼稚園児がヨーグルトを飲む前にやるゲーム」だとごまかして説明する",
     "keywords": [
      "APT.",
      "ヨーグルト",
@@ -449,7 +449,7 @@
     ]
    },
    "en": {
-    "summary": "When Hamin says he’s addicted to “APT.,” Noah jokes it originated as a game kindergarteners play before drinking yogurt",
+    "summary": "When Hamin says he’s addicted to “APT.,” Noah dodges calling it a drinking game, explaining it’s what kindergarteners play before their yogurt",
     "keywords": [
      "APT.",
      "yogurt",
@@ -462,7 +462,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟說迷上〈APT.〉這首歌，諾亞胡謅說這是幼稚園小孩喝優格前玩的遊戲",
+    "summary": "河玟說迷上〈APT.〉這首歌，諾亞不肯明說是喝酒遊戲，裝傻說這是幼稚園小孩喝優酪乳前玩的遊戲",
     "keywords": [
      "APT.",
      "優格",

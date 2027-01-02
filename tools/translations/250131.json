@@ -91,7 +91,7 @@
    "start": 270,
    "ko": "밤비가 가족과 바비큐와 요구르트를 먹었다고 하자 노아가 견제한다",
    "ja": {
-    "summary": "バンビが家族とバーベキューとヨーグルトを楽しんだと言うと、ノアが牽制する",
+    "summary": "バンビが家族とバーベキューと「ヨーグルト」（PLAVEがお酒を指す隠語）を楽しんだと言うと、ノアが牽制する",
     "keywords": [
      "バーベキュー",
      "ヨーグルト",
@@ -104,7 +104,7 @@
     ]
    },
    "en": {
-    "summary": "When Bamby says he had barbecue and yogurt with his family, Noah playfully accuses him of practicing to rival him",
+    "summary": "When Bamby says he had barbecue and “yogurt” (PLAVE’s code word for alcohol) with his family, Noah playfully accuses him of practicing to rival him",
     "keywords": [
      "barbecue",
      "yogurt",
@@ -117,7 +117,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比說過年和家人吃了烤肉和優酪乳，諾亞開玩笑說他在牽制自己",
+    "summary": "斑比說過年和家人吃了烤肉和「優酪乳」（PLAVE 對酒的代稱），諾亞開玩笑說他在牽制自己",
     "keywords": [
      "烤肉",
      "優酪乳",
@@ -174,7 +174,7 @@
    "start": 369,
    "ko": "예준이 엄마와 맥주를 마셨다고 하자 노아와 밤비가 요구르트 얘기를 잇는다",
    "ja": {
-    "summary": "イェジュンが母とビールを飲んだと言うと、ノアとバンビがヨーグルトの話を続ける",
+    "summary": "イェジュンが母とビールを飲んだと言うと、ノアとバンビが「ヨーグルト」（PLAVEがお酒を指す隠語）の話を続ける",
     "keywords": [
      "ビール",
      "ヨーグルト",
@@ -187,7 +187,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun mentions having a beer with his mom, leading Noah and Bamby to continue their “yogurt” drink talk",
+    "summary": "Yejun mentions having a beer with his mom, leading Noah and Bamby to continue their “yogurt” (PLAVE’s code word for alcohol) talk",
     "keywords": [
      "beer",
      "yogurt",
@@ -200,7 +200,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊說和媽媽喝了啤酒，諾亞與斑比接著延續「優酪乳」飲料話題",
+    "summary": "藝俊說和媽媽喝了啤酒，諾亞與斑比接著延續「優酪乳」（PLAVE 對酒的代稱）話題",
     "keywords": [
      "啤酒",
      "優酪乳",

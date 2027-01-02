@@ -2049,7 +2049,7 @@
    "start": 6728,
    "ko": "노아가 하민 집을 호텔 서비스라고 칭찬하며 야광별을 붙여주고 요구르트를 마시러 가겠다고 한다",
    "ja": {
-    "summary": "ノアがハミンの家をホテルサービスだと褒め、蓄光星を貼りに行ってヨーグルトを飲みに行くと話す",
+    "summary": "ノアがハミンの家をホテルサービスだと褒め、蓄光星を貼りに行って「ヨーグルト」（PLAVEがお酒を指す隠語）を飲みに行くと話す",
     "keywords": [
      "ヨーグルト",
      "ホテルサービス",
@@ -2062,7 +2062,7 @@
     ]
    },
    "en": {
-    "summary": "Noah praises Hamin’s home as “hotel service” and promises to stick glow stars on his ceiling during his next yogurt visit",
+    "summary": "Noah praises Hamin’s home as “hotel service” and promises to stick glow stars on his ceiling next time he comes over for “yogurt” (PLAVE’s code word for alcohol)",
     "keywords": [
      "yogurt",
      "hotel service",
@@ -2075,7 +2075,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞稱讚河玟家像飯店服務一樣周到，說下次去喝優酪乳時要幫他貼夜光星星",
+    "summary": "諾亞稱讚河玟家像飯店服務一樣周到，說下次去喝「優酪乳」（PLAVE 對酒的代稱）時要幫他貼夜光星星",
     "keywords": [
      "優酪乳",
      "飯店服務",

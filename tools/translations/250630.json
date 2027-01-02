@@ -881,7 +881,7 @@
    "start": 2908,
    "ko": "하민이 닭발을 평냉과 똑같은 레벨로 좋아하고 국물닭발에 요구르트 조합을 극찬한다",
    "ja": {
-    "summary": "ハミンが鶏足を平壌冷麺と同じレベルで好きだと言い、スープ鶏足とヨーグルトの組み合わせを絶賛する",
+    "summary": "ハミンが鶏足を平壌冷麺と同じレベルで好きだと言い、スープ鶏足と「ヨーグルト」（PLAVEがお酒を指す隠語）の組み合わせを絶賛する",
     "keywords": [
      "鶏足",
      "スープ鶏足",
@@ -894,7 +894,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin says he loves chicken feet as much as Pyongyang cold noodles, raving about soupy chicken feet with yogurt drink",
+    "summary": "Hamin says he loves chicken feet as much as Pyongyang cold noodles, raving about soupy chicken feet with “yogurt” (PLAVE’s code word for alcohol)",
     "keywords": [
      "chicken feet",
      "soup",
@@ -907,7 +907,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟說自己愛吃雞腳的程度跟平壤冷麵同等級，並大讚湯雞腳配優酪乳的組合",
+    "summary": "河玟說自己愛吃雞腳的程度跟平壤冷麵同等級，並大讚湯雞腳配「優酪乳」（PLAVE 對酒的代稱）的組合",
     "keywords": [
      "雞腳",
      "湯雞腳",
@@ -1050,7 +1050,7 @@
    "start": 3593,
    "ko": "가짜 밤비 구별법으로 하민이 요구르트를 마셔 빨개지고 이상한 표정에 눈을 찌르는 쪽이 진짜라고 한다",
    "ja": {
-    "summary": "偽バンビの見分け方として、ハミンがヨーグルトを飲んで赤くなり変顔に目をつつく方が本物だと答える",
+    "summary": "偽バンビの見分け方として、ハミンが「ヨーグルト」（PLAVEがお酒を指す隠語）を飲んで赤くなり変顔に目をつつく方が本物だと答える",
     "keywords": [
      "偽バンビ",
      "ヨーグルト",
@@ -1063,7 +1063,7 @@
     ]
    },
    "en": {
-    "summary": "To spot a fake Bamby, Hamin says the real one turns red from yogurt drink and pokes his eyes when he makes funny faces",
+    "summary": "To spot a fake Bamby, Hamin says the real one turns red from “yogurt” (PLAVE’s code word for alcohol) and pokes his eyes when he makes funny faces",
     "keywords": [
      "fake Bamby",
      "yogurt drink",
@@ -1076,7 +1076,7 @@
     ]
    },
    "tw": {
-    "summary": "關於分辨假斑比的方法，河玟說喝優酪乳會臉紅、看到鬼臉會戳他眼睛的那個才是真的",
+    "summary": "關於分辨假斑比的方法，河玟說喝「優酪乳」（PLAVE 對酒的代稱）會臉紅、看到鬼臉會戳他眼睛的那個才是真的",
     "keywords": [
      "假斑比",
      "優酪乳",

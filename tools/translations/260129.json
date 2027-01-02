@@ -6,7 +6,7 @@
    "start": 83,
    "ko": "방송을 시작하자마자 노아가 요구르트로 가글하며 소독한다고 하고 밤비는 고량주가 세서 가글도 가능하다고 한다",
    "ja": {
-    "summary": "配信が始まるなりノアがヨーグルトでうがいして消毒すると言い、バンビは高粱酒が強いからうがいも可能だと話す",
+    "summary": "配信が始まるなりノアが「ヨーグルト」（PLAVEがお酒を指す隠語）でうがいして消毒すると言い、バンビは高粱酒が強いからうがいも可能だと話す",
     "keywords": [
      "ヨーグルトうがい",
      "消毒",
@@ -19,7 +19,7 @@
     ]
    },
    "en": {
-    "summary": "Right as the live starts, Noah gargles a yogurt drink saying it’s disinfection, and Bamby claims he’s strong with kaoliang liquor and could gargle it too",
+    "summary": "Right as the live starts, Noah gargles with “yogurt” (PLAVE’s code word for alcohol) saying it’s disinfection, and Bamby claims he’s strong with kaoliang liquor and could gargle it too",
     "keywords": [
      "yogurt drink gargle",
      "disinfection",
@@ -32,7 +32,7 @@
     ]
    },
    "tw": {
-    "summary": "直播一開始諾亞就用優酪乳漱口說是在消毒，斑比則說自己高粱酒酒量很好，連拿來漱口都可以",
+    "summary": "直播一開始諾亞就用「優酪乳」（PLAVE 對酒的代稱）漱口說是在消毒，斑比則說自己高粱酒酒量很好，連拿來漱口都可以",
     "keywords": [
      "優酪乳漱口",
      "消毒",
@@ -962,7 +962,7 @@
    "start": 3168,
    "ko": "최근에 산 것을 묻자 예준이 ETF와 양배추와 계란과 요구르트라고 답해 재미없다는 말을 듣는다",
    "ja": {
-    "summary": "最近買ったものを聞かれたイェジュンがETFとキャベツと卵とヨーグルトと答え、面白くないと言われる",
+    "summary": "最近買ったものを聞かれたイェジュンがETFとキャベツと卵と「ヨーグルト」（PLAVEがお酒を指す隠語）と答え、面白くないと言われる",
     "keywords": [
      "ETF",
      "キャベツ",
@@ -976,7 +976,7 @@
     ]
    },
    "en": {
-    "summary": "Asked what he bought recently, Yejun answers ETFs, cabbage, eggs, and yogurt drinks, getting teased that his life sounds boring",
+    "summary": "Asked what he bought recently, Yejun answers ETFs, cabbage, eggs, and “yogurt” (PLAVE’s code word for alcohol), getting teased that his life sounds boring",
     "keywords": [
      "ETF",
      "cabbage",
@@ -990,7 +990,7 @@
     ]
    },
    "tw": {
-    "summary": "被問到最近買了什麼，藝俊回答ETF、高麗菜、雞蛋和優酪乳，被大家吐槽太無趣了",
+    "summary": "被問到最近買了什麼，藝俊回答ETF、高麗菜、雞蛋和「優酪乳」（PLAVE 對酒的代稱），被大家吐槽太無趣了",
     "keywords": [
      "ETF",
      "高麗菜",

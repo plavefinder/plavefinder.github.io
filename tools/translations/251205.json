@@ -1935,7 +1935,7 @@
    "start": 5815,
    "ko": "요구르트 회식 썰에서 밤비가 독한 요구르트를 마시자마자 예준 쪽으로 뿜어버려 서열이 밀렸다고 놀린다",
    "ja": {
-    "summary": "ヨーグルト打ち上げの話で、バンビが強いヨーグルトを飲んだ瞬間イェジュンの方に吹き出してしまい序列が下がったとからかう",
+    "summary": "「ヨーグルト」（PLAVEがお酒を指す隠語）打ち上げの話で、バンビが強いヨーグルトを飲んだ瞬間イェジュンの方に吹き出してしまい序列が下がったとからかう",
     "keywords": [
      "ヨーグルト",
      "吹き出す",
@@ -1948,7 +1948,7 @@
     ]
    },
    "en": {
-    "summary": "They tease Bamby about losing his rank after spitting out strong yogurt drink straight toward Yejun at the dinner",
+    "summary": "They tease Bamby about losing his rank after spitting out strong “yogurt” (PLAVE’s code word for alcohol) straight toward Yejun at the dinner",
     "keywords": [
      "yogurt drink",
      "spit out",
@@ -1961,16 +1961,16 @@
     ]
    },
    "tw": {
-    "summary": "成員們調侃斑比在聚餐時一喝下烈性優酪乳飲就噴向藝俊，讓他的地位往後排",
+    "summary": "成員們調侃斑比在聚餐時一喝下烈性「優酪乳」（PLAVE 對酒的代稱）就噴向藝俊，讓他的地位往後排",
     "keywords": [
-     "優酪乳飲",
+     "優酪乳",
      "噴出",
      "地位排序",
      "噴霧"
     ],
     "queries": [
-     "斑比 優酪乳飲 噴出",
-     "藝俊 斑比 優酪乳飲"
+     "斑比 優酪乳 噴出",
+     "藝俊 斑比 優酪乳"
     ]
    }
   },

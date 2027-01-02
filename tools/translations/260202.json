@@ -799,7 +799,7 @@
    "start": 2210,
    "ko": "노아와의 회식에서 요구르트를 피하는 법을 제미나이에게 묻자 두툼한 물수건에 뱉고 밑밥을 깔라는 답이 나온다",
    "ja": {
-    "summary": "ノアとの会食でヨーグルトを避ける方法をGeminiに聞くと、分厚いおしぼりに吐いて前置きをしておけという答えが出る",
+    "summary": "ノアとの会食で「ヨーグルト」（PLAVEがお酒を指す隠語）を避ける方法をGeminiに聞くと、分厚いおしぼりに吐いて前置きをしておけという答えが出る",
     "keywords": [
      "会食",
      "Gemini",
@@ -814,7 +814,7 @@
     ]
    },
    "en": {
-    "summary": "Asking Gemini how to survive drinking with Noah, the AI suggests spitting into a thick towel and setting expectations early",
+    "summary": "Asking Gemini how to get out of drinking “yogurt” (PLAVE’s code word for alcohol) at a dinner with Noah, the AI suggests spitting into a thick towel and setting expectations early",
     "keywords": [
      "team dinner",
      "Gemini",
@@ -827,7 +827,7 @@
     ]
    },
    "tw": {
-    "summary": "問Gemini跟諾亞聚餐要怎麼閃避優酪乳，結果Gemini竟教大家吐在厚毛巾裡並提前打預防針",
+    "summary": "問Gemini跟諾亞聚餐要怎麼閃避「優酪乳」（PLAVE 對酒的代稱），結果Gemini竟教大家吐在厚毛巾裡並提前打預防針",
     "keywords": [
      "聚餐",
      "Gemini",

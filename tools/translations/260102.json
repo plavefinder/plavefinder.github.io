@@ -49,7 +49,7 @@
    "start": 361,
    "ko": "새해 첫날 10분 미만으로 사랑하는 사람들에게 연락했고 단톡방에서 노아의 사랑한다는 말에 요구르트 드립을 치려 했다고 한다",
    "ja": {
-    "summary": "元日に10分未満で愛する人に連絡し、グループチャットでノアの「愛してる」にヨーグルトのボケをかまそうとしたと話す",
+    "summary": "元日に10分未満で愛する人に連絡し、グループチャットでノアの「愛してる」に「ヨーグルト」（PLAVEがお酒を指す隠語）のボケをかまそうとしたと話す",
     "keywords": [
      "新年連絡",
      "グループチャット",
@@ -62,7 +62,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho says he spent under 10 minutes messaging loved ones on New Year’s and almost joked about yogurt drink after Noah wrote “I love you” in the group chat",
+    "summary": "Eunho says he spent under 10 minutes messaging loved ones on New Year’s and almost joked about “yogurt” (PLAVE’s code word for alcohol) after Noah wrote “I love you” in the group chat",
     "keywords": [
      "New Year message",
      "group chat",
@@ -75,7 +75,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說元旦只花了不到10分鐘聯絡摯愛的人，原本還想在諾亞於群組說愛大家後接優酪乳哏",
+    "summary": "銀虎說元旦只花了不到10分鐘聯絡摯愛的人，原本還想在諾亞於群組說愛大家後接「優酪乳」（PLAVE 對酒的代稱）哏",
     "keywords": [
      "新年聯絡",
      "群組",
@@ -944,7 +944,7 @@
    "start": 2694,
    "ko": "예준의 다정한 롤링페이퍼를 본 하민이 과거 체했을 때 예준이 요구르트 먹인다고 놀린 일화를 폭로한다",
    "ja": {
-    "summary": "イェジュンの優しい寄せ書きを見たハミンが、過去に胃もたれした時「ヨーグルトを飲ませる」とからかわれた話を暴露する",
+    "summary": "イェジュンの優しい寄せ書きを見たハミンが、過去に胃もたれした時に「ヨーグルト」（PLAVEがお酒を指す隠語）を飲ませるぞとからかわれた話を暴露する",
     "keywords": [
      "ヨーグルト",
      "胃もたれ",
@@ -957,7 +957,7 @@
     ]
    },
    "en": {
-    "summary": "Seeing Yejun’s sweet rolling paper message, Hamin exposes how Yejun once teased him about feeding him yogurt drink when he had indigestion",
+    "summary": "Seeing Yejun’s sweet rolling paper message, Hamin exposes how Yejun once teased him about feeding him “yogurt” (PLAVE’s code word for alcohol) when he had indigestion",
     "keywords": [
      "yogurt drink",
      "indigestion",
@@ -970,7 +970,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟看到藝俊溫暖的留言板後，爆料以前自己消化不良時藝俊曾開玩笑說要給他喝優酪乳",
+    "summary": "河玟看到藝俊溫暖的留言板後，爆料以前自己消化不良時藝俊曾開玩笑說要給他喝「優酪乳」（PLAVE 對酒的代稱）",
     "keywords": [
      "優酪乳",
      "消化不良",

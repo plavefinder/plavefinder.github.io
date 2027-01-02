@@ -1019,7 +1019,7 @@
    "start": 2558,
    "ko": "예준의 뇌 구조에 행복과 가족만 가득하자 멤버들이 1등 신랑감 이미지 대신 쁜라구와 해산물을 적는다",
    "ja": {
-    "summary": "イェジュンの脳内メーカーが幸せと家族ばかりで、1等花婿候補のイメージの代わりに「プンラグ」と海鮮を書き込む",
+    "summary": "イェジュンの脳内メーカーが幸せと家族ばかりで、1等花婿候補のイメージの代わりに「プンラグ」（プンライン＋ヨーグルト。PLAVEがお酒を指す隠語）と海鮮を書き込む",
     "keywords": [
      "イェジュン脳内メーカー",
      "1等花婿候補",
@@ -1032,7 +1032,7 @@
     ]
    },
    "en": {
-    "summary": "Seeing Yejun only wrote happiness and family, the members ditch his top-groom image and fill his brain map with yogurt and seafood",
+    "summary": "Seeing Yejun only wrote happiness and family, the members ditch his top-groom image and fill his brain map with “ppeunragu” (Pretty line + yogurt, PLAVE’s code word for alcohol) and seafood",
     "keywords": [
      "Yejun brain map",
      "top groom",
@@ -1045,15 +1045,15 @@
     ]
    },
    "tw": {
-    "summary": "看到藝俊自己只寫了幸福和家人，成員們決定打破他一等新郎形象，改寫進優酪乳和海鮮",
+    "summary": "看到藝俊自己只寫了幸福和家人，成員們決定打破他一等新郎形象，改寫進「ppeunragu」（漂亮line＋優酪乳，PLAVE 對酒的代稱）和海鮮",
     "keywords": [
      "藝俊腦內構造",
      "一等新郎",
-     "優酪乳",
+     "優格",
      "海鮮"
     ],
     "queries": [
-     "藝俊 腦內構造 優酪乳",
+     "藝俊 腦內構造 優格",
      "河玟 藝俊 腦內構造"
     ]
    }
@@ -1148,7 +1148,7 @@
    "start": 3145,
    "ko": "하민의 뇌 구조에 적힌 바다를 두고 재작년 일이라고 하자 노아가 쁜라구 넘버원이라며 예준과 레벨을 비교한다",
    "ja": {
-    "summary": "ハミンの脳内メーカーの「海」は一昨年の話だと言い、ノアが「プンラグナンバーワン」だとイェジュンと比較する",
+    "summary": "ハミンの脳内メーカーの「海」は一昨年の話だと言い、ノアが「プンラグ」（プンライン＋ヨーグルト。PLAVEがお酒を指す隠語）ナンバーワンだとイェジュンと比較する",
     "keywords": [
      "ハミン脳内メーカー",
      "海",
@@ -1161,7 +1161,7 @@
     ]
    },
    "en": {
-    "summary": "Saying the “ocean” on his brain map is from two years ago, Noah crowns Hamin number one at drinking yogurt alongside Yejun",
+    "summary": "Hamin says the “ocean” on his brain map is from two years ago, and Noah crowns him No. 1 at “ppeunragu” (Pretty line + yogurt, PLAVE’s code word for alcohol), comparing him with Yejun",
     "keywords": [
      "Hamin brain map",
      "ocean",
@@ -1174,15 +1174,15 @@
     ]
    },
    "tw": {
-    "summary": "河玟說腦內構造上的「海」是前年的事了，諾亞便笑稱他是優酪乳界第一名並拿他和藝俊比較",
+    "summary": "河玟說腦內構造上的「海」是前年的事了，諾亞便笑稱他是「ppeunragu」（漂亮line＋優酪乳，PLAVE 對酒的代稱）第一名並拿他和藝俊比較",
     "keywords": [
      "河玟腦內構造",
      "海",
-     "優酪乳",
+     "優格",
      "第一名"
     ],
     "queries": [
-     "河玟 優酪乳第一名",
+     "河玟 優格第一名",
      "諾亞 藝俊 河玟 酒量"
     ]
    }
@@ -1277,7 +1277,7 @@
    "start": 3564,
    "ko": "예준이 즐겨 쓰던 검은색 나일론 모자를 잃어버려 소파를 다 뜯고 찾았다고 하자 하민이 지나친 요구르트를 놀린다",
    "ja": {
-    "summary": "イェジュンが、愛用していた黒いナイロン帽子をなくしてソファをひっくり返して探したと話し、ヨーグルトの飲みすぎをハミンがからかう",
+    "summary": "イェジュンが、愛用していた黒いナイロン帽子をなくしてソファをひっくり返して探したと話し、「ヨーグルト」（PLAVEがお酒を指す隠語）の飲みすぎをハミンがからかう",
     "keywords": [
      "帽子紛失",
      "ナイロン帽子",
@@ -1290,7 +1290,7 @@
     ]
    },
    "en": {
-    "summary": "Yejun says he tore apart the sofa looking for his favorite black nylon cap, and Hamin teases him about drinking too much yogurt",
+    "summary": "Yejun says he tore apart the sofa looking for his favorite black nylon cap, and Hamin teases him about drinking too much “yogurt” (PLAVE’s code word for alcohol)",
     "keywords": [
      "lost hat",
      "nylon cap",
@@ -1303,7 +1303,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊說弄丟了最愛的黑色尼龍帽還把沙發翻過來找，河玟則調侃他都是喝太多優酪乳惹的禍",
+    "summary": "藝俊說弄丟了最愛的黑色尼龍帽還把沙發翻過來找，河玟則調侃他都是喝太多「優酪乳」（PLAVE 對酒的代稱）惹的禍",
     "keywords": [
      "弄丟帽子",
      "尼龍帽",

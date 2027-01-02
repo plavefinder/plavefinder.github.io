@@ -954,7 +954,7 @@
    "start": 2460,
    "ko": "하민이 혼자 한잔을 열창하자 밤비가 혼자 요구르트 한잔이냐며 장난친다",
    "ja": {
-    "summary": "ハミンがホ・ガクの「1人で1杯」を熱唱すると、バンビが「1人でヤクルト1杯？」とからかう",
+    "summary": "ハミンがホ・ガクの「1人で1杯」を熱唱すると、バンビが「1人でヨーグルト（PLAVEがお酒を指す隠語）1杯？」とからかう",
     "keywords": [
      "カラオケ",
      "1人で1杯",
@@ -967,7 +967,7 @@
     ]
    },
    "en": {
-    "summary": "After Hamin passionately sings Huh Gak’s “Drink Alone,” Bamby jokes whether it’s a bottle of yogurt drink alone",
+    "summary": "After Hamin passionately sings Huh Gak’s “Drink Alone,” Bamby jokes, “A glass of ‘yogurt’ (PLAVE’s code word for alcohol) alone?”",
     "keywords": [
      "karaoke",
      "Drink Alone",
@@ -980,16 +980,16 @@
     ]
    },
    "tw": {
-    "summary": "河玟深情唱完許閣的〈獨自喝一杯〉，斑比笑問是不是獨自喝一杯養樂多",
+    "summary": "河玟深情唱完許閣的〈獨自喝一杯〉，斑比笑問是不是獨自喝一杯「優酪乳」（PLAVE 對酒的代稱）",
     "keywords": [
      "KTV",
      "獨自喝一杯",
      "許閣",
-     "養樂多"
+     "優酪乳"
     ],
     "queries": [
      "河玟 獨自喝一杯",
-     "斑比 養樂多"
+     "斑比 優酪乳"
     ]
    }
   },

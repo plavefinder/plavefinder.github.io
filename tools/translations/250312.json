@@ -956,7 +956,7 @@
    "start": 4161,
    "ko": "질문지에서 2주년 푸드를 뽑은 하민이 오늘 먹은 떡튀순을 꼽고 노아는 햄피치와 요구르트를 추천한다",
    "ja": {
-    "summary": "質問用紙から2周年フードを引いたハミンが今日食べたトッティスンを挙げ、ノアはハンピチとヨーグルトを勧める",
+    "summary": "質問用紙から2周年フードを引いたハミンが今日食べたトッティスンを挙げ、ノアはハンピチと「ヨーグルト」（PLAVEがお酒を指す隠語）を勧める",
     "keywords": [
      "2周年フード",
      "トッティスン",
@@ -972,7 +972,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin picks tteok-twi-sun as the best 2nd anniversary food, while Noah recommends a burger-pizza-chicken combo and yogurt",
+    "summary": "Hamin picks tteok-twi-sun as the best 2nd anniversary food, while Noah recommends a burger-pizza-chicken combo and “yogurt” (PLAVE’s code word for alcohol)",
     "keywords": [
      "2nd anniversary food",
      "tteokbokki set",
@@ -987,7 +987,7 @@
     ]
    },
    "tw": {
-    "summary": "抽到二週年代表食物題目，河玟選了今天吃的辣炒年糕炸物血腸，諾亞則推漢披炸配優酪乳",
+    "summary": "抽到二週年代表食物題目，河玟選了今天吃的辣炒年糕炸物血腸，諾亞則推漢披炸配「優酪乳」（PLAVE 對酒的代稱）",
     "keywords": [
      "二週年食物",
      "年糕炸物血腸",

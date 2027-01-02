@@ -821,7 +821,7 @@
    "start": 2905,
    "ko": "하민이 노아는 요구르트를 잘 못 마신다고 하자 노아가 하민이 비정상적으로 센 거라고 한다",
    "ja": {
-    "summary": "ハミンがノアはヨーグルトに弱いと言うと、ノアが「ハミンが異常に強いだけ」と返す",
+    "summary": "ハミンがノアは「ヨーグルト」（PLAVEがお酒を指す隠語）に弱いと言うと、ノアが「ハミンが異常に強いだけ」と返す",
     "keywords": [
      "ヨーグルト",
      "強さ",
@@ -833,7 +833,7 @@
     ]
    },
    "en": {
-    "summary": "When Hamin says Noah can’t handle yogurt drinks, Noah claims Hamin is just abnormally strong",
+    "summary": "When Hamin says Noah can’t handle “yogurt” (PLAVE’s code word for alcohol), Noah claims Hamin is just abnormally strong",
     "keywords": [
      "yogurt drink",
      "tolerance",
@@ -845,7 +845,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟說諾亞不太能喝優酪乳，諾亞反擊說「是你強得不正常」",
+    "summary": "河玟說諾亞不太能喝「優酪乳」（PLAVE 對酒的代稱），諾亞反擊說「是你強得不正常」",
     "keywords": [
      "優酪乳",
      "酒量",
