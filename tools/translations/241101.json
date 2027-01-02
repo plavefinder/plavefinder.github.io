@@ -594,7 +594,7 @@
   },
   {
    "start": 1431,
-   "ko": "하민이 약 7시간 동안 그린 그림에 도약이라는 제목을 붙인 이유를 설명한다.",
+   "ko": "하민이 약 7시간 동안 그린 그림에 도약이라는 제목을 붙인 이유를 설명한다",
    "ja": {
     "summary": "ハミンが約7時間かけて描いた絵に『跳躍』というタイトルをつけた理由を説明する",
     "keywords": [
@@ -626,7 +626,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟說明自己花了約7小時完成、並以《等你》MV為靈感將畫作命名為「跳躍」的原因",
+    "summary": "河玟說明自己花了約7小時完成、並以〈Wait for you〉MV為靈感將畫作命名為「跳躍」的原因",
     "keywords": [
      "跳躍",
      "7小時",
@@ -901,7 +901,7 @@
   },
   {
    "start": 2231,
-   "ko": "하민은 자기 생일을 제일 먼저 축하하고 싶어서 알람까지 맞췄다.",
+   "ko": "하민이 자기 생일을 제일 먼저 축하하고 싶어서 알람까지 맞췄다고 한다",
    "ja": {
     "summary": "ハミンは自分の誕生日を一番最初に祝いたくてアラームまでセットした",
     "keywords": [
@@ -2218,7 +2218,7 @@
    }
   },
   {
-   "start": 5956,
+   "start": 5977,
    "ko": "은호가 전화로 국밥 맛 케이크를 고르고 도예비윌플과 유하준으로 즉석 삼행시를 짓는다",
    "ja": {
     "summary": "ウノが電話でクッパ味ケーキを選び、即興で三行詩を作る",
@@ -2378,88 +2378,85 @@
    }
   },
   {
-   "start": 6440,
-   "ko": "밤비가 댄라즈로서 하민이 없으면 안 된다고 진심을 전하자 예준이 환승연애냐며 질투한다",
+   "start": 6456,
+   "ko": "밤비가 생일을 맞은 하민에게 같은 댄라즈로서 하민이 없으면 안 된다며 고맙다고 진심을 전한다",
    "ja": {
-    "summary": "バンビがダンスラインとしてハミンがいないとダメだと本心を伝えると、イェジュンが「乗り換え恋愛か」と嫉妬する",
+    "summary": "バンビが誕生日を迎えたハミンに、同じデンラズとしてハミンがいないとダメだと感謝の本音を伝える",
     "keywords": [
      "デンラズ",
-     "感動",
-     "乗り換え恋愛"
+     "感動"
     ],
     "queries": [
-     "バンビ ハミン 本心 通話",
-     "イェジュン 乗り換え恋愛 嫉妬"
+     "バンビ デンラズ",
+     "バンビ 感動"
     ]
    },
    "en": {
-    "summary": "Bamby sincerely tells Hamin he can’t do without him in the dance line, and Yejun gets jealous joking if this is “EXchange”",
+    "summary": "On Hamin’s birthday, Bamby thanks him from the heart, saying he can’t do without his fellow dance line member",
     "keywords": [
      "dance line",
-     "touching",
-     "EXchange"
+     "touching"
     ],
     "queries": [
-     "Bamby Hamin sincere call",
-     "Yejun jealous"
+     "Bamby dance line",
+     "Bamby touching"
     ]
    },
    "tw": {
-    "summary": "斑比真心說作為舞蹈line不能沒有河玟，藝俊吃醋開玩笑說這是換乘戀愛嗎",
+    "summary": "斑比對生日的河玟真心道謝，說同為舞蹈line的自己不能沒有河玟",
     "keywords": [
      "舞蹈line",
-     "感動",
-     "換乘戀愛"
+     "感動"
     ],
     "queries": [
-     "斑比 河玟 真心 通話",
-     "藝俊 換乘戀愛 吃醋"
+     "斑比 舞蹈line",
+     "斑比 感動"
     ]
    }
   },
   {
    "start": 6539,
-   "ko": "서로 마음을 더 표현하고 싶다는 두 사람의 대화에 하트시그널 같다는 말이 나온다",
+   "ko": "밤비와 하민이 서로에게 마음을 더 표현하자 하트 시그널 같다는 말이 나오고 이대로 가면 환승연애라며 예준의 질투 이야기로 이어진다",
    "ja": {
-    "summary": "お互いの気持ちをもっと伝えたいという2人の会話に「ハートシグナルのようだ」とツッコミが入る",
+    "summary": "バンビとハミンが互いに気持ちを伝え合うと「ハートシグナルみたい」と言われ、このままだと「乗り換え恋愛」だとイェジュンの嫉妬話になる",
     "keywords": [
      "ハートシグナル",
-     "愛情",
+     "乗り換え恋愛",
      "告白"
     ],
     "queries": [
-     "ハミン バンビ 見るだけで",
-     "バンビ ハミン ハートシグナル"
+     "バンビ ハートシグナル",
+     "バンビ 乗り換え恋愛"
     ]
    },
    "en": {
-    "summary": "Their talk about wanting to express their feelings more gets teased as sounding like “Heart Signal”",
+    "summary": "Bamby and Hamin open up to each other so much it gets compared to “Heart Signal,” then to “EXchange,” with Yejun teased for being jealous",
     "keywords": [
      "Heart Signal",
-     "affection",
+     "EXchange",
      "confession"
     ],
     "queries": [
-     "Hamin Bamby Heart Signal",
-     "Bamby confession"
+     "Bamby Heart Signal",
+     "Bamby EXchange"
     ]
    },
    "tw": {
-    "summary": "兩人說想更表達彼此的心意，被調侃像戀愛節目《心臟信號》",
+    "summary": "斑比和河玟互訴心意，被說像《心臟信號》，再這樣下去就是《換乘戀愛》，話題轉到藝俊吃醋",
     "keywords": [
      "心臟信號",
-     "愛情",
+     "換乘戀愛",
      "告白"
     ],
     "queries": [
-     "河玟 斑比 心臟信號",
-     "斑比 告白"
+     "斑比 心臟信號",
+     "斑比 換乘戀愛"
     ]
    }
   },
   {
    "start": 6713,
-   "ko": "하민이 직접 만든 방탈출 문제를 예준이 미리 풀어 봤다.",
+   "ko": "하민이 직접 만든 방탈출 문제를 예준이 미리 풀어 봤다고 한다",
    "ja": {
     "summary": "ハミンが自分で作った脱出ゲームの謎を、イェジュンが事前に解いていた",
     "keywords": [
@@ -2688,7 +2685,7 @@
     ]
    },
    "en": {
-    "summary": "For the rookie guard test, Yejun has to pick what Hamin likes the most",
+    "summary": "For the rookie guard test, the question is what Hamin likes the most",
     "keywords": [
      "PLLI",
      "ramen",

@@ -130,9 +130,9 @@
   },
   {
    "start": 396,
-   "ko": "친친 라디오에 나온 칼리고 전 여친 닉네임을 두고 은호와 밤비가 이제부터 내 여자라며 반응한다",
+   "ko": "친친 라디오에 나온 칼리고 전 여친 닉네임을 두고 은호가 이제부터 플레이브의 여자라며 칼리고보다 더 큰 사랑을 주겠다고 한다",
    "ja": {
-    "summary": "ラジオに出た「Caligoの元カノ」というニックネームを巡り、ウノとバンビが「これからは俺の女だ」と反応する",
+    "summary": "ラジオに出た「Caligoの元カノ」というニックネームを巡り、ウノが「これからはPLAVEの女だ」とCaligoより大きな愛をあげると言う",
     "keywords": [
      "Caligo",
      "元カノ",
@@ -145,7 +145,7 @@
     ]
    },
    "en": {
-    "summary": "Hearing about a fan nickname “Caligo’s ex-girlfriend,” Eunho says she is PLAVE’s woman from now on",
+    "summary": "Hearing the fan nickname “Caligo’s ex-girlfriend,” Eunho declares she’s PLAVE’s woman now and promises her more love than Caligo ever gave",
     "keywords": [
      "Caligo",
      "ex-girlfriend",
@@ -158,7 +158,7 @@
     ]
    },
    "tw": {
-    "summary": "聊到電台裡的「Caligo前女友」暱稱，銀虎霸氣表示從現在起她就是PLAVE的女人了",
+    "summary": "聊到電台裡的「Caligo前女友」暱稱，銀虎霸氣表示從現在起她就是PLAVE的女人，會給她比Caligo更多的愛",
     "keywords": [
      "Caligo",
      "前女友",
@@ -519,7 +519,7 @@
    "start": 1298,
    "ko": "은호가 선인장을 아기 때부터 키우면 고슴도치처럼 가시를 내린다고 말해 밤비와 예준에게 놀림받는다",
    "ja": {
-    "summary": "ウノがサボテンを子供の頃から育てるとハリネズミのようにトゲを下げると話し、2人からからかわれる",
+    "summary": "ウノがサボテンを子供の頃から育てるとハリネズミのようにトゲを下げると話し、バンビとイェジュンからからかわれる",
     "keywords": [
      "サボテン",
      "ハリネズミ",
@@ -1075,7 +1075,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin joins by phone and declares he’ll be a stray cat for a month since he didn’t sign a written contract either",
+    "summary": "Hamin joins by phone, says Bamby is out to take over Ye line, and declares he’ll be a stray cat for a month since he didn’t sign a written contract either",
     "keywords": [
      "phone call",
      "stray cat",
@@ -1087,7 +1087,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟透過電話連線登場，發現自己也沒簽書面契約後，宣布要當一個月的流浪貓",
+    "summary": "河玟透過電話連線登場，說斑比想吃下藝line，發現自己也沒簽書面契約後，宣布要當一個月的流浪貓",
     "keywords": [
      "電話連線",
      "流浪貓",
@@ -1358,7 +1358,7 @@
    }
   },
   {
-   "start": 4322,
+   "start": 4423,
    "ko": "예준과 은호의 오목 마지막 경기에서 은호가 잘못 둬 예준이 세이 아 러브 유를 외치며 승리한다",
    "ja": {
     "summary": "イェジュンとウノの最終試合でウノが打ち間違い、イェジュンが「Say I love you」と叫んで勝利する",
@@ -1444,7 +1444,7 @@
    }
   },
   {
-   "start": 5016,
+   "start": 5114,
    "ko": "수박게임 재도전에서 밤비가 은호를 상대로 멜론도 없으면서라며 놀리다 승리한다",
    "ja": {
     "summary": "スイカゲーム再挑戦でバンビがウノに「メロンもないくせに」とからかいながら勝利する",
@@ -1473,7 +1473,7 @@
     ]
    },
    "tw": {
-    "summary": "西瓜遊戲重賽中，斑比邊互虧「連哈密瓜都沒有」邊拿下勝利",
+    "summary": "西瓜遊戲重賽中，斑比邊虧銀虎「連哈密瓜都沒有」邊拿下勝利",
     "keywords": [
      "西瓜遊戲",
      "哈密瓜",
@@ -1487,7 +1487,7 @@
    }
   },
   {
-   "start": 5345,
+   "start": 5501,
    "ko": "수박게임 마지막 판에서 예준이 밤비를 이겨 결국 세 사람이 다시 1대1대1 무승부가 된다",
    "ja": {
     "summary": "スイカゲーム最終戦でイェジュンがバンビに勝ち、結局3人が再び1対1対1の引き分けになる",
@@ -1659,7 +1659,7 @@
    }
   },
   {
-   "start": 6454,
+   "start": 6514,
    "ko": "은호가 밤비를 쫄형으로 부르며 평냉을 금지하고 한여름에 이열치열 칼국수를 먹자고 한다",
    "ja": {
     "summary": "ウノがバンビを「チョルヒョン（下っ端兄さん）」と呼び、平冷を禁止して真夏に熱いカルグクスを食べようと言う",

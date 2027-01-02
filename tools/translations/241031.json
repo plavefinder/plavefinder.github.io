@@ -49,7 +49,7 @@
    "start": 199,
    "ko": "데뷔 600일 선물로 노아와 은호가 전에 장난스럽게 불렀던 <내게 오는 길>을 제대로 부르기로 한다",
    "ja": {
-    "summary": "デビュー600日のプレゼントとして、以前ふざけて歌った「私に来る道」をちゃんと歌うことにする",
+    "summary": "デビュー600日のプレゼントとして、ノアとウノが以前ふざけて歌った「私に来る道」をちゃんと歌うことにする",
     "keywords": [
      "600日",
      "プレゼント",
@@ -513,7 +513,7 @@
    }
   },
   {
-   "start": 1495,
+   "start": 1543,
    "ko": "노아와 은호가 모든 부모님 앞에서 펌펍더볼륨을 춰 학예회 같았다며 밤비 어머니의 일화를 푼다",
    "ja": {
     "summary": "ノアとウノが全員の両親の前でPump Up The Volumeを踊って学芸会のようだったと、バンビの母の話を明かす",
@@ -612,7 +612,7 @@
     ]
    },
    "en": {
-    "summary": "While talking about how they eat bungeoppang, Noah shares he plays with it first and eats it like hunting prey",
+    "summary": "While talking with Eunho about how they eat bungeoppang, Noah shares he plays with it first and eats it like hunting prey",
     "keywords": [
      "bungeoppang",
      "custard",

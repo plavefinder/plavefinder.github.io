@@ -305,7 +305,7 @@
    "start": 1029,
    "ko": "은호가 스예스 사예스 같은 은호어를 쓰며 SNOW 앱 선물을 소개하자 하민이 노24도 있다고 맞장구친다",
    "ja": {
-    "summary": "ウノが独特の「ウノ語」を使ってSNOWアプリのプレゼントを紹介し、ハミンもそれに合わせて返事をする",
+    "summary": "ウノが「スイェス」「サイェス」のようなウノ語でSNOWアプリのプレゼントを紹介すると、ハミンも「ノー24もある」と合わせる",
     "keywords": [
      "SNOW",
      "ウノ語",
@@ -317,7 +317,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho uses his signature slang to introduce a SNOW app gift for fans, and Hamin plays along with his own wordplay",
+    "summary": "Eunho plugs a SNOW app gift in his own slang, like “S-yes” and “Sa-yes,” and Hamin plays along: “Then there’s No24 too”",
     "keywords": [
      "SNOW",
      "Eunho slang",
@@ -329,7 +329,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎用自創「銀虎語」介紹SNOW的禮物，河玟也學著接話",
+    "summary": "銀虎用「S-yes」「Sa-yes」這種銀虎語介紹SNOW的禮物，河玟也接話說「那也有No24」",
     "keywords": [
      "SNOW",
      "銀虎語",
@@ -1292,7 +1292,7 @@
    }
   },
   {
-   "start": 4495,
+   "start": 4531,
    "ko": "입덕 순간 1~3위 맞히기 퀴즈에서 밤비와 은호가 바다갈까와 춤 4위 결정전을 외치며 오답을 낸다",
    "ja": {
     "summary": "沼落ち瞬間1〜3位当てクイズで、バンビとウノが「海に行こうか」と「ダンス4位決定戦」を叫んで不正解になる",

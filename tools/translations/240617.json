@@ -306,7 +306,7 @@
    "start": 839,
    "ko": "은호가 친구 강아지를 돌려보내기 아쉽다는 사연에 자주 보면 된다고 답해 T 가나디 소리를 듣는다",
    "ja": {
-    "summary": "友達の犬を返すのが寂しいというお便りに、よく会いに行けばいいと答え「Tカナディ」と呼ばれる",
+    "summary": "ウノが、友達の犬を返すのが寂しいというお便りに、よく会いに行けばいいと答え「Tカナディ」と呼ばれる",
     "keywords": [
      "一時預かり",
      "犬",
@@ -475,7 +475,7 @@
    "start": 1468,
    "ko": "은호가 멤버들과 메뉴 정하는 법을 말하고 직장 막내에게 귀여운 버전으로 점심을 추천한다",
    "ja": {
-    "summary": "メンバーとのメニューの決め方を話し、職場の末っ子に可愛いバージョンでランチをおすすめする",
+    "summary": "ウノがメンバーとのメニューの決め方を話し、職場の末っ子に可愛いバージョンでランチをおすすめする",
     "keywords": [
      "ランチおすすめ",
      "メンバー"
@@ -598,7 +598,7 @@
    "start": 1784,
    "ko": "은호가 퇴근 2시간 걸리는 사연자에게 2시간 동안 먹을 뷔페식 배달을 추천한다",
    "ja": {
-    "summary": "退勤に2時間かかるお便りの主に、2時間かけて食べるビュッフェ式デリバリーをおすすめする",
+    "summary": "ウノが、退勤に2時間かかるお便りの主に、2時間かけて食べるビュッフェ式デリバリーをおすすめする",
     "keywords": [
      "退勤",
      "ヘトヘト",
@@ -928,7 +928,7 @@
    }
   },
   {
-   "start": 2736,
+   "start": 2780,
    "ko": "은호와 하민이 위버스콘 스탠드 마이크 안무를 짠 밤비와 하민의 비하인드를 들려준다",
    "ja": {
     "summary": "ウノとハミンがWeverse Conのスタンドマイク振り付けを考えたバンビとハミンの裏話を明かす",
@@ -1469,7 +1469,7 @@
    }
   },
   {
-   "start": 5168,
+   "start": 5214,
    "ko": "은호와 하민이 체크미우 입덕편을 진행하며 자체 제작 과정과 기다리는 예준을 언급한다",
    "ja": {
     "summary": "ウノとハミンがチェックリスト企画を進めながら、自主制作の過程といつも待っているイェジュンに言及する",
@@ -1524,7 +1524,7 @@
     ]
    },
    "en": {
-    "summary": "Talking about why they dislike summer, Hamin brags that he catches mosquitoes using both his hands and feet",
+    "summary": "Talking about why he and Eunho dislike summer, Hamin brags that he catches mosquitoes using both his hands and feet",
     "keywords": [
      "summer",
      "mosquito",
@@ -1536,7 +1536,7 @@
     ]
    },
    "tw": {
-    "summary": "聊到討厭夏天的理由時，河玟炫耀自己會用手和腳打蚊子",
+    "summary": "和銀虎聊到討厭夏天的理由時，河玟炫耀自己會用手和腳打蚊子",
     "keywords": [
      "夏天",
      "蚊子",
@@ -1772,7 +1772,7 @@
     ]
    },
    "en": {
-    "summary": "Picking iconic fan clips, Hamin clarifies his famous car sound effect was actually “ttiruriru,” not “ruriru”",
+    "summary": "Picking iconic fan clips with Eunho, Hamin clarifies his famous car sound effect was actually “ttiruriru,” not “ruriru”",
     "keywords": [
      "sound effect",
      "ttiruriru",
