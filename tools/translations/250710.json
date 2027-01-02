@@ -84,9 +84,9 @@
   },
   {
    "start": 625,
-   "ko": "예준이 온몸에 알이 배었다고 하자 밤비가 러닝을 해서 그런 거냐고 묻는다",
+   "ko": "예준이 온몸에 알이 배었다고 하자 노아가 이유를 묻고 밤비는 러닝 때문일 거라고 한다",
    "ja": {
-    "summary": "イェジュンが全身筋肉痛だと言うと、バンビがランニングしたからかと尋ねる",
+    "summary": "イェジュンが全身筋肉痛だと言うと、ノアが理由を尋ね、バンビはランニングのせいだと言う",
     "keywords": [
      "筋肉痛",
      "ランニング",
@@ -98,7 +98,7 @@
     ]
    },
    "en": {
-    "summary": "When Yejun complains his whole body is sore, Bamby asks if it is from running",
+    "summary": "When Yejun complains his whole body is sore, Noah asks why and Bamby suggests it is from running",
     "keywords": [
      "muscle soreness",
      "running",
@@ -110,7 +110,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊說全身痠痛到處都鐵腿，斑比問他是不是因為跑步的關係",
+    "summary": "藝俊說全身肌肉痠痛，諾亞問原因，斑比則說可能是因為跑步",
     "keywords": [
      "肌肉痠痛",
      "跑步",

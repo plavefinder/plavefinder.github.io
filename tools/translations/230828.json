@@ -664,7 +664,7 @@
     ]
    },
    "tw": {
-    "summary": "翻唱和聲時原本唱低音的銀虎，被諾亞像流氓一樣叫他直接唱高的，結果飆到三個八度",
+    "summary": "翻唱和聲時原本唱低音的銀虎，被諾亞像流氓一樣叫他直接唱高音，結果唱到第3個八度音域",
     "keywords": [
      "高音",
      "諾亞語氣"
@@ -803,9 +803,9 @@
   },
   {
    "start": 1097,
-   "ko": "안무를 계속 바꾸고 싶어지는 밤비가 연습 중에도 혼자 빠져 수정하자 노아까지 나서서 밤비야 바꾸지 말자고 말린 적이 있다고 한다",
+   "ko": "밤비가 안무를 계속 바꾸고 싶어 연습 중에도 혼자 빠진다고 하자 은호는 노아까지 나서서 밤비야 바꾸지 말자고 말린 적이 있다고 한다",
    "ja": {
-    "summary": "振り付けを変えたくなってしまうバンビが練習中も1人で直し続け、ノアまで「バンビ、変えるのはやめよう」と止めたことがあると話す",
+    "summary": "振り付けを変えたくなり練習中も1人で抜けることがあるというバンビに、ウノがノアまで「バンビ、変えるのはやめよう」と止めたことがあると話す",
     "keywords": [
      "振り付け変更",
      "ノアの制止"
@@ -816,7 +816,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby can’t stop tweaking choreography, even slipping off mid-practice to change it, till Noah himself pleaded, “Bamby, no more changes”",
+    "summary": "Bamby admits slipping away during practice to tweak choreography, and Eunho recalls that even Noah once told him, “Bamby, let’s stop changing it”",
     "keywords": [
      "choreography changes",
      "Noah’s plea"
@@ -827,7 +827,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比忍不住一直改編舞，練習時還自己跑去修，連諾亞都出面說「斑比，別再改了」",
+    "summary": "斑比說自己忍不住想改編舞，練習時還會獨自離開去修改，銀虎則回憶連諾亞都曾出面勸斑比別再改了",
     "keywords": [
      "改編舞",
      "諾亞阻止"

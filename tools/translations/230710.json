@@ -152,12 +152,13 @@
   },
   {
    "start": 706,
-   "ko": "노아가 팔로워 10만 명 돌파 소식을 전하며 이제 유튜브 실버 버튼을 받는다고 하자 은호가 실버호 버튼이라며 기뻐한다",
+   "ko": "노아가 빌리빌리 팔로워 10만 명 돌파 소식을 전하며 유튜브 실버 버튼처럼 실버 상패를 받는다고 하자 은호가 실버호 버튼이라며 기뻐한다",
    "ja": {
-    "summary": "ノアがフォロワー10万人突破を報告し、YouTubeの銀の盾がもらえると言うと、ウノが「シルバーホ」の盾だと喜ぶ",
+    "summary": "ノアがbilibiliのフォロワー10万人突破を報告し、YouTubeの銀の盾のような表彰盾がもらえると言うと、ウノが「シルバーホボタン」だと喜ぶ",
     "keywords": [
      "銀の盾",
-     "時期"
+     "時期",
+     "bilibili"
     ],
     "queries": [
      "ノア 銀の盾 時期",
@@ -165,10 +166,11 @@
     ]
    },
    "en": {
-    "summary": "Noah announces they’ve passed 100,000 followers and will get a YouTube Silver Button, and Eunho delightedly claims it as the Silverho Button",
+    "summary": "Noah announces that PLAVE has passed 100,000 followers on Bilibili and will receive a silver award like YouTube’s Silver Button, prompting Eunho to joke about a “Silverho Button”",
     "keywords": [
      "YouTube Silver Play Button",
-     "award"
+     "award",
+     "Bilibili"
     ],
     "queries": [
      "Noah YouTube Silver Play Button award",
@@ -176,10 +178,11 @@
     ]
    },
    "tw": {
-    "summary": "諾亞宣布追蹤突破十萬，可以拿到YouTube銀色獎牌，銀虎開心說是「Silverho獎牌」",
+    "summary": "諾亞宣布PLAVE在bilibili的追蹤人數突破十萬，將獲得類似YouTube白銀創作者獎的銀色獎牌，銀虎開心地開玩笑說是「Silverho獎牌」",
     "keywords": [
      "YouTube",
-     "白銀創作者獎"
+     "白銀創作者獎",
+     "bilibili"
     ],
     "queries": [
      "諾亞 YouTube 白銀創作者獎",

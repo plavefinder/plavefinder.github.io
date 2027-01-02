@@ -762,7 +762,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby says he has been doing subtle, thoughtful things for his Secret Santa during schedules, though they might be too subtle to notice",
+    "summary": "Bamby says he has been doing thoughtful things for his assigned Secret Santa recipient during schedules, though they might be too subtle to notice",
     "keywords": [
      "Secret Santa",
      "thoughtful",
@@ -2038,9 +2038,9 @@
   },
   {
    "start": 6595,
-   "ko": "퀘스트를 마친 밤비가 플리들과 같이 사냥하며 자신이 세 보인다고 감탄하다 몬스터가 없다고 한다",
+   "ko": "밤비가 플리들과 같이 사냥하며 자신이 세 보인다고 감탄하고 퀘스트를 마친 뒤 몬스터가 없다고 한다",
    "ja": {
-    "summary": "バンビが、クエストを終えてPLLIと一緒に狩りをし、自分が強そうだと感心するがモンスターがいないと言う",
+    "summary": "バンビがPLLIと一緒に狩りをして自分が強そうだと感心し、クエストを終えた後にモンスターがいないと言う",
     "keywords": [
      "メイプルストーリー",
      "狩り",
@@ -2053,7 +2053,7 @@
     ]
    },
    "en": {
-    "summary": "After finishing a quest, Bamby hunts with PLLI, admires how strong he looks, then realizes all the monsters are gone",
+    "summary": "Bamby hunts with PLLI, marvels at how strong he looks, completes the quest and then wonders where all the monsters went",
     "keywords": [
      "MapleStory",
      "hunting",
@@ -2066,7 +2066,7 @@
     ]
    },
    "tw": {
-    "summary": "解完任務的斑比和PLLI一起打怪，感嘆自己看起來超強，結果發現怪物都沒了",
+    "summary": "斑比和PLLI一起打怪，感嘆自己看起來超強，完成任務後又疑惑怪物怎麼都不見了",
     "keywords": [
      "新楓之谷",
      "打怪",
@@ -2167,9 +2167,9 @@
   },
   {
    "start": 7303,
-   "ko": "밤비가 플리와 처음부터 게임하니 정신없지만 재밌었고 혼자가 아니었던 것 같다고 소감을 말한다",
+   "ko": "밤비가 플리와 처음부터 메이플스토리를 함께 하니 정신없지만 재미있었다고 소감을 전한다",
    "ja": {
-    "summary": "バンビが、PLLIと最初からゲームができて慌ただしかったけど楽しく、1人じゃなかった気がすると感想を話す",
+    "summary": "バンビがPLLIと最初からメイプルストーリーを一緒にプレイして慌ただしかったけれど楽しかったと感想を話す",
     "keywords": [
      "感想",
      "気疲れ",
@@ -2182,7 +2182,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby reflects that starting the game from scratch with PLLI was hectic yet fun, and made him feel like he wasn’t alone",
+    "summary": "Bamby reflects that starting MapleStory from scratch with PLLI was hectic yet fun",
     "keywords": [
      "reflection",
      "drained",
@@ -2195,7 +2195,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比說和PLLI從頭開始玩遊戲雖然混亂但很好玩，覺得今天好像不是自己一個人",
+    "summary": "斑比感嘆和PLLI一起從頭玩新楓之谷雖然手忙腳亂但很好玩",
     "keywords": [
      "心得",
      "心累",

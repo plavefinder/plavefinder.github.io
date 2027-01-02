@@ -1657,9 +1657,9 @@
   },
   {
    "start": 6054,
-   "ko": "노아와 밤비가 한 팀이 된 야타즈가 상대 팀에게 노아의 연속 실수로 5대0으로 패배해 족구 초보 소리를 듣는다",
+   "ko": "노아와 밤비가 한 팀이 된 형 야타즈가 노아의 연속 실수로 5대0으로 패배해 족구 초보 소리를 듣는다",
    "ja": {
-    "summary": "ノアとバンビが組んだヤタズがノアの連続ミスで相手チームに5対0で敗れ、チョック初心者呼ばわりされる",
+    "summary": "ノアとバンビの「兄ヤタズ」がノアの連続ミスで相手チームに5対0で敗れ、チョック初心者呼ばわりされる",
     "keywords": [
      "チョック",
      "ヤタズ",
@@ -1671,7 +1671,7 @@
     ]
    },
    "en": {
-    "summary": "Noah and Bamby team up as Yataz only to lose 5-0 due to Noah’s back-to-back mistakes, getting teased as total jokgu beginners",
+    "summary": "The older Yataz team, Noah and Bamby, loses 5-0 due to Noah’s back-to-back mistakes, getting teased as total jokgu beginners",
     "keywords": [
      "jokgu",
      "Yataz",
@@ -1683,7 +1683,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞和斑比組成的Yataz因諾亞連續失誤以0比5落敗，被虧根本是足排球菜鳥",
+    "summary": "諾亞與斑比組成的「哥哥Yataz」因諾亞連續失誤以0比5落敗，被虧是足排球菜鳥",
     "keywords": [
      "足排球",
      "Yataz",
@@ -2075,9 +2075,9 @@
   },
   {
    "start": 8252,
-   "ko": "콘서트 드레스코드를 의논한 멤버들이 3일 내내 흰색과 하늘색 밝은 티셔츠에 비즈와 반다나 포인트로 통일하자고 정한다",
+   "ko": "콘서트 드레스코드를 의논한 멤버들이 3일 내내 흰색이나 하늘색 밝은 티셔츠를 입고 비즈나 반다나로 포인트를 주자고 정한다",
    "ja": {
-    "summary": "コンサートのドレスコードを話し合い、3日間とも白や水色の明るいTシャツにビーズとバンダナを合わせると決める",
+    "summary": "コンサートのドレスコードを話し合い、3日間とも白か水色の明るいTシャツに、ビーズやバンダナでアクセントをつけると決める",
     "keywords": [
      "コンサート",
      "ドレスコード",

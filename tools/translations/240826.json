@@ -1555,9 +1555,9 @@
   },
   {
    "start": 5383,
-   "ko": "5살 하민 vs 현재 하민 5명 질문에 두 사람 다 현재 멤버 5명을 고르며 테라와 화성을 정복하겠다고 한다",
+   "ko": "5살 상대 멤버와 현재 상대 멤버 5명 중 예준은 현재 하민 5명, 하민은 현재 예준 5명을 고르며 테라와 화성까지 정복할 수 있다고 한다",
    "ja": {
-    "summary": "5歳のハミン対現在のハミン5人の質問に、二人とも現在のメンバー5人を選びテラと火星を征服すると言う",
+    "summary": "5歳の相手と現在の相手5人のどちらかを選ぶ質問に、イェジュンは今のハミン5人、ハミンは今のイェジュン5人を選び、テラや火星まで征服できそうだと話す",
     "keywords": [
      "バランスゲーム",
      "複製",
@@ -1570,7 +1570,7 @@
     ]
    },
    "en": {
-    "summary": "Asked between 5-year-old Hamin or five current Hamins, both pick five current members to conquer Terra and Mars",
+    "summary": "Asked to choose between a five-year-old version of the other or five present-day clones, Yejun picks five Hamins and Hamin picks five Yejuns, joking about conquering Terra and Mars",
     "keywords": [
      "balance game",
      "clone",
@@ -1583,7 +1583,7 @@
     ]
    },
    "tw": {
-    "summary": "在5歲的河玟對5個現在的河玟的提問中，兩人都選了5個現在的成員，說要去征服Terra和火星",
+    "summary": "被問到5歲的對方與5個現在的對方要選哪個，藝俊選5個現在的河玟，河玟選5個現在的藝俊，笑說能征服Terra和火星",
     "keywords": [
      "二選一",
      "複製",

@@ -1245,9 +1245,9 @@
   },
   {
    "start": 5390,
-   "ko": "노아가 하민이에게 싸움만 시킨 건 아닌지 이야기하며 동기부여와 갈등 해결 점수를 매긴다",
+   "ko": "좀비 상황에서 노아의 리더십을 평가하며 하민에게 싸움만 맡긴 건 아닌지 이야기하고 예준과 밤비가 동기부여와 갈등 해결 점수를 매긴다",
    "ja": {
-    "summary": "ノアがハミンに戦いばかりさせたのではと話しつつ、動機づけと葛藤解決の点数を付ける",
+    "summary": "ゾンビの想定場面でノアのリーダーシップを評価し、ハミンに戦いばかり任せたのではと話しながら、イェジュンとバンビが動機づけと葛藤解決に点数をつける",
     "keywords": [
      "動機づけ",
      "葛藤解決",
@@ -1259,7 +1259,7 @@
     ]
    },
    "en": {
-    "summary": "They discuss whether Noah only made Hamin fight zombies and assign scores for motivation and conflict resolution",
+    "summary": "Evaluating Noah’s leadership in the zombie scenario, they discuss whether he only made Hamin fight, and Yejun and Bamby score motivation and conflict resolution",
     "keywords": [
      "motivation",
      "conflict resolution",
@@ -1271,7 +1271,7 @@
     ]
    },
    "tw": {
-    "summary": "討論諾亞是不是一直叫河玟去打殭屍，並替動機賦予與解決衝突項目打分",
+    "summary": "評估諾亞在假想殭屍情境中的領導力，討論他是否只叫河玟去打殭屍，藝俊與斑比替激勵與解決衝突項目打分",
     "keywords": [
      "動機賦予",
      "解決衝突",
@@ -1322,9 +1322,9 @@
   },
   {
    "start": 5651,
-   "ko": "밤비와 예준이 노아가 쓰러진 군인의 무기를 가져간 건 비윤리적이라며 2점과 1점을 주고 예준은 정글 바나나 나무도 주인이 있다며 서리라고 한다",
+   "ko": "가상의 좀비 상황에서 쓰러진 군인의 무기를 가져가겠다는 노아의 답변에 밤비와 예준이 비윤리적이라며 2점과 1점을 주고 예준은 정글 바나나 나무도 주인이 있다며 서리라고 한다",
    "ja": {
-    "summary": "バンビとイェジュンが、ノアが倒れた軍人の武器を持っていったのは非倫理的だと2点と1点をつけ、イェジュンはジャングルのバナナの木にも持ち主がいるから泥棒だと言う",
+    "summary": "架空のゾンビ状況で倒れた軍人の武器を持っていくというノアの回答に、バンビとイェジュンが非倫理的だと2点と1点をつけ、イェジュンはジャングルのバナナの木にも持ち主がいると言う",
     "keywords": [
      "倫理的思考",
      "バナナ泥棒"
@@ -1335,7 +1335,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby and Yejun give Noah just 2 and 1 on ethics for taking fallen soldiers’ weapons. Jungle banana trees have owners too, so that was theft, says Yejun",
+    "summary": "In a hypothetical zombie scenario, Bamby and Yejun score Noah’s answer about taking a fallen soldier’s weapons 2 and 1 for ethics. Yejun adds that even jungle banana trees have owners, calling it theft",
     "keywords": [
      "ethics score",
      "banana theft"
@@ -1346,7 +1346,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比和藝俊認為諾亞拿走倒下軍人的武器不道德，只給2分和1分，藝俊還說叢林的香蕉樹也有主人，那是偷摘",
+    "summary": "在假想的殭屍情境中，對於諾亞回答要拿走倒下軍人的武器，斑比與藝俊認為不道德而給2分和1分，藝俊還說叢林的香蕉樹也有主人，那是偷摘",
     "keywords": [
      "道德評分",
      "偷摘香蕉"
@@ -1361,7 +1361,7 @@
    "start": 5729,
    "ko": "리더십 채점표를 바꿔 본 노아와 밤비가 예준에게 준 점수에 비가 내린다며 너무 짜서 미안하다고 웃음을 터뜨린다",
    "ja": {
-    "summary": "リーダーシップの採点表を見せ合ったノアとバンビが、イェジュンにつけた点数は雨が降っている（バツだらけだ）と言い、辛口でごめんと大笑いする",
+    "summary": "リーダーシップの採点表を見せ合ったノアとバンビが、イェジュンにつけた点数は雨が降っている（低い点数が多い）と言い、辛口でごめんと大笑いする",
     "keywords": [
      "採点表",
      "雨が降る"

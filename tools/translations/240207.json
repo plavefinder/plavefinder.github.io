@@ -722,9 +722,9 @@
   },
   {
    "start": 2726,
-   "ko": "학교 힌트가 쏟아지자 밤비가 여섯 번째 여름이라고 자신 있게 외쳐 틀리고 모두가 폭소한다",
+   "ko": "학교 힌트가 쏟아지자 밤비가 여섯 번째 여름이라고 답하고 변경 기회에도 낙장불입이라며 고집하다 틀려 모두가 폭소한다",
    "ja": {
-    "summary": "学校に関するヒントが続く中、バンビが自信満々に「The 6th Summer」と答えるが不正解で、変更も認められず全員が爆笑する",
+    "summary": "学校のヒントが続く中、バンビは「The 6th Summer」と答え、変更を勧められても撤回しないと言い張り、不正解で全員が爆笑する",
     "keywords": [
      "6番目の夏",
      "学校",
@@ -738,7 +738,7 @@
     ]
    },
    "en": {
-    "summary": "As the school-related clues pile up, Bamby confidently guesses The 6th Summer but gets it wrong and cannot change his answer, making everyone laugh",
+    "summary": "Despite the school-related clues, Bamby guesses “The 6th Summer” and refuses the chance to change his answer, getting it wrong and making everyone laugh",
     "keywords": [
      "The 6th Summer",
      "school",
@@ -752,7 +752,7 @@
     ]
    },
    "tw": {
-    "summary": "學校相關的提示一個接一個，斑比卻自信地喊出〈The 6th Summer〉，答錯又不能更改，讓大家全都笑翻",
+    "summary": "學校相關提示接連出現，斑比卻猜〈The 6th Summer〉，即使有機會改答案也堅持落子無悔，答錯後讓大家笑翻",
     "keywords": [
      "第六個夏天",
      "學校",

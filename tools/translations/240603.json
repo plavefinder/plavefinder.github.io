@@ -747,9 +747,9 @@
   },
   {
    "start": 3011,
-   "ko": "밤비가 고민이 많은 은호 이야기에 이어 하민이 노아에게 청소기를 사달라고 빌드업했다고 폭로한다",
+   "ko": "멤버들의 고민 상담 스타일을 이야기하다 하민은 결국 노아에게 사달라는 빌드업이라고 웃고, 청소기는 멤버들이 다 같이 사 주기로 했다고 밝힌다",
    "ja": {
-    "summary": "バンビが悩みの多いウノの話に続き、ハミンがノアに掃除機を買ってほしいと仕組んでいたと話す",
+    "summary": "バンビとハミンがメンバーの悩み相談の仕方を話し、ハミンは結局ノアに買ってほしいと頼む流れになると笑い、掃除機はメンバーみんなでプレゼントすることになったと明かす",
     "keywords": [
      "悩み",
      "掃除機"
@@ -760,7 +760,7 @@
     ]
    },
    "en": {
-    "summary": "Bamby talks about Eunho having many worries, then reveals Hamin set things up to ask Noah for a vacuum cleaner",
+    "summary": "Bamby and Hamin discuss how members seek advice, joking that Hamin builds up to asking Noah to buy things. They explain the vacuum cleaner is a joint gift from the members",
     "keywords": [
      "worries",
      "vacuum cleaner"
@@ -771,7 +771,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比接著銀虎煩惱很多的事，說河玟鋪陳半天是要叫諾亞買吸塵器",
+    "summary": "斑比和河玟聊成員諮詢煩惱的方式，笑說河玟鋪陳半天最後都是請諾亞買東西，並透露吸塵器最後由成員們一起送",
     "keywords": [
      "煩惱",
      "吸塵器"
@@ -958,12 +958,12 @@
    "start": 4154,
    "ko": "밤비와 하민이 강아지 이름 이소룡과 이라샤이마세 등을 던지다 이리온이 예쁘다고 정한다",
    "ja": {
-    "summary": "バンビとハミンが犬の名前候補に「イ・ソリョン」や「いらっしゃいませ」などを挙げ、「イリオン」が可愛いと決める",
+    "summary": "バンビとハミンが犬の名前候補に「ブルース・リー」や「いらっしゃいませ」などを挙げ、「イリオン」が可愛いと決める",
     "keywords": [
      "犬の名前",
      "命名",
      "イリオン",
-     "イ・ソリョン"
+     "ブルース・リー"
     ],
     "queries": [
      "バンビ ハミン 犬の名前 イリオン",

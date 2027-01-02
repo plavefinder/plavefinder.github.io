@@ -462,9 +462,9 @@
   },
   {
    "start": 1019,
-   "ko": "은호가 바지를 내려 입는다고 하자 노아와 밤비가 늑골까지 올려 입는다며 하민이 반대말은 깅새라고 놀린다",
+   "ko": "은호가 새깅으로 바지를 내려 입는다고 하자 노아와 밤비가 늑골까지 올려 입는다며 하민이 새깅을 뒤집어 깅새라고 놀린다",
    "ja": {
-    "summary": "ウノがズボンを下げて履くと言うと、ノアとバンビが肋骨まで上げていると言い、ハミンが逆の言葉は「ギンセ」だとからかう",
+    "summary": "ウノが腰パン（セギン）をしていると言うと、ノアとバンビが肋骨まで上げていると言い、ハミンがセギンを逆さにして「ギンセ」だとからかう",
     "keywords": [
      "サギング",
      "ギンセ",
@@ -477,7 +477,7 @@
     ]
    },
    "en": {
-    "summary": "When Eunho claims he wears his pants sagged, Noah and Bamby say he pulls them up to his ribs and Hamin calls it “ging-sae”",
+    "summary": "Eunho claims he wears his pants sagged, but Noah and Bamby say he pulls them up to his ribs, and Hamin reverses the Korean syllables of saeging into “ging-sae”",
     "keywords": [
      "sagging",
      "ribs",
@@ -489,7 +489,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說自己會穿垮褲，諾亞和斑比反駁他明明拉到肋骨那麼高，河玟還笑說是反過來的「ging-sae」",
+    "summary": "銀虎說自己會穿垮褲「saeging」，諾亞和斑比反駁他明明拉到肋骨那麼高，河玟還把音節倒過來笑說是「ging-sae」",
     "keywords": [
      "垮褲",
      "肋骨",
@@ -633,9 +633,9 @@
   },
   {
    "start": 1465,
-   "ko": "바디프로필 진행 여부를 두고 노아가 밤비와 은호를 설득하고 예준은 내후년으로 미루려 해 티격태격한다",
+   "ko": "바디프로필을 두고 노아가 밤비·은호·하민의 준비 이야기를 하자 예준은 한다면 내후년쯤 생각하겠다고 해 티격태격한다",
    "ja": {
-    "summary": "ボディプロフィールの進行についてノアがバンビとウノを説得し、イェジュンは再来年に先延ばししようと言い合う",
+    "summary": "ボディプロフィールについてノアがバンビ、ウノ、ハミンの準備の話をすると、イェジュンは撮るなら再来年に考えると言い合う",
     "keywords": [
      "ボディプロフィール",
      "運動",
@@ -648,7 +648,7 @@
     ]
    },
    "en": {
-    "summary": "Noah tries persuading Bamby and Eunho to shoot body profiles while Yejun tries pushing his own off until the year after next",
+    "summary": "Noah discusses Bamby, Eunho and Hamin’s plans for body profile photos, while Yejun says he would consider his the year after next, sparking playful bickering",
     "keywords": [
      "body profile",
      "workout",
@@ -661,7 +661,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞努力說服斑比和銀虎拍身材寫真，藝俊則試圖把自己的進度拖到後年",
+    "summary": "諾亞聊起斑比、銀虎與河玟拍身材寫真的準備情況，藝俊卻說要拍的話可能得等到後年再考慮，引發鬥嘴",
     "keywords": [
      "身材寫真",
      "運動",
@@ -1189,9 +1189,9 @@
   },
   {
    "start": 3315,
-   "ko": "쇼핑 키워드에서 노아가 하민이 자신을 몰래 따라 산다고 몰아가자 2026년에 누가 먼저 샀는지 표를 만들자고 한다",
+   "ko": "쇼핑 키워드에서 노아가 하민이 자신을 몰래 따라 산다고 몰아가자 예준이 2026년에 누가 먼저 샀는지 표를 만들자고 한다",
    "ja": {
-    "summary": "ショッピングのキーワードでハミンが自分をこっそり真似して買うとノアが責め、2026年に表を作ろうと話す",
+    "summary": "ショッピングの話でノアがハミンは自分をこっそり真似して買うと言うと、イェジュンが2026年はどちらが先に買ったか表にしようと提案する",
     "keywords": [
      "ショッピング",
      "ノアの真似",
@@ -1232,9 +1232,9 @@
   },
   {
    "start": 3456,
-   "ko": "은호가 옷 스타일 뚝심이 있는 예준을 롤모델로 꼽자 예준이 아끼던 검은 패딩과 경량 숏패딩을 샀다고 밝힌다",
+   "ko": "은호가 옷 스타일 뚝심이 있는 예준을 롤모델로 꼽자 예준이 오래 입어 몸에 딱 맞는 검은 옷 이야기를 하고 경량 숏패딩을 하나 샀다고 밝힌다",
    "ja": {
-    "summary": "服のスタイルに芯があるイェジュンをウノがロールモデルに挙げ、大切にしていた黒いダウンと軽量ショートダウンを買ったとイェジュンが明かす",
+    "summary": "服のスタイルに芯があるイェジュンをウノがロールモデルに挙げ、イェジュンは長く着て体になじんだ黒い服の話をし、新たに軽量ショートダウンを1着買ったと明かす",
     "keywords": [
      "イェジュンファッション",
      "一貫性",
@@ -1247,7 +1247,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho picks Yejun as his fashion role model for his stubborn consistency, and Yejun shares he bought a cherished black padded jacket and light short puffer",
+    "summary": "Eunho picks Yejun as his fashion role model for his stubborn consistency. Yejun talks about the black hoodie he’s worn so long it fits him perfectly and reveals he bought a light short puffer",
     "keywords": [
      "Yejun fashion",
      "consistency",
@@ -1260,7 +1260,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎稱讚藝俊穿搭始終如一是自己的榜樣，藝俊便透露自己買了黑色羽絨外套和輕薄短版羽絨服",
+    "summary": "銀虎稱讚藝俊穿搭始終如一是自己的榜樣，藝俊聊起穿久了變得完全合身的黑色衣服，並透露買了一件輕薄短版羽絨服",
     "keywords": [
      "藝俊穿搭",
      "始終如一",
@@ -1795,7 +1795,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin says Eunho gets completely sucked into his own world showing him funny clips, and Yejun jokes “Samajoe” will last till next summer",
+    "summary": "Eunho admits he keeps showing Hamin funny clips and gets immersed in his own world; Yejun jokes that “Samajoe” will last through the first half of next year",
     "keywords": [
      "Samajoe",
      "immersed",

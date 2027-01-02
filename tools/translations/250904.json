@@ -1070,9 +1070,9 @@
   },
   {
    "start": 3199,
-   "ko": "첫 번째 종목 외계 인간 컬링 1라운드에서 은호가 멤버들이 탄 카트를 밀어 모두 0점을 받는다",
+   "ko": "첫 번째 종목 외계 인간 컬링 1라운드에서 은호가 멤버들이 탄 카트를 밀지만 0점을 받는다",
    "ja": {
-    "summary": "第1種目「外界人間カーリング」の1ラウンドで、ウノがメンバーの乗ったカートを押して全員0点になる",
+    "summary": "第1種目「外界人間カーリング」の1ラウンドで、ウノがメンバーの乗ったカートを押すが0点に終わる",
     "keywords": [
      "外界人間カーリング",
      "カート",
@@ -1084,7 +1084,7 @@
     ]
    },
    "en": {
-    "summary": "In Round 1 of “Alien Human Curling,” Eunho pushes the members on carts, resulting in 0 points for everyone",
+    "summary": "In Round 1 of “Alien Human Curling,” Eunho pushes the members on carts but scores 0 points",
     "keywords": [
      "alien human curling",
      "cart",
@@ -1096,7 +1096,7 @@
     ]
    },
    "tw": {
-    "summary": "第一項「外星人類冰壺」第一回合中，銀虎推著坐推車的成員結果全員拿0分",
+    "summary": "第一項「外星人類冰壺」第一回合中，銀虎推著坐推車的成員，結果得了0分",
     "keywords": [
      "外星人類冰壺",
      "推車",

@@ -1425,9 +1425,9 @@
   },
   {
    "start": 4460,
-   "ko": "밖에서 데이트 대 집에서 데이트 질문에 예준과 하민이 1차 밖, 2차 집을 거쳐 집에 한 표를 던진다",
+   "ko": "밖에서 데이트 대 집에서 데이트 질문에 예준은 집을 선호하고 하민은 겨울을 느끼러 밖에 나가는 것도 좋겠다며 결국 함께 밖에서 놀기로 한다",
    "ja": {
-    "summary": "「外デート vs 家デート」の質問で、イェジュンとハミンが1次会外・2次会家を経て最終的に家を選ぶ",
+    "summary": "外デートか家デートかの質問に、イェジュンは家が好きだと答え、ハミンは冬を感じに外へ出るのもいいと話し、結局一緒に外で遊ぼうと決める",
     "keywords": [
      "デート",
      "内向的",
@@ -1440,7 +1440,7 @@
     ]
    },
    "en": {
-    "summary": "Asked to choose between outdoor or home dates, introverts Yejun and Hamin suggest doing both before ultimately voting for home",
+    "summary": "Asked to choose between outdoor and home dates, Yejun prefers home, while Hamin also likes home but wants to enjoy winter outside. They end up agreeing to go out together",
     "keywords": [
      "date",
      "introvert",
@@ -1453,7 +1453,7 @@
     ]
    },
    "tw": {
-    "summary": "被問到「外出約會 vs 居家約會」，內向的藝俊和河玟先說第一攤外出第二攤回家，最後都投給在家約會",
+    "summary": "被問到外出約會或居家約會，藝俊比較喜歡在家，河玟則覺得外出感受冬天也不錯，最後兩人約好一起出去玩",
     "keywords": [
      "約會",
      "內向",

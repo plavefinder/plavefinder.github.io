@@ -330,9 +330,9 @@
   },
   {
    "start": 552,
-   "ko": "기대 이하면 밤비가 사는 거냐는 노아의 말에 은호는 먹다 말고 잘 먹었다고 인사하고 밤비는 다들 국물까지 비워서 뿌듯했다고 한다",
+   "ko": "하민이 기대 이하면 밤비가 사는 거냐던 노아의 말과 먹다 말고 잘 먹었다고 인사한 은호를 떠올리자, 밤비는 다들 국물까지 비워서 뿌듯했다고 한다",
    "ja": {
-    "summary": "期待以下ならバンビのおごりかとノアが言い、ウノは食べている途中でごちそうさまと言い、バンビはみんなが完食して誇らしかったと話す",
+    "summary": "ハミンが、期待以下ならバンビのおごりなのかと聞いたノアと、食べている途中でごちそうさまと言ったウノを振り返ると、バンビはみんながスープまで飲み干して誇らしかったと話す",
     "keywords": [
      "平壌冷麺",
      "おごり"
@@ -343,7 +343,7 @@
     ]
    },
    "en": {
-    "summary": "If the naengmyeon fell short, Bamby was paying, Noah ruled, so Eunho thanked him for the meal mid-bite. Everyone finished, and Bamby was proud",
+    "summary": "Hamin recalls Noah asking if Bamby would pay if the naengmyeon fell short of expectations, and Eunho thanking him mid-meal. Bamby says he was proud that everyone finished even the broth",
     "keywords": [
      "Pyongyang naengmyeon",
      "who pays"
@@ -354,7 +354,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞說不好吃就斑比請客，銀虎吃到一半就先說謝謝招待，結果大家都喝到見底，斑比很欣慰",
+    "summary": "河玟回憶諾亞問如果不如預期是不是斑比請客，銀虎還吃到一半就先說謝謝招待，斑比則說大家連湯都喝光了，讓他很有成就感",
     "keywords": [
      "平壤冷麵",
      "請客"

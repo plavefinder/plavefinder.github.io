@@ -1851,9 +1851,9 @@
   },
   {
    "start": 7250,
-   "ko": "플리들의 댓글을 보며 밤비가 하민을 6학생이라고 말실수해 두 사람이 6학년 유학생 드립으로 크게 웃는다",
+   "ko": "플리들의 댓글을 보던 밤비가 6학년 플리를 6학생이라고 말실수해 하민과 6학년 유학 농담을 하며 웃는다",
    "ja": {
-    "summary": "PLLIのコメントを見ていたバンビがハミンを「6学生」と言い間違え、2人で「6年生留学生」ネタに大笑いする",
+    "summary": "PLLIのコメントを読んでいたバンビが小学6年生のPLLIを「6学生」と言い間違え、ハミンと6年生で留学するという冗談で笑う",
     "keywords": [
      "6学生",
      "言い間違い",
@@ -1866,7 +1866,7 @@
     ]
    },
    "en": {
-    "summary": "Reading comments, Bamby slips up and calls Hamin a “6-student” instead of “6th grader,” sending both laughing over a “6th-grade study abroad student” joke",
+    "summary": "Reading PLLI comments, Bamby accidentally calls a sixth-grade PLLI a “6-student,” and Hamin jokes about studying abroad in sixth grade",
     "keywords": [
      "6-student",
      "slip of the tongue",
@@ -1879,7 +1879,7 @@
     ]
    },
    "tw": {
-    "summary": "看著PLLI的留言，斑比把河玟的「小六生」口誤講成「6學生」，兩人便用「小六留學生」的哏大笑不止",
+    "summary": "斑比看PLLI留言時把一位小六PLLI口誤說成「6學生」，河玟接著開起六年級留學的玩笑，兩人笑了起來",
     "keywords": [
      "6學生",
      "口誤",

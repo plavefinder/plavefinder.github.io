@@ -2668,9 +2668,9 @@
   },
   {
    "start": 7561,
-   "ko": "신입 교도관 시험에서 하민이 가장 좋아하는 것을 고른다",
+   "ko": "신입 교도관 시험에서 예준이 하민이가 좋아하는 것을 가장 좋아하는 것으로 착각해 플리를 고르자 하민이 질문에 답이 있다고 알려 준다",
    "ja": {
-    "summary": "新人看守の試験でハミンが一番好きなものを選ぶ",
+    "summary": "新人看守の試験で、イェジュンが「ハミンの好きなもの」を「一番好きなもの」と勘違いしてPLLIを選ぶと、ハミンが答えは質問の中にあると教える",
     "keywords": [
      "PLLI",
      "ラーメン",
@@ -2685,7 +2685,7 @@
     ]
    },
    "en": {
-    "summary": "For the rookie guard test, the question is what Hamin likes the most",
+    "summary": "In the rookie guard test, Yejun mistakes what Hamin likes for what he likes most and picks PLLI, so Hamin hints that the answer is in the question",
     "keywords": [
      "PLLI",
      "ramen",
@@ -2700,7 +2700,7 @@
     ]
    },
    "tw": {
-    "summary": "在新進獄警測驗中選出河玟最喜歡的東西",
+    "summary": "新進獄警測驗中，藝俊把「河玟喜歡的東西」誤會成「最喜歡的東西」而選了PLLI，河玟提示答案就在題目裡",
     "keywords": [
      "PLLI",
      "泡麵",

@@ -303,9 +303,9 @@
   },
   {
    "start": 815,
-   "ko": "강아지를 밤비라고 부르며 앉아를 외치던 둘이 말을 안 듣고 일어나자 일어나라고 한 거였다며 훈련에 성공한 척한다",
+   "ko": "강아지를 밤비라고 부르며 앉아를 외치던 노아가 은호에게 말을 안 듣는 것 같다는 말을 듣고, 강아지가 일어나자 일어나라고 한 거였다며 훈련에 성공한 척한다",
    "ja": {
-    "summary": "子犬をバンビと呼んでお座りを命じる2人が、言うことを聞かず立ち上がると、立てと言ったのだと訓練に成功したふりをする",
+    "summary": "子犬をバンビと呼んでお座りを命じるノアにウノが言うことを聞いていないと指摘すると、子犬が立ち上がり、ノアは最初から立てと言ったのだと訓練に成功したふりをする",
     "keywords": [
      "子犬",
      "しつけ"
@@ -316,7 +316,7 @@
     ]
    },
    "en": {
-    "summary": "Calling the puppy Bamby, they order it to sit, and when it gets up instead, Noah insists that’s what he’d told it to do",
+    "summary": "Noah calls the puppy Bamby and orders it to sit. When Eunho points out that it isn’t listening, the puppy gets up, and Noah pretends that he had ordered it to stand all along",
     "keywords": [
      "puppy",
      "dog training"
@@ -327,7 +327,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人叫小狗「斑比」命令坐下，結果牠反而站起來，諾亞硬說自己本來就是叫牠起來",
+    "summary": "諾亞叫小狗「斑比」並命令牠坐下，銀虎指出牠好像不太聽話，結果小狗站了起來，諾亞就裝作自己本來是叫牠起立",
     "keywords": [
      "小狗",
      "訓練"

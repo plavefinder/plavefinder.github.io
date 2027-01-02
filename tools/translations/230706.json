@@ -492,7 +492,7 @@
    "start": 1598,
    "ko": "납량특집을 제대로 발음하지 못한 셋이 글자 조합이 잘못됐다며 될 때까지 따라 해 보다 남냥으로 부르기로 한다",
    "ja": {
-    "summary": "「ナムニャン（納涼）特集」をうまく発音できない3人が、文字の組み合わせがおかしいと言いながら何度も挑戦し、結局あきらめる",
+    "summary": "「納涼特集」の韓国語の発音に苦戦する3人が、文字の組み合わせがおかしいと言いながら何度も挑戦し、結局「ナムニャン特集」と呼ぶことにする",
     "keywords": [
      "納涼特集",
      "発音"
@@ -503,7 +503,7 @@
     ]
    },
    "en": {
-    "summary": "None of them can pronounce the Korean word for “summer chiller special,” so they blame the letters, try over and over, and give up",
+    "summary": "The three struggle to pronounce the Korean term for a summer horror special, blame the letter combination, and after repeated attempts decide to call it “namnyang special” instead",
     "keywords": [
      "summer horror special",
      "pronunciation"
@@ -514,7 +514,7 @@
     ]
    },
    "tw": {
-    "summary": "三人怎麼都唸不好「納涼特輯」的韓文，怪字母組合有問題，練了半天乾脆放棄",
+    "summary": "三人怎麼都唸不好「納涼特輯」的韓文，怪字母組合有問題，反覆練習後乾脆決定叫它「namnyang特輯」",
     "keywords": [
      "納涼特輯",
      "發音"
@@ -1573,9 +1573,9 @@
   },
   {
    "start": 6000,
-   "ko": "셋이 휘성의 나였으면 앞부분을 시작하면서 같이 노래하는 게 처음이냐고 묻자 뱅뱅뱅을 불렀다고 떠올린다",
+   "ko": "셋이 나윤권의 나였으면 앞부분을 시작하면서 같이 노래하는 게 처음이냐고 묻자 뱅뱅뱅을 불렀다고 떠올린다",
    "ja": {
-    "summary": "3人でフィソンの「僕だったら」を歌い始め、一緒に歌うのは初めてかと聞くと「BANG BANG BANG」を歌ったと思い出す",
+    "summary": "3人でナ・ユングォンの「僕だったら」を歌い始め、一緒に歌うのは初めてかと聞くと「BANG BANG BANG」を歌ったと思い出す",
     "keywords": [
      "「僕だったら」",
      "ライブ"
@@ -1586,18 +1586,18 @@
     ]
    },
    "en": {
-    "summary": "Starting Wheesung’s ballad together, they wonder if it’s their first song as a trio, then remember they once did “BANG BANG BANG”",
+    "summary": "As the three start Na Yoon-kwon’s “If It Were Me,” they wonder if it’s their first time singing together, then remember doing “BANG BANG BANG”",
     "keywords": [
-     "Wheesung",
+     "Na Yoon-kwon",
      "live singing"
     ],
     "queries": [
-     "Yejun Wheesung",
+     "Yejun Na Yoon-kwon",
      "Yejun live singing"
     ]
    },
    "tw": {
-    "summary": "三人合唱輝星的〈如果是我〉，問這是不是第一次一起唱，才想起以前唱過〈BANG BANG BANG〉",
+    "summary": "三人開始合唱羅允權的〈如果是我〉，問這是不是第一次一起唱，才想起以前唱過〈BANG BANG BANG〉",
     "keywords": [
      "〈如果是我〉",
      "現場演唱"

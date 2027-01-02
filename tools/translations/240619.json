@@ -386,9 +386,9 @@
   },
   {
    "start": 1332,
-   "ko": "멤버들이 데뷔곡 기다릴께를 라이브로 부르고 하민이 댓글에 애국가 나온다는 말이 있었다고 웃으며 아스테룸의 애국가라고 한다",
+   "ko": "멤버들이 데뷔곡 기다릴게를 라이브로 부르고 하민이 댓글에 애국가 나온다는 말이 있었다고 웃으며 아스테룸의 애국가라고 한다",
    "ja": {
-    "summary": "デビュー曲「Wait for you」をライブで歌い、ハミンがコメントに「国歌みたい」とあったと笑う",
+    "summary": "デビュー曲「Wait for you」をライブで歌い、ハミンがコメントに「国歌みたい」とあったと笑い、アステルムの国歌だと付け加える",
     "keywords": [
      "待ってるね",
      "ライブ",
@@ -401,7 +401,7 @@
     ]
    },
    "en": {
-    "summary": "After singing “Wait for you” live, Hamin laughs about a comment calling it Asterum’s national anthem",
+    "summary": "After singing “Wait for you” live, Hamin laughs at a comment comparing it to a national anthem and calls it Asterum’s national anthem himself",
     "keywords": [
      "Wait for you",
      "live",
@@ -414,7 +414,7 @@
     ]
    },
    "tw": {
-    "summary": "現場演唱出道曲〈Wait for you〉後，河玟笑說留言有人說像播國歌一樣",
+    "summary": "現場演唱出道曲〈Wait for you〉後，河玟笑說留言有人說像播國歌一樣，並稱這是Asterum的國歌",
     "keywords": [
      "Wait for you",
      "現場",

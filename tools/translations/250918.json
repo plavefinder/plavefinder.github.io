@@ -1039,9 +1039,9 @@
   },
   {
    "start": 2709,
-   "ko": "은호가 한치회는 싫어하지만 삭힌 홍어삼합은 좋아하고 매생이는 못 먹는다고 말한다",
+   "ko": "은호가 연어와 한치회는 별로 좋아하지 않지만 삭힌 홍어삼합은 좋아한다고 말한다",
    "ja": {
-    "summary": "ウノがケンサキイカの刺身は苦手だが発酵ガンギエイの三合は好きで、カプサアオノリは食べられないと話す",
+    "summary": "ウノがサーモンやケンサキイカの刺身は苦手だが、発酵ガンギエイの三合は好きだと話す",
     "keywords": [
      "ガンギエイ",
      "アオノリ"
@@ -1052,7 +1052,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho says he dislikes squid sashimi and maesaengi seaweed, though he loves fermented skate samhap",
+    "summary": "Eunho says he dislikes salmon and spear squid sashimi but loves fermented skate samhap",
     "keywords": [
      "fermented skate",
      "seaweed"
@@ -1063,7 +1063,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎說不喜歡魷魚生魚片跟青海苔，但很喜歡發酵鰩魚三合",
+    "summary": "銀虎說不太喜歡鮭魚和尖鎖管生魚片，但很喜歡發酵鰩魚三合",
     "keywords": [
      "鰩魚",
      "青海苔"

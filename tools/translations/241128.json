@@ -1312,7 +1312,7 @@
    "start": 4671,
    "ko": "승부차기 직전 하민이 골키퍼 조작법을 다시 알려주고 1대1 무승부로 치며 팀을 바꾼다",
    "ja": {
-    "summary": "PK戦直前にハミンがGK操作法をもう一度教え、1対1の引き分けにしてチームを交換する",
+    "summary": "PK戦直前にハミンがGK操作法をもう一度教え、1対1の引き分けにしてそれぞれチームを変える",
     "keywords": [
      "FIFA",
      "PK戦",
@@ -1325,7 +1325,7 @@
     ]
    },
    "en": {
-    "summary": "Right before the shootout, Hamin re-explains keeper controls, and they call it a 1–1 draw before swapping teams",
+    "summary": "Right before the shootout, Hamin re-explains keeper controls, and they call it a 1–1 draw before each choosing a different team",
     "keywords": [
      "FIFA",
      "shootout",
@@ -1338,7 +1338,7 @@
     ]
    },
    "tw": {
-    "summary": "PK大戰前河玟再教一次守門員操作，兩人算1比1平手後交換隊伍",
+    "summary": "PK大戰前河玟再教一次守門員操作，兩人算1比1平手後各自更換球隊",
     "keywords": [
      "FIFA",
      "PK大戰",

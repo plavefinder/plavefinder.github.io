@@ -567,9 +567,9 @@
   },
   {
    "start": 2018,
-   "ko": "라이브 로고송의 마무리 편곡을 은호가 맡았다는 소식에 챌린지 안무도 만들자고 하자 밤비가 지난 방송을 별로 안 봤다고 말실수한다",
+   "ko": "라이브 로고송의 마무리 편곡을 은호가 맡았다는 소식에 예준이 챌린지 안무도 있냐고 묻자 노아는 이미 만들었다며 방송을 봤냐고 하고, 밤비가 별로 안 봤다고 말실수한다",
    "ja": {
-    "summary": "ライブのロゴソングの仕上げをウノが担当しているという話からチャレンジの振り付けも作ろうとなり、バンビが前回の配信をあまり見ていないと口を滑らせる",
+    "summary": "ライブのロゴソングの仕上げをウノが担当していると聞き、イェジュンがチャレンジの振り付けもあるのかと尋ねると、ノアは前回の配信で作ったと言い、バンビはあまり見ていないと口を滑らせる",
     "keywords": [
      "ロゴソング",
      "口を滑らせる"
@@ -580,7 +580,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho is finishing the stream jingle, and there’s even a challenge dance. Didn’t you see it? asks Noah. “Not really,” slips out of Bamby",
+    "summary": "As Eunho works on the final arrangement of the stream jingle, Yejun asks about a challenge dance. Noah says he already made one on a previous stream and asks if Bamby watched it, only for Bamby to blurt out that he barely watched",
     "keywords": [
      "jingle",
      "slip of the tongue"
@@ -604,9 +604,9 @@
   },
   {
    "start": 2208,
-   "ko": "현수막까지 걸고 밤라인 출범을 선포한 밤비가 멤버도 없이 사장부터 사원까지 혼자 다 한다고 하자 노아가 1인 회사냐고 한다",
+   "ko": "현수막까지 걸고 밤라인 출범을 선포한 밤비가 멤버도 없이 사장부터 사원까지 혼자 다 한다고 하자 노아가 개인 컴퍼니 같다고 하고 예준은 1인 회사라고 한다",
    "ja": {
-    "summary": "横断幕まで掲げてバムラインの発足を宣言したバンビが、メンバーもなく社長から社員まで全部1人でやると言い、ノアに1人会社かと言われる",
+    "summary": "横断幕まで掲げてバムラインの発足を宣言したバンビに、ノアが個人の会社みたいと言い、イェジュンが1人会社だと言う。バンビはメンバーもおらず社長から社員まで全部1人でやると話す",
     "keywords": [
      "バムライン",
      "1人会社"
@@ -617,7 +617,7 @@
     ]
    },
    "en": {
-    "summary": "With a banner and all, Bamby proclaims the founding of the Bam line. It has no members, and he’s everyone from CEO to staff. A one-man company? asks Noah",
+    "summary": "With a banner and all, Bamby launches the Bam line without any members. Noah likens it to a private company, and Yejun calls it a one-man company, with Bamby doing everything himself",
     "keywords": [
      "Bam line",
      "one-man company"
@@ -628,7 +628,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比掛上布條宣布斑line成立，但沒有半個成員，從社長到員工都自己來，被諾亞問是不是一人公司",
+    "summary": "斑比掛上布條宣布斑line成立，卻沒有其他成員。諾亞說像個人公司，藝俊說是一人公司，斑比表示從社長到員工都自己來",
     "keywords": [
      "斑line",
      "一人公司"

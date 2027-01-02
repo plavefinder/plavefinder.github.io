@@ -983,7 +983,7 @@
   },
   {
    "start": 2431,
-   "ko": "예준과 은호가 보이넥스트도어 성우와 노아가 함께 찍은 챌린지 영상을 보며 춤선이 좋다고 감탄한다",
+   "ko": "예준과 은호가 보이넥스트도어 성호와 노아가 함께 찍은 챌린지 영상을 보며 춤선이 좋다고 감탄한다",
    "ja": {
     "summary": "イェジュンとウノが、BOYNEXTDOORのソンホとノアが撮ったチャレンジ映像を見て、ダンスラインが綺麗だと感嘆する",
     "keywords": [
@@ -1009,7 +1009,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊和銀虎看著BOYNEXTDOOR成員和諾亞拍的挑戰影片，讚嘆舞蹈線條很漂亮",
+    "summary": "藝俊和銀虎看著BOYNEXTDOOR的SUNGHO和諾亞一起拍的挑戰影片，讚嘆舞蹈線條很漂亮",
     "keywords": [
      "成淏",
      "BOYNEXTDOOR",
@@ -1576,9 +1576,9 @@
   },
   {
    "start": 5617,
-   "ko": "예준과 은호가 큐베이스에서 소리가 안 들려 당황하고 저장 단축키와 마우스 클릭을 두 번씩 한다며 강조한다",
+   "ko": "큐베이스에서 소리가 안 들려 당황한 예준과 은호가 저장의 중요성을 강조하고 은호는 단축키로 저장한 뒤 마우스로 한 번 더 클릭한다고 한다",
    "ja": {
-    "summary": "イェジュンとウノがCubaseで音が出なくなり焦り、保存のショートカットとクリックを毎回2回ずつ押すと強調する",
+    "summary": "Cubaseで音が出なくなり焦ったイェジュンとウノが保存の重要性を強調し、ウノはショートカットで保存したあとマウスでもう一度クリックすると話す",
     "keywords": [
      "セーブ",
      "保存",
@@ -1591,7 +1591,7 @@
     ]
    },
    "en": {
-    "summary": "Panicking when audio cuts out in Cubase, Yejun and Eunho stress pressing both the save shortcut and mouse button twice",
+    "summary": "When audio cuts out in Cubase, Yejun and Eunho stress saving often. Eunho says he saves with the keyboard shortcut and clicks Save once more with the mouse, just in case",
     "keywords": [
      "save",
      "Cubase",
@@ -1604,7 +1604,7 @@
     ]
    },
    "tw": {
-    "summary": "Cubase突然沒聲音讓藝俊和銀虎緊張，強調自己都會用快捷鍵加滑鼠連按兩次存檔",
+    "summary": "Cubase突然沒聲音讓藝俊和銀虎緊張，兩人強調存檔的重要性，銀虎說自己會用快捷鍵存檔，再用滑鼠點一次以防萬一",
     "keywords": [
      "存檔",
      "Cubase",

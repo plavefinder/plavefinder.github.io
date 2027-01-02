@@ -1468,9 +1468,9 @@
   },
   {
    "start": 3895,
-   "ko": "노아가 밤비 의식 대신 노아 의식을 진행하며 레드팀 4라운드와 마지막 라운드를 따낸다",
+   "ko": "노아가 밤비 의식 대신 노아 의식을 진행하며 레드팀으로 4승을 거둔 뒤 마지막 라운드까지 이긴다",
    "ja": {
-    "summary": "ノアがバンビの儀式の代わりにノアの儀式を進め、レッドチームが4ラウンドと最終ラウンドを取る",
+    "summary": "ノアがバンビの儀式の代わりにノアの儀式を行い、レッドチームが4勝したあと最終ラウンドも制する",
     "keywords": [
      "ノアの儀式",
      "A補給倉庫",
@@ -1483,7 +1483,7 @@
     ]
    },
    "en": {
-    "summary": "Noah swaps the “Bamby ritual” for a “Noah ritual,” and the Red team secures round four and the final round",
+    "summary": "Noah swaps the “Bamby ritual” for a “Noah ritual,” and the Red team racks up four wins before taking the final round too",
     "keywords": [
      "Noah ritual",
      "A Supply Base",
@@ -1496,7 +1496,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞把「斑比儀式」換成「諾亞儀式」，紅隊順利拿下第4回合與最後一回合勝利",
+    "summary": "諾亞把「斑比儀式」換成「諾亞儀式」，紅隊累積四勝後連最後一回合也拿下",
     "keywords": [
      "諾亞儀式",
      "A補給倉庫",

@@ -1397,9 +1397,9 @@
   },
   {
    "start": 6466,
-   "ko": "케이크를 만들던 밤비가 가게에 바닐라가 없다며 메이플 시럽을 붓다가 350g이 필요한데 32g뿐이라 318g을 더 콸콸 붓는다",
+   "ko": "케이크를 만들던 밤비가 바닐라 대신 메이플 시럽을 붓다가 350g이 필요하다며 더 붓는데, 알고 보니 350g은 설탕의 양이었다",
    "ja": {
-    "summary": "ケーキを作るバンビが、店にバニラがないとメープルシロップで代用し、350g必要なのに32gしかなく、さらに318gをどぼどぼ注ぐ",
+    "summary": "ケーキを作るバンビがバニラの代わりにメープルシロップを入れ、350g必要だとさらに注ぐが、実は350g必要なのは砂糖だった",
     "keywords": [
      "クッキングシミュレーター",
      "メープルシロップ"
@@ -1410,7 +1410,7 @@
     ]
    },
    "en": {
-    "summary": "No vanilla in the shop, so Bamby substitutes maple syrup in the cake. The recipe wants 350 grams and he’s at 32, so in go another 318",
+    "summary": "Bamby substitutes maple syrup for vanilla while making a cake and pours in more to reach 350 grams, only to find that 350 grams was the amount of sugar required",
     "keywords": [
      "Cooking Simulator",
      "maple syrup"
@@ -1421,7 +1421,7 @@
     ]
    },
    "tw": {
-    "summary": "做蛋糕的斑比說店裡沒有香草，改倒楓糖漿，需要350克卻只有32克，又咕嚕咕嚕倒了318克",
+    "summary": "斑比做蛋糕時用楓糖漿代替香草，還為了湊足350克繼續倒，結果才發現需要350克的其實是糖",
     "keywords": [
      "料理模擬器",
      "楓糖漿"

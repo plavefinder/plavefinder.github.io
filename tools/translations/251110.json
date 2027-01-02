@@ -514,13 +514,13 @@
   },
   {
    "start": 1804,
-   "ko": "노아의 위버스 라이브 뿌 스포와 은호의 세븐 스포 이야기를 나누며 하민이 티저 없는 기습 발매를 상상한다",
+   "ko": "노아의 위버스 라이브 뿌 스포와 은호의 세븐 스포 이야기를 나누다가 은호가 자신을 저기 뭐냐라고 소개한다",
    "ja": {
-    "summary": "ノアのWeverseライブでの「プゥ」スポやウノの「セブン」スポを話し、ハミンが突然のゲリラ発売を想像する",
+    "summary": "ノアのWeverseライブでの「プゥ」のスポやウノの「セブン」のスポを話し、ウノが自分を「あの、何だっけ」と名乗ってふざける",
     "keywords": [
      "Weverseライブ",
-     "ゲリラ発売",
-     "ティザー",
+     "プゥスポ",
+     "セブンスポ",
      "振り付けスポ"
     ],
     "queries": [
@@ -529,11 +529,11 @@
     ]
    },
    "en": {
-    "summary": "They recall Noah’s Weverse live “BBUU” hint and Eunho’s “seven” spoiler, and Hamin imagines a surprise release without teasers",
+    "summary": "They discuss Noah’s Weverse live “BBUU” hint and Eunho’s “seven” spoiler, and Eunho jokingly introduces himself as “uh, what was it?”",
     "keywords": [
      "Weverse live",
-     "surprise release",
-     "teaser",
+     "BBUU hint",
+     "seven spoiler",
      "choreo spoiler"
     ],
     "queries": [
@@ -542,11 +542,11 @@
     ]
    },
    "tw": {
-    "summary": "聊到諾亞Weverse直播比「BBUU」和銀虎爆雷「Seven」，河玟想像無預告突襲發行",
+    "summary": "聊起諾亞Weverse直播的「BBUU」提示和銀虎的「Seven」劇透，銀虎還開玩笑自稱「那個，叫什麼來著」",
     "keywords": [
      "Weverse直播",
-     "突襲發行",
-     "預告",
+     "BBUU",
+     "Seven",
      "編舞爆雷"
     ],
     "queries": [
@@ -774,7 +774,7 @@
    "start": 2562,
    "ko": "마지막 후렴에 영어, 일본어, 중국어 가사를 넣은 노아의 아이디어와 일본어 미스, 중국어 가사 작업 비하인드를 푼다",
    "ja": {
-    "summary": "最後のサビに英語・日本語・中国語の歌詞を入れたノアの案と、日本語の「ミス」や中国語作業の裏話を明かす",
+    "summary": "最後のサビに英語・日本語・中国語の歌詞を入れたノアの案と、日本語歌詞の「ミス」という響きを選んだ理由、中国語歌詞の制作裏話を明かす",
     "keywords": [
      "多言語",
      "日本語",
@@ -787,7 +787,7 @@
     ]
    },
    "en": {
-    "summary": "They share Noah’s idea to put English, Japanese, and Chinese in the final chorus plus work on the lyrics",
+    "summary": "They share Noah’s idea to put English, Japanese, and Chinese in the final chorus, why they picked the cute-sounding Japanese “misu,” and how they worked on the Chinese lyrics",
     "keywords": [
      "multilingual",
      "Japanese",
@@ -800,7 +800,7 @@
     ]
    },
    "tw": {
-    "summary": "分享諾亞提議在最後副歌加入英日中歌詞，以及日文「miss」與中文歌詞製作幕後",
+    "summary": "分享諾亞提議在最後副歌加入英日中歌詞，以及因為發音可愛而選了日文「miss」和中文歌詞的製作幕後",
     "keywords": [
      "多語言",
      "日文",
