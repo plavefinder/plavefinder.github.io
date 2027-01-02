@@ -423,7 +423,7 @@
    }
   },
   {
-   "start": 1306,
+   "start": 1435,
    "ko": "은호가 노아의 버블 말투를 따라 하자 노아가 해줄게가 아니라 할게라며 구 노아는 죽었다고 한다",
    "ja": {
     "summary": "ウノがノアのBubble口調を真似すると、ノアは「してあげる」ではなく「する」とし旧ノアは死んだと話す",
@@ -1105,7 +1105,7 @@
    }
   },
   {
-   "start": 4446,
+   "start": 4624,
    "ko": "밤비가 울지 않겠다고 다짐하며 어머니 편지를 읽다가 달려가는을 팔려가는으로 잘못 읽어 웃음을 준다",
    "ja": {
     "summary": "泣かないと決めて母親の手紙を読むバンビが、韓国語で発音の似た「走っていく」を「売られていく」と読み間違えて笑いを誘う",
@@ -1193,7 +1193,7 @@
    }
   },
   {
-   "start": 4980,
+   "start": 5126,
    "ko": "은호가 울지 않으려 노력하며 어머니의 편지를 읽고 운 게 아니라 엄마 오류라고 말한다",
    "ja": {
     "summary": "ウノが泣かないよう努力しながら母の手紙を読み、泣いたのではなく「ママ、エラーだよ」と話す",
@@ -1648,44 +1648,41 @@
   },
   {
    "start": 7400,
-   "ko": "하민이 콩나물 라면 맛있다고 외친 뒤 멤버들이 아버지를 생각하며 한 걸음도 다가설 수 없었던을 부른다",
+   "ko": "하민이 콩나물 넣은 라면은 진짜 맛있다고 외친 뒤 멤버들이 부모님께 감사 인사를 하고 인순이의 아버지를 부른다",
    "ja": {
-    "summary": "ハミンが豆もやしラーメン美味しいと叫んだ後、父を思いながら「一歩も近づけなかった」を歌う",
+    "summary": "ハミンが豆もやし入りのラーメンは本当においしいと叫んだ後、メンバーが両親に感謝を伝え、インスニの「父」を歌う",
     "keywords": [
-     "歌",
-     "父親",
-     "豆もやしラーメン",
-     "全員"
+     "インスニ",
+     "「父」",
+     "豆もやしラーメン"
     ],
     "queries": [
-     "PLAVE 父の歌",
-     "ハミン 豆もやし美味しい"
+     "PLAVE インスニ",
+     "PLAVE 「父」"
     ]
    },
    "en": {
-    "summary": "After Hamin shouts that bean sprout ramyeon is delicious, they sing thinking of their fathers",
+    "summary": "Hamin shouts that ramyeon with bean sprouts is really delicious, then the members thank their parents and sing Insooni’s “Father”",
     "keywords": [
-     "song",
-     "father",
-     "bean sprout ramyeon",
-     "group"
+     "Insooni",
+     "“Father”",
+     "bean sprout ramyeon"
     ],
     "queries": [
-     "PLAVE father song",
-     "Hamin bean sprout ramyeon"
+     "PLAVE Insooni",
+     "PLAVE “Father”"
     ]
    },
    "tw": {
-    "summary": "河玟大喊豆芽拉麵很好吃之後，大家想著爸爸一起合唱《一步也無法靠近》",
+    "summary": "河玟大喊加了豆芽的拉麵真的很好吃，接著成員們向爸媽道謝，合唱仁順伊的〈父親〉",
     "keywords": [
-     "唱歌",
-     "爸爸",
-     "豆芽拉麵",
-     "合唱"
+     "仁順伊",
+     "〈父親〉",
+     "豆芽拉麵"
     ],
     "queries": [
-     "PLAVE 爸爸的歌",
-     "河玟 豆芽拉麵好吃"
+     "PLAVE 仁順伊",
+     "PLAVE 〈父親〉"
     ]
    }
   },
@@ -1733,10 +1730,10 @@
    }
   },
   {
-   "start": 7920,
+   "start": 7965,
    "ko": "김진호의 가족사진을 들으며 멤버들이 부모님 중 누구를 닮았는지 얘기하고 하민이 라면 드립을 친다",
    "ja": {
-    "summary": "キム・ジンホの「家族写真」を聴きながら両親のどちらに似ているか話し、ハミンがラーメンドリップをする",
+    "summary": "キム・ジンホの「家族写真」を聴きながら両親のどちらに似ているか話し、ハミンがラーメンネタを言う",
     "keywords": [
      "家族写真",
      "そっくり",

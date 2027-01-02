@@ -854,7 +854,7 @@
    }
   },
   {
-   "start": 2345,
+   "start": 2422,
    "ko": "두 번째 테스트로 좀비 바이러스 시나리오에서 마법 없이 멤버들을 아스테룸으로 데려갈 행동요령을 발표한다",
    "ja": {
     "summary": "第2テストとしてゾンビウイルスのシナリオで、魔法なしにメンバーをアステルムへ連れ帰る手順を発表する",
@@ -897,7 +897,7 @@
    }
   },
   {
-   "start": 2730,
+   "start": 2737,
    "ko": "가위바위보에서 진 예준이 압구정 로데오에서 좀비와 싸우지 않고 자신도 좀비가 되어 플리와 살겠다고 발표한다",
    "ja": {
     "summary": "じゃんけんで負けたイェジュンが狎鷗亭ロデオでゾンビと戦わず、自分もゾンビになりPLLIと生きると発表する",
@@ -940,7 +940,7 @@
    }
   },
   {
-   "start": 2860,
+   "start": 2928,
    "ko": "플리들이 좀비가 되기 싫다고 하자 예준이 병원을 털어 마취크림을 발라주고 안 아프게 물려주겠다고 한다",
    "ja": {
     "summary": "PLLIがゾンビになるのは嫌だと言うと、イェジュンは病院から麻酔クリームを奪い痛くなく噛むと話す",
@@ -1072,7 +1072,7 @@
    }
   },
   {
-   "start": 4530,
+   "start": 4593,
    "ko": "화성으로 잘못 가도 테라의 씨앗을 챙겨가 제2의 터전을 만든다고 정리하자 멤버들이 마침이 너무 많다고 놀린다",
    "ja": {
     "summary": "間違って火星に行ってもテラから種を持っていき第2の拠点を作ると言うと、ちょうどが多すぎると笑われる",
@@ -1285,87 +1285,112 @@
   },
   {
    "start": 5500,
-   "ko": "노아가 스트레스 관리를 위해 멤버들 멘탈 케어와 바나나를 챙겨줬다고 하고 예준이 바나나 서리를 지적한다",
+   "ko": "예준이 멤버들 멘탈 케어를 잘하고 바나나까지 챙겨준다며 노아의 스트레스 관리에 5점을 주고 노라인의 복지라고 한다",
    "ja": {
-    "summary": "ノアがストレス管理にメンタルケアとバナナを用意したと言うと、イェジュンがバナナのつまみ食いを指摘する",
+    "summary": "イェジュンが、メンバーのメンタルケアが上手でバナナまで用意してくれるとノアのストレス管理に5点をつけ、ノラインの福利厚生だと言う",
     "keywords": [
-     "メンタルケア",
-     "バナナ",
-     "盗み食い",
-     "正直さ"
+     "ストレス管理",
+     "ノラインの福利厚生"
     ],
     "queries": [
-     "ノア バナナ盗み食い",
-     "ノア メンタルケア"
+     "イェジュン ストレス管理",
+     "イェジュン ノラインの福利厚生"
     ]
    },
    "en": {
-    "summary": "Noah says he handled stress with mental care and bananas, and Yejun points out he essentially stole the bananas",
+    "summary": "Yejun gives Noah a 5 for stress management, since he looks after everyone’s mental health and even brought bananas. A No line perk, he says",
     "keywords": [
-     "mental care",
-     "banana",
-     "stealing",
-     "honesty"
+     "stress management",
+     "No line perk"
     ],
     "queries": [
-     "Noah stealing bananas",
-     "Noah mental care"
+     "Yejun stress management",
+     "Yejun No line perk"
     ]
    },
    "tw": {
-    "summary": "諾亞說為了壓力管理準備了心理照顧跟香蕉，藝俊吐槽他那是偷摘別人的香蕉",
+    "summary": "藝俊說諾亞很會照顧成員心理、還準備香蕉，壓力管理給他5分，說這是諾line的福利",
     "keywords": [
-     "心理照顧",
-     "香蕉",
-     "偷摘",
-     "誠實度"
+     "壓力管理",
+     "諾line福利"
     ],
     "queries": [
-     "諾亞 偷香蕉",
-     "諾亞 心理照顧"
+     "藝俊 壓力管理",
+     "藝俊 諾line福利"
     ]
    }
   },
   {
-   "start": 5615,
-   "ko": "쓰러진 군인의 무기를 챙긴 노아의 윤리적 사고를 지적하고 예준의 채점표를 본 멤버들이 웃음을 터뜨린다",
+   "start": 5651,
+   "ko": "밤비와 예준이 노아가 쓰러진 군인의 무기를 가져간 건 비윤리적이라며 2점과 1점을 주고 예준은 정글 바나나 나무도 주인이 있다며 서리라고 한다",
    "ja": {
-    "summary": "倒れた兵士の武器を取ったノアの倫理的思考を指摘し、イェジュンの採点表を見たメンバーが大笑いする",
+    "summary": "バンビとイェジュンが、ノアが倒れた軍人の武器を持っていったのは非倫理的だと2点と1点をつけ、イェジュンはジャングルのバナナの木にも持ち主がいるから泥棒だと言う",
     "keywords": [
-     "武器",
      "倫理的思考",
-     "採点表",
-     "雨"
+     "バナナ泥棒"
     ],
     "queries": [
-     "ノア 兵士の武器",
-     "イェジュン 採点表 雨"
+     "イェジュン 倫理的思考",
+     "イェジュン バナナ泥棒"
     ]
    },
    "en": {
-    "summary": "They point out Noah’s ethics in taking a fallen soldier’s weapon, then burst out laughing at Yejun’s scorecard",
+    "summary": "Bamby and Yejun give Noah just 2 and 1 on ethics for taking fallen soldiers’ weapons. Jungle banana trees have owners too, so that was theft, says Yejun",
     "keywords": [
-     "weapon",
-     "ethics",
-     "scorecard",
-     "rain"
+     "ethics score",
+     "banana theft"
     ],
     "queries": [
-     "Noah soldier weapon",
-     "Yejun scorecard rain"
+     "Yejun ethics score",
+     "Yejun banana theft"
     ]
    },
    "tw": {
-    "summary": "大家指出諾亞拿倒下軍人武器的倫理問題，看到藝俊的評分表後更忍不住爆笑",
+    "summary": "斑比和藝俊認為諾亞拿走倒下軍人的武器不道德，只給2分和1分，藝俊還說叢林的香蕉樹也有主人，那是偷摘",
     "keywords": [
-     "武器",
-     "倫理思考",
+     "道德評分",
+     "偷摘香蕉"
+    ],
+    "queries": [
+     "藝俊 道德評分",
+     "藝俊 偷摘香蕉"
+    ]
+   }
+  },
+  {
+   "start": 5729,
+   "ko": "리더십 채점표를 바꿔 본 노아와 밤비가 예준에게 준 점수에 비가 내린다며 너무 짜서 미안하다고 웃음을 터뜨린다",
+   "ja": {
+    "summary": "リーダーシップの採点表を見せ合ったノアとバンビが、イェジュンにつけた点数は雨が降っている（バツだらけだ）と言い、辛口でごめんと大笑いする",
+    "keywords": [
+     "採点表",
+     "雨が降る"
+    ],
+    "queries": [
+     "ノア 採点表",
+     "ノア 雨が降る"
+    ]
+   },
+   "en": {
+    "summary": "Noah and Bamby swap scorecards and crack up. Yejun’s leadership score is “raining” with bad marks, so they apologize for being so harsh",
+    "keywords": [
+     "scorecard",
+     "raining"
+    ],
+    "queries": [
+     "Noah scorecard",
+     "Noah raining"
+    ]
+   },
+   "tw": {
+    "summary": "諾亞和斑比交換領導力評分表，笑說給藝俊的分數在「下雨」（滿江紅），打得太嚴格，向他道歉",
+    "keywords": [
      "評分表",
      "下雨"
     ],
     "queries": [
-     "諾亞 軍人武器",
-     "藝俊 評分表下雨"
+     "諾亞 評分表",
+     "諾亞 下雨"
     ]
    }
   },
@@ -1499,7 +1524,7 @@
    }
   },
   {
-   "start": 6215,
+   "start": 6309,
    "ko": "모든 채점을 마치고 총점을 계산해 노아 33점, 밤비 32점, 예준 23.5점으로 최종 결과가 발표된다",
    "ja": {
     "summary": "全採点を終えて合計を計算し、ノア33点、バンビ32点、イェジュン23.5点で最終結果が発表される",
@@ -1714,7 +1739,7 @@
    }
   },
   {
-   "start": 7180,
+   "start": 7208,
    "ko": "밤비가 쫀디기가 개당 358원이라며 먹는 법과 맛을 설명하고 우주 최강 간식이라고 결론 내린다",
    "ja": {
     "summary": "バンビがチョンディギは1個358ウォンだと食べ方や味を説明し、宇宙最強のおやつだと結論づける",
@@ -1800,7 +1825,7 @@
    }
   },
   {
-   "start": 7696,
+   "start": 7708,
    "ko": "노아가 귀신은 빨간색과 노란색을 싫어하고 자기는 비주얼에서 빛이 나서 귀신이 못 온다고 우긴다",
    "ja": {
     "summary": "ノアが幽霊は赤と黄色が嫌いで自分のビジュアルは光っているから近づけないと言い張る",
@@ -1846,7 +1871,7 @@
    "start": 8360,
    "ko": "기다릴게가 700만을 넘었다며 천만 공약을 떠올리고 300만밖에 안 남았다고 한다",
    "ja": {
-    "summary": "「待ってるね」が700万回を超えたと1000万回公約を思い出し、あと300万しかないと話す",
+    "summary": "「Wait for you」が700万回を超えたと1000万回公約を思い出し、あと300万しかないと話す",
     "keywords": [
      "待ってるね",
      "1000万公約",

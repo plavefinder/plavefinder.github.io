@@ -49,7 +49,7 @@
    "start": 347,
    "ko": "노아가 찢어진 옷을 보면 할머니가 꿰매줄까 물어본다며 예준의 옷도 찢어주겠다고 한다",
    "ja": {
-    "summary": "ダメージ服を見ると祖母が縫おうかと聞くと言い、イェジュンの服も破いてあげようかと話す",
+    "summary": "ノアが、ダメージ服を見ると祖母が縫おうかと聞くと言い、イェジュンの服も破いてあげようかと話す",
     "keywords": [
      "祖母",
      "ダメージデニム",
@@ -264,7 +264,7 @@
    "start": 846,
    "ko": "노아가 새벽 헬스장에서 쇳소리를 녹음해 팬들에게 보내니 다 속아서 홍시를 먹으라고 했다고 한다",
    "ja": {
-    "summary": "深夜のジムで鉄の音を録音してファンに送ると皆騙されたため、熟柿を食べろと指示したと話す",
+    "summary": "ノアが深夜のジムで鉄の音を録音してファンに送ると皆騙されたため、熟柿を食べろと指示したと話す",
     "keywords": [
      "Bubble",
      "金属音",
@@ -605,7 +605,7 @@
    }
   },
   {
-   "start": 1796,
+   "start": 1802,
    "ko": "예준과 노아가 뉴플리의 기준을 두 달로 정해 댓글로 확인하며 예상보다 많다고 놀란다",
    "ja": {
     "summary": "イェジュンとノアが新規PLLIの基準を2ヶ月に決めてコメントで確認し、予想より多いと驚く",
@@ -737,7 +737,7 @@
    "start": 2102,
    "ko": "노아와 예준이 작곡즈 방송을 되돌아보며 다음 앨범 수록곡을 팬들과 같이 만드는 아이디어를 낸다",
    "ja": {
-    "summary": "作曲ズ配信を振り返り、次のアルバム収録曲をファンと一緒に作るアイデアを出す",
+    "summary": "ノアとイェジュンが作曲ズ配信を振り返り、次のアルバム収録曲をファンと一緒に作るアイデアを出す",
     "keywords": [
      "作曲ズ",
      "アルバム",
@@ -780,7 +780,7 @@
    "start": 2262,
    "ko": "노아와 예준이 저작권 나눔 질문에 저장권으로 받아치며 완성 전엔 저장만 해달라고 한다",
    "ja": {
-    "summary": "著作権の共有質問に「保存権」と切り返し、完成前は保存だけにしてと話す",
+    "summary": "ノアとイェジュンが著作権の共有質問に「保存権」と切り返し、完成前は保存だけにしてと話す",
     "keywords": [
      "著作権",
      "保存権",
@@ -793,7 +793,7 @@
     ]
    },
    "en": {
-    "summary": "When asked about copyright sharing, they pun with “save-right,” telling fans they can save the clip before release",
+    "summary": "When asked about copyright sharing, Noah and Yejun pun with “save-right,” telling fans they can save the clip before release",
     "keywords": [
      "copyright",
      "save right",
@@ -806,7 +806,7 @@
     ]
    },
    "tw": {
-    "summary": "被問到版權問題時兩人妙回「儲存權」，請粉絲在正式完成前先存著別太常聽",
+    "summary": "被問到版權問題時諾亞和藝俊妙回「儲存權」，請粉絲在正式完成前先存著別太常聽",
     "keywords": [
      "版權",
      "儲存權",
@@ -986,7 +986,7 @@
    "start": 2740,
    "ko": "노아와 예준이 왜요 왜요 안무 때 은호가 끝없이 아이디어를 내고 밤비가 가볍게 넘긴 일화를 푼다",
    "ja": {
-    "summary": "「Why?」の振付時にウノがアイデアを出し続け、バンビが軽く流した裏話を話す",
+    "summary": "ノアとイェジュンが「Why?」の振付時にウノがアイデアを出し続け、バンビが軽く流した裏話を話す",
     "keywords": [
      "なんでなんで",
      "振付裏話"
@@ -997,7 +997,7 @@
     ]
    },
    "en": {
-    "summary": "They share how Eunho kept pitching ideas for “Why?” choreography while Bamby brushed them off lightly",
+    "summary": "Noah and Yejun share how Eunho kept pitching ideas for “Why?” choreography while Bamby brushed them off lightly",
     "keywords": [
      "Why Why",
      "choreography story"
@@ -1008,7 +1008,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人聊起編《Why?》舞蹈時銀虎一直提點子，結果斑比敷衍帶過的幕後趣事",
+    "summary": "諾亞和藝俊聊起編《Why?》舞蹈時銀虎一直提點子，結果斑比敷衍帶過的幕後趣事",
     "keywords": [
      "Why Why",
      "編舞幕後"
@@ -1023,7 +1023,7 @@
    "start": 2862,
    "ko": "노아가 예준의 운동 안 하면 안 다친다는 발언을 소환하며 덤벨봉 전신 운동 교실을 연다",
    "ja": {
-    "summary": "運動しなければ怪我しないというイェジュンの発言を持ち出し、ダンベル棒の全身運動教室を開く",
+    "summary": "ノアが運動しなければ怪我しないというイェジュンの発言を持ち出し、ダンベル棒の全身運動教室を開く",
     "keywords": [
      "ダンベル棒",
      "運動教室",
@@ -1066,7 +1066,7 @@
    "start": 3072,
    "ko": "노아와 예준이 덤벨봉에 마법을 부여했더니 공중에 떠서 제어가 안 돼 손가락 운동을 한다",
    "ja": {
-    "summary": "ダンベル棒に魔法をかけたら空中に浮いて制御不能になり、指の運動をする羽目になる",
+    "summary": "ノアとイェジュンがダンベル棒に魔法をかけたら空中に浮いて制御不能になり、指の運動をする羽目になる",
     "keywords": [
      "ダンベル棒",
      "エラー",
@@ -1079,7 +1079,7 @@
     ]
    },
    "en": {
-    "summary": "After casting magic on the dumbbell bars, they float uncontrollably, leaving them doing finger exercises",
+    "summary": "After casting magic on the dumbbell bars, they float uncontrollably, leaving Noah and Yejun doing finger exercises",
     "keywords": [
      "dumbbell bar",
      "glitch",
@@ -1092,7 +1092,7 @@
     ]
    },
    "tw": {
-    "summary": "對啞鈴棒施魔法後結果飄在空中無法控制，兩人只好先做手指運動",
+    "summary": "對啞鈴棒施魔法後結果飄在空中無法控制，諾亞和藝俊只好先做手指運動",
     "keywords": [
      "啞鈴棒",
      "故障",
@@ -1122,7 +1122,7 @@
     ]
    },
    "en": {
-    "summary": "Noah explains shoulder packing and stabilization tips as they stretch from head to shoulders together",
+    "summary": "Noah explains shoulder packing and stabilization tips as he and Yejun stretch from head to shoulders together",
     "keywords": [
      "stretching",
      "shoulder packing",
@@ -1149,10 +1149,10 @@
    }
   },
   {
-   "start": 3448,
+   "start": 3516,
    "ko": "노아가 기마자세와 다리 스트레칭을 알려준 뒤 폼롤러는 귀찮아서 생략하고 하민이 좋아한다고 한다",
    "ja": {
-    "summary": "騎馬立ちと脚のストレッチを教えた後、フォームローラーは面倒で省くがハミンが好きだと話す",
+    "summary": "ノアが騎馬立ちと脚のストレッチを教えた後、フォームローラーは面倒で省くがハミンが好きだと話す",
     "keywords": [
      "騎馬立ち",
      "ストレッチ",
@@ -1189,7 +1189,7 @@
    }
   },
   {
-   "start": 3642,
+   "start": 3728,
    "ko": "노아가 사레레 자세를 교정해 주자 예준이 맛있다고 표현하며 웃으며 운동한다",
    "ja": {
     "summary": "ノアがサイドレイズの姿勢を直すと、イェジュンが「美味しい」と表現して笑いながら運動する",
@@ -1358,7 +1358,7 @@
    }
   },
   {
-   "start": 4220,
+   "start": 4316,
    "ko": "노아가 가슴 운동 자세와 호흡법을 설명하며 마법봉이 잘못 잡히니 따라하지 말라고 당부한다",
    "ja": {
     "summary": "ノアが胸トレの姿勢と呼吸法を説明し、魔法の棒が変に掴まるので真似しないでと注意する",
@@ -1401,7 +1401,7 @@
    }
   },
   {
-   "start": 4440,
+   "start": 4498,
    "ko": "노아가 허리가 안 꺾이는 스쿼트와 런지 힙힌지 자세를 자세히 시범 보인다",
    "ja": {
     "summary": "腰を反らさないスクワットとランジのヒップヒンジ姿勢を、ノアが詳しく実演する",
@@ -1490,7 +1490,7 @@
    "start": 4916,
    "ko": "노아가 운동 Q&A에서 적정 세트 수와 승모근 보톡스 국산, 외국산 차이를 설명한다",
    "ja": {
-    "summary": "筋トレQ&Aで適切なセット数と、僧帽筋ボトックスの国産・外国産の違いを説明する",
+    "summary": "ノアが筋トレQ&Aで適切なセット数と、僧帽筋ボトックスの国産・外国産の違いを説明する",
     "keywords": [
      "筋トレ質問",
      "僧帽筋",
@@ -1659,7 +1659,7 @@
    }
   },
   {
-   "start": 6000,
+   "start": 6008,
    "ko": "노아가 크레아틴을 먹는 이유를 설명하자 예준이 이론은 알지만 정신력이 약해 운동을 안 한다고 한다",
    "ja": {
     "summary": "ノアがクレアチンを飲む理由を言うと、イェジュンは理論は分かるが精神力が弱く運動しないと話す",
@@ -1705,7 +1705,7 @@
    "start": 6170,
    "ko": "예준이 헬스장 1년권을 끊고 한 달도 안 갔는데 기간이 끝났다고 통보받았다고 털어놓고 기부천사라는 말을 듣는다",
    "ja": {
-    "summary": "ジムの1年会員になったのに1ヶ月も行かず期限切れの通知が来たと明かし、寄付天使と言われる",
+    "summary": "イェジュンがジムの1年会員になったのに1ヶ月も行かず期限切れの通知が来たと明かし、寄付天使と言われる",
     "keywords": [
      "ジム1年券",
      "寄付天使",
@@ -1748,7 +1748,7 @@
    "start": 6470,
    "ko": "노아가 밤비가 다리 찢기 기구를 샀다고 하자 예준이 셀프 주리라 부르며 하민만 일자가 된다고 한다",
    "ja": {
-    "summary": "バンビが開脚器具を買ったと言うとイェジュンが「セルフ拷問」と呼び、ハミンだけ開脚できると話す",
+    "summary": "バンビが開脚器具を買ったとノアが言うとイェジュンが「セルフ拷問」と呼び、ハミンだけ開脚できると話す",
     "keywords": [
      "セルフ拷問",
      "開脚"
@@ -1785,7 +1785,7 @@
    "start": 6648,
    "ko": "노아와 예준이 밤비는 댄라즈인데 할배처럼 뻣뻣하고 하민은 몸으로 하는 게임을 못한다고 놀린다",
    "ja": {
-    "summary": "バンビはダンスラインなのにおじいちゃん並みに硬く、ハミンは体を使うゲームが苦手だとからかう",
+    "summary": "ノアとイェジュンが、バンビはダンスラインなのにおじいちゃん並みに硬く、ハミンは体を使うゲームが苦手だとからかう",
     "keywords": [
      "バンビおじいちゃん",
      "ハミン赤ちゃん",
@@ -1798,7 +1798,7 @@
     ]
    },
    "en": {
-    "summary": "They tease that Bamby is as stiff as a grandpa despite being dance line, while Hamin is bad at physical games",
+    "summary": "Noah and Yejun tease that Bamby is as stiff as a grandpa despite being dance line, while Hamin is bad at physical games",
     "keywords": [
      "grandpa Bamby",
      "baby Hamin",
@@ -1811,7 +1811,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人笑斑比身為舞蹈line卻像阿公一樣硬邦邦，而河玟則不擅長用身體玩的遊戲",
+    "summary": "諾亞和藝俊笑斑比身為舞蹈line卻像阿公一樣硬邦邦，而河玟則不擅長用身體玩的遊戲",
     "keywords": [
      "斑比阿公",
      "河玟寶寶",
@@ -1825,10 +1825,10 @@
    }
   },
   {
-   "start": 6750,
+   "start": 6862,
    "ko": "노아와 예준이 무기자차와 유기자차 선크림을 헷갈리다 뚝스 설명을 듣고 팬들 추천 선스틱을 손민수하기로 한다",
    "ja": {
-    "summary": "ノンケミカルとケミカルの日焼け止めを混同していたがスタッフに教わり、ファン推奨品を買おうと決める",
+    "summary": "ノアとイェジュンがノンケミカルとケミカルの日焼け止めを混同していたがスタッフに教わり、ファン推奨品を買おうと決める",
     "keywords": [
      "日焼け止め",
      "ノンケミカル",
@@ -1841,7 +1841,7 @@
     ]
    },
    "en": {
-    "summary": "Confused about mineral vs. chemical sunscreen, they get help from staff and decide to copy fans’ recommendations",
+    "summary": "Confused about mineral vs. chemical sunscreen, Noah and Yejun get help from staff and decide to copy fans’ recommendations",
     "keywords": [
      "sunscreen",
      "mineral",
@@ -1854,7 +1854,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人對物理和化學防曬一頭霧水，聽完工作人員解釋後決定跟買粉絲推薦的防曬棒",
+    "summary": "諾亞和藝俊對物理和化學防曬一頭霧水，聽完工作人員解釋後決定跟買粉絲推薦的防曬棒",
     "keywords": [
      "防曬乳",
      "物理防曬",
@@ -1914,7 +1914,7 @@
    "start": 7212,
    "ko": "노아와 예준이 곧 생일인 은호의 힙합곡을 얘기하다 킬링 썸머로 막곡을 정하고 덤벨을 들며 인사한다",
    "ja": {
-    "summary": "もうすぐ誕生日のウノのヒップホップ曲に触れ、「Killing Summer」を締めの曲に選んで挨拶する",
+    "summary": "ノアとイェジュンがもうすぐ誕生日のウノのヒップホップ曲に触れ、「Killing Summer」を締めの曲に選んで挨拶する",
     "keywords": [
      "ラスト曲",
      "Killing Summer",
@@ -1927,7 +1927,7 @@
     ]
    },
    "en": {
-    "summary": "After mentioning Eunho’s upcoming birthday hip-hop track, they wrap up with “Killing Summer” while holding dumbbells",
+    "summary": "After mentioning Eunho’s upcoming birthday hip-hop track, Noah and Yejun wrap up with “Killing Summer” while holding dumbbells",
     "keywords": [
      "ending song",
      "Killing Summer",
@@ -1940,7 +1940,7 @@
     ]
    },
    "tw": {
-    "summary": "聊到即將生日的銀虎的嘻哈曲後，兩人選《Killing Summer》當結尾曲並舉啞鈴道別",
+    "summary": "聊到即將生日的銀虎的嘻哈曲後，諾亞和藝俊選《Killing Summer》當結尾曲並舉啞鈴道別",
     "keywords": [
      "結尾曲",
      "Killing Summer",
