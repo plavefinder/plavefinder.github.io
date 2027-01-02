@@ -110,6 +110,8 @@ summary{cursor:pointer;color:var(--link);min-height:44px;padding-top:10px}detail
 .head .ttl p{align-items:center}.ttl p span{margin-right:auto}.hit{padding:10px 0 2px}.play{min-height:40px}.quote dd{line-height:1.6}
 .hit .say{margin:0;min-height:36px;padding:0;color:var(--link)}.hit+.say{margin-top:4px}
 @media(max-width:480px){.logo{font-size:19px;white-space:nowrap}.top span{font-size:13px}.card{padding:14px 13px}.ttl p span{margin:0}.play{min-height:44px}}
+/* 휴대폰: 재생·공유·저장을 맨 위 한 줄에 두고 설명과 대화는 카드 전체 폭을 쓴다 */
+@media(max-width:480px){.hit{display:block;position:relative;padding:12px 0 4px}.hit>.left{display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:6px;padding-right:96px;text-align:left}.hit>.left small{margin:0}.hit .play{padding:0 16px;font-size:15px}.hit .star{float:none;position:absolute;top:12px;right:-10px;margin:0}.hit .star.chain{right:36px}.head+.hit .star{top:0}.hit .hasPop{position:static}.hit .pop{top:58px}.head+.hit .pop{top:46px}.hit .lines{grid-template-columns:auto minmax(0,1fr);gap:9px 12px}.hit .lines dt{font-size:14px;line-height:1.75}}
 #q:placeholder-shown{padding-right:10px!important}
 footer{margin-top:28px;word-break:keep-all;overflow-wrap:anywhere}footer li{margin-bottom:6px}footer h4{margin:14px 0 6px;font-size:14px;color:var(--ink)}footer .care{margin:12px 0 0;line-height:1.7}footer .end{margin-top:14px;line-height:1.8}footer a{color:var(--link)}footer .off a{font-size:16px;font-weight:700;text-decoration:none}footer .off a:hover{text-decoration:underline}details[open]{padding-bottom:10px}
 .top h1{margin:0;font-size:inherit}.logo{color:inherit;text-decoration:none;min-height:44px;margin:-7px 0;border-radius:10px}
