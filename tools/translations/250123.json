@@ -1423,9 +1423,9 @@
   },
   {
    "start": 6845,
-   "ko": "은호가 플리용 전을 부치며 누르기 스킬과 겹겹이 플레이팅을 선보인다",
+   "ko": "노아가 플리에게 줄 전에 밀가루와 계란을 듬뿍 묻혀 정성스럽게 굽고 밤비의 누르기 스킬을 거쳐 겹겹이 플레이팅해 완성한다",
    "ja": {
-    "summary": "ウノがPLLI用のジョンを焼きながら、プレス技術と重ね盛り付けを披露する",
+    "summary": "ノアがPLLIにあげるジョンに小麦粉と卵をたっぷりつけて心を込めて焼き、バンビのプレス技を経て重ね盛りで仕上げる",
     "keywords": [
      "PLLIジョン",
      "プレス",
@@ -1438,7 +1438,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho cooks a special skewer for PLLI using a pressing technique, followed by Hamin’s layered plating",
+    "summary": "Noah coats PLLI’s jeon in plenty of flour and egg and fries it with care. After Bamby’s pressing skills, it’s plated in layers",
     "keywords": [
      "PLLI jeon",
      "press technique",
@@ -1451,7 +1451,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎用按壓技巧為PLLI煎好專屬串煎餅，河玟則展現層層疊疊的擺盤功力",
+    "summary": "諾亞把要給PLLI的煎餅裹上滿滿的麵粉和蛋液用心煎，再經過斑比的按壓技巧，層層擺盤完成",
     "keywords": [
      "PLLI煎餅",
      "按壓技巧",

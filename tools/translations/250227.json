@@ -406,7 +406,7 @@
     ]
    },
    "en": {
-    "summary": "They name their 1st–3rd gen MC trio “MCz,” and Eunho talks about how hard hosting is",
+    "summary": "Hamin, Noah and Eunho name their 1st–3rd gen MC trio “MCz,” and Eunho talks about how hard hosting is",
     "keywords": [
      "MCz",
      "LASSGO",
@@ -1207,7 +1207,7 @@
    }
   },
   {
-   "start": 4590,
+   "start": 4676,
    "ko": "멤버들이 아스테룸 외곽 순환도로로 나가 오픈카에 타서 자동 세차와 엉따, 넥 워머 고장 얘기를 나눈다",
    "ja": {
     "summary": "メンバーがアステルム外郭循環道路へオープンカーで出て、自動洗車やシートヒーター、ネックウォーマー故障の話をする",
@@ -1339,7 +1339,7 @@
    }
   },
   {
-   "start": 4990,
+   "start": 5102,
    "ko": "브라이언이 Chroma Drift를 틀어주고 멤버들이 야경을 보며 고구마 튀김 응원을 외친다",
    "ja": {
     "summary": "ブライアンがChroma Driftを流し、メンバーが夜景を見ながらサツマイモの天ぷらの応援を叫ぶ",
@@ -1770,44 +1770,47 @@
   },
   {
    "start": 6691,
-   "ko": "예라이언이 RIZZ, 밤라이언이 Dash를 추천하고 다른 곡을 묻자 밤라이언이 검색 끝에 Die with a smile을 고른다",
+   "ko": "드라이브 추천곡으로 예라이언이 RIZZ, 밤라이언이 Dash를 고르자 플레이브 노래는 빼 달라고 하고 밤라이언이 검색을 시작한다",
    "ja": {
-    "summary": "イェライアンがRIZZ、バムライアンがDashを推し、別の曲を聞かれると検索してDie with a smileを選ぶ",
+    "summary": "ドライブのおすすめ曲にイェライアンが「RIZZ」、バムライアンが「Dash」を選ぶと、PLAVEの曲以外でと言われ、バムライアンが検索を始める",
     "keywords": [
+     "イェライアン",
+     "バムライアン",
      "RIZZ",
      "Dash",
-     "Die with a smile",
      "検索"
     ],
     "queries": [
-     "ブライアン ドライブ曲",
-     "バムライアン 検索"
+     "イェジュン イェライアン",
+     "イェジュン バムライアン"
     ]
    },
    "en": {
-    "summary": "Yerion picks RIZZ and Bamrion picks Dash; asked for non-PLAVE songs, Bamrion picks Die With A Smile",
+    "summary": "Asked for drive songs, Yerion picks “RIZZ” and Bamrion picks “Dash.” Told to skip PLAVE songs, Bamrion starts searching",
     "keywords": [
+     "Yerion",
+     "Bamrion",
      "RIZZ",
      "Dash",
-     "Die with a smile",
      "search"
     ],
     "queries": [
-     "Brian drive song",
-     "Bamrion song search"
+     "Yejun Yerion",
+     "Yejun Bamrion"
     ]
    },
    "tw": {
-    "summary": "藝萊恩推薦〈RIZZ〉、斑萊恩推薦〈Dash〉，被要求換別的歌後選出〈Die With A Smile〉",
+    "summary": "被問到兜風推薦曲，藝萊恩選〈RIZZ〉、斑萊恩選〈Dash〉，被要求排除PLAVE的歌後，斑萊恩開始搜尋",
     "keywords": [
+     "藝萊恩",
+     "斑萊恩",
      "RIZZ",
      "Dash",
-     "Die with a smile",
      "搜尋"
     ],
     "queries": [
-     "布萊恩 兜風歌",
-     "斑萊恩 搜尋"
+     "藝俊 藝萊恩",
+     "藝俊 斑萊恩"
     ]
    }
   },
@@ -1855,45 +1858,45 @@
    }
   },
   {
-   "start": 6920,
-   "ko": "예라이언이 집에 언제 갈 수 있냐고 묻자 밤라이언이 집이 없다고 답해 멤버들이 폭소한다",
+   "start": 6925,
+   "ko": "한참 검색하던 밤라이언이 Die with a smile을 고르고, 집에 언제 갈 수 있냐는 예라이언에게 집이 없다고 답해 멤버들이 폭소한다",
    "ja": {
-    "summary": "イェライアンが「いつ家に帰れる？」と聞くと、バムライアンが「家がない」と答えて爆笑する",
+    "summary": "ずっと検索していたバムライアンが「Die With A Smile」を選び、いつ家に帰れるのかと聞くイェライアンに家はないと答え、メンバーが爆笑する",
     "keywords": [
      "イェライアン",
      "バムライアン",
-     "退勤",
+     "Die With A Smile",
      "家がない"
     ],
     "queries": [
-     "イェライアン 家 いつ",
-     "バムライアン 家がない"
+     "イェジュン イェライアン",
+     "イェジュン バムライアン"
     ]
    },
    "en": {
-    "summary": "Yerion asks when they can go home, and Bamrion replies he has no home, cracking everyone up",
+    "summary": "After a long search, Bamrion picks “Die With A Smile.” When Yerion asks when they can go home, Bamrion says they have no home and everyone bursts out laughing",
     "keywords": [
      "Yerion",
      "Bamrion",
-     "clock out",
+     "Die With A Smile",
      "no home"
     ],
     "queries": [
-     "Yerion go home",
-     "Bamrion no home"
+     "Yejun Yerion",
+     "Yejun Bamrion"
     ]
    },
    "tw": {
-    "summary": "藝萊恩問什麼時候可以回家，斑萊恩回答「我沒有家」讓成員們笑翻",
+    "summary": "搜尋許久的斑萊恩選了〈Die With A Smile〉，藝萊恩問什麼時候能回家，斑萊恩回說沒有家，讓成員們爆笑",
     "keywords": [
      "藝萊恩",
      "斑萊恩",
-     "下班",
+     "Die With A Smile",
      "沒有家"
     ],
     "queries": [
-     "藝萊恩 什麼時候回家",
-     "斑萊恩 沒有家"
+     "藝俊 藝萊恩",
+     "藝俊 斑萊恩"
     ]
    }
   },

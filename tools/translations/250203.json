@@ -409,9 +409,9 @@
   },
   {
    "start": 2392,
-   "ko": "다음에는 하민이 직접 피아노를 치며 라이브를 할지 묻는다.",
+   "ko": "노아가 하민에게 다음에는 직접 피아노를 치며 라이브를 할 거냐고 묻자 하민이 비밀이라고 한다",
    "ja": {
-    "summary": "次はハミンが直接ピアノを弾きながらライブするのかと尋ねる",
+    "summary": "ノアがハミンに次は自分でピアノを弾きながらライブするのかと尋ねると、ハミンは秘密だと答える",
     "keywords": [
      "ピアノ",
      "ライブ",
@@ -822,9 +822,9 @@
   },
   {
    "start": 3415,
-   "ko": "자장가 느낌을 살리기 위해 담백한 보컬 톤을 고민했다.",
+   "ko": "은호와 노아가 이 곡은 자장가라서 보컬 톤을 담백하게 하자고 작곡즈끼리 많이 이야기했다고 한다",
    "ja": {
-    "summary": "子守唄の雰囲気を生かすため、飾らない素朴なボーカルトーンにこだわった",
+    "summary": "ウノとノアが、この曲は子守唄なのでボーカルトーンを飾らず素朴にしようと作曲ズでよく話し合ったと言う",
     "keywords": [
      "子守唄",
      "ミックス",
@@ -836,7 +836,7 @@
     ]
    },
    "en": {
-    "summary": "To capture a lullaby feel, the composer line aimed for a raw, understated vocal tone in the mix",
+    "summary": "Eunho and Noah say the composer line talked a lot about keeping the vocal tone raw and understated because this song is a lullaby",
     "keywords": [
      "lullaby",
      "mixing",
@@ -848,7 +848,7 @@
     ]
    },
    "tw": {
-    "summary": "為了呈現搖籃曲的感覺，作曲組在混音時特別追求樸實自然的歌聲",
+    "summary": "銀虎和諾亞說這首歌是搖籃曲，所以作曲組常討論要讓歌聲保持樸實自然",
     "keywords": [
      "搖籃曲",
      "混音",
@@ -1751,9 +1751,9 @@
   },
   {
    "start": 6434,
-   "ko": "밤비가 계속 연습하자고 했던 이유가 유난히 힘든 Dash 안무 때문이었다고 밝힌다",
+   "ko": "노아가 밤비가 계속 체력 연습을 하자고 했던 이유가 역대급으로 힘든 Dash 안무 때문이었다고 밝힌다",
    "ja": {
-    "summary": "バンビがずっと練習を続けようと言っていたのは、特にキツいDashの振り付けのためだったと明かされる",
+    "summary": "ノアが、バンビがずっと体力トレーニングをしようと言っていたのは、歴代級にキツい「Dash」の振り付けのためだったと明かす",
     "keywords": [
      "Dash",
      "体力",
@@ -1765,7 +1765,7 @@
     ]
    },
    "en": {
-    "summary": "Noah explains Bamby kept pushing stamina practice because the Dash choreography was their toughest one yet",
+    "summary": "Noah explains Bamby kept pushing stamina practice because the “Dash” choreography was their toughest one yet",
     "keywords": [
      "Dash",
      "stamina",
