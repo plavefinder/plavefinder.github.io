@@ -174,7 +174,9 @@ let mode = 'word', sample = null, job = null, found = null;
 let V = [], groups = [], shown = 0, needle = '', timer;
 if (JA) for (const k in P.who) WHO[k][0] = P.who[k];
 const SIMP = new Map(); if (ZH) for (let i = 0; i < P.simp.length; i += 2) SIMP.set(P.simp[i], P.simp[i + 1]);      // 간체로 찾아도 번체 자막에서 나오게
-const jnorm = s => L !== 'ja' ? s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}\n]+/gu, '').replace(/[㐀-鿿]/g, c => SIMP.get(c) || c) : s.normalize('NFKC').toLowerCase().replace(/[^\S\n]+|[、。・！？!?…「」『』（）()〜~♪"'“”‘’,.]/g, '');
+// 기호 지우기. 영어 자막은 거의 ASCII라서 ASCII 기호를 먼저 지우는 쪽이 빠름(결과는 같음)
+const symbols = s => EN ? s.replace(/[\x00-\x09\x0b-\x2f\x3a-\x60\x7b-\x7f]+/g, '').replace(/[^\x00-\x7f]+/g, m => m.replace(/[^\p{L}\p{N}]+/gu, '')) : s.replace(/[^\p{L}\p{N}\n]+/gu, '');
+const jnorm = s => L !== 'ja' ? symbols(s.normalize('NFKC').toLowerCase()).replace(/[㐀-鿿]/g, c => SIMP.get(c) || c) : s.normalize('NFKC').toLowerCase().replace(/[^\S\n]+|[、。・！？!?…「」『』（）()〜~♪"'“”‘’,.]/g, '');
 const norm = s => J() ? jnorm(s) : s.toLowerCase().replace(/[^\S\n]+/g, '');
 const body1 = v => { if (!JA) return v.lines ??= v.x.split('\n'); const b = v.B[L]; return b.lines ??= b.x.split('\n'); };      // 화면에 보여 줄 대사
 const hms = s => { const h = s / 3600 | 0, m = (s / 60 | 0) % 60, z = n => String(n).padStart(2, '0'); return h ? `${h}:${z(m)}:${z(s % 60)}` : `${m}:${z(s % 60)}`; };

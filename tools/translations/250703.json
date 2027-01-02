@@ -75,7 +75,7 @@
     ]
    },
    "tw": {
-    "summary": "把《Soda Pop》聽成牛肉蓋飯後，諾亞分享爸爸曾把汽水倒進飯裡吃的趣事",
+    "summary": "把〈Soda Pop〉聽成牛肉蓋飯後，諾亞分享爸爸曾把汽水倒進飯裡吃的趣事",
     "keywords": [
      "汽水飯",
      "雪碧飯",
@@ -287,7 +287,7 @@
     ]
    },
    "tw": {
-    "summary": "成員看到留言點歌，聊到《Your Idol》的陰間使者黑暗風舞台真的很帥氣",
+    "summary": "成員看到留言點歌，聊到〈Your Idol〉的陰間使者黑暗風舞台真的很帥氣",
     "keywords": [
      "Your Idol",
      "陰間使者",
@@ -1747,46 +1747,6 @@
    }
   },
   {
-   "start": 6205,
-   "ko": "코노로 순간이동한 뒤 첫 순서 은호가 태민의 세상에서 가장 사랑한 사람을 목이 뜬 상태로 열창한다",
-   "ja": {
-    "summary": "コインカラオケへ瞬間移動し、トップバッターのウノがテミンの「世界で一番愛した人」を喉が上がった状態で熱唱する",
-    "keywords": [
-     "コインカラオケ",
-     "テミン",
-     "世界で一番愛した人"
-    ],
-    "queries": [
-     "ウノ カラオケ テミン カバー",
-     "ウノ オートチューン ライブ"
-    ]
-   },
-   "en": {
-    "summary": "After teleporting to coin karaoke, Eunho goes first and belts out Taemin’s “Sekaide Ichiban Aishitahito” despite a strained throat",
-    "keywords": [
-     "coin karaoke",
-     "Taemin",
-     "Sekaide Ichiban Aishitahito"
-    ],
-    "queries": [
-     "Eunho karaoke Taemin cover",
-     "Eunho autotune live"
-    ]
-   },
-   "tw": {
-    "summary": "瞬間移動到投幣式KTV後，第一個唱的銀虎在嗓子狀態不佳下熱唱泰民的《世界上最愛的人》",
-    "keywords": [
-     "投幣式KTV",
-     "泰民",
-     "世界上最愛的人"
-    ],
-    "queries": [
-     "銀虎 KTV 泰民 翻唱",
-     "銀虎 電音 現場"
-    ]
-   }
-  },
-  {
    "start": 6209,
    "ko": "코인노래방에서 가위바위보로 순서를 정하고 은호가 동전을 넣는 시늉을 하며 노래를 준비한다",
    "ja": {
@@ -1830,6 +1790,46 @@
    }
   },
   {
+   "start": 6337,
+   "ko": "코노로 순간이동한 뒤 첫 순서 은호가 태민의 세상에서 가장 사랑한 사람을 목이 뜬 상태로 열창한다",
+   "ja": {
+    "summary": "コインカラオケへ瞬間移動し、トップバッターのウノがテミンの「世界で一番愛した人」を喉が上がった状態で熱唱する",
+    "keywords": [
+     "コインカラオケ",
+     "テミン",
+     "世界で一番愛した人"
+    ],
+    "queries": [
+     "ウノ カラオケ テミン カバー",
+     "ウノ オートチューン ライブ"
+    ]
+   },
+   "en": {
+    "summary": "After teleporting to coin karaoke, Eunho goes first and belts out Taemin’s “Sekaide Ichiban Aishitahito” despite a strained throat",
+    "keywords": [
+     "coin karaoke",
+     "Taemin",
+     "Sekaide Ichiban Aishitahito"
+    ],
+    "queries": [
+     "Eunho karaoke Taemin cover",
+     "Eunho autotune live"
+    ]
+   },
+   "tw": {
+    "summary": "瞬間移動到投幣式KTV後，第一個唱的銀虎在嗓子狀態不佳下熱唱泰民的〈世界上最愛的人〉",
+    "keywords": [
+     "投幣式KTV",
+     "泰民",
+     "世界上最愛的人"
+    ],
+    "queries": [
+     "銀虎 KTV 泰民 翻唱",
+     "銀虎 電音 現場"
+    ]
+   }
+  },
+  {
    "start": 6665,
    "ko": "노아가 성시경의 한번 더 이별을 완곡하고 생일 라이브 때 목이 아팠던 아쉬움을 푼다",
    "ja": {
@@ -1857,7 +1857,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞完整唱完成始璄的《再一次離別》，一掃先前生日直播時嗓子痛的遺憾",
+    "summary": "諾亞完整唱完成始璄的〈再一次離別〉，一掃先前生日直播時嗓子痛的遺憾",
     "keywords": [
      "投幣式KTV",
      "成始璄",

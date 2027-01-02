@@ -1102,38 +1102,38 @@
    "start": 3547,
    "ko": "예준이 황막춘과 곽기태가 예고 매점에서 만난 두목들이고 아버지가 와르르와 노아르라고 설정한다",
    "ja": {
-    "summary": "イェジュンが、ファン・マクチュンとクァク・ギテは芸術高校の売店で出会った番長で、父親はワルルとノワールだという設定を作る",
+    "summary": "イェジュンが、ファン・マクチュンとクァク・ギテは芸術高校の売店で出会った番長で、父親はワルルとノアールだという設定を作る",
     "keywords": [
      "芸術高校",
      "売店",
      "番長",
      "設定",
      "ワルル",
-     "ノワール"
+     "ノアール"
     ],
     "queries": [
      "イェジュン ファンマクチュン",
-     "イェジュン ノワール 続編"
+     "イェジュン ノアール 続編"
     ]
    },
    "en": {
-    "summary": "Yejun makes up a backstory where Hwang Makchun and Kwak Gitae were school bosses who met at their arts high school snack shop, with fathers named Wareureu and Noir",
+    "summary": "Yejun makes up a backstory where Hwang Makchun and Kwak Gitae were school bosses who met at their arts high school snack shop, with fathers named Waruru and Noah-r",
     "keywords": [
      "Hwang Makchun",
      "Kwak Gitae",
      "arts high school",
      "snack shop",
-     "Noir",
+     "Noah-r",
      "sequel",
-     "Wareureu"
+     "Waruru"
     ],
     "queries": [
      "Yejun Hwang Makchun",
-     "Yejun Noir sequel"
+     "Yejun Noah-r sequel"
     ]
    },
    "tw": {
-    "summary": "藝俊替黃莫春和郭基泰編了背景故事：兩人是在藝術高中福利社認識的老大，父親分別叫 Wareureu 和 Noir",
+    "summary": "藝俊替黃莫春和郭基泰編了背景故事：兩人是在藝術高中福利社認識的老大，父親分別叫瓦魯魯和諾亞爾",
     "keywords": [
      "黃莫春",
      "郭基泰",
@@ -1141,12 +1141,12 @@
      "福利社",
      "老大",
      "設定",
-     "Noir",
-     "Wareureu"
+     "諾亞爾",
+     "瓦魯魯"
     ],
     "queries": [
      "藝俊 黃莫春",
-     "藝俊 Noir 續集"
+     "藝俊 諾亞爾 續集"
     ]
    }
   },
@@ -1323,7 +1323,7 @@
    }
   },
   {
-   "start": 4355,
+   "start": 4490,
    "ko": "노아가 노아르맨션 설정을 입력하던 중 은호가 위버스에 타령하냐고 댓글을 달아 밈을 모른다고 놀린다",
    "ja": {
     "summary": "ノアがノアールマンションの設定を入力中、ウノがWeverseで念仏かとコメントし、ミームを知らないとからかう",
@@ -1518,7 +1518,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊與諾亞決定在VIP試映會慶祝舞台上，穿黑白裝重現華莎的《Good Goodbye》",
+    "summary": "藝俊與諾亞決定在VIP試映會慶祝舞台上，穿黑白裝重現華莎的〈Good Goodbye〉",
     "keywords": [
      "慶祝舞台",
      "華莎",
@@ -1561,7 +1561,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞先穿白衣表演華莎的《Good Goodbye》，藝俊看了直呼早知道先上了",
+    "summary": "諾亞先穿白衣表演華莎的〈Good Goodbye〉，藝俊看了直呼早知道先上了",
     "keywords": [
      "華莎",
      "Good Goodbye",
@@ -1604,7 +1604,7 @@
     ]
    },
    "tw": {
-    "summary": "藝俊換裝後抓準撩頭髮重點，熱情重現華莎的《Good Goodbye》舞台",
+    "summary": "藝俊換裝後抓準撩頭髮重點，熱情重現華莎的〈Good Goodbye〉舞台",
     "keywords": [
      "華莎",
      "Good Goodbye",
@@ -1643,7 +1643,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞與藝俊希望斑比、銀虎、河玟也能跳《Good Goodbye》，並念出銀虎的留言",
+    "summary": "諾亞與藝俊希望斑比、銀虎、河玟也能跳〈Good Goodbye〉，並念出銀虎的留言",
     "keywords": [
      "Danlaz"
     ],
@@ -1956,7 +1956,7 @@
    }
   },
   {
-   "start": 7099,
+   "start": 7223,
    "ko": "예준이 1 다섯 개로 요트 50점을 성공시키고 노아는 5점인 줄 알고 요트를 버린 걸 후회한다",
    "ja": {
     "summary": "イェジュンが1を5個揃えてヨット50点を成功させ、ノアは5点だと思ってヨットを捨てたことを後悔する",
@@ -2001,7 +2001,7 @@
    }
   },
   {
-   "start": 7204,
+   "start": 7282,
    "ko": "노아가 마지막에 포다이스에 성공했지만 최종적으로 예준이 요트다이스와 오목 모두 승리한다",
    "ja": {
     "summary": "ノアが最後にフォーダイスを成功させたが、最終的にイェジュンがヨットダイスと五目並べの両方で勝利する",

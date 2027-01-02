@@ -2393,43 +2393,6 @@
    }
   },
   {
-   "start": 6940,
-   "ko": "은호가 노아의 목소리 성대모사를 시도하지만 안 비슷하다고 놀림받고 예준 성대모사로 만회한다",
-   "ja": {
-    "summary": "ウノがノアの声のモノマネに挑戦するも似てないとからかわれ、イェジュンのモノマネで挽回する",
-    "keywords": [
-     "モノマネ",
-     "スクショタイム"
-    ],
-    "queries": [
-     "ウノ ノア モノマネ失敗",
-     "ウノ イェジュン モノマネ"
-    ]
-   },
-   "en": {
-    "summary": "Eunho tries impersonating Noah’s voice, gets teased for sounding nothing like him, and redeems himself with a Yejun impression",
-    "keywords": [
-     "impression",
-     "screenshot time"
-    ],
-    "queries": [
-     "Eunho Noah impression fail",
-     "Eunho Yejun impression"
-    ]
-   },
-   "tw": {
-    "summary": "銀虎挑戰模仿諾亞的聲音被調侃完全不像，最後靠模仿藝俊扳回一城",
-    "keywords": [
-     "模仿聲音",
-     "截圖時間"
-    ],
-    "queries": [
-     "銀虎 模仿諾亞失敗",
-     "銀虎 模仿藝俊"
-    ]
-   }
-  },
-  {
    "start": 6957,
    "ko": "멤버들이 5명 단체 러닝 추진을 얘기하며 예준과 밤비의 7km 기록과 은호의 3km 기록을 비교한다",
    "ja": {
@@ -2473,7 +2436,44 @@
    }
   },
   {
-   "start": 7125,
+   "start": 7047,
+   "ko": "은호가 노아의 목소리 성대모사를 시도하지만 안 비슷하다고 놀림받고 예준 성대모사로 만회한다",
+   "ja": {
+    "summary": "ウノがノアの声のモノマネに挑戦するも似てないとからかわれ、イェジュンのモノマネで挽回する",
+    "keywords": [
+     "モノマネ",
+     "スクショタイム"
+    ],
+    "queries": [
+     "ウノ ノア モノマネ失敗",
+     "ウノ イェジュン モノマネ"
+    ]
+   },
+   "en": {
+    "summary": "Eunho tries impersonating Noah’s voice, gets teased for sounding nothing like him, and redeems himself with a Yejun impression",
+    "keywords": [
+     "impression",
+     "screenshot time"
+    ],
+    "queries": [
+     "Eunho Noah impression fail",
+     "Eunho Yejun impression"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎挑戰模仿諾亞的聲音被調侃完全不像，最後靠模仿藝俊扳回一城",
+    "keywords": [
+     "模仿聲音",
+     "截圖時間"
+    ],
+    "queries": [
+     "銀虎 模仿諾亞失敗",
+     "銀虎 模仿藝俊"
+    ]
+   }
+  },
+  {
+   "start": 7219,
    "ko": "멤버들이 노아의 쾌유를 바라며 엔딩 인사를 하고 밤비의 쉬간 발음으로 웃으며 마무리한다",
    "ja": {
     "summary": "メンバーたちがノアの快復を願いながらエンディングの挨拶をし、バンビの「シュイガン(時間)」の発音で笑いながら締めくくる",

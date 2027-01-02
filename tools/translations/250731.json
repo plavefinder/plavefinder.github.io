@@ -259,7 +259,7 @@
   },
   {
    "start": 874,
-   "ko": "초성 게임에서 훈민정음 룰에 따라 외래어를 쓰지 못하는데 은호가 바지라고 답해 멤버들이 내리라며 놀린다",
+   "ko": "초성 게임에서 지목 당하면 초성을 하나 더 말해야 하는데 은호가 바로 바지라고 답해 멤버들이 내리라며 놀린다",
    "ja": {
     "summary": "初声ゲームで指名されたら初声をもう1つ言うルールなのに、ウノがいきなり「パジ（ズボン）」と答え、メンバーに降りろといじられる",
     "keywords": [
@@ -1671,7 +1671,7 @@
     ]
    },
    "en": {
-    "summary": "Yataz teams up only to lose 5-0 due to Noah’s back-to-back mistakes, getting teased as total jokgu beginners",
+    "summary": "Noah and Bamby team up as Yataz only to lose 5-0 due to Noah’s back-to-back mistakes, getting teased as total jokgu beginners",
     "keywords": [
      "jokgu",
      "Yataz",
@@ -2074,7 +2074,7 @@
    }
   },
   {
-   "start": 7950,
+   "start": 8252,
    "ko": "콘서트 드레스코드를 의논한 멤버들이 3일 내내 흰색과 하늘색 밝은 티셔츠에 비즈와 반다나 포인트로 통일하자고 정한다",
    "ja": {
     "summary": "コンサートのドレスコードを話し合い、3日間とも白や水色の明るいTシャツにビーズとバンダナを合わせると決める",

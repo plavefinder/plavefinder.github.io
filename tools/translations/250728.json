@@ -1196,49 +1196,6 @@
    }
   },
   {
-   "start": 4172,
-   "ko": "테토남 논쟁 중 은호가 노아와 예준이 수면마취로 빠지고 자신들만 노수면으로 레이저를 받았다고 토로한다",
-   "ja": {
-    "summary": "テト男論争中、ウノがノアとイェジュンが睡眠麻酔で逃げ、自分たちだけ非睡眠でレーザーを受けたと吐露する",
-    "keywords": [
-     "テト男",
-     "非睡眠",
-     "態度男",
-     "レーザー"
-    ],
-    "queries": [
-     "PLAVE テト男 論争",
-     "ノア 態度男"
-    ]
-   },
-   "en": {
-    "summary": "During the “Teto-nam” debate, Eunho vents that Noah and Yejun opted for sedation while the others got lasers awake",
-    "keywords": [
-     "Teto-nam",
-     "no sedation",
-     "attitude",
-     "laser"
-    ],
-    "queries": [
-     "PLAVE Teto-nam debate",
-     "Noah attitude"
-    ]
-   },
-   "tw": {
-    "summary": "在Teto男爭論中，銀虎控訴諾亞和藝俊選了舒眠麻醉，留他們清醒著打雷射",
-    "keywords": [
-     "Teto男",
-     "無麻醉",
-     "態度男",
-     "雷射"
-    ],
-    "queries": [
-     "PLAVE Teto男 爭論",
-     "諾亞 態度男"
-    ]
-   }
-  },
-  {
    "start": 4250,
    "ko": "은호가 리쥬란을 라주란이라고 부르며 노아가 겁을 주고는 수면 마취로 빠졌다고 따진다",
    "ja": {
@@ -1280,6 +1237,49 @@
     "queries": [
      "銀虎 拉珠蘭",
      "銀虎 諾亞 舒眠"
+    ]
+   }
+  },
+  {
+   "start": 4326,
+   "ko": "테토남 논쟁 중 은호가 노아와 예준이 수면마취로 빠지고 자신들만 노수면으로 레이저를 받았다고 토로한다",
+   "ja": {
+    "summary": "テト男論争中、ウノがノアとイェジュンが睡眠麻酔で逃げ、自分たちだけ非睡眠でレーザーを受けたと吐露する",
+    "keywords": [
+     "テト男",
+     "非睡眠",
+     "態度男",
+     "レーザー"
+    ],
+    "queries": [
+     "PLAVE テト男 論争",
+     "ノア 態度男"
+    ]
+   },
+   "en": {
+    "summary": "During the “Teto-nam” debate, Eunho vents that Noah and Yejun opted for sedation while the others got lasers awake",
+    "keywords": [
+     "Teto-nam",
+     "no sedation",
+     "attitude",
+     "laser"
+    ],
+    "queries": [
+     "PLAVE Teto-nam debate",
+     "Noah attitude"
+    ]
+   },
+   "tw": {
+    "summary": "在Teto男爭論中，銀虎控訴諾亞和藝俊選了舒眠麻醉，留他們清醒著打雷射",
+    "keywords": [
+     "Teto男",
+     "無麻醉",
+     "態度男",
+     "雷射"
+    ],
+    "queries": [
+     "PLAVE Teto男 爭論",
+     "諾亞 態度男"
     ]
    }
   },
@@ -1927,7 +1927,7 @@
   },
   {
    "start": 7141,
-   "ko": "노아가 F라고 말하자 하민이 에프킬라라고 놀리고 밤비가 발음이 아니라 단어를 모르는 거라고 통치로 맞받아친다",
+   "ko": "노아가 F라고 말하자 하민이 에프킬라라고 놀리고, 노아가 플레이디오 하면서 많이 성장했다며 발음 연습만 좀 하면 될 거 같다고 하자 밤비가 형은 발음이 아니라 단어를 모르는 거라고 한다",
    "ja": {
     "summary": "ノアがFだと言うとハミンが殺虫剤「エフキラー」でいじり、PL:RADIOで成長したのであとは発音練習だけだとノアが言うと、バンビが発音ではなく単語を知らないんだと言う",
     "keywords": [

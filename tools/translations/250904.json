@@ -1069,7 +1069,7 @@
    }
   },
   {
-   "start": 2930,
+   "start": 3199,
    "ko": "첫 번째 종목 외계 인간 컬링 1라운드에서 은호가 멤버들이 탄 카트를 밀어 모두 0점을 받는다",
    "ja": {
     "summary": "第1種目「外界人間カーリング」の1ラウンドで、ウノがメンバーの乗ったカートを押して全員0点になる",
@@ -1644,9 +1644,9 @@
   },
   {
    "start": 5690,
-   "ko": "하민이 늦게 출발하는 전략을 쓰다가 노아에게 막혀 0점으로 탈락하고 밤비가 2등이 된다",
+   "ko": "하민이 늦게 출발하는 전략을 쓰다가 노아에게 막혀 0점으로 탈락하고, 이어진 중간 점수 발표에서 노아와 밤비가 51점으로 공동 1등에 오른다",
    "ja": {
-    "summary": "ハミンが遅れてスタートする作戦を使うもノアに阻まれ0点で脱落し、バンビが2位になる",
+    "summary": "ハミンが遅れて出発する作戦を使うもノアに阻まれ0点で脱落し、続く中間発表でノアとバンビが51点の同率1位になる",
     "keywords": [
      "作戦",
      "脱落"
@@ -1657,7 +1657,7 @@
     ]
    },
    "en": {
-    "summary": "Hamin tries a late-start strategy but gets blocked by Noah and eliminated with 0 points, leaving Bamby in second",
+    "summary": "Hamin’s late-start strategy gets shut down by Noah for 0 points, then the midway scores put Noah and Bamby in a tie for first at 51",
     "keywords": [
      "strategy",
      "eliminated"
@@ -1668,7 +1668,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟採用晚出發策略卻被諾亞擋下以0分淘汰，斑比成為第二名",
+    "summary": "河玟用晚出發的戰術卻被諾亞擋下，0分淘汰，接著公布期中分數，諾亞和斑比以51分並列第一",
     "keywords": [
      "策略",
      "淘汰"

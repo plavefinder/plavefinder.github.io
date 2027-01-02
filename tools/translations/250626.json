@@ -1537,7 +1537,50 @@
    }
   },
   {
-   "start": 4239,
+   "start": 4373,
+   "ko": "하민이 예준이 옷을 봐줄 때 반응에 단계가 있어 확신하는 단계면 꼭 사야 한다고 한다",
+   "ja": {
+    "summary": "ハミンは、イェジュンが服を見てくれる時に反応の段階があり、確信した時は絶対に買うべきだと話す",
+    "keywords": [
+     "ショッピング",
+     "服",
+     "目利き",
+     "段階"
+    ],
+    "queries": [
+     "ハミン イェジュン 服",
+     "イェジュン 目利き"
+    ]
+   },
+   "en": {
+    "summary": "Hamin says Yejun has stages of reaction when judging outfits, and if he is sure about one, you must buy it",
+    "keywords": [
+     "shopping",
+     "clothes",
+     "fashion sense",
+     "stages"
+    ],
+    "queries": [
+     "Hamin Yejun outfits",
+     "Yejun shopping advice"
+    ]
+   },
+   "tw": {
+    "summary": "河玟說藝俊幫忙看衣服時反應有分階段，只要是他確信的那一階就一定要買",
+    "keywords": [
+     "購物",
+     "衣服",
+     "眼光",
+     "階段"
+    ],
+    "queries": [
+     "河玟 藝俊 看衣服",
+     "藝俊 購物眼光"
+    ]
+   }
+  },
+  {
+   "start": 4437,
    "ko": "예준이 슬리퍼와 양말 등 발 꾸미기에 관심이 많다고 하자 멤버들이 '발꾸남' 별명을 붙인다",
    "ja": {
     "summary": "イェジュンがスリッパや靴下など足元のオシャレに関心が高いと話し、メンバーが「足デコ男」と名付ける",
@@ -1579,49 +1622,6 @@
     "queries": [
      "藝俊 腳飾男",
      "藝俊 拖鞋 襪子"
-    ]
-   }
-  },
-  {
-   "start": 4373,
-   "ko": "하민이 예준이 옷을 봐줄 때 반응에 단계가 있어 확신하는 단계면 꼭 사야 한다고 한다",
-   "ja": {
-    "summary": "ハミンは、イェジュンが服を見てくれる時に反応の段階があり、確信した時は絶対に買うべきだと話す",
-    "keywords": [
-     "ショッピング",
-     "服",
-     "目利き",
-     "段階"
-    ],
-    "queries": [
-     "ハミン イェジュン 服",
-     "イェジュン 目利き"
-    ]
-   },
-   "en": {
-    "summary": "Hamin says Yejun has stages of reaction when judging outfits, and if he is sure about one, you must buy it",
-    "keywords": [
-     "shopping",
-     "clothes",
-     "fashion sense",
-     "stages"
-    ],
-    "queries": [
-     "Hamin Yejun outfits",
-     "Yejun shopping advice"
-    ]
-   },
-   "tw": {
-    "summary": "河玟說藝俊幫忙看衣服時反應有分階段，只要是他確信的那一階就一定要買",
-    "keywords": [
-     "購物",
-     "衣服",
-     "眼光",
-     "階段"
-    ],
-    "queries": [
-     "河玟 藝俊 看衣服",
-     "藝俊 購物眼光"
     ]
    }
   },
@@ -2183,7 +2183,7 @@
     ]
    },
    "en": {
-    "summary": "As a penalty, they dance “Hide and Seek” at 2x speed in three groups, finishing exhausted as if they just did Tabata",
+    "summary": "As a penalty, they dance “Hide and Seek” at 2x speed as all five, then Eunho and Yejun, then Bamby, Hamin and Noah, finishing exhausted as if they just did Tabata",
     "keywords": [
      "Hide and Seek",
      "2x speed",

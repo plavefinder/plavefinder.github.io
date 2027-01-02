@@ -443,7 +443,7 @@
    }
   },
   {
-   "start": 1252,
+   "start": 1347,
    "ko": "하민이 스포왕 고영배 라디오 출연 후기를 전하며 밤비가 장난을 반격하고 안무 짤 때 큰 틀을 그린다고 한다",
    "ja": {
     "summary": "ハミンがコ・ヨンベのラジオ出演を振り返り、バンビはいたずらに反撃し振付の大きな枠を作ると話す",
@@ -982,7 +982,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比教河玟ILLIT的《NOT CUTE ANYMORE》挑戰編舞，並配合音樂一起合跳",
+    "summary": "斑比教河玟ILLIT的〈NOT CUTE ANYMORE〉挑戰編舞，並配合音樂一起合跳",
     "keywords": [
      "ILLIT",
      "NOT CUTE ANYMORE",
@@ -1025,7 +1025,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟示範TWS的《OVERDRIVE》編舞，並和斑比輪流跳可愛撒嬌橋段",
+    "summary": "河玟示範TWS的〈OVERDRIVE〉編舞，並和斑比輪流跳可愛撒嬌橋段",
     "keywords": [
      "TWS",
      "OVERDRIVE",
@@ -1068,7 +1068,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟宣告收起可愛模樣回歸「歐巴」模式，接著介紹Stray Kids的《Do It》",
+    "summary": "河玟宣告收起可愛模樣回歸「歐巴」模式，接著介紹Stray Kids的〈Do It〉",
     "keywords": [
      "歐巴",
      "換裝",
@@ -1111,7 +1111,7 @@
     ]
    },
    "tw": {
-    "summary": "河玟用口拍子細心教斑比Stray Kids《Do It》編舞，最後換位子一起合跳",
+    "summary": "河玟用口拍子細心教斑比Stray Kids〈Do It〉編舞，最後換位子一起合跳",
     "keywords": [
      "Stray Kids",
      "Do It",
@@ -1154,7 +1154,7 @@
     ]
    },
    "tw": {
-    "summary": "斑比切換成愛喊口號的老師模式，教河玟跳小賈斯汀的《Maria》並多次合舞",
+    "summary": "斑比切換成愛喊口號的老師模式，教河玟跳小賈斯汀的〈Maria〉並多次合舞",
     "keywords": [
      "小賈斯汀",
      "Maria",
@@ -1238,7 +1238,7 @@
     ]
    },
    "tw": {
-    "summary": "兩人用欠揍的表情跳起名字含諾亞的noahjooda《比起嘻哈更愛愛情，比起愛情更愛錢》活動挑戰",
+    "summary": "兩人用欠揍的表情跳起名字含諾亞的noahjooda〈比起嘻哈更愛愛情，比起愛情更愛錢〉活動挑戰",
     "keywords": [
      "noahjooda",
      "愛情與錢",
@@ -1499,7 +1499,7 @@
     ]
    },
    "tw": {
-    "summary": "丟膠鞋遊戲兩人戰成1比1平手，彼此互丟道具展開激烈攻防",
+    "summary": "丟膠鞋遊戲河玟和斑比戰成1比1平手，彼此互丟道具展開激烈攻防",
     "keywords": [
      "丟膠鞋",
      "丟石頭",
@@ -1509,89 +1509,6 @@
     "queries": [
      "河玟 斑比 丟膠鞋",
      "河玟 道具"
-    ]
-   }
-  },
-  {
-   "start": 7670,
-   "ko": "은호가 위버스로 하민이 꼭 이겨야 잠을 잘 수 있다고 응원하자 자존심을 건 마지막 피카츄 배구 결승전을 연다",
-   "ja": {
-    "summary": "ウノがWeverseでハミンが勝たないと眠れないと応援し、プライドを懸けた最後のピカチュウバレー決勝を開く",
-    "keywords": [
-     "Weverse",
-     "ピカチュウバレー",
-     "決勝戦"
-    ],
-    "queries": [
-     "ウノ ハミン 応援",
-     "ハミン バンビ ピカチュウ 決勝"
-    ]
-   },
-   "en": {
-    "summary": "After Eunho posts on Weverse he can’t sleep unless Hamin wins, they hold a final pride-stakes Pikachu Volleyball match",
-    "keywords": [
-     "Weverse",
-     "Pikachu Volleyball",
-     "final"
-    ],
-    "queries": [
-     "Eunho cheers Hamin",
-     "Hamin Bamby final"
-    ]
-   },
-   "tw": {
-    "summary": "銀虎在Weverse喊話河玟不贏他睡不著，兩人便展開賭上自尊心的皮卡丘打排球最終決賽",
-    "keywords": [
-     "Weverse",
-     "皮卡丘打排球",
-     "決賽"
-    ],
-    "queries": [
-     "銀虎 應援河玟",
-     "河玟 斑比 決賽"
-    ]
-   }
-  },
-  {
-   "start": 7841,
-   "ko": "피카츄 배구 결승전에서 초반 키보드 소동 끝에 하민이 롤리팝 기술로 15대5 완승을 거두며 회식을 따낸다",
-   "ja": {
-    "summary": "ピカチュウバレー決勝戦で序盤のキーボード騒動の末、ハミンがロリポップ技で15対5の圧勝を収め打ち上げを勝ち取る",
-    "keywords": [
-     "ピカチュウバレー",
-     "ロリポップ",
-     "圧勝",
-     "打ち上げ賭け"
-    ],
-    "queries": [
-     "ハミン ピカチュウバレー 優勝",
-     "バンビ ハミン 打ち上げ"
-    ]
-   },
-   "en": {
-    "summary": "After an early keyboard scramble in the Pikachu Volleyball final, Hamin dominates 15 to 5 with lollipop moves to win dinner",
-    "keywords": [
-     "Pikachu Volleyball",
-     "lollipop",
-     "sweep",
-     "dinner bet"
-    ],
-    "queries": [
-     "Hamin Pikachu champ",
-     "Bamby Hamin dinner"
-    ]
-   },
-   "tw": {
-    "summary": "皮卡丘打排球決賽經歷開局鍵盤小插曲後，河玟靠棒棒糖絕招15比5大勝贏得聚餐",
-    "keywords": [
-     "皮卡丘打排球",
-     "棒棒糖",
-     "大勝",
-     "聚餐賭注"
-    ],
-    "queries": [
-     "河玟 皮卡丘打排球冠軍",
-     "斑比 河玟 聚餐"
     ]
    }
   },
@@ -1632,6 +1549,89 @@
     "queries": [
      "河玟 斑比 丟膠鞋決賽",
      "Mingming"
+    ]
+   }
+  },
+  {
+   "start": 7965,
+   "ko": "은호가 위버스로 하민이 꼭 이겨야 잠을 잘 수 있다고 응원하자 자존심을 건 마지막 피카츄 배구 결승전을 연다",
+   "ja": {
+    "summary": "ウノがWeverseでハミンが勝たないと眠れないと応援し、プライドを懸けた最後のピカチュウバレー決勝を開く",
+    "keywords": [
+     "Weverse",
+     "ピカチュウバレー",
+     "決勝戦"
+    ],
+    "queries": [
+     "ウノ ハミン 応援",
+     "ハミン バンビ ピカチュウ 決勝"
+    ]
+   },
+   "en": {
+    "summary": "After Eunho posts on Weverse he can’t sleep unless Hamin wins, they hold a final pride-stakes Pikachu Volleyball match",
+    "keywords": [
+     "Weverse",
+     "Pikachu Volleyball",
+     "final"
+    ],
+    "queries": [
+     "Eunho cheers Hamin",
+     "Hamin Bamby final"
+    ]
+   },
+   "tw": {
+    "summary": "銀虎在Weverse喊話河玟不贏他睡不著，兩人便展開賭上自尊心的皮卡丘打排球最終決賽",
+    "keywords": [
+     "Weverse",
+     "皮卡丘打排球",
+     "決賽"
+    ],
+    "queries": [
+     "銀虎 應援河玟",
+     "河玟 斑比 決賽"
+    ]
+   }
+  },
+  {
+   "start": 8024,
+   "ko": "피카츄 배구 결승전에서 초반 키보드 소동 끝에 하민이 롤리팝 기술로 15대5 완승을 거두며 회식을 따낸다",
+   "ja": {
+    "summary": "ピカチュウバレー決勝戦で序盤のキーボード騒動の末、ハミンがロリポップ技で15対5の圧勝を収め打ち上げを勝ち取る",
+    "keywords": [
+     "ピカチュウバレー",
+     "ロリポップ",
+     "圧勝",
+     "打ち上げ賭け"
+    ],
+    "queries": [
+     "ハミン ピカチュウバレー 優勝",
+     "バンビ ハミン 打ち上げ"
+    ]
+   },
+   "en": {
+    "summary": "After an early keyboard scramble in the Pikachu Volleyball final, Hamin dominates 15 to 5 with lollipop moves to win dinner",
+    "keywords": [
+     "Pikachu Volleyball",
+     "lollipop",
+     "sweep",
+     "dinner bet"
+    ],
+    "queries": [
+     "Hamin Pikachu champ",
+     "Bamby Hamin dinner"
+    ]
+   },
+   "tw": {
+    "summary": "皮卡丘打排球決賽經歷開局鍵盤小插曲後，河玟靠棒棒糖絕招15比5大勝贏得聚餐",
+    "keywords": [
+     "皮卡丘打排球",
+     "棒棒糖",
+     "大勝",
+     "聚餐賭注"
+    ],
+    "queries": [
+     "河玟 皮卡丘打排球冠軍",
+     "斑比 河玟 聚餐"
     ]
    }
   },
