@@ -4,9 +4,9 @@
  "episodes": [
   {
    "start": 133,
-   "ko": "멤버들이 오랜만에 봉준호 감독님 컨셉 상황극을 하며 방송을 시작한다",
+   "ko": "은호가 오랜만에 봉준호 감독님의 전화를 받았다며 영화 촬영 상황극으로 방송을 연다",
    "ja": {
-    "summary": "久しぶりにポン・ジュノ監督の電話を受けたという設定で寸劇を繰り広げ、配信をスタートする",
+    "summary": "ウノが久しぶりにポン・ジュノ監督の電話を受けたと言い、映画撮影の寸劇で配信を始める",
     "keywords": [
      "ポン・ジュノ",
      "寸劇",
@@ -19,7 +19,7 @@
     ]
    },
    "en": {
-    "summary": "The members open the broadcast with a roleplay they have not done in a while, pretending to get a call from director Bong Joon-ho",
+    "summary": "Eunho opens the broadcast with an old favorite, a movie-shoot roleplay where he gets a call from director Bong Joon-ho",
     "keywords": [
      "Bong Joon-ho",
      "roleplay",
@@ -32,7 +32,7 @@
     ]
    },
    "tw": {
-    "summary": "成員久違地玩奉俊昊導演的情境劇，假裝接到他的電話，以電影拍攝的設定開場",
+    "summary": "銀虎說接到奉俊昊導演的電話，以久違的電影拍攝情境劇開場",
     "keywords": [
      "奉俊昊",
      "情境劇",
@@ -434,130 +434,112 @@
   },
   {
    "start": 1212,
-   "ko": "멤버들이 올림픽홀과 올림픽대로를 공부한 티를 내며 엉뚱하게 해석한다",
+   "ko": "예준이 올림픽대로는 올림픽의 좋은 기억을 이대로 간직하고 싶어서 붙은 이름이라고 하자 은호는 공부해 보니 출퇴근 시간에 막힌다더라고 한다",
    "ja": {
-    "summary": "メンバーたちがオリンピックホールとオリンピック大路について勉強した成果を披露するが、妙な解釈を始める",
+    "summary": "イェジュンがオリンピック大路（デロ）は五輪のいい思い出を「このまま（イデロ）」残したくて付いた名前だと言い、ウノは勉強したところ通勤時間に混むらしいと話す",
     "keywords": [
-     "オリンピックホール",
-     "オリンピック大路",
-     "会場",
-     "言葉遊び"
+     "ダジャレ",
+     "オリンピック大路"
     ],
     "queries": [
-     "PLAVE オリンピックホール 勉強",
-     "PLAVE オリンピック大路 言葉遊び"
+     "イェジュン ダジャレ",
+     "イェジュン オリンピック大路"
     ]
    },
    "en": {
-    "summary": "The members show off what they learned about Olympic Hall and Olympic-daero, then come up with some wildly mistaken interpretations of the names",
+    "summary": "Olympic-daero got its name because people wanted to keep the good Olympic memories “idaero” (just as they are), claims Yejun. Eunho’s studied up too: it jams at rush hour",
     "keywords": [
-     "Olympic Hall",
-     "Olympic-daero",
-     "concert venue",
-     "wordplay"
+     "wordplay",
+     "Olympic-daero"
     ],
     "queries": [
-     "PLAVE Olympic Hall research",
-     "PLAVE Olympic-daero wordplay"
+     "Yejun wordplay",
+     "Yejun Olympic-daero"
     ]
    },
    "tw": {
-    "summary": "成員故作認真地展示對奧林匹克廳與奧林匹克大路的研究成果，卻做出離奇的字面解釋",
+    "summary": "藝俊說奧林匹克大路（daero）是因為想把美好回憶「原封不動（idaero）」保留才取的名字，銀虎說他研究過，那裡上下班時間會塞車",
     "keywords": [
-     "奧林匹克廳",
-     "奧林匹克大路",
-     "演出場地",
-     "文字遊戲"
+     "諧音梗",
+     "奧林匹克大路"
     ],
     "queries": [
-     "PLAVE 奧林匹克廳 研究",
-     "PLAVE 奧林匹克大路 文字遊戲"
+     "藝俊 諧音梗",
+     "藝俊 奧林匹克大路"
     ]
    }
   },
   {
    "start": 1322,
-   "ko": "멤버들이 체조경기장이라는 말을 듣고 유연성 테스트하는 곳으로 오해한다",
+   "ko": "체조경기장이라는 말에 예준이 유연성 테스트하는 곳이냐고 하고 은호는 유연성이 안 좋아서 거기서 콘서트는 못 한다고 걱정한다",
    "ja": {
-    "summary": "メンバーたちは体操競技場という名前を聞き、体の柔軟性をテストする場所だと勘違いして話を膨らませる",
+    "summary": "体操競技場と聞いたイェジュンが柔軟性をテストする場所かと言い、ウノは体が硬いからそこでコンサートは無理だと心配する",
     "keywords": [
      "体操競技場",
-     "柔軟性テスト",
-     "会場名",
-     "ストレッチ"
+     "柔軟性"
     ],
     "queries": [
-     "PLAVE 体操競技場 勘違い",
-     "PLAVE 柔軟性テスト"
+     "イェジュン 体操競技場",
+     "イェジュン 柔軟性"
     ]
    },
    "en": {
-    "summary": "Hearing the name of the Gymnastics Arena, the members misunderstand its purpose and imagine that it is a place for testing flexibility",
+    "summary": "Hearing “Gymnastics Arena,” Yejun guesses it’s where they test flexibility. Eunho worries he’s too stiff to hold a concert there",
     "keywords": [
      "Gymnastics Arena",
-     "flexibility test",
-     "venue name",
-     "stretching"
+     "flexibility"
     ],
     "queries": [
-     "PLAVE Gymnastics Arena misunderstanding",
-     "PLAVE flexibility test"
+     "Yejun Gymnastics Arena",
+     "Yejun flexibility"
     ]
    },
    "tw": {
-    "summary": "成員一聽到體操競技場這個名稱，就誤以為是要在裡面測試身體柔軟度的地方",
+    "summary": "聽到體操競技場，藝俊問是不是測試柔軟度的地方，銀虎擔心自己筋太硬沒辦法在那裡開演唱會",
     "keywords": [
      "體操競技場",
-     "柔軟度測試",
-     "場地名稱",
-     "伸展"
+     "柔軟度"
     ],
     "queries": [
-     "PLAVE 體操競技場 誤會",
-     "PLAVE 柔軟度測試"
+     "藝俊 體操競技場",
+     "藝俊 柔軟度"
     ]
    }
   },
   {
    "start": 1408,
-   "ko": "멤버들이 고척돔을 참돔이나 감성돔 같은 디너쇼 식당으로 착각한다",
+   "ko": "고척돔을 밤비가 감성돔, 은호가 참돔 같은 생선으로 알아듣자 예준이 밥을 먹으며 공연을 보는 디너쇼 식당이라고 결론 낸다",
    "ja": {
-    "summary": "メンバーたちが高尺ドームをマダイやクロダイのような魚の名前と取り違え、ディナーショーの店だと思い込む",
+    "summary": "高尺（コチョク）ドームをバンビがクロダイ、ウノがマダイのような魚（韓国語で「〜ドム」）と勘違いし、イェジュンが食事しながら公演を見るディナーショーの店だと結論づける",
     "keywords": [
      "高尺ドーム",
-     "マダイ",
-     "クロダイ",
-     "ディナーショー"
+     "魚の名前"
     ],
     "queries": [
-     "PLAVE 高尺ドーム 魚",
-     "PLAVE ディナーショー マダイ"
+     "バンビ 高尺ドーム",
+     "バンビ 魚の名前"
     ]
    },
    "en": {
-    "summary": "The members confuse Gocheok Dome with names of seabream and black porgy, imagining it as a fish restaurant that hosts dinner shows",
+    "summary": "Gocheok “Dome”? Bamby thinks black porgy, Eunho thinks seabream, since those fish names end in “dom.” So it’s a dinner-show restaurant, concludes Yejun",
     "keywords": [
      "Gocheok Dome",
-     "red seabream",
-     "black porgy",
-     "dinner show"
+     "fish names"
     ],
     "queries": [
-     "PLAVE Gocheok Dome fish pun",
-     "PLAVE seabream dinner show"
+     "Bamby Gocheok Dome",
+     "Bamby fish names"
     ]
    },
    "tw": {
-    "summary": "成員把高尺巨蛋的名稱誤當成真鯛、黑鯛之類的魚名，還以為是舉辦晚餐秀的餐廳",
+    "summary": "聽到高尺巨蛋（dom），斑比想成黑鯛、銀虎想成真鯛（韓文都以dom結尾），藝俊便下結論說是邊吃飯邊看表演的晚餐秀餐廳",
     "keywords": [
      "高尺巨蛋",
-     "真鯛",
-     "黑鯛",
-     "晚餐秀"
+     "魚名"
     ],
     "queries": [
-     "PLAVE 高尺巨蛋 魚名",
-     "PLAVE 真鯛 晚餐秀"
+     "斑比 高尺巨蛋",
+     "斑比 魚名"
     ]
    }
   },
@@ -606,44 +588,38 @@
   },
   {
    "start": 1939,
-   "ko": "멤버들이 기자간담회에서 긴장해 쫄았지만 예준이 잘 정리했다고 말한다",
+   "ko": "예준이 첫 기자간담회에서 쫄았다고 하자 은호는 끓여 놓고 한 시간 지난 라면만큼 쫄았다고 하며 그래도 예준이 잘 정리했다고 칭찬한다",
    "ja": {
-    "summary": "メンバーたちが記者懇談会で緊張していたことを振り返り、イェジュンがうまく話をまとめてくれたと語る",
+    "summary": "イェジュンが初の記者懇談会でビビったと言うと、ウノは茹でて1時間たったラーメンくらい縮こまった（煮詰まった）と言い、それでもイェジュンがうまくまとめたと褒める",
     "keywords": [
      "記者懇談会",
-     "緊張",
-     "発言整理",
      "ラーメン"
     ],
     "queries": [
-     "イェジュン 記者懇談会 まとめ",
-     "ウノ 緊張 ラーメン"
+     "ウノ 記者懇談会",
+     "ウノ ラーメン"
     ]
    },
    "en": {
-    "summary": "The members remember feeling intimidated at their press meeting, and say Yejun did a good job of collecting their thoughts and wrapping up",
+    "summary": "Yejun admits he shrank at their first press meeting. Eunho shrank like ramyeon boiled an hour ago, he says, but praises Yejun for wrapping things up so well",
     "keywords": [
      "press meeting",
-     "nervousness",
-     "speaking skills",
-     "ramen pun"
+     "ramyeon"
     ],
     "queries": [
-     "Yejun press meeting speaking",
-     "Eunho nervous ramen pun"
+     "Eunho press meeting",
+     "Eunho ramyeon"
     ]
    },
    "tw": {
-    "summary": "成員回想記者懇談會時緊張到不行，稱讚藝俊當時很順利地整理了大家的發言",
+    "summary": "藝俊說第一次記者懇談會很怕，銀虎說自己縮得像煮好放了一小時的泡麵，還稱讚藝俊整理得很好",
     "keywords": [
      "記者懇談會",
-     "緊張",
-     "整理發言",
-     "泡麵雙關"
+     "泡麵"
     ],
     "queries": [
-     "藝俊 記者懇談會 整理發言",
-     "銀虎 緊張 泡麵"
+     "銀虎 記者懇談會",
+     "銀虎 泡麵"
     ]
    }
   },
@@ -1294,44 +1270,38 @@
   },
   {
    "start": 4389,
-   "ko": "멤버들이 하민 선생님의 댄스 교실 음성 파일을 듣고 유치원 쌤 같다고 웃는다",
+   "ko": "하민의 댄스 교실 음성 파일을 들은 밤비가 유치원 선생님 같다고 하자 은호는 그래서 쟤가 진짜 무섭다고 한다",
    "ja": {
-    "summary": "メンバーたちがハミン先生のダンス教室の音声ファイルを聞き、まるで幼稚園の先生のようだと笑う",
+    "summary": "ハミンのダンス教室の音声を聞いたバンビが幼稚園の先生みたいだと言うと、ウノはあいつは本当に怖いと言う",
     "keywords": [
-     "ダンス教室",
-     "練習音声",
-     "幼稚園の先生",
-     "振付指導"
+     "ハミンのダンス教室",
+     "幼稚園の先生"
     ],
     "queries": [
-     "ハミン ダンス教室 音声",
-     "ハミン 幼稚園の先生"
+     "バンビ ハミンのダンス教室",
+     "バンビ 幼稚園の先生"
     ]
    },
    "en": {
-    "summary": "The members listen to an audio file from Hamin’s dance lesson and laugh because he sounds just like a kindergarten teacher",
+    "summary": "Hearing the audio from Hamin’s dance class, Bamby says he sounds like a kindergarten teacher. That guy’s seriously scary, says Eunho",
     "keywords": [
-     "dance lesson",
-     "rehearsal audio",
-     "kindergarten teacher",
-     "choreography instruction"
+     "Hamin’s dance class",
+     "kindergarten teacher"
     ],
     "queries": [
-     "Hamin dance lesson audio",
-     "Hamin kindergarten teacher"
+     "Bamby Hamin’s dance class",
+     "Bamby kindergarten teacher"
     ]
    },
    "tw": {
-    "summary": "成員播放河玟老師上舞蹈課的音檔，覺得他的教學口吻就像幼兒園老師一樣而笑了出來",
+    "summary": "聽了河玟舞蹈課的音檔，斑比說像幼兒園老師，銀虎說那傢伙真的很可怕",
     "keywords": [
-     "舞蹈課",
-     "練習音檔",
-     "幼兒園老師",
-     "舞蹈教學"
+     "河玟舞蹈課",
+     "幼兒園老師"
     ],
     "queries": [
-     "河玟 舞蹈課 音檔",
-     "河玟 幼兒園老師"
+     "斑比 河玟舞蹈課",
+     "斑比 幼兒園老師"
     ]
    }
   },
@@ -1766,10 +1736,10 @@
    }
   },
   {
-   "start": 6084,
-   "ko": "멤버들이 입박과 음악으로 안무를 맞추다 틀려도 안 틀린 척하며 춤춘다",
+   "start": 6192,
+   "ko": "음악에 맞춰 안무를 맞춰 보기 전 예준이 틀려도 안 틀린 척하자며 노아식 주문을 외운다",
    "ja": {
-    "summary": "メンバーたちが口で数えるリズムと音楽に合わせて振付を確認し、間違えても何事もなかったように踊り続ける",
+    "summary": "音楽に合わせて振付を確認する前に、イェジュンが間違えても間違えていないふりをしようとノア流の呪文を唱える",
     "keywords": [
      "口カウント",
      "音楽",
@@ -1782,7 +1752,7 @@
     ]
    },
    "en": {
-    "summary": "The members practice matching choreography to vocal counts and music, then keep dancing as if nothing happened whenever one of them makes a mistake",
+    "summary": "Before running the choreography to music, Yejun chants Noah’s motto: even if you mess up, act like you didn’t",
     "keywords": [
      "vocal counts",
      "music cue",
@@ -1795,7 +1765,7 @@
     ]
    },
    "tw": {
-    "summary": "成員先靠口數節拍再配合音樂抓編舞節奏，就算跳錯動作也裝作沒錯繼續跳下去",
+    "summary": "配合音樂對舞前，藝俊唸起諾亞的口訣：「就算跳錯也要裝作沒錯」",
     "keywords": [
      "口數節拍",
      "音樂節奏",

@@ -522,7 +522,7 @@
    }
   },
   {
-   "start": 1441,
+   "start": 1497,
    "ko": "새 앨범 컨셉포토를 함께 보며 노아의 목걸이 조명 반사와 은호의 하얀 피부를 두고 누리끼리 농담을 한다",
    "ja": {
     "summary": "新アルバムのコンセプトフォトを眺め、ノアのネックレスの光の反射やウノの白い肌を巡って黄色っぽいと冗談を交わす",
@@ -780,7 +780,7 @@
    }
   },
   {
-   "start": 2364,
+   "start": 2390,
    "ko": "플리에게 초콜릿 받기 대 주기를 고르는 밸런스 게임에서 은호가 노아와 예준 카드로 주겠다고 한다",
    "ja": {
     "summary": "PLLIからチョコをもらうか全員に贈るかの二択ゲームで、ウノがノアとイェジュンのカードで贈ると宣言する",
@@ -869,7 +869,7 @@
    }
   },
   {
-   "start": 2747,
+   "start": 2751,
    "ko": "민트초코 양치와 치약 초콜릿 밸런스 게임 중 은호가 김 빠진 김밥을 묻고 노아가 애기용 치약을 먹었다고 한다",
    "ja": {
     "summary": "ミントチョコと歯磨き粉の二択でウノが気の抜けた炭酸を海苔抜きキンパともじり、ノアは子供用歯磨き粉の話をする",
@@ -998,7 +998,7 @@
    }
   },
   {
-   "start": 3429,
+   "start": 3571,
    "ko": "밤비가 발렌타인데이를 맞아 산뜻한 L.O.V.E를 불러 과즙 팡팡이라는 노아의 칭찬을 받는다",
    "ja": {
     "summary": "バンビがバレンタインに合わせ爽やかな「L.O.V.E」を披露し、ノアに果汁が弾けるような歌声だと褒められる",
@@ -1042,9 +1042,9 @@
   },
   {
    "start": 3695,
-   "ko": "은호가 버블 닉네임 내꾸를 헷갈려 놀림받고 call you mine을 부르며 뒤에서 키보드와 드럼 흉내를 낸다",
+   "ko": "버블 이름이 내꾸라 call you mine을 준비했다던 은호가 자기는 너꾸고 내꾸는 예준이라는 걸 뒤늦게 깨닫고 자기 이름도 모르냐며 놀림받는다",
    "ja": {
-    "summary": "ウノがBubbleの愛称「自分のもの」と「君のもの」を取り違え、「call you mine」を披露すると二人が鍵盤とドラムをまねる",
+    "summary": "Bubbleの名前が「ネック（自分のもの）」だから「call you mine」を用意したと言うウノが、自分は「ノック（君のもの）」でネックはイェジュンだと後から気付き、自分の名前も知らないのかとからかわれる",
     "keywords": [
      "call you mine",
      "Bubble",
@@ -1059,7 +1059,7 @@
     ]
    },
    "en": {
-    "summary": "Eunho confuses his Bubble nickname meaning yours with Yejun’s meaning mine, then sings call you mine as the others mime keyboard and drums",
+    "summary": "Eunho prepared “call you mine” because his Bubble name means “mine.” Then he realizes his actually means “yours” and “mine” is Yejun’s. You don’t even know your own name?",
     "keywords": [
      "call you mine",
      "Bubble",
@@ -1073,7 +1073,7 @@
     ]
    },
    "tw": {
-    "summary": "銀虎搞混Bubble暱稱，把藝俊的「我的」當成自己的「你的」，演唱〈call you mine〉時兩人在後方模仿鍵盤和鼓",
+    "summary": "銀虎說因為Bubble暱稱是「我的」才準備〈call you mine〉，後來才想起自己是「你的」，「我的」是藝俊，被笑連自己的名字都不知道",
     "keywords": [
      "call you mine",
      "Bubble",
@@ -1178,7 +1178,7 @@
    }
   },
   {
-   "start": 4748,
+   "start": 4894,
    "ko": "꿈빛 파티시엘 챌린지를 여러 번 재도전하며 틀려도 안 틀린 척하기와 양푼이 먹는 듯한 동작으로 웃음을 준다",
    "ja": {
     "summary": "「夢色パティシエール」のチャレンジを繰り返し、間違えても平然と踊り続けたり、大きな器で食べるような動きで笑わせる",
@@ -1264,7 +1264,7 @@
    }
   },
   {
-   "start": 5364,
+   "start": 5446,
    "ko": "노아가 쿠키 베이스와 초콜릿 무스로 3단 포징이 케이크를 그리며 쿠키 다리로 포즈를 표현한다",
    "ja": {
     "summary": "ノアがクッキーの土台とチョコムースを使った三段ポジンイケーキの絵を描き、クッキーで脚のポーズも表現する",
@@ -1353,7 +1353,7 @@
    }
   },
   {
-   "start": 6038,
+   "start": 6186,
    "ko": "쿠킹 시뮬레이터 게임을 켜서 주방 도구들을 살펴보고 레시피 없이 딸기 케이크를 만들기로 한다",
    "ja": {
     "summary": "三人がゲーム「Cooking Simulator」を起動してキッチンの道具を確認し、レシピ通りではないイチゴケーキ作りを決める",
@@ -1396,45 +1396,39 @@
    }
   },
   {
-   "start": 6270,
-   "ko": "밀가루와 소금, 베이킹파우더를 넣고 바닐라 대신 메이플 시럽을 350g 가까이 부으며 엉뚱한 계량을 한다",
+   "start": 6466,
+   "ko": "케이크를 만들던 밤비가 가게에 바닐라가 없다며 메이플 시럽을 붓다가 350g이 필요한데 32g뿐이라 318g을 더 콸콸 붓는다",
    "ja": {
-    "summary": "ゲームで小麦粉、塩、ベーキングパウダーを入れ、バニラの代わりにメープルシロップを約350gも注いで計量に迷う",
+    "summary": "ケーキを作るバンビが、店にバニラがないとメープルシロップで代用し、350g必要なのに32gしかなく、さらに318gをどぼどぼ注ぐ",
     "keywords": [
-     "メープルシロップ",
-     "350g",
-     "計量",
-     "ベーキングパウダー"
+     "クッキングシミュレーター",
+     "メープルシロップ"
     ],
     "queries": [
-     "バンビ メープルシロップ 350g",
-     "ノア ケーキ 計量"
+     "バンビ クッキングシミュレーター",
+     "バンビ メープルシロップ"
     ]
    },
    "en": {
-    "summary": "In the cooking game, they add flour, salt and baking powder, then improvise by pouring nearly 350 grams of maple syrup instead of vanilla",
+    "summary": "No vanilla in the shop, so Bamby substitutes maple syrup in the cake. The recipe wants 350 grams and he’s at 32, so in go another 318",
     "keywords": [
-     "maple syrup",
-     "350 grams",
-     "measuring",
-     "baking powder"
+     "Cooking Simulator",
+     "maple syrup"
     ],
     "queries": [
-     "Bamby maple syrup 350 grams",
-     "Noah cake measuring"
+     "Bamby Cooking Simulator",
+     "Bamby maple syrup"
     ]
    },
    "tw": {
-    "summary": "在烹飪遊戲裡加入麵粉、鹽和泡打粉後，三人竟倒入將近350克楓糖漿代替香草，份量越來越離譜",
+    "summary": "做蛋糕的斑比說店裡沒有香草，改倒楓糖漿，需要350克卻只有32克，又咕嚕咕嚕倒了318克",
     "keywords": [
-     "楓糖漿",
-     "350克",
-     "份量計算",
-     "泡打粉"
+     "料理模擬器",
+     "楓糖漿"
     ],
     "queries": [
-     "斑比 楓糖漿 350克",
-     "諾亞 蛋糕份量"
+     "斑比 料理模擬器",
+     "斑比 楓糖漿"
     ]
    }
   },
@@ -1574,7 +1568,7 @@
    }
   },
   {
-   "start": 7160,
+   "start": 7306,
    "ko": "탄 빵을 안 보이게 생크림으로 덮으려다 빵을 바닥에 떨어뜨리고 초코도넛이자 군고구마라고 우긴다",
    "ja": {
     "summary": "ゲーム内で焦げた生地を生クリームで隠そうとして床に落とし、チョコドーナツや焼き芋のようなものだと言い張る",

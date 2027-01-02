@@ -565,7 +565,7 @@
    }
   },
   {
-   "start": 1209,
+   "start": 1246,
    "ko": "예준과 노아가 사계절송을 얘기하며 가을은 블루오션이고 여름 노래는 많다고 한다",
    "ja": {
     "summary": "イェジュンとノアが四季の歌を構想し、秋の歌にはブルーオーシャンを感じる一方、夏の歌はたくさんあると話す",
@@ -1042,7 +1042,7 @@
    }
   },
   {
-   "start": 2734,
+   "start": 2808,
    "ko": "예준과 노아가 규현의 광화문에서를 듣고 예준에 이어 노아가 자기 스타일로 부른다",
    "ja": {
     "summary": "イェジュンとノアがキュヒョンの「光化門で」を聴いた後、イェジュンに続いてノアが自分らしいスタイルで歌う",
@@ -1171,7 +1171,7 @@
    }
   },
   {
-   "start": 3272,
+   "start": 3331,
    "ko": "예준과 노아가 어떻게 이별까지 사랑하겠어 화음을 한 번에 맞춰낸다",
    "ja": {
     "summary": "イェジュンとノアがAKMUの「どうやって別れまで愛するの」を歌い、デュエットのハーモニーを一回で合わせる",
@@ -1214,7 +1214,7 @@
    }
   },
   {
-   "start": 3455,
+   "start": 3528,
    "ko": "예준과 노아가 루시의 개화를 듣고 벚꽃잎 피융 날리듯이 파트를 캐치하다고 한다",
    "ja": {
     "summary": "イェジュンとノアがLUCYの「開花」を聴き、桜の花びらが飛んでいくように表現するパートが印象的だと話す",
@@ -1257,7 +1257,7 @@
    }
   },
   {
-   "start": 3768,
+   "start": 3885,
    "ko": "예준과 노아가 넬의 지구가 태양을 네 번과 카펜터스의 Close to you 중에 못 고르다 가위바위보로 넬을 고른다",
    "ja": {
     "summary": "イェジュンとノアがNELLの「地球が太陽を4回」とカーペンターズの「Close to You」で悩み、じゃんけんでNELLを選ぶ",
@@ -1772,50 +1772,44 @@
    }
   },
   {
-   "start": 5804,
-   "ko": "예준과 노아가 16강부터 하나 둘 셋에 동시에 고르고 4강에서 의견이 갈려 가위바위보로 정한다",
+   "start": 6201,
+   "ko": "듀엣곡 월드컵 4강에서 Dream과 놓아 놓아 놓아로 의견이 갈린 예준과 노아가 플리들에게 맡기지만 댓글도 반반이라 가위바위보로 정한다",
    "ja": {
-    "summary": "イェジュンとノアが16強から数を数えて同時に曲を選び、4強で意見が分かれたときはじゃんけんで決める",
+    "summary": "デュエット曲ワールドカップの準決勝で「Dream」と「Letting Go」に意見が割れたイェジュンとノアが、PLLIに任せるがコメントも半々で、じゃんけんで決める",
     "keywords": [
-     "16強",
-     "4強",
-     "じゃんけん",
-     "デュエット曲ワールドカップ"
+     "デュエット曲ワールドカップ",
+     "じゃんけん"
     ],
     "queries": [
-     "イェジュン ノア ワールドカップ 4強",
-     "イェジュン ノア 同時選択"
+     "イェジュン デュエット曲ワールドカップ",
+     "イェジュン じゃんけん"
     ]
    },
    "en": {
-    "summary": "Yejun and Noah pick songs simultaneously from the round of 16, then use rock-paper-scissors when their choices differ in the semifinals",
+    "summary": "In the duet World Cup semifinals, Yejun and Noah split between “Dream” and “Letting Go.” They leave it to PLLI, but the comments are split too, so it’s rock-paper-scissors",
     "keywords": [
-     "round of 16",
-     "semifinals",
-     "rock-paper-scissors",
-     "duet song tournament"
+     "duet World Cup",
+     "rock-paper-scissors"
     ],
     "queries": [
-     "Yejun Noah tournament semifinals",
-     "Yejun Noah simultaneous picks"
+     "Yejun duet World Cup",
+     "Yejun rock-paper-scissors"
     ]
    },
    "tw": {
-    "summary": "藝俊與諾亞從16強開始數三聲同時選曲，到了四強出現意見分歧就用猜拳決定",
+    "summary": "雙人歌世界盃四強，藝俊和諾亞在〈Dream〉和〈Letting Go〉間意見分歧，交給PLLI決定卻也是一半一半，只好猜拳",
     "keywords": [
-     "16強",
-     "四強",
-     "猜拳",
-     "合唱曲世界盃"
+     "雙人歌世界盃",
+     "猜拳"
     ],
     "queries": [
-     "藝俊 諾亞 世界盃四強",
-     "藝俊 諾亞 同時選曲"
+     "藝俊 雙人歌世界盃",
+     "藝俊 猜拳"
     ]
    }
   },
   {
-   "start": 6294,
+   "start": 6378,
    "ko": "듀엣곡 월드컵 결승에서 데이식스의 놓아 놓아 놓아를 꺾고 딘과 백예린의 넘어와가 최종 우승한다",
    "ja": {
     "summary": "デュエット曲ワールドカップの決勝でDAY6の「Letting Go」を破り、DEANとペク・イェリンの「Come Over」が優勝する",

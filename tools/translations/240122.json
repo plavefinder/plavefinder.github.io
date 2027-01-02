@@ -688,7 +688,7 @@
    }
   },
   {
-   "start": 1342,
+   "start": 1467,
    "ko": "하민이 가슴과 어깨 바운스부터 스텝 응용 동작까지 차근차근 가르치며 기다릴게 파트를 연결한다",
    "ja": {
     "summary": "ハミンが胸と肩のバウンスからステップを応用した動きまで順を追って教え、待ってるねの振り付けの一部につなげる",
@@ -860,7 +860,7 @@
    }
   },
   {
-   "start": 1990,
+   "start": 2110,
    "ko": "하민이 목과 어깨 아이솔레이션과 옆 웨이브를 가르치고 은호의 웨이브를 보고 잘한다며 놀란다",
    "ja": {
     "summary": "ハミンが首と肩のアイソレーションや横向きのウェーブを教え、ウノのウェーブを見て予想以上に上手だと驚く",
@@ -946,7 +946,7 @@
    }
   },
   {
-   "start": 2461,
+   "start": 2542,
    "ko": "은호가 하우스 스텝과 푸드워크를 선보이자 하민과 밤비가 너무 잘해서 말이 안 나온다며 깜짝 놀란다",
    "ja": {
     "summary": "ウノがハウスステップやフットワークを披露すると、ハミンとバンビがあまりの上手さに言葉が出ないほど驚く",
@@ -1032,7 +1032,7 @@
    }
   },
   {
-   "start": 2836,
+   "start": 2953,
    "ko": "은호가 프리스타일을 춘 뒤 엄마는 오늘 방송 안 봐도 될 것 같다며 쑥스러워한다",
    "ja": {
     "summary": "ウノが自信満々にフリースタイルダンスを披露した後、お母さんは今日の配信を見なくてもいいかもしれないと照れ笑いする",
@@ -1118,45 +1118,39 @@
    }
   },
   {
-   "start": 3217,
-   "ko": "멤버들이 화남과 기쁨과 슬픔 등 감정을 춤으로 표현하는 훈련을 하고 은호가 과몰입해 화가 안 가라앉는다",
+   "start": 3243,
+   "ko": "하민이 화남과 기쁨, 슬픔 같은 감정을 춤으로 표현하라고 시키자 은호가 과몰입해 감정이 가라앉지 않는다고 한다",
    "ja": {
-    "summary": "メンバーが怒り、喜び、悲しみなどの感情をダンスで表現する練習をし、ウノが役に入り込みすぎて怒りが収まらなくなる",
+    "summary": "ハミンが怒りや喜び、悲しみといった感情をダンスで表現するよう指示すると、ウノが入り込みすぎて感情が収まらないと言う",
     "keywords": [
      "感情表現",
-     "状況劇",
-     "怒り",
-     "役への没入"
+     "ダンス"
     ],
     "queries": [
-     "ウノ 怒り 感情ダンス",
-     "ハミン 感情表現 ダンス"
+     "ウノ 感情表現",
+     "ウノ ダンス"
     ]
    },
    "en": {
-    "summary": "The members practise conveying emotions such as anger, joy and sadness through dance, with Eunho getting so immersed that he cannot shake his anger",
+    "summary": "Hamin tells Eunho to dance out emotions like anger, joy, and sadness. Eunho gets so into it that he can’t calm down",
     "keywords": [
-     "emotional expression",
-     "role-play",
-     "anger",
-     "getting into character"
+     "dancing emotions",
+     "too immersed"
     ],
     "queries": [
-     "Eunho angry emotion dance",
-     "Hamin emotional expression dance"
+     "Eunho dancing emotions",
+     "Eunho too immersed"
     ]
    },
    "tw": {
-    "summary": "成員練習用舞蹈表達憤怒、喜悅和悲傷等情緒，銀虎卻入戲太深，一時無法從生氣的情緒中抽離",
+    "summary": "河玟要銀虎用舞蹈表達憤怒、喜悅和悲傷等情緒，銀虎太過入戲，說情緒都平復不下來",
     "keywords": [
      "情緒表達",
-     "情境演出",
-     "生氣",
      "入戲太深"
     ],
     "queries": [
-     "銀虎 生氣 情緒舞蹈",
-     "河玟 情緒表達 舞蹈"
+     "銀虎 情緒表達",
+     "銀虎 入戲太深"
     ]
    }
   },
@@ -1284,7 +1278,7 @@
    }
   },
   {
-   "start": 3815,
+   "start": 3937,
    "ko": "하민이 은호의 랩에 안무를 짜왔다고 하자 은호가 먼저 창작 안무를 선보이고 하민이 귀엽다고 평한다",
    "ja": {
     "summary": "ハミンがウノのラップに振り付けを作ってきたと明かすと、ウノが先に自作の振り付けを披露し、ハミンがかわいいと評する",
@@ -1410,7 +1404,7 @@
    }
   },
   {
-   "start": 4544,
+   "start": 4653,
    "ko": "하민이 짠 뒤 던지는 타이밍을 가르치며 해시태그 논란의 중심 화제의 물음표 안무를 완성한다",
    "ja": {
     "summary": "ハミンが乾杯から投げる動きまでのタイミングを教え、ハッシュタグや論争の中心、話題のクエスチョンマークを表す振り付けを完成させる",
@@ -1622,7 +1616,7 @@
    }
   },
   {
-   "start": 5829,
+   "start": 5897,
    "ko": "밤비와 은호가 한 명씩 랩 안무를 선보이고 은호가 엄청 잘하자 하민이 예준을 걱정한다",
    "ja": {
     "summary": "バンビとウノが一人ずつラップの振り付けを披露し、ウノがあまりにも上手に踊るのを見てハミンがイェジュンの心配をする",
@@ -1751,7 +1745,7 @@
    }
   },
   {
-   "start": 6560,
+   "start": 6614,
    "ko": "하민이 눈을 감고 리듬 게임에 도전하고 은호가 잠꼬대로도 맞출 수 있다고 하자 하민이 그거 몽유병이라고 받아친다",
    "ja": {
     "summary": "ハミンが目を閉じてリズムゲームに挑戦し、ウノが寝言を言いながらでもできると話すと、それは夢遊病だとハミンが返す",
@@ -1837,45 +1831,39 @@
    }
   },
   {
-   "start": 7086,
-   "ko": "멤버들이 리듬 게임 최고 난이도에 도전하다 트랩 비트에 멘붕하며 게임이 잘못됐다고 웃는다",
+   "start": 7284,
+   "ko": "리듬 게임 최고 난이도에서 트랩 비트에 무너진 은호가 이건 AI가 아니면 못 한다며 게임을 잘못 만들었다고 한다",
    "ja": {
-    "summary": "メンバーがリズムゲームの最高難度に挑むもののトラップビートに混乱してしまい、ゲームの方がおかしいのではと笑う",
+    "summary": "リズムゲームの最高難度でトラップビートに崩れたウノが、これはAIでないと無理だ、ゲームの作りが間違っていると言う",
     "keywords": [
-     "最高難度",
-     "トラップビート",
-     "大混乱",
-     "AI"
+     "リズムゲーム",
+     "最高難度"
     ],
     "queries": [
-     "Beat & Bak 最高難度",
-     "ウノ ハミン バンビ ゲームがおかしい"
+     "ウノ リズムゲーム",
+     "ウノ 最高難度"
     ]
    },
    "en": {
-    "summary": "The members try the highest difficulty in the rhythm game but become overwhelmed by the trap beat, laughing that something must be wrong with the game",
+    "summary": "Crushed by the trap beat on the rhythm game’s top difficulty, Eunho says only an AI could clear it. The game is badly made",
     "keywords": [
-     "highest difficulty",
-     "trap beat",
-     "confusion",
-     "AI"
+     "rhythm game",
+     "top difficulty"
     ],
     "queries": [
-     "Beat & Bak highest difficulty",
-     "Eunho Hamin Bamby game is wrong"
+     "Eunho rhythm game",
+     "Eunho top difficulty"
     ]
    },
    "tw": {
-    "summary": "成員挑戰節奏遊戲的最高難度，卻被陷阱音樂節拍搞得一頭霧水，還忍不住笑說一定是遊戲出問題了",
+    "summary": "在節奏遊戲最高難度被trap節拍擊垮的銀虎說，除非是AI不然做不到，是遊戲做壞了",
     "keywords": [
-     "最高難度",
-     "Trap節拍",
-     "崩潰",
-     "AI"
+     "節奏遊戲",
+     "最高難度"
     ],
     "queries": [
-     "Beat & Bak 最高難度",
-     "銀虎 河玟 斑比 遊戲出問題"
+     "銀虎 節奏遊戲",
+     "銀虎 最高難度"
     ]
    }
   },
