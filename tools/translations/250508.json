@@ -176,7 +176,7 @@
   },
   {
    "start": 576,
-   "ko": "하민이 룰을 설명하다가 패자부활자라고 말실수를 하고 노아에게 꾸형이라고 불리며 놀림받는다",
+   "ko": "하민이 룰을 설명하다가 말실수를 하자 노아가 다이어트하느라 혀가 갔다고 놀리며 꾸형인 자기가 해보겠다고 나섰다가 본인도 말실수를 한다",
    "ja": {
     "summary": "ハミンがルール説明中に言い間違えると、ノアがダイエットで舌が回らないとからかい、クヒョンの自分がやると名乗り出るが、自分も言い間違える",
     "keywords": [
@@ -267,7 +267,7 @@
    "start": 853,
    "ko": "노아가 만회 기회로 멤버 생일을 묻자 은호가 예준, 밤비, 노아 생일을 다 틀리고 본인 생일도 버벅거린다",
    "ja": {
-    "summary": "ノアが挽回のチャンスとしてメンバーの誕生日を聞くと、ウノは全員外して自分の誕生日もつっかえる",
+    "summary": "ノアが挽回のチャンスとしてメンバーの誕生日を聞くと、ウノはイェジュン、バンビ、ノアを全部外して自分の誕生日もつっかえる",
     "keywords": [
      "誕生日",
      "脱落",
@@ -280,7 +280,7 @@
     ]
    },
    "en": {
-    "summary": "When Noah gives Eunho a chance to redeem himself with member birthdays, Eunho misses everyone’s and stumbles on his own",
+    "summary": "When Noah gives Eunho a chance to redeem himself with member birthdays, Eunho misses Yejun’s, Bamby’s and Noah’s and stumbles on his own",
     "keywords": [
      "birthday",
      "eliminated",
@@ -293,7 +293,7 @@
     ]
    },
    "tw": {
-    "summary": "諾亞給銀虎挽回機會問成員生日，結果銀虎全員答錯，連自己的生日都卡詞",
+    "summary": "諾亞給銀虎挽回機會問成員生日，結果銀虎把藝俊、斑比、諾亞的全答錯，連自己的生日都卡詞",
     "keywords": [
      "生日",
      "淘汰",

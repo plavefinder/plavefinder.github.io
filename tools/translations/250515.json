@@ -1473,7 +1473,7 @@
     ]
    },
    "en": {
-    "summary": "Mentioning “Pump Up The Volume” in their final Tekken match, Bamby panics realizing his character hurts himself",
+    "summary": "Mentioning “Pump Up The Volume” in his final Tekken match with Hamin, Bamby panics realizing his character hurts himself",
     "keywords": [
      "Tekken",
      "Pump Up The Volume",
@@ -1586,35 +1586,38 @@
   },
   {
    "start": 4872,
-   "ko": "하민이 오목 1경기에서 밤비를 이긴 뒤 은호와의 2경기에서도 승리한다",
+   "ko": "하민이 오목 1경기에서 밤비를 이긴 뒤 은호와의 2경기에서도 이기고, 진 은호와 밤비가 패자부활전을 시작한다",
    "ja": {
-    "summary": "ハミンが五目並べ1試合目でバンビに勝ち、ウノとの2試合目でも勝利する",
+    "summary": "ハミンが五目並べ1試合目でバンビに勝ち、ウノとの2試合目でも勝つと、負けたウノとバンビが敗者復活戦を始める",
     "keywords": [
-     "五目並べ"
+     "五目並べ",
+     "敗者復活戦"
     ],
     "queries": [
-     "ハミン 五目並べ 勝利",
-     "バンビ ウノ 五目並べ"
+     "ハミン 五目並べ",
+     "ハミン 敗者復活戦"
     ]
    },
    "en": {
-    "summary": "Hamin beats Bamby in game 1 of Omok and then takes down Eunho in game 2 as well",
+    "summary": "Hamin beats Bamby in game 1 of Omok and Eunho in game 2, then the two losers, Eunho and Bamby, start a consolation match",
     "keywords": [
-     "Omok"
+     "Omok",
+     "consolation match"
     ],
     "queries": [
-     "Hamin Omok win",
-     "Bamby Eunho Omok"
+     "Hamin Omok",
+     "Hamin consolation match"
     ]
    },
    "tw": {
-    "summary": "河玟在五子棋第一局贏過斑比，接著在與銀虎的第二局也拿下勝利",
+    "summary": "河玟在五子棋第一局贏過斑比，第二局又贏了銀虎，輸掉的銀虎和斑比接著展開敗部復活戰",
     "keywords": [
-     "五子棋"
+     "五子棋",
+     "敗部復活戰"
     ],
     "queries": [
-     "河玟 五子棋 獲勝",
-     "斑比 銀虎 五子棋"
+     "河玟 五子棋",
+     "河玟 敗部復活戰"
     ]
    }
   },
